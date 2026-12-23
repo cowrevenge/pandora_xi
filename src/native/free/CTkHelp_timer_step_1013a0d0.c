@@ -4,13 +4,11 @@
 #include "CTkHelp_do_SetTextFwd_1013a1a0.h"
 #include "TargetMenu_bit_math_routine_1013a160.h"
 
-void CTkHelp_timer_step(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
+void CTkHelp_timer_step(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t eax;
     uint32_t t1;
     uint32_t t2;
@@ -41,8 +39,8 @@ E_1013a0e2:
     if (t3 != 1u) goto L_1013a0fd;
     eax = t2;
 E_1013a0eb:
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    TargetMenu_bit_math_routine(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), eax, in_ebx, in_edx, eax, in_ebx, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi); return;
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    TargetMenu_bit_math_routine(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), eax, in_ebx, in_edx, eax, in_ebx, pnx_esp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi); return;
     return;
 L_1013a0f0: ;
 E_1013a0f0:
@@ -50,8 +48,8 @@ E_1013a0f0:
     if (eax != 1u) goto L_1013a0fd;
     eax = eax - 1u;
 E_1013a0f8:
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    CTkHelp_do_SetTextFwd((unsigned char *)(uintptr_t)(uintptr_t)(self)); return;
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    CTkHelp_do_SetTextFwd((unsigned char *)(uintptr_t)(uintptr_t)(self), pnx_esp); return;
     return;
 L_1013a0fd: ;
 E_1013a0fd:

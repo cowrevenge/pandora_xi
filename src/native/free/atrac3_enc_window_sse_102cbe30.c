@@ -3,15 +3,13 @@
 #include "atrac3_enc_window_sse_102cbe30.h"
 #include "pnx_simd.h"
 
-void atrac3_enc_window_sse(uint32_t arg1, uint32_t arg2, uint32_t esi, uint32_t in_ebp, uint32_t in_esi, uint32_t *out_edx)
+void atrac3_enc_window_sse(uint32_t arg1, uint32_t arg2, uint32_t esi, uint32_t in_ebp, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint64_t pnx_mm[8];
     PnxXmm pnx_xmm[8];
     memset(pnx_mm, 0, sizeof pnx_mm);
     memset(pnx_xmm, 0, sizeof pnx_xmm);
-    unsigned char pnx_frame[120];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 80;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -56,7 +54,7 @@ L_102cbe50: ;
     { /* andps xmm2, xmm0 */ pnx_xmm[2] = sse_andps(pnx_xmm[2], pnx_xmm[0]); }
     { /* maxps xmm2, xmm3 */ pnx_xmm[2] = sse_maxps(pnx_xmm[2], pnx_xmm[3]); }
     { /* maxps xmm1, xmm2 */ pnx_xmm[1] = sse_maxps(pnx_xmm[1], pnx_xmm[2]); }
-    { /* movaps xmmword ptr [esi], xmm1 */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (-32)); pnx_st128(A, pnx_xmm[1]); }
+    { /* movaps xmmword ptr [esi], xmm1 */ uint32_t A = (uint32_t)(pnx_sp0_src + (uint32_t)(-32)); pnx_st128(A, pnx_xmm[1]); }
     t1 = xi_ld32(pnx_sp0 + (-32));
     xi_st32(XI_PTR(unsigned char *, ecx) + (0), (uint32_t)(t1));
     t2 = xi_ld32(pnx_sp0 + (-28));

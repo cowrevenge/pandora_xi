@@ -9,13 +9,12 @@
 #include "menu_tskill2_fn_101e0d90_101e0d90.h"
 #include "synth_history_get_entry_101e1b10.h"
 
-void menu_cmbhwin_fn_101e2e90(struct menu_cmbhwin *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
+void menu_cmbhwin_fn_101e2e90(struct menu_cmbhwin *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
@@ -50,7 +49,7 @@ uint32_t eax;
     uint32_t t8;
     uint32_t t9;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t1 = YkWndList_GetCurPos(XI_CAST(unsigned char *, arg1), eax, arg1, edx, (uint32_t *)(uintptr_t)(out_ecx));
     t2 = (*out_ecx);
     t3 = (*out_edx);
@@ -68,12 +67,12 @@ uint32_t eax;
         esi = t1;
         *out_eax = eax;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
-        t4 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xeu, 0x1edu);
+        pnx_esp = pnx_sp0_src - 0xcu;
+        t4 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xeu, 0x1edu);
         t5 = (*out_edx);
         *out_edx = t5;
-        xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
-        t6 = (CTkHelp_SetHelpString(eax, (XI_GLOBAL(uint32_t, 0x105781f8u)), edx), 0u);
+        pnx_esp = pnx_sp0_src - 0x10u;
+        t6 = (CTkHelp_SetHelpString((XI_GLOBAL(uint32_t, 0x105781f8u)), t4, t4, 2u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t7 = (*out_edx);
         eax = t6;
         edx = t7;
@@ -97,8 +96,8 @@ uint32_t eax;
                         t8 = (ecx & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, eax) + (6));
                         *out_edi = (uint32_t)(uintptr_t)(self);
                         *out_edx = edx;
-                        xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-                        t9 = (CTkItemInfo_CTkItemInfo_open_or_reset(XI_CAST(struct CTkItemInfo *, (XI_GLOBAL(uint32_t, 0x10578204u))), t8, 0u, 0u, 0u, eax, (*out_edx), &pnx_callee_eax), 0u);
+                        pnx_esp = pnx_sp0_src - 0xcu;
+                        t9 = (CTkItemInfo_CTkItemInfo_open_or_reset(XI_CAST(struct CTkItemInfo *, (XI_GLOBAL(uint32_t, 0x10578204u))), t8, 0u, 0u, 0u, eax, (*out_edx), (pnx_esp - 0x14u), &pnx_callee_eax), 0u);
                         t10 = (*out_edx);
                         eax = t9;
                         edx = t10;
@@ -114,7 +113,7 @@ uint32_t eax;
     else
     {
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
+        pnx_esp = pnx_sp0_src - 0xcu;
         t11 = (synth_history_get_entry(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x106634b8u))), 0u, esi, &pnx_callee_eax), 0u);
         t12 = (*out_edx);
         if (t11 == 0u)
@@ -130,8 +129,8 @@ uint32_t eax;
             *out_edi = (uint32_t)(uintptr_t)(self);
             *out_eax = eax;
             *out_edx = edx;
-            xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-            t13 = (SynthFavoriteToggleMenu_update_cursor_help_inner_step(XI_CAST(unsigned char *, eax), 0x106634d4u, esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            pnx_esp = pnx_sp0_src - 0xcu;
+            t13 = (SynthFavoriteToggleMenu_update_cursor_help_inner_step(XI_CAST(unsigned char *, eax), 0x106634d4u, esi, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
             t14 = (*out_edx);
             *out_edx = t14;
             t15 = (XI_GLOBAL(uint32_t, 0x106634acu));
@@ -158,7 +157,7 @@ L_101e2f3d: ;
                 *out_eax = t20;
                 *out_edx = t19;
                 t22 = (XI_GLOBAL(uint32_t, 0x106634acu));
-                xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
+                pnx_esp = pnx_sp0_src - 0xcu;
                 t23 = (menu_tskill2_fn_101e0d90(XI_CAST(struct menu_tskill2 *, t22), t21, t20, eax, t19), 0u);
                 t24 = (*out_ecx);
                 t25 = (*out_edx);

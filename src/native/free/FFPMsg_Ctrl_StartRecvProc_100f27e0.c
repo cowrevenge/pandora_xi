@@ -5,13 +5,12 @@
 #include "FFMsg_MsgOperation_ctor_100f29e0.h"
 #include "FFPMsg_Ctrl_StartRecvProc_step_MsgOperation_launch_100f3310.h"
 
-void FFPMsg_Ctrl_StartRecvProc(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void FFPMsg_Ctrl_StartRecvProc(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[88];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 48;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x10u;
 unsigned af;
     unsigned cf;
     uint32_t eax;
@@ -115,8 +114,8 @@ E_100f2834:
     {
 E_100f283b:
         *out_eax = eax;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        t3 = Allocator_Generic(0x1060u, (*out_eax), edx, (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+        t3 = Allocator_Generic(0x1060u, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
         t4 = (*out_edx);
         if (t3 != 0u)
         {
@@ -125,7 +124,7 @@ E_100f283b:
 E_100f284c:
             *out_eax = eax;
             *out_edx = edx;
-            xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
+            pnx_esp = pnx_sp0_src - 0x10u;
             t5 = (FFMsg_MsgOperation_ctor(XI_CAST(uint32_t *, eax)), 0u);
             t6 = (*out_ecx);
             t7 = (*out_edx);
@@ -144,8 +143,8 @@ E_100f2864:
                 }
 E_100f286a:
                 t8 = (ecx & 0xffff0000u) | xi_ld16(self + (8));
-                xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-                FFPMsg_Ctrl_StartRecvProc_step_MsgOperation_launch(0u, XI_CAST(unsigned char *, esi), (uint32_t)(uintptr_t)(self), t8, arg1, in_ebx, edi, edx, esi, esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+                pnx_esp = pnx_sp0_src - 0x10u;
+                FFPMsg_Ctrl_StartRecvProc_step_MsgOperation_launch(0u, XI_CAST(unsigned char *, esi), (uint32_t)(uintptr_t)(self), t8, arg1, in_ebx, edi, edx, esi, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
                 t9 = xi_ld32(self + (28));
                 xi_st16(self + (24), (uint16_t)((uint16_t)(xi_ld16(self + (24)) + 1u)));
                 xi_st32(XI_PTR(unsigned char *, esi) + (4), (uint32_t)(t9));
@@ -170,8 +169,8 @@ E_100f2897:
     }
 E_100f289d:
     t2 = (eax & 0xffff0000u) | xi_ld16(self + (8));
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    FFPMsg_Ctrl_StartRecvProc_step_MsgOperation_launch(0u, XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)(self), t2, arg1, in_ebx, edi, edx, esi, esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    pnx_esp = pnx_sp0_src - 0x10u;
+    FFPMsg_Ctrl_StartRecvProc_step_MsgOperation_launch(0u, XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)(self), t2, arg1, in_ebx, edi, edx, esi, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;

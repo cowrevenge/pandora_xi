@@ -3,11 +3,10 @@
 #include "text_format_int_1010a090.h"
 #include "text_do__expand_10109fe0.h"
 
-void text_format_int(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void text_format_int(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[80];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 40;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x8u;
 uint32_t eax;
     uint32_t edi;
     uint32_t edx;
@@ -67,8 +66,8 @@ E_1010a0ea:
     }
 E_1010a0ee:
     t4 = ((int32_t)arg1 >= 0) - 1u & 0x2du;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    (text_do__expand((unsigned char *)(uintptr_t)(uintptr_t)(self), eax, edi, t4, 0u, 0u, 0u, eax, 0u, 0u, 0u, 0u, 0u, 0u), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+    (text_do__expand((unsigned char *)(uintptr_t)(uintptr_t)(self), eax, edi, t4, 0u, 0u, 0u, eax, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x10u)), 0u);
 E_1010a0fe:
     *out_esi = in_esi;
     *out_edi = in_edi;

@@ -8,15 +8,13 @@
 #include "gcPolMessageTerm_100f76d0.h"
 #include "sqPolSetReturnValue_10310f85.h"
 
-void faq_system_stop(uint32_t pnx_entry, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void faq_system_stop(uint32_t pnx_entry, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -58,7 +56,7 @@ E_10017690:
     xi_st32(XI_PTR(unsigned char *, t1) + (0), (uint32_t)(0xb0u));
     *out_eax = t1;
     *out_edx = in_edx;
-    t2 = (CTkMenuMng_DeleteMenuAll(0u, XI_CAST(unsigned char *, 0x10621838u), in_ebp, in_ebx, in_edi, edx, in_esi, in_ebp, in_edi, in_esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t2 = (CTkMenuMng_DeleteMenuAll(0u, XI_CAST(unsigned char *, 0x10621838u), in_ebp, in_ebx, in_edi, edx, in_esi, in_ebp, in_edi, in_esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t3 = (*out_ecx);
     t4 = (*out_edx);
     eax = t2;
@@ -84,8 +82,8 @@ E_100176b8:
             *out_eax = eax;
             *out_ecx = ecx;
             *out_edx = edx;
-            xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-            t5 = (SqsMusicVolumeTranslate(0xffffffffu, 0u, 0u, eax, 0u, ecx, 0u, edx, 0u), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+            t5 = (SqsMusicVolumeTranslate(0xffffffffu, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t6 = (*out_ecx);
             t7 = (*out_edx);
             eax = t5;
@@ -96,8 +94,8 @@ E_100176b8:
 E_100176c3:
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t8 = gcPolMessageTerm(1u, eax);
+    pnx_esp = pnx_sp0_src - 0x0u;
+    t8 = gcPolMessageTerm(1u, eax, 0u, 0u, 0u, (*out_edx), 0u, (pnx_esp - 0x8u));
     t9 = (*out_ecx);
     t10 = (*out_edx);
     eax = t8;
@@ -106,8 +104,8 @@ E_100176c3:
 E_100176ca:
     *out_eax = eax;
     *out_ecx = ecx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t11 = FDtXiRestart((*out_eax), edx, 0u);
+    pnx_esp = pnx_sp0_src - 0x0u;
+    t11 = FDtXiRestart((*out_eax), edx, 0u, (pnx_esp - 0x4u));
     t12 = (*out_ecx);
     t13 = (*out_edx);
     eax = t11;
@@ -120,7 +118,7 @@ E_100176d6:
         *out_eax = eax;
         *out_ecx = ecx;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+        pnx_esp = pnx_sp0_src - 0x4u;
         t14 = (ErrorReport_NoOpVarargsA(), 0u);
         t15 = (*out_ecx);
         t16 = (*out_edx);
@@ -134,7 +132,7 @@ E_100176e3:
     {
         eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10456a50u));
 E_100176ec:
-        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
+        pnx_esp = pnx_sp0_src - 0x0u;
         (sqPolSetReturnValue(XI_CAST(unsigned char *, 0u), edx), 0u);
 E_100176f3: ;
     }

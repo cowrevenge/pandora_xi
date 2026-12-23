@@ -3,12 +3,10 @@
 #include "XiString_ctor_PCci_101567a0.h"
 #include "fn_10312090_10312090.h"
 
-uint32_t XiString_ctor_PCci(unsigned char *self, uint32_t count, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t esi, uint32_t saved_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_esi)
+uint32_t XiString_ctor_PCci(unsigned char *self, uint32_t count, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t esi, uint32_t saved_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 const uint32_t limit = xi_ld32(self + (20));
 
     /* cmp esi, eax / ja : unsigned comparison */

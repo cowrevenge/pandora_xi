@@ -1,13 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10237350.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Get_Syllable_Mithra_10237350.h"
-#include "rand_103149e0.h"
+#include "fn_103149e0_103149e0.h"
 
-void Get_Syllable_Mithra(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void Get_Syllable_Mithra(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[84];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 44;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0xcu;
 unsigned af;
     unsigned cf;
     uint32_t eax;
@@ -63,8 +62,8 @@ unsigned af;
     default: break;
     }
 E_10237350:
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t1 = (uint32_t)(uintptr_t)(rand((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_edx, in_edx, (uint32_t *)(uintptr_t)(out_edx)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
+    t1 = (uint32_t)(uintptr_t)(fn_103149e0((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     eax = t1;
@@ -83,8 +82,8 @@ E_10237362:
     }
 E_10237367:
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t4 = rand(XI_CAST(unsigned char *, ecx), edx, edx, (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
+    t4 = fn_103149e0(XI_CAST(unsigned char *, ecx), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx));
     eax = t4;
 E_1023736c:
     t5 = xi_divs(eax, 5u);
@@ -109,8 +108,8 @@ E_10237388:
     ecx = ecx + 1u;
 E_10237392:
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t8 = rand(XI_CAST(unsigned char *, ecx), edx, edx, (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
+    t8 = fn_103149e0(XI_CAST(unsigned char *, ecx), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx));
     eax = t8;
 E_10237397:
     t9 = xi_divs(eax, 0x64u);
@@ -177,8 +176,8 @@ E_102373a4:
     }
 E_102373eb:
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t14 = rand(XI_CAST(unsigned char *, ecx), edx, edx, (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
+    t14 = fn_103149e0(XI_CAST(unsigned char *, ecx), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx));
     eax = t14;
 E_102373f0:
     t15 = xi_divs(eax, 0x64u);

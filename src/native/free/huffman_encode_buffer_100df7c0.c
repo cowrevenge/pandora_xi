@@ -3,11 +3,10 @@
 #include "huffman_encode_buffer_100df7c0.h"
 #include "huffman_encode_buffer_inner_step_100df6e0.h"
 
-uint32_t huffman_encode_buffer(uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df)
+uint32_t huffman_encode_buffer(uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t pnx_sp0_src)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
@@ -33,8 +32,8 @@ L_100df7e5: ;
     edx = xi_ld32(XI_PTR(unsigned char *, arg5 + (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, arg1 + edi)) * 4u + 0x600u));
     ebx = eax + xi_ld32(XI_PTR(unsigned char *, arg5 + (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, arg1 + edi)) * 4u + 0x600u));
     t2 = arg5 + ecx * 4u + 0x200u;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
-    huffman_encode_buffer_inner_step(arg3 + 1u, arg4 - 1u, eax, t2, 4u, 0u, edx);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    huffman_encode_buffer_inner_step(arg3 + 1u, arg4 - 1u, eax, t2, 4u, 0u, edx, edx);
     if (edi + 1u < arg2)
     {
         eax = ebx;

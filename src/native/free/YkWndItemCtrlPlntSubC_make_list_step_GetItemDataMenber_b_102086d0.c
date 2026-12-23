@@ -6,15 +6,14 @@
 #include "YkWndItemCtrlPlntSubC_make_list_inner_step_shared_step_100fcc50.h"
 #include "YkWndListItem_Set_101f4b20.h"
 
-void YkWndItemCtrlPlntSubC_make_list_step_GetItemDataMenber_b(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void YkWndItemCtrlPlntSubC_make_list_step_GetItemDataMenber_b(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[88];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 48;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x10u;
 uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
@@ -68,8 +67,8 @@ E_102086db:
     *out_eax = t1;
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t2 = YkWndItemCtrlPlntSubC_make_list_inner_step_shared_step(0u, t1, 0x1201u, ebp - 0x2000u, eax, ecx, esi, in_of, in_pf, in_sf, in_zf, eax, &pnx_callee_esi);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
+    t2 = YkWndItemCtrlPlntSubC_make_list_inner_step_shared_step(0u, t1, 0x1201u, ebp - 0x2000u, eax, ecx, esi, in_of, in_pf, in_sf, in_zf, eax, (pnx_esp - 0x10u), &pnx_callee_esi);
     t3 = (*out_ecx);
     t4 = (*out_edx);
     if ((uint8_t)t2 == 0u)
@@ -86,8 +85,8 @@ E_102086fb:
         *out_eax = eax;
         *out_edx = edx;
         t5 = (XI_GLOBAL(uint32_t, 0x10621808u));
-        xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        t6 = CTkItemData_GetItemDataMenber(0u, XI_CAST(unsigned char *, t5), ebp, eax, ebp, ebx, in_edi, edx, esi, ebp, in_edi, esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
+        t6 = CTkItemData_GetItemDataMenber(0u, XI_CAST(unsigned char *, t5), ebp, eax, ebp, ebx, in_edi, edx, esi, ebp, in_edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t7 = (*out_ecx);
         t8 = (*out_edx);
         if (t6 == 0u)
@@ -112,7 +111,7 @@ E_1020871f:
                 *out_edi = (uint32_t)(uintptr_t)(self);
                 *out_eax = eax;
                 *out_edx = t9;
-                xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+            pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
                 t10 = CheckUse_i_shared_step_a(t9, 0x1200u, 0u, eax);
                 t11 = (*out_edx);
                 if (esi != (uint8_t)t10)
@@ -131,14 +130,14 @@ E_10208757:
                 t12 = xi_ld32(self + (12)) + xi_ld32(self + (4)) * 0x54u;
                 *out_eax = xi_ld32(self + (4)) * 0x15u;
                 t13 = xi_ld32(self + (4));
-                xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+            pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
                 t14 = (YkWndListItem_Set(XI_CAST(unsigned char *, t12), 0u, 0x15u, ebp, 0x80808080u, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
                 t15 = (*out_edx);
                 t16 = (YkWndListItem_Set(XI_CAST(unsigned char *, t12), 1u, 0x19u, ebp, ebx, t15, (uint32_t *)(uintptr_t)(out_edx)), 0u);
                 t17 = (*out_ecx);
                 t18 = (*out_edx);
                 *out_ecx = t17;
-                t19 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xeu, 0x286u);
+                t19 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xeu, 0x286u);
                 t20 = (*out_ecx);
                 xi_st32(XI_PTR(unsigned char *, t12) + (76), (uint32_t)(t19));
                 xi_st32(XI_PTR(unsigned char *, t12) + (72), (uint32_t)(ebp));

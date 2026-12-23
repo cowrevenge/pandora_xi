@@ -5,13 +5,11 @@
 #include "YmSchedulerTask_YmSchedulerTask_call_CMoTaskMng_InsertAfterCursor_on_static_object_10074a00.h"
 #include "YmTask_fn_100748f0_100748f0.h"
 
-void YmGenerater_create_kill_task(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+void YmGenerater_create_kill_task(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
@@ -58,21 +56,21 @@ L_100533b8: ;
     {
         ecx = xi_ld32(self + (168));
         *out_edx = in_edx;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ecx) + (0))) + (24))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 1u);
-        t4 = in_ecx;
-        t5 = machine_edx;
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ecx) + (0))) + (24))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 1u);
+        t4 = (*out_ecx);
+        t5 = (*out_edx);
         xi_st32(self + (168), (uint32_t)(0u));
         ecx = t4;
         edx = t5;
     }
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
-    t6 = pnx_gcall(0x10028fd0u, 0x0u, 0u, 0u, 0u, 2u, 0x3du, 4u);
-    t7 = machine_edx;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
-    t8 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t6), t7, &pnx_callee_edx), 0u);
-    t9 = machine_edx;
+    pnx_esp = pnx_sp0_src - 0x8u;
+    t6 = pnx_gcall_at(pnx_esp, 0x10028fd0u, 0x0u, 0u, 0u, 0u, 2u, 0x3du, 4u);
+    t7 = (*out_edx);
+    pnx_esp = pnx_sp0_src - 0x10u;
+    t8 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t6), t7, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t9 = (*out_edx);
     XI_GLOBAL(uint8_t, 0x1047d13cu) = (uint8_t)(1u);
 ;
     if (t6 == 0u)
@@ -86,9 +84,9 @@ L_100533b8: ;
         eax = t8;
         edx = t9;
         edi = t6;
-        xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-        t10 = CMoTask_Constructor(XI_CAST(unsigned char *, edi), eax, edx, edx, &pnx_callee_eax, &pnx_callee_edx);
-        t11 = machine_edx;
+        pnx_esp = pnx_sp0_src - 0xcu;
+        t10 = CMoTask_Constructor(XI_CAST(unsigned char *, edi), eax, edx, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+        t11 = (*out_edx);
         xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(0x1032b654u));
         xi_st8(XI_PTR(unsigned char *, edi) + (60), (uint8_t)(0u));
         eax = t10;
@@ -96,9 +94,9 @@ L_100533b8: ;
     }
     xi_st32(self + (168), (uint32_t)(edi));
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    (YmSchedulerTask_YmSchedulerTask_call_CMoTaskMng_InsertAfterCursor_on_static_object(edi, eax, edx), 0u);
-    t12 = machine_edx;
+    pnx_esp = pnx_sp0_src - 0xcu;
+    (YmSchedulerTask_YmSchedulerTask_call_CMoTaskMng_InsertAfterCursor_on_static_object(edi, eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t12 = (*out_edx);
     t13 = xi_ld32(self + (20));
     xi_st32(XI_PTR(unsigned char *, edi) + (52), (uint32_t)(t13));
     t14 = xi_ld32(self + (20));

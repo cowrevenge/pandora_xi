@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void menu_query_fn_1014e3e0(uint32_t param_1, uint32_t param_2, uint32_t ecx, uint32_t edx, uint32_t in_eax, uint32_t in_esi, uint32_t *out_edx);
+void menu_query_fn_1014e3e0(uint32_t param_1, uint32_t param_2, uint32_t ecx, uint32_t edx, uint32_t in_eax, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edx);

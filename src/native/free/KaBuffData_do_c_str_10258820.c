@@ -4,12 +4,13 @@
 #include "XiString_Assign_cstr_1018d430.h"
 #include "XiString_c_str_1018d470.h"
 
-uint32_t KaBuffData_do_c_str(unsigned char *self, uint32_t eax, uint32_t edx, uint32_t in_eax, uint32_t arg_0x4, uint32_t *out_ecx)
+uint32_t KaBuffData_do_c_str(unsigned char *self, uint32_t eax, uint32_t edx, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_ecx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t ecx;
 
     /* 10258820: add ecx, 4 */
@@ -29,7 +30,7 @@ uint32_t ecx;
        1025882d: call 0x1018d430
        callee ends with ret 4: callee pops one stack argument.
        It is called with ecx = [esp + 4] and stack argument eax. */
-    (XiString_Assign_cstr(in_eax, ecx, 0u), 0u);
+    (XiString_Assign_cstr(ecx, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_ecx, &pnx_callee_edx), 0u);
 
     /* 10258832: ret 0x14
        eax and edx are whatever the two callees left in them. */

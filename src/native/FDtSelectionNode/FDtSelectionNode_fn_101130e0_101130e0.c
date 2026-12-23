@@ -4,12 +4,11 @@
 #include "TextInputFiles_FileMngFindFileNumKind1_101c4a10.h"
 #include "XiFileManager_readFile_101c46d0.h"
 
-uint32_t FDtSelectionNode_fn_101130e0(uint32_t pnx_entry, struct FDtSelectionNode *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t FDtSelectionNode_fn_101130e0(uint32_t pnx_entry, struct FDtSelectionNode *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ecx = 0u;
-    unsigned char pnx_frame[84];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 44;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0xcu;
 uint32_t edi;
     uint32_t edx;
     uint32_t t1;
@@ -63,8 +62,8 @@ E_1011311b:
     *out_ebx = (uint32_t)(uintptr_t)(self) + 0x8e8u;
     *out_eax = t1;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t2 = (TextInputFiles_FileMngFindFileNumKind1((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x8e8u), t1, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
+    t2 = (TextInputFiles_FileMngFindFileNumKind1((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x8e8u), (pnx_esp - 0x10u), t1, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t3 = (*out_edx);
     if ((uint8_t)t2 == 0u) goto L_1011313e;
     edx = t3;
@@ -81,8 +80,8 @@ E_1011313e:
     *out_ebx = (uint32_t)(uintptr_t)(self) + 0x8e8u;
     *out_eax = t5;
     *out_edx = (uint32_t)(uintptr_t)(self) + 4u;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t6 = (XiFileManager_readFile((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x8e8u), t5, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
+    t6 = (XiFileManager_readFile((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x8e8u), t5, t5, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t7 = (*out_edx);
     t8 = ((int32_t)t6 >= 0) - 1u & 3u;
     *out_ebx = in_ebx;
@@ -96,8 +95,8 @@ E_1011316b:
     *out_ebx = in_ebx;
     *out_eax = (in_eax & 0xffffff00u) | (uint8_t)arg1;
     *out_edx = t9;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t10 = (TextInputFiles_FileMngFindFileNumKind1((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x8e8u), t9, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
+    t10 = (TextInputFiles_FileMngFindFileNumKind1((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x8e8u), (pnx_esp - 0x10u), t9, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t11 = (*out_edx);
     if ((uint8_t)t10 == 0u)
     {

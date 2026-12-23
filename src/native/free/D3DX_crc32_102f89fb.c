@@ -2,11 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "D3DX_crc32_102f89fb.h"
 
-uint32_t D3DX_crc32(uint32_t arg0, uint32_t arg1, uint32_t arg2, uint32_t sp0, uint32_t arg_0xc, uint32_t *out_edx)
+uint32_t D3DX_crc32(uint32_t arg0, uint32_t arg1, uint32_t arg2, uint32_t pnx_sp0_src, uint32_t arg_0xc, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[84];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 const uint32_t table = 0x10348e10u;
     const unsigned char *len_addr = pnx_sp0 + (12);
     if (arg1 == 0u)

@@ -3,13 +3,12 @@
 #include "item_do_item_info_format_imbue_puzzle_line_inner_step_a_shared_step_wrapper_100fe4c0.h"
 #include "item_info_format_imbue_puzzle_line_inner_step_a_shared_step_wrapper_100fe540.h"
 
-uint32_t item_do_item_info_format_imbue_puzzle_line_inner_step_a_shared_step_wrapper(uint32_t arg4, uint32_t arg6, uint32_t arg7, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t *out_eax)
+uint32_t item_do_item_info_format_imbue_puzzle_line_inner_step_a_shared_step_wrapper(uint32_t arg4, uint32_t arg6, uint32_t arg7, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_eax)
 {
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t t1;
     if ((uint16_t)arg2 == 0xffffu)
@@ -74,8 +73,8 @@ uint32_t eax;
         goto L_100fe53c;
     }
     *out_eax = arg7;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t1 = (item_info_format_imbue_puzzle_line_inner_step_a_shared_step_wrapper(arg4, 0x12u, arg6, arg7, 0u, 0u, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t1 = (item_info_format_imbue_puzzle_line_inner_step_a_shared_step_wrapper(arg4, 0x12u, arg6, arg7, 0u, 0u, 0u, 0u, (pnx_esp - 0x14u), &pnx_callee_ecx, &pnx_callee_edx), 0u);
     return t1;
 L_100fe52d: ;
     return xi_ld8(XI_PTR(unsigned char *, arg4) + (12)) != 0u;

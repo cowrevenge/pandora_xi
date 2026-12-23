@@ -4,11 +4,10 @@
 #include "ZoneMap_GetFloatRef18Plus44_10186fd0.h"
 #include "vec3_scale_to_100272e0.h"
 
-void XiZone_fn_10188b70(struct XiZone *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+void XiZone_fn_10188b70(struct XiZone *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[112];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 72;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x28u;
 double d11;
     double d3;
     uint32_t t1;
@@ -31,7 +30,7 @@ double d11;
     xi_st32(pnx_sp0 + (-24), (uint32_t)(in_esi));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(in_edi));
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (-44), xi_ld32(pnx_sp0 + (-28)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x2cu);
     ZoneMap_GetFloatRef18Plus44(XI_PTRP(unsigned char *, self), pnx_st, pnx_top, 0u);
     t1 = (*out_ecx);
     t2 = (*out_edx);
@@ -39,8 +38,8 @@ double d11;
     xi_st32(pnx_sp0 + (-32), (uint32_t)(t1));
     xi_stf32(pnx_sp0 + (-32), (float)((float)(double)(float)d3));
     xi_st32(pnx_sp0 + (-36), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xe4u));
-    xi_st32(pnx_sp0 + (-40), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
-    (vec3_scale_to(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)(self) + 0xe4u), cow_f2bits((double)(float)d3)), 0u);
+    xi_st32(pnx_sp0 + (-40), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
+    (vec3_scale_to(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-16))), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)(self) + 0xe4u), cow_f2bits((double)(float)d3)), 0u);
     t4 = xi_ld32(pnx_sp0 + (-16));
     t5 = xi_ld32(pnx_sp0 + (-12));
     xi_st32(XI_PTR(unsigned char *, arg1) + (4), (uint32_t)(t4));
@@ -76,8 +75,8 @@ double d11;
     xi_st32(pnx_sp0 + (-32), (uint32_t)(t10));
     xi_stf32(pnx_sp0 + (-32), (float)((float)(double)(float)d11));
     xi_st32(pnx_sp0 + (-36), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xf4u));
-    xi_st32(pnx_sp0 + (-40), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
-    (vec3_scale_to(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)(self) + 0xf4u), cow_f2bits((double)(float)d11)), 0u);
+    xi_st32(pnx_sp0 + (-40), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
+    (vec3_scale_to(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-16))), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)(self) + 0xf4u), cow_f2bits((double)(float)d11)), 0u);
     t12 = xi_ld32(pnx_sp0 + (-16));
     t13 = xi_ld32(pnx_sp0 + (-12));
     xi_st32(XI_PTR(unsigned char *, arg2) + (4), (uint32_t)(t12));

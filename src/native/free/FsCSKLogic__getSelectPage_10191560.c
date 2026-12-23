@@ -3,8 +3,9 @@
 #include "FsCSKLogic__getSelectPage_10191560.h"
 #include "FsCSKLogic_debug_printf_10191510.h"
 
-void FsCSKLogic__getSelectPage(uint32_t param_1, uint32_t param_2, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void FsCSKLogic__getSelectPage(uint32_t param_1, uint32_t param_2, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -39,7 +40,7 @@ void FsCSKLogic__getSelectPage(uint32_t param_1, uint32_t param_2, uint32_t *out
       case 0xd:
         *out_eax = (uint32_t)(param_2); return;
       default:
-        (FsCSKLogic_debug_printf(272079180u, (*out_eax), &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        (FsCSKLogic_debug_printf(272079180u, (*out_eax), (pnx_esp - 0x8u), &pnx_callee_ecx, &pnx_callee_edx), 0u);
       }
       *out_eax = (uint32_t)(1); return;
 /* COW_LIFTED END */

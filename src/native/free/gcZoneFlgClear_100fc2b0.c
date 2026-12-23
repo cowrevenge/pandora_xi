@@ -3,11 +3,11 @@
 #include "gcZoneFlgClear_100fc2b0.h"
 #include "gcZoneFlgOrSet_100fc180.h"
 
-uint32_t gcZoneFlgClear(uint32_t arg_0x4, uint32_t *out_edx)
+uint32_t gcZoneFlgClear(uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    uint32_t pnx_callee_ecx = 0u;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t t1;
     uint32_t t2;
@@ -25,8 +25,8 @@ L_100fc2bc: ;
     arg_0x4 = (uint32_t)(0u);
     t3 = t2 & ~t1;
     xi_st32(XI_PTR(unsigned char *, eax) + (246620), (uint32_t)(t3));
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_edx = t3;
-    return gcZoneFlgOrSet(~t1, eax, ~t1, t3, (uint32_t *)(uintptr_t)(out_edx));
+    return gcZoneFlgOrSet(~t1, eax, pnx_esp, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
     return eax;
 }

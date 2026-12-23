@@ -4,23 +4,23 @@
 #include "Env_FindPrevKey_10189ca0.h"
 #include "YmCombineWeather_YmCombineWeather_set_next_weather_1018a2e0.h"
 
-void YmCombineWeather_fn_1018a220(struct YmCombineWeather *self)
+void YmCombineWeather_fn_1018a220(struct YmCombineWeather *self, uint32_t pnx_sp0_src)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[76];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 36;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
 const unsigned char *local_4 = pnx_sp0 - (4);
     xi_st32(pnx_sp0 + (-4), (uint32_t)(uintptr_t)(self));
 
-    const uint32_t eax = xi_ld32(pnx_sp0 + (-4));
-    (Env_FindPrevKey((uint32_t)(uintptr_t)(self), XI_PTRP(unsigned char *, local_4), (uint32_t)(uintptr_t)((self->field_0x10)), eax, 0u, 0u, (uint32_t)(uintptr_t)(self), 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (Env_FindPrevKey((uint32_t)(uintptr_t)(self), XI_PTRP(unsigned char *, local_4), (uint32_t)(uintptr_t)((self->field_0x10)), 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
 
+    const uint32_t eax = xi_ld32(pnx_sp0 + (-4));
 
     if (eax != 0u && xi_ld32(XI_PTR(unsigned char *, eax) + (0)) != 0u)
     {

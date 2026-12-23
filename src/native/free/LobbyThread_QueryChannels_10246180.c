@@ -76,7 +76,7 @@ L_1024621b: ;
     return 0xffffffffu;
 L_10246238: ;
     *out_edx = edx;
-    return (uint32_t)((int32_t)xi_ld32(XI_PTR(unsigned char *, ecx) + (112)) >> 0xcu);
+return (uint32_t)(uintptr_t)((uint32_t)((int32_t)xi_ld32(XI_PTR(unsigned char *, ecx) + (112)) >> 0xcu));
 L_10246243: ;
     if ((int32_t)arg2 <= 0)
     {
@@ -94,7 +94,7 @@ L_1024624f: ;
     return 0xffffffffu;
 L_1024626c: ;
     *out_edx = edx;
-    return (uint32_t)((int32_t)xi_ld32(XI_PTR(unsigned char *, ecx) + (128)) >> 0xcu);
+return (uint32_t)(uintptr_t)((uint32_t)((int32_t)xi_ld32(XI_PTR(unsigned char *, ecx) + (128)) >> 0xcu));
 L_1024627a: ;
     if ((int32_t)arg2 <= 0)
     {

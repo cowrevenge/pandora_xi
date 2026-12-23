@@ -2,11 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "item_parse_augments_inner_step_101011c0.h"
 
-uint32_t item_parse_augments_inner_step(uint32_t in_ebx, uint32_t in_edi, uint32_t arg_0x4, uint32_t arg_0x8)
+uint32_t item_parse_augments_inner_step(uint32_t in_ebx, uint32_t in_edi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 uint32_t cf;
     uint32_t eax;
     uint32_t ebp;

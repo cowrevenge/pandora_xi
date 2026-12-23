@@ -5,8 +5,9 @@
 #include "game_do_fread_10298a60.h"
 #include "sqIOSwapBytes_10292150.h"
 
-void sqimTM2LoadFile_do_ReturnZero(uint32_t param_1, uint32_t param_2, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void sqimTM2LoadFile_do_ReturnZero(uint32_t param_1, uint32_t param_2, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -14,11 +15,11 @@ void sqimTM2LoadFile_do_ReturnZero(uint32_t param_1, uint32_t param_2, uint32_t 
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    iVar1 = game_do_fread(in_esi, 1u, 16u, (*out_eax), param_2, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx);
+    iVar1 = game_do_fread(in_esi, 1u, 16u, (*out_eax), param_2, 0u, in_esi, (pnx_esp - 0x14u), &pnx_callee_ecx, &pnx_callee_edx);
       if (iVar1 == 0x10) {
         iVar1 = (SqScriptRead_ReturnZero(&pnx_callee_eax), 0u);
         if (iVar1 != 0) {
-          (sqIOSwapBytes(XI_CAST(unsigned char *, (in_esi + 6u)), param_1 + 6, 2, 1, (*out_edx), (*out_edx), param_1 + 6, 1, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+          (sqIOSwapBytes(XI_CAST(unsigned char *, (in_esi + 6u)), param_1 + 6, 2, 1, (pnx_esp - 0x10u), param_1 + 6, 1, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
         }
         if ((((xi_ld8(XI_PTR(unsigned char *, param_1) + (0)) == 'T') && (xi_ld8(XI_PTR(unsigned char *, param_1) + (1)) == 'I')) && (xi_ld8(XI_PTR(unsigned char *, param_1) + (2)) == 'M')) && (xi_ld8(XI_PTR(unsigned char *, param_1) + (3)) == '2'))
         {

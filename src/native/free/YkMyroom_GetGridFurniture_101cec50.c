@@ -4,13 +4,12 @@
 #include "FurnitureLocatedInfo_GetGridFurniture_101cea30.h"
 #include "YkMyroom_fn_101d5e00_101d5e00.h"
 
-void YkMyroom_GetGridFurniture(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+void YkMyroom_GetGridFurniture(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
@@ -41,7 +40,7 @@ L_101cec5b: ;
         *out_eax = xi_ld8(XI_PTR(unsigned char *, esi) + (0));
         *out_edx = edx;
         t1 = xi_ld8(XI_PTR(unsigned char *, esi) + (0));
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         t2 = (YkMyroom_fn_101d5e00((XI_GLOBAL(uint32_t, 0x106631d4u)), t1, ebp, edi, 0u, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t3 = (*out_edx);
         t4 = xi_ld8(XI_PTR(unsigned char *, esi) + (1));
@@ -60,7 +59,7 @@ L_101cec5b: ;
             ebx = t2;
             *out_eax = eax;
             *out_edx = edx;
-            xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+            pnx_esp = pnx_sp0_src - 0x10u;
             t7 = (FurnitureLocatedInfo_GetGridFurniture(XI_CAST(unsigned char *, ebx), eax), 0u);
             t8 = (*out_edx);
             eax = t7;

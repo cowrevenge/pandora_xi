@@ -5,14 +5,13 @@
 #include "XiFileManager_XiFileManager_forward_for_album_photo_make_filenames_101c4c90.h"
 #include "diary_entry_read_101cc720.h"
 
-uint32_t diary_do_forward_for_album_photo_make_filenames(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t diary_do_forward_for_album_photo_make_filenames(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[80];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 40;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x8u;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
@@ -35,8 +34,8 @@ uint32_t eax;
     }
 E_101ccc90:
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = (XiFileManager_XiFileManager_forward_for_album_photo_make_filenames(eax, (XI_GLOBAL(uint32_t, 0x10662dccu)), edx), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+    t1 = (XiFileManager_XiFileManager_forward_for_album_photo_make_filenames(eax, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t2 = (*out_edx);
     if ((uint8_t)t1 != 0u)
     {
@@ -54,8 +53,8 @@ L_101cccb4: ;
 E_101cccb4:
     *out_eax = arg1;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t3 = (uint32_t)(uintptr_t)(diary_entry_read(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, 0u, in_ebp, in_ebx, (uint32_t)(uintptr_t)(self), edi, edx, esi, esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+    t3 = (uint32_t)(uintptr_t)(diary_entry_read(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, 0u, in_ebp, in_ebx, edi, esi, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
     t4 = (*out_edx);
     if (t3 != 0u)
     {
@@ -73,8 +72,8 @@ E_101cccc6:
         while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
         *out_eax = eax;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-    t5 = (uint32_t)(uintptr_t)(TextInputFiles_FileMngSubmitPathKind3_wrapper((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, eax, (uint32_t *)(uintptr_t)(out_eax)));
+        pnx_esp = pnx_sp0_src - 0xcu;
+    t5 = (uint32_t)(uintptr_t)(TextInputFiles_FileMngSubmitPathKind3_wrapper((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, eax, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax)));
         t6 = (*out_edx);
         eax = t5;
         edx = t6;

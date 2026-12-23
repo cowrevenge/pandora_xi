@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void KO_MapLocation_fn_10009710(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax);
+void KO_MapLocation_fn_10009710(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx);

@@ -6,13 +6,11 @@
 #include "CTkInputCtrl_fn_101576f0_101576f0.h"
 #include "XiActorHandle_GetActor_10081550.h"
 
-void CTkInputCtrl_FreeNotice(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+void CTkInputCtrl_FreeNotice(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
@@ -49,9 +47,9 @@ L_10157686: ;
             goto L_101576d1;
         }
         *out_edx = in_edx;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-        t1 = CTkInputCtrl_fn_101576f0();
-        t2 = machine_edx;
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+        t1 = CTkInputCtrl_fn_101576f0((pnx_esp - 0x4u));
+        t2 = (*out_edx);
         if ((uint8_t)t1 == 1u)
         {
             eax = t1;
@@ -61,13 +59,13 @@ L_10157686: ;
         edx = t2;
         if (xi_ld8(self + (34)) == 1u) goto L_101576d1;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        t3 = XiActorHandle_GetActor(XI_CAST(unsigned char *, 0x1047d600u), edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edx);
-        t4 = machine_edx;
+        pnx_esp = pnx_sp0_src - 0x10u;
+        t3 = XiActorHandle_GetActor(XI_CAST(unsigned char *, 0x1047d600u), edx, 0u, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+        t4 = (*out_edx);
         *out_edx = t4;
-    t5 = (uint32_t)(uintptr_t)(CKaTarget_GetTargetActor((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), machine_edx, &pnx_callee_edx));
-        t6 = in_ecx;
-        t7 = machine_edx;
+    t5 = (uint32_t)(uintptr_t)(CKaTarget_GetTargetActor((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (*out_edx), (uint32_t *)(uintptr_t)(out_edx)));
+        t6 = (*out_ecx);
+        t7 = (*out_edx);
         if (t3 == 0u)
         {
             eax = t5;
@@ -79,8 +77,8 @@ L_10157686: ;
         edi = t3;
         if (edi == eax) goto L_101576d1;
 L_101576b7: ;
-        xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        CTkInputCtrl_SendKeyEvent(0u, ebx, 0u, eax, &pnx_callee_eax);
+        pnx_esp = pnx_sp0_src - 0x10u;
+        CTkInputCtrl_SendKeyEvent(0u, ebx, 0u, (pnx_esp - 0xcu), &pnx_callee_eax);
         t8 = xi_ld32(self + (92));
         t9 = ((t8 ^ arg1) & 3u) ^ t8;
         xi_st32(self + (92), (uint32_t)(t9));

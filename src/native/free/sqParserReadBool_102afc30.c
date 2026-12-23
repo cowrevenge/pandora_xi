@@ -4,25 +4,24 @@
 #include "sqParserIsDelimiter_102afbc0.h"
 #include "sqScript_TokenEquals_1028a170.h"
 
-uint32_t sqParserReadBool(uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t arg_0x4, uint32_t *out_ecx)
+uint32_t sqParserReadBool(uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_ecx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[76];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 36;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
 /*
       Original stack:
-        [(uint32_t)(uintptr_t)(pnx_sp0 + (0))]      = return address
-        [(uint32_t)(uintptr_t)(pnx_sp0 + (4))]  = stack argument (byte pointer)
+        [(uint32_t)(pnx_sp0_src + (uint32_t)(0))]      = return address
+        [(uint32_t)(pnx_sp0_src + (uint32_t)(4))]  = stack argument (byte pointer)
 
       Prologue:
-        push ecx          ; esp = (uint32_t)(uintptr_t)(pnx_sp0 + (-4)), [esp] = original ecx
+        push ecx          ; esp = (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), [esp] = original ecx
         lea eax, [esp]    ; eax = address of that ecx slot
-        push esi          ; esp = (uint32_t)(uintptr_t)(pnx_sp0 + (-8))
-        push eax          ; esp = (uint32_t)(uintptr_t)(pnx_sp0 + (-12)), [esp] = address of ecx slot
+        push esi          ; esp = (uint32_t)(pnx_sp0_src + (uint32_t)(-8))
+        push eax          ; esp = (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), [esp] = address of ecx slot
         call FUN_102afbc0 ; param_1 = address of ecx slot
-        add esp, 4        ; esp = (uint32_t)(uintptr_t)(pnx_sp0 + (-8))
+        add esp, 4        ; esp = (uint32_t)(pnx_sp0_src + (uint32_t)(-8))
 
       The callee may write through the pointer to the ecx slot.  Later:
         mov esi, [esp + 4]  ; reads that same slot.
@@ -37,15 +36,15 @@ uint32_t sqParserReadBool(uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t arg
     xi_st32(pnx_sp0 + (-4), (uint32_t)((*out_ecx)));
 
     /*
-      Before call 0x102afbc0, original esp is (uint32_t)(uintptr_t)(pnx_sp0 + (-12)).
+      Before call 0x102afbc0, original esp is (uint32_t)(pnx_sp0_src + (uint32_t)(-12)).
       cow_cdecl will push the one argument itself, so start it at the
       original pre-push esp.
     */
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    const uint32_t first = sqParserIsDelimiter((uint32_t)(uintptr_t)(ecx_slot), 0u, &pnx_callee_eax);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    const uint32_t first = sqParserIsDelimiter((uint32_t)(uintptr_t)(ecx_slot), 0u, (pnx_esp - 0x8u), &pnx_callee_eax);
 
     /* Original: add esp, 4 after the call. */
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    pnx_esp = pnx_sp0_src - 0x8u;
 
     /* test al, al / je 0x102afca7 */
     if ((first & 0xFFu) == 0u)
@@ -67,9 +66,9 @@ uint32_t sqParserReadBool(uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t arg
       In cdecl source order: first argument is esi, second is the string.
     */
 
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    uint32_t r = sqScript_TokenEquals(XI_CAST(unsigned char *, esi), 0x103bd9e0u, 0u, 0u, 0u, esi, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx);
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    pnx_esp = pnx_sp0_src - 0x8u;
+    uint32_t r = sqScript_TokenEquals(XI_CAST(unsigned char *, esi), 0x103bd9e0u, 0u, 0u, 0u, (pnx_esp - 0xcu), esi, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx);
+    pnx_esp = pnx_sp0_src - 0x8u;
 
     if (r == 0u)
     {
@@ -86,9 +85,9 @@ uint32_t sqParserReadBool(uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t arg
         return first | 0xFFu;
     }
 
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    r = sqScript_TokenEquals(XI_CAST(unsigned char *, esi), 0x10353b90u, 0u, 0u, 0u, esi, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx);
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    pnx_esp = pnx_sp0_src - 0x8u;
+    r = sqScript_TokenEquals(XI_CAST(unsigned char *, esi), 0x10353b90u, 0u, 0u, 0u, (pnx_esp - 0xcu), esi, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx);
+    pnx_esp = pnx_sp0_src - 0x8u;
 
     if (r == 0u)
     {
@@ -96,9 +95,9 @@ uint32_t sqParserReadBool(uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t arg
         return first | 0xFFu;
     }
 
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    r = sqScript_TokenEquals(XI_CAST(unsigned char *, esi), 0x103bd9e8u, 0u, 0u, 0u, esi, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx);
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    pnx_esp = pnx_sp0_src - 0x8u;
+    r = sqScript_TokenEquals(XI_CAST(unsigned char *, esi), 0x103bd9e8u, 0u, 0u, 0u, (pnx_esp - 0xcu), esi, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx);
+    pnx_esp = pnx_sp0_src - 0x8u;
 
     if (r == 0u)
     {
@@ -115,9 +114,9 @@ uint32_t sqParserReadBool(uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t arg
         return first | 0xFFu;
     }
 
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    r = sqScript_TokenEquals(XI_CAST(unsigned char *, esi), 0x10354010u, 0u, 0u, 0u, esi, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx);
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    pnx_esp = pnx_sp0_src - 0x8u;
+    r = sqScript_TokenEquals(XI_CAST(unsigned char *, esi), 0x10354010u, 0u, 0u, 0u, (pnx_esp - 0xcu), esi, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx);
+    pnx_esp = pnx_sp0_src - 0x8u;
 
     if (r != 0u)
     {

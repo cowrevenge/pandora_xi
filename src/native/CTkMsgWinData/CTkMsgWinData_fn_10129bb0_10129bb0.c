@@ -6,13 +6,11 @@
 #include "config_get_value_10193850.h"
 #include "menu_windowps_fn_10193a10_10193a10.h"
 
-uint32_t CTkMsgWinData_fn_10129bb0(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CTkMsgWinData_fn_10129bb0(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[100];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 60;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x1cu;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -33,9 +31,9 @@ uint32_t eax;
 ;
     xi_st32(pnx_sp0 + (-12), (uint32_t)(in_esi));
     xi_st32(pnx_sp0 + (-16), (uint32_t)(arg1));
-    xi_st32(pnx_sp0 + (-32), xi_ld32(pnx_sp0 + (-12)));
-    t1 = CTkMsgWinData_fn_10129cd0(arg1, in_edx, &pnx_callee_edx);
-    t2 = machine_edx;
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x20u);
+    t1 = CTkMsgWinData_fn_10129cd0(arg1, in_edx, (uint32_t *)(uintptr_t)(out_edx));
+    t2 = (*out_edx);
     if (t1 == 0u)
     {
         eax = t1;
@@ -48,10 +46,10 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-16), (uint32_t)(t3));
     *out_ecx = t3;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
+    pnx_esp = pnx_sp0_src - 0xcu;
     t4 = (GetTextColorNo(t3, &pnx_callee_eax), 0u);
-    t5 = in_ecx;
-    t6 = machine_edx;
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
     if ((int32_t)t4 >= 0)
     {
         eax = t4;
@@ -68,23 +66,23 @@ L_10129be9: ;
     xi_st32(pnx_sp0 + (-16), (uint32_t)(arg3));
     *out_ecx = ecx;
     *out_edx = arg3;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t7 = (config_get_value(arg3, eax, in_ecx, machine_edx, &pnx_callee_eax), 0u);
-    t8 = in_ecx;
-    t9 = machine_edx;
+    pnx_esp = pnx_sp0_src - 0xcu;
+    t7 = (config_get_value(arg3, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t8 = (*out_ecx);
+    t9 = (*out_edx);
     xi_st32(pnx_sp0 + (-8), (uint32_t)(t7));
     xi_st32(pnx_sp0 + (-20), (uint32_t)(arg4));
     *out_edx = t9;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
-    t10 = (config_get_value(arg4, arg4, in_ecx, machine_edx, &pnx_callee_eax), 0u);
-    t11 = machine_edx;
+    pnx_esp = pnx_sp0_src - 0xcu;
+    t10 = (config_get_value(arg4, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t11 = (*out_edx);
     xi_st32(pnx_sp0 + (-4), (uint32_t)(t10));
-    xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))));
+    xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(esi));
     *out_edx = t11;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-20)));
-    t12 = menu_windowps_fn_10193a10(esi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), &pnx_callee_edx);
-    t13 = machine_edx;
+    pnx_esp = pnx_sp0_src - 0x10u;
+    t12 = menu_windowps_fn_10193a10(esi, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), (uint32_t *)(uintptr_t)(out_edx));
+    t13 = (*out_edx);
     *out_esi = xi_ld32(pnx_sp0 + (-12));
     *out_edx = t13;
     return (t12 & 0xffffff00u) | (uint8_t)t12 != 0u;

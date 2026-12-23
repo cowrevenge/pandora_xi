@@ -2,11 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "ZoneMap_BuildPerspective_10182490.h"
 
-void ZoneMap_BuildPerspective(uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, float arg_0x8, float arg_0xc, float arg_0x10, float arg_0x14, float arg_0x18, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+void ZoneMap_BuildPerspective(uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, float arg_0x8, float arg_0xc, float arg_0x10, float arg_0x14, float arg_0x18, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-    unsigned char pnx_frame[284];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 244;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 double d1;
     double d16;
     double d2;
@@ -83,9 +81,9 @@ double d1;
     ebp = 0u;
 L_101825ea: ;
     xi_st32(pnx_sp0 + (-196), (uint32_t)(4u));
-    ebx = ebp + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-192));
-    esi = ebp + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64));
-    edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128));
+    ebx = ebp + (uint32_t)(pnx_sp0_src + (uint32_t)(-192));
+    esi = ebp + (uint32_t)(pnx_sp0_src + (uint32_t)(-64));
+    edi = (uint32_t)(pnx_sp0_src + (uint32_t)(-128));
     loc_c4 = 4u;
 L_10182601: ;
     d6 = (double)(XI_GLOBAL(float, 0x103295d8u));

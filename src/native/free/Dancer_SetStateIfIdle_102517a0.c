@@ -3,11 +3,10 @@
 #include "Dancer_SetStateIfIdle_102517a0.h"
 #include "StAvatarSetHairShader_10250780.h"
 
-void Dancer_SetStateIfIdle(unsigned char *self, uint32_t arg1, uint32_t in_edx)
+void Dancer_SetStateIfIdle(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t edx;
     uint32_t t1;
     if (xi_ld32(self + (28)) < 2u)
@@ -17,8 +16,8 @@ uint32_t edx;
         if ((t1 & 4u) != 0u)
         {
             edx = (in_edx & 0xffffff00u) | t1;
-            xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-            StAvatarSetHairShader(0x10669158u, arg1);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+            StAvatarSetHairShader(0x10669158u, arg1, 0u, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu));
         }
     }
     return;

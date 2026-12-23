@@ -3,8 +3,9 @@
 #include "send_0x077_group_change2_wrapper_10205350.h"
 #include "send_0x077_group_change2_100e9420.h"
 
-void send_0x077_group_change2_wrapper(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void send_0x077_group_change2_wrapper(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -13,7 +14,7 @@ void send_0x077_group_change2_wrapper(uint32_t param_1, uint32_t param_2, uint32
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if (param_2 != 0) {
-        send_0x077_group_change2(XI_CAST(unsigned char *, (*out_ecx)), 0u, in_eax, 4u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        send_0x077_group_change2(XI_CAST(unsigned char *, (*out_ecx)), 0u, in_eax, 4u, 0u, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       }
       return;
 /* COW_LIFTED END */

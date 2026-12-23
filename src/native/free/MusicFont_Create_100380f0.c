@@ -7,13 +7,11 @@
 #include "YmTask_fn_100748f0_100748f0.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
-void MusicFont_Create(uint32_t arg1, uint32_t arg3, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void MusicFont_Create(uint32_t arg1, uint32_t arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[96];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 56;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x18u;
 double d11;
     double d17;
     uint32_t eax;
@@ -53,12 +51,12 @@ double d11;
     xi_st32(pnx_sp0 + (-12), (uint32_t)(4u));
     xi_st32(pnx_sp0 + (-16), (uint32_t)(0x40u));
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (-28), xi_ld32(pnx_sp0 + (-8)));
-    t1 = pnx_gcall(0x10028fd0u, 0x0u, 0u, 0u, 0u, 2u, 0x40u, 4u);
-    t2 = machine_edx;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
-    t3 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t1), t2, &pnx_callee_edx), 0u);
-    t4 = machine_edx;
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x1cu);
+    t1 = pnx_gcall_at(pnx_esp, 0x10028fd0u, 0x0u, 0u, 0u, 0u, 2u, 0x40u, 4u);
+    t2 = (*out_edx);
+    pnx_esp = pnx_sp0_src - 0x8u;
+    t3 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t1), t2, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t4 = (*out_edx);
     XI_GLOBAL(uint8_t, 0x1047d13cu) = (uint8_t)(1u);
 ;
     if (t1 == 0u)
@@ -74,8 +72,8 @@ double d11;
     esi = t1;
     xi_st32(pnx_sp0 + (-8), (uint32_t)(in_ebx));
     xi_st32(pnx_sp0 + (-12), (uint32_t)(in_edi));
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
-    CMoTask_Constructor(XI_CAST(unsigned char *, esi), eax, edx, edx, &pnx_callee_eax, &pnx_callee_edx);
+    pnx_esp = pnx_sp0_src - 0x4u;
+    CMoTask_Constructor(XI_CAST(unsigned char *, esi), eax, edx, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
     xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(0x1032a9bcu));
     t5 = (XI_GLOBAL(uint32_t, 0x1047d128u));
     XI_GLOBAL(uint32_t, 0x10463938u) = (uint32_t)(esi);
@@ -83,12 +81,12 @@ double d11;
     t6 = ((arg1 & 0xff00u) | arg1 << 0x10u) << 8u | (uint8_t)(arg1 >> 0x10u) << 8u | arg1 >> 0x18u;
     xi_st32(pnx_sp0 + (-16), (uint32_t)(t6));
     xi_st32(pnx_sp0 + (-20), (uint32_t)(0x3du));
-    xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4))));
+    xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
     *out_edx = t6;
     t7 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t5) + (262152))) + (0));
-    t8 = SqsSePlay(XI_CAST(unsigned char *, t7), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)), 0x3du, t6, edx, &pnx_callee_edx);
-    t9 = in_ecx;
-    t10 = machine_edx;
+    t8 = SqsSePlay(XI_CAST(unsigned char *, t7), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 0x3du, t6, 0u, ebx, edi, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+    t9 = (*out_ecx);
+    t10 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, t8) + (0)) == 0u)
     {
         eax = xi_ld32(XI_PTR(unsigned char *, t8) + (0));
@@ -104,15 +102,15 @@ double d11;
     *out_edx = edx;
     d11 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)(XI_GLOBAL(uint32_t, 0x10351710u)) * (double)arg_0x8) * (double)(XI_GLOBAL(float, 0x1032a34cu)));
     xi_fpush(pnx_st, pnx_top, d11);
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t12 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
-    t13 = machine_edx;
+    pnx_esp = pnx_sp0_src - 0xcu;
+    t12 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
+    t13 = (*out_edx);
     xi_st32(pnx_sp0 + (-16), (uint32_t)(t12));
     xi_st32(pnx_sp0 + (-20), (uint32_t)(0x40u));
     *out_edx = t13;
-    t14 = SoundVolume_SetVolumeScalar(XI_CAST(unsigned char *, edi), 0x40u, t12, 0x40u, &pnx_callee_edx);
-    t15 = in_ecx;
-    t16 = machine_edx;
+    t14 = SoundVolume_SetVolumeScalar(XI_CAST(unsigned char *, edi), 0x40u, t12, 0x40u, (uint32_t *)(uintptr_t)(out_edx));
+    t15 = (*out_ecx);
+    t16 = (*out_edx);
     d17 = xi_fpop(pnx_st, pnx_top);
     t18 = xi_ld32(pnx_sp0 + (-12));
     xi_st32(XI_PTR(unsigned char *, esi) + (56), (uint32_t)(t14));

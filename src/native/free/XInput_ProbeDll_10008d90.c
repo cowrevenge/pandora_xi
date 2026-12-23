@@ -2,11 +2,10 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XInput_ProbeDll_10008d90.h"
 
-uint32_t XInput_ProbeDll(unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t XInput_ProbeDll(unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 unsigned af;
     unsigned cf;
     uint32_t eax;
@@ -69,10 +68,10 @@ L_10008db0: ;
     xi_st8(XI_PTR(unsigned char *, edi) + (13), (uint8_t)((uint8_t)t6));
     *out_eax = t4;
     *out_edx = (t3 & 0xffffff00u) | t6;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t7 = (uint32_t)(uintptr_t)(pnx_gcall((uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x10329134u))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((t2 & 0xffff0000u) | t5), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xca0u))));
-    t8 = in_ecx;
-    t9 = in_edx;
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t7 = (uint32_t)(uintptr_t)(pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x10329134u))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((t2 & 0xffff0000u) | t5), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xca0u))));
+    t8 = (*out_ecx);
+    t9 = (*out_edx);
     if (t7 == 0u)
     {
         eax = t7;
@@ -82,8 +81,8 @@ L_10008db0: ;
     ecx = t8;
     edx = t9;
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-4)));
-    t10 = pnx_gcall((uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x10329130u))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(eax));
+    pnx_esp = pnx_sp0_src - 0xcu;
+    t10 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x10329130u))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(eax));
     return (t10 & 0xffffff00u) | 1u;
 L_10008e09: ;
     return eax & 0xffffff00u;

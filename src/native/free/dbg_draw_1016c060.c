@@ -2,11 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "dbg_draw_1016c060.h"
 
-void dbg_draw(uint32_t arg1, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+void dbg_draw(uint32_t arg1, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-    unsigned char pnx_frame[156];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 116;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 double d14;
     double d2;
     uint32_t eax;
@@ -41,11 +39,11 @@ double d14;
     xi_st32(pnx_sp0 + (-76), (uint32_t)(in_ebp));
     xi_st32(pnx_sp0 + (-80), (uint32_t)(in_esi));
     xi_st32(pnx_sp0 + (-84), (uint32_t)(in_edi));
-    t1 = arg_0x8 - ((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64)));
+    t1 = arg_0x8 - ((uint32_t)(pnx_sp0_src + (uint32_t)(-64)));
     xi_st32(pnx_sp0 + (-68), (uint32_t)(t1));
     arg_0x8 = (uint32_t)(4u);
     ebx = t1;
-    esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64));
+    esi = (uint32_t)(pnx_sp0_src + (uint32_t)(-64));
     loc_44 = t1;
 L_1016c087: ;
     ebx = ebx + esi;

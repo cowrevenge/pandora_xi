@@ -3,11 +3,10 @@
 #include "CBaseVideoRenderer_ShouldDrawSampleNow_102603b0.h"
 #include "CBaseVideoRenderer_PreparePerformanceData_1025ff70.h"
 
-uint32_t CBaseVideoRenderer_ShouldDrawSampleNow(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CBaseVideoRenderer_ShouldDrawSampleNow(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[132];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 92;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x3cu;
 uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
@@ -194,10 +193,10 @@ E_102603f5:
     t6 = xi_ld32(XI_PTR(unsigned char *, edi) + (4));
     t7 = xi_ld32(self + (24));
     xi_st32(self + (284), (uint32_t)(t6));
-    xi_st32(pnx_sp0 + (-48), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
+    xi_st32(pnx_sp0 + (-48), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
     xi_st32(pnx_sp0 + (-52), (uint32_t)(t7));
-    xi_st32(pnx_sp0 + (-64), xi_ld32(pnx_sp0 + (-44)));
-    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t7) + (0))) + (12))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0 + (-16))), (uint32_t)(uintptr_t)(t7), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0 + (-16))));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2cu);
+    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t7) + (0))) + (12))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))), (uint32_t)(uintptr_t)(t7), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
     t8 = xi_ld32(pnx_sp0 + (-16)) - xi_ld32(self + (32));
     t9 = xi_ld32(pnx_sp0 + (-12)) - xi_ld32(self + (36)) - (xi_ld32(pnx_sp0 + (-16)) < xi_ld32(self + (32)));
     xi_st32(pnx_sp0 + (-16), (uint32_t)(t8));
@@ -238,8 +237,8 @@ E_1026046e:
     xi_st32(pnx_sp0 + (-60), (uint32_t)(t11));
     *out_eax = arg_0x8;
     t12 = arg_0x8;
-    xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
-    t13 = (uint32_t)(uintptr_t)(pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t12) + (192))), 0x10u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(t11), (uint32_t)(uintptr_t)(t10), (uint32_t)(uintptr_t)(edx), (uint32_t)(uintptr_t)(ebp)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2cu);
+    t13 = (uint32_t)(uintptr_t)(pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t12) + (192))), 0x10u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(t11), (uint32_t)(uintptr_t)(t10), (uint32_t)(uintptr_t)(edx), (uint32_t)(uintptr_t)(ebp)));
     t14 = -(t13 != 0u) + 1u;
     xi_st32(self + (236), (uint32_t)(t14));
     t15 = xi_ld32(XI_PTR(unsigned char *, ebx) + (0)) - xi_ld32(XI_PTR(unsigned char *, edi) + (0));
@@ -271,8 +270,8 @@ E_102604dc:
     t17 = arg_0x4;
     xi_st32(pnx_sp0 + (-48), (uint32_t)(t17));
     *out_eax = t17;
-    xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
-    t18 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t17) + (0))) + (60))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t17) + (0))), (uint32_t)(uintptr_t)(t17));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2cu);
+    t18 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t17) + (0))) + (60))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t17) + (0))), (uint32_t)(uintptr_t)(t17));
     if (t18 == 0u) goto L_102604f7;
 L_102604ea: ;
 E_102604ea:
@@ -459,7 +458,7 @@ E_1026067a:
     t27 = (uint32_t)((int32_t)(loc_8 + t26 * 3u + ((uint32_t)((int32_t)(loc_8 + t26 * 3u) >> 0x1fu) & 3u)) >> 2u);
     xi_st32(self + (268), (uint32_t)(t27));
     *out_edx = (uint32_t)((int32_t)(loc_8 + t26 * 3u) >> 0x1fu) & 3u;
-    xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2cu);
     (CBaseVideoRenderer_PreparePerformanceData((uint32_t *)(uintptr_t)(uintptr_t)(self), ebp, loc_8), 0u);
     t28 = (*out_edx);
     t29 = xi_ld32(pnx_sp0 + (-16));
@@ -589,7 +588,7 @@ E_102607f2:
     xi_st32(pnx_sp0 + (-48), (uint32_t)(t43));
     xi_st32(pnx_sp0 + (-52), (uint32_t)(eax));
     *out_edx = t43;
-    xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2cu);
     (CBaseVideoRenderer_PreparePerformanceData((uint32_t *)(uintptr_t)(uintptr_t)(self), eax, t43), 0u);
     t44 = (*out_edx);
     *out_ebx = xi_ld32(pnx_sp0 + (-32));

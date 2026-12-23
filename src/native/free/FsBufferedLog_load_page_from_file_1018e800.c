@@ -3,13 +3,15 @@
 #include "FsBufferedLog_load_page_from_file_1018e800.h"
 #include "Allocator_Generic_10311bfb.h"
 #include "FsLogPage_InitPage_1018e0a0.h"
+#include "FsLogPage_load_1018e1d0.h"
 
-uint32_t FsBufferedLog_load_page_from_file(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t FsBufferedLog_load_page_from_file(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[352];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 312;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x118u;
 uint32_t eax;
     uint32_t edx;
     uint32_t t1;
@@ -33,17 +35,17 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-268), (uint32_t)(t2));
     t3 = xi_ld32(self + (92));
     xi_st32(pnx_sp0 + (-272), (uint32_t)(t3));
-    xi_st32(pnx_sp0 + (-276), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256))));
+    xi_st32(pnx_sp0 + (-276), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-256))));
     *out_ecx = 0x14u;
     *out_edx = t3;
-    xi_st32(pnx_sp0 + (-284), xi_ld32(pnx_sp0 + (-264)));
-    pnx_gcall(0x1018e170u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0 + (-256))), (uint32_t)(uintptr_t)(t3), (uint32_t)(uintptr_t)(t2));
-    t4 = in_ecx;
-    t5 = in_edx;
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x11cu);
+    pnx_gcall_at(pnx_esp, 0x1018e170u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-256))), (uint32_t)(uintptr_t)(t3), (uint32_t)(uintptr_t)(t2));
+    t4 = (*out_ecx);
+    t5 = (*out_edx);
     xi_st32(pnx_sp0 + (-280), (uint32_t)(0xe0u));
-    xi_st32(pnx_sp0 + (264), xi_ld32(pnx_sp0 + (-268)));
-    t6 = Allocator_Generic(0xe0u, in_eax, t5, &pnx_callee_edx);
-    t7 = in_edx;
+    pnx_esp = pnx_sp0_src - 0x108u;
+    t6 = Allocator_Generic(0xe0u, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+    t7 = (*out_edx);
     if (t6 == 0u)
     {
         eax = 0u;
@@ -55,16 +57,16 @@ uint32_t eax;
         t8 = xi_ld32(self + (92));
         xi_st32(pnx_sp0 + (-268), (uint32_t)(t8));
         *out_eax = eax;
-        xi_st32(pnx_sp0 + (268), xi_ld32(pnx_sp0 + (-264)));
+        pnx_esp = pnx_sp0_src - 0x10cu;
         t9 = (FsLogPage_InitPage(XI_CAST(uint32_t *, eax), t8), 0u);
         eax = t9;
     }
-    xi_st32(pnx_sp0 + (-268), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256))));
+    xi_st32(pnx_sp0 + (-268), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-256))));
     xi_st32(XI_PTRP(unsigned char *, arg1 * 4u + (uint32_t)(uintptr_t)(self) + 4u), (uint32_t)(eax));
-    *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256));
-    xi_st32(pnx_sp0 + (264), xi_ld32(pnx_sp0 + (-264)));
-    t10 = pnx_gcall(0x1018e1d0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256))));
-    t11 = in_edx;
+    *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-256));
+    pnx_esp = pnx_sp0_src - 0x108u;
+    t10 = FsLogPage_load(0u, XI_CAST(unsigned char *, eax), (uint32_t)(pnx_sp0_src + (uint32_t)(-256)), in_df, in_ebx, in_edi, edx, in_esi, in_ebx, in_edi, in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t11 = (*out_edx);
     t12 = ((int32_t)t10 >= 0) * 2u - 1u;
     *out_esi = xi_ld32(pnx_sp0 + (-260));
     *out_edi = xi_ld32(pnx_sp0 + (-264));

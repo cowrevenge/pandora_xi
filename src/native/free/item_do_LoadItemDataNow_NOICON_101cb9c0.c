@@ -4,14 +4,14 @@
 #include "CTkItemData_LoadItemDataNow_NOICON_1015bc40.h"
 #include "CTkItemInfo_OnDrawPrimitive_step_Draw_shared_step_101cb990.h"
 
-uint32_t item_do_LoadItemDataNow_NOICON(uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_edx, uint32_t *out_edx)
+uint32_t item_do_LoadItemDataNow_NOICON(uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -31,8 +31,8 @@ uint32_t eax;
     ecx = (XI_GLOBAL(uint32_t, 0x104dfd98u));
     t1 = xi_ld16(XI_PTR(unsigned char *, arg1 * 0x2cu + ecx + 0x9868u));
     *out_edx = arg1 * 5u;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t2 = CTkItemData_LoadItemDataNow_NOICON(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10621808u))), t1, eax, (XI_GLOBAL(uint32_t, 0x10621808u)), in_edi, edx, esi, in_edi, edx, &pnx_callee_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t2 = CTkItemData_LoadItemDataNow_NOICON(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10621808u))), t1, in_edi, edx, esi, in_edi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t3 = (*out_edx);
     if (t2 != 0u)
     {
@@ -52,7 +52,7 @@ L_101cba00: ;
     t4 = xi_ld16(XI_PTR(unsigned char *, eax) + (4));
     t5 = (eax & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, esi) + (0));
     *out_edx = t4;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+    pnx_esp = pnx_sp0_src - 0x4u;
     t6 = CTkItemInfo_OnDrawPrimitive_step_Draw_shared_step(t5, t4, esi + 0x10u, arg2);
     t7 = (*out_edx);
     *out_edx = t7;

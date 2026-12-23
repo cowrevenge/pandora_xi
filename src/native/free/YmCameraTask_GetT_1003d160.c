@@ -6,11 +6,10 @@
 #include "Smooth_1003d0b0.h"
 #include "SqsSePlay_10072290.h"
 
-uint32_t YmCameraTask_GetT(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_esi, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t YmCameraTask_GetT(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_esi, uint32_t pnx_sp0_src, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[92];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 52;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x14u;
 double d1;
     double d4;
     double d5;
@@ -58,8 +57,8 @@ E_1003d16e:
 E_1003d173:
     xi_st32(pnx_sp0 + (-12), (uint32_t)(eax));
     xi_st32(pnx_sp0 + (-16), (uint32_t)(arg1));
-    xi_st32(pnx_sp0 + (-24), xi_ld32(pnx_sp0 + (-8)));
-    Smooth(arg1, eax, arg1, pnx_st, pnx_top, 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+    Smooth(arg1, eax, (pnx_esp - 0xcu), arg1, pnx_st, pnx_top, 0u);
     d1 = xi_fpop(pnx_st, pnx_top);
     *out_esi = in_esi;
     xi_fpush(pnx_st, pnx_top, d1);
@@ -75,11 +74,11 @@ E_1003d186:
 E_1003d18d:
         xi_st32(pnx_sp0 + (-12), (uint32_t)(eax));
         xi_st32(pnx_sp0 + (-16), (uint32_t)(0x19u));
-        xi_st32(pnx_sp0 + (-20), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4))));
+        xi_st32(pnx_sp0 + (-20), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-4))));
         *out_eax = eax;
-        *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4));
-        xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        t2 = SqsSePlay(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)), 0x19u, eax, edx, (uint32_t *)(uintptr_t)(out_edx));
+        *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-4));
+    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+        t2 = SqsSePlay(XI_CAST(unsigned char *, ecx), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), 0x19u, eax, 0u, 0u, 0u, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
         t3 = (*out_edx);
         xi_st32(XI_PTR(unsigned char *, xi_ld32(self + (116))) + (120), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (0))));
         edx = t3;
@@ -102,8 +101,8 @@ E_1003d1be:
     if (esi == 0u) goto L_1003d1d3;
 E_1003d1c2:
     xi_st32(pnx_sp0 + (-12), (uint32_t)(arg1));
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    ElemCurve_EvaluateEaseInOut(0u, XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (0))), arg1, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0))), (*out_edx), in_fswx, eax, arg1, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+    ElemCurve_EvaluateEaseInOut(0u, XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (0))), arg1, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0))), in_fswx, eax, (pnx_esp - 0x8u), arg1, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx));
     d4 = xi_fpop(pnx_st, pnx_top);
     *out_esi = in_esi;
     xi_fpush(pnx_st, pnx_top, d4);
@@ -111,8 +110,8 @@ E_1003d1c2:
 L_1003d1d3: ;
 E_1003d1d3:
     xi_st32(pnx_sp0 + (-12), (uint32_t)(arg1));
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    ElemCurve_EvaluateEaseInOut(0u, XI_CAST(unsigned char *, 0u), arg1, 0u, (*out_edx), in_fswx, eax, arg1, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+    ElemCurve_EvaluateEaseInOut(0u, XI_CAST(unsigned char *, 0u), arg1, 0u, in_fswx, eax, (pnx_esp - 0x8u), arg1, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx));
     d5 = xi_fpop(pnx_st, pnx_top);
     *out_esi = in_esi;
     xi_fpush(pnx_st, pnx_top, d5);
@@ -122,8 +121,8 @@ E_1003d1e4:
     if (esi == 0u) goto L_1003d1f9;
 E_1003d1e8:
     xi_st32(pnx_sp0 + (-12), (uint32_t)(arg1));
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    ElemCurve_Evaluate(0u, XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (0))), arg1, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0))), (*out_edx), in_fswx, arg1, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+    ElemCurve_Evaluate(0u, XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (0))), arg1, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0))), in_fswx, (pnx_esp - 0x8u), arg1, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx));
     d6 = xi_fpop(pnx_st, pnx_top);
     *out_esi = in_esi;
     xi_fpush(pnx_st, pnx_top, d6);
@@ -131,8 +130,8 @@ E_1003d1e8:
 L_1003d1f9: ;
 E_1003d1f9:
     xi_st32(pnx_sp0 + (-12), (uint32_t)(arg1));
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    ElemCurve_Evaluate(0u, XI_CAST(unsigned char *, 0u), arg1, 0u, (*out_edx), in_fswx, arg1, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+    ElemCurve_Evaluate(0u, XI_CAST(unsigned char *, 0u), arg1, 0u, in_fswx, (pnx_esp - 0x8u), arg1, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx));
     d7 = xi_fpop(pnx_st, pnx_top);
     *out_esi = in_esi;
     xi_fpush(pnx_st, pnx_top, d7);

@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "WeatherRes_IsTimeKeyName_10189bd0.h"
 
-void WeatherRes_IsTimeKeyName(uint32_t param_1, uint32_t in_eax, uint32_t *out_eax)
+void WeatherRes_IsTimeKeyName(uint32_t param_1, uint32_t *out_eax)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
@@ -39,7 +39,7 @@ void WeatherRes_IsTimeKeyName(uint32_t param_1, uint32_t in_eax, uint32_t *out_e
           if (0x31 < (uVar1 & 0xff)) {
             bVar4 = 0;
           }
-          *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(bVar4) & 0xffu)); return;
+          *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(bVar4) & 0xffu)); return;
         }
       }
       bVar4 = 0;

@@ -3,8 +3,9 @@
 #include "sqVtxAllocateField_wrapper_102a9f90.h"
 #include "sqVtxAllocateField_102a99a0.h"
 
-void sqVtxAllocateField_wrapper(uint32_t *param_1, uint32_t in_eax, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
+void sqVtxAllocateField_wrapper(uint32_t *param_1, uint32_t in_eax, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -13,7 +14,7 @@ void sqVtxAllocateField_wrapper(uint32_t *param_1, uint32_t in_eax, uint32_t in_
     int iVar1;
     int iVar2;
     if ((*(uint32_t *)((char *)(param_1) + 92u)) == 0) {
-        (sqVtxAllocateField(in_esi, 2u, 2u, in_eax, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        (sqVtxAllocateField(in_esi, 2u, 2u, in_eax, 0u, (pnx_esp - 0x10u), &pnx_callee_ecx, &pnx_callee_edx), 0u);
       }
     iVar1 = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 92u)));
       iVar2 = 0;

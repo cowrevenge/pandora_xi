@@ -5,12 +5,11 @@
 #include "YkMyroom_do_grid_draw_outline_101cf410.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
-void YkMyroom_LinkFurnitures_step_CanHang_inner_step(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg3, uint32_t in_ebx, uint32_t in_edx, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
+void YkMyroom_LinkFurnitures_step_CanHang_inner_step(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg3, uint32_t in_ebx, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 double d4;
     double d8;
     uint32_t eax;
@@ -33,7 +32,7 @@ double d4;
     *out_eax = arg1;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t1 = (YkFurniture_SetPosInt_compute_helper(arg1, &pnx_callee_eax), 0u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
@@ -68,8 +67,8 @@ double d4;
     *out_ebx = ebx;
     *out_eax = t10;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t11 = (YkMyroom_do_grid_draw_outline(ebx, ebp, arg4, t10, 0u, 0u, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    pnx_esp = pnx_sp0_src - 0x10u;
+    t11 = (YkMyroom_do_grid_draw_outline(ebx, ebp, arg4, t10, 0u, (pnx_esp - 0x18u), 0u, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t12 = (*out_edx);
     if (arg4 != 0x808080ffu)
     {
@@ -82,8 +81,8 @@ double d4;
         t13 = arg_0x8;
         *out_ebx = ebx;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        (YkMyroom_do_grid_draw_outline(ebx, ebp, arg4, t13, 0x3d4ccccdu, 0x3d4ccccdu, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        pnx_esp = pnx_sp0_src - 0x10u;
+        (YkMyroom_do_grid_draw_outline(ebx, ebp, arg4, t13, 0x3d4ccccdu, (pnx_esp - 0x18u), 0x3d4ccccdu, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t14 = (*out_edx);
         edx = t14;
     }

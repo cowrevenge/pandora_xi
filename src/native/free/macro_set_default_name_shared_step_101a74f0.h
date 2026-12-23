@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void macro_set_default_name_shared_step(uint32_t arg1, uint32_t in_ebx, uint32_t in_edx, uint32_t arg_0x8);
+void macro_set_default_name_shared_step(uint32_t arg1, uint32_t in_ebx, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x8);

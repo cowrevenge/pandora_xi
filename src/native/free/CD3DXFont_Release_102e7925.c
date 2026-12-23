@@ -3,8 +3,9 @@
 #include "CD3DXFont_Release_102e7925.h"
 #include "CD3DXFont_scalar_deleting_dtor_102da74b.h"
 
-uint32_t CD3DXFont_Release(unsigned char *self, uint32_t eax, uint32_t ecx, uint32_t *out_eax, uint32_t *out_ecx)
+uint32_t CD3DXFont_Release(unsigned char *self, uint32_t eax, uint32_t ecx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_esi = 0u;
     uint32_t addr = 0u;
@@ -25,7 +26,7 @@ addr = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) +
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_eax = 0u;
 
-    CD3DXFont_scalar_deleting_dtor((unsigned char *)(uintptr_t)(uintptr_t)(self), 1u, 0u, 0u, 0u, 1u, &pnx_callee_ecx, &pnx_callee_esi);
+    CD3DXFont_scalar_deleting_dtor((unsigned char *)(uintptr_t)(uintptr_t)(self), 1u, 0u, 0u, 0u, (pnx_esp - 0x8u), 1u, &pnx_callee_ecx, &pnx_callee_esi);
 
     /* xor eax, eax */
     return 0u;

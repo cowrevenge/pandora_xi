@@ -3,11 +3,11 @@
 #include "YmGenerater_fn_10053860_10053860.h"
 #include "YmResource_fn_10071050_10071050.h"
 
-void YmGenerater_fn_10053860(struct YmGenerater *self, uint32_t in_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edx)
+void YmGenerater_fn_10053860(struct YmGenerater *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    uint32_t pnx_callee_ecx = 0u;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t edx;
     uint32_t t1;
@@ -32,8 +32,8 @@ L_1005386e: ;
     arg_0x4 = (uint32_t)(t1);
     *out_eax = eax;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (-4), xi_ld32(pnx_sp0 + (0)));
-    t2 = (YmResource_fn_10071050(eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)), 0u, edx, 0u), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x4u);
+    t2 = (YmResource_fn_10071050(eax, 0u, 0u, (pnx_esp - 0x4u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t3 = (*out_edx);
     eax = t2;
     edx = t3;

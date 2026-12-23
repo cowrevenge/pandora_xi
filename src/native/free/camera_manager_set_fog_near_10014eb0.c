@@ -2,11 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "camera_manager_set_fog_near_10014eb0.h"
 
-uint32_t camera_manager_set_fog_near(float arg_0x4)
+uint32_t camera_manager_set_fog_near(uint32_t pnx_sp0_src, float arg_0x4)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 double d2;
     uint32_t t1;
     t1 = (XI_GLOBAL(uint32_t, 0x104568fcu));

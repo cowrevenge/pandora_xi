@@ -4,12 +4,11 @@
 #include "SqObject_Release_10285760.h"
 #include "sqParserProcessFile_wrapper_102a1d80.h"
 
-uint32_t sqmdIOLoadByFormat_step_sqmdModelNew(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t sqmdIOLoadByFormat_step_sqmdModelNew(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[84];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 44;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0xcu;
 uint32_t eax;
     uint32_t ecx;
     uint32_t t1;
@@ -28,23 +27,23 @@ uint32_t eax;
 E_1028c090:
     xi_st32(pnx_sp0 + (-4), (uint32_t)(uintptr_t)(self));
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (-16), xi_ld32(pnx_sp0 + (0)));
-    t1 = (uint32_t)(uintptr_t)(pnx_gcall(0x10277980u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self))));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t1 = (uint32_t)(uintptr_t)(pnx_gcall_at(pnx_esp, 0x10277980u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self))));
     t2 = (*out_edx);
     xi_st32(pnx_sp0 + (-4), (uint32_t)(t1));
     xi_st32(pnx_sp0 + (-8), (uint32_t)(arg1));
     xi_st32(pnx_sp0 + (-12), (uint32_t)(t1));
     *out_ecx = arg1;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t3 = (sqParserProcessFile_wrapper(t1, arg1, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    pnx_esp = pnx_sp0_src - 0x4u;
+    t3 = (sqParserProcessFile_wrapper(t1, arg1, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t4 = (*out_ecx);
     if ((uint8_t)t3 != 0u) goto L_1028c0bd;
     eax = t3;
     ecx = t4;
 E_1028c0ac:
-    xi_st32(pnx_sp0 + (-8), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4))));
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    (SqObject_Release((uint32_t)(uintptr_t)(pnx_sp0 + (-4)), 0u, 0u, (uint32_t)(uintptr_t)(pnx_sp0 + (-4)), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    xi_st32(pnx_sp0 + (-8), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-4))));
+    pnx_esp = pnx_sp0_src - 0x4u;
+    (SqObject_Release((uint32_t)(pnx_sp0_src + (uint32_t)(-4)), (pnx_esp - 0x8u), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     return 0u;
 L_1028c0bd: ;
 E_1028c0bd:

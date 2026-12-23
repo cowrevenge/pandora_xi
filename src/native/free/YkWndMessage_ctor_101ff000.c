@@ -5,11 +5,10 @@
 #include "NetCellFont_ClearWords_10126320.h"
 #include "YkWndMessageList_ctor_10200b60.h"
 
-uint32_t YkWndMessage_ctor(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t YkWndMessage_ctor(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[88];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 48;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x10u;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
@@ -50,7 +49,7 @@ uint32_t eax;
     }
 E_101ff000:
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
     t1 = (uint32_t)(uintptr_t)((NetCellFont_ClearWords((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u)), 0u));
     t2 = (*out_ecx);
     t3 = (*out_edx);
@@ -77,8 +76,8 @@ E_101ff000:
         edx = t3;
 E_101ff04a:
         *out_eax = eax;
-        xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-8)));
-        t4 = Allocator_Generic(0x78u, (*out_eax), edx, (uint32_t *)(uintptr_t)(out_edx));
+        pnx_esp = pnx_sp0_src - 0x8u;
+        t4 = Allocator_Generic(0x78u, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
         t5 = (*out_ecx);
         t6 = (*out_edx);
         if (t4 == 0u)
@@ -97,8 +96,8 @@ E_101ff066:
 E_101ff058:
             *out_eax = eax;
             *out_edx = edx;
-            xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
-            t7 = (YkWndMessageList_ctor(eax, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
+            t7 = (YkWndMessageList_ctor(eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t8 = (*out_ecx);
             t9 = (*out_edx);
             XI_GLOBAL(uint32_t, 0x10663abcu) = (uint32_t)(t7);
@@ -113,8 +112,8 @@ E_101ff06c:
     {
 E_101ff074:
         *out_eax = eax;
-        xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-8)));
-        t10 = Allocator_Generic(0x68u, (*out_eax), edx, (uint32_t *)(uintptr_t)(out_edx));
+        pnx_esp = pnx_sp0_src - 0x8u;
+        t10 = Allocator_Generic(0x68u, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
         t11 = (*out_ecx);
         t12 = (*out_edx);
         if (t10 == 0u)
@@ -134,7 +133,7 @@ E_101ff0a5:
 E_101ff084:
             *out_eax = eax;
             *out_edx = edx;
-            xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
+        pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
             t13 = (NetCellFont_ClearWords(XI_CAST(uint32_t *, edi + 4u)), 0u);
             t14 = (*out_ecx);
             t15 = (*out_edx);
@@ -153,15 +152,15 @@ E_101ff0ab:
     if ((XI_GLOBAL(uint32_t, 0x10663ac4u)) != 0u) goto L_101ff0ef;
 E_101ff0b3:
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-8)));
-    t16 = Allocator_Generic(0x68u, (*out_eax), edx, (uint32_t *)(uintptr_t)(out_edx));
+    pnx_esp = pnx_sp0_src - 0x8u;
+    t16 = Allocator_Generic(0x68u, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
     t17 = (*out_edx);
     if (t16 == 0u) goto L_101ff0e9;
     eax = t16;
     edx = t17;
     edi = t16;
 E_101ff0c3:
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
     (NetCellFont_ClearWords(XI_CAST(uint32_t *, edi + 4u)), 0u);
     xi_st16(XI_PTR(unsigned char *, edi) + (14), (uint16_t)(0xffffu));
     xi_st32(XI_PTR(unsigned char *, edi) + (8), (uint32_t)(0u));

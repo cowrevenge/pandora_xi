@@ -4,13 +4,11 @@
 #include "fn_10312090_10312090.h"
 #include "spell_id_is_valid_10086fc0.h"
 
-uint32_t XiEvent_Init(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t XiEvent_Init(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
@@ -33,9 +31,9 @@ uint32_t eax;
     ecx = 0x177u;
     while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
     *out_ecx = ecx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t2 = (spell_id_is_valid((uint16_t)arg3, (uint16_t)arg3, &pnx_callee_eax), 0u);
-    t3 = in_ecx;
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t2 = (spell_id_is_valid((uint16_t)arg3, &pnx_callee_eax), 0u);
+    t3 = (*out_ecx);
     if ((uint8_t)t2 != 1u)
     {
         eax = t2;
@@ -51,9 +49,9 @@ uint32_t eax;
         xi_st16(self + (3070), (uint16_t)((uint16_t)arg3));
     }
     *out_edx = (uint16_t)arg4;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t5 = (spell_id_is_valid((uint16_t)arg4, eax, &pnx_callee_eax), 0u);
-    t6 = in_edx;
+    pnx_esp = pnx_sp0_src - 0xcu;
+    t5 = (spell_id_is_valid((uint16_t)arg4, &pnx_callee_eax), 0u);
+    t6 = (*out_edx);
     if ((uint8_t)t5 != 1u)
     {
         eax = t5;
@@ -67,8 +65,8 @@ uint32_t eax;
     }
     if (arg5 != 0u)
     {
-        xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-        fn_10312090((uint32_t)(uintptr_t)(self + 0xc10u), arg5, 0x40u, arg5, in_edx, &pnx_callee_edx);
+        pnx_esp = pnx_sp0_src - 0xcu;
+        fn_10312090((uint32_t)(uintptr_t)(self + 0xc10u), arg5, 0x40u, arg5, (*out_edx), (uint32_t *)(uintptr_t)(out_edx));
     }
     else
     {

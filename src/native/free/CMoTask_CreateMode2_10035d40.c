@@ -5,12 +5,11 @@
 #include "YmTask_fn_100748f0_100748f0.h"
 #include "glow_tasks_walk_100749b0.h"
 
-void CMoTask_CreateMode2(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+void CMoTask_CreateMode2(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[76];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 36;
+    uint32_t pnx_callee_ecx = 0u;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
 uint32_t eax;
     uint32_t edx;
     uint32_t esi;
@@ -24,19 +23,19 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x10035d63u: eax = in_eax; edx = machine_edx; esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10035d63;
-    case 0x10035d7au: eax = in_eax; edx = machine_edx; esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10035d7a;
-    case 0x10035d83u: eax = in_eax; edx = machine_edx; esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10035d83;
+    case 0x10035d63u: eax = (*out_eax); edx = (*out_edx); esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10035d63;
+    case 0x10035d7au: eax = (*out_eax); edx = (*out_edx); esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10035d7a;
+    case 0x10035d83u: eax = (*out_eax); edx = (*out_edx); esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10035d83;
     default: break;
     }
 E_10035d40:
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = pnx_gcall(0x10028fd0u, 0x0u, 0u, 0u, 0u, 2u, 0x48u, 4u);
-    t2 = machine_edx;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
-    t3 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t1), t2, &pnx_callee_edx), 0u);
-    t4 = machine_edx;
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+    t1 = pnx_gcall_at(pnx_esp, 0x10028fd0u, 0x0u, 0u, 0u, 0u, 2u, 0x48u, 4u);
+    t2 = (*out_edx);
+    pnx_esp = pnx_sp0_src - 0x4u;
+    t3 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t1), t2, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t4 = (*out_edx);
     XI_GLOBAL(uint8_t, 0x1047d13cu) = (uint8_t)(1u);
 ;
     if (t1 == 0u)
@@ -48,9 +47,9 @@ E_10035d40:
         edx = t4;
         esi = t1;
 E_10035d63:
-        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t5 = CMoTask_CtorByMode(XI_CAST(unsigned char *, esi), arg1, arg2, 2u, arg2, edx, edx);
-        t6 = machine_edx;
+        pnx_esp = pnx_sp0_src - 0x4u;
+        t5 = CMoTask_CtorByMode(XI_CAST(unsigned char *, esi), arg1, arg2, 2u, arg2, edx, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+        t6 = (*out_edx);
         if (t5 == 0u)
         {
             eax = t5;
@@ -61,8 +60,8 @@ E_10035d63:
             edx = t6;
 E_10035d7a:
             *out_eax = eax;
-            xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-            t7 = (glow_tasks_walk(eax, 5u, eax, eax, 0u, edx, esi), 0u);
+            pnx_esp = pnx_sp0_src - 0x4u;
+            t7 = (glow_tasks_walk(eax, 5u, eax, 0u, esi, (pnx_esp - 0x8u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
             eax = t7;
         }
     }

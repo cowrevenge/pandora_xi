@@ -5,11 +5,11 @@
 #include "CTkMenuMng_IsCurrentWindow_1015ed80.h"
 #include "TargetMenu_SetText_10150ce0.h"
 
-void KaMenuBuff_ResetHelp(unsigned char *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+void KaMenuBuff_ResetHelp(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    uint32_t pnx_callee_ecx = 0u;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t edx;
     uint32_t t1;
@@ -19,7 +19,7 @@ uint32_t eax;
     uint32_t t5;
     t1 = xi_ld32(self + (8));
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t2 = CTkMenuMng_IsCurrentWindow(XI_CAST(unsigned char *, 0x10621838u), t1);
     t3 = (*out_edx);
     if ((uint8_t)t2 != 0u)
@@ -28,10 +28,10 @@ uint32_t eax;
         edx = t3;
         *out_eax = eax;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t4 = (CTkHelp_SetHelpString(eax, (XI_GLOBAL(uint32_t, 0x105781f8u)), edx), 0u);
+        pnx_esp = pnx_sp0_src - 0x4u;
+        t4 = (CTkHelp_SetHelpString((XI_GLOBAL(uint32_t, 0x105781f8u)), 0u, 0u, 2u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t5 = (*out_edx);
-        (TargetMenu_SetText(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), 0u, 2u, eax, edx, 0u, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (TargetMenu_SetText(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), 0u, 2u, eax, edx, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         xi_st8(self + (886), (uint8_t)(0u));
     }
     return;

@@ -3,8 +3,9 @@
 #include "StAvatar_LoadInfo2_10253650.h"
 #include "StAvatar_LoadInfoFile_10253380.h"
 
-void StAvatar_LoadInfo2(uint32_t in_eax, uint32_t in_edi, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
+void StAvatar_LoadInfo2(uint32_t in_eax, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -15,7 +16,7 @@ void StAvatar_LoadInfo2(uint32_t in_eax, uint32_t in_edi, uint32_t in_esi, uint3
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if ((XI_GLOBAL(uint32_t, 0x10669424u)) != 0) {
-        (StAvatar_LoadInfoFile(0u, 0u, 2u, in_edi, (*out_edx), in_esi, in_edi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+        (StAvatar_LoadInfoFile(0u, 0u, 2u, in_edi, (*out_edx), in_esi, in_edi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
       }
       return;
 /* COW_LIFTED END */

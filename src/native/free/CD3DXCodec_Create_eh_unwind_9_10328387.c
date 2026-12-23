@@ -7,7 +7,7 @@ uint32_t CD3DXCodec_Create_eh_unwind_9(uint32_t *ebp, uint32_t in_eax)
 {
     uint32_t arg = 0u;
 arg = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(ebp) + 8u))));
-    operator_delete(arg, 0u);
+    operator_delete(arg, in_eax);
     return in_eax;
     return 0u;
 }

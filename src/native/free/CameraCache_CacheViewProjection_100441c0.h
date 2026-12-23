@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void CameraCache_CacheViewProjection(uint32_t param_1, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi);
+void CameraCache_CacheViewProjection(uint32_t param_1, uint32_t in_ebx, uint32_t in_esi, uint32_t *out_edx);

@@ -3,11 +3,9 @@
 #include "DmsgText_CallFreeData_on_static_object_b_10152ee0.h"
 #include "fs_free_owned_pointer_10257870.h"
 
-uint32_t DmsgText_CallFreeData_on_static_object_b(uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t in_eax, uint32_t *out_edx)
+uint32_t DmsgText_CallFreeData_on_static_object_b(uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 const uint32_t target_ecx = 0x10578608u;
     
     /* 
@@ -19,7 +17,7 @@ const uint32_t target_ecx = 0x10578608u;
      * We use cow_fastcall which handles the register arguments and returns the result.
      * Note: The callee pops its own stack frame/arguments if any, but since it's a tail call 
      * via jmp, the "ret" of the callee effectively returns to our caller.
-     * In the recompiler model, cow_fastcall simulates the call. We must ensure (uint32_t)(uintptr_t)(pnx_sp0 + (0)) is handled correctly.
+     * In the recompiler model, cow_fastcall simulates the call. We must ensure (uint32_t)(pnx_sp0_src + (uint32_t)(0)) is handled correctly.
      * However, for a tail call, we just invoke the target and return its result.
      */
     

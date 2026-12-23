@@ -6,8 +6,9 @@
 #include "getKeyboardDirHMap_shared_step_b_10121530.h"
 #include "getKeyboardDirHMap_shared_step_c_10121200.h"
 
-void FsKeyboard_do_is_plain_key_down_wrapper(uint32_t param_1, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void FsKeyboard_do_is_plain_key_down_wrapper(uint32_t param_1, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -19,9 +20,9 @@ void FsKeyboard_do_is_plain_key_down_wrapper(uint32_t param_1, uint32_t in_esi, 
       if (cVar1 == '\0') {
         cVar1 = (getKeyboardDirHMap_shared_step_b(in_esi, &pnx_callee_eax), 0u);
         if (cVar1 == '\0') {
-          cVar1 = (FsKeyboard_is_plain_key_down_wrapper(4u, in_esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+          cVar1 = (FsKeyboard_is_plain_key_down_wrapper(4u, in_esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
           if (cVar1 == '\0') {
-            cVar1 = (FsKeyboard_is_plain_key_down_wrapper_a(4u, in_esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+            cVar1 = (FsKeyboard_is_plain_key_down_wrapper_a(4u, in_esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
             if (cVar1 == '\0') {
               *out_eax = (uint32_t)(0); return;
             }

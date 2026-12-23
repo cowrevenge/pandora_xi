@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void SynthFavoriteToggleMenuSubA_make_list_step_SetCurPos(uint32_t in_edi, uint32_t in_edx, uint32_t *out_edx);
+void SynthFavoriteToggleMenuSubA_make_list_step_SetCurPos(uint32_t in_edi, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx);

@@ -5,13 +5,11 @@
 #include "free_ftol_10311c6c_10311c6c.h"
 #include "isShortcutAssined_1019ed70.h"
 
-uint32_t CTkMenuMng_wraps_NoOpE_step_sys_get_frame_delta_clamped(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CTkMenuMng_wraps_NoOpE_step_sys_get_frame_delta_clamped(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[84];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 44;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0xcu;
 double d1;
     double d12;
     double d13;
@@ -45,15 +43,15 @@ double d1;
     if (xi_ld8(self + (84)) == 1u) goto L_1019eba4;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (-16), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x10u);
     t2 = CTkInputCtrl_fn_10014cf0(eax, 0u, pnx_st, pnx_top, 0u);
-    t3 = in_ecx;
-    t4 = machine_edx;
+    t3 = (*out_ecx);
+    t4 = (*out_edx);
     d5 = xi_fpop(pnx_st, pnx_top);
     *out_edx = t4;
     xi_fpush(pnx_st, pnx_top, d5);
-    t6 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
-    t7 = machine_edx;
+    t6 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
+    t7 = (*out_edx);
     xi_st32(pnx_sp0 + (-4), (uint32_t)((uint32_t)(int16_t)t6));
     d8 = (double)(float)xi_fr(pnx_fcw, (double)(int32_t)(uint32_t)(int16_t)t6 + (double)xi_ldf32(self + (68)));
     xi_stf32(pnx_sp0 + (-4), (float)((float)d8));
@@ -61,8 +59,8 @@ double d1;
     xi_st32(self + (68), (uint32_t)(cow_f2bits(d8)));
     *out_edx = t7;
     xi_fpush(pnx_st, pnx_top, d9);
-    t10 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
-    t11 = machine_edx;
+    t10 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
+    t11 = (*out_edx);
     d12 = (double)xi_ldf32(self + (72));
     d13 = (double)(XI_GLOBAL(float, 0x1032961cu));
     xi_st32(self + (64), (uint32_t)(t10));
@@ -82,7 +80,7 @@ L_1019eb3b: ;
     d16 = xi_fr(pnx_fcw, (double)xi_ldf32(self + (68)) - xi_fr(pnx_fcw, (double)xi_ldf32(self + (72)) * (double)(XI_GLOBAL(float, 0x10337190u))));
     xi_st32(self + (64), (uint32_t)(t15));
     xi_stf32(self + (68), (float)((float)d16));
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    pnx_esp = pnx_sp0_src - 0x8u;
     t17 = (isShortcutAssined(t14, &pnx_callee_eax), 0u);
     xi_st32(self + (60), (uint32_t)(t17));
     if (t17 == 0u) goto L_1019eba0;
@@ -98,7 +96,7 @@ L_1019eb73: ;
     xi_st32(pnx_sp0 + (-12), (uint32_t)(t18));
     d20 = xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-4)) - d19);
     xi_stf32(self + (68), (float)((float)d20));
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    pnx_esp = pnx_sp0_src - 0x8u;
     t21 = (isShortcutAssined(t18, &pnx_callee_eax), 0u);
     xi_st32(self + (60), (uint32_t)(t21));
     if (t21 != 0u) goto L_1019eba4;

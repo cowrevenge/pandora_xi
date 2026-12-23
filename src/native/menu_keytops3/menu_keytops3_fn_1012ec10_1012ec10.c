@@ -6,13 +6,12 @@
 #include "menu_keytops3_fn_1012eb40_1012eb40.h"
 #include "menu_keytops3_fn_1012eba0_1012eba0.h"
 
-void menu_keytops3_fn_1012ec10(struct menu_keytops3 *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+void menu_keytops3_fn_1012ec10(struct menu_keytops3 *self, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -44,8 +43,8 @@ uint32_t eax;
     xi_st8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057876cu))) + (116), (uint8_t)((uint8_t)(t1 | 1u)));
     *out_edx = (in_edx & 0xffffff00u) | t1 | 1u;
     t2 = (XI_GLOBAL(uint32_t, 0x1057876cu));
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t3 = (menu_keytops3_fn_1012eb40(XI_PTRP(uint32_t *, self), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t3 = (menu_keytops3_fn_1012eb40(XI_PTRP(uint32_t *, self), (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t4 = (*out_edx);
     if (t3 == 0u)
     {
@@ -61,8 +60,8 @@ uint32_t eax;
             ecx = (XI_GLOBAL(uint32_t, 0x1057847cu));
             *out_eax = eax;
             *out_edx = edx;
-            xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-            t5 = (TargetMenu_SetText(XI_CAST(unsigned char *, ecx), eax, 2u, eax, edx, 0u, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            pnx_esp = pnx_sp0_src - 0x4u;
+            t5 = (TargetMenu_SetText(XI_CAST(unsigned char *, ecx), eax, 2u, eax, edx, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t6 = (*out_edx);
             eax = t5;
             edx = t6;
@@ -70,8 +69,8 @@ uint32_t eax;
     }
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t7 = (menu_keytops3_fn_1012eba0(XI_PTRP(uint32_t *, self), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    pnx_esp = pnx_sp0_src - 0x4u;
+    t7 = (menu_keytops3_fn_1012eba0(XI_PTRP(uint32_t *, self), (pnx_esp - 0x4u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t8 = (*out_edx);
     if ((int16_t)xi_ld16(XI_PTR(unsigned char *, (self->field_0x8)) + (76)) < 9)
     {
@@ -94,8 +93,8 @@ uint32_t eax;
     ecx = (XI_GLOBAL(uint32_t, 0x105781f8u));
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t9 = (CTkHelp_SetHelpString(eax, ecx, edx), 0u);
+    pnx_esp = pnx_sp0_src - 0x4u;
+    t9 = (CTkHelp_SetHelpString(ecx, eax, eax, 2u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t10 = (*out_edx);
     *out_edx = t10;
     return;
@@ -116,8 +115,8 @@ L_1012ec93: ;
         edx = t11;
         *out_eax = eax;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t13 = (TargetMenu_SetText(XI_CAST(unsigned char *, ecx), 0u, 2u, eax, edx, 0u, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        pnx_esp = pnx_sp0_src - 0x4u;
+        t13 = (TargetMenu_SetText(XI_CAST(unsigned char *, ecx), 0u, 2u, eax, edx, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t14 = (*out_edx);
         eax = t13;
         edx = t14;
@@ -127,8 +126,8 @@ L_1012ec93: ;
         ecx = (XI_GLOBAL(uint32_t, 0x105781f8u));
         *out_eax = eax;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t15 = (CTkHelp_SetHelpString(eax, ecx, edx), 0u);
+        pnx_esp = pnx_sp0_src - 0x4u;
+        t15 = (CTkHelp_SetHelpString(ecx, 0u, 0u, 2u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t16 = (*out_edx);
         eax = t15;
         edx = t16;

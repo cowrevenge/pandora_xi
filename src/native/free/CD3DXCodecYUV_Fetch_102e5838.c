@@ -3,11 +3,10 @@
 #include "CD3DXCodecYUV_Fetch_102e5838.h"
 #include "CD3DXCodecYUV_Commit_102e55b1.h"
 
-uint32_t CD3DXCodecYUV_Fetch(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CD3DXCodecYUV_Fetch(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[100];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 60;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x1cu;
 double d17;
     double d19;
     double d23;
@@ -140,7 +139,7 @@ E_102e5874:
 L_102e5880: ;
 E_102e5880:
         *out_eax = in_eax;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-28)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
 
     t2 = (uint32_t)(uintptr_t)(CD3DXCodecYUV_Commit((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), pnx_st, pnx_top, 0u));
         eax = t2;

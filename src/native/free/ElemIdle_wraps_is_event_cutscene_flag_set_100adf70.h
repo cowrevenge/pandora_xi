@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t ElemIdle_wraps_is_event_cutscene_flag_set(uint32_t param_1);
+uint32_t ElemIdle_wraps_is_event_cutscene_flag_set(uint32_t param_1, uint32_t pnx_sp0_src);

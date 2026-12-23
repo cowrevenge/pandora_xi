@@ -2,11 +2,10 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CXiTimerLow_CXiTimerLow_GetFrameRate_10019550.h"
 
-void CXiTimerLow_CXiTimerLow_GetFrameRate(uint32_t pnx_entry, struct CXiTimerLow *self, uint32_t in_eax, uint32_t in_esi, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx, uint32_t *out_esi)
+void CXiTimerLow_CXiTimerLow_GetFrameRate(uint32_t pnx_entry, struct CXiTimerLow *self, uint32_t in_eax, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[84];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 44;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0xcu;
 double d2;
     uint32_t eax;
     uint32_t edx;
@@ -19,8 +18,8 @@ double d2;
     default: break;
     }
 E_10019550:
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t1 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329400u)), 0x10u, 0u, 0u, 0u, 0u);   /* winmm.dll!timeGetTime */
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
+    t1 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329400u)), 0x10u, 0u, 0u, 0u, 0u);   /* winmm.dll!timeGetTime */
     if (t1 - (self->field_0x1c) != (self->field_0xc))
     {
         eax = t1 - (self->field_0x1c) - (self->field_0xc);

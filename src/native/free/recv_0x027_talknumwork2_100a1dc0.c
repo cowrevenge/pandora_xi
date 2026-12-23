@@ -5,14 +5,13 @@
 #include "recv_do_SearthPcNameIndex_100a1eb2.h"
 #include "spell_id_is_valid_10086fc0.h"
 
-uint32_t recv_0x027_talknumwork2(uint32_t pnx_entry, unsigned char *self, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t recv_0x027_talknumwork2(uint32_t pnx_entry, unsigned char *self, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[472];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 432;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x190u;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -67,9 +66,9 @@ E_100a1de3:
     t2 = xi_ld16(XI_PTR(unsigned char *, arg3) + (8));
     *out_ecx = t2;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-400)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x190u);
 
-    t3 = (spell_id_is_valid(t2, in_eax, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t3 = (spell_id_is_valid(t2, (uint32_t *)(uintptr_t)(out_eax)), 0u);
     t4 = (*out_ecx);
     t5 = (*out_edx);
     eax = t3;
@@ -117,9 +116,9 @@ E_100a1e32:
     t7 = xi_ld16(XI_PTR(unsigned char *, arg3) + (10)) & 0x7fffu;
     *out_eax = eax;
     *out_ecx = ecx;
-    xi_st32(pnx_sp0 + (400), xi_ld32(pnx_sp0 + (-400)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x190u);
 
-    t8 = battle_message_dispatch_by_kind(8u, t7, t7, t7, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+    t8 = battle_message_dispatch_by_kind(8u, t7, t7, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     t9 = (*out_ecx);
     t10 = (*out_edx);
     eax = t8;
@@ -177,9 +176,9 @@ E_100100a1eb2:
     xi_st32(pnx_sp0 + (-400), (uint32_t)(in_ebp));
     xi_st32(pnx_sp0 + (-396), (uint32_t)(loc_18c));
     xi_st32(pnx_sp0 + (-392), (uint32_t)(loc_188));
-    xi_st32(pnx_sp0 + (400), xi_ld32(pnx_sp0 + (-400)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x190u);
     *out_ebp = arg3;
     *out_edx = edx;
-    return recv_do_SearthPcNameIndex(0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ebp), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    return recv_do_SearthPcNameIndex(0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, pnx_esp, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ebp), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     return eax;
 }

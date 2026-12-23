@@ -4,13 +4,12 @@
 #include "XiDoorActor_GetDoorMatrix_100ad300.h"
 #include "XiDoorActor_GetModelNum_100ad2e0.h"
 
-uint32_t XiDoorActor_GetElem(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t XiDoorActor_GetElem(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    unsigned char pnx_frame[152];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 112;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x50u;
 double d15;
     uint32_t eax;
     uint32_t edi;
@@ -36,20 +35,20 @@ double d15;
     if (arg1 != 4u) goto L_100acb0a;
     *out_eax = xi_ld32(self + (0));
     t1 = xi_ld32(self + (0));
-    xi_st32(pnx_sp0 + (-84), xi_ld32(pnx_sp0 + (-72)));
-    t2 = (uint32_t)(uintptr_t)(pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (444))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self))));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x54u);
+    t2 = (uint32_t)(uintptr_t)(pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (444))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self))));
     xi_st32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (0))));
-    t3 = (uint32_t)(uintptr_t)(pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (0))) + (444))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self))));
+    t3 = (uint32_t)(uintptr_t)(pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (0))) + (444))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self))));
     t4 = xi_ld32(XI_PTR(unsigned char *, t3) + (4));
     xi_st32(XI_PTR(unsigned char *, arg2) + (4), (uint32_t)(t4));
     *out_eax = t4;
-    t5 = (uint32_t)(uintptr_t)(pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (0))) + (444))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self))));
+    t5 = (uint32_t)(uintptr_t)(pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (0))) + (444))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self))));
     t6 = xi_ld32(XI_PTR(unsigned char *, t5) + (8));
     xi_st32(XI_PTR(unsigned char *, arg2) + (8), (uint32_t)(t6));
     *out_eax = t6;
     *out_edx = xi_ld32(self + (0));
     t7 = xi_ld32(self + (0));
-    t8 = (uint32_t)(uintptr_t)(pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t7) + (444))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self))));
+    t8 = (uint32_t)(uintptr_t)(pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t7) + (444))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self))));
     t9 = (*out_edx);
     t10 = xi_ld32(XI_PTR(unsigned char *, t8) + (12));
     xi_st32(XI_PTR(unsigned char *, arg2) + (12), (uint32_t)(t10));
@@ -57,7 +56,7 @@ double d15;
     return (t10 & 0xffffff00u) | 1u;
 L_100acb0a: ;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (72), xi_ld32(pnx_sp0 + (-72)));
+    pnx_esp = pnx_sp0_src - 0x48u;
     t11 = (uint32_t)(uintptr_t)((XiDoorActor_GetModelNum((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u));
     t12 = (*out_edx);
     if ((int32_t)arg1 <= (int32_t)t11)
@@ -72,9 +71,9 @@ L_100acb0a: ;
         edx = t12;
         edi = 0u;
     }
-    xi_st32(pnx_sp0 + (-76), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))));
+    xi_st32(pnx_sp0 + (-76), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-64))));
     xi_st32(pnx_sp0 + (-80), (uint32_t)(edi));
-    xi_st32(pnx_sp0 + (72), xi_ld32(pnx_sp0 + (-72)));
+    pnx_esp = pnx_sp0_src - 0x48u;
     XiDoorActor_GetDoorMatrix((uint32_t *)(uintptr_t)(uintptr_t)(self), eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
     t13 = xi_ld32(pnx_sp0 + (-12));
     t14 = xi_ld32(pnx_sp0 + (-8));

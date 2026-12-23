@@ -3,12 +3,11 @@
 #include "SqMatrix3_do_wrapper_10296d80.h"
 #include "M4fRotateByOrder_wrapper_10297210.h"
 
-uint32_t SqMatrix3_do_wrapper(uint32_t arg5, uint32_t arg1, uint32_t in_edx, float arg_0x8, float arg_0xc, float arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t SqMatrix3_do_wrapper(uint32_t arg5, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, float arg_0x8, float arg_0xc, float arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 double d1;
     double d2;
     double d3;
@@ -25,7 +24,7 @@ double d1;
     d6 = (double)(float)xi_fr(pnx_fcw, cos((double)arg_0x8));
     *out_eax = arg5;
     *out_edx = in_edx;
-    t7 = (M4fRotateByOrder_wrapper(arg1, cow_f2bits(d6), cow_f2bits(d5), cow_f2bits(d4), cow_f2bits(d3), cow_f2bits(d2), cow_f2bits(d1), arg5, &pnx_callee_ecx), 0u);
+    t7 = (M4fRotateByOrder_wrapper(arg1, cow_f2bits(d6), cow_f2bits(d5), cow_f2bits(d4), cow_f2bits(d3), cow_f2bits(d2), cow_f2bits(d1), arg5, (pnx_esp - 0x24u), &pnx_callee_ecx), 0u);
     t8 = (*out_edx);
     *out_edx = t8;
     return t7;

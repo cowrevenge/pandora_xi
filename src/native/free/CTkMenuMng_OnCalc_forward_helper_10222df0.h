@@ -2,5 +2,5 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void CTkMenuMng_OnCalc_forward_helper(uint32_t in_eax, uint32_t in_edx);
+void CTkMenuMng_OnCalc_forward_helper(uint32_t in_eax, uint32_t *out_edx);
 extern void pnx_tail_102250f0_10222df0(uint32_t a0, uint32_t a1, uint32_t a2, uint32_t a3);

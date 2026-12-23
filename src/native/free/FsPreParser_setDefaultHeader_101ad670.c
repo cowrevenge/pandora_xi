@@ -8,11 +8,10 @@
 #include "fn_10313560_10313560.h"
 #include "setHeader_11FsPreParserFPc12FS_CMD_INDEX_native_101adc30.h"
 
-void FsPreParser_setDefaultHeader(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void FsPreParser_setDefaultHeader(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[88];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 48;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x10u;
 unsigned af;
     unsigned cf;
     uint32_t eax;
@@ -142,7 +141,7 @@ E_101ad6d6:
             edx = t3;
 E_101ad71e:
             *out_ecx = arg2;
-            xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
             fn_10313560((uint32_t)(uintptr_t)(self + 8u), arg2, 0x7fu - edx, 0x7fu - edx, edx, (uint32_t *)(uintptr_t)(out_edx));
             t5 = (*out_ecx);
             t6 = (*out_edx);
@@ -206,7 +205,7 @@ E_101ad6b8:
     }
 E_101ad74c:
     xi_st32(self + (264), (uint32_t)(4u));
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+    pnx_esp = pnx_sp0_src - 0x10u;
     (FsAcquaintanceContainer_fn_1018d9c0((XI_GLOBAL(uint32_t, 0x1066268cu)), arg2, (uint32_t *)(uintptr_t)(out_edx)), 0u);
 E_101ad762:
     *out_ebx = in_ebx;
@@ -222,7 +221,7 @@ E_101ad772:
 E_101ad77a:
     xi_st8(self + (8), (uint8_t)(0u));
     xi_st32(self + (264), (uint32_t)(arg1));
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+    pnx_esp = pnx_sp0_src - 0x10u;
     (FsAcquaintanceContainer_fn_1018da10(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x1066268cu)))), 0u);
 E_101ad78e:
     *out_ebx = in_ebx;
@@ -248,7 +247,7 @@ E_101ad795:
 E_101ad7bb:
         *out_ecx = ecx;
         *out_edx = 0u;
-        xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+        pnx_esp = pnx_sp0_src - 0x10u;
         fn_10312090((uint32_t)(uintptr_t)(self + 8u), arg2, 0x7fu, eax, (*out_edx), (uint32_t *)(uintptr_t)(out_edx));
         t9 = (*out_ecx);
         t10 = (*out_edx);
@@ -290,14 +289,14 @@ E_101ad7c7:
     xi_st16(XI_PTR(unsigned char *, edi) + (-1), (uint16_t)((uint16_t)t11));
     *out_eax = (eax & 0xffff0000u) | t11;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t12 = (uint32_t)(uintptr_t)(FsPreParser_isCommandIndex((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 8u), 0u, edi, edx, esi, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
+    pnx_esp = pnx_sp0_src - 0x10u;
+    t12 = (uint32_t)(uintptr_t)(FsPreParser_isCommandIndex((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 8u), in_df, edi, edx, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
     t13 = (*out_edx);
     eax = t12;
     edx = t13;
 E_101ad7e2:
     xi_st32(self + (264), (uint32_t)(eax));
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+    pnx_esp = pnx_sp0_src - 0x10u;
     (FsAcquaintanceContainer_fn_1018da10(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x1066268cu)))), 0u);
 E_101ad7f3:
     *out_ebx = in_ebx;
@@ -310,13 +309,13 @@ E_101ad7fa:
     xi_st32(self + (264), (uint32_t)(arg1));
     *out_eax = arg1;
     *out_edx = 0u;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+    pnx_esp = pnx_sp0_src - 0x10u;
     t14 = (uint32_t)(uintptr_t)((setHeader_11FsPreParserFPc12FS_CMD_INDEX_native((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 8u), arg1, arg1), 0u));
     t15 = (*out_edx);
     eax = t14;
     edx = t15;
 E_101ad80c:
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+    pnx_esp = pnx_sp0_src - 0x10u;
     (FsAcquaintanceContainer_fn_1018da10(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x1066268cu)))), 0u);
 E_101ad817:
     *out_ebx = in_ebx;

@@ -3,11 +3,10 @@
 #include "KO_MapLocation_fn_1000a4f0_1000a4f0.h"
 #include "KO_MapLocation_fn_1000a550_1000a550.h"
 
-void KO_MapLocation_fn_1000a4f0(struct KO_MapLocation *self, uint32_t arg1, uint32_t arg2)
+void KO_MapLocation_fn_1000a4f0(struct KO_MapLocation *self, uint32_t arg1, uint32_t arg2, uint32_t pnx_sp0_src)
 {
-    unsigned char pnx_frame[104];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 64;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x20u;
 uint32_t t1;
     uint32_t t2;
     uint32_t t3;
@@ -22,10 +21,10 @@ uint32_t t1;
     xi_st32(pnx_sp0 + (-16), (uint32_t)(t3));
     t4 = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + (self->field_0x158) * 0x18u + 0xa0u));
     xi_st32(pnx_sp0 + (-8), (uint32_t)(t4));
-    xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
+    xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(arg2));
     xi_st32(pnx_sp0 + (-32), (uint32_t)(arg1));
-    xi_st32(pnx_sp0 + (-36), xi_ld32(pnx_sp0 + (-16)));
-    (KO_MapLocation_fn_1000a550(XI_PTRP(struct KO_MapLocation *, self), arg1, arg2, (uint32_t)(uintptr_t)(pnx_sp0 + (-16))), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x24u);
+    (KO_MapLocation_fn_1000a550(XI_PTRP(struct KO_MapLocation *, self), arg1, arg2, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (pnx_esp - 0x14u)), 0u);
     return;
 }

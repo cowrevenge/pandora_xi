@@ -2,11 +2,10 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "D3DX_inflate_flush_1030bf60.h"
 
-uint32_t D3DX_inflate_flush(uint32_t pnx_entry, unsigned char *self, uint32_t arg2, uint32_t in_df, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t D3DX_inflate_flush(uint32_t pnx_entry, unsigned char *self, uint32_t arg2, uint32_t in_df, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[96];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 56;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x18u;
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
@@ -126,8 +125,8 @@ E_1030bfa3:
 E_1030bfb2:
         t9 = xi_ld32(XI_PTR(unsigned char *, ebx) + (60));
         *out_eax = eax;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-36)));
-    t10 = (uint32_t)(uintptr_t)(pnx_gcall((uint32_t)(uintptr_t)(eax), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self))));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x24u);
+    t10 = (uint32_t)(uintptr_t)(pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(eax), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self))));
         eax = t10;
 E_1030bfb9:
         t11 = arg_0x4;
@@ -205,8 +204,8 @@ E_1030c01e:
 E_1030c02d:
             t21 = xi_ld32(XI_PTR(unsigned char *, ebx) + (60));
             *out_eax = eax;
-            xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
-            t22 = pnx_gcall((uint32_t)(uintptr_t)(eax), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(ecx));
+    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x24u);
+            t22 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(eax), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(ecx));
             eax = t22;
 E_1030c034:
             t23 = arg_0x4;

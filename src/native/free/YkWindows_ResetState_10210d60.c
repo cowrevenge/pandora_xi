@@ -3,12 +3,11 @@
 #include "YkWindows_ResetState_10210d60.h"
 #include "TargetMenu_SetText_10150ce0.h"
 
-void YkWindows_ResetState(unsigned char *self)
+void YkWindows_ResetState(unsigned char *self, uint32_t pnx_sp0_src)
 {
     uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     if (xi_ld32(self + (52)) != 0u)
@@ -19,8 +18,8 @@ uint32_t eax;
             if ((XI_GLOBAL(uint32_t, 0x1057847cu)) != 0u)
             {
                 ecx = (XI_GLOBAL(uint32_t, 0x1057847cu));
-                xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-                (TargetMenu_SetText(XI_CAST(unsigned char *, ecx), 0u, 2u, eax, 0u, 0u, 0u, &pnx_callee_edx), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+                (TargetMenu_SetText(XI_CAST(unsigned char *, ecx), 0u, 2u, eax, 0u, 0u, (pnx_esp - 0xcu), &pnx_callee_edx), 0u);
             }
         }
     }

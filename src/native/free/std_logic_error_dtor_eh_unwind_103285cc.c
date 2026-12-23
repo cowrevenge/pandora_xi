@@ -9,7 +9,7 @@ uint32_t std_logic_error_dtor_eh_unwind(uint32_t *ebp, uint32_t in_eax)
     uint32_t pnx_callee_edx = 0u;
     uint32_t self = 0u;
 self = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(ebp) + 16u))));
-    exception_dtor(XI_CAST(unsigned char *, self), self, 0u, &pnx_callee_ecx, &pnx_callee_edx);
+    exception_dtor(XI_CAST(unsigned char *, self), self, in_eax, &pnx_callee_ecx, &pnx_callee_edx);
     return in_eax;
     return 0u;
 }

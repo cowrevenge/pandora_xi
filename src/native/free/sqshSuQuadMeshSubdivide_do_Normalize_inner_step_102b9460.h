@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void sqshSuQuadMeshSubdivide_do_Normalize_inner_step(uint32_t arg5, uint32_t arg2, uint32_t arg_0x4, float arg_0xc, float arg_0x10, uint32_t arg_0x18, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw);
+void sqshSuQuadMeshSubdivide_do_Normalize_inner_step(uint32_t arg5, uint32_t arg2, uint32_t pnx_sp0_src, uint32_t arg_0x4, float arg_0xc, float arg_0x10, uint32_t arg_0x18, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw);

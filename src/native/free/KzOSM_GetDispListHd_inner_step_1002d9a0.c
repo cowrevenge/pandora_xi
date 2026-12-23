@@ -4,15 +4,14 @@
 #include "KzOSM_do_AllocObject_1002db20.h"
 #include "KzOSM_do_AllocObject_a_1002da70.h"
 
-void KzOSM_GetDispListHd_inner_step(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void KzOSM_GetDispListHd_inner_step(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[84];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 44;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0xcu;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
@@ -69,9 +68,9 @@ E_1002da2d:
                 {
 E_1002da34:
                     *out_eax = esi + 4u;
-                    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
 
-                    t2 = (KzOSM_do_AllocObject(0u, (uint16_t)ecx, esi + 4u, in_ebp, in_ebx, edi, edx, esi, in_ebp, in_ebx, edi, esi, (uint16_t)ecx, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+                    t2 = (KzOSM_do_AllocObject(0u, (uint16_t)ecx, esi + 4u, in_ebp, in_ebx, edi, edx, esi, in_ebp, in_ebx, edi, esi, (pnx_esp - 0xcu), (uint16_t)ecx, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
                     t3 = (*out_edx);
                     eax = t2;
                     edx = t3;
@@ -109,9 +108,9 @@ E_1002d9ed:
                         if (eax == 0x54u)
                         {
 E_1002d9f2:
-                            xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
+        pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
 
-                            (KzOSM_do_AllocObject_a(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), (uint16_t)ecx, esi + 4u, in_ebp, in_ebx, edi, edx, esi, in_ebp, in_ebx, edi, esi, (uint16_t)ecx, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+                            (KzOSM_do_AllocObject_a(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), (uint16_t)ecx, esi + 4u, in_ebp, in_ebx, edi, edx, esi, in_ebp, in_ebx, edi, esi, (pnx_esp - 0xcu), (uint16_t)ecx, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
                             t1 = (*out_edx);
                             edx = t1;
                             edi = (uint16_t)ecx;

@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void YkWndItemCtrlPlntSubC_wraps_DestroyDrawMenu_P15CTkMenuCtrlDatac(uint32_t in_eax, uint32_t *out_edx);
+void YkWndItemCtrlPlntSubC_wraps_DestroyDrawMenu_P15CTkMenuCtrlDatac(uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_edx);

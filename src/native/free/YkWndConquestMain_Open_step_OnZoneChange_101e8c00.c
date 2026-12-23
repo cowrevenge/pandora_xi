@@ -7,11 +7,10 @@
 #include "YkWndConquestMain_Open_step_OnZoneChange_inner_step_b_101e6ce0.h"
 #include "YkWndConquestMain_YkWndConquestMain_OnDrawCalc_shared_step_a_101e6eb0.h"
 
-void YkWndConquestMain_Open_step_OnZoneChange(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
+void YkWndConquestMain_Open_step_OnZoneChange(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t ebx;
     uint32_t edi;
     uint32_t edx;
@@ -52,14 +51,14 @@ uint32_t ebx;
     t1 = xi_ld32(self + (352));
     t2 = arg_0x4;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
-    (YkWndConquestMain_OnZoneChange(XI_CAST(unsigned char *, in_ecx), edx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    (YkWndConquestMain_OnZoneChange(XI_CAST(unsigned char *, in_ecx), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t3 = (*out_edx);
     if ((int32_t)t2 < 0) goto L_101e8d17;
     edx = t3;
     ebx = t2;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-12)));
+    pnx_esp = pnx_sp0_src - 0x14u;
     t4 = (uint32_t)(uintptr_t)(YkWndConquestMain_Open_step_OnZoneChange_inner_step((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), ebx));
     t5 = (*out_edx);
     xi_st32(self + (368), (uint32_t)(t4));
@@ -80,7 +79,7 @@ uint32_t ebx;
     }
     edi = xi_ld32(self + (368));
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
+    pnx_esp = pnx_sp0_src - 0xcu;
     t7 = (uint32_t)(uintptr_t)(YkWndConquestMain_Open_step_OnZoneChange_inner_step_b((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edi));
     t8 = (*out_edx);
     t9 = (uint32_t)(uintptr_t)((YkWndConquestMain_YkWndConquestMain_OnDrawCalc_shared_step_a((struct YkWndConquestMain *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edi), 0u));
@@ -101,7 +100,7 @@ uint32_t ebx;
     return;
 L_101e8c9b: ;
     if (!zf) goto L_101e8ce6;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
+    pnx_esp = pnx_sp0_src - 0xcu;
     t18 = (uint32_t)(uintptr_t)(YkWndConquestMain_Open_step_OnZoneChange_inner_step_a((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), ebx));
     t19 = (*out_ecx);
     xi_st8(XI_PTR(unsigned char *, t18) + (0), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, t18) + (0)) | 1u));

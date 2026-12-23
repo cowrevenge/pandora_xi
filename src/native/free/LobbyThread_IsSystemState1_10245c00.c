@@ -9,7 +9,7 @@ void LobbyThread_IsSystemState1(uint32_t in_eax, uint32_t *out_ecx, uint32_t *ou
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    task_wait(XI_CAST(unsigned char *, (*out_ecx)), 1u);
+    task_wait(XI_CAST(unsigned char *, (*out_ecx)), 1u, 1u);
       return;
 /* COW_LIFTED END */
 }

@@ -5,12 +5,11 @@
 #include "Shader_do__snprintf_shared_step_a_10019000.h"
 #include "free_snprintf_10313507_10313507.h"
 
-uint32_t Shader_do__snprintf(unsigned char *self, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_ebx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t Shader_do__snprintf(unsigned char *self, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ebx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[108];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 68;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x24u;
 uint32_t eax;
     uint32_t ebx;
     uint32_t edx;
@@ -66,21 +65,21 @@ L_10017b2e: ;
         xi_st32(pnx_sp0 + (-24), (uint32_t)(t1));
         xi_st32(pnx_sp0 + (-28), (uint32_t)(0x10350958u));
         xi_st32(pnx_sp0 + (-32), (uint32_t)(5u));
-        xi_st32(pnx_sp0 + (-36), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))));
+        xi_st32(pnx_sp0 + (-36), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))));
         *out_ebx = ebx;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (-40), xi_ld32(pnx_sp0 + (-12)));
-        free_snprintf_10313507((uint32_t)(uintptr_t)(pnx_sp0 + (-8)), 5u, 0x10350958u, t1, in_esi, in_edi);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x28u);
+        free_snprintf_10313507((uint32_t)(pnx_sp0_src + (uint32_t)(-8)), 5u, 0x10350958u, t1, in_esi, ebx, in_edi, edx, esi, 0u, 0u, (pnx_esp - 0x1cu));
         t2 = (*out_edx);
         if (xi_ld32(XI_PTR(unsigned char *, esi) + (-4)) == 0u) goto L_10017b63;
         eax = xi_ld32(XI_PTR(unsigned char *, esi) + (-4));
         edx = t2;
         if (eax != 1u) goto L_10017b7b;
-        xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))));
-        xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-28), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0))));
+        xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))));
+        xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-28), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0))));
         t3 = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
-        xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-20)));
-    t4 = (uint32_t)(uintptr_t)(Shader_do__snprintf_shared_step((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xcu), t3, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)));
+        pnx_esp = pnx_sp0_src - 0xcu;
+    t4 = (uint32_t)(uintptr_t)(Shader_do__snprintf_shared_step((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xcu), t3, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)));
         t5 = (*out_edx);
         eax = t4;
         edx = t5;
@@ -104,13 +103,13 @@ L_10017b86: ;
     *out_edx = edx;
     return (eax & 0xffffff00u) | (uint8_t)ebx;
 L_10017b63: ;
-    xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))));
-    xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-28), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (0))) + (0))));
+    xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))));
+    xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-28), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (0))) + (0))));
     *out_edx = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
     t6 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (0))) + (0));
     t7 = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
-    xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t8 = (uint32_t)(uintptr_t)(Shader_do__snprintf_shared_step_a((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xcu), t6, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), &pnx_callee_eax));
+    pnx_esp = pnx_sp0_src - 0x14u;
+    t8 = (uint32_t)(uintptr_t)(Shader_do__snprintf_shared_step_a((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xcu), t6, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), t6, &pnx_callee_eax));
     t9 = (*out_edx);
     eax = t8;
     edx = t9;

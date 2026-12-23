@@ -3,7 +3,7 @@
 #include "CameraCache_CacheViewProjection_100441c0.h"
 #include "KO_MapLocation_fn_1000bdb0_1000bdb0.h"
 
-void CameraCache_CacheViewProjection(uint32_t param_1, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi)
+void CameraCache_CacheViewProjection(uint32_t param_1, uint32_t in_ebx, uint32_t in_esi, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a

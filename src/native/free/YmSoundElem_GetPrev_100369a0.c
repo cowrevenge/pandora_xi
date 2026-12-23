@@ -3,17 +3,16 @@
 #include "YmSoundElem_GetPrev_100369a0.h"
 #include "YmSoundElem_find_previous_in_list_100369d0.h"
 
-void YmSoundElem_GetPrev(unsigned char *self)
+void YmSoundElem_GetPrev(unsigned char *self, uint32_t pnx_sp0_src)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t1 = (uint32_t)(uintptr_t)((YmSoundElem_find_previous_in_list((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u));
     if (t1 == 0u) goto L_100369ba;
     eax = t1;

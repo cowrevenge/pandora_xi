@@ -6,7 +6,7 @@
 #include "sqMemRealloc_10275eb0.h"
 #include "sqgxShapeIndexBufferBegin_1028aa90.h"
 
-void sqgxContext_BatchIndices(uint32_t pnx_entry, uint32_t arg1, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void sqgxContext_BatchIndices(uint32_t pnx_entry, uint32_t arg1, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -14,9 +14,8 @@ void sqgxContext_BatchIndices(uint32_t pnx_entry, uint32_t arg1, uint32_t arg3, 
     uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
-    unsigned char pnx_frame[88];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 48;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x10u;
 uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
@@ -112,12 +111,12 @@ E_1028a820:
     eax = (XI_GLOBAL(uint32_t, 0x1099d200u));
     ecx = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (2564));
 E_1028a833:
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_ebp = in_ebp;
-    SqgxDlist_in_file_sqgxDlist(0u, XI_CAST(unsigned char *, ecx), arg_0x4, arg_0x8, arg_0xc, ebp, ebx, edi, esi, zf, ebp, ebx, edi, esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ebp), (uint32_t *)(uintptr_t)(out_ebx), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edi), (uint32_t *)(uintptr_t)(out_edx), (uint32_t *)(uintptr_t)(out_esi)); return;
+    SqgxDlist_in_file_sqgxDlist(0u, XI_CAST(unsigned char *, ecx), arg_0x4, arg_0x8, arg_0xc, ebp, ebx, edi, esi, zf, ebp, ebx, edi, esi, pnx_esp, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ebp), (uint32_t *)(uintptr_t)(out_ebx), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edi), (uint32_t *)(uintptr_t)(out_edx), (uint32_t *)(uintptr_t)(out_esi)); return;
     return;
 L_1028a83c: ;
 E_1028a83c:
@@ -132,8 +131,8 @@ E_1028a83c:
 E_1028a84a:
         *out_ecx = ecx;
         *out_edx = in_edx;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-        (SqgxShape_FillBuffers(0u, eax, ebp, edi, esi, ebp, edi, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        pnx_esp = pnx_sp0_src - 0x10u;
+        (SqgxShape_FillBuffers(0u, eax, ebp, edi, esi, ebp, edi, esi, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         t1 = (*out_ecx);
         t2 = (*out_edx);
         eax = (XI_GLOBAL(uint32_t, 0x1099d200u));
@@ -157,8 +156,8 @@ E_1028a866:
         t4 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (2384));
         *out_eax = ebp * 4u;
         *out_edx = t4;
-        xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        t5 = sqMemRealloc(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))), t4, ebp * 4u, 0x103b98a8u, 0x11au, eax, ebp, ebx, (XI_GLOBAL(uint32_t, 0x1099d200u)), edi, edx, esi, eax, ebp, ebx, edi, edx, esi, t4, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        pnx_esp = pnx_sp0_src - 0x10u;
+        t5 = sqMemRealloc(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))), t4, ebp * 4u, 0x103b98a8u, 0x11au, eax, ebp, ebx, edi, edx, esi, ebp, ebx, edi, esi, (pnx_esp - 0x14u), t4, ebp * 4u, 0x103b98a8u, 0x11au, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t6 = (*out_edx);
         t7 = (XI_GLOBAL(uint32_t, 0x1099d200u));
         xi_st32(XI_PTR(unsigned char *, t7) + (2384), (uint32_t)(t5));
@@ -201,8 +200,8 @@ E_1028a8d7:
             eax = xi_ld32(XI_PTR(unsigned char *, esi) + (2456));
 E_1028a8e1:
             *out_eax = eax;
-            xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-            t10 = (sqgxShapeIndexBufferBegin(), 0u);
+            pnx_esp = pnx_sp0_src - 0x10u;
+            t10 = (sqgxShapeIndexBufferBegin((pnx_esp - 0x4u)), 0u);
             eax = t10;
             esi = (XI_GLOBAL(uint32_t, 0x1099d200u));
         }
@@ -249,11 +248,11 @@ E_1028a93d:
                 *out_eax = eax;
                 *out_ecx = ecx;
                 *out_edx = arg1;
-                xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-                t11 = (SqgxShape_FillBuffers(0u, eax, ebp, edi, esi, ebp, edi, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+                pnx_esp = pnx_sp0_src - 0x10u;
+                t11 = (SqgxShape_FillBuffers(0u, eax, ebp, edi, esi, ebp, edi, esi, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
                 t12 = (*out_ecx);
                 t13 = (*out_edx);
-                (sqgxShapeIndexBufferBegin(), 0u);
+                (sqgxShapeIndexBufferBegin((pnx_esp - 0x4u)), 0u);
                 esi = (XI_GLOBAL(uint32_t, 0x1099d200u));
             }
 E_1028a951:

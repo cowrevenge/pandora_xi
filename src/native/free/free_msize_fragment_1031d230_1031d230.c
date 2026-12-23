@@ -3,15 +3,14 @@
 #include "free_msize_fragment_1031d230_1031d230.h"
 #include "free_msize_finally_unlock_1031d233_1031d233.h"
 
-uint32_t free_msize_fragment_1031d230(uint32_t eax, uint32_t ebp, uint32_t ecx, uint32_t edx, uint32_t esi, uint32_t in_ebp, uint32_t in_esi)
+uint32_t free_msize_fragment_1031d230(uint32_t eax, uint32_t ebp, uint32_t ecx, uint32_t edx, uint32_t esi, uint32_t in_ebp, uint32_t in_esi, uint32_t pnx_sp0_src)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    uint32_t pnx_callee_edx = 0u;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 /* The original loads esi from [ebp-0x20]. In our model, ebp is on the guest stack.
        Since this function has no frame setup shown, we need to read ebp from the guest context.
        However, the recompiler shows it uses ebp directly. We'll simulate by reading from the 
-       appropriate location relative to (uint32_t)(uintptr_t)(pnx_sp0 + (0)). But since there's no push ebp / mov ebp, esp pattern,
+       appropriate location relative to (uint32_t)(pnx_sp0_src + (uint32_t)(0)). But since there's no push ebp / mov ebp, esp pattern,
        ebp must be set up by the caller or is a parameter. Given stack_args=0 and thiscall-like 
        patterns in VC6, let's assume ebp is available via in_ebp conceptually, but we can't access 
        it directly in cow_fn without passing it. 
@@ -24,10 +23,10 @@ uint32_t free_msize_fragment_1031d230(uint32_t eax, uint32_t ebp, uint32_t ecx, 
        For the tail call, we need to preserve the register state (especially esi) for the callee.
        The simplest approach: read esi from [ebp-0x20] where ebp comes from the guest context.
        Since cow_fn doesn't have direct access to in_ebp in a clean way without passing it,
-       and the contract says stack_args = 0, let me reconsider - perhaps this is a thiscall 
+       and the contract says stack_args=0, let me reconsider - perhaps this is a thiscall 
        with ecx as self, and ebp is part of the frame set up by caller.
        
-       Given the constraints, I'll pass (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (0)) and derive what we can. The key insight: the tail call
+       Given the constraints, I'll pass (uint32_t)(pnx_sp0_src + (uint32_t)(0)) and derive what we can. The key insight: the tail call
        to 0x1031d233 must receive the same register state. We load esi, then call the target. */
     
     /* Read ebp from guest context - but we only have g pointer. Let's use a different approach:
@@ -60,6 +59,6 @@ uint32_t free_msize_fragment_1031d230(uint32_t eax, uint32_t ebp, uint32_t ecx, 
     /* For now, perform the tail call to 0x1031d233 using cdecl since no convention is specified 
        and it's a jump (tail call). The esi value needs to be set before the call. */
     
-    return (free_msize_finally_unlock_1031d233(0u, 0u, 0u), 0u);
+    return (free_msize_finally_unlock_1031d233(0u, 0u, &pnx_callee_edx), 0u);
     return 0u;
 }

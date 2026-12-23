@@ -67,6 +67,18 @@ def callers_of(names):
     return hit
 
 
+def refused_now():
+    import csv
+    out = set()
+    try:
+        for row in csv.reader(open(os.path.join(ROOT, 'build', 'native_refusals.csv'), encoding='utf-8')):
+            if row and re.fullmatch(r'[0-9a-f]{8}', row[0].strip()):
+                out.add(row[0].strip())
+    except OSError:
+        pass
+    return out
+
+
 def render(entries, rnd):
     entries = sorted(entries)
     n = len(entries)
@@ -110,6 +122,7 @@ def main():
         print('STOP: no entries given')
         sys.exit(2)
     seen = set()
+    sweeps, swept = 0, set()
     for rnd in range(1, a.rounds + 1):
         print('round %d: indexing headers ...' % rnd, flush=True)
         before = headers()
@@ -119,6 +132,19 @@ def main():
         moved = {e for e in todo if before.get(e, (None, None))[1] != after.get(e, (None, None))[1]}
         print('round %d: %d rendered, %d prototype(s) moved' % (rnd, len(todo), len(moved)), flush=True)
         if not moved:
+            # A unit refused while a callee it names was still moving stays refused once the callee settles,
+            # because nothing moved after it. Render the refused rows once more against the settled headers
+            # (at most twice); a rule that truly refuses them refuses again, and the loop ends.
+            if sweeps < 2:
+                ref = refused_now() & seen
+                ref -= swept
+                if ref:
+                    sweeps += 1
+                    swept |= ref
+                    print('round %d: nothing moved; sweeping %d refused unit(s) against the settled headers'
+                          % (rnd, len(ref)), flush=True)
+                    todo = ref
+                    continue
             break
         names = {after[e][0] for e in moved if e in after} | {before[e][0] for e in moved if e in before}
         print('round %d: finding callers of %d moved unit(s) ...' % (rnd, len(names)), flush=True)

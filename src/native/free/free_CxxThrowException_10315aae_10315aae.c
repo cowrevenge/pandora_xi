@@ -2,11 +2,10 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_CxxThrowException_10315aae_10315aae.h"
 
-uint32_t free_CxxThrowException_10315aae(uint32_t pnx_entry, uint32_t in_df, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t free_CxxThrowException_10315aae(uint32_t pnx_entry, uint32_t in_df, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[132];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 92;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x3cu;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
@@ -33,24 +32,24 @@ E_10315aae:
     xi_st32(pnx_sp0 + (-48), (uint32_t)(8u));
     t1 = arg_0x4;
     esi = 0x1034a200u;
-    edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-36));
+    edi = (uint32_t)(pnx_sp0_src + (uint32_t)(-36));
     ecx = 8u;
     while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
     xi_st32(pnx_sp0 + (-12), (uint32_t)(t1));
     t2 = arg_0x8;
     xi_st32(pnx_sp0 + (-8), (uint32_t)(t2));
-    xi_st32(pnx_sp0 + (-48), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
+    xi_st32(pnx_sp0 + (-48), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
     t3 = xi_ld32(pnx_sp0 + (-20));
     xi_st32(pnx_sp0 + (-52), (uint32_t)(t3));
     t4 = xi_ld32(pnx_sp0 + (-32));
     xi_st32(pnx_sp0 + (-56), (uint32_t)(t4));
     t5 = xi_ld32(pnx_sp0 + (-36));
     xi_st32(pnx_sp0 + (-60), (uint32_t)(t5));
-    *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16));
+    *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-16));
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (-64), xi_ld32(pnx_sp0 + (-44)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2cu);
 
-    t6 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103290ecu)), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(t5), (uint32_t)(uintptr_t)(t4), (uint32_t)(uintptr_t)(t3), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));   /* kernel32.dll!RaiseException */
+    t6 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103290ecu)), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(t5), (uint32_t)(uintptr_t)(t4), (uint32_t)(uintptr_t)(t3), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));   /* kernel32.dll!RaiseException */
     t7 = (*out_edx);
     eax = t6;
     edx = t7;

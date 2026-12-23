@@ -3,11 +3,10 @@
 #include "CD3DXBlt_BltSame_102defd5.h"
 #include "CD3DXBlt_BltSame_DXTn_102ddda6.h"
 
-uint32_t CD3DXBlt_BltSame(uint32_t pnx_entry, unsigned char *self, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CD3DXBlt_BltSame(uint32_t pnx_entry, unsigned char *self, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[104];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 64;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x20u;
 unsigned af;
     unsigned cf;
     uint32_t eax;
@@ -87,8 +86,8 @@ E_102df03e:
 E_102df043:
         *out_eax = eax;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-32)));
-    t2 = (uint32_t)(uintptr_t)(CD3DXBlt_BltSame_DXTn((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, (uint32_t *)(uintptr_t)(out_edx)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
+    t2 = (uint32_t)(uintptr_t)(CD3DXBlt_BltSame_DXTn((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_df, (uint32_t *)(uintptr_t)(out_edx)));
         t3 = (*out_edx);
         eax = t2;
         edx = t3;

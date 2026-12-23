@@ -3,13 +3,12 @@
 #include "png_read_start_row_102c6d9f.h"
 #include "png_malloc_102c43fc.h"
 
-void png_read_start_row(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void png_read_start_row(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[88];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 48;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x10u;
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
@@ -101,9 +100,9 @@ E_102c6d9f:
     t1 = arg_0x4;
     t2 = xi_ld32(XI_PTR(unsigned char *, t1) + (120));
     xi_st32(XI_PTR(unsigned char *, t1) + (120), (uint32_t)(0u));
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
 
-    pnx_gcall(0x102beba8u, 0x2u, 0u, (uint32_t)(uintptr_t)(self), 0u, 1u, (uint32_t)(uintptr_t)(t1));
+    pnx_gcall_at(pnx_esp, 0x102beba8u, 0x2u, 0u, (uint32_t)(uintptr_t)(self), 0u, 1u, (uint32_t)(uintptr_t)(t1));
     esi = t1;
     loc_10 = t1;
 E_102c6db1:
@@ -291,9 +290,9 @@ E_102c6f78:
 E_102c6f7a:
     t24 = (uint32_t)((int32_t)(eax + 7u) >> 3u) + (((edi + 7u & 0xfffffff8u) * eax + 7u) >> 3u) + 0x41u;
     *out_eax = t24;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
 
-    t25 = png_malloc(0u, XI_CAST(unsigned char *, ecx), esi, t24, in_ebp, ebx, edi, edx, esi, edi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t25 = png_malloc(0u, XI_CAST(unsigned char *, ecx), esi, t24, ebx, edi, edx, esi, edi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t26 = (*out_ecx);
     t27 = (*out_edx);
     eax = t25;
@@ -304,9 +303,9 @@ E_102c6f9d:
     xi_st32(XI_PTR(unsigned char *, esi) + (236), (uint32_t)(eax + 0x20u));
     t28 = xi_ld32(XI_PTR(unsigned char *, esi) + (216)) + 1u;
     *out_eax = t28;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-20)));
+    pnx_esp = pnx_sp0_src - 0x14u;
 
-    t29 = png_malloc(0u, XI_CAST(unsigned char *, ecx), esi, t28, in_ebp, ebx, edi, edx, esi, edi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t29 = png_malloc(0u, XI_CAST(unsigned char *, ecx), esi, t28, ebx, edi, edx, esi, edi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t30 = (*out_edx);
     eax = t29;
     edx = t30;
@@ -314,9 +313,9 @@ E_102c6f9d:
 E_102c6fbc:
     t31 = xi_ld32(XI_PTR(unsigned char *, edi) + (0));
     xi_st32(XI_PTR(unsigned char *, esi) + (232), (uint32_t)(eax));
-    xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-28)));
+    pnx_esp = pnx_sp0_src - 0x1cu;
 
-    pnx_gcall(0x102c44f9u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(eax), 0u, (uint32_t)(uintptr_t)(t31 + 1u));
+    pnx_gcall_at(pnx_esp, 0x102c44f9u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(eax), 0u, (uint32_t)(uintptr_t)(t31 + 1u));
 E_102c6fcf:
     t32 = xi_ld32(XI_PTR(unsigned char *, esi) + (108));
     xi_st32(XI_PTR(unsigned char *, esi) + (108), (uint32_t)(t32 | 0x40u));

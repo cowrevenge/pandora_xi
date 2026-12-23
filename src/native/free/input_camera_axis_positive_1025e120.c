@@ -4,11 +4,9 @@
 #include "CTkInputCtrl_fn_10123a70_10123a70.h"
 #include "input_get_action_block_flag_10123ee0.h"
 
-uint32_t input_camera_axis_positive(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t input_camera_axis_positive(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t in_fswx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    uint32_t pnx_esp = pnx_sp0_src;
 double d11;
     double d7;
     uint32_t eax;
@@ -38,7 +36,7 @@ double d11;
 E_1025e120:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
-    t1 = (input_get_action_block_flag(in_eax, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t1 = (input_get_action_block_flag((uint32_t *)(uintptr_t)(out_eax)), 0u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if ((uint8_t)t1 != 1u)
@@ -52,8 +50,8 @@ E_1025e120:
 E_1025e129:
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t4 = pnx_gcall(0x10123970u, 0x2u, 0u, (uint32_t)(uintptr_t)(ecx), 0u, 2u, 0x3fu, 6u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t4 = pnx_gcall_at(pnx_esp, 0x10123970u, 0x2u, 0u, (uint32_t)(uintptr_t)(ecx), 0u, 2u, 0x3fu, 6u);
     t5 = (*out_ecx);
     t6 = (*out_edx);
     d7 = xi_fpop(pnx_st, pnx_top);
@@ -68,8 +66,8 @@ E_1025e129:
 E_1025e142:
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t8 = pnx_gcall(0x10123970u, 0x2u, 0u, (uint32_t)(uintptr_t)(ecx), 0u, 2u, 0x3fu, 7u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t8 = pnx_gcall_at(pnx_esp, 0x10123970u, 0x2u, 0u, (uint32_t)(uintptr_t)(ecx), 0u, 2u, 0x3fu, 7u);
     t9 = (*out_ecx);
     t10 = (*out_edx);
     d11 = xi_fpop(pnx_st, pnx_top);
@@ -82,8 +80,8 @@ E_1025e142:
     ecx = t9;
     edx = t10;
 E_1025e15b:
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t12 = CTkInputCtrl_fn_10123a70(0x3fu, 0xa9u, 4u, ecx, (*out_edx), (*out_edx), 0xa9u, 0xffffffffu, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t12 = CTkInputCtrl_fn_10123a70(0x3fu, 0xa9u, 4u, (*out_edx), (pnx_esp - 0x14u), 0xa9u, 0xffffffffu, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     if ((uint8_t)t12 == 0u)
     {
         eax = t12;

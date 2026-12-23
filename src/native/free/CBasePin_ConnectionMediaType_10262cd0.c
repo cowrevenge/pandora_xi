@@ -4,11 +4,10 @@
 #include "CMediaType_InitMediaType_1026a510.h"
 #include "CopyMediaType_1026a6a0.h"
 
-uint32_t CBasePin_ConnectionMediaType(unsigned char *self, uint32_t arg1, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t arg_0x8, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
+uint32_t CBasePin_ConnectionMediaType(unsigned char *self, uint32_t arg1, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
 {
-    unsigned char pnx_frame[104];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 64;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x20u;
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
@@ -34,9 +33,9 @@ uint32_t eax;
 ;
     xi_st32(pnx_sp0 + (-4), (uint32_t)(0xffffffffu));
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0x10327b98u));
-    xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-12), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, in_fs_base) + (0))));
+    xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-12), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, in_fs_base) + (0))));
     t1 = xi_ld32(XI_PTR(unsigned char *, in_fs_base) + (0));
-    xi_st32(XI_PTR(unsigned char *, in_fs_base) + (0), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))));
+    xi_st32(XI_PTR(unsigned char *, in_fs_base) + (0), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-12))));
     xi_st32(pnx_sp0 + (-16), (uint32_t)(in_ebx));
     xi_st32(pnx_sp0 + (-20), (uint32_t)(in_esi));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(in_edi));
@@ -56,8 +55,8 @@ L_10262d09: ;
     arg_0x8 = (uint32_t)(t2);
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (-36), xi_ld32(pnx_sp0 + (-24)));
-    pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032918cu)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t2));   /* kernel32.dll!EnterCriticalSection */
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x24u);
+    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032918cu)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t2));   /* kernel32.dll!EnterCriticalSection */
     t3 = (*out_ecx);
     t4 = (*out_edx);
     xi_st32(pnx_sp0 + (-4), (uint32_t)(0u));
@@ -82,13 +81,13 @@ L_10262d09: ;
     *out_of = ((arg1 ^ arg1 + 0x28u) & (arg1 + 0x28u ^ 0x28u)) >> 0x1fu;
     *out_eax = eax;
     *out_ecx = ecx;
-    xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    t5 = CopyMediaType(ebx, arg1 + 0x28u, 0u, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+    pnx_esp = pnx_sp0_src - 0x18u;
+    t5 = CopyMediaType(ebx, arg1 + 0x28u, 0u, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     t6 = (*out_ecx);
     t7 = (*out_edx);
     xi_st32(pnx_sp0 + (-28), (uint32_t)(esi));
     *out_edx = t7;
-    pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329188u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));   /* kernel32.dll!LeaveCriticalSection */
+    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329188u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));   /* kernel32.dll!LeaveCriticalSection */
     t8 = (*out_edx);
     t9 = xi_ld32(pnx_sp0 + (-12));
     xi_st32(XI_PTR(unsigned char *, in_fs_base) + (0), (uint32_t)(t9));
@@ -100,13 +99,13 @@ L_10262d09: ;
 L_10262d51: ;
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
+    pnx_esp = pnx_sp0_src - 0x18u;
     t10 = (CMediaType_InitMediaType(XI_CAST(unsigned char *, ebx), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t11 = (*out_ecx);
     t12 = (*out_edx);
     xi_st32(pnx_sp0 + (-28), (uint32_t)(esi));
     *out_edx = t12;
-    pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329188u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));   /* kernel32.dll!LeaveCriticalSection */
+    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329188u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));   /* kernel32.dll!LeaveCriticalSection */
     t13 = (*out_edx);
     t14 = xi_ld32(pnx_sp0 + (-12));
     t15 = xi_ld32(pnx_sp0 + (-20));

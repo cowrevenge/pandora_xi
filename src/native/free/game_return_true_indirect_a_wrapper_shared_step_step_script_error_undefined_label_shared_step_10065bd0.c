@@ -5,11 +5,10 @@
 #include "script_error_undefined_label_shared_step_1006ba20.h"
 #include "script_preprocess_file_shared_step_1006baf0.h"
 
-void game_return_true_indirect_a_wrapper_shared_step_step_script_error_undefined_label_shared_step(uint32_t pnx_entry, unsigned char *self, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void game_return_true_indirect_a_wrapper_shared_step_step_script_error_undefined_label_shared_step(uint32_t pnx_entry, unsigned char *self, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[88];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 48;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x10u;
 uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
@@ -72,8 +71,8 @@ E_10065be6:
         edi = edi - 0x8000u;
 E_10065bf7:
         *out_eax = eax;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        t1 = Allocator_Generic(0x800cu, (*out_eax), edx, (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+        t1 = Allocator_Generic(0x800cu, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
         t2 = (*out_edx);
         if (t1 == 0u)
         {
@@ -81,7 +80,7 @@ E_10065bf7:
             edx = t2;
 E_10065c1e:
             *out_edx = edx;
-            xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
+            pnx_esp = pnx_sp0_src - 0x10u;
             (script_preprocess_file_shared_step(XI_CAST(uint32_t *, ebx), XI_CAST(uint32_t *, 0u)), 0u);
             t7 = (*out_ecx);
             t8 = (*out_edx);
@@ -97,7 +96,7 @@ E_10065c1e:
 E_10065c0a:
             *out_eax = eax;
             *out_edx = edx;
-            xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+            pnx_esp = pnx_sp0_src - 0x10u;
             t3 = (script_error_undefined_label_shared_step(XI_CAST(uint32_t *, esi)), 0u);
             t4 = (*out_edx);
             *out_edx = t4;
@@ -148,8 +147,8 @@ E_10065c56:
         edx = t10;
 E_10065c70:
         *out_eax = eax;
-        xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-8)));
-        t12 = Allocator_Generic(0x800cu, (*out_eax), edx, (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+        t12 = Allocator_Generic(0x800cu, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
         t13 = (*out_edx);
         if (t12 == 0u)
         {
@@ -157,7 +156,7 @@ E_10065c70:
             edx = t13;
 E_10065c9c:
             *out_edx = edx;
-            xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
+            pnx_esp = pnx_sp0_src - 0x10u;
             (script_preprocess_file_shared_step(XI_CAST(uint32_t *, ebx), XI_CAST(uint32_t *, 0u)), 0u);
             t18 = (*out_ecx);
             t19 = (*out_edx);
@@ -174,7 +173,7 @@ E_10065c9c:
 E_10065c83:
             *out_eax = eax;
             *out_edx = edx;
-            xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+            pnx_esp = pnx_sp0_src - 0x10u;
             t14 = (script_error_undefined_label_shared_step(XI_CAST(uint32_t *, esi)), 0u);
             t15 = (*out_edx);
             *out_edx = t15;

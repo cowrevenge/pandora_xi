@@ -4,14 +4,14 @@
 #include "ResourceIter_FindOrStartTask_10073d80.h"
 #include "Scheduler_Kill_10056ef0.h"
 
-void YmScheduler_LoadAndKill(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t *out_eax)
+void YmScheduler_LoadAndKill(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t pnx_sp0_src, uint32_t *out_eax)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[84];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 44;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0xcu;
 uint32_t eax;
     uint32_t t1;
     uint32_t t2;
@@ -21,10 +21,10 @@ uint32_t eax;
 ;
     xi_st32(pnx_sp0 + (-4), (uint32_t)(1u));
     xi_st32(pnx_sp0 + (-8), (uint32_t)(arg1));
-    xi_st32(pnx_sp0 + (-12), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4))));
+    xi_st32(pnx_sp0 + (-12), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
     *out_eax = arg1;
-    xi_st32(pnx_sp0 + (-16), xi_ld32(pnx_sp0 + (0)));
-    t1 = (ResourceIter_FindOrStartTask((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)), arg1, 1u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x10u);
+    t1 = (ResourceIter_FindOrStartTask((uint32_t)(pnx_sp0_src + (uint32_t)(4)), arg1, 1u, 0u, 0u, 0u, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
     if (xi_ld32(XI_PTR(unsigned char *, t1) + (0)) == 0u)
     {
         eax = xi_ld32(XI_PTR(unsigned char *, t1) + (0));
@@ -34,11 +34,11 @@ uint32_t eax;
         eax = xi_ld32(XI_PTR(unsigned char *, t1) + (0));
         xi_st32(pnx_sp0 + (-4), (uint32_t)(arg2));
         xi_st32(pnx_sp0 + (-8), (uint32_t)(7u));
-        xi_st32(pnx_sp0 + (-12), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4))));
+        xi_st32(pnx_sp0 + (-12), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
         *out_eax = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
         t2 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        t3 = pnx_gcall(0x10072290u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4))), 7u, (uint32_t)(uintptr_t)(arg2));
+        pnx_esp = pnx_sp0_src - 0x0u;
+        t3 = pnx_gcall_at(pnx_esp, 0x10072290u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))), 7u, (uint32_t)(uintptr_t)(arg2));
         if (xi_ld32(XI_PTR(unsigned char *, t3) + (0)) == 0u)
         {
             eax = xi_ld32(XI_PTR(unsigned char *, t3) + (0));
@@ -50,8 +50,8 @@ uint32_t eax;
             xi_st32(pnx_sp0 + (-8), (uint32_t)(arg3));
             *out_eax = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
             t4 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
-            xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-            t5 = (Scheduler_Kill(XI_CAST(unsigned char *, t4), arg3, arg4, 0u, 0u, &pnx_callee_edx), 0u);
+            pnx_esp = pnx_sp0_src - 0x0u;
+            t5 = (Scheduler_Kill(XI_CAST(unsigned char *, t4), arg3, arg4, 0u, (pnx_esp - 0xcu), &pnx_callee_edx), 0u);
             eax = t5;
         }
     }

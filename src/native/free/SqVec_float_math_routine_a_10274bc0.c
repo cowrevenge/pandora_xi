@@ -3,11 +3,10 @@
 #include "SqVec_float_math_routine_a_10274bc0.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
-void SqVec_float_math_routine_a(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+void SqVec_float_math_routine_a(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t in_fswx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 double d1;
     double d11;
     double d2;
@@ -61,7 +60,7 @@ double d1;
     *out_edx = in_edx;
     d3 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, x0 + (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (0))) * (double)(int32_t)(XI_GLOBAL(uint32_t, 0x103b27acu)));
     xi_fpush(pnx_st, pnx_top, d3);
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t4 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
     t5 = (*out_ecx);
     t6 = (*out_edx);

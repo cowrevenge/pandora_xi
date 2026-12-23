@@ -3,8 +3,9 @@
 #include "format_ipv4_address_10103680.h"
 #include "fn_10312031_10312031.h"
 
-uint32_t format_ipv4_address(uint32_t param_1, uint32_t in_ebp, uint32_t saved_ebx, uint32_t saved_edi, uint32_t saved_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t format_ipv4_address(uint32_t param_1, uint32_t in_ebp, uint32_t saved_ebx, uint32_t saved_edi, uint32_t saved_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -97,7 +98,7 @@ const uint32_t global = (XI_GLOBAL(uint32_t, 0x104E0AF4u));
     *out_esi = esi;
     *out_edi = edi;
 
-    const uint32_t call_eax = fn_10312031(0u, XI_CAST(unsigned char *, 0x104DFDA0u), 0x10364804u, edi, eax, in_ebp, ecx, edx, esi, edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
+    const uint32_t call_eax = fn_10312031(0u, XI_CAST(unsigned char *, 0x104DFDA0u), 0x10364804u, edi, in_ebp, edx, esi, esi, (pnx_esp - 0x1cu), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
 
     /* Restore callee-saved registers as the original pops them. */
     *out_ebx = saved_ebx;

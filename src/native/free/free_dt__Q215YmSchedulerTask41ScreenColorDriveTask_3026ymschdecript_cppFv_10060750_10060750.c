@@ -6,11 +6,10 @@
 #include "camera_manager_set_scheduler_caster_10014ef0.h"
 #include "camera_manager_set_scheduler_target_10014f20.h"
 
-uint32_t free_dt__Q215YmSchedulerTask41ScreenColorDriveTask_3026ymschdecript_cppFv_10060750(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t free_dt__Q215YmSchedulerTask41ScreenColorDriveTask_3026ymschdecript_cppFv_10060750(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[76];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 36;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -72,7 +71,7 @@ E_10060773:
     t2 = xi_ld32(self + (68));
     *out_eax = t2;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t3 = (OnMove__Q215YmSchedulerTask41ScreenColorDriveTask_3026ymschdecript_cppFv_shared_step(t2), 0u);
     t4 = (*out_edx);
     XI_GLOBAL(uint32_t, 0x1047bf30u) = (uint32_t)(0u);
@@ -84,8 +83,8 @@ E_100607c0:
 L_100607c3: ;
 E_100607c3:
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t11 = (uint32_t)(uintptr_t)((CMoTask_Destructor((uint32_t)(uintptr_t)(self), eax, edx), 0u));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
+    t11 = (uint32_t)(uintptr_t)((CMoTask_Destructor((uint32_t)(uintptr_t)(self), eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u));
     t12 = (*out_ecx);
     t13 = (*out_edx);
     if (!(arg1 & 1u))
@@ -99,8 +98,8 @@ E_100607c3:
         edx = t13;
 E_100607d1:
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        pnx_gcall(0x10028710u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)));
+    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
+        pnx_gcall_at(pnx_esp, 0x10028710u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)));
         t14 = (*out_edx);
         edx = t14;
     }
@@ -119,7 +118,7 @@ E_10060790:
     t5 = xi_ld32(self + (68));
     *out_eax = eax;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t6 = (camera_manager_set_scheduler_caster(t5), 0u);
     t7 = (*out_edx);
     XI_GLOBAL(uint32_t, 0x1047bf2cu) = (uint32_t)(0u);
@@ -138,7 +137,7 @@ E_100607ad:
     t8 = xi_ld32(self + (68));
     *out_eax = eax;
     *out_edx = t8;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t9 = (camera_manager_set_scheduler_target(t8), 0u);
     t10 = (*out_edx);
     XI_GLOBAL(uint32_t, 0x1047bf28u) = (uint32_t)(0u);

@@ -3,11 +3,9 @@
 #include "Chn_InitDefaults_1027e080.h"
 #include "SqcoConnector_Init_1028d710.h"
 
-void Chn_InitDefaults(uint32_t in_edx, uint32_t arg_0x4)
+void Chn_InitDefaults(uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 uint32_t t1;
     t1 = arg_0x4;
     xi_st32(XI_PTR(unsigned char *, t1) + (0), (uint32_t)(1u));

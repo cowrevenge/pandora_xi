@@ -3,16 +3,15 @@
 #include "YkWndSearchMain_fn_1020b4b0_1020b4b0.h"
 #include "YkWndSearchMain_YkWndSearchMain_read_members_for_YkWndSearchMenuZone_MakeListBase_1020b4a0.h"
 
-uint32_t YkWndSearchMain_fn_1020b4b0(struct YkWndSearchMain *self, uint32_t in_edx, uint32_t arg_0x4, uint32_t *out_eax)
+uint32_t YkWndSearchMain_fn_1020b4b0(struct YkWndSearchMain *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     if ((int32_t)(((uint32_t)((int32_t)arg_0x4 >> 4u) & 0xfu) + 0xbu) >= 25) goto L_1020b4cb;
     eax = ((uint32_t)((int32_t)arg_0x4 >> 4u) & 0xfu) + 0xbu;
     arg_0x4 = (uint32_t)(eax);
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     return (YkWndSearchMain_YkWndSearchMain_read_members_for_YkWndSearchMenuZone_MakeListBase((uint32_t)(uintptr_t)(self), in_edx, (uint32_t *)(uintptr_t)(out_eax)), *out_eax);
 L_1020b4cb: ;
     return 0u;

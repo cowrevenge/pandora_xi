@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void OnDeleteTarget_do_Constructor(uint32_t param_1, uint32_t *out_eax, uint32_t *out_edx);
+void OnDeleteTarget_do_Constructor(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx);

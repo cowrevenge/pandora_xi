@@ -1,12 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10093db0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "send_0x00C_gameok_10093db0.h"
+#include "gcZoneSendQue_SetIfNotQueued_10097fd0.h"
 
-uint32_t send_0x00C_gameok(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t send_0x00C_gameok(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    uint32_t pnx_callee_eax = 0u;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -25,10 +26,10 @@ uint32_t eax;
     }
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t1 = pnx_gcall(0x100fc3c0u, 0x0u, 0u, 0u, 0u, 3u, 0xcu, 0u, 0u);
-    t2 = in_ecx;
-    t3 = machine_edx;
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t1 = pnx_gcall_at(pnx_esp, 0x100fc3c0u, 0x0u, 0u, 0u, 0u, 3u, 0xcu, 0u, 0u);
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if (t1 != 0u)
     {
         eax = t1;
@@ -61,9 +62,9 @@ L_10093dce: ;
     XI_GLOBAL(uint32_t, 0x1047d3f0u) = (uint32_t)(1u);
 ;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t6 = pnx_gcall(0x10097fd0u, 0x0u, 0u, 0u, 0u, 2u, 0u, 0u);
-    t7 = machine_edx;
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t6 = gcZoneSendQue_SetIfNotQueued(XI_CAST(unsigned char *, 0u), 0u, 0u, edx, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t7 = (*out_edx);
     eax = t6;
     edx = t7;
 L_10093e1f: ;

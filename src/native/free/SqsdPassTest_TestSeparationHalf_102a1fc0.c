@@ -5,12 +5,11 @@
 #include "SqVec_Length_102746e0.h"
 #include "SqgxContext_TestClipBounds_10284020.h"
 
-void SqsdPassTest_TestSeparationHalf(uint32_t in_esi, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+void SqsdPassTest_TestSeparationHalf(uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[120];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 80;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x30u;
 double d1;
     double d2;
     double d3;
@@ -23,31 +22,31 @@ double d1;
     uint32_t t9;
 ;
     xi_st32(pnx_sp0 + (-28), (uint32_t)(in_esi));
-    xi_st32(pnx_sp0 + (-32), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24))));
+    xi_st32(pnx_sp0 + (-32), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-24))));
     d1 = (double)(float)xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg_0x4) + (20)) - (double)xi_ldf32(XI_PTR(unsigned char *, arg_0x4) + (32)));
     xi_stf32(pnx_sp0 + (-24), (float)((float)d1));
     d2 = (double)(float)xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg_0x4) + (24)) - (double)xi_ldf32(XI_PTR(unsigned char *, arg_0x4) + (36)));
     xi_stf32(pnx_sp0 + (-20), (float)((float)d2));
     d3 = (double)(float)xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg_0x4) + (28)) - (double)xi_ldf32(XI_PTR(unsigned char *, arg_0x4) + (40)));
     xi_stf32(pnx_sp0 + (-16), (float)((float)d3));
-    *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24));
+    *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-24));
     t4 = arg_0x4;
-    xi_st32(pnx_sp0 + (-52), xi_ld32(pnx_sp0 + (-28)));
-    t5 = SqVec_Length((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24)), 0u, 0u, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x34u);
+    t5 = SqVec_Length((uint32_t)(pnx_sp0_src + (uint32_t)(-24)), (*out_edx), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx));
     t6 = (*out_ecx);
     d7 = xi_fpop(pnx_st, pnx_top);
-    xi_st32(pnx_sp0 + (-36), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))));
+    xi_st32(pnx_sp0 + (-36), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-12))));
     xi_st32(pnx_sp0 + (-40), (uint32_t)(t4 + 0x14u));
     d8 = xi_fr(pnx_fcw, d7 * (double)(XI_GLOBAL(float, 0x10329a08u)));
     arg_0x4 = xi_as_u32((float)((float)d8));
-    *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12));
-    xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-32)));
-    (SqBounds_GetCenter(t4 + 0x14u, (uint32_t)(uintptr_t)(pnx_sp0 + (-12)), pnx_st, pnx_top, 0u), 0u);
+    *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-12));
+    pnx_esp = pnx_sp0_src - 0x1cu;
+    (SqBounds_GetCenter(t4 + 0x14u, (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), pnx_st, pnx_top, 0u), 0u);
     t9 = (*out_edx);
     t10 = arg_0x4;
     xi_st32(pnx_sp0 + (-44), (uint32_t)(t10));
-    xi_st32(pnx_sp0 + (-48), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))));
-    xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-40)));
-    SqgxContext_TestClipBounds((uint32_t)(uintptr_t)(pnx_sp0 + (-12)), t10, 0u, pnx_st, pnx_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    xi_st32(pnx_sp0 + (-48), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-12))));
+    pnx_esp = pnx_sp0_src - 0x20u;
+    SqgxContext_TestClipBounds((uint32_t)(pnx_sp0_src + (uint32_t)(-12)), t10, 0u, (pnx_esp - 0xcu), pnx_st, pnx_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
     return;
 }

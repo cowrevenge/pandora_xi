@@ -3,7 +3,7 @@
 #include "Text_CountChars_wrapper_10190680.h"
 #include "FsPhraseConstructor_fn_1018fb00_1018fb00.h"
 
-void Text_CountChars_wrapper(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_edi, uint32_t *out_esi)
+void Text_CountChars_wrapper(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edi, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -11,9 +11,8 @@ void Text_CountChars_wrapper(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, u
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[80];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 40;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x8u;
 uint32_t eax;
     uint32_t t1;
     ;
@@ -23,8 +22,8 @@ uint32_t eax;
     default: break;
     }
 E_10190680:
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = FsPhraseConstructor_fn_1018fb00(0u, XI_CAST(struct FsPhraseConstructor *, arg1), arg2, arg2, eax, in_ebx, in_ecx, in_edi, in_edx, in_esi, in_ebx, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+    t1 = FsPhraseConstructor_fn_1018fb00(0u, XI_CAST(struct FsPhraseConstructor *, arg1), arg2, arg2, in_ebx, in_edi, in_edx, in_esi, in_ebx, in_esi, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     eax = t1;
 E_10190692:
     xi_st8(XI_PTR(unsigned char *, arg1 + arg2 - eax), (uint8_t)(0u));

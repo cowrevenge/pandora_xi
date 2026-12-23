@@ -2,11 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqBounds_ComputeBounds_1028da40.h"
 
-void SqBounds_ComputeBounds(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+void SqBounds_ComputeBounds(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-    unsigned char pnx_frame[108];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 68;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 double d3;
     double d4;
     uint32_t eax;
@@ -25,8 +23,8 @@ double d3;
     xi_st32(pnx_sp0 + (-28), (uint32_t)(in_ebx));
     if ((int32_t)arg3 > 0)
     {
-        xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-24), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, arg2) + (0))));
-        xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-12), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, arg2) + (0))));
+        xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-24), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, arg2) + (0))));
+        xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-12), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, arg2) + (0))));
         t1 = xi_ld32(XI_PTR(unsigned char *, arg2) + (4));
         xi_st32(pnx_sp0 + (-20), (uint32_t)(t1));
         xi_st32(pnx_sp0 + (-8), (uint32_t)(t1));

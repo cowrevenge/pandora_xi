@@ -4,8 +4,9 @@
 #include "CTkMenuCtrlData_GetButtonStatus_10118bc0.h"
 #include "CTkMenuCtrlData_SetButtonStatus_10118b60.h"
 
-void ConfigEffectsMenu_OnDrawCalc_step_GetButtonStatus(uint32_t *param_1, uint32_t param_2, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void ConfigEffectsMenu_OnDrawCalc_step_GetButtonStatus(uint32_t *param_1, uint32_t param_2, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -16,9 +17,9 @@ void ConfigEffectsMenu_OnDrawCalc_step_GetButtonStatus(uint32_t *param_1, uint32
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
     if ((int32_t)(*(uint32_t *)((char *)(param_1) + 8u)) != 0) {
-        iVar1 = CTkMenuCtrlData_GetButtonStatus(XI_CAST(unsigned char *, (*out_ecx)), param_2, 0u, (*out_edx), 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+        iVar1 = CTkMenuCtrlData_GetButtonStatus(XI_CAST(unsigned char *, (*out_ecx)), param_2, 0u, (*out_edx), 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
         if (iVar1 == 5) {
-          (CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, (*out_ecx)), 0xb, param_2, in_eax, 0u, 0u, (*out_edx), 0u, (*out_edx), &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+          (CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, (*out_ecx)), 0xb, param_2, 0u, (*out_edx), 0u, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
         }
       }
       return;

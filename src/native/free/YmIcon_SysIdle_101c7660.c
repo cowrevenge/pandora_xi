@@ -3,12 +3,11 @@
 #include "YmIcon_SysIdle_101c7660.h"
 #include "YmIcon_DisableDraw_101c75e0.h"
 
-uint32_t YmIcon_SysIdle(unsigned char *self, uint32_t in_edx, uint32_t *out_edx)
+uint32_t YmIcon_SysIdle(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
@@ -44,7 +43,7 @@ L_101c7687: ;
             esi = esi + 1u;
         }
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-24)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         t1 = (YmIcon_DisableDraw(edx, eax, &pnx_callee_eax), 0u);
         t2 = (*out_edx);
         xi_st32(XI_PTR(unsigned char *, edi + loc_8), (uint32_t)(t1));

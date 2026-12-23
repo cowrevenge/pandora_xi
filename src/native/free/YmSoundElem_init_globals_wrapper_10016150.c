@@ -5,14 +5,13 @@
 #include "YmSoundElem_YmSoundElem_init_globals_100355f0.h"
 #include "operator_delete_10311bf0.h"
 
-uint32_t YmSoundElem_init_globals_wrapper(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t YmSoundElem_init_globals_wrapper(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[84];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 44;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0xcu;
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
@@ -43,24 +42,24 @@ E_10016150:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     t1 = (XI_GLOBAL(uint32_t, 0x10329118u));
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t2 = pnx_gcall((uint32_t)(uintptr_t)(t1), 0x10u, 0u, 0u, 0u, 2u, 0u, 0u);   /* kernel32.dll!GetCurrentDirectoryA */
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
+    t2 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(t1), 0x10u, 0u, 0u, 0u, 2u, 0u, 0u);   /* kernel32.dll!GetCurrentDirectoryA */
     t3 = (*out_ecx);
     t4 = (*out_edx);
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-4)));
-    t5 = Allocator_Generic(t2, (*out_eax), t4, (uint32_t *)(uintptr_t)(out_edx));
+    pnx_esp = pnx_sp0_src - 0x4u;
+    t5 = Allocator_Generic(t2, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
     t6 = (*out_ecx);
     t7 = (*out_edx);
     *out_edx = t7;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
-    pnx_gcall((uint32_t)(uintptr_t)(t1), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t6), (uint32_t)(uintptr_t)(t2), (uint32_t)(uintptr_t)(t5));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
+    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(t1), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t6), (uint32_t)(uintptr_t)(t2), (uint32_t)(uintptr_t)(t5));
     t8 = (*out_ecx);
     t9 = (*out_edx);
     *out_eax = (XI_GLOBAL(uint32_t, 0x104569a8u));
     *out_ecx = t8;
     *out_edx = t9;
     t10 = (XI_GLOBAL(uint32_t, 0x104569a8u));
-    t11 = YmSoundElem_YmSoundElem_init_globals(0u, t10, t5, in_df, ebx, in_edi, edx, esi, in_edi, esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t11 = YmSoundElem_YmSoundElem_init_globals(0u, t10, t5, in_df, ebx, in_edi, edx, esi, in_edi, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t12 = (*out_ecx);
     t13 = (*out_edx);
     if (t5 == 0u)
@@ -77,7 +76,7 @@ E_10016150:
         esi = t5;
 E_10016185:
         *out_eax = eax;
-        xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
+    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
         t14 = operator_delete(esi, (*out_eax));
         eax = t14;
     }

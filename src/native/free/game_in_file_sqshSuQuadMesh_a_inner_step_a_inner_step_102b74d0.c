@@ -2,11 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "game_in_file_sqshSuQuadMesh_a_inner_step_a_inner_step_102b74d0.h"
 
-void game_in_file_sqshSuQuadMesh_a_inner_step_a_inner_step(uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t arg_0x8)
+void game_in_file_sqshSuQuadMesh_a_inner_step_a_inner_step(uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x8)
 {
-    unsigned char pnx_frame[128];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 88;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
@@ -55,7 +53,7 @@ L_102b7521: ;
         goto L_102b74ec;
     }
     esi = ebp;
-    edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-40));
+    edi = (uint32_t)(pnx_sp0_src + (uint32_t)(-40));
     ecx = 0xau;
     while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
     ecx = 0u;
@@ -70,10 +68,10 @@ L_102b753e: ;
         eax = edx & 0x80000003u;
         eax = (eax - 1u | 0xfffffffcu) + 1u;
     }
-    t4 = xi_ld32(XI_PTR(unsigned char *, eax * 4u + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-40))));
+    t4 = xi_ld32(XI_PTR(unsigned char *, eax * 4u + (uint32_t)(pnx_sp0_src + (uint32_t)(-40))));
     xi_st32(XI_PTR(unsigned char *, ebp + ecx * 4u), (uint32_t)(t4));
-    t5 = xi_ld32(XI_PTR(unsigned char *, eax * 4u + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24))));
-    t6 = xi_ld8(XI_PTR(unsigned char *, eax + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))));
+    t5 = xi_ld32(XI_PTR(unsigned char *, eax * 4u + (uint32_t)(pnx_sp0_src + (uint32_t)(-24))));
+    t6 = xi_ld8(XI_PTR(unsigned char *, eax + (uint32_t)(pnx_sp0_src + (uint32_t)(-8))));
     xi_st32(XI_PTR(unsigned char *, ebx + ecx * 4u), (uint32_t)(t5));
     xi_st8(XI_PTR(unsigned char *, ebp + ecx + 0x20u), (uint8_t)((uint8_t)t6));
     if ((int32_t)(ecx + 1u) < 4)

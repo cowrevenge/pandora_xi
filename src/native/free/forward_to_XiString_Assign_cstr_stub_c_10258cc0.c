@@ -3,8 +3,11 @@
 #include "forward_to_XiString_Assign_cstr_stub_c_10258cc0.h"
 #include "XiString_Assign_cstr_1018d430.h"
 
-void forward_to_XiString_Assign_cstr_stub_c(unsigned char *self, uint32_t in_eax, uint32_t in_edx)
+void forward_to_XiString_Assign_cstr_stub_c(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src)
 {
-XiString_Assign_cstr((uint32_t)(uintptr_t)(self + 4u), (uint32_t)(uintptr_t)(self + 4u), in_edx); return;
+    uint32_t pnx_esp = pnx_sp0_src;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
+XiString_Assign_cstr((uint32_t)(uintptr_t)(self + 4u), 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, pnx_esp, &pnx_callee_ecx, &pnx_callee_edx); return;
     return;
 }

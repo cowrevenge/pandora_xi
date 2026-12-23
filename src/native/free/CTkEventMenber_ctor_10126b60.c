@@ -3,7 +3,7 @@
 #include "CTkEventMenber_ctor_10126b60.h"
 #include "NetCellFont_ClearWords_10126320.h"
 
-void CTkEventMenber_ctor(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax)
+void CTkEventMenber_ctor(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t *out_eax, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a

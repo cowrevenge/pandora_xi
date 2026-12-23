@@ -3,11 +3,10 @@
 #include "Entry_FindByNormalizedName_100e08d0.h"
 #include "Name_Normalize_100e09a0.h"
 
-uint32_t Entry_FindByNormalizedName(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_cf, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t Entry_FindByNormalizedName(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_cf, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[136];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 96;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x40u;
 uint32_t cf;
     uint32_t eax;
     uint32_t ebp;
@@ -91,24 +90,24 @@ E_100e090b:
 L_100e0916: ;
 E_100e0916:
     xi_st32(pnx_sp0 + (-52), (uint32_t)(arg1));
-    xi_st32(pnx_sp0 + (-56), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
-    *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16));
-    xi_st32(pnx_sp0 + (-68), xi_ld32(pnx_sp0 + (-24)));
-    (Name_Normalize(XI_CAST(unsigned char *, edi * 8u - edi), (uint32_t)(uintptr_t)(pnx_sp0 + (-16)), arg1, eax, ebp, 0u, edi, (*out_edx), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    xi_st32(pnx_sp0 + (-56), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
+    *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-16));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
+    (Name_Normalize(XI_CAST(unsigned char *, edi * 8u - edi), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), arg1, eax, ebp, 0u, edi, (*out_edx), (pnx_esp - 0x24u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t1 = (*out_edx);
     t2 = eax + edi * 0x1cu + 0x1a6b0u;
     xi_st32(pnx_sp0 + (-60), (uint32_t)(t2));
-    xi_st32(pnx_sp0 + (-64), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))));
+    xi_st32(pnx_sp0 + (-64), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-32))));
     *out_edx = t1;
-    xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-32)));
-    (Name_Normalize(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))), (uint32_t)(uintptr_t)(pnx_sp0 + (-32)), t2, t2, ebp, 0u, edi, (*out_edx), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    pnx_esp = pnx_sp0_src - 0x20u;
+    (Name_Normalize(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-32))), (uint32_t)(pnx_sp0_src + (uint32_t)(-32)), t2, t2, ebp, 0u, edi, (*out_edx), (pnx_esp - 0x24u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t3 = (*out_ecx);
     t4 = (*out_edx);
     ecx = t3;
     edx = t4;
     ebp = eax + edi * 0x1cu + 0x1a6a4u;
-    eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16));
-    esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32));
+    eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-16));
+    esi = (uint32_t)(pnx_sp0_src + (uint32_t)(-32));
 L_100e094a: ;
 E_100e094a:
     if (xi_ld8(XI_PTR(unsigned char *, eax) + (0)) != xi_ld8(XI_PTR(unsigned char *, esi) + (0)))

@@ -3,7 +3,7 @@
 #include "XiDoorActor_SetDoorAngle_100acdb0.h"
 #include "XiDoorActor_MakeDoorMatrix_100acef0.h"
 
-void XiDoorActor_SetDoorAngle(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+void XiDoorActor_SetDoorAngle(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_fswx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -11,9 +11,8 @@ void XiDoorActor_SetDoorAngle(unsigned char *self, uint32_t arg1, uint32_t arg2,
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 double d1;
     double d10;
     double d2;
@@ -92,7 +91,7 @@ double d1;
     t12 = xi_ld32(XI_PTR(unsigned char *, arg2) + (8));
     xi_st32(XI_PTRP(unsigned char *, arg1 * 0x10u + (uint32_t)(uintptr_t)(self) + 0x5ecu), (uint32_t)(t12));
     xi_st32(XI_PTRP(unsigned char *, arg1 * 0x10u + (uint32_t)(uintptr_t)(self) + 0x5f0u), (uint32_t)(0x3f800000u));
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    (XiDoorActor_MakeDoorMatrix((unsigned char *)(uintptr_t)(uintptr_t)(self), arg1, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    (XiDoorActor_MakeDoorMatrix((unsigned char *)(uintptr_t)(uintptr_t)(self), arg1, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     return;
 }

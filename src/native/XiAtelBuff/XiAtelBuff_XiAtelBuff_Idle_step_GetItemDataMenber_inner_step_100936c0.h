@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void XiAtelBuff_XiAtelBuff_Idle_step_GetItemDataMenber_inner_step(struct XiAtelBuff *self, uint32_t arg1, uint32_t in_eax, uint32_t *out_eax, uint32_t *out_ecx);
+void XiAtelBuff_XiAtelBuff_Idle_step_GetItemDataMenber_inner_step(struct XiAtelBuff *self, uint32_t arg1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx);

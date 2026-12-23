@@ -3,8 +3,9 @@
 #include "mojishadow_do_next_char_to_sq_wrapper_10217480.h"
 #include "mojishadow_do_next_char_to_sq_10216d30.h"
 
-uint32_t mojishadow_do_next_char_to_sq_wrapper(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t *out_edx)
+uint32_t mojishadow_do_next_char_to_sq_wrapper(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -20,7 +21,7 @@ uint32_t t1;
     t1 = (in_eax & 0xffffff00u) | xi_ld8(self + (15));
     t2 = (in_edx & 0xffffff00u) | xi_ld8(self + (14));
     t3 = ((t1 & 0xffff0000u) | (uint8_t)arg3) * 0xeu;
-    t4 = (uint32_t)(uintptr_t)(mojishadow_do_next_char_to_sq(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, arg2, t3, t2, t1, 0x80808080u, in_ebp, in_ebx, in_edi, arg1, in_esi, in_zf, in_ebp, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    t4 = (uint32_t)(uintptr_t)(mojishadow_do_next_char_to_sq(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, arg2, t3, t2, t1, 0x80808080u, in_ebp, in_ebx, in_edi, arg1, in_esi, in_zf, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x1cu), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
     t5 = (*out_edx);
     *out_edx = t5;
     return t4;

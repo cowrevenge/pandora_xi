@@ -4,14 +4,13 @@
 #include "D3DX_png_format_buffer_102ef17e.h"
 #include "D3DX_png_warning_102ef252.h"
 
-uint32_t D3DX_png_chunk_warning(uint32_t arg0, uint32_t arg1, uint32_t eax, uint32_t ebp, uint32_t ecx, uint32_t edx, uint32_t in_eax, uint32_t in_ebp, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx)
+uint32_t D3DX_png_chunk_warning(uint32_t arg0, uint32_t arg1, uint32_t eax, uint32_t ebp, uint32_t ecx, uint32_t edx, uint32_t in_ebp, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx)
 {
     uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[156];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 116;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x54u;
 const unsigned char *buf = pnx_sp0 - (84);
-    const uint32_t ebp_frame = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4));             /* value after push ebp; mov ebp, esp */
+    const uint32_t ebp_frame = (uint32_t)(pnx_sp0_src + (uint32_t)(-4));             /* value after push ebp; mov ebp, esp */
 
     /* Emulate: push ebp; mov ebp, esp */
     xi_st32(XI_PTR(unsigned char *, ebp_frame) + (0), (uint32_t)(in_ebp));
@@ -33,7 +32,7 @@ const unsigned char *buf = pnx_sp0 - (84);
        102ef2a7: call 0x102ef252              -> cdecl, caller pops
     */
     *out_eax = (uint32_t)(uintptr_t)(buf);
-    (D3DX_png_warning(0u, arg0, (uint32_t)(uintptr_t)(buf), in_eax, in_edx, in_edx, &pnx_callee_edx), 0u);
+    (D3DX_png_warning(0u, arg0, (uint32_t)(uintptr_t)(buf), (*out_eax), in_edx, (pnx_esp - 0xcu), &pnx_callee_edx), 0u);
 
     /*
        102ef2af: leave

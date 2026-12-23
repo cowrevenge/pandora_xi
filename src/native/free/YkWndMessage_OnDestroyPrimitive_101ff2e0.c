@@ -3,19 +3,18 @@
 #include "YkWndMessage_OnDestroyPrimitive_101ff2e0.h"
 #include "YkWndMessage_YkWndMessage_SaveInputString_101feec0.h"
 
-void YkWndMessage_OnDestroyPrimitive(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t *out_edx)
+void YkWndMessage_OnDestroyPrimitive(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t t1;
     uint32_t t2;
     if (xi_ld32(self + (28)) == 0u) goto L_101ff2ff;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    (YkWndMessage_YkWndMessage_SaveInputString((struct YkWndMessage *)(uintptr_t)(uintptr_t)(self), 0u, in_eax, (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    (YkWndMessage_YkWndMessage_SaveInputString((struct YkWndMessage *)(uintptr_t)(uintptr_t)(self), 0u, in_eax, (*out_edx), (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t1 = (*out_edx);
     xi_st8(self + (83), (uint8_t)(0u));
     t2 = (XI_GLOBAL(uint32_t, 0x1062193cu));

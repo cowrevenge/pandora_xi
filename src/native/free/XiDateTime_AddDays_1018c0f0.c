@@ -3,11 +3,9 @@
 #include "XiDateTime_AddDays_1018c0f0.h"
 #include "Time_Normalize_1018bc40.h"
 
-void XiDateTime_AddDays(unsigned char *self, uint32_t arg_0x4, uint32_t *out_edx)
+void XiDateTime_AddDays(unsigned char *self, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 uint32_t t1;
     uint32_t t2;
     t1 = xi_ld32(self + (0)) + (arg_0x4 * 0x278du << 9u);

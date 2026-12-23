@@ -3,7 +3,7 @@
 #include "Cell_TestAny38Or0B8_10120b80.h"
 #include "FsKeyboard_isCtrlDown_10124130.h"
 
-void Cell_TestAny38Or0B8(uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax)
+void Cell_TestAny38Or0B8(uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control

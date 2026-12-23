@@ -4,12 +4,11 @@
 #include "KzObject_fn_10074df0_10074df0.h"
 #include "YmTask_fn_100748f0_100748f0.h"
 
-void CMoTaskMng_InitPool(unsigned char *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void CMoTaskMng_InitPool(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
@@ -22,7 +21,7 @@ uint32_t eax;
     uint32_t t5;
     uint32_t t6;
     uint32_t t7;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     (YmTask_fn_100748f0((struct YmTask *)(uintptr_t)(uintptr_t)(self + 4u), in_edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t1 = (*out_edx);
     xi_st32(self + (16), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x38u));
@@ -32,7 +31,7 @@ uint32_t eax;
     edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u);
 L_10074bbd: ;
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+    pnx_esp = pnx_sp0_src - 0x10u;
     t2 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, edi + 0x34u), edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t3 = (*out_ecx);
     xi_st32(XI_PTR(unsigned char *, edi) + (60), (uint32_t)(edi));
@@ -47,7 +46,7 @@ L_10074bbd: ;
     }
     eax = t2;
     edx = edi + 0x68u;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+    pnx_esp = pnx_sp0_src - 0x10u;
     (YmTask_fn_100748f0((struct YmTask *)(uintptr_t)(uintptr_t)(self + 0xcd0u), edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t4 = (*out_edx);
     xi_st32(self + (3288), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xc9cu));
@@ -61,7 +60,7 @@ L_10074bbd: ;
     edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xd04u);
 L_10074c0f: ;
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+    pnx_esp = pnx_sp0_src - 0x10u;
     t5 = (uint32_t)(uintptr_t)((KzObject_fn_10074df0((uint32_t)(uintptr_t)(self), 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
     t6 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(t5));

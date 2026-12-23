@@ -3,12 +3,11 @@
 #include "menu_abisortw_fn_10221ef0_10221ef0.h"
 #include "NetCellFont_PlaceCursorObject_10118530.h"
 
-void menu_abisortw_fn_10221ef0(uint32_t pnx_entry, struct menu_abisortw *self, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_esi, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void menu_abisortw_fn_10221ef0(uint32_t pnx_entry, struct menu_abisortw *self, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[76];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 36;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
 uint32_t eax;
     uint32_t ecx;
     uint32_t t1;
@@ -28,16 +27,16 @@ E_10221ef0:
     {
         ecx = (self->field_0x8);
 E_10221efa:
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        (NetCellFont_PlaceCursorObject(XI_CAST(unsigned char *, ecx), 0u, 0u, in_edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
+        (NetCellFont_PlaceCursorObject(XI_CAST(unsigned char *, ecx), 0u, 0u, in_edx, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t1 = (self->field_0x8);
         xi_st8(XI_PTR(unsigned char *, t1) + (133), (uint8_t)(0u));
         eax = t1;
     }
 E_10221f0d:
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
+    pnx_esp = pnx_sp0_src - 0x0u;
     *out_esi = in_esi;
     *out_edx = ((uint32_t)(uintptr_t)self->field_0x0);
-    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, ((uint32_t)(uintptr_t)self->field_0x0)) + (84))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)self->field_0x0))); return;
+    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, ((uint32_t)(uintptr_t)self->field_0x0)) + (84))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)self->field_0x0))); return;
     return;
 }

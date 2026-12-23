@@ -3,11 +3,10 @@
 #include "YkWndMessage_do_MsgOperation_InitNormalReplyOperation_wrapper_c_100f72b0.h"
 #include "YkWndMessage_do_MsgOperation_InitNormalReplyOperation_100f2370.h"
 
-uint32_t YkWndMessage_do_MsgOperation_InitNormalReplyOperation_wrapper_c(uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg8)
+uint32_t YkWndMessage_do_MsgOperation_InitNormalReplyOperation_wrapper_c(uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg8, uint32_t pnx_sp0_src)
 {
-    unsigned char pnx_frame[112];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 72;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x28u;
 uint32_t ecx;
     uint32_t t1;
 ;
@@ -27,9 +26,9 @@ L_100f72c0: ;
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0xau));
     xi_st32(pnx_sp0 + (-32), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-36), (uint32_t)(0u));
-    xi_st32(pnx_sp0 + (-40), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4))));
-    xi_st32(pnx_sp0 + (-44), xi_ld32(pnx_sp0 + (0)));
-    t1 = YkWndMessage_do_MsgOperation_InitNormalReplyOperation(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)), 0u, 0u, 0xau, arg5, arg6, 0u, 0u, arg7, arg8);
+    xi_st32(pnx_sp0 + (-40), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x2cu);
+    t1 = YkWndMessage_do_MsgOperation_InitNormalReplyOperation(XI_CAST(unsigned char *, ecx), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 0u, 0u, 0xau, arg5, arg6, 0u, 0u, arg7, arg8, (pnx_esp - 0x2cu));
     return t1;
     return 0u;
 }

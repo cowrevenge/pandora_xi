@@ -982,7 +982,9 @@ def out_claimed_250(body, reg):
 def sp0_as_value_on():
     """Read at CALL time, never at import: a control loads this module once and must be able to flip
     the switch between renders in the same process."""
-    return (os.environ.get('PNX_SP0_AS_VALUE') or '0').strip().lower() in ('1', 'on', 'yes', 'true')
+    # SP0VAL RELEASE: default ON. Every unit takes its entry esp; callers hand it over (see fill_reg_tail and
+    # the pnx_esp shadow in the frame pass). PNX_SP0_AS_VALUE=0 restores the host buffer word for word.
+    return (os.environ.get('PNX_SP0_AS_VALUE') or '1').strip().lower() in ('1', 'on', 'yes', 'true')
 
 _GC_MASK = {'eax': 1, 'ecx': 2, 'edx': 4}
 _GC_TAIL = 8
@@ -996,7 +998,7 @@ def _gc_word(v):
     return '(uint32_t)(uintptr_t)(%s)' % v
 
 
-def gcall_text(target, args, regs=None, tail=False, void=False):
+def gcall_text(target, args, regs=None, tail=False, void=False, at_esp=None):
     """The pnx_gcall spelling of a call to a non-native code address (see GCALL above)."""
     regs = regs or {}
     mask = 0
@@ -1015,7 +1017,12 @@ def gcall_text(target, args, regs=None, tail=False, void=False):
         mask |= _GC_RUNTIME
     parts = [t, '0x%xu' % mask, vals['eax'], vals['ecx'], vals['edx'], '%du' % len(args)]
     parts += [_gc_word(a) for a in args]
-    call = 'pnx_gcall(%s)' % ', '.join(parts)
+    if at_esp:
+        # SP0VAL RELEASE: this unit's frame lives on the guest stack, so the callee is pushed below where the
+        # unit's own esp stands (pnx_esp), not below its entry esp - that would be on top of its locals
+        call = 'pnx_gcall_at(%s)' % ', '.join([at_esp] + parts)
+    else:
+        call = 'pnx_gcall(%s)' % ', '.join(parts)
     return '((void)%s)' % call if void else call
 
 
@@ -1039,7 +1046,7 @@ def _split_top(txt):
 _GC_RAW = re.compile(r'\(\((uint32_t|void) \(\*\)\(([^()]*)\)\)\(uintptr_t\)')
 
 
-def gcall_rewrite(body):
+def gcall_rewrite(body, at_esp=None):
     """Every raw cast call left in a finished body becomes pnx_gcall (no register values known at this point)."""
     if not GCALL:
         return body, 0
@@ -1089,7 +1096,7 @@ def gcall_rewrite(body):
         args = _split_top(body[j + 1:k])
         if args == ['void'] or args == ['']:
             args = []
-        new = gcall_text(tgt, args, void=(m.group(1) == 'void'))
+        new = gcall_text(tgt, args, void=(m.group(1) == 'void'), at_esp=at_esp)
         body = body[:m.start()] + new + body[k + 1:]
         pos = m.start() + len(new)
         n += 1
@@ -1543,7 +1550,8 @@ def bridge_plumbing_params(declared):
     """
     if not declared:
         return 0
-    return len([p for p in declared if p in ('pnx_st', 'pnx_top', 'pnx_fcw')])
+    # SP0VAL RELEASE: pnx_sp0_src is filled by name the same way (fill_reg_tail), never pushed by the site
+    return len([p for p in declared if p in ('pnx_st', 'pnx_top', 'pnx_fcw', 'pnx_sp0_src')])
 
 
 def bridge_surplus_ceiling(hdr):
@@ -1561,7 +1569,7 @@ def bridge_surplus_ceiling(hdr):
     positions = []
     n_plain = 0
     for p in hdr:
-        if p.startswith(('in_', 'machine_', 'out_')) or p == 'pnx_entry':
+        if p.startswith(('in_', 'machine_', 'out_')) or p in ('pnx_entry', 'pnx_sp0_src'):
             continue
         if p == 'self':
             positions.append(1)                # the object is handed as a parameter, one word of the list
@@ -1829,7 +1837,7 @@ def header_arity_fix(helper, ent, supplied, declared, tgt=None):
     prm = callee_params(ent.get('header'), ent.get('name'))
     if not prm:
         return declared, None, False, False
-    positional = [p for p in prm if p != 'pnx_entry'
+    positional = [p for p in prm if p not in ('pnx_entry', 'pnx_sp0_src')
                   and not p.startswith('in_') and not p.startswith('out_')
                   and not p.startswith('machine_')]
     if helper.startswith('cow_thiscall') and not ent.get('self') and len(supplied) == declared + 1:
@@ -2932,6 +2940,24 @@ def fill_reg_tail(tail, body_text, scratch, regvals=None, ptypes=None, ptrnames=
     vals, notes = [], []
     shared229 = set()          # PASS 229: positions filled from THIS unit's own x87 view
     for _ti, pn in enumerate(tail):
+        if pn == 'pnx_sp0_src':
+            # SP0VAL RELEASE: the callee's entry esp, where the guest's call put it. pnx_esp is this unit's
+            # own shadow of g->esp (every `g->esp = sp0 - K` of the lift became `pnx_esp = pnx_sp0_src - K`),
+            # so a call that pushes n words and a return address enters the callee at pnx_esp - 4*(n+1);
+            # a tail jump enters it where esp already stands.
+            if not sp0_as_value_on():
+                return None, 'the callee takes its entry esp (pnx_sp0_src) and PNX_SP0_AS_VALUE is off'
+            if tail_frame:
+                vals.append('pnx_esp')
+                notes.append('tail jump: the callee enters on this unit\'s own esp (pnx_esp)')
+            else:
+                _np = len(pushed) if pushed is not None else None
+                if _np is None:
+                    return None, ('the callee takes its entry esp and this call site does not say how many '
+                                  'words it pushes')
+                vals.append('(pnx_esp - 0x%xu)' % (4 * (_np + 1)))
+                notes.append('hands the callee its entry esp: pnx_esp - 4*(%d pushed + return address)' % _np)
+            continue
         if pn == 'pnx_entry':
             # the block-entry address: 0 matches no case, so the callee runs its normal entry
             vals.append('0u')
@@ -6348,6 +6374,10 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                             'uses the rebased frame address %s as a VALUE (the guest kept the '
                             'aligned stack pointer in a 32-bit register)' % which)
                     off += disp if sign != '-' else -disp
+                    if sp0_as_value_on():
+                        # SP0VAL RELEASE: the address the guest computed, on both widths (pnx_sp0 is
+                        # XI_BASE + this, so the 32-bit value is the guest address itself)
+                        return '(uint32_t)(pnx_sp0_src + (uint32_t)(%d))' % off
                     return '(uint32_t)(uintptr_t)(pnx_sp0 + (%d))' % off
 
                 ln2 = re.sub(r'(?<![\w.>])(sp0|sp1|g->esp)'
@@ -6360,6 +6390,20 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                 out_lines.append(ln2)
             return '\n'.join(out_lines)
 
+        if sp0_as_value_on():
+            # SP0VAL RELEASE: keep the move as a shadow (line i leaves esp at _esp_at[i + 1] bytes below the
+            # entry esp), so a call by name can hand its callee the entry esp the guest's call gave it
+            _tl = text.split('\n')
+            for _i, _l in enumerate(_tl):
+                if re.search(r'(?<![\w.>])g->esp\s*(?:=(?!=)|\+=|-=)', _l):
+                    # the move may share its line with other statements (`{ v = ...; g->esp += 4u; ... }` for a
+                    # pop): the walk's offset AFTER the line is where this move leaves esp
+                    _below = (_esp_at[_i + 1] if _i + 1 < len(_esp_at)
+                              else (_esp_at[-1] if _esp_at else 0))
+                    _sh = ('pnx_esp = pnx_sp0_src - 0x%xu;' % _below if _below >= 0
+                           else 'pnx_esp = pnx_sp0_src + 0x%xu;' % (-_below))
+                    _tl[_i] = re.sub(r'(?<![\w.>])g->esp\s*(?:=(?!=)|\+=|-=)\s*[^;]+;', _sh, _l)
+            text = '\n'.join(_tl)
         text = _frame_values(text)
         # 4. the push bookkeeping is now just buffer writes, and the entry binding is the buffer
         #    base, so both lines go. Replaced by `;` so line numbers stay valid for the rules above.
@@ -7501,7 +7545,8 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                     else:
                         _gr = {}
                     _is_t = helper == 'cow_tailcall'
-                    _rcall = gcall_text('0x%08xu' % tgt, [] if _is_t else _explicit, _gr, tail=_is_t)
+                    _rcall = gcall_text('0x%08xu' % tgt, [] if _is_t else _explicit, _gr, tail=_is_t,
+                                        at_esp=('pnx_esp' if sp0_as_value_on() else None))
                     hazards.append('0x%x: %s to a non-native address goes through pnx_gcall (the door side A '
                                    'uses: cow_bridge_indirect -> rt_call_indirect), register values %s travel'
                                    '%s' % (tgt, helper, ', '.join(sorted(_gr)) or 'none',
@@ -7690,7 +7735,7 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             if _hdr is not None:
                 _hdr_n = len([p for p in _hdr
                               if not (p.startswith('in_') or p.startswith('machine_')
-                                      or p.startswith('out_') or p == 'pnx_entry')])
+                                      or p.startswith('out_') or p in ('pnx_entry', 'pnx_sp0_src'))])
             _keep_n = declared if _hdr_n is None else max(declared, _hdr_n)
             if _keep_n == len(supplied):
                 # the header says every value the site carries IS a parameter: nothing is dropped, and the
@@ -8480,7 +8525,8 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                     _bgr = dict(zip(('ecx', 'edx', 'eax'), _bslots)) if len(_bslots) == 3 else {}
                     hazards.append('0x%x: bridge to a non-native address goes through pnx_gcall with the '
                                    'register slots %s' % (tgt, ', '.join(sorted(_bgr)) or 'not carried'))
-                    return gcall_text('0x%08xu' % tgt, _bargs, _bgr)
+                    return gcall_text('0x%08xu' % tgt, _bargs, _bgr,
+                                      at_esp=('pnx_esp' if sp0_as_value_on() else None))
                 return '((uint32_t (*)(%s))(uintptr_t)0x%08xu)(%s)' % (
                     _bproto, tgt, ', '.join(_bx))
             problems.append('bridge target 0x%x not native yet' % tgt)
@@ -8576,7 +8622,7 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             _hdr94 = callee_params(ent.get('header'), ent.get('name'))
             _plain94 = None if _hdr94 is None else [
                 p for p in _hdr94
-                if not p.startswith(('in_', 'machine_', 'out_'))
+                if not p.startswith(('in_', 'machine_', 'out_')) and p != 'pnx_sp0_src'
                 # PASS 141: `declared` counts the harness entry parameter for a block-entry target, so the
                 # header side must count it too or the two sides are never comparable (24 rows were refused
                 # for that, with the callee's declaration in agreement). A non-block-entry callee declares no
@@ -9498,13 +9544,17 @@ def transpile(entry, txt, layout, names, cls, registry=None):
     # registration into BOTH halves; deciding later would emit a body that names a parameter nobody
     # declared. Fail closed: only when the switch is on, the unit keeps a frame at all, and no other
     # installed unit calls it (a caller would have to supply the value - pass 199's guard).
-    if frame_used[0] and sp0_as_value_on():
-        try:
-            _callers249 = installed_callers_197(str(entry)) if entry is not None else 0
-        except Exception:                                     # noqa: BLE001 - fail closed
-            _callers249 = 1
-        if _callers249 == 0:
+    if sp0_as_value_on():
+        # SP0VAL RELEASE: a unit takes its entry esp when it NEEDS it: it keeps a frame (the frame is the guest
+        # stack now), or it hands an esp on (a call by name to a unit that takes one, a pnx_gcall_at). A unit
+        # with neither keeps its signature, so the release does not churn units it cannot change. Callers are
+        # re-rendered in the same release (tools/pnx_fixpoint.py), so pass 199's installed-callers guard is not
+        # needed here.
+        _uses_esp = re.search(r'pnx_esp\s*-\s*0x|\bpnx_gcall_at\s*\(|(?<![\w.])pnx_esp\s*[,)]', out or '')
+        if frame_used[0] or _uses_esp or re.search(r'\bpnx_sp0_src\b', out or ''):
             sp0_as_value[0] = True
+        else:
+            out = re.sub(r'(?m)^\s*pnx_esp\s*=\s*pnx_sp0_src\s*[-+]\s*0x[0-9a-f]+u;\s*$', '    ;', out)
     args, marsh, _self_declared, outs, _sig_haz = build_signature()
     if _sig_haz:
         hazards_frame.append(_sig_haz)
@@ -9694,7 +9744,7 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         # PASS 249: the base the accesses mean is the guest stack, and side A addresses it directly.
         # Zeroing a private buffer here is what made the two sides disagree about every pointer into
         # the frame, so no buffer is laid at all - the unit reads and writes what side A does.
-        native_body = ('    unsigned char *const pnx_sp0 = (unsigned char *)(uintptr_t)pnx_sp0_src;\n'
+        native_body = ('    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);\n'
                        + native_body)
     elif frame_used[0]:
         _lo = min([frame_span[0]] + list(frame_ptr.values()) + [0]) - 32
@@ -10037,7 +10087,34 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         return new, count[0]
 
     native_body, _n_cross = _cross_raw_addr_args(native_body, ', '.join(args))
-    native_body, _n_gc = gcall_rewrite(native_body)
+    # SP0VAL RELEASE: the esp form only where this unit has an esp (it took pnx_sp0_src); a unit without one has
+    # no frame on the guest stack, so a callee pushed below its entry esp overwrites nothing of its own
+    native_body, _n_gc = gcall_rewrite(native_body, at_esp=('pnx_esp' if sp0_as_value[0] else None))
+    if sp0_as_value[0] and re.search(r'\bxi_st(?:8|16|32|64|f32|f64|80)\(pnx_sp0 \+ \(0\),', native_body):
+        # SP0VAL RELEASE: [entry esp] is the RETURN ADDRESS. With a private buffer a store there was harmless; on
+        # the guest stack it overwrites the word the caller returns through. The lift never stores there in a
+        # sound walk, so such a store means the frame pass placed an esp move one line off (0x101d6850:
+        # `wr32(g->esp, saved_esi)` after `g->esp = saved_esp - 4u` lands at +0 instead of -4). Refuse.
+        return None, None, None, ('SP0VAL: the frame pass placed a store on the return-address slot [sp0+0] '
+                                  '(an esp move it put one line off); on the guest stack that overwrites the '
+                                  'return address, so the unit is not emitted')
+    if sp0_as_value[0] and re.search(r'\bpnx_esp\b', native_body):
+        # an earlier pass may have declared the name it did not know as a zero local: that is not an esp
+        native_body = re.sub(r'(?m)^\s*uint32_t pnx_esp\s*=\s*0u?;\s*\n', '', native_body)
+    if sp0_as_value[0] and re.search(r'\bpnx_esp\b', native_body) \
+            and not re.search(r'\buint32_t pnx_esp\s*=', native_body):
+        # SP0VAL RELEASE: this unit's shadow of g->esp, read only to hand callees their entry esp. Before the
+        # lift's first move it starts BELOW everything this unit keeps on the guest stack, so a call made
+        # before any move (or in a unit with no moves at all) can never push over the unit's own locals.
+        _depth = 0
+        if frame_used[0]:
+            _depth = max(0, -min([frame_span[0]] + list(frame_ptr.values()) + [0]))
+            _depth = (_depth + 3) & ~3
+        _decl = ('    uint32_t pnx_esp = pnx_sp0_src - 0x%xu;\n' % _depth) if _depth \
+            else '    uint32_t pnx_esp = pnx_sp0_src;\n'
+        _m = re.search(r'^\s*unsigned char \*const pnx_sp0 = XI_PTR\(unsigned char \*, pnx_sp0_src\);\n', native_body,
+                       flags=re.M)
+        native_body = (native_body[:_m.end()] + _decl + native_body[_m.end():]) if _m else _decl + native_body
     if _n_gc:
         hazards_frame.append('GCALL PASS: %d call(s) through a constant or computed code address that is not a '
                              'native unit now go through pnx_gcall (the guest\'s own call door) instead of '
@@ -10470,7 +10547,7 @@ def transpile(entry, txt, layout, names, cls, registry=None):
 
     # include the .c, not just the .h: the prover's build compiles ONE TU per entry
     # (cow_<e>.c), so a sibling .c would never be linked (LNK2019 on our own function).
-    if GCALL and 'pnx_gcall(' in (native_body or ''):
+    if GCALL and 'pnx_gcall' in (native_body or ''):
         # GCALL PASS: pnx_gcall needs the row's Guest (runtime/pnx_gcall_judge.c); save and restore so a
         # nested shim reached through rt_call_indirect hands back the outer one
         call = ('    Guest *const pnx_gcall_prev = pnx_gcall_guest;\n    pnx_gcall_guest = g;\n' + call
@@ -10479,7 +10556,7 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             '#include "cow.h"\n#include "cow_call.h"\n#include "cow_rise.h"\n#include "%s.c"\n\n'
             '%s%s%s %s(%s)\n{\n%s\n%s%s}\n\n%s\n'
             % (stem, seam_block,
-               ('extern Guest *pnx_gcall_guest;\n' if (GCALL and 'pnx_gcall(' in (native_body or '')) else ''),
+               ('extern Guest *pnx_gcall_guest;\n' if (GCALL and 'pnx_gcall' in (native_body or '')) else ''),
                shim_ret, orig_fn, shim_sig, '\n'.join(marsh), call, tail + shim_tail,
                adapter))
     sig = {'name': fname, 'header': '%s.h' % stem, 'self': bool(self_var),

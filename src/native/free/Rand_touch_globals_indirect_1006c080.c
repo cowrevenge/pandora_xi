@@ -2,11 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Rand_touch_globals_indirect_1006c080.h"
 
-uint32_t Rand_touch_globals_indirect(uint32_t in_eax, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uint32_t Rand_touch_globals_indirect(uint32_t in_eax, uint32_t pnx_sp0_src, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, (double)arg_0x4 * (double)(XI_GLOBAL(float, 0x1032c148u))));
     return in_eax;
     return 0u;

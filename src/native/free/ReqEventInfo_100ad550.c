@@ -4,14 +4,13 @@
 #include "XiActor_IsLockedStatus_10083320.h"
 #include "gcGmPrintSend_100e84c0.h"
 
-void ReqEventInfo(uint32_t *out_edx)
+void ReqEventInfo(uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t t1;
@@ -35,15 +34,15 @@ uint32_t eax;
                 *out_edx = t1;
                 t2 = xi_ld32(XI_PTR(unsigned char *, eax) + (364));
                 t3 = xi_ld32(XI_PTR(unsigned char *, eax) + (368));
-                xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-                t4 = XiActor_IsLockedStatus(XI_CAST(unsigned char *, ecx), 0u, (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+                t4 = XiActor_IsLockedStatus(XI_CAST(unsigned char *, ecx), (*out_edx), (uint32_t *)(uintptr_t)(out_edx));
                 t5 = (*out_edx);
                 t6 = (uint32_t)(int8_t)(XI_GLOBAL(uint8_t, 0x10487e48u));
                 t7 = (uint32_t)(int8_t)(XI_GLOBAL(uint8_t, 0x10482f18u));
                 t8 = 0x1035af70u + t2 * 0x10u;
                 t9 = 0x1035af70u + t3 * 0x10u;
-                xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-28)));
-                gcGmPrintSend(0x1035d018u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+                pnx_esp = pnx_sp0_src - 0xcu;
+                gcGmPrintSend(0x1035d018u, 0u, 0u, 0u, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
             }
         }
     }

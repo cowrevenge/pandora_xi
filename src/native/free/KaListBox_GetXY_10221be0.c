@@ -3,15 +3,14 @@
 #include "KaListBox_GetXY_10221be0.h"
 #include "CTkMenuCtrlData_GetWindowLocate_10118f70.h"
 
-void KaListBox_GetXY(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t *out_edx)
+void KaListBox_GetXY(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
-    unsigned char pnx_frame[84];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 44;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0xcu;
 uint32_t ecx;
     uint32_t t1;
     uint32_t t2;
@@ -25,9 +24,9 @@ uint32_t ecx;
     if (t1 != 0u)
     {
         ecx = t1;
-        xi_st32(pnx_sp0 + (-12), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))));
-        xi_st32(pnx_sp0 + (-16), xi_ld32(pnx_sp0 + (-8)));
-        (CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)(pnx_sp0 + (-8)), 0u, (*out_edx), 0u, (uint32_t)(uintptr_t)(pnx_sp0 + (-8)), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        xi_st32(pnx_sp0 + (-12), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x10u);
+        (CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, ecx), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), 0u, (pnx_esp - 0x8u), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t2 = (uint32_t)(int16_t)xi_ld16(pnx_sp0 + (-8));
         t3 = xi_ld16(pnx_sp0 + (-6));
         xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(t2));

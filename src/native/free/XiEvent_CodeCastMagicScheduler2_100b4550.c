@@ -3,16 +3,14 @@
 #include "XiEvent_CodeCastMagicScheduler2_100b4550.h"
 #include "CodeMAGICSCHEDULOR_7XiEventFv_native_100b4590.h"
 
-void XiEvent_CodeCastMagicScheduler2(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebx, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
+void XiEvent_CodeCastMagicScheduler2(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebx, uint32_t pnx_sp0_src, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t eax;
     uint32_t edx;
     uint32_t t1;
@@ -48,20 +46,20 @@ E_100b456e:
     if (eax != 1u) goto L_100b458e;
     eax = eax - 1u;
 E_100b4571:
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    (CodeMAGICSCHEDULOR_7XiEventFv_native(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), 1u, 0x12u, in_ebp, in_ebx, in_edi, in_esi, in_ebp, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    (CodeMAGICSCHEDULOR_7XiEventFv_native(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), 1u, 0x12u, in_ebp, in_ebx, in_edi, in_esi, in_ebp, in_edi, in_esi, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     *out_ebx = in_ebx;
     return;
 L_100b457b: ;
 E_100b457b:
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    (CodeMAGICSCHEDULOR_7XiEventFv_native(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), 1u, 0x11u, in_ebp, in_ebx, in_edi, in_esi, in_ebp, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    (CodeMAGICSCHEDULOR_7XiEventFv_native(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), 1u, 0x11u, in_ebp, in_ebx, in_edi, in_esi, in_ebp, in_edi, in_esi, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     *out_ebx = in_ebx;
     return;
 L_100b4585: ;
 E_100b4585:
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    (CodeMAGICSCHEDULOR_7XiEventFv_native(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), 1u, 0x10u, in_ebp, in_ebx, in_edi, in_esi, in_ebp, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    (CodeMAGICSCHEDULOR_7XiEventFv_native(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), 1u, 0x10u, in_ebp, in_ebx, in_edi, in_esi, in_ebp, in_edi, in_esi, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
 L_100b458e: ;
 E_100b458e:
     *out_ebx = in_ebx;

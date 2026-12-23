@@ -4,11 +4,10 @@
 #include "CYyMotionQue_AppendSync_1001acb0.h"
 #include "YmResourceFile_YmResourceFile_AddTexture_10073ba0.h"
 
-void KzMotionQueList_KzMotionQueList_append_synced(uint32_t pnx_entry, struct KzMotionQueList *self, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t arg_0x14, uint32_t arg_0x18, uint32_t arg_0x1c, uint32_t arg_0x20, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+void KzMotionQueList_KzMotionQueList_append_synced(uint32_t pnx_entry, struct KzMotionQueList *self, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t arg_0x14, uint32_t arg_0x18, uint32_t arg_0x1c, uint32_t arg_0x20, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[108];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 68;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x24u;
 uint32_t eax;
     uint32_t edx;
     uint32_t t1;
@@ -36,10 +35,10 @@ E_1001ac50:
     t1 = arg_0x4;
     xi_st32(pnx_sp0 + (-8), (uint32_t)(t1));
     xi_st32(pnx_sp0 + (-12), (uint32_t)(0x2bu));
-    xi_st32(pnx_sp0 + (-16), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4))));
+    xi_st32(pnx_sp0 + (-16), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (-40), xi_ld32(pnx_sp0 + (-4)));
-    (YmResourceFile_YmResourceFile_AddTexture(0u, (uint32_t)(uintptr_t)(pnx_sp0 + (4)), 0x2bu, t1, eax, in_ecx), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
+    (YmResourceFile_YmResourceFile_AddTexture(0u, (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 0x2bu, t1, eax, in_ecx), 0u);
     t2 = (*out_edx);
     edx = t2;
 E_1001ac6a:
@@ -68,8 +67,8 @@ E_1001ac72:
         xi_st32(pnx_sp0 + (-36), (uint32_t)(eax));
         *out_eax = eax;
         *out_edx = t9;
-        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t10 = (CYyMotionQue_AppendSync(XI_PTRP(unsigned char *, self), eax, t9, t8, t7, t6, t5, t4, t3, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
+        t10 = (CYyMotionQue_AppendSync(XI_PTRP(unsigned char *, self), eax, t9, t8, t7, t6, t5, t4, t3, 0u, 0u, (pnx_esp - 0x24u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t11 = (*out_edx);
         eax = t10;
         edx = t11;

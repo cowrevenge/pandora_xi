@@ -3,16 +3,15 @@
 #include "XiFileImpl_XiFileImpl_get_file_name_buffer_101c2680.h"
 #include "XiFileImpl__getFileName_101c3a90.h"
 
-uint32_t XiFileImpl_XiFileImpl_get_file_name_buffer(struct XiFileImpl *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t XiFileImpl_XiFileImpl_get_file_name_buffer(struct XiFileImpl *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[336];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 296;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x108u;
 unsigned af;
     unsigned cf;
     uint32_t eax;
@@ -28,12 +27,12 @@ unsigned af;
     uint32_t t4;
     unsigned zf;
 ;
-    xi_st32(pnx_sp0 + (-260), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256))));
+    xi_st32(pnx_sp0 + (-260), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-256))));
     xi_st32(pnx_sp0 + (-264), (uint32_t)(arg1));
-    *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256));
+    *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-256));
     *out_edx = arg1;
-    xi_st32(pnx_sp0 + (-268), xi_ld32(pnx_sp0 + (-256)));
-    t1 = XiFileImpl__getFileName(0u, XI_PTRP(unsigned char *, self), arg1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256)), af, cf, in_df, eax, in_ebp, in_ebx, (uint32_t)(uintptr_t)(self), edi, edx, in_esi, of, pf, sf, zf, in_ebp, in_ebx, edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x10cu);
+    t1 = XiFileImpl__getFileName(0u, XI_PTRP(unsigned char *, self), arg1, (uint32_t)(pnx_sp0_src + (uint32_t)(-256)), af, cf, in_df, in_ebp, in_ebx, edi, edx, in_esi, of, pf, sf, zf, in_ebp, in_ebx, edi, in_esi, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if ((int32_t)t1 >= 0)
@@ -48,7 +47,7 @@ unsigned af;
     return 0xffffffffu;
 L_101c26a5: ;
     xi_st32(pnx_sp0 + (-260), (uint32_t)(in_edi));
-    edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256));
+    edi = (uint32_t)(pnx_sp0_src + (uint32_t)(-256));
     eax = 0u;
     ecx = 0xffffffffu;
     cf = 0u;
@@ -62,18 +61,18 @@ L_101c26a5: ;
     *out_edx = edx;
     return 0xffffffffu;
 L_101c26cc: ;
-    eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256));
-    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256));
+    eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-256));
+    ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-256));
 L_101c26dd: ;
     t4 = xi_ld8(XI_PTR(unsigned char *, eax) + (0));
-    xi_st8(XI_PTR(unsigned char *, arg2 + eax - (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (256))), (uint8_t)((uint8_t)t4));
+    xi_st8(XI_PTR(unsigned char *, arg2 + eax - (uint32_t)(pnx_sp0_src + (uint32_t)(256))), (uint8_t)((uint8_t)t4));
     if ((uint8_t)t4 != 0u)
     {
         eax = eax + 1u;
         ecx = (ecx & 0xffffff00u) | t4;
         goto L_101c26dd;
     }
-    *out_edx = arg2 - ((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256)));
+    *out_edx = arg2 - ((uint32_t)(pnx_sp0_src + (uint32_t)(-256)));
     return 1u;
     return eax;
 }

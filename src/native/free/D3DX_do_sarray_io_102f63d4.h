@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void D3DX_do_sarray_io(uint32_t arg1, uint32_t arg2, uint32_t in_esi);
+void D3DX_do_sarray_io(uint32_t arg1, uint32_t arg2, uint32_t in_esi, uint32_t pnx_sp0_src);

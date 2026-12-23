@@ -3,12 +3,11 @@
 #include "sqmdIO_string_scan_small_1028a240.h"
 #include "SqmdSort_return_false_indirect_1029b5d0.h"
 
-uint32_t sqmdIO_string_scan_small(uint32_t arg1, uint32_t in_df, uint32_t *out_edx)
+uint32_t sqmdIO_string_scan_small(uint32_t arg1, uint32_t in_df, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 unsigned af;
     unsigned cf;
     uint32_t eax;
@@ -39,7 +38,7 @@ unsigned af;
     return (eax & 0xffffff00u) | (uint8_t)(eax | 0xffu);
 L_1028a262: ;
     *out_edx = arg1;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-44)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t1 = (SqmdSort_return_false_indirect(&pnx_callee_eax), 0u);
     t2 = (*out_edx);
     *out_edx = t2;

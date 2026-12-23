@@ -3,11 +3,10 @@
 #include "TargetMenu_bit_math_routine_1013a160.h"
 #include "CTkHelp_do_SetTextFwd_1013a1a0.h"
 
-void TargetMenu_bit_math_routine(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uint32_t machine_eax, uint32_t machine_ebx, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void TargetMenu_bit_math_routine(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uint32_t machine_eax, uint32_t machine_ebx, uint32_t pnx_sp0_src, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[80];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 40;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x8u;
 uint32_t eax;
     uint32_t ebx;
     uint32_t edx;
@@ -69,8 +68,8 @@ E_1013a18e:
 L_1013a192: ;
 E_1013a192:
     xi_st8(self + (8), (uint8_t)((uint8_t)eax));
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_edx = edx;
-    CTkHelp_do_SetTextFwd((unsigned char *)(uintptr_t)(uintptr_t)(self)); return;
+    CTkHelp_do_SetTextFwd((unsigned char *)(uintptr_t)(uintptr_t)(self), pnx_esp); return;
     return;
 }

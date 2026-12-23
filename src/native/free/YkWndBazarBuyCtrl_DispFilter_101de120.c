@@ -4,16 +4,15 @@
 #include "CTkEquip_CanEquipment_10132050.h"
 #include "CTkEquip_IsEquipmentNo_10131fa0.h"
 
-uint32_t YkWndBazarBuyCtrl_DispFilter(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t *out_edx)
+uint32_t YkWndBazarBuyCtrl_DispFilter(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -51,8 +50,8 @@ L_101de143: ;
     }
     t1 = (ecx & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, arg1) + (0));
     *out_edx = arg1;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t2 = CTkEquip_IsEquipmentNo(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x105781a8u))), t1, eax, 0u, 0u, edx, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t2 = CTkEquip_IsEquipmentNo(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x105781a8u))), t1, eax, 0u, 0u, edx, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t3 = (*out_edx);
     if ((uint8_t)t2 == 0u)
     {
@@ -64,8 +63,8 @@ L_101de143: ;
     return 0x80509050u;
 L_101de177: ;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t4 = CTkEquip_CanEquipment(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x105781a8u))), arg2, 0u, edx, arg2, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+    pnx_esp = pnx_sp0_src - 0x4u;
+    t4 = CTkEquip_CanEquipment(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x105781a8u))), arg2, 0u, edx, (pnx_esp - 0x8u), arg2, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
     t5 = (*out_edx);
     *out_edx = t5;
     return (-((uint8_t)t4 != 0u) & 0x100fc0u) - 0x7f7f7f80u;

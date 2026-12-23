@@ -2,11 +2,10 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CApp_CopyTextToClipboard_10001cc0.h"
 
-void CApp_CopyTextToClipboard(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void CApp_CopyTextToClipboard(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[88];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 48;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x10u;
 unsigned af;
     unsigned cf;
     uint32_t eax;
@@ -68,8 +67,8 @@ E_10001cc0:
     *out_eax = eax;
     *out_ecx = ~ecx;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t1 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329114u)), 0x10u, 0u, 0u, 0u, 2u, 0x2002u, (uint32_t)(uintptr_t)(~ecx));   /* kernel32.dll!GlobalAlloc */
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
+    t1 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329114u)), 0x10u, 0u, 0u, 0u, 2u, 0x2002u, (uint32_t)(uintptr_t)(~ecx));   /* kernel32.dll!GlobalAlloc */
     t2 = (*out_ecx);
     t3 = (*out_edx);
     eax = t1;
@@ -79,8 +78,8 @@ E_10001ce1:
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t4 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329110u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(eax));   /* kernel32.dll!GlobalLock */
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
+    t4 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329110u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(eax));   /* kernel32.dll!GlobalLock */
     t5 = (*out_ecx);
     t6 = (*out_edx);
     ecx = t5;
@@ -91,8 +90,8 @@ E_10001cea:
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t7 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032910cu)), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(arg1));   /* kernel32.dll!lstrcpyA */
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
+    t7 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032910cu)), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(arg1));   /* kernel32.dll!lstrcpyA */
     t8 = (*out_ecx);
     t9 = (*out_edx);
     eax = t7;
@@ -101,8 +100,8 @@ E_10001cea:
 E_10001cf2:
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329108u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));   /* kernel32.dll!GlobalUnlock */
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
+    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329108u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));   /* kernel32.dll!GlobalUnlock */
     t10 = (*out_ecx);
     t11 = (*out_edx);
     ecx = t10;
@@ -112,8 +111,8 @@ E_10001cf9:
     *out_eax = t12;
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t13 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032938cu)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t12));   /* user32.dll!OpenClipboard */
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
+    t13 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032938cu)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t12));   /* user32.dll!OpenClipboard */
     t14 = (*out_ecx);
     t15 = (*out_edx);
     eax = t13;
@@ -123,8 +122,8 @@ E_10001d03:
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t16 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329390u)), 0x10u, 0u, 0u, 0u, 0u);   /* user32.dll!EmptyClipboard */
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
+    t16 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329390u)), 0x10u, 0u, 0u, 0u, 0u);   /* user32.dll!EmptyClipboard */
     t17 = (*out_ecx);
     t18 = (*out_edx);
     eax = t16;
@@ -134,8 +133,8 @@ E_10001d09:
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t19 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329394u)), 0x10u, 0u, 0u, 0u, 2u, 1u, (uint32_t)(uintptr_t)(esi));   /* user32.dll!SetClipboardData */
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
+    t19 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329394u)), 0x10u, 0u, 0u, 0u, 2u, 1u, (uint32_t)(uintptr_t)(esi));   /* user32.dll!SetClipboardData */
     t20 = (*out_ecx);
     t21 = (*out_edx);
     eax = t19;
@@ -144,8 +143,8 @@ E_10001d09:
 E_10001d12:
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t22 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329398u)), 0x10u, 0u, 0u, 0u, 0u);   /* user32.dll!CloseClipboard */
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
+    t22 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329398u)), 0x10u, 0u, 0u, 0u, 0u);   /* user32.dll!CloseClipboard */
     t23 = (*out_edx);
     eax = t22;
     edx = t23;

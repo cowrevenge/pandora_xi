@@ -5,7 +5,7 @@
 #include "YmResourceFile_fn_10072fb0_10072fb0.h"
 #include "YmResource_fn_10071060_10071060.h"
 
-void CYyMotionQue_StartMotion(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_sf, uint32_t *out_edx)
+void CYyMotionQue_StartMotion(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_sf, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -13,9 +13,8 @@ void CYyMotionQue_StartMotion(unsigned char *self, uint32_t arg4, uint32_t arg1,
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t edx;
     uint32_t loc_4;
@@ -49,8 +48,8 @@ uint32_t eax;
     else
     {
         *out_edx = in_edx;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t2 = (uint32_t)(uintptr_t)(YmResource_fn_10071060((struct YmResource *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), edx, edx, (uint32_t *)(uintptr_t)(out_edx)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t2 = (uint32_t)(uintptr_t)(YmResource_fn_10071060((struct YmResource *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)));
         t3 = (*out_edx);
         if ((uint8_t)t2 == 0u)
         {
@@ -62,11 +61,11 @@ uint32_t eax;
             t4 = xi_ld32(self + (36));
             t5 = xi_ld32(self + (52));
             *out_edx = loc_4;
-            xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-32)));
+            pnx_esp = pnx_sp0_src - 0x10u;
             t6 = (YmResourceFile_fn_10072fb0(t5, &pnx_callee_eax), 0u);
             t7 = (*out_edx);
-            xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-16)));
-            t8 = (MotionQueue_ApplyPolicy(0u, XI_CAST(unsigned char *, t7), t6, arg1, t4, loc_4, arg3, in_ebp, in_ebx, in_edi, t7, in_esi, in_sf, in_ebp, in_ebx, in_edi, in_esi, loc_4, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            pnx_esp = pnx_sp0_src - 0x20u;
+            t8 = (MotionQueue_ApplyPolicy(0u, XI_CAST(unsigned char *, t7), t6, arg1, t4, loc_4, arg3, in_ebp, in_ebx, in_edi, t7, in_esi, in_sf, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x14u), loc_4, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
             t9 = (*out_edx);
             eax = t8;
             edx = t9;

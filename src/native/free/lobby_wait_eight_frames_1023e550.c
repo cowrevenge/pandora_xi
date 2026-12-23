@@ -3,8 +3,9 @@
 #include "lobby_wait_eight_frames_1023e550.h"
 #include "LobbyUi_WaitForState1_1023e4d0.h"
 
-void lobby_wait_eight_frames(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void lobby_wait_eight_frames(uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -14,7 +15,7 @@ void lobby_wait_eight_frames(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_e
     int iVar1;
     iVar1 = 8;
       do {
-        LobbyUi_WaitForState1(XI_CAST(unsigned char *, (*out_ecx)), 0u, (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        LobbyUi_WaitForState1(XI_CAST(unsigned char *, (*out_ecx)), 0u, (*out_edx), (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         iVar1 = iVar1 + -1;
       } while (iVar1 != 0);
       return;

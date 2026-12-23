@@ -3,8 +3,9 @@
 #include "FDtFileWriter_PutData_1010c720.h"
 #include "fn_103122d6_103122d6.h"
 
-void FDtFileWriter_PutData(unsigned char *self, uint32_t first, uint32_t str, uint32_t in_edi, uint32_t *out_edi)
+void FDtFileWriter_PutData(unsigned char *self, uint32_t first, uint32_t str, uint32_t in_edi, uint32_t pnx_sp0_src, uint32_t *out_edi)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -41,6 +42,6 @@ uint32_t edi;
     length = (uint32_t)(~ecx - 1u);
 
     saved_edi = in_edi;
-    (fn_103122d6(str, 1u, length, first, 0u, edi, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    (fn_103122d6(str, 1u, length, first, 0u, edi, 0u, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     *out_edi = saved_edi;
 }

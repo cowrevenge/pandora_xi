@@ -5,8 +5,9 @@
 #include "chat_sender_is_blacklisted_noop_helper_100e0b10.h"
 #include "gcCheckBlack_100e0aa0.h"
 
-void chat_sender_is_blacklisted(uint32_t param_1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void chat_sender_is_blacklisted(uint32_t param_1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -25,7 +26,7 @@ void chat_sender_is_blacklisted(uint32_t param_1, uint32_t in_ebp, uint32_t in_e
         gcCheckBlack((*out_edx), (*out_edx), &pnx_callee_eax, &pnx_callee_edx);
         *out_eax = (uint32_t)(2); return;
       }
-      iVar1 = Entry_FindByNormalizedName(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), param_1, (XI_GLOBAL(uint32_t, 0x104dfd98u)), in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_ebp, in_edi, in_esi, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+      iVar1 = Entry_FindByNormalizedName(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), param_1, (XI_GLOBAL(uint32_t, 0x104dfd98u)), in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_ebp, in_edi, in_esi, (pnx_esp - 0x8u), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
       if (iVar1 == -1) {
         *out_eax = (uint32_t)(0); return;
       }

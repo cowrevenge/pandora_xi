@@ -4,15 +4,14 @@
 #include "fn_103129b8_103129b8.h"
 #include "pathSuffix_1028a600.h"
 
-uint32_t sq_path_ends_with_slash(uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t sq_path_ends_with_slash(uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 unsigned af;
     unsigned cf;
     uint32_t eax;
@@ -45,8 +44,8 @@ unsigned af;
     return 0u;
 L_1028a2cc: ;
     *out_edx = arg1;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = pathSuffix(ecx, arg1, af, cf, 0u, 0u, 0u, edi, edx, esi, of, pf, sf, zf, 0u, edi, esi, &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t1 = pathSuffix(ecx, arg1, af, cf, in_df, 0u, 0u, edi, edx, esi, of, pf, sf, zf, 0u, edi, esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 == 0u)
@@ -58,8 +57,8 @@ L_1028a2cc: ;
         ecx = t2;
         edx = t3;
         esi = t1;
-        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        fn_103129b8(XI_CAST(unsigned char *, ecx), esi, 0x10354054u, 0u, 0u, edi, edx, esi, 0x10354054u, (uint32_t *)(uintptr_t)(out_edx));
+        pnx_esp = pnx_sp0_src - 0x4u;
+        fn_103129b8(XI_CAST(unsigned char *, ecx), esi, 0x10354054u, 0u, 0u, edi, edx, esi, (pnx_esp - 0xcu), 0x10354054u, (uint32_t *)(uintptr_t)(out_edx));
     }
     return esi;
     return eax;

@@ -2,19 +2,18 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiAtelBuff_fn_10092800_10092800.h"
 
-void XiAtelBuff_fn_10092800(struct XiAtelBuff *self, uint32_t in_eax)
+void XiAtelBuff_fn_10092800(struct XiAtelBuff *self, uint32_t in_eax, uint32_t pnx_sp0_src)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t ecx;
     uint32_t t1;
     if (((self->field_0x134) & 0x20000u) == 0u) goto L_10092856;
     if ((self->field_0xa8) != 0u)
     {
         ecx = (self->field_0xa8);
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ecx) + (0))) + (24))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 1u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ecx) + (0))) + (24))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 1u);
         self->field_0xa8 = (uint32_t)(0u);
 ;
     }

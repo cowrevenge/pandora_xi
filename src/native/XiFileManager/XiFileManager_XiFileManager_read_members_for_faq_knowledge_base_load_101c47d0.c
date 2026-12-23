@@ -3,8 +3,9 @@
 #include "XiFileManager_XiFileManager_read_members_for_faq_knowledge_base_load_101c47d0.h"
 #include "XiFileImpl_fn_101bf710_101bf710.h"
 
-void XiFileManager_XiFileManager_read_members_for_faq_knowledge_base_load(uint32_t pnx_entry, struct XiFileManager *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3)
+void XiFileManager_XiFileManager_read_members_for_faq_knowledge_base_load(uint32_t pnx_entry, struct XiFileManager *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t pnx_sp0_src)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
 ;
     switch (pnx_entry)
@@ -13,7 +14,7 @@ void XiFileManager_XiFileManager_read_members_for_faq_knowledge_base_load(uint32
     default: break;
     }
 E_101c47d0:
-    XiFileImpl_fn_101bf710(XI_CAST(struct XiFileImpl *, ((uint32_t)(uintptr_t)self->m_fileImpl)), arg1, arg2, arg3, arg4, arg5, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax);
+    XiFileImpl_fn_101bf710(XI_CAST(struct XiFileImpl *, ((uint32_t)(uintptr_t)self->m_fileImpl)), arg1, arg2, arg3, arg4, arg5, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x1cu), &pnx_callee_eax);
 E_101c47f3:
     return;
 }

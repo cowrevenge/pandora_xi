@@ -4,13 +4,10 @@
 #include "File_CreateParentDirs_101be730.h"
 #include "fn_1031201e_1031201e.h"
 
-uint32_t File_FindByKind(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t File_FindByKind(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t edx;
     uint32_t loc_10;
@@ -36,9 +33,9 @@ L_101be49e: ;
 L_101be4d7: ;
     *out_eax = eax;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t8 = pnx_gcall(0x1031201eu, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(loc_10), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(in_ebx));
-    t9 = machine_edx;
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t8 = pnx_gcall_at(pnx_esp, 0x1031201eu, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(loc_10), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(in_ebx));
+    t9 = (*out_edx);
     eax = t8;
     edx = t9;
 L_101be4e1: ;
@@ -49,9 +46,9 @@ L_101be4e1: ;
 L_101be4a5: ;
     *out_eax = arg3 - 1u;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t1 = (fn_1031201e(arg2, 0x1034f7fcu, eax, 0u, edx), 0u);
-    t2 = machine_edx;
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t1 = (fn_1031201e(arg2, 0x1034f7fcu, eax, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t2 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(t1));
     if (t1 != 0u)
     {
@@ -60,14 +57,14 @@ L_101be4a5: ;
     }
     edx = t2;
     *out_ecx = (uint32_t)(uintptr_t)(self);
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t3 = File_CreateParentDirs(arg2, 0u, 0u, 0u, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_edx);
-    t4 = in_ecx;
-    t5 = machine_edx;
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t3 = File_CreateParentDirs(arg2, 0u, in_ebx, in_edi, edx, in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+    t4 = (*out_ecx);
+    t5 = (*out_edx);
     *out_edx = t5;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (0)));
-    t6 = (fn_1031201e(arg2, 0x1034f7fcu, eax, 0u, edx), 0u);
-    t7 = machine_edx;
+    pnx_esp = pnx_sp0_src - 0xcu;
+    t6 = (fn_1031201e(arg2, 0x1034f7fcu, eax, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t7 = (*out_edx);
     eax = t6;
     edx = t7;
     goto L_101be4e1;

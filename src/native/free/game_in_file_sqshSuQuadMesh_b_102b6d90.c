@@ -4,8 +4,9 @@
 #include "SqObject_Release_10285760.h"
 #include "sqMemFree_10276110.h"
 
-void game_in_file_sqshSuQuadMesh_b(uint32_t *param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void game_in_file_sqshSuQuadMesh_b(uint32_t *param_1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -14,10 +15,10 @@ void game_in_file_sqshSuQuadMesh_b(uint32_t *param_1, uint32_t in_eax, uint32_t 
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if ((*(uint32_t *)((char *)(param_1) + 52u)) != 0) {
-        (SqObject_Release(in_eax, (*out_edx), (*out_edx), in_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        (SqObject_Release(in_eax, (pnx_esp - 0x8u), in_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       }
       if ((*(uint32_t *)((char *)(param_1) + 72u)) != 0) {
-        sqMemFree((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 76u))), 0x103c2193u + 1, 0x8b, 0u, in_eax, (*out_ecx), (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        sqMemFree((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 76u))), 0x103c2193u + 1, 0x8b, 0u, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       }
       return;
 /* COW_LIFTED END */

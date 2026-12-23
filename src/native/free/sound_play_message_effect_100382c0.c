@@ -3,15 +3,14 @@
 #include "sound_play_message_effect_100382c0.h"
 #include "MusicFont_QueueSoundCmdIfChannelsBelowLimit_10038330.h"
 
-uint32_t sound_play_message_effect(uint32_t arg1, uint32_t arg3, uint32_t arg_0x8)
+uint32_t sound_play_message_effect(uint32_t arg1, uint32_t arg3, uint32_t pnx_sp0_src, uint32_t arg_0x8)
 {
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
-    unsigned char pnx_frame[100];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 60;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x1cu;
 double d1;
     uint32_t eax;
     uint32_t t2;
@@ -30,14 +29,14 @@ double d1;
         arg_0x8 = (uint32_t)(0u);
     }
     xi_st32(pnx_sp0 + (-20), (uint32_t)(arg3));
-    xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
+    xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(arg1));
     d1 = (double)(float)(double)(int32_t)arg_0x8;
     xi_stf32(pnx_sp0 + (-16), (float)((float)d1));
     xi_st32(pnx_sp0 + (-12), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0u));
-    xi_st32(pnx_sp0 + (-32), xi_ld32(pnx_sp0 + (-16)));
-    t2 = MusicFont_QueueSoundCmdIfChannelsBelowLimit(arg1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), arg3, 0u, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x20u);
+    t2 = MusicFont_QueueSoundCmdIfChannelsBelowLimit(arg1, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), arg3, 0u, (pnx_esp - 0x10u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx);
     return t2;
 L_1003831e: ;
     return 0u;

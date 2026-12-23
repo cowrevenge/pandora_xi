@@ -4,12 +4,11 @@
 #include "game_do_FindByNormalizedName_100e0800.h"
 #include "gcInitBlack_do_game_do_FindByNormalizedName_shared_step_100e0680.h"
 
-uint32_t gcInitBlack_do_game_do_FindByNormalizedName(uint32_t pnx_entry, uint32_t arg3, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t gcInitBlack_do_game_do_FindByNormalizedName(uint32_t pnx_entry, uint32_t arg3, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[76];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 36;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -48,8 +47,8 @@ E_100e078a:
     eax = eax - 1u;
 E_100e078d:
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    game_do_FindByNormalizedName(XI_CAST(unsigned char *, arg3 + 4u), arg3 + 4u, 0u, 0u, 0u, 0u, &pnx_callee_eax);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
+    game_do_FindByNormalizedName(XI_CAST(unsigned char *, arg3 + 4u), arg3 + 4u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_eax);
     t1 = (*out_edx);
     edx = t1;
 L_100e07a1: ;
@@ -69,8 +68,8 @@ E_100e07a4:
 E_100e07cd:
         t3 = (edx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg3) + (24));
         t4 = xi_ld32(XI_PTR(unsigned char *, ecx) + (116624));
-        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        pnx_gcall((uint32_t)(uintptr_t)(eax), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t4), (uint32_t)(uintptr_t)(t4), (uint32_t)(uintptr_t)(t3));
+    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
+        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(eax), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t4), (uint32_t)(uintptr_t)(t4), (uint32_t)(uintptr_t)(t3));
         t5 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
         xi_st32(XI_PTR(unsigned char *, t5) + (116620), (uint32_t)(0u));
         t6 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
@@ -85,7 +84,7 @@ E_100e07fc:
 L_100e0798: ;
 E_100e0798:
     *out_edx = arg3 + 4u;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     (gcInitBlack_do_game_do_FindByNormalizedName_shared_step(XI_CAST(uint32_t *, arg3 + 4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t2 = (*out_edx);
     edx = t2;

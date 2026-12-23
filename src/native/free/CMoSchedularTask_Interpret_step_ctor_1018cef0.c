@@ -10,13 +10,12 @@
 #include "Mem_AllocDefault_1002c890.h"
 #include "XiActor_AddLockStatus_10083300.h"
 
-uint32_t CMoSchedularTask_Interpret_step_ctor(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CMoSchedularTask_Interpret_step_ctor(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[92];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 52;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x14u;
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
@@ -90,8 +89,8 @@ uint32_t eax;
     default: break;
     }
 E_1018cef0:
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = Allocator_Generic(0x10u, (*out_eax), in_edx, (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+    t1 = Allocator_Generic(0x10u, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_edx);
     if (t1 == 0u) goto L_1018cf36;
     eax = t1;
@@ -99,7 +98,7 @@ E_1018cef0:
 E_1018cf04:
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
+    pnx_esp = pnx_sp0_src - 0x10u;
     t3 = (CXiSchStatus_ctor(eax, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t4 = (*out_ecx);
     t5 = (*out_edx);
@@ -119,8 +118,8 @@ E_1018cf19:
         xi_st8(XI_PTR(unsigned char *, edi) + (2), (uint8_t)(1u));
         *out_eax = eax;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        t6 = Mem_AllocDefault(0x68u, edx, edx, (uint32_t *)(uintptr_t)(out_edx));
+        pnx_esp = pnx_sp0_src - 0x10u;
+        t6 = Mem_AllocDefault(0x68u, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
         t7 = (*out_edx);
         if (t6 == 0u)
         {
@@ -136,7 +135,7 @@ E_1018cf3d:
 E_1018cf2b:
             *out_eax = eax;
             *out_edx = edx;
-            xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+            pnx_esp = pnx_sp0_src - 0x10u;
             t8 = (CMoSchedularTask_Interpret_step_ctor_shared_step(eax, (uint32_t *)(uintptr_t)(out_eax)), 0u);
             t9 = (*out_edx);
             eax = t8;
@@ -147,8 +146,8 @@ E_1018cf3f:
         xi_st32(XI_PTR(unsigned char *, edi) + (12), (uint32_t)(esi));
         *out_eax = eax;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t10 = (uint32_t)(uintptr_t)(CXiSchStatus_GetResult(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, eax, (uint32_t)(uintptr_t)(self), edx, esi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+        pnx_esp = pnx_sp0_src - 0x10u;
+    t10 = (uint32_t)(uintptr_t)(CXiSchStatus_GetResult(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, eax, (uint32_t)(uintptr_t)(self), edx, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
         t11 = (*out_ecx);
         t12 = (*out_edx);
         if (t10 != 0u)
@@ -161,8 +160,8 @@ E_1018cf53:
                 eax = xi_ld32(self + (12));
 E_1018cfc3:
                 t13 = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, eax) + (28));
-                xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-20)));
-                (CXiMainToCalc_MakeResult_i(0u, XI_CAST(unsigned char *, esi), t13, eax, edi, t13, esi, esi, &pnx_callee_edi, &pnx_callee_esi), 0u);
+                pnx_esp = pnx_sp0_src - 0x14u;
+                (CXiMainToCalc_MakeResult_i(0u, XI_CAST(unsigned char *, esi), t13, eax, edi, t13, esi, esi, (pnx_esp - 0x8u), &pnx_callee_edi, &pnx_callee_esi), 0u);
                 if ((int16_t)xi_ld16(XI_PTR(unsigned char *, xi_ld32(self + (12))) + (28)) <= 0)
                 {
                     eax = xi_ld32(self + (12));
@@ -225,8 +224,8 @@ E_1018d02a:
 E_1018d03d:
                         *out_eax = eax;
                         *out_edx = edx;
-                        xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t14 = (uint32_t)(uintptr_t)(CXiSchStatus_GetResult(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, eax, (uint32_t)(uintptr_t)(self), edx, esi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+                        pnx_esp = pnx_sp0_src - 0x14u;
+    t14 = (uint32_t)(uintptr_t)(CXiSchStatus_GetResult(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, eax, (uint32_t)(uintptr_t)(self), edx, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
                         t15 = (*out_edx);
                         *out_edx = t15;
                         t16 = XiActor_AddLockStatus(XI_CAST(uint32_t *, t14), eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
@@ -243,7 +242,7 @@ E_1018d03d:
 E_1018d061:
                             *out_eax = eax;
                             *out_edx = edx;
-                            xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
+                            pnx_esp = pnx_sp0_src - 0x14u;
     t21 = (uint32_t)(uintptr_t)(CXiSchStatus_GetCaster(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t)(uintptr_t)(self), edx, (uint32_t *)(uintptr_t)(out_edx)));
                             t22 = (*out_edx);
                             XiActor_AddLockStatus(XI_CAST(uint32_t *, t21), eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
@@ -255,8 +254,8 @@ E_1018d061:
             {
                 ecx = (ecx & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, xi_ld32(self + (12))) + (30));
 E_1018cf61:
-                xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-                (CXiMainToCalc_MakeResult_i(0u, XI_CAST(unsigned char *, esi), (uint32_t)(int16_t)ecx, eax, edi, edx, esi, esi, &pnx_callee_edi, &pnx_callee_esi), 0u);
+                pnx_esp = pnx_sp0_src - 0x14u;
+                (CXiMainToCalc_MakeResult_i(0u, XI_CAST(unsigned char *, esi), (uint32_t)(int16_t)ecx, eax, edi, edx, esi, esi, (pnx_esp - 0x8u), &pnx_callee_edi, &pnx_callee_esi), 0u);
                 if ((int16_t)xi_ld16(XI_PTR(unsigned char *, xi_ld32(self + (12))) + (30)) > 0)
                 {
                     eax = xi_ld32(self + (12));

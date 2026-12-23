@@ -4,12 +4,11 @@
 #include "Sjis_ToJisIndex_1011c940.h"
 #include "char_is_double_byte_lead_1011da80.h"
 
-uint32_t font_decode_char(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t font_decode_char(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t ecx;
     uint32_t edx;
     uint32_t t1;
@@ -19,10 +18,10 @@ uint32_t ecx;
     uint32_t t5;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = (char_is_double_byte_lead(arg1, 0u, ecx, edx, &pnx_callee_eax), 0u);
-    t2 = in_ecx;
-    t3 = machine_edx;
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t1 = (char_is_double_byte_lead(arg1, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if (t1 != 1u)
     {
         ecx = t2;
@@ -34,9 +33,9 @@ uint32_t ecx;
     return (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, arg1) + (0)) - 0x20u;
 L_1011d95b: ;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t4 = pnx_gcall(0x1011c940u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg1));
-    t5 = machine_edx;
+    pnx_esp = pnx_sp0_src - 0x4u;
+    t4 = Sjis_ToJisIndex(0u, arg1, in_eax, ecx, (uint32_t *)(uintptr_t)(out_edx));
+    t5 = (*out_edx);
     *out_edx = t5;
     return t4;
     return 0u;

@@ -4,14 +4,13 @@
 #include "ntGameEnd_shared_step_100dc2d0.h"
 #include "ntGameInit_main_work_inner_step_inner_step_100dc3b0.h"
 
-uint32_t ntGameInit_main_work_inner_step(uint32_t in_df, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t ntGameInit_main_work_inner_step(uint32_t in_df, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
@@ -29,8 +28,8 @@ uint32_t eax;
     else
     {
         eax = (XI_GLOBAL(uint32_t, 0x104ae8acu));
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        ntGameEnd_shared_step(0u, (*out_eax), 0u, edi, in_edx, in_esi, 0u, edi, in_esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+        ntGameEnd_shared_step(0u, (*out_eax), 0u, edi, in_edx, in_esi, 0u, edi, in_esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t1 = (*out_edx);
         edx = t1;
     }
@@ -42,8 +41,8 @@ uint32_t eax;
     while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)((uint32_t)eax)); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
     t2 = (XI_GLOBAL(uint32_t, 0x104ae8acu)) + 0x1afc0u;
     *out_eax = t2;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t3 = ntGameInit_main_work_inner_step_inner_step(0u, t2, in_df, edi, edx, in_esi, edi, in_esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    pnx_esp = pnx_sp0_src - 0x0u;
+    t3 = ntGameInit_main_work_inner_step_inner_step(0u, t2, in_df, edi, edx, in_esi, edi, in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t4 = (*out_ecx);
     t5 = (*out_edx);
     if ((uint8_t)t3 != 0u)
@@ -55,8 +54,8 @@ uint32_t eax;
     ecx = t4;
     edx = t5;
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
-    t6 = ntGameEnd_shared_step(0u, (*out_eax), 0u, edi, edx, 0u, 0u, edi, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    pnx_esp = pnx_sp0_src - 0x4u;
+    t6 = ntGameEnd_shared_step(0u, (*out_eax), 0u, edi, edx, 0u, 0u, edi, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     return t6 & 0xffffff00u;
 L_100dc2b3: ;
     return (eax & 0xffffff00u) | 1u;

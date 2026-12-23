@@ -4,12 +4,11 @@
 #include "net_get_pending_tag_buffer_100a0570.h"
 #include "net_get_pending_tag_count_100a0580.h"
 
-uint32_t send_0x05B_eventend_b(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t send_0x05B_eventend_b(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -24,7 +23,7 @@ uint32_t eax;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    t1 = pnx_gcall(0x100fc3c0u, 0x0u, 0u, 0u, 0u, 3u, 0x5bu, 0u, 0u);
+    t1 = pnx_gcall_at(pnx_esp, 0x100fc3c0u, 0x0u, 0u, 0u, 0u, 3u, 0x5bu, 0u, 0u);
     if (t1 == 0u)
     {
         eax = t1;
@@ -40,7 +39,7 @@ uint32_t eax;
     *out_ecx = ecx;
     *out_edx = t3;
     t4 = (XI_GLOBAL(uint16_t, 0x10485f7cu));
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t5 = (net_get_pending_tag_count(&pnx_callee_eax), 0u);
     t6 = (*out_ecx);
     t7 = (*out_edx);
@@ -52,7 +51,7 @@ uint32_t eax;
         edx = t7;
         *out_ecx = ecx;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         t8 = (net_get_pending_tag_buffer(&pnx_callee_eax), 0u);
         t9 = (*out_ecx);
         t10 = (*out_edx);
@@ -69,8 +68,8 @@ uint32_t eax;
         xi_st32(XI_PTR(unsigned char *, ecx) + (8), (uint32_t)(0x40000000u));
     }
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t11 = pnx_gcall(0x100fc4d0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(ecx), 0x14u, 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t11 = pnx_gcall_at(pnx_esp, 0x100fc4d0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(ecx), 0x14u, 0u);
     XI_GLOBAL(uint16_t, 0x1047fb3au) = (uint16_t)(0xffffu);
 ;
     return (t11 & 0xffffff00u) | 1u;

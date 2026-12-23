@@ -4,12 +4,11 @@
 #include "DmsgText_InvertBytes_10257300.h"
 #include "DmsgText_swap_header_endian_10257400.h"
 
-void XiAtelMess_do_InvertBytes(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void XiAtelMess_do_InvertBytes(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -21,7 +20,7 @@ uint32_t eax;
     t1 = xi_ld16(XI_PTR(unsigned char *, xi_ld32(self + (4))) + (10));
     *out_ecx = xi_ld32(self + (4));
     t2 = xi_ld32(self + (4));
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     (DmsgText_InvertBytes(t1, arg1, arg2, t1, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t3 = (*out_ecx);
     t4 = (*out_edx);
@@ -35,8 +34,8 @@ uint32_t eax;
         ecx = t3;
         edx = t4;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        (DmsgText_swap_header_endian(arg1, eax, (*out_edx), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        pnx_esp = pnx_sp0_src - 0x8u;
+        (DmsgText_swap_header_endian(arg1, eax, (*out_edx), (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t5 = (*out_edx);
         edx = t5;
     }

@@ -4,15 +4,14 @@
 #include "XiAtelMess_fn_10087cb0_10087cb0.h"
 #include "XiEvent_read_password_digits_shared_step_10087d10.h"
 
-uint32_t YkWndClinkItem_do_free_lists_shared_step_a_wrapper(uint32_t param1, uint32_t param2, uint32_t edx, uint32_t arg_0x8)
+uint32_t YkWndClinkItem_do_free_lists_shared_step_a_wrapper(uint32_t param1, uint32_t param2, uint32_t edx, uint32_t pnx_sp0_src, uint32_t arg_0x8)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax = XiAtelMess_fn_10087cb0(param2);
 
     /* Original: add esp, 4 after the cdecl call. */
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
 
     if (eax == 0u)
     {

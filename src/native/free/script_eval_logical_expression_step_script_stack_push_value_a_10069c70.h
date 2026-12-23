@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void script_eval_logical_expression_step_script_stack_push_value_a(unsigned char *self, uint32_t arg1, uint32_t *out_eax, uint32_t *out_edx);
+void script_eval_logical_expression_step_script_stack_push_value_a(unsigned char *self, uint32_t arg1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx);

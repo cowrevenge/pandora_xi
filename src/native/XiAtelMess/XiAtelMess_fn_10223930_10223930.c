@@ -4,8 +4,9 @@
 #include "MenuPanels_GetObjectOnce_step_rect_clear_102239a0.h"
 #include "fn_103134c6_103134c6.h"
 
-void XiAtelMess_fn_10223930(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void XiAtelMess_fn_10223930(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -16,8 +17,8 @@ void XiAtelMess_fn_10223930(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_
     if (((XI_GLOBAL(uint32_t, 0x10666ea8u)) & 1) == 0) {
         XI_GLOBAL(uint32_t, 0x10666ea8u) = (uint32_t)((XI_GLOBAL(uint32_t, 0x10666ea8u)) | 1);
 ;
-        (MenuPanels_GetObjectOnce_step_rect_clear(275148880u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
-        fn_103134c6(270678384u, (*out_eax), (*out_edx), (*out_eax), (*out_ecx), &pnx_callee_ecx, &pnx_callee_edx);
+        (MenuPanels_GetObjectOnce_step_rect_clear(275148880u, 0u, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_edx), 0u);
+        fn_103134c6(270678384u, (*out_eax), (*out_edx), (*out_eax), (*out_ecx), (pnx_esp - 0x8u), &pnx_callee_ecx, &pnx_callee_edx);
       }
       *out_eax = (uint32_t)(0x10667050u); return;
 /* COW_LIFTED END */

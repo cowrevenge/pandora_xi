@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void map_request_conquest_and_status(uint32_t arg3);
+void map_request_conquest_and_status(uint32_t arg3, uint32_t pnx_sp0_src);

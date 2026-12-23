@@ -7,8 +7,9 @@
 #include "XiEvent_XiEvent_get_operand_value_100afac0.h"
 #include "XiSkeletonActor_fn_100d5430_100d5430.h"
 
-void XiEvent_CodeStopOwnAction(uint32_t param_1, uint32_t in_eax, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
+void XiEvent_CodeStopOwnAction(uint32_t param_1, uint32_t in_eax, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -22,11 +23,11 @@ void XiEvent_CodeStopOwnAction(uint32_t param_1, uint32_t in_eax, uint32_t in_es
     uint32_t uVar2;
     if ((xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + 4u * (uint32_t)(xi_ld16(XI_PTR(unsigned char *, param_1) + (2))))) != 0) &&
          ((xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + 4u * (uint32_t)(xi_ld16(XI_PTR(unsigned char *, param_1) + (2)))))) + (288)) >> 9 & 1) != 0)) {
-        (XiAtelBuff_KillLastAction(XI_CAST(unsigned char *, (*out_ecx)), in_eax, &pnx_callee_eax), 0u);
+        (XiAtelBuff_KillLastAction(XI_CAST(unsigned char *, (*out_ecx)), in_eax, (pnx_esp - 0x4u), &pnx_callee_eax), 0u);
         uVar2 = (XiEvent_XiEvent_get_operand_value(XI_CAST(uint32_t *, in_esi), 1u, &pnx_callee_eax), 0u);
         xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + 4u * (uint32_t)(xi_ld16(XI_PTR(unsigned char *, param_1) + (2)))))) + (420), (uint32_t)(uVar2));
-        (XiAtelBuff_IdleDefMotion(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), in_esi, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
-        cVar1 = CYyObject_IsKindOf(XI_CAST(unsigned char *, (*out_ecx)), 271781564u, (*out_edx), (*out_edx), &pnx_callee_eax, &pnx_callee_edx);
+        (XiAtelBuff_IdleDefMotion(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), in_esi, in_esi, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
+        cVar1 = CYyObject_IsKindOf(XI_CAST(unsigned char *, (*out_ecx)), 271781564u, (*out_edx), &pnx_callee_eax, &pnx_callee_edx);
         if (cVar1 != '\0') {
           xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + 4u * (uint32_t)(xi_ld16(XI_PTR(unsigned char *, param_1) + (2)))))) + (160))) + (1992), (uint32_t)(uVar2));
           xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + 4u * (uint32_t)(xi_ld16(XI_PTR(unsigned char *, param_1) + (2)))))) + (160))) + (2008), (uint32_t)(0x20202020));

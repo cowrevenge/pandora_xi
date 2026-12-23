@@ -5,13 +5,12 @@
 #include "ElemCurve_Evaluate_10054500.h"
 #include "KO_do_rand_101674c0.h"
 #include "XiArea_GetCurrentWeatherID_101880b0.h"
-#include "rand_103149e0.h"
+#include "fn_103149e0_103149e0.h"
 
-void KO_MapLocation_update_weather_effect(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void KO_MapLocation_update_weather_effect(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[92];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 52;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x14u;
 double d10;
     double d14;
     double d15;
@@ -80,8 +79,8 @@ E_1017a3f0:
 E_1017a403:
         xi_st16(XI_PTR(unsigned char *, esi) + (340), (uint16_t)(1u));
         *out_eax = in_eax;
-        xi_st32(pnx_sp0 + (-24), xi_ld32(pnx_sp0 + (-12)));
-    t1 = (uint32_t)(uintptr_t)(rand((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_edx, in_edx, (uint32_t *)(uintptr_t)(out_edx)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
+    t1 = (uint32_t)(uintptr_t)(fn_103149e0((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)));
         t2 = xi_divs(t1, 0x12cu);
         t3 = xi_mods(t1, 0x12cu);
         arg_0x4 = (uint32_t)(t3);
@@ -90,9 +89,9 @@ E_1017a403:
         *out_eax = t2;
         t5 = (XiArea_GetCurrentWeatherID((XI_GLOBAL(uint32_t, 0x1065cb04u)), (uint32_t *)(uintptr_t)(out_eax)), 0u);
         xi_st32(pnx_sp0 + (-16), (uint32_t)(t5));
-        xi_st32(pnx_sp0 + (-20), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4))));
-        *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4));
-    t6 = (uint32_t)(uintptr_t)((KO_do_rand((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34428u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)), t5), 0u));
+        xi_st32(pnx_sp0 + (-20), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
+        *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(4));
+    t6 = (uint32_t)(uintptr_t)((KO_do_rand((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34428u), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), t5, (pnx_esp - 0xcu)), 0u));
         t7 = (*out_edx);
         xi_st32(XI_PTR(unsigned char *, esi) + (352), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, t6) + (0))));
         edx = t7;
@@ -129,8 +128,8 @@ E_1017a476:
 E_1017a47c:
     xi_st32(pnx_sp0 + (-16), (uint32_t)(cow_f2bits(loc_4_f)));
     *out_edx = cow_f2bits(loc_4_f);
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t11 = ElemCurve_Evaluate(0u, XI_CAST(unsigned char *, eax), cow_f2bits(loc_4_f), eax, (*out_edx), in_fswx, cow_f2bits(loc_4_f), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx));
+    pnx_esp = pnx_sp0_src - 0xcu;
+    t11 = ElemCurve_Evaluate(0u, XI_CAST(unsigned char *, eax), cow_f2bits(loc_4_f), eax, in_fswx, (pnx_esp - 0x8u), cow_f2bits(loc_4_f), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx));
     t12 = (*out_ecx);
     t13 = (*out_edx);
     d14 = xi_fpop(pnx_st, pnx_top);
@@ -161,7 +160,7 @@ E_1017a4a9:
 L_1017a4bb: ;
 E_1017a4bb:
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
+    pnx_esp = pnx_sp0_src - 0xcu;
     t17 = CTkInputCtrl_fn_10014cf0(eax, 0u, pnx_st, pnx_top, 0u);
     t18 = (*out_edx);
     d19 = xi_fpop(pnx_st, pnx_top);
@@ -180,13 +179,13 @@ E_1017a4d3:
     arg_0x4 = xi_as_u32((float)((float)d22));
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
+    pnx_esp = pnx_sp0_src - 0xcu;
     t23 = (XiArea_GetCurrentWeatherID(t21, (uint32_t *)(uintptr_t)(out_eax)), 0u);
     t24 = (*out_edx);
     xi_st32(pnx_sp0 + (-16), (uint32_t)(t23));
-    xi_st32(pnx_sp0 + (-20), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4))));
-    *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4));
-    t25 = (uint32_t)(uintptr_t)((KO_do_rand((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34428u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)), t23), 0u));
+    xi_st32(pnx_sp0 + (-20), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-4))));
+    *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-4));
+    t25 = (uint32_t)(uintptr_t)((KO_do_rand((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34428u), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), t23, (pnx_esp - 0xcu)), 0u));
     t26 = arg_0x4;
     xi_st32(XI_PTR(unsigned char *, esi) + (352), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, t25) + (0))));
     xi_st32(XI_PTR(unsigned char *, esi) + (344), (uint32_t)(t26));

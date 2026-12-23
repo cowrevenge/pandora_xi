@@ -5,12 +5,11 @@
 #include "TextInputFiles_GrowCapacity_1018d230.h"
 #include "XiString_XiString_ctor_1018d280.h"
 
-uint32_t TextInputFiles_AssignCStr(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t TextInputFiles_AssignCStr(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 unsigned af;
     unsigned cf;
     uint32_t eax;
@@ -31,8 +30,8 @@ unsigned af;
     unsigned zf;
     if (arg1 != 0u) goto L_1018d2e8;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    (XiString_XiString_ctor((struct XiString *)(uintptr_t)(uintptr_t)(self), eax, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    (XiString_XiString_ctor((struct XiString *)(uintptr_t)(uintptr_t)(self), eax, edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t1 = (*out_edx);
     *out_edx = t1;
     return (uint32_t)(uintptr_t)(self);
@@ -52,12 +51,12 @@ L_1018d2e8: ;
     xi_st32(self + (4), (uint32_t)(t2));
     *out_ecx = t2 + 1u;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
+    pnx_esp = pnx_sp0_src - 0x8u;
     t4 = (TextInputFiles_GrowCapacity(t3, t2 + 1u, &pnx_callee_eax), 0u);
     t5 = (*out_ecx);
     t6 = (*out_edx);
     xi_st32(self + (8), (uint32_t)(t4));
-    t7 = Allocator_Generic(t4, in_eax, t6, (uint32_t *)(uintptr_t)(out_edx));
+    t7 = Allocator_Generic(t4, in_eax, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
     xi_st32(self + (0), (uint32_t)(t7));
     eax = t7;
     ecx = arg1;

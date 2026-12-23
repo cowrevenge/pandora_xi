@@ -1,14 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101674c0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KO_do_rand_101674c0.h"
-#include "rand_103149e0.h"
+#include "fn_103149e0_103149e0.h"
 
-void KO_do_rand(unsigned char *self, uint32_t arg1, uint32_t arg2)
+void KO_do_rand(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t pnx_sp0_src)
 {
     uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t esi;
@@ -33,8 +32,8 @@ L_101674e0: ;
     return;
 L_101674ee: ;
     if (xi_ld32(XI_PTR(unsigned char *, esi) + (136)) == 0u) goto L_101674e0;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = rand(XI_CAST(unsigned char *, ecx), arg2, arg2, &pnx_callee_edx);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t1 = fn_103149e0(XI_CAST(unsigned char *, ecx), arg2, (pnx_esp - 0x4u), &pnx_callee_edx);
     t2 = xi_divs(t1, xi_ld32(XI_PTR(unsigned char *, esi) + (136)));
     t3 = xi_mods(t1, xi_ld32(XI_PTR(unsigned char *, esi) + (136)));
     t4 = xi_ld32(XI_PTR(unsigned char *, esi + t3 * 4u + 8u));

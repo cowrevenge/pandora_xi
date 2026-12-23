@@ -1,13 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102364e0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Get_Next_Syllables_M_FPcPci_native_102364e0.h"
-#include "rand_103149e0.h"
+#include "fn_103149e0_103149e0.h"
 
-void Get_Next_Syllables_M_FPcPci_native(uint32_t pnx_entry, unsigned char *self, uint32_t arg2, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void Get_Next_Syllables_M_FPcPci_native(uint32_t pnx_entry, unsigned char *self, uint32_t arg2, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[108];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 68;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x24u;
 unsigned af;
     unsigned cf;
     uint32_t eax;
@@ -234,8 +233,8 @@ E_102364e0:
         eax = arg_0xc;
 E_1023651e:
         *out_eax = eax;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-36)));
-    t6 = (uint32_t)(uintptr_t)(rand((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_edx, in_edx, (uint32_t *)(uintptr_t)(out_edx)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x24u);
+    t6 = (uint32_t)(uintptr_t)(fn_103149e0((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)));
         eax = t6;
 E_10236523:
         t7 = xi_divs(eax, (XI_GLOBAL(uint32_t, 0x10668efcu)));
@@ -250,8 +249,8 @@ E_10236502:
         *out_eax = (XI_GLOBAL(uint32_t, 0x10668f18u));
         t1 = (XI_GLOBAL(uint32_t, 0x10668f18u));
         t2 = (XI_GLOBAL(uint32_t, 0x10668efcu));
-        xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
-    t3 = (uint32_t)(uintptr_t)(rand((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_edx, in_edx, (uint32_t *)(uintptr_t)(out_edx)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x24u);
+    t3 = (uint32_t)(uintptr_t)(fn_103149e0((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)));
         eax = t3;
         esi = t2 - t1;
 E_10236514:
@@ -325,8 +324,8 @@ E_1023657d:
     edx = edx + 1u;
 E_10236587:
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
-    t11 = rand(XI_CAST(unsigned char *, ecx), edx, edx, (uint32_t *)(uintptr_t)(out_edx));
+    pnx_esp = pnx_sp0_src - 0x24u;
+    t11 = fn_103149e0(XI_CAST(unsigned char *, ecx), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx));
     eax = t11;
 E_1023658c:
     t12 = xi_divs(eax, 0x64u);
@@ -398,8 +397,8 @@ E_10236599:
     }
 E_102365f0:
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
-    t19 = rand(XI_CAST(unsigned char *, ecx), edx, edx, (uint32_t *)(uintptr_t)(out_edx));
+    pnx_esp = pnx_sp0_src - 0x24u;
+    t19 = fn_103149e0(XI_CAST(unsigned char *, ecx), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx));
     eax = t19;
 E_102365f5:
     t20 = xi_divs(eax, 0x64u);
@@ -435,8 +434,8 @@ E_10236679:
 E_102366a8:
         arg_0x4 = (uint32_t)(ebp * 4u);
         *out_eax = eax;
-        xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
-        t31 = rand(XI_CAST(unsigned char *, ecx), edx, edx, (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x24u);
+        t31 = fn_103149e0(XI_CAST(unsigned char *, ecx), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx));
         t32 = (*out_ecx);
         eax = t31;
         ecx = t32;
@@ -454,8 +453,8 @@ E_10236680:
         *out_eax = ebp * 4u;
         t25 = xi_ld32(XI_PTR(unsigned char *, 0x10387718u + ebp * 4u));
         t26 = xi_ld32(XI_PTR(unsigned char *, 0x10668f98u + ebp * 4u));
-        xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
-        t27 = rand(XI_CAST(unsigned char *, t25), edx, edx, (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x24u);
+        t27 = fn_103149e0(XI_CAST(unsigned char *, t25), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx));
         t28 = (*out_ecx);
         eax = t27;
         ecx = t28;
@@ -501,8 +500,8 @@ E_102366ea:
     {
 E_102366f0:
         *out_eax = eax;
-        xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
-        t35 = rand(XI_CAST(unsigned char *, ecx), edx, edx, (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x24u);
+        t35 = fn_103149e0(XI_CAST(unsigned char *, ecx), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx));
         t36 = (*out_ecx);
         eax = t35;
         ecx = t36;
@@ -533,8 +532,8 @@ E_10236713:
 L_10236724: ;
 E_10236724:
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
-    t41 = rand(XI_CAST(unsigned char *, ecx), edx, edx, (uint32_t *)(uintptr_t)(out_edx));
+    pnx_esp = pnx_sp0_src - 0x24u;
+    t41 = fn_103149e0(XI_CAST(unsigned char *, ecx), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx));
     eax = t41;
 E_10236729:
     t42 = xi_divs(eax, 0x64u);
@@ -586,8 +585,8 @@ E_1023685f:
         {
 E_10236871:
             *out_eax = eax;
-            xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
-            t52 = rand(XI_CAST(unsigned char *, ecx), edx, edx, (uint32_t *)(uintptr_t)(out_edx));
+    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x24u);
+            t52 = fn_103149e0(XI_CAST(unsigned char *, ecx), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx));
             eax = t52;
 E_10236876:
             ecx = 0x32u;
@@ -596,8 +595,8 @@ E_10236876:
         {
 E_10236865:
             *out_eax = eax;
-            xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
-            t51 = rand(XI_CAST(unsigned char *, ecx), edx, edx, (uint32_t *)(uintptr_t)(out_edx));
+    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x24u);
+            t51 = fn_103149e0(XI_CAST(unsigned char *, ecx), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx));
             eax = t51;
 E_1023686a:
             ecx = 0xcu;
@@ -657,8 +656,8 @@ E_102367c5:
         if (ecx != loc_10) goto L_102367eb;
 E_102367cb:
         *out_eax = eax;
-        xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
-        t44 = rand(XI_CAST(unsigned char *, ecx), edx, edx, (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x24u);
+        t44 = fn_103149e0(XI_CAST(unsigned char *, ecx), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx));
         eax = t44;
 E_102367d2:
         if (ebx != 4u)
@@ -916,8 +915,8 @@ E_102367fb:
 L_102367eb: ;
 E_102367eb:
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
-    t47 = rand(XI_CAST(unsigned char *, ecx), edx, edx, (uint32_t *)(uintptr_t)(out_edx));
+    pnx_esp = pnx_sp0_src - 0x24u;
+    t47 = fn_103149e0(XI_CAST(unsigned char *, ecx), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx));
     eax = t47;
 E_102367f5:
     ecx = 0x64u;
@@ -927,8 +926,8 @@ E_102367f5:
 L_1023687d: ;
 E_1023687d:
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
-    t53 = rand(XI_CAST(unsigned char *, ecx), edx, edx, (uint32_t *)(uintptr_t)(out_edx));
+    pnx_esp = pnx_sp0_src - 0x24u;
+    t53 = fn_103149e0(XI_CAST(unsigned char *, ecx), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx));
     eax = t53;
 E_10236882:
     ecx = 0x64u;
@@ -938,8 +937,8 @@ E_1023694c:
     if (eax != 1u) goto L_10236924;
 E_10236951:
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
-    t58 = rand(XI_CAST(unsigned char *, ecx), edx, edx, (uint32_t *)(uintptr_t)(out_edx));
+    pnx_esp = pnx_sp0_src - 0x24u;
+    t58 = fn_103149e0(XI_CAST(unsigned char *, ecx), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx));
     eax = t58;
 E_10236956:
     t59 = xi_divs(eax, 0xau);

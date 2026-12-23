@@ -5,15 +5,14 @@
 #include "x3d_D3DXMatrixMultiply_inline_1030178b.h"
 #include "x3d_D3DXVec3TransformCoord_inline_10301700.h"
 
-uint32_t x3d_D3DXVec3Project(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t x3d_D3DXVec3Project(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint64_t pnx_mm[8];
     PnxXmm pnx_xmm[8];
     memset(pnx_mm, 0, sizeof pnx_mm);
     memset(pnx_xmm, 0, sizeof pnx_xmm);
-    unsigned char pnx_frame[164];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 124;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x5cu;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -44,7 +43,7 @@ uint32_t eax;
         eax = ((arg6 != 0u) << 1u | arg5 != 0u) << 1u | arg4 != 0u;
         ecx = arg6;
         edx = arg4 != 0u;
-        esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-68));
+        esi = (uint32_t)(pnx_sp0_src + (uint32_t)(-68));
         goto L_10301a47;
     }
     t1 = xi_ld32(XI_PTR(unsigned char *, 0x10301abfu + (((arg6 != 0u) << 1u | arg5 != 0u) << 1u | arg4 != 0u) * 4u));
@@ -81,13 +80,13 @@ L_10301999: ;
     eax = ((arg6 != 0u) << 1u | arg5 != 0u) << 1u | arg4 != 0u;
     ecx = arg6;
     edx = arg4 != 0u;
-    esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-68));
+    esi = (uint32_t)(pnx_sp0_src + (uint32_t)(-68));
 L_10301a47: ;
     xi_st32(pnx_sp0 + (-84), (uint32_t)(esi));
     xi_st32(pnx_sp0 + (-88), (uint32_t)(arg2));
     xi_st32(pnx_sp0 + (-92), (uint32_t)(arg1));
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (-96), xi_ld32(pnx_sp0 + (-80)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x60u);
     x3d_D3DXVec3TransformCoord_inline(arg1, arg2, esi, eax, ecx, edx);
     t16 = (*out_edx);
     if (arg3 == 0u)
@@ -138,19 +137,19 @@ L_103019f3: ;
     { /* femms  */  }
     xi_st32(pnx_sp0 + (-84), (uint32_t)(arg4));
     xi_st32(pnx_sp0 + (-88), (uint32_t)(arg5));
-    xi_st32(pnx_sp0 + (-92), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-68))));
-    *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-68));
+    xi_st32(pnx_sp0 + (-92), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-68))));
+    *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-68));
     *out_ecx = arg6;
     *out_edx = arg4 != 0u;
-    xi_st32(pnx_sp0 + (80), xi_ld32(pnx_sp0 + (-80)));
-    t13 = x3d_D3DXMatrixMultiply_inline((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-68)), arg5, arg4, eax, ecx, edx);
+    pnx_esp = pnx_sp0_src - 0x50u;
+    t13 = x3d_D3DXMatrixMultiply_inline((uint32_t)(pnx_sp0_src + (uint32_t)(-68)), arg5, arg4, eax, ecx, edx);
     t14 = (*out_ecx);
     t15 = (*out_edx);
     { /* femms  */  }
     eax = t13;
     ecx = t14;
     edx = t15;
-    esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-68));
+    esi = (uint32_t)(pnx_sp0_src + (uint32_t)(-68));
     goto L_10301a47;
 L_10301a04: ;
     eax = ((arg6 != 0u) << 1u | arg5 != 0u) << 1u | arg4 != 0u;
@@ -162,63 +161,63 @@ L_10301a08: ;
     { /* femms  */  }
     xi_st32(pnx_sp0 + (-84), (uint32_t)(arg4));
     xi_st32(pnx_sp0 + (-88), (uint32_t)(arg6));
-    xi_st32(pnx_sp0 + (-92), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-68))));
-    *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-68));
+    xi_st32(pnx_sp0 + (-92), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-68))));
+    *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-68));
     *out_ecx = arg6;
     *out_edx = arg4 != 0u;
-    xi_st32(pnx_sp0 + (80), xi_ld32(pnx_sp0 + (-80)));
-    t10 = x3d_D3DXMatrixMultiply_inline((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-68)), arg6, arg4, eax, ecx, edx);
+    pnx_esp = pnx_sp0_src - 0x50u;
+    t10 = x3d_D3DXMatrixMultiply_inline((uint32_t)(pnx_sp0_src + (uint32_t)(-68)), arg6, arg4, eax, ecx, edx);
     t11 = (*out_ecx);
     t12 = (*out_edx);
     { /* femms  */  }
     eax = t10;
     ecx = t11;
     edx = t12;
-    esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-68));
+    esi = (uint32_t)(pnx_sp0_src + (uint32_t)(-68));
     goto L_10301a47;
 L_10301a19: ;
     { /* femms  */  }
     xi_st32(pnx_sp0 + (-84), (uint32_t)(arg5));
     xi_st32(pnx_sp0 + (-88), (uint32_t)(arg6));
-    xi_st32(pnx_sp0 + (-92), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-68))));
-    *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-68));
+    xi_st32(pnx_sp0 + (-92), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-68))));
+    *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-68));
     *out_ecx = arg6;
     *out_edx = arg4 != 0u;
-    xi_st32(pnx_sp0 + (80), xi_ld32(pnx_sp0 + (-80)));
-    t7 = x3d_D3DXMatrixMultiply_inline((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-68)), arg6, arg5, eax, ecx, edx);
+    pnx_esp = pnx_sp0_src - 0x50u;
+    t7 = x3d_D3DXMatrixMultiply_inline((uint32_t)(pnx_sp0_src + (uint32_t)(-68)), arg6, arg5, eax, ecx, edx);
     t8 = (*out_ecx);
     t9 = (*out_edx);
     { /* femms  */  }
     eax = t7;
     ecx = t8;
     edx = t9;
-    esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-68));
+    esi = (uint32_t)(pnx_sp0_src + (uint32_t)(-68));
     goto L_10301a47;
 L_10301a2a: ;
     { /* femms  */  }
     xi_st32(pnx_sp0 + (-84), (uint32_t)(arg5));
     xi_st32(pnx_sp0 + (-88), (uint32_t)(arg6));
-    xi_st32(pnx_sp0 + (-92), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-68))));
+    xi_st32(pnx_sp0 + (-92), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-68))));
     *out_ecx = arg6;
     *out_edx = arg4 != 0u;
-    xi_st32(pnx_sp0 + (80), xi_ld32(pnx_sp0 + (-80)));
-    x3d_D3DXMatrixMultiply_inline((uint32_t)(uintptr_t)(pnx_sp0 + (-68)), arg6, arg5, eax, ecx, edx);
+    pnx_esp = pnx_sp0_src - 0x50u;
+    x3d_D3DXMatrixMultiply_inline((uint32_t)(pnx_sp0_src + (uint32_t)(-68)), arg6, arg5, eax, ecx, edx);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     xi_st32(pnx_sp0 + (-84), (uint32_t)(arg4));
-    xi_st32(pnx_sp0 + (-88), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-68))));
-    xi_st32(pnx_sp0 + (-92), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-68))));
-    *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-68));
+    xi_st32(pnx_sp0 + (-88), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-68))));
+    xi_st32(pnx_sp0 + (-92), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-68))));
+    *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-68));
     *out_ecx = t2;
     *out_edx = t3;
-    t4 = x3d_D3DXMatrixMultiply_inline((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-68)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-68)), arg4, eax, ecx, edx);
+    t4 = x3d_D3DXMatrixMultiply_inline((uint32_t)(pnx_sp0_src + (uint32_t)(-68)), (uint32_t)(pnx_sp0_src + (uint32_t)(-68)), arg4, eax, ecx, edx);
     t5 = (*out_ecx);
     t6 = (*out_edx);
     { /* femms  */  }
     eax = t4;
     ecx = t5;
     edx = t6;
-    esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-68));
+    esi = (uint32_t)(pnx_sp0_src + (uint32_t)(-68));
     goto L_10301a47;
     return eax;
 }

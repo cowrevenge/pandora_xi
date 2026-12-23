@@ -4,11 +4,10 @@
 #include "SqScriptRead_ReturnZero_1028a100.h"
 #include "fn_103121bf_103121bf.h"
 
-uint32_t sqmdIOLoadByFormat_step_mdlview_printf_to_output_step_fread(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t sqmdIOLoadByFormat_step_mdlview_printf_to_output_step_fread(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -19,8 +18,8 @@ uint32_t eax;
     uint32_t t5;
     uint32_t t6;
     *out_ecx = (uint32_t)(uintptr_t)(self);
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = (fn_103121bf(arg1, 1u, 0x10u, arg2, (*out_eax), 0u, (*out_ecx), 0u, in_edx, 0u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t1 = (fn_103121bf(arg1, 1u, 0x10u, arg2, 0u, 0u, 0u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 != 0x10u)
@@ -31,7 +30,7 @@ uint32_t eax;
     ecx = t2;
     edx = t3;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+    pnx_esp = pnx_sp0_src - 0x4u;
     t4 = (SqScriptRead_ReturnZero((uint32_t *)(uintptr_t)(out_eax)), 0u);
     t5 = (*out_edx);
     if (t4 == 0u)
@@ -43,8 +42,8 @@ uint32_t eax;
         eax = t4;
         edx = t5;
         *out_eax = eax;
-        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t6 = pnx_gcall(0x10292150u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg1 + 4u), 4u, 1u);
+        pnx_esp = pnx_sp0_src - 0x4u;
+        t6 = pnx_gcall_at(pnx_esp, 0x10292150u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg1 + 4u), 4u, 1u);
         eax = t6;
     }
     if (xi_ld8(XI_PTR(unsigned char *, arg1) + (0)) != 0x44u) goto L_10285a61;

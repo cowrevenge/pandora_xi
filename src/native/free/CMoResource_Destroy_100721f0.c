@@ -1,12 +1,15 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100721f0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CMoResource_Destroy_100721f0.h"
+#include "YmResourceFile_Sub_10073b80.h"
+#include "YmResourceFile_fn_10074180_10074180.h"
 
-void CMoResource_Destroy(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void CMoResource_Destroy(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t edx;
     uint32_t t1;
@@ -27,9 +30,9 @@ uint32_t eax;
         xi_st16(self + (26), (uint16_t)((uint16_t)((eax & 0xffffff00u) | (uint8_t)(eax | 2u))));
         *out_eax = (eax & 0xffffff00u) | (uint8_t)(eax | 2u);
         *out_edx = in_edx;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = (uint32_t)(uintptr_t)(pnx_gcall(0x10073b80u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self))));
-        t2 = machine_edx;
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t1 = (uint32_t)(uintptr_t)((YmResourceFile_Sub(0u, (uint32_t)(uintptr_t)(self), edx, in_esi, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
+        t2 = (*out_edx);
         if (!(xi_ld8(self + (26)) & 1u))
         {
             eax = t1;
@@ -41,12 +44,12 @@ uint32_t eax;
             t3 = xi_ld32(self + (20));
             xi_st8(self + (26), (uint8_t)(xi_ld8(self + (26)) & 0xfeu));
             *out_eax = t3;
-            xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-            t4 = pnx_gcall(0x10074180u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t3));
+            pnx_esp = pnx_sp0_src - 0x4u;
+            t4 = (YmResourceFile_fn_10074180(0u, XI_CAST(struct YmResourceFile *, (XI_GLOBAL(uint32_t, 0x1047d128u))), t3, eax, (XI_GLOBAL(uint32_t, 0x1047d128u)), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
             *out_edx = xi_ld32(self + (0));
             t5 = xi_ld32(self + (0));
-    t6 = (uint32_t)(uintptr_t)(pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t5) + (24))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 1u));
-            t7 = machine_edx;
+    t6 = (uint32_t)(uintptr_t)(pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t5) + (24))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 1u));
+            t7 = (*out_edx);
             eax = t6;
             edx = t7;
         }

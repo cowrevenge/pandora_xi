@@ -8,12 +8,11 @@
 #include "char_is_double_byte_lead_1011da80.h"
 #include "fn_10312090_10312090.h"
 
-uint32_t TargetMenuSubB_do_IsTypeOne(uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t TargetMenuSubB_do_IsTypeOne(uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 unsigned af;
     unsigned cf;
     uint32_t eax;
@@ -62,7 +61,7 @@ L_1025824b: ;
     esi = arg5 + loc_4;
     *out_ecx = arg5;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t1 = (DmsgText_IsTypeOne(XI_CAST(uint32_t *, esi), &pnx_callee_eax), 0u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
@@ -77,8 +76,8 @@ L_1025824b: ;
     edx = t3;
     loc_18 = esi;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-4)));
-    t4 = pnx_gcall(0x102581f0u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(loc_18), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(in_ebp), (uint32_t)(uintptr_t)(in_ebx));
+    pnx_esp = pnx_sp0_src - 0x14u;
+    t4 = pnx_gcall_at(pnx_esp, 0x102581f0u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(loc_18), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(in_ebp), (uint32_t)(uintptr_t)(in_ebx));
     t5 = (*out_edx);
     if (t4 == 0u) goto L_102582fd;
     eax = t4;
@@ -104,7 +103,7 @@ L_10258298: ;
     esi = 0u;
 L_102582cf: ;
     *out_ecx = ecx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-20)));
+    pnx_esp = pnx_sp0_src - 0x4u;
     t7 = DmsgText_PickFormString(ebx, arg4, ecx, edx, esi, (uint32_t *)(uintptr_t)(out_edx));
     t8 = (*out_ecx);
     edi = t7;
@@ -118,7 +117,7 @@ L_102582cf: ;
     of = 0u;
     while (ecx) { { uint8_t a = (uint8_t)eax, b = xi_ld8(XI_PTR(unsigned char *, edi) + (0)), r = (uint8_t)(a - b); cf = a < b; of = ((a ^ b) & (a ^ r)) >> 7 & 1u; af = ((a ^ b ^ r) >> 4) & 1u; zf = r == 0; sf = (r >> 7) & 1u; pf = PARITY(r); } edi += (in_df ? (uint32_t)-1 : 1u); ecx--; if (zf) break; }
     t9 = ~ecx - 1u;
-    xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-40)));
+    pnx_esp = pnx_sp0_src - 0x14u;
     fn_10312090(arg1 + ebp, t7, t9, eax, (*out_edx), (uint32_t *)(uintptr_t)(out_edx));
 L_102582fd: ;
     eax = loc_4 + 1u;
@@ -160,7 +159,7 @@ L_102582ca: ;
 L_10258307: ;
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-20)));
+    pnx_esp = pnx_sp0_src - 0x28u;
     t10 = DmsgText_IsTypeRange(XI_CAST(uint32_t *, loc_18), eax, edx, (uint32_t *)(uintptr_t)(out_edx));
     t11 = (*out_ecx);
     t12 = (*out_edx);
@@ -199,7 +198,7 @@ L_1025832b: ;
     ecx = 0u;
 L_1025836d: ;
     *out_ecx = ecx;
-    xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
+    pnx_esp = pnx_sp0_src - 0x14u;
     t14 = (DmsgText_GetFormString(arg4, ecx, eax, &pnx_callee_eax), 0u);
     t15 = (*out_ecx);
     edi = t14;
@@ -213,7 +212,7 @@ L_1025836d: ;
     of = 0u;
     while (ecx) { { uint8_t a = (uint8_t)eax, b = xi_ld8(XI_PTR(unsigned char *, edi) + (0)), r = (uint8_t)(a - b); cf = a < b; of = ((a ^ b) & (a ^ r)) >> 7 & 1u; af = ((a ^ b ^ r) >> 4) & 1u; zf = r == 0; sf = (r >> 7) & 1u; pf = PARITY(r); } edi += (in_df ? (uint32_t)-1 : 1u); ecx--; if (zf) break; }
     t16 = ~ecx - 1u;
-    xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-32)));
+    pnx_esp = pnx_sp0_src - 0x14u;
     fn_10312090(arg1 + ebp, t14, t16, eax, (*out_edx), (uint32_t *)(uintptr_t)(out_edx));
     eax = loc_4 + 1u;
     ebx = 0xffffffffu;
@@ -254,10 +253,10 @@ L_1025836a: ;
     goto L_1025836d;
 L_102583a3: ;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-20)));
-    t17 = (char_is_double_byte_lead(esi, eax, ecx, edx, &pnx_callee_eax), 0u);
+    pnx_esp = pnx_sp0_src - 0x20u;
+    t17 = (char_is_double_byte_lead(esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t18 = (*out_edx);
-    xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-24)));
+    pnx_esp = pnx_sp0_src - 0x14u;
     fn_10312090(arg1 + ebp, esi, t17, arg1, (*out_edx), (uint32_t *)(uintptr_t)(out_edx));
     eax = loc_4 + t17;
     ebp = ebp + t17;

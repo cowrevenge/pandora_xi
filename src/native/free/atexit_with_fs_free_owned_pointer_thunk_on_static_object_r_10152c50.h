@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void atexit_with_fs_free_owned_pointer_thunk_on_static_object_r(uint32_t param_1, uint32_t in_eax, uint32_t *out_edx);
+void atexit_with_fs_free_owned_pointer_thunk_on_static_object_r(uint32_t param_1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_edx);

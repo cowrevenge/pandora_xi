@@ -4,11 +4,10 @@
 #include "RecvDebufPrint_1009f960.h"
 #include "recv_0x031_recipe_inner_step_1009f8e0.h"
 
-uint32_t recv_0x031_recipe(uint32_t arg3, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t recv_0x031_recipe(uint32_t arg3, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -63,7 +62,7 @@ L_1009f7dc: ;
     XI_GLOBAL(uint32_t, 0x10488908u) = (uint32_t)(t16);
 ;
     *out_eax = t15;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t17 = (RecvDebufPrint(arg3), 0u);
     t18 = xi_ld16(XI_PTR(unsigned char *, arg3) + (14));
     XI_GLOBAL(uint8_t, 0x10480a90u) = (uint8_t)(0u);
@@ -110,7 +109,7 @@ L_1009f874: ;
     t6 = xi_ld16(XI_PTR(unsigned char *, arg3) + (12));
     XI_GLOBAL(uint32_t, 0x10488908u) = (uint32_t)(t6);
 ;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+    pnx_esp = pnx_sp0_src - 0x4u;
     (recv_0x031_recipe_inner_step(arg3, t6), 0u);
     t7 = (*out_edx);
     t8 = xi_ld16(XI_PTR(unsigned char *, arg3) + (14));

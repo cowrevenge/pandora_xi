@@ -4,16 +4,15 @@
 #include "fn_10312031_10312031.h"
 #include "macro_copy_name_checked_101a73f0.h"
 
-void macro_set_default_name_b(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi)
+void macro_set_default_name_b(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[116];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 76;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x2cu;
 uint32_t t1;
     uint32_t t2;
     uint32_t t3;
@@ -31,22 +30,22 @@ uint32_t t1;
     xi_st32(pnx_sp0 + (-7), (uint32_t)(0u));
     xi_st16(pnx_sp0 + (-3), (uint16_t)(0u));
     xi_st32(pnx_sp0 + (-32), (uint32_t)(0x1037ab20u));
-    xi_st32(pnx_sp0 + (-36), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
+    xi_st32(pnx_sp0 + (-36), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
     xi_st8(pnx_sp0 + (-16), (uint8_t)((uint8_t)t1));
     xi_st8(pnx_sp0 + (-1), (uint8_t)(0u));
-    xi_st32(pnx_sp0 + (-48), xi_ld32(pnx_sp0 + (-16)));
-    fn_10312031(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))), 0x1037ab20u, t2, in_eax, in_ebp, in_ecx, in_edx, in_esi, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
-    xi_st32(pnx_sp0 + (-40), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x30u);
+    fn_10312031(0u, XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-16))), 0x1037ab20u, t2, in_ebp, in_edx, in_esi, in_esi, (pnx_esp - 0x18u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
+    xi_st32(pnx_sp0 + (-40), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
     t3 = (uint8_t)arg2 * 0x50u + xi_ld32(self + (4)) + 4u;
     xi_st32(pnx_sp0 + (-44), (uint32_t)(t3));
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-36)));
-    (macro_copy_name_checked(t3, (uint32_t)(uintptr_t)(pnx_sp0 + (-16)), 0u, &pnx_callee_edx), 0u);
+    pnx_esp = pnx_sp0_src - 0x10u;
+    (macro_copy_name_checked(t3, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), 0u, &pnx_callee_edx), 0u);
     return;
 L_101a8a15: ;
     xi_st32(pnx_sp0 + (-28), (uint32_t)(arg3));
     t4 = (uint8_t)arg2 * 0x50u + xi_ld32(self + (4)) + 4u;
     xi_st32(pnx_sp0 + (-32), (uint32_t)(t4));
-    xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-24)));
+    pnx_esp = pnx_sp0_src - 0x24u;
     (macro_copy_name_checked(t4, arg3, 0u, &pnx_callee_edx), 0u);
 L_101a8a2c: ;
     return;

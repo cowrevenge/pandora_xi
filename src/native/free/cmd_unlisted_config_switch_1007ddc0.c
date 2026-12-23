@@ -3,11 +3,10 @@
 #include "cmd_unlisted_config_switch_1007ddc0.h"
 #include "gcConfSet2_100e46a0.h"
 
-uint32_t cmd_unlisted_config_switch(uint32_t pnx_entry, unsigned char *self, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t cmd_unlisted_config_switch(uint32_t pnx_entry, unsigned char *self, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[84];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 44;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0xcu;
 unsigned af;
     unsigned cf;
     uint32_t eax;
@@ -55,8 +54,8 @@ L_1007dde0: ;
 E_1007dde0:
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t3 = gcConfSet2(0xau, loc_c, (uint32_t *)(uintptr_t)(out_eax));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+    t3 = gcConfSet2(0xau, loc_c, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax));
     t4 = (*out_edx);
     if ((uint8_t)t3 != 1u)
     {
@@ -125,8 +124,8 @@ E_1007de33:
 E_1007de37:
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t5 = gcConfSet2(0xau, 1u, (uint32_t *)(uintptr_t)(out_eax));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+    t5 = gcConfSet2(0xau, 1u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax));
     t6 = (*out_edx);
     if ((uint8_t)t5 == 1u)
     {

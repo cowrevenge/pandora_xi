@@ -4,11 +4,10 @@
 #include "GetPrimaryLen_103234b0.h"
 #include "fn_10317480_10317480.h"
 
-void GetLcidFromLangCountry(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void GetLcidFromLangCountry(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[80];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 40;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x8u;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -63,7 +62,7 @@ E_10322e0a:
     XI_GLOBAL(uint32_t, 0x109b2a28u) = (uint32_t)(t5);
 ;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
 
     t7 = fn_10317480(t6, t5, (*out_edx), (uint32_t *)(uintptr_t)(out_edx));
     t8 = (*out_edx);
@@ -86,7 +85,7 @@ E_10322e4d:
         *out_eax = eax;
         *out_edx = edx;
         t12 = (XI_GLOBAL(uint32_t, 0x109b2a2cu));
-        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
+        pnx_esp = pnx_sp0_src - 0x0u;
 
         t13 = GetPrimaryLen(XI_CAST(unsigned char *, ecx), t12);
         t14 = (*out_edx);
@@ -107,9 +106,9 @@ E_10322e41:
 ;
     }
 E_10322e5e:
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+    pnx_esp = pnx_sp0_src - 0x0u;
 
-    pnx_gcall((uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x103290f4u))), 0x10u, 0u, 0u, 0u, 2u, 0x10322e86u, 1u);   /* kernel32.dll!EnumSystemLocalesA */
+    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x103290f4u))), 0x10u, 0u, 0u, 0u, 2u, 0x10322e86u, 1u);   /* kernel32.dll!EnumSystemLocalesA */
 E_10322e6b:
     if (!((XI_GLOBAL(uint32_t, 0x109b2a34u)) >> 8u & 1u)) goto L_10322e7e;
     eax = (XI_GLOBAL(uint32_t, 0x109b2a34u));

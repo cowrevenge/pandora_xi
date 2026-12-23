@@ -3,12 +3,11 @@
 #include "YmTask_SetEmapAlphaMode_step_IsCursorActive_10069ee0.h"
 #include "Input_IsCursorActive_10008830.h"
 
-void YmTask_SetEmapAlphaMode_step_IsCursorActive(unsigned char *self, uint32_t in_edx, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+void YmTask_SetEmapAlphaMode_step_IsCursorActive(unsigned char *self, uint32_t in_edx, uint32_t in_fswx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 double d6;
     uint32_t eax;
     uint32_t ebx;
@@ -28,8 +27,8 @@ double d6;
 L_10069f10: ;
     *out_edx = edx;
     t1 = (XI_GLOBAL(uint32_t, 0x10455c20u));
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-28)));
-    t2 = Input_IsCursorActive(XI_CAST(unsigned char *, t1), ebx, ebx, &pnx_callee_eax);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t2 = Input_IsCursorActive(XI_CAST(unsigned char *, t1), ebx, (pnx_esp - 0x8u), ebx, &pnx_callee_eax);
     t3 = (*out_ecx);
     t4 = (*out_edx);
     t5 = xi_ld8(XI_PTR(unsigned char *, esi) + (-256));

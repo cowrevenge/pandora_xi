@@ -3,8 +3,9 @@
 #include "gcCacheParseSearchString2_100e3180.h"
 #include "FFWCaBuildQueryExInfo2_10106fd0.h"
 
-void gcCacheParseSearchString2(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5, uint32_t *out_ecx, uint32_t *out_edx)
+void gcCacheParseSearchString2(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -15,7 +16,7 @@ void gcCacheParseSearchString2(uint32_t param_1, uint32_t param_2, uint32_t para
     if (param_2 == (uint32_t)0x0) {
         param_2 = 0x103d3c84u;
       }
-      (FFWCaBuildQueryExInfo2(param_1, param_2, param_3, param_4, param_5, 0, 0x100e3070u, 0x100e3130u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+      (FFWCaBuildQueryExInfo2(param_1, param_2, param_3, param_4, param_5, 0, 0x100e3070u, 0x100e3130u, 0u, (pnx_esp - 0x24u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       return;
 /* COW_LIFTED END */
 }

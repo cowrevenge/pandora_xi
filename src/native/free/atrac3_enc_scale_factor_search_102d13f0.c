@@ -3,13 +3,12 @@
 #include "atrac3_enc_scale_factor_search_102d13f0.h"
 #include "atrac3_enc_band_peak_102d14d0.h"
 
-uint32_t atrac3_enc_scale_factor_search(uint32_t arg4, uint32_t in_df, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc)
+uint32_t atrac3_enc_scale_factor_search(uint32_t arg4, uint32_t in_df, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc)
 {
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
@@ -56,8 +55,8 @@ L_102d1451: ;
     t6 = xi_ld32(XI_PTR(unsigned char *, arg4 + ebx * 4u + ecx * 0x218u + arg_0x8 * 0x20u + 0x12cu));
     t7 = arg_0x8;
     arg_0x8 = (uint32_t)(t6);
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    (atrac3_enc_band_peak(t6, t5, t4, arg4, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    (atrac3_enc_band_peak(t6, t5, t4, arg4, t6, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
     if ((int32_t)ebx < 6)
     {
         ebp = arg4 + ebx * 4u + ecx * 0x218u + t7 * 0x20u + 0x12cu;

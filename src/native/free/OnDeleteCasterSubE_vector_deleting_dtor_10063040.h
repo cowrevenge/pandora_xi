@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t OnDeleteCasterSubE_vector_deleting_dtor(unsigned char *self, uint32_t eax, uint32_t ebp, uint32_t ecx, uint32_t edi, uint32_t arg_0x4);
+uint32_t OnDeleteCasterSubE_vector_deleting_dtor(unsigned char *self, uint32_t eax, uint32_t ebp, uint32_t ecx, uint32_t edi, uint32_t pnx_sp0_src, uint32_t arg_0x4);

@@ -5,12 +5,11 @@
 #include "TargetMenu_SetText_10150ce0.h"
 #include "menu_holdtime_fn_10210fc0_10210fc0.h"
 
-void YkWndPartySolo1_fn_102048f0(uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
+void YkWndPartySolo1_fn_102048f0(uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -42,8 +41,8 @@ uint32_t eax;
 L_1020490b: ;
         *out_eax = eax;
         *out_edx = in_edx;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        t1 = (menu_holdtime_fn_10210fc0(0u, XI_CAST(struct menu_holdtime *, ecx), 0u, edx, in_esi, in_esi, 0u, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+        t1 = (menu_holdtime_fn_10210fc0(0u, XI_CAST(struct menu_holdtime *, ecx), 0u, edx, in_esi, in_esi, (pnx_esp - 0x8u), 0u, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         t2 = (*out_edx);
         eax = t1;
         edx = t2;
@@ -51,11 +50,11 @@ L_1020490b: ;
 L_10204912: ;
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t3 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10385474u, edx, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    pnx_esp = pnx_sp0_src - 0x0u;
+    t3 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10385474u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t4 = (*out_edx);
     *out_edx = t4;
-    t5 = (TargetMenu_SetText(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), 0u, 2u, eax, edx, 0u, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t5 = (TargetMenu_SetText(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), 0u, 2u, eax, edx, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t6 = (*out_edx);
     *out_edx = t6;
     return;

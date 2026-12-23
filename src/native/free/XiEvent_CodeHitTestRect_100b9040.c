@@ -6,13 +6,12 @@
 #include "XiEvent_XiEvent_get_operand_value_100afac0.h"
 #include "XiEvent_eventgetcode_100afa90.h"
 
-void XiEvent_CodeHitTestRect(unsigned char *self, uint32_t in_edi, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void XiEvent_CodeHitTestRect(unsigned char *self, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    unsigned char pnx_frame[108];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 68;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x24u;
 uint32_t eax;
     uint32_t edi;
     uint32_t edx;
@@ -30,7 +29,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-20), (uint32_t)(in_esi));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(in_edi));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(1u));
-    xi_st32(pnx_sp0 + (-40), xi_ld32(pnx_sp0 + (-24)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x28u);
     t1 = (uint32_t)(uintptr_t)((XiEvent_XiEvent_get_operand_value((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 1u, &pnx_callee_eax), 0u));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(t1));
     t2 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + xi_ld16(self + (2)) * 4u))) + (160));
@@ -54,13 +53,13 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-8), (uint32_t)(t6));
     t7 = xi_ld32(XI_PTR(unsigned char *, edi) + (64));
     xi_st32(pnx_sp0 + (-4), (uint32_t)(t7));
-    xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
-    xi_st32(pnx_sp0 + (-32), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
+    xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
+    xi_st32(pnx_sp0 + (-32), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
     xi_st32(pnx_sp0 + (-36), (uint32_t)(eax));
     *out_eax = eax;
-    *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16));
-    xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    t8 = (VCalibrate2_VCalibrate2_forward_for_XiEvent_CodeHitTestRect(eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-16));
+    pnx_esp = pnx_sp0_src - 0x18u;
+    t8 = (VCalibrate2_VCalibrate2_forward_for_XiEvent_CodeHitTestRect(eax, (pnx_esp - 0x10u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t9 = (*out_edx);
     if (t8 == 0u)
     {
@@ -75,7 +74,7 @@ uint32_t eax;
 L_100b90ca: ;
     xi_st32(pnx_sp0 + (-28), (uint32_t)(5u));
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
+    pnx_esp = pnx_sp0_src - 0x18u;
     t10 = (uint32_t)(uintptr_t)((XiEvent_eventgetcode((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 5u, &pnx_callee_eax), 0u));
     xi_st16(self + (598), (uint16_t)((uint16_t)t10));
     return;

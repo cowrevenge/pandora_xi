@@ -3,12 +3,11 @@
 #include "CBaseList_AddHeadI_10269d20.h"
 #include "Allocator_Generic_10311bfb.h"
 
-void CBaseList_AddHeadI(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx)
+void CBaseList_AddHeadI(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src)
 {
     uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t t1;
@@ -29,8 +28,8 @@ uint32_t eax;
     if (eax != 0u) goto L_10269d4d;
     ecx = t2;
 L_10269d3b: ;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t3 = Allocator_Generic(0xcu, in_eax, in_edx, &pnx_callee_edx);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t3 = Allocator_Generic(0xcu, in_eax, (pnx_esp - 0x8u), &pnx_callee_edx);
     if (t3 != 0u)
     {
         eax = t3;

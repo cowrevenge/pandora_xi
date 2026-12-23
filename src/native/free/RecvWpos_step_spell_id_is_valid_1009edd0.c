@@ -4,12 +4,11 @@
 #include "packet_byte_to_radians_100dd990.h"
 #include "spell_id_is_valid_10086fc0.h"
 
-void RecvWpos_step_spell_id_is_valid(unsigned char *self, uint32_t arg1, uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+void RecvWpos_step_spell_id_is_valid(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 double d6;
     uint32_t ecx;
     uint32_t edx;
@@ -23,8 +22,8 @@ double d6;
     t1 = xi_ld16(XI_PTR(unsigned char *, arg1) + (20));
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t2 = (spell_id_is_valid(t1, t1, &pnx_callee_eax), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t2 = (spell_id_is_valid(t1, &pnx_callee_eax), 0u);
     t3 = (*out_ecx);
     t4 = (*out_edx);
     if ((uint8_t)t2 != 0u)
@@ -34,8 +33,8 @@ double d6;
         if (xi_ld32(XI_PTR(unsigned char *, arg1) + (16)) != 0u)
         {
             t5 = (ecx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg1) + (23));
-            xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-            packet_byte_to_radians(t5, pnx_st, pnx_top, 0u);
+            pnx_esp = pnx_sp0_src - 0x4u;
+            packet_byte_to_radians(t5, t5, pnx_st, pnx_top, 0u);
             d6 = xi_fpop(pnx_st, pnx_top);
             t7 = xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + xi_ld16(XI_PTR(unsigned char *, arg1) + (20)) * 4u));
             xi_st32(XI_PTR(unsigned char *, t7) + (20), (uint32_t)(0u));

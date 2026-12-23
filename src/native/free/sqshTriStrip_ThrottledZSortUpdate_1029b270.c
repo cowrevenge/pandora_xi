@@ -4,7 +4,7 @@
 #include "SqMat44_Multiply_10280160.h"
 #include "sqshTriStripZSort_102ac560.h"
 
-void sqshTriStrip_ThrottledZSortUpdate(uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
+void sqshTriStrip_ThrottledZSortUpdate(uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -14,9 +14,8 @@ void sqshTriStrip_ThrottledZSortUpdate(uint32_t arg1, uint32_t in_eax, uint32_t 
     uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
-    unsigned char pnx_frame[272];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 232;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0xc8u;
 double d11;
     double d7;
     double d8;
@@ -58,15 +57,15 @@ double d11;
         {
             t3 = xi_ld32(XI_PTR(unsigned char *, arg1) + (40));
             xi_st32(pnx_sp0 + (-164), (uint32_t)(t3));
-            xi_st32(pnx_sp0 + (-168), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))));
+            xi_st32(pnx_sp0 + (-168), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-64))));
             t4 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ecx) + (24)) + xi_ld32(XI_PTR(unsigned char *, ecx) + (28)) * 0xcu + 4u));
-            xi_st32(pnx_sp0 + (-204), xi_ld32(pnx_sp0 + (-160)));
-            t5 = pnx_gcall(0x1027f100u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), (uint32_t)(uintptr_t)(t3));
-            xi_st32(pnx_sp0 + (-172), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0xccu);
+            t5 = pnx_gcall_at(pnx_esp, 0x1027f100u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-64))), (uint32_t)(uintptr_t)(t3));
+            xi_st32(pnx_sp0 + (-172), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-64))));
             xi_st32(pnx_sp0 + (-176), (uint32_t)(t4));
-            xi_st32(pnx_sp0 + (-180), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))));
-            xi_st32(pnx_sp0 + (160), xi_ld32(pnx_sp0 + (-168)));
-            (SqMat44_Multiply((uint32_t)(uintptr_t)(pnx_sp0 + (-128)), t4, (uint32_t)(uintptr_t)(pnx_sp0 + (-64)), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+            xi_st32(pnx_sp0 + (-180), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-128))));
+            pnx_esp = pnx_sp0_src - 0xa0u;
+            (SqMat44_Multiply((uint32_t)(pnx_sp0_src + (uint32_t)(-128)), t4, (uint32_t)(pnx_sp0_src + (uint32_t)(-64)), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
             t6 = xi_ld32(pnx_sp0 + (-116));
             xi_st32(pnx_sp0 + (-152), (uint32_t)(t6));
             d7 = (double)(float)-(double)xi_ldf32(pnx_sp0 + (-120));
@@ -78,8 +77,8 @@ double d11;
             t10 = xi_ld32(pnx_sp0 + (-84));
             xi_st32(pnx_sp0 + (-144), (uint32_t)(t10));
             xi_st32(pnx_sp0 + (-184), (uint32_t)(arg1 + 0x38u));
-            xi_st32(pnx_sp0 + (-188), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-140))));
-            xi_st32(pnx_sp0 + (-192), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-152))));
+            xi_st32(pnx_sp0 + (-188), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-140))));
+            xi_st32(pnx_sp0 + (-192), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-152))));
             d11 = (double)(float)-(double)xi_ldf32(pnx_sp0 + (-88));
             xi_stf32(pnx_sp0 + (-132), (float)((float)d11));
             t12 = xi_ld32(XI_PTR(unsigned char *, arg1) + (52));
@@ -87,9 +86,9 @@ double d11;
             t13 = xi_ld32(XI_PTR(unsigned char *, arg1) + (36));
             xi_st32(pnx_sp0 + (-200), (uint32_t)(t13));
             *out_eax = t12;
-            *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-152));
-            xi_st32(pnx_sp0 + (168), xi_ld32(pnx_sp0 + (-180)));
-            t14 = (sqshTriStripZSort(0u, XI_CAST(unsigned char *, t13), t13, t12, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-152)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-140)), arg1 + 0x38u, in_edi, edx, in_esi, in_ebp, in_ebx, in_edi, in_esi, t13, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-140)), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-152));
+            pnx_esp = pnx_sp0_src - 0xa8u;
+            t14 = (sqshTriStripZSort(0u, XI_CAST(unsigned char *, t13), t13, t12, (uint32_t)(pnx_sp0_src + (uint32_t)(-152)), (uint32_t)(pnx_sp0_src + (uint32_t)(-140)), arg1 + 0x38u, in_edi, edx, in_esi, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x18u), t13, (uint32_t)(pnx_sp0_src + (uint32_t)(-140)), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
             t15 = (*out_edx);
             xi_st32(XI_PTR(unsigned char *, arg1) + (32), (uint32_t)(0u));
             eax = t14;

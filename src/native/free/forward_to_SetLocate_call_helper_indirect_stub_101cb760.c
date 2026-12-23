@@ -7,7 +7,7 @@ uint32_t forward_to_SetLocate_call_helper_indirect_stub(uint32_t in_eax, uint32_
 {
 const uint32_t self = (XI_GLOBAL(uint32_t, 0x10456C0Cu));
 
-    (SetLocate_call_helper_indirect(self, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (SetLocate_call_helper_indirect(self, in_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
 
     *out_edx = (*out_edx);
     return in_eax;

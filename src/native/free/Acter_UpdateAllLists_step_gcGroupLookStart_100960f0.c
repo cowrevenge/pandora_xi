@@ -5,11 +5,10 @@
 #include "NetCellFont_SelectNext_100e8c70.h"
 #include "YkWndPartyLeader1_fn_100e8b80_100e8b80.h"
 
-uint32_t Acter_UpdateAllLists_step_gcGroupLookStart(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t Acter_UpdateAllLists_step_gcGroupLookStart(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[80];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 40;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x8u;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -63,8 +62,8 @@ E_10096103:
 E_1009610d:
     *out_eax = eax;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = (uint32_t)(uintptr_t)(YkWndPartyLeader1_fn_100e8b80((uint32_t)(uintptr_t)(self), edx, 0u, (uint32_t *)(uintptr_t)(out_edx)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+    t1 = (uint32_t)(uintptr_t)(YkWndPartyLeader1_fn_100e8b80((uint32_t)(uintptr_t)(self), 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
     t2 = (*out_edx);
     if (t1 == 0u)
     {
@@ -86,7 +85,7 @@ E_1009611b:
 E_1009612c:
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     t3 = NetCellFont_SelectNext(edx, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     t4 = (*out_edx);
     if (t3 != 0u)
@@ -117,7 +116,7 @@ E_1009614f:
 E_10096158:
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     t5 = (CTkInputCtrl_fn_101598b0(XI_CAST(uint32_t *, eax + 0x28u), (uint32_t *)(uintptr_t)(out_eax)), 0u);
     t6 = (*out_edx);
     if (t5 == arg1)
@@ -129,7 +128,7 @@ E_10096158:
     edx = t6;
 E_10096164:
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     t7 = (CTkInputCtrl_fn_101598b0(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x1057876cu))), (uint32_t *)(uintptr_t)(out_eax)), 0u);
     if (t7 != arg1)
     {

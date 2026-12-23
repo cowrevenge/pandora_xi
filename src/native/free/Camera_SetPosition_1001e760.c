@@ -3,7 +3,7 @@
 #include "Camera_SetPosition_1001e760.h"
 #include "VCalibrate2_fn_10026eb0_10026eb0.h"
 
-void Camera_SetPosition(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void Camera_SetPosition(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -11,7 +11,7 @@ void Camera_SetPosition(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uin
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    VCalibrate2_fn_10026eb0(XI_CAST(uint32_t *, in_ecx), in_eax, param_2, in_edx, &pnx_callee_eax, &pnx_callee_edx);
+    VCalibrate2_fn_10026eb0(XI_CAST(uint32_t *, (*out_ecx)), in_eax, &pnx_callee_eax, &pnx_callee_edx);
       return;
 /* COW_LIFTED END */
 }

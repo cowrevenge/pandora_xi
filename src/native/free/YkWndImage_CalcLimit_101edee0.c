@@ -3,11 +3,10 @@
 #include "YkWndImage_CalcLimit_101edee0.h"
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
 
-void YkWndImage_CalcLimit(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+void YkWndImage_CalcLimit(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t in_fswx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 double d1;
     double d11;
     double d12;
@@ -40,7 +39,7 @@ double d1;
         d3 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(self + (208)) - (double)xi_ldf32(self + (228))) * (double)xi_ldf32(self + (232))) + (double)xi_ldf32(self + (228)));
         xi_stf32(self + (196), (float)((float)d3));
         *out_edx = in_edx;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         CTkInputCtrl_fn_10014cf0(eax, 0u, pnx_st, pnx_top, 0u);
         t4 = (*out_edx);
         d5 = xi_fpop(pnx_st, pnx_top);

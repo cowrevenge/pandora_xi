@@ -7,13 +7,12 @@
 #include "GNString_fn_10109110_10109110.h"
 #include "NetCellFont_Release_101090a0.h"
 
-uint32_t GNString_SubString(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_esi, uint32_t *out_edx)
+uint32_t GNString_SubString(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    unsigned char pnx_frame[92];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 52;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x14u;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -25,8 +24,8 @@ uint32_t eax;
 ;
     xi_st32(pnx_sp0 + (-12), (uint32_t)(in_esi));
     *out_edx = (uint32_t)(uintptr_t)(self);
-    xi_st32(pnx_sp0 + (-24), xi_ld32(pnx_sp0 + (-12)));
-    (GNString_fn_10109110((uint32_t)(uintptr_t)(pnx_sp0 + (-8)), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x18u);
+    (GNString_fn_10109110((uint32_t)(pnx_sp0_src + (uint32_t)(-8)), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t1 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, t1) + (4)) == 0u)
     {
@@ -64,8 +63,8 @@ L_1010946f: ;
                 {
                     xi_st32(pnx_sp0 + (-16), (uint32_t)(ecx));
                     *out_edx = edx;
-                    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-                    GNString__copyData(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))), ecx, 0u, eax, 0u, (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+                    pnx_esp = pnx_sp0_src - 0xcu;
+                    GNString__copyData(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-8))), ecx, 0u, eax, 0u, (*out_edx), (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
                     t3 = (*out_edx);
                     edx = t3;
                 }
@@ -94,20 +93,20 @@ L_1010948a: ;
                     xi_st32(pnx_sp0 + (-16), (uint32_t)(eax));
                     xi_st32(pnx_sp0 + (-20), (uint32_t)(ecx));
                     *out_edx = edx;
-                    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-                    GNString_assign_substring(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))), ecx, eax, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx));
+                    pnx_esp = pnx_sp0_src - 0xcu;
+                    GNString_assign_substring(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-8))), ecx, eax, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx));
                     t2 = (*out_edx);
                     edx = t2;
                 }
             }
         }
     }
-    xi_st32(pnx_sp0 + (-16), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))));
+    xi_st32(pnx_sp0 + (-16), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))));
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t4 = (GNString_ctor_RC8GNString(arg1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    pnx_esp = pnx_sp0_src - 0xcu;
+    t4 = (GNString_ctor_RC8GNString(arg1, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t5 = (*out_edx);
-    (NetCellFont_Release(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))), edx, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (NetCellFont_Release(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-8))), edx, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     return arg1;
     return eax;
 }

@@ -7,12 +7,11 @@
 #include "YmTask_fn_100748f0_100748f0.h"
 #include "YmTask_fn_100a28e0_100a28e0.h"
 
-uint32_t AuctionMenu_CreateTaskOnce(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t AuctionMenu_CreateTaskOnce(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebx = 0u;
-    unsigned char pnx_frame[80];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 40;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x8u;
 uint32_t eax;
     uint32_t edx;
     uint32_t esi;
@@ -51,7 +50,7 @@ E_100a3051:
     *out_ebx = 0u;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     t1 = AuctionMenu_GetSceneStateCode(eax);
     t2 = (*out_ecx);
     t3 = (*out_edx);
@@ -60,10 +59,10 @@ E_100a3051:
     t5 = (*out_ecx);
     t6 = (*out_edx);
     *out_edx = t6;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-36)));
-    t7 = pnx_gcall(0x10028fd0u, 0x0u, 0u, 0u, 0u, 2u, 0xf0u, 4u);
+    pnx_esp = pnx_sp0_src - 0x24u;
+    t7 = pnx_gcall_at(pnx_esp, 0x10028fd0u, 0x0u, 0u, 0u, 0u, 2u, 0xf0u, 4u);
     t8 = (*out_edx);
-    xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     t9 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t7), t8, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t10 = (*out_edx);
     XI_GLOBAL(uint8_t, 0x1047d13cu) = (uint8_t)(1u);
@@ -77,8 +76,8 @@ E_100a3051:
     edx = t10;
     esi = t7;
 E_100a3093:
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t11 = (AuctionMenu_do_Constructor(esi, 0x104808b0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+    t11 = (AuctionMenu_do_Constructor(esi, 0x104808b0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t12 = (*out_edx);
     XI_GLOBAL(uint32_t, 0x10487f08u) = (uint32_t)(t11);
 ;
@@ -94,8 +93,8 @@ E_100a30a8:
     t13 = (XI_GLOBAL(uint32_t, 0x10487f08u));
     xi_st32(XI_PTR(unsigned char *, t13) + (84), (uint32_t)(0x100a3130u));
     *out_eax = t13;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t14 = (YmTask_fn_100a28e0(XI_CAST(struct YmTask *, (XI_GLOBAL(uint32_t, 0x10487f08u))), 0u, 0u, edx, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+    t14 = (YmTask_fn_100a28e0(XI_CAST(struct YmTask *, (XI_GLOBAL(uint32_t, 0x10487f08u))), 0u, 0u, edx, (pnx_esp - 0x4u), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     return (t14 & 0xffffff00u) | 1u;

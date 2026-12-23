@@ -4,11 +4,10 @@
 #include "KzObject_SetPos_10028230.h"
 #include "app_get_view_matrix_10015220.h"
 
-uint32_t XiSkeletonActor_XiSkeletonActor_place_object_in_view(uint32_t pnx_entry, struct XiSkeletonActor *self, uint32_t arg1, uint32_t in_fswx, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t XiSkeletonActor_XiSkeletonActor_place_object_in_view(uint32_t pnx_entry, struct XiSkeletonActor *self, uint32_t arg1, uint32_t in_fswx, uint32_t pnx_sp0_src, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[100];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 60;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x1cu;
 double d10;
     double d3;
     double d8;
@@ -43,19 +42,19 @@ double d10;
 E_100cd3d0:
     *out_eax = (self->sema);
     t1 = (self->sema);
-    xi_st32(pnx_sp0 + (-32), xi_ld32(pnx_sp0 + (-20)));
-    t2 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (68))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
+    t2 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (68))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)));
     eax = t2;
 E_100cd3d8:
     xi_st32(pnx_sp0 + (-20), (uint32_t)(eax));
     xi_st32(pnx_sp0 + (-16), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(arg1));
-    xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))));
+    xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-12))));
     d3 = xi_fr(pnx_fcw, (double)(int64_t)cow_i64(eax, 0u) * (double)(XI_GLOBAL(float, 0x1032a778u)));
     xi_stf32(pnx_sp0 + (-20), (float)((float)(double)(float)d3));
     *out_eax = eax;
-    *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12));
-    xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-28)));
+    *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-12));
+    pnx_esp = pnx_sp0_src - 0x1cu;
     t4 = (app_get_view_matrix((uint32_t *)(uintptr_t)(out_eax)), 0u);
     t5 = (*out_edx);
     eax = t4;
@@ -63,8 +62,8 @@ E_100cd3d8:
 E_100cd401:
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-20)));
-    t6 = (KzObject_SetPos(XI_CAST(unsigned char *, eax), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), arg1, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
+    t6 = (KzObject_SetPos(XI_CAST(unsigned char *, eax), (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), arg1, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t7 = (*out_edx);
     eax = t6;
     edx = t7;

@@ -3,17 +3,16 @@
 #include "FsMacroEditTwo_SetAnime_101a2a70.h"
 #include "FsMacroContainer_setPage_101a2890.h"
 
-void FsMacroEditTwo_SetAnime(unsigned char *self, uint32_t arg_0x4, uint32_t *out_edx)
+void FsMacroEditTwo_SetAnime(unsigned char *self, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t t1;
     uint32_t t2;
     t1 = xi_ld32(self + (7608)) - arg_0x4;
     t2 = arg_0x4;
     arg_0x4 = (uint32_t)(t1);
     *out_edx = t2;
-    FsMacroContainer_setPage(XI_CAST(unsigned char *, t2), (uint32_t)(uintptr_t)(self)); return;
+    FsMacroContainer_setPage(XI_CAST(unsigned char *, t2), (uint32_t)(uintptr_t)(self), pnx_esp); return;
     return;
 }

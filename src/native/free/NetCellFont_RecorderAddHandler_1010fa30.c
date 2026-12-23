@@ -7,11 +7,10 @@
 #include "NetCellFont_Copy12_1010e040.h"
 #include "NetCellFont_ListInsertBefore_10110040.h"
 
-void NetCellFont_RecorderAddHandler(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg3, uint32_t in_cf, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void NetCellFont_RecorderAddHandler(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg3, uint32_t in_cf, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[120];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 80;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x30u;
 uint32_t cf;
     uint32_t eax;
     uint32_t ebp;
@@ -211,20 +210,20 @@ L_1010fb1d: ;
 E_1010fb1d:
     xi_st32(pnx_sp0 + (-48), (uint32_t)(0x24u));
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (-52), xi_ld32(pnx_sp0 + (-36)));
-    t5 = Allocator_Generic(0x24u, (*out_eax), edx, (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x24u);
+    t5 = Allocator_Generic(0x24u, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
     if (t5 != 0u)
     {
         esi = t5;
 E_1010fb31:
-        if ((uint32_t)(uintptr_t)(pnx_sp0 + (-24)) == ebp)
+        if ((uint32_t)(pnx_sp0_src + (uint32_t)(-24)) == ebp)
         {
-            edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24));
+            edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-24));
         }
         else
         {
 E_1010fb39:
-            xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-24), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, ebp) + (0))));
+            xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-24), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, ebp) + (0))));
             t6 = xi_ld32(XI_PTR(unsigned char *, ebp) + (4));
             xi_st32(pnx_sp0 + (-20), (uint32_t)(t6));
             t7 = xi_ld32(XI_PTR(unsigned char *, ebp) + (8));
@@ -235,20 +234,20 @@ E_1010fb4e:
         xi_st32(pnx_sp0 + (-48), (uint32_t)(arg1));
         *out_eax = arg1;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-44)));
-        t8 = (NetCellFont_Copy12B((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), arg1), 0u);
+        pnx_esp = pnx_sp0_src - 0x2cu;
+        t8 = (NetCellFont_Copy12B((uint32_t)(pnx_sp0_src + (uint32_t)(-12)), arg1), 0u);
         t9 = (*out_edx);
-        xi_st32(pnx_sp0 + (-48), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))));
-        t10 = (NetCellFont_Copy12(esi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))), 0u);
-        xi_st32(pnx_sp0 + (-48), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24))));
-        *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24));
-        t11 = (NetCellFont_Copy12(esi + 0xcu, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24))), 0u);
+        xi_st32(pnx_sp0 + (-48), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-12))));
+        t10 = (NetCellFont_Copy12(esi, (uint32_t)(pnx_sp0_src + (uint32_t)(-12))), 0u);
+        xi_st32(pnx_sp0 + (-48), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-24))));
+        *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-24));
+        t11 = (NetCellFont_Copy12(esi + 0xcu, (uint32_t)(pnx_sp0_src + (uint32_t)(-24))), 0u);
         t12 = (*out_ecx);
         t13 = (*out_edx);
         xi_st32(pnx_sp0 + (-48), (uint32_t)(0xcu));
         xi_st32(XI_PTR(unsigned char *, esi) + (28), (uint32_t)(0u));
         xi_st32(XI_PTR(unsigned char *, esi) + (32), (uint32_t)(0u));
-        t14 = (FDtDataSet_fn_101085e0(0xcu, (*out_eax), ebp, ebx, edi, esi, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t14 = (FDtDataSet_fn_101085e0(0xcu, (*out_eax), ebp, ebx, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t15 = (*out_edx);
         if (t14 == 0u)
         {
@@ -267,7 +266,7 @@ E_1010fb89:
         }
 E_1010fb95:
         xi_st32(pnx_sp0 + (-48), (uint32_t)(ebx));
-        xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
+        pnx_esp = pnx_sp0_src - 0x2cu;
         (NetCellFont_ListInsertBefore(eax, XI_CAST(uint32_t *, ebx)), 0u);
         xi_st16(XI_PTR(unsigned char *, xi_ld32(pnx_sp0 + (-28))) + (6), (uint16_t)((uint16_t)(xi_ld16(XI_PTR(unsigned char *, xi_ld32(pnx_sp0 + (-28))) + (6)) + 1u)));
         xi_st32(XI_PTR(unsigned char *, esi) + (24), (uint32_t)(arg5));

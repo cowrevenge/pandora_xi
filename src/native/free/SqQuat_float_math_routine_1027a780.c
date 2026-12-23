@@ -3,11 +3,10 @@
 #include "SqQuat_float_math_routine_1027a780.h"
 #include "SqQuat_float_math_routine_a_1027a880.h"
 
-void SqQuat_float_math_routine(uint32_t pnx_entry, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void SqQuat_float_math_routine(uint32_t pnx_entry, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[92];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 52;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x14u;
 double d1;
     double d13;
     double d15;
@@ -119,12 +118,12 @@ E_1027a86a:
     xi_st32(pnx_sp0 + (-12), (uint32_t)(in_ebp));
     xi_st32(pnx_sp0 + (-8), (uint32_t)(in_ebx));
     xi_st32(pnx_sp0 + (-4), (uint32_t)(loc_4));
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
     *out_ebx = ebx + edx;
     *out_esi = esi;
     *out_edi = edi;
     *out_ebp = edx * 3u + esi;
     *out_edx = edx;
     xi_fpush(pnx_st, pnx_top, x0);
-    SqQuat_float_math_routine_a(XI_CAST(unsigned char *, edx), ecx, arg1, 0u, ebx, edi, edx, esi, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ebp), (uint32_t *)(uintptr_t)(out_ebx), (uint32_t *)(uintptr_t)(out_edi), (uint32_t *)(uintptr_t)(out_edx), (uint32_t *)(uintptr_t)(out_esi)); return;
+    SqQuat_float_math_routine_a(XI_CAST(unsigned char *, edx), ecx, arg1, 0u, ebx, edi, edx, esi, pnx_esp, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ebp), (uint32_t *)(uintptr_t)(out_ebx), (uint32_t *)(uintptr_t)(out_edi), (uint32_t *)(uintptr_t)(out_edx), (uint32_t *)(uintptr_t)(out_esi)); return;
 }

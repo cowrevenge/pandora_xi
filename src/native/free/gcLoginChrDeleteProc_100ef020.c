@@ -7,15 +7,14 @@
 #include "ntTcpDLLRequestDeleteChr_10115a90.h"
 #include "ntTcpDLLStatus_10115d50.h"
 
-uint32_t gcLoginChrDeleteProc(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_zf, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t gcLoginChrDeleteProc(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[76];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 36;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -64,7 +63,7 @@ E_100ef030:
 E_100ef039:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     (NetCellFont_ResetCounter(), 0u);
     t1 = (*out_ecx);
     t2 = (*out_edx);
@@ -91,7 +90,7 @@ E_100ef040:
     *out_eax = in_eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t3 = net_connection_timeout_poll();
     t4 = (*out_ecx);
     t5 = (*out_edx);
@@ -106,8 +105,8 @@ E_100ef040:
 L_100ef05d: ;
 E_100ef05d:
     t6 = xi_ld32(XI_PTR(unsigned char *, edx) + (79504));
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    ntTcpDLLStatus(0u, XI_CAST(unsigned char *, t6), t6, edx + 0x13698u, in_ebx, in_edi, edx, in_esi, in_zf, in_ebx, in_edi, in_esi, t6, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
+    ntTcpDLLStatus(0u, XI_CAST(unsigned char *, t6), t6, edx + 0x13698u, in_ebx, in_edi, edx, in_esi, in_zf, in_ebx, in_edi, in_esi, (pnx_esp - 0xcu), t6, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     if (xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (79512)) == 0u)
     {
 E_100ef083:
@@ -125,16 +124,16 @@ E_100ef098:
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t7 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 8u, 0x1cu);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
+    t7 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 8u, 0x1cu);
     t8 = (*out_ecx);
     t9 = (*out_edx);
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
+    pnx_esp = pnx_sp0_src - 0xcu;
     gcLoginSetInfoMationString(t7);
     xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (79532), (uint32_t)(0u));
     t10 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (79504));
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
-    ntTcpDLLRequestDeleteChr(0u, XI_CAST(unsigned char *, t10), t10, arg2, in_ebx, in_edi, edx, in_esi, in_ebx, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    pnx_esp = pnx_sp0_src - 0x10u;
+    ntTcpDLLRequestDeleteChr(0u, XI_CAST(unsigned char *, t10), t10, arg2, in_ebx, in_edi, edx, in_esi, in_ebx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t11 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0)) + 1u;
     xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(t11));
 L_100ef0d5: ;

@@ -3,7 +3,7 @@
 #include "FsPhraseConstructor_FsPhraseConstructor_moveCursorLeft_101ac4e0.h"
 #include "FsPhraseConstructor_fn_1018fb00_1018fb00.h"
 
-void FsPhraseConstructor_FsPhraseConstructor_moveCursorLeft(struct FsPhraseConstructor *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax)
+void FsPhraseConstructor_FsPhraseConstructor_moveCursorLeft(struct FsPhraseConstructor *self, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -11,9 +11,8 @@ void FsPhraseConstructor_FsPhraseConstructor_moveCursorLeft(struct FsPhraseConst
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t t1;
     uint32_t t2;
     uint32_t t3;
@@ -22,8 +21,8 @@ uint32_t t1;
     t1 = (self->m_cursorPos);
     t2 = (self->m_currentLen);
     *out_eax = t1;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t3 = FsPhraseConstructor_fn_1018fb00(0u, XI_CAST(struct FsPhraseConstructor *, (uint32_t)(uintptr_t)(self) + 0x6c4u), t2, t1, in_eax, in_ebx, in_ecx, in_edi, in_edx, in_esi, in_ebx, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t3 = FsPhraseConstructor_fn_1018fb00(0u, XI_CAST(struct FsPhraseConstructor *, (uint32_t)(uintptr_t)(self) + 0x6c4u), t2, t1, in_ebx, in_edi, in_edx, in_esi, in_ebx, in_esi, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t4 = (self->m_cursorPos) - t3;
     t5 = (self->m_cursorPos);
     self->m_cursorPos = (uint32_t)(t4);

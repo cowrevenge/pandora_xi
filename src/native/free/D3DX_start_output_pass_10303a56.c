@@ -3,11 +3,10 @@
 #include "D3DX_start_output_pass_10303a56.h"
 #include "D3DX_smoothing_ok_10303456.h"
 
-void D3DX_start_output_pass(uint32_t pnx_entry, uint32_t arg1, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void D3DX_start_output_pass(uint32_t pnx_entry, uint32_t arg1, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[80];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 40;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x8u;
 uint32_t eax;
     uint32_t edi;
     uint32_t edx;
@@ -48,9 +47,9 @@ E_10303a68:
 E_10303a6e:
         *out_esi = arg1;
         *out_eax = in_eax;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
 
-        t3 = D3DX_smoothing_ok((*out_eax), 0u, (uint32_t *)(uintptr_t)(out_eax));
+        t3 = D3DX_smoothing_ok((*out_eax), 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax));
         t4 = (*out_edx);
         eax = t3;
         edx = t4;

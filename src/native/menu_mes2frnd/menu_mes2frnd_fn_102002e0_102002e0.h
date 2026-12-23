@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void menu_mes2frnd_fn_102002e0(struct menu_mes2frnd *self, uint32_t in_edx, uint32_t *out_edx);
+void menu_mes2frnd_fn_102002e0(struct menu_mes2frnd *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx);

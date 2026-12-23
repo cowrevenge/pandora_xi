@@ -11,7 +11,7 @@
 #include "YmResourceFile_fn_10074180_10074180.h"
 #include "YmResource_fn_10072030_10072030.h"
 
-uint32_t YmResourceFile_YmResourceFile_load_children(uint32_t pnx_entry, struct YmResourceFile *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t YmResourceFile_YmResourceFile_load_children(uint32_t pnx_entry, struct YmResourceFile *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -19,9 +19,8 @@ uint32_t YmResourceFile_YmResourceFile_load_children(uint32_t pnx_entry, struct 
     uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
-    unsigned char pnx_frame[1140];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 1100;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x42cu;
 uint32_t eax;
     uint32_t ebp;
     uint32_t ecx;
@@ -188,8 +187,8 @@ L_10073782: ;
 E_10073782:
     xi_st32(pnx_sp0 + (-1056), (uint32_t)(0u));
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (-1072), xi_ld32(pnx_sp0 + (-1052)));
-    t1 = MeshResourceMng_CreateResourceByKind(0u, XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (0))), 0u, eax, ebp, in_ebx, edi, edx, esi, in_fswx, ebp, edi, esi, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x41cu);
+    t1 = MeshResourceMng_CreateResourceByKind(0u, XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (0))), 0u, eax, ebp, in_ebx, edi, edx, esi, in_fswx, ebp, edi, esi, (pnx_esp - 0x8u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     xi_st32(XI_PTR(unsigned char *, arg1) + (20), (uint32_t)(t1));
     t2 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
     xi_st32(XI_PTR(unsigned char *, arg1) + (24), (uint32_t)(t1));
@@ -212,8 +211,8 @@ E_100737ce:
     xi_st32(pnx_sp0 + (-1056), (uint32_t)(0u));
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (1052), xi_ld32(pnx_sp0 + (-1052)));
-    t5 = MeshResourceMng_CreateResourceByKind(0u, XI_CAST(unsigned char *, ecx), 0u, eax, ebp, in_ebx, edi, edx, esi, in_fswx, ebp, edi, esi, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x41cu);
+    t5 = MeshResourceMng_CreateResourceByKind(0u, XI_CAST(unsigned char *, ecx), 0u, eax, ebp, in_ebx, edi, edx, esi, in_fswx, ebp, edi, esi, (pnx_esp - 0x8u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t6 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (24))) + (28), (uint32_t)(t5));
     t7 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
@@ -250,8 +249,8 @@ E_1007380e:
         t10 = xi_ld32(XI_PTR(unsigned char *, ebp) + (20));
         xi_st32(pnx_sp0 + (-1064), (uint32_t)(t10));
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (1052), xi_ld32(pnx_sp0 + (-1060)));
-        (YmResourceFile_fn_10074180(0u, XI_CAST(struct YmResourceFile *, (XI_GLOBAL(uint32_t, 0x1047d128u))), t10, eax, (XI_GLOBAL(uint32_t, 0x1047d128u)), edx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        pnx_esp = pnx_sp0_src - 0x424u;
+        (YmResourceFile_fn_10074180(0u, XI_CAST(struct YmResourceFile *, (XI_GLOBAL(uint32_t, 0x1047d128u))), t10, eax, (XI_GLOBAL(uint32_t, 0x1047d128u)), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         t11 = (*out_edx);
         t12 = xi_ld32(XI_PTR(unsigned char *, arg1) + (12));
         xi_st32(XI_PTR(unsigned char *, ebp) + (20), (uint32_t)(t12));
@@ -262,8 +261,8 @@ E_1007380e:
         loc_414 = xi_ld32(pnx_sp0 + (-1044));
     }
 E_10073825:
-    xi_st32(pnx_sp0 + (1060), xi_ld32(pnx_sp0 + (-1060)));
-    (YmResource_fn_10072030(XI_CAST(struct YmResource *, ebp), edx, esi, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    pnx_esp = pnx_sp0_src - 0x424u;
+    (YmResource_fn_10072030(XI_CAST(struct YmResource *, ebp), edx, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t13 = xi_ld32(XI_PTR(unsigned char *, ebp) + (20));
     xi_st32(XI_PTR(unsigned char *, ebp) + (40), (uint32_t)(t13));
     xi_st32(pnx_sp0 + (-1036), (uint32_t)(0u));
@@ -289,10 +288,10 @@ E_10073854:
     t18 = xi_ld32(pnx_sp0 + (-1044));
     xi_st32(XI_PTR(unsigned char *, edi) + (40), (uint32_t)(t17));
     xi_st32(pnx_sp0 + (-1064), (uint32_t)(edi));
-    xi_st32(pnx_sp0 + (-1068), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1032))));
+    xi_st32(pnx_sp0 + (-1068), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-1032))));
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (1060), xi_ld32(pnx_sp0 + (-1060)));
-    (YmResourceFile_SetDvdPos(XI_CAST(unsigned char *, t18), (uint32_t)(uintptr_t)(pnx_sp0 + (-1032)), edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    pnx_esp = pnx_sp0_src - 0x424u;
+    (YmResourceFile_SetDvdPos(XI_CAST(unsigned char *, t18), (uint32_t)(pnx_sp0_src + (uint32_t)(-1032)), edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t19 = (*out_ecx);
     t20 = (*out_edx);
     if ((xi_ld32(XI_PTR(unsigned char *, edi) + (36)) & 0x7fu) != 1u)
@@ -309,7 +308,7 @@ E_10073854:
 E_10073874:
         xi_st32(pnx_sp0 + (-1036), (uint32_t)(esi + 1u));
         t21 = xi_ld32(XI_PTR(unsigned char *, edi) + (20));
-        xi_st32(XI_PTR(unsigned char *, esi * 4u + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1020))), (uint32_t)(t21));
+        xi_st32(XI_PTR(unsigned char *, esi * 4u + (uint32_t)(pnx_sp0_src + (uint32_t)(-1020))), (uint32_t)(t21));
         ecx = t21;
         ebp = edi;
         loc_40c = esi + 1u;
@@ -324,8 +323,8 @@ E_1007388c:
     *out_eax = eax;
     *out_edx = xi_ld32(pnx_sp0 + (-1040));
     t22 = xi_ld32(pnx_sp0 + (-1040));
-    xi_st32(pnx_sp0 + (1060), xi_ld32(pnx_sp0 + (-1060)));
-    t23 = MeshResourceMng_ResolveTree_shared_step(XI_CAST(unsigned char *, t22 + 4u), edi, edx, edx, (uint32_t *)(uintptr_t)(out_edx));
+    pnx_esp = pnx_sp0_src - 0x424u;
+    t23 = MeshResourceMng_ResolveTree_shared_step(XI_CAST(unsigned char *, t22 + 4u), edi, edx, (uint32_t *)(uintptr_t)(out_edx));
     t24 = (*out_edx);
     xi_st32(pnx_sp0 + (-1064), (uint32_t)(t24));
     *out_edx = t24;
@@ -355,7 +354,7 @@ E_1007397a:
         ebp = xi_ld32(XI_PTR(unsigned char *, ebp) + (0));
     }
 E_10073981:
-    if (xi_ld32(XI_PTR(unsigned char *, esi * 4u + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1024)))) == 0u)
+    if (xi_ld32(XI_PTR(unsigned char *, esi * 4u + (uint32_t)(pnx_sp0_src + (uint32_t)(-1024)))) == 0u)
     {
         ecx = xi_ld32(XI_PTR(unsigned char *, edi) + (20));
 E_10073990:
@@ -363,7 +362,7 @@ E_10073990:
     }
     else
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, esi * 4u + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1024))));
+        eax = xi_ld32(XI_PTR(unsigned char *, esi * 4u + (uint32_t)(pnx_sp0_src + (uint32_t)(-1024))));
         ecx = xi_ld32(XI_PTR(unsigned char *, edi) + (20));
 E_1007398c:
         eax = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
@@ -407,8 +406,8 @@ E_100739be:
     t48 = xi_ld32(pnx_sp0 + (-1044));
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (1060), xi_ld32(pnx_sp0 + (-1060)));
-    t49 = (YmResourceFile_fn_10073a60(edi, 1u, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    pnx_esp = pnx_sp0_src - 0x424u;
+    t49 = (YmResourceFile_fn_10073a60(edi, 1u, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t50 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, edi) + (8)) == 0u)
     {
@@ -452,8 +451,8 @@ E_100739f4:
     xi_st32(pnx_sp0 + (-1068), (uint32_t)(edi));
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (1060), xi_ld32(pnx_sp0 + (-1060)));
-    t51 = (YmResourceFile_fn_10073a60(edi, 2u, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    pnx_esp = pnx_sp0_src - 0x424u;
+    t51 = (YmResourceFile_fn_10073a60(edi, 2u, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t52 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, edi) + (8)) == 0u)
     {
@@ -493,8 +492,8 @@ E_10073a21:
     xi_st32(pnx_sp0 + (-1068), (uint32_t)(edi));
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (1060), xi_ld32(pnx_sp0 + (-1060)));
-    t53 = (YmResourceFile_fn_10073a60(edi, 4u, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    pnx_esp = pnx_sp0_src - 0x424u;
+    t53 = (YmResourceFile_fn_10073a60(edi, 4u, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t54 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, edi) + (8)) == 0u)
     {
@@ -538,8 +537,8 @@ E_100738b4:
     xi_st32(pnx_sp0 + (-1068), (uint32_t)(0x40u));
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (1060), xi_ld32(pnx_sp0 + (-1048)));
-    t27 = pnx_gcall(0x100286b0u, 0x0u, 0u, 0u, 0u, 5u, 0x40u, 1u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-1060))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-1056))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-1052))));
+    pnx_esp = pnx_sp0_src - 0x418u;
+    t27 = pnx_gcall_at(pnx_esp, 0x100286b0u, 0x0u, 0u, 0u, 0u, 5u, 0x40u, 1u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-1060))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-1056))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-1052))));
     t28 = (*out_edx);
     XI_GLOBAL(uint8_t, 0x1047d12cu) = (uint8_t)(1u);
 ;
@@ -554,8 +553,8 @@ E_100738dc:
         edx = t28;
         esi = t27;
 E_100738cd:
-        xi_st32(pnx_sp0 + (1048), xi_ld32(pnx_sp0 + (-1060)));
-        (CMoResource_ConstructBase(esi, eax, esi, edx, esi, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        pnx_esp = pnx_sp0_src - 0x424u;
+        (CMoResource_ConstructBase(esi, esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(0x1032c934u));
     }
 E_100738de:
@@ -571,22 +570,22 @@ E_100738de:
     xi_st32(XI_PTR(unsigned char *, esi) + (32), (uint32_t)(t31));
     xi_st32(pnx_sp0 + (-1064), (uint32_t)(edi + 0x31u));
     *out_edx = edi + 0x31u;
-    xi_st32(pnx_sp0 + (1060), xi_ld32(pnx_sp0 + (-1060)));
+    pnx_esp = pnx_sp0_src - 0x424u;
     CMoTask_SetRect30(XI_CAST(unsigned char *, esi), edi + 0x31u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     t32 = (*out_edx);
     t33 = xi_ld32(XI_PTR(unsigned char *, ebp) + (20));
     xi_st32(XI_PTR(unsigned char *, esi) + (40), (uint32_t)(t33));
     xi_st32(pnx_sp0 + (-1064), (uint32_t)(esi));
-    xi_st32(pnx_sp0 + (-1068), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1028))));
+    xi_st32(pnx_sp0 + (-1068), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-1028))));
     t34 = xi_ld16(XI_PTR(unsigned char *, esi) + (26));
     t35 = xi_ld32(pnx_sp0 + (-1044));
     xi_st16(XI_PTR(unsigned char *, esi) + (26), (uint16_t)((t34 & 0xff00u) | (t34 & 0xf9u) | 1u));
     *out_eax = (t34 & 0xff00u) | (t34 & 0xf9u) | 1u;
-    t36 = (YmResourceFile_SetDvdPos(XI_CAST(unsigned char *, t35), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1028)), esi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t36 = (YmResourceFile_SetDvdPos(XI_CAST(unsigned char *, t35), (uint32_t)(pnx_sp0_src + (uint32_t)(-1028)), esi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     xi_st32(pnx_sp0 + (-1064), (uint32_t)(esi));
     *out_edx = xi_ld32(pnx_sp0 + (-1040));
     t37 = xi_ld32(pnx_sp0 + (-1040));
-    t38 = MeshResourceMng_ResolveTree_shared_step(XI_CAST(unsigned char *, t37 + 4u), esi, edx, edx, (uint32_t *)(uintptr_t)(out_edx));
+    t38 = MeshResourceMng_ResolveTree_shared_step(XI_CAST(unsigned char *, t37 + 4u), esi, edx, (uint32_t *)(uintptr_t)(out_edx));
     t39 = (*out_edx);
     xi_st32(pnx_sp0 + (-1064), (uint32_t)(t39));
     *out_edx = t39;
@@ -595,7 +594,7 @@ E_100738de:
     t42 = (*out_edx);
     xi_st32(pnx_sp0 + (-1064), (uint32_t)(edi));
     *out_edx = t42;
-    t43 = MeshResourceMng_ResolveTree_shared_step(XI_CAST(unsigned char *, t41), edi, edx, edx, (uint32_t *)(uintptr_t)(out_edx));
+    t43 = MeshResourceMng_ResolveTree_shared_step(XI_CAST(unsigned char *, t41), edi, edx, (uint32_t *)(uintptr_t)(out_edx));
     t44 = (*out_edx);
     xi_st32(pnx_sp0 + (-1064), (uint32_t)(esi));
     *out_edx = t44;

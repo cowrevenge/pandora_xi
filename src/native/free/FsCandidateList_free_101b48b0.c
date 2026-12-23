@@ -3,11 +3,10 @@
 #include "FsCandidateList_free_101b48b0.h"
 #include "operator_delete_10311bf0.h"
 
-void FsCandidateList_free(unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+void FsCandidateList_free(unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
@@ -34,14 +33,14 @@ uint32_t eax;
             *out_eax = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
             *out_edx = in_edx;
             t1 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
-            xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-            t2 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (0))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 3u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+            t2 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (0))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 3u);
             t3 = (*out_edx);
             eax = t2;
             edx = t3;
         }
         t4 = xi_ld32(self + (8664));
-        xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+        pnx_esp = pnx_sp0_src - 0x8u;
         operator_delete(t4, (*out_eax));
         t5 = (*out_edx);
         edx = t5;

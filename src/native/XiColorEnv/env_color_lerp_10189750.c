@@ -3,11 +3,10 @@
 #include "env_color_lerp_10189750.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
-void env_color_lerp(uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t arg_0xc, float arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+void env_color_lerp(uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t pnx_sp0_src, uint32_t arg_0xc, float arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 double d16;
     double d22;
     double d4;
@@ -38,7 +37,7 @@ double d16;
     *out_ecx = (uint8_t)t1;
     d4 = xi_fr(pnx_fcw, (double)(int32_t)arg_0xc * (double)arg_0x10);
     xi_fpush(pnx_st, pnx_top, d4);
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t5 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
     t6 = (*out_ecx);
     xi_st8(XI_PTR(unsigned char *, arg1) + (0), (uint8_t)((uint8_t)((uint8_t)t1 + (uint8_t)t5)));

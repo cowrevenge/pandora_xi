@@ -7,11 +7,10 @@
 #include "DmsgText_GetWord40_102575f0.h"
 #include "DmsgText_IsNotHashOrDot_102575d0.h"
 
-uint32_t DmsgText_Clone(uint32_t pnx_entry, uint32_t arg1, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t DmsgText_Clone(uint32_t pnx_entry, uint32_t arg1, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[100];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 60;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x1cu;
 unsigned af;
     unsigned cf;
     uint32_t eax;
@@ -63,7 +62,7 @@ unsigned af;
     }
 E_10257690:
     *out_edx = in_edx;
-    t1 = pnx_gcall(0x10257600u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(in_ebx), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-12))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-8))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-4))));
+    t1 = pnx_gcall_at(pnx_esp, 0x10257600u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(in_ebx), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-12))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-8))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-4))));
     t2 = (*out_edx);
     t3 = arg_0x8;
     xi_st32(XI_PTR(unsigned char *, t3) + (0), (uint32_t)(t1));
@@ -85,15 +84,15 @@ E_102576ab:
 L_102576b8: ;
 E_102576b8:
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
-    t4 = Allocator_Generic(eax, (*out_eax), edx, (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
+    t4 = Allocator_Generic(eax, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
     esi = arg1;
     edi = t4;
     ecx = 0x10u;
     while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
     xi_st16(XI_PTR(unsigned char *, t4) + (8), (uint16_t)(0x10u));
     *out_edx = t4;
-    xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-32)));
+    pnx_esp = pnx_sp0_src - 0x20u;
     t5 = (DmsgText_GetWord40(XI_CAST(uint32_t *, arg1), (uint32_t *)(uintptr_t)(out_eax)), 0u);
     t6 = (*out_edx);
     t7 = xi_ld32(XI_PTR(unsigned char *, t6) + (40));
@@ -121,12 +120,12 @@ L_10257719: ;
 E_10257719:
     *out_eax = arg1;
     *out_ecx = ecx;
-    xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-28)));
+    pnx_esp = pnx_sp0_src - 0x1cu;
     t9 = DmsgText_GetCellData(arg1, edi, esi, (uint32_t *)(uintptr_t)(out_edx));
     t10 = (*out_ecx);
     *out_ecx = t10;
     *out_edx = t9;
-    xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-40)));
+    pnx_esp = pnx_sp0_src - 0x28u;
     t11 = DmsgText_IsNotHashOrDot(t9, (uint32_t *)(uintptr_t)(out_edx));
     t12 = (*out_ecx);
     t13 = (*out_edx);
@@ -194,7 +193,7 @@ E_10257734:
         while (ecx) { { uint8_t a = (uint8_t)eax, b = xi_ld8(XI_PTR(unsigned char *, edi) + (0)), r = (uint8_t)(a - b); cf = a < b; of = ((a ^ b) & (a ^ r)) >> 7 & 1u; af = ((a ^ b ^ r) >> 4) & 1u; zf = r == 0; sf = (r >> 7) & 1u; pf = PARITY(r); } edi += (in_df ? (uint32_t)-1 : 1u); ecx--; if (zf) break; }
         *out_eax = eax;
         *out_ecx = ~ecx;
-        xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-28)));
+        pnx_esp = pnx_sp0_src - 0x1cu;
         t16 = DmsgText_Align4(~ecx, (uint32_t *)(uintptr_t)(out_edx));
         t17 = (*out_ecx);
         ecx = t17;

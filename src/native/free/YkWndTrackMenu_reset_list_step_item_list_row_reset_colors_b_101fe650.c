@@ -7,11 +7,10 @@
 #include "item_list_row_reset_colors_101f4af0.h"
 #include "operator_delete_10311bf0.h"
 
-uint32_t YkWndTrackMenu_reset_list_step_item_list_row_reset_colors_b(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t YkWndTrackMenu_reset_list_step_item_list_row_reset_colors_b(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[92];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 52;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x14u;
 uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
@@ -69,7 +68,7 @@ E_101fe650:
     {
         eax = t1;
 E_101fe66d:
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
         operator_delete(eax, (*out_eax));
         t2 = (*out_ecx);
         t3 = (*out_edx);
@@ -88,8 +87,8 @@ E_101fe684:
         t4 = xi_ld32(self + (8)) * 0x54u;
         *out_eax = t4;
         t5 = xi_ld32(self + (8));
-        xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-12)));
-        t6 = Allocator_Generic(t4, (*out_eax), edx, (uint32_t *)(uintptr_t)(out_edx));
+        pnx_esp = pnx_sp0_src - 0xcu;
+        t6 = Allocator_Generic(t4, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
         t7 = (*out_ecx);
         t8 = (*out_edx);
         if (t6 == 0u)
@@ -121,7 +120,7 @@ L_101fe6b1: ;
 E_101fe6b1:
                 *out_eax = eax;
                 *out_edx = edx;
-                xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-20)));
+        pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
                 t9 = (item_list_row_reset_colors(XI_CAST(unsigned char *, ebx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                 t10 = (*out_ecx);
                 t11 = (*out_edx);
@@ -144,7 +143,7 @@ E_101fe6c2:
     }
 E_101fe6c5:
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
+    pnx_esp = pnx_sp0_src - 0x14u;
     t12 = (YkWndTrackMenu_reset_list_step_item_list_row_reset_colors_a_shared_step(0u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
     if (t12 != 0u)
     {
@@ -183,8 +182,8 @@ E_101fe708:
             eax = edi + 0x7040u;
             edx = xi_ld16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663aacu))) + (48));
 E_101fe736:
-            xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-            (YkWndTrackMenu_do_Set((unsigned char *)(uintptr_t)(uintptr_t)(self), eax, 0x80808080u, 0x2a5u, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
+            (YkWndTrackMenu_do_Set((unsigned char *)(uintptr_t)(uintptr_t)(self), eax, 0x80808080u, 0x2a5u, edx, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         }
         else
         {
@@ -192,8 +191,8 @@ E_101fe736:
             edx = xi_ld16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663aacu))) + (48));
 E_101fe725:
             *out_eax = eax;
-            xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t13 = (uint32_t)(uintptr_t)((YkWndTrackMenu_do_Set((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, 0x80509050u, 0x2a5u, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
+    t13 = (uint32_t)(uintptr_t)((YkWndTrackMenu_do_Set((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, 0x80509050u, 0x2a5u, edx, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
             loc_4 = t13;
         }
     }

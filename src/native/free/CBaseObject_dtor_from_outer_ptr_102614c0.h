@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void CBaseObject_dtor_from_outer_ptr(unsigned char *self);
+void CBaseObject_dtor_from_outer_ptr(unsigned char *self, uint32_t pnx_sp0_src);

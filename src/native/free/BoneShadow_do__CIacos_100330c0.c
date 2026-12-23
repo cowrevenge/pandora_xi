@@ -2,11 +2,10 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "BoneShadow_do__CIacos_100330c0.h"
 
-void BoneShadow_do__CIacos(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_esi, uint32_t arg_0x4, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void BoneShadow_do__CIacos(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[96];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 56;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x18u;
 double d1;
     double d10;
     double d11;
@@ -84,7 +83,7 @@ E_10033118:
     if (!(d7 < (double)(XI_GLOBAL(float, 0x103295d8u))))
     {
 E_10033158:
-        xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-16), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, ecx) + (0))));
+        xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-16), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, ecx) + (0))));
         t13 = xi_ld32(XI_PTR(unsigned char *, ecx) + (4));
         xi_st32(pnx_sp0 + (-12), (uint32_t)(t13));
         t14 = xi_ld32(XI_PTR(unsigned char *, ecx) + (8));
@@ -128,8 +127,8 @@ E_1003318c:
         *out_edx = edx;
         d17 = (double)arg_0x4;
         xi_fpush(pnx_st, pnx_top, d17);
-        xi_st32(pnx_sp0 + (-28), xi_ld32(pnx_sp0 + (-16)));
-        t18 = pnx_gcall(0x10313820u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-20))));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
+        t18 = pnx_gcall_at(pnx_esp, 0x10313820u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-20))));
         t19 = (*out_edx);
         d20 = xi_fpop(pnx_st, pnx_top);
         eax = t18;

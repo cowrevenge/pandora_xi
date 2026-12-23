@@ -3,15 +3,13 @@
 #include "sse2_D3DXPlaneNormalize_102facc0.h"
 #include "pnx_simd.h"
 
-void sse2_D3DXPlaneNormalize(uint32_t arg1, uint32_t arg2, uint32_t eax, uint32_t edx, uint32_t *out_edx)
+void sse2_D3DXPlaneNormalize(uint32_t arg1, uint32_t arg2, uint32_t eax, uint32_t edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint64_t pnx_mm[8];
     PnxXmm pnx_xmm[8];
     memset(pnx_mm, 0, sizeof pnx_mm);
     memset(pnx_xmm, 0, sizeof pnx_xmm);
-    unsigned char pnx_frame[88];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 48;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 unsigned af;
     unsigned cf;
     unsigned of;
@@ -33,12 +31,12 @@ unsigned af;
     { /* movaps xmm5, xmm3 */ pnx_xmm[5] = pnx_xmm[3]; }
     { /* movaps xmm3, xmm2 */ pnx_xmm[3] = pnx_xmm[2]; }
     { /* addss xmm3, xmm5 */ pnx_xmm[3] = sse_addss(pnx_xmm[3], pnx_xmm[5]); }
-    cf = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)) < 0x18u;
-    pf = PARITY((uint8_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))));
-    af = ((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)) ^ 0x18u ^ (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))) >> 4u & 1u;
-    zf = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)) == 0x10u;
-    sf = (int32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))) < 0;
-    of = (((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)) ^ 0x18u) & ((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)) ^ (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32)))) >> 0x1fu;
+    cf = (uint32_t)(pnx_sp0_src + (uint32_t)(-8)) < 0x18u;
+    pf = PARITY((uint8_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-32))));
+    af = ((uint32_t)(pnx_sp0_src + (uint32_t)(-8)) ^ 0x18u ^ (uint32_t)(pnx_sp0_src + (uint32_t)(-32))) >> 4u & 1u;
+    zf = (uint32_t)(pnx_sp0_src + (uint32_t)(-16)) == 0x10u;
+    sf = (int32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-32))) < 0;
+    of = (((uint32_t)(pnx_sp0_src + (uint32_t)(-8)) ^ 0x18u) & ((uint32_t)(pnx_sp0_src + (uint32_t)(-8)) ^ (uint32_t)(pnx_sp0_src + (uint32_t)(-32)))) >> 0x1fu;
     { /* comiss xmm1, xmm3 */ { const float x = pnx_xmm[1].f[0], y = pnx_xmm[3].f[0]; if (x != x || y != y) { zf = pf = cf = 1; } else { zf = x == y; pf = 0; cf = x < y; } of = sf = af = 0; } }
     if (cf || zf) goto L_102fad34;
     { /* xorps xmm0, xmm0 */ pnx_xmm[0] = sse_xorps(pnx_xmm[0], pnx_xmm[0]); }

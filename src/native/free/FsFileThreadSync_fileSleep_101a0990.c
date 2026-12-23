@@ -3,8 +3,9 @@
 #include "FsFileThreadSync_fileSleep_101a0990.h"
 #include "FsSleeper_sleep_101b95d0.h"
 
-void FsFileThreadSync_fileSleep(uint32_t param_1, uint32_t param_2, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void FsFileThreadSync_fileSleep(uint32_t param_1, uint32_t param_2, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -12,7 +13,7 @@ void FsFileThreadSync_fileSleep(uint32_t param_1, uint32_t param_2, uint32_t in_
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    iVar1 = FsSleeper_sleep(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), (*out_eax), (*out_edx), in_esi, (*out_edx), in_esi, &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi);
+    iVar1 = FsSleeper_sleep(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), (*out_eax), in_esi, in_esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_edx, &pnx_callee_esi);
       *out_eax = (uint32_t)((uint32_t)(-1 < iVar1) * 2 + -1); return;
 /* COW_LIFTED END */
 }

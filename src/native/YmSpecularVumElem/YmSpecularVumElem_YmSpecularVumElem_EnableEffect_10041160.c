@@ -5,14 +5,13 @@
 #include "env_cubemap_spec_get_10044250.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
-void YmSpecularVumElem_YmSpecularVumElem_EnableEffect(uint32_t pnx_entry, struct YmSpecularVumElem *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void YmSpecularVumElem_YmSpecularVumElem_EnableEffect(uint32_t pnx_entry, struct YmSpecularVumElem *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[96];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 56;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x18u;
 double d10;
     double d14;
     double d4;
@@ -105,14 +104,14 @@ E_100411b0:
         eax = (eax & 0xffffff00u) | (self->field_0x198);
         loc_8 = t2;
 E_100411c8:
-        xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-12), (uint32_t)((XI_GLOBAL(uint8_t, 0x1047bc0eu))));
+        xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-12), (uint32_t)((XI_GLOBAL(uint8_t, 0x1047bc0eu))));
         xi_st32(pnx_sp0 + (-20), (uint32_t)(in_ebx));
         t3 = (uint8_t)xi_ld32(pnx_sp0 + (-6));
         xi_st32(pnx_sp0 + (-12), (uint32_t)(t3));
         *out_edx = t3;
         d4 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)(XI_GLOBAL(uint8_t, 0x1047bc0eu)) * (double)(int32_t)t3) * (double)(XI_GLOBAL(float, 0x1032a778u)));
         xi_fpush(pnx_st, pnx_top, d4);
-        xi_st32(pnx_sp0 + (-28), xi_ld32(pnx_sp0 + (-20)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
         t5 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
         t6 = (*out_edx);
         t7 = (XI_GLOBAL(uint32_t, 0x1047bc0cu));
@@ -171,8 +170,8 @@ E_10041284:
     xi_st32(pnx_sp0 + (-24), (uint32_t)(t17));
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-16)));
-    t18 = (TextureHolder_BindTinted(0u, XI_CAST(unsigned char *, eax + 0x30u), t17, edx, in_ebp, in_ebx, in_edi, in_esi, in_edi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    pnx_esp = pnx_sp0_src - 0x10u;
+    t18 = (TextureHolder_BindTinted(0u, XI_CAST(unsigned char *, eax + 0x30u), t17, edx, in_ebp, in_ebx, in_edi, in_esi, in_edi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t19 = (*out_edx);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
@@ -185,8 +184,8 @@ E_1004129a:
     xi_st32(pnx_sp0 + (-24), (uint32_t)(t20));
     *out_eax = eax;
     *out_edx = t20;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t21 = (env_cubemap_spec_get(t20, edx, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    pnx_esp = pnx_sp0_src - 0x10u;
+    t21 = (env_cubemap_spec_get(t20, edx, 0u, 0u, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t22 = (*out_edx);
     eax = t21;
     edx = t22;

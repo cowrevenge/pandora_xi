@@ -3,15 +3,16 @@
 #include "YmTask_YmTask_wraps_cmdf_COM_TARGNPC_a_10075020.h"
 #include "cmdf_COM_TARGNPC_100751b0.h"
 
-void YmTask_YmTask_wraps_cmdf_COM_TARGNPC_a(uint32_t param_1, uint32_t param_2, uint32_t in_ecx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
+void YmTask_YmTask_wraps_cmdf_COM_TARGNPC_a(uint32_t param_1, uint32_t param_2, uint32_t in_ecx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (cmdf_COM_TARGNPC(0u, XI_CAST(unsigned char *, 0u), param_1, in_esi, in_ecx, (*out_edx), &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (cmdf_COM_TARGNPC(0u, XI_CAST(unsigned char *, 0u), param_1, in_esi, in_ecx, (pnx_esp - 0x8u), &pnx_callee_edx, &pnx_callee_esi), 0u);
       xi_st32(XI_PTR(unsigned char *, param_2) + (8), (uint32_t)(0));
       xi_st32(XI_PTR(unsigned char *, param_2) + (12), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (3408))));
       if ((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (3408)) != 0) {

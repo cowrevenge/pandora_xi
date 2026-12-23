@@ -7,15 +7,14 @@
 #include "script_preprocess_file_noop_helper_1006b4f0.h"
 #include "script_preprocess_file_wrapper_step_script_line_buffer_clear_inner_step_1006b5f0.h"
 
-uint32_t script_preprocess_file_wrapper_step_script_line_buffer_clear(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t script_preprocess_file_wrapper_step_script_line_buffer_clear(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[348];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 308;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x114u;
 unsigned af;
     unsigned cf;
     uint32_t ecx;
@@ -50,15 +49,15 @@ E_10064c30:
     xi_st32(pnx_sp0 + (-268), (uint32_t)(in_esi));
     xi_st32(pnx_sp0 + (-272), (uint32_t)(in_edi));
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (-280), xi_ld32(pnx_sp0 + (-272)));
-    t1 = (script_line_buffer_clear(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256)))), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x110u);
+    t1 = (script_line_buffer_clear(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-256)))), 0u);
     t2 = (*out_edx);
     xi_st32(pnx_sp0 + (-276), (uint32_t)(arg1));
-    t3 = (script_line_buffer_set(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256))), arg1, t2, esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t3 = (script_line_buffer_set(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-256))), arg1, t2, esi, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t4 = (*out_edx);
     xi_st32(pnx_sp0 + (-276), (uint32_t)(0u));
     *out_edx = t4;
-    t5 = (script_preprocess_file_wrapper_step_script_line_buffer_clear_inner_step((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256)), 0u, &pnx_callee_eax), 0u);
+    t5 = (script_preprocess_file_wrapper_step_script_line_buffer_clear_inner_step((uint32_t)(pnx_sp0_src + (uint32_t)(-256)), 0u, &pnx_callee_eax), 0u);
     t6 = (*out_edx);
     esi = t5;
     edi = 0x10353b6cu;
@@ -80,8 +79,8 @@ E_10064c73:
     xi_st32(pnx_sp0 + (-276), (uint32_t)(arg1));
     *out_eax = 0u;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (272), xi_ld32(pnx_sp0 + (-272)));
-    t7 = (uint32_t)(uintptr_t)(gcPMsgDbg_ScanMessageCB(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, af, cf, in_df, in_ebp, in_ebx, edi, edx, esi, of, pf, sf, zf, in_ebx, edi, esi, &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x110u);
+    t7 = (uint32_t)(uintptr_t)(gcPMsgDbg_ScanMessageCB(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, af, cf, in_df, in_ebp, in_ebx, edi, edx, esi, of, pf, sf, zf, in_ebx, edi, esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
     t8 = (*out_edx);
     t9 = (script_preprocess_file_noop_helper(), 0u);
     *out_ebx = in_ebx;
@@ -92,7 +91,7 @@ E_10064c73:
 L_10064c95: ;
 E_10064c95:
     *out_eax = 0u;
-    xi_st32(pnx_sp0 + (272), xi_ld32(pnx_sp0 + (-272)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x110u);
     t10 = (script_preprocess_file_noop_helper(), 0u);
     *out_ebx = in_ebx;
     *out_esi = in_esi;

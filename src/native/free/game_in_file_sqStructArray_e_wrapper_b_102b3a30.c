@@ -3,8 +3,9 @@
 #include "game_in_file_sqStructArray_e_wrapper_b_102b3a30.h"
 #include "game_in_file_sqStructArray_e_102b3b20.h"
 
-void game_in_file_sqStructArray_e_wrapper_b(uint32_t *param_1, uint32_t *param_2, uint32_t in_eax, uint32_t in_edi, uint32_t *out_ecx, uint32_t *out_edx)
+void game_in_file_sqStructArray_e_wrapper_b(uint32_t *param_1, uint32_t *param_2, uint32_t in_eax, uint32_t in_edi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
@@ -12,7 +13,7 @@ void game_in_file_sqStructArray_e_wrapper_b(uint32_t *param_1, uint32_t *param_2
     uint32_t uVar2;
     uint32_t puVar3;
     uint32_t puVar4;
-    game_in_file_sqStructArray_e(in_edi, in_eax, 0u, 0u, 0u, (*out_ecx), 0u, (*out_edx), 0u);
+    game_in_file_sqStructArray_e(in_edi, in_eax, 0u, 0u, 0u, in_edi, (*out_edx), 0u, (pnx_esp - 0xcu));
     uVar1 = (uint32_t)(uintptr_t)((int32_t)(*(uint32_t *)((char *)(param_2) + 32u)) * (int32_t)(*(uint32_t *)((char *)(param_2) + 20u)));
     puVar3 = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_2) + 36u)));
     puVar4 = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 36u)));

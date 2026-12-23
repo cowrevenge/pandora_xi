@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t MainFlow_fn_100149b0(struct MainFlow *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx);
+uint32_t MainFlow_fn_100149b0(struct MainFlow *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx);

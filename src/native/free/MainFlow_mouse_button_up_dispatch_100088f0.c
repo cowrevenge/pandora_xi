@@ -8,13 +8,11 @@
 #include "CTkMouse_OnRButtonUp_10124ab0.h"
 #include "CTkMouse_fn_101249e0_101249e0.h"
 
-void MainFlow_mouse_button_up_dispatch(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+void MainFlow_mouse_button_up_dispatch(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
@@ -51,9 +49,9 @@ L_1000890e: ;
         {
             eax = eax - 1u;
             *out_edx = edx;
-            xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-            (CTkMouse_CTkMouse_OnMButtonDown(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x104e1d4cu))), eax, (XI_GLOBAL(uint32_t, 0x104e1d4cu)), edx, esi), 0u);
-            t1 = machine_edx;
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+            (CTkMouse_CTkMouse_OnMButtonDown(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x104e1d4cu))), eax, esi, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t1 = (*out_edx);
             edx = t1;
         }
 L_1000895e: ;
@@ -75,9 +73,9 @@ L_10008963: ;
         {
             eax = eax - 1u;
             *out_edx = edx;
-            xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+            pnx_esp = pnx_sp0_src - 0x10u;
             (CTkMouse_OnMButtonUp(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x104e1d4cu)))), 0u);
-            t5 = machine_edx;
+            t5 = (*out_edx);
             edx = t5;
         }
 L_100089ae: ;
@@ -99,9 +97,9 @@ L_1000892d: ;
     eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10455c3au));
     ecx = (XI_GLOBAL(uint32_t, 0x104e1d4cu));
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    (CTkMouse_CTkMouse_OnLButtonDown(XI_CAST(struct CTkMouse *, ecx), ecx, edx, &pnx_callee_ecx, &pnx_callee_edx), 0u);
-    t2 = machine_edx;
+    pnx_esp = pnx_sp0_src - 0x10u;
+    (CTkMouse_CTkMouse_OnLButtonDown(XI_CAST(struct CTkMouse *, ecx), (pnx_esp - 0x4u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t2 = (*out_edx);
     edx = t2;
     goto L_1000895e;
 L_10008943: ;
@@ -114,16 +112,16 @@ L_10008943: ;
     eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10455c3au));
     ecx = (XI_GLOBAL(uint32_t, 0x104e1d4cu));
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    (CTkMouse_CTkMouse_OnLButtonDown(XI_CAST(struct CTkMouse *, ecx), ecx, edx, &pnx_callee_ecx, &pnx_callee_edx), 0u);
-    t3 = machine_edx;
+    pnx_esp = pnx_sp0_src - 0x10u;
+    (CTkMouse_CTkMouse_OnLButtonDown(XI_CAST(struct CTkMouse *, ecx), (pnx_esp - 0x4u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t3 = (*out_edx);
     edx = t3;
     goto L_1000895e;
 L_10008959: ;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    (CTkMouse_CTkMouse_OnRButtonDown(XI_CAST(struct CTkMouse *, ecx), ecx, edx, &pnx_callee_ecx, &pnx_callee_edx), 0u);
-    t4 = machine_edx;
+    pnx_esp = pnx_sp0_src - 0x10u;
+    (CTkMouse_CTkMouse_OnRButtonDown(XI_CAST(struct CTkMouse *, ecx), (pnx_esp - 0x4u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t4 = (*out_edx);
     edx = t4;
     goto L_1000895e;
 L_1000897d: ;
@@ -136,9 +134,9 @@ L_1000897d: ;
     eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10455c3au));
     ecx = (XI_GLOBAL(uint32_t, 0x104e1d4cu));
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+    pnx_esp = pnx_sp0_src - 0x10u;
     (CTkMouse_fn_101249e0(XI_CAST(uint32_t *, ecx)), 0u);
-    t6 = machine_edx;
+    t6 = (*out_edx);
     edx = t6;
     goto L_100089ae;
 L_10008993: ;
@@ -151,16 +149,16 @@ L_10008993: ;
     eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10455c3au));
     ecx = (XI_GLOBAL(uint32_t, 0x104e1d4cu));
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+    pnx_esp = pnx_sp0_src - 0x10u;
     (CTkMouse_fn_101249e0(XI_CAST(uint32_t *, ecx)), 0u);
-    t7 = machine_edx;
+    t7 = (*out_edx);
     edx = t7;
     goto L_100089ae;
 L_100089a9: ;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+    pnx_esp = pnx_sp0_src - 0x10u;
     (CTkMouse_OnRButtonUp(XI_CAST(uint32_t *, ecx)), 0u);
-    t8 = machine_edx;
+    t8 = (*out_edx);
     edx = t8;
     goto L_100089ae;
 }

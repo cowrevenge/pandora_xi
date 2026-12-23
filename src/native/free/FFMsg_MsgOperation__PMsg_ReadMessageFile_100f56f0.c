@@ -3,13 +3,12 @@
 #include "FFMsg_MsgOperation__PMsg_ReadMessageFile_100f56f0.h"
 #include "FFMsg_MsgOperation_fileRead_100f40c0.h"
 
-void FFMsg_MsgOperation__PMsg_ReadMessageFile(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_sf, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void FFMsg_MsgOperation__PMsg_ReadMessageFile(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_sf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[80];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 40;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x8u;
 uint32_t eax;
     uint32_t edx;
     uint32_t t1;
@@ -36,14 +35,14 @@ E_100f56f0:
     {
 E_100f56fe:
         *out_eax = arg1 + 0xc48u;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        t1 = pnx_gcall(0x1030ff10u, 0x0u, 0u, 0u, 0u, 4u, 7u, (uint32_t)(uintptr_t)(arg1 + 0xc48u), 0x200u, 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+        t1 = pnx_gcall_at(pnx_esp, 0x1030ff10u, 0x0u, 0u, 0u, 0u, 4u, 7u, (uint32_t)(uintptr_t)(arg1 + 0xc48u), 0x200u, 0u);
         eax = t1;
 E_100f5713:
         t2 = xi_ld32(XI_PTR(unsigned char *, arg1) + (160));
         *out_edx = t2;
-        xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-24)));
-        pnx_gcall(0x10310422u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t2), (uint32_t)(uintptr_t)(arg1 + 0xe48u));
+        pnx_esp = pnx_sp0_src - 0x18u;
+        pnx_gcall_at(pnx_esp, 0x10310422u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t2), (uint32_t)(uintptr_t)(arg1 + 0xe48u));
         t3 = (*out_edx);
         edx = t3;
 E_100f5726: ;
@@ -51,8 +50,8 @@ E_100f5726: ;
 E_100f5729:
     *out_eax = arg1 + 8u;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-8)));
-    t4 = FFMsg_MsgOperation_fileRead(0u, XI_CAST(unsigned char *, arg1), arg2, arg1 + 8u, edx, in_esi, in_sf, in_esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    pnx_esp = pnx_sp0_src - 0x8u;
+    t4 = FFMsg_MsgOperation_fileRead(0u, XI_CAST(unsigned char *, arg1), arg2, arg1 + 8u, edx, in_esi, in_sf, in_esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t5 = (*out_edx);
     eax = t4;
     edx = t5;

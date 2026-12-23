@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t YkWndItemSubB_on_key_cancel_close(uint32_t param, uint32_t ecx, uint32_t in_eax, uint32_t *out_edx);
+uint32_t YkWndItemSubB_on_key_cancel_close(uint32_t param, uint32_t ecx, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_edx);

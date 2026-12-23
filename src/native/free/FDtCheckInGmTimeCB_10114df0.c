@@ -5,12 +5,10 @@
 #include "sqLocalTime_101c8d10.h"
 #include "xiGetTime_100dbe10.h"
 
-void FDtCheckInGmTimeCB(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t in_eax, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
+void FDtCheckInGmTimeCB(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t eax;
     uint32_t edx;
     uint32_t t1;
@@ -34,11 +32,11 @@ uint32_t eax;
     }
 E_10114df0:
     *out_edx = in_edx;
-    t1 = (uint32_t)(uintptr_t)(xiGetTime(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edx, edx, (uint32_t *)(uintptr_t)(out_edx)));
+    t1 = (uint32_t)(uintptr_t)(xiGetTime(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     *out_edx = t3;
-    t4 = (sqLocalTime(t1, 0u, edx, t1, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t4 = (sqLocalTime(t1, 0u, (pnx_esp - 0x8u), t1, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t5 = (*out_edx);
     if (t4 == 0u)
     {
@@ -60,16 +58,16 @@ E_10114e02:
     edx = t7;
 E_10114e12:
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t8 = GNString__copyData(XI_CAST(unsigned char *, arg4), 0x10354010u, 0u, eax, 0u, (*out_edx), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t8 = GNString__copyData(XI_CAST(unsigned char *, arg4), 0x10354010u, 0u, eax, 0u, (*out_edx), (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t9 = (*out_edx);
     *out_edx = t9;
     return;
 L_10114e21: ;
 E_10114e21:
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t10 = GNString__copyData(XI_CAST(unsigned char *, arg4), 0x10353b90u, 0u, eax, 0u, (*out_edx), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t10 = GNString__copyData(XI_CAST(unsigned char *, arg4), 0x10353b90u, 0u, eax, 0u, (*out_edx), (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t11 = (*out_edx);
     *out_edx = t11;
     return;

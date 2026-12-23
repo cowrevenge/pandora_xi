@@ -3,12 +3,10 @@
 #include "sjis_pair_is_legal_101532f0.h"
 #include "IsMbcLegal_101532b0.h"
 
-uint32_t sjis_pair_is_legal(uint32_t in_eax, uint32_t arg_0x4, uint32_t *out_edx)
+uint32_t sjis_pair_is_legal(uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 const uint32_t p = arg_0x4;
 
     uint32_t ecx = 0u;

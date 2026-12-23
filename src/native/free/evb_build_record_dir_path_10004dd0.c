@@ -2,16 +2,15 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "evb_build_record_dir_path_10004dd0.h"
 
-void evb_build_record_dir_path(uint32_t param)
+void evb_build_record_dir_path(uint32_t param, uint32_t pnx_sp0_src)
 {
-    unsigned char pnx_frame[332];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 292;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x104u;
 const unsigned char *buf = pnx_sp0 - (260);
     uint32_t obj = (XI_GLOBAL(uint32_t, 0x103d3cb8u));
     if (xi_ld32(XI_PTR(unsigned char *, obj) + (32)) == 1u)
     {
-        pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329118u)), 0x10u, 0u, 0u, 0u, 2u, 0x104u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(buf)));
+        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329118u)), 0x10u, 0u, 0u, 0u, 2u, 0x104u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(buf)));
     }
     else
     {

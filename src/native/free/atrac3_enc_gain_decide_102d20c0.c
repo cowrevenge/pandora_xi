@@ -2,11 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "atrac3_enc_gain_decide_102d20c0.h"
 
-uint32_t atrac3_enc_gain_decide(uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uint32_t atrac3_enc_gain_decide(uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-    unsigned char pnx_frame[136];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 96;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 double d10;
     double d11;
     double d12;
@@ -83,7 +81,7 @@ L_102d20e8: ;
         goto L_102d20e8;
     }
     ecx = ecx + 1u;
-    xi_stf32(XI_PTR(unsigned char *, ebx * 4u + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))), (float)((float)x0));
+    xi_stf32(XI_PTR(unsigned char *, ebx * 4u + (uint32_t)(pnx_sp0_src + (uint32_t)(-32))), (float)((float)x0));
     if ((int32_t)(ebx + 1u) < 8)
     {
         ebx = ebx + 1u;
@@ -138,7 +136,7 @@ L_102d2141: ;
     loc_30_f = (double)(float)d6;
     loc_2c = t7;
 L_102d218b: ;
-    d8 = (double)xi_ldf32(XI_PTR(unsigned char *, esi + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-35))));
+    d8 = (double)xi_ldf32(XI_PTR(unsigned char *, esi + (uint32_t)(pnx_sp0_src + (uint32_t)(-35))));
     arg_0x4 = xi_as_u32((float)((float)d8));
     if (d8 < x0) goto L_102d2260;
     eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d8, x0, (*pnx_top), 1u, in_fswx);

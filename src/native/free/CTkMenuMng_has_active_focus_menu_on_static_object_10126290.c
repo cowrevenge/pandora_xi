@@ -3,7 +3,7 @@
 #include "CTkMenuMng_has_active_focus_menu_on_static_object_10126290.h"
 #include "CTkMenuMng_HaveActiveWindow_1015edb0.h"
 
-void CTkMenuMng_has_active_focus_menu_on_static_object(uint32_t in_eax, uint32_t in_edx)
+void CTkMenuMng_has_active_focus_menu_on_static_object(uint32_t in_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control

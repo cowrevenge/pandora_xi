@@ -3,11 +3,10 @@
 #include "XiDoorActor_SetDoorMatrix_shared_step_10171130.h"
 #include "VCalibrate2_es_anmo_inner_step_b_shared_step_10171440.h"
 
-void XiDoorActor_SetDoorMatrix_shared_step(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+void XiDoorActor_SetDoorMatrix_shared_step(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t cf;
     double d17;
     double d18;
@@ -178,14 +177,14 @@ uint32_t cf;
                 t53 = xi_ld32(XI_PTR(unsigned char *, ebx) + (88));
                 t54 = xi_ld32(XI_PTR(unsigned char *, ebx) + (84));
                 t55 = xi_ld32(XI_PTR(unsigned char *, ebx) + (76));
-                xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-                VCalibrate2_es_anmo_inner_step_b_shared_step(edi + 0x13cu, arg2, t55, t54, t53, pnx_st, pnx_top, 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+                VCalibrate2_es_anmo_inner_step_b_shared_step(edi + 0x13cu, arg2, t55, t54, t53, t53, pnx_st, pnx_top, 0u);
                 d56 = xi_fpop(pnx_st, pnx_top);
                 t57 = xi_ld32(XI_PTR(unsigned char *, ebx) + (88));
                 t58 = xi_ld32(XI_PTR(unsigned char *, ebx) + (84));
                 t59 = xi_ld32(XI_PTR(unsigned char *, ebx) + (72));
-                xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-32)));
-                VCalibrate2_es_anmo_inner_step_b_shared_step(edi + 0x148u, arg2, t59, t58, t57, pnx_st, pnx_top, 0u);
+                pnx_esp = pnx_sp0_src - 0xcu;
+                VCalibrate2_es_anmo_inner_step_b_shared_step(edi + 0x148u, arg2, t59, t58, t57, t57, pnx_st, pnx_top, 0u);
                 d60 = xi_fpop(pnx_st, pnx_top);
             }
         }

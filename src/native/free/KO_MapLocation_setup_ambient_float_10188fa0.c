@@ -4,11 +4,10 @@
 #include "Env_GetAmbientColorPtr_10186fa0.h"
 #include "GammaRamp_GetChannelSamples_10017100.h"
 
-void KO_MapLocation_setup_ambient_float(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx)
+void KO_MapLocation_setup_ambient_float(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_fswx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx)
 {
-    unsigned char pnx_frame[116];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 76;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x2cu;
 double d10;
     double d2;
     double d6;
@@ -67,11 +66,11 @@ E_10188fcc:
 L_10188ff1: ;
 E_10188ff1:
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x24u);
-    xi_st32(pnx_sp0 + (-48), xi_ld32(pnx_sp0 + (-32)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
     t1 = (uint32_t)(uintptr_t)((Env_GetAmbientColorPtr((uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax)), 0u));
     eax = t1;
 E_10188ff6:
-    xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-32), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, eax) + (0))));
+    xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-32), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, eax) + (0))));
     d2 = (double)(float)(double)xi_ldf32(XI_PTR(unsigned char *, eax) + (8));
     xi_stf32(pnx_sp0 + (-24), (float)((float)d2));
     t3 = xi_ld32(XI_PTR(unsigned char *, eax) + (4));
@@ -101,13 +100,13 @@ E_10189041:
                 if (x0 < (double)(XI_GLOBAL(float, 0x10329a34u)))
                 {
 E_10189052:
-                    xi_st32(pnx_sp0 + (-36), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))));
-                    xi_st32(pnx_sp0 + (-40), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))));
-                    xi_st32(pnx_sp0 + (-44), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
+                    xi_st32(pnx_sp0 + (-36), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))));
+                    xi_st32(pnx_sp0 + (-40), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-12))));
+                    xi_st32(pnx_sp0 + (-44), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
                     *out_eax = (XI_GLOBAL(uint32_t, 0x1045666cu));
                     t4 = (XI_GLOBAL(uint32_t, 0x1045666cu));
-                    xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
-                    t5 = GammaRamp_GetChannelSamples(XI_CAST(unsigned char *, t4 + 0x1f4u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), pnx_st, pnx_top, 0u);
+                pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
+                    t5 = GammaRamp_GetChannelSamples(XI_CAST(unsigned char *, t4 + 0x1f4u), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), pnx_st, pnx_top, 0u);
                     eax = t5;
 E_10189073:
                     d6 = xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-16)) * (double)xi_ldf32(pnx_sp0 + (-32)));

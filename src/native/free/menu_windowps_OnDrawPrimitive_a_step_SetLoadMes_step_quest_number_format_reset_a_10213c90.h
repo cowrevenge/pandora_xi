@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_quest_number_format_reset_a(unsigned char *self, uint32_t in_ebx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx);
+uint32_t menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_quest_number_format_reset_a(unsigned char *self, uint32_t in_ebx, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx);

@@ -4,11 +4,10 @@
 #include "FsTextInput_convertToString_101b7280.h"
 #include "XiTextInputManager_copyString_101c6960.h"
 
-uint32_t XiTextInputContext_getString(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t XiTextInputContext_getString(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 unsigned af;
     unsigned cf;
     uint32_t eax;
@@ -32,8 +31,8 @@ unsigned af;
     else
     {
         t1 = xi_ld32(self + (920)) + 1u;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-        (XiTextInputManager_copyString(XI_CAST(unsigned char *, xi_ld32(self + (1696))), (uint32_t)(uintptr_t)(self + 0x12u), t1, edi, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+        (XiTextInputManager_copyString(XI_CAST(unsigned char *, xi_ld32(self + (1696))), (uint32_t)(uintptr_t)(self + 0x12u), t1, edi, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t2 = xi_ld32(self + (920)) + 1u;
     edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x12u);
         eax = 0u;
@@ -48,7 +47,7 @@ unsigned af;
         t3 = ~ecx - 1u;
         *out_eax = eax;
         *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1d5u);
-    t4 = (uint32_t)(uintptr_t)((FsTextInput_convertToString(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10662d40u))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x12u), t3, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1d5u), t2, 0u, 0u, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t4 = (uint32_t)(uintptr_t)((FsTextInput_convertToString(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10662d40u))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x12u), t3, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1d5u), t2, 0u, 0u, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_edx)), 0u));
         t5 = (*out_edx);
         xi_st32(self + (924), (uint32_t)(t4));
         eax = t4;

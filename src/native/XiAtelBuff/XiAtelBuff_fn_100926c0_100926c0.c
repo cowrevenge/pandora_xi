@@ -2,11 +2,10 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiAtelBuff_fn_100926c0_100926c0.h"
 
-void XiAtelBuff_fn_100926c0(uint32_t pnx_entry, struct XiAtelBuff *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_esi)
+void XiAtelBuff_fn_100926c0(uint32_t pnx_entry, struct XiAtelBuff *self, uint32_t in_eax, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[76];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 36;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
 uint32_t eax;
     uint32_t ecx;
     uint32_t t1;
@@ -14,10 +13,10 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x100926cfu: in_eax = machine_eax; ecx = in_ecx; self = XI_CAST(struct XiAtelBuff *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100926cf;
-    case 0x100926d9u: eax = machine_eax; ecx = in_ecx; self = XI_CAST(struct XiAtelBuff *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100926d9;
-    case 0x100926eau: eax = machine_eax; ecx = in_ecx; self = XI_CAST(struct XiAtelBuff *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100926ea;
-    case 0x1009270eu: eax = machine_eax; ecx = in_ecx; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1009270e;
+    case 0x100926cfu: in_eax = (*out_eax); ecx = (*out_ecx); self = XI_CAST(struct XiAtelBuff *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100926cf;
+    case 0x100926d9u: eax = (*out_eax); ecx = (*out_ecx); self = XI_CAST(struct XiAtelBuff *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100926d9;
+    case 0x100926eau: eax = (*out_eax); ecx = (*out_ecx); self = XI_CAST(struct XiAtelBuff *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100926ea;
+    case 0x1009270eu: eax = (*out_eax); ecx = (*out_ecx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1009270e;
     default: break;
     }
 E_100926c0:
@@ -38,8 +37,8 @@ E_100926cf:
 E_100926d9:
             *out_eax = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
             t1 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
-            xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-            t2 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (24))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 1u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
+            t2 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (24))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 1u);
             self->field_0xd0 = (uint32_t)(0u);
 ;
             eax = t2;

@@ -3,8 +3,9 @@
 #include "EndOfStreamTimer_1025f380.h"
 #include "CBaseRenderer_TimerCallback_1025f390.h"
 
-void EndOfStreamTimer(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void EndOfStreamTimer(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -12,7 +13,7 @@ void EndOfStreamTimer(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (CBaseRenderer_TimerCallback(XI_CAST(unsigned char *, (*out_ecx)), 0u, (*out_edx), 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    (CBaseRenderer_TimerCallback(XI_CAST(unsigned char *, (*out_ecx)), 0u, (*out_edx), 0u, 0u, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       return;
 /* COW_LIFTED END */
 }

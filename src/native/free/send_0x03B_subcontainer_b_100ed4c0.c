@@ -2,18 +2,17 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "send_0x03B_subcontainer_b_100ed4c0.h"
 
-uint32_t send_0x03B_subcontainer_b(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t *out_eax)
+uint32_t send_0x03B_subcontainer_b(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t pnx_sp0_src, uint32_t *out_eax)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
     t1 = (uint8_t)arg2 << 8u | (uint8_t)arg3 + 1u;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t2 = pnx_gcall(0x100fc3c0u, 0x0u, 0u, 0u, 0u, 3u, 0x3bu, (uint32_t)(uintptr_t)(t1), (uint32_t)(uintptr_t)(t1));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t2 = pnx_gcall_at(pnx_esp, 0x100fc3c0u, 0x0u, 0u, 0u, 0u, 3u, 0x3bu, (uint32_t)(uintptr_t)(t1), (uint32_t)(uintptr_t)(t1));
     if (t2 != 0u)
     {
         eax = t2;
@@ -31,8 +30,8 @@ L_100ed4ec: ;
     xi_st32(XI_PTR(unsigned char *, eax) + (24), (uint32_t)(0x12u));
     xi_st8(XI_PTR(unsigned char *, eax) + (28), (uint8_t)(0u));
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t3 = pnx_gcall(0x100fc4d0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(eax), 0x20u, 0u);
+    pnx_esp = pnx_sp0_src - 0x4u;
+    t3 = pnx_gcall_at(pnx_esp, 0x100fc4d0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(eax), 0x20u, 0u);
     return (t3 & 0xffffff00u) | 1u;
     return eax;
 }

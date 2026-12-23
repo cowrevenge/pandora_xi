@@ -4,11 +4,10 @@
 #include "CTkInspect_fn_100eb490_100eb490.h"
 #include "YkFurniture_CanBePut_101cebf0.h"
 
-uint32_t YkFurniture_HasPlant(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t YkFurniture_HasPlant(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[88];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 48;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x10u;
 uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
@@ -47,7 +46,7 @@ E_101ce170:
     *out_eax = t1;
     *out_ecx = t2;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
     t3 = CTkInspect_fn_100eb490(t2, t1, (uint32_t *)(uintptr_t)(out_edx));
     t4 = (*out_ecx);
     t5 = (*out_edx);
@@ -67,7 +66,7 @@ E_101ce191:
 E_101ce193:
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
     t6 = (uint32_t)(uintptr_t)(YkFurniture_CanBePut((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self))));
     t7 = (*out_edx);
     if ((uint8_t)t6 == 0u)
@@ -98,7 +97,7 @@ E_101ce1b1:
                 *out_eax = eax;
                 *out_ecx = t9;
                 *out_edx = t8;
-                xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
+                pnx_esp = pnx_sp0_src - 0x10u;
                 t10 = CTkInspect_fn_100eb490(t9, t8, (uint32_t *)(uintptr_t)(out_edx));
                 t11 = (*out_ecx);
                 t12 = (*out_edx);

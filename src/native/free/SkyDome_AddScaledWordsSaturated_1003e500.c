@@ -3,11 +3,10 @@
 #include "SkyDome_AddScaledWordsSaturated_1003e500.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
-void SkyDome_AddScaledWordsSaturated(unsigned char *self, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+void SkyDome_AddScaledWordsSaturated(unsigned char *self, uint32_t pnx_sp0_src, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 double d14;
     double d18;
     double d4;
@@ -43,7 +42,7 @@ double d14;
     *out_ecx = t1;
     d5 = xi_fr(pnx_fcw, (double)(int32_t)arg_0x4 * d4);
     xi_fpush(pnx_st, pnx_top, d5);
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t6 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
     t7 = (*out_ecx);
     t8 = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, t3) + (4));

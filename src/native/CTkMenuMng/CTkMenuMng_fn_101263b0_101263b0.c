@@ -4,12 +4,10 @@
 #include "Allocator_Generic_10311bfb.h"
 #include "NetCellFont_Init_10126300.h"
 
-uint32_t CTkMenuMng_fn_101263b0(struct CTkMenuMng *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t CTkMenuMng_fn_101263b0(struct CTkMenuMng *self, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t edx;
     uint32_t t1;
@@ -44,9 +42,9 @@ L_101263cf: ;
     *out_edx = edx;
     return eax;
 L_101263ea: ;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t4 = Allocator_Generic(0x18u, in_eax, in_edx, &pnx_callee_edx);
-    t5 = machine_edx;
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t4 = Allocator_Generic(0x18u, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+    t5 = (*out_edx);
     if (t4 == 0u)
     {
         edx = t5;
@@ -56,9 +54,9 @@ L_101263ea: ;
     edx = t5;
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t6 = (NetCellFont_Init(XI_CAST(uint32_t *, eax)), 0u);
-    t7 = machine_edx;
+    t7 = (*out_edx);
     if (t6 != 0u)
     {
         eax = t6;

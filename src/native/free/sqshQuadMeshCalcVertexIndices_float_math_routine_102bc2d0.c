@@ -2,11 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqshQuadMeshCalcVertexIndices_float_math_routine_102bc2d0.h"
 
-void sqshQuadMeshCalcVertexIndices_float_math_routine(uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, float arg_0x4, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+void sqshQuadMeshCalcVertexIndices_float_math_routine(uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, float arg_0x4, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-    unsigned char pnx_frame[116];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 76;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 double d1;
     double d2;
     double d4;
@@ -49,18 +47,18 @@ double d1;
 L_102bc319: ;
     d5 = xi_fr(pnx_fcw, (double)arg_0x4 + (double)(int32_t)arg_0x8);
     t6 = arg_0x8;
-    xi_stf32(XI_PTR(unsigned char *, edi + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))), (float)((float)d5));
-    xi_stf32(XI_PTR(unsigned char *, edi + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24))), (float)((float)xi_fr(pnx_fcw, x0 + (double)(int32_t)t6)));
+    xi_stf32(XI_PTR(unsigned char *, edi + (uint32_t)(pnx_sp0_src + (uint32_t)(-12))), (float)((float)d5));
+    xi_stf32(XI_PTR(unsigned char *, edi + (uint32_t)(pnx_sp0_src + (uint32_t)(-24))), (float)((float)xi_fr(pnx_fcw, x0 + (double)(int32_t)t6)));
     if ((int32_t)edi < 0)
     {
         x1 = (double)(XI_GLOBAL(float, 0x103295d8u));
     }
     else
     {
-        ecx = edi + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12));
+        ecx = edi + (uint32_t)(pnx_sp0_src + (uint32_t)(-12));
         x1 = (double)(XI_GLOBAL(float, 0x103295d8u));
         eax = ebx;
-        edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24)) - ebx;
+        edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-24)) - ebx;
         esi = ebp + 1u;
 L_102bc348: ;
         d7 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, eax) + (0)) / xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, ecx) + (0)) + (double)xi_ldf32(XI_PTR(unsigned char *, eax + edx))));

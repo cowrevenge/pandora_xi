@@ -3,7 +3,7 @@
 #include "TextInputFiles_ClassifyVirtualKey_101b4270.h"
 #include "mouse_wheel_mode_is_camera_1025e070.h"
 
-void TextInputFiles_ClassifyVirtualKey(uint32_t param_1, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void TextInputFiles_ClassifyVirtualKey(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control

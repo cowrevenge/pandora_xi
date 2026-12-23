@@ -3,11 +3,10 @@
 #include "XiTextInputContext_getDisplayString_101c6020.h"
 #include "XiTextInputManager_copyDisplayString_101c69b0.h"
 
-uint32_t XiTextInputContext_getDisplayString(uint32_t pnx_entry, unsigned char *self, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_esi)
+uint32_t XiTextInputContext_getDisplayString(uint32_t pnx_entry, unsigned char *self, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[76];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 36;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
 uint32_t eax;
     uint32_t t1;
     ;
@@ -23,7 +22,7 @@ E_101c6020:
     {
 E_101c6033:
         *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x3a0u);
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
         t1 = (XiTextInputManager_copyDisplayString(XI_CAST(unsigned char *, xi_ld32(self + (1696))), 0u), 0u);
         eax = t1;
 E_101c6044:

@@ -6,12 +6,11 @@
 #include "CXiSchStatus_GetTargetAtelBuf_1018c8c0.h"
 #include "XiAtelBuff_SubLockStatus_100a4160.h"
 
-void XiControlActor_fn_100a91a0(uint32_t pnx_entry, struct XiControlActor *self, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void XiControlActor_fn_100a91a0(uint32_t pnx_entry, struct XiControlActor *self, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[80];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 40;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x8u;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -52,7 +51,7 @@ E_100a91a0:
 E_100a91ab:
         *out_eax = in_eax;
         *out_edx = in_edx;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
         t1 = CXiSchStatus_GetCasterAtelBuf(XI_CAST(unsigned char *, ecx), edx, (uint32_t *)(uintptr_t)(out_edx));
         t2 = (*out_edx);
         if (t1 == 0u)
@@ -65,7 +64,7 @@ E_100a91ab:
             edx = t2;
 E_100a91b4:
             *out_edx = edx;
-            xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
             (XiAtelBuff_SubLockStatus(XI_CAST(unsigned char *, eax), eax), 0u);
             t3 = (*out_edx);
             edx = t3;
@@ -91,8 +90,8 @@ E_100a91d1:
 E_100a91d5:
         *out_eax = eax;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        t4 = CXiSchStatus_GetTargetAtelBuf(0u, XI_CAST(unsigned char *, ecx), esi, eax, ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+        t4 = CXiSchStatus_GetTargetAtelBuf(0u, XI_CAST(unsigned char *, ecx), esi, eax, ecx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t5 = (*out_edx);
         if (t4 == 0u)
         {
@@ -104,7 +103,7 @@ E_100a91d5:
             edx = t5;
 E_100a91df:
             *out_edx = edx;
-            xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
             (XiAtelBuff_SubLockStatus(XI_CAST(unsigned char *, eax), eax), 0u);
             t6 = (*out_edx);
             edx = t6;
@@ -117,10 +116,10 @@ L_100a91e9: ;
 E_100a91e9:
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    pnx_esp = pnx_sp0_src - 0x8u;
     t7 = (ActorHandle_Destructor(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)(self) + 0x14u)), 0u);
     t8 = (*out_edx);
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
+    pnx_esp = pnx_sp0_src - 0x0u;
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = t8;

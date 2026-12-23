@@ -2,11 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsKeyboardConfigMenuInterface__getIcon_10196730.h"
 
-void FsKeyboardConfigMenuInterface__getIcon(uint32_t edi, uint32_t esi, uint32_t saved_edi, uint32_t saved_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_esi)
+void FsKeyboardConfigMenuInterface__getIcon(uint32_t edi, uint32_t esi, uint32_t saved_edi, uint32_t saved_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[80];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 40;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 const uint32_t count = arg_0x8;
 
     /* Original pushes before loading the table/key arguments. */
@@ -21,8 +19,8 @@ const uint32_t count = arg_0x8;
         return;
     }
 
-    uint32_t base = arg_0x4;     /* [esp+0xc] after two pushes == [(uint32_t)(uintptr_t)(pnx_sp0 + (4))] */
-    uint32_t key  = arg_0xc;    /* [esp+0x14] after two pushes == [(uint32_t)(uintptr_t)(pnx_sp0 + (12))] */
+    uint32_t base = arg_0x4;     /* [esp+0xc] after two pushes == [(uint32_t)(pnx_sp0_src + (uint32_t)(4))] */
+    uint32_t key  = arg_0xc;    /* [esp+0x14] after two pushes == [(uint32_t)(pnx_sp0_src + (uint32_t)(12))] */
 
     uint32_t eax = 0u;
     uint32_t ecx = base + 0xCu;
@@ -31,7 +29,7 @@ const uint32_t count = arg_0x8;
     {
         if (xi_ld32(XI_PTR(unsigned char *, ecx) + (0)) == key)
         {
-            const uint32_t value = arg_0x10; /* [esp+0x18] after two pushes == [(uint32_t)(uintptr_t)(pnx_sp0 + (16))] */
+            const uint32_t value = arg_0x10; /* [esp+0x18] after two pushes == [(uint32_t)(pnx_sp0_src + (uint32_t)(16))] */
             const uint32_t off = (uint32_t)(eax << 4);
             xi_st32(XI_PTR(unsigned char *, base + off + 8u), (uint32_t)(value));
 

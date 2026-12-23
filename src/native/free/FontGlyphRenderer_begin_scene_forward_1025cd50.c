@@ -3,11 +3,10 @@
 #include "FontGlyphRenderer_begin_scene_forward_1025cd50.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
-void FontGlyphRenderer_begin_scene_forward(unsigned char *self, uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void FontGlyphRenderer_begin_scene_forward(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t t1;
     uint32_t t2;
     uint32_t t3;
@@ -17,11 +16,11 @@ uint32_t t1;
     *out_edx = in_edx;
     t1 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (4))) + (0));
     t2 = xi_ld32(self + (4));
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t3 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (4))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t2));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t3 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (4))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t2));
     t4 = (*out_ecx);
     t5 = (*out_edx);
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
+    pnx_esp = pnx_sp0_src - 0x8u;
     *out_edx = t5;
     xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, (double)(int32_t)t3 * (double)xi_ldf32(self + (12))));
     free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx)); return;

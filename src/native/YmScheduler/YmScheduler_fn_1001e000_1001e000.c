@@ -5,12 +5,11 @@
 #include "TexObj_Release_100399d0.h"
 #include "YmScheduler_fn_1001e070_1001e070.h"
 
-void YmScheduler_fn_1001e000(struct YmScheduler *self, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
+void YmScheduler_fn_1001e000(struct YmScheduler *self, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
-    unsigned char pnx_frame[100];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 60;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x1cu;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -22,16 +21,16 @@ uint32_t eax;
     uint32_t t6;
 ;
     xi_st32(pnx_sp0 + (-20), (uint32_t)(in_esi));
-    xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
-    *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16));
+    xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
+    *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-16));
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (-32), xi_ld32(pnx_sp0 + (-20)));
-    t1 = (YmScheduler_fn_1001e070(XI_PTRP(struct YmScheduler *, self), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x20u);
+    t1 = (YmScheduler_fn_1001e070(XI_PTRP(struct YmScheduler *, self), (uint32_t)(pnx_sp0_src + (uint32_t)(-16))), 0u);
     t2 = (*out_edx);
     xi_st32(pnx_sp0 + (-24), (uint32_t)(uintptr_t)(self));
-    xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
+    xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
     *out_edx = t2;
-    t3 = (CMoBpRes_wraps_FindByName((XI_GLOBAL(uint32_t, 0x1047b970u)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t3 = (CMoBpRes_wraps_FindByName((XI_GLOBAL(uint32_t, 0x1047b970u)), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t4 = (*out_edx);
     if (t3 == 0u)
     {
@@ -51,8 +50,8 @@ uint32_t eax;
         {
             *out_eax = eax;
             *out_edx = edx;
-            xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-16)));
-            t5 = (TexObj_Release(XI_CAST(unsigned char *, eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            pnx_esp = pnx_sp0_src - 0x14u;
+            t5 = (TexObj_Release(XI_CAST(unsigned char *, eax), (pnx_esp - 0x4u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t6 = (*out_edx);
             eax = t5;
             edx = t6;

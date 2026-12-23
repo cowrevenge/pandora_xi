@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void ModelMinMax_in_file_mdl_inner_step(uint32_t arg1, uint32_t in_df);
+void ModelMinMax_in_file_mdl_inner_step(uint32_t arg1, uint32_t in_df, uint32_t pnx_sp0_src);

@@ -7,11 +7,10 @@
 #include "YkZip_Open_PUcii_10211830.h"
 #include "YkZip_ctor_alt_shared_step_102117b0.h"
 
-uint32_t YkZip_ctor_alt(uint32_t arg1, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t YkZip_ctor_alt(uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
@@ -32,8 +31,8 @@ uint32_t eax;
     uint32_t t8;
     uint32_t t9;
     t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (8));
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    (XiFileManager_fn_101c4d20(t1, 0u, eax, 0u, 0u, edi, 0u, 0u, 0u, 0u, 0u, t1, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    (XiFileManager_fn_101c4d20(t1, 0u, eax, 0u, 0u, edi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x10u), t1, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t2 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, arg1) + (4)) != 0u)
     {
@@ -51,8 +50,8 @@ L_10244895: ;
     else
     {
         ecx = xi_ld32(XI_PTR(unsigned char *, arg1) + (16));
-        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t3 = Allocator_Generic(eax, (*out_eax), edx, (uint32_t *)(uintptr_t)(out_edx));
+        pnx_esp = pnx_sp0_src - 0x4u;
+        t3 = Allocator_Generic(eax, (*out_eax), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
         t4 = (*out_ecx);
         t5 = (*out_edx);
         xi_st32(XI_PTR(unsigned char *, arg1) + (16), (uint32_t)(t3));
@@ -68,8 +67,8 @@ L_10244895: ;
         eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (12));
         *out_eax = eax;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
-        t6 = Mem_AllocDefault(0x18u, edx, edx, (uint32_t *)(uintptr_t)(out_edx));
+        pnx_esp = pnx_sp0_src - 0x4u;
+        t6 = Mem_AllocDefault(0x18u, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
         t7 = (*out_edx);
         if (t6 == 0u)
         {
@@ -86,7 +85,7 @@ L_10244895: ;
             xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(0x1033cb80u));
             *out_eax = t8;
             *out_edx = edx;
-            xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+            pnx_esp = pnx_sp0_src - 0x8u;
             t10 = (YkZip_ctor_alt_shared_step(XI_CAST(uint32_t *, edi), t9, t8, 0u), 0u);
             t11 = (*out_edx);
             eax = t10;
@@ -96,10 +95,10 @@ L_10244895: ;
     }
     t12 = xi_ld32(XI_PTR(unsigned char *, arg1) + (8));
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
-    t13 = (XiFileManager_fn_101c4d20(t12, 0u, eax, 0u, 0u, edi, 0u, 0u, 0u, 0u, 0u, t12, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    pnx_esp = pnx_sp0_src - 0x8u;
+    t13 = (XiFileManager_fn_101c4d20(t12, 0u, eax, 0u, 0u, edi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x10u), t12, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t14 = (*out_edx);
-    t15 = (YkZip_Open_PUcii(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (12))), 0u, 0u, 0u, edi, edx, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t15 = (YkZip_Open_PUcii(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (12))), 0u, 0u, 0u, edi, edx, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     return (t15 & 0xffffff00u) | 1u;
     return eax;
 }

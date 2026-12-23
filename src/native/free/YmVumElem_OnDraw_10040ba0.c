@@ -5,16 +5,15 @@
 #include "CMoDistModelElem_DrawBatches_10040220.h"
 #include "CMoElemFamily_SharedEarlyExit_10040c20.h"
 
-void YmVumElem_OnDraw(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void YmVumElem_OnDraw(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[76];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 36;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
 double d3;
     uint32_t eax;
     uint32_t ecx;
@@ -70,8 +69,8 @@ E_10040bbd:
     ecx = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, eax) + (222)));
 E_10040bc7:
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = CMoD3bElem_wraps_GetGlobalByte(eax, (*out_ecx), (*out_edx), (*out_edx), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
+    t1 = CMoD3bElem_wraps_GetGlobalByte(eax, (*out_edx), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_edx);
     d3 = xi_fpop(pnx_st, pnx_top);
     if (d3 == (double)(XI_GLOBAL(float, 0x103295d8u)))
@@ -87,10 +86,10 @@ E_10040bd9:
     if (xi_ld8(self + (377)) == 0u) goto L_10040beb;
     eax = (eax & 0xffffff00u) | xi_ld8(self + (377));
 E_10040be3:
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
+    pnx_esp = pnx_sp0_src - 0x0u;
     *out_esi = in_esi;
     *out_edx = edx;
-    CMoElemFamily_SharedEarlyExit((unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, in_ebp, in_ebx, in_edi, edx, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)); return;
+    CMoElemFamily_SharedEarlyExit((unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, in_ebp, in_ebx, in_edi, edx, 0u, 0u, pnx_esp, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)); return;
 L_10040beb: ;
 E_10040beb:
     if (xi_ld32(self + (260)) == 0u) goto L_10040c06;
@@ -98,8 +97,8 @@ E_10040beb:
 E_10040bf5:
     *out_edx = edx;
     t4 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t5 = (uint32_t)(uintptr_t)((CMoDistModelElem_DrawBatches(0u, XI_CAST(unsigned char *, t4), 0x1047bc0cu, (uint32_t)(uintptr_t)(self), in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_ebp, in_ebx, in_edi, in_esi, 0x1047bc0cu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
+    t5 = (uint32_t)(uintptr_t)((CMoDistModelElem_DrawBatches(0u, XI_CAST(unsigned char *, t4), 0x1047bc0cu, (uint32_t)(uintptr_t)(self), in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0xcu), 0x1047bc0cu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
     t6 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t6;
@@ -107,8 +106,8 @@ E_10040bf5:
 L_10040c06: ;
 E_10040c06:
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t7 = (uint32_t)(uintptr_t)((CMoDistModelElem_DrawBatches(0u, XI_CAST(unsigned char *, 0u), 0x1047bc0cu, (uint32_t)(uintptr_t)(self), in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_ebp, in_ebx, in_edi, in_esi, 0x1047bc0cu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
+    t7 = (uint32_t)(uintptr_t)((CMoDistModelElem_DrawBatches(0u, XI_CAST(unsigned char *, 0u), 0x1047bc0cu, (uint32_t)(uintptr_t)(self), in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0xcu), 0x1047bc0cu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
     t8 = (*out_edx);
     eax = t7;
     edx = t8;

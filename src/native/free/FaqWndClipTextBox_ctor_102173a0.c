@@ -2,11 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FaqWndClipTextBox_ctor_102173a0.h"
 
-uint32_t FaqWndClipTextBox_ctor(uint32_t arg2, uint32_t in_edx, uint32_t arg_0x4, uint32_t arg_0x5)
+uint32_t FaqWndClipTextBox_ctor(uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x5)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -14,7 +12,7 @@ uint32_t eax;
     uint32_t t2;
     t1 = arg_0x4;
     t2 = xi_ld8(XI_PTR(unsigned char *, arg_0x4) + (1));
-    xi_st8(XI_PTRP(unsigned char *, pnx_sp0) + (4), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, t1) + (0))));
+    xi_st8(XI_PTR(unsigned char *, pnx_sp0_src) + (4), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, t1) + (0))));
     arg_0x5 = (uint32_t)((uint8_t)t2);
     if (xi_ld8(XI_PTR(unsigned char *, arg2) + (0)) == 0u)
     {

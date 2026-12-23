@@ -2,11 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmKeyFrame_YmKeyFrame_set_key_100545a0.h"
 
-uint32_t YmKeyFrame_YmKeyFrame_set_key(uint32_t pnx_entry, struct YmKeyFrame *self, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_esi, uint32_t in_fswx, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t YmKeyFrame_YmKeyFrame_set_key(uint32_t pnx_entry, struct YmKeyFrame *self, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[76];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 36;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 double d1;
     double d10;
     double d2;

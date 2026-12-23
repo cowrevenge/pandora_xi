@@ -2,11 +2,10 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "item_info_format_imbue_puzzle_line_inner_step_a_shared_step_100fe230.h"
 
-uint32_t item_info_format_imbue_puzzle_line_inner_step_a_shared_step(uint32_t pnx_entry, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t item_info_format_imbue_puzzle_line_inner_step_a_shared_step(uint32_t pnx_entry, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[96];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 56;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x18u;
 uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
@@ -101,8 +100,8 @@ E_100fe291:
 E_100fe2b2:
     *out_eax = loc_4;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-24)));
-    t5 = pnx_gcall((uint32_t)(uintptr_t)(arg6), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(loc_4));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
+    t5 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(arg6), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(loc_4));
     t6 = (*out_ecx);
     t7 = (*out_edx);
     xi_st8(XI_PTR(unsigned char *, edi) + (0), (uint8_t)((uint8_t)t5));

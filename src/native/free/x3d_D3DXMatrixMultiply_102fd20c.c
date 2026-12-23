@@ -3,15 +3,13 @@
 #include "x3d_D3DXMatrixMultiply_102fd20c.h"
 #include "pnx_simd.h"
 
-void x3d_D3DXMatrixMultiply(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t in_ebp, uint32_t *out_edx)
+void x3d_D3DXMatrixMultiply(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t in_ebp, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint64_t pnx_mm[8];
     PnxXmm pnx_xmm[8];
     memset(pnx_mm, 0, sizeof pnx_mm);
     memset(pnx_xmm, 0, sizeof pnx_xmm);
-    unsigned char pnx_frame[144];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 104;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 const unsigned char *sp1 = pnx_sp0 + (-72);
 ;
     { /* femms  */  }
@@ -24,42 +22,42 @@ const unsigned char *sp1 = pnx_sp0 + (-72);
     { /* punpckldq mm0, mm1 */ pnx_mm[0] = mmx_punpckldq(pnx_mm[0], pnx_mm[1]); }
     { /* punpckhdq mm2, mm1 */ pnx_mm[2] = mmx_punpckhdq(pnx_mm[2], pnx_mm[1]); }
     { /* movq mm5, mm3 */ pnx_mm[5] = pnx_mm[3]; }
-    { /* movq qword ptr [esp], mm0 */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (-72)); xi_st64(XI_PTR(unsigned char *, A) + (0), (uint64_t)(pnx_mm[0])); }
-    { /* movq qword ptr [esp + 0x10], mm2 */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (-56)); xi_st64(XI_PTR(unsigned char *, A) + (0), (uint64_t)(pnx_mm[2])); }
+    { /* movq qword ptr [esp], mm0 */ uint32_t A = (uint32_t)(pnx_sp0_src + (uint32_t)(-72)); xi_st64(XI_PTR(unsigned char *, A) + (0), (uint64_t)(pnx_mm[0])); }
+    { /* movq qword ptr [esp + 0x10], mm2 */ uint32_t A = (uint32_t)(pnx_sp0_src + (uint32_t)(-56)); xi_st64(XI_PTR(unsigned char *, A) + (0), (uint64_t)(pnx_mm[2])); }
     { /* movq mm6, qword ptr [edx + 8] */ uint32_t A = arg3 + 8u; pnx_mm[6] = pnx_ld64(A); }
     { /* punpckldq mm3, mm4 */ pnx_mm[3] = mmx_punpckldq(pnx_mm[3], pnx_mm[4]); }
     { /* movq mm7, qword ptr [edx + 0x18] */ uint32_t A = arg3 + 0x18u; pnx_mm[7] = pnx_ld64(A); }
     { /* movq mm0, qword ptr [edx + 0x20] */ uint32_t A = arg3 + 0x20u; pnx_mm[0] = pnx_ld64(A); }
     { /* punpckhdq mm5, mm4 */ pnx_mm[5] = mmx_punpckhdq(pnx_mm[5], pnx_mm[4]); }
     { /* movq mm1, mm6 */ pnx_mm[1] = pnx_mm[6]; }
-    { /* movq qword ptr [esp + 0x28], mm3 */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (-32)); xi_st64(XI_PTR(unsigned char *, A) + (0), (uint64_t)(pnx_mm[3])); }
-    { /* movq qword ptr [esp + 0x38], mm5 */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (-16)); xi_st64(XI_PTR(unsigned char *, A) + (0), (uint64_t)(pnx_mm[5])); }
+    { /* movq qword ptr [esp + 0x28], mm3 */ uint32_t A = (uint32_t)(pnx_sp0_src + (uint32_t)(-32)); xi_st64(XI_PTR(unsigned char *, A) + (0), (uint64_t)(pnx_mm[3])); }
+    { /* movq qword ptr [esp + 0x38], mm5 */ uint32_t A = (uint32_t)(pnx_sp0_src + (uint32_t)(-16)); xi_st64(XI_PTR(unsigned char *, A) + (0), (uint64_t)(pnx_mm[5])); }
     { /* punpckldq mm6, mm7 */ pnx_mm[6] = mmx_punpckldq(pnx_mm[6], pnx_mm[7]); }
     { /* movq mm4, qword ptr [edx + 0x30] */ uint32_t A = arg3 + 0x30u; pnx_mm[4] = pnx_ld64(A); }
     { /* movq mm2, mm0 */ pnx_mm[2] = pnx_mm[0]; }
     { /* punpckhdq mm1, mm7 */ pnx_mm[1] = mmx_punpckhdq(pnx_mm[1], pnx_mm[7]); }
-    { /* movq qword ptr [esp + 0x20], mm6 */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (-40)); xi_st64(XI_PTR(unsigned char *, A) + (0), (uint64_t)(pnx_mm[6])); }
+    { /* movq qword ptr [esp + 0x20], mm6 */ uint32_t A = (uint32_t)(pnx_sp0_src + (uint32_t)(-40)); xi_st64(XI_PTR(unsigned char *, A) + (0), (uint64_t)(pnx_mm[6])); }
     { /* punpckhdq mm0, mm4 */ pnx_mm[0] = mmx_punpckhdq(pnx_mm[0], pnx_mm[4]); }
     { /* punpckldq mm2, mm4 */ pnx_mm[2] = mmx_punpckldq(pnx_mm[2], pnx_mm[4]); }
-    { /* movq qword ptr [esp + 0x30], mm1 */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (-24)); xi_st64(XI_PTR(unsigned char *, A) + (0), (uint64_t)(pnx_mm[1])); }
-    { /* movq qword ptr [esp + 0x18], mm0 */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (-48)); xi_st64(XI_PTR(unsigned char *, A) + (0), (uint64_t)(pnx_mm[0])); }
-    { /* movq qword ptr [esp + 8], mm2 */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (-64)); xi_st64(XI_PTR(unsigned char *, A) + (0), (uint64_t)(pnx_mm[2])); }
+    { /* movq qword ptr [esp + 0x30], mm1 */ uint32_t A = (uint32_t)(pnx_sp0_src + (uint32_t)(-24)); xi_st64(XI_PTR(unsigned char *, A) + (0), (uint64_t)(pnx_mm[1])); }
+    { /* movq qword ptr [esp + 0x18], mm0 */ uint32_t A = (uint32_t)(pnx_sp0_src + (uint32_t)(-48)); xi_st64(XI_PTR(unsigned char *, A) + (0), (uint64_t)(pnx_mm[0])); }
+    { /* movq qword ptr [esp + 8], mm2 */ uint32_t A = (uint32_t)(pnx_sp0_src + (uint32_t)(-64)); xi_st64(XI_PTR(unsigned char *, A) + (0), (uint64_t)(pnx_mm[2])); }
     { /* movq mm0, qword ptr [ecx] */ uint32_t A = arg2; pnx_mm[0] = pnx_ld64(A); }
     { /* movq mm1, qword ptr [ecx + 8] */ uint32_t A = arg2 + 8u; pnx_mm[1] = pnx_ld64(A); }
     { /* movq mm2, mm0 */ pnx_mm[2] = pnx_mm[0]; }
     { /* movq mm3, mm1 */ pnx_mm[3] = pnx_mm[1]; }
     { /* movq mm4, mm0 */ pnx_mm[4] = pnx_mm[0]; }
     { /* movq mm5, mm1 */ pnx_mm[5] = pnx_mm[1]; }
-    { /* pfmul mm0, qword ptr [esp] */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (-72)); pnx_mm[0] = n3d_pfmul(pnx_mm[0], pnx_ld64(A)); }
-    { /* pfmul mm1, qword ptr [esp + 8] */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (-64)); pnx_mm[1] = n3d_pfmul(pnx_mm[1], pnx_ld64(A)); }
+    { /* pfmul mm0, qword ptr [esp] */ uint32_t A = (uint32_t)(pnx_sp0_src + (uint32_t)(-72)); pnx_mm[0] = n3d_pfmul(pnx_mm[0], pnx_ld64(A)); }
+    { /* pfmul mm1, qword ptr [esp + 8] */ uint32_t A = (uint32_t)(pnx_sp0_src + (uint32_t)(-64)); pnx_mm[1] = n3d_pfmul(pnx_mm[1], pnx_ld64(A)); }
     { /* movq mm6, mm2 */ pnx_mm[6] = pnx_mm[2]; }
     { /* movq mm7, mm3 */ pnx_mm[7] = pnx_mm[3]; }
-    { /* pfmul mm2, qword ptr [esp + 0x10] */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (-56)); pnx_mm[2] = n3d_pfmul(pnx_mm[2], pnx_ld64(A)); }
-    { /* pfmul mm3, qword ptr [esp + 0x18] */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (-48)); pnx_mm[3] = n3d_pfmul(pnx_mm[3], pnx_ld64(A)); }
-    { /* pfmul mm4, qword ptr [esp + 0x20] */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (-40)); pnx_mm[4] = n3d_pfmul(pnx_mm[4], pnx_ld64(A)); }
-    { /* pfmul mm5, qword ptr [esp + 0x28] */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (-32)); pnx_mm[5] = n3d_pfmul(pnx_mm[5], pnx_ld64(A)); }
-    { /* pfmul mm6, qword ptr [esp + 0x30] */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (-24)); pnx_mm[6] = n3d_pfmul(pnx_mm[6], pnx_ld64(A)); }
-    { /* pfmul mm7, qword ptr [esp + 0x38] */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (-16)); pnx_mm[7] = n3d_pfmul(pnx_mm[7], pnx_ld64(A)); }
+    { /* pfmul mm2, qword ptr [esp + 0x10] */ uint32_t A = (uint32_t)(pnx_sp0_src + (uint32_t)(-56)); pnx_mm[2] = n3d_pfmul(pnx_mm[2], pnx_ld64(A)); }
+    { /* pfmul mm3, qword ptr [esp + 0x18] */ uint32_t A = (uint32_t)(pnx_sp0_src + (uint32_t)(-48)); pnx_mm[3] = n3d_pfmul(pnx_mm[3], pnx_ld64(A)); }
+    { /* pfmul mm4, qword ptr [esp + 0x20] */ uint32_t A = (uint32_t)(pnx_sp0_src + (uint32_t)(-40)); pnx_mm[4] = n3d_pfmul(pnx_mm[4], pnx_ld64(A)); }
+    { /* pfmul mm5, qword ptr [esp + 0x28] */ uint32_t A = (uint32_t)(pnx_sp0_src + (uint32_t)(-32)); pnx_mm[5] = n3d_pfmul(pnx_mm[5], pnx_ld64(A)); }
+    { /* pfmul mm6, qword ptr [esp + 0x30] */ uint32_t A = (uint32_t)(pnx_sp0_src + (uint32_t)(-24)); pnx_mm[6] = n3d_pfmul(pnx_mm[6], pnx_ld64(A)); }
+    { /* pfmul mm7, qword ptr [esp + 0x38] */ uint32_t A = (uint32_t)(pnx_sp0_src + (uint32_t)(-16)); pnx_mm[7] = n3d_pfmul(pnx_mm[7], pnx_ld64(A)); }
     { /* pfacc mm0, mm2 */ pnx_mm[0] = n3d_pfacc(pnx_mm[0], pnx_mm[2]); }
     { /* pfacc mm1, mm3 */ pnx_mm[1] = n3d_pfacc(pnx_mm[1], pnx_mm[3]); }
     { /* pfacc mm4, mm6 */ pnx_mm[4] = n3d_pfacc(pnx_mm[4], pnx_mm[6]); }
@@ -74,16 +72,16 @@ const unsigned char *sp1 = pnx_sp0 + (-72);
     { /* movq mm3, mm1 */ pnx_mm[3] = pnx_mm[1]; }
     { /* movq mm4, mm0 */ pnx_mm[4] = pnx_mm[0]; }
     { /* movq mm5, mm1 */ pnx_mm[5] = pnx_mm[1]; }
-    { /* pfmul mm0, qword ptr [esp] */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (-72)); pnx_mm[0] = n3d_pfmul(pnx_mm[0], pnx_ld64(A)); }
-    { /* pfmul mm1, qword ptr [esp + 8] */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (-64)); pnx_mm[1] = n3d_pfmul(pnx_mm[1], pnx_ld64(A)); }
+    { /* pfmul mm0, qword ptr [esp] */ uint32_t A = (uint32_t)(pnx_sp0_src + (uint32_t)(-72)); pnx_mm[0] = n3d_pfmul(pnx_mm[0], pnx_ld64(A)); }
+    { /* pfmul mm1, qword ptr [esp + 8] */ uint32_t A = (uint32_t)(pnx_sp0_src + (uint32_t)(-64)); pnx_mm[1] = n3d_pfmul(pnx_mm[1], pnx_ld64(A)); }
     { /* movq mm6, mm2 */ pnx_mm[6] = pnx_mm[2]; }
     { /* movq mm7, mm3 */ pnx_mm[7] = pnx_mm[3]; }
-    { /* pfmul mm2, qword ptr [esp + 0x10] */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (-56)); pnx_mm[2] = n3d_pfmul(pnx_mm[2], pnx_ld64(A)); }
-    { /* pfmul mm3, qword ptr [esp + 0x18] */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (-48)); pnx_mm[3] = n3d_pfmul(pnx_mm[3], pnx_ld64(A)); }
-    { /* pfmul mm4, qword ptr [esp + 0x20] */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (-40)); pnx_mm[4] = n3d_pfmul(pnx_mm[4], pnx_ld64(A)); }
-    { /* pfmul mm5, qword ptr [esp + 0x28] */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (-32)); pnx_mm[5] = n3d_pfmul(pnx_mm[5], pnx_ld64(A)); }
-    { /* pfmul mm6, qword ptr [esp + 0x30] */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (-24)); pnx_mm[6] = n3d_pfmul(pnx_mm[6], pnx_ld64(A)); }
-    { /* pfmul mm7, qword ptr [esp + 0x38] */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (-16)); pnx_mm[7] = n3d_pfmul(pnx_mm[7], pnx_ld64(A)); }
+    { /* pfmul mm2, qword ptr [esp + 0x10] */ uint32_t A = (uint32_t)(pnx_sp0_src + (uint32_t)(-56)); pnx_mm[2] = n3d_pfmul(pnx_mm[2], pnx_ld64(A)); }
+    { /* pfmul mm3, qword ptr [esp + 0x18] */ uint32_t A = (uint32_t)(pnx_sp0_src + (uint32_t)(-48)); pnx_mm[3] = n3d_pfmul(pnx_mm[3], pnx_ld64(A)); }
+    { /* pfmul mm4, qword ptr [esp + 0x20] */ uint32_t A = (uint32_t)(pnx_sp0_src + (uint32_t)(-40)); pnx_mm[4] = n3d_pfmul(pnx_mm[4], pnx_ld64(A)); }
+    { /* pfmul mm5, qword ptr [esp + 0x28] */ uint32_t A = (uint32_t)(pnx_sp0_src + (uint32_t)(-32)); pnx_mm[5] = n3d_pfmul(pnx_mm[5], pnx_ld64(A)); }
+    { /* pfmul mm6, qword ptr [esp + 0x30] */ uint32_t A = (uint32_t)(pnx_sp0_src + (uint32_t)(-24)); pnx_mm[6] = n3d_pfmul(pnx_mm[6], pnx_ld64(A)); }
+    { /* pfmul mm7, qword ptr [esp + 0x38] */ uint32_t A = (uint32_t)(pnx_sp0_src + (uint32_t)(-16)); pnx_mm[7] = n3d_pfmul(pnx_mm[7], pnx_ld64(A)); }
     { /* pfacc mm0, mm2 */ pnx_mm[0] = n3d_pfacc(pnx_mm[0], pnx_mm[2]); }
     { /* pfacc mm1, mm3 */ pnx_mm[1] = n3d_pfacc(pnx_mm[1], pnx_mm[3]); }
     { /* pfacc mm4, mm6 */ pnx_mm[4] = n3d_pfacc(pnx_mm[4], pnx_mm[6]); }
@@ -98,16 +96,16 @@ const unsigned char *sp1 = pnx_sp0 + (-72);
     { /* movq mm3, mm1 */ pnx_mm[3] = pnx_mm[1]; }
     { /* movq mm4, mm0 */ pnx_mm[4] = pnx_mm[0]; }
     { /* movq mm5, mm1 */ pnx_mm[5] = pnx_mm[1]; }
-    { /* pfmul mm0, qword ptr [esp] */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (-72)); pnx_mm[0] = n3d_pfmul(pnx_mm[0], pnx_ld64(A)); }
-    { /* pfmul mm1, qword ptr [esp + 8] */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (-64)); pnx_mm[1] = n3d_pfmul(pnx_mm[1], pnx_ld64(A)); }
+    { /* pfmul mm0, qword ptr [esp] */ uint32_t A = (uint32_t)(pnx_sp0_src + (uint32_t)(-72)); pnx_mm[0] = n3d_pfmul(pnx_mm[0], pnx_ld64(A)); }
+    { /* pfmul mm1, qword ptr [esp + 8] */ uint32_t A = (uint32_t)(pnx_sp0_src + (uint32_t)(-64)); pnx_mm[1] = n3d_pfmul(pnx_mm[1], pnx_ld64(A)); }
     { /* movq mm6, mm2 */ pnx_mm[6] = pnx_mm[2]; }
     { /* movq mm7, mm3 */ pnx_mm[7] = pnx_mm[3]; }
-    { /* pfmul mm2, qword ptr [esp + 0x10] */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (-56)); pnx_mm[2] = n3d_pfmul(pnx_mm[2], pnx_ld64(A)); }
-    { /* pfmul mm3, qword ptr [esp + 0x18] */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (-48)); pnx_mm[3] = n3d_pfmul(pnx_mm[3], pnx_ld64(A)); }
-    { /* pfmul mm4, qword ptr [esp + 0x20] */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (-40)); pnx_mm[4] = n3d_pfmul(pnx_mm[4], pnx_ld64(A)); }
-    { /* pfmul mm5, qword ptr [esp + 0x28] */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (-32)); pnx_mm[5] = n3d_pfmul(pnx_mm[5], pnx_ld64(A)); }
-    { /* pfmul mm6, qword ptr [esp + 0x30] */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (-24)); pnx_mm[6] = n3d_pfmul(pnx_mm[6], pnx_ld64(A)); }
-    { /* pfmul mm7, qword ptr [esp + 0x38] */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (-16)); pnx_mm[7] = n3d_pfmul(pnx_mm[7], pnx_ld64(A)); }
+    { /* pfmul mm2, qword ptr [esp + 0x10] */ uint32_t A = (uint32_t)(pnx_sp0_src + (uint32_t)(-56)); pnx_mm[2] = n3d_pfmul(pnx_mm[2], pnx_ld64(A)); }
+    { /* pfmul mm3, qword ptr [esp + 0x18] */ uint32_t A = (uint32_t)(pnx_sp0_src + (uint32_t)(-48)); pnx_mm[3] = n3d_pfmul(pnx_mm[3], pnx_ld64(A)); }
+    { /* pfmul mm4, qword ptr [esp + 0x20] */ uint32_t A = (uint32_t)(pnx_sp0_src + (uint32_t)(-40)); pnx_mm[4] = n3d_pfmul(pnx_mm[4], pnx_ld64(A)); }
+    { /* pfmul mm5, qword ptr [esp + 0x28] */ uint32_t A = (uint32_t)(pnx_sp0_src + (uint32_t)(-32)); pnx_mm[5] = n3d_pfmul(pnx_mm[5], pnx_ld64(A)); }
+    { /* pfmul mm6, qword ptr [esp + 0x30] */ uint32_t A = (uint32_t)(pnx_sp0_src + (uint32_t)(-24)); pnx_mm[6] = n3d_pfmul(pnx_mm[6], pnx_ld64(A)); }
+    { /* pfmul mm7, qword ptr [esp + 0x38] */ uint32_t A = (uint32_t)(pnx_sp0_src + (uint32_t)(-16)); pnx_mm[7] = n3d_pfmul(pnx_mm[7], pnx_ld64(A)); }
     { /* pfacc mm0, mm2 */ pnx_mm[0] = n3d_pfacc(pnx_mm[0], pnx_mm[2]); }
     { /* pfacc mm1, mm3 */ pnx_mm[1] = n3d_pfacc(pnx_mm[1], pnx_mm[3]); }
     { /* pfacc mm4, mm6 */ pnx_mm[4] = n3d_pfacc(pnx_mm[4], pnx_mm[6]); }
@@ -122,16 +120,16 @@ const unsigned char *sp1 = pnx_sp0 + (-72);
     { /* movq mm3, mm1 */ pnx_mm[3] = pnx_mm[1]; }
     { /* movq mm4, mm0 */ pnx_mm[4] = pnx_mm[0]; }
     { /* movq mm5, mm1 */ pnx_mm[5] = pnx_mm[1]; }
-    { /* pfmul mm0, qword ptr [esp] */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (-72)); pnx_mm[0] = n3d_pfmul(pnx_mm[0], pnx_ld64(A)); }
-    { /* pfmul mm1, qword ptr [esp + 8] */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (-64)); pnx_mm[1] = n3d_pfmul(pnx_mm[1], pnx_ld64(A)); }
+    { /* pfmul mm0, qword ptr [esp] */ uint32_t A = (uint32_t)(pnx_sp0_src + (uint32_t)(-72)); pnx_mm[0] = n3d_pfmul(pnx_mm[0], pnx_ld64(A)); }
+    { /* pfmul mm1, qword ptr [esp + 8] */ uint32_t A = (uint32_t)(pnx_sp0_src + (uint32_t)(-64)); pnx_mm[1] = n3d_pfmul(pnx_mm[1], pnx_ld64(A)); }
     { /* movq mm6, mm2 */ pnx_mm[6] = pnx_mm[2]; }
     { /* movq mm7, mm3 */ pnx_mm[7] = pnx_mm[3]; }
-    { /* pfmul mm2, qword ptr [esp + 0x10] */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (-56)); pnx_mm[2] = n3d_pfmul(pnx_mm[2], pnx_ld64(A)); }
-    { /* pfmul mm3, qword ptr [esp + 0x18] */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (-48)); pnx_mm[3] = n3d_pfmul(pnx_mm[3], pnx_ld64(A)); }
-    { /* pfmul mm4, qword ptr [esp + 0x20] */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (-40)); pnx_mm[4] = n3d_pfmul(pnx_mm[4], pnx_ld64(A)); }
-    { /* pfmul mm5, qword ptr [esp + 0x28] */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (-32)); pnx_mm[5] = n3d_pfmul(pnx_mm[5], pnx_ld64(A)); }
-    { /* pfmul mm6, qword ptr [esp + 0x30] */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (-24)); pnx_mm[6] = n3d_pfmul(pnx_mm[6], pnx_ld64(A)); }
-    { /* pfmul mm7, qword ptr [esp + 0x38] */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (-16)); pnx_mm[7] = n3d_pfmul(pnx_mm[7], pnx_ld64(A)); }
+    { /* pfmul mm2, qword ptr [esp + 0x10] */ uint32_t A = (uint32_t)(pnx_sp0_src + (uint32_t)(-56)); pnx_mm[2] = n3d_pfmul(pnx_mm[2], pnx_ld64(A)); }
+    { /* pfmul mm3, qword ptr [esp + 0x18] */ uint32_t A = (uint32_t)(pnx_sp0_src + (uint32_t)(-48)); pnx_mm[3] = n3d_pfmul(pnx_mm[3], pnx_ld64(A)); }
+    { /* pfmul mm4, qword ptr [esp + 0x20] */ uint32_t A = (uint32_t)(pnx_sp0_src + (uint32_t)(-40)); pnx_mm[4] = n3d_pfmul(pnx_mm[4], pnx_ld64(A)); }
+    { /* pfmul mm5, qword ptr [esp + 0x28] */ uint32_t A = (uint32_t)(pnx_sp0_src + (uint32_t)(-32)); pnx_mm[5] = n3d_pfmul(pnx_mm[5], pnx_ld64(A)); }
+    { /* pfmul mm6, qword ptr [esp + 0x30] */ uint32_t A = (uint32_t)(pnx_sp0_src + (uint32_t)(-24)); pnx_mm[6] = n3d_pfmul(pnx_mm[6], pnx_ld64(A)); }
+    { /* pfmul mm7, qword ptr [esp + 0x38] */ uint32_t A = (uint32_t)(pnx_sp0_src + (uint32_t)(-16)); pnx_mm[7] = n3d_pfmul(pnx_mm[7], pnx_ld64(A)); }
     { /* pfacc mm0, mm2 */ pnx_mm[0] = n3d_pfacc(pnx_mm[0], pnx_mm[2]); }
     { /* pfacc mm1, mm3 */ pnx_mm[1] = n3d_pfacc(pnx_mm[1], pnx_mm[3]); }
     { /* pfacc mm4, mm6 */ pnx_mm[4] = n3d_pfacc(pnx_mm[4], pnx_mm[6]); }

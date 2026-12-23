@@ -3,11 +3,10 @@
 #include "OnDeleteCasterSubB_vector_deleting_dtor_10063080.h"
 #include "OnDeleteCasterSubB_vector_deleting_dtor_step_GetCaster_10061920.h"
 
-void OnDeleteCasterSubB_vector_deleting_dtor(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void OnDeleteCasterSubB_vector_deleting_dtor(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[88];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 48;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x10u;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
@@ -63,8 +62,8 @@ L_10061a22: ;
 E_10061a22:
         *out_eax = eax;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-        t2 = (OnDeleteCasterSubB_vector_deleting_dtor_step_GetCaster(XI_CAST(unsigned char *, esi - 0x80u), edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
+        t2 = (OnDeleteCasterSubB_vector_deleting_dtor_step_GetCaster(XI_CAST(unsigned char *, esi - 0x80u), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t3 = (*out_ecx);
         t4 = (*out_edx);
         eax = t2;
@@ -83,8 +82,8 @@ E_10061a32:
     {
 E_10061a37:
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        pnx_gcall(0x1002c8e0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self - 0x38u)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
+        pnx_gcall_at(pnx_esp, 0x1002c8e0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self - 0x38u)));
         t5 = (*out_edx);
         edx = t5;
 E_10061a3d: ;
@@ -100,8 +99,8 @@ L_10061a49: ;
 E_10061a49:
     *out_eax = in_eax;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-8)));
-    t6 = (uint32_t)(uintptr_t)((OnDeleteCasterSubB_vector_deleting_dtor_step_GetCaster((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) - 0x34u), edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    pnx_esp = pnx_sp0_src - 0x8u;
+    t6 = (uint32_t)(uintptr_t)((OnDeleteCasterSubB_vector_deleting_dtor_step_GetCaster((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) - 0x34u), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u));
     t7 = (*out_ecx);
     t8 = (*out_edx);
     eax = t6;
@@ -112,8 +111,8 @@ E_10061a50:
     {
 E_10061a55:
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        pnx_gcall(0x10028710u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self - 0x34u)));
+        pnx_esp = pnx_sp0_src - 0x8u;
+        pnx_gcall_at(pnx_esp, 0x10028710u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self - 0x34u)));
         t9 = (*out_edx);
         edx = t9;
 E_10061a5b: ;

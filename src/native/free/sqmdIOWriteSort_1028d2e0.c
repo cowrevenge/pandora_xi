@@ -6,11 +6,10 @@
 #include "SqmdModel_GetItemNameKind3_10279b60.h"
 #include "fn_10314d95_10314d95.h"
 
-void sqmdIOWriteSort(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void sqmdIOWriteSort(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[88];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 48;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x10u;
 uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
@@ -62,8 +61,8 @@ E_1028d2f5:
             *out_eax = eax;
             *out_ecx = ecx;
             *out_edx = edx;
-            xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-            t1 = (SqmdModel_GetItemKind2(arg1, ebp, eax, ecx, edx), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
+            t1 = (SqmdModel_GetItemKind2(arg1, ebp, eax, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t2 = (*out_ecx);
             t3 = (*out_edx);
             if (xi_ld32(XI_PTR(unsigned char *, t1) + (0)) != 0x1c0003u)
@@ -84,8 +83,8 @@ L_1028d312: ;
 E_1028d312:
                 *out_eax = eax;
                 *out_edx = edx;
-                xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-                t4 = (SqmdModel_GetItemKind3(arg1, esi, eax, ecx, edx), 0u);
+    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
+                t4 = (SqmdModel_GetItemKind3(arg1, esi, eax, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                 t5 = (*out_edx);
                 if (xi_ld32(XI_PTR(unsigned char *, ebx) + (36)) == t4)
                 {
@@ -127,8 +126,8 @@ E_1028d32d:
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t6 = (SqmdModel_GetItemNameKind3(arg1, esi, eax, esi, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    pnx_esp = pnx_sp0_src - 0x10u;
+    t6 = (SqmdModel_GetItemNameKind3(arg1, esi, eax, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t7 = (*out_ecx);
     t8 = (*out_edx);
     if (t6 == 0u)
@@ -155,8 +154,8 @@ E_1028d348:
 E_1028d34d:
         *out_ebx = ebx;
         *out_ecx = ecx;
-        xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        fn_10314d95(XI_CAST(unsigned char *, (*out_ecx)), arg2, 0x103ba464u, (*out_eax), ebx, (*out_ecx), 0u, edx, esi, edx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        pnx_esp = pnx_sp0_src - 0x10u;
+        fn_10314d95(XI_CAST(unsigned char *, (*out_ecx)), arg2, 0x103ba464u, (*out_eax), ebx, 0u, edx, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t9 = (*out_ecx);
         t10 = (*out_edx);
         ecx = t9;

@@ -2,11 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KO_MapLocation_fn_1000ae40_1000ae40.h"
 
-uint32_t KO_MapLocation_fn_1000ae40(struct KO_MapLocation *self, uint32_t arg3, uint32_t in_fswx, float arg_0x4, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uint32_t KO_MapLocation_fn_1000ae40(struct KO_MapLocation *self, uint32_t arg3, uint32_t in_fswx, uint32_t pnx_sp0_src, float arg_0x4, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 double d1;
     double d2;
     uint32_t eax;

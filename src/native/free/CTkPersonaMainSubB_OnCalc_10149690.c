@@ -8,15 +8,14 @@
 #include "CTkPersonaMainSubB_wraps_GetCurPos_a_10149070.h"
 #include "YkWndList_GetCurPos_101f7100.h"
 
-void CTkPersonaMainSubB_OnCalc(unsigned char *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+void CTkPersonaMainSubB_OnCalc(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t edi;
     uint32_t edx;
@@ -42,7 +41,7 @@ uint32_t eax;
     uint32_t t9;
     *out_edx = in_edx;
     t1 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t2 = (CTkPersonaMainSubB_OnCalc_inner_step(t1, &pnx_callee_eax), 0u);
     t3 = (*out_edx);
     if (xi_ld32(self + (88)) == t2)
@@ -55,7 +54,7 @@ uint32_t eax;
         edx = t3;
         edi = t2;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+        pnx_esp = pnx_sp0_src - 0x8u;
     t4 = (uint32_t)(uintptr_t)(YkWndList_GetCurPos((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t)(uintptr_t)(self), edx, &pnx_callee_ecx));
         t5 = (*out_edx);
         xi_st32(self + (88), (uint32_t)(edi));
@@ -72,8 +71,8 @@ uint32_t eax;
         eax = (eax & 0xffffff00u) | xi_ld8(self + (83));
         *out_eax = eax;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t6 = (uint32_t)(uintptr_t)((CTkPersonaMainSubB_OnCalc_step_SetItem((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, edi, edx, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
+        pnx_esp = pnx_sp0_src - 0x8u;
+    t6 = (uint32_t)(uintptr_t)((CTkPersonaMainSubB_OnCalc_step_SetItem((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, edi, edx, 0u, 0u, 0u, 0u, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
         t7 = (*out_edx);
         eax = t6;
         edx = t7;
@@ -81,8 +80,8 @@ uint32_t eax;
     if (xi_ld8(self + (80)) != 0u)
     {
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t10 = (uint32_t)(uintptr_t)(CTkPersonaMainSubB_wraps_GetCurPos_a((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self))));
+        pnx_esp = pnx_sp0_src - 0x8u;
+    t10 = (uint32_t)(uintptr_t)(CTkPersonaMainSubB_wraps_GetCurPos_a((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (pnx_esp - 0x4u)));
         t11 = (*out_edx);
         edx = t11;
         edi = t10;
@@ -90,7 +89,7 @@ uint32_t eax;
     else
     {
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+        pnx_esp = pnx_sp0_src - 0x8u;
     t8 = (uint32_t)(uintptr_t)(YkWndList_GetCurPos((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t)(uintptr_t)(self), edx, &pnx_callee_ecx));
         t9 = (*out_edx);
         edx = t9;
@@ -98,11 +97,11 @@ uint32_t eax;
     }
     xi_st16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x106636a0u))) + (42), (uint16_t)(0xcu));
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t12 = CTkPersonaMainSubB_OnCalc_step_reset_thunk_a(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106218fcu))), edi, 0u, 0u, edi, edx, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    pnx_esp = pnx_sp0_src - 0x8u;
+    t12 = CTkPersonaMainSubB_OnCalc_step_reset_thunk_a(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106218fcu))), edi, 0u, 0u, edi, edx, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
     t13 = (*out_edx);
     *out_edx = t13;
-    (CTkPersonaMainSubB_OnCalc_shared_step(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106636a0u))), t12, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (CTkPersonaMainSubB_OnCalc_shared_step(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106636a0u))), t12, t12, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t14 = (*out_edx);
     t15 = (XI_GLOBAL(uint32_t, 0x106636a0u));
     xi_st32(XI_PTR(unsigned char *, t15) + (48), (uint32_t)(0x10149650u));
@@ -123,8 +122,8 @@ uint32_t eax;
         else
         {
             *out_edx = edx;
-            xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t16 = (uint32_t)(uintptr_t)(CTkPersonaMainSubB_wraps_GetCurPos_a((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self))));
+            pnx_esp = pnx_sp0_src - 0x8u;
+    t16 = (uint32_t)(uintptr_t)(CTkPersonaMainSubB_wraps_GetCurPos_a((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (pnx_esp - 0x4u)));
             t17 = (*out_edx);
             *out_edx = t17;
     t18 = (uint32_t)(uintptr_t)(YkWndList_GetCurPos((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t)(uintptr_t)(self), edx, &pnx_callee_ecx));

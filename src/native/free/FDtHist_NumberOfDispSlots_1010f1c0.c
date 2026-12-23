@@ -6,14 +6,13 @@
 #include "FDtHistIter_ctor_RC7FDtHistQ215FDtNodeSlotIte_1010f440.h"
 #include "FDtHistIter_dtor_1010f340.h"
 
-uint32_t FDtHist_NumberOfDispSlots(unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t FDtHist_NumberOfDispSlots(unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    unsigned char pnx_frame[120];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 80;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x30u;
 uint32_t eax;
     uint32_t edx;
     uint32_t esi;
@@ -33,8 +32,8 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-44), (uint32_t)(2u));
     xi_st32(pnx_sp0 + (-48), (uint32_t)(uintptr_t)(self));
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (-52), xi_ld32(pnx_sp0 + (-32)));
-    t1 = (uint32_t)(uintptr_t)(FDtHistIter_ctor_RC7FDtHistQ215FDtNodeSlotIte(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-28))), (uint32_t)(uintptr_t)(self), 2u, 1u, 0u, 0u, edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x34u);
+    t1 = (uint32_t)(uintptr_t)(FDtHistIter_ctor_RC7FDtHistQ215FDtNodeSlotIte(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-28))), (uint32_t)(uintptr_t)(self), 2u, 1u, 0u, 0u, edx, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)));
     t2 = (*out_edx);
     *out_edx = t2;
     t3 = (FDtHistIter_IsDone(t1, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
@@ -51,8 +50,8 @@ uint32_t eax;
     esi = 0u;
 L_1010f1e2: ;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
-    t5 = (FDtHistIter_Next(esi, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    pnx_esp = pnx_sp0_src - 0x20u;
+    t5 = (FDtHistIter_Next(esi, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t6 = (*out_edx);
     *out_edx = t6;
     t7 = (FDtHistIter_IsDone(t5, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
@@ -69,7 +68,7 @@ L_1010f1e2: ;
     esi = esi + 1u;
 L_1010f1f9: ;
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
+    pnx_esp = pnx_sp0_src - 0x20u;
     t9 = (FDtHistIter_dtor(eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     return (t9 & 0xffff0000u) | (uint16_t)esi;
     return eax;

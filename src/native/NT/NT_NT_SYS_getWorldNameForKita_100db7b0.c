@@ -3,7 +3,7 @@
 #include "NT_NT_SYS_getWorldNameForKita_100db7b0.h"
 #include "Name_LookupByKey_100efce0.h"
 
-void NT_NT_SYS_getWorldNameForKita(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax)
+void NT_NT_SYS_getWorldNameForKita(uint32_t param_1, uint32_t param_2, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control

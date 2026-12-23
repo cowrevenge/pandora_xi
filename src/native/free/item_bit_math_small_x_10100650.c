@@ -3,11 +3,9 @@
 #include "item_bit_math_small_x_10100650.h"
 #include "item_bit_math_routine_a_101003e0.h"
 
-void item_bit_math_small_x(unsigned char *self, uint32_t in_edx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc)
+void item_bit_math_small_x(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 uint32_t t1;
     t1 = arg_0xc;
     arg_0x8 = (uint32_t)(0x27u);

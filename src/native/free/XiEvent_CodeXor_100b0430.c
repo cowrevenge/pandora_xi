@@ -4,8 +4,9 @@
 #include "XiEvent_getwork_100af4b0.h"
 #include "XiEvent_setwork_100af310.h"
 
-void XiEvent_CodeXor(uint32_t param_1, uint32_t in_eax, uint32_t *out_edx)
+void XiEvent_CodeXor(uint32_t param_1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -13,9 +14,9 @@ void XiEvent_CodeXor(uint32_t param_1, uint32_t in_eax, uint32_t *out_edx)
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t uVar1;
     uint32_t uVar2;
-    uVar1 = (XiEvent_getwork(3u, in_eax, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
-      uVar2 = (XiEvent_getwork(1u, in_eax, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
-      (XiEvent_setwork(1, uVar1 ^ uVar2, in_eax, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    uVar1 = (XiEvent_getwork(3u, in_eax, 0u, (pnx_esp - 0x8u), &pnx_callee_ecx, &pnx_callee_edx), 0u);
+      uVar2 = (XiEvent_getwork(1u, in_eax, 0u, (pnx_esp - 0x8u), &pnx_callee_ecx, &pnx_callee_edx), 0u);
+      (XiEvent_setwork(1, uVar1 ^ uVar2, in_eax, 0u, (pnx_esp - 0xcu), &pnx_callee_ecx, &pnx_callee_edx), 0u);
       xi_st16(XI_PTR(unsigned char *, param_1) + (598), (uint16_t)((int16_t)xi_ld16(XI_PTR(unsigned char *, param_1) + (598)) + 5));
       return;
 /* COW_LIFTED END */

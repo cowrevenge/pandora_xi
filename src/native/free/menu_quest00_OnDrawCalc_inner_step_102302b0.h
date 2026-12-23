@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void menu_quest00_OnDrawCalc_inner_step(unsigned char *self, uint32_t in_esi, uint32_t *out_eax);
+void menu_quest00_OnDrawCalc_inner_step(unsigned char *self, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax);

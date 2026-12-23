@@ -3,8 +3,9 @@
 #include "CXiActor_LinkIntoDrawList_10081ae0.h"
 #include "Actor_CountAll_10082bf0.h"
 
-void CXiActor_LinkIntoDrawList(uint32_t *param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void CXiActor_LinkIntoDrawList(uint32_t *param_1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
@@ -20,7 +21,7 @@ void CXiActor_LinkIntoDrawList(uint32_t *param_1, uint32_t in_eax, uint32_t in_e
 ;
         XI_GLOBAL(uint32_t, 0x1047d578u) = (uint32_t)(uintptr_t)(param_1);
 ;
-        uVar1 = Actor_CountAll(in_edx, in_edx, &pnx_callee_edx);
+        uVar1 = Actor_CountAll((*out_edx), (pnx_esp - 0x4u), &pnx_callee_edx);
         *(uint32_t *)((char *)(param_1) + 116u) = (uint32_t)(uVar1);
 ;
         *(uint32_t *)((char *)(param_1) + 136u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 136u)) | 2);

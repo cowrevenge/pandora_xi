@@ -3,11 +3,10 @@
 #include "free_shift_103183e3_103183e3.h"
 #include "fn_10317480_10317480.h"
 
-void free_shift_103183e3(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
+void free_shift_103183e3(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t t1;
     uint32_t t2;
     uint32_t t3;
@@ -15,12 +14,12 @@ uint32_t t1;
     {
         *out_ecx = (uint32_t)(uintptr_t)(self);
         *out_edx = in_edx;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         t1 = fn_10317480(arg1, in_eax, (*out_edx), (uint32_t *)(uintptr_t)(out_edx));
         t2 = (*out_ecx);
         t3 = (*out_edx);
-        xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
-        pnx_gcall(0x10314a10u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(arg1 + arg2), (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(t1 + 1u), (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(in_esi));
+        pnx_esp = pnx_sp0_src - 0x8u;
+        pnx_gcall_at(pnx_esp, 0x10314a10u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(arg1 + arg2), (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(t1 + 1u), (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(in_esi));
     }
     return;
 }

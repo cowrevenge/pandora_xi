@@ -3,15 +3,14 @@
 #include "CRendererInputPin_dtor_adjustor_4_10260c50.h"
 #include "CRendererInputPin_dtor_1025f970.h"
 
-void CRendererInputPin_dtor_adjustor_4(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t arg_0x4)
+void CRendererInputPin_dtor_adjustor_4(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t t1;
     ;
 
     t1 = arg_0x4;
     arg_0x4 = (uint32_t)(t1 - 4u);
-    CRendererInputPin_dtor((uint32_t)(uintptr_t)(self), arg_0x4); return;
+    CRendererInputPin_dtor((uint32_t)(uintptr_t)(self), pnx_esp, arg_0x4); return;
 }

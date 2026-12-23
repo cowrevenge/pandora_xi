@@ -3,11 +3,10 @@
 #include "linkshell_name_buffer_set_101c8f60.h"
 #include "fn_100ed590_100ed590.h"
 
-uint32_t linkshell_name_buffer_set(uint32_t arg1, uint32_t in_df)
+uint32_t linkshell_name_buffer_set(uint32_t arg1, uint32_t in_df, uint32_t pnx_sp0_src)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 unsigned af;
     unsigned cf;
     uint32_t eax;
@@ -38,8 +37,8 @@ unsigned af;
     if (~ecx - 1u < 0x14u)
     {
         ecx = ~ecx - 1u;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        fn_100ed590(0x10662e40u, 0x10u, arg1, 0x10662e40u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+        fn_100ed590(0x10662e40u, 0x10u, arg1, (pnx_esp - 0x10u), 0x10662e40u);
         XI_GLOBAL(uint8_t, 0x10662e4fu) = (uint8_t)(0u);
 ;
     }

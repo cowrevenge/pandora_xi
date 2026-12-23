@@ -9,12 +9,11 @@
 #include "ZoneMap_GetAddrRef18Plus40_10186fc0.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
-void XiZone_fn_10189120(struct XiZone *self, uint32_t arg4, uint32_t arg1, uint32_t in_edx, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0xd, uint32_t arg_0xe, uint32_t arg_0xf, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void XiZone_fn_10189120(struct XiZone *self, uint32_t arg4, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0xd, uint32_t arg_0xe, uint32_t arg_0xf, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 double d12;
     double d16;
     double d25;
@@ -102,7 +101,7 @@ L_10189151: ;
         }
         *out_eax = arg4 - 1u;
         *out_edx = in_edx;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         t5 = (XiArea_GetBgFogCol((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u);
         t6 = (*out_ecx);
         t7 = (*out_edx);
@@ -136,7 +135,7 @@ L_10189151: ;
         t22 = xi_ld32(XI_PTR(unsigned char *, t20) + (0));
         xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(t22));
         *out_edx = t22;
-        t23 = Env_FogDistanceFactor(XI_CAST(unsigned char *, t21), 1u, 0u, edx, 1u, pnx_st, pnx_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+        t23 = Env_FogDistanceFactor(XI_CAST(unsigned char *, t21), 1u, 0u, (pnx_esp - 0x8u), 1u, pnx_st, pnx_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
         t24 = (*out_edx);
         d25 = xi_fpop(pnx_st, pnx_top);
         d26 = xi_fr(pnx_fcw, d25 * (double)xi_ldf32(XI_PTR(unsigned char *, edi) + (0)));
@@ -151,8 +150,8 @@ L_10189275: ;
         t53 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
         xi_st32(XI_PTR(unsigned char *, ebp) + (0), (uint32_t)(t53));
         *out_eax = t53;
-        xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-        t54 = Env_FogDistanceFactor(XI_PTRP(unsigned char *, self), loc_10, 0u, edx, loc_10, pnx_st, pnx_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+        pnx_esp = pnx_sp0_src - 0xcu;
+        t54 = Env_FogDistanceFactor(XI_PTRP(unsigned char *, self), loc_10, 0u, (pnx_esp - 0x8u), loc_10, pnx_st, pnx_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
         d55 = xi_fpop(pnx_st, pnx_top);
         d56 = xi_fr(pnx_fcw, d55 * (double)xi_ldf32(XI_PTR(unsigned char *, ebp) + (0)));
         xi_stf32(XI_PTR(unsigned char *, ebp) + (0), (float)((float)d56));
@@ -168,7 +167,7 @@ L_10189287: ;
 L_101891ff: ;
     *out_eax = arg4;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
+    pnx_esp = pnx_sp0_src - 0xcu;
     t29 = (XiArea_GetBgFogCol((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u);
     t30 = (*out_ecx);
     t31 = (*out_edx);
@@ -202,7 +201,7 @@ L_101891ff: ;
     t46 = xi_ld32(XI_PTR(unsigned char *, t44) + (0));
     xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(t46));
     *out_edx = t46;
-    t47 = Env_FogDistanceFactor(XI_CAST(unsigned char *, t45), 0u, 0u, edx, 0u, pnx_st, pnx_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t47 = Env_FogDistanceFactor(XI_CAST(unsigned char *, t45), 0u, 0u, (pnx_esp - 0x8u), 0u, pnx_st, pnx_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
     t48 = (*out_edx);
     d49 = xi_fpop(pnx_st, pnx_top);
     d50 = xi_fr(pnx_fcw, d49 * (double)xi_ldf32(XI_PTR(unsigned char *, edi) + (0)));

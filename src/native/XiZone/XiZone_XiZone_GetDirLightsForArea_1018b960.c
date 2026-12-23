@@ -4,16 +4,15 @@
 #include "XiZone_FindSubArea_101889c0.h"
 #include "XiZone_fn_10188b70_10188b70.h"
 
-void XiZone_XiZone_GetDirLightsForArea(struct XiZone *self, uint32_t arg1, uint32_t arg2, uint32_t arg3)
+void XiZone_XiZone_GetDirLightsForArea(struct XiZone *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t pnx_sp0_src)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t t1;
     if (arg3 == 0u)
@@ -22,8 +21,8 @@ uint32_t eax;
     }
     else
     {
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        t1 = (XiZone_FindSubArea(arg3, eax, 0u, 0u, &pnx_callee_eax), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+        t1 = (XiZone_FindSubArea(arg3, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
         if (t1 != 0u)
         {
             eax = t1;
@@ -33,7 +32,7 @@ uint32_t eax;
             eax = (uint32_t)(uintptr_t)(self);
         }
     }
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    (XiZone_fn_10188b70(XI_CAST(struct XiZone *, eax), arg1, arg2, 0u, 0u, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    pnx_esp = pnx_sp0_src - 0x4u;
+    (XiZone_fn_10188b70(XI_CAST(struct XiZone *, eax), arg1, arg2, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     return;
 }

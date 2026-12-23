@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void SqVec_float_math_routine_e(uint32_t arg1, uint32_t arg2, uint32_t arg3, float arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx);
+void SqVec_float_math_routine_e(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t pnx_sp0_src, float arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx);

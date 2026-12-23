@@ -4,15 +4,13 @@
 #include "CTkInspect_fn_100eb490_100eb490.h"
 #include "CTkItemData_LoadItemDataNow_NOICON_1015bc40.h"
 
-void CTkMenuMng_preload_item_data(unsigned char *self, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
+void CTkMenuMng_preload_item_data(unsigned char *self, uint32_t in_edi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ebp;
     uint32_t ecx;
@@ -45,10 +43,10 @@ L_101304dc: ;
         *out_ecx = (ecx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, esi) + (0));
         *out_edx = t1;
         t3 = xi_ld8(XI_PTR(unsigned char *, esi) + (0));
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-        t4 = CTkInspect_fn_100eb490(t2, t1, &pnx_callee_edx);
-        t5 = in_ecx;
-        t6 = in_edx;
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+        t4 = CTkInspect_fn_100eb490(t2, t1, (uint32_t *)(uintptr_t)(out_edx));
+        t5 = (*out_ecx);
+        t6 = (*out_edx);
         if (t4 == 0u)
         {
             ecx = t5;
@@ -61,9 +59,9 @@ L_101304dc: ;
             loc_4 = (loc_4 & 0xffffff00u) | t3;
             t7 = (edi & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, eax) + (0));
             t8 = (XI_GLOBAL(uint32_t, 0x10621808u));
-            xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-            t9 = CTkItemData_LoadItemDataNow_NOICON(0u, XI_CAST(unsigned char *, t8), (uint16_t)t7, eax, t8, edi, edx, esi, edi, edx, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-            t10 = in_ecx;
+            pnx_esp = pnx_sp0_src - 0x10u;
+            t9 = CTkItemData_LoadItemDataNow_NOICON(0u, XI_CAST(unsigned char *, t8), (uint16_t)t7, edi, edx, esi, edi, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+            t10 = (*out_ecx);
             if (t9 == 0u)
             {
                 ecx = t10;

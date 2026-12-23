@@ -3,8 +3,9 @@
 #include "forward_to_call_atexit_stub_o_stub_inner_step_1022f2e0.h"
 #include "forward_do_Clear_1022ee40.h"
 
-void forward_to_call_atexit_stub_o_stub_inner_step(uint32_t in_eax, uint32_t *out_edx)
+void forward_to_call_atexit_stub_o_stub_inner_step(uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -16,7 +17,7 @@ void forward_to_call_atexit_stub_o_stub_inner_step(uint32_t in_eax, uint32_t *ou
     this = 0x10668380u;
       iVar1 = 0xb;
       do {
-        (forward_do_Clear(this, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        (forward_do_Clear(this, 0u, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
         this = this + 0x94;
         iVar1 = iVar1 + -1;
       } while (iVar1 != 0);

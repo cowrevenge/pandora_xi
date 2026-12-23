@@ -1,16 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100fc580.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcZoneChangeSet_100fc580.h"
-#include "enDirCliToNet_100dd970.h"
 #include "enQueSet_100ddd20.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 #include "gcZoneFlgOrSet_100fc180.h"
 
-uint32_t gcZoneChangeSet(uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t gcZoneChangeSet(uint32_t in_edx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 double d11;
     double d16;
     double d7;
@@ -50,8 +48,8 @@ double d11;
     eax = (XI_GLOBAL(uint32_t, 0x104dfd98u));
     *out_eax = eax;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = pnx_gcall(0x100fc3c0u, 0x0u, 0u, 0u, 0u, 3u, 0xbu, 1u, 1u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t1 = pnx_gcall_at(pnx_esp, 0x100fc3c0u, 0x0u, 0u, 0u, 0u, 3u, 0xbu, 1u, 1u);
     t2 = (*out_edx);
     if (t1 != 0u)
     {
@@ -74,7 +72,7 @@ L_100fc5a2: ;
     t6 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
     d7 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (246592)) * (double)(XI_GLOBAL(float, 0x10329cd8u)));
     xi_fpush(pnx_st, pnx_top, d7);
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+    pnx_esp = pnx_sp0_src - 0x4u;
     t8 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
     t9 = (*out_ecx);
     xi_st32(XI_PTR(unsigned char *, esi) + (12), (uint32_t)(t8));
@@ -96,19 +94,19 @@ L_100fc5a2: ;
     *out_ecx = (XI_GLOBAL(uint32_t, 0x104dfd98u));
     *out_edx = t18;
     t19 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
-    t20 = (enDirCliToNet(XI_CAST(unsigned char *, t18), t18, edx, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t20 = pnx_gcall_at(pnx_esp, 0x100dd970u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t18));
     t21 = (*out_ecx);
     t22 = (*out_edx);
     xi_st8(XI_PTR(unsigned char *, esi) + (27), (uint8_t)((uint8_t)t20));
     *out_ecx = t21;
     *out_edx = t22;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
+    pnx_esp = pnx_sp0_src - 0x4u;
     t23 = (enQueSet(esi, 0x1cu, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t24 = (*out_ecx);
     t25 = (*out_edx);
     *out_edx = t25;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-20)));
-    t26 = gcZoneFlgOrSet(2u, eax, (*out_ecx), edx, (uint32_t *)(uintptr_t)(out_edx));
+    pnx_esp = pnx_sp0_src - 0x8u;
+    t26 = gcZoneFlgOrSet(2u, eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t27 = (*out_edx);
     *out_edx = t27;
     return (t26 & 0xffffff00u) | 1u;

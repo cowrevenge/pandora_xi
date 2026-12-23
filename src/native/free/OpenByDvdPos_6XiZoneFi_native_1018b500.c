@@ -11,7 +11,7 @@
 #include "XiZone_XiZone_forward_for_OpenByDvdPos_6XiZoneFi_1018b110.h"
 #include "camera_manager_get_current_camera_10015250.h"
 
-void OpenByDvdPos_6XiZoneFi_native(uint32_t pnx_entry, uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void OpenByDvdPos_6XiZoneFi_native(uint32_t pnx_entry, uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -19,9 +19,8 @@ void OpenByDvdPos_6XiZoneFi_native(uint32_t pnx_entry, uint32_t arg1, uint32_t i
     uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
-    unsigned char pnx_frame[76];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 36;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -77,7 +76,7 @@ E_1018b500:
     xi_st8(XI_PTR(unsigned char *, t2) + (463), (uint8_t)(0u));
     *out_eax = t1;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
 
     t3 = KmItem_fn_100fc160();
     t4 = (*out_edx);
@@ -109,9 +108,9 @@ E_1018b55b:
     {
 E_1018b55f:
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
 
-        (XiZone_ResetState(XI_CAST(unsigned char *, ecx), edx, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        (XiZone_ResetState(XI_CAST(unsigned char *, ecx), edx, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         t5 = (*out_edx);
         edx = t5;
     }
@@ -132,17 +131,17 @@ E_1018b571:
 ;
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
 
-    t7 = VCalibrate2_fn_10178df0(XI_CAST(struct VCalibrate2 *, t6), arg1, 0u, 0u, 0u, edx, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t7 = VCalibrate2_fn_10178df0(XI_CAST(struct VCalibrate2 *, t6), arg1, 0u, 0u, 0u, edx, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t8 = (*out_edx);
     eax = t7;
     edx = t8;
 E_1018b587:
     t9 = (XI_GLOBAL(uint32_t, 0x1065cb04u));
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
 
-    (XiZone_SetFile(XI_CAST(unsigned char *, t9), eax, eax, edx, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    (XiZone_SetFile(XI_CAST(unsigned char *, t9), eax, eax, edx, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t10 = (*out_ecx);
     t11 = (*out_edx);
     ecx = t10;
@@ -163,7 +162,7 @@ E_1018b5a1:
 ;
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
+    pnx_esp = pnx_sp0_src - 0x0u;
 
     t12 = (camera_manager_get_current_camera((uint32_t *)(uintptr_t)(out_eax)), 0u);
     t13 = (*out_edx);
@@ -172,16 +171,16 @@ E_1018b5a1:
 E_1018b5b0:
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+    pnx_esp = pnx_sp0_src - 0x0u;
 
-    t14 = CYyCamMng2_Reset(XI_CAST(unsigned char *, eax), eax, edx, edx, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t14 = CYyCamMng2_Reset(XI_CAST(unsigned char *, eax), edx, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t15 = (*out_edx);
     eax = t14;
     edx = t15;
 E_1018b5b7:
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+    pnx_esp = pnx_sp0_src - 0x0u;
 
     t16 = (XiZone_SetPlaceCode(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x1065cb04u))), 0u), 0u);
     t17 = (*out_edx);
@@ -191,7 +190,7 @@ E_1018b5c4:
     *out_eax = eax;
     *out_edx = edx;
     t18 = (XI_GLOBAL(uint32_t, 0x1065cb04u));
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+    pnx_esp = pnx_sp0_src - 0x0u;
 
     t19 = (XiZone_SetCurrentArea(XI_CAST(uint32_t *, t18), t18), 0u);
     t20 = (*out_ecx);
@@ -200,7 +199,7 @@ E_1018b5c4:
     ecx = t20;
     edx = t21;
 E_1018b5d0:
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+    pnx_esp = pnx_sp0_src - 0x0u;
     *out_esi = in_esi;
     *out_edx = edx;
     XiZone_XiZone_forward_for_OpenByDvdPos_6XiZoneFi(eax, (uint32_t *)(uintptr_t)(out_edx)); return;

@@ -4,8 +4,9 @@
 #include "RecvShopSell_100f8ad0.h"
 #include "YkWndShopBuyCtrl_YkWndShopBuyCtrl_add_row_step_get_job_level_1020f8a0.h"
 
-void YkWndShopBuyCtrl_YkWndShopBuyCtrl_add_row(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_zf, uint32_t *out_eax, uint32_t *out_edx)
+void YkWndShopBuyCtrl_YkWndShopBuyCtrl_add_row(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -19,7 +20,7 @@ void YkWndShopBuyCtrl_YkWndShopBuyCtrl_add_row(uint32_t param_1, uint32_t param_
       if (cVar1 == '\0') {
         *out_eax = (uint32_t)(0); return;
       }
-      uVar2 = YkWndShopBuyCtrl_YkWndShopBuyCtrl_add_row_step_get_job_level(0u, 0u, in_ebx, in_edi, in_esi, in_zf, in_edi, in_esi, in_edi, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+      uVar2 = YkWndShopBuyCtrl_YkWndShopBuyCtrl_add_row_step_get_job_level(0u, 0u, in_ebx, in_edi, in_esi, in_zf, in_edi, in_esi, (pnx_esp - 0xcu), in_edi, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
       *out_eax = (uint32_t)(uVar2); return;
 /* COW_LIFTED END */
 }

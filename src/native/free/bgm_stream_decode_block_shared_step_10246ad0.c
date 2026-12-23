@@ -2,11 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "bgm_stream_decode_block_shared_step_10246ad0.h"
 
-void bgm_stream_decode_block_shared_step(uint32_t arg4, uint32_t arg3, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0x14, uint32_t arg_0x18)
+void bgm_stream_decode_block_shared_step(uint32_t arg4, uint32_t arg3, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0x14, uint32_t arg_0x18)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;

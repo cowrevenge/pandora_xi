@@ -4,7 +4,7 @@
 #include "menu_fulllog_fn_101cc4f0_101cc4f0.h"
 #include "menu_raid2_call_helper_for_CTkBattleMode_CheckEnableAction_inner_step_101cc560.h"
 
-void menu_raid2_fn_101cc550(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void menu_raid2_fn_101cc550(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control

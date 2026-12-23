@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void XiEvent_CodeSetMainSpeed(unsigned char *self, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw);
+void XiEvent_CodeSetMainSpeed(unsigned char *self, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw);

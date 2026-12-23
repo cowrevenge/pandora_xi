@@ -2,11 +2,10 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "D3DX_decompress_data_103032f0.h"
 
-uint32_t D3DX_decompress_data(uint32_t pnx_entry, uint32_t arg2, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t D3DX_decompress_data(uint32_t pnx_entry, uint32_t arg2, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[124];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 84;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x34u;
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
@@ -96,8 +95,8 @@ E_1030332b:
     *out_eax = xi_ld32(XI_PTR(unsigned char *, esi) + (396));
     *out_edx = edx;
     t19 = xi_ld32(XI_PTR(unsigned char *, esi) + (396));
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-48)));
-    t20 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t19) + (0))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(esi));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x30u);
+    t20 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t19) + (0))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(esi));
     t21 = (*out_edx);
     if (t20 != 0u)
     {
@@ -132,8 +131,8 @@ E_10303365:
             t6 = xi_ld32(XI_PTR(unsigned char *, esi) + (136)) * xi_ld32(XI_PTR(unsigned char *, edi) + (12));
             *out_eax = loc_18;
             *out_edx = t6;
-            xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-52)));
-            t7 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (4))) + (32))), 0x10u, 0u, 0u, 0u, 6u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (4))), (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, loc_18) + (0))), (uint32_t)(uintptr_t)(t6), (uint32_t)(uintptr_t)(t5), 0u);
+            pnx_esp = pnx_sp0_src - 0x34u;
+            t7 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (4))) + (32))), 0x10u, 0u, 0u, 0u, 6u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (4))), (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, loc_18) + (0))), (uint32_t)(uintptr_t)(t6), (uint32_t)(uintptr_t)(t5), 0u);
             t8 = (*out_edx);
             if (xi_ld32(XI_PTR(unsigned char *, esi) + (136)) >= ebx)
             {
@@ -190,8 +189,8 @@ E_103033d4:
 L_103033e6: ;
 E_103033e6:
                 *out_edx = edx;
-                xi_st32(pnx_sp0 + (52), xi_ld32(pnx_sp0 + (-52)));
-                pnx_gcall((uint32_t)(uintptr_t)(loc_24), 0x10u, 0u, 0u, 0u, 6u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(edi), (uint32_t)(uintptr_t)(loc_c), (uint32_t)(uintptr_t)(loc_14), (uint32_t)(uintptr_t)(ebx));
+                pnx_esp = pnx_sp0_src - 0x34u;
+                pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(loc_24), 0x10u, 0u, 0u, 0u, 6u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(edi), (uint32_t)(uintptr_t)(loc_c), (uint32_t)(uintptr_t)(loc_14), (uint32_t)(uintptr_t)(ebx));
                 t16 = (*out_ecx);
                 t17 = (*out_edx);
                 if (loc_10 + 1u < xi_ld32(XI_PTR(unsigned char *, edi) + (28)))

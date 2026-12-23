@@ -8,14 +8,13 @@
 #include "matrix44_rotate_y_10027bd0.h"
 #include "matrix44_set_identity_100279b0.h"
 
-uint32_t XiSkeletonActor_XiSkeletonActor_build_trail_matrix(struct XiSkeletonActor *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t XiSkeletonActor_XiSkeletonActor_build_trail_matrix(struct XiSkeletonActor *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
-    unsigned char pnx_frame[156];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 116;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x54u;
 uint32_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -33,28 +32,28 @@ uint32_t t1;
     xi_st32(pnx_sp0 + (-72), (uint32_t)(in_esi));
     xi_st32(pnx_sp0 + (-76), (uint32_t)(in_edi));
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (-88), xi_ld32(pnx_sp0 + (-76)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x58u);
     (matrix44_set_identity(XI_CAST(uint32_t *, arg2)), 0u);
     t1 = (*out_edx);
     xi_st32(pnx_sp0 + (-80), (uint32_t)(arg2));
     xi_st32(pnx_sp0 + (-84), (uint32_t)(arg1));
     *out_eax = arg1;
     *out_edx = t1;
-    t2 = (XiSkeletonActor_XiSkeletonActor_get_origin_vector(XI_PTRP(struct XiSkeletonActor *, self), arg1, arg2, in_esi), 0u);
+    t2 = (XiSkeletonActor_XiSkeletonActor_get_origin_vector(XI_PTRP(struct XiSkeletonActor *, self), arg1, arg2, in_esi, (pnx_esp - 0xcu)), 0u);
     t3 = (*out_edx);
     *out_edx = t3;
-    t4 = (MathVector_ReturnThis((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64)), &pnx_callee_eax), 0u);
+    t4 = (MathVector_ReturnThis((uint32_t)(pnx_sp0_src + (uint32_t)(-64)), &pnx_callee_eax), 0u);
     t5 = (*out_edx);
     *out_edx = t5;
-    t6 = (matrix44_set_identity(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64)))), 0u);
+    t6 = (matrix44_set_identity(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-64)))), 0u);
     t7 = (*out_edx);
     xi_st32(pnx_sp0 + (-80), (uint32_t)(0x3fc90fdbu));
     *out_edx = t7;
-    t8 = matrix44_rotate_y(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), 0x3fc90fdbu, 0x3fc90fdbu, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t8 = matrix44_rotate_y(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-64))), 0x3fc90fdbu, 0x3fc90fdbu, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
     t9 = (*out_edx);
-    xi_st32(pnx_sp0 + (-80), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))));
+    xi_st32(pnx_sp0 + (-80), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-64))));
     *out_edx = t9;
-    t10 = (Mat4_PreMultiply(XI_CAST(unsigned char *, arg2), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64)), in_ebx, in_edi, (*out_edx), in_esi, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t10 = (Mat4_PreMultiply(XI_CAST(unsigned char *, arg2), (uint32_t)(pnx_sp0_src + (uint32_t)(-64)), in_ebx, in_edi, in_esi, (pnx_esp - 0x8u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t11 = (*out_edx);
     t12 = (MathVector_Nop(), 0u);
     return (t12 & 0xffffff00u) | (uint8_t)t2;

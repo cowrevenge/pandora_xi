@@ -3,7 +3,7 @@
 #include "fn_1031329b_1031329b.h"
 #include "free_unlock_1031d077_1031d077.h"
 
-void fn_1031329b(uint32_t param_1, uint32_t in_eax, uint32_t in_edx)
+void fn_1031329b(uint32_t param_1, uint32_t in_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -11,7 +11,7 @@ void fn_1031329b(uint32_t param_1, uint32_t in_eax, uint32_t in_edx)
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    free_unlock_1031d077(9u, in_eax, in_edx, &pnx_callee_eax, &pnx_callee_edx);
+    free_unlock_1031d077(9u, &pnx_callee_eax, &pnx_callee_edx);
       return;
 /* COW_LIFTED END */
 }

@@ -3,11 +3,10 @@
 #include "FontGlyphRenderer_glyph_height_scaled_1025cdb0.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
-uint32_t FontGlyphRenderer_glyph_height_scaled(unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t FontGlyphRenderer_glyph_height_scaled(unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[104];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 64;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x20u;
 double d6;
     uint32_t eax;
     uint32_t ebp;
@@ -44,13 +43,13 @@ double d6;
         xi_st32(pnx_sp0 + (-24), (uint32_t)(in_ebp));
         ebx = 0u;
 L_1025cdc7: ;
-        xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))));
+        xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))));
         xi_st32(pnx_sp0 + (-32), (uint32_t)(eax));
         *out_edx = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (4))) + (0));
         t1 = xi_ld32(self + (4));
         t2 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (4))) + (0));
-        xi_st32(pnx_sp0 + (-36), xi_ld32(pnx_sp0 + (-24)));
-        pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (24))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t1), (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0 + (-8))));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x24u);
+        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (24))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t1), (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))));
         t3 = (*out_ecx);
         t4 = (*out_edx);
         t5 = (uint32_t)(int8_t)xi_ld8(pnx_sp0 + (-4));

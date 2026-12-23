@@ -12,7 +12,7 @@ xi_st8(self + (32), (uint8_t)(1u));
     if (p != 0u)
     {
         uint32_t q = xi_ld32(XI_PTR(unsigned char *, p) + (0));
-        (YmResource_AddRef(q, 0u, q, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (YmResource_AddRef(q, in_eax, q, (*out_edx), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     }
 
     *out_edx = (*out_edx);

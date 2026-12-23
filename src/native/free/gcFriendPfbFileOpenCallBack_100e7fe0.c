@@ -7,11 +7,10 @@
 #include "gcFriendPolDbFormRelease_100e8160.h"
 #include "pol_viewer_api_slot_e6c_10310ed5.h"
 
-uint32_t gcFriendPfbFileOpenCallBack(uint32_t pnx_entry, uint32_t arg1, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t gcFriendPfbFileOpenCallBack(uint32_t pnx_entry, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[84];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 44;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0xcu;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -67,8 +66,8 @@ E_100e7fed:
     *out_eax = eax;
     *out_ecx = t1;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t2 = pnx_gcall(0x10310ed5u, 0x0u, 0u, 0u, 0u, 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
+    t2 = pnx_gcall_at(pnx_esp, 0x10310ed5u, 0x0u, 0u, 0u, 0u, 0u);
     t3 = (*out_ecx);
     t4 = (*out_edx);
     eax = t2;
@@ -76,8 +75,8 @@ E_100e7fed:
     edx = t4;
 E_100e7ff9:
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
-    t5 = (gcFriendPolDbFormRelease((*out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    pnx_esp = pnx_sp0_src - 0x0u;
+    t5 = (gcFriendPolDbFormRelease((*out_eax), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t6 = (*out_edx);
     eax = t5;
     edx = t6;
@@ -97,8 +96,8 @@ E_100e800e:
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = t7;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t8 = pnx_gcall(0x10310ed5u, 0x0u, 0u, 0u, 0u, 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
+    t8 = pnx_gcall_at(pnx_esp, 0x10310ed5u, 0x0u, 0u, 0u, 0u, 0u);
     t9 = (*out_ecx);
     t10 = (*out_edx);
     eax = t8;
@@ -106,8 +105,8 @@ E_100e800e:
     edx = t10;
 E_100e801a:
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
-    t11 = (gcFriendPolDbFormRelease((*out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    pnx_esp = pnx_sp0_src - 0x0u;
+    t11 = (gcFriendPolDbFormRelease((*out_eax), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t12 = (*out_edx);
     eax = t11;
     edx = t12;
@@ -118,8 +117,8 @@ L_100e8025: ;
 E_100e8025:
     t13 = xi_ld32(XI_PTR(unsigned char *, eax) + (2044));
     *out_eax = t13;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t14 = fn_10312fd6(t13);
+    pnx_esp = pnx_sp0_src - 0x0u;
+    t14 = fn_10312fd6(t13, (pnx_esp - 0x8u));
     t15 = (*out_edx);
     eax = t14;
     edx = t15;
@@ -137,8 +136,8 @@ E_100e804f:
         *out_eax = eax + 0x7f4u;
         *out_ecx = ecx;
         *out_edx = eax + 0x800u;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-        t16 = (NetCellFont_AcquireIfFree(0xau, 0x100f19d0u, 0x100f19f0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        pnx_esp = pnx_sp0_src - 0xcu;
+        t16 = (NetCellFont_AcquireIfFree(0xau, 0x100f19d0u, 0x100f19f0u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t17 = (*out_ecx);
         t18 = (*out_edx);
         ecx = t17;
@@ -149,7 +148,7 @@ E_100e804f:
 E_100e8072:
         *out_eax = eax;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (0)));
+        pnx_esp = pnx_sp0_src - 0x0u;
         t19 = (NetCellFont_InitEntry(eax, loc_c, loc_8, 0x100e8090u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
         t20 = (*out_edx);
         eax = t19;

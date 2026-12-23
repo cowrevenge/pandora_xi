@@ -4,15 +4,14 @@
 #include "CTkHelp_SetHelpString_1013a320.h"
 #include "menu_abisortw_fn_10221f50_10221f50.h"
 
-void currency_window_OnDrawPrimitive_step_OnDrawPrimitive_a(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void currency_window_OnDrawPrimitive_step_OnDrawPrimitive_a(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[76];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 36;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -34,16 +33,16 @@ uint32_t eax;
     default: break;
     }
 E_1022a810:
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    (menu_abisortw_fn_10221f50(0u, (struct menu_abisortw *)(uintptr_t)(uintptr_t)(self), in_ebp, in_ebx, in_edi, in_esi, in_ebp, in_ebx, in_edi, in_esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
+    (menu_abisortw_fn_10221f50(0u, (struct menu_abisortw *)(uintptr_t)(uintptr_t)(self), in_ebp, in_ebx, in_edi, in_esi, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t1 = (*out_edx);
     edx = t1;
 E_1022a818:
     t2 = xi_ld16(XI_PTR(unsigned char *, 0x103862ceu + xi_ld32(self + (48)) * 8u));
     *out_eax = t2;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t3 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xeu, (uint32_t)(uintptr_t)(t2));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
+    t3 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xeu, (uint32_t)(uintptr_t)(t2));
     t4 = (*out_edx);
     eax = t3;
     edx = t4;
@@ -57,8 +56,8 @@ E_1022a82d:
 E_1022a83b:
     if (ecx == 0u) goto L_1022a855;
 E_1022a83f:
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
-    (CTkHelp_SetHelpString(eax, ecx, edx), 0u);
+    pnx_esp = pnx_sp0_src - 0x0u;
+    (CTkHelp_SetHelpString(ecx, eax, eax, 2u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
 E_1022a847:
     *out_esi = in_esi;
     return;
@@ -67,8 +66,8 @@ E_1022a848:
     if (ecx != 0u)
     {
 E_1022a84c:
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        (CTkHelp_SetHelpString(eax, ecx, edx), 0u);
+        pnx_esp = pnx_sp0_src - 0x0u;
+        (CTkHelp_SetHelpString(ecx, 0u, 0u, 2u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     }
 L_1022a855: ;
 E_1022a855:

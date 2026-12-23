@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void XiEvent_CodeSendEventUpdate(unsigned char *self, uint32_t *out_eax);
+void XiEvent_CodeSendEventUpdate(unsigned char *self, uint32_t pnx_sp0_src, uint32_t *out_eax);

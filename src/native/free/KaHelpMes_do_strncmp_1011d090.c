@@ -2,11 +2,10 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KaHelpMes_do_strncmp_1011d090.h"
 
-uint32_t KaHelpMes_do_strncmp(uint32_t arg1, uint32_t in_df, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t KaHelpMes_do_strncmp(uint32_t arg1, uint32_t in_df, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[160];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 120;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x58u;
 unsigned af;
     unsigned cf;
     uint32_t eax;
@@ -29,7 +28,7 @@ unsigned af;
     unsigned zf;
 ;
     t1 = (XI_GLOBAL(uint32_t, 0x1036c9a4u));
-    xi_st16(XI_PTRP(unsigned char *, pnx_sp0) + (-64), (uint16_t)((XI_GLOBAL(uint16_t, 0x1034f2b8u))));
+    xi_st16(XI_PTR(unsigned char *, pnx_sp0_src) + (-64), (uint16_t)((XI_GLOBAL(uint16_t, 0x1034f2b8u))));
     xi_st32(pnx_sp0 + (-62), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-48), (uint32_t)(t1));
     t2 = (XI_GLOBAL(uint8_t, 0x1036c9a2u));
@@ -56,7 +55,7 @@ unsigned af;
     xi_st16(pnx_sp0 + (-3), (uint16_t)(0u));
     xi_st8(pnx_sp0 + (-17), (uint8_t)(0u));
     xi_st8(pnx_sp0 + (-1), (uint8_t)(0u));
-    edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64));
+    edi = (uint32_t)(pnx_sp0_src + (uint32_t)(-64));
     eax = 0u;
     ecx = 0xffffffffu;
     cf = 0u;
@@ -72,8 +71,8 @@ unsigned af;
         goto L_1011d15f;
     }
     ecx = ~ecx - 1u;
-    edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64));
-    esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64));
+    edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-64));
+    esi = (uint32_t)(pnx_sp0_src + (uint32_t)(-64));
 L_1011d12d: ;
     edi = edx;
     eax = 0u;
@@ -92,8 +91,8 @@ L_1011d12d: ;
     *out_eax = arg1 - t5;
     *out_ecx = t5;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (-92), xi_ld32(pnx_sp0 + (-68)));
-    t6 = pnx_gcall(0x10312980u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(arg1 - t5), (uint32_t)(uintptr_t)(edx), (uint32_t)(uintptr_t)(t5), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x5cu);
+    t6 = pnx_gcall_at(pnx_esp, 0x10312980u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(arg1 - t5), (uint32_t)(uintptr_t)(edx), (uint32_t)(uintptr_t)(t5), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
     t7 = (*out_ecx);
     t8 = (*out_edx);
     if (t6 == 0u)

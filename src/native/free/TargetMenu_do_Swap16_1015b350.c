@@ -4,12 +4,11 @@
 #include "ByteSwap_Swap16_1000d100.h"
 #include "ByteSwap_Swap32_1000d120.h"
 
-void TargetMenu_do_Swap16(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
+void TargetMenu_do_Swap16(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
@@ -55,7 +54,7 @@ L_1015b362: ;
         t1 = (eax & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, esi) + (-4));
         *out_ecx = ecx;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         t2 = (ByteSwap_Swap16(t1, &pnx_callee_eax), 0u);
         t3 = (*out_ecx);
         t4 = (*out_edx);
@@ -64,7 +63,7 @@ L_1015b362: ;
         t6 = (t3 & 0xffff0000u) | t5;
         *out_ecx = t6;
         *out_edx = t4;
-        xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
+        pnx_esp = pnx_sp0_src - 0x8u;
         t7 = (ByteSwap_Swap16(t6, &pnx_callee_eax), 0u);
         t8 = (*out_ecx);
         t9 = (*out_edx);
@@ -73,27 +72,27 @@ L_1015b362: ;
         t11 = (t9 & 0xffff0000u) | t10;
         *out_ecx = t8;
         *out_edx = t11;
-        xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
+        pnx_esp = pnx_sp0_src - 0xcu;
         t12 = (ByteSwap_Swap16(t11, &pnx_callee_eax), 0u);
         t13 = (*out_ecx);
         t14 = (*out_edx);
         xi_st16(XI_PTR(unsigned char *, esi) + (0), (uint16_t)((uint16_t)t12));
         t15 = xi_ld32(XI_PTR(unsigned char *, esi) + (4));
         *out_edx = t14;
-        xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-20)));
+        pnx_esp = pnx_sp0_src - 0x10u;
         t16 = (ByteSwap_Swap32(t15, &pnx_callee_eax), 0u);
         t17 = (*out_edx);
         t18 = xi_ld32(XI_PTR(unsigned char *, esi) + (8));
         xi_st32(XI_PTR(unsigned char *, esi) + (4), (uint32_t)(t16));
         *out_ecx = t18;
-        xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-24)));
+        pnx_esp = pnx_sp0_src - 0x14u;
         t19 = (ByteSwap_Swap32(t18, &pnx_callee_eax), 0u);
         t20 = (*out_ecx);
         t21 = xi_ld32(XI_PTR(unsigned char *, esi) + (12));
         xi_st32(XI_PTR(unsigned char *, esi) + (8), (uint32_t)(t19));
         *out_ecx = t20;
         *out_edx = t21;
-        xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-28)));
+        pnx_esp = pnx_sp0_src - 0x18u;
         t22 = (ByteSwap_Swap32(t21, &pnx_callee_eax), 0u);
         t23 = (*out_ecx);
         t24 = (*out_edx);

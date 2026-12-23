@@ -4,11 +4,10 @@
 #include "Allocator_Generic_10311bfb.h"
 #include "operator_delete_10311bf0.h"
 
-void XiString_compare_routine(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void XiString_compare_routine(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[84];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 44;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0xcu;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
@@ -40,8 +39,8 @@ E_1018d380:
     {
 E_1018d38d:
         *out_eax = in_eax;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        t1 = Allocator_Generic(arg1, (*out_eax), in_edx, (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
+        t1 = Allocator_Generic(arg1, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
         t2 = (*out_edx);
         if (xi_ld32(self + (0)) == 0u)
         {
@@ -72,7 +71,7 @@ E_1018d3a1:
 E_1018d3ab:
             *out_eax = xi_ld32(self + (0));
             t4 = xi_ld32(self + (0));
-            xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
+            pnx_esp = pnx_sp0_src - 0xcu;
             t5 = operator_delete(t4, (*out_eax));
             t6 = (*out_edx);
             eax = t5;

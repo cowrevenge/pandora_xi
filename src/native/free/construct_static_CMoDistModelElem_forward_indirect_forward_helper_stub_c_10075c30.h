@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void construct_static_CMoDistModelElem_forward_indirect_forward_helper_stub_c(uint32_t in_eax, uint32_t in_edx, uint32_t in_esi);
+void construct_static_CMoDistModelElem_forward_indirect_forward_helper_stub_c(uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src);

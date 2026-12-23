@@ -3,8 +3,9 @@
 #include "registry_save_pad_config_wrapper_10002820.h"
 #include "registry_save_pad_config_10002840.h"
 
-void registry_save_pad_config_wrapper(uint32_t param_1, uint32_t in_eax, uint32_t *out_edx)
+void registry_save_pad_config_wrapper(uint32_t param_1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -16,7 +17,7 @@ void registry_save_pad_config_wrapper(uint32_t param_1, uint32_t in_eax, uint32_
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if (xi_ld32(XI_PTR(unsigned char *, param_1) + (148)) != 0) {
-        (registry_save_pad_config(XI_CAST(unsigned char *, param_1), 1u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+        (registry_save_pad_config(XI_CAST(unsigned char *, param_1), 1u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
       }
       return;
 /* COW_LIFTED END */

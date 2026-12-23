@@ -3,7 +3,7 @@
 #include "CTkMenuMng_OnCalc_forward_helper_inner_step_102250f0.h"
 #include "XiEvent_CodeDeliveryBox_touch_globals_helper_10014d60.h"
 
-void CTkMenuMng_OnCalc_forward_helper_inner_step(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void CTkMenuMng_OnCalc_forward_helper_inner_step(uint32_t param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control

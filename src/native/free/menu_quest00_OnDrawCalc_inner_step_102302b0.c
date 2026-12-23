@@ -3,8 +3,9 @@
 #include "menu_quest00_OnDrawCalc_inner_step_102302b0.h"
 #include "send_0x118_unity_toggle_wrapper_10230310.h"
 
-void menu_quest00_OnDrawCalc_inner_step(unsigned char *self, uint32_t in_esi, uint32_t *out_eax)
+void menu_quest00_OnDrawCalc_inner_step(unsigned char *self, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_esi = 0u;
 uint8_t v = xi_ld8(self + (111));
@@ -20,5 +21,5 @@ uint8_t v = xi_ld8(self + (111));
         *out_eax = ((*out_eax) & 0xFFFFFF00u) | (uint32_t)v;
     }
 
-    (send_0x118_unity_toggle_wrapper(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), in_esi, in_esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, &pnx_callee_esi), 0u);
+    (send_0x118_unity_toggle_wrapper(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), in_esi, in_esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, &pnx_callee_esi), 0u);
 }

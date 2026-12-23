@@ -6,12 +6,11 @@
 #include "XiAtelBuff_XiAtelBuff_can_dig_1009aaf0.h"
 #include "XiAtelBuff_fn_10092900_10092900.h"
 
-void Acter_update_mount_state(uint32_t arg1, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void Acter_update_mount_state(uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -24,7 +23,7 @@ uint32_t eax;
     uint32_t t7;
     uint32_t t8;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t1 = CalcMove_fn_10095680(XI_CAST(struct CalcMove *, arg1), 0xffu);
     t2 = (*out_ecx);
     t3 = (*out_edx);
@@ -35,7 +34,7 @@ uint32_t eax;
         edx = t3;
         *out_eax = eax;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+        pnx_esp = pnx_sp0_src - 0x4u;
         t4 = CalcMove_fn_100956a0(XI_CAST(struct CalcMove *, ecx), 0xffu);
         t5 = (*out_ecx);
         t6 = (*out_edx);
@@ -46,8 +45,8 @@ uint32_t eax;
             edx = t6;
             *out_eax = eax;
             *out_edx = edx;
-            xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-            t7 = (XiAtelBuff_XiAtelBuff_can_dig(ecx, eax, ecx, edx, &pnx_callee_eax), 0u);
+            pnx_esp = pnx_sp0_src - 0x4u;
+            t7 = (XiAtelBuff_XiAtelBuff_can_dig(ecx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t8 = (*out_edx);
             if ((uint8_t)t7 == 1u)
             {
@@ -56,8 +55,8 @@ uint32_t eax;
                 if (xi_ld16(XI_PTR(unsigned char *, arg1) + (626)) != 0u) goto L_10095e6f;
                 if (!(xi_ld8(XI_PTR(unsigned char *, arg1) + (628)) & 1u)) goto L_10095e86;
 L_10095e6f: ;
-                xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-                (XiAtelBuff_fn_10092900(XI_CAST(struct XiAtelBuff *, arg1), edx, 0u, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                pnx_esp = pnx_sp0_src - 0x4u;
+                (XiAtelBuff_fn_10092900(XI_CAST(struct XiAtelBuff *, arg1), edx, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                 xi_st8(XI_PTR(unsigned char *, arg1) + (628), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, arg1) + (628)) & 0xfeu));
                 xi_st16(XI_PTR(unsigned char *, arg1) + (626), (uint16_t)(0u));
             }

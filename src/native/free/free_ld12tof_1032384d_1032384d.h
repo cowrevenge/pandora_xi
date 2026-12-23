@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void free_ld12tof_1032384d(uint32_t arg1, uint32_t arg2);
+void free_ld12tof_1032384d(uint32_t arg1, uint32_t arg2, uint32_t pnx_sp0_src);

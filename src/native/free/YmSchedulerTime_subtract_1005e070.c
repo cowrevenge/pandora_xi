@@ -3,17 +3,16 @@
 #include "YmSchedulerTime_subtract_1005e070.h"
 #include "Time_SetNormalized_1018bbc0.h"
 
-void YmSchedulerTime_subtract(unsigned char *self, uint32_t arg_0x4, uint32_t arg_0x8)
+void YmSchedulerTime_subtract(unsigned char *self, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    uint32_t pnx_callee_edx = 0u;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 uint32_t eax = xi_ld32(self + (0));
     uint32_t edx = arg_0x8;
     eax = eax - edx;
 
-    (Time_SetNormalized((uint32_t)(uintptr_t)(pnx_sp0 + (8)), eax, edx, &pnx_callee_eax), 0u);
+    (Time_SetNormalized((uint32_t)(pnx_sp0_src + (uint32_t)(8)), eax, &pnx_callee_eax, &pnx_callee_edx), 0u);
 
     eax = arg_0x4;
     edx = arg_0x8;

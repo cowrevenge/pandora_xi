@@ -3,11 +3,10 @@
 #include "StAvatar_GetValue2B_10251390.h"
 #include "Mdl_GetEntryTable_1026f510.h"
 
-uint32_t StAvatar_GetValue2B(uint32_t obj, uint32_t *out, uint32_t edi, uint32_t esi, uint32_t saved_edi, uint32_t saved_esi, uint32_t arg_0x8, uint32_t *out_edi, uint32_t *out_esi)
+uint32_t StAvatar_GetValue2B(uint32_t obj, uint32_t *out, uint32_t edi, uint32_t esi, uint32_t saved_edi, uint32_t saved_esi, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t *out_edi, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[80];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 40;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x8u;
 *(uint32_t *)((char *)(out) + 0u) = (uint32_t)(0u);
 ;
 
@@ -27,16 +26,16 @@ uint32_t StAvatar_GetValue2B(uint32_t obj, uint32_t *out, uint32_t edi, uint32_t
 
     /*
        Original stack before the call:
-         [(uint32_t)(uintptr_t)(pnx_sp0 + (8))] is the second stack argument, whose address is passed as param_1.
+         [(uint32_t)(pnx_sp0_src + (uint32_t)(8))] is the second stack argument, whose address is passed as param_1.
          The original had already pushed esi and edi, so emulate that caller frame
-         below (uint32_t)(uintptr_t)(pnx_sp0 + (0)) before invoking the callee.
+         below (uint32_t)(pnx_sp0_src + (uint32_t)(0)) before invoking the callee.
     */
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     xi_st32(pnx_sp0 + (-4), (uint32_t)(saved_esi));
     xi_st32(pnx_sp0 + (-8), (uint32_t)(saved_edi));
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+    pnx_esp = pnx_sp0_src - 0x8u;
 
-    Mdl_GetEntryTable((uint32_t)(uintptr_t)(pnx_sp0 + (8)), 0u);
+    Mdl_GetEntryTable((uint32_t)(pnx_sp0_src + (uint32_t)(8)), 0u);
 
     const uint32_t eax = xi_ld32(XI_PTR(unsigned char *, obj) + (12));
     const uint32_t edx = arg_0x8;

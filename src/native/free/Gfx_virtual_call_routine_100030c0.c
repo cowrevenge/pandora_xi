@@ -3,11 +3,10 @@
 #include "Gfx_virtual_call_routine_100030c0.h"
 #include "operator_delete_10311bf0.h"
 
-void Gfx_virtual_call_routine(unsigned char *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void Gfx_virtual_call_routine(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -32,8 +31,8 @@ uint32_t eax;
         eax = t1;
         *out_edx = in_edx;
         t2 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (8))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t2), (uint32_t)(uintptr_t)(eax));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (8))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t2), (uint32_t)(uintptr_t)(eax));
         t3 = (*out_ecx);
         t4 = (*out_edx);
         xi_st32(self + (8), (uint32_t)(0u));
@@ -50,8 +49,8 @@ uint32_t eax;
         *out_eax = eax;
         *out_edx = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
         t5 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
-        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t6 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t5) + (8))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(eax));
+        pnx_esp = pnx_sp0_src - 0x4u;
+        t6 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t5) + (8))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(eax));
         t7 = (*out_ecx);
         t8 = (*out_edx);
         xi_st32(self + (4), (uint32_t)(0u));
@@ -62,7 +61,7 @@ uint32_t eax;
     if (xi_ld32(self + (68)) != 0u)
     {
         esi = xi_ld32(self + (68));
-        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+        pnx_esp = pnx_sp0_src - 0x4u;
         operator_delete(esi, (*out_eax));
     }
     return;

@@ -4,12 +4,11 @@
 #include "FsCSKLogicSubA_vector_deleting_dtor_shared_step_101b4610.h"
 #include "FsCandidateList_free_101b48b0.h"
 
-void FsCandidateMenu_dtor_items(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void FsCandidateMenu_dtor_items(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -18,15 +17,15 @@ uint32_t eax;
     uint32_t t3;
     uint32_t t4;
     xi_st32(self + (0), (uint32_t)(0x103379c4u));
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = (uint32_t)(uintptr_t)((FsCandidateList_free((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, in_eax, in_edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t1 = (uint32_t)(uintptr_t)((FsCandidateList_free((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, in_eax, in_edx, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u));
     eax = t1;
     ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x3c8u);
     edx = 0x3cu;
 L_101b479a: ;
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
+    pnx_esp = pnx_sp0_src - 0x4u;
     t2 = (FsCSKLogicSubA_vector_deleting_dtor_shared_step(XI_CAST(uint32_t *, ecx - 0x10u)), 0u);
     t3 = (*out_ecx);
     t4 = (*out_edx);

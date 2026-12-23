@@ -3,12 +3,11 @@
 #include "CTkSpoolMsgBase_DisableDraw_10136510.h"
 #include "CTkMenuCtrlData_DisableDrawButton_101192b0.h"
 
-void CTkSpoolMsgBase_DisableDraw(unsigned char *self, uint32_t in_eax)
+void CTkSpoolMsgBase_DisableDraw(unsigned char *self, uint32_t in_eax, uint32_t pnx_sp0_src)
 {
     uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     if (xi_ld8(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (106)) == 0u) goto L_10136553;
@@ -19,14 +18,14 @@ uint32_t eax;
         goto L_1013653c;
     }
     eax = (in_eax & 0xffffff00u) | xi_ld8(self + (72));
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    (CTkMenuCtrlData_DisableDrawButton(XI_CAST(unsigned char *, ecx), 1u, 0u, 0u, &pnx_callee_edx), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    (CTkMenuCtrlData_DisableDrawButton(XI_CAST(unsigned char *, ecx), 1u, 0u, 0u, (pnx_esp - 0xcu), &pnx_callee_edx), 0u);
     xi_st8(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (98), (uint8_t)(0u));
     xi_st8(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (105), (uint8_t)(0u));
     return;
 L_1013653c: ;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    (CTkMenuCtrlData_DisableDrawButton(XI_CAST(unsigned char *, ecx), 1u, 0u, 0u, &pnx_callee_edx), 0u);
+    pnx_esp = pnx_sp0_src - 0x8u;
+    (CTkMenuCtrlData_DisableDrawButton(XI_CAST(unsigned char *, ecx), 1u, 0u, 0u, (pnx_esp - 0xcu), &pnx_callee_edx), 0u);
     xi_st8(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (98), (uint8_t)(0u));
     xi_st8(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (105), (uint8_t)(0u));
     xi_st8(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (106), (uint8_t)(0u));

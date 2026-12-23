@@ -5,13 +5,11 @@
 #include "ZoneMap_GetHitCount_1016c150.h"
 #include "camera_manager_get_current_camera_10015250.h"
 
-void KO_Init(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+void KO_Init(unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[96];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 56;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x18u;
 uint32_t ecx;
     uint32_t edx;
     uint32_t t1;
@@ -31,28 +29,28 @@ uint32_t ecx;
 ;
     xi_st32(pnx_sp0 + (-16), (uint32_t)(in_esi));
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (-28), xi_ld32(pnx_sp0 + (-16)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x1cu);
     t1 = (uint32_t)(uintptr_t)((ZoneMap_GetHitCount((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x178u), &pnx_callee_eax), 0u));
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     xi_st32(self + (233772), (uint32_t)(t1));
     *out_ecx = t2;
     *out_edx = t3;
     t4 = (camera_manager_get_current_camera(&pnx_callee_eax), 0u);
-    t5 = in_ecx;
-    t6 = machine_edx;
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
     if (t4 == 0u) goto L_101793f5;
     ecx = t5;
     edx = t6;
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+    pnx_esp = pnx_sp0_src - 0x10u;
     t7 = (camera_manager_get_current_camera(&pnx_callee_eax), 0u);
-    t8 = in_ecx;
-    t9 = machine_edx;
+    t8 = (*out_ecx);
+    t9 = (*out_edx);
     xi_st32(pnx_sp0 + (-20), (uint32_t)(t7 + 0x44u));
-    xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))));
-    VCalibrate2_fn_10026eb0(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))), t7 + 0x44u, 0u, edx, &pnx_callee_eax, &pnx_callee_edx);
+    xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-12))));
+    VCalibrate2_fn_10026eb0(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-12))), t7 + 0x44u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
     t10 = xi_ld32(pnx_sp0 + (-12));
     t11 = xi_ld32(pnx_sp0 + (-4));
     t12 = xi_ld32(pnx_sp0 + (-8));

@@ -5,11 +5,10 @@
 #include "ElemCurve_Evaluate_10054500.h"
 #include "free_CIfmod_103138fa_103138fa.h"
 
-uint32_t WorkKeyTimeRot_GetFrameValue(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t in_fswx, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t WorkKeyTimeRot_GetFrameValue(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 double d10;
     double d11;
     double d12;
@@ -55,9 +54,9 @@ E_1003df16:
 E_1003df2e:
         t6 = arg_0x4;
         *out_edx = t6;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
 
-        t7 = ElemCurve_Evaluate(0u, XI_CAST(unsigned char *, eax), t6, eax, (*out_edx), in_fswx, t6, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx));
+        t7 = ElemCurve_Evaluate(0u, XI_CAST(unsigned char *, eax), t6, eax, in_fswx, (pnx_esp - 0x8u), t6, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx));
         t8 = (*out_ecx);
         t9 = (*out_edx);
         d10 = xi_fpop(pnx_st, pnx_top);
@@ -73,9 +72,9 @@ E_1003df2e:
 E_1003df20:
         t1 = arg_0x4;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
 
-        t2 = ElemCurve_EvaluateEaseInOut(0u, XI_CAST(unsigned char *, eax), t1, eax, (*out_edx), in_fswx, eax, t1, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx));
+        t2 = ElemCurve_EvaluateEaseInOut(0u, XI_CAST(unsigned char *, eax), t1, eax, in_fswx, eax, (pnx_esp - 0x8u), t1, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx));
         t3 = (*out_ecx);
         t4 = (*out_edx);
         d5 = xi_fpop(pnx_st, pnx_top);
@@ -91,7 +90,7 @@ E_1003df3a:
     d12 = (double)arg_0x4;
     xi_fpush(pnx_st, pnx_top, d12);
     xi_fpush(pnx_st, pnx_top, d11);
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+    pnx_esp = pnx_sp0_src - 0x0u;
 
     t13 = free_CIfmod_103138fa(eax, (uint32_t *)(uintptr_t)(out_edx));
     d14 = xi_fpop(pnx_st, pnx_top);

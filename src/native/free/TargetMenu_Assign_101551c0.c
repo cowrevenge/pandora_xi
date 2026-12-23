@@ -4,11 +4,10 @@
 #include "Allocator_Generic_10311bfb.h"
 #include "Entry_SetFields4_10154fc0.h"
 
-void TargetMenu_Assign(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void TargetMenu_Assign(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[112];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 72;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x28u;
 unsigned af;
     unsigned cf;
     uint32_t eax;
@@ -63,8 +62,8 @@ unsigned af;
     default: break;
     }
 E_101551c0:
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-24)));
-    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (0))) + (4))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
+    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (0))) + (4))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)));
     t1 = (*out_ecx);
     ecx = t1;
 E_101551cf:
@@ -121,8 +120,8 @@ E_10155209:
 E_1015520f:
     t5 = ebx + ecx + edx;
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-16)));
-    t6 = Allocator_Generic(t5, (*out_eax), edx, (uint32_t *)(uintptr_t)(out_edx));
+    pnx_esp = pnx_sp0_src - 0x10u;
+    t6 = Allocator_Generic(t5, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
     eax = t6;
 E_10155219:
     xi_st32(self + (4), (uint32_t)(eax));
@@ -179,7 +178,7 @@ E_10155267:
     }
 E_1015529f:
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-24)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
     (Entry_SetFields4((uint32_t *)(uintptr_t)(uintptr_t)(self + 0x14u), loc_28, loc_24, loc_20, arg5), 0u);
     t16 = (*out_ecx);
     t17 = (*out_edx);
@@ -203,8 +202,8 @@ E_101552b4:
             *out_eax = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
             *out_edx = edx;
             t18 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
-            xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-            t19 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t18) + (32))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(ecx));
+        pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
+            t19 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t18) + (32))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(ecx));
             t20 = (*out_edx);
             eax = t19;
             edx = t20;

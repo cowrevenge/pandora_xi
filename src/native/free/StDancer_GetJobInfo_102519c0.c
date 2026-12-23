@@ -3,13 +3,12 @@
 #include "StDancer_GetJobInfo_102519c0.h"
 #include "StAvatarGetMonolith_10250c40.h"
 
-uint32_t StDancer_GetJobInfo(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_fswx, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx)
+uint32_t StDancer_GetJobInfo(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx)
 {
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[108];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 68;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x24u;
 double d4;
     double d5;
     double d6;
@@ -43,15 +42,15 @@ E_102519c0:
         goto L_10251a92;
     }
 E_102519ce:
-    xi_st32(pnx_sp0 + (-20), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
-    xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (8))));
+    xi_st32(pnx_sp0 + (-20), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
+    xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(8))));
     t1 = arg_0x8 - 1u;
     xi_st32(pnx_sp0 + (-28), (uint32_t)(t1));
     xi_st32(pnx_sp0 + (-32), (uint32_t)(arg1));
     xi_st32(pnx_sp0 + (-36), (uint32_t)(0x10669158u));
     *out_eax = arg1;
-    xi_st32(pnx_sp0 + (-40), xi_ld32(pnx_sp0 + (-16)));
-    t2 = StAvatarGetMonolith(0x10669158u, arg1, t1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (8)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), 0u, 0u, 0u, t1, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx, &pnx_callee_esi);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
+    t2 = StAvatarGetMonolith(0x10669158u, arg1, t1, (uint32_t)(pnx_sp0_src + (uint32_t)(8)), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), 0u, 0u, 0u, (pnx_esp - 0x18u), t1, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx, &pnx_callee_esi);
     eax = t2;
 E_102519ed:
     if (eax != 0u) goto L_10251a92;

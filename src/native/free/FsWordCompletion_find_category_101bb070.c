@@ -14,7 +14,7 @@ uint32_t eax;
     {
         eax = 0u;
         edx = xi_ld32(self + (552));
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     }
     else
     {

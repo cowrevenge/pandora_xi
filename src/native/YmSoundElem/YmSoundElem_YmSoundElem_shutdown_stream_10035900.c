@@ -5,8 +5,9 @@
 #include "YmSoundElem_shutdown_stream_step_sound_stream_thread_stop_10245d50.h"
 #include "operator_delete_10311bf0.h"
 
-void YmSoundElem_YmSoundElem_shutdown_stream(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void YmSoundElem_YmSoundElem_shutdown_stream(uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -15,10 +16,10 @@ void YmSoundElem_YmSoundElem_shutdown_stream(uint32_t in_eax, uint32_t *out_ecx,
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
     if ((XI_GLOBAL(uint32_t, 0x1046393cu)) != 0) {
-        YmSoundElem_shutdown_stream_step_SendCmd6(XI_CAST(unsigned char *, (*out_ecx)), in_eax, 0u, 0u, (*out_edx), 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        YmSoundElem_shutdown_stream_step_SendCmd6(XI_CAST(unsigned char *, (*out_ecx)), in_eax, 0u, 0u, (*out_edx), 0u, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         iVar1 = (XI_GLOBAL(uint32_t, 0x1046393cu));
         if ((XI_GLOBAL(uint32_t, 0x1046393cu)) != 0) {
-          (YmSoundElem_shutdown_stream_step_sound_stream_thread_stop(XI_CAST(unsigned char *, (*out_ecx)), 0u, 0u, 0u, (*out_edx), 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+          (YmSoundElem_shutdown_stream_step_sound_stream_thread_stop(XI_CAST(unsigned char *, (*out_ecx)), 0u, 0u, 0u, (*out_edx), 0u, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
           operator_delete(iVar1, in_eax);
           XI_GLOBAL(uint32_t, 0x1046393cu) = (uint32_t)(0);
 ;

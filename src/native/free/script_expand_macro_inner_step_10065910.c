@@ -4,12 +4,11 @@
 #include "script_dump_defines_reset_member_helper_1006bb10.h"
 #include "script_expand_macro_inner_step_inner_step_1006bb20.h"
 
-uint32_t script_expand_macro_inner_step(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t script_expand_macro_inner_step(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t cf;
     uint32_t eax;
     uint32_t ecx;
@@ -23,7 +22,7 @@ uint32_t cf;
     uint32_t t5;
     uint32_t t6;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t1 = (uint32_t)(uintptr_t)((script_dump_defines_reset_member_helper((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x100u)), 0u));
     t2 = (*out_edx);
     *out_edx = t2;
@@ -68,7 +67,7 @@ L_1006595f: ;
     if (ecx == 0u) goto L_10065979;
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+    pnx_esp = pnx_sp0_src - 0x10u;
     t5 = (uint32_t)(uintptr_t)((script_expand_macro_inner_step_inner_step((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x100u), &pnx_callee_eax), 0u));
     t6 = (*out_edx);
     if (t5 != 0u)

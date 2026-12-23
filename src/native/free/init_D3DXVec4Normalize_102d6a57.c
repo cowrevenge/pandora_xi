@@ -3,23 +3,22 @@
 #include "init_D3DXVec4Normalize_102d6a57.h"
 #include "D3DXCpuOptimizations_102e7670.h"
 
-uint32_t init_D3DXVec4Normalize(uint32_t in_eax, uint32_t arg_0x4, uint32_t arg_0x8)
+uint32_t init_D3DXVec4Normalize(uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8)
 {
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 /*
        102d6a57: push 1
        102d6a59: call 0x102e7670
 
        The callee is stdcall and ends in ret 4, so it pops its one argument
-       word.  This leaves esp equal to (uint32_t)(uintptr_t)(pnx_sp0 + (0)) again before the tail jump.
+       word.  This leaves esp equal to (uint32_t)(pnx_sp0_src + (uint32_t)(0)) again before the tail jump.
     */
-    D3DXCpuOptimizations(1u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 1u, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
+    D3DXCpuOptimizations(1u, in_eax, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), 1u, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
 
     /*
        102d6a5e: jmp dword ptr [0x103cc430]
@@ -31,7 +30,7 @@ uint32_t init_D3DXVec4Normalize(uint32_t in_eax, uint32_t arg_0x4, uint32_t arg_
     */
     const uint32_t target = (XI_GLOBAL(uint32_t, 0x103cc430u));
 
-    pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(arg_0x4), (uint32_t)(uintptr_t)(arg_0x8));
+    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(arg_0x4), (uint32_t)(uintptr_t)(arg_0x8));
 
     return in_eax;
     return 0u;

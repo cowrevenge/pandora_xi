@@ -4,8 +4,9 @@
 #include "SqMem_AllocZeroed_10275d60.h"
 #include "sqmdModelPreallocate_10279130.h"
 
-void sqmdParseItemCount_in_file_sqmdModel_d(uint32_t *param_1, uint32_t param_2, uint32_t in_edi, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
+void sqmdParseItemCount_in_file_sqmdModel_d(uint32_t *param_1, uint32_t param_2, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -16,12 +17,12 @@ void sqmdParseItemCount_in_file_sqmdModel_d(uint32_t *param_1, uint32_t param_2,
     char cVar2;
     uint32_t uVar3;
     iVar1 = (XI_GLOBAL(uint32_t, 0x1099d204u)) + param_2;
-      cVar2 = sqmdModelPreallocate(XI_CAST(unsigned char *, (*out_ecx)), in_edi, in_esi, (*out_edx), (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+      cVar2 = sqmdModelPreallocate(XI_CAST(unsigned char *, (*out_ecx)), in_edi, in_esi, (*out_edx), (*out_edx), (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       if (cVar2 != '\0') {
-        uVar3 = (SqMem_AllocZeroed(in_esi, 4u, 272316396u, 1233u, param_2, (*out_ecx), 0u, (*out_edx), 0u, &pnx_callee_eax), 0u);
+        uVar3 = (SqMem_AllocZeroed(in_esi, 4u, 272316396u, 1233u, 0u, 0u, in_edi, in_esi, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
         *(uint32_t *)((char *)(param_1) + 60u) = (uint32_t)(uVar3);
 ;
-        uVar3 = (SqMem_AllocZeroed(in_esi, 4u, 272316396u, 1234u, param_2, (*out_ecx), 0u, (*out_edx), 0u, &pnx_callee_eax), 0u);
+        uVar3 = (SqMem_AllocZeroed(in_esi, 4u, 272316396u, 1234u, 0u, 0u, in_edi, in_esi, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
         *(uint32_t *)((char *)(param_1) + 64u) = (uint32_t)(uVar3);
 ;
         *(uint32_t *)((char *)(param_1) + 72u) = (uint32_t)(iVar1);

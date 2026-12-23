@@ -9,11 +9,10 @@
 #include "recv_0x075_battlefield_inner_step_e_100878d0.h"
 #include "recv_0x075_battlefield_inner_step_f_100878b0.h"
 
-uint32_t recv_0x075_battlefield(unsigned char *self, uint32_t arg3, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t recv_0x075_battlefield(unsigned char *self, uint32_t arg3, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -53,7 +52,7 @@ uint32_t eax;
     *out_eax = t1;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t2 = (recv_0x075_battlefield_inner_step_f(t1), 0u);
     t3 = (*out_ecx);
     t4 = (*out_edx);
@@ -64,7 +63,7 @@ uint32_t eax;
         edx = t4;
         *out_ecx = ecx;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+        pnx_esp = pnx_sp0_src - 0x4u;
         t11 = recv_0x075_battlefield_inner_step_d((*out_ecx));
         t12 = (*out_ecx);
         t13 = (*out_edx);
@@ -78,7 +77,7 @@ uint32_t eax;
         t6 = xi_ld32(XI_PTR(unsigned char *, arg3) + (12));
         t7 = xi_ld32(XI_PTR(unsigned char *, arg3) + (8));
         *out_ecx = t5;
-        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+        pnx_esp = pnx_sp0_src - 0x4u;
         t8 = (recv_0x075_battlefield_inner_step_e(t7, t6, t5, t7), 0u);
         t9 = (*out_ecx);
         t10 = (*out_edx);
@@ -90,7 +89,7 @@ uint32_t eax;
     {
         *out_ecx = ecx;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+        pnx_esp = pnx_sp0_src - 0x4u;
         t17 = recv_0x075_battlefield_inner_step_b(eax);
         t18 = (*out_ecx);
         t19 = (*out_edx);
@@ -102,7 +101,7 @@ uint32_t eax;
     {
         *out_eax = eax;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+        pnx_esp = pnx_sp0_src - 0x4u;
         t14 = (recv_0x075_battlefield_inner_step_c(arg3 + 0x28u, 0u, eax), 0u);
         t15 = (*out_ecx);
         t16 = (*out_edx);
@@ -115,7 +114,7 @@ uint32_t eax;
         t20 = (edx & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, arg3) + (170));
         t21 = (eax & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, arg3) + (168));
         *out_edx = t20;
-        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+        pnx_esp = pnx_sp0_src - 0x4u;
         t22 = (GmTellInit(t21, t20), 0u);
         t23 = (*out_ecx);
         t24 = (*out_edx);
@@ -126,7 +125,7 @@ uint32_t eax;
     if ((xi_ld8(XI_PTR(unsigned char *, arg3) + (36)) & 8u) != 0u)
     {
         t25 = (ecx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg3) + (38));
-        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+        pnx_esp = pnx_sp0_src - 0x4u;
         (recv_0x075_battlefield_inner_step(t25), 0u);
     }
     t26 = xi_ld32(XI_PTR(unsigned char *, arg3) + (32));
@@ -136,8 +135,8 @@ uint32_t eax;
     t30 = (t27 & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg3) + (37));
     *out_eax = t30;
     *out_edx = t29;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
-    t31 = pnx_gcall(0x10087990u, 0x0u, 0u, 0u, 0u, 6u, (uint32_t)(uintptr_t)(t30), (uint32_t)(uintptr_t)(t29), (uint32_t)(uintptr_t)(t28), (uint32_t)(uintptr_t)(t27), (uint32_t)(uintptr_t)(t26), (uint32_t)(uintptr_t)(in_esi));
+    pnx_esp = pnx_sp0_src - 0x4u;
+    t31 = pnx_gcall_at(pnx_esp, 0x10087990u, 0x0u, 0u, 0u, 0u, 6u, (uint32_t)(uintptr_t)(t30), (uint32_t)(uintptr_t)(t29), (uint32_t)(uintptr_t)(t28), (uint32_t)(uintptr_t)(t27), (uint32_t)(uintptr_t)(t26), (uint32_t)(uintptr_t)(in_esi));
     t32 = (*out_edx);
     *out_edx = t32;
     return (t31 & 0xffffff00u) | 1u;

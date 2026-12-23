@@ -4,17 +4,15 @@
 #include "NT_NT_SYS_getWorldNameForKita_100db7b0.h"
 #include "NT_NT_SYS_modeGet_100db140.h"
 #include "fn_10312031_10312031.h"
+#include "gcLoginGetWorldNameForKita_10017630.h"
 
-uint32_t GameMode_OpenTacticsUrl(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t GameMode_OpenTacticsUrl(unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[532];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 492;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x1ccu;
 uint32_t ecx;
     uint32_t t1;
     uint32_t t10;
@@ -44,9 +42,9 @@ uint32_t ecx;
 ;
     xi_st32(pnx_sp0 + (-376), (uint32_t)(in_esi));
     if (arg1 == 0u) goto L_100dbbe1;
-    xi_st32(pnx_sp0 + (-464), xi_ld32(pnx_sp0 + (-376)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x1d0u);
     t1 = (uint32_t)(uintptr_t)((NT_NT_SYS_modeGet((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), &pnx_callee_eax), 0u));
-    t2 = in_ecx;
+    t2 = (*out_ecx);
     if (t1 == 0x64u) goto L_100dbbff;
     ecx = t2;
     t3 = xi_ld32(XI_PTR(unsigned char *, arg1) + (72));
@@ -82,37 +80,37 @@ uint32_t ecx;
     t18 = xi_ld32(XI_PTR(unsigned char *, arg1) + (16));
     xi_st32(pnx_sp0 + (-440), (uint32_t)(t18));
     *out_edx = t18;
-    xi_st32(pnx_sp0 + (376), xi_ld32(pnx_sp0 + (-436)));
-    t19 = (NT_NT_SYS_getWorldNameForKita(ecx, t18, 0u, 0u, &pnx_callee_eax), 0u);
-    t20 = in_ecx;
-    t21 = in_edx;
+    pnx_esp = pnx_sp0_src - 0x178u;
+    t19 = (NT_NT_SYS_getWorldNameForKita(ecx, t18, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t20 = (*out_ecx);
+    t21 = (*out_edx);
     xi_st32(pnx_sp0 + (-440), (uint32_t)(t19));
     xi_st32(pnx_sp0 + (-444), (uint32_t)(arg1));
     xi_st32(pnx_sp0 + (-448), (uint32_t)(0x10360280u));
-    xi_st32(pnx_sp0 + (-452), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-372))));
+    xi_st32(pnx_sp0 + (-452), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-372))));
     *out_edx = t21;
-    xi_st32(pnx_sp0 + (436), xi_ld32(pnx_sp0 + (-432)));
-    t22 = fn_10312031(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-372))), 0x10360280u, arg1, in_eax, in_ebp, ecx, in_edx, in_esi, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
-    t23 = in_edx;
+    pnx_esp = pnx_sp0_src - 0x1b4u;
+    t22 = fn_10312031(0u, XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-372))), 0x10360280u, arg1, in_ebp, (*out_edx), in_esi, in_esi, (pnx_esp - 0x18u), &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t23 = (*out_edx);
     xi_st32(pnx_sp0 + (-456), (uint32_t)(1u));
-    xi_st32(pnx_sp0 + (-460), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-372))));
-    xi_st32(pnx_sp0 + (432), xi_ld32(pnx_sp0 + (-452)));
-    pnx_gcall(0x10017630u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0 + (-372))), 1u);
+    xi_st32(pnx_sp0 + (-460), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-372))));
+    pnx_esp = pnx_sp0_src - 0x1b0u;
+    (gcLoginGetWorldNameForKita(0u, XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-372))), 1u, 1u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx)), 0u);
     *out_esi = xi_ld32(pnx_sp0 + (-376));
     return 0u;
 L_100dbbe1: ;
     xi_st32(pnx_sp0 + (-380), (uint32_t)(0x1036024cu));
-    xi_st32(pnx_sp0 + (-384), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-372))));
+    xi_st32(pnx_sp0 + (-384), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-372))));
     *out_ecx = (uint32_t)(uintptr_t)(self);
-    *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-372));
-    xi_st32(pnx_sp0 + (452), xi_ld32(pnx_sp0 + (-364)));
-    fn_10312031(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-372))), 0x1036024cu, in_esi, in_eax, in_ebp, ecx, in_edx, in_esi, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
-    t24 = in_ecx;
-    t25 = in_edx;
+    *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-372));
+    pnx_esp = pnx_sp0_src - 0x1c4u;
+    fn_10312031(0u, XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-372))), 0x1036024cu, in_esi, in_ebp, (*out_edx), in_esi, in_esi, (pnx_esp - 0x18u), &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t24 = (*out_ecx);
+    t25 = (*out_edx);
     xi_st32(pnx_sp0 + (-388), (uint32_t)(0u));
-    xi_st32(pnx_sp0 + (-392), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-372))));
-    xi_st32(pnx_sp0 + (364), xi_ld32(pnx_sp0 + (-384)));
-    pnx_gcall(0x10017630u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0 + (-372))), 0u);
+    xi_st32(pnx_sp0 + (-392), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-372))));
+    pnx_esp = pnx_sp0_src - 0x16cu;
+    (gcLoginGetWorldNameForKita(0u, XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-372))), 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx)), 0u);
 L_100dbbff: ;
     *out_esi = xi_ld32(pnx_sp0 + (-376));
     return 0u;

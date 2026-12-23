@@ -3,12 +3,11 @@
 #include "sqshTriStripZSort_shared_step_102ac730.h"
 #include "sqshTriStripZSort_shared_step_102ac730.h"
 
-void sqshTriStripZSort_shared_step(unsigned char *self, uint32_t arg2, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edi)
+void sqshTriStripZSort_shared_step(unsigned char *self, uint32_t arg2, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edi)
 {
     uint32_t pnx_callee_edi = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 double d15;
     double d16;
     double d17;
@@ -295,8 +294,8 @@ L_102ac85a: ;
         }
         t49 = arg_0x4;
         *out_edi = edi;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-        (sqshTriStripZSort_shared_step(XI_CAST(unsigned char *, esi - 1u), t49, esi - 1u, in_edi, in_esi, t49, pnx_st, pnx_top, 0u, &pnx_callee_edi), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+        (sqshTriStripZSort_shared_step(XI_CAST(unsigned char *, esi - 1u), t49, esi - 1u, in_edi, in_esi, (pnx_esp - 0x14u), t49, pnx_st, pnx_top, 0u, &pnx_callee_edi), 0u);
         arg_0x4 = (uint32_t)(esi + 1u);
         if ((int32_t)(arg2 - (esi + 1u)) >= (int32_t)(XI_GLOBAL(uint32_t, 0x103be97cu))) goto L_102ac74f;
     }

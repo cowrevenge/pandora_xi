@@ -3,11 +3,10 @@
 #include "c_D3DXVec3TransformCoord_102d9a19.h"
 #include "WithinEpsilon_102d6203.h"
 
-void c_D3DXVec3TransformCoord(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edx)
+void c_D3DXVec3TransformCoord(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[80];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 40;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x8u;
 double d1;
     double d10;
     double d2;
@@ -40,8 +39,8 @@ E_102d9a19:
     xi_stf32(XI_PTR(unsigned char *, arg1) + (4), (float)((float)d2));
     xi_stf32(XI_PTR(unsigned char *, arg1) + (8), (float)((float)d3));
     *out_edx = arg3;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t5 = WithinEpsilon(cow_f2bits((double)(float)(double)(float)d4), cow_f2bits((double)(float)1.0), cow_f2bits((double)(float)(double)(float)d4), cow_f2bits((double)(float)1.0), pnx_st, pnx_top, 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+    t5 = WithinEpsilon(cow_f2bits((double)(float)(double)(float)d4), cow_f2bits((double)(float)1.0), (pnx_esp - 0xcu), cow_f2bits((double)(float)(double)(float)d4), cow_f2bits((double)(float)1.0), pnx_st, pnx_top, 0u);
     t6 = (*out_edx);
     eax = t5;
     edx = t6;

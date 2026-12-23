@@ -4,13 +4,12 @@
 #include "XiDancerActor_XiDancerActor_ctor_with_model_100ab360.h"
 #include "YmTask_fn_100748f0_100748f0.h"
 
-uint32_t XiDancerActor_XiDancerActor_allocate_furniture_actor(uint32_t pnx_entry, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t XiDancerActor_XiDancerActor_allocate_furniture_actor(uint32_t pnx_entry, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    unsigned char pnx_frame[76];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 36;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
 uint32_t esi;
     uint32_t t1;
     uint32_t t2;
@@ -24,10 +23,10 @@ uint32_t esi;
     }
 E_100ab2a0:
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = pnx_gcall(0x10028fd0u, 0x0u, 0u, 0u, 0u, 2u, 0xcbcu, 4u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+    t1 = pnx_gcall_at(pnx_esp, 0x10028fd0u, 0x0u, 0u, 0u, 0u, 2u, 0xcbcu, 4u);
     t2 = (*out_edx);
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
+    pnx_esp = pnx_sp0_src - 0x4u;
     (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t1), t2, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     XI_GLOBAL(uint8_t, 0x1047d13cu) = (uint8_t)(1u);
 ;
@@ -35,8 +34,8 @@ E_100ab2a0:
     esi = t1;
 E_100ab2c6:
     *out_eax = arg1;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t3 = (XiDancerActor_XiDancerActor_ctor_with_model(esi, arg1, arg2, arg3, arg4, 0u, 0u, esi, 0u, esi, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    pnx_esp = pnx_sp0_src - 0x4u;
+    t3 = (XiDancerActor_XiDancerActor_ctor_with_model(esi, arg1, arg2, arg3, arg4, 0u, 0u, esi, 0u, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     *out_esi = in_esi;
     return t3;
 L_100ab2e3: ;

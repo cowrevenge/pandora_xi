@@ -3,8 +3,9 @@
 #include "inflateInit__102c3e87.h"
 #include "inflateInit2__102c3d9d.h"
 
-void inflateInit_(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t *out_ecx, uint32_t *out_edx)
+void inflateInit_(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -15,7 +16,7 @@ void inflateInit_(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    inflateInit2_(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), param_1, 0xf, param_2, param_3, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    inflateInit2_(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), param_1, 0xf, param_2, param_3, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
       return;
 /* COW_LIFTED END */
 }

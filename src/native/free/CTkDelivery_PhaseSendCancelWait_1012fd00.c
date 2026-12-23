@@ -4,11 +4,10 @@
 #include "CTkDelivery_commonTimeOutCheck_10130150.h"
 #include "CTkDelivery_syncFocusPostwork_10130120.h"
 
-void CTkDelivery_PhaseSendCancelWait(unsigned char *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+void CTkDelivery_PhaseSendCancelWait(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -44,22 +43,22 @@ uint32_t eax;
     t1 = xi_ld32(self + (8));
     xi_st8(XI_PTR(unsigned char *, t1) + (93), (uint8_t)(0u));
     xi_st16(self + (436), (uint16_t)(0x10u));
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     CTkDelivery_commonTimeOutCheck((unsigned char *)(uintptr_t)(uintptr_t)(self)); return;
     return;
 L_1012fd66: ;
     xi_st32(self + (448), (uint32_t)(0xffffffffu));
     *out_eax = eax;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t2 = (uint32_t)(uintptr_t)((CTkDelivery_syncFocusPostwork((uint32_t)(uintptr_t)(self), eax, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t2 = (uint32_t)(uintptr_t)((CTkDelivery_syncFocusPostwork((uint32_t)(uintptr_t)(self), eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u));
     t3 = (*out_edx);
     xi_st8(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (93), (uint8_t)(0u));
     xi_st16(self + (436), (uint16_t)(0x10u));
     eax = t2;
     edx = t3;
 L_1012fd87: ;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
+    pnx_esp = pnx_sp0_src - 0x4u;
     *out_edx = edx;
     CTkDelivery_commonTimeOutCheck((unsigned char *)(uintptr_t)(uintptr_t)(self)); return;
     return;

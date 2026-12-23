@@ -4,21 +4,18 @@
 #include "InstallerDebugHandler_get_global_helper_10016480.h"
 #include "fn_10312031_10312031.h"
 
-uint32_t InstallerDebugHandler(unsigned char *self, uint32_t param_1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t *out_edx)
+uint32_t InstallerDebugHandler(unsigned char *self, uint32_t param_1, uint32_t in_ebp, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[336];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 296;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x108u;
 uint32_t ebp = in_ebp;
     uint32_t esi = in_esi;
     uint32_t edx = in_edx;
-    uint32_t ecx = in_ecx;
-    uint32_t eax = in_eax;
     (void)self;
     const unsigned char *buf = pnx_sp0 - (264);
     const uint32_t pGlobal = (XI_GLOBAL(uint32_t, 0x103d3cb8u));
@@ -46,7 +43,7 @@ uint32_t ebp = in_ebp;
             case 2u:
             {
                 const uint32_t v = (InstallerDebugHandler_get_global_helper(&pnx_callee_eax), 0u);
-                fn_10312031(0u, XI_PTRP(unsigned char *, buf), 0x1035065cu, v, eax, ebp, ecx, edx, esi, edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
+                fn_10312031(0u, XI_PTRP(unsigned char *, buf), 0x1035065cu, v, ebp, edx, esi, esi, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
                 break;
             }
 
@@ -84,7 +81,7 @@ uint32_t ebp = in_ebp;
          edi = start + 0xffffffff
     */
 
-    ecx = 0xffffffffu;
+    uint32_t ecx = 0xffffffffu;
     uint32_t edi = param_1;
 
     while (ecx != 0u)
@@ -136,7 +133,7 @@ uint32_t ebp = in_ebp;
         --n;
     }
 
-    eax = (uint32_t)(uintptr_t)(buf);
+    uint32_t eax = (uint32_t)(uintptr_t)(buf);
     edx = param_1 - (uint32_t)(uintptr_t)(buf);
 
     uint8_t c;

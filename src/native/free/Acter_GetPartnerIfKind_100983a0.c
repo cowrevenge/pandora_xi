@@ -3,7 +3,7 @@
 #include "Acter_GetPartnerIfKind_100983a0.h"
 #include "CYyObject_IsKindOf_1002c8f0.h"
 
-void Acter_GetPartnerIfKind(uint32_t param_1, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax)
+void Acter_GetPartnerIfKind(uint32_t param_1, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -24,7 +24,7 @@ void Acter_GetPartnerIfKind(uint32_t param_1, uint32_t in_eax, uint32_t in_edx, 
         *out_eax = (uint32_t)(0); return;
       }
       this_00 = xi_ld32(XI_PTR(unsigned char *, iVar1) + (160));
-      cVar2 = CYyObject_IsKindOf(XI_CAST(unsigned char *, this_00), 0x10330ebcu, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx);
+      cVar2 = CYyObject_IsKindOf(XI_CAST(unsigned char *, this_00), 0x10330ebcu, (*out_edx), &pnx_callee_eax, &pnx_callee_edx);
       *out_eax = (uint32_t)(-(uint32_t)(cVar2 != '\0') & (uint32_t)this_00); return;
 /* COW_LIFTED END */
 }

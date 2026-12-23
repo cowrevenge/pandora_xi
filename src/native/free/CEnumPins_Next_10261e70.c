@@ -5,12 +5,11 @@
 #include "CBaseList_FindI_10269bd0.h"
 #include "CEnumPins_Refresh_10261ff0.h"
 
-uint32_t CEnumPins_Next(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t CEnumPins_Next(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ebp;
     uint32_t ecx;
@@ -39,15 +38,15 @@ L_10261e98: ;
     *out_edx = in_edx;
     t1 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (12))) + (0));
     t2 = xi_ld32(XI_PTR(unsigned char *, arg1) + (12));
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
-    t3 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (20))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t2));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t3 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (20))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t2));
     t4 = (*out_ecx);
     t5 = (*out_edx);
     if (t3 != xi_ld32(XI_PTR(unsigned char *, arg1) + (16)))
     {
         ecx = t4;
         edx = t5;
-        xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
+        pnx_esp = pnx_sp0_src - 0x14u;
         (CEnumPins_Refresh(arg1, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     }
     if ((int32_t)(xi_ld32(XI_PTR(unsigned char *, arg1) + (8)) - xi_ld32(XI_PTR(unsigned char *, arg1) + (4))) >= (int32_t)arg2)
@@ -79,8 +78,8 @@ L_10261eee: ;
     *out_eax = eax;
     *out_edx = xi_ld32(XI_PTR(unsigned char *, t6) + (0));
     t7 = xi_ld32(XI_PTR(unsigned char *, t6) + (0));
-    xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t8 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t7) + (28))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t6), (uint32_t)(uintptr_t)(eax));
+    pnx_esp = pnx_sp0_src - 0x14u;
+    t8 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t7) + (28))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t6), (uint32_t)(uintptr_t)(eax));
     t9 = (*out_edx);
     if (t8 == 0u)
     {
@@ -89,17 +88,17 @@ L_10261eee: ;
     }
     edx = t9;
     esi = t8;
-    xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t10 = CBaseList_FindI(0u, XI_CAST(unsigned char *, arg1 + 0x18u), esi, esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    pnx_esp = pnx_sp0_src - 0x14u;
+    t10 = CBaseList_FindI(0u, XI_CAST(unsigned char *, arg1 + 0x18u), esi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     if (t10 == 0u)
     {
         t11 = arg_0xc;
         xi_st32(XI_PTR(unsigned char *, t11) + (0), (uint32_t)(esi + 0xcu));
-        xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-        pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (12))) + (4))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t11), (uint32_t)(uintptr_t)(esi + 0xcu));
+        pnx_esp = pnx_sp0_src - 0x14u;
+        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (12))) + (4))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t11), (uint32_t)(uintptr_t)(esi + 0xcu));
         t12 = arg_0xc + 4u;
         arg_0xc = (uint32_t)(t12);
-        (CBaseList_AddTailI(0u, XI_CAST(unsigned char *, arg1 + 0x18u), esi, t12, esi, esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        (CBaseList_AddTailI(0u, XI_CAST(unsigned char *, arg1 + 0x18u), esi, t12, esi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         ebp = ebp - 1u;
         loc_4 = loc_4 + 1u;
     }

@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void YkMyroom_CreateCursor(unsigned char *self);
+void YkMyroom_CreateCursor(unsigned char *self, uint32_t pnx_sp0_src);

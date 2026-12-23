@@ -3,11 +3,10 @@
 #include "NetCellFont_LinkBefore_10108f40.h"
 #include "GNString_Compare_RC8GNString_101088c0.h"
 
-void NetCellFont_LinkBefore(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void NetCellFont_LinkBefore(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -98,7 +97,7 @@ L_10108fcd: ;
     t1 = xi_ld16(XI_PTR(unsigned char *, arg1) + (6));
     xi_st16(self + (8), (uint16_t)((uint16_t)t1));
     *out_eax = (eax & 0xffff0000u) | t1;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t2 = (uint32_t)(uintptr_t)((GNString_Compare_RC8GNString(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t)(uintptr_t)(self), edx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
     t3 = (*out_ecx);
     t4 = (*out_edx);

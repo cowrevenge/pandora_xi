@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void YkWndFriendMenuMain_fn_101ebbd0(struct YkWndFriendMenuMain *self, uint32_t *out_ecx, uint32_t *out_edx);
+void YkWndFriendMenuMain_fn_101ebbd0(struct YkWndFriendMenuMain *self, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx);

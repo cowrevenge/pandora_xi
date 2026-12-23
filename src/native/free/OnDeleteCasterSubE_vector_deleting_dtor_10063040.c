@@ -3,14 +3,13 @@
 #include "OnDeleteCasterSubE_vector_deleting_dtor_10063040.h"
 #include "OnDeleteCasterSubE_vector_deleting_dtor_step_GetCaster_10062460.h"
 
-uint32_t OnDeleteCasterSubE_vector_deleting_dtor(unsigned char *self, uint32_t eax, uint32_t ebp, uint32_t ecx, uint32_t edi, uint32_t arg_0x4)
+uint32_t OnDeleteCasterSubE_vector_deleting_dtor(unsigned char *self, uint32_t eax, uint32_t ebp, uint32_t ecx, uint32_t edi, uint32_t pnx_sp0_src, uint32_t arg_0x4)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t esi = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) - 0x34u));
     const uint32_t bl = arg_0x4;
 
@@ -33,7 +32,7 @@ esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) - 
             
             do
             {
-                (OnDeleteCasterSubE_vector_deleting_dtor_step_GetCaster(XI_CAST(unsigned char *, cur_esi), 0, &pnx_callee_eax, &pnx_callee_edx), 0u);
+                (OnDeleteCasterSubE_vector_deleting_dtor_step_GetCaster(XI_CAST(unsigned char *, cur_esi), 0, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_edx), 0u);
                 edi--;
                 if (edi == 0) break;
                 cur_esi -= 0x78u;
@@ -42,18 +41,18 @@ esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) - 
         
         if (bl & 1)
         {
-            pnx_gcall(0x1002c8e0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(ebp));
+            pnx_gcall_at(pnx_esp, 0x1002c8e0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(ebp));
         }
         
         return ebp;
     }
     else
     {
-        (OnDeleteCasterSubE_vector_deleting_dtor_step_GetCaster(XI_CAST(unsigned char *, esi), 0, &pnx_callee_eax, &pnx_callee_edx), 0u);
+        (OnDeleteCasterSubE_vector_deleting_dtor_step_GetCaster(XI_CAST(unsigned char *, esi), 0, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_edx), 0u);
         
         if (bl & 1)
         {
-            pnx_gcall(0x10028710u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
+            pnx_gcall_at(pnx_esp, 0x10028710u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
         }
         
         return esi;

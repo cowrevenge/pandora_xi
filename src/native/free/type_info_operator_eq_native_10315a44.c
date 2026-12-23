@@ -3,11 +3,9 @@
 #include "type_info_operator_eq_native_10315a44.h"
 #include "fn_10320960_10320960.h"
 
-uint32_t type_info_operator_eq_native(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_cf, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
+uint32_t type_info_operator_eq_native(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_cf, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[76];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 36;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 uint32_t eax;
     uint32_t edi;
     uint32_t edx;
@@ -23,7 +21,7 @@ uint32_t eax;
 E_10315a44:
     *out_edx = in_edx;
 
-    t1 = (uint32_t)(uintptr_t)(fn_10320960(0u, arg1 + 9u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 9u), in_cf, arg1 + 9u, (*out_ecx), (*out_edx), arg1 + 9u, (uint32_t *)(uintptr_t)(out_edx)));
+    t1 = (uint32_t)(uintptr_t)(fn_10320960(0u, arg1 + 9u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 9u), in_cf, arg1 + 9u, (*out_ecx), arg1 + 9u, (uint32_t *)(uintptr_t)(out_edx)));
     t2 = (*out_edx);
     t3 = in_edi;
     eax = t1;

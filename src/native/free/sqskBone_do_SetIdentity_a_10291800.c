@@ -3,11 +3,12 @@
 #include "sqskBone_do_SetIdentity_a_10291800.h"
 #include "SqMatrixConnect_SetIdentity_1027ebf0.h"
 
-void sqskBone_do_SetIdentity_a(uint32_t arg1, uint32_t arg2)
+void sqskBone_do_SetIdentity_a(uint32_t arg1, uint32_t arg2, uint32_t pnx_sp0_src)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t esi;
     uint32_t t1;
@@ -46,8 +47,8 @@ uint32_t eax;
     xi_st32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)(t3));
     return;
 L_1029185a: ;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    (SqMatrixConnect_SetIdentity(arg1 + 0x1cu, eax, 0u, 0u), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    (SqMatrixConnect_SetIdentity(arg1 + 0x1cu, eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     if ((int32_t)xi_ld32(XI_PTR(unsigned char *, arg1) + (132)) > 0)
     {
         xi_st32(XI_PTR(unsigned char *, arg1) + (92), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg2) + (0))) + (0))));

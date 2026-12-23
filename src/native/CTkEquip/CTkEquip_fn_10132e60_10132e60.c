@@ -3,11 +3,10 @@
 #include "CTkEquip_fn_10132e60_10132e60.h"
 #include "FFwNumLabel_DrawNumber_10131440.h"
 
-void CTkEquip_fn_10132e60(struct CTkEquip *self, uint32_t arg1, uint32_t arg2, uint32_t *out_edx)
+void CTkEquip_fn_10132e60(struct CTkEquip *self, uint32_t arg1, uint32_t arg2, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t t1;
     uint32_t t2;
     if (arg2 - 8u > 8u) goto L_10132f35;
@@ -30,8 +29,8 @@ L_10132e77: ;
     xi_st16(XI_PTR(unsigned char *, arg1 * 0x20u + (uint32_t)(uintptr_t)(self) + 0x1eau), (uint16_t)(1u));
 L_10132f20: ;
     t2 = (arg1 * 0x20u + (uint32_t)(uintptr_t)(self) & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, arg1 * 0x20u + (uint32_t)(uintptr_t)(self) + 0x1eau));
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    (FFwNumLabel_DrawNumber(XI_CAST(unsigned char *, arg1 * 0x20u + (uint32_t)(uintptr_t)(self) + 0x1ccu), t2, 0x80808080u, 0u, 0u, 0u, 0u, t2), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    (FFwNumLabel_DrawNumber(XI_CAST(unsigned char *, arg1 * 0x20u + (uint32_t)(uintptr_t)(self) + 0x1ccu), t2, 0x80808080u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), t2), 0u);
 L_10132f35: ;
     return;
 L_10132e8f: ;

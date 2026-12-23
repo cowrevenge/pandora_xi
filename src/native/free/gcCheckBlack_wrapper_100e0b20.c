@@ -4,8 +4,9 @@
 #include "gcCheckBlack_100e0aa0.h"
 #include "gcCheckBlack_wrapper_inner_step_100e0b60.h"
 
-void gcCheckBlack_wrapper(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void gcCheckBlack_wrapper(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -18,7 +19,7 @@ void gcCheckBlack_wrapper(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx
         *out_eax = (uint32_t)(2); return;
       }
       if (xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (108184)) == '\x01') {
-        iVar1 = gcCheckBlack_wrapper_inner_step(0u, 0u, param_1, (*out_ecx), (*out_edx), (XI_GLOBAL(uint32_t, 0x104dfd98u)), &pnx_callee_edi, &pnx_callee_esi);
+        iVar1 = gcCheckBlack_wrapper_inner_step(0u, 0u, param_1, (*out_ecx), (*out_edx), (XI_GLOBAL(uint32_t, 0x104dfd98u)), (pnx_esp - 0x8u), &pnx_callee_edi, &pnx_callee_esi);
         *out_eax = (uint32_t)(iVar1 != -1); return;
       }
       gcCheckBlack((*out_edx), (*out_edx), &pnx_callee_eax, &pnx_callee_edx);

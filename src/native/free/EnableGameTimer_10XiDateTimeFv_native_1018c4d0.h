@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void EnableGameTimer_10XiDateTimeFv_native();
+void EnableGameTimer_10XiDateTimeFv_native(uint32_t pnx_sp0_src);

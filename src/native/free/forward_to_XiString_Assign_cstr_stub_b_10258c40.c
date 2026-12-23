@@ -3,12 +3,13 @@
 #include "forward_to_XiString_Assign_cstr_stub_b_10258c40.h"
 #include "XiString_Assign_cstr_1018d430.h"
 
-uint32_t forward_to_XiString_Assign_cstr_stub_b(unsigned char *self, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t arg_0x4, uint32_t *out_ecx)
+uint32_t forward_to_XiString_Assign_cstr_stub_b(unsigned char *self, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_ecx)
 {
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t adjusted_self = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 adjusted_self = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u));
     /*
      * Original:
@@ -17,12 +18,12 @@ adjusted_self = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t
      *
      * The target is a callee-pops function ending in `ret 4`.  Since the
      * original tail-jump preserves the incoming stack, the target sees the
-     * original stack argument at [(uint32_t)(uintptr_t)(pnx_sp0 + (4))].  Preserve eax/edx as the target
+     * original stack argument at [(uint32_t)(pnx_sp0_src + (uint32_t)(4))].  Preserve eax/edx as the target
      * leaves them.
      */
     *out_ecx = adjusted_self;
 
-    const uint32_t result = (XiString_Assign_cstr(arg_0x4, adjusted_self, 0u), 0u);
+    const uint32_t result = (XiString_Assign_cstr(adjusted_self, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_ecx, &pnx_callee_edx), 0u);
 
     /* The judge compares edx as the high half of a 64-bit result. */
     return result;

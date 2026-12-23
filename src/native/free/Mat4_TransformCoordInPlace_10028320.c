@@ -3,13 +3,12 @@
 #include "Mat4_TransformCoordInPlace_10028320.h"
 #include "KzObject_fn_10028140_10028140.h"
 
-void Mat4_TransformCoordInPlace(unsigned char *self, uint32_t arg1, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+void Mat4_TransformCoordInPlace(unsigned char *self, uint32_t arg1, uint32_t in_fswx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 double d2;
     double d3;
     double d4;
@@ -17,8 +16,8 @@ double d2;
     uint32_t eax;
     uint32_t t1;
     double x0;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = (uint32_t)(uintptr_t)(KzObject_fn_10028140((struct KzObject *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t1 = (uint32_t)(uintptr_t)(KzObject_fn_10028140((struct KzObject *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, 0u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_edx));
     d2 = (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (12));
     if (d2 == (double)(XI_GLOBAL(float, 0x103295d8u)))
     {

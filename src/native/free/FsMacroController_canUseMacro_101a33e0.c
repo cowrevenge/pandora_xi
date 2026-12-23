@@ -6,14 +6,11 @@
 #include "CTkMenuMng_IsCurrentWindow_1015ed80.h"
 #include "CTkMenuMng_fn_10087070_10087070.h"
 
-uint32_t FsMacroController_canUseMacro(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t FsMacroController_canUseMacro(uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -48,10 +45,10 @@ uint32_t eax;
         eax = (uint32_t)(int16_t)eax;
     }
     if (xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x10456a28u)) + (0)) != 0x60u) goto L_101a34f2;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = CTkMenuMng_CTkMenuMng_IsNoWindow(eax, 0x10621838u, 0x10621838u, in_edx, &pnx_callee_eax, &pnx_callee_edx);
-    t2 = in_ecx;
-    t3 = machine_edx;
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t1 = CTkMenuMng_CTkMenuMng_IsNoWindow(eax, 0x10621838u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if ((uint8_t)t1 != 0u)
     {
         eax = t1;
@@ -76,9 +73,9 @@ uint32_t eax;
     if (xi_ld16(XI_PTR(unsigned char *, eax) + (28)) != 0u) goto L_101a34f2;
 L_101a344b: ;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t4 = CTkMenuMng_fn_10087070(XI_CAST(struct CTkMenuMng *, in_ecx), 0u, eax, in_ecx, machine_edx, machine_edx, &pnx_callee_ecx, &pnx_callee_edx);
-    t5 = machine_edx;
+    pnx_esp = pnx_sp0_src - 0x4u;
+    t4 = CTkMenuMng_fn_10087070(XI_CAST(struct CTkMenuMng *, (*out_ecx)), 0u, eax, (*out_edx), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t5 = (*out_edx);
     if ((uint8_t)t4 != 0u)
     {
         eax = t4;
@@ -95,9 +92,9 @@ L_101a344b: ;
     if (eax == 3u) goto L_101a34f2;
 L_101a3475: ;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t6 = CTkMenuMng_HaveActiveWindow(XI_CAST(unsigned char *, 0x10621838u), &pnx_callee_ecx);
-    t7 = machine_edx;
+    pnx_esp = pnx_sp0_src - 0x4u;
+    t6 = CTkMenuMng_HaveActiveWindow(XI_CAST(unsigned char *, 0x10621838u), (uint32_t *)(uintptr_t)(out_ecx));
+    t7 = (*out_edx);
     if ((uint8_t)t6 != 0u)
     {
         edx = t7;
@@ -109,7 +106,7 @@ L_101a3475: ;
 L_101a3490: ;
     t8 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578170u))) + (8));
     t9 = (XI_GLOBAL(uint32_t, 0x10578170u));
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+    pnx_esp = pnx_sp0_src - 0x4u;
     t10 = CTkMenuMng_IsCurrentWindow(XI_CAST(unsigned char *, 0x10621838u), t8);
     if ((uint8_t)t10 != 0u)
     {
@@ -117,7 +114,7 @@ L_101a3490: ;
         goto L_101a34ee;
     }
     t11 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x106627a0u))) + (8));
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+    pnx_esp = pnx_sp0_src - 0x4u;
     t12 = CTkMenuMng_IsCurrentWindow(XI_CAST(unsigned char *, 0x10621838u), t11);
     if ((uint8_t)t12 != 0u)
     {
@@ -126,9 +123,9 @@ L_101a3490: ;
     }
     t13 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x106627a4u))) + (8));
     *out_edx = t13;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+    pnx_esp = pnx_sp0_src - 0x4u;
     t14 = CTkMenuMng_IsCurrentWindow(XI_CAST(unsigned char *, 0x10621838u), t13);
-    t15 = machine_edx;
+    t15 = (*out_edx);
     if ((uint8_t)t14 != 0u)
     {
         eax = t14;
@@ -137,7 +134,7 @@ L_101a3490: ;
     edx = t15;
     t16 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578250u))) + (8));
     t17 = (XI_GLOBAL(uint32_t, 0x10578250u));
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+    pnx_esp = pnx_sp0_src - 0x4u;
     t18 = CTkMenuMng_IsCurrentWindow(XI_CAST(unsigned char *, 0x10621838u), t16);
     if ((uint8_t)t18 == 0u)
     {

@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void CTkDrawMessageWindow_fn_10161c20(struct CTkDrawMessageWindow *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx);
+void CTkDrawMessageWindow_fn_10161c20(struct CTkDrawMessageWindow *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx);

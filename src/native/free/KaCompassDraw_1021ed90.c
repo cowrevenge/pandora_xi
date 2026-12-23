@@ -5,8 +5,9 @@
 #include "Draw_9KaCompassFv_native_102203b0.h"
 #include "KaCompass_Exec_1021f240.h"
 
-uint32_t KaCompassDraw(uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_zf)
+uint32_t KaCompassDraw(uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -21,10 +22,10 @@ uint32_t KaCompassDraw(uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32
    reading, and cowdiff against the generated original is what decides whether it is real. */
     char cVar1;
     if ((XI_GLOBAL(uint32_t, 0x10666e84u)) != 0) {
-        (KaCompass_Exec(XI_CAST(unsigned char *, in_ecx), 0u, in_edx, in_edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
-        cVar1 = CTkMenuMng_CTkMenuMng_IsNoWindow(in_eax, 274864184u, 274864184u, in_edx, &pnx_callee_eax, &pnx_callee_edx);
+        (KaCompass_Exec(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx), (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        cVar1 = CTkMenuMng_CTkMenuMng_IsNoWindow(in_eax, 274864184u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         if (cVar1 != '\x01') {
-          return (Draw_9KaCompassFv_native(0u, XI_CAST(unsigned char *, 0u), (XI_GLOBAL(uint32_t, 0x10666e84u)), in_eax, in_ebp, in_ebx, in_ecx, in_edi, in_edx, in_esi, in_fswx, in_zf, in_ebp, in_ebx, in_edi, in_edx, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+          return (Draw_9KaCompassFv_native(0u, XI_CAST(unsigned char *, 0u), (XI_GLOBAL(uint32_t, 0x10666e84u)), in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_fswx, in_zf, in_ebp, in_ebx, in_edi, in_esi, pnx_esp, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
           return 1;
         }
       }

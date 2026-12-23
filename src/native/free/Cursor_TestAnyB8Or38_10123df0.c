@@ -3,7 +3,7 @@
 #include "Cursor_TestAnyB8Or38_10123df0.h"
 #include "FsKeyboard_isCtrlDown_10124130.h"
 
-void Cursor_TestAnyB8Or38(uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax)
+void Cursor_TestAnyB8Or38(uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -14,9 +14,9 @@ void Cursor_TestAnyB8Or38(uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax)
       if (cVar1 == '\0') {
         cVar1 = (FsKeyboard_isCtrlDown(273554496u, 56u, &pnx_callee_eax), 0u);
         if (cVar1 == '\0') {
-          *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(0) & 0xffu)); return;
+          *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(0) & 0xffu)); return;
         }
       }
-      *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;
+      *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;
 /* COW_LIFTED END */
 }

@@ -6,7 +6,7 @@
 #include "CTkMenuData_ctor_1011aeb0.h"
 #include "CTkMenuMng_fn_10126480_10126480.h"
 
-void CTkMenuMng_AddResourceMenu(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_edx)
+void CTkMenuMng_AddResourceMenu(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -14,9 +14,8 @@ void CTkMenuMng_AddResourceMenu(unsigned char *self, uint32_t arg1, uint32_t in_
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t edx;
     uint32_t esi;
@@ -26,14 +25,14 @@ uint32_t eax;
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
-    t1 = Allocator_Generic(0x68u, in_eax, in_edx, (uint32_t *)(uintptr_t)(out_edx));
+    t1 = Allocator_Generic(0x68u, in_eax, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_edx);
     if (t1 != 0u)
     {
         eax = t1;
         edx = t2;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         t3 = (CTkMenuData_ctor(eax, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t4 = (*out_edx);
         if (t3 != 0u)
@@ -41,10 +40,10 @@ uint32_t eax;
             edx = t4;
             esi = t3;
             *out_edx = edx;
-            xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-            t5 = CTkMenuData_Store(0u, XI_CAST(unsigned char *, esi), arg1, in_ebp, in_ebx, in_edi, edx, esi, in_ebp, in_ebx, in_edi, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+            pnx_esp = pnx_sp0_src - 0x8u;
+            t5 = CTkMenuData_Store(0u, XI_CAST(unsigned char *, esi), arg1, in_ebp, in_ebx, in_edi, edx, esi, in_ebp, in_ebx, in_edi, esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
             t6 = (*out_edx);
-            (CTkMenuMng_fn_10126480((struct CTkMenuMng *)(uintptr_t)(uintptr_t)(self + 0x1cu), esi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            (CTkMenuMng_fn_10126480((struct CTkMenuMng *)(uintptr_t)(uintptr_t)(self + 0x1cu), esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         }
     }
     return;

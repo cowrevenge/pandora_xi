@@ -5,13 +5,13 @@
 #include "Task_RunAsCurrent_100748c0.h"
 #include "YmResource_AddRef_10071e90.h"
 
-uint32_t YmScheduler_YmScheduler_Execute_UiP12CXiSchStatus(uint32_t pnx_entry, struct YmScheduler *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t YmScheduler_YmScheduler_Execute_UiP12CXiSchStatus(uint32_t pnx_entry, struct YmScheduler *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[76];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 36;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
 uint32_t eax;
     uint32_t edx;
     uint32_t esi;
@@ -27,12 +27,12 @@ uint32_t eax;
     }
 E_10056b80:
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     (YmResource_AddRef((uint32_t)(uintptr_t)(self), in_eax, (uint32_t)(uintptr_t)(self), (*out_edx), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t1 = (*out_edx);
     *out_eax = arg1;
     *out_edx = t1;
-    t2 = Scheduler_CreateTask(0u, XI_PTRP(unsigned char *, self), 0u, 0u, arg2, arg1, (uint32_t)(uintptr_t)(self), in_edi, edx, esi, in_edi, edx, esi, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t2 = Scheduler_CreateTask(0u, XI_PTRP(unsigned char *, self), 0u, 0u, arg2, arg1, in_edi, edx, esi, in_edi, esi, (pnx_esp - 0x14u), &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t3 = (*out_edx);
     if (t2 == 0u)
     {
@@ -44,8 +44,8 @@ E_10056b80:
         edx = t3;
         esi = t2;
 E_10056ba3:
-        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        (Task_RunAsCurrent(esi, edx), 0u);
+    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
+        (Task_RunAsCurrent(esi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     }
 E_10056baa:
     *out_esi = in_esi;

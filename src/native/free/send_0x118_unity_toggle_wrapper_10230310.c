@@ -3,12 +3,11 @@
 #include "send_0x118_unity_toggle_wrapper_10230310.h"
 #include "send_0x118_unity_toggle_100fd680.h"
 
-void send_0x118_unity_toggle_wrapper(uint32_t pnx_entry, unsigned char *self, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_esi)
+void send_0x118_unity_toggle_wrapper(uint32_t pnx_entry, unsigned char *self, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[76];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 36;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
 uint32_t eax;
     uint32_t ecx;
     uint32_t t1;
@@ -45,8 +44,8 @@ E_1023032b:
     ecx = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffffff00u) | t1);
 E_10230335:
             *out_eax = eax;
-            xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-            t2 = send_0x118_unity_toggle(XI_CAST(unsigned char *, eax), eax, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
+            t2 = send_0x118_unity_toggle(XI_CAST(unsigned char *, eax), eax, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx);
             xi_st8(self + (109), (uint8_t)(xi_ld8(self + (110))));
             xi_st8(self + (111), (uint8_t)(0x1eu));
         }

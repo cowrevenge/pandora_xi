@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void menu_itemctrl_fn_101dd5a0(struct menu_itemctrl *self, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx);
+void menu_itemctrl_fn_101dd5a0(struct menu_itemctrl *self, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx);

@@ -3,11 +3,10 @@
 #include "game_in_file_sqshCurves_shared_step_102aea30.h"
 #include "game_in_file_sqshCurves_shared_step_102aea30.h"
 
-void game_in_file_sqshCurves_shared_step(uint32_t arg3, uint32_t in_fswx, uint32_t arg_0x4, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+void game_in_file_sqshCurves_shared_step(uint32_t arg3, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 double d8;
     double d9;
     uint32_t ebp;
@@ -84,8 +83,8 @@ L_102aea86: ;
     t15 = xi_ld32(XI_PTR(unsigned char *, ecx * 4u + xi_ld32(XI_PTR(unsigned char *, edi) + (100))));
     xi_st32(XI_PTR(unsigned char *, ecx * 4u + t14), (uint32_t)(t13));
     xi_st32(XI_PTR(unsigned char *, esi * 4u + t14), (uint32_t)(t15));
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
-    (game_in_file_sqshCurves_shared_step(ecx, edi, ecx, esi - 1u, pnx_st, pnx_top, 0u), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    (game_in_file_sqshCurves_shared_step(ecx, edi, ecx, esi - 1u, ecx, pnx_st, pnx_top, 0u), 0u);
     t16 = xi_ld32(XI_PTR(unsigned char *, edi) + (100));
     t17 = xi_ld32(XI_PTR(unsigned char *, edi) + (104));
     arg_0x4 = (uint32_t)(t17);

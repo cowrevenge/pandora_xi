@@ -3,15 +3,14 @@
 #include "se_wave_check_magic_step_bgm_stream_open_wave_file_shared_step_1024a370.h"
 #include "se_wave_check_magic_step_bgm_stream_open_wave_file_shared_step_inner_step_1024a2c0.h"
 
-uint32_t se_wave_check_magic_step_bgm_stream_open_wave_file_shared_step(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t se_wave_check_magic_step_bgm_stream_open_wave_file_shared_step(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -30,8 +29,8 @@ uint32_t eax;
     }
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t1 = pnx_gcall(0x1024a260u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(arg3), (uint32_t)(uintptr_t)(in_edi));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t1 = pnx_gcall_at(pnx_esp, 0x1024a260u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(arg3), (uint32_t)(uintptr_t)(in_edi));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 == 0u) goto L_1024a3ea;
@@ -67,8 +66,8 @@ L_1024a3c9: ;
     if ((int8_t)arg3 < 0) goto L_1024a3df;
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
-    t4 = se_wave_check_magic_step_bgm_stream_open_wave_file_shared_step_inner_step(0u, arg2, eax, in_ebp, in_ebx, ecx, in_edi, edx, esi, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
+    pnx_esp = pnx_sp0_src - 0xcu;
+    t4 = se_wave_check_magic_step_bgm_stream_open_wave_file_shared_step_inner_step(0u, arg2, eax, in_ebp, in_ebx, ecx, in_edi, edx, esi, (pnx_esp - 0x8u), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
     t5 = (*out_ecx);
     t6 = (*out_edx);
     if (t4 != 0u)

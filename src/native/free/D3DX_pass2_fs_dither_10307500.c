@@ -3,15 +3,14 @@
 #include "D3DX_pass2_fs_dither_10307500.h"
 #include "D3DX_fill_inverse_cmap_10307387.h"
 
-void D3DX_pass2_fs_dither(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x10, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void D3DX_pass2_fs_dither(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x10, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[192];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 152;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x78u;
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
@@ -211,8 +210,8 @@ E_103075e8:
                 loc_54 = (uint32_t)((int32_t)t17 >> 3u);
                 loc_58 = t20;
 E_10307680:
-                xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-112)));
-                (D3DX_fill_inverse_cmap(0u, arg1, ecx, loc_54, edi, esi, loc_10, ebx, edi, esi, arg1, ecx, loc_54, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x70u);
+                (D3DX_fill_inverse_cmap(0u, arg1, ecx, loc_54, edi, esi, loc_10, ebx, edi, esi, (pnx_esp - 0x18u), arg1, ecx, loc_54, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
 E_1030768f:
                 eax = loc_58;
             }

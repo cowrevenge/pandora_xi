@@ -4,13 +4,10 @@
 #include "D3DX_png_set_gAMA_102f1e01.h"
 #include "D3DX_png_set_sRGB_102f1ee1.h"
 
-void D3DX_png_set_sRGB_gAMA_and_cHRM(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_eax, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_edx)
+void D3DX_png_set_sRGB_gAMA_and_cHRM(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[76];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 36;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -21,11 +18,11 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x102f1f05u: in_eax = machine_eax; self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; in_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebp = xi_ld32(pnx_sp0 + (-4)); goto E_102f1f05;
-    case 0x102f1f0bu: in_eax = machine_eax; self = XI_CAST(unsigned char *, in_ecx); in_edx = machine_edx; in_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebp = xi_ld32(pnx_sp0 + (-4)); goto E_102f1f0b;
-    case 0x102f1f19u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; in_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebp = xi_ld32(pnx_sp0 + (-4)); goto E_102f1f19;
-    case 0x102f1f30u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; in_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebp = xi_ld32(pnx_sp0 + (-4)); goto E_102f1f30;
-    case 0x102f1f33u: eax = machine_eax; ecx = in_ecx; edx = machine_edx; in_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebp = xi_ld32(pnx_sp0 + (-4)); goto E_102f1f33;
+    case 0x102f1f05u: in_eax = (*out_eax); self = XI_CAST(unsigned char *, (*out_ecx)); in_edx = (*out_edx); in_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebp = xi_ld32(pnx_sp0 + (-4)); goto E_102f1f05;
+    case 0x102f1f0bu: in_eax = (*out_eax); self = XI_CAST(unsigned char *, (*out_ecx)); in_edx = (*out_edx); in_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebp = xi_ld32(pnx_sp0 + (-4)); goto E_102f1f0b;
+    case 0x102f1f19u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebp = xi_ld32(pnx_sp0 + (-4)); goto E_102f1f19;
+    case 0x102f1f30u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebp = xi_ld32(pnx_sp0 + (-4)); goto E_102f1f30;
+    case 0x102f1f33u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebp = xi_ld32(pnx_sp0 + (-4)); goto E_102f1f33;
     default: break;
     }
 E_102f1efc:
@@ -45,20 +42,20 @@ E_102f1f05:
 E_102f1f0b:
             *out_eax = in_eax;
             *out_edx = in_edx;
-            xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
 
-    t1 = (uint32_t)(uintptr_t)(D3DX_png_set_sRGB((uint32_t)(uintptr_t)(self), arg1, arg2, arg3, (uint32_t)(uintptr_t)(self), edx, &pnx_callee_ecx, &pnx_callee_edx));
-            t2 = in_ecx;
-            t3 = machine_edx;
+    t1 = (uint32_t)(uintptr_t)(D3DX_png_set_sRGB((uint32_t)(uintptr_t)(self), arg1, arg2, arg3, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
+            t2 = (*out_ecx);
+            t3 = (*out_edx);
             eax = t1;
             ecx = t2;
             edx = t3;
 E_102f1f19:
             *out_edx = edx;
-            xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
 
             (D3DX_png_set_gAMA(arg1, arg2, cow_dlo((XI_GLOBAL(double, 0x10343428u)))), 0u);
-            t4 = machine_edx;
+            t4 = (*out_edx);
             edx = t4;
 E_102f1f30: ;
         }

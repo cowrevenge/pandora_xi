@@ -3,8 +3,9 @@
 #include "sqshQuadMeshValidate_102b5d20.h"
 #include "sq_debug_printf_102858b0.h"
 
-void sqshQuadMeshValidate(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void sqshQuadMeshValidate(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -12,7 +13,7 @@ void sqshQuadMeshValidate(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_ed
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    sq_debug_printf(272375976u, (*out_ecx), (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    sq_debug_printf(272375976u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(0xff) & 0xffu)); return;
 /* COW_LIFTED END */
 }

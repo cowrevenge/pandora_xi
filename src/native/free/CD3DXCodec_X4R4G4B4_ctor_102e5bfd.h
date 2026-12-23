@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void CD3DXCodec_X4R4G4B4_ctor(uint32_t param_1, uint32_t param_2, uint32_t *out_eax, uint32_t *out_edx);
+void CD3DXCodec_X4R4G4B4_ctor(uint32_t param_1, uint32_t param_2, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx);

@@ -5,15 +5,14 @@
 #include "CallCatchBlock_10321437.h"
 #include "free_FrameUnwindToState_10321308_10321308.h"
 
-void CatchIt(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0x10, uint32_t arg_0x14, uint32_t arg_0x18, uint32_t arg_0x1c, uint32_t arg_0x20, uint32_t arg_0x28, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void CatchIt(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0x10, uint32_t arg_0x14, uint32_t arg_0x18, uint32_t arg_0x1c, uint32_t arg_0x20, uint32_t arg_0x28, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[132];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 92;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x3cu;
 uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
@@ -107,9 +106,9 @@ E_103213ce:
         *out_eax = in_eax;
         *out_ecx = (uint32_t)(uintptr_t)(self);
         *out_edx = in_edx;
-        xi_st32(pnx_sp0 + (-64), xi_ld32(pnx_sp0 + (-16)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
 
-        t4 = (BuildCatchObject(0u, t3, edi, ebx, t2, esi, in_fs_base, ebp, ebx, edi, esi, t3, edi, ebx, t2, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        t4 = (BuildCatchObject(0u, t3, edi, ebx, t2, esi, in_fs_base, ebp, ebx, edi, esi, (pnx_esp - 0x14u), t3, edi, ebx, t2, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         t5 = (*out_ecx);
         t6 = (*out_edx);
         eax = t4;
@@ -143,9 +142,9 @@ E_103213e7:
 E_103213ed:
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+    pnx_esp = pnx_sp0_src - 0x10u;
 
-    t10 = pnx_gcall(0x103162e8u, 0x2u, 0u, (uint32_t)(uintptr_t)(ecx), 0u, 2u, (uint32_t)(uintptr_t)(loc_18), (uint32_t)(uintptr_t)(loc_14));
+    t10 = pnx_gcall_at(pnx_esp, 0x103162e8u, 0x2u, 0u, (uint32_t)(uintptr_t)(ecx), 0u, 2u, (uint32_t)(uintptr_t)(loc_18), (uint32_t)(uintptr_t)(loc_14));
     t11 = (*out_ecx);
     t12 = (*out_edx);
     eax = t10;
@@ -162,11 +161,11 @@ E_103213f2:
     *out_ebx = ebx;
     *out_esi = arg_0x20;
     *out_edi = edi;
-    *out_ebp = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4));
+    *out_ebp = (uint32_t)(pnx_sp0_src + (uint32_t)(-4));
     t16 = arg_0x20;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+    pnx_esp = pnx_sp0_src - 0x10u;
 
-    (free_FrameUnwindToState_10321308(ecx, XI_CAST(unsigned char *, edi), t15, t14, t13, edx, esi, 0u, ebp, ebx, edi, esi, edi, t14, t13, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    (free_FrameUnwindToState_10321308(ecx, XI_CAST(unsigned char *, edi), t15, t14, t13, edx, esi, 0u, ebp, ebx, edi, esi, (pnx_esp - 0x14u), edi, t14, t13, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t17 = (*out_ecx);
     t18 = (*out_edx);
     t19 = machine_ebp;
@@ -195,9 +194,9 @@ E_10321403:
     t28 = xi_ld32(XI_PTR(unsigned char *, ebp) + (8));
     xi_st32(pnx_sp0 + (-60), (uint32_t)(t28));
     *out_eax = t24;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-32)));
+    pnx_esp = pnx_sp0_src - 0x20u;
 
-    t29 = CallCatchBlock(XI_CAST(unsigned char *, ecx), t28, edi, t27, t26, t25, xi_ld32(pnx_sp0 + (-40)), xi_ld32(pnx_sp0 + (-36)), ebp, ebx, edi, edx, esi, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t29 = CallCatchBlock(XI_CAST(unsigned char *, ecx), t28, edi, t27, t26, t25, xi_ld32(pnx_sp0 + (-40)), xi_ld32(pnx_sp0 + (-36)), ebp, ebx, edi, edx, esi, 0u, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t30 = (*out_ecx);
     t31 = (*out_edx);
     eax = t29;
@@ -210,9 +209,9 @@ E_1032142b:
     xi_st32(pnx_sp0 + (-24), (uint32_t)(eax));
     *out_ebx = ebx;
     *out_ebp = ebp;
-    xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-16)));
+    pnx_esp = pnx_sp0_src - 0x10u;
 
-    pnx_gcall(0x1031629fu, 0x2u, 0u, (uint32_t)(uintptr_t)(ecx), 0u, 2u, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(edi));
+    pnx_gcall_at(pnx_esp, 0x1031629fu, 0x2u, 0u, (uint32_t)(uintptr_t)(ecx), 0u, 2u, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(edi));
     XI_TRAP(0x1032142du, "no way on");
 L_10321432: ;
 E_10321432:

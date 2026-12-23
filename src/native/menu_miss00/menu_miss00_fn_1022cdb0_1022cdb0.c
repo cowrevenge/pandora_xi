@@ -2,11 +2,10 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_miss00_fn_1022cdb0_1022cdb0.h"
 
-void menu_miss00_fn_1022cdb0(uint32_t pnx_entry, struct menu_miss00 *self, uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void menu_miss00_fn_1022cdb0(uint32_t pnx_entry, struct menu_miss00 *self, uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[160];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 120;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x58u;
 uint32_t edx;
     uint32_t t1;
     uint32_t t10;
@@ -35,8 +34,8 @@ E_1022cdb0:
     xi_st32(pnx_sp0 + (-64), (uint32_t)(9u));
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (-92), xi_ld32(pnx_sp0 + (-56)));
-    t1 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 9u, 0x4au);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x38u);
+    t1 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 9u, 0x4au);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     xi_st32(pnx_sp0 + (-68), (uint32_t)(0xecu));
@@ -46,8 +45,8 @@ E_1022cdb0:
     xi_st32(pnx_sp0 + (-40), (uint32_t)(0x14u));
     *out_ecx = t2;
     *out_edx = t3;
-    xi_st32(pnx_sp0 + (56), xi_ld32(pnx_sp0 + (-64)));
-    t4 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 9u, 0xecu);
+    pnx_esp = pnx_sp0_src - 0x40u;
+    t4 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 9u, 0xecu);
     t5 = (*out_ecx);
     t6 = (*out_edx);
     xi_st32(pnx_sp0 + (-76), (uint32_t)(0x4bu));
@@ -57,8 +56,8 @@ E_1022cdb0:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0x28u));
     *out_ecx = t5;
     *out_edx = t6;
-    xi_st32(pnx_sp0 + (64), xi_ld32(pnx_sp0 + (-72)));
-    t7 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 9u, 0x4bu);
+    pnx_esp = pnx_sp0_src - 0x48u;
+    t7 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 9u, 0x4bu);
     t8 = (*out_ecx);
     t9 = (*out_edx);
     xi_st32(pnx_sp0 + (-84), (uint32_t)(0x4cu));
@@ -66,8 +65,8 @@ E_1022cdb0:
     xi_st32(pnx_sp0 + (-24), (uint32_t)(t7));
     xi_st32(pnx_sp0 + (-20), (uint32_t)(0xau));
     xi_st32(pnx_sp0 + (-16), (uint32_t)(0x14u));
-    xi_st32(pnx_sp0 + (72), xi_ld32(pnx_sp0 + (-80)));
-    t10 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 9u, 0x4cu);
+    pnx_esp = pnx_sp0_src - 0x50u;
+    t10 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 9u, 0x4cu);
     xi_st32(pnx_sp0 + (-12), (uint32_t)(t10));
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0xau));
     xi_st32(pnx_sp0 + (-4), (uint32_t)(0x28u));
@@ -76,19 +75,19 @@ E_1022cdb0:
     xi_st32(pnx_sp0 + (-60), (uint32_t)(arg1));
     if ((self->field_0xbd) != 0u)
     {
-        edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48));
+        edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-48));
     }
     else
     {
 E_1022ce42:
-        edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24));
+        edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-24));
     }
 E_1022ce46:
     xi_st32(pnx_sp0 + (-64), (uint32_t)(edx));
     *out_eax = arg2;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (80), xi_ld32(pnx_sp0 + (-40)));
-    t11 = pnx_gcall(0x10220d90u, 0x0u, 0u, 0u, 0u, 6u, (uint32_t)(uintptr_t)(edx), (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg2), 2u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-48))), 0xau);
+    pnx_esp = pnx_sp0_src - 0x28u;
+    t11 = pnx_gcall_at(pnx_esp, 0x10220d90u, 0x0u, 0u, 0u, 0u, 6u, (uint32_t)(uintptr_t)(edx), (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg2), 2u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-48))), 0xau);
     t12 = (*out_edx);
     *out_esi = in_esi;
     *out_edi = in_edi;

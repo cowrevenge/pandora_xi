@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void YmResource_YmResource_GetActivateTime(struct YmResource *self, uint32_t arg1, uint32_t in_ebx);
+void YmResource_YmResource_GetActivateTime(struct YmResource *self, uint32_t arg1, uint32_t in_ebx, uint32_t pnx_sp0_src);

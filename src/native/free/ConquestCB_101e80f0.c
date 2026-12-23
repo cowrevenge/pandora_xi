@@ -4,11 +4,10 @@
 #include "CTkHelp_SetHelpString_1013a320.h"
 #include "KaHelpMes_ResetLoadMes_10221300.h"
 
-uint32_t ConquestCB(uint32_t pnx_entry, uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t ConquestCB(uint32_t pnx_entry, uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[84];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 44;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0xcu;
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
@@ -59,8 +58,8 @@ E_101e80f0:
     ecx = 0x2cu;
     while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = pnx_gcall(0x100dc130u, 0x0u, 0u, 0u, 0u, 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+    t1 = pnx_gcall_at(pnx_esp, 0x100dc130u, 0x0u, 0u, 0u, 0u, 0u);
     t2 = (*out_edx);
     t3 = (XI_GLOBAL(uint32_t, 0x105781f8u));
     XI_GLOBAL(uint32_t, 0x1066358cu) = (uint32_t)(t1);
@@ -68,7 +67,7 @@ E_101e80f0:
     XI_GLOBAL(uint8_t, 0x10663588u) = (uint8_t)(1u);
 ;
     *out_edx = t2;
-    (CTkHelp_SetHelpString(eax, t3, edx), 0u);
+    (CTkHelp_SetHelpString(t3, 0u, 0u, 2u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t4 = (*out_ecx);
     t5 = (*out_edx);
     if ((XI_GLOBAL(uint32_t, 0x105781f8u)) == 0u)
@@ -82,7 +81,7 @@ E_101e80f0:
         edx = t5;
 E_101e812b:
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
         (KaHelpMes_ResetLoadMes(XI_CAST(uint32_t *, eax + 0x20u), 2u), 0u);
         t6 = (*out_ecx);
         t7 = (*out_edx);

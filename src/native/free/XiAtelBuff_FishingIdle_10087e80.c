@@ -7,13 +7,12 @@
 #include "XiSkeletonActor_fn_100ce0e0_100ce0e0.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
-void XiAtelBuff_FishingIdle(unsigned char *self, uint32_t in_eax, uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+void XiAtelBuff_FishingIdle(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 double d4;
     uint32_t eax;
     uint32_t edx;
@@ -29,7 +28,7 @@ double d4;
     {
         *out_ecx = (uint32_t)(uintptr_t)(self);
         *out_edx = in_edx;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         t1 = CTkInputCtrl_fn_10014cf0(in_eax, 0u, pnx_st, pnx_top, 0u);
         t2 = (*out_ecx);
         t3 = (*out_edx);
@@ -44,15 +43,15 @@ double d4;
             edx = t6;
             if ((xi_ld32(self + (288)) >> 8u & 2u) != 0u)
             {
-                xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-                t7 = CYyObject_IsKindOf(XI_CAST(unsigned char *, xi_ld32(self + (160))), 0x10330ebcu, edx, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+                pnx_esp = pnx_sp0_src - 0x4u;
+                t7 = CYyObject_IsKindOf(XI_CAST(unsigned char *, xi_ld32(self + (160))), 0x10330ebcu, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
                 t8 = (*out_edx);
                 if ((uint8_t)t7 != 0u)
                 {
                     eax = t7;
                     edx = t8;
-                    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-                    (XiSkeletonActor_fn_100ce0e0(XI_CAST(struct XiSkeletonActor *, xi_ld32(self + (160))), 0u, 0u, 0u, edx, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+                    pnx_esp = pnx_sp0_src - 0x4u;
+                    (XiSkeletonActor_fn_100ce0e0(XI_CAST(struct XiSkeletonActor *, xi_ld32(self + (160))), 0u, 0u, 0u, edx, 0u, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
                     xi_st16(self + (334), (uint16_t)((uint16_t)(xi_ld16(self + (334)) - 1u)));
                     xi_st16(self + (336), (uint16_t)(0x8eu));
                 }
@@ -61,7 +60,7 @@ double d4;
     }
     return;
 L_10087ef0: ;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
-    XiAtelBuff_StopMouth((uint32_t *)(uintptr_t)(uintptr_t)(self), in_eax, (uint32_t)(uintptr_t)(self), in_edx); return;
+    pnx_esp = pnx_sp0_src - 0x4u;
+    XiAtelBuff_StopMouth((uint32_t *)(uintptr_t)(uintptr_t)(self), in_eax, pnx_esp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)); return;
     return;
 }

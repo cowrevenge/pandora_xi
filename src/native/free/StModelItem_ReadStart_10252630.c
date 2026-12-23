@@ -4,11 +4,10 @@
 #include "ErrorReport_NoOpVarargsA_10017d20.h"
 #include "TextInputFiles_FileMngQueueFileNumKind2_101c4820.h"
 
-uint32_t StModelItem_ReadStart(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t StModelItem_ReadStart(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[84];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 44;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0xcu;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -69,8 +68,8 @@ E_10252650:
     *out_eax = eax;
     *out_edx = in_edx;
     t1 = (XI_GLOBAL(uint32_t, 0x10662dccu));
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t2 = (TextInputFiles_FileMngQueueFileNumKind2(XI_CAST(unsigned char *, t1), arg2, 0x10252710u), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
+    t2 = (TextInputFiles_FileMngQueueFileNumKind2(XI_CAST(unsigned char *, t1), arg2, 0u, 0u, arg1, 0x10252860u, 0x10252710u, 0x10252860u, 0x10252710u), 0u);
     t3 = (*out_ecx);
     t4 = (*out_edx);
     if ((int32_t)t2 >= 0)
@@ -84,7 +83,7 @@ E_10252650:
     edx = t4;
 E_10252679:
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-20)));
+    pnx_esp = pnx_sp0_src - 0x14u;
     t5 = (ErrorReport_NoOpVarargsA(), 0u);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
@@ -95,8 +94,8 @@ E_1025268e:
     *out_eax = eax;
     *out_edx = edx;
     t6 = (XI_GLOBAL(uint32_t, 0x10662dccu));
-    xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-12)));
-    t7 = (TextInputFiles_FileMngQueueFileNumKind2(XI_CAST(unsigned char *, t6), arg2 + 1u, 0x102527b0u), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
+    t7 = (TextInputFiles_FileMngQueueFileNumKind2(XI_CAST(unsigned char *, t6), arg2 + 1u, 0u, 0u, arg1, 0x102528a0u, 0x102527b0u, 0x102528a0u, 0x102527b0u), 0u);
     t8 = (*out_ecx);
     t9 = (*out_edx);
     if ((int32_t)t7 >= 0) goto L_102526c2;
@@ -105,7 +104,7 @@ E_1025268e:
     edx = t9;
 E_102526ad:
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-20)));
+    pnx_esp = pnx_sp0_src - 0x14u;
     t10 = (ErrorReport_NoOpVarargsA(), 0u);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
@@ -121,23 +120,23 @@ L_102526c8: ;
 E_102526c8:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-16)));
+    pnx_esp = pnx_sp0_src - 0x10u;
     (ErrorReport_NoOpVarargsA(), 0u);
     t11 = (*out_ecx);
     t12 = (*out_edx);
     t13 = xi_ld32(XI_PTR(unsigned char *, arg1) + (24));
     *out_eax = t13;
     *out_edx = t12;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-24)));
+    pnx_esp = pnx_sp0_src - 0x18u;
     t14 = (ErrorReport_NoOpVarargsA(), 0u);
     t15 = (*out_edx);
     t16 = xi_ld32(XI_PTR(unsigned char *, arg1) + (28));
     *out_ecx = t16;
-    xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-32)));
+    pnx_esp = pnx_sp0_src - 0x20u;
     t17 = (ErrorReport_NoOpVarargsA(), 0u);
     t18 = (*out_ecx);
     t19 = xi_ld32(XI_PTR(unsigned char *, arg1) + (32));
-    xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-40)));
+    pnx_esp = pnx_sp0_src - 0x28u;
     t20 = (ErrorReport_NoOpVarargsA(), 0u);
     *out_ebx = in_ebx;
     *out_esi = in_esi;

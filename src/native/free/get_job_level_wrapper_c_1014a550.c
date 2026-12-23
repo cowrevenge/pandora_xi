@@ -3,16 +3,15 @@
 #include "get_job_level_wrapper_c_1014a550.h"
 #include "get_job_level_100f0fb0.h"
 
-uint32_t get_job_level_wrapper_c(uint32_t arg1, uint32_t *out_eax)
+uint32_t get_job_level_wrapper_c(uint32_t arg1, uint32_t pnx_sp0_src, uint32_t *out_eax)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t t1;
     if ((uint8_t)arg1 < 1u) goto L_1014a56d;
     if ((uint8_t)arg1 > 0x16u) goto L_1014a56d;
     *out_eax = arg1;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t1 = get_job_level(arg1, 0u);
     return (t1 & 0xffffff00u) | (uint8_t)t1 >= 0x63u;
 L_1014a56d: ;

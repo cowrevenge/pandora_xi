@@ -2,11 +2,10 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "D3DX_quantize_fs_dither_103081ba.h"
 
-void D3DX_quantize_fs_dither(uint32_t pnx_entry, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x10, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void D3DX_quantize_fs_dither(uint32_t pnx_entry, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x10, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[156];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 116;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x54u;
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
@@ -95,8 +94,8 @@ E_10308200:
         *out_eax = arg_0x10;
         *out_edx = edx;
         t6 = arg_0x10;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-80)));
-        t7 = pnx_gcall(0x102f595eu, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t5), (uint32_t)(uintptr_t)(loc_10), (uint32_t)(uintptr_t)(in_edi));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x50u);
+        t7 = pnx_gcall_at(pnx_esp, 0x102f595eu, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t5), (uint32_t)(uintptr_t)(loc_10), (uint32_t)(uintptr_t)(in_edi));
         t8 = (*out_edx);
         arg_0x4 = (uint32_t)(0u);
         if ((int32_t)loc_8 <= 0)

@@ -5,11 +5,10 @@
 #include "Mem_AllocObject_10028640.h"
 #include "YmFreeMem_prefixed_10028700.h"
 
-void VCalibrate2_es_anmo_step_AllocObject(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void VCalibrate2_es_anmo_step_AllocObject(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[88];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 48;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x10u;
 uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
@@ -61,8 +60,8 @@ E_10186b80:
         eax = t1;
         edi = t2;
 E_10186b9a:
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t3 = (uint32_t)(uintptr_t)(Mem_AllocObject((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax << 2u, 4u, in_edx, in_edx, (uint32_t *)(uintptr_t)(out_edx)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
+    t3 = (uint32_t)(uintptr_t)(Mem_AllocObject((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax << 2u, 4u, in_edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx)));
         t4 = xi_ld32(XI_PTR(unsigned char *, edi) + (40));
         t5 = xi_ld32(XI_PTR(unsigned char *, edi) + (36));
         arg_0x4 = (uint32_t)(0u);
@@ -114,8 +113,8 @@ E_10186c16:
         {
 E_10186c1d:
             *out_eax = eax;
-            xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-4)));
-            t9 = Allocator_Generic(ecx * 4u, (*out_eax), edx, (uint32_t *)(uintptr_t)(out_edx));
+            pnx_esp = pnx_sp0_src - 0x4u;
+            t9 = Allocator_Generic(ecx * 4u, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
             xi_st32(XI_PTR(unsigned char *, edi) + (108), (uint32_t)(t9));
             esi = ebx;
             edi = t9;
@@ -130,8 +129,8 @@ E_10186c44:
         if (ebx != 0u)
         {
 E_10186c48:
-            xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
-            (YmFreeMem_prefixed(XI_CAST(unsigned char *, ebx), edx, ebx), 0u);
+    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
+            (YmFreeMem_prefixed(XI_CAST(unsigned char *, ebx), edx, (pnx_esp - 0x8u), ebx), 0u);
         }
     }
 E_10186c51:

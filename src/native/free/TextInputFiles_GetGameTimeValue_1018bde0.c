@@ -8,12 +8,11 @@
 #include "ntGameMoonGet_10103b60.h"
 #include "ntGameTimeGet_101039e0.h"
 
-uint32_t TextInputFiles_GetGameTimeValue(unsigned char *self, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t TextInputFiles_GetGameTimeValue(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[84];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 44;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0xcu;
 uint32_t eax;
     uint32_t ecx;
     int64_t q11;
@@ -45,29 +44,29 @@ uint32_t eax;
     }
     *out_ecx = ecx;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (-16), xi_ld32(pnx_sp0 + (-8)));
-    t1 = (ntGameTimeGet(eax, ecx, (*out_edx), &pnx_callee_eax), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x10u);
+    t1 = (ntGameTimeGet((pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     xi_st32(pnx_sp0 + (-12), (uint32_t)(t1));
     t4 = ntGameMoonGet(t1);
     return t4;
 L_1018be0a: ;
-    xi_st32(pnx_sp0 + (-12), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))));
+    xi_st32(pnx_sp0 + (-12), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))));
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    (XiDateTime_GetCurrentDateTime(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))), (uint32_t)(uintptr_t)(pnx_sp0 + (-8))), 0u);
+    pnx_esp = pnx_sp0_src - 0x8u;
+    (XiDateTime_GetCurrentDateTime(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-8))), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), (uint32_t)(pnx_sp0_src + (uint32_t)(-8))), 0u);
     t5 = (*out_edx);
     xi_st32(pnx_sp0 + (-12), (uint32_t)(0x278d00u));
-    (Time_SetNormalized((uint32_t)(uintptr_t)(pnx_sp0 + (-4)), 0x278d00u, (*out_edx), &pnx_callee_eax), 0u);
+    (Time_SetNormalized((uint32_t)(pnx_sp0_src + (uint32_t)(-4)), 0x278d00u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t6 = xi_ld32(pnx_sp0 + (-4)) + xi_ld32(pnx_sp0 + (-8));
     xi_st32(pnx_sp0 + (-12), (uint32_t)(t6));
     *out_edx = xi_ld32(pnx_sp0 + (-8));
     t7 = xi_ld32(pnx_sp0 + (-8));
-    (Time_Normalize(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))), t6, eax, (*out_edx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (Time_Normalize(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-8))), t6, eax, (*out_edx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t8 = (*out_edx);
     *out_edx = t8;
-    t9 = XiDateTime_GetTotalDays(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))));
+    t9 = XiDateTime_GetTotalDays(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-8))));
     t10 = (*out_edx);
     q11 = (int64_t)cow_muls(0x92492493u, t9);
     t12 = (uint32_t)((int32_t)(t9 + cow_qhi(q11)) >> 2u);

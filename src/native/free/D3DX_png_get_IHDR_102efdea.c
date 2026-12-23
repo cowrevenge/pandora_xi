@@ -3,12 +3,10 @@
 #include "D3DX_png_get_IHDR_102efdea.h"
 #include "D3DX_png_warning_102ef252.h"
 
-uint32_t D3DX_png_get_IHDR(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg8, uint32_t arg9, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t D3DX_png_get_IHDR(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg8, uint32_t arg9, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -98,9 +96,9 @@ uint32_t eax;
         ecx = (uint32_t)((int32_t)(xi_ld32(XI_PTR(unsigned char *, arg5) + (0)) * eax + 7u) >> 3u);
         eax = t7;
         edx = t8;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-        (D3DX_png_warning(0u, arg1, 0x10348094u, in_eax, edx, edx, &pnx_callee_edx), 0u);
-        t9 = machine_edx;
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+        (D3DX_png_warning(0u, arg1, 0x10348094u, in_eax, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t9 = (*out_edx);
         edx = t9;
     }
     eax = 1u;

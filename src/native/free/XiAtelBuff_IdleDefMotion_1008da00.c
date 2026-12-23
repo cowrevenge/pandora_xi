@@ -3,14 +3,13 @@
 #include "XiAtelBuff_IdleDefMotion_1008da00.h"
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
 #include "CYyObject_IsKindOf_1002c8f0.h"
+#include "fn_103149e0_103149e0.h"
 #include "free_ftol_10311c6c_10311c6c.h"
-#include "rand_103149e0.h"
 
-void XiAtelBuff_IdleDefMotion(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_esi, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void XiAtelBuff_IdleDefMotion(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[84];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 44;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0xcu;
 double d5;
     double d6;
     uint32_t eax;
@@ -172,7 +171,7 @@ E_1008da98:
                                 xi_stf32(pnx_sp0 + (-4), (float)((float)(double)(float)(double)(int32_t)t1));
                                 *out_ecx = ecx;
                                 *out_edx = edx;
-                                xi_st32(pnx_sp0 + (-16), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
                                 t2 = CTkInputCtrl_fn_10014cf0(t1, 0u, pnx_st, pnx_top, 0u);
                                 t3 = (*out_ecx);
                                 t4 = (*out_edx);
@@ -196,13 +195,13 @@ E_1008da98:
                                     edx = t9;
 E_1008dac5:
                                     *out_eax = eax;
-                                    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-                                    t10 = rand(XI_CAST(unsigned char *, ecx), edx, edx, (uint32_t *)(uintptr_t)(out_edx));
+    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+                                    t10 = fn_103149e0(XI_CAST(unsigned char *, ecx), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx));
                                     t11 = xi_divs(t10, 0x258u);
                                     t12 = xi_mods(t10, 0x258u);
                                     xi_st16(self + (442), (uint16_t)((uint16_t)(t12 + 0x258u)));
                                     *out_eax = t11;
-                                    t13 = rand(XI_CAST(unsigned char *, 0x258u), t12 + 0x258u, t12 + 0x258u, (uint32_t *)(uintptr_t)(out_edx));
+                                    t13 = fn_103149e0(XI_CAST(unsigned char *, 0x258u), t12 + 0x258u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx));
                                     t14 = (*out_edx);
                                     if (t13 & 1u)
                                     {
@@ -231,8 +230,8 @@ E_1008dafe:
 E_1008db09:
                                     xi_st32(pnx_sp0 + (-12), (uint32_t)(0x10330ebcu));
                                     *out_eax = eax;
-                                    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-                                    t17 = CYyObject_IsKindOf(XI_CAST(unsigned char *, xi_ld32(self + (160))), 0x10330ebcu, edx, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+                                    t17 = CYyObject_IsKindOf(XI_CAST(unsigned char *, xi_ld32(self + (160))), 0x10330ebcu, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
                                     if ((uint8_t)t17 == 0u)
                                     {
                                         loc_4 = xi_ld32(pnx_sp0 + (-4));

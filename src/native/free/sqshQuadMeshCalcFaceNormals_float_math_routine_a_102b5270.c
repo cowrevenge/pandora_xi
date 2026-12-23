@@ -3,15 +3,14 @@
 #include "sqshQuadMeshCalcFaceNormals_float_math_routine_a_102b5270.h"
 #include "sqshQuadMeshCalcFaceNormals_float_math_routine_102b4f50.h"
 
-uint32_t sqshQuadMeshCalcFaceNormals_float_math_routine_a(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t arg_0x14, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t sqshQuadMeshCalcFaceNormals_float_math_routine_a(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t arg_0x14, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[100];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 60;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x1cu;
 double d15;
     double d16;
     double d17;
@@ -68,8 +67,8 @@ E_102b527d:
     t4 = arg_0x4;
     xi_st32(pnx_sp0 + (-28), (uint32_t)(t4));
     *out_edx = t3;
-    xi_st32(pnx_sp0 + (-32), xi_ld32(pnx_sp0 + (-12)));
-    t5 = sqshQuadMeshCalcFaceNormals_float_math_routine(XI_CAST(unsigned char *, (*out_ecx)), t4, t3, t2, t1, (*out_edx), esi, 0u, t4, t3, t2, t1, pnx_st, pnx_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
+    t5 = sqshQuadMeshCalcFaceNormals_float_math_routine(XI_CAST(unsigned char *, (*out_ecx)), t4, t3, t2, t1, (*out_edx), esi, 0u, (pnx_esp - 0x14u), t4, t3, t2, t1, pnx_st, pnx_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t6 = (*out_edx);
     d7 = xi_fpop(pnx_st, pnx_top);
     eax = t5;
@@ -108,8 +107,8 @@ E_102b52ba:
     t12 = arg_0x4;
     xi_st32(pnx_sp0 + (-28), (uint32_t)(t12));
     *out_edx = t10;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t13 = sqshQuadMeshCalcFaceNormals_float_math_routine(XI_CAST(unsigned char *, (*out_ecx)), t12, t11, t10, t8, (*out_edx), esi, 0u, t12, t11, t10, t8, pnx_st, pnx_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
+    t13 = sqshQuadMeshCalcFaceNormals_float_math_routine(XI_CAST(unsigned char *, (*out_ecx)), t12, t11, t10, t8, (*out_edx), esi, 0u, (pnx_esp - 0x14u), t12, t11, t10, t8, pnx_st, pnx_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t14 = (*out_edx);
     d15 = xi_fpop(pnx_st, pnx_top);
     eax = t13;

@@ -3,15 +3,14 @@
 #include "SetTitleStr_1020b330.h"
 #include "fn_10312031_10312031.h"
 
-void SetTitleStr(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_edi, uint32_t in_esi, uint32_t *out_edx)
+void SetTitleStr(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
@@ -57,8 +56,8 @@ L_1020b358: ;
                 loc_c = t1;
 L_1020b37e: ;
                 *out_edx = edx;
-                xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-                t3 = fn_10312031(0u, XI_CAST(unsigned char *, eax + 4u), 0x10385a20u, loc_c, eax, in_ebp, ecx, edx, esi, edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+                t3 = fn_10312031(0u, XI_CAST(unsigned char *, eax + 4u), 0x10385a20u, loc_c, in_ebp, edx, esi, esi, (pnx_esp - 0x18u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
                 t4 = (*out_edx);
                 eax = t3;
                 edx = t4;

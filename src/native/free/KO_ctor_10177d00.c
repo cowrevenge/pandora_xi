@@ -11,13 +11,12 @@
 #include "KO_wraps_ResetDbgBoxList_101718e0.h"
 #include "MathVector_ReturnThis_10027990.h"
 
-uint32_t KO_ctor(unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t KO_ctor(unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
@@ -38,8 +37,8 @@ uint32_t eax;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t1 = (uint32_t)(uintptr_t)(CMoTask_Constructor((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_eax, in_edx, in_edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t1 = (uint32_t)(uintptr_t)(CMoTask_Constructor((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_eax, in_edx, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)));
     t2 = (*out_edx);
     eax = t1;
     edx = t2;
@@ -48,7 +47,7 @@ uint32_t eax;
 L_10177d16: ;
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+    pnx_esp = pnx_sp0_src - 0x10u;
     t3 = (KO_wraps_ClearListFields(ebx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t4 = (*out_edx);
     if (ebp != 1u)
@@ -63,7 +62,7 @@ L_10177d16: ;
     edx = t4;
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+    pnx_esp = pnx_sp0_src - 0x10u;
     t5 = (uint32_t)(uintptr_t)((KO_ctor_inner_step((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x178u), &pnx_callee_eax), 0u));
     t6 = (*out_edx);
     *out_edx = t6;
@@ -72,7 +71,7 @@ L_10177d16: ;
     *out_edx = t8;
     t9 = (uint32_t)(uintptr_t)((MathVector_ReturnThis((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x343e8u), &pnx_callee_eax), 0u));
     t10 = (*out_edx);
-    t11 = (uint32_t)(uintptr_t)(KO_ctor_step_CallForEachElement((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34428u), in_df, eax, ebp, t10, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)));
+    t11 = (uint32_t)(uintptr_t)(KO_ctor_step_CallForEachElement((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34428u), in_df, eax, ebp, t10, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)));
     t12 = (*out_edx);
     *out_edx = t12;
     (EffectOffscreen_Init((uint32_t *)(uintptr_t)(uintptr_t)(self + 0x3959cu)), 0u);

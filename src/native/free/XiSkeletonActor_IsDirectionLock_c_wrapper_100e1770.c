@@ -3,8 +3,9 @@
 #include "XiSkeletonActor_IsDirectionLock_c_wrapper_100e1770.h"
 #include "XiSkeletonActor_IsDirectionLock_c_100d8410.h"
 
-void XiSkeletonActor_IsDirectionLock_c_wrapper(uint32_t *param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void XiSkeletonActor_IsDirectionLock_c_wrapper(uint32_t *param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -13,7 +14,7 @@ void XiSkeletonActor_IsDirectionLock_c_wrapper(uint32_t *param_1, uint32_t *out_
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if ((*(uint32_t *)((char *)(param_1) + 0u)) != 0) {
-        XiSkeletonActor_IsDirectionLock_c(XI_CAST(unsigned char *, (*out_ecx)), (*out_eax), (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        XiSkeletonActor_IsDirectionLock_c(XI_CAST(unsigned char *, (*out_ecx)), (*out_eax), (*out_edx), (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0);
 ;
       }

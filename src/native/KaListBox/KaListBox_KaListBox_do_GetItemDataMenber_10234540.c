@@ -7,15 +7,14 @@
 #include "KaListBox_free_buffers_10221a30.h"
 #include "KaMenuMagicSel_fn_10221900_10221900.h"
 
-void KaListBox_KaListBox_do_GetItemDataMenber(uint32_t pnx_entry, struct KaListBox *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void KaListBox_KaListBox_do_GetItemDataMenber(uint32_t pnx_entry, struct KaListBox *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[84];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 44;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0xcu;
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
@@ -54,7 +53,7 @@ E_10234540:
 E_10234553:
         *out_eax = in_eax;
         *out_edx = in_edx;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
         t1 = KaListBox_fn_10233f70(XI_CAST(struct KaListBox *, ecx), arg1);
         t2 = (*out_edx);
         if (t1 != 0u)
@@ -64,8 +63,8 @@ E_10234553:
 E_10234565:
             *out_eax = eax;
             *out_edx = edx;
-            xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-            t3 = CTkItemData_GetItemDataMenber(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10621808u))), eax, eax, in_ebp, ebx, edi, edx, esi, in_ebp, edi, esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
+            t3 = CTkItemData_GetItemDataMenber(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10621808u))), eax, eax, in_ebp, ebx, edi, edx, esi, in_ebp, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
             t4 = (*out_edx);
             if (t3 != 0u)
             {
@@ -84,13 +83,13 @@ E_10234587:
                         *out_eax = xi_ld32(XI_PTR(unsigned char *, ebx) + (5524));
                         t5 = xi_ld32(XI_PTR(unsigned char *, ebx) + (5524));
                         t6 = xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ebx) + (5524))) + (0));
-                        xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-                        t7 = (KaListBox_free_buffers(XI_PTRP(unsigned char *, self), edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
+                        t7 = (KaListBox_free_buffers(XI_PTRP(unsigned char *, self), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                         t8 = (*out_edx);
                         *out_edx = t8;
-                        t9 = (KaMenuMagicSel_fn_10221900((uint32_t)(uintptr_t)(self), 0u, 0u, (uint16_t)t6, ebx, edi, esi, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                        t9 = (KaMenuMagicSel_fn_10221900((uint32_t)(uintptr_t)(self), 0u, 0u, (uint16_t)t6, ebx, edi, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                         t10 = (*out_edx);
-                        t11 = (KaListBox_SetListCnt(XI_PTRP(unsigned char *, self), (uint16_t)t6, 0u, edi, t10, esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                        t11 = (KaListBox_SetListCnt(XI_PTRP(unsigned char *, self), (uint16_t)t6, 0u, edi, t10, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                         self->field_0x1c = (uint32_t)(0x102345f0u);
 ;
                         if ((int32_t)(uint16_t)t6 <= 0) goto L_102345e5;
@@ -101,8 +100,8 @@ L_102345cb: ;
 E_102345cb:
                         t12 = xi_ld32(XI_PTR(unsigned char *, edi * 4u + xi_ld32(XI_PTR(unsigned char *, ebx) + (5528))));
                         *out_eax = eax;
-                        xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-                        t13 = CTkItemData_GetItemDataMenber(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10621808u))), t12, eax, in_ebp, ebx, edi, edx, esi, in_ebp, edi, esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+                pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
+                        t13 = CTkItemData_GetItemDataMenber(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10621808u))), t12, eax, in_ebp, ebx, edi, edx, esi, in_ebp, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
                         if ((int32_t)(edi + 1u) < (int32_t)esi)
                         {
                             eax = t13;

@@ -6,7 +6,7 @@
 uint32_t CD3DXCodec_Create_eh_unwind_11(uint32_t ebp, uint32_t eax, uint32_t ebx, uint32_t ecx, uint32_t edi, uint32_t edx, uint32_t esi, uint32_t in_eax, uint32_t *out_edx)
 {
 const uint32_t param = xi_ld32(XI_PTR(unsigned char *, ebp) + (8));
-    operator_delete(param, 0u);
+    operator_delete(param, in_eax);
     /* The callee FUN_10311bf0 writes eax and edx; we must preserve them.
        Since we cannot inspect the callee's internals here, we rely on the fact that
        cow_cdecl updates in_eax and (*out_edx) appropriately if the callee is also a COW function,

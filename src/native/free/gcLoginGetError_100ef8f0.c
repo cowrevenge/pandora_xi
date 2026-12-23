@@ -3,12 +3,11 @@
 #include "gcLoginGetError_100ef8f0.h"
 #include "ntTcpDLLGetError_101164b0.h"
 
-uint32_t gcLoginGetError(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t *out_ecx)
+uint32_t gcLoginGetError(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[84];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 44;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0xcu;
 uint32_t eax;
     uint32_t ecx;
     uint32_t loc_4;
@@ -33,10 +32,10 @@ E_100ef8f0:
     {
         ecx = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (79504));
 E_100ef907:
-        xi_st32(pnx_sp0 + (-8), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4))));
+        xi_st32(pnx_sp0 + (-8), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-4))));
         xi_st32(pnx_sp0 + (-12), (uint32_t)(ecx));
-        xi_st32(pnx_sp0 + (-16), xi_ld32(pnx_sp0 + (-4)));
-        (ntTcpDLLGetError(ecx, XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4))), &pnx_callee_eax), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
+        (ntTcpDLLGetError(ecx, XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-4))), &pnx_callee_eax), 0u);
 E_100ef912:
         eax = xi_ld32(pnx_sp0 + (-4));
         loc_4 = xi_ld32(pnx_sp0 + (-4));

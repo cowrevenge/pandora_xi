@@ -6,16 +6,15 @@
 #include "CD3DXText_ctor_102f47c8.h"
 #include "CD3DXText_scalar_deleting_dtor_102f490f.h"
 
-uint32_t CD3DXText_Create(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t CD3DXText_Create(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t edi;
     uint32_t edx;
@@ -29,8 +28,8 @@ uint32_t eax;
     eax = (XI_GLOBAL(uint32_t, 0x109b2640u));
 L_102f51b7: ;
     if (eax != 0u) goto L_102f51ac;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t1 = Allocator_Generic(0xb0u, (*out_eax), in_edx, (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t1 = Allocator_Generic(0xb0u, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_edx);
     if (t1 == 0u)
     {
@@ -43,7 +42,7 @@ L_102f51b7: ;
         edx = t2;
         *out_eax = eax;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         t3 = (CD3DXText_ctor(eax), 0u);
         t4 = (*out_edx);
         edx = t4;
@@ -51,8 +50,8 @@ L_102f51b7: ;
     }
     if (esi != 0u)
     {
-        xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        t5 = CD3DXText_Initialize(0u, XI_CAST(unsigned char *, esi), arg1, in_df, in_ebp, in_ebx, edi, esi, in_ebx, edi, esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        pnx_esp = pnx_sp0_src - 0x8u;
+        t5 = CD3DXText_Initialize(0u, XI_CAST(unsigned char *, esi), arg1, in_df, in_ebp, in_ebx, edi, esi, in_ebx, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t6 = (*out_edx);
         if ((int32_t)t5 >= 0)
         {
@@ -63,8 +62,8 @@ L_102f51b7: ;
         {
             edx = t6;
             edi = t5;
-            xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-            (CD3DXText_scalar_deleting_dtor(esi, 1u, 0u, 0u, edi, esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            pnx_esp = pnx_sp0_src - 0x8u;
+            (CD3DXText_scalar_deleting_dtor(esi, 1u, 0u, 0u, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
             eax = edi;
         }
     }

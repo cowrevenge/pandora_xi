@@ -2,13 +2,14 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "StAvatar_AdvanceTimers_1024fc30.h"
 #include "StChannel_SetValue9C_102511d0.h"
+#include "StModelItem_SetVec78_10252b70.h"
 
-void StAvatar_AdvanceTimers(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t arg_0x4, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
+void StAvatar_AdvanceTimers(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[100];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 60;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x1cu;
 double d1;
     double d11;
     double d12;
@@ -103,9 +104,9 @@ L_1024fcd2: ;
         d18 = xi_fr(pnx_fcw, d17 / (double)xi_as_f32(arg_0x4));
         arg_0x8 = xi_as_u32((float)((float)d18));
         *out_edx = t16;
-        xi_st32(pnx_sp0 + (-32), xi_ld32(pnx_sp0 + (-20)));
-        pnx_gcall(0x10252b70u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(esi + 0xccu), (uint32_t)(uintptr_t)(t16));
-        t19 = in_edx;
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x20u);
+        StModelItem_SetVec78(XI_CAST(unsigned char *, esi + 0xccu), t16, t16, edx, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        t19 = (*out_edx);
         edx = t19;
         ebx = esi + 0xccu;
         ebp = 4u;
@@ -125,9 +126,9 @@ L_1024fd07: ;
                 xi_st32(pnx_sp0 + (-28), (uint32_t)(edi - 8u));
                 *out_eax = t20;
                 *out_edx = edx;
-                xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-8)));
-                t21 = StChannel_SetValue9C(0u, XI_CAST(unsigned char *, edi - 8u), edi - 8u, t20, esi, edi - 8u, t20, &pnx_callee_esi);
-                t22 = in_edx;
+                pnx_esp = pnx_sp0_src - 0x14u;
+                t21 = StChannel_SetValue9C(0u, XI_CAST(unsigned char *, edi - 8u), edi - 8u, t20, esi, (pnx_esp - 0x18u), edi - 8u, t20, &pnx_callee_esi);
+                t22 = (*out_edx);
                 eax = t21;
                 edx = t22;
             }
@@ -165,9 +166,9 @@ L_1024fdb1: ;
         d39 = xi_fr(pnx_fcw, d38 / (double)arg_0x4);
         arg_0x8 = xi_as_u32((float)((float)d39));
         *out_ecx = t37;
-        xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-20)));
-        pnx_gcall(0x10252b70u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(esi + 0xa8u), (uint32_t)(uintptr_t)(t37));
-        t40 = in_ecx;
+        pnx_esp = pnx_sp0_src - 0x8u;
+        StModelItem_SetVec78(XI_CAST(unsigned char *, esi + 0xa8u), t37, t37, edx, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        t40 = (*out_ecx);
         ecx = t40;
         ebx = 4u;
         ebp = arg_0x8;
@@ -181,9 +182,9 @@ L_1024fde7: ;
             {
                 xi_st32(pnx_sp0 + (-24), (uint32_t)(ebp));
                 xi_st32(pnx_sp0 + (-28), (uint32_t)(esi - 8u));
-                xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-8)));
-                StChannel_SetValue9C(0u, XI_CAST(unsigned char *, ecx), esi - 8u, ebp, esi, esi - 8u, ebp, &pnx_callee_esi);
-                t41 = in_ecx;
+                pnx_esp = pnx_sp0_src - 0x14u;
+                StChannel_SetValue9C(0u, XI_CAST(unsigned char *, ecx), esi - 8u, ebp, esi, (pnx_esp - 0x18u), esi - 8u, ebp, &pnx_callee_esi);
+                t41 = (*out_ecx);
                 ecx = t41;
             }
         }

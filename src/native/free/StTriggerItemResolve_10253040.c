@@ -6,16 +6,15 @@
 #include "YmResource_AddRef_10071e90.h"
 #include "sqMemFree_10276110.h"
 
-void StTriggerItemResolve(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void StTriggerItemResolve(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[96];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 56;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x18u;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -43,12 +42,12 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-16), (uint32_t)(uintptr_t)(self));
     xi_st32(pnx_sp0 + (-20), (uint32_t)(arg1));
     xi_st32(pnx_sp0 + (-16), (uint32_t)(0u));
-    xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (8))));
-    *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (8));
+    xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(8))));
+    *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(8));
     *out_edx = in_edx;
     t1 = (XI_GLOBAL(uint32_t, 0x1047d128u));
-    xi_st32(pnx_sp0 + (-28), xi_ld32(pnx_sp0 + (-12)));
-    t2 = (MeshResourceMng_ResolveTree(0u, XI_CAST(unsigned char *, t1), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (8)), arg1, 0u, eax, in_ebp, in_ebx, t1, in_edi, edx, in_esi, in_ebp, in_ebx, in_edi, edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x1cu);
+    t2 = (MeshResourceMng_ResolveTree(0u, XI_CAST(unsigned char *, t1), (uint32_t)(pnx_sp0_src + (uint32_t)(8)), arg1, 0u, in_ebp, in_ebx, in_edi, edx, in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t3 = (*out_ecx);
     t4 = (*out_edx);
     t5 = xi_ld32(XI_PTR(unsigned char *, t2) + (0));
@@ -67,7 +66,7 @@ uint32_t eax;
         {
             xi_st32(pnx_sp0 + (-16), (uint32_t)(eax));
             t6 = xi_ld32(XI_PTR(unsigned char *, arg3) + (12));
-            xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
+            pnx_esp = pnx_sp0_src - 0xcu;
             t7 = (YmResourceFile_fn_10072fb0(eax, &pnx_callee_eax), 0u);
             xi_st32(XI_PTR(unsigned char *, t7) + (52), (uint32_t)(t6));
             *out_edx = xi_ld32(XI_PTR(unsigned char *, arg3) + (20));
@@ -86,8 +85,8 @@ uint32_t eax;
         xi_st32(pnx_sp0 + (-20), (uint32_t)(0x10389ca0u));
         xi_st32(pnx_sp0 + (-24), (uint32_t)(arg1));
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-        sqMemFree(arg1, 0x10389ca0u, 0x5du, 0u, eax, ecx, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        pnx_esp = pnx_sp0_src - 0xcu;
+        sqMemFree(arg1, 0x10389ca0u, 0x5du, 0u, (pnx_esp - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t12 = (*out_edx);
         edx = t12;
     }
@@ -109,8 +108,8 @@ L_102530bc: ;
         xi_st32(pnx_sp0 + (-20), (uint32_t)(0x10389ca0u));
         xi_st32(pnx_sp0 + (-24), (uint32_t)(arg1));
         *out_edx = in_edx;
-        xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-        sqMemFree(arg1, 0x10389ca0u, 0x47u, 0u, eax, ecx, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        pnx_esp = pnx_sp0_src - 0xcu;
+        sqMemFree(arg1, 0x10389ca0u, 0x47u, 0u, (pnx_esp - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t14 = (*out_edx);
         edx = t14;
     }

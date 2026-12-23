@@ -3,11 +3,10 @@
 #include "free_fptostr_10323965_10323965.h"
 #include "fn_10317480_10317480.h"
 
-void free_fptostr_10323965(uint32_t pnx_entry, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void free_fptostr_10323965(uint32_t pnx_entry, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[92];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 52;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x14u;
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
@@ -126,7 +125,7 @@ E_103239bb:
 E_103239c5:
         *out_ecx = ecx;
         *out_edx = arg3;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
         t10 = fn_10317480(edi, eax, (*out_edx), (uint32_t *)(uintptr_t)(out_edx));
         t11 = (*out_ecx);
         t12 = (*out_edx);
@@ -135,8 +134,8 @@ E_103239c5:
         edx = t12;
         loc_14 = edi;
 E_103239cb:
-        xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
-        pnx_gcall(0x10314a10u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(edi), (uint32_t)(uintptr_t)(eax + 1u), (uint32_t)(uintptr_t)(loc_14), (uint32_t)(uintptr_t)(in_edi));
+        pnx_esp = pnx_sp0_src - 0xcu;
+        pnx_gcall_at(pnx_esp, 0x10314a10u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(edi), (uint32_t)(uintptr_t)(eax + 1u), (uint32_t)(uintptr_t)(loc_14), (uint32_t)(uintptr_t)(in_edi));
 E_103239d4: ;
     }
     else

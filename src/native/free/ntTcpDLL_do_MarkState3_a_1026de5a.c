@@ -4,12 +4,11 @@
 #include "FontGlyphCache_MarkState3_1026db44.h"
 #include "perror_fragment_10316dab.h"
 
-uint32_t ntTcpDLL_do_MarkState3_a(unsigned char *self, uint32_t in_ebp, uint32_t in_edx, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
+uint32_t ntTcpDLL_do_MarkState3_a(unsigned char *self, uint32_t in_ebp, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[76];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 36;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
 uint32_t t1;
     uint32_t t2;
     uint32_t t3;
@@ -18,12 +17,12 @@ uint32_t t1;
     uint32_t t6;
 ;
     xi_st32(pnx_sp0 + (-4), (uint32_t)(in_ebp));
-    xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-8), (uint32_t)((XI_GLOBAL(uint32_t, 0x1099aeacu))));
+    xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-8), (uint32_t)((XI_GLOBAL(uint32_t, 0x1099aeacu))));
     *out_eax = (XI_GLOBAL(uint32_t, 0x1099aeacu));
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     t1 = (XI_GLOBAL(uint32_t, 0x1099aeacu));
-    xi_st32(pnx_sp0 + (-12), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0xcu);
     t2 = (FontGlyphCache_MarkState3(t1, &pnx_callee_eax), 0u);
     t3 = (*out_ecx);
     t4 = (*out_edx);

@@ -5,21 +5,20 @@
 #include "NT_SYS_getChrStatus_100db6e0.h"
 #include "NetCellFont_GetRecordDwordFwd_100db790.h"
 
-void LobbyThread_menu_ptcbgwin_step_SYS_getChrStatus(uint32_t ecx, uint32_t edi, uint32_t esi, uint32_t in_df, uint32_t saved_ebp, uint32_t saved_ebx, uint32_t saved_edi, uint32_t saved_esi, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_esi)
+void LobbyThread_menu_ptcbgwin_step_SYS_getChrStatus(uint32_t ecx, uint32_t edi, uint32_t esi, uint32_t in_df, uint32_t saved_ebp, uint32_t saved_ebx, uint32_t saved_edi, uint32_t saved_esi, uint32_t pnx_sp0_src, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[152];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 112;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x50u;
 const uint32_t self_global = 0x103601BCu;
     const uint32_t cmp_str = 0x1034F2B8u;
 
     /* Original stack after:
        sub esp,0x40
        push ebx / ebp / esi / edi
-       esp = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-80))
-       (uint32_t)(uintptr_t)(ebp) = esp + 0x10 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))
+       esp = (uint32_t)(pnx_sp0_src + (uint32_t)(-80))
+       (uint32_t)(uintptr_t)(ebp) = esp + 0x10 = (uint32_t)(pnx_sp0_src + (uint32_t)(-64))
     */
     const unsigned char *esp_after_pushes = pnx_sp0 + (-80);
     const unsigned char *ebp = pnx_sp0 - (64);
@@ -30,7 +29,7 @@ const uint32_t self_global = 0x103601BCu;
         uint32_t self = xi_ld32(XI_PTR(unsigned char *, self_global) + (0));
 
         /* First call: FUN_100db6e0(ebx), with ecx = self. */
-        xi_st32(pnx_sp0 + (-64), (uint32_t)(uintptr_t)(esp_after_pushes));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x40u);
         *out_ecx = self;
         *out_ebx = ebx;
         *out_ebp = (uint32_t)(uintptr_t)(ebp);
@@ -48,7 +47,7 @@ const uint32_t self_global = 0x103601BCu;
         self = xi_ld32(XI_PTR(unsigned char *, self_global) + (0));
 
         /* Second call: FUN_100db6d0(ebx), with ecx = self and edi preset. */
-        xi_st32(pnx_sp0 + (80), (uint32_t)(uintptr_t)(esp_after_pushes));
+        pnx_esp = pnx_sp0_src - 0x50u;
         *out_ecx = self;
         *out_ebx = ebx;
         *out_ebp = (uint32_t)(uintptr_t)(ebp);
@@ -84,14 +83,14 @@ const uint32_t self_global = 0x103601BCu;
         self = xi_ld32(XI_PTR(unsigned char *, self_global) + (0));
 
         /* Third call: FUN_100db790(ebx), with ecx = self. */
-        xi_st32(pnx_sp0 + (80), (uint32_t)(uintptr_t)(esp_after_pushes));
+        pnx_esp = pnx_sp0_src - 0x50u;
         *out_ecx = self;
         *out_ebx = ebx;
         *out_ebp = (uint32_t)(uintptr_t)(ebp);
         *out_esi = esi;
         *out_edi = edi;
 
-        uint32_t value = (NetCellFont_GetRecordDwordFwd(ebx, 0u, self, 0u), 0u);
+        uint32_t value = (NetCellFont_GetRecordDwordFwd(self, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
 
         xi_st32(pnx_sp0 + (-64), (uint32_t)(value));
         ebp += 4u;
@@ -106,5 +105,5 @@ const uint32_t self_global = 0x103601BCu;
     *out_ebp = saved_ebp;
     *out_esi = saved_esi;
     *out_edi = saved_edi;
-    xi_st32(pnx_sp0 + (80), xi_ld32(pnx_sp0 + (0)));
+    pnx_esp = pnx_sp0_src - 0x50u;
 }

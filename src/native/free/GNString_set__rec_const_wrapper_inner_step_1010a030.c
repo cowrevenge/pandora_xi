@@ -3,11 +3,10 @@
 #include "GNString_set__rec_const_wrapper_inner_step_1010a030.h"
 #include "text_do__expand_10109fe0.h"
 
-void GNString_set__rec_const_wrapper_inner_step(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx)
+void GNString_set__rec_const_wrapper_inner_step(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t edx;
     uint32_t esi;
@@ -33,8 +32,8 @@ L_1010a058: ;
     }
     eax = eax * 0xau;
     esi = esi + 1u;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    (text_do__expand((unsigned char *)(uintptr_t)(uintptr_t)(self), arg1, esi, 0u, 0u, 0u, 0u, eax, 0u, 0u, 0u, 0u, 0u, 0u), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    (text_do__expand((unsigned char *)(uintptr_t)(uintptr_t)(self), arg1, esi, 0u, 0u, 0u, 0u, eax, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x10u)), 0u);
     return;
 L_1010a070: ;
     if (arg1 < 0xau)
@@ -50,7 +49,7 @@ L_1010a070: ;
         esi = 2u;
     }
 L_1010a07a: ;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    (text_do__expand((unsigned char *)(uintptr_t)(uintptr_t)(self), arg1, esi, 0u, 0u, 0u, 0u, eax, 0u, 0u, 0u, 0u, 0u, 0u), 0u);
+    pnx_esp = pnx_sp0_src - 0x8u;
+    (text_do__expand((unsigned char *)(uintptr_t)(uintptr_t)(self), arg1, esi, 0u, 0u, 0u, 0u, eax, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x10u)), 0u);
     return;
 }

@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void game_in_file_sqmoPlaybackChannel_a(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg3, uint32_t in_df, uint32_t in_edi, uint32_t in_edx, float arg_0x8, uint32_t *out_ecx, uint32_t *out_edx);
+void game_in_file_sqmoPlaybackChannel_a(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg3, uint32_t in_df, uint32_t in_edi, uint32_t in_edx, uint32_t pnx_sp0_src, float arg_0x8, uint32_t *out_ecx, uint32_t *out_edx);

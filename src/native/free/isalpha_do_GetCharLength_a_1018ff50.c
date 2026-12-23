@@ -4,11 +4,10 @@
 #include "FsPhraseConstructor_fn_1018fa80_1018fa80.h"
 #include "Text_ClassifyChar_1018fa20.h"
 
-uint32_t isalpha_do_GetCharLength_a(uint32_t arg1, uint32_t in_df, uint32_t in_ebx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t isalpha_do_GetCharLength_a(uint32_t arg1, uint32_t in_df, uint32_t in_ebx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[88];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 48;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x10u;
 unsigned af;
     unsigned cf;
     uint32_t eax;
@@ -83,13 +82,13 @@ L_1018ffa6: ;
         *out_ecx = ecx;
         *out_edx = edx;
         t4 = xi_ld8(XI_PTR(unsigned char *, arg1 + ebp));
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-32)));
-        t5 = FsPhraseConstructor_fn_1018fa80(t3, 0u, edx, edx, (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+        t5 = FsPhraseConstructor_fn_1018fa80(t3, 0u, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx));
         t6 = (*out_ecx);
         t7 = (*out_edx);
         *out_edx = t7;
-        xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-40)));
-        t8 = Text_ClassifyChar(t3, 0u, edx, edx, (uint32_t *)(uintptr_t)(out_edx));
+        pnx_esp = pnx_sp0_src - 0x20u;
+        t8 = Text_ClassifyChar(t3, 0u, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx));
         t9 = (*out_edx);
         if (t8 != 0u)
         {

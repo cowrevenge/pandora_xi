@@ -2,11 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "recv_0x061_clistatus_inner_step_100f9920.h"
 
-void recv_0x061_clistatus_inner_step(uint32_t param1, uint32_t arg_0x8)
+void recv_0x061_clistatus_inner_step(uint32_t param1, uint32_t pnx_sp0_src, uint32_t arg_0x8)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 uint32_t target = param1;
     if (target == 0u)
     {

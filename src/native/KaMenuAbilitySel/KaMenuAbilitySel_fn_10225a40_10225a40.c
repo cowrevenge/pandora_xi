@@ -6,11 +6,10 @@
 #include "file_buffer_free_101c8230.h"
 #include "operator_delete_10311bf0.h"
 
-void KaMenuAbilitySel_fn_10225a40(struct KaMenuAbilitySel *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void KaMenuAbilitySel_fn_10225a40(struct KaMenuAbilitySel *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
@@ -30,8 +29,8 @@ uint32_t eax;
     uint32_t t9;
     *out_edx = in_edx;
     t1 = (XI_GLOBAL(uint32_t, 0x105781f8u));
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t2 = (CTkHelp_SetHelpString(eax, t1, edx), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t2 = (CTkHelp_SetHelpString(t1, 0u, 0u, 2u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t3 = (*out_ecx);
     t4 = (*out_edx);
     if ((self->field_0x68) == 0u)
@@ -46,8 +45,8 @@ uint32_t eax;
         edi = (self->field_0x68);
         *out_eax = eax;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        t5 = (file_buffer_free(XI_CAST(unsigned char *, edi), edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        pnx_esp = pnx_sp0_src - 0x8u;
+        t5 = (file_buffer_free(XI_CAST(unsigned char *, edi), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t6 = (*out_ecx);
         t7 = (*out_edx);
         operator_delete(edi, (*out_eax));
@@ -66,7 +65,7 @@ uint32_t eax;
     {
         eax = (self->field_0x64);
         *out_eax = eax;
-        xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+        pnx_esp = pnx_sp0_src - 0x8u;
         t10 = operator_delete(eax, (*out_eax));
         t11 = (*out_edx);
         self->field_0x64 = (uint32_t)(0u);
@@ -76,8 +75,8 @@ uint32_t eax;
     }
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t12 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x103861d0u, edx, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    pnx_esp = pnx_sp0_src - 0x8u;
+    t12 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x103861d0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t13 = (*out_edx);
     *out_edx = t13;
     return;

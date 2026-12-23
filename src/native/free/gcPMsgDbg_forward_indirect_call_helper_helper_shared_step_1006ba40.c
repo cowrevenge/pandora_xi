@@ -5,13 +5,12 @@
 #include "gcPMsgDbg_forward_indirect_call_helper_helper_shared_step_1006ba40.h"
 #include "operator_delete_10311bf0.h"
 
-uint32_t gcPMsgDbg_forward_indirect_call_helper_helper_shared_step(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t gcPMsgDbg_forward_indirect_call_helper_helper_shared_step(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
@@ -32,8 +31,8 @@ L_1006ba5b: ;
     ecx = xi_ld32(self + (8));
     edx = in_edx;
 L_1006ba66: ;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t2 = gcPMsgDbg_forward_indirect_call_helper_helper_shared_step(XI_CAST(unsigned char *, ecx), 1u, eax, edi, edx, 0u, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t2 = gcPMsgDbg_forward_indirect_call_helper_helper_shared_step(XI_CAST(unsigned char *, ecx), 1u, eax, edi, edx, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t3 = (*out_edx);
     xi_st32(self + (8), (uint32_t)(t2));
     if (ecx == 0u)
@@ -48,8 +47,8 @@ L_1006ba66: ;
         edi = ecx;
         *out_esi = (uint32_t)(uintptr_t)(self);
         *out_edi = edi;
-        xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        t4 = (gcPMsgDbg_forward_indirect_call_helper_helper(eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        pnx_esp = pnx_sp0_src - 0x8u;
+        t4 = (gcPMsgDbg_forward_indirect_call_helper_helper(eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t5 = (*out_ecx);
         t6 = (*out_edx);
         operator_delete(edi, in_eax);

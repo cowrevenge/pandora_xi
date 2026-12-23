@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t camera_manager_set_near_clip(float arg_0x4);
+uint32_t camera_manager_set_near_clip(uint32_t pnx_sp0_src, float arg_0x4);

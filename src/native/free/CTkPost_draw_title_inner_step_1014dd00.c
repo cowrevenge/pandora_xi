@@ -3,13 +3,12 @@
 #include "CTkPost_draw_title_inner_step_1014dd00.h"
 #include "fn_10312090_10312090.h"
 
-void CTkPost_draw_title_inner_step(unsigned char *self, uint32_t arg1, uint32_t *out_ecx, uint32_t *out_edx)
+void CTkPost_draw_title_inner_step(unsigned char *self, uint32_t arg1, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 if (arg1 == 0u) goto L_1014dd1a;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     fn_10312090((uint32_t)(uintptr_t)(self + 0x44u), arg1, 0xfu, arg1, (*out_edx), (uint32_t *)(uintptr_t)(out_edx));
     return;
 L_1014dd1a: ;

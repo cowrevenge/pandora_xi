@@ -5,11 +5,10 @@
 #include "pol_viewer_api_slot_11d4_103113d1.h"
 #include "sqPolconSetNonOperationTimeEnable_103113c6.h"
 
-void FsConfig_setAutoOffline(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void FsConfig_setAutoOffline(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[76];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 36;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -42,15 +41,15 @@ E_1019c519:
     t2 = (uint32_t)((int32_t)(esi + cow_qhi(q1)) >> 5u);
     t3 = t2 + (t2 >> 0x1fu);
     *out_edx = t3;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    (FsConfig_setConfigValue(0x41u, t3, t2 >> 0x1fu, (*out_ecx), (*out_edx), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
+    (FsConfig_setConfigValue(0x41u, t3, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t4 = (*out_edx);
     edx = t4;
 E_1019c534:
     *out_eax = esi * 0x19u;
     *out_ecx = esi * 0x3e8u;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
+    pnx_esp = pnx_sp0_src - 0xcu;
     t5 = (pol_viewer_api_slot_11d4(XI_CAST(unsigned char *, esi * 0x3e8u), edx), 0u);
     t6 = (*out_ecx);
     t7 = (*out_edx);
@@ -59,7 +58,7 @@ E_1019c534:
     edx = t7;
 E_1019c546:
     arg_0x4 = (uint32_t)(1u);
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (0)));
+    pnx_esp = pnx_sp0_src - 0x0u;
     *out_esi = in_esi;
     *out_edx = edx;
     sqPolconSetNonOperationTimeEnable(XI_CAST(unsigned char *, ecx), edx); return;
@@ -68,8 +67,8 @@ L_1019c557: ;
 E_1019c557:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t8 = (FsConfig_setConfigValue(0x41u, 0xffffffffu, in_eax, (*out_ecx), (*out_edx), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
+    t8 = (FsConfig_setConfigValue(0x41u, 0xffffffffu, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t9 = (*out_ecx);
     t10 = (*out_edx);
     eax = t8;
@@ -77,7 +76,7 @@ E_1019c557:
     edx = t10;
 E_1019c560:
     arg_0x4 = (uint32_t)(0u);
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
+    pnx_esp = pnx_sp0_src - 0x0u;
     *out_esi = in_esi;
     *out_edx = edx;
     sqPolconSetNonOperationTimeEnable(XI_CAST(unsigned char *, ecx), edx); return;

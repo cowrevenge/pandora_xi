@@ -3,11 +3,10 @@
 #include "SqVec_do_Sub_wrapper_10274b10.h"
 #include "SqVec_Sub_wrapper_10274b80.h"
 
-uint32_t SqVec_do_Sub_wrapper(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t in_fswx, float arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
+uint32_t SqVec_do_Sub_wrapper(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t in_fswx, uint32_t pnx_sp0_src, float arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 double d1;
     double d2;
     double d3;
@@ -57,8 +56,8 @@ L_10274b57: ;
     return (eax & 0xffffff00u) | (uint8_t)(eax | 0xffu);
 L_10274b5a: ;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t6 = SqVec_Sub_wrapper(arg1, arg2, pnx_st, pnx_top, 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t6 = SqVec_Sub_wrapper(arg1, arg2, (pnx_esp - 0xcu), pnx_st, pnx_top, 0u);
     t7 = (*out_edx);
     d8 = xi_fpop(pnx_st, pnx_top);
     d9 = (double)arg_0xc;

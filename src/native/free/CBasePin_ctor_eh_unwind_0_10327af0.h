@@ -2,5 +2,5 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void CBasePin_ctor_eh_unwind_0(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx);
-extern void pnx_tail_102614c0_10327af0(uint32_t a0);
+void CBasePin_ctor_eh_unwind_0(uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx);
+extern void pnx_tail_102614c0_10327af0(uint32_t a0, uint32_t a1);

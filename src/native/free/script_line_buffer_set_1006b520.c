@@ -3,12 +3,10 @@
 #include "script_line_buffer_set_1006b520.h"
 #include "fn_1006b630_1006b630.h"
 
-void script_line_buffer_set(unsigned char *self, uint32_t src, uint32_t entry_edx, uint32_t entry_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void script_line_buffer_set(unsigned char *self, uint32_t src, uint32_t entry_edx, uint32_t entry_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t esi = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t eax = src;
     esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) - eax));
     uint32_t edx = entry_edx;
@@ -32,7 +30,7 @@ uint32_t eax = src;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = edx & 0xFFFFFF00u;
     *out_esi = esi;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
 
     (fn_1006b630((uint32_t)(uintptr_t)(self)), 0u);
 

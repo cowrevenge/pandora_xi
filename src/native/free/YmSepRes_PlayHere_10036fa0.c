@@ -4,11 +4,10 @@
 #include "SoundVolume_SetVolumeVector_10036f50.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
-void YmSepRes_PlayHere(unsigned char *self, uint32_t arg4, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_esi, uint32_t arg_0x14, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+void YmSepRes_PlayHere(unsigned char *self, uint32_t arg4, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x14, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[124];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 84;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x34u;
 double d2;
     double d6;
     uint32_t eax;
@@ -32,15 +31,15 @@ double d2;
     d2 = (double)(float)(double)(int32_t)arg_0x14;
     xi_stf32(pnx_sp0 + (-16), (float)((float)d2));
     xi_st32(pnx_sp0 + (-44), (uint32_t)(arg1));
-    xi_st32(pnx_sp0 + (-48), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (24))));
-    xi_st32(pnx_sp0 + (-52), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
+    xi_st32(pnx_sp0 + (-48), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(24))));
+    xi_st32(pnx_sp0 + (-52), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-12), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-4), (uint32_t)(0u));
     *out_ecx = arg1;
-    *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (24));
-    xi_st32(pnx_sp0 + (-56), xi_ld32(pnx_sp0 + (-20)));
-    t3 = pnx_gcall(0x10036c70u, 0x0u, 0u, 0u, 0u, 8u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (24))), (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(arg3), (uint32_t)(uintptr_t)(arg4), 0u, 0u);
+    *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(24));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x38u);
+    t3 = pnx_gcall_at(pnx_esp, 0x10036c70u, 0x0u, 0u, 0u, 0u, 8u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(24))), (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(arg3), (uint32_t)(uintptr_t)(arg4), 0u, 0u);
     t4 = (*out_ecx);
     t5 = (*out_edx);
     if (t3 != 0u)
@@ -51,12 +50,12 @@ double d2;
         *out_edx = edx;
         d6 = xi_fr(pnx_fcw, (double)(int32_t)arg6 * (double)(XI_GLOBAL(float, 0x10351704u)));
         xi_fpush(pnx_st, pnx_top, d6);
-        xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
+        pnx_esp = pnx_sp0_src - 0x14u;
         t7 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
         t8 = (*out_edx);
         xi_st32(pnx_sp0 + (-24), (uint32_t)(t7));
-        xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
-        SoundVolume_SetVolumeVector((unsigned char *)(uintptr_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(pnx_sp0 + (-16)), t7, (*out_edx), (*out_edx), (uint32_t *)(uintptr_t)(out_edx));
+        xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
+        SoundVolume_SetVolumeVector((unsigned char *)(uintptr_t)(uintptr_t)(self), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), t7, (*out_edx), (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx));
     }
     return;
 }

@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t menu_mcrselop_fn_101a19b0(struct menu_mcrselop *self, uint32_t in_eax, uint32_t in_edx, uint32_t *out_edx);
+uint32_t menu_mcrselop_fn_101a19b0(struct menu_mcrselop *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx);

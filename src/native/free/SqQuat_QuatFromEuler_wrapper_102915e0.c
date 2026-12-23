@@ -11,7 +11,7 @@ void SqQuat_QuatFromEuler_wrapper(uint32_t param_1, uint32_t *param_2, uint32_t 
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (SqQuat_QuatFromEuler(param_1 + 0x68, (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_2) + 0u))), (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_2) + 4u))), (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_2) + 8u))), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+    (SqQuat_QuatFromEuler(param_1 + 0x68, (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_2) + 0u))), (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_2) + 4u))), (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_2) + 8u))), (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_2) + 8u))), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
       return;
 /* COW_LIFTED END */
 }

@@ -4,12 +4,11 @@
 #include "cmd_parse_on_off_10079170.h"
 #include "config_get_value_10193850.h"
 
-uint32_t cmd_lockstyle(uint32_t arg3, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t cmd_lockstyle(uint32_t arg3, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -48,8 +47,8 @@ uint32_t eax;
     edx = t5;
     if (eax == 1u) goto L_1007f850;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t6 = pnx_gcall(0x101a8030u, 0x0u, 0u, 0u, 0u, 3u, 2u, 0u, 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t6 = pnx_gcall_at(pnx_esp, 0x101a8030u, 0x0u, 0u, 0u, 0u, 3u, 2u, 0u, 0u);
     t7 = (*out_edx);
     if ((uint8_t)t6 != 0u)
     {
@@ -61,8 +60,8 @@ uint32_t eax;
     return -arg3;
 L_1007f850: ;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t8 = pnx_gcall(0x101a8030u, 0x0u, 0u, 0u, 0u, 3u, 0u, 0u, 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t8 = pnx_gcall_at(pnx_esp, 0x101a8030u, 0x0u, 0u, 0u, 0u, 3u, 0u, 0u, 0u);
     t9 = (*out_edx);
     if ((uint8_t)t8 != 0u)
     {
@@ -75,8 +74,8 @@ L_1007f850: ;
 L_1007f865: ;
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t10 = (config_get_value(0xbfu, eax, (*out_ecx), (*out_edx), &pnx_callee_eax), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t10 = (config_get_value(0xbfu, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t11 = (*out_ecx);
     t12 = (*out_edx);
     if (t10 != 0u)
@@ -88,8 +87,8 @@ L_1007f865: ;
     ecx = t11;
     edx = t12;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t13 = pnx_gcall(0x101a8030u, 0x0u, 0u, 0u, 0u, 3u, 4u, 0u, 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t13 = pnx_gcall_at(pnx_esp, 0x101a8030u, 0x0u, 0u, 0u, 0u, 3u, 4u, 0u, 0u);
     t14 = (*out_edx);
     if ((uint8_t)t13 != 0u)
     {
@@ -101,8 +100,8 @@ L_1007f865: ;
     return -arg3;
 L_1007f88f: ;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t15 = pnx_gcall(0x101a8030u, 0x0u, 0u, 0u, 0u, 3u, 1u, 0u, 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t15 = pnx_gcall_at(pnx_esp, 0x101a8030u, 0x0u, 0u, 0u, 0u, 3u, 1u, 0u, 0u);
     t16 = (*out_edx);
     if ((uint8_t)t15 != 0u)
     {

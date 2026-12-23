@@ -6,13 +6,12 @@
 #include "XiLiftActor_SetLiftMatrix_100c3c80.h"
 #include "YmFreeMem_prefixed_10028700.h"
 
-void XiLiftActor_dtor(unsigned char *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+void XiLiftActor_dtor(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ebx;
     uint32_t edi;
@@ -37,7 +36,7 @@ uint32_t eax;
     else
     {
         *out_edx = in_edx;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t2 = (uint32_t)(uintptr_t)((XiLiftActor_GetModelNum((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u));
         t3 = (*out_edx);
         if ((int32_t)t2 <= 0)
@@ -53,8 +52,8 @@ uint32_t eax;
 L_100c3a22: ;
             t4 = ebx + xi_ld32(self + (1480));
             *out_edx = edx;
-            xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-            (XiLiftActor_SetLiftMatrix((uint32_t *)(uintptr_t)(uintptr_t)(self), edi, t4, eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            pnx_esp = pnx_sp0_src - 0x8u;
+            (XiLiftActor_SetLiftMatrix((uint32_t *)(uintptr_t)(uintptr_t)(self), edi, t4, eax, (pnx_esp - 0xcu), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t5 = (*out_edx);
             *out_edx = t5;
     t6 = (uint32_t)(uintptr_t)((XiLiftActor_GetModelNum((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u));
@@ -72,14 +71,14 @@ L_100c3a22: ;
         t8 = xi_ld32(self + (1480));
         *out_eax = eax;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
-        t9 = (YmFreeMem_prefixed(XI_CAST(unsigned char *, t8), edx, t8), 0u);
+        pnx_esp = pnx_sp0_src - 0xcu;
+        t9 = (YmFreeMem_prefixed(XI_CAST(unsigned char *, t8), edx, (pnx_esp - 0x8u), t8), 0u);
         t10 = (*out_edx);
         eax = t9;
         edx = t10;
     }
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
+    pnx_esp = pnx_sp0_src - 0x8u;
     *out_edx = edx;
-    XiControlActor_dtor((unsigned char *)(uintptr_t)(uintptr_t)(self)); return;
+    XiControlActor_dtor((unsigned char *)(uintptr_t)(uintptr_t)(self), pnx_esp); return;
     return;
 }

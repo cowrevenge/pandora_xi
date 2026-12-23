@@ -5,15 +5,14 @@
 #include "Camera_SetTargetIfMoved_1001e780.h"
 #include "camera_manager_get_current_camera_10015250.h"
 
-void YmCameraManager_YmCameraManager_apply_to_current_camera(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
+void YmCameraManager_YmCameraManager_apply_to_current_camera(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
-    unsigned char pnx_frame[92];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 52;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x14u;
 uint32_t eax;
     uint32_t edx;
     uint32_t esi;
@@ -24,7 +23,7 @@ uint32_t eax;
 ;
     xi_st32(pnx_sp0 + (-16), (uint32_t)(in_esi));
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (-24), xi_ld32(pnx_sp0 + (-16)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x18u);
     t1 = (camera_manager_get_current_camera(&pnx_callee_eax), 0u);
     t2 = (*out_edx);
     if (t1 == 0u)
@@ -37,17 +36,17 @@ uint32_t eax;
         esi = t1;
         xi_st32(pnx_sp0 + (-12), (uint32_t)(arg1));
         xi_st32(pnx_sp0 + (-8), (uint32_t)(arg2));
-        xi_st32(pnx_sp0 + (-20), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))));
+        xi_st32(pnx_sp0 + (-20), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-12))));
         xi_st32(pnx_sp0 + (-4), (uint32_t)(arg3));
-        xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        (Camera_SetPosition(esi, (uint32_t)(uintptr_t)(pnx_sp0 + (-12)), eax, esi, edx), 0u);
+        pnx_esp = pnx_sp0_src - 0x10u;
+        (Camera_SetPosition(esi, (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
         xi_st32(pnx_sp0 + (-12), (uint32_t)(arg4));
         xi_st32(pnx_sp0 + (-8), (uint32_t)(arg5));
-        xi_st32(pnx_sp0 + (-20), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))));
+        xi_st32(pnx_sp0 + (-20), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-12))));
         xi_st32(pnx_sp0 + (-4), (uint32_t)(arg6));
         *out_eax = arg6;
         *out_edx = arg5;
-        t3 = (Camera_SetTargetIfMoved(XI_CAST(unsigned char *, esi), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), esi, 0u, edx, esi, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t3 = (Camera_SetTargetIfMoved(XI_CAST(unsigned char *, esi), (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), 0u, esi, 0u, (pnx_esp - 0x8u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t4 = (*out_edx);
         eax = t3;
         edx = t4;

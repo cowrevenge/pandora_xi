@@ -2,11 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "inflate_fast_102c994c.h"
 
-uint32_t inflate_fast(uint32_t pnx_entry, uint32_t arg4, uint32_t arg5, uint32_t arg3, uint32_t in_cf, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0x18, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_esi)
+uint32_t inflate_fast(uint32_t pnx_entry, uint32_t arg4, uint32_t arg5, uint32_t arg3, uint32_t in_cf, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0x18, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[108];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 68;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 uint32_t cf;
     uint32_t eax;
     uint32_t ebx;
@@ -199,7 +197,7 @@ E_102c99c0:
 L_102c99d6: ;
 E_102c99d6:
     t14 = arg_0x18;
-    xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (24), (uint32_t)(t14 >> (xi_ld8(XI_PTR(unsigned char *, eax) + (1)) & 0x1fu)));
+    xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (24), (uint32_t)(t14 >> (xi_ld8(XI_PTR(unsigned char *, eax) + (1)) & 0x1fu)));
     if ((arg_0x8 & 0x10u) != 0u)
     {
         ecx = arg_0x8;
@@ -232,7 +230,7 @@ E_102c99f4:
 L_102c9a0e: ;
 E_102c9a0e:
     t51 = arg_0x18;
-    xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (24), (uint32_t)(t51 >> (xi_ld8(XI_PTR(unsigned char *, eax) + (1)) & 0x1fu)));
+    xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (24), (uint32_t)(t51 >> (xi_ld8(XI_PTR(unsigned char *, eax) + (1)) & 0x1fu)));
     t52 = xi_ld8(XI_PTR(unsigned char *, eax) + (1));
     xi_st8(XI_PTR(unsigned char *, ebx) + (0), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, eax) + (4))));
     edx = edx - t52;
@@ -275,7 +273,7 @@ E_102c9be1:
 L_102c99a5: ;
 E_102c99a5:
     t58 = arg_0x18;
-    xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (24), (uint32_t)(t58 | (uint32_t)xi_ld8(XI_PTR(unsigned char *, loc_c) + (0)) << (edx & 0x1fu)));
+    xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (24), (uint32_t)(t58 | (uint32_t)xi_ld8(XI_PTR(unsigned char *, loc_c) + (0)) << (edx & 0x1fu)));
     edx = edx + 8u;
     loc_c = loc_c + 1u;
     loc_8 = loc_8 - 1u;
@@ -308,9 +306,9 @@ E_102c9a77:
     of = 0u;
 L_102c9a83: ;
 E_102c9a83:
-    xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (8), (uint32_t)(xi_ld8(XI_PTR(unsigned char *, eax) + (0))));
+    xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (8), (uint32_t)(xi_ld8(XI_PTR(unsigned char *, eax) + (0))));
     t26 = arg_0x18;
-    xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (24), (uint32_t)(t26 >> (xi_ld8(XI_PTR(unsigned char *, eax) + (1)) & 0x1fu)));
+    xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (24), (uint32_t)(t26 >> (xi_ld8(XI_PTR(unsigned char *, eax) + (1)) & 0x1fu)));
     if ((arg_0x8 & 0x10u) != 0u)
     {
         ecx = arg_0x8;
@@ -332,7 +330,7 @@ E_102c9aa7:
 L_102c9a5c: ;
 E_102c9a5c:
     t50 = arg_0x18;
-    xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (24), (uint32_t)(t50 | (uint32_t)xi_ld8(XI_PTR(unsigned char *, loc_c) + (0)) << (edx & 0x1fu)));
+    xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (24), (uint32_t)(t50 | (uint32_t)xi_ld8(XI_PTR(unsigned char *, loc_c) + (0)) << (edx & 0x1fu)));
     edx = edx + 8u;
     loc_c = loc_c + 1u;
     loc_8 = loc_8 - 1u;
@@ -344,7 +342,7 @@ E_102c9ab9:
 L_102c9ac3: ;
 E_102c9ac3:
     t27 = arg_0x18;
-    xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (24), (uint32_t)(t27 | (uint32_t)xi_ld8(XI_PTR(unsigned char *, loc_c) + (0)) << (edx & 0x1fu)));
+    xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (24), (uint32_t)(t27 | (uint32_t)xi_ld8(XI_PTR(unsigned char *, loc_c) + (0)) << (edx & 0x1fu)));
     if (edx + 8u < arg_0x8)
     {
         edx = edx + 8u;

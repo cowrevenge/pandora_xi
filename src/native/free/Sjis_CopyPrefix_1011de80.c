@@ -4,13 +4,11 @@
 #include "char_is_double_byte_lead_1011da80.h"
 #include "fn_10312090_10312090.h"
 
-uint32_t Sjis_CopyPrefix(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_edx)
+uint32_t Sjis_CopyPrefix(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -38,9 +36,9 @@ L_1011de8e: ;
         esi = 0u;
 L_1011de9f: ;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-        t1 = (char_is_double_byte_lead(eax, eax, ecx, edx, &pnx_callee_eax), 0u);
-        t2 = in_edx;
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+        t1 = (char_is_double_byte_lead(eax, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t2 = (*out_edx);
         if ((int32_t)(esi + t1) >= (int32_t)arg2)
         {
             eax = t1;
@@ -68,9 +66,9 @@ L_1011de9f: ;
     }
 L_1011debd: ;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    fn_10312090(arg1, arg3, esi, eax, in_edx, &pnx_callee_edx);
-    t5 = in_edx;
+    pnx_esp = pnx_sp0_src - 0xcu;
+    fn_10312090(arg1, arg3, esi, eax, (*out_edx), (uint32_t *)(uintptr_t)(out_edx));
+    t5 = (*out_edx);
     xi_st8(XI_PTR(unsigned char *, arg1 + esi), (uint8_t)(0u));
     *out_edx = t5;
     return esi;

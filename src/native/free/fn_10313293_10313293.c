@@ -15,7 +15,7 @@ uint32_t fn_10313293(uint32_t ebp, uint32_t ebx, uint32_t edi, uint32_t esi, uin
     *out_edi = 0;
 
     /* Tail call to FUN_1031d077(9) */
-    uint32_t result = free_unlock_1031d077(9u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    uint32_t result = free_unlock_1031d077(9u, &pnx_callee_eax, &pnx_callee_edx);
     return result;
     return 0u;
 }

@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void Help_UpdateFromFlags(unsigned char *self, uint32_t in_ebx, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx);
+void Help_UpdateFromFlags(unsigned char *self, uint32_t in_ebx, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx);

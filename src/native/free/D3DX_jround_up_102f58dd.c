@@ -2,11 +2,10 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "D3DX_jround_up_102f58dd.h"
 
-uint32_t D3DX_jround_up(uint32_t arg0, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t D3DX_jround_up(uint32_t arg0, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax, ecx, edx, ebx, esp, ebp, esi, edi;
     uint32_t cf, of, af, zf, sf, pf, df;
 
@@ -16,11 +15,11 @@ uint32_t eax, ecx, edx, ebx, esp, ebp, esi, edi;
      * names as the lowered code so RT_DIVIDE and any flag macros see a complete
      * register/flag environment.
      */
-    eax = in_eax;
-    ecx = in_ecx;
-    edx = in_edx;
+    eax = (*out_eax);
+    ecx = (*out_ecx);
+    edx = (*out_edx);
     ebx = in_ebx;
-    esp = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (0));
+    esp = (uint32_t)(pnx_sp0_src + (uint32_t)(0));
     ebp = in_ebp;
     esi = in_esi;
     edi = in_edi;
@@ -70,7 +69,7 @@ uint32_t eax, ecx, edx, ebx, esp, ebp, esi, edi;
             *out_ecx = ecx;
             *out_edx = edx;
             *out_ebx = ebx;
-            xi_st32(pnx_sp0 + (0), (uint32_t)(esp));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             *out_ebp = ebp;
             *out_esi = esi;
             *out_edi = edi;
@@ -87,7 +86,7 @@ uint32_t eax, ecx, edx, ebx, esp, ebp, esi, edi;
             *out_ecx = ecx;
             *out_edx = edx;
             *out_ebx = ebx;
-            xi_st32(pnx_sp0 + (0), (uint32_t)(esp));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             *out_ebp = ebp;
             *out_esi = esi;
             *out_edi = edi;
@@ -102,7 +101,7 @@ uint32_t eax, ecx, edx, ebx, esp, ebp, esi, edi;
             *out_ecx = ecx;
             *out_edx = edx;
             *out_ebx = ebx;
-            xi_st32(pnx_sp0 + (0), (uint32_t)(esp));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             *out_ebp = ebp;
             *out_esi = esi;
             *out_edi = edi;

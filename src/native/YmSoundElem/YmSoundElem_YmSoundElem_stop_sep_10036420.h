@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void YmSoundElem_YmSoundElem_stop_sep(struct YmSoundElem *self, uint32_t in_edx);
+void YmSoundElem_YmSoundElem_stop_sep(struct YmSoundElem *self, uint32_t pnx_sp0_src, uint32_t *out_edx);

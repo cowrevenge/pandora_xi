@@ -7,12 +7,11 @@
 #include "gcPolMessageTerm_100f76d0.h"
 #include "gcZoneEnd_100f9db0.h"
 
-uint32_t gcMainEnd(unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t gcMainEnd(unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -34,22 +33,22 @@ uint32_t eax;
     }
     eax = (XI_GLOBAL(uint32_t, 0x104df770u));
     t1 = xi_ld32(XI_PTR(unsigned char *, eax) + (79516));
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t2 = (XiSkeletonActor_IsDirectionLock_c_wrapper(XI_CAST(uint32_t *, t1), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t2 = (XiSkeletonActor_IsDirectionLock_c_wrapper(XI_CAST(uint32_t *, t1), (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t3 = (*out_ecx);
     t4 = (*out_edx);
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t5 = (FDtXiTerminate(XI_CAST(unsigned char *, t3), eax, 0u, in_ebx, in_edi, t4, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t5 = (FDtXiTerminate(XI_CAST(unsigned char *, t3), eax, 0u, in_ebx, in_edi, t4, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t6 = (*out_ecx);
     t7 = (*out_edx);
     *out_ecx = t6;
     *out_edx = t7;
-    gcPolMessageTerm(1u, t5);
+    gcPolMessageTerm(1u, t5, 0u, in_ebx, in_edi, (*out_edx), in_esi, (pnx_esp - 0x8u));
     t8 = (*out_ecx);
     t9 = (*out_edx);
     *out_edx = t9;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
-    gcLoginProcBreak(0u, XI_CAST(unsigned char *, t8), eax, in_ebx, in_edi, in_esi, in_zf, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    pnx_esp = pnx_sp0_src - 0x4u;
+    gcLoginProcBreak(0u, XI_CAST(unsigned char *, t8), eax, in_ebx, in_edi, in_esi, in_zf, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t10 = (*out_edx);
     if ((int32_t)xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (284)) < 7)
     {
@@ -60,8 +59,8 @@ uint32_t eax;
     ecx = (XI_GLOBAL(uint32_t, 0x104df770u));
     edx = t10;
     if ((int32_t)eax > 8) goto L_100f049b;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t11 = gcZoneEnd(edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t11 = gcZoneEnd(edx, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     if ((uint8_t)t11 == 1u)
     {
         eax = t11;

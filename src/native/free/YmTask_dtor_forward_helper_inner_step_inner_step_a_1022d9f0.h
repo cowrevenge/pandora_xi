@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void YmTask_dtor_forward_helper_inner_step_inner_step_a(uint32_t saved_esi, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi);
+void YmTask_dtor_forward_helper_inner_step_inner_step_a(uint32_t saved_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi);

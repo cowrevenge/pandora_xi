@@ -3,11 +3,10 @@
 #include "zone_do_FindEntryByName_1017afe0.h"
 #include "ZoneMap_FindEntryByName_10170f30.h"
 
-void zone_do_FindEntryByName(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void zone_do_FindEntryByName(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[352];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 312;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x118u;
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
@@ -57,7 +56,7 @@ E_1017afe0:
     xi_st32(pnx_sp0 + (-260), (uint32_t)(in_ebp));
     xi_st32(pnx_sp0 + (-264), (uint32_t)(in_esi));
     xi_st32(pnx_sp0 + (-268), (uint32_t)(in_edi));
-    edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256));
+    edi = (uint32_t)(pnx_sp0_src + (uint32_t)(-256));
     eax = 0u;
     ecx = 0x40u;
     while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)((uint32_t)eax)); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
@@ -66,7 +65,7 @@ E_1017afe0:
 L_1017b005: ;
 E_1017b005:
     t1 = xi_ld8(XI_PTR(unsigned char *, arg3 + eax));
-    xi_st8(XI_PTR(unsigned char *, eax + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256))), (uint8_t)((uint8_t)t1));
+    xi_st8(XI_PTR(unsigned char *, eax + (uint32_t)(pnx_sp0_src + (uint32_t)(-256))), (uint8_t)((uint8_t)t1));
     if ((int32_t)edi >= 0)
     {
         ecx = (ecx & 0xffffff00u) | t1;
@@ -93,8 +92,8 @@ E_1017b01d:
     xi_st32(pnx_sp0 + (-280), (uint32_t)(arg3));
     *out_eax = arg1;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (-284), xi_ld32(pnx_sp0 + (-272)));
-    t2 = ZoneMap_FindEntryByName(XI_CAST(unsigned char *, arg1 + 0x44u), arg3, 0u, edi, edx, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x110u);
+    t2 = ZoneMap_FindEntryByName(XI_CAST(unsigned char *, arg1 + 0x44u), arg3, 0u, edi, edx, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t3 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, arg2) + (24), (uint32_t)(t2));
     xi_st32(XI_PTR(unsigned char *, arg2) + (16), (uint32_t)(t2));
@@ -108,14 +107,14 @@ E_1017b01d:
         eax = t2;
         edx = t3;
 E_1017b04b:
-        if (xi_ld8(XI_PTR(unsigned char *, edi + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256)))) == 0x68u)
+        if (xi_ld8(XI_PTR(unsigned char *, edi + (uint32_t)(pnx_sp0_src + (uint32_t)(-256)))) == 0x68u)
         {
-            eax = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, edi + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256))));
-            edi = edi + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256));
+            eax = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, edi + (uint32_t)(pnx_sp0_src + (uint32_t)(-256))));
+            edi = edi + (uint32_t)(pnx_sp0_src + (uint32_t)(-256));
             goto L_1017b05f;
         }
-        eax = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, edi + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256))));
-        edi = edi + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256));
+        eax = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, edi + (uint32_t)(pnx_sp0_src + (uint32_t)(-256))));
+        edi = edi + (uint32_t)(pnx_sp0_src + (uint32_t)(-256));
 E_1017b057:
         if ((uint8_t)eax == 0x6du) goto L_1017b05f;
 E_1017b05b:
@@ -123,11 +122,11 @@ E_1017b05b:
 L_1017b05f: ;
 E_1017b05f:
         xi_st32(pnx_sp0 + (-276), (uint32_t)(0u));
-        xi_st32(pnx_sp0 + (-280), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256))));
+        xi_st32(pnx_sp0 + (-280), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-256))));
         xi_st8(XI_PTR(unsigned char *, edi) + (0), (uint8_t)(0x6du));
         *out_eax = eax;
-        xi_st32(pnx_sp0 + (272), xi_ld32(pnx_sp0 + (-272)));
-        t4 = ZoneMap_FindEntryByName(XI_CAST(unsigned char *, arg1 + 0x44u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256)), 0u, edi, edx, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x110u);
+        t4 = ZoneMap_FindEntryByName(XI_CAST(unsigned char *, arg1 + 0x44u), (uint32_t)(pnx_sp0_src + (uint32_t)(-256)), 0u, edi, edx, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         if (t4 == 0u)
         {
             eax = t4;
@@ -142,12 +141,12 @@ E_1017b074:
         }
 E_1017b07d:
         xi_st32(pnx_sp0 + (-276), (uint32_t)(0u));
-        xi_st32(pnx_sp0 + (-280), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256))));
+        xi_st32(pnx_sp0 + (-280), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-256))));
         xi_st8(XI_PTR(unsigned char *, edi) + (0), (uint8_t)(0x68u));
         *out_eax = eax;
-        *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256));
-        xi_st32(pnx_sp0 + (272), xi_ld32(pnx_sp0 + (-272)));
-        t5 = ZoneMap_FindEntryByName(XI_CAST(unsigned char *, arg1 + 0x44u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256)), 0u, edi, edx, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-256));
+    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x110u);
+        t5 = ZoneMap_FindEntryByName(XI_CAST(unsigned char *, arg1 + 0x44u), (uint32_t)(pnx_sp0_src + (uint32_t)(-256)), 0u, edi, edx, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t6 = (*out_edx);
         if (t5 == 0u)
         {
@@ -174,11 +173,11 @@ E_1017b0a6:
         }
 E_1017b0a9:
         xi_st32(pnx_sp0 + (-276), (uint32_t)(0u));
-        xi_st32(pnx_sp0 + (-280), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256))));
+        xi_st32(pnx_sp0 + (-280), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-256))));
         xi_st8(XI_PTR(unsigned char *, edi) + (0), (uint8_t)(0x6cu));
-        *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256));
-        xi_st32(pnx_sp0 + (272), xi_ld32(pnx_sp0 + (-272)));
-        t8 = ZoneMap_FindEntryByName(XI_CAST(unsigned char *, arg1 + 0x44u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256)), 0u, edi, edx, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-256));
+    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x110u);
+        t8 = ZoneMap_FindEntryByName(XI_CAST(unsigned char *, arg1 + 0x44u), (uint32_t)(pnx_sp0_src + (uint32_t)(-256)), 0u, edi, edx, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         if (t8 == 0u)
         {
             eax = t8;

@@ -5,11 +5,10 @@
 #include "sqPlayOnlineGetCurrentContentsClass_1031012b.h"
 #include "sqPlayOnlineGetFriendInfo_1030ff73.h"
 
-uint32_t FFMsgSubA_do_sqPlayOnlineGetFriendInfo(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t FFMsgSubA_do_sqPlayOnlineGetFriendInfo(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[88];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 48;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x10u;
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
@@ -70,8 +69,8 @@ E_100f6c1a:
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-24)));
-    t1 = pnx_gcall(0x1030ff73u, 0x0u, 0u, 0u, 0u, 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
+    t1 = pnx_gcall_at(pnx_esp, 0x1030ff73u, 0x0u, 0u, 0u, 0u, 0u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     eax = t1;
@@ -113,8 +112,8 @@ E_100f6c56:
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-16)));
-    t4 = pnx_gcall(0x1031012bu, 0x0u, 0u, 0u, 0u, 0u);
+    pnx_esp = pnx_sp0_src - 0x10u;
+    t4 = pnx_gcall_at(pnx_esp, 0x1031012bu, 0x0u, 0u, 0u, 0u, 0u);
     t5 = (*out_ecx);
     t6 = (*out_edx);
     eax = t4;
@@ -157,8 +156,8 @@ E_100f6c86:
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-24)));
-    t7 = pnx_gcall(0x1030ff89u, 0x0u, 0u, 0u, 0u, 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
+    t7 = pnx_gcall_at(pnx_esp, 0x1030ff89u, 0x0u, 0u, 0u, 0u, 0u);
     t8 = (*out_ecx);
     t9 = (*out_edx);
     eax = t7;
@@ -185,8 +184,8 @@ E_100f6cae:
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-16)));
-    t10 = pnx_gcall(0x1031012bu, 0x0u, 0u, 0u, 0u, 0u);
+    pnx_esp = pnx_sp0_src - 0x10u;
+    t10 = pnx_gcall_at(pnx_esp, 0x1031012bu, 0x0u, 0u, 0u, 0u, 0u);
     t11 = (*out_ecx);
     t12 = (*out_edx);
     eax = t10;

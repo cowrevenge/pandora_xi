@@ -3,12 +3,11 @@
 #include "send_0x03B_subcontainer_c_wrapper_10134530.h"
 #include "send_0x03B_subcontainer_c_100ed530.h"
 
-void send_0x03B_subcontainer_c_wrapper(unsigned char *self, uint32_t in_eax, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_edx)
+void send_0x03B_subcontainer_c_wrapper(unsigned char *self, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t t1;
     uint32_t t2;
@@ -27,9 +26,9 @@ uint32_t eax;
     t2 = xi_ld32(XI_PTR(unsigned char *, eax) + (336));
     arg_0x8 = (uint32_t)(t1);
     arg_0x4 = (uint32_t)(t2);
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_edx = t2;
-    send_0x03B_subcontainer_c(t1, t2, &pnx_callee_eax); return;
+    send_0x03B_subcontainer_c(t1, t2, pnx_esp, &pnx_callee_eax); return;
 L_1013455a: ;
     return;
 }

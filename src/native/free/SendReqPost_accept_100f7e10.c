@@ -3,8 +3,9 @@
 #include "SendReqPost_accept_100f7e10.h"
 #include "wng_print_100f7bc0.h"
 
-void SendReqPost_accept(uint32_t param_1, uint32_t param_2, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void SendReqPost_accept(uint32_t param_1, uint32_t param_2, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -15,7 +16,7 @@ void SendReqPost_accept(uint32_t param_1, uint32_t param_2, uint32_t *out_eax, u
     if ((param_2 < 0) || (7 < param_2)) {
         *out_eax = (uint32_t)(0); return;
       }
-      iVar1 = wng_print(XI_CAST(unsigned char *, (*out_ecx)), 8, 1, param_2, 0xffffffff, (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+      iVar1 = wng_print(XI_CAST(unsigned char *, (*out_ecx)), 8, 1, param_2, 0xffffffff, (*out_edx), (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       *out_eax = (uint32_t)(iVar1 != 0); return;
 /* COW_LIFTED END */
 }

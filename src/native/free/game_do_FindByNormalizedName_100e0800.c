@@ -3,8 +3,9 @@
 #include "game_do_FindByNormalizedName_100e0800.h"
 #include "Entry_FindByNormalizedName_100e08d0.h"
 
-uint32_t game_do_FindByNormalizedName(unsigned char *self, uint32_t arg1, uint32_t in_cf, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t *out_eax)
+uint32_t game_do_FindByNormalizedName(unsigned char *self, uint32_t arg1, uint32_t in_cf, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t pnx_sp0_src, uint32_t *out_eax)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -21,7 +22,7 @@ uint32_t eax;
     uint32_t t4;
 
     *out_eax = arg1 + 4u;
-    t1 = (uint32_t)(uintptr_t)(Entry_FindByNormalizedName(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1 + 4u, in_cf, eax, in_ebp, in_ebx, in_edi, edx, esi, in_ebp, in_edi, esi, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
+    t1 = (uint32_t)(uintptr_t)(Entry_FindByNormalizedName(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1 + 4u, in_cf, eax, in_ebp, in_ebx, in_edi, edx, esi, in_ebp, in_edi, esi, (pnx_esp - 0x8u), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     if ((int16_t)t1 >= 0)
     {
         eax = t1;

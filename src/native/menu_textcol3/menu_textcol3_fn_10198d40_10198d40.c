@@ -5,15 +5,14 @@
 #include "FsTextColorCategoryMenu_fn_101986f0_101986f0.h"
 #include "menu_textcol3_fn_10199090_10199090.h"
 
-void menu_textcol3_fn_10198d40(struct menu_textcol3 *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+void menu_textcol3_fn_10198d40(struct menu_textcol3 *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -31,7 +30,7 @@ uint32_t eax;
     t1 = (self->field_0x18);
     *out_eax = t1;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t2 = (FsTextColorCategoryMenu_fn_101986f0(t1, &pnx_callee_eax), 0u);
     t3 = (*out_edx);
     t4 = ((uint32_t)(uintptr_t)self->field_0x8);
@@ -46,8 +45,8 @@ uint32_t eax;
         eax = t2;
         ecx = t4;
         *out_edx = (uint32_t)(uintptr_t)(self) + 0x40u;
-        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        (CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)(self + 0x40u), 0u, (*out_edx), 0u, (uint32_t)(uintptr_t)(self + 0x40u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        pnx_esp = pnx_sp0_src - 0x4u;
+        (CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)(self + 0x40u), 0u, (pnx_esp - 0x8u), (uint32_t)(uintptr_t)(self + 0x40u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t5 = (*out_edx);
         edx = t5;
     }
@@ -72,7 +71,7 @@ uint32_t eax;
 ;
         *out_eax = (uint32_t)(uintptr_t)(self) + 0x3cu;
         *out_edx = (t6 & 0xffffff00u) | t9;
-        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+        pnx_esp = pnx_sp0_src - 0x4u;
         t10 = (menu_textcol3_fn_10199090(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)(self) + 0x3cu), &pnx_callee_eax), 0u);
         t11 = (*out_edx);
         self->field_0x38 = (void *)(uintptr_t)(t10);

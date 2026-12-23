@@ -3,8 +3,9 @@
 #include "CBaseRenderer_Inactive_1025ed50.h"
 #include "CRendererPosPassThru_ResetMediaTime_10267d90.h"
 
-void CBaseRenderer_Inactive(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void CBaseRenderer_Inactive(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -12,9 +13,9 @@ void CBaseRenderer_Inactive(uint32_t param_1, uint32_t *out_eax, uint32_t *out_e
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if (xi_ld32(XI_PTR(unsigned char *, param_1) + (80)) != 0) {
-        CRendererPosPassThru_ResetMediaTime(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx), &pnx_callee_ecx, &pnx_callee_edx);
+        CRendererPosPassThru_ResetMediaTime(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx), (pnx_esp - 0x4u), &pnx_callee_ecx, &pnx_callee_edx);
       }
-      pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (0))) + (112))), 0x10u, 0u, 0u, 0u, 0u);
+      pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (0))) + (112))), 0x10u, 0u, 0u, 0u, 0u);
       *out_eax = (uint32_t)(0); return;
 /* COW_LIFTED END */
 }

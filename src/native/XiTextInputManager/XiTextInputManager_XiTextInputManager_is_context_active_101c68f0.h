@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void XiTextInputManager_XiTextInputManager_is_context_active(struct XiTextInputManager *self, uint32_t arg1);
+void XiTextInputManager_XiTextInputManager_is_context_active(struct XiTextInputManager *self, uint32_t arg1, uint32_t pnx_sp0_src);

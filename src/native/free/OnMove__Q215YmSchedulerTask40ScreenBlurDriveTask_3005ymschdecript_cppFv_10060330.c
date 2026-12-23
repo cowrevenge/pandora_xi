@@ -3,11 +3,10 @@
 #include "OnMove__Q215YmSchedulerTask40ScreenBlurDriveTask_3005ymschdecript_cppFv_10060330.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
-uint32_t OnMove__Q215YmSchedulerTask40ScreenBlurDriveTask_3005ymschdecript_cppFv(unsigned char *self, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t OnMove__Q215YmSchedulerTask40ScreenBlurDriveTask_3005ymschdecript_cppFv(unsigned char *self, uint32_t in_fswx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 double d1;
     double d12;
     double d13;
@@ -61,8 +60,8 @@ double d1;
     *out_eax = xi_ld32(self + (0));
     *out_edx = t5;
     t7 = xi_ld32(self + (0));
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t8 = (uint32_t)(uintptr_t)(pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t7) + (24))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 1u));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t8 = (uint32_t)(uintptr_t)(pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t7) + (24))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 1u));
     t9 = (*out_edx);
     *out_edx = t9;
     return (t8 & 0xffffff00u) | 1u;
@@ -73,7 +72,7 @@ L_10060384: ;
     d12 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)t10 * xi_fr(pnx_fcw, x0 / (double)xi_ldf32(self + (56)))) + (double)(int32_t)t11);
     d13 = xi_fr(pnx_fcw, x0 / (double)xi_ldf32(self + (56)));
     xi_fpush(pnx_st, pnx_top, d12);
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
+    pnx_esp = pnx_sp0_src - 0xcu;
     t14 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
     t15 = (*out_edx);
     t16 = (uint32_t)(int16_t)xi_ld16(self + (66));

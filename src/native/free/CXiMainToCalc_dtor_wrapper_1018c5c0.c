@@ -3,13 +3,14 @@
 #include "CXiMainToCalc_dtor_wrapper_1018c5c0.h"
 #include "CXiMainToCalc_dtor_1018c570.h"
 
-uint32_t CXiMainToCalc_dtor_wrapper(uint32_t param, uint32_t eax, uint32_t edx, uint32_t esi, uint32_t saved_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_esi)
+uint32_t CXiMainToCalc_dtor_wrapper(uint32_t param, uint32_t eax, uint32_t edx, uint32_t esi, uint32_t saved_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_esi)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
 /* 1018c5c5: push esi / 1018c5c6: call 0x1018c570
        The callee is cdecl and takes one argument. */
-    CXiMainToCalc_dtor(param, eax, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    CXiMainToCalc_dtor(param, eax, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_edx);
 
     /* 1018c5cb: mov ecx, 0x20
        1018c5d3: sub ecx, esi */

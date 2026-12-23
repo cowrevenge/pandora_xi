@@ -11,7 +11,7 @@ void free_heap_alloc_finally_unlock_1031307b(uint32_t param_1, uint32_t in_eax, 
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    free_unlock_1031d077(9u, in_eax, (*out_edx), &pnx_callee_eax, &pnx_callee_edx);
+    free_unlock_1031d077(9u, &pnx_callee_eax, &pnx_callee_edx);
       return;
 /* COW_LIFTED END */
 }

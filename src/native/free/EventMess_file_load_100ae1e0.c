@@ -6,12 +6,11 @@
 #include "Scene_GetTableValue_1025b580.h"
 #include "TextInputFiles_FileMngQueueFileNumKind2_101c4820.h"
 
-void EventMess_file_load(uint32_t pnx_entry, uint32_t arg1, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void EventMess_file_load(uint32_t pnx_entry, uint32_t arg1, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[80];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 40;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x8u;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
@@ -63,8 +62,8 @@ E_100ae234:
             {
 E_100ae254:
                 *out_eax = in_eax;
-                xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-                t7 = Scene_GetTableValue(0x6bu, in_edx, in_edx, (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+                t7 = Scene_GetTableValue(0x6bu, in_edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
                 t8 = (*out_edx);
                 eax = t7;
                 edx = t8;
@@ -74,8 +73,8 @@ E_100ae254:
             {
 E_100ae23b:
                 *out_eax = in_eax;
-                xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-                t5 = Scene_GetTableValue(0x6eu, in_edx, in_edx, (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+                t5 = Scene_GetTableValue(0x6eu, in_edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
                 t6 = (*out_edx);
                 eax = t5;
                 edx = t6;
@@ -86,8 +85,8 @@ E_100ae23b:
         {
 E_100ae21b:
             *out_eax = in_eax;
-            xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-            t3 = Scene_GetTableValue(0x6cu, in_edx, in_edx, (uint32_t *)(uintptr_t)(out_edx));
+            pnx_esp = pnx_sp0_src - 0x8u;
+            t3 = Scene_GetTableValue(0x6cu, in_edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
             t4 = (*out_edx);
             eax = t3;
             edx = t4;
@@ -98,8 +97,8 @@ E_100ae21b:
     {
 E_100ae1fb:
         *out_eax = in_eax;
-        xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        t1 = Scene_GetTableValue(0x6du, in_edx, in_edx, (uint32_t *)(uintptr_t)(out_edx));
+        pnx_esp = pnx_sp0_src - 0x8u;
+        t1 = Scene_GetTableValue(0x6du, in_edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
         t2 = (*out_edx);
         eax = t1;
         edx = t2;
@@ -120,14 +119,14 @@ L_100ae284: ;
 E_100ae284:
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t10 = FileMng_ResolveOrExit(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10662dccu))), edi, eax, (XI_GLOBAL(uint32_t, 0x10662dccu)), edx, in_esi, edx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    pnx_esp = pnx_sp0_src - 0x8u;
+    t10 = FileMng_ResolveOrExit(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10662dccu))), edi, eax, edx, in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t11 = (*out_edx);
     t12 = (XI_GLOBAL(uint32_t, 0x10662dccu));
     XI_GLOBAL(uint32_t, 0x104897f0u) = (uint32_t)(t10);
 ;
     *out_edx = t11;
-    t13 = (TextInputFiles_FileMngQueueFileNumKind2(XI_CAST(unsigned char *, t12), edi, 0u), 0u);
+    t13 = (TextInputFiles_FileMngQueueFileNumKind2(XI_CAST(unsigned char *, t12), edi, 0u, 0u, 0x104896e4u, 0x100ae2d0u, 0u, 0x100ae2d0u, 0u), 0u);
     t14 = (*out_ecx);
     t15 = (*out_edx);
     if ((int32_t)t13 >= 0)
@@ -141,7 +140,7 @@ E_100ae284:
         edx = t15;
 E_100ae2b5:
         *out_eax = eax;
-        xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
+        pnx_esp = pnx_sp0_src - 0x10u;
         t16 = (ErrorReport_NoOpVarargsA(), 0u);
         XI_GLOBAL(uint8_t, 0x104896e4u) = (uint8_t)(0xffu);
 ;

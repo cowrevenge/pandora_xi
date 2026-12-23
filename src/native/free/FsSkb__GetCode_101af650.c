@@ -4,11 +4,10 @@
 #include "FsSjisToAscii_101b4450.h"
 #include "FsSkb__GetCurrentKeyTableData_101af630.h"
 
-uint32_t FsSkb__GetCode(uint32_t pnx_entry, unsigned char *self, uint32_t arg2, uint32_t in_edi, uint32_t in_esi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t FsSkb__GetCode(uint32_t pnx_entry, unsigned char *self, uint32_t arg2, uint32_t in_edi, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[88];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 48;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x10u;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -46,7 +45,7 @@ E_101af650:
     xi_st32(pnx_sp0 + (-8), (uint32_t)(in_edi));
     *out_edx = arg_0x4;
     t1 = arg_0x4;
-    xi_st32(pnx_sp0 + (-20), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     t2 = (uint32_t)(uintptr_t)(FsSkb__GetCurrentKeyTableData((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self))));
     t3 = (*out_edx);
     eax = t2;
@@ -86,12 +85,12 @@ E_101af674:
     esi = (in_esi & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, edx * 2u + xi_ld32(XI_PTR(unsigned char *, eax) + (0)) - 0x10u));
     eax = (xi_ld32(XI_PTR(unsigned char *, eax) + (0)) & 0xffffff00u) | arg_0xc;
 E_101af683:
-    xi_st32(pnx_sp0 + (-12), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (12))));
+    xi_st32(pnx_sp0 + (-12), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(12))));
     xi_st32(pnx_sp0 + (-16), (uint32_t)((uint16_t)esi));
     *out_eax = eax;
-    *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (12));
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t4 = FsSjisToAscii((uint16_t)esi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (12)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (12)));
+    *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(12));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+    t4 = FsSjisToAscii((uint16_t)esi, (uint32_t)(pnx_sp0_src + (uint32_t)(12)), (uint16_t)esi, (uint32_t)(pnx_sp0_src + (uint32_t)(12)));
     t5 = (*out_ecx);
     eax = t4;
     ecx = t5;

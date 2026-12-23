@@ -6,16 +6,15 @@
 #include "module_do_qsort_inner_step_100fddf0.h"
 #include "module_do_qsort_shared_step_100fde50.h"
 
-void module_do_qsort(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+void module_do_qsort(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_edx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 double d6;
     uint32_t eax;
     uint32_t ebx;
@@ -43,12 +42,12 @@ double d6;
 L_100fde9d: ;
             *out_ecx = ecx;
             *out_edx = edx;
-            xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-32)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             t1 = (module_do_qsort_inner_step(arg2, ebx, 2u, &pnx_callee_eax), 0u);
             t2 = (*out_ecx);
             t3 = (*out_edx);
             *out_edx = t3;
-            xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-44)));
+            pnx_esp = pnx_sp0_src - 0x20u;
             t4 = (module_do_qsort_inner_step(arg2, ebx, 1u, &pnx_callee_eax), 0u);
             t5 = (*out_edx);
             if (ebx != 0u)
@@ -75,7 +74,7 @@ L_100fde9d: ;
                 *out_edx = edx;
                 d6 = xi_fr(pnx_fcw, (double)(int64_t)cow_i64(esi, 0u) / (double)(int32_t)eax);
                 xi_fpush(pnx_st, pnx_top, d6);
-                xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-32)));
+                pnx_esp = pnx_sp0_src - 0x2cu;
                 t7 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
                 t8 = (*out_ecx);
                 t9 = (*out_edx);
@@ -91,7 +90,7 @@ L_100fde9d: ;
             }
             *out_ecx = ecx;
             *out_edx = edx;
-            xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
+            pnx_esp = pnx_sp0_src - 0x20u;
             t10 = module_do_qsort_shared_step(arg1, eax);
             t11 = (*out_ecx);
             t12 = (*out_edx);
@@ -100,8 +99,8 @@ L_100fde9d: ;
                 eax = t10;
                 ecx = t11;
                 edx = t12;
-                xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-24)));
-                (fn_103156f3(0u, XI_CAST(unsigned char *, arg1), 0xcu, 8u, 0x100fde10u, ebx, in_edi, esi, ebx, in_edi, esi, arg1, 0xcu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+                pnx_esp = pnx_sp0_src - 0x20u;
+                (fn_103156f3(0u, XI_CAST(unsigned char *, arg1), 0xcu, 8u, 0x100fde10u, ebx, in_edi, esi, ebx, in_edi, esi, (pnx_esp - 0x14u), arg1, 0xcu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
             }
         }
     }

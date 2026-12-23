@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t FsTextBuffer_copy_block_small(unsigned char *self, uint32_t dest, uint32_t count_arg, uint32_t edi, uint32_t esi, uint32_t in_edi, uint32_t in_esi, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi);
+uint32_t FsTextBuffer_copy_block_small(unsigned char *self, uint32_t dest, uint32_t count_arg, uint32_t edi, uint32_t esi, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi);

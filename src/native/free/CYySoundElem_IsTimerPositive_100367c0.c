@@ -3,11 +3,10 @@
 #include "CYySoundElem_IsTimerPositive_100367c0.h"
 #include "CYySoundElem_IsHandleInFrameList_100367f0.h"
 
-uint32_t CYySoundElem_IsTimerPositive(unsigned char *self, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax)
+uint32_t CYySoundElem_IsTimerPositive(unsigned char *self, uint32_t in_fswx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 double d1;
     uint32_t eax;
     uint32_t t2;
@@ -19,7 +18,7 @@ double d1;
 L_100367d8: ;
     t2 = xi_ld32(self + (480));
     *out_eax = t2;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t3 = CYySoundElem_IsHandleInFrameList(t2, eax);
     return t3;
     return eax;

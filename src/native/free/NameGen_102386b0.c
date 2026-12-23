@@ -8,16 +8,15 @@
 #include "NameGen_pick_random_from_file_10235460.h"
 #include "fn_10312090_10312090.h"
 
-uint32_t NameGen(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t NameGen(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
-    unsigned char pnx_frame[92];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 52;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x14u;
 unsigned af;
     unsigned cf;
     uint32_t eax;
@@ -111,8 +110,8 @@ E_102386c5:
     goto L_102386c7;
 L_102386d7: ;
 E_102386d7:
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
-    (Create_Elvaan_Male_Names(0u, XI_CAST(unsigned char *, ecx), arg4, af, cf, in_df, (*out_eax), in_ebx, edi, 0u, esi, of, pf, sf, zf, edi, esi, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
+    (Create_Elvaan_Male_Names(0u, XI_CAST(unsigned char *, ecx), arg4, af, cf, in_df, (*out_eax), in_ebx, edi, 0u, esi, of, pf, sf, zf, edi, esi, (pnx_esp - 0x8u), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t14 = (*out_ecx);
     ecx = t14;
 L_102386dd: ;
@@ -141,24 +140,24 @@ E_10238825:
     return 0u;
 L_102386fd: ;
 E_102386fd:
-    xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    (Create_Elvaan_Female_Names(0u, XI_CAST(unsigned char *, ecx), arg4, af, cf, in_df, (*out_eax), in_ebx, edi, 0u, esi, of, pf, sf, zf, edi, esi, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
+    (Create_Elvaan_Female_Names(0u, XI_CAST(unsigned char *, ecx), arg4, af, cf, in_df, (*out_eax), in_ebx, edi, 0u, esi, of, pf, sf, zf, edi, esi, (pnx_esp - 0x8u), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t13 = (*out_ecx);
     ecx = t13;
     goto L_102386dd;
 L_10238705: ;
 E_10238705:
     *out_ecx = ecx;
-    xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    pnx_gcall(0x10236390u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg4));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
+    pnx_gcall_at(pnx_esp, 0x10236390u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg4));
     t12 = (*out_ecx);
     ecx = t12;
     goto L_102386dd;
 L_1023870d: ;
 E_1023870d:
     *out_ecx = ecx;
-    xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    pnx_gcall(0x10235e00u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg4));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
+    pnx_gcall_at(pnx_esp, 0x10235e00u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg4));
     t11 = (*out_ecx);
     ecx = t11;
     goto L_102386dd;
@@ -166,15 +165,15 @@ L_10238715: ;
 E_10238715:
     *out_ecx = ecx;
     *out_edx = 0u;
-    xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
     t6 = fn_10312090(arg4, arg3, 0xfu, arg1, (*out_edx), (uint32_t *)(uintptr_t)(out_edx));
     t7 = (*out_ecx);
     t8 = (*out_edx);
     xi_st8(XI_PTR(unsigned char *, arg4) + (15), (uint8_t)(0u));
     *out_ecx = t7;
     *out_edx = t8;
-    xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-32)));
-    (NameGen_make_mithra_name(arg4, 0u, edi, edx, esi, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    pnx_esp = pnx_sp0_src - 0x20u;
+    (NameGen_make_mithra_name(arg4, 0u, edi, edx, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t9 = (*out_ecx);
     t10 = (*out_edx);
     eax = arg4;
@@ -267,8 +266,8 @@ E_1023879b:
     XI_GLOBAL(uint32_t, 0x10668fe0u) = (uint32_t)(0u);
 ;
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-20)));
-    t5 = (NameGen_pick_random_from_file(XI_CAST(unsigned char *, arg2), arg4, 1u, eax, eax, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
+    t5 = (NameGen_pick_random_from_file(XI_CAST(unsigned char *, arg2), arg4, 1u, eax, eax, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax)), 0u);
     eax = t5;
 L_102387ad: ;
 E_102387ad:
@@ -284,8 +283,8 @@ E_102387c4:
     XI_GLOBAL(uint32_t, 0x10668fe0u) = (uint32_t)(0u);
 ;
     *out_eax = 2u;
-    xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t3 = (NameGen_pick_random_from_file(XI_CAST(unsigned char *, arg2), arg4, 0u, 2u, eax, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
+    t3 = (NameGen_pick_random_from_file(XI_CAST(unsigned char *, arg2), arg4, 0u, 2u, eax, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax)), 0u);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -306,8 +305,8 @@ E_102387ed:
     XI_GLOBAL(uint32_t, 0x10668fe0u) = (uint32_t)(0u);
 ;
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t4 = (NameGen_pick_random_from_file(XI_CAST(unsigned char *, arg2), arg4, 0u, eax, eax, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
+    t4 = (NameGen_pick_random_from_file(XI_CAST(unsigned char *, arg2), arg4, 0u, eax, eax, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax)), 0u);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -318,8 +317,8 @@ E_10238807:
     XI_GLOBAL(uint32_t, 0x10668fe0u) = (uint32_t)(0u);
 ;
     *out_eax = arg1;
-    xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t2 = (Create_Galka_Names(0u, XI_CAST(unsigned char *, ecx), arg4, 0u, esi, edi, esi, arg4, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
+    t2 = (Create_Galka_Names(0u, XI_CAST(unsigned char *, ecx), arg4, 0u, esi, edi, esi, (pnx_esp - 0x8u), arg4, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;

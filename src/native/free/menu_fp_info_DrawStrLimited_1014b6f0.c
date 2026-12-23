@@ -3,8 +3,9 @@
 #include "menu_fp_info_DrawStrLimited_1014b6f0.h"
 #include "mojishadow_10129f00.h"
 
-void menu_fp_info_DrawStrLimited(uint32_t pnx_entry, uint32_t arg4, uint32_t arg5, uint32_t arg2, uint32_t arg3, uint32_t *out_eax, uint32_t *out_edx)
+void menu_fp_info_DrawStrLimited(uint32_t pnx_entry, uint32_t arg4, uint32_t arg5, uint32_t arg2, uint32_t arg3, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_ecx = 0u;
 uint32_t eax;
     uint32_t edx;
@@ -21,7 +22,7 @@ E_1014b6f0:
     t1 = (uint32_t)(int16_t)arg3 + 2u;
     *out_eax = (uint32_t)(int16_t)arg2;
     *out_edx = t1;
-    t2 = (mojishadow((uint32_t)(int16_t)arg2, t1, arg4, 0u, arg5, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t2 = (mojishadow((uint32_t)(int16_t)arg2, t1, arg4, 0u, arg5, (pnx_esp - 0x18u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t3 = (*out_edx);
     eax = t2;
     edx = t3;

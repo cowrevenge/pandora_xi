@@ -5,13 +5,12 @@
 #include "game_in_file_sqmoMixerMotion_b_shared_step_1028d910.h"
 #include "sqmoMotionDispatchByType_1028d930.h"
 
-void Chn_do_sqmoMotionDispatchByType(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edi, uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
+void Chn_do_sqmoMotionDispatchByType(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edi, uint32_t in_edx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 double d10;
     double d11;
     double d12;
@@ -32,8 +31,8 @@ double d10;
         t4 = xi_ld32(XI_PTR(unsigned char *, arg3) + (172));
         *out_eax = arg2;
         *out_edx = t4;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        t5 = (game_in_file_sqmoMixerMotion_b_shared_step(XI_CAST(unsigned char *, arg2), t4, arg2, t4), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+        t5 = (game_in_file_sqmoMixerMotion_b_shared_step(XI_CAST(unsigned char *, arg2), t4, (pnx_esp - 0xcu), arg2, t4), 0u);
         t6 = (*out_edx);
         eax = t5;
         edx = t6;
@@ -43,8 +42,8 @@ double d10;
         t1 = (uint32_t)((int32_t)xi_ld32(XI_PTR(unsigned char *, arg3) + (152)) >> 1u);
         *out_eax = t1;
         *out_edx = in_edx;
-        xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
-        t2 = (sqmoMotionDispatchByType(arg2, arg2, 0u, 0u, 0u, esi, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        pnx_esp = pnx_sp0_src - 0x8u;
+        t2 = (sqmoMotionDispatchByType(arg2, arg2, 0u, 0u, in_edi, esi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t3 = (*out_edx);
         eax = t2;
         edx = t3;
@@ -64,8 +63,8 @@ double d10;
         xi_stf32(XI_PTR(unsigned char *, esi) + (8), (float)((float)d8));
     }
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
-    (Chn_do_sqmoMotionDispatchByType_shared_step(XI_CAST(uint32_t *, arg1), esi, eax, esi, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    pnx_esp = pnx_sp0_src - 0x4u;
+    (Chn_do_sqmoMotionDispatchByType_shared_step(XI_CAST(uint32_t *, arg1), esi, eax, esi, (pnx_esp - 0xcu), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t9 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, arg3) + (156)) == 0x3f800000u)
     {

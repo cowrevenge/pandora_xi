@@ -3,8 +3,9 @@
 #include "SqmoUtil_MarkSlot_1027d670.h"
 #include "sq_debug_printf_102858b0.h"
 
-void SqmoUtil_MarkSlot(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t *param_4, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void SqmoUtil_MarkSlot(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t *param_4, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -13,8 +14,8 @@ void SqmoUtil_MarkSlot(uint32_t param_1, uint32_t param_2, uint32_t param_3, uin
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
     if ((param_3 < 0) || (param_2 <= param_3)) {
-        sq_debug_printf(272316316u, in_ecx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);        ;
-        sq_debug_printf(0x103b45b4u, in_ecx, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        sq_debug_printf(272316316u, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);        ;
+        sq_debug_printf(0x103b45b4u, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       }
       else {
         iVar1 = 0;

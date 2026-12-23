@@ -3,17 +3,16 @@
 #include "fn_10312827_10312827.h"
 #include "free_isctype_10315180_10315180.h"
 
-uint32_t fn_10312827(unsigned char *self, uint32_t arg1, uint32_t in_edi, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t fn_10312827(unsigned char *self, uint32_t arg1, uint32_t in_edi, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
@@ -39,9 +38,9 @@ L_1031282f: ;
     {
         *out_edx = edx;
         t1 = xi_ld8(XI_PTR(unsigned char *, edi) + (0));
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-        t2 = free_isctype_10315180(0u, XI_CAST(unsigned char *, ecx), t1, ebp, ebx, ecx, edi, edx, esi, ebp, ebx, edi, edx, esi, t1, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-        t3 = machine_edx;
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+        t2 = free_isctype_10315180(0u, XI_CAST(unsigned char *, ecx), t1, ebx, edi, edx, esi, ebp, ebx, edi, esi, (pnx_esp - 0x10u), t1, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t3 = (*out_edx);
         eax = t2;
         ecx = 8u;
         edx = t3;
@@ -73,9 +72,9 @@ L_10312873: ;
     else
     {
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-        t4 = free_isctype_10315180(0u, XI_CAST(unsigned char *, ecx), esi, ebp, ebx, ecx, edi, edx, esi, ebp, ebx, edi, edx, esi, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-        t5 = machine_edx;
+        pnx_esp = pnx_sp0_src - 0xcu;
+        t4 = free_isctype_10315180(0u, XI_CAST(unsigned char *, ecx), esi, ebx, edi, edx, esi, ebp, ebx, edi, esi, (pnx_esp - 0x10u), esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t5 = (*out_edx);
         eax = t4;
         ecx = 4u;
         edx = t5;

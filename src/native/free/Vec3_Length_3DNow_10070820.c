@@ -3,16 +3,15 @@
 #include "Vec3_Length_3DNow_10070820.h"
 #include "pnx_simd.h"
 
-void Vec3_Length_3DNow(uint32_t in_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_esi)
+void Vec3_Length_3DNow(uint32_t in_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_esi)
 {
     uint64_t pnx_mm[8];
     PnxXmm pnx_xmm[8];
     memset(pnx_mm, 0, sizeof pnx_mm);
     memset(pnx_xmm, 0, sizeof pnx_xmm);
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
-uint32_t esp = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (0));
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
+uint32_t esp = (uint32_t)(pnx_sp0_src + (uint32_t)(0));
     uint32_t ecx = (*out_ecx), esi = in_esi;
 
     esp -= 4u; xi_st32(XI_PTR(unsigned char *, esp) + (0), (uint32_t)(ecx));                            /* 10070820 push ecx */
@@ -36,7 +35,7 @@ uint32_t esp = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (0));
     }
     esi = xi_ld32(XI_PTR(unsigned char *, esp) + (0)); esp += 4u;                           /* 1007084f pop esi - the word pushed, so the entry's */
     ecx = xi_ld32(XI_PTR(unsigned char *, esp) + (0)); esp += 4u;                           /* 10070850 pop ecx */
-    xi_st32(pnx_sp0 + (0), (uint32_t)(esp));                                         /* 10070851 ret 4 is `esp += 8; REGS_STORE; X87_STORE`
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);                                         /* 10070851 ret 4 is `esp += 8; REGS_STORE; X87_STORE`
                                                             - the adapter does the pop, this publishes the rest */
     *out_esi = esi;
     *out_ecx = ecx;

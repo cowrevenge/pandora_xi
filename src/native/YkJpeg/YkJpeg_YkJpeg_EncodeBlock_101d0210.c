@@ -3,12 +3,11 @@
 #include "YkJpeg_YkJpeg_EncodeBlock_101d0210.h"
 #include "YkJpeg_HuffBlock_101d0970.h"
 
-void YkJpeg_YkJpeg_EncodeBlock(struct YkJpeg *self, uint32_t arg1, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_edx)
+void YkJpeg_YkJpeg_EncodeBlock(struct YkJpeg *self, uint32_t arg1, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ebx = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
@@ -76,15 +75,15 @@ L_101d0279: ;
     t1 = (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, ecx + edi));
     t2 = (edx & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, edi * 2u + edx));
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-24)));
-    t3 = (YkJpeg_HuffBlock(XI_CAST(unsigned char *, ((uint32_t)(uintptr_t)self->m_out)), t2, t1, t2, t1, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t3 = (YkJpeg_HuffBlock(XI_CAST(unsigned char *, ((uint32_t)(uintptr_t)self->m_out)), t2, t1, t2, (pnx_esp - 0xcu), t1, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t4 = (*out_edx);
     if (edi != 0u)
     {
         eax = t3;
         edx = t4;
-        xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-        (YkJpeg_HuffBlock(XI_CAST(unsigned char *, ((uint32_t)(uintptr_t)self->m_out)), ebx, edi, edx, edi, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        pnx_esp = pnx_sp0_src - 0x18u;
+        (YkJpeg_HuffBlock(XI_CAST(unsigned char *, ((uint32_t)(uintptr_t)self->m_out)), ebx, edi, edx, (pnx_esp - 0xcu), edi, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     }
     eax = 0x1037e334u;
     ebp = 0u;
@@ -104,8 +103,8 @@ L_101d02a4: ;
 L_101d02c8: ;
             t5 = (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, arg_0x8) + (240));
             t6 = (arg_0x8 & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, loc_8) + (480));
-            xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-            (YkJpeg_HuffBlock(XI_CAST(unsigned char *, ((uint32_t)(uintptr_t)self->m_out)), t6, t5, t5, t5, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            pnx_esp = pnx_sp0_src - 0x18u;
+            (YkJpeg_HuffBlock(XI_CAST(unsigned char *, ((uint32_t)(uintptr_t)self->m_out)), t6, t5, t5, (pnx_esp - 0xcu), t5, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
             if (edi != 1u)
             {
                 edi = edi - 1u;
@@ -141,10 +140,10 @@ L_101d0302: ;
         t7 = (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, ebp * 0x10u + edi + arg_0x8));
         t8 = (ebp * 0x10u + edi & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, ebp * 0x20u + edi * 2u + loc_8));
         *out_eax = t8;
-        xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-        t9 = (YkJpeg_HuffBlock(XI_CAST(unsigned char *, ((uint32_t)(uintptr_t)self->m_out)), t8, t7, loc_8, t7, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        pnx_esp = pnx_sp0_src - 0x18u;
+        t9 = (YkJpeg_HuffBlock(XI_CAST(unsigned char *, ((uint32_t)(uintptr_t)self->m_out)), t8, t7, loc_8, (pnx_esp - 0xcu), t7, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t10 = (*out_edx);
-        (YkJpeg_HuffBlock(XI_CAST(unsigned char *, ((uint32_t)(uintptr_t)self->m_out)), ebx, edi, t10, edi, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (YkJpeg_HuffBlock(XI_CAST(unsigned char *, ((uint32_t)(uintptr_t)self->m_out)), ebx, edi, t10, (pnx_esp - 0xcu), edi, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
         eax = loc_4;
         ebp = 0u;
     }
@@ -158,8 +157,8 @@ L_101d0302: ;
     {
         t11 = (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, arg_0x8) + (0));
         t12 = (arg_0x8 & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, loc_8) + (0));
-        xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-12)));
-        (YkJpeg_HuffBlock(XI_CAST(unsigned char *, ((uint32_t)(uintptr_t)self->m_out)), t12, t11, t11, t11, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        pnx_esp = pnx_sp0_src - 0x18u;
+        (YkJpeg_HuffBlock(XI_CAST(unsigned char *, ((uint32_t)(uintptr_t)self->m_out)), t12, t11, t11, (pnx_esp - 0xcu), t11, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     }
     return;
 }

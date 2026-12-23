@@ -2,11 +2,10 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcConfSet2_100e46a0.h"
 
-uint32_t gcConfSet2(uint32_t arg1, uint32_t arg2, uint32_t *out_eax)
+uint32_t gcConfSet2(uint32_t arg1, uint32_t arg2, uint32_t pnx_sp0_src, uint32_t *out_eax)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -22,8 +21,8 @@ uint32_t eax;
     }
     eax = (XI_GLOBAL(uint32_t, 0x104dfd98u));
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t1 = pnx_gcall(0x100fc3c0u, 0x0u, 0u, 0u, 0u, 3u, 0xdcu, 1u, 1u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t1 = pnx_gcall_at(pnx_esp, 0x100fc3c0u, 0x0u, 0u, 0u, 0u, 3u, 0xdcu, 1u, 1u);
     if (t1 == 0u)
     {
         eax = t1;
@@ -64,8 +63,8 @@ L_100e472f: ;
     ecx = (ecx & 0xffffff00u) | (uint8_t)arg2;
     xi_st8(XI_PTR(unsigned char *, eax) + (16), (uint8_t)(1u));
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t4 = pnx_gcall(0x100fc4d0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(eax), 0x14u, 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t4 = pnx_gcall_at(pnx_esp, 0x100fc4d0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(eax), 0x14u, 0u);
     return (t4 & 0xffffff00u) | 1u;
 L_100e46ec: ;
     xi_st8(XI_PTR(unsigned char *, ecx) + (0), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, ecx) + (0)) | 2u));
@@ -106,8 +105,8 @@ L_100e4726: ;
 L_100e474b: ;
     xi_st8(XI_PTR(unsigned char *, eax) + (16), (uint8_t)(2u));
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t5 = pnx_gcall(0x100fc4d0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(eax), 0x14u, 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t5 = pnx_gcall_at(pnx_esp, 0x100fc4d0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(eax), 0x14u, 0u);
     return (t5 & 0xffffff00u) | 1u;
 L_100e475f: ;
     return eax & 0xffffff00u;

@@ -6,12 +6,10 @@
 #include "free_ftol_10311c6c_10311c6c.h"
 #include "se_sep_check_magic_10246050.h"
 
-uint32_t MusicFont_QueueSoundCmdIfChannelsBelowLimit(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t MusicFont_QueueSoundCmdIfChannelsBelowLimit(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 double d8;
     uint32_t eax;
     uint32_t ecx;
@@ -53,9 +51,9 @@ double d8;
     }
     *out_edx = in_edx;
     t1 = (XI_GLOBAL(uint32_t, 0x10456a94u));
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t2 = (Acter_IsEvent(eax, in_ecx, machine_edx), 0u);
-    t3 = machine_edx;
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t2 = (Acter_IsEvent(eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t3 = (*out_edx);
     if ((uint8_t)t2 == 0u)
     {
         eax = t2;
@@ -80,10 +78,10 @@ double d8;
     *out_ecx = (XI_GLOBAL(uint32_t, 0x1046393cu));
     *out_edx = edx;
     t4 = (XI_GLOBAL(uint32_t, 0x1046393cu));
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t5 = LobbyThread_QueryChannels(5u, 0xffffffffu, 0xffffffffu, &pnx_callee_edx);
-    t6 = in_ecx;
-    t7 = machine_edx;
+    pnx_esp = pnx_sp0_src - 0x8u;
+    t5 = LobbyThread_QueryChannels(5u, 0xffffffffu, 0xffffffffu, (uint32_t *)(uintptr_t)(out_edx));
+    t6 = (*out_ecx);
+    t7 = (*out_edx);
     if ((int32_t)t5 >= (int32_t)edi)
     {
         eax = t5;
@@ -107,13 +105,13 @@ L_100383ac: ;
     *out_edx = edx;
     d8 = (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (0));
     xi_fpush(pnx_st, pnx_top, d8);
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-    t9 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
-    t10 = machine_edx;
+    pnx_esp = pnx_sp0_src - 0x8u;
+    t9 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
+    t10 = (*out_edx);
     *out_edx = t10;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
-    t11 = se_sep_check_magic(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1046393cu))), arg1, t9, esi, 0u, eax, edx, &pnx_callee_edx);
-    t12 = machine_edx;
+    pnx_esp = pnx_sp0_src - 0xcu;
+    t11 = se_sep_check_magic(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1046393cu))), arg1, t9, esi, 0u, eax, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+    t12 = (*out_edx);
     *out_edx = t12;
     return t11;
 L_100383c8: ;

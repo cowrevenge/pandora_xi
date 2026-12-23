@@ -14,7 +14,7 @@ void SqShadowVolumeDraw_in_file_sqsnShadow_step_sqgxTextureStencilClear(uint32_t
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     (sqgxTextureStencilClear(in_eax, param_1, &pnx_callee_ecx, &pnx_callee_edx), 0u);
-      (sqgxContext_SelectShaderMode(0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+      (sqgxContext_SelectShaderMode(0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       return;
 /* COW_LIFTED END */
 }

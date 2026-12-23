@@ -6,11 +6,10 @@
 #include "YkBitmap_YkBitmap_Free_101c7220.h"
 #include "YkWndMapMain_fn_101c8c50_101c8c50.h"
 
-uint32_t YkBitmap_YkBitmap_read_user_file(uint32_t pnx_entry, struct YkBitmap *self, uint32_t arg1, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t YkBitmap_YkBitmap_read_user_file(uint32_t pnx_entry, struct YkBitmap *self, uint32_t arg1, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[116];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 76;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x2cu;
 uint32_t eax;
     uint32_t edi;
     uint32_t edx;
@@ -55,8 +54,8 @@ E_101c72e0:
     {
         eax = (self->field_0xc);
 E_101c72ef:
-        xi_st32(pnx_sp0 + (-48), xi_ld32(pnx_sp0 + (-24)));
-        (YkBitmap_YkBitmap_Free((uint32_t)(uintptr_t)(self), eax, in_edx), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
+        (YkBitmap_YkBitmap_Free((uint32_t)(uintptr_t)(self), eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t1 = (*out_edx);
         edx = t1;
     }
@@ -64,12 +63,12 @@ E_101c72f4:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-32), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-36), (uint32_t)(0xcu));
-    xi_st32(pnx_sp0 + (-40), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))));
+    xi_st32(pnx_sp0 + (-40), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-12))));
     xi_st32(pnx_sp0 + (-44), (uint32_t)(arg1));
-    *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12));
+    *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-12));
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    t2 = (TextInputFiles_FileMngSubmitPathKind1(eax, (XI_GLOBAL(uint32_t, 0x10662dccu)), edx), 0u);
+    pnx_esp = pnx_sp0_src - 0x18u;
+    t2 = (TextInputFiles_FileMngSubmitPathKind1((XI_GLOBAL(uint32_t, 0x10662dccu)), arg1, (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), 0xcu, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t3 = (*out_edx);
     if ((int32_t)t2 >= 0)
     {
@@ -100,8 +99,8 @@ E_101c7339:
     t6 = t4 * (uint16_t)t5 * 4u;
     xi_st32(pnx_sp0 + (-28), (uint32_t)(t6));
     *out_eax = t4 * (uint16_t)t5;
-    xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-16)));
-    t7 = Allocator_Generic(t6, (*out_eax), edx, (uint32_t *)(uintptr_t)(out_edx));
+    pnx_esp = pnx_sp0_src - 0x10u;
+    t7 = Allocator_Generic(t6, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
     t8 = (*out_edx);
     self->field_0xc = (uint32_t)(t7);
 ;
@@ -111,8 +110,8 @@ E_101c7339:
     xi_st32(pnx_sp0 + (-40), (uint32_t)(t7));
     xi_st32(pnx_sp0 + (-44), (uint32_t)(arg1));
     *out_edx = t8;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-24)));
-    t9 = (TextInputFiles_FileMngSubmitPathKind1(eax, (XI_GLOBAL(uint32_t, 0x10662dccu)), edx), 0u);
+    pnx_esp = pnx_sp0_src - 0x18u;
+    t9 = (TextInputFiles_FileMngSubmitPathKind1((XI_GLOBAL(uint32_t, 0x10662dccu)), arg1, t7, t7, t6, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t10 = (*out_edx);
     if ((int32_t)t9 >= 0)
     {
@@ -124,8 +123,8 @@ E_101c7339:
     eax = t9;
     edx = t10;
 E_101c737e:
-    xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    (YkBitmap_YkBitmap_Free((uint32_t)(uintptr_t)(self), eax, edx), 0u);
+    pnx_esp = pnx_sp0_src - 0x18u;
+    (YkBitmap_YkBitmap_Free((uint32_t)(uintptr_t)(self), eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     *out_ebx = xi_ld32(pnx_sp0 + (-16));
     *out_esi = xi_ld32(pnx_sp0 + (-20));
     *out_edi = xi_ld32(pnx_sp0 + (-24));
@@ -136,7 +135,7 @@ E_101c7393:
     t11 = (self->field_0xc);
     xi_st32(pnx_sp0 + (-32), (uint32_t)(t11));
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-16)));
+    pnx_esp = pnx_sp0_src - 0x10u;
     t12 = (YkWndMapMain_fn_101c8c50(t11, edi, (uint32_t *)(uintptr_t)(out_eax)), 0u);
     t13 = (*out_edx);
     if (xi_ld32(pnx_sp0 + (-4)) != t12)
@@ -152,8 +151,8 @@ E_101c73a8:
     return 0u;
 L_101c73b3: ;
 E_101c73b3:
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-24)));
-    (YkBitmap_YkBitmap_Free((uint32_t)(uintptr_t)(self), eax, edx), 0u);
+    pnx_esp = pnx_sp0_src - 0x18u;
+    (YkBitmap_YkBitmap_Free((uint32_t)(uintptr_t)(self), eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     *out_ebx = xi_ld32(pnx_sp0 + (-16));
     *out_esi = xi_ld32(pnx_sp0 + (-20));
     *out_edi = xi_ld32(pnx_sp0 + (-24));

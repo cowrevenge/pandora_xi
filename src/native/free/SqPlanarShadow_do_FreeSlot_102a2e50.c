@@ -4,12 +4,11 @@
 #include "SqPlanarShadow_do_FreeSlot_inner_step_10281b00.h"
 #include "SqgxTexture_FreeSlot_10281a90.h"
 
-void SqPlanarShadow_do_FreeSlot(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
+void SqPlanarShadow_do_FreeSlot(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
@@ -38,8 +37,8 @@ uint32_t eax;
     else
     {
         eax = (XI_GLOBAL(uint32_t, 0x103bd524u));
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-24)));
-        (SqgxTexture_FreeSlot((unsigned char *)(uintptr_t)(uintptr_t)(self), eax, (uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+        (SqgxTexture_FreeSlot((unsigned char *)(uintptr_t)(uintptr_t)(self), eax, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx)), 0u);
         t1 = (*out_ecx);
         t2 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x103bd524u) = (uint32_t)(0xffffffffu);
@@ -50,8 +49,8 @@ uint32_t eax;
     if ((XI_GLOBAL(uint32_t, 0x103bd52cu)) != 0xffffffffu)
     {
         eax = (XI_GLOBAL(uint32_t, 0x103bd52cu));
-        xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-        (SqgxTexture_FreeSlot(XI_CAST(unsigned char *, ecx), eax, ecx, &pnx_callee_eax), 0u);
+        pnx_esp = pnx_sp0_src - 0x18u;
+        (SqgxTexture_FreeSlot(XI_CAST(unsigned char *, ecx), eax, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx)), 0u);
         t3 = (*out_ecx);
         t4 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x103bd52cu) = (uint32_t)(0xffffffffu);
@@ -62,8 +61,8 @@ uint32_t eax;
     if ((XI_GLOBAL(uint32_t, 0x103bd528u)) != 0xffffffffu)
     {
         eax = (XI_GLOBAL(uint32_t, 0x103bd528u));
-        xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-        (SqgxTexture_FreeSlot(XI_CAST(unsigned char *, ecx), eax, ecx, &pnx_callee_eax), 0u);
+        pnx_esp = pnx_sp0_src - 0x18u;
+        (SqgxTexture_FreeSlot(XI_CAST(unsigned char *, ecx), eax, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx)), 0u);
         t5 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x103bd528u) = (uint32_t)(0xffffffffu);
 ;
@@ -100,8 +99,8 @@ L_102a2ed9: ;
             if (xi_ld32(XI_PTR(unsigned char *, eax + edi)) != 0xffffffffu)
             {
                 eax = xi_ld32(XI_PTR(unsigned char *, eax + edi));
-                xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-                (SqgxTexture_FreeSlot(XI_CAST(unsigned char *, ecx), eax, ecx, &pnx_callee_eax), 0u);
+                pnx_esp = pnx_sp0_src - 0x18u;
+                (SqgxTexture_FreeSlot(XI_CAST(unsigned char *, ecx), eax, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx)), 0u);
                 xi_st32(XI_PTR(unsigned char *, edi + xi_ld32(XI_PTR(unsigned char *, esi + xi_ld32(XI_PTR(unsigned char *, ebx) + (72)) + 0x28u))), (uint32_t)(0xffffffffu));
                 ecx = loc_8;
             }
@@ -154,7 +153,7 @@ L_102a2f50: ;
                 goto L_102a2f6c;
             }
             eax = xi_ld32(XI_PTR(unsigned char *, eax) + (40));
-            xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
+            pnx_esp = pnx_sp0_src - 0x18u;
             (SqPlanarShadow_do_FreeSlot_inner_step(ecx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx)), 0u);
             t10 = (*out_edx);
             edx = t10;
@@ -174,8 +173,8 @@ L_102a2f79: ;
     return;
 L_102a2f6c: ;
     if (eax != 0u) goto L_102a2f79;
-    xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    (SqgxTexture_FreeSlot(XI_CAST(unsigned char *, ecx), ecx, ecx, &pnx_callee_eax), 0u);
+    pnx_esp = pnx_sp0_src - 0x18u;
+    (SqgxTexture_FreeSlot(XI_CAST(unsigned char *, ecx), ecx, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx)), 0u);
     t11 = (*out_edx);
     edx = t11;
     goto L_102a2f76;

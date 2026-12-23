@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void YkWndClinkItemSubA_OnKeyDown_step_assign_next_row_index(uint32_t arg1);
+void YkWndClinkItemSubA_OnKeyDown_step_assign_next_row_index(uint32_t arg1, uint32_t pnx_sp0_src);

@@ -4,16 +4,15 @@
 #include "CTkMenuCtrlData_GetOrignalRect_1011a710.h"
 #include "CTkMenuCtrlData_ResizeWindow_1011a5a0.h"
 
-void CTkDrawMessageWindow_fn_10162d90(struct CTkDrawMessageWindow *self, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
+void CTkDrawMessageWindow_fn_10162d90(struct CTkDrawMessageWindow *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t ecx;
     uint32_t t1;
     uint32_t t10;
@@ -40,7 +39,7 @@ uint32_t ecx;
     {
         ecx = ((uint32_t)(uintptr_t)self->field_0x8);
         *out_edx = in_edx;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         t4 = CTkMenuCtrlData_GetOrignalRect(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x24u));
         t5 = (*out_ecx);
         t6 = (*out_edx);
@@ -48,7 +47,7 @@ uint32_t ecx;
         t8 = (t6 & 0xffff0000u) | (uint16_t)((self->field_0x32) + 0xeu);
         t9 = (t4 & 0xffff0000u) | (self->field_0x26);
         t10 = (t9 & 0xffff0000u) | (self->field_0x24);
-        (CTkMenuCtrlData_ResizeWindow((uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)self->field_0x8)), XI_CAST(unsigned char *, t10), t9, t8, t7, 1u, 0u, 0u, 0u, 0u, 0u, ((uint32_t)(uintptr_t)self->field_0x8), 0u, (*out_edx), 0u, 0u, 0u, 0u, (*out_edx), 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        (CTkMenuCtrlData_ResizeWindow((uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)self->field_0x8)), XI_CAST(unsigned char *, t10), t9, t8, t7, 1u, 0u, 0u, 0u, 0u, 0u, (*out_edx), 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x20u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     }
     return;
 }

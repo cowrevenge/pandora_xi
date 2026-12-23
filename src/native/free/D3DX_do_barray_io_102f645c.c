@@ -2,11 +2,10 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "D3DX_do_barray_io_102f645c.h"
 
-void D3DX_do_barray_io(uint32_t arg1, uint32_t arg2, uint32_t in_esi)
+void D3DX_do_barray_io(uint32_t arg1, uint32_t arg2, uint32_t in_esi, uint32_t pnx_sp0_src)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
@@ -57,15 +56,15 @@ L_102f647b: ;
     {
         loc_8 = eax * (uint32_t)(uintptr_t)(loc_c);
         t3 = xi_ld32(XI_PTR(unsigned char *, edi * 4u + xi_ld32(XI_PTR(unsigned char *, in_esi) + (0))));
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-28)));
-        pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, in_esi) + (40))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, in_esi) + (0))), (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(in_esi + 0x28u), (uint32_t)(uintptr_t)(t3));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, in_esi) + (40))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, in_esi) + (0))), (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(in_esi + 0x28u), (uint32_t)(uintptr_t)(t3));
     }
     else
     {
         loc_8 = eax * (uint32_t)(uintptr_t)(loc_c);
         t2 = xi_ld32(XI_PTR(unsigned char *, edi * 4u + xi_ld32(XI_PTR(unsigned char *, in_esi) + (0))));
-        xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-        pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, in_esi) + (44))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(in_esi + 0x28u), (uint32_t)(uintptr_t)(t2));
+        pnx_esp = pnx_sp0_src - 0x1cu;
+        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, in_esi) + (44))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(in_esi + 0x28u), (uint32_t)(uintptr_t)(t2));
     }
     if ((int32_t)(edi + xi_ld32(XI_PTR(unsigned char *, in_esi) + (20))) < (int32_t)xi_ld32(XI_PTR(unsigned char *, in_esi) + (16)))
     {

@@ -7,11 +7,10 @@
 #include "gcZoneActIndex_100fc2e0.h"
 #include "gcZoneCharID_100fc510.h"
 
-uint32_t XiEvent_GetActorIndex(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t XiEvent_GetActorIndex(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[76];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 36;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -94,7 +93,7 @@ E_100afb23:
     *out_eax = arg1;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t16 = gcZoneCharID((uint32_t *)(uintptr_t)(out_edx));
     t17 = (*out_ecx);
     t18 = (*out_edx);
@@ -122,7 +121,7 @@ L_100afb3b: ;
 E_100afb3b:
     *out_eax = arg1;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t13 = (uint32_t)(uintptr_t)((XiEvent_find_group_member_index((uint32_t)(uintptr_t)(self), 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
     t14 = (*out_edx);
     eax = t13;
@@ -137,7 +136,7 @@ L_100afb44: ;
 E_100afb44:
     *out_eax = arg1;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t11 = (uint32_t)(uintptr_t)((XiEvent_find_group_member_index((uint32_t)(uintptr_t)(self), 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
     t12 = (*out_edx);
     eax = t11;
@@ -147,7 +146,7 @@ L_100afb4d: ;
 E_100afb4d:
     *out_eax = arg1;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t9 = (uint32_t)(uintptr_t)((XiEvent_find_group_member_index((uint32_t)(uintptr_t)(self), 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
     t10 = (*out_edx);
     eax = t9;
@@ -157,7 +156,7 @@ L_100afb56: ;
 E_100afb56:
     *out_eax = arg1;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t7 = (uint32_t)(uintptr_t)((XiEvent_find_group_member_index((uint32_t)(uintptr_t)(self), 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
     t8 = (*out_edx);
     eax = t7;
@@ -167,7 +166,7 @@ L_100afb5f: ;
 E_100afb5f:
     *out_eax = arg1;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t5 = (uint32_t)(uintptr_t)((XiEvent_find_group_member_index((uint32_t)(uintptr_t)(self), 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
     t6 = (*out_edx);
     eax = t5;
@@ -187,7 +186,7 @@ E_100afb8b:
     *out_esi = arg1 - 0x7fffffc0u;
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t2 = (XiAtelMess_fn_100e8df0(eax, (uint32_t *)(uintptr_t)(out_eax)), 0u);
     t3 = (*out_edx);
     eax = t2;
@@ -223,7 +222,7 @@ E_100afbd1:
 L_100afbf5: ;
 E_100afbf5:
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t22 = (XiAtelBuff_CheckId(ecx, xi_ld32(XI_PTR(unsigned char *, arg2) + (0)), (uint32_t *)(uintptr_t)(out_eax)), 0u);
     *out_esi = in_esi;
     return (t22 & 0xffffff00u) | t22 != 0u;

@@ -6,11 +6,10 @@
 #include "sqmdDMBUpdaterEncode_inner_step_a_10286750.h"
 #include "sqmdDMBUpdaterEncode_inner_step_b_10286720.h"
 
-uint32_t sqmdDMBUpdaterEncode(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t sqmdDMBUpdaterEncode(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[88];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 48;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x10u;
 uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
@@ -97,13 +96,13 @@ E_102866b0:
                     *out_eax = eax;
                     *out_ecx = ecx;
                     *out_edx = t12;
-                    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
                     t13 = (sqmdDMBUpdaterEncode_inner_step_a(arg1, t12, (uint32_t *)(uintptr_t)(out_eax)), 0u);
                     t14 = (*out_ecx);
                     t15 = (*out_edx);
                     *out_ecx = t14;
                     *out_edx = t15;
-                    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-24)));
+                    pnx_esp = pnx_sp0_src - 0x18u;
                     t16 = sqmdDMBUpdaterEncode_inner_step(arg1, ebp);
                     t17 = (*out_ecx);
                     t18 = (*out_edx);
@@ -135,7 +134,7 @@ E_1028667d:
                         *out_eax = eax;
                         *out_ecx = ecx;
                         *out_edx = t4;
-                        xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-16)));
+    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
                         t5 = (sqmdDMBUpdaterEncode_inner_step_b(arg1, t4, (uint32_t *)(uintptr_t)(out_eax)), 0u);
                         t6 = (*out_ecx);
                         t7 = (*out_edx);
@@ -158,8 +157,8 @@ E_10286691:
                             *out_ebx = ebx;
                             *out_ecx = ecx;
                             *out_edx = edx;
-                            xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
-                            sq_debug_printf(0x103b8294u, ecx, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+                            pnx_esp = pnx_sp0_src - 0xcu;
+                            sq_debug_printf(0x103b8294u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
                             t8 = (*out_ecx);
                             t9 = (*out_edx);
                             ecx = t8;
@@ -173,8 +172,8 @@ E_10286660:
                         *out_ebx = ebx;
                         *out_ecx = t1;
                         *out_edx = edx;
-                        xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-20)));
-                        sq_debug_printf(0x103b82d0u, ecx, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+                        pnx_esp = pnx_sp0_src - 0x14u;
+                        sq_debug_printf(0x103b82d0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
                         t2 = (*out_ecx);
                         t3 = (*out_edx);
                         ecx = t2;
@@ -204,8 +203,8 @@ E_102866e9:
     *out_ebx = ebx;
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-12)));
-    sq_debug_printf(0x103b8254u, ecx, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    pnx_esp = pnx_sp0_src - 0xcu;
+    sq_debug_printf(0x103b8254u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t20 = (*out_ecx);
     t21 = (*out_edx);
     ecx = t20;

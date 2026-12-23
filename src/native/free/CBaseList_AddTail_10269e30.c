@@ -5,14 +5,13 @@
 #include "CBaseList_AddHeadI_10269d20.h"
 #include "CBaseList_AddTailI_10269cb0.h"
 
-void CBaseList_AddTail(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax)
+void CBaseList_AddTail(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax)
 {
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -22,13 +21,13 @@ uint32_t eax;
     uint32_t t4;
     uint32_t t5;
     if (arg1 != 0u) goto L_10269e4b;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    (CBaseList_AddHeadI((unsigned char *)(uintptr_t)(uintptr_t)(self), arg2, eax, edx), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    (CBaseList_AddHeadI((unsigned char *)(uintptr_t)(uintptr_t)(self), arg2, eax, edx, (pnx_esp - 0x8u)), 0u);
     return;
 L_10269e4b: ;
     if (arg1 != xi_ld32(self + (4))) goto L_10269e61;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    (CBaseList_AddTailI(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), arg2, edx, in_esi, in_esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    pnx_esp = pnx_sp0_src - 0x8u;
+    (CBaseList_AddTailI(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), arg2, edx, in_esi, in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
     return;
 L_10269e61: ;
     if (xi_ld32(self + (20)) == 0u)
@@ -48,8 +47,8 @@ L_10269e61: ;
     edx = t1;
 L_10269e79: ;
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
-    t3 = Allocator_Generic(0xcu, (*out_eax), edx, &pnx_callee_edx);
+    pnx_esp = pnx_sp0_src - 0x8u;
+    t3 = Allocator_Generic(0xcu, (*out_eax), (pnx_esp - 0x10u), &pnx_callee_edx);
     if (t3 != 0u)
     {
         eax = t3;

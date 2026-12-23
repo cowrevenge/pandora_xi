@@ -5,13 +5,12 @@
 #include "XiLiftActor_do_dbg_draw_101714c0.h"
 #include "YmGetMem_FUi8MEM_MODEPc_wrapper_1002c8c0.h"
 
-void VCalibrate2_es_anmo_step_FUi8MEM_MODEPc_wrapper(uint32_t pnx_entry, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void VCalibrate2_es_anmo_step_FUi8MEM_MODEPc_wrapper(uint32_t pnx_entry, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
-    unsigned char pnx_frame[108];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 68;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x24u;
 uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
@@ -200,8 +199,8 @@ E_1017a9fb:
         t6 = esi * 0x1acu + 4u;
         *out_eax = esi * 0x6cu - esi;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-36)));
-        t7 = (YmGetMem_FUi8MEM_MODEPc_wrapper(t6, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x24u);
+        t7 = (YmGetMem_FUi8MEM_MODEPc_wrapper(t6, eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t8 = (*out_edx);
         if (t7 == 0u)
         {
@@ -229,7 +228,7 @@ L_1017aa2b: ;
 E_1017aa2b:
                 *out_eax = eax;
                 *out_edx = edx;
-                xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
+        pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x24u);
                 t9 = (VCalibrate2_es_anmo_step_FUi8MEM_MODEPc_wrapper_inner_step(XI_CAST(uint32_t *, ebx)), 0u);
                 t10 = (*out_edx);
                 if (esi != 1u)
@@ -330,8 +329,8 @@ E_1017aaf6:
                                 xi_st32(XI_PTR(unsigned char *, ebp) + (52), (uint32_t)(t19));
                                 t20 = xi_ld32(XI_PTR(unsigned char *, esi) + (32));
                                 xi_st32(XI_PTR(unsigned char *, ebp) + (56), (uint32_t)(t20));
-                                xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
-                                (XiLiftActor_do_dbg_draw(XI_CAST(unsigned char *, loc_14), ebx, ebx, edi, esi, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+                        pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x24u);
+                                (XiLiftActor_do_dbg_draw(XI_CAST(unsigned char *, loc_14), ebx, ebx, edi, esi, (pnx_esp - 0x8u), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
                                 eax = loc_8;
                                 edx = loc_14;
                             }

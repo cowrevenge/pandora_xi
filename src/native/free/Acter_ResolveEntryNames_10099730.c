@@ -4,16 +4,15 @@
 #include "Acter_ResolveEntryNames_shared_step_100935c0.h"
 #include "CTkItemData_GetItemDataMenber_1015b9e0.h"
 
-void Acter_ResolveEntryNames(unsigned char *self, uint32_t in_ebp, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void Acter_ResolveEntryNames(unsigned char *self, uint32_t in_ebp, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
@@ -54,8 +53,8 @@ L_10099735: ;
                     *out_eax = (uint16_t)eax;
                     *out_edx = edx;
                     t1 = (XI_GLOBAL(uint32_t, 0x10621808u));
-                    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-                    t2 = CTkItemData_GetItemDataMenber(0u, XI_CAST(unsigned char *, t1), (uint16_t)eax, eax, in_ebp, ebx, edi, edx, esi, in_ebp, edi, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+                    t2 = CTkItemData_GetItemDataMenber(0u, XI_CAST(unsigned char *, t1), (uint16_t)eax, eax, in_ebp, ebx, edi, edx, esi, in_ebp, edi, esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
                     t3 = (*out_ecx);
                     t4 = (*out_edx);
                     if (t2 == 0u)
@@ -72,8 +71,8 @@ L_10099735: ;
                         t7 = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, esi) + (78));
                         *out_ecx = t5;
                         *out_edx = t6;
-                        xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-                        (Acter_ResolveEntryNames_shared_step(edi, t7, t6, t5, 0x18u, 0u, 0u, ebx, edi, esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                        pnx_esp = pnx_sp0_src - 0xcu;
+                        (Acter_ResolveEntryNames_shared_step(edi, t7, t6, t5, 0x18u, 0u, 0u, ebx, edi, esi, (pnx_esp - 0x18u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                         t8 = (*out_ecx);
                         t9 = (*out_edx);
                         ecx = t8;

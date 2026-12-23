@@ -3,8 +3,9 @@
 #include "TextInputFiles_CloseTextInput_101c68a0.h"
 #include "XiTextInputContext_fn_101c60c0_101c60c0.h"
 
-void TextInputFiles_CloseTextInput(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void TextInputFiles_CloseTextInput(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
@@ -13,9 +14,9 @@ void TextInputFiles_CloseTextInput(uint32_t param_1, uint32_t *out_eax, uint32_t
     if ((int8_t)xi_ld8(XI_PTR(unsigned char *, param_1) + (8)) != '\0') {
         xi_st8(XI_PTR(unsigned char *, param_1) + (8), (uint8_t)(0));
         if ((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (4)) != 0) {
-          (XiTextInputContext_fn_101c60c0((*out_ecx), (*out_eax), &pnx_callee_edx), 0u);
+          (XiTextInputContext_fn_101c60c0((*out_ecx), (*out_eax), (pnx_esp - 0x4u), &pnx_callee_edx), 0u);
         }
-        pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (12))) + (0))) + (40))), 0x10u, 0u, 0u, 0u, 8u, 2u, 0u, 5u, 120u, 0u, 0u, 0u, 10u);
+        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (12))) + (0))) + (40))), 0x10u, 0u, 0u, 0u, 8u, 2u, 0u, 5u, 120u, 0u, 0u, 0u, 10u);
       }
       *out_eax = (uint32_t)(1); return;
 /* COW_LIFTED END */

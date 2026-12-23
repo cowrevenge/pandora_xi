@@ -7,14 +7,13 @@
 #include "YmScheduler_LoadAndExecute_10062e20.h"
 #include "YmSePlayBeep_10037c50.h"
 
-void YkMyroom_fn_101d52d0(struct YkMyroom *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void YkMyroom_fn_101d52d0(struct YkMyroom *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
@@ -57,7 +56,7 @@ L_101d52f3: ;
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t1 = (YkMyroom_fn_100a0080(eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
@@ -74,8 +73,8 @@ L_101d52f3: ;
         *out_eax = (uint16_t)eax;
         *out_edx = edx;
         t4 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + (uint16_t)eax * 4u))) + (160));
-        xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-        t5 = XiActorHandle_GetActor(XI_CAST(unsigned char *, 0x1047d600u), edx, 0u, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+        pnx_esp = pnx_sp0_src - 0xcu;
+        t5 = XiActorHandle_GetActor(XI_CAST(unsigned char *, 0x1047d600u), edx, 0u, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
         t6 = (*out_ecx);
         t7 = (*out_edx);
         if (t4 == 0u)
@@ -95,8 +94,8 @@ L_101d52f3: ;
                 *out_eax = eax;
                 *out_ecx = ecx;
                 *out_edx = edx;
-                xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-                t8 = (YmScheduler_LoadAndExecute(0x13aeu, 0x6e69616du, eax, edi, 0u, edx, &pnx_callee_eax), 0u);
+                pnx_esp = pnx_sp0_src - 0xcu;
+                t8 = (YmScheduler_LoadAndExecute(0x13aeu, 0x6e69616du, eax, edi, 0u, 0u, 0u, edi, edx, 0u, 0u, (pnx_esp - 0x18u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
                 t9 = (*out_ecx);
                 t10 = (*out_edx);
                 eax = t8;
@@ -114,20 +113,20 @@ L_101d52f3: ;
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = (edx & 0xffffff00u) | (uint8_t)arg2;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t11 = pnx_gcall(0x101a8030u, 0x0u, 0u, 0u, 0u, 3u, 0u, 1u, 0u);
+    pnx_esp = pnx_sp0_src - 0xcu;
+    t11 = pnx_gcall_at(pnx_esp, 0x101a8030u, 0x0u, 0u, 0u, 0u, 3u, 0u, 1u, 0u);
     t12 = (*out_ecx);
     t13 = (*out_edx);
     if ((uint8_t)t11 != 0u) goto L_101d5367;
     eax = t11;
     ecx = t12;
     edx = t13;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
+    pnx_esp = pnx_sp0_src - 0xcu;
     (TkMyroomJobKind_apply_job_change_reset_global_helper(), 0u);
     return;
 L_101d5362: ;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    (YmSePlayBeep(XI_CAST(unsigned char *, ecx), ecx, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    pnx_esp = pnx_sp0_src - 0x8u;
+    (YmSePlayBeep(XI_CAST(unsigned char *, ecx), edx, 0u, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
 L_101d5367: ;
     return;
 }

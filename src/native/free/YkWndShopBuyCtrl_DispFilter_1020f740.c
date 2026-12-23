@@ -8,14 +8,13 @@
 #include "YkWndGuildBuyCtrl_DispFilter_shared_step_a_1022b570.h"
 #include "YkWndGuildBuyCtrl_DispFilter_shared_step_b_102092b0.h"
 
-uint32_t YkWndShopBuyCtrl_DispFilter(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t YkWndShopBuyCtrl_DispFilter(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
@@ -50,8 +49,8 @@ uint32_t eax;
     }
     t1 = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, arg1) + (0)));
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t2 = CTkEquip_IsEquipmentNo(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x105781a8u))), t1, eax, 0u, edi, edx, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t2 = CTkEquip_IsEquipmentNo(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x105781a8u))), t1, eax, 0u, edi, edx, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t3 = (*out_edx);
     if ((uint8_t)t2 == 0u)
     {
@@ -63,8 +62,8 @@ uint32_t eax;
     return 0x80509050u;
 L_1020f777: ;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t4 = CTkEquip_CanEquipment(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x105781a8u))), arg2, 0u, edx, arg2, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    pnx_esp = pnx_sp0_src - 0x8u;
+    t4 = CTkEquip_CanEquipment(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x105781a8u))), arg2, 0u, edx, (pnx_esp - 0x8u), arg2, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t5 = (*out_edx);
     if ((uint8_t)t4 == 0u)
     {
@@ -93,7 +92,7 @@ L_1020f791: ;
     edi = (in_edi & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg2) + (5464))) + (0));
     if (eax != 1u) goto L_1020f84d;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    pnx_esp = pnx_sp0_src - 0x8u;
     t6 = (MenuPanels_do_known_abilities_bits_get(ecx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t7 = (*out_edx);
     if ((uint8_t)t6 == 0u)
@@ -107,7 +106,7 @@ L_1020f791: ;
 L_1020f7e3: ;
     t8 = xi_ld32(XI_PTR(unsigned char *, arg2) + (5320));
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    pnx_esp = pnx_sp0_src - 0x8u;
     t9 = (YkWndGuildBuyCtrl_DispFilter_shared_step(XI_CAST(unsigned char *, ecx), t8, edi, 1u, (*out_eax), t8, (uint32_t *)(uintptr_t)(out_eax)), 0u);
     t10 = (*out_ecx);
     t11 = (*out_edx);
@@ -123,7 +122,7 @@ L_1020f7e3: ;
 L_1020f803: ;
     t12 = xi_ld32(XI_PTR(unsigned char *, arg2) + (5320));
     *out_eax = t12;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    pnx_esp = pnx_sp0_src - 0x8u;
     t13 = (YkWndGuildBuyCtrl_DispFilter_shared_step_a(XI_CAST(unsigned char *, (*out_ecx)), t12, edi, 1u, (*out_eax), edx, (uint32_t *)(uintptr_t)(out_eax)), 0u);
     t14 = (*out_edx);
     if ((uint8_t)t13 == 0u)
@@ -139,8 +138,8 @@ L_1020f823: ;
     eax = xi_ld32(XI_PTR(unsigned char *, arg2) + (5460));
     if (xi_ld8(XI_PTR(unsigned char *, eax) + (0)) != 3u) goto L_1020f84d;
     t15 = (eax & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg2) + (5464))) + (0));
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t16 = YkWndGuildBuyCtrl_DispFilter_shared_step_b(t15, 0u, 0u, 0u, 0u, 0u, t15, (uint32_t *)(uintptr_t)(out_eax));
+    pnx_esp = pnx_sp0_src - 0x8u;
+    t16 = YkWndGuildBuyCtrl_DispFilter_shared_step_b(t15, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), t15, (uint32_t *)(uintptr_t)(out_eax));
     t17 = (*out_edx);
     if ((uint8_t)t16 != 0u)
     {

@@ -13,7 +13,7 @@ const uint32_t cond = xi_ld32(self + (8));
     {
         const uint32_t arg = xi_ld32(self + (4));
 
-        operator_delete(arg, 0u);
+        operator_delete(arg, in_eax);
 
         /* Original: pop ecx after the call. */
         *out_ecx = arg;

@@ -6,7 +6,7 @@
 uint32_t SaveTextureToFile_eh_unwind_2(uint32_t in_eax, uint32_t in_ebp)
 {
 uint32_t arg = xi_ld32(XI_PTR(unsigned char *, in_ebp) + (-52));
-    operator_delete(arg, 0u);
+    operator_delete(arg, in_eax);
     return in_eax;
     return 0u;
 }

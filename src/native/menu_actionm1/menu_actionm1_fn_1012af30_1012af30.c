@@ -18,11 +18,10 @@
 #include "player_actor_get_ground_flags_101cc4c0.h"
 #include "zone_map_get_ground_kind_under_target_10177750.h"
 
-uint32_t menu_actionm1_fn_1012af30(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t menu_actionm1_fn_1012af30(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[80];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 40;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x8u;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -174,7 +173,7 @@ E_1012af42:
 E_1012af45:
     *out_eax = eax;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     t1 = (CTkInputCtrl_fn_101598b0(XI_CAST(uint32_t *, ecx), (uint32_t *)(uintptr_t)(out_eax)), 0u);
     t2 = (*out_edx);
     if (xi_ld8(XI_PTR(unsigned char *, arg2) + (0)) - 3u > 0x18u)
@@ -227,8 +226,8 @@ E_1012af83:
 E_1012af8b:
     *out_eax = arg1;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t47 = fishing_target_water_ahead(eax, ecx, eax);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+    t47 = fishing_target_water_ahead(eax, ecx, eax, (pnx_esp - 0x4u));
     t48 = (*out_edx);
     if ((uint8_t)t47 == 0u)
     {
@@ -241,7 +240,7 @@ E_1012af8b:
 E_1012af94:
         t49 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (246608));
         *out_edx = t49;
-        xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
         t50 = (YkCommon_IsNotD3(t49, (uint32_t *)(uintptr_t)(out_eax)), 0u);
         t51 = (*out_edx);
         if ((uint8_t)t50 == 0u)
@@ -260,7 +259,7 @@ E_1012afad:
 L_1012afc1: ;
 E_1012afc1:
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     t52 = (XiActor_CXiActor_IsFlag1d0Clear(XI_CAST(uint32_t *, esi), (uint32_t *)(uintptr_t)(out_eax)), 0u);
     if ((uint8_t)t52 == 0u)
     {
@@ -308,7 +307,7 @@ E_1012aff0:
     return (eax & 0xffffff00u) | 1u;
 L_1012aff7: ;
 E_1012aff7:
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     t46 = gcConfGmLevelGet(0u, 0u, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     if ((uint8_t)t46 == 0u)
     {
@@ -339,8 +338,8 @@ E_1012b033:
     return (eax & 0xffffff00u) | 1u;
 L_1012b03d: ;
 E_1012b03d:
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t44 = YkWndSearchMain_fn_10201f00(XI_CAST(struct YkWndSearchMain *, ecx), eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+    t44 = YkWndSearchMain_fn_10201f00(XI_CAST(struct YkWndSearchMain *, ecx), eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     if ((uint8_t)t44 == 0u)
     {
         eax = t44;
@@ -376,8 +375,8 @@ L_1012b08d: ;
 E_1012b08d:
     if (esi == 0u) goto L_1012b262;
 E_1012b095:
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t43 = (menu_raid2_fn_101cc550(eax, (*out_ecx), (*out_edx)), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+    t43 = (menu_raid2_fn_101cc550(eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     if (esi != t43)
     {
         eax = t43;
@@ -393,7 +392,7 @@ E_1012b0af:
 L_1012b0b6: ;
 E_1012b0b6:
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     t40 = gcConfGmLevelGet(1u, 0u, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t41 = (*out_edx);
     if ((uint8_t)t40 == 0u)
@@ -410,7 +409,7 @@ E_1012b0c6:
 L_1012b0cd: ;
 E_1012b0cd:
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     t42 = (CTkLoot_HaveData((uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     if ((uint8_t)t42 != 0u)
     {
@@ -425,7 +424,7 @@ E_1012b0e0:
 L_1012b0e5: ;
 E_1012b0e5:
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     t23 = menu_fulllog_fn_101cc4f0();
     t24 = (*out_edx);
     if (t23 == 0u)
@@ -440,7 +439,7 @@ E_1012b0f0:
     t25 = xi_ld32(XI_PTR(unsigned char *, esi) + (368));
     *out_eax = t25;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     t26 = CalcMove_fn_100956a0(XI_CAST(struct CalcMove *, esi), t25);
     t27 = (*out_edx);
     if ((uint8_t)t26 == 0u)
@@ -460,7 +459,7 @@ E_1012b109:
     *out_ecx = t28;
     *out_edx = edx;
     t29 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     t30 = (NetCellFont_IsId50To99Or88Or89(t28, eax, (uint32_t *)(uintptr_t)(out_eax)), 0u);
     t31 = (*out_ecx);
     t32 = (*out_edx);
@@ -478,8 +477,8 @@ E_1012b121:
 E_1012b125:
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t33 = (XiAtelBuff_XiAtelBuff_can_dig(esi, eax, esi, edx, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+    t33 = (XiAtelBuff_XiAtelBuff_can_dig(esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t34 = (*out_ecx);
     t35 = (*out_edx);
     if ((uint8_t)t33 != 0u)
@@ -512,8 +511,8 @@ L_1012b150: ;
 E_1012b150:
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t36 = player_actor_get_ground_flags(eax, (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+    t36 = player_actor_get_ground_flags(eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx));
     t37 = (*out_ecx);
     t38 = (*out_edx);
     if ((uint8_t)t36 == 1u)
@@ -526,8 +525,8 @@ E_1012b150:
     edx = t38;
 E_1012b15d:
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t39 = zone_map_get_ground_kind_under_target(eax, eax, esi, (uint32_t *)(uintptr_t)(out_ecx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+    t39 = zone_map_get_ground_kind_under_target(eax, eax, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx));
     *out_esi = in_esi;
     *out_edi = in_edi;
     return t39;
@@ -535,7 +534,7 @@ L_1012b167: ;
 E_1012b167:
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     t15 = gcConfGmLevelGet(0u, 0u, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t16 = (*out_ecx);
     t17 = (*out_edx);
@@ -556,8 +555,8 @@ E_1012b17e:
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t18 = fishing_target_water_ahead(eax, ecx, eax);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+    t18 = fishing_target_water_ahead(eax, ecx, eax, (pnx_esp - 0x4u));
     t19 = (*out_ecx);
     t20 = (*out_edx);
     if ((uint8_t)t18 == 0u) goto L_1012b1ad;
@@ -568,7 +567,7 @@ E_1012b187:
     eax = (XI_GLOBAL(uint32_t, 0x104dfd98u));
 E_1012b190:
     t21 = xi_ld32(XI_PTR(unsigned char *, eax) + (246608));
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     t22 = (YkCommon_IsNotD3(t21, (uint32_t *)(uintptr_t)(out_eax)), 0u);
     if ((uint8_t)t22 == 0u) goto L_1012b1ad;
 E_1012b1a3:
@@ -584,7 +583,7 @@ L_1012b1b4: ;
 E_1012b1b4:
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     t10 = gcConfGmLevelGet(1u, 1u, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t11 = (*out_ecx);
     t12 = (*out_edx);
@@ -603,7 +602,7 @@ E_1012b1c4:
 L_1012b1c9: ;
 E_1012b1c9:
     *out_ecx = ecx;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     t13 = menu_fulllog_fn_101cc4f0();
     t14 = (*out_ecx);
     if (t13 == 0u)
@@ -628,7 +627,7 @@ E_1012b1f8:
     return (eax & 0xffffff00u) | 1u;
 L_1012b202: ;
 E_1012b202:
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     t9 = gcConfGmLevelGet(1u, 1u, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     if ((uint8_t)t9 != 0u)
     {
@@ -650,19 +649,19 @@ E_1012b21b:
     ecx = (XI_GLOBAL(uint32_t, 0x1057876cu));
 E_1012b225:
     *out_eax = 0u;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t4 = menu_actionm1_fn_1012aed0(0u, edx, (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+    t4 = menu_actionm1_fn_1012aed0(0u, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
     *out_esi = in_esi;
     *out_edi = in_edi;
     return t4;
 L_1012b235: ;
 E_1012b235:
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     t5 = CKaTarget_GetTargetActor(XI_CAST(unsigned char *, ecx), (*out_edx), (uint32_t *)(uintptr_t)(out_edx));
     t6 = (*out_ecx);
     t7 = (*out_edx);
-    t8 = menu_actionm1_fn_1012aed0(t5, edx, (uint32_t *)(uintptr_t)(out_edx));
+    t8 = menu_actionm1_fn_1012aed0(t5, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
     *out_esi = in_esi;
     *out_edi = in_edi;
     return t8;

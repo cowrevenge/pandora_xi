@@ -7,7 +7,7 @@ uint32_t CD3DXCodec_Create_eh_unwind_24(uint32_t *ebp, uint32_t eax, uint32_t ed
 {
     uint32_t param = 0u;
 param = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(ebp) + 8u))));
-    operator_delete(param, 0u);
+    operator_delete(param, in_eax);
     /* The original leaves eax and edx as modified by the callee (or unchanged if it didn't touch them). */
     *out_edx = (*out_edx); /* preserve whatever the callee left in edx */
     return in_eax;   /* preserve whatever the callee left in eax */

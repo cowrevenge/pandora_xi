@@ -4,12 +4,11 @@
 #include "KaListBox_OnKeyDown_10222150.h"
 #include "KaMenuBuff_CancelMagic_10227eb0.h"
 
-void KaMenuBuff_OnKeyDown(unsigned char *self, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_edx)
+void KaMenuBuff_OnKeyDown(unsigned char *self, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t edx;
     uint32_t t1;
@@ -30,9 +29,9 @@ uint32_t eax;
     t1 = arg_0x8;
     arg_0x4 = (uint32_t)(edx);
     arg_0x8 = (uint32_t)(t1);
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_edx = edx;
-    KaListBox_OnKeyDown((unsigned char *)(uintptr_t)(uintptr_t)(self), arg_0x4, arg_0x8, edx, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)); return;
+    KaListBox_OnKeyDown((unsigned char *)(uintptr_t)(uintptr_t)(self), arg_0x4, arg_0x8, edx, pnx_esp, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)); return;
 L_10227ad0: ;
     if (xi_ld32(self + (64)) == 0u)
     {
@@ -44,8 +43,8 @@ L_10227ad0: ;
         if ((int32_t)xi_ld32(self + (48)) < (int32_t)eax)
         {
             *out_eax = eax;
-            xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t2 = (uint32_t)(uintptr_t)((KaMenuBuff_CancelMagic((uint32_t)(uintptr_t)(self), eax, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+        pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t2 = (uint32_t)(uintptr_t)((KaMenuBuff_CancelMagic((uint32_t)(uintptr_t)(self), eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u));
             t3 = (*out_edx);
             eax = t2;
             edx = t3;

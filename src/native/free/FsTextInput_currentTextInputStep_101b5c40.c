@@ -10,7 +10,7 @@ uint32_t FsTextInput_currentTextInputStep(uint32_t eax, uint32_t edx, uint32_t i
 uint8_t al;
 
     /* call 0x101b6e90 (cdecl, caller pops) */
-    (FsTextInput_get_wordCompletionOn((uint32_t *)(uintptr_t)(0u), eax, &pnx_callee_eax), 0u);
+    (FsTextInput_get_wordCompletionOn((uint32_t *)(uintptr_t)(0u), &pnx_callee_eax), 0u);
     eax = in_eax;
 
     /* dec al */

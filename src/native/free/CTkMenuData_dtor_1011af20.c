@@ -6,11 +6,10 @@
 #include "CTkObject_dtor_10126330.h"
 #include "operator_delete_10311bf0.h"
 
-void CTkMenuData_dtor(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void CTkMenuData_dtor(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
@@ -37,7 +36,7 @@ uint32_t eax;
         esi = xi_ld32(self + (8));
         *out_eax = in_eax;
         *out_edx = in_edx;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         t1 = (CTkMenuData_free_buffer(esi, eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t2 = (*out_ecx);
         t3 = (*out_edx);
@@ -69,7 +68,7 @@ uint32_t eax;
 L_1011af5b: ;
             *out_eax = eax;
             *out_edx = edx;
-            xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
+            pnx_esp = pnx_sp0_src - 0xcu;
             t5 = (CTkMenuData_dtor_shared_step(esi - 0x14u, eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t6 = (*out_ecx);
             t7 = (*out_edx);
@@ -85,7 +84,7 @@ L_1011af5b: ;
             ecx = t6;
             edx = t7;
         }
-        xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+        pnx_esp = pnx_sp0_src - 0x10u;
         operator_delete(ebp, (*out_eax));
         t8 = (*out_ecx);
         t9 = (*out_edx);
@@ -101,14 +100,14 @@ L_1011af5b: ;
     {
         eax = xi_ld32(self + (12));
         *out_eax = eax;
-        xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
+        pnx_esp = pnx_sp0_src - 0x10u;
         t10 = operator_delete(eax, (*out_eax));
         t11 = (*out_edx);
         xi_st32(self + (12), (uint32_t)(0u));
         eax = t10;
         edx = t11;
     }
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (0)));
+    pnx_esp = pnx_sp0_src - 0xcu;
     *out_edx = edx;
     CTkObject_dtor(); return;
     return;

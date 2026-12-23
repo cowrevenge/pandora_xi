@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t CMoResource_copy_type_from(unsigned char *self, uint32_t arg, uint32_t edx, uint32_t in_edx, uint32_t *out_edx);
+uint32_t CMoResource_copy_type_from(unsigned char *self, uint32_t arg, uint32_t edx, uint32_t *out_edx);

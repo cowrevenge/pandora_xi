@@ -3,12 +3,11 @@
 #include "script_value_to_int_10069970.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
-uint32_t script_value_to_int(unsigned char *self, uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uint32_t script_value_to_int(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t t1;
     if (xi_ld32(self + (4)) > 3u) goto L_10069989;
@@ -24,7 +23,7 @@ uint32_t eax;
 L_1006997f: ;
     return xi_ld32(self + (0));
 L_10069982: ;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     xi_fpush(pnx_st, pnx_top, (double)xi_ldf32(self + (0)));
     return free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
 L_10069989: ;

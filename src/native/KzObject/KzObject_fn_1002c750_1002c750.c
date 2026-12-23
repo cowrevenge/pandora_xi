@@ -4,13 +4,12 @@
 #include "KzObject_KzObject_set_parts_flag_off_1002b470.h"
 #include "XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack_1002b5a0.h"
 
-uint32_t KzObject_fn_1002c750(uint32_t in_ecx, uint32_t arg_0x4, uint32_t *out_ecx)
+uint32_t KzObject_fn_1002c750(uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_ecx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
 
@@ -18,7 +17,7 @@ uint32_t eax;
      * The original call leaves ecx unchanged, so pass the incoming ecx as self.
      * The callee ends in a bare ret, so the caller pops (thiscall_cdecl).
      */
-    eax = (XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack(in_ecx, &pnx_callee_eax), 0u);
+    eax = (XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack((*out_ecx), &pnx_callee_eax), 0u);
 
     /* 1002c755: mov ecx, dword ptr [eax] */
     ecx = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
@@ -34,7 +33,7 @@ uint32_t eax;
          * set to [eax], as the original does before the jmp.
          */
         *out_ecx = ecx;
-        return KzObject_KzObject_set_parts_flag_off(XI_CAST(struct KzObject *, arg_0x4), arg_0x4, 0u, 0u, &pnx_callee_edx);
+        return KzObject_KzObject_set_parts_flag_off(XI_CAST(struct KzObject *, arg_0x4), arg_0x4, 0u, (pnx_esp - 0x8u), &pnx_callee_edx);
     }
 
     /* 1002c75b: xor al, al */

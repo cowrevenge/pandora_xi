@@ -7,7 +7,7 @@ uint32_t CD3DXBlt_BltNone_eh_unwind_1(uint32_t *ebp, uint32_t ecx, uint32_t in_e
 {
     uint32_t arg = 0u;
 arg = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(ebp) + 20u))));
-    operator_delete(arg, 0u);
+    operator_delete(arg, in_eax);
     /* pop ecx: the value popped is the return address pushed by the call */
     *out_ecx = 0x103281D3u + XI_RD;
     return in_eax;

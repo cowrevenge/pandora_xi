@@ -7,6 +7,7 @@
 void XiEvent_find_group_member_index(uint32_t param_1, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
@@ -14,7 +15,7 @@ void XiEvent_find_group_member_index(uint32_t param_1, uint32_t in_esi, uint32_t
     int iVar1;
     int iVar2;
     iVar2 = 0;
-      iVar1 = YkWndPartyLeader1_fn_100e8b80(in_esi, (*out_edx), in_esi, &pnx_callee_edx);
+      iVar1 = YkWndPartyLeader1_fn_100e8b80(in_esi, in_esi, &pnx_callee_ecx, &pnx_callee_edx);
       if (iVar1 != 0) {
         while (((uint32_t)xi_ld16(XI_PTR(unsigned char *, iVar1) + (46)) != xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (246608)) ||
                (iVar2 != param_1))) {

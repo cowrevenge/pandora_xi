@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void YkMyroom_fn_101d37e0(struct YkMyroom *self, uint32_t arg1, uint32_t in_edx, uint32_t arg_0x8, uint32_t *out_edx);
+void YkMyroom_fn_101d37e0(struct YkMyroom *self, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t *out_edx);

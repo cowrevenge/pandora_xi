@@ -4,8 +4,9 @@
 #include "CXiSchStatus_Destructor_1018c620.h"
 #include "operator_delete_10311bf0.h"
 
-void CXiSchStatus_Release(uint32_t param_1, uint32_t in_eax, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
+void CXiSchStatus_Release(uint32_t param_1, uint32_t in_eax, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -15,7 +16,7 @@ void CXiSchStatus_Release(uint32_t param_1, uint32_t in_eax, uint32_t in_esi, ui
 
     xi_st16(XI_PTR(unsigned char *, param_1) + (0), (uint16_t)(xi_ld16(XI_PTR(unsigned char *, param_1) + (0)) + -1));
       if (xi_ld16(XI_PTR(unsigned char *, param_1) + (0)) == 0) {
-        (CXiSchStatus_Destructor(XI_CAST(unsigned char *, param_1), in_eax, (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        (CXiSchStatus_Destructor(XI_CAST(unsigned char *, param_1), in_eax, (*out_edx), (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
         operator_delete(in_esi, in_eax);
       }
       return;

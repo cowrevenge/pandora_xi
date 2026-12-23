@@ -8,13 +8,12 @@
 #include "XiTextInputManager_textInputManagerOn_101c6870.h"
 #include "chat_text_truncate_display_1018fcd0.h"
 
-void menu_itemctrl_fn_101dd0b0(struct menu_itemctrl *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
+void menu_itemctrl_fn_101dd0b0(struct menu_itemctrl *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
-    unsigned char pnx_frame[128];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 88;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x38u;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
@@ -57,15 +56,15 @@ uint32_t eax;
         else
         {
             xi_st32(pnx_sp0 + (-24), (uint32_t)(in_edi));
-            xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))));
-            xi_st32(pnx_sp0 + (-60), xi_ld32(pnx_sp0 + (-24)));
-            (CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, (self->field_0x8)), (uint32_t)(uintptr_t)(pnx_sp0 + (-8)), edi, (*out_edx), 0u, (uint32_t)(uintptr_t)(pnx_sp0 + (-8)), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x3cu);
+            (CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, (self->field_0x8)), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), in_esi, (pnx_esp - 0x8u), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t1 = arg1 * 0x29u + (uint32_t)(uintptr_t)(self) + (uint32_t)(int8_t)(uintptr_t)(self->field_0x16) * 0x7bu + 0x1au;
             xi_st32(pnx_sp0 + (-28), (uint32_t)(t1));
             *out_edx = arg1 * 5u + (uint32_t)(int8_t)(uintptr_t)(self->field_0x16) * 0xfu;
             t2 = (self->field_0x16);
             t3 = xi_ld32(pnx_sp0 + (-6));
-            chat_text_truncate_display(t1, edx, t1, (uint32_t *)(uintptr_t)(out_edx));
+            chat_text_truncate_display(t1, edx, (pnx_esp - 0x8u), t1, (uint32_t *)(uintptr_t)(out_edx));
             t4 = (*out_ecx);
             t5 = (*out_edx);
             if (((uint32_t)(uintptr_t)self->field_0x378) != 0u)
@@ -81,8 +80,8 @@ uint32_t eax;
                 edi = arg1 * 0x10u + t3;
                 xi_st32(pnx_sp0 + (-28), (uint32_t)(0x6b4u));
                 *out_eax = eax;
-                xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-16)));
-                t6 = Allocator_Generic(0x6b4u, (*out_eax), edx, (uint32_t *)(uintptr_t)(out_edx));
+                pnx_esp = pnx_sp0_src - 0x18u;
+                t6 = Allocator_Generic(0x6b4u, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
                 t7 = (*out_edx);
                 if (t6 == 0u)
                 {
@@ -106,8 +105,8 @@ uint32_t eax;
                     *out_eax = eax;
                     *out_edx = arg1 + (uint32_t)(uintptr_t)(self) + (uint32_t)(int8_t)(uintptr_t)(self->field_0x16) * 3u;
                     t11 = (self->field_0x16);
-                    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-24)));
-                    t12 = XiTextInputContext_ctor(XI_CAST(unsigned char *, eax), 9u, 0x28u, (uint32_t)(uintptr_t)(self), 0x101dd080u, t10, t9, 0xfu, t8, 0u, eax, (uint32_t *)(uintptr_t)(out_eax));
+                    pnx_esp = pnx_sp0_src - 0x10u;
+                    t12 = XiTextInputContext_ctor(XI_CAST(unsigned char *, eax), 9u, 0x28u, (uint32_t)(uintptr_t)(self), 0x101dd080u, t10, t9, 0xfu, t8, 0u, (pnx_esp - 0x24u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
                     t13 = (*out_edx);
                     eax = t12;
                     edx = t13;
@@ -115,11 +114,11 @@ uint32_t eax;
                 self->field_0x378 = (void *)(uintptr_t)(eax);
 ;
             }
-            xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-            t14 = (TextInputFiles_CloseTextInput((XI_GLOBAL(uint32_t, 0x10662da0u)), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            pnx_esp = pnx_sp0_src - 0x18u;
+            t14 = (TextInputFiles_CloseTextInput((XI_GLOBAL(uint32_t, 0x10662da0u)), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t15 = ((uint32_t)(uintptr_t)self->field_0x378);
             xi_st32(pnx_sp0 + (-28), (uint32_t)(t15));
-            (XiTextInputManager_textInputManagerOn((XI_GLOBAL(uint32_t, 0x10662da0u)), t15, edi, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            (XiTextInputManager_textInputManagerOn((XI_GLOBAL(uint32_t, 0x10662da0u)), t15, edi, in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t16 = (self->field_0x8);
             self->field_0x14 = (uint8_t)((uint8_t)arg1);
 ;

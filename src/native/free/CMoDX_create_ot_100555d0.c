@@ -6,8 +6,9 @@
 #include "OtLink_Init_10055300.h"
 #include "YmTask_fn_10074cc0_10074cc0.h"
 
-void CMoDX_create_ot(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void CMoDX_create_ot(uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
@@ -16,7 +17,7 @@ void CMoDX_create_ot(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    iVar1 = Mem_AllocDefault(24u, (*out_edx), (*out_edx), &pnx_callee_edx);
+    iVar1 = Mem_AllocDefault(24u, (*out_edx), (pnx_esp - 0x8u), &pnx_callee_edx);
       if (iVar1 == 0) {
         XI_GLOBAL(uint32_t, 0x1047bc94u) = (uint32_t)(0);
 ;
@@ -25,8 +26,8 @@ void CMoDX_create_ot(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
         XI_GLOBAL(uint32_t, 0x1047bc94u) = (uint32_t)((CMoOT_ctor((*out_ecx), &pnx_callee_eax, &pnx_callee_edx), 0u));
 ;
       }
-      (OtLink_Init(XI_CAST(unsigned char *, (*out_ecx)), 512u, 0u, 1140850688u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
-      (YmTask_fn_10074cc0(XI_CAST(struct YmTask *, (*out_ecx)), 268785184u, 12u, 12u, &pnx_callee_edx), 0u);
+      (OtLink_Init(XI_CAST(unsigned char *, (*out_ecx)), 512u, 0u, 1140850688u, 1140850688u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
+      (YmTask_fn_10074cc0(XI_CAST(struct YmTask *, (*out_ecx)), 268785184u, 12u, 268785184u, 12u, &pnx_callee_edx), 0u);
       return;
 /* COW_LIFTED END */
 }

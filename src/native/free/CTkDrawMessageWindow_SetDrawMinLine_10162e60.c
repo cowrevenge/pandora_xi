@@ -3,11 +3,10 @@
 #include "CTkDrawMessageWindow_SetDrawMinLine_10162e60.h"
 #include "CTkDrawMessageWindow_recalcStringNeckTime_toMAX_10162ef0.h"
 
-void CTkDrawMessageWindow_SetDrawMinLine(unsigned char *self, uint32_t arg1, uint32_t in_eax)
+void CTkDrawMessageWindow_SetDrawMinLine(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t pnx_sp0_src)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t t1;
     if (xi_ld8(self + (88)) == 0u)
@@ -17,13 +16,13 @@ uint32_t eax;
     }
     eax = (in_eax & 0xffffff00u) | xi_ld8(self + (88));
     xi_st16(self + (80), (uint16_t)((uint16_t)arg1));
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     (CTkDrawMessageWindow_recalcStringNeckTime_toMAX((unsigned char *)(uintptr_t)(uintptr_t)(self)), 0u);
     return;
 L_10162e78: ;
     t1 = xi_ld16(self + (78));
     xi_st16(self + (80), (uint16_t)((uint16_t)t1));
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     (CTkDrawMessageWindow_recalcStringNeckTime_toMAX((unsigned char *)(uintptr_t)(uintptr_t)(self)), 0u);
     return;
 }

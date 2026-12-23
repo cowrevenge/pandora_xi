@@ -4,8 +4,9 @@
 #include "XiSkeletonActor_XiSkeletonActor_Create_100d4330.h"
 #include "XiSkeletonActor_XiSkeletonActor_ctor_full_100d7240.h"
 
-void XiChocoboActor2_ctor(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
+void XiChocoboActor2_ctor(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -16,7 +17,7 @@ void XiChocoboActor2_ctor(uint32_t param_1, uint32_t param_2, uint32_t param_3, 
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     char cVar1;
-    XiSkeletonActor_XiSkeletonActor_ctor_full(XI_CAST(struct XiSkeletonActor *, param_1), param_2, param_3, param_4, 0u, in_ebp, in_ebx, in_edi, in_esi, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    XiSkeletonActor_XiSkeletonActor_ctor_full(XI_CAST(struct XiSkeletonActor *, param_1), param_2, param_3, param_4, 0u, 0u, in_ebx, in_edi, in_esi, 0u, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x1032d710u));
       if (param_5 == (uint32_t)0x0) {
         param_5 = (uint32_t)(param_3 + 0x250);
@@ -62,7 +63,7 @@ void XiChocoboActor2_ctor(uint32_t param_1, uint32_t param_2, uint32_t param_3, 
         xi_st16(XI_PTR(unsigned char *, param_1) + (2594), (uint16_t)((int16_t)xi_ld16(XI_PTR(unsigned char *, param_5) + (18))));
         xi_st8(XI_PTR(unsigned char *, param_1) + (2575), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, param_1) + (2575)) | 1));
       }
-      XiSkeletonActor_XiSkeletonActor_Create(0u, XI_CAST(struct XiSkeletonActor *, 0u), param_1, 0xffffffff, in_ebp, in_ebx, in_ecx, in_edi, (*out_edx), in_esi, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+      XiSkeletonActor_XiSkeletonActor_Create(0u, XI_CAST(struct XiSkeletonActor *, 0u), param_1, 0xffffffff, in_ebx, in_edi, in_esi, in_fswx, in_ebx, in_edi, in_esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */
 }

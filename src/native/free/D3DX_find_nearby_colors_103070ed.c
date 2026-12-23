@@ -2,11 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "D3DX_find_nearby_colors_103070ed.h"
 
-void D3DX_find_nearby_colors(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi)
+void D3DX_find_nearby_colors(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src)
 {
-    unsigned char pnx_frame[1148];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 1108;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 uint32_t eax;
     uint32_t ecx;
     uint32_t esi;
@@ -107,7 +105,7 @@ L_103071c6: ;
 L_10307269: ;
         eax = eax - (arg2 + 0x18u);
 L_10307215: ;
-        xi_st32(XI_PTR(unsigned char *, loc_8 * 4u + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1068))), (uint32_t)(esi));
+        xi_st32(XI_PTR(unsigned char *, loc_8 * 4u + (uint32_t)(pnx_sp0_src + (uint32_t)(-1068))), (uint32_t)(esi));
         if ((int32_t)(ecx + eax * eax) >= (int32_t)loc_c)
         {
             eax = loc_8;
@@ -130,7 +128,7 @@ L_10307215: ;
     eax = 0u;
     ecx = 0u;
 L_10307249: ;
-    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, ecx * 4u + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1068)))) <= (int32_t)loc_c)
+    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, ecx * 4u + (uint32_t)(pnx_sp0_src + (uint32_t)(-1068)))) <= (int32_t)loc_c)
     {
         xi_st8(XI_PTR(unsigned char *, arg3 + (uint32_t)(uintptr_t)(eax)), (uint8_t)((uint8_t)ecx));
         eax = eax + 1u;

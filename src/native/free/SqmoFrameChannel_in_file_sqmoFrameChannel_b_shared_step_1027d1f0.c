@@ -5,13 +5,12 @@
 #include "game_in_file_sqmoMixerMotion_b_shared_step_a_1027d0d0.h"
 #include "game_in_file_sqmoMixerMotion_b_shared_step_b_1027d0a0.h"
 
-void SqmoFrameChannel_in_file_sqmoFrameChannel_b_shared_step(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, float arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void SqmoFrameChannel_in_file_sqmoFrameChannel_b_shared_step(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, float arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[188];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 148;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x74u;
 double d6;
     uint32_t eax;
     uint32_t edx;
@@ -52,30 +51,30 @@ L_1027d231: ;
 L_1027d23f: ;
     xi_st32(pnx_sp0 + (-68), (uint32_t)(esi));
     xi_st32(pnx_sp0 + (-72), (uint32_t)(arg2));
-    xi_st32(pnx_sp0 + (-76), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))));
+    xi_st32(pnx_sp0 + (-76), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-32))));
     *out_eax = eax;
-    *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32));
-    xi_st32(pnx_sp0 + (-120), xi_ld32(pnx_sp0 + (-64)));
-    t1 = (game_in_file_sqmoMixerMotion_b_shared_step_a(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))), arg2, esi), 0u);
+    *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-32));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x78u);
+    t1 = (game_in_file_sqmoMixerMotion_b_shared_step_a(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-32))), arg2, esi), 0u);
     t2 = (*out_ecx);
     xi_st32(pnx_sp0 + (-80), (uint32_t)(esi));
     xi_st32(pnx_sp0 + (-84), (uint32_t)(arg3));
-    xi_st32(pnx_sp0 + (-88), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48))));
-    xi_st32(pnx_sp0 + (64), xi_ld32(pnx_sp0 + (-76)));
-    (game_in_file_sqmoMixerMotion_b_shared_step_a(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48))), arg3, esi), 0u);
+    xi_st32(pnx_sp0 + (-88), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-48))));
+    pnx_esp = pnx_sp0_src - 0x40u;
+    (game_in_file_sqmoMixerMotion_b_shared_step_a(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-48))), arg3, esi), 0u);
     xi_st32(pnx_sp0 + (-92), (uint32_t)(arg4));
-    xi_st32(pnx_sp0 + (-96), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48))));
-    xi_st32(pnx_sp0 + (-100), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))));
-    xi_st32(pnx_sp0 + (-104), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
-    *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32));
-    t3 = (SceneCamera_do__CIacos(0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48)), arg4, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48)), arg3, xi_ld32(pnx_sp0 + (-80)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48)), arg4, pnx_st, pnx_top, 0u, &pnx_callee_edi, &pnx_callee_esi), 0u);
+    xi_st32(pnx_sp0 + (-96), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-48))));
+    xi_st32(pnx_sp0 + (-100), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-32))));
+    xi_st32(pnx_sp0 + (-104), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
+    *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-32));
+    t3 = (SceneCamera_do__CIacos(0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(-32)), (uint32_t)(pnx_sp0_src + (uint32_t)(-48)), arg4, (uint32_t)(pnx_sp0_src + (uint32_t)(-48)), arg3, xi_ld32(pnx_sp0 + (-80)), (pnx_esp - 0x20u), (uint32_t)(pnx_sp0_src + (uint32_t)(-32)), (uint32_t)(pnx_sp0_src + (uint32_t)(-48)), arg4, pnx_st, pnx_top, 0u, &pnx_callee_edi, &pnx_callee_esi), 0u);
     t4 = (*out_edx);
     xi_st32(pnx_sp0 + (-108), (uint32_t)(esi));
     xi_st32(pnx_sp0 + (-112), (uint32_t)(arg1));
-    xi_st32(pnx_sp0 + (-116), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
+    xi_st32(pnx_sp0 + (-116), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
     *out_edx = t4;
-    xi_st32(pnx_sp0 + (76), xi_ld32(pnx_sp0 + (-104)));
-    (game_in_file_sqmoMixerMotion_b_shared_step_b(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))), arg1, esi), 0u);
+    pnx_esp = pnx_sp0_src - 0x4cu;
+    (game_in_file_sqmoMixerMotion_b_shared_step_b(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-16))), arg1, esi), 0u);
     t5 = (*out_edx);
     edx = t5;
     esi = esi + 4u;

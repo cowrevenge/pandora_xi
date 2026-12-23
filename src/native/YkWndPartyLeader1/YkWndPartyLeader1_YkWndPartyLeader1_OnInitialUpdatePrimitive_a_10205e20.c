@@ -7,12 +7,11 @@
 #include "YkWndPartySubA_OnInitialUpdatePrimitive_10205570.h"
 #include "get_font_by_index_101c8c30.h"
 
-void YkWndPartyLeader1_YkWndPartyLeader1_OnInitialUpdatePrimitive_a(uint32_t pnx_entry, struct YkWndPartyLeader1 *self, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void YkWndPartyLeader1_YkWndPartyLeader1_OnInitialUpdatePrimitive_a(uint32_t pnx_entry, struct YkWndPartyLeader1 *self, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[76];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 36;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -43,8 +42,8 @@ uint32_t eax;
     }
 E_10205e20:
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = (YkWndPartySubA_OnInitialUpdatePrimitive(0u, XI_PTRP(unsigned char *, self), in_esi, in_esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
+    t1 = (YkWndPartySubA_OnInitialUpdatePrimitive(0u, XI_PTRP(unsigned char *, self), in_esi, in_esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     *out_ecx = t2;
@@ -65,7 +64,7 @@ E_10205e20:
 E_10205e31:
         *out_eax = eax;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
         t7 = (get_font_by_index(1u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
         t8 = (*out_edx);
         t9 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t7) + (0))) + (1032));
@@ -73,14 +72,14 @@ E_10205e31:
         *out_edx = t8;
         t10 = xi_ld32(XI_PTR(unsigned char *, t7) + (0));
         t11 = ((uint32_t)(uintptr_t)self->field_0x8);
-        t12 = (CTkMenuCtrlData_set_button_state(t11, 3u, t9, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t12 = (CTkMenuCtrlData_set_button_state(t11, 3u, t9, eax, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t13 = (*out_ecx);
         t14 = (*out_edx);
         *out_edx = t14;
-        t15 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 9u, 0xc2u);
+        t15 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 9u, 0xc2u);
         t16 = (*out_edx);
         *out_edx = t16;
-        t17 = (CTkMenuCtrlData_SetButtonHelpString((uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)self->field_0x8)), 3u, t15, 0u, 0u, eax, 0u, 0u, ((uint32_t)(uintptr_t)self->field_0x8), 0u, 0u, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t17 = (CTkMenuCtrlData_SetButtonHelpString((uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)self->field_0x8)), 3u, t15, 0u, 0u, eax, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t18 = (*out_edx);
         eax = t17;
         edx = t18;

@@ -4,11 +4,10 @@
 #include "CMoSchedularTask_do_ctor_P12YmParentTask_100610c0.h"
 #include "YmSchedulerTask_GetCaster_c_10061520.h"
 
-uint32_t CMoSchedularTask_Interpret_step_GetCaster_c(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CMoSchedularTask_Interpret_step_GetCaster_c(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[76];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 36;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
 double d4;
     double d6;
     uint32_t eax;
@@ -26,8 +25,8 @@ double d4;
     }
 E_100615b0:
     *out_eax = arg3;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = (uint32_t)(uintptr_t)(CMoSchedularTask_do_ctor_P12YmParentTask((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, arg2, arg3, arg1, (uint32_t *)(uintptr_t)(out_edx)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
+    t1 = (uint32_t)(uintptr_t)(CMoSchedularTask_do_ctor_P12YmParentTask((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, arg2, arg3, arg1, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx)));
     t2 = (*out_edx);
     xi_st32(self + (124), (uint32_t)(arg4));
     xi_st32(self + (0), (uint32_t)(0x1032bd78u));
@@ -44,9 +43,9 @@ E_100615b0:
     edx = t2;
 E_100615f7:
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t3 = (YmSchedulerTask_GetCaster_c(eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
-    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t3) + (0))) + (1052))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t3));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
+    t3 = (YmSchedulerTask_GetCaster_c(eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t3) + (0))) + (1052))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t3));
     d4 = xi_fpop(pnx_st, pnx_top);
     xi_stf32(self + (120), (float)((float)d4));
     *out_esi = in_esi;
@@ -54,9 +53,9 @@ E_100615f7:
 L_1006160f: ;
 E_1006160f:
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t5 = (YmSchedulerTask_GetCaster_c(eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
-    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t5) + (0))) + (1044))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t5));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
+    t5 = (YmSchedulerTask_GetCaster_c(eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t5) + (0))) + (1044))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t5));
     d6 = xi_fpop(pnx_st, pnx_top);
     xi_stf32(self + (120), (float)((float)d6));
     *out_esi = in_esi;

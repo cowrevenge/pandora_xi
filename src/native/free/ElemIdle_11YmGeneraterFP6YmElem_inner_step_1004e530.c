@@ -4,11 +4,10 @@
 #include "ElemCurve_EvaluateEaseInOut_100547a0.h"
 #include "ElemCurve_Evaluate_10054500.h"
 
-uint32_t ElemIdle_11YmGeneraterFP6YmElem_inner_step(unsigned char *self, uint32_t in_edx, uint32_t in_fswx, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
+uint32_t ElemIdle_11YmGeneraterFP6YmElem_inner_step(unsigned char *self, uint32_t in_edx, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t edx;
     uint32_t t1;
@@ -24,16 +23,16 @@ uint32_t eax;
     edx = (in_edx & 0xffffff00u) | xi_ld8(self + (4));
     t1 = arg_0x4;
     arg_0x4 = (uint32_t)(t1);
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_edx = edx;
-    return ElemCurve_EvaluateEaseInOut(0u, XI_CAST(unsigned char *, edx), eax, eax, edx, in_fswx, eax, arg_0x4, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx));
+    return ElemCurve_EvaluateEaseInOut(0u, XI_CAST(unsigned char *, edx), eax, eax, in_fswx, eax, pnx_esp, arg_0x4, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx));
     return eax;
 L_1004e54f: ;
     t2 = arg_0x4;
     arg_0x4 = (uint32_t)(t2);
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_edx = t2;
-    return ElemCurve_Evaluate(0u, XI_CAST(unsigned char *, t2), eax, eax, t2, in_fswx, arg_0x4, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx));
+    return ElemCurve_Evaluate(0u, XI_CAST(unsigned char *, t2), eax, eax, in_fswx, pnx_esp, arg_0x4, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx));
     return eax;
 L_1004e55e: ;
     xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(float, 0x103295d8u)));

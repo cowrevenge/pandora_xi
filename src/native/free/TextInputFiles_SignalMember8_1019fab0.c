@@ -3,14 +3,16 @@
 #include "TextInputFiles_SignalMember8_1019fab0.h"
 #include "TextInputFiles_SignalMember18_101a0970.h"
 
-void TextInputFiles_SignalMember8(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void TextInputFiles_SignalMember8(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    iVar1 = (TextInputFiles_SignalMember18(in_eax, in_ecx, in_edx, &pnx_callee_eax), 0u);
+    iVar1 = (TextInputFiles_SignalMember18(&pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       *out_eax = (uint32_t)((uint32_t)(-1 < iVar1) * 2 + -1); return;
 /* COW_LIFTED END */
 }

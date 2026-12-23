@@ -3,11 +3,10 @@
 #include "SkinVerticesSimple_100231f0.h"
 #include "vec3_add_inplace_10026f20.h"
 
-void SkinVerticesSimple(unsigned char *self, uint32_t arg1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void SkinVerticesSimple(unsigned char *self, uint32_t arg1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
@@ -39,11 +38,11 @@ L_10023222: ;
         *out_eax = eax;
         *out_ecx = edi - 0xcu;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         t2 = (vec3_add_inplace(XI_CAST(uint32_t *, edi - 0xcu), XI_CAST(uint32_t *, arg1 + 0x34u)), 0u);
         t3 = (*out_ecx);
         t4 = (*out_edx);
-        xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-28)));
+        pnx_esp = pnx_sp0_src - 0x14u;
         (vec3_add_inplace(XI_CAST(uint32_t *, edi), XI_CAST(uint32_t *, arg1 + 0x34u)), 0u);
         if ((int32_t)(ebx + 1u) < (int32_t)xi_ld16(XI_PTR(unsigned char *, xi_ld32(self + (66))) + (0)))
         {
@@ -64,11 +63,11 @@ L_1002325f: ;
         *out_eax = eax;
         *out_ecx = edi - 0xcu;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-20)));
+        pnx_esp = pnx_sp0_src - 0x1cu;
         t5 = (vec3_add_inplace(XI_CAST(uint32_t *, edi - 0xcu), XI_CAST(uint32_t *, arg1 + 0x34u)), 0u);
         t6 = (*out_ecx);
         t7 = (*out_edx);
-        xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-28)));
+        pnx_esp = pnx_sp0_src - 0x14u;
         (vec3_add_inplace(XI_CAST(uint32_t *, edi), XI_CAST(uint32_t *, arg1 + 0x34u)), 0u);
         if ((int32_t)(ebp + 1u) < (int32_t)xi_ld16(XI_PTR(unsigned char *, xi_ld32(self + (66))) + (2)))
         {

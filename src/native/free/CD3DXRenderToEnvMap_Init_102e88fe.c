@@ -3,26 +3,27 @@
 #include "CD3DXRenderToEnvMap_Init_102e88fe.h"
 #include "D3DXCheckTextureRequirements_102d2f60.h"
 
-uint32_t CD3DXRenderToEnvMap_Init(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3)
+uint32_t CD3DXRenderToEnvMap_Init(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t pnx_sp0_src)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t t1;
     uint32_t t2;
     if (arg1 != 0u)
     {
         xi_st32(self + (8), (uint32_t)(arg1));
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-        pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (0))) + (4))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, arg1) + (0))), (uint32_t)(uintptr_t)(arg1));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (0))) + (4))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, arg1) + (0))), (uint32_t)(uintptr_t)(arg1));
         xi_st32(self + (12), (uint32_t)(arg2));
         xi_st32(self + (28), (uint32_t)(arg3));
         xi_st32(self + (16), (uint32_t)(arg4));
         t1 = xi_ld32(self + (8));
         xi_st32(self + (20), (uint32_t)(arg5));
         xi_st32(self + (24), (uint32_t)(arg6));
-        (D3DXCheckTextureRequirements(t1, (uint32_t)(uintptr_t)(self + 0xcu), (uint32_t)(uintptr_t)(self + 0xcu), (uint32_t)(uintptr_t)(self + 0x1cu), 0u, (uint32_t)(uintptr_t)(self + 0x10u), 0u, eax, 0u, 0u), 0u);
+        (D3DXCheckTextureRequirements(t1, (uint32_t)(uintptr_t)(self + 0xcu), (uint32_t)(uintptr_t)(self + 0xcu), (uint32_t)(uintptr_t)(self + 0x1cu), 0u, (uint32_t)(uintptr_t)(self + 0x10u), 0u, eax, 0u, 0u, 0u, 0u, (pnx_esp - 0x20u), &pnx_callee_ecx, &pnx_callee_edx), 0u);
         t2 = xi_ld32(self + (12));
         xi_stf32(self + (1156), (float)((float)0.0));
         xi_st32(self + (1140), (uint32_t)(0u));

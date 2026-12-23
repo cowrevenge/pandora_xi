@@ -4,14 +4,13 @@
 #include "free_IncMan_1032351a_1032351a.h"
 #include "free_ZeroTail_103234d1_103234d1.h"
 
-uint32_t free_RoundMan_10323570(uint32_t param_1, uint32_t param_2, uint32_t eax, uint32_t ebp, uint32_t arg_0x8)
+uint32_t free_RoundMan_10323570(uint32_t param_1, uint32_t param_2, uint32_t eax, uint32_t ebp, uint32_t pnx_sp0_src, uint32_t arg_0x8)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 const int32_t a2 = (int32_t)param_2;
 
     const int32_t q = a2 / 32;
@@ -22,7 +21,7 @@ const int32_t a2 = (int32_t)param_2;
 
     const uint32_t ptr = param_1 + (uint32_t)q * 4u;
 
-    /* Store the computed pointer where the original stored it: [ebp + 0xc] == [(uint32_t)(uintptr_t)(pnx_sp0 + (8))]. */
+    /* Store the computed pointer where the original stored it: [ebp + 0xc] == [(uint32_t)(pnx_sp0_src + (uint32_t)(8))]. */
     arg_0x8 = (uint32_t)(ptr);
 
     const uint32_t shift = (uint32_t)(0x1fu - r) & 0x1fu;
@@ -40,7 +39,7 @@ const int32_t a2 = (int32_t)param_2;
 
         if (first == 0u)
         {
-            local_8 = (free_IncMan_1032351a(param_1, edi, edi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+            local_8 = (free_IncMan_1032351a(param_1, edi, edi, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
         }
     }
 

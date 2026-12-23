@@ -4,11 +4,10 @@
 #include "CUnknown_NonDelegatingQueryInterface_10265a50.h"
 #include "GetInterface_10265b00.h"
 
-uint32_t CPosPassThru_NonDelegatingQueryInterface(uint32_t pnx_entry, uint32_t arg1, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CPosPassThru_NonDelegatingQueryInterface(uint32_t pnx_entry, uint32_t arg1, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 unsigned af;
     unsigned cf;
     uint32_t eax;
@@ -71,8 +70,8 @@ E_10267030:
 E_1026704a:
     t5 = arg_0xc;
     *out_eax = t5;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t6 = GetInterface(arg1 - 4u, t5);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t6 = GetInterface(arg1 - 4u, t5, (pnx_esp - 0xcu));
     t7 = (*out_edx);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
@@ -82,12 +81,12 @@ E_1026704a:
 L_1026705f: ;
 E_1026705f:
     arg_0x8 = (uint32_t)(eax);
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = 0u;
-    return (CUnknown_NonDelegatingQueryInterface(arg_0x4, arg_0x8, arg_0xc, (uint32_t *)(uintptr_t)(out_eax)), *out_eax);
+    return (CUnknown_NonDelegatingQueryInterface(arg_0x4, arg_0x8, arg_0xc, pnx_esp, (uint32_t *)(uintptr_t)(out_eax)), *out_eax);
 L_10267250: ;
 E_10267250:
     t1 = arg_0x8;
@@ -110,8 +109,8 @@ E_10267250:
     edx = t1;
 E_10267272:
     *out_eax = arg1 - 8u;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t2 = GetInterface(arg1 - 8u, eax);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t2 = GetInterface(arg1 - 8u, eax, (pnx_esp - 0xcu));
     t3 = (*out_edx);
     *out_ebx = in_ebx;
     *out_esi = in_esi;

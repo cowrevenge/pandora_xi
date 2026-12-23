@@ -3,13 +3,12 @@
 #include "StAvatar_global_state_routine_10272ad0.h"
 #include "sqxfXformTD_Update_1026e210.h"
 
-void StAvatar_global_state_routine(uint32_t arg_0x4, uint32_t *out_edx)
+void StAvatar_global_state_routine(uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_edx)
 {
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -65,9 +64,9 @@ uint32_t eax;
     xi_st32(XI_PTR(unsigned char *, ecx) + (116), (uint32_t)(t10));
     t11 = xi_ld32(XI_PTR(unsigned char *, 0x1099b884u + eax));
     xi_st32(XI_PTR(unsigned char *, ecx) + (120), (uint32_t)(t11));
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_edx = t10;
-    sqxfXformTD_Update(ecx, esi, &pnx_callee_st, &pnx_callee_top, 0u); return;
+    sqxfXformTD_Update(ecx, esi, pnx_esp, &pnx_callee_st, &pnx_callee_top, 0u); return;
 L_10272b7b: ;
     xi_st32(XI_PTR(unsigned char *, 0x1099b1e8u + edx), (uint32_t)(0x3f800000u));
     xi_st32(XI_PTR(unsigned char *, 0x1099b1e4u + edx), (uint32_t)(0x42200000u));
@@ -77,7 +76,7 @@ L_10272b7b: ;
     xi_st32(XI_PTR(unsigned char *, ecx) + (100), (uint32_t)(0u));
     xi_st32(XI_PTR(unsigned char *, ecx) + (120), (uint32_t)(0x44480000u));
     arg_0x4 = (uint32_t)(ecx);
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_edx = edx;
-    sqxfXformTD_Update(ecx, esi, &pnx_callee_st, &pnx_callee_top, 0u); return;
+    sqxfXformTD_Update(ecx, esi, pnx_esp, &pnx_callee_st, &pnx_callee_top, 0u); return;
 }

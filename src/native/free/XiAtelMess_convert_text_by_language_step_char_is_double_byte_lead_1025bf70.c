@@ -3,12 +3,13 @@
 #include "XiAtelMess_convert_text_by_language_step_char_is_double_byte_lead_1025bf70.h"
 #include "char_is_double_byte_lead_1011da80.h"
 
-void XiAtelMess_convert_text_by_language_step_char_is_double_byte_lead(uint32_t arg1, uint32_t arg3, uint32_t in_df, uint32_t in_edx)
+void XiAtelMess_convert_text_by_language_step_char_is_double_byte_lead(uint32_t arg1, uint32_t arg3, uint32_t in_df, uint32_t in_edx, uint32_t pnx_sp0_src)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
@@ -31,12 +32,12 @@ L_1025bf8a: ;
     if ((int32_t)eax <= 0) goto L_1025bfa6;
     if ((int32_t)eax > 3) goto L_1025bfa6;
 L_1025bf93: ;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    pnx_gcall(0x1011dcc0u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg3));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    pnx_gcall_at(pnx_esp, 0x1011dcc0u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg3));
     return;
 L_1025bfa6: ;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = (char_is_double_byte_lead(arg3, eax, ecx, edx, &pnx_callee_eax), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t1 = (char_is_double_byte_lead(arg3, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     esi = arg3;
     edi = arg1;
     ecx = t1 >> 2u;

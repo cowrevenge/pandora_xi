@@ -3,8 +3,9 @@
 #include "YkWndFriendMenuMain_OnInitialUpdatePrimitive_101ebb80.h"
 #include "CTkMenuCtrlData_SetButtonStatus_10118b60.h"
 
-uint32_t YkWndFriendMenuMain_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_eax, uint32_t *out_ecx)
+uint32_t YkWndFriendMenuMain_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -13,7 +14,7 @@ uint32_t p = xi_ld32(self + (8));
     xi_st8(XI_PTR(unsigned char *, p) + (134), (uint8_t)(0u));
 
     *out_ecx = xi_ld32(self + (8));
-    (CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, (*out_ecx)), 0x10u, 9u, 0u, (*out_ecx), 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, (*out_ecx)), 0x10u, 9u, 0u, 0u, 0u, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
 
     return in_eax;
     return 0u;

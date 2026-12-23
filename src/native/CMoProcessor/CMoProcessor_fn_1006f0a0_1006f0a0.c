@@ -4,15 +4,14 @@
 #include "CMoProcessor_CMoProcessor_TransposeInPlace_1006d3e0.h"
 #include "pnx_simd.h"
 
-uint32_t CMoProcessor_fn_1006f0a0(uint32_t pnx_entry, struct CMoProcessor *self, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CMoProcessor_fn_1006f0a0(uint32_t pnx_entry, struct CMoProcessor *self, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint64_t pnx_mm[8];
     PnxXmm pnx_xmm[8];
     memset(pnx_mm, 0, sizeof pnx_mm);
     memset(pnx_xmm, 0, sizeof pnx_xmm);
-    unsigned char pnx_frame[92];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 52;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x14u;
 uint32_t ecx;
     uint32_t edi;
     uint32_t esi;
@@ -49,8 +48,8 @@ E_1006f0d4:
     *out_eax = (uint32_t)(uintptr_t)(self) + 0xaa0u;
     *out_edx = ((uint32_t)(uintptr_t)self->field_0x0);
     t1 = ((uint32_t)(uintptr_t)self->field_0x0);
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
-    t2 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (188))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xaa0u)), (uint32_t)(uintptr_t)(arg2));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
+    t2 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (188))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xaa0u)), (uint32_t)(uintptr_t)(arg2));
     t3 = (*out_edx);
     t4 = arg_0xc;
     { /* movaps xmm4, xmmword ptr [ecx] */ uint32_t A = (uint32_t)(uintptr_t)(self) + 0xaa0u; pnx_xmm[4] = pnx_ld128(A); }
@@ -122,7 +121,7 @@ E_1006f0d4:
     { /* addps xmm0, xmm3 */ pnx_xmm[0] = sse_addps(pnx_xmm[0], pnx_xmm[3]); }
     { /* movaps xmmword ptr [edi + 0x30], xmm0 */ uint32_t A = arg1 + 0x30u; pnx_st128(A, pnx_xmm[0]); }
     *out_edx = t3;
-    (CMoProcessor_CMoProcessor_TransposeInPlace(arg1), 0u);
+    (CMoProcessor_CMoProcessor_TransposeInPlace(arg1, arg1), 0u);
     t5 = (*out_edx);
     *out_ebx = in_ebx;
     *out_esi = in_esi;

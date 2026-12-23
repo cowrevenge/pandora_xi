@@ -4,15 +4,14 @@
 #include "FFMsg_MsgOperation__PMsg_CheckLimOnReadFolder_shared_step_100f4250.h"
 #include "FFMsg_MsgOperation_checkMessageLimit_100f6980.h"
 
-uint32_t FFMsg_MsgOperation__PMsg_CheckLimOnSendFolder(uint32_t pnx_entry, uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_sf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t FFMsg_MsgOperation__PMsg_CheckLimOnSendFolder(uint32_t pnx_entry, uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_sf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[84];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 44;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0xcu;
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
@@ -74,8 +73,8 @@ E_100f68b2:
     while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)((uint32_t)eax)); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
     *out_eax = eax;
     *out_edx = arg1 + 0xc48u;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t1 = pnx_gcall(0x1030ff10u, 0x0u, 0u, 0u, 0u, 4u, 6u, (uint32_t)(uintptr_t)(arg1 + 0xc48u), 0x200u, 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
+    t1 = pnx_gcall_at(pnx_esp, 0x1030ff10u, 0x0u, 0u, 0u, 0u, 4u, 6u, (uint32_t)(uintptr_t)(arg1 + 0xc48u), 0x200u, 0u);
     t2 = (*out_edx);
     eax = t1;
     edx = t2;
@@ -83,8 +82,8 @@ L_100f68e6: ;
 E_100f68e6:
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t3 = (FFMsg_MsgOperation_checkMessageLimit(0u, XI_CAST(unsigned char *, arg1), ebx, in_df, in_ebp, ebx, edi, in_esi, in_sf, ebx, edi, in_esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
+    t3 = (FFMsg_MsgOperation_checkMessageLimit(0u, XI_CAST(unsigned char *, arg1), ebx, in_df, in_ebp, ebx, edi, in_esi, in_sf, ebx, edi, in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t4 = (*out_edx);
     arg_0x8 = (uint32_t)(t3);
     if (t3 != 0x17u)
@@ -108,12 +107,12 @@ E_100f690a:
 E_100f691d:
             *out_eax = eax;
             *out_edx = arg1 + 0xe48u;
-            xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-            t5 = pnx_gcall(0x10310443u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ebx), (uint32_t)(uintptr_t)(arg1 + 0xe48u));
+        pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
+            t5 = pnx_gcall_at(pnx_esp, 0x10310443u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ebx), (uint32_t)(uintptr_t)(arg1 + 0xe48u));
             t6 = (*out_edx);
             *out_ecx = arg1;
             *out_edx = t6;
-            t7 = FFMsg_MsgOperation__PMsg_CheckLimOnReadFolder_shared_step(0u, XI_CAST(unsigned char *, 0u), 0u, edx, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+            t7 = FFMsg_MsgOperation__PMsg_CheckLimOnReadFolder_shared_step(0u, XI_CAST(unsigned char *, 0u), 0u, edx, 0u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
             t8 = (*out_ecx);
             t9 = (*out_edx);
             if (t7 != 0x16u)
@@ -129,8 +128,8 @@ E_100f693f:
             *out_eax = eax;
             *out_ecx = arg1;
             *out_edx = edx;
-            xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-            t10 = FFMsg_MsgOperation__PMsg_CheckLimOnReadFolder_shared_step(1u, XI_CAST(unsigned char *, 0u), 0u, edx, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
+            t10 = FFMsg_MsgOperation__PMsg_CheckLimOnReadFolder_shared_step(1u, XI_CAST(unsigned char *, 0u), 0u, edx, 0u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
             t11 = (*out_ecx);
             t12 = (*out_edx);
             if (t10 == 0x16u)

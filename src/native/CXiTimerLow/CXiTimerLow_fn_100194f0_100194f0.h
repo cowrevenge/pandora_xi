@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void CXiTimerLow_fn_100194f0(struct CXiTimerLow *self);
+void CXiTimerLow_fn_100194f0(struct CXiTimerLow *self, uint32_t pnx_sp0_src);

@@ -3,15 +3,13 @@
 #include "sse2_D3DXMatrixDeterminant_102fb420.h"
 #include "pnx_simd.h"
 
-uint32_t sse2_D3DXMatrixDeterminant(uint32_t arg1, uint32_t eax, uint32_t in_ebx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uint32_t sse2_D3DXMatrixDeterminant(uint32_t arg1, uint32_t eax, uint32_t in_ebx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     uint64_t pnx_mm[8];
     PnxXmm pnx_xmm[8];
     memset(pnx_mm, 0, sizeof pnx_mm);
     memset(pnx_xmm, 0, sizeof pnx_xmm);
-    unsigned char pnx_frame[136];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 96;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 const unsigned char *sp1 = pnx_sp0 + (-16);
 ;
     xi_st32(pnx_sp0 + (-4), (uint32_t)(in_ebx));
@@ -67,7 +65,7 @@ const unsigned char *sp1 = pnx_sp0 + (-16);
     { /* movaps xmm0, xmm1 */ pnx_xmm[0] = pnx_xmm[1]; }
     { /* shufps xmm1, xmm1, 1 */ pnx_xmm[1] = sse_shufps(pnx_xmm[1], pnx_xmm[1], 1); }
     { /* subss xmm0, xmm1 */ pnx_xmm[0] = sse_subss(pnx_xmm[0], pnx_xmm[1]); }
-    { /* movss dword ptr [esp], xmm0 */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (-64)); xi_st32(XI_PTR(unsigned char *, A) + (0), (uint32_t)(pnx_xmm[0].d[0])); }
+    { /* movss dword ptr [esp], xmm0 */ uint32_t A = (uint32_t)(pnx_sp0_src + (uint32_t)(-64)); xi_st32(XI_PTR(unsigned char *, A) + (0), (uint32_t)(pnx_xmm[0].d[0])); }
     xi_fpush(pnx_st, pnx_top, (double)xi_ldf32(pnx_sp0 + (-64)));
     return arg1;
     return 0u;

@@ -3,12 +3,11 @@
 #include "YkWndItemCtrlPlntSubC_make_list_inner_step_a_102085c0.h"
 #include "YkWndItemCtrlPlntSubC_make_list_inner_step_shared_step_100fcc50.h"
 
-uint32_t YkWndItemCtrlPlntSubC_make_list_inner_step_a(unsigned char *self, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
+uint32_t YkWndItemCtrlPlntSubC_make_list_inner_step_a(unsigned char *self, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
@@ -28,8 +27,8 @@ L_102085c9: ;
     *out_edi = (uint32_t)(uintptr_t)(self);
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t2 = YkWndItemCtrlPlntSubC_make_list_inner_step_shared_step(0u, t1, 0x1201u, esi, eax, ecx, esi, in_of, in_pf, in_sf, in_zf, eax, &pnx_callee_esi);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t2 = YkWndItemCtrlPlntSubC_make_list_inner_step_shared_step(0u, t1, 0x1201u, esi, eax, ecx, esi, in_of, in_pf, in_sf, in_zf, eax, (pnx_esp - 0x10u), &pnx_callee_esi);
     t3 = (*out_ecx);
     t4 = (*out_edx);
     if ((uint8_t)t2 == 0u)

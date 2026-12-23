@@ -7,12 +7,11 @@
 #include "XiAtelBuff_fn_10095790_10095790.h"
 #include "XiEvent_XiEvent_return_this_100bd180.h"
 
-uint32_t XiEvent_ctor(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t XiEvent_ctor(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[88];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 48;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x10u;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
@@ -107,8 +106,8 @@ uint32_t eax;
     default: break;
     }
 E_100bd1a0:
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = Allocator_Generic(0x188u, (*out_eax), in_edx, (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+    t1 = Allocator_Generic(0x188u, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 == 0u)
@@ -125,7 +124,7 @@ E_100bd1c2:
 E_100bd1b9:
         *out_eax = eax;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
+        pnx_esp = pnx_sp0_src - 0x10u;
         t4 = (XiEvent_XiEvent_return_this(eax, (uint32_t *)(uintptr_t)(out_eax)), 0u);
         t5 = (*out_ecx);
         t6 = (*out_edx);
@@ -209,7 +208,7 @@ E_100bd2b1:
 E_100bd301:
         t14 = xi_ld32(XI_PTR(unsigned char *, ecx) + (288));
         t15 = (t14 >> 0xfu & 0xffffff00u) | ((t14 >> 0xfu | t14 >> 0xeu) & 1u);
-        xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+        pnx_esp = pnx_sp0_src - 0x10u;
         (XiAtelBuff_SetEventHideFlag(XI_CAST(unsigned char *, ecx), t15), 0u);
         t16 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + edi * 4u))) + (288)) & 0xffdfffffu;
         xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + edi * 4u))) + (288), (uint32_t)(t16));
@@ -335,8 +334,8 @@ E_100bd4b0:
     t28 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + edi * 4u))) + (292)) & 0xfffdffffu;
     t29 = xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + edi * 4u));
     xi_st32(XI_PTR(unsigned char *, t29) + (292), (uint32_t)(t28));
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    (XiAtelBuff_IdleDefMotionReset(0u, XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + edi * 4u))), eax, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + edi * 4u))), t27, in_esi, t27, in_esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_esi), 0u);
+    pnx_esp = pnx_sp0_src - 0x10u;
+    (XiAtelBuff_IdleDefMotionReset(0u, XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + edi * 4u))), t27, in_esi, in_esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -347,7 +346,7 @@ E_100bd431:
     if (xi_ld32(XI_PTR(unsigned char *, ecx) + (368)) == 0x2fu) goto L_100bd458;
 E_100bd43a:
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+    pnx_esp = pnx_sp0_src - 0x10u;
     t23 = XiAtelBuff_fn_10095790(XI_CAST(struct XiAtelBuff *, ecx), 0xffu);
     if ((uint8_t)t23 != 0u) goto L_100bd458;
 E_100bd448:
@@ -415,8 +414,8 @@ E_100bd578:
 E_100bd57c:
     if ((uint8_t)eax == 2u) goto L_100bd590;
 E_100bd580:
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    (XiAtelBuff_IdleDefMotionReset(0u, XI_CAST(unsigned char *, edi), eax, edi, edx, in_esi, edx, in_esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_esi), 0u);
+    pnx_esp = pnx_sp0_src - 0x10u;
+    (XiAtelBuff_IdleDefMotionReset(0u, XI_CAST(unsigned char *, edi), edx, in_esi, in_esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;

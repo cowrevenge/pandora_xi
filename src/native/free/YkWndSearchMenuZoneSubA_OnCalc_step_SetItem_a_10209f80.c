@@ -8,11 +8,10 @@
 #include "item_list_row_reset_colors_101f4af0.h"
 #include "operator_delete_10311bf0.h"
 
-void YkWndSearchMenuZoneSubA_OnCalc_step_SetItem_a(unsigned char *self, uint32_t in_df, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void YkWndSearchMenuZoneSubA_OnCalc_step_SetItem_a(unsigned char *self, uint32_t in_df, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
@@ -58,8 +57,8 @@ uint32_t eax;
     {
         eax = (XI_GLOBAL(uint32_t, 0x104dfd98u));
         *out_esi = 0u;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        (YkWndList_SetItem((unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, 0u, 1u, (uint32_t)(uintptr_t)(self), in_edx, in_edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+        (YkWndList_SetItem((unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, 0u, 1u, in_edx, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t1 = (*out_ecx);
         t2 = (*out_edx);
         if (xi_ld32(self + (88)) == 0u)
@@ -72,7 +71,7 @@ uint32_t eax;
             eax = xi_ld32(self + (88));
             ecx = t1;
             edx = t2;
-            xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+            pnx_esp = pnx_sp0_src - 0x8u;
             operator_delete(eax, (*out_eax));
             t3 = (*out_ecx);
             t4 = (*out_edx);
@@ -83,7 +82,7 @@ uint32_t eax;
         if (xi_ld32(self + (92)) != 0u)
         {
             eax = xi_ld32(self + (92));
-            xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+            pnx_esp = pnx_sp0_src - 0x8u;
             operator_delete(eax, (*out_eax));
             t5 = (*out_ecx);
             t6 = (*out_edx);
@@ -102,8 +101,8 @@ uint32_t eax;
         {
             eax = t7;
             *out_eax = eax;
-            xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-            t8 = Allocator_Generic(0x20d0u, (*out_eax), edx, (uint32_t *)(uintptr_t)(out_edx));
+            pnx_esp = pnx_sp0_src - 0x8u;
+            t8 = Allocator_Generic(0x20d0u, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
             t9 = (*out_ecx);
             t10 = (*out_edx);
             if (t8 == 0u)
@@ -124,7 +123,7 @@ uint32_t eax;
 L_10209fe9: ;
                 *out_eax = eax;
                 *out_edx = edx;
-                xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
+                pnx_esp = pnx_sp0_src - 0x8u;
                 t11 = (item_list_row_reset_colors(XI_CAST(unsigned char *, esi), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                 t12 = (*out_ecx);
                 t13 = (*out_edx);
@@ -151,8 +150,8 @@ L_10209fe9: ;
         {
             eax = xi_ld32(self + (92));
             *out_eax = eax;
-            xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-8)));
-            t14 = Allocator_Generic(0xe10u, (*out_eax), edx, (uint32_t *)(uintptr_t)(out_edx));
+            pnx_esp = pnx_sp0_src - 0x10u;
+            t14 = Allocator_Generic(0xe10u, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
             t15 = (*out_ecx);
             t16 = (*out_edx);
             xi_st32(self + (92), (uint32_t)(t14));
@@ -167,7 +166,7 @@ L_10209fe9: ;
 L_1020a024: ;
         *out_eax = eax;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
+        pnx_esp = pnx_sp0_src - 0x8u;
         t18 = YkWndSearchMenuZoneSubA_OnCalc_step_SetItem_shared_step(ebx);
         t19 = (*out_edx);
         if (t18 == 0u)
@@ -188,7 +187,7 @@ L_1020a024: ;
             *out_eax = t21;
             t23 = xi_ld32(self + (92));
             t24 = xi_ld16(self + (84));
-            xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+            pnx_esp = pnx_sp0_src - 0x10u;
             t25 = (YkWndListItem_Set(XI_CAST(unsigned char *, t22), 0u, 7u, t21, t20, t23, (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t26 = xi_ld8(XI_PTR(unsigned char *, t23 + (uint32_t)(int16_t)t24 * 0x24u + 0x17u)) + 1u;
             t27 = (YkWndListItem_Set(XI_CAST(unsigned char *, t22), 2u, 0x12u, t26, 0x80808080u, t26, (uint32_t *)(uintptr_t)(out_edx)), 0u);
@@ -218,8 +217,8 @@ L_1020a0e1: ;
         t35 = xi_ld32(self + (88));
         *out_esi = esi;
         *out_edi = edi;
-        xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        (YkWndList_SetItem((unsigned char *)(uintptr_t)(uintptr_t)(self), t35, t34, 1u, (uint32_t)(uintptr_t)(self), t34, t34, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        pnx_esp = pnx_sp0_src - 0x10u;
+        (YkWndList_SetItem((unsigned char *)(uintptr_t)(uintptr_t)(self), t35, t34, 1u, t34, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         xi_st8(self + (81), (uint8_t)(0u));
     }
     *out_esi = in_esi;

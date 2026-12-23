@@ -3,11 +3,10 @@
 #include "perror_fragment_wrapper_i_1026d68f.h"
 #include "perror_fragment_10316dab.h"
 
-void perror_fragment_wrapper_i(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebp, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
+void perror_fragment_wrapper_i(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebp, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
 {
-    unsigned char pnx_frame[80];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 40;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x8u;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -36,8 +35,8 @@ E_1026d68f:
     xi_st32(pnx_sp0 + (-8), (uint32_t)(in_esi));
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (-12), xi_ld32(pnx_sp0 + (-8)));
-    t1 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329450u)), 0x10u, 0u, 0u, 0u, 0u);   /* ws2_32.dll!WSAGetLastError */
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+    t1 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329450u)), 0x10u, 0u, 0u, 0u, 0u);   /* ws2_32.dll!WSAGetLastError */
     t2 = (*out_ecx);
     t3 = (*out_edx);
     eax = t1;
@@ -53,7 +52,7 @@ E_1026d69b:
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     t4 = (perror_fragment(0u), 0u);
     t5 = (*out_ecx);
     t6 = (*out_edx);
@@ -79,7 +78,7 @@ E_1026d6b2:
     *out_sf = 0u;
     *out_of = 0u;
     t7 = xi_ld32(pnx_sp0 + (-8));
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
+    pnx_esp = pnx_sp0_src - 0x4u;
     (perror_fragment(0u), 0u);
     esi = t7;
 E_1026d6ba:

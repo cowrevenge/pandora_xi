@@ -3,12 +3,11 @@
 #include "Iw_menu_proc_free_buffer_102435b0.h"
 #include "XiAtelBuff_dtor_1008a7b0.h"
 
-uint32_t Iw_menu_proc_free_buffer(uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t Iw_menu_proc_free_buffer(uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t edi;
     uint32_t edx;
@@ -27,12 +26,12 @@ L_102435b7: ;
         esi = xi_ld32(XI_PTR(unsigned char *, edi) + (0));
         *out_eax = eax;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        t1 = (XiAtelBuff_dtor(XI_CAST(unsigned char *, esi), esi, esi, esi, 0u, &pnx_callee_esi), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+        t1 = (XiAtelBuff_dtor(XI_CAST(unsigned char *, esi), esi, esi, esi, (pnx_esp - 0x4u), 0u, &pnx_callee_esi), 0u);
         t2 = (*out_ecx);
         t3 = (*out_edx);
         *out_edx = t3;
-        t4 = pnx_gcall(0x1002c8b0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
+        t4 = pnx_gcall_at(pnx_esp, 0x1002c8b0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
         t5 = (*out_edx);
         xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(0u));
         eax = t4;

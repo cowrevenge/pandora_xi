@@ -4,11 +4,10 @@
 #include "BlueMagicSetListMenuSubA_OnDrawCalc_compute_helper_1015b1e0.h"
 #include "YkWndBazarMessage_decode_text_line_wrapper_101ca520.h"
 
-void CTkItemInfo_rebuild_lines_inner_step_a(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void CTkItemInfo_rebuild_lines_inner_step_a(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[108];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 68;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x24u;
 uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
@@ -108,8 +107,8 @@ E_1013c2c0:
     t1 = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) + 0x12cu & 0xffff0000u) | xi_ld16(self + (844)));
         *out_eax = t1;
         *out_edx = in_edx;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-24)));
-    t2 = (uint32_t)(uintptr_t)(YkWndBazarMessage_decode_text_line_wrapper(ecx, t1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x12cu), 0u, (uint32_t *)(uintptr_t)(out_eax)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
+    t2 = (uint32_t)(uintptr_t)(YkWndBazarMessage_decode_text_line_wrapper(ecx, t1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x12cu), 0u, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_eax)));
         t3 = (*out_ecx);
         t4 = (*out_edx);
         ecx = t3;
@@ -179,8 +178,8 @@ E_1013c336:
         t5 = (ecx & 0xffff0000u) | xi_ld16(self + (844));
         *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1b8u);
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    t6 = (uint32_t)(uintptr_t)(YkWndBazarMessage_decode_text_line_wrapper(t5, t5, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1b8u), 0u, (uint32_t *)(uintptr_t)(out_eax)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
+    t6 = (uint32_t)(uintptr_t)(YkWndBazarMessage_decode_text_line_wrapper(t5, t5, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1b8u), 0u, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_eax)));
         t7 = (*out_edx);
         edx = t7;
         loc_10 = t6;
@@ -228,7 +227,7 @@ E_1013c392:
 L_1013c3a5: ;
 E_1013c3a5:
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-36)));
+    pnx_esp = pnx_sp0_src - 0x24u;
     t8 = BlueMagicSetListMenuSubA_OnDrawCalc_compute_helper(XI_CAST(unsigned char *, ecx), 0u);
     if ((uint8_t)(loc_14 >> 8u) == 0u)
     {

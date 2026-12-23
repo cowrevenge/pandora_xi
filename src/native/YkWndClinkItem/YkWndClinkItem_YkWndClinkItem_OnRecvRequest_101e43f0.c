@@ -3,8 +3,9 @@
 #include "YkWndClinkItem_YkWndClinkItem_OnRecvRequest_101e43f0.h"
 #include "CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac_1015e790.h"
 
-void YkWndClinkItem_YkWndClinkItem_OnRecvRequest(uint32_t *param_1, uint32_t param_2, uint32_t in_eax, uint32_t *out_edx)
+void YkWndClinkItem_YkWndClinkItem_OnRecvRequest(uint32_t *param_1, uint32_t param_2, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -12,7 +13,7 @@ void YkWndClinkItem_YkWndClinkItem_OnRecvRequest(uint32_t *param_1, uint32_t par
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if (((param_2 == 0x800) && ((*(uint32_t *)((char *)(param_1) + 8u)) != 0)) && ((*(uint32_t *)((char *)(param_1) + 104u)) != 1)) {
-        (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 274864184u), (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 8u))), 1, in_eax, (*out_edx), (*out_edx), &pnx_callee_eax, &pnx_callee_edx), 0u);
+        (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 274864184u), (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 8u))), 1, in_eax, (*out_edx), (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_edx), 0u);
       }
       return;
 /* COW_LIFTED END */

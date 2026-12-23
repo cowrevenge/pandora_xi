@@ -2,11 +2,10 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "D3DX_smoothing_ok_10303456.h"
 
-uint32_t D3DX_smoothing_ok(uint32_t in_eax, uint32_t in_esi, uint32_t *out_eax)
+uint32_t D3DX_smoothing_ok(uint32_t in_eax, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax)
 {
-    unsigned char pnx_frame[80];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 40;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x8u;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
@@ -35,8 +34,8 @@ uint32_t eax;
     {
         t1 = xi_ld32(XI_PTR(unsigned char *, in_esi) + (32)) * 0x18u;
         *out_eax = t1;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-44)));
-        t2 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, in_esi) + (4))) + (0))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, in_esi) + (4))));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+        t2 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, in_esi) + (4))) + (0))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, in_esi) + (4))));
         xi_st32(XI_PTR(unsigned char *, edi) + (112), (uint32_t)(t2));
     }
     t3 = xi_ld32(XI_PTR(unsigned char *, edi) + (112));

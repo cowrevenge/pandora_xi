@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void FDtFileWriter_PutData(unsigned char *self, uint32_t first, uint32_t str, uint32_t in_edi, uint32_t *out_edi);
+void FDtFileWriter_PutData(unsigned char *self, uint32_t first, uint32_t str, uint32_t in_edi, uint32_t pnx_sp0_src, uint32_t *out_edi);

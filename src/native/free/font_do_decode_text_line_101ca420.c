@@ -3,14 +3,13 @@
 #include "font_do_decode_text_line_101ca420.h"
 #include "YkWndBazarMessage_decode_text_line_101ca570.h"
 
-uint32_t font_do_decode_text_line(uint32_t pnx_entry, uint32_t arg4, uint32_t arg6, uint32_t arg7, uint32_t arg1, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x8, uint32_t arg_0x14, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t font_do_decode_text_line(uint32_t pnx_entry, uint32_t arg4, uint32_t arg6, uint32_t arg7, uint32_t arg1, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t arg_0x14, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[96];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 56;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x18u;
 unsigned af;
     unsigned cf;
     uint32_t eax;
@@ -71,8 +70,8 @@ L_101ca454: ;
 E_101ca454:
     *out_eax = eax;
     *out_edx = arg3;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-24)));
-    t4 = YkWndBazarMessage_decode_text_line(XI_CAST(unsigned char *, arg6), arg3, ebp + esi, arg6, edx, esi, arg3, ebp + esi, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
+    t4 = YkWndBazarMessage_decode_text_line(XI_CAST(unsigned char *, arg6), arg3, ebp + esi, arg6, edx, esi, (pnx_esp - 0x10u), arg3, ebp + esi, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t5 = (*out_edx);
     if (xi_ld8(XI_PTR(unsigned char *, ebp + esi + t4 - 1u)) != 0xau)
     {
@@ -93,12 +92,12 @@ E_101ca476:
         esi = esi - 1u;
     }
 E_101ca477:
-    xi_st8(XI_PTRP(unsigned char *, pnx_sp0) + (8), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, ebp + esi))));
+    xi_st8(XI_PTR(unsigned char *, pnx_sp0_src) + (8), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, ebp + esi))));
     t6 = arg_0x14;
     xi_st8(XI_PTR(unsigned char *, ebp + esi), (uint8_t)(0u));
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (0)));
-    pnx_gcall(0x10129f00u, 0x0u, 0u, 0u, 0u, 11u, (uint32_t)(uintptr_t)((uint32_t)(int16_t)arg1), (uint32_t)(uintptr_t)(t6), (uint32_t)(uintptr_t)(edi), 0u, (uint32_t)(uintptr_t)(arg7), (uint32_t)(uintptr_t)(in_ebx), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(in_ebp), (uint32_t)(uintptr_t)(loc_8), (uint32_t)(uintptr_t)(loc_4));
+    pnx_esp = pnx_sp0_src - 0x0u;
+    pnx_gcall_at(pnx_esp, 0x10129f00u, 0x0u, 0u, 0u, 0u, 11u, (uint32_t)(uintptr_t)((uint32_t)(int16_t)arg1), (uint32_t)(uintptr_t)(t6), (uint32_t)(uintptr_t)(edi), 0u, (uint32_t)(uintptr_t)(arg7), (uint32_t)(uintptr_t)(in_ebx), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(in_ebp), (uint32_t)(uintptr_t)(loc_8), (uint32_t)(uintptr_t)(loc_4));
     t7 = (*out_edx);
     xi_st8(XI_PTR(unsigned char *, ebp + esi), (uint8_t)(arg_0x8));
     t8 = t6 + (uint32_t)(int16_t)arg4;

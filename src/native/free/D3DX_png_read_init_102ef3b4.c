@@ -6,12 +6,11 @@
 #include "D3DX_png_malloc_102f7637.h"
 #include "D3DX_png_set_read_fn_102f1fb7.h"
 
-void D3DX_png_read_init(uint32_t arg1, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void D3DX_png_read_init(uint32_t arg1, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[172];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 132;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x64u;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
@@ -37,7 +36,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-84), (uint32_t)(0x10u));
     xi_st32(pnx_sp0 + (-84), (uint32_t)(0x67u));
     esi = arg1;
-    edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-68));
+    edi = (uint32_t)(pnx_sp0_src + (uint32_t)(-68));
     ecx = 0x10u;
     while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
     xi_st32(pnx_sp0 + (-84), (uint32_t)(0x10u));
@@ -47,7 +46,7 @@ uint32_t eax;
     while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)((uint32_t)eax)); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
     xi_st32(pnx_sp0 + (-84), (uint32_t)(0x2000u));
     xi_st32(pnx_sp0 + (-88), (uint32_t)(arg1));
-    esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-68));
+    esi = (uint32_t)(pnx_sp0_src + (uint32_t)(-68));
     edi = arg1;
     ecx = 0x10u;
     while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
@@ -55,8 +54,8 @@ uint32_t eax;
     *out_eax = 0x2000u;
     *out_ecx = ecx;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (-104), xi_ld32(pnx_sp0 + (-80)));
-    t1 = D3DX_png_malloc(arg1, 0x2000u, eax, edx, eax, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x68u);
+    t1 = D3DX_png_malloc(arg1, 0x2000u, eax, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     xi_st32(pnx_sp0 + (-92), (uint32_t)(0x38u));
@@ -67,8 +66,8 @@ uint32_t eax;
     xi_st32(XI_PTR(unsigned char *, arg1) + (136), (uint32_t)(0x102f20dcu));
     xi_st32(XI_PTR(unsigned char *, arg1) + (140), (uint32_t)(arg1));
     *out_eax = arg1 + 0x64u;
-    xi_st32(pnx_sp0 + (80), xi_ld32(pnx_sp0 + (-72)));
-    t4 = (D3DX_inflateInit_(arg1 + 0x64u, 0x10347f48u, 0x38u, (*out_eax), t2, t3), 0u);
+    pnx_esp = pnx_sp0_src - 0x50u;
+    t4 = (D3DX_inflateInit_(arg1 + 0x64u, 0x10347f48u, 0x38u, (*out_eax), in_ebx, edi, esi, 0u, 0u, 0u, 0u, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t5 = (*out_ecx);
     t6 = (*out_edx);
     if (t4 == 0xfffffffau)
@@ -89,8 +88,8 @@ uint32_t eax;
 L_102ef448: ;
     xi_st32(pnx_sp0 + (-88), (uint32_t)(arg1));
     *out_esi = esi;
-    xi_st32(pnx_sp0 + (72), xi_ld32(pnx_sp0 + (-84)));
-    (D3DX_png_error(0u, XI_CAST(unsigned char *, edx), ecx, arg1, (*out_eax), ecx, edx, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    pnx_esp = pnx_sp0_src - 0x48u;
+    (D3DX_png_error(0u, XI_CAST(unsigned char *, edx), ecx, arg1, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t7 = (*out_edx);
     ecx = xi_ld32(pnx_sp0 + (-84));
     edx = t7;
@@ -103,8 +102,8 @@ L_102ef450: ;
     t9 = xi_ld32(XI_PTR(unsigned char *, arg1) + (160));
     xi_st32(XI_PTR(unsigned char *, arg1) + (116), (uint32_t)(t9));
     *out_eax = t9;
-    xi_st32(pnx_sp0 + (84), xi_ld32(pnx_sp0 + (-72)));
-    t10 = (D3DX_png_set_read_fn(XI_CAST(uint32_t *, arg1), 0u, 0u, (*out_ecx), edx, esi), 0u);
+    pnx_esp = pnx_sp0_src - 0x54u;
+    t10 = (D3DX_png_set_read_fn(XI_CAST(uint32_t *, arg1), 0u, 0u, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t11 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t11;

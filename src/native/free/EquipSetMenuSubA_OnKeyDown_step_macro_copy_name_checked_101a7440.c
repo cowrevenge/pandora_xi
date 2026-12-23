@@ -5,11 +5,10 @@
 #include "EquipSetMenuSubA_OnKeyDown_step_macro_copy_name_checked_shared_step_10134e90.h"
 #include "macro_copy_name_checked_101a73f0.h"
 
-void EquipSetMenuSubA_OnKeyDown_step_macro_copy_name_checked(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
+void EquipSetMenuSubA_OnKeyDown_step_macro_copy_name_checked(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -27,8 +26,8 @@ uint32_t eax;
             edx = in_edx;
             goto L_101a7465;
         }
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        t1 = Allocator_Generic(0x50u, in_eax, in_edx, (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+        t1 = Allocator_Generic(0x50u, in_eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
         t2 = (*out_ecx);
         t3 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x106627e8u) = (uint32_t)(t1);
@@ -38,12 +37,12 @@ uint32_t eax;
         ecx = t2;
         edx = t3;
 L_101a7465: ;
-        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
+        pnx_esp = pnx_sp0_src - 0x4u;
         (macro_copy_name_checked(eax, arg1, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
         esi = 0x10u;
 L_101a7475: ;
         t4 = esi + (XI_GLOBAL(uint32_t, 0x106627e8u));
-        xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
+        pnx_esp = pnx_sp0_src - 0x8u;
         (EquipSetMenuSubA_OnKeyDown_step_macro_copy_name_checked_shared_step(t4, arg1 + esi, arg1 + esi, t4, (uint32_t *)(uintptr_t)(out_edx)), 0u);
         if ((int32_t)(esi + 4u) < 80)
         {

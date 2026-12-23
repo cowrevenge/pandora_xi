@@ -2,11 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "game_in_file_sqshTriStrip_b_inner_step_102abcf0.h"
 
-void game_in_file_sqshTriStrip_b_inner_step(uint32_t pnx_entry, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_esi)
+void game_in_file_sqshTriStrip_b_inner_step(uint32_t pnx_entry, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[108];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 68;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
@@ -54,8 +52,8 @@ E_102abcf0:
     eax = 0u;
 L_102abd11: ;
 E_102abd11:
-    t3 = arg6 + xi_ld32(XI_PTR(unsigned char *, eax * 4u + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20)))) * 0xcu;
-    t4 = xi_ld32(XI_PTR(unsigned char *, eax * 4u + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20))));
+    t3 = arg6 + xi_ld32(XI_PTR(unsigned char *, eax * 4u + (uint32_t)(pnx_sp0_src + (uint32_t)(-20)))) * 0xcu;
+    t4 = xi_ld32(XI_PTR(unsigned char *, eax * 4u + (uint32_t)(pnx_sp0_src + (uint32_t)(-20))));
     arg_0x10 = (uint32_t)(t3);
     t5 = xi_ld32(XI_PTR(unsigned char *, arg7 + xi_ld32(XI_PTR(unsigned char *, arg5 + t4 * 4u)) * 4u));
     xi_st32(pnx_sp0 + (-12), (uint32_t)(t5));
@@ -68,18 +66,18 @@ L_102abd43: ;
 E_102abd43:
     t8 = xi_divs(esi + 1u, 3u);
     t9 = xi_mods(esi + 1u, 3u);
-    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, esi * 4u + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)))) >= (int32_t)xi_ld32(XI_PTR(unsigned char *, ((uint32_t)(uintptr_t)(pnx_sp0) + (0)) + t9 * 4u - 0xcu)))
+    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, esi * 4u + (uint32_t)(pnx_sp0_src + (uint32_t)(-12)))) >= (int32_t)xi_ld32(XI_PTR(unsigned char *, (pnx_sp0_src + (uint32_t)(0)) + t9 * 4u - 0xcu)))
     {
-        ecx = xi_ld32(XI_PTR(unsigned char *, esi * 4u + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))));
-        edx = xi_ld32(XI_PTR(unsigned char *, ((uint32_t)(uintptr_t)(pnx_sp0) + (0)) + t9 * 4u - 0xcu));
+        ecx = xi_ld32(XI_PTR(unsigned char *, esi * 4u + (uint32_t)(pnx_sp0_src + (uint32_t)(-12))));
+        edx = xi_ld32(XI_PTR(unsigned char *, (pnx_sp0_src + (uint32_t)(0)) + t9 * 4u - 0xcu));
         edi = esi + 1u;
 E_102abd62:
         eax = edx;
     }
     else
     {
-        ecx = xi_ld32(XI_PTR(unsigned char *, esi * 4u + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))));
-        edx = xi_ld32(XI_PTR(unsigned char *, ((uint32_t)(uintptr_t)(pnx_sp0) + (0)) + t9 * 4u - 0xcu));
+        ecx = xi_ld32(XI_PTR(unsigned char *, esi * 4u + (uint32_t)(pnx_sp0_src + (uint32_t)(-12))));
+        edx = xi_ld32(XI_PTR(unsigned char *, (pnx_sp0_src + (uint32_t)(0)) + t9 * 4u - 0xcu));
         edi = esi + 1u;
 E_102abd5c:
         eax = ecx;
@@ -123,7 +121,7 @@ E_102abd8c:
         ecx = (ecx - 1u | 0xfffffffeu) + 1u;
     }
 E_102abd91:
-    t10 = xi_ld32(XI_PTR(unsigned char *, ecx * 4u + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20))));
+    t10 = xi_ld32(XI_PTR(unsigned char *, ecx * 4u + (uint32_t)(pnx_sp0_src + (uint32_t)(-20))));
     xi_st32(XI_PTR(unsigned char *, esi * 4u + arg_0x10), (uint32_t)(t10));
     goto L_102abd9c;
 }

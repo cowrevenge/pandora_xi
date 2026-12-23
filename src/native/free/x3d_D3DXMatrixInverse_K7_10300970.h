@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void x3d_D3DXMatrixInverse_K7(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t edx);
+void x3d_D3DXMatrixInverse_K7(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t edx, uint32_t pnx_sp0_src);

@@ -3,12 +3,11 @@
 #include "Rand_UniformTimes_1006bf80.h"
 #include "RandAndHeader_Next_1006be20.h"
 
-uint32_t Rand_UniformTimes(uint32_t in_eax, uint32_t in_fswx, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
+uint32_t Rand_UniformTimes(uint32_t in_eax, uint32_t in_fswx, uint32_t pnx_sp0_src, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
     uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 double d1;
     uint32_t eax;
     uint32_t t2;
@@ -20,8 +19,8 @@ double d1;
     xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(float, 0x103295d8u)));
     return eax;
 L_1006bf9e: ;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t2 = RandAndHeader_Next(&pnx_callee_edx);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t2 = RandAndHeader_Next((pnx_esp - 0x4u), &pnx_callee_edx);
     t3 = xi_divu(t2, 0x186a0u);
     t4 = xi_modu(t2, 0x186a0u);
     *out_edx = t4;

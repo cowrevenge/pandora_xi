@@ -3,11 +3,10 @@
 #include "VCalibrate2_forward_for_XiEvent_CodeHitTestRect_step_Rid_HitCheckAndReturnPtr_10174830.h"
 #include "KO_Rid_HitCheckAndReturnPtr_101768a0.h"
 
-uint32_t VCalibrate2_forward_for_XiEvent_CodeHitTestRect_step_Rid_HitCheckAndReturnPtr(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edi, uint32_t *out_esi)
+uint32_t VCalibrate2_forward_for_XiEvent_CodeHitTestRect_step_Rid_HitCheckAndReturnPtr(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edi, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[152];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 112;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x50u;
 double d1;
     double d10;
     double d11;
@@ -35,7 +34,7 @@ double d1;
     xi_st32(pnx_sp0 + (-68), (uint32_t)(in_edi));
     d1 = (double)(float)(double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (4));
     xi_stf32(pnx_sp0 + (-56), (float)((float)d1));
-    xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-60), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, arg2) + (0))));
+    xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-60), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, arg2) + (0))));
     d2 = (double)(float)(double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (8));
     xi_stf32(pnx_sp0 + (-52), (float)((float)d2));
     d3 = (double)(float)(double)xi_ldf32(XI_PTR(unsigned char *, arg3) + (8));
@@ -122,10 +121,10 @@ L_10174a25: ;
     esi = 0x10376bc0u;
 L_10174a2a: ;
     xi_st32(pnx_sp0 + (-72), (uint32_t)(esi));
-    xi_st32(pnx_sp0 + (-76), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))));
-    xi_st32(pnx_sp0 + (-80), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-60))));
-    xi_st32(pnx_sp0 + (-84), xi_ld32(pnx_sp0 + (-68)));
-    t14 = KO_Rid_HitCheckAndReturnPtr((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-60)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), esi, 0u, 0u, 0u, esi, 0u, pnx_st, pnx_top, 0u);
+    xi_st32(pnx_sp0 + (-76), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-12))));
+    xi_st32(pnx_sp0 + (-80), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-60))));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x54u);
+    t14 = KO_Rid_HitCheckAndReturnPtr((uint32_t)(pnx_sp0_src + (uint32_t)(-60)), (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), esi, 0u, 0u, 0u, esi, 0u, (pnx_esp - 0x10u), pnx_st, pnx_top, 0u);
     if (t14 != 0u) goto L_10174a18;
     eax = t14;
     if ((int32_t)(esi + 0x1cu) < (int32_t)0x10376c68u)

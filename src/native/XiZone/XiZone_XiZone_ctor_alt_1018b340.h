@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void XiZone_XiZone_ctor_alt(struct XiZone *self, uint32_t in_edx, uint32_t *out_edx);
+void XiZone_XiZone_ctor_alt(struct XiZone *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx);

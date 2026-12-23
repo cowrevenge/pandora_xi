@@ -5,15 +5,16 @@
 #include "gcShopCloseSet_100f8ac0.h"
 #include "operator_delete_10311bf0.h"
 
-void recv_0x040(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void recv_0x040(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t puVar1;
-    (YkWndShop_Close((*out_ecx), (*out_eax), &pnx_callee_edx), 0u);
+    (YkWndShop_Close((*out_ecx), (*out_eax), (pnx_esp - 0x4u), &pnx_callee_edx), 0u);
       puVar1 = (uint32_t)((XI_GLOBAL(uint32_t, 0x1066451cu)) + 0x14);
       if ((int32_t)xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1066451cu))) + (20)) != 0) {
         operator_delete((int32_t)xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1066451cu))) + (20)), (*out_eax));

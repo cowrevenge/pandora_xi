@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t XiSkeletonActor_XiSkeletonActor_update_turn_while_idle(struct XiSkeletonActor *self, uint32_t in_df, uint32_t in_edx, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx);
+uint32_t XiSkeletonActor_XiSkeletonActor_update_turn_while_idle(struct XiSkeletonActor *self, uint32_t in_df, uint32_t in_edx, uint32_t in_fswx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx);

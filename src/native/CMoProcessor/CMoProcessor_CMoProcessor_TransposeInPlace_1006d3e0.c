@@ -2,11 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CMoProcessor_CMoProcessor_TransposeInPlace_1006d3e0.h"
 
-void CMoProcessor_CMoProcessor_TransposeInPlace(uint32_t arg_0x4)
+void CMoProcessor_CMoProcessor_TransposeInPlace(uint32_t pnx_sp0_src, uint32_t arg_0x4)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 double d5;
     double d6;
     uint32_t t1;

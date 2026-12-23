@@ -3,8 +3,9 @@
 #include "CD3DXCodec_A2W10V10U10_ctor_102e635e.h"
 #include "CD3DXCodec_ctor_102e2047.h"
 
-void CD3DXCodec_A2W10V10U10_ctor(uint32_t param_1, uint32_t param_2, uint32_t *out_eax, uint32_t *out_edx)
+void CD3DXCodec_A2W10V10U10_ctor(uint32_t param_1, uint32_t param_2, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
@@ -13,7 +14,7 @@ void CD3DXCodec_A2W10V10U10_ctor(uint32_t param_1, uint32_t param_2, uint32_t *o
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    CD3DXCodec_ctor(XI_CAST(unsigned char *, param_1), param_2, 0x20, 2, (*out_eax), 0u, 0u, 0u, (*out_edx), 0u, 0x20, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx);
+    CD3DXCodec_ctor(XI_CAST(unsigned char *, param_1), param_2, 0x20, 2, (*out_eax), 0u, 0u, 0u, (*out_edx), 0u, (pnx_esp - 0x10u), 0x20, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx);
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x10346350u));
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */

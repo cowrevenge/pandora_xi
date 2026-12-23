@@ -3,11 +3,10 @@
 #include "XiErrMsgGetErrCode_10017d90.h"
 #include "sqPlayOnlineGetFixedFormResourceString_103118b7.h"
 
-uint32_t XiErrMsgGetErrCode(uint32_t pnx_entry, uint32_t arg1, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t XiErrMsgGetErrCode(uint32_t pnx_entry, uint32_t arg1, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[76];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 36;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
 unsigned af;
     unsigned cf;
     uint32_t eax;
@@ -61,7 +60,7 @@ E_10017d90:
         ecx = ~ecx - 1u;
 E_10017da3:
         *out_edx = in_edx;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         (sqPlayOnlineGetFixedFormResourceString(XI_CAST(unsigned char *, 4u), edx), 0u);
         t1 = (*out_edx);
         edx = t1;
@@ -107,8 +106,8 @@ E_10017e02:
     t3 = xi_ld32(XI_PTR(unsigned char *, 0x10350990u + edx * 0x10u));
     *out_eax = t2;
     *out_edx = edx << 4u;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t4 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t3), (uint32_t)(uintptr_t)(t2));
+    pnx_esp = pnx_sp0_src - 0x4u;
+    t4 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t3), (uint32_t)(uintptr_t)(t2));
     t5 = (*out_edx);
     eax = t4;
     edx = t5;

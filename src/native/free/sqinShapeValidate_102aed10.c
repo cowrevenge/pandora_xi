@@ -3,8 +3,9 @@
 #include "sqinShapeValidate_102aed10.h"
 #include "sq_debug_printf_102858b0.h"
 
-uint32_t sqinShapeValidate(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_edx, uint32_t *out_edx)
+uint32_t sqinShapeValidate(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
 uint32_t eax;
@@ -20,7 +21,7 @@ uint32_t eax;
 E_102aed10:
     *out_edx = in_edx;
 
-    t1 = sq_debug_printf(0x103bf264u, 0u, edx, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+    t1 = sq_debug_printf(0x103bf264u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_edx);
     eax = t1;
     edx = t2;

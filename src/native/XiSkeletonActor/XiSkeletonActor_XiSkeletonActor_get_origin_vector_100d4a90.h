@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void XiSkeletonActor_XiSkeletonActor_get_origin_vector(struct XiSkeletonActor *self, uint32_t arg1, uint32_t arg2, uint32_t in_esi);
+void XiSkeletonActor_XiSkeletonActor_get_origin_vector(struct XiSkeletonActor *self, uint32_t arg1, uint32_t arg2, uint32_t in_esi, uint32_t pnx_sp0_src);

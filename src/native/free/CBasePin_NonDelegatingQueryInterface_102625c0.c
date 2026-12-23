@@ -4,12 +4,11 @@
 #include "CUnknown_NonDelegatingQueryInterface_10265a50.h"
 #include "GetInterface_10265b00.h"
 
-void CBasePin_NonDelegatingQueryInterface(uint32_t arg1, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_ecx, uint32_t *out_edx)
+void CBasePin_NonDelegatingQueryInterface(uint32_t arg1, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 unsigned af;
     unsigned cf;
     uint32_t eax;
@@ -38,12 +37,12 @@ unsigned af;
         goto L_10262605;
     }
     if (arg1 == 0u) goto L_102625f3;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    GetInterface(arg1 + 0xcu, arg3);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    GetInterface(arg1 + 0xcu, arg3, (pnx_esp - 0xcu));
     return;
 L_102625f3: ;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    GetInterface(0u, arg3);
+    pnx_esp = pnx_sp0_src - 0x8u;
+    GetInterface(0u, arg3, (pnx_esp - 0xcu));
     return;
 L_10262605: ;
     esi = eax;
@@ -58,13 +57,13 @@ L_10262605: ;
     while (ecx) { { uint32_t a = xi_ld32(XI_PTR(unsigned char *, esi) + (0)), b = xi_ld32(XI_PTR(unsigned char *, edi) + (0)), r = (uint32_t)(a - b); cf = a < b; of = ((a ^ b) & (a ^ r)) >> 31 & 1u; af = ((a ^ b ^ r) >> 4) & 1u; zf = r == 0; sf = (r >> 31) & 1u; pf = PARITY(r); } esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; if (!zf) break; }
     if (!zf) goto L_10262632;
     if (arg1 == 0u) goto L_102625f3;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    GetInterface(arg1 + 0x10u, arg3);
+    pnx_esp = pnx_sp0_src - 0x8u;
+    GetInterface(arg1 + 0x10u, arg3, (pnx_esp - 0xcu));
     return;
 L_10262632: ;
     arg_0x8 = (uint32_t)(eax);
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
+    pnx_esp = pnx_sp0_src - 0x8u;
     *out_edx = 0u;
-    CUnknown_NonDelegatingQueryInterface(arg_0x4, arg_0x8, arg_0xc, &pnx_callee_eax); return;
+    CUnknown_NonDelegatingQueryInterface(arg_0x4, arg_0x8, arg_0xc, pnx_esp, &pnx_callee_eax); return;
     return;
 }

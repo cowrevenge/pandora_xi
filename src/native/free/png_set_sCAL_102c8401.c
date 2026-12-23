@@ -2,11 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "png_set_sCAL_102c8401.h"
 
-void png_set_sCAL(uint32_t arg1, uint32_t arg2, uint32_t arg3, double arg_0x10, double arg_0x18)
+void png_set_sCAL(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t pnx_sp0_src, double arg_0x10, double arg_0x18)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 double d1;
     double d2;
     if (arg1 != 0u)

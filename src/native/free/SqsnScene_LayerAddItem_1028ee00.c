@@ -4,18 +4,16 @@
 #include "SqsnScene_LayerInit_1028efd0.h"
 #include "sqMemRealloc_10275eb0.h"
 
-uint32_t SqsnScene_LayerAddItem(uint32_t arg4, uint32_t arg5, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0x4, uint32_t *out_ecx)
+uint32_t SqsnScene_LayerAddItem(uint32_t arg4, uint32_t arg5, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_ecx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
@@ -48,8 +46,8 @@ uint32_t eax;
         edi = arg_0x4;
         t1 = arg5 * 0x2cu + 0x2cu;
         t2 = xi_ld32(XI_PTR(unsigned char *, edi) + (72));
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-        t3 = sqMemRealloc(0u, XI_CAST(unsigned char *, t1), t2, t1, 0x103ba694u, 0x1d4u, eax, in_ebp, ebx, t1, edi, in_edx, in_esi, eax, in_ebp, ebx, edi, in_edx, in_esi, t2, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+        t3 = sqMemRealloc(0u, XI_CAST(unsigned char *, t1), t2, t1, 0x103ba694u, 0x1d4u, eax, in_ebp, ebx, edi, in_edx, in_esi, in_ebp, ebx, edi, in_esi, (pnx_esp - 0x14u), t2, t1, 0x103ba694u, 0x1d4u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
         xi_st32(XI_PTR(unsigned char *, edi) + (72), (uint32_t)(t3));
         if ((int32_t)xi_ld32(XI_PTR(unsigned char *, edi) + (68)) < (int32_t)(arg5 + 1u))
         {
@@ -61,9 +59,9 @@ uint32_t eax;
 L_1028ee51: ;
             t5 = ebx + xi_ld32(XI_PTR(unsigned char *, edi) + (72));
             *out_ecx = ecx;
-            xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+            pnx_esp = pnx_sp0_src - 0x10u;
             (SqsnScene_LayerInit(t5), 0u);
-            t6 = in_ecx;
+            t6 = (*out_ecx);
             t7 = arg_0x4 - 1u;
             t8 = arg_0x4;
             arg_0x4 = (uint32_t)(t7);
@@ -82,14 +80,14 @@ L_1028ee51: ;
     t10 = xi_ld32(XI_PTR(unsigned char *, arg5 * 0x2cu + xi_ld32(XI_PTR(unsigned char *, edi) + (72)) + 4u)) * 0x90u;
     t11 = xi_ld32(XI_PTR(unsigned char *, arg5 * 0x2cu + xi_ld32(XI_PTR(unsigned char *, edi) + (72)) + 0x28u));
     t12 = xi_ld32(XI_PTR(unsigned char *, edi) + (72));
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t13 = sqMemRealloc(0u, XI_CAST(unsigned char *, t10), t11, t10, 0x103ba694u, 0x1dcu, eax, in_ebp, ebx, t10, edi, in_edx, in_esi, eax, in_ebp, ebx, edi, in_edx, in_esi, t11, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    pnx_esp = pnx_sp0_src - 0x10u;
+    t13 = sqMemRealloc(0u, XI_CAST(unsigned char *, t10), t11, t10, 0x103ba694u, 0x1dcu, eax, in_ebp, ebx, edi, in_edx, in_esi, in_ebp, ebx, edi, in_esi, (pnx_esp - 0x14u), t11, t10, 0x103ba694u, 0x1dcu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     xi_st32(XI_PTR(unsigned char *, arg5 * 0x2cu + xi_ld32(XI_PTR(unsigned char *, edi) + (72)) + 0x28u), (uint32_t)(t13));
     t14 = xi_ld32(XI_PTR(unsigned char *, arg5 * 0x2cu + xi_ld32(XI_PTR(unsigned char *, edi) + (72)) + 4u)) << 2u;
     t15 = xi_ld32(XI_PTR(unsigned char *, arg5 * 0x2cu + xi_ld32(XI_PTR(unsigned char *, edi) + (72)) + 0x24u));
     t16 = xi_ld32(XI_PTR(unsigned char *, edi) + (72));
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
-    t17 = sqMemRealloc(0u, XI_CAST(unsigned char *, t14), t15, t14, 0x103ba694u, 0x1ddu, eax, in_ebp, ebx, t14, edi, in_edx, in_esi, eax, in_ebp, ebx, edi, in_edx, in_esi, t15, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    pnx_esp = pnx_sp0_src - 0x10u;
+    t17 = sqMemRealloc(0u, XI_CAST(unsigned char *, t14), t15, t14, 0x103ba694u, 0x1ddu, t11, t10, 0x103ba694u, edi, in_edx, in_esi, in_ebp, ebx, edi, in_esi, (pnx_esp - 0x28u), t15, t14, 0x103ba694u, 0x1ddu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     xi_st32(XI_PTR(unsigned char *, arg5 * 0x2cu + xi_ld32(XI_PTR(unsigned char *, edi) + (72)) + 0x24u), (uint32_t)(t17));
     t18 = xi_ld32(XI_PTR(unsigned char *, arg5 * 0x2cu + xi_ld32(XI_PTR(unsigned char *, edi) + (72)) + 4u)) - 1u;
     xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg5 * 0x2cu + xi_ld32(XI_PTR(unsigned char *, edi) + (72)) + 0x24u)) + xi_ld32(XI_PTR(unsigned char *, arg5 * 0x2cu + xi_ld32(XI_PTR(unsigned char *, edi) + (72)) + 4u)) * 4u - 4u), (uint32_t)(t18));

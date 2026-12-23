@@ -7,7 +7,7 @@ uint32_t Util_Copy16Bytes(unsigned char *self, uint32_t src, uint32_t edx_in, ui
     uint32_t offset = 0u;
     uint32_t dest = 0u;
 offset = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(src - (uint32_t)(uintptr_t)(self)));
-    dest = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
+    dest = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)));
     uint32_t edx = edx_in;
 
     for (uint32_t i = 0u; i < 16u; ++i)

@@ -2,11 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "item_info_format_imbue_puzzle_line_inner_step_shared_step_inner_step_100fe150.h"
 
-uint32_t item_info_format_imbue_puzzle_line_inner_step_shared_step_inner_step(uint32_t arg3, uint32_t in_ebx, uint32_t in_edx, uint32_t arg_0x4, uint32_t arg_0x8)
+uint32_t item_info_format_imbue_puzzle_line_inner_step_shared_step_inner_step(uint32_t arg3, uint32_t in_ebx, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
@@ -38,7 +36,7 @@ uint32_t eax;
 L_100fe178: ;
     if ((uint16_t)ecx == 0u)
     {
-        xi_st8(XI_PTRP(unsigned char *, pnx_sp0) + (4), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, ebp) + (0))));
+        xi_st8(XI_PTR(unsigned char *, pnx_sp0_src) + (4), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, ebp) + (0))));
         ecx = 8u;
         ebp = ebp + 1u;
     }

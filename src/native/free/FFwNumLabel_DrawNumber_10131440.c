@@ -3,16 +3,15 @@
 #include "FFwNumLabel_DrawNumber_10131440.h"
 #include "FFwTextLabel_DrawString_10131340.h"
 
-void FFwNumLabel_DrawNumber(unsigned char *self, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t arg_0x4)
+void FFwNumLabel_DrawNumber(unsigned char *self, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[128];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 88;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x38u;
 uint32_t eax;
     uint32_t ebx;
     uint32_t edi;
@@ -68,7 +67,7 @@ L_10131461: ;
     }
     arg_0x4 = (uint32_t)((uint8_t)ebx);
     t1 = arg_0x4;
-    xi_st8(XI_PTR(unsigned char *, ((uint32_t)(uintptr_t)(pnx_sp0) + (0)) + (uint8_t)t1 - 0x20u), (uint8_t)(0u));
+    xi_st8(XI_PTR(unsigned char *, (pnx_sp0_src + (uint32_t)(0)) + (uint8_t)t1 - 0x20u), (uint8_t)(0u));
     if ((uint8_t)ebx == 0u)
     {
         esi = t1;
@@ -79,7 +78,7 @@ L_10131461: ;
         t3 = xi_mods((uint32_t)(int16_t)eax, 0xau);
         arg_0x4 = (uint32_t)((uint8_t)((uint8_t)ebx - 1u));
         t4 = arg_0x4;
-        xi_st8(XI_PTR(unsigned char *, ((uint32_t)(uintptr_t)(pnx_sp0) + (0)) + (uint8_t)t4 - 0x20u), (uint8_t)((uint8_t)((uint8_t)t3 + 0x30u)));
+        xi_st8(XI_PTR(unsigned char *, (pnx_sp0_src + (uint32_t)(0)) + (uint8_t)t4 - 0x20u), (uint8_t)((uint8_t)((uint8_t)t3 + 0x30u)));
         if ((uint8_t)((uint8_t)ebx - 1u) == 0u)
         {
             esi = t4;
@@ -94,7 +93,7 @@ L_101314b5: ;
         t6 = xi_mods((uint32_t)(int16_t)eax, 0xau);
         arg_0x4 = (uint32_t)((uint8_t)((uint8_t)ebx - 1u));
         t7 = arg_0x4;
-        xi_st8(XI_PTR(unsigned char *, ((uint32_t)(uintptr_t)(pnx_sp0) + (0)) + (uint8_t)t7 - 0x20u), (uint8_t)((uint8_t)((uint8_t)t6 + 0x30u)));
+        xi_st8(XI_PTR(unsigned char *, (pnx_sp0_src + (uint32_t)(0)) + (uint8_t)t7 - 0x20u), (uint8_t)((uint8_t)((uint8_t)t6 + 0x30u)));
         if ((uint8_t)((uint8_t)ebx - 1u) != 0u)
         {
             eax = t5;
@@ -106,10 +105,10 @@ L_101314b5: ;
     }
 L_10131503: ;
     xi_st32(pnx_sp0 + (-52), (uint32_t)(arg2));
-    t9 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (0)) + (uint8_t)esi - 0x20u;
+    t9 = (uint32_t)(pnx_sp0_src + (uint32_t)(0)) + (uint8_t)esi - 0x20u;
     xi_st32(pnx_sp0 + (-56), (uint32_t)(t9));
-    xi_st32(pnx_sp0 + (-60), xi_ld32(pnx_sp0 + (-48)));
-    (FFwTextLabel_DrawString((unsigned char *)(uintptr_t)(uintptr_t)(self), t9, arg2, in_ebp, ebx, edi, edx, esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x3cu);
+    (FFwTextLabel_DrawString((unsigned char *)(uintptr_t)(uintptr_t)(self), t9, arg2, in_ebp, ebx, edi, edx, esi, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     return;
 L_101314e4: ;
     if ((uint8_t)ebx != 0u)
@@ -118,7 +117,7 @@ L_101314e4: ;
         {
             arg_0x4 = (uint32_t)((uint8_t)((uint8_t)ebx - 1u));
             t8 = arg_0x4;
-            xi_st8(XI_PTR(unsigned char *, ((uint32_t)(uintptr_t)(pnx_sp0) + (0)) + (uint8_t)t8 - 0x20u), (uint8_t)(0x2du));
+            xi_st8(XI_PTR(unsigned char *, (pnx_sp0_src + (uint32_t)(0)) + (uint8_t)t8 - 0x20u), (uint8_t)(0x2du));
             esi = t8;
         }
     }

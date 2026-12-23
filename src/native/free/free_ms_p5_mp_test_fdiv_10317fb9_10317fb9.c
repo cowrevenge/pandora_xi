@@ -3,14 +3,12 @@
 #include "free_ms_p5_mp_test_fdiv_10317fb9_10317fb9.h"
 #include "free_ms_p5_test_fdiv_10317f7b_10317f7b.h"
 
-void free_ms_p5_mp_test_fdiv_10317fb9(uint32_t pnx_entry, unsigned char *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void free_ms_p5_mp_test_fdiv_10317fb9(uint32_t pnx_entry, unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_ebp = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -31,7 +29,7 @@ uint32_t eax;
 E_10317fb9:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
-    t1 = pnx_gcall((uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x1032914cu))), 0x10u, 0u, 0u, 0u, 1u, 0x1034a2f4u);   /* kernel32.dll!GetModuleHandleA */
+    t1 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x1032914cu))), 0x10u, 0u, 0u, 0u, 1u, 0x1034a2f4u);   /* kernel32.dll!GetModuleHandleA */
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 == 0u)
@@ -48,8 +46,8 @@ E_10317fc8:
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t4 = pnx_gcall((uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x10329138u))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(eax), 0x1034a2d8u);   /* kernel32.dll!GetProcAddress */
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t4 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x10329138u))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(eax), 0x1034a2d8u);   /* kernel32.dll!GetProcAddress */
     t5 = (*out_ecx);
     t6 = (*out_edx);
     if (t4 == 0u)
@@ -63,13 +61,13 @@ E_10317fc8:
     ecx = t5;
     edx = t6;
 E_10317fd8:
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    pnx_gcall((uint32_t)(uintptr_t)(eax), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(eax), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 0u);
     return;
 L_10317fdd: ;
 E_10317fdd:
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_edx = edx;
-    free_ms_p5_test_fdiv_10317f7b(0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp); return;
+    free_ms_p5_test_fdiv_10317f7b(0u, pnx_esp, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebp); return;
     return;
 }

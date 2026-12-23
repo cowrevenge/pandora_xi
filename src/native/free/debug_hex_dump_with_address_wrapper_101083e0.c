@@ -3,7 +3,7 @@
 #include "debug_hex_dump_with_address_wrapper_101083e0.h"
 #include "debug_hex_dump_with_address_10108b50.h"
 
-void debug_hex_dump_with_address_wrapper(uint32_t arg1, uint32_t in_edx, uint32_t *out_edx)
+void debug_hex_dump_with_address_wrapper(uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -11,9 +11,8 @@ void debug_hex_dump_with_address_wrapper(uint32_t arg1, uint32_t in_edx, uint32_
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t edi;
     uint32_t edx;
@@ -39,8 +38,8 @@ uint32_t eax;
         edi = 0u;
 L_10108407: ;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        t1 = (debug_hex_dump_with_address(esi, XI_CAST(unsigned char *, edi), 0u, 0u, 0u, eax, 0u, 0u, edi, esi, 0u, 0u, 0u, 0u, 0u, 0u, edi, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+        t1 = (debug_hex_dump_with_address(esi, XI_CAST(unsigned char *, edi), 0u, 0u, 0u, eax, 0u, 0u, edi, esi, 0u, 0u, 0u, 0u, 0u, 0u, edi, esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         t2 = (*out_edx);
         if (xi_ld32(XI_PTR(unsigned char *, esi) + (4)) != 0u)
         {

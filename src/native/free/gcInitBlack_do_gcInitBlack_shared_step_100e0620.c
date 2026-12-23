@@ -4,12 +4,11 @@
 #include "gcInitBlack_do_game_do_FindByNormalizedName_shared_step_100e0680.h"
 #include "gcInitBlack_shared_step_100e05c0.h"
 
-void gcInitBlack_do_gcInitBlack_shared_step(unsigned char *self, uint32_t arg3, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void gcInitBlack_do_gcInitBlack_shared_step(unsigned char *self, uint32_t arg3, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
@@ -30,7 +29,7 @@ uint32_t eax;
     {
         *out_eax = in_eax;
         *out_edx = in_edx;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         t1 = (gcInitBlack_shared_step(), 0u);
         t2 = (*out_ecx);
         t3 = (*out_edx);
@@ -49,7 +48,7 @@ uint32_t eax;
 L_100e0644: ;
         *out_ecx = ecx;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
+        pnx_esp = pnx_sp0_src - 0x8u;
         (gcInitBlack_do_game_do_FindByNormalizedName_shared_step(XI_CAST(uint32_t *, edi), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t4 = (*out_ecx);
         t5 = (*out_edx);

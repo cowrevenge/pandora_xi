@@ -5,8 +5,9 @@
 #include "StAvatar_ReleaseMemory_10251d00.h"
 #include "StDancer_fn_10251940_10251940.h"
 
-void StAvatar_SetActive(uint32_t *param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void StAvatar_SetActive(uint32_t *param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -48,8 +49,8 @@ void StAvatar_SetActive(uint32_t *param_1, uint32_t param_2, uint32_t param_3, u
           return;
         }
         if ((uVar1 & 4) != 0) {
-          StAvatarFini(XI_CAST(unsigned char *, (*out_ecx)), 275157336u, in_eax, 0u, 0u, (*out_edx), 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-          StAvatar_ReleaseMemory(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx), &pnx_callee_ecx, &pnx_callee_edx);
+          StAvatarFini(XI_CAST(unsigned char *, (*out_ecx)), 275157336u, 0u, 0u, 0u, 0u, 0u, (*out_edx), 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+          StAvatar_ReleaseMemory(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx), (pnx_esp - 0x4u), &pnx_callee_ecx, &pnx_callee_edx);
         }
         *(uint32_t *)((char *)(param_1) + 4u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 4u)) & 0xfffffffd);
 ;

@@ -6,7 +6,7 @@
 uint32_t AtelIdle_wraps_GetMaskedFlagByte_b(uint32_t in_eax, uint32_t *out_ecx)
 {
     uint32_t pnx_callee_eax = 0u;
-(Acter_GetMaskedFlagByte(0u, &pnx_callee_eax), 0u);
+(Acter_GetMaskedFlagByte(&pnx_callee_eax), 0u);
 
     const uint32_t ecx = (XI_GLOBAL(uint32_t, 0x10480800u));
     const uint32_t al = (uint32_t)(uint8_t)in_eax;

@@ -3,11 +3,9 @@
 #include "sound_command_stop_effect_1024b840.h"
 #include "sound_command_stop_effect_inner_step_1024afa0.h"
 
-uint32_t sound_command_stop_effect(uint32_t eax, uint32_t edx, uint32_t in_eax, uint32_t arg_0x4, uint32_t *out_edx)
+uint32_t sound_command_stop_effect(uint32_t eax, uint32_t edx, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[76];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 const unsigned char *arg_addr = pnx_sp0 + (4);
     const uint32_t p = arg_0x4;
     const uint32_t v = xi_ld32(XI_PTR(unsigned char *, p) + (0));

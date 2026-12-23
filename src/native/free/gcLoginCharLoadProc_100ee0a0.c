@@ -5,11 +5,10 @@
 #include "pol_viewer_api_slot_2bc_1030ffcb.h"
 #include "sqPlayOnlineLoadCharacterListCheck_1030ffd6.h"
 
-uint32_t gcLoginCharLoadProc(uint32_t pnx_entry, uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t in_sf, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t gcLoginCharLoadProc(uint32_t pnx_entry, uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t in_sf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[76];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 36;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -77,8 +76,8 @@ E_100ee0c2:
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t4 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 8u, 9u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
+    t4 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 8u, 9u);
     t5 = (*out_ecx);
     t6 = (*out_edx);
     eax = t4;
@@ -87,7 +86,7 @@ E_100ee0c2:
 E_100ee0d5:
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
+    pnx_esp = pnx_sp0_src - 0xcu;
     t7 = gcLoginSetInfoMationString(eax);
     t8 = (*out_ecx);
     t9 = (*out_edx);
@@ -96,8 +95,8 @@ E_100ee0d5:
     edx = t9;
 E_100ee0db:
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-4)));
-    t10 = pnx_gcall(0x1030ffcbu, 0x0u, 0u, 0u, 0u, 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
+    t10 = pnx_gcall_at(pnx_esp, 0x1030ffcbu, 0x0u, 0u, 0u, 0u, 0u);
     eax = t10;
 E_100ee0e3:
     xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (79528), (uint32_t)(eax));
@@ -118,7 +117,7 @@ L_100ee105: ;
 E_100ee105:
     t2 = xi_ld32(XI_PTR(unsigned char *, ecx) + (79528));
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t3 = (sqPlayOnlineLoadCharacterListCheck(XI_CAST(unsigned char *, t2), edx), 0u);
     eax = t3;
 E_100ee111:

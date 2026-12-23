@@ -3,11 +3,10 @@
 #include "free_ld12told_10323863_10323863.h"
 #include "free_RoundMan_10323570_10323570.h"
 
-uint32_t free_ld12told_10323863(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_edi, uint32_t in_esi)
+uint32_t free_ld12told_10323863(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src)
 {
-    unsigned char pnx_frame[108];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 68;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x24u;
 uint32_t ecx;
     uint32_t edi;
     uint32_t esi;
@@ -29,11 +28,11 @@ uint32_t ecx;
     xi_st32(pnx_sp0 + (-20), (uint32_t)(t2));
     t3 = xi_ld16(XI_PTR(unsigned char *, arg1) + (0)) << 0x10u;
     xi_st32(pnx_sp0 + (-12), (uint32_t)(t3));
-    xi_st32(pnx_sp0 + (-36), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20))));
+    xi_st32(pnx_sp0 + (-36), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-20))));
     t4 = xi_ld32(XI_PTR(unsigned char *, arg1) + (2));
     xi_st32(pnx_sp0 + (-16), (uint32_t)(t4));
-    xi_st32(pnx_sp0 + (-40), xi_ld32(pnx_sp0 + (-20)));
-    t5 = free_RoundMan_10323570(t4, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20)), 0x40u, in_edi, in_esi);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x28u);
+    t5 = free_RoundMan_10323570(t4, (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), 0x40u, in_edi, in_esi, 0x40u);
     if (t5 == 0u)
     {
         esi = t1 & 0x7fffu;

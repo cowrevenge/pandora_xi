@@ -4,8 +4,9 @@
 #include "CTkInputCtrl_fn_10123a70_10123a70.h"
 #include "CTkMenuMng_HaveActiveWindow_1015edb0.h"
 
-void XiAtelBuff_do_HaveActiveWindow_a(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void XiAtelBuff_do_HaveActiveWindow_a(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -15,7 +16,7 @@ void XiAtelBuff_do_HaveActiveWindow_a(uint32_t *out_eax, uint32_t *out_ecx, uint
     char cVar1;
     cVar1 = CTkMenuMng_HaveActiveWindow(XI_CAST(unsigned char *, (*out_ecx)), &pnx_callee_ecx);
       if (cVar1 == '\0') {
-        cVar1 = CTkInputCtrl_fn_10123a70(0x3e, 0xf, 1, (*out_ecx), (*out_edx), (*out_edx), 0xf, 0xffffffff, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        cVar1 = CTkInputCtrl_fn_10123a70(0x3e, 0xf, 1, (*out_edx), (pnx_esp - 0x14u), 0xf, 0xffffffff, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         if (cVar1 != '\0') {
           *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;
         }

@@ -3,14 +3,15 @@
 #include "VCalibrate2_forward_for_CMoRidRes_register_collision_resource_step_AllocObject_step_AllocObject_10174790.h"
 #include "Mem_AllocObject_10028640.h"
 
-void VCalibrate2_forward_for_CMoRidRes_register_collision_resource_step_AllocObject_step_AllocObject(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void VCalibrate2_forward_for_CMoRidRes_register_collision_resource_step_AllocObject_step_AllocObject(uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t puVar1;
-    puVar1 = (uint32_t)Mem_AllocObject(XI_CAST(unsigned char *, (*out_ecx)), 20u, 4u, (*out_edx), (*out_edx), &pnx_callee_edx);
+    puVar1 = (uint32_t)Mem_AllocObject(XI_CAST(unsigned char *, (*out_ecx)), 20u, 4u, (*out_edx), (pnx_esp - 0xcu), &pnx_callee_edx);
       xi_st32(XI_PTR(unsigned char *, puVar1) + (0), (uint32_t)(0));
       xi_st32(XI_PTR(unsigned char *, puVar1) + (4), (uint32_t)(0));
       xi_st32(XI_PTR(unsigned char *, puVar1) + (8), (uint32_t)(0));

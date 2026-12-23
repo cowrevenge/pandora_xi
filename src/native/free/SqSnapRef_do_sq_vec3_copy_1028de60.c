@@ -3,11 +3,10 @@
 #include "SqSnapRef_do_sq_vec3_copy_1028de60.h"
 #include "sq_vec3_copy_10274670.h"
 
-void SqSnapRef_do_sq_vec3_copy(uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg_0xc)
+void SqSnapRef_do_sq_vec3_copy(uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t pnx_sp0_src, uint32_t arg_0xc)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
@@ -44,7 +43,7 @@ uint32_t eax;
 L_1028dea0: ;
         t2 = arg_0xc + xi_ld32(XI_PTR(unsigned char *, arg5 + esi - arg4)) * 0xcu;
         t3 = ebp + xi_ld32(XI_PTR(unsigned char *, esi) + (0)) * 0xcu;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         (sq_vec3_copy(XI_CAST(uint32_t *, t3), XI_CAST(uint32_t *, t2)), 0u);
         if (ebx != 1u)
         {

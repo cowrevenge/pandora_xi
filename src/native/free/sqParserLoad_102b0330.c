@@ -4,11 +4,10 @@
 #include "fn_10313fa8_10313fa8.h"
 #include "sq_debug_printf_102858b0.h"
 
-uint32_t sqParserLoad(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t sqParserLoad(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 unsigned af;
     unsigned cf;
     uint32_t eax;
@@ -39,8 +38,8 @@ unsigned af;
     edx = in_edx;
 L_102b0346: ;
     *out_ecx = ecx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t2 = fn_10313fa8(arg1, 0x3ffu, arg2, in_edi, 0u, (*out_ecx), edx);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t2 = fn_10313fa8(arg1, 0x3ffu, arg2, in_edi, 0u, (*out_ecx), edx, (pnx_esp - 0x14u));
     t3 = (*out_ecx);
     t4 = (*out_edx);
     if (t2 == 0u)
@@ -76,11 +75,11 @@ L_102b037f: ;
     {
         *out_eax = eax;
         *out_ecx = ecx;
-        xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
-        t7 = sq_debug_printf(0x103b379cu, ecx, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        pnx_esp = pnx_sp0_src - 0x8u;
+        t7 = sq_debug_printf(0x103b379cu, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t8 = (*out_ecx);
-        xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-24)));
-        t9 = sq_debug_printf(0x103bf72cu, ecx, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        pnx_esp = pnx_sp0_src - 0x10u;
+        t9 = sq_debug_printf(0x103bf72cu, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         eax = t9;
     }
     return eax & 0xffffff00u;

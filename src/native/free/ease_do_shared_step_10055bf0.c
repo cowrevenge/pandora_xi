@@ -4,11 +4,12 @@
 #include "BeginEffectOffscreenPass_shared_step_100746a0.h"
 #include "Lobby_noop_indirect_10044850.h"
 
-void ease_do_shared_step(uint32_t pnx_entry, unsigned char *self, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_esi)
+void ease_do_shared_step(uint32_t pnx_entry, unsigned char *self, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[96];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 56;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x18u;
 uint32_t esi;
     uint32_t loc_10;
     uint32_t loc_14;
@@ -39,9 +40,9 @@ E_10055bf0:
     t6 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047cf7cu)) + xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047cf7cu))) + (2704)) * 4u + 0xa10u));
     t7 = xi_ld32(self + (0));
     xi_st32(XI_PTR(unsigned char *, t5) + (2704), (uint32_t)(t4));
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-24)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
 
-    (BeginEffectOffscreenPass_shared_step(0u, t6, 0u), 0u);
+    (BeginEffectOffscreenPass_shared_step(0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     esi = t6;
     loc_14 = t1;
     loc_10 = t7;
@@ -55,7 +56,7 @@ E_10055c31:
     xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(loc_14));
     xi_st32(XI_PTR(unsigned char *, esi) + (52), (uint32_t)(loc_c));
     xi_st32(XI_PTR(unsigned char *, esi) + (56), (uint32_t)(loc_8));
-    xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-32)));
+    pnx_esp = pnx_sp0_src - 0x20u;
 
     (Lobby_noop_indirect(), 0u);
 E_10055c68:

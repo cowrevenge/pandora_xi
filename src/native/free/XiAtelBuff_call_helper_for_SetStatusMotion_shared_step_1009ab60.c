@@ -3,11 +3,10 @@
 #include "XiAtelBuff_call_helper_for_SetStatusMotion_shared_step_1009ab60.h"
 #include "CodeCHOCOBO_7XiEventFv_forward_helper_shared_step_1009ac20.h"
 
-void XiAtelBuff_call_helper_for_SetStatusMotion_shared_step(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_ebx, uint32_t in_edi, uint32_t *out_edx)
+void XiAtelBuff_call_helper_for_SetStatusMotion_shared_step(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_ebx, uint32_t in_edi, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[96];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 56;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x18u;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
@@ -44,8 +43,8 @@ L_1009ab81: ;
         eax = 3u;
     }
     xi_st16(pnx_sp0 + (-10), (uint16_t)((uint16_t)eax));
-    xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20))));
-    xi_st32(pnx_sp0 + (-28), xi_ld32(pnx_sp0 + (-20)));
-    t2 = (uint32_t)(uintptr_t)((CodeCHOCOBO_7XiEventFv_forward_helper_shared_step((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20))), 0u));
+    xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-20))));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x1cu);
+    t2 = (uint32_t)(uintptr_t)((CodeCHOCOBO_7XiEventFv_forward_helper_shared_step((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), (uint32_t)(pnx_sp0_src + (uint32_t)(-20))), 0u));
     return;
 }

@@ -4,11 +4,9 @@
 #include "GetMapIdx_101f75c0.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
-void YkWndMapMain_world_to_map_pos(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, float arg_0x10, float arg_0x14, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+void YkWndMapMain_world_to_map_pos(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t pnx_sp0_src, float arg_0x10, float arg_0x14, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 double d10;
     double d4;
     double d5;
@@ -22,7 +20,7 @@ double d10;
     uint32_t t8;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
-    t1 = GetMapIdx(arg1, pnx_st, pnx_top, 0u);
+    t1 = GetMapIdx(arg1, arg1, pnx_st, pnx_top, 0u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     d4 = xi_fpop(pnx_st, pnx_top);

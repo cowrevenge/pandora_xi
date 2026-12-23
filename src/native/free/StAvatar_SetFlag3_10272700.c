@@ -3,11 +3,10 @@
 #include "StAvatar_SetFlag3_10272700.h"
 #include "SqsnScene_SetItemByte18_1028ed00.h"
 
-void StAvatar_SetFlag3(unsigned char *self, uint32_t arg1)
+void StAvatar_SetFlag3(unsigned char *self, uint32_t arg1, uint32_t pnx_sp0_src)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     if (arg1 != 0xffffffffu) goto L_1027272a;
@@ -19,21 +18,21 @@ uint32_t eax;
     }
     eax = (XI_GLOBAL(uint32_t, 0x1099b184u));
     ecx = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099b184u))) + (156)));
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     (SqsnScene_SetItemByte18(0x1099b13cu, 3u, 1u), 0u);
     return;
 L_1027272a: ;
     if (arg1 != 1u)
     {
         eax = arg1;
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         goto L_10272740;
     }
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     (SqsnScene_SetItemByte18(0x1099b13cu, 3u, arg1), 0u);
     return;
 L_10272740: ;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     (SqsnScene_SetItemByte18(0x1099b13cu, 3u, 0u), 0u);
     return;
 }

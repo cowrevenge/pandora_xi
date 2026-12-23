@@ -5,16 +5,15 @@
 #include "fn_10312090_10312090.h"
 #include "xiGetTime_100dbe10.h"
 
-void FDtXi_FDtXi_add_operation_record(uint32_t pnx_entry, struct FDtXi *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void FDtXi_FDtXi_add_operation_record(uint32_t pnx_entry, struct FDtXi *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[96];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 56;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x18u;
 uint32_t cf;
     uint32_t eax;
     uint32_t ebp;
@@ -62,8 +61,8 @@ uint32_t cf;
     default: break;
     }
 E_10114750:
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-24)));
-    t1 = xiGetTime(0u, XI_PTRP(unsigned char *, self), edx, edx, (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
+    t1 = xiGetTime(0u, XI_PTRP(unsigned char *, self), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx));
     ecx = 1u;
     edx = ((uint32_t)(uintptr_t)self->field_0x284);
     loc_8 = t1;
@@ -174,7 +173,7 @@ E_1011483d:
     {
 E_10114852:
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
+    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
         t3 = fn_10312090(esi + 0x28cu, arg4, 0x10u, esi + 0x28cu, (*out_edx), (uint32_t *)(uintptr_t)(out_edx));
         t4 = (*out_edx);
         xi_st8(XI_PTR(unsigned char *, esi) + (667), (uint8_t)(0u));
@@ -183,8 +182,8 @@ E_10114852:
     }
 E_1011486b:
     xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(loc_8));
-    xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    (FDtXiErrorReportCtrl_AddLobbyOperationRecord(0u, XI_PTRP(unsigned char *, self), in_df, ebp, in_ebx, edi, edx, esi, ebp, in_ebx, edi, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
+    (FDtXiErrorReportCtrl_AddLobbyOperationRecord(0u, XI_PTRP(unsigned char *, self), in_df, ebp, in_ebx, edi, edx, esi, ebp, in_ebx, edi, esi, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -221,7 +220,7 @@ E_10114886:
         esi = ebp * 0x1cu + (uint32_t)(uintptr_t)(self);
 E_101148cd:
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
+    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
         fn_10312090(eax, arg4, 0x10u, eax, (*out_edx), (uint32_t *)(uintptr_t)(out_edx));
         t6 = (*out_edx);
         xi_st8(XI_PTR(unsigned char *, esi) + (667), (uint8_t)(0u));
@@ -229,8 +228,8 @@ E_101148cd:
     }
 E_101148e0:
     xi_st32(XI_PTR(unsigned char *, ebp * 0x1cu + (uint32_t)(uintptr_t)(self) + 0x284u), (uint32_t)(loc_8));
-    xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    (FDtXiErrorReportCtrl_AddLobbyOperationRecord(0u, XI_PTRP(unsigned char *, self), in_df, ebp, in_ebx, edi, edx, esi, ebp, in_ebx, edi, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
+    (FDtXiErrorReportCtrl_AddLobbyOperationRecord(0u, XI_PTRP(unsigned char *, self), in_df, ebp, in_ebx, edi, edx, esi, ebp, in_ebx, edi, esi, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;

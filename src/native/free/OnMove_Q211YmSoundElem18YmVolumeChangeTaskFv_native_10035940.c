@@ -7,11 +7,10 @@
 #include "YmSoundElem__SetZoneVolume_10035fb0.h"
 #include "YmSoundElem_fn_100360f0_100360f0.h"
 
-uint32_t OnMove_Q211YmSoundElem18YmVolumeChangeTaskFv_native(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t OnMove_Q211YmSoundElem18YmVolumeChangeTaskFv_native(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[80];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 40;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x8u;
 double d10;
     double d4;
     double d5;
@@ -58,7 +57,7 @@ double d10;
 E_10035940:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     t1 = CTkInputCtrl_fn_10014cf0(in_eax, 0u, pnx_st, pnx_top, 0u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
@@ -81,8 +80,8 @@ E_1003595c:
     *out_eax = xi_ld32(self + (0));
     *out_edx = edx;
     t7 = xi_ld32(self + (0));
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t8 = (uint32_t)(uintptr_t)(pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t7) + (24))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 1u));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+    t8 = (uint32_t)(uintptr_t)(pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t7) + (24))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 1u));
     t9 = (*out_edx);
     eax = t8;
     edx = t9;
@@ -117,8 +116,8 @@ L_10035996: ;
 E_10035996:
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t18 = (YmSoundElem__SetSystemVolume(cow_f2bits(loc_4_f), pnx_st, pnx_top, 0u), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+    t18 = (YmSoundElem__SetSystemVolume(cow_f2bits(loc_4_f), cow_f2bits(loc_4_f), pnx_st, pnx_top, 0u), 0u);
     t19 = (*out_edx);
     eax = t18;
     edx = t19;
@@ -130,8 +129,8 @@ L_100359a8: ;
 E_100359a8:
     *out_eax = eax;
     *out_edx = cow_f2bits(loc_4_f);
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t16 = (YmSoundElem__SetEffectVolume(cow_f2bits(loc_4_f), pnx_st, pnx_top, 0u), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+    t16 = (YmSoundElem__SetEffectVolume(cow_f2bits(loc_4_f), cow_f2bits(loc_4_f), pnx_st, pnx_top, 0u), 0u);
     t17 = (*out_edx);
     eax = t16;
     edx = t17;
@@ -143,8 +142,8 @@ L_100359ba: ;
 E_100359ba:
     *out_eax = cow_f2bits(loc_4_f);
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t14 = (YmSoundElem__SetZoneVolume(XI_CAST(unsigned char *, cow_f2bits(loc_4_f)), ecx, edx, 0u, edx, cow_f2bits(loc_4_f), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+    t14 = (YmSoundElem__SetZoneVolume(XI_CAST(unsigned char *, cow_f2bits(loc_4_f)), edx, 0u, (pnx_esp - 0x8u), cow_f2bits(loc_4_f), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t15 = (*out_edx);
     eax = t14;
     edx = t15;
@@ -155,8 +154,8 @@ E_100359c4:
 L_100359cc: ;
 E_100359cc:
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
-    t12 = (YmSoundElem_fn_100360f0(XI_CAST(struct YmSoundElem *, cow_f2bits(loc_4_f)), cow_f2bits(loc_4_f), in_esi, cow_f2bits(loc_4_f), 0u, (*out_edx), cow_f2bits(loc_4_f), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    pnx_esp = pnx_sp0_src - 0x0u;
+    t12 = (YmSoundElem_fn_100360f0(XI_CAST(struct YmSoundElem *, cow_f2bits(loc_4_f)), cow_f2bits(loc_4_f), in_esi, cow_f2bits(loc_4_f), (pnx_esp - 0x10u), cow_f2bits(loc_4_f), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t13 = (*out_edx);
     eax = t12;
     edx = t13;

@@ -3,13 +3,14 @@
 #include "Sky_forward_indirect_a_1003ddf0.h"
 #include "CMoDistModelElem_forward_indirect_forward_helper_shared_step_1006adc0.h"
 
-void Sky_forward_indirect_a(uint32_t in_eax, uint32_t in_edx, uint32_t in_esi)
+void Sky_forward_indirect_a(uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
 ;
 
-    CMoDistModelElem_forward_indirect_forward_helper_shared_step(0u, XI_CAST(unsigned char *, 0x1047b994u), in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi); return;
+    CMoDistModelElem_forward_indirect_forward_helper_shared_step(0u, XI_CAST(unsigned char *, 0x1047b994u), in_esi, in_esi, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi); return;
 }

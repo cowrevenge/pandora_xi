@@ -3,13 +3,12 @@
 #include "script_do_script_value_set_string_10067cd0.h"
 #include "script_value_set_string_100679e0.h"
 
-uint32_t script_do_script_value_set_string(unsigned char *self, uint32_t param_2, uint32_t eax, uint32_t ebp, uint32_t ebx, uint32_t ecx, uint32_t edi, uint32_t edx, uint32_t esi)
+uint32_t script_do_script_value_set_string(unsigned char *self, uint32_t param_2, uint32_t eax, uint32_t ebp, uint32_t ebx, uint32_t ecx, uint32_t edi, uint32_t edx, uint32_t esi, uint32_t pnx_sp0_src)
 {
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[1096];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 1056;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x400u;
 const unsigned char *buf = pnx_sp0 - (1024);
     /*
        10067cdf: mov eax, dword ptr [ebx + 4]
@@ -137,7 +136,7 @@ const unsigned char *buf = pnx_sp0 - (1024);
 
        ecx = (uint32_t)(uintptr_t)(self), one stack argument = (uint32_t)(uintptr_t)(buf), callee pops the argument.
     */
-    (script_value_set_string((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(buf), 0u, edi, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    (script_value_set_string((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(buf), 0u, edi, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_ecx, &pnx_callee_edx), 0u);
 
     /*
        10067d2d: mov eax, ebx

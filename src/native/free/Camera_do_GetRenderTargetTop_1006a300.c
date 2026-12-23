@@ -4,11 +4,10 @@
 #include "CAcc_fn_10009e00_10009e00.h"
 #include "KO_MapLocation_fn_1000bd50_1000bd50.h"
 
-void Camera_do_GetRenderTargetTop(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edi, uint32_t machine_esi, float arg_0x4, float arg_0x8, float arg_0xc, uint32_t arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void Camera_do_GetRenderTargetTop(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, float arg_0x4, float arg_0x8, float arg_0xc, uint32_t arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[152];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 112;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x50u;
 double d1;
     double d10;
     double d11;
@@ -44,7 +43,7 @@ E_1006a300:
     xi_st32(pnx_sp0 + (-68), (uint32_t)(in_esi));
     xi_st32(pnx_sp0 + (-72), (uint32_t)(in_edi));
     d2 = (double)(XI_GLOBAL(float, 0x103295d8u));
-    edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64));
+    edi = (uint32_t)(pnx_sp0_src + (uint32_t)(-64));
     eax = 0u;
     ecx = 0x10u;
     while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)((uint32_t)eax)); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
@@ -59,7 +58,7 @@ E_1006a300:
 E_1006a325:
         *out_eax = eax;
         *out_edx = in_edx;
-        xi_st32(pnx_sp0 + (-84), xi_ld32(pnx_sp0 + (-72)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x48u);
         t3 = (CAcc_fn_10009e00((uint32_t)(uintptr_t)(xi_ld32(self + (3528))), (uint32_t *)(uintptr_t)(out_eax)), 0u);
         t4 = (*out_edx);
         t5 = xi_ld32(XI_PTR(unsigned char *, t3) + (8));
@@ -79,7 +78,7 @@ E_1006a325:
 E_1006a35b:
     d11 = xi_fr(pnx_fcw, (double)arg_0x8 - (double)arg_0x4);
     xi_st32(pnx_sp0 + (-20), (uint32_t)(0x3f800000u));
-    xi_st32(pnx_sp0 + (-76), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))));
+    xi_st32(pnx_sp0 + (-76), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-64))));
     d12 = xi_fr(pnx_fcw, (double)arg_0x8 / d11);
     xi_st32(pnx_sp0 + (-80), (uint32_t)(3u));
     d13 = xi_fr(pnx_fcw, (double)arg_0xc * (double)(XI_GLOBAL(float, 0x10329a08u)));
@@ -92,8 +91,8 @@ E_1006a35b:
     xi_stf32(pnx_sp0 + (-8), (float)((float)(double)(float)-d16));
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (72), xi_ld32(pnx_sp0 + (-72)));
-    t17 = (KO_MapLocation_fn_1000bd50((uint32_t)(uintptr_t)(xi_ld32(self + (3528))), 3u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64)), (uint32_t)(uintptr_t)(xi_ld32(self + (3528))), edx), 0u);
+    pnx_esp = pnx_sp0_src - 0x48u;
+    t17 = (KO_MapLocation_fn_1000bd50((uint32_t)(uintptr_t)(xi_ld32(self + (3528))), 3u, (uint32_t)(pnx_sp0_src + (uint32_t)(-64)), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t18 = (*out_edx);
     *out_esi = in_esi;
     *out_edi = in_edi;

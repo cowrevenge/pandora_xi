@@ -2,11 +2,10 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_startOneArgErrorHandling_1031b137_1031b137.h"
 
-uint32_t free_startOneArgErrorHandling_1031b137(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg3, uint32_t ebp, uint32_t ecx, uint32_t edi, uint32_t in_eax, uint32_t in_ebp, uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t free_startOneArgErrorHandling_1031b137(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg3, uint32_t ebp, uint32_t ecx, uint32_t edi, uint32_t in_eax, uint32_t in_ebp, uint32_t in_edx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[120];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 80;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x30u;
 uint32_t eax;
     uint32_t edx;
     uint32_t t1;
@@ -20,13 +19,13 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-32), (uint32_t)(uintptr_t)(self));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(arg3));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(arg4));
-    xi_st32(pnx_sp0 + (-40), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4))));
-    xi_st32(pnx_sp0 + (-44), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-36))));
+    xi_st32(pnx_sp0 + (-40), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
+    xi_st32(pnx_sp0 + (-44), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-36))));
     xi_st32(pnx_sp0 + (-48), (uint32_t)(in_edx));
-    *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4));
+    *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(4));
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (-52), xi_ld32(pnx_sp0 + (-28)));
-    t1 = (uint32_t)(uintptr_t)(pnx_gcall(0x10324571u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(in_edx), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-36))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4))), (uint32_t)(uintptr_t)(in_eax), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self))));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x34u);
+    t1 = (uint32_t)(uintptr_t)(pnx_gcall_at(pnx_esp, 0x10324571u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(in_edx), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-36))), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))), (uint32_t)(uintptr_t)(in_eax), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self))));
     t2 = (*out_edx);
     /* 1031b163 fld qword ptr [ebp-8]: the double whose ADDRESS the helper at 10324571 was handed
        (edi = ecx + 0x18 = &ebp-8) comes back as st(0). The fstp above and this fld cancel, so net

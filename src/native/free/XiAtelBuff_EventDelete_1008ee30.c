@@ -2,14 +2,13 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiAtelBuff_EventDelete_1008ee30.h"
 #include "XiAtelBuff_MotionSetChg_1008a1a0.h"
+#include "XiEvent_RestoreActer_100bd5f0.h"
 #include "operator_delete_10311bf0.h"
 
-void XiAtelBuff_EventDelete(unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_eax, uint32_t *out_eax)
+void XiAtelBuff_EventDelete(unsigned char *self, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t edi;
     uint32_t edx;
@@ -44,8 +43,8 @@ uint32_t eax;
         eax = (in_eax & 0xffffff00u) | xi_ld8(self + (288));
         t1 = xi_ld32(self + (292)) & 0xfffdffffu;
         xi_st32(self + (292), (uint32_t)(t1));
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        (XiAtelBuff_MotionSetChg((unsigned char *)(uintptr_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(self), edx, edx, &pnx_callee_edx), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+        (XiAtelBuff_MotionSetChg((unsigned char *)(uintptr_t)(uintptr_t)(self), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t2 = xi_ld32(self + (292)) & 0x1fffffffu;
         t3 = xi_ld32(self + (212));
         xi_st32(self + (292), (uint32_t)(t2));
@@ -90,11 +89,11 @@ uint32_t eax;
             {
                 edi = xi_ld32(self + (212));
                 *out_eax = eax;
-                xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-                t19 = pnx_gcall(0x100bd5f0u, 0x0u, 0u, 0u, 0u, 0u);
-                t20 = in_ecx;
-                t21 = in_edx;
-                operator_delete(edi, machine_eax);
+                pnx_esp = pnx_sp0_src - 0x8u;
+                t19 = (XiEvent_RestoreActer(XI_CAST(unsigned char *, edi), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t20 = (*out_ecx);
+                t21 = (*out_edx);
+                operator_delete(edi, (*out_eax));
             }
             xi_st32(self + (212), (uint32_t)(0u));
         }

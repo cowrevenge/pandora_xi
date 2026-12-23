@@ -4,11 +4,10 @@
 #include "menu_fulllog_fn_101cc4f0_101cc4f0.h"
 #include "sceVu0InnerProduct_10027530.h"
 
-uint32_t Acter_update_mog_garden_object(uint32_t pnx_entry, uint32_t arg1, uint32_t in_esi, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t Acter_update_mog_garden_object(uint32_t pnx_entry, uint32_t arg1, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[100];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 60;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x1cu;
 double d2;
     double d3;
     double d4;
@@ -51,7 +50,7 @@ E_10096057:
         goto L_100960de;
     }
 E_10096064:
-    xi_st32(pnx_sp0 + (-32), xi_ld32(pnx_sp0 + (-20)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
     t1 = menu_fulllog_fn_101cc4f0();
     if (t1 == 0u)
     {
@@ -93,12 +92,12 @@ E_1009609e:
     xi_stf32(pnx_sp0 + (-16), (float)((float)(double)(float)d3));
     xi_stf32(pnx_sp0 + (-12), (float)((float)(double)(float)x0));
     d4 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (12)) - (double)xi_ldf32(XI_PTR(unsigned char *, ecx) + (12)));
-    xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
-    xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
+    xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
+    xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
     xi_stf32(pnx_sp0 + (-8), (float)((float)(double)(float)d4));
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t5 = sceVu0InnerProduct((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), pnx_st, pnx_top, 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
+    t5 = sceVu0InnerProduct((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), pnx_st, pnx_top, 0u);
     d6 = xi_fpop(pnx_st, pnx_top);
     if ((xi_fsw(d6, (double)(XI_GLOBAL(float, 0x1032d6c4u)), (*pnx_top), 0u, in_fswx) & 0x4100u) != 0u)
     {

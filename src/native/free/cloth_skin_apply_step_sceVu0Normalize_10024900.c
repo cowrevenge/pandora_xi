@@ -7,7 +7,7 @@
 #include "cloth_skin_apply_step_sceVu0Normalize_step_vec3_sub_b_10024b60.h"
 #include "cloth_skin_apply_step_sceVu0Normalize_step_vec3_sub_c_10024a70.h"
 
-void cloth_skin_apply_step_sceVu0Normalize(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void cloth_skin_apply_step_sceVu0Normalize(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -15,9 +15,8 @@ void cloth_skin_apply_step_sceVu0Normalize(uint32_t pnx_entry, unsigned char *se
     uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
-    unsigned char pnx_frame[88];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 48;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x10u;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
@@ -110,8 +109,8 @@ E_100249f3:
 E_100249fa:
                 *out_esi = esi;
                 *out_edi = edi;
-                xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-                t5 = (cloth_skin_apply_step_sceVu0Normalize_step_vec3_sub(esi, edi + 4u, arg1, esi, esi, edi + 4u, arg1, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
+                t5 = (cloth_skin_apply_step_sceVu0Normalize_step_vec3_sub(esi, edi + 4u, arg1, esi, (pnx_esp - 0x10u), esi, edi + 4u, arg1, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                 eax = t5;
 E_10024a07:
                 edx = (uint16_t)esi * 5u;
@@ -131,8 +130,8 @@ E_100249da:
                 *out_esi = esi;
                 *out_edi = edi;
                 *out_edx = edx;
-                xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-                t3 = (cloth_skin_apply_step_sceVu0Normalize_step_vec3_sub_a(esi, edi + 4u, arg1, esi, esi, edi + 4u, arg1, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
+                t3 = (cloth_skin_apply_step_sceVu0Normalize_step_vec3_sub_a(esi, edi + 4u, arg1, esi, (pnx_esp - 0x10u), esi, edi + 4u, arg1, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                 t4 = (*out_edx);
                 eax = t3;
                 edx = t4;
@@ -148,8 +147,8 @@ E_10024995:
 E_100249be:
                     *out_esi = esi;
                     *out_eax = eax;
-                    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t2 = (uint32_t)(uintptr_t)((cloth_skin_apply_step_sceVu0Normalize_step_vec3_sub_c((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), esi, edi + 4u, arg1, edi, esi, esi, edi + 4u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
+    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
+    t2 = (uint32_t)(uintptr_t)((cloth_skin_apply_step_sceVu0Normalize_step_vec3_sub_c((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), esi, edi + 4u, arg1, edi, esi, (pnx_esp - 0x10u), esi, edi + 4u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
                     eax = t2;
 E_100249cb:
                     edx = (uint16_t)esi * 5u;
@@ -164,8 +163,8 @@ E_1002499a:
 E_1002499f:
                         *out_esi = esi;
                         *out_edx = edi + 4u;
-                        xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-                        (cloth_skin_apply_step_sceVu0Normalize_step_vec3_sub_b((unsigned char *)(uintptr_t)(uintptr_t)(self), esi, edi + 4u, arg1, edi, esi, esi, edi + 4u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
+                        (cloth_skin_apply_step_sceVu0Normalize_step_vec3_sub_b((unsigned char *)(uintptr_t)(uintptr_t)(self), esi, edi + 4u, arg1, edi, esi, (pnx_esp - 0x10u), esi, edi + 4u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
                         t1 = (*out_edx);
                         edx = t1;
 E_100249ac:
@@ -220,7 +219,7 @@ E_10024a37:
         edi = arg1 + 0x30u;
 L_10024a3a: ;
 E_10024a3a:
-        xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+        pnx_esp = pnx_sp0_src - 0x10u;
         (YmCameraManager_fn_100274b0(edi, eax, 0u, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
 E_10024a40:
         if ((int32_t)(esi + 1u) < (int32_t)(xi_ld16(XI_PTR(unsigned char *, xi_ld32(self + (66))) + (0)) + xi_ld16(XI_PTR(unsigned char *, xi_ld32(self + (66))) + (2))))

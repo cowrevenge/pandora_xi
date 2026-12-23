@@ -3,21 +3,20 @@
 #include "script_eval_logical_expression_inner_step_a_10067bf0.h"
 #include "script_eval_logical_expression_inner_step_a_shared_step_10067990.h"
 
-uint32_t script_eval_logical_expression_inner_step_a(unsigned char *self, uint32_t arg0, uint32_t arg1, uint32_t eax, uint32_t ebx, uint32_t ecx, uint32_t edi, uint32_t edx, uint32_t esi)
+uint32_t script_eval_logical_expression_inner_step_a(unsigned char *self, uint32_t arg0, uint32_t arg1, uint32_t eax, uint32_t ebx, uint32_t ecx, uint32_t edi, uint32_t edx, uint32_t esi, uint32_t pnx_sp0_src)
 {
-    unsigned char pnx_frame[1096];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 1056;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x400u;
 /*
        Original stack layout at entry:
-         [(uint32_t)(uintptr_t)(pnx_sp0 + (0))]      = return address
-         [(uint32_t)(uintptr_t)(pnx_sp0 + (4))]  = arg0
-         [(uint32_t)(uintptr_t)(pnx_sp0 + (8))]  = arg1
+         [(uint32_t)(pnx_sp0_src + (uint32_t)(0))]      = return address
+         [(uint32_t)(pnx_sp0_src + (uint32_t)(4))]  = arg0
+         [(uint32_t)(pnx_sp0_src + (uint32_t)(8))]  = arg1
 
        The original does:
          lea edx, [esp - 0x400]
          sub esp, 0x400
-       so the copied buffer starts at (uint32_t)(uintptr_t)(pnx_sp0 + (-1024)) and is passed to the callee.
+       so the copied buffer starts at (uint32_t)(pnx_sp0_src + (uint32_t)(-1024)) and is passed to the callee.
     */
     const unsigned char *buf = pnx_sp0 - (1024);
     const uint32_t buf_base = (uint32_t)(uintptr_t)(buf);
@@ -146,7 +145,7 @@ uint32_t script_eval_logical_expression_inner_step_a(unsigned char *self, uint32
          thiscall FUN_10067990(this = arg0, char *param = buf_base)
        and it pops its one stack argument itself.
     */
-    script_eval_logical_expression_inner_step_a_shared_step(XI_CAST(unsigned char *, arg0), buf_base, 0u, 0u, 0u, 0u, 0u);
+    script_eval_logical_expression_inner_step_a_shared_step(XI_CAST(unsigned char *, arg0), buf_base, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u));
 
     /*
        10067c52: mov eax, esi

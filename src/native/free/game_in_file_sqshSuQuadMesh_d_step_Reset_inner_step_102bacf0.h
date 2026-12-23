@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void game_in_file_sqshSuQuadMesh_d_step_Reset_inner_step(uint32_t pnx_entry, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_ebx, uint32_t *out_esi);
+void game_in_file_sqshSuQuadMesh_d_step_Reset_inner_step(uint32_t pnx_entry, uint32_t in_ecx, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ebx, uint32_t *out_esi);

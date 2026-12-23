@@ -4,8 +4,9 @@
 #include "NetCellFont_AllocRecord_100f1300.h"
 #include "POL_PossibleCheck_100f1410.h"
 
-void POL_ComIdlePreCreateFunc(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void POL_ComIdlePreCreateFunc(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -14,7 +15,7 @@ void POL_ComIdlePreCreateFunc(uint32_t param_1, uint32_t param_2, uint32_t param
    reading, and cowdiff against the generated original is what decides whether it is real. */
     char cVar1;
     uint32_t uVar2;
-    cVar1 = POL_PossibleCheck(XI_CAST(unsigned char *, (*out_ecx)), in_esi, (*out_edx), &pnx_callee_ecx, &pnx_callee_edx);
+    cVar1 = POL_PossibleCheck(XI_CAST(unsigned char *, (*out_ecx)), in_esi, (*out_edx), (pnx_esp - 0x8u), &pnx_callee_ecx, &pnx_callee_edx);
       if (cVar1 == '\0') {
         *out_eax = (uint32_t)(0); return;
       }

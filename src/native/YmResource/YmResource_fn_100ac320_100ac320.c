@@ -3,8 +3,9 @@
 #include "YmResource_fn_100ac320_100ac320.h"
 #include "CXiAtelActor_UnlinkTargetAttachments_10085cf0.h"
 
-uint32_t YmResource_fn_100ac320(struct YmResource *self, uint32_t arg, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t esi, uint32_t in_eax, uint32_t in_esi, uint32_t *out_edx)
+uint32_t YmResource_fn_100ac320(struct YmResource *self, uint32_t arg, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t esi, uint32_t in_eax, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_esi = 0u;
 uint32_t adjusted_self = (uint32_t)(uintptr_t)(self) - 0xc4u;
@@ -12,7 +13,7 @@ uint32_t adjusted_self = (uint32_t)(uintptr_t)(self) - 0xc4u;
 
     /* Call FUN_10085cf0 with ecx=adjusted_self and stack arg=arg */
     /* The callee is thiscall, returns void (but clobbers registers), ret 4 means callee pops arg */
-    (CXiAtelActor_UnlinkTargetAttachments(0u, XI_CAST(unsigned char *, adjusted_self), arg, in_eax, in_esi, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    (CXiAtelActor_UnlinkTargetAttachments(0u, XI_CAST(unsigned char *, adjusted_self), arg, in_eax, in_esi, (pnx_esp - 0x8u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
 
     /* Check [esi + 0x68] where esi is adjusted_self */
     eax_val = xi_ld32(XI_PTR(unsigned char *, adjusted_self) + (104));
@@ -43,7 +44,7 @@ uint32_t adjusted_self = (uint32_t)(uintptr_t)(self) - 0xc4u;
     uint32_t target_addr = xi_ld32(XI_PTR(unsigned char *, vtable_ptr) + (24));
 
     /* Call virtual method: thiscall with ecx=adjusted_self, stack arg=1 */
-    pnx_gcall((uint32_t)(uintptr_t)(target_addr), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(adjusted_self), 1u);
+    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(target_addr), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(adjusted_self), 1u);
 
     /* Return eax from the virtual call. edx is whatever the virtual call left it as. */
     return in_eax;

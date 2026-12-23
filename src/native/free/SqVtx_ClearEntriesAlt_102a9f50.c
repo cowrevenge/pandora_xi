@@ -3,14 +3,13 @@
 #include "SqVtx_ClearEntriesAlt_102a9f50.h"
 #include "sqVtxAllocateField_102a99a0.h"
 
-void SqVtx_ClearEntriesAlt(unsigned char *self, uint32_t edi, uint32_t entry_ebp, uint32_t entry_ebx, uint32_t entry_edi, uint32_t entry_esi, uint32_t esi, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_esi)
+void SqVtx_ClearEntriesAlt(unsigned char *self, uint32_t edi, uint32_t entry_ebp, uint32_t entry_ebx, uint32_t entry_edi, uint32_t entry_esi, uint32_t esi, uint32_t pnx_sp0_src, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t esp = 0u;
-    unsigned char pnx_frame[80];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 40;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x8u;
 /* Emulate:
          push esi
          mov  esi, [esp+8]
@@ -24,21 +23,21 @@ void SqVtx_ClearEntriesAlt(unsigned char *self, uint32_t edi, uint32_t entry_ebp
     if (xi_ld32(self + (100)) == 0u)
     {
         /* At the call site, original has:
-             esp = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))
-             [(uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4))] = saved esi
-             [(uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))] = saved edi
+             esp = (uint32_t)(pnx_sp0_src + (uint32_t)(-8))
+             [(uint32_t)(pnx_sp0_src + (uint32_t)(-4))] = saved esi
+             [(uint32_t)(pnx_sp0_src + (uint32_t)(-8))] = saved edi
              esi = (uint32_t)(uintptr_t)(self)
              edi = 0
            and then pushes 3, 4, esi before calling.
         */
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
         *out_esi = (uint32_t)(uintptr_t)(self);
         *out_edi = 0u;
 
-        (sqVtxAllocateField((uint32_t)(uintptr_t)(self), 4u, 3u, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        (sqVtxAllocateField((uint32_t)(uintptr_t)(self), 4u, 3u, 0u, 0u, (pnx_esp - 0x10u), &pnx_callee_ecx, &pnx_callee_edx), 0u);
 
         /* The caller pops the three arguments. */
-        xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     }
 
     uint32_t count = xi_ld32(self + (20));

@@ -4,8 +4,9 @@
 #include "KaListBox_ctor_102217c0.h"
 #include "MenuPanels_ConstructBuffersAt8_shared_step_10227080.h"
 
-void MenuPanels_wraps_ctor_c(uint32_t param_1, uint32_t *out_eax, uint32_t *out_edx)
+void MenuPanels_wraps_ctor_c(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -15,11 +16,11 @@ void MenuPanels_wraps_ctor_c(uint32_t param_1, uint32_t *out_eax, uint32_t *out_
     int iVar1;
     uint32_t this_00;
     uint32_t puVar2;
-    (KaListBox_ctor(param_1, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    (KaListBox_ctor(param_1, 0u, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       this_00 = (uint32_t)((int)param_1 + 0x68);
       iVar1 = 0x20;
       do {
-        MenuPanels_ConstructBuffersAt8_shared_step(XI_CAST(unsigned char *, this_00), (*out_eax), (*out_edx));
+        MenuPanels_ConstructBuffersAt8_shared_step(XI_CAST(unsigned char *, this_00), (*out_eax), (*out_edx), (pnx_esp - 0x4u));
         this_00 = (uint32_t)((int)this_00 + 0x10);
         iVar1 = iVar1 + -1;
       } while (iVar1 != 0);

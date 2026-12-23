@@ -4,14 +4,13 @@
 #include "CAcc_fn_10009e00_10009e00.h"
 #include "KO_MapLocation_fn_10009dc0_10009dc0.h"
 
-void Viewport_SetClipped(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_edi, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void Viewport_SetClipped(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_edi, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[80];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 40;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x8u;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
@@ -37,7 +36,7 @@ uint32_t eax;
     default: break;
     }
 E_10162010:
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     t1 = (CAcc_fn_10009e00((XI_GLOBAL(uint32_t, 0x1045666cu)), &pnx_callee_eax), 0u);
     eax = t1;
 E_1016201d:
@@ -107,8 +106,8 @@ E_1016208f:
 ;
     XI_GLOBAL(uint32_t, 0x10621924u) = (uint32_t)(eax - edx);
 ;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
-    (KO_MapLocation_fn_10009dc0(0u, XI_CAST(struct KO_MapLocation *, t2), 0x1062191cu, in_df, eax, t2, edi, esi, edi, esi, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_esi), 0u);
+    pnx_esp = pnx_sp0_src - 0x0u;
+    (KO_MapLocation_fn_10009dc0(0u, XI_CAST(struct KO_MapLocation *, t2), 0x1062191cu, in_df, edi, esi, edi, esi, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, &pnx_callee_esi), 0u);
 E_101620ac:
     *out_esi = in_esi;
     *out_edi = in_edi;

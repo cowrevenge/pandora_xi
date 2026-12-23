@@ -3,11 +3,10 @@
 #include "CYySoundElem_IsFinished_10036770.h"
 #include "YmGenerater_IsNever_100539e0.h"
 
-uint32_t CYySoundElem_IsFinished(uint32_t pnx_entry, unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CYySoundElem_IsFinished(uint32_t pnx_entry, unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[76];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 36;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -57,8 +56,8 @@ E_10036787:
 E_1003678d:
     *out_eax = eax;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = YmGenerater_IsNever(XI_CAST(unsigned char *, eax), edx, edx, (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
+    t1 = YmGenerater_IsNever(XI_CAST(unsigned char *, eax), edx, (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_edx);
     if ((uint8_t)t1 == 0u)
     {

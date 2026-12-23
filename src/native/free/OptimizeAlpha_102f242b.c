@@ -3,11 +3,10 @@
 #include "OptimizeAlpha_102f242b.h"
 #include "D3DX_dxtn_fpu_set_truncate_102f22ef.h"
 
-void OptimizeAlpha(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_esi)
+void OptimizeAlpha(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[168];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 128;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x60u;
 double d1;
     double d10;
     double d11;
@@ -90,7 +89,7 @@ L_102f2467: ;
     else
     {
         ecx = arg3 + edx * 4u;
-        xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-8), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, ecx) + (0))));
+        xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-8), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, ecx) + (0))));
         eax = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
     }
     if ((xi_fsw((double)xi_ldf32(XI_PTR(unsigned char *, ecx) + (0)), loc_c_f, (*pnx_top), 0u, in_fswx) >> 8u & 0x41u) != 0u)
@@ -99,7 +98,7 @@ L_102f2467: ;
     }
     else
     {
-        xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-12), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, ecx) + (0))));
+        xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-12), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, ecx) + (0))));
         eax = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
     }
     if (edx + 1u < 0x10u)
@@ -125,7 +124,7 @@ L_102f24e3: ;
     }
     xi_stf32(pnx_sp0 + (-40), (float)((float)(double)(float)x0));
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (-100), xi_ld32(pnx_sp0 + (-84)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x64u);
     t3 = (D3DX_dxtn_fpu_set_truncate(XI_CAST(unsigned char *, ecx), pnx_fcw, &pnx_fcw), 0u);
     xi_st32(pnx_sp0 + (-36), (uint32_t)(0u));
     eax = t3;
@@ -149,7 +148,7 @@ L_102f2502: ;
     {
         loc_2c_f = d5;
         eax = ebx;
-        ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-84)) - ebx;
+        ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-84)) - ebx;
         edx = xi_ld32(pnx_sp0 + (-32)) - ebx;
 L_102f2533: ;
         d6 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, loc_c_f * (double)xi_ldf32(XI_PTR(unsigned char *, eax + edx))) + xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-8)) * (double)xi_ldf32(XI_PTR(unsigned char *, eax) + (0))));
@@ -200,7 +199,7 @@ L_102f25a9: ;
 L_102f25ec: ;
     if (eax < esi)
     {
-        d12 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, ecx) + (0)) - (double)xi_ldf32(XI_PTR(unsigned char *, eax * 4u + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-84)))));
+        d12 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, ecx) + (0)) - (double)xi_ldf32(XI_PTR(unsigned char *, eax * 4u + (uint32_t)(pnx_sp0_src + (uint32_t)(-84)))));
         d13 = (double)(float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, d12 * (double)xi_ldf32(XI_PTR(unsigned char *, eax * 4u + ebx))) + loc_10_f);
         xi_stf32(pnx_sp0 + (-16), (float)((float)d13));
         d14 = (double)xi_ldf32(XI_PTR(unsigned char *, eax * 4u + ebx));
@@ -342,7 +341,7 @@ L_102f2497: ;
         }
         else
         {
-            xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-8), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, ecx) + (0))));
+            xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-8), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, ecx) + (0))));
             eax = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
         }
     }
@@ -359,7 +358,7 @@ L_102f2497: ;
         }
         else
         {
-            xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-12), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, ecx) + (0))));
+            xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-12), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, ecx) + (0))));
             eax = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
         }
     }

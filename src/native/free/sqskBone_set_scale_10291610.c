@@ -3,11 +3,9 @@
 #include "sqskBone_set_scale_10291610.h"
 #include "sq_vec3_copy_10274670.h"
 
-void sqskBone_set_scale(uint32_t arg_0x4, uint32_t arg_0x8)
+void sqskBone_set_scale(uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 const uint32_t arg1 = arg_0x4;
     const uint32_t arg1_mod = arg1 + 0x78u;
     const uint32_t arg2 = arg_0x8;

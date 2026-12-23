@@ -4,11 +4,10 @@
 #include "FDtHistIter__fixCurrentPos_shared_step_1010d8e0.h"
 #include "char_equals_nonzero_1010e680.h"
 
-void text_do_char_equals_nonzero(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void text_do_char_equals_nonzero(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[124];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 84;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x34u;
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
@@ -157,7 +156,7 @@ L_1010db5d: ;
 E_1010db5d:
     xi_st32(pnx_sp0 + (-32), (uint32_t)(3u));
     edx = in_edx;
-    edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12));
+    edi = (uint32_t)(pnx_sp0_src + (uint32_t)(-12));
     loc_24 = in_ebx;
     loc_28 = in_esi;
     loc_2c = in_edi;
@@ -194,7 +193,7 @@ E_1010db8f:
                     xi_st32(pnx_sp0 + (-48), (uint32_t)(0x2eu));
                     xi_st32(pnx_sp0 + (-52), (uint32_t)(eax));
                     *out_edx = edx;
-                    xi_st32(pnx_sp0 + (-56), xi_ld32(pnx_sp0 + (-44)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2cu);
                     t2 = char_equals_nonzero(eax, (uint32_t)(uint8_t)(0x2eu));
                     t3 = (*out_edx);
                     if ((uint8_t)t2 != 0u)
@@ -312,7 +311,7 @@ E_1010dc0d:
 L_1010dc14: ;
 E_1010dc14:
     arg_0x4 = (uint32_t)(3u);
-    edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24));
+    edi = (uint32_t)(pnx_sp0_src + (uint32_t)(-24));
 L_1010dc20: ;
 E_1010dc20:
     xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(0u));
@@ -326,7 +325,7 @@ E_1010dc30:
             xi_st32(pnx_sp0 + (-48), (uint32_t)(0x2eu));
             xi_st32(pnx_sp0 + (-52), (uint32_t)(eax));
             *out_edx = edx;
-            xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
+            pnx_esp = pnx_sp0_src - 0x2cu;
             t5 = char_equals_nonzero(eax, (uint32_t)(uint8_t)(0x2eu));
             t6 = (*out_edx);
             if ((uint8_t)t5 != 0u)
@@ -359,7 +358,7 @@ E_1010dc52:
                     xi_st32(pnx_sp0 + (-48), (uint32_t)(0x2eu));
                     xi_st32(pnx_sp0 + (-52), (uint32_t)(eax));
                     *out_edx = edx;
-                    xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2cu);
                     t8 = char_equals_nonzero(eax, (uint32_t)(uint8_t)(0x2eu));
                     t9 = (*out_edx);
                     if ((uint8_t)t8 != 0u)
@@ -415,12 +414,12 @@ E_1010dc87:
         goto L_1010dc20;
     }
 E_1010dc95:
-    xi_st32(pnx_sp0 + (-48), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))));
-    xi_st32(pnx_sp0 + (-52), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24))));
-    *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24));
-    *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12));
-    xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
-    t13 = FDtHistIter__fixCurrentPos_shared_step(XI_CAST(unsigned char *, loc_1c), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)));
+    xi_st32(pnx_sp0 + (-48), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-12))));
+    xi_st32(pnx_sp0 + (-52), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-24))));
+    *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-24));
+    *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-12));
+    pnx_esp = pnx_sp0_src - 0x2cu;
+    t13 = FDtHistIter__fixCurrentPos_shared_step(XI_CAST(unsigned char *, loc_1c), (uint32_t)(pnx_sp0_src + (uint32_t)(-24)), (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), (uint32_t)(pnx_sp0_src + (uint32_t)(-12)));
     t14 = (*out_edx);
     *out_ebx = xi_ld32(pnx_sp0 + (-36));
     *out_esi = xi_ld32(pnx_sp0 + (-40));

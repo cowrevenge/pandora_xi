@@ -3,9 +3,11 @@
 #include "CIwJobsMenu_OnUpdatePrimitive_10164300.h"
 #include "CTkMenuCtrlData_CTkMenuCtrlData_RepositionCursol_10118170.h"
 
-uint32_t CIwJobsMenu_OnUpdatePrimitive(unsigned char *self, uint32_t eax, uint32_t ecx, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t CIwJobsMenu_OnUpdatePrimitive(unsigned char *self, uint32_t eax, uint32_t ecx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -37,7 +39,7 @@ uint32_t edx;
     arg = (*out_eax);
 
     /* 10164315: call 0x10118170 */
-    (CTkMenuCtrlData_CTkMenuCtrlData_RepositionCursol(0u, XI_CAST(struct CTkMenuCtrlData *, new_self), arg, in_ebx, new_self, in_edi, edx, in_esi, in_edi, edx, in_esi, arg, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (CTkMenuCtrlData_CTkMenuCtrlData_RepositionCursol(0u, XI_CAST(struct CTkMenuCtrlData *, new_self), arg, in_edi, edx, in_esi, in_edi, in_esi, (pnx_esp - 0x8u), arg, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
 
     /* 1016431a: ret */
     return (*out_eax);

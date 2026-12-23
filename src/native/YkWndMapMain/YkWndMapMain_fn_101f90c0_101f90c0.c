@@ -19,7 +19,7 @@ void YkWndMapMain_fn_101f90c0(uint32_t param_1, uint32_t param_2, uint32_t param
       } while (iVar2 != 0);
       pbVar1 = (uint32_t)((param_3 + param_2 * 10) * 0x20 + 0x174 + param_1);
       xi_st8(XI_PTR(unsigned char *, pbVar1) + (0), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, pbVar1) + (0)) & 0xf7));
-      (YkWndMapMain_ShowMark(XI_CAST(unsigned char *, (*out_ecx)), param_2, param_3), 0u);
+      (YkWndMapMain_ShowMark(XI_CAST(unsigned char *, (*out_ecx)), param_2, param_3, param_2), 0u);
       return;
 /* COW_LIFTED END */
 }

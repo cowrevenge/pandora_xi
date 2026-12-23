@@ -6,11 +6,10 @@
 #include "DmsgText_IsEmpty_10259150.h"
 #include "TextInputFiles_AssignCStr_1018d2d0.h"
 
-void DmsgText_AppendValueNode(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void DmsgText_AppendValueNode(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[80];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 40;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x8u;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -52,7 +51,7 @@ uint32_t eax;
     default: break;
     }
 E_10259480:
-    t1 = Allocator_Generic(0x38u, (*out_eax), in_edx, (uint32_t *)(uintptr_t)(out_edx));
+    t1 = Allocator_Generic(0x38u, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_edx);
     if (t1 == 0u)
     {
@@ -73,8 +72,8 @@ E_10259494:
         xi_st32(XI_PTR(unsigned char *, esi) + (16), (uint32_t)(arg1));
         xi_st32(XI_PTR(unsigned char *, esi) + (20), (uint32_t)(0xffffffffu));
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        TextInputFiles_AssignCStr(XI_CAST(unsigned char *, esi + 0x20u), 0u, 0u, eax, edx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+        TextInputFiles_AssignCStr(XI_CAST(unsigned char *, esi + 0x20u), 0u, 0u, eax, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t3 = (*out_edx);
         xi_st32(XI_PTR(unsigned char *, esi) + (44), (uint32_t)(0u));
         xi_st32(XI_PTR(unsigned char *, esi) + (48), (uint32_t)(arg3));
@@ -87,8 +86,8 @@ E_102594f0:
             *out_eax = xi_ld32(XI_PTR(unsigned char *, arg3) + (0));
             *out_edx = edx;
             t7 = xi_ld32(XI_PTR(unsigned char *, arg3) + (0));
-            xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-            t8 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t7) + (12))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg3));
+    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+            t8 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t7) + (12))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg3));
             t9 = (*out_edx);
             xi_st32(XI_PTR(unsigned char *, esi) + (28), (uint32_t)(t8));
             eax = t8;
@@ -100,8 +99,8 @@ E_102594e6:
             *out_eax = arg2;
             *out_edx = xi_ld32(XI_PTR(unsigned char *, arg3) + (0));
             t4 = xi_ld32(XI_PTR(unsigned char *, arg3) + (0));
-            xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-            t5 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t4) + (8))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg3));
+    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+            t5 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t4) + (8))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg3));
             t6 = (*out_edx);
             xi_st32(XI_PTR(unsigned char *, esi) + (28), (uint32_t)(t5));
             eax = t5;
@@ -111,7 +110,7 @@ E_102594e6:
 E_102594fc:
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    pnx_esp = pnx_sp0_src - 0x8u;
     t10 = (uint32_t)(uintptr_t)((DmsgText_Append((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), esi, (uint32_t *)(uintptr_t)(out_edx)), 0u));
     t11 = (*out_edx);
     if (xi_ld32(self + (0)) != 1u)
@@ -160,7 +159,7 @@ E_10259548:
     }
 E_1025954e:
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    pnx_esp = pnx_sp0_src - 0x8u;
     (DmsgText_IsEmpty((uint32_t *)(uintptr_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax)), 0u);
     t14 = (*out_edx);
     *out_esi = in_esi;

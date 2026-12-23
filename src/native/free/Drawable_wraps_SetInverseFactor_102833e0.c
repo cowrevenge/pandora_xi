@@ -12,7 +12,7 @@ void Drawable_wraps_SetInverseFactor(uint32_t param_1, uint32_t param_2, uint32_
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (1908), (uint32_t)(param_3));
-      (SqgxContext_SetInverseFactor((*out_edx), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+      (SqgxContext_SetInverseFactor((*out_edx), (*out_edx), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
       XI_GLOBAL(uint32_t, 0x109a2720u) = (uint32_t)(1);
 ;
       return;

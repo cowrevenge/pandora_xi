@@ -3,8 +3,9 @@
 #include "text_is_vowel_wrapper_101550b0.h"
 #include "text_is_vowel_102589b0.h"
 
-void text_is_vowel_wrapper(uint32_t *param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void text_is_vowel_wrapper(uint32_t *param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -14,7 +15,7 @@ void text_is_vowel_wrapper(uint32_t *param_1, uint32_t *out_eax, uint32_t *out_e
     if ((*(uint32_t *)((char *)(param_1) + 16u)) == 0) {
         *out_eax = (uint32_t)(uintptr_t)((uint32_t)((*(uint32_t *)((char *)(param_1) + 4u)))); return;
       }
-    uVar1 = (uint32_t)(uintptr_t)(text_is_vowel(XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 16u))), (*out_edx), &pnx_callee_ecx, &pnx_callee_edx));
+    uVar1 = (uint32_t)(uintptr_t)(text_is_vowel(XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 16u))), (*out_edx), (pnx_esp - 0x8u), &pnx_callee_ecx, &pnx_callee_edx));
       *out_eax = (uint32_t)(uVar1); return;
 /* COW_LIFTED END */
 }

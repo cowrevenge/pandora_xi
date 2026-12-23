@@ -5,11 +5,10 @@
 #include "SqVec_ZeroDwords_10274660.h"
 #include "SqxfXformM_Init_10289f70.h"
 
-void SqskJoint_Init(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void SqskJoint_Init(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t t1;
     uint32_t t2;
     uint32_t t3;
@@ -18,8 +17,8 @@ uint32_t t1;
     uint32_t t6;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    (SqxfXformM_Init(XI_CAST(unsigned char *, arg1), 0u, arg1), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    (SqxfXformM_Init(XI_CAST(unsigned char *, arg1), (*out_edx), (pnx_esp - 0x8u), arg1), 0u);
     t1 = (*out_ecx);
     t2 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(0xb0002u));
@@ -30,14 +29,14 @@ uint32_t t1;
     xi_st32(XI_PTR(unsigned char *, arg1) + (24), (uint32_t)(0x10291af0u));
     *out_eax = arg1 + 0x5cu;
     *out_edx = t2;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
+    pnx_esp = pnx_sp0_src - 0x4u;
     t3 = (SqVec_ZeroDwords(XI_CAST(uint32_t *, arg1 + 0x5cu)), 0u);
     t4 = (*out_edx);
     *out_ecx = arg1 + 0x68u;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-    t5 = pnx_gcall(0x1027a710u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg1 + 0x68u));
+    pnx_esp = pnx_sp0_src - 0x8u;
+    t5 = pnx_gcall_at(pnx_esp, 0x1027a710u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg1 + 0x68u));
     t6 = (*out_ecx);
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
+    pnx_esp = pnx_sp0_src - 0xcu;
     (SqVec_SetXyz(XI_CAST(uint32_t *, arg1 + 0x78u), 0x3f800000u, 0x3f800000u, 0x3f800000u), 0u);
     xi_st32(XI_PTR(unsigned char *, arg1) + (132), (uint32_t)(0u));
     xi_st32(XI_PTR(unsigned char *, arg1) + (136), (uint32_t)(0u));

@@ -4,16 +4,15 @@
 #include "SendReqPost_set_100f7c30.h"
 #include "menu_keytops3_fn_10130360_10130360.h"
 
-void CTkDelivery_PhaseSetRequest(unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t *out_eax, uint32_t *out_edx)
+void CTkDelivery_PhaseSetRequest(unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
@@ -49,8 +48,8 @@ L_1012f8fc: ;
     t1 = xi_ld32(XI_PTR(unsigned char *, edi) + (12));
     t2 = xi_ld32(XI_PTR(unsigned char *, edi) + (16));
     *out_eax = edi + 0x14u;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t3 = SendReqPost_set(2u, ebp, t2, t1, edi + 0x14u, 0u, 0u, 0u, ebp, ebx, edi, t2, 0u, 0u, 0u, 0u, 0u, ebx, edi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t3 = SendReqPost_set(2u, ebp, t2, t1, edi + 0x14u, 0u, 0u, 0u, ebp, ebx, edi, t2, 0u, 0u, 0u, 0u, 0u, ebx, edi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t4 = (*out_edx);
     if ((uint8_t)t3 == 0u)
     {
@@ -70,7 +69,7 @@ L_1012f8fc: ;
         ebx = (in_ebx & 0xffffff00u) | 1u;
     }
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+    pnx_esp = pnx_sp0_src - 0x10u;
     t6 = (menu_keytops3_fn_10130360(edi), 0u);
     if ((uint8_t)ebx != 0u) goto L_1012f97c;
     eax = (t6 & 0xffffff00u) | 1u;

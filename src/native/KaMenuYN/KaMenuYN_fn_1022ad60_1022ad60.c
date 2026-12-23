@@ -5,6 +5,8 @@
 
 uint32_t KaMenuYN_fn_1022ad60(struct KaMenuYN *self, uint32_t in_eax, uint32_t *out_ecx)
 {
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
 self->field_0x88 = (uint8_t)(0u);
 ;
 
@@ -12,7 +14,7 @@ self->field_0x88 = (uint8_t)(0u);
     if (global != 0u)
     {
         *out_ecx = global;
-        (CTkHelp_SetHelpString(0u, global, 0u), 0u);
+        (CTkHelp_SetHelpString(global, 0u, 0u, 2u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     }
 
     return in_eax;

@@ -4,12 +4,11 @@
 #include "RecvServRes_100a21a0.h"
 #include "XiEvent_XiEvent_actor_is_registered_100bab20.h"
 
-uint32_t recv_0x0BF_registration(uint32_t arg3, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t recv_0x0BF_registration(uint32_t arg3, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t edx;
     uint32_t t1;
@@ -21,7 +20,7 @@ uint32_t eax;
     t1 = xi_ld32(XI_PTR(unsigned char *, arg3) + (12));
     *out_eax = t1;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t2 = (RecvServRes(t1, &pnx_callee_eax), 0u);
     t3 = (*out_edx);
     if (t2 != 0u)
@@ -45,7 +44,7 @@ L_100a2179: ;
         t4 = xi_ld16(XI_PTR(unsigned char *, arg3) + (6));
         *out_eax = eax;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+        pnx_esp = pnx_sp0_src - 0x4u;
         t5 = (XiEvent_XiEvent_actor_is_registered(eax, t4), 0u);
         t6 = (*out_edx);
         eax = t5;

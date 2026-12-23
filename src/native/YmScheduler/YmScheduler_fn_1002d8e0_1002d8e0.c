@@ -3,8 +3,9 @@
 #include "YmScheduler_fn_1002d8e0_1002d8e0.h"
 #include "YmScheduler_fn_1002d8f0_1002d8f0.h"
 
-void YmScheduler_fn_1002d8e0(uint32_t in_eax, uint32_t in_edi, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
+void YmScheduler_fn_1002d8e0(uint32_t in_eax, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -14,7 +15,7 @@ void YmScheduler_fn_1002d8e0(uint32_t in_eax, uint32_t in_edi, uint32_t in_esi, 
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (YmScheduler_fn_1002d8f0(0u, XI_CAST(struct YmScheduler *, 0u), (*out_ecx), in_esi, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (YmScheduler_fn_1002d8f0(0u, XI_CAST(struct YmScheduler *, 0u), (*out_ecx), in_esi, in_edi, in_esi, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
       return;
 /* COW_LIFTED END */
 }

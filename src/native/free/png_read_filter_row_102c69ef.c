@@ -3,8 +3,9 @@
 #include "png_read_filter_row_102c69ef.h"
 #include "png_warning_102bca0a.h"
 
-void png_read_filter_row(uint32_t a0, uint32_t a1, uint32_t a2, uint32_t a3, uint32_t a4, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t esi, uint32_t in_esi)
+void png_read_filter_row(uint32_t a0, uint32_t a1, uint32_t a2, uint32_t a3, uint32_t a4, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t esi, uint32_t in_esi, uint32_t pnx_sp0_src)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -194,6 +195,6 @@ if (a4 == 0u)
         return;
     }
 
-    (png_warning(0u, a0, 0x103c9498u, eax, in_esi, in_esi, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (png_warning(0u, a0, 0x103c9498u, eax, in_esi, in_esi, (pnx_esp - 0xcu), &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
     xi_st8(XI_PTR(unsigned char *, a2) + (0), (uint8_t)(0u));
 }

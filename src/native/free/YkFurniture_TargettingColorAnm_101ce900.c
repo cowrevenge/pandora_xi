@@ -7,12 +7,11 @@
 #include "YkFurniture_YkFurniture_get_third_actor_model_101cd9a0.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
-uint32_t YkFurniture_TargettingColorAnm(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t YkFurniture_TargettingColorAnm(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 double d7;
     uint32_t eax;
     uint32_t ebx;
@@ -41,7 +40,7 @@ double d7;
         goto L_101ce9d2;
     }
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t1 = (uint32_t)(uintptr_t)((YkFurniture_YkFurniture_get_third_actor_model((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u));
     t2 = (*out_ecx);
     t3 = (*out_edx);
@@ -55,7 +54,7 @@ double d7;
     edx = t3;
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+    pnx_esp = pnx_sp0_src - 0x4u;
     t4 = CTkInputCtrl_fn_10014cf0(eax, 0u, pnx_st, pnx_top, 0u);
     t5 = (*out_ecx);
     t6 = (*out_edx);
@@ -99,12 +98,12 @@ double d7;
         xi_st16(self + (36), (uint16_t)(0x40u));
         xi_st16(self + (38), (uint16_t)(8u));
     }
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
+    pnx_esp = pnx_sp0_src - 0x4u;
     t11 = (uint32_t)(uintptr_t)((YkFurniture_YkFurniture_get_third_actor_model((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u));
     t12 = (((uint8_t)arg1 << 8u | (uint32_t)(int16_t)xi_ld16(self + (36))) << 8u | (uint32_t)(int16_t)xi_ld16(self + (36))) << 8u | (uint32_t)(int16_t)xi_ld16(self + (36));
     *out_edx = (uint32_t)(int16_t)xi_ld16(self + (36));
     t13 = xi_ld16(self + (36));
-    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t11) + (0))) + (48))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t11), (uint32_t)(uintptr_t)(t12));
+    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t11) + (0))) + (48))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t11), (uint32_t)(uintptr_t)(t12));
     t14 = (*out_edx);
     *out_edx = t14;
     t15 = (uint32_t)(uintptr_t)(YkFurniture_CanBePut((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self))));
@@ -130,8 +129,8 @@ L_101ce9ac: ;
             {
                 ecx = xi_ld32(XI_PTR(unsigned char *, edi) + (0));
                 *out_edx = edx;
-                xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-                YkFurniture_TargettingColorAnm(XI_CAST(unsigned char *, ecx), 0x40u, eax, (*out_edx), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+                pnx_esp = pnx_sp0_src - 0xcu;
+                YkFurniture_TargettingColorAnm(XI_CAST(unsigned char *, ecx), 0x40u, eax, (*out_edx), (pnx_esp - 0x8u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
                 t17 = (*out_edx);
                 edx = t17;
             }

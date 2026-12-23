@@ -3,8 +3,9 @@
 #include "FsCSKLogic_resetMode_101911a0.h"
 #include "CTkMenuMng_IsDrawWindow_1015ec50.h"
 
-void FsCSKLogic_resetMode(uint32_t *param_1, uint32_t in_eax, uint32_t in_edx)
+void FsCSKLogic_resetMode(uint32_t *param_1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -14,7 +15,7 @@ void FsCSKLogic_resetMode(uint32_t *param_1, uint32_t in_eax, uint32_t in_edx)
    reading, and cowdiff against the generated original is what decides whether it is real. */
     char cVar1;
     uint32_t uVar2;
-    cVar1 = CTkMenuMng_IsDrawWindow(XI_CAST(unsigned char *, 274864184u), 0x10379908u, 0u, 0u, in_edx, 0u, in_edx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    cVar1 = CTkMenuMng_IsDrawWindow(XI_CAST(unsigned char *, 274864184u), 0x10379908u, 0u, (*out_edx), 0u, (pnx_esp - 0x8u), &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
       if (cVar1 == '\0') {
     uVar2 = (uint32_t)(uintptr_t)((uint32_t)((int8_t)(*(uint8_t *)((char *)(param_1) + 28u)) != '\x01'));
         *(uint32_t *)((char *)(param_1) + 8u) = (uint32_t)(uVar2);

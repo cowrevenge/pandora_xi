@@ -3,15 +3,13 @@
 #include "sse_D3DXPlaneIntersectLine_102f9e50.h"
 #include "pnx_simd.h"
 
-uint32_t sse_D3DXPlaneIntersectLine(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t *out_edx)
+uint32_t sse_D3DXPlaneIntersectLine(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint64_t pnx_mm[8];
     PnxXmm pnx_xmm[8];
     memset(pnx_mm, 0, sizeof pnx_mm);
     memset(pnx_xmm, 0, sizeof pnx_xmm);
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 unsigned af;
     unsigned cf;
     uint32_t loc_8;
@@ -41,12 +39,12 @@ unsigned af;
     { /* movss xmm5, xmm3 */ pnx_xmm[5].d[0] = pnx_xmm[3].d[0]; }
     { /* subss xmm5, xmm0 */ pnx_xmm[5] = sse_subss(pnx_xmm[5], pnx_xmm[0]); }
     { /* addss xmm3, xmm4 */ pnx_xmm[3] = sse_addss(pnx_xmm[3], pnx_xmm[4]); }
-    cf = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)) < 4u;
-    pf = PARITY((uint8_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))));
-    af = ((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)) ^ (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))) >> 4u & 1u;
-    zf = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (0)) == 8u;
-    sf = (int32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))) < 0;
-    of = (((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)) ^ 4u) & ((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)) ^ (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)))) >> 0x1fu;
+    cf = (uint32_t)(pnx_sp0_src + (uint32_t)(-4)) < 4u;
+    pf = PARITY((uint8_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))));
+    af = ((uint32_t)(pnx_sp0_src + (uint32_t)(-4)) ^ (uint32_t)(pnx_sp0_src + (uint32_t)(-8))) >> 4u & 1u;
+    zf = (uint32_t)(pnx_sp0_src + (uint32_t)(0)) == 8u;
+    sf = (int32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))) < 0;
+    of = (((uint32_t)(pnx_sp0_src + (uint32_t)(-4)) ^ 4u) & ((uint32_t)(pnx_sp0_src + (uint32_t)(-4)) ^ (uint32_t)(pnx_sp0_src + (uint32_t)(-8)))) >> 0x1fu;
     { /* comiss xmm5, dword ptr [0x109b2660] */ uint32_t A = 0x109b2660u; { const float x = pnx_xmm[5].f[0], y = xmm_q((uint64_t)xi_ld32(XI_PTR(unsigned char *, A) + (0)), 0).f[0]; if (x != x || y != y) { zf = pf = cf = 1; } else { zf = x == y; pf = 0; cf = x < y; } of = sf = af = 0; } }
     if (zf)
     {

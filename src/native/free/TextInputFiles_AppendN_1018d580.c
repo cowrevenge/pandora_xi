@@ -7,11 +7,10 @@
 #include "fn_10313560_10313560.h"
 #include "operator_delete_10311bf0.h"
 
-uint32_t TextInputFiles_AppendN(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t TextInputFiles_AppendN(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[88];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 48;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x10u;
 unsigned af;
     unsigned cf;
     uint32_t eax;
@@ -102,7 +101,7 @@ E_1018d5b2:
 E_1018d5bf:
     t2 = edx + xi_ld32(self + (0));
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
     fn_10312090(t2, arg1, ebx, t2, (*out_edx), (uint32_t *)(uintptr_t)(out_edx));
     t3 = (*out_edx);
     t4 = ebx + xi_ld32(self + (4));
@@ -120,12 +119,12 @@ E_1018d5e5:
     *out_eax = eax + 1u;
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
     t6 = (TextInputFiles_GrowCapacity(ecx, eax + 1u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
     t7 = (*out_ecx);
     t8 = (*out_edx);
     xi_st32(self + (8), (uint32_t)(t6));
-    t9 = Allocator_Generic(t6, (*out_eax), t8, (uint32_t *)(uintptr_t)(out_edx));
+    t9 = Allocator_Generic(t6, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
     t10 = (*out_edx);
     if (xi_ld32(self + (0)) == 0u)
     {
@@ -157,7 +156,7 @@ E_1018d603:
 E_1018d60d:
         *out_eax = eax;
         t12 = xi_ld32(self + (0));
-        xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
         t13 = operator_delete(t12, (*out_eax));
         t14 = (*out_ecx);
         t15 = (*out_edx);
@@ -166,7 +165,7 @@ E_1018d60d:
         edx = t15;
     }
 E_1018d618:
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
     fn_10313560(edi, arg1, ebx, eax, edx, (uint32_t *)(uintptr_t)(out_edx));
     t16 = (*out_edx);
     t17 = xi_ld32(self + (4));

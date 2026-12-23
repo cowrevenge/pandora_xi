@@ -2,11 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiLiftActor_SetLift_inner_step_101710d0.h"
 
-void XiLiftActor_SetLift_inner_step(unsigned char *self, uint32_t arg1, float arg_0x8, float arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+void XiLiftActor_SetLift_inner_step(unsigned char *self, uint32_t arg1, uint32_t pnx_sp0_src, float arg_0x8, float arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 double d2;
     double d3;
     uint32_t eax;

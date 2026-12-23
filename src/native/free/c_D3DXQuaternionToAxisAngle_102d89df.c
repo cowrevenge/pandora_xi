@@ -2,11 +2,10 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "c_D3DXQuaternionToAxisAngle_102d89df.h"
 
-void c_D3DXQuaternionToAxisAngle(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_edx, uint32_t *out_esi)
+void c_D3DXQuaternionToAxisAngle(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[80];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 40;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x8u;
 double d1;
     double d12;
     double d2;
@@ -97,8 +96,8 @@ E_102d8a4a:
             *out_edx = in_edx;
             d9 = (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (12));
             xi_fpush(pnx_st, pnx_top, d9);
-            xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-            t10 = pnx_gcall(0x10313820u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(in_ebp));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+            t10 = pnx_gcall_at(pnx_esp, 0x10313820u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(in_ebp));
             t11 = (*out_edx);
             d12 = xi_fpop(pnx_st, pnx_top);
             eax = t10;

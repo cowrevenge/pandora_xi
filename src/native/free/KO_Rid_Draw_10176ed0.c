@@ -3,11 +3,10 @@
 #include "KO_Rid_Draw_10176ed0.h"
 #include "KO_RectData_Draw_101792f0.h"
 
-void KO_Rid_Draw(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
+void KO_Rid_Draw(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[124];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 84;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x34u;
 uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
@@ -55,16 +54,16 @@ L_10176f1e: ;
         edx = edx + 4u;
     }
 L_10176f36: ;
-    xi_st32(pnx_sp0 + (-36), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
+    xi_st32(pnx_sp0 + (-36), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
     t1 = xi_ld32(self + (36)) >> 3u & 0x7ffff0u;
     xi_st32(pnx_sp0 + (-40), (uint32_t)(t1));
     xi_st32(pnx_sp0 + (-44), (uint32_t)(esi));
     xi_st32(pnx_sp0 + (-48), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x30u));
     xi_st32(pnx_sp0 + (-52), (uint32_t)(ebx));
-    *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16));
+    *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-16));
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (-56), xi_ld32(pnx_sp0 + (-32)));
-    t2 = (uint32_t)(uintptr_t)((KO_RectData_Draw(ebp, ebx, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x30u), esi, t1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), eax, ebp, edx), 0u));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x38u);
+    t2 = (uint32_t)(uintptr_t)((KO_RectData_Draw(ebp, ebx, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x30u), esi, t1, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), eax, ebp, edx), 0u));
     t3 = (*out_edx);
     xi_st32(self + (48), (uint32_t)(t2));
     *out_edx = t3;

@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void png_set_sCAL(uint32_t arg1, uint32_t arg2, uint32_t arg3, double arg_0x10, double arg_0x18);
+void png_set_sCAL(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t pnx_sp0_src, double arg_0x10, double arg_0x18);

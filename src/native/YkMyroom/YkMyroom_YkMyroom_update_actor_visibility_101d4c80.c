@@ -5,11 +5,10 @@
 #include "XiActor_XiActor_Show_10085990.h"
 #include "YkMyroom_YkMyroom_IsRent_101d5fe0.h"
 
-void YkMyroom_YkMyroom_update_actor_visibility(uint32_t pnx_entry, struct YkMyroom *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void YkMyroom_YkMyroom_update_actor_visibility(uint32_t pnx_entry, struct YkMyroom *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[104];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 64;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x20u;
 uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
@@ -78,7 +77,7 @@ E_101d4cb5:
     loc_4 = t1;
 E_101d4cc6:
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-32)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
     t2 = (YkMyroom_YkMyroom_IsRent((uint32_t *)(uintptr_t)(out_eax)), 0u);
     if ((uint8_t)t2 == 0u)
     {
@@ -124,16 +123,16 @@ E_101d4d25:
                         {
                             ecx = esi;
 E_101d4d32:
-                            xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
-                            t4 = (XiActor_Hide(XI_CAST(unsigned char *, ecx), 0u, eax, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                        pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
+                            t4 = (XiActor_Hide(XI_CAST(unsigned char *, ecx), 0u, eax, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                             eax = t4;
                         }
                         else
                         {
                             ecx = esi;
 E_101d4d2b:
-                            xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
-                            t3 = (XiActor_XiActor_Show(ecx, eax, ebp, ebx, edi, esi, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                        pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
+                            t3 = (XiActor_XiActor_Show(ecx, eax, ebp, ebx, edi, esi, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                             eax = t3;
                         }
                     }

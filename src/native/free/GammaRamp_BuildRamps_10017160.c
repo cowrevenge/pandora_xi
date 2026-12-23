@@ -3,8 +3,9 @@
 #include "GammaRamp_BuildRamps_10017160.h"
 #include "GammaRamp_compute_curve_100171b0.h"
 
-void GammaRamp_BuildRamps(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx)
+void GammaRamp_BuildRamps(uint32_t param_1, uint32_t in_eax, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -16,9 +17,9 @@ void GammaRamp_BuildRamps(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, ui
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (GammaRamp_compute_curve(0u, XI_CAST(unsigned char *, 0u), in_ecx, xi_ld32(XI_PTR(unsigned char *, param_1) + (1552)), param_1 + 4, in_edi, in_edx, in_esi, in_fswx, in_eax, in_edi, in_edx, in_esi, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (1552))), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
-      (GammaRamp_compute_curve(0u, XI_CAST(unsigned char *, 0u), in_esi, xi_ld32(XI_PTR(unsigned char *, param_1) + (1556)), param_1 + 0x204, in_edi, in_edx, in_esi, in_fswx, in_eax, in_edi, in_edx, in_esi, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (1556))), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
-      (GammaRamp_compute_curve(0u, XI_CAST(unsigned char *, 0u), in_esi, xi_ld32(XI_PTR(unsigned char *, param_1) + (1560)), param_1 + 0x404, in_edi, in_edx, in_esi, in_fswx, in_eax, in_edi, in_edx, in_esi, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (1560))), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (GammaRamp_compute_curve(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), xi_ld32(XI_PTR(unsigned char *, param_1) + (1552)), param_1 + 4, (*out_edx), in_esi, in_fswx, in_edi, in_esi, (pnx_esp - 0xcu), (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (1552))), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+      (GammaRamp_compute_curve(0u, XI_CAST(unsigned char *, 0u), in_esi, xi_ld32(XI_PTR(unsigned char *, param_1) + (1556)), param_1 + 0x204, (in_esi + 516u), in_esi, in_fswx, in_edi, in_esi, (pnx_esp - 0xcu), (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (1556))), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+      (GammaRamp_compute_curve(0u, XI_CAST(unsigned char *, 0u), in_esi, xi_ld32(XI_PTR(unsigned char *, param_1) + (1560)), param_1 + 0x404, (*out_edx), in_esi, in_fswx, in_edi, in_esi, (pnx_esp - 0xcu), (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (1560))), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
       return;
 /* COW_LIFTED END */
 }

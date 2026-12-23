@@ -5,14 +5,11 @@
 #include "Sq_PrintFloat4Indented_1027b4a0.h"
 #include "sq_debug_printf_102858b0.h"
 
-uint32_t QfInvert(unsigned char *self, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t in_fswx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t QfInvert(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t in_fswx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 double d1;
     double d2;
     double d3;
@@ -58,23 +55,23 @@ L_1027b03e: ;
     *out_eax = eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t10 = sq_debug_printf(0x103b27fcu, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-    t11 = in_ecx;
-    t12 = machine_edx;
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t10 = sq_debug_printf(0x103b27fcu, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t11 = (*out_ecx);
+    t12 = (*out_edx);
     *out_ecx = t11;
     *out_edx = t12;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-    t13 = sq_debug_printf(0x103b408cu, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-    t14 = in_ecx;
-    t15 = machine_edx;
+    pnx_esp = pnx_sp0_src - 0x8u;
+    t13 = sq_debug_printf(0x103b408cu, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t14 = (*out_ecx);
+    t15 = (*out_edx);
     *out_ecx = t14;
     *out_edx = t15;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-20)));
-    t16 = (Sq_PrintFloat4Indented(0u, XI_CAST(unsigned char *, arg1), 0u, 0u, in_ecx, in_edx, in_edx, &pnx_callee_ecx, &pnx_callee_edx), 0u);
-    t17 = in_ecx;
-    t18 = machine_edx;
-    xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-32)));
+    pnx_esp = pnx_sp0_src - 0xcu;
+    t16 = (Sq_PrintFloat4Indented(0u, XI_CAST(unsigned char *, arg1), 0u, 0u, (*out_edx), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t17 = (*out_ecx);
+    t18 = (*out_edx);
+    pnx_esp = pnx_sp0_src - 0x14u;
     (SqQuat_SetIdentity(XI_CAST(uint32_t *, arg1)), 0u);
     return 0u;
     return eax;

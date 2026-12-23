@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void CTkPersonaMain_update_master_level_button(unsigned char *self, uint32_t in_eax);
+void CTkPersonaMain_update_master_level_button(unsigned char *self, uint32_t in_eax, uint32_t pnx_sp0_src);

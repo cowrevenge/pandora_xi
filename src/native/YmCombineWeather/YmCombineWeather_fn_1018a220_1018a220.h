@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void YmCombineWeather_fn_1018a220(struct YmCombineWeather *self);
+void YmCombineWeather_fn_1018a220(struct YmCombineWeather *self, uint32_t pnx_sp0_src);

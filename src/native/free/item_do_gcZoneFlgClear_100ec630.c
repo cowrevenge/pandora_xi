@@ -4,12 +4,11 @@
 #include "gcZoneFlgClear_100fc2b0.h"
 #include "item_do_gcZoneFlg_100ec5d0.h"
 
-uint32_t item_do_gcZoneFlgClear(uint32_t arg3, uint32_t in_df, uint32_t in_ebx, uint32_t *out_ebx, uint32_t *out_edx)
+uint32_t item_do_gcZoneFlgClear(uint32_t arg3, uint32_t in_df, uint32_t in_ebx, uint32_t pnx_sp0_src, uint32_t *out_ebx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
@@ -46,14 +45,14 @@ uint32_t eax;
     while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
     *out_ebx = arg3;
     *out_edx = t1 + 0x10u;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t5 = gcZoneFlgClear(0x800u, (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t5 = gcZoneFlgClear(0x800u, 0x800u, (uint32_t *)(uintptr_t)(out_edx));
     t6 = (*out_edx);
     t7 = xi_ld8(XI_PTR(unsigned char *, arg3) + (14));
     *out_ebx = arg3;
     *out_edx = t6;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
-    t8 = (item_do_gcZoneFlg(t7, eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    pnx_esp = pnx_sp0_src - 0xcu;
+    t8 = (item_do_gcZoneFlg(t7, eax, (pnx_esp - 0x8u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t9 = (*out_edx);
     *out_ebx = in_ebx;
     *out_edx = t9;

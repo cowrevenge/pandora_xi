@@ -26,7 +26,7 @@ unsigned af;
     if (!(arg3 & 1u))
     {
         eax = arg3;
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         edx = (arg1 | arg2) & 3u;
         esi = arg1;
         edi = arg2;

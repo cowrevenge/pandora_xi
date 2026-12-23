@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void XiDateTime_XiDateTime_split_real_time(struct XiDateTime *self, uint32_t arg_0x4, uint32_t *out_edx);
+void XiDateTime_XiDateTime_split_real_time(struct XiDateTime *self, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_edx);

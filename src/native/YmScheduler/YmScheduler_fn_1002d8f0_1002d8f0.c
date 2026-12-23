@@ -4,11 +4,10 @@
 #include "CYyOs2VtxBuffer_ctor_alt_1002d680.h"
 #include "YmTask_fn_100748f0_100748f0.h"
 
-void YmScheduler_fn_1002d8f0(uint32_t pnx_entry, struct YmScheduler *self, uint32_t in_edi, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void YmScheduler_fn_1002d8f0(uint32_t pnx_entry, struct YmScheduler *self, uint32_t in_edi, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[80];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 40;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x8u;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
@@ -72,10 +71,10 @@ E_1002d8f0:
 E_1002d937:
         *out_eax = eax;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-        t13 = pnx_gcall(0x10028fd0u, 0x0u, 0u, 0u, 0u, 2u, 0x9eu, 4u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
+        t13 = pnx_gcall_at(pnx_esp, 0x10028fd0u, 0x0u, 0u, 0u, 0u, 2u, 0x9eu, 4u);
         t14 = (*out_edx);
-        xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
+        pnx_esp = pnx_sp0_src - 0x8u;
         (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t13), t14, (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t15 = (*out_edx);
         XI_GLOBAL(uint8_t, 0x1047d13cu) = (uint8_t)(1u);
@@ -86,8 +85,8 @@ E_1002d937:
             edi = t13;
 E_1002d95c:
             t16 = ((uint32_t)(uintptr_t)self->field_0x14);
-            xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-            t17 = CYyOs2VtxBuffer_ctor_alt(XI_CAST(unsigned char *, edi), t16, t16, edx, (uint32_t *)(uintptr_t)(out_edx));
+            pnx_esp = pnx_sp0_src - 0x8u;
+            t17 = CYyOs2VtxBuffer_ctor_alt(XI_CAST(unsigned char *, edi), t16, t16, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
             if (t17 != 0u)
             {
                 eax = t17;

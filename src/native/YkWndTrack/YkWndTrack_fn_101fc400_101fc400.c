@@ -7,13 +7,12 @@
 #include "YkWndMapMain_AddMark_iiff_101f8da0.h"
 #include "YkWndMapMain_ShowMark_101f8de0.h"
 
-void YkWndTrack_fn_101fc400(struct YkWndTrack *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+void YkWndTrack_fn_101fc400(struct YkWndTrack *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -64,11 +63,11 @@ uint32_t eax;
     }
     *out_eax = eax;
     *out_edx = (uint32_t)(int16_t)arg2 - 3u;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = (YkWndMapList_EnableEdit(XI_CAST(unsigned char *, eax), eax, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t1 = (YkWndMapList_EnableEdit(XI_CAST(unsigned char *, eax), eax, 0u, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t2 = (*out_edx);
     *out_edx = t2;
-    t3 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10385068u, edx, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t3 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10385068u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t4 = (*out_edx);
     *out_edx = t4;
     return;
@@ -81,11 +80,11 @@ L_101fc452: ;
     edx = (self->field_0x14);
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t5 = (YkWndMap3_OnKeyDown_step_DisableMarkEdit(XI_CAST(unsigned char *, ecx), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    pnx_esp = pnx_sp0_src - 0x4u;
+    t5 = (YkWndMap3_OnKeyDown_step_DisableMarkEdit(XI_CAST(unsigned char *, ecx), (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t6 = (*out_edx);
     *out_edx = t6;
-    t7 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10385068u, edx, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t7 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10385068u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t8 = (*out_edx);
     *out_edx = t8;
     return;
@@ -93,11 +92,11 @@ L_101fc471: ;
     t9 = xi_ld32(XI_PTR(unsigned char *, eax) + (20));
     *out_eax = t9;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t10 = (YkWndMapMain_AddMark_iiff(ecx, 0u, t9, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    pnx_esp = pnx_sp0_src - 0x4u;
+    t10 = (YkWndMapMain_AddMark_iiff(ecx, 0u, t9, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t11 = (*out_edx);
     *out_edx = t11;
-    t12 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10385068u, edx, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t12 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10385068u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t13 = (*out_edx);
     *out_edx = t13;
     return;
@@ -111,8 +110,8 @@ L_101fc48f: ;
         t14 = xi_ld32(XI_PTR(unsigned char *, eax) + (20));
         *out_eax = eax;
         *out_edx = t14;
-        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t15 = (YkWndMapMain_ShowMark(XI_CAST(unsigned char *, ecx), 0u, t14), 0u);
+        pnx_esp = pnx_sp0_src - 0x4u;
+        t15 = (YkWndMapMain_ShowMark(XI_CAST(unsigned char *, ecx), 0u, t14, 0u), 0u);
         t16 = (*out_edx);
         eax = t15;
         edx = t16;
@@ -120,8 +119,8 @@ L_101fc48f: ;
 L_101fc4a0: ;
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t17 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10385068u, edx, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    pnx_esp = pnx_sp0_src - 0x4u;
+    t17 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10385068u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t18 = (*out_edx);
     eax = t17;
     edx = t18;

@@ -4,11 +4,9 @@
 #include "CD3DXCodec_dtor_102e1799.h"
 #include "operator_delete_10311bf0.h"
 
-uint32_t CD3DXCodec_X1R5G5B5_scalar_deleting_dtor(unsigned char *self, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t esi, uint32_t saved_edx, uint32_t saved_esi, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CD3DXCodec_X1R5G5B5_scalar_deleting_dtor(unsigned char *self, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t esi, uint32_t saved_edx, uint32_t saved_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 /* 102e57db: mov esi, ecx */
     /* The original keeps ecx unchanged here, and the first call is a fastcall-style
        thunk with the object pointer in ecx.  edx is whatever the caller left there. */

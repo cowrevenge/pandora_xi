@@ -3,14 +3,13 @@
 #include "event_do_LoadItemDataNow_NOICON_100a0d80.h"
 #include "CTkItemData_LoadItemDataNow_NOICON_1015bc40.h"
 
-uint32_t event_do_LoadItemDataNow_NOICON(uint32_t in_edi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t event_do_LoadItemDataNow_NOICON(uint32_t in_edi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -73,8 +72,8 @@ L_100a0e12: ;
     eax = t7;
     *out_edx = edx;
     t8 = (XI_GLOBAL(uint32_t, 0x10621808u));
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t9 = CTkItemData_LoadItemDataNow_NOICON(0u, XI_CAST(unsigned char *, t8), (uint16_t)eax, eax, t8, in_edi, edx, esi, in_edi, edx, &pnx_callee_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t9 = CTkItemData_LoadItemDataNow_NOICON(0u, XI_CAST(unsigned char *, t8), (uint16_t)eax, in_edi, edx, esi, in_edi, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t10 = (*out_ecx);
     t11 = (*out_edx);
     if (t9 == 0u)
@@ -117,8 +116,8 @@ L_100a0e9f: ;
         eax = arg_0x8;
         *out_edx = edx;
         t15 = (XI_GLOBAL(uint32_t, 0x10621808u));
-        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t16 = CTkItemData_LoadItemDataNow_NOICON(0u, XI_CAST(unsigned char *, t15), (uint16_t)eax, eax, t15, in_edi, edx, esi, in_edi, edx, &pnx_callee_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        pnx_esp = pnx_sp0_src - 0x4u;
+        t16 = CTkItemData_LoadItemDataNow_NOICON(0u, XI_CAST(unsigned char *, t15), (uint16_t)eax, in_edi, edx, esi, in_edi, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t17 = (*out_ecx);
         t18 = (*out_edx);
         if (t16 == 0u)
@@ -131,7 +130,7 @@ L_100a0e9f: ;
             ecx = t17;
             edx = t18;
             t19 = xi_ld8(XI_PTR(unsigned char *, eax) + (435));
-            xi_st8(XI_PTRP(unsigned char *, pnx_sp0) + (16), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, eax) + (44))));
+            xi_st8(XI_PTR(unsigned char *, pnx_sp0_src) + (16), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, eax) + (44))));
             xi_st8(XI_PTR(unsigned char *, eax) + (435), (uint8_t)((uint8_t)t19));
             edx = (edx & 0xffffff00u) | t19;
         }

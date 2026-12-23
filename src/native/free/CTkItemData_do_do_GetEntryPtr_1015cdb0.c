@@ -3,8 +3,9 @@
 #include "CTkItemData_do_do_GetEntryPtr_1015cdb0.h"
 #include "CTkItemData_do_GetEntryPtr_1015c050.h"
 
-void CTkItemData_do_do_GetEntryPtr(uint32_t param_1, uint32_t in_eax)
+void CTkItemData_do_do_GetEntryPtr(uint32_t param_1, uint32_t in_eax, uint32_t pnx_sp0_src)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -58,7 +59,7 @@ void CTkItemData_do_do_GetEntryPtr(uint32_t param_1, uint32_t in_eax)
       xi_st32(XI_PTR(unsigned char *, param_1) + (5352), (uint32_t)(param_1 + 0x334));
       xi_st32(XI_PTR(unsigned char *, param_1) + (5444), (uint32_t)(param_1 + 0xe0));
       xi_st32(XI_PTR(unsigned char *, param_1) + (5360), (uint32_t)(param_1 + 0x14af));
-      (CTkItemData_do_GetEntryPtr(param_1, param_1 + 0x124, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+      (CTkItemData_do_GetEntryPtr(param_1, param_1 + 0x124, (pnx_esp - 0xcu), &pnx_callee_ecx, &pnx_callee_edx), 0u);
       return;
 /* COW_LIFTED END */
 }

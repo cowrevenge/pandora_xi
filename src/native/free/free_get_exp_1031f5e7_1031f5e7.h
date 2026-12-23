@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t free_get_exp_1031f5e7(uint32_t arg_0xa);
+uint32_t free_get_exp_1031f5e7(uint32_t pnx_sp0_src, uint32_t arg_0xa);

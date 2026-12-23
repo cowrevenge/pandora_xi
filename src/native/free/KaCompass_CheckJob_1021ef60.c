@@ -3,13 +3,10 @@
 #include "KaCompass_CheckJob_1021ef60.h"
 #include "Menu_SetPanelMetrics_1021ee70.h"
 
-void KaCompass_CheckJob(uint32_t arg1, uint32_t arg2, uint32_t arg3, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+void KaCompass_CheckJob(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
-    unsigned char pnx_frame[80];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 40;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x8u;
 double d3;
     uint32_t ecx;
     uint32_t loc_4;
@@ -67,7 +64,7 @@ L_1021efd8: ;
     loc_8 = (loc_8 & 0xffffff00u) | 1u;
 L_1021efdd: ;
     d3 = (double)(float)xi_fr(pnx_fcw, x0 * (double)(XI_GLOBAL(float, 0x103344b4u)));
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    (Menu_SetPanelMetrics(cow_f2bits(d3), loc_4, loc_8, loc_4, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    (Menu_SetPanelMetrics(cow_f2bits(d3), loc_4, loc_8, cow_f2bits(d3), loc_4, pnx_st, pnx_top, 0u), 0u);
     return;
 }

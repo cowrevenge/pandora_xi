@@ -7,12 +7,11 @@
 #include "FileMng_ResolveOrExit_101c4af0.h"
 #include "TextInputFiles_ForwardOrExit_101c4740.h"
 
-uint32_t TargetMenu_LoadStringTable(uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t TargetMenu_LoadStringTable(uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t cf;
     uint32_t eax;
     uint32_t ebp;
@@ -36,8 +35,8 @@ uint32_t cf;
     *out_ebx = in_ebx & 0xffffff00u;
     *out_edx = in_edx;
     t1 = (XI_GLOBAL(uint32_t, 0x10662dccu));
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t2 = FileMng_ResolveOrExit(0u, XI_CAST(unsigned char *, t1), arg2, eax, t1, edx, esi, edx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t2 = FileMng_ResolveOrExit(0u, XI_CAST(unsigned char *, t1), arg2, eax, edx, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t3 = (*out_ecx);
     t4 = (*out_edx);
     if ((int32_t)t2 < 0)
@@ -50,14 +49,14 @@ uint32_t cf;
     edx = t4;
     edi = t2;
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-8)));
-    t5 = Allocator_Generic(edi, (*out_eax), edx, (uint32_t *)(uintptr_t)(out_edx));
+    pnx_esp = pnx_sp0_src - 0x10u;
+    t5 = Allocator_Generic(edi, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
     t6 = (*out_edx);
     *out_ebx = in_ebx & 0xffffff00u;
     *out_edx = t6;
     t7 = (XI_GLOBAL(uint32_t, 0x10662dccu));
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
-    t8 = TextInputFiles_ForwardOrExit(0u, XI_CAST(unsigned char *, t7), arg2, t5, edi, 0u, eax, t7, edx, esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    pnx_esp = pnx_sp0_src - 0x8u;
+    t8 = TextInputFiles_ForwardOrExit(0u, XI_CAST(unsigned char *, t7), arg2, t5, edi, 0u, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t9 = (*out_ecx);
     t10 = (*out_edx);
     if ((int32_t)t8 < 0)
@@ -71,7 +70,7 @@ uint32_t cf;
     ebp = t5;
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+    pnx_esp = pnx_sp0_src - 0x10u;
     t11 = (DmsgText_GetDMsgTable((uint32_t *)(uintptr_t)(out_eax)), 0u);
     t12 = (*out_edx);
     eax = t11;
@@ -110,8 +109,8 @@ L_10153f5d: ;
     if (eax != 0u) goto L_10153f73;
     *out_ebx = in_ebx & 0xffffff00u;
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t13 = (DmsgText_Assign(XI_CAST(unsigned char *, arg1), ebp, edi, edx), 0u);
+    pnx_esp = pnx_sp0_src - 0x10u;
+    t13 = (DmsgText_Assign(XI_CAST(unsigned char *, arg1), ebp, edi, edx, (pnx_esp - 0xcu)), 0u);
     *out_ebx = in_ebx;
     return (t13 & 0xffffff00u) | 1u;
 L_10153f58: ;

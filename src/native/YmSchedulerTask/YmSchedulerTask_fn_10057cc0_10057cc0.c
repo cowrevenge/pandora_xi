@@ -3,11 +3,12 @@
 #include "YmSchedulerTask_fn_10057cc0_10057cc0.h"
 #include "ScriptMacro_SetDwordValue_100684f0.h"
 
-void YmSchedulerTask_fn_10057cc0(struct YmSchedulerTask *self, uint32_t in_edx, uint32_t arg_0x4)
+void YmSchedulerTask_fn_10057cc0(struct YmSchedulerTask *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     if (arg_0x4 == 0u)
     {
@@ -19,8 +20,8 @@ uint32_t eax;
 ;
     xi_st16(XI_PTR(unsigned char *, eax) + (0), (uint16_t)((uint16_t)(xi_ld16(XI_PTR(unsigned char *, eax) + (0)) + 1u)));
     arg_0x4 = (uint32_t)(0u);
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    ScriptMacro_SetDwordValue(eax, (uint32_t)(uintptr_t)(self + 0xc0u), in_edx); return;
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    ScriptMacro_SetDwordValue(eax, pnx_esp, &pnx_callee_ecx, &pnx_callee_edx); return;
 L_10057ce4: ;
     return;
 }

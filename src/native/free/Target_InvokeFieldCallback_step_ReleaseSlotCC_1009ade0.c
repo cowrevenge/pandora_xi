@@ -3,13 +3,15 @@
 #include "Target_InvokeFieldCallback_step_ReleaseSlotCC_1009ade0.h"
 #include "Acter_GetPartnerIfKind_100983a0.h"
 #include "RecvWeather_10086fe0.h"
+#include "XiAtelBuff_fn_10092710_10092710.h"
 
-void Target_InvokeFieldCallback_step_ReleaseSlotCC(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t *out_edx)
+void Target_InvokeFieldCallback_step_ReleaseSlotCC(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t edx;
     uint32_t t1;
@@ -33,8 +35,8 @@ uint32_t eax;
                 if (arg3 != (uint8_t)xi_ld32(self + (312)))
                 {
                     edx = (uint8_t)xi_ld32(self + (312));
-                    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-                    pnx_gcall(0x10092710u, 0x0u, 0u, 0u, 0u, 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+                    (XiAtelBuff_fn_10092710(0u, (struct XiAtelBuff *)(uintptr_t)(uintptr_t)(self), eax, in_esi, in_esi, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_esi), 0u);
                 }
             }
         }
@@ -48,11 +50,11 @@ uint32_t eax;
     xi_st32(self + (312), (uint32_t)(t5));
     *out_edx = arg6;
     t6 = xi_ld32(self + (312));
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+    pnx_esp = pnx_sp0_src - 0x10u;
     t7 = (RecvWeather(arg6, &pnx_callee_eax), 0u);
-    t8 = in_edx;
+    t8 = (*out_edx);
     xi_st16(self + (678), (uint16_t)((uint16_t)t7));
-    t9 = (uint32_t)(uintptr_t)((Acter_GetPartnerIfKind((uint32_t)(uintptr_t)(self), t7, t8, &pnx_callee_eax), 0u));
+    t9 = (uint32_t)(uintptr_t)((Acter_GetPartnerIfKind((uint32_t)(uintptr_t)(self), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u));
     if (t9 == 0u)
     {
         xi_st32(self + (308), (uint32_t)(xi_ld32(self + (308)) & 0xffefffffu));

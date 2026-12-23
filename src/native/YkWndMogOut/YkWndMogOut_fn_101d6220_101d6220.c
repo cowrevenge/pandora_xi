@@ -6,12 +6,11 @@
 #include "gm_debug_prefix_wrapper_10097b40.h"
 #include "menu_roomlist_fn_100f9760_100f9760.h"
 
-void YkWndMogOut_fn_101d6220(struct YkWndMogOut *self, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
+void YkWndMogOut_fn_101d6220(struct YkWndMogOut *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
@@ -35,7 +34,7 @@ uint32_t eax;
     uint32_t t9;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t1 = (gcConfInvisGet(&pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
@@ -53,7 +52,7 @@ uint32_t eax;
 L_101d6241: ;
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
+    pnx_esp = pnx_sp0_src - 0xcu;
     t4 = (YkMyroom_Clone_step_marker_display_enabled(0x86du, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t5 = (*out_ecx);
     t6 = (*out_edx);
@@ -73,7 +72,7 @@ L_101d625b: ;
     *out_ecx = ecx;
     *out_edx = edx;
     t7 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
+    pnx_esp = pnx_sp0_src - 0xcu;
     t8 = (menu_roomlist_fn_100f9760(t7, &pnx_callee_eax), 0u);
     t9 = (*out_ecx);
     t10 = (*out_edx);

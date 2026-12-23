@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void KO_fn_10178530(uint32_t arg4, uint32_t arg5, uint32_t arg2, uint32_t arg3, uint32_t in_fswx, uint32_t arg_0x4, uint32_t arg_0xd, uint32_t arg_0xe, float arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw);
+void KO_fn_10178530(uint32_t arg4, uint32_t arg5, uint32_t arg2, uint32_t arg3, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0xd, uint32_t arg_0xe, float arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw);

@@ -7,13 +7,12 @@
 #include "gcFriendHandleNoGet_100e7630.h"
 #include "gcFriendLevelGet_100e7670.h"
 
-uint32_t gcFriendReRegist(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t gcFriendReRegist(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -41,7 +40,7 @@ uint32_t eax;
     }
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t1 = gcFriendLevelGet(arg3, eax);
     t2 = (*out_ecx);
     t3 = (*out_edx);
@@ -55,24 +54,24 @@ uint32_t eax;
 L_100e6a89: ;
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
+    pnx_esp = pnx_sp0_src - 0xcu;
     t4 = (gcFriendHandleNameGet(arg3, &pnx_callee_eax), 0u);
     t5 = (*out_ecx);
     t6 = (*out_edx);
     *out_ecx = t5;
     *out_edx = t6;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
+    pnx_esp = pnx_sp0_src - 0xcu;
     t7 = gcFriendHandleNoGet(XI_CAST(unsigned char *, arg3), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t8 = (*out_ecx);
     t9 = (*out_edx);
     *out_ecx = t8;
     *out_edx = t9;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-20)));
+    pnx_esp = pnx_sp0_src - 0x10u;
     t10 = (YkWndFriendMain_fn_100e7660(XI_CAST(uint32_t *, arg3), &pnx_callee_eax), 0u);
     t11 = (*out_ecx);
     t12 = (*out_edx);
-    xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-12)));
-    t13 = gcFriendAllListAdd(0u, arg1, arg2, t10, t12, (uint8_t)t7, t4, in_esi, in_esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    pnx_esp = pnx_sp0_src - 0x14u;
+    t13 = gcFriendAllListAdd(0u, arg1, arg2, t10, t12, (uint8_t)t7, t4, in_esi, in_esi, (pnx_esp - 0x1cu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     if ((int32_t)t13 < 0)
     {
         eax = t13;
@@ -80,8 +79,8 @@ L_100e6a89: ;
     }
     eax = t13;
     t14 = eax * 0x100u + (XI_GLOBAL(uint32_t, 0x104df770u)) + 0xa90u;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    pnx_gcall(0x100e7b20u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(t14));
+    pnx_esp = pnx_sp0_src - 0xcu;
+    pnx_gcall_at(pnx_esp, 0x100e7b20u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(t14));
     xi_st8(XI_PTR(unsigned char *, eax * 0x100u + (XI_GLOBAL(uint32_t, 0x104df770u)) + 0xb88u), (uint8_t)((uint8_t)arg1));
     t15 = xi_ld32(XI_PTR(unsigned char *, arg3) + (252));
     xi_st32(XI_PTR(unsigned char *, eax * 0x100u + (XI_GLOBAL(uint32_t, 0x104df770u)) + 0xb8cu), (uint32_t)(t15));

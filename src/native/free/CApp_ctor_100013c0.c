@@ -8,11 +8,10 @@
 #include "nt_game_shutdown_if_running_100d9a40.h"
 #include "operator_delete_10311bf0.h"
 
-void CApp_ctor(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void CApp_ctor(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[84];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 44;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0xcu;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
@@ -72,8 +71,8 @@ uint32_t eax;
 E_100013c0:
     xi_st32(self + (0), (uint32_t)(0x103295a0u));
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = (Camera_ReleaseAll((XI_GLOBAL(uint32_t, 0x104568fcu)), 0u, 0u, edi, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+    t1 = (Camera_ReleaseAll((XI_GLOBAL(uint32_t, 0x104568fcu)), 0u, 0u, edi, 0u, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t2 = (*out_edx);
     if ((XI_GLOBAL(uint32_t, 0x104568fcu)) == 0u)
     {
@@ -89,8 +88,8 @@ E_100013e1:
         *out_eax = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
         *out_edx = edx;
         t3 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
-        xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        t4 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t3) + (0))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 1u);
+    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+        t4 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t3) + (0))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 1u);
         t5 = (*out_ecx);
         t6 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x104568fcu) = (uint32_t)(0u);
@@ -103,7 +102,7 @@ E_100013ed:
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     t7 = (CApp_get_instance((uint32_t *)(uintptr_t)(out_eax)), 0u);
     t8 = (*out_ecx);
     t9 = (*out_edx);
@@ -128,8 +127,8 @@ E_100013f7:
 E_10001401:
             *out_eax = eax;
             *out_edx = edx;
-            xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-            t10 = nt_game_shutdown_if_running(XI_CAST(unsigned char *, ecx), eax, ecx, (uint32_t *)(uintptr_t)(out_eax));
+        pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+            t10 = nt_game_shutdown_if_running(XI_CAST(unsigned char *, ecx), eax, ecx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax));
             t11 = (*out_ecx);
             t12 = (*out_edx);
             eax = t10;
@@ -142,8 +141,8 @@ E_10001406:
     {
         edi = (XI_GLOBAL(uint32_t, 0x10455c20u));
 E_10001411:
-        xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-        t13 = (CApp_ctor_inner_step(XI_CAST(unsigned char *, edi), eax, edx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        pnx_esp = pnx_sp0_src - 0xcu;
+        t13 = (CApp_ctor_inner_step(XI_CAST(unsigned char *, edi), eax, edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t14 = (*out_ecx);
         t15 = (*out_edx);
         operator_delete(edi, (*out_eax));
@@ -159,7 +158,7 @@ E_10001427:
     {
         eax = xi_ld32(self + (4));
 E_1000142f:
-        xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
+    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
         operator_delete(eax, (*out_eax));
         t18 = (*out_ecx);
         t19 = (*out_edx);
@@ -172,7 +171,7 @@ E_1000143b:
     {
         eax = xi_ld32(self + (8));
 E_10001442:
-        xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
         operator_delete(eax, (*out_eax));
         t20 = (*out_ecx);
         t21 = (*out_edx);
@@ -190,7 +189,7 @@ E_1000144e:
         eax = xi_ld32(self + (12));
 E_10001455:
         *out_eax = eax;
-        xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
         t22 = operator_delete(eax, (*out_eax));
         t23 = (*out_edx);
         xi_st32(self + (12), (uint32_t)(0u));
@@ -208,8 +207,8 @@ E_10001461:
 E_1000146b:
         *out_edx = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
         t24 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
-        xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t24) + (24))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 1u);
+    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t24) + (24))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 1u);
         t25 = (*out_ecx);
         t26 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x104566e8u) = (uint32_t)(0u);
@@ -228,8 +227,8 @@ E_10001478:
 E_10001481:
         *out_eax = eax;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        t27 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103293b0u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(eax));   /* user32.dll!UnhookWindowsHookEx */
+    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+        t27 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103293b0u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(eax));   /* user32.dll!UnhookWindowsHookEx */
         t28 = (*out_edx);
         eax = t27;
         edx = t28;
@@ -237,12 +236,12 @@ E_10001481:
 E_10001488:
     if ((XI_GLOBAL(uint32_t, 0x10456a7cu)) == 0u) goto L_10001499;
 E_10001490:
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
+    pnx_esp = pnx_sp0_src - 0x0u;
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = edx;
-    CApp_CApp_start_main_loop_flag(0u, (struct CApp *)(uintptr_t)(uintptr_t)(self), in_ebx, edi, edx, in_esi, edi, in_esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ebx), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edi), (uint32_t *)(uintptr_t)(out_edx), (uint32_t *)(uintptr_t)(out_esi)); return;
+    CApp_CApp_start_main_loop_flag(0u, (struct CApp *)(uintptr_t)(uintptr_t)(self), in_ebx, edi, edx, in_esi, edi, in_esi, pnx_esp, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ebx), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edi), (uint32_t *)(uintptr_t)(out_edx), (uint32_t *)(uintptr_t)(out_esi)); return;
     return;
 L_10001499: ;
 E_10001499:

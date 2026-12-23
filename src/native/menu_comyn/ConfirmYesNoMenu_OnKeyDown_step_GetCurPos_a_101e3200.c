@@ -3,12 +3,11 @@
 #include "ConfirmYesNoMenu_OnKeyDown_step_GetCurPos_a_101e3200.h"
 #include "YkWndList_GetCurPos_101f7100.h"
 
-void ConfirmYesNoMenu_OnKeyDown_step_GetCurPos_a()
+void ConfirmYesNoMenu_OnKeyDown_step_GetCurPos_a(uint32_t pnx_sp0_src)
 {
     uint32_t pnx_callee_ecx = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -16,7 +15,7 @@ uint32_t eax;
     if ((XI_GLOBAL(uint32_t, 0x106634c4u)) != 0u)
     {
         ecx = (XI_GLOBAL(uint32_t, 0x106634c4u));
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         t1 = YkWndList_GetCurPos(XI_CAST(unsigned char *, ecx), eax, ecx, edx, &pnx_callee_ecx);
         if (xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x106634c4u))) + (56)) == 0u) goto L_101e323c;
         eax = t1;

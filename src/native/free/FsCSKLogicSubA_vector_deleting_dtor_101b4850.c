@@ -4,11 +4,10 @@
 #include "FsCSKLogicSubA_vector_deleting_dtor_shared_step_101b4610.h"
 #include "operator_delete_10311bf0.h"
 
-uint32_t FsCSKLogicSubA_vector_deleting_dtor(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t FsCSKLogicSubA_vector_deleting_dtor(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -37,7 +36,7 @@ uint32_t eax;
 L_101b4871: ;
         *out_eax = eax;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         t2 = (FsCSKLogicSubA_vector_deleting_dtor_shared_step(XI_CAST(uint32_t *, ecx - 0x10u)), 0u);
         t3 = (*out_ecx);
         t4 = (*out_edx);
@@ -55,7 +54,7 @@ L_101b4871: ;
     if (arg1 & 1u)
     {
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
+        pnx_esp = pnx_sp0_src - 0xcu;
         operator_delete((uint32_t)(uintptr_t)(self - 4u), eax);
         t5 = (*out_edx);
         edx = t5;
@@ -65,7 +64,7 @@ L_101b4871: ;
 L_101b4892: ;
     *out_eax = in_eax;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
+    pnx_esp = pnx_sp0_src - 0xcu;
     t6 = (uint32_t)(uintptr_t)((FsCSKLogicSubA_vector_deleting_dtor_shared_step((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self))), 0u));
     t7 = (*out_ecx);
     t8 = (*out_edx);
@@ -79,7 +78,7 @@ L_101b4892: ;
         ecx = t7;
         edx = t8;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+        pnx_esp = pnx_sp0_src - 0x8u;
         operator_delete((uint32_t)(uintptr_t)(self), eax);
         t9 = (*out_edx);
         edx = t9;

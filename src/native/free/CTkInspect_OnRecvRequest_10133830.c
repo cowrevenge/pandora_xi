@@ -4,8 +4,9 @@
 #include "CTkInspect_CloseWindows_10134760.h"
 #include "gcEquipClearInspectTable_100e55f0.h"
 
-void CTkInspect_OnRecvRequest(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void CTkInspect_OnRecvRequest(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -14,7 +15,7 @@ void CTkInspect_OnRecvRequest(uint32_t param_1, uint32_t param_2, uint32_t in_ea
 
     if ((param_2 & 0x838) != 0) {
         if ((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (8)) != 0) {
-          (CTkInspect_CloseWindows(XI_CAST(unsigned char *, param_1), in_eax, (*out_edx), &pnx_callee_eax, &pnx_callee_edx), 0u);
+          (CTkInspect_CloseWindows(XI_CAST(unsigned char *, param_1), in_eax, (*out_edx), (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_edx), 0u);
         }
         (gcEquipClearInspectTable(&pnx_callee_eax), 0u);
       }

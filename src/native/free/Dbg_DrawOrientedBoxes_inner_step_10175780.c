@@ -2,11 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Dbg_DrawOrientedBoxes_inner_step_10175780.h"
 
-void Dbg_DrawOrientedBoxes_inner_step(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+void Dbg_DrawOrientedBoxes_inner_step(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-    unsigned char pnx_frame[224];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 184;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 double d14;
     double d4;
     uint32_t eax;
@@ -40,7 +38,7 @@ double d14;
 ;
     xi_st32(pnx_sp0 + (-140), (uint32_t)(in_ebx));
     xi_st32(pnx_sp0 + (-144), (uint32_t)(in_ebp));
-    xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-16), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, arg3) + (0))));
+    xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-16), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, arg3) + (0))));
     xi_st32(pnx_sp0 + (-148), (uint32_t)(in_esi));
     xi_st32(pnx_sp0 + (-152), (uint32_t)(in_edi));
     xi_st32(pnx_sp0 + (-64), (uint32_t)(0x3f800000u));
@@ -60,17 +58,17 @@ double d14;
     xi_st32(pnx_sp0 + (-12), (uint32_t)(t1));
     t2 = xi_ld32(XI_PTR(unsigned char *, arg3) + (8));
     xi_st32(pnx_sp0 + (-8), (uint32_t)(t2));
-    t3 = arg2 - ((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128)));
+    t3 = arg2 - ((uint32_t)(pnx_sp0_src + (uint32_t)(-128)));
     xi_st32(pnx_sp0 + (-132), (uint32_t)(t3));
     xi_st32(pnx_sp0 + (-136), (uint32_t)(4u));
     ebx = t3;
-    esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128));
+    esi = (uint32_t)(pnx_sp0_src + (uint32_t)(-128));
     loc_84 = t3;
     loc_88 = 4u;
 L_10175842: ;
     ebx = ebx + esi;
     ebp = 4u;
-    edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64));
+    edi = (uint32_t)(pnx_sp0_src + (uint32_t)(-64));
 L_1017584d: ;
     d4 = (double)(XI_GLOBAL(float, 0x103295d8u));
     xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(0u));

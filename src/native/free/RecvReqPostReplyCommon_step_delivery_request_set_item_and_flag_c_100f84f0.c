@@ -5,11 +5,10 @@
 #include "RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_step_b_100f80f0.h"
 #include "delivery_request_set_item_and_flag_100f8240.h"
 
-uint32_t RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_c(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t *out_eax, uint32_t *out_ecx)
+uint32_t RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_c(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
@@ -46,7 +45,7 @@ uint32_t eax;
                 t8 = (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, arg2) + (13));
                 t9 = (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, arg2) + (5));
                 *out_ecx = t9;
-                xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
                 (RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_step_a(XI_CAST(uint32_t *, arg1), t9, t8), 0u);
                 t10 = (*out_ecx);
                 ecx = t10;
@@ -60,12 +59,12 @@ uint32_t eax;
         t2 = (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, arg2) + (6));
         t3 = (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, arg2) + (5));
         *out_eax = t3;
-        xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
+        pnx_esp = pnx_sp0_src - 0xcu;
         t4 = RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_step_b(arg1, t3, t2, t1, arg2 + 0x10u, 0u);
         t5 = (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, arg2) + (13));
         t6 = (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, arg2) + (5));
         *out_ecx = t5;
-        xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-32)));
+        pnx_esp = pnx_sp0_src - 0xcu;
         (RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_step_a(XI_CAST(uint32_t *, arg1), t6, t5), 0u);
         t7 = (*out_ecx);
         ecx = t7;
@@ -74,7 +73,7 @@ uint32_t eax;
     t11 = (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, arg2) + (12));
     t12 = xi_ld8(XI_PTR(unsigned char *, arg2) + (4));
     *out_eax = t12;
-    xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-12)));
+    pnx_esp = pnx_sp0_src - 0x20u;
     t13 = (delivery_request_set_item_and_flag(XI_CAST(uint32_t *, arg1), t12, t11), 0u);
     return (t13 & 0xffffff00u) | (uint8_t)ebx;
     return eax;

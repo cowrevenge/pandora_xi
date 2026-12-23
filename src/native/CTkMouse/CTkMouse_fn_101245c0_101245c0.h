@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void CTkMouse_fn_101245c0(uint32_t *param_1, uint32_t in_eax, uint32_t *out_eax);
+void CTkMouse_fn_101245c0(uint32_t *param_1, uint32_t *out_eax);

@@ -8,15 +8,14 @@
 #include "YmCombineWeather_Release_1018abf0.h"
 #include "ct_16YmCombineWeatherFP6XiAreaUi10XiDateTime_native_1018a7a0.h"
 
-uint32_t XiArea_SetWeather(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t XiArea_SetWeather(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[88];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 48;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x10u;
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
@@ -66,7 +65,7 @@ E_101874f0:
     eax = xi_ld32(self + (20));
 E_101874fd:
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
     t1 = (ErrorReport_NoOpVarargsB(), 0u);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
@@ -85,8 +84,8 @@ E_10187511:
 E_1018751d:
         *out_ebx = in_ebx & 0xffffff00u;
         *out_edx = arg2;
-        xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-        XiArea_SetWeather(0u, XI_CAST(unsigned char *, ecx), arg1, arg2, arg3, in_ebp, ebx, in_edi, edx, esi, in_ebp, ebx, in_edi, esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
+        XiArea_SetWeather(0u, XI_CAST(unsigned char *, ecx), arg1, arg2, arg3, in_ebp, ebx, in_edi, edx, esi, in_ebp, ebx, in_edi, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t2 = (*out_edx);
         edx = t2;
     }
@@ -101,7 +100,7 @@ E_1018752d:
 E_10187535:
         *out_eax = arg3;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
+    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
     t3 = (uint32_t)(uintptr_t)((XiArea_GetCurrentWeatherID((uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax)), 0u));
         t4 = (*out_edx);
         if (t3 == arg1)
@@ -130,12 +129,12 @@ E_10187551:
                 *out_ebp = arg1;
                 *out_eax = eax;
                 *out_edx = edx;
-                xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
-                t5 = (YmCombineWeather_Release(0u, XI_CAST(unsigned char *, esi), ebx, in_edi, edx, esi, ebx, esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+                pnx_esp = pnx_sp0_src - 0x10u;
+                t5 = (YmCombineWeather_Release(0u, XI_CAST(unsigned char *, esi), ebx, in_edi, edx, esi, ebx, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
                 t6 = (*out_ecx);
                 t7 = (*out_edx);
                 *out_edx = t7;
-                pnx_gcall(0x1002c8b0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
+                pnx_gcall_at(pnx_esp, 0x1002c8b0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
                 t8 = (*out_edx);
                 if (xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (16))) + (8)) != 0u)
                 {
@@ -157,12 +156,12 @@ E_10187572:
                 *out_ebp = arg1;
                 *out_eax = eax;
                 *out_edx = edx;
-                xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-                t9 = (YmCombineWeather_Release(0u, XI_CAST(unsigned char *, esi), ebx, in_edi, edx, esi, ebx, esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+                pnx_esp = pnx_sp0_src - 0x10u;
+                t9 = (YmCombineWeather_Release(0u, XI_CAST(unsigned char *, esi), ebx, in_edi, edx, esi, ebx, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
                 t10 = (*out_ecx);
                 t11 = (*out_edx);
                 *out_edx = t11;
-                t12 = pnx_gcall(0x1002c8b0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
+                t12 = pnx_gcall_at(pnx_esp, 0x1002c8b0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
                 t13 = (*out_edx);
                 eax = t12;
                 edx = t13;
@@ -175,7 +174,7 @@ E_10187582:
 E_1018758a:
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
     t14 = (uint32_t)(uintptr_t)((XiArea_GetCurrentWeatherID((uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax)), 0u));
     t15 = (*out_ecx);
     t16 = (*out_edx);
@@ -191,8 +190,8 @@ E_1018758a:
 E_10187595:
         *out_eax = eax;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-        t17 = Mem_AllocDefault(0x46u, edx, edx, (uint32_t *)(uintptr_t)(out_edx));
+    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
+        t17 = Mem_AllocDefault(0x46u, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
         t18 = (*out_edx);
         if (t17 == 0u)
         {
@@ -206,8 +205,8 @@ E_10187595:
             ebx = (ebx & 0xffffff00u) | 1u;
 E_101875a5:
             *out_eax = eax;
-            xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t19 = (uint32_t)(uintptr_t)(ct_16YmCombineWeatherFP6XiAreaUi10XiDateTime_native(XI_CAST(unsigned char *, eax), (uint32_t)(uintptr_t)(self), arg1, arg3, ebx, 0u, edx, esi, arg1, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+        pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
+    t19 = (uint32_t)(uintptr_t)(ct_16YmCombineWeatherFP6XiAreaUi10XiDateTime_native(XI_CAST(unsigned char *, eax), (uint32_t)(uintptr_t)(self), arg1, arg3, ebx, 0u, edx, esi, (pnx_esp - 0x10u), arg1, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
             eax = t19;
         }
     }

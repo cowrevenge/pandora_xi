@@ -4,12 +4,11 @@
 #include "FsReadingPages_close_wrapper_100da5c0.h"
 #include "game_touch_globals_indirect_a_100da5b0.h"
 
-uint32_t gcCacheSubmitQueryByString2_do_game_touch_globals_indirect_a(unsigned char *self, uint32_t arg2, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t gcCacheSubmitQueryByString2_do_game_touch_globals_indirect_a(unsigned char *self, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ebp;
     uint32_t ecx;
@@ -25,7 +24,7 @@ uint32_t eax;
     uint32_t t7;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t1 = (game_touch_globals_indirect_a(&pnx_callee_eax), 0u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
@@ -44,8 +43,8 @@ uint32_t eax;
 L_100e3147: ;
         *out_ecx = ecx;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
-        t4 = (FsReadingPages_close_wrapper(edi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        pnx_esp = pnx_sp0_src - 0xcu;
+        t4 = (FsReadingPages_close_wrapper(edi, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t5 = (*out_ecx);
         t6 = (*out_edx);
         if (t4 == 0u)

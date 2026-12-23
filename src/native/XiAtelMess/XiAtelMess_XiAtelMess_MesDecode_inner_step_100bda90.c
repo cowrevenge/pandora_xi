@@ -4,11 +4,10 @@
 #include "XiAtelMess_fn_10087cb0_10087cb0.h"
 #include "item_container_is_accessible_wrapper_shared_step_101cbac0.h"
 
-uint32_t XiAtelMess_XiAtelMess_MesDecode_inner_step(uint32_t arg1, uint32_t in_edx, uint32_t *out_edx)
+uint32_t XiAtelMess_XiAtelMess_MesDecode_inner_step(uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[84];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 44;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0xcu;
 uint32_t eax;
     uint32_t edx;
     uint32_t t1;
@@ -19,17 +18,17 @@ uint32_t eax;
 ;
     xi_st32(pnx_sp0 + (-4), (uint32_t)(arg1));
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (-16), xi_ld32(pnx_sp0 + (0)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x10u);
     t1 = XiAtelMess_fn_10087cb0(arg1);
     t2 = (*out_edx);
     if (t1 == 0u) goto L_100bdaca;
     eax = t1;
     edx = t2;
-    xi_st32(pnx_sp0 + (-4), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4))));
+    xi_st32(pnx_sp0 + (-4), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0x1048a2e4u));
     xi_st32(pnx_sp0 + (-12), (uint32_t)(eax + 4u));
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t3 = item_container_is_accessible_wrapper_shared_step(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4))), eax + 4u, 0x1048a2e4u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)), 0u, eax + 4u);
+    pnx_esp = pnx_sp0_src - 0x0u;
+    t3 = item_container_is_accessible_wrapper_shared_step(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(4))), eax + 4u, 0x1048a2e4u, (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 0u, eax + 4u, (pnx_esp - 0x10u));
     if ((uint8_t)t3 == 0u) goto L_100bdaca;
     return 0x1048a2e4u;
 L_100bdaca: ;

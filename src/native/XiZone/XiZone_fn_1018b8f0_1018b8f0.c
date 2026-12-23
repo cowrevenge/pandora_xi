@@ -4,13 +4,11 @@
 #include "Env_FogDistanceFactor_101892b0.h"
 #include "ZoneMap_GetFloatRef1CPlus0C_10187020.h"
 
-uint32_t XiZone_fn_1018b8f0(struct XiZone *self, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_edx, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t XiZone_fn_1018b8f0(struct XiZone *self, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[84];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 44;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0xcu;
 double d3;
     double d7;
     double d8;
@@ -30,9 +28,9 @@ double d3;
     xi_st32(pnx_sp0 + (-12), (uint32_t)(t1));
     xi_st32(pnx_sp0 + (-4), (uint32_t)(0x42c80000u));
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (-16), xi_ld32(pnx_sp0 + (-8)));
-    Env_FogDistanceFactor(XI_PTRP(unsigned char *, self), t1, 0u, edx, t1, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_edx);
-    t2 = machine_edx;
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x10u);
+    Env_FogDistanceFactor(XI_PTRP(unsigned char *, self), t1, 0u, (pnx_esp - 0x8u), t1, pnx_st, pnx_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t2 = (*out_edx);
     d3 = xi_fpop(pnx_st, pnx_top);
     t4 = (self->field_0x1c);
     arg_0x4 = (float)((float)d3);
@@ -47,9 +45,9 @@ double d3;
         edx = t2;
         *out_eax = eax;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+        pnx_esp = pnx_sp0_src - 0x8u;
         t5 = ZoneMap_GetFloatRef1CPlus0C(XI_PTRP(unsigned char *, self), pnx_st, pnx_top, 0u);
-        t6 = machine_edx;
+        t6 = (*out_edx);
         d7 = xi_fpop(pnx_st, pnx_top);
         xi_stf32(pnx_sp0 + (-4), (float)((float)(double)(float)d7));
         eax = t5;

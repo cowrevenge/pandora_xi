@@ -5,11 +5,10 @@
 #include "YkWndPartyLeader1_fn_100e8b80_100e8b80.h"
 #include "gcConfGet_100ade80.h"
 
-void MessageFilter(uint32_t pnx_entry, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void MessageFilter(uint32_t pnx_entry, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[88];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 48;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x10u;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -223,8 +222,8 @@ E_100ad9cb:
     t4 = arg_0xc;
     *out_eax = t3;
     t5 = (XI_GLOBAL(uint32_t, 0x1035cfa8u));
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t6 = gcConfGet(t5, t4, t3, arg5, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
+    t6 = gcConfGet(t5, t4, t3, arg5, t5, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t7 = (*out_edx);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
@@ -252,8 +251,8 @@ E_100ada11:
     t8 = arg_0x10;
     t9 = arg_0xc;
     *out_eax = t9;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t10 = gcConfGet((XI_GLOBAL(uint32_t, 0x1035cfa8u)), t9, t8, arg5, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
+    t10 = gcConfGet((XI_GLOBAL(uint32_t, 0x1035cfa8u)), t9, t8, arg5, (XI_GLOBAL(uint32_t, 0x1035cfa8u)), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t11 = (*out_edx);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
@@ -291,8 +290,8 @@ E_100ada65:
     t77 = arg_0x10;
     t78 = arg_0xc;
     *out_eax = t78;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t79 = gcConfGet((XI_GLOBAL(uint32_t, 0x1035cfa4u)), t78, t77, arg5, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
+    t79 = gcConfGet((XI_GLOBAL(uint32_t, 0x1035cfa4u)), t78, t77, arg5, (XI_GLOBAL(uint32_t, 0x1035cfa4u)), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t80 = (*out_edx);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
@@ -304,8 +303,8 @@ L_100ada84: ;
 E_100ada84:
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t12 = YkWndPartyLeader1_fn_100e8b80(ecx, edx, 0u, (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
+    t12 = YkWndPartyLeader1_fn_100e8b80(ecx, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t13 = (*out_ecx);
     t14 = (*out_edx);
     if (t12 == 0u)
@@ -423,7 +422,7 @@ E_100adb44:
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
     t15 = NetCellFont_SelectNext(edx, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     t16 = (*out_ecx);
     t17 = (*out_edx);
@@ -443,8 +442,8 @@ E_100adb55:
     t20 = xi_ld32(XI_PTR(unsigned char *, esi * 4u + (XI_GLOBAL(uint32_t, 0x1048991cu))));
     *out_eax = (XI_GLOBAL(uint32_t, 0x1048991cu));
     t21 = (XI_GLOBAL(uint32_t, 0x1048991cu));
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t22 = gcConfGet(t20, t19, t18, arg5, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
+    t22 = gcConfGet(t20, t19, t18, arg5, t20, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t23 = (*out_edx);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
@@ -455,8 +454,8 @@ E_100adb55:
 L_100adb76: ;
 E_100adb76:
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t24 = YkWndPartyLeader1_fn_100e8b80(ecx, edx, 5u, (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
+    t24 = YkWndPartyLeader1_fn_100e8b80(ecx, 5u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     if (t24 == 0u) goto L_100adc69;
     eax = t24;
     esi = 0u;
@@ -564,7 +563,7 @@ E_100adc32:
     }
 E_100adc37:
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
     t25 = NetCellFont_SelectNext(edx, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     if (t25 != 0u)
     {
@@ -579,8 +578,8 @@ E_100adc48:
     t28 = xi_ld32(XI_PTR(unsigned char *, esi * 4u + (XI_GLOBAL(uint32_t, 0x1048991cu))));
     *out_eax = (XI_GLOBAL(uint32_t, 0x1048991cu));
     t29 = (XI_GLOBAL(uint32_t, 0x1048991cu));
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t30 = gcConfGet(t28, t27, t26, arg5, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
+    t30 = gcConfGet(t28, t27, t26, arg5, t28, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t31 = (*out_edx);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
@@ -628,8 +627,8 @@ E_100adcd0:
     t34 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1048991cu))) + (24));
     *out_eax = (XI_GLOBAL(uint32_t, 0x1048991cu));
     t35 = (XI_GLOBAL(uint32_t, 0x1048991cu));
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t36 = gcConfGet(t34, t33, t32, arg5, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
+    t36 = gcConfGet(t34, t33, t32, arg5, t34, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t37 = (*out_edx);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
@@ -641,8 +640,8 @@ L_100adcf1: ;
 E_100adcf1:
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t38 = YkWndPartyLeader1_fn_100e8b80(ecx, edx, 0u, (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
+    t38 = YkWndPartyLeader1_fn_100e8b80(ecx, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t39 = (*out_ecx);
     t40 = (*out_edx);
     if (t38 == 0u) goto L_100add11;
@@ -656,7 +655,7 @@ E_100add08:
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
     t41 = NetCellFont_SelectNext(edx, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     t42 = (*out_ecx);
     t43 = (*out_edx);
@@ -704,8 +703,8 @@ E_100add80:
     t50 = arg_0xc;
     t51 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1048991cu))) + (28));
     *out_eax = t50;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t52 = gcConfGet(t51, t50, t49, arg5, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
+    t52 = gcConfGet(t51, t50, t49, arg5, t51, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t53 = (*out_edx);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
@@ -719,8 +718,8 @@ E_100adda2:
     t45 = arg_0xc;
     t46 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1048991cu))) + (24));
     *out_eax = t45;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t47 = gcConfGet(t46, t45, t44, arg5, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
+    t47 = gcConfGet(t46, t45, t44, arg5, t46, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t48 = (*out_edx);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
@@ -732,8 +731,8 @@ L_100addc4: ;
 E_100addc4:
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t54 = YkWndPartyLeader1_fn_100e8b80(ecx, edx, 0u, (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
+    t54 = YkWndPartyLeader1_fn_100e8b80(ecx, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t55 = (*out_ecx);
     t56 = (*out_edx);
     if (t54 == 0u) goto L_100adde0;
@@ -747,7 +746,7 @@ E_100addd7:
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
     t57 = NetCellFont_SelectNext(edx, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     t58 = (*out_ecx);
     t59 = (*out_edx);
@@ -767,8 +766,8 @@ E_100addec:
     t68 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1048991cu))) + (32));
     *out_eax = (XI_GLOBAL(uint32_t, 0x1048991cu));
     t69 = (XI_GLOBAL(uint32_t, 0x1048991cu));
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t70 = gcConfGet(t68, t67, t66, arg5, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
+    t70 = gcConfGet(t68, t67, t66, arg5, t68, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t71 = (*out_edx);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
@@ -783,8 +782,8 @@ E_100ade0d:
     t62 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1048991cu))) + (28));
     *out_eax = t62;
     t63 = (XI_GLOBAL(uint32_t, 0x1048991cu));
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t64 = gcConfGet(t62, t61, t60, arg5, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
+    t64 = gcConfGet(t62, t61, t60, arg5, t62, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t65 = (*out_edx);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
@@ -800,8 +799,8 @@ E_100ade34:
     t73 = arg_0xc;
     t74 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1048991cu))) + (36));
     *out_eax = t73;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t75 = gcConfGet(t74, t73, t72, arg5, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
+    t75 = gcConfGet(t74, t73, t72, arg5, t74, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t76 = (*out_edx);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
@@ -816,8 +815,8 @@ E_100ade56:
     t83 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1048991cu))) + (40));
     *out_eax = t83;
     t84 = (XI_GLOBAL(uint32_t, 0x1048991cu));
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t85 = gcConfGet(t83, t82, t81, arg5, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
+    t85 = gcConfGet(t83, t82, t81, arg5, t83, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t86 = (*out_edx);
     *out_ebx = in_ebx;
     *out_esi = in_esi;

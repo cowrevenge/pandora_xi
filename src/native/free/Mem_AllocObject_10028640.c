@@ -3,13 +3,11 @@
 #include "Mem_AllocObject_10028640.h"
 #include "fn_103134c6_103134c6.h"
 
-uint32_t Mem_AllocObject(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t Mem_AllocObject(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -29,15 +27,15 @@ uint32_t eax;
         XI_GLOBAL(uint8_t, 0x10456fa8u) = (uint8_t)((uint8_t)(ecx | 1u));
 ;
         *out_edx = (in_edx & 0xffffff00u) | (uint8_t)(ecx | 1u);
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        fn_103134c6(0x100286a0u, eax, edx, eax, ecx, &pnx_callee_ecx, &pnx_callee_edx);
-        t1 = machine_edx;
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+        fn_103134c6(0x100286a0u, eax, edx, eax, ecx, (pnx_esp - 0x8u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+        t1 = (*out_edx);
         edx = t1;
     }
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t2 = pnx_gcall(0x10028fd0u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(arg1 + 4u), (uint32_t)(uintptr_t)(arg2));
-    t3 = machine_edx;
+    pnx_esp = pnx_sp0_src - 0x0u;
+    t2 = pnx_gcall_at(pnx_esp, 0x10028fd0u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(arg1 + 4u), (uint32_t)(uintptr_t)(arg2));
+    t3 = (*out_edx);
     if (t2 != 0u)
     {
         eax = t2;

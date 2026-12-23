@@ -3,8 +3,9 @@
 #include "D3DX_finish_pass1_103077fe.h"
 #include "D3DX_select_colors_10307060.h"
 
-uint32_t D3DX_finish_pass1(unsigned char *self, uint32_t arg1, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx)
+uint32_t D3DX_finish_pass1(unsigned char *self, uint32_t arg1, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_esi = 0u;
 uint32_t t1;
@@ -19,7 +20,7 @@ uint32_t t1;
     t3 = xi_ld32(XI_PTR(unsigned char *, t2) + (20));
     *out_edi = arg1;
     *out_eax = t1;
-    t4 = (D3DX_select_colors(t3, 0u, in_edx, 0u, t3, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t4 = (D3DX_select_colors(t3, 0u, in_edx, in_esi, (pnx_esp - 0x10u), t3, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t5 = (*out_edx);
     xi_st8(XI_PTR(unsigned char *, t2) + (28), (uint8_t)(1u));
     *out_edi = in_edi;

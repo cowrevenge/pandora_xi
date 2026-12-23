@@ -5,8 +5,9 @@
 #include "SqScriptRead_ReturnZero_1028a100.h"
 #include "sqIOSwapBytes_10292150.h"
 
-void SqScriptRead_ReadBlock(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void SqScriptRead_ReadBlock(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -32,11 +33,11 @@ void SqScriptRead_ReadBlock(uint32_t param_1, uint32_t param_2, uint32_t param_3
         puVar5 = (uint32_t)((int)puVar5 + 1);
       }
       if (param_5 != 0) {
-        (SqNibbleSwap_SwapNibblesXor(param_1, uVar1, param_2, in_edx), 0u);
+        (SqNibbleSwap_SwapNibblesXor(param_1, uVar1, param_2, (*out_edx)), 0u);
       }
       iVar2 = (SqScriptRead_ReturnZero(&pnx_callee_eax), 0u);
       if (iVar2 != 0) {
-        (sqIOSwapBytes(XI_CAST(unsigned char *, in_ecx), param_1, param_2, param_3, in_edx, in_edx, param_1, param_3, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        (sqIOSwapBytes(XI_CAST(unsigned char *, (*out_ecx)), param_1, param_2, param_3, (pnx_esp - 0x10u), param_1, param_3, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       }
       *out_eax = (uint32_t)((uint32_t)((int)param_4 + uVar1)); return;
 /* COW_LIFTED END */

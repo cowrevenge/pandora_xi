@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void XiAtelBuff_XiAtelBuff_Idle_inner_step(struct XiAtelBuff *self, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw);
+void XiAtelBuff_XiAtelBuff_Idle_inner_step(struct XiAtelBuff *self, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw);

@@ -7,11 +7,11 @@
 #include "CMoTask_Constructor_10074740.h"
 #include "YmTask_fn_100748f0_100748f0.h"
 
-uint32_t CXiActor_AddTimerTask(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CXiActor_AddTimerTask(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[84];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 44;
+    uint32_t pnx_callee_ecx = 0u;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0xcu;
 uint32_t eax;
     uint32_t edx;
     uint32_t esi;
@@ -35,10 +35,10 @@ uint32_t eax;
     }
 E_10084e70:
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t1 = pnx_gcall(0x10028fd0u, 0x0u, 0u, 0u, 0u, 2u, 0x7cu, 4u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
+    t1 = pnx_gcall_at(pnx_esp, 0x10028fd0u, 0x0u, 0u, 0u, 0u, 2u, 0x7cu, 4u);
     t2 = (*out_edx);
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
+    pnx_esp = pnx_sp0_src - 0xcu;
     t3 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t1), t2, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t4 = (*out_edx);
     XI_GLOBAL(uint8_t, 0x1047d13cu) = (uint8_t)(1u);
@@ -54,11 +54,11 @@ E_10084e70:
         edx = t4;
         esi = t1;
 E_10084e96:
-        xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
-        t5 = CMoTask_Constructor(XI_CAST(unsigned char *, esi), eax, edx, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
+        t5 = CMoTask_Constructor(XI_CAST(unsigned char *, esi), eax, edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
         t6 = (*out_edx);
         *out_edx = t6;
-        (CMoAttachments_Construct(esi + 0x34u, eax, esi + 0x34u, edx, esi, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        (CMoAttachments_Construct(esi + 0x34u, esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t7 = (*out_edx);
         xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(0x1032d400u));
         xi_st32(XI_PTR(unsigned char *, esi) + (120), (uint32_t)(arg2));
@@ -66,10 +66,10 @@ E_10084e96:
         xi_stf32(XI_PTR(unsigned char *, esi) + (116), (float)((float)(double)(int64_t)cow_i64(arg1, 0u)));
         *out_eax = arg1;
         *out_edx = t7;
-        t8 = (CMoAttachments_SetCaster(XI_CAST(unsigned char *, esi + 0x34u), arg3, edx, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t8 = (CMoAttachments_SetCaster(XI_CAST(unsigned char *, esi + 0x34u), arg3, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t9 = (*out_edx);
         *out_edx = t9;
-        t10 = (CMoAttachments_SetTarget(XI_CAST(unsigned char *, esi + 0x34u), arg3, edx, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t10 = (CMoAttachments_SetTarget(XI_CAST(unsigned char *, esi + 0x34u), arg3, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t11 = (*out_edx);
         eax = t10;
         edx = t11;

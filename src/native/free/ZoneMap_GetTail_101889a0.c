@@ -3,7 +3,7 @@
 #include "ZoneMap_GetTail_101889a0.h"
 #include "ZoneMap_GetCurrent_10188900.h"
 
-uint32_t ZoneMap_GetTail(uint32_t in_edx, uint32_t *out_edx)
+uint32_t ZoneMap_GetTail(uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 uint32_t eax;
@@ -14,7 +14,7 @@ uint32_t eax;
 
     *out_edx = 0u;
     t1 = (ZoneMap_GetCurrent(&pnx_callee_eax), 0u);
-    t2 = in_edx;
+    t2 = (*out_edx);
     if (t1 == 0u)
     {
         edx = t2;

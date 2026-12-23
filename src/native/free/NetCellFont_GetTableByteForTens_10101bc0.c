@@ -3,11 +3,9 @@
 #include "NetCellFont_GetTableByteForTens_10101bc0.h"
 #include "NetCellFont_CeilDiv10Max10_10101bf0.h"
 
-uint32_t NetCellFont_GetTableByteForTens(uint32_t arg_0x4)
+uint32_t NetCellFont_GetTableByteForTens(uint32_t pnx_sp0_src, uint32_t arg_0x4)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 uint32_t t1;
     uint32_t t2;
     t1 = arg_0x4;

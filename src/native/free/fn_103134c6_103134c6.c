@@ -1,10 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_103134c6.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "fn_103134c6_103134c6.h"
+#include "fn_10313448_10313448.h"
 
-uint32_t fn_103134c6(uint32_t param, uint32_t callee_eax, uint32_t callee_edx, uint32_t eax, uint32_t ecx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t fn_103134c6(uint32_t param, uint32_t callee_eax, uint32_t callee_edx, uint32_t eax, uint32_t ecx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
-pnx_gcall(0x10313448u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(param));
+    uint32_t pnx_esp = pnx_sp0_src;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
+fn_10313448(XI_CAST(unsigned char *, param), param, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_ecx, &pnx_callee_edx);
 
 
     /*

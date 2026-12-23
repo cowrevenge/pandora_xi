@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void XiSkeletonActor_XiSkeletonActor_empty_vslot162(struct XiSkeletonActor *self, uint32_t in_edx);
+void XiSkeletonActor_XiSkeletonActor_empty_vslot162(struct XiSkeletonActor *self, uint32_t in_edx, uint32_t pnx_sp0_src);

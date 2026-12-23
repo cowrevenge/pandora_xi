@@ -3,11 +3,10 @@
 #include "Actor_GetPercentScaleByIndex_10022120.h"
 #include "ErrorReport_NoOpVarargsB_10017d30.h"
 
-uint32_t Actor_GetPercentScaleByIndex(unsigned char *self, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uint32_t Actor_GetPercentScaleByIndex(unsigned char *self, uint32_t pnx_sp0_src, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     if ((int32_t)arg_0x4 > 3)
     {
@@ -17,7 +16,7 @@ uint32_t eax;
     eax = arg_0x4;
     if ((int32_t)eax >= 0) goto L_1002213f;
 L_10022130: ;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     (ErrorReport_NoOpVarargsB(), 0u);
     eax = 0u;
 L_1002213f: ;

@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void FsSkb_FsSkb_is_window_open(uint32_t *out_ecx, uint32_t *out_edx);
+void FsSkb_FsSkb_is_window_open(uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx);

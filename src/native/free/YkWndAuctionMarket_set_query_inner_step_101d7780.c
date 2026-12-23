@@ -5,14 +5,12 @@
 #include "YkWndAuctionMarket_set_query_inner_step_shared_step_101d76a0.h"
 #include "YkWndAuctionMarket_set_query_inner_step_shared_step_a_101040e0.h"
 
-void YkWndAuctionMarket_set_query_inner_step(unsigned char *self, uint32_t arg0, uint32_t arg1, uint32_t ebp, uint32_t arg_0x4)
+void YkWndAuctionMarket_set_query_inner_step(unsigned char *self, uint32_t arg0, uint32_t arg1, uint32_t ebp, uint32_t pnx_sp0_src, uint32_t arg_0x4)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[76];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 uint32_t ebx = arg0;
     uint32_t esi = arg1;
     uint32_t edi = 0u;
@@ -23,7 +21,7 @@ uint32_t ebx = arg0;
     const unsigned char *ptr_arg0 = pnx_sp0 + (4);
     /*
        Original first call:
-         lea eax, [esp + 0x10]   ; after push ebx / push ebp / push edi, this is (uint32_t)(uintptr_t)(pnx_sp0 + (4))
+         lea eax, [esp + 0x10]   ; after push ebx / push ebp / push edi, this is (uint32_t)(pnx_sp0_src + (uint32_t)(4))
          push eax
          push edi                ; 0
          push ebx
@@ -39,12 +37,12 @@ uint32_t ebx = arg0;
     for (;;)
     {
         /*
-           Loop entry stack pointer is (uint32_t)(uintptr_t)(pnx_sp0 + (-4)) (push ebx) - 4 (push ebp) - 4 (push edi)
-           - 4 (push esi), i.e. (uint32_t)(uintptr_t)(pnx_sp0 + (-16)).
+           Loop entry stack pointer is (uint32_t)(pnx_sp0_src + (uint32_t)(-4)) (push ebx) - 4 (push ebp) - 4 (push edi)
+           - 4 (push esi), i.e. (uint32_t)(pnx_sp0_src + (uint32_t)(-16)).
 
            Therefore:
-             [esp + 0x14] == [(uint32_t)(uintptr_t)(pnx_sp0 + (4))] == the original first stack argument slot.
-             lea edx, [esp + 0x14] == (uint32_t)(uintptr_t)(pnx_sp0 + (4)).
+             [esp + 0x14] == [(uint32_t)(pnx_sp0_src + (uint32_t)(4))] == the original first stack argument slot.
+             lea edx, [esp + 0x14] == (uint32_t)(pnx_sp0_src + (uint32_t)(4)).
         */
         ecx = eax - 2u;
 
@@ -57,7 +55,7 @@ uint32_t ebx = arg0;
             {
                 /*
                    101d77bb:
-                     mov ecx, [esp + 0x14]   ; [(uint32_t)(uintptr_t)(pnx_sp0 + (4))]
+                     mov ecx, [esp + 0x14]   ; [(uint32_t)(pnx_sp0_src + (uint32_t)(4))]
                      push 0
                      push 0
                      and eax, 0xffff
@@ -102,7 +100,7 @@ uint32_t ebx = arg0;
 
         /*
            101d77e6:
-             lea edx, [esp + 0x14]   ; (uint32_t)(uintptr_t)(pnx_sp0 + (4))
+             lea edx, [esp + 0x14]   ; (uint32_t)(pnx_sp0_src + (uint32_t)(4))
              inc edi
              push edx
              push edi

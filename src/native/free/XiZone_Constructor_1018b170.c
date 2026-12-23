@@ -7,7 +7,7 @@
 #include "ZoneMap_SetRecord_101880c0.h"
 #include "ZoneMap_SetVtableApplyRecord_10187380.h"
 
-void XiZone_Constructor(uint32_t param_1, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax)
+void XiZone_Constructor(uint32_t param_1, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -18,14 +18,14 @@ void XiZone_Constructor(uint32_t param_1, uint32_t in_eax, uint32_t in_edx, uint
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (ZoneMap_SetVtableApplyRecord(param_1, in_eax, in_edx, &pnx_callee_eax), 0u);
+    (ZoneMap_SetVtableApplyRecord(param_1, &pnx_callee_eax, &pnx_callee_edx), 0u);
       (XiDateTime_ctor_v(XI_CAST(uint32_t *, (in_esi + 456u))), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x10336838u));
       XI_GLOBAL(uint32_t, 0x1065cb08u) = (uint32_t)(0);
 ;
       xi_st32(XI_PTR(unsigned char *, param_1) + (452), (uint32_t)(0));
       xi_st8(XI_PTR(unsigned char *, param_1) + (462), (uint8_t)(0));
-      (Time_Normalize(XI_CAST(unsigned char *, (uint32_t)((int)param_1 + 0x1c8)), 0xffffffff, in_eax, in_edx, &pnx_callee_edx), 0u);
+      (Time_Normalize(XI_CAST(unsigned char *, (uint32_t)((int)param_1 + 0x1c8)), 0xffffffff, (*out_eax), (*out_edx), &pnx_callee_edx), 0u);
       xi_st16(XI_PTR(unsigned char *, param_1) + (460), (uint16_t)(0));
       xi_st32(XI_PTR(unsigned char *, param_1) + (464), (uint32_t)(0x422c0000));
       xi_st32(XI_PTR(unsigned char *, param_1) + (468), (uint32_t)(0));
@@ -142,7 +142,7 @@ void XiZone_Constructor(uint32_t param_1, uint32_t in_eax, uint32_t in_edx, uint
 ;
       XI_GLOBAL(uint32_t, 0x1065cabcu) = (uint32_t)(0);
 ;
-      (ZoneMap_SetRecord(XI_CAST(unsigned char *, param_1), 275106392u, in_edx, 275106392u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+      (ZoneMap_SetRecord(XI_CAST(unsigned char *, param_1), 275106392u, 275106392u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       (XiZone_XiZone_SetPtr1D8FromTable(XI_CAST(struct XiZone *, param_1), 0u), 0u);
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */

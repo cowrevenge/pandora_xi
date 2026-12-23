@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t YmKeyFrame_YmKeyFrame_advance(uint32_t pnx_entry, struct YmKeyFrame *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_fswx, uint32_t machine_eax, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx);
+uint32_t YmKeyFrame_YmKeyFrame_advance(uint32_t pnx_entry, struct YmKeyFrame *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_fswx, uint32_t machine_eax, uint32_t pnx_sp0_src, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx);

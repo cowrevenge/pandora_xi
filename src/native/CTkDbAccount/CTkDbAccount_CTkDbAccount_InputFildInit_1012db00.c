@@ -2,11 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkDbAccount_CTkDbAccount_InputFildInit_1012db00.h"
 
-void CTkDbAccount_CTkDbAccount_InputFildInit(struct CTkDbAccount *self, uint32_t arg1)
+void CTkDbAccount_CTkDbAccount_InputFildInit(struct CTkDbAccount *self, uint32_t arg1, uint32_t pnx_sp0_src)
 {
-    unsigned char pnx_frame[108];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 68;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -23,7 +21,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-4), (uint32_t)(0u));
     eax = 0x103d3c84u;
     ecx = arg1;
-    edx = xi_ld32(XI_PTR(unsigned char *, arg1 * 4u + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-40)))) - 0x103d3c84u;
+    edx = xi_ld32(XI_PTR(unsigned char *, arg1 * 4u + (uint32_t)(pnx_sp0_src + (uint32_t)(-40)))) - 0x103d3c84u;
 L_1012db5e: ;
     t1 = xi_ld8(XI_PTR(unsigned char *, eax) + (0));
     xi_st8(XI_PTR(unsigned char *, eax + edx), (uint8_t)((uint8_t)t1));

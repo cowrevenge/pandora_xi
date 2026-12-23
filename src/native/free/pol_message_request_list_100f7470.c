@@ -3,12 +3,11 @@
 #include "pol_message_request_list_100f7470.h"
 #include "FFPMsg_Ctrl_ScanMessage_100f25f0.h"
 
-uint32_t pol_message_request_list(uint32_t arg1, uint32_t arg2, uint32_t *out_eax)
+uint32_t pol_message_request_list(uint32_t arg1, uint32_t arg2, uint32_t pnx_sp0_src, uint32_t *out_eax)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[96];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 56;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x18u;
 uint32_t ecx;
     uint32_t t1;
 ;
@@ -24,10 +23,10 @@ L_100f7488: ;
     xi_st32(pnx_sp0 + (-12), (uint32_t)(arg2));
     xi_st32(pnx_sp0 + (-16), (uint32_t)(arg1));
     xi_st32(pnx_sp0 + (-20), (uint32_t)(0xffffffffu));
-    xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))));
-    *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8));
-    xi_st32(pnx_sp0 + (-28), xi_ld32(pnx_sp0 + (-8)));
-    t1 = FFPMsg_Ctrl_ScanMessage(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), 0xffffffffu, arg1, arg2, &pnx_callee_eax);
+    xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))));
+    *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-8));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x1cu);
+    t1 = FFPMsg_Ctrl_ScanMessage(XI_CAST(unsigned char *, ecx), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), 0xffffffffu, arg1, arg2, (pnx_esp - 0x14u), &pnx_callee_eax);
     return t1;
     return 0u;
 }

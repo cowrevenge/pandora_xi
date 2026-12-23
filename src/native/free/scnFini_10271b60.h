@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void scnFini(uint32_t in_ecx, uint32_t in_edx);
+void scnFini(uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx);

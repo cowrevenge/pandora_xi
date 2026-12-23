@@ -3,12 +3,11 @@
 #include "DmsgText_BindData_10257c10.h"
 #include "DmsgText_InvertBytes_10257300.h"
 
-void DmsgText_BindData(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edi, uint32_t in_esi, uint32_t *out_ecx)
+void DmsgText_BindData(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx)
 {
     uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
@@ -20,7 +19,7 @@ uint32_t eax;
     xi_st32(self + (12), (uint32_t)(arg1));
     t2 = xi_ld32(XI_PTR(unsigned char *, t1) + (40)) << 3u;
     t3 = xi_ld16(XI_PTR(unsigned char *, t1) + (10));
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     (DmsgText_InvertBytes(t3, arg1, t2, t2, &pnx_callee_edx), 0u);
     if (xi_ld16(XI_PTR(unsigned char *, xi_ld32(self + (4))) + (8)) != 1u)
     {
@@ -32,8 +31,8 @@ L_10257c48: ;
         {
             ecx = xi_ld32(XI_PTR(unsigned char *, eax) + (28));
             t4 = edi * 8u + xi_ld32(self + (12));
-            xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
-            pnx_gcall(0x102573e0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t4), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
+            pnx_esp = pnx_sp0_src - 0x8u;
+            pnx_gcall_at(pnx_esp, 0x102573e0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t4), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
         }
         if (edi + 1u < xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (4))) + (40)))
         {

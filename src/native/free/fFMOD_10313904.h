@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t fFMOD(uint32_t pnx_entry, unsigned char *self, uint32_t in_c0, uint32_t in_c1, uint32_t in_c2, uint32_t in_c3, uint32_t in_eax, uint32_t in_edx, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_c2, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx);
+uint32_t fFMOD(uint32_t pnx_entry, unsigned char *self, uint32_t in_c0, uint32_t in_c1, uint32_t in_c2, uint32_t in_c3, uint32_t in_eax, uint32_t in_edx, uint32_t in_fswx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_c2, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx);

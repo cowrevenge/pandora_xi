@@ -4,7 +4,7 @@
 #include "CKaTarget_GetTargetCharID_101597f0.h"
 #include "CKaTarget_fn_10159e10_10159e10.h"
 
-void CKaTarget_CheckValidTarget(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void CKaTarget_CheckValidTarget(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -16,10 +16,10 @@ void CKaTarget_CheckValidTarget(uint32_t param_1, uint32_t in_eax, uint32_t in_e
       if (uVar2 == 0) {
         *out_eax = (uint32_t)(0); return;
       }
-      if (xi_ld8(XI_PTR(unsigned char *, in_ecx) + (33)) == '\x01') {
-        *out_eax = (uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)(uVar2) & 0xffu)); return;
+      if (xi_ld8(XI_PTR(unsigned char *, (*out_ecx)) + (33)) == '\x01') {
+        *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(uVar2) & 0xffu)); return;
       }
-      cVar1 = CKaTarget_fn_10159e10(uVar2, in_eax);
+      cVar1 = CKaTarget_fn_10159e10(uVar2, (*out_eax));
       *out_eax = (uint32_t)(-(uint32_t)(cVar1 != '\0') & uVar2); return;
 /* COW_LIFTED END */
 }

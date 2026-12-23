@@ -2,11 +2,10 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "macro_do_system_message_show_formatted_step_macro_do_gcItemMaxSpaceGet_b_101a78a0.h"
 
-uint32_t macro_do_system_message_show_formatted_step_macro_do_gcItemMaxSpaceGet_b(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t macro_do_system_message_show_formatted_step_macro_do_gcItemMaxSpaceGet_b(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[136];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 96;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x40u;
 uint32_t eax;
     uint32_t edx;
     uint32_t esi;
@@ -34,12 +33,12 @@ uint32_t eax;
 L_101a78f4: ;
     xi_st32(pnx_sp0 + (-52), (uint32_t)(arg4));
     xi_st32(pnx_sp0 + (-56), (uint32_t)(arg3));
-    t1 = xi_ld32(XI_PTR(unsigned char *, esi * 4u + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-36))));
+    t1 = xi_ld32(XI_PTR(unsigned char *, esi * 4u + (uint32_t)(pnx_sp0_src + (uint32_t)(-36))));
     xi_st32(pnx_sp0 + (-60), (uint32_t)(t1));
     xi_st32(pnx_sp0 + (-64), (uint32_t)(arg1));
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (-68), xi_ld32(pnx_sp0 + (-32)));
-    t2 = pnx_gcall(0x101a7810u, 0x0u, 0u, 0u, 0u, 8u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(t1), (uint32_t)(uintptr_t)(arg3), (uint32_t)(uintptr_t)(arg4), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(in_ebx), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x44u);
+    t2 = pnx_gcall_at(pnx_esp, 0x101a7810u, 0x0u, 0u, 0u, 0u, 8u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(t1), (uint32_t)(uintptr_t)(arg3), (uint32_t)(uintptr_t)(arg4), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(in_ebx), 0u);
     t3 = (*out_edx);
     if ((uint8_t)t2 == 1u) goto L_101a791b;
     eax = t2;
@@ -55,7 +54,7 @@ L_101a78f4: ;
     *out_edx = edx;
     return eax & 0xffffff00u;
 L_101a791b: ;
-    t4 = xi_ld32(XI_PTR(unsigned char *, esi * 4u + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-36))));
+    t4 = xi_ld32(XI_PTR(unsigned char *, esi * 4u + (uint32_t)(pnx_sp0_src + (uint32_t)(-36))));
     t5 = xi_ld32(pnx_sp0 + (-44));
     t6 = xi_ld32(pnx_sp0 + (-48));
     xi_st32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)(t4));

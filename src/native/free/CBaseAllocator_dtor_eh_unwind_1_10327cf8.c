@@ -3,11 +3,10 @@
 #include "CBaseAllocator_dtor_eh_unwind_1_10327cf8.h"
 #include "call_DeleteCriticalSection_1025e8b0.h"
 
-uint32_t CBaseAllocator_dtor_eh_unwind_1(uint32_t in_eax, uint32_t in_ebp, uint32_t in_edx, uint32_t *out_eax)
+uint32_t CBaseAllocator_dtor_eh_unwind_1(uint32_t in_eax, uint32_t in_ebp, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t t1;
     if (xi_ld32(XI_PTR(unsigned char *, in_ebp) + (-16)) == 0u)
@@ -21,7 +20,7 @@ uint32_t eax;
         xi_st32(XI_PTR(unsigned char *, in_ebp) + (-4), (uint32_t)(t1));
         eax = t1;
     }
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     return (call_DeleteCriticalSection(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, in_ebp) + (-4)))), *out_eax);
     return eax;
 }

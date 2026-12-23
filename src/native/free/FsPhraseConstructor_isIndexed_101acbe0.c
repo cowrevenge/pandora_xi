@@ -3,11 +3,10 @@
 #include "FsPhraseConstructor_isIndexed_101acbe0.h"
 #include "FsTextInput_IsMarkerAt_101ad1b0.h"
 
-uint32_t FsPhraseConstructor_isIndexed(uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_edx, uint32_t *out_edx)
+uint32_t FsPhraseConstructor_isIndexed(uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 unsigned af;
     unsigned cf;
     uint32_t eax;
@@ -44,7 +43,7 @@ unsigned af;
     edi = t1 - 1u;
 L_101acc05: ;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t2 = FsTextInput_IsMarkerAt(arg1, esi);
     t3 = (*out_edx);
     if ((uint8_t)t2 != 0u)

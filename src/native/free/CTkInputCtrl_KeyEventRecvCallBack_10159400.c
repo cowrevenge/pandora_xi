@@ -2,11 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkInputCtrl_KeyEventRecvCallBack_10159400.h"
 
-uint32_t CTkInputCtrl_KeyEventRecvCallBack(uint32_t index, uint32_t eax, uint32_t ecx, uint32_t arg_0x8, uint32_t *out_ecx)
+uint32_t CTkInputCtrl_KeyEventRecvCallBack(uint32_t index, uint32_t eax, uint32_t ecx, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t *out_ecx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 if (index >= 5u)
     {
         /* xor al, al: preserve upper 24 bits of eax */

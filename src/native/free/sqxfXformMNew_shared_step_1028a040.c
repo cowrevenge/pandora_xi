@@ -3,11 +3,10 @@
 #include "sqxfXformMNew_shared_step_1028a040.h"
 #include "sq_matrix44_copy_1027eb30.h"
 
-void sqxfXformMNew_shared_step(uint32_t param1, uint32_t param2, uint32_t arg_0x4, uint32_t arg_0x8)
+void sqxfXformMNew_shared_step(uint32_t param1, uint32_t param2, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 const uint32_t a1 = param1 + 0x1Cu;
     const uint32_t a2 = param2 + 0x1Cu;
 
@@ -21,8 +20,8 @@ const uint32_t a1 = param1 + 0x1Cu;
      * The target is cdecl and ends in a bare ret, so the caller pops the
      * arguments.  To make the target see the same stack layout as the original
      * tail jump, start the helper call with esp positioned so that the helper's
-     * pushed arguments and address leave the target at (uint32_t)(uintptr_t)(pnx_sp0 + (0)).
+     * pushed arguments and address leave the target at (uint32_t)(pnx_sp0_src + (uint32_t)(0)).
      */
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (12))); return;
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0xcu); return;
     (sq_matrix44_copy(a1, a2, 0u), 0u);
 }

@@ -3,12 +3,11 @@
 #include "YkWndItemCtrlList_get_item_menu_name_101f0650.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 
-void YkWndItemCtrlList_get_item_menu_name(uint32_t in_edx, uint32_t arg_0x4)
+void YkWndItemCtrlList_get_item_menu_name(uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4)
 {
     uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t t1;
     t1 = (XI_GLOBAL(uint32_t, 0x10663740u));
@@ -22,6 +21,6 @@ uint32_t eax;
         eax = t1;
         arg_0x4 = (uint32_t)(0x1037f018u);
     }
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, in_edx), 0x10621838u, in_edx, 0u, &pnx_callee_edx); return;
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, in_edx), 0x10621838u, 0u, pnx_esp, &pnx_callee_edx); return;
 }

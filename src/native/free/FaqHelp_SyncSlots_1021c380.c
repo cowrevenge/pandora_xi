@@ -11,11 +11,10 @@
 #include "NetCellFont_RemoveRecord_100ec060.h"
 #include "operator_delete_10311bf0.h"
 
-uint32_t FaqHelp_SyncSlots(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t FaqHelp_SyncSlots(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[108];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 68;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x24u;
 uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
@@ -101,7 +100,7 @@ E_1021c3b3:
         *out_eax = xi_ld32(self + (0));
         *out_edx = edx;
         t1 = xi_ld32(self + (0));
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-28)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
         t2 = CTkInspect_fn_100eb490(t1, loc_c, (uint32_t *)(uintptr_t)(out_edx));
         t3 = (*out_edx);
         if (t2 == 0u)
@@ -125,7 +124,7 @@ E_1021c454:
                 eax = xi_ld32(XI_PTR(unsigned char *, ebx) + (0));
 E_1021c45a:
                 *out_eax = eax;
-                xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
+        pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
                 t19 = operator_delete(eax, (*out_eax));
                 t20 = (*out_ecx);
                 xi_st32(XI_PTR(unsigned char *, ebx) + (0), (uint32_t)(0u));
@@ -139,8 +138,8 @@ E_1021c469:
                 edx = loc_8;
 E_1021c473:
                 *out_eax = eax;
-                xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-    t21 = (uint32_t)(uintptr_t)(KmItem_fn_1021c350((struct KmItem *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, edx, (uint32_t *)(uintptr_t)(out_edx)));
+        pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
+    t21 = (uint32_t)(uintptr_t)(KmItem_fn_1021c350((struct KmItem *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx)));
                 t22 = (*out_ecx);
                 eax = t21;
                 ecx = t22;
@@ -162,7 +161,7 @@ E_1021c3d9:
             *out_ebp = ebp;
             *out_eax = eax;
             *out_edx = edx;
-            xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
+    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
             t4 = NetCellFont_FindOrRemove(eax, ebp, 0u, 0u, ebp, edx, (uint32_t *)(uintptr_t)(out_edx));
             t5 = (*out_ecx);
             t6 = (*out_edx);
@@ -185,7 +184,7 @@ E_1021c3eb:
                     eax = xi_ld32(XI_PTR(unsigned char *, ebx) + (0));
 E_1021c3f1:
                     *out_eax = eax;
-                    xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
+            pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
                     t7 = operator_delete(eax, (*out_eax));
                     t8 = (*out_ecx);
                     t9 = (*out_edx);
@@ -199,8 +198,8 @@ E_1021c400:
                 {
 E_1021c405:
                     *out_eax = eax;
-                    xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-20)));
-                    t10 = Allocator_Generic(0x1cu, (*out_eax), edx, (uint32_t *)(uintptr_t)(out_edx));
+                    pnx_esp = pnx_sp0_src - 0x14u;
+                    t10 = Allocator_Generic(0x1cu, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
                     t11 = (*out_edx);
                     if (t10 == 0u)
                     {
@@ -215,8 +214,8 @@ E_1021c41d:
 E_1021c413:
                         *out_eax = eax;
                         *out_edx = edx;
-                        xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-28)));
-                        t12 = FaqHelp_CopyRecordCtor(XI_CAST(unsigned char *, eax), esi, 0u, (uint32_t *)(uintptr_t)(out_edx));
+                pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
+                        t12 = FaqHelp_CopyRecordCtor(XI_CAST(unsigned char *, eax), esi, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
                         t13 = (*out_edx);
                         eax = t12;
                         edx = t13;
@@ -227,7 +226,7 @@ E_1021c41f:
 E_1021c421:
                 *out_ebp = ebp;
                 *out_edx = edx;
-                xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
+        pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
                 (NetCellFont_RemoveRecord((uint32_t)(uintptr_t)(xi_ld32(self + (0))), ebp, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                 t14 = (*out_edx);
                 edx = t14;
@@ -243,8 +242,8 @@ E_1021c431:
                 loc_24 = ecx;
 E_1021c443:
                 *out_eax = eax;
-                xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-    t17 = (uint32_t)(uintptr_t)(KmItem_fn_1021c210((struct KmItem *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), loc_24, loc_20, esi, loc_20, (uint32_t *)(uintptr_t)(out_edx)));
+        pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
+    t17 = (uint32_t)(uintptr_t)(KmItem_fn_1021c210((struct KmItem *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), loc_24, loc_20, esi, (pnx_esp - 0xcu), loc_20, (uint32_t *)(uintptr_t)(out_edx)));
                 t18 = (*out_ecx);
                 eax = t17;
                 ecx = t18;
@@ -256,8 +255,8 @@ E_1021c443:
                 loc_24 = ecx;
 E_1021c43c:
                 *out_eax = eax;
-                xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-    t15 = (uint32_t)(uintptr_t)(KmItem_fn_1021c2e0((struct KmItem *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), loc_24, loc_20, edx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
+        pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
+    t15 = (uint32_t)(uintptr_t)(KmItem_fn_1021c2e0((struct KmItem *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), loc_24, loc_20, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
                 t16 = (*out_ecx);
                 eax = t15;
                 ecx = t16;

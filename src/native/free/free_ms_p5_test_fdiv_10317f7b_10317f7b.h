@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t free_ms_p5_test_fdiv_10317f7b(uint32_t pnx_entry, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ebp);
+uint32_t free_ms_p5_test_fdiv_10317f7b(uint32_t pnx_entry, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ebp);

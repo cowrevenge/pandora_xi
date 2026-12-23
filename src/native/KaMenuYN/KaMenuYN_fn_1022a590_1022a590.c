@@ -4,12 +4,11 @@
 #include "OnKeyDown_OnCreate_return_constant_helper_102295c0.h"
 #include "menu_abisortw_fn_10221b80_10221b80.h"
 
-uint32_t KaMenuYN_fn_1022a590(struct KaMenuYN *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t KaMenuYN_fn_1022a590(struct KaMenuYN *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
@@ -31,7 +30,7 @@ uint32_t eax;
         goto L_1022a5b6;
     }
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t1 = (menu_abisortw_fn_10221b80(XI_PTRP(uint32_t *, self), &pnx_callee_eax), 0u);
     t2 = (*out_edx);
     *out_edx = t2;
@@ -51,7 +50,7 @@ L_1022a5b6: ;
 L_1022a5cb: ;
         if (edi == 8u) goto L_1022a600;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-16)));
+        pnx_esp = pnx_sp0_src - 0x4u;
         t3 = (OnKeyDown_OnCreate_return_constant_helper(ecx, &pnx_callee_eax), 0u);
         t4 = (*out_ecx);
         t5 = (*out_edx);
@@ -77,7 +76,7 @@ L_1022a600: ;
     return edi;
 L_1022a609: ;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-4)));
+    pnx_esp = pnx_sp0_src - 0x10u;
     t6 = (menu_abisortw_fn_10221b80(XI_PTRP(uint32_t *, self), &pnx_callee_eax), 0u);
     t7 = (*out_edx);
     *out_edx = t7;

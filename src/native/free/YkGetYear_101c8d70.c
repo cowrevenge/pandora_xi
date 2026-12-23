@@ -4,16 +4,17 @@
 #include "sqLocalTime_101c8d10.h"
 #include "xiGetTime_100dbe10.h"
 
-void YkGetYear(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void YkGetYear(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t uVar1;
     int iVar2;
-    uVar1 = xiGetTime(0u, XI_CAST(unsigned char *, 0u), in_ecx, in_edx, &pnx_callee_edx);
-      iVar2 = (sqLocalTime(uVar1, 0u, 0u, uVar1, &pnx_callee_edx), 0u);
+    uVar1 = xiGetTime(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), (pnx_esp - 0x4u), &pnx_callee_edx);
+      iVar2 = (sqLocalTime(uVar1, 0u, (pnx_esp - 0x8u), uVar1, &pnx_callee_edx), 0u);
       if (iVar2 == 0) {
         *out_eax = (uint32_t)(0x76c); return;
       }

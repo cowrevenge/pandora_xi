@@ -5,8 +5,9 @@
 #include "CTkInputCtrl_fn_101598b0_101598b0.h"
 #include "XiActorHandle_GetActor_10081550.h"
 
-void menu_mp_pmode_OnDrawCalc_step_GetActor(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void menu_mp_pmode_OnDrawCalc_step_GetActor(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -16,7 +17,7 @@ void menu_mp_pmode_OnDrawCalc_step_GetActor(uint32_t *out_eax, uint32_t *out_ecx
     char cVar1;
     int iVar2;
     int iVar3;
-    iVar2 = XiActorHandle_GetActor(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx), 0u, (*out_edx), &pnx_callee_eax, &pnx_callee_edx);
+    iVar2 = XiActorHandle_GetActor(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx), 0u, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_edx);
       if (iVar2 == 0) {
         *out_eax = (uint32_t)(-1); return;
       }

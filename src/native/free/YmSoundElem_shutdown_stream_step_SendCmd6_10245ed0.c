@@ -7,14 +7,13 @@
 #include "XiEvent_CodeMusicControl_shared_step_10246710.h"
 #include "sound_stream_thread_stop_10245db0.h"
 
-uint32_t YmSoundElem_shutdown_stream_step_SendCmd6(unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t YmSoundElem_shutdown_stream_step_SendCmd6(unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
@@ -46,11 +45,11 @@ uint32_t eax;
     {
         *out_eax = in_eax;
         *out_edx = in_edx;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        t1 = (LobbyThread_SendCmd6(0xffffffffu, eax, 0u, ecx, edi, edx, esi), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+        t1 = (LobbyThread_SendCmd6(0xffffffffu, eax, 0u, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t2 = (*out_edx);
         *out_edx = t2;
-        t3 = (SqsSeStop(0xffffffffu, 0xffffffffu, eax, 0u, ecx, edi, edx, esi), 0u);
+        t3 = (SqsSeStop(0xffffffffu, 0xffffffffu, 0u, edi, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t4 = (*out_edx);
         *out_edx = t4;
         t5 = LobbyThread_QueryChannels(0u, 0xffffffffu, 0xffffffffu, (uint32_t *)(uintptr_t)(out_edx));
@@ -75,8 +74,8 @@ uint32_t eax;
 L_10245f10: ;
             *out_eax = eax;
             *out_edx = edx;
-            xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-            t10 = pnx_gcall((uint32_t)(uintptr_t)(edi), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 0x28u);
+            pnx_esp = pnx_sp0_src - 0x8u;
+            t10 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(edi), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 0x28u);
             t11 = (*out_edx);
             *out_edx = t11;
             t12 = LobbyThread_QueryChannels(0u, 0xffffffffu, 0xffffffffu, (uint32_t *)(uintptr_t)(out_edx));
@@ -103,8 +102,8 @@ L_10245f10: ;
         esi = xi_ld32(self + (12));
         if (xi_ld32(XI_PTR(unsigned char *, esi) + (0)) != 0u)
         {
-            xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (0)));
-            (sound_stream_thread_stop(0u, XI_CAST(unsigned char *, ecx), esi, in_ebx, edi, edx, esi, in_ebx, edi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            pnx_esp = pnx_sp0_src - 0xcu;
+            (sound_stream_thread_stop(0u, XI_CAST(unsigned char *, ecx), esi, in_ebx, edi, edx, esi, in_ebx, edi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         }
     }
     return 1u;

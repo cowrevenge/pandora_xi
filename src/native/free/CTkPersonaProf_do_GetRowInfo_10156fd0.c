@@ -8,11 +8,10 @@
 #include "XiAtelMess_do_InvertBytes_10257d00.h"
 #include "operator_delete_10311bf0.h"
 
-uint32_t CTkPersonaProf_do_GetRowInfo(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CTkPersonaProf_do_GetRowInfo(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[100];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 60;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x1cu;
 uint32_t t1;
     uint32_t t10;
     uint32_t t2;
@@ -33,25 +32,25 @@ uint32_t t1;
     t1 = xi_ld32(self + (2156));
     xi_st32(pnx_sp0 + (-20), (uint32_t)(t1));
     *out_eax = t1;
-    xi_st32(pnx_sp0 + (-32), xi_ld32(pnx_sp0 + (-8)));
-    t2 = Allocator_Generic(t1, (*out_eax), in_edx, (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x20u);
+    t2 = Allocator_Generic(t1, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
     xi_st32(pnx_sp0 + (-20), (uint32_t)(arg2));
-    xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4))));
-    *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4));
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
-    DmsgText_GetRowInfo((unsigned char *)(uintptr_t)(uintptr_t)(self + 0x810u), (uint32_t)(uintptr_t)(pnx_sp0 + (-4)), arg2, (uint32_t *)(uintptr_t)(out_edx));
+    xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-4))));
+    *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-4));
+    pnx_esp = pnx_sp0_src - 0x8u;
+    DmsgText_GetRowInfo((unsigned char *)(uintptr_t)(uintptr_t)(self + 0x810u), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), arg2, (uint32_t *)(uintptr_t)(out_edx));
     t3 = (*out_edx);
     t4 = xi_ld32(self + (2156));
     xi_st32(pnx_sp0 + (-20), (uint32_t)(t4));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(uintptr_t)(self));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(t2));
     *out_eax = t4;
-    t5 = (uint32_t)(uintptr_t)((TextInputFiles_SubmitFileOrExit((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x860u), t2, (uint32_t)(uintptr_t)(self), t4, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x860u), 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t5 = (uint32_t)(uintptr_t)((TextInputFiles_SubmitFileOrExit((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x860u), t2, (uint32_t)(uintptr_t)(self), t4, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
     t6 = xi_ld32(self + (2156));
     xi_st32(pnx_sp0 + (-20), (uint32_t)(t6));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(t2));
     *out_edx = t6;
-    (XiAtelMess_do_InvertBytes((unsigned char *)(uintptr_t)(uintptr_t)(self + 0x810u), t2, t6, (*out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (XiAtelMess_do_InvertBytes((unsigned char *)(uintptr_t)(uintptr_t)(self + 0x810u), t2, t6, (*out_eax), (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t7 = (*out_edx);
     xi_st32(pnx_sp0 + (-20), (uint32_t)(arg3));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(t2));
@@ -60,7 +59,7 @@ uint32_t t1;
     *out_eax = arg3;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = t7;
-    t8 = (TargetMenu_do_GetEntryPtr_method(arg1, t2, arg3, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t8 = (TargetMenu_do_GetEntryPtr_method(arg1, t2, arg3, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t9 = (*out_ecx);
     t10 = (*out_edx);
     xi_st32(pnx_sp0 + (-20), (uint32_t)(t2));

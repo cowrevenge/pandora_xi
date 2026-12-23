@@ -3,11 +3,10 @@
 #include "FsTextInput_fn_101b3f00_101b3f00.h"
 #include "TextInputFiles_HasPendingInput_101b7160.h"
 
-uint32_t FsTextInput_fn_101b3f00(uint32_t pnx_entry, struct FsTextInput *self, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t FsTextInput_fn_101b3f00(uint32_t pnx_entry, struct FsTextInput *self, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[356];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 316;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x11cu;
 uint32_t eax;
     uint32_t edx;
     uint32_t t1;
@@ -40,15 +39,15 @@ E_101b3f00:
     *out_eax = (XI_GLOBAL(uint32_t, 0x103d3c64u));
     *out_ecx = t1;
     t2 = (XI_GLOBAL(uint32_t, 0x103d3c64u));
-    xi_st32(pnx_sp0 + (-288), xi_ld32(pnx_sp0 + (-268)));
-    t3 = pnx_gcall(0x101aff50u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t1));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10cu);
+    t3 = pnx_gcall_at(pnx_esp, 0x101aff50u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t1));
     t4 = (*out_ecx);
     xi_st32(pnx_sp0 + (-272), (uint32_t)(0x100u));
-    xi_st32(pnx_sp0 + (-276), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256))));
+    xi_st32(pnx_sp0 + (-276), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-256))));
     xi_st32(pnx_sp0 + (-280), (uint32_t)(8u));
     xi_st32(pnx_sp0 + (-284), (uint32_t)(t3));
-    *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256));
-    t5 = pnx_gcall(0x102bc888u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(t3), 8u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256))), 0x100u);
+    *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-256));
+    t5 = pnx_gcall_at(pnx_esp, 0x102bc888u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(t3), 8u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-256))), 0x100u);
     t6 = (*out_edx);
     xi_st32(pnx_sp0 + (-272), (uint32_t)(t3));
     t7 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x103d3c64u))) + (24));
@@ -56,7 +55,7 @@ E_101b3f00:
     *out_eax = (XI_GLOBAL(uint32_t, 0x103d3c64u));
     *out_edx = t6;
     t8 = (XI_GLOBAL(uint32_t, 0x103d3c64u));
-    t9 = pnx_gcall(0x101aff60u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t7), (uint32_t)(uintptr_t)(t3));
+    t9 = pnx_gcall_at(pnx_esp, 0x101aff60u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t7), (uint32_t)(uintptr_t)(t3));
     t10 = (*out_edx);
     if ((int32_t)t5 > 0)
     {
@@ -67,8 +66,8 @@ E_101b3f00:
     edx = t10;
 E_101b3f42:
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (268), xi_ld32(pnx_sp0 + (-268)));
-    t11 = TextInputFiles_HasPendingInput(XI_PTRP(unsigned char *, self), eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10cu);
+    t11 = TextInputFiles_HasPendingInput(XI_PTRP(unsigned char *, self), eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t12 = (*out_edx);
     if ((uint8_t)t11 != 0u)
     {

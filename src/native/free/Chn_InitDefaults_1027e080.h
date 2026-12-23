@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void Chn_InitDefaults(uint32_t in_edx, uint32_t arg_0x4);
+void Chn_InitDefaults(uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4);

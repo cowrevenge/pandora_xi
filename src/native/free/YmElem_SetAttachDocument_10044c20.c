@@ -3,11 +3,10 @@
 #include "YmElem_SetAttachDocument_10044c20.h"
 #include "YmGenerater_YmGenerater_AddAttachElem_10048190.h"
 
-void YmElem_SetAttachDocument(unsigned char *self, uint32_t arg_0x4, uint32_t *out_edx)
+void YmElem_SetAttachDocument(unsigned char *self, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    uint32_t pnx_callee_ecx = 0u;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 uint32_t t1;
     uint32_t t2;
     ;
@@ -17,5 +16,5 @@ uint32_t t1;
     t2 = xi_ld32(XI_PTR(unsigned char *, t1) + (20));
     xi_st32(self + (256), (uint32_t)(t2));
     *out_edx = t2;
-    YmGenerater_YmGenerater_AddAttachElem(t1, t2, t1, t2); return;
+    YmGenerater_YmGenerater_AddAttachElem(t1, t2, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)); return;
 }

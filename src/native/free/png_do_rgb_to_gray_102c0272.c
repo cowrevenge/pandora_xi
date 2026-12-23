@@ -2,11 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "png_do_rgb_to_gray_102c0272.h"
 
-uint32_t png_do_rgb_to_gray(uint32_t pnx_entry, unsigned char *self, uint32_t in_cf, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t arg_0x4, uint32_t arg_0x7, uint32_t arg_0x8, uint32_t arg_0xb, uint32_t arg_0xc, uint32_t arg_0xf, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_esi)
+uint32_t png_do_rgb_to_gray(uint32_t pnx_entry, unsigned char *self, uint32_t in_cf, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x7, uint32_t arg_0x8, uint32_t arg_0xb, uint32_t arg_0xc, uint32_t arg_0xf, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[124];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 84;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 unsigned cf;
     uint32_t eax;
     uint32_t ebx;
@@ -309,8 +307,8 @@ E_102c057f:
 L_102c0582: ;
 E_102c0582:
             t39 = xi_ld32(XI_PTR(unsigned char *, esi) + (364));
-            xi_st8(XI_PTRP(unsigned char *, pnx_sp0) + (7), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, xi_ld8(XI_PTR(unsigned char *, eax) + (0)) + t39))));
-            xi_st8(XI_PTRP(unsigned char *, pnx_sp0) + (15), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, t39 + xi_ld8(XI_PTR(unsigned char *, eax) + (1))))));
+            xi_st8(XI_PTR(unsigned char *, pnx_sp0_src) + (7), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, xi_ld8(XI_PTR(unsigned char *, eax) + (0)) + t39))));
+            xi_st8(XI_PTR(unsigned char *, pnx_sp0_src) + (15), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, t39 + xi_ld8(XI_PTR(unsigned char *, eax) + (1))))));
             t40 = xi_ld8(XI_PTR(unsigned char *, t39 + xi_ld8(XI_PTR(unsigned char *, eax) + (2))));
             arg_0xb = (uint32_t)((uint8_t)t40);
             if (arg_0x7 != arg_0xf)

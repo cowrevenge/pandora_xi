@@ -3,8 +3,9 @@
 #include "sqmdModelGetObjectByIndex_wrapper_102798f0.h"
 #include "sqmdModelGetObjectByIndex_10279730.h"
 
-void sqmdModelGetObjectByIndex_wrapper(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void sqmdModelGetObjectByIndex_wrapper(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -12,7 +13,7 @@ void sqmdModelGetObjectByIndex_wrapper(uint32_t param_1, uint32_t param_2, uint3
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    sqmdModelGetObjectByIndex(XI_CAST(unsigned char *, (*out_ecx)), (*out_ecx), 5u, in_eax, param_2, 0u, (*out_edx), (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    sqmdModelGetObjectByIndex(XI_CAST(unsigned char *, (*out_ecx)), (*out_ecx), 5u, in_eax, param_2, (*out_edx), (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       return;
 /* COW_LIFTED END */
 }

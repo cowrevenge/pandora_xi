@@ -4,11 +4,10 @@
 #include "enQueSet_100ddd20.h"
 #include "gcZoneFlgOrSet_100fc180.h"
 
-uint32_t gcZoneLogOut(uint32_t eax, uint32_t edx, uint32_t esi, uint32_t arg_0x4, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t gcZoneLogOut(uint32_t eax, uint32_t edx, uint32_t esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 const uint32_t saved_esi = esi;
 
     /* 100fc540: mov eax, dword ptr [0x104dfd98] */
@@ -27,7 +26,7 @@ const uint32_t saved_esi = esi;
 
     /* 100fc54a..100fc550: push 1; push 1; push 0xb; call 0x100fc3c0 */
     /* callee is cdecl (caller pops), source-order args are 0xb, 1, 1 */
-    eax = pnx_gcall(0x100FC3C0u, 0x0u, 0u, 0u, 0u, 3u, 0xBu, 1u, 1u);
+    eax = pnx_gcall_at(pnx_esp, 0x100FC3C0u, 0x0u, 0u, 0u, 0u, 3u, 0xBu, 1u, 1u);
     edx = (*out_edx);
 
     /* 100fc555: mov esi, eax */
@@ -57,9 +56,9 @@ const uint32_t saved_esi = esi;
        for the callees, push the argument manually and call with zero arguments
        so cow_cdecl does not pop it.
     */
-    xi_st32(pnx_sp0 + (0), (uint32_t)(xi_ld32(pnx_sp0 + (0)) - (uint32_t)(4u)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     arg_0x4 = (uint32_t)(2u);
-    (void)pnx_gcall(0x100FC180u, 0x0u, 0u, 0u, 0u, 0u);
+    (void)pnx_gcall_at(pnx_esp, 0x100FC180u, 0x0u, 0u, 0u, 0u, 0u);
     edx = (*out_edx);
 
     /* 100fc56f..100fc574: push 0; push 0x1c; push esi; call 0x100ddd20 */
@@ -73,7 +72,7 @@ const uint32_t saved_esi = esi;
        (12 bytes).  Pop the remaining 4 bytes left from the earlier
        FUN_100fc180 argument.
     */
-    xi_st32(pnx_sp0 + (4), (uint32_t)(xi_ld32(pnx_sp0 + (4)) + (uint32_t)(4u)));
+    pnx_esp = pnx_sp0_src - 0x0u;
 
     /* 100fc57c: mov al, 1 */
     eax = (eax & 0xFFFFFF00u) | 1u;

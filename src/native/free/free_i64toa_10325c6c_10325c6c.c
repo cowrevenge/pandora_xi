@@ -16,7 +16,7 @@ void free_i64toa_10325c6c(uint32_t param_1, uint32_t param_2, uint32_t param_3, 
       if (((param_4 == 10) && (param_2 < 1)) && (param_2 < 0)) {
         uVar1 = 1;
       }
-      (x64toa(XI_CAST(unsigned char *, (*out_ecx)), param_1, param_2, param_3, param_4, uVar1, uVar1, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+      (x64toa(XI_CAST(unsigned char *, (*out_ecx)), param_1, param_2, param_3, param_4, uVar1, param_3, uVar1, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       *out_eax = (uint32_t)(param_3); return;
 /* COW_LIFTED END */
 }

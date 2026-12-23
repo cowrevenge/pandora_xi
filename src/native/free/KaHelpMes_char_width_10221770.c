@@ -3,12 +3,10 @@
 #include "KaHelpMes_char_width_10221770.h"
 #include "font_char_advance_1011d840.h"
 
-uint32_t KaHelpMes_char_width(uint32_t param, uint32_t eax, uint32_t ecx)
+uint32_t KaHelpMes_char_width(uint32_t param, uint32_t eax, uint32_t ecx, uint32_t pnx_sp0_src)
 {
     uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[80];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 40;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 const unsigned char *buf = pnx_sp0 - (8);
     xi_st32(pnx_sp0 + (-4), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0u));

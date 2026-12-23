@@ -3,9 +3,8 @@
 #include "SqVec_Normalize_10274910.h"
 #include "SqVec_Length_102746e0.h"
 
-void SqVec_Normalize(uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+void SqVec_Normalize(uint32_t arg1, uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
 double d4;
     double d5;
     double d6;
@@ -20,9 +19,9 @@ double d4;
 
     *out_ecx = arg1;
     *out_edx = in_edx;
-    t1 = SqVec_Length(arg1, edx, edx, pnx_st, pnx_top, 0u, &pnx_callee_edx);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t1 = SqVec_Length(arg1, edx, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx));
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     d4 = xi_fpop(pnx_st, pnx_top);
     if (d4 == (double)(XI_GLOBAL(float, 0x103295d8u)))
     {

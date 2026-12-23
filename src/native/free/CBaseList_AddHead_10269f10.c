@@ -5,12 +5,11 @@
 #include "CBaseList_AddHeadI_10269d20.h"
 #include "CBaseList_AddTailI_10269cb0.h"
 
-void CBaseList_AddHead(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void CBaseList_AddHead(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[80];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 40;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x8u;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -35,8 +34,8 @@ uint32_t eax;
 E_10269f10:
     if (arg1 != 0u) goto L_10269f2b;
 E_10269f1c:
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    (CBaseList_AddTailI(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), arg2, edx, in_esi, in_esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+    (CBaseList_AddTailI(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), arg2, edx, in_esi, in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     *out_esi = in_esi;
     *out_edi = in_edi;
     return;
@@ -44,8 +43,8 @@ L_10269f2b: ;
 E_10269f2b:
     if (arg1 != xi_ld32(self + (0))) goto L_10269f40;
 E_10269f2f:
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    (CBaseList_AddHeadI((unsigned char *)(uintptr_t)(uintptr_t)(self), arg2, eax, edx), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+    (CBaseList_AddHeadI((unsigned char *)(uintptr_t)(uintptr_t)(self), arg2, eax, edx, (pnx_esp - 0x8u)), 0u);
     *out_esi = in_esi;
     *out_edi = in_edi;
     return;
@@ -70,8 +69,8 @@ E_10269f47:
 L_10269f58: ;
 E_10269f58:
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
-    t3 = Allocator_Generic(0xcu, (*out_eax), edx, (uint32_t *)(uintptr_t)(out_edx));
+    pnx_esp = pnx_sp0_src - 0x0u;
+    t3 = Allocator_Generic(0xcu, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
     if (t3 != 0u)
     {
         eax = t3;

@@ -5,11 +5,10 @@
 #include "SqDebug_SetByte14_10285800.h"
 #include "SqMatrixConnect_IsConnected_1027e460.h"
 
-void SqMatrixConnect_Advance(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void SqMatrixConnect_Advance(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[80];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 40;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x8u;
 double d11;
     double d6;
     double d7;
@@ -50,7 +49,7 @@ double d11;
 E_1027e4b0:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     t1 = (SqMatrixConnect_IsConnected(XI_CAST(uint32_t *, arg1), (uint32_t *)(uintptr_t)(out_eax)), 0u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
@@ -62,7 +61,7 @@ E_1027e4b0:
 E_1027e4c7:
         *out_eax = eax;
         *out_ecx = ecx;
-        xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
         t4 = (SqDebug_GetFlagByte14(XI_CAST(uint32_t *, arg1 + 0x20u), (uint32_t *)(uintptr_t)(out_eax)), 0u);
         t5 = (*out_ecx);
         if ((uint8_t)t4 != 0u)
@@ -95,7 +94,7 @@ E_1027e540:
             xi_st32(XI_PTR(unsigned char *, arg1) + (16), (uint32_t)(0u));
             *out_ecx = ecx;
             *out_edx = edx;
-            xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+        pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
             (SqDebug_SetByte14(XI_CAST(uint32_t *, arg1 + 0x20u), 0u), 0u);
             t15 = (*out_ecx);
             t16 = (*out_edx);
@@ -109,16 +108,16 @@ E_1027e540:
                 edx = t16;
 E_1027e559:
                 t17 = xi_ld32(XI_PTR(unsigned char *, arg1) + (100));
-                xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-                pnx_gcall((uint32_t)(uintptr_t)(eax), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t17), (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(t17));
+            pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+                pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(eax), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t17), (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(t17));
                 t18 = (*out_ecx);
                 ecx = t18;
             }
 L_1027e563: ;
 E_1027e563:
             t19 = xi_ld32(XI_PTR(unsigned char *, arg1) + (24));
-            xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-            pnx_gcall(0x1027ddb0u, 0x7u, (uint32_t)(uintptr_t)(t19), (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(arg2), 2u, (uint32_t)(uintptr_t)(t19), (uint32_t)(uintptr_t)(arg2));
+        pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+            pnx_gcall_at(pnx_esp, 0x1027ddb0u, 0x7u, (uint32_t)(uintptr_t)(t19), (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(arg2), 2u, (uint32_t)(uintptr_t)(t19), (uint32_t)(uintptr_t)(arg2));
         }
     }
 E_1027e574:

@@ -6,11 +6,10 @@
 #include "POL_HANDLE_OpenLevelGet_100f1670.h"
 #include "POL_STATUS_ActiveContentsGet_100f1950.h"
 
-uint32_t POLSTAT_Init(uint32_t pnx_entry, uint32_t in_df, uint32_t in_edi, uint32_t machine_edi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
+uint32_t POLSTAT_Init(uint32_t pnx_entry, uint32_t in_df, uint32_t in_edi, uint32_t machine_edi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[76];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 36;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
@@ -71,7 +70,7 @@ E_100f7790:
     XI_GLOBAL(uint32_t, 0x104df90cu) = (uint32_t)(0x109f7640u);
 ;
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t1 = (NetCellFont_AllocRecord(3u, 0u, 0x100f18d0u, 0x100f1900u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
     eax = t1;
 E_100f77bb:
@@ -92,7 +91,7 @@ L_100f77d8: ;
 E_100f77d8:
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
+    pnx_esp = pnx_sp0_src - 0x0u;
     t3 = (NetCellFont_AllocRecord(1u, 0u, 0x100f16b0u, 0x100f16c0u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
     t4 = (*out_edx);
     eax = t3;
@@ -110,7 +109,7 @@ E_100f77eb:
 E_100f7803:
     t5 = xi_ld32(XI_PTR(unsigned char *, eax) + (48));
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+    pnx_esp = pnx_sp0_src - 0x0u;
     t6 = (POL_ComClear(XI_CAST(uint32_t *, t5)), 0u);
     eax = t6;
 E_100f780c:
@@ -119,8 +118,8 @@ E_100f780c:
 L_100f7812: ;
 E_100f7812:
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t7 = pnx_gcall(0x100f1920u, 0x0u, 0u, 0u, 0u, 0u);
+    pnx_esp = pnx_sp0_src - 0x0u;
+    t7 = pnx_gcall_at(pnx_esp, 0x100f1920u, 0x0u, 0u, 0u, 0u, 0u);
     eax = t7;
 E_100f7817:
     t8 = (XI_GLOBAL(uint32_t, 0x104df90cu));
@@ -129,8 +128,8 @@ E_100f7817:
     t10 = (XI_GLOBAL(uint32_t, 0x104df90cu));
     xi_st32(XI_PTR(unsigned char *, t10) + (0), (uint32_t)(t9));
     *out_eax = t10;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t11 = pnx_gcall(0x100f1910u, 0x0u, 0u, 0u, 0u, 0u);
+    pnx_esp = pnx_sp0_src - 0x0u;
+    t11 = pnx_gcall_at(pnx_esp, 0x100f1910u, 0x0u, 0u, 0u, 0u, 0u);
     eax = t11;
 E_100f782f:
     t12 = (XI_GLOBAL(uint32_t, 0x104df90cu));
@@ -139,8 +138,8 @@ E_100f782f:
     t14 = (XI_GLOBAL(uint32_t, 0x104df90cu));
     xi_st32(XI_PTR(unsigned char *, t14) + (4), (uint32_t)(t13));
     *out_eax = t14;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t15 = pnx_gcall(0x100f1940u, 0x0u, 0u, 0u, 0u, 0u);
+    pnx_esp = pnx_sp0_src - 0x0u;
+    t15 = pnx_gcall_at(pnx_esp, 0x100f1940u, 0x0u, 0u, 0u, 0u, 0u);
     eax = t15;
 E_100f7848:
     t16 = (XI_GLOBAL(uint32_t, 0x104df90cu));
@@ -149,8 +148,8 @@ E_100f7848:
     t18 = (XI_GLOBAL(uint32_t, 0x104df90cu));
     xi_st32(XI_PTR(unsigned char *, t18) + (8), (uint32_t)(t17));
     *out_eax = t18;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t19 = pnx_gcall(0x100f1930u, 0x0u, 0u, 0u, 0u, 0u);
+    pnx_esp = pnx_sp0_src - 0x0u;
+    t19 = pnx_gcall_at(pnx_esp, 0x100f1930u, 0x0u, 0u, 0u, 0u, 0u);
     eax = t19;
 E_100f7861:
     xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df90cu))) + (36), (uint32_t)(eax));
@@ -162,8 +161,8 @@ E_100f7861:
     t23 = (XI_GLOBAL(uint32_t, 0x104df90cu));
     xi_st32(XI_PTR(unsigned char *, t23) + (16), (uint32_t)(0xffffffffu));
     *out_eax = 0xffffffffu;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t24 = (POL_STATUS_ActiveContentsGet(eax, ecx, edx, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    pnx_esp = pnx_sp0_src - 0x0u;
+    t24 = (POL_STATUS_ActiveContentsGet((uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     eax = t24;
 E_100f788f:
     t25 = (XI_GLOBAL(uint32_t, 0x104df90cu));
@@ -172,8 +171,8 @@ E_100f788f:
     t27 = (XI_GLOBAL(uint32_t, 0x104df90cu));
     xi_st32(XI_PTR(unsigned char *, t27) + (20), (uint32_t)(t26));
     *out_eax = t27;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t28 = POL_HANDLE_OpenLevelGet(0u, eax, edx, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+    pnx_esp = pnx_sp0_src - 0x0u;
+    t28 = POL_HANDLE_OpenLevelGet(0u, ecx, edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     eax = t28;
 E_100f78a8:
     xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df90cu))) + (60), (uint32_t)(eax));

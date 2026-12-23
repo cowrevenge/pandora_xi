@@ -7,6 +7,7 @@ uint32_t XiString_XiString_clear(struct XiString *self, uint32_t eax, uint32_t e
     uint32_t p = 0u;
 self->field_0x4 = (void *)(uintptr_t)(0u);
 ;
+
     p = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(uintptr_t)(self->field_0x0))));
     *out_ecx = p;
     *out_edx = edx;

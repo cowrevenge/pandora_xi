@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void D3DX_jpeg_get_large(uint32_t param_1, uint32_t param_2);
+void D3DX_jpeg_get_large(uint32_t param_1, uint32_t param_2, uint32_t pnx_sp0_src);

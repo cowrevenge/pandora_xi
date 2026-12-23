@@ -4,8 +4,9 @@
 #include "CTkMenuMng_fn_1015db80_1015db80.h"
 #include "SendReqPost_cancel_100f7d40.h"
 
-void CTkDelivery_PhaseSendCancelKick(uint32_t param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void CTkDelivery_PhaseSendCancelKick(uint32_t param_1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -22,7 +23,7 @@ void CTkDelivery_PhaseSendCancelKick(uint32_t param_1, uint32_t in_eax, uint32_t
         xi_st16(XI_PTR(unsigned char *, param_1) + (436), (uint16_t)(0x10));
         return;
       }
-      cVar2 = (SendReqPost_cancel(2, iVar1, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+      cVar2 = (SendReqPost_cancel(2, iVar1, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       if (cVar2 == '\0') {
         xi_st32(XI_PTR(unsigned char *, param_1) + (444), (uint32_t)(0xffffffff));
         xi_st8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (8))) + (93), (uint8_t)(0));

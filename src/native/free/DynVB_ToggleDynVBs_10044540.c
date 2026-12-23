@@ -3,11 +3,10 @@
 #include "DynVB_ToggleDynVBs_10044540.h"
 #include "DynVBCtor_ToggleByte45_10043dd0.h"
 
-void DynVB_ToggleDynVBs(uint32_t in_eax, uint32_t in_edx, uint32_t *out_edx)
+void DynVB_ToggleDynVBs(uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -27,7 +26,7 @@ uint32_t eax;
     else
     {
         ecx = (XI_GLOBAL(uint32_t, 0x1047bba0u));
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         t1 = (DynVBCtor_ToggleByte45(XI_CAST(uint32_t *, ecx)), 0u);
         t2 = (*out_edx);
         eax = t1;
@@ -36,7 +35,7 @@ uint32_t eax;
     if ((XI_GLOBAL(uint32_t, 0x1047bba4u)) != 0u)
     {
         ecx = (XI_GLOBAL(uint32_t, 0x1047bba4u));
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         t3 = (DynVBCtor_ToggleByte45(XI_CAST(uint32_t *, ecx)), 0u);
         t4 = (*out_edx);
         eax = t3;
@@ -45,7 +44,7 @@ uint32_t eax;
     if ((XI_GLOBAL(uint32_t, 0x1047bba8u)) != 0u)
     {
         ecx = (XI_GLOBAL(uint32_t, 0x1047bba8u));
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         t5 = (DynVBCtor_ToggleByte45(XI_CAST(uint32_t *, ecx)), 0u);
         t6 = (*out_edx);
         eax = t5;
@@ -54,7 +53,7 @@ uint32_t eax;
     if ((XI_GLOBAL(uint32_t, 0x1047bbacu)) != 0u)
     {
         ecx = (XI_GLOBAL(uint32_t, 0x1047bbacu));
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         t7 = (DynVBCtor_ToggleByte45(XI_CAST(uint32_t *, ecx)), 0u);
         t8 = (*out_edx);
         eax = t7;
@@ -62,7 +61,7 @@ uint32_t eax;
     }
     if ((XI_GLOBAL(uint32_t, 0x1047bbb0u)) == 0u) goto L_1004458b;
     ecx = (XI_GLOBAL(uint32_t, 0x1047bbb0u));
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+    pnx_esp = pnx_sp0_src - 0x0u;
     *out_edx = edx;
     DynVBCtor_ToggleByte45(XI_CAST(uint32_t *, ecx)); return;
     return;

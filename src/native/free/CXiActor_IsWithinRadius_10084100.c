@@ -3,19 +3,18 @@
 #include "CXiActor_IsWithinRadius_10084100.h"
 #include "KzCloth_PossibleCollisionSphere_100275d0.h"
 
-uint32_t CXiActor_IsWithinRadius(uint32_t arg1, uint32_t arg2, uint32_t in_fswx, float arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uint32_t CXiActor_IsWithinRadius(uint32_t arg1, uint32_t arg2, uint32_t in_fswx, uint32_t pnx_sp0_src, float arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 double d2;
     double d3;
     double d4;
     uint32_t eax;
     uint32_t t1;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = KzCloth_PossibleCollisionSphere(arg1 + 0x34u, arg2 + 0x34u, 0u, pnx_st, pnx_top, 0u, &pnx_callee_edx);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t1 = KzCloth_PossibleCollisionSphere(arg1 + 0x34u, arg2 + 0x34u, (pnx_esp - 0xcu), pnx_st, pnx_top, 0u, &pnx_callee_edx);
     d2 = xi_fpop(pnx_st, pnx_top);
     d3 = xi_fr(pnx_fcw, d2 * d2);
     d4 = (double)arg_0xc;

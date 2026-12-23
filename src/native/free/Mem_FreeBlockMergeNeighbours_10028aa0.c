@@ -3,12 +3,10 @@
 #include "Mem_FreeBlockMergeNeighbours_10028aa0.h"
 #include "Mem_GetPtrMinus0x20_10028730.h"
 
-void Mem_FreeBlockMergeNeighbours(uint32_t in_edx, uint32_t machine_edx, uint32_t arg_0x4, uint32_t *out_edx)
+void Mem_FreeBlockMergeNeighbours(uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -21,7 +19,7 @@ uint32_t eax;
     t1 = arg_0x4;
     *out_edx = in_edx;
     t2 = (Mem_GetPtrMinus0x20(t1, &pnx_callee_eax), 0u);
-    t3 = machine_edx;
+    t3 = (*out_edx);
     arg_0x4 = (uint32_t)(t2);
     edx = t3;
     if (xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (4)) == 0u)

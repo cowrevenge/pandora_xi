@@ -3,13 +3,12 @@
 #include "CBasePin_EnumMediaTypes_10262e50.h"
 #include "CEnumMediaTypes_ctor_10262020.h"
 
-uint32_t CBasePin_EnumMediaTypes(uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t arg_0x8, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CBasePin_EnumMediaTypes(uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[96];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 56;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x18u;
 uint32_t eax;
     uint32_t edx;
     uint32_t esi;
@@ -23,9 +22,9 @@ uint32_t eax;
 ;
     xi_st32(pnx_sp0 + (-4), (uint32_t)(0xffffffffu));
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0x10327bbbu));
-    xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-12), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, in_fs_base) + (0))));
+    xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-12), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, in_fs_base) + (0))));
     t1 = xi_ld32(XI_PTR(unsigned char *, in_fs_base) + (0));
-    xi_st32(XI_PTR(unsigned char *, in_fs_base) + (0), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))));
+    xi_st32(XI_PTR(unsigned char *, in_fs_base) + (0), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-12))));
     xi_st32(pnx_sp0 + (-16), (uint32_t)(in_esi));
     if (arg_0x8 != 0u)
     {
@@ -39,8 +38,8 @@ uint32_t eax;
 L_10262e85: ;
     xi_st32(pnx_sp0 + (-20), (uint32_t)(0x14u));
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (-28), xi_ld32(pnx_sp0 + (-8)));
-    t2 = pnx_gcall(0x10311bfbu, 0x0u, 0u, 0u, 0u, 3u, 0x14u, (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(loc_c));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x1cu);
+    t2 = pnx_gcall_at(pnx_esp, 0x10311bfbu, 0x0u, 0u, 0u, 0u, 3u, 0x14u, (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(loc_c));
     t3 = (*out_edx);
     arg_0x8 = (uint32_t)(t2);
     xi_st32(pnx_sp0 + (-4), (uint32_t)(0u));
@@ -55,8 +54,8 @@ L_10262e85: ;
         edx = t3;
         xi_st32(pnx_sp0 + (-20), (uint32_t)(0u));
         xi_st32(pnx_sp0 + (-24), (uint32_t)(arg1 - 0xcu));
-        xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
-        t4 = CEnumMediaTypes_ctor(0u, XI_CAST(unsigned char *, eax), arg1 - 0xcu, 0u, esi, esi, &pnx_callee_eax, &pnx_callee_esi);
+        pnx_esp = pnx_sp0_src - 0x8u;
+        t4 = CEnumMediaTypes_ctor(0u, XI_CAST(unsigned char *, eax), arg1 - 0xcu, 0u, esi, esi, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_esi);
         t5 = (*out_edx);
         eax = t4;
         edx = t5;

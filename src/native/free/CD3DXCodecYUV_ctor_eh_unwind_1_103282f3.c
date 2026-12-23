@@ -7,7 +7,7 @@ uint32_t CD3DXCodecYUV_ctor_eh_unwind_1(uint32_t *ebp, uint32_t eax, uint32_t ec
 {
     uint32_t param = 0u;
 param = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(ebp) + 16u))));
-    operator_delete(param, 0u);
+    operator_delete(param, in_eax);
     /* After the call, eax and edx hold whatever FUN_10311bf0 left in them.
        The pop ecx and ret do not modify eax or edx. */
     return in_eax;

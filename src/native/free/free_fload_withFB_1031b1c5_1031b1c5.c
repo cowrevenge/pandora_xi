@@ -2,11 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_fload_withFB_1031b1c5_1031b1c5.h"
 
-uint32_t free_fload_withFB_1031b1c5(uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uint32_t free_fload_withFB_1031b1c5(uint32_t in_edx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-    unsigned char pnx_frame[82];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 42;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 unsigned cf;
     uint32_t eax;
     uint32_t ecx;

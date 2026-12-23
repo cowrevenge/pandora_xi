@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void MenuPanels_forward_indirect_inner_step(unsigned char *self, uint32_t ecx, uint32_t esi, uint32_t saved_esi, uint32_t *out_esi);
+void MenuPanels_forward_indirect_inner_step(unsigned char *self, uint32_t ecx, uint32_t esi, uint32_t saved_esi, uint32_t pnx_sp0_src, uint32_t *out_esi);

@@ -2,16 +2,17 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiAtelBuff_MotionSetChg_1008a1a0.h"
 #include "CXiActor_IsInModelSlotTable_10085490.h"
+#include "XiAtelBuff_MotionSetReset_1008a2f0.h"
 #include "XiAtelBuff_XiAtelBuff_can_dig_1009aaf0.h"
 #include "XiAtelBuff_fn_10087dc0_10087dc0.h"
 #include "XiAtelBuff_fn_1008e130_1008e130.h"
+#include "XiAtelBuff_fn_10095790_10095790.h"
 
-void XiAtelBuff_MotionSetChg(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+void XiAtelBuff_MotionSetChg(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -41,9 +42,9 @@ uint32_t eax;
     }
     ecx = xi_ld32(self + (160));
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t1 = CXiActor_IsInModelSlotTable(XI_CAST(unsigned char *, ecx));
-    t2 = machine_edx;
+    t2 = (*out_edx);
     if ((uint8_t)t1 == 0u)
     {
         edx = t2;
@@ -51,9 +52,9 @@ uint32_t eax;
     }
     edx = t2;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t3 = (uint32_t)(uintptr_t)((XiAtelBuff_XiAtelBuff_can_dig((uint32_t)(uintptr_t)(self), eax, (uint32_t)(uintptr_t)(self), edx, &pnx_callee_eax), 0u));
-    t4 = machine_edx;
+    pnx_esp = pnx_sp0_src - 0x4u;
+    t3 = (uint32_t)(uintptr_t)((XiAtelBuff_XiAtelBuff_can_dig((uint32_t)(uintptr_t)(self), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t4 = (*out_edx);
     if ((uint8_t)t3 != 1u)
     {
         edx = t4;
@@ -64,10 +65,10 @@ L_1008a1ca: ;
     xi_st32(self + (400), (uint32_t)(0x20696863u));
 L_1008a1d4: ;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+    pnx_esp = pnx_sp0_src - 0x4u;
     t5 = (uint32_t)(uintptr_t)((XiAtelBuff_fn_10087dc0((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), &pnx_callee_eax), 0u));
-    t6 = in_ecx;
-    t7 = machine_edx;
+    t6 = (*out_ecx);
+    t7 = (*out_edx);
     if ((uint8_t)t5 == 2u)
     {
         edx = t7;
@@ -76,9 +77,9 @@ L_1008a1d4: ;
     ecx = t6;
     edx = t7;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t8 = pnx_gcall(0x10095790u, 0x0u, 0u, 0u, 0u, 1u, 0xffu);
-    t9 = machine_edx;
+    pnx_esp = pnx_sp0_src - 0x4u;
+    t8 = XiAtelBuff_fn_10095790(XI_CAST(struct XiAtelBuff *, ecx), 0xffu);
+    t9 = (*out_edx);
     if ((uint8_t)t8 == 0u)
     {
         if (xi_ld32(self + (368)) != 0x2fu)
@@ -94,8 +95,8 @@ L_1008a1d4: ;
     {
         eax = t8;
         edx = t9;
-        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t10 = (uint32_t)(uintptr_t)((XiAtelBuff_fn_1008e130((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, &pnx_callee_eax), 0u));
+        pnx_esp = pnx_sp0_src - 0x4u;
+    t10 = (uint32_t)(uintptr_t)((XiAtelBuff_fn_1008e130((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), &pnx_callee_eax), 0u));
         if ((uint8_t)t10 != 0u) goto L_1008a213;
         t11 = xi_ld32(self + (300));
         if (t11 >> 0x1eu & 1u) goto L_1008a213;
@@ -138,9 +139,9 @@ L_1008a291: ;
 L_1008a29d: ;
     t14 = xi_ld32(self + (400));
     xi_st32(self + (428), (uint32_t)(t14));
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
+    pnx_esp = pnx_sp0_src - 0x4u;
     *out_edx = edx;
-    return;
+    XiAtelBuff_MotionSetReset((unsigned char *)(uintptr_t)(uintptr_t)(self), edx, pnx_esp); return;
 L_1008a21b: ;
     eax = xi_ld32(self + (416));
     goto L_1008a23a;
@@ -152,7 +153,7 @@ L_1008a2b1: ;
     xi_st32(self + (436), (uint32_t)(0x20727368u));
     eax = 0x20746664u;
 L_1008a2e0: ;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_edx = edx;
-    return;
+    XiAtelBuff_MotionSetReset((unsigned char *)(uintptr_t)(uintptr_t)(self), edx, pnx_esp); return;
 }

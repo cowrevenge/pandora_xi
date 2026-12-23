@@ -11,7 +11,7 @@ uint32_t eax;
     uint32_t t1;
     uint32_t t2;
 
-    t1 = (config_get_value(0x13u, in_eax, (*out_ecx), (*out_edx), &pnx_callee_eax), 0u);
+    t1 = (config_get_value(0x13u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t2 = xi_ld8(XI_PTR(unsigned char *, 0x1035cae0u + (uint16_t)arg1));
     xi_st8(XI_PTR(unsigned char *, arg3) + (0), (uint8_t)((uint8_t)t2));
     if ((uint8_t)t2 == 0u)

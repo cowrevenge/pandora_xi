@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void YkWndCombine_YkWndCombine_OnDrawCalc(struct YkWndCombine *self, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx);
+void YkWndCombine_YkWndCombine_OnDrawCalc(struct YkWndCombine *self, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx);

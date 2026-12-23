@@ -3,13 +3,12 @@
 #include "StChannel_MarkIfLoaded_102511a0.h"
 #include "XiFileManager_fn_101c4a30_101c4a30.h"
 
-uint32_t StChannel_MarkIfLoaded(uint32_t pnx_entry, uint32_t arg1, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_esi)
+uint32_t StChannel_MarkIfLoaded(uint32_t pnx_entry, uint32_t arg1, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[76];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 36;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
 uint32_t eax;
     uint32_t t1;
     uint32_t t2;
@@ -31,8 +30,8 @@ E_102511aa:
             eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (4));
 E_102511b1:
             *out_eax = eax;
-            xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-            t1 = (XiFileManager_fn_101c4a30(eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
+            t1 = (XiFileManager_fn_101c4a30(eax, (pnx_esp - 0x8u), &pnx_callee_ecx, &pnx_callee_edx), 0u);
             if ((uint8_t)t1 != 0u)
             {
 E_102511c1:

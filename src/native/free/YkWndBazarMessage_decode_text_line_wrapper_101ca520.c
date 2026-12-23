@@ -3,16 +3,15 @@
 #include "YkWndBazarMessage_decode_text_line_wrapper_101ca520.h"
 #include "YkWndBazarMessage_decode_text_line_101ca570.h"
 
-uint32_t YkWndBazarMessage_decode_text_line_wrapper(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t *out_eax)
+uint32_t YkWndBazarMessage_decode_text_line_wrapper(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t pnx_sp0_src, uint32_t *out_eax)
 {
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 unsigned af;
     unsigned cf;
     uint32_t eax;
@@ -47,8 +46,8 @@ unsigned af;
     edi = t1;
 L_101ca53e: ;
     *out_eax = arg3;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t2 = YkWndBazarMessage_decode_text_line(XI_CAST(unsigned char *, arg2 + esi), arg1, arg2 + esi, arg3, 0u, esi, arg1, arg2 + esi, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t2 = YkWndBazarMessage_decode_text_line(XI_CAST(unsigned char *, arg2 + esi), arg1, arg2 + esi, arg3, 0u, esi, (pnx_esp - 0x10u), arg1, arg2 + esi, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     if ((int32_t)(esi + t2) < (int32_t)edi)
     {
         ebx = ebx + 1u;

@@ -3,7 +3,7 @@
 #include "XiActor_GetFaceTarget_100845e0.h"
 #include "XiAtelBuff_GetFaceTarget_10098360.h"
 
-uint32_t XiActor_GetFaceTarget(unsigned char *self, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t in_edx, uint32_t *out_edx)
+uint32_t XiActor_GetFaceTarget(unsigned char *self, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 const uint32_t obj = xi_ld32(self + (112));
@@ -19,7 +19,7 @@ const uint32_t obj = xi_ld32(self + (112));
     const uint32_t result = (XiAtelBuff_GetFaceTarget(obj, &pnx_callee_eax), 0u);
 
     /* Preserve the target's final edx for the caller-visible state. */
-    *out_edx = in_edx;
+    *out_edx = (*out_edx);
 
     return result;
     return 0u;

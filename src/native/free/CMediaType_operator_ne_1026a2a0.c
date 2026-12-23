@@ -3,8 +3,9 @@
 #include "CMediaType_operator_ne_1026a2a0.h"
 #include "CMediaType_operator_eq_1026a230.h"
 
-void CMediaType_operator_ne(uint32_t param_1, uint32_t in_cf, uint32_t in_df, uint32_t in_ecx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void CMediaType_operator_ne(uint32_t param_1, uint32_t in_cf, uint32_t in_df, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -12,7 +13,7 @@ void CMediaType_operator_ne(uint32_t param_1, uint32_t in_cf, uint32_t in_df, ui
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    iVar1 = CMediaType_operator_eq(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), (*out_eax), in_cf, in_df, param_1, in_ecx, in_edi, in_esi, in_of, in_pf, in_sf, in_zf, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
+    iVar1 = CMediaType_operator_eq(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), (*out_eax), in_cf, in_df, param_1, (*out_ecx), in_edi, in_esi, in_of, in_pf, in_sf, in_zf, (pnx_esp - 0x8u), &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
       *out_eax = (uint32_t)(iVar1 == 0); return;
 /* COW_LIFTED END */
 }

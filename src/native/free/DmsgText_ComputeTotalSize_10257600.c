@@ -6,12 +6,11 @@
 #include "DmsgText_GetWord40_102575f0.h"
 #include "DmsgText_IsNotHashOrDot_102575d0.h"
 
-uint32_t DmsgText_ComputeTotalSize(uint32_t arg1, uint32_t in_df, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t DmsgText_ComputeTotalSize(uint32_t arg1, uint32_t in_df, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 unsigned af;
     unsigned cf;
     uint32_t eax;
@@ -40,7 +39,7 @@ unsigned af;
     uint32_t t9;
     unsigned zf;
     *out_edx = arg1;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t1 = (DmsgText_GetWord40(XI_CAST(uint32_t *, arg1), &pnx_callee_eax), 0u);
     t2 = (*out_edx);
     t3 = xi_ld32(XI_PTR(unsigned char *, t2) + (40));
@@ -65,13 +64,13 @@ L_10257634: ;
         *out_eax = arg1;
         *out_ecx = ecx;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-24)));
+        pnx_esp = pnx_sp0_src - 0x10u;
         t4 = DmsgText_GetCellData(arg1, ebp, esi, (uint32_t *)(uintptr_t)(out_edx));
         t5 = (*out_ecx);
         t6 = (*out_edx);
         *out_ecx = t5;
         *out_edx = t6;
-        xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-36)));
+        pnx_esp = pnx_sp0_src - 0x18u;
         t7 = DmsgText_IsNotHashOrDot(t4, (uint32_t *)(uintptr_t)(out_edx));
         t8 = (*out_ecx);
         t9 = (*out_edx);
@@ -99,7 +98,7 @@ L_10257634: ;
             *out_eax = eax;
             *out_ecx = ~ecx;
             *out_edx = edx;
-            xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-24)));
+            pnx_esp = pnx_sp0_src - 0x24u;
             t10 = DmsgText_Align4(~ecx, (uint32_t *)(uintptr_t)(out_edx));
             t11 = (*out_ecx);
             t12 = (*out_edx);

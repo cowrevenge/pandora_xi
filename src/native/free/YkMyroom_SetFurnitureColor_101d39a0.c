@@ -3,8 +3,9 @@
 #include "YkMyroom_SetFurnitureColor_101d39a0.h"
 #include "YkFurniture_SetColor_101cea80.h"
 
-void YkMyroom_SetFurnitureColor(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void YkMyroom_SetFurnitureColor(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -19,7 +20,7 @@ void YkMyroom_SetFurnitureColor(uint32_t param_1, uint32_t param_2, uint32_t in_
         iVar3 = 0x51;
         do {
           if (xi_ld32(XI_PTR(unsigned char *, piVar2) + (0)) != 0) {
-            (YkFurniture_SetColor(XI_CAST(unsigned char *, (*out_ecx)), param_2, in_eax, (*out_edx), &pnx_callee_ecx, &pnx_callee_edx), 0u);
+            (YkFurniture_SetColor(XI_CAST(unsigned char *, (*out_ecx)), param_2, in_eax, (*out_edx), (pnx_esp - 0x8u), &pnx_callee_ecx, &pnx_callee_edx), 0u);
           }
           piVar2 = piVar2 + 4u * (uint32_t)(1);
           iVar3 = iVar3 + -1;

@@ -2,11 +2,10 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiEvent_CodeWorldPass_100b9140.h"
 
-void XiEvent_CodeWorldPass(unsigned char *self, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void XiEvent_CodeWorldPass(unsigned char *self, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -44,8 +43,8 @@ uint32_t eax;
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t3 = pnx_gcall(0x100fc3c0u, 0x0u, 0u, 0u, 0u, 3u, 0x1bu, 0u, 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t3 = pnx_gcall_at(pnx_esp, 0x100fc3c0u, 0x0u, 0u, 0u, 0u, 3u, 0x1bu, 0u, 0u);
     t4 = (*out_ecx);
     t5 = (*out_edx);
     if (t3 == 0u) goto L_100b9207;
@@ -54,8 +53,8 @@ uint32_t eax;
     edx = t5;
     xi_st16(XI_PTR(unsigned char *, eax) + (4), (uint16_t)(2u));
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t6 = pnx_gcall(0x100fc4d0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(eax), 0x1cu, 0u);
+    pnx_esp = pnx_sp0_src - 0x8u;
+    t6 = pnx_gcall_at(pnx_esp, 0x100fc4d0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(eax), 0x1cu, 0u);
     XI_GLOBAL(uint8_t, 0x1048557au) = (uint8_t)(1u);
 ;
     xi_st16(self + (598), (uint16_t)((uint16_t)(xi_ld16(self + (598)) + 2u)));
@@ -71,8 +70,8 @@ L_100b91ca: ;
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t8 = pnx_gcall(0x100fc3c0u, 0x0u, 0u, 0u, 0u, 3u, 0x1bu, 0u, 0u);
+    pnx_esp = pnx_sp0_src - 0x8u;
+    t8 = pnx_gcall_at(pnx_esp, 0x100fc3c0u, 0x0u, 0u, 0u, 0u, 3u, 0x1bu, 0u, 0u);
     t9 = (*out_ecx);
     t10 = (*out_edx);
     if (t8 == 0u) goto L_100b9207;
@@ -81,8 +80,8 @@ L_100b91ca: ;
     edx = t10;
     xi_st16(XI_PTR(unsigned char *, eax) + (4), (uint16_t)(0u));
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t11 = pnx_gcall(0x100fc4d0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(eax), 0x1cu, 0u);
+    pnx_esp = pnx_sp0_src - 0x8u;
+    t11 = pnx_gcall_at(pnx_esp, 0x100fc4d0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(eax), 0x1cu, 0u);
     XI_GLOBAL(uint8_t, 0x1048557au) = (uint8_t)(1u);
 ;
     xi_st16(self + (598), (uint16_t)((uint16_t)(xi_ld16(self + (598)) + 2u)));

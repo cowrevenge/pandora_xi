@@ -5,8 +5,9 @@
 #include "fn_103121bf_103121bf.h"
 #include "sqIOSwapBytes_10292150.h"
 
-void sqop_read_u32(uint32_t param_1, uint32_t param_2, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void sqop_read_u32(uint32_t param_1, uint32_t param_2, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -15,10 +16,10 @@ void sqop_read_u32(uint32_t param_1, uint32_t param_2, uint32_t in_esi, uint32_t
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
     int iVar2;
-    iVar1 = (fn_103121bf(in_esi, 1u, 4u, (*out_eax), param_2, 0u, (*out_ecx), 0u, (*out_edx), 0u, &pnx_callee_eax), 0u);
+    iVar1 = (fn_103121bf(in_esi, 1u, 4u, (*out_eax), 0u, 0u, in_esi, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       iVar2 = (SqScriptRead_ReturnZero(&pnx_callee_eax), 0u);
       if (iVar2 != 0) {
-        (sqIOSwapBytes(XI_CAST(unsigned char *, (*out_ecx)), in_esi, 4u, 1u, (*out_edx), (*out_edx), in_esi, 1u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        (sqIOSwapBytes(XI_CAST(unsigned char *, (*out_ecx)), in_esi, 4u, 1u, (pnx_esp - 0x10u), in_esi, 1u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       }
       *out_eax = (uint32_t)((iVar1 != 4) + -1); return;
 /* COW_LIFTED END */

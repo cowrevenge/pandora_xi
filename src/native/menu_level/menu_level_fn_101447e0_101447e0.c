@@ -3,8 +3,9 @@
 #include "menu_level_fn_101447e0_101447e0.h"
 #include "CTkMenuCtrlData_GetWindowLocate_10118f70.h"
 
-uint32_t menu_level_fn_101447e0(struct menu_level *self, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t *out_eax, uint32_t *out_ecx)
+uint32_t menu_level_fn_101447e0(struct menu_level *self, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
@@ -25,7 +26,7 @@ const uint32_t b = (self->field_0x10);
         *out_eax = arg;
         *out_ecx = this;
 
-        (CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, this), arg, 0u, 0u, 0u, arg, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        (CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, this), arg, 0u, (pnx_esp - 0x8u), arg, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, &pnx_callee_edx), 0u);
 
         /* eax and edx are whatever the callee left in them. */
         return (*out_eax);

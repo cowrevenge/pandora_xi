@@ -2,11 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "png_bit_math_routine_10253e10.h"
 
-void png_bit_math_routine(uint32_t arg3, uint32_t arg_0x8, uint32_t *out_edx)
+void png_bit_math_routine(uint32_t arg3, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
@@ -41,7 +39,7 @@ uint32_t eax;
     if (ecx > arg3)
     {
 L_10253e47: ;
-        xi_st8(XI_PTRP(unsigned char *, pnx_sp0) + (8), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, ecx) + (-1))));
+        xi_st8(XI_PTR(unsigned char *, pnx_sp0_src) + (8), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, ecx) + (-1))));
         t4 = (uint8_t)arg_0x8;
         xi_st8(XI_PTR(unsigned char *, esi) + (-1), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, 0x1033ce44u + (t4 & 0xfu)))));
         t5 = xi_ld8(XI_PTR(unsigned char *, 0x1033ce44u + (t4 >> 4u)));

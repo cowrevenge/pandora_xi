@@ -3,11 +3,10 @@
 #include "CTkPersonaCombine_OnDrawPrimitive_10146240.h"
 #include "mojishadow_10129f00.h"
 
-void CTkPersonaCombine_OnDrawPrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void CTkPersonaCombine_OnDrawPrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[80];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 40;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x8u;
 unsigned af;
     unsigned cf;
     uint32_t eax;
@@ -55,8 +54,8 @@ E_10146258:
         t1 = xi_ld32(self + (280));
         t2 = xi_ld32(self + (276));
         *out_ecx = t2;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        (mojishadow(t2, t1, (uint32_t)(uintptr_t)(self + 0x94u), eax, 0x80808080u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+        (mojishadow(t2, t1, (uint32_t)(uintptr_t)(self + 0x94u), eax, 0x80808080u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t3 = (*out_ecx);
         ecx = t3;
     }
@@ -83,8 +82,8 @@ E_10146289:
         t5 = xi_ld32(self + (316));
         *out_eax = t5;
         *out_edx = t4;
-        xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t6 = (uint32_t)(uintptr_t)((mojishadow(t5, t4, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x11cu), eax, 0x80808080u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+    t6 = (uint32_t)(uintptr_t)((mojishadow(t5, t4, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x11cu), eax, 0x80808080u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
         t7 = (*out_edx);
         eax = t6;
         edx = t7;

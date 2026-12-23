@@ -4,11 +4,10 @@
 #include "YkWndPartyLeader1_fn_100e8b80_100e8b80.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
-void AbilitySortMenuSubJ_OnDrawCalc(unsigned char *self, uint32_t in_edx, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+void AbilitySortMenuSubJ_OnDrawCalc(unsigned char *self, uint32_t in_edx, uint32_t in_fswx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 double d3;
     double d4;
     double d5;
@@ -24,8 +23,8 @@ double d3;
     uint32_t t9;
     double x0;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = (uint32_t)(uintptr_t)(YkWndPartyLeader1_fn_100e8b80((uint32_t)(uintptr_t)(self), edx, 0u, (uint32_t *)(uintptr_t)(out_edx)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t1 = (uint32_t)(uintptr_t)(YkWndPartyLeader1_fn_100e8b80((uint32_t)(uintptr_t)(self), 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
     t2 = (*out_edx);
     if (t1 == 0u)
     {
@@ -73,7 +72,7 @@ L_101396dd: ;
         *out_edx = edx;
         d5 = xi_fr(pnx_fcw, (double)xi_ldf32(self + (36)) * (double)(XI_GLOBAL(float, 0x1032a34cu)));
         xi_fpush(pnx_st, pnx_top, d5);
-        xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+        pnx_esp = pnx_sp0_src - 0x8u;
         t6 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
         t7 = (*out_edx);
         if ((int16_t)t6 <= 255)

@@ -3,9 +3,11 @@
 #include "gcPolMessagePause_100f7720.h"
 #include "FFPMsg_Ctrl_DoPause_100f1e70.h"
 
-void gcPolMessagePause(uint32_t in_ecx, uint32_t in_edi, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void gcPolMessagePause(uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -14,7 +16,7 @@ void gcPolMessagePause(uint32_t in_ecx, uint32_t in_edi, uint32_t in_esi, uint32
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if ((XI_GLOBAL(uint32_t, 0x104df908u)) != 0) {
-        FFPMsg_Ctrl_DoPause(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), in_ecx, in_edi, (*out_edx), in_esi, in_edi, (*out_edx), in_esi, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+        FFPMsg_Ctrl_DoPause(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), in_edi, (*out_edx), in_esi, in_edi, in_esi, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
       }
       *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;
 /* COW_LIFTED END */

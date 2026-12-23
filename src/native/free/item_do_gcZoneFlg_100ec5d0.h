@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void item_do_gcZoneFlg(uint32_t param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx);
+void item_do_gcZoneFlg(uint32_t param_1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx);

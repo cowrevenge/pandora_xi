@@ -3,8 +3,9 @@
 #include "KaListBox_ctor_wrapper_1022db80.h"
 #include "KaListBox_ctor_102217c0.h"
 
-void KaListBox_ctor_wrapper(uint32_t param_1, uint32_t *out_eax, uint32_t *out_edx)
+void KaListBox_ctor_wrapper(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -12,7 +13,7 @@ void KaListBox_ctor_wrapper(uint32_t param_1, uint32_t *out_eax, uint32_t *out_e
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (KaListBox_ctor(param_1, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    (KaListBox_ctor(param_1, 0u, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (112), (uint32_t)(0));
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x1033c5c0u));
       *out_eax = (uint32_t)(param_1); return;

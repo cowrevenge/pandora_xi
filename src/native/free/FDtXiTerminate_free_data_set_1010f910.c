@@ -6,11 +6,10 @@
 #include "FDtHistPathIter_wraps_free_a_10110000.h"
 #include "operator_delete_10311bf0.h"
 
-void FDtXiTerminate_free_data_set(uint32_t pnx_entry, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void FDtXiTerminate_free_data_set(uint32_t pnx_entry, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[88];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 48;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x10u;
 uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
@@ -133,7 +132,7 @@ E_1010f94f:
 E_1010f95f:
             *out_eax = eax;
             *out_edx = edx;
-            xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
             t3 = (FDtDataSet_empty_a(), 0u);
             t4 = (*out_edx);
             *out_ecx = edi;
@@ -161,8 +160,8 @@ E_1010f984:
             *out_edi = edi;
             *out_ebp = ebp;
             *out_eax = eax;
-            xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-            t11 = FDtHistPathIter_wraps_free(XI_CAST(unsigned char *, ecx), 1u, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
+            t11 = FDtHistPathIter_wraps_free(XI_CAST(unsigned char *, ecx), 1u, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
             t12 = (*out_ecx);
             t13 = (*out_edx);
             eax = t11;
@@ -172,8 +171,8 @@ E_1010f984:
 E_1010f98b:
         *out_eax = eax;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        t14 = pnx_gcall(0x101086b0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
+        pnx_esp = pnx_sp0_src - 0x10u;
+        t14 = pnx_gcall_at(pnx_esp, 0x101086b0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
         t15 = (*out_edx);
         if (ebx != 0u)
         {
@@ -204,7 +203,7 @@ E_1010f99b:
         edi = ebp + 8u;
 E_1010f9b6:
         *out_eax = eax;
-        xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
+        pnx_esp = pnx_sp0_src - 0xcu;
         t16 = operator_delete(eax, (*out_eax));
         t17 = (*out_ecx);
         t18 = (*out_edx);
@@ -222,13 +221,13 @@ E_1010f9cc:
         *out_edi = edi;
         *out_ebp = ebp;
         *out_eax = eax;
-        xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-        t19 = (FDtHistPathIter_wraps_free_a(XI_CAST(unsigned char *, esi), edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        pnx_esp = pnx_sp0_src - 0xcu;
+        t19 = (FDtHistPathIter_wraps_free_a(XI_CAST(unsigned char *, esi), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t20 = (*out_ecx);
         t21 = (*out_edx);
         *out_ecx = t20;
         *out_edx = t21;
-        pnx_gcall(0x101086b0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
+        pnx_gcall_at(pnx_esp, 0x101086b0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
         t22 = (*out_ecx);
         t23 = (*out_edx);
         ecx = t22;
@@ -244,7 +243,7 @@ E_1010f9dc:
         eax = xi_ld32(XI_PTR(unsigned char *, edi) + (0));
 E_1010f9e2:
         *out_eax = eax;
-        xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
+        pnx_esp = pnx_sp0_src - 0xcu;
         t24 = operator_delete(eax, (*out_eax));
         t25 = (*out_ecx);
         t26 = (*out_edx);
@@ -262,13 +261,13 @@ E_1010f9f8:
         *out_edi = edi;
         *out_ebp = ebp;
         *out_eax = eax;
-        xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-        t27 = (FDtHistPathIter_wraps_free_a(XI_CAST(unsigned char *, edi), edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        pnx_esp = pnx_sp0_src - 0xcu;
+        t27 = (FDtHistPathIter_wraps_free_a(XI_CAST(unsigned char *, edi), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t28 = (*out_ecx);
         t29 = (*out_edx);
         *out_ecx = t28;
         *out_edx = t29;
-        t30 = pnx_gcall(0x101086b0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(edi));
+        t30 = pnx_gcall_at(pnx_esp, 0x101086b0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(edi));
         t31 = (*out_ecx);
         t32 = (*out_edx);
         eax = t30;
@@ -276,7 +275,7 @@ E_1010f9f8:
         edx = t32;
     }
 E_1010fa08:
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
+    pnx_esp = pnx_sp0_src - 0xcu;
     operator_delete(ebp, (*out_eax));
     XI_GLOBAL(uint32_t, 0x104e1708u) = (uint32_t)(0u);
 ;

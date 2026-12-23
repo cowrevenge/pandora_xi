@@ -3,12 +3,11 @@
 #include "YmTask_fn_100a28e0_100a28e0.h"
 #include "YmTask_fn_100a2b70_100a2b70.h"
 
-void YmTask_fn_100a28e0(struct YmTask *self, uint32_t in_df, uint32_t in_ebx, uint32_t in_edx, uint32_t *out_ebx, uint32_t *out_edx)
+void YmTask_fn_100a28e0(struct YmTask *self, uint32_t in_df, uint32_t in_ebx, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ebx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
@@ -62,7 +61,7 @@ uint32_t eax;
     self->field_0x5b = (uint8_t)((uint8_t)t1);
 ;
     *out_ebx = 0u;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t2 = (YmTask_fn_100a2b70(XI_PTRP(uint32_t *, self), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)(self) + 0x70u), 0u, &pnx_callee_eax), 0u);
     t3 = ((uint32_t)(uintptr_t)self->field_0x6c);
     self->field_0x38 = (uint32_t)(0u);
@@ -105,7 +104,7 @@ L_100a2958: ;
     }
     t6 = (self->field_0x64);
     *out_ebx = 0u;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+    pnx_esp = pnx_sp0_src - 0x10u;
     t7 = (YmTask_fn_100a2b70(XI_PTRP(uint32_t *, self), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)(self) + 0x70u), t6, &pnx_callee_eax), 0u);
     t8 = ((uint32_t)(uintptr_t)self->field_0x6c);
     self->field_0x34 = (void *)(uintptr_t)(0u);

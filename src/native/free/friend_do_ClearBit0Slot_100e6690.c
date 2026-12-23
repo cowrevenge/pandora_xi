@@ -5,11 +5,10 @@
 #include "friend_do_ClearBit0Slot_inner_step_a_100e6350.h"
 #include "gcFriendChrUpdateTimingNextSet_100e67c0.h"
 
-void friend_do_ClearBit0Slot(unsigned char *self, uint32_t arg2, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void friend_do_ClearBit0Slot(unsigned char *self, uint32_t arg2, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -46,7 +45,7 @@ L_100e66ac: ;
         t1 = (eax & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, eax + ecx * 2u + 0x148u));
         *out_ecx = ecx;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         NetCellFont_ClearBit0Slot((uint32_t)(uint16_t)(t1));
         t2 = (*out_ecx);
         t3 = (*out_edx);
@@ -63,7 +62,7 @@ L_100e66ac: ;
     edx = (edx & 0xffffff00u) | (uint8_t)((uint8_t)edx + 1u);
 L_100e66dc: ;
     xi_st8(XI_PTR(unsigned char *, eax) + (308), (uint8_t)(0u));
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (0)));
+    pnx_esp = pnx_sp0_src - 0xcu;
     *out_edx = edx;
     gcFriendChrUpdateTimingNextSet(); return;
 L_100e66eb: ;
@@ -100,12 +99,12 @@ L_100e671e: ;
     *out_eax = t5;
     *out_edx = (XI_GLOBAL(uint32_t, 0x104df770u));
     t6 = (XI_GLOBAL(uint32_t, 0x104df770u));
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t7 = pnx_gcall(0x100e6760u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(t5), (uint32_t)(uintptr_t)(t4), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
+    pnx_esp = pnx_sp0_src - 0x0u;
+    t7 = pnx_gcall_at(pnx_esp, 0x100e6760u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(t5), (uint32_t)(uintptr_t)(t4), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
     t8 = (*out_edx);
     t9 = (t8 & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, eax * 2u + (XI_GLOBAL(uint32_t, 0x104df770u)) + 0x148u));
     *out_edx = t9;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-20)));
+    pnx_esp = pnx_sp0_src - 0x4u;
     t10 = friend_do_ClearBit0Slot_inner_step_a(t9);
     t11 = (*out_edx);
     eax = t10;

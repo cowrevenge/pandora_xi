@@ -7,7 +7,7 @@ uint32_t CD3DXBlt_BltTriangle2D_eh_unwind_1(uint32_t *ebp, uint32_t eax, uint32_
 {
     uint32_t param = 0u;
 param = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(ebp) + 60u))));
-    operator_delete(param, 0u);
+    operator_delete(param, in_eax);
     /* eax and edx are whatever the callee left in in_eax / (*out_edx) */
     return in_eax;
     return 0u;

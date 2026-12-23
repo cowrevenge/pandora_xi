@@ -7,7 +7,7 @@ uint32_t CD3DXCodec_Create_eh_unwind_0(uint32_t *ebp, uint32_t eax, uint32_t ecx
 {
     uint32_t param = 0u;
 param = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(ebp) + 8u))));
-    operator_delete(param, 0u);
+    operator_delete(param, in_eax);
     /* pop ecx restores ecx to the return address (0x10328335), but ecx is not compared. */
     *out_edx = (*out_edx); /* edx unchanged by this function's instructions */
     return in_eax;   /* eax unchanged by this function's instructions */

@@ -3,16 +3,15 @@
 #include "sqsnSceneLayerSnapShotComposite_102902e0.h"
 #include "SqgxTextureImage_CompositeBlendPasses_102813d0.h"
 
-void sqsnSceneLayerSnapShotComposite(uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+void sqsnSceneLayerSnapShotComposite(uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[344];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 304;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x110u;
 double d1;
     double d2;
     uint32_t eax;
@@ -56,10 +55,10 @@ double d1;
     ecx = arg2 * 0x2cu + xi_ld32(XI_PTR(unsigned char *, arg1) + (72));
     x0 = (double)xi_ldf32(XI_PTR(unsigned char *, arg2 * 0x2cu + xi_ld32(XI_PTR(unsigned char *, arg1) + (72))));
 L_10290408: ;
-    d1 = xi_fr(pnx_fcw, x0 * (double)xi_ldf32(XI_PTR(unsigned char *, eax + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-256)))));
-    xi_stf32(XI_PTR(unsigned char *, eax + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))), (float)((float)d1));
-    d2 = xi_fr(pnx_fcw, x0 * (double)xi_ldf32(XI_PTR(unsigned char *, eax + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-252)))));
-    xi_stf32(XI_PTR(unsigned char *, eax + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-124))), (float)((float)d2));
+    d1 = xi_fr(pnx_fcw, x0 * (double)xi_ldf32(XI_PTR(unsigned char *, eax + (uint32_t)(pnx_sp0_src + (uint32_t)(-256)))));
+    xi_stf32(XI_PTR(unsigned char *, eax + (uint32_t)(pnx_sp0_src + (uint32_t)(-128))), (float)((float)d1));
+    d2 = xi_fr(pnx_fcw, x0 * (double)xi_ldf32(XI_PTR(unsigned char *, eax + (uint32_t)(pnx_sp0_src + (uint32_t)(-252)))));
+    xi_stf32(XI_PTR(unsigned char *, eax + (uint32_t)(pnx_sp0_src + (uint32_t)(-124))), (float)((float)d2));
     if ((int32_t)(eax + 8u) < 128)
     {
         eax = eax + 8u;
@@ -68,11 +67,11 @@ L_10290408: ;
     eax = eax + 8u;
     t3 = xi_ld32(XI_PTR(unsigned char *, ecx) + (16));
     xi_st32(pnx_sp0 + (-260), (uint32_t)(t3));
-    xi_st32(pnx_sp0 + (-264), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))));
+    xi_st32(pnx_sp0 + (-264), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-128))));
     xi_st32(pnx_sp0 + (-268), (uint32_t)(t3));
     xi_stf32(pnx_sp0 + (-268), (float)((float)(double)(float)(double)(int32_t)t3));
     xi_st32(pnx_sp0 + (-272), (uint32_t)(t3));
-    xi_st32(pnx_sp0 + (-276), xi_ld32(pnx_sp0 + (-264)));
-    (SqgxTextureImage_CompositeBlendPasses(0u, XI_CAST(unsigned char *, t3), cow_f2bits((double)(float)(double)(int32_t)t3), in_edx, in_esi, in_edi, in_esi, t3, cow_f2bits((double)(float)(double)(int32_t)t3), pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x114u);
+    (SqgxTextureImage_CompositeBlendPasses(0u, XI_CAST(unsigned char *, t3), cow_f2bits((double)(float)(double)(int32_t)t3), in_edx, in_esi, in_edi, in_esi, (pnx_esp - 0xcu), t3, cow_f2bits((double)(float)(double)(int32_t)t3), pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     return;
 }

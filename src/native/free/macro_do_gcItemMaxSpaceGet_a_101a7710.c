@@ -3,11 +3,10 @@
 #include "macro_do_gcItemMaxSpaceGet_a_101a7710.h"
 #include "gcItemMaxSpaceGet_100eb940.h"
 
-uint32_t macro_do_gcItemMaxSpaceGet_a(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edi, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t macro_do_gcItemMaxSpaceGet_a(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edi, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[80];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 40;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x8u;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -32,8 +31,8 @@ E_101a7710:
     *out_ecx = arg1;
     *out_edx = (XI_GLOBAL(uint32_t, 0x104dfd98u));
     t1 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t2 = gcItemMaxSpaceGet(arg1, (uint32_t *)(uintptr_t)(out_ecx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+    t2 = gcItemMaxSpaceGet(arg1, arg1, (uint32_t *)(uintptr_t)(out_ecx));
     t3 = (*out_ecx);
     t4 = (*out_edx);
     if ((uint8_t)t2 <= 1u)

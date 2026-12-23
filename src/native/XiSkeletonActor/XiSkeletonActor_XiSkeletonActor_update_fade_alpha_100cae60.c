@@ -6,11 +6,10 @@
 #include "XiSkeletonActor_XiSkeletonActor_is_in_cutscene_state_100cf180.h"
 #include "XiSkeletonActor_XiSkeletonActor_store_members_a_100cf1d0.h"
 
-void XiSkeletonActor_XiSkeletonActor_update_fade_alpha(uint32_t pnx_entry, struct XiSkeletonActor *self, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_esi, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void XiSkeletonActor_XiSkeletonActor_update_fade_alpha(uint32_t pnx_entry, struct XiSkeletonActor *self, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[76];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 36;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
 double d10;
     double d11;
     double d6;
@@ -90,7 +89,7 @@ E_100caeb3:
     t3 = xi_ld32(XI_PTR(unsigned char *, 0x10330ef8u + eax * 8u));
     *out_eax = t3;
     *out_edx = t2;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t4 = (XiSkeletonActor_XiSkeletonActor_store_members_a(XI_CAST(uint32_t *, esi), esi, t3, t2), 0u);
     t5 = (*out_edx);
     eax = t4;
@@ -104,7 +103,7 @@ E_100caee0:
     t7 = xi_ld32(XI_PTR(unsigned char *, esi) + (2080));
     arg_0x4 = (uint32_t)(t7);
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t8 = CTkInputCtrl_fn_10014cf0(eax, 0u, pnx_st, pnx_top, 0u);
     t9 = (*out_edx);
     d10 = xi_fpop(pnx_st, pnx_top);
@@ -123,8 +122,8 @@ E_100caf0f:
     if (eax != 1u) goto L_100caf26;
     eax = eax - 1u;
 E_100caf12:
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    (XiSkeletonActor_XiSkeletonActor_forward(XI_CAST(struct XiSkeletonActor *, esi), esi, edx, esi), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
+    (XiSkeletonActor_XiSkeletonActor_forward(XI_CAST(struct XiSkeletonActor *, esi), esi, edx, (pnx_esp - 0x8u), esi), 0u);
     *out_esi = in_esi;
     return;
 L_100cae92: ;
@@ -149,8 +148,8 @@ E_100caeae:
     goto L_100caeb3;
 L_100caf1e: ;
 E_100caf1e:
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    XiSkeletonActor_XiSkeletonActor_is_in_cutscene_state(XI_CAST(struct XiSkeletonActor *, esi), eax, (*out_edx), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
+    XiSkeletonActor_XiSkeletonActor_is_in_cutscene_state(XI_CAST(struct XiSkeletonActor *, esi), eax, (*out_edx), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
 L_100caf26: ;
 E_100caf26:
     *out_esi = in_esi;

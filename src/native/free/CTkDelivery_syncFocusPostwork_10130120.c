@@ -3,8 +3,9 @@
 #include "CTkDelivery_syncFocusPostwork_10130120.h"
 #include "SendReqPost_work_100f7b70.h"
 
-void CTkDelivery_syncFocusPostwork(uint32_t param_1, uint32_t in_eax, uint32_t *out_edx)
+void CTkDelivery_syncFocusPostwork(uint32_t param_1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -14,7 +15,7 @@ void CTkDelivery_syncFocusPostwork(uint32_t param_1, uint32_t in_eax, uint32_t *
     int iVar1;
     iVar1 = xi_ld32(XI_PTR(unsigned char *, param_1) + (444));
       if ((-1 < iVar1) && (iVar1 < 8)) {
-        (SendReqPost_work(2u, in_eax, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        (SendReqPost_work(2u, in_eax, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       }
       xi_st32(XI_PTR(unsigned char *, param_1) + (444), (uint32_t)(0xffffffff));
       return;

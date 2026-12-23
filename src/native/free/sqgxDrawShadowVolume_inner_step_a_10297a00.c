@@ -3,13 +3,12 @@
 #include "sqgxDrawShadowVolume_inner_step_a_10297a00.h"
 #include "sqgxDrawShadowVolume_do_sq_vec3_copy_10297550.h"
 
-void sqgxDrawShadowVolume_inner_step_a(uint32_t pnx_entry, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg8, uint32_t arg9, uint32_t arg10, uint32_t arg11, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void sqgxDrawShadowVolume_inner_step_a(uint32_t pnx_entry, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg8, uint32_t arg9, uint32_t arg10, uint32_t arg11, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
-    unsigned char pnx_frame[152];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 112;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x50u;
 uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
@@ -113,7 +112,7 @@ E_10297a99:
         xi_st32(pnx_sp0 + (-36), (uint32_t)(edx));
         t2 = xi_ld32(XI_PTR(unsigned char *, esi) + (-4));
         xi_st32(pnx_sp0 + (-24), (uint32_t)(t2));
-        xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-20), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0))));
+        xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-20), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0))));
         xi_st32(pnx_sp0 + (-32), (uint32_t)(ecx));
         ebx = xi_ld32(XI_PTR(unsigned char *, esi) + (4));
 L_10297ad3: ;
@@ -122,13 +121,13 @@ E_10297ad3:
         xi_st32(pnx_sp0 + (-56), (uint32_t)(arg10));
         xi_st32(pnx_sp0 + (-60), (uint32_t)(arg9));
         xi_st32(pnx_sp0 + (-64), (uint32_t)(arg8));
-        xi_st32(pnx_sp0 + (-68), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-36))));
+        xi_st32(pnx_sp0 + (-68), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-36))));
         xi_st32(pnx_sp0 + (-72), (uint32_t)(eax));
         xi_st32(pnx_sp0 + (-16), (uint32_t)(ebx));
-        xi_st32(pnx_sp0 + (-76), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24))));
+        xi_st32(pnx_sp0 + (-76), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-24))));
         xi_st32(pnx_sp0 + (-80), (uint32_t)(arg4));
-        xi_st32(pnx_sp0 + (-84), xi_ld32(pnx_sp0 + (-52)));
-        (sqgxDrawShadowVolume_do_sq_vec3_copy(arg4, (uint32_t)(uintptr_t)(pnx_sp0 + (-24)), eax, (uint32_t)(uintptr_t)(pnx_sp0 + (-36)), arg8, arg9, arg10, edi, esi, arg9, arg10, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x34u);
+        (sqgxDrawShadowVolume_do_sq_vec3_copy(arg4, (uint32_t)(pnx_sp0_src + (uint32_t)(-24)), eax, (uint32_t)(pnx_sp0_src + (uint32_t)(-36)), arg8, arg9, arg10, edi, esi, (pnx_esp - 0x20u), arg9, arg10, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
 L_10297b06: ;
 E_10297b06:
         t4 = arg_0x4 - 1u;
@@ -159,7 +158,7 @@ E_10297abb:
     xi_st32(pnx_sp0 + (-36), (uint32_t)(ecx));
     t3 = xi_ld32(XI_PTR(unsigned char *, esi) + (4));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(t3));
-    xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-20), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0))));
+    xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-20), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0))));
     xi_st32(pnx_sp0 + (-32), (uint32_t)(edx));
     ebx = xi_ld32(XI_PTR(unsigned char *, esi) + (-4));
     goto L_10297ad3;

@@ -2,11 +2,10 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcPolAttachedHandleGet2_100effa0.h"
 
-uint32_t gcPolAttachedHandleGet2(uint32_t pnx_entry, uint32_t arg1, uint32_t in_cf, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t gcPolAttachedHandleGet2(uint32_t pnx_entry, uint32_t arg1, uint32_t in_cf, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[184];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 144;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x70u;
 unsigned cf;
     uint32_t eax;
     uint32_t ecx;
@@ -33,12 +32,12 @@ unsigned cf;
 E_100effa0:
     t1 = (XI_GLOBAL(uint32_t, 0x104df770u));
     xi_st32(XI_PTR(unsigned char *, t1) + (79532), (uint32_t)(0u));
-    xi_st32(pnx_sp0 + (-108), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-104))));
+    xi_st32(pnx_sp0 + (-108), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-104))));
     xi_st32(pnx_sp0 + (-112), (uint32_t)(arg1));
     *out_eax = t1;
     *out_edx = arg1;
-    xi_st32(pnx_sp0 + (-116), xi_ld32(pnx_sp0 + (-104)));
-    t2 = pnx_gcall(0x1030ffe1u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-104))));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x68u);
+    t2 = pnx_gcall_at(pnx_esp, 0x1030ffe1u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-104))));
     t3 = (*out_edx);
     if ((int32_t)t2 < 0)
     {

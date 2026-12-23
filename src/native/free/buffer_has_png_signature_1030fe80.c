@@ -2,11 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "buffer_has_png_signature_1030fe80.h"
 
-void buffer_has_png_signature(unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t arg_0x8, uint32_t arg_0xa)
+void buffer_has_png_signature(unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t arg_0xa)
 {
-    unsigned char pnx_frame[92];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 52;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
@@ -29,12 +27,12 @@ uint32_t eax;
             xi_st32(pnx_sp0 + (-12), (uint32_t)(in_ebx));
             xi_st32(pnx_sp0 + (-16), (uint32_t)(in_ebp));
             xi_st32(pnx_sp0 + (-20), (uint32_t)(in_edi));
-            eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (8));
-            ebx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (8));
+            eax = (uint32_t)(pnx_sp0_src + (uint32_t)(8));
+            ebx = (uint32_t)(pnx_sp0_src + (uint32_t)(8));
             ebp = 4u;
-            esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4));
+            esi = (uint32_t)(pnx_sp0_src + (uint32_t)(-4));
 L_1030feb7: ;
-            t1 = xi_ld8(XI_PTR(unsigned char *, arg1 + eax - (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))));
+            t1 = xi_ld8(XI_PTR(unsigned char *, arg1 + eax - (uint32_t)(pnx_sp0_src + (uint32_t)(-8))));
             t2 = xi_ld8(XI_PTR(unsigned char *, esi) + (0));
             xi_st8(XI_PTR(unsigned char *, eax) + (0), (uint8_t)((uint8_t)(t1 - t2)));
             if (ebp != 1u)
@@ -58,7 +56,7 @@ L_1030feb7: ;
                 ecx = (uint32_t)((int32_t)(ecx - 4u) >> 1u);
                 edx = arg1 + 4u;
                 esi = arg_0x8;
-                edi = arg1 - ((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (8)));
+                edi = arg1 - ((uint32_t)(pnx_sp0_src + (uint32_t)(8)));
 L_1030fede: ;
                 t3 = arg_0xa;
                 xi_st16(XI_PTR(unsigned char *, edx) + (0), (uint16_t)((uint16_t)(xi_ld16(XI_PTR(unsigned char *, edx) + (0)) ^ t3)));

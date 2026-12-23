@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void CTkPersonaMainSubD_deleting_dtor_inner_step(unsigned char *self, uint32_t in_edx, uint32_t *out_edx);
+void CTkPersonaMainSubD_deleting_dtor_inner_step(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx);

@@ -8,16 +8,15 @@
 #include "x3d_D3DXInitFastTable_102f40c5.h"
 #include "x86_D3DXInitFastTable_102f478c.h"
 
-uint32_t D3DXCpuOptimizations(uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t arg_0x4, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t D3DXCpuOptimizations(uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[108];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 68;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x24u;
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
@@ -58,16 +57,16 @@ uint32_t eax;
             while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
             *out_ecx = ecx;
             *out_edx = in_edx;
-            xi_st32(pnx_sp0 + (-40), xi_ld32(pnx_sp0 + (-16)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x28u);
             (x86_D3DXInitFastTable(XI_CAST(uint32_t *, 0x103cc410u)), 0u);
             t1 = (*out_ecx);
             t2 = (*out_edx);
             xi_st32(pnx_sp0 + (-24), (uint32_t)(4u));
-            xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4))));
+            xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
             xi_st32(pnx_sp0 + (-32), (uint32_t)(0x10346458u));
             xi_st32(pnx_sp0 + (-36), (uint32_t)(4u));
-            xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-20)));
-            t3 = GetD3DRegValue(t1, XI_CAST(unsigned char *, 4u), 0x10346458u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)), 4u, 0u, t2, esi, esi, &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+            pnx_esp = pnx_sp0_src - 0x10u;
+            t3 = GetD3DRegValue(t1, XI_CAST(unsigned char *, 4u), 0x10346458u, (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 4u, in_ebp, t2, esi, esi, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
             t4 = (*out_ecx);
             t5 = (*out_edx);
             if (t3 != 0u)
@@ -87,8 +86,8 @@ uint32_t eax;
                 xi_st32(pnx_sp0 + (-20), (uint32_t)(7u));
                 *out_ebx = 0x103cc410u;
                 *out_esi = 1u;
-                xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-16)));
-                t6 = D3DXIsProcessorFeaturePresent(0u, 7u, in_df, in_ebp, ebx, edi, edx, esi, in_zf, ebx, edi, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+                pnx_esp = pnx_sp0_src - 0x14u;
+                t6 = D3DXIsProcessorFeaturePresent(0u, 7u, in_df, in_ebp, ebx, edi, edx, esi, in_zf, ebx, edi, esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
                 t7 = (*out_edx);
                 if (t6 == 0u)
                 {
@@ -98,7 +97,7 @@ uint32_t eax;
                 eax = t6;
                 edx = t7;
                 xi_st32(pnx_sp0 + (-20), (uint32_t)(0x103cc410u));
-                xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+                pnx_esp = pnx_sp0_src - 0x10u;
                 (x3d_D3DXInitFastTable(0x103cc410u), 0u);
                 XI_GLOBAL(uint32_t, 0x103ccc54u) = (uint32_t)(1u);
 ;
@@ -126,8 +125,8 @@ L_102e7706: ;
     xi_st32(pnx_sp0 + (-20), (uint32_t)(0xau));
     *out_ebx = 0x103cc410u;
     *out_esi = 1u;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t8 = D3DXIsProcessorFeaturePresent(0u, 0xau, in_df, in_ebp, ebx, edi, edx, esi, in_zf, ebx, edi, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    pnx_esp = pnx_sp0_src - 0x10u;
+    t8 = D3DXIsProcessorFeaturePresent(0u, 0xau, in_df, in_ebp, ebx, edi, edx, esi, in_zf, ebx, edi, esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t9 = (*out_edx);
     if (t8 == 0u)
     {
@@ -137,7 +136,7 @@ L_102e7706: ;
     eax = t8;
     edx = t9;
     xi_st32(pnx_sp0 + (-20), (uint32_t)(0x103cc410u));
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+    pnx_esp = pnx_sp0_src - 0x10u;
     (sse2_D3DXInitFastTable(XI_CAST(uint32_t *, 0x103cc410u)), 0u);
     XI_GLOBAL(uint32_t, 0x103ccc54u) = (uint32_t)(2u);
 ;
@@ -146,14 +145,14 @@ L_102e7724: ;
     xi_st32(pnx_sp0 + (-20), (uint32_t)(6u));
     *out_ebx = 0x103cc410u;
     *out_esi = 1u;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t10 = D3DXIsProcessorFeaturePresent(0u, 6u, in_df, in_ebp, ebx, edi, edx, esi, in_zf, ebx, edi, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    pnx_esp = pnx_sp0_src - 0x10u;
+    t10 = D3DXIsProcessorFeaturePresent(0u, 6u, in_df, in_ebp, ebx, edi, edx, esi, in_zf, ebx, edi, esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t11 = (*out_edx);
     if (t10 == 0u) goto L_102e7741;
     eax = t10;
     edx = t11;
     xi_st32(pnx_sp0 + (-20), (uint32_t)(0x103cc410u));
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+    pnx_esp = pnx_sp0_src - 0x10u;
     (sse_D3DXInitFastTable(XI_CAST(uint32_t *, 0x103cc410u)), 0u);
     XI_GLOBAL(uint32_t, 0x103ccc54u) = (uint32_t)(3u);
 ;

@@ -3,9 +3,11 @@
 #include "TextInputFiles_MoveForward_101b5020.h"
 #include "menu_cnqframe_fn_1011c900_1011c900.h"
 
-void TextInputFiles_MoveForward(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void TextInputFiles_MoveForward(uint32_t param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
@@ -21,7 +23,7 @@ void TextInputFiles_MoveForward(uint32_t param_1, uint32_t in_eax, uint32_t in_e
             return;
           }
           if (1 < iVar3) {
-            cVar2 = (menu_cnqframe_fn_1011c900(iVar1 + param_1, in_eax, in_ecx, in_edx, &pnx_callee_eax), 0u);
+            cVar2 = (menu_cnqframe_fn_1011c900(iVar1 + param_1, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
             if (cVar2 == '\0') {
               xi_st32(XI_PTR(unsigned char *, param_1) + (456), (uint32_t)((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (456)) + 2));
               return;

@@ -5,12 +5,11 @@
 #include "XiZone_FindSubArea_101889c0.h"
 #include "operator_delete_10311bf0.h"
 
-void YmMldRes_Close(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
+void YmMldRes_Close(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
@@ -47,8 +46,8 @@ L_10186de5: ;
             *out_ecx = t1;
             *out_edx = edx;
             t2 = xi_ld32(XI_PTR(unsigned char *, arg1) + (108));
-            xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-            t3 = (XiZone_FindSubArea(t1, eax, ecx, edx, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+            t3 = (XiZone_FindSubArea(t1, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t4 = (*out_ecx);
             t5 = (*out_edx);
             if (t3 == (XI_GLOBAL(uint32_t, 0x1065cb04u)))
@@ -66,13 +65,13 @@ L_10186de5: ;
                 {
                     *out_edi = edi;
                     *out_eax = eax;
-                    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-                    t6 = (XiArea_dtor(XI_CAST(unsigned char *, edi), edx, 0u, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+                    pnx_esp = pnx_sp0_src - 0xcu;
+                    t6 = (XiArea_dtor(XI_CAST(unsigned char *, edi), edx, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
                     t7 = (*out_ecx);
                     t8 = (*out_edx);
                     *out_ecx = t7;
                     *out_edx = t8;
-                    pnx_gcall(0x1002c8b0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(edi));
+                    pnx_gcall_at(pnx_esp, 0x1002c8b0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(edi));
                     t9 = (*out_ecx);
                     t10 = (*out_edx);
                     ecx = t9;
@@ -93,7 +92,7 @@ L_10186de5: ;
         {
             eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (108));
             *out_eax = eax;
-            xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-4)));
+            pnx_esp = pnx_sp0_src - 0xcu;
             t11 = operator_delete(eax, (*out_eax));
             xi_st32(XI_PTR(unsigned char *, arg1) + (108), (uint32_t)(0u));
             xi_st32(XI_PTR(unsigned char *, arg1) + (104), (uint32_t)(0u));

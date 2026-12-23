@@ -4,11 +4,10 @@
 #include "YkMyroom_SetJobChange_1025b5c0.h"
 #include "fn_10312980_10312980.h"
 
-void CTkMenuData_menu_frames(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edi, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
+void CTkMenuData_menu_frames(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -65,7 +64,7 @@ uint32_t eax;
         eax = t5;
         ecx = t6;
         edx = t7;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         t8 = YkMyroom_SetJobChange(eax);
     self = XI_PTR(unsigned char *, (uint32_t)(xi_ld32(XI_PTR(unsigned char *, t8) + (0))));
 ;
@@ -80,7 +79,7 @@ uint32_t eax;
     }
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
+    pnx_esp = pnx_sp0_src - 0x8u;
     t12 = (uint32_t)(uintptr_t)(fn_10312980((uint32_t)(uintptr_t)(self), 0x1036c1d4u, 0xeu, 0u));
     t13 = (*out_ecx);
     t14 = (*out_edx);
@@ -93,7 +92,7 @@ uint32_t eax;
     {
         ecx = t13;
         edx = t14;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         t15 = YkMyroom_SetJobChange(1u);
     self = XI_PTR(unsigned char *, (uint32_t)(xi_ld32(XI_PTR(unsigned char *, t15) + (0))));
 ;
@@ -108,7 +107,7 @@ uint32_t eax;
     }
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
+    pnx_esp = pnx_sp0_src - 0x8u;
     t19 = (uint32_t)(uintptr_t)(fn_10312980((uint32_t)(uintptr_t)(self), 0x1036c1c4u, 0xfu, 0u));
     t20 = (*out_ecx);
     t21 = (*out_edx);
@@ -121,7 +120,7 @@ uint32_t eax;
     {
         ecx = t20;
         edx = t21;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         t22 = YkMyroom_SetJobChange(5u);
     self = XI_PTR(unsigned char *, (uint32_t)(xi_ld32(XI_PTR(unsigned char *, t22) + (0))));
 ;
@@ -136,7 +135,7 @@ uint32_t eax;
     }
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
+    pnx_esp = pnx_sp0_src - 0x8u;
     t26 = (uint32_t)(uintptr_t)(fn_10312980((uint32_t)(uintptr_t)(self), 0x1036c1b0u, 0x10u, 0u));
     t27 = (*out_ecx);
     t28 = (*out_edx);

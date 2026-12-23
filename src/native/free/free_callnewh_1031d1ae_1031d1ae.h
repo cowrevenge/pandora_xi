@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void free_callnewh_1031d1ae(uint32_t param_1, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax);
+void free_callnewh_1031d1ae(uint32_t param_1, uint32_t *out_eax, uint32_t *out_edx);

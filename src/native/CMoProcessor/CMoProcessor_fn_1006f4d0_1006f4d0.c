@@ -3,19 +3,17 @@
 #include "CMoProcessor_fn_1006f4d0_1006f4d0.h"
 #include "pnx_simd.h"
 
-uint32_t CMoProcessor_fn_1006f4d0(uint32_t arg1, uint32_t arg2, uint32_t edi, uint32_t esi, uint32_t in_edi, uint32_t in_esi)
+uint32_t CMoProcessor_fn_1006f4d0(uint32_t arg1, uint32_t arg2, uint32_t edi, uint32_t esi, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src)
 {
     uint64_t pnx_mm[8];
     PnxXmm pnx_xmm[8];
     memset(pnx_mm, 0, sizeof pnx_mm);
     memset(pnx_xmm, 0, sizeof pnx_xmm);
-    unsigned char pnx_frame[80];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 40;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 ;
     xi_st32(pnx_sp0 + (-4), (uint32_t)(in_esi));
     xi_st32(pnx_sp0 + (-8), (uint32_t)(in_edi));
-    { /* movss xmm1, dword ptr [esp + 0x14] */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (12)); pnx_xmm[1] = xmm_q((uint64_t)xi_ld32(XI_PTR(unsigned char *, A) + (0)), 0); }
+    { /* movss xmm1, dword ptr [esp + 0x14] */ uint32_t A = (uint32_t)(pnx_sp0_src + (uint32_t)(12)); pnx_xmm[1] = xmm_q((uint64_t)xi_ld32(XI_PTR(unsigned char *, A) + (0)), 0); }
     { /* shufps xmm1, xmm1, 0 */ pnx_xmm[1] = sse_shufps(pnx_xmm[1], pnx_xmm[1], 0); }
     { /* movups xmm0, xmmword ptr [esi] */ uint32_t A = arg2; pnx_xmm[0] = pnx_ld128(A); }
     { /* mulps xmm0, xmm1 */ pnx_xmm[0] = sse_mulps(pnx_xmm[0], pnx_xmm[1]); }

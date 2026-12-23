@@ -3,8 +3,9 @@
 #include "gcFriendPolDbFormRelease_100e8160.h"
 #include "fn_10312eed_10312eed.h"
 
-void gcFriendPolDbFormRelease(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void gcFriendPolDbFormRelease(uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -13,7 +14,7 @@ void gcFriendPolDbFormRelease(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if ((int32_t)xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (2040)) != 0) {
-        (fn_10312eed(XI_CAST(unsigned char *, (*out_ecx)), in_eax, in_eax, 0u, 0u, (*out_ecx), 0u, (*out_edx), 0u, 0u, (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        (fn_10312eed(XI_CAST(unsigned char *, (*out_ecx)), in_eax, 0u, 0u, 0u, (*out_edx), 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
         xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (2040), (uint32_t)(0));
       }
       xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (1520), (uint32_t)(0));

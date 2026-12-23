@@ -7,11 +7,10 @@
 #include "operator_delete_10311bf0.h"
 #include "send_0x01A_action_wrapper_100780a0.h"
 
-uint32_t cmd_fish_send_action(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t cmd_fish_send_action(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[76];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 36;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -52,7 +51,7 @@ E_1009fb50:
     t1 = menu_fulllog_fn_101cc4f0();
     t2 = (*out_edx);
     *out_edx = t2;
-    t3 = (XiAtelBuff_fn_100956c0(t1, 0xffu, t1, edx, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t3 = (XiAtelBuff_fn_100956c0(t1, XI_CAST(uint32_t *, 0xffu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t4 = (*out_ecx);
     t5 = (*out_edx);
     if ((uint8_t)t3 == 0u)
@@ -71,7 +70,7 @@ E_1009fb69:
     {
         eax = (XI_GLOBAL(uint32_t, 0x10487edcu));
 E_1009fb75:
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
         operator_delete(eax, (*out_eax));
         t6 = (*out_ecx);
         t7 = (*out_edx);
@@ -85,7 +84,7 @@ E_1009fb84:
     {
         eax = (XI_GLOBAL(uint32_t, 0x10487ee0u));
 E_1009fb8d:
-        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
         operator_delete(eax, (*out_eax));
         t8 = (*out_ecx);
         t9 = (*out_edx);
@@ -99,7 +98,7 @@ E_1009fb9c:
     {
         eax = (XI_GLOBAL(uint32_t, 0x10487ee4u));
 E_1009fba5:
-        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
         operator_delete(eax, (*out_eax));
         t10 = (*out_ecx);
         t11 = (*out_edx);
@@ -118,7 +117,7 @@ E_1009fbb4:
         eax = (XI_GLOBAL(uint32_t, 0x10487ee8u));
 E_1009fbbd:
         *out_eax = eax;
-        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
         t12 = operator_delete(eax, (*out_eax));
         t13 = (*out_ecx);
         t14 = (*out_edx);
@@ -130,10 +129,10 @@ E_1009fbbd:
     }
 E_1009fbcc:
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+    pnx_esp = pnx_sp0_src - 0x4u;
     t15 = gcZoneCharID((uint32_t *)(uintptr_t)(out_edx));
     t16 = xi_ld32(XI_PTR(unsigned char *, t15) + (4));
-    t17 = (send_0x01A_action_wrapper(xi_ld32(XI_PTR(unsigned char *, t15) + (0)), t16, 0xeu, 0u, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t17 = (send_0x01A_action_wrapper(xi_ld32(XI_PTR(unsigned char *, t15) + (0)), t16, 0xeu, 0u, 0u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     *out_esi = in_esi;
     return t17;
     return eax;

@@ -3,11 +3,10 @@
 #include "YkWndItemCtrlAuction_fn_101d83b0_101d83b0.h"
 #include "YkWndListItem_Set_101f4b20.h"
 
-uint32_t YkWndItemCtrlAuction_fn_101d83b0(uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t YkWndItemCtrlAuction_fn_101d83b0(uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t edx;
     uint32_t loc_10;
@@ -34,7 +33,7 @@ uint32_t eax;
     }
     t1 = xi_ld32(XI_PTR(unsigned char *, arg2) + (8));
     *out_eax = t1;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t2 = (YkWndListItem_Set(XI_CAST(unsigned char *, arg1), 3u, 9u, t1, 0x80808080u, in_edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t3 = (*out_edx);
     t4 = xi_ld16(XI_PTR(unsigned char *, arg2) + (4));
@@ -45,13 +44,13 @@ uint32_t eax;
     loc_14 = 0x1au;
 L_101d8423: ;
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    pnx_esp = pnx_sp0_src - 0x8u;
     t11 = (YkWndListItem_Set(XI_CAST(unsigned char *, arg1), 1u, loc_14, loc_10, loc_c, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     eax = t11;
 L_101d842c: ;
     t12 = xi_ld16(XI_PTR(unsigned char *, arg2) + (4));
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    pnx_esp = pnx_sp0_src - 0x8u;
     t13 = (YkWndListItem_Set(XI_CAST(unsigned char *, arg1), 0u, 0x15u, t12, 0x80808080u, t12, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t14 = (*out_edx);
     *out_edx = t14;
@@ -59,7 +58,7 @@ L_101d842c: ;
 L_101d83e5: ;
     if (eax != 4u) goto L_101d842c;
     t5 = xi_ld32(XI_PTR(unsigned char *, arg2) + (12));
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    pnx_esp = pnx_sp0_src - 0x8u;
     (YkWndListItem_Set(XI_CAST(unsigned char *, arg1), 3u, 9u, t5, 0x80808080u, t5, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t6 = (*out_edx);
     t7 = xi_ld16(XI_PTR(unsigned char *, arg2) + (4));

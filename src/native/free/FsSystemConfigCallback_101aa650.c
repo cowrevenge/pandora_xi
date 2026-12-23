@@ -14,15 +14,12 @@
 #include "Gfx_SetGammaB_10002cd0.h"
 #include "Gfx_SetGammaG_10002c80.h"
 #include "Gfx_SetGammaR_10002c30.h"
-#include "YmMusicServer_SetBaseVolume_100372a0.h"
 #include "YmSoundElem_SetBaseVolume_10035e80.h"
-#include "music_volume_config_apply_100372e0.h"
 
-uint32_t FsSystemConfigCallback(uint32_t pnx_entry, uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_esi, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t FsSystemConfigCallback(uint32_t pnx_entry, uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[92];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 52;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x14u;
 double d1;
     double d11;
     double d2;
@@ -188,8 +185,8 @@ E_101aa698:
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t51 = (YmSoundElem_SetBaseVolume(XI_CAST(unsigned char *, loc_10), edx, loc_10, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
+    t51 = (YmSoundElem_SetBaseVolume(XI_CAST(unsigned char *, loc_10), edx, (pnx_esp - 0x8u), loc_10, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t52 = (*out_ecx);
     t53 = (*out_edx);
     eax = t51;
@@ -197,8 +194,8 @@ E_101aa698:
     edx = t53;
 E_101aa69d:
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    pnx_gcall(0x10035ec0u, 0x0u, 0u, 0u, 0u, 1u, 0x3f800000u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
+    pnx_gcall_at(pnx_esp, 0x10035ec0u, 0x0u, 0u, 0u, 0u, 1u, 0x3f800000u);
     t54 = (*out_edx);
     edx = t54;
 E_101aa6aa:
@@ -223,8 +220,8 @@ E_101aa6c8:
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t47 = (YmMusicServer_SetBaseVolume(loc_10, edx, loc_10, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
+    t47 = pnx_gcall_at(pnx_esp, 0x100372a0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(loc_10));
     t48 = (*out_ecx);
     t49 = (*out_edx);
     eax = t47;
@@ -232,8 +229,8 @@ E_101aa6c8:
     edx = t49;
 E_101aa6cd:
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    (music_volume_config_apply(0x3f800000u, edx, 0x3f800000u, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
+    pnx_gcall_at(pnx_esp, 0x100372e0u, 0x0u, 0u, 0u, 0u, 1u, 0x3f800000u);
     t50 = (*out_edx);
     edx = t50;
 E_101aa6da:
@@ -244,7 +241,7 @@ L_101aa6e7: ;
 E_101aa6e7:
     t45 = arg_0x8;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
     (AppMainLoop_SetShadowSetting(t45), 0u);
     t46 = (*out_edx);
     edx = t46;
@@ -255,7 +252,7 @@ E_101aa6f1:
 L_101aa6fe: ;
 E_101aa6fe:
     *out_edx = cow_f2bits(loc_4_f);
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
     (FsSystemConfigCallback_set_global_helper(cow_f2bits(loc_4_f)), 0u);
     t44 = (*out_edx);
     edx = t44;
@@ -268,7 +265,7 @@ E_101aa715:
     *out_eax = arg1 - 9u;
     *out_ecx = ecx;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
     t39 = Gfx_IsGammaSupported();
     t40 = (*out_ecx);
     t41 = (*out_edx);
@@ -280,8 +277,8 @@ E_101aa71a:
 E_101aa722:
     d42 = (double)(float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, loc_8_f - (double)(XI_GLOBAL(float, 0x10329a08u))) + (double)(XI_GLOBAL(float, 0x1032a3acu)));
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    (Gfx_SetGammaR(cow_f2bits(d42)), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
+    (Gfx_SetGammaR(cow_f2bits(d42), (pnx_esp - 0x8u)), 0u);
     t43 = (*out_edx);
     edx = t43;
 E_101aa73b:
@@ -293,7 +290,7 @@ E_101aa748:
     *out_eax = arg1 - 9u;
     *out_ecx = ecx;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
     t34 = Gfx_IsGammaSupported();
     t35 = (*out_ecx);
     t36 = (*out_edx);
@@ -305,8 +302,8 @@ E_101aa74d:
 E_101aa755:
     d37 = (double)(float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, loc_8_f - (double)(XI_GLOBAL(float, 0x10329a08u))) + (double)(XI_GLOBAL(float, 0x1032a3acu)));
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    (Gfx_SetGammaG(cow_f2bits(d37)), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
+    (Gfx_SetGammaG(cow_f2bits(d37), (pnx_esp - 0x8u)), 0u);
     t38 = (*out_edx);
     edx = t38;
 E_101aa76e:
@@ -318,7 +315,7 @@ E_101aa77b:
     *out_eax = arg1 - 9u;
     *out_ecx = ecx;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
     t29 = Gfx_IsGammaSupported();
     t30 = (*out_ecx);
     t31 = (*out_edx);
@@ -330,8 +327,8 @@ E_101aa780:
 E_101aa788:
     d32 = (double)(float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, loc_8_f - (double)(XI_GLOBAL(float, 0x10329a08u))) + (double)(XI_GLOBAL(float, 0x1032a3acu)));
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    (Gfx_SetGammaB(cow_f2bits(d32)), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
+    (Gfx_SetGammaB(cow_f2bits(d32), (pnx_esp - 0x8u)), 0u);
     t33 = (*out_edx);
     edx = t33;
 E_101aa7a1:
@@ -343,7 +340,7 @@ E_101aa7ae:
     t26 = 1u - arg_0x8;
     *out_edx = arg_0x8;
     t27 = arg_0x8;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
     (FsSystemConfigCallback_set_global_helper_e(t26), 0u);
     t28 = (*out_edx);
     edx = t28;
@@ -362,7 +359,7 @@ E_101aa800:
         *out_eax = eax;
         *out_ecx = ecx;
         *out_edx = in_edx;
-        xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
+    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
         t15 = (FsSystemConfigCallback_set_global_helper_a(0x3f000000u), 0u);
         t16 = (*out_ecx);
         t17 = (*out_edx);
@@ -379,7 +376,7 @@ E_101aa7ef:
         *out_eax = eax;
         *out_ecx = ecx;
         *out_edx = in_edx;
-        xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
+    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
         t12 = (FsSystemConfigCallback_set_global_helper_a(0x3f800000u), 0u);
         t13 = (*out_ecx);
         t14 = (*out_edx);
@@ -393,7 +390,7 @@ E_101aa80f:
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
+    pnx_esp = pnx_sp0_src - 0x10u;
     t18 = (FsSystemConfigCallback_set_global_helper_b(loc_14), 0u);
     t19 = (*out_ecx);
     t20 = (*out_edx);
@@ -405,7 +402,7 @@ E_101aa814:
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
     t22 = (FsSystemConfigCallback_set_global_helper_c(t21), 0u);
     t23 = (*out_ecx);
     t24 = (*out_edx);
@@ -415,7 +412,7 @@ E_101aa814:
     esi = t21;
 E_101aa821:
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
+    pnx_esp = pnx_sp0_src - 0x10u;
     (FsSystemConfigCallback_set_global_helper_d(esi), 0u);
     t25 = (*out_edx);
     edx = t25;
@@ -427,7 +424,7 @@ L_101aa834: ;
 E_101aa834:
     t9 = 3u - arg_0x8;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
     (FsSystemConfigCallback_set_global_helper_f(t9), 0u);
     t10 = (*out_edx);
     edx = t10;
@@ -439,8 +436,8 @@ L_101aa852: ;
 E_101aa852:
     t7 = arg_0x8;
     *out_edx = t7;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    (Gfx_SetAspectIndex(t7, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
+    (Gfx_SetAspectIndex(t7, eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t8 = (*out_edx);
     edx = t8;
 E_101aa85c:

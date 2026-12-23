@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void FaqWndMainW_close_and_return();
+void FaqWndMainW_close_and_return(uint32_t pnx_sp0_src);

@@ -5,11 +5,10 @@
 #include "FsFileThreadManager_wait_and_get_error_101a1360.h"
 #include "XiErrDispose_100182e0.h"
 
-void FsFileThreadManager_FsFileThreadManager_handleErrors(struct FsFileThreadManager *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx)
+void FsFileThreadManager_FsFileThreadManager_handleErrors(struct FsFileThreadManager *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t edx;
     uint32_t t1;
     uint32_t t10;
@@ -22,21 +21,21 @@ uint32_t edx;
     uint32_t t8;
     uint32_t t9;
     t1 = ((uint32_t)(uintptr_t)self->m_threadSync);
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t2 = FsFileThreadManager_wait_and_get_error(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t1) + (8))), in_edx, in_edx);
-    t3 = machine_edx;
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t2 = FsFileThreadManager_wait_and_get_error(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t1) + (8))), in_edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx));
+    t3 = (*out_edx);
     if ((uint8_t)t2 == 0u) goto L_1019fb05;
     edx = t3;
 L_1019fae2: ;
     t4 = xi_ld32(XI_PTR(unsigned char *, ((uint32_t)(uintptr_t)self->m_threadSync)) + (8));
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t5 = FsFileThreadManager_locked_handle_error(XI_CAST(unsigned char *, t4), edx, edx);
-    t6 = in_ecx;
-    t7 = machine_edx;
-    (XiErrDispose(t5, 0u, 0u, edx), 0u);
+    pnx_esp = pnx_sp0_src - 0x4u;
+    t5 = FsFileThreadManager_locked_handle_error(XI_CAST(unsigned char *, t4), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx));
+    t6 = (*out_ecx);
+    t7 = (*out_edx);
+    (XiErrDispose(t5, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t8 = ((uint32_t)(uintptr_t)self->m_threadSync);
-    t9 = FsFileThreadManager_wait_and_get_error(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t8) + (8))), t8, t8);
-    t10 = machine_edx;
+    t9 = FsFileThreadManager_wait_and_get_error(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t8) + (8))), t8, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx));
+    t10 = (*out_edx);
     if ((uint8_t)t9 != 0u)
     {
         edx = t10;

@@ -6,7 +6,7 @@
 #include "StTrigger_ProcessOpcodesUpToTime_10252ce0.h"
 #include "sqopSystemActivate_102531d0.h"
 
-void StAvatar_update_trigger_items(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void StAvatar_update_trigger_items(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -15,9 +15,8 @@ void StAvatar_update_trigger_items(uint32_t pnx_entry, unsigned char *self, uint
     uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
-    unsigned char pnx_frame[128];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 88;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x38u;
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
@@ -73,12 +72,12 @@ E_1024fef6:
         if ((xi_ld8(XI_PTR(unsigned char *, ebx) + (0)) & 2u) != 0u)
         {
 E_1024fefb:
-            xi_st32(pnx_sp0 + (-32), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4))));
+            xi_st32(pnx_sp0 + (-32), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
             xi_st32(pnx_sp0 + (-36), (uint32_t)(ebx));
             *out_ecx = ecx;
             *out_edx = edx;
-            xi_st32(pnx_sp0 + (-60), xi_ld32(pnx_sp0 + (-28)));
-            t1 = StAvatar_ComputeRatioValue(ebx, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)), (*out_ecx), edi, (*out_edx), esi, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
+            t1 = StAvatar_ComputeRatioValue(ebx, (uint32_t)(pnx_sp0_src + (uint32_t)(4)), edi, esi, (pnx_esp - 0xcu), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
             t2 = (*out_ecx);
             t3 = (*out_edx);
             eax = t1;
@@ -101,30 +100,30 @@ E_1024ff0d:
 E_1024ff18:
                     xi_st32(pnx_sp0 + (-32), (uint32_t)(esi + 0x240u));
                     *out_edx = esi + 0x240u;
-                    xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-20)));
-                    sqopSystemActivate(XI_CAST(unsigned char *, (*out_ecx)), esi + 0x240u, eax, (*out_edx), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+                    pnx_esp = pnx_sp0_src - 0x14u;
+                    sqopSystemActivate(XI_CAST(unsigned char *, (*out_ecx)), esi + 0x240u, eax, (*out_edx), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
                     t4 = (*out_edx);
                     edx = t4;
 E_1024ff24: ;
                 }
 E_1024ff27:
-                xi_st32(pnx_sp0 + (-32), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
+                xi_st32(pnx_sp0 + (-32), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
                 xi_st32(pnx_sp0 + (-36), (uint32_t)(esi));
                 t5 = arg_0x4;
                 xi_st32(XI_PTR(unsigned char *, esi) + (60), (uint32_t)(t5));
-                xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-28)));
-                StAvatar_GetOffset(esi, (uint32_t)(uintptr_t)(pnx_sp0 + (-16)), edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
+                StAvatar_GetOffset(esi, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), edx, (pnx_esp - 0xcu), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
 E_1024ff39:
                 xi_st32(pnx_sp0 + (-40), (uint32_t)(0u));
-                xi_st32(pnx_sp0 + (-44), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
+                xi_st32(pnx_sp0 + (-44), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
                 t6 = arg_0x4;
                 xi_st32(pnx_sp0 + (-48), (uint32_t)(t6));
                 xi_st32(pnx_sp0 + (-52), (uint32_t)(edi != 0u));
                 xi_st32(pnx_sp0 + (-56), (uint32_t)(esi + 0x240u));
                 *out_ecx = edi != 0u;
                 *out_edx = esi + 0x240u;
-                xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-40)));
-                StTrigger_ProcessOpcodesUpToTime(0u, esi + 0x240u, edi != 0u, t6, (uint32_t)(uintptr_t)(pnx_sp0 + (-16)), in_df, in_ebp, ebx, edi, esi, in_of, in_pf, in_sf, in_zf, in_ebp, ebx, edi, esi, esi + 0x240u, edi != 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+                pnx_esp = pnx_sp0_src - 0x28u;
+                StTrigger_ProcessOpcodesUpToTime(0u, esi + 0x240u, edi != 0u, t6, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), in_df, in_ebp, ebx, edi, esi, in_of, in_pf, in_sf, in_zf, in_ebp, ebx, edi, esi, (pnx_esp - 0x14u), esi + 0x240u, edi != 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
                 t7 = (*out_ecx);
                 t8 = (*out_edx);
                 ecx = t7;

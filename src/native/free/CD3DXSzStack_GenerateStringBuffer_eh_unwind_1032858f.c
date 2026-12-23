@@ -6,7 +6,7 @@
 uint32_t CD3DXSzStack_GenerateStringBuffer_eh_unwind(uint32_t in_eax, uint32_t in_ebp)
 {
 uint32_t param = xi_ld32(XI_PTR(unsigned char *, in_ebp) + (-24));
-    operator_delete(param, 0u);
+    operator_delete(param, in_eax);
     return in_eax;
     return 0u;
 }

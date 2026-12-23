@@ -5,8 +5,9 @@
 #include "SqdfShape_in_file_sqdfShape_d_102af000.h"
 #include "sqMemFree_10276110.h"
 
-void SqdfShape_in_file_sqdfShape_c(uint32_t param_1, uint32_t in_eax, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
+void SqdfShape_in_file_sqdfShape_c(uint32_t param_1, uint32_t in_eax, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -16,26 +17,26 @@ void SqdfShape_in_file_sqdfShape_c(uint32_t param_1, uint32_t in_eax, uint32_t i
 
     if (param_1 != 0) {
         if (xi_ld32(XI_PTR(unsigned char *, param_1) + (56)) != 0) {
-          (SqdfShape_in_file_sqdfShape_d(XI_CAST(unsigned char *, (*out_ecx)), (in_esi + 56u), (*out_edx), &pnx_callee_ecx, &pnx_callee_edx), 0u);
+          (SqdfShape_in_file_sqdfShape_d(XI_CAST(unsigned char *, (*out_ecx)), (in_esi + 56u), (*out_edx), (pnx_esp - 0x8u), &pnx_callee_ecx, &pnx_callee_edx), 0u);
         }
         if (xi_ld32(XI_PTR(unsigned char *, param_1) + (20)) != 0) {
-          sqMemFree(xi_ld32(XI_PTR(unsigned char *, param_1) + (20)), 0x103bf324u, 0x118, 0u, in_eax, (*out_ecx), (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+          sqMemFree(xi_ld32(XI_PTR(unsigned char *, param_1) + (20)), 0x103bf324u, 0x118, 0u, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
           xi_st32(XI_PTR(unsigned char *, param_1) + (20), (uint32_t)(0));
         }
         if (xi_ld32(XI_PTR(unsigned char *, param_1) + (24)) != 0) {
-          sqMemFree(xi_ld32(XI_PTR(unsigned char *, param_1) + (24)), 0x103bf324u, 0x119, 0u, in_eax, (*out_ecx), (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+          sqMemFree(xi_ld32(XI_PTR(unsigned char *, param_1) + (24)), 0x103bf324u, 0x119, 0u, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
           xi_st32(XI_PTR(unsigned char *, param_1) + (24), (uint32_t)(0));
         }
         if (xi_ld32(XI_PTR(unsigned char *, param_1) + (28)) != 0) {
-          sqMemFree(xi_ld32(XI_PTR(unsigned char *, param_1) + (28)), 0x103bf324u, 0x11a, 0u, in_eax, (*out_ecx), (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+          sqMemFree(xi_ld32(XI_PTR(unsigned char *, param_1) + (28)), 0x103bf324u, 0x11a, 0u, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
           xi_st32(XI_PTR(unsigned char *, param_1) + (28), (uint32_t)(0));
         }
         if (xi_ld32(XI_PTR(unsigned char *, param_1) + (32)) != 0) {
-          sqMemFree(xi_ld32(XI_PTR(unsigned char *, param_1) + (32)), 0x103bf324u, 0x11b, 0u, in_eax, (*out_ecx), (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+          sqMemFree(xi_ld32(XI_PTR(unsigned char *, param_1) + (32)), 0x103bf324u, 0x11b, 0u, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
           xi_st32(XI_PTR(unsigned char *, param_1) + (32), (uint32_t)(0));
         }
         if (xi_ld32(XI_PTR(unsigned char *, param_1) + (36)) != 0) {
-          sqMemFree(xi_ld32(XI_PTR(unsigned char *, param_1) + (36)), 0x103bf324u, 0x11c, 0u, in_eax, (*out_ecx), (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+          sqMemFree(xi_ld32(XI_PTR(unsigned char *, param_1) + (36)), 0x103bf324u, 0x11c, 0u, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
           xi_st32(XI_PTR(unsigned char *, param_1) + (36), (uint32_t)(0));
         }
         (SqVec_ZeroDwords(XI_CAST(uint32_t *, param_1 + 0x28)), 0u);

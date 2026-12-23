@@ -3,8 +3,9 @@
 #include "XiDoorActor_SetDoorMatrix_100acff0.h"
 #include "XiDoorActor_SetDoorMatrix_shared_step_10171130.h"
 
-uint32_t XiDoorActor_SetDoorMatrix(uint32_t *param_1, uint32_t in_eax, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t XiDoorActor_SetDoorMatrix(uint32_t *param_1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -14,7 +15,7 @@ uint32_t XiDoorActor_SetDoorMatrix(uint32_t *param_1, uint32_t in_eax, uint32_t 
     if ((*(uint32_t *)((char *)(param_1) + 1636u)) == 0) {
         return 0;
       }
-      return (XiDoorActor_SetDoorMatrix_shared_step(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx), in_eax, arg_0x4, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+      return (XiDoorActor_SetDoorMatrix_shared_step(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx), in_eax, arg_0x4, pnx_esp, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
       return 1;
     return 0;   /* fell through: no tail call taken, run the epilogue */
 /* COW_LIFTED END */

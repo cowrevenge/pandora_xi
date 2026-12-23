@@ -3,14 +3,13 @@
 #include "XiFileImpl_XiFileImpl_wait_directory_create_101c1d50.h"
 #include "path_join_slash_101c3e10.h"
 
-uint32_t XiFileImpl_XiFileImpl_wait_directory_create(struct XiFileImpl *self, uint32_t arg1, uint32_t in_df, uint32_t in_edi, uint32_t in_esi)
+uint32_t XiFileImpl_XiFileImpl_wait_directory_create(struct XiFileImpl *self, uint32_t arg1, uint32_t in_df, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[380];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 340;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x134u;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
@@ -21,11 +20,11 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-300), (uint32_t)(in_edi));
     xi_st32(pnx_sp0 + (-292), (uint32_t)(0x10337200u));
     xi_st32(pnx_sp0 + (-288), (uint32_t)(0u));
-    edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-284));
+    edi = (uint32_t)(pnx_sp0_src + (uint32_t)(-284));
     eax = 0u;
     ecx = 0x40u;
     while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)((uint32_t)eax)); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
-    xi_st32(pnx_sp0 + (-304), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-284))));
+    xi_st32(pnx_sp0 + (-304), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-284))));
     xi_st32(pnx_sp0 + (-308), (uint32_t)(arg1));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(0u));
@@ -34,16 +33,16 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-12), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-4), (uint32_t)(0u));
-    xi_st32(pnx_sp0 + (-312), xi_ld32(pnx_sp0 + (-300)));
-    t1 = (path_join_slash((uint32_t)(uintptr_t)(self), arg1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-284)), 0u, (uint32_t)(uintptr_t)(self), 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x138u);
+    t1 = (path_join_slash((uint32_t)(uintptr_t)(self), arg1, (uint32_t)(pnx_sp0_src + (uint32_t)(-284)), 0u, in_esi, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     if ((int32_t)t1 >= 0) goto L_101c1dcc;
     eax = t1;
     return 0xffffffffu;
 L_101c1dcc: ;
-    xi_st32(pnx_sp0 + (-304), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-292))));
+    xi_st32(pnx_sp0 + (-304), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-292))));
     xi_st32(pnx_sp0 + (-288), (uint32_t)(4u));
-    xi_st32(pnx_sp0 + (300), xi_ld32(pnx_sp0 + (-300)));
-    t2 = pnx_gcall(0x1019f960u, 0x2u, 0u, (uint32_t)(uintptr_t)((self->m_threadManager)), 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-292))));
+    pnx_esp = pnx_sp0_src - 0x12cu;
+    t2 = pnx_gcall_at(pnx_esp, 0x1019f960u, 0x2u, 0u, (uint32_t)(uintptr_t)((self->m_threadManager)), 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-292))));
     return t2;
     return eax;
 }

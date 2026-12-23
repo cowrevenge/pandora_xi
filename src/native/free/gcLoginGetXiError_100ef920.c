@@ -3,8 +3,9 @@
 #include "gcLoginGetXiError_100ef920.h"
 #include "gcLoginGetError_100ef8f0.h"
 
-void gcLoginGetXiError(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void gcLoginGetXiError(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_ecx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
@@ -14,7 +15,7 @@ void gcLoginGetXiError(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
         iVar1 = 0x65;
       }
       else {
-        iVar1 = gcLoginGetError(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), &pnx_callee_ecx);
+        iVar1 = gcLoginGetError(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), (pnx_esp - 0x4u), &pnx_callee_ecx);
         if ((iVar1 == 0) && (iVar1 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (79532)), iVar1 == 0)) {
           *out_eax = (uint32_t)(0x71); return;
         }

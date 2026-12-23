@@ -3,17 +3,16 @@
 #include "Acter_CheckIdAgainstBlockBits_100a19b0.h"
 #include "NetCellFont_GetBlock2CFD8_100e47a0.h"
 
-uint32_t Acter_CheckIdAgainstBlockBits(uint32_t arg, uint32_t edx_after_call, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t Acter_CheckIdAgainstBlockBits(uint32_t arg, uint32_t edx_after_call, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[76];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 36;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
 const unsigned char *local = pnx_sp0 - (4);
     /* Original: push ecx; lea eax,[esp]; push eax; call ...
        The local slot initially contains the entry ecx. */
     xi_st32(pnx_sp0 + (-4), (uint32_t)((*out_ecx)));
 
-    const uint32_t callee_eax = pnx_gcall(0x100e47a0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(local)));
+    const uint32_t callee_eax = pnx_gcall_at(pnx_esp, 0x100e47a0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(local)));
 
     /* Preserve the callee's edx for paths that do not modify it. */
 

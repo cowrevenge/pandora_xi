@@ -3,8 +3,9 @@
 #include "MenuPanels_InitAndMarkReady_1021d930.h"
 #include "MenuPanels_do_ConstructWithBase_1021d9b0.h"
 
-void MenuPanels_InitAndMarkReady(uint32_t param_1, uint32_t param_2, uint32_t in_edi, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
+void MenuPanels_InitAndMarkReady(uint32_t param_1, uint32_t param_2, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -15,7 +16,7 @@ void MenuPanels_InitAndMarkReady(uint32_t param_1, uint32_t param_2, uint32_t in
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t uVar1;
-    uVar1 = MenuPanels_do_ConstructWithBase(0u, XI_CAST(unsigned char *, 0u), param_1, param_2, in_edi, (*out_edx), in_esi, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    uVar1 = MenuPanels_do_ConstructWithBase(0u, XI_CAST(unsigned char *, 0u), param_1, param_2, in_edi, (*out_edx), in_esi, in_edi, in_esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
       if ((int)uVar1 < 0) {
         *out_eax = (uint32_t)(uVar1 & 0xffffff00); return;
       }

@@ -17,14 +17,11 @@
 #include "ZoneMap_GetAddrRef18Plus3C_10186fb0.h"
 #include "ZoneMap_GetAddrRef18Plus40_10186fc0.h"
 
-void ZoneMap_ApplyColors(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
+void ZoneMap_ApplyColors(unsigned char *self, uint32_t pnx_sp0_src, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 double d10;
     double d101;
     double d103;
@@ -294,8 +291,8 @@ L_10188208: ;
     xi_st32(self + (176), (uint32_t)(0x3f800000u));
     t42 = arg_0x4;
     xi_stf32(self + (172), (float)((float)(double)(int32_t)t42));
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    (YmCameraManager_fn_100274b0((uint32_t)(uintptr_t)(self + 0xa4u), (uint32_t)(uintptr_t)(self + 0xa4u), 0u, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    (YmCameraManager_fn_100274b0((uint32_t)(uintptr_t)(self + 0xa4u), (uint32_t)(uintptr_t)(self + 0xa4u), 0u, pnx_st, pnx_top, 0u), 0u);
     t43 = (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, esi) + (16));
     arg_0x4 = (uint32_t)(t43);
     t44 = arg_0x4;
@@ -309,8 +306,8 @@ L_10188208: ;
     xi_st32(self + (48), (uint32_t)(0x3f800000u));
     t48 = arg_0x4;
     xi_stf32(self + (44), (float)((float)(double)(int32_t)t48));
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-20)));
-    (YmCameraManager_fn_100274b0((uint32_t)(uintptr_t)(self + 0x24u), (uint32_t)(uintptr_t)(self + 0x24u), 0u, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+    pnx_esp = pnx_sp0_src - 0x10u;
+    (YmCameraManager_fn_100274b0((uint32_t)(uintptr_t)(self + 0x24u), (uint32_t)(uintptr_t)(self + 0x24u), 0u, pnx_st, pnx_top, 0u), 0u);
     xi_st32(XI_PTRP(unsigned char *, self) + (116), (uint32_t)((XI_GLOBAL(uint32_t, 0x103779a4u))));
     xi_st32(XI_PTRP(unsigned char *, self) + (120), (uint32_t)((XI_GLOBAL(uint32_t, 0x103779a8u))));
     xi_st32(XI_PTRP(unsigned char *, self) + (124), (uint32_t)((XI_GLOBAL(uint32_t, 0x103779acu))));
@@ -329,7 +326,7 @@ L_10188208: ;
             ebx = xi_ld32(XI_PTR(unsigned char *, eax) + (452));
             if ((uint32_t)(uintptr_t)(self) != ebx)
             {
-                xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-16)));
+                pnx_esp = pnx_sp0_src - 0x14u;
                 t50 = (Env_GetAmbientColorPtr(ebx, &pnx_callee_eax), 0u);
                 t51 = xi_ld8(XI_PTR(unsigned char *, esi) + (52));
                 arg_0x4 = (uint32_t)(t51);
@@ -387,21 +384,21 @@ L_10188208: ;
                 xi_stf32(XI_PTR(unsigned char *, t71) + (8), (float)((float)d77));
                 xi_st32(XI_PTR(unsigned char *, t71) + (12), (uint32_t)(0x3f800000u));
                 t78 = (ZoneMap_GetAddrRef18Plus3C(XI_CAST(uint32_t *, ebx), &pnx_callee_eax), 0u);
-                t79 = in_ecx;
+                t79 = (*out_ecx);
                 t80 = xi_ld32(XI_PTR(unsigned char *, esi) + (60));
                 xi_st32(XI_PTR(unsigned char *, t78) + (0), (uint32_t)(t80));
                 *out_edx = t80;
                 t81 = (ZoneMap_GetAddrRef18Plus40(XI_CAST(uint32_t *, t79), &pnx_callee_eax), 0u);
-                t82 = in_edx;
+                t82 = (*out_edx);
                 t83 = xi_ld32(XI_PTR(unsigned char *, esi) + (64));
                 xi_st32(XI_PTR(unsigned char *, t81) + (0), (uint32_t)(t83));
                 t84 = (ZoneMap_GetAddrRef18Plus1C(XI_CAST(uint32_t *, ebx), &pnx_callee_eax), 0u);
-                t85 = in_ecx;
+                t85 = (*out_ecx);
                 t86 = xi_ld32(XI_PTR(unsigned char *, esi) + (28));
                 xi_st32(XI_PTR(unsigned char *, t84) + (0), (uint32_t)(t86));
                 *out_edx = t86;
                 t87 = (ZoneMap_GetAddrRef18Plus20(XI_CAST(uint32_t *, t85), &pnx_callee_eax), 0u);
-                t88 = in_edx;
+                t88 = (*out_edx);
                 t89 = xi_ld32(XI_PTR(unsigned char *, esi) + (32));
                 xi_st32(XI_PTR(unsigned char *, t87) + (0), (uint32_t)(t89));
                 t90 = (ZoneMap_GetAddr0F4(ebx, &pnx_callee_eax), 0u);
@@ -447,8 +444,8 @@ L_10188208: ;
                 t110 = arg_0x4;
                 xi_stf32(XI_PTR(unsigned char *, t104) + (8), (float)((float)(double)(int32_t)t110));
                 *out_edx = t109;
-                (YmCameraManager_fn_100274b0(t104, t104, 0u, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
-                t111 = in_edx;
+                (YmCameraManager_fn_100274b0(t104, t104, 0u, pnx_st, pnx_top, 0u), 0u);
+                t111 = (*out_edx);
                 t112 = (XiArea_GetCharaSubLightVec(ebx, &pnx_callee_eax), 0u);
                 t113 = (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, esi) + (16));
                 arg_0x4 = (uint32_t)(t113);
@@ -463,7 +460,7 @@ L_10188208: ;
                 xi_st32(XI_PTR(unsigned char *, t112) + (12), (uint32_t)(0x3f800000u));
                 t118 = arg_0x4;
                 xi_stf32(XI_PTR(unsigned char *, t112) + (8), (float)((float)(double)(int32_t)t118));
-                (YmCameraManager_fn_100274b0(t112, t112, 0u, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+                (YmCameraManager_fn_100274b0(t112, t112, 0u, pnx_st, pnx_top, 0u), 0u);
                 if (xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1065cb04u))) + (436)) == 0xb6u)
                 {
                     edx = (XI_GLOBAL(uint32_t, 0x1065cb04u));
@@ -473,7 +470,7 @@ L_10188208: ;
                 edx = (XI_GLOBAL(uint32_t, 0x1065cb04u));
                 if (eax != 0x84u) goto L_101887a8;
 L_1018871e: ;
-                xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+                pnx_esp = pnx_sp0_src - 0x10u;
                 t119 = (XiArea_GetCharaMainLightCol(ebx, &pnx_callee_eax), 0u);
                 t120 = xi_ld8(XI_PTR(unsigned char *, esi) + (12));
                 arg_0x4 = (uint32_t)(t120);
@@ -502,7 +499,7 @@ L_1018871e: ;
                 xi_st32(XI_PTR(unsigned char *, t126) + (12), (uint32_t)(0x3f800000u));
                 t132 = arg_0x4;
                 xi_stf32(XI_PTR(unsigned char *, t126) + (8), (float)((float)(double)(int32_t)t132));
-                (YmCameraManager_fn_100274b0(t126, t126, 0u, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+                (YmCameraManager_fn_100274b0(t126, t126, 0u, pnx_st, pnx_top, 0u), 0u);
             }
         }
     }

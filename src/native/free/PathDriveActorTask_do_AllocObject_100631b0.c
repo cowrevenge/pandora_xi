@@ -4,11 +4,10 @@
 #include "Mem_AllocObject_10028640.h"
 #include "YmFreeMem_prefixed_10028700.h"
 
-void PathDriveActorTask_do_AllocObject(unsigned char *self, uint32_t in_edx, uint32_t arg_0x4, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void PathDriveActorTask_do_AllocObject(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 double d13;
     double d14;
     double d15;
@@ -61,27 +60,27 @@ double d13;
         eax = xi_ld32(self + (4));
         *out_ecx = (uint32_t)(uintptr_t)(self);
         *out_edx = in_edx;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-28)));
-        (YmFreeMem_prefixed(XI_CAST(unsigned char *, eax), edx, eax), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+        (YmFreeMem_prefixed(XI_CAST(unsigned char *, eax), edx, (pnx_esp - 0x8u), eax), 0u);
         t1 = (*out_ecx);
         t2 = (*out_edx);
         t3 = xi_ld32(self + (8));
         *out_eax = t3;
         *out_edx = t2;
-        xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-32)));
-        t4 = (YmFreeMem_prefixed(XI_CAST(unsigned char *, t3), edx, t3), 0u);
+        pnx_esp = pnx_sp0_src - 0x1cu;
+        t4 = (YmFreeMem_prefixed(XI_CAST(unsigned char *, t3), edx, (pnx_esp - 0x8u), t3), 0u);
         t5 = (*out_edx);
         eax = t4;
         edx = t5;
     }
     t6 = arg_0x8 * 8u;
     t7 = arg_0x8;
-    xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-28)));
-    t8 = Mem_AllocObject(XI_CAST(unsigned char *, t6), t6, 4u, edx, edx, (uint32_t *)(uintptr_t)(out_edx));
+    pnx_esp = pnx_sp0_src - 0x20u;
+    t8 = Mem_AllocObject(XI_CAST(unsigned char *, t6), t6, 4u, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx));
     t9 = (*out_ecx);
     xi_st32(self + (4), (uint32_t)(t8));
-    xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-36)));
-    t10 = Mem_AllocObject(XI_CAST(unsigned char *, t9), t7 << 6u, 4u, t7 << 6u, t7 << 6u, (uint32_t *)(uintptr_t)(out_edx));
+    pnx_esp = pnx_sp0_src - 0x1cu;
+    t10 = Mem_AllocObject(XI_CAST(unsigned char *, t9), t7 << 6u, 4u, t7 << 6u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx));
     xi_st32(self + (8), (uint32_t)(t10));
     t11 = xi_ld32(self + (4));
     xi_st32(self + (12), (uint32_t)(t7));

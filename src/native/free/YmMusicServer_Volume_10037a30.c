@@ -4,11 +4,10 @@
 #include "SqsMusicVolumeTranslate_10246790.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
-void YmMusicServer_Volume(uint32_t arg1, uint32_t arg2, uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+void YmMusicServer_Volume(uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 double d1;
     uint32_t esi;
     uint32_t t2;
@@ -21,11 +20,11 @@ double d1;
             *out_edx = in_edx;
             d1 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)arg1 * (double)(XI_GLOBAL(float, 0x103517f8u))) * (double)(XI_GLOBAL(float, 0x103517f4u)));
             xi_fpush(pnx_st, pnx_top, d1);
-            xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             t2 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
             t3 = (*out_edx);
-            xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
-            (SqsMusicVolumeTranslate(0xffffffffu, t2, arg2, 0u, 0u, (*out_ecx), 0u, (*out_edx), esi), 0u);
+            pnx_esp = pnx_sp0_src - 0x8u;
+            (SqsMusicVolumeTranslate(0xffffffffu, t2, arg2, 0u, 0u, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         }
     }
     return;

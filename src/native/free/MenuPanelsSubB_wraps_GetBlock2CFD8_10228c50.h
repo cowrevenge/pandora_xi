@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void MenuPanelsSubB_wraps_GetBlock2CFD8(unsigned char *self, uint32_t in_eax);
+void MenuPanelsSubB_wraps_GetBlock2CFD8(unsigned char *self, uint32_t in_eax, uint32_t pnx_sp0_src);

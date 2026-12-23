@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t font_usgaiji_shape_find_wrapper(uint32_t param_1, uint32_t eax);
+uint32_t font_usgaiji_shape_find_wrapper(uint32_t param_1, uint32_t eax, uint32_t pnx_sp0_src);

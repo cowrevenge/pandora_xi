@@ -4,12 +4,11 @@
 #include "CTkEquip_IsEquipment_10131f10.h"
 #include "CTkHandOver_IsItemSelected_10139eb0.h"
 
-uint32_t YkWndItemCtrlHandover_DispFilter(uint32_t arg1, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t YkWndItemCtrlHandover_DispFilter(uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ebx = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -32,8 +31,8 @@ uint32_t eax;
 L_10139771: ;
     t1 = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg1) + (2));
     t2 = (XI_GLOBAL(uint32_t, 0x105781a8u));
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t3 = CTkEquip_IsEquipment(XI_CAST(unsigned char *, t2), t1, 0u, 0u, in_edx, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t3 = CTkEquip_IsEquipment(XI_CAST(unsigned char *, t2), t1, 0u, 0u, in_edx, (pnx_esp - 0xcu), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t4 = (*out_ecx);
     t5 = (*out_edx);
     if ((uint8_t)t3 == 0u)
@@ -48,7 +47,7 @@ L_10139771: ;
 L_1013978f: ;
     t6 = (ecx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg1) + (2));
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+    pnx_esp = pnx_sp0_src - 0x4u;
     t7 = CTkHandOver_IsItemSelected(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x105781f0u))), t6);
     t8 = (*out_edx);
     *out_edx = t8;

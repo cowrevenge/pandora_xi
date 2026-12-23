@@ -3,7 +3,7 @@
 #include "free_vsnprintf_10314d45_10314d45.h"
 #include "free_output_10318c9e_10318c9e.h"
 
-uint32_t free_vsnprintf_10314d45(uint32_t arg0, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t eax, uint32_t ebp, uint32_t ecx, uint32_t edx, uint32_t edx_after_first_call, uint32_t esi, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_sf, uint32_t in_zf, uint32_t result, uint32_t saved_ebp, uint32_t saved_esi, uint32_t *out_ebp, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t free_vsnprintf_10314d45(uint32_t arg0, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t eax, uint32_t ebp, uint32_t ecx, uint32_t edx, uint32_t edx_after_first_call, uint32_t esi, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_sf, uint32_t in_zf, uint32_t result, uint32_t saved_ebp, uint32_t saved_esi, uint32_t pnx_sp0_src, uint32_t *out_ebp, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -12,30 +12,29 @@ uint32_t free_vsnprintf_10314d45(uint32_t arg0, uint32_t arg1, uint32_t arg2, ui
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[112];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 72;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x28u;
 /*
        Original frame:
-         push ebp                 esp = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4))
-         mov ebp, esp             ebp = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4))
-         sub esp, 0x20            esp = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-36))
-         push esi                 esp = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-40))
+         push ebp                 esp = (uint32_t)(pnx_sp0_src + (uint32_t)(-4))
+         mov ebp, esp             ebp = (uint32_t)(pnx_sp0_src + (uint32_t)(-4))
+         sub esp, 0x20            esp = (uint32_t)(pnx_sp0_src + (uint32_t)(-36))
+         push esi                 esp = (uint32_t)(pnx_sp0_src + (uint32_t)(-40))
 
        Therefore:
-         [ebp - 0x20] = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-36))
-         [ebp - 0x1c] = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))
-         [ebp - 0x18] = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-28))
-         [ebp - 0x14] = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24))
+         [ebp - 0x20] = (uint32_t)(pnx_sp0_src + (uint32_t)(-36))
+         [ebp - 0x1c] = (uint32_t)(pnx_sp0_src + (uint32_t)(-32))
+         [ebp - 0x18] = (uint32_t)(pnx_sp0_src + (uint32_t)(-28))
+         [ebp - 0x14] = (uint32_t)(pnx_sp0_src + (uint32_t)(-24))
 
        Only [ebp - 0x20] escapes to callees, but reserve the whole original local area
        to keep the callee-visible stack address exact.
     */
     const unsigned char *frame = pnx_sp0 + (-40);
-    const uint32_t local_20 = (uint32_t)(uintptr_t)(frame) + 0x04u;  /* [ebp - 0x20] = (uint32_t)(uintptr_t)(pnx_sp0 + (-36)) */
-    const uint32_t local_1c = (uint32_t)(uintptr_t)(frame) + 0x08u;  /* [ebp - 0x1c] = (uint32_t)(uintptr_t)(pnx_sp0 + (-32)) */
-    const uint32_t local_18 = (uint32_t)(uintptr_t)(frame) + 0x0cu;  /* [ebp - 0x18] = (uint32_t)(uintptr_t)(pnx_sp0 + (-28)) */
-    const uint32_t local_14 = (uint32_t)(uintptr_t)(frame) + 0x10u;  /* [ebp - 0x14] = (uint32_t)(uintptr_t)(pnx_sp0 + (-24)) */
+    const uint32_t local_20 = (uint32_t)(uintptr_t)(frame) + 0x04u;  /* [ebp - 0x20] = (uint32_t)(pnx_sp0_src + (uint32_t)(-36)) */
+    const uint32_t local_1c = (uint32_t)(uintptr_t)(frame) + 0x08u;  /* [ebp - 0x1c] = (uint32_t)(pnx_sp0_src + (uint32_t)(-32)) */
+    const uint32_t local_18 = (uint32_t)(uintptr_t)(frame) + 0x0cu;  /* [ebp - 0x18] = (uint32_t)(pnx_sp0_src + (uint32_t)(-28)) */
+    const uint32_t local_14 = (uint32_t)(uintptr_t)(frame) + 0x10u;  /* [ebp - 0x14] = (uint32_t)(pnx_sp0_src + (uint32_t)(-24)) */
 
     /* 10314d4b: mov eax, [ebp + 8] */
     /* 10314d52: mov [ebp - 0x18], eax */
@@ -60,7 +59,7 @@ uint32_t free_vsnprintf_10314d45(uint32_t arg0, uint32_t arg1, uint32_t arg2, ui
        Cdecl source order is last pushed first:
          FUN_10318c9e(&local_20, arg2, arg3)
     */
-    free_output_10318c9e(0u, local_20, arg2, arg3, in_ebx, in_ecx, in_edi, in_edx, in_esi, in_sf, in_zf, in_ebx, in_edi, in_edx, in_esi, arg2, arg3, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    free_output_10318c9e(0u, local_20, arg2, arg3, in_edi, in_edx, in_esi, in_sf, in_zf, in_ebx, in_edi, in_esi, (pnx_esp - 0x10u), arg2, arg3, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
 
     /* 10314d77: mov esi, eax */
 
@@ -86,7 +85,7 @@ uint32_t free_vsnprintf_10314d45(uint32_t arg0, uint32_t arg1, uint32_t arg2, ui
            Cdecl source order:
              FUN_10318b86(0, &local_20)
         */
-        pnx_gcall(0x10318b86u, 0x0u, 0u, 0u, 0u, 2u, 0u, (uint32_t)(uintptr_t)(local_20));
+        pnx_gcall_at(pnx_esp, 0x10318b86u, 0x0u, 0u, 0u, 0u, 2u, 0u, (uint32_t)(uintptr_t)(local_20));
 
         /*
            edx is whatever the second call left there.

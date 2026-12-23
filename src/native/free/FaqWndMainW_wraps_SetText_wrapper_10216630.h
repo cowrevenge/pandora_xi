@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void FaqWndMainW_wraps_SetText_wrapper();
+void FaqWndMainW_wraps_SetText_wrapper(uint32_t pnx_sp0_src);

@@ -8,6 +8,7 @@ uint32_t CKaTarget_CheckSameChar(unsigned char *self, uint32_t arg1, uint32_t in
     uint32_t pnx_callee_edx = 0u;
 uint32_t eax;
     uint32_t t1;
+
     t1 = (uint32_t)(uintptr_t)(CKaTarget_GetTargetCharID((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), &pnx_callee_edx));
     if (t1 == 0u)
     {

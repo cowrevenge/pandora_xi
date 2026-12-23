@@ -2,11 +2,10 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "VBPool_Insert_1006b120.h"
 
-uint32_t VBPool_Insert(unsigned char *self, uint32_t arg1, uint32_t in_df)
+uint32_t VBPool_Insert(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t pnx_sp0_src)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ebp;
     uint32_t ecx;
@@ -46,8 +45,8 @@ L_1006b144: ;
     eax = eax + 1u;
     if (ebp == 0xffffffffu) goto L_1006b1c1;
     t1 = xi_ld32(XI_PTRP(unsigned char *, ebp * 0x20u + (uint32_t)(uintptr_t)(self) + 0x28u));
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t1) + (0))) + (8))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (0))), (uint32_t)(uintptr_t)(t1));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t1) + (0))) + (8))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (0))), (uint32_t)(uintptr_t)(t1));
     esi = arg1;
     edi = (uint32_t)(uintptr_t)(ebp * 0x20u + (uint32_t)(uintptr_t)(self) + 0x28u);
     ecx = 8u;

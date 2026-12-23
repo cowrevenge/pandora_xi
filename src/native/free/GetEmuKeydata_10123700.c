@@ -8,14 +8,15 @@
 #include "FsKeyboard_isCtrlDown_10124130.h"
 #include "FsTextInput_isInputOn_101b5c90.h"
 #include "FsTextInput_setSetting_101b7ee0.h"
+#include "GetEmuKeydata_inner_step_1019cdc0.h"
+#include "menu_fep_fn_1011ba40_1011ba40.h"
 
-uint32_t GetEmuKeydata(uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t GetEmuKeydata(uint32_t in_ebx, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    unsigned char pnx_frame[84];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 44;
+    uint32_t pnx_callee_esi = 0u;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0xcu;
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
@@ -64,9 +65,9 @@ uint32_t eax;
     }
     ecx = (XI_GLOBAL(uint32_t, 0x10662d40u));
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t1 = (FsTextInput_isInputOn(XI_CAST(uint32_t *, ecx), &pnx_callee_eax), 0u);
-    t2 = machine_edx;
+    t2 = (*out_edx);
     if ((uint8_t)t1 != 0u) goto L_1012395c;
     edx = t2;
 L_1012371d: ;
@@ -74,45 +75,45 @@ L_1012371d: ;
     if ((XI_GLOBAL(uint32_t, 0x10662770u)) == 0u) goto L_10123742;
     ecx = (XI_GLOBAL(uint32_t, 0x10662770u));
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t3 = pnx_gcall(0x1011ba40u, 0x0u, 0u, 0u, 0u, 0u);
-    t4 = machine_edx;
+    pnx_esp = pnx_sp0_src - 0x10u;
+    t3 = menu_fep_fn_1011ba40(XI_CAST(struct menu_fep *, ecx), edx, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t4 = (*out_edx);
     if ((uint8_t)t3 != 0u) goto L_1012395c;
     edx = t4;
 L_10123742: ;
     if ((XI_GLOBAL(uint32_t, 0x10662774u)) == 0u) goto L_10123759;
     ecx = (XI_GLOBAL(uint32_t, 0x10662774u));
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t5 = pnx_gcall(0x1011ba40u, 0x0u, 0u, 0u, 0u, 0u);
-    t6 = machine_edx;
+    pnx_esp = pnx_sp0_src - 0x10u;
+    t5 = menu_fep_fn_1011ba40(XI_CAST(struct menu_fep *, ecx), edx, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t6 = (*out_edx);
     if ((uint8_t)t5 != 0u) goto L_1012395c;
     edx = t6;
 L_10123759: ;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-20)));
-    t7 = CTkMenuMng_HaveActiveWindow(XI_CAST(unsigned char *, 0x10621838u), &pnx_callee_ecx);
-    t8 = in_ecx;
-    t9 = machine_edx;
+    pnx_esp = pnx_sp0_src - 0x10u;
+    t7 = CTkMenuMng_HaveActiveWindow(XI_CAST(unsigned char *, 0x10621838u), (uint32_t *)(uintptr_t)(out_ecx));
+    t8 = (*out_ecx);
+    t9 = (*out_edx);
     *out_ecx = t8;
     *out_edx = t9;
-    t10 = (Cell_TestAny1DOr9D(eax, edx, &pnx_callee_eax), 0u);
-    t11 = in_ecx;
-    t12 = machine_edx;
+    t10 = (Cell_TestAny1DOr9D(&pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t11 = (*out_ecx);
+    t12 = (*out_edx);
     *out_ecx = t11;
     *out_edx = t12;
     t13 = xi_ld32(pnx_sp0 + (-12));
-    t14 = (Cell_TestAny38Or0B8(eax, edx, &pnx_callee_eax), 0u);
-    t15 = in_ecx;
-    t16 = machine_edx;
+    t14 = (Cell_TestAny38Or0B8(&pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t15 = (*out_ecx);
+    t16 = (*out_edx);
     *out_ecx = t15;
     *out_edx = t16;
-    t17 = (Cell_TestAny2AOr36(eax, edx, &pnx_callee_eax), 0u);
-    t18 = in_ecx;
-    t19 = machine_edx;
+    t17 = (Cell_TestAny2AOr36(&pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t18 = (*out_ecx);
+    t19 = (*out_edx);
     *out_edx = t19;
     t20 = (FsTextInput_setSetting(&pnx_callee_eax), 0u);
-    t21 = machine_edx;
+    t21 = (*out_edx);
     if (((XI_GLOBAL(uint32_t, 0x1036e0f8u)) | (XI_GLOBAL(uint32_t, 0x1036e0fcu))) == 0u)
     {
         loc_8 = 0u;
@@ -158,9 +159,9 @@ L_101237f1: ;
                     if (xi_ld8(XI_PTR(unsigned char *, esi) + (0)) != 0u) goto L_10123803;
                     *out_ebx = ebx;
                     *out_edx = edx;
-                    xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-24)));
-                    t22 = pnx_gcall(0x1019cdc0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(eax));
-                    t23 = machine_edx;
+                    pnx_esp = pnx_sp0_src - 0x14u;
+                    t22 = GetEmuKeydata_inner_step(XI_CAST(unsigned char *, eax), eax, eax, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+                    t23 = (*out_edx);
                     if ((uint8_t)t22 == 0u)
                     {
                         eax = t22;
@@ -199,9 +200,9 @@ L_10123835: ;
 L_1012383e: ;
                     t24 = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, esi) + (-1));
                     *out_edx = edx;
-                    xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
+                    pnx_esp = pnx_sp0_src - 0x18u;
                     t25 = (FsKeyboard_isCtrlDown(0x104e1c40u, t24, &pnx_callee_eax), 0u);
-                    t26 = machine_edx;
+                    t26 = (*out_edx);
                     if ((uint8_t)t25 == 0u)
                     {
                         edx = t26;

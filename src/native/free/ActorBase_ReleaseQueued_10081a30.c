@@ -6,7 +6,9 @@
 uint32_t ActorBase_ReleaseQueued(uint32_t edx, uint32_t in_eax, uint32_t obj)
 {
     uint32_t pnx_callee_eax = 0u;
-(XiActor_GetHead(in_eax, 0u, edx, &pnx_callee_eax), 0u);
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
+(XiActor_GetHead(&pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
 
     while (obj != 0u)
     {
@@ -15,7 +17,7 @@ uint32_t ActorBase_ReleaseQueued(uint32_t edx, uint32_t in_eax, uint32_t obj)
 
         pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(obj), 1u);
 
-        (XiActor_GetHead(in_eax, 0u, edx, &pnx_callee_eax), 0u);
+        (XiActor_GetHead(&pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
         obj = in_eax;
     }
 

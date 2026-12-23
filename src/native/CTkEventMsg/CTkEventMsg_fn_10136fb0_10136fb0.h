@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t CTkEventMsg_fn_10136fb0(struct CTkEventMsg *self, uint32_t final_edx, uint32_t result, uint32_t saved_esi, uint32_t *out_edx, uint32_t *out_esi);
+uint32_t CTkEventMsg_fn_10136fb0(struct CTkEventMsg *self, uint32_t final_edx, uint32_t result, uint32_t saved_esi, uint32_t pnx_sp0_src, uint32_t *out_edx, uint32_t *out_esi);

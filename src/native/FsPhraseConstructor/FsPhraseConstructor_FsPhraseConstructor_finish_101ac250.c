@@ -3,7 +3,7 @@
 #include "FsPhraseConstructor_FsPhraseConstructor_finish_101ac250.h"
 #include "FsHistory_reset_101a16b0.h"
 
-void FsPhraseConstructor_FsPhraseConstructor_finish(uint32_t param_1, uint32_t in_eax, uint32_t in_edx)
+void FsPhraseConstructor_FsPhraseConstructor_finish(uint32_t param_1, uint32_t in_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control

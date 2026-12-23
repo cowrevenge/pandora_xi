@@ -3,11 +3,9 @@
 #include "XiDateTime_XiDateTime_split_real_time_1018beb0.h"
 #include "Time_Normalize_1018bc40.h"
 
-void XiDateTime_XiDateTime_split_real_time(struct XiDateTime *self, uint32_t arg_0x4, uint32_t *out_edx)
+void XiDateTime_XiDateTime_split_real_time(struct XiDateTime *self, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 int64_t q1;
     uint32_t t2;
     uint32_t t3;

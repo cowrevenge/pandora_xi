@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void XiDateTime_XiDateTime_split_game_time(struct XiDateTime *self, uint32_t arg1);
+void XiDateTime_XiDateTime_split_game_time(struct XiDateTime *self, uint32_t arg1, uint32_t pnx_sp0_src);

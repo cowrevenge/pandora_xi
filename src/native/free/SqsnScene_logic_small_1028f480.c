@@ -2,11 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqsnScene_logic_small_1028f480.h"
 
-void SqsnScene_logic_small(uint32_t arg1, uint32_t arg2, float arg_0xc, uint32_t *out_edx)
+void SqsnScene_logic_small(uint32_t arg1, uint32_t arg2, uint32_t pnx_sp0_src, float arg_0xc, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 double d1;
     d1 = (double)arg_0xc;
     xi_stf32(XI_PTR(unsigned char *, arg2 * 0x2cu + xi_ld32(XI_PTR(unsigned char *, arg1) + (72))), (float)((float)d1));

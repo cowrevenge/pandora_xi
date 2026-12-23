@@ -6,14 +6,13 @@
 #include "CD3DXFont_ctor_102e793d.h"
 #include "CD3DXFont_scalar_deleting_dtor_102da74b.h"
 
-uint32_t D3DXCreateFontIndirect(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t D3DXCreateFontIndirect(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t edi;
     uint32_t edx;
@@ -27,8 +26,8 @@ uint32_t eax;
     if (arg1 == 0u) goto L_102dadbe;
     if (arg2 == 0u) goto L_102dadbe;
     if (arg3 == 0u) goto L_102dadbe;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = Allocator_Generic(0x50u, (*out_eax), in_edx, (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t1 = Allocator_Generic(0x50u, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_edx);
     if (t1 == 0u)
     {
@@ -41,7 +40,7 @@ uint32_t eax;
         edx = t2;
         *out_eax = eax;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
+        pnx_esp = pnx_sp0_src - 0x8u;
         t3 = (CD3DXFont_ctor(XI_CAST(uint32_t *, eax)), 0u);
         t4 = (*out_edx);
         edx = t4;
@@ -49,8 +48,8 @@ uint32_t eax;
     }
     if (esi != 0u)
     {
-        xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        t5 = CD3DXFont_Initialize(0u, XI_CAST(unsigned char *, esi), arg1, arg2, in_df, edi, edx, esi, edi, esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        pnx_esp = pnx_sp0_src - 0x10u;
+        t5 = CD3DXFont_Initialize(0u, XI_CAST(unsigned char *, esi), arg1, arg2, in_df, edi, edx, esi, edi, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t6 = (*out_edx);
         if ((int32_t)t5 >= 0)
         {
@@ -61,8 +60,8 @@ uint32_t eax;
         {
             edx = t6;
             edi = t5;
-            xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-            CD3DXFont_scalar_deleting_dtor(XI_CAST(unsigned char *, esi), 1u, edx, esi, esi, 1u, &pnx_callee_ecx, &pnx_callee_esi);
+            pnx_esp = pnx_sp0_src - 0x10u;
+            CD3DXFont_scalar_deleting_dtor(XI_CAST(unsigned char *, esi), 1u, edx, esi, esi, (pnx_esp - 0x8u), 1u, &pnx_callee_ecx, &pnx_callee_esi);
             eax = edi;
         }
     }

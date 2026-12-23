@@ -3,12 +3,11 @@
 #include "YkWndCombine_send_or_beep_step_gcItemIndex_101e1f40.h"
 #include "CTkInspect_fn_100eb490_100eb490.h"
 
-uint32_t YkWndCombine_send_or_beep_step_gcItemIndex(unsigned char *self, uint32_t in_eax, uint32_t in_esi, uint32_t *out_ecx)
+uint32_t YkWndCombine_send_or_beep_step_gcItemIndex(unsigned char *self, uint32_t in_eax, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx)
 {
     uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[80];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 40;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x8u;
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
@@ -30,7 +29,7 @@ uint32_t eax;
     return eax;
 L_101e1f61: ;
     *out_ecx = (uint32_t)(uintptr_t)(self);
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-24)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t1 = CTkInspect_fn_100eb490(0u, loc_8, &pnx_callee_edx);
     t2 = (*out_ecx);
     if (t1 != 0u)
@@ -74,7 +73,7 @@ L_101e1fd4: ;
     loc_8 = (loc_8 & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, esi) + (-33));
     loc_4 = (loc_4 & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, esi) + (0));
     *out_ecx = ecx;
-    xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
+    pnx_esp = pnx_sp0_src - 0x18u;
     t3 = CTkInspect_fn_100eb490(0u, loc_8, &pnx_callee_edx);
     t4 = (*out_ecx);
     if (t3 == 0u)

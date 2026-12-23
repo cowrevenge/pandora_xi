@@ -3,8 +3,9 @@
 #include "SqmoFrameChannel_in_file_sqmoFrameChannel_e_wrapper_10294570.h"
 #include "SqmoFrameChannel_in_file_sqmoFrameChannel_e_102945c0.h"
 
-void SqmoFrameChannel_in_file_sqmoFrameChannel_e_wrapper(uint32_t *param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t *out_ecx, uint32_t *out_edx)
+void SqmoFrameChannel_in_file_sqmoFrameChannel_e_wrapper(uint32_t *param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -15,7 +16,7 @@ void SqmoFrameChannel_in_file_sqmoFrameChannel_e_wrapper(uint32_t *param_1, uint
     uint32_t puVar3;
     *(uint32_t *)((char *)(param_1) + 36u) = (uint32_t)(param_2);
 ;
-      (SqmoFrameChannel_in_file_sqmoFrameChannel_e(in_edi, in_ebx, in_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+      (SqmoFrameChannel_in_file_sqmoFrameChannel_e(in_edi, in_ebx, in_eax, (pnx_esp - 0xcu), &pnx_callee_ecx, &pnx_callee_edx), 0u);
       *(uint32_t *)((char *)(param_1) + 32u) = (uint32_t)(param_4);
 ;
     puVar3 = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 44u)));

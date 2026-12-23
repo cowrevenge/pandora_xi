@@ -3,15 +3,14 @@
 #include "CMoBpRes_find_texture_by_name_shared_step_1001d8e0.h"
 #include "CYyIcon_do_Copy16Bytes_1001d940.h"
 
-void CMoBpRes_find_texture_by_name_shared_step(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edi, uint32_t in_zf, uint32_t *out_ecx)
+void CMoBpRes_find_texture_by_name_shared_step(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edi, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_ecx)
 {
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t ebx;
     uint32_t edx;
     uint32_t esi;
@@ -43,7 +42,7 @@ uint32_t ebx;
     }
     t3 = xi_ld8(self + (48)) >> 4u & 7u;
     t4 = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffffff00u) | xi_ld8(self + (48)) >> 7u);
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    (CYyIcon_do_Copy16Bytes(0u, arg1, (uint32_t)(uintptr_t)(self + 0x31u), t4, t3, in_eax, ebx, (*out_ecx), in_edi, t3, esi, in_zf, ebx, in_edi, t3, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    (CYyIcon_do_Copy16Bytes(0u, arg1, (uint32_t)(uintptr_t)(self + 0x31u), t4, t3, in_eax, ebx, in_edi, t3, esi, in_zf, ebx, in_edi, (pnx_esp - 0x14u), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     return;
 }

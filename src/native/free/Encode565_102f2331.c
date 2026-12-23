@@ -3,11 +3,10 @@
 #include "Encode565_102f2331.h"
 #include "D3DX_dxtn_fpu_set_truncate_102f22ef.h"
 
-uint32_t Encode565(unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_esi, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
+uint32_t Encode565(unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[104];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 64;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x20u;
 double d1;
     double d2;
     double d4;
@@ -60,7 +59,7 @@ L_102f239c: ;
     xi_stf32(pnx_sp0 + (-20), (float)((float)(double)(float)x0));
 L_102f23bb: ;
     xi_st32(pnx_sp0 + (-32), (uint32_t)(in_esi));
-    xi_st32(pnx_sp0 + (-36), xi_ld32(pnx_sp0 + (-20)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x24u);
     (D3DX_dxtn_fpu_set_truncate((unsigned char *)(uintptr_t)(uintptr_t)(self), pnx_fcw, &pnx_fcw), 0u);
     d7 = (double)(float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-28)) * (double)(XI_GLOBAL(float, 0x10346164u))) + (double)(XI_GLOBAL(float, 0x10329a08u)));
     xi_stf32(pnx_sp0 + (-8), (float)((float)d7));
@@ -71,7 +70,7 @@ L_102f23bb: ;
     d9 = (double)(float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-20)) * (double)(XI_GLOBAL(float, 0x10346164u))) + (double)(XI_GLOBAL(float, 0x10329a08u)));
     xi_stf32(pnx_sp0 + (-12), (float)((float)d9));
     xi_st32(pnx_sp0 + (-8), (uint32_t)((uint32_t)xi_fist32(pnx_fcw, d9)));
-    xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-12), (uint32_t)((XI_GLOBAL(uint32_t, 0x109b262cu))));
+    xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-12), (uint32_t)((XI_GLOBAL(uint32_t, 0x109b262cu))));
     t10 = (uint32_t)xi_fist32(pnx_fcw, d7);
     t11 = (uint32_t)xi_fist32(pnx_fcw, d8);
     t12 = (uint32_t)xi_fist32(pnx_fcw, d9);

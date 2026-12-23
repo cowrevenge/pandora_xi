@@ -12,12 +12,11 @@
 #include "XiZone_fn_1009f410_1009f410.h"
 #include "zone_set_indoor_flag_101815c0.h"
 
-void XiZone_Open(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void XiZone_Open(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[84];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 44;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0xcu;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -99,7 +98,7 @@ uint32_t eax;
 E_1018b3a0:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t1 = (XiZone_fn_1009f410(), 0u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
@@ -121,13 +120,13 @@ E_1018b3b1:
             t4 = xi_ld32(XI_PTR(unsigned char *, 0x10377a44u + arg1 * 4u));
             *out_eax = t4;
             *out_edx = edx;
-            xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+        pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
             t5 = (XiZone_Open_set_global_helper_a(t4), 0u);
             t6 = (*out_edx);
             t7 = xi_ld32(XI_PTR(unsigned char *, 0x10377a48u + arg1 * 4u));
             *out_ecx = t7;
             *out_edx = t6;
-            xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
+            pnx_esp = pnx_sp0_src - 0x8u;
             t8 = (XiZone_Open_set_global_helper(t7), 0u);
             t9 = (*out_ecx);
             t10 = (*out_edx);
@@ -144,7 +143,7 @@ E_1018b3de:
     t11 = xi_ld32(XI_PTR(unsigned char *, 0x10377810u + arg1 * 4u));
     *out_ecx = ecx;
     *out_edx = t11;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     (XiZone_Open_set_global_helper_a(t11), 0u);
     t12 = (*out_ecx);
     t13 = (*out_edx);
@@ -158,7 +157,7 @@ E_1018b404:
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
+    pnx_esp = pnx_sp0_src - 0x8u;
     t18 = (XiZone_Open_set_global_helper(loc_c), 0u);
     t19 = (*out_ecx);
     t20 = (*out_edx);
@@ -183,7 +182,7 @@ E_1018b422:
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t22 = (XiZone_Open_set_global_helper_b(loc_8), 0u);
     t23 = (*out_ecx);
     t24 = (*out_edx);
@@ -239,7 +238,7 @@ E_1018b48c:
 E_1018b496:
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t28 = zone_set_indoor_flag((*out_ecx), 0u);
     t29 = (*out_ecx);
     t30 = (*out_edx);
@@ -256,7 +255,7 @@ E_1018b4a8:
         if ((int32_t)arg1 <= 703)
         {
 E_1018b4b0:
-            xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+        pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
             t31 = zone_set_indoor_flag((*out_ecx), 1u);
             eax = t31;
         }
@@ -267,33 +266,33 @@ E_1018b4ba:
     *out_eax = eax;
     *out_edx = t32;
     t33 = (XI_GLOBAL(uint32_t, 0x1065cb04u));
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t34 = (XiZone_XiZone_SetPtr1D8FromTable(XI_CAST(struct XiZone *, t33), 0u), 0u);
     t35 = (*out_ecx);
     t36 = (*out_edx);
     *out_ecx = t35;
     *out_edx = t36;
-    t37 = (Actor_ResetDrawLists(eax, edx), 0u);
+    t37 = (Actor_ResetDrawLists(eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t38 = (*out_ecx);
     t39 = (*out_edx);
     *out_ecx = t38;
     *out_edx = t39;
-    t40 = (OpenByDvdPos_6XiZoneFi_native(0u, arg1, edx, in_esi, in_esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t40 = (OpenByDvdPos_6XiZoneFi_native(0u, arg1, edx, in_esi, in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t41 = (*out_ecx);
     t42 = (*out_edx);
     *out_edx = t42;
     t43 = (SetCameraInitTimer(), 0u);
     t44 = (*out_edx);
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
+    pnx_esp = pnx_sp0_src - 0x0u;
     *out_esi = in_esi;
     *out_edx = t44;
-    XiZone_Open_inner_step(t43, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)); return;
+    XiZone_Open_inner_step(t43, pnx_esp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)); return;
 L_1018b3f5: ;
 E_1018b3f5:
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t15 = (XiZone_Open_set_global_helper_a(0x42200000u), 0u);
     t16 = (*out_ecx);
     t17 = (*out_edx);

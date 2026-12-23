@@ -7,11 +7,10 @@
 #include "sqPlayOnlineMessageAbort_103103d5.h"
 #include "sqPlayOnlineMessageRecvCheck_103103ca.h"
 
-uint32_t FFMsg_MsgOperation__PMsg_RecvMessage(uint32_t pnx_entry, unsigned char *self, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_sf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t FFMsg_MsgOperation__PMsg_RecvMessage(uint32_t pnx_entry, unsigned char *self, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_sf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[88];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 48;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x10u;
 uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
@@ -104,8 +103,8 @@ E_100f526e:
     xi_st8(XI_PTR(unsigned char *, t21) + (199), (uint8_t)(1u));
     *out_eax = t19;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t22 = pnx_gcall(0x103103bfu, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t20), (uint32_t)(uintptr_t)(t19));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+    t22 = pnx_gcall_at(pnx_esp, 0x103103bfu, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t20), (uint32_t)(uintptr_t)(t19));
     t23 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, t21) + (12), (uint32_t)(t22));
     *out_ebx = in_ebx;
@@ -136,8 +135,8 @@ E_100f52b0:
     t4 = xi_ld32(XI_PTR(unsigned char *, ebp) + (160));
     *out_eax = t4;
     *out_edx = t3;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t5 = pnx_gcall(0x103103bfu, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t4), (uint32_t)(uintptr_t)(t3));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+    t5 = pnx_gcall_at(pnx_esp, 0x103103bfu, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t4), (uint32_t)(uintptr_t)(t3));
     t6 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, ebp) + (12), (uint32_t)(t5));
     *out_ebx = in_ebx;
@@ -151,7 +150,7 @@ E_100f52d1:
     *out_eax = eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     t7 = (sqPlayOnlineMessageRecvCheck(XI_CAST(unsigned char *, eax), edx), 0u);
     t8 = (*out_ecx);
     t9 = (*out_edx);
@@ -193,7 +192,7 @@ E_100f52fa:
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
+    pnx_esp = pnx_sp0_src - 0xcu;
     t10 = (gcFrinedNumGet((uint32_t *)(uintptr_t)(out_eax)), 0u);
     t11 = (*out_ecx);
     t12 = (*out_edx);
@@ -213,7 +212,7 @@ L_100f530c: ;
 E_100f530c:
         *out_eax = eax;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
+        pnx_esp = pnx_sp0_src - 0x10u;
         t13 = gcFriendRefGet(ebx);
         t14 = (*out_ecx);
         t15 = (*out_edx);
@@ -274,7 +273,7 @@ E_100f535c:
                                 *out_eax = eax;
                                 *out_ecx = ecx;
                                 *out_edx = edx;
-                                xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+                                pnx_esp = pnx_sp0_src - 0x10u;
                                 t16 = (gcFriendSttsFlgMsgSet(XI_CAST(uint32_t *, esi)), 0u);
                                 t17 = (*out_ecx);
                                 t18 = (*out_edx);
@@ -314,7 +313,7 @@ E_100f5377:
         esi = arg_0x4;
 E_100f5382:
         *out_edx = in_edx;
-        xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-8)));
+    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
         (sqPlayOnlineMessageAbort(XI_CAST(unsigned char *, eax), edx), 0u);
         t2 = (*out_edx);
         xi_st32(XI_PTR(unsigned char *, esi) + (12), (uint32_t)(0xffffffffu));

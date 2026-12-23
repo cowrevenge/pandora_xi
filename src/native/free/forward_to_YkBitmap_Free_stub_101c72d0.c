@@ -5,6 +5,7 @@
 
 void forward_to_YkBitmap_Free_stub(unsigned char *self)
 {
+    uint32_t pnx_callee_edx = 0u;
 xi_st32(self + (0), (uint32_t)(0x10337d0cu));
-    (YkBitmap_YkBitmap_Free((uint32_t)(uintptr_t)(self), 0u, 0u), 0u);
+    (YkBitmap_YkBitmap_Free((uint32_t)(uintptr_t)(self), 0u, &pnx_callee_edx), 0u);
 }

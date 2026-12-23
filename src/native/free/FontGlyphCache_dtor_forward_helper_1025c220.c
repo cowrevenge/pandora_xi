@@ -3,8 +3,9 @@
 #include "FontGlyphCache_dtor_forward_helper_1025c220.h"
 #include "FontGlyphCache_wraps_free_1025c870.h"
 
-void FontGlyphCache_dtor_forward_helper(uint32_t *param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void FontGlyphCache_dtor_forward_helper(uint32_t *param_1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -14,7 +15,7 @@ void FontGlyphCache_dtor_forward_helper(uint32_t *param_1, uint32_t in_eax, uint
 
     *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0x1033cf00u);
 ;
-    pnx_tail_1025c870_1025c220((uint32_t)(uintptr_t)(XI_CAST(unsigned char *, (*out_ecx))), (uint32_t)(uintptr_t)((*out_edx)), (uint32_t)(uintptr_t)(&pnx_callee_eax), (uint32_t)(uintptr_t)(&pnx_callee_ecx), (uint32_t)(uintptr_t)(&pnx_callee_edx));
+    pnx_tail_1025c870_1025c220((uint32_t)(uintptr_t)(XI_CAST(unsigned char *, (*out_ecx))), (uint32_t)(uintptr_t)((*out_edx)), (uint32_t)(uintptr_t)(pnx_esp), (uint32_t)(uintptr_t)(&pnx_callee_eax), (uint32_t)(uintptr_t)(&pnx_callee_ecx), (uint32_t)(uintptr_t)(&pnx_callee_edx));
     return;
       return;
 /* COW_LIFTED END */

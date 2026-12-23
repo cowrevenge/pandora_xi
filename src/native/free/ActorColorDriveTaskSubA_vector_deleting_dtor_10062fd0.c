@@ -3,8 +3,9 @@
 #include "ActorColorDriveTaskSubA_vector_deleting_dtor_10062fd0.h"
 #include "ActorColorDriveTaskSubA_vector_deleting_dtor_step_GetCaster_10060c60.h"
 
-uint32_t ActorColorDriveTaskSubA_vector_deleting_dtor(unsigned char *self, uint32_t flag, uint32_t eax, uint32_t ecx, uint32_t edi, uint32_t esi)
+uint32_t ActorColorDriveTaskSubA_vector_deleting_dtor(unsigned char *self, uint32_t flag, uint32_t eax, uint32_t ecx, uint32_t edi, uint32_t esi, uint32_t pnx_sp0_src)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -32,7 +33,7 @@ adjusted_self = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t
             {
                 esi -= 0x90u;
                 /* Call FUN_10060c60 with ecx=esi */
-                (ActorColorDriveTaskSubA_vector_deleting_dtor_step_GetCaster(XI_CAST(unsigned char *, esi), 0u, 0u, 0u, 0, esi, 0u, 0u, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+                (ActorColorDriveTaskSubA_vector_deleting_dtor_step_GetCaster(XI_CAST(unsigned char *, esi), 0u, 0u, 0u, 0, esi, 0u, 0u, 0u, 0u, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
                 edi_loop--;
             } while (edi_loop != 0);
         }
@@ -40,7 +41,7 @@ adjusted_self = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t
         if (flag & 1)
         {
             /* Call FUN_1002c8e0 with param ebp_val */
-            pnx_gcall(0x1002c8e0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(ebp_val));
+            pnx_gcall_at(pnx_esp, 0x1002c8e0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(ebp_val));
         }
         
         return ebp_val;
@@ -48,12 +49,12 @@ adjusted_self = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t
     else
     {
         /* Call FUN_10060c60 with ecx=adjusted_self */
-        (ActorColorDriveTaskSubA_vector_deleting_dtor_step_GetCaster(XI_CAST(unsigned char *, adjusted_self), 0u, 0u, 0u, 0, esi, 0u, 0u, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        (ActorColorDriveTaskSubA_vector_deleting_dtor_step_GetCaster(XI_CAST(unsigned char *, adjusted_self), 0u, 0u, 0u, 0, esi, 0u, 0u, 0u, 0u, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
         
         if (flag & 1)
         {
             /* Call FUN_10028710 with param adjusted_self */
-            pnx_gcall(0x10028710u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(adjusted_self));
+            pnx_gcall_at(pnx_esp, 0x10028710u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(adjusted_self));
         }
         
         return adjusted_self;

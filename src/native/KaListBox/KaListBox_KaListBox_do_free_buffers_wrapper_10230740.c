@@ -7,7 +7,7 @@
 #include "KaListBox_free_buffers_wrapper_10231c20.h"
 #include "MenuPanelsSubD_do_free_buffers_a_102307f0.h"
 
-void KaListBox_KaListBox_do_free_buffers_wrapper(struct KaListBox *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi)
+void KaListBox_KaListBox_do_free_buffers_wrapper(struct KaListBox *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -16,9 +16,8 @@ void KaListBox_KaListBox_do_free_buffers_wrapper(struct KaListBox *self, uint32_
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t t1;
     uint32_t t2;
     self->field_0x68 = (uint32_t)(arg1);
@@ -37,40 +36,40 @@ uint32_t t1;
     return;
 L_10230756: ;
     t2 = (uint32_t)(int8_t)(XI_GLOBAL(uint8_t, 0x1047fe8eu));
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    (MenuPanelsSubD_do_free_buffers_a(0u, XI_PTRP(unsigned char *, self), t2, in_ebp, in_ebx, in_edi, in_edx, in_esi, in_ebp, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    (MenuPanelsSubD_do_free_buffers_a(0u, XI_PTRP(unsigned char *, self), t2, in_ebp, in_ebx, in_edi, in_edx, in_esi, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     self->field_0x64 = (uint32_t)(0u);
 ;
     self->field_0x90 = (uint8_t)(0u);
 ;
     return;
 L_10230774: ;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    (KaListBox_do_free_buffers_wrapper_step_Reset_b(XI_PTRP(uint32_t *, self), 0u, 0u, &pnx_callee_edx), 0u);
+    pnx_esp = pnx_sp0_src - 0x4u;
+    (KaListBox_do_free_buffers_wrapper_step_Reset_b(XI_PTRP(uint32_t *, self), 0u, 0u, (pnx_esp - 0x4u), &pnx_callee_edx), 0u);
     self->field_0x64 = (uint32_t)(0u);
 ;
     self->field_0x90 = (uint8_t)(0u);
 ;
     return;
 L_1023078a: ;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    (KaListBox_do_free_buffers_wrapper_step_Reset_a(XI_PTRP(uint32_t *, self), 0u, 0u, &pnx_callee_edx), 0u);
+    pnx_esp = pnx_sp0_src - 0x4u;
+    (KaListBox_do_free_buffers_wrapper_step_Reset_a(XI_PTRP(uint32_t *, self), 0u, 0u, (pnx_esp - 0x4u), &pnx_callee_edx), 0u);
     self->field_0x64 = (uint32_t)(0u);
 ;
     self->field_0x90 = (uint8_t)(0u);
 ;
     return;
 L_102307a0: ;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    (KaListBox_do_free_buffers_wrapper_step_Reset(XI_PTRP(uint32_t *, self), 0u, 0u, &pnx_callee_edx), 0u);
+    pnx_esp = pnx_sp0_src - 0x4u;
+    (KaListBox_do_free_buffers_wrapper_step_Reset(XI_PTRP(uint32_t *, self), 0u, 0u, (pnx_esp - 0x4u), &pnx_callee_edx), 0u);
     self->field_0x64 = (uint32_t)(0u);
 ;
     self->field_0x90 = (uint8_t)(0u);
 ;
     return;
 L_102307b6: ;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    (KaListBox_free_buffers_wrapper((uint32_t)(uintptr_t)(self), 0u, &pnx_callee_edx), 0u);
+    pnx_esp = pnx_sp0_src - 0x4u;
+    (KaListBox_free_buffers_wrapper((uint32_t)(uintptr_t)(self), 0u, (pnx_esp - 0x4u), &pnx_callee_edx), 0u);
 L_102307bd: ;
     self->field_0x64 = (uint32_t)(0u);
 ;

@@ -7,15 +7,14 @@
 #include "StAvatarSetBodyShader_step_CountSlotsFlag80_shared_step_10273860.h"
 #include "sqmdModel_GetItemName_10279ad0.h"
 
-uint32_t StAvatarSetBodyShader_step_CountSlotsFlag80(uint32_t pnx_entry, uint32_t arg1, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t StAvatarSetBodyShader_step_CountSlotsFlag80(uint32_t pnx_entry, uint32_t arg1, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[244];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 204;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0xacu;
 unsigned af;
     unsigned cf;
     uint32_t eax;
@@ -86,10 +85,10 @@ unsigned af;
     }
 E_10270a00:
     xi_st32(pnx_sp0 + (-148), (uint32_t)(in_esi));
-    xi_st32(pnx_sp0 + (-152), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-140))));
+    xi_st32(pnx_sp0 + (-152), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-140))));
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (-176), xi_ld32(pnx_sp0 + (-148)));
-    (Mdl_CountSlotsFlag80((uint32_t)(uintptr_t)(pnx_sp0 + (-140))), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x94u);
+    (Mdl_CountSlotsFlag80((uint32_t)(pnx_sp0_src + (uint32_t)(-140))), 0u);
     t1 = (*out_edx);
     xi_st32(pnx_sp0 + (-144), (uint32_t)(0u));
     if ((int32_t)xi_ld32(pnx_sp0 + (-140)) <= 0)
@@ -115,12 +114,12 @@ E_10270a26:
         loc_a0 = in_edi;
 L_10270a29: ;
 E_10270a29:
-        xi_st32(pnx_sp0 + (-164), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-136))));
+        xi_st32(pnx_sp0 + (-164), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-136))));
         xi_st32(pnx_sp0 + (-168), (uint32_t)(esi));
-        *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-136));
+        *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-136));
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (148), xi_ld32(pnx_sp0 + (-160)));
-        (Mdl_FindNthNegative(esi, (uint32_t)(uintptr_t)(pnx_sp0 + (-136))), 0u);
+        pnx_esp = pnx_sp0_src - 0xa0u;
+        (Mdl_FindNthNegative(esi, (uint32_t)(pnx_sp0_src + (uint32_t)(-136))), 0u);
         t2 = (*out_ecx);
         t3 = (*out_edx);
         if ((int32_t)xi_ld32(pnx_sp0 + (-136)) < 0)
@@ -133,11 +132,11 @@ E_10270a29:
             ecx = t2;
 E_10270a43:
             xi_st32(pnx_sp0 + (-164), (uint32_t)(0u));
-            xi_st32(pnx_sp0 + (-168), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-132))));
+            xi_st32(pnx_sp0 + (-168), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-132))));
             xi_st32(pnx_sp0 + (-172), (uint32_t)(eax));
-            *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-132));
-            xi_st32(pnx_sp0 + (160), xi_ld32(pnx_sp0 + (-160)));
-            (Mdl_GetSlotPtrs(eax, (uint32_t)(uintptr_t)(pnx_sp0 + (-132)), XI_CAST(uint32_t *, 0u)), 0u);
+            *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-132));
+            pnx_esp = pnx_sp0_src - 0xa0u;
+            (Mdl_GetSlotPtrs(eax, (uint32_t)(pnx_sp0_src + (uint32_t)(-132)), XI_CAST(uint32_t *, 0u)), 0u);
             t4 = (*out_edx);
             if (xi_ld32(pnx_sp0 + (-132)) == 0u)
             {
@@ -159,18 +158,18 @@ E_10270a6c:
                 *out_eax = xi_ld32(XI_PTR(unsigned char *, ebp) + (152));
                 *out_ecx = t5;
                 t6 = xi_ld32(XI_PTR(unsigned char *, ebp) + (152));
-                xi_st32(pnx_sp0 + (160), xi_ld32(pnx_sp0 + (-160)));
-                t7 = sqmdModel_GetItemName(0u, ebp, 1u, t5, eax, edx, esi, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
+                pnx_esp = pnx_sp0_src - 0xa0u;
+                t7 = sqmdModel_GetItemName(0u, ebp, 1u, t5, eax, edx, esi, (pnx_esp - 0x10u), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
                 t8 = (*out_ecx);
                 edi = t7;
                 eax = 0u;
                 ecx = 0xffffffffu;
-                cf = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-160)) < (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-172));
-                pf = PARITY((uint8_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-160))));
-                af = ((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-172)) ^ (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-160))) >> 4u & 1u;
-                zf = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (0)) == 0xa0u;
-                sf = (int32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-160))) < 0;
-                of = (((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-172)) ^ (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-160))) & ((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-160)) ^ 0xcu)) >> 0x1fu;
+                cf = (uint32_t)(pnx_sp0_src + (uint32_t)(-160)) < (uint32_t)(pnx_sp0_src + (uint32_t)(-172));
+                pf = PARITY((uint8_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-160))));
+                af = ((uint32_t)(pnx_sp0_src + (uint32_t)(-172)) ^ (uint32_t)(pnx_sp0_src + (uint32_t)(-160))) >> 4u & 1u;
+                zf = (uint32_t)(pnx_sp0_src + (uint32_t)(0)) == 0xa0u;
+                sf = (int32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-160))) < 0;
+                of = (((uint32_t)(pnx_sp0_src + (uint32_t)(-172)) ^ (uint32_t)(pnx_sp0_src + (uint32_t)(-160))) & ((uint32_t)(pnx_sp0_src + (uint32_t)(-160)) ^ 0xcu)) >> 0x1fu;
                 while (ecx) { { uint8_t a = (uint8_t)eax, b = xi_ld8(XI_PTR(unsigned char *, edi) + (0)), r = (uint8_t)(a - b); cf = a < b; of = ((a ^ b) & (a ^ r)) >> 7 & 1u; af = ((a ^ b ^ r) >> 4) & 1u; zf = r == 0; sf = (r >> 7) & 1u; pf = PARITY(r); } edi += (in_df ? (uint32_t)-1 : 1u); ecx--; if (zf) break; }
                 if ((int32_t)(~ecx - 1u) < 6)
                 {
@@ -191,7 +190,7 @@ E_10270aae:
                             {
 E_10270ab9:
                                 eax = edx;
-                                esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128)) - edx;
+                                esi = (uint32_t)(pnx_sp0_src + (uint32_t)(-128)) - edx;
 L_10270ac1: ;
 E_10270ac1:
                                 t9 = xi_ld8(XI_PTR(unsigned char *, eax) + (0));
@@ -205,7 +204,7 @@ E_10270ac1:
                                 edx = (edx & 0xffffff00u) | t9;
 E_10270acb:
                                 t10 = xi_ld32(XI_PTR(unsigned char *, ebp) + (52));
-                                xi_st8(XI_PTR(unsigned char *, ecx + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-131))), (uint8_t)((uint8_t)((uint8_t)arg1 + 0x30u)));
+                                xi_st8(XI_PTR(unsigned char *, ecx + (uint32_t)(pnx_sp0_src + (uint32_t)(-131))), (uint8_t)((uint8_t)((uint8_t)arg1 + 0x30u)));
                                 if ((int32_t)t10 <= 0)
                                 {
                                     edx = (edx & 0xffffff00u) | (uint8_t)((uint8_t)arg1 + 0x30u);
@@ -222,14 +221,14 @@ E_10270ae2:
                                 *out_eax = eax;
                                 *out_ecx = ecx;
                                 *out_edx = edx;
-                                xi_st32(pnx_sp0 + (160), xi_ld32(pnx_sp0 + (-160)));
-                                t11 = sqmdModel_GetItemName(0u, ebp, 1u, edi, eax, edx, esi, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
+                                pnx_esp = pnx_sp0_src - 0xa0u;
+                                t11 = sqmdModel_GetItemName(0u, ebp, 1u, edi, eax, edx, esi, (pnx_esp - 0x10u), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
                                 t12 = (*out_ecx);
                                 t13 = (*out_edx);
                                 eax = t11;
                                 ecx = t12;
                                 edx = t13;
-                                esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128));
+                                esi = (uint32_t)(pnx_sp0_src + (uint32_t)(-128));
 L_10270af2: ;
 E_10270af2:
                                 if (xi_ld8(XI_PTR(unsigned char *, eax) + (0)) != xi_ld8(XI_PTR(unsigned char *, esi) + (0)))
@@ -275,7 +274,7 @@ E_10270b1f:
                                     xi_st32(pnx_sp0 + (-172), (uint32_t)(ebp));
                                     *out_edx = xi_ld32(XI_PTR(unsigned char *, ebp) + (156));
                                     t16 = xi_ld32(XI_PTR(unsigned char *, ebp) + (156));
-                                    xi_st32(pnx_sp0 + (160), xi_ld32(pnx_sp0 + (-160)));
+                                    pnx_esp = pnx_sp0_src - 0xa0u;
                                     (StAvatarSetBodyShader_step_CountSlotsFlag80_shared_step(ebp, t15, t14), 0u);
                                     t17 = (*out_edx);
                                     t18 = xi_ld32(XI_PTR(unsigned char *, ebp) + (152));

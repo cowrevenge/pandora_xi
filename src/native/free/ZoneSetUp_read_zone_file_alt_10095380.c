@@ -5,12 +5,11 @@
 #include "FileMng_ResolveOrExit_101c4af0.h"
 #include "TextInputFiles_ForwardOrExit_101c4740.h"
 
-void ZoneSetUp_read_zone_file_alt(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void ZoneSetUp_read_zone_file_alt(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[84];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 44;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0xcu;
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
@@ -55,8 +54,8 @@ E_100953c5:
     *out_eax = eax;
     *out_edx = in_edx;
     t1 = (XI_GLOBAL(uint32_t, 0x10662dccu));
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t2 = FileMng_ResolveOrExit(0u, XI_CAST(unsigned char *, t1), ebx, eax, t1, edx, esi, edx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
+    t2 = FileMng_ResolveOrExit(0u, XI_CAST(unsigned char *, t1), ebx, eax, edx, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t3 = (*out_ecx);
     t4 = (*out_edx);
     if (t2 == 0xffffffffu)
@@ -73,15 +72,15 @@ E_100953d8:
         XI_GLOBAL(uint32_t, 0x10480ae8u) = (uint32_t)(edi >> 5u);
 ;
         *out_eax = t5;
-        xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-4)));
-        t6 = Allocator_Generic(t5, (*out_eax), edx, (uint32_t *)(uintptr_t)(out_edx));
+        pnx_esp = pnx_sp0_src - 0x4u;
+        t6 = Allocator_Generic(t5, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
         t7 = (*out_edx);
         t8 = (XI_GLOBAL(uint32_t, 0x10662dccu));
         XI_GLOBAL(uint32_t, 0x10487e60u) = (uint32_t)(t6);
 ;
         *out_ebx = ebx;
-        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
-        t9 = TextInputFiles_ForwardOrExit(0u, XI_CAST(unsigned char *, t8), ebx, t6, edi, 0u, eax, t8, edx, esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
+        t9 = TextInputFiles_ForwardOrExit(0u, XI_CAST(unsigned char *, t8), ebx, t6, edi, 0u, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         if (edi >> 5u == 0u)
         {
             eax = t9;

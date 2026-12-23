@@ -3,8 +3,9 @@
 #include "gcUserMessageReady_wrapper_100e5900.h"
 #include "gcUserMessageReady_100e57c0.h"
 
-void gcUserMessageReady_wrapper(uint32_t param_1, uint32_t eax, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void gcUserMessageReady_wrapper(uint32_t param_1, uint32_t eax, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -17,7 +18,7 @@ void gcUserMessageReady_wrapper(uint32_t param_1, uint32_t eax, uint32_t *out_ea
     uint32_t puVar3;
     uint32_t puVar4;
     if ((XI_GLOBAL(uint32_t, 0x104dfd98u)) != 0) {
-        cVar1 = gcUserMessageReady(0u, (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        cVar1 = gcUserMessageReady(0u, (*out_edx), (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         if (cVar1 != '\0') {
           puVar3 = (uint32_t)((XI_GLOBAL(uint32_t, 0x104dfd98u)) + 0x19d50);
           puVar4 = param_1;

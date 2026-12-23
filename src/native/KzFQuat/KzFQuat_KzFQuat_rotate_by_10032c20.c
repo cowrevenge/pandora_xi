@@ -4,14 +4,13 @@
 #include "KzFQuat_KzFQuat_mul_10032b50.h"
 #include "Quat_SetIdentityChained_10032a40.h"
 
-uint32_t KzFQuat_KzFQuat_rotate_by(struct KzFQuat *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t KzFQuat_KzFQuat_rotate_by(struct KzFQuat *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
-    unsigned char pnx_frame[140];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 100;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x44u;
 double d2;
     double d3;
     double d7;
@@ -29,11 +28,11 @@ double d2;
     xi_st32(pnx_sp0 + (-56), (uint32_t)(in_esi));
     xi_st32(pnx_sp0 + (-60), (uint32_t)(in_edi));
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (-72), xi_ld32(pnx_sp0 + (-60)));
-    (Quat_SetIdentityChained((uint32_t)(uintptr_t)(pnx_sp0 + (-32)), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x48u);
+    (Quat_SetIdentityChained((uint32_t)(pnx_sp0_src + (uint32_t)(-32)), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t1 = (*out_edx);
-    (Quat_SetIdentityChained((uint32_t)(uintptr_t)(pnx_sp0 + (-48)), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
-    xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-48), (uint32_t)((self->field_0x0)));
+    (Quat_SetIdentityChained((uint32_t)(pnx_sp0_src + (uint32_t)(-48)), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-48), (uint32_t)((self->field_0x0)));
     d2 = (double)(float)-(double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (0));
     xi_stf32(pnx_sp0 + (-32), (float)((float)d2));
     d3 = (double)(float)-(double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (4));
@@ -48,11 +47,11 @@ double d2;
     xi_stf32(pnx_sp0 + (-24), (float)((float)d7));
     t8 = (self->field_0xc);
     xi_st32(pnx_sp0 + (-36), (uint32_t)(t8));
-    xi_st32(pnx_sp0 + (-64), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))));
-    xi_st32(pnx_sp0 + (-68), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
-    *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16));
-    t9 = (KzFQuat_KzFQuat_mul(XI_CAST(struct KzFQuat *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32)), in_esi, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
-    xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-48), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, t9) + (0))));
+    xi_st32(pnx_sp0 + (-64), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-32))));
+    xi_st32(pnx_sp0 + (-68), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
+    *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-16));
+    t9 = (KzFQuat_KzFQuat_mul(XI_CAST(struct KzFQuat *, (uint32_t)(pnx_sp0_src + (uint32_t)(-48))), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(-32)), in_esi, (pnx_esp - 0xcu), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+    xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-48), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, t9) + (0))));
     t10 = xi_ld32(XI_PTR(unsigned char *, t9) + (4));
     xi_st32(pnx_sp0 + (-44), (uint32_t)(t10));
     t11 = xi_ld32(XI_PTR(unsigned char *, t9) + (8));

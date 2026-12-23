@@ -2,11 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "crc32_102c6fe0.h"
 
-uint32_t crc32(uint32_t seed, uint32_t ptr, uint32_t len, uint32_t edi, uint32_t arg_0xc, uint32_t *out_edx)
+uint32_t crc32(uint32_t seed, uint32_t ptr, uint32_t len, uint32_t edi, uint32_t pnx_sp0_src, uint32_t arg_0xc, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[84];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 const unsigned char *len_addr = pnx_sp0 + (12);
     const uint32_t table = 0x10342f88u;
 

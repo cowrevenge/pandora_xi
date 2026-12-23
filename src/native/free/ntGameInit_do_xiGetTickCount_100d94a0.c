@@ -3,16 +3,16 @@
 #include "ntGameInit_do_xiGetTickCount_100d94a0.h"
 #include "xiGetTickCount_100d95d0.h"
 
-uint32_t ntGameInit_do_xiGetTickCount(uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_edx)
+uint32_t ntGameInit_do_xiGetTickCount(uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[104];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 64;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x20u;
 uint32_t cf;
     uint32_t eax;
     uint32_t ebp;
@@ -38,11 +38,11 @@ uint32_t cf;
     else
     {
         ecx = (XI_GLOBAL(uint32_t, 0x1048fdf8u));
-        xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))));
+        xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))));
         xi_st32(pnx_sp0 + (-32), (uint32_t)(arg1));
         *out_edx = in_edx;
-        xi_st32(pnx_sp0 + (-36), xi_ld32(pnx_sp0 + (-24)));
-        t1 = xiGetTickCount(0u, XI_CAST(unsigned char *, arg1), arg1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), ebp, ebx, arg1, edi, edx, esi, ebp, ebx, edi, edx, esi, arg1, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x24u);
+        t1 = xiGetTickCount(0u, XI_CAST(unsigned char *, arg1), arg1, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), ebx, edi, edx, esi, ebp, ebx, edi, esi, (pnx_esp - 0xcu), arg1, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t2 = (*out_edx);
         if (t1 == 1u)
         {

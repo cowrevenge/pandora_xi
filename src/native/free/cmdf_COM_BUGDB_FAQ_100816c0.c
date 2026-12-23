@@ -4,11 +4,10 @@
 #include "ActorHandle_Constructor_100814a0.h"
 #include "ActorHandle_Destructor_100814e0.h"
 
-uint32_t cmdf_COM_BUGDB_FAQ(unsigned char *self, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t cmdf_COM_BUGDB_FAQ(unsigned char *self, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[88];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 48;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x10u;
 uint32_t eax;
     uint32_t edx;
     uint32_t t1;
@@ -31,10 +30,10 @@ uint32_t eax;
 L_100816f5: ;
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (-20), xi_ld32(pnx_sp0 + (-12)));
-    t1 = (ActorHandle_Constructor(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)))), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x14u);
+    t1 = (ActorHandle_Constructor(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-12)))), 0u);
     t2 = (*out_edx);
-    (ActorHandle_Destructor(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)))), 0u);
+    (ActorHandle_Destructor(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-12)))), 0u);
 L_10081707: ;
     return 0u;
     return eax;

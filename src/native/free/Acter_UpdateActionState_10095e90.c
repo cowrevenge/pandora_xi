@@ -7,12 +7,10 @@
 #include "XiAtelBuff_fn_100956c0_100956c0.h"
 #include "XiAtelBuff_fn_10095790_10095790.h"
 
-void Acter_UpdateActionState(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
+void Acter_UpdateActionState(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
@@ -66,8 +64,8 @@ L_10095ec5: ;
     }
 L_10095ece: ;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t2 = (XiAtelBuff_fn_100956c0(arg1, 0xffu, arg1, edx, &pnx_callee_eax), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t2 = (XiAtelBuff_fn_100956c0(arg1, XI_CAST(uint32_t *, 0xffu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t3 = (*out_ecx);
     t4 = (*out_edx);
     if ((uint8_t)t2 != 0u)
@@ -77,7 +75,7 @@ L_10095ece: ;
     }
     edx = t4;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
+    pnx_esp = pnx_sp0_src - 0xcu;
     t5 = CalcMove_fn_10095680(XI_CAST(struct CalcMove *, arg1), 0xffu);
     t6 = (*out_ecx);
     t7 = (*out_edx);
@@ -89,7 +87,7 @@ L_10095ece: ;
     ecx = t6;
     edx = t7;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
+    pnx_esp = pnx_sp0_src - 0xcu;
     t8 = CalcMove_fn_100956a0(XI_CAST(struct CalcMove *, ecx), 0xffu);
     t9 = (*out_ecx);
     t10 = (*out_edx);
@@ -100,7 +98,7 @@ L_10095ece: ;
     }
     ecx = t9;
     edx = t10;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
+    pnx_esp = pnx_sp0_src - 0xcu;
     t11 = XiAtelBuff_fn_10095790(XI_CAST(struct XiAtelBuff *, ecx), 0xffu);
     t12 = (*out_ecx);
     if ((uint8_t)t11 == 0u)
@@ -133,8 +131,8 @@ L_10095f16: ;
     }
     eax = eax >> 4u;
     if (xi_ld16(XI_PTR(unsigned char *, arg1) + (358)) != 0u) goto L_10095f72;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    (XiAtelBuff_fn_10092900(XI_CAST(struct XiAtelBuff *, arg1), edx, 0u, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    pnx_esp = pnx_sp0_src - 0xcu;
+    (XiAtelBuff_fn_10092900(XI_CAST(struct XiAtelBuff *, arg1), edx, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t14 = xi_ld32(XI_PTR(unsigned char *, arg1) + (296)) & 0xbfffffffu;
     t15 = xi_ld32(XI_PTR(unsigned char *, arg1) + (288));
     xi_st32(XI_PTR(unsigned char *, arg1) + (296), (uint32_t)(t14));
@@ -147,8 +145,8 @@ L_10095f12: ;
     goto L_10095f16;
 L_10095f72: ;
     if ((uint8_t)ecx != 1u) goto L_10095fd3;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    (XiAtelBuff_fn_10092900(XI_CAST(struct XiAtelBuff *, arg1), edx, 0u, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    pnx_esp = pnx_sp0_src - 0xcu;
+    (XiAtelBuff_fn_10092900(XI_CAST(struct XiAtelBuff *, arg1), edx, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t17 = xi_ld32(XI_PTR(unsigned char *, arg1) + (288));
     t18 = xi_ld32(XI_PTR(unsigned char *, arg1) + (296));
     xi_st8(XI_PTR(unsigned char *, arg1) + (238), (uint8_t)(2u));
@@ -161,8 +159,8 @@ L_10095fab: ;
     {
         if ((uint8_t)ecx == 0u)
         {
-            xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-            (XiAtelBuff_fn_10092900(XI_CAST(struct XiAtelBuff *, arg1), edx, 0u, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            pnx_esp = pnx_sp0_src - 0xcu;
+            (XiAtelBuff_fn_10092900(XI_CAST(struct XiAtelBuff *, arg1), edx, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t20 = xi_ld32(XI_PTR(unsigned char *, arg1) + (288));
             xi_st8(XI_PTR(unsigned char *, arg1) + (238), (uint8_t)(0u));
             t21 = (t20 & 0xffffffdfu) | 0x10u;

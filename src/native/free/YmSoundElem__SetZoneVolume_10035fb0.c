@@ -4,13 +4,11 @@
 #include "SqsSeVolumeDirect_10038470.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
-void YmSoundElem__SetZoneVolume(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t in_fswx, uint32_t machine_edx, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void YmSoundElem__SetZoneVolume(unsigned char *self, uint32_t in_edx, uint32_t in_fswx, uint32_t pnx_sp0_src, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 double d2;
     double d3;
     double d4;
@@ -51,14 +49,14 @@ double d2;
     *out_edx = in_edx;
     d4 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x10351708u)) * (double)(XI_GLOBAL(float, 0x1032a34cu)));
     xi_fpush(pnx_st, pnx_top, d4);
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t5 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
-    t6 = in_ecx;
-    t7 = machine_edx;
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t5 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
+    t6 = (*out_ecx);
+    t7 = (*out_edx);
     *out_eax = (XI_GLOBAL(uint32_t, 0x10463910u));
     t8 = (XI_GLOBAL(uint32_t, 0x10463910u));
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
-    t9 = (SqsSeVolumeDirect(t8, t5, 0u, eax, &pnx_callee_eax), 0u);
+    pnx_esp = pnx_sp0_src - 0x4u;
+    t9 = (SqsSeVolumeDirect(t8, t5, 0u, eax, (pnx_esp - 0x10u), &pnx_callee_eax), 0u);
     return;
 L_1003600e: ;
 L_10036010: ;

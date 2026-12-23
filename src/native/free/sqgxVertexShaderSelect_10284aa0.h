@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void sqgxVertexShaderSelect(uint32_t in_ebp);
+void sqgxVertexShaderSelect(uint32_t in_ebp, uint32_t pnx_sp0_src);

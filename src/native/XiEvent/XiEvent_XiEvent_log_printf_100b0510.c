@@ -3,11 +3,10 @@
 #include "XiEvent_XiEvent_log_printf_100b0510.h"
 #include "ErrorReport_NoOpVarargsB_10017d30.h"
 
-void XiEvent_XiEvent_log_printf(struct XiEvent *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax)
+void XiEvent_XiEvent_log_printf(struct XiEvent *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t pnx_sp0_src)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     if ((self->field_0x244) == 8u)
     {
@@ -22,7 +21,7 @@ uint32_t eax;
 ;
     return;
 L_100b0549: ;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     (ErrorReport_NoOpVarargsB(), 0u);
     self->RetFlag = (uint8_t)(1u);
 ;

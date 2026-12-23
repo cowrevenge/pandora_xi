@@ -3,11 +3,10 @@
 #include "FaqWndMainW_do_do_char_equals_nonzero_shared_step_1010dda0.h"
 #include "FaqWndMainW_do_char_equals_nonzero_shared_step_1010dcc0.h"
 
-void FaqWndMainW_do_do_char_equals_nonzero_shared_step(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
+void FaqWndMainW_do_do_char_equals_nonzero_shared_step(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[120];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 80;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x30u;
 uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
@@ -31,7 +30,7 @@ uint32_t eax;
         eax = xi_ld32(XI_PTR(unsigned char *, arg2) + (4));
         esi = xi_ld32(XI_PTR(unsigned char *, eax) + (4));
     }
-    ebx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24));
+    ebx = (uint32_t)(pnx_sp0_src + (uint32_t)(-24));
     ebp = 3u;
 L_1010ddc2: ;
     xi_st32(XI_PTR(unsigned char *, ebx) + (0), (uint32_t)(0u));
@@ -88,7 +87,7 @@ L_1010ddd8: ;
         esi = xi_ld32(XI_PTR(unsigned char *, eax) + (4));
     }
     ebp = 3u;
-    edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12));
+    edi = (uint32_t)(pnx_sp0_src + (uint32_t)(-12));
 L_1010de23: ;
     xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(0u));
     if (esi != 0u)
@@ -133,12 +132,12 @@ L_1010de39: ;
         edi = edi + 4u;
         goto L_1010de23;
     }
-    xi_st32(pnx_sp0 + (-44), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24))));
-    xi_st32(pnx_sp0 + (-48), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))));
-    *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24));
-    *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12));
-    xi_st32(pnx_sp0 + (-52), xi_ld32(pnx_sp0 + (-40)));
-    t1 = (uint32_t)(uintptr_t)(FaqWndMainW_do_char_equals_nonzero_shared_step((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24))));
+    xi_st32(pnx_sp0 + (-44), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-24))));
+    xi_st32(pnx_sp0 + (-48), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-12))));
+    *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-24));
+    *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-12));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x34u);
+    t1 = (uint32_t)(uintptr_t)(FaqWndMainW_do_char_equals_nonzero_shared_step((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), (uint32_t)(pnx_sp0_src + (uint32_t)(-24)), (uint32_t)(pnx_sp0_src + (uint32_t)(-24))));
     t2 = (*out_edx);
     *out_edx = t2;
     return;

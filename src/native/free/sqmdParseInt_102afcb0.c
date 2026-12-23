@@ -4,17 +4,16 @@
 #include "free_ftol_10311c6c_10311c6c.h"
 #include "sqmdParseFloat_102afce0.h"
 
-uint32_t sqmdParseInt(uint32_t param_1, uint32_t eax, uint32_t ecx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uint32_t sqmdParseInt(uint32_t param_1, uint32_t eax, uint32_t ecx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[76];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 36;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
 const unsigned char *local_addr = pnx_sp0 - (4);
     /* push ecx; lea eax,[esp]; push eax; call FUN_102afce0; add esp,4 */
-    uint32_t result = sqmdParseFloat((uint32_t)(uintptr_t)(local_addr), 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    uint32_t result = sqmdParseFloat((uint32_t)(uintptr_t)(local_addr), 0u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
 
     /* test al,al ; je fail */
     if ((result & 0xFFu) == 0u)

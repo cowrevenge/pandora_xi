@@ -6,11 +6,10 @@
 #include "gcGroupStrike2Set_100e9220.h"
 #include "operator_delete_10311bf0.h"
 
-void ComlinkKickCallBack(unsigned char *self, uint32_t arg2, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void ComlinkKickCallBack(unsigned char *self, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -33,8 +32,8 @@ uint32_t eax;
     {
         *out_edx = in_edx;
         t1 = (XI_GLOBAL(uint32_t, 0x10663524u));
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        t2 = YkWndSearchList_GetCurData(XI_CAST(unsigned char *, t1));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+        t2 = YkWndSearchList_GetCurData(XI_CAST(unsigned char *, t1), (pnx_esp - 0x4u));
         t3 = (*out_ecx);
         t4 = (*out_edx);
         if (t2 == 0u)
@@ -49,8 +48,8 @@ uint32_t eax;
             edx = t4;
             *out_ecx = ecx;
             *out_edx = edx;
-            xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-            gcGroupStrike2Set(XI_CAST(unsigned char *, 1u), eax + 8u, eax + 8u, 0u, edx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+            gcGroupStrike2Set(XI_CAST(unsigned char *, 1u), eax + 8u, eax + 8u, 0u, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
             t5 = (*out_ecx);
             t6 = (*out_edx);
             ecx = t5;
@@ -66,7 +65,7 @@ uint32_t eax;
         eax = (XI_GLOBAL(uint32_t, 0x1066355cu));
         *out_eax = eax;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         t7 = operator_delete(eax, eax);
         t8 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x1066355cu) = (uint32_t)(0u);
@@ -76,8 +75,8 @@ uint32_t eax;
     }
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t9 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1037f3e4u, edx, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    pnx_esp = pnx_sp0_src - 0x0u;
+    t9 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1037f3e4u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t10 = (*out_edx);
     *out_edx = t10;
     return;

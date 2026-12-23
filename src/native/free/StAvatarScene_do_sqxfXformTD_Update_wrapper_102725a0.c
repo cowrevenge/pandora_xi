@@ -3,8 +3,9 @@
 #include "StAvatarScene_do_sqxfXformTD_Update_wrapper_102725a0.h"
 #include "StAvatarScene_do_sqxfXformTD_Update_10272540.h"
 
-void StAvatarScene_do_sqxfXformTD_Update_wrapper(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void StAvatarScene_do_sqxfXformTD_Update_wrapper(uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -14,7 +15,7 @@ void StAvatarScene_do_sqxfXformTD_Update_wrapper(uint32_t in_eax, uint32_t *out_
     int iVar1;
     iVar1 = 0;
       do {
-        (StAvatarScene_do_sqxfXformTD_Update(iVar1, iVar1, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        (StAvatarScene_do_sqxfXformTD_Update(iVar1, (pnx_esp - 0x8u), iVar1, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
         iVar1 = iVar1 + 1;
       } while (iVar1 < 5);
       return;

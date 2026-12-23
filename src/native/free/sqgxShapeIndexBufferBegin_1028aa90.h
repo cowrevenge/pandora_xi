@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void sqgxShapeIndexBufferBegin();
+void sqgxShapeIndexBufferBegin(uint32_t pnx_sp0_src);

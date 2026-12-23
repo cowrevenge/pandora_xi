@@ -6,11 +6,10 @@
 #include "FsMacroEditOne_get_active_modifier_key_101a44b0.h"
 #include "XiTextInputContext_getString_101c5e50.h"
 
-void FsMacroEditMenu__updateCurrent(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void FsMacroEditMenu__updateCurrent(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[88];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 48;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x10u;
 uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
@@ -42,15 +41,15 @@ uint32_t eax;
 E_101a5da0:
     *out_edx = -((uint8_t)(xi_ld8(XI_PTR(unsigned char *, xi_ld32(self + (24))) + (12)) - 1u) != 0u) & 0xau;
     t1 = xi_ld8(XI_PTR(unsigned char *, xi_ld32(self + (24))) + (12));
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
     t2 = (FsMacroEditOne_get_active_modifier_key(XI_CAST(uint32_t *, xi_ld32(self + (24))), (uint32_t *)(uintptr_t)(out_eax)), 0u);
     t3 = (*out_edx);
     eax = t2;
     edx = t3;
 E_101a5dba:
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t4 = XiTextInputContext_getString(XI_CAST(unsigned char *, xi_ld32(self + (68))), 0u, 0u, eax, (*out_edx), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
+    t4 = XiTextInputContext_getString(XI_CAST(unsigned char *, xi_ld32(self + (68))), 0u, 0u, eax, (*out_edx), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     t5 = (*out_edx);
     ebp = edx + (uint32_t)(int8_t)eax;
     eax = t4;
@@ -58,8 +57,8 @@ E_101a5dba:
 E_101a5dc9:
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t6 = FsMacroContainer_FsMacroContainer_setName(XI_CAST(struct FsMacroContainer *, xi_ld32(self + (20))), ebp, eax, (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
+    t6 = FsMacroContainer_FsMacroContainer_setName(XI_CAST(struct FsMacroContainer *, xi_ld32(self + (20))), ebp, eax, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx));
     t7 = (*out_edx);
     eax = t6;
     edx = t7;
@@ -69,16 +68,16 @@ E_101a5dd3:
 L_101a5dd8: ;
 E_101a5dd8:
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t8 = XiTextInputContext_getString(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ebx) + (0))), 0u, 0u, eax, (*out_edx), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
+    t8 = XiTextInputContext_getString(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ebx) + (0))), 0u, 0u, eax, (*out_edx), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     t9 = (*out_edx);
     eax = t8;
     edx = t9;
 E_101a5de1:
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t10 = FsMacroContainer_FsMacroContainer_setLine(XI_CAST(struct FsMacroContainer *, xi_ld32(self + (20))), ebp, edi, eax, (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
+    t10 = FsMacroContainer_FsMacroContainer_setLine(XI_CAST(struct FsMacroContainer *, xi_ld32(self + (20))), ebp, edi, eax, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
     t11 = (*out_edx);
     eax = t10;
     edx = t11;

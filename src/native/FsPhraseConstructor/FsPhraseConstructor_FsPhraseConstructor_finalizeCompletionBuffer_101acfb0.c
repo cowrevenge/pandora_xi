@@ -3,12 +3,11 @@
 #include "FsPhraseConstructor_FsPhraseConstructor_finalizeCompletionBuffer_101acfb0.h"
 #include "FsPhraseConstructor_FsPhraseConstructor_convertPhrase_101ac990.h"
 
-uint32_t FsPhraseConstructor_FsPhraseConstructor_finalizeCompletionBuffer(struct FsPhraseConstructor *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t *out_edx)
+uint32_t FsPhraseConstructor_FsPhraseConstructor_finalizeCompletionBuffer(struct FsPhraseConstructor *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
-    unsigned char pnx_frame[164];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 124;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x5cu;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
@@ -28,7 +27,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-60), (uint32_t)(in_ebp));
     xi_st32(pnx_sp0 + (-64), (uint32_t)(in_esi));
     xi_st32(pnx_sp0 + (-68), (uint32_t)(in_edi));
-    eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-50));
+    eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-50));
     ecx = 0xcu;
 L_101acfc4: ;
     xi_st8(XI_PTR(unsigned char *, eax) + (-2), (uint8_t)(0u));
@@ -53,8 +52,8 @@ L_101acfc4: ;
 ;
         t3 = ecx + (uint32_t)(uintptr_t)(self) + t2 + 0x6c4u;
         xi_st32(pnx_sp0 + (-80), (uint32_t)(t3));
-        xi_st32(pnx_sp0 + (-96), xi_ld32(pnx_sp0 + (-60)));
-        pnx_gcall(0x10314a10u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(t3), (uint32_t)(uintptr_t)(t1), (uint32_t)(uintptr_t)(eax - ecx), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x60u);
+        pnx_gcall_at(pnx_esp, 0x10314a10u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(t3), (uint32_t)(uintptr_t)(t1), (uint32_t)(uintptr_t)(eax - ecx), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
         edi = (uint32_t)(uintptr_t)(self) + (self->m_cursorPos) + 0x6c4u;
     }
     else
@@ -88,8 +87,8 @@ L_101acfc4: ;
 ;
     self->m_completionConvertedLen = (void *)(uintptr_t)(0u);
 ;
-    xi_st32(pnx_sp0 + (60), xi_ld32(pnx_sp0 + (-68)));
-    t10 = FsPhraseConstructor_FsPhraseConstructor_convertPhrase(XI_PTRP(struct FsPhraseConstructor *, self), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x88cu), t9, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x6c4u), t8, 0u, 0u, 0u, 0u, (uint32_t)(uintptr_t)(self), edi, (*out_edx), esi, (*out_edx), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+    pnx_esp = pnx_sp0_src - 0x3cu;
+    t10 = FsPhraseConstructor_FsPhraseConstructor_convertPhrase(XI_PTRP(struct FsPhraseConstructor *, self), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x88cu), t9, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x6c4u), t8, 0u, 0u, in_ebp, in_ebx, edi, (*out_edx), esi, (pnx_esp - 0x1cu), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
     self->m_convertedLen = (uint32_t)(t10);
 ;
     self->field_0xc78 = (uint8_t)(1u);

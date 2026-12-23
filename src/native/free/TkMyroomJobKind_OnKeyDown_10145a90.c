@@ -8,14 +8,13 @@
 #include "YmSePlayBeep_10037c50.h"
 #include "ntGameTimeGet_101039e0.h"
 
-void TkMyroomJobKind_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void TkMyroomJobKind_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -85,8 +84,8 @@ uint32_t eax;
                 loc_c = arg2;
             }
             *out_edx = (uint32_t)(int16_t)arg2;
-            xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-            (YkMyroom_fn_101d52d0(XI_CAST(struct YkMyroom *, ecx), loc_c, loc_8, arg2, (*out_edx), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+            (YkMyroom_fn_101d52d0(XI_CAST(struct YkMyroom *, ecx), loc_c, loc_8, arg2, (*out_edx), (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t5 = (*out_ecx);
             t6 = (*out_edx);
             ecx = t5;
@@ -99,8 +98,8 @@ uint32_t eax;
         if (xi_ld32(self + (20)) != 1u)
         {
             *out_edx = (uint32_t)(int16_t)arg2;
-            xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-            (YkMyroom_fn_101d32c0(XI_CAST(struct YkMyroom *, ecx), 0u, arg2, arg2, (*out_edx), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            pnx_esp = pnx_sp0_src - 0x4u;
+            (YkMyroom_fn_101d32c0(XI_CAST(struct YkMyroom *, ecx), 0u, arg2, arg2, (*out_edx), (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t3 = (*out_ecx);
             t4 = (*out_edx);
             ecx = t3;
@@ -109,8 +108,8 @@ uint32_t eax;
         else
         {
             *out_edx = (uint32_t)(int16_t)arg2;
-            xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-            (YkMyroom_fn_101d32c0(XI_CAST(struct YkMyroom *, ecx), arg2, 0u, arg2, (*out_edx), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            pnx_esp = pnx_sp0_src - 0x4u;
+            (YkMyroom_fn_101d32c0(XI_CAST(struct YkMyroom *, ecx), arg2, 0u, arg2, (*out_edx), (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t1 = (*out_ecx);
             t2 = (*out_edx);
             ecx = t1;
@@ -118,16 +117,16 @@ uint32_t eax;
         }
     }
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+    pnx_esp = pnx_sp0_src - 0x4u;
     t7 = YkMyroom_SetJobChange(6u);
     t8 = (*out_edx);
     *out_edx = t8;
-    (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), t7, edx, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), t7, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t9 = (*out_ecx);
     t10 = (*out_edx);
     *out_edx = t10;
     t11 = (XI_GLOBAL(uint32_t, 0x105782b4u));
-    t12 = (ntGameTimeGet(eax, ecx, edx, &pnx_callee_eax), 0u);
+    t12 = (ntGameTimeGet((pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t13 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, t11) + (24), (uint32_t)(t12 + 3u));
     *out_edx = t13;
@@ -135,8 +134,8 @@ uint32_t eax;
 L_10145b37: ;
     *out_eax = arg2;
     *out_edx = (uint32_t)(int16_t)arg2;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t14 = (YmSePlayBeep(XI_CAST(unsigned char *, ecx), ecx, edx, 0u, edx, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    pnx_esp = pnx_sp0_src - 0x4u;
+    t14 = (YmSePlayBeep(XI_CAST(unsigned char *, ecx), edx, 0u, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t15 = (*out_edx);
     eax = t14;
     edx = t15;

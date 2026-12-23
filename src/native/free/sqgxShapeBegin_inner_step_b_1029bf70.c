@@ -3,11 +3,10 @@
 #include "sqgxShapeBegin_inner_step_b_1029bf70.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
-void sqgxShapeBegin_inner_step_b(uint32_t in_fswx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+void sqgxShapeBegin_inner_step_b(uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 double d12;
     double d18;
     double d2;
@@ -125,7 +124,7 @@ L_1029bfe6: ;
             *out_edx = edx;
             d7 = xi_fr(pnx_fcw, (double)(int32_t)t6 * (double)arg_0xc);
             xi_fpush(pnx_st, pnx_top, d7);
-            xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-28)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             t8 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
             t9 = (*out_ecx);
             t10 = (*out_edx);
@@ -154,7 +153,7 @@ L_1029c099: ;
                 *out_edx = edx;
                 d18 = xi_fr(pnx_fcw, (double)(int32_t)t17 * (double)arg_0xc);
                 xi_fpush(pnx_st, pnx_top, d18);
-                xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
+                pnx_esp = pnx_sp0_src - 0x1cu;
                 t19 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
                 t20 = (*out_ecx);
                 t21 = (*out_edx);

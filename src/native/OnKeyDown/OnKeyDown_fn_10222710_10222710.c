@@ -4,11 +4,10 @@
 #include "CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac_1015e790.h"
 #include "KaListBox_OnKeyDown_10222150.h"
 
-void OnKeyDown_fn_10222710(uint32_t pnx_entry, struct OnKeyDown *self, uint32_t arg2, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void OnKeyDown_fn_10222710(uint32_t pnx_entry, struct OnKeyDown *self, uint32_t arg2, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[76];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 36;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
 uint32_t eax;
     uint32_t ecx;
     uint32_t t1;
@@ -48,8 +47,8 @@ E_1022271f:
 E_10222722:
     *out_eax = arg2;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = (KaListBox_OnKeyDown(XI_PTRP(unsigned char *, self), ecx, arg2, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
+    t1 = (KaListBox_OnKeyDown(XI_PTRP(unsigned char *, self), ecx, arg2, (*out_edx), (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t2 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t2;
@@ -62,13 +61,13 @@ E_10222746:
     t4 = (uint8_t)arg_0x4;
     *out_eax = eax;
     *out_edx = t4;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t5 = pnx_gcall((uint32_t)(uintptr_t)((self->field_0x64)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t4));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
+    t5 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)((self->field_0x64)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t4));
     t6 = (*out_edx);
     t7 = (t5 & 0xffffff00u) | (self->field_0x70);
     t8 = (self->field_0x8);
     *out_edx = t6;
-    t9 = (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t8, t7, t7, (*out_edx), (*out_edx), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t9 = (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t8, t7, t7, (*out_edx), (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t10 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t10;

@@ -4,12 +4,11 @@
 #include "GNString__copyData_101092c0.h"
 #include "fn_103147f1_103147f1.h"
 
-uint32_t GNString__copyData_wrapper_step__copyData(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t GNString__copyData_wrapper_step__copyData(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
@@ -41,8 +40,8 @@ uint32_t eax;
         {
             t1 = xi_ld32(XI_PTR(unsigned char *, eax) + (4));
             *out_edx = in_edx;
-            xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-            GNString__copyData((unsigned char *)(uintptr_t)(uintptr_t)(self), t1, 0u, t1, 0u, (*out_edx), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+            GNString__copyData((unsigned char *)(uintptr_t)(uintptr_t)(self), t1, 0u, t1, 0u, (*out_edx), (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
             t2 = (*out_ecx);
             t3 = (*out_edx);
             ecx = t2;
@@ -76,8 +75,8 @@ L_10109a1a: ;
     if ((uint16_t)edi >= (uint16_t)arg2) goto L_10109aac;
 L_10109a23: ;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t4 = fn_103147f1(XI_CAST(unsigned char *, ecx), (uint8_t)eax, edx, edx, (uint32_t *)(uintptr_t)(out_edx));
+    pnx_esp = pnx_sp0_src - 0x10u;
+    t4 = fn_103147f1(XI_CAST(unsigned char *, ecx), (uint8_t)eax, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
     t5 = (*out_ecx);
     t6 = (*out_edx);
     if (t4 == 0u)
@@ -122,8 +121,8 @@ L_10109a3f: ;
     edi = edi + 1u;
 L_10109a55: ;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t7 = fn_103147f1(XI_CAST(unsigned char *, ecx), (uint8_t)eax, edx, edx, (uint32_t *)(uintptr_t)(out_edx));
+    pnx_esp = pnx_sp0_src - 0x10u;
+    t7 = fn_103147f1(XI_CAST(unsigned char *, ecx), (uint8_t)eax, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
     t8 = (*out_ecx);
     t9 = (*out_edx);
     if (t7 != 0u)

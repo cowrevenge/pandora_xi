@@ -2,11 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sq_do_SetIdentity_thunk_shared_step_1027eeb0.h"
 
-void sq_do_SetIdentity_thunk_shared_step(unsigned char *self, uint32_t arg4, uint32_t arg2, uint32_t arg3, uint32_t in_fswx, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+void sq_do_SetIdentity_thunk_shared_step(unsigned char *self, uint32_t arg4, uint32_t arg2, uint32_t arg3, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-    unsigned char pnx_frame[76];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 36;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 double d1;
     double d10;
     double d2;

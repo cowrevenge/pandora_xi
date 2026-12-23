@@ -3,11 +3,10 @@
 #include "RecvGmScitem_forward_helper_100ae390.h"
 #include "RecvGmScitem_forward_helper_step_GetInstance_10229530.h"
 
-void RecvGmScitem_forward_helper(uint32_t param, uint32_t arg_0x4)
+void RecvGmScitem_forward_helper(uint32_t param, uint32_t pnx_sp0_src, uint32_t arg_0x4)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 arg_0x4 = (uint32_t)(param);
-    (RecvGmScitem_forward_helper_step_GetInstance(param), 0u);
+    (RecvGmScitem_forward_helper_step_GetInstance(param, (pnx_esp - 0x8u)), 0u);
 }

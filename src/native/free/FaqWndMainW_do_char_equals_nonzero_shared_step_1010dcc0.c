@@ -2,11 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FaqWndMainW_do_char_equals_nonzero_shared_step_1010dcc0.h"
 
-uint32_t FaqWndMainW_do_char_equals_nonzero_shared_step(unsigned char *self, uint32_t arg1, uint32_t arg_0x8)
+uint32_t FaqWndMainW_do_char_equals_nonzero_shared_step(unsigned char *self, uint32_t arg1, uint32_t pnx_sp0_src, uint32_t arg_0x8)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 uint32_t cf;
     uint32_t eax;
     uint32_t ebp;

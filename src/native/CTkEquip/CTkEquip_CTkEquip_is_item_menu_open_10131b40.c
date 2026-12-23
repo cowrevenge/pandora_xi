@@ -3,13 +3,12 @@
 #include "CTkEquip_CTkEquip_is_item_menu_open_10131b40.h"
 #include "CTkEquip_CloseEquip_101332d0.h"
 
-uint32_t CTkEquip_CTkEquip_is_item_menu_open(struct CTkEquip *self, uint32_t in_edx, uint32_t *out_eax)
+uint32_t CTkEquip_CTkEquip_is_item_menu_open(struct CTkEquip *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax)
 {
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t edx;
     uint32_t t1;
@@ -34,8 +33,8 @@ uint32_t eax;
     return (eax & 0xffffff00u) | 1u;
 L_10131b5a: ;
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t1 = (CTkEquip_CloseEquip(XI_PTRP(uint32_t *, self), eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t1 = (CTkEquip_CloseEquip(XI_PTRP(uint32_t *, self), eax, (pnx_esp - 0x4u), &pnx_callee_ecx, &pnx_callee_edx), 0u);
     return t1 & 0xffffff00u;
     return eax;
 }

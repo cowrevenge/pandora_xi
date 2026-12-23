@@ -6,13 +6,12 @@
 #include "FsCandidateList_free_101b48b0.h"
 #include "TextInputFiles_AllocZeroed_101907a0.h"
 
-void FsTextInput_alloc_candidate_list(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void FsTextInput_alloc_candidate_list(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[88];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 48;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x10u;
 uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
@@ -40,8 +39,8 @@ uint32_t eax;
     default: break;
     }
 E_101b47b0:
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    (FsCandidateList_free((unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, in_eax, in_edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+    (FsCandidateList_free((unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, in_eax, in_edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t1 = (*out_ecx);
     t2 = (*out_edx);
     if ((int32_t)arg1 > 60)
@@ -66,8 +65,8 @@ E_101b47d8:
     xi_st8(self + (8672), (uint8_t)(1u));
     t3 = (arg1 << 4u) + 4u;
     *out_eax = t3;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
-    t4 = Allocator_Generic(t3, (*out_eax), edx, (uint32_t *)(uintptr_t)(out_edx));
+    pnx_esp = pnx_sp0_src - 0x4u;
+    t4 = Allocator_Generic(t3, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
     t5 = (*out_edx);
     if (t4 == 0u)
     {
@@ -98,7 +97,7 @@ L_101b4807: ;
 E_101b4807:
             *out_eax = eax;
             *out_edx = edx;
-            xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-16)));
+            pnx_esp = pnx_sp0_src - 0x10u;
             t6 = (FsCandidateItem_ctor(XI_CAST(uint32_t *, edx)), 0u);
             t7 = (*out_edx);
             if (ebp != 1u)
@@ -116,8 +115,8 @@ E_101b4814: ;
 E_101b4819:
     xi_st32(self + (8660), (uint32_t)(arg1));
     xi_st32(self + (8656), (uint32_t)(ebx));
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-8)));
-    (TextInputFiles_AllocZeroed((uint32_t)(uintptr_t)(self + 0x21d8u), XI_CAST(unsigned char *, arg2), 0x1037c72cu, in_ebx, 0u, eax, ecx, 0u, edx, 0u, 0u, edx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+    (TextInputFiles_AllocZeroed((uint32_t)(uintptr_t)(self + 0x21d8u), XI_CAST(unsigned char *, arg2), 0x1037c72cu, in_ebx, 0u, eax, 0u, edx, 0u, 0u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     xi_st32(self + (8668), (uint32_t)(arg2));
     *out_ebx = in_ebx;
     *out_esi = in_esi;

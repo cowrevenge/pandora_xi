@@ -3,11 +3,10 @@
 #include "MD5Update_100ddec0.h"
 #include "MD5Final_shared_step_100de010.h"
 
-void MD5Update(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_edx)
+void MD5Update(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[160];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 120;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x58u;
 uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
@@ -59,7 +58,7 @@ L_100ddefc: ;
 L_100ddf0f: ;
             t3 = ((xi_ld8(XI_PTR(unsigned char *, eax) + (1)) << 8u | xi_ld8(XI_PTR(unsigned char *, eax) + (0))) << 8u | xi_ld8(XI_PTR(unsigned char *, eax) + (-1))) << 8u | xi_ld8(XI_PTR(unsigned char *, eax) + (-2));
             t4 = xi_ld8(XI_PTR(unsigned char *, eax) + (-2));
-            xi_st32(XI_PTR(unsigned char *, esi * 4u + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), (uint32_t)(t3));
+            xi_st32(XI_PTR(unsigned char *, esi * 4u + (uint32_t)(pnx_sp0_src + (uint32_t)(-64))), (uint32_t)(t3));
             if (esi + 1u < 0x10u)
             {
                 eax = eax + 4u;
@@ -67,12 +66,12 @@ L_100ddf0f: ;
                 goto L_100ddf0f;
             }
             edx = t4;
-            xi_st32(pnx_sp0 + (-84), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))));
+            xi_st32(pnx_sp0 + (-84), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-64))));
             xi_st32(pnx_sp0 + (-88), (uint32_t)(arg1 + 8u));
             *out_edx = edx;
-            xi_st32(pnx_sp0 + (-92), xi_ld32(pnx_sp0 + (-80)));
-            (MD5Final_shared_step(arg1 + 8u, (uint32_t)(uintptr_t)(pnx_sp0 + (-64))), 0u);
-            t5 = in_edx;
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x5cu);
+            (MD5Final_shared_step(arg1 + 8u, (uint32_t)(pnx_sp0_src + (uint32_t)(-64)), (uint32_t)(pnx_sp0_src + (uint32_t)(-64))), 0u);
+            t5 = (*out_edx);
             eax = 0u;
             edx = t5;
         }

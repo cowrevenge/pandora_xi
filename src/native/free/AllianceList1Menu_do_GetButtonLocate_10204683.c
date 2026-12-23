@@ -7,16 +7,15 @@
 #include "YkWindows_do_GetButtonStatus_10201f80.h"
 #include "YkWindows_do_GetButtonStatus_a_10201f50.h"
 
-void AllianceList1Menu_do_GetButtonLocate(uint32_t pnx_entry, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void AllianceList1Menu_do_GetButtonLocate(uint32_t pnx_entry, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[120];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 72;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x28u;
 uint32_t eax;
     uint32_t edi;
     uint32_t edx;
@@ -71,9 +70,9 @@ E_10204692:
 E_102046db:
         xi_st32(pnx_sp0 + (-28), (uint32_t)(esi));
         *out_eax = eax;
-        xi_st32(pnx_sp0 + (-44), xi_ld32(pnx_sp0 + (-12)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
 
-        t10 = (YkWindows_do_GetButtonStatus(XI_CAST(unsigned char *, in_ebp), esi, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t10 = (YkWindows_do_GetButtonStatus(XI_CAST(unsigned char *, in_ebp), esi, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t11 = (*out_edx);
         eax = t10;
         edx = t11;
@@ -84,7 +83,7 @@ E_10204697:
         xi_st32(pnx_sp0 + (-28), (uint32_t)(1u));
         xi_st32(pnx_sp0 + (-32), (uint32_t)(1u));
         xi_st32(pnx_sp0 + (-36), (uint32_t)(esi));
-        xi_st32(pnx_sp0 + (-40), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4))));
+        xi_st32(pnx_sp0 + (-40), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
         t2 = xi_ld32(XI_PTR(unsigned char *, in_ebp) + (8));
         xi_st16(pnx_sp0 + (-8), (uint16_t)(0u));
         xi_st16(pnx_sp0 + (-6), (uint16_t)(0u));
@@ -92,10 +91,10 @@ E_10204697:
         xi_st16(pnx_sp0 + (-2), (uint16_t)(0u));
         *out_ebx = 0u;
         *out_edi = edi;
-        *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4));
-        xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-12)));
+        *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(4));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
 
-        t3 = (CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, t2), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)), esi, 1u, 1u, 0u, edi, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t3 = (CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, t2), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), esi, 1u, 1u, 0u, edi, edx, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         eax = t3;
 E_102046bd:
         xi_st32(pnx_sp0 + (-28), (uint32_t)(edi));
@@ -106,18 +105,18 @@ E_102046bd:
         xi_st32(pnx_sp0 + (-40), (uint32_t)(1u));
         *out_eax = eax;
         *out_edx = t5;
-        xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-12)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
 
-        t6 = (YkPartyListBaseSubA_do_GetStateColor(XI_CAST(unsigned char *, in_ebp), 1u, t5, t4, edi, 0u, edi, esi, 0u, 0u, 0u, 0u, 0u, edi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t6 = (YkPartyListBaseSubA_do_GetStateColor(XI_CAST(unsigned char *, in_ebp), 1u, t5, t4, edi, 0u, edi, esi, 0u, in_of, 0u, in_sf, in_zf, (pnx_esp - 0x14u), edi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t7 = (*out_edx);
         eax = t6;
         edx = t7;
 E_102046d1:
         xi_st32(pnx_sp0 + (-28), (uint32_t)(esi));
         *out_eax = eax;
-        xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-12)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
 
-        t8 = (YkWindows_do_GetButtonStatus_a(esi, eax, edi, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t8 = (YkWindows_do_GetButtonStatus_a(esi, eax, edi, (pnx_esp - 0x8u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t9 = (*out_edx);
         eax = t8;
         edx = t9;
@@ -140,9 +139,9 @@ E_102046ef:
     xi_st32(pnx_sp0 + (-36), (uint32_t)(1u));
     *out_edi = edi;
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-12)));
+    pnx_esp = pnx_sp0_src - 0x18u;
 
-    t12 = YkPartyListBaseSubA_do_GetTargetCharID(0u, XI_CAST(unsigned char *, in_ebp), 1u, 0xffffffffu, 0xffffffffu, in_df, in_ebp, in_ebx, edi, edx, esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_ebx, edi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t12 = YkPartyListBaseSubA_do_GetTargetCharID(0u, XI_CAST(unsigned char *, in_ebp), 1u, 0xffffffffu, 0xffffffffu, in_df, in_ebp, in_ebx, edi, edx, esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_ebx, edi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t13 = (*out_edx);
     eax = t12;
     edx = t13;

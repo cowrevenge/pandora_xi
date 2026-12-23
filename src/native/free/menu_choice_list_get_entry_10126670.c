@@ -3,12 +3,11 @@
 #include "menu_choice_list_get_entry_10126670.h"
 #include "CTkObList_GetNext_10126520.h"
 
-uint32_t menu_choice_list_get_entry(unsigned char *self, uint32_t in_eax, uint32_t in_edi, uint32_t in_esi, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edi)
+uint32_t menu_choice_list_get_entry(unsigned char *self, uint32_t in_eax, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edi)
 {
     uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[84];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 44;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0xcu;
 uint32_t eax;
     uint32_t edi;
     uint32_t zf;
@@ -28,9 +27,9 @@ uint32_t eax;
         xi_st32(pnx_sp0 + (-8), (uint32_t)(in_edi));
         edi = eax;
 L_1012668b: ;
-        xi_st32(pnx_sp0 + (-12), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4))));
-        xi_st32(pnx_sp0 + (-16), xi_ld32(pnx_sp0 + (-8)));
-        CTkObList_GetNext((uint32_t)(uintptr_t)(pnx_sp0 + (4)), (uint32_t)(uintptr_t)(pnx_sp0 + (4)), &pnx_callee_edx);
+        xi_st32(pnx_sp0 + (-12), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x10u);
+        CTkObList_GetNext((uint32_t)(pnx_sp0_src + (uint32_t)(4)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), &pnx_callee_edx);
         if (edi != 1u)
         {
             edi = edi - 1u;

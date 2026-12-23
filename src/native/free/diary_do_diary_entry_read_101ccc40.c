@@ -5,15 +5,14 @@
 #include "diary_entry_delete_101ccba0.h"
 #include "diary_entry_read_101cc720.h"
 
-uint32_t diary_do_diary_entry_read(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_edx)
+uint32_t diary_do_diary_entry_read(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[172];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 132;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x64u;
 uint32_t eax;
     uint32_t edx;
     uint32_t t1;
@@ -26,11 +25,11 @@ uint32_t eax;
 ;
     xi_st32(pnx_sp0 + (-88), (uint32_t)(in_esi));
     xi_st32(pnx_sp0 + (-92), (uint32_t)(in_edi));
-    xi_st32(pnx_sp0 + (-96), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-84))));
+    xi_st32(pnx_sp0 + (-96), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-84))));
     xi_st32(pnx_sp0 + (-100), (uint32_t)(arg1));
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (-104), xi_ld32(pnx_sp0 + (-92)));
-    t1 = (uint32_t)(uintptr_t)(diary_entry_read(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-84)), in_ebp, in_ebx, (uint32_t)(uintptr_t)(self), in_edi, edx, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x68u);
+    t1 = (uint32_t)(uintptr_t)(diary_entry_read(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, (uint32_t)(pnx_sp0_src + (uint32_t)(-84)), in_ebp, in_ebx, in_edi, in_esi, in_esi, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
     t2 = (*out_edx);
     if (t1 != 0u)
     {
@@ -44,8 +43,8 @@ uint32_t eax;
         xi_st32(pnx_sp0 + (-96), (uint32_t)(eax));
         xi_st32(pnx_sp0 + (-100), (uint32_t)(arg2));
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (92), xi_ld32(pnx_sp0 + (-92)));
-    t3 = (uint32_t)(uintptr_t)(diary_entry_read(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg2, eax, in_ebp, in_ebx, (uint32_t)(uintptr_t)(self), in_edi, edx, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+        pnx_esp = pnx_sp0_src - 0x5cu;
+    t3 = (uint32_t)(uintptr_t)(diary_entry_read(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg2, eax, in_ebp, in_ebx, in_edi, in_esi, in_esi, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
         t4 = (*out_edx);
         if (t3 != 0u)
         {
@@ -59,8 +58,8 @@ uint32_t eax;
             xi_st32(pnx_sp0 + (-96), (uint32_t)(eax));
             xi_st32(pnx_sp0 + (-100), (uint32_t)(eax));
             *out_edx = edx;
-            xi_st32(pnx_sp0 + (92), xi_ld32(pnx_sp0 + (-92)));
-    t5 = (uint32_t)(uintptr_t)(TextInputFiles_FileMngSubmitPathKind3_wrapper((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, eax, &pnx_callee_eax));
+            pnx_esp = pnx_sp0_src - 0x5cu;
+    t5 = (uint32_t)(uintptr_t)(TextInputFiles_FileMngSubmitPathKind3_wrapper((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, eax, (pnx_esp - 0xcu), &pnx_callee_eax));
             t6 = (*out_edx);
             if (t5 != 0u)
             {
@@ -72,8 +71,8 @@ uint32_t eax;
                 edx = t6;
                 xi_st32(pnx_sp0 + (-96), (uint32_t)(arg1));
                 *out_edx = edx;
-                xi_st32(pnx_sp0 + (92), xi_ld32(pnx_sp0 + (-92)));
-                diary_entry_delete((unsigned char *)(uintptr_t)(uintptr_t)(self), arg1, 0u, 0u, 0u, 0u, edx, 0u, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx));
+                pnx_esp = pnx_sp0_src - 0x5cu;
+                diary_entry_delete((unsigned char *)(uintptr_t)(uintptr_t)(self), arg1, 0u, 0u, 0u, in_edi, in_esi, (pnx_esp - 0x8u), &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx));
                 t7 = (*out_edx);
                 eax = 0u;
                 edx = t7;

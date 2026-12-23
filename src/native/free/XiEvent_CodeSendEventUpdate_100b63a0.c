@@ -3,13 +3,12 @@
 #include "XiEvent_CodeSendEventUpdate_100b63a0.h"
 #include "SendPendingTag_100a0510.h"
 
-void XiEvent_CodeSendEventUpdate(unsigned char *self, uint32_t *out_eax)
+void XiEvent_CodeSendEventUpdate(unsigned char *self, uint32_t pnx_sp0_src, uint32_t *out_eax)
 {
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -40,8 +39,8 @@ L_100b63d8: ;
     return;
 L_100b63e2: ;
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t3 = SendPendingTag(edx, &pnx_callee_ecx, &pnx_callee_edx);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t3 = SendPendingTag(edx, (pnx_esp - 0x4u), &pnx_callee_ecx, &pnx_callee_edx);
     if ((uint8_t)t3 == 0u) goto L_100b63d8;
     XI_GLOBAL(uint8_t, 0x104855a8u) = (uint8_t)(1u);
 ;

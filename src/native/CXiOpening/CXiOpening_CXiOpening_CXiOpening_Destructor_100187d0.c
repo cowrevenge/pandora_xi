@@ -3,11 +3,10 @@
 #include "CXiOpening_CXiOpening_CXiOpening_Destructor_100187d0.h"
 #include "GammaRamp_SetRGB_100170a0.h"
 
-void CXiOpening_CXiOpening_CXiOpening_Destructor(uint32_t pnx_entry, struct CXiOpening *self, uint32_t in_eax, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_esi)
+void CXiOpening_CXiOpening_CXiOpening_Destructor(uint32_t pnx_entry, struct CXiOpening *self, uint32_t in_eax, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[76];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 36;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
 uint32_t eax;
     uint32_t ecx;
     uint32_t t1;
@@ -42,8 +41,8 @@ E_100187d0:
 E_100187e3:
         *out_eax = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
         t2 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        t3 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (0))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 1u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
+        t3 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (0))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 1u);
         self->field_0x120 = (uint32_t)(0u);
 ;
         eax = t3;
@@ -57,8 +56,8 @@ E_100187f3:
     {
         ecx = (self->field_0x124);
 E_100187fd:
-        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ecx) + (0))) + (0))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 1u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
+        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ecx) + (0))) + (0))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 1u);
         t4 = (*out_ecx);
         self->field_0x124 = (uint32_t)(0u);
 ;
@@ -72,7 +71,7 @@ E_1001881c:
         t5 = (self->field_0x11c);
         t6 = (self->field_0x118);
         t7 = (self->field_0x114);
-        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
         (GammaRamp_SetRGB(XI_CAST(uint32_t *, eax + 0x1f4u), t7, t6, t5), 0u);
     }
 E_1001883c:

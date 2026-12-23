@@ -3,11 +3,10 @@
 #include "macro_format_default_name_101a2980.h"
 #include "fn_10312090_10312090.h"
 
-void macro_format_default_name(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void macro_format_default_name(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[76];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 36;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
 uint32_t t1;
     uint32_t t2;
     uint32_t t3;
@@ -33,19 +32,19 @@ E_101a2997:
     *out_eax = arg1 + 1u;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = arg1 << 4u;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xau, 0x6cu);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+    t1 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xau, 0x6cu);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     t4 = (uint32_t)(uintptr_t)(arg1 * 0x10u + (uint32_t)(uintptr_t)(self) + 0x1dc6u);
-    pnx_gcall(0x10312031u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t4), (uint32_t)(uintptr_t)(t1));
+    pnx_gcall_at(pnx_esp, 0x10312031u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t4), (uint32_t)(uintptr_t)(t1));
     xi_st8(XI_PTRP(unsigned char *, arg1 * 0x10u + (uint32_t)(uintptr_t)(self) + 0x1dd5u), (uint8_t)(0u));
     *out_esi = in_esi;
     return;
 L_101a29c8: ;
 E_101a29c8:
     t5 = (uint32_t)(uintptr_t)(arg1 * 0x10u + (uint32_t)(uintptr_t)(self) + 0x1dc6u);
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
+    pnx_esp = pnx_sp0_src - 0x4u;
     fn_10312090(t5, arg2, 0xfu, arg1 << 4u, (*out_edx), (uint32_t *)(uintptr_t)(out_edx));
     xi_st8(XI_PTRP(unsigned char *, arg1 * 0x10u + (uint32_t)(uintptr_t)(self) + 0x1dd5u), (uint8_t)(0u));
 L_101a29e8: ;

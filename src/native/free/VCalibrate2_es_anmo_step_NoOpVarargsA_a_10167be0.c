@@ -4,11 +4,10 @@
 #include "ErrorReport_NoOpVarargsA_10017d20.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
-void VCalibrate2_es_anmo_step_NoOpVarargsA_a(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void VCalibrate2_es_anmo_step_NoOpVarargsA_a(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[116];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 76;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x2cu;
 double d14;
     double d20;
     double d7;
@@ -214,7 +213,7 @@ E_10167d13:
             t13 = xi_ld32(XI_PTR(unsigned char *, arg1) + (20));
             d14 = (double)xi_ldf32(self + (68));
             xi_fpush(pnx_st, pnx_top, d14);
-            xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-44)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2cu);
             t15 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
             t16 = t11 + t15 + ((uint32_t)((int32_t)(t11 + t15 - (uint32_t)((int32_t)(t12 * t13 - (uint32_t)((int32_t)(t12 * t13) >> 0x1fu)) >> 1u)) >> 0x1fu) & 3u) - (uint32_t)((int32_t)(t12 * t13 - (uint32_t)((int32_t)(t12 * t13) >> 0x1fu)) >> 1u);
             t17 = xi_ld32(XI_PTR(unsigned char *, arg1) + (24));
@@ -387,7 +386,7 @@ E_10167f2b:
             {
                 eax = loc_10;
 E_10167f33:
-                xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-48)));
+                pnx_esp = pnx_sp0_src - 0x30u;
                 (ErrorReport_NoOpVarargsA(), 0u);
             }
         }

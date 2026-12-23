@@ -4,11 +4,10 @@
 #include "SqBounds_GetCenter_1028dbd0.h"
 #include "sqxfXformTD_Update_1026e210.h"
 
-void StAvatarScene_do_GetCenter(uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t arg_0x4, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void StAvatarScene_do_GetCenter(uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[108];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 68;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x24u;
 double d10;
     double d3;
     double d4;
@@ -41,12 +40,12 @@ double d10;
     xi_st32(pnx_sp0 + (-20), (uint32_t)(in_ebx));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(in_esi));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(in_edi));
-    xi_st32(pnx_sp0 + (-32), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))));
+    xi_st32(pnx_sp0 + (-32), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-12))));
     t1 = arg_0x8;
     xi_st32(pnx_sp0 + (-36), (uint32_t)(t1));
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (-40), xi_ld32(pnx_sp0 + (-28)));
-    t2 = (SqBounds_GetCenter(t1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), pnx_st, pnx_top, 0u), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x28u);
+    t2 = (SqBounds_GetCenter(t1, (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), pnx_st, pnx_top, 0u), 0u);
     d3 = xi_fr(pnx_fcw, (double)(int32_t)(XI_GLOBAL(uint32_t, 0x1099b0dcu)) * (double)(XI_GLOBAL(float, 0x10329a08u)));
     arg_0x4 = (float)((float)d3);
     d4 = xi_fr(pnx_fcw, (double)(int32_t)(XI_GLOBAL(uint32_t, 0x1099b0e0u)) * (double)(XI_GLOBAL(float, 0x10329a08u)));
@@ -85,8 +84,8 @@ double d10;
     xi_st32(XI_PTR(unsigned char *, edi) + (100), (uint32_t)(t13));
     *out_eax = t11;
     *out_edx = t13;
-    xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-    t14 = (sqxfXformTD_Update(edi, 0u, pnx_st, pnx_top, 0u), 0u);
+    pnx_esp = pnx_sp0_src - 0x1cu;
+    t14 = (sqxfXformTD_Update(edi, 0u, (pnx_esp - 0x8u), pnx_st, pnx_top, 0u), 0u);
     t15 = (*out_edx);
     *out_ebx = xi_ld32(pnx_sp0 + (-20));
     *out_esi = xi_ld32(pnx_sp0 + (-24));

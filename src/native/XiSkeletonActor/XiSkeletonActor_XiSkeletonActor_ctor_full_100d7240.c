@@ -8,7 +8,7 @@
 #include "fn_10026e90_10026e90.h"
 #include "send_0x00C_gameok_10093db0.h"
 
-uint32_t XiSkeletonActor_XiSkeletonActor_ctor_full(struct XiSkeletonActor *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t XiSkeletonActor_XiSkeletonActor_ctor_full(struct XiSkeletonActor *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -17,9 +17,8 @@ uint32_t XiSkeletonActor_XiSkeletonActor_ctor_full(struct XiSkeletonActor *self,
     uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -36,14 +35,14 @@ uint32_t eax;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = (CXiSkeletonActor_Constructor_1Arg((uint32_t)(uintptr_t)(self), 0u, eax, in_ebp, in_ebx, (uint32_t)(uintptr_t)(self), in_edi, edx, in_esi, 0u, &pnx_callee_eax), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t1 = (CXiSkeletonActor_Constructor_1Arg((uint32_t)(uintptr_t)(self), 0u, in_ebp, in_ebx, in_edi, in_esi, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t2 = (self->field_0x88);
     self->sema = (uint32_t)(0x103313e8u);
 ;
     self->field_0x88 = (uint32_t)(t2 | 8u);
 ;
-    (CXiSkeletonActor_Init(0u, XI_PTRP(unsigned char *, self), in_df, eax, in_ebp, in_ebx, (uint32_t)(uintptr_t)(self), in_edi, t2 | 8u, in_esi, in_fswx, in_edi, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    (CXiSkeletonActor_Init(0u, XI_PTRP(unsigned char *, self), in_df, in_ebp, in_ebx, in_edi, in_esi, in_fswx, in_edi, in_esi, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     self->field_0xa4 = (uint32_t)(arg3);
 ;
     if (xi_ld32(XI_PTR(unsigned char *, arg2) + (160)) != 0u)
@@ -54,35 +53,35 @@ uint32_t eax;
     edx = xi_ld32(XI_PTR(unsigned char *, arg2) + (160));
     if ((int32_t)arg3 < 37) goto L_100d729f;
     if ((int32_t)arg3 > 52) goto L_100d729f;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
+    pnx_esp = pnx_sp0_src - 0x4u;
     (ErrorReport_NoOpVarargsB(), 0u);
 return (uint32_t)(uintptr_t)(self);
 L_100d729f: ;
     if ((int32_t)arg3 < 5) goto L_100d72bc;
     if ((int32_t)arg3 > 36) goto L_100d72bc;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    pnx_esp = pnx_sp0_src - 0x8u;
     (ErrorReport_NoOpVarargsB(), 0u);
 return (uint32_t)(uintptr_t)(self);
 L_100d72bc: ;
     if ((int32_t)arg3 < 61) goto L_100d72d9;
     if ((int32_t)arg3 > 81) goto L_100d72d9;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    pnx_esp = pnx_sp0_src - 0x8u;
     (ErrorReport_NoOpVarargsB(), 0u);
 return (uint32_t)(uintptr_t)(self);
 L_100d72d9: ;
     if ((int32_t)arg3 < 82) goto L_100d72f3;
     if (arg3 != 0x52u && (int32_t)(arg3 - 0x52u) < 0 == ((arg3 ^ 0x52u) & (arg3 ^ arg3 - 0x52u)) >> 0x1fu) goto L_100d72f3;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    pnx_esp = pnx_sp0_src - 0x8u;
     (ErrorReport_NoOpVarargsB(), 0u);
 return (uint32_t)(uintptr_t)(self);
 L_100d72f3: ;
     if ((int32_t)arg3 < 83) goto L_100d730d;
     if (arg3 != 0x53u && (int32_t)(arg3 - 0x53u) < 0 == ((arg3 ^ 0x53u) & (arg3 ^ arg3 - 0x53u)) >> 0x1fu) goto L_100d730d;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    pnx_esp = pnx_sp0_src - 0x8u;
     (ErrorReport_NoOpVarargsB(), 0u);
 return (uint32_t)(uintptr_t)(self);
 L_100d730d: ;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    pnx_esp = pnx_sp0_src - 0x8u;
     (ErrorReport_NoOpVarargsB(), 0u);
 return (uint32_t)(uintptr_t)(self);
 L_100d7320: ;
@@ -98,32 +97,32 @@ L_100d7358: ;
 ;
     *out_eax = t3;
     *out_edx = t4;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
+    pnx_esp = pnx_sp0_src - 0x8u;
     t5 = fn_10026e90((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x5fcu), arg1, (uint32_t *)(uintptr_t)(out_edx));
     t6 = (*out_edx);
     self->field_0x608 = (uint32_t)(0x3f800000u);
 ;
     *out_ecx = (uint32_t)(uintptr_t)(self) + 0x9d8u;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-20)));
+    pnx_esp = pnx_sp0_src - 0xcu;
     t7 = fn_10026e90((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x9d8u), arg1, (uint32_t *)(uintptr_t)(out_edx));
     t8 = (*out_ecx);
     self->field_0x9e4 = (uint32_t)(0x3f800000u);
 ;
     *out_ecx = t8;
     *out_edx = (uint32_t)(uintptr_t)(self) + 0x678u;
-    xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-28)));
+    pnx_esp = pnx_sp0_src - 0x14u;
     t9 = fn_10026e90((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x678u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x5fcu), (uint32_t *)(uintptr_t)(out_edx));
     t10 = (*out_ecx);
     t11 = (*out_edx);
     *out_edx = t11;
-    xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-12)));
-    t12 = pnx_gcall(0x10093db0u, 0x0u, 0u, 0u, 0u, 0u);
+    pnx_esp = pnx_sp0_src - 0x1cu;
+    t12 = pnx_gcall_at(pnx_esp, 0x10093db0u, 0x0u, 0u, 0u, 0u, 0u);
     t13 = (*out_edx);
     if ((uint8_t)t12 != 0u)
     {
         eax = t12;
         edx = t13;
-        xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-4)));
+        pnx_esp = pnx_sp0_src - 0xcu;
         (XiSkeletonActor2_clear_look_state((uint32_t)(uintptr_t)(self)), 0u);
     }
 return (uint32_t)(uintptr_t)(self);

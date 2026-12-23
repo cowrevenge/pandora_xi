@@ -3,11 +3,10 @@
 #include "CXiAtelActor_UnlinkCasterAttachments_10085c90.h"
 #include "YmAttachments_YmAttachments_OnDeleteCaster_1003b750.h"
 
-void CXiAtelActor_UnlinkCasterAttachments(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void CXiAtelActor_UnlinkCasterAttachments(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[76];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 36;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
 uint32_t eax;
     uint32_t edx;
     uint32_t t1;
@@ -51,8 +50,8 @@ E_10085cb7:
     t1 = xi_ld32(XI_PTR(unsigned char *, eax) + (44));
     xi_st32(XI_PTR(unsigned char *, edx) + (44), (uint32_t)(t1));
     xi_st32(XI_PTR(unsigned char *, arg1) + (44), (uint32_t)(0u));
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    (YmAttachments_YmAttachments_OnDeleteCaster(XI_CAST(struct YmAttachments *, arg1), 0u, (*out_edx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
+    (YmAttachments_YmAttachments_OnDeleteCaster(XI_CAST(struct YmAttachments *, arg1), 0u, (*out_edx), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     *out_esi = in_esi;
     return;
 L_10085cd1: ;
@@ -60,8 +59,8 @@ E_10085cd1:
     t2 = xi_ld32(XI_PTR(unsigned char *, eax) + (44));
     xi_st32(self + (104), (uint32_t)(t2));
     xi_st32(XI_PTR(unsigned char *, arg1) + (44), (uint32_t)(0u));
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    (YmAttachments_YmAttachments_OnDeleteCaster(XI_CAST(struct YmAttachments *, arg1), 0u, (*out_edx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
+    (YmAttachments_YmAttachments_OnDeleteCaster(XI_CAST(struct YmAttachments *, arg1), 0u, (*out_edx), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
 L_10085ce7: ;
 E_10085ce7:
     *out_esi = in_esi;

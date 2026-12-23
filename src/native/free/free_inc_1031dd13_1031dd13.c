@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_inc_1031dd13_1031dd13.h"
 
-uint32_t free_inc_1031dd13(uint32_t param, uint32_t in_edx, uint32_t *out_edx)
+uint32_t free_inc_1031dd13(uint32_t param, uint32_t *out_edx)
 {
 uint32_t edx = param;
 
@@ -22,7 +22,7 @@ uint32_t edx = param;
 
         /* 1031dd2b: pop ecx */
         /* 1031dd2c: ret */
-        *out_edx = in_edx;
+        *out_edx = (*out_edx);
         return eax;
     }
 

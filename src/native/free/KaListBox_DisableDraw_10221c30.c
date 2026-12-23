@@ -3,8 +3,9 @@
 #include "KaListBox_DisableDraw_10221c30.h"
 #include "KaListBox_DisableDrawButton_10221c90.h"
 
-void KaListBox_DisableDraw(unsigned char *self, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void KaListBox_DisableDraw(unsigned char *self, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax = xi_ld32(self + (8));
 
     if (eax != 0u)
@@ -18,5 +19,5 @@ uint32_t eax = xi_ld32(self + (8));
     *out_edx = 0u;
     *out_eax = eax;
 
-    (KaListBox_DisableDrawButton((unsigned char *)(uintptr_t)(uintptr_t)(self)), 0u);
+    (KaListBox_DisableDrawButton((unsigned char *)(uintptr_t)(uintptr_t)(self), (pnx_esp - 0x4u)), 0u);
 }

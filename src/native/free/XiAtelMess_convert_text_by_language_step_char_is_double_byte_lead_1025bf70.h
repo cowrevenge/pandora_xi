@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void XiAtelMess_convert_text_by_language_step_char_is_double_byte_lead(uint32_t arg1, uint32_t arg3, uint32_t in_df, uint32_t in_edx);
+void XiAtelMess_convert_text_by_language_step_char_is_double_byte_lead(uint32_t arg1, uint32_t arg3, uint32_t in_df, uint32_t in_edx, uint32_t pnx_sp0_src);

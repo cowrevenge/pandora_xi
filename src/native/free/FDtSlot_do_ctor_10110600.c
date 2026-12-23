@@ -5,8 +5,9 @@
 #include "FDtObject_ctor_10112550.h"
 #include "GNString_fn_10109110_10109110.h"
 
-void FDtSlot_do_ctor(uint32_t param_1, uint32_t param_2, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
+void FDtSlot_do_ctor(uint32_t param_1, uint32_t param_2, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -36,7 +37,7 @@ void FDtSlot_do_ctor(uint32_t param_1, uint32_t param_2, uint32_t in_ebx, uint32
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x10332eb4u));
       xi_st32(XI_PTR(unsigned char *, param_1) + (36), (uint32_t)(0));
       xi_st32(XI_PTR(unsigned char *, param_1) + (40), (uint32_t)(0));
-      FDtNode_do_read_members(0u, XI_CAST(unsigned char *, 0u), param_1, param_2, in_edi, in_esi, in_ebx, in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+      FDtNode_do_read_members(0u, XI_CAST(unsigned char *, 0u), param_1, param_2, in_edi, in_esi, in_ebx, in_esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */
 }

@@ -3,7 +3,7 @@
 #include "CTkMenuMng_fn_10161740_10161740.h"
 #include "XiAtelMess_expand_entry_text_101c8450.h"
 
-void CTkMenuMng_fn_10161740(struct CTkMenuMng *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t arg_0x4, uint32_t *out_edx)
+void CTkMenuMng_fn_10161740(struct CTkMenuMng *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -11,9 +11,8 @@ void CTkMenuMng_fn_10161740(struct CTkMenuMng *self, uint32_t in_ebp, uint32_t i
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t t1;
     uint32_t t2;
     uint32_t t3;
@@ -22,6 +21,6 @@ uint32_t t1;
     t3 = (self->field_0x18);
     arg_0x4 = (uint32_t)(t1);
     *out_edx = t1;
-    XiAtelMess_expand_entry_text(0u, XI_CAST(unsigned char *, t1), t3, in_ebp, in_ebx, in_edi, in_esi, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi); return;
+    XiAtelMess_expand_entry_text(0u, XI_CAST(unsigned char *, t1), t3, in_ebp, in_ebx, in_edi, in_esi, in_ebx, in_edi, in_esi, pnx_esp, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi); return;
     return;
 }

@@ -3,8 +3,9 @@
 #include "menu_abisortw_fn_10225550_10225550.h"
 #include "KaMenuMagicSel_dtor_102218c0.h"
 
-void menu_abisortw_fn_10225550(uint32_t *param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void menu_abisortw_fn_10225550(uint32_t *param_1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_esi = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -13,7 +14,7 @@ void menu_abisortw_fn_10225550(uint32_t *param_1, uint32_t in_eax, uint32_t *out
 
     *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0x1033c118u);
 ;
-    pnx_tail_102218c0_10225550((uint32_t)(uintptr_t)(XI_CAST(unsigned char *, (*out_ecx))), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(&pnx_callee_ecx), (uint32_t)(uintptr_t)(&pnx_callee_esi));
+    pnx_tail_102218c0_10225550((uint32_t)(uintptr_t)(XI_CAST(unsigned char *, (*out_ecx))), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(pnx_esp), (uint32_t)(uintptr_t)(&pnx_callee_ecx), (uint32_t)(uintptr_t)(&pnx_callee_esi));
     return;
       return;
 /* COW_LIFTED END */

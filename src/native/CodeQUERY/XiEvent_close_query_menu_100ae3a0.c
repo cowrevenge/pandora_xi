@@ -4,11 +4,10 @@
 #include "CTkMsgWinData_EventMessageRemoveALL_10127ea0.h"
 #include "NpcChoiceListMenu_close_1015eb60.h"
 
-void XiEvent_close_query_menu(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uint32_t machine_eax, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx)
+void XiEvent_close_query_menu(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[76];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 36;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
 uint32_t eax;
     uint32_t edx;
     uint32_t t1;
@@ -18,10 +17,10 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x100ae3acu: eax = machine_eax; in_edx = machine_edx; in_ebx = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-4)); goto E_100ae3ac;
-    case 0x100ae3bcu: eax = machine_eax; edx = machine_edx; in_ebx = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-4)); goto E_100ae3bc;
-    case 0x100ae3d7u: eax = machine_eax; edx = machine_edx; in_ebx = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-4)); goto E_100ae3d7;
-    case 0x100ae3ddu: eax = machine_eax; edx = machine_edx; in_ebx = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-4)); goto E_100ae3dd;
+    case 0x100ae3acu: eax = (*out_eax); in_edx = (*out_edx); in_ebx = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-4)); goto E_100ae3ac;
+    case 0x100ae3bcu: eax = (*out_eax); edx = (*out_edx); in_ebx = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-4)); goto E_100ae3bc;
+    case 0x100ae3d7u: eax = (*out_eax); edx = (*out_edx); in_ebx = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-4)); goto E_100ae3d7;
+    case 0x100ae3ddu: eax = (*out_eax); edx = (*out_edx); in_ebx = xi_ld32(pnx_sp0 + (-4)); *out_ebx = xi_ld32(pnx_sp0 + (-4)); goto E_100ae3dd;
     default: break;
     }
 E_100ae3a0:
@@ -36,10 +35,10 @@ E_100ae3ac:
         *out_eax = (XI_GLOBAL(uint32_t, 0x1047d3e8u));
         *out_edx = in_edx;
         t1 = (XI_GLOBAL(uint32_t, 0x1047d3e8u));
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
 
-        t2 = (NpcChoiceListMenu_close(XI_CAST(uint32_t *, 0x10621838u), t1), 0u);
-        t3 = machine_edx;
+        t2 = (NpcChoiceListMenu_close(0x10621838u, t1), 0u);
+        t3 = (*out_edx);
         eax = t2;
         edx = t3;
 E_100ae3bc:
@@ -63,9 +62,9 @@ E_100ae3d7:
         }
     }
 E_100ae3dd:
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
+    pnx_esp = pnx_sp0_src - 0x0u;
     *out_ebx = in_ebx;
     *out_edx = edx;
-    CTkMsgWinData_EventMessageRemoveALL(0u, eax, edx, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)); return;
+    CTkMsgWinData_EventMessageRemoveALL(0u, edx, pnx_esp, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)); return;
     return;
 }

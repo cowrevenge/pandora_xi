@@ -3,8 +3,9 @@
 #include "free_lockexit_103159d3_103159d3.h"
 #include "free_lock_1031d016_1031d016.h"
 
-void free_lockexit_103159d3(uint32_t param_1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi)
+void free_lockexit_103159d3(uint32_t param_1, uint32_t in_eax, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -15,7 +16,7 @@ void free_lockexit_103159d3(uint32_t param_1, uint32_t in_eax, uint32_t in_ebp, 
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (free_lock_1031d016(0u, XI_CAST(unsigned char *, 0u), param_1, 13u, in_ebp, in_ecx, in_edi, in_edx, in_esi, in_edi, in_edx, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (free_lock_1031d016(0u, XI_CAST(unsigned char *, 0u), param_1, 13u, in_edi, (*out_edx), in_esi, in_edi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
       return;
 /* COW_LIFTED END */
 }

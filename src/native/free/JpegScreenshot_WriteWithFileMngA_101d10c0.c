@@ -3,12 +3,11 @@
 #include "JpegScreenshot_WriteWithFileMngA_101d10c0.h"
 #include "XiFileManager_XiFileManager_forward_to_TextInputFiles_CreateDirAndHandleFile_101c49a0.h"
 
-uint32_t JpegScreenshot_WriteWithFileMngA(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx)
+uint32_t JpegScreenshot_WriteWithFileMngA(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
-    unsigned char pnx_frame[76];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 36;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
 uint32_t eax;
     uint32_t edx;
     uint32_t t1;
@@ -43,8 +42,8 @@ E_101d10d5:
 E_101d10df:
     t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (4));
     *out_eax = arg2;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t2 = (XiFileManager_XiFileManager_forward_to_TextInputFiles_CreateDirAndHandleFile((XI_GLOBAL(uint32_t, 0x10662dccu)), arg2, 0u, 0u, 0u, 0u, arg2, t1, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
+    t2 = (XiFileManager_XiFileManager_forward_to_TextInputFiles_CreateDirAndHandleFile((XI_GLOBAL(uint32_t, 0x10662dccu)), arg2, 0u, 0u, 0u, 0u, (pnx_esp - 0x14u), arg2, t1, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     if ((int32_t)t2 >= 0)
     {
         eax = (t2 & 0xffffff00u) | 1u;

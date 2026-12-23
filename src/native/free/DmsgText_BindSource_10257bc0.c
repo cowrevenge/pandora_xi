@@ -3,8 +3,9 @@
 #include "DmsgText_BindSource_10257bc0.h"
 #include "DmsgText_swap_header_10257330.h"
 
-void DmsgText_BindSource(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_edx)
+void DmsgText_BindSource(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -13,7 +14,7 @@ void DmsgText_BindSource(uint32_t param_1, uint32_t param_2, uint32_t in_eax, ui
 
     xi_st32(XI_PTR(unsigned char *, param_1) + (4), (uint32_t)(param_2));
       if (xi_ld16(XI_PTR(unsigned char *, param_2) + (8)) != 1) {
-        DmsgText_swap_header(XI_CAST(unsigned char *, param_1), in_eax, param_2, 0u, in_edx, in_edx, &pnx_callee_ecx, &pnx_callee_edx);
+        DmsgText_swap_header(XI_CAST(unsigned char *, param_1), in_eax, param_2, (*out_edx), (pnx_esp - 0x8u), &pnx_callee_ecx, &pnx_callee_edx);
       }
       return;
 /* COW_LIFTED END */

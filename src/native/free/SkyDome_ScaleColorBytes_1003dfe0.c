@@ -3,11 +3,10 @@
 #include "SkyDome_ScaleColorBytes_1003dfe0.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
-void SkyDome_ScaleColorBytes(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t in_fswx, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+void SkyDome_ScaleColorBytes(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t in_fswx, uint32_t pnx_sp0_src, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[80];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 40;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x8u;
 double d14;
     double d2;
     double d6;
@@ -37,7 +36,7 @@ double d14;
         x0 = d2;
         *out_edx = in_edx;
         xi_fpush(pnx_st, pnx_top, x0);
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         t3 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
         t4 = (*out_edx);
         eax = (uint8_t)t3;
@@ -59,7 +58,7 @@ double d14;
         x0 = d6;
         *out_ecx = ecx;
         xi_fpush(pnx_st, pnx_top, x0);
-        xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+        pnx_esp = pnx_sp0_src - 0x10u;
         t7 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
         t8 = (*out_ecx);
         eax = (uint8_t)t7;
@@ -82,7 +81,7 @@ double d14;
         *out_ecx = ecx;
         *out_edx = edx;
         xi_fpush(pnx_st, pnx_top, x0);
-        xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+        pnx_esp = pnx_sp0_src - 0x10u;
         t10 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
         t11 = (*out_ecx);
         t12 = (*out_edx);
@@ -112,7 +111,7 @@ double d14;
     return;
 L_1003e0b2: ;
     xi_fpush(pnx_st, pnx_top, x0);
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
+    pnx_esp = pnx_sp0_src - 0x10u;
     t15 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
     t16 = (loc_8 & 0xffffffu) | (uint8_t)t15 << 0x18u;
     xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(t16));

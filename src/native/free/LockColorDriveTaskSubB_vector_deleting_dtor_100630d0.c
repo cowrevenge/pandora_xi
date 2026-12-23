@@ -3,8 +3,9 @@
 #include "LockColorDriveTaskSubB_vector_deleting_dtor_100630d0.h"
 #include "LockColorDriveTaskSubB_vector_deleting_dtor_step_GetCaster_10061c30.h"
 
-uint32_t LockColorDriveTaskSubB_vector_deleting_dtor(unsigned char *self, uint32_t flags, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t esi, uint32_t *out_edx)
+uint32_t LockColorDriveTaskSubB_vector_deleting_dtor(unsigned char *self, uint32_t flags, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t esi, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t adjusted_self = 0u;
 adjusted_self = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) - 0x34u));
@@ -31,7 +32,7 @@ adjusted_self = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t
             
             while (loop_count > 0)
             {
-                (LockColorDriveTaskSubB_vector_deleting_dtor_step_GetCaster(XI_CAST(unsigned char *, current_ptr), (*out_edx), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                (LockColorDriveTaskSubB_vector_deleting_dtor_step_GetCaster(XI_CAST(unsigned char *, current_ptr), (*out_edx), (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
                 current_ptr -= 0x78u;
                 loop_count--;
             }
@@ -39,7 +40,7 @@ adjusted_self = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t
         
         if (bl & 1)
         {
-            pnx_gcall(0x1002c8e0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(ebp_val));
+            pnx_gcall_at(pnx_esp, 0x1002c8e0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(ebp_val));
         }
         
         // edx is not explicitly set by the function body logic itself, 
@@ -57,11 +58,11 @@ adjusted_self = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t
     }
     else
     {
-        (LockColorDriveTaskSubB_vector_deleting_dtor_step_GetCaster(XI_CAST(unsigned char *, adjusted_self), (*out_edx), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (LockColorDriveTaskSubB_vector_deleting_dtor_step_GetCaster(XI_CAST(unsigned char *, adjusted_self), (*out_edx), (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
         
         if (bl & 1)
         {
-            pnx_gcall(0x10028710u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(adjusted_self));
+            pnx_gcall_at(pnx_esp, 0x10028710u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(adjusted_self));
         }
         
         return adjusted_self;

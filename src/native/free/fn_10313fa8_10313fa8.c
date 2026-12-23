@@ -4,14 +4,13 @@
 #include "free_lock_file_103171ad_103171ad.h"
 #include "free_unlock_file_103171ff_103171ff.h"
 
-uint32_t fn_10313fa8(uint32_t param1, uint32_t param2, uint32_t param3, uint32_t eax, uint32_t ebp, uint32_t ecx, uint32_t in_edx)
+uint32_t fn_10313fa8(uint32_t param1, uint32_t param2, uint32_t param3, uint32_t eax, uint32_t ebp, uint32_t ecx, uint32_t in_edx, uint32_t pnx_sp0_src)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
-const uint32_t count_addr = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (8));   /* [ebp + 0xc] */
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
+const uint32_t count_addr = (uint32_t)(pnx_sp0_src + (uint32_t)(8));   /* [ebp + 0xc] */
     const uint32_t initial = param1;
     uint32_t ebx = param1;
     uint32_t edi = param1;
@@ -22,7 +21,7 @@ const uint32_t count_addr = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0)
         return 0u;
     }
 
-    (free_lock_file_103171ad(esi, eax, 0u, edi, 0u, esi, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    (free_lock_file_103171ad(esi, 0u, edi, 0u, esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_edx), 0u);
 
     for (;;)
     {
@@ -40,7 +39,7 @@ const uint32_t count_addr = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0)
         uint32_t eax;
         if (ref < 0)
         {
-            eax = pnx_gcall(0x10319505u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
+            eax = pnx_gcall_at(pnx_esp, 0x10319505u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
         }
         else
         {
@@ -72,7 +71,7 @@ const uint32_t count_addr = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0)
     xi_st8(XI_PTR(unsigned char *, edi) + (0), (uint8_t)(0u));
 
 done:
-    (free_unlock_file_103171ff(0u, esi, eax, in_edx, in_edx, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    (free_unlock_file_103171ff(0u, esi, in_edx, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_edx), 0u);
     return ebx;
     return eax;
 }

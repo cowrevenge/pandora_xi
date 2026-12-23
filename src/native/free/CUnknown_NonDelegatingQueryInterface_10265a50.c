@@ -3,8 +3,9 @@
 #include "CUnknown_NonDelegatingQueryInterface_10265a50.h"
 #include "GetInterface_10265b00.h"
 
-void CUnknown_NonDelegatingQueryInterface(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t *out_eax)
+void CUnknown_NonDelegatingQueryInterface(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t pnx_sp0_src, uint32_t *out_eax)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
@@ -26,7 +27,7 @@ void CUnknown_NonDelegatingQueryInterface(uint32_t param_1, uint32_t param_2, ui
         piVar2 = piVar2 + 4u * (uint32_t)(1);
       } while (bVar3);
       if (bVar3) {
-        GetInterface(param_1, param_3);
+        GetInterface(param_1, param_3, (pnx_esp - 0xcu));
         *out_eax = (uint32_t)(0); return;
       }
       xi_st32(XI_PTR(unsigned char *, param_3) + (0), (uint32_t)(0));

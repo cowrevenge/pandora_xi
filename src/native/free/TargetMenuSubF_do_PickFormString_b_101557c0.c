@@ -5,11 +5,10 @@
 #include "DmsgText_PickFormString_10258170.h"
 #include "fn_10312090_10312090.h"
 
-void TargetMenuSubF_do_PickFormString_b(uint32_t pnx_entry, uint32_t arg4, uint32_t arg6, uint32_t arg7, uint32_t arg8, uint32_t arg9, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void TargetMenuSubF_do_PickFormString_b(uint32_t pnx_entry, uint32_t arg4, uint32_t arg6, uint32_t arg7, uint32_t arg8, uint32_t arg9, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[88];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 48;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x10u;
 unsigned af;
     unsigned cf;
     uint32_t eax;
@@ -58,12 +57,12 @@ E_101557c0:
     else
     {
 E_101557d8:
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
         fn_10312090(arg4, arg1, arg2, 0u, (*out_edx), (uint32_t *)(uintptr_t)(out_edx));
 E_101557e0:
         *out_eax = arg6;
         *out_edx = arg7;
-        xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-28)));
+        pnx_esp = pnx_sp0_src - 0x1cu;
         t1 = DmsgText_PickFormString(arg6, arg7, 1u, arg9, arg8 == 4u, (uint32_t *)(uintptr_t)(out_edx));
         t2 = (*out_edx);
         eax = t1;
@@ -88,7 +87,7 @@ E_10155816:
     }
 E_10155819:
     *out_ecx = arg3 - esi;
-    xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-16)));
+    pnx_esp = pnx_sp0_src - 0x10u;
     fn_10312090(arg4 + eax, arg1 + esi, arg3 - esi, eax, (*out_edx), (uint32_t *)(uintptr_t)(out_edx));
     t4 = (*out_ecx);
     ecx = t4;
@@ -96,7 +95,7 @@ E_10155819:
 E_1015582b:
     *out_eax = arg7;
     *out_ecx = ecx;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-28)));
+    pnx_esp = pnx_sp0_src - 0x1cu;
     t5 = (DmsgText_GetFormString(arg7, 1u, arg8, (uint32_t *)(uintptr_t)(out_eax)), 0u);
     t6 = (*out_ecx);
     eax = t5;
@@ -106,12 +105,12 @@ E_1015583c:
     edi = t7;
     eax = 0u;
     ecx = 0xffffffffu;
-    cf = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)) < (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-40));
-    pf = PARITY((uint8_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
-    af = ((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-40)) ^ 0x18u ^ (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))) >> 4u & 1u;
-    zf = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (0)) == 0x10u;
-    sf = (int32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))) < 0;
-    of = (((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-40)) ^ (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))) & ((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)) ^ 0x18u)) >> 0x1fu;
+    cf = (uint32_t)(pnx_sp0_src + (uint32_t)(-16)) < (uint32_t)(pnx_sp0_src + (uint32_t)(-40));
+    pf = PARITY((uint8_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
+    af = ((uint32_t)(pnx_sp0_src + (uint32_t)(-40)) ^ 0x18u ^ (uint32_t)(pnx_sp0_src + (uint32_t)(-16))) >> 4u & 1u;
+    zf = (uint32_t)(pnx_sp0_src + (uint32_t)(0)) == 0x10u;
+    sf = (int32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))) < 0;
+    of = (((uint32_t)(pnx_sp0_src + (uint32_t)(-40)) ^ (uint32_t)(pnx_sp0_src + (uint32_t)(-16))) & ((uint32_t)(pnx_sp0_src + (uint32_t)(-16)) ^ 0x18u)) >> 0x1fu;
     while (ecx) { { uint8_t a = (uint8_t)eax, b = xi_ld8(XI_PTR(unsigned char *, edi) + (0)), r = (uint8_t)(a - b); cf = a < b; of = ((a ^ b) & (a ^ r)) >> 7 & 1u; af = ((a ^ b ^ r) >> 4) & 1u; zf = r == 0; sf = (r >> 7) & 1u; pf = PARITY(r); } edi += (in_df ? (uint32_t)-1 : 1u); ecx--; if (zf) break; }
     t8 = edi - ~ecx;
     t9 = ecx;

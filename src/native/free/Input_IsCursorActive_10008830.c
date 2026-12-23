@@ -3,11 +3,10 @@
 #include "Input_IsCursorActive_10008830.h"
 #include "FsKeyboard_isCtrlDown_10124130.h"
 
-uint32_t Input_IsCursorActive(unsigned char *self, uint32_t in_edx, uint32_t arg_0x4, uint32_t *out_eax)
+uint32_t Input_IsCursorActive(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     if ((uint8_t)arg_0x4 != 0u)
     {
@@ -29,7 +28,7 @@ L_1000885c: ;
     return (eax & 0xffffff00u) | 1u;
 L_10008861: ;
     arg_0x4 = (uint32_t)(eax);
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     return (FsKeyboard_isCtrlDown(0x104e1c40u, in_edx, (uint32_t *)(uintptr_t)(out_eax)), *out_eax);
     return eax;
 }

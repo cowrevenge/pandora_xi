@@ -2,11 +2,10 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_startTwoArgErrorHandling_1031b120_1031b120.h"
 
-uint32_t free_startTwoArgErrorHandling_1031b120(uint32_t eax, uint32_t ebp, uint32_t old_ebp, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t *out_eax, uint32_t *out_ebp)
+uint32_t free_startTwoArgErrorHandling_1031b120(uint32_t eax, uint32_t ebp, uint32_t old_ebp, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t *out_eax, uint32_t *out_ebp)
 {
-    unsigned char pnx_frame[104];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 36;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
 /* Replicate prologue: push ebp, mov ebp,esp, add esp,-0x20 */
     const unsigned char *new_esp = pnx_sp0 + (28);
     xi_st32(pnx_sp0 + (-4), (uint32_t)(old_ebp));
@@ -24,11 +23,11 @@ uint32_t free_startTwoArgErrorHandling_1031b120(uint32_t eax, uint32_t ebp, uint
     xi_st32(XI_PTR(unsigned char *, ebp_val) + (-12), (uint32_t)(arg6));
 
     /* Set up registers for the tail call: callee is cdecl with bare ret (pops 0) */
-    xi_st32(pnx_sp0 + (0), (uint32_t)(uintptr_t)(new_esp));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x24u);
     *out_ebp = ebp_val;
     *out_eax = arg6;
 
-    uint32_t result = pnx_gcall(0x1031b140u, 0x0u, 0u, 0u, 0u, 6u, (uint32_t)(uintptr_t)(arg_0x4), (uint32_t)(uintptr_t)(arg_0x8), (uint32_t)(uintptr_t)(arg_0xc), (uint32_t)(uintptr_t)(arg_0x10), (uint32_t)(uintptr_t)(arg5), (uint32_t)(uintptr_t)(arg6));
+    uint32_t result = pnx_gcall_at(pnx_esp, 0x1031b140u, 0x0u, 0u, 0u, 0u, 6u, (uint32_t)(uintptr_t)(arg_0x4), (uint32_t)(uintptr_t)(arg_0x8), (uint32_t)(uintptr_t)(arg_0xc), (uint32_t)(uintptr_t)(arg_0x10), (uint32_t)(uintptr_t)(arg5), (uint32_t)(uintptr_t)(arg6));
 
     return result;
     return 0u;

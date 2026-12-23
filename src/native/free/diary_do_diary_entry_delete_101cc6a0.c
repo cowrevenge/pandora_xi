@@ -1,12 +1,15 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101cc6a0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "diary_do_diary_entry_delete_101cc6a0.h"
+#include "diary_entry_delete_101ccba0.h"
 
-uint32_t diary_do_diary_entry_delete(unsigned char *self)
+uint32_t diary_do_diary_entry_delete(unsigned char *self, uint32_t pnx_sp0_src)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     if ((int32_t)xi_ld32(self + (924)) >= 100) goto L_101cc6c1;
@@ -35,8 +38,8 @@ L_101cc6c6: ;
 L_101cc6d8: ;
     return (uint32_t)(uintptr_t)(eax * 8u + (uint32_t)(uintptr_t)(self) + 4u);
 L_101cc6de: ;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    pnx_gcall(0x101ccba0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(eax));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    diary_entry_delete((unsigned char *)(uintptr_t)(uintptr_t)(self), eax, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx);
     return (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x31cu);
     return eax;
 }

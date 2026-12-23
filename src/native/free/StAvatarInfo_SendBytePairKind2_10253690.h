@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void StAvatarInfo_SendBytePairKind2(uint32_t arg2, uint32_t in_edx, uint32_t arg_0x4, uint32_t arg_0x5, uint32_t *out_edx);
+void StAvatarInfo_SendBytePairKind2(uint32_t arg2, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x5, uint32_t *out_edx);

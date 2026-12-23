@@ -3,11 +3,10 @@
 #include "MyRoom_StartWithCallbackOnce_101d6c90.h"
 #include "menu_roomlist_fn_101d6cc0_101d6cc0.h"
 
-uint32_t MyRoom_StartWithCallbackOnce(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_esi)
+uint32_t MyRoom_StartWithCallbackOnce(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[76];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 36;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
 uint32_t eax;
     uint32_t t1;
     uint32_t t2;
@@ -32,14 +31,14 @@ E_101d6c9a:
     return eax & 0xffffff00u;
 L_101d6ca0: ;
 E_101d6ca0:
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     (menu_roomlist_fn_101d6cc0((struct menu_roomlist *)(uintptr_t)(uintptr_t)(self), 0u), 0u);
 E_101d6ca7:
     t1 = xi_ld32(self + (0));
     xi_st32(self + (20), (uint32_t)(arg1));
     *out_eax = arg1;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t2 = (uint32_t)(uintptr_t)(pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (68))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self))));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
+    t2 = (uint32_t)(uintptr_t)(pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (68))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self))));
     eax = t2;
 E_101d6cb5:
     *out_esi = in_esi;

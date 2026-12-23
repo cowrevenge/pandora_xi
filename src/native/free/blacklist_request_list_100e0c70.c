@@ -3,13 +3,12 @@
 #include "blacklist_request_list_100e0c70.h"
 #include "gcCheckBlack_100e0aa0.h"
 
-uint32_t blacklist_request_list(uint32_t arg1, uint32_t in_eax)
+uint32_t blacklist_request_list(uint32_t arg1, uint32_t in_eax, uint32_t pnx_sp0_src)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     if ((XI_GLOBAL(uint32_t, 0x104dfd98u)) != 0u)
@@ -20,7 +19,7 @@ uint32_t eax;
     return 2u;
 L_100e0c80: ;
     if (xi_ld8(XI_PTR(unsigned char *, ecx) + (108184)) == 1u) goto L_100e0c94;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     gcCheckBlack(0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
     return 2u;
 L_100e0c94: ;

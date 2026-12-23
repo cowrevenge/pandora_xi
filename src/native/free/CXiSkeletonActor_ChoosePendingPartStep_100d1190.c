@@ -5,7 +5,7 @@
 #include "CXiSkeletonActor_FindListEntry_100d4540.h"
 #include "XiActor_GetGameStatus_10084390.h"
 
-void CXiSkeletonActor_ChoosePendingPartStep(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi)
+void CXiSkeletonActor_ChoosePendingPartStep(uint32_t param_1, uint32_t in_eax, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -22,22 +22,22 @@ void CXiSkeletonActor_ChoosePendingPartStep(uint32_t param_1, uint32_t in_eax, u
         }
         break;
       case 1:
-        iVar2 = CXiActor_GetModelByteEE(XI_CAST(unsigned char *, in_ecx));
+        iVar2 = CXiActor_GetModelByteEE(XI_CAST(unsigned char *, (*out_ecx)));
         if ((-1 < iVar2) && ((iVar2 < 2 || (iVar2 == 6)))) {
           xi_st8(XI_PTR(unsigned char *, param_1) + (2212), (uint8_t)(2));
           return;
         }
         break;
       case 2:
-        iVar2 = CXiActor_GetModelByteEE(XI_CAST(unsigned char *, in_ecx));
+        iVar2 = CXiActor_GetModelByteEE(XI_CAST(unsigned char *, (*out_ecx)));
         if ((-1 < iVar2) && ((iVar2 < 2 || (iVar2 == 6)))) {
           xi_st8(XI_PTR(unsigned char *, param_1) + (2212), (uint8_t)(1));
         }
         xi_st32(XI_PTR(unsigned char *, param_1) + (2008), (uint32_t)(0x20202020));
         return;
       case 3:
-        iVar2 = CXiActor_GetModelByteEE(XI_CAST(unsigned char *, in_ecx));
-        if ((-1 < iVar2) && (((iVar2 < 2 || (iVar2 == 6)) && (iVar2 = (CXiSkeletonActor_FindListEntry(XI_CAST(uint32_t *, in_ecx), 1u, &pnx_callee_eax), 0u), iVar2 == 0)))) {
+        iVar2 = CXiActor_GetModelByteEE(XI_CAST(unsigned char *, (*out_ecx)));
+        if ((-1 < iVar2) && (((iVar2 < 2 || (iVar2 == 6)) && (iVar2 = (CXiSkeletonActor_FindListEntry(XI_CAST(uint32_t *, (*out_ecx)), 1u, &pnx_callee_eax), 0u), iVar2 == 0)))) {
           xi_st8(XI_PTR(unsigned char *, param_1) + (2212), (uint8_t)(2));
         }
         xi_st32(XI_PTR(unsigned char *, param_1) + (2008), (uint32_t)(0x20202020));

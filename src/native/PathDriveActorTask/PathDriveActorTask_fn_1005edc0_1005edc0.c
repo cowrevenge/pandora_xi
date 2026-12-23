@@ -3,12 +3,11 @@
 #include "PathDriveActorTask_fn_1005edc0_1005edc0.h"
 #include "fn_10026e90_10026e90.h"
 
-void PathDriveActorTask_fn_1005edc0(struct PathDriveActorTask *self, uint32_t arg1, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax)
+void PathDriveActorTask_fn_1005edc0(struct PathDriveActorTask *self, uint32_t arg1, uint32_t in_fswx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax)
 {
     uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 double d10;
     double d11;
     double d12;
@@ -24,7 +23,7 @@ double d10;
     uint32_t eax;
     uint32_t t1;
     *out_eax = arg1;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t1 = fn_10026e90((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x44u), arg1, &pnx_callee_edx);
     d2 = (double)(self->field_0x44);
     if ((xi_fsw(d2, (double)(XI_GLOBAL(float, 0x10329d30u)), (*pnx_top), 0u, in_fswx) & 0x4100u) != 0u)

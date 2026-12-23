@@ -4,12 +4,10 @@
 #include "Time_Normalize_1018bc40.h"
 #include "XiDateTime_ctor_v_1018bbb0.h"
 
-void XiDateTime_GetCurrentDateTime(unsigned char *self, uint32_t arg_0x4)
+void XiDateTime_GetCurrentDateTime(unsigned char *self, uint32_t pnx_sp0_src, uint32_t arg_0x4)
 {
     uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[76];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 36;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 const unsigned char *buf = pnx_sp0 - (4);
     xi_st32(pnx_sp0 + (-4), (uint32_t)(uintptr_t)(self));
 

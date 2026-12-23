@@ -3,12 +3,11 @@
 #include "GetSCItemNamePtrKansi_100b2550.h"
 #include "YkWndMapMain_fn_101f9a20_101f9a20.h"
 
-uint32_t GetSCItemNamePtrKansi(uint32_t arg1, uint32_t in_eax, uint32_t *out_edx)
+uint32_t GetSCItemNamePtrKansi(uint32_t arg1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t ecx;
     uint32_t t1;
     if ((XI_GLOBAL(uint32_t, 0x10663888u)) != 0u)
@@ -18,8 +17,8 @@ uint32_t ecx;
     }
     return (in_eax & 0xffffff00u) | 1u;
 L_100b255d: ;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t1 = YkWndMapMain_fn_101f9a20(XI_CAST(struct YkWndMapMain *, ecx), arg1, arg1, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t1 = YkWndMapMain_fn_101f9a20(XI_CAST(struct YkWndMapMain *, ecx), arg1, arg1, (pnx_esp - 0x8u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
     return t1;
     return 0u;
 }

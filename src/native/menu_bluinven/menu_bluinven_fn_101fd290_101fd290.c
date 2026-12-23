@@ -4,12 +4,11 @@
 #include "YkWndMapList_ListEditCallBack_101fd1f0.h"
 #include "menu_bluinven_fn_101fda30_101fda30.h"
 
-uint32_t menu_bluinven_fn_101fd290(struct menu_bluinven *self, uint32_t in_eax, uint32_t arg_0x4, uint32_t *out_edx)
+uint32_t menu_bluinven_fn_101fd290(struct menu_bluinven *self, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
@@ -37,8 +36,8 @@ uint32_t eax;
     eax = (in_eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg_0x4) + (0));
     ebx = arg_0x4;
     t1 = (eax & 0x7fu) + 0x703fu;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-28)));
-    (YkWndMapList_ListEditCallBack(XI_PTRP(unsigned char *, self), t1, 0u), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    (YkWndMapList_ListEditCallBack(XI_PTRP(unsigned char *, self), t1, 0u, (pnx_esp - 0xcu)), 0u);
     ecx = 0u;
     edx = 0x1000000u;
     ebp = xi_ld32(XI_PTR(unsigned char *, ebx) + (0)) >> 7u;
@@ -205,8 +204,8 @@ L_101fd52e: ;
             ebp = ebp - 1u;
         }
     }
-    xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
-    menu_bluinven_fn_101fda30(XI_PTRP(struct menu_bluinven *, self), esi + 0x7080u, ebp, eax, edx, edi, &pnx_callee_ecx);
+    pnx_esp = pnx_sp0_src - 0x1cu;
+    menu_bluinven_fn_101fda30(XI_PTRP(struct menu_bluinven *, self), esi + 0x7080u, ebp, eax, edx, edi, (pnx_esp - 0x18u), &pnx_callee_ecx);
     eax = loc_8;
 L_101fd572: ;
     if (eax >> 1u != 0u)

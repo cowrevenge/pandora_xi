@@ -4,15 +4,15 @@
 #include "CTkMenuMng_fn_10126510_10126510.h"
 #include "CTkMenuMng_fn_10126550_10126550.h"
 
-uint32_t CTkMenuMng_SearchCurMCD(unsigned char *self, uint32_t sp0)
+uint32_t CTkMenuMng_SearchCurMCD(unsigned char *self, uint32_t pnx_sp0_src)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t next = 0u;
-    unsigned char pnx_frame[76];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 36;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
 const unsigned char *local = pnx_sp0 + (-4);
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+
     next = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((CTkMenuMng_fn_10126510((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), &pnx_callee_eax), 0u)));
     xi_st32(pnx_sp0 + (-4), (uint32_t)(next));
 
@@ -23,7 +23,7 @@ const unsigned char *local = pnx_sp0 + (-4);
 
     for (;;)
     {
-        xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+        pnx_esp = pnx_sp0_src - 0x8u;
         uint32_t node = CTkMenuMng_fn_10126550((uint32_t)(uintptr_t)(local), 0u);
 
         int cont = 0;

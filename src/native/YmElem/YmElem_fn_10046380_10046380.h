@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void YmElem_fn_10046380(uint32_t in_df, uint32_t in_edi, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx);
+void YmElem_fn_10046380(uint32_t in_df, uint32_t in_edi, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx);

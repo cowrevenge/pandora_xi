@@ -4,14 +4,13 @@
 #include "FsBufferedLog_write_page_to_file_1018e0e0.h"
 #include "operator_delete_10311bf0.h"
 
-uint32_t FsBufferedLog_flush_and_free_page(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t FsBufferedLog_flush_and_free_page(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ebx;
     uint32_t edi;
@@ -32,8 +31,8 @@ L_1018e792: ;
         {
             esi = xi_ld32(XI_PTR(unsigned char *, edi) + (0));
             *out_eax = eax;
-            xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-            t1 = (FsBufferedLog_write_page_to_file(0u, XI_CAST(unsigned char *, esi), eax, ebx, esi, edi, edx, esi, ebx, edi, edx, esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+            t1 = (FsBufferedLog_write_page_to_file(0u, XI_CAST(unsigned char *, esi), ebx, edi, edx, esi, ebx, edi, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
             t2 = (*out_ecx);
             t3 = (*out_edx);
             operator_delete(esi, (*out_eax));

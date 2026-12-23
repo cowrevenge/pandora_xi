@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t menu_windowps_OnInitialUpdatePrimitive_a_step_ctor_inner_step(unsigned char *self, uint32_t arg1);
+uint32_t menu_windowps_OnInitialUpdatePrimitive_a_step_ctor_inner_step(unsigned char *self, uint32_t arg1, uint32_t pnx_sp0_src);

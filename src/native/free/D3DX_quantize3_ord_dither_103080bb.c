@@ -2,11 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "D3DX_quantize3_ord_dither_103080bb.h"
 
-void D3DX_quantize3_ord_dither(uint32_t pnx_entry, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_esi, uint32_t arg_0x4, uint32_t arg_0x10, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void D3DX_quantize3_ord_dither(uint32_t pnx_entry, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x10, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[136];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 96;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
@@ -107,7 +105,7 @@ E_10308144:
             t13 = xi_ld32(XI_PTR(unsigned char *, edx + arg_0x4 * 4u));
             t14 = arg_0x4;
             arg_0x10 = (uint32_t)(t12);
-            xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (16), (uint32_t)(arg_0x10 + xi_ld8(XI_PTR(unsigned char *, loc_28 + t13 + xi_ld8(XI_PTR(unsigned char *, ecx) + (1))))));
+            xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (16), (uint32_t)(arg_0x10 + xi_ld8(XI_PTR(unsigned char *, loc_28 + t13 + xi_ld8(XI_PTR(unsigned char *, ecx) + (1))))));
             xi_st8(XI_PTR(unsigned char *, loc_8) + (0), (uint8_t)((uint8_t)(arg_0x10 + xi_ld8(XI_PTR(unsigned char *, loc_30 + xi_ld8(XI_PTR(unsigned char *, ecx) + (2)) + xi_ld32(XI_PTR(unsigned char *, loc_2c + t14 * 4u)))))));
             t15 = t14 + 1u & 0xfu;
             arg_0x4 = (uint32_t)(t15);

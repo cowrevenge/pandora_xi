@@ -3,8 +3,9 @@
 #include "YkWndConquestMain_YkWndConquestMain_DrawStr_101e7550.h"
 #include "mojishadow_10129f00.h"
 
-void YkWndConquestMain_YkWndConquestMain_DrawStr(uint32_t pnx_entry, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t *out_eax, uint32_t *out_edx)
+void YkWndConquestMain_YkWndConquestMain_DrawStr(uint32_t pnx_entry, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_ecx = 0u;
 uint32_t eax;
     uint32_t edx;
@@ -19,7 +20,7 @@ uint32_t eax;
 E_101e7550:
     *out_eax = (uint32_t)(int16_t)arg1;
     *out_edx = (uint32_t)(int16_t)arg2;
-    t1 = (mojishadow((uint32_t)(int16_t)arg1, (uint32_t)(int16_t)arg2, arg3, 0u, arg4, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = (mojishadow((uint32_t)(int16_t)arg1, (uint32_t)(int16_t)arg2, arg3, 0u, arg4, (pnx_esp - 0x18u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t2 = (*out_edx);
     eax = t1;
     edx = t2;

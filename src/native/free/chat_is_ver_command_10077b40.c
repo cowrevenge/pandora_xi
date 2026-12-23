@@ -3,11 +3,10 @@
 #include "chat_is_ver_command_10077b40.h"
 #include "Arg_FindInSortedTable_10077ad0.h"
 
-uint32_t chat_is_ver_command(uint32_t arg2, uint32_t in_eax, uint32_t machine_eax, uint32_t *out_ecx)
+uint32_t chat_is_ver_command(uint32_t arg2, uint32_t in_eax, uint32_t machine_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx)
 {
-    unsigned char pnx_frame[112];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 72;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x28u;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -47,7 +46,7 @@ L_10077b60: ;
 L_10077b66: ;
     if ((uint8_t)eax == 0u) goto L_10077b7c;
     if ((int32_t)ecx >= 31) goto L_10077b7c;
-    xi_st8(XI_PTR(unsigned char *, ecx + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))), (uint8_t)((uint8_t)eax));
+    xi_st8(XI_PTR(unsigned char *, ecx + (uint32_t)(pnx_sp0_src + (uint32_t)(-32))), (uint8_t)((uint8_t)eax));
     if (xi_ld8(XI_PTR(unsigned char *, edx) + (1)) != 0x20u)
     {
         eax = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, edx) + (1));
@@ -58,11 +57,11 @@ L_10077b66: ;
     ecx = ecx + 1u;
     edx = edx + 1u;
 L_10077b7c: ;
-    xi_st8(XI_PTR(unsigned char *, ecx + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))), (uint8_t)(0u));
-    xi_st32(pnx_sp0 + (-36), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))));
+    xi_st8(XI_PTR(unsigned char *, ecx + (uint32_t)(pnx_sp0_src + (uint32_t)(-32))), (uint8_t)(0u));
+    xi_st32(pnx_sp0 + (-36), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-32))));
     xi_st32(pnx_sp0 + (-40), (uint32_t)(0x10355408u));
-    xi_st32(pnx_sp0 + (-44), xi_ld32(pnx_sp0 + (-20)));
-    t1 = Arg_FindInSortedTable(0x10355408u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32)), 0u, edx);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x2cu);
+    t1 = Arg_FindInSortedTable(0x10355408u, (uint32_t)(pnx_sp0_src + (uint32_t)(-32)), 0u, edx);
     return t1;
     return eax;
 }

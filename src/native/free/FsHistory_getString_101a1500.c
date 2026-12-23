@@ -3,8 +3,9 @@
 #include "FsHistory_getString_101a1500.h"
 #include "FsHistory_do_GetCharLength_1018fdf0.h"
 
-void FsHistory_getString(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void FsHistory_getString(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
@@ -19,7 +20,7 @@ void FsHistory_getString(uint32_t param_1, uint32_t param_2, uint32_t param_3, u
         *out_eax = (uint32_t)(0); return;
       }
       if (param_3 < (int)uVar4) {
-        iVar2 = FsHistory_do_GetCharLength(XI_CAST(unsigned char *, in_ecx), param_1 + iVar2 * 0x97 + 4, param_2, param_3 + -1, 0u, in_edx, &pnx_callee_eax);
+        iVar2 = FsHistory_do_GetCharLength(XI_CAST(unsigned char *, (*out_ecx)), param_1 + iVar2 * 0x97 + 4, param_2, param_3 + -1, 0u, (*out_edx), (pnx_esp - 0x10u), &pnx_callee_eax);
         xi_st8(XI_PTR(unsigned char *, iVar2 + (int)param_2), (uint8_t)(0));
         *out_eax = (uint32_t)(iVar2); return;
       }

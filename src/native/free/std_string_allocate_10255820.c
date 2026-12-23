@@ -3,13 +3,14 @@
 #include "std_string_allocate_10255820.h"
 #include "Allocator_Generic_10311bfb.h"
 
-void std_string_allocate(uint32_t size)
+void std_string_allocate(uint32_t size, uint32_t pnx_sp0_src)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_edx = 0u;
 if (size & 0x80000000u)
     {
         size = 0u;
     }
 
-    Allocator_Generic(size, 0u, 0u, &pnx_callee_edx);
+    Allocator_Generic(size, 0u, (pnx_esp - 0x8u), &pnx_callee_edx);
 }

@@ -7,7 +7,7 @@ uint32_t CD3DXCodec_Create_eh_unwind_3(uint32_t *ebp, uint32_t eax, uint32_t ecx
 {
     uint32_t param = 0u;
 param = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(ebp) + 8u))));
-    operator_delete(param, 0u);
+    operator_delete(param, in_eax);
     /* After the call and pop ecx, eax is whatever FUN_10311bf0 left in it.
        edx is also whatever FUN_10311bf0 left in it (or unchanged if it didn't touch edx).
        We must preserve both exactly as the callee leaves them. */

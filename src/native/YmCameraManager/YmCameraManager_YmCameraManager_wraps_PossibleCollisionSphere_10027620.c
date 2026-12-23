@@ -3,8 +3,9 @@
 #include "YmCameraManager_YmCameraManager_wraps_PossibleCollisionSphere_10027620.h"
 #include "KzCloth_PossibleCollisionSphere_100275d0.h"
 
-void YmCameraManager_YmCameraManager_wraps_PossibleCollisionSphere(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void YmCameraManager_YmCameraManager_wraps_PossibleCollisionSphere(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
@@ -12,7 +13,7 @@ void YmCameraManager_YmCameraManager_wraps_PossibleCollisionSphere(uint32_t para
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    KzCloth_PossibleCollisionSphere((*out_ecx), in_eax, (*out_edx), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx);
+    KzCloth_PossibleCollisionSphere((*out_ecx), in_eax, (pnx_esp - 0xcu), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx);
       return;
 /* COW_LIFTED END */
 }

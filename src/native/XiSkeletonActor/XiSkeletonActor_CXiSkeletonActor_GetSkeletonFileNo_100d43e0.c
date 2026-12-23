@@ -6,11 +6,12 @@
 uint32_t XiSkeletonActor_CXiSkeletonActor_GetSkeletonFileNo()
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
 uint32_t eax;
     uint32_t t1;
     uint32_t t2;
 
-    t1 = (XiSkeletonActor_XiSkeletonActor_wraps_IsGlobalNonzero(0u, eax, 0u, &pnx_callee_eax), 0u);
+    t1 = (XiSkeletonActor_XiSkeletonActor_wraps_IsGlobalNonzero(0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
     if ((uint8_t)t1 < 2u)
     {
         eax = (uint8_t)t1;

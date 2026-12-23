@@ -6,7 +6,7 @@
 uint32_t CD3DXCodec_Create_eh_unwind_34(uint32_t eax, uint32_t edx, uint32_t in_eax, uint32_t in_ebp)
 {
 uint32_t param = xi_ld32(XI_PTR(unsigned char *, in_ebp) + (8));
-    operator_delete(param, 0u);
+    operator_delete(param, in_eax);
     /* eax and edx are left as modified by the callee */
     return in_eax;
     return 0u;

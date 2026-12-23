@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void fn_10312c1b(uint32_t param_1);
+void fn_10312c1b(uint32_t param_1, uint32_t pnx_sp0_src);

@@ -3,11 +3,10 @@
 #include "CTkDelivery_PhaseCheckPostReceiptWait_1012f450.h"
 #include "CTkDelivery_commonTimeOutCheck_10130150.h"
 
-void CTkDelivery_PhaseCheckPostReceiptWait(unsigned char *self, uint32_t *out_edx)
+void CTkDelivery_PhaseCheckPostReceiptWait(unsigned char *self, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t edx;
     if ((xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (182224)) & 0x1000000u) == 0u)
@@ -29,14 +28,14 @@ uint32_t eax;
     eax = (XI_GLOBAL(uint32_t, 0x104dfd98u));
     edx = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (182808));
     xi_st16(self + (436), (uint16_t)(3u));
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_edx = edx;
     CTkDelivery_commonTimeOutCheck((unsigned char *)(uintptr_t)(uintptr_t)(self)); return;
     return;
 L_1012f495: ;
     xi_st16(self + (436), (uint16_t)(5u));
 L_1012f49e: ;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_edx = edx;
     CTkDelivery_commonTimeOutCheck((unsigned char *)(uintptr_t)(uintptr_t)(self)); return;
     return;

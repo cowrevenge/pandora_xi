@@ -2,5 +2,5 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void free_dt__Q215YmSchedulerTask33BondageActor_3043ymschdecript_cppFv_thunk_10063070(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx);
-extern void pnx_tail_100608b0_10063070(uint32_t a0, uint32_t a1, uint32_t a2, uint32_t a3, uint32_t a4, uint32_t a5);
+void free_dt__Q215YmSchedulerTask33BondageActor_3043ymschdecript_cppFv_thunk_10063070(uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx);
+extern void pnx_tail_100608b0_10063070(uint32_t a0, uint32_t a1, uint32_t a2, uint32_t a3, uint32_t a4, uint32_t a5, uint32_t a6);

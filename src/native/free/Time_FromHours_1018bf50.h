@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void Time_FromHours(unsigned char *self, uint32_t arg1);
+void Time_FromHours(unsigned char *self, uint32_t arg1, uint32_t pnx_sp0_src);

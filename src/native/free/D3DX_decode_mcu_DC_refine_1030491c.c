@@ -4,15 +4,14 @@
 #include "D3DX_jdphuff_process_restart_1030449b.h"
 #include "D3DX_jpeg_fill_bit_buffer_10303d33.h"
 
-uint32_t D3DX_decode_mcu_DC_refine(uint32_t pnx_entry, uint32_t arg2, uint32_t in_cf, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t D3DX_decode_mcu_DC_refine(uint32_t pnx_entry, uint32_t arg2, uint32_t in_cf, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[148];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 108;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x4cu;
 uint32_t cf;
     uint32_t eax;
     uint32_t ebx;
@@ -82,8 +81,8 @@ E_1030494b:
     *out_edi = edi;
     *out_eax = eax;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (-80), xi_ld32(pnx_sp0 + (-60)));
-    t2 = D3DX_jdphuff_process_restart(edi, (uint32_t *)(uintptr_t)(out_eax));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x3cu);
+    t2 = D3DX_jdphuff_process_restart(edi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax));
     t3 = (*out_edx);
     if ((uint8_t)t2 == 0u)
     {
@@ -141,10 +140,10 @@ E_10304997:
     xi_st32(pnx_sp0 + (-64), (uint32_t)(1u));
     xi_st32(pnx_sp0 + (-68), (uint32_t)(ecx));
     xi_st32(pnx_sp0 + (-72), (uint32_t)(eax));
-    xi_st32(pnx_sp0 + (-76), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48))));
-    *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48));
-    xi_st32(pnx_sp0 + (60), xi_ld32(pnx_sp0 + (-60)));
-    t10 = D3DX_jpeg_fill_bit_buffer(0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-48)), eax, ecx, 1u, edi, arg2, esi, ebx, edi, eax, ecx, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    xi_st32(pnx_sp0 + (-76), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-48))));
+    *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-48));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x3cu);
+    t10 = D3DX_jpeg_fill_bit_buffer(0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-48)), eax, ecx, 1u, edi, arg2, esi, ebx, edi, (pnx_esp - 0x14u), eax, ecx, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t11 = (*out_edx);
     if ((uint8_t)t10 == 0u)
     {

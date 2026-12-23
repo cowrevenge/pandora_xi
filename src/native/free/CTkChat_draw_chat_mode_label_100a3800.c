@@ -6,8 +6,9 @@
 #include "menu_fulllog_fn_101cc4f0_101cc4f0.h"
 #include "player_get_linkshell_id_100e3730.h"
 
-void CTkChat_draw_chat_mode_label(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t *param_5, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void CTkChat_draw_chat_mode_label(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t *param_5, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -44,12 +45,12 @@ void CTkChat_draw_chat_mode_label(uint32_t param_1, uint32_t param_2, uint32_t p
       if (cVar1 == '\0') {
         *(uint32_t *)((char *)(param_5) + 0u) = (uint32_t)(0x80808080);
 ;
-        puVar4 = (uint32_t)pnx_gcall(0x10152ef0u, 0x7u, (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 2u, 12u, 85u);
+        puVar4 = (uint32_t)pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x7u, (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 2u, 12u, 85u);
         *out_eax = (uint32_t)(puVar4); return;
       }
       *(uint32_t *)((char *)(param_5) + 0u) = (uint32_t)(0x80806060);
 ;
-      puVar4 = (uint32_t)(CTkChat_OnDrawPrimitive_shared_step_c(xi_ld32(XI_PTR(unsigned char *, param_2) + (0)) + 9, 0u, (*out_ecx), 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+      puVar4 = (uint32_t)(CTkChat_OnDrawPrimitive_shared_step_c(xi_ld32(XI_PTR(unsigned char *, param_2) + (0)) + 9, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       *out_eax = (uint32_t)(puVar4); return;
 /* COW_LIFTED END */
 }

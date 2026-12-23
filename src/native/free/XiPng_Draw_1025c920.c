@@ -3,12 +3,11 @@
 #include "XiPng_Draw_1025c920.h"
 #include "FontGlyphCache_GetDevice_1025d770.h"
 
-void XiPng_Draw(unsigned char *self, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
+void XiPng_Draw(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 int64_t q45;
     uint32_t t1;
     uint32_t t10;
@@ -59,12 +58,12 @@ int64_t q45;
     {
         t1 = (xi_ld8(self + (12)) != 0u) + 1u;
         *out_edx = in_edx;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         t2 = (FontGlyphCache_GetDevice(&pnx_callee_eax), 0u);
         t3 = (*out_edx);
         *out_edx = t3;
         t4 = xi_ld32(XI_PTR(unsigned char *, t2) + (0));
-        pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t4) + (252))), 0x10u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(t4), (uint32_t)(uintptr_t)(t2), 0u, 0x11u, (uint32_t)(uintptr_t)(t1));
+        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t4) + (252))), 0x10u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(t4), (uint32_t)(uintptr_t)(t2), 0u, 0x11u, (uint32_t)(uintptr_t)(t1));
         t5 = (*out_ecx);
         t6 = (*out_edx);
         *out_ecx = t5;
@@ -72,7 +71,7 @@ int64_t q45;
         t8 = (*out_ecx);
         *out_edx = xi_ld32(XI_PTR(unsigned char *, t7) + (0));
         t9 = xi_ld32(XI_PTR(unsigned char *, t7) + (0));
-        pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t9) + (252))), 0x10u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(t8), (uint32_t)(uintptr_t)(t7), 1u, 0x11u, (uint32_t)(uintptr_t)(t1));
+        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t9) + (252))), 0x10u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(t8), (uint32_t)(uintptr_t)(t7), 1u, 0x11u, (uint32_t)(uintptr_t)(t1));
         t10 = (*out_ecx);
         t11 = (*out_edx);
         *out_edx = t11;
@@ -80,7 +79,7 @@ int64_t q45;
         t13 = (*out_edx);
         *out_edx = t13;
         t14 = xi_ld32(XI_PTR(unsigned char *, t12) + (0));
-        pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t14) + (252))), 0x10u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(t14), (uint32_t)(uintptr_t)(t12), 0u, 0x10u, (uint32_t)(uintptr_t)(t1));
+        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t14) + (252))), 0x10u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(t14), (uint32_t)(uintptr_t)(t12), 0u, 0x10u, (uint32_t)(uintptr_t)(t1));
         t15 = (*out_ecx);
         t16 = (*out_edx);
         *out_ecx = t15;
@@ -88,14 +87,14 @@ int64_t q45;
         t18 = (*out_ecx);
         *out_edx = xi_ld32(XI_PTR(unsigned char *, t17) + (0));
         t19 = xi_ld32(XI_PTR(unsigned char *, t17) + (0));
-        pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t19) + (252))), 0x10u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(t18), (uint32_t)(uintptr_t)(t17), 1u, 0x10u, (uint32_t)(uintptr_t)(t1));
+        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t19) + (252))), 0x10u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(t18), (uint32_t)(uintptr_t)(t17), 1u, 0x10u, (uint32_t)(uintptr_t)(t1));
         t20 = (*out_ecx);
         t21 = (*out_edx);
         t22 = (FontGlyphCache_GetDevice(&pnx_callee_eax), 0u);
         t23 = xi_ld32(self + (8));
         *out_edx = t23;
         t24 = xi_ld32(XI_PTR(unsigned char *, t22) + (0));
-        pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t24) + (244))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(t24), (uint32_t)(uintptr_t)(t22), 0u, (uint32_t)(uintptr_t)(t23));
+        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t24) + (244))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(t24), (uint32_t)(uintptr_t)(t22), 0u, (uint32_t)(uintptr_t)(t23));
         t25 = (*out_ecx);
         t26 = (*out_edx);
         *out_edx = t26;
@@ -103,14 +102,14 @@ int64_t q45;
         t28 = (*out_edx);
         *out_edx = t28;
         t29 = xi_ld32(XI_PTR(unsigned char *, t27) + (0));
-        pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t29) + (244))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(t29), (uint32_t)(uintptr_t)(t27), 1u, 0u);
+        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t29) + (244))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(t29), (uint32_t)(uintptr_t)(t27), 1u, 0u);
         t30 = (*out_ecx);
         t31 = (*out_edx);
         t32 = (FontGlyphCache_GetDevice(&pnx_callee_eax), 0u);
         t33 = xi_ld32(self + (16));
         *out_edx = xi_ld32(XI_PTR(unsigned char *, t32) + (0));
         t34 = xi_ld32(XI_PTR(unsigned char *, t32) + (0));
-        pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t34) + (304))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t33), (uint32_t)(uintptr_t)(t32), (uint32_t)(uintptr_t)(t33));
+        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t34) + (304))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t33), (uint32_t)(uintptr_t)(t32), (uint32_t)(uintptr_t)(t33));
         t35 = (*out_ecx);
         t36 = (*out_edx);
         t37 = (FontGlyphCache_GetDevice(&pnx_callee_eax), 0u);
@@ -118,7 +117,7 @@ int64_t q45;
         t39 = xi_ld32(self + (4));
         *out_edx = xi_ld32(XI_PTR(unsigned char *, t37) + (0));
         t40 = xi_ld32(XI_PTR(unsigned char *, t37) + (0));
-        pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t40) + (332))), 0x10u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(t39), (uint32_t)(uintptr_t)(t37), 0u, (uint32_t)(uintptr_t)(t39), (uint32_t)(uintptr_t)(t38));
+        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t40) + (332))), 0x10u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(t39), (uint32_t)(uintptr_t)(t37), 0u, (uint32_t)(uintptr_t)(t39), (uint32_t)(uintptr_t)(t38));
         t41 = (*out_ecx);
         t42 = (*out_edx);
         *out_edx = t42;
@@ -126,7 +125,7 @@ int64_t q45;
         t44 = (*out_edx);
         q45 = (uint64_t)cow_mulu(0xaaaaaaabu, xi_ld32(self + (24)));
         t46 = cow_qhi(q45) >> 1u;
-        pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t43) + (0))) + (280))), 0x10u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(t43), (uint32_t)(uintptr_t)(t43), 4u, 0u, (uint32_t)(uintptr_t)(t46));
+        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t43) + (0))) + (280))), 0x10u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(t43), (uint32_t)(uintptr_t)(t43), 4u, 0u, (uint32_t)(uintptr_t)(t46));
     }
     return;
 }

@@ -6,11 +6,10 @@
 #include "sqgxAmbient_102833a0.h"
 #include "sqgxColor_10283350.h"
 
-void SqgxLighting_ApplyLighting(uint32_t arg1, uint32_t in_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void SqgxLighting_ApplyLighting(uint32_t arg1, uint32_t in_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[116];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 76;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x2cu;
 double d4;
     uint32_t t1;
     uint32_t t10;
@@ -30,25 +29,25 @@ double d4;
     xi_st32(pnx_sp0 + (-16), (uint32_t)(t1));
     t2 = xi_ld32(XI_PTR(unsigned char *, arg1) + (24));
     xi_st32(pnx_sp0 + (-12), (uint32_t)(t2));
-    xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
+    xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
     t3 = xi_ld32(XI_PTR(unsigned char *, arg1) + (28));
     xi_st32(pnx_sp0 + (-8), (uint32_t)(t3));
     d4 = (double)(float)xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) - (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (48)));
     xi_stf32(pnx_sp0 + (-4), (float)((float)d4));
-    *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16));
+    *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-16));
     *out_edx = t3;
-    xi_st32(pnx_sp0 + (-48), xi_ld32(pnx_sp0 + (-20)));
-    t5 = (sqgxColor(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)))), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x30u);
+    t5 = (sqgxColor(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)))), 0u);
     t6 = (*out_edx);
     t7 = xi_ld32(XI_PTR(unsigned char *, arg1) + (32));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(t7));
     *out_ecx = t7;
-    xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-24)));
+    pnx_esp = pnx_sp0_src - 0x14u;
     t8 = (sqgxAmbient(t7), 0u);
     t9 = (*out_ecx);
     t10 = xi_ld32(XI_PTR(unsigned char *, arg1) + (36));
     xi_st32(pnx_sp0 + (-32), (uint32_t)(t10));
-    xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-28)));
+    pnx_esp = pnx_sp0_src - 0x18u;
     (SqgxContext_SetFloat76C(t10), 0u);
     t11 = xi_ld8(XI_PTR(unsigned char *, arg1) + (52));
     xi_st32(pnx_sp0 + (-36), (uint32_t)(t11));
@@ -56,7 +55,7 @@ double d4;
     xi_st32(pnx_sp0 + (-40), (uint32_t)(t12));
     t13 = xi_ld32(XI_PTR(unsigned char *, arg1) + (40));
     xi_st32(pnx_sp0 + (-44), (uint32_t)(t13));
-    xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-32)));
+    pnx_esp = pnx_sp0_src - 0x1cu;
     (Drawable_wraps_SetInverseFactor(t13, t12, t11, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     return;
 }

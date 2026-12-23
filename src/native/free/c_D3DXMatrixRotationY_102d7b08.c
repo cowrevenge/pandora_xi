@@ -2,17 +2,15 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "c_D3DXMatrixRotationY_102d7b08.h"
 
-void c_D3DXMatrixRotationY(uint32_t arg1, uint32_t in_ebp, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
+void c_D3DXMatrixRotationY(uint32_t arg1, uint32_t in_ebp, uint32_t pnx_sp0_src, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[92];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 52;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 double d1;
     double d2;
 ;
     xi_st32(pnx_sp0 + (-4), (uint32_t)(in_ebp));
-    xi_st32(pnx_sp0 + (-16), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))));
-    xi_st32(pnx_sp0 + (-20), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))));
+    xi_st32(pnx_sp0 + (-16), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))));
+    xi_st32(pnx_sp0 + (-20), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-12))));
     d1 = (double)(float)xi_fr(pnx_fcw, cos((double)arg_0x8));
     xi_stf32(pnx_sp0 + (-8), (float)((float)d1));
     d2 = (double)(float)xi_fr(pnx_fcw, sin((double)arg_0x8));
@@ -33,6 +31,6 @@ double d1;
     xi_stf32(XI_PTR(unsigned char *, arg1) + (52), (float)((float)0.0));
     xi_stf32(XI_PTR(unsigned char *, arg1) + (56), (float)((float)0.0));
     xi_stf32(XI_PTR(unsigned char *, arg1) + (60), (float)((float)1.0));
-    *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8));
+    *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-8));
     return;
 }

@@ -5,8 +5,9 @@
 #include "Camera_GetByte0B_100155d0.h"
 #include "fn_10312031_10312031.h"
 
-void parse_uniq_argument(uint32_t param_1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax)
+void parse_uniq_argument(uint32_t param_1, uint32_t in_ebp, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -32,7 +33,7 @@ void parse_uniq_argument(uint32_t param_1, uint32_t in_eax, uint32_t in_ebp, uin
       iVar1 = (XI_GLOBAL(uint32_t, 0x1047b96cu));
       XI_GLOBAL(uint32_t, 0x1047b96cu) = (uint32_t)((XI_GLOBAL(uint32_t, 0x1047b96cu)) + 1);
 ;
-      fn_10312031(0u, XI_CAST(unsigned char *, 0x10351c89u), 0x10351cbcu, 0x10351cbcu, in_eax, in_ebp, in_ecx, in_edx, in_esi, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
+      fn_10312031(0u, XI_CAST(unsigned char *, 0x10351c89u), 0x10351cbcu, 0x10351cbcu, in_ebp, (*out_edx), in_esi, in_esi, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
       (CYyTexBase_SetName(XI_CAST(unsigned char *, param_1), 271916164u, &pnx_callee_edx), 0u);
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */

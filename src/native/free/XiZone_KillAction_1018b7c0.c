@@ -2,16 +2,14 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiZone_KillAction_1018b7c0.h"
 #include "Scheduler_Kill_10056ef0.h"
-#include "SqsSePlay_10072290.h"
 #include "YmResourceFile_fn_10072fb0_10072fb0.h"
 
-uint32_t XiZone_KillAction(unsigned char *self, uint32_t in_eax, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t XiZone_KillAction(unsigned char *self, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[84];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 const unsigned char *arg0_addr = pnx_sp0 + (4);
     const unsigned char *arg1_addr = pnx_sp0 + (8);
     const unsigned char *arg2_addr = pnx_sp0 + (12);
@@ -28,7 +26,7 @@ const unsigned char *arg0_addr = pnx_sp0 + (4);
     /* Preserve the register state the original has at the call site. */
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
 
     /*
        Original:
@@ -39,7 +37,7 @@ const unsigned char *arg0_addr = pnx_sp0 + (4);
        The callee is stdcall and pops 3 words.
        Arguments in source order are: edx, 7, eax.
     */
-    SqsSePlay(XI_CAST(unsigned char *, edx), 7u, eax, eax, edx, &pnx_callee_edx);
+    pnx_gcall_at(pnx_esp, 0x10072290u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(edx), 7u, (uint32_t)(uintptr_t)(eax));
 
     /*
        The callee may have modified the first stack argument slot,
@@ -75,7 +73,7 @@ const unsigned char *arg0_addr = pnx_sp0 + (4);
     */
     *out_ecx = (XI_GLOBAL(uint32_t, 0x1047d128u));
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
 
     (YmResourceFile_fn_10072fb0(eax, &pnx_callee_eax), 0u);
 
@@ -91,15 +89,15 @@ const unsigned char *arg0_addr = pnx_sp0 + (4);
     */
     ecx = in_eax;
     *out_ecx = ecx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
 
-    (Scheduler_Kill(XI_CAST(unsigned char *, ecx), edx, arg_0xc, edx, edx, &pnx_callee_edx), 0u);
+    (Scheduler_Kill(XI_CAST(unsigned char *, ecx), edx, arg_0xc, edx, (pnx_esp - 0xcu), &pnx_callee_edx), 0u);
 
     /*
        The original ends with ret 0xc.  The final eax and edx are
        whatever the last called function left in them.
     */
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
+    pnx_esp = pnx_sp0_src - 0x8u;
     return in_eax;
     return eax;
 }

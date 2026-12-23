@@ -3,17 +3,15 @@
 #include "font_char_advance_width_101ca390.h"
 #include "font_char_advance_1011d840.h"
 
-uint32_t font_char_advance_width(uint32_t arg)
+uint32_t font_char_advance_width(uint32_t arg, uint32_t pnx_sp0_src)
 {
     uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[80];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 40;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x8u;
 const unsigned char *buf = pnx_sp0 - (8);
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-4), (uint32_t)(0u));
-
-    xi_st32(pnx_sp0 + (-8), (uint32_t)(uintptr_t)(buf));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x8u);
     font_char_advance(arg, (uint32_t)(uintptr_t)(buf), 0u, &pnx_callee_edx);
 
     return xi_ld32(pnx_sp0 + (-8));

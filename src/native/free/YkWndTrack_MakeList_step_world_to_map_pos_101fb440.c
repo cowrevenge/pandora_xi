@@ -3,12 +3,11 @@
 #include "YkWndTrack_MakeList_step_world_to_map_pos_101fb440.h"
 #include "YkWndMapMain_world_to_map_pos_101f7570.h"
 
-uint32_t YkWndTrack_MakeList_step_world_to_map_pos(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx)
+uint32_t YkWndTrack_MakeList_step_world_to_map_pos(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t pnx_sp0_src, uint32_t arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx)
 {
     uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[76];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 36;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
 double d5;
     double d7;
     uint32_t eax;
@@ -49,9 +48,9 @@ E_101fb450:
     arg_0x10 = (uint32_t)((uint32_t)(int16_t)arg3);
     d7 = (double)(float)xi_fr(pnx_fcw, (double)(int32_t)t6 + (double)(int32_t)arg_0x10);
     *out_eax = t4;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
 
-    t8 = (YkWndMapMain_world_to_map_pos(XI_CAST(unsigned char *, t4), arg1, arg2, cow_f2bits(d7), cow_f2bits((double)(float)d5), cow_f2bits(d7), cow_f2bits((double)(float)d5), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx), 0u);
+    t8 = (YkWndMapMain_world_to_map_pos(XI_CAST(unsigned char *, t4), arg1, arg2, cow_f2bits(d7), cow_f2bits((double)(float)d5), (pnx_esp - 0x18u), cow_f2bits(d7), cow_f2bits((double)(float)d5), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx), 0u);
     eax = t8;
     loc_4 = t1;
 E_101fb4a2:

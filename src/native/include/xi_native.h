@@ -68,6 +68,9 @@ extern uint32_t rt_reloc_delta;
    runtime/pnx_gcall_judge.c in the 32-bit judge and by runtime/pnx_gcall.c in the standalone DLL. */
 #define PNX_GCALL_TAIL 8u
 uint32_t pnx_gcall(uint32_t target, uint32_t mask, uint32_t eax, uint32_t ecx, uint32_t edx, unsigned n, ...);
+/* SP0VAL RELEASE: the same door entered at the caller's own esp (a unit whose frame is on the guest stack) */
+uint32_t pnx_gcall_at(uint32_t esp, uint32_t target, uint32_t mask, uint32_t eax, uint32_t ecx, uint32_t edx,
+                      unsigned n, ...);
 
 #define XI_GLOBAL(type, guest_addr) \
     (*(volatile type *)(XI_BASE + (uintptr_t)(uint32_t)(guest_addr)))

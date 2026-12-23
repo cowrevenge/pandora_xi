@@ -5,18 +5,20 @@
 #include "MathVector_ReturnThis_10027990.h"
 #include "YmCameraManager_fn_1001e2f0_1001e2f0.h"
 
-void YmCameraManager_YmCameraManager_ctor(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void YmCameraManager_YmCameraManager_ctor(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x103299f0u));
-      (MathVector_ReturnThis(in_ecx, &pnx_callee_eax), 0u);
+      (MathVector_ReturnThis((*out_ecx), &pnx_callee_eax), 0u);
       xi_st8(XI_PTR(unsigned char *, param_1) + (240), (uint8_t)(0));
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x1032a37cu));
-      (CYyCamMng2_SetDefaultDistances(param_1, in_eax, in_edx), 0u);
+      (CYyCamMng2_SetDefaultDistances(param_1, (*out_eax), (pnx_esp - 0x4u), &pnx_callee_edx), 0u);
       XI_GLOBAL(uint32_t, 0x10456d70u) = (uint32_t)(0);
 ;
       XI_GLOBAL(uint32_t, 0x10456d74u) = (uint32_t)(0);
@@ -47,7 +49,7 @@ void YmCameraManager_YmCameraManager_ctor(uint32_t param_1, uint32_t in_eax, uin
 ;
       XI_GLOBAL(uint32_t, 0x10456da8u) = (uint32_t)(0);
 ;
-      (YmCameraManager_fn_1001e2f0(0u, 1u, 0u, in_eax), 0u);
+      (YmCameraManager_fn_1001e2f0(0u, 1u, 0u, (*out_eax)), 0u);
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */
 }

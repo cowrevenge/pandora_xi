@@ -2,12 +2,14 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsTextInput_isAcceptedChar_101b6d50.h"
 #include "IsAsciiChar_1011d8b0.h"
+#include "fn_1031471e_1031471e.h"
+#include "fn_1031479c_1031479c.h"
+#include "fn_10314841_10314841.h"
 
-uint32_t FsTextInput_isAcceptedChar(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t FsTextInput_isAcceptedChar(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -38,10 +40,10 @@ uint32_t eax;
     *out_eax = (uint16_t)arg1;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t1 = IsAsciiChar((uint16_t)arg1);
-    t2 = in_ecx;
-    t3 = machine_edx;
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     if ((uint8_t)t1 != 0u)
     {
         eax = t1;
@@ -63,10 +65,10 @@ L_101b6da1: ;
     if (arg2 != 1u) goto L_101b6dc0;
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t4 = pnx_gcall(0x10314841u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint16_t)arg1));
-    t5 = in_ecx;
-    t6 = machine_edx;
+    pnx_esp = pnx_sp0_src - 0xcu;
+    t4 = fn_10314841(XI_CAST(unsigned char *, (uint16_t)arg1), (uint16_t)arg1, (pnx_esp - 0x8u));
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
     if (t4 != 0u)
     {
         eax = t4;
@@ -80,10 +82,10 @@ L_101b6dc0: ;
     if (arg2 != 1u) goto L_101b6de3;
     *out_eax = eax;
     *out_edx = (uint16_t)arg1;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t7 = pnx_gcall(0x10314841u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint16_t)arg1));
-    t8 = in_ecx;
-    t9 = machine_edx;
+    pnx_esp = pnx_sp0_src - 0xcu;
+    t7 = fn_10314841(XI_CAST(unsigned char *, ecx), (uint16_t)arg1, (pnx_esp - 0x8u));
+    t8 = (*out_ecx);
+    t9 = (*out_edx);
     if (t7 != 0u)
     {
         eax = t7;
@@ -102,10 +104,10 @@ L_101b6de3: ;
     *out_eax = (uint16_t)arg1;
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t10 = pnx_gcall(0x1031471eu, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint16_t)arg1));
-    t11 = in_ecx;
-    t12 = machine_edx;
+    pnx_esp = pnx_sp0_src - 0xcu;
+    t10 = fn_1031471e(XI_CAST(unsigned char *, (uint16_t)arg1), (uint16_t)arg1, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
+    t11 = (*out_ecx);
+    t12 = (*out_edx);
     if (t10 != 0u)
     {
         eax = t10;
@@ -118,8 +120,8 @@ L_101b6e06: ;
     if (xi_ld32(self + (61712)) != 1u) goto L_101b6e2f;
     if (arg2 != 1u) goto L_101b6e2f;
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t13 = pnx_gcall(0x1031479cu, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint16_t)arg1));
+    pnx_esp = pnx_sp0_src - 0xcu;
+    t13 = fn_1031479c(XI_CAST(unsigned char *, ecx), (uint16_t)arg1, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
     if (t13 == 0u)
     {
         eax = t13;

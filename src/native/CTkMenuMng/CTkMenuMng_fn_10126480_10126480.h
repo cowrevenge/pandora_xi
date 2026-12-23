@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void CTkMenuMng_fn_10126480(struct CTkMenuMng *self, uint32_t arg1, uint32_t *out_edx);
+void CTkMenuMng_fn_10126480(struct CTkMenuMng *self, uint32_t arg1, uint32_t pnx_sp0_src, uint32_t *out_edx);

@@ -2,11 +2,10 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "D3DX_init_error_limit_1030776e.h"
 
-void D3DX_init_error_limit(uint32_t in_eax, uint32_t *out_edx)
+void D3DX_init_error_limit(uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
@@ -15,8 +14,8 @@ uint32_t eax;
     uint32_t t1;
     uint32_t t2;
     t1 = xi_ld32(XI_PTR(unsigned char *, in_eax) + (420));
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t2 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, in_eax) + (4))) + (0))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, in_eax) + (4))), (uint32_t)(uintptr_t)(in_eax), 1u, 0x7fcu);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t2 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, in_eax) + (4))) + (0))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, in_eax) + (4))), (uint32_t)(uintptr_t)(in_eax), 1u, 0x7fcu);
     xi_st32(XI_PTR(unsigned char *, t1) + (40), (uint32_t)(t2 + 0x3fcu));
     eax = t2 + 0x3fcu;
     ecx = 0u;

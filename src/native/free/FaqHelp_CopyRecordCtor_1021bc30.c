@@ -3,11 +3,10 @@
 #include "FaqHelp_CopyRecordCtor_1021bc30.h"
 #include "FaqRecord_ctor_1021bc20.h"
 
-uint32_t FaqHelp_CopyRecordCtor(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t *out_edx)
+uint32_t FaqHelp_CopyRecordCtor(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
@@ -16,7 +15,7 @@ uint32_t eax;
     uint32_t esi;
     uint32_t t1;
     *out_edx = (uint32_t)(uintptr_t)(self);
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     (FaqRecord_ctor((uint32_t *)(uintptr_t)(uintptr_t)(self)), 0u);
     t1 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, t1) + (0), (uint32_t)(0x1033bda4u));

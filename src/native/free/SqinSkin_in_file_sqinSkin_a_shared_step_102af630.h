@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void SqinSkin_in_file_sqinSkin_a_shared_step(uint32_t param, uint32_t eax, uint32_t arg_0x4);
+void SqinSkin_in_file_sqinSkin_a_shared_step(uint32_t param, uint32_t eax, uint32_t pnx_sp0_src, uint32_t arg_0x4);

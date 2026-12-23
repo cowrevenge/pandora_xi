@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void KaMenuYN_fn_102296e0(struct KaMenuYN *self, uint32_t in_edx, uint32_t *out_edx);
+void KaMenuYN_fn_102296e0(struct KaMenuYN *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx);

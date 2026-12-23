@@ -4,12 +4,11 @@
 #include "free_ftol_10311c6c_10311c6c.h"
 #include "png_warning_102bca0a.h"
 
-void png_set_cHRM(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, double arg_0xc, double arg_0x14, double arg_0x1c, double arg_0x24, double arg_0x2c, double arg_0x34, double arg_0x3c, double arg_0x44, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+void png_set_cHRM(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, double arg_0xc, double arg_0x14, double arg_0x1c, double arg_0x24, double arg_0x2c, double arg_0x34, double arg_0x3c, double arg_0x44, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 double d1;
     double d10;
     double d11;
@@ -218,7 +217,7 @@ double d1;
             d26 = (XI_GLOBAL(double, 0x1032ab90u));
             d27 = (XI_GLOBAL(double, 0x10342dc0u));
             xi_fpush(pnx_st, pnx_top, d25);
-            xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             t28 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
             t29 = (*out_ecx);
             t30 = (*out_edx);
@@ -291,8 +290,8 @@ L_102c7d41: ;
 L_102c7d43: ;
     loc_c = 0x103c9640u;
 L_102c7d51: ;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    (png_warning(0u, arg1, loc_c, eax, in_esi, in_esi, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    pnx_esp = pnx_sp0_src - 0x8u;
+    (png_warning(0u, arg1, loc_c, eax, in_esi, in_esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     goto L_102c7d5b;
 L_102c7d4a: ;
 L_102c7d4c: ;

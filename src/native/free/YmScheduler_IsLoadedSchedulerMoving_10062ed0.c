@@ -6,16 +6,16 @@
 #include "SqsSePlay_10072290.h"
 #include "YmResource_fn_10071060_10071060.h"
 
-uint32_t YmScheduler_IsLoadedSchedulerMoving(unsigned char *self, uint32_t arg4, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t YmScheduler_IsLoadedSchedulerMoving(unsigned char *self, uint32_t arg4, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[88];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 48;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x10u;
 uint32_t eax;
     uint32_t edx;
     uint32_t t1;
@@ -32,11 +32,11 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-8), (uint32_t)(1u));
     t1 = arg_0x4;
     xi_st32(pnx_sp0 + (-12), (uint32_t)(t1));
-    xi_st32(pnx_sp0 + (-16), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4))));
+    xi_st32(pnx_sp0 + (-16), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-4))));
     *out_eax = t1;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (-20), xi_ld32(pnx_sp0 + (-4)));
-    t2 = (ResourceIter_FindOrStartTask((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)), t1, 1u, 0u, 0u, edx, 0u, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x14u);
+    t2 = (ResourceIter_FindOrStartTask((uint32_t)(pnx_sp0_src + (uint32_t)(-4)), t1, 1u, 0u, edx, 0u, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t3 = (*out_edx);
     t4 = xi_ld32(XI_PTR(unsigned char *, t2) + (0));
     arg_0x4 = (uint32_t)(t4);
@@ -48,18 +48,18 @@ uint32_t eax;
     eax = t4;
     edx = t3;
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t5 = YmResource_fn_10071060(XI_CAST(struct YmResource *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4))), edx, edx, (uint32_t *)(uintptr_t)(out_edx));
+    pnx_esp = pnx_sp0_src - 0x4u;
+    t5 = YmResource_fn_10071060(XI_CAST(struct YmResource *, (uint32_t)(pnx_sp0_src + (uint32_t)(4))), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx));
     if ((uint8_t)t5 != 0u) goto L_10062f03;
     eax = t5;
     return (eax & 0xffffff00u) | 1u;
 L_10062f03: ;
     xi_st32(pnx_sp0 + (-8), (uint32_t)(arg2));
     xi_st32(pnx_sp0 + (-12), (uint32_t)(7u));
-    xi_st32(pnx_sp0 + (-16), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (8))));
+    xi_st32(pnx_sp0 + (-16), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(8))));
     *out_eax = arg2;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t6 = SqsSePlay(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (0))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (8)), 7u, arg2, edx, (uint32_t *)(uintptr_t)(out_edx));
+    pnx_esp = pnx_sp0_src - 0x4u;
+    t6 = SqsSePlay(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (0))), (uint32_t)(pnx_sp0_src + (uint32_t)(8)), 7u, arg2, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
     t7 = xi_ld32(XI_PTR(unsigned char *, t6) + (0));
     arg_0x4 = (uint32_t)(t7);
     if (t7 == 0u)
@@ -72,8 +72,8 @@ L_10062f03: ;
     xi_st32(pnx_sp0 + (-12), (uint32_t)(arg3));
     *out_eax = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
     t8 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t9 = Scheduler_IsMoving(0u, XI_CAST(unsigned char *, t8), arg3, arg4, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    pnx_esp = pnx_sp0_src - 0x4u;
+    t9 = Scheduler_IsMoving(0u, XI_CAST(unsigned char *, t8), arg3, arg4, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     return t9;
 L_10062f39: ;
     return eax & 0xffffff00u;

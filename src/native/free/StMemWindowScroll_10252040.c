@@ -2,11 +2,10 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "StMemWindowScroll_10252040.h"
 
-void StMemWindowScroll(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_esi)
+void StMemWindowScroll(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[76];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 36;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
 uint32_t eax;
     uint32_t ecx;
     uint32_t t1;
@@ -68,9 +67,9 @@ E_10252074:
         xi_st32(XI_PTR(unsigned char *, arg1) + (44), (uint32_t)(ecx - 1u));
         *out_eax = t5;
         *out_ecx = t6;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
 
-        t7 = pnx_gcall(0x102520c0u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t6), (uint32_t)(uintptr_t)(t5));
+        t7 = pnx_gcall_at(pnx_esp, 0x102520c0u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t6), (uint32_t)(uintptr_t)(t5));
         t8 = (*out_ecx);
         eax = t7;
         ecx = t8;
@@ -85,9 +84,9 @@ E_1025209d:
         t12 = xi_ld32(XI_PTR(unsigned char *, arg1) + (12));
         *out_eax = t12;
         *out_ecx = ecx;
-        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
 
-        t13 = pnx_gcall(0x102520c0u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t12), (uint32_t)(uintptr_t)(t11));
+        t13 = pnx_gcall_at(pnx_esp, 0x102520c0u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t12), (uint32_t)(uintptr_t)(t11));
         t14 = (*out_ecx);
         eax = t13;
         ecx = t14;

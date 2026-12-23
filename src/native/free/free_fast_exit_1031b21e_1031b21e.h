@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void free_fast_exit_1031b21e(uint32_t pnx_entry, uint32_t in_eax, uint32_t machine_eax, uint32_t *out_edx, uint32_t *out_fcw);
+void free_fast_exit_1031b21e(uint32_t pnx_entry, uint32_t in_eax, uint32_t machine_eax, uint32_t pnx_sp0_src, uint32_t *out_edx, uint32_t *out_fcw);

@@ -3,15 +3,16 @@
 #include "game_in_file_sqStructArray_e_wrapper_c_102a5110.h"
 #include "game_in_file_sqStructArray_e_102b3b20.h"
 
-void game_in_file_sqStructArray_e_wrapper_c(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void game_in_file_sqStructArray_e_wrapper_c(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t uVar1;
     int iVar2;
     uint32_t puVar3;
-    game_in_file_sqStructArray_e(param_1 + 0x40, param_2, 0u, 0u, 0u, (*out_ecx), 0u, (*out_edx), 0u);
+    game_in_file_sqStructArray_e(param_1 + 0x40, param_2, 0u, 0u, 0u, 0u, (*out_edx), 0u, (pnx_esp - 0xcu));
       puVar3 = xi_ld32(XI_PTR(unsigned char *, param_1) + (100));
       for (uVar1 = (uint32_t)(param_2 * 0x30) >> 2; uVar1 != 0; uVar1 = uVar1 - 1) {
         xi_st32(XI_PTR(unsigned char *, puVar3) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_3) + (0))));

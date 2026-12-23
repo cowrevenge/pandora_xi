@@ -4,13 +4,11 @@
 #include "YkWndPasswd_Clear_10206420.h"
 #include "YkWndPasswd_OnDestroyPrimitive_102064f0.h"
 
-void TextEntryPromptMenu_OnDestroyPrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
+void TextEntryPromptMenu_OnDestroyPrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -40,8 +38,8 @@ E_10206610:
     ecx = t1;
     edx = t2;
 E_1020661c:
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    (YkWndPasswd_OnDestroyPrimitive(0u, XI_CAST(unsigned char *, ecx), 0u, edx, in_esi, in_esi, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    (YkWndPasswd_OnDestroyPrimitive(0u, XI_CAST(unsigned char *, ecx), 0u, edx, in_esi, in_esi, (pnx_esp - 0x8u), 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t3 = (*out_edx);
     t4 = (XI_GLOBAL(uint32_t, 0x1062193cu));
     xi_st8(XI_PTR(unsigned char *, t4) + (76), (uint8_t)(0u));

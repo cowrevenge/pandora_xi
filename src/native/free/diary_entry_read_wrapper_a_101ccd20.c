@@ -3,24 +3,22 @@
 #include "diary_entry_read_wrapper_a_101ccd20.h"
 #include "diary_entry_read_101cc720.h"
 
-uint32_t diary_entry_read_wrapper_a(unsigned char *self, uint32_t arg0, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t old_edi, uint32_t old_esi, uint32_t arg_0x0, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t diary_entry_read_wrapper_a(unsigned char *self, uint32_t arg0, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t old_edi, uint32_t old_esi, uint32_t pnx_sp0_src, uint32_t arg_0x0, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t edi = in_edi;
     uint32_t esi = in_esi;
-    uint32_t edx = in_edx;
     /* 101ccd20: mov eax, dword ptr [esp + 4] */
     uint32_t eax = arg0;
 
     /* 101ccd24: push esi */
-    xi_st32(pnx_sp0 + (0), (uint32_t)(xi_ld32(pnx_sp0 + (0)) - (uint32_t)(4u)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     arg_0x4 = (uint32_t)(old_esi);
 
     /* 101ccd28: mov esi, ecx */
@@ -35,13 +33,13 @@ uint32_t edi = in_edi;
        (eax, 0).  The saved esi remains below those arguments and is left
        on the stack by the callee's ret 8.
     */
-    eax = (uint32_t)(uintptr_t)(diary_entry_read(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, 0u, in_ebp, in_ebx, (uint32_t)(uintptr_t)(self), edi, edx, esi, esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
+    eax = (uint32_t)(uintptr_t)(diary_entry_read(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, 0u, in_ebp, in_ebx, edi, esi, esi, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     /* 101ccd2f: test eax, eax / 101ccd31: jne 0x101ccd56 */
     if (eax != 0u)
     {
         /* 101ccd56: pop esi */
         *out_esi = arg_0x4;
-        xi_st32(pnx_sp0 + (4), (uint32_t)(xi_ld32(pnx_sp0 + (4)) + (uint32_t)(4u)));
+        pnx_esp = pnx_sp0_src - 0x0u;
 
         /* 101ccd57: ret 8 */
         return eax;
@@ -50,7 +48,7 @@ uint32_t edi = in_edi;
     /* 101ccd33: add esi, 0x328 */
     esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x328u);
     /* 101ccd39: push edi */
-    xi_st32(pnx_sp0 + (0), (uint32_t)(xi_ld32(pnx_sp0 + (0)) - (uint32_t)(4u)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     arg_0x4 = (uint32_t)(old_edi);
 
     /* 101ccd3a: mov edi, esi */
@@ -86,7 +84,7 @@ uint32_t edi = in_edi;
     ecx = ~ecx;
 
     /* 101ccd47: mov edx, ecx */
-    edx = ecx;
+    uint32_t edx = ecx;
 
     /* 101ccd49: shr ecx, 2 */
     ecx >>= 2u;
@@ -117,11 +115,11 @@ uint32_t edi = in_edi;
 
     /* 101ccd55: pop edi */
     edi = arg_0x4;
-    xi_st32(pnx_sp0 + (4), (uint32_t)(xi_ld32(pnx_sp0 + (4)) + (uint32_t)(4u)));
+    pnx_esp = pnx_sp0_src - 0x0u;
 
     /* 101ccd56: pop esi */
     esi = arg_0x0;
-    xi_st32(pnx_sp0 + (0), (uint32_t)(xi_ld32(pnx_sp0 + (0)) + (uint32_t)(4u)));
+    pnx_esp = pnx_sp0_src + 0x4u;
 
     /* Restore callee-saved registers to the values the original leaves. */
     *out_edi = old_edi;

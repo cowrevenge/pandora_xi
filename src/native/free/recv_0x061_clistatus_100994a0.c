@@ -3,11 +3,10 @@
 #include "recv_0x061_clistatus_100994a0.h"
 #include "recv_0x061_clistatus_inner_step_100f9920.h"
 
-uint32_t recv_0x061_clistatus(uint32_t arg3, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t recv_0x061_clistatus(uint32_t arg3, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -115,8 +114,8 @@ uint32_t eax;
     t23 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
     XI_GLOBAL(uint32_t, 0x10485694u) = (uint32_t)(t22);
 ;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    (recv_0x061_clistatus_inner_step(t22, t23), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    (recv_0x061_clistatus_inner_step(t22, t23, t20), 0u);
     t24 = xi_ld32(XI_PTR(unsigned char *, arg3) + (100));
     XI_GLOBAL(uint32_t, 0x10485698u) = (uint32_t)(t24);
 ;
@@ -165,8 +164,8 @@ L_100995e9: ;
         eax = (XI_GLOBAL(uint32_t, 0x10487ea4u));
         *out_eax = eax;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
-        t30 = pnx_gcall((uint32_t)(uintptr_t)(eax), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(ecx));
+        pnx_esp = pnx_sp0_src - 0x4u;
+        t30 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(eax), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(ecx));
         t31 = (*out_edx);
         eax = t30;
         edx = t31;

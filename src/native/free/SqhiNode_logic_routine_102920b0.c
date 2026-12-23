@@ -5,14 +5,13 @@
 #include "SqMat44_float_math_routine_102805c0.h"
 #include "SqhiNode_logic_routine_102920b0.h"
 
-void SqhiNode_logic_routine(uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void SqhiNode_logic_routine(uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
-    unsigned char pnx_frame[168];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 128;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x60u;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -29,16 +28,16 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-72), (uint32_t)(in_edi));
     xi_st32(pnx_sp0 + (-76), (uint32_t)(arg2));
     xi_st32(pnx_sp0 + (-80), (uint32_t)(arg1 + 0x78u));
-    xi_st32(pnx_sp0 + (-84), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))));
-    xi_st32(pnx_sp0 + (-100), xi_ld32(pnx_sp0 + (-72)));
-    (SqMat44_float_math_routine(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))), XI_CAST(uint32_t *, arg1 + 0x78u), arg2), 0u);
-    xi_st32(pnx_sp0 + (-88), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))));
+    xi_st32(pnx_sp0 + (-84), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-64))));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x64u);
+    (SqMat44_float_math_routine(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-64))), XI_CAST(uint32_t *, arg1 + 0x78u), arg2), 0u);
+    xi_st32(pnx_sp0 + (-88), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-64))));
     xi_st32(pnx_sp0 + (-92), (uint32_t)(arg1 + 0xb8u));
     xi_st32(pnx_sp0 + (-96), (uint32_t)(arg1 + 0x24u));
     *out_ecx = arg1 + 0x24u;
-    *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64));
-    xi_st32(pnx_sp0 + (72), xi_ld32(pnx_sp0 + (-84)));
-    (Mat4x4_float_math_routine(arg1 + 0x24u, arg1 + 0xb8u, (uint32_t)(uintptr_t)(pnx_sp0 + (-64)), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+    *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-64));
+    pnx_esp = pnx_sp0_src - 0x48u;
+    (Mat4x4_float_math_routine(arg1 + 0x24u, arg1 + 0xb8u, (uint32_t)(pnx_sp0_src + (uint32_t)(-64)), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
     t1 = (*out_ecx);
     t2 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, arg1) + (108)) == 0u)
@@ -57,8 +56,8 @@ uint32_t eax;
         *out_eax = eax;
         *out_ecx = ecx;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (84), xi_ld32(pnx_sp0 + (-72)));
-        t3 = (SqhiNode_logic_routine(eax, arg2, 0u, esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        pnx_esp = pnx_sp0_src - 0x54u;
+        t3 = (SqhiNode_logic_routine(eax, arg2, in_edi, esi, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t4 = (*out_ecx);
         t5 = (*out_edx);
         eax = t3;
@@ -72,8 +71,8 @@ uint32_t eax;
         xi_st32(pnx_sp0 + (-80), (uint32_t)(esi));
         *out_eax = eax;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (72), xi_ld32(pnx_sp0 + (-72)));
-        t6 = (SqhiNode_logic_routine(esi, arg2, 0u, esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        pnx_esp = pnx_sp0_src - 0x48u;
+        t6 = (SqhiNode_logic_routine(esi, arg2, in_edi, esi, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t7 = (*out_edx);
         eax = t6;
         edx = t7;

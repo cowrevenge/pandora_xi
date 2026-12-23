@@ -2,11 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmResourceFile_FindResourceNextMine_shared_step_10072850.h"
 
-void YmResourceFile_FindResourceNextMine_shared_step(uint32_t pnx_entry, uint32_t arg4, uint32_t arg5, uint32_t arg7, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t *out_edi, uint32_t *out_esi)
+void YmResourceFile_FindResourceNextMine_shared_step(uint32_t pnx_entry, uint32_t arg4, uint32_t arg5, uint32_t arg7, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_edi, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[80];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 40;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 uint32_t eax;
     uint32_t t1;
     uint32_t t2;

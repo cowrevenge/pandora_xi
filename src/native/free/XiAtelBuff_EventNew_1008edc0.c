@@ -6,15 +6,14 @@
 #include "XiEvent_ctor_100bd1a0.h"
 #include "operator_delete_10311bf0.h"
 
-void XiAtelBuff_EventNew(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void XiAtelBuff_EventNew(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t edx;
     uint32_t esi;
@@ -28,8 +27,8 @@ uint32_t eax;
     uint32_t t8;
     if ((int8_t)xi_ld8(self + (288)) >= 0)
     {
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        t1 = Allocator_Generic(0x268u, (*out_eax), in_edx, (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+        t1 = Allocator_Generic(0x268u, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
         t2 = (*out_edx);
         if (t1 == 0u)
         {
@@ -40,8 +39,8 @@ uint32_t eax;
         else
         {
             eax = t1;
-            xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-            t3 = XiEvent_ctor(0u, XI_CAST(unsigned char *, eax), arg1, arg2, arg3, in_ebx, in_edi, arg2, esi, in_edi, esi, arg2, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+            t3 = XiEvent_ctor(0u, XI_CAST(unsigned char *, eax), arg1, arg2, arg3, in_ebx, in_edi, arg2, esi, in_edi, esi, (pnx_esp - 0x10u), arg2, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
             t4 = (*out_edx);
             eax = t3;
             edx = t4;
@@ -55,8 +54,8 @@ uint32_t eax;
             if (esi != 0u)
             {
                 *out_eax = eax;
-                xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-                t6 = (XiEvent_RestoreActer(XI_CAST(unsigned char *, esi), edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                pnx_esp = pnx_sp0_src - 0x8u;
+                t6 = (XiEvent_RestoreActer(XI_CAST(unsigned char *, esi), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                 t7 = (*out_ecx);
                 t8 = (*out_edx);
                 operator_delete(esi, (*out_eax));

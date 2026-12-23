@@ -4,9 +4,11 @@
 #include "TextInputFiles_AllocEntries_101c59b0.h"
 #include "file_request_list_cancel_and_free_101c5950.h"
 
-void KaMenuAbilitySelSubA_wraps_file_buffer_alloc_and_read_step_file_request_list_cancel_and_free(unsigned char *self, uint32_t arg2, uint32_t ecx, uint32_t edi, uint32_t esi, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t saved_edi, uint32_t saved_esi, uint32_t self2, uint32_t *out_edi, uint32_t *out_esi)
+void KaMenuAbilitySelSubA_wraps_file_buffer_alloc_and_read_step_file_request_list_cancel_and_free(unsigned char *self, uint32_t arg2, uint32_t ecx, uint32_t edi, uint32_t esi, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t saved_edi, uint32_t saved_esi, uint32_t self2, uint32_t pnx_sp0_src, uint32_t *out_edi, uint32_t *out_esi)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -17,7 +19,7 @@ void KaMenuAbilitySelSubA_wraps_file_buffer_alloc_and_read_step_file_request_lis
     *out_edi = xi_ld32(self + (8));
 
     /* call 0x101c5950: ecx = self, no stack arguments, caller pops */
-    (file_request_list_cancel_and_free((unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, 0u, &pnx_callee_edx), 0u);
+    (file_request_list_cancel_and_free((unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, in_edx, (pnx_esp - 0x4u), &pnx_callee_edx), 0u);
 
     /*
      * The original uses the current esi/edi after the first call:
@@ -27,7 +29,7 @@ void KaMenuAbilitySelSubA_wraps_file_buffer_alloc_and_read_step_file_request_lis
      */
 
     /* call 0x101c59b0: ecx = self2, one stack argument, callee pops 4 */
-    (TextInputFiles_AllocEntries(0u, XI_CAST(unsigned char *, self2), arg2, in_eax, self2, in_edi, in_edx, in_esi, in_edx, in_esi, &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_esi), 0u);
+    (TextInputFiles_AllocEntries(0u, XI_CAST(unsigned char *, self2), arg2, in_edi, in_edx, in_esi, in_esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
 
     /* pop edi / pop esi */
     *out_esi = saved_esi;

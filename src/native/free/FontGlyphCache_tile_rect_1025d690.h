@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void FontGlyphCache_tile_rect(unsigned char *self, uint32_t arg4, uint32_t arg3, uint32_t in_ebp, uint32_t arg_0x4, uint32_t arg_0x8);
+void FontGlyphCache_tile_rect(unsigned char *self, uint32_t arg4, uint32_t arg3, uint32_t in_ebp, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8);

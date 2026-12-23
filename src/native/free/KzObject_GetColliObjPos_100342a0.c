@@ -1,15 +1,16 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100342a0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KzObject_GetColliObjPos_100342a0.h"
+#include "Mem_AllocObject_10028640.h"
+#include "YmFreeMem_prefixed_10028700.h"
 #include "YmResourceFile_fn_10072fb0_10072fb0.h"
 #include "matrix44_set_identity_100279b0.h"
 
-void KzObject_GetColliObjPos(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void KzObject_GetColliObjPos(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
@@ -43,14 +44,14 @@ uint32_t eax;
     }
     eax = xi_ld32(self + (4));
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t1 = (YmResourceFile_fn_10072fb0(eax, &pnx_callee_eax), 0u);
-    t2 = machine_edx;
+    t2 = (*out_edx);
     t3 = xi_ld16(XI_PTR(unsigned char *, t1) + (50)) * 0x40u + 0x40u;
     t4 = xi_ld16(XI_PTR(unsigned char *, t1) + (50));
-    t5 = pnx_gcall(0x10028640u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t3), 2u);
-    t6 = in_ecx;
-    t7 = machine_edx;
+    t5 = Mem_AllocObject(XI_CAST(unsigned char *, t3), t3, 2u, t2, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx));
+    t6 = (*out_ecx);
+    t7 = (*out_edx);
     xi_st32(self + (8), (uint32_t)(t5));
     if (t5 == 0u)
     {
@@ -77,10 +78,10 @@ L_100342e7: ;
         *out_eax = eax;
         *out_edx = edx;
         t9 = xi_ld32(self + (12));
-        xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
+        pnx_esp = pnx_sp0_src - 0x8u;
         t10 = (matrix44_set_identity(XI_CAST(uint32_t *, ebx + t9)), 0u);
-        t11 = in_ecx;
-        t12 = machine_edx;
+        t11 = (*out_ecx);
+        t12 = (*out_edx);
         if (ebp != 1u)
         {
             eax = t10;
@@ -93,10 +94,10 @@ L_100342e7: ;
         ecx = t11;
         edx = t12;
     }
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-8)));
-    t13 = pnx_gcall(0x10028640u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(edi), 2u);
-    t14 = in_ecx;
-    t15 = machine_edx;
+    pnx_esp = pnx_sp0_src - 0x10u;
+    t13 = Mem_AllocObject(XI_CAST(unsigned char *, ecx), edi, 2u, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx));
+    t14 = (*out_ecx);
+    t15 = (*out_edx);
     xi_st32(self + (20), (uint32_t)(t13));
     if (t13 != 0u) goto L_1003432b;
     ecx = t14;
@@ -112,10 +113,10 @@ L_1003430b: ;
         *out_eax = eax;
         *out_ecx = ecx;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        t16 = pnx_gcall(0x10028700u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(eax));
-        t17 = in_ecx;
-        t18 = machine_edx;
+        pnx_esp = pnx_sp0_src - 0x8u;
+        t16 = (YmFreeMem_prefixed(XI_CAST(unsigned char *, eax), edx, (pnx_esp - 0x8u), eax), 0u);
+        t17 = (*out_ecx);
+        t18 = (*out_edx);
         eax = t16;
         ecx = t17;
         edx = t18;
@@ -123,8 +124,8 @@ L_1003430b: ;
     if (xi_ld32(self + (20)) != 0u)
     {
         esi = xi_ld32(self + (20));
-        xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        pnx_gcall(0x10028700u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
+        pnx_esp = pnx_sp0_src - 0x8u;
+        (YmFreeMem_prefixed(XI_CAST(unsigned char *, esi), edx, (pnx_esp - 0x8u), esi), 0u);
     }
 L_1003432b: ;
     return;

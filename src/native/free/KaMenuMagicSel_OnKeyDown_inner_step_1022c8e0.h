@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void KaMenuMagicSel_OnKeyDown_inner_step(unsigned char *self, uint32_t in_df, uint32_t in_esi);
+void KaMenuMagicSel_OnKeyDown_inner_step(unsigned char *self, uint32_t in_df, uint32_t in_esi, uint32_t pnx_sp0_src);

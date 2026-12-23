@@ -4,8 +4,9 @@
 #include "SqopTrack_Reset_10289b60.h"
 #include "sq_debug_printf_102858b0.h"
 
-void sqopSystemTrackAdd(uint32_t *param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void sqopSystemTrackAdd(uint32_t *param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -20,7 +21,7 @@ void sqopSystemTrackAdd(uint32_t *param_1, uint32_t *out_eax, uint32_t *out_ecx,
 ;
         *out_eax = (uint32_t)(iVar1); return;
       }
-      sq_debug_printf(272340460u, (*out_ecx), (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+      sq_debug_printf(272340460u, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       *out_eax = (uint32_t)(-1); return;
 /* COW_LIFTED END */
 }

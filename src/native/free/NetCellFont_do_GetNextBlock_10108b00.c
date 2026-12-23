@@ -4,16 +4,15 @@
 #include "NetCellFont_GetNextBlock_10108870.h"
 #include "debug_hex_dump_with_address_10108b50.h"
 
-void NetCellFont_do_GetNextBlock(unsigned char *self, uint32_t arg1, uint32_t in_ebx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
+void NetCellFont_do_GetNextBlock(unsigned char *self, uint32_t arg1, uint32_t in_ebx, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
@@ -51,7 +50,7 @@ L_10108b13: ;
     }
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t1 = (uint32_t)(uintptr_t)((NetCellFont_GetNextBlock((uint32_t)(uintptr_t)(self), eax, &pnx_callee_eax), 0u));
     t2 = (*out_ecx);
     t3 = (*out_edx);
@@ -66,8 +65,8 @@ L_10108b32: ;
     if ((uint16_t)edi != xi_ld16(self + (10)))
     {
         *out_ebx = ebx;
-        xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-        (debug_hex_dump_with_address((uint32_t)(uintptr_t)(self), XI_CAST(unsigned char *, arg1), 0u, 0u, 0u, arg1, 0u, ebx, edi, 0u, 0u, 0u, 0u, 0u, 0u, ebx, edi, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        pnx_esp = pnx_sp0_src - 0xcu;
+        (debug_hex_dump_with_address((uint32_t)(uintptr_t)(self), XI_CAST(unsigned char *, arg1), 0u, 0u, 0u, arg1, 0u, ebx, edi, 0u, 0u, 0u, 0u, 0u, 0u, ebx, edi, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     }
     *out_ebx = in_ebx;
     return;

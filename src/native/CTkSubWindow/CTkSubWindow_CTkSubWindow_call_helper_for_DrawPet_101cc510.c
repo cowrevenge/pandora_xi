@@ -4,7 +4,7 @@
 #include "CTkSubWindow_call_helper_for_DrawPet_shared_step_101cc520.h"
 #include "menu_fulllog_fn_101cc4f0_101cc4f0.h"
 
-void CTkSubWindow_CTkSubWindow_call_helper_for_DrawPet(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void CTkSubWindow_CTkSubWindow_call_helper_for_DrawPet(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control

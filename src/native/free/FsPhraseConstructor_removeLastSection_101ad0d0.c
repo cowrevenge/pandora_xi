@@ -2,14 +2,17 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsPhraseConstructor_removeLastSection_101ad0d0.h"
 #include "FsPhraseConstructor_FsPhraseConstructor_convertPhrase_101ac990.h"
+#include "FsPhraseConstructor_fn_1018fb00_1018fb00.h"
 
-uint32_t FsPhraseConstructor_removeLastSection(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t FsPhraseConstructor_removeLastSection(unsigned char *self, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t edx;
     uint32_t esi;
@@ -33,9 +36,9 @@ L_101ad0eb: ;
     t1 = xi_ld32(self + (2184));
     *out_eax = t1;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t2 = (uint32_t)(uintptr_t)(pnx_gcall(0x1018fb00u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x6c4u)), (uint32_t)(uintptr_t)(t1), (uint32_t)(uintptr_t)(eax - 1u)));
-    t3 = machine_edx;
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t2 = (uint32_t)(uintptr_t)(FsPhraseConstructor_fn_1018fb00(0u, (struct FsPhraseConstructor *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x6c4u), t1, eax - 1u, in_ebx, in_edi, edx, esi, in_ebx, esi, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    t3 = (*out_edx);
     if ((int32_t)(eax - 1u - t2) <= 0)
     {
         esi = eax - 1u - t2;
@@ -53,9 +56,9 @@ L_101ad121: ;
     t4 = xi_ld32(self + (2184));
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t5 = (uint32_t)(uintptr_t)(pnx_gcall(0x1018fb00u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x6c4u)), (uint32_t)(uintptr_t)(t4), (uint32_t)(uintptr_t)(esi)));
-    t6 = machine_edx;
+    pnx_esp = pnx_sp0_src - 0xcu;
+    t5 = (uint32_t)(uintptr_t)(FsPhraseConstructor_fn_1018fb00(0u, (struct FsPhraseConstructor *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x6c4u), t4, esi, in_ebx, in_edi, edx, esi, in_ebx, esi, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    t6 = (*out_edx);
     if ((int32_t)(esi - t5) > 0)
     {
         eax = t5;
@@ -74,8 +77,8 @@ L_101ad13d: ;
     xi_st8(XI_PTRP(unsigned char *, esi + (uint32_t)(uintptr_t)(self) + 0x6c4u), (uint8_t)(0u));
     t7 = xi_ld32(self + (2644)) + 1u;
     xi_st32(self + (2184), (uint32_t)(esi));
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t8 = (uint32_t)(uintptr_t)(FsPhraseConstructor_FsPhraseConstructor_convertPhrase((struct FsPhraseConstructor *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x88cu), t7, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x6c4u), esi, 0u, 0u, 0u, 0u, (uint32_t)(uintptr_t)(self), 0u, machine_edx, esi, machine_edx, &pnx_callee_ecx, &pnx_callee_edx));
+    pnx_esp = pnx_sp0_src - 0xcu;
+    t8 = (uint32_t)(uintptr_t)(FsPhraseConstructor_FsPhraseConstructor_convertPhrase((struct FsPhraseConstructor *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x88cu), t7, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x6c4u), esi, 0u, 0u, 0u, in_ebx, in_edi, (*out_edx), esi, (pnx_esp - 0x1cu), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)));
     t9 = xi_ld32(self + (2184));
     xi_st32(self + (2640), (uint32_t)(t8));
     xi_st32(self + (2648), (uint32_t)(t9));

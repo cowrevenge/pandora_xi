@@ -4,17 +4,16 @@
 #include "CTkObList_GetHeadPosition_10126500.h"
 #include "CTkObList_GetNext_10126520.h"
 
-uint32_t CTkMenuCtrlData_GetDrawCtrlFrame(unsigned char *self, uint32_t eax, uint32_t ecx, uint32_t saved_ebp, uint32_t saved_ebx, uint32_t saved_edi, uint32_t saved_esi, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_esi)
+uint32_t CTkMenuCtrlData_GetDrawCtrlFrame(unsigned char *self, uint32_t eax, uint32_t ecx, uint32_t saved_ebp, uint32_t saved_ebx, uint32_t saved_edi, uint32_t saved_esi, uint32_t pnx_sp0_src, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t esi = 0u;
     uint32_t esp = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u));
-    const uint32_t local = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4));   /* original [esp + 4] after push ecx / push esi */
+    const uint32_t local = (uint32_t)(pnx_sp0_src + (uint32_t)(-4));   /* original [esp + 4] after push ecx / push esi */
 
 
     uint32_t result;
@@ -22,10 +21,10 @@ esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 
     /* 10118227: call 0x10126500
        Original state before call:
          ecx = esi
-         esp = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))
+         esp = (uint32_t)(pnx_sp0_src + (uint32_t)(-8))
        No stack arguments; callee returns with bare ret.
     */
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     result = (CTkObList_GetHeadPosition(XI_CAST(uint32_t *, esi), &pnx_callee_eax), 0u);
 
     /* 1011822c: mov dword ptr [esp + 4], eax */
@@ -43,7 +42,7 @@ esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 
             *out_esi = saved_esi;
             *out_edi = saved_edi;
             *out_ebp = saved_ebp;
-            xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
+            pnx_esp = pnx_sp0_src - 0x8u;
             return 0u;
         }
 
@@ -53,11 +52,11 @@ esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 
            1011823f: call 0x10126520
            Original state before call:
              ecx = esi
-             esp = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))
+             esp = (uint32_t)(pnx_sp0_src + (uint32_t)(-8))
              one stack argument: local
              callee ends with ret 4
         */
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         result = CTkObList_GetNext(local, 0u, &pnx_callee_edx);
 
         /* 10118244: cmp word ptr [eax], 0
@@ -69,7 +68,7 @@ esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 
             *out_esi = saved_esi;
             *out_edi = saved_edi;
             *out_ebp = saved_ebp;
-            xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
+            pnx_esp = pnx_sp0_src - 0x8u;
             return result;
         }
     }

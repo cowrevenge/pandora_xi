@@ -6,11 +6,10 @@
 #include "GammaRamp_GetChannelSamples_10017100.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
-void XiZone_fn_10188e00(uint32_t pnx_entry, struct XiZone *self, uint32_t arg2, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x5, uint32_t arg_0x6, uint32_t arg_0x7, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void XiZone_fn_10188e00(uint32_t pnx_entry, struct XiZone *self, uint32_t arg2, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x5, uint32_t arg_0x6, uint32_t arg_0x7, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[120];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 80;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x30u;
 double d12;
     double d13;
     double d14;
@@ -99,13 +98,13 @@ E_10188e32:
         {
 E_10188e59:
             *out_eax = arg2;
-            xi_st32(pnx_sp0 + (-52), xi_ld32(pnx_sp0 + (-36)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x24u);
             t5 = (Env_GetAmbientColorPtr((uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax)), 0u);
             eax = t5;
 E_10188e5e:
             d6 = (double)(float)(double)xi_ldf32(XI_PTR(unsigned char *, eax) + (8));
             xi_stf32(pnx_sp0 + (-24), (float)((float)d6));
-            xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-32), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, eax) + (0))));
+            xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-32), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, eax) + (0))));
             t7 = xi_ld32(XI_PTR(unsigned char *, eax) + (4));
             xi_st32(pnx_sp0 + (-28), (uint32_t)(t7));
             ecx = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
@@ -134,13 +133,13 @@ E_10188e74:
             {
 E_10188e3e:
                 *out_eax = arg2 - 1u;
-                xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
+    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x24u);
                 t2 = (Env_GetColorPtr84((uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax)), 0u);
                 eax = t2;
 E_10188e43:
                 d3 = (double)(float)(double)xi_ldf32(XI_PTR(unsigned char *, eax) + (8));
                 xi_stf32(pnx_sp0 + (-24), (float)((float)d3));
-                xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-32), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, eax) + (0))));
+                xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-32), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, eax) + (0))));
                 t4 = xi_ld32(XI_PTR(unsigned char *, eax) + (4));
                 xi_st32(pnx_sp0 + (-28), (uint32_t)(t4));
                 ecx = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
@@ -184,14 +183,14 @@ E_10188eaf:
                     else
                     {
 E_10188ec0:
-                        xi_st32(pnx_sp0 + (-40), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))));
-                        xi_st32(pnx_sp0 + (-44), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))));
-                        xi_st32(pnx_sp0 + (-48), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
+                        xi_st32(pnx_sp0 + (-40), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))));
+                        xi_st32(pnx_sp0 + (-44), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-12))));
+                        xi_st32(pnx_sp0 + (-48), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
                         *out_eax = (XI_GLOBAL(uint32_t, 0x1045666cu));
-                        *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16));
+                        *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-16));
                         t8 = (XI_GLOBAL(uint32_t, 0x1045666cu));
-                        xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
-                        t9 = GammaRamp_GetChannelSamples(XI_CAST(unsigned char *, t8 + 0x1f4u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), pnx_st, pnx_top, 0u);
+            pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x24u);
+                        t9 = GammaRamp_GetChannelSamples(XI_CAST(unsigned char *, t8 + 0x1f4u), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), pnx_st, pnx_top, 0u);
                         t10 = (*out_ecx);
                         t11 = (*out_edx);
                         eax = t9;
@@ -253,7 +252,7 @@ E_10188f4e:
         *out_edx = edx;
         d14 = xi_fr(pnx_fcw, cow_bits2f(loc_20) * (double)(XI_GLOBAL(float, 0x1032ae60u)));
         xi_fpush(pnx_st, pnx_top, d14);
-        xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
+        pnx_esp = pnx_sp0_src - 0x24u;
         t15 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
         t16 = (*out_ecx);
         t17 = (*out_edx);
@@ -266,7 +265,7 @@ E_10188f5d:
         *out_ecx = ecx;
         *out_edx = edx;
         xi_fpush(pnx_st, pnx_top, d18);
-        xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
+        pnx_esp = pnx_sp0_src - 0x24u;
         t19 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
         t20 = (*out_ecx);
         t21 = (*out_edx);
@@ -277,7 +276,7 @@ E_10188f70:
         d22 = xi_fr(pnx_fcw, x0 * (double)(XI_GLOBAL(float, 0x1032ae60u)));
         arg_0x5 = (uint32_t)((uint8_t)eax);
         xi_fpush(pnx_st, pnx_top, d22);
-        xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
+        pnx_esp = pnx_sp0_src - 0x24u;
         t23 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
         eax = t23;
 E_10188f7f:

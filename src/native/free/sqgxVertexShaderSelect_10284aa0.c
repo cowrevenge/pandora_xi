@@ -3,16 +3,15 @@
 #include "sqgxVertexShaderSelect_10284aa0.h"
 #include "sqgxVertexShaderCreate_10284970.h"
 
-void sqgxVertexShaderSelect(uint32_t in_ebp)
+void sqgxVertexShaderSelect(uint32_t in_ebp, uint32_t pnx_sp0_src)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
@@ -67,15 +66,15 @@ L_10284af5: ;
     xi_st32(XI_PTR(unsigned char *, 0x103b5910u + esi * 8u), (uint32_t)(ecx));
     t2 = 0x103b4910u + esi * 4u;
     xi_st32(XI_PTR(unsigned char *, 0x103b5914u + esi * 8u), (uint32_t)(edx));
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    (sqgxVertexShaderCreate(0u, t2, eax, in_ebp, edi, esi, in_ebp, edi, esi, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    (sqgxVertexShaderCreate(0u, t2, eax, in_ebp, edi, esi, in_ebp, edi, esi, (pnx_esp - 0x8u), &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     t3 = (XI_GLOBAL(uint32_t, 0x109a2744u)) + 1u;
     XI_GLOBAL(uint32_t, 0x109a2744u) = (uint32_t)(t3);
 ;
     return;
 L_10284b21: ;
     t1 = xi_ld32(XI_PTR(unsigned char *, 0x103b4910u + eax * 4u));
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x1066941cu)) + (0))) + (304))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x1066941cu))), (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x1066941cu))), (uint32_t)(uintptr_t)(t1));
+    pnx_esp = pnx_sp0_src - 0x8u;
+    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x1066941cu)) + (0))) + (304))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x1066941cu))), (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x1066941cu))), (uint32_t)(uintptr_t)(t1));
     return;
 }

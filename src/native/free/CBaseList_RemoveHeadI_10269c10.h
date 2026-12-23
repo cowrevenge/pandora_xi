@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void CBaseList_RemoveHeadI(unsigned char *self);
+void CBaseList_RemoveHeadI(unsigned char *self, uint32_t pnx_sp0_src);

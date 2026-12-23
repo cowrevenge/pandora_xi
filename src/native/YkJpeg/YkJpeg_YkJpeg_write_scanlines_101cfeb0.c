@@ -3,12 +3,11 @@
 #include "YkJpeg_YkJpeg_write_scanlines_101cfeb0.h"
 #include "YkJpeg_CutBlock_101cfe20.h"
 
-void YkJpeg_YkJpeg_write_scanlines(uint32_t arg4, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t arg_0x14)
+void YkJpeg_YkJpeg_write_scanlines(uint32_t arg4, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t pnx_sp0_src, uint32_t arg_0x14)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
@@ -38,7 +37,7 @@ L_101cfedc: ;
     {
         eax = xi_ld32(XI_PTR(unsigned char *, arg3 + (uint32_t)((int32_t)(edi + esi - (uint32_t)((int32_t)(edi + esi) >> 0x1fu)) >> 1u) * 4u));
         loc_18 = ecx;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         t3 = (YkJpeg_CutBlock(eax, ebp, 0u, loc_18, &pnx_callee_eax), 0u);
         ecx = t3;
     }
@@ -46,7 +45,7 @@ L_101cfedc: ;
     {
         eax = xi_ld32(XI_PTR(unsigned char *, arg3 + (uint32_t)((int32_t)(edi + esi - (uint32_t)((int32_t)(edi + esi) >> 0x1fu)) >> 1u) * 4u));
         loc_18 = ecx;
-        xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
+        pnx_esp = pnx_sp0_src - 0x14u;
         t2 = (YkJpeg_CutBlock(eax, 0u, ebp, loc_18, &pnx_callee_eax), 0u);
         ecx = t2;
     }

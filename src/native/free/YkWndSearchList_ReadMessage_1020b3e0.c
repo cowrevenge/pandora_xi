@@ -4,8 +4,9 @@
 #include "YkWndAuctionMain_fn_1020a410_1020a410.h"
 #include "gcCacheSubmitQueryForUserMsg_100e3040.h"
 
-void YkWndSearchList_ReadMessage(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void YkWndSearchList_ReadMessage(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -19,7 +20,7 @@ void YkWndSearchList_ReadMessage(uint32_t param_1, uint32_t *out_eax, uint32_t *
         cVar1 = (YkWndAuctionMain_fn_1020a410(&pnx_callee_eax), 0u);
         if (cVar1 == '\0') {
           if ((xi_ld8(XI_PTR(unsigned char *, param_1) + (48)) & 0x10) != 0) {
-            cVar1 = (gcCacheSubmitQueryForUserMsg(xi_ld32(XI_PTR(unsigned char *, param_1) + (24)), 0, 3, 0x1020b440u, xi_ld32(XI_PTR(unsigned char *, param_1) + (24)), 0u, 0u, 0u, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+            cVar1 = (gcCacheSubmitQueryForUserMsg(xi_ld32(XI_PTR(unsigned char *, param_1) + (24)), 0, 3, 0x1020b440u, xi_ld32(XI_PTR(unsigned char *, param_1) + (24)), 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x18u), &pnx_callee_ecx, &pnx_callee_edx), 0u);
             if (cVar1 != '\0') {
               puVar3 = 0x10664448u;
               for (iVar2 = 0x12; iVar2 != 0; iVar2 = iVar2 + -1) {

@@ -5,12 +5,11 @@
 #include "config_get_value_10193850.h"
 #include "mouse_wheel_mode_is_camera_1025e070.h"
 
-void CTkMouse_CTkMouse_OnRButtonDown(struct CTkMouse *self, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
+void CTkMouse_CTkMouse_OnRButtonDown(struct CTkMouse *self, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
@@ -55,10 +54,10 @@ uint32_t eax;
 ;
         *out_ecx = t4;
         *out_edx = t1 | 2u;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         t5 = (mouse_wheel_mode_is_camera(&pnx_callee_eax), 0u);
-        t6 = in_ecx;
-        t7 = in_edx;
+        t6 = (*out_ecx);
+        t7 = (*out_edx);
         if ((uint8_t)t5 == 0u)
         {
             eax = t5;
@@ -78,10 +77,10 @@ L_10124a5c: ;
         {
             *out_ecx = ecx;
             *out_edx = edx;
-            xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-            t8 = (config_get_value(0x90u, eax, in_ecx, in_edx, &pnx_callee_eax), 0u);
-            t9 = in_ecx;
-            t10 = in_edx;
+            pnx_esp = pnx_sp0_src - 0x8u;
+            t8 = (config_get_value(0x90u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t9 = (*out_ecx);
+            t10 = (*out_edx);
             if (t8 == 0u)
             {
                 ecx = t9;
@@ -98,16 +97,16 @@ L_10124a5c: ;
                 eax = t8;
                 edx = t10;
                 *out_edx = edx;
-                xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+                pnx_esp = pnx_sp0_src - 0x8u;
                 (CTkMouse_ResetMouseMoveCenter(XI_PTRP(unsigned char *, self)), 0u);
-                t11 = in_ecx;
-                t12 = in_edx;
+                t11 = (*out_ecx);
+                t12 = (*out_edx);
                 ecx = t11;
                 edx = t12;
             }
         }
 L_10124a86: ;
-        xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+        pnx_esp = pnx_sp0_src - 0x8u;
         t15 = (mouse_wheel_mode_is_camera(&pnx_callee_eax), 0u);
         if ((uint8_t)t15 != 0u)
         {

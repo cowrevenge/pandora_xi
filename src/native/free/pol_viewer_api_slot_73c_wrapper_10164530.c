@@ -3,7 +3,7 @@
 #include "pol_viewer_api_slot_73c_wrapper_10164530.h"
 #include "pol_viewer_api_slot_73c_1031091e.h"
 
-void pol_viewer_api_slot_73c_wrapper(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void pol_viewer_api_slot_73c_wrapper(uint32_t param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
@@ -18,7 +18,7 @@ void pol_viewer_api_slot_73c_wrapper(uint32_t param_1, uint32_t in_eax, uint32_t
         xi_st8(XI_PTR(unsigned char *, pcVar2 + 1u * (uint32_t)(param_1 + -0x1036bd1c)), (uint8_t)(cVar1));
         pcVar2 = pcVar2 + 1;
       } while (cVar1 != '\0');
-    pnx_tail_1031091e_10164530((uint32_t)(uintptr_t)(XI_CAST(unsigned char *, in_ecx)), (uint32_t)(uintptr_t)(0u));
+    pnx_tail_1031091e_10164530((uint32_t)(uintptr_t)(XI_CAST(unsigned char *, (*out_ecx))), (uint32_t)(uintptr_t)((*out_edx)));
     return;
       return;
 /* COW_LIFTED END */

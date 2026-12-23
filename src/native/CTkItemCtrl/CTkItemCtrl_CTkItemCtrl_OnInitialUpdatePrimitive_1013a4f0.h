@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t CTkItemCtrl_CTkItemCtrl_OnInitialUpdatePrimitive(struct CTkItemCtrl *self, uint32_t edx_after, uint32_t in_eax, uint32_t *out_edx);
+uint32_t CTkItemCtrl_CTkItemCtrl_OnInitialUpdatePrimitive(struct CTkItemCtrl *self, uint32_t edx_after, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_edx);

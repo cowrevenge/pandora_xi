@@ -2,11 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "D3DX_jpeg_idct_2x2_1030ae0d.h"
 
-void D3DX_jpeg_idct_2x2(uint32_t arg4, uint32_t arg5, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t arg_0x4, uint32_t *out_edx)
+void D3DX_jpeg_idct_2x2(uint32_t arg4, uint32_t arg5, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[160];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 120;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
@@ -35,15 +33,15 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-88), (uint32_t)(in_edi));
     t1 = xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (284)) + 0x80u;
     xi_st32(pnx_sp0 + (-12), (uint32_t)(t1));
-    xi_st32(pnx_sp0 + (-8), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-76))));
+    xi_st32(pnx_sp0 + (-8), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-76))));
     t2 = xi_ld32(XI_PTR(unsigned char *, arg2) + (80));
     arg_0x4 = (uint32_t)(8u);
     ecx = t2 + 0x30u;
     ebx = t1;
     esi = arg3 + 0x30u;
-    edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-76));
+    edi = (uint32_t)(pnx_sp0_src + (uint32_t)(-76));
     loc_c = t1;
-    loc_8 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-76));
+    loc_8 = (uint32_t)(pnx_sp0_src + (uint32_t)(-76));
 L_1030ae44: ;
     if (arg_0x4 != 6u)
     {
@@ -86,7 +84,7 @@ L_1030ae44: ;
         goto L_1030ae44;
     }
     arg_0x4 = (uint32_t)(0u);
-    eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-76));
+    eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-76));
 L_1030af2c: ;
     if ((xi_ld32(XI_PTR(unsigned char *, eax) + (28)) | xi_ld32(XI_PTR(unsigned char *, eax) + (12)) | xi_ld32(XI_PTR(unsigned char *, eax) + (4)) | xi_ld32(XI_PTR(unsigned char *, eax) + (20))) != 0u)
     {

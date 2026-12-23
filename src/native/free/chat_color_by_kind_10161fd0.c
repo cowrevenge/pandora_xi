@@ -3,11 +3,10 @@
 #include "chat_color_by_kind_10161fd0.h"
 #include "CTkMsgWinData_fn_10129d00_10129d00.h"
 
-uint32_t chat_color_by_kind(unsigned char *self, uint32_t arg_0x4, uint32_t *out_edx)
+uint32_t chat_color_by_kind(unsigned char *self, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t edx;
     if ((int32_t)(((uint32_t)(int16_t)arg_0x4 ^ (uint32_t)((int32_t)(uint32_t)(int16_t)arg_0x4 >> 0x1fu)) - (uint32_t)((int32_t)(uint32_t)(int16_t)arg_0x4 >> 0x1fu)) >= 17)
@@ -20,7 +19,7 @@ uint32_t eax;
     return xi_ld32(XI_PTR(unsigned char *, 0x103353c8u + eax * 4u));
 L_10161fe7: ;
     arg_0x4 = (uint32_t)(eax);
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_edx = edx;
     return (uint32_t)(uintptr_t)(CTkMsgWinData_fn_10129d00((uint32_t)(uintptr_t)(self), eax, edx, (uint32_t *)(uintptr_t)(out_edx)));
     return eax;

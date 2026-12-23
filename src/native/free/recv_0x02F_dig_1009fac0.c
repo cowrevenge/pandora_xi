@@ -5,12 +5,11 @@
 #include "CalcMove_fn_100956a0_100956a0.h"
 #include "spell_id_is_valid_10086fc0.h"
 
-uint32_t recv_0x02F_dig(uint32_t arg3, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t recv_0x02F_dig(uint32_t arg3, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -29,7 +28,7 @@ uint32_t eax;
     t1 = xi_ld16(XI_PTR(unsigned char *, arg3) + (8));
     *out_ecx = t1;
     *out_edx = arg3;
-    t2 = (spell_id_is_valid(t1, in_eax, &pnx_callee_eax), 0u);
+    t2 = (spell_id_is_valid(t1, &pnx_callee_eax), 0u);
     t3 = (*out_ecx);
     t4 = (*out_edx);
     if ((uint8_t)t2 != 0u)
@@ -55,7 +54,7 @@ L_1009fad8: ;
     if ((xi_ld8(XI_PTR(unsigned char *, edx) + (10)) & 0xfu) != 1u) goto L_1009fb34;
     edx = (edx & 0xffffff00u) | (xi_ld8(XI_PTR(unsigned char *, edx) + (10)) & 0xfu);
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t5 = CalcMove_fn_10095680(XI_CAST(struct CalcMove *, ecx), 0xffu);
     t6 = (*out_ecx);
     t7 = (*out_edx);
@@ -68,7 +67,7 @@ L_1009fad8: ;
     ecx = t6;
     edx = t7;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t8 = CalcMove_fn_100956a0(XI_CAST(struct CalcMove *, ecx), 0xffu);
     t9 = (*out_ecx);
     t10 = (*out_edx);

@@ -3,14 +3,13 @@
 #include "script_do_script_value_set_string_b_10067c60.h"
 #include "script_value_set_string_100679e0.h"
 
-uint32_t script_do_script_value_set_string_b(unsigned char *self, uint32_t arg, uint32_t ebx, uint32_t *out_edx)
+uint32_t script_do_script_value_set_string_b(unsigned char *self, uint32_t arg, uint32_t ebx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
-    unsigned char pnx_frame[1112];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 1072;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x410u;
 const unsigned char *frame = pnx_sp0 - (1040);
-    const uint32_t buf = (uint32_t)(uintptr_t)(frame) + 0x10u;   /* original buffer is at (uint32_t)(uintptr_t)(pnx_sp0 + (-1024)) */
+    const uint32_t buf = (uint32_t)(uintptr_t)(frame) + 0x10u;   /* original buffer is at (uint32_t)(pnx_sp0_src + (uint32_t)(-1024)) */
 
     uint32_t eax;
     uint32_t ecx;
@@ -143,7 +142,7 @@ const unsigned char *frame = pnx_sp0 - (1040);
        so leave (*out_edx) exactly as the callee leaves it.
     */
     *out_edx = buf;
-    (script_value_set_string((unsigned char *)(uintptr_t)(uintptr_t)(self), buf, 0u, edi, edx, esi, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (script_value_set_string((unsigned char *)(uintptr_t)(uintptr_t)(self), buf, 0u, edi, edx, esi, (pnx_esp - 0x8u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
 
     /*
        10067cbe: pop edi

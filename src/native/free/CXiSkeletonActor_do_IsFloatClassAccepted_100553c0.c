@@ -2,11 +2,10 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CXiSkeletonActor_do_IsFloatClassAccepted_100553c0.h"
 
-void CXiSkeletonActor_do_IsFloatClassAccepted(unsigned char *self, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax)
+void CXiSkeletonActor_do_IsFloatClassAccepted(unsigned char *self, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax)
 {
-    unsigned char pnx_frame[88];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 48;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x10u;
 double d4;
     double d5;
     double d6;
@@ -33,8 +32,8 @@ double d4;
     xi_st32(pnx_sp0 + (-16), (uint32_t)(t1));
     *out_eax = t1;
     t2 = arg_0x4;
-    xi_st32(pnx_sp0 + (-20), xi_ld32(pnx_sp0 + (-8)));
-    t3 = pnx_gcall(0x1006ca20u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t1), (uint32_t)(uintptr_t)(in_edi));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x14u);
+    t3 = pnx_gcall_at(pnx_esp, 0x1006ca20u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t1), (uint32_t)(uintptr_t)(in_edi));
     if ((uint8_t)t3 == 0u) goto L_10055493;
     edi = t2;
     if (xi_ld32(XI_PTR(unsigned char *, edi) + (20)) == 0u)

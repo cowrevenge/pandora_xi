@@ -7,7 +7,7 @@
 #include "SqskSkeleton_Release_1027c9f0.h"
 #include "vec4_copy_1027a720.h"
 
-void SqSnapRef_do_ComputeTransform(uint32_t pnx_entry, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_edi, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void SqSnapRef_do_ComputeTransform(uint32_t pnx_entry, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_edi, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_af = 0u;
     uint32_t pnx_callee_cf = 0u;
@@ -21,9 +21,8 @@ void SqSnapRef_do_ComputeTransform(uint32_t pnx_entry, uint32_t arg4, uint32_t a
     unsigned pnx_callee_top = 0u;
     uint32_t pnx_callee_sf = 0u;
     uint32_t pnx_callee_zf = 0u;
-    unsigned char pnx_frame[136];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 96;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x40u;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -68,13 +67,13 @@ E_1028e095:
         esi = ecx;
     }
 E_1028e09e:
-    xi_st32(pnx_sp0 + (-52), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
-    xi_st32(pnx_sp0 + (-56), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-40))));
+    xi_st32(pnx_sp0 + (-52), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
+    xi_st32(pnx_sp0 + (-56), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-40))));
     t1 = arg4 * 0xf8u + xi_ld32(XI_PTR(unsigned char *, arg2) + (32));
     xi_st32(pnx_sp0 + (-60), (uint32_t)(t1));
     xi_st32(pnx_sp0 + (-64), (uint32_t)(arg2));
-    xi_st32(pnx_sp0 + (-68), xi_ld32(pnx_sp0 + (-48)));
-    (SqBoneTransform_ComputeTransform(arg2, t1, (uint32_t)(uintptr_t)(pnx_sp0 + (-40)), (uint32_t)(uintptr_t)(pnx_sp0 + (-16)), 0u, 0u, 0u, 0u, esi, 0u, 0u, 0u, 0u, &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x30u);
+    (SqBoneTransform_ComputeTransform(arg2, t1, (uint32_t)(pnx_sp0_src + (uint32_t)(-40)), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), 0u, 0u, 0u, 0u, esi, 0u, 0u, 0u, 0u, (pnx_esp - 0x14u), &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), 0u);
     if (esi != 0u)
     {
 E_1028e0c7:
@@ -84,12 +83,12 @@ E_1028e0c7:
         xi_st32(pnx_sp0 + (-24), (uint32_t)(t3));
         t4 = xi_ld32(pnx_sp0 + (-32));
         xi_st32(pnx_sp0 + (-20), (uint32_t)(t4));
-        xi_st32(pnx_sp0 + (-52), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-28))));
+        xi_st32(pnx_sp0 + (-52), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-28))));
         t5 = xi_ld32(XI_PTR(unsigned char *, esi) + (100)) + 0x1cu;
         xi_st32(pnx_sp0 + (-56), (uint32_t)(t5));
-        xi_st32(pnx_sp0 + (-60), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-40))));
-        xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-48)));
-        (SqMatrixConnect_TransformVec3((uint32_t)(uintptr_t)(pnx_sp0 + (-40)), t5, (uint32_t)(uintptr_t)(pnx_sp0 + (-28)), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+        xi_st32(pnx_sp0 + (-60), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-40))));
+    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x30u);
+        (SqMatrixConnect_TransformVec3((uint32_t)(pnx_sp0_src + (uint32_t)(-40)), t5, (uint32_t)(pnx_sp0_src + (uint32_t)(-28)), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
     }
 E_1028e0f8:
     xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg2) + (28))) + (104), (uint32_t)(esi));
@@ -108,12 +107,12 @@ E_1028e118:
         xi_st32(XI_PTR(unsigned char *, eax) + (96), (uint32_t)(t7));
         t8 = xi_ld32(pnx_sp0 + (-32));
         xi_st32(XI_PTR(unsigned char *, eax) + (100), (uint32_t)(t8));
-        xi_st32(pnx_sp0 + (-52), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
+        xi_st32(pnx_sp0 + (-52), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
         xi_st32(pnx_sp0 + (-56), (uint32_t)(eax + 0x68u));
         *out_ecx = t8;
-        *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16));
-        xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-48)));
-        (vec4_copy(XI_CAST(uint32_t *, eax + 0x68u), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)))), 0u);
+        *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-16));
+    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x30u);
+        (vec4_copy(XI_CAST(uint32_t *, eax + 0x68u), XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)))), 0u);
         t9 = (*out_ecx);
         t10 = (*out_edx);
         ecx = t9;
@@ -128,7 +127,7 @@ E_1028e13e:
     eax = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (28))) + (104));
 E_1028e148:
     xi_st32(pnx_sp0 + (-52), (uint32_t)(eax));
-    xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-48)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x30u);
     (SqDebug_InvokeCallback18(XI_CAST(unsigned char *, eax), eax, ecx), 0u);
     *out_esi = xi_ld32(pnx_sp0 + (-44));
     *out_edi = xi_ld32(pnx_sp0 + (-48));
@@ -136,8 +135,8 @@ E_1028e148:
 L_1028e157: ;
 E_1028e157:
     xi_st32(pnx_sp0 + (-52), (uint32_t)(arg1));
-    xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-48)));
-    (SqskSkeleton_Release(XI_CAST(uint32_t *, arg1), arg1), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x30u);
+    (SqskSkeleton_Release(XI_CAST(uint32_t *, arg1), (pnx_esp - 0x8u), arg1), 0u);
     *out_esi = xi_ld32(pnx_sp0 + (-44));
     *out_edi = xi_ld32(pnx_sp0 + (-48));
     return;

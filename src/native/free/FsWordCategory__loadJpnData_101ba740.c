@@ -3,15 +3,15 @@
 #include "FsWordCategory__loadJpnData_101ba740.h"
 #include "YkCommon_CompareMapped_101c88a0.h"
 
-uint32_t FsWordCategory__loadJpnData(uint32_t in_df, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t *out_ecx)
+uint32_t FsWordCategory__loadJpnData(uint32_t in_df, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t *out_ecx)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 unsigned af;
     unsigned cf;
     uint32_t eax;
@@ -55,8 +55,8 @@ L_101ba75e: ;
     of = 0u;
     while (ecx) { { uint8_t a = (uint8_t)eax, b = xi_ld8(XI_PTR(unsigned char *, edi) + (0)), r = (uint8_t)(a - b); cf = a < b; of = ((a ^ b) & (a ^ r)) >> 7 & 1u; af = ((a ^ b ^ r) >> 4) & 1u; zf = r == 0; sf = (r >> 7) & 1u; pf = PARITY(r); } edi += (in_df ? (uint32_t)-1 : 1u); ecx--; if (zf) break; }
     t1 = ~ecx - 1u;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
-    t2 = YkCommon_CompareMapped(0u, esi + 6u, esi + 0x24u, t1, 0u, edi, esi + 0x24u, esi, ebp, ebx, edi, esi + 0x24u, esi, esi + 6u, esi + 0x24u, t1, 0u, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, &pnx_callee_esi);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t2 = YkCommon_CompareMapped(0u, esi + 6u, esi + 0x24u, t1, 0u, esi + 0x24u, esi, ebp, ebx, edi, esi, (pnx_esp - 0x14u), esi + 6u, esi + 0x24u, t1, 0u, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t3 = arg_0x10;
     arg_0x10 = (uint32_t)(0u);
     t4 = (t2 != 0u) + 1u;
@@ -78,7 +78,7 @@ L_101ba75e: ;
         edi = arg_0x8;
 L_101ba7ab: ;
         t6 = xi_ld8(XI_PTR(unsigned char *, ecx + edi));
-        xi_st8(XI_PTRP(unsigned char *, pnx_sp0) + (12), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, ecx + edi + 4u))));
+        xi_st8(XI_PTR(unsigned char *, pnx_sp0_src) + (12), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, ecx + edi + 4u))));
         if ((uint8_t)t6 < 7u)
         {
             esi = ecx + 5u;

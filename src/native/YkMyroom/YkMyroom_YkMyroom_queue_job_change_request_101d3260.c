@@ -3,22 +3,21 @@
 #include "YkMyroom_YkMyroom_queue_job_change_request_101d3260.h"
 #include "gcZoneSendQue_SetIfNotQueued_10097fd0.h"
 
-void YkMyroom_YkMyroom_queue_job_change_request(struct YkMyroom *self, uint32_t in_eax, uint32_t *out_eax)
+void YkMyroom_YkMyroom_queue_job_change_request(struct YkMyroom *self, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_eax)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t t1;
     if ((self->field_0x811) != 1u)
     {
         self->field_0x810 = (uint8_t)(0u);
 ;
         *out_eax = in_eax;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        t1 = gcZoneSendQue_SetIfNotQueued(XI_CAST(unsigned char *, 0x101d3200u), 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+        t1 = gcZoneSendQue_SetIfNotQueued(XI_CAST(unsigned char *, 0x101d3200u), 0u, 0u, 0u, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         if ((uint8_t)t1 != 0u)
         {
             self->field_0x811 = (uint8_t)(1u);

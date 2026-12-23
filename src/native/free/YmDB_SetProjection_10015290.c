@@ -3,13 +3,13 @@
 #include "YmDB_SetProjection_10015290.h"
 #include "camera_manager_set_fov_100152b0.h"
 
-void YmDB_SetProjection(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void YmDB_SetProjection(uint32_t param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (camera_manager_set_fov(XI_CAST(uint32_t *, in_ecx), in_eax), 0u);
+    (camera_manager_set_fov(XI_CAST(uint32_t *, (*out_ecx)), in_eax), 0u);
       return;
 /* COW_LIFTED END */
 }

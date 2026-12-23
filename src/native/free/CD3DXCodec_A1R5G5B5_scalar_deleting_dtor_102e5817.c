@@ -4,13 +4,12 @@
 #include "CD3DXCodec_dtor_102e1799.h"
 #include "operator_delete_10311bf0.h"
 
-uint32_t CD3DXCodec_A1R5G5B5_scalar_deleting_dtor(unsigned char *self, uint32_t flag, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t esi, uint32_t in_esi, uint32_t saved_esi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CD3DXCodec_A1R5G5B5_scalar_deleting_dtor(unsigned char *self, uint32_t flag, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t esi, uint32_t in_esi, uint32_t saved_esi, uint32_t pnx_sp0_src, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 /* 102e5817: push esi */
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
 
     /* 102e5818: mov esi, ecx */
     /* esi is represented by self; do not disturb in_esi until the original pop restores it. */
@@ -23,10 +22,10 @@ uint32_t CD3DXCodec_A1R5G5B5_scalar_deleting_dtor(unsigned char *self, uint32_t 
     (CD3DXCodec_dtor((uint32_t)(uintptr_t)(self), 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
 
     /*
-     * The original leaves esp at (uint32_t)(uintptr_t)(pnx_sp0 + (-4)) after the call (the pushed esi is still
+     * The original leaves esp at (uint32_t)(pnx_sp0_src + (uint32_t)(-4)) after the call (the pushed esi is still
      * there).  cow_thiscall should return with the callee's stack cleanup done.
      */
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
 
     /* 102e581f: test byte ptr [esp + 8], 1 */
     /* 102e5824: je 0x102e582d */
@@ -42,7 +41,7 @@ uint32_t CD3DXCodec_A1R5G5B5_scalar_deleting_dtor(unsigned char *self, uint32_t 
         operator_delete((uint32_t)(uintptr_t)(self), 0u);
 
         /* Restore the caller stack position after the original pop ecx. */
-        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     }
 
     /* 102e582d: mov eax, esi */

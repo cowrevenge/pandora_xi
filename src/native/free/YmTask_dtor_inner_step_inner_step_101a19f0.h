@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void YmTask_dtor_inner_step_inner_step(uint32_t arg1);
+void YmTask_dtor_inner_step_inner_step(uint32_t arg1, uint32_t pnx_sp0_src);

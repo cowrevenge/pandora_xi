@@ -8,14 +8,13 @@
 #include "menu_link_open_group_search_store_members_helper_10107660.h"
 #include "menu_link_open_group_search_store_members_helper_a_10107670.h"
 
-void menu_link_open_group_search(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void menu_link_open_group_search(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[104];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 64;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x20u;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -54,11 +53,11 @@ E_101e5c50:
     xi_st32(pnx_sp0 + (-12), (uint32_t)(arg1));
     xi_st32(pnx_sp0 + (-16), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-20), (uint32_t)(0u));
-    xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4))));
-    *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4));
+    xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
+    *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(4));
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (-36), xi_ld32(pnx_sp0 + (-8)));
-    t1 = (uint32_t)(uintptr_t)(gcGroupComlinkActiveGet((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)), 0u, 0u, arg1, eax, (uint32_t *)(uintptr_t)(out_edx)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+    t1 = (uint32_t)(uintptr_t)(gcGroupComlinkActiveGet((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 0u, 0u, arg1, eax, (uint32_t *)(uintptr_t)(out_edx)));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if ((uint8_t)t1 == 0u)
@@ -76,7 +75,7 @@ E_101e5c6c:
         *out_eax = eax;
         *out_ecx = ecx;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
         t4 = (gcCacheGetQueryGrpInfoArea((uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t5 = (*out_ecx);
         t6 = (*out_edx);
@@ -94,7 +93,7 @@ E_101e5c6c:
 E_101e5c77:
             xi_st32(pnx_sp0 + (-12), (uint32_t)(esi));
             *out_edx = edx;
-            xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+        pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
             (FFWCaInitQueryGroupInfo(XI_CAST(uint32_t *, esi)), 0u);
             t7 = (*out_edx);
             if ((uint8_t)arg1 == 1u)
@@ -110,12 +109,12 @@ E_101e5c8a:
                 goto L_101e5cac;
             }
 E_101e5c8d:
-            xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-12), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, arg1) + (0))));
+            xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-12), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, arg1) + (0))));
             xi_st32(pnx_sp0 + (-16), (uint32_t)(esi));
             *out_eax = (uint8_t)arg1 - 2u;
             *out_edx = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
             t8 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
-            xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+        pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
             t9 = (menu_link_open_group_search_store_members_helper_a(XI_CAST(uint32_t *, esi), t8), 0u);
             t10 = (*out_edx);
             eax = t9;
@@ -130,8 +129,8 @@ E_101e5cac:
             xi_st32(pnx_sp0 + (-24), (uint32_t)(0u));
             xi_st32(pnx_sp0 + (-28), (uint32_t)(esi));
             xi_st32(pnx_sp0 + (-32), (uint32_t)(3u));
-            xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-            (YkWndSearchList_OpenSearch(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663524u))), 3u, esi, 0u, 0u, 0u, arg1, in_df, eax, in_ebp, in_ebx, in_edi, (*out_edx), esi, esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+            (YkWndSearchList_OpenSearch(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663524u))), 3u, esi, 0u, 0u, 0u, arg1, in_df, eax, in_ebp, in_ebx, in_edi, (*out_edx), esi, esi, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
             loc_4 = xi_ld32(pnx_sp0 + (-4));
             loc_8 = xi_ld32(pnx_sp0 + (-8));
         }
@@ -142,11 +141,11 @@ E_101e5cc1:
     return;
 L_101e5c9c: ;
 E_101e5c9c:
-    xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-12), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, arg1) + (0))));
+    xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-12), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, arg1) + (0))));
     xi_st32(pnx_sp0 + (-16), (uint32_t)(esi));
     *out_eax = arg1;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     t11 = (menu_link_open_group_search_store_members_helper(XI_CAST(uint32_t *, esi), xi_ld32(XI_PTR(unsigned char *, arg1) + (0))), 0u);
     t12 = (*out_edx);
     eax = t11;

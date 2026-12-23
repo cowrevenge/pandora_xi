@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void SetLocate_6SPoint(unsigned char *self);
+void SetLocate_6SPoint(unsigned char *self, uint32_t pnx_sp0_src);

@@ -3,11 +3,10 @@
 #include "free_filwbuf_10326275_10326275.h"
 #include "free_getbuf_10323b8a_10323b8a.h"
 
-uint32_t free_filwbuf_10326275(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_edx)
+uint32_t free_filwbuf_10326275(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
@@ -45,8 +44,8 @@ L_1032629b: ;
     {
         eax = t2;
         *out_edx = in_edx;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        (free_getbuf_10323b8a(arg1, edx, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+        (free_getbuf_10323b8a(arg1, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t3 = (*out_edx);
         ecx = arg1;
         edx = t3;
@@ -54,8 +53,8 @@ L_1032629b: ;
     t5 = xi_ld32(XI_PTR(unsigned char *, arg1) + (24));
     t6 = xi_ld32(XI_PTR(unsigned char *, arg1) + (8));
     t7 = xi_ld32(XI_PTR(unsigned char *, arg1) + (16));
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t8 = pnx_gcall(0x103195e1u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t7), (uint32_t)(uintptr_t)(t6), (uint32_t)(uintptr_t)(t5));
+    pnx_esp = pnx_sp0_src - 0x4u;
+    t8 = pnx_gcall_at(pnx_esp, 0x103195e1u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t7), (uint32_t)(uintptr_t)(t6), (uint32_t)(uintptr_t)(t5));
     xi_st32(XI_PTR(unsigned char *, arg1) + (4), (uint32_t)(t8));
     if (t8 == 0u)
     {

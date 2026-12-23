@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void MenuPanels_singleton_wrapper_a(uint32_t param);
+void MenuPanels_singleton_wrapper_a(uint32_t param, uint32_t pnx_sp0_src);

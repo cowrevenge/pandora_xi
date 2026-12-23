@@ -3,11 +3,10 @@
 #include "XiAtelBuff_XiAtelBuff_Idle_step_GetItemDataMenber_inner_step_step_DrawColor_shared_step_a_10093460.h"
 #include "YkWndListItem_DrawColor_shared_step_a_10142070.h"
 
-void XiAtelBuff_XiAtelBuff_Idle_step_GetItemDataMenber_inner_step_step_DrawColor_shared_step_a(uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
+void XiAtelBuff_XiAtelBuff_Idle_step_GetItemDataMenber_inner_step_step_DrawColor_shared_step_a(uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[228];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 188;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x9cu;
 unsigned af;
     unsigned cf;
     uint32_t eax;
@@ -36,7 +35,7 @@ unsigned af;
     xi_st32(pnx_sp0 + (-140), (uint32_t)(in_ebp));
     xi_st32(pnx_sp0 + (-144), (uint32_t)(in_esi));
     xi_st32(pnx_sp0 + (-148), (uint32_t)(in_edi));
-    edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128));
+    edi = (uint32_t)(pnx_sp0_src + (uint32_t)(-128));
     eax = 0u;
     ecx = 0x20u;
     while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)((uint32_t)eax)); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
@@ -57,7 +56,7 @@ unsigned af;
         xi_st32(pnx_sp0 + (-156), (uint32_t)(0u));
         *out_ecx = ecx;
         *out_edx = arg5;
-        xi_st32(pnx_sp0 + (-160), xi_ld32(pnx_sp0 + (-148)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0xa0u);
         t1 = YkWndListItem_DrawColor_shared_step_a(0u, arg2);
         t2 = (*out_ecx);
         t3 = (*out_edx);
@@ -75,7 +74,7 @@ unsigned af;
         xi_st32(pnx_sp0 + (-152), (uint32_t)(arg3));
         xi_st32(pnx_sp0 + (-156), (uint32_t)(1u));
         *out_ecx = ecx;
-        xi_st32(pnx_sp0 + (148), xi_ld32(pnx_sp0 + (-148)));
+        pnx_esp = pnx_sp0_src - 0x94u;
         t4 = YkWndListItem_DrawColor_shared_step_a(1u, arg3);
         t5 = (*out_ecx);
         xi_st32(pnx_sp0 + (-132), (uint32_t)(t4));
@@ -101,7 +100,7 @@ unsigned af;
         while (ecx) { { uint8_t a = (uint8_t)eax, b = xi_ld8(XI_PTR(unsigned char *, edi) + (0)), r = (uint8_t)(a - b); cf = a < b; of = ((a ^ b) & (a ^ r)) >> 7 & 1u; af = ((a ^ b ^ r) >> 4) & 1u; zf = r == 0; sf = (r >> 7) & 1u; pf = PARITY(r); } edi += (in_df ? (uint32_t)-1 : 1u); ecx--; if (zf) break; }
         t6 = ~ecx - 1u;
         esi = ebp;
-        edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128));
+        edi = (uint32_t)(pnx_sp0_src + (uint32_t)(-128));
         ecx = t6 >> 2u;
         while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
         ecx = t6 & 3u;
@@ -125,7 +124,7 @@ unsigned af;
     {
         if (ebp != 0u)
         {
-            xi_st8(XI_PTR(unsigned char *, ebx + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))), (uint8_t)(0x20u));
+            xi_st8(XI_PTR(unsigned char *, ebx + (uint32_t)(pnx_sp0_src + (uint32_t)(-128))), (uint8_t)(0x20u));
             ebx = ebx + 1u;
         }
         edi = esi;
@@ -139,7 +138,7 @@ unsigned af;
         of = 0u;
         while (ecx) { { uint8_t a = (uint8_t)eax, b = xi_ld8(XI_PTR(unsigned char *, edi) + (0)), r = (uint8_t)(a - b); cf = a < b; of = ((a ^ b) & (a ^ r)) >> 7 & 1u; af = ((a ^ b ^ r) >> 4) & 1u; zf = r == 0; sf = (r >> 7) & 1u; pf = PARITY(r); } edi += (in_df ? (uint32_t)-1 : 1u); ecx--; if (zf) break; }
         t8 = ~ecx - 1u;
-        edi = ebx + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128));
+        edi = ebx + (uint32_t)(pnx_sp0_src + (uint32_t)(-128));
         ecx = t8 >> 2u;
         while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
         ecx = t8 & 3u;
@@ -162,7 +161,7 @@ unsigned af;
         if (ebp != 0u) goto L_10093557;
         if (esi == 0u) goto L_1009355d;
 L_10093557: ;
-        xi_st8(XI_PTR(unsigned char *, ebx + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128))), (uint8_t)(0x20u));
+        xi_st8(XI_PTR(unsigned char *, ebx + (uint32_t)(pnx_sp0_src + (uint32_t)(-128))), (uint8_t)(0x20u));
         ebx = ebx + 1u;
 L_1009355d: ;
         edi = arg4;
@@ -177,13 +176,13 @@ L_1009355d: ;
         while (ecx) { { uint8_t a = (uint8_t)eax, b = xi_ld8(XI_PTR(unsigned char *, edi) + (0)), r = (uint8_t)(a - b); cf = a < b; of = ((a ^ b) & (a ^ r)) >> 7 & 1u; af = ((a ^ b ^ r) >> 4) & 1u; zf = r == 0; sf = (r >> 7) & 1u; pf = PARITY(r); } edi += (in_df ? (uint32_t)-1 : 1u); ecx--; if (zf) break; }
         t9 = ~ecx - 1u;
         esi = arg4;
-        edi = ebx + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128));
+        edi = ebx + (uint32_t)(pnx_sp0_src + (uint32_t)(-128));
         ecx = t9 >> 2u;
         while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
         ecx = t9 & 3u;
         while (ecx) { xi_st8(XI_PTR(unsigned char *, edi) + (0), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-1 : 1u); edi += (in_df ? (uint32_t)-1 : 1u); ecx--; }
     }
-    esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-128));
+    esi = (uint32_t)(pnx_sp0_src + (uint32_t)(-128));
     edi = arg1;
     ecx = (arg5 - 1u) >> 2u;
     while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }

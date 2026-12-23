@@ -3,7 +3,7 @@
 #include "CTkMenuMng_OnCalc_shared_step_1021edd0.h"
 #include "MenuPanels_store_members_indirect_1021ef30.h"
 
-uint32_t CTkMenuMng_OnCalc_shared_step(uint32_t in_eax, uint32_t in_edx)
+uint32_t CTkMenuMng_OnCalc_shared_step(uint32_t in_eax, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a

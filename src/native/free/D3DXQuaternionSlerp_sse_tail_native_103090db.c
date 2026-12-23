@@ -3,15 +3,13 @@
 #include "D3DXQuaternionSlerp_sse_tail_native_103090db.h"
 #include "pnx_simd.h"
 
-uint32_t D3DXQuaternionSlerp_sse_tail_native(uint32_t pnx_entry, uint32_t arg2, uint32_t eax, uint32_t ebp, uint32_t in_ebp, uint32_t in_ebx, uint32_t machine_ebx, uint32_t *out_ebp, uint32_t *out_ebx)
+uint32_t D3DXQuaternionSlerp_sse_tail_native(uint32_t pnx_entry, uint32_t arg2, uint32_t eax, uint32_t ebp, uint32_t in_ebp, uint32_t in_ebx, uint32_t machine_ebx, uint32_t pnx_sp0_src, uint32_t *out_ebp, uint32_t *out_ebx)
 {
     uint64_t pnx_mm[8];
     PnxXmm pnx_xmm[8];
     memset(pnx_mm, 0, sizeof pnx_mm);
     memset(pnx_xmm, 0, sizeof pnx_xmm);
-    unsigned char pnx_frame[80];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 40;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 uint32_t ebx;
     ;
 ;
@@ -26,7 +24,7 @@ uint32_t ebx;
 E_103090db:
     xi_st32(pnx_sp0 + (-4), (uint32_t)(in_ebp));
     xi_st32(pnx_sp0 + (-8), (uint32_t)(in_ebx));
-    { /* movss xmm2, dword ptr [ebp + 8] */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (4)); pnx_xmm[2] = xmm_q((uint64_t)xi_ld32(XI_PTR(unsigned char *, A) + (0)), 0); }
+    { /* movss xmm2, dword ptr [ebp + 8] */ uint32_t A = (uint32_t)(pnx_sp0_src + (uint32_t)(4)); pnx_xmm[2] = xmm_q((uint64_t)xi_ld32(XI_PTR(unsigned char *, A) + (0)), 0); }
     { /* shufps xmm2, xmm2, 0 */ pnx_xmm[2] = sse_shufps(pnx_xmm[2], pnx_xmm[2], 0); }
     { /* movaps xmm1, xmmword ptr [0x109fa2e0] */ uint32_t A = 0x109fa2e0u; pnx_xmm[1] = pnx_ld128(A); }
     { /* movaps xmm0, xmm1 */ pnx_xmm[0] = pnx_xmm[1]; }

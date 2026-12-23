@@ -5,20 +5,17 @@
 #include "SqsnScene_SetCursorIfInRange_1028f4c0.h"
 #include "SqsnScene_SetEntryField8_1028ec50.h"
 
-void SceneCamera_SelectCamera(uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void SceneCamera_SelectCamera(uint32_t arg1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_af = 0u;
     uint32_t pnx_callee_cf = 0u;
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_of = 0u;
     uint32_t pnx_callee_pf = 0u;
     uint32_t pnx_callee_sf = 0u;
     uint32_t pnx_callee_zf = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 double d2;
     double d3;
     uint32_t eax;
@@ -58,14 +55,14 @@ double d2;
     ecx = t1;
     t4 = xi_ld32(XI_PTR(unsigned char *, 0x1099b1b4u + arg1 * 4u));
     *out_eax = t4;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t5 = (SqsnScene_SetCursorIfInRange(XI_CAST(uint32_t *, 0x1099b13cu), t4), 0u);
     eax = t5;
     esi = 0u;
 L_10273417: ;
     t6 = xi_ld32(XI_PTR(unsigned char *, 0x1099b1b4u + (XI_GLOBAL(uint32_t, 0x1099b0f4u)) * 4u));
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+    pnx_esp = pnx_sp0_src - 0x4u;
     t7 = (SqsnScene_SetEntryField8(0x1099b13cu, esi, t6), 0u);
     if ((int32_t)(esi + 1u) < 4)
     {
@@ -85,25 +82,25 @@ L_1027343b: ;
     t11 = 0x1099b1d0u + ecx * 0x34u;
     *out_ecx = ecx * 0xdu;
     *out_edx = t11;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    (SceneCamera_SetCameraEntry(6u, t11, t10, ecx, edx, &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), 0u);
-    t12 = in_ecx;
-    t13 = in_edx;
+    pnx_esp = pnx_sp0_src - 0x4u;
+    (SceneCamera_SetCameraEntry(6u, t11, t10, (pnx_esp - 0x10u), &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), 0u);
+    t12 = (*out_ecx);
+    t13 = (*out_edx);
     *out_eax = (XI_GLOBAL(uint32_t, 0x1099b1ccu));
     *out_edx = t13;
     t14 = (XI_GLOBAL(uint32_t, 0x1099b1ccu));
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-16)));
+    pnx_esp = pnx_sp0_src - 0x4u;
     t15 = (SqsnScene_SetCursorIfInRange(XI_CAST(uint32_t *, 0x1099b13cu), t14), 0u);
-    t16 = in_edx;
+    t16 = (*out_edx);
     eax = t15;
     edx = t16;
     esi = 0u;
 L_1027348b: ;
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-4)));
+    pnx_esp = pnx_sp0_src - 0x10u;
     t17 = (SqsnScene_SetEntryField8(0x1099b13cu, esi, (XI_GLOBAL(uint32_t, 0x1099b1ccu))), 0u);
-    t18 = in_edx;
+    t18 = (*out_edx);
     if ((int32_t)(esi + 1u) < 4)
     {
         eax = t17;

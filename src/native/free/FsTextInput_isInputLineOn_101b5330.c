@@ -4,17 +4,15 @@
 #include "FsCandidateItem_copy_from_101b45c0.h"
 #include "FsCandidateItem_set_base_vtable_101b45b0.h"
 
-void FsTextInput_isInputLineOn(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void FsTextInput_isInputLineOn(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     (FsCandidateItem_copy_from(XI_CAST(unsigned char *, (*out_ecx)), XI_CAST(uint32_t *, (*out_eax))), 0u);
-      (FsCandidateItem_set_base_vtable(XI_CAST(uint32_t *, ((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4))))), 0u);
+      (FsCandidateItem_set_base_vtable(XI_CAST(uint32_t *, ((uint32_t)(pnx_sp0_src + (uint32_t)(4))))), 0u);
       *out_eax = (uint32_t)(1); return;
 /* COW_LIFTED END */
 }

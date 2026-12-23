@@ -3,11 +3,10 @@
 #include "KzQue_CheckStatus_1001b5d0.h"
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
 
-uint32_t KzQue_CheckStatus(unsigned char *self, uint32_t in_eax, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t KzQue_CheckStatus(unsigned char *self, uint32_t in_eax, uint32_t in_fswx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 double d1;
     double d10;
     double d2;
@@ -22,7 +21,7 @@ double d1;
     double loc_4_f;
     double x0;
     double x1;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     CTkInputCtrl_fn_10014cf0(in_eax, 0u, pnx_st, pnx_top, 0u);
     d1 = xi_fpop(pnx_st, pnx_top);
     if (xi_ld8(self + (8)) == 1u)

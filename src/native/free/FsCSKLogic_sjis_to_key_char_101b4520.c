@@ -8,7 +8,7 @@ uint32_t FsCSKLogic_sjis_to_key_char(uint32_t arg1)
 uint32_t eax;
     uint32_t t1;
 
-    t1 = FsSjisToAscii((uint16_t)arg1, 0u, 0u);
+    t1 = FsSjisToAscii((uint16_t)arg1, 0u, (uint16_t)arg1, 0u);
     if ((uint8_t)t1 != 0xa5u)
     {
         eax = t1;

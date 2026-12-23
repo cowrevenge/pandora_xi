@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void FFwTextLabelSubA_draw_string_with_shadow(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t arg3);
+void FFwTextLabelSubA_draw_string_with_shadow(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t pnx_sp0_src);

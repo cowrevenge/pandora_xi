@@ -4,13 +4,12 @@
 #include "KaListBox_GetXY_10221be0.h"
 #include "mojishadow_10129f00.h"
 
-void MenuPanelsSubC_OnDrawPrimitive_step_GetXY(uint32_t pnx_entry, unsigned char *self, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_esi)
+void MenuPanelsSubC_OnDrawPrimitive_step_GetXY(uint32_t pnx_entry, unsigned char *self, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[104];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 64;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x20u;
 uint32_t t1;
     uint32_t t2;
     uint32_t t3;
@@ -24,10 +23,10 @@ uint32_t t1;
     }
 E_1022de70:
     xi_st32(pnx_sp0 + (-12), (uint32_t)(in_esi));
-    xi_st32(pnx_sp0 + (-16), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))));
-    xi_st32(pnx_sp0 + (-20), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4))));
-    xi_st32(pnx_sp0 + (-36), xi_ld32(pnx_sp0 + (-12)));
-    (KaListBox_GetXY((unsigned char *)(uintptr_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(pnx_sp0 + (-4)), (uint32_t)(uintptr_t)(pnx_sp0 + (-8)), &pnx_callee_edx), 0u);
+    xi_st32(pnx_sp0 + (-16), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))));
+    xi_st32(pnx_sp0 + (-20), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-4))));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
+    (KaListBox_GetXY((unsigned char *)(uintptr_t)(uintptr_t)(self), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), (pnx_esp - 0xcu), &pnx_callee_edx), 0u);
 E_1022de87:
     xi_st32(pnx_sp0 + (-16), (uint32_t)(0x80808080u));
     xi_st32(pnx_sp0 + (-20), (uint32_t)(0u));
@@ -37,8 +36,8 @@ E_1022de87:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(t2));
     t3 = xi_ld32(pnx_sp0 + (-4)) + 0x3cu;
     xi_st32(pnx_sp0 + (-32), (uint32_t)(t3));
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    (mojishadow(t3, t2, t1, 0u, 0x80808080u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
+    (mojishadow(t3, t2, t1, 0u, 0x80808080u, (pnx_esp - 0x18u), &pnx_callee_ecx, &pnx_callee_edx), 0u);
 E_1022deae:
     *out_esi = xi_ld32(pnx_sp0 + (-12));
     return;

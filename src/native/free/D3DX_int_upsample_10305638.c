@@ -3,11 +3,10 @@
 #include "D3DX_int_upsample_10305638.h"
 #include "D3DX_jcopy_sample_rows_102f58f5.h"
 
-void D3DX_int_upsample(uint32_t pnx_entry, uint32_t arg3, uint32_t in_df, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0x10, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void D3DX_int_upsample(uint32_t pnx_entry, uint32_t arg3, uint32_t in_df, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0x10, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[108];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 68;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x24u;
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
@@ -138,9 +137,9 @@ E_103056e6:
             t16 = xi_ld32(XI_PTR(unsigned char *, esi) + (92));
             *out_eax = edi + 1u;
             *out_edx = edx;
-            xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-36)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x24u);
 
-            t17 = (D3DX_jcopy_sample_rows(ebx, edi, ebx, edi + 1u, eax - 1u, t16, 0u, 0u, ebx, edi, esi), 0u);
+            t17 = (D3DX_jcopy_sample_rows(ebx, edi, ebx, edi + 1u, eax - 1u, t16, 0u, ebx, edi, esi, (pnx_esp - 0x1cu)), 0u);
             t18 = (*out_edx);
             eax = t17;
             edx = t18;

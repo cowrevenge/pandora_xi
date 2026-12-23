@@ -3,11 +3,10 @@
 #include "XiInfo_write_sys_file_10253510.h"
 #include "TextInputFiles_FileMngSubmitPath3F4Kind3_101c4940.h"
 
-void XiInfo_write_sys_file(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void XiInfo_write_sys_file(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
@@ -48,10 +47,10 @@ uint32_t eax;
             *out_eax = eax;
             *out_ecx = t1;
             *out_edx = in_edx & 0xffffff00u;
-            xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-            t2 = pnx_gcall(0x10311bfbu, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t1), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
-            t3 = in_ecx;
-            t4 = machine_edx;
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+            t2 = pnx_gcall_at(pnx_esp, 0x10311bfbu, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t1), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
+            t3 = (*out_ecx);
+            t4 = (*out_edx);
             xi_st32(XI_PTR(unsigned char *, 0x10389d18u + arg1 * 0x14u), (uint32_t)(t2));
             if (t2 == 0u)
             {
@@ -122,9 +121,9 @@ L_1025359a: ;
                         t8 = xi_ld32(XI_PTR(unsigned char *, 0x10389d08u + arg1 * 0x14u));
                         *out_eax = t7;
                         *out_edx = t8;
-                        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
-                        t9 = (TextInputFiles_FileMngSubmitPath3F4Kind3(eax, ecx, edx), 0u);
-                        t10 = machine_edx;
+                        pnx_esp = pnx_sp0_src - 0x4u;
+                        t9 = (TextInputFiles_FileMngSubmitPath3F4Kind3(ecx, t8, t8, t7, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                        t10 = (*out_edx);
                         eax = t9;
                         edx = t10;
                     }

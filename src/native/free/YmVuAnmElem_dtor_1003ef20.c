@@ -7,7 +7,7 @@
 #include "YmTask_YmTask_forward_to_DynVB_ReturnBuffersToPool_10043e40.h"
 #include "YmTask_fn_10043f00_10043f00.h"
 
-void YmVuAnmElem_dtor(unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void YmVuAnmElem_dtor(unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_af = 0u;
     uint32_t pnx_callee_cf = 0u;
@@ -20,9 +20,8 @@ void YmVuAnmElem_dtor(unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uin
     uint32_t pnx_callee_pf = 0u;
     uint32_t pnx_callee_sf = 0u;
     uint32_t pnx_callee_zf = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t edx;
     uint32_t t1;
@@ -46,14 +45,14 @@ uint32_t eax;
     {
         eax = (in_eax & 0xffffff00u) | t1;
         *out_edx = in_edx;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        (YmTask_fn_10043f00((struct YmTask *)(uintptr_t)(uintptr_t)(self + 0x1ddu), eax, edx, in_esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+        (YmTask_fn_10043f00((struct YmTask *)(uintptr_t)(uintptr_t)(self + 0x1ddu), eax, edx, in_esi, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         t2 = (*out_ecx);
         t3 = (*out_edx);
         t4 = xi_ld32(self + (557));
         *out_eax = t4;
         *out_edx = t3;
-        t5 = (YmFreeMem_prefixed(XI_CAST(unsigned char *, t4), edx, t4), 0u);
+        t5 = (YmFreeMem_prefixed(XI_CAST(unsigned char *, t4), edx, (pnx_esp - 0x8u), t4), 0u);
         t6 = (*out_edx);
         xi_st8(self + (476), (uint8_t)(0u));
         eax = t5;
@@ -61,14 +60,14 @@ uint32_t eax;
     }
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t7 = (uint32_t)(uintptr_t)((YmTask_YmTask_forward_to_DynVB_ReturnBuffersToPool((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1ddu), eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    pnx_esp = pnx_sp0_src - 0x4u;
+    t7 = (uint32_t)(uintptr_t)((YmTask_YmTask_forward_to_DynVB_ReturnBuffersToPool((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1ddu), eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
     t8 = (*out_edx);
     *out_edx = t8;
-    t9 = (uint32_t)(uintptr_t)((CMoDisintegrateProgElem_ScalarDeletingDtor_shared_step((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x194u), eax, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t9 = (uint32_t)(uintptr_t)((CMoDisintegrateProgElem_ScalarDeletingDtor_shared_step((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x194u), eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u));
     t10 = (*out_edx);
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (0)));
+    pnx_esp = pnx_sp0_src - 0x4u;
     *out_edx = t10;
-    YmElem_dtor(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), in_ebp, in_ebx, in_edi, in_esi, in_pf, in_sf, in_zf, in_ebx, in_edi, in_esi, &pnx_callee_af, &pnx_callee_cf, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf); return;
+    YmElem_dtor(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), in_ebp, in_ebx, in_edi, in_esi, in_pf, in_sf, in_zf, in_ebx, in_edi, in_esi, pnx_esp, &pnx_callee_af, &pnx_callee_cf, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf); return;
     return;
 }

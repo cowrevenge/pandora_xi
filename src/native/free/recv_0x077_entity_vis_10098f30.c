@@ -3,11 +3,9 @@
 #include "recv_0x077_entity_vis_10098f30.h"
 #include "recv_0x077_entity_vis_inner_step_10087ae0.h"
 
-uint32_t recv_0x077_entity_vis(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t recv_0x077_entity_vis(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 (void)arg1;
     (void)arg2;
 
@@ -17,7 +15,7 @@ uint32_t recv_0x077_entity_vis(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint
     {
         eax += 8u;
 
-        /* Original state at the call: eax = param3 + 8, esp = (uint32_t)(uintptr_t)(pnx_sp0 + (0)), other regs unchanged. */
+        /* Original state at the call: eax = param3 + 8, esp = (uint32_t)(pnx_sp0_src + (uint32_t)(0)), other regs unchanged. */
         *out_eax = eax;
         (recv_0x077_entity_vis_inner_step(eax, 0u), 0u);
 

@@ -2,11 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "D3DX_inflate_fast_1030dcbd.h"
 
-uint32_t D3DX_inflate_fast(uint32_t pnx_entry, uint32_t arg4, uint32_t arg5, uint32_t arg3, uint32_t in_cf, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_esi, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0x18, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t D3DX_inflate_fast(uint32_t pnx_entry, uint32_t arg4, uint32_t arg5, uint32_t arg3, uint32_t in_cf, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_esi, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0x18, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[112];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 72;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 uint32_t cf;
     uint32_t eax;
     uint32_t ebx;
@@ -231,7 +229,7 @@ E_1030ddba:
 L_1030ddbd: ;
 E_1030ddbd:
     t15 = arg_0x4;
-    xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (4), (uint32_t)(t15 >> (xi_ld8(XI_PTR(unsigned char *, arg4 + (loc_1c & ebx) * 8u + 1u)) & 0x1fu)));
+    xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (4), (uint32_t)(t15 >> (xi_ld8(XI_PTR(unsigned char *, arg4 + (loc_1c & ebx) * 8u + 1u)) & 0x1fu)));
     eax = arg4 + (loc_1c & ebx) * 8u;
     edx = edx - xi_ld8(XI_PTR(unsigned char *, arg4 + (loc_1c & ebx) * 8u + 1u));
 L_1030ddfc: ;
@@ -402,7 +400,7 @@ E_1030dde0:
 L_1030de09: ;
 E_1030de09:
     t31 = arg_0x4;
-    xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (4), (uint32_t)(t31 | (uint32_t)xi_ld8(XI_PTR(unsigned char *, loc_c) + (0)) << (edx & 0x1fu)));
+    xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (4), (uint32_t)(t31 | (uint32_t)xi_ld8(XI_PTR(unsigned char *, loc_c) + (0)) << (edx & 0x1fu)));
     edx = edx + 8u;
     loc_c = loc_c + 1u;
     loc_8 = loc_8 - 1u;

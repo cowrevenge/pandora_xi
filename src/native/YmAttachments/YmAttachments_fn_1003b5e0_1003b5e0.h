@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void YmAttachments_fn_1003b5e0(struct YmAttachments *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx);
+void YmAttachments_fn_1003b5e0(struct YmAttachments *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx);

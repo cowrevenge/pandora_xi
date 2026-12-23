@@ -9,8 +9,10 @@ uint32_t KzObject_GetPos(unsigned char *self, uint32_t *src)
     uint32_t v2 = 0u;
 v0 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(src) + 0u))));
     xi_st32(self + (48), (uint32_t)(v0));
+
     v1 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(src) + 4u))));
     xi_st32(self + (52), (uint32_t)(v1));
+
     v2 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(src) + 8u))));
     xi_st32(self + (56), (uint32_t)(v2));
 

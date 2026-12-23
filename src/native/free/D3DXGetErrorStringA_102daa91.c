@@ -1,13 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102daa91.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "D3DXGetErrorStringA_102daa91.h"
-#include "free_snprintf_10313507_10313507.h"
 
-uint32_t D3DXGetErrorStringA(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edi, uint32_t in_esi)
+uint32_t D3DXGetErrorStringA(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t loc_10;
@@ -37,8 +35,8 @@ L_102dacd4: ;
             loc_c = eax;
             loc_10 = 0x10345dd8u;
 L_102dace2: ;
-            xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-            t1 = free_snprintf_10313507(arg2, arg3, loc_10, loc_c, in_edi, in_esi);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+            t1 = pnx_gcall_at(pnx_esp, 0x10313507u, 0x0u, 0u, 0u, 0u, 6u, (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(arg3), (uint32_t)(uintptr_t)(loc_10), (uint32_t)(uintptr_t)(loc_c), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
             if ((int32_t)t1 < 0)
             {
                 if (arg3 != 0u)

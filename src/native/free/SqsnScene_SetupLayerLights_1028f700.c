@@ -7,11 +7,10 @@
 #include "SqgxContext_StoreVec14_1026e3f0.h"
 #include "SqsnScene_SetupLayerLights_shared_step_10283320.h"
 
-void SqsnScene_SetupLayerLights(uint32_t pnx_entry, unsigned char *self, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void SqsnScene_SetupLayerLights(uint32_t pnx_entry, unsigned char *self, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[100];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 60;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x1cu;
 uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
@@ -144,30 +143,30 @@ E_1028f77f:
                     *out_eax = eax;
                     *out_ecx = ecx;
                     *out_edx = ebp == 0u;
-                    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-28)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
                     t1 = (SqgxContext_SetCurrentIndex(eax, ebp == 0u), 0u);
                     t2 = (*out_ecx);
                     t3 = (*out_edx);
                     *out_ecx = t2;
                     *out_edx = t3;
-                    xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-36)));
-                    (SqgxContext_StoreVec14(esi), 0u);
+                    pnx_esp = pnx_sp0_src - 0x24u;
+                    (SqgxContext_StoreVec14(esi, (pnx_esp - 0x8u)), 0u);
                     t4 = (*out_ecx);
                     t5 = (*out_edx);
                     t6 = xi_ld32(XI_PTR(unsigned char *, edi) + (4));
                     *out_eax = t6;
                     *out_edx = t5;
-                    xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-40)));
+                    pnx_esp = pnx_sp0_src - 0x28u;
                     t7 = (SqgxContext_SetTransposedMatrix(t6, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                     t8 = (*out_edx);
                     t9 = xi_ld32(XI_PTR(unsigned char *, esi) + (36));
                     *out_ecx = t9;
                     *out_edx = t8;
-                    xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-44)));
+                    pnx_esp = pnx_sp0_src - 0x2cu;
                     t10 = (SqgxContext_SetFloat72C(t9), 0u);
                     t11 = (*out_ecx);
                     t12 = (*out_edx);
-                    xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-48)));
+                    pnx_esp = pnx_sp0_src - 0x30u;
                     (SqsnScene_SetupLayerLights_shared_step(1u), 0u);
                 }
             }
@@ -229,30 +228,30 @@ E_1028f839:
                     *out_eax = eax;
                     *out_ecx = ecx;
                     *out_edx = ebp == 0u;
-                    xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-28)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
                     t15 = (SqgxContext_SetCurrentIndex(eax, ebp == 0u), 0u);
                     t16 = (*out_ecx);
                     t17 = (*out_edx);
                     *out_ecx = t16;
                     *out_edx = t17;
-                    xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-36)));
-                    (SqgxContext_StoreVec14(esi), 0u);
+                    pnx_esp = pnx_sp0_src - 0x24u;
+                    (SqgxContext_StoreVec14(esi, (pnx_esp - 0x8u)), 0u);
                     t18 = (*out_ecx);
                     t19 = (*out_edx);
                     t20 = xi_ld32(XI_PTR(unsigned char *, edi) + (4));
                     *out_eax = t20;
                     *out_edx = t19;
-                    xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-40)));
+                    pnx_esp = pnx_sp0_src - 0x28u;
                     t21 = (SqgxContext_SetTransposedMatrix(t20, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                     t22 = (*out_edx);
                     t23 = xi_ld32(XI_PTR(unsigned char *, esi) + (36));
                     *out_ecx = t23;
                     *out_edx = t22;
-                    xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-44)));
+                    pnx_esp = pnx_sp0_src - 0x2cu;
                     t24 = (SqgxContext_SetFloat72C(t23), 0u);
                     t25 = (*out_ecx);
                     t26 = (*out_edx);
-                    xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-48)));
+                    pnx_esp = pnx_sp0_src - 0x30u;
                     (SqsnScene_SetupLayerLights_shared_step(1u), 0u);
                 }
             }
@@ -284,13 +283,13 @@ E_1028f89c:
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-28)));
+    pnx_esp = pnx_sp0_src - 0x1cu;
     t29 = (SqgxContext_SetCurrentIndex(esi, 0u), 0u);
     t30 = (*out_ecx);
     t31 = (*out_edx);
     *out_ecx = t30;
     *out_edx = t31;
-    xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-36)));
+    pnx_esp = pnx_sp0_src - 0x24u;
     t32 = (SqsnScene_SetupLayerLights_shared_step(0u), 0u);
     t33 = (*out_ecx);
     t34 = (*out_edx);
@@ -313,13 +312,13 @@ E_1028f8b9:
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-28)));
+    pnx_esp = pnx_sp0_src - 0x1cu;
     t35 = (SqgxContext_SetCurrentIndex(edi, 1u), 0u);
     t36 = (*out_ecx);
     t37 = (*out_edx);
     *out_ecx = t36;
     *out_edx = t37;
-    xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-36)));
+    pnx_esp = pnx_sp0_src - 0x24u;
     t38 = (SqsnScene_SetupLayerLights_shared_step(0u), 0u);
     t39 = (*out_ecx);
     t40 = (*out_edx);

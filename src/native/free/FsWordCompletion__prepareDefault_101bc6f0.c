@@ -8,6 +8,7 @@ uint32_t FsWordCompletion__prepareDefault(unsigned char *self, uint32_t saved_ec
     uint32_t pnx_callee_edx = 0u;
     uint32_t callee_result = 0u;
 const uint32_t arg = 0x00010203u;
+
     callee_result = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(FsWordCompletion_find_category((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg, &pnx_callee_edx)));
     xi_st32(self + (8), (uint32_t)(callee_result));
 

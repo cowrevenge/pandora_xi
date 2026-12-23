@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void TAG_PACKET_6(uint32_t edx, uint32_t in_ebp, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw);
+void TAG_PACKET_6(uint32_t edx, uint32_t in_ebp, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw);

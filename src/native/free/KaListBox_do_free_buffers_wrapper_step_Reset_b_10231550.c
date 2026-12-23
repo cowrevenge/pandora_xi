@@ -6,8 +6,9 @@
 #include "KaMenuMagicSel_fn_10221900_10221900.h"
 #include "MenuPanels_Reset_10230410.h"
 
-void KaListBox_do_free_buffers_wrapper_step_Reset_b(uint32_t *param_1, uint32_t in_eax, uint32_t in_esi, uint32_t *out_edx)
+void KaListBox_do_free_buffers_wrapper_step_Reset_b(uint32_t *param_1, uint32_t in_eax, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -18,11 +19,11 @@ void KaListBox_do_free_buffers_wrapper_step_Reset_b(uint32_t *param_1, uint32_t 
     XI_GLOBAL(uint32_t, 0x10668edcu) = (uint32_t)(0x1e);
 ;
       (MenuPanels_Reset((in_esi + 112u)), 0u);
-      (KaListBox_free_buffers(XI_CAST(unsigned char *, in_esi), (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+      (KaListBox_free_buffers(XI_CAST(unsigned char *, in_esi), (*out_edx), (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       *(uint32_t *)((char *)(param_1) + 28u) = (uint32_t)(0x10231590u);
 ;
-      (KaMenuMagicSel_fn_10221900(0u, 0u, 1u, 1u, 0u, 0u, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
-      (KaListBox_SetListCnt(XI_CAST(unsigned char *, in_esi), 1u, 0u, 0u, (*out_edx), 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+      (KaMenuMagicSel_fn_10221900(0u, 0u, 1u, 1u, 0u, 0u, in_esi, (pnx_esp - 0x14u), &pnx_callee_ecx, &pnx_callee_edx), 0u);
+      (KaListBox_SetListCnt(XI_CAST(unsigned char *, in_esi), 1u, 0u, 0u, (*out_edx), in_esi, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       return;
 /* COW_LIFTED END */
 }

@@ -28,6 +28,7 @@ if ((*(uint32_t *)((char *)(countp) + 0u)) == 0u)
         xi_st32(XI_PTR(unsigned char *, dstp) + (0), (uint32_t)(new_dst));
 
         s += 1u;
+
     cnt = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(countp) + 0u)) - 1u));
         *(uint32_t *)((char *)(countp) + 0u) = (uint32_t)(cnt);
 ;

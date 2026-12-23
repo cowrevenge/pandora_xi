@@ -3,7 +3,7 @@
 #include "sqmoUtilEndianTag_1027d810.h"
 #include "sqmoUtilReadFromFile_1027d6e0.h"
 
-uint32_t sqmoUtilEndianTag(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_esi)
+uint32_t sqmoUtilEndianTag(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -11,9 +11,8 @@ uint32_t sqmoUtilEndianTag(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uin
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[104];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 64;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x20u;
 unsigned af;
     unsigned cf;
     uint32_t ecx;
@@ -36,12 +35,12 @@ E_1027d810:
     xi_st32(pnx_sp0 + (-16), (uint32_t)(in_edi));
     xi_st32(pnx_sp0 + (-20), (uint32_t)(4u));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(1u));
-    xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))));
+    xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))));
     xi_st32(pnx_sp0 + (-32), (uint32_t)(arg1));
-    xi_st32(pnx_sp0 + (-36), xi_ld32(pnx_sp0 + (-8)));
-    sqmoUtilReadFromFile(0u, arg1, (uint32_t)(uintptr_t)(pnx_sp0 + (-8)), 1u, 4u, in_ebp, in_ebx, edi, in_edx, esi, in_ebx, edi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+    sqmoUtilReadFromFile(0u, arg1, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), 1u, 4u, in_ebp, in_ebx, edi, in_edx, esi, in_ebx, edi, (pnx_esp - 0x1cu), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     xi_st8(pnx_sp0 + (-4), (uint8_t)(0u));
-    esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8));
+    esi = (uint32_t)(pnx_sp0_src + (uint32_t)(-8));
     edi = 0x103b467cu;
     ecx = 5u;
     cf = 0u;
@@ -59,7 +58,7 @@ E_1027d844:
     return (arg2 & 0xffffff00u) | (int32_t)xi_ld32(XI_PTR(unsigned char *, arg2) + (0)) > 0;
 L_1027d85f: ;
 E_1027d85f:
-    esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8));
+    esi = (uint32_t)(pnx_sp0_src + (uint32_t)(-8));
     edi = 0x103b4674u;
     ecx = 5u;
     cf = 0u;

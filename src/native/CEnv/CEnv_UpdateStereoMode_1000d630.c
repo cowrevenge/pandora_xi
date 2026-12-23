@@ -3,7 +3,7 @@
 #include "CEnv_UpdateStereoMode_1000d630.h"
 #include "CEnv_CEnv_IsStereoMode_1000d660.h"
 
-void CEnv_UpdateStereoMode(uint32_t param_1, uint32_t in_edx)
+void CEnv_UpdateStereoMode(uint32_t param_1, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a

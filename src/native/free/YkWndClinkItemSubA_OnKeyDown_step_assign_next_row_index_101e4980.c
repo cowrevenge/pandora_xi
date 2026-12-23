@@ -3,12 +3,11 @@
 #include "YkWndClinkItemSubA_OnKeyDown_step_assign_next_row_index_101e4980.h"
 #include "CTkMenuMng_fn_1015db80_1015db80.h"
 
-void YkWndClinkItemSubA_OnKeyDown_step_assign_next_row_index(uint32_t arg1)
+void YkWndClinkItemSubA_OnKeyDown_step_assign_next_row_index(uint32_t arg1, uint32_t pnx_sp0_src)
 {
     uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t t1;
     uint32_t t2;
@@ -29,7 +28,7 @@ L_101e499d: ;
     xi_st8(XI_PTR(unsigned char *, eax) + (120), (uint8_t)(1u));
 L_101e49b2: ;
     t2 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663520u))) + (8));
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     (CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 0x10621838u), t2, 0u, 0u, &pnx_callee_edx), 0u);
 L_101e49c6: ;
     return;

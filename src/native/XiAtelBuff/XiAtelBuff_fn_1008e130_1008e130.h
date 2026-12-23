@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void XiAtelBuff_fn_1008e130(uint32_t *param_1, uint32_t in_eax, uint32_t *out_eax);
+void XiAtelBuff_fn_1008e130(uint32_t *param_1, uint32_t *out_eax);

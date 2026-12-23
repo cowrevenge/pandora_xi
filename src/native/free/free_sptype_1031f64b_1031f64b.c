@@ -2,11 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_sptype_1031f64b_1031f64b.h"
 
-uint32_t free_sptype_1031f64b(uint32_t arg1, uint32_t arg2, uint32_t arg_0xa, uint32_t *out_edx)
+uint32_t free_sptype_1031f64b(uint32_t arg1, uint32_t arg2, uint32_t pnx_sp0_src, uint32_t arg_0xa, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 uint32_t ecx;
     uint32_t loc_8;
     if (arg2 != 0x7ff00000u) goto L_1031f662;

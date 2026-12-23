@@ -4,11 +4,10 @@
 #include "Allocator_Generic_10311bfb.h"
 #include "operator_delete_10311bf0.h"
 
-void YkWndMapMain_fn_101f92e0(struct YkWndMapMain *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
+void YkWndMapMain_fn_101f92e0(struct YkWndMapMain *self, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -36,7 +35,7 @@ uint32_t eax;
             eax = t1;
             *out_ecx = (uint32_t)(uintptr_t)(self);
             *out_edx = in_edx;
-            xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             operator_delete(eax, eax);
             t2 = (*out_ecx);
             t3 = (*out_edx);
@@ -49,8 +48,8 @@ uint32_t eax;
         {
             *out_ecx = ecx;
             *out_edx = edx;
-            xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-            t4 = Allocator_Generic(0x200u, eax, edx, (uint32_t *)(uintptr_t)(out_edx));
+            pnx_esp = pnx_sp0_src - 0x4u;
+            t4 = Allocator_Generic(0x200u, eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
             t5 = (*out_ecx);
             t6 = (*out_edx);
             self->field_0x6b4 = (uint32_t)(t4);
@@ -63,7 +62,7 @@ uint32_t eax;
             eax = (self->field_0x6bc);
             *out_ecx = ecx;
             *out_edx = edx;
-            xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+            pnx_esp = pnx_sp0_src - 0x4u;
             operator_delete(eax, eax);
             t7 = (*out_ecx);
             t8 = (*out_edx);
@@ -74,8 +73,8 @@ uint32_t eax;
         }
         if ((self->field_0x6bc) == 0u)
         {
-            xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-            t9 = Allocator_Generic(0x3200u, eax, edx, (uint32_t *)(uintptr_t)(out_edx));
+            pnx_esp = pnx_sp0_src - 0x4u;
+            t9 = Allocator_Generic(0x3200u, eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
             self->field_0x6bc = (uint32_t)(t9);
 ;
         }

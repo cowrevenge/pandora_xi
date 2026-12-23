@@ -4,12 +4,11 @@
 #include "bitset_test_offset_30_101939a0.h"
 #include "config_bit_test_10193960.h"
 
-uint32_t FsChatFilterConfigMenu__getIcon(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t *out_ecx)
+uint32_t FsChatFilterConfigMenu__getIcon(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t t1;
@@ -45,7 +44,7 @@ L_10198278: ;
         goto L_1019829f;
     }
     t1 = xi_ld32(self + (56));
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t2 = config_bit_test(2u, t1);
     return ((uint8_t)t2 != 0u) + 3u;
 L_1019829f: ;
@@ -53,7 +52,7 @@ L_1019829f: ;
     eax = (uint32_t)(int8_t)eax;
 L_101982dc: ;
     t5 = xi_ld32(self + (56));
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    pnx_esp = pnx_sp0_src - 0x8u;
     t6 = config_bit_test(eax, t5);
     if ((uint8_t)t6 == 0u) goto L_10198312;
     return 2u;
@@ -66,7 +65,7 @@ L_101982a8: ;
     }
     eax = (uint8_t)eax;
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x30u);
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    pnx_esp = pnx_sp0_src - 0x8u;
     t3 = (uint32_t)(uintptr_t)((bitset_test_offset_30(eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x30u), &pnx_callee_eax), 0u));
     t4 = (*out_ecx);
     if ((uint8_t)t3 == 0u)
@@ -79,7 +78,7 @@ L_101982d4: ;
     eax = (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, 0x10379a29u + arg1 * 4u));
     goto L_101982dc;
 L_101982f7: ;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    pnx_esp = pnx_sp0_src - 0x8u;
     t7 = (uint32_t)(uintptr_t)((bitset_test_offset_30(eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x30u), &pnx_callee_eax), 0u));
     if ((uint8_t)t7 == 0u) goto L_10198312;
     return 1u;

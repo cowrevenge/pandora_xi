@@ -3,7 +3,7 @@
 #include "atrac3_enc_select_format_102c9c50.h"
 #include "atrac3_enc_state_alloc_init_102ca3b0.h"
 
-uint32_t atrac3_enc_select_format(uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_esi)
+uint32_t atrac3_enc_select_format(uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -11,9 +11,8 @@ uint32_t atrac3_enc_select_format(uint32_t arg1, uint32_t in_ebp, uint32_t in_eb
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[128];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 88;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x38u;
 uint32_t eax;
     uint32_t ebx;
     uint32_t edi;
@@ -67,16 +66,16 @@ L_102c9c9c: ;
     xi_st32(pnx_sp0 + (-4), (uint32_t)(t5));
     t6 = xi_ld32(XI_PTR(unsigned char *, 0x10343810u + eax * 4u));
     xi_st32(pnx_sp0 + (-12), (uint32_t)(t6));
-    xi_st32(pnx_sp0 + (-40), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
-    xi_st32(pnx_sp0 + (-44), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))));
+    xi_st32(pnx_sp0 + (-40), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
+    xi_st32(pnx_sp0 + (-44), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))));
     xi_st32(pnx_sp0 + (-48), (uint32_t)(0xac44u));
     t7 = xi_ld32(XI_PTR(unsigned char *, 0x10343650u + eax * 4u));
     xi_st32(pnx_sp0 + (-52), (uint32_t)(t7));
     xi_st32(pnx_sp0 + (-56), (uint32_t)(2u));
     t8 = xi_ld32(XI_PTR(unsigned char *, 0x103437d0u + eax * 4u));
     xi_st32(pnx_sp0 + (-16), (uint32_t)(t8));
-    xi_st32(pnx_sp0 + (-60), xi_ld32(pnx_sp0 + (-32)));
-    t9 = atrac3_enc_state_alloc_init(0u, 2u, t7, 0xac44u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), edx, in_ebp, ebx, edi, esi, in_ebp, ebx, edi, esi, edx, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_esi);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x3cu);
+    t9 = atrac3_enc_state_alloc_init(0u, 2u, t7, 0xac44u, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), edx, in_ebp, ebx, edi, esi, in_ebp, ebx, edi, esi, (pnx_esp - 0x1cu), edx, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_esi);
     if (t9 != 0u)
     {
         ebx = 0u;

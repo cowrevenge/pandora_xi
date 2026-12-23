@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void LobbyThread_menu_ptcbgwin_step_SYS_getChrStatus(uint32_t ecx, uint32_t edi, uint32_t esi, uint32_t in_df, uint32_t saved_ebp, uint32_t saved_ebx, uint32_t saved_edi, uint32_t saved_esi, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_esi);
+void LobbyThread_menu_ptcbgwin_step_SYS_getChrStatus(uint32_t ecx, uint32_t edi, uint32_t esi, uint32_t in_df, uint32_t saved_ebp, uint32_t saved_ebx, uint32_t saved_edi, uint32_t saved_esi, uint32_t pnx_sp0_src, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_esi);

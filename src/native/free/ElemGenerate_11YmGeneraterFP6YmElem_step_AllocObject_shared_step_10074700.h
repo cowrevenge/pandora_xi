@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void ElemGenerate_11YmGeneraterFP6YmElem_step_AllocObject_shared_step(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx);
+void ElemGenerate_11YmGeneraterFP6YmElem_step_AllocObject_shared_step(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx);

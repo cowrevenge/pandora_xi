@@ -3,11 +3,10 @@
 #include "XiAtelMess_XiAtelMess_MesDecode_inner_step_b_100bda10.h"
 #include "MeritConfirmMenuSubA_OnKey_step_reset_thunk_b_shared_step_10161250.h"
 
-uint32_t XiAtelMess_XiAtelMess_MesDecode_inner_step_b(uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx)
+uint32_t XiAtelMess_XiAtelMess_MesDecode_inner_step_b(uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 const uint32_t obj = (XI_GLOBAL(uint32_t, 0x10578428u));
 
     if (obj == 0u)
@@ -36,6 +35,6 @@ const uint32_t obj = (XI_GLOBAL(uint32_t, 0x10578428u));
      * path uses ret 4, and the tail callee is treated as popping its own
      * stack argument.
      */
-    return MeritConfirmMenuSubA_OnKey_step_reset_thunk_b_shared_step(XI_CAST(unsigned char *, arg), 0u, 0u, 0u, 0u, arg);
+    return MeritConfirmMenuSubA_OnKey_step_reset_thunk_b_shared_step(XI_CAST(unsigned char *, arg), 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), arg);
     return 0u;
 }

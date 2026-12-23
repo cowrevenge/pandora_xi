@@ -3,11 +3,10 @@
 #include "SqVec_do_ToggleLayerState_102742e0.h"
 #include "Mdl_GetEntryTable_1026f510.h"
 
-void SqVec_do_ToggleLayerState(uint32_t pnx_entry, uint32_t in_edi, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x8, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void SqVec_do_ToggleLayerState(uint32_t pnx_entry, uint32_t in_edi, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[100];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 60;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x1cu;
 uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
@@ -45,8 +44,8 @@ E_102742e0:
     *out_edx = t1;
     t3 = xi_ld32(XI_PTR(unsigned char *, arg_0x8) + (32));
     t4 = xi_ld32(XI_PTR(unsigned char *, arg_0x8) + (20));
-    xi_st32(pnx_sp0 + (-32), xi_ld32(pnx_sp0 + (0)));
-    pnx_gcall(0x10273ea0u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(t2), (uint32_t)(uintptr_t)(t1), 1u, (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    pnx_gcall_at(pnx_esp, 0x10273ea0u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(t2), (uint32_t)(uintptr_t)(t1), 1u, (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
     t5 = (*out_ecx);
     t6 = (*out_edx);
     ecx = t5;
@@ -55,9 +54,9 @@ E_102742e0:
     edi = t4 * 0xd8u + t3;
 E_10274302:
     xi_st32(pnx_sp0 + (-24), (uint32_t)(0u));
-    xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (8))));
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
-    Mdl_GetEntryTable((uint32_t)(uintptr_t)(pnx_sp0 + (8)), 0u);
+    xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(8))));
+    pnx_esp = pnx_sp0_src - 0x14u;
+    Mdl_GetEntryTable((uint32_t)(pnx_sp0_src + (uint32_t)(8)), 0u);
 E_1027430e:
     t7 = xi_ld32(XI_PTR(unsigned char *, arg_0x8 + xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, edi) + (0)) * 0xcu + xi_ld32(XI_PTR(unsigned char *, esi) + (16)) + 4u)) * 0xc0u + 0xa4u));
     t8 = xi_ld32(XI_PTR(unsigned char *, edi) + (0));

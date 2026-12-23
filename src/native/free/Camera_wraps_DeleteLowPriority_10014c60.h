@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void Camera_wraps_DeleteLowPriority(uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx);
+void Camera_wraps_DeleteLowPriority(uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx);

@@ -3,11 +3,10 @@
 #include "atrac3_enc_reduce_bits_step_102d1200.h"
 #include "atrac3_enc_band_noise_level_102d12c0.h"
 
-uint32_t atrac3_enc_reduce_bits_step(uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uint32_t atrac3_enc_reduce_bits_step(uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 double d10;
     double d11;
     double d13;
@@ -31,8 +30,8 @@ double d10;
     t2 = arg_0xc;
     t3 = arg_0x8;
     t4 = arg_0x4;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    (atrac3_enc_band_noise_level(t4, t3, t2, t1, esi, 0u, t4, t3, t1, pnx_st, pnx_top, 0u), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    (atrac3_enc_band_noise_level(t4, t3, t2, t1, esi, 0u, (pnx_esp - 0x14u), t4, t3, t1, pnx_st, pnx_top, 0u), 0u);
     t5 = xi_ld32(XI_PTR(unsigned char *, t3) + (20)) * 0x2bu << 0x10u;
     t6 = xi_ld32(XI_PTR(unsigned char *, 0x10344e4cu + t2 * 0xcu + (t5 >> 0x17u) * 0xcu - xi_ld32(XI_PTR(unsigned char *, t3) + (20)) * 4u)) - (t5 & 0x7f800000u);
     t7 = xi_ld32(XI_PTR(unsigned char *, 0x10344e9cu + t2 * 4u));

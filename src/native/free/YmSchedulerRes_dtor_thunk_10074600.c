@@ -3,10 +3,11 @@
 #include "YmSchedulerRes_dtor_thunk_10074600.h"
 #include "YmSchedulerRes_dtor_10071c10.h"
 
-void YmSchedulerRes_dtor_thunk(unsigned char *self, uint32_t in_eax, uint32_t in_edx)
+void YmSchedulerRes_dtor_thunk(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
-YmSchedulerRes_dtor(XI_CAST(unsigned char *, in_edx), (uint32_t)(uintptr_t)(self - 0x30u), in_eax, in_edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx); return; return;
+YmSchedulerRes_dtor(XI_CAST(unsigned char *, in_edx), (uint32_t)(uintptr_t)(self - 0x30u), in_eax, in_edx, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx); return; return;
 }

@@ -4,11 +4,10 @@
 #include "CUnknown_NonDelegatingQueryInterface_10265a50.h"
 #include "GetInterface_10265b00.h"
 
-void CBaseVideoRenderer_NonDelegatingQueryInterface(uint32_t pnx_entry, uint32_t arg1, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void CBaseVideoRenderer_NonDelegatingQueryInterface(uint32_t pnx_entry, uint32_t arg1, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[80];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 40;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x8u;
 unsigned af;
     unsigned cf;
     uint32_t eax;
@@ -92,8 +91,8 @@ E_10260b68:
     if (arg1 == 0u) goto L_10260bb4;
 E_10260b70:
     *out_eax = arg1 + 0xe0u;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t2 = GetInterface(arg1 + 0xe0u, arg3);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+    t2 = GetInterface(arg1 + 0xe0u, arg3, (pnx_esp - 0xcu));
     t3 = (*out_edx);
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -153,8 +152,8 @@ E_10261168:
     if (arg1 == 0u) goto L_10261183;
 E_10261170:
     *out_eax = arg1 + 0xcu;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t10 = GetInterface(arg1 + 0xcu, arg3);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+    t10 = GetInterface(arg1 + 0xcu, arg3, (pnx_esp - 0xcu));
     t11 = (*out_edx);
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -165,8 +164,8 @@ E_1025e5e5:
     *out_eax = eax;
     *out_edx = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
     t20 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t21 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t20) + (36))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(arg3));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+    t21 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t20) + (36))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(arg3));
     t22 = (*out_edx);
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -189,8 +188,8 @@ E_10260b97:
     if (arg1 == 0u) goto L_10260bb4;
 E_10260b9f:
     *out_eax = arg1 + 0xe4u;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t4 = GetInterface(arg1 + 0xe4u, arg3);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+    t4 = GetInterface(arg1 + 0xe4u, arg3, (pnx_esp - 0xcu));
     t5 = (*out_edx);
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -199,8 +198,8 @@ E_10260b9f:
 L_10260bb4: ;
 E_10260bb4:
     *out_eax = 0u;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t6 = GetInterface(0u, arg3);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+    t6 = GetInterface(0u, arg3, (pnx_esp - 0xcu));
     t7 = (*out_edx);
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -213,8 +212,8 @@ E_10260bc6:
 L_10261183: ;
 E_10261183:
     *out_eax = 0u;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t18 = GetInterface(0u, arg3);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+    t18 = GetInterface(0u, arg3, (pnx_esp - 0xcu));
     t19 = (*out_edx);
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -237,8 +236,8 @@ E_102611a7:
     if (arg1 == 0u) goto L_10261183;
 E_102611af:
     *out_eax = arg1 + 0xcu;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t12 = GetInterface(arg1 + 0xcu, arg3);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+    t12 = GetInterface(arg1 + 0xcu, arg3, (pnx_esp - 0xcu));
     t13 = (*out_edx);
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -261,8 +260,8 @@ E_102611d4:
     if (arg1 == 0u) goto L_10261183;
 E_102611dc:
     *out_eax = arg1 + 0xcu;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t14 = GetInterface(arg1 + 0xcu, arg3);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+    t14 = GetInterface(arg1 + 0xcu, arg3, (pnx_esp - 0xcu));
     t15 = (*out_edx);
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -285,8 +284,8 @@ E_10261201:
     if (arg1 == 0u) goto L_10261183;
 E_1026120d:
     *out_eax = arg1 + 0x10u;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t16 = GetInterface(arg1 + 0x10u, arg3);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+    t16 = GetInterface(arg1 + 0x10u, arg3, (pnx_esp - 0xcu));
     t17 = (*out_edx);
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -295,9 +294,9 @@ E_1026120d:
 L_10261220: ;
 E_10261220:
     arg_0x8 = (uint32_t)(eax);
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (0)));
+    pnx_esp = pnx_sp0_src - 0x0u;
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = 0u;
-    CUnknown_NonDelegatingQueryInterface(arg_0x4, arg_0x8, arg_0xc, (uint32_t *)(uintptr_t)(out_eax)); return;
+    CUnknown_NonDelegatingQueryInterface(arg_0x4, arg_0x8, arg_0xc, pnx_esp, (uint32_t *)(uintptr_t)(out_eax)); return;
 }

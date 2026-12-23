@@ -3,9 +3,10 @@
 #include "XiFileManager_XiFileManager_forward_g_101c4a00.h"
 #include "XiFileImpl_XiFileImpl_wait_file_exists_101c1150.h"
 
-uint32_t XiFileManager_XiFileManager_forward_g(struct XiFileManager *self, uint32_t in_eax, uint32_t in_edx)
+uint32_t XiFileManager_XiFileManager_forward_g(struct XiFileManager *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_edx = 0u;
-return XiFileImpl_XiFileImpl_wait_file_exists(XI_CAST(struct XiFileImpl *, in_edx), (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)self->m_fileImpl)), 0u, 0u, 0u, &pnx_callee_edx);
+return XiFileImpl_XiFileImpl_wait_file_exists(XI_CAST(struct XiFileImpl *, in_edx), (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)self->m_fileImpl)), 0u, 0u, 0u, pnx_esp, &pnx_callee_edx);
     return 0u;
 }

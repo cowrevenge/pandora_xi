@@ -6,14 +6,13 @@
 #include "TargetMenu_wraps_IsEmpty_10150d60.h"
 #include "TkHelp_AdvanceTimer_1013a030.h"
 
-uint32_t TargetMenu_AdvanceHelpTimer(unsigned char *self, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t TargetMenu_AdvanceHelpTimer(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t edx;
     uint32_t t1;
@@ -35,8 +34,8 @@ uint32_t eax;
     }
     eax = (XI_GLOBAL(uint32_t, 0x1057847cu));
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = (TargetMenu_IsEvent(&pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t1 = (TargetMenu_IsEvent((pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t2 = (*out_edx);
     if ((uint8_t)t1 != 0u)
     {
@@ -50,7 +49,7 @@ uint32_t eax;
     return (eax & 0xffffff00u) | 1u;
 L_1013a099: ;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+    pnx_esp = pnx_sp0_src - 0x4u;
     t3 = (TargetMenu_AdvanceHelpTimer_call_helper_helper(&pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t4 = (*out_edx);
     if ((uint8_t)t3 == 0u)
@@ -61,7 +60,7 @@ L_1013a099: ;
     }
     edx = t4;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+    pnx_esp = pnx_sp0_src - 0x4u;
     t5 = (TargetMenu_wraps_IsEmpty(&pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t6 = (*out_edx);
     if ((uint8_t)t5 == 0u)
@@ -73,8 +72,8 @@ L_1013a099: ;
     eax = t5;
     return (eax & 0xffffff00u) | 1u;
 L_1013a0bb: ;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t7 = (uint32_t)(uintptr_t)(TkHelp_AdvanceTimer((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (*out_edx), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
+    pnx_esp = pnx_sp0_src - 0x4u;
+    t7 = (uint32_t)(uintptr_t)(TkHelp_AdvanceTimer((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (*out_edx), (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
     return (t7 & 0xffffff00u) | (uint8_t)t7 != 0u;
 L_1013a0c9: ;
     return eax & 0xffffff00u;

@@ -3,11 +3,10 @@
 #include "CTkMenuMng_fn_10126580_10126580.h"
 #include "CTkMenuMng_fn_10126410_10126410.h"
 
-void CTkMenuMng_fn_10126580(struct CTkMenuMng *self, uint32_t arg_0x4, uint32_t *out_edx)
+void CTkMenuMng_fn_10126580(struct CTkMenuMng *self, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t edx;
     uint32_t esi;
@@ -44,7 +43,7 @@ uint32_t eax;
     arg_0x4 = (uint32_t)(eax);
     self->field_0x10 = (uint32_t)(t1 - 1u);
 ;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_edx = edx;
     CTkMenuMng_fn_10126410(XI_CAST(struct CTkMenuMng *, edx), (uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_edx)); return;
     return;

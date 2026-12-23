@@ -2,11 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Sqgx_float_math_small_102a3570.h"
 
-uint32_t Sqgx_float_math_small(float arg_0x4, float arg_0x8)
+uint32_t Sqgx_float_math_small(uint32_t pnx_sp0_src, float arg_0x4, float arg_0x8)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 double d2;
     double d3;
     uint32_t t1;

@@ -6,11 +6,10 @@
 #include "MenuPanelsSubD_do_do_game_get_global_indirect_f_shared_step_102333f0.h"
 #include "MenuPanelsSubD_do_free_buffers_a_shared_step_10231f50.h"
 
-uint32_t MenuPanelsSubD_do_free_buffers_a_inner_step(uint32_t pnx_entry, unsigned char *self, uint32_t in_edi, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t MenuPanelsSubD_do_free_buffers_a_inner_step(uint32_t pnx_entry, unsigned char *self, uint32_t in_edi, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[104];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 64;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x20u;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
@@ -43,8 +42,8 @@ E_10231ec0:
     xi_st32(pnx_sp0 + (-4), (uint32_t)(uintptr_t)(self));
     xi_st32(pnx_sp0 + (-8), (uint32_t)(in_esi));
     xi_st32(pnx_sp0 + (-12), (uint32_t)(in_edi));
-    xi_st32(pnx_sp0 + (-16), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4))));
-    xi_st32(pnx_sp0 + (-20), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4))));
+    xi_st32(pnx_sp0 + (-16), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
+    xi_st32(pnx_sp0 + (-20), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-4))));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(0x100u));
     t1 = xi_ld32(self + (108));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(t1));
@@ -53,7 +52,7 @@ E_10231ec0:
     *out_eax = t1;
     *out_edx = t1 + xi_ld32(self + (108)) * 0x24u;
     t3 = xi_ld32(self + (108));
-    xi_st32(pnx_sp0 + (-36), xi_ld32(pnx_sp0 + (-28)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
     t4 = MenuPanelsSubC_do_game_get_global_indirect_a_shared_step(XI_CAST(unsigned char *, 0x10668380u + t1 * 4u + t3 * 0x90u), t2);
     t5 = (*out_ecx);
     t6 = (*out_edx);
@@ -63,8 +62,8 @@ E_10231ec0:
     edi = t2;
 E_10231eef:
     xi_st32(pnx_sp0 + (-32), (uint32_t)(eax));
-    xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-12)));
-    (MenuPanelsSubD_do_do_game_get_global_indirect_f_shared_step(eax, xi_ld32(pnx_sp0 + (-28)), 0x100u, (uint32_t)(uintptr_t)(pnx_sp0 + (-4)), (uint32_t)(uintptr_t)(pnx_sp0 + (4))), 0u);
+    pnx_esp = pnx_sp0_src - 0xcu;
+    (MenuPanelsSubD_do_do_game_get_global_indirect_f_shared_step(eax, xi_ld32(pnx_sp0 + (-28)), 0x100u, (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), (pnx_esp - 0x18u)), 0u);
 E_10231ef5:
     if ((xi_ld32(XI_PTR(unsigned char *, 0x1047fb48u + xi_ld32(pnx_sp0 + (-4)) * 4u)) & arg_0x4) != 0u) goto L_10231f11;
 E_10231f09:
@@ -77,7 +76,7 @@ E_10231f11:
     *out_eax = xi_ld32(self + (108)) * 0x25u;
     *out_edx = xi_ld32(self + (108)) * 9u;
     t7 = xi_ld32(self + (108));
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
+    pnx_esp = pnx_sp0_src - 0xcu;
     t8 = (MenuPanelsSubC_OnDrawPrimitive_forward_helper(eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t9 = (*out_edx);
     eax = t8;
@@ -92,8 +91,8 @@ L_10231f37: ;
 E_10231f37:
     xi_st32(pnx_sp0 + (-16), (uint32_t)(edi));
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t10 = (uint32_t)(uintptr_t)(MenuPanelsSubD_do_free_buffers_a_shared_step((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edi, eax, (uint32_t)(uintptr_t)(self), edx));
+    pnx_esp = pnx_sp0_src - 0xcu;
+    t10 = (uint32_t)(uintptr_t)(MenuPanelsSubD_do_free_buffers_a_shared_step((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edi, eax, (uint32_t)(uintptr_t)(self), edx, (pnx_esp - 0x8u)));
     eax = t10;
 E_10231f3f:
     *out_esi = xi_ld32(pnx_sp0 + (-8));

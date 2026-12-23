@@ -3,11 +3,10 @@
 #include "gcPMsgReplyFriendAcceptAndRequest4_wrapper_100f72f0.h"
 #include "gcPMsgReplyFriendAcceptAndRequest4_100f23e0.h"
 
-uint32_t gcPMsgReplyFriendAcceptAndRequest4_wrapper(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg8, uint32_t arg9, uint32_t arg3, uint32_t *out_edx)
+uint32_t gcPMsgReplyFriendAcceptAndRequest4_wrapper(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg8, uint32_t arg9, uint32_t arg3, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[112];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 72;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x28u;
 uint32_t ecx;
     uint32_t t1;
     uint32_t t2;
@@ -28,10 +27,10 @@ L_100f7300: ;
     xi_st32(pnx_sp0 + (-28), (uint32_t)(arg3));
     xi_st32(pnx_sp0 + (-32), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-36), (uint32_t)(0u));
-    xi_st32(pnx_sp0 + (-40), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4))));
-    *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4));
-    xi_st32(pnx_sp0 + (-44), xi_ld32(pnx_sp0 + (0)));
-    t1 = gcPMsgReplyFriendAcceptAndRequest4(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)), 0u, 0u, arg3, arg4, arg5, arg6, arg7, arg8, arg9);
+    xi_st32(pnx_sp0 + (-40), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
+    *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(4));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x2cu);
+    t1 = gcPMsgReplyFriendAcceptAndRequest4(XI_CAST(unsigned char *, ecx), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 0u, 0u, arg3, arg4, arg5, arg6, arg7, arg8, arg9, (pnx_esp - 0x2cu));
     t2 = (*out_edx);
     *out_edx = t2;
     return t1;

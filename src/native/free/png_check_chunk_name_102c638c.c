@@ -3,14 +3,13 @@
 #include "png_check_chunk_name_102c638c.h"
 #include "png_chunk_error_102bca45.h"
 
-void png_check_chunk_name(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi)
+void png_check_chunk_name(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     if (xi_ld8(XI_PTR(unsigned char *, arg2) + (0)) < 0x29u)
     {
@@ -52,8 +51,8 @@ L_102c63ca: ;
     if ((uint8_t)eax <= 0x5au) goto L_102c63ed;
     if ((uint8_t)eax >= 0x61u) goto L_102c63ed;
 L_102c63dd: ;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    (png_chunk_error(0u, XI_CAST(unsigned char *, arg1), 0x103c9484u, eax, in_ebp, in_ebx, in_edi, in_edx, in_esi, arg1, 0x103c9484u, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    (png_chunk_error(0u, XI_CAST(unsigned char *, arg1), 0x103c9484u, eax, in_ebp, in_ebx, in_edi, in_edx, in_esi, (pnx_esp - 0xcu), arg1, 0x103c9484u, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edx), 0u);
 L_102c63ed: ;
     return;
 }

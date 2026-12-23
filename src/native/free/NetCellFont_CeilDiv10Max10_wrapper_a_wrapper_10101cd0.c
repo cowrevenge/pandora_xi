@@ -9,7 +9,7 @@ uint32_t t1;
     uint32_t t2;
 
     *out_edx = arg2;
-    t1 = (NetCellFont_CeilDiv10Max10_wrapper_a(XI_CAST(unsigned char *, arg3), arg1, arg2, arg3, arg4), 0u);
+    t1 = (NetCellFont_CeilDiv10Max10_wrapper_a(XI_CAST(unsigned char *, arg3), arg1, arg2, arg3, arg4, arg1), 0u);
     t2 = (*out_edx);
     *out_edx = t2;
     return xi_ld8(XI_PTR(unsigned char *, 0x10364470u + (uint8_t)t1));

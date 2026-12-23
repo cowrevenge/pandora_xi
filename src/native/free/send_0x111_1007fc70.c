@@ -3,8 +3,9 @@
 #include "send_0x111_1007fc70.h"
 #include "gcZoneSendQueSearch_100fc3c0.h"
 
-void send_0x111(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void send_0x111(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -17,7 +18,7 @@ void send_0x111(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t
         *out_eax = (uint32_t)(0xffffffff); return;
       }
       xi_st32(XI_PTR(unsigned char *, iVar1) + (4), (uint32_t)(param_1));
-      pnx_gcall(0x100fc4d0u, 0x7u, (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 3u, (uint32_t)(uintptr_t)(iVar1), 8u, 0u);
+      pnx_gcall_at(pnx_esp, 0x100fc4d0u, 0x7u, (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 3u, (uint32_t)(uintptr_t)(iVar1), 8u, 0u);
       *out_eax = (uint32_t)(0); return;
 /* COW_LIFTED END */
 }

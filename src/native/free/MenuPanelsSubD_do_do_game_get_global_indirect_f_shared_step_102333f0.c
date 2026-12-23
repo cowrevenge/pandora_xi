@@ -3,11 +3,10 @@
 #include "MenuPanelsSubD_do_do_game_get_global_indirect_f_shared_step_102333f0.h"
 #include "MenuPanelsSubC_do_game_get_global_indirect_f_shared_step_10233500.h"
 
-void MenuPanelsSubD_do_do_game_get_global_indirect_f_shared_step(uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3)
+void MenuPanelsSubD_do_do_game_get_global_indirect_f_shared_step(uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t pnx_sp0_src)
 {
-    unsigned char pnx_frame[168];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 128;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x60u;
 uint32_t eax;
     uint32_t ecx;
 ;
@@ -44,7 +43,7 @@ uint32_t eax;
     xi_st16(pnx_sp0 + (-6), (uint16_t)(0x31u));
     eax = 0u;
 L_102334be: ;
-    if (arg1 == (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, eax * 8u + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-80))))) goto L_102334eb;
+    if (arg1 == (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, eax * 8u + (uint32_t)(pnx_sp0_src + (uint32_t)(-80))))) goto L_102334eb;
     if (eax + 1u < 0xau)
     {
         eax = eax + 1u;
@@ -58,11 +57,11 @@ L_102334d1: ;
     xi_st32(pnx_sp0 + (-88), (uint32_t)(arg4));
     xi_st32(pnx_sp0 + (-92), (uint32_t)(eax * (uint32_t)(uintptr_t)(arg3)));
     xi_st32(pnx_sp0 + (-96), (uint32_t)(ecx));
-    xi_st32(pnx_sp0 + (-100), xi_ld32(pnx_sp0 + (-80)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x64u);
     (MenuPanelsSubC_do_game_get_global_indirect_f_shared_step(ecx, eax * arg3, XI_CAST(uint32_t *, arg4), XI_CAST(uint32_t *, arg5)), 0u);
     return;
 L_102334eb: ;
-    ecx = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, eax * 8u + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-78))));
-    eax = xi_ld32(XI_PTR(unsigned char *, eax * 8u + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-76))));
+    ecx = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, eax * 8u + (uint32_t)(pnx_sp0_src + (uint32_t)(-78))));
+    eax = xi_ld32(XI_PTR(unsigned char *, eax * 8u + (uint32_t)(pnx_sp0_src + (uint32_t)(-76))));
     goto L_102334d1;
 }

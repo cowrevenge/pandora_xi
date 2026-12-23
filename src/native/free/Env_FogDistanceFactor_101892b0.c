@@ -3,11 +3,10 @@
 #include "Env_FogDistanceFactor_101892b0.h"
 #include "ZoneMap_GetFloatRef1CPlus0C_10187020.h"
 
-uint32_t Env_FogDistanceFactor(unsigned char *self, uint32_t in_edx, uint32_t in_fswx, uint32_t machine_edx, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t Env_FogDistanceFactor(unsigned char *self, uint32_t in_edx, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 double d3;
     double d4;
     double d5;
@@ -35,9 +34,9 @@ L_101892bf: ;
         x0 = (double)(XI_GLOBAL(float, 0x1032961cu));
         *out_eax = eax;
         *out_edx = in_edx;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t1 = (uint32_t)(uintptr_t)(ZoneMap_GetFloatRef1CPlus0C((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), pnx_st, pnx_top, 0u));
-        t2 = machine_edx;
+        t2 = (*out_edx);
         d3 = xi_fpop(pnx_st, pnx_top);
         if ((xi_fsw(d3, (double)(XI_GLOBAL(float, 0x103367d8u)), (*pnx_top), 1u, in_fswx) & 0x4100u) != 0u)
         {

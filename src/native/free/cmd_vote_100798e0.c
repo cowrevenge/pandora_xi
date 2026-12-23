@@ -3,13 +3,11 @@
 #include "cmd_vote_100798e0.h"
 #include "CKaTarget_GetTargetCharID_101597f0.h"
 #include "fn_103128b2_103128b2.h"
-#include "gcSwitchVote_100f8d30.h"
 
-uint32_t cmd_vote(uint32_t pnx_entry, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t cmd_vote(uint32_t pnx_entry, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[84];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 44;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0xcu;
 unsigned af;
     unsigned cf;
     uint32_t eax;
@@ -76,7 +74,7 @@ E_100798e0:
     {
         ecx = (XI_GLOBAL(uint32_t, 0x1057876cu));
 E_100798f1:
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
         CKaTarget_GetTargetCharID(XI_CAST(unsigned char *, ecx), (uint32_t *)(uintptr_t)(out_edx));
         t1 = (*out_ecx);
         t2 = (*out_edx);
@@ -102,8 +100,8 @@ E_1007990c:
     *out_eax = t3;
     *out_edx = edx;
     t4 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x103551e0u))) + (4));
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t5 = (fn_103128b2(t3), 0u);
+    pnx_esp = pnx_sp0_src - 0xcu;
+    t5 = (fn_103128b2(t3, (pnx_esp - 0x8u)), 0u);
     t6 = (*out_ecx);
     t7 = (*out_edx);
     if (t5 == 0u)
@@ -155,8 +153,8 @@ L_100799b0: ;
 E_100799b0:
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t14 = gcSwitchVote(XI_CAST(unsigned char *, ebx), esi, esi, in_df, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    pnx_esp = pnx_sp0_src - 0xcu;
+    t14 = pnx_gcall_at(pnx_esp, 0x100f8d30u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ebx), (uint32_t)(uintptr_t)(esi));
     t15 = (*out_edx);
     if ((uint8_t)t14 == 1u)
     {
@@ -177,8 +175,8 @@ E_10079961:
     *out_eax = (XI_GLOBAL(uint32_t, 0x103551e0u));
     *out_edx = edx;
     t9 = (XI_GLOBAL(uint32_t, 0x103551e0u));
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t10 = (fn_103128b2(t8), 0u);
+    pnx_esp = pnx_sp0_src - 0xcu;
+    t10 = (fn_103128b2(t8, (pnx_esp - 0x8u)), 0u);
     t11 = (*out_ecx);
     t12 = (*out_edx);
     if (t10 == 0u)

@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void menu_shape_sheets_destroy_all_wrapper(unsigned char *self, uint32_t in_edx, uint32_t *out_edx);
+void menu_shape_sheets_destroy_all_wrapper(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx);

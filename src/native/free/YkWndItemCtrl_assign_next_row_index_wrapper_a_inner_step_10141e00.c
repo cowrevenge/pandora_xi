@@ -3,12 +3,11 @@
 #include "YkWndItemCtrl_assign_next_row_index_wrapper_a_inner_step_10141e00.h"
 #include "menu_mp_fn_10141c20_10141c20.h"
 
-void YkWndItemCtrl_assign_next_row_index_wrapper_a_inner_step(unsigned char *self, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
+void YkWndItemCtrl_assign_next_row_index_wrapper_a_inner_step(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -22,7 +21,7 @@ uint32_t eax;
 L_10141e03: ;
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t1 = menu_mp_fn_10141c20(esi, eax, &pnx_callee_eax);
     t2 = (*out_ecx);
     t3 = (*out_edx);

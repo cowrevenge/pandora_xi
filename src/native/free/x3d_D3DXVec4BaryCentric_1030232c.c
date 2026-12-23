@@ -3,15 +3,13 @@
 #include "x3d_D3DXVec4BaryCentric_1030232c.h"
 #include "pnx_simd.h"
 
-void x3d_D3DXVec4BaryCentric(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t *out_edx)
+void x3d_D3DXVec4BaryCentric(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint64_t pnx_mm[8];
     PnxXmm pnx_xmm[8];
     memset(pnx_mm, 0, sizeof pnx_mm);
     memset(pnx_xmm, 0, sizeof pnx_xmm);
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 ;
     { /* movq mm0, qword ptr [edx] */ uint32_t A = arg3; pnx_mm[0] = pnx_ld64(A); }
     { /* movq mm1, qword ptr [edx + 8] */ uint32_t A = arg3 + 8u; pnx_mm[1] = pnx_ld64(A); }
@@ -19,8 +17,8 @@ void x3d_D3DXVec4BaryCentric(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32
     { /* movq mm3, qword ptr [ecx + 8] */ uint32_t A = arg4 + 8u; pnx_mm[3] = pnx_ld64(A); }
     { /* movq mm4, qword ptr [eax] */ uint32_t A = arg2; pnx_mm[4] = pnx_ld64(A); }
     { /* movq mm5, qword ptr [eax + 8] */ uint32_t A = arg2 + 8u; pnx_mm[5] = pnx_ld64(A); }
-    { /* movd mm6, dword ptr [esp + 0x14] */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (20)); pnx_mm[6] = (uint64_t)(uint32_t)xi_ld32(XI_PTR(unsigned char *, A) + (0)); }
-    { /* movd mm7, dword ptr [esp + 0x18] */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (24)); pnx_mm[7] = (uint64_t)(uint32_t)xi_ld32(XI_PTR(unsigned char *, A) + (0)); }
+    { /* movd mm6, dword ptr [esp + 0x14] */ uint32_t A = (uint32_t)(pnx_sp0_src + (uint32_t)(20)); pnx_mm[6] = (uint64_t)(uint32_t)xi_ld32(XI_PTR(unsigned char *, A) + (0)); }
+    { /* movd mm7, dword ptr [esp + 0x18] */ uint32_t A = (uint32_t)(pnx_sp0_src + (uint32_t)(24)); pnx_mm[7] = (uint64_t)(uint32_t)xi_ld32(XI_PTR(unsigned char *, A) + (0)); }
     { /* pfsub mm0, mm4 */ pnx_mm[0] = n3d_pfsub(pnx_mm[0], pnx_mm[4]); }
     { /* pfsub mm1, mm5 */ pnx_mm[1] = n3d_pfsub(pnx_mm[1], pnx_mm[5]); }
     { /* pfsub mm2, mm4 */ pnx_mm[2] = n3d_pfsub(pnx_mm[2], pnx_mm[4]); }

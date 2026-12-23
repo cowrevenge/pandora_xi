@@ -3,8 +3,9 @@
 #include "OnDeleteCasterSubD_vector_deleting_dtor_10063010.h"
 #include "free_dt__Q215YmSchedulerTask38LockCasterControl_2733ymschdecript_cppFv_100622c0_100622c0.h"
 
-uint32_t OnDeleteCasterSubD_vector_deleting_dtor(unsigned char *self, uint32_t flag, uint32_t eax, uint32_t ebp, uint32_t ecx, uint32_t edi, uint32_t edx, uint32_t in_ebx, uint32_t in_fswx, uint32_t saved_edx, uint32_t *out_edx)
+uint32_t OnDeleteCasterSubD_vector_deleting_dtor(unsigned char *self, uint32_t flag, uint32_t eax, uint32_t ebp, uint32_t ecx, uint32_t edi, uint32_t edx, uint32_t in_ebx, uint32_t in_fswx, uint32_t saved_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -81,7 +82,7 @@ esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) - 
             // We must preserve (*out_edx) across calls if the callee doesn't change it? 
             // Actually, cow_fastcall will handle register passing. We need to pass current (*out_edx) as the second reg arg.
             
-            (free_dt__Q215YmSchedulerTask38LockCasterControl_2733ymschdecript_cppFv_100622c0(0u, XI_CAST(unsigned char *, call_arg), in_ebx, edi, saved_edx, esi, in_fswx, edi, &pnx_callee_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            (free_dt__Q215YmSchedulerTask38LockCasterControl_2733ymschdecript_cppFv_100622c0(0u, XI_CAST(unsigned char *, call_arg), in_ebx, edi, saved_edx, esi, in_fswx, edi, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
             
             loop_count--;
             if (loop_count == 0) break;
@@ -143,7 +144,7 @@ esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) - 
         {
             current_esi -= 0x78u;
             
-            (free_dt__Q215YmSchedulerTask38LockCasterControl_2733ymschdecript_cppFv_100622c0(0u, XI_CAST(unsigned char *, current_esi), in_ebx, edi, saved_edx, esi, in_fswx, edi, &pnx_callee_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            (free_dt__Q215YmSchedulerTask38LockCasterControl_2733ymschdecript_cppFv_100622c0(0u, XI_CAST(unsigned char *, current_esi), in_ebx, edi, saved_edx, esi, in_fswx, edi, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
             
             count--;
         }
@@ -189,7 +190,7 @@ esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) - 
                                          // However, we need to ensure we don't lose track of our own state if needed.
                                          // The judge compares final eax and edx.
                                          
-            pnx_gcall(0x1002c8e0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(ebp));
+            pnx_gcall_at(pnx_esp, 0x1002c8e0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(ebp));
         }
         
         return ebp;
@@ -200,7 +201,7 @@ esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) - 
         // mov ecx, esi
         // call 0x100622c0
         
-        (free_dt__Q215YmSchedulerTask38LockCasterControl_2733ymschdecript_cppFv_100622c0(0u, XI_CAST(unsigned char *, esi), in_ebx, edi, saved_edx, esi, in_fswx, edi, &pnx_callee_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        (free_dt__Q215YmSchedulerTask38LockCasterControl_2733ymschdecript_cppFv_100622c0(0u, XI_CAST(unsigned char *, esi), in_ebx, edi, saved_edx, esi, in_fswx, edi, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         
         if ((bl & 1) != 0)
         {
@@ -208,7 +209,7 @@ esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) - 
             // call 0x10028710
             // add esp, 4
             
-            pnx_gcall(0x10028710u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
+            pnx_gcall_at(pnx_esp, 0x10028710u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
         }
         
         return esi;

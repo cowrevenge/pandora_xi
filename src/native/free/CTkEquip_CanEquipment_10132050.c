@@ -6,12 +6,11 @@
 #include "menu_level_fn_100fd350_100fd350.h"
 #include "player_get_sub_job_level_101cc5d0.h"
 
-uint32_t CTkEquip_CanEquipment(unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t CTkEquip_CanEquipment(unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
@@ -46,8 +45,8 @@ uint32_t eax;
         goto L_1013212e;
     }
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
-    t1 = XiActorHandle_GetActor(XI_CAST(unsigned char *, 0x1047d600u), edx, esi, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t1 = XiActorHandle_GetActor(XI_CAST(unsigned char *, 0x1047d600u), edx, esi, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 == 0u)
@@ -72,10 +71,10 @@ uint32_t eax;
     }
     eax = xi_ld32(XI_PTR(unsigned char *, eax) + (112));
     t4 = xi_ld8(XI_PTR(unsigned char *, eax) + (239));
-    xi_st8(XI_PTRP(unsigned char *, pnx_sp0) + (4), (uint8_t)((XI_GLOBAL(uint8_t, 0x10485640u))));
+    xi_st8(XI_PTR(unsigned char *, pnx_sp0_src) + (4), (uint8_t)((XI_GLOBAL(uint8_t, 0x10485640u))));
     t5 = (XI_GLOBAL(uint8_t, 0x10485640u));
-    xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t6 = player_get_sub_job_level(&pnx_callee_eax);
+    pnx_esp = pnx_sp0_src - 0x14u;
+    t6 = player_get_sub_job_level((pnx_esp - 0x4u), &pnx_callee_eax);
     if (xi_ld32(XI_PTR(unsigned char *, esi) + (5336)) == 0u)
     {
         eax = t6;
@@ -123,7 +122,7 @@ uint32_t eax;
         goto L_1013212e;
     }
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
+    pnx_esp = pnx_sp0_src - 0x14u;
     t7 = CTkEquip_CanEquipment_get_global_helper();
     t8 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, esi) + (5344)) == 0u)
@@ -141,7 +140,7 @@ uint32_t eax;
         goto L_1013212e;
     }
 L_10132111: ;
-    xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
+    pnx_esp = pnx_sp0_src - 0x14u;
     t9 = menu_level_fn_100fd350();
     return (t9 & 0xffffff00u) | (xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (5332))) + (0)) & t9) == 0u;
 L_1013212e: ;

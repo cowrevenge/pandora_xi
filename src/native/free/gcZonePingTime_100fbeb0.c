@@ -12,13 +12,12 @@
 #include "ntGameTimeGet_101039e0.h"
 #include "ntGameYearGet_10103a80.h"
 
-uint32_t gcZonePingTime(uint32_t pnx_entry, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t gcZonePingTime(uint32_t pnx_entry, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[92];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 52;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x14u;
 double d2;
     double d3;
     double d4;
@@ -172,9 +171,9 @@ E_100fbef0:
         *out_eax = eax;
         *out_ecx = ecx;
         *out_edx = in_edx;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
 
-        t5 = fn_10312031(0u, XI_CAST(unsigned char *, 0x104df930u), 0x1036243cu, ecx, eax, ebp, ecx, edx, esi, edx, esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t5 = fn_10312031(0u, XI_CAST(unsigned char *, 0x104df930u), 0x1036243cu, ecx, ebp, edx, esi, esi, (pnx_esp - 0x28u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t6 = (*out_ecx);
         t7 = (*out_edx);
         eax = t5;
@@ -195,9 +194,9 @@ E_100fbf36:
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-20)));
+    pnx_esp = pnx_sp0_src - 0x14u;
 
-    t8 = (ntGameTimeGet(eax, ecx, edx, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t8 = (ntGameTimeGet((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t9 = (*out_ecx);
     t10 = (*out_edx);
     eax = t8;
@@ -205,7 +204,7 @@ E_100fbf36:
     edx = t10;
 E_100fbf3e:
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
+    pnx_esp = pnx_sp0_src - 0x14u;
 
     t11 = KmItem_fn_100fc160();
     esi = eax;
@@ -246,9 +245,9 @@ E_100fbf78:
     t24 = xi_ld16(XI_PTR(unsigned char *, ecx) + (6));
     t25 = (t23 & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, ecx) + (16752));
     *out_eax = t25;
-    xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-64)));
+    pnx_esp = pnx_sp0_src - 0x40u;
 
-    t26 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329458u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t25));   /* ws2_32.dll!ntohs */
+    t26 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329458u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t25));   /* ws2_32.dll!ntohs */
     eax = t26;
     ebx = t13;
     edi = t14;
@@ -256,7 +255,7 @@ E_100fbfe2:
     t27 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (16748));
     *out_eax = (uint16_t)eax;
     t28 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
-    xi_st32(pnx_sp0 + (64), xi_ld32(pnx_sp0 + (-68)));
+    pnx_esp = pnx_sp0_src - 0x44u;
 
     t29 = (call_inet_ntoa(0u, t27), 0u);
     t30 = (*out_ecx);
@@ -268,7 +267,7 @@ E_100fbffa:
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (68), xi_ld32(pnx_sp0 + (-72)));
+    pnx_esp = pnx_sp0_src - 0x48u;
 
     t32 = ntGameHourGet(esi, (uint32_t *)(uintptr_t)(out_edx));
     t33 = (*out_ecx);
@@ -280,7 +279,7 @@ E_100fc004:
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (72), xi_ld32(pnx_sp0 + (-76)));
+    pnx_esp = pnx_sp0_src - 0x4cu;
 
     t35 = (ntGameDayWeekGet(esi, (uint32_t *)(uintptr_t)(out_eax)), 0u);
     t36 = (*out_ecx);
@@ -292,7 +291,7 @@ E_100fc00e:
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (76), xi_ld32(pnx_sp0 + (-80)));
+    pnx_esp = pnx_sp0_src - 0x50u;
 
     t38 = (ntGameDayGet(esi, (uint32_t *)(uintptr_t)(out_eax)), 0u);
     t39 = (*out_ecx);
@@ -304,7 +303,7 @@ E_100fc018:
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (80), xi_ld32(pnx_sp0 + (-84)));
+    pnx_esp = pnx_sp0_src - 0x54u;
 
     t41 = (ntGameMonthGet(esi, (uint32_t *)(uintptr_t)(out_eax)), 0u);
     t42 = (*out_ecx);
@@ -314,7 +313,7 @@ E_100fc018:
     edx = t43;
 E_100fc022:
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (84), xi_ld32(pnx_sp0 + (-88)));
+    pnx_esp = pnx_sp0_src - 0x58u;
 
     t44 = ntGameYearGet(XI_CAST(unsigned char *, esi), esi);
     eax = t44;
@@ -332,9 +331,9 @@ E_100fc02c:
     t55 = 0x104df930u + loc_4;
     *out_ebx = ebx;
     *out_edx = loc_4;
-    xi_st32(pnx_sp0 + (88), xi_ld32(pnx_sp0 + (-100)));
+    pnx_esp = pnx_sp0_src - 0x64u;
 
-    fn_10312031(0u, XI_CAST(unsigned char *, t55), 0x103623d0u, t54, eax, ebp, ecx, edx, esi, edx, esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    fn_10312031(0u, XI_CAST(unsigned char *, t55), 0x103623d0u, t54, ebp, edx, esi, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t56 = (*out_edx);
     edx = t56;
 E_100fc090:
@@ -349,7 +348,7 @@ E_100fc09e:
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (100), xi_ld32(pnx_sp0 + (-8)));
+    pnx_esp = pnx_sp0_src - 0x8u;
 
     t57 = net_get_ping_time();
     t58 = (*out_ecx);
@@ -361,7 +360,7 @@ E_100fc0a3:
     if (eax == 0u) goto L_100fc0ca;
 E_100fc0a7:
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    pnx_esp = pnx_sp0_src - 0x8u;
 
     t60 = (call_inet_ntoa(0u, eax), 0u);
     t61 = (*out_edx);
@@ -372,9 +371,9 @@ E_100fc0ad:
     t62 = 0x104df930u + esi;
     *out_ebx = in_ebx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
+    pnx_esp = pnx_sp0_src - 0x4u;
 
-    fn_10312031(0u, XI_CAST(unsigned char *, t62), 0x103623bcu, eax, eax, ebp, ecx, edx, esi, edx, esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    fn_10312031(0u, XI_CAST(unsigned char *, t62), 0x103623bcu, eax, ebp, edx, esi, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t63 = (*out_edx);
     edx = t63;
 E_100fc0bf:
@@ -389,9 +388,9 @@ E_100fc0ca:
     t64 = 0x104df930u + esi;
     *out_ebx = in_ebx;
     *out_edx = t64;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
+    pnx_esp = pnx_sp0_src - 0x8u;
 
-    fn_10312031(0u, XI_CAST(unsigned char *, t64), 0x103623a8u, 0x103623a8u, eax, ebp, ecx, edx, esi, edx, esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    fn_10312031(0u, XI_CAST(unsigned char *, t64), 0x103623a8u, 0x103623a8u, ebp, edx, esi, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t65 = (*out_edx);
     edx = t65;
 E_100fc0db:

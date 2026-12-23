@@ -3,13 +3,12 @@
 #include "MenuPanels_singleton_wrapper_step_GetDwordCell_10226390.h"
 #include "DmsgText_GetDwordCell_10257940.h"
 
-uint32_t MenuPanels_singleton_wrapper_step_GetDwordCell(unsigned char *self, uint32_t arg1)
+uint32_t MenuPanels_singleton_wrapper_step_GetDwordCell(unsigned char *self, uint32_t arg1, uint32_t pnx_sp0_src)
 {
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t cf;
     uint32_t eax;
     uint32_t edx;
@@ -50,12 +49,12 @@ L_102263b6: ;
     if (!cf && !zf) goto L_102263dd;
     goto L_102263b8;
 L_102263bf: ;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t3 = (uint32_t)(uintptr_t)(DmsgText_GetDwordCell((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, 1u, &pnx_callee_ecx, &pnx_callee_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t3 = (uint32_t)(uintptr_t)(DmsgText_GetDwordCell((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, 1u, (pnx_esp - 0xcu), &pnx_callee_ecx, &pnx_callee_edx));
     return t3;
 L_102263ce: ;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t2 = (uint32_t)(uintptr_t)(DmsgText_GetDwordCell((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, 1u, &pnx_callee_ecx, &pnx_callee_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t2 = (uint32_t)(uintptr_t)(DmsgText_GetDwordCell((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, 1u, (pnx_esp - 0xcu), &pnx_callee_ecx, &pnx_callee_edx));
     return t2;
 L_102263dd: ;
     return 0u;

@@ -4,16 +4,14 @@
 #include "SetChatFilterValue_10193bc0.h"
 #include "config_get_value_10193850.h"
 
-void FsConfig_FsConfig_apply_chat_filter_values(struct FsConfig *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+void FsConfig_FsConfig_apply_chat_filter_values(struct FsConfig *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
@@ -54,9 +52,9 @@ L_10196279: ;
     {
         esi = edi + (self->field_0x4);
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-        t1 = (config_get_value(0xabu, eax, in_ecx, machine_edx, &pnx_callee_eax), 0u);
-        t2 = machine_edx;
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+        t1 = (config_get_value(0xabu, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t2 = (*out_edx);
         xi_st32(XI_PTR(unsigned char *, esi) + (8), (uint32_t)(t1));
         eax = t1;
         edx = t2;
@@ -71,10 +69,10 @@ L_10196279: ;
         t4 = xi_ld32(XI_PTR(unsigned char *, esi) + (8));
         t5 = xi_ld32(XI_PTR(unsigned char *, esi) + (4));
         *out_eax = t5;
-        xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-        t6 = (SetChatFilterValue(0u, XI_CAST(unsigned char *, ecx), t5, t4, in_ebx, ecx, edi, t4, esi, t4, esi, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
-        t7 = in_ecx;
-        t8 = machine_edx;
+        pnx_esp = pnx_sp0_src - 0xcu;
+        t6 = (SetChatFilterValue(0u, XI_CAST(unsigned char *, ecx), t5, t4, in_ebx, edi, t4, esi, esi, (pnx_esp - 0xcu), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        t7 = (*out_ecx);
+        t8 = (*out_edx);
         eax = t6;
         ecx = t7;
         edx = t8;

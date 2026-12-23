@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void CMoProcessor_fn_1006fe70(struct CMoProcessor *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t edi, uint32_t esi, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t arg_0x8, uint32_t arg_0xc, float arg_0x18, float arg_0x1c, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx);
+void CMoProcessor_fn_1006fe70(struct CMoProcessor *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t edi, uint32_t esi, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t arg_0xc, float arg_0x18, float arg_0x1c, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx);

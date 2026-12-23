@@ -7,12 +7,11 @@
 #include "Mem_AllocDefault_1002c890.h"
 #include "YmResource_AddRef_10071e90.h"
 
-void KzMotionQueList_KzMotionQueList_insert_blend_queue(struct KzMotionQueList *self, uint32_t arg4, uint32_t arg5, uint32_t in_eax, uint32_t in_edx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x18, float arg_0x1c, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void KzMotionQueList_KzMotionQueList_insert_blend_queue(struct KzMotionQueList *self, uint32_t arg4, uint32_t arg5, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x18, float arg_0x1c, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 double d10;
     double d12;
     double d17;
@@ -50,12 +49,12 @@ double d10;
     {
         *out_eax = in_eax;
         *out_edx = in_edx;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         t1 = (KzMotionQueList_GetTail(XI_PTRP(uint32_t *, self), &pnx_callee_eax), 0u);
         t2 = (*out_ecx);
         t3 = (*out_edx);
         *out_edx = t3;
-        t4 = Mem_AllocDefault(0x80u, edx, edx, (uint32_t *)(uintptr_t)(out_edx));
+        t4 = Mem_AllocDefault(0x80u, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
         t5 = (*out_edx);
         if (t1 != 0u)
         {
@@ -77,7 +76,7 @@ double d10;
         {
             *out_eax = eax;
             *out_edx = edx;
-            xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
+            pnx_esp = pnx_sp0_src - 0x14u;
             t6 = (CYyMoveBlendQue_ctor(eax, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t7 = (*out_edx);
             eax = t6;
@@ -123,7 +122,7 @@ L_1001b033: ;
             if (xi_ld32(XI_PTR(unsigned char *, esi) + (0)) != 0u)
             {
                 edx = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
-                xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
+                pnx_esp = pnx_sp0_src - 0x14u;
                 (YmResource_AddRef(xi_ld32(XI_PTR(unsigned char *, edx) + (0)), eax, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, edx) + (0))), (*out_edx), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
                 eax = arg_0x8;
                 ecx = arg_0x4;
@@ -158,8 +157,8 @@ L_1001b033: ;
         if (edi != 0u)
         {
             t20 = arg_0x18;
-            xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-            (KzQue_Kill_f(XI_CAST(unsigned char *, edi), t20, 0u, t20, pnx_st, pnx_top, 0u), 0u);
+            pnx_esp = pnx_sp0_src - 0x14u;
+            (KzQue_Kill_f(XI_CAST(unsigned char *, edi), t20, 0u, (pnx_esp - 0x8u), t20, pnx_st, pnx_top, 0u), 0u);
         }
     }
 L_1001b0a2: ;
@@ -168,7 +167,7 @@ L_1001afae: ;
     if (eax == 0u) goto L_1001b0a2;
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
+    pnx_esp = pnx_sp0_src - 0x14u;
     t8 = (CYyMoveBlendQue_ctor(eax, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t9 = (*out_edx);
     if (t8 == 0u) goto L_1001b0a2;

@@ -2,11 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "RecvGroupAttr_shared_step_100e9a70.h"
 
-uint32_t RecvGroupAttr_shared_step(uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi)
+uint32_t RecvGroupAttr_shared_step(uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src)
 {
-    unsigned char pnx_frame[196];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 156;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
@@ -79,12 +77,12 @@ L_100e9af1: ;
     edx = 0u;
 L_100e9b2c: ;
     t1 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
-    edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-100));
+    edi = (uint32_t)(pnx_sp0_src + (uint32_t)(-100));
     eax = 0u;
     ecx = 0x19u;
     while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)((uint32_t)eax)); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
-    eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-100));
-    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-80));
+    eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-100));
+    ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-80));
     ebp = edx * 0x64u + t1 + 0x9534u;
     esi = 0u;
 L_100e9b56: ;
@@ -103,7 +101,7 @@ L_100e9b82: ;
         esi = esi + 1u;
         goto L_100e9b56;
     }
-    esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-100));
+    esi = (uint32_t)(pnx_sp0_src + (uint32_t)(-100));
     edi = ebp;
     ecx = 0x19u;
     while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }

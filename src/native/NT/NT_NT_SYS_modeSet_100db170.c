@@ -4,13 +4,11 @@
 #include "NT_NT_SYS_modeSet_100db170.h"
 #include "POLSTAT_Reset_100f78c0.h"
 
-uint32_t NT_NT_SYS_modeSet(struct NT *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t NT_NT_SYS_modeSet(struct NT *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -238,9 +236,9 @@ L_100db433: ;
     else
     {
         *out_edx = in_edx;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        POLSTAT_Reset(0u, eax, &pnx_callee_eax);
-        t2 = machine_edx;
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+        POLSTAT_Reset(0u, (pnx_esp - 0x4u), &pnx_callee_eax);
+        t2 = (*out_edx);
         edx = t2;
     }
     if ((self->field_0x88) == 0xau) goto L_100db465;
@@ -331,8 +329,8 @@ L_100db53c: ;
 L_100db562: ;
     self->field_0x94 = (uint32_t)(0xc9u);
 ;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    NT_NT_SYS_modeSet(XI_PTRP(struct NT *, self), 0xc9u, 0u, edx, edx, &pnx_callee_edx);
+    pnx_esp = pnx_sp0_src - 0x8u;
+    NT_NT_SYS_modeSet(XI_PTRP(struct NT *, self), 0xc9u, 0u, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx));
     return 1u;
     return eax;
 }

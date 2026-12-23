@@ -5,12 +5,11 @@
 #include "CTkMenuMng_CTkMenuMng_IsNoWindow_1015dce0.h"
 #include "TargetMenu_GetByteAE_10160c80.h"
 
-uint32_t FsPs2TextInput_textInputUsable(uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t FsPs2TextInput_textInputUsable(uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -21,7 +20,7 @@ uint32_t eax;
     uint32_t t5;
     uint32_t t6;
     uint32_t t7;
-    t1 = CTkMenuMng_CTkMenuMng_IsNoWindow(eax, 0x10621838u, 0x10621838u, in_edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t1 = CTkMenuMng_CTkMenuMng_IsNoWindow(eax, 0x10621838u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_edx);
     if ((uint8_t)t1 != 0u)
     {
@@ -31,7 +30,7 @@ uint32_t eax;
     eax = t1;
     edx = t2;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t3 = (TargetMenu_GetByteAE(XI_CAST(uint32_t *, 0x10621838u), &pnx_callee_eax), 0u);
     t4 = (*out_ecx);
     t5 = (*out_edx);
@@ -44,7 +43,7 @@ uint32_t eax;
     edx = t5;
     if (xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x10456a28u)) + (0)) != 0x60u) goto L_101b008f;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t6 = CTkInputCtrl_fn_10087010();
     t7 = (*out_edx);
     if ((uint8_t)t6 != 0u)

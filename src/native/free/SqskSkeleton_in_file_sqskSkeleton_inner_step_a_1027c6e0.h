@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t SqskSkeleton_in_file_sqskSkeleton_inner_step_a(uint32_t arg1, uint32_t *out_ecx, uint32_t *out_edx);
+uint32_t SqskSkeleton_in_file_sqskSkeleton_inner_step_a(uint32_t arg1, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx);

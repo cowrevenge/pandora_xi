@@ -3,12 +3,11 @@
 #include "registry_create_ffxi_key_wrapper_wrapper_inner_step_10017590.h"
 #include "Shader_do__snprintf_a_shared_step_10018f80.h"
 
-uint32_t registry_create_ffxi_key_wrapper_wrapper_inner_step(unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_edi, uint32_t *out_edx)
+uint32_t registry_create_ffxi_key_wrapper_wrapper_inner_step(unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edi, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[92];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 52;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x14u;
 uint32_t eax;
     uint32_t edi;
     uint32_t edx;
@@ -41,10 +40,10 @@ uint32_t eax;
 L_100175ab: ;
             t1 = xi_ld32(XI_PTR(unsigned char *, esi) + (4));
             xi_st32(pnx_sp0 + (-16), (uint32_t)(t1));
-            xi_st32(pnx_sp0 + (-20), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4))));
+            xi_st32(pnx_sp0 + (-20), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-4))));
             *out_edx = edx;
-            xi_st32(pnx_sp0 + (-24), xi_ld32(pnx_sp0 + (-12)));
-    t2 = (uint32_t)(uintptr_t)(Shader_do__snprintf_a_shared_step((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xcu), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)), t1, &pnx_callee_eax));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x18u);
+    t2 = (uint32_t)(uintptr_t)(Shader_do__snprintf_a_shared_step((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xcu), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), t1, (pnx_esp - 0xcu), &pnx_callee_eax));
             t3 = (*out_edx);
             if ((uint8_t)t2 != 1u)
             {

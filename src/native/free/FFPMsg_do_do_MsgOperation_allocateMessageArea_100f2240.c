@@ -3,12 +3,11 @@
 #include "FFPMsg_do_do_MsgOperation_allocateMessageArea_100f2240.h"
 #include "FFMsg_do_MsgOperation_allocateMessageArea_100f3530.h"
 
-uint32_t FFPMsg_do_do_MsgOperation_allocateMessageArea(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg8, uint32_t arg1, uint32_t arg2, uint32_t arg3)
+uint32_t FFPMsg_do_do_MsgOperation_allocateMessageArea(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg8, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t pnx_sp0_src)
 {
     uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t ecx;
     uint32_t t1;
     uint32_t t2;
@@ -25,8 +24,8 @@ L_100f2251: ;
         xi_st16(self + (8), (uint16_t)(1u));
     }
     t1 = (arg1 & 0xffff0000u) | xi_ld16(self + (8));
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t2 = (uint32_t)(uintptr_t)(FFMsg_do_MsgOperation_allocateMessageArea(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)(self), t1, arg1, arg2, arg3, arg4, arg5, arg6, arg7, arg8, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t2 = (uint32_t)(uintptr_t)(FFMsg_do_MsgOperation_allocateMessageArea(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)(self), t1, arg1, arg2, arg3, arg4, arg5, arg6, arg7, arg8, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x2cu), &pnx_callee_edx));
     return t2;
     return 0u;
 }

@@ -4,28 +4,27 @@
 #include "pnx_simd.h"
 #include "x3d_D3DXPlaneNormalize_10302728.h"
 
-void x3d_D3DXMatrixReflect(uint32_t arg1, uint32_t arg2, uint32_t eax, uint32_t in_ebp, uint32_t in_edx, uint32_t *out_edx)
+void x3d_D3DXMatrixReflect(uint32_t arg1, uint32_t arg2, uint32_t eax, uint32_t in_ebp, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint64_t pnx_mm[8];
     PnxXmm pnx_xmm[8];
     memset(pnx_mm, 0, sizeof pnx_mm);
     memset(pnx_xmm, 0, sizeof pnx_xmm);
-    unsigned char pnx_frame[104];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 64;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x20u;
 uint32_t t1;
     const unsigned char *sp1 = pnx_sp0 + (-24);
 ;
     { /* femms  */  }
     xi_st32(pnx_sp0 + (-4), (uint32_t)(in_ebp));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(arg2));
-    xi_st32(pnx_sp0 + (-32), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24))));
+    xi_st32(pnx_sp0 + (-32), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-24))));
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (-40), xi_ld32(pnx_sp0 + (-24)));
-    (x3d_D3DXPlaneNormalize((uint32_t)(uintptr_t)(pnx_sp0 + (-24)), arg2, 0u, 0u), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x28u);
+    (x3d_D3DXPlaneNormalize((uint32_t)(pnx_sp0_src + (uint32_t)(-24)), arg2, 0u, (*out_edx)), 0u);
     t1 = (*out_edx);
-    { /* movq mm0, qword ptr [esp] */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (-24)); pnx_mm[0] = pnx_ld64(A); }
-    { /* movq mm1, qword ptr [esp + 8] */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (-16)); pnx_mm[1] = pnx_ld64(A); }
+    { /* movq mm0, qword ptr [esp] */ uint32_t A = (uint32_t)(pnx_sp0_src + (uint32_t)(-24)); pnx_mm[0] = pnx_ld64(A); }
+    { /* movq mm1, qword ptr [esp + 8] */ uint32_t A = (uint32_t)(pnx_sp0_src + (uint32_t)(-16)); pnx_mm[1] = pnx_ld64(A); }
     { /* movq mm2, mm0 */ pnx_mm[2] = pnx_mm[0]; }
     { /* movq mm3, mm1 */ pnx_mm[3] = pnx_mm[1]; }
     { /* pfmul mm0, qword ptr [0x10348558] */ uint32_t A = 0x10348558u; pnx_mm[0] = n3d_pfmul(pnx_mm[0], pnx_ld64(A)); }

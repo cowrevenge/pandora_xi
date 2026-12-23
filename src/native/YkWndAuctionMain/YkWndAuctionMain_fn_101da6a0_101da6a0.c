@@ -7,11 +7,10 @@
 #include "YkWndAuctionMarket_init_query_1020a730.h"
 #include "YkWndAuctionMarket_set_query_inner_step_101d7780.h"
 
-void YkWndAuctionMain_fn_101da6a0(uint32_t arg1, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void YkWndAuctionMain_fn_101da6a0(uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t t1;
     uint32_t t10;
@@ -30,7 +29,7 @@ uint32_t eax;
         eax = (XI_GLOBAL(uint32_t, 0x104dfd98u));
         *out_edx = in_edx;
         t1 = (XI_GLOBAL(uint32_t, 0x10663428u));
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         (YkWndAuctionMarket_init_query(eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t2 = (*out_edx);
         t3 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (246608));
@@ -43,16 +42,16 @@ uint32_t eax;
         t7 = (*out_edx);
         *out_ecx = t6;
         *out_edx = t7;
-        xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
+        pnx_esp = pnx_sp0_src - 0x8u;
         t8 = (FFWCaSetAuctionMarket(XI_CAST(uint32_t *, t1 + 0x7ecu), t5), 0u);
         t9 = (*out_ecx);
         t10 = (*out_edx);
         *out_edx = t10;
-        xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-20)));
+        pnx_esp = pnx_sp0_src - 0xcu;
         t11 = (FFWCaSetAuctionCategory(XI_CAST(uint32_t *, t1 + 0x7ecu), arg1), 0u);
         t12 = (*out_edx);
-        xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-8)));
-        (YkWndAuctionMarket_set_query_inner_step(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663448u))), arg1, t1 + 0x7ecu, 0u, arg1), 0u);
+        pnx_esp = pnx_sp0_src - 0x14u;
+        (YkWndAuctionMarket_set_query_inner_step(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663448u))), arg1, t1 + 0x7ecu, 0u, (pnx_esp - 0xcu), arg1), 0u);
         xi_st16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663428u))) + (2248), (uint16_t)((uint16_t)arg1));
     }
     return;

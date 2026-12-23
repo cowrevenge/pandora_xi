@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void d3d_state_cache_get_transform_wrapper_wrapper(unsigned char *self);
+void d3d_state_cache_get_transform_wrapper_wrapper(unsigned char *self, uint32_t pnx_sp0_src);

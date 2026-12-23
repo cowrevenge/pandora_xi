@@ -7,11 +7,10 @@
 #include "word_filter_list_filenames_step_forward_o_shared_step_e_101be1e0.h"
 #include "word_filter_list_filenames_step_forward_o_shared_step_f_101be1c0.h"
 
-uint32_t TextInputFiles_do_word_filter_list_filenames_step_forward_o_shared_step_f(uint32_t pnx_entry, unsigned char *self, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t TextInputFiles_do_word_filter_list_filenames_step_forward_o_shared_step_f(uint32_t pnx_entry, unsigned char *self, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[108];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 68;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x24u;
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
@@ -196,7 +195,7 @@ E_101bd5a0:
     *out_eax = eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-36)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x24u);
     t3 = word_filter_list_filenames_step_forward_o_shared_step_f(eax, t2, eax, eax);
     t4 = (*out_ecx);
     t5 = (*out_edx);
@@ -280,7 +279,7 @@ E_101bd5f1:
     *out_eax = t7;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = t6;
-    xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x24u);
     t8 = word_filter_list_filenames_step_forward_o_shared_step_e(t7, t6, eax);
     t9 = (*out_ecx);
     t10 = (*out_edx);
@@ -327,7 +326,7 @@ E_101bd640:
     *out_eax = eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = t12;
-    xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x24u);
     t13 = word_filter_list_filenames_step_forward_o_shared_step_c(t12, t11, 0u);
     t14 = (*out_ecx);
     t15 = (*out_edx);
@@ -351,7 +350,7 @@ E_101bd65e:
     *out_eax = t16;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x24u);
     t18 = word_filter_list_filenames_step_forward_o_shared_step_d(t17, t16, t16);
     t19 = (*out_ecx);
     t20 = (*out_edx);
@@ -402,7 +401,7 @@ E_101bd6bf:
     *out_eax = eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = t22;
-    xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x24u);
     t23 = word_filter_list_filenames_step_forward_o_shared_step_d(t22, t21, t21);
     t24 = (*out_ecx);
     t25 = (*out_edx);
@@ -422,7 +421,7 @@ E_101bd6d9:
     *out_eax = t26;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x24u);
     t28 = word_filter_list_filenames_step_forward_o_shared_step_d(t27, t26, t26);
     t29 = (*out_ecx);
     t30 = (*out_edx);
@@ -457,7 +456,7 @@ E_101bd710:
     *out_eax = eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = t32;
-    xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x24u);
     t33 = word_filter_list_filenames_step_forward_o_shared_step_b(t32, t31, t31);
     t34 = (*out_ecx);
     t35 = (*out_edx);
@@ -519,7 +518,7 @@ E_101bd77d:
             *out_eax = eax;
             *out_ecx = (uint32_t)(uintptr_t)(self);
             *out_edx = t37;
-            xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
+        pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x24u);
             t38 = word_filter_list_filenames_step_forward_o_shared_step_f(t37, t36, eax, eax);
             t39 = (*out_ecx);
             t40 = (*out_edx);
@@ -553,7 +552,7 @@ E_101bd79f:
     *out_eax = t41;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x24u);
     t43 = word_filter_list_filenames_step_forward_o_shared_step_e(t42, t41, eax);
     t44 = (*out_ecx);
     t45 = (*out_edx);

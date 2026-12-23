@@ -10,11 +10,10 @@
 #include "AbilitySortMenuSubF_wraps_DestroyDrawMenu_P15CTkMenuCtrlDatac_b_101442d0.h"
 #include "AbilitySortMenuSubF_wraps_SetCursol_10144370.h"
 
-void AbilitySortMenuSubF_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void AbilitySortMenuSubF_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[76];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 36;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
 uint32_t eax;
     uint32_t edx;
     uint32_t t1;
@@ -109,7 +108,7 @@ L_101441a9: ;
 E_101441a9:
     *out_eax = (uint32_t)(int16_t)arg1 - 1u;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t37 = (uint32_t)(uintptr_t)(AbilitySortMenuSubF_OnKeyDown_read_members_helper((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self))));
     t38 = (*out_edx);
     if ((uint8_t)t37 == 0u)
@@ -122,7 +121,7 @@ E_101441a9:
     edx = t38;
 E_101441b8:
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t39 = (uint32_t)(uintptr_t)((AbilitySortMenuSubF_OnKeyDown_inner_step_a((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 1u), 0u));
     t40 = (*out_edx);
     *out_esi = in_esi;
@@ -132,7 +131,7 @@ L_101441c5: ;
 E_101441c5:
     *out_eax = (uint32_t)(int16_t)arg1 - 1u;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t33 = (uint32_t)(uintptr_t)(AbilitySortMenuSubF_OnKeyDown_read_members_helper((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self))));
     t34 = (*out_edx);
     if ((uint8_t)t33 == 0u)
@@ -145,7 +144,7 @@ E_101441c5:
     edx = t34;
 E_101441d4:
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t35 = (uint32_t)(uintptr_t)((AbilitySortMenuSubF_OnKeyDown_inner_step((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 1u), 0u));
     t36 = (*out_edx);
     *out_esi = in_esi;
@@ -155,7 +154,7 @@ L_101441e1: ;
 E_101441e1:
     *out_eax = (uint32_t)(int16_t)arg1 - 1u;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t29 = (uint32_t)(uintptr_t)(AbilitySortMenuSubF_OnKeyDown_read_members_helper((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self))));
     t30 = (*out_edx);
     if ((uint8_t)t29 == 0u)
@@ -168,7 +167,7 @@ E_101441e1:
     edx = t30;
 E_101441f0:
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t31 = (uint32_t)(uintptr_t)((AbilitySortMenuSubF_OnKeyDown_inner_step((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0xau), 0u));
     t32 = (*out_edx);
     *out_esi = in_esi;
@@ -178,7 +177,7 @@ L_101441fd: ;
 E_101441fd:
     *out_eax = (uint32_t)(int16_t)arg1 - 1u;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t25 = (uint32_t)(uintptr_t)(AbilitySortMenuSubF_OnKeyDown_read_members_helper((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self))));
     t26 = (*out_edx);
     if ((uint8_t)t25 == 0u)
@@ -191,7 +190,7 @@ E_101441fd:
     edx = t26;
 E_1014420c:
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t27 = (uint32_t)(uintptr_t)((AbilitySortMenuSubF_OnKeyDown_inner_step_a((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0xau), 0u));
     t28 = (*out_edx);
     *out_esi = in_esi;
@@ -221,7 +220,7 @@ L_1014422b: ;
 E_1014422b:
     *out_eax = (uint32_t)(int16_t)arg2 - 1u;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t19 = (uint32_t)(uintptr_t)(AbilitySortMenuSubF_OnKeyDown_read_members_helper((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self))));
     t20 = (*out_edx);
     if ((uint8_t)t19 == 0u)
@@ -234,7 +233,7 @@ E_1014422b:
     edx = t20;
 E_10144238:
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t21 = (uint32_t)(uintptr_t)((AbilitySortMenuSubF_OnKeyDown_shared_step((uint32_t)(uintptr_t)(self)), 0u));
     t22 = (*out_edx);
     *out_esi = in_esi;
@@ -244,8 +243,8 @@ L_10144241: ;
 E_10144241:
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t23 = (uint32_t)(uintptr_t)((AbilitySortMenuSubF_wraps_SetCursol((uint32_t)(uintptr_t)(self), 1u, eax, 0u, 0u, (uint32_t)(uintptr_t)(self), 0u, 0u, 0u, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
+    t23 = (uint32_t)(uintptr_t)((AbilitySortMenuSubF_wraps_SetCursol((uint32_t)(uintptr_t)(self), 1u, eax, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
     t24 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t24;
@@ -254,7 +253,7 @@ L_1014424c: ;
 E_1014424c:
     *out_eax = (uint32_t)(int16_t)arg2 - 1u;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t13 = (uint32_t)(uintptr_t)(AbilitySortMenuSubF_OnKeyDown_read_members_helper((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self))));
     t14 = (*out_edx);
     if ((uint8_t)t13 == 0u)
@@ -267,7 +266,7 @@ E_1014424c:
     edx = t14;
 E_10144259:
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t15 = (uint32_t)(uintptr_t)((AbilitySortMenuSubF_OnKeyDown_shared_step((uint32_t)(uintptr_t)(self)), 0u));
     t16 = (*out_edx);
     *out_esi = in_esi;
@@ -277,16 +276,16 @@ L_10144262: ;
 E_10144262:
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t17 = (uint32_t)(uintptr_t)((AbilitySortMenuSubF_wraps_SetCursol((uint32_t)(uintptr_t)(self), 2u, eax, 0u, 0u, (uint32_t)(uintptr_t)(self), 0u, 0u, 0u, 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
+    t17 = (uint32_t)(uintptr_t)((AbilitySortMenuSubF_wraps_SetCursol((uint32_t)(uintptr_t)(self), 2u, eax, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
     t18 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t18;
     return;
 L_1014426d: ;
 E_1014426d:
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t11 = (uint32_t)(uintptr_t)((AbilitySortMenuSubF_wraps_DestroyDrawMenu_P15CTkMenuCtrlDatac_b((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
+    t11 = (uint32_t)(uintptr_t)((AbilitySortMenuSubF_wraps_DestroyDrawMenu_P15CTkMenuCtrlDatac_b((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u));
     t12 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t12;
@@ -295,8 +294,8 @@ L_10144278: ;
 E_10144278:
     *out_eax = (uint32_t)(int16_t)arg2 - 1u;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t9 = (uint32_t)(uintptr_t)((AbilitySortMenuSubF_wraps_DestroyDrawMenu_P15CTkMenuCtrlDatac((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
+    t9 = (uint32_t)(uintptr_t)((AbilitySortMenuSubF_wraps_DestroyDrawMenu_P15CTkMenuCtrlDatac((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u));
     t10 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t10;
@@ -305,7 +304,7 @@ L_10144283: ;
 E_10144283:
     *out_eax = (uint32_t)(int16_t)arg1 - 1u;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t2 = (uint32_t)(uintptr_t)(AbilitySortMenuSubF_OnKeyDown_read_members_helper((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self))));
     t3 = (*out_edx);
     if ((uint8_t)t2 == 0u)
@@ -318,7 +317,7 @@ E_10144283:
     edx = t3;
 E_1014428e:
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t4 = (uint32_t)(uintptr_t)((AbilitySortMenuSubF_OnKeyDown_shared_step((uint32_t)(uintptr_t)(self)), 0u));
     t5 = (*out_edx);
     *out_esi = in_esi;
@@ -326,8 +325,8 @@ E_1014428e:
     return;
 L_10144299: ;
 E_10144299:
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t7 = (uint32_t)(uintptr_t)((AbilitySortMenuSubF_wraps_DestroyDrawMenu_P15CTkMenuCtrlDatac_a((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
+    t7 = (uint32_t)(uintptr_t)((AbilitySortMenuSubF_wraps_DestroyDrawMenu_P15CTkMenuCtrlDatac_a((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u));
     t8 = (*out_edx);
     eax = t7;
     edx = t8;

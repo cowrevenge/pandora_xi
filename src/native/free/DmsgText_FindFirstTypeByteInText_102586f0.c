@@ -4,8 +4,9 @@
 #include "DmsgText_FindFirstTypeByte_102581f0.h"
 #include "XiString_c_str_1018d470.h"
 
-void DmsgText_FindFirstTypeByteInText(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void DmsgText_FindFirstTypeByteInText(uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -14,7 +15,7 @@ void DmsgText_FindFirstTypeByteInText(uint32_t in_eax, uint32_t *out_ecx, uint32
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t uVar1;
     uVar1 = (XiString_c_str(XI_CAST(uint32_t *, (*out_ecx)), &pnx_callee_eax), 0u);
-      DmsgText_FindFirstTypeByte(uVar1, (*out_edx), &pnx_callee_ecx, &pnx_callee_edx);
+      DmsgText_FindFirstTypeByte(uVar1, (*out_edx), (pnx_esp - 0x8u), &pnx_callee_ecx, &pnx_callee_edx);
       return;
 /* COW_LIFTED END */
 }

@@ -3,12 +3,11 @@
 #include "YkWndSearchMain_fn_1020be90_1020be90.h"
 #include "get_font_by_index_101c8c30.h"
 
-void YkWndSearchMain_fn_1020be90(struct YkWndSearchMain *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void YkWndSearchMain_fn_1020be90(struct YkWndSearchMain *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -28,11 +27,11 @@ uint32_t eax;
     uint32_t t9;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t1 = (get_font_by_index(1u, &pnx_callee_eax), 0u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-20)));
+    pnx_esp = pnx_sp0_src - 0x10u;
     t4 = (get_font_by_index(2u, &pnx_callee_eax), 0u);
     eax = t4;
     ecx = 0x103859bcu;
@@ -49,7 +48,7 @@ L_1020beb4: ;
     ecx = ecx + 2u;
     edx = edx + 4u;
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-16)));
+    pnx_esp = pnx_sp0_src - 0x14u;
     t6 = (get_font_by_index(1u, &pnx_callee_eax), 0u);
     eax = t6;
     ecx = 0x103859d4u;
@@ -66,7 +65,7 @@ L_1020bee3: ;
     ecx = ecx + 2u;
     edx = edx + 4u;
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+    pnx_esp = pnx_sp0_src - 0x10u;
     t8 = (get_font_by_index(3u, &pnx_callee_eax), 0u);
     eax = t8;
     ecx = 0x103859e8u;
@@ -85,7 +84,7 @@ L_1020bf12: ;
     self->field_0x50 = (uint32_t)(uintptr_t)(self + 0x898u);
 ;
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+    pnx_esp = pnx_sp0_src - 0x10u;
     t10 = (get_font_by_index(1u, &pnx_callee_eax), 0u);
     eax = t10;
     ecx = 0x103859f0u;
@@ -102,7 +101,7 @@ L_1020bf44: ;
     ecx = ecx + 2u;
     edx = edx + 4u;
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+    pnx_esp = pnx_sp0_src - 0x10u;
     t12 = (get_font_by_index(1u, &pnx_callee_eax), 0u);
     t13 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t12) + (0))) + (300));
     self->field_0x54 = (uint32_t)(t13);

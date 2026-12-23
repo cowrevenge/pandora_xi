@@ -5,11 +5,10 @@
 #include "LcidFromHexString_10323477.h"
 #include "fn_10317480_10317480.h"
 
-uint32_t TestDefaultLanguage(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t TestDefaultLanguage(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[212];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 172;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x8cu;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -40,14 +39,14 @@ uint32_t eax;
 E_103232f9:
     xi_st32(pnx_sp0 + (-4), (uint32_t)(in_ebp));
     xi_st32(pnx_sp0 + (-128), (uint32_t)(0x78u));
-    xi_st32(pnx_sp0 + (-132), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-124))));
+    xi_st32(pnx_sp0 + (-132), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-124))));
     xi_st32(pnx_sp0 + (-136), (uint32_t)(1u));
     t1 = (uint8_t)arg1 | ((arg1 & 0x3ffu) >> 8u | 4u) << 8u;
     xi_st32(pnx_sp0 + (-140), (uint32_t)(t1));
     *out_eax = t1;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (-144), xi_ld32(pnx_sp0 + (-124)));
-    t2 = (uint32_t)(uintptr_t)(pnx_gcall((uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x109b2a3cu))), 0x10u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(t1), 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-124))), 0x78u));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x7cu);
+    t2 = (uint32_t)(uintptr_t)(pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x109b2a3cu))), 0x10u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(t1), 1u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-124))), 0x78u));
     t3 = (*out_ecx);
     t4 = (*out_edx);
     if (t2 == 0u)
@@ -58,11 +57,11 @@ E_103232f9:
     ecx = t3;
     edx = t4;
 E_1032331d:
-    xi_st32(pnx_sp0 + (-128), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-124))));
-    *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-124));
+    xi_st32(pnx_sp0 + (-128), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-124))));
+    *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-124));
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (124), xi_ld32(pnx_sp0 + (-124)));
-    t5 = LcidFromHexString(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-124)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x7cu);
+    t5 = LcidFromHexString(XI_CAST(unsigned char *, ecx), (uint32_t)(pnx_sp0_src + (uint32_t)(-124)));
     t6 = (*out_edx);
     if (arg1 == t5) goto L_10323356;
     eax = t5;
@@ -71,17 +70,17 @@ E_1032332c:
     if (arg2 == 0u) goto L_10323356;
 E_10323332:
     xi_st32(pnx_sp0 + (-128), (uint32_t)(in_esi));
-    xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-132), (uint32_t)((XI_GLOBAL(uint32_t, 0x109b2a2cu))));
+    xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-132), (uint32_t)((XI_GLOBAL(uint32_t, 0x109b2a2cu))));
     *out_eax = eax;
     *out_edx = edx;
     t7 = (XI_GLOBAL(uint32_t, 0x109b2a2cu));
-    xi_st32(pnx_sp0 + (124), xi_ld32(pnx_sp0 + (-128)));
-    t8 = GetPrimaryLen(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-124))), t7);
+    pnx_esp = pnx_sp0_src - 0x80u;
+    t8 = GetPrimaryLen(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-124))), t7);
     t9 = (*out_ecx);
     t10 = (*out_edx);
-    xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-136), (uint32_t)((XI_GLOBAL(uint32_t, 0x109b2a2cu))));
+    xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-136), (uint32_t)((XI_GLOBAL(uint32_t, 0x109b2a2cu))));
     t11 = (XI_GLOBAL(uint32_t, 0x109b2a2cu));
-    xi_st32(pnx_sp0 + (128), xi_ld32(pnx_sp0 + (-132)));
+    pnx_esp = pnx_sp0_src - 0x84u;
     t12 = fn_10317480(t11, t8, (*out_edx), (uint32_t *)(uintptr_t)(out_edx));
     if (t8 != t12) goto L_10323356;
     loc_4 = xi_ld32(pnx_sp0 + (-4));

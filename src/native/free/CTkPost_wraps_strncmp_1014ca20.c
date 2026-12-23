@@ -3,11 +3,10 @@
 #include "CTkPost_wraps_strncmp_1014ca20.h"
 #include "fn_10312980_10312980.h"
 
-uint32_t CTkPost_wraps_strncmp(uint32_t arg1)
+uint32_t CTkPost_wraps_strncmp(uint32_t arg1, uint32_t pnx_sp0_src)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t t1;
@@ -28,7 +27,7 @@ uint32_t eax;
         goto L_1014ca50;
     }
 L_1014ca37: ;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t1 = fn_10312980(arg1 + 4u, 0x10371a7cu, 3u, 0u);
     if (t1 == 0u)
     {

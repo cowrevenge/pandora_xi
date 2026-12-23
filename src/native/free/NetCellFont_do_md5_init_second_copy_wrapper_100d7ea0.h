@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void NetCellFont_do_md5_init_second_copy_wrapper(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df);
+void NetCellFont_do_md5_init_second_copy_wrapper(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t pnx_sp0_src);

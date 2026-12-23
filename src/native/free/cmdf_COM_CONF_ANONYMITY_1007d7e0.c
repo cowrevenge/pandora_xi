@@ -4,11 +4,10 @@
 #include "gcConfSet2_100e46a0.h"
 #include "gcConfSet_100e4520.h"
 
-uint32_t cmdf_COM_CONF_ANONYMITY(uint32_t pnx_entry, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t cmdf_COM_CONF_ANONYMITY(uint32_t pnx_entry, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[80];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 40;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x8u;
 unsigned af;
     unsigned cf;
     uint32_t eax;
@@ -50,8 +49,8 @@ E_1007d7e0:
 E_1007d7ec:
     *out_eax = eax;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = gcConfSet(0u, edx);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+    t1 = gcConfSet(0u, edx, (pnx_esp - 0x8u));
     t2 = (*out_edx);
     eax = t1;
     edx = t2;
@@ -93,8 +92,8 @@ E_1007d820:
 E_1007d824:
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t4 = gcConfSet2(eax, 1u, (uint32_t *)(uintptr_t)(out_eax));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+    t4 = gcConfSet2(eax, 1u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax));
     t5 = (*out_edx);
     eax = t4;
     edx = t5;
@@ -125,8 +124,8 @@ E_1007d848:
 E_1007d84c:
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t6 = gcConfSet2(eax, eax, (uint32_t *)(uintptr_t)(out_eax));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+    t6 = gcConfSet2(eax, eax, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax));
     t7 = (*out_edx);
     if ((uint8_t)t6 == 1u)
     {

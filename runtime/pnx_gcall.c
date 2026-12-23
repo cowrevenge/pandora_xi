@@ -28,3 +28,24 @@ uint32_t pnx_gcall(uint32_t target, uint32_t mask, uint32_t eax, uint32_t ecx, u
     va_end(ap);
     return pnx_gcall_impl(target, mask, eax, ecx, edx, n, args);
 }
+
+/* SP0VAL RELEASE: the DLL has no separate guest stack pointer to move; the esp travels for the handler */
+uint32_t (*pnx_gcall_at_impl)(uint32_t esp, uint32_t target, uint32_t mask, uint32_t eax, uint32_t ecx,
+                              uint32_t edx, unsigned n, const uint32_t *args);
+
+uint32_t pnx_gcall_at(uint32_t esp, uint32_t target, uint32_t mask, uint32_t eax, uint32_t ecx, uint32_t edx,
+                      unsigned n, ...)
+{
+    uint32_t args[64];
+    unsigned i;
+    va_list ap;
+    if (n > 64u || !pnx_gcall_at_impl) {
+        fprintf(stderr, "pnx_gcall_at: no handler for 0x%08x (%u words, esp 0x%08x)\n", target, n, esp);
+        abort();
+    }
+    va_start(ap, n);
+    for (i = 0; i < n; i++)
+        args[i] = va_arg(ap, uint32_t);
+    va_end(ap);
+    return pnx_gcall_at_impl(esp, target, mask, eax, ecx, edx, n, args);
+}

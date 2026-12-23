@@ -3,8 +3,9 @@
 #include "TargetMenuSubF_do_PickFormString_b_wrapper_10155dc0.h"
 #include "TargetMenuSubF_do_PickFormString_b_101557c0.h"
 
-void TargetMenuSubF_do_PickFormString_b_wrapper(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t *out_ecx, uint32_t *out_edx)
+void TargetMenuSubF_do_PickFormString_b_wrapper(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -16,7 +17,7 @@ void TargetMenuSubF_do_PickFormString_b_wrapper(uint32_t param_1, uint32_t param
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (TargetMenuSubF_do_PickFormString_b(0u, xi_ld32(XI_PTR(unsigned char *, param_1) + (24)), 0, 0, param_2, param_3, param_4, param_5, xi_ld32(XI_PTR(unsigned char *, param_1) + (20)), in_af, in_cf, in_df, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_ebx, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (TargetMenuSubF_do_PickFormString_b(0u, xi_ld32(XI_PTR(unsigned char *, param_1) + (24)), 0, 0, param_2, param_3, param_4, param_5, xi_ld32(XI_PTR(unsigned char *, param_1) + (20)), in_af, in_cf, in_df, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_ebx, in_edi, in_esi, (pnx_esp - 0x28u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
       return;
 /* COW_LIFTED END */
 }

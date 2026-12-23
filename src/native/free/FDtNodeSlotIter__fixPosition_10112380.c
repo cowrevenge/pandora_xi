@@ -3,11 +3,10 @@
 #include "FDtNodeSlotIter__fixPosition_10112380.h"
 #include "FDtSubSlot_fn_10110b20_10110b20.h"
 
-uint32_t FDtNodeSlotIter__fixPosition(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t *out_eax, uint32_t *out_ecx)
+uint32_t FDtNodeSlotIter__fixPosition(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t t1;
@@ -42,7 +41,7 @@ L_1011238e: ;
 L_101123b6: ;
     *out_eax = eax;
     t1 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (16))) + (0));
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t2 = FDtSubSlot_fn_10110b20(XI_CAST(struct FDtSubSlot *, t1));
     t3 = (*out_ecx);
     if ((uint8_t)t2 == 0u)

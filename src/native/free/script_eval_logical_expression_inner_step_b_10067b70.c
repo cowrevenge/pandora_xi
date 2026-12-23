@@ -3,11 +3,10 @@
 #include "script_eval_logical_expression_inner_step_b_10067b70.h"
 #include "script_eval_logical_expression_inner_step_a_shared_step_10067990.h"
 
-uint32_t script_eval_logical_expression_inner_step_b(unsigned char *self, uint32_t arg0, uint32_t arg1, uint32_t ebx, uint32_t edi, uint32_t esi, uint32_t saved_ebp, uint32_t saved_ebx, uint32_t saved_edi, uint32_t saved_esi, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_esi)
+uint32_t script_eval_logical_expression_inner_step_b(unsigned char *self, uint32_t arg0, uint32_t arg1, uint32_t ebx, uint32_t edi, uint32_t esi, uint32_t saved_ebp, uint32_t saved_ebx, uint32_t saved_edi, uint32_t saved_esi, uint32_t pnx_sp0_src, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[1096];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 1056;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x400u;
 const unsigned char *buf = pnx_sp0 + (-1024);
     uint32_t src = xi_ld32(self + (4));
     uint32_t dst = (uint32_t)(uintptr_t)(buf);
@@ -76,7 +75,7 @@ const unsigned char *buf = pnx_sp0 + (-1024);
        unchanged on return.
     */
 
-    script_eval_logical_expression_inner_step_a_shared_step(XI_CAST(unsigned char *, arg0), (uint32_t)(uintptr_t)(buf), 0u, 0u, 0u, 0u, 0u);
+    script_eval_logical_expression_inner_step_a_shared_step(XI_CAST(unsigned char *, arg0), (uint32_t)(uintptr_t)(buf), 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u));
 
     *out_ebx = saved_ebx;
     *out_esi = saved_esi;

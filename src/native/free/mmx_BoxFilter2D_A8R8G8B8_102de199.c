@@ -3,15 +3,14 @@
 #include "mmx_BoxFilter2D_A8R8G8B8_102de199.h"
 #include "pnx_simd.h"
 
-uint32_t mmx_BoxFilter2D_A8R8G8B8(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t ebp, uint32_t ecx, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t mmx_BoxFilter2D_A8R8G8B8(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t ebp, uint32_t ecx, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint64_t pnx_mm[8];
     PnxXmm pnx_xmm[8];
     memset(pnx_mm, 0, sizeof pnx_mm);
     memset(pnx_xmm, 0, sizeof pnx_xmm);
-    unsigned char pnx_frame[128];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 88;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x38u;
 uint32_t eax;
     uint32_t ebx;
     uint32_t edi;
@@ -37,8 +36,8 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-56), (uint32_t)(arg1));
     *out_eax = in_eax;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (-60), xi_ld32(pnx_sp0 + (-28)));
-    t2 = pnx_gcall(0x102ddf3au, 0x0u, 0u, 0u, 0u, 7u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(t1), (uint32_t)(uintptr_t)(arg4), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(arg5)), (uint32_t)(uintptr_t)(arg6), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-32))));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x3cu);
+    t2 = pnx_gcall_at(pnx_esp, 0x102ddf3au, 0x0u, 0u, 0u, 0u, 7u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(t1), (uint32_t)(uintptr_t)(arg4), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(arg5)), (uint32_t)(uintptr_t)(arg6), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-32))));
     t3 = (*out_edx);
     *out_edx = t3;
     return t2;
@@ -55,7 +54,7 @@ L_102de1c1: ;
     { /* emms  */  }
     t5 = arg_0xc << 2u;
     arg_0xc = (uint32_t)(t5);
-    { /* movq mm4, qword ptr [ebp - 0x1c] */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (-32)); pnx_mm[4] = pnx_ld64(A); }
+    { /* movq mm4, qword ptr [ebp - 0x1c] */ uint32_t A = (uint32_t)(pnx_sp0_src + (uint32_t)(-32)); pnx_mm[4] = pnx_ld64(A); }
     { /* pxor mm6, mm6 */ pnx_mm[6] = mmx_pxor(pnx_mm[6], pnx_mm[6]); }
     if ((int32_t)arg2 >= (int32_t)t4)
     {
@@ -89,22 +88,22 @@ L_102de21d: ;
     { /* movq mm3, mm2 */ pnx_mm[3] = pnx_mm[2]; }
     { /* movq mm5, mm4 */ pnx_mm[5] = pnx_mm[4]; }
     { /* movq mm7, mm6 */ pnx_mm[7] = pnx_mm[6]; }
-    { /* punpcklbw mm0, dword ptr [ebp - 0x14] */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (-24)); pnx_mm[0] = mmx_punpcklbw(pnx_mm[0], (uint64_t)xi_ld32(XI_PTR(unsigned char *, A) + (0))); }
-    { /* punpckhbw mm1, qword ptr [ebp - 0x14] */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (-24)); pnx_mm[1] = mmx_punpckhbw(pnx_mm[1], pnx_ld64(A)); }
-    { /* punpcklbw mm2, dword ptr [ebp - 0x14] */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (-24)); pnx_mm[2] = mmx_punpcklbw(pnx_mm[2], (uint64_t)xi_ld32(XI_PTR(unsigned char *, A) + (0))); }
-    { /* punpckhbw mm3, qword ptr [ebp - 0x14] */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (-24)); pnx_mm[3] = mmx_punpckhbw(pnx_mm[3], pnx_ld64(A)); }
-    { /* punpcklbw mm4, dword ptr [ebp - 0x14] */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (-24)); pnx_mm[4] = mmx_punpcklbw(pnx_mm[4], (uint64_t)xi_ld32(XI_PTR(unsigned char *, A) + (0))); }
-    { /* punpckhbw mm5, qword ptr [ebp - 0x14] */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (-24)); pnx_mm[5] = mmx_punpckhbw(pnx_mm[5], pnx_ld64(A)); }
-    { /* punpcklbw mm6, dword ptr [ebp - 0x14] */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (-24)); pnx_mm[6] = mmx_punpcklbw(pnx_mm[6], (uint64_t)xi_ld32(XI_PTR(unsigned char *, A) + (0))); }
-    { /* punpckhbw mm7, qword ptr [ebp - 0x14] */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (-24)); pnx_mm[7] = mmx_punpckhbw(pnx_mm[7], pnx_ld64(A)); }
+    { /* punpcklbw mm0, dword ptr [ebp - 0x14] */ uint32_t A = (uint32_t)(pnx_sp0_src + (uint32_t)(-24)); pnx_mm[0] = mmx_punpcklbw(pnx_mm[0], (uint64_t)xi_ld32(XI_PTR(unsigned char *, A) + (0))); }
+    { /* punpckhbw mm1, qword ptr [ebp - 0x14] */ uint32_t A = (uint32_t)(pnx_sp0_src + (uint32_t)(-24)); pnx_mm[1] = mmx_punpckhbw(pnx_mm[1], pnx_ld64(A)); }
+    { /* punpcklbw mm2, dword ptr [ebp - 0x14] */ uint32_t A = (uint32_t)(pnx_sp0_src + (uint32_t)(-24)); pnx_mm[2] = mmx_punpcklbw(pnx_mm[2], (uint64_t)xi_ld32(XI_PTR(unsigned char *, A) + (0))); }
+    { /* punpckhbw mm3, qword ptr [ebp - 0x14] */ uint32_t A = (uint32_t)(pnx_sp0_src + (uint32_t)(-24)); pnx_mm[3] = mmx_punpckhbw(pnx_mm[3], pnx_ld64(A)); }
+    { /* punpcklbw mm4, dword ptr [ebp - 0x14] */ uint32_t A = (uint32_t)(pnx_sp0_src + (uint32_t)(-24)); pnx_mm[4] = mmx_punpcklbw(pnx_mm[4], (uint64_t)xi_ld32(XI_PTR(unsigned char *, A) + (0))); }
+    { /* punpckhbw mm5, qword ptr [ebp - 0x14] */ uint32_t A = (uint32_t)(pnx_sp0_src + (uint32_t)(-24)); pnx_mm[5] = mmx_punpckhbw(pnx_mm[5], pnx_ld64(A)); }
+    { /* punpcklbw mm6, dword ptr [ebp - 0x14] */ uint32_t A = (uint32_t)(pnx_sp0_src + (uint32_t)(-24)); pnx_mm[6] = mmx_punpcklbw(pnx_mm[6], (uint64_t)xi_ld32(XI_PTR(unsigned char *, A) + (0))); }
+    { /* punpckhbw mm7, qword ptr [ebp - 0x14] */ uint32_t A = (uint32_t)(pnx_sp0_src + (uint32_t)(-24)); pnx_mm[7] = mmx_punpckhbw(pnx_mm[7], pnx_ld64(A)); }
     { /* paddw mm0, mm1 */ pnx_mm[0] = mmx_paddw(pnx_mm[0], pnx_mm[1]); }
     { /* paddw mm4, mm5 */ pnx_mm[4] = mmx_paddw(pnx_mm[4], pnx_mm[5]); }
     { /* paddw mm0, mm2 */ pnx_mm[0] = mmx_paddw(pnx_mm[0], pnx_mm[2]); }
     { /* paddw mm4, mm6 */ pnx_mm[4] = mmx_paddw(pnx_mm[4], pnx_mm[6]); }
     { /* paddw mm0, mm3 */ pnx_mm[0] = mmx_paddw(pnx_mm[0], pnx_mm[3]); }
     { /* paddw mm4, mm7 */ pnx_mm[4] = mmx_paddw(pnx_mm[4], pnx_mm[7]); }
-    { /* paddw mm0, qword ptr [ebp - 0x1c] */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (-32)); pnx_mm[0] = mmx_paddw(pnx_mm[0], pnx_ld64(A)); }
-    { /* paddw mm4, qword ptr [ebp - 0x1c] */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (-32)); pnx_mm[4] = mmx_paddw(pnx_mm[4], pnx_ld64(A)); }
+    { /* paddw mm0, qword ptr [ebp - 0x1c] */ uint32_t A = (uint32_t)(pnx_sp0_src + (uint32_t)(-32)); pnx_mm[0] = mmx_paddw(pnx_mm[0], pnx_ld64(A)); }
+    { /* paddw mm4, qword ptr [ebp - 0x1c] */ uint32_t A = (uint32_t)(pnx_sp0_src + (uint32_t)(-32)); pnx_mm[4] = mmx_paddw(pnx_mm[4], pnx_ld64(A)); }
     { /* psraw mm0, 2 */ pnx_mm[0] = mmx_psraw(pnx_mm[0], (uint64_t)0x2u); }
     { /* psraw mm4, 2 */ pnx_mm[4] = mmx_psraw(pnx_mm[4], (uint64_t)0x2u); }
     { /* packuswb mm0, mm4 */ pnx_mm[0] = mmx_packuswb(pnx_mm[0], pnx_mm[4]); }

@@ -3,11 +3,10 @@
 #include "CTkEquip_do_MapChar_101c8730.h"
 #include "YkCommon_MapChar_101c87a0.h"
 
-uint32_t CTkEquip_do_MapChar(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CTkEquip_do_MapChar(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[108];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 68;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x24u;
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
@@ -65,21 +64,21 @@ E_101c8752:
     if (xi_ld8(XI_PTR(unsigned char *, edi) + (0)) == 0u) goto L_101c878e;
 L_101c8757: ;
 E_101c8757:
-    xi_st32(pnx_sp0 + (-16), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (12))));
+    xi_st32(pnx_sp0 + (-16), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(12))));
     xi_st32(pnx_sp0 + (-20), (uint32_t)(esi));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(ebx));
-    xi_st32(pnx_sp0 + (-40), xi_ld32(pnx_sp0 + (-12)));
-    t1 = YkCommon_MapChar(ebx, esi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (12)), esi);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
+    t1 = YkCommon_MapChar(ebx, esi, (uint32_t)(pnx_sp0_src + (uint32_t)(12)), (pnx_esp - 0x10u), esi);
     t2 = (*out_edx);
     eax = t1;
     edx = t2;
 E_101c8763:
-    xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (8))));
+    xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(8))));
     xi_st32(pnx_sp0 + (-32), (uint32_t)(edi));
     xi_st32(pnx_sp0 + (-36), (uint32_t)(ebx));
-    *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (8));
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-24)));
-    t3 = YkCommon_MapChar(ebx, edi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (8)), edi);
+    *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(8));
+    pnx_esp = pnx_sp0_src - 0x18u;
+    t3 = YkCommon_MapChar(ebx, edi, (uint32_t)(pnx_sp0_src + (uint32_t)(8)), (pnx_esp - 0x10u), edi);
     t4 = (*out_ecx);
     t5 = (*out_edx);
     ecx = t4;

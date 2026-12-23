@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void auction_send_own_list_request(uint32_t param_1, uint32_t in_ebx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx);
+void auction_send_own_list_request(uint32_t param_1, uint32_t in_ebx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx);

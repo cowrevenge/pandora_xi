@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void input_action_check_wrapper(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx);
+void input_action_check_wrapper(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx);

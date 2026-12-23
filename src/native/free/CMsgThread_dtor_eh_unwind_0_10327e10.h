@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t CMsgThread_dtor_eh_unwind_0(uint32_t *ebp, uint32_t edx_in, uint32_t edx, uint32_t *out_edx);
+uint32_t CMsgThread_dtor_eh_unwind_0(uint32_t *ebp, uint32_t edx_in, uint32_t edx, uint32_t pnx_sp0_src, uint32_t *out_edx);

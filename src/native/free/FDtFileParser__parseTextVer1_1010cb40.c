@@ -6,7 +6,7 @@
 #include "GNString_assign_substring_10109340.h"
 #include "std_string_assign_cstr_101093b0.h"
 
-uint32_t FDtFileParser__parseTextVer1(uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_zf, uint32_t *out_edx)
+uint32_t FDtFileParser__parseTextVer1(uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -14,9 +14,8 @@ uint32_t FDtFileParser__parseTextVer1(uint32_t arg1, uint32_t in_eax, uint32_t i
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
@@ -70,8 +69,8 @@ L_1010cb8e: ;
     }
 L_1010cb9e: ;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-24)));
-    t5 = GNString_assign_substring(XI_CAST(unsigned char *, arg1 + 0x8e0u), edx, ecx, 0u, 0u, 0u, in_ebp, in_ebx, edx, 0u, 0u, 0u, in_zf, (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t5 = GNString_assign_substring(XI_CAST(unsigned char *, arg1 + 0x8e0u), edx, ecx, 0u, 0u, 0u, in_ebp, in_ebx, edx, 0u, 0u, 0u, in_zf, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx));
     t6 = (*out_edx);
     eax = t5;
     edx = t6;
@@ -92,12 +91,12 @@ L_1010cbc8: ;
 L_1010cbe6: ;
     xi_st8(XI_PTR(unsigned char *, esi) + (0), (uint8_t)(0u));
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    (std_string_assign_cstr(XI_CAST(unsigned char *, arg1 + 0x8e0u), loc_8, 0u, eax, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    pnx_esp = pnx_sp0_src - 0x18u;
+    (std_string_assign_cstr(XI_CAST(unsigned char *, arg1 + 0x8e0u), loc_8, 0u, eax, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t1 = (*out_edx);
     xi_st16(XI_PTR(unsigned char *, arg1) + (2270), (uint16_t)((uint16_t)(xi_ld16(XI_PTR(unsigned char *, arg1) + (2270)) + 1u)));
     *out_edx = t1;
-    t2 = FDtFileParser__parseLine(0u, XI_CAST(unsigned char *, arg1), arg1 + 0x8e0u, eax, in_ebp, in_ebx, edi, edx, esi, in_zf, in_ebp, in_ebx, edi, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t2 = FDtFileParser__parseLine(0u, XI_CAST(unsigned char *, arg1), arg1 + 0x8e0u, eax, in_ebp, in_ebx, edi, edx, esi, in_zf, in_ebp, in_ebx, edi, esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t3 = (*out_edx);
     if ((uint8_t)t2 == 0u)
     {
@@ -110,8 +109,8 @@ L_1010cbe6: ;
     edi = edi - 1u;
     loc_8 = esi + 1u;
     esi = esi + 1u;
-    xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    t4 = (GNString_Empty(0u, XI_CAST(unsigned char *, arg1 + 0x8e0u), 0u, eax, edi, (*out_edx), esi, edi, esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    pnx_esp = pnx_sp0_src - 0x18u;
+    t4 = (GNString_Empty(0u, XI_CAST(unsigned char *, arg1 + 0x8e0u), 0u, eax, edi, (*out_edx), esi, edi, esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     if ((int32_t)edi <= 0)
     {
         ecx = edi;

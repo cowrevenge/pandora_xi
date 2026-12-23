@@ -3,11 +3,9 @@
 #include "fFMOD_10313904.h"
 #include "free_adj_fprem_1031e9ec_1031e9ec.h"
 
-uint32_t fFMOD(uint32_t pnx_entry, unsigned char *self, uint32_t in_c0, uint32_t in_c1, uint32_t in_c2, uint32_t in_c3, uint32_t in_eax, uint32_t in_edx, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_c2, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t fFMOD(uint32_t pnx_entry, unsigned char *self, uint32_t in_c0, uint32_t in_c1, uint32_t in_c2, uint32_t in_c3, uint32_t in_eax, uint32_t in_edx, uint32_t in_fswx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_c2, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    uint32_t pnx_esp = pnx_sp0_src;
 double d5;
     double d6;
     uint32_t eax;
@@ -62,9 +60,9 @@ E_10313913:
     (*pnx_top) = ((*pnx_top) + 2u) & 7u;
     xi_fpush(pnx_st, pnx_top, x0);
     xi_fpush(pnx_st, pnx_top, x1);
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
 
-    t2 = free_adj_fprem_1031e9ec(0u, XI_CAST(unsigned char *, ecx), eax, edx, pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t2 = free_adj_fprem_1031e9ec(0u, XI_CAST(unsigned char *, ecx), eax, edx, (pnx_esp - 0x4u), pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t3 = (*out_ecx);
     t4 = (*out_edx);
     d5 = xi_fpop(pnx_st, pnx_top);

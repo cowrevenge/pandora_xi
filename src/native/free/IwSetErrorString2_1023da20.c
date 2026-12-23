@@ -3,8 +3,9 @@
 #include "IwSetErrorString2_1023da20.h"
 #include "IwErrorList_add_line_1023d950.h"
 
-uint32_t IwSetErrorString2(unsigned char *self, uint32_t eax0, uint32_t ecx, uint32_t edx0, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t IwSetErrorString2(unsigned char *self, uint32_t eax0, uint32_t ecx, uint32_t edx0, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -44,7 +45,7 @@ uint32_t eax = eax0;
     *out_eax = eax;
     *out_edx = edx;
     *out_ecx = (uint32_t)(uintptr_t)(self);
-    (IwErrorList_add_line((unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, edx, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    (IwErrorList_add_line((unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, edx, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
 
     /* 1023da37: ret 4 */
     *out_edx = (*out_edx);

@@ -4,11 +4,10 @@
 #include "fn_10312fd6_10312fd6.h"
 #include "free_strdup_103178c5_103178c5.h"
 
-uint32_t copy_environ(uint32_t pnx_entry, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t copy_environ(uint32_t pnx_entry, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[88];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 48;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x10u;
 uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
@@ -66,8 +65,8 @@ L_10326d7e: ;
 E_10326d7e:
     t1 = ecx * 4u + 4u;
     *out_eax = t1;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t2 = fn_10312fd6(t1);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+    t2 = fn_10312fd6(t1, (pnx_esp - 0x10u));
     t3 = (*out_edx);
     if (t2 != 0u)
     {
@@ -81,8 +80,8 @@ E_10326d7e:
     ecx = t1;
     edx = t3;
 E_10326d97:
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
-    pnx_gcall(0x1031680cu, 0x0u, 0u, 0u, 0u, 1u, 9u);
+    pnx_esp = pnx_sp0_src - 0x10u;
+    pnx_gcall_at(pnx_esp, 0x1031680cu, 0x0u, 0u, 0u, 0u, 1u, 9u);
     XI_TRAP(0x10326d99u, "no way on");
     return 0;
 L_10326d9f: ;
@@ -94,8 +93,8 @@ E_10326da3:
     if (eax == 0u) goto L_10326dba;
 E_10326da7:
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-8)));
-    t4 = free_strdup_103178c5(XI_CAST(unsigned char *, (*out_ecx)), eax, eax, (*out_edx), esi, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+    t4 = free_strdup_103178c5(XI_CAST(unsigned char *, (*out_ecx)), eax, eax, (*out_edx), esi, eax, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t5 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(t4));
     ecx = eax;

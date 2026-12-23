@@ -3,12 +3,11 @@
 #include "huffman_do_bitstream_get_bit_100df4d0.h"
 #include "bitstream_get_bit_100df680.h"
 
-uint32_t huffman_do_bitstream_get_bit(uint32_t arg1, uint32_t in_ebp, uint32_t in_edi, uint32_t in_esi, uint32_t arg_0xc, uint32_t arg_0x10)
+uint32_t huffman_do_bitstream_get_bit(uint32_t arg1, uint32_t in_ebp, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0xc, uint32_t arg_0x10)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[108];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 68;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x24u;
 uint32_t eax;
     uint32_t ebp;
     uint32_t ecx;
@@ -52,9 +51,9 @@ L_100df4e4: ;
 L_100df520: ;
     t3 = xi_ld32(XI_PTR(unsigned char *, eax) + (-4));
     t4 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
-    xi_st8(XI_PTRP(unsigned char *, pnx_sp0) + (16), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, eax) + (-5))));
+    xi_st8(XI_PTR(unsigned char *, pnx_sp0_src) + (16), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, eax) + (-5))));
     xi_st32(pnx_sp0 + (-8), (uint32_t)(t3));
-    xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-4), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, eax) + (0))));
+    xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-4), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, eax) + (0))));
     t5 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
     arg_0xc = (uint32_t)(0u);
     if (t5 == 0u)
@@ -71,9 +70,9 @@ L_100df520: ;
         edi = arg1 + ebp * 0x14u + 4u;
 L_100df548: ;
         xi_st32(pnx_sp0 + (-32), (uint32_t)(edx));
-        xi_st32(pnx_sp0 + (-36), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8))));
-        xi_st32(pnx_sp0 + (-40), xi_ld32(pnx_sp0 + (-28)));
-        t6 = (bitstream_get_bit((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-8)), edx, &pnx_callee_eax), 0u);
+        xi_st32(pnx_sp0 + (-36), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x28u);
+        t6 = (bitstream_get_bit((uint32_t)(pnx_sp0_src + (uint32_t)(-8)), edx, &pnx_callee_eax), 0u);
         if ((uint8_t)t6 != 0u) goto L_100df569;
         if (xi_ld32(XI_PTR(unsigned char *, esi) + (0)) != 0u)
         {

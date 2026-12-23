@@ -3,14 +3,14 @@
 #include "FsFileThreadManager_FsFileThreadManager_addFileEvent_1019f8b0.h"
 #include "FsFileQueue_addFileEvent_101a0be0.h"
 #include "FsFileThreadSync_fileAwake_101a0910.h"
+#include "FsFileThreadSync_mainSleep_101a0930.h"
 
-uint32_t FsFileThreadManager_FsFileThreadManager_addFileEvent(struct FsFileThreadManager *self, uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t FsFileThreadManager_FsFileThreadManager_addFileEvent(struct FsFileThreadManager *self, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    uint32_t pnx_callee_ecx = 0u;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ebx;
     uint32_t edx;
@@ -27,9 +27,9 @@ uint32_t eax;
     uint32_t t8;
     uint32_t t9;
     t1 = ((uint32_t)(uintptr_t)self->m_threadSync);
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t2 = FsFileQueue_addFileEvent(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t1) + (4))), arg1, in_edx, in_edx, &pnx_callee_edx);
-    t3 = machine_edx;
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t2 = FsFileQueue_addFileEvent(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t1) + (4))), arg1, in_edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
+    t3 = (*out_edx);
     if ((int32_t)t2 >= 0)
     {
         edx = t3;
@@ -39,9 +39,9 @@ uint32_t eax;
     edx = t3;
     ebx = 0u;
 L_1019f8ce: ;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t4 = (FsFileThreadSync_fileAwake(eax, ((uint32_t)(uintptr_t)self->m_threadSync), edx, &pnx_callee_eax), 0u);
-    t5 = machine_edx;
+    pnx_esp = pnx_sp0_src - 0x10u;
+    t4 = (FsFileThreadSync_fileAwake(&pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t5 = (*out_edx);
     if ((int32_t)t4 < 0)
     {
         eax = t4;
@@ -49,9 +49,9 @@ L_1019f8ce: ;
         goto L_1019f917;
     }
     edx = t5;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t6 = pnx_gcall(0x101a0930u, 0x0u, 0u, 0u, 0u, 1u, 0x3e8u);
-    t7 = machine_edx;
+    pnx_esp = pnx_sp0_src - 0x10u;
+    t6 = (FsFileThreadSync_mainSleep((uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)self->m_threadSync)), 0x3e8u, esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t7 = (*out_edx);
     if ((int32_t)t6 < 0)
     {
         eax = t6;
@@ -62,9 +62,9 @@ L_1019f8ce: ;
     edx = t7;
     if ((int32_t)(ebx + 0x3e8u) >= 100000) goto L_1019f917;
     ebx = ebx + 0x3e8u;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t8 = FsFileQueue_addFileEvent(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ((uint32_t)(uintptr_t)self->m_threadSync)) + (4))), arg1, edx, edx, &pnx_callee_edx);
-    t9 = machine_edx;
+    pnx_esp = pnx_sp0_src - 0x10u;
+    t8 = FsFileQueue_addFileEvent(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ((uint32_t)(uintptr_t)self->m_threadSync)) + (4))), arg1, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
+    t9 = (*out_edx);
     if ((int32_t)t8 < 0)
     {
         edx = t9;
@@ -73,9 +73,9 @@ L_1019f8ce: ;
     edx = t9;
     esi = t8;
 L_1019f90b: ;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t10 = (FsFileThreadSync_fileAwake(eax, ((uint32_t)(uintptr_t)self->m_threadSync), edx, &pnx_callee_eax), 0u);
-    t11 = machine_edx;
+    pnx_esp = pnx_sp0_src - 0x10u;
+    t10 = (FsFileThreadSync_fileAwake(&pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t11 = (*out_edx);
     if ((int32_t)t10 >= 0)
     {
         edx = t11;

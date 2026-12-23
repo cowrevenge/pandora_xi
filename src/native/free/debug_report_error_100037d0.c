@@ -4,12 +4,10 @@
 #include "ErrorReport_NoOpVarargsA_10017d20.h"
 #include "fn_10312090_10312090.h"
 
-void debug_report_error(unsigned char *self, uint32_t arg6, uint32_t arg7, uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, float arg_0x8, float arg_0xc, float arg_0x10, float arg_0x14)
+void debug_report_error(unsigned char *self, uint32_t arg6, uint32_t arg7, uint32_t arg1, uint32_t pnx_sp0_src, float arg_0x8, float arg_0xc, float arg_0x10, float arg_0x14, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 double d1;
     double d3;
     double d4;
@@ -28,7 +26,7 @@ double d1;
         goto L_10003809;
     }
     eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-24)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     (ErrorReport_NoOpVarargsA(), 0u);
     return;
 L_10003809: ;
@@ -46,8 +44,8 @@ L_10003809: ;
     d7 = (double)arg_0x14;
     xi_stf32(XI_PTR(unsigned char *, t5 * 0x10u + t6 + 0xcu), (float)((float)d7));
     t8 = (xi_ld32(XI_PTR(unsigned char *, arg1) + (0)) << 0xau) + xi_ld32(self + (20));
-    xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-12)));
-    fn_10312090(t8, arg6, 0x400u, t5 << 4u, in_edx, &pnx_callee_edx);
+    pnx_esp = pnx_sp0_src - 0x18u;
+    fn_10312090(t8, arg6, 0x400u, t5 << 4u, (*out_edx), (uint32_t *)(uintptr_t)(out_edx));
     xi_st8(XI_PTR(unsigned char *, t8) + (1023), (uint8_t)(0u));
     xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (0)) * 4u + xi_ld32(self + (24))), (uint32_t)(arg7));
 L_10003889: ;

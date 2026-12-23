@@ -5,12 +5,10 @@
 #include "KaCompass_CheckJob_1021ef60.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
-void KaCompass_Exec(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+void KaCompass_Exec(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 double d1;
     double d10;
     double d11;
@@ -54,14 +52,14 @@ double d1;
     d1 = (double)(float)(double)(int32_t)xi_ld32(self + (28));
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t2 = CTkInputCtrl_fn_10014cf0(eax, 0u, pnx_st, pnx_top, 0u);
-    t3 = in_ecx;
-    t4 = machine_edx;
+    t3 = (*out_ecx);
+    t4 = (*out_edx);
     d5 = xi_fpop(pnx_st, pnx_top);
     d6 = xi_fr(pnx_fcw, d1 - d5);
     xi_fpush(pnx_st, pnx_top, d6);
-    t7 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
+    t7 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
     xi_st32(self + (28), (uint32_t)(t7));
     if ((int32_t)t7 > 0)
     {
@@ -85,14 +83,14 @@ L_1021f2b9: ;
     d11 = (double)(float)(double)(int32_t)xi_ld32(self + (28));
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    pnx_esp = pnx_sp0_src - 0x8u;
     t12 = CTkInputCtrl_fn_10014cf0(eax, 0u, pnx_st, pnx_top, 0u);
-    t13 = in_ecx;
-    t14 = machine_edx;
+    t13 = (*out_ecx);
+    t14 = (*out_edx);
     d15 = xi_fpop(pnx_st, pnx_top);
     d16 = xi_fr(pnx_fcw, d11 - d15);
     xi_fpush(pnx_st, pnx_top, d16);
-    t17 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
+    t17 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
     xi_st32(self + (28), (uint32_t)(t17));
     if ((int32_t)t17 > 0)
     {
@@ -118,8 +116,8 @@ L_1021f327: ;
         t21 = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10485643u)) != 0u;
     t22 = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10485642u)));
         t23 = (in_edx & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10485640u));
-        xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        (KaCompass_CheckJob(t23, t22, t21, pnx_st, pnx_top, 0u), 0u);
+        pnx_esp = pnx_sp0_src - 0x8u;
+        (KaCompass_CheckJob(t23, t22, t21, (pnx_esp - 0x10u), pnx_st, pnx_top, 0u), 0u);
         xi_st8(self + (13), (uint8_t)(2u));
     }
 L_1021f354: ;

@@ -5,8 +5,9 @@
 #include "registry_create_ffxi_key_wrapper_10018e50.h"
 #include "registry_create_ffxi_key_wrapper_wrapper_inner_step_10017590.h"
 
-void registry_create_ffxi_key_wrapper_wrapper(uint32_t param_1, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void registry_create_ffxi_key_wrapper_wrapper(uint32_t param_1, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -14,10 +15,10 @@ void registry_create_ffxi_key_wrapper_wrapper(uint32_t param_1, uint32_t in_esi,
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (registry_create_ffxi_key_wrapper((*out_ecx), in_esi, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    (registry_create_ffxi_key_wrapper((*out_ecx), in_esi, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_edx), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x10329ec0u));
       (WinMain_clear_global_indirect(), 0u);
-      registry_create_ffxi_key_wrapper_wrapper_inner_step(XI_CAST(unsigned char *, in_esi), 0u, (*out_edx), in_esi, &pnx_callee_edi, &pnx_callee_edx);
+      registry_create_ffxi_key_wrapper_wrapper_inner_step(XI_CAST(unsigned char *, in_esi), 0u, (*out_edx), in_esi, (pnx_esp - 0x4u), &pnx_callee_edi, &pnx_callee_edx);
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */
 }

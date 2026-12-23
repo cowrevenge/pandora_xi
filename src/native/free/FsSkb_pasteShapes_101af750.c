@@ -4,11 +4,10 @@
 #include "FsSkb_FsSkb_pasteShapes_inner_step_101aec30.h"
 #include "FsSkb_FsSkb_paste_shape_item_101af6f0.h"
 
-void FsSkb_pasteShapes(unsigned char *self, uint32_t arg2, uint32_t arg_0x4, uint32_t arg_0xc, uint32_t *out_ecx, uint32_t *out_edx)
+void FsSkb_pasteShapes(unsigned char *self, uint32_t arg2, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0xc, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
@@ -42,7 +41,7 @@ L_101af77a: ;
         t3 = xi_ld32(XI_PTR(unsigned char *, t2 * 4u + xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (24))) + (0))));
         t4 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (24))) + (0));
         arg_0xc = (uint32_t)(t3);
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         t5 = FsSkb_FsSkb_pasteShapes_inner_step(t2);
         if ((uint8_t)t5 == 0u)
         {
@@ -60,8 +59,8 @@ L_101af77a: ;
         t7 = arg_0xc;
         t8 = (t6 & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, eax) + (2));
         t9 = (t7 & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, eax) + (0));
-        xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-        (FsSkb_FsSkb_paste_shape_item(t9, t8, t7, t6, loc_14, 0u, ebx, edi, (*out_edx), 0u, 0u), 0u);
+        pnx_esp = pnx_sp0_src - 0x10u;
+        (FsSkb_FsSkb_paste_shape_item(t9, t8, t7, t6, loc_14, 0u, ebx, edi, (*out_edx), 0u, 0u, (pnx_esp - 0x18u)), 0u);
         t10 = arg_0x4 + 4u;
         arg_0x4 = (uint32_t)(t10);
         if ((int32_t)(edi + 1u) < (int32_t)arg2)

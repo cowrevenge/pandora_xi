@@ -3,12 +3,11 @@
 #include "D3DX_inflateSync_102f7518.h"
 #include "D3DX_inflateReset_102f6fbf.h"
 
-uint32_t D3DX_inflateSync(unsigned char *self, uint32_t edx, uint32_t entry_ebp, uint32_t entry_ebx, uint32_t entry_edi, uint32_t entry_edx, uint32_t entry_esi, uint32_t arg_0x4, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t D3DX_inflateSync(unsigned char *self, uint32_t edx, uint32_t entry_ebp, uint32_t entry_ebx, uint32_t entry_edi, uint32_t entry_edx, uint32_t entry_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 if ((uint32_t)(uintptr_t)(self) == 0u)
     {
         *out_ebx = entry_ebx;
@@ -101,7 +100,7 @@ if ((uint32_t)(uintptr_t)(self) == 0u)
     uint32_t saved_edi = xi_ld32(self + (8));
     uint32_t saved_ebx = xi_ld32(self + (20));
 
-    D3DX_inflateReset((uint32_t)(uintptr_t)(self), 0u, edx, &pnx_callee_edx);
+    D3DX_inflateReset((uint32_t)(uintptr_t)(self), 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_edx);
 
     uint32_t state2 = xi_ld32(self + (28));
 

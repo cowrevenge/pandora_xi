@@ -3,13 +3,12 @@
 #include "XiTextInputContext__getColor_101c6790.h"
 #include "CTkMsgWinData_fn_10129c70_10129c70.h"
 
-uint32_t XiTextInputContext__getColor(unsigned char *self, uint32_t in_edx, uint32_t arg_0x4)
+uint32_t XiTextInputContext__getColor(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4)
 {
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t t1;
     if ((uint32_t)(int8_t)arg_0x4 - 0x64u > 5u) goto L_101c67d8;
@@ -27,20 +26,20 @@ uint32_t eax;
     return 0;
 L_101c67a4: ;
     arg_0x4 = (uint32_t)(0xa0u);
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    return (uint32_t)(uintptr_t)(CTkMsgWinData_fn_10129c70(XI_CAST(struct CTkMsgWinData *, in_edx), (uint32_t)(uintptr_t)(self), in_edx, arg_0x4, &pnx_callee_ecx, &pnx_callee_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    return (uint32_t)(uintptr_t)(CTkMsgWinData_fn_10129c70(XI_CAST(struct CTkMsgWinData *, in_edx), (uint32_t)(uintptr_t)(self), in_edx, pnx_esp, arg_0x4, &pnx_callee_ecx, &pnx_callee_edx));
 L_101c67b1: ;
     arg_0x4 = (uint32_t)(0x9eu);
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    return (uint32_t)(uintptr_t)(CTkMsgWinData_fn_10129c70(XI_CAST(struct CTkMsgWinData *, in_edx), (uint32_t)(uintptr_t)(self), in_edx, arg_0x4, &pnx_callee_ecx, &pnx_callee_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    return (uint32_t)(uintptr_t)(CTkMsgWinData_fn_10129c70(XI_CAST(struct CTkMsgWinData *, in_edx), (uint32_t)(uintptr_t)(self), in_edx, pnx_esp, arg_0x4, &pnx_callee_ecx, &pnx_callee_edx));
 L_101c67be: ;
     arg_0x4 = (uint32_t)(0x9fu);
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    return (uint32_t)(uintptr_t)(CTkMsgWinData_fn_10129c70(XI_CAST(struct CTkMsgWinData *, in_edx), (uint32_t)(uintptr_t)(self), in_edx, arg_0x4, &pnx_callee_ecx, &pnx_callee_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    return (uint32_t)(uintptr_t)(CTkMsgWinData_fn_10129c70(XI_CAST(struct CTkMsgWinData *, in_edx), (uint32_t)(uintptr_t)(self), in_edx, pnx_esp, arg_0x4, &pnx_callee_ecx, &pnx_callee_edx));
 L_101c67cb: ;
     arg_0x4 = (uint32_t)(0xcfu);
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    return (uint32_t)(uintptr_t)(CTkMsgWinData_fn_10129c70(XI_CAST(struct CTkMsgWinData *, in_edx), (uint32_t)(uintptr_t)(self), in_edx, arg_0x4, &pnx_callee_ecx, &pnx_callee_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    return (uint32_t)(uintptr_t)(CTkMsgWinData_fn_10129c70(XI_CAST(struct CTkMsgWinData *, in_edx), (uint32_t)(uintptr_t)(self), in_edx, pnx_esp, arg_0x4, &pnx_callee_ecx, &pnx_callee_edx));
 L_101c67d8: ;
     return 0x80808080u;
     return eax;

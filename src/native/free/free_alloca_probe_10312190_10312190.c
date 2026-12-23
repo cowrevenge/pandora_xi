@@ -2,11 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_alloca_probe_10312190_10312190.h"
 
-void free_alloca_probe_10312190(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t machine_eax, uint32_t arg_0x0)
+void free_alloca_probe_10312190(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t machine_eax, uint32_t pnx_sp0_src, uint32_t arg_0x0)
 {
-    unsigned char pnx_frame[76];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 36;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 uint32_t eax;
     uint32_t ecx;
     uint32_t sp2;
@@ -25,11 +23,11 @@ E_10312190:
     if (in_eax < 0x1000u)
     {
         eax = in_eax;
-        ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4));
+        ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(4));
         goto L_103121b0;
     }
     eax = in_eax;
-    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4));
+    ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(4));
 L_1031219c: ;
 E_1031219c:
     t1 = xi_ld32(XI_PTR(unsigned char *, ecx) + (-4096));
@@ -46,6 +44,6 @@ E_103121b0:
     t2 = xi_ld32(XI_PTR(unsigned char *, ecx - eax));
     sp2 = ecx - eax;
     xi_st32(XI_PTR(unsigned char *, sp2) + (-4), (uint32_t)(arg_0x0));
-    if (sp2 - 4u != (uint32_t)(uintptr_t)(pnx_sp0 + (0))) XI_TRAP(0x103121beu, "returns from another frame");
+    if (sp2 - 4u != (uint32_t)(pnx_sp0_src + (uint32_t)(0))) XI_TRAP(0x103121beu, "returns from another frame");
     return;
 }

@@ -3,12 +3,11 @@
 #include "YkWndGuildBuyCtrl_DispFilter_shared_step_b_102092b0.h"
 #include "YkWndItemCtrlPlntSubC_make_list_inner_step_shared_step_100fcc50.h"
 
-uint32_t YkWndGuildBuyCtrl_DispFilter_shared_step_b(uint32_t in_eax, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t arg_0x4, uint32_t *out_eax)
+uint32_t YkWndGuildBuyCtrl_DispFilter_shared_step_b(uint32_t in_eax, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax)
 {
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t t1;
@@ -34,8 +33,8 @@ uint32_t eax;
 L_102092e6: ;
     t1 = arg_0x4;
     *out_eax = t1;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t2 = YkWndItemCtrlPlntSubC_make_list_inner_step_shared_step(0u, t1, 0x1202u, ecx, eax, ecx, in_esi, in_of, in_pf, in_sf, in_zf, eax, &pnx_callee_esi);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t2 = YkWndItemCtrlPlntSubC_make_list_inner_step_shared_step(0u, t1, 0x1202u, ecx, eax, ecx, in_esi, in_of, in_pf, in_sf, in_zf, eax, (pnx_esp - 0x10u), &pnx_callee_esi);
     return t2;
 L_102092da: ;
     if ((XI_GLOBAL(uint8_t, 0x10485642u)) != (uint8_t)eax) goto L_102092fb;

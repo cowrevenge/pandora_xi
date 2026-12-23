@@ -2,11 +2,10 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sound_thread_proc_inner_step_inner_step_1024c190.h"
 
-void sound_thread_proc_inner_step_inner_step(uint32_t in_edx, uint32_t *out_edx)
+void sound_thread_proc_inner_step_inner_step(uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
@@ -28,8 +27,8 @@ L_1024c1a8: ;
         {
             eax = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
             *out_edx = edx;
-            xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-            pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, 0x10388c18u + eax * 4u))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi + 4u));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+            pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, 0x10388c18u + eax * 4u))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi + 4u));
             t1 = (*out_edx);
             ecx = (XI_GLOBAL(uint32_t, 0x106690e8u));
             edx = t1;

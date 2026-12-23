@@ -5,11 +5,10 @@
 #include "CBaseList_GetHeadPositionI_10269b60.h"
 #include "CBaseList_GetI_10269bb0.h"
 
-uint32_t CBaseList_AddAfter_list(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CBaseList_AddAfter_list(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[84];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 44;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0xcu;
 uint32_t eax;
     uint32_t edx;
     uint32_t esi;
@@ -33,7 +32,7 @@ uint32_t eax;
     }
 E_10269eb0:
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
     t1 = (CBaseList_GetHeadPositionI(XI_CAST(uint32_t *, arg2), (uint32_t *)(uintptr_t)(out_eax)), 0u);
     t2 = (*out_edx);
     if (t1 == 0u)
@@ -49,10 +48,10 @@ L_10269eca: ;
 E_10269eca:
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
     t3 = (CBaseList_GetI(esi, (uint32_t *)(uintptr_t)(out_eax)), 0u);
     t4 = (*out_edx);
-    t5 = (uint32_t)(uintptr_t)((CBaseList_AddTail((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t4, t3, 0u, edx, esi, (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t5 = (uint32_t)(uintptr_t)((CBaseList_AddTail((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t4, t3, 0u, edx, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax)), 0u));
     if (t5 == 0u)
     {
         edx = t5;

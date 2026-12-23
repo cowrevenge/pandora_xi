@@ -5,8 +5,9 @@
 #include "file_buffer_free_101c8230.h"
 #include "operator_delete_10311bf0.h"
 
-void menu_levmeri2_OnDestroy_step_free_buffers(unsigned char *self, uint32_t entry_edi, uint32_t entry_esi, uint32_t in_edi, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_esi)
+void menu_levmeri2_OnDestroy_step_free_buffers(unsigned char *self, uint32_t entry_edi, uint32_t entry_esi, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_esi)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -25,7 +26,7 @@ void menu_levmeri2_OnDestroy_step_free_buffers(unsigned char *self, uint32_t ent
     *out_edi = xi_ld32(XI_PTR(unsigned char *, in_esi) + (24));
     if (in_edi != 0u)
     {
-        (file_buffer_free(XI_CAST(unsigned char *, in_edi), 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        (file_buffer_free(XI_CAST(unsigned char *, in_edi), 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, &pnx_callee_edx), 0u);
         operator_delete(in_edi, (*out_eax));
         xi_st32(XI_PTR(unsigned char *, in_esi) + (24), (uint32_t)(0u));
     }

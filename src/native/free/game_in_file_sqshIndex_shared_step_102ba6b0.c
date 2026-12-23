@@ -4,16 +4,15 @@
 #include "free_ftol_10311c6c_10311c6c.h"
 #include "game_in_file_sqshIndex_shared_step_step_sqshUtil_WeldVertices_shared_step_102ba7c0.h"
 
-void game_in_file_sqshIndex_shared_step(unsigned char *self, uint32_t arg4, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void game_in_file_sqshIndex_shared_step(unsigned char *self, uint32_t arg4, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[136];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 96;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x40u;
 double d1;
     double d11;
     double d13;
@@ -69,7 +68,7 @@ double d1;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     xi_fpush(pnx_st, pnx_top, x1);
-    xi_st32(pnx_sp0 + (-68), xi_ld32(pnx_sp0 + (-24)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x44u);
     t4 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
     t5 = (*out_ecx);
     t6 = (*out_edx);
@@ -94,7 +93,7 @@ double d1;
     *out_ecx = ecx;
     *out_edx = edx;
     xi_fpush(pnx_st, pnx_top, x1);
-    xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
+    pnx_esp = pnx_sp0_src - 0x18u;
     t8 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
     t9 = (*out_ecx);
     t10 = (*out_edx);
@@ -117,7 +116,7 @@ double d1;
         x1 = xi_fr(pnx_fcw, x0 / (double)xi_ldf32(XI_PTR(unsigned char *, ebp) + (24)));
     }
     xi_fpush(pnx_st, pnx_top, x1);
-    xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
+    pnx_esp = pnx_sp0_src - 0x18u;
     t12 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
     d13 = (XI_GLOBAL(double, 0x1032a108u));
     arg_0x4 = (uint32_t)(t12);
@@ -145,7 +144,7 @@ L_102ba774: ;
     esi = 0u;
 L_102ba776: ;
     xi_st32(pnx_sp0 + (-28), (uint32_t)(arg4));
-    xi_st32(pnx_sp0 + (-32), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (12))));
+    xi_st32(pnx_sp0 + (-32), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(12))));
     t17 = arg_0x8;
     xi_st32(pnx_sp0 + (-36), (uint32_t)(t17));
     t18 = arg_0x4;
@@ -156,8 +155,8 @@ L_102ba776: ;
     xi_st32(pnx_sp0 + (-56), (uint32_t)(edi));
     xi_st32(pnx_sp0 + (-60), (uint32_t)(ebx));
     xi_st32(pnx_sp0 + (-64), (uint32_t)(ebp));
-    xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    (game_in_file_sqshIndex_shared_step_step_sqshUtil_WeldVertices_shared_step(0u, ebp, ebx, edi, esi, loc_4, loc_8, t18, t17, (uint32_t)(uintptr_t)(pnx_sp0 + (12)), arg4, esi, ebp, ebx, edi, esi, loc_4, loc_8, t18, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    pnx_esp = pnx_sp0_src - 0x18u;
+    (game_in_file_sqshIndex_shared_step_step_sqshUtil_WeldVertices_shared_step(0u, ebp, ebx, edi, esi, loc_4, loc_8, t18, t17, (uint32_t)(pnx_sp0_src + (uint32_t)(12)), arg4, esi, (pnx_esp - 0x2cu), ebp, ebx, edi, esi, loc_4, loc_8, t18, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     if ((int32_t)(esi + 1u) < 15)
     {
         esi = esi + 1u;

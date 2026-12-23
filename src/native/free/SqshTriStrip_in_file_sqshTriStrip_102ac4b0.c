@@ -4,12 +4,11 @@
 #include "SqshTriStrip_in_file_sqshTriStrip_inner_step_102b44d0.h"
 #include "sqMemFree_10276110.h"
 
-void SqshTriStrip_in_file_sqshTriStrip(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void SqshTriStrip_in_file_sqshTriStrip(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[116];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 76;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x2cu;
 uint32_t eax;
     uint32_t edx;
     int64_t q2;
@@ -39,22 +38,22 @@ uint32_t eax;
         t3 = cow_qhi(q2) + (cow_qhi(q2) >> 0x1fu);
         xi_st32(pnx_sp0 + (-24), (uint32_t)(t3));
         *out_eax = cow_qhi(q2) >> 0x1fu;
-        xi_st32(pnx_sp0 + (-48), xi_ld32(pnx_sp0 + (-8)));
-        t4 = pnx_gcall(0x102b4500u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(t3), (uint32_t)(uintptr_t)(eax + 8u), (uint32_t)(uintptr_t)(t1), 0u);
-        xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4))));
-        xi_st32(pnx_sp0 + (-32), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4))));
-        *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4));
-        *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4));
-        xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-24)));
-        (SqshTriStrip_in_file_sqshTriStrip_inner_step(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4))), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)))), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x30u);
+        t4 = pnx_gcall_at(pnx_esp, 0x102b4500u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(t3), (uint32_t)(uintptr_t)(eax + 8u), (uint32_t)(uintptr_t)(t1), 0u);
+        xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-4))));
+        xi_st32(pnx_sp0 + (-32), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
+        *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-4));
+        *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(4));
+        pnx_esp = pnx_sp0_src - 0x8u;
+        (SqshTriStrip_in_file_sqshTriStrip_inner_step(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(4))), XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-4)))), 0u);
         t5 = (*out_ecx);
         t6 = (*out_edx);
         xi_st32(pnx_sp0 + (-36), (uint32_t)(0x530u));
         xi_st32(pnx_sp0 + (-40), (uint32_t)(0x103be980u));
         t7 = xi_ld32(XI_PTR(unsigned char *, arg1) + (72));
         xi_st32(pnx_sp0 + (-44), (uint32_t)(t7));
-        xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-32)));
-        t8 = sqMemFree(t7, 0x103be980u, 0x530u, 0u, eax, 0u, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        pnx_esp = pnx_sp0_src - 0x18u;
+        t8 = sqMemFree(t7, 0x103be980u, 0x530u, 0u, (pnx_esp - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         xi_st32(XI_PTR(unsigned char *, arg1) + (76), (uint32_t)(arg1));
         xi_st32(XI_PTR(unsigned char *, arg1) + (72), (uint32_t)(uintptr_t)(self));
         eax = t8;

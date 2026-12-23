@@ -11,7 +11,7 @@ const uint32_t sum = xi_ld32(self + (0)) + arg;
     *out_edx = arg;
     *out_ecx = (uint32_t)(uintptr_t)(self);
 
-    (void)(Time_Normalize((unsigned char *)(uintptr_t)(uintptr_t)(self), sum, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (void)(Time_Normalize((unsigned char *)(uintptr_t)(uintptr_t)(self), sum, (*out_eax), (*out_edx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
 
     *out_edx = (*out_edx);
     return (*out_eax);

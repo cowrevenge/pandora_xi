@@ -3,11 +3,9 @@
 #include "YmElem_YmElem_IsMasking_inner_step_100541c0.h"
 #include "CMoTask_Destructor_100747c0.h"
 
-void YmElem_YmElem_IsMasking_inner_step(uint32_t pnx_entry, struct YmElem *self, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void YmElem_YmElem_IsMasking_inner_step(uint32_t pnx_entry, struct YmElem *self, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t t1;
     ;
@@ -27,15 +25,15 @@ E_100541c0:
 E_100541d2:
     t1 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
     xi_st32(XI_PTR(unsigned char *, t1) + (168), (uint32_t)(0u));
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_edx = 0u;
-    CMoTask_Destructor((uint32_t)(uintptr_t)(self), t1, 0u); return;
+    CMoTask_Destructor((uint32_t)(uintptr_t)(self), t1, pnx_esp, (uint32_t *)(uintptr_t)(out_edx)); return;
     return;
 L_100541df: ;
 E_100541df:
     xi_st32(XI_PTR(unsigned char *, 0xa8u) + (0), (uint32_t)(0u));
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_edx = 0u;
-    CMoTask_Destructor((uint32_t)(uintptr_t)(self), 0u, 0u); return;
+    CMoTask_Destructor((uint32_t)(uintptr_t)(self), 0u, pnx_esp, (uint32_t *)(uintptr_t)(out_edx)); return;
     return;
 }

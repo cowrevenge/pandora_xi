@@ -3,8 +3,9 @@
 #include "XiFileBase_seek_101be540.h"
 #include "fn_10313d30_10313d30.h"
 
-void XiFileBase_seek(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void XiFileBase_seek(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -25,7 +26,7 @@ void XiFileBase_seek(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint3
         }
         uVar1 = 2;
       }
-      iVar2 = (fn_10313d30(param_1, param_2, uVar1, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+      iVar2 = (fn_10313d30(param_1, param_2, uVar1, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       *out_eax = (uint32_t)((-(uint32_t)(iVar2 != 0) & 0xfffffffe) + 1); return;
 /* COW_LIFTED END */
 }

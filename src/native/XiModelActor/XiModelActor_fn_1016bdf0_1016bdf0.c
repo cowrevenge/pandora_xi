@@ -3,11 +3,10 @@
 #include "XiModelActor_fn_1016bdf0_1016bdf0.h"
 #include "dbg_draw_1016c060.h"
 
-void XiModelActor_fn_1016bdf0(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void XiModelActor_fn_1016bdf0(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[252];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 212;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0xb4u;
 double d1;
     double d2;
     double d3;
@@ -101,7 +100,7 @@ E_1016bdf0:
     xi_stf32(pnx_sp0 + (-96), (float)((float)d2));
     d3 = (double)(float)-(double)xi_ldf32(XI_PTR(unsigned char *, arg3) + (4));
     xi_stf32(pnx_sp0 + (-92), (float)((float)d3));
-    xi_st32(pnx_sp0 + (-172), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-144))));
+    xi_st32(pnx_sp0 + (-172), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-144))));
     xi_st32(pnx_sp0 + (-176), (uint32_t)(arg1));
     xi_st32(pnx_sp0 + (-180), (uint32_t)(arg1));
     xi_st32(pnx_sp0 + (-140), (uint32_t)(0u));
@@ -114,8 +113,8 @@ E_1016bdf0:
     xi_st32(pnx_sp0 + (-108), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-100), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-88), (uint32_t)(cow_f2bits(d1)));
-    xi_st32(pnx_sp0 + (-184), xi_ld32(pnx_sp0 + (-168)));
-    (dbg_draw(arg1, arg1, (uint32_t)(uintptr_t)(pnx_sp0 + (-144)), ebx, edi, 0u, arg1, pnx_st, pnx_top, 0u), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xa8u);
+    (dbg_draw(arg1, arg1, (uint32_t)(pnx_sp0_src + (uint32_t)(-144)), ebx, edi, 0u, (pnx_esp - 0x10u), arg1, pnx_st, pnx_top, 0u), 0u);
 E_1016becc:
     xi_st32(pnx_sp0 + (-72), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-64), (uint32_t)(0u));
@@ -139,10 +138,10 @@ E_1016becc:
     xi_stf32(pnx_sp0 + (-44), (float)((float)d7));
     xi_stf32(pnx_sp0 + (-36), (float)((float)(double)(float)d5));
     xi_st32(pnx_sp0 + (-148), (uint32_t)(4u));
-    t8 = arg1 - ((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-144)));
+    t8 = arg1 - ((uint32_t)(pnx_sp0_src + (uint32_t)(-144)));
     xi_st32(pnx_sp0 + (-80), (uint32_t)(t8));
     ebp = t8;
-    edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-144));
+    edi = (uint32_t)(pnx_sp0_src + (uint32_t)(-144));
     loc_7c = 0x3f800000u;
     loc_68 = 0x3f800000u;
     loc_54 = 0x3f800000u;
@@ -160,7 +159,7 @@ E_1016becc:
 L_1016bf8e: ;
 E_1016bf8e:
     xi_st32(pnx_sp0 + (-152), (uint32_t)(4u));
-    ebx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-76));
+    ebx = (uint32_t)(pnx_sp0_src + (uint32_t)(-76));
     ebp = ebp + edi;
     loc_98 = 4u;
 L_1016bf9c: ;

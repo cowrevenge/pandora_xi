@@ -10,7 +10,7 @@ uint32_t FsTextInput_FsTextInput_getCandidateListIndex(struct FsTextInput *self,
     *out_esi = (uint32_t)(uintptr_t)(self);
 
     /* Original: call 0x101b6e90 with no stack arguments.  It is reached with ecx == self. */
-    const uint32_t ok = (FsTextInput_get_wordCompletionOn(XI_PTRP(uint32_t *, self), 0u, &pnx_callee_eax), 0u);
+    const uint32_t ok = (FsTextInput_get_wordCompletionOn(XI_PTRP(uint32_t *, self), &pnx_callee_eax), 0u);
 
     /* Original restores esi with pop esi before returning. */
     *out_esi = saved_esi;

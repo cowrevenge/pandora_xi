@@ -3,7 +3,7 @@
 #include "YkPartyListBase_CheckPartyActor_10203520.h"
 #include "YkPartyListBase_fn_10203540_10203540.h"
 
-void YkPartyListBase_CheckPartyActor(uint32_t param_1, uint32_t in_ecx, uint32_t in_edx)
+void YkPartyListBase_CheckPartyActor(uint32_t param_1, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control

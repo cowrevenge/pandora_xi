@@ -3,12 +3,11 @@
 #include "atrac3_enc_band_energy_first_pass_102cf7b0.h"
 #include "atrac3_enc_sum_doubled_first_pass_102cf910.h"
 
-void atrac3_enc_band_energy_first_pass(unsigned char *self, uint32_t in_edx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_ecx, uint32_t *out_edx)
+void atrac3_enc_band_energy_first_pass(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
@@ -40,19 +39,19 @@ uint32_t eax;
 L_102cf7c3: ;
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-28)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t1 = (atrac3_enc_sum_doubled_first_pass(XI_CAST(uint32_t *, edi), &pnx_callee_eax), 0u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     *out_edx = t3;
-    xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-32)));
+    pnx_esp = pnx_sp0_src - 0x1cu;
     t4 = (atrac3_enc_sum_doubled_first_pass(XI_CAST(uint32_t *, edi + 0x10u), &pnx_callee_eax), 0u);
     t5 = (*out_edx);
     *out_ecx = edi + 0x20u;
-    xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-36)));
+    pnx_esp = pnx_sp0_src - 0x20u;
     t6 = (atrac3_enc_sum_doubled_first_pass(XI_CAST(uint32_t *, edi + 0x20u), &pnx_callee_eax), 0u);
     t7 = (*out_ecx);
-    xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-40)));
+    pnx_esp = pnx_sp0_src - 0x24u;
     t8 = (atrac3_enc_sum_doubled_first_pass(XI_CAST(uint32_t *, edi + 0x30u), &pnx_callee_eax), 0u);
     t9 = (t1 >> 0x18u) * 3u - 0x16cu;
     arg_0x8 = (uint32_t)(t9);

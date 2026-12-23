@@ -3,11 +3,10 @@
 #include "chat_text_truncate_display_1018fcd0.h"
 #include "FsPhraseConstructor_fn_1018fa80_1018fa80.h"
 
-uint32_t chat_text_truncate_display(uint32_t in_df, uint32_t in_edx, uint32_t arg_0x4, uint32_t *out_edx)
+uint32_t chat_text_truncate_display(uint32_t in_df, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 unsigned af;
     unsigned cf;
     uint32_t eax;
@@ -54,8 +53,8 @@ unsigned af;
 L_1018fcf0: ;
     t3 = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, ebx + esi));
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t4 = FsPhraseConstructor_fn_1018fa80(t3, 0u, edx, edx, (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t4 = FsPhraseConstructor_fn_1018fa80(t3, 0u, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx));
     t5 = (*out_edx);
     if ((int32_t)(esi + t4) > (int32_t)arg_0x4)
     {

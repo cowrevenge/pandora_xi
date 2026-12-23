@@ -3,12 +3,11 @@
 #include "YkWndMapMain_fn_101f8d50_101f8d50.h"
 #include "YkWndMapMain_AddMark_iiss_101f8cf0.h"
 
-void YkWndMapMain_fn_101f8d50(uint32_t pnx_entry, struct YkWndMapMain *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_esi, uint32_t machine_esi, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t *out_esi)
+void YkWndMapMain_fn_101f8d50(uint32_t pnx_entry, struct YkWndMapMain *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t *out_esi)
 {
     uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[96];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 56;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x18u;
 uint32_t eax;
     uint32_t loc_4;
     uint32_t t1;
@@ -38,11 +37,11 @@ E_101f8d5d:
         xi_st32(pnx_sp0 + (-8), (uint32_t)(t1));
         t2 = arg_0xc;
         xi_st32(pnx_sp0 + (-12), (uint32_t)(t2));
-        xi_st32(pnx_sp0 + (-16), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (16))));
-        xi_st32(pnx_sp0 + (-20), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (12))));
+        xi_st32(pnx_sp0 + (-16), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(16))));
+        xi_st32(pnx_sp0 + (-20), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(12))));
         xi_st32(pnx_sp0 + (-24), (uint32_t)(eax));
-        xi_st32(pnx_sp0 + (-28), xi_ld32(pnx_sp0 + (-12)));
-        pnx_gcall(0x101f7570u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0 + (12))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0 + (16))));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
+        pnx_gcall_at(pnx_esp, 0x101f7570u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(12))), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(16))));
 E_101f8d77:
         t3 = arg_0x10;
         xi_st32(pnx_sp0 + (-8), (uint32_t)(t3));
@@ -50,8 +49,8 @@ E_101f8d77:
         xi_st32(pnx_sp0 + (-12), (uint32_t)(t4));
         xi_st32(pnx_sp0 + (-16), (uint32_t)(arg2));
         xi_st32(pnx_sp0 + (-20), (uint32_t)(arg1));
-        xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-4)));
-        (YkWndMapMain_AddMark_iiss((uint32_t)(uintptr_t)(self), arg1, arg2, t4, t3, eax, &pnx_callee_edx), 0u);
+        pnx_esp = pnx_sp0_src - 0x4u;
+        (YkWndMapMain_AddMark_iiss((uint32_t)(uintptr_t)(self), arg1, arg2, t4, t3, eax, (pnx_esp - 0x14u), &pnx_callee_edx), 0u);
         loc_4 = xi_ld32(pnx_sp0 + (-4));
     }
 E_101f8d95:

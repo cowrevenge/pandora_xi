@@ -4,12 +4,11 @@
 #include "KzMotionQueList_GetTail_1001b1a0.h"
 #include "XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack_1002b5a0.h"
 
-void XiSkeletonActor_CXiSkeletonActor_CopyModelValuesTo(struct XiSkeletonActor *self, uint32_t arg1, uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
+void XiSkeletonActor_CXiSkeletonActor_CopyModelValuesTo(struct XiSkeletonActor *self, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 double d11;
     uint32_t eax;
     uint32_t ebx;
@@ -32,7 +31,7 @@ double d11;
         edi = 0u;
 L_100cb3a4: ;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         t1 = (XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x674u), &pnx_callee_eax), 0u);
         t2 = (*out_edx);
         if (xi_ld32(XI_PTR(unsigned char *, t1) + (0)) == 0u)
@@ -44,7 +43,7 @@ L_100cb3a4: ;
             edx = t2;
             ebx = xi_ld32(XI_PTR(unsigned char *, t1) + (0));
             *out_edx = edx;
-            xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+            pnx_esp = pnx_sp0_src - 0x10u;
             t3 = (XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack(arg1 + 0x674u, &pnx_callee_eax), 0u);
             t4 = (*out_edx);
             if (xi_ld32(XI_PTR(unsigned char *, t3) + (0)) == 0u)
@@ -56,7 +55,7 @@ L_100cb3a4: ;
                 edx = t4;
                 esi = xi_ld32(XI_PTR(unsigned char *, t3) + (0));
                 *out_edx = edx;
-                xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+                pnx_esp = pnx_sp0_src - 0x10u;
                 t5 = (KzMotionQueList_GetTail(XI_CAST(uint32_t *, ebx + edi + 0x24u), &pnx_callee_eax), 0u);
                 t6 = (*out_edx);
                 *out_edx = t6;
@@ -76,8 +75,8 @@ L_100cb3a4: ;
                     {
                         *out_edx = xi_ld32(XI_PTR(unsigned char *, ebx) + (0));
                         t9 = xi_ld32(XI_PTR(unsigned char *, ebx) + (0));
-                        xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-                        pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t9) + (48))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(ebx));
+                        pnx_esp = pnx_sp0_src - 0x10u;
+                        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t9) + (48))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(ebx));
                         t10 = (*out_edx);
                         d11 = xi_fpop(pnx_st, pnx_top);
                         xi_stf32(XI_PTR(unsigned char *, esi) + (36), (float)((float)d11));

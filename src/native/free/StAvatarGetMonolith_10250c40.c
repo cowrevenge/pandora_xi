@@ -3,11 +3,10 @@
 #include "StAvatarGetMonolith_10250c40.h"
 #include "StAvatarGetMonolith_shared_step_10274d40.h"
 
-uint32_t StAvatarGetMonolith(uint32_t pnx_entry, uint32_t arg4, uint32_t arg5, uint32_t arg2, uint32_t in_eax, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_esi, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t StAvatarGetMonolith(uint32_t pnx_entry, uint32_t arg4, uint32_t arg5, uint32_t arg2, uint32_t in_eax, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[76];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 36;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
 double d2;
     double d5;
     uint32_t eax;
@@ -159,7 +158,7 @@ E_10250cd2:
     }
 E_10250cd4:
     t3 = 0x103890fcu + esi * 0x24u;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     (StAvatarGetMonolith_shared_step(XI_CAST(uint32_t *, arg5), XI_CAST(uint32_t *, t3)), 0u);
 E_10250ce9:
     *out_esi = in_esi;
@@ -242,7 +241,7 @@ E_10250d60:
 L_10250d7b: ;
 E_10250d7b:
     t6 = 0x103890fcu + eax * 4u;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     (StAvatarGetMonolith_shared_step(XI_CAST(uint32_t *, arg5), XI_CAST(uint32_t *, t6)), 0u);
 E_10250d8d:
 L_10250d90: ;

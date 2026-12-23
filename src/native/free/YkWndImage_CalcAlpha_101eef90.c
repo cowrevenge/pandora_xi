@@ -4,11 +4,10 @@
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
-void YkWndImage_CalcAlpha(unsigned char *self, uint32_t in_edx, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+void YkWndImage_CalcAlpha(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 double d13;
     double d14;
     double d21;
@@ -61,7 +60,7 @@ double d13;
     t3 = ((-((eax & 0x2000u) != 0u) & 0xffffff00u) | (-((eax & 0x2000u) != 0u) & 0xf7u)) + 0xcu;
     *out_ecx = ecx;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t4 = CTkInputCtrl_fn_10014cf0(t3, 0u, pnx_st, pnx_top, 0u);
     t5 = (*out_ecx);
     t6 = (*out_edx);
@@ -82,7 +81,7 @@ double d13;
 L_101ef008: ;
     *out_ecx = ecx;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    pnx_esp = pnx_sp0_src - 0x8u;
     t10 = CTkInputCtrl_fn_10014cf0(eax, 0u, pnx_st, pnx_top, 0u);
     t11 = (*out_ecx);
     t12 = (*out_edx);
@@ -123,7 +122,7 @@ L_101ef05f: ;
     arg_0x4 = (float)((float)(double)(int32_t)t17);
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    pnx_esp = pnx_sp0_src - 0x8u;
     t18 = CTkInputCtrl_fn_10014cf0(eax, 0u, pnx_st, pnx_top, 0u);
     t19 = (*out_ecx);
     t20 = (*out_edx);

@@ -3,11 +3,10 @@
 #include "SynthFavoriteToggleMenuSubC_make_list_inner_step_a_100fdad0.h"
 #include "SynthFavoriteToggleMenuSubC_make_list_inner_step_a_inner_step_100fda90.h"
 
-uint32_t SynthFavoriteToggleMenuSubC_make_list_inner_step_a(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_esi)
+uint32_t SynthFavoriteToggleMenuSubC_make_list_inner_step_a(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[76];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 36;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
 uint32_t eax;
     uint32_t ecx;
     uint32_t t1;
@@ -33,7 +32,7 @@ E_100fdae1:
     t1 = xi_divs((uint16_t)arg3, 3u);
     t2 = xi_mods((uint16_t)arg3, 3u);
     *out_eax = t1;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t3 = SynthFavoriteToggleMenuSubC_make_list_inner_step_a_inner_step(0u, arg1, t1, ecx);
     if ((int32_t)t3 <= (int32_t)t2)
     {

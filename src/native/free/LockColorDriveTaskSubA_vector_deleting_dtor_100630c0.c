@@ -3,8 +3,9 @@
 #include "LockColorDriveTaskSubA_vector_deleting_dtor_100630c0.h"
 #include "LockColorDriveTaskSubA_vector_deleting_dtor_step_GetCaster_10061ab0.h"
 
-uint32_t LockColorDriveTaskSubA_vector_deleting_dtor(unsigned char *self, uint32_t flag, uint32_t eax, uint32_t ecx, uint32_t edi, uint32_t esi)
+uint32_t LockColorDriveTaskSubA_vector_deleting_dtor(unsigned char *self, uint32_t flag, uint32_t eax, uint32_t ecx, uint32_t edi, uint32_t esi, uint32_t pnx_sp0_src)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t adjusted_self = 0u;
@@ -30,14 +31,14 @@ adjusted_self = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t
             do
             {
                 esi_val -= 0x78u;
-                (LockColorDriveTaskSubA_vector_deleting_dtor_step_GetCaster(XI_CAST(unsigned char *, esi_val), 0, &pnx_callee_eax, &pnx_callee_edx), 0u);
+                (LockColorDriveTaskSubA_vector_deleting_dtor_step_GetCaster(XI_CAST(unsigned char *, esi_val), 0, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_edx), 0u);
                 edi_val--;
             } while (edi_val != 0);
         }
         
         if (flag & 1u)
         {
-            pnx_gcall(0x1002c8e0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(ebp_val));
+            pnx_gcall_at(pnx_esp, 0x1002c8e0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(ebp_val));
         }
         
         return ebp_val;
@@ -45,11 +46,11 @@ adjusted_self = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t
     else
     {
         uint32_t esi_val = adjusted_self;
-        (LockColorDriveTaskSubA_vector_deleting_dtor_step_GetCaster(XI_CAST(unsigned char *, esi_val), 0, &pnx_callee_eax, &pnx_callee_edx), 0u);
+        (LockColorDriveTaskSubA_vector_deleting_dtor_step_GetCaster(XI_CAST(unsigned char *, esi_val), 0, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_edx), 0u);
         
         if (flag & 1u)
         {
-            pnx_gcall(0x10028710u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi_val));
+            pnx_gcall_at(pnx_esp, 0x10028710u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi_val));
         }
         
         return esi_val;

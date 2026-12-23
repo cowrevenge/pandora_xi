@@ -7,14 +7,13 @@
 #include "YkWndSearchList_open_name_search_inner_step_10108010.h"
 #include "YkWndSearchList_open_name_search_read_members_helper_10108030.h"
 
-uint32_t YkWndSearchList_YkWndSearchList_open_name_search(uint32_t pnx_entry, struct YkWndSearchList *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t YkWndSearchList_YkWndSearchList_open_name_search(uint32_t pnx_entry, struct YkWndSearchList *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[76];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 36;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
 uint32_t eax;
     uint32_t t1;
     uint32_t t10;
@@ -48,8 +47,8 @@ E_1020c39c:
 E_1020c3a5:
     *out_eax = eax;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t1 = (YkWndSearchList_InitInfo(XI_PTRP(unsigned char *, self), 1u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+    t1 = (YkWndSearchList_InitInfo(XI_PTRP(unsigned char *, self), 1u, 0u, (*out_edx), 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     *out_ecx = t2;
@@ -59,16 +58,16 @@ E_1020c3a5:
     t6 = (*out_edx);
     *out_ecx = t5;
     *out_edx = t6;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
+    pnx_esp = pnx_sp0_src - 0xcu;
     t7 = (YkWndSearchList_open_name_search_read_members_helper(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)(self) + 0x5cu), (uint32_t *)(uintptr_t)(out_eax)), 0u);
     t8 = (*out_ecx);
     t9 = (*out_edx);
     *out_edx = t9;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
+    pnx_esp = pnx_sp0_src - 0x10u;
     t10 = YkWndSearchList_open_name_search_inner_step((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x5cu));
     t11 = (*out_edx);
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-8)));
-    t12 = (YkWndSearchList_OpenSearch(0u, XI_PTRP(unsigned char *, self), 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x5cu), 1u, 0u, 0u, 0u, in_df, t10, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+    t12 = (YkWndSearchList_OpenSearch(0u, XI_PTRP(unsigned char *, self), 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x5cu), 1u, 0u, 0u, 0u, in_df, t10, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_esi, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     *out_esi = in_esi;
     *out_edi = in_edi;
     return (t12 & 0xffffff00u) | 1u;

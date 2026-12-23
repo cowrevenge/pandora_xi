@@ -7,11 +7,10 @@
 #include "KaMenuAbility_set_list_count_and_cursor_inner_step_102256c0.h"
 #include "KaMenuMagicSel_fn_10221900_10221900.h"
 
-void KaMenuAbility_set_list_count_and_cursor(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void KaMenuAbility_set_list_count_and_cursor(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[96];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 56;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x18u;
 uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
@@ -58,10 +57,10 @@ E_1022570c:
 E_1022571a:
                 *out_eax = eax + 4u;
                 t1 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
-                xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-24)));
-    t2 = (uint32_t)(uintptr_t)((KaListBox_free_buffers((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
+    t2 = (uint32_t)(uintptr_t)((KaListBox_free_buffers((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
                 t3 = (*out_edx);
-                (KaMenuMagicSel_fn_10221900((uint32_t)(uintptr_t)(self), 0x102257d0u, t1, 0u, ebx, edi, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                (KaMenuMagicSel_fn_10221900((uint32_t)(uintptr_t)(self), 0x102257d0u, t1, 0u, ebx, edi, 0u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                 ebx = 0u;
                 ebp = t1;
                 edi = 0u;
@@ -72,12 +71,12 @@ E_1022574b:
                 t4 = xi_ld16(XI_PTR(unsigned char *, ebx + (XI_GLOBAL(uint32_t, 0x1066715cu))));
                 *out_eax = loc_4;
                 *out_ecx = t4;
-                xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (0)));
-                t5 = pnx_gcall(0x10225600u, 0x0u, 0u, 0u, 0u, 9u, (uint32_t)(uintptr_t)(t4), (uint32_t)(uintptr_t)(ebp), (uint32_t)(uintptr_t)(loc_4), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_ebp), (uint32_t)(uintptr_t)(in_ebx), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(loc_8), (uint32_t)(uintptr_t)(loc_4));
+                pnx_esp = pnx_sp0_src - 0x0u;
+                t5 = pnx_gcall_at(pnx_esp, 0x10225600u, 0x0u, 0u, 0u, 0u, 9u, (uint32_t)(uintptr_t)(t4), (uint32_t)(uintptr_t)(ebp), (uint32_t)(uintptr_t)(loc_4), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_ebp), (uint32_t)(uintptr_t)(in_ebx), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(loc_8), (uint32_t)(uintptr_t)(loc_4));
                 t6 = (*out_ecx);
                 *out_eax = arg1;
                 *out_edx = t5;
-                xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-36)));
+                pnx_esp = pnx_sp0_src - 0x24u;
                 t7 = (KaMenuAbility_set_list_count_and_cursor_inner_step(t5, arg1, (uint32_t *)(uintptr_t)(out_eax)), 0u);
                 t8 = (*out_edx);
                 if ((uint8_t)t7 == 0u)
@@ -118,10 +117,10 @@ E_10225792:
                 }
 E_1022579d:
                 *out_eax = eax;
-                xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-24)));
-    t9 = (uint32_t)(uintptr_t)((KaListBox_SetListCnt((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edi, 0u, edi, edx, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
+    t9 = (uint32_t)(uintptr_t)((KaListBox_SetListCnt((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edi, 0u, edi, edx, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
                 xi_st32(self + (88), (uint32_t)(1u));
-                (KaListBox_SetCursor((unsigned char *)(uintptr_t)(uintptr_t)(self), arg2, eax, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                (KaListBox_SetCursor((unsigned char *)(uintptr_t)(uintptr_t)(self), arg2, eax, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             }
         }
     }

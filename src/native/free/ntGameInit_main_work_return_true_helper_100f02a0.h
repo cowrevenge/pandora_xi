@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void ntGameInit_main_work_return_true_helper(uint32_t in_eax, uint32_t *out_eax);
+void ntGameInit_main_work_return_true_helper(uint32_t *out_eax);

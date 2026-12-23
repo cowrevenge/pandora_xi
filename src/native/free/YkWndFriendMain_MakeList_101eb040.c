@@ -3,11 +3,10 @@
 #include "YkWndFriendMain_MakeList_101eb040.h"
 #include "YkWndListItem_Set_101f4b20.h"
 
-uint32_t YkWndFriendMain_MakeList(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t YkWndFriendMain_MakeList(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t edx;
     uint32_t t1;
@@ -29,19 +28,19 @@ uint32_t eax;
     xi_st32(XI_PTR(unsigned char *, arg1) + (72), (uint32_t)(t3));
     t4 = xi_ld32(XI_PTRP(unsigned char *, arg2 * 4u + (uint32_t)(uintptr_t)(self) + 0x90u));
     *out_eax = t4;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t5 = (YkWndListItem_Set(XI_CAST(unsigned char *, arg1), 0u, 0x20u, t4, 0x80808080u, t2, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t6 = (*out_ecx);
     t7 = (*out_edx);
     *out_edx = t7;
-    t8 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xeu, 0x2cu);
+    t8 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xeu, 0x2cu);
     t9 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, arg1) + (76), (uint32_t)(t8));
     if (xi_ld8(XI_PTRP(unsigned char *, arg2 + (uint32_t)(uintptr_t)(self) + 0xa4u)) != 0u)
     {
         eax = (t8 & 0xffffff00u) | xi_ld8(XI_PTRP(unsigned char *, arg2 + (uint32_t)(uintptr_t)(self) + 0xa4u));
         edx = t9;
-        xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
+        pnx_esp = pnx_sp0_src - 0xcu;
         (YkWndListItem_Set(XI_CAST(unsigned char *, arg1), 5u, 1u, 0x10381fbcu, 0x80808080u, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     }
     t10 = xi_ld32(self + (84)) + 1u;

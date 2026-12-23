@@ -3,12 +3,11 @@
 #include "YmGenerater_fn_10053450_10053450.h"
 #include "AttachNotify_CopyFields_1003c740.h"
 
-void YmGenerater_fn_10053450(struct YmGenerater *self, uint32_t arg1, uint32_t *out_edx)
+void YmGenerater_fn_10053450(struct YmGenerater *self, uint32_t arg1, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t edx;
     uint32_t t1;
@@ -67,7 +66,7 @@ uint32_t eax;
     t4 = xi_ld32(XI_PTR(unsigned char *, arg1) + (44));
     self->field_0x2c = (uint32_t)(t4);
 ;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     (AttachNotify_CopyFields(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x30u), arg1 + 0x30u, &pnx_callee_edx), 0u);
     t5 = xi_ld32(XI_PTR(unsigned char *, arg1) + (112));
     self->field_0x70 = (uint32_t)(t5);

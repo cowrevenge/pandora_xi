@@ -2,11 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "c_D3DXQuaternionRotationMatrix_102d8a8f.h"
 
-void c_D3DXQuaternionRotationMatrix(uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t arg_0x4, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
+void c_D3DXQuaternionRotationMatrix(uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[120];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 80;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 double d1;
     double d10;
     double d11;
@@ -71,25 +69,25 @@ double d1;
             loc_c_f = d10;
             ebx = 0u;
         }
-        d12 = (double)xi_ldf32(XI_PTR(unsigned char *, ebx * 4u + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20))));
+        d12 = (double)xi_ldf32(XI_PTR(unsigned char *, ebx * 4u + (uint32_t)(pnx_sp0_src + (uint32_t)(-20))));
         arg_0x8 = (uint32_t)(ebx);
         if (xi_fsw(d12, loc_c_f, (*pnx_top), 0u, in_fswx) >> 8u & 1u)
         {
             arg_0x8 = (uint32_t)(2u);
             ebx = 2u;
         }
-        t13 = xi_ld32(XI_PTR(unsigned char *, ebx * 4u + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-32))));
+        t13 = xi_ld32(XI_PTR(unsigned char *, ebx * 4u + (uint32_t)(pnx_sp0_src + (uint32_t)(-32))));
         xi_st32(pnx_sp0 + (-8), (uint32_t)(t13));
-        d14 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, sqrt(xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, ebx * 4u + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20)))) + (double)(XI_GLOBAL(float, 0x1032961cu))))) * (double)(XI_GLOBAL(float, 0x10329a08u)));
+        d14 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, sqrt(xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, ebx * 4u + (uint32_t)(pnx_sp0_src + (uint32_t)(-20)))) + (double)(XI_GLOBAL(float, 0x1032961cu))))) * (double)(XI_GLOBAL(float, 0x10329a08u)));
         t15 = arg_0x4;
         xi_stf32(XI_PTR(unsigned char *, ebx * 4u + t15), (float)((float)d14));
-        t16 = xi_ld32(XI_PTR(unsigned char *, ((uint32_t)(uintptr_t)(pnx_sp0) + (0)) + t13 * 4u - 0x20u)) << 2u;
+        t16 = xi_ld32(XI_PTR(unsigned char *, (pnx_sp0_src + (uint32_t)(0)) + t13 * 4u - 0x20u)) << 2u;
         t17 = arg_0x8;
-        t18 = xi_ld32(XI_PTR(unsigned char *, ((uint32_t)(uintptr_t)(pnx_sp0) + (0)) + t13 * 4u - 0x20u));
+        t18 = xi_ld32(XI_PTR(unsigned char *, (pnx_sp0_src + (uint32_t)(0)) + t13 * 4u - 0x20u));
         d19 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, ebx * 4u + ecx + t13 * 0x10u)) + (double)xi_ldf32(XI_PTR(unsigned char *, ebx * 0x10u + ecx + t13 * 4u))) * xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x10329ce4u)) / d14));
         d20 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x10329ce4u)) / d14);
         arg_0x4 = (uint32_t)(t16);
-        t21 = xi_ld32(XI_PTR(unsigned char *, ((uint32_t)(uintptr_t)(pnx_sp0) + (0)) + t13 * 4u - 0x20u));
+        t21 = xi_ld32(XI_PTR(unsigned char *, (pnx_sp0_src + (uint32_t)(0)) + t13 * 4u - 0x20u));
         xi_stf32(XI_PTR(unsigned char *, t13 * 4u + t15), (float)((float)d19));
         t22 = arg_0x4;
         d23 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, ecx + t17 * 4u + t18 * 0x10u)) + (double)xi_ldf32(XI_PTR(unsigned char *, ebx * 0x10u + ecx + t21 * 4u))) * d20);

@@ -3,12 +3,13 @@
 #include "CTkMenuMng_OnCalc_forward_helper_a_10226540.h"
 #include "CTkMenuMng_OnCalc_forward_helper_a_inner_step_10226e30.h"
 
-void CTkMenuMng_OnCalc_forward_helper_a(uint32_t in_eax, uint32_t in_edx)
+void CTkMenuMng_OnCalc_forward_helper_a(uint32_t in_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
-    pnx_tail_10226e30_10226540((uint32_t)(uintptr_t)(0x10667044u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u));
+    pnx_tail_10226e30_10226540((uint32_t)(uintptr_t)(0x10667044u), (uint32_t)(uintptr_t)(in_eax), (uint32_t)(uintptr_t)(&pnx_callee_edx));
     return;
       return;
 /* COW_LIFTED END */

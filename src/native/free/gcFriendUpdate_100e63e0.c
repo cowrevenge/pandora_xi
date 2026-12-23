@@ -9,11 +9,10 @@
 #include "gcFriendChrUpdateBussyCheck_100e67e0.h"
 #include "gcFriendChrUpdateTimingCheck_100e6790.h"
 
-uint32_t gcFriendUpdate(uint32_t pnx_entry, unsigned char *self, uint32_t in_cf, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t gcFriendUpdate(uint32_t pnx_entry, unsigned char *self, uint32_t in_cf, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[104];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 64;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x20u;
 unsigned cf;
     uint32_t eax;
     uint32_t ebp;
@@ -131,7 +130,7 @@ E_100e640f:
         *out_eax = eax;
         *out_ecx = (uint32_t)(uintptr_t)(self);
         *out_edx = in_edx;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
         t2 = (gcFriendChrUpdateTimingCheck(eax, ecx, edx, (uint32_t *)(uintptr_t)(out_eax)), 0u);
         t3 = (*out_ecx);
         t4 = (*out_edx);
@@ -157,8 +156,8 @@ E_100e6440:
         *out_ecx = ecx;
         *out_edx = edx;
         t9 = (XI_GLOBAL(uint32_t, 0x104df770u));
-        xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-32)));
-        t10 = pnx_gcall(0x100e7b20u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ebp), (uint32_t)(uintptr_t)(t8));
+        pnx_esp = pnx_sp0_src - 0x20u;
+        t10 = pnx_gcall_at(pnx_esp, 0x100e7b20u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ebp), (uint32_t)(uintptr_t)(t8));
         t11 = (*out_ecx);
         t12 = (*out_edx);
         eax = t10;
@@ -241,7 +240,7 @@ E_100e6508:
                 *out_eax = eax;
                 *out_ecx = ecx;
                 *out_edx = edx;
-                xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
+                pnx_esp = pnx_sp0_src - 0x20u;
                 t17 = NetCellFont_ClearBit0Slot((uint32_t)(uint16_t)(ebp));
                 t18 = (*out_ecx);
                 t19 = (*out_edx);
@@ -285,14 +284,14 @@ E_100e6556:
 E_100e6560:
                                 *out_edi = 0u;
                                 *out_eax = eax;
-                                xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
+                                pnx_esp = pnx_sp0_src - 0x20u;
                                 t20 = (gcCacheGetQueryIdInfoArea((uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                                 eax = t20;
 E_100e6565:
                                 t21 = (XI_GLOBAL(uint32_t, 0x104df770u));
                                 xi_st32(XI_PTR(unsigned char *, t21) + (324), (uint32_t)(eax));
                                 t22 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (324));
-                                xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
+                                pnx_esp = pnx_sp0_src - 0x20u;
                                 (FFWCaInitQueryIdInfo(XI_CAST(uint32_t *, t22)), 0u);
 E_100e6582: ;
                             }
@@ -300,7 +299,7 @@ E_100e6585:
                             t23 = xi_ld32(XI_PTR(unsigned char *, esi) + (4));
                             t24 = (t23 >> 8u & 0xf0000u) | (uint16_t)t23;
                             t25 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (324));
-                            xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
+                            pnx_esp = pnx_sp0_src - 0x20u;
                             FFWCaAddQueryId(t25, t24, (XI_GLOBAL(uint32_t, 0x104df770u)));
 E_100e65ac:
                             xi_st16(XI_PTR(unsigned char *, ebx + (XI_GLOBAL(uint32_t, 0x104df770u))), (uint16_t)((uint16_t)ebp));
@@ -358,8 +357,8 @@ E_100e6635:
                 eax = loc_8;
 E_100e663d:
                 *out_eax = eax;
-                xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-20)));
-                t32 = (gcCacheSubmitQueryByIdList(eax), 0u);
+        pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
+                t32 = (gcCacheSubmitQueryByIdList(eax, (pnx_esp - 0x8u)), 0u);
                 eax = t32;
 E_100e6643: ;
             }
@@ -376,8 +375,8 @@ E_100e641e:
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t5 = pnx_gcall(0x100e67e0u, 0x0u, 0u, 0u, 0u, 0u);
+    pnx_esp = pnx_sp0_src - 0x14u;
+    t5 = pnx_gcall_at(pnx_esp, 0x100e67e0u, 0x0u, 0u, 0u, 0u, 0u);
     t6 = (*out_ecx);
     t7 = (*out_edx);
     eax = t5;
@@ -391,7 +390,7 @@ E_100e65f0:
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-32)));
+    pnx_esp = pnx_sp0_src - 0x20u;
     t29 = NetCellFont_ClearBit0Slot((uint32_t)(uint16_t)(ebp));
     t30 = (*out_ecx);
     t31 = (*out_edx);

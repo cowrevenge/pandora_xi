@@ -5,23 +5,22 @@
 #include "sqxfXformMNew_shared_step_1028a040.h"
 #include "vec4_copy_1027a720.h"
 
-void sqxfXformTD_Copy_step_sq_vec3_copy(uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
+void sqxfXformTD_Copy_step_sq_vec3_copy(uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t t1;
     uint32_t t2;
     uint32_t t3;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    (sqxfXformMNew_shared_step(arg1, arg2, arg1, arg2), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    (sqxfXformMNew_shared_step(arg1, arg2, (pnx_esp - 0xcu), arg1, arg2), 0u);
     t1 = (*out_edx);
     *out_ecx = arg1 + 0x5cu;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
+    pnx_esp = pnx_sp0_src - 0x8u;
     (sq_vec3_copy(XI_CAST(uint32_t *, arg1 + 0x5cu), XI_CAST(uint32_t *, arg2 + 0x5cu)), 0u);
     t2 = (*out_ecx);
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-24)));
+    pnx_esp = pnx_sp0_src - 0x10u;
     (vec4_copy(XI_CAST(uint32_t *, arg1 + 0x68u), XI_CAST(uint32_t *, arg2 + 0x68u)), 0u);
     t3 = xi_ld32(XI_PTR(unsigned char *, arg2) + (120));
     xi_st32(XI_PTR(unsigned char *, arg1) + (120), (uint32_t)(t3));

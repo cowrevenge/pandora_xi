@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void FDtDataSet_fn_1010c950(struct FDtDataSet *self);
+void FDtDataSet_fn_1010c950(struct FDtDataSet *self, uint32_t pnx_sp0_src);

@@ -6,12 +6,11 @@
 #include "free_ftol_10311c6c_10311c6c.h"
 #include "menu_phase_mode_set_101236e0.h"
 
-void OnDrawCalc_fn_101ee440(struct OnDrawCalc *self, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+void OnDrawCalc_fn_101ee440(struct OnDrawCalc *self, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 double d11;
     double d4;
     uint32_t eax;
@@ -43,7 +42,7 @@ double d11;
     t3 = (XI_GLOBAL(uint32_t, 0x106218b4u));
     d4 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)t1 * (double)(XI_GLOBAL(float, 0x1032ac88u))) * (double)(XI_GLOBAL(float, 0x10331390u)));
     xi_fpush(pnx_st, pnx_top, d4);
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t5 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
     t6 = (*out_ecx);
     t7 = (*out_edx);
@@ -76,7 +75,7 @@ double d11;
         loc_4 = t8;
         self->field_0xa6 = (uint16_t)(0x80u);
 ;
-        xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+        pnx_esp = pnx_sp0_src - 0x8u;
         t15 = (YkWndImage_SetAlphaAuto(XI_PTRP(unsigned char *, self), 0u, 8u), 0u);
         eax = t15;
     }
@@ -84,8 +83,8 @@ double d11;
     t16 = ((uint32_t)(uintptr_t)self->field_0x8);
     xi_st8(XI_PTR(unsigned char *, t16) + (98), (uint8_t)(0u));
     *out_edx = t16;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    (CTkMenuCtrlData_SetCursolLocate(XI_CAST(unsigned char *, ((uint32_t)(uintptr_t)self->field_0x8)), 0xffffff9cu, 0xffffff9cu, eax, edx, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    pnx_esp = pnx_sp0_src - 0x8u;
+    (CTkMenuCtrlData_SetCursolLocate(XI_CAST(unsigned char *, ((uint32_t)(uintptr_t)self->field_0x8)), 0xffffff9cu, 0xffffff9cu, eax, edx, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t17 = (*out_edx);
     t18 = ((uint32_t)(uintptr_t)self->field_0x8);
     xi_st8(XI_PTR(unsigned char *, t18) + (133), (uint8_t)(0u));

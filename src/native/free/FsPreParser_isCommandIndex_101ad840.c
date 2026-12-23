@@ -3,11 +3,10 @@
 #include "FsPreParser_isCommandIndex_101ad840.h"
 #include "fn_10312980_10312980.h"
 
-uint32_t FsPreParser_isCommandIndex(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t FsPreParser_isCommandIndex(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 unsigned af;
     unsigned cf;
     uint32_t eax;
@@ -97,8 +96,8 @@ unsigned af;
     edi = t1;
     *out_ecx = ecx;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t2 = fn_10312980(arg1, 0x1037ad24u, eax, 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t2 = fn_10312980(arg1, 0x1037ad24u, eax, in_df);
     t3 = (*out_ecx);
     t4 = (*out_edx);
     if (t2 != 0u)
@@ -113,8 +112,8 @@ L_101ad87f: ;
     eax = xi_ld8(self + (273));
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t5 = fn_10312980(arg1, 0x1037adb0u, eax, 0u);
+    pnx_esp = pnx_sp0_src - 0x4u;
+    t5 = fn_10312980(arg1, 0x1037adb0u, eax, in_df);
     t6 = (*out_ecx);
     t7 = (*out_edx);
     if (t5 != 0u)
@@ -129,8 +128,8 @@ L_101ad8a9: ;
     eax = xi_ld8(self + (276));
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t8 = fn_10312980(arg1, 0x1037ad2cu, eax, 0u);
+    pnx_esp = pnx_sp0_src - 0x4u;
+    t8 = fn_10312980(arg1, 0x1037ad2cu, eax, in_df);
     t9 = (*out_ecx);
     t10 = (*out_edx);
     if (t8 != 0u)
@@ -145,8 +144,8 @@ L_101ad8d3: ;
     eax = xi_ld8(self + (277));
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t11 = fn_10312980(arg1, 0x1037adacu, eax, 0u);
+    pnx_esp = pnx_sp0_src - 0x4u;
+    t11 = fn_10312980(arg1, 0x1037adacu, eax, in_df);
     t12 = (*out_ecx);
     t13 = (*out_edx);
     if (t11 != 0u)
@@ -161,8 +160,8 @@ L_101ad8fd: ;
     eax = xi_ld8(self + (278));
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t14 = fn_10312980(arg1, 0x1037ada4u, eax, 0u);
+    pnx_esp = pnx_sp0_src - 0x4u;
+    t14 = fn_10312980(arg1, 0x1037ada4u, eax, in_df);
     t15 = (*out_ecx);
     t16 = (*out_edx);
     if (t14 != 0u)
@@ -177,8 +176,8 @@ L_101ad927: ;
     eax = xi_ld8(self + (279));
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t17 = fn_10312980(arg1, 0x1037ada0u, eax, 0u);
+    pnx_esp = pnx_sp0_src - 0x4u;
+    t17 = fn_10312980(arg1, 0x1037ada0u, eax, in_df);
     t18 = (*out_ecx);
     t19 = (*out_edx);
     if (t17 != 0u)
@@ -193,8 +192,8 @@ L_101ad951: ;
     eax = xi_ld8(self + (274));
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t20 = fn_10312980(arg1, 0x1037ad98u, eax, 0u);
+    pnx_esp = pnx_sp0_src - 0x4u;
+    t20 = fn_10312980(arg1, 0x1037ad98u, eax, in_df);
     t21 = (*out_ecx);
     t22 = (*out_edx);
     if (t20 != 0u)
@@ -209,8 +208,8 @@ L_101ad97b: ;
     eax = xi_ld8(self + (275));
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t23 = fn_10312980(arg1, 0x1037ad90u, eax, 0u);
+    pnx_esp = pnx_sp0_src - 0x4u;
+    t23 = fn_10312980(arg1, 0x1037ad90u, eax, in_df);
     t24 = (*out_ecx);
     t25 = (*out_edx);
     if (t23 != 0u)
@@ -225,8 +224,8 @@ L_101ad9a5: ;
     eax = xi_ld8(self + (280));
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t26 = fn_10312980(arg1, 0x1037ad84u, eax, 0u);
+    pnx_esp = pnx_sp0_src - 0x4u;
+    t26 = fn_10312980(arg1, 0x1037ad84u, eax, in_df);
     t27 = (*out_ecx);
     t28 = (*out_edx);
     if (t26 != 0u)
@@ -241,8 +240,8 @@ L_101ad9cf: ;
     eax = xi_ld8(self + (281));
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t29 = fn_10312980(arg1, 0x1037ad80u, eax, 0u);
+    pnx_esp = pnx_sp0_src - 0x4u;
+    t29 = fn_10312980(arg1, 0x1037ad80u, eax, in_df);
     t30 = (*out_ecx);
     t31 = (*out_edx);
     if (t29 != 0u)
@@ -257,8 +256,8 @@ L_101ad9f9: ;
     eax = xi_ld8(self + (282));
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t32 = fn_10312980(arg1, 0x1037ad70u, eax, 0u);
+    pnx_esp = pnx_sp0_src - 0x4u;
+    t32 = fn_10312980(arg1, 0x1037ad70u, eax, in_df);
     t33 = (*out_ecx);
     t34 = (*out_edx);
     if (t32 != 0u)
@@ -273,8 +272,8 @@ L_101ada23: ;
     eax = xi_ld8(self + (283));
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t35 = fn_10312980(arg1, 0x1037ad68u, eax, 0u);
+    pnx_esp = pnx_sp0_src - 0x4u;
+    t35 = fn_10312980(arg1, 0x1037ad68u, eax, in_df);
     t36 = (*out_ecx);
     t37 = (*out_edx);
     if (t35 != 0u)
@@ -289,8 +288,8 @@ L_101ada4d: ;
     eax = xi_ld8(self + (284));
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t38 = fn_10312980(arg1, 0x1037ad60u, eax, 0u);
+    pnx_esp = pnx_sp0_src - 0x4u;
+    t38 = fn_10312980(arg1, 0x1037ad60u, eax, in_df);
     t39 = (*out_ecx);
     t40 = (*out_edx);
     if (t38 != 0u)
@@ -305,8 +304,8 @@ L_101ada77: ;
     eax = xi_ld8(self + (285));
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t41 = fn_10312980(arg1, 0x1037ad5cu, eax, 0u);
+    pnx_esp = pnx_sp0_src - 0x4u;
+    t41 = fn_10312980(arg1, 0x1037ad5cu, eax, in_df);
     t42 = (*out_ecx);
     t43 = (*out_edx);
     if (t41 != 0u)
@@ -321,8 +320,8 @@ L_101adaa1: ;
     eax = xi_ld8(self + (286));
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t44 = fn_10312980(arg1, 0x1037ad50u, eax, 0u);
+    pnx_esp = pnx_sp0_src - 0x4u;
+    t44 = fn_10312980(arg1, 0x1037ad50u, eax, in_df);
     t45 = (*out_ecx);
     t46 = (*out_edx);
     if (t44 != 0u)
@@ -337,8 +336,8 @@ L_101adacb: ;
     eax = xi_ld8(self + (287));
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t47 = fn_10312980(arg1, 0x1037ad48u, eax, 0u);
+    pnx_esp = pnx_sp0_src - 0x4u;
+    t47 = fn_10312980(arg1, 0x1037ad48u, eax, in_df);
     t48 = (*out_ecx);
     t49 = (*out_edx);
     if (t47 != 0u)
@@ -353,8 +352,8 @@ L_101adaf5: ;
     eax = xi_ld8(self + (288));
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t50 = fn_10312980(arg1, 0x1037ad3cu, eax, 0u);
+    pnx_esp = pnx_sp0_src - 0x4u;
+    t50 = fn_10312980(arg1, 0x1037ad3cu, eax, in_df);
     t51 = (*out_ecx);
     t52 = (*out_edx);
     if (t50 != 0u)
@@ -369,8 +368,8 @@ L_101adb1f: ;
     eax = xi_ld8(self + (289));
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t53 = fn_10312980(arg1, 0x1037ad34u, eax, 0u);
+    pnx_esp = pnx_sp0_src - 0x4u;
+    t53 = fn_10312980(arg1, 0x1037ad34u, eax, in_df);
     t54 = (*out_ecx);
     t55 = (*out_edx);
     if (t53 != 0u)
@@ -383,8 +382,8 @@ L_101adb1f: ;
 L_101adb49: ;
     if ((int32_t)edi < (int32_t)xi_ld8(self + (290))) goto L_101adb73;
     eax = xi_ld8(self + (290));
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t56 = fn_10312980(arg1, 0x1034ffb8u, eax, 0u);
+    pnx_esp = pnx_sp0_src - 0x4u;
+    t56 = fn_10312980(arg1, 0x1034ffb8u, eax, in_df);
     if (t56 != 0u) goto L_101adb73;
     return 1u;
 L_101adb73: ;

@@ -6,12 +6,11 @@
 #include "KaMenuBuff_LBoxOnDrawCalc_get_member_helper_10227110.h"
 #include "MenuPanels_do_dtor_102272b0.h"
 
-uint32_t MenuPanels_DrawTargetEntryIcons_inner_step_step_dtor(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t MenuPanels_DrawTargetEntryIcons_inner_step_step_dtor(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
@@ -43,7 +42,7 @@ L_10228361: ;
     esi = 0u;
 L_1022836d: ;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t1 = (KaMenuBuff_LBoxOnDrawCalc_get_member_helper(XI_CAST(uint32_t *, ecx), &pnx_callee_eax), 0u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
@@ -82,7 +81,7 @@ L_102283c9: ;
     return loc_4;
 L_1022837f: ;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
+    pnx_esp = pnx_sp0_src - 0x14u;
     t4 = (KaMenuBuff_LBoxOnDrawCalc_get_member_helper(XI_CAST(uint32_t *, ecx), &pnx_callee_eax), 0u);
     t5 = (*out_ecx);
     t6 = (*out_edx);
@@ -96,7 +95,7 @@ L_1022837f: ;
     goto L_10228388;
 L_10228393: ;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
+    pnx_esp = pnx_sp0_src - 0x14u;
     t7 = (uint32_t)(uintptr_t)((KaMenuBuff_LBoxOnDestroyPrimitive_read_members_helper((uint32_t *)(uintptr_t)(uintptr_t)(esi * 0x10u + (uint32_t)(uintptr_t)(self) + 8u), &pnx_callee_eax), 0u));
     t8 = (*out_ecx);
     t9 = (*out_edx);
@@ -110,8 +109,8 @@ L_10228393: ;
     edx = t9;
     *out_edx = edx;
     t10 = (XI_GLOBAL(uint32_t, 0x106671b4u));
-    xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t11 = MenuPanels_do_dtor(XI_CAST(unsigned char *, t10), ecx, arg1, 0u, ebx, 0u, edx, esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    pnx_esp = pnx_sp0_src - 0x14u;
+    t11 = MenuPanels_do_dtor(XI_CAST(unsigned char *, t10), ecx, arg1, 0u, ebx, 0u, edx, esi, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
     t12 = (*out_ecx);
     t13 = (*out_edx);
     if ((int32_t)t11 > 0)
@@ -134,13 +133,13 @@ L_102283ba: ;
     loc_4 = esi;
     goto L_102283c2;
 L_102283e6: ;
-    xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
+    pnx_esp = pnx_sp0_src - 0x14u;
     (KaListBox_dtor((uint32_t)(uintptr_t)(eax * 0x10u + self + 8u), eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     return loc_4;
 L_102283fe: ;
     t14 = (uint32_t)(uintptr_t)(ebx * 0x10u + (uint32_t)(uintptr_t)(self) + 8u);
-    xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t15 = MenuPanels_do_dtor(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106671b4u))), t14, arg1, 0u, ebx, 0u, edx, esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    pnx_esp = pnx_sp0_src - 0x14u;
+    t15 = MenuPanels_do_dtor(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x106671b4u))), t14, arg1, 0u, ebx, 0u, edx, esi, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
     if ((int32_t)t15 <= 0) goto L_10228432;
     xi_st8(XI_PTRP(unsigned char *, ebx + (uint32_t)(uintptr_t)(self) + 0x208u), (uint8_t)(1u));
     return ebx;

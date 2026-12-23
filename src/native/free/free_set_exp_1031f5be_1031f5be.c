@@ -2,11 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_set_exp_1031f5be_1031f5be.h"
 
-uint32_t free_set_exp_1031f5be(unsigned char *self, uint32_t arg3, uint32_t in_ebp, double arg_0x4, uint32_t arg_0xa, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uint32_t free_set_exp_1031f5be(unsigned char *self, uint32_t arg3, uint32_t in_ebp, uint32_t pnx_sp0_src, double arg_0x4, uint32_t arg_0xa, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-    unsigned char pnx_frame[84];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 44;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 double d1;
 ;
     xi_st32(pnx_sp0 + (-4), (uint32_t)(in_ebp));

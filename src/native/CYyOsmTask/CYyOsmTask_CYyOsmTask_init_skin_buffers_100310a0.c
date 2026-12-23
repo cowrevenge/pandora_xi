@@ -3,13 +3,12 @@
 #include "CYyOsmTask_CYyOsmTask_init_skin_buffers_100310a0.h"
 #include "fn_103134c6_103134c6.h"
 
-void CYyOsmTask_CYyOsmTask_init_skin_buffers(struct CYyOsmTask *self, uint32_t arg1, uint32_t *out_edx)
+void CYyOsmTask_CYyOsmTask_init_skin_buffers(struct CYyOsmTask *self, uint32_t arg1, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ebp;
     uint32_t ecx;
@@ -52,8 +51,8 @@ L_100310d9: ;
             goto L_100310d9;
         }
         ecx = ecx - 1u;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
-        fn_103134c6(0x10031180u, eax, edx, eax, ecx, &pnx_callee_ecx, &pnx_callee_edx);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+        fn_103134c6(0x10031180u, eax, edx, eax, ecx, (pnx_esp - 0x8u), &pnx_callee_ecx, &pnx_callee_edx);
     }
     if ((int32_t)((self->field_0x10) - 1u) <= 0)
     {

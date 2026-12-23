@@ -5,12 +5,10 @@
 #include "SoundVolume_SetVolumeScalar_10036f00.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
-void YmSoundElem_SetZoneSound(uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
+void YmSoundElem_SetZoneSound(uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 double d2;
     uint32_t ecx;
     uint32_t t1;
@@ -20,8 +18,8 @@ double d2;
     if (arg1 != 0u) goto L_10036196;
     if ((XI_GLOBAL(uint32_t, 0x10463914u)) == 0u) goto L_100361cd;
     ecx = (XI_GLOBAL(uint32_t, 0x10463914u));
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    (SoundVolume_SendStopToLobby(XI_CAST(unsigned char *, ecx), (XI_GLOBAL(uint32_t, 0x10463910u))), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    (SoundVolume_SendStopToLobby(XI_CAST(unsigned char *, ecx), (XI_GLOBAL(uint32_t, 0x10463910u)), (pnx_esp - 0x8u)), 0u);
     XI_GLOBAL(uint32_t, 0x10463914u) = (uint32_t)(arg1);
 ;
     return;
@@ -34,10 +32,10 @@ L_10036196: ;
 ;
         *out_edx = in_edx;
         xi_fpush(pnx_st, pnx_top, d2);
-        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t3 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx);
-        t4 = machine_edx;
-        t5 = SoundVolume_SetVolumeScalar(XI_CAST(unsigned char *, arg1), 0x40u, t3, 0x40u, &pnx_callee_edx);
+        pnx_esp = pnx_sp0_src - 0x4u;
+        t3 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
+        t4 = (*out_edx);
+        t5 = SoundVolume_SetVolumeScalar(XI_CAST(unsigned char *, arg1), 0x40u, t3, 0x40u, (uint32_t *)(uintptr_t)(out_edx));
         XI_GLOBAL(uint32_t, 0x10463910u) = (uint32_t)(t5);
 ;
         XI_GLOBAL(uint32_t, 0x10463914u) = (uint32_t)(arg1);

@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t CXiSchStatus_fn_1018ca20(struct CXiSchStatus *self, uint32_t in_esi, uint32_t *out_edx);
+uint32_t CXiSchStatus_fn_1018ca20(struct CXiSchStatus *self, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edx);

@@ -3,8 +3,9 @@
 #include "SendReqPost_confirm_100f7df0.h"
 #include "wng_print_100f7bc0.h"
 
-void SendReqPost_confirm(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void SendReqPost_confirm(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -12,7 +13,7 @@ void SendReqPost_confirm(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    iVar1 = wng_print(XI_CAST(unsigned char *, (*out_ecx)), 7, 0xffffffff, 0xffffffff, 0xffffffff, (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    iVar1 = wng_print(XI_CAST(unsigned char *, (*out_ecx)), 7, 0xffffffff, 0xffffffff, 0xffffffff, (*out_edx), (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       *out_eax = (uint32_t)(iVar1 != 0); return;
 /* COW_LIFTED END */
 }

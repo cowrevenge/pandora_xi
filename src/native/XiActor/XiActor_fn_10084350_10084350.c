@@ -3,11 +3,9 @@
 #include "XiActor_fn_10084350_10084350.h"
 #include "CalcMove_fn_10095680_10095680.h"
 
-uint32_t XiActor_fn_10084350(struct XiActor *self, uint32_t eax_in, uint32_t eax, uint32_t arg_0x4)
+uint32_t XiActor_fn_10084350(struct XiActor *self, uint32_t eax_in, uint32_t eax, uint32_t pnx_sp0_src, uint32_t arg_0x4)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 const uint32_t ecx = (self->atel_work);
 
     if (ecx == 0u)

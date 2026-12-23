@@ -18,7 +18,7 @@ uint32_t fn_103133e3(uint32_t ebp, uint32_t eax, uint32_t ebx, uint32_t esi, uin
        We use cow_stdcall with 0 arguments because the stack is already set up by the original caller 
        of this function, and the target expects those arguments at their original positions relative to ESP.
     */
-    uint32_t result = (fn_103133e9(0u, 0u, 0u), 0u);
+    uint32_t result = (fn_103133e9(0u, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     
     /* The judge compares both EAX and EDX. 
        cow_stdcall returns EAX. We must explicitly capture and return EDX via (*out_edx) if it was modified.

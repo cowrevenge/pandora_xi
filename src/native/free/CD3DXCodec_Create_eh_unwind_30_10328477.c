@@ -7,7 +7,7 @@ uint32_t CD3DXCodec_Create_eh_unwind_30(uint32_t eax, uint32_t ecx, uint32_t edx
 {
 const uint32_t arg = xi_ld32(XI_PTR(unsigned char *, in_ebp) + (8));
 
-    operator_delete(arg, 0u);
+    operator_delete(arg, in_eax);
 
     /* pop ecx: original loads the popped value into ecx but we don't need to set (*out_ecx)
        since it's not compared. However, eax and edx are compared ? they are unchanged by this function

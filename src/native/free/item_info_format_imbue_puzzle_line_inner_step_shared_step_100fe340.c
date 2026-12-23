@@ -3,11 +3,10 @@
 #include "item_info_format_imbue_puzzle_line_inner_step_shared_step_100fe340.h"
 #include "item_info_format_imbue_puzzle_line_inner_step_shared_step_inner_step_100fe150.h"
 
-uint32_t item_info_format_imbue_puzzle_line_inner_step_shared_step(uint32_t arg4, uint32_t arg6, uint32_t arg7, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t machine_eax)
+uint32_t item_info_format_imbue_puzzle_line_inner_step_shared_step(uint32_t arg4, uint32_t arg6, uint32_t arg7, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t machine_eax, uint32_t pnx_sp0_src)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t t1;
@@ -84,8 +83,8 @@ L_100fe3c0: ;
         eax = arg1 - 1u;
         goto L_100fe42c;
     }
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t3 = item_info_format_imbue_puzzle_line_inner_step_shared_step_inner_step(arg4 + 0xcu, arg6, arg7, arg4 + 0xcu, arg6);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t3 = item_info_format_imbue_puzzle_line_inner_step_shared_step_inner_step(arg4 + 0xcu, arg6, arg7, (pnx_esp - 0x10u), arg4 + 0xcu, arg6);
     return t3;
 L_100fe3e7: ;
     return xi_ld8(XI_PTR(unsigned char *, arg4) + (12)) != 0u;
@@ -96,8 +95,8 @@ L_100fe3f6: ;
         eax = arg1 - 1u;
         goto L_100fe42c;
     }
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t2 = item_info_format_imbue_puzzle_line_inner_step_shared_step_inner_step(arg4 + 0xau, arg6, arg7, arg4 + 0xau, arg6);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t2 = item_info_format_imbue_puzzle_line_inner_step_shared_step_inner_step(arg4 + 0xau, arg6, arg7, (pnx_esp - 0x10u), arg4 + 0xau, arg6);
     return t2;
 L_100fe41d: ;
     return xi_ld8(XI_PTR(unsigned char *, arg4) + (10)) != 0u;

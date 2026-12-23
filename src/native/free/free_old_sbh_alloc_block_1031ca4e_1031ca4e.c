@@ -5,18 +5,15 @@
 #include "free_old_sbh_alloc_block_from_page_1031cc56_1031cc56.h"
 #include "free_old_sbh_new_region_1031c756_1031c756.h"
 
-uint32_t free_old_sbh_alloc_block_1031ca4e(unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t free_old_sbh_alloc_block_1031ca4e(unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t cf;
     uint32_t eax;
     uint32_t ebx;
@@ -67,9 +64,9 @@ L_1031ca87: ;
     if (xi_ld32(XI_PTR(unsigned char *, edi) + (4)) <= arg1) goto L_1031caaa;
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    t3 = free_old_sbh_alloc_block_from_page_1031cc56(0u, ecx, eax, ecx, ecx, edi, esi, eax, ecx, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-    t4 = in_edx;
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t3 = free_old_sbh_alloc_block_from_page_1031cc56(0u, ecx, eax, ecx, ecx, edi, esi, (pnx_esp - 0x18u), eax, ecx, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t4 = (*out_edx);
     if (t3 != 0u)
     {
         eax = t3;
@@ -106,10 +103,10 @@ L_1031cad7: ;
     if (xi_ld32(XI_PTR(unsigned char *, edi) + (4)) <= arg1) goto L_1031caf6;
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t7 = free_old_sbh_alloc_block_from_page_1031cc56(0u, ecx, loc_8, eax, ecx, edi, esi, loc_8, eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-    t8 = in_ecx;
-    t9 = in_edx;
+    pnx_esp = pnx_sp0_src - 0x10u;
+    t7 = free_old_sbh_alloc_block_from_page_1031cc56(0u, ecx, loc_8, eax, ecx, edi, esi, (pnx_esp - 0x18u), loc_8, eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t8 = (*out_ecx);
+    t9 = (*out_edx);
     if (t7 != 0u)
     {
         eax = t7;
@@ -178,10 +175,10 @@ L_1031cb77: ;
     *out_eax = loc_8 << 0xcu;
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-24)));
-    t11 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329228u)), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(loc_8 << 0xcu), 0x1000u, 4u);   /* kernel32.dll!VirtualAlloc */
-    t12 = in_ecx;
-    t13 = in_edx;
+    pnx_esp = pnx_sp0_src - 0x10u;
+    t11 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329228u)), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(loc_8 << 0xcu), 0x1000u, 4u);   /* kernel32.dll!VirtualAlloc */
+    t12 = (*out_ecx);
+    t13 = (*out_edx);
     if (t11 != esi)
     {
         edx = t13;
@@ -191,8 +188,8 @@ L_1031cb77: ;
     ecx = t12;
     edx = t13;
     loc_c = loc_8 << 0xcu;
-    xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    fn_10316dd0(esi, loc_c, 0u, 0u, &pnx_callee_edx);
+    pnx_esp = pnx_sp0_src - 0x18u;
+    fn_10316dd0(esi, loc_c, 0u, 0u, (uint32_t *)(uintptr_t)(out_edx));
     if ((int32_t)loc_8 <= 0)
     {
         ecx = ebx;
@@ -247,9 +244,9 @@ L_1031cbfa: ;
     goto L_1031cc51;
 L_1031cc1d: ;
     *out_eax = 0x103d09b8u;
-    xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    t16 = free_old_sbh_new_region_1031c756(0u, XI_CAST(unsigned char *, ecx), eax, in_ebp, ebx, ecx, edi, edx, esi, eax, in_ebp, edi, edx, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-    t17 = in_edx;
+    pnx_esp = pnx_sp0_src - 0x18u;
+    t16 = free_old_sbh_new_region_1031c756(0u, XI_CAST(unsigned char *, ecx), eax, in_ebp, ebx, edi, edx, esi, in_ebp, edi, esi, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t17 = (*out_edx);
     if (t16 == 0u)
     {
         edx = t17;

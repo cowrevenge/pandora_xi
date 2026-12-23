@@ -3,8 +3,9 @@
 #include "CMoOT_ctor_alt_100552e0.h"
 #include "CMoOT_free_buffer_100553a0.h"
 
-void CMoOT_ctor_alt(uint32_t *param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void CMoOT_ctor_alt(uint32_t *param_1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
@@ -12,7 +13,7 @@ void CMoOT_ctor_alt(uint32_t *param_1, uint32_t in_eax, uint32_t *out_ecx, uint3
 
     *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0x1032b6f4u);
 ;
-    pnx_tail_100553a0_100552e0((uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)(in_eax), (uint32_t)(uintptr_t)(&pnx_callee_edx));
+    pnx_tail_100553a0_100552e0((uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)(in_eax), (uint32_t)(uintptr_t)(pnx_esp), (uint32_t)(uintptr_t)(&pnx_callee_edx));
     return;
       return;
 /* COW_LIFTED END */

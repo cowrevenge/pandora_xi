@@ -1,12 +1,16 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101c6c50.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "album_find_free_slot_101c6c50.h"
+#include "album_photo_delete_files_101c6ff0.h"
 
-uint32_t album_find_free_slot(unsigned char *self)
+uint32_t album_find_free_slot(unsigned char *self, uint32_t pnx_sp0_src)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     if ((int32_t)xi_ld32(self + (4)) >= 100) goto L_101c6c6e;
@@ -21,8 +25,8 @@ L_101c6c5f: ;
         goto L_101c6c5f;
     }
 L_101c6c6e: ;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    pnx_gcall(0x101c6ff0u, 0x0u, 0u, 0u, 0u, 1u, 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    album_photo_delete_files((unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     return (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x320u);
 L_101c6c7f: ;
     return (uint32_t)(uintptr_t)(eax * 8u + (uint32_t)(uintptr_t)(self) + 8u);

@@ -3,13 +3,12 @@
 #include "D3DXEncodeDXT2_102f3d60.h"
 #include "EncodePremult_102f2279.h"
 
-uint32_t D3DXEncodeDXT2(uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t D3DXEncodeDXT2(uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
-    unsigned char pnx_frame[340];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 300;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x10cu;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -21,8 +20,8 @@ uint32_t eax;
 ;
     xi_st32(pnx_sp0 + (-4), (uint32_t)(in_ebp));
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (-272), xi_ld32(pnx_sp0 + (-260)));
-    t1 = EncodePremult(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-260))), arg2, &pnx_callee_st, &pnx_callee_top, 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x110u);
+    t1 = EncodePremult(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-260))), arg2, &pnx_callee_st, &pnx_callee_top, 0u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if ((int32_t)t1 < 0)
@@ -34,12 +33,12 @@ uint32_t eax;
     {
         ecx = t2;
         edx = t3;
-        xi_st32(pnx_sp0 + (-264), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-260))));
+        xi_st32(pnx_sp0 + (-264), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-260))));
         xi_st32(pnx_sp0 + (-268), (uint32_t)(arg1));
-        *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-260));
+        *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-260));
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (260), xi_ld32(pnx_sp0 + (-256)));
-        t4 = pnx_gcall(0x102f37b4u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-260))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-260))));
+        pnx_esp = pnx_sp0_src - 0x104u;
+        t4 = pnx_gcall_at(pnx_esp, 0x102f37b4u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-260))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-260))));
         t5 = (*out_edx);
         if ((int32_t)t4 < 0)
         {

@@ -3,11 +3,10 @@
 #include "FDtSendReportX_global_state_routine_10113c50.h"
 #include "operator_delete_10311bf0.h"
 
-uint32_t FDtSendReportX_global_state_routine(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg3, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t FDtSendReportX_global_state_routine(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg3, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[76];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 36;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -51,8 +50,8 @@ E_10113c5f:
             t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (4));
             *out_eax = eax;
             *out_edx = t1;
-            xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-            t2 = pnx_gcall((uint32_t)(uintptr_t)(eax), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg4), (uint32_t)(uintptr_t)(t1), (uint32_t)(uintptr_t)(arg4));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
+            t2 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(eax), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg4), (uint32_t)(uintptr_t)(t1), (uint32_t)(uintptr_t)(arg4));
             t3 = (*out_ecx);
             t4 = (*out_edx);
             xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(0u));
@@ -72,7 +71,7 @@ E_10113c82:
             }
 E_10113c8c:
             *out_eax = eax;
-            xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
             t5 = operator_delete(arg1, (*out_eax));
             t6 = (*out_edx);
             eax = t5;

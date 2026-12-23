@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void init_D3DXMatrixTranslation(unsigned char *self, uint32_t arg1, uint32_t in_edx, float arg_0x8, float arg_0xc, float arg_0x10, uint32_t *out_ecx, uint32_t *out_edx);
+void init_D3DXMatrixTranslation(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, float arg_0x8, float arg_0xc, float arg_0x10, uint32_t *out_ecx, uint32_t *out_edx);

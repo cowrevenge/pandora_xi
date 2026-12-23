@@ -2,5 +2,5 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void MenuPanels_forward_indirect_e(uint32_t in_eax, uint32_t *out_edx);
-extern void pnx_tail_1022bdf0_1022bde0(uint32_t a0);
+void MenuPanels_forward_indirect_e(uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_edx);
+extern void pnx_tail_1022bdf0_1022bde0(uint32_t a0, uint32_t a1);

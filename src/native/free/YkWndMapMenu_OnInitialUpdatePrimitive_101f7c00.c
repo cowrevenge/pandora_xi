@@ -4,8 +4,9 @@
 #include "CTkMenuCtrlData_SetButtonStatus_10118b60.h"
 #include "gcConfGmLevelGet_101cc350.h"
 
-void YkWndMapMenu_OnInitialUpdatePrimitive(uint32_t *param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void YkWndMapMenu_OnInitialUpdatePrimitive(uint32_t *param_1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -22,7 +23,7 @@ void YkWndMapMenu_OnInitialUpdatePrimitive(uint32_t *param_1, uint32_t in_eax, u
         else {
           bVar1 = 0;
         }
-        (CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, (*out_ecx)), (-(uint32_t)bVar1 & 0xfffffffa) + 0xb, 2, in_eax, 0u, 0u, (*out_edx), 0u, (*out_edx), &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+        (CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, (*out_ecx)), (-(uint32_t)bVar1 & 0xfffffffa) + 0xb, 2, 0u, (*out_edx), 0u, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
         gcConfGmLevelGet(1u, 1u, in_eax, &pnx_callee_ecx, &pnx_callee_edx);
       }
       return;

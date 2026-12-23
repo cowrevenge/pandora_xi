@@ -4,11 +4,10 @@
 #include "SqsSePlay_10072290.h"
 #include "VCalibrate2_fn_10183420_10183420.h"
 
-uint32_t YmGenerater_fn_10049570(uint32_t pnx_entry, struct YmGenerater *self, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t YmGenerater_fn_10049570(uint32_t pnx_entry, struct YmGenerater *self, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[100];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 60;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x1cu;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
@@ -112,11 +111,11 @@ E_100495e5:
     t2 = xi_ld32(XI_PTR(unsigned char *, (self->field_0xe4)) + (12));
     xi_st32(pnx_sp0 + (-20), (uint32_t)(t2));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(edi));
-    xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4))));
+    xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-4))));
     *out_eax = t2;
     t3 = (self->field_0xe4);
-    xi_st32(pnx_sp0 + (-32), xi_ld32(pnx_sp0 + (-16)));
-    t4 = SqsSePlay(XI_PTRP(unsigned char *, self), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)), edi, t2, edx, (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
+    t4 = SqsSePlay(XI_PTRP(unsigned char *, self), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), edi, t2, 0u, 0u, edi, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
     t5 = xi_ld32(XI_PTR(unsigned char *, t4) + (0));
     xi_st32(XI_PTR(unsigned char *, t3) + (8), (uint32_t)(t5));
     if (t5 != 0u)
@@ -162,11 +161,11 @@ E_10049622:
             t6 = xi_ld32(XI_PTR(unsigned char *, (self->field_0xe4)) + (12));
             xi_st32(pnx_sp0 + (-16), (uint32_t)(t6));
             xi_st32(pnx_sp0 + (-20), (uint32_t)(0x2eu));
-            xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4))));
+            xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-4))));
             *out_eax = t6;
-            *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4));
-            xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
-            t7 = SqsSePlay(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4)), 0x2eu, t6, edx, (uint32_t *)(uintptr_t)(out_edx));
+            *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-4));
+            pnx_esp = pnx_sp0_src - 0xcu;
+            t7 = SqsSePlay(XI_CAST(unsigned char *, ecx), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), 0x2eu, t6, 0u, 0u, edi, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
             t8 = (*out_edx);
             if (xi_ld32(XI_PTR(unsigned char *, t7) + (0)) == 0u) goto L_10049643;
             eax = xi_ld32(XI_PTR(unsigned char *, t7) + (0));
@@ -214,8 +213,8 @@ E_10049650:
     xi_st32(pnx_sp0 + (-16), (uint32_t)(t9));
     *out_eax = t9;
     t10 = (self->field_0xe4);
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-    t11 = VCalibrate2_fn_10183420(XI_CAST(struct VCalibrate2 *, (XI_GLOBAL(uint32_t, 0x10631f24u))), t9, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+    pnx_esp = pnx_sp0_src - 0xcu;
+    t11 = VCalibrate2_fn_10183420(XI_CAST(struct VCalibrate2 *, (XI_GLOBAL(uint32_t, 0x10631f24u))), t9, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     xi_st32(XI_PTR(unsigned char *, t10) + (8), (uint32_t)(t11));
     xi_st8(XI_PTR(unsigned char *, (self->field_0xe4)) + (40), (uint8_t)(1u));
     loc_4 = xi_ld32(pnx_sp0 + (-4));

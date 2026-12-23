@@ -3,14 +3,14 @@
 #include "BlueMagicSetListMenu_do_C_101fdb40.h"
 #include "CTkMouse_fn_10037b30_10037b30.h"
 
-void BlueMagicSetListMenu_do_C(unsigned char *self, uint32_t arg_0x4, uint32_t arg_0x8)
+void BlueMagicSetListMenu_do_C(unsigned char *self, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8)
 {
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
@@ -90,8 +90,8 @@ uint32_t eax;
     if (edi == (uint32_t)(int8_t)xi_ld8(self + (53))) goto L_101fdbe4;
     eax = (uint32_t)(int8_t)xi_ld8(self + (53));
 L_101fdbdf: ;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    (CTkMouse_fn_10037b30((struct CTkMouse *)(uintptr_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(self), edx, esi, edx, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    (CTkMouse_fn_10037b30((struct CTkMouse *)(uintptr_t)(uintptr_t)(self), edx, esi, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
 L_101fdbe4: ;
     return;
 }

@@ -3,21 +3,20 @@
 #include "init_D3DXPlaneIntersectLine_102d93ef.h"
 #include "D3DXCpuOptimizations_102e7670.h"
 
-uint32_t init_D3DXPlaneIntersectLine(unsigned char *self, uint32_t eax, uint32_t edx, uint32_t in_eax, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10)
+uint32_t init_D3DXPlaneIntersectLine(unsigned char *self, uint32_t eax, uint32_t edx, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10)
 {
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 (void)self;
 
     /* 102d93ef: push 1
        102d93f1: call 0x102e7670
        The callee ends in ret 4, so it is stdcall with one stack argument. */
-    D3DXCpuOptimizations(1u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 1u, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
+    D3DXCpuOptimizations(1u, in_eax, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), 1u, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
 
     /* 102d93f6: jmp dword ptr [0x103cc468]
        Tail call through an import slot.  The target is a stdcall Windows API
@@ -26,7 +25,7 @@ uint32_t init_D3DXPlaneIntersectLine(unsigned char *self, uint32_t eax, uint32_t
        so pass them through unchanged. */
     const uint32_t target = (XI_GLOBAL(uint32_t, 0x103cc468u));
 
-    pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(arg_0x4), (uint32_t)(uintptr_t)(arg_0x8), (uint32_t)(uintptr_t)(arg_0xc), (uint32_t)(uintptr_t)(arg_0x10));
+    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(arg_0x4), (uint32_t)(uintptr_t)(arg_0x8), (uint32_t)(uintptr_t)(arg_0xc), (uint32_t)(uintptr_t)(arg_0x10));
 
     /* eax and edx are observable after the tail call. */
     return in_eax;

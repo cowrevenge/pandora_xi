@@ -3,17 +3,15 @@
 #include "CYySoundElem_UpdateFromCamera_shared_step_10056160.h"
 #include "CYySoundElem_UpdateFromCamera_shared_step_inner_step_10055f60.h"
 
-uint32_t CYySoundElem_UpdateFromCamera_shared_step(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CYySoundElem_UpdateFromCamera_shared_step(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[124];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 84;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x34u;
 double d12;
     double d4;
     double d5;
@@ -40,14 +38,14 @@ double d12;
 ;
     switch (pnx_entry)
     {
-    case 0x1005617fu: eax = in_eax; ecx = in_ecx; in_ebx = machine_ebx; in_ebp = machine_ebp; esi = machine_esi; self = XI_CAST(unsigned char *, machine_edi); in_edi = xi_ld32(pnx_sp0 + (-28)); in_esi = xi_ld32(pnx_sp0 + (-24)); *out_edi = xi_ld32(pnx_sp0 + (-28)); *out_esi = xi_ld32(pnx_sp0 + (-24)); goto E_1005617f;
-    case 0x10056187u: eax = in_eax; ecx = in_ecx; ebp = machine_ebp; esi = machine_esi; self = XI_CAST(unsigned char *, machine_edi); loc_24 = xi_ld32(pnx_sp0 + (-36)); loc_20 = xi_ld32(pnx_sp0 + (-32)); loc_1c = xi_ld32(pnx_sp0 + (-28)); loc_18 = xi_ld32(pnx_sp0 + (-24)); loc_14 = xi_ld32(pnx_sp0 + (-20)); goto E_10056187;
-    case 0x100561b8u: eax = in_eax; ecx = in_ecx; ebp = machine_ebp; esi = machine_esi; self = XI_CAST(unsigned char *, machine_edi); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_100561b8;
-    case 0x100561c7u: eax = in_eax; ecx = in_ecx; ebp = machine_ebp; esi = machine_esi; self = XI_CAST(unsigned char *, machine_edi); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_100561c7;
-    case 0x100561e5u: eax = in_eax; ecx = in_ecx; ebp = machine_ebp; esi = machine_esi; self = XI_CAST(unsigned char *, machine_edi); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_100561e5;
-    case 0x100561e7u: eax = in_eax; ecx = in_ecx; ebp = machine_ebp; esi = machine_esi; self = XI_CAST(unsigned char *, machine_edi); goto E_100561e7;
-    case 0x100561edu: eax = in_eax; ecx = in_ecx; ebp = machine_ebp; esi = machine_esi; goto E_100561ed;
-    case 0x10056206u: eax = in_eax; ecx = in_ecx; in_ebx = machine_ebx; in_ebp = machine_ebp; esi = machine_esi; in_edi = xi_ld32(pnx_sp0 + (-28)); in_esi = xi_ld32(pnx_sp0 + (-24)); *out_edi = xi_ld32(pnx_sp0 + (-28)); *out_esi = xi_ld32(pnx_sp0 + (-24)); goto E_10056206;
+    case 0x1005617fu: eax = (*out_eax); ecx = (*out_ecx); in_ebx = machine_ebx; in_ebp = machine_ebp; esi = machine_esi; self = XI_CAST(unsigned char *, machine_edi); in_edi = xi_ld32(pnx_sp0 + (-28)); in_esi = xi_ld32(pnx_sp0 + (-24)); *out_edi = xi_ld32(pnx_sp0 + (-28)); *out_esi = xi_ld32(pnx_sp0 + (-24)); goto E_1005617f;
+    case 0x10056187u: eax = (*out_eax); ecx = (*out_ecx); ebp = machine_ebp; esi = machine_esi; self = XI_CAST(unsigned char *, machine_edi); loc_24 = xi_ld32(pnx_sp0 + (-36)); loc_20 = xi_ld32(pnx_sp0 + (-32)); loc_1c = xi_ld32(pnx_sp0 + (-28)); loc_18 = xi_ld32(pnx_sp0 + (-24)); loc_14 = xi_ld32(pnx_sp0 + (-20)); goto E_10056187;
+    case 0x100561b8u: eax = (*out_eax); ecx = (*out_ecx); ebp = machine_ebp; esi = machine_esi; self = XI_CAST(unsigned char *, machine_edi); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_100561b8;
+    case 0x100561c7u: eax = (*out_eax); ecx = (*out_ecx); ebp = machine_ebp; esi = machine_esi; self = XI_CAST(unsigned char *, machine_edi); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_100561c7;
+    case 0x100561e5u: eax = (*out_eax); ecx = (*out_ecx); ebp = machine_ebp; esi = machine_esi; self = XI_CAST(unsigned char *, machine_edi); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_100561e5;
+    case 0x100561e7u: eax = (*out_eax); ecx = (*out_ecx); ebp = machine_ebp; esi = machine_esi; self = XI_CAST(unsigned char *, machine_edi); goto E_100561e7;
+    case 0x100561edu: eax = (*out_eax); ecx = (*out_ecx); ebp = machine_ebp; esi = machine_esi; goto E_100561ed;
+    case 0x10056206u: eax = (*out_eax); ecx = (*out_ecx); in_ebx = machine_ebx; in_ebp = machine_ebp; esi = machine_esi; in_edi = xi_ld32(pnx_sp0 + (-28)); in_esi = xi_ld32(pnx_sp0 + (-24)); *out_edi = xi_ld32(pnx_sp0 + (-28)); *out_esi = xi_ld32(pnx_sp0 + (-24)); goto E_10056206;
     default: break;
     }
 E_10056160:
@@ -69,14 +67,14 @@ E_1005617f:
 L_10056187: ;
 E_10056187:
     xi_st32(pnx_sp0 + (-40), (uint32_t)(arg2));
-    xi_st32(pnx_sp0 + (-44), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
+    xi_st32(pnx_sp0 + (-44), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
     t1 = xi_ld32(self + (16)) + (xi_ld32(XI_PTR(unsigned char *, esi) + (4)) & 0xffffffu) * 0x20u + 0x10u;
     xi_st32(pnx_sp0 + (-48), (uint32_t)(t1));
     t2 = (xi_ld32(XI_PTR(unsigned char *, esi) + (0)) & 0xffffffu) * 0x20u + xi_ld32(self + (16)) + 0x10u;
     xi_st32(pnx_sp0 + (-52), (uint32_t)(t2));
     *out_eax = t2;
-    xi_st32(pnx_sp0 + (-56), xi_ld32(pnx_sp0 + (-36)));
-    t3 = (CYySoundElem_UpdateFromCamera_shared_step_inner_step(0u, t2, t1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)), arg2, in_ebx, in_edi, in_edx, esi, in_fswx, ebp, esi, t2, t1, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x24u);
+    t3 = (CYySoundElem_UpdateFromCamera_shared_step_inner_step(0u, t2, t1, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), arg2, in_edi, esi, in_fswx, ebp, esi, (pnx_esp - 0x14u), t2, t1, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     d4 = xi_fpop(pnx_st, pnx_top);
     eax = t3;
     x0 = d4;

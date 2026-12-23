@@ -7,11 +7,10 @@
 #include "word_filter_list_filenames_step_forward_o_shared_step_e_101be1e0.h"
 #include "word_filter_list_filenames_step_forward_o_shared_step_f_101be1c0.h"
 
-uint32_t word_filter_list_filenames_step_forward_o_inner_step(uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t *out_edx)
+uint32_t word_filter_list_filenames_step_forward_o_inner_step(uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t edx;
     uint32_t t1;
@@ -24,7 +23,7 @@ uint32_t eax;
     uint32_t t8;
     uint32_t t9;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t1 = word_filter_list_filenames_step_forward_o_shared_step_f(arg1, arg2, eax, eax);
     t2 = (*out_edx);
     if ((uint8_t)t1 == 0u)
@@ -36,7 +35,7 @@ uint32_t eax;
     return (eax & 0xffffff00u) | 1u;
 L_101be160: ;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
+    pnx_esp = pnx_sp0_src - 0xcu;
     t3 = word_filter_list_filenames_step_forward_o_shared_step_e(arg1, arg2, eax);
     t4 = (*out_edx);
     if ((uint8_t)t3 == 0u)
@@ -48,7 +47,7 @@ L_101be160: ;
     return (eax & 0xffffff00u) | 1u;
 L_101be175: ;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
+    pnx_esp = pnx_sp0_src - 0xcu;
     t5 = word_filter_list_filenames_step_forward_o_shared_step_d(arg1, arg2, arg2);
     t6 = (*out_edx);
     if ((uint8_t)t5 == 0u)
@@ -60,7 +59,7 @@ L_101be175: ;
     return (eax & 0xffffff00u) | 1u;
 L_101be18a: ;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
+    pnx_esp = pnx_sp0_src - 0xcu;
     t7 = word_filter_list_filenames_step_forward_o_shared_step_c(arg1, arg2, 0u);
     t8 = (*out_edx);
     if ((uint8_t)t7 == 0u)
@@ -71,7 +70,7 @@ L_101be18a: ;
     eax = t7;
     return (eax & 0xffffff00u) | 1u;
 L_101be19f: ;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
+    pnx_esp = pnx_sp0_src - 0xcu;
     t9 = word_filter_list_filenames_step_forward_o_shared_step_b(arg1, arg2, arg2);
     return (t9 & 0xffffff00u) | (uint8_t)t9 != 0u;
     return eax;

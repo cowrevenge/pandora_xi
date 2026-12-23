@@ -4,7 +4,7 @@
 #include "ZoneMap_GetCurrent_10188900.h"
 #include "ZoneMap_GetTail_101889a0.h"
 
-void ZoneMap_AppendToList(uint32_t param_1, uint32_t in_edx)
+void ZoneMap_AppendToList(uint32_t param_1, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -15,7 +15,7 @@ void ZoneMap_AppendToList(uint32_t param_1, uint32_t in_edx)
     if ((XI_GLOBAL(uint32_t, 0x1065cb04u)) != 0) {
         iVar1 = (ZoneMap_GetCurrent(&pnx_callee_eax), 0u);
         if (iVar1 != param_1) {
-          iVar1 = ZoneMap_GetTail(in_edx, &pnx_callee_edx);
+          iVar1 = ZoneMap_GetTail(&pnx_callee_edx);
           xi_st32(XI_PTR(unsigned char *, iVar1) + (4), (uint32_t)(param_1));
           xi_st32(XI_PTR(unsigned char *, param_1) + (4), (uint32_t)(0));
         }

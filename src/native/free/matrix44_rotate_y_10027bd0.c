@@ -4,13 +4,11 @@
 #include "KzObject_fn_10027d10_10027d10.h"
 #include "matrix44_set_identity_100279b0.h"
 
-uint32_t matrix44_rotate_y(unsigned char *self, uint32_t in_edx, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t matrix44_rotate_y(unsigned char *self, uint32_t pnx_sp0_src, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[140];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 100;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x44u;
 double d1;
     double d2;
     uint32_t t3;
@@ -20,18 +18,18 @@ double d1;
     *out_edx = (uint32_t)(uintptr_t)(self);
     d1 = xi_fr(pnx_fcw, cos((double)arg_0x4));
     d2 = xi_fr(pnx_fcw, sin((double)arg_0x4));
-    xi_st32(pnx_sp0 + (-72), xi_ld32(pnx_sp0 + (-64)));
-    (matrix44_set_identity(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64)))), 0u);
-    t3 = in_edx;
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x48u);
+    (matrix44_set_identity(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-64)))), 0u);
+    t3 = (*out_edx);
     xi_stf32(pnx_sp0 + (-64), (float)((float)(double)(float)d1));
     xi_stf32(pnx_sp0 + (-56), (float)((float)(double)(float)-d2));
     xi_stf32(pnx_sp0 + (-32), (float)((float)(double)(float)d2));
     xi_stf32(pnx_sp0 + (-24), (float)((float)(double)(float)d1));
-    xi_st32(pnx_sp0 + (-68), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64))));
-    *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64));
+    xi_st32(pnx_sp0 + (-68), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-64))));
+    *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-64));
     *out_edx = t3;
-    t4 = (KzObject_fn_10027d10(XI_CAST(struct KzObject *, t3), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64)), 0u, 0u, 0u, 0u, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
-    t5 = in_edx;
+    t4 = (KzObject_fn_10027d10(XI_CAST(struct KzObject *, t3), (uint32_t)(pnx_sp0_src + (uint32_t)(-64)), 0u, 0u, 0u, (pnx_esp - 0x8u), pnx_st, pnx_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t5 = (*out_edx);
     *out_edx = t5;
     return t4;
     return 0u;

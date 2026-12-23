@@ -3,11 +3,10 @@
 #include "FDtRecvGmNotice_101132b0.h"
 #include "fn_10312090_10312090.h"
 
-uint32_t FDtRecvGmNotice(uint32_t arg3, uint32_t in_df, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t FDtRecvGmNotice(uint32_t arg3, uint32_t in_df, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 unsigned af;
     unsigned cf;
     uint32_t eax;
@@ -68,7 +67,7 @@ unsigned af;
         t2 = 0x104e1742u + (uint16_t)edx;
         *out_ecx = arg3 + 0xcu;
         *out_edx = t2;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         fn_10312090(t2, arg3 + 0xcu, t1, (uint16_t)edx, (*out_edx), (uint32_t *)(uintptr_t)(out_edx));
         t3 = (*out_ecx);
         t4 = (*out_edx);
@@ -76,12 +75,12 @@ unsigned af;
         edi = 0x104e1742u + (XI_GLOBAL(uint16_t, 0x104e1716u));
         eax = 0u;
         ecx = 0xffffffffu;
-        cf = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)) < (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24));
-        pf = PARITY((uint8_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))));
-        af = ((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24)) ^ (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))) >> 4u & 1u;
-        zf = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (0)) == 0xcu;
-        sf = (int32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))) < 0;
-        of = (((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-24)) ^ (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))) & ((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12)) ^ 0xcu)) >> 0x1fu;
+        cf = (uint32_t)(pnx_sp0_src + (uint32_t)(-12)) < (uint32_t)(pnx_sp0_src + (uint32_t)(-24));
+        pf = PARITY((uint8_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-12))));
+        af = ((uint32_t)(pnx_sp0_src + (uint32_t)(-24)) ^ (uint32_t)(pnx_sp0_src + (uint32_t)(-12))) >> 4u & 1u;
+        zf = (uint32_t)(pnx_sp0_src + (uint32_t)(0)) == 0xcu;
+        sf = (int32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-12))) < 0;
+        of = (((uint32_t)(pnx_sp0_src + (uint32_t)(-24)) ^ (uint32_t)(pnx_sp0_src + (uint32_t)(-12))) & ((uint32_t)(pnx_sp0_src + (uint32_t)(-12)) ^ 0xcu)) >> 0x1fu;
         while (ecx) { { uint8_t a = (uint8_t)eax, b = xi_ld8(XI_PTR(unsigned char *, edi) + (0)), r = (uint8_t)(a - b); cf = a < b; of = ((a ^ b) & (a ^ r)) >> 7 & 1u; af = ((a ^ b ^ r) >> 4) & 1u; zf = r == 0; sf = (r >> 7) & 1u; pf = PARITY(r); } edi += (in_df ? (uint32_t)-1 : 1u); ecx--; if (zf) break; }
         XI_GLOBAL(uint16_t, 0x104e1716u) = (uint16_t)((uint16_t)((uint16_t)t5 + (uint16_t)(~ecx - 1u)));
 ;

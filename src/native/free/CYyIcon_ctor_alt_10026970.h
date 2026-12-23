@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void CYyIcon_ctor_alt(unsigned char *self);
+void CYyIcon_ctor_alt(unsigned char *self, uint32_t pnx_sp0_src);

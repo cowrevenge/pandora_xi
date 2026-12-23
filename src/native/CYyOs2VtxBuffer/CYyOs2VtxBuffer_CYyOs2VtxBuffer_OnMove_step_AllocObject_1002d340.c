@@ -3,12 +3,11 @@
 #include "CYyOs2VtxBuffer_CYyOs2VtxBuffer_OnMove_step_AllocObject_1002d340.h"
 #include "Mem_AllocObject_10028640.h"
 
-uint32_t CYyOs2VtxBuffer_CYyOs2VtxBuffer_OnMove_step_AllocObject(uint32_t pnx_entry, struct CYyOs2VtxBuffer *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_esi)
+uint32_t CYyOs2VtxBuffer_CYyOs2VtxBuffer_OnMove_step_AllocObject(uint32_t pnx_entry, struct CYyOs2VtxBuffer *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_esi)
 {
     uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[100];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 60;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x1cu;
 double d10;
     double d11;
     double d13;
@@ -247,8 +246,8 @@ E_1002d629:
 L_1002d5da: ;
 E_1002d5da:
     t37 = xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ebp) + (66))) + (0)) * 0x18u + xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ebp) + (66))) + (2)) * 0x38u + 0x40u;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-28)));
-    t38 = Mem_AllocObject(XI_CAST(unsigned char *, xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ebp) + (66))) + (2)) * 8u - xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ebp) + (66))) + (2))), t37, 4u, (uint32_t)(uintptr_t)(xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ebp) + (66))) + (0)) * 0x18u), (uint32_t)(uintptr_t)(xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ebp) + (66))) + (0)) * 0x18u), &pnx_callee_edx);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
+    t38 = Mem_AllocObject(XI_CAST(unsigned char *, xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ebp) + (66))) + (2)) * 8u - xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ebp) + (66))) + (2))), t37, 4u, (uint32_t)(uintptr_t)(xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ebp) + (66))) + (0)) * 0x18u), (pnx_esp - 0xcu), &pnx_callee_edx);
     self->field_0x72 = (uint32_t)(t38);
 ;
     if (t38 == 0u)

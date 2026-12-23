@@ -3,20 +3,19 @@
 #include "SqVec_Sub_wrapper_10274b80.h"
 #include "SqVec_Sub_102749e0.h"
 
-uint32_t SqVec_Sub_wrapper(uint32_t arg1, uint32_t arg2, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uint32_t SqVec_Sub_wrapper(uint32_t arg1, uint32_t arg2, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-    unsigned char pnx_frame[96];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 56;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x18u;
 double d1;
     double d2;
     double d3;
 ;
     xi_st32(pnx_sp0 + (-16), (uint32_t)(arg2));
     xi_st32(pnx_sp0 + (-20), (uint32_t)(arg1));
-    xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))));
-    xi_st32(pnx_sp0 + (-28), xi_ld32(pnx_sp0 + (-12)));
-    (SqVec_Sub(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))), XI_CAST(uint32_t *, arg1), XI_CAST(uint32_t *, arg2)), 0u);
+    xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-12))));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x1cu);
+    (SqVec_Sub(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-12))), XI_CAST(uint32_t *, arg1), XI_CAST(uint32_t *, arg2)), 0u);
     d1 = (double)xi_ldf32(pnx_sp0 + (-4));
     d2 = (double)xi_ldf32(pnx_sp0 + (-8));
     d3 = (double)xi_ldf32(pnx_sp0 + (-12));

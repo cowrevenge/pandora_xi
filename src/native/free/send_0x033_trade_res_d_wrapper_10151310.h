@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void send_0x033_trade_res_d_wrapper(uint32_t param_1, uint32_t *out_eax, uint32_t *out_edx);
+void send_0x033_trade_res_d_wrapper(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx);

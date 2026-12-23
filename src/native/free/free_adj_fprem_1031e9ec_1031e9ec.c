@@ -2,11 +2,10 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_adj_fprem_1031e9ec_1031e9ec.h"
 
-uint32_t free_adj_fprem_1031e9ec(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t free_adj_fprem_1031e9ec(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[124];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 84;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x34u;
 double d1;
     double d2;
     double d4;
@@ -45,9 +44,9 @@ E_1031e9ec:
     eax = xi_ld32(pnx_sp0 + (-46));
 E_1031ea04:
     (*pnx_top) = ((*pnx_top) + 2u) & 7u;
-    xi_st32(pnx_sp0 + (-56), xi_ld32(pnx_sp0 + (-40)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
 
-    pnx_gcall(0x1031e7e6u, 0x7u, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(self), 0u, 3u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-52))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-48))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-44))));
+    pnx_gcall_at(pnx_esp, 0x1031e7e6u, 0x7u, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(self), 0u, 3u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-52))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-48))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-44))));
     d1 = xi_fpop(pnx_st, pnx_top);
     d2 = xi_fpop(pnx_st, pnx_top);
     (*pnx_top) = ((*pnx_top) - 2u) & 7u;
@@ -94,9 +93,9 @@ E_1031ea51:
 E_1031ea89:
     pnx_fcw = xi_ld16(pnx_sp0 + (-16));
     (*pnx_top) = ((*pnx_top) + 2u) & 7u;
-    xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-40)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
 
-    pnx_gcall(0x1031e7e6u, 0x7u, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(edx), 3u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-52))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-48))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-44))));
+    pnx_gcall_at(pnx_esp, 0x1031e7e6u, 0x7u, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(edx), 3u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-52))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-48))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-44))));
     d8 = xi_fpop(pnx_st, pnx_top);
     d9 = xi_fpop(pnx_st, pnx_top);
     (*pnx_top) = ((*pnx_top) - 2u) & 7u;

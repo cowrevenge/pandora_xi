@@ -2,11 +2,10 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "is_windows_nt_platform_10266b40.h"
 
-uint32_t is_windows_nt_platform(uint32_t pnx_entry, uint32_t in_edx, uint32_t in_zf, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t is_windows_nt_platform(uint32_t pnx_entry, uint32_t in_edx, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[224];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 184;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x98u;
 uint32_t eax;
     uint32_t edx;
     uint32_t t1;
@@ -25,11 +24,11 @@ uint32_t eax;
     }
 E_10266b40:
     xi_st32(pnx_sp0 + (-148), (uint32_t)(0x94u));
-    xi_st32(pnx_sp0 + (-152), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-148))));
-    *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-148));
+    xi_st32(pnx_sp0 + (-152), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-148))));
+    *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-148));
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (-156), xi_ld32(pnx_sp0 + (-148)));
-    t1 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291a8u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-148))));   /* kernel32.dll!GetVersionExA */
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x94u);
+    t1 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291a8u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-148))));   /* kernel32.dll!GetVersionExA */
     t2 = (*out_edx);
     if (t1 == 0u)
     {

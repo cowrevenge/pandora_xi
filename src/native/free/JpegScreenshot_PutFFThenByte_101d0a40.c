@@ -3,16 +3,14 @@
 #include "JpegScreenshot_PutFFThenByte_101d0a40.h"
 #include "YkJpgBit_WriteByte_101d09c0.h"
 
-void JpegScreenshot_PutFFThenByte(uint32_t eax, uint32_t arg_0x4, uint32_t *out_ecx)
+void JpegScreenshot_PutFFThenByte(uint32_t eax, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_ecx)
 {
-    unsigned char pnx_frame[76];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 /* 101d0a40: push 0xff */
     /* 101d0a45: call 0x101d09c0
      *
      * The callee is __thiscall and ends in ret 4, so it consumes the pushed 0xff
-     * and leaves esp equal to the entry esp ((uint32_t)(uintptr_t)(pnx_sp0 + (0))).
+     * and leaves esp equal to the entry esp ((uint32_t)(pnx_sp0_src + (uint32_t)(0))).
      */
     (YkJpgBit_WriteByte((*out_ecx), 0xFFu), 0u);
 

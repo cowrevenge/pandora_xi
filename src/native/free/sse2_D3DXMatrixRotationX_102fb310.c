@@ -3,15 +3,14 @@
 #include "sse2_D3DXMatrixRotationX_102fb310.h"
 #include "pnx_simd.h"
 
-void sse2_D3DXMatrixRotationX(uint32_t arg1, uint32_t eax, uint32_t ebx, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edx, uint32_t arg_0x0, uint32_t *out_edx)
+void sse2_D3DXMatrixRotationX(uint32_t arg1, uint32_t eax, uint32_t ebx, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x0, uint32_t *out_edx)
 {
     uint64_t pnx_mm[8];
     PnxXmm pnx_xmm[8];
     memset(pnx_mm, 0, sizeof pnx_mm);
     memset(pnx_xmm, 0, sizeof pnx_xmm);
-    unsigned char pnx_frame[152];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 112;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x50u;
 uint32_t t1;
     const unsigned char *sp1 = pnx_sp0 + (-16);
 ;
@@ -19,11 +18,11 @@ uint32_t t1;
     xi_st32(pnx_sp0 + (-12), (uint32_t)(in_ebp));
     xi_st32(pnx_sp0 + (-16), (uint32_t)(in_ebp));
     xi_st32(pnx_sp0 + (-12), (uint32_t)(arg_0x0));
-    { /* movss xmm0, dword ptr [ebx + 0xc] */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (8)); pnx_xmm[0] = xmm_q((uint64_t)xi_ld32(XI_PTR(unsigned char *, A) + (0)), 0); }
+    { /* movss xmm0, dword ptr [ebx + 0xc] */ uint32_t A = (uint32_t)(pnx_sp0_src + (uint32_t)(8)); pnx_xmm[0] = xmm_q((uint64_t)xi_ld32(XI_PTR(unsigned char *, A) + (0)), 0); }
     { /* shufps xmm0, xmm0, 0 */ pnx_xmm[0] = sse_shufps(pnx_xmm[0], pnx_xmm[0], 0); }
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (-96), xi_ld32(pnx_sp0 + (-64)));
-    pnx_gcall(0x10309be0u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-80))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-76))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-72))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-68))));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x60u);
+    pnx_gcall_at(pnx_esp, 0x10309be0u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-80))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-76))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-72))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-68))));
     t1 = (*out_edx);
     { /* movaps xmm1, xmmword ptr [0x109fa1d0] */ uint32_t A = 0x109fa1d0u; pnx_xmm[1] = pnx_ld128(A); }
     { /* movaps xmm2, xmmword ptr [0x109fa1b0] */ uint32_t A = 0x109fa1b0u; pnx_xmm[2] = pnx_ld128(A); }

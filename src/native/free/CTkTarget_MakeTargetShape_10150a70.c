@@ -3,18 +3,17 @@
 #include "CTkTarget_MakeTargetShape_10150a70.h"
 #include "get_font_by_index_101c8c30.h"
 
-void CTkTarget_MakeTargetShape(unsigned char *self)
+void CTkTarget_MakeTargetShape(unsigned char *self, uint32_t pnx_sp0_src)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
     uint32_t esi;
     uint32_t t1;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t1 = (get_font_by_index(6u, &pnx_callee_eax), 0u);
     if (xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t1) + (0))) + (0)) == 0u)
     {

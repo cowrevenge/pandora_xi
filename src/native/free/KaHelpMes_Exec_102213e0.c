@@ -6,12 +6,11 @@
 #include "KaHelpMes_update_scroll_10220e90.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
-void KaHelpMes_Exec(unsigned char *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+void KaHelpMes_Exec(unsigned char *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[92];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 52;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x14u;
 unsigned af;
     unsigned cf;
     double d12;
@@ -66,7 +65,7 @@ unsigned af;
             xi_stf32(pnx_sp0 + (-4), (float)((float)d21));
             *out_ecx = (uint32_t)(uintptr_t)(self);
             *out_edx = in_edx;
-            xi_st32(pnx_sp0 + (-24), xi_ld32(pnx_sp0 + (-12)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x18u);
             t22 = CTkInputCtrl_fn_10014cf0(eax, 0u, pnx_st, pnx_top, 0u);
             t23 = (*out_ecx);
             t24 = (*out_edx);
@@ -96,25 +95,25 @@ unsigned af;
             }
             else
             {
-                xi_st32(pnx_sp0 + (-16), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4))));
+                xi_st32(pnx_sp0 + (-16), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-4))));
                 t2 = xi_ld32(self + (72));
                 xi_st32(pnx_sp0 + (-4), (uint32_t)(t2));
-                *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4));
+                *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-4));
                 *out_edx = in_edx;
-                xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-4)));
-                t3 = pnx_gcall(0x1011d050u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4))), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(in_ebx));
+                pnx_esp = pnx_sp0_src - 0xcu;
+                t3 = pnx_gcall_at(pnx_esp, 0x1011d050u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-4))), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(in_ebx));
                 t4 = (*out_ecx);
                 t5 = (*out_edx);
                 xi_st32(pnx_sp0 + (-20), (uint32_t)(t3));
                 *out_ecx = t4;
                 *out_edx = t5;
-                xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-16)));
-                t6 = KaHelpMes_char_width(t3, eax, ecx);
+                pnx_esp = pnx_sp0_src - 0x4u;
+                t6 = KaHelpMes_char_width(t3, eax, ecx, (pnx_esp - 0x8u));
                 t7 = (*out_ecx);
                 t8 = (*out_edx);
                 *out_ecx = t7;
                 *out_edx = t8;
-                xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-12)));
+                pnx_esp = pnx_sp0_src - 0x10u;
                 t9 = CTkInputCtrl_fn_10014cf0(t6, 0u, pnx_st, pnx_top, 0u);
                 t10 = (*out_ecx);
                 t11 = (*out_edx);
@@ -172,8 +171,8 @@ unsigned af;
     {
         eax = xi_ld32(self + (100));
         *out_edx = in_edx;
-        xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-        (KaHelpMes_update_scroll((unsigned char *)(uintptr_t)(uintptr_t)(self), edx, 0u, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        pnx_esp = pnx_sp0_src - 0xcu;
+        (KaHelpMes_update_scroll((unsigned char *)(uintptr_t)(uintptr_t)(self), edx, in_esi, (pnx_esp - 0x4u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         t1 = (*out_edx);
         edx = t1;
     }
@@ -181,16 +180,16 @@ unsigned af;
     {
         eax = xi_ld32(self + (104));
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-        (KaHelpMes_update_scroll((unsigned char *)(uintptr_t)(uintptr_t)(self + 0x18u), edx, 0u, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        pnx_esp = pnx_sp0_src - 0xcu;
+        (KaHelpMes_update_scroll((unsigned char *)(uintptr_t)(uintptr_t)(self + 0x18u), edx, in_esi, (pnx_esp - 0x4u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         t29 = (*out_edx);
         edx = t29;
     }
     if (xi_ld32(self + (108)) != 0u)
     {
         eax = xi_ld32(self + (108));
-        xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-        (KaHelpMes_update_scroll((unsigned char *)(uintptr_t)(uintptr_t)(self + 0x30u), edx, 0u, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        pnx_esp = pnx_sp0_src - 0xcu;
+        (KaHelpMes_update_scroll((unsigned char *)(uintptr_t)(uintptr_t)(self + 0x30u), edx, in_esi, (pnx_esp - 0x4u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     }
     return;
 }

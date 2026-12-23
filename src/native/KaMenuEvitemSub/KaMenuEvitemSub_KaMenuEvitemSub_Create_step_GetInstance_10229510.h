@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void KaMenuEvitemSub_KaMenuEvitemSub_Create_step_GetInstance(uint32_t param);
+void KaMenuEvitemSub_KaMenuEvitemSub_Create_step_GetInstance(uint32_t param, uint32_t pnx_sp0_src);

@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void gcFriendServUpdateStart(uint32_t arg);
+void gcFriendServUpdateStart(uint32_t arg, uint32_t pnx_sp0_src);

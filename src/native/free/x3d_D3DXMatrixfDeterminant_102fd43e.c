@@ -3,15 +3,13 @@
 #include "x3d_D3DXMatrixfDeterminant_102fd43e.h"
 #include "pnx_simd.h"
 
-uint32_t x3d_D3DXMatrixfDeterminant(uint32_t arg1, uint32_t eax, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uint32_t x3d_D3DXMatrixfDeterminant(uint32_t arg1, uint32_t eax, uint32_t pnx_sp0_src, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     uint64_t pnx_mm[8];
     PnxXmm pnx_xmm[8];
     memset(pnx_mm, 0, sizeof pnx_mm);
     memset(pnx_xmm, 0, sizeof pnx_xmm);
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 ;
     { /* movq mm2, qword ptr [eax + 0x20] */ uint32_t A = arg1 + 0x20u; pnx_mm[2] = pnx_ld64(A); }
     { /* movq mm1, qword ptr [eax + 0x28] */ uint32_t A = arg1 + 0x28u; pnx_mm[1] = pnx_ld64(A); }
@@ -63,7 +61,7 @@ uint32_t x3d_D3DXMatrixfDeterminant(uint32_t arg1, uint32_t eax, float arg_0x4, 
     { /* pfmul mm1, mm6 */ pnx_mm[1] = n3d_pfmul(pnx_mm[1], pnx_mm[6]); }
     { /* pfsub mm4, mm1 */ pnx_mm[4] = n3d_pfsub(pnx_mm[4], pnx_mm[1]); }
     { /* pfacc mm4, mm4 */ pnx_mm[4] = n3d_pfacc(pnx_mm[4], pnx_mm[4]); }
-    { /* movd dword ptr [esp + 4], mm4 */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (4)); xi_st32(XI_PTR(unsigned char *, A) + (0), (uint32_t)((uint32_t)((uint32_t)pnx_mm[4]))); }
+    { /* movd dword ptr [esp + 4], mm4 */ uint32_t A = (uint32_t)(pnx_sp0_src + (uint32_t)(4)); xi_st32(XI_PTR(unsigned char *, A) + (0), (uint32_t)((uint32_t)((uint32_t)pnx_mm[4]))); }
     { /* femms  */  }
     xi_fpush(pnx_st, pnx_top, (double)arg_0x4);
     return arg1;

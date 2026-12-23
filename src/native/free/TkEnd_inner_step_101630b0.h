@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void TkEnd_inner_step(unsigned char *self);
+void TkEnd_inner_step(unsigned char *self, uint32_t pnx_sp0_src);

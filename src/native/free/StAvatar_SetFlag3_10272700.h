@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void StAvatar_SetFlag3(unsigned char *self, uint32_t arg1);
+void StAvatar_SetFlag3(unsigned char *self, uint32_t arg1, uint32_t pnx_sp0_src);

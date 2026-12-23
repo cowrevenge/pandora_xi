@@ -3,16 +3,17 @@
 #include "FsKeyboard_isShiftDown_10123350.h"
 #include "FsKeyboard_is_plain_key_down_10123380.h"
 
-void FsKeyboard_isShiftDown(uint32_t param_1, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void FsKeyboard_isShiftDown(uint32_t param_1, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     char cVar1;
-    cVar1 = FsKeyboard_is_plain_key_down(0x2a, param_1, (*out_edx), (*out_edx), &pnx_callee_edx);
+    cVar1 = FsKeyboard_is_plain_key_down(0x2a, param_1, (*out_edx), (pnx_esp - 0xcu), &pnx_callee_edx);
       if (cVar1 == '\0') {
-        cVar1 = FsKeyboard_is_plain_key_down(54u, in_esi, (*out_edx), (*out_edx), &pnx_callee_edx);
+        cVar1 = FsKeyboard_is_plain_key_down(54u, in_esi, (*out_edx), (pnx_esp - 0xcu), &pnx_callee_edx);
         if (cVar1 == '\0') {
           *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(0) & 0xffu)); return;
         }

@@ -3,8 +3,9 @@
 #include "FaqWndMainW_close_and_return_inner_step_102174e0.h"
 #include "FaqWndMainW_wraps_SetText_wrapper_10216630.h"
 
-uint32_t FaqWndMainW_close_and_return_inner_step(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t FaqWndMainW_close_and_return_inner_step(uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
@@ -12,7 +13,7 @@ uint32_t FaqWndMainW_close_and_return_inner_step(uint32_t in_eax, uint32_t *out_
     if ((XI_GLOBAL(uint32_t, 0x10664530u)) == 0) {
         return 0;
       }
-      return (FaqWndMainW_wraps_SetText_wrapper(), 0u);
+      return (FaqWndMainW_wraps_SetText_wrapper(pnx_esp), 0u);
       return 1;
     return 0;   /* fell through: no tail call taken, run the epilogue */
 /* COW_LIFTED END */

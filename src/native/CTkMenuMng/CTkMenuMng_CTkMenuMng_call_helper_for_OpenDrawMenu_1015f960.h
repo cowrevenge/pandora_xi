@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t CTkMenuMng_CTkMenuMng_call_helper_for_OpenDrawMenu(uint32_t sp0, struct CTkMenuMng *self, uint32_t arg, uint32_t esi, uint32_t saved_esi, uint32_t *out_esi);
+uint32_t CTkMenuMng_CTkMenuMng_call_helper_for_OpenDrawMenu(struct CTkMenuMng *self, uint32_t arg, uint32_t esi, uint32_t saved_esi, uint32_t pnx_sp0_src, uint32_t *out_esi);

@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t XiFileManager_XiFileManager_forward_for_fs_selftest(struct XiFileManager *self, uint32_t a1, uint32_t a2, uint32_t a3, uint32_t a4);
+uint32_t XiFileManager_XiFileManager_forward_for_fs_selftest(struct XiFileManager *self, uint32_t a1, uint32_t a2, uint32_t a3, uint32_t a4, uint32_t pnx_sp0_src);

@@ -1,12 +1,20 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100f1d20.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FFPMsg_Ctrl_DoProc_100f1d20.h"
+#include "FFMsg_MsgOperation_AbortStep_100f2b80.h"
+#include "FFMsg_MsgOperation_DoStep_100f2c80.h"
+#include "FFMsg_MsgOperation_IsAbortable_100f2c40.h"
 
-uint32_t FFPMsg_Ctrl_DoProc(unsigned char *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t FFPMsg_Ctrl_DoProc(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -51,9 +59,9 @@ uint32_t eax;
                 }
                 else
                 {
-                    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-                    t1 = pnx_gcall(0x100f2c80u, 0x0u, 0u, 0u, 0u, 1u, 0u);
-                    t2 = machine_edx;
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+                    t1 = FFMsg_MsgOperation_DoStep(0u, XI_CAST(unsigned char *, ecx), 0u, in_ebp, in_ebx, in_edi, in_edx, in_esi, in_ebx, in_edi, in_esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+                    t2 = (*out_edx);
                     eax = t1;
                     edx = t2;
                 }
@@ -80,9 +88,9 @@ L_100f1d6d: ;
     if (ecx == xi_ld32(self + (36))) goto L_100f1d9e;
     if (ecx == xi_ld32(self + (32))) goto L_100f1d9e;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t3 = pnx_gcall(0x100f2c40u, 0x0u, 0u, 0u, 0u, 0u);
-    t4 = machine_edx;
+    pnx_esp = pnx_sp0_src - 0x4u;
+    t3 = FFMsg_MsgOperation_IsAbortable(XI_CAST(unsigned char *, ecx), eax, (pnx_esp - 0x4u), &pnx_callee_eax);
+    t4 = (*out_edx);
     if ((uint8_t)t3 == 0u)
     {
         eax = t3;
@@ -98,8 +106,8 @@ L_100f1d6d: ;
     }
     eax = (eax & 0xffffff00u) | xi_ld8(self + (6));
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t5 = pnx_gcall(0x100f2b80u, 0x0u, 0u, 0u, 0u, 0u);
+    pnx_esp = pnx_sp0_src - 0x4u;
+    t5 = (FFMsg_MsgOperation_AbortStep(0u, XI_CAST(unsigned char *, xi_ld32(self + (40))), in_ebx, in_edi, edx, in_esi, in_ebx, in_edi, in_esi, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     xi_st32(self + (40), (uint32_t)(0u));
     return (t5 & 0xffffff00u) | 1u;
 L_100f1d9e: ;
@@ -117,15 +125,15 @@ L_100f1d9e: ;
     eax = xi_ld32(self + (36));
     if (xi_ld16(XI_PTR(unsigned char *, eax) + (4184)) == (uint16_t)ecx) goto L_100f1dc5;
     xi_st32(self + (40), (uint32_t)(eax));
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t6 = pnx_gcall(0x100f2c80u, 0x0u, 0u, 0u, 0u, 1u, 0u);
+    pnx_esp = pnx_sp0_src - 0x4u;
+    t6 = FFMsg_MsgOperation_DoStep(0u, XI_CAST(unsigned char *, eax), 0u, in_ebp, in_ebx, in_edi, edx, in_esi, in_ebx, in_edi, in_esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     return (t6 & 0xffffff00u) | 1u;
 L_100f1dc5: ;
     if (ecx == 0u) goto L_100f1e61;
 L_100f1dcd: ;
     if (xi_ld16(XI_PTR(unsigned char *, ecx) + (4184)) == 0u) goto L_100f1e61;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t7 = pnx_gcall(0x100f2c80u, 0x0u, 0u, 0u, 0u, 1u, 0u);
+    pnx_esp = pnx_sp0_src - 0x4u;
+    t7 = FFMsg_MsgOperation_DoStep(0u, XI_CAST(unsigned char *, ecx), 0u, in_ebp, in_ebx, in_edi, edx, in_esi, in_ebx, in_edi, in_esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     return (t7 & 0xffffff00u) | 1u;
 L_100f1de6: ;
     if (ecx == 0u) goto L_100f1df4;
@@ -135,16 +143,16 @@ L_100f1df4: ;
     ecx = xi_ld32(self + (36));
     if (xi_ld16(XI_PTR(unsigned char *, ecx) + (4184)) == 0u) goto L_100f1e13;
     xi_st32(self + (40), (uint32_t)(ecx));
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t8 = pnx_gcall(0x100f2c80u, 0x0u, 0u, 0u, 0u, 1u, 0u);
+    pnx_esp = pnx_sp0_src - 0x4u;
+    t8 = FFMsg_MsgOperation_DoStep(0u, XI_CAST(unsigned char *, ecx), 0u, in_ebp, in_ebx, in_edi, edx, in_esi, in_ebx, in_edi, in_esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     return (t8 & 0xffffff00u) | 1u;
 L_100f1e13: ;
     if (xi_ld32(self + (32)) == 0u) goto L_100f1e32;
     ecx = xi_ld32(self + (32));
     if (xi_ld16(XI_PTR(unsigned char *, ecx) + (4184)) == 0u) goto L_100f1e32;
     xi_st32(self + (40), (uint32_t)(ecx));
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t9 = pnx_gcall(0x100f2c80u, 0x0u, 0u, 0u, 0u, 1u, 0u);
+    pnx_esp = pnx_sp0_src - 0x4u;
+    t9 = FFMsg_MsgOperation_DoStep(0u, XI_CAST(unsigned char *, ecx), 0u, in_ebp, in_ebx, in_edi, edx, in_esi, in_ebx, in_edi, in_esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     return (t9 & 0xffffff00u) | 1u;
 L_100f1e32: ;
     t10 = xi_ld32(self + (28));
@@ -167,8 +175,8 @@ L_100f1e3c: ;
 L_100f1e57: ;
     ecx = xi_ld32(self + (40));
 L_100f1e5a: ;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t14 = pnx_gcall(0x100f2c80u, 0x0u, 0u, 0u, 0u, 1u, 0u);
+    pnx_esp = pnx_sp0_src - 0x4u;
+    t14 = FFMsg_MsgOperation_DoStep(0u, XI_CAST(unsigned char *, ecx), 0u, in_ebp, in_ebx, in_edi, edx, in_esi, in_ebx, in_edi, in_esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     eax = t14;
 L_100f1e61: ;
     return (eax & 0xffffff00u) | 1u;

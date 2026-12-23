@@ -5,12 +5,11 @@
 #include "YkWndMapMain_set_actor_marker_101f8fb0.h"
 #include "gcTrackingPosGet_100f94d0.h"
 
-void YkWndMapMain_SetPlayer(unsigned char *self, uint32_t in_ebx, uint32_t in_edx, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edx)
+void YkWndMapMain_SetPlayer(unsigned char *self, uint32_t in_ebx, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
@@ -44,8 +43,8 @@ uint32_t eax;
     {
         ebx = (in_ebx & 0xffffff00u) | arg_0x4;
         *out_edx = in_edx;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-        t1 = XiActorHandle_GetActor(XI_CAST(unsigned char *, 0x1047d600u), edx, 0u, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+        t1 = XiActorHandle_GetActor(XI_CAST(unsigned char *, 0x1047d600u), edx, 0u, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
         t2 = (*out_edx);
         xi_st16(self + (1652), (uint16_t)(0x9fu));
         xi_st8(self + (1654), (uint8_t)(2u));
@@ -60,8 +59,8 @@ uint32_t eax;
             *out_eax = eax;
             *out_edx = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
             t3 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
-            xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
-            t4 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t3) + (448))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(eax));
+            pnx_esp = pnx_sp0_src - 0xcu;
+            t4 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t3) + (448))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(eax));
             t5 = (*out_edx);
             t6 = xi_ld32(XI_PTR(unsigned char *, t4) + (4));
             xi_st32(self + (1672), (uint32_t)(t6));
@@ -69,8 +68,8 @@ uint32_t eax;
             edx = t5;
         }
         t7 = xi_ld32(self + (252));
-        xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-20)));
-        (YkWndMapMain_set_actor_marker(t7, (uint32_t)(uintptr_t)(self + 0x67au), (uint32_t)(uintptr_t)(self + 0x67cu), edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        pnx_esp = pnx_sp0_src - 0xcu;
+        (YkWndMapMain_set_actor_marker(t7, (uint32_t)(uintptr_t)(self + 0x67au), (uint32_t)(uintptr_t)(self + 0x67cu), edx, (pnx_esp - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t8 = (uint32_t)(int16_t)xi_ld16(self + (1658)) - (uint32_t)(int16_t)xi_ld16(self + (28));
         t9 = xi_ld16(self + (30));
         t10 = xi_ld16(self + (1658));
@@ -87,7 +86,7 @@ uint32_t eax;
         ecx = (uint32_t)(int16_t)t9;
         edx = t13;
     }
-    xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-12)));
+    pnx_esp = pnx_sp0_src - 0x14u;
     t15 = (gcTrackingPosGet(&pnx_callee_eax), 0u);
     if ((uint8_t)ebx == 0u)
     {
@@ -104,8 +103,8 @@ uint32_t eax;
     t17 = xi_ld32(XI_PTR(unsigned char *, eax) + (4));
     t18 = xi_ld32(self + (252));
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x69cu);
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-20)));
-    t19 = (uint32_t)(uintptr_t)(pnx_gcall(0x101f7570u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t18), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x69au)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x69cu))));
+    pnx_esp = pnx_sp0_src - 0xcu;
+    t19 = (uint32_t)(uintptr_t)(pnx_gcall_at(pnx_esp, 0x101f7570u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t18), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x69au)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x69cu))));
     eax = (t19 & 0xffffff00u) | 2u;
 L_101f8f95: ;
     xi_st8(self + (160), (uint8_t)((uint8_t)eax));

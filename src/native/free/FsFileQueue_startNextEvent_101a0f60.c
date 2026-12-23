@@ -5,12 +5,11 @@
 #include "FsFileEvent___as_101a1100.h"
 #include "TextInputFiles_ReleaseSemaphoreAt4_101b9530.h"
 
-void FsFileQueue_startNextEvent(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
+void FsFileQueue_startNextEvent(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[672];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 632;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x258u;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
@@ -55,7 +54,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-596), (uint32_t)(in_edi));
     xi_st32(pnx_sp0 + (-584), (uint32_t)(0x10337200u));
     xi_st32(pnx_sp0 + (-580), (uint32_t)(0u));
-    edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-576));
+    edi = (uint32_t)(pnx_sp0_src + (uint32_t)(-576));
     eax = 0u;
     ecx = 0x40u;
     while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)((uint32_t)eax)); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
@@ -68,7 +67,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-300), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-296), (uint32_t)(0u));
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (-604), xi_ld32(pnx_sp0 + (-596)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x25cu);
     t1 = Event_Wait(XI_CAST(unsigned char *, xi_ld32(self + (28))), 0xffffffffu, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_edx);
     if ((int32_t)xi_ld32(self + (12)) <= 0)
@@ -108,7 +107,7 @@ uint32_t eax;
             eax = t3 * 0x124u + xi_ld32(self + (4));
             ecx = t3 * 0x124u + xi_ld32(self + (4)) + 8u;
             edx = t3 * 0x49u;
-            edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-576)) - (t3 * 0x124u + xi_ld32(self + (4)) + 8u);
+            edi = (uint32_t)(pnx_sp0_src + (uint32_t)(-576)) - (t3 * 0x124u + xi_ld32(self + (4)) + 8u);
             loc_244 = t4;
 L_101a0ff7: ;
             t5 = xi_ld8(XI_PTR(unsigned char *, ecx) + (0));
@@ -134,7 +133,7 @@ L_101a0ff7: ;
             xi_st32(pnx_sp0 + (-304), (uint32_t)(t10));
             t11 = xi_ld32(XI_PTR(unsigned char *, eax) + (284));
             xi_st32(pnx_sp0 + (-300), (uint32_t)(t11));
-            xi_st32(pnx_sp0 + (-600), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-584))));
+            xi_st32(pnx_sp0 + (-600), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-584))));
             t12 = xi_ld32(XI_PTR(unsigned char *, eax) + (288));
             xi_st32(pnx_sp0 + (-296), (uint32_t)(t12));
             *out_cf = 0u;
@@ -143,10 +142,10 @@ L_101a0ff7: ;
             *out_zf = zf;
             *out_sf = sf;
             *out_of = 0u;
-            *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-584));
+            *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-584));
             *out_edx = t12;
-            xi_st32(pnx_sp0 + (596), xi_ld32(pnx_sp0 + (-596)));
-            t13 = (FsFileEvent___as((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-292)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-584))), 0u);
+            pnx_esp = pnx_sp0_src - 0x254u;
+            t13 = (FsFileEvent___as((uint32_t)(pnx_sp0_src + (uint32_t)(-292)), (uint32_t)(pnx_sp0_src + (uint32_t)(-584))), 0u);
             t14 = (*out_edx);
             eax = t13;
             edx = t14;
@@ -160,7 +159,7 @@ L_101a0ff7: ;
             loc_128 = xi_ld32(pnx_sp0 + (-296));
         }
     }
-    xi_st32(pnx_sp0 + (596), xi_ld32(pnx_sp0 + (-596)));
+    pnx_esp = pnx_sp0_src - 0x254u;
     TextInputFiles_ReleaseSemaphoreAt4(XI_CAST(unsigned char *, xi_ld32(self + (28))), eax);
     t15 = xi_ld32(pnx_sp0 + (-580));
     t16 = xi_ld32(pnx_sp0 + (-320));
@@ -168,7 +167,7 @@ L_101a0ff7: ;
     xi_st32(XI_PTR(unsigned char *, arg1) + (264), (uint32_t)(t16));
     t17 = xi_ld32(pnx_sp0 + (-312));
     xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(0x10337200u));
-    esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-576));
+    esi = (uint32_t)(pnx_sp0_src + (uint32_t)(-576));
     edi = arg1 + 8u;
     ecx = 0x40u;
     while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }

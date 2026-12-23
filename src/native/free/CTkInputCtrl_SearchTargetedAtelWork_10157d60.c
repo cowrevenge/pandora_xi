@@ -4,8 +4,9 @@
 #include "Acter_IsBytes1FFBothIn89NotEqual_1008e8d0.h"
 #include "XiActorHandle_GetActor_10081550.h"
 
-void CTkInputCtrl_SearchTargetedAtelWork(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void CTkInputCtrl_SearchTargetedAtelWork(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -17,14 +18,14 @@ void CTkInputCtrl_SearchTargetedAtelWork(uint32_t in_eax, uint32_t in_ecx, uint3
     int iVar4;
     _Bool bVar2;
       
-      iVar4 = XiActorHandle_GetActor(XI_CAST(unsigned char *, in_ecx), in_edx, 0u, in_edx, &pnx_callee_eax, &pnx_callee_edx);
+      iVar4 = XiActorHandle_GetActor(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx), 0u, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_edx);
       if ((iVar4 != 0) && (this = xi_ld32(XI_PTR(unsigned char *, iVar4) + (112)), this != (uint32_t)0x0)) {
         iVar4 = 0;
         do {
           iVar1 = xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + 4u * (uint32_t)(iVar4)));
           if (iVar1 != 0) {
             if ((xi_ld32(XI_PTR(unsigned char *, iVar1) + (288)) >> 0xd & 1) == 0) {
-              cVar3 = Acter_IsBytes1FFBothIn89NotEqual(XI_CAST(unsigned char *, this), iVar1, in_eax);
+              cVar3 = Acter_IsBytes1FFBothIn89NotEqual(XI_CAST(unsigned char *, this), iVar1, (*out_eax));
               if (cVar3 != '\0') goto L_10157daa;
               bVar2 = 0;
             }

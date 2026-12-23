@@ -16,7 +16,7 @@ unsigned cf;
     if ((uint8_t)(uintptr_t)(self) >= 0x40u) goto L_10312a7a;
     if ((uint8_t)(uintptr_t)(self) >= 0x20u) goto L_10312a70;
     eax = in_eax;
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     edx = in_edx;
     cf = (uint32_t)(uintptr_t)((uint8_t)(uintptr_t)((uint32_t)(uintptr_t)(self)) < 0x20u);
     pf = (uint32_t)(uintptr_t)(PARITY((uint8_t)(uintptr_t)((uint8_t)(uintptr_t)((uint32_t)(uintptr_t)(self)) - 0x20u)));

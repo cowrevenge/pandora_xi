@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void CTkTarget_MakeTargetShape(unsigned char *self);
+void CTkTarget_MakeTargetShape(unsigned char *self, uint32_t pnx_sp0_src);

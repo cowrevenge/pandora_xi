@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void KaListBox_fn_10233f90(struct KaListBox *self, uint32_t in_eax, uint32_t arg_0x4);
+void KaListBox_fn_10233f90(struct KaListBox *self, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t arg_0x4);

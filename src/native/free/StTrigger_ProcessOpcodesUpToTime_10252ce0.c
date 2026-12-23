@@ -8,13 +8,12 @@
 #include "sqopOpcodeGet_10289ec0.h"
 #include "sqopTrackAdvance_10289f30.h"
 
-uint32_t StTrigger_ProcessOpcodesUpToTime(uint32_t pnx_entry, uint32_t arg4, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t StTrigger_ProcessOpcodesUpToTime(uint32_t pnx_entry, uint32_t arg4, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[148];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 108;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x4cu;
 unsigned af;
     unsigned cf;
     uint32_t eax;
@@ -144,14 +143,14 @@ E_10252d1d:
 E_10252d26:
             xi_st32(pnx_sp0 + (-36), (uint32_t)(in_edi));
             t2 = eax * 0x10u + xi_ld32(XI_PTR(unsigned char *, ebp) + (60));
-            xi_st32(pnx_sp0 + (-40), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-28))));
+            xi_st32(pnx_sp0 + (-40), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-28))));
             xi_st32(pnx_sp0 + (-44), (uint32_t)(t2));
             t3 = xi_ld32(XI_PTR(unsigned char *, ebp) + (60));
             arg_0x4 = (uint32_t)(t2);
-            *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-28));
+            *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-28));
             *out_edx = 0u;
-            xi_st32(pnx_sp0 + (-80), xi_ld32(pnx_sp0 + (-36)));
-            t4 = sqopOpcodeGet(t2, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-28)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x24u);
+            t4 = sqopOpcodeGet(t2, (uint32_t)(pnx_sp0_src + (uint32_t)(-28)));
             t5 = (*out_edx);
             if (t4 == 0xffffffffu)
             {
@@ -226,19 +225,19 @@ E_10252d82:
                         t6 = xi_ld32(pnx_sp0 + (-20));
                         xi_st32(pnx_sp0 + (-48), (uint32_t)(t6));
                         xi_st32(pnx_sp0 + (-52), (uint32_t)(0x10350958u));
-                        xi_st32(pnx_sp0 + (-56), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))));
+                        xi_st32(pnx_sp0 + (-56), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
                         *out_ebx = arg4;
-                        xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-36)));
-                        fn_10312031(0u, XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))), 0x10350958u, t6, eax, ebp, ecx, edx, esi, edx, esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+            pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x24u);
+                        fn_10312031(0u, XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-16))), 0x10350958u, t6, ebp, edx, esi, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
                         t7 = xi_ld32(pnx_sp0 + (-16));
                         xi_st32(pnx_sp0 + (-48), (uint32_t)(t7));
                         xi_st32(pnx_sp0 + (-52), (uint32_t)(0x3du));
-                        xi_st32(pnx_sp0 + (-56), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (16))));
-                        *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (16));
+                        xi_st32(pnx_sp0 + (-56), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(16))));
+                        *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(16));
                         *out_edx = t7;
                         t8 = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
-                        xi_st32(pnx_sp0 + (36), xi_ld32(pnx_sp0 + (-44)));
-                        t9 = SqsSePlay(XI_CAST(unsigned char *, t8), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (16)), 0x3du, t7, edx, (uint32_t *)(uintptr_t)(out_edx));
+                        pnx_esp = pnx_sp0_src - 0x2cu;
+                        t9 = SqsSePlay(XI_CAST(unsigned char *, t8), (uint32_t)(pnx_sp0_src + (uint32_t)(16)), 0x3du, t7, ebp, ebx, edi, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
                         t10 = (*out_ecx);
                         t11 = (*out_edx);
                         if (xi_ld32(XI_PTR(unsigned char *, t9) + (0)) == 0u)
@@ -265,7 +264,7 @@ E_10252db2:
                         }
                         eax = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
 E_10252db8:
-                        esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16));
+                        esi = (uint32_t)(pnx_sp0_src + (uint32_t)(-16));
                         edi = 0x10389c64u;
                         ecx = 5u;
                         cf = 0u;
@@ -285,7 +284,7 @@ E_10252db8:
 E_10252dd0:
                         xi_st32(pnx_sp0 + (-52), (uint32_t)(0x40u));
                         *out_edx = 0u;
-                        xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
+                        pnx_esp = pnx_sp0_src - 0x2cu;
                         SoundVolume_SetVolumeScalar(XI_CAST(unsigned char *, ecx), 0x40u, 0x7fu, 0x40u, (uint32_t *)(uintptr_t)(out_edx));
                         t12 = (*out_ecx);
                         t13 = (*out_edx);
@@ -306,7 +305,7 @@ E_10252e28:
                     *out_eax = eax;
                     *out_ecx = ecx;
                     *out_edx = edx;
-                    xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
+                    pnx_esp = pnx_sp0_src - 0x2cu;
                     t21 = (sqopTrackAdvance(edi, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                     t22 = (*out_ecx);
                     t23 = (*out_edx);
@@ -315,11 +314,11 @@ E_10252e28:
                         eax = t21;
                         ecx = t22;
 E_10252e40:
-                        xi_st32(pnx_sp0 + (-48), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-28))));
+                        xi_st32(pnx_sp0 + (-48), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-28))));
                         xi_st32(pnx_sp0 + (-52), (uint32_t)(edi));
-                        *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-28));
-                        xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
-                        sqopOpcodeGet(edi, (uint32_t)(uintptr_t)(pnx_sp0 + (-28)));
+                        *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-28));
+                        pnx_esp = pnx_sp0_src - 0x2cu;
+                        sqopOpcodeGet(edi, (uint32_t)(pnx_sp0_src + (uint32_t)(-28)));
                         t24 = (*out_edx);
                         edx = t24;
                         loc_18 = xi_ld32(pnx_sp0 + (-24));
@@ -393,8 +392,8 @@ E_10252de6:
     xi_st32(pnx_sp0 + (-76), (uint32_t)(arg4));
     *out_eax = eax;
     *out_edx = 0u;
-    xi_st32(pnx_sp0 + (44), xi_ld32(pnx_sp0 + (-44)));
-    t16 = (SoundVolume_CreateSoundElem(ecx, XI_CAST(uint32_t *, arg4), 0x40400000u, 0x41a00000u, 0x44000000u, 0x42800000u, 0u, 0u, 0x7fu, eax, esi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    pnx_esp = pnx_sp0_src - 0x2cu;
+    t16 = (SoundVolume_CreateSoundElem(ecx, XI_CAST(uint32_t *, arg4), 0x40400000u, 0x41a00000u, 0x44000000u, 0x42800000u, 0u, 0u, 0x7fu, eax, esi, (pnx_esp - 0x24u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t17 = (*out_ecx);
     t18 = (*out_edx);
     eax = t16;

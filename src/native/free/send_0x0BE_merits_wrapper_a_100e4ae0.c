@@ -3,8 +3,9 @@
 #include "send_0x0BE_merits_wrapper_a_100e4ae0.h"
 #include "send_0x0BE_merits_100e4b00.h"
 
-void send_0x0BE_merits_wrapper_a(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void send_0x0BE_merits_wrapper_a(uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -12,7 +13,7 @@ void send_0x0BE_merits_wrapper_a(uint32_t in_eax, uint32_t *out_ecx, uint32_t *o
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    send_0x0BE_merits(XI_CAST(unsigned char *, (*out_ecx)), 1u, 0u, 0u, 0u, (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    send_0x0BE_merits(XI_CAST(unsigned char *, (*out_ecx)), 1u, 0u, 0u, 0u, (*out_edx), (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       return;
 /* COW_LIFTED END */
 }

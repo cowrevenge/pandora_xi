@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmGenerater_MakeRefMatrix_100473f0.h"
 
-uint32_t YmGenerater_MakeRefMatrix(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t YmGenerater_MakeRefMatrix(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_edx)
 {
 uint32_t eax;
     uint32_t ecx;
@@ -10,21 +10,21 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x100473fau: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); edx = machine_edx; goto E_100473fa;
-    case 0x10047404u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); edx = machine_edx; goto E_10047404;
-    case 0x10047408u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); edx = machine_edx; goto E_10047408;
-    case 0x1004740eu: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); edx = machine_edx; goto E_1004740e;
-    case 0x10047412u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); edx = machine_edx; goto E_10047412;
-    case 0x10047416u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); edx = machine_edx; goto E_10047416;
-    case 0x10047418u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); edx = machine_edx; goto E_10047418;
-    case 0x10047424u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); edx = machine_edx; goto E_10047424;
-    case 0x10047428u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); edx = machine_edx; goto E_10047428;
-    case 0x10047430u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); edx = machine_edx; goto E_10047430;
-    case 0x10047436u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_10047436;
-    case 0x1004743au: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_1004743a;
-    case 0x10047443u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_10047443;
-    case 0x1004744cu: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_1004744c;
-    case 0x1004744eu: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_1004744e;
+    case 0x100473fau: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); edx = (*out_edx); goto E_100473fa;
+    case 0x10047404u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); edx = (*out_edx); goto E_10047404;
+    case 0x10047408u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); edx = (*out_edx); goto E_10047408;
+    case 0x1004740eu: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); edx = (*out_edx); goto E_1004740e;
+    case 0x10047412u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); edx = (*out_edx); goto E_10047412;
+    case 0x10047416u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); edx = (*out_edx); goto E_10047416;
+    case 0x10047418u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); edx = (*out_edx); goto E_10047418;
+    case 0x10047424u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); edx = (*out_edx); goto E_10047424;
+    case 0x10047428u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); edx = (*out_edx); goto E_10047428;
+    case 0x10047430u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); edx = (*out_edx); goto E_10047430;
+    case 0x10047436u: eax = in_eax; ecx = in_ecx; edx = (*out_edx); goto E_10047436;
+    case 0x1004743au: eax = in_eax; ecx = in_ecx; edx = (*out_edx); goto E_1004743a;
+    case 0x10047443u: eax = in_eax; ecx = in_ecx; edx = (*out_edx); goto E_10047443;
+    case 0x1004744cu: eax = in_eax; ecx = in_ecx; edx = (*out_edx); goto E_1004744c;
+    case 0x1004744eu: eax = in_eax; ecx = in_ecx; edx = (*out_edx); goto E_1004744e;
     default: break;
     }
 E_100473f0:

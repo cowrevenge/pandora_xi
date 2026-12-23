@@ -7,7 +7,7 @@ uint32_t CBaseRenderer_GetPin_eh_unwind_1(uint32_t *ebp, uint32_t eax, uint32_t 
 {
     uint32_t param = 0u;
 param = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(ebp) + 16u))));
-    operator_delete(param, 0u);
+    operator_delete(param, in_eax);
     /* After the call, eax holds the callee's return value. ecx is popped from stack (dead). */
     return in_eax;
     return 0u;

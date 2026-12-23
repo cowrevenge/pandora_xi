@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void std_string_allocate(uint32_t size);
+void std_string_allocate(uint32_t size, uint32_t pnx_sp0_src);

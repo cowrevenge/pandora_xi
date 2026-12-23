@@ -9,9 +9,11 @@ uint32_t GeneratorRelease_CopyFromPtr(uint32_t *dst, uint32_t *src, uint32_t *ou
 edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(src) + 0u))));
     *(uint32_t *)((char *)(dst) + 0u) = (uint32_t)(edx);
 ;
+
     edx = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(src) + 4u)));
     *(uint32_t *)((char *)(dst) + 4u) = (uint32_t)(edx);
 ;
+
     eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(src) + 8u))));
     *(uint32_t *)((char *)(dst) + 8u) = (uint32_t)(eax);
 ;

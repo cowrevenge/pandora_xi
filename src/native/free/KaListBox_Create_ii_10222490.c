@@ -3,8 +3,9 @@
 #include "KaListBox_Create_ii_10222490.h"
 #include "KaLBoxItem_Draw_10222470.h"
 
-void KaListBox_Create_ii(uint32_t *param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5, uint32_t param_6, uint32_t *out_ecx, uint32_t *out_edx)
+void KaListBox_Create_ii(uint32_t *param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5, uint32_t param_6, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -13,7 +14,7 @@ void KaListBox_Create_ii(uint32_t *param_1, uint32_t param_2, uint32_t param_3, 
 
     if (((-1 < param_5) && (((int32_t)(param_5) < (int32_t)((int32_t)(*(uint32_t *)((char *)(param_1) + 68u)))))) &&
          ((int32_t)(*(uint32_t *)((char *)(param_1) + 32u)) + param_5 * 8 != 0)) {
-        (KaLBoxItem_Draw(XI_CAST(uint32_t *, (*out_ecx)), param_3, param_4, param_6, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        (KaLBoxItem_Draw(XI_CAST(uint32_t *, (*out_ecx)), param_3, param_4, param_6, (pnx_esp - 0x10u), &pnx_callee_ecx, &pnx_callee_edx), 0u);
       }
       return;
 /* COW_LIFTED END */

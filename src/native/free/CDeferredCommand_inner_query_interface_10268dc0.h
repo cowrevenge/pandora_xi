@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void CDeferredCommand_inner_query_interface(uint32_t in_edx, uint32_t arg_0x4);
+void CDeferredCommand_inner_query_interface(uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4);

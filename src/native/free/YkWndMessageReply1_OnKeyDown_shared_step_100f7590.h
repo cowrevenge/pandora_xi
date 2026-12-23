@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t YkWndMessageReply1_OnKeyDown_shared_step(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg3, uint32_t *out_eax);
+uint32_t YkWndMessageReply1_OnKeyDown_shared_step(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg3, uint32_t pnx_sp0_src, uint32_t *out_eax);

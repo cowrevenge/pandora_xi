@@ -4,11 +4,10 @@
 #include "GetPrimaryLen_103234b0.h"
 #include "fn_10317480_10317480.h"
 
-void GetLcidFromLanguage(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void GetLcidFromLanguage(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[76];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 36;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -56,7 +55,7 @@ E_103230b1:
         *out_eax = eax;
         *out_edx = edx;
         t5 = (XI_GLOBAL(uint32_t, 0x109b2a2cu));
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
 
         t6 = GetPrimaryLen(XI_CAST(unsigned char *, ecx), t5);
         t7 = (*out_edx);
@@ -77,9 +76,9 @@ E_103230a5:
 ;
     }
 E_103230c2:
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+    pnx_esp = pnx_sp0_src - 0x0u;
 
-    pnx_gcall((uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x103290f4u))), 0x10u, 0u, 0u, 0u, 2u, 0x103230e0u, 1u);   /* kernel32.dll!EnumSystemLocalesA */
+    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x103290f4u))), 0x10u, 0u, 0u, 0u, 2u, 0x103230e0u, 1u);   /* kernel32.dll!EnumSystemLocalesA */
 E_103230cf:
     t8 = (XI_GLOBAL(uint8_t, 0x109b2a34u));
     if ((t8 & 4u) == 0u)

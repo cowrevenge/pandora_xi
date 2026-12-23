@@ -2,11 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gpBazaarGetTax_100fd710.h"
 
-uint32_t gpBazaarGetTax(uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t arg_0xc)
+uint32_t gpBazaarGetTax(uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0xc)
 {
-    unsigned char pnx_frame[104];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 64;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
@@ -36,7 +34,7 @@ uint32_t eax;
     {
         eax = (uint16_t)eax;
         ecx = 3u;
-        edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16));
+        edi = (uint32_t)(pnx_sp0_src + (uint32_t)(-16));
 L_100fd752: ;
         arg_0xc = (uint32_t)(ecx - 1u);
         if ((int32_t)ecx <= 0) goto L_100fd7ab;
@@ -93,9 +91,9 @@ L_100fd7ab: ;
         ecx = 0u;
         esi = 0u;
 L_100fd7b4: ;
-        t6 = xi_divu(esi + xi_ld8(XI_PTR(unsigned char *, ecx + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)))) * arg2, 0x64u);
-        t7 = xi_modu(esi + xi_ld8(XI_PTR(unsigned char *, ecx + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)))) * arg2, 0x64u);
-        xi_st8(XI_PTR(unsigned char *, ecx + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))), (uint8_t)((uint8_t)t7));
+        t6 = xi_divu(esi + xi_ld8(XI_PTR(unsigned char *, ecx + (uint32_t)(pnx_sp0_src + (uint32_t)(-16)))) * arg2, 0x64u);
+        t7 = xi_modu(esi + xi_ld8(XI_PTR(unsigned char *, ecx + (uint32_t)(pnx_sp0_src + (uint32_t)(-16)))) * arg2, 0x64u);
+        xi_st8(XI_PTR(unsigned char *, ecx + (uint32_t)(pnx_sp0_src + (uint32_t)(-16))), (uint8_t)((uint8_t)t7));
         if ((int32_t)(ecx + 1u) < 10)
         {
             ecx = ecx + 1u;
@@ -109,12 +107,12 @@ L_100fd7b4: ;
 L_100fd7e0: ;
     if ((int32_t)(ecx + 1u) < 10)
     {
-        esi = esi + xi_ld8(XI_PTR(unsigned char *, ecx + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)))) * eax;
+        esi = esi + xi_ld8(XI_PTR(unsigned char *, ecx + (uint32_t)(pnx_sp0_src + (uint32_t)(-16)))) * eax;
         eax = eax * 0x64u;
         ecx = ecx + 1u;
         goto L_100fd7e0;
     }
-    esi = esi + xi_ld8(XI_PTR(unsigned char *, ecx + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)))) * eax;
+    esi = esi + xi_ld8(XI_PTR(unsigned char *, ecx + (uint32_t)(pnx_sp0_src + (uint32_t)(-16)))) * eax;
     if (esi != 0u)
     {
         eax = esi;

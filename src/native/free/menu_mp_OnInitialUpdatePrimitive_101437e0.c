@@ -7,16 +7,15 @@
 #include "menu_mp_OnInitialUpdatePrimitive_store_members_helper_10144330.h"
 #include "menu_mp_fn_10143cb0_10143cb0.h"
 
-void menu_mp_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void menu_mp_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
-    unsigned char pnx_frame[112];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 72;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x28u;
 uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
@@ -65,14 +64,14 @@ uint32_t eax;
         ecx = xi_ld32(self + (8));
         xi_st32(pnx_sp0 + (-28), (uint32_t)(in_ebx));
         xi_st32(pnx_sp0 + (-32), (uint32_t)(in_ebp));
-        xi_st32(pnx_sp0 + (-36), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))));
+        xi_st32(pnx_sp0 + (-36), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-12))));
         xi_st16(pnx_sp0 + (-12), (uint16_t)(0u));
         xi_st16(pnx_sp0 + (-10), (uint16_t)(0u));
         xi_st16(pnx_sp0 + (-8), (uint16_t)(0u));
         xi_st16(pnx_sp0 + (-6), (uint16_t)(0u));
         *out_edx = in_edx;
-        xi_st32(pnx_sp0 + (-44), xi_ld32(pnx_sp0 + (-32)));
-        (CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)(pnx_sp0 + (-12)), edi, (*out_edx), esi, (uint32_t)(uintptr_t)(pnx_sp0 + (-12)), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x2cu);
+        (CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, ecx), (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), esi, (pnx_esp - 0x8u), (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t1 = (*out_ecx);
         t2 = (*out_edx);
         t3 = xi_ld32(self + (24));
@@ -112,7 +111,7 @@ L_10143878: ;
         *out_esi = esi;
         *out_edi = edi;
         *out_eax = eax;
-        xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
+        pnx_esp = pnx_sp0_src - 0x20u;
         t10 = (CTkEquip_OnInitialUpdatePrimitive_shared_step(XI_CAST(unsigned char *, esi - 0xeu), 0u, 0u), 0u);
         t11 = (*out_ecx);
         t12 = (*out_edx);
@@ -150,8 +149,8 @@ L_10143878: ;
         xi_st32(XI_PTR(unsigned char *, edx) + (344), (uint32_t)(2u));
         *out_eax = 2u;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
-        t20 = (CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, t19), 0x10u, 0xdu, eax, t19, edi, edx, esi, edx, &pnx_callee_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        pnx_esp = pnx_sp0_src - 0x20u;
+        t20 = (CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, t19), 0x10u, 0xdu, edi, edx, esi, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         t21 = (*out_edx);
         xi_st32(pnx_sp0 + (-36), (uint32_t)(0u));
         *out_edx = t21;
@@ -167,7 +166,7 @@ L_10143878: ;
         ecx = (XI_GLOBAL(uint32_t, 0x105782a4u));
         *out_eax = eax;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-16)));
+        pnx_esp = pnx_sp0_src - 0x20u;
         t24 = (menu_mp_OnInitialUpdatePrimitive_store_members_helper(XI_CAST(uint32_t *, ecx)), 0u);
         t25 = (*out_edx);
         eax = t24;

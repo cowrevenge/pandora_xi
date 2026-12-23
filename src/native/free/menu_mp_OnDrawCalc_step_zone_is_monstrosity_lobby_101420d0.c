@@ -6,12 +6,11 @@
 #include "menu_mp_OnDrawCalc_step_zone_is_monstrosity_lobby_step_send_0x102_extended_job_100fd3d0.h"
 #include "zone_is_monstrosity_lobby_10141b80.h"
 
-void menu_mp_OnDrawCalc_step_zone_is_monstrosity_lobby(unsigned char *self, uint32_t in_df, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
+void menu_mp_OnDrawCalc_step_zone_is_monstrosity_lobby(unsigned char *self, uint32_t in_df, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
@@ -31,7 +30,7 @@ uint32_t eax;
     ecx = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffff0000u) | (XI_GLOBAL(uint16_t, 0x1057825cu)));
         *out_ecx = ecx;
         *out_edx = in_edx;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         t1 = zone_is_monstrosity_lobby();
         t2 = (*out_ecx);
         t3 = (*out_edx);
@@ -43,15 +42,15 @@ uint32_t eax;
             t4 = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10578260u));
             t5 = (edx & 0xffff0000u) | (XI_GLOBAL(uint16_t, 0x1057825eu));
             *out_edx = t5;
-            xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-            t6 = menu_mp_OnDrawCalc_step_zone_is_monstrosity_lobby_step_send_0x102_extended_job(ecx, t5, in_df, eax, edi, 0u);
+    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+            t6 = menu_mp_OnDrawCalc_step_zone_is_monstrosity_lobby_step_send_0x102_extended_job(ecx, t5, in_df, eax, edi, 0u, (pnx_esp - 0x18u));
             t7 = (*out_edx);
             if ((XI_GLOBAL(uint8_t, 0x1057825cu)) & 1u)
             {
                 edx = t7;
                 *out_edx = edx;
-                xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-                t8 = XiActorHandle_GetActor(XI_CAST(unsigned char *, 0x1047d600u), edx, 0u, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+        pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+                t8 = XiActorHandle_GetActor(XI_CAST(unsigned char *, 0x1047d600u), edx, 0u, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
                 t9 = (*out_ecx);
                 t10 = (*out_edx);
                 if (t8 != 0u)
@@ -59,8 +58,8 @@ uint32_t eax;
                     eax = t8;
                     ecx = t9;
                     edx = t10;
-                    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-                    (YmScheduler_LoadAndExecute(0x113bdu, 0x72617473u, eax, eax, 0u, edx, &pnx_callee_eax), 0u);
+            pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+                    (YmScheduler_LoadAndExecute(0x113bdu, 0x72617473u, eax, eax, 0u, 0u, 0u, edi, edx, 0u, 0u, (pnx_esp - 0x18u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
                     XI_GLOBAL(uint8_t, 0x105782abu) = (uint8_t)(1u);
 ;
                 }

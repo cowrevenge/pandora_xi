@@ -11,7 +11,7 @@ void CMoProcessor_fn_10070d80(uint32_t param_1, uint32_t param_2, uint32_t param
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (CMoProcessor_fn_1006e7d0((*out_ecx), (*out_edx), param_7, arg_0x4, arg_0x8, arg_0xc, arg_0x10, arg_0x18, arg_0x1c, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+    (CMoProcessor_fn_1006e7d0((*out_ecx), (*out_edx), param_7, arg_0x4, arg_0x8, arg_0xc, arg_0x10, arg_0x10, arg_0x18, arg_0x1c, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
     return;
       return;
 /* COW_LIFTED END */

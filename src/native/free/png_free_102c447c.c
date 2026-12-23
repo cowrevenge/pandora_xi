@@ -3,12 +3,10 @@
 #include "png_free_102c447c.h"
 #include "png_free_default_102c44a6.h"
 
-void png_free(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t *out_edx)
+void png_free(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_ecx = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
 uint32_t eax;
     uint32_t edx;
     uint32_t t1;
@@ -44,7 +42,7 @@ E_102c448b:
             {
                 eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (588));
 E_102c449e:
-                xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
                 png_free_default(arg1, arg2, in_eax, in_edx, arg1, in_eax, arg1, in_edx, in_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
                 t2 = (*out_edx);
                 edx = t2;
@@ -54,8 +52,8 @@ E_102c449e:
                 eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (588));
 E_102c449a:
                 *out_edx = in_edx;
-                xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-                pnx_gcall((uint32_t)(uintptr_t)(eax), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg1));
+                pnx_esp = pnx_sp0_src - 0x8u;
+                pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(eax), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg1));
                 t1 = (*out_edx);
                 edx = t1;
 E_102c449c: ;

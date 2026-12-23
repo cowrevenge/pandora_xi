@@ -2,11 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "ElemCurve_EvaluateEaseIn_100546f0.h"
 
-uint32_t ElemCurve_EvaluateEaseIn(uint32_t pnx_entry, unsigned char *self, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t ElemCurve_EvaluateEaseIn(uint32_t pnx_entry, unsigned char *self, uint32_t arg2, uint32_t in_eax, uint32_t in_ecx, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[76];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 36;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 double d1;
     double d10;
     double d2;
@@ -25,13 +23,13 @@ double d1;
     ;
     switch (pnx_entry)
     {
-    case 0x1005470eu: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); edx = in_edx; esi = in_esi; x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1005470e;
-    case 0x1005471fu: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); edx = in_edx; esi = in_esi; x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1005471f;
-    case 0x10054724u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); edx = in_edx; esi = in_esi; x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10054724;
-    case 0x10054726u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); edx = in_edx; esi = in_esi; x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10054726;
-    case 0x10054733u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); edx = in_edx; esi = in_esi; x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10054733;
-    case 0x1005474cu: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); edx = in_edx; esi = in_esi; x1 = xi_st(pnx_st, pnx_top, 0); x0 = xi_st(pnx_st, pnx_top, 1); (*pnx_top) = ((*pnx_top) + 2u) & 7u; *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1005474c;
-    case 0x1005476fu: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); edx = in_edx; esi = in_esi; x1 = xi_st(pnx_st, pnx_top, 0); x0 = xi_st(pnx_st, pnx_top, 1); (*pnx_top) = ((*pnx_top) + 2u) & 7u; *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1005476f;
+    case 0x1005470eu: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); edx = (*out_edx); esi = in_esi; x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1005470e;
+    case 0x1005471fu: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); edx = (*out_edx); esi = in_esi; x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1005471f;
+    case 0x10054724u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); edx = (*out_edx); esi = in_esi; x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10054724;
+    case 0x10054726u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); edx = (*out_edx); esi = in_esi; x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10054726;
+    case 0x10054733u: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); edx = (*out_edx); esi = in_esi; x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10054733;
+    case 0x1005474cu: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); edx = (*out_edx); esi = in_esi; x1 = xi_st(pnx_st, pnx_top, 0); x0 = xi_st(pnx_st, pnx_top, 1); (*pnx_top) = ((*pnx_top) + 2u) & 7u; *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1005474c;
+    case 0x1005476fu: eax = in_eax; self = XI_CAST(unsigned char *, in_ecx); edx = (*out_edx); esi = in_esi; x1 = xi_st(pnx_st, pnx_top, 0); x0 = xi_st(pnx_st, pnx_top, 1); (*pnx_top) = ((*pnx_top) + 2u) & 7u; *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1005476f;
     default: break;
     }
 E_100546f0:

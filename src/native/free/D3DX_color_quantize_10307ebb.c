@@ -2,11 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "D3DX_color_quantize_10307ebb.h"
 
-void D3DX_color_quantize(uint32_t arg2, uint32_t arg3, uint32_t arg_0x4, uint32_t arg_0x10, uint32_t *out_edx)
+void D3DX_color_quantize(uint32_t arg2, uint32_t arg3, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x10, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
@@ -62,7 +60,7 @@ L_10307f00: ;
             esi = 0u;
 L_10307f0a: ;
             t6 = xi_ld32(XI_PTR(unsigned char *, esi * 4u + loc_10));
-            xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (4), (uint32_t)(arg_0x4 + xi_ld8(XI_PTR(unsigned char *, xi_ld8(XI_PTR(unsigned char *, edx) + (0)) + t6))));
+            xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (4), (uint32_t)(arg_0x4 + xi_ld8(XI_PTR(unsigned char *, xi_ld8(XI_PTR(unsigned char *, edx) + (0)) + t6))));
             if ((int32_t)(esi + 1u) < (int32_t)loc_14)
             {
                 edx = edx + 1u;

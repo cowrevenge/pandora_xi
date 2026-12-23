@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void input_get_action_block_flag(uint32_t in_eax, uint32_t *out_eax);
+void input_get_action_block_flag(uint32_t *out_eax);

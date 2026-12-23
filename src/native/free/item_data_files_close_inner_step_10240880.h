@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void item_data_files_close_inner_step(uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx);
+void item_data_files_close_inner_step(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx);

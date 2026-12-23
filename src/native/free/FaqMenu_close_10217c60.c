@@ -3,14 +3,15 @@
 #include "FaqMenu_close_10217c60.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 
-void FaqMenu_close(uint32_t in_eax, uint32_t *out_edx)
+void FaqMenu_close(uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272129380u, (*out_edx), 0u, &pnx_callee_edx), 0u);
+    (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), 272129380u, 0u, (pnx_esp - 0x8u), &pnx_callee_edx), 0u);
       return;
 /* COW_LIFTED END */
 }

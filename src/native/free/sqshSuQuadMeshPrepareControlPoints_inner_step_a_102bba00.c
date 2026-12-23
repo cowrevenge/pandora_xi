@@ -2,11 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqshSuQuadMeshPrepareControlPoints_inner_step_a_102bba00.h"
 
-void sqshSuQuadMeshPrepareControlPoints_inner_step_a(uint32_t arg2, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+void sqshSuQuadMeshPrepareControlPoints_inner_step_a(uint32_t arg2, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-    unsigned char pnx_frame[260];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 220;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 double d1;
     double d2;
     double d3;
@@ -27,9 +25,9 @@ double d1;
     xi_st32(pnx_sp0 + (-184), (uint32_t)(in_esi));
     xi_st32(pnx_sp0 + (-188), (uint32_t)(in_edi));
     xi_st32(pnx_sp0 + (-172), (uint32_t)(8u));
-    eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-160));
+    eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-160));
     ebp = (XI_GLOBAL(uint32_t, 0x109f8258u));
-    esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-164));
+    esi = (uint32_t)(pnx_sp0_src + (uint32_t)(-164));
     loc_ac = 8u;
 L_102bba2a: ;
     xi_st32(XI_PTR(unsigned char *, esi) + (-4), (uint32_t)(0u));
@@ -61,10 +59,10 @@ L_102bba3d: ;
         loc_ac = loc_ac - 1u;
         goto L_102bba2a;
     }
-    eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-64));
+    eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-64));
     ecx = (XI_GLOBAL(uint32_t, 0x109f8258u)) + 0x1c0u;
     ebp = 6u;
-    esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-68));
+    esi = (uint32_t)(pnx_sp0_src + (uint32_t)(-68));
 L_102bba94: ;
     xi_st32(XI_PTR(unsigned char *, esi) + (-4), (uint32_t)(0u));
     xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(0u));
@@ -93,7 +91,7 @@ L_102bbaa5: ;
         esi = esi + 0xcu;
         goto L_102bba94;
     }
-    esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-168));
+    esi = (uint32_t)(pnx_sp0_src + (uint32_t)(-168));
     edi = arg2;
     ecx = 0x2au;
     while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }

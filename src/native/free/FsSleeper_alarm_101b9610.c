@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsSleeper_alarm_101b9610.h"
 
-uint32_t FsSleeper_alarm(unsigned char *self, uint32_t eax, uint32_t in_edx, uint32_t *out_edx)
+uint32_t FsSleeper_alarm(unsigned char *self, uint32_t eax, uint32_t *out_edx)
 {
 const uint32_t handle = xi_ld32(self + (4));
     const uint32_t target = (XI_GLOBAL(uint32_t, 0x103291c4u));
@@ -11,7 +11,7 @@ const uint32_t handle = xi_ld32(self + (4));
 
     const uint32_t result = (eax != 0u) ? 1u : 0xFFFFFFFFu;
 
-    *out_edx = in_edx;
+    *out_edx = (*out_edx);
     return result;
     return 0u;
 }

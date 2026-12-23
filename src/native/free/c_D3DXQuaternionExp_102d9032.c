@@ -3,11 +3,10 @@
 #include "c_D3DXQuaternionExp_102d9032.h"
 #include "WithinEpsilon_102d6203.h"
 
-uint32_t c_D3DXQuaternionExp(unsigned char *self, uint32_t in_ebp, uint32_t in_esi, uint32_t arg_0x4, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t c_D3DXQuaternionExp(unsigned char *self, uint32_t in_ebp, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[96];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 56;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x18u;
 double d1;
     double d15;
     double d16;
@@ -41,7 +40,7 @@ double d1;
     d5 = (double)xi_ldf32(XI_PTR(unsigned char *, arg_0x8) + (4));
     d6 = (double)xi_ldf32(XI_PTR(unsigned char *, arg_0x8) + (8));
     arg_0x4 = (uint32_t)(t2);
-    xi_st32(pnx_sp0 + (-12), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (8))));
+    xi_st32(pnx_sp0 + (-12), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(8))));
     d7 = (double)(float)xi_fr(pnx_fcw, sqrt(xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d1 * d1) + xi_fr(pnx_fcw, d5 * d5)) + xi_fr(pnx_fcw, d6 * d6))));
     xi_stf32(pnx_sp0 + (-8), (float)((float)d7));
     t8 = arg_0x4;
@@ -54,8 +53,8 @@ double d1;
     xi_stf32(pnx_sp0 + (-24), (float)((float)d9));
     *out_ecx = t3;
     *out_edx = t8;
-    xi_st32(pnx_sp0 + (-28), xi_ld32(pnx_sp0 + (-16)));
-    t10 = WithinEpsilon(cow_f2bits(d9), cow_f2bits((double)(float)0.0), cow_f2bits(d9), cow_f2bits((double)(float)0.0), pnx_st, pnx_top, 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x1cu);
+    t10 = WithinEpsilon(cow_f2bits(d9), cow_f2bits((double)(float)0.0), (pnx_esp - 0xcu), cow_f2bits(d9), cow_f2bits((double)(float)0.0), pnx_st, pnx_top, 0u);
     t11 = (*out_ecx);
     t12 = (*out_edx);
     if (t10 == 0u)

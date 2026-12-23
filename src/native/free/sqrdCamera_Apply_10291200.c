@@ -11,7 +11,7 @@ void sqrdCamera_Apply(uint32_t param_1, uint32_t in_eax, uint32_t *out_ecx, uint
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (SqgxContext_SetPerspective(in_eax, (*out_edx), (*out_ecx), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+    (SqgxContext_SetPerspective(in_eax, (*out_edx), (*out_ecx), (*out_ecx), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
       return;
 /* COW_LIFTED END */
 }

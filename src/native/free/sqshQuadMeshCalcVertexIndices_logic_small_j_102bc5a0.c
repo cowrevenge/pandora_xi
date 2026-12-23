@@ -4,11 +4,10 @@
 #include "sqshQuadMeshCalcVertexIndices_logic_small_102bc450.h"
 #include "sqshQuadMeshCalcVertexIndices_logic_small_e_102bc500.h"
 
-void sqshQuadMeshCalcVertexIndices_logic_small_j(uint32_t param1, uint32_t param2, uint32_t esi, uint32_t saved_esi, uint32_t *out_esi)
+void sqshQuadMeshCalcVertexIndices_logic_small_j(uint32_t param1, uint32_t param2, uint32_t esi, uint32_t saved_esi, uint32_t pnx_sp0_src, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[88];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 48;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x10u;
 /*
        Original stack effect:
          push esi
@@ -25,7 +24,7 @@ void sqshQuadMeshCalcVertexIndices_logic_small_j(uint32_t param1, uint32_t param
        stack memory so callees see the same relative stack depth as the
        original code.
     */
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     xi_st32(pnx_sp0 + (-4), (uint32_t)(saved_esi));
 
     (sqshQuadMeshCalcVertexIndices_logic_small(param1, XI_CAST(uint32_t *, param2)), 0u);
@@ -36,15 +35,15 @@ void sqshQuadMeshCalcVertexIndices_logic_small_j(uint32_t param1, uint32_t param
        The following add esp, 0xc removes the second call's argument and the
        first call's two arguments.
     */
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
+    pnx_esp = pnx_sp0_src - 0xcu;
     xi_st32(pnx_sp0 + (-12), (uint32_t)(param1));
     xi_st32(pnx_sp0 + (-8), (uint32_t)(param2));
 
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-16)));
+    pnx_esp = pnx_sp0_src - 0x10u;
     xi_st32(pnx_sp0 + (-16), (uint32_t)(param2));
 
     (sqshQuadMeshCalcVertexIndices_logic_small_e(XI_CAST(uint32_t *, param2)), 0u);
 
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     *out_esi = saved_esi;
 }

@@ -5,13 +5,12 @@
 #include "CTkItemInfo_CTkItemInfo_show_for_item_1013e2f0.h"
 #include "equip_slot_index_from_id_10131680.h"
 
-void FFwFontSubA_OnDestroy(unsigned char *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+void FFwFontSubA_OnDestroy(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -32,7 +31,7 @@ uint32_t eax;
     eax = xi_ld32(self + (8));
     t1 = (eax & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, eax) + (76));
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t2 = equip_slot_index_from_id(t1, (uint32_t *)(uintptr_t)(out_edx));
     t3 = (*out_edx);
     if (xi_ld16(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + (uint32_t)(int16_t)t2 * 4u + 0x7au)) != 0u)
@@ -47,16 +46,16 @@ uint32_t eax;
     ecx = (XI_GLOBAL(uint32_t, 0x10578204u));
     edx = t3;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t4 = (CTkItemInfo_CTkItemInfo_show_for_item(XI_CAST(struct CTkItemInfo *, ecx), 0u, 0u, eax, (*out_edx), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    pnx_esp = pnx_sp0_src - 0x4u;
+    t4 = (CTkItemInfo_CTkItemInfo_show_for_item(XI_CAST(struct CTkItemInfo *, ecx), 0u, 0u, eax, (*out_edx), (pnx_esp - 0xcu), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t5 = (*out_edx);
     *out_edx = t5;
     return;
 L_10136114: ;
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t6 = (CTkItemInfo_CTkItemInfo_do_reset_state(XI_CAST(struct CTkItemInfo *, ecx), esi, 0u, 3u, 0u, eax, &pnx_callee_eax, &pnx_callee_ecx), 0u);
+    pnx_esp = pnx_sp0_src - 0x4u;
+    t6 = (CTkItemInfo_CTkItemInfo_do_reset_state(XI_CAST(struct CTkItemInfo *, ecx), esi, 0u, 3u, 0u, eax, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ecx), 0u);
     t7 = (*out_edx);
     eax = t6;
     edx = t7;

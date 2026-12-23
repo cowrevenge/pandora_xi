@@ -4,11 +4,10 @@
 #include "free_CIpow_10312cd0_10312cd0.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
-uint32_t Sqgx_do__CIpow(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x8, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t Sqgx_do__CIpow(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[108];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 68;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x24u;
 double d1;
     double d10;
     double d11;
@@ -70,7 +69,7 @@ E_1029c850:
     *out_edx = in_edx;
     d1 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) / (double)xi_as_f32(arg_0xc));
     xi_fpush(pnx_st, pnx_top, d1);
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-24)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
     t2 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
     t3 = (*out_ecx);
     t4 = (*out_edx);
@@ -117,7 +116,7 @@ E_1029c8f0:
                 d12 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032a378u)) - (double)arg_0x8) * (double)(XI_GLOBAL(float, 0x10329cecu)));
                 xi_fpush(pnx_st, pnx_top, d12);
                 xi_fpush(pnx_st, pnx_top, (double)(int32_t)loc_4);
-                xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-8)));
+                pnx_esp = pnx_sp0_src - 0x8u;
                 t13 = free_CIpow_10312cd0(in_edi, XI_CAST(double *, in_esi), XI_CAST(unsigned *, in_ebp), 0u, (uint32_t *)(uintptr_t)(out_eax));
                 t14 = (*out_ecx);
                 t15 = (*out_edx);
@@ -130,7 +129,7 @@ E_1029c909:
                 *out_edx = edx;
                 d17 = xi_fr(pnx_fcw, x0 * (double)(XI_GLOBAL(float, 0x10329a20u)));
                 xi_fpush(pnx_st, pnx_top, d17);
-                xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-36)));
+                pnx_esp = pnx_sp0_src - 0x24u;
                 t18 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
                 t19 = (*out_edx);
                 eax = t18;

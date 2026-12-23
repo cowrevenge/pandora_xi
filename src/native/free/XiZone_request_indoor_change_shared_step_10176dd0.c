@@ -16,7 +16,7 @@ uint32_t eax;
 
     if ((XI_GLOBAL(uint32_t, 0x10621a08u)) == 0u)
     {
-    loc_4 = (uint32_t)(uintptr_t)(self);
+    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     }
     else
     {

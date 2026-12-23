@@ -4,11 +4,10 @@
 #include "fn_10312eed_10312eed.h"
 #include "fn_10312fd6_10312fd6.h"
 
-uint32_t FFMsg_MsgOperation_InitMessageRecvOperation(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t FFMsg_MsgOperation_InitMessageRecvOperation(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[80];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 40;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x8u;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -35,8 +34,8 @@ E_100f3240:
     {
         eax = xi_ld32(self + (156));
 E_100f324e:
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        (fn_10312eed((unsigned char *)(uintptr_t)(uintptr_t)(self), eax, (*out_eax), 0u, 0u, (uint32_t)(uintptr_t)(self), 0u, in_edx, 0u, 0u, in_edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+        (fn_10312eed((unsigned char *)(uintptr_t)(uintptr_t)(self), eax, 0u, 0u, 0u, in_edx, 0u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t1 = (*out_ecx);
         t2 = (*out_edx);
         xi_st32(self + (156), (uint32_t)(0u));
@@ -46,8 +45,8 @@ E_100f324e:
 E_100f3261:
     xi_st32(self + (152), (uint32_t)(arg1 + 0x50u));
     *out_eax = arg1 + 0x50u;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t3 = fn_10312fd6(arg1 + 0x50u);
+    pnx_esp = pnx_sp0_src - 0x0u;
+    t3 = fn_10312fd6(arg1 + 0x50u, (pnx_esp - 0x10u));
     xi_st32(self + (156), (uint32_t)(t3));
     if (t3 != 0u)
     {

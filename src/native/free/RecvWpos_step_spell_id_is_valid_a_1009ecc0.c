@@ -6,16 +6,15 @@
 #include "packet_byte_to_radians_100dd990.h"
 #include "spell_id_is_valid_10086fc0.h"
 
-void RecvWpos_step_spell_id_is_valid_a(uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void RecvWpos_step_spell_id_is_valid_a(uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 double d13;
     double d4;
     double d5;
@@ -38,8 +37,8 @@ double d13;
     uint32_t t9;
     t1 = xi_ld16(XI_PTR(unsigned char *, arg1) + (20));
     *out_ecx = t1;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
-    t2 = (spell_id_is_valid(t1, in_eax, &pnx_callee_eax), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t2 = (spell_id_is_valid(t1, &pnx_callee_eax), 0u);
     t3 = (*out_ecx);
     if ((uint8_t)t2 == 0u) goto L_1009edbf;
     ecx = t3;
@@ -62,8 +61,8 @@ double d13;
     xi_stf32(XI_PTR(unsigned char *, t10) + (72), (float)((float)d8));
     xi_st32(XI_PTR(unsigned char *, t10) + (76), (uint32_t)(cow_f2bits(d4)));
     t12 = (t10 + 0x44u & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg1) + (23));
-    xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    packet_byte_to_radians(t12, pnx_st, pnx_top, 0u);
+    pnx_esp = pnx_sp0_src - 0x14u;
+    packet_byte_to_radians(t12, t12, pnx_st, pnx_top, 0u);
     d13 = xi_fpop(pnx_st, pnx_top);
     t14 = xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + xi_ld16(XI_PTR(unsigned char *, arg1) + (20)) * 4u));
     xi_st32(XI_PTR(unsigned char *, t14) + (20), (uint32_t)(0u));
@@ -77,11 +76,11 @@ double d13;
     *out_eax = xi_ld16(XI_PTR(unsigned char *, arg1) + (20));
     *out_edx = t16;
     t17 = xi_ld16(XI_PTR(unsigned char *, arg1) + (20));
-    t18 = (XiAtelBuff_CopyAllPos(0u, XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + t17 * 4u))), in_eax, in_ebp, in_ebx, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + t17 * 4u))), in_edi, in_edx, in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_edx, in_esi, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t18 = (XiAtelBuff_CopyAllPos(0u, XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + t17 * 4u))), in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x4u), pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t19 = (*out_edx);
-    xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (0)));
+    pnx_esp = pnx_sp0_src - 0x14u;
     *out_edx = t19;
-    XiAtelBuff_ReqExecHitCheck(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + xi_ld16(XI_PTR(unsigned char *, arg1) + (20)) * 4u))), (uint32_t *)(uintptr_t)(out_edx)); return;
+    XiAtelBuff_ReqExecHitCheck(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + xi_ld16(XI_PTR(unsigned char *, arg1) + (20)) * 4u))), pnx_esp, (uint32_t *)(uintptr_t)(out_edx)); return;
     return;
 L_1009edbf: ;
     return;

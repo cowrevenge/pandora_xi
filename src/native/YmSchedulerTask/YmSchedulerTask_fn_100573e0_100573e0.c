@@ -3,11 +3,10 @@
 #include "YmSchedulerTask_fn_100573e0_100573e0.h"
 #include "YmSchedulerTask_fn_10057cc0_10057cc0.h"
 
-void YmSchedulerTask_fn_100573e0(struct YmSchedulerTask *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
+void YmSchedulerTask_fn_100573e0(struct YmSchedulerTask *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t t1;
     uint32_t t2;
@@ -19,8 +18,8 @@ uint32_t eax;
 ;
     self->field_0xac = (uint32_t)(0u);
 ;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    (YmSchedulerTask_fn_10057cc0(XI_PTRP(struct YmSchedulerTask *, self), arg3, arg3), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    (YmSchedulerTask_fn_10057cc0(XI_PTRP(struct YmSchedulerTask *, self), arg3, (pnx_esp - 0x8u), arg3), 0u);
     t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (20));
     self->field_0x80 = (uint32_t)(t1);
 ;

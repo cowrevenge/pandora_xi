@@ -5,11 +5,10 @@
 #include "sqmdModelGetObjectByIndex_wrapper_102798f0.h"
 #include "sqmdModel_GetItemName_wrapper_b_10279b80.h"
 
-uint32_t sqmdIOWriteLooseShapes_do_sqmdModelGetObjectByIndex_wrapper(unsigned char *self, uint32_t arg1, uint32_t arg3, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t sqmdIOWriteLooseShapes_do_sqmdModelGetObjectByIndex_wrapper(unsigned char *self, uint32_t arg1, uint32_t arg3, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ebp;
     uint32_t ecx;
@@ -32,8 +31,8 @@ uint32_t eax;
     ebp = arg_0x8;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    (sqmdModelGetObjectByIndex_wrapper(arg1, ebp, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    (sqmdModelGetObjectByIndex_wrapper(arg1, ebp, eax, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t1 = (*out_ecx);
     t2 = (*out_edx);
     t3 = xi_ld32(XI_PTR(unsigned char *, arg1) + (68));
@@ -47,8 +46,8 @@ L_1028d4dc: ;
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t4 = (SqmdModel_GetItemKind2(arg1, edi, eax, ecx, edx), 0u);
+    pnx_esp = pnx_sp0_src - 0x10u;
+    t4 = (SqmdModel_GetItemKind2(arg1, edi, eax, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t5 = (*out_ecx);
     t6 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, t4) + (0)) != 0xb0001u)
@@ -66,8 +65,8 @@ L_1028d4dc: ;
 L_1028d4f9: ;
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-4)));
-    t7 = pnx_gcall(0x1027c9a0u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(edi), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(in_ebp));
+    pnx_esp = pnx_sp0_src - 0x10u;
+    t7 = pnx_gcall_at(pnx_esp, 0x1027c9a0u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(edi), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(in_ebp));
     t8 = (*out_edx);
     if (t7 + 0x24u == xi_ld32(XI_PTR(unsigned char *, ebp * 4u + xi_ld32(XI_PTR(unsigned char *, arg1) + (80)))))
     {
@@ -99,8 +98,8 @@ L_1028d52d: ;
     t9 = arg_0x8;
     xi_st32(XI_PTR(unsigned char *, arg3) + (0), (uint32_t)(edi));
     *out_eax = t9;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-16)));
-    t10 = (sqmdModel_GetItemName_wrapper_b(arg1, t9, eax, esi, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    pnx_esp = pnx_sp0_src - 0x4u;
+    t10 = (sqmdModel_GetItemName_wrapper_b(arg1, t9, eax, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     return t10;
     return eax;
 }

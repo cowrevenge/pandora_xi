@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void FsPhraseConstructor_moveCursorRight(unsigned char *self);
+void FsPhraseConstructor_moveCursorRight(unsigned char *self, uint32_t pnx_sp0_src);

@@ -3,11 +3,10 @@
 #include "atrac3_enc_pack_spectrum_102cb290.h"
 #include "atrac3_bitwriter_put_bits_16_102cb260.h"
 
-uint32_t atrac3_enc_pack_spectrum(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t atrac3_enc_pack_spectrum(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[188];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 148;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x74u;
 double d10;
     double d12;
     double d15;
@@ -159,22 +158,22 @@ E_102cb34e:
         d17 = (double)(float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)arg_0x4 * (double)xi_ldf32(XI_PTR(unsigned char *, ebx) + (12))) + (double)(XI_GLOBAL(float, 0x10343990u)));
         t18 = xi_ld32(XI_PTR(unsigned char *, ebp) + (2904));
         t19 = cow_f2bits(d17) & eax;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-116)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x74u);
         (atrac3_bitwriter_put_bits_16(t14, esi, t18), 0u);
         t20 = xi_ld32(XI_PTR(unsigned char *, ebp) + (2904));
         t21 = esi + xi_ld32(XI_PTR(unsigned char *, edi + t11 * 8u + 4u));
         t22 = xi_ld32(XI_PTR(unsigned char *, edi + arg_0x8 * 8u));
-        xi_st32(pnx_sp0 + (116), xi_ld32(pnx_sp0 + (-128)));
+        pnx_esp = pnx_sp0_src - 0x80u;
         (atrac3_bitwriter_put_bits_16(t22, t21, t20), 0u);
         t23 = xi_ld32(XI_PTR(unsigned char *, ebp) + (2904));
         t24 = t21 + xi_ld32(XI_PTR(unsigned char *, edi + arg_0x8 * 8u + 4u));
         t25 = xi_ld32(XI_PTR(unsigned char *, edi + t16 * 8u));
-        xi_st32(pnx_sp0 + (128), xi_ld32(pnx_sp0 + (-140)));
+        pnx_esp = pnx_sp0_src - 0x8cu;
         (atrac3_bitwriter_put_bits_16(t25, t24, t23), 0u);
         t26 = xi_ld32(XI_PTR(unsigned char *, ebp) + (2904));
         t27 = t24 + xi_ld32(XI_PTR(unsigned char *, edi + t16 * 8u + 4u));
         t28 = xi_ld32(XI_PTR(unsigned char *, edi + t19 * 8u));
-        xi_st32(pnx_sp0 + (140), xi_ld32(pnx_sp0 + (-152)));
+        pnx_esp = pnx_sp0_src - 0x98u;
         (atrac3_bitwriter_put_bits_16(t28, t27, t26), 0u);
         d29 = (double)(float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)arg_0x4 * (double)xi_ldf32(XI_PTR(unsigned char *, ebx) + (16))) + (double)(XI_GLOBAL(float, 0x10343990u)));
         t30 = cow_f2bits(d29) & loc_58;
@@ -189,22 +188,22 @@ E_102cb34e:
         t38 = cow_f2bits(d37) & loc_58;
         t39 = xi_ld32(XI_PTR(unsigned char *, ebp) + (2904));
         t40 = xi_ld32(XI_PTR(unsigned char *, edi + t30 * 8u));
-        xi_st32(pnx_sp0 + (152), xi_ld32(pnx_sp0 + (-164)));
+        pnx_esp = pnx_sp0_src - 0xa4u;
         (atrac3_bitwriter_put_bits_16(t40, t27 + t33, t39), 0u);
         t41 = xi_ld32(XI_PTR(unsigned char *, ebp) + (2904));
         t42 = t27 + t33 + xi_ld32(XI_PTR(unsigned char *, edi + t30 * 8u + 4u));
         t43 = xi_ld32(XI_PTR(unsigned char *, edi + arg_0x8 * 8u));
-        xi_st32(pnx_sp0 + (164), xi_ld32(pnx_sp0 + (-176)));
+        pnx_esp = pnx_sp0_src - 0xb0u;
         (atrac3_bitwriter_put_bits_16(t43, t42, t41), 0u);
         t44 = xi_ld32(XI_PTR(unsigned char *, ebp) + (2904));
         t45 = t42 + xi_ld32(XI_PTR(unsigned char *, edi + arg_0x8 * 8u + 4u));
         t46 = xi_ld32(XI_PTR(unsigned char *, edi + t36 * 8u));
-        xi_st32(pnx_sp0 + (176), xi_ld32(pnx_sp0 + (-116)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x74u);
         (atrac3_bitwriter_put_bits_16(t46, t45, t44), 0u);
         t47 = xi_ld32(XI_PTR(unsigned char *, ebp) + (2904));
         t48 = t45 + xi_ld32(XI_PTR(unsigned char *, edi + t36 * 8u + 4u));
         t49 = xi_ld32(XI_PTR(unsigned char *, edi + t38 * 8u));
-        xi_st32(pnx_sp0 + (116), xi_ld32(pnx_sp0 + (-128)));
+        pnx_esp = pnx_sp0_src - 0x80u;
         (atrac3_bitwriter_put_bits_16(t49, t48, t47), 0u);
         if (ebx + 0x20u != loc_54)
         {
@@ -255,22 +254,22 @@ E_102cb552:
     d61 = (double)(float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)arg_0x4 * (double)xi_ldf32(XI_PTR(unsigned char *, ebx) + (28))) + (double)(XI_GLOBAL(float, 0x10343990u)));
     t62 = xi_ld32(XI_PTR(unsigned char *, ebp) + (2904));
     t63 = (cow_f2bits(d60) & 3u) * 4u + (cow_f2bits(d61) & 3u);
-    xi_st32(pnx_sp0 + (128), xi_ld32(pnx_sp0 + (-116)));
+    pnx_esp = pnx_sp0_src - 0x74u;
     (atrac3_bitwriter_put_bits_16(t56 >> 8u, esi, t62), 0u);
     t64 = xi_ld32(XI_PTR(unsigned char *, ebp) + (2904));
     t65 = esi + xi_ld32(XI_PTR(unsigned char *, edi + t52 * 8u + 4u));
     t66 = xi_ld32(XI_PTR(unsigned char *, edi + arg_0x8 * 8u)) >> 8u;
-    xi_st32(pnx_sp0 + (116), xi_ld32(pnx_sp0 + (-128)));
+    pnx_esp = pnx_sp0_src - 0x80u;
     (atrac3_bitwriter_put_bits_16(t66, t65, t64), 0u);
     t67 = xi_ld32(XI_PTR(unsigned char *, ebp) + (2904));
     t68 = t65 + xi_ld32(XI_PTR(unsigned char *, edi + arg_0x8 * 8u + 4u));
     t69 = xi_ld32(XI_PTR(unsigned char *, edi + t59 * 8u)) >> 8u;
-    xi_st32(pnx_sp0 + (128), xi_ld32(pnx_sp0 + (-140)));
+    pnx_esp = pnx_sp0_src - 0x8cu;
     (atrac3_bitwriter_put_bits_16(t69, t68, t67), 0u);
     t70 = xi_ld32(XI_PTR(unsigned char *, ebp) + (2904));
     t71 = t68 + xi_ld32(XI_PTR(unsigned char *, edi + t59 * 8u + 4u));
     t72 = xi_ld32(XI_PTR(unsigned char *, edi + t63 * 8u)) >> 8u;
-    xi_st32(pnx_sp0 + (140), xi_ld32(pnx_sp0 + (-152)));
+    pnx_esp = pnx_sp0_src - 0x98u;
     (atrac3_bitwriter_put_bits_16(t72, t71, t70), 0u);
     if (ebx + 0x20u != loc_54)
     {

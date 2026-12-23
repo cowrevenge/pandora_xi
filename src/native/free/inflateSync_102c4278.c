@@ -3,11 +3,10 @@
 #include "inflateSync_102c4278.h"
 #include "inflateReset_102c3d20.h"
 
-uint32_t inflateSync(unsigned char *self, uint32_t saved_ebp, uint32_t saved_ebx, uint32_t saved_edi, uint32_t saved_esi, uint32_t arg_0x4, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t inflateSync(unsigned char *self, uint32_t saved_ebp, uint32_t saved_ebx, uint32_t saved_edi, uint32_t saved_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[76];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 const unsigned char *arg_slot = pnx_sp0 + (4);
     uint32_t eax;
     uint32_t edx;
@@ -115,7 +114,7 @@ const unsigned char *arg_slot = pnx_sp0 + (4);
     uint32_t saved_ebx_local = xi_ld32(self + (20));
 
     *out_edx = edx;
-    inflateReset((uint32_t)(uintptr_t)(self), eax);
+    inflateReset((uint32_t)(uintptr_t)(self), eax, (pnx_esp - 0x8u));
 
     eax = xi_ld32(self + (28));
     xi_st32(self + (8), (uint32_t)(saved_edi_local));

@@ -3,8 +3,9 @@
 #include "TargetMenu_ReleaseAll32_10152fa0.h"
 #include "TargetMenu_ReleaseOne_10152fc0.h"
 
-void TargetMenu_ReleaseAll32(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void TargetMenu_ReleaseAll32(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -17,7 +18,7 @@ void TargetMenu_ReleaseAll32(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out
     uVar2 = 1;
       iVar3 = 0;
       do {
-        cVar1 = (TargetMenu_ReleaseOne(iVar3, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        cVar1 = (TargetMenu_ReleaseOne(iVar3, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
         if (cVar1 == '\0') {
           uVar2 = 0;
         }

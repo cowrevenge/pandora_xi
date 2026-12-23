@@ -4,8 +4,9 @@
 #include "Texture_set_global_indirect_10298eb0.h"
 #include "sqmdIOLoadByFormat_1028bd30.h"
 
-void sqmdIOLoadByFormat_wrapper_a(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void sqmdIOLoadByFormat_wrapper_a(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -14,7 +15,7 @@ void sqmdIOLoadByFormat_wrapper_a(uint32_t param_1, uint32_t *out_eax, uint32_t 
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t uVar1;
     (Texture_set_global_indirect(0u), 0u);
-      uVar1 = (sqmdIOLoadByFormat(param_1, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+      uVar1 = (sqmdIOLoadByFormat(param_1, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       (Texture_set_global_indirect(255u), 0u);
       *out_eax = (uint32_t)(uVar1); return;
 /* COW_LIFTED END */

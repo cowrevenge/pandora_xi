@@ -4,13 +4,12 @@
 #include "CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac_1015e790.h"
 #include "KaListBox_OnKeyDown_10222150.h"
 
-void menu_bit_math_routine(unsigned char *self, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_edx)
+void menu_bit_math_routine(unsigned char *self, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t edx;
     uint32_t t1;
@@ -26,17 +25,17 @@ uint32_t eax;
     t1 = arg_0x8;
     arg_0x4 = (uint32_t)(edx);
     arg_0x8 = (uint32_t)(t1);
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_edx = edx;
-    KaListBox_OnKeyDown((unsigned char *)(uintptr_t)(uintptr_t)(self), arg_0x4, arg_0x8, edx, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)); return;
+    KaListBox_OnKeyDown((unsigned char *)(uintptr_t)(uintptr_t)(self), arg_0x4, arg_0x8, edx, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)); return;
     return;
 L_10230170: ;
     t2 = xi_ld32(self + (8));
     arg_0x8 = (uint32_t)(1u);
     arg_0x4 = (uint32_t)(t2);
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_edx = edx;
-    CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), arg_0x4, arg_0x8, eax, edx, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)); return;
+    CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), arg_0x4, arg_0x8, eax, edx, pnx_esp, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)); return;
     return;
 L_10230189: ;
     if ((int32_t)((uint32_t)(int16_t)arg_0x8 & 0x80000001u) >= 0)

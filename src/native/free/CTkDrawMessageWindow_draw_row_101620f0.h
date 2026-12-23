@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void CTkDrawMessageWindow_draw_row(uint32_t arg6, uint32_t arg1, uint32_t arg17, uint32_t arg19, uint32_t arg2, uint32_t *out_eax, uint32_t *out_ecx);
+void CTkDrawMessageWindow_draw_row(uint32_t arg6, uint32_t arg1, uint32_t arg17, uint32_t arg19, uint32_t arg2, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx);

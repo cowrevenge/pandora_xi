@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void XiEvent_XiEvent_exec_prog_if_running(struct XiEvent *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx);
+void XiEvent_XiEvent_exec_prog_if_running(struct XiEvent *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx);

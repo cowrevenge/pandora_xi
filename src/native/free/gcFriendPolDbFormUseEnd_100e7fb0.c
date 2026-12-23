@@ -3,13 +3,12 @@
 #include "gcFriendPolDbFormUseEnd_100e7fb0.h"
 #include "gcFriendPolDbFormRelease_100e8160.h"
 
-void gcFriendPolDbFormUseEnd(uint32_t in_edx)
+void gcFriendPolDbFormUseEnd(uint32_t in_edx, uint32_t pnx_sp0_src)
 {
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (2056), (uint32_t)(1u));
@@ -21,8 +20,8 @@ uint32_t eax;
     eax = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (1520));
     ecx = (XI_GLOBAL(uint32_t, 0x104df770u));
     if (eax != 2u) goto L_100e7fd9;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    gcFriendPolDbFormRelease(eax, &pnx_callee_ecx, &pnx_callee_edx); return;
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    gcFriendPolDbFormRelease(eax, pnx_esp, &pnx_callee_ecx, &pnx_callee_edx); return;
 L_100e7fd9: ;
     return;
 }

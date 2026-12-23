@@ -11,15 +11,14 @@
 #include "YkMyroom_fn_100f1080_100f1080.h"
 #include "YkMyroom_locate_furniture_by_slot_inner_step_101cdd60.h"
 
-void YkMyroom_YkMyroom_locate_furniture_by_slot(uint32_t pnx_entry, struct YkMyroom *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void YkMyroom_YkMyroom_locate_furniture_by_slot(uint32_t pnx_entry, struct YkMyroom *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[128];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 88;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x38u;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
@@ -111,7 +110,7 @@ L_101d2b75: ;
 E_101d2b75:
         *out_eax = loc_14;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-40)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
         t2 = (FaqHelp_GetSlotForEntry(ecx, loc_14, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t3 = (*out_edx);
         if (t2 == 0u)
@@ -133,8 +132,8 @@ E_101d2b98:
                 {
 E_101d2ba1:
                     *out_eax = eax;
-                    xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-40)));
-                    t5 = KmItem_KmItem_container_needs_sort(0u, XI_CAST(struct KmItem *, loc_18), loc_14, esi, loc_14, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+            pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
+                    t5 = KmItem_KmItem_container_needs_sort(0u, XI_CAST(struct KmItem *, loc_18), loc_14, esi, (pnx_esp - 0x8u), loc_14, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
                     if (xi_ld32(XI_PTR(unsigned char *, edi * 4u + (uint32_t)(uintptr_t)(self) + (arg1 == 9u) * 0x144u + 0x4cu)) == 0u)
                     {
                         eax = edi + (arg1 == 9u) * 0x51u;
@@ -158,8 +157,8 @@ E_101d2bd5:
 E_101d2be0:
                             *out_ebx = (uint32_t)(uintptr_t)(self);
                             *out_edx = edx;
-                            xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-40)));
-                            (YkMyroom_YkMyroom_Locate(XI_PTRP(struct YkMyroom *, self), ecx, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
+                            (YkMyroom_YkMyroom_Locate(XI_PTRP(struct YkMyroom *, self), ecx, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                             t6 = (*out_edx);
                             edx = t6;
                         }
@@ -191,7 +190,7 @@ E_101d2bed:
     *out_esi = esi;
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-40)));
+    pnx_esp = pnx_sp0_src - 0x28u;
     t7 = (YkMyroom_locate_furniture_by_slot_inner_step(ecx, edx, (uint32_t *)(uintptr_t)(out_eax)), 0u);
     t8 = (*out_edx);
     if ((uint8_t)t7 != 0u)
@@ -215,8 +214,8 @@ E_101d2c16:
     *out_eax = (uint16_t)eax;
     *out_edx = edx;
     t9 = (XI_GLOBAL(uint32_t, 0x10621808u));
-    xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-40)));
-    t10 = CTkItemData_LoadItemDataNow_NOICON(0u, XI_CAST(unsigned char *, t9), (uint16_t)eax, eax, t9, edi, edx, esi, edi, edx, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    pnx_esp = pnx_sp0_src - 0x28u;
+    t10 = CTkItemData_LoadItemDataNow_NOICON(0u, XI_CAST(unsigned char *, t9), (uint16_t)eax, edi, edx, esi, edi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t11 = (*out_ecx);
     t12 = (*out_edx);
     if (t10 == 0u)
@@ -258,7 +257,7 @@ E_101d2c51:
         *out_eax = eax;
         *out_ecx = ecx;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-40)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
         t14 = (YkMyroom_fn_100f1080((uint32_t *)(uintptr_t)(out_eax)), 0u);
         t15 = (*out_ecx);
         t16 = (*out_edx);
@@ -276,8 +275,8 @@ E_101d2c6a:
                 loc_38 = t19;
 E_101d2c97:
                 *out_edx = arg1;
-                xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-40)));
-                (YkMyroom_OpenFurniture((uint32_t)(uintptr_t)(self), loc_38, loc_34, arg1, loc_2c, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
+                (YkMyroom_OpenFurniture((uint32_t)(uintptr_t)(self), loc_38, loc_34, arg1, loc_2c, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                 t21 = (*out_edx);
                 edx = t21;
             }
@@ -289,8 +288,8 @@ E_101d2c97:
                 loc_38 = t19;
 E_101d2c90:
                 *out_edx = arg1;
-                xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-40)));
-                YkMyroom_YkMyroom_delete_furniture_slot(0u, XI_PTRP(struct YkMyroom *, self), loc_38, loc_34, arg1, loc_2c, in_ebx, edi, edx, esi, in_ebp, in_ebx, edi, esi, arg1, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
+                YkMyroom_YkMyroom_delete_furniture_slot(0u, XI_PTRP(struct YkMyroom *, self), loc_38, loc_34, arg1, loc_2c, in_ebx, edi, edx, esi, in_ebp, in_ebx, edi, esi, (pnx_esp - 0x14u), arg1, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
                 t20 = (*out_edx);
                 edx = t20;
             }
@@ -301,7 +300,7 @@ E_101d2c90:
             edx = t16;
 E_101d2c60:
             *out_edx = edx;
-            xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-40)));
+    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
             (YkMyroom_YkMyroom_place_furniture_by_item((uint32_t)(uintptr_t)(self), esi, eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t17 = (*out_edx);
             edx = t17;

@@ -6,9 +6,11 @@
 #include "ntGameInit_start_winsock_inner_step_100d9410.h"
 #include "ntGameInit_start_winsock_return_false_helper_100d9460.h"
 
-void ntGameInit_start_winsock(uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void ntGameInit_start_winsock(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
@@ -22,7 +24,7 @@ void ntGameInit_start_winsock(uint32_t in_ecx, uint32_t in_edx, uint32_t *out_ea
         if (iVar1 != 0) {
           *out_eax = (uint32_t)(0xffffffff); return;
         }
-        iVar1 = (NT_SYS_BASE_dtor(in_ecx, in_edx, &pnx_callee_eax), 0u);
+        iVar1 = (NT_SYS_BASE_dtor(&pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
         if (iVar1 != 0) {
           *out_eax = (uint32_t)(0xffffffff); return;
         }

@@ -3,11 +3,10 @@
 #include "c_D3DXVec4Normalize_102d9e0b.h"
 #include "WithinEpsilon_102d6203.h"
 
-void c_D3DXVec4Normalize(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+void c_D3DXVec4Normalize(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[108];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 68;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x24u;
 double d1;
     double d10;
     double d11;
@@ -42,8 +41,8 @@ double d1;
     d6 = (double)(float)(double)arg_0x8;
     xi_stf32(pnx_sp0 + (-36), (float)((float)d6));
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (-40), xi_ld32(pnx_sp0 + (-28)));
-    t7 = WithinEpsilon(cow_f2bits(d6), cow_f2bits((double)(float)1.0), cow_f2bits(d6), cow_f2bits((double)(float)1.0), pnx_st, pnx_top, 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x28u);
+    t7 = WithinEpsilon(cow_f2bits(d6), cow_f2bits((double)(float)1.0), (pnx_esp - 0xcu), cow_f2bits(d6), cow_f2bits((double)(float)1.0), pnx_st, pnx_top, 0u);
     t8 = (*out_edx);
     if (t7 == 0u)
     {
@@ -76,7 +75,7 @@ L_102d9e6b: ;
     xi_stf32(pnx_sp0 + (-12), (float)((float)d13));
     d14 = (double)(float)xi_fr(pnx_fcw, d10 * (double)xi_ldf32(XI_PTR(unsigned char *, esi) + (12)));
     xi_stf32(pnx_sp0 + (-8), (float)((float)d14));
-    esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-20));
+    esi = (uint32_t)(pnx_sp0_src + (uint32_t)(-20));
     goto L_102d9e63;
 L_102d9eab: ;
     xi_stf32(XI_PTR(unsigned char *, arg1) + (0), (float)((float)0.0));

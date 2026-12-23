@@ -2,11 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Mdl_float_math_routine_10270800.h"
 
-void Mdl_float_math_routine(uint32_t arg1, uint32_t arg2, float arg_0xc, float arg_0x10, float arg_0x14, uint32_t *out_edx)
+void Mdl_float_math_routine(uint32_t arg1, uint32_t arg2, uint32_t pnx_sp0_src, float arg_0xc, float arg_0x10, float arg_0x14, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 double d2;
     double d4;
     double d5;

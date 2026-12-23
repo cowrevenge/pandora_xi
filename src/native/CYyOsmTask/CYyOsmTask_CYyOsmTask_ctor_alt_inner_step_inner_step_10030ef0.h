@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void CYyOsmTask_CYyOsmTask_ctor_alt_inner_step_inner_step(struct CYyOsmTask *self);
+void CYyOsmTask_CYyOsmTask_ctor_alt_inner_step_inner_step(struct CYyOsmTask *self, uint32_t pnx_sp0_src);

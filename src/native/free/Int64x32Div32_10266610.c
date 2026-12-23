@@ -3,11 +3,10 @@
 #include "Int64x32Div32_10266610.h"
 #include "free_allmul_10315c20_10315c20.h"
 
-uint32_t Int64x32Div32(uint32_t pnx_entry, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t arg_0x14, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t Int64x32Div32(uint32_t pnx_entry, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t arg_0x14, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[120];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 80;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x30u;
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
@@ -169,7 +168,7 @@ E_1026666c:
     *out_eax = eax;
     *out_ecx = t2;
     *out_edx = t1;
-    xi_st32(pnx_sp0 + (-52), xi_ld32(pnx_sp0 + (-32)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
     t3 = free_allmul_10315c20(eax, 0u, t1, 0u, (uint32_t *)(uintptr_t)(out_edx));
     t4 = (*out_ecx);
     t5 = (*out_edx);
@@ -199,7 +198,7 @@ E_10266692:
         xi_st32(pnx_sp0 + (-48), (uint32_t)(ebx));
         *out_eax = t6;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
+    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
         t7 = free_allmul_10315c20(ebx, 0u, t6, 0u, (uint32_t *)(uintptr_t)(out_edx));
         t8 = (*out_edx);
         eax = t7;
@@ -341,7 +340,7 @@ E_10266798:
     if (esi < ecx) goto L_102667bf;
 L_1026679c: ;
 E_1026679c:
-    arg_0x14 = (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)));
+    arg_0x14 = (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16)));
     t18 = xi_divu64(loc_8, loc_c, arg_0x10);
     t19 = xi_modu64(loc_8, loc_c, arg_0x10);
     if (arg_0x14 == 0u)

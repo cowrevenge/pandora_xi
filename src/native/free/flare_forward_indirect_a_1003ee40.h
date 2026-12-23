@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void flare_forward_indirect_a(uint32_t in_eax, uint32_t in_edx, uint32_t in_esi);
+void flare_forward_indirect_a(uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src);

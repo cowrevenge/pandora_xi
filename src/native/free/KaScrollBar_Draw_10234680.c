@@ -5,12 +5,11 @@
 #include "Menu_GetTableEntry_10220cf0.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
-void KaScrollBar_Draw(unsigned char *self, uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+void KaScrollBar_Draw(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 double d1;
     double d6;
     uint32_t eax;
@@ -64,7 +63,7 @@ double d1;
         *out_edx = in_edx;
         d1 = xi_fr(pnx_fcw, (double)(int32_t)xi_ld32(self + (0)) - xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(self + (32)) - (double)(XI_GLOBAL(float, 0x1032961cu))) * (double)(XI_GLOBAL(float, 0x1032a3a0u))));
         xi_fpush(pnx_st, pnx_top, d1);
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-28)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         t2 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
         t3 = (*out_ecx);
         t4 = (*out_edx);
@@ -81,7 +80,7 @@ double d1;
         t12 = xi_ld32(self + (24));
         t13 = xi_ld32(self + (36));
         t14 = xi_ld32(self + (32));
-        (Cell_DrawFirstStretched(XI_CAST(unsigned char *, t10), t2, t7, 0u, 0u, 8u, 4u, t14, t13, t12, t11, 0u, edx, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (Cell_DrawFirstStretched(XI_CAST(unsigned char *, t10), t2, t7, 0u, 0u, 8u, 4u, t14, t13, t12, t11, 0u, edx, 0u, (pnx_esp - 0x30u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t15 = xi_divs(xi_ld32(self + (16)) + (xi_ld32(self + (8)) - 9u) * xi_ld32(self + (12)), xi_ld32(self + (16)));
         t16 = xi_mods(xi_ld32(self + (16)) + (xi_ld32(self + (8)) - 9u) * xi_ld32(self + (12)), xi_ld32(self + (16)));
         if ((int32_t)xi_ld32(self + (16)) <= (int32_t)xi_ld32(self + (12)))
@@ -108,14 +107,14 @@ double d1;
             edx = t18;
             loc_c = t17;
         }
-        xi_st32(pnx_sp0 + (28), xi_ld32(pnx_sp0 + (-28)));
+        pnx_esp = pnx_sp0_src - 0x1cu;
         t19 = Menu_GetTableEntry(3u, 3u);
         t20 = xi_ld32(self + (28));
         t21 = xi_ld32(self + (24));
         t22 = xi_ld32(self + (36));
         t23 = xi_ld32(self + (32));
         *out_edx = loc_c + 4u;
-        (Cell_DrawFirstStretched(XI_CAST(unsigned char *, t19), ebx, ebp, 1u, loc_c + 4u, 6u, loc_8, t23, t22, t21, t20, 0u, edx, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (Cell_DrawFirstStretched(XI_CAST(unsigned char *, t19), ebx, ebp, 1u, loc_c + 4u, 6u, loc_8, t23, t22, t21, t20, 0u, edx, 0u, (pnx_esp - 0x30u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t24 = (*out_ecx);
         t25 = (*out_edx);
         t26 = Menu_GetTableEntry(3u, 1u);
@@ -124,7 +123,7 @@ double d1;
         t29 = xi_ld32(self + (36));
         t30 = xi_ld32(self + (32));
         *out_edx = t30;
-        (Cell_DrawFirstStretched(XI_CAST(unsigned char *, t26), ebx, ebp, 0u, 4u, 8u, edi, t30, t29, t28, t27, 0u, edx, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (Cell_DrawFirstStretched(XI_CAST(unsigned char *, t26), ebx, ebp, 0u, 4u, 8u, edi, t30, t29, t28, t27, 0u, edx, 0u, (pnx_esp - 0x30u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t31 = (*out_ecx);
         t32 = (*out_edx);
         t33 = xi_ld32(self + (8));
@@ -133,7 +132,7 @@ double d1;
         t36 = xi_ld32(self + (24));
         t37 = xi_ld32(self + (36));
         t38 = xi_ld32(self + (32));
-        (Cell_DrawFirstStretched(XI_CAST(unsigned char *, t34), ebx, ebp, 0u, t33 - 4u, 8u, 4u, t38, t37, t36, t35, 0u, edx, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (Cell_DrawFirstStretched(XI_CAST(unsigned char *, t34), ebx, ebp, 0u, t33 - 4u, 8u, 4u, t38, t37, t36, t35, 0u, edx, 0u, (pnx_esp - 0x30u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     }
     return;
 }

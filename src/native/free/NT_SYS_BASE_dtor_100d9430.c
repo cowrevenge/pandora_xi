@@ -3,7 +3,7 @@
 #include "NT_SYS_BASE_dtor_100d9430.h"
 #include "NT_SYS_BASE_End_100d9830.h"
 
-void NT_SYS_BASE_dtor(uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax)
+void NT_SYS_BASE_dtor(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a

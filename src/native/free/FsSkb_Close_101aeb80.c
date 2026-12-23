@@ -3,12 +3,11 @@
 #include "FsSkb_Close_101aeb80.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 
-void FsSkb_Close()
+void FsSkb_Close(uint32_t pnx_sp0_src)
 {
     uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     if (xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10456a28u))) + (8)) != 0u)
     {
@@ -16,11 +15,11 @@ uint32_t eax;
         goto L_101aeb9c;
     }
     eax = (XI_GLOBAL(uint32_t, 0x10456a28u));
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1037a898u, 0u, 0u, &pnx_callee_edx), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1037a898u, 0u, (pnx_esp - 0x8u), &pnx_callee_edx), 0u);
     return;
 L_101aeb9c: ;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1037c3c4u, 0u, 0u, &pnx_callee_edx), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1037c3c4u, 0u, (pnx_esp - 0x8u), &pnx_callee_edx), 0u);
     return;
 }

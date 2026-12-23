@@ -4,22 +4,20 @@
 #include "CTkObList_GetHeadPosition_10126500.h"
 #include "CTkObList_GetNext_10126520.h"
 
-uint32_t CTkMenuCtrlData_GetCursolShape(unsigned char *self, uint32_t ecx, uint32_t saved_ecx, uint32_t saved_esi, uint32_t *out_ecx, uint32_t *out_esi)
+uint32_t CTkMenuCtrlData_GetCursolShape(unsigned char *self, uint32_t ecx, uint32_t saved_ecx, uint32_t saved_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t esi = 0u;
-    unsigned char pnx_frame[80];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 40;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 /* Original stack layout:
-       [(uint32_t)(uintptr_t)(pnx_sp0 + (0))]      return address
-       [(uint32_t)(uintptr_t)(pnx_sp0 + (-4))]    saved ecx / local node pointer
-       [(uint32_t)(uintptr_t)(pnx_sp0 + (-8))]    saved esi
-       The address passed to FUN_10126520 is [esp+4], i.e. (uint32_t)(uintptr_t)(pnx_sp0 + (-4)).
+       [(uint32_t)(pnx_sp0_src + (uint32_t)(0))]      return address
+       [(uint32_t)(pnx_sp0_src + (uint32_t)(-4))]    saved ecx / local node pointer
+       [(uint32_t)(pnx_sp0_src + (uint32_t)(-8))]    saved esi
+       The address passed to FUN_10126520 is [esp+4], i.e. (uint32_t)(pnx_sp0_src + (uint32_t)(-4)).
     */
     const unsigned char *frame = pnx_sp0 - (8);
-    const uint32_t local = (uint32_t)(uintptr_t)(frame) + 4u;   /* corresponds to (uint32_t)(uintptr_t)(pnx_sp0 + (-4)) */
+    const uint32_t local = (uint32_t)(uintptr_t)(frame) + 4u;   /* corresponds to (uint32_t)(pnx_sp0_src + (uint32_t)(-4)) */
 
     esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u));
     uint32_t eax;

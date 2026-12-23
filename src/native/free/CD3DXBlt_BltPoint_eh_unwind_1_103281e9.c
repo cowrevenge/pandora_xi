@@ -6,7 +6,7 @@
 uint32_t CD3DXBlt_BltPoint_eh_unwind_1(uint32_t in_eax, uint32_t in_ebp)
 {
 uint32_t param = xi_ld32(XI_PTR(unsigned char *, in_ebp) + (-48));
-    operator_delete(param, 0u);
+    operator_delete(param, in_eax);
     return in_eax;
     return 0u;
 }

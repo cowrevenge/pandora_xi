@@ -6,11 +6,10 @@
 #include "Kz_check_version_noop_10017d50.h"
 #include "XiSkeletonActor_fn_100c51c0_100c51c0.h"
 
-void KzMo2_check_version(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void KzMo2_check_version(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[120];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 80;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x30u;
 uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
@@ -126,7 +125,7 @@ E_10019730:
 E_10019741:
         *out_ecx = (uint32_t)(uintptr_t)(self);
         *out_edx = in_edx;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-40)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
         (Kz_check_version_noop(), 0u);
         t1 = (*out_ecx);
         t2 = (*out_edx);
@@ -134,7 +133,7 @@ E_10019741:
         *out_eax = t3;
         *out_ecx = t1;
         *out_edx = t2;
-        xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-48)));
+        pnx_esp = pnx_sp0_src - 0x30u;
         t4 = (ErrorReport_NoOpVarargsA(), 0u);
         t5 = (*out_ecx);
         t6 = (*out_edx);
@@ -166,7 +165,7 @@ E_10019773:
         *out_eax = eax;
         *out_ecx = ecx;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-48)));
+        pnx_esp = pnx_sp0_src - 0x30u;
         t7 = (CMoGeneratorClone_FixupClonedPointers_get_global_helper((uint32_t *)(uintptr_t)(out_eax)), 0u);
         t8 = (*out_ecx);
         t9 = (*out_edx);
@@ -278,8 +277,8 @@ E_10019873:
         *out_eax = eax;
         *out_ecx = ecx;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-48)));
-        t12 = (XiSkeletonActor_fn_100c51c0(0u, 8u, eax, ecx, edx, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        pnx_esp = pnx_sp0_src - 0x30u;
+        t12 = (XiSkeletonActor_fn_100c51c0(0u, 8u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t13 = (*out_ecx);
         t14 = (*out_edx);
         if (ebx < t12)
@@ -296,8 +295,8 @@ E_10019883:
         *out_eax = eax;
         *out_ecx = ecx;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-48)));
-        t15 = (XiSkeletonActor_fn_100c51c0(0u, 0xfu, eax, ecx, edx, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        pnx_esp = pnx_sp0_src - 0x30u;
+        t15 = (XiSkeletonActor_fn_100c51c0(0u, 0xfu, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t16 = (*out_ecx);
         t17 = (*out_edx);
         if (ebx <= t15)
@@ -313,8 +312,8 @@ E_10019893:
         *out_eax = eax;
         *out_ecx = ecx;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-48)));
-        t18 = (XiSkeletonActor_fn_100c51c0(0u, 0x1b4u, eax, ecx, edx, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        pnx_esp = pnx_sp0_src - 0x30u;
+        t18 = (XiSkeletonActor_fn_100c51c0(0u, 0x1b4u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t19 = (*out_ecx);
         t20 = (*out_edx);
         if (ebx < t18)
@@ -331,8 +330,8 @@ E_100198a6:
         *out_eax = eax;
         *out_ecx = ecx;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-48)));
-        t21 = (XiSkeletonActor_fn_100c51c0(0u, 0x1bbu, eax, ecx, edx, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        pnx_esp = pnx_sp0_src - 0x30u;
+        t21 = (XiSkeletonActor_fn_100c51c0(0u, 0x1bbu, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t22 = (*out_ecx);
         t23 = (*out_edx);
         if (ebx <= t21)
@@ -348,8 +347,8 @@ E_100198b9:
         *out_eax = eax;
         *out_ecx = ecx;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-48)));
-        t24 = (XiSkeletonActor_fn_100c51c0(1u, 8u, eax, ecx, edx, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        pnx_esp = pnx_sp0_src - 0x30u;
+        t24 = (XiSkeletonActor_fn_100c51c0(1u, 8u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t25 = (*out_ecx);
         t26 = (*out_edx);
         if (ebx < t24)
@@ -364,8 +363,8 @@ E_100198b9:
 E_100198cd:
         *out_eax = eax;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (48), xi_ld32(pnx_sp0 + (-48)));
-        t27 = (XiSkeletonActor_fn_100c51c0(1u, 0xfu, eax, ecx, edx, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        pnx_esp = pnx_sp0_src - 0x30u;
+        t27 = (XiSkeletonActor_fn_100c51c0(1u, 0xfu, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t28 = (*out_edx);
         if (ebx > t27)
         {

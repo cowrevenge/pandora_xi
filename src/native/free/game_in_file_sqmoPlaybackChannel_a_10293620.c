@@ -4,12 +4,11 @@
 #include "SqMem_AllocZeroed_10275d60.h"
 #include "sqMemFree_10276110.h"
 
-void game_in_file_sqmoPlaybackChannel_a(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg3, uint32_t in_df, uint32_t in_edi, uint32_t in_edx, float arg_0x8, uint32_t *out_ecx, uint32_t *out_edx)
+void game_in_file_sqmoPlaybackChannel_a(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg3, uint32_t in_df, uint32_t in_edi, uint32_t in_edx, uint32_t pnx_sp0_src, float arg_0x8, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 double d2;
     uint32_t eax;
     uint32_t ecx;
@@ -33,15 +32,15 @@ double d2;
         eax = t1;
         *out_ecx = (uint32_t)(uintptr_t)(self);
         *out_edx = in_edx;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        sqMemFree(eax, 0x103bb254u, 0xedu, 0u, eax, ecx, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+        sqMemFree(eax, 0x103bb254u, 0xedu, in_df, (pnx_esp - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t3 = (*out_ecx);
         t4 = (*out_edx);
         ecx = t3;
         edx = t4;
     }
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
-    t5 = (SqMem_AllocZeroed(arg4, 1u, 0x103bb254u, 0xefu, eax, ecx, edi, edx, esi, &pnx_callee_eax), 0u);
+    pnx_esp = pnx_sp0_src - 0x4u;
+    t5 = (SqMem_AllocZeroed(arg4, 1u, 0x103bb254u, 0xefu, 0u, 0u, edi, esi, (pnx_esp - 0x18u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     xi_st32(XI_PTR(unsigned char *, arg1) + (4), (uint32_t)(t5));
     esi = arg3;
     edi = t5;

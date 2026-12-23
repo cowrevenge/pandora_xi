@@ -6,7 +6,7 @@
 #include "TextInputFiles_LogLineBack_1018ec50.h"
 #include "TextInputFiles_LogLineForward_1018ece0.h"
 
-uint32_t CTkMsgWinData_seekStrageData(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CTkMsgWinData_seekStrageData(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -14,9 +14,8 @@ uint32_t CTkMsgWinData_seekStrageData(unsigned char *self, uint32_t arg1, uint32
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[152];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 112;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x50u;
 uint32_t eax;
     uint32_t edx;
     uint32_t of;
@@ -37,8 +36,8 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-64), (uint32_t)(in_esi));
     xi_st32(pnx_sp0 + (-68), (uint32_t)(in_edi));
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (-84), xi_ld32(pnx_sp0 + (-68)));
-    t1 = TextInputFiles_GetCurrentLogLine(XI_CAST(unsigned char *, xi_ld32(self + (409668))), (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x54u);
+    t1 = TextInputFiles_GetCurrentLogLine(XI_CAST(unsigned char *, xi_ld32(self + (409668))), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_edx);
     if (t1 != 0u)
     {
@@ -49,8 +48,8 @@ uint32_t eax;
     eax = t1;
     edx = t2;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (68), xi_ld32(pnx_sp0 + (-68)));
-    t3 = TextInputFiles_LogLineBack(XI_CAST(unsigned char *, xi_ld32(self + (409668))), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+    pnx_esp = pnx_sp0_src - 0x44u;
+    t3 = TextInputFiles_LogLineBack(XI_CAST(unsigned char *, xi_ld32(self + (409668))), (pnx_esp - 0x4u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
     t4 = (*out_edx);
     if (t3 != 0u)
     {
@@ -61,8 +60,8 @@ uint32_t eax;
     eax = t3;
     edx = t4;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (68), xi_ld32(pnx_sp0 + (-68)));
-    t5 = TextInputFiles_LogLineForward(XI_CAST(unsigned char *, xi_ld32(self + (409668))), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+    pnx_esp = pnx_sp0_src - 0x44u;
+    t5 = TextInputFiles_LogLineForward(XI_CAST(unsigned char *, xi_ld32(self + (409668))), (pnx_esp - 0x4u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
     t6 = (*out_edx);
     if (t5 == 0u)
     {
@@ -74,11 +73,11 @@ uint32_t eax;
 L_1012a854: ;
 L_1012a858: ;
     xi_st32(pnx_sp0 + (-72), (uint32_t)(eax));
-    xi_st32(pnx_sp0 + (-76), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4))));
-    xi_st32(pnx_sp0 + (-80), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-60))));
+    xi_st32(pnx_sp0 + (-76), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
+    xi_st32(pnx_sp0 + (-80), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-60))));
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (68), xi_ld32(pnx_sp0 + (-68)));
-    CTkMsgWinData_CTkMsgWinData_parse_log_line_header((uint32_t)(uintptr_t)(pnx_sp0 + (-60)), (uint32_t)(uintptr_t)(pnx_sp0 + (-60)), (uint32_t)(uintptr_t)(pnx_sp0 + (4)), eax, 0u, 0u, 0u, 0u, 0u, 0u, of, 0u, sf, zf, 0u, 0u, 0u, 0u, eax, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    pnx_esp = pnx_sp0_src - 0x44u;
+    CTkMsgWinData_CTkMsgWinData_parse_log_line_header((uint32_t)(pnx_sp0_src + (uint32_t)(-60)), (uint32_t)(pnx_sp0_src + (uint32_t)(-60)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), eax, 0u, 0u, 0u, 0u, 0u, 0u, of, 0u, sf, zf, 0u, 0u, 0u, 0u, (pnx_esp - 0x10u), eax, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t7 = (*out_edx);
     if ((int32_t)xi_ld32(pnx_sp0 + (-48)) >= (int32_t)arg1)
     {
@@ -92,8 +91,8 @@ L_1012a858: ;
     eax = xi_ld32(pnx_sp0 + (-48));
     edx = t7;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (68), xi_ld32(pnx_sp0 + (-68)));
-    t8 = TextInputFiles_LogLineForward(XI_CAST(unsigned char *, xi_ld32(self + (409668))), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+    pnx_esp = pnx_sp0_src - 0x44u;
+    t8 = TextInputFiles_LogLineForward(XI_CAST(unsigned char *, xi_ld32(self + (409668))), (pnx_esp - 0x4u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
     t9 = (*out_edx);
     eax = t8;
     edx = t9;
@@ -106,8 +105,8 @@ L_1012a891: ;
 L_1012a880: ;
     if (zf || sf != of) goto L_1012a89b;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (68), xi_ld32(pnx_sp0 + (-68)));
-    t10 = TextInputFiles_LogLineBack(XI_CAST(unsigned char *, xi_ld32(self + (409668))), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+    pnx_esp = pnx_sp0_src - 0x44u;
+    t10 = TextInputFiles_LogLineBack(XI_CAST(unsigned char *, xi_ld32(self + (409668))), (pnx_esp - 0x4u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
     t11 = (*out_edx);
     eax = t10;
     edx = t11;

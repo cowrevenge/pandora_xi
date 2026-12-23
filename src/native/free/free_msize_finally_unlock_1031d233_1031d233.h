@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void free_msize_finally_unlock_1031d233(uint32_t param_1, uint32_t in_eax, uint32_t in_edx);
+void free_msize_finally_unlock_1031d233(uint32_t param_1, uint32_t in_eax, uint32_t *out_edx);

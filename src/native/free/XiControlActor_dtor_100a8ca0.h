@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void XiControlActor_dtor(unsigned char *self);
+void XiControlActor_dtor(unsigned char *self, uint32_t pnx_sp0_src);

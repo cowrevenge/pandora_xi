@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void Mdl_QueryEntryFlag(uint32_t arg1, uint32_t arg2);
+void Mdl_QueryEntryFlag(uint32_t arg1, uint32_t arg2, uint32_t pnx_sp0_src);

@@ -6,11 +6,10 @@
 #include "gcEquipLookStart_100e5290.h"
 #include "macro_set_default_name_shared_step_101a74f0.h"
 
-void macro_do_gcEquipLookStart(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void macro_do_gcEquipLookStart(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ebp;
     uint32_t ecx;
@@ -39,12 +38,12 @@ uint32_t eax;
     {
         *out_eax = arg1 + 0x10u;
         *out_ecx = (uint32_t)(uintptr_t)(self);
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-        t1 = (macro_set_default_name_shared_step(arg1 + 0x10u, 2u, in_edx, 2u), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+        t1 = (macro_set_default_name_shared_step(arg1 + 0x10u, 2u, in_edx, (pnx_esp - 0xcu), 2u), 0u);
         t2 = (*out_ecx);
         t3 = (*out_edx);
         *out_edx = t3;
-        t4 = gcEquipLookStart(edx, (uint32_t *)(uintptr_t)(out_eax));
+        t4 = gcEquipLookStart(edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax));
         t5 = (*out_edx);
         edx = t5;
         ebp = 0u;
@@ -64,7 +63,7 @@ L_101a75e2: ;
         *out_eax = t12;
         *out_ecx = (arg1 + t7 * 4u + 0x10u & 0xffffff00u) | t10;
         *out_edx = t11;
-        xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
+        pnx_esp = pnx_sp0_src - 0xcu;
         t13 = CTkInspect_fn_100eb490(t12, t11, (uint32_t *)(uintptr_t)(out_edx));
         t14 = (*out_ecx);
         t15 = (*out_edx);
@@ -86,7 +85,7 @@ L_101a75e2: ;
         }
         *out_eax = eax;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
+        pnx_esp = pnx_sp0_src - 0xcu;
         t18 = (gcEquipLookNext((uint32_t *)(uintptr_t)(out_eax)), 0u);
         t19 = (*out_edx);
         if ((int32_t)(ebp + 1u) < 16)

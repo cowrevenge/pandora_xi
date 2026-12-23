@@ -4,12 +4,11 @@
 #include "CTkItemInfo_show_for_item_shared_step_100eb4f0.h"
 #include "YkWndItem_fn_101f1160_101f1160.h"
 
-uint32_t YkWndItem_YkWndItem_GetIdxData(struct YkWndItem *self, uint32_t in_eax, uint32_t in_edx, uint32_t *out_edx)
+uint32_t YkWndItem_YkWndItem_GetIdxData(struct YkWndItem *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
@@ -24,7 +23,7 @@ uint32_t eax;
     edi = 0u;
 L_101f11ec: ;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t1 = YkWndItem_fn_101f1160(XI_PTRP(struct YkWndItem *, self), edi, eax);
     t2 = (*out_edx);
     if (t1 == 0u)
@@ -41,7 +40,7 @@ L_101f11ec: ;
     ecx = (uint32_t)(int8_t)(uintptr_t)(self->field_0x88);
     edx = xi_ld8(XI_PTR(unsigned char *, eax) + (2));
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    pnx_esp = pnx_sp0_src - 0x8u;
     t3 = (CTkItemInfo_show_for_item_shared_step(eax, &pnx_callee_eax), 0u);
     t4 = (*out_edx);
     if ((self->field_0x98) == t3) goto L_101f1229;

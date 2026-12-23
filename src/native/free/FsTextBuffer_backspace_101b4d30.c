@@ -4,11 +4,13 @@
 #include "fn_10314a10_10314a10.h"
 #include "menu_cnqframe_fn_1011c900_1011c900.h"
 
-uint32_t FsTextBuffer_backspace(unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi)
+uint32_t FsTextBuffer_backspace(unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_df = 0u;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -47,7 +49,7 @@ pass_ne:
 
     count = cap - len;
     dst = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + len);
-    fn_10314a10(0u, dst, dst + 2u, count, in_df, in_eax, in_ecx, in_edi, in_edx, in_esi, &pnx_callee_df, &pnx_callee_ebp, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    fn_10314a10(0u, dst, dst + 2u, count, in_df, in_eax, in_ecx, in_edi, in_esi, (pnx_esp - 0x10u), &pnx_callee_df, &pnx_callee_ebp, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
 
     cap = xi_ld32(self + (452));
     cap -= 2u;
@@ -64,8 +66,9 @@ fail:
 
     if ((int32_t)len < 2)
         goto fail_eq_dec;
+
     dst = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + len - 2u);
-    res = (menu_cnqframe_fn_1011c900(dst, 0u, 0u, 0u, &pnx_callee_eax), 0u);
+    res = (menu_cnqframe_fn_1011c900(dst, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
 
     if ((res & 0xFFu) != 0u)
         goto fail_eq_dec;
@@ -94,8 +97,9 @@ fail_ne:
 
     if ((int32_t)len < 2)
         goto fail_ne_dec;
+
     dst = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + len - 2u);
-    res = (menu_cnqframe_fn_1011c900(dst, 0u, 0u, 0u, &pnx_callee_eax), 0u);
+    res = (menu_cnqframe_fn_1011c900(dst, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
 
     if ((res & 0xFFu) != 0u)
         goto fail_ne_dec;
@@ -108,7 +112,7 @@ fail_ne:
 
     count = cap - len;
     dst = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + len);
-    fn_10314a10(0u, dst, dst + 2u, count, in_df, in_eax, in_ecx, in_edi, in_edx, in_esi, &pnx_callee_df, &pnx_callee_ebp, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    fn_10314a10(0u, dst, dst + 2u, count, in_df, in_eax, in_ecx, in_edi, in_esi, (pnx_esp - 0x10u), &pnx_callee_df, &pnx_callee_ebp, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
 
     cap = xi_ld32(self + (452));
     cap -= 2u;
@@ -123,7 +127,7 @@ fail_ne_dec:
 
     count = cap - len;
     dst = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + len);
-    fn_10314a10(0u, dst, dst + 1u, count, in_df, in_eax, in_ecx, in_edi, in_edx, in_esi, &pnx_callee_df, &pnx_callee_ebp, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    fn_10314a10(0u, dst, dst + 1u, count, in_df, in_eax, in_ecx, in_edi, in_esi, (pnx_esp - 0x10u), &pnx_callee_df, &pnx_callee_ebp, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
 
     cap = xi_ld32(self + (452));
     cap -= 1u;

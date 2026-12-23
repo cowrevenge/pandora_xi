@@ -3,16 +3,14 @@
 #include "CBaseRenderer_GetMediaPositionInterface_eh_unwind_1_103275e8.h"
 #include "operator_delete_10311bf0.h"
 
-uint32_t CBaseRenderer_GetMediaPositionInterface_eh_unwind_1(uint32_t ebp, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t CBaseRenderer_GetMediaPositionInterface_eh_unwind_1(uint32_t ebp, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 uint32_t param = xi_ld32(XI_PTR(unsigned char *, ebp) + (-16));
     uint32_t ecx_val;
 
     /* push eax (param), call FUN_10311bf0, pop ecx */
-    operator_delete(param, 0u);
+    operator_delete(param, in_eax);
     ecx_val = in_eax; /* after cdecl return, eax holds callee's return value; but we need to track what the original leaves in eax and edx */
 
     /* The original:
@@ -27,10 +25,10 @@ uint32_t param = xi_ld32(XI_PTR(unsigned char *, ebp) + (-16));
        But wait - in the original, after `call`, esp points to the return address (pushed by call). Then `pop ecx` reads that return address into ecx and increments esp. Then `ret` pops another 4 bytes (the caller's return address) and jumps there.
 
        Actually let me re-trace:
-       Entry: esp = (uint32_t)(uintptr_t)(pnx_sp0 + (0)), [esp] = return_addr_to_caller
+       Entry: esp = (uint32_t)(pnx_sp0_src + (uint32_t)(0)), [esp] = return_addr_to_caller
        mov eax, [ebp-0x10]
-       push eax: esp = (uint32_t)(uintptr_t)(pnx_sp0 + (-4)), [(uint32_t)(uintptr_t)(pnx_sp0 + (-4))] = param
-       call 0x10311bf0: pushes return addr (0x103275f1), esp = (uint32_t)(uintptr_t)(pnx_sp0 + (-8)), calls callee
+       push eax: esp = (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), [(uint32_t)(pnx_sp0_src + (uint32_t)(-4))] = param
+       call 0x10311bf0: pushes return addr (0x103275f1), esp = (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), calls callee
        After callee returns (cdecl, callee pops nothing for args since it's cdecl with 1 arg... wait, cdecl means CALLER pops):
          Actually the call instruction itself pushes the return address. The callee does NOT pop arguments in cdecl - the caller does. But here there's no explicit add esp after the call; instead there's a `pop ecx`.
 
@@ -38,7 +36,7 @@ uint32_t param = xi_ld32(XI_PTR(unsigned char *, ebp) + (-16));
        103275eb: push eax        -> esp -= 4, [esp] = param
        103275ec: call 0x10311bf0 -> esp -= 4, [esp] = 0x103275f1 (return addr), jump to callee
          Callee executes... returns with bare ret -> pops the return addr from stack, esp += 4 back to where it was after push eax. So now esp points to param.
-       103275f1: pop ecx         -> ecx = [esp] = param, esp += 4 (back to (uint32_t)(uintptr_t)(pnx_sp0 + (0)))
+       103275f1: pop ecx         -> ecx = [esp] = param, esp += 4 (back to (uint32_t)(pnx_sp0_src + (uint32_t)(0)))
        103275f2: ret             -> pops return_addr_to_caller from stack, esp += 4
 
        So after the call returns, eax and edx are whatever FUN_10311bf0 left them as.

@@ -5,11 +5,10 @@
 #include "SqObject_Release_10285760.h"
 #include "SqcoConnector_Init_1028d710.h"
 
-uint32_t SqMatrixConnect_ReleaseConnection(uint32_t in_edx, uint32_t in_esi, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t SqMatrixConnect_ReleaseConnection(uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[92];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 52;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x14u;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -51,18 +50,18 @@ uint32_t eax;
                 xi_st32(pnx_sp0 + (-8), (uint32_t)(eax));
                 *out_ecx = ecx;
                 *out_edx = in_edx;
-                xi_st32(pnx_sp0 + (-24), xi_ld32(pnx_sp0 + (-4)));
-                (SqObject_Release(eax, edx, edx, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x18u);
+                (SqObject_Release(eax, (pnx_esp - 0x8u), eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                 t3 = (*out_ecx);
                 t4 = (*out_edx);
                 ecx = t3;
                 edx = t4;
             }
-            xi_st32(pnx_sp0 + (-8), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4))));
-            *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4));
+            xi_st32(pnx_sp0 + (-8), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
+            *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(4));
             *out_edx = edx;
-            xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-            t5 = (SqObject_Release((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)), edx, edx, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            pnx_esp = pnx_sp0_src - 0x4u;
+            t5 = (SqObject_Release((uint32_t)(pnx_sp0_src + (uint32_t)(4)), (pnx_esp - 0x8u), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t6 = (*out_edx);
             eax = t5;
             edx = t6;
@@ -71,14 +70,14 @@ uint32_t eax;
         *out_eax = eax;
         *out_ecx = esi + 0x20u;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+        pnx_esp = pnx_sp0_src - 0x4u;
         t7 = (SqcoConnector_Init(XI_CAST(uint32_t *, esi + 0x20u)), 0u);
         t8 = (*out_ecx);
         t9 = (*out_edx);
         xi_st32(pnx_sp0 + (-12), (uint32_t)(0u));
         xi_st32(pnx_sp0 + (-16), (uint32_t)(2u));
         xi_st32(pnx_sp0 + (-20), (uint32_t)(esi));
-        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
+        pnx_esp = pnx_sp0_src - 0x4u;
         (SqMatrixConnect_UpdateMask(XI_CAST(uint32_t *, esi), 2u, 0u), 0u);
     }
     return 1u;

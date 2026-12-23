@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void free_dtold_10323a38(uint32_t arg1, uint32_t in_eax, uint32_t arg_0x8);
+void free_dtold_10323a38(uint32_t arg1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t arg_0x8);

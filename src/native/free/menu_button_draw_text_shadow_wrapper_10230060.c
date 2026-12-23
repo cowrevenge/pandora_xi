@@ -3,11 +3,9 @@
 #include "menu_button_draw_text_shadow_wrapper_10230060.h"
 #include "menu_button_draw_text_shadow_101171b0.h"
 
-void menu_button_draw_text_shadow_wrapper(uint32_t pnx_entry, unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void menu_button_draw_text_shadow_wrapper(uint32_t pnx_entry, unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t t1;
     uint32_t t2;
@@ -25,11 +23,11 @@ E_10230060:
 E_10230067:
         *out_eax = eax;
         *out_edx = in_edx;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-        t1 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xcu, 0x18cu);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+        t1 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xcu, 0x18cu);
         t2 = (*out_edx);
-        xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-4)));
-        menu_button_draw_text_shadow(XI_CAST(unsigned char *, eax + 0xc4u), 0x50u, 0xfu, t1, 0x80808080u, 0u);
+        pnx_esp = pnx_sp0_src - 0x4u;
+        menu_button_draw_text_shadow(XI_CAST(unsigned char *, eax + 0xc4u), 0x50u, 0xfu, t1, 0x80808080u, 0u, (pnx_esp - 0x14u));
     }
 E_1023008f:
     *out_esi = in_esi;

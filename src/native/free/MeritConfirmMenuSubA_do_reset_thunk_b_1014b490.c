@@ -6,11 +6,10 @@
 #include "MeritConfirmMenuSubA_OnKey_step_reset_thunk_b_shared_step_a_101612d0.h"
 #include "MeritConfirmMenuSubA_do_reset_thunk_b_shared_step_1014a260.h"
 
-uint32_t MeritConfirmMenuSubA_do_reset_thunk_b(uint32_t in_edx, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t MeritConfirmMenuSubA_do_reset_thunk_b(uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
@@ -29,8 +28,8 @@ uint32_t eax;
     uint32_t t9;
     t1 = arg_0x4;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    t2 = (CTkMenuResource_get_entry((XI_GLOBAL(uint32_t, 0x10578428u)), t1, eax, 0u, ebx, edi, esi, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t2 = (CTkMenuResource_get_entry((XI_GLOBAL(uint32_t, 0x10578428u)), t1, eax, 0u, ebx, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t3 = (*out_edx);
     if (t2 == 0u)
     {
@@ -42,7 +41,7 @@ uint32_t eax;
     edi = t1;
     *out_ecx = (XI_GLOBAL(uint32_t, 0x10578428u));
     t4 = (XI_GLOBAL(uint32_t, 0x10578428u));
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
+    pnx_esp = pnx_sp0_src - 0xcu;
     t5 = MeritConfirmMenuSubA_OnKey_step_reset_thunk_b_shared_step_a(0u, edi, eax, ecx);
     t6 = (*out_ecx);
     if (t5 == 0u)
@@ -69,7 +68,7 @@ uint32_t eax;
     edx = (uint32_t)((int32_t)edi >> 0x1fu) & 0x1fu;
     if ((uint8_t)eax >= 0x20u) goto L_1014b51a;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
+    pnx_esp = pnx_sp0_src - 0xcu;
     t7 = CTkPersonaMain_OnInitialUpdatePrimitive_a_shared_step();
     t8 = (*out_edx);
     if (t7 == 0u)
@@ -80,7 +79,7 @@ uint32_t eax;
     ecx = t7;
     edx = t8;
     *out_ecx = ecx;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
+    pnx_esp = pnx_sp0_src - 0xcu;
     t9 = MeritConfirmMenuSubA_do_reset_thunk_b_shared_step(esi);
     t10 = (*out_ecx);
     if ((uint8_t)t9 == 0u)

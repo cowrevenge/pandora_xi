@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void KaHelpMes_ClearHelpMes_wrapper(unsigned char *self, uint32_t *out_eax);
+void KaHelpMes_ClearHelpMes_wrapper(unsigned char *self, uint32_t pnx_sp0_src, uint32_t *out_eax);

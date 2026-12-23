@@ -51,7 +51,7 @@ unsigned af;
         ebp = 0u;
         goto L_100397e9;
     }
-    eax = (uint32_t)(uintptr_t)(self);
+    eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     ebx = in_ebx;
     ebp = ecx;
     edi = ecx;
@@ -67,7 +67,7 @@ L_100397da: ;
     }
     if ((int32_t)ecx >= 16)
     {
-    edx = (uint32_t)(uintptr_t)(self);
+    edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
         goto L_10039804;
     }
 L_100397e9: ;

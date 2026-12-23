@@ -4,11 +4,10 @@
 #include "KaListBox_SetListCnt_10221a80.h"
 #include "KaMenuYN_KaMenuYN_wraps_InitRect_102218e0.h"
 
-void menu_sortyn_fn_10222600(uint32_t pnx_entry, struct menu_sortyn *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg3, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void menu_sortyn_fn_10222600(uint32_t pnx_entry, struct menu_sortyn *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg3, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[80];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 40;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x8u;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
@@ -36,8 +35,8 @@ uint32_t eax;
     }
 E_10222600:
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    (KaMenuYN_KaMenuYN_wraps_InitRect((uint32_t)(uintptr_t)(self), arg6 + 3u, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+    (KaMenuYN_KaMenuYN_wraps_InitRect((uint32_t)(uintptr_t)(self), arg6 + 3u, eax, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t1 = (*out_ecx);
     t2 = (*out_edx);
     if ((int32_t)(uintptr_t)(self->field_0x44) <= 0)
@@ -60,8 +59,8 @@ E_10222621:
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t3 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xcu, 0x2bu);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+    t3 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xcu, 0x2bu);
     t4 = (*out_ecx);
     t5 = (*out_edx);
     xi_st8(XI_PTR(unsigned char *, edi) + (4), (uint8_t)(0u));
@@ -85,12 +84,12 @@ E_1022263b:
 E_10222645:
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t6 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xcu, 0x2cu);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+    t6 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xcu, 0x2cu);
     t7 = (*out_edx);
     xi_st8(XI_PTR(unsigned char *, edi) + (4), (uint8_t)(0u));
     xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(t6));
-    (KaListBox_SetListCnt(XI_PTRP(unsigned char *, self), 2u, 0u, edi, t7, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (KaListBox_SetListCnt(XI_PTRP(unsigned char *, self), 2u, 0u, edi, t7, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     if ((int32_t)(uintptr_t)(self->field_0x44) <= 2)
     {
 E_10222670:

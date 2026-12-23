@@ -3,8 +3,9 @@
 #include "YkMyroom_YkMyroom_compute_101d3b90.h"
 #include "YkFurniture_Close_101ce0f0.h"
 
-uint32_t YkMyroom_YkMyroom_compute(uint32_t arg1, uint32_t flag, uint32_t eax, uint32_t eax_before, uint32_t ecx, uint32_t edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t YkMyroom_YkMyroom_compute(uint32_t arg1, uint32_t flag, uint32_t eax, uint32_t eax_before, uint32_t ecx, uint32_t edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
 /* Original: mov al, byte ptr [esp + 8] */
     const uint32_t eax_with_al = (eax_before & 0xFFFFFF00u) | (flag & 0xFFu);
 
@@ -23,7 +24,7 @@ uint32_t YkMyroom_YkMyroom_compute(uint32_t arg1, uint32_t flag, uint32_t eax, u
 
     /* The target ends in a bare ret, so the caller pops its arguments.
        It receives ecx as its first argument/self. */
-    const uint32_t result = (YkFurniture_Close(XI_CAST(unsigned char *, arg1), 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    const uint32_t result = (YkFurniture_Close(XI_CAST(unsigned char *, arg1), (*out_edx), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
 
     /* The tail call's final eax/edx are what the caller observes. */
     return result;

@@ -3,11 +3,10 @@
 #include "PathDriveActorTask_logic_small_b_10063180.h"
 #include "YmFreeMem_prefixed_10028700.h"
 
-void PathDriveActorTask_logic_small_b(unsigned char *self, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
+void PathDriveActorTask_logic_small_b(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t t1;
     uint32_t t2;
@@ -20,13 +19,13 @@ uint32_t eax;
         eax = t1;
         *out_ecx = (uint32_t)(uintptr_t)(self);
         *out_edx = in_edx;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-        (YmFreeMem_prefixed(XI_CAST(unsigned char *, eax), (*out_edx), eax), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+        (YmFreeMem_prefixed(XI_CAST(unsigned char *, eax), (*out_edx), (pnx_esp - 0x8u), eax), 0u);
         t2 = (*out_ecx);
         t3 = (*out_edx);
         t4 = xi_ld32(self + (8));
-        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
-        (YmFreeMem_prefixed(XI_CAST(unsigned char *, t4), (*out_edx), t4), 0u);
+        pnx_esp = pnx_sp0_src - 0x4u;
+        (YmFreeMem_prefixed(XI_CAST(unsigned char *, t4), (*out_edx), (pnx_esp - 0x8u), t4), 0u);
     }
     return;
 }

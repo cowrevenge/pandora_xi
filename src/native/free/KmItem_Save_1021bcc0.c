@@ -2,14 +2,18 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KmItem_Save_1021bcc0.h"
 #include "FsUserData_dtor_101b9a00.h"
+#include "FsUserData_save_101b9a10.h"
 #include "TextInputFiles_DatEntryCtor_101b9880.h"
 
-uint32_t KmItem_Save(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t KmItem_Save(unsigned char *self, uint32_t arg1, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[4612];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 4572;
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x11bcu;
 uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
@@ -34,11 +38,11 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-4516), (uint32_t)(in_esi));
     xi_st32(pnx_sp0 + (-4520), (uint32_t)(in_edi));
     eax = 0u;
-    ecx = (uint32_t)(uintptr_t)(self);
+    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
     edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x804u);
-    ebp = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4212));
+    ebp = (uint32_t)(pnx_sp0_src + (uint32_t)(-4212));
 L_1021bcdf: ;
-    xi_st8(XI_PTR(unsigned char *, eax + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4216))), (uint8_t)(xi_ld8(XI_PTRP(unsigned char *, eax + (uint32_t)(uintptr_t)(self) + 0x18u))));
+    xi_st8(XI_PTR(unsigned char *, eax + (uint32_t)(pnx_sp0_src + (uint32_t)(-4216))), (uint8_t)(xi_ld8(XI_PTRP(unsigned char *, eax + (uint32_t)(uintptr_t)(self) + 0x18u))));
     esi = edx;
     edi = ebp;
     ecx = 0xa2u;
@@ -51,7 +55,7 @@ L_1021bcdf: ;
         goto L_1021bcdf;
     }
     eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x80u);
-    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1602));
+    ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-1602));
     esi = 0x51u;
 L_1021bd19: ;
     t1 = xi_ld32(XI_PTR(unsigned char *, eax) + (-20));
@@ -81,18 +85,18 @@ L_1021bd19: ;
     xi_st32(pnx_sp0 + (-4520), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-4524), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-4528), (uint32_t)(0x1078u));
-    xi_st32(pnx_sp0 + (-4532), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4216))));
+    xi_st32(pnx_sp0 + (-4532), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-4216))));
     xi_st32(pnx_sp0 + (-4536), (uint32_t)(arg1));
     xi_st32(pnx_sp0 + (-4540), (uint32_t)(0x10780208u));
     *out_eax = arg1;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (-4544), xi_ld32(pnx_sp0 + (-4512)));
-    t7 = (TextInputFiles_DatEntryCtor(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4504))), 0x10780208u, arg1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4216)), 0x1078u, 0u, 0u, 1u, &pnx_callee_edx), 0u);
-    t8 = in_edx;
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x11c0u);
+    t7 = (TextInputFiles_DatEntryCtor(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-4504))), 0x10780208u, arg1, (uint32_t)(pnx_sp0_src + (uint32_t)(-4216)), 0x1078u, 0u, 0u, 1u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t8 = (*out_edx);
     *out_edx = t8;
-    t9 = pnx_gcall(0x101b9a10u, 0x0u, 0u, 0u, 0u, 0u);
-    t10 = in_edx;
-    t11 = (FsUserData_dtor(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-4504)))), 0u);
+    t9 = FsUserData_save(0u, XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-4504))), in_af, in_cf, in_df, ebx, edi, edx, esi, in_of, in_pf, in_sf, in_zf, ebx, edi, esi, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t10 = (*out_edx);
+    t11 = (FsUserData_dtor(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-4504)))), 0u);
     return (t11 & 0xffffff00u) | (uint8_t)t9;
 L_1021bda1: ;
     return arg1 & 0xffffff00u;

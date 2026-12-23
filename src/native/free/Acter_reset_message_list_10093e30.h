@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void Acter_reset_message_list(uint32_t ecx, uint32_t edx);
+void Acter_reset_message_list(uint32_t ecx, uint32_t edx, uint32_t pnx_sp0_src);

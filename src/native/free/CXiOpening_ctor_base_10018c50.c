@@ -3,7 +3,7 @@
 #include "CXiOpening_ctor_base_10018c50.h"
 #include "CXiOpening_clear_state_10018ce0.h"
 
-void CXiOpening_ctor_base(uint32_t param_1, uint32_t in_edx, uint32_t *out_eax)
+void CXiOpening_ctor_base(uint32_t param_1, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;

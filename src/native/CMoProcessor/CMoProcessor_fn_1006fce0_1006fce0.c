@@ -3,15 +3,13 @@
 #include "CMoProcessor_fn_1006fce0_1006fce0.h"
 #include "pnx_simd.h"
 
-void CMoProcessor_fn_1006fce0(struct CMoProcessor *self, uint32_t arg4, uint32_t arg5, uint32_t arg2, uint32_t arg3, uint32_t edi, uint32_t esi, uint32_t in_eax, uint32_t in_fswx, uint32_t arg_0x4, float arg_0x18, float arg_0x1c, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
+void CMoProcessor_fn_1006fce0(struct CMoProcessor *self, uint32_t arg4, uint32_t arg5, uint32_t arg2, uint32_t arg3, uint32_t edi, uint32_t esi, uint32_t in_eax, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t arg_0x4, float arg_0x18, float arg_0x1c, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
     uint64_t pnx_mm[8];
     PnxXmm pnx_xmm[8];
     memset(pnx_mm, 0, sizeof pnx_mm);
     memset(pnx_xmm, 0, sizeof pnx_xmm);
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 double d2;
     double d3;
     double d4;

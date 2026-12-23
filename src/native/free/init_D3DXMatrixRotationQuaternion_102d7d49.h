@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void init_D3DXMatrixRotationQuaternion();
+void init_D3DXMatrixRotationQuaternion(uint32_t pnx_sp0_src);

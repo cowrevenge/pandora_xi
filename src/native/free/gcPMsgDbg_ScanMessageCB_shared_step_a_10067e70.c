@@ -2,11 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcPMsgDbg_ScanMessageCB_shared_step_a_10067e70.h"
 
-void gcPMsgDbg_ScanMessageCB_shared_step_a(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi)
+void gcPMsgDbg_ScanMessageCB_shared_step_a(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src)
 {
-    unsigned char pnx_frame[1120];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 1080;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
@@ -41,7 +39,7 @@ uint32_t eax;
         goto L_10067ef5;
     }
     eax = arg1;
-    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1024));
+    ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-1024));
 L_10067ea6: ;
     if ((uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, eax) + (0)) - 0x21u > 0x1du)
     {
@@ -91,7 +89,7 @@ L_10067ef5: ;
     xi_st8(pnx_sp0 + (-1029), (uint8_t)(0u));
     eax = 0u;
     ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
-    esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-1024));
+    esi = (uint32_t)(pnx_sp0_src + (uint32_t)(-1024));
     edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x400u);
 L_10067f03: ;
     if ((uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, esi) + (0)) > 0x2cu)

@@ -3,11 +3,10 @@
 #include "ErrorReportSubA_do_ctor_10018390.h"
 #include "XiFileBase_ctor_101be410.h"
 
-uint32_t ErrorReportSubA_do_ctor(unsigned char *self, uint32_t arg1, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t ErrorReportSubA_do_ctor(unsigned char *self, uint32_t arg1, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
@@ -17,7 +16,7 @@ uint32_t eax;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     (XiFileBase_ctor((uint32_t *)(uintptr_t)(uintptr_t)(self + 4u)), 0u);
     t1 = (*out_ecx);
     xi_st32(self + (0), (uint32_t)(0x10329f88u));

@@ -3,11 +3,10 @@
 #include "YkWndMessageReply1_do_do_StartCallbacks_a_wrapper_100f7560.h"
 #include "YkWndMessageReply1_do_do_StartCallbacks_a_100f25a0.h"
 
-uint32_t YkWndMessageReply1_do_do_StartCallbacks_a_wrapper(uint32_t arg4, uint32_t arg3, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t YkWndMessageReply1_do_do_StartCallbacks_a_wrapper(uint32_t arg4, uint32_t arg3, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[92];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 52;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x14u;
 uint32_t ecx;
     uint32_t t1;
     uint32_t t2;
@@ -23,11 +22,11 @@ L_100f7570: ;
     xi_st32(pnx_sp0 + (-8), (uint32_t)(arg3));
     xi_st32(pnx_sp0 + (-12), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-16), (uint32_t)(0u));
-    xi_st32(pnx_sp0 + (-20), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4))));
-    *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4));
+    xi_st32(pnx_sp0 + (-20), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
+    *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(4));
     *out_edx = arg3;
-    xi_st32(pnx_sp0 + (-24), xi_ld32(pnx_sp0 + (0)));
-    t1 = YkWndMessageReply1_do_do_StartCallbacks_a(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (4)), 0u, 0u, arg3, arg4);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x18u);
+    t1 = YkWndMessageReply1_do_do_StartCallbacks_a(XI_CAST(unsigned char *, ecx), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 0u, 0u, arg3, arg4, (pnx_esp - 0x18u));
     t2 = (*out_edx);
     *out_edx = t2;
     return t1;

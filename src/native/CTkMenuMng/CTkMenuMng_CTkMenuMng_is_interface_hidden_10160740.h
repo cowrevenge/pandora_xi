@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void CTkMenuMng_CTkMenuMng_is_interface_hidden(uint32_t param_1, uint32_t *out_eax, uint32_t *out_edx);
+void CTkMenuMng_CTkMenuMng_is_interface_hidden(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx);

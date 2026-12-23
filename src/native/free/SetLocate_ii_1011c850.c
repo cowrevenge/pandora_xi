@@ -5,7 +5,7 @@
 uint32_t SetLocate_ii(unsigned char *self, uint32_t eax, uint32_t edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t ecx = 0u;
-ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
+ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)));
     if (xi_ld8(self + (128)) == 1u)
     {
         eax = xi_ld32(self + (120));

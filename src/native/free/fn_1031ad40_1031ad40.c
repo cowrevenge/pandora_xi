@@ -4,11 +4,9 @@
 #include "fn_1031aee1_1031aee1.h"
 #include "fn_1031b0f6_1031b0f6.h"
 
-uint32_t fn_1031ad40(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_edx, uint32_t machine_eax, uint32_t machine_ebp, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t fn_1031ad40(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_edx, uint32_t machine_eax, uint32_t machine_ebp, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -35,16 +33,16 @@ E_1031ad4b:
     x1 = xin1;
 L_1031ad4d: ;
 E_1031ad4d:
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_edx = edx;
     (*pnx_top) = ((*pnx_top) + 2u) & 7u;
     xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, xin0 * log2(x1)));
-    return pnx_gcall(0x1031ad5eu, 0xfu, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(edx), 0u);
+    return pnx_gcall_at(pnx_esp, 0x1031ad5eu, 0xfu, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(edx), 0u);
 L_1031ad96: ;
 E_1031ad96:
     *out_ecx = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffff00ffu) | (uint32_t)(uint8_t)((uint32_t)(uintptr_t)(self) >> 8u) << 8u);
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t1 = fn_1031aee1(in_eax, 0u, pnx_st, pnx_top, 0u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
@@ -74,8 +72,8 @@ E_1031ada8:
     goto L_1031ad4d;
 L_1031adb3: ;
 E_1031adb3:
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_edx = edx;
-    return fn_1031b0f6(eax, 0u, pnx_st, pnx_top, 0u);
+    return fn_1031b0f6(eax, in_ebp, pnx_st, pnx_top, 0u);
     return eax;
 }

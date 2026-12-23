@@ -3,12 +3,11 @@
 #include "CheckUse_i_shared_step_10101d00.h"
 #include "CheckUse_i_shared_step_inner_step_10101f00.h"
 
-void CheckUse_i_shared_step(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t *out_ecx)
+void CheckUse_i_shared_step(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t pnx_sp0_src, uint32_t *out_ecx)
 {
     uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[108];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 68;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x24u;
 uint32_t eax;
     uint32_t esi;
     uint32_t loc_10;
@@ -56,8 +55,8 @@ L_10101db7: ;
         esi = esi + 1u;
         goto L_10101d33;
     }
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-44)));
-    t2 = CheckUse_i_shared_step_inner_step(arg1, arg2, arg3, loc_1c, loc_4, loc_20, loc_24, loc_8, loc_c, loc_10, loc_14, loc_18, arg3, arg1, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t2 = CheckUse_i_shared_step_inner_step(arg1, arg2, arg3, loc_1c, loc_4, loc_20, loc_24, loc_8, loc_c, loc_10, loc_14, loc_18, arg3, arg1, (pnx_esp - 0x34u), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx);
     return;
 L_10101d64: ;
     loc_1c = (loc_1c & 0xffffff00u) | 1u;

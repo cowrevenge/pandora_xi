@@ -5,15 +5,14 @@
 #include "fn_10312fd6_10312fd6.h"
 #include "fn_103169e0_103169e0.h"
 
-uint32_t free_crtGetEnvironmentStringsA_10321bf1(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t free_crtGetEnvironmentStringsA_10321bf1(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_df = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[100];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 60;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x1cu;
 uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
@@ -117,9 +116,9 @@ E_10321bf1:
 E_10321c0c:
     *out_eax = eax;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-24)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
 
-    t1 = (uint32_t)(uintptr_t)(pnx_gcall((uint32_t)(uintptr_t)(ebp), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self))));
+    t1 = (uint32_t)(uintptr_t)(pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(ebp), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self))));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     eax = t1;
@@ -137,9 +136,9 @@ E_10321c48:
 E_10321c4c:
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
 
-    t7 = pnx_gcall((uint32_t)(uintptr_t)(ebp), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(ecx));
+    t7 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(ebp), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(ecx));
     t8 = (*out_ecx);
     t9 = (*out_edx);
     eax = t7;
@@ -181,9 +180,9 @@ E_10321c6d:
     *out_ecx = ecx;
     *out_edx = edx;
     t14 = (XI_GLOBAL(uint32_t, 0x10329154u));
-    xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
 
-    t15 = pnx_gcall((uint32_t)(uintptr_t)(t14), 0x10u, 0u, 0u, 0u, 8u, 0u, 0u, (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(t13), 0u, 0u, 0u, 0u);   /* kernel32.dll!WideCharToMultiByte */
+    t15 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(t14), 0x10u, 0u, 0u, 0u, 8u, 0u, 0u, (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(t13), 0u, 0u, 0u, 0u);   /* kernel32.dll!WideCharToMultiByte */
     t16 = (*out_ecx);
     t17 = (*out_edx);
     eax = t15;
@@ -202,9 +201,9 @@ E_10321c86:
         ebp = eax;
 E_10321c8c:
         *out_eax = eax;
-        xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
+    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
 
-        t18 = fn_10312fd6(ebp);
+        t18 = fn_10312fd6(ebp, (pnx_esp - 0x8u));
         t19 = (*out_edx);
         eax = t18;
         edx = t19;
@@ -223,9 +222,9 @@ E_10321c92:
 E_10321c9b:
             *out_eax = eax;
             *out_edx = edx;
-            xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
+        pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
 
-            t20 = pnx_gcall((uint32_t)(uintptr_t)(edi), 0x10u, 0u, 0u, 0u, 9u, (uint32_t)(uintptr_t)(ecx), 0u, 0u, (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(loc_4), (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(ebp), 0u, 0u);
+            t20 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(edi), 0x10u, 0u, 0u, 0u, 9u, (uint32_t)(uintptr_t)(ecx), 0u, 0u, (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(loc_4), (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(ebp), 0u, 0u);
             t21 = (*out_ecx);
             t22 = (*out_edx);
             eax = t20;
@@ -237,9 +236,9 @@ E_10321ca8:
 E_10321cac:
                 *out_ebx = 0u;
                 *out_eax = eax;
-                xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
+            pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
 
-                t23 = (fn_10312eed(XI_CAST(unsigned char *, ecx), loc_8, (*out_eax), ebp, ebx, ecx, edi, edx, esi, 0u, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t23 = (fn_10312eed(XI_CAST(unsigned char *, ecx), loc_8, ebp, ebx, edi, edx, esi, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                 t24 = (*out_edx);
                 eax = t23;
                 edx = t24;
@@ -253,9 +252,9 @@ E_10321cba:
         }
     }
 E_10321cbe:
-    xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
 
-    pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103292dcu)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));   /* kernel32.dll!FreeEnvironmentStringsW */
+    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103292dcu)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));   /* kernel32.dll!FreeEnvironmentStringsW */
 E_10321cc5:
     eax = ebx;
 L_10321d1c: ;
@@ -270,9 +269,9 @@ E_10321c20:
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
 
-    t4 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103292e0u)), 0x10u, 0u, 0u, 0u, 0u);   /* kernel32.dll!GetEnvironmentStrings */
+    t4 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103292e0u)), 0x10u, 0u, 0u, 0u, 0u);   /* kernel32.dll!GetEnvironmentStrings */
     t5 = (*out_ecx);
     t6 = (*out_edx);
     eax = t4;
@@ -291,9 +290,9 @@ E_10321cd2:
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
 
-    t25 = pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103292e0u)), 0x10u, 0u, 0u, 0u, 0u);   /* kernel32.dll!GetEnvironmentStrings */
+    t25 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103292e0u)), 0x10u, 0u, 0u, 0u, 0u);   /* kernel32.dll!GetEnvironmentStrings */
     t26 = (*out_ecx);
     t27 = (*out_edx);
     eax = t25;
@@ -332,9 +331,9 @@ L_10321cee: ;
 E_10321cee:
     t31 = eax - edi + 1u;
     *out_eax = t31;
-    xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
 
-    t32 = fn_10312fd6(t31);
+    t32 = fn_10312fd6(t31, (pnx_esp - 0x8u));
     t33 = (*out_edx);
     eax = t32;
     edx = t33;
@@ -349,9 +348,9 @@ E_10321d04:
         *out_eax = eax;
         *out_ecx = ecx;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
+    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
 
-        t34 = fn_103169e0(0u, esi, edi, ebp, in_df, eax, ecx, edi, edx, esi, &pnx_callee_df, &pnx_callee_ebp, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t34 = fn_103169e0(0u, esi, edi, ebp, in_df, eax, ecx, edi, esi, (pnx_esp - 0x10u), &pnx_callee_df, &pnx_callee_ebp, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t35 = (*out_ecx);
         t36 = (*out_edx);
         eax = t34;
@@ -366,9 +365,9 @@ E_10321d00:
         esi = 0u;
     }
 E_10321d0f:
-    xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
 
-    pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103292d8u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(edi));   /* kernel32.dll!FreeEnvironmentStringsA */
+    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103292d8u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(edi));   /* kernel32.dll!FreeEnvironmentStringsA */
 E_10321d16:
     eax = esi;
     loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));

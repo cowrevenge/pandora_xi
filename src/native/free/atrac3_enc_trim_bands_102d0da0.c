@@ -3,14 +3,13 @@
 #include "atrac3_enc_trim_bands_102d0da0.h"
 #include "atrac3_enc_trim_bands_loop_102d0dc4.h"
 
-uint32_t atrac3_enc_trim_bands(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
+uint32_t atrac3_enc_trim_bands(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[76];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 36;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
 uint32_t eax;
     ;
     switch (pnx_entry)
@@ -37,9 +36,9 @@ E_102d0dc0:
 L_100102d0dc4: ;
 E_100102d0dc4:
     xi_st32(pnx_sp0 + (-4), (uint32_t)(in_edi));
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     *out_edi = arg2;
     *out_edx = arg1;
-    return (uint32_t)(uintptr_t)(atrac3_enc_trim_bands_loop(0u, (uint32_t)(uintptr_t)(self), in_ebp, in_ebx, (uint32_t)(uintptr_t)(self), in_edi, arg1, in_esi, in_edi, arg_0x4, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edi), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    return (uint32_t)(uintptr_t)(atrac3_enc_trim_bands_loop(0u, (uint32_t)(uintptr_t)(self), in_ebp, in_ebx, (uint32_t)(uintptr_t)(self), in_edi, arg1, in_esi, in_edi, pnx_esp, arg_0x4, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edi), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
     return eax;
 }

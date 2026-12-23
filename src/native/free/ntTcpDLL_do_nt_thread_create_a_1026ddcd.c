@@ -3,11 +3,10 @@
 #include "ntTcpDLL_do_nt_thread_create_a_1026ddcd.h"
 #include "perror_fragment_10316dab.h"
 
-void ntTcpDLL_do_nt_thread_create_a(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebp, uint32_t in_edx, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
+void ntTcpDLL_do_nt_thread_create_a(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebp, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
 {
-    unsigned char pnx_frame[84];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 44;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0xcu;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -33,13 +32,13 @@ E_1026ddcd:
 E_1026dddd:
         xi_st32(pnx_sp0 + (-8), (uint32_t)(0u));
         xi_st32(pnx_sp0 + (-12), (uint32_t)(0x47f2u));
-        xi_st32(XI_PTRP(unsigned char *, pnx_sp0) + (-16), (uint32_t)((XI_GLOBAL(uint32_t, 0x1099aeacu))));
+        xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-16), (uint32_t)((XI_GLOBAL(uint32_t, 0x1099aeacu))));
         *out_eax = (XI_GLOBAL(uint32_t, 0x1099aeacu));
         *out_ecx = (uint32_t)(uintptr_t)(self);
         *out_edx = in_edx;
         t1 = (XI_GLOBAL(uint32_t, 0x1099aeacu));
-        xi_st32(pnx_sp0 + (-20), xi_ld32(pnx_sp0 + (-4)));
-        t2 = pnx_gcall(0x1026d9d1u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t1), 0x47f2u, 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
+        t2 = pnx_gcall_at(pnx_esp, 0x1026d9d1u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t1), 0x47f2u, 0u);
         t3 = (*out_ecx);
         t4 = (*out_edx);
         eax = t2;
@@ -62,7 +61,7 @@ E_1026ddf2:
     *out_of = 0u;
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+    pnx_esp = pnx_sp0_src - 0x4u;
     t5 = (perror_fragment(0u), 0u);
     t6 = (*out_edx);
     *out_ebp = in_ebp;

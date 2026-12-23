@@ -4,11 +4,10 @@
 #include "sqshQuadMeshCalcVertexIndices_logic_small_102bc450.h"
 #include "sqshQuadMeshCalcVertexIndices_logic_small_c_102bc4c0.h"
 
-void sqshQuadMeshCalcVertexIndices_logic_small_h(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void sqshQuadMeshCalcVertexIndices_logic_small_h(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[76];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 36;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -26,7 +25,7 @@ E_102bc560:
     *out_eax = arg1;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
 
     t1 = (sqshQuadMeshCalcVertexIndices_logic_small(arg1, XI_CAST(uint32_t *, arg2)), 0u);
     t2 = (*out_ecx);
@@ -35,7 +34,7 @@ E_102bc560:
     ecx = t2;
     edx = t3;
 E_102bc570:
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
+    pnx_esp = pnx_sp0_src - 0xcu;
 
     (sqshQuadMeshCalcVertexIndices_logic_small_c(XI_CAST(unsigned char *, (*out_ecx))), 0u);
 E_102bc576:

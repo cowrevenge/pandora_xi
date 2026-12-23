@@ -3,11 +3,9 @@
 #include "FsMiscConfigMenu_OnDestroyPrimitive_1019a930.h"
 #include "gcConfSet2_100e46a0.h"
 
-void FsMiscConfigMenu_OnDestroyPrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void FsMiscConfigMenu_OnDestroyPrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t edx;
     uint32_t t1;
@@ -32,8 +30,8 @@ E_1019a936:
         t1 = (in_eax & 0xffffff00u) | xi_ld8(self + (56));
         *out_eax = t1;
         *out_edx = in_edx;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        t2 = gcConfSet2(0u, t1, (uint32_t *)(uintptr_t)(out_eax));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+        t2 = gcConfSet2(0u, t1, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax));
         t3 = (*out_edx);
         eax = t2;
         edx = t3;

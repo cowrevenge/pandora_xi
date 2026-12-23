@@ -7,8 +7,9 @@
 #include "XiZone_GetInstance_1018b130.h"
 #include "XiZone_ResetState_1018b620.h"
 
-uint32_t LobbyThread_ResetZone(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t LobbyThread_ResetZone(uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -20,11 +21,11 @@ uint32_t LobbyThread_ResetZone(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out
     if ((XI_GLOBAL(uint32_t, 0x1065cb04u)) == 0) {
         return 0;
       }
-      (XiZone_ResetState(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx), 0u, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
-      (CAtelIdleTask_class_name((*out_edx), (*out_edx), &pnx_callee_eax, &pnx_callee_edx), 0u);
-      (XiZone_GetInstance((*out_ecx), (*out_edx)), 0u);
-      (CYyCamMng2_CreateGlobal((*out_ecx), (*out_edx), (*out_edx), &pnx_callee_eax, &pnx_callee_edx), 0u);
-      return (Actor_ResetDrawLists(in_eax, (*out_edx)), 0u);
+      (XiZone_ResetState(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx), 0u, (pnx_esp - 0x4u), &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
+      (CAtelIdleTask_class_name((*out_edx), (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_edx), 0u);
+      (XiZone_GetInstance((pnx_esp - 0x4u), &pnx_callee_ecx, &pnx_callee_edx), 0u);
+      (CYyCamMng2_CreateGlobal((*out_edx), (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+      return (Actor_ResetDrawLists(in_eax, &pnx_callee_edx), 0u);
       return 1;
     return 0;   /* fell through: no tail call taken, run the epilogue */
 /* COW_LIFTED END */

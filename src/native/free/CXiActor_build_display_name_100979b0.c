@@ -3,12 +3,11 @@
 #include "CXiActor_build_display_name_100979b0.h"
 #include "XiAtelBuff_fn_100977f0_100977f0.h"
 
-uint32_t CXiActor_build_display_name(unsigned char *self, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi)
+uint32_t CXiActor_build_display_name(unsigned char *self, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src)
 {
     uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[84];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 44;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0xcu;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -21,8 +20,8 @@ uint32_t eax;
     xi_st8(pnx_sp0 + (-1), (uint8_t)(0u));
     XI_GLOBAL(uint8_t, 0x1047fab8u) = (uint8_t)(0u);
 ;
-    xi_st32(pnx_sp0 + (-16), xi_ld32(pnx_sp0 + (-12)));
-    t1 = (uint32_t)(uintptr_t)(XiAtelBuff_fn_100977f0((struct XiAtelBuff *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, in_edx, in_esi, &pnx_callee_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x10u);
+    t1 = (uint32_t)(uintptr_t)(XiAtelBuff_fn_100977f0((struct XiAtelBuff *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, in_edx, in_esi, (pnx_esp - 0x4u), &pnx_callee_edx));
     if ((uint8_t)t1 != 0u)
     {
         eax = t1;
@@ -41,13 +40,13 @@ uint32_t eax;
         ecx = 0u;
         edx = 0u;
 L_100979ed: ;
-        if (xi_ld8(XI_PTR(unsigned char *, ecx + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-2)))) == 0u)
+        if (xi_ld8(XI_PTR(unsigned char *, ecx + (uint32_t)(pnx_sp0_src + (uint32_t)(-2)))) == 0u)
         {
-            eax = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, ecx + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-2))));
+            eax = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, ecx + (uint32_t)(pnx_sp0_src + (uint32_t)(-2))));
         }
         else
         {
-            eax = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, ecx + (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-2))));
+            eax = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, ecx + (uint32_t)(pnx_sp0_src + (uint32_t)(-2))));
             xi_st8(XI_PTR(unsigned char *, 0x1047fab8u + edx), (uint8_t)((uint8_t)eax));
             edx = edx + 1u;
         }

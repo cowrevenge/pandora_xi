@@ -5,13 +5,11 @@
 #include "CTkObList_GetNext_10126520.h"
 #include "Menu_GetFocusedItem_10160c90.h"
 
-uint32_t CTkMenuCtrlData_fn_101185e0(struct CTkMenuCtrlData *self, uint32_t sp0, uint32_t entry_ebp, uint32_t entry_ebx, uint32_t entry_edi, uint32_t entry_esi, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_esi)
+uint32_t CTkMenuCtrlData_fn_101185e0(struct CTkMenuCtrlData *self, uint32_t entry_ebp, uint32_t entry_ebx, uint32_t entry_edi, uint32_t entry_esi, uint32_t pnx_sp0_src, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[76];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 36;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 uint32_t esi = (uint32_t)(uintptr_t)(self);
     uint32_t eax;
     uint32_t ecx;

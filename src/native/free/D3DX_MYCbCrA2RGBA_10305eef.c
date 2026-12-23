@@ -3,15 +3,13 @@
 #include "D3DX_MYCbCrA2RGBA_10305eef.h"
 #include "pnx_simd.h"
 
-void D3DX_MYCbCrA2RGBA(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t ebp, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t *out_edx)
+void D3DX_MYCbCrA2RGBA(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t ebp, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint64_t pnx_mm[8];
     PnxXmm pnx_xmm[8];
     memset(pnx_mm, 0, sizeof pnx_mm);
     memset(pnx_xmm, 0, sizeof pnx_xmm);
-    unsigned char pnx_frame[96];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 56;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
@@ -75,7 +73,7 @@ L_10305f0c: ;
     { /* punpcklbw mm2, dword ptr [0x109b2680] */ uint32_t A = 0x109b2680u; pnx_mm[2] = mmx_punpcklbw(pnx_mm[2], (uint64_t)xi_ld32(XI_PTR(unsigned char *, A) + (0))); }
     { /* psrad mm1, 8 */ pnx_mm[1] = mmx_psrad(pnx_mm[1], (uint64_t)0x8u); }
     { /* movq mm0, mm4 */ pnx_mm[0] = pnx_mm[4]; }
-    { /* movq qword ptr [ebp - 8], mm2 */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (-12)); xi_st64(XI_PTR(unsigned char *, A) + (0), (uint64_t)(pnx_mm[2])); }
+    { /* movq qword ptr [ebp - 8], mm2 */ uint32_t A = (uint32_t)(pnx_sp0_src + (uint32_t)(-12)); xi_st64(XI_PTR(unsigned char *, A) + (0), (uint64_t)(pnx_mm[2])); }
     { /* psrad mm7, 8 */ pnx_mm[7] = mmx_psrad(pnx_mm[7], (uint64_t)0x8u); }
     { /* punpcklwd mm2, dword ptr [0x109b2680] */ uint32_t A = 0x109b2680u; pnx_mm[2] = mmx_punpcklwd(pnx_mm[2], (uint64_t)xi_ld32(XI_PTR(unsigned char *, A) + (0))); }
     { /* punpckldq mm4, mm2 */ pnx_mm[4] = mmx_punpckldq(pnx_mm[4], pnx_mm[2]); }
@@ -85,7 +83,7 @@ L_10305f0c: ;
     { /* packssdw mm6, mm0 */ pnx_mm[6] = mmx_packssdw(pnx_mm[6], pnx_mm[0]); }
     { /* movq mm4, mm7 */ pnx_mm[4] = pnx_mm[7]; }
     { /* packuswb mm3, mm6 */ pnx_mm[3] = mmx_packuswb(pnx_mm[3], pnx_mm[6]); }
-    { /* movq mm6, qword ptr [ebp - 8] */ uint32_t A = (uint32_t)(uintptr_t)(pnx_sp0 + (-12)); pnx_mm[6] = pnx_ld64(A); }
+    { /* movq mm6, qword ptr [ebp - 8] */ uint32_t A = (uint32_t)(pnx_sp0_src + (uint32_t)(-12)); pnx_mm[6] = pnx_ld64(A); }
     { /* punpckldq mm2, mm5 */ pnx_mm[2] = mmx_punpckldq(pnx_mm[2], pnx_mm[5]); }
     { /* movq qword ptr [edx], mm3 */ uint32_t A = edx; xi_st64(XI_PTR(unsigned char *, A) + (0), (uint64_t)(pnx_mm[3])); }
     { /* punpckhdq mm1, mm5 */ pnx_mm[1] = mmx_punpckhdq(pnx_mm[1], pnx_mm[5]); }

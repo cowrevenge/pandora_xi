@@ -3,11 +3,10 @@
 #include "D3DXDecodeDXT1_102f349f.h"
 #include "Decode565_102f21af.h"
 
-uint32_t D3DXDecodeDXT1(uint32_t arg1, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
+uint32_t D3DXDecodeDXT1(uint32_t arg1, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[180];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 140;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x6cu;
 double d10;
     double d11;
     double d12;
@@ -41,11 +40,11 @@ double d10;
     xi_st32(pnx_sp0 + (-104), (uint32_t)(in_edi));
     t1 = xi_ld16(XI_PTR(unsigned char *, arg_0x8) + (0));
     t2 = arg_0x8;
-    xi_st32(pnx_sp0 + (-112), xi_ld32(pnx_sp0 + (-104)));
-    (Decode565(XI_CAST(unsigned char *, t1), (uint32_t)(uintptr_t)(pnx_sp0 + (-92)), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x70u);
+    (Decode565(XI_CAST(unsigned char *, t1), (uint32_t)(pnx_sp0_src + (uint32_t)(-92)), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t3 = (*out_edx);
     t4 = xi_ld16(XI_PTR(unsigned char *, t2) + (2));
-    (Decode565(XI_CAST(unsigned char *, t4), (uint32_t)(uintptr_t)(pnx_sp0 + (-76)), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (Decode565(XI_CAST(unsigned char *, t4), (uint32_t)(pnx_sp0_src + (uint32_t)(-76)), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     if ((uint16_t)t1 > (uint16_t)t4)
     {
         ebx = t2;
@@ -89,8 +88,8 @@ double d10;
         xi_stf32(pnx_sp0 + (-24), (float)((float)(double)(float)0.0));
         xi_stf32(pnx_sp0 + (-20), (float)((float)(double)(float)0.0));
         xi_stf32(pnx_sp0 + (-16), (float)((float)(double)(float)0.0));
-        esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-28));
-        edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-44));
+        esi = (uint32_t)(pnx_sp0_src + (uint32_t)(-28));
+        edi = (uint32_t)(pnx_sp0_src + (uint32_t)(-44));
         xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u);
         xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u);
         xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u);
@@ -101,7 +100,7 @@ double d10;
     ecx = 0x10u;
     ebx = xi_ld32(XI_PTR(unsigned char *, ebx) + (4));
 L_102f35bb: ;
-    esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (0)) + (ebx & 3u) * 0x10u - 0x5cu;
+    esi = (uint32_t)(pnx_sp0_src + (uint32_t)(0)) + (ebx & 3u) * 0x10u - 0x5cu;
     edi = eax;
     xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u);
     xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u);

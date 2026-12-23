@@ -3,8 +3,9 @@
 #include "Sqgx_CheckShadowGroupMember_102a2a70.h"
 #include "sq_debug_printf_102858b0.h"
 
-void Sqgx_CheckShadowGroupMember(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t *out_ecx, uint32_t *out_edx)
+void Sqgx_CheckShadowGroupMember(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -24,7 +25,7 @@ void Sqgx_CheckShadowGroupMember(uint32_t param_1, uint32_t param_2, uint32_t pa
           piVar2 = piVar2 + 4u * (uint32_t)(1);
         } while (((int32_t)(iVar1) < (int32_t)((int32_t)xi_ld32(XI_PTR(unsigned char *, param_3) + (68)))));
       }
-      sq_debug_printf(272356868u, (*out_ecx), (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+      sq_debug_printf(272356868u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       return;
 /* COW_LIFTED END */
 }

@@ -4,15 +4,14 @@
 #include "FDtHist_CurNode_1010d220.h"
 #include "FDtHist_addNode_1010d3e0.h"
 
-uint32_t FDtHist_do_CurNode(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_edx)
+uint32_t FDtHist_do_CurNode(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t edx;
     uint32_t t1;
@@ -49,7 +48,7 @@ uint32_t eax;
 ;
     *out_edx = (in_edx & 0xffffff00u) | 1u;
     t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t2 = (FDtHist_CurNode(XI_CAST(uint32_t *, arg1), &pnx_callee_eax), 0u);
     t3 = (*out_edx);
     if (t2 == 0u)
@@ -62,8 +61,8 @@ uint32_t eax;
         edx = t3;
         t4 = xi_ld32(XI_PTR(unsigned char *, eax) + (4));
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        FDtHist_addNode((unsigned char *)(uintptr_t)(uintptr_t)(self), t4, 0u, 0u, 0u, edx, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx));
+        pnx_esp = pnx_sp0_src - 0x8u;
+        FDtHist_addNode((unsigned char *)(uintptr_t)(uintptr_t)(self), t4, 0u, 0u, 0u, edx, 0u, (pnx_esp - 0xcu), 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx));
         t5 = (*out_edx);
         edx = t5;
     }

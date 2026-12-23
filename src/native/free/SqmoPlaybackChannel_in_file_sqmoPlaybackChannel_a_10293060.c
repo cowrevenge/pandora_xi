@@ -4,12 +4,11 @@
 #include "SqMem_AllocZeroed_10275d60.h"
 #include "sqMemFree_10276110.h"
 
-void SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_a(uint32_t arg1, uint32_t in_edi, uint32_t in_edx, float arg_0x8, uint32_t *out_ecx, uint32_t *out_edx)
+void SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_a(uint32_t arg1, uint32_t in_edi, uint32_t in_edx, uint32_t pnx_sp0_src, float arg_0x8, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 double d4;
     uint32_t eax;
     uint32_t ecx;
@@ -22,8 +21,8 @@ double d4;
     uint32_t t6;
     t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (28)) + 1u;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t2 = (SqMem_AllocZeroed(t1, 4u, 0x103bb254u, 0x46bu, eax, ecx, edi, edx, 0u, &pnx_callee_eax), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t2 = (SqMem_AllocZeroed(t1, 4u, 0x103bb254u, 0x46bu, 0u, 0u, edi, 0u, (pnx_esp - 0x18u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t3 = (*out_edx);
     if ((int32_t)xi_ld32(XI_PTR(unsigned char *, arg1) + (28)) < 0)
     {
@@ -49,11 +48,11 @@ L_1029308a: ;
 L_10293099: ;
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
-    pnx_gcall(0x102930c0u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(edi));
+    pnx_esp = pnx_sp0_src - 0x4u;
+    pnx_gcall_at(pnx_esp, 0x102930c0u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(edi));
     t5 = (*out_ecx);
     t6 = (*out_edx);
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
-    sqMemFree(edi, 0x103bb254u, 0x470u, 0u, eax, ecx, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    pnx_esp = pnx_sp0_src - 0x8u;
+    sqMemFree(edi, 0x103bb254u, 0x470u, 0u, (pnx_esp - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     return;
 }

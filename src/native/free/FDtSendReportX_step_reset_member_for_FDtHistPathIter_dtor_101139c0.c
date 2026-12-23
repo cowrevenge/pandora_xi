@@ -4,11 +4,10 @@
 #include "FDtDataSet_FDtDataSet_reset_member_for_FDtHistPathIter_dtor_1010f560.h"
 #include "FDtSendReportX_step_reset_member_for_FDtHistPathIter_dtor_inner_step_1010f570.h"
 
-uint32_t FDtSendReportX_step_reset_member_for_FDtHistPathIter_dtor(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t machine_ebx, uint32_t arg_0xc, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t FDtSendReportX_step_reset_member_for_FDtHistPathIter_dtor(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t machine_ebx, uint32_t pnx_sp0_src, uint32_t arg_0xc, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[100];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 60;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x1cu;
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
@@ -43,8 +42,8 @@ E_101139c0:
     xi_st32(XI_PTR(unsigned char *, t1) + (4), (uint32_t)(t3));
     t4 = xi_ld32(XI_PTR(unsigned char *, arg1) + (2288));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(t4));
-    xi_st32(pnx_sp0 + (-32), xi_ld32(pnx_sp0 + (-24)));
-    (FDtSendReportX_step_reset_member_for_FDtHistPathIter_dtor_inner_step(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16))), XI_CAST(uint32_t *, t4)), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
+    (FDtSendReportX_step_reset_member_for_FDtHistPathIter_dtor_inner_step(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-16))), XI_CAST(uint32_t *, t4)), 0u);
     eax = t1 + 8u - arg2 + 4u;
     ecx = xi_ld32(pnx_sp0 + (-8));
     ebx = t1 + 8u;
@@ -79,8 +78,8 @@ E_10113a42:
     xi_st8(pnx_sp0 + (-19), (uint8_t)((uint8_t)((uint8_t)ebx - (uint8_t)t6)));
     t7 = xi_ld32(pnx_sp0 + (-20));
     xi_st32(XI_PTR(unsigned char *, t6) + (0), (uint32_t)(t7));
-    xi_st32(pnx_sp0 + (24), xi_ld32(pnx_sp0 + (-24)));
-    (FDtDataSet_FDtDataSet_reset_member_for_FDtHistPathIter_dtor(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-16)))), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
+    (FDtDataSet_FDtDataSet_reset_member_for_FDtHistPathIter_dtor(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)))), 0u);
     *out_ebx = in_ebx;
     return ebx;
     return eax;

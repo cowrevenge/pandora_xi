@@ -3,11 +3,10 @@
 #include "FsConfig_do_pol_viewer_api_slot_310_a_10196390.h"
 #include "pol_viewer_api_slot_310_103100b2.h"
 
-uint32_t FsConfig_do_pol_viewer_api_slot_310_a(uint32_t pnx_entry, unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t in_sf, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t FsConfig_do_pol_viewer_api_slot_310_a(uint32_t pnx_entry, unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t in_sf, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[76];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 36;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -48,7 +47,7 @@ E_1019639a:
     t1 = xi_ld32(self + (8));
     *out_eax = t1;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t2 = (pol_viewer_api_slot_310(XI_CAST(unsigned char *, t1), edx), 0u);
     t3 = (*out_edx);
     if ((int32_t)t2 <= 0)
@@ -65,8 +64,8 @@ E_101963aa:
 E_101963b4:
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t4 = pnx_gcall(0x103100a7u, 0x0u, 0u, 0u, 0u, 6u, 0xfffffffeu, 0xfffffffeu, 0xfffffffeu, 0xfffffffeu, (uint32_t)(uintptr_t)(eax), 0xfffffffeu);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
+    t4 = pnx_gcall_at(pnx_esp, 0x103100a7u, 0x0u, 0u, 0u, 0u, 6u, 0xfffffffeu, 0xfffffffeu, 0xfffffffeu, 0xfffffffeu, (uint32_t)(uintptr_t)(eax), 0xfffffffeu);
     t5 = (*out_edx);
     t6 = xi_ld32(self + (16));
     xi_st32(self + (8), (uint32_t)(t4));
@@ -93,8 +92,8 @@ E_101963d9:
 E_101963ed:
         *out_eax = eax;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t10 = pnx_gcall(0x10196470u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(eax));
+    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
+        t10 = pnx_gcall_at(pnx_esp, 0x10196470u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(eax));
         t11 = (*out_edx);
         if ((int32_t)t10 < 0)
         {

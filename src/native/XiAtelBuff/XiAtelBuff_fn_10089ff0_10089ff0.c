@@ -3,11 +3,10 @@
 #include "XiAtelBuff_fn_10089ff0_10089ff0.h"
 #include "XiAtelBuff_fn_1008a080_1008a080.h"
 
-void XiAtelBuff_fn_10089ff0(uint32_t pnx_entry, struct XiAtelBuff *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void XiAtelBuff_fn_10089ff0(uint32_t pnx_entry, struct XiAtelBuff *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[76];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 36;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
 uint32_t eax;
     uint32_t ecx;
     uint32_t t1;
@@ -42,16 +41,16 @@ E_1008a001:
             eax = t1;
 E_1008a01f:
             *out_edx = in_edx;
-            xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-            t2 = (XiAtelBuff_fn_1008a080(XI_PTRP(struct XiAtelBuff *, self), 2u), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
+            t2 = (XiAtelBuff_fn_1008a080(XI_PTRP(struct XiAtelBuff *, self), 2u, (pnx_esp - 0x8u)), 0u);
             t3 = (*out_edx);
             *out_edx = t3;
-            t4 = (XiAtelBuff_fn_1008a080(XI_PTRP(struct XiAtelBuff *, self), 5u), 0u);
+            t4 = (XiAtelBuff_fn_1008a080(XI_PTRP(struct XiAtelBuff *, self), 5u, (pnx_esp - 0x8u)), 0u);
             t5 = (*out_edx);
             *out_edx = t5;
-            t6 = (XiAtelBuff_fn_1008a080(XI_PTRP(struct XiAtelBuff *, self), 8u), 0u);
+            t6 = (XiAtelBuff_fn_1008a080(XI_PTRP(struct XiAtelBuff *, self), 8u, (pnx_esp - 0x8u)), 0u);
             t7 = (*out_edx);
-            (XiAtelBuff_fn_1008a080(XI_PTRP(struct XiAtelBuff *, self), 0xbu), 0u);
+            (XiAtelBuff_fn_1008a080(XI_PTRP(struct XiAtelBuff *, self), 0xbu, (pnx_esp - 0x8u)), 0u);
             t8 = (*out_ecx);
             t9 = (self->field_0x13c) & 0xfffc0fffu;
             self->field_0x13c = (uint32_t)(t9);

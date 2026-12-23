@@ -2,11 +2,10 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "fs_free_owned_pointer_thunk_on_static_object_j_10152a60.h"
 
-uint32_t fs_free_owned_pointer_thunk_on_static_object_j(uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t in_eax, uint32_t *out_edx)
+uint32_t fs_free_owned_pointer_thunk_on_static_object_j(uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 const uint32_t target = 0x10257860u;
     const uint32_t ecx_val = 0x10578698u;
 
@@ -30,13 +29,13 @@ const uint32_t target = 0x10257860u;
        The decompiler says `void __fastcall thunk_FUN_10257870(int *param_1)`. 
        This implies param_1 is in ecx.
        
-       So we call pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx_val), (uint32_t)(uintptr_t)(<edx>)). 
+       So we call pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx_val), (uint32_t)(uintptr_t)(<edx>)). 
        What should edx be? The original code doesn't set edx before the jmp. 
        It preserves whatever was in edx on entry to this function.
        So we pass (*out_edx) as the second register argument.
     */
     
-    uint32_t result = pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx_val), (uint32_t)(uintptr_t)((*out_edx)));
+    uint32_t result = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx_val), (uint32_t)(uintptr_t)((*out_edx)));
     
     /* The callee returns via ret N. Since it's a tail call from here, 
        and we are simulating the jump, the stack cleanup is handled by the callee's ret.
@@ -52,7 +51,7 @@ const uint32_t target = 0x10257860u;
        If the target is a standard __fastcall function that takes only ecx/edx args, 
        it will likely `ret 0`.
        
-       We need to ensure (uint32_t)(uintptr_t)(pnx_sp0 + (0)) is correct after the call. 
+       We need to ensure (uint32_t)(pnx_sp0_src + (uint32_t)(0)) is correct after the call. 
        The original tail call means the callee's ret returns directly to our caller.
        So if the callee does `ret 0`, esp is unchanged relative to entry (minus return addr).
        

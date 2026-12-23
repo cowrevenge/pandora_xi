@@ -3,8 +3,9 @@
 #include "send_0x0FA_myroom_layout_100f0c80.h"
 #include "gcZoneSendQueSearch_100fc3c0.h"
 
-void send_0x0FA_myroom_layout(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void send_0x0FA_myroom_layout(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -23,7 +24,7 @@ void send_0x0FA_myroom_layout(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *ou
       xi_st8(XI_PTR(unsigned char *, iVar1) + (10), (uint8_t)(0));
       xi_st8(XI_PTR(unsigned char *, iVar1) + (11), (uint8_t)(0));
       xi_st8(XI_PTR(unsigned char *, iVar1) + (12), (uint8_t)(0));
-      pnx_gcall(0x100fc4d0u, 0x7u, (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 3u, (uint32_t)(uintptr_t)(iVar1), 0x10u, 0u);
+      pnx_gcall_at(pnx_esp, 0x100fc4d0u, 0x7u, (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 3u, (uint32_t)(uintptr_t)(iVar1), 0x10u, 0u);
       *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;
 /* COW_LIFTED END */
 }

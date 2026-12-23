@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t CTkInputCtrl_fn_101576f0();
+uint32_t CTkInputCtrl_fn_101576f0(uint32_t pnx_sp0_src);

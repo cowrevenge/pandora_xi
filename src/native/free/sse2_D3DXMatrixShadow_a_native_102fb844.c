@@ -3,15 +3,13 @@
 #include "sse2_D3DXMatrixShadow_a_native_102fb844.h"
 #include "pnx_simd.h"
 
-uint32_t sse2_D3DXMatrixShadow_a_native(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t eax, uint32_t edx, uint32_t *out_ebx, uint32_t *out_edx)
+uint32_t sse2_D3DXMatrixShadow_a_native(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t eax, uint32_t edx, uint32_t pnx_sp0_src, uint32_t *out_ebx, uint32_t *out_edx)
 {
     uint64_t pnx_mm[8];
     PnxXmm pnx_xmm[8];
     memset(pnx_mm, 0, sizeof pnx_mm);
     memset(pnx_xmm, 0, sizeof pnx_xmm);
-    unsigned char pnx_frame[76];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 36;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 ;
     switch (pnx_entry)
     {

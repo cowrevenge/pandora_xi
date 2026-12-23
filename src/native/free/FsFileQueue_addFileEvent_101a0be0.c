@@ -4,13 +4,11 @@
 #include "Event_Wait_101b9550.h"
 #include "TextInputFiles_ReleaseSemaphoreAt4_101b9530.h"
 
-uint32_t FsFileQueue_addFileEvent(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t FsFileQueue_addFileEvent(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
@@ -34,9 +32,9 @@ uint32_t eax;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    Event_Wait(XI_CAST(unsigned char *, xi_ld32(self + (28))), 0xffffffffu, &pnx_callee_eax, &pnx_callee_edx);
-    t1 = machine_edx;
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    Event_Wait(XI_CAST(unsigned char *, xi_ld32(self + (28))), 0xffffffffu, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t1 = (*out_edx);
     if ((int32_t)(xi_ld32(self + (12)) + 1u) >= (int32_t)xi_ld32(self + (8)))
     {
         edx = t1;
@@ -88,15 +86,15 @@ L_101a0c1f: ;
     t15 = xi_ld32(self + (12)) + 1u;
     t16 = xi_ld32(self + (28));
     xi_st32(self + (12), (uint32_t)(t15));
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+    pnx_esp = pnx_sp0_src - 0x4u;
     TextInputFiles_ReleaseSemaphoreAt4(XI_CAST(unsigned char *, t16), eax);
-    t17 = machine_edx;
+    t17 = (*out_edx);
     *out_edx = t17;
     return 1u;
 L_101a0cae: ;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+    pnx_esp = pnx_sp0_src - 0x4u;
     t18 = TextInputFiles_ReleaseSemaphoreAt4(XI_CAST(unsigned char *, xi_ld32(self + (28))), eax);
-    t19 = machine_edx;
+    t19 = (*out_edx);
     *out_edx = t19;
     return 0xffffffffu;
     return eax;

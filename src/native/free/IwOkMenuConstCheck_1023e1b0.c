@@ -4,15 +4,14 @@
 #include "CTkMenuMng_GetResourceMenu_1015e030.h"
 #include "SjisFontTextSizeGetStrHSpace_1011d460.h"
 
-uint32_t IwOkMenuConstCheck(uint32_t arg1, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t IwOkMenuConstCheck(uint32_t arg1, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[104];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 64;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x20u;
 uint32_t eax;
     uint32_t edx;
     uint32_t t1;
@@ -24,17 +23,17 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-20), (uint32_t)(in_edi));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(0x10350334u));
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (-36), xi_ld32(pnx_sp0 + (-20)));
-    t1 = CTkMenuMng_GetResourceMenu(XI_CAST(unsigned char *, 0x10621838u), 0x10350334u, eax, 0u, 0x10621838u, 0u, edx, 0u, edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x24u);
+    t1 = CTkMenuMng_GetResourceMenu(XI_CAST(unsigned char *, 0x10621838u), 0x10350334u, 0u, in_edi, edx, in_esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t2 = (*out_edx);
     xi_st32(pnx_sp0 + (-24), (uint32_t)(0u));
-    xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-12))));
+    xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-12))));
     xi_st32(pnx_sp0 + (-32), (uint32_t)(arg1));
     t3 = xi_ld32(XI_PTR(unsigned char *, t1) + (16));
     xi_st32(pnx_sp0 + (-8), (uint32_t)(t3));
     t4 = xi_ld32(XI_PTR(unsigned char *, t1) + (20));
     xi_st32(pnx_sp0 + (-4), (uint32_t)(t4));
-    SjisFontTextSizeGetStrHSpace(arg1, (uint32_t)(uintptr_t)(pnx_sp0 + (-12)), 0u, (uint32_t)(uintptr_t)(pnx_sp0 + (-12)), 0u, 0u, 0u, (*out_edx), 0u, (uint32_t)(uintptr_t)(pnx_sp0 + (-12)), &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx));
+    SjisFontTextSizeGetStrHSpace(arg1, (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), 0u, 0u, in_edi, (*out_edx), in_esi, (pnx_esp - 0x10u), (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx));
     if ((int32_t)((uint32_t)(int16_t)t4 - (uint32_t)(int16_t)t3) < (int16_t)xi_ld16(pnx_sp0 + (-12)))
     {
         eax = (uint32_t)(int16_t)t4 - (uint32_t)(int16_t)t3;

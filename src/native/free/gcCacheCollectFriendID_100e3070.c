@@ -10,12 +10,11 @@
 #include "gcFriendRealCheck_100e76a0.h"
 #include "gcFriendValidCheck_100e75f0.h"
 
-uint32_t gcCacheCollectFriendID(uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t gcCacheCollectFriendID(uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
@@ -59,8 +58,8 @@ uint32_t eax;
         *out_eax = t1;
         *out_ecx = ecx;
         *out_edx = in_edx;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-        t2 = (NetCellFont_GetRecordWordFwd(t1, eax, ecx, edx), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+        t2 = (NetCellFont_GetRecordWordFwd(t1, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t3 = (*out_ecx);
         t4 = (*out_edx);
         eax = t2;
@@ -79,7 +78,7 @@ L_100e30a3: ;
     if ((int16_t)ebx >= 300) goto L_100e3128;
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+    pnx_esp = pnx_sp0_src - 0x10u;
     t5 = gcFriendGet(ebx);
     t6 = (*out_ecx);
     t7 = (*out_edx);
@@ -96,7 +95,7 @@ L_100e30a3: ;
         esi = t5;
         *out_ecx = ecx;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+        pnx_esp = pnx_sp0_src - 0x10u;
         t8 = gcFriendValidCheck(esi);
         t9 = (*out_ecx);
         t10 = (*out_edx);
@@ -112,7 +111,7 @@ L_100e30a3: ;
             edx = t10;
             *out_ecx = ecx;
             *out_edx = edx;
-            xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+            pnx_esp = pnx_sp0_src - 0x10u;
             t11 = (gcFriendRealCheck(XI_CAST(uint32_t *, esi), &pnx_callee_eax), 0u);
             t12 = (*out_ecx);
             t13 = (*out_edx);
@@ -128,7 +127,7 @@ L_100e30a3: ;
                 edx = t13;
                 *out_ecx = ecx;
                 *out_edx = edx;
-                xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+                pnx_esp = pnx_sp0_src - 0x10u;
                 t14 = (gcFriendActiveCheck(XI_CAST(uint32_t *, esi), &pnx_callee_eax), 0u);
                 t15 = (*out_ecx);
                 t16 = (*out_edx);
@@ -144,7 +143,7 @@ L_100e30a3: ;
                     edx = t16;
                     *out_ecx = ecx;
                     *out_edx = edx;
-                    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+                    pnx_esp = pnx_sp0_src - 0x10u;
                     t17 = (gcFriendActiveCharContentsCheckFfxi(esi, &pnx_callee_eax), 0u);
                     t18 = (*out_ecx);
                     t19 = (*out_edx);
@@ -159,7 +158,7 @@ L_100e30a3: ;
                         ecx = t18;
                         edx = t19;
                         *out_edx = edx;
-                        xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+                        pnx_esp = pnx_sp0_src - 0x10u;
                         t20 = (gcFriendFfxiWorldNoGet(esi, &pnx_callee_eax), 0u);
                         t21 = (*out_edx);
                         if ((uint16_t)t20 != loc_4)
@@ -172,7 +171,7 @@ L_100e30a3: ;
                         {
                             ecx = loc_4;
                             edx = t21;
-                            xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+                            pnx_esp = pnx_sp0_src - 0x10u;
                             t22 = (YkWndFriendMain_fn_100e78d0(esi, &pnx_callee_eax), 0u);
                             xi_st32(XI_PTR(unsigned char *, arg2 + (uint16_t)edi * 4u), (uint32_t)(t22));
                             eax = t22;

@@ -5,6 +5,7 @@
 
 uint32_t sqhiNode_logic_small(uint32_t param, uint32_t edx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ecx = 0u;
 if (param == 0u)
     {
         /* Original: eax = 0, edx unchanged. */
@@ -19,7 +20,7 @@ if (param == 0u)
      * The helper call returns the callee's eax and leaves callee-written registers
      * (including edx) in g.
      */
-    const uint32_t eax = (SqMatrixConnect_SetIdentity(arg, eax, 0u, 0u), 0u);
+    const uint32_t eax = (SqMatrixConnect_SetIdentity(arg, eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
 
     /* Preserve the callee's edx for the judge. */
     *out_edx = (*out_edx);

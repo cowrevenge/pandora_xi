@@ -3,11 +3,10 @@
 #include "XiAtelBuff_empty_a_wrapper_1008a890.h"
 #include "XiAtelBuff_empty_a_1008a8d0.h"
 
-void XiAtelBuff_empty_a_wrapper(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax)
+void XiAtelBuff_empty_a_wrapper(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t edx;
     uint32_t t1;
@@ -42,7 +41,7 @@ L_1008a8ad: ;
             edx = (edx & 0xffffff00u) | (t1 ^ 0x80u);
 L_1008a8bb: ;
             *out_eax = eax;
-            xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             t2 = (XiAtelBuff_empty_a(), 0u);
             xi_st8(XI_PTR(unsigned char *, arg1) + (3), (uint8_t)(0u));
             eax = t2;

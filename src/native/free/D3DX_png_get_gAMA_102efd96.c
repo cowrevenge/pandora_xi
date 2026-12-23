@@ -12,7 +12,7 @@ void D3DX_png_get_gAMA(uint32_t param_1, uint32_t param_2, uint32_t param_3, uin
          (param_3 == (uint32_t)0x0)) {
         *out_eax = (uint32_t)(0); return;
       }
-      xi_stf64(XI_PTR(unsigned char *, param_3) + (0), (uint64_t)((double)xi_ldf32(XI_PTR(unsigned char *, param_2) + (40))));
+      xi_stf64(XI_PTR(unsigned char *, param_3) + (0), (double)((double)xi_ldf32(XI_PTR(unsigned char *, param_2) + (40))));
       *out_eax = (uint32_t)(1); return;
 /* COW_LIFTED END */
 }

@@ -3,11 +3,10 @@
 #include "KaMenuAbilitySel_OnKeyDown_inner_step_10224320.h"
 #include "KaMenuAbilitySel_OnKeyDown_inner_step_inner_step_102240b0.h"
 
-void KaMenuAbilitySel_OnKeyDown_inner_step(unsigned char *self, uint32_t in_df)
+void KaMenuAbilitySel_OnKeyDown_inner_step(unsigned char *self, uint32_t in_df, uint32_t pnx_sp0_src)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t cf;
     uint32_t eax;
     uint32_t ebx;
@@ -82,7 +81,7 @@ L_10224392: ;
             xi_st16(XI_PTR(unsigned char *, ebx + edx * 2u + 0x160u), (uint16_t)((uint16_t)loc_4));
             t2 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10667150u))) + (5984));
             t3 = xi_ld32(self + (100));
-            xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             (KaMenuAbilitySel_OnKeyDown_inner_step_inner_step((uint32_t *)(uintptr_t)(uintptr_t)(self), t3, t2), 0u);
         }
     }

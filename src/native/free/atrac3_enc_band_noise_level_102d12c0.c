@@ -3,12 +3,11 @@
 #include "atrac3_enc_band_noise_level_102d12c0.h"
 #include "atrac3_enc_sum_doubled_102d0e70.h"
 
-void atrac3_enc_band_noise_level(uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+void atrac3_enc_band_noise_level(uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[100];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 60;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x1cu;
 double d10;
     double d11;
     double d12;
@@ -38,7 +37,7 @@ double d10;
     t1 = arg_0x4;
     xi_st32(pnx_sp0 + (-24), (uint32_t)(t1));
     d2 = (double)(XI_GLOBAL(float, 0x10344dc4u));
-    xi_st32(pnx_sp0 + (-32), xi_ld32(pnx_sp0 + (-20)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x20u);
     t3 = (atrac3_enc_sum_doubled(XI_CAST(uint32_t *, t1), &pnx_callee_eax), 0u);
     xi_st32(pnx_sp0 + (-4), (uint32_t)(t3));
     t4 = t1 + arg_0x10 * 4u;

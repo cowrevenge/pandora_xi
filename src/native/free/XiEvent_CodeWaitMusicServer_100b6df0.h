@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void XiEvent_CodeWaitMusicServer(unsigned char *self);
+void XiEvent_CodeWaitMusicServer(unsigned char *self, uint32_t pnx_sp0_src);

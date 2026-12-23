@@ -5,8 +5,9 @@
 #include "Mdl_ReleaseEntries_1026f1d0.h"
 #include "StChannel_ClearFlags_10251180.h"
 
-void StAvatar_Reset(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void StAvatar_Reset(uint32_t param_1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -16,8 +17,8 @@ void StAvatar_Reset(uint32_t param_1, uint32_t in_eax, uint32_t in_ecx, uint32_t
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
     int iVar2;
-    Mdl_FreeAllSlots(XI_CAST(unsigned char *, in_ecx), 0u, 0u, 0u, 0u, in_edx, 0u, in_edx, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx);
-      Mdl_ReleaseEntries(in_ecx, 0u, in_edx, 0u, &pnx_callee_ecx, &pnx_callee_edx);
+    Mdl_FreeAllSlots(XI_CAST(unsigned char *, (*out_ecx)), 0u, 0u, 0u, (*out_edx), 0u, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx);
+      Mdl_ReleaseEntries(0u, 0u, (pnx_esp - 0x4u), &pnx_callee_ecx, &pnx_callee_edx);
       iVar1 = 4;
       xi_st32(XI_PTR(unsigned char *, param_1) + (176), (uint32_t)(0xffffffff));
       xi_st32(XI_PTR(unsigned char *, param_1) + (212), (uint32_t)(0xffffffff));

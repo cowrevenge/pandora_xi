@@ -4,7 +4,7 @@
 #include "SqshCurves_in_file_sqshCurves_step_sqinShape_Blend4Bone_102adea0.h"
 #include "sq_debug_printf_102858b0.h"
 
-uint32_t SqshCurves_in_file_sqshCurves(uint32_t *arg0, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax)
+uint32_t SqshCurves_in_file_sqshCurves(uint32_t *arg0, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t pnx_sp0_src)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -16,70 +16,69 @@ uint32_t SqshCurves_in_file_sqshCurves(uint32_t *arg0, uint32_t arg1, uint32_t a
     unsigned pnx_callee_top = 0u;
     uint32_t obj = 0u;
     uint32_t table = 0u;
-    unsigned char pnx_frame[88];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 48;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x10u;
 const unsigned char *prologue_esp = pnx_sp0 + (-16);
     obj = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(arg0) + 52u))));
     if (obj == 0u)
     {
-        xi_st32(pnx_sp0 + (0), (uint32_t)(uintptr_t)(prologue_esp));
-        sq_debug_printf(0x103b379cu, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+        sq_debug_printf(0x103b379cu, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
 
-        xi_st32(pnx_sp0 + (16), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(prologue_esp) - 12u));
-        sq_debug_printf(0x103beaa4u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        pnx_esp = pnx_sp0_src - 0x10u;
+        sq_debug_printf(0x103beaa4u, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
 
-        xi_st32(pnx_sp0 + (28), (uint32_t)(uintptr_t)(prologue_esp));
+        pnx_esp = pnx_sp0_src - 0x1cu;
         return in_eax;
     }
 
     const uint32_t vtx = xi_ld32(XI_PTR(unsigned char *, obj) + (20));
     if (vtx == 0u)
     {
-        xi_st32(pnx_sp0 + (16), (uint32_t)(uintptr_t)(prologue_esp));
-        sq_debug_printf(0x103b379cu, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        pnx_esp = pnx_sp0_src - 0x10u;
+        sq_debug_printf(0x103b379cu, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
 
-        xi_st32(pnx_sp0 + (16), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(prologue_esp) - 12u));
-        sq_debug_printf(0x103beaa4u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        pnx_esp = pnx_sp0_src - 0x10u;
+        sq_debug_printf(0x103beaa4u, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
 
-        xi_st32(pnx_sp0 + (28), (uint32_t)(uintptr_t)(prologue_esp));
+        pnx_esp = pnx_sp0_src - 0x1cu;
         return in_eax;
     }
 
     if ((int32_t)arg1 < 0 || (int32_t)arg1 >= (int32_t)(*(uint32_t *)((char *)(arg0) + 68u)))
     {
-        xi_st32(pnx_sp0 + (16), (uint32_t)(uintptr_t)(prologue_esp));
-        sq_debug_printf(0x103b379cu, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        pnx_esp = pnx_sp0_src - 0x10u;
+        sq_debug_printf(0x103b379cu, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
 
-        xi_st32(pnx_sp0 + (16), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(prologue_esp) - 12u));
-        sq_debug_printf(0x103bf140u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        pnx_esp = pnx_sp0_src - 0x10u;
+        sq_debug_printf(0x103bf140u, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
 
-        xi_st32(pnx_sp0 + (28), (uint32_t)(uintptr_t)(prologue_esp));
+        pnx_esp = pnx_sp0_src - 0x1cu;
         return in_eax;
     }
 
     if (arg3 == 0u)
     {
-        xi_st32(pnx_sp0 + (16), (uint32_t)(uintptr_t)(prologue_esp));
-        sq_debug_printf(0x103b379cu, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        pnx_esp = pnx_sp0_src - 0x10u;
+        sq_debug_printf(0x103b379cu, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
 
-        xi_st32(pnx_sp0 + (16), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(prologue_esp) - 12u));
-        sq_debug_printf(0x103bf1b4u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        pnx_esp = pnx_sp0_src - 0x10u;
+        sq_debug_printf(0x103bf1b4u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
 
-        xi_st32(pnx_sp0 + (28), (uint32_t)(uintptr_t)(prologue_esp));
+        pnx_esp = pnx_sp0_src - 0x1cu;
         return in_eax;
     }
 
     const uint32_t ctrl = xi_ld32(XI_PTR(unsigned char *, obj) + (84));
     if (ctrl == 0u)
     {
-        xi_st32(pnx_sp0 + (16), (uint32_t)(uintptr_t)(prologue_esp));
-        sq_debug_printf(0x103b379cu, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        pnx_esp = pnx_sp0_src - 0x10u;
+        sq_debug_printf(0x103b379cu, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
 
-        xi_st32(pnx_sp0 + (16), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(prologue_esp) - 12u));
-        sq_debug_printf(0x103bf050u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        pnx_esp = pnx_sp0_src - 0x10u;
+        sq_debug_printf(0x103bf050u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
 
-        xi_st32(pnx_sp0 + (28), (uint32_t)(uintptr_t)(prologue_esp));
+        pnx_esp = pnx_sp0_src - 0x1cu;
         return in_eax;
     }
 
@@ -88,13 +87,13 @@ const unsigned char *prologue_esp = pnx_sp0 + (-16);
 
     if ((int32_t)count < 4)
     {
-        xi_st32(pnx_sp0 + (16), (uint32_t)(uintptr_t)(prologue_esp));
-        sq_debug_printf(0x103b379cu, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        pnx_esp = pnx_sp0_src - 0x10u;
+        sq_debug_printf(0x103b379cu, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
 
-        xi_st32(pnx_sp0 + (16), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(prologue_esp) - 12u));
-        sq_debug_printf(0x103bf188u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        pnx_esp = pnx_sp0_src - 0x10u;
+        sq_debug_printf(0x103bf188u, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
 
-        xi_st32(pnx_sp0 + (28), (uint32_t)(uintptr_t)(prologue_esp));
+        pnx_esp = pnx_sp0_src - 0x1cu;
         return in_eax;
     }
 
@@ -114,10 +113,10 @@ const unsigned char *prologue_esp = pnx_sp0 + (-16);
     const uint32_t storage = ctrl + sum * 12u;
     const uint32_t idx2 = arg2 + 2u;
 
-    xi_st32(pnx_sp0 + (16), (uint32_t)(uintptr_t)(prologue_esp));
-    (SqshCurves_in_file_sqshCurves_step_sqinShape_Blend4Bone(storage, count, idx2, arg3, storage, count, idx2, arg3, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    pnx_esp = pnx_sp0_src - 0x10u;
+    (SqshCurves_in_file_sqshCurves_step_sqinShape_Blend4Bone(storage, count, idx2, arg3, (pnx_esp - 0x14u), storage, count, idx2, arg3, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
 
-    xi_st32(pnx_sp0 + (16), (uint32_t)(uintptr_t)(prologue_esp));
+    pnx_esp = pnx_sp0_src - 0x10u;
     return in_eax;
     return 0u;
 }

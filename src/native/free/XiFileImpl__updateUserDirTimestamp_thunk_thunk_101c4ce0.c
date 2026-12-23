@@ -3,11 +3,12 @@
 #include "XiFileImpl__updateUserDirTimestamp_thunk_thunk_101c4ce0.h"
 #include "TextInputFiles_WriteTimestamp_101c4170.h"
 
-void XiFileImpl__updateUserDirTimestamp_thunk_thunk(unsigned char *self, uint32_t in_eax, uint32_t in_edx)
+void XiFileImpl__updateUserDirTimestamp_thunk_thunk(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
-TextInputFiles_WriteTimestamp(XI_CAST(unsigned char *, in_edx), (uint32_t)(uintptr_t)(xi_ld32(self + (4))), 0u, 0u, 0u, (uint32_t)(uintptr_t)(xi_ld32(self + (4))), 0u, in_edx, 0u, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx); return;
+TextInputFiles_WriteTimestamp(XI_CAST(unsigned char *, in_edx), (uint32_t)(uintptr_t)(xi_ld32(self + (4))), 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, pnx_esp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx); return;
     return;
 }

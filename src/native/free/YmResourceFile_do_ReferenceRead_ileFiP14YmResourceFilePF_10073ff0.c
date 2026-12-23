@@ -9,14 +9,13 @@
 #include "YmTask_fn_100748f0_100748f0.h"
 #include "YmTask_fn_10074f30_10074f30.h"
 
-uint32_t YmResourceFile_do_ReferenceRead_ileFiP14YmResourceFilePF(uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_esi, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t YmResourceFile_do_ReferenceRead_ileFiP14YmResourceFilePF(uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[92];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 52;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x14u;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -47,8 +46,8 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-16), (uint32_t)(arg2));
     xi_st32(pnx_sp0 + (-20), (uint32_t)(arg1));
     *out_edx = arg3;
-    xi_st32(pnx_sp0 + (-24), xi_ld32(pnx_sp0 + (-4)));
-    (YmResourceFile_ReferenceRead_ileFiP14YmResourceFilePF(arg1, arg2, arg3, arg5, 0u, esi, &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x18u);
+    (YmResourceFile_ReferenceRead_ileFiP14YmResourceFilePF(arg1, arg2, arg3, arg5, 0u, esi, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t1 = (*out_edx);
     *out_edx = t1;
     return arg1;
@@ -56,10 +55,10 @@ L_10074019: ;
     xi_st32(pnx_sp0 + (-8), (uint32_t)(arg4));
     xi_st32(pnx_sp0 + (-12), (uint32_t)(arg3));
     xi_st32(pnx_sp0 + (-16), (uint32_t)(arg2));
-    xi_st32(pnx_sp0 + (-20), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (12))));
-    *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (12));
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t2 = YmResourceFile_SubTexture((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (12)), arg2, arg3, arg4);
+    xi_st32(pnx_sp0 + (-20), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(12))));
+    *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(12));
+    pnx_esp = pnx_sp0_src - 0x4u;
+    t2 = YmResourceFile_SubTexture((uint32_t)(pnx_sp0_src + (uint32_t)(12)), arg2, arg3, arg4, (pnx_esp - 0x14u));
     t3 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, t2) + (0)) != 0u)
     {
@@ -73,7 +72,7 @@ L_10074019: ;
     xi_st32(pnx_sp0 + (-16), (uint32_t)(arg5));
     *out_edx = edx;
     t4 = (XI_GLOBAL(uint32_t, 0x1047d140u));
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-8)));
+    pnx_esp = pnx_sp0_src - 0x4u;
     t5 = YmTask_fn_10074f30(XI_CAST(struct YmTask *, t4), arg5, 0x4d727400u, edx, (uint32_t *)(uintptr_t)(out_edx));
     t6 = (*out_ecx);
     t7 = (*out_edx);
@@ -90,10 +89,10 @@ L_10074019: ;
         xi_st32(pnx_sp0 + (-16), (uint32_t)(4u));
         xi_st32(pnx_sp0 + (-20), (uint32_t)(0x49u));
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-        t8 = pnx_gcall(0x10028fd0u, 0x0u, 0u, 0u, 0u, 2u, 0x49u, 4u);
+        pnx_esp = pnx_sp0_src - 0x8u;
+        t8 = pnx_gcall_at(pnx_esp, 0x10028fd0u, 0x0u, 0u, 0u, 0u, 2u, 0x49u, 4u);
         t9 = (*out_edx);
-        xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
+        pnx_esp = pnx_sp0_src - 0xcu;
         t10 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t8), t9, (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t11 = (*out_edx);
         XI_GLOBAL(uint8_t, 0x1047d13cu) = (uint8_t)(1u);
@@ -109,8 +108,8 @@ L_10074019: ;
             eax = t10;
             edx = t11;
             esi = t8;
-            xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-            t12 = CMoTask_Constructor(XI_CAST(unsigned char *, esi), eax, edx, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+            pnx_esp = pnx_sp0_src - 0x8u;
+            t12 = CMoTask_Constructor(XI_CAST(unsigned char *, esi), eax, edx, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
             t13 = (*out_edx);
             xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(0x1032c908u));
             xi_st32(XI_PTR(unsigned char *, esi) + (56), (uint32_t)(0u));
@@ -119,13 +118,13 @@ L_10074019: ;
             edx = t13;
         }
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-        (YmSchedulerTask_YmSchedulerTask_call_CMoTaskMng_InsertAfterCursor_on_static_object(esi, eax, edx), 0u);
+        pnx_esp = pnx_sp0_src - 0x8u;
+        (YmSchedulerTask_YmSchedulerTask_call_CMoTaskMng_InsertAfterCursor_on_static_object(esi, eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t14 = (*out_edx);
         xi_st32(pnx_sp0 + (-12), (uint32_t)(arg5));
-        xi_st32(pnx_sp0 + (-16), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (12))));
+        xi_st32(pnx_sp0 + (-16), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(12))));
         *out_edx = t14;
-        (ResourceLoadTask_Start(XI_CAST(unsigned char *, esi), (uint32_t)(uintptr_t)(pnx_sp0 + (12)), arg5, edx, esi, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (ResourceLoadTask_Start(XI_CAST(unsigned char *, esi), (uint32_t)(pnx_sp0_src + (uint32_t)(12)), arg5, edx, esi, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t15 = (*out_edx);
         edx = t15;
     }

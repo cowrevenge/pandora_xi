@@ -4,15 +4,14 @@
 #include "a_acos_1030a000.h"
 #include "pnx_simd.h"
 
-void x3d_D3DXQuaternionToAxisAngle(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t ecx, uint32_t in_eax, uint32_t *out_eax, uint32_t *out_edx)
+void x3d_D3DXQuaternionToAxisAngle(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t ecx, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint64_t pnx_mm[8];
     PnxXmm pnx_xmm[8];
     memset(pnx_mm, 0, sizeof pnx_mm);
     memset(pnx_xmm, 0, sizeof pnx_xmm);
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t edx;
     uint32_t t1;
@@ -71,7 +70,7 @@ uint32_t eax;
             { /* punpckhdq mm0, mm0 */ pnx_mm[0] = mmx_punpckhdq(pnx_mm[0], pnx_mm[0]); }
             *out_eax = eax;
             *out_edx = arg2;
-            xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             t1 = a_acos(eax);
             t2 = (*out_edx);
             { /* pfmul mm0, qword ptr [0x10348488] */ uint32_t A = 0x10348488u; pnx_mm[0] = n3d_pfmul(pnx_mm[0], pnx_ld64(A)); }

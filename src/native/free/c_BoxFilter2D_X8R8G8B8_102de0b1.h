@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t c_BoxFilter2D_X8R8G8B8(uint32_t arg5, uint32_t arg6, uint32_t arg3, uint32_t in_edx, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0x10, uint32_t *out_edx);
+uint32_t c_BoxFilter2D_X8R8G8B8(uint32_t arg5, uint32_t arg6, uint32_t arg3, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0x10, uint32_t *out_edx);

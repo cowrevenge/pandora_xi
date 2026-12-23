@@ -9,12 +9,11 @@
 #include "XiAtelBuff_fn_100956c0_100956c0.h"
 #include "menu_fulllog_fn_101cc4f0_101cc4f0.h"
 
-uint32_t StepControl_14XiControlActorFP5YmPadPf_step_NoneOfIdsInTable(uint32_t in_eax, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t StepControl_14XiControlActorFP5YmPadPf_step_NoneOfIdsInTable(uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -41,7 +40,7 @@ uint32_t eax;
     uint32_t t8;
     uint32_t t9;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t1 = menu_fulllog_fn_101cc4f0();
     t2 = (*out_edx);
     if ((XI_GLOBAL(uint16_t, 0x10485f7au)) == 0u)
@@ -54,7 +53,7 @@ uint32_t eax;
     esi = t1;
     if (esi == 0u) goto L_10096601;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+    pnx_esp = pnx_sp0_src - 0x4u;
     t3 = StepControl_14XiControlActorFP5YmPadPf_step_NoneOfIdsInTable_inner_step(XI_CAST(unsigned char *, esi), eax);
     t4 = (*out_ecx);
     t5 = (*out_edx);
@@ -89,7 +88,7 @@ uint32_t eax;
         goto L_10096601;
     }
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+    pnx_esp = pnx_sp0_src - 0x4u;
     t6 = (Acter_NoneOfIdsInTable(&pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t7 = (*out_ecx);
     t8 = (*out_edx);
@@ -107,7 +106,7 @@ uint32_t eax;
         goto L_10096601;
     }
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+    pnx_esp = pnx_sp0_src - 0x4u;
     t9 = Acter_NoneOfIdsInTable_shared_step(0xeu);
     t10 = (*out_ecx);
     t11 = (*out_edx);
@@ -119,7 +118,7 @@ uint32_t eax;
     ecx = t10;
     edx = t11;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+    pnx_esp = pnx_sp0_src - 0x4u;
     t12 = Acter_NoneOfIdsInTable_shared_step(0x279u);
     t13 = (*out_edx);
     if ((uint8_t)t12 != 0u)
@@ -129,8 +128,8 @@ uint32_t eax;
     }
     edx = t13;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t14 = (XiAtelBuff_fn_100956c0(esi, 0xffu, esi, edx, &pnx_callee_eax), 0u);
+    pnx_esp = pnx_sp0_src - 0x4u;
+    t14 = (XiAtelBuff_fn_100956c0(esi, XI_CAST(uint32_t *, 0xffu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t15 = (*out_edx);
     if ((uint8_t)t14 != 0u)
     {
@@ -142,8 +141,8 @@ uint32_t eax;
     if (xi_ld32(XI_PTR(unsigned char *, esi) + (368)) == 0x2cu) goto L_10096601;
     t16 = xi_ld32(XI_PTR(unsigned char *, esi) + (364));
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t17 = (XiAtelBuff_fn_100956c0(esi, t16, esi, edx, &pnx_callee_eax), 0u);
+    pnx_esp = pnx_sp0_src - 0x4u;
+    t17 = (XiAtelBuff_fn_100956c0(esi, XI_CAST(uint32_t *, t16), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t18 = (*out_edx);
     if ((uint8_t)t17 != 0u)
     {
@@ -157,7 +156,7 @@ uint32_t eax;
     if ((XI_GLOBAL(uint32_t, 0x10578198u)) == 0u) goto L_100965ea;
     ecx = (XI_GLOBAL(uint32_t, 0x10578198u));
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+    pnx_esp = pnx_sp0_src - 0x4u;
     t19 = (CTkDelivery_CTkDelivery_IsOpenDelivery(XI_CAST(uint32_t *, ecx), &pnx_callee_eax), 0u);
     t20 = (*out_edx);
     if ((uint8_t)t19 != 0u)
@@ -170,7 +169,7 @@ uint32_t eax;
 L_100965ea: ;
     if ((XI_GLOBAL(uint32_t, 0x10578450u)) == 0u) goto L_100965fd;
     ecx = (XI_GLOBAL(uint32_t, 0x10578450u));
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+    pnx_esp = pnx_sp0_src - 0x4u;
     t21 = CTkPost_CTkPost_IsOpenPost(XI_CAST(struct CTkPost *, ecx), eax);
     if ((uint8_t)t21 != 0u)
     {

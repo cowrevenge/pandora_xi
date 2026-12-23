@@ -4,13 +4,12 @@
 #include "YmResourceFile_SubRef_100741e0.h"
 #include "YmResource_YmResource_get_root_ref_count_10071f80.h"
 
-uint32_t YmResource_fn_10071060(struct YmResource *self, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_edx)
+uint32_t YmResource_fn_10071060(struct YmResource *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    uint32_t pnx_callee_ecx = 0u;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t edx;
     uint32_t t1;
@@ -20,9 +19,9 @@ uint32_t eax;
     uint32_t t5;
     *out_edx = in_edx;
     t1 = ((uint32_t)(uintptr_t)self->field_0x0);
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t2 = YmResourceFile_SubRef(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047d128u))), t1, &pnx_callee_edx);
-    t3 = machine_edx;
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t2 = YmResourceFile_SubRef(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047d128u))), t1, (uint32_t *)(uintptr_t)(out_edx));
+    t3 = (*out_edx);
     if ((uint8_t)t2 != 0u)
     {
         edx = t3;
@@ -52,9 +51,9 @@ L_10071081: ;
     return eax & 0xffffff00u;
 L_1007108b: ;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-    t4 = (YmResource_YmResource_get_root_ref_count(eax, eax, edx, &pnx_callee_eax), 0u);
-    t5 = machine_edx;
+    pnx_esp = pnx_sp0_src - 0x4u;
+    t4 = (YmResource_YmResource_get_root_ref_count(&pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t5 = (*out_edx);
     *out_edx = t5;
     return (t4 & 0xffffff00u) | t4 == 0u;
     return eax;

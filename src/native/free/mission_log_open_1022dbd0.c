@@ -3,12 +3,11 @@
 #include "mission_log_open_1022dbd0.h"
 #include "mission_log_get_data_10098a90.h"
 
-void mission_log_open(unsigned char *self, uint32_t arg1)
+void mission_log_open(unsigned char *self, uint32_t arg1, uint32_t pnx_sp0_src)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t t1;
     uint32_t t2;
     uint32_t t3;
@@ -38,7 +37,7 @@ L_1022dc05: ;
     xi_st32(self + (112), (uint32_t)(8u));
     return;
 L_1022dc10: ;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t2 = (mission_log_get_data(&pnx_callee_eax), 0u);
     if (t2 < 0x154u) goto L_1022dc27;
     xi_st32(self + (112), (uint32_t)(0xbu));

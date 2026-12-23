@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void bgm_stream_decode_block_shared_step(uint32_t arg4, uint32_t arg3, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0x14, uint32_t arg_0x18);
+void bgm_stream_decode_block_shared_step(uint32_t arg4, uint32_t arg3, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0x14, uint32_t arg_0x18);

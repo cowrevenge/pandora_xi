@@ -3,11 +3,9 @@
 #include "TextInputFiles_SetFieldCallback2_10197a70.h"
 #include "FsKeyboardConfigMenu_ConfigCallback_101978e0.h"
 
-uint32_t TextInputFiles_SetFieldCallback2(uint32_t arg0, uint32_t arg1, unsigned char *self, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t *out_edx)
+uint32_t TextInputFiles_SetFieldCallback2(uint32_t arg0, uint32_t arg1, unsigned char *self, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 /*
      * Original:
      *   eax = [esp+8]   -> arg1
@@ -15,8 +13,8 @@ uint32_t TextInputFiles_SetFieldCallback2(uint32_t arg0, uint32_t arg1, unsigned
      *   push eax        -> second argument to callee
      *   push ecx        -> first argument to callee
      *   ecx = [esp+0x14] after the two pushes:
-     *       esp = (uint32_t)(uintptr_t)(pnx_sp0 + (-8))
-     *       [esp + 0x14] = [(uint32_t)(uintptr_t)(pnx_sp0 + (12))]
+     *       esp = (uint32_t)(pnx_sp0_src + (uint32_t)(-8))
+     *       [esp + 0x14] = [(uint32_t)(pnx_sp0_src + (uint32_t)(12))]
      *   call 0x101978e0
      *
      * The callee is thiscall and pops two stack words.  The last pushed value is

@@ -3,12 +3,11 @@
 #include "Chn_GetSubIndex_wrapper_1026f8d0.h"
 #include "Chn_GetSubIndex_1027df90.h"
 
-void Chn_GetSubIndex_wrapper(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t *out_ecx, uint32_t *out_edx)
+void Chn_GetSubIndex_wrapper(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t edx;
     uint32_t t1;
@@ -33,7 +32,7 @@ uint32_t eax;
     {
         t2 = arg1 * 0xc0u + (XI_GLOBAL(uint32_t, 0x1099aedcu));
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         t3 = (Chn_GetSubIndex(XI_CAST(uint32_t *, t2), &pnx_callee_eax), 0u);
         t4 = (*out_edx);
         xi_st32(XI_PTR(unsigned char *, arg3) + (0), (uint32_t)(t3));

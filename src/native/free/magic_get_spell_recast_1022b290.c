@@ -5,12 +5,11 @@
 #include "NetCellFont_FindTimerKind10_100fcd70.h"
 #include "XiEvent_CodeDeliveryBox_touch_globals_helper_10014d60.h"
 
-void magic_get_spell_recast(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_ecx, uint32_t *out_edx)
+void magic_get_spell_recast(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -29,10 +28,10 @@ L_1022b296: ;
     {
         *out_ecx = ecx;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         t1 = (XiEvent_CodeDeliveryBox_touch_globals_helper(&pnx_callee_eax), 0u);
-        t2 = in_ecx;
-        t3 = machine_edx;
+        t2 = (*out_ecx);
+        t3 = (*out_edx);
         xi_st16(XI_PTR(unsigned char *, esi) + (0), (uint16_t)((uint16_t)(xi_ld16(XI_PTR(unsigned char *, esi) + (0)) - (uint16_t)t1)));
         if ((int16_t)xi_ld16(XI_PTR(unsigned char *, esi) + (0)) >= 0)
         {
@@ -51,17 +50,17 @@ L_1022b296: ;
         esi = esi + 2u;
         goto L_1022b296;
     }
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+    pnx_esp = pnx_sp0_src - 0x4u;
     t4 = (NetCellFont_FindTimerKind10(&pnx_callee_eax), 0u);
-    t5 = in_ecx;
-    t6 = machine_edx;
+    t5 = (*out_ecx);
+    t6 = (*out_edx);
     if (t4 == 0u) goto L_1022b2df;
     eax = t4;
     ecx = t5;
     edx = t6;
     esi = t4;
     if ((XI_GLOBAL(uint32_t, 0x10667a88u)) == esi) goto L_1022b2e9;
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+    pnx_esp = pnx_sp0_src - 0x4u;
     (KaMenuMagicCancelCallBack(0x3cu), 0u);
     XI_GLOBAL(uint32_t, 0x10667a88u) = (uint32_t)(esi);
 ;

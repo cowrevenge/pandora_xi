@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void TargetMenu_ResetState(unsigned char *self, uint32_t in_df, uint32_t *out_edx);
+void TargetMenu_ResetState(unsigned char *self, uint32_t in_df, uint32_t pnx_sp0_src, uint32_t *out_edx);

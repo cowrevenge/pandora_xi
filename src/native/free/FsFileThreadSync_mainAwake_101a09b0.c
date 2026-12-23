@@ -10,7 +10,7 @@ void FsFileThreadSync_mainAwake(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    iVar1 = FsSleeper_alarm(XI_CAST(unsigned char *, (*out_ecx)), (*out_eax), (*out_edx), &pnx_callee_edx);
+    iVar1 = FsSleeper_alarm(XI_CAST(unsigned char *, (*out_ecx)), (*out_eax), &pnx_callee_edx);
       *out_eax = (uint32_t)((uint32_t)(-1 < iVar1) * 2 + -1); return;
 /* COW_LIFTED END */
 }

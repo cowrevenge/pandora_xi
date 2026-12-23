@@ -4,11 +4,9 @@
 #include "fn_1031ae9e_1031ae9e.h"
 #include "free_safe_fdivr_1031e7d1_1031e7d1.h"
 
-uint32_t free_fFEXP_1031ad51(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_edx, uint32_t in_fswx, uint32_t machine_ebp, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t free_fFEXP_1031ad51(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_edx, uint32_t in_fswx, uint32_t machine_ebp, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    uint32_t pnx_esp = pnx_sp0_src;
 double d1;
     double d12;
     double d5;
@@ -49,7 +47,7 @@ E_1031ad51:
     (*pnx_top) = ((*pnx_top) + 1u) & 7u;
     xi_fpush(pnx_st, pnx_top, d1);
 
-    t2 = fn_1031ae9e(0u, XI_CAST(unsigned char *, (*out_ecx)), in_eax, in_ebp, in_edx, in_fswx, in_eax, in_ebp, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t2 = fn_1031ae9e(0u, XI_CAST(unsigned char *, (*out_ecx)), in_eax, in_ebp, in_edx, in_fswx, in_eax, in_ebp, (pnx_esp - 0x4u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t3 = (*out_ecx);
     t4 = (*out_edx);
     d5 = xi_fpop(pnx_st, pnx_top);
@@ -78,9 +76,9 @@ E_1031ad7f:
             *out_edx = edx;
             xi_fpush(pnx_st, pnx_top, x1);
             xi_fpush(pnx_st, pnx_top, 1.0);
-            xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
 
-            t9 = free_safe_fdivr_1031e7d1(eax, (*out_edx), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx));
+            t9 = free_safe_fdivr_1031e7d1(eax, (*out_edx), (pnx_esp - 0x4u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx));
             t10 = (*out_ecx);
             t11 = (*out_edx);
             d12 = xi_fpop(pnx_st, pnx_top);

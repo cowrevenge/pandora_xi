@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void debug_hex_dump_with_address_wrapper(uint32_t arg1, uint32_t in_edx, uint32_t *out_edx);
+void debug_hex_dump_with_address_wrapper(uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx);

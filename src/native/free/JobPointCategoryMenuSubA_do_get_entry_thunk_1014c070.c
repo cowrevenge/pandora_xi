@@ -5,8 +5,9 @@
 #include "CTkMenuMng_fn_101617b0_101617b0.h"
 #include "JobPointCategoryMenuSubA_OnCreate_shared_step_wrapper_1014b650.h"
 
-void JobPointCategoryMenuSubA_do_get_entry_thunk(uint32_t param_1, uint32_t in_ebx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void JobPointCategoryMenuSubA_do_get_entry_thunk(uint32_t param_1, uint32_t in_ebx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -17,7 +18,7 @@ void JobPointCategoryMenuSubA_do_get_entry_thunk(uint32_t param_1, uint32_t in_e
     uint16_t uVar2;
     int iVar3;
     uint32_t puVar4;
-    iVar3 = pnx_gcall(0x10161760u, 0x7u, (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x10578448u))), (uint32_t)(uintptr_t)((*out_edx)), 1u, (uint32_t)(uintptr_t)(in_ebx));
+    iVar3 = pnx_gcall_at(pnx_esp, 0x10161760u, 0x7u, (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x10578448u))), (uint32_t)(uintptr_t)((*out_edx)), 1u, (uint32_t)(uintptr_t)(in_ebx));
       if (iVar3 == 0) {
         *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(0) & 0xffu)); return;
       }

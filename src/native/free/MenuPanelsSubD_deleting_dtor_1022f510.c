@@ -5,8 +5,9 @@
 #include "MenuPanelsSubD_deleting_dtor_reset_member_helper_10230400.h"
 #include "operator_delete_10311bf0.h"
 
-void MenuPanelsSubD_deleting_dtor(uint32_t param_1, uint32_t param_2, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void MenuPanelsSubD_deleting_dtor(uint32_t param_1, uint32_t param_2, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_esi = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -14,7 +15,7 @@ void MenuPanelsSubD_deleting_dtor(uint32_t param_1, uint32_t param_2, uint32_t i
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     (MenuPanelsSubD_deleting_dtor_reset_member_helper(XI_CAST(uint32_t *, (*out_ecx))), 0u);
-      (KaMenuMagicSel_dtor(XI_CAST(unsigned char *, in_esi), 0u, &pnx_callee_ecx, &pnx_callee_esi), 0u);
+      (KaMenuMagicSel_dtor(XI_CAST(unsigned char *, in_esi), in_esi, (pnx_esp - 0x4u), &pnx_callee_ecx, &pnx_callee_esi), 0u);
       if ((param_2 & 1) != 0) {
         operator_delete(in_esi, (*out_eax));
       }

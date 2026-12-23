@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void CXiTimerLow_CXiTimerLow_GetFrameRate(uint32_t pnx_entry, struct CXiTimerLow *self, uint32_t in_eax, uint32_t in_esi, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx, uint32_t *out_esi);
+void CXiTimerLow_CXiTimerLow_GetFrameRate(uint32_t pnx_entry, struct CXiTimerLow *self, uint32_t in_eax, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx, uint32_t *out_esi);

@@ -3,11 +3,10 @@
 #include "sqmoMayaChannelLoad_inner_step_102a5450.h"
 #include "sqmoMayaChannelLoad_inner_step_inner_step_10274440.h"
 
-void sqmoMayaChannelLoad_inner_step(uint32_t pnx_entry, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void sqmoMayaChannelLoad_inner_step(uint32_t pnx_entry, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[116];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 76;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x2cu;
 double d10;
     double d11;
     double d12;
@@ -264,7 +263,7 @@ E_102a547f:
     *out_eax = esi + 0x20u;
     *out_ecx = ecx;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (-48), xi_ld32(pnx_sp0 + (-32)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
     t2 = (sqmoMayaChannelLoad_inner_step_inner_step(XI_CAST(uint32_t *, esi + 0x20u), 0x3f800000u, 0u), 0u);
     t3 = (*out_ecx);
     t4 = (*out_edx);
@@ -286,7 +285,7 @@ E_102a54a2:
     xi_st32(pnx_sp0 + (-36), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-40), (uint32_t)(0x3f800000u));
     xi_st32(pnx_sp0 + (-44), (uint32_t)(esi + 0x28u));
-    xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
     (sqmoMayaChannelLoad_inner_step_inner_step(XI_CAST(uint32_t *, esi + 0x28u), 0x3f800000u, 0u), 0u);
 E_102a54b2:
     *out_ebx = xi_ld32(pnx_sp0 + (-20));
@@ -346,7 +345,7 @@ L_102a5584: ;
 E_102a5584:
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
     (sqmoMayaChannelLoad_inner_step_inner_step(XI_CAST(uint32_t *, loc_2c), loc_28, xi_ld32(pnx_sp0 + (-36))), 0u);
     t13 = (*out_ecx);
     t14 = (*out_edx);
@@ -513,7 +512,7 @@ E_102a55bf:
     }
 L_102a5628: ;
 E_102a5628:
-    xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
     (sqmoMayaChannelLoad_inner_step_inner_step(XI_CAST(uint32_t *, loc_2c), loc_28, xi_ld32(pnx_sp0 + (-36))), 0u);
 E_102a562d:
     loc_14 = xi_ld32(pnx_sp0 + (-20));
@@ -680,7 +679,7 @@ L_102a5777: ;
 E_102a5777:
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
     (sqmoMayaChannelLoad_inner_step_inner_step(XI_CAST(uint32_t *, loc_2c), loc_28, xi_ld32(pnx_sp0 + (-36))), 0u);
     t39 = (*out_ecx);
     t40 = (*out_edx);
@@ -835,7 +834,7 @@ L_102a5855: ;
 E_102a5855:
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
     t48 = (sqmoMayaChannelLoad_inner_step_inner_step(XI_CAST(uint32_t *, loc_2c), loc_28, xi_ld32(pnx_sp0 + (-36))), 0u);
     t49 = (*out_edx);
     eax = t48;
@@ -1012,7 +1011,7 @@ L_102a5912: ;
 E_102a5912:
     *out_ecx = ecx;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
     (sqmoMayaChannelLoad_inner_step_inner_step(XI_CAST(uint32_t *, loc_2c), loc_28, xi_ld32(pnx_sp0 + (-36))), 0u);
     t58 = (*out_ecx);
     t59 = (*out_edx);
@@ -1106,7 +1105,7 @@ E_102a5949:
     xi_stf32(pnx_sp0 + (-36), (float)((float)(double)(float)d63));
     xi_st32(pnx_sp0 + (-40), (uint32_t)(edi));
     xi_st32(pnx_sp0 + (-44), (uint32_t)(esi + 0x20u));
-    xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
     (sqmoMayaChannelLoad_inner_step_inner_step(XI_CAST(uint32_t *, esi + 0x20u), edi, cow_f2bits((double)(float)d63)), 0u);
 E_102a5963:
     *out_ebx = xi_ld32(pnx_sp0 + (-20));
@@ -1122,7 +1121,7 @@ E_102a596e:
     xi_stf32(pnx_sp0 + (-36), (float)((float)d65));
     xi_st32(pnx_sp0 + (-40), (uint32_t)(edi));
     xi_st32(pnx_sp0 + (-44), (uint32_t)(esi + 0x20u));
-    xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
     (sqmoMayaChannelLoad_inner_step_inner_step(XI_CAST(uint32_t *, esi + 0x20u), edi, cow_f2bits(d65)), 0u);
 E_102a5983:
     *out_ebx = xi_ld32(pnx_sp0 + (-20));
@@ -1160,7 +1159,7 @@ L_102a59b4: ;
 E_102a59b4:
     xi_st32(pnx_sp0 + (-40), (uint32_t)(edi));
     xi_st32(pnx_sp0 + (-44), (uint32_t)(esi + 0x28u));
-    xi_st32(pnx_sp0 + (32), xi_ld32(pnx_sp0 + (-32)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
     (sqmoMayaChannelLoad_inner_step_inner_step(XI_CAST(uint32_t *, esi + 0x28u), edi, loc_24), 0u);
 E_102a59be:
     loc_14 = xi_ld32(pnx_sp0 + (-20));

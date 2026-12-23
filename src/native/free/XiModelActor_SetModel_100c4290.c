@@ -6,10 +6,12 @@
 #include "XiActor_fn_10085000_10085000.h"
 #include "YmResource_AddRef_10071e90.h"
 
-void XiModelActor_SetModel(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t *out_edx)
+void XiModelActor_SetModel(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -23,7 +25,7 @@ void XiModelActor_SetModel(uint32_t param_1, uint32_t param_2, uint32_t in_eax, 
       (XiActor_SetModel(XI_CAST(uint32_t *, param_1), in_edi), 0u);
       if ((param_2 != (uint32_t)0x0) && (xi_ld32(XI_PTR(unsigned char *, param_2) + (0)) != 0)) {
         if (((uint8_t)xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_2) + (0))) + (36)) & 0x7f) == 1) {
-          (CXiActor_SpawnResourceGenerators(0u, XI_CAST(unsigned char *, 0u), in_esi, in_edi, in_ebp, in_ebx, in_ecx, in_edi, (*out_edx), in_esi, in_fswx, in_ebp, (*out_edx), in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+          (CXiActor_SpawnResourceGenerators(0u, XI_CAST(unsigned char *, 0u), in_esi, in_edi, in_ebx, in_edi, (*out_edx), in_esi, in_fswx, in_ebp, in_esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
         }
         (YmResource_AddRef((uint32_t)xi_ld32(XI_PTR(unsigned char *, param_2) + (0)), in_eax, (uint32_t)(uintptr_t)((uint32_t)xi_ld32(XI_PTR(unsigned char *, param_2) + (0))), (*out_edx), &pnx_callee_eax, &pnx_callee_edx), 0u);
       }

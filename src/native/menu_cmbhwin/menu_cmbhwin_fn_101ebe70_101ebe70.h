@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void menu_cmbhwin_fn_101ebe70(struct menu_cmbhwin *self, uint32_t in_eax, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx);
+void menu_cmbhwin_fn_101ebe70(struct menu_cmbhwin *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx);

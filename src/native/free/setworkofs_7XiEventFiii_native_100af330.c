@@ -4,11 +4,10 @@
 #include "ErrorReport_NoOpVarargsA_10017d20.h"
 #include "XiEvent_eventgetcode_100afa90.h"
 
-void setworkofs_7XiEventFiii_native(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void setworkofs_7XiEventFiii_native(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[76];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 36;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
 double d5;
     double d6;
     double d7;
@@ -55,7 +54,7 @@ double d5;
 E_100af330:
     *out_eax = arg1;
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t1 = (uint32_t)(uintptr_t)((XiEvent_eventgetcode((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, (uint32_t *)(uintptr_t)(out_eax)), 0u));
     t2 = (*out_ecx);
     t3 = (*out_edx);
@@ -68,7 +67,7 @@ E_100af349:
 E_100af350:
     if ((int32_t)eax < 80) goto L_100af367;
 E_100af355:
-    xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-12)));
+    pnx_esp = pnx_sp0_src - 0xcu;
     (ErrorReport_NoOpVarargsA(), 0u);
     *out_esi = in_esi;
     return;
@@ -95,7 +94,7 @@ E_100af38d:
     return;
 L_100af39c: ;
 E_100af39c:
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
+    pnx_esp = pnx_sp0_src - 0xcu;
     (ErrorReport_NoOpVarargsA(), 0u);
     *out_esi = in_esi;
     return;
@@ -117,7 +116,7 @@ E_100af3c3:
     return;
 L_100af3d2: ;
 E_100af3d2:
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
+    pnx_esp = pnx_sp0_src - 0xcu;
     (ErrorReport_NoOpVarargsA(), 0u);
     *out_esi = in_esi;
     return;
@@ -139,7 +138,7 @@ E_100af3f9:
     return;
 L_100af408: ;
 E_100af408:
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-12)));
+    pnx_esp = pnx_sp0_src - 0xcu;
     (ErrorReport_NoOpVarargsA(), 0u);
     *out_esi = in_esi;
     return;

@@ -6,11 +6,10 @@
 #include "menu_mp_mnnm_OnInitialUpdatePrimitive_inner_step_a_10142d20.h"
 #include "menu_mp_mnnm_OnInitialUpdatePrimitive_inner_step_b_101425d0.h"
 
-void menu_mp_mnnm_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void menu_mp_mnnm_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -39,8 +38,8 @@ uint32_t eax;
     {
         *out_ecx = (uint32_t)(uintptr_t)(self);
         *out_edx = in_edx;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        t1 = Allocator_Generic(0x24u, eax, edx, (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+        t1 = Allocator_Generic(0x24u, eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
         t2 = (*out_ecx);
         t3 = (*out_edx);
         if (t1 == 0u)
@@ -56,7 +55,7 @@ uint32_t eax;
             edx = t3;
             *out_eax = eax;
             *out_edx = edx;
-            xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             t4 = (menu_mp_mnnm_OnInitialUpdatePrimitive_inner_step_b(XI_CAST(uint32_t *, eax)), 0u);
             t5 = (*out_ecx);
             t6 = (*out_edx);
@@ -70,8 +69,8 @@ uint32_t eax;
     {
         *out_ecx = ecx;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        t7 = Allocator_Generic(0x14u, eax, edx, (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+        t7 = Allocator_Generic(0x14u, eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
         t8 = (*out_ecx);
         t9 = (*out_edx);
         if (t7 == 0u)
@@ -87,7 +86,7 @@ uint32_t eax;
             edx = t9;
             *out_eax = eax;
             *out_edx = edx;
-            xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             t10 = (menu_mp_mnnm_OnInitialUpdatePrimitive_inner_step(XI_CAST(uint32_t *, eax)), 0u);
             t11 = (*out_ecx);
             t12 = (*out_edx);
@@ -103,8 +102,8 @@ uint32_t eax;
         goto L_1014230c;
     }
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-    t13 = Allocator_Generic(0x20u, eax, edx, (uint32_t *)(uintptr_t)(out_edx));
+    pnx_esp = pnx_sp0_src - 0x0u;
+    t13 = Allocator_Generic(0x20u, eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
     t14 = (*out_edx);
     if (t13 == 0u)
     {
@@ -115,7 +114,7 @@ uint32_t eax;
     eax = t13;
     edx = t14;
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+    pnx_esp = pnx_sp0_src - 0x0u;
     t15 = (menu_mp_mnnm_OnInitialUpdatePrimitive_inner_step_a(XI_CAST(uint32_t *, eax)), 0u);
     t16 = (*out_edx);
     XI_GLOBAL(uint32_t, 0x10578288u) = (uint32_t)(t15);

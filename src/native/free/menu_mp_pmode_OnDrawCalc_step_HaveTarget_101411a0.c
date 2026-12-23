@@ -6,11 +6,10 @@
 #include "CTkInputCtrl_fn_101598b0_101598b0.h"
 #include "TargetMenu_Is1FFDifferentFromActer_10133a40.h"
 
-void menu_mp_pmode_OnDrawCalc_step_HaveTarget(uint32_t pnx_entry, unsigned char *self, uint32_t in_edi, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void menu_mp_pmode_OnDrawCalc_step_HaveTarget(uint32_t pnx_entry, unsigned char *self, uint32_t in_edi, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[80];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 40;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x8u;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -70,7 +69,7 @@ E_101411d0:
                         esi = xi_ld16(XI_PTR(unsigned char *, 0x103701e8u + eax * 0xcu));
 E_101411e3:
                         t1 = (XI_GLOBAL(uint32_t, 0x1057876cu));
-                        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
                         t2 = (CTkInputCtrl_HaveTarget((uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                         t3 = (*out_ecx);
                         t4 = (*out_edx);
@@ -88,7 +87,7 @@ E_101411f2:
                             *out_eax = eax;
                             *out_edx = edx;
                             t5 = (XI_GLOBAL(uint32_t, 0x1057876cu));
-                            xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
                             t6 = (CTkInputCtrl_fn_101598b0(XI_CAST(uint32_t *, t5), (uint32_t *)(uintptr_t)(out_eax)), 0u);
                             t7 = (*out_ecx);
                             t8 = (*out_edx);
@@ -113,7 +112,7 @@ E_10141201:
 E_1014120f:
                                     *out_eax = eax;
                                     *out_edx = edx;
-                                    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+            pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
                                     t9 = TargetMenu_Is1FFDifferentFromActer(XI_CAST(unsigned char *, ecx), eax);
                                     t10 = (*out_ecx);
                                     t11 = (*out_edx);
@@ -129,11 +128,11 @@ E_1014120f:
 E_10141228:
                     *out_eax = eax;
                     *out_edx = edx;
-                    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-12)));
-                    t13 = pnx_gcall(0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xeu, (uint32_t)(uintptr_t)(esi));
+                    pnx_esp = pnx_sp0_src - 0xcu;
+                    t13 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xeu, (uint32_t)(uintptr_t)(esi));
                     t14 = (*out_edx);
-                    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
-                    (CTkHelp_SetHelpString(eax, (XI_GLOBAL(uint32_t, 0x105781f8u)), edx), 0u);
+                    pnx_esp = pnx_sp0_src - 0x8u;
+                    (CTkHelp_SetHelpString((XI_GLOBAL(uint32_t, 0x105781f8u)), t13, t13, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                     xi_st8(self + (60), (uint8_t)(0u));
                 }
             }

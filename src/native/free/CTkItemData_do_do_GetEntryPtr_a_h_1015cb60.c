@@ -3,16 +3,15 @@
 #include "CTkItemData_do_do_GetEntryPtr_a_h_1015cb60.h"
 #include "CTkItemData_do_GetEntryPtr_a_1015be00.h"
 
-uint32_t CTkItemData_do_do_GetEntryPtr_a_h(uint32_t arg1, uint32_t in_cf, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_zf, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t CTkItemData_do_do_GetEntryPtr_a_h(uint32_t arg1, uint32_t in_cf, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t t1;
     uint32_t t2;
     xi_st32(XI_PTR(unsigned char *, arg1) + (5304), (uint32_t)(arg1 + 0xb0u));
@@ -63,8 +62,8 @@ uint32_t t1;
     xi_st32(XI_PTR(unsigned char *, arg1) + (5488), (uint32_t)(arg1 + 0xc8u));
     xi_st32(XI_PTR(unsigned char *, arg1) + (5360), (uint32_t)(arg1 + 0x14afu));
     *out_eax = arg1;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = (CTkItemData_do_GetEntryPtr_a(0u, arg1, arg1 + 0xd0u, 2u, in_cf, in_ebp, in_ebx, in_edi, arg1 + 0x14afu, in_esi, in_zf, in_edi, in_esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t1 = (CTkItemData_do_GetEntryPtr_a(0u, arg1, arg1 + 0xd0u, 2u, in_cf, in_ebp, in_ebx, in_edi, arg1 + 0x14afu, in_esi, in_zf, in_edi, in_esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t2 = (*out_edx);
     *out_edx = t2;
     return t1;

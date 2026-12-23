@@ -1,14 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10220c20.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Camera_GetWrappedYaw_10220c20.h"
+#include "YmCameraManager_fn_1001e4d0_1001e4d0.h"
 #include "camera_manager_get_current_camera_10015250.h"
 
-uint32_t Camera_GetWrappedYaw(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_fswx, uint32_t machine_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t Camera_GetWrappedYaw(uint32_t pnx_entry, unsigned char *self, uint32_t in_edx, uint32_t in_fswx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    uint32_t pnx_esp = pnx_sp0_src;
 double d7;
     double d8;
     uint32_t eax;
@@ -24,25 +22,25 @@ double d7;
     ;
     switch (pnx_entry)
     {
-    case 0x10220c2eu: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_10220c2e;
-    case 0x10220c32u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_10220c32;
-    case 0x10220c37u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_10220c37;
-    case 0x10220c3eu: eax = in_eax; ecx = in_ecx; edx = machine_edx; x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_10220c3e;
-    case 0x10220c40u: eax = in_eax; ecx = in_ecx; edx = machine_edx; goto E_10220c40;
-    case 0x10220c44u: eax = in_eax; ecx = in_ecx; edx = machine_edx; x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_10220c44;
-    case 0x10220c59u: eax = in_eax; ecx = in_ecx; edx = machine_edx; x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_10220c59;
-    case 0x10220c61u: eax = in_eax; ecx = in_ecx; edx = machine_edx; x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_10220c61;
-    case 0x10220c6eu: eax = in_eax; ecx = in_ecx; edx = machine_edx; x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_10220c6e;
-    case 0x10220c74u: eax = in_eax; ecx = in_ecx; edx = machine_edx; x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_10220c74;
+    case 0x10220c2eu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_10220c2e;
+    case 0x10220c32u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_10220c32;
+    case 0x10220c37u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_10220c37;
+    case 0x10220c3eu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_10220c3e;
+    case 0x10220c40u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_10220c40;
+    case 0x10220c44u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_10220c44;
+    case 0x10220c59u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_10220c59;
+    case 0x10220c61u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_10220c61;
+    case 0x10220c6eu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_10220c6e;
+    case 0x10220c74u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); x0 = xi_st(pnx_st, pnx_top, 0); (*pnx_top) = ((*pnx_top) + 1u) & 7u; goto E_10220c74;
     default: break;
     }
 E_10220c20:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    t1 = (camera_manager_get_current_camera(&pnx_callee_eax), 0u);
-    t2 = in_ecx;
-    t3 = machine_edx;
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
+    t1 = (camera_manager_get_current_camera((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t2 = (*out_ecx);
+    t3 = (*out_edx);
     eax = t1;
     ecx = t2;
     edx = t3;
@@ -57,15 +55,15 @@ E_10220c40:
 E_10220c32:
         *out_eax = eax;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t4 = (camera_manager_get_current_camera(&pnx_callee_eax), 0u);
-        t5 = machine_edx;
+    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
+        t4 = (camera_manager_get_current_camera((uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t5 = (*out_edx);
         eax = t4;
         edx = t5;
 E_10220c37:
         *out_eax = eax;
-        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t6 = pnx_gcall(0x1001e4d0u, 0x0u, 0u, 0u, 0u, 0u);
+    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
+        t6 = pnx_gcall_at(pnx_esp, 0x1001e4d0u, 0x0u, 0u, 0u, 0u, 0u);
         d7 = xi_fpop(pnx_st, pnx_top);
         eax = t6;
         x0 = d7;

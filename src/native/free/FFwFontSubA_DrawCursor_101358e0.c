@@ -3,11 +3,10 @@
 #include "FFwFontSubA_DrawCursor_101358e0.h"
 #include "EquipSetMenuSubA_OnKeyDown_step_macro_copy_name_checked_shared_step_10134e90.h"
 
-void FFwFontSubA_DrawCursor(unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
+void FFwFontSubA_DrawCursor(unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
@@ -23,8 +22,8 @@ uint32_t eax;
     *out_ecx = (XI_GLOBAL(uint32_t, 0x1057847cu));
     *out_edx = in_edx;
     t1 = (XI_GLOBAL(uint32_t, 0x1057847cu));
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
-    pnx_gcall(0x10150cc0u, 0x0u, 0u, 0u, 0u, 2u, 0u, 2u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    pnx_gcall_at(pnx_esp, 0x10150cc0u, 0x0u, 0u, 0u, 0u, 2u, 0u, 2u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (xi_ld32(self + (116)) == 0u)
@@ -41,7 +40,7 @@ uint32_t eax;
 L_10135900: ;
         t4 = esi + xi_ld32(self + (116));
         *out_ecx = ecx;
-        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
+        pnx_esp = pnx_sp0_src - 0x4u;
         t5 = (EquipSetMenuSubA_OnKeyDown_step_macro_copy_name_checked_shared_step(t4, edi, t4, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t6 = (*out_ecx);
         t7 = (*out_edx);

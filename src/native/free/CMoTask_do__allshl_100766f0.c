@@ -3,11 +3,10 @@
 #include "CMoTask_do__allshl_100766f0.h"
 #include "free_allshl_10312a60_10312a60.h"
 
-uint32_t CMoTask_do__allshl(uint32_t arg1, uint32_t in_eax, uint32_t *out_edx)
+uint32_t CMoTask_do__allshl(uint32_t arg1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
@@ -29,7 +28,7 @@ uint32_t eax;
     esi = arg1;
     edi = 0u;
 L_10076704: ;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t1 = free_allshl_10312a60(XI_CAST(unsigned char *, edi * 8u), (uint32_t)(int8_t)eax, (uint32_t)((int32_t)(uint32_t)(int8_t)eax >> 0x1fu), (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_edx);
     if (xi_ld8(XI_PTR(unsigned char *, esi) + (1)) != 0u)
@@ -46,7 +45,7 @@ L_10076704: ;
 L_10076721: ;
     esi = 0u;
 L_10076723: ;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
+    pnx_esp = pnx_sp0_src - 0x10u;
     t3 = free_allshl_10312a60(XI_CAST(unsigned char *, esi * 8u), 0x20u, 0u, (uint32_t *)(uintptr_t)(out_edx));
     t4 = (*out_edx);
     if ((int32_t)(esi + 1u) < 8)

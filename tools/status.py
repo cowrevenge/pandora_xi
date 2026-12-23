@@ -441,7 +441,7 @@ def measure(build=True, archs=('x64', 'x86')):
 RAW_SITE185 = re.compile(r'\(\(uint32_t\s*\(\s*\*\s*\)\s*\([^)]*\)\)\s*\(uintptr_t\)\s*'
                          r'(0x[0-9a-fA-F]{4,16})u?\s*\)\s*\('
                          # GCALL PASS: a call through pnx_gcall is still a call NOT made by name; it counts here
-                         r'|\bpnx_gcall\(\s*(0x[0-9a-fA-F]{4,16})u?\s*,')
+                         r'|\bpnx_gcall(?:_at\(\s*\w+\s*,|\()\s*(0x[0-9a-fA-F]{4,16})u?\s*,')
 FRAME185 = re.compile(r'\bpnx_frame\b')
 X87_185 = re.compile(r'\bxi_f\w+\s*\(|\bfr_cw\b|\bcow_f2bits\b|\bx87_\w+\s*\(|\bpnx_st\b|\bpnx_top\b')
 CALL_INCLUDE185 = re.compile(r'#include\s+"[^"]*_[0-9a-f]{8}\.h"')

@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void game_in_file_sqshTriStrip_b_inner_step_a_inner_step(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t arg_0x14);
+void game_in_file_sqshTriStrip_b_inner_step_a_inner_step(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t pnx_sp0_src, uint32_t arg_0x14);

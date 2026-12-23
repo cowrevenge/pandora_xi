@@ -9,11 +9,10 @@
 #include "Yk_InitBase_101f67c0.h"
 #include "item_list_row_reset_colors_101f4af0.h"
 
-uint32_t YkWndList_Init(unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
+uint32_t YkWndList_Init(unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
@@ -51,8 +50,8 @@ uint32_t eax;
     uint32_t t9;
     *out_edi = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-16)));
-    Yk_InitBase((unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, (uint32_t)(uintptr_t)(self), edx, edx, (uint32_t *)(uintptr_t)(out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    Yk_InitBase((unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t1 = (*out_ecx);
     t2 = (*out_edx);
     xi_st32(self + (0), (uint32_t)(0x103390c8u));
@@ -67,8 +66,8 @@ uint32_t eax;
         ecx = t1;
         edx = t2;
         *out_eax = eax;
-        xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-8)));
-        t3 = Allocator_Generic(0x18u, (*out_eax), edx, (uint32_t *)(uintptr_t)(out_edx));
+        pnx_esp = pnx_sp0_src - 0x10u;
+        t3 = Allocator_Generic(0x18u, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
         t4 = (*out_ecx);
         t5 = (*out_edx);
         if (t3 == 0u)
@@ -84,7 +83,7 @@ uint32_t eax;
             edx = t5;
             esi = t3;
             *out_edx = edx;
-            xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
+            pnx_esp = pnx_sp0_src - 0x8u;
             (YkCommon_Construct(XI_CAST(uint32_t *, esi)), 0u);
             t6 = (*out_ecx);
             t7 = (*out_edx);
@@ -103,8 +102,8 @@ uint32_t eax;
     {
         eax = (XI_GLOBAL(uint32_t, 0x106634a0u));
         *out_eax = eax;
-        xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-8)));
-        t8 = Allocator_Generic(0x1cu, (*out_eax), edx, (uint32_t *)(uintptr_t)(out_edx));
+        pnx_esp = pnx_sp0_src - 0x10u;
+        t8 = Allocator_Generic(0x1cu, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
         t9 = (*out_ecx);
         t10 = (*out_edx);
         if (t8 == 0u)
@@ -122,7 +121,7 @@ uint32_t eax;
             esi = t8;
             *out_eax = eax;
             *out_edx = edx;
-            xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
+            pnx_esp = pnx_sp0_src - 0x8u;
             t11 = (NetCellFont_ClearWords(XI_CAST(uint32_t *, esi + 4u)), 0u);
             t12 = (*out_ecx);
             t13 = (*out_edx);
@@ -140,8 +139,8 @@ uint32_t eax;
     if ((XI_GLOBAL(uint32_t, 0x106634a4u)) == 0u)
     {
         *out_eax = eax;
-        xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-8)));
-        t14 = Allocator_Generic(0x14u, (*out_eax), edx, (uint32_t *)(uintptr_t)(out_edx));
+        pnx_esp = pnx_sp0_src - 0x10u;
+        t14 = Allocator_Generic(0x14u, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
         t15 = (*out_ecx);
         t16 = (*out_edx);
         if (t14 == 0u)
@@ -159,7 +158,7 @@ uint32_t eax;
             esi = t14;
             *out_eax = eax;
             *out_edx = edx;
-            xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
+            pnx_esp = pnx_sp0_src - 0x8u;
             t17 = (NetCellFont_ClearWords(XI_CAST(uint32_t *, esi + 4u)), 0u);
             t18 = (*out_ecx);
             t19 = (*out_edx);
@@ -177,8 +176,8 @@ uint32_t eax;
     if ((XI_GLOBAL(uint32_t, 0x106634a8u)) == 0u)
     {
         *out_eax = eax;
-        xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-8)));
-        t20 = Allocator_Generic(0x20u, (*out_eax), edx, (uint32_t *)(uintptr_t)(out_edx));
+        pnx_esp = pnx_sp0_src - 0x10u;
+        t20 = Allocator_Generic(0x20u, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
         t21 = (*out_edx);
         if (t20 == 0u)
         {
@@ -200,7 +199,7 @@ uint32_t eax;
 ;
         }
     }
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
+    pnx_esp = pnx_sp0_src - 0x8u;
     (YkWndList_SetLine((unsigned char *)(uintptr_t)(uintptr_t)(self), 0xau), 0u);
     if ((xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10456a28u))) + (24)) & 0x80u) == 0u)
     {
@@ -227,8 +226,8 @@ L_101df36a: ;
     t22 = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, 0x1037f1dcu + esi));
     *out_eax = t22;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-16)));
-    t23 = NetCellFont_GetTableByteForTens(t22);
+    pnx_esp = pnx_sp0_src - 0x10u;
+    t23 = NetCellFont_GetTableByteForTens(t22, t22);
     t24 = (*out_edx);
     xi_st8(XI_PTRP(unsigned char *, esi + (uint32_t)(uintptr_t)(self) + 0x69u), (uint8_t)((uint8_t)t23));
     t25 = xi_ld32(XI_PTR(unsigned char *, 0x1037f1e8u + esi * 4u));
@@ -249,8 +248,8 @@ L_101df36a: ;
     xi_st32(self + (88), (uint32_t)(0u));
     xi_st32(self + (152), (uint32_t)(0u));
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (16), xi_ld32(pnx_sp0 + (-8)));
-    t26 = Allocator_Generic(0x690u, (*out_eax), edx, (uint32_t *)(uintptr_t)(out_edx));
+    pnx_esp = pnx_sp0_src - 0x10u;
+    t26 = Allocator_Generic(0x690u, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
     t27 = (*out_edx);
     if (t26 == 0u) goto L_101df3cf;
     eax = t26;
@@ -261,7 +260,7 @@ L_101df36a: ;
 L_101df3b8: ;
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-16)));
+    pnx_esp = pnx_sp0_src - 0x8u;
     t28 = (item_list_row_reset_colors(XI_CAST(unsigned char *, esi), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t29 = (*out_edx);
     if (ebx != 1u)

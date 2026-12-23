@@ -4,14 +4,11 @@
 #include "Mdl_UpdateSlotFlags_102703e0.h"
 #include "sq_debug_printf_102858b0.h"
 
-uint32_t mdlRegister(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ecx, uint32_t in_edx, uint32_t machine_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t mdlRegister(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -34,14 +31,14 @@ uint32_t eax;
     }
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-12)));
-    pnx_gcall(0x10273700u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg1));
-    t1 = in_ecx;
-    t2 = machine_edx;
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    pnx_gcall_at(pnx_esp, 0x10273700u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg1));
+    t1 = (*out_ecx);
+    t2 = (*out_edx);
     *out_edx = t2;
-    xi_st32(pnx_sp0 + (12), xi_ld32(pnx_sp0 + (-8)));
-    pnx_gcall(0x10273830u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg2));
-    t3 = machine_edx;
+    pnx_esp = pnx_sp0_src - 0xcu;
+    pnx_gcall_at(pnx_esp, 0x10273830u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg2));
+    t3 = (*out_edx);
     t4 = (XI_GLOBAL(uint32_t, 0x1099aeccu)) + 1u;
     t5 = (XI_GLOBAL(uint32_t, 0x1099aec8u));
     t6 = (XI_GLOBAL(uint32_t, 0x1099aeccu));
@@ -59,11 +56,11 @@ uint32_t eax;
     ecx = t5;
     edx = t3;
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
-    t7 = sq_debug_printf(0x103b19d0u, ecx, edx, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    pnx_esp = pnx_sp0_src - 0x8u;
+    t7 = sq_debug_printf(0x103b19d0u, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     return 0xffffffffu;
 L_1026ec68: ;
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-8)));
+    pnx_esp = pnx_sp0_src - 0x8u;
     (Mdl_UpdateSlotFlags(esi, 6u, 1u), 0u);
     t8 = (XI_GLOBAL(uint32_t, 0x1099aed0u));
     xi_st32(XI_PTR(unsigned char *, esi * 0xacu + t8 + 4u), (uint32_t)((XI_GLOBAL(uint32_t, 0x103b19c0u))));

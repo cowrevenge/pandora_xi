@@ -4,14 +4,13 @@
 #include "CTkMenuCtrlData_GetWindowLocate_10118f70.h"
 #include "fn_10312090_10312090.h"
 
-void CTkPostSubB_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void CTkPostSubB_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -24,8 +23,8 @@ uint32_t t1;
     uint32_t t8;
     uint32_t t9;
     t1 = xi_ld32(self + (8));
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-8)));
-    t2 = (uint32_t)(uintptr_t)((CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, t1), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x54u), 0u, (*out_edx), 0u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x54u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t2 = (uint32_t)(uintptr_t)((CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, t1), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x54u), 0u, (pnx_esp - 0x8u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x54u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
     t3 = (*out_ecx);
     t4 = xi_ld16(self + (84));
     t5 = xi_ld16(self + (86));
@@ -39,7 +38,7 @@ uint32_t t1;
     xi_st16(self + (20), (uint16_t)((uint16_t)(t8 + 0x12u)));
     xi_st16(self + (22), (uint16_t)((uint16_t)(t9 + 8u)));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x24u);
-    xi_st32(pnx_sp0 + (8), xi_ld32(pnx_sp0 + (-20)));
+    pnx_esp = pnx_sp0_src - 0x8u;
     fn_10312090((uint32_t)(uintptr_t)(self + 0x24u), 0x103d3c84u, 0x1fu, (t6 & 0xffff0000u) | (uint16_t)(t8 + 0x12u), (*out_edx), (uint32_t *)(uintptr_t)(out_edx));
     t10 = (*out_edx);
     t11 = xi_ld32(self + (8));

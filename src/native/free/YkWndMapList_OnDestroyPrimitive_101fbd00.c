@@ -3,14 +3,13 @@
 #include "YkWndMapList_OnDestroyPrimitive_101fbd00.h"
 #include "YkWndMapList_DisableEdit_101fbe40.h"
 
-void YkWndMapList_OnDestroyPrimitive(unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t *out_edx)
+void YkWndMapList_OnDestroyPrimitive(unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t edx;
     uint32_t t1;
@@ -22,8 +21,8 @@ uint32_t eax;
     else
     {
         eax = xi_ld32(self + (56));
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
-        (YkWndMapList_DisableEdit(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, eax, in_edx, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+        (YkWndMapList_DisableEdit(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, eax, in_edx, in_esi, in_esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         t1 = (*out_edx);
         edx = t1;
     }

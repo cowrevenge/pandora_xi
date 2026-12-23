@@ -5,8 +5,9 @@
 #include "quest_window_set_page2_1022fa10.h"
 #include "quest_window_set_page_1022f670.h"
 
-uint32_t KaHelpMes_ResetLoadMes_wrapper_shared_step(uint32_t *param_1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t KaHelpMes_ResetLoadMes_wrapper_shared_step(uint32_t *param_1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -19,15 +20,15 @@ uint32_t KaHelpMes_ResetLoadMes_wrapper_shared_step(uint32_t *param_1, uint32_t 
     int iVar1;
     iVar1 = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 104u)));
       if (iVar1 == 0) {
-        return (quest_window_set_page(XI_CAST(unsigned char *, (*out_ecx)), in_eax, 0u, 0u, (*out_edx), 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx), 0u);
+        return (quest_window_set_page(XI_CAST(unsigned char *, (*out_ecx)), in_eax, in_ebx, in_edi, (*out_edx), in_esi, pnx_esp, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx), 0u);
         return 1;
       }
       if (iVar1 == 1) {
-        return (quest_do_free_buffers(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), in_ebx, in_edi, (*out_edx), in_esi, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+        return (quest_do_free_buffers(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), in_ebx, in_edi, (*out_edx), in_esi, in_edi, in_esi, pnx_esp, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
         return 1;
       }
       if (iVar1 == 2) {
-        return (quest_window_set_page2(XI_CAST(unsigned char *, (*out_ecx)), 0u, (*out_edx), 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+        return (quest_window_set_page2(XI_CAST(unsigned char *, (*out_ecx)), 0u, (*out_edx), 0u, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
         return 1;
       }
       return 0;

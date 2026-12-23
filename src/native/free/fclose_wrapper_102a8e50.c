@@ -4,25 +4,24 @@
 #include "fclose_do_mdlview_printf_to_output_102a8890.h"
 #include "fn_10311f70_10311f70.h"
 
-uint32_t fclose_wrapper(uint32_t arg1, uint32_t in_eax, uint32_t *out_ecx)
+uint32_t fclose_wrapper(uint32_t arg1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-    unsigned char pnx_frame[120];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 80;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x30u;
 uint32_t eax;
     uint32_t ecx;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
 ;
-    xi_st32(pnx_sp0 + (-44), (uint32_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-40))));
+    xi_st32(pnx_sp0 + (-44), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-40))));
     xi_st32(pnx_sp0 + (-48), (uint32_t)(arg1));
-    xi_st32(pnx_sp0 + (-52), xi_ld32(pnx_sp0 + (-40)));
-    t1 = fclose_do_mdlview_printf_to_output(XI_CAST(unsigned char *, arg1), arg1, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_sp0) + (-40)), 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx, &pnx_callee_esi);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x34u);
+    t1 = fclose_do_mdlview_printf_to_output(XI_CAST(unsigned char *, arg1), arg1, (uint32_t)(pnx_sp0_src + (uint32_t)(-40)), 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx, &pnx_callee_esi);
     t2 = (*out_ecx);
     if (t1 != 0u)
     {
@@ -34,8 +33,8 @@ uint32_t eax;
 L_102a8e6f: ;
     t3 = xi_ld32(pnx_sp0 + (-28));
     xi_st32(pnx_sp0 + (-44), (uint32_t)(t3));
-    xi_st32(pnx_sp0 + (40), xi_ld32(pnx_sp0 + (-32)));
-    fn_10311f70(XI_CAST(unsigned char *, (*out_ecx)), t3, in_eax, (*out_ecx), 0u, t3, t3, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, &pnx_callee_edx);
+    pnx_esp = pnx_sp0_src - 0x28u;
+    fn_10311f70(XI_CAST(unsigned char *, (*out_ecx)), t3, in_eax, 0u, t3, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, &pnx_callee_edx);
     return xi_ld16(pnx_sp0 + (-40)) == 0x1dau;
     return eax;
 }

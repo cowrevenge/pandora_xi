@@ -3,8 +3,9 @@
 #include "gcPolChrIndexGetByIx_100efda0.h"
 #include "gcPolChrIndexGet_100efdf0.h"
 
-void gcPolChrIndexGetByIx(uint32_t param_1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
+void gcPolChrIndexGetByIx(uint32_t param_1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -18,7 +19,7 @@ void gcPolChrIndexGetByIx(uint32_t param_1, uint32_t in_eax, uint32_t in_ebx, ui
     uint8_t uVar2;
     uVar2 = xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u)) + 0x1382f + param_1 * 0x8c));
       iVar1 = (XI_GLOBAL(uint32_t, 0x104df770u)) + param_1 * 0x8c;
-      gcPolChrIndexGet(0u, 0u, xi_ld32(XI_PTR(unsigned char *, iVar1) + (79908)), (uint32_t)(((uint32_t)(uVar2) & 0xffu) << 16 | ((uint32_t)(xi_ld16(XI_PTR(unsigned char *, iVar1) + (79914))) & 0xffffu)), (uint32_t)(((uint32_t)(uVar2) & 0xffu) << 16 | ((uint32_t)(xi_ld16(XI_PTR(unsigned char *, iVar1) + (79912))) & 0xffffu)), in_ebx, in_edi, (*out_edx), in_esi, in_edi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+      gcPolChrIndexGet(0u, 0u, xi_ld32(XI_PTR(unsigned char *, iVar1) + (79908)), (uint32_t)(((uint32_t)(uVar2) & 0xffu) << 16 | ((uint32_t)(xi_ld16(XI_PTR(unsigned char *, iVar1) + (79914))) & 0xffffu)), (uint32_t)(((uint32_t)(uVar2) & 0xffu) << 16 | ((uint32_t)(xi_ld16(XI_PTR(unsigned char *, iVar1) + (79912))) & 0xffffu)), in_ebx, in_edi, (*out_edx), in_esi, in_edi, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
       return;
 /* COW_LIFTED END */
 }

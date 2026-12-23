@@ -4,8 +4,9 @@
 #include "YkCommon_Clear_101c8070.h"
 #include "rect_clear_10257880.h"
 
-void MenuPanels_SingletonCtor(uint32_t param_1, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_edx)
+void MenuPanels_SingletonCtor(uint32_t param_1, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -13,7 +14,7 @@ void MenuPanels_SingletonCtor(uint32_t param_1, uint32_t in_esi, uint32_t *out_e
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     (rect_clear(XI_CAST(uint32_t *, param_1)), 0u);
-      (YkCommon_Clear((in_esi + 16u), 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+      (YkCommon_Clear((in_esi + 16u), in_esi, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_edx), 0u);
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */
 }

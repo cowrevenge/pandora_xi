@@ -28,14 +28,14 @@ Guest *pnx_gcall_guest;
 #define PNX_GCALL_GAP 0x100u
 #define PNX_GCALL_MAXARGS 64u
 
-uint32_t pnx_gcall(uint32_t target, uint32_t mask, uint32_t eax, uint32_t ecx, uint32_t edx, unsigned n, ...)
+static uint32_t pnx_gcall_core(int have_esp, uint32_t esp, uint32_t target, uint32_t mask, uint32_t eax,
+                               uint32_t ecx, uint32_t edx, unsigned n, const uint32_t *argv)
 {
     /* the row's Guest from the shim; a shim written before this pass does not hand one over, and then the
        thread's own guest (gthread.h: a Guest* is a GThread*) runs the call, as guest_call would */
     Guest *const g = pnx_gcall_guest ? pnx_gcall_guest : (Guest *)gt_self();
     uint32_t args[PNX_GCALL_MAXARGS];
     unsigned i;
-    va_list ap;
     if (!g) {
         fprintf(stderr, "pnx_gcall: no Guest for target 0x%08x (shim did not set pnx_gcall_guest)\n", target);
         abort();
@@ -44,13 +44,16 @@ uint32_t pnx_gcall(uint32_t target, uint32_t mask, uint32_t eax, uint32_t ecx, u
         fprintf(stderr, "pnx_gcall: %u words to 0x%08x is more than %u\n", n, target, PNX_GCALL_MAXARGS);
         abort();
     }
-    va_start(ap, n);
     for (i = 0; i < n; i++)
-        args[i] = va_arg(ap, uint32_t);
-    va_end(ap);
+        args[i] = argv[i];
 
     {
         const uint32_t esp0 = g->esp;
+        /* SP0VAL RELEASE: a unit that keeps its frame ON the guest stack hands over where its esp stands
+           (pnx_esp, the shadow of the lift's g->esp moves). The callee is pushed below THAT, as side A's
+           cow_bridge_indirect does from the guest's current esp - not over the caller's own locals. */
+        if (have_esp)
+            g->esp = esp;
         /* mask 16: the target is a word the guest LOADED (vtable slot, function pointer), already a runtime
            address; otherwise it is a static VA and gets the relocation delta, exactly as COW_IMG does */
         const uint32_t rt = (mask & 16u) ? target : (uint32_t)COW_IMG(target);
@@ -89,4 +92,38 @@ uint32_t pnx_gcall(uint32_t target, uint32_t mask, uint32_t eax, uint32_t ecx, u
         g->esp = esp0;
         return g->eax;
     }
+}
+
+uint32_t pnx_gcall(uint32_t target, uint32_t mask, uint32_t eax, uint32_t ecx, uint32_t edx, unsigned n, ...)
+{
+    uint32_t a[PNX_GCALL_MAXARGS];
+    unsigned i;
+    va_list ap;
+    if (n > PNX_GCALL_MAXARGS) {
+        fprintf(stderr, "pnx_gcall: %u words to 0x%08x is more than %u\n", n, target, PNX_GCALL_MAXARGS);
+        abort();
+    }
+    va_start(ap, n);
+    for (i = 0; i < n; i++)
+        a[i] = va_arg(ap, uint32_t);
+    va_end(ap);
+    return pnx_gcall_core(0, 0u, target, mask, eax, ecx, edx, n, a);
+}
+
+/* SP0VAL RELEASE: the same door, entered at the caller's own esp */
+uint32_t pnx_gcall_at(uint32_t esp, uint32_t target, uint32_t mask, uint32_t eax, uint32_t ecx, uint32_t edx,
+                      unsigned n, ...)
+{
+    uint32_t a[PNX_GCALL_MAXARGS];
+    unsigned i;
+    va_list ap;
+    if (n > PNX_GCALL_MAXARGS) {
+        fprintf(stderr, "pnx_gcall_at: %u words to 0x%08x is more than %u\n", n, target, PNX_GCALL_MAXARGS);
+        abort();
+    }
+    va_start(ap, n);
+    for (i = 0; i < n; i++)
+        a[i] = va_arg(ap, uint32_t);
+    va_end(ap);
+    return pnx_gcall_core(1, esp, target, mask, eax, ecx, edx, n, a);
 }

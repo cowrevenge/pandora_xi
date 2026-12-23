@@ -13,7 +13,7 @@ void YkWndItemCtrlPlnt_YkWndItemCtrlPlnt_sort_plant_items(uint32_t param_1, uint
     uint16_t uVar1;
     pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, in_eax) + (84))), 0x10u, 0u, 0u, 0u, 0u);
       KmItem_SortSet(XI_CAST(unsigned char *, (*out_ecx)), 0u, 1u);
-      uVar1 = YkWndList_GetCurPos(XI_CAST(unsigned char *, (*out_ecx)), in_eax, 0u, (*out_edx), &pnx_callee_ecx);
+      uVar1 = YkWndList_GetCurPos(XI_CAST(unsigned char *, (*out_ecx)), in_eax, (*out_ecx), (*out_edx), &pnx_callee_ecx);
       xi_st16(XI_PTR(unsigned char *, param_1) + (10), (uint16_t)(uVar1));
       return;
 /* COW_LIFTED END */

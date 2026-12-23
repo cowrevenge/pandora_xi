@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void YkWindows_do_GetButtonStatus(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_edx);
+void YkWindows_do_GetButtonStatus(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx);

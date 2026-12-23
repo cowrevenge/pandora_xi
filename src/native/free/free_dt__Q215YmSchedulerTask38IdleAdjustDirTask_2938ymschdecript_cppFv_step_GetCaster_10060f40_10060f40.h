@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void free_dt__Q215YmSchedulerTask38IdleAdjustDirTask_2938ymschdecript_cppFv_step_GetCaster_10060f40(unsigned char *self, uint32_t in_edx, uint32_t *out_edx);
+void free_dt__Q215YmSchedulerTask38IdleAdjustDirTask_2938ymschdecript_cppFv_step_GetCaster_10060f40(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx);

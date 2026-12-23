@@ -10,12 +10,11 @@
 #include "GNString__copyData_101092c0.h"
 #include "fn_103128b2_103128b2.h"
 
-uint32_t FDtDataSet_ParseLine(unsigned char *self, uint32_t arg4, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t FDtDataSet_ParseLine(unsigned char *self, uint32_t arg4, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t cf;
     uint32_t eax;
     uint32_t ebx;
@@ -65,7 +64,7 @@ uint32_t cf;
     }
     *out_ebx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-20)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t1 = GNString_GetAt(XI_CAST(unsigned char *, arg2), 0x1036bf24u, ebx);
     t2 = (*out_ecx);
     t3 = (*out_edx);
@@ -88,8 +87,8 @@ uint32_t cf;
 L_1010b4e8: ;
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t4 = (fn_103128b2(eax), 0u);
+    pnx_esp = pnx_sp0_src - 0x14u;
+    t4 = (fn_103128b2(eax, (pnx_esp - 0x8u)), 0u);
     t5 = (*out_edx);
     *out_ebx = (uint32_t)(uintptr_t)(self);
     *out_edx = t5;
@@ -108,8 +107,8 @@ L_1010b4e8: ;
     edi = t4;
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t9 = (FDtDataSet_fn_101085e0(0x94u, eax, 0u, ebx, edi, esi, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    pnx_esp = pnx_sp0_src - 0x14u;
+    t9 = (FDtDataSet_fn_101085e0(0x94u, eax, 0u, ebx, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t10 = (*out_edx);
     if (t9 == 0u)
     {
@@ -119,7 +118,7 @@ L_1010b4e8: ;
     eax = t9;
     edx = t10;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
+    pnx_esp = pnx_sp0_src - 0x14u;
     t11 = (FDtSelectionNode_ctor(eax, edi, esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t12 = (*out_edx);
     eax = t11;
@@ -152,7 +151,7 @@ L_1010b4e3: ;
 L_1010b525: ;
     *out_ebx = (uint32_t)(uintptr_t)(self);
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
+    pnx_esp = pnx_sp0_src - 0x14u;
     t13 = GNString_GetAt(XI_CAST(unsigned char *, arg2 + 8u), 0x1036bf3cu, ebx);
     t14 = (*out_ecx);
     t15 = (*out_edx);
@@ -166,8 +165,8 @@ L_1010b525: ;
     edx = t15;
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t16 = (FDtDataSet_fn_101085e0(0x6cu, eax, 0u, ebx, edi, esi, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    pnx_esp = pnx_sp0_src - 0x14u;
+    t16 = (FDtDataSet_fn_101085e0(0x6cu, eax, 0u, ebx, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t17 = (*out_edx);
     if (t16 == 0u)
     {
@@ -177,7 +176,7 @@ L_1010b525: ;
     eax = t16;
     edx = t17;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
+    pnx_esp = pnx_sp0_src - 0x14u;
     t18 = (FDtQuestionNode_ctor(eax, edi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t19 = (*out_edx);
     eax = t18;
@@ -185,8 +184,8 @@ L_1010b525: ;
     goto L_1010b553;
 L_1010b57f: ;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ebx) + (0))) + (0))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ebx), 1u);
+    pnx_esp = pnx_sp0_src - 0x14u;
+    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ebx) + (0))) + (0))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ebx), 1u);
     t20 = (*out_edx);
     edx = t20;
 L_1010b587: ;
@@ -205,8 +204,8 @@ L_1010b591: ;
     }
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t21 = (FDtDataSet_fn_101085e0(0xcu, eax, 0u, ebx, edi, esi, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    pnx_esp = pnx_sp0_src - 0x14u;
+    t21 = (FDtDataSet_fn_101085e0(0xcu, eax, 0u, ebx, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t22 = (*out_edx);
     if (t21 == 0u)
     {
@@ -222,7 +221,7 @@ L_1010b591: ;
         xi_st32(XI_PTR(unsigned char *, eax) + (4), (uint32_t)(0u));
     }
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
+    pnx_esp = pnx_sp0_src - 0x14u;
     (FDtDataSet_link_node_after(eax, XI_CAST(uint32_t *, esi)), 0u);
     t23 = (*out_edx);
     xi_st16(self + (50), (uint16_t)((uint16_t)(xi_ld16(self + (50)) + 1u)));
@@ -236,8 +235,8 @@ L_1010b591: ;
         xi_st32(self + (40), (uint32_t)(edi));
     }
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    GNString__copyData(XI_CAST(unsigned char *, arg4), 0x1036bf34u, 0u, eax, ebx, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    pnx_esp = pnx_sp0_src - 0x14u;
+    GNString__copyData(XI_CAST(unsigned char *, arg4), 0x1036bf34u, 0u, eax, ebx, edx, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t24 = (*out_edx);
     *out_ebx = in_ebx;
     *out_edx = t24;
@@ -246,7 +245,7 @@ L_1010b5e6: ;
 L_1010b5ea: ;
     *out_ebx = (uint32_t)(uintptr_t)(self);
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
+    pnx_esp = pnx_sp0_src - 0x14u;
     t25 = GNString_GetAt(XI_CAST(unsigned char *, arg2 + 8u), 0x1036bf2cu, ebx);
     t26 = (*out_ecx);
     t27 = (*out_edx);
@@ -261,8 +260,8 @@ L_1010b5ea: ;
     if (edi == 0u) goto L_1010b587;
     *out_eax = eax;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t28 = (FDtDataSet_fn_101085e0(0x18u, eax, 0u, ebx, edi, esi, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    pnx_esp = pnx_sp0_src - 0x14u;
+    t28 = (FDtDataSet_fn_101085e0(0x18u, eax, 0u, ebx, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t29 = (*out_edx);
     if (t28 == 0u)
     {
@@ -272,7 +271,7 @@ L_1010b5ea: ;
     eax = t28;
     edx = t29;
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
+    pnx_esp = pnx_sp0_src - 0x14u;
     t30 = (FDtLink_ctor(eax, edi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t31 = (*out_ecx);
     t32 = (*out_edx);
@@ -286,8 +285,8 @@ L_1010b5ea: ;
     edx = t32;
     esi = t30;
     *out_eax = eax;
-    xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    t33 = (FDtDataSet_fn_101085e0(0xcu, eax, 0u, ebx, edi, esi, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    pnx_esp = pnx_sp0_src - 0x14u;
+    t33 = (FDtDataSet_fn_101085e0(0xcu, eax, 0u, ebx, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     if (t33 == 0u)
     {
         eax = 0u;
@@ -323,8 +322,8 @@ L_1010b5ea: ;
         xi_st32(self + (76), (uint32_t)(edi));
     }
     *out_edx = edx;
-    xi_st32(pnx_sp0 + (20), xi_ld32(pnx_sp0 + (-20)));
-    GNString__copyData(XI_CAST(unsigned char *, arg4), 0x1036bf2cu, 0u, eax, ebx, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    pnx_esp = pnx_sp0_src - 0x14u;
+    GNString__copyData(XI_CAST(unsigned char *, arg4), 0x1036bf2cu, 0u, eax, ebx, edx, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t35 = (*out_edx);
     *out_ebx = in_ebx;
     *out_edx = t35;

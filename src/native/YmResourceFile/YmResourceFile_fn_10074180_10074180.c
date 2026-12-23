@@ -2,11 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmResourceFile_fn_10074180_10074180.h"
 
-void YmResourceFile_fn_10074180(uint32_t pnx_entry, struct YmResourceFile *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_edx, uint32_t *out_esi)
+void YmResourceFile_fn_10074180(uint32_t pnx_entry, struct YmResourceFile *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ecx, uint32_t pnx_sp0_src, uint32_t *out_edx, uint32_t *out_esi)
 {
-    unsigned char pnx_frame[76];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 36;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 uint32_t eax;
     uint32_t edx;
     uint32_t t1;
@@ -15,17 +13,17 @@ uint32_t eax;
     ;
     switch (pnx_entry)
     {
-    case 0x10074188u: self = XI_CAST(struct YmResourceFile *, in_ecx); edx = in_edx; goto E_10074188;
-    case 0x1007418cu: self = XI_CAST(struct YmResourceFile *, in_ecx); edx = in_edx; goto E_1007418c;
-    case 0x1007418eu: self = XI_CAST(struct YmResourceFile *, in_ecx); edx = in_edx; goto E_1007418e;
-    case 0x10074196u: self = XI_CAST(struct YmResourceFile *, in_ecx); edx = in_edx; *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10074196;
-    case 0x1007419au: self = XI_CAST(struct YmResourceFile *, in_ecx); edx = in_edx; *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1007419a;
-    case 0x1007419eu: self = XI_CAST(struct YmResourceFile *, in_ecx); edx = in_edx; *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1007419e;
-    case 0x100741a0u: self = XI_CAST(struct YmResourceFile *, in_ecx); edx = in_edx; *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100741a0;
-    case 0x100741aau: self = XI_CAST(struct YmResourceFile *, in_ecx); edx = in_edx; *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100741aa;
-    case 0x100741aeu: self = XI_CAST(struct YmResourceFile *, in_ecx); edx = in_edx; *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100741ae;
-    case 0x100741c5u: eax = in_eax; self = XI_CAST(struct YmResourceFile *, in_ecx); edx = in_edx; *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100741c5;
-    case 0x100741cfu: eax = in_eax; edx = in_edx; *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100741cf;
+    case 0x10074188u: self = XI_CAST(struct YmResourceFile *, in_ecx); edx = (*out_edx); goto E_10074188;
+    case 0x1007418cu: self = XI_CAST(struct YmResourceFile *, in_ecx); edx = (*out_edx); goto E_1007418c;
+    case 0x1007418eu: self = XI_CAST(struct YmResourceFile *, in_ecx); edx = (*out_edx); goto E_1007418e;
+    case 0x10074196u: self = XI_CAST(struct YmResourceFile *, in_ecx); edx = (*out_edx); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10074196;
+    case 0x1007419au: self = XI_CAST(struct YmResourceFile *, in_ecx); edx = (*out_edx); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1007419a;
+    case 0x1007419eu: self = XI_CAST(struct YmResourceFile *, in_ecx); edx = (*out_edx); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1007419e;
+    case 0x100741a0u: self = XI_CAST(struct YmResourceFile *, in_ecx); edx = (*out_edx); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100741a0;
+    case 0x100741aau: self = XI_CAST(struct YmResourceFile *, in_ecx); edx = (*out_edx); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100741aa;
+    case 0x100741aeu: self = XI_CAST(struct YmResourceFile *, in_ecx); edx = (*out_edx); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100741ae;
+    case 0x100741c5u: eax = in_eax; self = XI_CAST(struct YmResourceFile *, in_ecx); edx = (*out_edx); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100741c5;
+    case 0x100741cfu: eax = in_eax; edx = (*out_edx); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100741cf;
     default: break;
     }
 E_10074180:

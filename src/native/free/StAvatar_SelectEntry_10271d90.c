@@ -4,11 +4,10 @@
 #include "StAvatar_StoreEntry_10271d20.h"
 #include "StAvatar_StoreParams_10271cc0.h"
 
-void StAvatar_SelectEntry(uint32_t arg1, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void StAvatar_SelectEntry(uint32_t arg1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char pnx_frame[72];
-    memset(pnx_frame, 0, sizeof pnx_frame);
-    unsigned char *const pnx_sp0 = pnx_frame + 32;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -28,7 +27,7 @@ uint32_t eax;
     uint32_t t9;
     if ((XI_GLOBAL(uint32_t, 0x1099b128u)) != 0xdu)
     {
-        xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (0)));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         (StAvatar_StoreEntry(), 0u);
     }
     t1 = xi_ld32(XI_PTR(unsigned char *, 0x103b1c30u + arg1 * 0x24u));
@@ -42,10 +41,10 @@ uint32_t eax;
     t9 = xi_ld32(XI_PTR(unsigned char *, 0x103b1c10u + arg1 * 0x24u));
     *out_ecx = t7;
     *out_edx = t8;
-    xi_st32(pnx_sp0 + (0), xi_ld32(pnx_sp0 + (-4)));
+    pnx_esp = pnx_sp0_src - 0x0u;
     (StAvatar_StoreParams(t9, t8, t7, t6, t5, t4, t3, t2, t1), 0u);
-    t10 = in_ecx;
-    t11 = in_edx;
+    t10 = (*out_ecx);
+    t11 = (*out_edx);
     if (((XI_GLOBAL(uint32_t, 0x1099b0d8u)) >> 8u & 2u) != 0u)
     {
         eax = (XI_GLOBAL(uint32_t, 0x1099b0d8u));
@@ -54,12 +53,12 @@ uint32_t eax;
         *out_eax = eax;
         *out_ecx = ecx;
         *out_edx = edx;
-        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-4)));
-        t12 = pnx_gcall(0x10271300u, 0x0u, 0u, 0u, 0u, 5u, 0u, 0u, 0u, 0u, 1u);
-        t13 = in_ecx;
-        t14 = in_edx;
-        xi_st32(pnx_sp0 + (4), xi_ld32(pnx_sp0 + (-24)));
-        pnx_gcall(0x10271300u, 0x0u, 0u, 0u, 0u, 5u, 0u, 0u, 0u, 0u, 1u);
+        pnx_esp = pnx_sp0_src - 0x4u;
+        t12 = pnx_gcall_at(pnx_esp, 0x10271300u, 0x0u, 0u, 0u, 0u, 5u, 0u, 0u, 0u, 0u, 1u);
+        t13 = (*out_ecx);
+        t14 = (*out_edx);
+        pnx_esp = pnx_sp0_src - 0x4u;
+        pnx_gcall_at(pnx_esp, 0x10271300u, 0x0u, 0u, 0u, 0u, 5u, 0u, 0u, 0u, 0u, 1u);
     }
     XI_GLOBAL(uint32_t, 0x1099b128u) = (uint32_t)(arg1);
 ;

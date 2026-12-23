@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t reset_global_state_small_a(float arg_0x4);
+uint32_t reset_global_state_small_a(uint32_t pnx_sp0_src, float arg_0x4);
