@@ -1,5 +1,9 @@
 # Plan
 
+**Superseded on ordering (not content) by docs/GOAL.md + docs/SYSTEM.md, 2026-12-23: a working
+prototype in DAYS, executed by the operator agent as lanes scoped to the boot call graph, with
+the judge running as a background farm.**
+
 Machine work end to end. The only step that needs care is step 1, everything after it is generated and judged.
 
 ## Where the code starts (scan of vendor src/lifted, 21,509 units, Dec 2026)

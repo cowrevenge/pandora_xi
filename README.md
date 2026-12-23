@@ -81,6 +81,11 @@ The real code comes from `vendor/cow_ffxi_disassembly` (FFXiMain.dll as proven C
 This repo does not change that code. It reads it, types it, and writes new native C next to it.
 
 ## Done when
+**Operative goal 2026-12-23: working prototype in DAYS — see docs/GOAL.md (D1–D5) and
+docs/SYSTEM.md (operator runbook). The operator agent executes; goose is retired from this repo
+for the campaign. Until the prototype stands, the universe of work is the boot call graph;
+tree-wide judge gold is farm output, not the goal.**
+
 1. One source tree builds 64-bit Windows and 64-bit Linux.
 2. It logs in to a LandSandBoat server, loads zones and characters, and plays like retail.
 3. Every function is proven to behave like the original (the same judge as the disassembly).
