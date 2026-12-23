@@ -49,6 +49,17 @@ VERDICTS = os.path.join(ROOT, 'build', 'judge', 'verdicts.json')
 DEFAULT_VERDICTS = VERDICTS
 PROVER = os.path.join('tools', 'cow', 'ghidra', 'lift_proof.py')
 
+
+def _prove_timeout():
+    """CAMPAIGN (docs/SYSTEM.md): every spawn this file owns is capped so a hung chunk costs the row,
+    not an hour: a timed-out compile/link/prover is booked NO_ANSWER (re-askable), never a verdict.
+    Read at CALL time, not import: the farm launches with PNX_PROVER_TIMEOUT=600; default keeps the
+    old 3600 for everything that runs this file outside the farm."""
+    try:
+        return max(30.0, float(os.environ.get('PNX_PROVER_TIMEOUT') or 3600))
+    except ValueError:
+        return 3600.0
+
 VENDOR_WORKING = os.environ.get(
     'COW_VENDOR_WORKING', r'D:\Projects\ffxi_disassembly\Cow_kuluu_xi_anything')
 
@@ -1123,7 +1134,7 @@ def run(entries):
     if _chunk:
         cmd += ['--chunk', str(int(_chunk))]
     p = subprocess.run(cmd, cwd=VENDOR_WORKING, env=env, capture_output=True, text=True,
-                       timeout=3600)
+                       timeout=_prove_timeout())
     txt = (p.stdout or '') + (p.stderr or '')
     for line in txt.splitlines():
         if re.search(r'TIERS|LIFT PROOF|error C|LNK\d+|no lifted_bridges', line):
@@ -1330,7 +1341,22 @@ def judge_x86(entries):
         cmd = _resolve(cmd, env)
         try:
             p = subprocess.run(cmd, cwd=VENDOR_WORKING, capture_output=True, text=True,
-                               encoding='utf-8', errors='replace', env=env)
+                               encoding='utf-8', errors='replace', env=env,
+                               timeout=_prove_timeout())
+        except subprocess.TimeoutExpired:
+            # CAMPAIGN: a compile that outlives the cap is a MACHINERY answer, not a verdict: the
+            # caller books compile_blocked, re-asks the row alone, and no core is held for an hour.
+            _to244 = 'TIMEOUT after %.0fs: cl on %d source(s)\n' % (_prove_timeout(), len(srcs))
+            for _s244 in srcs:
+                try:
+                    _lp244 = os.path.join(
+                        objdir, os.path.splitext(os.path.basename(_s244))[0] + '.log')
+                    with open(_lp244, 'w', encoding='utf-8') as _fh244:
+                        _fh244.write(_to244)
+                except OSError:
+                    pass
+            print('  ' + _to244.strip(), flush=True)
+            return _to244, 1
         except ValueError as _ve202:
             # CreateProcess refused our environment. The row must not be punished for it: retry with the
             # variable the prover also defaults safely without, and let the link say what it can really say.
@@ -1339,7 +1365,8 @@ def judge_x86(entries):
             env = dict(env)
             env.pop('COW_LIFT_EXTRA_SRCS', None)
             p = subprocess.run(cmd, cwd=VENDOR_WORKING, capture_output=True, text=True,
-                               encoding='utf-8', errors='replace', env=env)
+                               encoding='utf-8', errors='replace', env=env,
+                               timeout=_prove_timeout())
         _out244 = (p.stdout or '') + '\n' + (p.stderr or '')
         if p.returncode != 0:
             # PASS 244: lift_proof names <objdir>/<source>.log when a source fails, and this replacement
@@ -1370,9 +1397,14 @@ def judge_x86(entries):
         with open(rsp, 'w', encoding='utf-8') as fh:
             for x in args:
                 fh.write(('"%s"' % x if ' ' in x else x) + '\n')
-        p = subprocess.run(_resolve(['link', '@%s' % rsp], env), cwd=VENDOR_WORKING,
-                           capture_output=True, text=True, encoding='utf-8', errors='replace',
-                           env=env)
+        try:
+            p = subprocess.run(_resolve(['link', '@%s' % rsp], env), cwd=VENDOR_WORKING,
+                               capture_output=True, text=True, encoding='utf-8', errors='replace',
+                               env=env, timeout=_prove_timeout())
+        except subprocess.TimeoutExpired:
+            # CAMPAIGN: same rule as _cl - a link that outlives the cap is a machinery answer (re-asked),
+            # not a verdict.
+            return 'TIMEOUT after %.0fs: link %s\n' % (_prove_timeout(), exe), 1
         return (p.stdout or '') + '\n' + (p.stderr or ''), p.returncode
 
     LP._cl, LP._link = _cl, _link
@@ -1546,7 +1578,7 @@ def poison_control(entries, verdicts):
         if _chunk:
             cmd += ['--chunk', str(int(_chunk))]
         subprocess.run(cmd, cwd=VENDOR_WORKING, env=env, capture_output=True, text=True,
-                       timeout=3600)
+                       timeout=_prove_timeout())
         still_gold = 0
         if not os.path.exists(out):
             print('  poison control: the prover wrote no verdict file - the control did not run, '
