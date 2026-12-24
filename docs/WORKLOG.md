@@ -18589,3 +18589,18 @@ so the two are alternatives for this class. It is off because it took an exposed
 (`101cc4c0` faults at state 17 under a stub) - the stub does not yet reproduce the callee's guest state. Fixing
 `101cc4c0` is the gate to turning Phase 1 on, and this narrow-word finding is likely part of that same gap.
 
+
+## 2026-12-24 campaign256 (operator): DLL-side tail seam
+pass-189 seam wrappers (pnx_tail_<tgt>_<entry>) are DEFINED only in the shim (judge-build). The product link now carries generated defs (build/gen_seam_defs256.py -> runtime/pnx_tail_dll.c, 650 wrappers) = direct C call to the callee as its header declares. The shim's ret-pop/eax bookkeeping is judge-Guest-only; these 650 wrappers are the FIRST test set for the x64-side differential (GOAL_VS_THEIRS #4).
+
+## 2026-12-24 campaign256 (operator): four SP0VAL re-render misses, hand-fixed
+nativeize.py's SP0VAL re-render missed 4 call sites (they refused to compile after 3 quarantine rounds, all files GENERATED - hand edit is a booked deviation):
+* rand_103149e0.c/.h: stale sibling of its own twin fn_103149e0_103149e0.c (same vendor unit, older renderer shape: 9-arg free_getptd call, machine_edx idiom). Aligned to the twin exactly; nothing includes rand_103149e0.h, so no caller drift.
+* ntTcpDLLRequestShutDown_101157e0.c: nt_queue_push call missing the new pnx_sp0_src word -> passed (pnx_esp - 0x4u), the house pattern of every healthy getptd/step caller.
+* YkWndSearchMenuZone_menu_arealist_step_SetItem_1020f290.c: inner_step_a call missing pnx_sp0_src (params are (pnx_sp0_src, arg_0x4)) -> same pattern.
+* FsHistory_setString_101a1580.c: block-scope rename miss, dest used undeclared in the second block -> declared at first use in that block.
+FOLLOW-UP (generator, not blocking): teach nativeize.py these call shapes so the next full re-render reproduces them; until then a whole-tree re-render can resurrect these 4 failures - quarantine256 rounds catch that but do not fix it.
+All 4 compile clean x64+x86 via tools/build.compile_unit.
+
+## 2026-12-24 campaign256 (operator): product side of the pnx_mach build contract
+pnx_mach.h (generated, read-only) requires the BUILD to provide pnxm_cow_bridge_indirect / pnxm_rt_call_indirect / pnxm_rt_fatal / pnxm_rt_cpuid / pnxm_rt_rdtsc / pnxm_guest_call{,_at} / pnxm_guest_thiscall{,_at}. Judge lane: runtime/pnx_mach_judge.c. Product lane was MISSING - the last 5 link errors. runtime/pnxm_product.c now stands in the DLL: installable hooks (M1 host64 installs owners: registry table + machine tier), unset = stop loudly with the address, never an invented value (the pnx_gcall.c law). The 338 machine-model units get their boot answer from platform/host64, not from a stub.
