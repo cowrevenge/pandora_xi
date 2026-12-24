@@ -2,76 +2,76 @@
 
 <!-- PANDORA-STATUS:BEGIN -->
 
-## Pandora XI: 100.0% native, 15.2% judged gold on the 32-bit judge (3,260 gold of 11,735 judged there), pass rate 27.8% (gold / judged). 3,197 of that gold survived the sabotage control on that judge.
+## Pandora XI: 93.5% native, 16.9% judged gold on the 32-bit judge (3,636 gold of 17,156 judged there), pass rate 21.2% (gold / judged). 3,551 of that gold survived the sabotage control on that judge.
 
-Measured at commit 89f1ea20d, 2026-12-20 14:52 JST. Every number on this board is recounted from the tree and the verdict stores on this run; something that could not be measured this run shows NOT MEASURED rather than the value an earlier board printed.
+Measured at commit e1e221509, 2026-12-24 13:23 JST. Every number on this board is recounted from the tree and the verdict stores on this run; something that could not be measured this run shows NOT MEASURED rather than the value an earlier board printed.
 
-x64 DLL: LINKED (32,486 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by existing objects on disk (all 21,505 units on disk)
+x64 DLL: LINKED (32,436 objects) | x64 errors 0 | pointer-width warnings 0 (the family is -Werror; 0 of those errors name a pointer-width cast) | x86 errors 0 | measured by full build (all 20,106 units on disk)
 
 ```
-native   #################### 100.0%  21,497 / 21,505 functions
-judged   ###.................  15.2%  3,260 / 21,505  (32-bit judge; 11,735 rows judged there)
+native   ###################.  93.5%  20,106 / 21,505 functions
+judged   ###.................  16.9%  3,636 / 21,505  (32-bit judge; 17,156 rows judged there)
 typed    ##################..  89.9%  462 / 514 classes
 ```
 
 | | count | share |
 | :-- | --: | --: |
-| Native typed C (no Guest*, rd32/wr32, sp0) | 21,497 | 100.0% |
-| of which judged gold (x64 backlog store) | 4,858 | 22.6% |
-| compiled x64, not judged yet | 16,647 | 77.4% |
+| Native typed C (no Guest*, rd32/wr32, sp0) | 20,106 | 93.5% |
+| of which judged gold (x64 backlog store) | 4,858 | 24.2% |
+| compiled x64, not judged yet | 15,248 | 70.9% |
 | judged, failed (vendor lift is the reference) | 7,564 | 35.2% |
-| still vendor lift, not native yet | 8 | 0.0% |
+| still vendor lift, not native yet | 1,399 | 6.5% |
 | All of FFXiMain (vendor lifted units) | 21,505 | 100% |
 | | |
 | :-- | --: |
 | **judged gold** (from build/judge/verdicts.json: the queue runs the x64 prover) | 4,882 |
 | judged, failed | 7,564 |
 | not judged yet | 9,059 |
-| 32-bit judge (build/judge/verdicts_x86.json): gold | 3,260 |
-| of those, survived the sabotage control on THAT judge | 3,197 |
-| rows judged on the 32-bit judge so far | 11,735 |
-| gold rows re-proved against the bytes on disk this run | 2,842 of 3,260 |
-| machine-model tier (guess until the 32-bit judge says gold) | 270 |
-|   pnxm_ externs the x64 link leaves unresolved | pnxm_rt_call_indirect, pnxm_rt_cpuid |
-| gold rows still current against the code they LINKED | 3,095 of 3,260 (165 re-ask pending) |
+| 32-bit judge (build/judge/verdicts_x86.json): gold | 3,636 |
+| of those, survived the sabotage control on THAT judge | 3,551 |
+| rows judged on the 32-bit judge so far | 17,156 |
+| gold rows re-proved against the bytes on disk this run | 3,112 of 3,636 |
+| machine-model tier (guess until the 32-bit judge says gold) | 158 |
+|   pnxm_ externs the x64 link leaves unresolved | none |
+| gold rows still current against the code they LINKED | 3,418 of 3,636 (218 re-ask pending) |
 | pass 189 tail-call seam group (650 rows): gold 62, control-trusted 54, judged there 314 | 62 |
-| raw call (a unit that still calls a constant address is not native) | 2,857 |
-| not converted (no unit on disk) | 0 |
+| raw call (a unit that still calls a constant address is not native) | 2,254 |
+| not converted (no unit on disk) | 1,399 |
 
 Pass rate by kind (these lenses overlap; a unit can have a frame and make calls). Counted from the
-unit texts on disk this run; gold and judged are the 32-bit judge, 11,735 rows judged there.
-  leaf: no calls, no raw call, no pnx_frame   6,288 units   2,939 gold   3,742 judged there   78.5%
-  makes calls to another unit by name        10,921 units     138 gold   5,803 judged there    2.4%
-  calls through a raw address                 2,857 units       7 gold   1,547 judged there    0.5%
-  has pnx_frame                               9,900 units      92 gold   5,062 judged there    1.8%
-  x87                                         1,791 units     127 gold     977 judged there   13.0%
+unit texts on disk this run; gold and judged are the 32-bit judge, 17,156 rows judged there.
+  leaf: no calls, no raw call, no pnx_frame   7,154 units   3,288 gold   4,819 judged there   68.2%
+  makes calls to another unit by name        10,182 units     170 gold   8,862 judged there    1.9%
+  calls through a raw address                 2,254 units      10 gold   2,182 judged there    0.5%
+  has pnx_frame                                  34 units       0 gold      34 judged there    0.0%
+  x87                                         1,690 units     170 gold   1,500 judged there   11.3%
 
-Raw-address call sites left: 7,019 (in 2,857 units, 1,547 distinct targets) - counted this run from the emitted `((uint32_t (*)(...))(uintptr_t)0xX)(` form
-Fixed-offset accesses left: 49,767 (XI_PTR/XI_PTRP/XI_CAST expressions containing a constant offset, in 9,234 units) - counted this run
+Raw-address call sites left: 5,227 (in 2,254 units, 1,076 distinct targets) - counted this run from the emitted `((uint32_t (*)(...))(uintptr_t)0xX)(` form
+Fixed-offset accesses left: 48,453 (XI_PTR/XI_PTRP/XI_CAST expressions containing a constant offset, in 10,007 units) - counted this run
 Classes offset-free / total: 0 / 514
 
 
 | | |
 | :-- | --: |
-| Units on disk (generated, incl. 8 still guest-shaped and listed) | 21,505 |
+| Units on disk (generated, incl. 0 still guest-shaped and listed) | 20,106 |
 | Registry entries (what nativeize shipped) | 21,505 |
 | Classes typed / total known | 462 / 514 |
 | Fields typed (pointer / float / int) | 671 / 470 / 4,370 |
 | Unknown fields | 1,193 |
 | Conflicts | 0 |
 | FIXUPS.csv rows (DAT loader work) | 1,247 |
-| HAZARDS.csv rows | 527,842 |
+| HAZARDS.csv rows | 539,910 |
 
-Biggest blockers (top 6, units each, from native_refusals.csv): guest call: bridge target not native yet 72 | guest plumbing left after rewrite 62 | esp used beyond a push or a slot 44 | no cow_fn_<e>(Guest*) body 17 | callee 0x102f7710 reads/writes machine registers 8 | callee 0x10080dc0 not native yet (cow_cdecl) 5
+Biggest blockers (top 6, units each, from native_refusals.csv): guest call: bridge target not native yet 75 | guest plumbing left after rewrite 66 | esp used beyond a push or a slot 44 | SP0VAL 10 | callee 0x102f7710 reads/writes machine registers 9 | callee 0x10080dc0 not native yet (cow_cdecl) 7
 
-Open items: judge harness DONE | float rule (docs/FLOAT_RULE.md) WRITTEN | loaders (step 3) STARTED | platform (step 4) NOT STARTED | renderer (step 5) NOT STARTED
+Open items: judge harness DONE | float rule (docs/FLOAT_RULE.md) WRITTEN | loaders (step 3) STARTED | platform (step 4) STARTED | renderer (step 5) NOT STARTED
 
 Composition check (goal: every 10 passes): last run pass 254 at 2026-12-20 | rows 43 | gold under BOTH arms 41 | FAILURES with the real callee 2 [10003040,10112380] | reference stub actually fired 4/43
-Last pass: pass 255 | class: pass 255: RELEASED the guard PNX_FP_STUBARM255 (tools/judge_native.py - verdict_fingerprint_220 now hashes the reference-stub arm the prover is actually handed) and GATED PNX_PASTE_ANCHOR255 (the fix that makes the stub finally fire for 3,563 rows) because its own gold arm vetoed releasing it. No unit, header, type or registry row moved - reference stubs are judge-build only | group taken: Phase 1's own promise (judge every unit on its own body with every call answered by a reference stub), pulled from two composition rows that would not explain themselves. Measured: 8,356 shims spell the entry cow_lift_ and nothing else; 3,563 of those make a by-name call, so their reference stub was WANTED and never fired (1,698 fail, 1,598 never judged, 127 error, 98 nocompile, 10 gold). And the fingerprint that exists to catch that was blind: flipping the anchor changed what four gold rows compiled and left all four hashes identical | rule changed: guard first, rule second. The guard adds the compiled stub arm to the fingerprint ONLY when the paste lands and changes the shim - surgical, because a marker added before deciding would have moved every row and put ~5,400 unchanged rows in the queue, and only the 40/40 "unchanged against HEAD" known answer caught that. The anchor rule is correct and gated: which spelling the station wrote is a fact about an artefact, not the model claim PNX_STUB_SEAM222 still guards, so it reads the file instead of predicting it. guard known answers, asserted inside the apply gate and compared against `git show HEAD:tools/judge_native.py` loaded as a second module (OFF is HEAD by construction): 4/4 stub-compiling rows move their hash, 40/40 no-stub rows keep the identical hash, the hash is always 16 hex even for unreadable files, and REF_STUBS off keeps the pre-255 bytes. anchor control (build/control_pasteanchor255.py, in process, SKIP_EARLY=0 so no arm was carried): 1 population PASS 3563; 2 attributable PASS; 3 shape PASS; 7b judge still links PASS; 4 predicate-says-NO PASS with 4 real refusals found in 32 scanned rows; 5 can-fail PASS 250/250 on the station's own path; 6 no-drift(gold) FAIL - lost 1007aab0 to fail/edx once its stub finally fires. Its callees are gold too, so caller and callee agree with each other and not with the original: a correlated model error, booked in notes/COMPOSITION.csv beside 10003040 and 10112380. Three of my arms lied first: arm 5 tested the paste in isolation (the station pastes only `if stub_src:` - 131 phantom movers); arm 4 would have passed with nothing to test; and my gold probe set PNX_REF_STUBS in the environment though that constant is read at import, so both arms measured the same thing - the third fake-OFF-arm bug today, so every switch a control flips now reads at call time | 0 native, 0 gold, x64 errors ? -> ?  |  groups in notes/WALL.md: 8 (level-2 headings)
+Last pass: pass 255 (recorded at 89f1ea20d; this board at e1e221509) | class: pass 255: RELEASED the guard PNX_FP_STUBARM255 (tools/judge_native.py - verdict_fingerprint_220 now hashes the reference-stub arm the prover is actually handed) and GATED PNX_PASTE_ANCHOR255 (the fix that makes the stub finally fire for 3,563 rows) because its own gold arm vetoed releasing it. No unit, header, type or registry row moved - reference stubs are judge-build only | group taken: Phase 1's own promise (judge every unit on its own body with every call answered by a reference stub), pulled from two composition rows that would not explain themselves. Measured: 8,356 shims spell the entry cow_lift_ and nothing else; 3,563 of those make a by-name call, so their reference stub was WANTED and never fired (1,698 fail, 1,598 never judged, 127 error, 98 nocompile, 10 gold). And the fingerprint that exists to catch that was blind: flipping the anchor changed what four gold rows compiled and left all four hashes identical | rule changed: guard first, rule second. The guard adds the compiled stub arm to the fingerprint ONLY when the paste lands and changes the shim - surgical, because a marker added before deciding would have moved every row and put ~5,400 unchanged rows in the queue, and only the 40/40 "unchanged against HEAD" known answer caught that. The anchor rule is correct and gated: which spelling the station wrote is a fact about an artefact, not the model claim PNX_STUB_SEAM222 still guards, so it reads the file instead of predicting it. guard known answers, asserted inside the apply gate and compared against `git show HEAD:tools/judge_native.py` loaded as a second module (OFF is HEAD by construction): 4/4 stub-compiling rows move their hash, 40/40 no-stub rows keep the identical hash, the hash is always 16 hex even for unreadable files, and REF_STUBS off keeps the pre-255 bytes. anchor control (build/control_pasteanchor255.py, in process, SKIP_EARLY=0 so no arm was carried): 1 population PASS 3563; 2 attributable PASS; 3 shape PASS; 7b judge still links PASS; 4 predicate-says-NO PASS with 4 real refusals found in 32 scanned rows; 5 can-fail PASS 250/250 on the station's own path; 6 no-drift(gold) FAIL - lost 1007aab0 to fail/edx once its stub finally fires. Its callees are gold too, so caller and callee agree with each other and not with the original: a correlated model error, booked in notes/COMPOSITION.csv beside 10003040 and 10112380. Three of my arms lied first: arm 5 tested the paste in isolation (the station pastes only `if stub_src:` - 131 phantom movers); arm 4 would have passed with nothing to test; and my gold probe set PNX_REF_STUBS in the environment though that constant is read at import, so both arms measured the same thing - the third fake-OFF-arm bug today, so every switch a control flips now reads at call time | 0 native, 0 gold, x64 errors ? -> ?  |  groups in notes/WALL.md: 8 (level-2 headings)
 
 Two numbers on purpose: **native** is what the tree proves about itself (classifier clean);
 **judged gold** is what the 32-bit judge proved equal to the original and that survived the
-sabotage control. Compiled is a third: x64 21,505 ok / 0 fail, x86 21,505 ok / 0 fail.
+sabotage control. Compiled is a third: x64 20,106 ok / 0 fail, x86 20,106 ok / 0 fail.
 
 <!-- PANDORA-STATUS:END -->
 
