@@ -1,15 +1,17 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10210b30.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
-#include "recv_0x040_10210b30.h"
+#include "recv_0x040_shop_appraise_result_10210b30.h"
 #include "YkWndShop_Close_10210840.h"
 #include "gcShopCloseSet_100f8ac0.h"
 #include "operator_delete_10311bf0.h"
 
-void recv_0x040(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void recv_0x040_shop_appraise_result(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
+*out_ecx = (XI_GLOBAL(uint32_t, 0x10664508u));
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */

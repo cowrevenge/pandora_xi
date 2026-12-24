@@ -1,11 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10210aa0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
-#include "YkWndShop_RecvShopSell_10210aa0.h"
+#include "recv_0x03D_shop_sell_window_10210aa0.h"
 #include "CTkInspect_fn_100eb490_100eb490.h"
 #include "YkWndShop_add_sell_item_1020fee0.h"
 #include "system_message_show_formatted_100a1ab0.h"
 
-uint32_t YkWndShop_RecvShopSell(unsigned char *self, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t recv_0x03D_shop_sell_window(unsigned char *self, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
