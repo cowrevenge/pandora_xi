@@ -53,7 +53,14 @@ for _w in PTRW:
     _name = _w[2:] if _w.startswith('-W') else _w
     assert _name and not _name.startswith('W'), _w
     PTRW_AS_ERROR.append('-Werror=' + _name)
-ARCH = {'x64': ['-target', 'x86_64-pc-windows-msvc', '-m64'],
+ARCH = {'x64': ['-target', 'x86_64-pc-windows-msvc', '-m64',
+                # M1 audit 2026-12-24: the x64 product MUST define RT_GUEST_WINDOW (the vendor's
+                # own 64-bit build does - xi_native.h:33). Without it XI_GLOBAL/XI_PTR treat guest
+                # addresses as host addresses, so every lifted unit derefs raw 0x10xxxxxx and the
+                # standalone DLL cannot boot in a 64-bit host (proved: host64 VEH caught an AV at
+                # the UNREBASED 0x104568FC for XI_GLOBAL(0x104568fc)). The x86 judge lane already
+                # passes /DRT_GUEST_WINDOW on its own command line; x64 was the silent half.
+                '-DRT_GUEST_WINDOW'],
         'x86': ['-target', 'i386-pc-windows-msvc', '-m32']}
 
 GUEST_TELLS = [
@@ -117,7 +124,13 @@ def compile_unit(path, arch, extra=None):
 
 SUPPORT = [os.path.join(ROOT, 'runtime', 'xi_image.c'),
            # GCALL PASS: pnx_gcall for the standalone DLL (the judge links runtime/pnx_gcall_judge.c)
-           os.path.join(ROOT, 'runtime', 'pnx_gcall.c')]
+           os.path.join(ROOT, 'runtime', 'pnx_gcall.c'),
+           # M1 audit 2026-12-24: the campaign-green rsp contained these two and the current list
+           # did not - a relink without them fails on every pnx_tail_* seam (defined in
+           # pnx_tail_dll.c) and every pnxm_*_impl installable (defined in pnxm_product.c, whose
+           # header says the standalone x64 DLL links it). They must ride the list, not memory.
+           os.path.join(ROOT, 'runtime', 'pnx_tail_dll.c'),
+           os.path.join(ROOT, 'runtime', 'pnxm_product.c')]
 
 
 def support_objs(arch):

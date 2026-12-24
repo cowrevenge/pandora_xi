@@ -171,7 +171,13 @@ def shards(n):
         except Exception as exc:                                 # noqa: BLE001
             print('  pool %s failed: %r' % (spec, exc), flush=True)
             pool = []
-        pool = [e for e in pool if Q.unanswered(have, e)] if spec.endswith('.json') else pool
+        if os.environ.get('PNX_DRAIN_FORCEPOOL') == '1' and spec.endswith('.json'):
+            pass    # an operator-named file is the pool, full stop (audited 2026-12-24: the
+                    # per-worker mirror union made a genuinely-unjudged 4,349-row pool read
+                    # 'empty' - the rows had ancient no-answer verdicts in old worker stores,
+                    # so the farm re-asked 12.7k already-judged rows at 0 gold/hour instead)
+        else:
+            pool = [e for e in pool if Q.unanswered(have, e)] if spec.endswith('.json') else pool
         total += len(pool)
         if not pool:
             print('  pool %s: empty' % spec, flush=True)
@@ -237,8 +243,23 @@ def merge():
             cur[e] = r
             updated += 1
     tmp = STORE + '.merge'
-    json.dump(cur, open(tmp, 'w'), indent=1)
-    os.replace(tmp, STORE)
+    # Windows: os.replace raises Access-denied (WinError 5) TRANSIENTLY while any reader has STORE
+    # open (the panel polls it). Retry the swap; never crash the supervisor over it - the merged
+    # rows live in tmp and the next cycle takes them, so nothing is lost but an interval.
+    try:
+        json.dump(cur, open(tmp, 'w'), indent=1)
+    except OSError as exc:
+        log('merge: could not write %s (%r) - retrying next cycle' % (tmp, exc))
+        return (added, updated, kept)
+    for _try in range(20):
+        try:
+            os.replace(tmp, STORE)
+            break
+        except PermissionError as exc:
+            time.sleep(0.5)
+    else:
+        log('merge: store swap still locked after 10s (%r) - %s carries the rows, next merge retries'
+            % (exc, tmp))
     try:
         json.dump(cur, open(MIRROR, 'w'), indent=1)
     except OSError:
