@@ -538,7 +538,7 @@ E_10099e5f:
         edx = t49;
 E_10099e92:
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x34u);
-        t53 = (Acter_IsEvent(eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t53 = (Acter_IsEvent((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         if ((uint8_t)t53 == 0u)
         {
             loc_34 = xi_ld32(pnx_sp0 + (-52));

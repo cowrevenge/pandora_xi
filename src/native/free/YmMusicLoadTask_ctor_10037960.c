@@ -72,7 +72,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             xi_st32(XI_PTR(unsigned char *, esi) + (76), (uint32_t)(0x1eu));
             xi_st32(XI_PTR(unsigned char *, esi) + (56), (uint32_t)(0u));
             pnx_esp = pnx_sp0_src - 0xcu;
-            (glow_tasks_walk(esi, 5u, eax, 0u, esi, (pnx_esp - 0x8u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            (glow_tasks_walk(esi, 5u, 0u, esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
         }
     }
     return;

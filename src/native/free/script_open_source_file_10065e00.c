@@ -29,7 +29,7 @@ uint32_t ebp;
     uint32_t t9;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
-    t1 = (fn_1031201e(arg1, 0x1034f7fcu, in_eax, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = (fn_1031201e(arg1, 0x1034f7fcu, (pnx_esp - 0x18u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 != 0u)

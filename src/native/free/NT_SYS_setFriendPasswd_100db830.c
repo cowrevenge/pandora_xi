@@ -3,13 +3,11 @@
 #include "NT_SYS_setFriendPasswd_100db830.h"
 #include "gcLoginSetFriendPasswd_100ef9d0.h"
 
-void NT_SYS_setFriendPasswd(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void NT_SYS_setFriendPasswd(uint32_t param_1, uint32_t param_2, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    gcLoginSetFriendPasswd((*out_ecx));
-      return;
+*out_eax = param_2;
+*out_ecx = param_1;
+*out_eax = gcLoginSetFriendPasswd((*out_ecx));
+return;
 /* COW_LIFTED END */
 }

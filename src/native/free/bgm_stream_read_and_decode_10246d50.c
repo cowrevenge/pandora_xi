@@ -274,7 +274,7 @@ E_10246e4a:
     *out_eax = eax;
     *out_ecx = ebp + 0xbcu;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
-    t12 = (fn_1031201e(ebp + 0xbcu, 0x1034f2d0u, eax, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t12 = (fn_1031201e(ebp + 0xbcu, 0x1034f2d0u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t13 = (*out_ecx);
     eax = t12;
     ecx = t13;

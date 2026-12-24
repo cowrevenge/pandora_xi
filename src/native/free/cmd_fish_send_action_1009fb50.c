@@ -132,7 +132,7 @@ E_1009fbcc:
     pnx_esp = pnx_sp0_src - 0x4u;
     t15 = gcZoneCharID((uint32_t *)(uintptr_t)(out_edx));
     t16 = xi_ld32(XI_PTR(unsigned char *, t15) + (4));
-    t17 = (send_0x01A_action_wrapper(xi_ld32(XI_PTR(unsigned char *, t15) + (0)), t16, 0xeu, 0u, 0u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t17 = (send_0x01A_action_wrapper(xi_ld32(XI_PTR(unsigned char *, t15) + (0)), t16, 0xeu, 0u, 0u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     *out_esi = in_esi;
     return t17;
     return eax;

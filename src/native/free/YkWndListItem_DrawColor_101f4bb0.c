@@ -1599,7 +1599,7 @@ E_101f53f1:
     xi_st32(pnx_sp0 + (-372), (uint32_t)(ebx + 6u));
     pnx_esp = pnx_sp0_src - 0x150u;
 
-    (draw_string(ebx + 6u, arg4 + 1u, 0x10354010u, arg6, ebp, ebx, edi, esi, 0u, in_of, pf, sf, zf, (pnx_esp - 0x28u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (draw_string(ebx + 6u, arg4 + 1u, 0x10354010u, arg6, ebp, ebx, edi, esi, 0u, in_of, pf, sf, zf, (pnx_esp - 0x28u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
 E_101f5409:
     *out_ebx = xi_ld32(pnx_sp0 + (-344));
     *out_esi = xi_ld32(pnx_sp0 + (-352));
@@ -1657,7 +1657,7 @@ E_101f5454:
     xi_st32(pnx_sp0 + (-372), (uint32_t)(ebx + 6u));
     pnx_esp = pnx_sp0_src - 0x150u;
 
-    (draw_string(ebx + 6u, arg4 + 1u, 0x10357cccu, arg6, ebp, ebx, edi, esi, 0u, in_of, pf, sf, zf, (pnx_esp - 0x28u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (draw_string(ebx + 6u, arg4 + 1u, 0x10357cccu, arg6, ebp, ebx, edi, esi, 0u, in_of, pf, sf, zf, (pnx_esp - 0x28u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
 E_101f546c:
     *out_ebx = xi_ld32(pnx_sp0 + (-344));
     *out_esi = xi_ld32(pnx_sp0 + (-352));
@@ -2015,7 +2015,7 @@ E_101f56d0:
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x168u;
 
-    t151 = (MenuPanels_GetRowFirstCell(eax, eax, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t151 = (MenuPanels_GetRowFirstCell(eax, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     eax = t151;
 E_101f56d7:
     xi_st32(pnx_sp0 + (-364), (uint32_t)(eax));
@@ -2306,7 +2306,7 @@ E_101f5931:
     xi_st32(pnx_sp0 + (-404), (uint32_t)(eax));
     pnx_esp = pnx_sp0_src - 0x170u;
 
-    (draw_string(eax, arg4 + 2u, 0x10353df4u, arg6, ebp, ebx, edi, esi, 0u, in_of, pf, sf, zf, (pnx_esp - 0x28u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (draw_string(eax, arg4 + 2u, 0x10353df4u, arg6, ebp, ebx, edi, esi, 0u, in_of, pf, sf, zf, (pnx_esp - 0x28u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
 E_101f593e:
     *out_ebx = xi_ld32(pnx_sp0 + (-344));
     *out_esi = xi_ld32(pnx_sp0 + (-352));
@@ -2347,7 +2347,7 @@ E_101f598e:
     xi_st32(pnx_sp0 + (-404), (uint32_t)(eax));
     pnx_esp = pnx_sp0_src - 0x170u;
 
-    (draw_string(eax, arg4 + 4u, 0x10353e10u, arg6, ebp, ebx, edi, esi, 0u, in_of, pf, sf, zf, (pnx_esp - 0x28u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (draw_string(eax, arg4 + 4u, 0x10353e10u, arg6, ebp, ebx, edi, esi, 0u, in_of, pf, sf, zf, (pnx_esp - 0x28u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
 E_101f599b:
     *out_ebx = xi_ld32(pnx_sp0 + (-344));
     *out_esi = xi_ld32(pnx_sp0 + (-352));
@@ -2524,7 +2524,7 @@ E_101f5b14:
     t112 = arg_0xc;
     pnx_esp = pnx_sp0_src - 0x150u;
 
-    t113 = (draw_string(t110, arg4 + 4u, 0x10382114u, arg6, ebp, ebx, edi, esi, 0u, in_of, pf, sf, zf, (pnx_esp - 0x28u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t113 = (draw_string(t110, arg4 + 4u, 0x10382114u, arg6, ebp, ebx, edi, esi, 0u, in_of, pf, sf, zf, (pnx_esp - 0x28u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t114 = (*out_ecx);
     eax = t113;
     ecx = t114;
@@ -2653,7 +2653,7 @@ E_101f5c23:
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x168u;
 
-    t98 = (MenuPanels_GetRowFirstCell(eax, eax, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t98 = (MenuPanels_GetRowFirstCell(eax, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     eax = t98;
 E_101f5c2a:
     goto L_101f5d0f;

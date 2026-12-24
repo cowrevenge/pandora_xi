@@ -35,7 +35,7 @@ double d1;
     if ((XI_GLOBAL(uint32_t, 0x1046393cu)) == 0u) goto L_10036164;
     ecx = (XI_GLOBAL(uint32_t, 0x1046393cu));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (SqsSeStop((XI_GLOBAL(uint32_t, 0x10463920u)), (XI_GLOBAL(uint32_t, 0x1046391cu)), 0u, 0u, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (SqsSeStop((XI_GLOBAL(uint32_t, 0x10463920u)), (XI_GLOBAL(uint32_t, 0x1046391cu)), 0u, 0u, 0u, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     XI_GLOBAL(uint8_t, 0x10463909u) = (uint8_t)(1u);
 ;
     return;

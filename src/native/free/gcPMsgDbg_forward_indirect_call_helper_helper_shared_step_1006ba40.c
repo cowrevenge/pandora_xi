@@ -7,6 +7,7 @@
 
 uint32_t gcPMsgDbg_forward_indirect_call_helper_helper_shared_step(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -48,7 +49,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         *out_esi = (uint32_t)(uintptr_t)(self);
         *out_edi = edi;
         pnx_esp = pnx_sp0_src - 0x8u;
-        t4 = (gcPMsgDbg_forward_indirect_call_helper_helper(eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t4 = (gcPMsgDbg_forward_indirect_call_helper_helper((pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t5 = (*out_ecx);
         t6 = (*out_edx);
         operator_delete(edi, in_eax);

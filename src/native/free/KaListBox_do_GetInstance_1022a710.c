@@ -78,7 +78,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x54u);
             t7 = (*out_edx);
             *out_edx = t7;
             pnx_esp = pnx_sp0_src - 0x3cu;
-    t8 = (uint32_t)(uintptr_t)((XiString_Assign_cstr_wrapper_a(t6, xi_ld32(pnx_sp0 + (-60)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x64u), ebx, edi, in_esi, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t8 = (uint32_t)(uintptr_t)((XiString_Assign_cstr_wrapper_a(t6, xi_ld32(pnx_sp0 + (-60)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x64u), ebx, edi, in_esi, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
             t9 = (*out_edx);
             if ((uint8_t)t8 != 0u)
             {

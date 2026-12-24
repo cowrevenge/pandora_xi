@@ -182,7 +182,7 @@ E_1024e074:
                 *out_ecx = ecx;
                 *out_edx = edx;
                 pnx_esp = pnx_sp0_src - 0x94u;
-                t8 = (SqmdModel_GetItemKind2(ebx, ebp, eax, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t8 = (SqmdModel_GetItemKind2(ebx, ebp, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                 t9 = (*out_ecx);
                 t10 = (*out_edx);
                 if (xi_ld32(XI_PTR(unsigned char *, t8) + (0)) != 0xb0001u)

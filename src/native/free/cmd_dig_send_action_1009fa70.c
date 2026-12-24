@@ -10,6 +10,7 @@
 void cmd_dig_send_action(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -27,7 +28,7 @@ void cmd_dig_send_action(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_
         }
       }
       puVar2 = (uint32_t)gcZoneCharID(&pnx_callee_edx);
-      uVar3 = (send_0x01A_action_wrapper(xi_ld32(XI_PTR(unsigned char *, puVar2) + (0)), xi_ld32(XI_PTR(unsigned char *, puVar2) + (4)), 0x11, 0, 0, (pnx_esp - 0x18u), &pnx_callee_ecx, &pnx_callee_edx), 0u);
+      uVar3 = (send_0x01A_action_wrapper(xi_ld32(XI_PTR(unsigned char *, puVar2) + (0)), xi_ld32(XI_PTR(unsigned char *, puVar2) + (4)), 0x11, 0, 0, (pnx_esp - 0x18u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       *out_eax = (uint32_t)(uVar3); return;
 /* COW_LIFTED END */
 }

@@ -477,7 +477,7 @@ E_1010ce88:
                     xi_st32(pnx_sp0 + (-424), (uint32_t)(0x70u));
                     *out_eax = eax;
                 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1a4u);
-                    t57 = (FDtDataSet_fn_101085e0(0x70u, (*out_eax), ebp, ebx, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                    t57 = (FDtDataSet_fn_101085e0(0x70u, ebp, ebx, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                     t58 = (*out_edx);
                     if (t57 == 0u)
                     {

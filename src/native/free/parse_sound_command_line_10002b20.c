@@ -92,7 +92,7 @@ E_10002b77:
     *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-256));
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-512));
     pnx_esp = pnx_sp0_src - 0x20cu;
-    t7 = (AppMainLoop_FindTokenCopyDefault((uint32_t)(pnx_sp0_src + (uint32_t)(-512)), (uint32_t)(pnx_sp0_src + (uint32_t)(-256)), eax, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t7 = (AppMainLoop_FindTokenCopyDefault((uint32_t)(pnx_sp0_src + (uint32_t)(-512)), (uint32_t)(pnx_sp0_src + (uint32_t)(-256)), (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t8 = (*out_ecx);
     t9 = (*out_edx);
     eax = t7;

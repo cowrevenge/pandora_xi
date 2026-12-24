@@ -42,7 +42,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x3cu);
     t3 = xi_ld32(pnx_sp0 + (-8)) + 0x44u;
     xi_st32(pnx_sp0 + (-24), (uint32_t)(t3));
     pnx_esp = pnx_sp0_src - 0x8u;
-    (draw_string(t3, t2, arg1, 0x80808080u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x14u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (draw_string(t3, t2, arg1, 0x80808080u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0x80808080u));
     xi_st32(pnx_sp0 + (-32), (uint32_t)(arg2));
     t4 = xi_ld32(pnx_sp0 + (-6)) + 0x16u;

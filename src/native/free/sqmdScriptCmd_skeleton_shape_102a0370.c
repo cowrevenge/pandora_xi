@@ -785,7 +785,7 @@ E_102a07a2:
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-520));
     *out_ecx = t141;
     pnx_esp = pnx_sp0_src - 0x238u;
-    t142 = (sqmdModelFindShapeByName(arg1, t141, (uint32_t)(pnx_sp0_src + (uint32_t)(-520)), eax, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t142 = (sqmdModelFindShapeByName(arg1, t141, (uint32_t)(pnx_sp0_src + (uint32_t)(-520)), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t143 = (*out_ecx);
     xi_st32(pnx_sp0 + (-584), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-516))));
     t144 = xi_ld32(pnx_sp0 + (-532));
@@ -794,7 +794,7 @@ E_102a07a2:
     *out_eax = t144;
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-516));
     pnx_esp = pnx_sp0_src - 0x244u;
-    t145 = (SqmdModel_LookupKind2(arg1, t144, (uint32_t)(pnx_sp0_src + (uint32_t)(-516)), eax, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t145 = (SqmdModel_LookupKind2(arg1, t144, (uint32_t)(pnx_sp0_src + (uint32_t)(-516)), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t146 = (*out_edx);
     t147 = xi_ld32(pnx_sp0 + (-524));
     xi_st32(pnx_sp0 + (-596), (uint32_t)(t147));

@@ -91,7 +91,7 @@ E_1007498a:
 E_10074990:
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t7 = (YmTask_fn_100749f0(ebp, eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t7 = (YmTask_fn_100749f0(ebp, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (0))) + (40))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(ebp));
     *out_ebx = in_ebx;
     *out_esi = in_esi;

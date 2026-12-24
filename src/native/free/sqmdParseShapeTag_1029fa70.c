@@ -691,7 +691,7 @@ E_1029fe4d:
     *out_ecx = ecx;
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-580));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x268u);
-    t130 = (sqmdModelFindShapeByName(arg1, t129, (uint32_t)(pnx_sp0_src + (uint32_t)(-580)), eax, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t130 = (sqmdModelFindShapeByName(arg1, t129, (uint32_t)(pnx_sp0_src + (uint32_t)(-580)), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t131 = (*out_ecx);
     t132 = (*out_edx);
     if (xi_ld8(pnx_sp0 + (-601)) == 0u)

@@ -165,7 +165,7 @@ L_100377f4: ;
             xi_st32(XI_PTR(unsigned char *, esi) + (56), (uint32_t)(0u));
             *out_eax = arg6;
             pnx_esp = pnx_sp0_src - 0x10u;
-            t13 = (glow_tasks_walk(esi, 5u, eax, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t13 = (glow_tasks_walk(esi, 5u, edi, esi, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             eax = t13;
         }
     }

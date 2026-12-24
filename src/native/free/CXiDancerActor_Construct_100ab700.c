@@ -19,7 +19,7 @@ void CXiDancerActor_Construct(uint32_t param_1, uint32_t param_2, uint32_t param
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (CXiSkeletonActor_Constructor_1Arg(param_1, 0, 0u, in_ebx, in_edi, in_esi, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    (CXiSkeletonActor_Constructor_1Arg(param_1, 0, 0u, in_ebx, in_edi, in_esi, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
       (XiActor_CXiActor_Construct((param_1 + 2572u), (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_edx), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x1032f4f0u));
       (XiDancerActor_CXiDancerActor_InitBind(XI_CAST(struct XiDancerActor *, param_1), param_2, param_3, param_4, param_5, param_5, &pnx_callee_edx), 0u);

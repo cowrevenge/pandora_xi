@@ -64,6 +64,6 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x58u);
     t12 = (t9 & 0xffff0000u) | (uint16_t)(xi_ld16(self + (20)) + 5u);
     xi_st32(pnx_sp0 + (-84), (uint32_t)(t12));
     pnx_esp = pnx_sp0_src - 0x28u;
-    (draw_string(t12, t11, 0x10371d40u, 0x80808080u, 0u, in_ebx, in_edi, in_esi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x28u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (draw_string(t12, t11, 0x10371d40u, 0x80808080u, 0u, in_ebx, in_edi, in_esi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x28u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     return;
 }

@@ -26,7 +26,7 @@ void cmd_assist(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t i
       if (cVar1 == '\0') {
         puVar2 = (uint32_t)SeekIdByString(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x103551e0u))) + (4)), 1, 0, 0, in_cf, in_df, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_edi, in_esi, (pnx_esp - 0x14u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
         if (puVar2 != (uint32_t)0x0) {
-          (send_0x01A_action_wrapper(xi_ld32(XI_PTR(unsigned char *, puVar2) + (0)), xi_ld32(XI_PTR(unsigned char *, puVar2) + (4)), 0xc, 0, 0, (pnx_esp - 0x18u), &pnx_callee_ecx, &pnx_callee_edx), 0u);
+          (send_0x01A_action_wrapper(xi_ld32(XI_PTR(unsigned char *, puVar2) + (0)), xi_ld32(XI_PTR(unsigned char *, puVar2) + (4)), 0xc, 0, 0, (pnx_esp - 0x18u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
         }
       }
       *out_eax = (uint32_t)(param_3); return;

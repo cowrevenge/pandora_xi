@@ -247,7 +247,7 @@ E_1010fb4e:
         xi_st32(pnx_sp0 + (-48), (uint32_t)(0xcu));
         xi_st32(XI_PTR(unsigned char *, esi) + (28), (uint32_t)(0u));
         xi_st32(XI_PTR(unsigned char *, esi) + (32), (uint32_t)(0u));
-        t14 = (FDtDataSet_fn_101085e0(0xcu, (*out_eax), ebp, ebx, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t14 = (FDtDataSet_fn_101085e0(0xcu, ebp, ebx, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t15 = (*out_edx);
         if (t14 == 0u)
         {

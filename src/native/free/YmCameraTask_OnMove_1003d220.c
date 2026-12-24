@@ -368,7 +368,7 @@ E_1003d442:
     *out_edx = (XI_GLOBAL(uint32_t, 0x1047cf7cu));
     t44 = (XI_GLOBAL(uint32_t, 0x1047cf7cu));
     pnx_esp = pnx_sp0_src - 0x40u;
-    t45 = (YmDB_SetProjection(t43, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t45 = (YmDB_SetProjection(t43, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t46 = (*out_edx);
     eax = t45;
     edx = t46;
@@ -508,7 +508,7 @@ E_1003d578:
     *out_eax = eax;
     *out_edx = t70;
     pnx_esp = pnx_sp0_src - 0x3cu;
-    t71 = (YmDB_SetProjection(t70, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t71 = (YmDB_SetProjection(t70, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t72 = (*out_edx);
     eax = t71;
     edx = t72;

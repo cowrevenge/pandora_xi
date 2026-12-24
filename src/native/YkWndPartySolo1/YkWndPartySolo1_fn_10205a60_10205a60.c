@@ -61,7 +61,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         *out_eax = t6;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x4u;
-        t7 = (YkWndPartyLeader1SubE_wraps_send_0x0DB_config_language(t6, eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t7 = (YkWndPartyLeader1SubE_wraps_send_0x0DB_config_language(t6, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t8 = (*out_edx);
         self->field_0x30 = (uint8_t)(1u);
 ;

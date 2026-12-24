@@ -239,6 +239,7 @@ def main():
     # pnx_bootlist/_n + rt_guest_base are DATA so host64 can read the boot table (registry dispatch
     # for pn xm_guest_call) and point the DLL's image facts at the host-reserved guest window.
     dl = ['EXPORTS', '    pnx_boot', '    pnx_frame_tick', '    pnx_gcall_at_impl DATA',
+          '    pnx_boot_current DATA',          # the host's boot watchdog reads the current unit
           # pnx_gcall (the no-esp twin) dies on 'no handler' unless the host installs the impl too
           # (audited 2026-12-24: boot unit CYyObject_IsKindOf hit pnx_gcall(target=0) with only the
           # _at variant installed -> abort branch). One export, one install, both doors covered.

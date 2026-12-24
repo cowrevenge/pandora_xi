@@ -187,7 +187,7 @@ E_1000791e:
         *out_eax = t9;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x100u;
-        t10 = (free_allshl_fragment_10312b13(ecx, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t10 = (free_allshl_fragment_10312b13(ecx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t11 = (*out_ecx);
         t12 = (*out_edx);
         if (t10 == 0u)

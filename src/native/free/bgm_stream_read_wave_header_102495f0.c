@@ -5,6 +5,7 @@
 
 uint32_t bgm_stream_read_wave_header(uint32_t param_1, uint32_t param_2, uint32_t eax, uint32_t ebp, uint32_t in_eax, uint32_t in_ebp, uint32_t pnx_sp0_src, uint32_t arg_0x18, uint32_t arg_0x1c, uint32_t arg_0x20, uint32_t arg_0x24, uint32_t arg_0x34, uint32_t *out_ebp)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -29,7 +30,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
     arg_0x24 = (uint32_t)(eax);
 
     /* call 0x1031201e */
-    const uint32_t result = (fn_1031201e(0u, 0u, in_eax, (pnx_esp - 0x4u), &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    const uint32_t result = (fn_1031201e(0u, 0u, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
 
     /* mov ebp, eax */
     *out_ebp = result;

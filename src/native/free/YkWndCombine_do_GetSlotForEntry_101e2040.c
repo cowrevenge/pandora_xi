@@ -205,7 +205,7 @@ E_101e20eb:
     *out_ecx = ecx;
     *out_edx = t8;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x58u);
-    t9 = (item_info_format_imbue_puzzle_line_shared_step_b(t8, edi, ebp, eax, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t9 = (item_info_format_imbue_puzzle_line_shared_step_b(t8, edi, ebp, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t10 = (*out_ecx);
     t11 = (*out_edx);
     if ((uint8_t)t9 != 0u)

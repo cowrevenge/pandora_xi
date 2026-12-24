@@ -248,7 +248,7 @@ E_1010caa2:
                         *out_eax = eax;
                         *out_ecx = ecx;
                     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-                        t17 = (FDtDataSet_fn_101085e0(0x70u, (*out_eax), 0u, 0u, edi, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                        t17 = (FDtDataSet_fn_101085e0(0x70u, 0u, 0u, edi, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                         t18 = (*out_ecx);
                         t19 = (*out_edx);
                         if (t17 == 0u)

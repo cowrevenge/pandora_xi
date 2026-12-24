@@ -499,7 +499,7 @@ E_102a19e1:
     xi_st32(pnx_sp0 + (-48), (uint32_t)(arg1));
     *out_eax = t67;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x24u);
-    t68 = (SqmdModel_LookupKind2(arg1, t67, (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), eax, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t68 = (SqmdModel_LookupKind2(arg1, t67, (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     xi_st32(pnx_sp0 + (-52), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-12))));
     t69 = xi_ld32(pnx_sp0 + (-20));
     xi_st32(pnx_sp0 + (-56), (uint32_t)(t69));
@@ -507,7 +507,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x24u);
     *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-12));
     *out_edx = t69;
     pnx_esp = pnx_sp0_src - 0x30u;
-    t70 = (SqmdModel_LookupKind2(arg1, t69, (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), eax, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t70 = (SqmdModel_LookupKind2(arg1, t69, (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t71 = (*out_ecx);
     t72 = (*out_edx);
     if (t68 != 0u)

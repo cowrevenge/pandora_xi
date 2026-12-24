@@ -3,7 +3,7 @@
 #include "draw_string_101c9780.h"
 #include "draw_string_centred_101c97b0.h"
 
-void draw_string(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+void draw_string(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
@@ -15,11 +15,10 @@ void draw_string(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t 
     uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    draw_string_centred(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), (*out_edx), param_1, param_2, param_3, param_4, 0x3f800000, 0x3f800000, 0, (*out_edx), in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x20u), param_1, param_2, param_3, 0x3f800000, 0x3f800000, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-      return;
+*out_eax = param_4;
+*out_ecx = param_3;
+*out_edx = param_2;
+*out_eax = draw_string_centred(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), (*out_edx), param_1, param_2, param_3, param_4, 0x3f800000, 0x3f800000, 0, (*out_edx), in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x20u), param_1, param_2, param_3, 0x3f800000, 0x3f800000, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+return;
 /* COW_LIFTED END */
 }

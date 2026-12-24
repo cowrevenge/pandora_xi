@@ -24,7 +24,7 @@ void sqmdModelFindTextureTag(uint32_t param_1, uint32_t param_2, uint32_t in_esi
     iVar3 = 0;
       if (((int32_t)(0) < (int32_t)((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (36))))) {
         do {
-          iVar1 = (SqmdModel_GetItemKind0(param_1, iVar3, (*out_eax), (pnx_esp - 0xcu), &pnx_callee_ecx, &pnx_callee_edx), 0u);
+          iVar1 = (SqmdModel_GetItemKind0(param_1, iVar3, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
           if (iVar1 == param_2) {
             uVar2 = sqmdModel_GetItemName(0u, 0u, param_1, 0, iVar3, (*out_edx), in_esi, (pnx_esp - 0x10u), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
             *out_eax = (uint32_t)(uVar2); return;

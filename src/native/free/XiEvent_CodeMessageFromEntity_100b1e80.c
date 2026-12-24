@@ -131,7 +131,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x7cu);
         *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-76));
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x50u;
-    t10 = (uint32_t)(uintptr_t)((XiEvent_getwork((uint32_t)(uintptr_t)(self), eax, in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t10 = (uint32_t)(uintptr_t)((XiEvent_getwork((uint32_t)(uintptr_t)(self), in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
         t11 = (*out_ecx);
         t12 = (*out_edx);
         xi_st32(pnx_sp0 + (-116), (uint32_t)(t10));

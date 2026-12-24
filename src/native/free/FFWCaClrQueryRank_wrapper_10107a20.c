@@ -32,7 +32,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     ecx = t2;
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t4 = (FFWCaClrQueryRank_wrapper_inner_step(arg1, arg4, (*out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t4 = (FFWCaClrQueryRank_wrapper_inner_step(arg1, arg4, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t5 = (*out_edx);
     if (t4 == 0u)
     {

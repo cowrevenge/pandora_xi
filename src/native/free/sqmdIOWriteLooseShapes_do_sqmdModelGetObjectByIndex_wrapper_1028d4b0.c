@@ -7,6 +7,7 @@
 
 uint32_t sqmdIOWriteLooseShapes_do_sqmdModelGetObjectByIndex_wrapper(unsigned char *self, uint32_t arg1, uint32_t arg3, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -32,7 +33,7 @@ uint32_t eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (sqmdModelGetObjectByIndex_wrapper(arg1, ebp, eax, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (sqmdModelGetObjectByIndex_wrapper(arg1, ebp, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t1 = (*out_ecx);
     t2 = (*out_edx);
     t3 = xi_ld32(XI_PTR(unsigned char *, arg1) + (68));
@@ -47,7 +48,7 @@ L_1028d4dc: ;
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t4 = (SqmdModel_GetItemKind2(arg1, edi, eax, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t4 = (SqmdModel_GetItemKind2(arg1, edi, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t5 = (*out_ecx);
     t6 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, t4) + (0)) != 0xb0001u)
@@ -99,7 +100,7 @@ L_1028d52d: ;
     xi_st32(XI_PTR(unsigned char *, arg3) + (0), (uint32_t)(edi));
     *out_eax = t9;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t10 = (sqmdModel_GetItemName_wrapper_b(arg1, t9, eax, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t10 = (sqmdModel_GetItemName_wrapper_b(arg1, t9, esi, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     return t10;
     return eax;
 }

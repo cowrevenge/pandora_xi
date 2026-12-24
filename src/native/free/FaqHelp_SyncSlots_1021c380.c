@@ -227,7 +227,7 @@ E_1021c421:
                 *out_ebp = ebp;
                 *out_edx = edx;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-                (NetCellFont_RemoveRecord((uint32_t)(uintptr_t)(xi_ld32(self + (0))), ebp, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                (NetCellFont_RemoveRecord((uint32_t)(uintptr_t)(xi_ld32(self + (0))), ebp, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                 t14 = (*out_edx);
                 edx = t14;
             }

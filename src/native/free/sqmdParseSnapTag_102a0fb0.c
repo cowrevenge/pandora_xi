@@ -707,7 +707,7 @@ E_102a12a1:
     *out_edx = t92;
     pnx_esp = pnx_sp0_src - 0x34u;
 
-    t93 = (sqmdModelFindSnapByName(esi, t92, (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), eax, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t93 = (sqmdModelFindSnapByName(esi, t92, (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t94 = (*out_edx);
     eax = t93;
     edx = t94;
@@ -721,7 +721,7 @@ E_102a12b9:
     *out_ecx = t95;
     pnx_esp = pnx_sp0_src - 0x38u;
 
-    t96 = (sqmdModelFindSnapByName(esi, t95, (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), eax, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t96 = (sqmdModelFindSnapByName(esi, t95, (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t97 = (*out_ecx);
     eax = t96;
     ecx = t97;

@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void Acter_call_helper_indirect_g(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx);
+void Acter_call_helper_indirect_g(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx);

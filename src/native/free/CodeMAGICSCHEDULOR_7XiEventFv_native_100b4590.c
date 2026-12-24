@@ -184,7 +184,7 @@ E_100b4666:
     t9 = xi_ld32(XI_PTR(unsigned char *, ecx) + (160));
     t10 = xi_ld32(XI_PTR(unsigned char *, eax) + (160));
     pnx_esp = pnx_sp0_src - 0x20u;
-    t11 = (uint32_t)(uintptr_t)((XiEvent_getwork((uint32_t)(uintptr_t)(self), eax, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t11 = (uint32_t)(uintptr_t)((XiEvent_getwork((uint32_t)(uintptr_t)(self), esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
     if (arg2 > 0x12u)
     {
         loc_14 = xi_ld32(pnx_sp0 + (-20));

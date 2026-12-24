@@ -185,7 +185,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xc0u);
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = t61;
     t62 = xi_ld32(self + (4));
-    t63 = (XiAtelMess_XiAtelMess_format_braced_inner_step(t61, t60, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t63 = (XiAtelMess_XiAtelMess_format_braced_inner_step(t61, t60, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t64 = (*out_ecx);
     t65 = (*out_edx);
     eax = t63;
@@ -223,7 +223,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xc0u);
     xi_st32(pnx_sp0 + (-196), (uint32_t)(t52));
     *out_eax = t52;
     *out_edx = t51;
-    t53 = (XiAtelMess_XiAtelMess_format_braced_inner_step_a(t52, t51, eax, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t53 = (XiAtelMess_XiAtelMess_format_braced_inner_step_a(t52, t51, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t54 = (*out_edx);
     if (t53 != 0u)
     {

@@ -75,7 +75,7 @@ E_101ba5de:
     xi_st32(pnx_sp0 + (-16), (uint32_t)(arg1 + 2u));
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(4));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t1 = (fn_10313979(arg1 + 2u, arg1 + 2u, (uint32_t)(pnx_sp0_src + (uint32_t)(4)), eax, 0u, 0u, zf, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = (fn_10313979(arg1 + 2u, arg1 + 2u, (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 0u, 0u, zf, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     if ((uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, arg1) + (1)) - 0x41u > 0x18u)
     {
         loc_4 = in_esi;
@@ -193,7 +193,7 @@ E_101ba665:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t7 = (XiAtelMess_fn_1022bda0((pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t8 = (*out_edx);
-    t9 = (MenuPanels_GetRowFirstCell(t7, eax, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t9 = (MenuPanels_GetRowFirstCell(t7, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t10 = (*out_ecx);
     eax = t9;
     ecx = t10;

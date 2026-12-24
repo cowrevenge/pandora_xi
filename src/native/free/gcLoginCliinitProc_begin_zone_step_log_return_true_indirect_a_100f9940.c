@@ -69,7 +69,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t7 = (*out_edx);
     t8 = (XI_GLOBAL(uint32_t, 0x104dfd94u)) + 0x40e44u;
     pnx_esp = pnx_sp0_src - 0x8u;
-    (gcLoginCliinitProc_begin_zone_step_log_return_true_indirect_a_inner_step(t8, 0x27f0u, eax, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (gcLoginCliinitProc_begin_zone_step_log_return_true_indirect_a_inner_step(t8, 0x27f0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd94u))) + (265792), (uint32_t)(1u));
     xi_st32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x104dfd94u)) + (0), (uint32_t)(0u));
     t9 = (XI_GLOBAL(uint32_t, 0x104dfd94u));

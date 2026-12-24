@@ -6,6 +6,7 @@
 void CTkTitle_ClearTitleString_wrapper(unsigned char *self, uint32_t pnx_sp0_src, uint32_t *out_ecx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
 xi_st16(self + (48), (uint16_t)(0xFFFFu));
@@ -15,6 +16,6 @@ xi_st16(self + (48), (uint16_t)(0xFFFFu));
 
     if (ecx != 0u)
     {
-        (CTkTitle_ClearTitleString(2u, 2u, 0u, (pnx_esp - 0x8u), &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        (CTkTitle_ClearTitleString(2u, 2u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     }
 }

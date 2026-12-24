@@ -170,7 +170,7 @@ E_10073331:
     *out_ecx = arg2;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t5 = (fn_1031201e(arg2, 0x1034f2d0u, eax, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t5 = (fn_1031201e(arg2, 0x1034f2d0u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t6 = (*out_ecx);
     t7 = (*out_edx);
     if (t5 == 0u) goto L_1007340f;

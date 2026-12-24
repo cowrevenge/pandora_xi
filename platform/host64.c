@@ -133,6 +133,34 @@ int host_registry_call(uint32_t entry)
     return 1;
 }
 
+/* ---- boot watchdog (audited 2026-12-24: unit 109 spins a data cycle in dirty scratch and owns
+ * the core silently) ---- every unit publishes its entry to the DLL's exported pnx_boot_current;
+ * if it stops moving while the boot is running, the hang is NAMED and the process exits. A named
+ * refusal is the campaign item; an anonymous spin is a lost evening. */
+static volatile uint32_t *g_boot_current;
+static volatile LONG g_boot_running;        /* 1 while pnx_boot is executing */
+static DWORD WINAPI boot_watchdog(LPVOID arg)
+{
+    uint32_t last = 0xFFFFFFFFu;
+    DWORD stuck_ms = 0;
+    (void)arg;
+    for (;;) {
+        Sleep(2000);
+        if (!g_boot_running || !g_boot_current) { last = 0xFFFFFFFFu; stuck_ms = 0; continue; }
+        uint32_t now = *g_boot_current;
+        if (now == 0u) { last = 0; stuck_ms = 0; continue; }        /* boot finished */
+        if (now == last) {
+            stuck_ms += 2000;
+            if (stuck_ms >= 15000u) {
+                fprintf(stderr, "host64: UNIT HANG at 0x%08x (>=15s, no progress) - the named "
+                                "refusal is the next campaign item\n", now);
+                fflush(stderr);
+                exit(8);
+            }
+        } else { last = now; stuck_ms = 0; }
+    }
+}
+
 static uint32_t host_guest_call(uint32_t fn, unsigned nargs, const uint32_t *args)
 {
     boot_unit_fn u;
@@ -305,6 +333,31 @@ int main(int argc, char **argv)
             return 2;
         }
     }
+    /* x64 register-file law (audited 2026-12-24, unit 228 getSysFileStat->tail seam): the lifted
+     * code packs guest pointers into uint32 register values ((uint32_t)(uintptr_t)p), which is
+     * only sound while the whole 4 GB window lives BELOW 4 GB of host address space - the x86
+     * judge lane gets that free. gwin's system-chosen reservation (0x212_xxxxxxxx) made every
+     * truncation a wrong pointer. Re-home the reservation to 0x10000 BEFORE any commit: gwin
+     * computes all VAs as rt_guest_base + guest, so swapping the base stays consistent. */
+    {
+        void *high = (void *)rt_guest_base;
+        static const UINT64 sizes[] = { 0xFFF00000ull, 0x80000000ull, 0x40000000ull, 0x10000000ull };
+        void *low = NULL;
+        unsigned si;
+        for (si = 0; si < 4 && !low; si++)
+            low = VirtualAlloc((void *)0x10000ull, (size_t)sizes[si], MEM_RESERVE, PAGE_NOACCESS);
+        if (low) {
+            VirtualFree(high, 0, MEM_RELEASE);
+            rt_guest_base = (unsigned char *)low;
+            fprintf(stderr, "host64: window re-homed at %p (size %#llx) - host pointers to guest"
+                            " pages now fit in u32 register values unchanged\n",
+                    low, (unsigned long long)sizes[si - 1]);
+        } else {
+            fprintf(stderr, "host64: could not re-home the window low (err=%lu) - keeping %p;"
+                            " units that pack guest pointers into u32 will AV and be named\n",
+                    (unsigned long)GetLastError(), (void *)rt_guest_base);
+        }
+    }
 
     /* 1b. boot scratch (pairs with gen_bootlist.py's PNX_BOOT_SCRATCH): the wrappers hand units
      *     zero-filled guest pages as their pointer params; gwin pages start zeroed. */
@@ -388,6 +441,14 @@ int main(int argc, char **argv)
 
     /* 3. boot: image bytes -> DAT fixups -> init chain over the boot call graph (2,719 units). */
     fprintf(stderr, "host64: step 3 pnx_boot (%u units)\n", g_bootlist_n);
+    g_boot_current = (volatile uint32_t *)(void *)GetProcAddress((HMODULE)h, "pnx_boot_current");
+    if (!g_boot_current) { fprintf(stderr, "host64: no pnx_boot_current export - watchdog off "
+                                           "(re-run gen_bootlist.py + relink)\n"); }
+    {
+        HANDLE th = CreateThread(NULL, 0, boot_watchdog, NULL, 0, NULL);
+        (void)th;
+    }
+    InterlockedExchange(&g_boot_running, 1);
     if (boot(img, (uint32_t)img_size, 0x10000000u /* preferred FFXiMain base */)) {
         fprintf(stderr, "host64: pnx_boot failed - M2 (LandSandBoat login) is where to look\n");
         return 3;

@@ -900,7 +900,7 @@ E_10228807:
                             *out_eax = t77;
                             *out_edx = edx;
                             pnx_esp = pnx_sp0_src - 0x44u;
-                            t78 = (draw_string(t77, ebp, 0x10386280u, edi, ebp, ebx, edi, esi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x28u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                            t78 = (draw_string(t77, ebp, 0x10386280u, edi, ebp, ebx, edi, esi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x28u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                             t79 = (*out_edx);
                             eax = t78;
                             edx = t79;

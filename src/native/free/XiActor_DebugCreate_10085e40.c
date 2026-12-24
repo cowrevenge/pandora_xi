@@ -212,7 +212,7 @@ E_10085eb3:
         *out_eax = eax;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x28u;
-        t12 = (CXiSkeletonActor_Constructor_1Arg(esi, 0u, in_ebp, in_ebx, edi, esi, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t12 = (CXiSkeletonActor_Constructor_1Arg(esi, 0u, in_ebp, in_ebx, edi, esi, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         t13 = (*out_edx);
         eax = t12;
         edx = t13;
@@ -489,7 +489,7 @@ E_100860cb:
         *out_eax = eax;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x28u;
-        t63 = (CXiSkeletonActor_Constructor_1Arg(esi, 0u, 0u, 0u, edi, esi, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t63 = (CXiSkeletonActor_Constructor_1Arg(esi, 0u, 0u, 0u, edi, esi, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         t64 = (*out_edx);
         eax = t63;
         edx = t64;

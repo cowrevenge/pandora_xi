@@ -76,7 +76,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     XI_GLOBAL(uint32_t, 0x1045690cu) = (uint32_t)(esi);
 ;
     *out_edx = t12;
-    t13 = (glow_tasks_walk(esi, 0xdu, eax, 0u, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t13 = (glow_tasks_walk(esi, 0xdu, 0u, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t14 = (*out_edx);
     t15 = (App_AdvanceSeqStep(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x104568fcu)))), 0u);
     *out_esi = in_esi;

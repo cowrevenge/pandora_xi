@@ -26,6 +26,7 @@
  */
 #include <stdint.h>
 #include <stdio.h>
+#include <stdlib.h>
 #include <string.h>
 
 #include "pnx_boot.h"
@@ -47,6 +48,32 @@ extern uint32_t (*pnx_gcall_at_impl)(uint32_t esp, uint32_t target, uint32_t mas
  * (audited 2026-12-24: gwin.c only reserves memory); for M1 the frame seam is an honest no-op.
  * M4 attaches the real pump + D3D8->DX12 here, NOT inside any unit. */
 static void pnx_runtime_pump(void) { /* M1: no window is created yet; M4 owns this */ }
+
+/* the entry the boot loop is executing right now (host64's watchdog thread reads this through
+ * the exported DATA symbol; a unit that never returns is NAMED, not silently spun). */
+volatile uint32_t pnx_boot_current;
+
+/* BOOKED skips (M1 boot mechanics): PNX_BOOT_SKIP is a comma list of hex entries that are known
+ * data-tier units (they need the DAT/real caller context, the M2-M3 lane). Skipping is LOUD: the
+ * line prints on every run and the list lives in build/boot_skip_list.txt (owned by
+ * build/boot_iter257.py). A skipped unit is NOT proved - it is booked, visible, never silent. */
+static int entry_skipped(uint32_t e)
+{
+    static const char *list;
+    static int loaded;
+    char buf[4096];
+    char *tok;
+    if (!loaded) { list = getenv("PNX_BOOT_SKIP"); loaded = 1; }
+    if (!list || !*list) { return 0; }
+    strncpy(buf, list, sizeof buf - 1);
+    buf[sizeof buf - 1] = 0;
+    tok = strtok(buf, ",");
+    while (tok) {
+        if ((uint32_t)strtoul(tok, NULL, 16) == e) { return 1; }
+        tok = strtok(NULL, ",");
+    }
+    return 0;
+}
 
 static uint32_t image_preferred_base(const unsigned char *bytes)
 {
@@ -92,8 +119,15 @@ int pnx_boot(const void *image_bytes, uint32_t image_size, uintptr_t actual_base
         /* M1 trace (audited 2026-12-24): the boot died 0xC0000005 before naming a unit; the unit
          * count is small and the first refusal/crash is the campaign item, so every unit is named. */
         fprintf(stderr, "pnx_boot: unit %u/0x%08x\n", i, pnx_bootlist[i].entry);
+        if (entry_skipped(pnx_bootlist[i].entry)) {
+            fprintf(stderr, "pnx_boot: SKIP BOOKED 0x%08x (data-tier, M2-M3 list)\n",
+                    pnx_bootlist[i].entry);
+            continue;
+        }
+        pnx_boot_current = pnx_bootlist[i].entry;   /* the host's watchdog names a hang by this */
         pnx_bootlist[i].fn();
     }
+    pnx_boot_current = 0u;                          /* boot done: disarm the watchdog */
     return 0;
 }
 

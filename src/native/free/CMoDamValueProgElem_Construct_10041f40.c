@@ -23,7 +23,7 @@ uint32_t ebx;
     uint32_t t5;
     uint32_t t6;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (CMoElem_Constructor((uint32_t)(uintptr_t)(self), in_esi, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (CMoElem_Constructor((uint32_t)(uintptr_t)(self), in_esi, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t1 = (*out_edx);
     xi_st32(self + (0), (uint32_t)(0x1032ade8u));
     xi_st16(self + (374), (uint16_t)(0x1a8u));

@@ -25,7 +25,7 @@ uint32_t t1;
     t2 = (XiAtelMess_fn_1022bda0((pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t3 = (*out_edx);
     *out_edx = t3;
-    t4 = (MenuPanels_GetRowFirstCell(t2, 0u, in_esi, (pnx_esp - 0x8u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t4 = (MenuPanels_GetRowFirstCell(t2, in_esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t5 = (*out_edx);
     t6 = arg_0x8;
     arg_0x4 = (uint32_t)(t4);

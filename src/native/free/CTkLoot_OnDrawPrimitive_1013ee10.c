@@ -302,7 +302,7 @@ E_1013ef68:
             xi_st32(pnx_sp0 + (-92), (uint32_t)(t30));
             t31 = xi_ld32(pnx_sp0 + (-48)) + 0xb4u;
             xi_st32(pnx_sp0 + (-96), (uint32_t)(t31));
-            (draw_string(t31, t30, (uint32_t)(pnx_sp0_src + (uint32_t)(-32)), 0x80808080u, ebp, 0u, edi, esi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x28u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            (draw_string(t31, t30, (uint32_t)(pnx_sp0_src + (uint32_t)(-32)), 0x80808080u, ebp, 0u, edi, esi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x28u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             xi_st32(pnx_sp0 + (-100), (uint32_t)(0x80808080u));
             xi_st32(pnx_sp0 + (-104), (uint32_t)(edi + 0xcu));
             t32 = xi_ld32(pnx_sp0 + (-46)) + 2u;

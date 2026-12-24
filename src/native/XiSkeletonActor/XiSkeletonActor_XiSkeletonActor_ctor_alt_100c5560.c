@@ -18,7 +18,7 @@
 #include "glow_tasks_walk_100749b0.h"
 #include "send_0x00C_gameok_10093db0.h"
 
-void XiSkeletonActor_XiSkeletonActor_ctor_alt(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void XiSkeletonActor_XiSkeletonActor_ctor_alt(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
@@ -30,13 +30,15 @@ void XiSkeletonActor_XiSkeletonActor_ctor_alt(uint32_t param_1, uint32_t param_2
     uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
+*out_esi = (*out_ecx);
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     char cVar1;
     int iVar2;
     CXiCollisionActor_Constructor(XI_CAST(unsigned char *, param_1), (*out_ecx), (*out_edx), (pnx_esp - 0x4u), &pnx_callee_ecx, &pnx_callee_edx);
-      (CYyModel_Constructor((uint32_t)((int)param_1 + 0x674), in_esi, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+      (CYyModel_Constructor((uint32_t)((int)param_1 + 0x674), 0u, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (1844), (uint32_t)(0));
       xi_st32(XI_PTR(unsigned char *, param_1) + (1872), (uint32_t)(0));
       xi_st32(XI_PTR(unsigned char *, param_1) + (1860), (uint32_t)(0x3dcccccd));
@@ -81,7 +83,7 @@ void XiSkeletonActor_XiSkeletonActor_ctor_alt(uint32_t param_1, uint32_t param_2
       }
       xi_st8(XI_PTR(unsigned char *, param_1) + (2108), (uint8_t)(1));
     L_100c56b0:
-      (glow_tasks_walk(param_1, 4u, (*out_eax), in_edi, in_esi, (pnx_esp - 0x8u), &pnx_callee_ecx, &pnx_callee_edx), 0u);
+      (glow_tasks_walk(param_1, 4u, in_edi, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       cVar1 = send_0x00C_gameok(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx), (pnx_esp - 0x4u), &pnx_callee_ecx, &pnx_callee_edx);
       if (cVar1 != '\0') {
         XiSkeletonActor_XiSkeletonActor_Create(0u, XI_CAST(struct XiSkeletonActor *, 0u), param_1, 0xffffffff, in_ebx, in_edi, in_esi, in_fswx, in_ebx, in_edi, in_esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);

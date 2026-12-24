@@ -284,7 +284,7 @@ E_1031b5e5:
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x1224u;
-    t16 = (fn_10313979(ecx, eax, 0u, eax, 0u, in_esi, 0u, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t16 = (fn_10313979(ecx, eax, 0u, 0u, in_esi, 0u, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t17 = (*out_ecx);
     t18 = (*out_edx);
     if (t16 == 2u)

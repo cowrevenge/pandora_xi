@@ -62,6 +62,6 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     }
     pnx_esp = pnx_sp0_src - 0x4u;
     *out_edx = edx;
-    gcPMsgDbg_forward_indirect_call_helper_helper(eax, pnx_esp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)); return;
+    gcPMsgDbg_forward_indirect_call_helper_helper(pnx_esp, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)); return;
     return;
 }

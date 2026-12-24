@@ -1183,7 +1183,7 @@ E_100c0762:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x170u);
 
-    t284 = (DmsgText_call_helper_indirect_d((XI_GLOBAL(uint32_t, 0x10621950u)), eax, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t284 = (DmsgText_call_helper_indirect_d((XI_GLOBAL(uint32_t, 0x10621950u)), 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t285 = (*out_edx);
     eax = t284;
     edx = t285;
@@ -1214,7 +1214,7 @@ E_100c07a1:
     t277 = (self->field_0x4);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x170u);
 
-    t278 = (DmsgText_call_helper_indirect_e((XI_GLOBAL(uint32_t, 0x10621950u)), eax, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t278 = (DmsgText_call_helper_indirect_e((XI_GLOBAL(uint32_t, 0x10621950u)), 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t279 = (*out_edx);
     eax = t278;
     edx = t279;
@@ -1725,7 +1725,7 @@ E_100c0b30:
             *out_eax = eax;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x170u);
 
-            t192 = (XiString_Assign_cstr((uint32_t)(pnx_sp0_src + (uint32_t)(-344)), in_cf, in_df, ebp, ebx, edi, 0u, in_of, 0u, in_sf, in_zf, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t192 = (XiString_Assign_cstr((uint32_t)(pnx_sp0_src + (uint32_t)(-344)), in_cf, in_df, ebp, ebx, edi, 0u, in_of, 0u, in_sf, in_zf, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             eax = t192;
 E_100c0b3a:
             *out_eax = eax;
@@ -2469,7 +2469,7 @@ E_100c0ecb:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x170u);
 
-    t38 = (DmsgText_GetDwordEntry_wrapper(xi_ld32(pnx_sp0 + (-376)), 0u, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t38 = (DmsgText_GetDwordEntry_wrapper(xi_ld32(pnx_sp0 + (-376)), 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t39 = (*out_edx);
     eax = t38;
     edx = t39;
@@ -2495,7 +2495,7 @@ E_100c0ef5:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x170u);
 
-    t43 = (DmsgText_GetDwordEntry_wrapper(xi_ld32(pnx_sp0 + (-376)), 1u, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t43 = (DmsgText_GetDwordEntry_wrapper(xi_ld32(pnx_sp0 + (-376)), 1u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t44 = (*out_edx);
     eax = t43;
     edx = t44;
@@ -2527,7 +2527,7 @@ E_100c0f68:
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x170u);
 
-        t58 = (DmsgText_GetEntryPtr_method(xi_ld32(pnx_sp0 + (-376)), 3u, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t58 = (DmsgText_GetEntryPtr_method(xi_ld32(pnx_sp0 + (-376)), 3u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t59 = (*out_edx);
         eax = t58;
         edx = t59;
@@ -2572,7 +2572,7 @@ E_100c0f29:
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x170u);
 
-        t50 = (DmsgText_GetEntryPtr_method(xi_ld32(pnx_sp0 + (-376)), 2u, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t50 = (DmsgText_GetEntryPtr_method(xi_ld32(pnx_sp0 + (-376)), 2u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t51 = (*out_edx);
         eax = t50;
         edx = t51;
@@ -2677,7 +2677,7 @@ E_100c100b:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x170u);
 
-    t25 = (DmsgText_GetDwordEntry_wrapper(xi_ld32(pnx_sp0 + (-376)), 0u, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t25 = (DmsgText_GetDwordEntry_wrapper(xi_ld32(pnx_sp0 + (-376)), 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t26 = (*out_edx);
     eax = t25;
     edx = t26;

@@ -440,7 +440,7 @@ E_10227dbb:
                         t29 = (*out_edx);
                         xi_st32(pnx_sp0 + (-36), (uint32_t)(2u));
                         *out_edx = t29;
-    t30 = (uint32_t)(uintptr_t)((KaMenuBuff_LBoxOnDrawCalc_call_helper_helper((uint32_t)(uintptr_t)(edi * 0x10u + (uint32_t)(uintptr_t)(self) + 0x68u), 2u, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t30 = (uint32_t)(uintptr_t)((KaMenuBuff_LBoxOnDrawCalc_call_helper_helper((uint32_t)(uintptr_t)(edi * 0x10u + (uint32_t)(uintptr_t)(self) + 0x68u), XI_CAST(uint32_t *, 2u), (uint32_t *)(uintptr_t)(out_edx)), 0u));
                         t31 = (*out_edx);
                         xi_st32(pnx_sp0 + (-40), (uint32_t)(t30));
                         (CTkHelp_SetHelpString((XI_GLOBAL(uint32_t, 0x105781f8u)), t30, t30, 2u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);

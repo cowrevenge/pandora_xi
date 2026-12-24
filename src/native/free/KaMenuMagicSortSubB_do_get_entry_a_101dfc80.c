@@ -87,7 +87,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8cu);
             t6 = (*out_edx);
             *out_edx = t6;
             pnx_esp = pnx_sp0_src - 0x94u;
-            t7 = (MenuPanels_GetRowFirstCell(t5, eax, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t7 = (MenuPanels_GetRowFirstCell(t5, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t8 = (*out_ecx);
             t9 = (*out_edx);
             xi_st32(pnx_sp0 + (-152), (uint32_t)(t7));

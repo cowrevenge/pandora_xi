@@ -61,7 +61,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             {
                 *out_eax = eax;
                 pnx_esp = pnx_sp0_src - 0x4u;
-                t4 = (TextInputFiles_Append(arg1, in_cf, in_df, in_ebp, in_ebx, in_edi, in_esi, in_of, 0u, in_sf, in_zf, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t4 = (TextInputFiles_Append(arg1, in_cf, in_df, in_ebp, in_ebx, in_edi, in_esi, in_of, 0u, in_sf, in_zf, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                 t5 = (*out_ecx);
                 eax = t4;
                 ecx = t5;

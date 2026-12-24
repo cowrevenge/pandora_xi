@@ -424,7 +424,7 @@ E_10144949:
                 xi_st32(pnx_sp0 + (-120), (uint32_t)(t46));
                 *out_eax = t46;
                 *out_edx = t45;
-                t47 = (draw_string(t46, t45, (uint32_t)(pnx_sp0_src + (uint32_t)(-32)), edi, ebp, ebx, edi, 0u, 0u, in_of, 0u, sf, in_zf, (pnx_esp - 0x28u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t47 = (draw_string(t46, t45, (uint32_t)(pnx_sp0_src + (uint32_t)(-32)), edi, ebp, ebx, edi, 0u, 0u, in_of, 0u, sf, in_zf, (pnx_esp - 0x28u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                 t48 = (*out_edx);
                 xi_st32(pnx_sp0 + (-56), (uint32_t)(0x18u));
                 *out_edx = t48;
@@ -494,7 +494,7 @@ E_101449f3:
                 t64 = (t61 & 0xffff0000u) | (uint16_t)((self->field_0x18) + 0x48u);
                 xi_st32(pnx_sp0 + (-120), (uint32_t)(t64));
                 *out_eax = t64;
-                t65 = (draw_string(t64, t63, (uint32_t)(pnx_sp0_src + (uint32_t)(-32)), edi, ebp, ebx, edi, 0u, 0u, in_of, 0u, sf, in_zf, (pnx_esp - 0x28u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t65 = (draw_string(t64, t63, (uint32_t)(pnx_sp0_src + (uint32_t)(-32)), edi, ebp, ebx, edi, 0u, 0u, in_of, 0u, sf, in_zf, (pnx_esp - 0x28u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                 t66 = xi_ld32(XI_PTR(unsigned char *, ebx) + (40));
                 xi_st32(pnx_sp0 + (-56), (uint32_t)(t66));
                 xi_st32(pnx_sp0 + (-60), (uint32_t)(0x1036f9d0u));
@@ -575,7 +575,7 @@ E_10144aea:
                 *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-32));
                 *out_ecx = t79;
                 *out_edx = t80;
-                t82 = (draw_string(t81, edi, (uint32_t)(pnx_sp0_src + (uint32_t)(-32)), t80, ebp, ebx, edi, 0u, 0u, in_of, 0u, sf, in_zf, (pnx_esp - 0x28u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t82 = (draw_string(t81, edi, (uint32_t)(pnx_sp0_src + (uint32_t)(-32)), t80, ebp, ebx, edi, 0u, 0u, in_of, 0u, sf, in_zf, (pnx_esp - 0x28u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                 t83 = (*out_ecx);
                 t84 = (*out_edx);
                 if ((int16_t)xi_ld16(XI_PTR(unsigned char *, 0x10485656u + ebp * 2u)) <= 0)

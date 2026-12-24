@@ -71,7 +71,7 @@ L_1019dbf8: ;
     t4 = (*out_ecx);
     t5 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0x4u;
-    (YmMusicServer_Read_wrapper(t2, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (YmMusicServer_Read_wrapper(t2, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     return;
 L_1019dc13: ;
     pnx_esp = pnx_sp0_src - 0xcu;

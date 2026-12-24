@@ -654,7 +654,7 @@ E_101113e1:
     t30 = (*out_edx);
     xi_st32(pnx_sp0 + (-56), (uint32_t)(0xcu));
     xi_st8(XI_PTR(unsigned char *, esi) + (24), (uint8_t)(1u));
-    t31 = (FDtDataSet_fn_101085e0(0xcu, (*out_eax), ebp, ebx, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t31 = (FDtDataSet_fn_101085e0(0xcu, ebp, ebx, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t32 = (*out_edx);
     if (t31 == 0u)
     {

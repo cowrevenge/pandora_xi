@@ -3431,7 +3431,7 @@ E_1001f94f:
                         *out_ecx = ecx;
                         *out_edx = edx;
                         pnx_esp = pnx_sp0_src - 0x1f0u;
-                        t356 = (YmDB_SetProjection(loc_1f4, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                        t356 = (YmDB_SetProjection(loc_1f4, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                         t357 = (*out_ecx);
                         t358 = (*out_edx);
                         eax = t356;

@@ -6,6 +6,7 @@
 void gcCacheSubmitQueryByIdList(uint32_t arg1, uint32_t pnx_sp0_src)
 {
     uint32_t pnx_esp = pnx_sp0_src;
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
 uint32_t t1;
@@ -15,6 +16,6 @@ uint32_t t1;
     t1 = (XI_GLOBAL(uint32_t, 0x104df770u));
     xi_st8(XI_PTR(unsigned char *, t1) + (308), (uint8_t)(1u));
     t2 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (324));
-    (gcCacheSubmitQueryByIdList_inner_step(t2, 0u, 3u, 0x100e6690u, 0u, (pnx_esp - 0x18u), &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    (gcCacheSubmitQueryByIdList_inner_step(t2, 0u, 3u, 0x100e6690u, 0u, (pnx_esp - 0x18u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     return;
 }

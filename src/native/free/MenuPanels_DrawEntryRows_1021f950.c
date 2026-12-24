@@ -134,7 +134,7 @@ E_1021f998:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = t12;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x24u);
-    t13 = (uint32_t)(uintptr_t)((MenuPanels_DrawLabelledRow(ebp, edi, (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), t12, t11, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 1u), t10, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u), eax, edi, 0u, (pnx_esp - 0x24u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t13 = (uint32_t)(uintptr_t)((MenuPanels_DrawLabelledRow(ebp, edi, (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), t12, t11, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 1u), t10, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u), edi, 0u, (pnx_esp - 0x24u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
     t14 = (*out_ecx);
     t15 = (*out_edx);
     eax = t13;
@@ -166,7 +166,7 @@ E_1021f9e0:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = t17;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x24u);
-    t18 = (uint32_t)(uintptr_t)((GetCameraDirection(ebp, edi, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), t17, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 6u), eax, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t18 = (uint32_t)(uintptr_t)((GetCameraDirection(ebp, edi, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), t17, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 6u), (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
     t19 = (*out_ecx);
     t20 = (*out_edx);
     eax = t18;
@@ -212,7 +212,7 @@ E_1021fa34:
     *out_edx = t26;
     t27 = (XI_GLOBAL(uint32_t, 0x104e1be0u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x24u);
-    t28 = (uint32_t)(uintptr_t)((MenuPanels_DrawLabelledRow(ebp, edi, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), t27, t26, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 2u), t25, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 5u), eax, edi, 0u, (pnx_esp - 0x24u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t28 = (uint32_t)(uintptr_t)((MenuPanels_DrawLabelledRow(ebp, edi, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), t27, t26, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 2u), t25, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 5u), edi, 0u, (pnx_esp - 0x24u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
     t29 = (*out_ecx);
     t30 = (*out_edx);
     eax = t28;

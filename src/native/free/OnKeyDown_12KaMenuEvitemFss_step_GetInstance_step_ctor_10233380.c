@@ -39,7 +39,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x20u);
     t6 = (*out_edx);
     xi_st32(pnx_sp0 + (-28), (uint32_t)(t4));
     *out_edx = t6;
-    t7 = (OnKeyDown_wraps_do_WrapLine(t4, xi_ld32(pnx_sp0 + (-24)), 0u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t7 = (OnKeyDown_wraps_do_WrapLine(t4, xi_ld32(pnx_sp0 + (-24)), 0u, (pnx_esp - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t8 = (*out_edx);
     xi_st16(XI_PTR(unsigned char *, arg1) + (0), (uint16_t)((uint16_t)t3));
     xi_st16(XI_PTR(unsigned char *, arg1) + (2), (uint16_t)((uint16_t)t7));

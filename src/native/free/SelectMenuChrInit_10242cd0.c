@@ -825,7 +825,7 @@ E_10243393:
                 t133 = (*out_edx);
                 xi_st32(pnx_sp0 + (-348), (uint32_t)(4u));
                 *out_edx = t133;
-                t134 = (glow_tasks_walk(edi, 4u, eax, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t134 = (glow_tasks_walk(edi, 4u, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                 t135 = (*out_edx);
                 eax = t134;
                 edx = t135;

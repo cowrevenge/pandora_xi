@@ -191,7 +191,7 @@ L_10207dd3: ;
     xi_st32(pnx_sp0 + (-128), (uint32_t)(t24));
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-32));
     *out_edx = t28;
-    t29 = (draw_string(t24, t23, (uint32_t)(pnx_sp0_src + (uint32_t)(-32)), t22, 0u, ebx, edi, esi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x28u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t29 = (draw_string(t24, t23, (uint32_t)(pnx_sp0_src + (uint32_t)(-32)), t22, 0u, ebx, edi, esi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x28u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t30 = (*out_edx);
     if ((int32_t)(uintptr_t)(esi - (uint32_t)(uintptr_t)(self) - 0x24u) <= 7)
     {

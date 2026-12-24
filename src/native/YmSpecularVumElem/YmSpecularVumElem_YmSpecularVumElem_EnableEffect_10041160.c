@@ -185,7 +185,7 @@ E_1004129a:
     *out_eax = eax;
     *out_edx = t20;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t21 = (env_cubemap_spec_get(t20, edx, 0u, 0u, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t21 = (env_cubemap_spec_get(t20, edx, 0u, 0u, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t22 = (*out_edx);
     eax = t21;
     edx = t22;

@@ -61,7 +61,7 @@ E_10035d63:
 E_10035d7a:
             *out_eax = eax;
             pnx_esp = pnx_sp0_src - 0x4u;
-            t7 = (glow_tasks_walk(eax, 5u, eax, 0u, esi, (pnx_esp - 0x8u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t7 = (glow_tasks_walk(eax, 5u, 0u, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
             eax = t7;
         }
     }

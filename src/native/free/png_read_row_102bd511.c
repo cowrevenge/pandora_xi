@@ -795,7 +795,7 @@ E_102bd828:
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x10u;
 
-    t88 = (png_memcpy_check(esi, t87, t86, t85, eax, edi, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t88 = (png_memcpy_check(esi, t87, t86, t85, edi, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t89 = (*out_ecx);
     t90 = (*out_edx);
     eax = t88;

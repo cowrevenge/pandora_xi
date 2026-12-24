@@ -21,6 +21,7 @@
 
 uint32_t CTkPersona_ctor(unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -358,7 +359,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             edx = t30;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x8u;
-            t31 = (CTkPersonaBattle_ctor(eax, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t31 = (CTkPersonaBattle_ctor(eax, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
             t32 = (*out_ecx);
             t33 = (*out_edx);
             XI_GLOBAL(uint32_t, 0x105783f4u) = (uint32_t)(t31);
@@ -386,7 +387,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             edx = t36;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x8u;
-            t37 = (CTkPersona_wraps_ClearWords(eax, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t37 = (CTkPersona_wraps_ClearWords(eax, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
             t38 = (*out_ecx);
             t39 = (*out_edx);
             XI_GLOBAL(uint32_t, 0x105783f8u) = (uint32_t)(t37);

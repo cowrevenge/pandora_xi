@@ -67,7 +67,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x68u);
     xi_st32(XI_PTR(unsigned char *, arg1) + (140), (uint32_t)(arg1));
     *out_eax = arg1 + 0x64u;
     pnx_esp = pnx_sp0_src - 0x50u;
-    t4 = (D3DX_inflateInit_(arg1 + 0x64u, 0x10347f48u, 0x38u, (*out_eax), in_ebx, edi, esi, 0u, 0u, 0u, 0u, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t4 = (D3DX_inflateInit_(arg1 + 0x64u, 0x10347f48u, 0x38u, in_ebx, edi, esi, 0u, 0u, 0u, 0u, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t5 = (*out_ecx);
     t6 = (*out_edx);
     if (t4 == 0xfffffffau)

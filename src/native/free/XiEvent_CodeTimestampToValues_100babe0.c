@@ -23,7 +23,7 @@ void XiEvent_CodeTimestampToValues(uint32_t param_1, uint32_t in_eax, uint32_t p
     uint32_t uVar1;
     int iVar2;
     uint32_t uVar3;
-    uVar1 = (XiEvent_getwork(1u, in_eax, 0u, (pnx_esp - 0x8u), &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    uVar1 = (XiEvent_getwork(1u, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       iVar2 = ntGameYearGet(XI_CAST(unsigned char *, (*out_ecx)), uVar1);
       (XiEvent_setwork(3, iVar2 + 0x376, in_eax, 0u, (pnx_esp - 0xcu), &pnx_callee_ecx, &pnx_callee_edx), 0u);
       iVar2 = (ntGameMonthGet(uVar1, &pnx_callee_eax), 0u);

@@ -168,7 +168,7 @@ E_1023df77:
     t12 = (*out_edx);
     xi_st32(pnx_sp0 + (-268), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-256))));
     xi_st32(pnx_sp0 + (-272), (uint32_t)(ebx));
-    t13 = (NT_SYS_setChrInfo(ebx, (uint32_t)(pnx_sp0_src + (uint32_t)(-256)), eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t13 = (NT_SYS_setChrInfo(ebx, (uint32_t)(pnx_sp0_src + (uint32_t)(-256)), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t14 = (XI_GLOBAL(uint32_t, 0x10668fc4u)) + 0x14u;
     xi_st32(pnx_sp0 + (-268), (uint32_t)(t14));
     xi_st32(pnx_sp0 + (-272), (uint32_t)(ebx));
@@ -218,7 +218,7 @@ E_1023e07b:
     xi_st32(pnx_sp0 + (-268), (uint32_t)(edx));
     xi_st32(pnx_sp0 + (-272), (uint32_t)(ebx));
     pnx_esp = pnx_sp0_src - 0x108u;
-    (NT_SYS_setFriendPasswd(ebx, edx, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (NT_SYS_setFriendPasswd(ebx, edx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     *out_ebx = xi_ld32(pnx_sp0 + (-260));
     *out_esi = esi;
     *out_edi = xi_ld32(pnx_sp0 + (-264));
@@ -228,7 +228,7 @@ E_1023e093:
     xi_st32(pnx_sp0 + (-268), (uint32_t)(0x103d3c84u));
     xi_st32(pnx_sp0 + (-272), (uint32_t)(ebx));
     pnx_esp = pnx_sp0_src - 0x108u;
-    (NT_SYS_setFriendPasswd(ebx, 0x103d3c84u, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (NT_SYS_setFriendPasswd(ebx, 0x103d3c84u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     *out_ebx = xi_ld32(pnx_sp0 + (-260));
     *out_esi = esi;
     *out_edi = xi_ld32(pnx_sp0 + (-264));

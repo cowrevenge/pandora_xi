@@ -210,11 +210,11 @@ E_100b778d:
     t29 = (*out_edx);
     xi_st32(pnx_sp0 + (-32), (uint32_t)(5u));
     xi_st32(XI_PTR(unsigned char *, xi_ld32(self + (608))) + (368), (uint32_t)(t28));
-    t30 = (uint32_t)(uintptr_t)((XiEvent_getwork((uint32_t)(uintptr_t)(self), eax, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t30 = (uint32_t)(uintptr_t)((XiEvent_getwork((uint32_t)(uintptr_t)(self), 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
     xi_st32(pnx_sp0 + (-32), (uint32_t)(7u));
     t31 = xi_ld32(self + (608));
     xi_st8(XI_PTR(unsigned char *, t31) + (372), (uint8_t)((uint8_t)t30));
-    t32 = (uint32_t)(uintptr_t)((XiEvent_getwork((uint32_t)(uintptr_t)(self), eax, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t32 = (uint32_t)(uintptr_t)((XiEvent_getwork((uint32_t)(uintptr_t)(self), 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
     xi_st16(XI_PTR(unsigned char *, xi_ld32(self + (608))) + (374), (uint16_t)((uint16_t)t32));
     if (xi_ld16(XI_PTR(unsigned char *, xi_ld32(self + (608))) + (374)) == 0u)
     {

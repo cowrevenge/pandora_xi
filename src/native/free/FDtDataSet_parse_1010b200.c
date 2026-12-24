@@ -125,7 +125,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10bcu);
     xi_st32(self + (0), (uint32_t)(0x10332e5cu));
     *out_eax = arg1;
     *out_edx = (t1 & 0xffffff00u) | 1u;
-    t2 = (FDtDataSet_open_file((uint32_t)(pnx_sp0_src + (uint32_t)(-4120)), arg1, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t2 = (FDtDataSet_open_file((uint32_t)(pnx_sp0_src + (uint32_t)(-4120)), arg1, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t3 = (*out_edx);
     *out_edx = t3;
     t4 = (GNString_fn_10109110((uint32_t)(pnx_sp0_src + (uint32_t)(-4264)), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);

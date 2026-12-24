@@ -601,7 +601,7 @@ E_100e227b:
     *out_ebx = ebx;
     *out_ecx = ecx;
     pnx_esp = pnx_sp0_src - 0x29cu;
-    (FFWCaDecodeReplyBlock_V100(ebp, arg2 + 0x20u, 1u, eax, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (FFWCaDecodeReplyBlock_V100(ebp, arg2 + 0x20u, 1u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t40 = (*out_ecx);
     ecx = t40;
 E_100e2287:
@@ -737,7 +737,7 @@ E_100e2383:
     *out_ebx = ebx;
     *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-484));
     pnx_esp = pnx_sp0_src - 0x29cu;
-    (FFWCaDecodeReplyBlock_V100(ebp, (uint32_t)(pnx_sp0_src + (uint32_t)(-484)), 0u, eax, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (FFWCaDecodeReplyBlock_V100(ebp, (uint32_t)(pnx_sp0_src + (uint32_t)(-484)), 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t44 = (*out_ecx);
     ecx = t44;
 E_100e2393:

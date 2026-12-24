@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void Matrix_Copy_wrapper(uint32_t *out_ecx, uint32_t *out_edx);
+void Matrix_Copy_wrapper(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx);

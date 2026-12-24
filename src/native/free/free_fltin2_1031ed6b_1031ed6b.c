@@ -88,7 +88,7 @@ E_1031eda3:
         *out_eax = ebp - 0x18u;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
 
-        t7 = (free_ld12tod_10323837(ebp - 0x18u, ebp - 0xcu, eax, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t7 = (free_ld12tod_10323837(ebp - 0x18u, ebp - 0xcu, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         eax = t7;
 E_1031edb0:
         if ((ebx & 2u) != 0u) goto L_1031edbc;

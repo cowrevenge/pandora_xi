@@ -108,7 +108,7 @@ L_1010b4e8: ;
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x14u;
-    t9 = (FDtDataSet_fn_101085e0(0x94u, eax, 0u, ebx, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t9 = (FDtDataSet_fn_101085e0(0x94u, 0u, ebx, edi, esi, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t10 = (*out_edx);
     if (t9 == 0u)
     {
@@ -166,7 +166,7 @@ L_1010b525: ;
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x14u;
-    t16 = (FDtDataSet_fn_101085e0(0x6cu, eax, 0u, ebx, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t16 = (FDtDataSet_fn_101085e0(0x6cu, 0u, ebx, edi, esi, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t17 = (*out_edx);
     if (t16 == 0u)
     {
@@ -205,7 +205,7 @@ L_1010b591: ;
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x14u;
-    t21 = (FDtDataSet_fn_101085e0(0xcu, eax, 0u, ebx, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t21 = (FDtDataSet_fn_101085e0(0xcu, 0u, ebx, edi, esi, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t22 = (*out_edx);
     if (t21 == 0u)
     {
@@ -261,7 +261,7 @@ L_1010b5ea: ;
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x14u;
-    t28 = (FDtDataSet_fn_101085e0(0x18u, eax, 0u, ebx, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t28 = (FDtDataSet_fn_101085e0(0x18u, 0u, ebx, edi, esi, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t29 = (*out_edx);
     if (t28 == 0u)
     {
@@ -286,7 +286,7 @@ L_1010b5ea: ;
     esi = t30;
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x14u;
-    t33 = (FDtDataSet_fn_101085e0(0xcu, eax, 0u, ebx, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t33 = (FDtDataSet_fn_101085e0(0xcu, 0u, ebx, edi, esi, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     if (t33 == 0u)
     {
         eax = 0u;

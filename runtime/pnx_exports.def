@@ -2,6 +2,7 @@ EXPORTS
     pnx_boot
     pnx_frame_tick
     pnx_gcall_at_impl DATA
+    pnx_boot_current DATA
     pnx_gcall_impl DATA
     pnxm_guest_call_impl DATA
     pnxm_guest_call_at_impl DATA

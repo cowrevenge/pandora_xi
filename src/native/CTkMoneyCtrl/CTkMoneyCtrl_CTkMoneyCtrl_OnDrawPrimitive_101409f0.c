@@ -216,7 +216,7 @@ L_10140a5f: ;
     *out_eax = t25;
     *out_ecx = t26;
     pnx_esp = pnx_sp0_src - 0x24u;
-    t27 = (draw_string(t26, t25, 0x1034ffb8u, 0x80808080u, 0u, ebx, edi, 0u, 0u, of, pf, sf, zf, (pnx_esp - 0x28u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t27 = (draw_string(t26, t25, 0x1034ffb8u, 0x80808080u, 0u, ebx, edi, 0u, 0u, of, pf, sf, zf, (pnx_esp - 0x28u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t28 = (*out_ecx);
     xi_st32(pnx_sp0 + (-40), (uint32_t)(0x80808080u));
     xi_st32(pnx_sp0 + (-44), (uint32_t)(1u));

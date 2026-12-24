@@ -22,6 +22,7 @@ Continuous means: if a worker exits (budget, crash, kill), the supervisor relaun
 answered yet. `--pause` stops workers for a full build (contention makes the harness time out, and a timeout is
 booked as NO_ANSWER); `--resume` starts them again.
 """
+import glob
 import json
 import os
 import re
@@ -246,8 +247,15 @@ def merge():
     # Windows: os.replace raises Access-denied (WinError 5) TRANSIENTLY while any reader has STORE
     # open (the panel polls it). Retry the swap; never crash the supervisor over it - the merged
     # rows live in tmp and the next cycle takes them, so nothing is lost but an interval.
+    # PASS 261 (2026-12-24): the box dirty-rebooted mid-merge and the page cache took the data
+    # with it - STORE and MIRROR kept their sizes but became 4.6 MB of NULs (NTFS journals
+    # metadata, not dirty pages; os.replace alone is NOT durable). Fsync every counted copy, and
+    # keep a rotating snapshot set so the blast radius of the next power event is one interval.
     try:
-        json.dump(cur, open(tmp, 'w'), indent=1)
+        with open(tmp, 'w', encoding='utf-8') as fh:
+            json.dump(cur, fh, indent=1)
+            fh.flush()
+            os.fsync(fh.fileno())
     except OSError as exc:
         log('merge: could not write %s (%r) - retrying next cycle' % (tmp, exc))
         return (added, updated, kept)
@@ -260,11 +268,50 @@ def merge():
     else:
         log('merge: store swap still locked after 10s (%r) - %s carries the rows, next merge retries'
             % (exc, tmp))
+    mtmp = MIRROR + '.merge'
     try:
-        json.dump(cur, open(MIRROR, 'w'), indent=1)
+        with open(mtmp, 'w', encoding='utf-8') as fh:
+            json.dump(cur, fh, indent=1)
+            fh.flush()
+            os.fsync(fh.fileno())
+        os.replace(mtmp, MIRROR)
     except OSError:
         pass
+    _snapshot_261()
     return (added, updated, kept)
+
+
+SNAP_DIR = os.path.join(ROOT, 'build', 'judge', 'store_snaps')
+SNAP_KEEP = 12
+
+
+def _snapshot_261():
+    """Rotating fsynced copies of STORE (hourly at most). The 2026-12-24 reboot proved a single
+    store file is one dirty shutdown away from NULs; these make the rescue a copy, not a merge."""
+    try:
+        now = time.time()
+        last = getattr(_snapshot_261, 'last', 0)
+        if now - last < 3600:
+            return
+        _snapshot_261.last = now
+        os.makedirs(SNAP_DIR, exist_ok=True)
+        raw = open(STORE, 'rb').read()
+        if not raw or raw[:8] == b'\x00\x00\x00\x00\x00\x00\x00\x00':
+            return                                   # never snapshot a corrupted view
+        dst = os.path.join(SNAP_DIR, 'verdicts_%s.json' % time.strftime('%Y%m%d_%H%M', time.localtime(now)))
+        with open(dst + '.tmp', 'wb') as fh:
+            fh.write(raw)
+            fh.flush()
+            os.fsync(fh.fileno())
+        os.replace(dst + '.tmp', dst)
+        snaps = sorted(glob.glob(os.path.join(SNAP_DIR, 'verdicts_*.json')))
+        for old in snaps[:-SNAP_KEEP]:
+            try:
+                os.remove(old)
+            except OSError:
+                pass
+    except OSError:
+        pass
 
 
 POPENS = {}                                      # i -> subprocess.Popen, so liveness never touches the OS API

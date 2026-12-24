@@ -869,7 +869,7 @@ E_10014912:
             xi_st32(XI_PTR(unsigned char *, esi) + (1544), (uint32_t)(0x3f800000u));
             xi_st32(pnx_sp0 + (-120), (uint32_t)(4u));
             *out_edx = t109;
-            (glow_tasks_walk(esi, 4u, eax, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            (glow_tasks_walk(esi, 4u, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t110 = (*out_edx);
             edx = t110;
             edi = xi_ld32(pnx_sp0 + (-116));

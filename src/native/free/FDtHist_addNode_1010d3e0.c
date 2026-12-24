@@ -184,7 +184,7 @@ L_1010d4b1: ;
         }
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0x8u;
-        t15 = (FDtDataSet_fn_101085e0(0xcu, (*out_eax), 0u, 0u, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t15 = (FDtDataSet_fn_101085e0(0xcu, 0u, 0u, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         if (t15 == 0u)
         {
             eax = 0u;

@@ -9,5 +9,6 @@ void YmSchedulerTask_YmSchedulerTask_deleting_dtor_adjustor(struct YmSchedulerTa
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
-YmSchedulerTask_YmSchedulerTask_deleting_dtor((uint32_t)(uintptr_t)(self - 0x34u), in_edx, 0u, 0u, 0u, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx); return; return;
+    uint32_t pnx_callee_esi = 0u;
+YmSchedulerTask_YmSchedulerTask_deleting_dtor((uint32_t)(uintptr_t)(self - 0x34u), in_edx, 0u, 0u, 0u, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi); return; return;
 }

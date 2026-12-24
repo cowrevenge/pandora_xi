@@ -265,7 +265,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
         xi_st32(pnx_sp0 + (-60), (uint32_t)(arg1 + 0x14u));
         *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-12));
         *out_edx = t36;
-        t37 = (draw_string(arg1 + 0x14u, arg2 + 0xau, (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), 0x60808080u, ebp, ebx, 0u, esi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x28u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t37 = (draw_string(arg1 + 0x14u, arg2 + 0xau, (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), 0x60808080u, ebp, ebx, 0u, esi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x28u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t38 = (*out_ecx);
         t39 = (*out_edx);
         xi_st32(pnx_sp0 + (-64), (uint32_t)(0u));

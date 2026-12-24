@@ -99,7 +99,7 @@ E_1022f1ab:
     xi_st32(pnx_sp0 + (-24), (uint32_t)(t7));
     *out_eax = t7;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t8 = (DmsgText_GetEntryPtr_method(t7, 2u, eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t8 = (DmsgText_GetEntryPtr_method(t7, 2u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     eax = t8;
 E_1022f1bb:
     *out_ebx = xi_ld32(pnx_sp0 + (-4));
@@ -125,7 +125,7 @@ E_1022f1d8:
     xi_st32(pnx_sp0 + (-24), (uint32_t)(t9));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t10 = (DmsgText_GetEntryPtr_method(t9, 2u, eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t10 = (DmsgText_GetEntryPtr_method(t9, 2u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     eax = t10;
 E_1022f1e9:
     *out_ebx = xi_ld32(pnx_sp0 + (-4));

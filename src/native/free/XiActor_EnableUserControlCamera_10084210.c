@@ -99,7 +99,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x20u);
     xi_st32(pnx_sp0 + (-24), (uint32_t)(0x438c0000u));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x14u;
-    t16 = (YmDB_SetProjection(0x438c0000u, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t16 = (YmDB_SetProjection(0x438c0000u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     return;
 L_1008429f: ;
     xi_st32(pnx_sp0 + (-24), (uint32_t)(0x49u));
@@ -111,6 +111,6 @@ L_1008429f: ;
     xi_stf32(pnx_sp0 + (-20), (float)((float)(double)(float)(double)(int32_t)t17));
     t19 = cow_f2bits((double)(float)(double)(int32_t)t17);
     xi_st32(pnx_sp0 + (-24), (uint32_t)(t19));
-    t20 = (YmDB_SetProjection(t19, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t20 = (YmDB_SetProjection(t19, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     return;
 }

@@ -66,7 +66,7 @@ E_100710d1:
     *out_eax = eax;
     *out_edx = arg1;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t6 = (CMoTask_InitAndRegister(eax, (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)self->field_0x0)), arg1, arg2, 1u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t6 = (CMoTask_InitAndRegister(eax, (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)self->field_0x0)), arg1, arg2, 1u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t7 = (*out_edx);
     eax = t6;
     edx = t7;

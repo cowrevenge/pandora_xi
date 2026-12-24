@@ -5,6 +5,7 @@
 
 void YmElem_YmElem_forward_to_YmGenerater_AddRef_v(struct YmElem *self, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -18,7 +19,7 @@ uint32_t ecx;
 ;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_edx = t1;
-    YmGenerater_AddRef_v(ecx, t1, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)); return;
+    YmGenerater_AddRef_v(ecx, t1, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)); return;
 L_10044abc: ;
     return;
 }

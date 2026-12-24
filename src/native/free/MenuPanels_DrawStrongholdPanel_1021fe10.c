@@ -404,7 +404,7 @@ L_1021fe4d: ;
             xi_st32(pnx_sp0 + (-232), (uint32_t)(t39));
             xi_st32(pnx_sp0 + (-236), (uint32_t)(t40 + 0x28u));
             *out_edx = t48;
-            t49 = (draw_string(t40 + 0x28u, t39, (uint32_t)(pnx_sp0_src + (uint32_t)(-128)), 0x80808080u, ebp, ebx, edi, esi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x28u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t49 = (draw_string(t40 + 0x28u, t39, (uint32_t)(pnx_sp0_src + (uint32_t)(-128)), 0x80808080u, ebp, ebx, edi, esi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x28u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t50 = (*out_edx);
             t51 = xi_ld32(pnx_sp0 + (-152));
             xi_st32(pnx_sp0 + (-172), (uint32_t)(0u));

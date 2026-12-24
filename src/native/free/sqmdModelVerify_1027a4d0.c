@@ -174,7 +174,7 @@ E_1027a541:
             *out_ecx = ecx;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x20u;
-            t5 = (SqmdModel_GetItemKind3(arg1, edi, eax, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t5 = (SqmdModel_GetItemKind3(arg1, edi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t6 = (*out_ecx);
             t7 = (*out_edx);
             if (t5 != 0u)
@@ -189,7 +189,7 @@ E_1027a569:
                 *out_ecx = ecx;
                 *out_edx = edx;
                 pnx_esp = pnx_sp0_src - 0x20u;
-                t10 = (SqmdModel_GetItemNameKind3(arg1, loc_24, eax, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t10 = (SqmdModel_GetItemNameKind3(arg1, loc_24, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                 t11 = (*out_ecx);
                 t12 = (*out_edx);
                 if (xi_ld32(XI_PTR(unsigned char *, esi) + (52)) != 0u)
@@ -205,7 +205,7 @@ E_1027a595:
                     *out_edx = edx;
                     t16 = xi_ld32(XI_PTR(unsigned char *, arg1) + (152));
                     pnx_esp = pnx_sp0_src - 0x20u;
-                    t17 = (SqmdModel_GetItemKind1(arg1, t15, eax, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                    t17 = (SqmdModel_GetItemKind1(arg1, t15, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                     t18 = (*out_ecx);
                     t19 = (*out_edx);
                     if (t17 != 0u)
@@ -218,7 +218,7 @@ E_1027a595:
 E_1027a5cb:
                         *out_eax = eax;
                         pnx_esp = pnx_sp0_src - 0x20u;
-                        t22 = (sqmdModel_GetShaderName(arg1, ebx, eax, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                        t22 = (sqmdModel_GetShaderName(arg1, ebx, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                         if (xi_ld32(XI_PTR(unsigned char *, edi) + (0)) == 0xf0001u)
                         {
                             eax = (uint8_t)-(xi_ld32(XI_PTR(unsigned char *, esi) + (92)) != 0u);

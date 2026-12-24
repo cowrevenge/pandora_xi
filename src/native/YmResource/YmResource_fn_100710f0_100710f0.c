@@ -68,7 +68,7 @@ E_1007113c:
     *out_edx = ((uint32_t)(uintptr_t)self->field_0x0);
     t7 = ((uint32_t)(uintptr_t)self->field_0x0);
     pnx_esp = pnx_sp0_src - 0x8u;
-    (CMoTask_InitAndRegister(esi, t7, arg1, arg2, 1u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (CMoTask_InitAndRegister(esi, t7, arg1, arg2, 1u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t8 = (*out_edx);
     *out_eax = arg3;
     *out_edx = t8;

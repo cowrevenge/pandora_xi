@@ -72,7 +72,7 @@ def clip(text, n):
 def ask(entry, src, dis, why):
     user = ('entry 0x%s\n=== UNIT C ===\n%s\n=== VENDOR DISASSEMBLY (ground truth) ===\n%s\n'
             '=== JUDGE VERDICT ===\n%s' % (entry, clip(src, 6000), clip(dis, 6000), clip(why, 2000)))
-    body = json.dumps({'model': MODEL, 'temperature': 0.2, 'max_tokens': 1500,
+    body = json.dumps({'model': MODEL, 'temperature': 0.2, 'max_tokens': int(os.environ.get('PNX_GPU_MAXT', '1500')),
                        'messages': [{'role': 'system', 'content': SYSTEM},
                                     {'role': 'user', 'content': user}]}).encode()
     req = urllib.request.Request(SERVER + '/v1/chat/completions', data=body, headers={
@@ -82,12 +82,43 @@ def ask(entry, src, dis, why):
     msg = j['choices'][0]['message']
     text = msg.get('content') or msg.get('reasoning_content') or ''
     parsed = None
-    m = re.search(r'\{.*\}', text, re.S)
-    if m:
-        try:
-            parsed = json.loads(m.group(0))
-        except Exception:                                  # noqa: BLE001
-            parsed = None
+    try:
+        parsed = json.loads(text)
+    except Exception:                                      # noqa: BLE001
+        parsed = None
+    if parsed is None:
+        # the greedy \{.*\} reached the model's trailing prose and any braces in it, so json.loads
+        # failed on rows whose HEAD is a perfect object (audited 2026-12-24: memory/fault cohorts
+        # stored class=null with raw starting {"class":"missing_page",...). Take the FIRST
+        # brace-balanced object instead, string-aware so a {" in a value cannot fool the scan.
+        s = text.find('{')
+        while s >= 0 and parsed is None:
+            depth, instr, esc, e = 0, False, False, s
+            while e < len(text):
+                ch = text[e]
+                if instr:
+                    if esc:
+                        esc = False
+                    elif ch == '\\':
+                        esc = True
+                    elif ch == '"':
+                        instr = False
+                else:
+                    if ch == '"':
+                        instr = True
+                    elif ch == '{':
+                        depth += 1
+                    elif ch == '}':
+                        depth -= 1
+                        if depth == 0:
+                            try:
+                                parsed = json.loads(text[s:e + 1])
+                            except Exception:              # noqa: BLE001
+                                parsed = None
+                            break
+                e += 1
+            if parsed is None:
+                s = text.find('{', s + 1)
     return {'answer': parsed, 'raw': text if parsed is None else None}
 
 
@@ -119,16 +150,17 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--cohort', default='fault')
     ap.add_argument('--why-prefix', default='fault')
+    ap.add_argument('--tier', default='fail', help="verdict tier to select (fail/nocompile/timeout/hang/error)")
     ap.add_argument('--limit', type=int, default=80)
     ap.add_argument('--workers', type=int, default=2)
     a = ap.parse_args()
     d = json.load(open(STORE, encoding='utf-8'))
     jobs = []
     for k, v in d.items():
-        if not v or v.get('tier') != 'fail':               # the store's field is 'tier', not status
+        if not v or v.get('tier') != a.tier:               # the store's field is 'tier', not status
             continue
         why = (v.get('why') or '')
-        if not why.startswith(a.why_prefix):
+        if a.why_prefix and a.why_prefix != '*' and not why.startswith(a.why_prefix):
             continue
         e = re.sub(r'\D', '', str(k)).lstrip('0')[-8:] or str(k)   # keys are entry-ish; normalize
         jobs.append((e, json.dumps(v, ensure_ascii=False)))        # full row: why + blocks + fp facts

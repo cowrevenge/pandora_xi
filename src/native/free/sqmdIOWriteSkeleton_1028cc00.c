@@ -169,7 +169,7 @@ E_1028cc2b:
             *out_ecx = ecx;
             *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x30u);
-            t1 = (SqmdModel_GetItemKind2(arg1, ebx, eax, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t1 = (SqmdModel_GetItemKind2(arg1, ebx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t2 = (*out_ecx);
             t3 = (*out_edx);
             xi_st32(pnx_sp0 + (-28), (uint32_t)(t1));
@@ -204,7 +204,7 @@ E_1028cc57:
             *out_ecx = t5;
             *out_edx = t6;
             pnx_esp = pnx_sp0_src - 0x38u;
-            t7 = (sqmdModel_GetItemName_wrapper_b(arg1, ebx, eax, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t7 = (sqmdModel_GetItemName_wrapper_b(arg1, ebx, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t8 = (*out_ecx);
             t9 = (*out_edx);
             xi_st32(pnx_sp0 + (-68), (uint32_t)(t7));
@@ -364,7 +364,7 @@ E_1028cd33:
     *out_ecx = t46;
     *out_edx = t47;
     pnx_esp = pnx_sp0_src - 0x44u;
-    t48 = (SqmdModel_GetItemNameKind3(arg1, t42, eax, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t48 = (SqmdModel_GetItemNameKind3(arg1, t42, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t49 = (*out_ecx);
     t50 = (*out_edx);
     xi_st32(pnx_sp0 + (-80), (uint32_t)(t42));
@@ -392,7 +392,7 @@ E_1028cd33:
     *out_edx = t56;
     t57 = xi_ld32(XI_PTR(unsigned char *, arg1) + (152));
     pnx_esp = pnx_sp0_src - 0x60u;
-    t58 = (sqmdModel_GetShaderName(arg1, t56, eax, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t58 = (sqmdModel_GetShaderName(arg1, t56, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t59 = (*out_ecx);
     t60 = (*out_edx);
     xi_st32(pnx_sp0 + (-20), (uint32_t)(t58));

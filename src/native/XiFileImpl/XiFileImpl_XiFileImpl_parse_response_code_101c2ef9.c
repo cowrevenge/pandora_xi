@@ -111,7 +111,7 @@ E_101c2f26:
     *out_edx = 0u;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4d4u);
 
-    t1 = (fn_10313979((uint32_t)(pnx_sp0_src + (uint32_t)(52)), (uint32_t)(pnx_sp0_src + (uint32_t)(52)), 0u, eax, ebx, esi, zf, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = (fn_10313979((uint32_t)(pnx_sp0_src + (uint32_t)(52)), (uint32_t)(pnx_sp0_src + (uint32_t)(52)), 0u, ebx, esi, zf, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     eax = t1;

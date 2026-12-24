@@ -30,7 +30,7 @@ uint32_t ecx;
        1025882d: call 0x1018d430
        callee ends with ret 4: callee pops one stack argument.
        It is called with ecx = [esp + 4] and stack argument eax. */
-    (XiString_Assign_cstr(ecx, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    (XiString_Assign_cstr(ecx, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
 
     /* 10258832: ret 0x14
        eax and edx are whatever the two callees left in them. */

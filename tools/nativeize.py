@@ -5510,6 +5510,76 @@ def transpile(entry, txt, layout, names, cls, registry=None):
     # UNIT_DEF groups: 1 = return type, 2 = name, 3 = the parameter list after Guest *g
     param_decls = [p.strip() for p in sig.group(3).split(',') if p.strip()]
     param_names = [p.split()[-1] for p in param_decls]
+    # PASS 128 (GPU repair lane, audited 2026-12-24): the Ghidra lift puts the entry's PROLOGUE
+    # stores - "the value the entry loaded and the decompiler dropped" - in the ADAPTER, and the
+    # body pass below only ever sees the body, so the nativeized unit silently loses those
+    # register writes (the fail-eax cohort names this mechanism on 157 rows; 17 verified against
+    # their lifts, e.g. 10096320 losing both g->eax and g->ecx). Fold the adapter's plain register
+    # writes back in at the top of the body, where the existing `g->reg = X` pass turns them into
+    # *out_ writes and the shim copies them back. Conservative by construction: only expressions
+    # built from THIS UNIT'S OWN declared param_N, digits, lifted-address constants, and the rd*
+    # loaders over those are folded; anything else (sp0 reads, calls, locals) stays dropped
+    # exactly as before, so this pass changes no unit that it cannot state honestly.
+    _folded128 = []
+    _SP0RD128 = re.compile(r'^rd(?:8|16|32)\(\s*\(uint32_t\)\s*\(\s*sp0\s*(?:[+-]\s*(?:0x[0-9a-fA-F]+|\d+)u?\s*)*\)\s*\)$')
+    _GREG128 = re.compile(r'^g->(eax|ecx|edx|ebx|esi|edi|ebp)$')
+    for _m128 in re.finditer(
+            r'(?m)^\s*g->(eax|ecx|edx|ebx|esi|edi|ebp)\s*=\s*([^;]+);[^\n]*$', adapter):
+        _e128 = _m128.group(2).strip()
+        _probe128 = re.sub(r'\bCOW_(?:IMG|ADDR_LIFT_[0-9A-Za-z_]+)\b', 'CONST', _e128)
+        _probe128 = re.sub(r'\brd(?:8|16|32|f32|f64)\b', 'LOAD', _probe128)
+        _probe128 = re.sub(r'\b(?:const\s+)?(?:CowU32|uint32_t)\b', 'TY', _probe128)
+        _probe128 = re.sub(r'\bsp0\b', 'FRAME', _probe128)
+        _probe128 = re.sub(r'\bg->(eax|ecx|edx|ebx|esi|edi|ebp)\b', 'GREG', _probe128)
+        _bad128 = [w for w in re.findall(r'[A-Za-z_]\w*', _probe128)
+                   if w not in ('CONST', 'LOAD', 'TY', 'FRAME', 'GREG') and w not in param_names]
+        if _bad128 or not re.fullmatch(r'[\w\s()+\-*/%&|^<>=?:,.]*', _e128):
+            continue
+        # sp0 is the body pass's own stack-argument base, but only trust it in the exact shape that
+        # pass models (rd*( (uint32_t)(sp0 +/- N) )); anything richer would hit the 'uses the guest
+        # frame after the bindings' guard and refuse a unit that was fine before this pass. The
+        # g->reg form is the thiscall `mov esi, ecx` prologue: a pure register move, which the body
+        # pass already crosses as (*out_reg) reads.
+        if 'g->' in _e128 and not _GREG128.match(_e128):
+            continue
+        if 'sp0' in _e128 and not _SP0RD128.match(_e128):
+            continue
+        _folded128.append('g->%s = %s;' % (_m128.group(1), _e128))
+    # PASS 129 (judge ledger, audited 2026-12-24): the same reading that caught the adapter writes
+    # caught its twin. The 10096320 proof line reads `reg=eax 00000000/0f89255c`: the reference
+    # returns eax = the CALLEE's result, ours returned the pre-call value, because the body is one
+    # cow_bridge_<t> call rendered as a bare statement - the callee's uint32_t return (which IS the
+    # guest's eax at the ret) was discarded. Where the adapter's own rt_return names a register
+    # (rt_return(g, g->REG)) and the body is exactly that one bridge call to a callee whose shipped
+    # C RETURNS uint32_t (the nativeize 'u32' contract: the return value is eax), rewrite the call
+    # as `g->REG = <call>;` so the existing register-output pass renders *out_REG = callee(...).
+    # Conservative by construction: single statement + optional returns only, named bridge (not
+    # indirect/computed), registry must prove the u32 return; anything else is left exactly as it
+    # was. A void-contract callee (out_ params, no return) is deliberately NOT touched here.
+    _mr129 = re.search(r'rt_return\s*\(\s*g\s*,\s*g->(eax|ecx|edx|ebx|esi|edi|ebp)\b', adapter)
+    if _mr129:
+        _m129 = re.match(r'(?:\s|/\*.*?\*/)*(cow_bridge_(?:tail_)?[0-9a-f]{8})\s*\(', body, flags=re.S)
+        if _m129:
+            _d129, _k129 = 0, _m129.end() - 1
+            while _k129 < len(body):
+                if body[_k129] == '(':
+                    _d129 += 1
+                elif body[_k129] == ')':
+                    _d129 -= 1
+                    if _d129 == 0:
+                        break
+                _k129 += 1
+            _tail129 = re.fullmatch(r'(?:\s|/\*.*?\*/)*;(?:\s|/\*.*?\*/)*'
+                                    r'((?:(?:\s|/\*.*?\*/)*return\s*;)(?:\s|/\*.*?\*/)*)*',
+                                    body[_k129 + 1:], flags=re.S)
+            if _k129 < len(body) and _tail129:
+                _t129 = _m129.group(1).rsplit('_', 1)[-1].lower()
+                _ent129 = (registry or {}).get(_t129)
+                if isinstance(_ent129, dict) and _ent129.get('ret') == 'u32':
+                    body = 'g->%s = %s;\n%s' % (_mr129.group(1), body[_m129.start(1):_k129 + 1],
+                                                _tail129.group(1))
+    if _folded128:
+        body = '\n' + '\n'.join(_folded128) + '\n' + body
     contract = re.search(r'COW_CONTRACT\s+ret=(\w+)\s+stack_args=(\d+)', txt)
     if contract:
         ret_kind, stack_args = contract.group(1), int(contract.group(2))
