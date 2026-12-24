@@ -185,6 +185,10 @@ class Model:
         camp_log = os.path.join(repo, 'build', 'campaign256.log')
         camp_tail_all = tail(camp_log, 400)
         camp_tail = camp_tail_all[-18:]
+        # a finished pipeline is COMPLETE at a time, not STOPPED at a log age - it handed over to the farm
+        camp_done = any('pipeline complete' in l for l in camp_tail_all)
+        camp_done_at = next((l.split(' |')[0] for l in reversed(camp_tail_all)
+                             if 'pipeline complete' in l), '')
         # current step: a START with no matching END after it (the house panel shows what is RUNNING,
         # and a spinner that stops is the tell that nothing is)
         camp_step = '-'
@@ -258,6 +262,7 @@ class Model:
                 boot=boot, rate=rate, camp_step=camp_step,
                 camp_age=age_of(camp_log), sup_age=age_of(sup_log),
                 camp_tail=camp_tail, sup_tail=tail(sup_log, 12),
+                camp_done=camp_done, camp_done_at=camp_done_at,
                 worker_tail=self.worker_tail(repo),
                 last_push=(last_push[0] if last_push else '(no git)'),
                 stop_armed=os.path.isfile(os.path.join(repo, 'build', 'STOP256')),
@@ -484,10 +489,15 @@ class View:
         b = d.get('board') or {}
         green = b.get('dll_linked') == 1 and b.get('link_errors') == 0 and d.get('fails') == 0
         running = bool(d.get('pipe_alive')) or bool(d.get('farm_alive'))
+        if d.get('camp_done'):
+            pipe_txt = 'COMPLETE at %s (handed to farm)' % (d.get('camp_done_at') or '?')
+        else:
+            pipe_txt = '%s (step %s, wrote %s ago %s)' % (p_txt, d.get('camp_step') or '-',
+                                                           ago(d.get('camp_age')),
+                                                           self.SPIN[self._spin % len(self.SPIN)])
         self.header.configure(
-            text='%s: pipeline %s (step %s, wrote %s ago %s)   |   farm %s (%s provers, %s)   |   board %s   |   up %ds'
-                 % ('RUNNING' if running else 'IDLE', p_txt, d.get('camp_step') or '-',
-                    ago(d.get('camp_age')), self.SPIN[self._spin % len(self.SPIN)],
+            text='%s: pipeline %s   |   farm %s (%s provers, %s)   |   board %s   |   up %ds'
+                 % ('RUNNING' if running else 'IDLE', pipe_txt,
                     f_txt, d.get('farm_n'), d.get('rate') or '?',
                     'GREEN' if green else 'RED', int(time.time() - self._t0)),
             fg='#f85149' if running else '#8b949e')

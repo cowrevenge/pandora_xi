@@ -18604,3 +18604,8 @@ All 4 compile clean x64+x86 via tools/build.compile_unit.
 
 ## 2026-12-24 campaign256 (operator): product side of the pnx_mach build contract
 pnx_mach.h (generated, read-only) requires the BUILD to provide pnxm_cow_bridge_indirect / pnxm_rt_call_indirect / pnxm_rt_fatal / pnxm_rt_cpuid / pnxm_rt_rdtsc / pnxm_guest_call{,_at} / pnxm_guest_thiscall{,_at}. Judge lane: runtime/pnx_mach_judge.c. Product lane was MISSING - the last 5 link errors. runtime/pnxm_product.c now stands in the DLL: installable hooks (M1 host64 installs owners: registry table + machine tier), unset = stop loudly with the address, never an invented value (the pnx_gcall.c law). The 338 machine-model units get their boot answer from platform/host64, not from a stub.
+
+## 2026-12-24 campaign256 (operator): overnight ops
+* Green by 05:08, SP0VAL RELEASE committed 05:10, farm lit 05:40 after three interventions: killed 150 orphaned multiprocessing.spawn compile children left by killed build256 rounds (held obj/exe locks; farm starved at 8%% CPU with them); farm 30 workers livelocked on the single harness-compile gate -> 12 workers + XCHUNK 8 + XBUDGET 40min (8%%->44%% CPU, ~700 rows/h); supervisor crashed on os.replace WinError 5 (panel reader holds the store) -> merge swap now retries 20x, never crashes the supervisor.
+* Farm ledger now commits+pushes hourly via the overnight watch (green gate, explicit paths): the morning complaint 2026-12-24 was git silent 7h while the farm judged 4,315 rows.
+* Panel: pipeline says COMPLETE at <time> (handed to farm), not STOPPED-by-log-age.
