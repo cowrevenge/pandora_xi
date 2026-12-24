@@ -1,8 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100f08a0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
-#include "recv_0x09A_100f08a0.h"
+#include "recv_0x09A_myroom_plant_100f08a0.h"
 
-uint32_t recv_0x09A(uint32_t pnx_entry, uint32_t arg3, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t recv_0x09A_myroom_plant(uint32_t pnx_entry, uint32_t arg3, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
