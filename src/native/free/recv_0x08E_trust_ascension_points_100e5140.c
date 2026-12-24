@@ -1,8 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e5140.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
-#include "send_copy_block_routine_100e5140.h"
+#include "recv_0x08E_trust_ascension_points_100e5140.h"
 
-uint32_t send_copy_block_routine(uint32_t arg1, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t recv_0x08E_trust_ascension_points(uint32_t arg1, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;

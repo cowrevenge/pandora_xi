@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void CTkMenuResource_do_RecvEquipList_shared_step(uint32_t param_1, uint32_t *out_eax);
+void merit_get_count(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx);

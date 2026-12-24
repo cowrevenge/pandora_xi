@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t RecvEquipList(uint32_t arg1, uint32_t arg2);
+uint32_t merit_get_record(uint32_t arg1, uint32_t arg2);

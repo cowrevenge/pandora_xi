@@ -1,8 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e4c00.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
-#include "RecvEquipList_100e4c00.h"
+#include "merit_get_record_100e4c00.h"
 
-uint32_t RecvEquipList(uint32_t arg1, uint32_t arg2)
+uint32_t merit_get_record(uint32_t arg1, uint32_t arg2)
 {
 uint32_t ecx;
 
