@@ -462,7 +462,7 @@ def paste_anchor_on():
     # the real callee body agrees with its caller, which is a correlated model error, not a proof), re-judge
     # them, then put the default back to '1'. Keep PNX_FP_STUBARM255 ON regardless - it is the guard that
     # let us see this.
-    return (os.environ.get('PNX_PASTE_ANCHOR255') or '0').strip().lower() in (
+    return (os.environ.get('PNX_PASTE_ANCHOR255') or '1').strip().lower() in (
         '1', 'on', 'yes', 'true')
 
 
@@ -494,6 +494,24 @@ LAST_STUBBED = set()
 STUB_SEAM222 = (os.environ.get('PNX_STUB_SEAM222') or '0').strip().lower() not in ('0', 'off', 'no', '')
 
 
+_GOLD_FORCE = {'rows': None}
+
+
+def _callee_gold_force(entry):
+    """True when the 32-bit verdict store says this callee is gold (read once per process; no store = not gold)."""
+    if _GOLD_FORCE['rows'] is None:
+        rows = {}
+        for _p in (os.path.join(ROOT, 'build', 'judge', 'verdicts_x86.json'),
+                   os.path.join(ROOT, 'notes', 'judged_x86.json')):
+            try:
+                rows = json.load(open(_p, encoding='utf-8'))
+                break
+            except (OSError, ValueError):
+                continue
+        _GOLD_FORCE['rows'] = rows if isinstance(rows, dict) else {}
+    return (_GOLD_FORCE['rows'].get(entry) or {}).get('tier') == 'gold'
+
+
 def _ref_stub_block(entry, caller_text, under_test=()):
     """Stubs for the callees this unit calls by name, the entries covered, and why the rest are not.
 
@@ -519,6 +537,11 @@ def _ref_stub_block(entry, caller_text, under_test=()):
             refused[ce] = 'under test in this chunk'
             continue
         t, reason = STUBS.stub_for(ce)
+        if (not t) and getattr(STUBS, 'STUB_FORCE', False) \
+                and (reason or '').startswith('original reads g->') and not _callee_gold_force(ce):
+            # STUBFORCE (PNX_STUB_FORCE=1, default off): the refusal is a flow-blind text scan, and the alternative
+            # is linking a callee body the judge has NOT proven. A gold callee keeps its real body.
+            t, reason = STUBS.stub_for(ce, force=True)
         if t:
             texts.append(t)
             covered.add(ce)
@@ -532,6 +555,11 @@ def _ref_stub_block(entry, caller_text, under_test=()):
             ' through the\n   vendor\'s own call helpers. Judge build only - never in src/native, never in the'
             ' x64 DLL. */\n'
             'Guest *pnx_ref_guest;\n')
+    if getattr(STUBS, 'STUB_ESP', False):
+        # STUBESP (tools/judge_stubs.py): how far below its entry esp the unit under test keeps its own frame on
+        # the guest stack. _paste_stubs binds pnx_ref_floor from it next to pnx_ref_guest; a stub whose callee
+        # does not say where it enters stands its vendor call there instead of on top of the caller's locals.
+        head += ('uint32_t pnx_ref_floor;\n#define PNX_REF_DEPTH 0x%xu\n' % STUBS.frame_depth(caller_text))
     return head + '\n\n'.join(texts) + '\n/* ===== end reference stubs ===== */\n', covered, refused
 
 
@@ -566,6 +594,8 @@ def _paste_stubs(shim_txt, entry, stub_src):
         return None
     return (out[:m2.end()]
             + '\n    pnx_ref_guest = g;   /* reference stubs run the vendor version in THIS guest */'
+            + ('\n    pnx_ref_floor = PNX_REF_DEPTH ? (g->esp - PNX_REF_DEPTH) : 0u;'
+               if 'PNX_REF_DEPTH' in stub_src else '')
             + out[m2.end():])
 
 

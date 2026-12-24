@@ -61,6 +61,53 @@ def x87_view(params):
     return (got.get('pnx_st'), got.get('pnx_top'), got.get('pnx_fcw'))
 MAX_WORDS = 16                      # COW_CALL_MAX_ARGS in vendor layout/cow_call.h
 
+# STUBESP: where the vendor call inside a reference stub STANDS on the guest stack. Default ON; PNX_STUB_ESP=0
+# restores the previous stub text word for word (and with it the refusal of every callee that takes pnx_sp0_src).
+#
+# The SP0VAL release put every frame on the guest stack and gave 12,932 units a `uint32_t pnx_sp0_src` parameter
+# (the entry esp the guest's call gave them). classify() did not know the name, so stub_for refused all of them
+# ('x87/frame parameter pnx_sp0_src'): measured on main e1e221509, 7,955 by-name call edges lost their stub, only
+# 994 of 4,893 distinct callees stayed stub-able, and 3,969 of the 4,492 freshly judged by-name rows ran a REAL
+# native callee body. The stubs that still fired pushed the callee's words at the row's ENTRY esp - which is now
+# on top of the caller's own locals. A stub has to do what the vendor's cow_frame does (layout/cow_call.h): stand
+# the call BELOW everything the caller keeps on the stack.
+#   callee declares pnx_sp0_src : the caller already said where the callee enters. The helper pushes n words and a
+#                                 return address below g->esp, so g->esp = pnx_sp0_src + 4*(n+1) lands the entry
+#                                 exactly there. The word at [pnx_sp0_src] is put back afterwards: on a tail jump
+#                                 it is the unit's own return address, which the original's jmp never wrote.
+#   callee does not             : the call stands at pnx_ref_floor, the row's entry esp minus the deepest frame
+#                                 offset the unit under test uses (judge_native computes it from the unit text and
+#                                 binds it next to pnx_ref_guest). 0 = the unit keeps nothing there: esp untouched.
+# g->esp is restored before the stub returns: the unit under test never moves it, and its shim's rt_return reads it.
+STUB_ESP = (os.environ.get('PNX_STUB_ESP') or '1').strip().lower() in ('1', 'on', 'yes', 'true')
+
+
+# STUBFORCE (GATED OFF, for an A/B on the farm): PNX_STUB_FORCE=1 lets judge_native ask for a stub even when
+# original_needs says the vendor lift mentions a register our signature does not supply. That test is a text scan
+# with no flow: `t4 = g->edx;` AFTER a call (29,007 lines in the refused lifts) and the `eax = g->eax;` loads of
+# the COW_BLOCK_ENTRY cases (never run from the main entry) both read as 'the original consumes it at entry'.
+# Measured on main e1e221509 with STUBESP on: 3,620 of 11,374 by-name units have every callee answered by a
+# stub; forcing the stub for a refused callee that is NOT gold (a gold callee keeps its real, proven body)
+# makes it 9,485. A forced stub can turn a row red that a perfect stub would turn gold; it cannot make a wrong
+# unit gold, because side A still runs the original chain. judge_native decides per callee; this only allows it.
+STUB_FORCE = (os.environ.get('PNX_STUB_FORCE') or '0').strip().lower() in ('1', 'on', 'yes', 'true')
+
+
+def frame_depth(caller_text):
+    """Bytes below its entry esp that the unit under test keeps on the guest stack (0 if none), with slack."""
+    if not caller_text or 'pnx_sp0_src' not in caller_text:
+        return 0
+    deep = 0
+    for m in re.finditer(r'pnx_sp0 \+ \((-\d+)\)', caller_text):
+        deep = max(deep, -int(m.group(1)))
+    for m in re.finditer(r'pnx_sp0_src \+ \(uint32_t\)\((-\d+)\)', caller_text):
+        deep = max(deep, -int(m.group(1)))
+    for m in re.finditer(r'pnx_sp0_src - 0x([0-9a-fA-F]+)u', caller_text):
+        deep = max(deep, int(m.group(1), 16))
+    if deep <= 0:
+        return 0
+    return ((deep + 15) & ~15) + 0x40
+
 # PASS 226: the guest state a reference stub may marshal, read out of the read-only vendor Guest struct.
 STUB_STATE_IN226 = (os.environ.get('PNX_STUB_STATEIN226') or '1').strip().lower() in ('1', 'on', 'yes', 'true')
 _GUEST_H = os.path.join(os.environ.get('COW_VENDOR_WORKING')
@@ -279,6 +326,12 @@ def classify(params):
             if not _is_int_type(ctype):
                 return None, 'pnx_entry is %s' % ctype
             continue
+        if STUB_ESP and pname == 'pnx_sp0_src':
+            # STUBESP: the callee's entry esp, handed over by the caller. Not a value the ORIGINAL takes as an
+            # argument - stub_for uses it to stand the vendor call where the guest's call stood.
+            if ' '.join((ctype or '').split()) != 'uint32_t':
+                return None, 'pnx_sp0_src is %s' % ctype
+            continue
         if pname.startswith('pnx_'):
             # PASS 232: the x87 view is not 'plumbing we cannot model' any more - pass 229 made the caller pass its
             # own st/top, and the Guest really holds them. Accepted ONLY at the station's own types, and stub_for
@@ -409,8 +462,13 @@ def original_needs(entry):
     return out
 
 
-def stub_for(entry, want_name=None):
-    """(stub_text, reason). (None, reason) means: do not stub this callee - link the real body instead."""
+def stub_for(entry, want_name=None, force=False):
+    """(stub_text, reason). (None, reason) means: do not stub this callee - link the real body instead.
+
+    force=True (STUBFORCE, only when PNX_STUB_FORCE is on) skips ONE refusal: 'original reads g-><reg> which the
+    signature does not supply'. Every other refusal still refuses.
+    """
+    force = bool(force and STUB_FORCE)
     reg = registry()
     info = reg.get(entry)
     if not info:
@@ -469,7 +527,7 @@ def stub_for(entry, want_name=None):
                 extra_reg_in.append((_rg, _pn))
                 supplied.add(_rg)
     missing = sorted(need_regs - supplied - {'esp'})   # the bridge owns esp for the callee's frame
-    if missing:
+    if missing and not force:
         return None, 'original reads g->%s which the signature does not supply' % ','.join(missing)
     offs = set(o for (o, _n) in words)
     missw = sorted(w for w in need_words if w not in offs)
@@ -502,6 +560,16 @@ def stub_for(entry, want_name=None):
     retctype = 'uint32_t' if ret != 'void' else 'void'
     lines.append('%s %s(%s) {' % (retctype, name, prot))
     lines.append('    Guest *g = pnx_ref_guest;   /* the guest the unit under test is running */')
+    _sp0 = bool(STUB_ESP and any(_n == 'pnx_sp0_src' for (_c, _n) in params))
+    if STUB_ESP:
+        lines.append('    const uint32_t pnx_ref_esp0 = g->esp;   /* the unit under test never moves g->esp */')
+        if _sp0:
+            lines.append('    const uint32_t pnx_ref_ra = rd32(pnx_sp0_src);   /* the callee\'s return-address slot */')
+            lines.append('    g->esp = pnx_sp0_src + 0x%xu;   /* %d word(s) + return address land the entry at '
+                         'pnx_sp0_src */' % (4 * (len(words) + 1), len(words)))
+        else:
+            lines.append('    if (pnx_ref_floor && g->esp > pnx_ref_floor) g->esp = pnx_ref_floor;   '
+                         '/* below the caller\'s own frame */')
     for (regname, pname) in (list(reg_in) + list(extra_reg_in) + list(state_in or [])):
         lines.append('    g->%s = (uint32_t)%s;' % (regname, pname))
     if _xst and _xtop:
@@ -527,6 +595,10 @@ def stub_for(entry, want_name=None):
         # the caller's own xi_fpop / cow_take_float reads that view afterwards
         lines.append('    for (unsigned i232 = 0u; i232 < 8u; ++i232) { %s[i232] = g->st[i232]; }' % _xst)
         lines.append('    *%s = g->top;' % _xtop)
+    if STUB_ESP:
+        if _sp0:
+            lines.append('    wr32(pnx_sp0_src, pnx_ref_ra);')
+        lines.append('    g->esp = pnx_ref_esp0;')
     for (regname, pname) in reg_out:
         lines.append('    if (%s) *%s = g->%s;' % (pname, pname, regname))
     if ret == 'void':
