@@ -175,6 +175,16 @@ class Model:
             except (OSError, ValueError):
                 continue
 
+        # the honest denominator for judged/gold: the whole vendor set (the README counts against it).
+        # units_total is NATIVE units on disk - every store row is registry-checked (drop_orphan_verdicts
+        # law), but rows exist for registry entries without a .c yet, so judged/units_total exceeds 100%.
+        vendor_total = 0
+        try:
+            vendor_total = len(json.load(open(os.path.join(repo, 'notes', 'native_registry.json'),
+                                              encoding='utf-8')))
+        except (OSError, ValueError):
+            pass
+
         boot = '-'
         try:
             with open(os.path.join(repo, 'notes', 'BOOTGRAPH.csv'), encoding='utf-8') as fh:
@@ -215,14 +225,15 @@ class Model:
             return '%.1f%%' % (100.0 * a / b) if b else '-'
 
         units = int(b.get('units_total') or 0)
+        den = vendor_total or units                    # judged/gold share the README denominator
         score = [
             ('units native', '%s' % units, ''),
             ('compiled x64', '%s' % b.get('compiled_x64'), pct(int(b.get('compiled_x64') or 0), units)),
             ('compiled x86', '%s' % b.get('compiled_x86'), pct(int(b.get('compiled_x86') or 0), units)),
-            ('judged (32-bit)', '%s' % judged, pct(judged, units)),
-            ('gold', '%s' % gold, pct(gold, units)),
+            ('judged (32-bit)', '%s' % judged, pct(judged, den)),
+            ('gold', '%s' % gold, pct(gold, den)),
             ('gold / judged', '%s' % gold, pct(gold, judged)),
-            ('trusted gold', '%s' % trusted, pct(trusted, units)),
+            ('trusted gold', '%s' % trusted, pct(trusted, den)),
             ('DLL linked', 'YES' if b.get('dll_linked') == 1 else 'NO',
              '%s link errors' % b.get('link_errors')),
             ('compile failures', '%s' % fails, ''),
@@ -259,6 +270,7 @@ class Model:
                 farm_alive=(None if farm is None else bool(farm)),
                 farm_n=(0 if farm is None else len(farm)),
                 board=b, fails=fails, judged=judged, gold=gold, trusted=trusted,
+                vendor_total=vendor_total,
                 boot=boot, rate=rate, camp_step=camp_step,
                 camp_age=age_of(camp_log), sup_age=age_of(sup_log),
                 camp_tail=camp_tail, sup_tail=tail(sup_log, 12),
@@ -503,14 +515,16 @@ class View:
             fg='#f85149' if running else '#8b949e')
         units = int(b.get('units_total') or 0)
         gold, judged = d.get('gold') or 0, d.get('judged') or 0
-        gpct = '%.3f%% gold%s' % (100.0 * gold / units, self._delta('gold', gold)) if units else '? gold'
-        jpct = '%.1f%% judged%s' % (100.0 * judged / units, self._delta('judged', judged)) if units else ''
+        allf = int(d.get('vendor_total') or 0) or units     # the README's 21,505 - never divide judged by native-only
+        gpct = '%.3f%% gold%s' % (100.0 * gold / allf, self._delta('gold', gold)) if allf else '? gold'
+        jpct = '%.1f%% judged%s' % (100.0 * judged / allf, self._delta('judged', judged)) if allf else ''
         self.big.configure(text=gpct + ('   |   %s' % jpct if jpct else ''),
                            fg='#3fb950' if gold > 0 else '#d29922')
         self.sub.configure(
-            text='gold %s (trusted %s)  |  judged %s / units %s  |  compiled x64 %s/%s  |  '
+            text='gold %s (trusted %s)  |  judged %s / all %s  |  compiled x64 %s/%s  |  '
                  'boot judged %s/%s  |  link_errors %s  |  failures %s'
-                 % (d.get('gold'), d.get('trusted'), d.get('judged'), b.get('units_total'),
+                 % (d.get('gold'), d.get('trusted'), d.get('judged'),
+                    d.get('vendor_total') or b.get('units_total'),
                     b.get('compiled_x64'), units, '-', d.get('boot'),
                     b.get('link_errors'), d.get('fails')),
             fg='#e6edf3')
@@ -523,7 +537,7 @@ class View:
         pick = self.choice.get()
         lines = {'Pipeline log': d.get('camp_tail'),
                  'Farm supervisor': d.get('sup_tail'),
-                 'Newest worker': d.get('worker_tail')}.get(pick, [])
+                 'Newest worker': d.get('worker_tail')}.get(pick) or []
         self.log.delete('1.0', 'end')
         self.log.insert('end', '\n'.join(lines) + '\n')
         age = {'Pipeline log': d.get('camp_age'), 'Farm supervisor': d.get('sup_age')}.get(pick)
