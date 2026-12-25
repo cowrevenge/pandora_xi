@@ -327,6 +327,18 @@ def verdict_fingerprint_220(entry):
             # row that actually compiles stub text may move.
         except Exception:                                   # noqa: BLE001 - fail OPEN: a hash is not a gate
             h.update(b'NONE')
+    # DOORTAG: the tag is part of what the prover compiles. A unit that calls nothing gets none and keeps its hash.
+    try:
+        _callerd = ''
+        for _pd in files:
+            if _pd.endswith('.c'):
+                with open(_pd, 'r', encoding='utf-8', errors='replace') as _fhd:
+                    _callerd += _fhd.read() + chr(10)
+        _tagd = door_tag(entry, _callerd)
+        if _tagd:
+            h.update(b'doortag\0')
+    except Exception:                                       # noqa: BLE001 - fail OPEN, as above
+        h.update(b'NONE')
     return h.hexdigest()[:16]
 
 
@@ -510,6 +522,38 @@ def _callee_gold_force(entry):
                 continue
         _GOLD_FORCE['rows'] = rows if isinstance(rows, dict) else {}
     return (_GOLD_FORCE['rows'].get(entry) or {}).get('tier') == 'gold'
+
+
+# DOORTAG: in a quarter of the states (st & 0x30 == 0x30) the harness ANSWERS the entry's direct callees instead of
+# running them (vendor tools/cow/cowdiff.c, "THE CALLEES ANSWER"). It can do that only where both sides pass its
+# seam: side A's rewritten call sites and the named bridges cow_bridge_<hex>. A native unit's calls pass neither:
+# a reference stub and pnx_gcall go through cow_bridge_indirect, a linked native body is a plain C call. So side A
+# got an invented answer and side B ran the callee, and the row failed however right the unit was. Measured on
+# main 07fb530fc: 11,833 units have a direct callee in their lift and 76 are gold; 8,066 have none and 4,281 are.
+# notes/BYNAME_DETAIL.jsonl shows it: call count A 1 / B 0 at state 48 (10152e80), extra store at 48 and 50
+# (10018590, 10018410), fault at 48 (10220fb0).
+# The vendor already has the rule for units shaped like ours (judge2.stub_list, judge2.pin_stub_list), read off the
+# unit's text: "COW_OWNER: conveyor" = calls go through cow_bridge_indirect, never auto-answer (pinned answers
+# still reach both sides); a `f_<hex>(` = calls an image function by name, no answer at all. This writes the one that
+# is true into the text the prover compiles. Every callee then runs for real on both sides. The vendor tree is not
+# touched. PNX_DOORTAG=0 restores the old text and fingerprints.
+DOORTAG = (os.environ.get('PNX_DOORTAG') or '1').strip().lower() in ('1', 'on', 'yes', 'true')
+_DOOR_MACHINE = re.compile(r'\bpnxm_(?:cow_(?:cdecl|stdcall|thiscall|thiscall_cdecl|fastcall|call_regs|tailcall'
+                           r'|tailcall_away|bridge_\w+)|rt_call_indirect|guest_call\w*|guest_thiscall\w*)\s*\(')
+
+
+def door_tag(entry, caller_text, covered=()):
+    """The comment that tells the harness how this unit reaches its callees; '' for a unit that calls nothing."""
+    if not DOORTAG:
+        return ''
+    callees = [c for c in (callees_of_235(entry) or []) if c != entry]
+    real = sorted(c for c in callees if c not in set(covered or ()))
+    if not callees and 'pnx_gcall' not in (caller_text or '') and not _DOOR_MACHINE.search(caller_text or ''):
+        return ''
+    out = '\n/* COW_OWNER: conveyor - calls reach their callees outside the named bridges (DOORTAG, judge_native.py) */\n'
+    if real:
+        out += ('/* linked by name, no seam: f_%s() */\n' % real[0])
+    return out
 
 
 def _ref_stub_block(entry, caller_text, under_test=()):
@@ -845,11 +889,12 @@ def assemble(entries):
                 except Exception as _exc247:               # noqa: BLE001 - a refresh never fails a row
                     print('  (shim refresh skipped for %s: %r)' % (e, _exc247), flush=True)
         shim_txt = open(shim, encoding='utf-8', errors='replace').read()
+        caller_txt = ''
+        for _up in native_files_for(e):
+            if _up.endswith('.c'):
+                caller_txt += open(_up, encoding='utf-8', errors='replace').read()
+        covered = set()
         if REF_STUBS:
-            caller_txt = ''
-            for _up in native_files_for(e):
-                if _up.endswith('.c'):
-                    caller_txt += open(_up, encoding='utf-8', errors='replace').read()
             stub_src, covered, refused = _ref_stub_block(e, caller_txt, entries)
             if stub_src:
                 bound = _paste_stubs(shim_txt, e, stub_src)
@@ -865,6 +910,7 @@ def assemble(entries):
             elif refused:
                 print('  stubs %s: %d callee(s) kept their real body (%s)'
                       % (e, len(refused), list(refused.values())[0][:60]))
+        shim_txt += door_tag(e, caller_txt, covered)
         with open(os.path.join(TREE, 'cow_%s.c' % e), 'w', encoding='utf-8') as _fh:
             _fh.write(shim_txt)
         # the unit may #include a native CALLEE's header (real calls are real now). The prover
