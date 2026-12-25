@@ -5483,6 +5483,82 @@ def tail_stack_effect_198(target):
 REGWORD = (os.environ.get('PNX_REGWORD') or '1').strip().lower() in ('1', 'on', 'yes', 'true')
 _SHARED_RW = set()
 
+# EAXRET: a lift that drops a call's value and then reads g->eax (`cow_cdecl(...); return g->eax;`) reads what the
+# CALLEE left there. The read pass took it for the entry value (in_eax), so the unit handed its caller back the eax
+# it was entered with: 41 of the 50 rows in notes/BYNAME_DETAIL.jsonl, side B's eax equal to the entry's eax in each.
+# Every call helper returns g->eax, so writing `g->eax = cow_cdecl(...);` says the same thing in the lift's own
+# words, and the regword pass then keeps that one word. PNX_EAXRET=0 restores the old text.
+EAXRET = (os.environ.get('PNX_EAXRET') or '1').strip().lower() in ('1', 'on', 'yes', 'true')
+_EAXRET_CALL = re.compile(r'(?m)^([ \t]*)(?=cow_(?:thiscall_cdecl|thiscall|cdecl|stdcall|fastcall|call_regs'
+                          r'|bridge_[0-9a-f]{8})\s*\()')
+_EAXRET_READ = re.compile(r'(?<![\w])g->eax\b(?!\s*=[^=])')
+
+
+def name_dropped_eax(body):
+    """(text, n): dropped call values stored in g->eax, only in a body that reads g->eax after such a call."""
+    if not EAXRET:
+        return body, 0
+    calls = []
+    for m in _EAXRET_CALL.finditer(body):
+        i, depth = body.index('(', m.end()), 0
+        while i < len(body):
+            depth += {'(': 1, ')': -1}.get(body[i], 0)
+            i += 1
+            if depth == 0:
+                break
+        if re.match(r'\s*;', body[i:]):
+            calls.append((m.end(), i))
+    if not calls or not any(_EAXRET_READ.search(body, end) for (_s, end) in calls):
+        return body, 0
+    # a value position the last-statement rule already handles (an `if (...)` with no braces before the call) is
+    # still a statement, so prefixing the assignment is legal everywhere the call was
+    for start, _end in reversed(calls):
+        body = body[:start] + 'g->eax = ' + body[start:]
+    return body, len(calls)
+
+
+# ECXSELF: `cow_cdecl(g, f, n, ...)` hands f the CURRENT g->ecx (vendor layout/cow_call.h passes g->ecx to
+# cow_call_va), and a lift that calls a callee which reads ecx that way does not say so. When the callee's native
+# prototype opens with `self` taken from ecx, the positional rule put the site's FIRST STACK WORD in it and moved
+# every other word one parameter left: 0x10312bee calls 0x1031a160 with the words (param1, 8) and emitted
+# fn_1031a160(param1, 8, 8, ...), where the callee's words are arg1=param1, arg2=8 and self is ecx. 3,170 sites in
+# 1,374 units on main 07fb530fc. cow_thiscall_cdecl(g, f, g->ecx, n, ...) and cow_thiscall(g, f, g->ecx, n, ...) are the
+# same calls in the same header with the ecx written out, so the lift is respelled and the existing rules bind it.
+# PNX_ECXSELF=0 restores the old text.
+ECXSELF = (os.environ.get('PNX_ECXSELF') or '1').strip().lower() in ('1', 'on', 'yes', 'true')
+_ECXSELF_CALL = re.compile(r'\bcow_(cdecl|stdcall)(\s*\(\s*g\s*,\s*COW_IMG\(\s*0x([0-9a-fA-F]{8})[uU]?\s*\)\s*,)')
+_ECXSELF_MEMO = {}
+
+
+def callee_self_is_ecx(tgt, registry):
+    """True when the installed callee opens with `self` and its vendor lift takes that word from g->ecx."""
+    if tgt not in _ECXSELF_MEMO:
+        ent = (registry or {}).get(tgt) or {}
+        prm = [q for q in (callee_params(ent.get('header'), ent.get('name')) or []) if q != 'pnx_entry']
+        ok = bool(prm) and prm[0] == 'self'
+        if ok:
+            try:
+                with open(os.path.join(LIFTED, 'cow_%s.c' % tgt), encoding='utf-8', errors='replace') as fh:
+                    ct = re.sub(r'/\*.*?\*/', '', fh.read(), flags=re.S)
+                ok = bool(re.search(r'\bself\s*=\s*g->ecx\b|\bcow_fn_%s\s*\(\s*g\s*,\s*g->ecx\b' % tgt, ct))
+            except OSError:
+                ok = False
+        _ECXSELF_MEMO[tgt] = ok
+    return _ECXSELF_MEMO[tgt]
+
+
+def name_implicit_ecx(body, registry):
+    if not ECXSELF:
+        return body, 0
+    n = [0]
+
+    def sub(m):
+        if not callee_self_is_ecx(m.group(3).lower(), registry):
+            return m.group(0)
+        n[0] += 1
+        return 'cow_%s%s g->ecx,' % ('thiscall_cdecl' if m.group(1) == 'cdecl' else 'thiscall', m.group(2))
+    return _ECXSELF_CALL.sub(sub, body), n[0]
+
 
 def transpile(entry, txt, layout, names, cls, registry=None):
     """-> (native_src, header_src, shim_src, why) ; why non-empty means refused."""
@@ -5498,6 +5574,8 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         return None, None, None, 'no cow_fn_<e>(Guest*) body'
     if not adapter:
         return None, None, None, 'no adapter block'
+    body, _n_eaxret = name_dropped_eax(body)
+    body, _n_ecxself = name_implicit_ecx(body, registry)
     # The unit's REAL C signature is read in both cases. rise hoists some arguments into genuine
     # C parameters (`uint32_t cow_fn_x(Guest* g, uint32_t param)` with the adapter feeding them),
     # and the Ghidra lifts carry no COW_CONTRACT at all - their parameters are already C
