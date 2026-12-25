@@ -2,5 +2,5 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void forward_to_call_atexit_stub_o_stub(uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx);
+void forward_to_call_atexit_stub_o_stub(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx);
 extern void pnx_tail_1022f300_1022f2d0(uint32_t a0, uint32_t a1, uint32_t a2, uint32_t a3);

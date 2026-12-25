@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102b19d0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqinIOLoadSkinFile_step_sqIOReadItems_102b19d0.h"
+#include "sqIOReadItems_10292420.h"
 #include "sqinIOParseClusterText_102b2030.h"
 #include "sqinIOParseSkinText_102b1a20.h"
 
@@ -46,7 +47,7 @@ E_102b19d0:
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x54u);
 
-    pnx_gcall_at(pnx_esp, 0x10292420u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-80))), 1u, 0x50u, (uint32_t)(uintptr_t)(t1));
+    sqIOReadItems(XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-80)), 1u, 0x50u, t1, in_edi, edx, esi, (pnx_esp - 0x14u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     ecx = t2;

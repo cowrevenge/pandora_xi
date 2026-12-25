@@ -113,7 +113,7 @@ E_10045984:
         XI_GLOBAL(uint32_t, 0x1047bc18u) = (uint32_t)(0u);
 ;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-        fn_103134c6(0x10045a30u, eax, edx, eax, ecx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        fn_103134c6(0x10045a30u, eax, edx, eax, ecx, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     }
 E_100459ba:
     t3 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bfa8u))) + (3524));

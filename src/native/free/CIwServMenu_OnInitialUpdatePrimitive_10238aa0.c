@@ -41,7 +41,7 @@ uint32_t eax;
     xi_st8(XI_PTR(unsigned char *, t1) + (93), (uint8_t)(0u));
     t2 = (XI_GLOBAL(uint32_t, 0x10662da0u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x20u);
-    (TextInputFiles_CloseTextInput(t2, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (TextInputFiles_CloseTextInput(t2, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t3 = (*out_ecx);
     eax = 0x103d3c84u;
     ecx = t3;

@@ -159,7 +159,7 @@ E_1015bcac:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x15b4u);
-    t12 = (TargetMenu_Init((uint32_t)(pnx_sp0_src + (uint32_t)(-5548)), 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t12 = (TargetMenu_Init((uint32_t)(pnx_sp0_src + (uint32_t)(-5548)), 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t13 = (*out_edx);
     xi_st32(pnx_sp0 + (-252), (uint32_t)(arg1));
     if ((XI_GLOBAL(uint32_t, 0x10662dccu)) == 0u)

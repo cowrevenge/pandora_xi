@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t acos_fragment(uint32_t p1, uint32_t p2, uint32_t p3, uint32_t p4, uint32_t *out_edx);
+uint32_t acos_fragment(uint32_t p1, uint32_t p2, uint32_t p3, uint32_t p4, uint32_t in_ebx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx);

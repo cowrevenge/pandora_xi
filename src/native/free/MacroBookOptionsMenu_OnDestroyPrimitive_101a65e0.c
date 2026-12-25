@@ -30,7 +30,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     {
         eax = xi_ld32(self + (32));
         pnx_esp = pnx_sp0_src - 0x4u;
-        (menu_mcrselop_fn_101a6750((struct menu_mcrselop *)(uintptr_t)(uintptr_t)(self), 0u, eax, edx, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (menu_mcrselop_fn_101a6750((struct menu_mcrselop *)(uintptr_t)(uintptr_t)(self), 0u, eax, 0u, edx, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     }
     return;
 }

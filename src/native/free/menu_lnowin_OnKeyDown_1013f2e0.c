@@ -57,7 +57,7 @@ L_1013f305: ;
     {
         *out_edx = in_edx;
         pnx_esp = pnx_sp0_src - 0x4u;
-        t6 = gcItemTrophyAbsenceSet_wrapper(edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx));
+        t6 = gcItemTrophyAbsenceSet_wrapper(edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t7 = (*out_edx);
         t8 = (menu_lnowin_fn_1013f320((uint32_t *)(uintptr_t)(out_edx)), 0u);
         t9 = (*out_edx);

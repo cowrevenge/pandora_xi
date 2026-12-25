@@ -86,7 +86,7 @@ E_1006b2b0:
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0x1eccu));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t1 = Mem_AllocDefault(0x1eccu, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
+    t1 = Mem_AllocDefault(0x1eccu, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_edx);
     if (t1 == 0u)
     {
@@ -113,7 +113,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t6 = (*out_edx);
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0x4a8u));
     *out_edx = t6;
-    t7 = Mem_AllocDefault(0x4a8u, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
+    t7 = Mem_AllocDefault(0x4a8u, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t8 = (*out_edx);
     if (t7 == 0u)
     {
@@ -141,7 +141,7 @@ E_1006b2f0:
 E_1006b308:
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    (YmResourceFile_fn_10072ed0(XI_CAST(struct YmResourceFile *, (XI_GLOBAL(uint32_t, 0x1047d128u))), 0u, 0u, 0u, 0u, edx, in_esi, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    *out_eax = (YmResourceFile_fn_10072ed0(XI_CAST(struct YmResourceFile *, (XI_GLOBAL(uint32_t, 0x1047d128u))), 0u, 0u, 0u, 0u, edx, in_esi, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0x636f7270u));
     xi_st32(pnx_sp0 + (-12), (uint32_t)(7u));
     xi_st32(pnx_sp0 + (-16), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-4))));
@@ -187,7 +187,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0x10u));
     *out_ecx = t18;
     *out_edx = t19;
-    t20 = Mem_AllocDefault(0x10u, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
+    t20 = Mem_AllocDefault(0x10u, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t21 = (*out_ecx);
     t22 = (*out_edx);
     if (t20 == 0u)
@@ -225,12 +225,12 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t28 = (*out_edx);
     *out_ecx = t27;
     *out_edx = t28;
-    t29 = (CMoDX_create_ot(eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t29 = (CMoDX_create_ot((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t30 = (*out_ecx);
     t31 = (*out_edx);
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0x1cu));
     *out_edx = t31;
-    t32 = Mem_AllocDefault(0x1cu, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
+    t32 = Mem_AllocDefault(0x1cu, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t33 = (*out_edx);
     if (t32 == 0u)
     {

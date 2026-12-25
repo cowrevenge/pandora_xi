@@ -19,7 +19,7 @@ void TargetMenu_load_string_tables_group(uint32_t param_1, uint32_t pnx_sp0_src,
       if ((((cVar1 != '\0') && (cVar1 = TargetMenu_LoadStringTable(275158100u, 55498u, 0u, 0u, (*out_edx), 0u, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx), cVar1 != '\0')) &&
           (cVar1 = TargetMenu_LoadStringTable(274171368u, 55465u, 0u, 0u, (*out_edx), 0u, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx), cVar1 != '\0')) &&
          (cVar1 = TargetMenu_LoadStringTable(274171384u, 55466u, 0u, 0u, (*out_edx), 0u, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx), cVar1 != '\0')) {
-        TargetMenu_LoadStringTable(274171352u, 55471u, 0u, 0u, (*out_edx), 0u, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx);
+        *out_eax = TargetMenu_LoadStringTable(274171352u, 55471u, 0u, 0u, (*out_edx), 0u, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx);
       }
       cVar1 = TargetMenu_LoadStringTable(274171512u, 55472u, 0u, 0u, (*out_edx), 0u, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx);
       if ((cVar1 == '\0') || (cVar1 = TargetMenu_LoadStringTable(274171336u, 55468u, 0u, 0u, (*out_edx), 0u, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx), cVar1 == '\0')) {

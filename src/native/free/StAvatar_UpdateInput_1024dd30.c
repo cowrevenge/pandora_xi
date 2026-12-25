@@ -6,6 +6,7 @@
 #include "StAvatar_SetOffsets_10271c50.h"
 #include "StAvatar_UpdateCameraFollow_1024e000.h"
 #include "StAvatar_UpdateSteer_1024f600.h"
+#include "camera_first_person_yaw_step_1024de40.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
 void StAvatar_UpdateInput(unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
@@ -177,7 +178,7 @@ L_1024de08: ;
     *out_eax = eax;
     *out_edx = t36;
     pnx_esp = pnx_sp0_src - 0x14u;
-    t37 = (uint32_t)(uintptr_t)((StAvatar_UpdateSteer(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, t36, in_edi, edx, in_esi, in_fswx, in_ebx, in_edi, in_esi, (pnx_esp - 0xcu), arg1, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
+    t37 = (uint32_t)(uintptr_t)((StAvatar_UpdateSteer(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, t36, in_ebx, in_edi, edx, in_esi, in_fswx, in_ebx, in_edi, in_esi, (pnx_esp - 0xcu), arg1, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
     t38 = (*out_ecx);
     t39 = (*out_edx);
     *out_ecx = t38;
@@ -187,7 +188,7 @@ L_1024de08: ;
     t41 = (*out_ecx);
     t42 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0xcu;
-    pnx_gcall_at(pnx_esp, 0x1024de40u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg1));
+    (camera_first_person_yaw_step(XI_CAST(unsigned char *, (*out_ecx)), arg1, in_esi, 0u, (pnx_esp - 0x8u), arg1, pnx_st, pnx_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     return;
 L_1024de30: ;
     t43 = arg_0x8;

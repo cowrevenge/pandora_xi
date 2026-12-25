@@ -8,6 +8,7 @@ void CMediaSample_dtor(uint32_t *param_1, uint32_t in_eax, uint32_t pnx_sp0_src,
     uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -17,7 +18,7 @@ void CMediaSample_dtor(uint32_t *param_1, uint32_t in_eax, uint32_t pnx_sp0_src,
     *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0x103407a0u);
 ;
       if ((*(uint32_t *)((char *)(param_1) + 60u)) != 0) {
-        (DeleteMediaType((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 60u))), 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi), 0u);
+        (DeleteMediaType((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 60u))), 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_esi), 0u);
       }
       return;
 /* COW_LIFTED END */

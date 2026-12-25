@@ -15,13 +15,13 @@ void sqopSystemTrackAdd(uint32_t *param_1, uint32_t pnx_sp0_src, uint32_t *out_e
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
     if ((int32_t)(*(uint32_t *)((char *)(param_1) + 28u)) < (int32_t)(*(uint32_t *)((char *)(param_1) + 32u))) {
-        (SqopTrack_Reset((uint32_t *)(uintptr_t)((int32_t)(*(uint32_t *)((char *)(param_1) + 28u)) * 0x10 + (int32_t)(*(uint32_t *)((char *)(param_1) + 36u)))), 0u);
+        *out_eax = (uint32_t)(uintptr_t)((SqopTrack_Reset((uint32_t *)(uintptr_t)((int32_t)(*(uint32_t *)((char *)(param_1) + 28u)) * 0x10 + (int32_t)(*(uint32_t *)((char *)(param_1) + 36u)))), 0u));
     iVar1 = (uint32_t)(uintptr_t)((int32_t)(*(uint32_t *)((char *)(param_1) + 28u)));
         *(uint32_t *)((char *)(param_1) + 28u) = (uint32_t)(iVar1 + 1);
 ;
         *out_eax = (uint32_t)(iVar1); return;
       }
-      sq_debug_printf(272340460u, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+      *out_eax = sq_debug_printf(272340460u, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       *out_eax = (uint32_t)(-1); return;
 /* COW_LIFTED END */
 }

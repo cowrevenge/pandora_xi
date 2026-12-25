@@ -108,7 +108,7 @@ E_101b7c61:
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
 
-        t7 = FsPhraseConstructor_fn_1018fb00(0u, XI_CAST(struct FsPhraseConstructor *, ebp), esi, esi - 1u, ebx, edi, edx, esi, ebx, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t7 = FsPhraseConstructor_fn_1018fb00((*out_ecx), XI_CAST(struct FsPhraseConstructor *, ebp), esi, esi - 1u, ebx, edi, edx, esi, ebx, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t8 = (*out_ecx);
         t9 = (*out_edx);
         eax = t7;
@@ -130,7 +130,7 @@ E_101b7c80:
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
 
-        t10 = FsPhraseConstructor_fn_1018fb00(0u, XI_CAST(struct FsPhraseConstructor *, ebp), esi, ebx, ebx, edi, edx, esi, ebx, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t10 = FsPhraseConstructor_fn_1018fb00((*out_ecx), XI_CAST(struct FsPhraseConstructor *, ebp), esi, ebx, ebx, edi, edx, esi, ebx, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t11 = (*out_ecx);
         t12 = (*out_edx);
         eax = t10;

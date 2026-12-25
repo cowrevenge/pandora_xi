@@ -4,6 +4,7 @@
 #include "Allocator_Generic_10311bfb.h"
 #include "FsLogPage_InitPage_1018e0a0.h"
 #include "FsLogPage_load_1018e1d0.h"
+#include "chat_log_make_filename_1018e170.h"
 
 uint32_t FsBufferedLog_load_page_from_file(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -39,12 +40,12 @@ uint32_t eax;
     *out_ecx = 0x14u;
     *out_edx = t3;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x11cu);
-    pnx_gcall_at(pnx_esp, 0x1018e170u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-256))), (uint32_t)(uintptr_t)(t3), (uint32_t)(uintptr_t)(t2));
+    *out_eax = (chat_log_make_filename(XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-256)), t3, t2, edx, 0u, (pnx_esp - 0x10u), (uint32_t)(pnx_sp0_src + (uint32_t)(-256)), t3, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t4 = (*out_ecx);
     t5 = (*out_edx);
     xi_st32(pnx_sp0 + (-280), (uint32_t)(0xe0u));
     pnx_esp = pnx_sp0_src - 0x108u;
-    t6 = Allocator_Generic(0xe0u, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+    t6 = Allocator_Generic(0xe0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t7 = (*out_edx);
     if (t6 == 0u)
     {

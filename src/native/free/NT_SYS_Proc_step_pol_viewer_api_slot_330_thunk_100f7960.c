@@ -22,8 +22,8 @@ void NT_SYS_Proc_step_pol_viewer_api_slot_330_thunk(uint32_t pnx_sp0_src, uint32
       xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df90cu))) + (12), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df90cu))) + (36))));
       xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df90cu))) + (40), (uint32_t)(0xffffffff));
       xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df90cu))) + (16), (uint32_t)(0xffffffff));
-      (sqKbdUninitAPI(&pnx_callee_ecx, &pnx_callee_edx), 0u);
-      uVar1 = POL_HANDLE_OpenLevelGet(0u, 0u, (*out_edx), (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_edx);
+      *out_eax = (sqKbdUninitAPI(&pnx_callee_ecx, &pnx_callee_edx), 0u);
+      uVar1 = POL_HANDLE_OpenLevelGet(0u, 0u, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df90cu))) + (60), (uint32_t)(uVar1));
       *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;
 /* COW_LIFTED END */

@@ -29,7 +29,7 @@ uint32_t t1;
     XI_GLOBAL(uint32_t, 0x109b26a4u) = (uint32_t)(t4);
 ;
     *out_edx = t6;
-    t7 = (free_setdefaultprecision_10317f69(t5, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t7 = (free_setdefaultprecision_10317f69(t5, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t8 = (*out_edx);
     *out_edx = t8;
     return t7;

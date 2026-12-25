@@ -3,6 +3,7 @@
 #include "YkWndPartySolo1SubA_menu_levelsyn_10204aa0.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 #include "operator_delete_10311bf0.h"
+#include "send_0x077_group_change2_100e9420.h"
 
 void YkWndPartySolo1SubA_menu_levelsyn(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -26,10 +27,10 @@ uint32_t eax;
     {
         *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t1 = pnx_gcall_at(pnx_esp, 0x100e9420u, 0x0u, 0u, 0u, 0u, 3u, 0u, (uint32_t)(uintptr_t)(arg1 + 8u), 7u);
+        t1 = send_0x077_group_change2(XI_CAST(unsigned char *, (*out_ecx)), 0u, arg1 + 8u, 7u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t2 = (*out_edx);
         *out_edx = t2;
-        (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10385474u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        *out_eax = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10385474u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t3 = (*out_ecx);
         t4 = (*out_edx);
         ecx = t3;
@@ -44,7 +45,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         eax = (XI_GLOBAL(uint32_t, 0x10664400u));
         *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t5 = operator_delete(eax, (*out_eax));
+        t5 = operator_delete(eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
         t6 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x10664400u) = (uint32_t)(0u);
 ;

@@ -20,7 +20,7 @@ void XiFileBase_exists(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax
       if (iVar1 < 0) {
         *out_eax = (uint32_t)(0xffffffff); return;
       }
-      free_close_10315ddf(XI_CAST(unsigned char *, (*out_ecx)), iVar1, param_1, 0u, (*out_edx), (pnx_esp - 0x8u), &pnx_callee_ecx, &pnx_callee_edx);
+      free_close_10315ddf(XI_CAST(unsigned char *, (*out_ecx)), iVar1, 0u, (*out_edx), 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       *out_eax = (uint32_t)(1); return;
 /* COW_LIFTED END */
 }

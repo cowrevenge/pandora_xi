@@ -14,7 +14,7 @@
 #include "fn_10026e90_10026e90.h"
 #include "send_0x00C_gameok_10093db0.h"
 
-uint32_t CXiSkeletonActor_Constructor_Factory(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CXiSkeletonActor_Constructor_Factory(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -96,9 +96,9 @@ uint32_t eax;
 E_100c59b0:
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t1 = (uint32_t)(uintptr_t)(CXiCollisionActor_Constructor((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(self), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
+    t1 = (uint32_t)(uintptr_t)(CXiCollisionActor_Constructor((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
     t2 = (*out_edx);
-    t3 = (uint32_t)(uintptr_t)((CYyModel_Constructor((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x674u), 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t3 = (uint32_t)(uintptr_t)((CYyModel_Constructor((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x674u), 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
     t4 = (*out_edx);
     xi_st32(self + (1844), (uint32_t)(0u));
     xi_st32(self + (1872), (uint32_t)(0u));
@@ -255,7 +255,7 @@ E_100c5b71:
     t23 = (*out_ecx);
     t24 = (*out_edx);
     *out_edx = t24;
-    t25 = send_0x00C_gameok(XI_CAST(unsigned char *, in_ecx), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t25 = send_0x00C_gameok(XI_CAST(unsigned char *, (*out_ecx)), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t26 = (*out_edx);
     if ((uint8_t)t25 != 0u)
     {

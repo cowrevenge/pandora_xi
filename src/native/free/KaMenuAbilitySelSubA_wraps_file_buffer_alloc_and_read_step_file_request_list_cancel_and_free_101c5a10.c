@@ -19,7 +19,7 @@ void KaMenuAbilitySelSubA_wraps_file_buffer_alloc_and_read_step_file_request_lis
     *out_edi = xi_ld32(self + (8));
 
     /* call 0x101c5950: ecx = self, no stack arguments, caller pops */
-    (file_request_list_cancel_and_free((unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, in_edx, (pnx_esp - 0x4u), &pnx_callee_edx), 0u);
+    (file_request_list_cancel_and_free((unsigned char *)(uintptr_t)(uintptr_t)(self), in_edx, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_edx), 0u);
 
     /*
      * The original uses the current esi/edi after the first call:

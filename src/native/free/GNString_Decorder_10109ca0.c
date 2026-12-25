@@ -71,7 +71,7 @@ L_10109cda: ;
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = fn_1031479c(XI_CAST(unsigned char *, (uint8_t)eax), (uint8_t)eax, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
+    t1 = fn_1031479c(XI_CAST(unsigned char *, (*out_ecx)), (uint8_t)eax, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 == 0u)
@@ -87,7 +87,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t5 = fn_1031479c(XI_CAST(unsigned char *, t4), t4, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
+    t5 = fn_1031479c(XI_CAST(unsigned char *, (*out_ecx)), t4, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
     t6 = (*out_ecx);
     t7 = (*out_edx);
     if (t5 == 0u)
@@ -102,7 +102,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_ecx = t8;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t9 = fn_1031479c(XI_CAST(unsigned char *, t8), t8, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
+    t9 = fn_1031479c(XI_CAST(unsigned char *, (*out_ecx)), t8, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
     t10 = (*out_ecx);
     t11 = (*out_edx);
     if (t9 == 0u)

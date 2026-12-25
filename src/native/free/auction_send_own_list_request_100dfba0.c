@@ -15,11 +15,11 @@ void auction_send_own_list_request(uint32_t param_1, uint32_t in_ebx, uint32_t p
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
     if ((-1 < param_1) && (param_1 < 8)) {
-        iVar1 = send_0x04E_auc(13u, 0u);
+        iVar1 = send_0x04E_auc(13u, 0u, &pnx_callee_ecx);
         if (iVar1 != 0) {
-          (auction_send_and_close_shared_step(in_ebx), 0u);
+          *out_eax = (auction_send_and_close_shared_step(in_ebx), 0u);
           xi_st8(XI_PTR(unsigned char *, iVar1) + (5), (uint8_t)((char)param_1));
-          (RecvClose(iVar1, 0, (pnx_esp - 0xcu), &pnx_callee_ecx, &pnx_callee_edx), 0u);
+          *out_eax = (RecvClose(iVar1, 0, (pnx_esp - 0xcu), &pnx_callee_ecx, &pnx_callee_edx), 0u);
           *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;
         }
       }

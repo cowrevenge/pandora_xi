@@ -6,6 +6,7 @@
 
 uint32_t FontGlyphCache_dtor(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -29,17 +30,17 @@ uint32_t eax;
     *out_eax = t1;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = operator_delete(t1, eax);
+    t2 = operator_delete(t1, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx));
     t3 = (*out_edx);
     t4 = xi_ld32(self + (68));
     *out_ecx = t4;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t5 = operator_delete(t4, eax);
+    t5 = operator_delete(t4, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx));
     t6 = (*out_ecx);
     t7 = xi_ld32(self + (48));
     *out_edx = t7;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t8 = operator_delete(t7, eax);
+    t8 = operator_delete(t7, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx));
     t9 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0xcu;
     t10 = (uint32_t)(uintptr_t)((FontGlyphCache_dtor_forward_helper((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
@@ -56,7 +57,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         edx = t12;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x4u;
-        operator_delete((uint32_t)(uintptr_t)(self), eax);
+        operator_delete((uint32_t)(uintptr_t)(self), (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx));
         t13 = (*out_edx);
         edx = t13;
     }

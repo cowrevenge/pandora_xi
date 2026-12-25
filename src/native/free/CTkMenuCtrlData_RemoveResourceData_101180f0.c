@@ -11,6 +11,7 @@
 
 void CTkMenuCtrlData_RemoveResourceData(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_edi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x18u;
 uint32_t eax;
@@ -74,7 +75,7 @@ L_10118109: ;
         xi_st32(pnx_sp0 + (-24), (uint32_t)(ebx));
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x14u;
-        (CTkMenuMng_fn_10126580((struct CTkMenuMng *)(uintptr_t)(uintptr_t)(self + 0x14u), ebx, ebx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        *out_eax = (uint32_t)(uintptr_t)((CTkMenuMng_fn_10126580((struct CTkMenuMng *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u), ebx, ebx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
         t5 = (*out_edx);
         if ((uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, esi) + (0)) == 0u)
         {
@@ -106,7 +107,7 @@ L_10118133: ;
 L_10118143: ;
         xi_st32(pnx_sp0 + (-24), (uint32_t)(esi));
         pnx_esp = pnx_sp0_src - 0x14u;
-        operator_delete(esi, (*out_eax));
+        *out_eax = operator_delete(esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
         t12 = (*out_edx);
         edx = t12;
 L_1011814c: ;
@@ -121,7 +122,7 @@ L_10118154: ;
         esi = xi_ld32(pnx_sp0 + (-20));
     }
     pnx_esp = pnx_sp0_src - 0x14u;
-    (CTkObList_RemoveAll((uint32_t *)(uintptr_t)(uintptr_t)(self + 0x14u), eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = (uint32_t)(uintptr_t)((CTkObList_RemoveAll((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u));
     xi_st32(self + (4), (uint32_t)(0u));
     *out_ebx = ebx;
     *out_esi = esi;

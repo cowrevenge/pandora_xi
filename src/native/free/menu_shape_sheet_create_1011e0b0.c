@@ -142,7 +142,7 @@ E_1011e0e7:
     xi_st32(pnx_sp0 + (-24), (uint32_t)(0x1cu));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t8 = Allocator_Generic(0x1cu, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+    t8 = Allocator_Generic(0x1cu, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t9 = (*out_edx);
     eax = t8;
     edx = t9;
@@ -151,7 +151,7 @@ E_1011e0ee:
     esi = eax;
 E_1011e0f7:
     pnx_esp = pnx_sp0_src - 0x14u;
-    (NetCellFont_ClearWords(XI_CAST(uint32_t *, esi)), 0u);
+    *out_eax = (NetCellFont_ClearWords(XI_CAST(uint32_t *, esi)), 0u);
 E_1011e0fe:
     edi = esi + 4u;
     eax = 0u;
@@ -170,7 +170,7 @@ E_1011e0fe:
     xi_st32(XI_PTR(unsigned char *, ebp) + (0), (uint32_t)(t14));
     *out_edx = esi + 4u;
     pnx_esp = pnx_sp0_src - 0x14u;
-    (CTkMenuMng_fn_10126480((struct CTkMenuMng *)(uintptr_t)(uintptr_t)(self + 4u), esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = (uint32_t)(uintptr_t)((CTkMenuMng_fn_10126480((struct CTkMenuMng *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u), esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)), 0u));
     t15 = (*out_edx);
     edx = t15;
 E_1011e137:
@@ -193,7 +193,7 @@ E_1011e14e:
     xi_st32(pnx_sp0 + (-32), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x3cu));
     *out_ecx = ecx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    pnx_gcall_at(pnx_esp, 0x1011e200u, 0x0u, 0u, 0u, 0u, 7u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self + 0x3cu)), (uint32_t)(uintptr_t)(ebp), 2u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-20))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-16))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-12))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-8))));
+    *out_eax = (uint32_t)(uintptr_t)(pnx_gcall_at(pnx_esp, 0x1011e200u, 0x0u, 0u, 0u, 0u, 7u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x3cu)), (uint32_t)(uintptr_t)(ebp), 2u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-20))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-16))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-12))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-8)))));
     t19 = (*out_ecx);
     ecx = t19;
 E_1011e15a:
@@ -202,7 +202,7 @@ E_1011e15a:
     *out_eax = t20;
     t21 = xi_ld16(self + (60));
     pnx_esp = pnx_sp0_src - 0x18u;
-    t22 = Allocator_Generic(t20, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+    t22 = Allocator_Generic(t20, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t23 = (*out_ecx);
     t24 = (*out_edx);
     eax = t22;
@@ -231,7 +231,7 @@ E_1011e187:
     xi_st32(pnx_sp0 + (-24), (uint32_t)(0x28u));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t25 = Allocator_Generic(0x28u, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+    t25 = Allocator_Generic(0x28u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t26 = (*out_edx);
     eax = t25;
     edx = t26;
@@ -246,7 +246,7 @@ E_1011e19e:
 E_1011e195:
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0x14u;
-        t27 = (menu_shape_sheet_create_step_ClearWords(eax, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t27 = (menu_shape_sheet_create_step_ClearWords(eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         eax = t27;
 E_1011e19c: ;
     }
@@ -292,7 +292,7 @@ E_1011e1cb:
             xi_st32(pnx_sp0 + (-24), (uint32_t)(edi));
             *out_eax = eax;
             pnx_esp = pnx_sp0_src - 0x14u;
-            t36 = operator_delete(edi, (*out_eax));
+            t36 = operator_delete(edi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
             eax = t36;
 E_1011e1d1:
             t37 = xi_ld32(self + (32));

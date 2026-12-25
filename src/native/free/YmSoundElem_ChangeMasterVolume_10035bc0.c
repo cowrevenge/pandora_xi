@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmSoundElem_ChangeMasterVolume_10035bc0.h"
 #include "CMoTask_CtorByMode_10035a00.h"
+#include "Mem_AllocFromArea_10028fd0.h"
 #include "YmTask_fn_100748f0_100748f0.h"
 #include "glow_tasks_walk_100749b0.h"
 
@@ -88,7 +89,7 @@ uint32_t eax;
 E_10035bc0:
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
-    t1 = pnx_gcall_at(pnx_esp, 0x10028fd0u, 0x0u, 0u, 0u, 0u, 2u, 0x48u, 4u);
+    t1 = Mem_AllocFromArea(XI_CAST(unsigned char *, (*out_ecx)), 0x48u, 4u, ebx, edi, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0x14u;
     t3 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t1), t2, (uint32_t *)(uintptr_t)(out_edx)), 0u);
@@ -117,7 +118,7 @@ E_10035c0f:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
-    t10 = pnx_gcall_at(pnx_esp, 0x10028fd0u, 0x0u, 0u, 0u, 0u, 2u, 0x48u, 4u);
+    t10 = Mem_AllocFromArea(XI_CAST(unsigned char *, (*out_ecx)), 0x48u, 4u, ebx, edi, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t11 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0x14u;
     t12 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t10), t11, (uint32_t *)(uintptr_t)(out_edx)), 0u);
@@ -151,7 +152,7 @@ E_10035c43:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
-    t17 = pnx_gcall_at(pnx_esp, 0x10028fd0u, 0x0u, 0u, 0u, 0u, 2u, 0x48u, 4u);
+    t17 = Mem_AllocFromArea(XI_CAST(unsigned char *, (*out_ecx)), 0x48u, 4u, ebx, edi, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t18 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0x14u;
     t19 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t17), t18, (uint32_t *)(uintptr_t)(out_edx)), 0u);
@@ -181,7 +182,7 @@ E_10035cc5:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
-    t24 = pnx_gcall_at(pnx_esp, 0x10028fd0u, 0x0u, 0u, 0u, 0u, 2u, 0x48u, 4u);
+    t24 = Mem_AllocFromArea(XI_CAST(unsigned char *, (*out_ecx)), 0x48u, 4u, ebx, edi, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t25 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0x14u;
     t26 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t24), t25, (uint32_t *)(uintptr_t)(out_edx)), 0u);

@@ -193,7 +193,7 @@ E_100e1ec9:
     xi_st16(XI_PTR(unsigned char *, ebp) + (30), (uint16_t)(0u));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t5 = xiGetTime(0u, XI_CAST(unsigned char *, arg10), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx));
+    t5 = xiGetTime(0u, XI_CAST(unsigned char *, arg10), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     eax = t5;
 E_100e1ed6:
     xi_st32(XI_PTR(unsigned char *, ebp) + (0), (uint32_t)(eax));

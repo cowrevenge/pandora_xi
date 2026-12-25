@@ -6,6 +6,7 @@
 uint32_t YkWndItemCtrlPlntSubC_logic_small(uint32_t arg0, uint32_t arg1, uint32_t eax, uint32_t edx, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 (void)arg1;
@@ -32,7 +33,7 @@ uint32_t YkWndItemCtrlPlntSubC_logic_small(uint32_t arg0, uint32_t arg1, uint32_
      * It is cdecl (bare ret, caller pops), and returns uint32_t in eax.
      * edx is whatever the target leaves in (*out_edx).
      */
-    const uint32_t result = send_do_send_0x102_extended_job_a(arg0, 0x1200u, 0u, eax, 0u, 0u, (pnx_esp - 0xcu), &pnx_callee_eax);
+    const uint32_t result = send_do_send_0x102_extended_job_a(arg0, 0x1200u, 0u, eax, 0u, 0u, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx);
 
     /* Preserve the target's edx for the judge. */
     /* (*out_edx) has already been updated by the callee. */

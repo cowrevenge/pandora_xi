@@ -23,6 +23,7 @@
 #include "XiTextInputContext_getDisplayStringLen_101c6060.h"
 #include "XiTextInputContext_getDisplayString_101c6020.h"
 #include "font_char_advance_1011d840.h"
+#include "menu_cnqframe_fn_1011ce80_1011ce80.h"
 
 void FaqWndMainW_drawQuestionPage(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -1012,7 +1013,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xccu);
     xi_st32(pnx_sp0 + (-208), (uint32_t)(t72 + 0x1cu));
     *out_eax = t72 + 0x1cu;
     *out_edx = t73;
-    t74 = (GNString_ctor_RC8GNString((uint32_t)(pnx_sp0_src + (uint32_t)(-124)), t72 + 0x1cu, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t74 = (GNString_ctor_RC8GNString((uint32_t)(pnx_sp0_src + (uint32_t)(-124)), t72 + 0x1cu, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t75 = (*out_edx);
     xi_st32(pnx_sp0 + (-208), (uint32_t)(t74));
     *out_edx = t75;
@@ -1067,7 +1068,7 @@ E_10218e49:
     *out_ecx = ecx;
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-132));
     pnx_esp = pnx_sp0_src - 0xc8u;
-    t81 = pnx_gcall_at(pnx_esp, 0x1011ce80u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-188))), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-132))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-204))));
+    t81 = menu_cnqframe_fn_1011ce80(XI_CAST(struct menu_cnqframe *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-188)), eax, edx, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t82 = (*out_ecx);
     t83 = (*out_edx);
     xi_st32(pnx_sp0 + (-212), (uint32_t)(t81));

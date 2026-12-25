@@ -57,7 +57,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
 E_1015bbf0:
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x0u;
-    t4 = CTkEquip_do_ResetState(eax, (*out_eax), 0u, edx, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t4 = CTkEquip_do_ResetState(eax, 0u, edx, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     *out_esi = in_esi;
     *out_edi = in_edi;
     return t4;

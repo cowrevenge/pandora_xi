@@ -211,7 +211,7 @@ E_100f582d:
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x168u;
-    t5 = pnx_gcall_at(pnx_esp, 0x1030ff89u, 0x0u, 0u, 0u, 0u, 0u);
+    t5 = (sqPlayOnlineGetBlackInfo(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     t6 = (*out_ecx);
     t7 = (*out_edx);
     eax = t5;
@@ -275,7 +275,7 @@ E_100f58b3:
     *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-208));
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x168u;
-    t11 = pnx_gcall_at(pnx_esp, 0x1030ff73u, 0x0u, 0u, 0u, 0u, 0u);
+    t11 = (sqPlayOnlineGetFriendInfo(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     t12 = (*out_ecx);
     t13 = (*out_edx);
     eax = t11;
@@ -347,7 +347,7 @@ E_100f5959:
     *out_eax = eax;
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-248));
     pnx_esp = pnx_sp0_src - 0x168u;
-    t19 = pnx_gcall_at(pnx_esp, 0x1030ffb5u, 0x0u, 0u, 0u, 0u, 0u);
+    t19 = (sqPlayOnlineGetHandleNameInfo(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     t20 = (*out_edx);
     eax = t19;
     edx = t20;
@@ -417,7 +417,7 @@ E_100f59c9:
     xi_st32(pnx_sp0 + (-360), (uint32_t)(t30));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x168u;
-    t31 = pnx_gcall_at(pnx_esp, 0x1031012bu, 0x0u, 0u, 0u, 0u, 0u);
+    t31 = (sqPlayOnlineGetCurrentContentsClass(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     eax = t31;
 E_100f59dc:
     xi_st32(pnx_sp0 + (-364), (uint32_t)(eax));
@@ -448,7 +448,7 @@ E_100f59fe:
     t40 = xi_ld32(XI_PTR(unsigned char *, arg1) + (160));
     xi_st32(pnx_sp0 + (-404), (uint32_t)(t40));
     pnx_esp = pnx_sp0_src - 0x194u;
-    pnx_gcall_at(pnx_esp, 0x10310388u, 0x0u, 0u, 0u, 0u, 0u);
+    (sqPlayOnlineMessageCreateHeader(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
 E_100f5a2a:
 L_100f5a94: ;
 E_100f5a94:
@@ -525,7 +525,7 @@ E_100f5a2f:
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x164u;
-    pnx_gcall_at(pnx_esp, 0x1031047au, 0x0u, 0u, 0u, 0u, 0u);
+    (sqPlayOnlineSwapSenderAndReceiver(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     t42 = (*out_ecx);
     t43 = (*out_edx);
     ecx = t42;

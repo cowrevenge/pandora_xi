@@ -35,8 +35,8 @@ void parse_uniq_argument(uint32_t param_1, uint32_t in_ebp, uint32_t in_esi, uin
       iVar1 = (XI_GLOBAL(uint32_t, 0x1047b96cu));
       XI_GLOBAL(uint32_t, 0x1047b96cu) = (uint32_t)((XI_GLOBAL(uint32_t, 0x1047b96cu)) + 1);
 ;
-      fn_10312031(0u, XI_CAST(unsigned char *, 0x10351c89u), 0x10351cbcu, 0x10351cbcu, in_ebp, (*out_edx), in_esi, in_esi, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
-      (CYyTexBase_SetName(XI_CAST(unsigned char *, param_1), 271916164u, &pnx_callee_edx), 0u);
+      *out_eax = fn_10312031(0u, XI_CAST(unsigned char *, 0x10351c89u), 0x10351cbcu, 0x10351cbcu, in_ebp, (*out_edx), in_esi, in_esi, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
+      *out_eax = (CYyTexBase_SetName(XI_CAST(unsigned char *, param_1), 271916164u, &pnx_callee_edx), 0u);
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */
 }

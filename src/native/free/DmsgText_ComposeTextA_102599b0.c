@@ -25,6 +25,7 @@
 
 uint32_t DmsgText_ComposeTextA(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x40u;
 uint32_t eax;
@@ -331,7 +332,7 @@ E_10259da9:
 L_10259db4: ;
 E_10259db4:
     pnx_esp = pnx_sp0_src - 0x2cu;
-    (XiString_dtor((uint32_t)(pnx_sp0_src + (uint32_t)(-12)), eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (XiString_dtor((uint32_t)(pnx_sp0_src + (uint32_t)(-12)), eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t132 = (*out_edx);
     *out_ebx = xi_ld32(pnx_sp0 + (-32));
     *out_esi = xi_ld32(pnx_sp0 + (-44));
@@ -983,7 +984,7 @@ E_10259d99:
     pnx_esp = pnx_sp0_src - 0x2cu;
     t20 = (TextInputFiles_AppendBuf(XI_CAST(unsigned char *, arg1), loc_30, 0u, 0u, 0u, 0u, 0u, edi, edx, esi, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t21 = (*out_edx);
-    t22 = (XiString_dtor((uint32_t)(pnx_sp0_src + (uint32_t)(-24)), eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t22 = (XiString_dtor((uint32_t)(pnx_sp0_src + (uint32_t)(-24)), eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t23 = (*out_edx);
     eax = t22;
     edx = t23;

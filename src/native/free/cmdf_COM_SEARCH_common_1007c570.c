@@ -196,7 +196,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x38u);
             t14 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
             t15 = (XI_GLOBAL(uint32_t, 0x10664494u));
             pnx_esp = pnx_sp0_src - 0x40u;
-            t16 = YkWndSearchMenuMain_OnActive(XI_CAST(unsigned char *, t13), (uint32_t)(pnx_sp0_src + (uint32_t)(-32)), 0x10u, esi, (pnx_esp - 0x10u), t13, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+            t16 = YkWndSearchMenuMain_OnActive(XI_CAST(unsigned char *, (*out_ecx)), t13, (uint32_t)(pnx_sp0_src + (uint32_t)(-32)), 0x10u, (pnx_esp - 0x10u), t13, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
             t17 = (*out_ecx);
             xi_st32(pnx_sp0 + (-68), (uint32_t)(t16));
             t18 = (t17 & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (246608));

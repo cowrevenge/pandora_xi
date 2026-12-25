@@ -5,6 +5,7 @@
 #include "call_XiInfoRead_stub_a_102536c0.h"
 #include "enQueSet_100ddd20.h"
 #include "fn_10312090_10312090.h"
+#include "gcZoneSendQueSearch_100fc3c0.h"
 #include "gcZone_set_pending_zone_id_100fa940.h"
 #include "net_md5_of_two_buffers_100dd800.h"
 
@@ -38,7 +39,7 @@ uint32_t eax;
     uint32_t t8;
     uint32_t t9;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = pnx_gcall_at(pnx_esp, 0x100fc3c0u, 0x0u, 0u, 0u, 0u, 3u, 0xau, 1u, 1u);
+    t1 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 0xau, 1u, 1u, (*out_ecx), 0u, edx, edx, 0xau, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     if (t1 != 0u)
     {
         esi = t1;
@@ -66,7 +67,7 @@ L_100fba5b: ;
 L_100fba8b: ;
     *out_ecx = ecx;
     pnx_esp = pnx_sp0_src - 0x8u;
-    fn_10312090(esi + 0x31u, arg2, 0xfu, esi + 0x31u, (*out_edx), (uint32_t *)(uintptr_t)(out_edx));
+    *out_eax = fn_10312090(esi + 0x31u, arg2, 0xfu, esi + 0x31u, (*out_edx), (uint32_t *)(uintptr_t)(out_edx));
     t6 = (*out_ecx);
     xi_st16(XI_PTR(unsigned char *, esi) + (88), (uint16_t)((uint8_t)arg4));
     xi_st32(XI_PTR(unsigned char *, esi) + (12), (uint32_t)(arg1));

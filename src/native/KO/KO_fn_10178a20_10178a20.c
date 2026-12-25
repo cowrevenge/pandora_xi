@@ -89,7 +89,7 @@ E_10178a63:
 ;
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t4 = gcZoneSubMapChangeSet(XI_CAST(unsigned char *, 1u), 0u, 0u, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t4 = gcZoneSubMapChangeSet(XI_CAST(unsigned char *, (*out_ecx)), 1u, 0u, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     XI_GLOBAL(uint8_t, 0x10376ee8u) = (uint8_t)((uint8_t)t4);
 ;
     *out_esi = in_esi;

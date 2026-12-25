@@ -9,6 +9,7 @@
 #include "pol_viewer_api_slot_a14_wrapper_10216470.h"
 #include "sqKBSearchGetCategoryList_103109ef.h"
 #include "sqKBSearchGetSubCategoryList_10310a10.h"
+#include "sqKBSearchInit2_10310aec.h"
 #include "sqKBSearchSetCategoryFromList_103109e4.h"
 #include "sqKBSearchSetWork_103109c3.h"
 
@@ -96,7 +97,7 @@ E_10216250:
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-512));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x208u);
-    t1 = fn_10312031(0u, XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-512))), 0x10350ff8u, 0x103d3c84u, in_ebp, edx, esi, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t1 = fn_10312031(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-512)), 0x10350ff8u, in_ebp, edx, esi, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t2 = (*out_edx);
     xi_st32(pnx_sp0 + (-528), (uint32_t)(0x14u));
     xi_st32(pnx_sp0 + (-532), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-512))));
@@ -125,7 +126,7 @@ E_1021629d:
     xi_st32(pnx_sp0 + (-528), (uint32_t)(esi));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x204u;
-    t7 = Allocator_Generic(esi, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+    t7 = Allocator_Generic(esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t8 = (XI_GLOBAL(uint32_t, 0x10662dccu));
     XI_GLOBAL(uint32_t, 0x10664540u) = (uint32_t)(t7);
 ;
@@ -136,7 +137,7 @@ E_1021629d:
     xi_st32(pnx_sp0 + (-544), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-512))));
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-512));
     pnx_esp = pnx_sp0_src - 0x20cu;
-    (XiFileManager_XiFileManager_read_members_for_faq_knowledge_base_load(0u, XI_CAST(struct XiFileManager *, t8), (uint32_t)(pnx_sp0_src + (uint32_t)(-512)), 0x14u, t7, esi, 0u, (pnx_esp - 0x18u)), 0u);
+    *out_eax = (XiFileManager_XiFileManager_read_members_for_faq_knowledge_base_load(0u, XI_CAST(struct XiFileManager *, t8), (uint32_t)(pnx_sp0_src + (uint32_t)(-512)), 0x14u, t7, esi, 0u, (pnx_esp - 0x18u)), 0u);
     t9 = (*out_ecx);
     t10 = (*out_edx);
     xi_st32(pnx_sp0 + (-528), (uint32_t)(0x10385c9cu));
@@ -147,7 +148,7 @@ E_1021629d:
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-512));
     *out_edx = t10;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x208u);
-    t11 = fn_10312031(0u, XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-512))), 0x10350ff8u, 0x103d3c84u, in_ebp, edx, esi, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t11 = fn_10312031(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-512)), 0x10350ff8u, in_ebp, edx, esi, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t12 = (*out_edx);
     xi_st32(pnx_sp0 + (-528), (uint32_t)(0x14u));
     xi_st32(pnx_sp0 + (-532), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-512))));
@@ -176,7 +177,7 @@ E_10216301:
     xi_st32(pnx_sp0 + (-528), (uint32_t)(esi));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x204u;
-    t17 = Allocator_Generic(esi, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+    t17 = Allocator_Generic(esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t18 = (XI_GLOBAL(uint32_t, 0x10662dccu));
     XI_GLOBAL(uint32_t, 0x10664544u) = (uint32_t)(t17);
 ;
@@ -187,7 +188,7 @@ E_10216301:
     xi_st32(pnx_sp0 + (-544), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-512))));
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-512));
     pnx_esp = pnx_sp0_src - 0x20cu;
-    (XiFileManager_XiFileManager_read_members_for_faq_knowledge_base_load(0u, XI_CAST(struct XiFileManager *, t18), (uint32_t)(pnx_sp0_src + (uint32_t)(-512)), 0x14u, t17, esi, 0u, (pnx_esp - 0x18u)), 0u);
+    *out_eax = (XiFileManager_XiFileManager_read_members_for_faq_knowledge_base_load(0u, XI_CAST(struct XiFileManager *, t18), (uint32_t)(pnx_sp0_src + (uint32_t)(-512)), 0x14u, t17, esi, 0u, (pnx_esp - 0x18u)), 0u);
     t19 = (*out_ecx);
     t20 = (*out_edx);
     xi_st32(pnx_sp0 + (-528), (uint32_t)(0x10385c90u));
@@ -198,7 +199,7 @@ E_10216301:
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-512));
     *out_edx = t20;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x208u);
-    t21 = fn_10312031(0u, XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-512))), 0x10350ff8u, 0x103d3c84u, in_ebp, edx, esi, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t21 = fn_10312031(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-512)), 0x10350ff8u, in_ebp, edx, esi, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t22 = (*out_edx);
     xi_st32(pnx_sp0 + (-528), (uint32_t)(0x14u));
     xi_st32(pnx_sp0 + (-532), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-512))));
@@ -227,7 +228,7 @@ E_10216365:
     xi_st32(pnx_sp0 + (-528), (uint32_t)(esi));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x204u;
-    t27 = Allocator_Generic(esi, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+    t27 = Allocator_Generic(esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t28 = (XI_GLOBAL(uint32_t, 0x10662dccu));
     XI_GLOBAL(uint32_t, 0x10664548u) = (uint32_t)(t27);
 ;
@@ -237,7 +238,7 @@ E_10216365:
     xi_st32(pnx_sp0 + (-540), (uint32_t)(0x14u));
     xi_st32(pnx_sp0 + (-544), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-512))));
     pnx_esp = pnx_sp0_src - 0x20cu;
-    (XiFileManager_XiFileManager_read_members_for_faq_knowledge_base_load(0u, XI_CAST(struct XiFileManager *, t28), (uint32_t)(pnx_sp0_src + (uint32_t)(-512)), 0x14u, t27, esi, 0u, (pnx_esp - 0x18u)), 0u);
+    *out_eax = (XiFileManager_XiFileManager_read_members_for_faq_knowledge_base_load(0u, XI_CAST(struct XiFileManager *, t28), (uint32_t)(pnx_sp0_src + (uint32_t)(-512)), 0x14u, t27, esi, 0u, (pnx_esp - 0x18u)), 0u);
     xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-528), (uint32_t)((XI_GLOBAL(uint32_t, 0x10664544u))));
     xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-532), (uint32_t)((XI_GLOBAL(uint32_t, 0x10664548u))));
     xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-536), (uint32_t)((XI_GLOBAL(uint32_t, 0x10664540u))));
@@ -247,7 +248,7 @@ E_10216365:
     t29 = (XI_GLOBAL(uint32_t, 0x10664544u));
     t30 = (XI_GLOBAL(uint32_t, 0x10664548u));
     t31 = (XI_GLOBAL(uint32_t, 0x10664540u));
-    t32 = pnx_gcall_at(pnx_esp, 0x10310aecu, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t31), (uint32_t)(uintptr_t)(t30), (uint32_t)(uintptr_t)(t29));
+    t32 = (sqKBSearchInit2(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     t33 = (*out_ecx);
     t34 = (*out_edx);
     if (t32 != 0u)
@@ -268,7 +269,7 @@ E_102163b5:
     xi_st32(pnx_sp0 + (-528), (uint32_t)(eax));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x204u;
-    t35 = Allocator_Generic(eax, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+    t35 = Allocator_Generic(eax, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t36 = (*out_ecx);
     t37 = (*out_edx);
     xi_st32(pnx_sp0 + (-532), (uint32_t)(t35));
@@ -277,24 +278,24 @@ E_102163b5:
     *out_ecx = t36;
     *out_edx = t37;
     pnx_esp = pnx_sp0_src - 0x210u;
-    t38 = (sqKBSearchSetWork(XI_CAST(unsigned char *, t35), edx), 0u);
+    t38 = (sqKBSearchSetWork(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     t39 = (*out_ecx);
     t40 = (*out_edx);
     *out_ecx = t39;
     *out_edx = t40;
     pnx_esp = pnx_sp0_src - 0x214u;
-    t41 = pnx_gcall_at(pnx_esp, 0x103109efu, 0x0u, 0u, 0u, 0u, 0u);
+    t41 = (sqKBSearchGetCategoryList(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     t42 = (*out_ecx);
     t43 = (*out_edx);
     xi_st32(pnx_sp0 + (-536), (uint32_t)(0u));
     *out_ecx = t42;
     *out_edx = t43;
-    t44 = (sqKBSearchSetCategoryFromList(XI_CAST(unsigned char *, 0u), edx), 0u);
+    t44 = (sqKBSearchSetCategoryFromList(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     t45 = (*out_ecx);
     t46 = (*out_edx);
     *out_edx = t46;
     pnx_esp = pnx_sp0_src - 0x20cu;
-    t47 = pnx_gcall_at(pnx_esp, 0x10310a10u, 0x0u, 0u, 0u, 0u, 0u);
+    t47 = (sqKBSearchGetSubCategoryList(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     t48 = (*out_edx);
     *out_edx = t48;
     t49 = (pol_viewer_api_slot_a08_wrapper(ecx, eax, ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);

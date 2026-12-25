@@ -17,7 +17,7 @@ uint32_t FontGlyphCache_create(unsigned char *self, uint32_t arg1, uint32_t arg2
 uint32_t eax;
     uint32_t t1;
     uint32_t t2;
-    t1 = Allocator_Generic(0x10u, (*out_eax), (pnx_esp - 0x8u), &pnx_callee_edx);
+    t1 = Allocator_Generic(0x10u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, &pnx_callee_edx);
     if (t1 == 0u) goto L_1025d265;
     eax = t1;
     *out_eax = eax;

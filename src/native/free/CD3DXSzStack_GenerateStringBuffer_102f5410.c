@@ -83,7 +83,7 @@ E_102f5434:
         xi_st32(pnx_sp0 + (-44), (uint32_t)(0x10u));
         *out_eax = arg1;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
-        t2 = Allocator_Generic(0x10u, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+        t2 = Allocator_Generic(0x10u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t3 = (*out_edx);
         eax = t2;
         edx = t3;

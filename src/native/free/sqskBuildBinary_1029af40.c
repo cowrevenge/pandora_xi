@@ -6,6 +6,8 @@
 #include "SqScriptRead_ReturnZero_1028a100.h"
 #include "SqVec_SetXyz_10274690.h"
 #include "SqhiNode_AppendChild_10291f30.h"
+#include "SqskSkeleton_SetNodeCount_1027c4e0.h"
+#include "sqIOSwapBytes_10292150.h"
 #include "sq_debug_printf_102858b0.h"
 #include "sqskBone_set_max_angle_102917b0.h"
 #include "sqskBone_set_min_angle_102917a0.h"
@@ -17,6 +19,10 @@
 
 uint32_t sqskBuildBinary(uint32_t pnx_entry, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x80u;
 double d43;
@@ -193,7 +199,7 @@ E_1029afab:
     *out_ecx = ecx;
     *out_edx = t8;
     pnx_esp = pnx_sp0_src - 0x28u;
-    t9 = pnx_gcall_at(pnx_esp, 0x1027c4e0u, 0x0u, 0u, 0u, 0u, 7u, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(t8), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-60))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-56))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-52))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-48))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-44))));
+    t9 = (SqskSkeleton_SetNodeCount(0u, XI_CAST(unsigned char *, (*out_ecx)), eax, t8, ebp, ebx, edi, edx, esi, ebp, ebx, edi, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t10 = (*out_ecx);
     t11 = (*out_edx);
     ecx = t10;
@@ -240,7 +246,7 @@ E_1029afe4:
         xi_st32(pnx_sp0 + (-68), (uint32_t)(4u));
         xi_st32(pnx_sp0 + (-72), (uint32_t)(esi));
         pnx_esp = pnx_sp0_src - 0x28u;
-        pnx_gcall_at(pnx_esp, 0x10292150u, 0x0u, 0u, 0u, 0u, 8u, (uint32_t)(uintptr_t)(esi), 4u, (uint32_t)(uintptr_t)(ebx), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-60))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-56))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-52))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-48))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-44))));
+        (sqIOSwapBytes(XI_CAST(unsigned char *, (*out_ecx)), esi, 4u, ebx, (pnx_esp - 0x24u), esi, ebx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
 E_1029afed: ;
     }
 E_1029aff0:

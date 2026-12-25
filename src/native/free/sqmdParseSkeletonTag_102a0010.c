@@ -200,7 +200,7 @@ E_102a0010:
     *out_ebx = 0u;
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-520));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x21cu);
-    t1 = sqParserIsDelimiter((uint32_t)(pnx_sp0_src + (uint32_t)(-520)), (*out_eax), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax));
+    t1 = sqParserIsDelimiter((uint32_t)(pnx_sp0_src + (uint32_t)(-520)), (*out_eax), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if ((uint8_t)t1 != 0u)
@@ -299,7 +299,7 @@ E_102a00a5:
     *out_ebx = 0u;
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-516));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x21cu);
-    t16 = sqParserIsDelimiter((uint32_t)(pnx_sp0_src + (uint32_t)(-516)), (*out_eax), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax));
+    t16 = sqParserIsDelimiter((uint32_t)(pnx_sp0_src + (uint32_t)(-516)), (*out_eax), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
     t17 = (*out_ecx);
     t18 = (*out_edx);
     if ((uint8_t)t16 != 0u)
@@ -338,7 +338,7 @@ E_102a00d9:
     *out_ebx = 0u;
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x21cu);
-    t22 = sqParserIsDelimiter((uint32_t)(pnx_sp0_src + (uint32_t)(-524)), (*out_eax), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax));
+    t22 = sqParserIsDelimiter((uint32_t)(pnx_sp0_src + (uint32_t)(-524)), (*out_eax), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
     t23 = (*out_ecx);
     t24 = (*out_edx);
     if ((uint8_t)t22 == 0u)
@@ -390,7 +390,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x21cu);
     xi_st32(pnx_sp0 + (-544), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-524))));
     *out_ebx = t32;
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-524));
-    t35 = sqParserIsDelimiter((uint32_t)(pnx_sp0_src + (uint32_t)(-524)), (*out_eax), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax));
+    t35 = sqParserIsDelimiter((uint32_t)(pnx_sp0_src + (uint32_t)(-524)), (*out_eax), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
     t36 = (*out_ecx);
     t37 = (*out_edx);
     if ((uint8_t)t35 == 0u)
@@ -560,7 +560,7 @@ E_102a01ef:
     *out_ebx = ebx;
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x21cu);
-    t65 = sqParserIsDelimiter((uint32_t)(pnx_sp0_src + (uint32_t)(-524)), (*out_eax), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax));
+    t65 = sqParserIsDelimiter((uint32_t)(pnx_sp0_src + (uint32_t)(-524)), (*out_eax), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
     t66 = (*out_ecx);
     t67 = (*out_edx);
     if ((uint8_t)t65 != 0u)
@@ -577,7 +577,7 @@ E_102a0204:
     *out_ebx = ebx;
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x21cu);
-    t74 = sqParserIsDelimiter((uint32_t)(pnx_sp0_src + (uint32_t)(-524)), (*out_eax), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax));
+    t74 = sqParserIsDelimiter((uint32_t)(pnx_sp0_src + (uint32_t)(-524)), (*out_eax), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
     t75 = (*out_ecx);
     t76 = (*out_edx);
     if ((uint8_t)t74 != 0u)

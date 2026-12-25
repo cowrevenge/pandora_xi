@@ -96,7 +96,7 @@ E_101951a3:
     {
 E_101951aa:
         pnx_esp = pnx_sp0_src - 0x8u;
-        operator_delete((uint32_t)(uintptr_t)(self - 4u), (*out_eax));
+        *out_eax = operator_delete((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) - 4u), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
         t6 = (*out_edx);
         edx = t6;
     }
@@ -139,7 +139,7 @@ E_101951d4:
     {
 E_101951db:
         pnx_esp = pnx_sp0_src - 0x4u;
-        operator_delete((uint32_t)(uintptr_t)(self), (*out_eax));
+        *out_eax = operator_delete((uint32_t)(uintptr_t)(self), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
         t12 = (*out_edx);
         edx = t12;
     }

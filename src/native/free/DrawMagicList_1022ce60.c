@@ -180,7 +180,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
         *out_eax = t19;
         *out_edx = t18;
         pnx_esp = pnx_sp0_src - 0x24u;
-        t21 = (DrawAbilityList_do_config_flag_get(t20, t19, eax, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t21 = (DrawAbilityList_do_config_flag_get(t20, t19, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t22 = (*out_edx);
         if (t21 == 0u)
         {

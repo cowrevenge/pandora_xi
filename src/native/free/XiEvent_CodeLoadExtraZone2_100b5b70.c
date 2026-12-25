@@ -4,9 +4,11 @@
 #include "XiAtelBuff_fn_10092900_10092900.h"
 #include "XiEvent_XiEvent_reload_zone_globals_100b5c30.h"
 #include "XiEvent_getwork_100af4b0.h"
+#include "XiZone_Open_1018b3a0.h"
 
 void XiEvent_CodeLoadExtraZone2(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0xcu;
 uint32_t eax;
@@ -68,13 +70,13 @@ E_100b5bb5:
         *out_eax = eax;
         *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-        t2 = (XiEvent_XiEvent_reload_zone_globals(eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t2 = (XiEvent_XiEvent_reload_zone_globals((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t3 = (*out_edx);
         *out_edx = t3;
     t4 = (uint32_t)(uintptr_t)((XiEvent_getwork((uint32_t)(uintptr_t)(self), esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
         t5 = (*out_ecx);
         t6 = (*out_edx);
-        pnx_gcall_at(pnx_esp, 0x1018b3a0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t4));
+        (XiZone_Open(0u, XI_CAST(unsigned char *, (*out_ecx)), t4, edx, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         XI_GLOBAL(uint8_t, 0x104898f9u) = (uint8_t)(1u);
 ;
     }

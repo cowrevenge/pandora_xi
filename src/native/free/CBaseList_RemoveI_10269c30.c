@@ -5,6 +5,8 @@
 
 uint32_t CBaseList_RemoveI(unsigned char *self, uint32_t arg1, uint32_t pnx_sp0_src)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t ecx;
@@ -57,7 +59,7 @@ L_10269c3f: ;
     return edi;
 L_10269c90: ;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    operator_delete(arg1, 0u);
+    operator_delete(arg1, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx);
     t6 = xi_ld32(self + (8)) - 1u;
     xi_st32(self + (8), (uint32_t)(t6));
     return edi;

@@ -198,7 +198,7 @@ E_1018ac8f:
     xi_st32(pnx_sp0 + (-44), (uint32_t)(eax));
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x20u;
-    t16 = (YmCombineWeather_YmCombineWeather_release_resource(XI_CAST(uint32_t *, eax), eax, 0u, ebx, 0u, 0u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t16 = (YmCombineWeather_YmCombineWeather_release_resource(XI_CAST(uint32_t *, eax), 0u, ebx, 0u, 0u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t17 = (*out_edx);
     eax = t16;
     edx = t17;
@@ -242,7 +242,7 @@ E_1018acbf:
 E_1018acc6:
     xi_st32(pnx_sp0 + (-44), (uint32_t)(eax));
     pnx_esp = pnx_sp0_src - 0x20u;
-    t24 = (YmCombineWeather_YmCombineWeather_release_resource(XI_CAST(uint32_t *, eax), eax, 0u, ebx, 0u, 0u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t24 = (YmCombineWeather_YmCombineWeather_release_resource(XI_CAST(uint32_t *, eax), 0u, ebx, 0u, 0u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     eax = t24;
     goto L_1018ac9a;
 L_1018acd1: ;

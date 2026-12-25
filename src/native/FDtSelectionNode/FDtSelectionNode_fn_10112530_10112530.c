@@ -12,9 +12,9 @@ void FDtSelectionNode_fn_10112530(uint32_t param_1, uint32_t param_2, uint32_t i
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (FDtObject_dtor(XI_CAST(uint32_t *, param_1)), 0u);
+    *out_eax = (FDtObject_dtor(XI_CAST(uint32_t *, param_1)), 0u);
       if ((param_2 & 1) != 0) {
-        pnx_gcall_at(pnx_esp, 0x101086b0u, 0x7u, (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 1u, (uint32_t)(uintptr_t)(in_esi));
+        *out_eax = pnx_gcall_at(pnx_esp, 0x101086b0u, 0x7u, (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 1u, (uint32_t)(uintptr_t)(in_esi));
       }
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */

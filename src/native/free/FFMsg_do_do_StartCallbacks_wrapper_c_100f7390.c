@@ -42,7 +42,7 @@ const uint32_t self = (XI_GLOBAL(uint32_t, 0x104DF908u));
     *out_edx = arg3;
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(4));
 
-    FFMsg_do_do_StartCallbacks(XI_CAST(unsigned char *, self), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 0u, 0u, 9u, arg3, arg4, (pnx_esp - 0x1cu));
+    *out_eax = FFMsg_do_do_StartCallbacks(XI_CAST(unsigned char *, self), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 0u, 0u, 9u, arg3, arg4, (pnx_esp - 0x1cu));
 
     /* Original leaves the callee's EAX and EDX in eax/edx. */
     return (*out_eax);

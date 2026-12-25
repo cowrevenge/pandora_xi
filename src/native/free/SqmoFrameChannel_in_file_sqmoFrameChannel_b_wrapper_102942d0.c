@@ -3,7 +3,7 @@
 #include "SqmoFrameChannel_in_file_sqmoFrameChannel_b_wrapper_102942d0.h"
 #include "SqmoFrameChannel_in_file_sqmoFrameChannel_b_10294320.h"
 
-uint32_t SqmoFrameChannel_in_file_sqmoFrameChannel_b_wrapper(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t SqmoFrameChannel_in_file_sqmoFrameChannel_b_wrapper(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -22,7 +22,7 @@ uint32_t eax;
     uint32_t t8;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
-    t1 = SqmoFrameChannel_in_file_sqmoFrameChannel_b(0u, XI_CAST(unsigned char *, arg1), arg2, in_esi, in_esi, in_edi, in_esi, (pnx_esp - 0x10u), arg1, arg2, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t1 = SqmoFrameChannel_in_file_sqmoFrameChannel_b((*out_ecx), XI_CAST(unsigned char *, arg1), arg2, in_esi, in_esi, 0u, in_esi, (pnx_esp - 0x10u), arg1, arg2, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (xi_ld8(XI_PTR(unsigned char *, arg1) + (60)) == 0u)

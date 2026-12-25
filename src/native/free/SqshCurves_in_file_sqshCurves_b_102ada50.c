@@ -6,6 +6,7 @@
 #include "SqshCurves_RebuildIndex_102ad9b0.h"
 #include "sqMemFree_10276110.h"
 #include "sqMemPoolAlloc_10275da0.h"
+#include "sqVtxCheckFieldSize_102a9910.h"
 
 void SqshCurves_in_file_sqshCurves_b(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -52,12 +53,12 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t4 = xi_ld32(XI_PTR(unsigned char *, arg1) + (52));
     *out_eax = t4;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t5 = pnx_gcall_at(pnx_esp, 0x102a9910u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(t4), 0u, (uint32_t)(uintptr_t)(arg3), 3u);
+    t5 = (sqVtxCheckFieldSize(XI_CAST(unsigned char *, (*out_ecx)), t4, 0u, arg3, 3u, in_df, in_ebp, edi, edx, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t6 = xi_ld32(XI_PTR(unsigned char *, arg1) + (52));
     *out_ecx = arg4;
     *out_edx = t6;
     pnx_esp = pnx_sp0_src - 0x10u;
-    pnx_gcall_at(pnx_esp, 0x102a9910u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(t6), 2u, (uint32_t)(uintptr_t)(arg4), 2u);
+    (sqVtxCheckFieldSize(XI_CAST(unsigned char *, (*out_ecx)), t6, 2u, arg4, 2u, in_df, in_ebp, edi, edx, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t7 = (*out_ecx);
     t8 = (*out_edx);
     if (arg6 == 0u)
@@ -113,6 +114,6 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t14 = (*out_ecx);
     t15 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0xcu;
-    (SqshCurves_RebuildIndex(arg1, XI_CAST(unsigned char *, arg1 + 0x14u), eax, edi, edx, esi, esi, (pnx_esp - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    (SqshCurves_RebuildIndex(0u, XI_CAST(unsigned char *, (*out_ecx)), arg1, edi, edx, esi, esi, (pnx_esp - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     return;
 }

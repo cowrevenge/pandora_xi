@@ -6,6 +6,7 @@
 
 uint32_t FontGlyphCache_init_tiles_step_CreateVertexBuffer(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x44u;
 uint32_t eax;
@@ -39,7 +40,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x48u);
     xi_st32(self + (28), (uint32_t)(arg1));
     *out_eax = arg5;
     pnx_esp = pnx_sp0_src - 0x30u;
-    t3 = fn_10312fd6(arg1 * (uint32_t)(uintptr_t)(arg4), (pnx_esp - 0x10u));
+    t3 = fn_10312fd6(arg1 * (uint32_t)(uintptr_t)(arg4), (pnx_esp - 0x10u), &pnx_callee_ecx);
     xi_st32(self + (32), (uint32_t)(t3));
     xi_st32(self + (36), (uint32_t)(1u));
     xi_st32(self + (40), (uint32_t)(1u));

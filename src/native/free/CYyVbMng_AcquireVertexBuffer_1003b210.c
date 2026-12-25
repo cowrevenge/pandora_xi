@@ -211,7 +211,7 @@ E_1003b319:
 E_1003b33c:
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t8 = Mem_AllocDefault(0x20u, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
+    t8 = Mem_AllocDefault(0x20u, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     if (t8 == 0u) goto L_1003b39e;
     eax = t8;
 E_1003b34a:

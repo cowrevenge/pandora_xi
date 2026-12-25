@@ -6,6 +6,7 @@
 uint32_t DmsgText_CallFreeData_on_static_object_b(uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 const uint32_t target_ecx = 0x10578608u;
     
     /* 
@@ -36,7 +37,7 @@ const uint32_t target_ecx = 0x10578608u;
      * Standard behavior for tail call: registers other than those explicitly set are preserved from entry.
      */
      
-    uint32_t ret_eax = (fs_free_owned_pointer(target_ecx, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    uint32_t ret_eax = (fs_free_owned_pointer(target_ecx, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     
     /* The judge compares ALL of eax and edx. 
      * cow_fastcall returns EAX. It also updates (*out_edx) (and other regs) inside the guest state.

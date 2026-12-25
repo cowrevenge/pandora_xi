@@ -259,7 +259,7 @@ E_100e4de8:
         t7 = (uint32_t)(uint16_t)(eax + 0x10u) << 2u;
         *out_eax = t7;
         pnx_esp = pnx_sp0_src - 0x18u;
-        t8 = fn_10312fd6(t7, (pnx_esp - 0x10u));
+        t8 = fn_10312fd6(t7, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx));
         t9 = (*out_ecx);
         t10 = (*out_edx);
         ecx = t9;

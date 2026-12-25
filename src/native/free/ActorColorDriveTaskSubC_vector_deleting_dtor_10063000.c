@@ -3,9 +3,8 @@
 #include "ActorColorDriveTaskSubC_vector_deleting_dtor_10063000.h"
 #include "free_dt__Q215YmSchedulerTask42EffectDistortionActor_2617ymschdecript_cppFv_10061530_10061530.h"
 
-uint32_t ActorColorDriveTaskSubC_vector_deleting_dtor(uint32_t eax, uint32_t ebp, uint32_t ebx, uint32_t ecx, uint32_t edi, uint32_t edx, uint32_t esi, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t ActorColorDriveTaskSubC_vector_deleting_dtor(uint32_t eax, uint32_t ebp, uint32_t ebx, uint32_t ecx, uint32_t edi, uint32_t edx, uint32_t esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
@@ -36,7 +35,7 @@ uint32_t self = (*out_ecx) - 0x34u;
             {
                 esi -= 0x88u;
                 /* call 0x10061530 with ecx=esi (fastcall) */
-                (free_dt__Q215YmSchedulerTask42EffectDistortionActor_2617ymschdecript_cppFv_10061530(0u, XI_CAST(unsigned char *, esi), edi, 0, esi, esi, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+                *out_eax = (free_dt__Q215YmSchedulerTask42EffectDistortionActor_2617ymschdecript_cppFv_10061530(0u, XI_CAST(unsigned char *, esi), edi, 0, esi, esi, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
                 
                 edi--;
             } while (edi != 0);
@@ -45,7 +44,7 @@ uint32_t self = (*out_ecx) - 0x34u;
         if (bl_val & 1)
         {
             /* call 0x1002c8e0 with stack arg ebp */
-            pnx_gcall_at(pnx_esp, 0x1002c8e0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(ebp));
+            *out_eax = pnx_gcall_at(pnx_esp, 0x1002c8e0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(ebp));
         }
         
         *out_edx = (*out_edx); /* edx is not modified in this path explicitly by instructions shown, but let's check. 
@@ -54,7 +53,7 @@ uint32_t self = (*out_ecx) - 0x34u;
                             If a call clobbers edx, we must simulate that or assume the callee preserves/restores? 
                             Usually __fastcall/cdecl callees preserve ebx/esi/edi/ebp but not eax/ecx/edx.
                             Since we are calling helpers, they handle their own register state if implemented correctly.
-                            But here we just need to return what's in in_eax and set (*out_edx).
+                            But here we just need to return what's in (*out_eax) and set (*out_edx).
                             In the 'if (bl & 2)' path, edx is never explicitly written by the main function instructions.
                             It might be clobbered by calls. We assume the helper calls preserve the guest state appropriately 
                             or that we just return current (*out_edx) if not touched. 
@@ -67,12 +66,12 @@ uint32_t self = (*out_ecx) - 0x34u;
     else
     {
         /* call 0x10061530 with ecx=self (fastcall) */
-        (free_dt__Q215YmSchedulerTask42EffectDistortionActor_2617ymschdecript_cppFv_10061530(0u, XI_CAST(unsigned char *, self), edi, 0, esi, esi, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        *out_eax = (free_dt__Q215YmSchedulerTask42EffectDistortionActor_2617ymschdecript_cppFv_10061530(0u, XI_CAST(unsigned char *, self), edi, 0, esi, esi, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         
         if (bl_val & 1)
         {
             /* call 0x10028710 with stack arg self */
-            pnx_gcall_at(pnx_esp, 0x10028710u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(self));
+            *out_eax = pnx_gcall_at(pnx_esp, 0x10028710u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(self));
         }
         
         /* Return eax = esi (which is self) */

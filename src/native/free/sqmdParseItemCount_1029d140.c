@@ -181,7 +181,7 @@ E_1029d180:
     xi_st32(pnx_sp0 + (-12), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t9 = sqParserIsDelimiter((uint32_t)(pnx_sp0_src + (uint32_t)(-8)), (*out_eax), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax));
+    t9 = sqParserIsDelimiter((uint32_t)(pnx_sp0_src + (uint32_t)(-8)), (*out_eax), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
     t10 = (*out_ecx);
     t11 = (*out_edx);
     if ((uint8_t)t9 != 0u)

@@ -1,9 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1000c900.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KO_MapLocation_GetModelLOD_1000c900.h"
+#include "D3DXCreateTexture_102d2fd9.h"
 
 uint32_t KO_MapLocation_GetModelLOD(uint32_t pnx_entry, unsigned char *self, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x3cu;
 uint32_t eax;
@@ -85,7 +89,7 @@ E_1000c931:
     xi_st32(pnx_sp0 + (-60), (uint32_t)(t2));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-    t3 = pnx_gcall_at(pnx_esp, 0x102d2fd9u, 0x0u, 0u, 0u, 0u, 8u, (uint32_t)(uintptr_t)(t2), 0x400u, 2u, 1u, 0u, 0x15u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(ebp)));
+    t3 = D3DXCreateTexture(XI_CAST(unsigned char *, (*out_ecx)), t2, 0x400u, 2u, 1u, 0u, 0x15u, 1u, ebp, ebp, 0u, edx, esi, (pnx_esp - 0x24u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     if ((int32_t)t3 < 0)
     {
         eax = t3;

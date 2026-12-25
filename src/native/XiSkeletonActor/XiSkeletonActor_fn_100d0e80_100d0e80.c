@@ -119,7 +119,7 @@ L_100d0f9d: ;
     t41 = (*out_ecx);
     t42 = (*out_edx);
     xi_st32(pnx_sp0 + (-12), (uint32_t)(arg2));
-    t43 = operator_delete(arg2, (*out_eax));
+    t43 = operator_delete(arg2, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
     t44 = (*out_edx);
     *out_ebx = xi_ld32(pnx_sp0 + (-4));
     *out_esi = xi_ld32(pnx_sp0 + (-8));

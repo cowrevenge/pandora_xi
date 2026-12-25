@@ -41,7 +41,7 @@ L_101ca4f6: ;
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x10u);
-    t1 = menu_cnqframe_fn_1011ce80(XI_CAST(struct menu_cnqframe *, (uint32_t)(pnx_sp0_src + (uint32_t)(4))), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), eax, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t1 = menu_cnqframe_fn_1011ce80(XI_CAST(struct menu_cnqframe *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), eax, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     xi_st32(pnx_sp0 + (-12), (uint32_t)(t1));

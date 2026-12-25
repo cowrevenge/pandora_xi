@@ -4,7 +4,7 @@
 #include "StDancer_restart_timer_inner_step_10250b00.h"
 #include "sqTimerNow_102750b0.h"
 
-void StDancer_StDancer_restart_timer(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+void StDancer_StDancer_restart_timer(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
@@ -20,7 +20,7 @@ void StDancer_StDancer_restart_timer(uint32_t param_1, uint32_t param_2, uint32_
     if ((xi_ld8(XI_PTR(unsigned char *, param_1) + (4)) & 4) != 0) {
         if (param_3 != 0) {
           iVar1 = sqTimerNow(0u, XI_CAST(unsigned char *, 0u), param_1, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-          (StDancer_restart_timer_inner_step(0x10669158u, param_2, iVar1 - (int32_t)xi_ld32(XI_PTR(unsigned char *, param_2 * 4) + (275157376)), &pnx_callee_eax), 0u);
+          *out_eax = (StDancer_restart_timer_inner_step(0x10669158u, param_2, iVar1 - (int32_t)xi_ld32(XI_PTR(unsigned char *, param_2 * 4) + (275157376)), &pnx_callee_eax), 0u);
           return;
         }
         uVar2 = sqTimerNow(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);

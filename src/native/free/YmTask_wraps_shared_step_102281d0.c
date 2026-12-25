@@ -24,7 +24,7 @@ L_102281e7: ;
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (KaComGetShapeTbl_shared_step(XI_CAST(unsigned char *, esi - 0x10u), &pnx_callee_ecx), 0u);
+    t1 = (KaComGetShapeTbl_shared_step(XI_CAST(unsigned char *, esi - 0x10u), (pnx_esp - 0x4u), &pnx_callee_ecx), 0u);
     t2 = (*out_edx);
     if (edi != 1u)
     {

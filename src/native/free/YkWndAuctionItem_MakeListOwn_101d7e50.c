@@ -142,7 +142,7 @@ E_101d7e70:
         *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
 
-        t1 = Allocator_Generic(0x2a0u, (*out_eax), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
+        t1 = Allocator_Generic(0x2a0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t2 = (*out_edx);
         eax = t1;
         edx = t2;

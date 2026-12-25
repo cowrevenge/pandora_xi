@@ -225,7 +225,7 @@ L_10178cba: ;
 E_10178cba:
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0xcu;
-            (ZoneMap_UpdateLoadState((unsigned char *)(uintptr_t)(uintptr_t)(self), eax, in_ebp, 0u, edi, edx, esi, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            (ZoneMap_UpdateLoadState((unsigned char *)(uintptr_t)(uintptr_t)(self), in_ebp, 0u, edi, edx, esi, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
             t12 = (*out_ecx);
             t13 = (*out_edx);
             ecx = t12;

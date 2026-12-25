@@ -17,7 +17,7 @@ void send_0x115_currencies_2(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out
       if (iVar1 == 0) {
         *out_eax = (uint32_t)(0); return;
       }
-      (enQueSet(iVar1, 4, 0, &pnx_callee_edx), 0u);
+      *out_eax = (enQueSet(iVar1, 4, 0, &pnx_callee_edx), 0u);
       *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;
 /* COW_LIFTED END */
 }

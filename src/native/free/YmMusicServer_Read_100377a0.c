@@ -3,6 +3,7 @@
 #include "YmMusicServer_Read_100377a0.h"
 #include "CMoTask_Constructor_10074740.h"
 #include "FsShortcutConfigMenu_OnInitialUpdatePrimitive_shared_step_102455a0.h"
+#include "Mem_AllocFromArea_10028fd0.h"
 #include "YmTask_fn_100748f0_100748f0.h"
 #include "glow_tasks_walk_100749b0.h"
 
@@ -114,7 +115,7 @@ L_100377f4: ;
 ;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x10u;
-        t7 = pnx_gcall_at(pnx_esp, 0x10028fd0u, 0x0u, 0u, 0u, 0u, 2u, 0x5cu, 4u);
+        t7 = Mem_AllocFromArea(XI_CAST(unsigned char *, (*out_ecx)), 0x5cu, 4u, ebx, edi, esi, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t8 = (*out_edx);
         pnx_esp = pnx_sp0_src - 0x14u;
         t9 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t7), t8, (uint32_t *)(uintptr_t)(out_edx)), 0u);

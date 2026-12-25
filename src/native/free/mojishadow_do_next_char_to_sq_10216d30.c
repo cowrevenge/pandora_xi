@@ -3,6 +3,7 @@
 #include "mojishadow_do_next_char_to_sq_10216d30.h"
 #include "FaqWndClipTextBox_ctor_102173a0.h"
 #include "font_char_advance_1011d840.h"
+#include "menu_cnqframe_fn_1011ce80_1011ce80.h"
 #include "mojishadow_wrapper_d_10216ce0.h"
 
 uint32_t mojishadow_do_next_char_to_sq(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -271,7 +272,7 @@ E_10216d72:
         *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-140));
         *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xa0u);
-        t1 = pnx_gcall_at(pnx_esp, 0x1011ce80u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-140))), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-136))), (uint32_t)(uintptr_t)(in_edi));
+        t1 = menu_cnqframe_fn_1011ce80(XI_CAST(struct menu_cnqframe *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-140)), eax, edx, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t2 = (*out_ecx);
         t3 = (*out_edx);
         eax = t1;
@@ -282,7 +283,7 @@ E_10216d8a:
         *out_ecx = ecx;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0xa4u;
-        font_char_advance(eax, xi_ld32(pnx_sp0 + (-168)), eax, (uint32_t *)(uintptr_t)(out_edx));
+        *out_eax = font_char_advance(eax, xi_ld32(pnx_sp0 + (-168)), eax, (uint32_t *)(uintptr_t)(out_edx));
         t4 = (*out_ecx);
         t5 = (*out_edx);
         ecx = t4;
@@ -459,7 +460,7 @@ E_10216e2e:
     *out_ecx = t12;
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-136));
     pnx_esp = pnx_sp0_src - 0xa0u;
-    t13 = pnx_gcall_at(pnx_esp, 0x1011ce80u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-140))), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-136))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-164))));
+    t13 = menu_cnqframe_fn_1011ce80(XI_CAST(struct menu_cnqframe *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-140)), eax, edx, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t14 = (*out_ecx);
     t15 = (*out_edx);
     eax = t13;
@@ -471,7 +472,7 @@ E_10216e51:
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0xa4u;
-    font_char_advance(eax, xi_ld32(pnx_sp0 + (-168)), eax, (uint32_t *)(uintptr_t)(out_edx));
+    *out_eax = font_char_advance(eax, xi_ld32(pnx_sp0 + (-168)), eax, (uint32_t *)(uintptr_t)(out_edx));
     t16 = (*out_ecx);
     t17 = (*out_edx);
     ecx = t16;

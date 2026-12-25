@@ -3,6 +3,7 @@
 #include "SendReqPost_query_100f7f10.h"
 #include "free_isctype_10315180_10315180.h"
 #include "toupper_10313bb4.h"
+#include "wng_print_100f7bc0.h"
 
 uint32_t SendReqPost_query(uint32_t pnx_entry, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_edi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -48,7 +49,7 @@ E_100f7f10:
 E_100f7f19:
     *out_eax = in_eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t1 = pnx_gcall_at(pnx_esp, 0x100f7bc0u, 0x0u, 0u, 0u, 0u, 4u, 0xcu, 0xffffffffu, 0xffffffffu, 0xffffffffu);
+    t1 = wng_print(XI_CAST(unsigned char *, (*out_ecx)), 0xcu, 0xffffffffu, 0xffffffffu, 0xffffffffu, edx, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     if (t1 == 0u)
     {
         eax = t1;

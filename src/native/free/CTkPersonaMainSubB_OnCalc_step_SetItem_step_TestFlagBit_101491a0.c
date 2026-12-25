@@ -12,6 +12,7 @@
 
 void CTkPersonaMainSubB_OnCalc_step_SetItem_step_TestFlagBit(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x3cu;
 uint32_t eax;
@@ -271,7 +272,7 @@ E_10149308:
 E_101492fa:
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0x3cu;
-        t21 = (CTkMenuResource_get_entry(ecx, ebx, eax, ebp, ebx, 0u, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t21 = (CTkMenuResource_get_entry(ecx, ebx, ebp, ebx, 0u, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         t22 = (*out_edx);
         edx = t22;
         ebp = t21;
@@ -292,7 +293,7 @@ E_10149337:
             *out_edx = edx;
             t25 = (XI_GLOBAL(uint32_t, 0x106218fcu));
             pnx_esp = pnx_sp0_src - 0x3cu;
-            t26 = CTkMenuResource_do_RecvEquipList(XI_CAST(unsigned char *, ebx), ebx, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+            t26 = CTkMenuResource_do_RecvEquipList(XI_CAST(unsigned char *, (*out_ecx)), ebx, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
             t27 = (*out_ecx);
             t28 = (*out_edx);
             if (t26 == 0u)

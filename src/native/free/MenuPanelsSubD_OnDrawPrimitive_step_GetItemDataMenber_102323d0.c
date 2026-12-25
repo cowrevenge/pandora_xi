@@ -7,6 +7,7 @@
 #include "MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_shared_step_102308e0.h"
 #include "MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_step_menu_button_draw_text_shadow_10232090.h"
 #include "MenuPanelsSubD_do_GetItemDataMenber_10230930.h"
+#include "fn_10312031_10312031.h"
 #include "forward_to_XiString_dtor_stub_10233120.h"
 
 void MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber(unsigned char *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
@@ -73,7 +74,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x2dcu);
         xi_st32(pnx_sp0 + (-728), (uint32_t)(t3));
         *out_edx = t3;
         pnx_esp = pnx_sp0_src - 0x2bcu;
-        (MenuPanelsSubC_do_ctor((uint32_t)(pnx_sp0_src + (uint32_t)(-680)), t3, 0x20u, 0x14u, 0x28u, 0x32u, 0x10u, 0u, edi, esi, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        *out_eax = (MenuPanelsSubC_do_ctor((uint32_t)(pnx_sp0_src + (uint32_t)(-680)), t3, 0x20u, 0x14u, 0x28u, 0x32u, 0x10u, 0u, edi, esi, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t4 = (*out_edx);
         t5 = xi_ld32(XI_PTR(unsigned char *, esi) + (5320));
         xi_st32(pnx_sp0 + (-688), (uint32_t)(t5));
@@ -108,7 +109,7 @@ L_10232475: ;
         *out_ecx = ecx;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x2bcu;
-        pnx_gcall_at(pnx_esp, 0x10312031u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-640))), (uint32_t)(uintptr_t)(loc_2c4), (uint32_t)(uintptr_t)(loc_2c0), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-700))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-696))));
+        *out_eax = fn_10312031(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-640)), loc_2c4, in_ebp, edx, esi, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t6 = (*out_ecx);
         t7 = (*out_edx);
         xi_st32(pnx_sp0 + (-704), (uint32_t)(0u));
@@ -163,7 +164,7 @@ L_102324b4: ;
         xi_st32(pnx_sp0 + (-708), (uint32_t)(edi));
     t19 = (uint32_t)(uintptr_t)((MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_step_menu_button_draw_text_shadow(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edi, esi, in_df, in_ebp, in_ebx, edi, t18, esi, in_ebp, in_ebx, edi, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
         t20 = (*out_edx);
-        (forward_to_XiString_dtor_stub(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-680))), eax, t20), 0u);
+        *out_eax = (forward_to_XiString_dtor_stub(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-680))), eax, t20, (pnx_esp - 0x4u)), 0u);
     }
     *out_ebx = in_ebx;
     return;

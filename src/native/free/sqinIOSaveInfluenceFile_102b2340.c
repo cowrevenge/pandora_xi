@@ -5,9 +5,12 @@
 #include "mdlview_printf_to_output_10291220.h"
 #include "sqSQOWriteHeader_1029cd60.h"
 #include "sq_debug_printf_102858b0.h"
+#include "sqinIOWriteInfluenceObject_102b2420.h"
 
-void sqinIOSaveInfluenceFile(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
+void sqinIOSaveInfluenceFile(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -61,13 +64,13 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t5 = (*out_ecx);
     t6 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0x10u;
-    sq_debug_printf(0x103b99c8u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    *out_eax = sq_debug_printf(0x103b99c8u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     return;
 L_102b2381: ;
     *out_edx = edx;
     t7 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
     pnx_esp = pnx_sp0_src - 0x18u;
-    t8 = sqSQOWriteHeader(0u, XI_CAST(unsigned char *, ecx), esi, (*out_edx), esi, esi, (pnx_esp - 0x18u), esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t8 = sqSQOWriteHeader(0u, XI_CAST(unsigned char *, ecx), esi, t7, in_ebp, in_ebx, in_edi, (*out_edx), esi, esi, (pnx_esp - 0x18u), esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t9 = (*out_ecx);
     t10 = (*out_edx);
     if ((uint8_t)t8 != 0u)
@@ -90,11 +93,11 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_ecx = t12;
     *out_edx = t13;
     pnx_esp = pnx_sp0_src - 0x10u;
-    sq_debug_printf(0x103b99b4u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    *out_eax = sq_debug_printf(0x103b99b4u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t14 = (*out_ecx);
     t15 = (*out_edx);
     *out_edi = arg1;
-    fn_10311f70(XI_CAST(unsigned char *, (*out_ecx)), esi, (*out_eax), 0u, t15, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx));
+    *out_eax = fn_10311f70(XI_CAST(unsigned char *, (*out_ecx)), esi, 0u, t15, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx));
     *out_edi = in_edi;
     return;
 L_102b23c1: ;
@@ -102,12 +105,12 @@ L_102b23c1: ;
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x18u;
-    pnx_gcall_at(pnx_esp, 0x102b2420u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(esi));
+    *out_eax = (sqinIOWriteInfluenceObject(0u, XI_CAST(unsigned char *, (*out_ecx)), arg1, esi, in_df, eax, in_ebp, in_ebx, in_edi, edx, esi, in_ebx, in_edi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t16 = (*out_ecx);
     t17 = (*out_edx);
     *out_edi = arg1;
     pnx_esp = pnx_sp0_src - 0xcu;
-    fn_10311f70(XI_CAST(unsigned char *, (*out_ecx)), esi, (*out_eax), 0u, t17, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx));
+    *out_eax = fn_10311f70(XI_CAST(unsigned char *, (*out_ecx)), esi, 0u, t17, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx));
     *out_edi = in_edi;
     return;
 L_102b23e0: ;
@@ -120,12 +123,12 @@ L_102b23e0: ;
     *out_edx = t19;
     t20 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
     pnx_esp = pnx_sp0_src - 0x10u;
-    sq_debug_printf(0x103bf930u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    *out_eax = sq_debug_printf(0x103bf930u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t21 = (*out_ecx);
     t22 = (*out_edx);
     *out_edi = arg1;
     pnx_esp = pnx_sp0_src - 0x18u;
-    fn_10311f70(XI_CAST(unsigned char *, (*out_ecx)), esi, (*out_eax), 0u, t22, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx));
+    *out_eax = fn_10311f70(XI_CAST(unsigned char *, (*out_ecx)), esi, 0u, t22, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx));
     *out_edi = in_edi;
     return;
 }

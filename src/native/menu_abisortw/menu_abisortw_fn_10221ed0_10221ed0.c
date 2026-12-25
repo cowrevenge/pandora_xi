@@ -6,6 +6,7 @@
 uint32_t menu_abisortw_fn_10221ed0(struct menu_abisortw *self, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
 const uint32_t field = (self->field_0x8);
@@ -43,7 +44,7 @@ return (uint32_t)(uintptr_t)(self);
     *out_edx = edx_value;
 
     /* FUN_10118e90 is thiscall: ecx = this, one stack argument, callee pops ret 4. */
-    (CTkMenuCtrlData_CTkMenuCtrlData_SetCursolNoSelect(0u, XI_CAST(struct CTkMenuCtrlData *, field), edx_value, in_af, in_cf, in_df, (*out_eax), in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_edi, in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    *out_eax = (CTkMenuCtrlData_CTkMenuCtrlData_SetCursolNoSelect(0u, XI_CAST(struct CTkMenuCtrlData *, field), edx_value, in_af, in_cf, in_df, (*out_eax), in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_edi, in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
 
     /* After the call, original ret leaves eax and edx exactly as the callee left them. */
     return (*out_eax);

@@ -5,7 +5,9 @@
 
 void GammaRamp_ApplyIfChanged(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t in_fswx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 double d1;
@@ -63,7 +65,7 @@ double d1;
 L_1001729d: ;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (GammaRamp_BuildRamps((uint32_t)(uintptr_t)(self), eax, 0u, 0u, 0u, (pnx_esp - 0x4u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (GammaRamp_BuildRamps((uint32_t)(uintptr_t)(self), 0u, 0u, 0u, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t10 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045666cu))) + (12)) == 0u)
     {

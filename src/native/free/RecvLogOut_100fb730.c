@@ -4,6 +4,7 @@
 #include "XiErrDispose_100182e0.h"
 #include "enQueSet_100ddd20.h"
 #include "gcZoneFlgOrSet_100fc180.h"
+#include "gcZoneSendQueSearch_100fc3c0.h"
 
 uint32_t RecvLogOut(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg3, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -82,13 +83,13 @@ E_100fb749:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t1 = gcZoneFlgOrSet(0x40u, eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t1 = gcZoneFlgOrSet(0x40u, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     *out_ecx = t2;
     *out_edx = t3;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t4 = gcZoneFlgOrSet(4u, eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t4 = gcZoneFlgOrSet(4u, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t5 = (*out_ecx);
     t6 = (*out_edx);
     eax = t4;
@@ -100,7 +101,7 @@ E_100fb7d6:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t23 = pnx_gcall_at(pnx_esp, 0x100fc3c0u, 0x0u, 0u, 0u, 0u, 3u, 0xdu, 1u, 1u);
+    t23 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 0xdu, 1u, 1u, (*out_ecx), 0u, edx, edx, 0xdu, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t24 = (*out_ecx);
     t25 = (*out_edx);
     if (t23 == 0u)
@@ -204,7 +205,7 @@ E_100fb784:
     *out_eax = t15;
     *out_edx = t16;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t18 = gcZoneFlgOrSet(1u, eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t18 = gcZoneFlgOrSet(1u, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t19 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t19;
@@ -215,7 +216,7 @@ E_100fb7cc:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t20 = gcZoneFlgOrSet(4u, eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t20 = gcZoneFlgOrSet(4u, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t21 = (*out_ecx);
     t22 = (*out_edx);
     eax = t20;

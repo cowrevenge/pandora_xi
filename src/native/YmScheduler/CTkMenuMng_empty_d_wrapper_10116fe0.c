@@ -15,7 +15,7 @@ const unsigned char *buf = pnx_sp0 - (4);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x4u);
 
     /* mov ecx, 0x10621838 / call 0x1015e010 */
-    (CTkMenuMng_CTkMenuMng_empty_d(), 0u);
+    *out_eax = (CTkMenuMng_CTkMenuMng_empty_d(), 0u);
 
     /* The callee has popped its argument and the return address; esp is back at buf. */
     pnx_esp = pnx_sp0_src - 0x4u;

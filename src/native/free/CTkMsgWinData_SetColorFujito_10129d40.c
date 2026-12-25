@@ -3,9 +3,8 @@
 #include "CTkMsgWinData_SetColorFujito_10129d40.h"
 #include "fn_10313683_10313683.h"
 
-uint32_t CTkMsgWinData_SetColorFujito(uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_edx)
+uint32_t CTkMsgWinData_SetColorFujito(uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -13,7 +12,7 @@ const unsigned char *param_addr = pnx_sp0 + (4);
     const uint32_t param_val = arg_0x4;
 
     const uint32_t edx = arg_0x4;
-    (fn_10313683(XI_CAST(unsigned char *, param_val), 0x1036f1a0u, (uint32_t)(uintptr_t)(param_addr), 0u, edx, (pnx_esp - 0x10u), &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    (fn_10313683(XI_CAST(unsigned char *, (*out_ecx)), param_val, 0x1036f1a0u, 0u, edx, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx), 0u);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
 
     uint32_t eax = 0u;

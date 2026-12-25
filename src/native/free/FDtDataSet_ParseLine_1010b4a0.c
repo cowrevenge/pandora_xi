@@ -88,7 +88,7 @@ L_1010b4e8: ;
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x14u;
-    t4 = (fn_103128b2(eax, (pnx_esp - 0x8u)), 0u);
+    t4 = (fn_103128b2(eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
     t5 = (*out_edx);
     *out_ebx = (uint32_t)(uintptr_t)(self);
     *out_edx = t5;

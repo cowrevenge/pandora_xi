@@ -45,7 +45,7 @@ L_100dfb07: ;
     *out_ecx = arg2;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = send_0x04E_auc(0xbu, 0u);
+    t1 = send_0x04E_auc(0xbu, 0u, (uint32_t *)(uintptr_t)(out_ecx));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 == 0u)

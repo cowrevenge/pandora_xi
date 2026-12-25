@@ -40,7 +40,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     esi = t2;
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t5 = fn_10312fd6(esi, (pnx_esp - 0x10u));
+    t5 = fn_10312fd6(esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx));
     t6 = (*out_edx);
     if (t5 == 0u)
     {

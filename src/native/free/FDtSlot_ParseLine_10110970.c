@@ -8,6 +8,7 @@
 
 uint32_t FDtSlot_ParseLine(unsigned char *self, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -71,7 +72,7 @@ L_101109b3: ;
             *out_eax = eax;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0xcu;
-            t4 = (fn_103128b2(eax, (pnx_esp - 0x8u)), 0u);
+            t4 = (fn_103128b2(eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
             t5 = (*out_ecx);
             t6 = (*out_edx);
             if (esi != t4)
@@ -95,7 +96,7 @@ L_101109db: ;
                 *out_eax = eax;
                 *out_edx = edx;
                 pnx_esp = pnx_sp0_src - 0xcu;
-                t7 = (fn_103128b2(eax, (pnx_esp - 0x8u)), 0u);
+                t7 = (fn_103128b2(eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
                 t8 = (*out_ecx);
                 t9 = (*out_edx);
                 if (t7 == 0u)
@@ -122,7 +123,7 @@ L_101109db: ;
                         t12 = xi_ld32(self + (4));
                         *out_edx = t12;
                         pnx_esp = pnx_sp0_src - 0xcu;
-                        t13 = (FDtSubSlot_fn_10110bc0(eax, esi, t12, arg2 + 0x20u, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                        t13 = (FDtSubSlot_fn_10110bc0(eax, esi, t12, arg2 + 0x20u, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
                         t14 = (*out_edx);
                         if (t13 == 0u)
                         {

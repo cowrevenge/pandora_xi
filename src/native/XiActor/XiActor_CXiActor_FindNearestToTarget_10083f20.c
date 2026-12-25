@@ -180,7 +180,7 @@ E_10083f39:
 E_10083f43:
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x64u;
-    (matrix44_set_identity(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-64)))), 0u);
+    *out_eax = (matrix44_set_identity(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-64)))), 0u);
     t5 = (*out_edx);
     edx = t5;
 E_10083f4c:
@@ -443,7 +443,7 @@ E_100840e8:
     }
 E_100840ea:
     pnx_esp = pnx_sp0_src - 0x64u;
-    (MathVector_Nop(), 0u);
+    *out_eax = (MathVector_Nop(), 0u);
 E_100840f3:
     *out_ebx = ebx;
     *out_esi = xi_ld32(pnx_sp0 + (-96));

@@ -72,7 +72,7 @@ E_100e8245:
     *out_ecx = t1 + 0x818u;
     *out_edx = t5;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-    pnx_gcall_at(pnx_esp, 0x103104a6u, 0x0u, 0u, 0u, 0u, 0u);
+    (pol_viewer_api_slot_4a0(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     t6 = (*out_ecx);
     t7 = (*out_edx);
     ecx = t6;
@@ -85,7 +85,7 @@ E_100e82aa:
     *out_eax = t8;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x28u;
-    t9 = pnx_gcall_at(pnx_esp, 0x103104b1u, 0x0u, 0u, 0u, 0u, 0u);
+    t9 = (pol_viewer_api_slot_4a4(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     t10 = (*out_edx);
     eax = t9;
     edx = t10;
@@ -95,7 +95,7 @@ E_100e82be:
     xi_st32(pnx_sp0 + (-48), (uint32_t)(1u));
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x30u;
-    pnx_gcall_at(pnx_esp, 0x103104c7u, 0x0u, 0u, 0u, 0u, 0u);
+    (pol_viewer_api_slot_4ac(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     t12 = (*out_edx);
     edx = t12;
 E_100e82d2:

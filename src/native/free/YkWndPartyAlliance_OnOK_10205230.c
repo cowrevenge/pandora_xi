@@ -37,7 +37,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
                 t5 = (ecx & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, eax) + (0));
                 t6 = xi_ld32(XI_PTR(unsigned char *, eax) + (4));
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-                gcGroupSolicitReqSet(XI_CAST(unsigned char *, t6), t5, 5u, 5u, edx, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+                gcGroupSolicitReqSet(XI_CAST(unsigned char *, (*out_ecx)), t6, t5, 5u, edx, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
             }
         }
     }

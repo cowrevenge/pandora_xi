@@ -5,6 +5,7 @@
 #include "YkWndListItem_Set_101f4b20.h"
 #include "YkWndList_SetItem_101f7020.h"
 #include "YkWndSearchMenuZone_CloseWindow_1020f230.h"
+#include "chat_get_channel_label_string_101cbc10.h"
 #include "menu_arealist_fn_1020f250_1020f250.h"
 #include "menu_arealist_fn_1020f260_1020f260.h"
 #include "menu_arealist_menu_arealist_shared_step_a_1020e800.h"
@@ -220,7 +221,7 @@ E_1020eaa1:
                         *out_ecx = ecx;
                         *out_edx = edx;
                 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-                        t18 = menu_arealist_menu_arealist_shared_step_b(XI_CAST(unsigned char *, ebp), t17, t17, (uint32_t *)(uintptr_t)(out_ecx));
+                        t18 = menu_arealist_menu_arealist_shared_step_b(XI_CAST(unsigned char *, (*out_ecx)), ebp, t17, (uint32_t *)(uintptr_t)(out_ecx));
                         t19 = (*out_ecx);
                         t20 = (*out_edx);
                         if ((uint8_t)t18 == 0u)
@@ -252,7 +253,7 @@ E_1020eac1:
                         *out_ecx = ecx;
                         *out_edx = edx;
                 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-                        t24 = menu_arealist_menu_arealist_shared_step_b(XI_CAST(unsigned char *, ebp), 0xffu, 0xffu, (uint32_t *)(uintptr_t)(out_ecx));
+                        t24 = menu_arealist_menu_arealist_shared_step_b(XI_CAST(unsigned char *, (*out_ecx)), ebp, 0xffu, (uint32_t *)(uintptr_t)(out_ecx));
                         t25 = (*out_ecx);
                         t26 = (*out_edx);
                         if ((uint8_t)t24 == 0u)
@@ -325,7 +326,7 @@ E_1020eb82:
                                 *out_eax = eax;
                                 *out_edx = edx;
                                 pnx_esp = pnx_sp0_src - 0x10u;
-                                t50 = pnx_gcall_at(pnx_esp, 0x101cbc10u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(ebp), 0u, 0x80808080u, (uint32_t)(uintptr_t)(in_edi));
+                                t50 = (chat_get_channel_label_string(XI_CAST(unsigned char *, (*out_ecx)), ebp, 0u, edx, (pnx_esp - 0x14u), ebp, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                                 t51 = (*out_edx);
                         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
                                 (YkWndListItem_Set(XI_CAST(unsigned char *, edi), 1u, 0x21u, t50, 0x80808080u, t51, (uint32_t *)(uintptr_t)(out_edx)), 0u);

@@ -6,6 +6,7 @@
 
 void camera_manager_set_view_matrix(uint32_t in_df, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x48u;
@@ -23,7 +24,7 @@ uint32_t ecx;
     while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x4cu);
-    t1 = (YmDB_SetScreen(0u, (pnx_esp - 0x44u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = (YmDB_SetScreen((pnx_esp - 0x44u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t2 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0x8u;
     *out_edx = t2;

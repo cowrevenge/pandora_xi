@@ -53,7 +53,7 @@ uint32_t eax;
     }
 E_1028ffa0:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    (sqgxZTest(0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = (sqgxZTest(0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
 E_1028ffa8:
     t1 = xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (96));
     *out_eax = (XI_GLOBAL(uint32_t, 0x1099d200u));

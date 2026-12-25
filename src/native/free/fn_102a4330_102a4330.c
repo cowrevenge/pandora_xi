@@ -2,9 +2,10 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "fn_102a4330_102a4330.h"
 #include "SqmoFrameChannel_in_file_sqmoFrameChannel_b_shared_step_a_1027d130.h"
+#include "game_in_file_sqmoStreamChannel_b_102a4410.h"
 #include "sq_debug_printf_102858b0.h"
 
-uint32_t fn_102a4330(uint32_t pnx_entry, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t fn_102a4330(uint32_t pnx_entry, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -121,7 +122,7 @@ E_102a4385:
     *out_ecx = t6;
     *out_edx = t7;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t8 = pnx_gcall_at(pnx_esp, 0x102a4410u, 0x0u, 0u, 0u, 0u, 6u, (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(ebx + 1u), (uint32_t)(uintptr_t)(t7), (uint32_t)(uintptr_t)(t6), (uint32_t)(uintptr_t)(t5), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-12))));
+    t8 = game_in_file_sqmoStreamChannel_b(0u, XI_CAST(unsigned char *, (*out_ecx)), esi, ebx + 1u, eax, in_ebp, ebx, edi, edx, esi, ebx, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t9 = (*out_ecx);
     t10 = (*out_edx);
     eax = t8;
@@ -135,7 +136,7 @@ E_102a43a1:
     xi_st32(pnx_sp0 + (-36), (uint32_t)(esi));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t11 = pnx_gcall_at(pnx_esp, 0x102a4410u, 0x0u, 0u, 0u, 0u, 6u, (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(ebx), (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(loc_18), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-20))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-16))));
+    t11 = game_in_file_sqmoStreamChannel_b(0u, XI_CAST(unsigned char *, (*out_ecx)), esi, ebx, eax, in_ebp, ebx, edi, edx, esi, ebx, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     eax = t11;
 E_102a43ac:
     xi_st32(pnx_sp0 + (-32), (uint32_t)(eax));
@@ -154,7 +155,7 @@ E_102a43d3:
     xi_st32(pnx_sp0 + (-20), (uint32_t)(esi));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t13 = pnx_gcall_at(pnx_esp, 0x102a4410u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(ebx));
+    t13 = game_in_file_sqmoStreamChannel_b(0u, XI_CAST(unsigned char *, (*out_ecx)), esi, ebx, eax, in_ebp, ebx, edi, edx, esi, ebx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     eax = t13;
 E_102a43da:
     *out_ebx = xi_ld32(pnx_sp0 + (-4));

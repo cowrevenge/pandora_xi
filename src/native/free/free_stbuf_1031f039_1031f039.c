@@ -66,7 +66,7 @@ E_1031f070:
 E_1031f088:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t4 = fn_10312fd6(0x1000u, (pnx_esp - 0x10u));
+    t4 = fn_10312fd6(0x1000u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx));
     t5 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(t4));
     if (t4 != 0u)

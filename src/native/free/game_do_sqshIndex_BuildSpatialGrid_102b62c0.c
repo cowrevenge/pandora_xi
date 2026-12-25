@@ -1,9 +1,12 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102b62c0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "game_do_sqshIndex_BuildSpatialGrid_102b62c0.h"
+#include "sqshIndex_BuildSpatialGrid_102ba520.h"
 
 uint32_t game_do_sqshIndex_BuildSpatialGrid(uint32_t pnx_entry, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x10u;
 uint32_t eax;
@@ -65,7 +68,7 @@ E_102b62c0:
     *out_edx = in_edx;
     t3 = arg_0x4;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t4 = pnx_gcall_at(pnx_esp, 0x102ba520u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t2), (uint32_t)(uintptr_t)(t1));
+    t4 = sqshIndex_BuildSpatialGrid(XI_CAST(unsigned char *, (*out_ecx)), t2, t1, edx, esi, 0u, (pnx_esp - 0xcu), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t5 = (*out_ecx);
     t6 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, t3) + (52)) != 0u)

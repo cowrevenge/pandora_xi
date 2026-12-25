@@ -1,11 +1,17 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10132b90.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkEquip_SetEquip_10132b90.h"
+#include "CTkEquip_SetEquipPos_101327d0.h"
 #include "CTkPersona_UpdateStatusInfo_10147000.h"
 #include "equip_slot_index_from_id_10131680.h"
 
-uint32_t CTkEquip_SetEquip(unsigned char *self, uint32_t arg1, uint32_t in_ebx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx)
+uint32_t CTkEquip_SetEquip(unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -64,7 +70,7 @@ L_10132bf5: ;
     *out_ebx = ebx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t4 = pnx_gcall_at(pnx_esp, 0x101327d0u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(loc_1c), (uint32_t)(uintptr_t)(loc_18), (uint32_t)(uintptr_t)(loc_14), 0u);
+    t4 = pnx_gcall(0x101327d0u, 0x7u, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(XI_CAST(unsigned char *, (*out_ecx))), (uint32_t)(uintptr_t)(edx), 4u, (uint32_t)(uintptr_t)(loc_1c), (uint32_t)(uintptr_t)(loc_18), (uint32_t)(uintptr_t)(loc_14), 0u);
     t5 = (*out_edx);
     if ((uint8_t)t4 == 0u)
     {

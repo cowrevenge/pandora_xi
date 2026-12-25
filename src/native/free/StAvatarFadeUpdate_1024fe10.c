@@ -2,9 +2,15 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "StAvatarFadeUpdate_1024fe10.h"
 #include "SqsnScene_SetItemFloat14_wrapper_10271bf0.h"
+#include "StAvatar_Unload_1024d630.h"
 
-void StAvatarFadeUpdate(uint32_t in_edx, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
+void StAvatarFadeUpdate(uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 double d11;
@@ -65,7 +71,7 @@ L_1024feaf: ;
         ecx = t15;
         *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t17 = pnx_gcall_at(pnx_esp, 0x1024d630u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
+        t17 = StAvatar_Unload(0u, XI_CAST(unsigned char *, (*out_ecx)), esi, eax, in_ebp, in_ebx, in_edi, edx, esi, in_ebx, in_edi, esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t18 = (*out_edx);
         eax = t17;
         edx = t18;

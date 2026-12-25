@@ -549,7 +549,7 @@ E_1002d258:
         xi_st32(pnx_sp0 + (-52), (uint32_t)(eax));
         *out_ecx = ecx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x30u);
-        (YmFreeMem_prefixed(XI_CAST(unsigned char *, eax), edx, (pnx_esp - 0x8u), eax), 0u);
+        (YmFreeMem_prefixed(XI_CAST(unsigned char *, (*out_ecx)), eax, (pnx_esp - 0x8u), eax), 0u);
         t69 = (*out_ecx);
         ecx = t69;
 E_1002d25e:
@@ -861,7 +861,7 @@ E_1002d2b2:
     t82 = (self->field_0x58) << 3u;
     xi_st32(pnx_sp0 + (-56), (uint32_t)(t82));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x30u);
-    t83 = Mem_AllocObject(XI_CAST(unsigned char *, ecx), t82, 4u, t82, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx));
+    t83 = Mem_AllocObject(XI_CAST(unsigned char *, ecx), t82, 4u, t82, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     eax = t83;
 E_1002d2c0:
     t84 = (self->field_0x58);

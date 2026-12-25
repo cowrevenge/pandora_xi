@@ -24,7 +24,7 @@ uint32_t eax;
     }
 E_10170c80:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t1 = (uint32_t)(uintptr_t)(Mem_AllocObject((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0xf0u, 4u, in_edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx)));
+    t1 = (uint32_t)(uintptr_t)(Mem_AllocObject((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0xf0u, 4u, in_edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
     eax = t1;
 E_10170c90:
     t2 = eax;

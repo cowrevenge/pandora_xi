@@ -62,7 +62,7 @@ E_100f1115:
         *out_ecx = ecx;
         *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-        t1 = NetCellFont_StepBitGuardedTask(XI_CAST(unsigned char *, esi), esi, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        t1 = NetCellFont_StepBitGuardedTask(XI_CAST(unsigned char *, (*out_ecx)), esi, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t2 = (*out_ecx);
         t3 = (*out_edx);
         if (t1 == 0u)

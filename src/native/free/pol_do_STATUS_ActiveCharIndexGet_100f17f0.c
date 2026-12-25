@@ -126,7 +126,7 @@ E_100f1856:
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x80u;
-    t15 = pnx_gcall_at(pnx_esp, 0x103100a7u, 0x0u, 0u, 0u, 0u, 0u);
+    t15 = (pol_viewer_api_slot_30c(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     t16 = (*out_edx);
     eax = t15;
     edx = t16;

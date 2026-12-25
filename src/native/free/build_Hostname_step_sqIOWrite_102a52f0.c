@@ -25,7 +25,7 @@ void build_Hostname_step_sqIOWrite(uint32_t param_1, uint32_t param_2, uint32_t 
     int iVar6;
     int iVar7;
     int iVar8;
-    sqIOWrite(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), param_1 + 0x20, 4, 1, param_2, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_ebx, in_edi, in_esi, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    *out_eax = sqIOWrite(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), param_1 + 0x20, 4, 1, param_2, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_ebx, in_edi, in_esi, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
       iVar1 = sqIOWrite(0u, XI_CAST(unsigned char *, 0u), (in_edi + 36u), param_1 + 0x24, 4, 1, param_2, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_ebx, in_edi, in_esi, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
       iVar2 = sqIOWrite(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), param_1 + 0x28, 4, 1, param_2, in_ebp, in_ebx, in_edi, (in_edi + 40u), in_esi, in_ebx, in_edi, in_esi, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
       iVar3 = sqIOWrite(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), param_1 + 0x2c, 4, 1, param_2, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_ebx, in_edi, in_esi, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
@@ -33,7 +33,7 @@ void build_Hostname_step_sqIOWrite(uint32_t param_1, uint32_t param_2, uint32_t 
       iVar5 = sqIOWrite(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), param_1 + 0x34, 4, 1, param_2, in_ebp, in_ebx, in_edi, (in_edi + 52u), in_esi, in_ebx, in_edi, in_esi, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
       iVar6 = sqIOWrite(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), param_1 + 0x38, 4, 1, param_2, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_ebx, in_edi, in_esi, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
       iVar7 = sqIOWrite(0u, XI_CAST(unsigned char *, 0u), (in_edi + 60u), param_1 + 0x3c, 4, 1, param_2, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_ebx, in_edi, in_esi, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-      iVar8 = build_Hostname_step_sqIOWrite_step_sqIOWrite(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), (in_edi + 64u), in_esi, in_ebx, in_edi, (*out_edx), in_esi, in_ebp, in_edi, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+      iVar8 = build_Hostname_step_sqIOWrite_step_sqIOWrite(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), (in_edi + 64u), in_esi, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_ebp, in_edi, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
       *out_eax = (uint32_t)(iVar8 + iVar1 + iVar2 + iVar3 + iVar4 + iVar5 + iVar6 + iVar7); return;
 /* COW_LIFTED END */
 }

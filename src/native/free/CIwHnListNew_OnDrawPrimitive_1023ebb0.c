@@ -66,7 +66,7 @@ E_1023ebdf:
         xi_st32(pnx_sp0 + (-28), (uint32_t)(t4));
         *out_edx = t6;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-        t7 = (CIwHnListNew_OnDrawPrimitive_shared_step(t4, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), 0u, 0u, 0u, edx, 0u, (pnx_esp - 0x10u), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t7 = (CIwHnListNew_OnDrawPrimitive_shared_step(t4, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), 0u, 0u, 0u, 0u, edx, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t8 = (*out_edx);
         eax = t7;
         edx = t8;

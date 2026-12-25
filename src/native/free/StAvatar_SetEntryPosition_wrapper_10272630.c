@@ -3,9 +3,8 @@
 #include "StAvatar_SetEntryPosition_wrapper_10272630.h"
 #include "StAvatar_SetEntryPosition_102725c0.h"
 
-uint32_t StAvatar_SetEntryPosition_wrapper(uint32_t param, uint32_t eax, uint32_t edi, uint32_t edx, uint32_t esi, uint32_t in_eax, uint32_t in_edi, uint32_t in_esi, uint32_t saved_edi, uint32_t saved_esi, uint32_t pnx_sp0_src, uint32_t *out_edi, uint32_t *out_esi)
+uint32_t StAvatar_SetEntryPosition_wrapper(uint32_t param, uint32_t eax, uint32_t edi, uint32_t edx, uint32_t esi, uint32_t in_edi, uint32_t in_esi, uint32_t saved_edi, uint32_t saved_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -35,7 +34,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
              push esi   ; first argument
              call 0x102725c0
            Therefore the call is FUN_102725c0(esi, edi). */
-        (StAvatar_SetEntryPosition(in_esi, in_edi, 0u, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        *out_eax = (StAvatar_SetEntryPosition(in_esi, in_edi, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, &pnx_callee_edx), 0u);
 
         /* inc esi */
         *out_esi = in_esi + 1u;
@@ -49,6 +48,6 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     *out_esi = saved_esi;
 
     /* eax and edx are whatever the last callee call left in them. */
-    return in_eax;
+    return (*out_eax);
     return 0u;
 }

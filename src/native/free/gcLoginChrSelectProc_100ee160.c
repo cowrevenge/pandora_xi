@@ -12,7 +12,11 @@
 #include "ntTcpDLLRequestGetWork_10115970.h"
 #include "ntTcpDLLRequestSelectChr_10115690.h"
 #include "ntTcpDLLStatus_10115d50.h"
+#include "pol_viewer_api_slot_30c_103100a7.h"
 #include "pol_viewer_api_slot_310_103100b2.h"
+#include "sqPlayOnlineAttachCharacter_10310023.h"
+#include "sqPlayOnlineDetachCharacter_1031002e.h"
+#include "sqPlayOnlineGetCharacterInfo_1030ffe1.h"
 #include "sqPlayOnlineStoreCharacterListCheck_10310002.h"
 #include "sqPlayOnlineStoreCharacterList_1030fff7.h"
 #include "sqPlayOnlineStoreHandleNameList_1031000d.h"
@@ -508,7 +512,7 @@ E_100ee348:
     xi_st32(pnx_sp0 + (-124), (uint32_t)(edi));
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-104));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x74u);
-    t78 = pnx_gcall_at(pnx_esp, 0x1030ffe1u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(edi), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-104))));
+    t78 = (sqPlayOnlineGetCharacterInfo(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     if ((int32_t)t78 < 0)
     {
         eax = t78;
@@ -554,7 +558,7 @@ E_100ee388:
     xi_st32(pnx_sp0 + (-140), (uint32_t)(ecx & 0x3fu));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x74u);
-    t82 = pnx_gcall_at(pnx_esp, 0x103100a7u, 0x0u, 0u, 0u, 0u, 6u, (uint32_t)(uintptr_t)(ecx & 0x3fu), (uint32_t)(uintptr_t)(edi), 0u, 0xfffffffeu, 0xffffffffu, 1u);
+    t82 = (pol_viewer_api_slot_30c(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     eax = t82;
 L_100ee51d: ;
 E_100ee51d:
@@ -590,7 +594,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x74u);
     *out_eax = (XI_GLOBAL(uint32_t, 0x104df770u));
     t65 = (XI_GLOBAL(uint32_t, 0x104df770u));
     pnx_esp = pnx_sp0_src - 0x80u;
-    t66 = (pol_viewer_api_slot_310(XI_CAST(unsigned char *, t64), edx), 0u);
+    t66 = (pol_viewer_api_slot_310(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     if (t66 == 0u)
     {
         loc_6c = in_ebx;
@@ -666,7 +670,7 @@ E_100ee43e:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x74u);
-    t46 = gcPolValiHandleGet(0u, ebx, edx, 0u, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t46 = gcPolValiHandleGet(0u, ebx, edx, 0u, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t47 = (*out_ecx);
     t48 = (*out_edx);
     if ((int32_t)t46 >= 0)
@@ -694,7 +698,7 @@ E_100ee45f:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x74u);
-    t49 = pnx_gcall_at(pnx_esp, 0x1031002eu, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ebx), (uint32_t)(uintptr_t)(edi));
+    t49 = (sqPlayOnlineDetachCharacter(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     t50 = (*out_ecx);
     t51 = (*out_edx);
     xi_st32(pnx_sp0 + (-128), (uint32_t)(edi));
@@ -702,7 +706,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x74u);
     *out_ecx = t50;
     *out_edx = t51;
     pnx_esp = pnx_sp0_src - 0x7cu;
-    t52 = pnx_gcall_at(pnx_esp, 0x10310023u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ebx), (uint32_t)(uintptr_t)(edi));
+    t52 = (sqPlayOnlineAttachCharacter(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     t53 = (*out_ecx);
     t54 = (*out_edx);
     if ((int32_t)t52 >= 0)
@@ -726,7 +730,7 @@ L_100ee48a: ;
 E_100ee48a:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x74u);
-    t58 = pnx_gcall_at(pnx_esp, 0x1030fff7u, 0x0u, 0u, 0u, 0u, 0u);
+    t58 = (sqPlayOnlineStoreCharacterList(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (79528), (uint32_t)(t58));
     if ((int32_t)xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (79528)) >= 0) goto L_100ee1e9;
     eax = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (79528));
@@ -759,7 +763,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x74u);
     *out_eax = (XI_GLOBAL(uint32_t, 0x104df770u));
     t31 = (XI_GLOBAL(uint32_t, 0x104df770u));
     pnx_esp = pnx_sp0_src - 0x80u;
-    t32 = (sqPlayOnlineStoreCharacterListCheck(XI_CAST(unsigned char *, t30), edx), 0u);
+    t32 = (sqPlayOnlineStoreCharacterListCheck(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     if (t32 == 0u)
     {
         loc_6c = in_ebx;
@@ -798,7 +802,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x74u);
     t23 = (*out_ecx);
     t24 = (*out_edx);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x74u);
-    t25 = pnx_gcall_at(pnx_esp, 0x1031000du, 0x0u, 0u, 0u, 0u, 0u);
+    t25 = (sqPlayOnlineStoreHandleNameList(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     eax = t25;
     goto L_100ee51d;
 L_100ee54d: ;
@@ -820,7 +824,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x74u);
     xi_st32(pnx_sp0 + (-132), (uint32_t)(t14));
     *out_eax = t14;
     pnx_esp = pnx_sp0_src - 0x80u;
-    t15 = (sqPlayOnlineStoreCharacterListCheck(XI_CAST(unsigned char *, t14), edx), 0u);
+    t15 = (sqPlayOnlineStoreCharacterListCheck(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     if (t15 == 0u)
     {
         loc_6c = in_ebx;

@@ -17,7 +17,7 @@ void LobbyThread_Start(uint32_t param_1, uint32_t in_edi, uint32_t in_esi, uint3
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    iVar1 = Mem_AllocDefault(44u, (*out_edx), (pnx_esp - 0x8u), &pnx_callee_edx);
+    iVar1 = Mem_AllocDefault(44u, (*out_edx), (pnx_esp - 0x8u), &pnx_callee_ecx, &pnx_callee_edx);
       if (iVar1 == 0) {
         XI_GLOBAL(uint32_t, 0x10669098u) = (uint32_t)(0);
 ;

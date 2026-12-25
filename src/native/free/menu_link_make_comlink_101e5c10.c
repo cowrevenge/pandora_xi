@@ -34,7 +34,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x18u);
         xi_st32(pnx_sp0 + (-8), (uint32_t)(0u));
         xi_st32(pnx_sp0 + (-12), (uint32_t)(arg1));
         pnx_esp = pnx_sp0_src - 0x4u;
-        t4 = gcGroupComlinkMakeSet(XI_CAST(unsigned char *, arg1), 0u, 0u, edx, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        t4 = gcGroupComlinkMakeSet(XI_CAST(unsigned char *, (*out_ecx)), arg1, 0u, edx, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         if ((uint8_t)t4 != 0u)
         {
             if ((XI_GLOBAL(uint32_t, 0x10663520u)) != 0u)

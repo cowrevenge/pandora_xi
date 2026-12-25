@@ -19,7 +19,7 @@ void cmd_dig_send_action(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_
     char cVar1;
     uint32_t puVar2;
     uint32_t uVar3;
-    menu_fulllog_fn_101cc4f0();
+    *out_eax = menu_fulllog_fn_101cc4f0();
       cVar1 = CalcMove_fn_10095680(XI_CAST(struct CalcMove *, (*out_ecx)), 255u);
       if (cVar1 == '\0') {
         cVar1 = CalcMove_fn_100956a0(XI_CAST(struct CalcMove *, (*out_ecx)), 255u);

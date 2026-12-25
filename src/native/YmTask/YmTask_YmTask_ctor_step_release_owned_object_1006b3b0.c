@@ -58,7 +58,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         t2 = (*out_ecx);
         t3 = (*out_edx);
         *out_edx = t3;
-        t4 = operator_delete(esi, eax);
+        t4 = operator_delete(esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
         t5 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x1047c008u) = (uint32_t)(0u);
 ;

@@ -26,8 +26,8 @@ void SqmoFrameChannel_in_file_sqmoFrameChannel_a(uint32_t param_1, uint32_t in_e
       }
       uVar2 = (SqMem_AllocZeroed((int32_t)xi_ld32(XI_PTR(unsigned char *, iVar1) + (28)) * (int32_t)xi_ld32(XI_PTR(unsigned char *, iVar1) + (36)), 4, 0x103bb558u, 0x234, 0u, 0u, in_edi, 0u, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       xi_st32(XI_PTR(unsigned char *, iVar1) + (44), (uint32_t)(uVar2));
-      sqIOReadItems(XI_CAST(unsigned char *, (*out_ecx)), uVar2, 4, (int32_t)xi_ld32(XI_PTR(unsigned char *, iVar1) + (28)) * (int32_t)xi_ld32(XI_PTR(unsigned char *, iVar1) + (36)), param_1, in_edi, (*out_edx), 0u, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-      (SqmoFrameChannel_in_file_sqmoFrameChannel(iVar1, in_edi, (*out_edx), (pnx_esp - 0x8u), &pnx_callee_ecx, &pnx_callee_edx), 0u);
+      *out_eax = sqIOReadItems(XI_CAST(unsigned char *, (*out_ecx)), uVar2, 4, (int32_t)xi_ld32(XI_PTR(unsigned char *, iVar1) + (28)) * (int32_t)xi_ld32(XI_PTR(unsigned char *, iVar1) + (36)), param_1, in_edi, (*out_edx), 0u, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+      *out_eax = (SqmoFrameChannel_in_file_sqmoFrameChannel(iVar1, in_edi, (*out_edx), (pnx_esp - 0x8u), &pnx_callee_ecx, &pnx_callee_edx), 0u);
       *out_eax = (uint32_t)(iVar1); return;
 /* COW_LIFTED END */
 }

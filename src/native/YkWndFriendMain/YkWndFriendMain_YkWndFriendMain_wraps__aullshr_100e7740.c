@@ -5,10 +5,10 @@
 
 uint32_t YkWndFriendMain_YkWndFriendMain_wraps__aullshr(uint32_t *ptr, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
     uint32_t low = 0u;
     uint32_t high = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
 low = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(ptr) + 8u))));
     high = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(ptr) + 12u))));
     const uint32_t ecx = (arg_0x4 & 0xFFFFFF00u) | 0x21u;
@@ -17,7 +17,7 @@ low = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(ptr) +
     *out_edx = high;
     *out_ecx = ecx;
 
-    pnx_gcall_at(pnx_esp, 0x103152d0u, 0x0u, 0u, 0u, 0u, 0u);
+    *out_eax = free_aullshr_103152d0(XI_CAST(unsigned char *, (*out_ecx)), (*out_eax), 0u, &pnx_callee_edx);
 
     return (*out_eax) & 0x3FFu;
     return 0u;

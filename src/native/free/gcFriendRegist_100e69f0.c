@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcFriendRegist_100e69f0.h"
 #include "gcFriendAllListAdd_100e7b60.h"
+#include "gcFriendAllListGet_100e7b20.h"
 
 uint32_t gcFriendRegist(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -23,7 +24,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     eax = t1;
     t2 = eax * 0x100u + (XI_GLOBAL(uint32_t, 0x104df770u)) + 0xa90u;
     pnx_esp = pnx_sp0_src - 0x4u;
-    pnx_gcall_at(pnx_esp, 0x100e7b20u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(t2));
+    gcFriendAllListGet(0u, XI_CAST(unsigned char *, (*out_ecx)), eax, t2, (*out_edx), in_esi, in_esi, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     xi_st8(XI_PTR(unsigned char *, eax * 0x100u + (XI_GLOBAL(uint32_t, 0x104df770u)) + 0xb88u), (uint8_t)((uint8_t)arg1));
     t3 = (XI_GLOBAL(uint32_t, 0x104df770u));
     xi_st16(XI_PTR(unsigned char *, t3) + (306), (uint16_t)((uint16_t)(xi_ld16(XI_PTR(unsigned char *, t3) + (306)) + 1u)));

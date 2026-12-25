@@ -53,7 +53,7 @@ uint32_t eax;
     default: break;
     }
 E_10227750:
-    t1 = Allocator_Generic(0x378u, (*out_eax), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
+    t1 = Allocator_Generic(0x378u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     eax = t1;
@@ -72,7 +72,7 @@ E_10227761:
         *out_eax = eax;
         *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t4 = (MenuPanels_wraps_ctor_c(eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t4 = (MenuPanels_wraps_ctor_c(eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         t5 = (*out_ecx);
         t6 = (*out_edx);
         eax = t4;
@@ -85,7 +85,7 @@ E_10227768:
 E_10227779:
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x0u;
-    t7 = Allocator_Generic(0x27cu, (*out_eax), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
+    t7 = Allocator_Generic(0x27cu, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t8 = (*out_ecx);
     t9 = (*out_edx);
     eax = t7;
@@ -117,7 +117,7 @@ E_10227791:
 E_102277a2:
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x0u;
-    t13 = Allocator_Generic(0x20u, (*out_eax), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
+    t13 = Allocator_Generic(0x20u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t14 = (*out_edx);
     eax = t13;
     edx = t14;
@@ -127,7 +127,7 @@ E_102277b0:
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x0u;
-    t15 = (MenuPanels_ConstructAllocEntries(eax, in_esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t15 = (MenuPanels_ConstructAllocEntries(eax, in_esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t16 = (*out_edx);
     eax = t15;
     edx = t16;

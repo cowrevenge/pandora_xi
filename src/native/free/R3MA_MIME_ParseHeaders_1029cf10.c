@@ -46,7 +46,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-12), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))));
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-8));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x20u);
-    t1 = sqParserIsDelimiter((uint32_t)(pnx_sp0_src + (uint32_t)(-8)), (*out_eax), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax));
+    t1 = sqParserIsDelimiter((uint32_t)(pnx_sp0_src + (uint32_t)(-8)), (*out_eax), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if ((uint8_t)t1 != 0u)
@@ -80,7 +80,7 @@ L_1029cf50: ;
     xi_st32(pnx_sp0 + (-12), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-4))));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x14u;
-    t9 = sqParserIsDelimiter((uint32_t)(pnx_sp0_src + (uint32_t)(-4)), (*out_eax), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax));
+    t9 = sqParserIsDelimiter((uint32_t)(pnx_sp0_src + (uint32_t)(-4)), (*out_eax), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
     t10 = (*out_ecx);
     t11 = (*out_edx);
     if ((uint8_t)t9 != 0u)

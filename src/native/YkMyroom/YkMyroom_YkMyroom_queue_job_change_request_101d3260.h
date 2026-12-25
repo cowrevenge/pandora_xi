@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void YkMyroom_YkMyroom_queue_job_change_request(struct YkMyroom *self, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_eax);
+void YkMyroom_YkMyroom_queue_job_change_request(struct YkMyroom *self, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx);

@@ -23,7 +23,7 @@ ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)));
         *out_ecx = callee_self;
         *out_edx = edx;
 
-        (CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, callee_self), arg, 0u, (pnx_esp - 0x8u), arg, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        *out_eax = (CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, callee_self), arg, 0u, (pnx_esp - 0x8u), arg, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
 
         eax = (*out_eax);
         edx = (*out_edx);

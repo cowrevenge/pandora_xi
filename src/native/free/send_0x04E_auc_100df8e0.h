@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t send_0x04E_auc(uint32_t arg1, uint32_t in_df);
+uint32_t send_0x04E_auc(uint32_t arg1, uint32_t in_df, uint32_t *out_ecx);

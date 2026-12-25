@@ -63,7 +63,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
                 t9 = (*out_ecx);
                 t10 = (*out_edx);
                 pnx_esp = pnx_sp0_src - 0x8u;
-                gcBazaarBuyReq(XI_CAST(unsigned char *, t8), t7, t7, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx));
+                gcBazaarBuyReq(XI_CAST(unsigned char *, (*out_ecx)), t8, t7, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx));
             }
         }
     }

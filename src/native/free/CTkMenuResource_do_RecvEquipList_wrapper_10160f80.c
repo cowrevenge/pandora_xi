@@ -3,9 +3,8 @@
 #include "CTkMenuResource_do_RecvEquipList_wrapper_10160f80.h"
 #include "CTkMenuResource_do_RecvEquipList_10160fb0.h"
 
-uint32_t CTkMenuResource_do_RecvEquipList_wrapper(uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uint32_t CTkMenuResource_do_RecvEquipList_wrapper(uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t edx;
@@ -25,7 +24,7 @@ uint32_t edx;
     t1 = arg1 * 0x20u + arg2;
     *out_edx = arg2;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = CTkMenuResource_do_RecvEquipList(XI_CAST(unsigned char *, t1), t1, edx, (pnx_esp - 0x8u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+    t2 = CTkMenuResource_do_RecvEquipList(XI_CAST(unsigned char *, (*out_ecx)), t1, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t3 = (*out_edx);
     *out_edx = t3;
     return t2;

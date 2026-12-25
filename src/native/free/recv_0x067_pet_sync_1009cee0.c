@@ -11,6 +11,7 @@
 
 uint32_t recv_0x067_pet_sync(unsigned char *self, uint32_t arg1, uint32_t arg3, uint32_t in_df, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -159,7 +160,7 @@ L_1009cfcc: ;
                     *out_eax = eax;
                     t7 = xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + eax * 4u));
                     pnx_esp = pnx_sp0_src - 0x8u;
-                    t8 = (XiAtelBuff_can_dig_wrapper_a(XI_CAST(unsigned char *, t7), arg3 + 0x18u, eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
+                    t8 = (XiAtelBuff_can_dig_wrapper_a(XI_CAST(unsigned char *, t7), arg3 + 0x18u, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx)), 0u);
                     t9 = (*out_ecx);
                     t10 = xi_ld32(XI_PTR(unsigned char *, arg3) + (32));
                     *out_ecx = t9;

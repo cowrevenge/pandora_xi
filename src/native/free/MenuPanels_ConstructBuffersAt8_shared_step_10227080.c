@@ -5,6 +5,8 @@
 
 uint32_t MenuPanels_ConstructBuffersAt8_shared_step(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -14,7 +16,7 @@ uint32_t t1;
     xi_st32(self + (4), (uint32_t)(0u));
     xi_st32(self + (0), (uint32_t)(0u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = Allocator_Generic(0x1800u, in_eax, (pnx_esp - 0x8u), &pnx_callee_edx);
+    t1 = Allocator_Generic(0x1800u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     xi_st32(self + (0), (uint32_t)(t1));
     return (uint32_t)(uintptr_t)(self);
     return 0u;

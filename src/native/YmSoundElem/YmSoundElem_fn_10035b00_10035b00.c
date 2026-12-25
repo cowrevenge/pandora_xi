@@ -4,11 +4,12 @@
 #include "CMoTask_Destructor_100747c0.h"
 #include "YmSoundElem__SetEffectVolume_10036050.h"
 #include "YmSoundElem__SetSystemVolume_100360a0.h"
+#include "YmSoundElem__SetZoneVolume_10035fb0.h"
 #include "YmSoundElem_fn_100360f0_100360f0.h"
 
-void YmSoundElem_fn_10035b00(struct YmSoundElem *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+void YmSoundElem_fn_10035b00(struct YmSoundElem *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_eax = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -80,7 +81,7 @@ L_10035b55: ;
     *out_eax = eax;
     *out_edx = t5;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t6 = pnx_gcall_at(pnx_esp, 0x10035fb0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t5));
+    t6 = (YmSoundElem__SetZoneVolume(XI_CAST(unsigned char *, (*out_ecx)), t5, 0u, (pnx_esp - 0x8u), t5, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t7 = (*out_edx);
     XI_GLOBAL(uint32_t, 0x10463930u) = (uint32_t)(0u);
 ;
@@ -92,7 +93,7 @@ L_10035b73: ;
     t3 = (self->field_0x44);
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (YmSoundElem_fn_100360f0(XI_PTRP(struct YmSoundElem *, self), t3, (*out_edx), 0u, (pnx_esp - 0x8u), t3, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (YmSoundElem_fn_100360f0(XI_PTRP(struct YmSoundElem *, self), t3, (*out_edx), 0u, (pnx_esp - 0x8u), t3, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t4 = (*out_edx);
     XI_GLOBAL(uint32_t, 0x10463934u) = (uint32_t)(0u);
 ;

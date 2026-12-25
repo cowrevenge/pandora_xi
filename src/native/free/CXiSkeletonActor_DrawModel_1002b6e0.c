@@ -1220,7 +1220,7 @@ E_1002bf5c:
         xi_st32(pnx_sp0 + (-144), (uint32_t)(t144));
         xi_st32(pnx_sp0 + (-148), (uint32_t)(arg1));
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8cu);
-        (XiSkeletonActor_CXiSkeletonActor_PrepareModelsOnce((uint32_t)(uintptr_t)(self), arg1, t144, eax, 0u, 0u, edi, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (XiSkeletonActor_CXiSkeletonActor_PrepareModelsOnce((uint32_t)(uintptr_t)(self), arg1, t144, 0u, 0u, edi, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
 E_1002bf70:
         xi_st32(pnx_sp0 + (-144), (uint32_t)(1u));
         t145 = (XI_GLOBAL(uint32_t, 0x10456904u)) + 1u;

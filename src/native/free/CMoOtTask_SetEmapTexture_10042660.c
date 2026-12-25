@@ -15,10 +15,10 @@ void CMoOtTask_SetEmapTexture(uint32_t param_1, uint32_t param_2, uint32_t in_es
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x1032aeb0u));
-      (CMoTask_unlink_from_list((*out_ecx)), 0u);
-      (CMoTask_Destructor(in_esi, (*out_eax), (pnx_esp - 0x4u), &pnx_callee_edx), 0u);
+      *out_eax = (CMoTask_unlink_from_list((*out_ecx)), 0u);
+      *out_eax = (CMoTask_Destructor(in_esi, (*out_eax), (pnx_esp - 0x4u), &pnx_callee_edx), 0u);
       if ((param_2 & 1) != 0) {
-        pnx_gcall_at(pnx_esp, 0x10028710u, 0x7u, (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 1u, (uint32_t)(uintptr_t)(in_esi));
+        *out_eax = pnx_gcall_at(pnx_esp, 0x10028710u, 0x7u, (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 1u, (uint32_t)(uintptr_t)(in_esi));
       }
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */

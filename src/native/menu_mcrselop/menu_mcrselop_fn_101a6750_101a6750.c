@@ -5,7 +5,7 @@
 #include "XiTextInputManager_textInputManagerOn_101c6870.h"
 #include "macro_format_default_name_101a2980.h"
 
-void menu_mcrselop_fn_101a6750(struct menu_mcrselop *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+void menu_mcrselop_fn_101a6750(struct menu_mcrselop *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -48,7 +48,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             t4 = (*out_edx);
             t5 = t2 + t1 * 0x14u;
             *out_edx = t4;
-            t6 = (macro_format_default_name(0u, XI_CAST(unsigned char *, (self->field_0x14)), t5, t3, in_esi, in_esi, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            t6 = (macro_format_default_name(0u, XI_CAST(unsigned char *, (self->field_0x14)), t5, t3, in_ebp, in_esi, in_esi, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
             t7 = (*out_edx);
             eax = t6;
             edx = t7;

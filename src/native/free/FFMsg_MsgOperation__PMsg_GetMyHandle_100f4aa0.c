@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FFMsg_MsgOperation__PMsg_GetMyHandle_100f4aa0.h"
 #include "sqPlayOnlineGetActiveHandleNameNumber_10310070.h"
+#include "sqPlayOnlineGetHandleNameInfo_1030ffb5.h"
 #include "sqPlayOnlineGetMyPolId_10310417.h"
 
 uint32_t FFMsg_MsgOperation__PMsg_GetMyHandle(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
@@ -65,13 +66,13 @@ E_100f4ac9:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2cu);
-    t2 = pnx_gcall_at(pnx_esp, 0x10310417u, 0x0u, 0u, 0u, 0u, 0u);
+    t2 = (sqPlayOnlineGetMyPolId(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     t3 = (*out_ecx);
     t4 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, arg1) + (24), (uint32_t)(t2));
     xi_st32(XI_PTR(unsigned char *, arg1) + (28), (uint32_t)(t4));
     *out_edx = t4;
-    t5 = pnx_gcall_at(pnx_esp, 0x10310070u, 0x0u, 0u, 0u, 0u, 0u);
+    t5 = (sqPlayOnlineGetActiveHandleNameNumber(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     t6 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, arg1) + (32), (uint32_t)(t5));
     if ((int32_t)t5 >= 0)
@@ -96,7 +97,7 @@ E_100f4af1:
     *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-40));
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2cu);
-    t7 = pnx_gcall_at(pnx_esp, 0x1030ffb5u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-40))));
+    t7 = (sqPlayOnlineGetHandleNameInfo(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     t8 = (*out_ecx);
     t9 = (*out_edx);
     if ((int32_t)t7 < 0)

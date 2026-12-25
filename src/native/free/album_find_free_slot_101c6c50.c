@@ -6,6 +6,7 @@
 uint32_t album_find_free_slot(unsigned char *self, uint32_t pnx_sp0_src)
 {
     uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -26,7 +27,7 @@ L_101c6c5f: ;
     }
 L_101c6c6e: ;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    album_photo_delete_files((unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    album_photo_delete_files((unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     return (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x320u);
 L_101c6c7f: ;
     return (uint32_t)(uintptr_t)(eax * 8u + (uint32_t)(uintptr_t)(self) + 8u);

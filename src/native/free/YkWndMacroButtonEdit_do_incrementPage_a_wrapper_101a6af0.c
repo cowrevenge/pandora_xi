@@ -16,7 +16,7 @@ if ((uint8_t)flag_byte == 0u)
 
     *out_eax = arg0;
     const uint32_t self = (XI_GLOBAL(uint32_t, 0x10662794u));
-    const uint32_t callee_ret = YkWndMacroButtonEdit_do_incrementPage_a(XI_CAST(unsigned char *, self), arg0, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
+    const uint32_t callee_ret = YkWndMacroButtonEdit_do_incrementPage_a(XI_CAST(unsigned char *, self), arg0, 0u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
 
     /* edx is whatever the callee left there; if the callee did not write it, this preserves entry_edx. */
     *out_edx = (*out_edx);

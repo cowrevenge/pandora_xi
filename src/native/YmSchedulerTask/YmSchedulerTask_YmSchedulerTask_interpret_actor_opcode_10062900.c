@@ -393,7 +393,7 @@ L_10062af3: ;
     t41 = xi_ld32(XI_PTR(unsigned char *, esi * 8u + (uint32_t)(uintptr_t)(self) + 0x3cu));
     xi_st32(XI_PTR(unsigned char *, arg1) + (4), (uint32_t)(t41));
     pnx_esp = pnx_sp0_src - 0xcu;
-    (script_value_free_owned_string((uint32_t)(pnx_sp0_src + (uint32_t)(-8)), eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (script_value_free_owned_string((uint32_t)(pnx_sp0_src + (uint32_t)(-8)), eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     return arg1;
 L_10062b30: ;
     if (esi != 0x21u) goto L_10062b52;

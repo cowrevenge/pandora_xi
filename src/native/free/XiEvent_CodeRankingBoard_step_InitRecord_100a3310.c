@@ -3,6 +3,7 @@
 #include "XiEvent_CodeRankingBoard_step_InitRecord_100a3310.h"
 #include "AuctionMenu_InitRecord_100a2fd0.h"
 #include "AuctionMenu_do_Constructor_100a2790.h"
+#include "Mem_AllocFromArea_10028fd0.h"
 #include "YmTask_fn_100748f0_100748f0.h"
 #include "YmTask_fn_100a28e0_100a28e0.h"
 
@@ -56,7 +57,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t3 = (*out_edx);
     *out_edx = t3;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t4 = pnx_gcall_at(pnx_esp, 0x10028fd0u, 0x0u, 0u, 0u, 0u, 2u, 0xf0u, 4u);
+    t4 = Mem_AllocFromArea(XI_CAST(unsigned char *, (*out_ecx)), 0xf0u, 4u, 0u, 0u, esi, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t5 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0x24u;
     t6 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t4), t5, (uint32_t *)(uintptr_t)(out_edx)), 0u);

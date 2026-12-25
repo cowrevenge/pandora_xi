@@ -95,7 +95,7 @@ E_102a2c20:
     t2 = xi_ld32(XI_PTR(unsigned char *, arg1) + (64));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
 
-    (SqPlanarShadow_do_SetCurrentIndex(arg1, t1, 1u, t1, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = (SqPlanarShadow_do_SetCurrentIndex(arg1, t1, 1u, t1, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t3 = (*out_ecx);
     t4 = (*out_edx);
     ecx = t3;
@@ -168,7 +168,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
 E_102a2c7b:
     pnx_esp = pnx_sp0_src - 0x14u;
 
-    (sqgxZMask(0u, XI_CAST(unsigned char *, ecx), 0u, (*out_eax), in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_esi), 0u);
+    *out_eax = (sqgxZMask(0u, XI_CAST(unsigned char *, ecx), 0u, (*out_eax), in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_esi), 0u);
     t17 = (*out_ecx);
     t18 = (*out_edx);
     ecx = t17;
@@ -177,7 +177,7 @@ E_102a2c82:
     t19 = xi_ld32(XI_PTR(unsigned char *, arg2) + (4));
     pnx_esp = pnx_sp0_src - 0x18u;
 
-    (sqgxMatrixShape(t19, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = (sqgxMatrixShape(t19, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
 E_102a2c8b:
     t20 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ebx) + (0)) * 0xcu + xi_ld32(XI_PTR(unsigned char *, arg1) + (36))))) + (36));
     *out_eax = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ebx) + (0)) * 0xcu + xi_ld32(XI_PTR(unsigned char *, arg1) + (36))));
@@ -253,7 +253,7 @@ E_102a2cc2:
 E_102a2cc9:
     pnx_esp = pnx_sp0_src - 0x38u;
 
-    (sqgxZMask(0u, XI_CAST(unsigned char *, ecx), 1u, (*out_eax), in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_esi), 0u);
+    *out_eax = (sqgxZMask(0u, XI_CAST(unsigned char *, ecx), 1u, (*out_eax), in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_esi), 0u);
 E_102a2cd0:
     *out_ebx = in_ebx;
     *out_esi = in_esi;

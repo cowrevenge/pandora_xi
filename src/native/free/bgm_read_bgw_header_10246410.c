@@ -52,7 +52,7 @@ unsigned af;
     default: break;
     }
 E_10246410:
-    t1 = Allocator_Generic(0x30u, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+    t1 = Allocator_Generic(0x30u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_edx);
     if (t1 == 0u)
     {
@@ -89,7 +89,7 @@ E_1024644e:
             t8 = (*out_edx);
             *out_edi = edi;
             pnx_esp = pnx_sp0_src - 0x18u;
-            fn_10311f70(XI_CAST(unsigned char *, (*out_ecx)), esi, (*out_eax), edi, t8, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx));
+            *out_eax = fn_10311f70(XI_CAST(unsigned char *, (*out_ecx)), esi, edi, t8, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx));
         }
 E_10246462:
         esi = ebx;
@@ -121,7 +121,7 @@ E_1024647e:
         t10 = SqsIopCommandEntry(0u, 7u, arg1, arg2 & 0x7fu, arg3, 0u, 0u, 0u, 0u, in_df, eax, ebx, ecx, edi, esi, (pnx_esp - 0x24u), &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t11 = (*out_ecx);
         t12 = (*out_edx);
-        operator_delete(ebx, (*out_eax));
+        *out_eax = operator_delete(ebx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
     }
 E_102464ac:
     *out_ebx = in_ebx;

@@ -28,7 +28,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x5cu);
     *out_ecx = arg3;
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-32));
     pnx_esp = pnx_sp0_src - 0x18u;
-    fn_10312031(0u, XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-32))), 0x10385f1cu, arg3, in_ebp, (*out_edx), in_esi, in_esi, (pnx_esp - 0x18u), &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    fn_10312031(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-32)), 0x10385f1cu, in_ebp, (*out_edx), in_esi, in_esi, (pnx_esp - 0x18u), &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t1 = (*out_ecx);
     t2 = (*out_edx);
     xi_st32(pnx_sp0 + (-76), (uint32_t)(0x80808080u));

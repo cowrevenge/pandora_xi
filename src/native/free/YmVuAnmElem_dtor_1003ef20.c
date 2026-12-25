@@ -52,7 +52,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         t4 = xi_ld32(self + (557));
         *out_eax = t4;
         *out_edx = t3;
-        t5 = (YmFreeMem_prefixed(XI_CAST(unsigned char *, t4), edx, (pnx_esp - 0x8u), t4), 0u);
+        t5 = (YmFreeMem_prefixed(XI_CAST(unsigned char *, (*out_ecx)), t4, (pnx_esp - 0x8u), t4), 0u);
         t6 = (*out_edx);
         xi_st8(self + (476), (uint8_t)(0u));
         eax = t5;

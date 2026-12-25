@@ -15,7 +15,7 @@ uint32_t YNCallBack_do_ctor_wrapper(uint32_t arg1, uint32_t arg2, uint32_t arg3,
     *out_edx = arg2;
     *out_ecx = arg1;
 
-    (YNCallBack_do_ctor(0u, XI_CAST(unsigned char *, arg1), arg2, arg3, arg4, in_esi, in_esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    *out_eax = (YNCallBack_do_ctor(0u, XI_CAST(unsigned char *, arg1), arg2, arg3, arg4, in_esi, in_esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
 
     /* Preserve the exact post-call eax/edx left by the callee. */
     *out_edx = (*out_edx);

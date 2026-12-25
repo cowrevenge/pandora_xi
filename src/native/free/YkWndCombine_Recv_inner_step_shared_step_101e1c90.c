@@ -11,6 +11,7 @@ void YkWndCombine_Recv_inner_step_shared_step(uint32_t pnx_entry, unsigned char 
     uint32_t pnx_callee_cf = 0u;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
     uint32_t pnx_callee_of = 0u;
     uint32_t pnx_callee_pf = 0u;
@@ -54,7 +55,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
 L_101e1cb7: ;
 E_101e1cb7:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    (YkWndCombine_Recv_inner_step_shared_step_inner_step((uint32_t)(uintptr_t)(self), arg1, eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (YkWndCombine_Recv_inner_step_shared_step_inner_step((uint32_t)(uintptr_t)(self), arg1, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
 L_101e1cbc: ;
 E_101e1cbc:
     *out_esi = in_esi;

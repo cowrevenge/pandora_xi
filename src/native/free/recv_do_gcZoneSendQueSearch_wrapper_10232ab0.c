@@ -41,7 +41,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             edx = t3;
             *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-            t4 = recv_do_gcZoneSendQueSearch(XI_CAST(unsigned char *, 1u), arg1, arg1, edx, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+            t4 = recv_do_gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 1u, arg1, edx, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
             t5 = (*out_edx);
             XI_GLOBAL(uint32_t, 0x10668edcu) = (uint32_t)(0u);
 ;

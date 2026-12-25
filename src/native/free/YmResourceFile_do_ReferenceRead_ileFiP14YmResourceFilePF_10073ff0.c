@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmResourceFile_do_ReferenceRead_ileFiP14YmResourceFilePF_10073ff0.h"
 #include "CMoTask_Constructor_10074740.h"
+#include "Mem_AllocFromArea_10028fd0.h"
 #include "ResourceLoadTask_Start_10072c30.h"
 #include "YmResourceFile_ReferenceRead_ileFiP14YmResourceFilePF_10073cd0.h"
 #include "YmResourceFile_SubTexture_10073e50.h"
@@ -90,7 +91,7 @@ L_10074019: ;
         xi_st32(pnx_sp0 + (-20), (uint32_t)(0x49u));
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x8u;
-        t8 = pnx_gcall_at(pnx_esp, 0x10028fd0u, 0x0u, 0u, 0u, 0u, 2u, 0x49u, 4u);
+        t8 = Mem_AllocFromArea(XI_CAST(unsigned char *, (*out_ecx)), 0x49u, 4u, 0u, 0u, esi, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t9 = (*out_edx);
         pnx_esp = pnx_sp0_src - 0xcu;
         t10 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t8), t9, (uint32_t *)(uintptr_t)(out_edx)), 0u);

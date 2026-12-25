@@ -128,7 +128,7 @@ E_100d6460:
         *out_eax = eax;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x8u;
-    t6 = (uint32_t)(uintptr_t)(CMoGeneratorClone_CreateInstance(0u, XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(self), 1u, in_ebp, in_ebx, edi, edx, esi, in_fswx, in_ebp, edi, esi, (pnx_esp - 0x10u), 1u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    t6 = (uint32_t)(uintptr_t)(CMoGeneratorClone_CreateInstance(0u, XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(self), 1u, in_ebp, in_ebx, edi, edx, esi, in_fswx, in_ebp, edi, esi, (pnx_esp - 0x10u), 1u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
         t7 = (*out_edx);
         xi_st32(XI_PTR(unsigned char *, t6) + (100), (uint32_t)(uintptr_t)(self));
         *out_edx = t7;

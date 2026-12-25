@@ -7,6 +7,7 @@
 
 void YkMyroom_YkMyroom_update_actor_visibility(uint32_t pnx_entry, struct YkMyroom *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x20u;
 uint32_t eax;
@@ -132,7 +133,7 @@ E_101d4d32:
                             ecx = esi;
 E_101d4d2b:
                         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
-                            t3 = (XiActor_XiActor_Show(ecx, eax, ebp, ebx, edi, esi, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                            t3 = (XiActor_XiActor_Show(ecx, ebp, ebx, edi, esi, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
                             eax = t3;
                         }
                     }

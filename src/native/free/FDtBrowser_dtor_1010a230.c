@@ -42,7 +42,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         t3 = (*out_ecx);
         t4 = (*out_edx);
         *out_edx = t4;
-        t5 = operator_delete(edi, eax);
+        t5 = operator_delete(edi, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx));
         t6 = (*out_edx);
         eax = t5;
         edx = t6;
@@ -54,6 +54,6 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t8 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0x8u;
     *out_edx = t8;
-    FDtFileParser_dtor((uint32_t)(uintptr_t)(self), t7, pnx_esp, (uint32_t *)(uintptr_t)(out_edx)); return;
+    FDtFileParser_dtor((uint32_t)(uintptr_t)(self), pnx_esp, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi); return;
     return;
 }

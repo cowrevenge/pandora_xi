@@ -28,10 +28,10 @@ uint32_t ecx;
     ecx = t2;
     edx = t3;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    send_0x053_lockstyle_b(XI_CAST(unsigned char *, 1u), 0u, 0u, edx, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    send_0x053_lockstyle_b(XI_CAST(unsigned char *, (*out_ecx)), 1u, 0u, edx, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     return;
 L_101a80ee: ;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    send_0x053_lockstyle_b(XI_CAST(unsigned char *, 0u), 0u, 0u, edx, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    send_0x053_lockstyle_b(XI_CAST(unsigned char *, (*out_ecx)), 0u, 0u, edx, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     return;
 }

@@ -2,10 +2,12 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_onexitinit_103134d8_103134d8.h"
 #include "fn_10312fd6_10312fd6.h"
+#include "free_amsg_exit_1031680c_1031680c.h"
 
-void free_onexitinit_103134d8(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+void free_onexitinit_103134d8(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
+    uint32_t pnx_callee_eax = 0u;
 uint32_t eax;
     uint32_t edx;
     uint32_t t1;
@@ -22,7 +24,7 @@ uint32_t eax;
     }
 E_103134d8:
 
-    t1 = fn_10312fd6(0x80u, (pnx_esp - 0x8u));
+    t1 = fn_10312fd6(0x80u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx));
     t2 = (*out_edx);
     eax = t1;
     edx = t2;
@@ -33,7 +35,7 @@ E_103134e2:
 E_103134ec:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
 
-    pnx_gcall_at(pnx_esp, 0x1031680cu, 0x0u, 0u, 0u, 0u, 1u, 0x18u);
+    free_amsg_exit_1031680c(0u, XI_CAST(unsigned char *, (*out_ecx)), 0x18u, in_ebp, in_ebx, in_edi, edx, in_esi, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     XI_TRAP(0x103134eeu, "no way on");
     return;
 L_103134f9: ;

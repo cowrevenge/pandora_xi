@@ -62,7 +62,7 @@ uint32_t cf;
     }
 E_10114750:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
-    t1 = xiGetTime(0u, XI_PTRP(unsigned char *, self), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx));
+    t1 = xiGetTime(0u, XI_PTRP(unsigned char *, self), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     ecx = 1u;
     edx = ((uint32_t)(uintptr_t)self->field_0x284);
     loc_8 = t1;

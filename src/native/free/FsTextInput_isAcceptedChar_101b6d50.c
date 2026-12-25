@@ -105,7 +105,7 @@ L_101b6de3: ;
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t10 = fn_1031471e(XI_CAST(unsigned char *, (uint16_t)arg1), (uint16_t)arg1, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
+    t10 = fn_1031471e(XI_CAST(unsigned char *, (*out_ecx)), (uint16_t)arg1, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
     t11 = (*out_ecx);
     t12 = (*out_edx);
     if (t10 != 0u)

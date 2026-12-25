@@ -29,7 +29,7 @@ uint32_t eax;
 L_102f51b7: ;
     if (eax != 0u) goto L_102f51ac;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = Allocator_Generic(0xb0u, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+    t1 = Allocator_Generic(0xb0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_edx);
     if (t1 == 0u)
     {
@@ -63,7 +63,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             edx = t6;
             edi = t5;
             pnx_esp = pnx_sp0_src - 0x8u;
-            (CD3DXText_scalar_deleting_dtor(esi, 1u, 0u, 0u, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            (CD3DXText_scalar_deleting_dtor(esi, 1u, 0u, 0u, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
             eax = edi;
         }
     }

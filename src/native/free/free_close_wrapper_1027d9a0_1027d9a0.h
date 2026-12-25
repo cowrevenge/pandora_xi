@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void free_close_wrapper_1027d9a0(uint32_t param, uint32_t eax, uint32_t entry_esi, uint32_t esi, uint32_t esi_after_call, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_esi);
+void free_close_wrapper_1027d9a0(uint32_t param, uint32_t eax, uint32_t entry_esi, uint32_t esi, uint32_t esi_after_call, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_esi);

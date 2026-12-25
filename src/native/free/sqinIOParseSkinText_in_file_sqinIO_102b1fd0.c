@@ -65,7 +65,7 @@ E_102b1ff1:
     *out_eax = arg1;
     *out_ecx = ecx;
     pnx_esp = pnx_sp0_src - 0x1cu;
-    t4 = fn_10313fa8(eax + edi, arg2, arg1, loc_20, ebp, (*out_ecx), edx, (pnx_esp - 0x14u));
+    t4 = fn_10313fa8(eax + edi, arg2, arg1, loc_20, ebp, (*out_ecx), edx, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx));
     t5 = (*out_ecx);
     ecx = t5;
     esi = eax;

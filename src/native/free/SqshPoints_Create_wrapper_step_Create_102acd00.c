@@ -3,6 +3,7 @@
 #include "SqshPoints_Create_wrapper_step_Create_102acd00.h"
 #include "SqBounds_ComputeBounds_1028da40.h"
 #include "SqVtx_Create_102a9540.h"
+#include "sqVtxCheckFieldSize_102a9910.h"
 
 void SqshPoints_Create_wrapper_step_Create(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -45,7 +46,7 @@ E_102acd15:
     *out_ecx = arg3;
     *out_edx = t3;
     pnx_esp = pnx_sp0_src - 0x8u;
-    pnx_gcall_at(pnx_esp, 0x102a9910u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(t3), 0u, (uint32_t)(uintptr_t)(arg3), 3u);
+    (sqVtxCheckFieldSize(XI_CAST(unsigned char *, (*out_ecx)), t3, 0u, arg3, 3u, 0u, 0u, 0u, edx, 0u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t4 = (*out_ecx);
     t5 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, arg1) + (52)) != 0u)

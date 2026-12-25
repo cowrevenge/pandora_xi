@@ -89,7 +89,7 @@ E_1026f011:
     xi_st32(pnx_sp0 + (-32), (uint32_t)(t3));
     *out_eax = t3;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t4 = (chnBlendBuild_forward_helper(XI_CAST(unsigned char *, t3), 0x1027e8f0u, (pnx_esp - 0x10u), t3), 0u);
+    t4 = (chnBlendBuild_forward_helper(XI_CAST(unsigned char *, (*out_ecx)), t3, (pnx_esp - 0x10u), t3), 0u);
     eax = t4;
 E_1026f023:
     edx = xi_ld32(pnx_sp0 + (-8));
@@ -145,7 +145,7 @@ E_1026f02e:
     xi_st32(pnx_sp0 + (-32), (uint32_t)(t5));
     *out_eax = t5;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t6 = (chnBlendBuild_forward_helper(XI_CAST(unsigned char *, t5), 0x1027e8f0u, (pnx_esp - 0x10u), t5), 0u);
+    t6 = (chnBlendBuild_forward_helper(XI_CAST(unsigned char *, (*out_ecx)), t5, (pnx_esp - 0x10u), t5), 0u);
     eax = t6;
 E_1026f040:
     edx = xi_ld32(pnx_sp0 + (-4));

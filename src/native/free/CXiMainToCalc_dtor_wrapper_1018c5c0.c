@@ -10,7 +10,7 @@ uint32_t CXiMainToCalc_dtor_wrapper(uint32_t param, uint32_t eax, uint32_t edx, 
     uint32_t pnx_callee_edx = 0u;
 /* 1018c5c5: push esi / 1018c5c6: call 0x1018c570
        The callee is cdecl and takes one argument. */
-    CXiMainToCalc_dtor(param, eax, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_edx);
+    *out_eax = CXiMainToCalc_dtor(param, eax, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_edx);
 
     /* 1018c5cb: mov ecx, 0x20
        1018c5d3: sub ecx, esi */

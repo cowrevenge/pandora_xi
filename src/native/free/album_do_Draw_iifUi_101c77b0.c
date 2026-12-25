@@ -108,7 +108,7 @@ E_101c77b0:
     xi_st32(pnx_sp0 + (-96), (uint32_t)(t1));
     *out_eax = t1;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x54u);
-    t2 = Allocator_Generic(t1, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+    t2 = Allocator_Generic(t1, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t3 = (*out_ecx);
     t4 = (*out_edx);
     eax = t2;
@@ -312,7 +312,7 @@ E_101c7955:
     t43 = xi_ld32(self + (12));
     xi_st32(pnx_sp0 + (-96), (uint32_t)(t43));
     pnx_esp = pnx_sp0_src - 0x5cu;
-    operator_delete(t43, (*out_eax));
+    operator_delete(t43, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
     t44 = (*out_edx);
     edx = t44;
 E_101c795e:

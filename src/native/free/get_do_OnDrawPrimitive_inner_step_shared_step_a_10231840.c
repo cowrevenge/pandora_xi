@@ -9,6 +9,7 @@
 #include "get_do_module_do_qsort_shared_step_100fdf20.h"
 #include "menu_button_draw_shape_101170f0.h"
 #include "menu_button_draw_text_shadow_101171b0.h"
+#include "menu_do_menu_button_draw_text_shadow_shared_step_100a37a0.h"
 
 void get_do_OnDrawPrimitive_inner_step_shared_step_a(unsigned char *self, uint32_t arg1, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
@@ -87,7 +88,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x30u);
     xi_st32(pnx_sp0 + (-32), (uint32_t)(t12));
     xi_st32(pnx_sp0 + (-36), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-16));
-    pnx_gcall_at(pnx_esp, 0x100a37a0u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))), (uint32_t)(uintptr_t)(t12));
+    menu_do_menu_button_draw_text_shadow_shared_step(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), t12, in_ebp, edx, in_esi, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t13 = (*out_edx);
     xi_st32(pnx_sp0 + (-32), (uint32_t)(arg3));
     xi_st32(pnx_sp0 + (-36), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
@@ -139,7 +140,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x30u);
     *out_ebx = arg3;
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x1cu;
-    t24 = fn_10312031(0u, XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-16))), 0x103869c8u, eax, in_ebp, edx, in_esi, in_esi, (pnx_esp - 0x18u), &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t24 = fn_10312031(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), 0x103869c8u, in_ebp, edx, in_esi, in_esi, (pnx_esp - 0x18u), &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     xi_st32(pnx_sp0 + (-32), (uint32_t)(arg3));
     xi_st32(pnx_sp0 + (-36), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
     xi_st32(pnx_sp0 + (-40), (uint32_t)(0u));

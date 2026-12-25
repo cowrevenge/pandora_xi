@@ -6,6 +6,7 @@
 
 uint32_t CD3DXRenderToEnvMap_scalar_deleting_dtor(unsigned char *self, uint32_t eax, uint32_t ecx, uint32_t esi, uint32_t pnx_sp0_src, uint32_t arg_0x4)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -46,7 +47,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
            The second call passes esi (the object pointer) as a stack argument
            and the caller pops it with "pop ecx".
         */
-        operator_delete((uint32_t)(uintptr_t)(self), 0u);
+        operator_delete((uint32_t)(uintptr_t)(self), (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx);
     }
 
     /* Return value is eax = esi = self. */

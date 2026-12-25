@@ -122,7 +122,7 @@ E_10251aa0:
     xi_st32(pnx_sp0 + (-1116), (uint32_t)(0xb00010u));
     xi_st32(self + (0), (uint32_t)(0xb00000u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x454u);
-    t1 = (uint32_t)(uintptr_t)(Mem_AllocObject((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), xi_ld32(pnx_sp0 + (-1116)), xi_ld32(pnx_sp0 + (-1112)), in_edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx)));
+    t1 = (uint32_t)(uintptr_t)(Mem_AllocObject((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), xi_ld32(pnx_sp0 + (-1116)), xi_ld32(pnx_sp0 + (-1112)), in_edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     eax = t1;
@@ -199,7 +199,7 @@ E_10251b12:
 ;
     *out_edx = t14;
     pnx_esp = pnx_sp0_src - 0x470u;
-    pnx_gcall_at(pnx_esp, 0x10275170u, 0x0u, 0u, 0u, 0u, 0u);
+    (sqMemInit(XI_CAST(unsigned char *, (*out_ecx)), eax, edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t15 = (*out_edx);
     edx = t15;
 E_10251b4c:
@@ -210,7 +210,7 @@ E_10251b4c:
     *out_ecx = (XI_GLOBAL(uint32_t, 0x10669404u));
     t16 = (XI_GLOBAL(uint32_t, 0x10669404u));
     pnx_esp = pnx_sp0_src - 0x470u;
-    (sqMemPoolRegister(XI_CAST(unsigned char *, 0u), t16, (XI_GLOBAL(uint32_t, 0x10669400u)), 0x10389934u, (XI_GLOBAL(uint32_t, 0x10669400u)), eax, in_ebp, edi, edx, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (sqMemPoolRegister(XI_CAST(unsigned char *, (*out_ecx)), 0u, t16, (XI_GLOBAL(uint32_t, 0x10669400u)), 0x10389934u, eax, in_ebp, edi, edx, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t17 = (*out_ecx);
     ecx = t17;
 E_10251b65:
@@ -224,7 +224,7 @@ E_10251b65:
     t18 = (XI_GLOBAL(uint32_t, 0x10669410u));
     t19 = (XI_GLOBAL(uint32_t, 0x1066940cu));
     pnx_esp = pnx_sp0_src - 0x480u;
-    t20 = (sqMemPoolRegister(XI_CAST(unsigned char *, 1u), t18, t19, 0x1038992cu, t19, eax, in_ebp, edi, edx, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t20 = (sqMemPoolRegister(XI_CAST(unsigned char *, (*out_ecx)), 1u, t18, t19, 0x1038992cu, eax, in_ebp, edi, edx, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t21 = (*out_ecx);
     t22 = (*out_edx);
     eax = t20;

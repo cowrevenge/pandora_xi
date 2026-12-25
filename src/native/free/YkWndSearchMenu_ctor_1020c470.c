@@ -4,14 +4,16 @@
 #include "NetCellFont_ClearWords_10126320.h"
 #include "get_font_by_index_101c8c30.h"
 
-void YkWndSearchMenu_ctor(uint32_t *param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void YkWndSearchMenu_ctor(uint32_t *param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+*out_esi = (*out_ecx);
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t piVar1;
-    (NetCellFont_ClearWords(XI_CAST(uint32_t *, (*out_ecx))), 0u);
+    *out_eax = (NetCellFont_ClearWords(XI_CAST(uint32_t *, (*out_ecx))), 0u);
       *(uint16_t *)((char *)(param_1) + 14u) = (uint16_t)(0xffff);
 ;
       *(uint32_t *)((char *)(param_1) + 8u) = (uint32_t)(0);

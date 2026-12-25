@@ -2,10 +2,11 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FFMsg_MsgOperation__PMsg_RereadSendMessage_100f5160.h"
 #include "FFMsg_MsgOperation_fileRead_100f40c0.h"
+#include "sqPlayOnlineGetDirectoryName_1030ff10.h"
+#include "sqPlayOnlineGetMessageFileNameBeforeSend_10310438.h"
 
-void FFMsg_MsgOperation__PMsg_RereadSendMessage(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_sf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void FFMsg_MsgOperation__PMsg_RereadSendMessage(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_sf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x8u;
@@ -36,13 +37,13 @@ E_100f5160:
 E_100f516e:
         *out_eax = arg1 + 0xc48u;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-        t1 = pnx_gcall_at(pnx_esp, 0x1030ff10u, 0x0u, 0u, 0u, 0u, 4u, 5u, (uint32_t)(uintptr_t)(arg1 + 0xc48u), 0x200u, 0u);
+        t1 = (sqPlayOnlineGetDirectoryName(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
         eax = t1;
 E_100f5183:
         t2 = xi_ld32(XI_PTR(unsigned char *, arg1) + (160));
         *out_edx = t2;
         pnx_esp = pnx_sp0_src - 0x18u;
-        pnx_gcall_at(pnx_esp, 0x10310438u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t2), (uint32_t)(uintptr_t)(arg1 + 0xe48u));
+        (sqPlayOnlineGetMessageFileNameBeforeSend(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
         t3 = (*out_edx);
         edx = t3;
 E_100f5196: ;
@@ -51,7 +52,7 @@ E_100f5199:
     *out_eax = arg1 + 8u;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t4 = FFMsg_MsgOperation_fileRead(0u, XI_CAST(unsigned char *, arg1), arg2, arg1 + 8u, edx, in_esi, in_sf, in_esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t4 = FFMsg_MsgOperation_fileRead(0u, XI_CAST(unsigned char *, arg1), arg2, arg1 + 8u, edx, in_esi, in_sf, in_esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t5 = (*out_edx);
     eax = t4;
     edx = t5;

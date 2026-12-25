@@ -84,7 +84,7 @@ double d37;
     uint32_t t9;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = Mem_AllocDefault(0x7cu, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
+    t1 = Mem_AllocDefault(0x7cu, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_edx);
     if (t1 == 0u)
     {
@@ -109,11 +109,11 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     }
     t7 = (uint8_t)xi_ld32(self + (0)) + (xi_ld32(self + (0)) >> 0x13u & 1u) + (xi_ld32(self + (0)) >> 0x14u & 1u);
     pnx_esp = pnx_sp0_src - 0x34u;
-    (YmSpline_AllocTable(esi + 4u, t7, 7u, 0u, 0u, eax, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (YmSpline_AllocTable(esi + 4u, t7, 7u, 0u, 0u, (pnx_esp - 0x14u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t8 = (uint8_t)xi_ld32(self + (0)) + (xi_ld32(self + (0)) >> 0x13u & 1u) + (xi_ld32(self + (0)) >> 0x14u & 1u);
-    (YmSpline_AllocTable(esi + 0x2cu, t8, 7u, 0u, 0u, eax, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (YmSpline_AllocTable(esi + 0x2cu, t8, 7u, 0u, 0u, (pnx_esp - 0x14u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t9 = (uint8_t)xi_ld32(self + (0)) + (xi_ld32(self + (0)) >> 0x13u & 1u) + (xi_ld32(self + (0)) >> 0x14u & 1u);
-    (YmSpline_AllocTable(esi + 0x54u, t9, 7u, 0u, 0u, eax, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (YmSpline_AllocTable(esi + 0x54u, t9, 7u, 0u, 0u, (pnx_esp - 0x14u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t10 = xi_ld32(XI_PTR(unsigned char *, esi) + (60)) + 4u;
     t11 = xi_ld32(XI_PTR(unsigned char *, esi) + (64)) + 4u;
     t12 = xi_ld32(XI_PTR(unsigned char *, esi) + (96)) + 4u;

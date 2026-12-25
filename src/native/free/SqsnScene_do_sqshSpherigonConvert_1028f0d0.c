@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqsnScene_do_sqshSpherigonConvert_1028f0d0.h"
 #include "sqsdAniso_BakeOntoShape_10299630.h"
+#include "sqshSpherigonConvert_10290fe0.h"
 
 void SqsnScene_do_sqshSpherigonConvert(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -58,7 +59,7 @@ E_1028f114:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t4 = pnx_gcall_at(pnx_esp, 0x10290fe0u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(eax));
+    t4 = sqshSpherigonConvert(XI_CAST(unsigned char *, (*out_ecx)), ecx, eax, 0u, 0u, edx, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t5 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(t4));
     xi_st32(XI_PTR(unsigned char *, esi) + (16), (uint32_t)(0u));

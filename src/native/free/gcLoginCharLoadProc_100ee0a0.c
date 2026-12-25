@@ -96,7 +96,7 @@ E_100ee0d5:
 E_100ee0db:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t10 = pnx_gcall_at(pnx_esp, 0x1030ffcbu, 0x0u, 0u, 0u, 0u, 0u);
+    t10 = (pol_viewer_api_slot_2bc(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     eax = t10;
 E_100ee0e3:
     xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (79528), (uint32_t)(eax));
@@ -118,7 +118,7 @@ E_100ee105:
     t2 = xi_ld32(XI_PTR(unsigned char *, ecx) + (79528));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t3 = (sqPlayOnlineLoadCharacterListCheck(XI_CAST(unsigned char *, t2), edx), 0u);
+    t3 = (sqPlayOnlineLoadCharacterListCheck(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     eax = t3;
 E_100ee111:
     if (eax == 0u) goto L_100ee101;

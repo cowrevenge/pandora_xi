@@ -4,6 +4,7 @@
 #include "KO_MapLocation_fn_1000cd00_1000cd00.h"
 #include "font_char_advance_1011d840.h"
 #include "free_ftol_10311c6c_10311c6c.h"
+#include "menu_cnqframe_fn_1011ce80_1011ce80.h"
 
 uint32_t Font_DrawString(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, float arg_0x8, float arg_0xc, float arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -162,7 +163,7 @@ E_10038782:
             xi_st32(pnx_sp0 + (-160), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-136))));
             *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-136));
             pnx_esp = pnx_sp0_src - 0x94u;
-            t10 = pnx_gcall_at(pnx_esp, 0x1011ce80u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-136))), (uint32_t)(uintptr_t)(loc_9c), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-152))));
+            t10 = menu_cnqframe_fn_1011ce80(XI_CAST(struct menu_cnqframe *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-136)), eax, edx, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
             eax = t10;
 E_1003878c:
             if ((int32_t)((uint32_t)(int16_t)eax & 0x8000003fu) >= 0)

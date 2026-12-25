@@ -6,6 +6,7 @@
 #include "ErrorReport_NoOpVarargsB_10017d30.h"
 #include "ResourceIter_FindNext_100745c0.h"
 #include "Resource_FindInChainByKind_10072540.h"
+#include "SqsSePlay_10072290.h"
 #include "Time_Normalize_1018bc40.h"
 #include "XiDateTime_ctor_v_1018bbb0.h"
 #include "XiSkeletonActor_fn_100742b0_100742b0.h"
@@ -379,7 +380,7 @@ L_1018a99d: ;
     xi_st32(pnx_sp0 + (-96), (uint32_t)(1u));
     xi_st32(pnx_sp0 + (-100), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(8))));
     pnx_esp = pnx_sp0_src - 0x68u;
-    t52 = pnx_gcall_at(pnx_esp, 0x10072290u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(8))), 1u, 0x74616577u);
+    t52 = SqsSePlay(XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(8)), 1u, 0x74616577u, ebp, 0u, edi, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
     if (xi_ld32(XI_PTR(unsigned char *, t52) + (0)) == 0u) goto L_1018aa09;
     eax = xi_ld32(XI_PTR(unsigned char *, t52) + (0));
     if (xi_ld32(XI_PTR(unsigned char *, eax) + (0)) == 0u) goto L_1018aa09;

@@ -276,7 +276,7 @@ E_1021ca03:
             *out_ecx = ecx * 0x51u;
             *out_edx = t12;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
-            (fn_103156f3(0u, XI_CAST(unsigned char *, t12), t11, 8u, 0x1021d220u, in_ebx, edi, esi, in_ebx, edi, esi, (pnx_esp - 0x14u), t12, t11, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            (fn_103156f3(0u, XI_CAST(unsigned char *, (*out_ecx)), t12, t11, 8u, 0x1021d220u, edi, esi, in_ebx, edi, esi, (pnx_esp - 0x14u), t12, t11, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
             t13 = (*out_ecx);
             t14 = (*out_edx);
             ecx = t13;

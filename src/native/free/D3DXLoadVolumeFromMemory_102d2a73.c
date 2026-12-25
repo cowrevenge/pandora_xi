@@ -113,7 +113,7 @@ L_102d2ada: ;
     xi_st32(pnx_sp0 + (-192), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-172))));
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0xb0u;
-    t7 = CD3DXBlt_Blt(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-20))), (uint32_t)(pnx_sp0_src + (uint32_t)(-172)), (uint32_t)(pnx_sp0_src + (uint32_t)(-96)), t6, 0u, 0u, in_df, edi, edx, esi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t7 = CD3DXBlt_Blt(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-20))), (uint32_t)(pnx_sp0_src + (uint32_t)(-172)), (uint32_t)(pnx_sp0_src + (uint32_t)(-96)), t6, 0u, 0u, in_df, 0u, edi, edx, esi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
     t8 = (*out_edx);
     if ((int32_t)t7 < 0)
     {

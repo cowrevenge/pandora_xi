@@ -5,6 +5,7 @@
 
 void CIwLicenceMenu_OnDrawPrimitive_shared_step(uint32_t arg1, uint32_t arg2, uint32_t pnx_sp0_src)
 {
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -21,7 +22,7 @@ uint32_t t1;
         xi_st16(pnx_sp0 + (-2), (uint16_t)((uint16_t)((t1 >> 0x10u) + 0xffe4u)));
         xi_st32(pnx_sp0 + (-20), (uint32_t)(arg1));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x18u);
-        (CIwHnListNew_OnDrawPrimitive_shared_step(arg1, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x10u), &pnx_callee_edi, &pnx_callee_edx), 0u);
+        (CIwHnListNew_OnDrawPrimitive_shared_step(arg1, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x10u), &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx), 0u);
     }
     return;
 }

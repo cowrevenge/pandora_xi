@@ -57,7 +57,7 @@ L_1010f28a: ;
     *out_eax = t3;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x14u;
-    t4 = (GNString_set__rec_const_wrapper((uint32_t)(pnx_sp0_src + (uint32_t)(-8)), t3, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t4 = (GNString_set__rec_const_wrapper((uint32_t)(pnx_sp0_src + (uint32_t)(-8)), t3, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t5 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, t4) + (4)) == 0u)
     {

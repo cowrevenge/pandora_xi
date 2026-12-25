@@ -3,7 +3,7 @@
 #include "YkWndTrack_YkWndTrack_free_lists_101fb330.h"
 #include "operator_delete_10311bf0.h"
 
-void YkWndTrack_YkWndTrack_free_lists(struct YkWndTrack *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+void YkWndTrack_YkWndTrack_free_lists(struct YkWndTrack *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -23,7 +23,7 @@ uint32_t eax;
     {
         eax = (self->field_0x54);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        operator_delete(eax, in_eax);
+        *out_eax = operator_delete(eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
         t1 = (*out_ecx);
         t2 = (*out_edx);
         self->field_0x54 = (uint32_t)(0u);
@@ -35,7 +35,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     {
         eax = (self->field_0x58);
         pnx_esp = pnx_sp0_src - 0x8u;
-        operator_delete(eax, in_eax);
+        *out_eax = operator_delete(eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
         t3 = (*out_ecx);
         t4 = (*out_edx);
         self->field_0x58 = (uint32_t)(0u);
@@ -47,7 +47,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     {
         eax = (self->field_0x5c);
         pnx_esp = pnx_sp0_src - 0x8u;
-        operator_delete(eax, in_eax);
+        *out_eax = operator_delete(eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
         self->field_0x5c = (uint32_t)(0u);
 ;
     }

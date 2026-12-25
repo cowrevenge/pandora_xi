@@ -316,7 +316,7 @@ E_10067765:
     *out_ebx = ebx;
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t1 = fn_10313cef(XI_CAST(unsigned char *, ecx), 0x10353ff8u, (*out_eax), ebx, edi, edx, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t1 = fn_10313cef(XI_CAST(unsigned char *, ecx), 0x10353ff8u, ebx, edi, edx, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_ecx);
     eax = t1;
     ecx = t2;

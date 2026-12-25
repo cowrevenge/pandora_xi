@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmResource_fn_100abd70_100abd70.h"
 
-uint32_t YmResource_fn_100abd70(struct YmResource *self, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t YmResource_fn_100abd70(struct YmResource *self, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
 uint32_t ecx = (uint32_t)(uintptr_t)(self) + 0xFFFFFF3Cu;
     uint32_t eax;
@@ -13,14 +13,14 @@ uint32_t ecx = (uint32_t)(uintptr_t)(self) + 0xFFFFFF3Cu;
         uint32_t vtable = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
         uint32_t target = xi_ld32(XI_PTR(unsigned char *, vtable) + (24));
 
-        pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 1u);
+        *out_eax = pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 1u);
 
-        eax = in_eax;
+        eax = (*out_eax);
         edx = (*out_edx);
     }
     else
     {
-        eax = in_eax;
+        eax = (*out_eax);
         edx = (*out_edx);
         *out_ecx = ecx;
     }

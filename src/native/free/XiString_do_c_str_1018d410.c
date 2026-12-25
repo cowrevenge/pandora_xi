@@ -41,7 +41,7 @@ uint32_t r1;
      * Those two stack arguments are eax from the first call and the -1
      * left on the stack by the first call.
      */
-    XiString_Assign_n(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), r1, 0xFFFFFFFFu, in_af, in_cf, in_df, (*out_eax), in_ebp, in_ebx, in_edi, in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_edi, in_esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    *out_eax = (uint32_t)(uintptr_t)(XiString_Assign_n(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), r1, 0xFFFFFFFFu, in_af, in_cf, in_df, (*out_eax), in_ebp, in_ebx, in_edi, in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_edi, in_esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
 
     /*
      * 1018d426: pop esi

@@ -122,7 +122,7 @@ E_1007d6f7:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t7 = gcConfSet2(2u, 1u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax));
+    t7 = gcConfSet2(2u, 1u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
     t8 = (*out_edx);
     eax = t7;
     edx = t8;
@@ -155,7 +155,7 @@ E_1007d720:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t9 = gcConfSet2(2u, eax, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax));
+    t9 = gcConfSet2(2u, eax, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
     t10 = (*out_edx);
     eax = t9;
     edx = t10;

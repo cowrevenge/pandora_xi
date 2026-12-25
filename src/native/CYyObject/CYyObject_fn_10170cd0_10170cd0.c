@@ -270,7 +270,7 @@ E_10170de6:
         t19 = xi_ld32(XI_PTR(unsigned char *, ebp) + (4));
         *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
-        (YmFreeMem_prefixed(XI_CAST(unsigned char *, t19), edx, (pnx_esp - 0x8u), t19), 0u);
+        (YmFreeMem_prefixed(XI_CAST(unsigned char *, (*out_ecx)), t19, (pnx_esp - 0x8u), t19), 0u);
         t20 = (*out_edx);
         xi_st32(XI_PTR(unsigned char *, ebp) + (4), (uint32_t)(0u));
         edx = t20;
@@ -297,7 +297,7 @@ E_10170e17:
         *out_ecx = ecx;
         *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
-        t21 = (YmFreeMem_prefixed(XI_CAST(unsigned char *, eax), edx, (pnx_esp - 0x8u), eax), 0u);
+        t21 = (YmFreeMem_prefixed(XI_CAST(unsigned char *, (*out_ecx)), eax, (pnx_esp - 0x8u), eax), 0u);
         t22 = (*out_ecx);
         t23 = (*out_edx);
         xi_st32(XI_PTR(unsigned char *, edi) + (96), (uint32_t)(0u));
@@ -309,7 +309,7 @@ E_10170e27:
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x28u;
-    (YmFreeMem_prefixed(XI_CAST(unsigned char *, edi), edx, (pnx_esp - 0x8u), edi), 0u);
+    (YmFreeMem_prefixed(XI_CAST(unsigned char *, (*out_ecx)), edi, (pnx_esp - 0x8u), edi), 0u);
     t24 = (*out_ecx);
     t25 = (*out_edx);
     if (arg1 != 0u) goto L_10170e4d;

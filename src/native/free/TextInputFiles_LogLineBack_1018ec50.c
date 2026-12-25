@@ -68,7 +68,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         {
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0xcu;
-            (FsBufferedLog_pager_unload(ecx, esi + 2u, ebx, 0u, esi, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            (FsBufferedLog_pager_unload(ecx, esi + 2u, ebx, 0u, esi, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t6 = (*out_edx);
             edx = t6;
         }

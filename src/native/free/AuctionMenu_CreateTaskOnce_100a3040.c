@@ -4,6 +4,7 @@
 #include "AuctionMenu_GetSceneStateCode_100a30e0.h"
 #include "AuctionMenu_InitRecord_100a2fd0.h"
 #include "AuctionMenu_do_Constructor_100a2790.h"
+#include "Mem_AllocFromArea_10028fd0.h"
 #include "YmTask_fn_100748f0_100748f0.h"
 #include "YmTask_fn_100a28e0_100a28e0.h"
 
@@ -60,7 +61,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     t6 = (*out_edx);
     *out_edx = t6;
     pnx_esp = pnx_sp0_src - 0x24u;
-    t7 = pnx_gcall_at(pnx_esp, 0x10028fd0u, 0x0u, 0u, 0u, 0u, 2u, 0xf0u, 4u);
+    t7 = Mem_AllocFromArea(XI_CAST(unsigned char *, (*out_ecx)), 0xf0u, 4u, 0u, 0u, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t8 = (*out_edx);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     t9 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t7), t8, (uint32_t *)(uintptr_t)(out_edx)), 0u);

@@ -2,12 +2,15 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndMapMain_do_world_to_map_pos_101f9950.h"
 #include "YkWndMapMain_do_world_to_map_pos_inner_step_101f99a0.h"
+#include "YkWndMapMain_world_to_map_pos_101f7570.h"
 
-void YkWndMapMain_do_world_to_map_pos(unsigned char *self, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t arg_0x14, uint32_t arg_0x18)
+void YkWndMapMain_do_world_to_map_pos(unsigned char *self, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t arg_0x14, uint32_t arg_0x18, uint32_t *out_ecx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
 /*
      * Entry stack layout ((uint32_t)(pnx_sp0_src + (uint32_t)(0)) is the caller's esp):
      *   [(uint32_t)(pnx_sp0_src + (uint32_t)(0))]       address
@@ -39,7 +42,7 @@ void YkWndMapMain_do_world_to_map_pos(unsigned char *self, uint32_t pnx_sp0_src,
     const uint32_t arg1_before = arg_0x8;
     const uint32_t self_field = xi_ld32(self + (252));
 
-    pnx_gcall_at(pnx_esp, 0x101f7570u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self_field)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(a1_addr)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(a2_addr)), (uint32_t)(uintptr_t)(arg1_before), (uint32_t)(uintptr_t)(arg2_before));
+    (YkWndMapMain_world_to_map_pos(XI_CAST(unsigned char *, (*out_ecx)), self_field, (uint32_t)(uintptr_t)(a1_addr), (uint32_t)(uintptr_t)(a2_addr), arg1_before, arg2_before, arg1_before, arg2_before, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx), 0u);
 
     /*
      * After FUN_101f7570 returns, the original reloads the six stack arguments

@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t free_CxxSetUnhandledExceptionFilter_10320a2a(uint32_t eax, uint32_t *out_edx);
+uint32_t free_CxxSetUnhandledExceptionFilter_10320a2a(uint32_t eax, uint32_t *out_eax, uint32_t *out_edx);

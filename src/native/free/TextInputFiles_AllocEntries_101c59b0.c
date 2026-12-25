@@ -30,7 +30,7 @@ E_101c59c5:
         *out_eax = arg1 << 4u;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
 
-        t1 = Allocator_Generic(arg1 << 4u, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+        t1 = Allocator_Generic(arg1 << 4u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         eax = t1;
 E_101c59ce:
         xi_st32(self + (0), (uint32_t)(eax));

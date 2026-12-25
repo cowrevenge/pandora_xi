@@ -69,7 +69,7 @@ E_1022701b:
     *out_ecx = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t4 = MenuPanels_FindEntryByCallback64_step_GetCell(XI_CAST(unsigned char *, loc_10), loc_10, esi, (pnx_esp - 0x8u));
+    t4 = MenuPanels_FindEntryByCallback64_step_GetCell(XI_CAST(unsigned char *, (*out_ecx)), loc_10, esi, (pnx_esp - 0x8u));
     t5 = (*out_ecx);
     t6 = (*out_edx);
     eax = t4;
@@ -88,7 +88,7 @@ E_10227029:
     *out_ecx = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t9 = MenuPanels_do_GetCell(XI_CAST(unsigned char *, loc_14), loc_14, esi, (pnx_esp - 0x8u));
+    t9 = MenuPanels_do_GetCell(XI_CAST(unsigned char *, (*out_ecx)), loc_14, esi, (pnx_esp - 0x8u));
     t10 = (*out_ecx);
     t11 = (*out_edx);
     eax = t9;

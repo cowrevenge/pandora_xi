@@ -221,7 +221,7 @@ E_10004fce:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t22 = (fn_103128b2(esi, (pnx_esp - 0x8u)), 0u);
+    t22 = (fn_103128b2(esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
     t23 = (*out_edx);
     if ((int32_t)t22 < 512)
     {

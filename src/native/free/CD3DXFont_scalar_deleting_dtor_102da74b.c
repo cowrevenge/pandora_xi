@@ -18,7 +18,7 @@ uint32_t CD3DXFont_scalar_deleting_dtor(unsigned char *self, uint32_t in_eax, ui
 
     if ((arg_0x4 & 1u) != 0u)
     {
-        operator_delete((uint32_t)(uintptr_t)(self), 0u);
+        operator_delete((uint32_t)(uintptr_t)(self), (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx);
         *out_ecx = (uint32_t)(uintptr_t)(self);
     }
 

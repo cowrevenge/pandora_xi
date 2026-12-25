@@ -3,10 +3,17 @@
 #include "SqshTriStrip_in_file_sqshTriStrip_102ac4b0.h"
 #include "SqshTriStrip_in_file_sqshTriStrip_inner_step_102b44d0.h"
 #include "sqMemFree_10276110.h"
+#include "sqshStripBuildFromMeshes_102b4500.h"
 
-void SqshTriStrip_in_file_sqshTriStrip(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void SqshTriStrip_in_file_sqshTriStrip(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x2cu;
 uint32_t eax;
@@ -39,7 +46,7 @@ uint32_t eax;
         xi_st32(pnx_sp0 + (-24), (uint32_t)(t3));
         *out_eax = cow_qhi(q2) >> 0x1fu;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x30u);
-        t4 = pnx_gcall_at(pnx_esp, 0x102b4500u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(t3), (uint32_t)(uintptr_t)(eax + 8u), (uint32_t)(uintptr_t)(t1), 0u);
+        t4 = (sqshStripBuildFromMeshes(0u, XI_CAST(unsigned char *, (*out_ecx)), t3, eax + 8u, t1, 0u, in_df, in_ebp, in_ebx, in_edi, edx, in_esi, in_zf, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x14u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-4))));
         xi_st32(pnx_sp0 + (-32), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
         *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-4));

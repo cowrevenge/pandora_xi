@@ -4,6 +4,8 @@
 #include "Create_Elvaan_Female_Names_10234d00.h"
 #include "Create_Elvaan_Male_Names_10234fc0.h"
 #include "Create_Galka_Names_10235310.h"
+#include "Create_Tarutaru_Female_Names_10235e00.h"
+#include "Create_Tarutaru_Male_Names_10236390.h"
 #include "NameGen_make_mithra_name_102354d0.h"
 #include "NameGen_pick_random_from_file_10235460.h"
 #include "fn_10312090_10312090.h"
@@ -111,7 +113,7 @@ E_102386c5:
 L_102386d7: ;
 E_102386d7:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    (Create_Elvaan_Male_Names(0u, XI_CAST(unsigned char *, ecx), arg4, af, cf, in_df, (*out_eax), in_ebx, edi, 0u, esi, of, pf, sf, zf, edi, esi, (pnx_esp - 0x8u), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    *out_eax = (Create_Elvaan_Male_Names(0u, XI_CAST(unsigned char *, ecx), arg4, af, cf, in_df, in_ebx, edi, 0u, esi, of, pf, sf, zf, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t14 = (*out_ecx);
     ecx = t14;
 L_102386dd: ;
@@ -141,7 +143,7 @@ E_10238825:
 L_102386fd: ;
 E_102386fd:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    (Create_Elvaan_Female_Names(0u, XI_CAST(unsigned char *, ecx), arg4, af, cf, in_df, (*out_eax), in_ebx, edi, 0u, esi, of, pf, sf, zf, edi, esi, (pnx_esp - 0x8u), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    *out_eax = (Create_Elvaan_Female_Names(0u, XI_CAST(unsigned char *, ecx), arg4, af, cf, in_df, in_ebx, edi, 0u, esi, of, pf, sf, zf, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t13 = (*out_ecx);
     ecx = t13;
     goto L_102386dd;
@@ -149,7 +151,7 @@ L_10238705: ;
 E_10238705:
     *out_ecx = ecx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    pnx_gcall_at(pnx_esp, 0x10236390u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg4));
+    *out_eax = (Create_Tarutaru_Male_Names(0u, XI_CAST(unsigned char *, (*out_ecx)), arg4, af, cf, in_df, in_ebp, in_ebx, edi, edx, esi, of, pf, sf, zf, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t12 = (*out_ecx);
     ecx = t12;
     goto L_102386dd;
@@ -157,7 +159,7 @@ L_1023870d: ;
 E_1023870d:
     *out_ecx = ecx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    pnx_gcall_at(pnx_esp, 0x10235e00u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg4));
+    *out_eax = (Create_Tarutaru_Female_Names(0u, XI_CAST(unsigned char *, (*out_ecx)), arg4, af, cf, in_df, in_ebx, edi, edx, esi, of, pf, sf, zf, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t11 = (*out_ecx);
     ecx = t11;
     goto L_102386dd;
@@ -173,7 +175,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
     *out_ecx = t7;
     *out_edx = t8;
     pnx_esp = pnx_sp0_src - 0x20u;
-    (NameGen_make_mithra_name(arg4, 0u, edi, edx, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = (NameGen_make_mithra_name(arg4, in_df, 0u, edi, edx, esi, of, pf, sf, zf, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t9 = (*out_ecx);
     t10 = (*out_edx);
     eax = arg4;

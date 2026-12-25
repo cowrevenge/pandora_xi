@@ -147,7 +147,7 @@ E_10083b54:
     xi_st32(pnx_sp0 + (-124), (uint32_t)(eax));
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x78u);
-    Matrix_Copy(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-64))), eax, (uint32_t *)(uintptr_t)(out_edx));
+    *out_eax = Matrix_Copy(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-64))), eax, (uint32_t *)(uintptr_t)(out_edx));
     t6 = (*out_edx);
     edx = t6;
 E_10083b5e:
@@ -412,7 +412,7 @@ E_10083ce7:
     }
 E_10083ce8:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x78u);
-    (MathVector_Nop(), 0u);
+    *out_eax = (MathVector_Nop(), 0u);
 E_10083cf1:
     *out_ebx = ebx;
     *out_esi = xi_ld32(pnx_sp0 + (-116));

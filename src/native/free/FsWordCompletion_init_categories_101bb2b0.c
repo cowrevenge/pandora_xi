@@ -142,7 +142,7 @@ E_101bb325:
         xi_st32(pnx_sp0 + (-92), (uint32_t)(0xcu));
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0x50u;
-        t11 = Allocator_Generic(0xcu, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+        t11 = Allocator_Generic(0xcu, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t12 = (*out_edx);
         if (t11 == 0u)
         {

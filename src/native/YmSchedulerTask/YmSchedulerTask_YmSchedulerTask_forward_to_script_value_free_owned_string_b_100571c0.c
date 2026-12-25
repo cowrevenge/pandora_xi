@@ -14,7 +14,7 @@ uint32_t ecx;
     XI_GLOBAL(uint8_t, 0x1047bcb8u) = (uint8_t)((uint8_t)(ecx | 8u));
 ;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    script_value_free_owned_string(0x1047bf04u, (in_eax & 0xffffff00u) | 8u, &pnx_callee_edx); return;
+    script_value_free_owned_string(0x1047bf04u, (in_eax & 0xffffff00u) | 8u, pnx_esp, &pnx_callee_edx); return;
 L_100571de: ;
     return;
 }

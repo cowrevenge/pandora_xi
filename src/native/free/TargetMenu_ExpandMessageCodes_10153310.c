@@ -412,7 +412,7 @@ E_10153364:
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x134u;
 
-    t6 = sjis_pair_is_legal(ebp + esi, (pnx_esp - 0x8u), ebp + esi, (uint32_t *)(uintptr_t)(out_edx));
+    t6 = sjis_pair_is_legal(ebp + esi, ebp + esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     t7 = (*out_ecx);
     t8 = (*out_edx);
     eax = t6;
@@ -1347,7 +1347,7 @@ E_10153883:
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x134u;
 
-    t78 = (XiString_dtor((uint32_t)(pnx_sp0_src + (uint32_t)(-204)), eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t78 = (XiString_dtor((uint32_t)(pnx_sp0_src + (uint32_t)(-204)), eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t79 = (*out_edx);
     eax = t78;
     edx = t79;
@@ -1513,7 +1513,7 @@ E_10153944:
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x134u;
 
-    t59 = (XiString_dtor((uint32_t)(pnx_sp0_src + (uint32_t)(-272)), eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t59 = (XiString_dtor((uint32_t)(pnx_sp0_src + (uint32_t)(-272)), eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t60 = (*out_edx);
     eax = t59;
     edx = t60;

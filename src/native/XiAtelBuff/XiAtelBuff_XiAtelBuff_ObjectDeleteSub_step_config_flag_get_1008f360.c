@@ -110,7 +110,7 @@ E_1008f385:
                 eax = ((self->field_0x134) >> 0x15u & 0xfu) - 2u;
 E_1008f39a:
                 pnx_esp = pnx_sp0_src - 0x28u;
-                XiAtelBuff_fn_1009aec0(XI_PTRP(struct XiAtelBuff *, self), pnx_st, pnx_top, 0u);
+                *out_eax = XiAtelBuff_fn_1009aec0(XI_PTRP(struct XiAtelBuff *, self), pnx_st, pnx_top, 0u);
                 d3 = xi_fpop(pnx_st, pnx_top);
                 t4 = xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (0));
                 t5 = xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (8));

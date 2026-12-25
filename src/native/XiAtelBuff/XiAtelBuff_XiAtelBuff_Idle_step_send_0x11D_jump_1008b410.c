@@ -3,8 +3,9 @@
 #include "XiAtelBuff_XiAtelBuff_Idle_step_send_0x11D_jump_1008b410.h"
 #include "send_0x11D_jump_100a2720.h"
 
-uint32_t XiAtelBuff_XiAtelBuff_Idle_step_send_0x11D_jump(struct XiAtelBuff *self, uint32_t pnx_sp0_src)
+uint32_t XiAtelBuff_XiAtelBuff_Idle_step_send_0x11D_jump(struct XiAtelBuff *self, uint32_t pnx_sp0_src, uint32_t *out_ecx)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -35,7 +36,7 @@ uint32_t eax;
             else
             {
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-                t3 = pnx_gcall_at(pnx_esp, 0x100a2720u, 0x0u, 0u, 0u, 0u, 0u);
+                t3 = send_0x11D_jump(XI_CAST(unsigned char *, (*out_ecx)), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx);
                 eax = t3;
             }
         }

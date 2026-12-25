@@ -130,7 +130,7 @@ L_10048060: ;
         *out_eax = eax;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x24u;
-        t14 = (YmElem_free_block(XI_CAST(unsigned char *, eax), edx, (pnx_esp - 0x8u), eax), 0u);
+        t14 = (YmElem_free_block(XI_CAST(unsigned char *, (*out_ecx)), eax, (pnx_esp - 0x8u), eax), 0u);
         t15 = (*out_edx);
         xi_st32(self + (164), (uint32_t)(0u));
         eax = t14;

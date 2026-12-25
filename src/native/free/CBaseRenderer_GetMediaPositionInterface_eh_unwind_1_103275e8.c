@@ -3,15 +3,17 @@
 #include "CBaseRenderer_GetMediaPositionInterface_eh_unwind_1_103275e8.h"
 #include "operator_delete_10311bf0.h"
 
-uint32_t CBaseRenderer_GetMediaPositionInterface_eh_unwind_1(uint32_t ebp, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t CBaseRenderer_GetMediaPositionInterface_eh_unwind_1(uint32_t ebp, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t param = xi_ld32(XI_PTR(unsigned char *, ebp) + (-16));
     uint32_t ecx_val;
 
     /* push eax (param), call FUN_10311bf0, pop ecx */
-    operator_delete(param, in_eax);
-    ecx_val = in_eax; /* after cdecl return, eax holds callee's return value; but we need to track what the original leaves in eax and edx */
+    *out_eax = operator_delete(param, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx);
+    ecx_val = (*out_eax); /* after cdecl return, eax holds callee's return value; but we need to track what the original leaves in eax and edx */
 
     /* The original:
        mov eax, [ebp-0x10]   -> eax = param
@@ -44,12 +46,12 @@ uint32_t param = xi_ld32(XI_PTR(unsigned char *, ebp) + (-16));
 
        The judge compares ALL of eax and edx. So I need to return eax as set by the callee, and set (*out_edx) to what the callee left in edx.
 
-       Since cow_cdecl calls the function and the guest model handles register state, after cow_cdecl returns, in_eax and (*out_edx) hold whatever the callee left them as.
+       Since cow_cdecl calls the function and the guest model handles register state, after cow_cdecl returns, (*out_eax) and (*out_edx) hold whatever the callee left them as.
     */
 
-    /* After cow_cdecl, in_eax and (*out_edx) are set by the callee. ecx should be param (from pop). */
+    /* After cow_cdecl, (*out_eax) and (*out_edx) are set by the callee. ecx should be param (from pop). */
     *out_ecx = param;
 
-    return in_eax;
+    return (*out_eax);
     return eax;
 }

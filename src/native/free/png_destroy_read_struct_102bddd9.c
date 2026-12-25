@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "png_destroy_read_struct_102bddd9.h"
 #include "png_destroy_struct_2_102c43c9.h"
+#include "png_free_data_102c379b.h"
 #include "png_read_destroy_102bde94.h"
 
 void png_destroy_read_struct(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edi, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
@@ -86,11 +87,11 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         *out_ecx = ecx;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x18u;
-        t6 = pnx_gcall_at(pnx_esp, 0x102c379bu, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(loc_8), 0x4000u, 0xffffffffu);
+        t6 = (png_free_data(0u, XI_CAST(unsigned char *, (*out_ecx)), esi, loc_8, 0x4000u, 0xffffffffu, ebx, in_edi, edx, esi, in_edi, esi, (pnx_esp - 0x14u), loc_8, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         t7 = (*out_ecx);
         t8 = (*out_edx);
         pnx_esp = pnx_sp0_src - 0x1cu;
-        (png_destroy_struct_2(XI_CAST(unsigned char *, t7), loc_8, ebx, loc_10, (*out_eax), 0u, t8, (pnx_esp - 0x10u)), 0u);
+        *out_eax = (png_destroy_struct_2(XI_CAST(unsigned char *, t7), loc_8, ebx, loc_10, (*out_eax), 0u, t8, (pnx_esp - 0x10u)), 0u);
         t9 = (*out_ecx);
         t10 = (*out_edx);
         xi_st32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)(0u));
@@ -104,11 +105,11 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         *out_ecx = ecx;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x2cu;
-        t11 = pnx_gcall_at(pnx_esp, 0x102c379bu, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(loc_c), 0x4000u, 0xffffffffu);
+        t11 = (png_free_data(0u, XI_CAST(unsigned char *, (*out_ecx)), esi, loc_c, 0x4000u, 0xffffffffu, ebx, in_edi, edx, esi, in_edi, esi, (pnx_esp - 0x14u), loc_c, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         t12 = (*out_ecx);
         t13 = (*out_edx);
         pnx_esp = pnx_sp0_src - 0x1cu;
-        (png_destroy_struct_2(XI_CAST(unsigned char *, t12), loc_c, ebx, loc_10, (*out_eax), 0u, t13, (pnx_esp - 0x10u)), 0u);
+        *out_eax = (png_destroy_struct_2(XI_CAST(unsigned char *, t12), loc_c, ebx, loc_10, (*out_eax), 0u, t13, (pnx_esp - 0x10u)), 0u);
         t14 = (*out_ecx);
         t15 = (*out_edx);
         xi_st32(XI_PTR(unsigned char *, arg3) + (0), (uint32_t)(0u));
@@ -117,7 +118,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         edx = t15;
     }
     pnx_esp = pnx_sp0_src - 0x2cu;
-    (png_destroy_struct_2(XI_CAST(unsigned char *, ecx), esi, ebx, loc_10, (*out_eax), 0u, edx, (pnx_esp - 0x10u)), 0u);
+    *out_eax = (png_destroy_struct_2(XI_CAST(unsigned char *, ecx), esi, ebx, loc_10, (*out_eax), 0u, edx, (pnx_esp - 0x10u)), 0u);
     xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(0u));
     return;
 }

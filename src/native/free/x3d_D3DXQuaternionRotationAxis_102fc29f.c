@@ -5,7 +5,7 @@
 #include "pnx_simd.h"
 #include "x3d_D3DXVec3Normalize_10301472.h"
 
-void x3d_D3DXQuaternionRotationAxis(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t eax, uint32_t ebp, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void x3d_D3DXQuaternionRotationAxis(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t eax, uint32_t ebp, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -36,7 +36,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x2cu);
     { /* movd mm0, dword ptr [ebp + 0x24] */ uint32_t A = (uint32_t)(pnx_sp0_src + (uint32_t)(12)); pnx_mm[0] = (uint64_t)(uint32_t)xi_ld32(XI_PTR(unsigned char *, A) + (0)); }
     { /* pfmul mm0, qword ptr [0x10348510] */ uint32_t A = 0x10348510u; pnx_mm[0] = n3d_pfmul(pnx_mm[0], pnx_ld64(A)); }
     *out_edx = t3;
-    a_cos(XI_CAST(unsigned char *, in_ecx), 0u, 0u, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    a_cos(XI_CAST(unsigned char *, (*out_ecx)), 0u, 0u, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t4 = (*out_edx);
     { /* movq mm1, qword ptr [esp] */ uint32_t A = (uint32_t)(pnx_sp0_src + (uint32_t)(-24)); pnx_mm[1] = pnx_ld64(A); }
     { /* movd mm2, dword ptr [esp + 8] */ uint32_t A = (uint32_t)(pnx_sp0_src + (uint32_t)(-16)); pnx_mm[2] = (uint64_t)(uint32_t)xi_ld32(XI_PTR(unsigned char *, A) + (0)); }

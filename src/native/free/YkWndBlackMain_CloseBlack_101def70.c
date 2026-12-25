@@ -33,6 +33,6 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     pnx_esp = pnx_sp0_src - 0x4u;
     *out_esi = in_esi;
     *out_edx = t6;
-    YkWndBlackMain_YkWndBlackMain_free_list((uint32_t)(uintptr_t)(self), t5, (uint32_t *)(uintptr_t)(out_edx)); return;
+    YkWndBlackMain_YkWndBlackMain_free_list((uint32_t)(uintptr_t)(self), t5, pnx_esp, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), (uint32_t *)(uintptr_t)(out_esi)); return;
     return;
 }

@@ -3,7 +3,7 @@
 #include "XiSkeletonActor_XiSkeletonActor_any_part_shown_100cf160.h"
 #include "XiSkeletonActor_XiSkeletonActor_part_is_shown_100d6180.h"
 
-uint32_t XiSkeletonActor_XiSkeletonActor_any_part_shown(struct XiSkeletonActor *self, uint32_t eax, uint32_t edi, uint32_t edx, uint32_t esi, uint32_t in_eax, uint32_t saved_edi, uint32_t saved_esi, uint32_t pnx_sp0_src, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t XiSkeletonActor_XiSkeletonActor_any_part_shown(struct XiSkeletonActor *self, uint32_t eax, uint32_t edi, uint32_t edx, uint32_t esi, uint32_t saved_edi, uint32_t saved_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x8u;
@@ -15,7 +15,7 @@ uint32_t XiSkeletonActor_XiSkeletonActor_any_part_shown(struct XiSkeletonActor *
     {
         /* Before each call, esp is (uint32_t)(pnx_sp0_src + (uint32_t)(-8)) after the two saved-register pushes. */
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-        (XiSkeletonActor_XiSkeletonActor_part_is_shown(XI_PTRP(struct XiSkeletonActor *, self), i, (*out_edx), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        *out_eax = (XiSkeletonActor_XiSkeletonActor_part_is_shown(XI_PTRP(struct XiSkeletonActor *, self), i, (*out_edx), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     }
 
     /* Emulate pop edi / pop esi. */
@@ -24,6 +24,6 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
 
     /* eax and edx are whatever the last call left behind. */
     *out_edx = (*out_edx);
-    return in_eax;
+    return (*out_eax);
     return 0u;
 }

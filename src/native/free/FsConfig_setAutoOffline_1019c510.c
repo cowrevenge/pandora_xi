@@ -50,7 +50,7 @@ E_1019c534:
     *out_ecx = esi * 0x3e8u;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t5 = (pol_viewer_api_slot_11d4(XI_CAST(unsigned char *, esi * 0x3e8u), edx), 0u);
+    t5 = (pol_viewer_api_slot_11d4(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     t6 = (*out_ecx);
     t7 = (*out_edx);
     eax = t5;

@@ -177,7 +177,7 @@ E_10224b0e:
             *out_ebx = ebx;
             *out_ecx = t14;
             pnx_esp = pnx_sp0_src - 0x18u;
-            t16 = DrawAbilityList_do_GetCell(XI_CAST(unsigned char *, esi), esi, esi, (pnx_esp - 0x8u));
+            t16 = DrawAbilityList_do_GetCell(XI_CAST(unsigned char *, (*out_ecx)), esi, esi, (pnx_esp - 0x8u));
             t17 = (*out_ecx);
             *out_edx = arg3 + 0x12u;
             (mojishadow(arg3 + 0x12u, arg4, t16, 0u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
@@ -187,7 +187,7 @@ E_10224b0e:
             *out_eax = t19;
             *out_edx = t18;
             pnx_esp = pnx_sp0_src - 0x24u;
-            t21 = (DrawAbilityList_do_config_flag_get(t20, t19, eax, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t21 = (DrawAbilityList_do_config_flag_get(t20, t19, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t22 = (*out_edx);
             if (t21 == 0u)
             {

@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "POL_BES_GetLeftMessage_100f1a00.h"
 #include "XiErrDispose_100182e0.h"
+#include "sqPolbesGetLeftMessage_10311434.h"
 
 uint32_t POL_BES_GetLeftMessage(uint32_t pnx_entry, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg8, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -28,7 +29,7 @@ E_100f1a00:
     *out_ecx = arg1;
     *out_edx = arg3;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t1 = pnx_gcall_at(pnx_esp, 0x10311434u, 0x0u, 0u, 0u, 0u, 8u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(arg3), (uint32_t)(uintptr_t)(arg4), (uint32_t)(uintptr_t)(arg5), (uint32_t)(uintptr_t)(arg6), (uint32_t)(uintptr_t)(arg7), (uint32_t)(uintptr_t)(arg8));
+    t1 = (sqPolbesGetLeftMessage(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     eax = t1;

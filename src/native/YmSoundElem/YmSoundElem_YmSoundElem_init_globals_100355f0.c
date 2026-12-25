@@ -196,7 +196,7 @@ E_100355f0:
     XI_GLOBAL(uint32_t, 0x10463938u) = (uint32_t)(0u);
 ;
     *out_eax = eax;
-    t1 = Allocator_Generic(0x10u, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+    t1 = Allocator_Generic(0x10u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_edx);
     if (t1 == 0u)
     {

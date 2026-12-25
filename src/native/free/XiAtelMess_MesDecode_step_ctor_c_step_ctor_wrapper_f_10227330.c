@@ -32,7 +32,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         t1 = (*out_ecx);
         t2 = (*out_edx);
         *out_edx = t2;
-        fn_103134c6(0x10227380u, 0u, edx, 0u, ecx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        fn_103134c6(0x10227380u, 0u, edx, 0u, ecx, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t3 = (*out_edx);
         edx = t3;
     }

@@ -32,7 +32,7 @@ L_102a5193: ;
         *out_ecx = ecx;
         *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t1 = (fn_102a5150(XI_CAST(unsigned char *, arg1), esi, in_esi, edx, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t1 = (fn_102a5150(XI_CAST(unsigned char *, (*out_ecx)), arg1, esi, edx, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t2 = (*out_ecx);
         t3 = (*out_edx);
         if (edi != 1u)

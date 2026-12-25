@@ -47,7 +47,7 @@ E_10321504:
     xi_st32(XI_PTR(unsigned char *, in_esi) + (-4), (uint32_t)(t1));
     *out_eax = t1;
 
-    t2 = (uint32_t)(uintptr_t)(free_getptd_1031a04d((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, in_edi, in_edx, in_esi, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
+    t2 = (uint32_t)(uintptr_t)(free_getptd_1031a04d((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_ebp, 0u, in_edi, in_edx, in_esi, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
     t3 = (*out_edx);
     eax = t2;
     edx = t3;
@@ -57,7 +57,7 @@ E_1032150f:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
 
-    t5 = free_getptd_1031a04d(XI_CAST(unsigned char *, t4), 0u, in_edi, edx, in_esi, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t5 = free_getptd_1031a04d(XI_CAST(unsigned char *, t4), in_ebp, 0u, in_edi, edx, in_esi, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t6 = (*out_edx);
     eax = t5;
     edx = t6;

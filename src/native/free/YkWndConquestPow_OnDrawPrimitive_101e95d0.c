@@ -114,7 +114,7 @@ L_101e9636: ;
             *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-8));
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x30u;
-            t6 = fn_10312031(0u, XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-8))), 0x10381f70u, esi, ebp, edx, esi, esi, (pnx_esp - 0x18u), &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+            t6 = fn_10312031(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), 0x10381f70u, ebp, edx, esi, esi, (pnx_esp - 0x18u), &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
             t7 = (*out_ecx);
             t8 = (*out_edx);
             if (xi_ld8(XI_PTR(unsigned char *, esi + (uint32_t)(pnx_sp0_src + (uint32_t)(-33)))) == 0u)

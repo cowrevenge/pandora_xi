@@ -439,7 +439,7 @@ E_10304b41:
         xi_st32(pnx_sp0 + (-364), (uint32_t)(edi));
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x164u;
-        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, edi) + (0))) + (4))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(edi), 0xffffffffu);
+        *out_eax = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, edi) + (0))) + (4))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(edi), 0xffffffffu);
         t25 = (*out_edx);
         ecx = 0xffffffffu;
         edx = t25;

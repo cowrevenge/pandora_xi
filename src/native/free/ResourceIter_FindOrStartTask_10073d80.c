@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "ResourceIter_FindOrStartTask_10073d80.h"
 #include "CMoTask_Constructor_10074740.h"
+#include "Mem_AllocFromArea_10028fd0.h"
 #include "ResourceLoadTask_Start_10072c30.h"
 #include "YmSchedulerTask_YmSchedulerTask_call_CMoTaskMng_InsertAfterCursor_on_static_object_10074a00.h"
 #include "YmTask_fn_100748f0_100748f0.h"
@@ -87,7 +88,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x18u);
             xi_st32(pnx_sp0 + (-20), (uint32_t)(0x49u));
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x4u;
-            t6 = pnx_gcall_at(pnx_esp, 0x10028fd0u, 0x0u, 0u, 0u, 0u, 2u, 0x49u, 4u);
+            t6 = Mem_AllocFromArea(XI_CAST(unsigned char *, (*out_ecx)), 0x49u, 4u, 0u, in_edi, esi, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
             t7 = (*out_edx);
             pnx_esp = pnx_sp0_src - 0xcu;
             t8 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t6), t7, (uint32_t *)(uintptr_t)(out_edx)), 0u);

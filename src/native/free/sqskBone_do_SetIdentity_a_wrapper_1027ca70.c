@@ -40,7 +40,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         *out_ecx = ecx;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x4u;
-        (sqskBone_do_SetIdentity_a_wrapper(XI_CAST(unsigned char *, eax), arg2, arg2, in_edi, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (sqskBone_do_SetIdentity_a_wrapper(XI_CAST(unsigned char *, (*out_ecx)), eax, arg2, in_edi, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t4 = (*out_ecx);
         t5 = (*out_edx);
         ecx = t4;

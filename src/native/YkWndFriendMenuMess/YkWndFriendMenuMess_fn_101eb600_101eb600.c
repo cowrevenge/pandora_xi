@@ -66,5 +66,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     pnx_esp = pnx_sp0_src - 0x4u;
     *out_esi = in_esi;
     *out_edx = t8;
-    YkWndFriendMenuMess_fn_101ead30((uint32_t)(uintptr_t)(self), t7, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)); return;
+    YkWndFriendMenuMess_fn_101ead30((uint32_t)(uintptr_t)(self), pnx_esp, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), (uint32_t *)(uintptr_t)(out_esi)); return;
 }

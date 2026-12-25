@@ -2,10 +2,11 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FFMsg_MsgOperation__PMsg_SaveRecvMessageFile_100f54b0.h"
 #include "FFMsg_MsgOperation_fileWrite_100f3f10.h"
+#include "sqPlayOnlineGetDirectoryName_1030ff10.h"
+#include "sqPlayOnlineGetMessageFileNameBeforeRead_10310422.h"
 
-void FFMsg_MsgOperation__PMsg_SaveRecvMessageFile(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void FFMsg_MsgOperation__PMsg_SaveRecvMessageFile(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -37,13 +38,13 @@ E_100f54b0:
 E_100f54be:
         *out_eax = arg1 + 0xc48u;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-        t1 = pnx_gcall_at(pnx_esp, 0x1030ff10u, 0x0u, 0u, 0u, 0u, 4u, 7u, (uint32_t)(uintptr_t)(arg1 + 0xc48u), 0x200u, 0u);
+        t1 = (sqPlayOnlineGetDirectoryName(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
         eax = t1;
 E_100f54d3:
         t2 = xi_ld32(XI_PTR(unsigned char *, arg1) + (160));
         *out_edx = t2;
         pnx_esp = pnx_sp0_src - 0x18u;
-        pnx_gcall_at(pnx_esp, 0x10310422u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t2), (uint32_t)(uintptr_t)(arg1 + 0xe48u));
+        (sqPlayOnlineGetMessageFileNameBeforeRead(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
         t3 = (*out_edx);
         edx = t3;
 E_100f54e6: ;
@@ -52,7 +53,7 @@ E_100f54e9:
     *out_eax = arg1 + 8u;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t4 = FFMsg_MsgOperation_fileWrite(arg1, XI_CAST(unsigned char *, arg2), 1u, arg1 + 8u, 0u, edx, 0u, 0u, 0u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t4 = FFMsg_MsgOperation_fileWrite(arg1, XI_CAST(unsigned char *, arg2), 1u, arg1 + 8u, 0u, edx, 0u, 0u, 0u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t5 = (*out_edx);
     eax = t4;
     edx = t5;

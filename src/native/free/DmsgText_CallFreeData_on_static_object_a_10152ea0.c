@@ -3,8 +3,9 @@
 #include "DmsgText_CallFreeData_on_static_object_a_10152ea0.h"
 #include "fs_free_owned_pointer_10257870.h"
 
-uint32_t DmsgText_CallFreeData_on_static_object_a(uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t *out_edx)
+uint32_t DmsgText_CallFreeData_on_static_object_a(uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
 const uint32_t target_ecx = 0x10578498u;
     
     /* Tail call to 0x10257860. 
@@ -12,7 +13,7 @@ const uint32_t target_ecx = 0x10578498u;
        We pass the current (*out_edx) as the second fastcall argument.
        The callee's ret will pop its own stack arguments and return to our caller.
     */
-    uint32_t result = (fs_free_owned_pointer(target_ecx, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    uint32_t result = (fs_free_owned_pointer(target_ecx, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     
     /* Preserve edx as it was on entry (or whatever the callee left in (*out_edx) if it modified it, 
        but typically fastcall callees preserve edx or we just return what's there. 

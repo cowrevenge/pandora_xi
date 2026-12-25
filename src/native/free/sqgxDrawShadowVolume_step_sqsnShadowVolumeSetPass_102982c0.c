@@ -54,7 +54,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     edx = t5;
 E_102982d2:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    (sqsnShadowVolumeSetPass(0u, XI_CAST(unsigned char *, ecx), 0u, in_ebp, in_ebx, in_edi, edx, in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = (sqsnShadowVolumeSetPass(0u, XI_CAST(unsigned char *, ecx), 0u, in_ebp, in_ebx, in_edi, edx, in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
 E_102982d9:
     q6 = (int64_t)cow_muls(0x55555556u, xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (324)));
     t7 = cow_qhi(q6) + (cow_qhi(q6) >> 0x1fu);
@@ -70,7 +70,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     edx = t11;
 E_1029830a:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    (sqsnShadowVolumeSetPass(0u, XI_CAST(unsigned char *, ecx), 1u, in_ebp, in_ebx, in_edi, edx, in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = (sqsnShadowVolumeSetPass(0u, XI_CAST(unsigned char *, ecx), 1u, in_ebp, in_ebx, in_edi, edx, in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
 E_10298311:
     q12 = (int64_t)cow_muls(0x55555556u, xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (324)));
     t13 = cow_qhi(q12) + (cow_qhi(q12) >> 0x1fu);

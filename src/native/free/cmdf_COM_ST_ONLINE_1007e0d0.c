@@ -28,7 +28,7 @@ uint32_t eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x64u);
-    t1 = gcConfSet2(1u, 0u, (pnx_esp - 0xcu), &pnx_callee_eax);
+    t1 = gcConfSet2(1u, 0u, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if ((uint8_t)t1 == 0u)

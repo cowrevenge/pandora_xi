@@ -1,16 +1,19 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100df8e0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "send_0x04E_auc_100df8e0.h"
+#include "gcZoneSendQueSearch_100fc3c0.h"
 
-uint32_t send_0x04E_auc(uint32_t arg1, uint32_t in_df)
+uint32_t send_0x04E_auc(uint32_t arg1, uint32_t in_df, uint32_t *out_ecx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
 uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
     uint32_t t1;
 
-    t1 = pnx_gcall(0x100fc3c0u, 0x0u, 0u, 0u, 0u, 3u, 0x4eu, 1u, 0u);
+    t1 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 0x4eu, 1u, 0u, (*out_ecx), edi, edx, edx, 0x4eu, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx);
     if (t1 == 0u)
     {
         edx = t1;

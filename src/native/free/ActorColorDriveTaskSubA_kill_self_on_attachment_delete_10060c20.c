@@ -14,7 +14,7 @@ uint32_t ecx = (uint32_t)(uintptr_t)(self) + 0xFFFFFFCCu;   /* add ecx, -0x34 */
         *out_eax = eax;
         *out_edx = edx;
 
-        pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 1u);
+        *out_eax = pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 1u);
 
         eax = (*out_eax);
         edx = (*out_edx);

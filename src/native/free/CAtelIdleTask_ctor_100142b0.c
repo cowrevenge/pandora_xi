@@ -5,6 +5,7 @@
 #include "CMoTask_Constructor_10074740.h"
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 #include "FsGameIn_101ab730.h"
+#include "Mem_AllocFromArea_10028fd0.h"
 #include "YmTask_fn_100748f0_100748f0.h"
 #include "glow_tasks_walk_100749b0.h"
 
@@ -53,7 +54,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t6 = (*out_edx);
     *out_edx = t6;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t7 = pnx_gcall_at(pnx_esp, 0x10028fd0u, 0x0u, 0u, 0u, 0u, 2u, 0x34u, 4u);
+    t7 = Mem_AllocFromArea(XI_CAST(unsigned char *, (*out_ecx)), 0x34u, 4u, 0u, 0u, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t8 = (*out_edx);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t9 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t7), t8, (uint32_t *)(uintptr_t)(out_edx)), 0u);

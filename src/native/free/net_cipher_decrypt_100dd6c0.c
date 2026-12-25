@@ -107,7 +107,7 @@ E_100dd74a:
     xi_st32(pnx_sp0 + (-1484), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-1464))));
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-1464));
     pnx_esp = pnx_sp0_src - 0x5c8u;
-    (MD5Init(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-1464)))), 0u);
+    *out_eax = (MD5Init(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-1464)))), 0u);
     t3 = (*out_edx);
     xi_st32(pnx_sp0 + (-1488), (uint32_t)(arg6 - 0x2cu));
     xi_st32(pnx_sp0 + (-1492), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-1332))));

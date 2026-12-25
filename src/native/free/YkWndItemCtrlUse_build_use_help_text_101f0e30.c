@@ -239,7 +239,7 @@ E_101f0f00:
     xi_st8(XI_PTR(unsigned char *, edi) + (435), (uint8_t)((uint8_t)(t14 + 1u)));
     *out_eax = (eax & 0xffffff00u) | (uint8_t)(t14 + 1u);
     pnx_esp = pnx_sp0_src - 0xcu;
-    t15 = CTkEquip_do_ResetState(edi, (*out_eax), edi, edx, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t15 = CTkEquip_do_ResetState(edi, edi, edx, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t16 = (*out_edx);
     XI_GLOBAL(uint32_t, 0x10663780u) = (uint32_t)(arg1);
 ;

@@ -3,6 +3,7 @@
 #include "sound_command_set_listener_a_step_se_open_wave_file_inner_step_1024a7c0.h"
 #include "Allocator_Generic_10311bfb.h"
 #include "operator_delete_10311bf0.h"
+#include "se_wave_check_magic_step_bgm_stream_open_wave_file_shared_step_1024a370.h"
 
 void sound_command_set_listener_a_step_se_open_wave_file_inner_step(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -147,7 +148,7 @@ E_1024a7c0:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x1032918cu))), 0x10u, 0u, 0u, 0u, 1u, 0x106690ccu);   /* kernel32.dll!EnterCriticalSection */
+    *out_eax = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x1032918cu))), 0x10u, 0u, 0u, 0u, 1u, 0x106690ccu);   /* kernel32.dll!EnterCriticalSection */
     t1 = (*out_ecx);
     t2 = (*out_edx);
     t3 = (XI_GLOBAL(uint32_t, 0x106690b8u));
@@ -180,7 +181,7 @@ E_1024a7e7:
     edx = t7;
 E_1024a801:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x10329188u))), 0x10u, 0u, 0u, 0u, 1u, 0x106690ccu);   /* kernel32.dll!LeaveCriticalSection */
+    *out_eax = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x10329188u))), 0x10u, 0u, 0u, 0u, 1u, 0x106690ccu);   /* kernel32.dll!LeaveCriticalSection */
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -236,7 +237,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
     *out_ecx = t9;
     *out_edx = t10;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t11 = pnx_gcall_at(pnx_esp, 0x1024a370u, 0x0u, 0u, 0u, 0u, 6u, 1u, (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(ebp), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(in_ebp));
+    t11 = se_wave_check_magic_step_bgm_stream_open_wave_file_shared_step(XI_CAST(unsigned char *, (*out_ecx)), 1u, esi, ebp, ebp, ebx, edi, edx, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t12 = (*out_ecx);
     t13 = (*out_edx);
     if (t11 == 0u) goto L_1024ab68;
@@ -277,7 +278,7 @@ L_1024a896: ;
 E_1024a896:
                 *out_edx = edx;
             pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-                pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(ebx), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 1u);
+                *out_eax = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(ebx), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 1u);
                 t18 = (*out_ecx);
                 t19 = (*out_edx);
                 t20 = xi_ld32(XI_PTR(unsigned char *, ebp) + (60));
@@ -301,7 +302,7 @@ E_1024a8a8:
             t24 = xi_ld32(XI_PTR(unsigned char *, ebp) + (60));
             *out_ecx = t24;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-            pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329104u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t24));   /* kernel32.dll!CloseHandle */
+            *out_eax = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329104u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t24));   /* kernel32.dll!CloseHandle */
             t25 = (*out_ecx);
             xi_st32(XI_PTR(unsigned char *, ebp) + (60), (uint32_t)(0u));
             ecx = t25;
@@ -311,7 +312,7 @@ E_1024a8b5:
         *out_edx = xi_ld32(XI_PTR(unsigned char *, t26) + (0));
         t27 = xi_ld32(XI_PTR(unsigned char *, t26) + (0));
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t27) + (72))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(t26));
+        *out_eax = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t27) + (72))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(t26));
         t28 = (*out_ecx);
         t29 = (*out_edx);
         if (xi_ld32(XI_PTR(unsigned char *, ebp) + (4)) == 0u)
@@ -325,7 +326,7 @@ E_1024a8b5:
 E_1024a8c5:
             t30 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-            pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t30) + (8))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t30), (uint32_t)(uintptr_t)(eax));
+            *out_eax = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t30) + (8))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t30), (uint32_t)(uintptr_t)(eax));
             t31 = (*out_ecx);
             xi_st32(XI_PTR(unsigned char *, ebp) + (4), (uint32_t)(0u));
             ecx = t31;
@@ -416,11 +417,11 @@ E_1024a9a9:
     xi_st32(XI_PTR(unsigned char *, ebp) + (200), (uint32_t)(0u));
     *out_eax = arg3 << 0xcu;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t42 = Allocator_Generic(0x12u, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+    t42 = Allocator_Generic(0x12u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t43 = (*out_ecx);
     t44 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0xcu;
-    t45 = Allocator_Generic(0x24u, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+    t45 = Allocator_Generic(0x24u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t46 = (*out_ecx);
     t47 = (*out_edx);
     if (t42 == 0u)
@@ -530,7 +531,7 @@ E_1024aac4: ;
 E_1024aac8:
         *out_eax = eax;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-        t69 = operator_delete(esi, (*out_eax));
+        t69 = operator_delete(esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
         t70 = (*out_ecx);
         t71 = (*out_edx);
         eax = t69;
@@ -542,7 +543,7 @@ E_1024aad1:
     {
 E_1024aad5:
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-        operator_delete(ebx, (*out_eax));
+        *out_eax = operator_delete(ebx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
     }
 E_1024aade:
     if (xi_ld32(XI_PTR(unsigned char *, ebp) + (0)) == 0u) goto L_1024ab68;
@@ -574,7 +575,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
     edx = t75;
 E_1024ab4a:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329210u)), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(eax), 1u);   /* kernel32.dll!SetThreadPriority */
+    *out_eax = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329210u)), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(eax), 1u);   /* kernel32.dll!SetThreadPriority */
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;

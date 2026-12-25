@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10216480.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "pol_viewer_api_slot_698_wrapper_10216480.h"
+#include "pol_viewer_api_slot_698_103107c9.h"
 
 void pol_viewer_api_slot_698_wrapper(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -41,7 +42,7 @@ L_102164a1: ;
 E_102164a1:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    pnx_gcall_at(pnx_esp, 0x103107c9u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)((uint8_t)arg2), (uint32_t)(uintptr_t)(eax));
+    (pol_viewer_api_slot_698(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     t1 = (*out_edx);
     *out_edx = t1;
     return;

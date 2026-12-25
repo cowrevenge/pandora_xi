@@ -3,6 +3,7 @@
 #include "game_in_file_sqmoStreamChannel_a_102a46f0.h"
 #include "SqMem_AllocZeroed_10275d60.h"
 #include "SqmoFrameChannel_Create_10293fa0.h"
+#include "free_lseek_1031f0f0_1031f0f0.h"
 #include "sq_debug_printf_102858b0.h"
 #include "sqmoUtilOpenFile_1027d920.h"
 
@@ -136,7 +137,7 @@ L_102a477e: ;
     xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-24), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, arg1) + (0))));
     t18 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
     pnx_esp = pnx_sp0_src - 0xcu;
-    pnx_gcall_at(pnx_esp, 0x1031f0f0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t18), 0x50u, 1u);
+    free_lseek_1031f0f0(XI_CAST(unsigned char *, (*out_ecx)), t18, 0x50u, 1u, edi, edx, 0u, (pnx_esp - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(1u));
     xi_st32(pnx_sp0 + (-32), (uint32_t)(4u));
     xi_st32(pnx_sp0 + (-36), (uint32_t)(edi + 0x20u));

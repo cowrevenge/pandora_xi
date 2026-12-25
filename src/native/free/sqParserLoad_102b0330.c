@@ -39,7 +39,7 @@ unsigned af;
 L_102b0346: ;
     *out_ecx = ecx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = fn_10313fa8(arg1, 0x3ffu, arg2, in_edi, 0u, (*out_ecx), edx, (pnx_esp - 0x14u));
+    t2 = fn_10313fa8(arg1, 0x3ffu, arg2, in_edi, 0u, (*out_ecx), edx, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx));
     t3 = (*out_ecx);
     t4 = (*out_edx);
     if (t2 == 0u)

@@ -31,7 +31,7 @@ uint32_t t1;
     xi_st32(pnx_sp0 + (-24), (uint32_t)(t2));
     *out_eax = t2;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x1cu);
-    t3 = operator_delete(t2, (*out_eax));
+    t3 = operator_delete(t2, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx);
     t4 = (*out_edx);
     t5 = (uint32_t)(uintptr_t)((CMediaType_dtor((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), (*out_eax), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u));
     t6 = (*out_edx);

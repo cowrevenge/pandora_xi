@@ -8,10 +8,14 @@
 #include "StAvatar_SetPending_1024d5e0.h"
 #include "StAvatar_SetStopped_102506e0.h"
 #include "StAvatar_SetTableValues_1024d4c0.h"
+#include "StModelItem_ReadStart_10252630.h"
 #include "YmMusicLoadTask_ctor_10037960.h"
 
 uint32_t StAvatar_Teardown(uint32_t pnx_entry, uint32_t arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x20u;
 uint32_t eax;
@@ -121,7 +125,7 @@ E_1024d1d1:
     xi_st32(XI_PTR(unsigned char *, eax) + (0), (uint32_t)(t1));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = StAvatar_SetPending(XI_CAST(unsigned char *, eax), arg3, in_ebx, 0u, 0u, 0u, 0u, edi, edx, esi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t2 = StAvatar_SetPending(XI_CAST(unsigned char *, (*out_ecx)), eax, arg3, 0u, 0u, 0u, 0u, edi, edx, esi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     eax = t2;
 E_1024d1df:
     *out_ebx = in_ebx;
@@ -170,7 +174,7 @@ E_1024d21e:
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x14u;
-    t11 = (StAvatar_Reset(esi, eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t11 = (StAvatar_Reset(esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t12 = (*out_ecx);
     t13 = (*out_edx);
     eax = t11;
@@ -182,7 +186,7 @@ E_1024d224:
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x14u;
-    t14 = StAvatar_ReleaseResources(XI_CAST(unsigned char *, esi), 1u, loc_18, edi, edx, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t14 = StAvatar_ReleaseResources(XI_CAST(unsigned char *, (*out_ecx)), esi, 1u, edi, edx, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t15 = (*out_ecx);
     t16 = (*out_edx);
     eax = t14;
@@ -218,7 +222,7 @@ E_1024d250:
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t22 = (YmMusicLoadTask_ctor(0u, edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t22 = (YmMusicLoadTask_ctor(0u, edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t23 = (*out_ecx);
     t24 = (*out_edx);
     eax = t22;
@@ -228,7 +232,7 @@ E_1024d255:
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x8u;
-    StAvatar_SetTableValues(XI_CAST(unsigned char *, esi), edi, in_edi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    StAvatar_SetTableValues(XI_CAST(unsigned char *, (*out_ecx)), esi, edi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t25 = (*out_ecx);
     t26 = (*out_edx);
     ecx = t25;
@@ -253,7 +257,7 @@ E_1024d284:
     *out_ecx = esi + 0xa8u;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t28 = pnx_gcall_at(pnx_esp, 0x10252630u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(esi + 0xa8u), (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(in_ebx));
+    t28 = StModelItem_ReadStart(0u, XI_CAST(unsigned char *, (*out_ecx)), esi + 0xa8u, eax, in_ebx, edi, edx, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t29 = (*out_ecx);
     t30 = (*out_edx);
     eax = t28;
@@ -267,7 +271,7 @@ E_1024d291:
 E_1024d299:
     t31 = arg3 * 2u + xi_ld32(XI_PTR(unsigned char *, 0x10389538u + edi * 4u)) + 4u;
     pnx_esp = pnx_sp0_src - 0x14u;
-    pnx_gcall_at(pnx_esp, 0x10252630u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(esi + 0xccu), (uint32_t)(uintptr_t)(t31), (uint32_t)(uintptr_t)(loc_20), (uint32_t)(uintptr_t)(loc_1c), (uint32_t)(uintptr_t)(arg3));
+    StModelItem_ReadStart(0u, XI_CAST(unsigned char *, (*out_ecx)), esi + 0xccu, t31, in_ebx, edi, edx, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
 E_1024d2b1:
     t32 = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
     xi_st32(XI_PTR(unsigned char *, esi) + (76), (uint32_t)(0x47c35000u));

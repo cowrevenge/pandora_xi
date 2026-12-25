@@ -56,7 +56,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     if (arg1 & 1u)
     {
         pnx_esp = pnx_sp0_src - 0x10u;
-        operator_delete((uint32_t)(uintptr_t)(self - 4u), (*out_eax));
+        *out_eax = (uint32_t)(uintptr_t)(operator_delete((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) - 4u), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)));
         t4 = (*out_edx);
         edx = t4;
     }
@@ -78,7 +78,7 @@ L_1024bd64: ;
         ecx = t6;
         edx = t7;
         pnx_esp = pnx_sp0_src - 0x8u;
-        operator_delete((uint32_t)(uintptr_t)(self), (*out_eax));
+        *out_eax = (uint32_t)(uintptr_t)(operator_delete((uint32_t)(uintptr_t)(self), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)));
         t8 = (*out_edx);
         edx = t8;
     }

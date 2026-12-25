@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102af7b0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqinCluster_in_file_sqinCluster_102af7b0.h"
+#include "SqdfShape_Create_102aeeb0.h"
 #include "SqdfShape_InitCallbacks_102af190.h"
 #include "sqMemPoolAlloc_10275da0.h"
 #include "sq_vec3_copy_10274670.h"
@@ -78,7 +79,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x54u);
             t1 = (*out_ecx);
             t2 = (*out_edx);
             pnx_esp = pnx_sp0_src - 0x1cu;
-            t3 = pnx_gcall_at(pnx_esp, 0x102aeeb0u, 0x0u, 0u, 0u, 0u, 0u);
+            t3 = SqdfShape_Create(XI_CAST(unsigned char *, (*out_ecx)), in_df, ebp, ebx, edi, edx, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
             t4 = arg_0x14;
             xi_st32(XI_PTR(unsigned char *, esi) + (84), (uint32_t)(t3));
             xi_st32(XI_PTR(unsigned char *, t3) + (20), (uint32_t)(t4));

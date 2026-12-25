@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t free_EH_prolog_fragment_d_103178ad(uint32_t *ebp, uint32_t *out_eax);
+uint32_t free_EH_prolog_fragment_d_103178ad(uint32_t *ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fs_base, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx);

@@ -12,6 +12,7 @@
 #include "CTkMouse_GetPointMoveV_101260e0.h"
 #include "Cursor_GetFlagBit4_wrapper_10124290.h"
 #include "FsTextInput_isInputOn_101b5c90.h"
+#include "getKeyboard_step_IsCursorActive_10124150.h"
 #include "input_return_false_1025e060.h"
 #include "mouse_wheel_mode_is_camera_1025e070.h"
 
@@ -359,7 +360,7 @@ E_10122f61:
     *out_ecx = 0x104e1c40u;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t26 = pnx_gcall_at(pnx_esp, 0x10124150u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
+    t26 = getKeyboard_step_IsCursorActive(XI_CAST(unsigned char *, (*out_ecx)), esi, edx, (pnx_esp - 0x8u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t27 = (*out_ecx);
     t28 = (*out_edx);
     d29 = xi_fpop(pnx_st, pnx_top);

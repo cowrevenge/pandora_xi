@@ -19,7 +19,7 @@ void send_0x011_zone_transition(uint32_t *param_1, uint32_t *out_eax, uint32_t *
       }
       xi_st8(XI_PTR(unsigned char *, iVar1) + (4), (uint8_t)(2));
       xi_st8(XI_PTR(unsigned char *, iVar1) + (5), (uint8_t)(0));
-      (enQueSet(iVar1, 6, 0, &pnx_callee_edx), 0u);
+      *out_eax = (enQueSet(iVar1, 6, 0, &pnx_callee_edx), 0u);
       *(uint8_t *)((char *)(param_1) + 13u) = (uint8_t)(1);
 ;
       *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;

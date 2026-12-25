@@ -27,7 +27,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x10u);
     t3 = (script_stack_push_value(XI_CAST(unsigned char *, t2), t1, (*out_edx), (pnx_esp - 0x8u)), 0u);
     t4 = (*out_edx);
     *out_edx = t4;
-    t5 = (script_value_free_owned_string((uint32_t)(pnx_sp0_src + (uint32_t)(-8)), 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t5 = (script_value_free_owned_string((uint32_t)(pnx_sp0_src + (uint32_t)(-8)), 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t6 = (*out_edx);
     *out_edx = t6;
     return t5;

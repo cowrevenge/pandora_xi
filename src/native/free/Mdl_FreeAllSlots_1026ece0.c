@@ -2,13 +2,17 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Mdl_FreeAllSlots_1026ece0.h"
 #include "Mdl_ClearSlotFlags_1026ee20.h"
+#include "Mdl_do_sqmdModelShow_10273830.h"
+#include "SceneCamera_ApplySceneToModel_10273700.h"
 #include "SceneRecord_ClearCurrentField4_102738c0.h"
 #include "SceneRecord_ClearGroupField4_10273890.h"
 #include "sq_debug_printf_102858b0.h"
+#include "sqmdModelFindDMBHdr_10277ad0.h"
 
-uint32_t Mdl_FreeAllSlots(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t Mdl_FreeAllSlots(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -117,7 +121,7 @@ L_1026ed1e: ;
                 *out_ecx = ecx;
                 *out_edx = edx;
                 pnx_esp = pnx_sp0_src - 0x20u;
-                pnx_gcall_at(pnx_esp, 0x10277ad0u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(ebx), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(in_ebp), (uint32_t)(uintptr_t)(in_ebx));
+                (sqmdModelFindDMBHdr(XI_CAST(unsigned char *, (*out_ecx)), ebx, ebp, ebx, edi, edx, (pnx_esp - 0x18u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                 t17 = (*out_ecx);
                 t18 = (*out_edx);
                 ecx = t17;
@@ -164,13 +168,13 @@ L_1026edbd: ;
             *out_eax = eax;
             *out_ecx = ecx;
             pnx_esp = pnx_sp0_src - 0x8u;
-            t21 = pnx_gcall_at(pnx_esp, 0x10273700u, 0x0u, 0u, 0u, 0u, 6u, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(loc_1c), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(in_ebp), (uint32_t)(uintptr_t)(in_ebx));
+            t21 = (SceneCamera_ApplySceneToModel(XI_CAST(unsigned char *, (*out_ecx)), eax, loc_1c, ebp, ebx, edi, edx, esi, (pnx_esp - 0x1cu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t22 = (*out_ecx);
             *out_ebx = ebx;
             *out_edx = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
             t23 = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
             pnx_esp = pnx_sp0_src - 0x8u;
-            pnx_gcall_at(pnx_esp, 0x10273830u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t23), 1u);
+            (Mdl_do_sqmdModelShow(0u, XI_CAST(unsigned char *, (*out_ecx)), t23, 1u, ebx, edi, edx, esi, in_zf, esi, (pnx_esp - 0xcu), t23, 1u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
             t24 = (*out_edx);
             edx = t24;
         }
@@ -190,7 +194,7 @@ L_1026ed72: ;
         *out_ecx = ecx;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x18u;
-        pnx_gcall_at(pnx_esp, 0x10277ad0u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(ebx), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(in_ebp), (uint32_t)(uintptr_t)(in_ebx));
+        (sqmdModelFindDMBHdr(XI_CAST(unsigned char *, (*out_ecx)), ebx, ebp, ebx, edi, edx, (pnx_esp - 0x18u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t19 = (*out_ecx);
         t20 = (*out_edx);
         ecx = t19;

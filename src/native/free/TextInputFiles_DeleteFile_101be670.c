@@ -10,7 +10,7 @@ const uint32_t target = (XI_GLOBAL(uint32_t, 0x10329124u));
     *out_eax = param;
 
     /* DeleteFileA is a Windows API function: stdcall, callee pops its argument. */
-    pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(param));
+    *out_eax = pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(param));
 
     /*
        After the call, eax contains the imported function's return value.

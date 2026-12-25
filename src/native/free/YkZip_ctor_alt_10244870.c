@@ -32,7 +32,7 @@ uint32_t eax;
     uint32_t t9;
     t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (8));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (XiFileManager_fn_101c4d20(t1, 0u, eax, 0u, 0u, edi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x10u), t1, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = (XiFileManager_fn_101c4d20(t1, 0u, eax, 0u, 0u, edi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x10u), t1, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t2 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, arg1) + (4)) != 0u)
     {
@@ -51,7 +51,7 @@ L_10244895: ;
     {
         ecx = xi_ld32(XI_PTR(unsigned char *, arg1) + (16));
         pnx_esp = pnx_sp0_src - 0x4u;
-        t3 = Allocator_Generic(eax, (*out_eax), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
+        t3 = Allocator_Generic(eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t4 = (*out_ecx);
         t5 = (*out_edx);
         xi_st32(XI_PTR(unsigned char *, arg1) + (16), (uint32_t)(t3));
@@ -68,7 +68,7 @@ L_10244895: ;
         *out_eax = eax;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x4u;
-        t6 = Mem_AllocDefault(0x18u, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
+        t6 = Mem_AllocDefault(0x18u, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t7 = (*out_edx);
         if (t6 == 0u)
         {

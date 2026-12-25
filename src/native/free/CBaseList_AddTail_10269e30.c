@@ -22,12 +22,12 @@ uint32_t eax;
     uint32_t t5;
     if (arg1 != 0u) goto L_10269e4b;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (CBaseList_AddHeadI((unsigned char *)(uintptr_t)(uintptr_t)(self), arg2, eax, edx, (pnx_esp - 0x8u)), 0u);
+    *out_eax = (uint32_t)(uintptr_t)((CBaseList_AddHeadI((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg2, eax, edx, (pnx_esp - 0x8u)), 0u));
     return;
 L_10269e4b: ;
     if (arg1 != xi_ld32(self + (4))) goto L_10269e61;
     pnx_esp = pnx_sp0_src - 0x8u;
-    (CBaseList_AddTailI(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), arg2, edx, in_esi, in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    *out_eax = (uint32_t)(uintptr_t)((CBaseList_AddTailI(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg2, edx, in_esi, in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u));
     return;
 L_10269e61: ;
     if (xi_ld32(self + (20)) == 0u)
@@ -48,7 +48,7 @@ L_10269e61: ;
 L_10269e79: ;
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t3 = Allocator_Generic(0xcu, (*out_eax), (pnx_esp - 0x10u), &pnx_callee_edx);
+    t3 = Allocator_Generic(0xcu, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, &pnx_callee_edx);
     if (t3 != 0u)
     {
         eax = t3;

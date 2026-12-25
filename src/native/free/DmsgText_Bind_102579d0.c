@@ -127,7 +127,7 @@ E_10257a32:
     {
 E_10257a38:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-        DmsgText_swap_header(XI_CAST(unsigned char *, (*out_ecx)), arg1, eax, (*out_edx), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        *out_eax = DmsgText_swap_header(XI_CAST(unsigned char *, (*out_ecx)), arg1, eax, (*out_edx), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     }
 E_10257a41:
     if (xi_ld16(XI_PTR(unsigned char *, xi_ld32(self + (4))) + (12)) != 3u)
@@ -153,7 +153,7 @@ E_10257a5e:
         t2 = xi_ld32(XI_PTR(unsigned char *, eax) + (40)) << 3u;
         t3 = xi_ld16(XI_PTR(unsigned char *, eax) + (10));
         pnx_esp = pnx_sp0_src - 0x10u;
-        (DmsgText_InvertBytes(t3, eax + 0x40u, t2, t2, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        *out_eax = (DmsgText_InvertBytes(t3, eax + 0x40u, t2, t2, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     }
 E_10257a8c:
     if (xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (4))) + (40)) == 0u)
@@ -181,7 +181,7 @@ E_10257a9b:
 E_10257aa2:
             t4 = (uint32_t)(uintptr_t)(ebx) * 8u + xi_ld32(self + (8));
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-            pnx_gcall_at(pnx_esp, 0x102573e0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t4), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
+            *out_eax = pnx_gcall_at(pnx_esp, 0x102573e0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t4), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
         }
 E_10257ab1:
         eax = xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(ebx) * 8u + xi_ld32(self + (8)) + 4u));
@@ -203,7 +203,7 @@ E_10257ac8:
         esi = t6;
 E_10257aeb:
         pnx_esp = pnx_sp0_src - 0x10u;
-        (DmsgText_swap_header_endian(esi, eax, (*out_edx), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        *out_eax = (DmsgText_swap_header_endian(esi, eax, (*out_edx), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     }
 E_10257af4:
     if (ebx + 1u < xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (4))) + (40)))

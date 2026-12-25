@@ -2,9 +2,11 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_Gettnames_10324f3d_10324f3d.h"
 #include "fn_10317480_10317480.h"
+#include "fn_10317500_10317500.h"
 
 uint32_t free_Gettnames_10324f3d(unsigned char *self, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -243,7 +245,7 @@ L_1032504e: ;
         *out_ecx = ecx;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x18u;
-        t40 = pnx_gcall_at(pnx_esp, 0x10317500u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(edi), (uint32_t)(uintptr_t)(t39), (uint32_t)(uintptr_t)(in_edi));
+        t40 = fn_10317500(XI_CAST(unsigned char *, (*out_ecx)), edi, eax, edi, edx, (pnx_esp - 0x10u), &pnx_callee_edi);
         t41 = (*out_ecx);
         t42 = (*out_edx);
         *out_edx = t42;
@@ -254,7 +256,7 @@ L_1032504e: ;
         xi_st32(XI_PTR(unsigned char *, loc_8 + loc_c), (uint32_t)(t45));
         *out_ecx = loc_c;
         *out_edx = t44;
-        t46 = pnx_gcall_at(pnx_esp, 0x10317500u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t45), (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, loc_8) + (0))), (uint32_t)(uintptr_t)(t40));
+        t46 = fn_10317500(XI_CAST(unsigned char *, (*out_ecx)), t45, eax, edi, edx, (pnx_esp - 0x10u), &pnx_callee_edi);
         t47 = (*out_ecx);
         t48 = (*out_edx);
         *out_ecx = t47;
@@ -284,7 +286,7 @@ L_103250ac: ;
         *out_ecx = loc_c;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x34u;
-        t52 = pnx_gcall_at(pnx_esp, 0x10317500u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(edi), (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, eax) + (0))), (uint32_t)(uintptr_t)(in_edi));
+        t52 = fn_10317500(XI_CAST(unsigned char *, (*out_ecx)), edi, eax, edi, edx, (pnx_esp - 0x10u), &pnx_callee_edi);
         t53 = (*out_ecx);
         t54 = (*out_edx);
         *out_ecx = t53;
@@ -298,7 +300,7 @@ L_103250ac: ;
         t59 = xi_ld32(XI_PTR(unsigned char *, loc_8) + (48));
         *out_ecx = t56;
         *out_edx = t57;
-        t60 = pnx_gcall_at(pnx_esp, 0x10317500u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t58), (uint32_t)(uintptr_t)(t59), (uint32_t)(uintptr_t)(t52));
+        t60 = fn_10317500(XI_CAST(unsigned char *, (*out_ecx)), t58, eax, edi, edx, (pnx_esp - 0x10u), &pnx_callee_edi);
         t61 = (*out_ecx);
         t62 = (*out_edx);
         *out_ecx = t61;
@@ -324,7 +326,7 @@ L_103250ac: ;
         *out_ecx = ecx;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x34u;
-        t67 = pnx_gcall_at(pnx_esp, 0x10317500u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(edi), (uint32_t)(uintptr_t)(t66), (uint32_t)(uintptr_t)(in_edi));
+        t67 = fn_10317500(XI_CAST(unsigned char *, (*out_ecx)), edi, eax, edi, edx, (pnx_esp - 0x10u), &pnx_callee_edi);
         t68 = (*out_ecx);
         t69 = (*out_edx);
         *out_ecx = t68;
@@ -338,7 +340,7 @@ L_103250ac: ;
         t74 = xi_ld32(XI_PTR(unsigned char *, esi) + (156));
         *out_ecx = t71;
         *out_edx = t72;
-        t75 = pnx_gcall_at(pnx_esp, 0x10317500u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t73), (uint32_t)(uintptr_t)(t74), (uint32_t)(uintptr_t)(t67));
+        t75 = fn_10317500(XI_CAST(unsigned char *, (*out_ecx)), t73, eax, edi, edx, (pnx_esp - 0x10u), &pnx_callee_edi);
         t76 = (*out_ecx);
         t77 = (*out_edx);
         *out_ecx = t76;
@@ -352,7 +354,7 @@ L_103250ac: ;
         t82 = xi_ld32(XI_PTR(unsigned char *, esi) + (160));
         *out_ecx = t79;
         *out_edx = t80;
-        t83 = pnx_gcall_at(pnx_esp, 0x10317500u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t81), (uint32_t)(uintptr_t)(t82), (uint32_t)(uintptr_t)(t75));
+        t83 = fn_10317500(XI_CAST(unsigned char *, (*out_ecx)), t81, eax, edi, edx, (pnx_esp - 0x10u), &pnx_callee_edi);
         t84 = (*out_ecx);
         t85 = (*out_edx);
         *out_ecx = t84;
@@ -366,7 +368,7 @@ L_103250ac: ;
         t90 = xi_ld32(XI_PTR(unsigned char *, esi) + (164));
         *out_ecx = t87;
         *out_edx = t88;
-        t91 = pnx_gcall_at(pnx_esp, 0x10317500u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t89), (uint32_t)(uintptr_t)(t90), (uint32_t)(uintptr_t)(t83));
+        t91 = fn_10317500(XI_CAST(unsigned char *, (*out_ecx)), t89, eax, edi, edx, (pnx_esp - 0x10u), &pnx_callee_edi);
         t92 = (*out_ecx);
         t93 = (*out_edx);
         *out_edx = t93;

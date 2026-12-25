@@ -106,7 +106,7 @@ E_10128086:
     *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-80));
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(12));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xb0u);
-    t1 = (fn_10313683(XI_CAST(unsigned char *, ebp), 0x1036f128u, (uint32_t)(pnx_sp0_src + (uint32_t)(12)), ebp, edx, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = (fn_10313683(XI_CAST(unsigned char *, (*out_ecx)), ebp, 0x1036f128u, ebp, edx, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     eax = t1;

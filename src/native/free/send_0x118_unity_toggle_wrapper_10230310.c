@@ -45,7 +45,7 @@ E_1023032b:
 E_10230335:
             *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-            t2 = send_0x118_unity_toggle(XI_CAST(unsigned char *, eax), eax, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx);
+            t2 = send_0x118_unity_toggle(XI_CAST(unsigned char *, (*out_ecx)), eax, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx);
             xi_st8(self + (109), (uint8_t)(xi_ld8(self + (110))));
             xi_st8(self + (111), (uint8_t)(0x1eu));
         }

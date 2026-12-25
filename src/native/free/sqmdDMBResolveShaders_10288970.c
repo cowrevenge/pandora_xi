@@ -4,10 +4,10 @@
 #include "SqmdDMB_TraceDelta_10288680.h"
 #include "fn_10314d95_10314d95.h"
 #include "sq_debug_printf_102858b0.h"
+#include "sqmdDMBAlignMem_102886a0.h"
 
-uint32_t sqmdDMBResolveShaders(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t sqmdDMBResolveShaders(unsigned char *self, uint32_t arg1, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -95,12 +95,12 @@ uint32_t eax;
         *out_ecx = (uint32_t)(uintptr_t)(self);
         *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t1 = (SqmdDMB_TraceDelta(esi, &pnx_callee_eax), 0u);
+        t1 = (SqmdDMB_TraceDelta(esi, (uint32_t *)(uintptr_t)(out_eax)), 0u);
         t2 = (*out_ecx);
         t3 = (*out_edx);
         *out_ecx = t2;
         pnx_esp = pnx_sp0_src - 0xcu;
-        fn_10314d95(XI_CAST(unsigned char *, (*out_ecx)), t3, 0x103b90b0u, in_eax, ebx, in_edi, t3, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        *out_eax = fn_10314d95(XI_CAST(unsigned char *, (*out_ecx)), t3, 0x103b90b0u, ebx, in_edi, t3, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t4 = (*out_ecx);
         t5 = (*out_edx);
         ecx = t4;
@@ -108,7 +108,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     }
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t6 = pnx_gcall_at(pnx_esp, 0x102886a0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
+    t6 = sqmdDMBAlignMem(XI_CAST(unsigned char *, (*out_ecx)), esi, eax, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t7 = (*out_edx);
     t8 = xi_ld32(XI_PTR(unsigned char *, arg1) + (56));
     t9 = xi_ld32(XI_PTR(unsigned char *, arg1) + (52));
@@ -167,13 +167,13 @@ L_102889c5: ;
         *out_ecx = ecx;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0xcu;
-        t17 = (SqmdDMB_TraceDelta(esi, &pnx_callee_eax), 0u);
+        t17 = (SqmdDMB_TraceDelta(esi, (uint32_t *)(uintptr_t)(out_eax)), 0u);
         t18 = (*out_ecx);
         t19 = (*out_edx);
         *out_ebx = ebx;
         *out_ecx = t18;
         pnx_esp = pnx_sp0_src - 0x10u;
-        fn_10314d95(XI_CAST(unsigned char *, (*out_ecx)), t19, 0x103b9094u, in_eax, ebx, in_edi, t19, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        *out_eax = fn_10314d95(XI_CAST(unsigned char *, (*out_ecx)), t19, 0x103b9094u, ebx, in_edi, t19, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t20 = (*out_ecx);
         t21 = (*out_edx);
         ecx = t20;
@@ -217,13 +217,13 @@ L_10288a41: ;
         *out_ecx = ecx;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0xcu;
-        t28 = (SqmdDMB_TraceDelta(esi, &pnx_callee_eax), 0u);
+        t28 = (SqmdDMB_TraceDelta(esi, (uint32_t *)(uintptr_t)(out_eax)), 0u);
         t29 = (*out_ecx);
         t30 = (*out_edx);
         *out_ebx = ebx;
         *out_ecx = t29;
         pnx_esp = pnx_sp0_src - 0x10u;
-        fn_10314d95(XI_CAST(unsigned char *, (*out_ecx)), t30, 0x103b9074u, in_eax, ebx, in_edi, t30, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        *out_eax = fn_10314d95(XI_CAST(unsigned char *, (*out_ecx)), t30, 0x103b9074u, ebx, in_edi, t30, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t31 = (*out_ecx);
         t32 = (*out_edx);
         ecx = t31;
@@ -307,13 +307,13 @@ L_10288aa1: ;
         *out_ecx = ecx;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x4u;
-        t63 = (SqmdDMB_TraceDelta(esi, &pnx_callee_eax), 0u);
+        t63 = (SqmdDMB_TraceDelta(esi, (uint32_t *)(uintptr_t)(out_eax)), 0u);
         t64 = (*out_ecx);
         t65 = (*out_edx);
         *out_ebx = ebx;
         *out_ecx = t64;
         pnx_esp = pnx_sp0_src - 0x10u;
-        fn_10314d95(XI_CAST(unsigned char *, (*out_ecx)), t65, 0x103b9058u, in_eax, ebx, in_edi, t65, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        *out_eax = fn_10314d95(XI_CAST(unsigned char *, (*out_ecx)), t65, 0x103b9058u, ebx, in_edi, t65, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t66 = (*out_ecx);
         t67 = (*out_edx);
         ecx = t66;
@@ -323,7 +323,7 @@ L_10288aa1: ;
     goto L_10288b66;
 L_10288b79: ;
     pnx_esp = pnx_sp0_src - 0x8u;
-    sq_debug_printf(0x103b9028u, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    *out_eax = sq_debug_printf(0x103b9028u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     *out_ebx = in_ebx;
     return 0u;
     return eax;

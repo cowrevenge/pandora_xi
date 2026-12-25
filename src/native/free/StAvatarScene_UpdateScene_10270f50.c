@@ -5,11 +5,15 @@
 #include "SqMatrix4_ScaleAxes_102806d0.h"
 #include "SqQuatMul_Mul_1027b190.h"
 #include "StAvatar_ApplyEffectFlags_10271610.h"
+#include "StAvatar_UpdateModels_1026e5b0.h"
 #include "sqxfXformTD_Update_1026e210.h"
 
 void StAvatarScene_UpdateScene(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -88,7 +92,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
 ;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x4u;
-    pnx_gcall_at(pnx_esp, 0x1026e5b0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
+    (StAvatar_UpdateModels(XI_CAST(unsigned char *, (*out_ecx)), esi, 0u, ebx, edi, edx, esi, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t10 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (4), (uint32_t)((XI_GLOBAL(uint32_t, 0x1099b0f4u))));
     edx = t10;

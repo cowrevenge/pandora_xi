@@ -42,7 +42,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     if (arg1 & 1u)
     {
         pnx_esp = pnx_sp0_src - 0x4u;
-        operator_delete((uint32_t)(uintptr_t)(self), (*out_eax));
+        operator_delete((uint32_t)(uintptr_t)(self), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
         t6 = (*out_edx);
         edx = t6;
     }

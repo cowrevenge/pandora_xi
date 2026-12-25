@@ -5,6 +5,8 @@
 #include "SqVtx_Create_102a9540.h"
 #include "sqMemFree_10276110.h"
 #include "sqMemPoolAlloc_10275da0.h"
+#include "sqVtxCheckFieldSize_102a9910.h"
+#include "sqshTriMeshCalcVertexIndices_102b56d0.h"
 
 void game_in_file_sqshTriMesh(uint32_t pnx_entry, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -74,13 +76,13 @@ E_102b599d:
     t5 = xi_ld32(XI_PTR(unsigned char *, arg1) + (52));
     *out_ecx = t5;
     pnx_esp = pnx_sp0_src - 0xcu;
-    pnx_gcall_at(pnx_esp, 0x102a9910u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(t5), 0u, (uint32_t)(uintptr_t)(arg4), 3u);
+    (sqVtxCheckFieldSize(XI_CAST(unsigned char *, (*out_ecx)), t5, 0u, arg4, 3u, in_df, 0u, edi, edx, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t6 = (*out_ecx);
     t7 = xi_ld32(XI_PTR(unsigned char *, arg1) + (52));
     *out_ecx = t6;
     *out_edx = arg5;
     pnx_esp = pnx_sp0_src - 0x1cu;
-    pnx_gcall_at(pnx_esp, 0x102a9910u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(t7), 1u, (uint32_t)(uintptr_t)(arg5), 3u);
+    (sqVtxCheckFieldSize(XI_CAST(unsigned char *, (*out_ecx)), t7, 1u, arg5, 3u, in_df, 0u, edi, edx, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t8 = (*out_ecx);
     t9 = (*out_edx);
     if (arg6 != 0u)
@@ -149,7 +151,7 @@ E_102b5a30:
         edx = t16;
 E_102b5a47:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-        pnx_gcall_at(pnx_esp, 0x102b56d0u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(arg1), 0u);
+        (pnx_gcall(0x102b56d0u, 0x6u, 0u, (uint32_t)(uintptr_t)(XI_CAST(unsigned char *, (*out_ecx))), (uint32_t)(uintptr_t)(edx), 2u, (uint32_t)(uintptr_t)(arg1), 0u), 0u);
     }
 E_102b5a52:
     *out_ebx = in_ebx;

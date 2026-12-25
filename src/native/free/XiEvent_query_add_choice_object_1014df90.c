@@ -23,7 +23,7 @@ uint32_t eax;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    t1 = Allocator_Generic(0x108u, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+    t1 = Allocator_Generic(0x108u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_edx);
     if (t1 == 0u)
     {
@@ -41,7 +41,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_eax = esi + 4u;
     *out_edx = t4;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t5 = CTkMsgWinData_fn_101284f0(arg1, esi + 4u, 0x80u, 0u, 0u, 0u, (pnx_esp - 0x18u));
+    t5 = CTkMsgWinData_fn_101284f0(arg1, esi + 4u, 0x80u, 0u, 0u, 0u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_ecx));
     t6 = (*out_edx);
     xi_st8(XI_PTR(unsigned char *, esi) + (262), (uint8_t)((uint8_t)t5));
     xi_st16(XI_PTR(unsigned char *, esi) + (260), (uint16_t)((uint16_t)arg2));

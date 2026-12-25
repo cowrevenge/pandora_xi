@@ -8,7 +8,7 @@ const uint32_t arg = xi_ld32(XI_PTR(unsigned char *, 0x103d29e0u + param * 4u));
     const uint32_t target = (XI_GLOBAL(uint32_t, 0x10329188u));
 
     *out_eax = param;
-    pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg));
+    *out_eax = pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg));
 
     *out_edx = (*out_edx);
     return (*out_eax);

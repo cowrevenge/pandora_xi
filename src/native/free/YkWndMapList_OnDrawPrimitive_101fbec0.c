@@ -4,14 +4,14 @@
 #include "CTkMenuCtrlData_GetWindowLocate_10118f70.h"
 #include "XiTextInputContext_getDisplayStringLen_101c6060.h"
 #include "XiTextInputContext_getDisplayString_101c6020.h"
+#include "YkWndFriendMenuMess_fn_101c9d50_101c9d50.h"
 #include "YmMenuShape_ExtraDraw_1011fc80.h"
 
-void YkWndMapList_OnDrawPrimitive(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t *out_ebp, uint32_t *out_edx, uint32_t *out_esi)
+void YkWndMapList_OnDrawPrimitive(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
@@ -58,7 +58,7 @@ uint32_t eax;
     xi_st16(pnx_sp0 + (-4), (uint16_t)(0u));
     xi_st16(pnx_sp0 + (-2), (uint16_t)(0u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x4cu);
-    (CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, t1), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), esi, (pnx_esp - 0x8u), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, t1), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), esi, (pnx_esp - 0x8u), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     xi_st32(pnx_sp0 + (-24), (uint32_t)(0u));
     t2 = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663888u))) + (262));
     xi_st32(pnx_sp0 + (-20), (uint32_t)(t2));
@@ -115,7 +115,7 @@ L_101fbf59: ;
     xi_st32(pnx_sp0 + (-68), (uint32_t)((uint32_t)(int16_t)esi));
     xi_st32(pnx_sp0 + (-72), (uint32_t)((uint32_t)(int16_t)ebp));
     pnx_esp = pnx_sp0_src - 0x28u;
-    (YmMenuShape_ExtraDraw(0u, XI_CAST(unsigned char *, xi_ld32(XI_PTRP(unsigned char *, ebx * 4u + (uint32_t)(uintptr_t)(self) + 0x18u))), (uint32_t)(int16_t)ebp, (uint32_t)(int16_t)esi, 0x3f800000u, 0x3f800000u, 0x80808080u, 0u, 0x44u, 0u, ebx, in_edi, edx, esi, in_fswx, ebp, ebx, in_edi, esi, (pnx_esp - 0x24u), 0x3f800000u, 0x3f800000u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    (YmMenuShape_ExtraDraw(0u, XI_CAST(unsigned char *, xi_ld32(XI_PTRP(unsigned char *, ebx * 4u + (uint32_t)(uintptr_t)(self) + 0x18u))), (uint32_t)(int16_t)ebp, (uint32_t)(int16_t)esi, 0x3f800000u, 0x3f800000u, 0x80808080u, 0u, 0x44u, 0u, ebx, in_edi, edx, esi, in_fswx, ebp, ebx, in_edi, esi, (pnx_esp - 0x24u), 0x3f800000u, 0x3f800000u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     eax = xi_ld32(pnx_sp0 + (-12));
     edx = xi_ld32(pnx_sp0 + (-20));
 L_101fbf87: ;
@@ -184,6 +184,6 @@ L_101fc005: ;
     xi_st32(pnx_sp0 + (-56), (uint32_t)(ebp + 0xfu));
     xi_st32(pnx_sp0 + (-60), (uint32_t)(0x44u));
     pnx_esp = pnx_sp0_src - 0x28u;
-    pnx_gcall_at(pnx_esp, 0x101c9d50u, 0x0u, 0u, 0u, 0u, 5u, 0x44u, (uint32_t)(uintptr_t)(ebp + 0xfu), (uint32_t)(uintptr_t)(esi + 2u), (uint32_t)(uintptr_t)(eax), 0x80808080u);
+    YkWndFriendMenuMess_fn_101c9d50(0u, XI_CAST(struct YkWndFriendMenuMess *, (*out_ecx)), 0x44u, ebp + 0xfu, esi + 2u, eax, 0x80808080u, eax, ebp, ebx, in_edi, esi, in_fswx, in_of, in_pf, in_sf, in_zf, eax, (pnx_esp - 0x18u), 0x44u, ebp + 0xfu, esi + 2u, eax, 0x80808080u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     goto L_101fc028;
 }

@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100ebeb0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcItemListReqSet_100ebeb0.h"
+#include "gcZoneSendQueSearch_100fc3c0.h"
 
 uint32_t gcItemListReqSet(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_edi, uint32_t in_edx, uint32_t machine_edi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
@@ -34,7 +35,7 @@ E_100ebeb9:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = pnx_gcall_at(pnx_esp, 0x100fc3c0u, 0x0u, 0u, 0u, 0u, 3u, 0x39u, 0u, 0u);
+    t1 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 0x39u, 0u, 0u, (*out_ecx), edi, edx, edx, 0x39u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 != 0u)

@@ -110,7 +110,7 @@ E_10319544:
     t8 = xi_ld32(XI_PTR(unsigned char *, arg1) + (16));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t9 = free_read_103195e1(XI_CAST(unsigned char *, ecx), t8, t7, t6, (*out_eax), edi, edx, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t9 = free_read_103195e1(XI_CAST(unsigned char *, ecx), t8, t7, t6, edi, edx, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t10 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, arg1) + (4), (uint32_t)(t9));
     if (t9 == 0u)

@@ -5,6 +5,7 @@
 #include "XiFileImpl_ctor_101be790.h"
 #include "XiFileImpl_fn_101bf8b0_101bf8b0.h"
 #include "XiFileImpl_init_101be900.h"
+#include "pol_viewer_api_slot_124c_103114a2.h"
 
 uint32_t XiFileManager_fileSystemInit(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -59,7 +60,7 @@ E_101c4590:
     xi_st32(pnx_sp0 + (-596), (uint32_t)(0x5f4u));
     xi_st8(self + (16), (uint8_t)(0u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x248u);
-    t1 = Allocator_Generic(0x5f4u, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+    t1 = Allocator_Generic(0x5f4u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     eax = t1;
 E_101c45ab:
     if (eax == 0u)
@@ -142,7 +143,7 @@ E_101c460a:
     xi_st32(pnx_sp0 + (-612), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-288))));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x254u;
-    t8 = pnx_gcall_at(pnx_esp, 0x103114a2u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-288))), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-580))), 0x100u, 1u);
+    t8 = (pol_viewer_api_slot_124c(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     eax = t8;
 E_101c4636:
     if ((int32_t)eax < 0)

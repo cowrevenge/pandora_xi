@@ -40,7 +40,7 @@ E_10177150:
     of = 0u;
     while (ecx) { { uint8_t a = (uint8_t)eax, b = xi_ld8(XI_PTR(unsigned char *, edi) + (0)), r = (uint8_t)(a - b); cf = a < b; of = ((a ^ b) & (a ^ r)) >> 7 & 1u; af = ((a ^ b ^ r) >> 4) & 1u; zf = r == 0; sf = (r >> 7) & 1u; pf = PARITY(r); } edi += (in_df ? (uint32_t)-1 : 1u); ecx--; if (zf) break; }
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t1 = Mem_AllocObject(XI_CAST(unsigned char *, ~ecx - 1u), ~ecx, 4u, in_edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx));
+    t1 = Mem_AllocObject(XI_CAST(unsigned char *, ~ecx - 1u), ~ecx, 4u, in_edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     eax = t1;
     ebx = ~ecx;
 E_10177171:

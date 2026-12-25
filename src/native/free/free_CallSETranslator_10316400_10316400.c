@@ -52,7 +52,7 @@ E_10316400:
     *out_eax = arg1;
     t2 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x44u);
-    t3 = (uint32_t)(uintptr_t)(free_getptd_1031a04d((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, 0u, in_edx, 0u, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
+    t3 = (uint32_t)(uintptr_t)(free_getptd_1031a04d((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, 0u, 0u, in_edx, 0u, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
     t4 = (*out_ecx);
     t5 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0x4cu;

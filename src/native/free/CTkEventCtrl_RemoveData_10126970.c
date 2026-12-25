@@ -123,7 +123,7 @@ L_101269a3: ;
         t8 = (*out_ecx);
         t9 = (*out_edx);
         xi_st32(pnx_sp0 + (-20), (uint32_t)(arg1));
-        t10 = operator_delete(arg1, (*out_eax));
+        t10 = operator_delete(arg1, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
         t11 = (*out_edx);
         eax = t10;
         edx = t11;

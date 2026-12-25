@@ -36,7 +36,7 @@ uint32_t eax;
         {
             *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-            KmItem_Save((unsigned char *)(uintptr_t)(uintptr_t)(self), arg1, 0u, 0u, 0u, 0u, 0u, edi, esi, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+            *out_eax = (uint32_t)(uintptr_t)(KmItem_Save((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, 0u, 0u, 0u, 0u, 0u, edi, esi, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)));
             t1 = (*out_ecx);
             t2 = (*out_edx);
             ecx = t1;
@@ -46,7 +46,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         {
             *out_ebx = (uint32_t)(uintptr_t)(self);
             pnx_esp = pnx_sp0_src - 0x4u;
-            KmItem_KmItem_save_user_data((struct KmItem *)(uintptr_t)(uintptr_t)(self), arg2, 0u, 0u, 0u, 0u, edi, edx, esi, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
+            *out_eax = (uint32_t)(uintptr_t)(KmItem_KmItem_save_user_data((struct KmItem *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg2, 0u, 0u, 0u, 0u, edi, edx, esi, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)));
             t3 = (*out_ecx);
             t4 = (*out_edx);
             ecx = t3;
@@ -64,7 +64,7 @@ L_1021c135: ;
             eax = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
             *out_eax = eax;
             pnx_esp = pnx_sp0_src - 0x4u;
-            t5 = operator_delete(eax, (*out_eax));
+            t5 = operator_delete(eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
             t6 = (*out_ecx);
             t7 = (*out_edx);
             xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(0u));

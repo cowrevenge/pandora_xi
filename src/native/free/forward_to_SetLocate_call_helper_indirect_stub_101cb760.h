@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t forward_to_SetLocate_call_helper_indirect_stub(uint32_t in_eax, uint32_t *out_edx);
+uint32_t forward_to_SetLocate_call_helper_indirect_stub(uint32_t *out_eax, uint32_t *out_edx);

@@ -4,6 +4,7 @@
 #include "Allocator_Generic_10311bfb.h"
 #include "ntTcpClientInit_do_nt_queue_push_1026d886.h"
 #include "ntTcp_init_socket_state_1026d72c.h"
+#include "nt_thread_create_1026d9d1.h"
 #include "tcpCloseList_1026cc50.h"
 
 uint32_t ntTcpDLLRequestCreateObject_inner_step_step_tcpCloseList(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -83,7 +84,7 @@ E_101152fc:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0x4f1b0u));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t4 = Allocator_Generic(0x4f1b0u, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+    t4 = Allocator_Generic(0x4f1b0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t5 = (*out_ecx);
     t6 = (*out_edx);
     eax = t4;
@@ -93,7 +94,7 @@ E_10115306:
     xi_st32(pnx_sp0 + (-32), (uint32_t)(0x1a34u));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x14u;
-    t7 = Allocator_Generic(0x1a34u, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+    t7 = Allocator_Generic(0x1a34u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     esi = eax;
     eax = t7;
 E_10115312:
@@ -197,7 +198,7 @@ E_10115463:
     *out_ecx = ecx;
     *out_edx = esi + 0x16d1u;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
-    t21 = (ntTcpClientInit_do_nt_queue_push(0u, esi + 0x2f0d4u, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), esi + 0x16d1u, 1u, 0x400u, 0x10u, 0x10u, edx, (pnx_esp - 0x20u), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), esi + 0x16d1u, &pnx_callee_af, &pnx_callee_cf, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), 0u);
+    t21 = (ntTcpClientInit_do_nt_queue_push(0u, esi + 0x2f0d4u, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), esi + 0x16d1u, 1u, 0x400u, 0x10u, 0x10u, (pnx_esp - 0x20u), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), esi + 0x16d1u, &pnx_callee_af, &pnx_callee_cf, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), 0u);
     t22 = (*out_ecx);
     t23 = (*out_edx);
     eax = t21;
@@ -217,7 +218,7 @@ E_1011549d:
     xi_st32(pnx_sp0 + (-32), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-36), (uint32_t)(esi + 0x3f12cu));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
-    pnx_gcall_at(pnx_esp, 0x1026d9d1u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(esi + 0x3f12cu), 0u, 1u);
+    (nt_thread_create(0u, XI_CAST(unsigned char *, (*out_ecx)), esi + 0x3f12cu, 0u, 1u, ebp, edx, esi, (pnx_esp - 0x10u), &pnx_callee_af, &pnx_callee_cf, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), 0u);
 E_101154ac:
     xi_st32(XI_PTR(unsigned char *, esi) + (324008), (uint32_t)(1u));
     *out_ebx = xi_ld32(pnx_sp0 + (-12));

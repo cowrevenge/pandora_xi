@@ -226,7 +226,7 @@ E_1024d8d2:
             *out_ecx = ecx;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x8u;
-            t10 = (StAvatar_ApplyChannels(arg1, eax, edi, (*out_edx), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t10 = (StAvatar_ApplyChannels(arg1, eax, edi, (*out_edx), 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t11 = (*out_ecx);
             t12 = (*out_edx);
             eax = t10;
@@ -293,7 +293,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
 E_1024d920:
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x10u;
-            (StAvatarRegisterHead(0u, XI_CAST(unsigned char *, ecx), arg1, in_cf, in_df, eax, in_ebp, ebx, edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, ebx, edi, in_esi, (pnx_esp - 0x8u), arg1, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            *out_eax = (StAvatarRegisterHead(0u, XI_CAST(unsigned char *, ecx), arg1, in_cf, in_df, eax, in_ebp, ebx, edi, (*out_edx), in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_ebp, ebx, edi, in_esi, (pnx_esp - 0x8u), arg1, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
             t22 = (*out_ecx);
             t23 = (*out_edx);
             ecx = t22;
@@ -315,7 +315,7 @@ E_1024d937:
             *out_ecx = ecx;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x18u;
-            pnx_gcall_at(pnx_esp, 0x102507b0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg1), 0u, (uint32_t)(uintptr_t)(arg1));
+            *out_eax = pnx_gcall_at(pnx_esp, 0x102507b0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg1), 0u, (uint32_t)(uintptr_t)(arg1));
             t28 = (*out_ecx);
             t29 = (*out_edx);
             ecx = t28;
@@ -375,7 +375,7 @@ E_1024d98f:
             *out_ecx = ecx;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x1cu;
-            t39 = (format_job_code(arg1, 0u, edi, edx, 0u, edi, 0u, (pnx_esp - 0x8u), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            t39 = (format_job_code(arg1, 0u, edi, edx, 0u, edi, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
             t40 = (*out_ecx);
             t41 = (*out_edx);
             eax = t39;
@@ -425,7 +425,7 @@ E_1024d9bb:
             {
 E_1024d9c0:
                 pnx_esp = pnx_sp0_src - 0xcu;
-                StAvatar_SetTransition(arg1, 0x3f800000u, 0x14u, (pnx_esp - 0x10u), 0x3f800000u, &pnx_callee_st, &pnx_callee_top, 0u);
+                *out_eax = StAvatar_SetTransition(arg1, 0x3f800000u, 0x14u, (pnx_esp - 0x10u), 0x3f800000u, &pnx_callee_st, &pnx_callee_top, 0u);
 E_1024d9cd:
                 t51 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
                 xi_st32(XI_PTR(unsigned char *, arg1) + (44), (uint32_t)(0x411au));

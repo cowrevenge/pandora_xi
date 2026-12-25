@@ -7,8 +7,10 @@
 #include "sq_debug_printf_102858b0.h"
 #include "sqmdDMBAlignMem_102886a0.h"
 #include "sqsdAniso_BakeOntoShape_10299630.h"
+#include "sqsdGlow_BakeOntoShape_10299ad0.h"
 #include "sqsdSampling_BakeOntoShape_10299270.h"
 #include "sqshBuildSQO_10299b50.h"
+#include "sqshSpherigonConvert_10290fe0.h"
 
 uint32_t sqmdDMBBuildShapes(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -143,7 +145,7 @@ E_10288e98:
         *out_ecx = ecx;
         pnx_esp = pnx_sp0_src - 0x14u;
 
-        t4 = fn_10314d95(XI_CAST(unsigned char *, (*out_ecx)), edx, 0x103b9244u, (*out_eax), ebx, 0u, edx, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        t4 = fn_10314d95(XI_CAST(unsigned char *, (*out_ecx)), edx, 0x103b9244u, ebx, 0u, edx, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t5 = (*out_ecx);
         t6 = (*out_edx);
         eax = t4;
@@ -157,7 +159,7 @@ E_10288ea7:
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x10u;
 
-    t7 = sqmdDMBAlignMem(XI_CAST(unsigned char *, esi), esi, eax, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t7 = sqmdDMBAlignMem(XI_CAST(unsigned char *, (*out_ecx)), esi, eax, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t8 = (*out_ecx);
     t9 = (*out_edx);
     eax = t7;
@@ -268,7 +270,7 @@ E_10288f75:
     t34 = arg_0x8;
     pnx_esp = pnx_sp0_src - 0x10u;
 
-    t35 = sqmdDMBAlignMem(XI_CAST(unsigned char *, t33), t33, eax, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t35 = sqmdDMBAlignMem(XI_CAST(unsigned char *, (*out_ecx)), t33, eax, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t36 = (*out_ecx);
     t37 = (*out_edx);
     eax = t35;
@@ -324,7 +326,7 @@ E_10288f2f:
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x10u;
 
-    t21 = pnx_gcall_at(pnx_esp, 0x10290fe0u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(esi));
+    t21 = sqshSpherigonConvert(XI_CAST(unsigned char *, (*out_ecx)), eax, esi, ebx, 0u, edx, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t22 = (*out_ecx);
     t23 = (*out_edx);
     eax = t21;
@@ -339,7 +341,7 @@ E_10288f38:
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x10u;
 
-    t18 = pnx_gcall_at(pnx_esp, 0x10299ad0u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(esi));
+    t18 = sqsdGlow_BakeOntoShape(XI_CAST(unsigned char *, (*out_ecx)), eax, esi, 0u, edx, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t19 = (*out_ecx);
     t20 = (*out_edx);
     eax = t18;

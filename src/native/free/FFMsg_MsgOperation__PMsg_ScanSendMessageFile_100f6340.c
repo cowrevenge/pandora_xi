@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FFMsg_MsgOperation__PMsg_ScanSendMessageFile_100f6340.h"
 #include "FFMsg_MsgOperation_scanMessageFile_100f5f70.h"
+#include "sqPlayOnlineGetDirectoryName_1030ff10.h"
 
 void FFMsg_MsgOperation__PMsg_ScanSendMessageFile(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_sf, uint32_t machine_edi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -50,7 +51,7 @@ E_100f634e:
         *out_eax = eax;
         *out_edx = arg1 + 0xc48u;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-        t1 = pnx_gcall_at(pnx_esp, 0x1030ff10u, 0x0u, 0u, 0u, 0u, 4u, 6u, (uint32_t)(uintptr_t)(arg1 + 0xc48u), 0x200u, 0u);
+        t1 = (sqPlayOnlineGetDirectoryName(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
         t2 = (*out_edx);
         eax = t1;
         edx = t2;

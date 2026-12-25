@@ -313,7 +313,7 @@ E_101489f9:
                 *out_ebx = t25;
                 *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-16));
                 pnx_esp = pnx_sp0_src - 0x40u;
-                fn_10312031(0u, XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-16))), 0x103718bcu, t25, ebp, edx, esi, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+                fn_10312031(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), 0x103718bcu, ebp, edx, esi, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
                 t26 = (*out_edx);
                 xi_st32(pnx_sp0 + (-88), (uint32_t)(0x3f800000u));
                 xi_st32(pnx_sp0 + (-92), (uint32_t)(0x3f800000u));

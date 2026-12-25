@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1019c4f0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "TextInputFiles_RunPairB_1019c4f0.h"
+#include "sqPolconSetNonOperationFunc_10311413.h"
 #include "sqPolconSetNonOperationTimeEnable_103113c6.h"
 
 void TextInputFiles_RunPairB(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
@@ -22,7 +23,7 @@ uint32_t eax;
 E_1019c4f0:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
-    t1 = (sqPolconSetNonOperationTimeEnable(XI_CAST(unsigned char *, 0u), edx), 0u);
+    t1 = (sqPolconSetNonOperationTimeEnable(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     eax = t1;
@@ -30,7 +31,7 @@ E_1019c4f0:
     edx = t3;
 E_1019c4f7:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    pnx_gcall_at(pnx_esp, 0x10311413u, 0x0u, 0u, 0u, 0u, 2u, 0u, 0u);
+    (sqPolconSetNonOperationFunc(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
 E_1019c500:
     return;
 }

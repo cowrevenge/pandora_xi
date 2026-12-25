@@ -6,7 +6,6 @@
 uint32_t send_0x0C1_trust_ascension_points_wrapper(uint32_t param1, uint32_t param2, uint32_t eax, uint32_t ecx, uint32_t entry_eax, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
 if ((param2 & 0xFFu) == 0u)
     {
@@ -18,7 +17,7 @@ if ((param2 & 0xFFu) == 0u)
     *out_eax = param1;
 
     /* push eax; call 0x100e50d0; pop ecx */
-    send_0x0C1_trust_ascension_points(XI_CAST(unsigned char *, param1), param1, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, &pnx_callee_edx);
+    *out_eax = send_0x0C1_trust_ascension_points(XI_CAST(unsigned char *, (*out_ecx)), param1, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx);
     *out_ecx = param1;
 
     return (*out_eax);

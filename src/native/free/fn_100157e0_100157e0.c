@@ -21,6 +21,7 @@
 #include "main_inner_step_g_10001e10.h"
 #include "main_set_global_helper_10016490.h"
 #include "main_step_os_version_service_pack_string_10015f80.h"
+#include "parse_sound_command_line_10002b20.h"
 #include "pol_viewer_api_slot_694_103107be.h"
 #include "registry_read_region_code_100160c0.h"
 
@@ -228,7 +229,7 @@ E_10015824:
         xi_st32(XI_PTR(unsigned char *, t7) + (4), (uint32_t)(t8));
         *out_eax = t6;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-        t9 = pnx_gcall_at(pnx_esp, 0x103107beu, 0x0u, 0u, 0u, 0u, 0u);
+        t9 = (pol_viewer_api_slot_694(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
         eax = t9;
 E_10015846:
         xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10456a28u))) + (12), (uint32_t)(eax));
@@ -240,7 +241,7 @@ E_10015846:
         *out_ecx = t12;
         *out_edx = t10;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-        t13 = pnx_gcall_at(pnx_esp, 0x10002b20u, 0x0u, 0u, 0u, 0u, 0u);
+        t13 = parse_sound_command_line(0u, XI_CAST(unsigned char *, (*out_ecx)), ebp, edi, edx, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t14 = (*out_ecx);
         t15 = (*out_edx);
         eax = t13;
@@ -391,7 +392,7 @@ E_1001596a:
                                         {
 E_10015973:
                                         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-                                            (main_inner_step_a(0u, XI_CAST(unsigned char *, ecx), eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
+                                            *out_eax = (main_inner_step_a(0u, XI_CAST(unsigned char *, ecx), eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
                                             t47 = (*out_ecx);
                                             ecx = t47;
                                         }
@@ -443,7 +444,7 @@ E_100159b1:
 E_100159b6:
                         *out_edx = edx;
                     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-                        (App_SetErrorCode(0u), 0u);
+                        *out_eax = (App_SetErrorCode(0u), 0u);
                         t59 = (*out_edx);
                         edx = t59;
 E_100159bd:
@@ -507,7 +508,7 @@ E_10015a15:
                         *out_ebx = ebx;
                         *out_ecx = ecx;
                     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-                        (main_inner_step_f(0u, 0u, eax, ebx, edi, esi, 0u, 0u, 0u, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                        *out_eax = (main_inner_step_f(0u, 0u, eax, ebx, edi, esi, 0u, 0u, 0u, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                         t72 = (*out_ecx);
                         ecx = t72;
 E_10015a1a:
@@ -611,7 +612,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
     edx = t96;
 E_10015a88:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-    (main_inner_step_g(eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = (main_inner_step_g((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
 E_10015a8d:
     *out_ebx = in_ebx;
     *out_esi = in_esi;
@@ -623,7 +624,7 @@ E_10015a95:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-    (App_SetErrorCode(0x7d1u), 0u);
+    *out_eax = (App_SetErrorCode(0x7d1u), 0u);
     t67 = (*out_ecx);
     t68 = (*out_edx);
     ecx = t67;

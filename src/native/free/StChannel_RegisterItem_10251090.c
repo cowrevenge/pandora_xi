@@ -119,7 +119,7 @@ E_102510c2:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    (Mdl_UpdateEntryFlags(eax, 0x200u, 1u), 0u);
+    *out_eax = (Mdl_UpdateEntryFlags(eax, 0x200u, 1u), 0u);
     t7 = (*out_ecx);
     t8 = (*out_edx);
     ecx = t7;
@@ -162,7 +162,7 @@ E_10251103:
     xi_st32(pnx_sp0 + (-16), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
     *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(4));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    Mdl_GetEntryTable((uint32_t)(pnx_sp0_src + (uint32_t)(4)), 0u);
+    *out_eax = Mdl_GetEntryTable((uint32_t)(pnx_sp0_src + (uint32_t)(4)), 0u);
     t16 = (*out_ecx);
     ecx = t16;
 E_1025110f:

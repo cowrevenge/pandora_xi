@@ -2,15 +2,15 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiDoorActor_InitCloseDoor_100ad130.h"
 #include "Scheduler_Execute_10056c70.h"
+#include "SqsSePlay_10072290.h"
 #include "VCalibrate2_fn_1017ac40_1017ac40.h"
 #include "XiDoorActor_ActivateEntModel_100acd30.h"
 #include "YmResourceFile_FindResourceUnder_100724c0.h"
 #include "YmScheduler_CalcTotalFrame_10056ae0.h"
 
-void XiDoorActor_InitCloseDoor(unsigned char *self, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void XiDoorActor_InitCloseDoor(unsigned char *self, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x1cu;
 uint32_t eax;
@@ -47,7 +47,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-20), (uint32_t)(1u));
     xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-4))));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x20u);
-    pnx_gcall_at(pnx_esp, 0x10072290u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-4))), 1u, (uint32_t)(uintptr_t)(t1));
+    SqsSePlay(XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), 1u, t1, 0u, 0u, edi, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
     if ((uint32_t)(uintptr_t)(self) == 0u)
     {
     eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
@@ -85,7 +85,7 @@ L_100ad17b: ;
         t8 = xi_ld32(XI_PTR(unsigned char *, t4) + (124));
         xi_st32(self + (2172), (uint32_t)(t8));
         *out_edx = t7;
-        (XiDoorActor_ActivateEntModel((unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, edx, (pnx_esp - 0x8u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (XiDoorActor_ActivateEntModel((unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t9 = (*out_edx);
         xi_st32(pnx_sp0 + (-16), (uint32_t)(1u));
         t10 = xi_ld32(self + (2156));

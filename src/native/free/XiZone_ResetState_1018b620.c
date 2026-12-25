@@ -31,7 +31,7 @@ uint32_t eax;
     uint32_t t9;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = ActorBase_ReleaseQueued((*out_edx), eax, eax);
+    t1 = ActorBase_ReleaseQueued((*out_edx), eax, &pnx_callee_eax);
     t2 = (*out_edx);
     t3 = (uint32_t)(uintptr_t)((ZoneMap_ReleaseChain((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t1, t2, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
     t4 = (*out_edx);
@@ -46,7 +46,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t10 = (*out_edx);
     xi_st16(self + (460), (uint16_t)(0u));
     t11 = (XI_GLOBAL(uint32_t, 0x10631f24u));
-    (VCalibrate2_fn_10178f70(t11, eax, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (VCalibrate2_fn_10178f70(t11, 0u, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t12 = (*out_ecx);
     xi_st32(self + (428), (uint32_t)(0u));
     if ((XI_GLOBAL(uint32_t, 0x104568fcu)) == 0u)

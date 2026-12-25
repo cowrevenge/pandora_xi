@@ -33,7 +33,7 @@ uint32_t eax;
          * set to [eax], as the original does before the jmp.
          */
         *out_ecx = ecx;
-        return KzObject_KzObject_set_parts_flag_off(XI_CAST(struct KzObject *, arg_0x4), arg_0x4, 0u, (pnx_esp - 0x8u), &pnx_callee_edx);
+        return KzObject_KzObject_set_parts_flag_off(XI_CAST(struct KzObject *, (*out_ecx)), arg_0x4, 0u, (pnx_esp - 0x8u), &pnx_callee_edx);
     }
 
     /* 1002c75b: xor al, al */

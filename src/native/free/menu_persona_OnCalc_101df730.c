@@ -17,6 +17,7 @@
 void menu_persona_OnCalc(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x34u;
 uint32_t eax;
@@ -203,7 +204,7 @@ E_101df77b:
         *out_eax = eax;
         t2 = (XI_GLOBAL(uint32_t, 0x106631e8u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
-        t3 = (CTkMenuResource_get_entry(t2, edi, eax, ebp, ebx, edi, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t3 = (CTkMenuResource_get_entry(t2, edi, ebp, ebx, edi, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         t4 = (*out_ecx);
         t5 = (*out_edx);
         if (t3 == 0u)
@@ -410,7 +411,7 @@ E_101df89f:
             *out_eax = eax;
             t39 = (XI_GLOBAL(uint32_t, 0x106631e8u));
             pnx_esp = pnx_sp0_src - 0x24u;
-            t40 = (CTkMenuResource_get_entry(t39, ebp, eax, ebp, ebx, edi, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t40 = (CTkMenuResource_get_entry(t39, ebp, ebp, ebx, edi, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
             t41 = (*out_ecx);
             t42 = (*out_edx);
             t43 = xi_ld8(self + (93));

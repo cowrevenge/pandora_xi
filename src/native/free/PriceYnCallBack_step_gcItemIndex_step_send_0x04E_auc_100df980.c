@@ -53,7 +53,7 @@ uint32_t eax;
     *out_edx = t2;
     t3 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t4 = send_0x04E_auc(4u, 0u);
+    t4 = send_0x04E_auc(4u, 0u, &pnx_callee_ecx);
     t5 = (*out_edx);
     if (t4 == 0u)
     {

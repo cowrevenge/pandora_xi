@@ -209,7 +209,7 @@ E_1023d13d:
     *out_ecx = ecx;
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xa754u - 0x10376470u);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t7 = pnx_gcall_at(pnx_esp, 0x1031091eu, 0x0u, 0u, 0u, 0u, 0u);
+    t7 = (pol_viewer_api_slot_73c(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     t8 = (*out_ecx);
     t9 = (*out_edx);
     eax = t7;

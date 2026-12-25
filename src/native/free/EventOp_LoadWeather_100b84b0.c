@@ -116,7 +116,7 @@ E_100b854d:
     edx = t9;
 E_100b855f:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    operator_delete(esi, (*out_eax));
+    operator_delete(esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
     xi_st16(self + (598), (uint16_t)((uint16_t)(xi_ld16(self + (598)) + 6u)));
     xi_st8(self + (602), (uint8_t)(1u));
     *out_esi = in_esi;

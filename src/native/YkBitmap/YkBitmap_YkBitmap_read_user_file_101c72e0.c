@@ -8,6 +8,7 @@
 
 uint32_t YkBitmap_YkBitmap_read_user_file(uint32_t pnx_entry, struct YkBitmap *self, uint32_t arg1, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x2cu;
 uint32_t eax;
@@ -55,7 +56,7 @@ E_101c72e0:
         eax = (self->field_0xc);
 E_101c72ef:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
-        (YkBitmap_YkBitmap_Free((uint32_t)(uintptr_t)(self), eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        *out_eax = (YkBitmap_YkBitmap_Free((uint32_t)(uintptr_t)(self), eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         t1 = (*out_edx);
         edx = t1;
     }
@@ -100,7 +101,7 @@ E_101c7339:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(t6));
     *out_eax = t4 * (uint16_t)t5;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t7 = Allocator_Generic(t6, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+    t7 = Allocator_Generic(t6, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t8 = (*out_edx);
     self->field_0xc = (uint32_t)(t7);
 ;
@@ -124,7 +125,7 @@ E_101c7339:
     edx = t10;
 E_101c737e:
     pnx_esp = pnx_sp0_src - 0x18u;
-    (YkBitmap_YkBitmap_Free((uint32_t)(uintptr_t)(self), eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = (YkBitmap_YkBitmap_Free((uint32_t)(uintptr_t)(self), eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     *out_ebx = xi_ld32(pnx_sp0 + (-16));
     *out_esi = xi_ld32(pnx_sp0 + (-20));
     *out_edi = xi_ld32(pnx_sp0 + (-24));
@@ -152,7 +153,7 @@ E_101c73a8:
 L_101c73b3: ;
 E_101c73b3:
     pnx_esp = pnx_sp0_src - 0x18u;
-    (YkBitmap_YkBitmap_Free((uint32_t)(uintptr_t)(self), eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = (YkBitmap_YkBitmap_Free((uint32_t)(uintptr_t)(self), eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     *out_ebx = xi_ld32(pnx_sp0 + (-16));
     *out_esi = xi_ld32(pnx_sp0 + (-20));
     *out_edi = xi_ld32(pnx_sp0 + (-24));

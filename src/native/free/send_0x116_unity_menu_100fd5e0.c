@@ -18,7 +18,7 @@ void send_0x116_unity_menu(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ec
         *out_eax = (uint32_t)(0); return;
       }
       xi_st32(XI_PTR(unsigned char *, iVar1) + (4), (uint32_t)(param_1 & 0xff));
-      (enQueSet(iVar1, 8, 0, &pnx_callee_edx), 0u);
+      *out_eax = (enQueSet(iVar1, 8, 0, &pnx_callee_edx), 0u);
       *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;
 /* COW_LIFTED END */
 }

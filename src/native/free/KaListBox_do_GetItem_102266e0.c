@@ -166,7 +166,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
                     *out_eax = xi_ld32(XI_PTR(unsigned char *, ebx) + (0));
                     t19 = xi_ld32(XI_PTR(unsigned char *, ebx) + (0));
                     pnx_esp = pnx_sp0_src - 0x10u;
-                    t20 = (MenuPanels_singleton_wrapper(t19, eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
+                    t20 = (MenuPanels_singleton_wrapper(t19, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx)), 0u);
                     t21 = (*out_ecx);
                     t22 = (*out_edx);
                     if (t20 == 0u)

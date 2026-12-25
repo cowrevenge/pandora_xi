@@ -1,8 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100f40c0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FFMsg_MsgOperation_fileRead_100f40c0.h"
+#include "pol_viewer_api_slot_e64_10310ebf.h"
 #include "pol_viewer_api_slot_e68_10310eca.h"
 #include "pol_viewer_api_slot_e6c_10310ed5.h"
+#include "pol_viewer_api_slot_e78_10310ef6.h"
+#include "pol_viewer_api_slot_e7c_10310f01.h"
 
 uint32_t FFMsg_MsgOperation_fileRead(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t in_esi, uint32_t in_sf, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -93,7 +96,7 @@ E_100f40e0:
     xi_st32(pnx_sp0 + (-12), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xe48u));
     *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xe48u);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t20 = (uint32_t)(uintptr_t)(pnx_gcall_at(pnx_esp, 0x10310ebfu, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xe48u)), 1u));
+    t20 = (pol_viewer_api_slot_e64(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     xi_st32(self + (520), (uint32_t)(t20));
     if ((int32_t)t20 >= 0) goto L_100f4112;
     eax = t20;
@@ -119,7 +122,7 @@ E_100f412f:
     *out_ecx = t2;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t3 = (pol_viewer_api_slot_e68(XI_CAST(unsigned char *, t2), edx), 0u);
+    t3 = (pol_viewer_api_slot_e68(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     t4 = (*out_ecx);
     t5 = (*out_edx);
     if (t3 != 0u)
@@ -150,7 +153,7 @@ E_100f4157:
 L_100f41cd: ;
 E_100f41cd:
     pnx_esp = pnx_sp0_src - 0x8u;
-    pnx_gcall_at(pnx_esp, 0x10310ed5u, 0x0u, 0u, 0u, 0u, 0u);
+    (pol_viewer_api_slot_e6c(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     xi_st32(self + (520), (uint32_t)(0xffffffffu));
 L_100f41df: ;
 E_100f41df:
@@ -174,7 +177,7 @@ E_100f4173:
 L_100f41ef: ;
 E_100f41ef:
     pnx_esp = pnx_sp0_src - 0x8u;
-    pnx_gcall_at(pnx_esp, 0x10310ed5u, 0x0u, 0u, 0u, 0u, 0u);
+    (pol_viewer_api_slot_e6c(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     xi_st32(self + (520), (uint32_t)(0xffffffffu));
     *out_esi = xi_ld32(pnx_sp0 + (-4));
     return 0x17u;
@@ -188,7 +191,7 @@ E_100f417c:
     *out_eax = t11;
     *out_edx = t10;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t12 = pnx_gcall_at(pnx_esp, 0x10310ef6u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t11), (uint32_t)(uintptr_t)(t10), (uint32_t)(uintptr_t)(eax));
+    t12 = (pol_viewer_api_slot_e78(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     t13 = (*out_edx);
     if ((int32_t)t12 >= 0) goto L_100f41b1;
     eax = t12;
@@ -215,7 +218,7 @@ E_100f4199:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(4));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t15 = pnx_gcall_at(pnx_esp, 0x10310f01u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t14), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
+    t15 = (pol_viewer_api_slot_e7c(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     t16 = (*out_ecx);
     t17 = (*out_edx);
     if (t15 != 0u)
@@ -248,7 +251,7 @@ E_100f420a:
 E_100f4214:
         xi_st32(pnx_sp0 + (-8), (uint32_t)(eax));
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-        (pol_viewer_api_slot_e6c(XI_CAST(unsigned char *, eax), edx), 0u);
+        (pol_viewer_api_slot_e6c(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
         xi_st32(self + (520), (uint32_t)(0xffffffffu));
     }
 E_100f4227:

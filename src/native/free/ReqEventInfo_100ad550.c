@@ -42,7 +42,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
                 t8 = 0x1035af70u + t2 * 0x10u;
                 t9 = 0x1035af70u + t3 * 0x10u;
                 pnx_esp = pnx_sp0_src - 0xcu;
-                gcGmPrintSend(0x1035d018u, 0u, 0u, 0u, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+                gcGmPrintSend(0x1035d018u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
             }
         }
     }

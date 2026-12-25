@@ -4,7 +4,7 @@
 #include "sqMemFree_10276110.h"
 #include "sqrdCameraDestroy_noop_helper_10291180.h"
 
-void sqrdCameraDestroy(uint32_t *param_1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+void sqrdCameraDestroy(uint32_t *param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
@@ -14,8 +14,8 @@ void sqrdCameraDestroy(uint32_t *param_1, uint32_t in_eax, uint32_t pnx_sp0_src,
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (sqrdCameraDestroy_noop_helper(), 0u);
-      sqMemFree((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 0u))), 0x103bad9cu, 0x3f, 0u, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    *out_eax = (sqrdCameraDestroy_noop_helper(), 0u);
+      *out_eax = (uint32_t)(uintptr_t)(sqMemFree((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 0u))), 0x103bad9cu, 0x3f, 0u, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx));
       *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0);
 ;
       return;

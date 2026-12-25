@@ -87,7 +87,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     if (xi_ld32(XI_PTR(unsigned char *, arg1) + (32)) == 0u) goto L_1025261c;
     ecx = xi_ld32(XI_PTR(unsigned char *, arg1) + (32));
     pnx_esp = pnx_sp0_src - 0x10u;
-    (sqmdModelFindDMBHdr(XI_CAST(unsigned char *, arg1 + 0x20u), arg1 + 0x20u, 0u, edx, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (sqmdModelFindDMBHdr(XI_CAST(unsigned char *, (*out_ecx)), arg1 + 0x20u, 0u, 0u, 0u, edx, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     return 0u;
 L_102525a0: ;
     if (xi_ld32(XI_PTR(unsigned char *, arg1) + (24)) != 0u)

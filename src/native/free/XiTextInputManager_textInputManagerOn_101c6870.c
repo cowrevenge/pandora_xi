@@ -11,6 +11,9 @@ void XiTextInputManager_textInputManagerOn(uint32_t param_1, uint32_t param_2, u
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
+*out_edx = (*out_ecx);
+*out_ecx = param_2;
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
@@ -18,10 +21,10 @@ void XiTextInputManager_textInputManagerOn(uint32_t param_1, uint32_t param_2, u
     xi_st32(XI_PTR(unsigned char *, param_1) + (4), (uint32_t)(param_2));
       xi_st8(XI_PTR(unsigned char *, param_1) + (8), (uint8_t)(1));
       if (param_2 != 0) {
-        (XiTextInputContext_XiTextInputContext_store_members_for_XiTextInputManager_textInputManagerOn(XI_CAST(uint32_t *, (*out_ecx)), (*out_edx)), 0u);
+        *out_eax = (XiTextInputContext_XiTextInputContext_store_members_for_XiTextInputManager_textInputManagerOn(XI_CAST(uint32_t *, (*out_ecx)), (*out_edx)), 0u);
         param_1 = (*out_edx);
       }
-      (XiTextInputManager__setTextInput(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), xi_ld32(XI_PTR(unsigned char *, param_1) + (4)), in_esi, in_edi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+      *out_eax = (XiTextInputManager__setTextInput(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), xi_ld32(XI_PTR(unsigned char *, param_1) + (4)), in_esi, in_edi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
       *out_eax = (uint32_t)(1); return;
 /* COW_LIFTED END */
 }

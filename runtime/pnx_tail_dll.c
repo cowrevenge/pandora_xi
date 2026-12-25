@@ -25,7 +25,12 @@ void pnx_tail_10003700_10003640(uint32_t a0)
     (void)Gfx_ResetObject_fields((uint32_t)a0);   /* product tail seam: direct C call; see module note */
 }
 
-/* SKIPPED pnx_tail_10003710_10003650: callee DebugOverlay_Update is quarantined (M2-M4 work list) */
+extern int DebugOverlay_Update(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t);
+void pnx_tail_10003710_10003650(uint32_t a0, uint32_t a1, uint32_t a2, uint32_t a3, uint32_t a4, uint32_t a5, uint32_t a6, uint32_t a7, uint32_t a8, uint32_t a9, uint32_t a10, uint32_t a11, uint32_t a12, uint32_t a13)
+{
+    (void)DebugOverlay_Update((uint32_t)a0, (uint32_t)a1, (uint32_t)a2, (uint32_t)a3, (uint32_t)a4, (uint32_t)a5, (uint32_t)a6, (uint32_t)a7, (uint32_t)a8, (uint32_t)a9, (uint32_t)a10, (uint32_t)a11, (uint32_t)a12, (uint32_t)a13);   /* product tail seam: direct C call; see module note */
+}
+
 extern int KO_MapLocation_fn_10009e20(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t);
 void pnx_tail_10009e20_1006a060(uint32_t a0, uint32_t a1, uint32_t a2, uint32_t a3, uint32_t a4, uint32_t a5, uint32_t a6)
 {
@@ -332,7 +337,12 @@ void pnx_tail_10043a90_10043db0(uint32_t a0, uint32_t a1, uint32_t a2, uint32_t 
     (void)CMoSchOp0DTask_ScalarDeletingDtor((uint32_t)a0, (uint32_t)a1, (uint32_t)a2, (uint32_t)a3, (uint32_t)a4, (uint32_t)a5, (uint32_t)a6);   /* product tail seam: direct C call; see module note */
 }
 
-/* SKIPPED pnx_tail_10043c90_10043dc0: callee CMoSchOp0CTask_ScalarDeletingDtor is quarantined (M2-M4 work list) */
+extern int CMoSchOp0CTask_ScalarDeletingDtor(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t);
+void pnx_tail_10043c90_10043dc0(uint32_t a0, uint32_t a1, uint32_t a2, uint32_t a3, uint32_t a4, uint32_t a5, uint32_t a6)
+{
+    (void)CMoSchOp0CTask_ScalarDeletingDtor((uint32_t)a0, (uint32_t)a1, (uint32_t)a2, (uint32_t)a3, (uint32_t)a4, (uint32_t)a5, (uint32_t)a6);   /* product tail seam: direct C call; see module note */
+}
+
 extern int YmTask_fn_10043f00(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t);
 void pnx_tail_10043f00_10043e40(uint32_t a0, uint32_t a1, uint32_t a2, uint32_t a3, uint32_t a4, uint32_t a5, uint32_t a6, uint32_t a7)
 {
@@ -687,7 +697,12 @@ void pnx_tail_100da680_100d9900(uint32_t a0, uint32_t a1, uint32_t a2)
     (void)forward_to_call_atexit_stub_g_stub_forward_helper_call_helper_helper((uint32_t)a0, (uint32_t)a1, (uint32_t)a2);   /* product tail seam: direct C call; see module note */
 }
 
-/* SKIPPED pnx_tail_100daf30_10016580: callee NT_SYS_Proc is quarantined (M2-M4 work list) */
+extern uint32_t pnx_gcall(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, unsigned, ...);
+void pnx_tail_100daf30_10016580(uint32_t a0, uint32_t a1, uint32_t a2, uint32_t a3, uint32_t a4, uint32_t a5, uint32_t a6, uint32_t a7, uint32_t a8, uint32_t a9, uint32_t a10, uint32_t a11, uint32_t a12, uint32_t a13, uint32_t a14, uint32_t a15, uint32_t a16, uint32_t a17, uint32_t a18, uint32_t a19, uint32_t a20)
+{
+    (void)pnx_gcall(0x100daf30u, 0x8u, 0u, 0u, 0u, 0u);   /* DOOR seam: callee NT_SYS_Proc quarantined - original via tail door */
+}
+
 extern int gcUserMessageReady(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t);
 void pnx_tail_100e57c0_10201640(uint32_t a0, uint32_t a1, uint32_t a2, uint32_t a3, uint32_t a4, uint32_t a5)
 {
@@ -772,7 +787,16 @@ void pnx_tail_1011a3d0_101a4e00(uint32_t a0, uint32_t a1, uint32_t a2, uint32_t 
     (void)CTkMenuCtrlData_DisableDrawButtonALL((uint32_t)a0, (uint32_t)a1, (uint32_t)a2, (uint32_t)a3, (uint32_t)a4, (uint32_t)a5, (uint32_t)a6);   /* product tail seam: direct C call; see module note */
 }
 
-/* SKIPPED pnx_tail_1011d440_1011d970: callee NetCellFont_MeasureTextWidthAll is quarantined (M2-M4 work list) */
+void pnx_tail_1011bae0_101620d0(uint32_t a0, uint32_t a1, uint32_t a2, uint32_t a3, uint32_t a4, uint32_t a5, uint32_t a6, uint32_t a7, uint32_t a8, uint32_t a9)
+{
+    (void)pnx_gcall(0x1011bae0u, 0x8u, 0u, 0u, 0u, 0u);   /* DOOR seam: callee font_moji_shape_get quarantined - original via tail door */
+}
+
+void pnx_tail_1011d440_1011d970(uint32_t a0, uint32_t a1, uint32_t a2, uint32_t a3, uint32_t a4)
+{
+    (void)pnx_gcall(0x1011d440u, 0x8u, 0u, 0u, 0u, 0u);   /* DOOR seam: callee NetCellFont_MeasureTextWidthAll quarantined - original via tail door */
+}
+
 extern int call_atexit_stub_h(uint32_t, uint32_t, uint32_t, uint32_t);
 void pnx_tail_10120180_10120160(uint32_t a0, uint32_t a1, uint32_t a2, uint32_t a3)
 {
@@ -2063,9 +2087,22 @@ void pnx_tail_1020ee70_1020f210(uint32_t a0, uint32_t a1, uint32_t a2, uint32_t 
     (void)YkWndSearchMenuZone_OpenZone((uint32_t)a0, (uint32_t)a1, (uint32_t)a2, (uint32_t)a3, (uint32_t)a4, (uint32_t)a5, (uint32_t)a6, (uint32_t)a7, (uint32_t)a8, (uint32_t)a9, (uint32_t)a10, (uint32_t)a11, (uint32_t)a12, (uint32_t)a13, (uint32_t)a14, (uint32_t)a15, (uint32_t)a16);   /* product tail seam: direct C call; see module note */
 }
 
-/* SKIPPED pnx_tail_10211370_10211330: callee YkWndYesno_OnDecide is quarantined (M2-M4 work list) */
-/* SKIPPED pnx_tail_10212760_10216790: callee menu_windowps_OnDrawPrimitive_a_step_SetLoadMes is quarantined (M2-M4 work list) */
-/* SKIPPED pnx_tail_10212aa0_102167a0: callee menu_do_doKeydown is quarantined (M2-M4 work list) */
+void pnx_tail_10211370_10211330(uint32_t a0, uint32_t a1, uint32_t a2, uint32_t a3, uint32_t a4, uint32_t a5, uint32_t a6, uint32_t a7, uint32_t a8, uint32_t a9, uint32_t a10, uint32_t a11, uint32_t a12, uint32_t a13, uint32_t a14, uint32_t a15, uint32_t a16, uint32_t a17, uint32_t a18, uint32_t a19)
+{
+    (void)pnx_gcall(0x10211370u, 0x8u, 0u, 0u, 0u, 0u);   /* DOOR seam: callee YkWndYesno_OnDecide quarantined - original via tail door */
+}
+
+extern int menu_windowps_OnDrawPrimitive_a_step_SetLoadMes(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t);
+void pnx_tail_10212760_10216790(uint32_t a0, uint32_t a1, uint32_t a2, uint32_t a3, uint32_t a4, uint32_t a5, uint32_t a6, uint32_t a7, uint32_t a8, uint32_t a9, uint32_t a10, uint32_t a11, uint32_t a12, uint32_t a13, uint32_t a14)
+{
+    (void)menu_windowps_OnDrawPrimitive_a_step_SetLoadMes((uint32_t)a0, (uint32_t)a1, (uint32_t)a2, (uint32_t)a3, (uint32_t)a4, (uint32_t)a5, (uint32_t)a6, (uint32_t)a7, (uint32_t)a8, (uint32_t)a9, (uint32_t)a10, (uint32_t)a11, (uint32_t)a12, (uint32_t)a13, (uint32_t)a14);   /* product tail seam: direct C call; see module note */
+}
+
+void pnx_tail_10212aa0_102167a0(uint32_t a0, uint32_t a1, uint32_t a2, uint32_t a3, uint32_t a4, uint32_t a5, uint32_t a6, uint32_t a7, uint32_t a8, uint32_t a9, uint32_t a10, uint32_t a11, uint32_t a12, uint32_t a13)
+{
+    (void)pnx_gcall(0x10212aa0u, 0x8u, 0u, 0u, 0u, 0u);   /* DOOR seam: callee menu_do_doKeydown quarantined - original via tail door */
+}
+
 extern int menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_shared_step(uint32_t);
 void pnx_tail_10214060_10214040(uint32_t a0)
 {
@@ -2078,10 +2115,10 @@ void pnx_tail_1021ed30_102217a0(uint32_t a0, uint32_t a1, uint32_t a2, uint32_t 
     (void)MenuPanels_create_shapes_object((uint32_t)a0, (uint32_t)a1, (uint32_t)a2, (uint32_t)a3, (uint32_t)a4);   /* product tail seam: direct C call; see module note */
 }
 
-extern int YmTask_dtor_forward_helper_inner_step_b(uint32_t, uint32_t, uint32_t);
-void pnx_tail_1021ed60_102217b0(uint32_t a0, uint32_t a1, uint32_t a2)
+extern int YmTask_dtor_forward_helper_inner_step_b(uint32_t, uint32_t, uint32_t, uint32_t);
+void pnx_tail_1021ed60_102217b0(uint32_t a0, uint32_t a1, uint32_t a2, uint32_t a3)
 {
-    (void)YmTask_dtor_forward_helper_inner_step_b((uint32_t)a0, (uint32_t)a1, (uint32_t)a2);   /* product tail seam: direct C call; see module note */
+    (void)YmTask_dtor_forward_helper_inner_step_b((uint32_t)a0, (uint32_t)a1, (uint32_t)a2, (uint32_t)a3);   /* product tail seam: direct C call; see module note */
 }
 
 extern int help_set_member_indirect_a(uint32_t, uint32_t);
@@ -2186,7 +2223,11 @@ void pnx_tail_10226e30_10226540(uint32_t a0, uint32_t a1, uint32_t a2)
     (void)CTkMenuMng_OnCalc_forward_helper_a_inner_step((uint32_t)a0, (uint32_t)a1, (uint32_t)a2);   /* product tail seam: direct C call; see module note */
 }
 
-/* SKIPPED pnx_tail_1022a660_1022a640: callee OnKeyDown_menu_evitem is quarantined (M2-M4 work list) */
+void pnx_tail_1022a660_1022a640(uint32_t a0, uint32_t a1, uint32_t a2, uint32_t a3, uint32_t a4, uint32_t a5, uint32_t a6, uint32_t a7, uint32_t a8, uint32_t a9, uint32_t a10, uint32_t a11)
+{
+    (void)pnx_gcall(0x1022a660u, 0x8u, 0u, 0u, 0u, 0u);   /* DOOR seam: callee OnKeyDown_menu_evitem quarantined - original via tail door */
+}
+
 extern int MenuPanels_forward_indirect_e_inner_step(uint32_t, uint32_t);
 void pnx_tail_1022bdf0_1022bde0(uint32_t a0, uint32_t a1)
 {
@@ -3085,6 +3126,12 @@ extern int CMediaType_dtor(uint32_t, uint32_t, uint32_t, uint32_t);
 void pnx_tail_1026a140_10327cb0(uint32_t a0, uint32_t a1, uint32_t a2, uint32_t a3)
 {
     (void)CMediaType_dtor((uint32_t)a0, (uint32_t)a1, (uint32_t)a2, (uint32_t)a3);   /* product tail seam: direct C call; see module note */
+}
+
+extern int game_in_file_sqshDraw_shared_step(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t);
+void pnx_tail_1028bbf0_1026e890(uint32_t a0, uint32_t a1, uint32_t a2, uint32_t a3, uint32_t a4, uint32_t a5, uint32_t a6)
+{
+    (void)game_in_file_sqshDraw_shared_step((uint32_t)a0, (uint32_t)a1, (uint32_t)a2, (uint32_t)a3, (uint32_t)a4, (uint32_t)a5, (uint32_t)a6);   /* product tail seam: direct C call; see module note */
 }
 
 extern int CD3DXImage_dtor(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t);

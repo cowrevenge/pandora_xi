@@ -10,5 +10,5 @@ void MenuPanels_forward_indirect_e_inner_step(unsigned char *self, uint32_t pnx_
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
 (MenuPanels_do_FreeBuffer((unsigned char *)(uintptr_t)(uintptr_t)(self + 0x10u), (uint32_t)(uintptr_t)(self + 0x10u), 0u, 0u, (pnx_esp - 0x4u), &pnx_callee_esi), 0u);
-    (fs_free_owned_pointer((uint32_t)(uintptr_t)(self), 0u, &pnx_callee_edx), 0u);
+    (fs_free_owned_pointer((uint32_t)(uintptr_t)(self), 0u, (pnx_esp - 0x4u), &pnx_callee_edx), 0u);
 }

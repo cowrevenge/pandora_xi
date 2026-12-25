@@ -92,7 +92,7 @@ L_10111909: ;
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t3 = (fn_103128b2(eax, (pnx_esp - 0x8u)), 0u);
+    t3 = (fn_103128b2(eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
     t4 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0x14u;
     t5 = (uint32_t)(uintptr_t)(FDtNode_addSlot((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t3, ecx, eax, t4, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
@@ -154,7 +154,7 @@ L_1011195a: ;
 L_10111971: ;
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t13 = (fn_103128b2(eax, (pnx_esp - 0x8u)), 0u);
+    t13 = (fn_103128b2(eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
     eax = t13;
     esi = xi_ld32(self + (52));
 L_1011197d: ;
@@ -197,7 +197,7 @@ L_10111996: ;
         esi = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0x10u;
-        t17 = Allocator_Generic(0x28u, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+        t17 = Allocator_Generic(0x28u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t18 = (*out_edx);
         if (t17 == 0u)
         {
@@ -255,7 +255,7 @@ L_101119f9: ;
         esi = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0x10u;
-        t23 = Allocator_Generic(0x28u, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+        t23 = Allocator_Generic(0x28u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t24 = (*out_edx);
         if (t23 == 0u)
         {

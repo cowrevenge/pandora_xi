@@ -3,7 +3,7 @@
 #include "FFWCaSetQueryRace_10107d50.h"
 #include "FFWCaSetQueryRace_inner_step_10107d90.h"
 
-uint32_t FFWCaSetQueryRace(uint32_t param1, uint32_t param2, uint32_t call_eax, uint32_t ebx, uint32_t saved_ebx, uint32_t pnx_sp0_src, uint32_t *out_ebx)
+uint32_t FFWCaSetQueryRace(uint32_t param1, uint32_t param2, uint32_t call_eax, uint32_t ebx, uint32_t saved_ebx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x4u;
@@ -20,7 +20,7 @@ uint32_t FFWCaSetQueryRace(uint32_t param1, uint32_t param2, uint32_t call_eax, 
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     xi_st32(pnx_sp0 + (-4), (uint32_t)(saved_ebx));
 
-    FFWCaSetQueryRace_inner_step(param2, 0u);
+    *out_eax = FFWCaSetQueryRace_inner_step(param2, 0u);
 
     *out_ebx = saved_ebx;
     pnx_esp = pnx_sp0_src - 0x0u;

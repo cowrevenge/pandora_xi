@@ -48,13 +48,13 @@ unsigned af;
     }
 E_10002480:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t1 = Allocator_Generic(0x104u, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+    t1 = Allocator_Generic(0x104u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     *out_ecx = t2;
     *out_edx = t3;
     pnx_esp = pnx_sp0_src - 0xcu;
-    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329118u)), 0x10u, 0u, 0u, 0u, 2u, 0x104u, (uint32_t)(uintptr_t)(t1));   /* kernel32.dll!GetCurrentDirectoryA */
+    *out_eax = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329118u)), 0x10u, 0u, 0u, 0u, 2u, 0x104u, (uint32_t)(uintptr_t)(t1));   /* kernel32.dll!GetCurrentDirectoryA */
     t4 = (*out_ecx);
     t5 = (*out_edx);
     edi = t1;
@@ -98,7 +98,7 @@ E_100024cc:
         *out_eax = eax;
         *out_ecx = ecx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-        t11 = fn_10311f70(XI_CAST(unsigned char *, (*out_ecx)), eax, (*out_eax), edi, edx, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx));
+        t11 = fn_10311f70(XI_CAST(unsigned char *, (*out_ecx)), eax, edi, edx, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx));
         t12 = (*out_ecx);
         t13 = (*out_edx);
         eax = t11;
@@ -112,7 +112,7 @@ E_100024d7:
 E_100024db:
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0xcu;
-        t14 = operator_delete(esi, (*out_eax));
+        t14 = operator_delete(esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
         eax = t14;
     }
 E_100024e4:

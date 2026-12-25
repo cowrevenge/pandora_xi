@@ -60,7 +60,7 @@ uint32_t eax;
         *out_ecx = (uint32_t)(uintptr_t)(self);
         *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x12cu);
-        t1 = Mem_AllocDefault(0x18u, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
+        t1 = Mem_AllocDefault(0x18u, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t2 = (*out_ecx);
         t3 = (*out_edx);
         if (t1 == 0u)
@@ -84,7 +84,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x12cu);
             xi_st32(pnx_sp0 + (-284), (uint32_t)(t5));
             *out_edx = arg2;
             pnx_esp = pnx_sp0_src - 0x10cu;
-            (YkZip_ctor_inner_step(edi, t5, t4, arg2, t6, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            *out_eax = (YkZip_ctor_inner_step(edi, t5, t4, arg2, t6, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t7 = (*out_edx);
             edx = t7;
         }
@@ -152,7 +152,7 @@ L_10244264: ;
         edi = t12;
         xi_st32(pnx_sp0 + (-280), (uint32_t)(edi));
         pnx_esp = pnx_sp0_src - 0x10cu;
-        operator_delete(edi, (*out_eax));
+        *out_eax = operator_delete(edi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
         t19 = (*out_edx);
         edx = t19;
     }

@@ -110,13 +110,13 @@ E_100f4b82:
         *out_ecx = t17;
         *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-        t18 = pnx_gcall_at(pnx_esp, 0x1031012bu, 0x0u, 0u, 0u, 0u, 0u);
+        t18 = (sqPlayOnlineGetCurrentContentsClass(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
         t19 = (*out_ecx);
         t20 = (*out_edx);
         xi_st32(pnx_sp0 + (-32), (uint32_t)(t18));
         *out_edx = t20;
         pnx_esp = pnx_sp0_src - 0x20u;
-        t21 = pnx_gcall_at(pnx_esp, 0x10310136u, 0x0u, 0u, 0u, 0u, 0u);
+        t21 = (sqPlayOnlineSearchPolId(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
         t22 = (*out_edx);
         xi_st32(XI_PTR(unsigned char *, arg1) + (12), (uint32_t)(t21));
         xi_st16(XI_PTR(unsigned char *, arg1) + (16), (uint16_t)(0u));
@@ -189,13 +189,13 @@ E_100f4c0e:
     *out_ecx = t4;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x1cu;
-    t5 = pnx_gcall_at(pnx_esp, 0x1031012bu, 0x0u, 0u, 0u, 0u, 0u);
+    t5 = (sqPlayOnlineGetCurrentContentsClass(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     t6 = (*out_ecx);
     t7 = (*out_edx);
     xi_st32(pnx_sp0 + (-32), (uint32_t)(t5));
     *out_edx = t7;
     pnx_esp = pnx_sp0_src - 0x20u;
-    t8 = pnx_gcall_at(pnx_esp, 0x10310136u, 0x0u, 0u, 0u, 0u, 0u);
+    t8 = (sqPlayOnlineSearchPolId(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     t9 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, arg1) + (12), (uint32_t)(t8));
     *out_ebx = in_ebx;
@@ -211,7 +211,7 @@ E_100f4c33:
     *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-8));
     *out_edx = arg1 + 0x40u;
     pnx_esp = pnx_sp0_src - 0x1cu;
-    t10 = pnx_gcall_at(pnx_esp, 0x10310141u, 0x0u, 0u, 0u, 0u, 0u);
+    t10 = (sqPlayOnlineSearchPolIdCheck(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     t11 = (*out_ecx);
     t12 = (*out_edx);
     if ((int32_t)t10 <= 0)
@@ -291,7 +291,7 @@ E_100f4cd0:
         xi_st32(pnx_sp0 + (-20), (uint32_t)(eax));
         *out_edx = in_edx;
         pnx_esp = pnx_sp0_src - 0x14u;
-        pnx_gcall_at(pnx_esp, 0x103100d3u, 0x0u, 0u, 0u, 0u, 0u);
+        (sqPlayOnlineAbortSession(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
         t2 = (*out_edx);
         xi_st32(XI_PTR(unsigned char *, arg1) + (12), (uint32_t)(0xffffffffu));
         edx = t2;

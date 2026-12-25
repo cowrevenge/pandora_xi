@@ -3,6 +3,8 @@
 #include "FFMsg_MsgOperation__PMsg_CheckLimOnReadFolder_100f67a0.h"
 #include "FFMsg_MsgOperation__PMsg_CheckLimOnReadFolder_shared_step_100f4250.h"
 #include "FFMsg_MsgOperation_checkMessageLimit_100f6980.h"
+#include "sqPlayOnlineGetDirectoryName_1030ff10.h"
+#include "sqPlayOnlineGetMessageFileNameAfterRead_1031042d.h"
 
 uint32_t FFMsg_MsgOperation__PMsg_CheckLimOnReadFolder(uint32_t pnx_entry, uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_sf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -74,7 +76,7 @@ E_100f67c2:
     *out_eax = eax;
     *out_edx = arg1 + 0xc48u;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t1 = pnx_gcall_at(pnx_esp, 0x1030ff10u, 0x0u, 0u, 0u, 0u, 4u, 8u, (uint32_t)(uintptr_t)(arg1 + 0xc48u), 0x200u, 0u);
+    t1 = (sqPlayOnlineGetDirectoryName(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     t2 = (*out_edx);
     eax = t1;
     edx = t2;
@@ -108,11 +110,11 @@ E_100f682d:
             *out_eax = eax;
             *out_edx = arg1 + 0xe48u;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-            t5 = pnx_gcall_at(pnx_esp, 0x1031042du, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ebx), (uint32_t)(uintptr_t)(arg1 + 0xe48u));
+            t5 = (sqPlayOnlineGetMessageFileNameAfterRead(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
             t6 = (*out_edx);
             *out_ecx = arg1;
             *out_edx = t6;
-            t7 = FFMsg_MsgOperation__PMsg_CheckLimOnReadFolder_shared_step(0u, XI_CAST(unsigned char *, 0u), 0u, edx, 0u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+            t7 = FFMsg_MsgOperation__PMsg_CheckLimOnReadFolder_shared_step(0u, XI_CAST(unsigned char *, (*out_ecx)), 0u, edx, in_esi, in_esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
             t8 = (*out_ecx);
             t9 = (*out_edx);
             if (t7 != 0x16u)
@@ -129,7 +131,7 @@ E_100f684f:
             *out_ecx = arg1;
             *out_edx = edx;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-            t10 = FFMsg_MsgOperation__PMsg_CheckLimOnReadFolder_shared_step(1u, XI_CAST(unsigned char *, 0u), 0u, edx, 0u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+            t10 = FFMsg_MsgOperation__PMsg_CheckLimOnReadFolder_shared_step(0u, XI_CAST(unsigned char *, (*out_ecx)), 1u, edx, in_esi, in_esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
             t11 = (*out_ecx);
             t12 = (*out_edx);
             if (t10 == 0x16u)

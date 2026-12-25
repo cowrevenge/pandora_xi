@@ -155,7 +155,7 @@ L_10015b14: ;
 E_10015b14:
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x0u;
-    t13 = Allocator_Generic(0x10u, (*out_eax), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
+    t13 = Allocator_Generic(0x10u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t14 = (*out_ecx);
     t15 = (*out_edx);
     eax = t13;
@@ -212,7 +212,7 @@ E_10015b42:
                 *out_eax = eax;
                 *out_ecx = ecx;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-                t25 = (App_RunMainLoopThenSetPtr((*out_eax), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t25 = (App_RunMainLoopThenSetPtr((pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                 t26 = (*out_ecx);
                 t27 = (*out_edx);
                 eax = t25;

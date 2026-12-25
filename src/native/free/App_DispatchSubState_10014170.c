@@ -47,7 +47,7 @@ L_10014185: ;
     return eax & 0xffffff00u;
 L_10014188: ;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t5 = (uint32_t)(uintptr_t)((App_SubStateInitCamera((uint32_t)(uintptr_t)(self), (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t5 = (uint32_t)(uintptr_t)((App_SubStateInitCamera((uint32_t)(uintptr_t)(self), (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
     return t5 & 0xffffff00u;
 L_10014190: ;
     *out_eax = eax;

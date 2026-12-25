@@ -3,7 +3,7 @@
 #include "init_D3DXPlaneIntersectLine_102d93ef.h"
 #include "D3DXCpuOptimizations_102e7670.h"
 
-uint32_t init_D3DXPlaneIntersectLine(unsigned char *self, uint32_t eax, uint32_t edx, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10)
+uint32_t init_D3DXPlaneIntersectLine(unsigned char *self, uint32_t eax, uint32_t edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t *out_eax)
 {
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -16,7 +16,7 @@ uint32_t init_D3DXPlaneIntersectLine(unsigned char *self, uint32_t eax, uint32_t
     /* 102d93ef: push 1
        102d93f1: call 0x102e7670
        The callee ends in ret 4, so it is stdcall with one stack argument. */
-    D3DXCpuOptimizations(1u, in_eax, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), 1u, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
+    *out_eax = D3DXCpuOptimizations(1u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), 1u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
 
     /* 102d93f6: jmp dword ptr [0x103cc468]
        Tail call through an import slot.  The target is a stdcall Windows API
@@ -25,9 +25,9 @@ uint32_t init_D3DXPlaneIntersectLine(unsigned char *self, uint32_t eax, uint32_t
        so pass them through unchanged. */
     const uint32_t target = (XI_GLOBAL(uint32_t, 0x103cc468u));
 
-    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(arg_0x4), (uint32_t)(uintptr_t)(arg_0x8), (uint32_t)(uintptr_t)(arg_0xc), (uint32_t)(uintptr_t)(arg_0x10));
+    *out_eax = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(arg_0x4), (uint32_t)(uintptr_t)(arg_0x8), (uint32_t)(uintptr_t)(arg_0xc), (uint32_t)(uintptr_t)(arg_0x10));
 
     /* eax and edx are observable after the tail call. */
-    return in_eax;
+    return (*out_eax);
     return 0u;
 }

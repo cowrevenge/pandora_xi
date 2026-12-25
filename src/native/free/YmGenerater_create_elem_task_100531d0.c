@@ -3,6 +3,7 @@
 #include "YmGenerater_create_elem_task_100531d0.h"
 #include "CMoTask_Constructor_10074740.h"
 #include "Generator_StopGenerators_10053a00.h"
+#include "Mem_AllocFromArea_10028fd0.h"
 #include "YmAttachments_YmAttachments_GetCaster_1003b6d0.h"
 #include "YmAttachments_YmAttachments_GetTarget_1003b700.h"
 #include "YmGenerater_AttachCalc_10053e60.h"
@@ -241,7 +242,7 @@ E_100532b6:
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t18 = pnx_gcall_at(pnx_esp, 0x10028fd0u, 0x0u, 0u, 0u, 0u, 2u, 0x3du, 4u);
+    t18 = Mem_AllocFromArea(XI_CAST(unsigned char *, (*out_ecx)), 0x3du, 4u, 0u, edi, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t19 = (*out_edx);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
     t20 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t18), t19, (uint32_t *)(uintptr_t)(out_edx)), 0u);

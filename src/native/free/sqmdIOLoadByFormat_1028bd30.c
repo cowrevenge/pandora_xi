@@ -33,8 +33,8 @@ void sqmdIOLoadByFormat(uint32_t param_1, uint32_t in_cf, uint32_t in_df, uint32
             if (cVar1 == '\0') {
               cVar1 = sqmdIOLoadByFormat_step_mdlview_printf_to_output(XI_CAST(unsigned char *, (*out_ecx)), in_esi, 0u, in_cf, in_df, in_ebx, in_edi, (*out_edx), in_esi, in_of, 0u, in_sf, in_zf, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
               if (cVar1 == '\0') {
-                sq_debug_printf(272316316u, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-                sq_debug_printf(272341216u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+                *out_eax = sq_debug_printf(272316316u, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+                *out_eax = sq_debug_printf(272341216u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
                 *out_eax = (uint32_t)(0); return;
               }
               uVar2 = sqmdDMBLoad(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), in_esi, in_cf, in_df, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);

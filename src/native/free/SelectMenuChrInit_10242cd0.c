@@ -10,12 +10,14 @@
 #include "MathVector_Nop_100279a0.h"
 #include "MathVector_ReturnThis_10027990.h"
 #include "Mem_AllocDefault_1002c890.h"
+#include "Mem_AllocFromArea_10028fd0.h"
 #include "Time_SetNormalized_1018bbc0.h"
 #include "VCalibrate2_fn_10026eb0_10026eb0.h"
 #include "VCalibrate2_fn_10181290_10181290.h"
 #include "XiActor_CXiActor_Construct_1008a120.h"
 #include "XiArea_SetWeather_101874f0.h"
 #include "XiDateTime_GetCurrentDateTime_1018c180.h"
+#include "XiZone_Open_1018b3a0.h"
 #include "YmTask_fn_100748f0_100748f0.h"
 #include "fn_10026e90_10026e90.h"
 #include "glow_tasks_walk_100749b0.h"
@@ -264,7 +266,7 @@ E_10242cd0:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x158u);
-    t1 = pnx_gcall_at(pnx_esp, 0x1018b3a0u, 0x0u, 0u, 0u, 0u, 1u, 0x2e8u);
+    t1 = (XiZone_Open(0u, XI_CAST(unsigned char *, (*out_ecx)), 0x2e8u, edx, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if ((XI_GLOBAL(uint8_t, 0x10669090u)) == 0u)
@@ -400,7 +402,7 @@ E_10242e99:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x158u);
-    t34 = Mem_AllocDefault(0x2acu, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
+    t34 = Mem_AllocDefault(0x2acu, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t35 = (*out_edx);
     if (t34 == 0u)
     {
@@ -576,7 +578,7 @@ E_1024316e:
         xi_st32(pnx_sp0 + (-356), (uint32_t)(0xcb8u));
         *out_edx = t75;
         pnx_esp = pnx_sp0_src - 0x15cu;
-        t76 = pnx_gcall_at(pnx_esp, 0x10028fd0u, 0x0u, 0u, 0u, 0u, 2u, 0xcb8u, 4u);
+        t76 = Mem_AllocFromArea(XI_CAST(unsigned char *, (*out_ecx)), 0xcb8u, 4u, 0u, edi, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t77 = (*out_edx);
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x158u);
         t78 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t76), t77, (uint32_t *)(uintptr_t)(out_edx)), 0u);

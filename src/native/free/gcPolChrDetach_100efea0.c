@@ -1,6 +1,8 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100efea0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "gcPolChrDetach_100efea0.h"
+#include "sqPlayOnlineDetachCharacter_1031002e.h"
+#include "sqPlayOnlineGetCharacterInfo_1030ffe1.h"
 
 uint32_t gcPolChrDetach(uint32_t pnx_entry, uint32_t arg1, uint32_t in_cf, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -47,7 +49,7 @@ E_100efea0:
     *out_eax = t1;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x70u);
-    t2 = pnx_gcall_at(pnx_esp, 0x1030ffe1u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-104))));
+    t2 = (sqPlayOnlineGetCharacterInfo(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     t3 = (*out_edx);
     eax = t2;
     edx = t3;
@@ -93,7 +95,7 @@ E_100efee5:
     *out_eax = eax;
     *out_edx = edx >> 0x10u;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x70u);
-    t6 = pnx_gcall_at(pnx_esp, 0x1031002eu, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(ecx & 0x3fu));
+    t6 = (sqPlayOnlineDetachCharacter(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     t7 = (*out_edx);
     eax = t6;
     edx = t7;

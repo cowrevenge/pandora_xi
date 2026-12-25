@@ -4,9 +4,8 @@
 #include "YkWndPartyLeader1_fn_10202d30_10202d30.h"
 #include "YkWndPartyMember_menu_prty_10205310.h"
 
-uint32_t YkWndPartyLeader1_fn_10206330(struct YkWndPartyLeader1 *self, uint32_t arg, uint32_t ecx, uint32_t in_ecx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx)
+uint32_t YkWndPartyLeader1_fn_10206330(struct YkWndPartyLeader1 *self, uint32_t arg, uint32_t ecx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx)
 {
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -22,7 +21,7 @@ int32_t eax = (int32_t)(int16_t)arg;
         *out_eax = (uint32_t)(eax + 1); /* original eax is 0 before the call */
         *out_ecx = (uint32_t)(uintptr_t)(self);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        (YkWndPartyMember_menu_prty(XI_CAST(unsigned char *, in_ecx), 0u, (pnx_esp - 0x4u), &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        *out_eax = (YkWndPartyMember_menu_prty(XI_CAST(unsigned char *, (*out_ecx)), 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx), 0u);
         return (*out_eax);
     }
 
@@ -54,7 +53,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_eax = (uint32_t)eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     pnx_esp = pnx_sp0_src - 0x0u;
-    (YkWndPartyLeader1_fn_10202d30(0x10205350u, (uint32_t)eax, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x1cu), &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    *out_eax = (YkWndPartyLeader1_fn_10202d30(0x10205350u, (uint32_t)eax, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx), 0u);
 
     return (*out_eax);
     return eax;

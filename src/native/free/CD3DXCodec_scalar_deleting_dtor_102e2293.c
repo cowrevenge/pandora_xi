@@ -18,13 +18,13 @@ uint32_t CD3DXCodec_scalar_deleting_dtor(unsigned char *self, uint32_t flag_byte
     xi_st32(pnx_sp0 + (0), (uint32_t)(esi));
 
     /* call 0x102e1799 */
-    (CD3DXCodec_dtor(esi, 0u, &pnx_callee_edx), 0u);
+    (pnx_gcall(0x102e1799u, 0x1u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi)), 0u);
 
     /* test byte ptr [esp + 8], 1  (esp is (uint32_t)(uintptr_t)(pnx_sp0 + (-4)) here, so this is [(uint32_t)(uintptr_t)(pnx_sp0 + (4))]) */
     if ((flag_byte & 1u) != 0u)
     {
         /* push esi; call 0x10311bf0; pop ecx */
-        operator_delete(esi, 0u);
+        pnx_gcall(0x10311bf0u, 0x1u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
     }
 
     /* mov eax, esi; pop esi; ret 4 */

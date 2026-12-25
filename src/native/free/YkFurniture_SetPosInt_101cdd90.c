@@ -17,6 +17,8 @@
 void YkFurniture_SetPosInt(unsigned char *self, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x20u;
 double d11;
@@ -186,7 +188,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x24u);
 L_101cded0: ;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x18u;
-    (XiDancerActor_CXiDancerActor_SetPosition(eax, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (XiDancerActor_CXiDancerActor_SetPosition(eax, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t46 = (*out_edx);
     edx = t46;
 L_101cded7: ;
@@ -233,7 +235,7 @@ L_101cde9d: ;
     t40 = (*out_edx);
     *out_edx = t40;
     pnx_esp = pnx_sp0_src - 0x18u;
-    (XiModelActor_fn_100c3ff0(XI_CAST(uint32_t *, t39), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (XiModelActor_fn_100c3ff0(t39, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t41 = (*out_edx);
     edx = t41;
     goto L_101cded7;

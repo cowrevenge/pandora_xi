@@ -3,7 +3,7 @@
 #include "png_default_warning_102bcb9d.h"
 #include "fn_10314d95_10314d95.h"
 
-void png_default_warning(unsigned char *self, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
+void png_default_warning(unsigned char *self, uint32_t arg2, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x28u;
@@ -54,7 +54,7 @@ L_102bcbc8: ;
     xi_st32(pnx_sp0 + (-36), (uint32_t)(0x103c7bf4u));
     xi_st32(pnx_sp0 + (-40), (uint32_t)(0x103d03e0u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x2cu);
-    fn_10314d95(XI_CAST(unsigned char *, (*out_ecx)), 0x103d03e0u, 0x103c7bf4u, in_eax, 0u, 0u, edx, in_esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    *out_eax = fn_10314d95(XI_CAST(unsigned char *, (*out_ecx)), 0x103d03e0u, 0x103c7bf4u, 0u, 0u, edx, in_esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t3 = (*out_edx);
     edx = t3;
 L_102bcc06: ;
@@ -67,7 +67,7 @@ L_102bcbf3: ;
     xi_st32(pnx_sp0 + (-32), (uint32_t)(0x103c7be0u));
     xi_st32(pnx_sp0 + (-36), (uint32_t)(0x103d03e0u));
     pnx_esp = pnx_sp0_src - 0x14u;
-    fn_10314d95(XI_CAST(unsigned char *, (*out_ecx)), 0x103d03e0u, 0x103c7be0u, in_eax, 0u, 0u, edx, in_esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    *out_eax = fn_10314d95(XI_CAST(unsigned char *, (*out_ecx)), 0x103d03e0u, 0x103c7be0u, 0u, 0u, edx, in_esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t4 = (*out_edx);
     edx = t4;
     goto L_102bcc06;

@@ -32,8 +32,8 @@ void sqmdModelFindTextureTag(uint32_t param_1, uint32_t param_2, uint32_t in_esi
           iVar3 = iVar3 + 1;
         } while (((int32_t)(iVar3) < (int32_t)((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (36)))));
       }
-      sq_debug_printf(272316316u, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-      sq_debug_printf(0x103b3df8u, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+      *out_eax = sq_debug_printf(272316316u, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+      *out_eax = sq_debug_printf(0x103b3df8u, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       *out_eax = (uint32_t)(0); return;
 /* COW_LIFTED END */
 }

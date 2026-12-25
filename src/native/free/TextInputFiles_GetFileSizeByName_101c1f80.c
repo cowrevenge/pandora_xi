@@ -5,6 +5,7 @@
 
 uint32_t TextInputFiles_GetFileSizeByName(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x13cu;
 uint32_t eax;
@@ -37,7 +38,7 @@ uint32_t eax;
     *out_eax = arg1;
     *out_edx = arg2;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x140u);
-    t1 = fn_101c3e40(0u, arg1, arg2, (uint32_t)(pnx_sp0_src + (uint32_t)(-284)), arg3, in_ebp, edx, in_esi, (pnx_esp - 0x14u));
+    t1 = fn_101c3e40(0u, arg1, arg2, (uint32_t)(pnx_sp0_src + (uint32_t)(-284)), arg3, in_ebp, edx, in_esi, (pnx_esp - 0x14u), &pnx_callee_ecx);
     t2 = (*out_edx);
     if ((int32_t)t1 >= 0)
     {

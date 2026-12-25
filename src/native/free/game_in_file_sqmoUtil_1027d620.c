@@ -3,7 +3,7 @@
 #include "game_in_file_sqmoUtil_1027d620.h"
 #include "sq_debug_printf_102858b0.h"
 
-void game_in_file_sqmoUtil(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t *param_4, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+void game_in_file_sqmoUtil(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t *param_4, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
@@ -14,8 +14,9 @@ void game_in_file_sqmoUtil(uint32_t param_1, uint32_t param_2, uint32_t param_3,
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if ((param_3 < 0) || (param_2 <= param_3)) {
-        sq_debug_printf(272316316u, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);        ;
-        sq_debug_printf(0x103b45b4u, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        *out_eax = sq_debug_printf(272316316u, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx)
+        ;
+        *out_eax = sq_debug_printf(0x103b45b4u, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         return;
       }
       xi_st8(XI_PTR(unsigned char *, param_1 + param_3), (uint8_t)(0));

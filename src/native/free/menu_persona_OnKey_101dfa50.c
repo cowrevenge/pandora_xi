@@ -160,7 +160,7 @@ L_101dfb2b: ;
     t24 = (t23 & 0xffffff00u) | xi_ld8(self + (92));
     *out_esi = (uint32_t)(uintptr_t)(self);
     pnx_esp = pnx_sp0_src - 0x8u;
-    blu_equip_set_spells(t24, 0x1000u, t21, t20, 0u, eax, 0u, 0u, 0u, (pnx_esp - 0x14u));
+    blu_equip_set_spells(t24, 0x1000u, t21, t20, 0u, eax, 0u, 0u, 0u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx));
     t25 = (XI_GLOBAL(uint32_t, 0x106634a8u));
     xi_st32(XI_PTR(unsigned char *, t25) + (16), (uint32_t)(0xffffffffu));
     t26 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1066369cu))) + (8));

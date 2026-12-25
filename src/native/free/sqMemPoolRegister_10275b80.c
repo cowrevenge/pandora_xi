@@ -79,7 +79,7 @@ L_10275c04: ;
     t8 = 0x1099cefcu + arg1 * 0x60u;
     xi_st32(XI_PTR(unsigned char *, 0x1099cef8u + arg1 * 0x60u), (uint32_t)(edi));
     pnx_esp = pnx_sp0_src - 0xcu;
-    fn_10312031(0u, XI_CAST(unsigned char *, t8), 0x103b2aa0u, arg4, in_ebp, edx, in_esi, in_esi, (pnx_esp - 0x18u), &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    fn_10312031(0u, XI_CAST(unsigned char *, (*out_ecx)), t8, 0x103b2aa0u, in_ebp, edx, in_esi, in_esi, (pnx_esp - 0x18u), &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t9 = xi_ld32(XI_PTR(unsigned char *, 0x1099cef8u + arg1 * 0x60u));
     xi_st32(XI_PTR(unsigned char *, 0x1099cf4cu + arg1 * 0x60u), (uint32_t)(ebx));
     xi_st32(XI_PTR(unsigned char *, 0x1099cf50u + arg1 * 0x60u), (uint32_t)(ebx));

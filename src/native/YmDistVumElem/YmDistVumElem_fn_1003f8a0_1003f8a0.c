@@ -56,7 +56,7 @@ double d11;
     t1 = (uint32_t)(int16_t)eax * 0x24u;
     xi_st32(pnx_sp0 + (-104), (uint32_t)(t1));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x6cu);
-    t2 = Mem_AllocObject(XI_CAST(unsigned char *, ecx), t1, 4u, in_edx, (pnx_esp - 0xcu), &pnx_callee_edx);
+    t2 = Mem_AllocObject(XI_CAST(unsigned char *, ecx), t1, 4u, in_edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx);
     t3 = (*out_ecx);
     xi_st32(pnx_sp0 + (-80), (uint32_t)(t2));
     if ((int32_t)(uint32_t)((int32_t)(uint32_t)(int8_t)((self->field_0x32) * 2u) >> 1u) <= 0)

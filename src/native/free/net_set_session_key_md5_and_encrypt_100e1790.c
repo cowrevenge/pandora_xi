@@ -44,7 +44,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x94u);
     t4 = (*out_ecx);
     xi_st32(pnx_sp0 + (-132), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-104))));
     pnx_esp = pnx_sp0_src - 0x74u;
-    (MD5Final((uint32_t)(pnx_sp0_src + (uint32_t)(-104)), in_edi, in_esi, (pnx_esp - 0x8u), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    *out_eax = (MD5Final((uint32_t)(pnx_sp0_src + (uint32_t)(-104)), in_edi, in_esi, (pnx_esp - 0x8u), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t5 = xi_ld32(pnx_sp0 + (-16));
     t6 = xi_ld32(pnx_sp0 + (-12));
     t7 = xi_ld32(pnx_sp0 + (-4));

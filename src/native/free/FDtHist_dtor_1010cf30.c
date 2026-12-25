@@ -161,7 +161,7 @@ E_1010cf9d:
         pnx_esp = pnx_sp0_src - 0x14u;
         t9 = (FDtFileParser_do_Release(0u, XI_CAST(unsigned char *, eax + 8u), ebp, in_ebx, edi, edx, esi, ebp, in_ebx, edi, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         t10 = (*out_edx);
-        t11 = operator_delete(loc_4, (*out_eax));
+        t11 = operator_delete(loc_4, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
         t12 = (*out_edx);
         eax = t11;
         edx = t12;
@@ -279,7 +279,7 @@ E_1010d04d:
         t25 = (GNString_dtor_thunk_1010ea00(eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t26 = (*out_ecx);
         t27 = (*out_edx);
-        t28 = operator_delete(esi, (*out_eax));
+        t28 = operator_delete(esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
         t29 = (*out_edx);
         eax = t28;
         edx = t29;

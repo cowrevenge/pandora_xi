@@ -11,7 +11,7 @@ void CTkEventMsg_fn_101369e0(uint32_t param_1, uint32_t param_2, uint32_t in_eax
 
     pnx_gcall(0x10136430u, 0x0u, 0u, 0u, 0u, 0u);
       if ((param_2 & 1) != 0) {
-        operator_delete(in_esi, 0u);
+        pnx_gcall(0x10311bf0u, 0x1u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(in_esi));
       }
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */

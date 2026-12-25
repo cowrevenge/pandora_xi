@@ -3,7 +3,7 @@
 #include "CEnumPins_dtor_eh_unwind_10327a50.h"
 #include "CGenericList_dtor_10269ac0.h"
 
-uint32_t CEnumPins_dtor_eh_unwind(uint32_t *ebp, uint32_t eax, uint32_t edx, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uint32_t CEnumPins_dtor_eh_unwind(uint32_t *ebp, uint32_t eax, uint32_t edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_ecx = 0u;
@@ -14,13 +14,13 @@ ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(ebp) +
     // with ecx as self. If 0x10261cb0 is a fastcall taking ecx/edx, cow_thiscall still sets ecx correctly.
     // The callee pops its own arguments (standard for thunks/virtual calls in VC++).
     // We assume the target returns void or we ignore its return value as per "ret=strict" and the fact
-    // that this function's eax/edx are determined by the tail call's side effects on in_eax/(*out_edx).
-    // However, cow_thiscall updates in_eax with the callee's return. Since we must match eax/edx exactly,
+    // that this function's eax/edx are determined by the tail call's side effects on (*out_eax)/(*out_edx).
+    // However, cow_thiscall updates (*out_eax) with the callee's return. Since we must match eax/edx exactly,
     // and the original is a pure jump, the state of eax/edx after the jump is whatever the target leaves.
-    // By calling cow_thiscall, we delegate to the target which will update in_eax/(*out_edx) appropriately.
+    // By calling cow_thiscall, we delegate to the target which will update (*out_eax)/(*out_edx) appropriately.
     
-    (CGenericList_dtor(XI_CAST(unsigned char *, ecx), in_eax, 0u, 0u, 0u, (pnx_esp - 0x4u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = (CGenericList_dtor(XI_CAST(unsigned char *, ecx), 0u, 0u, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     
-    return in_eax;
+    return (*out_eax);
     return 0u;
 }

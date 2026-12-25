@@ -71,7 +71,7 @@ E_100f9a46:
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-256));
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x100u;
-    t4 = fn_10312031(0u, XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-256))), 0x10352ff0u, (uint16_t)eax, in_ebp, edx, in_esi, in_esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t4 = fn_10312031(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-256)), 0x10352ff0u, in_ebp, edx, in_esi, in_esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t5 = (*out_edx);
     eax = t4;
     edx = t5;
@@ -90,7 +90,7 @@ E_100f9a65:
     xi_st32(pnx_sp0 + (-284), (uint32_t)(arg9));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x118u;
-    t9 = gcLoginCliinitProc_begin_zone_step_log_return_true_indirect_a(XI_CAST(unsigned char *, arg9), arg9, 0u, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t9 = gcLoginCliinitProc_begin_zone_step_log_return_true_indirect_a(XI_CAST(unsigned char *, (*out_ecx)), arg9, in_df, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     eax = t9;
 E_100f9a72:
     if ((uint8_t)eax == 0u) goto L_100f9ad1;

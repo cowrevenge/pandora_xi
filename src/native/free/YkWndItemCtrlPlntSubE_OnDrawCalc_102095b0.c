@@ -70,7 +70,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         t8 = (uint32_t)(int8_t)xi_ld8(self + (28));
         *out_edx = t8;
         pnx_esp = pnx_sp0_src - 0x4u;
-        gcItemStackSet(t8, 0x10209520u, (uint32_t)(uintptr_t)(self), edx, (pnx_esp - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+        gcItemStackSet(t8, 0x10209520u, (uint32_t)(uintptr_t)(self), edx, (pnx_esp - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t9 = (*out_edx);
         edx = t9;
     }

@@ -29,7 +29,7 @@ uint32_t eax;
     arg_0x8 = (uint32_t)(eax);
     arg_0x4 = (uint32_t)(ecx);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    sqinIOLoadInfluenceFile(XI_CAST(unsigned char *, ecx), arg_0x4, arg_0x8, arg_0xc, 0u, 0u, 0u, 0u, in_edx, 0u, 0u, 0u, 0u, 0u, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi); return;
+    sqinIOLoadInfluenceFile(XI_CAST(unsigned char *, ecx), arg_0x4, arg_0x8, arg_0xc, 0u, 0u, 0u, 0u, 0u, 0u, in_edx, 0u, 0u, 0u, 0u, 0u, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi); return;
 L_102b29bd: ;
     return;
 }

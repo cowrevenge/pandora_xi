@@ -74,7 +74,7 @@ E_102153dd:
     *out_ebx = ebx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xa4u);
 
-    fn_10312031((uint32_t)(pnx_sp0_src + (uint32_t)(-148)), XI_CAST(unsigned char *, 0x10385c84u), esi, eax, 0u, edx, esi, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    fn_10312031(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-148)), 0x10385c84u, in_ebp, edx, esi, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
 E_102153ee:
     t10 = xi_ld32(XI_PTR(unsigned char *, ebx) + (12)) - 1u;
     t11 = xi_ld32(XI_PTR(unsigned char *, ebx) + (8));

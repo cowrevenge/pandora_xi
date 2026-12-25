@@ -160,7 +160,7 @@ L_101237f1: ;
                     *out_ebx = ebx;
                     *out_edx = edx;
                     pnx_esp = pnx_sp0_src - 0x14u;
-                    t22 = GetEmuKeydata_inner_step(XI_CAST(unsigned char *, eax), eax, eax, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+                    t22 = GetEmuKeydata_inner_step(XI_CAST(unsigned char *, (*out_ecx)), eax, eax, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
                     t23 = (*out_edx);
                     if ((uint8_t)t22 == 0u)
                     {

@@ -175,7 +175,7 @@ E_101c2f6c:
     *out_edx = t11;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4d4u);
 
-    t12 = XiFileImpl_read_timestamp_dat(XI_CAST(unsigned char *, in_ebp), t11, af, cf, in_df, 0u, ebx, edi, esi, of, pf, sf, zf, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
+    t12 = XiFileImpl_read_timestamp_dat(XI_CAST(unsigned char *, in_ebp), t11, af, cf, in_df, 0u, ebx, edi, esi, of, pf, sf, zf, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t13 = (*out_edx);
     eax = t12;
     edx = t13;
@@ -198,7 +198,7 @@ E_101c2f8e:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4d4u);
 
-    t15 = XiFileImpl_read_timestamp_dat(XI_CAST(unsigned char *, in_ebp), t14, af, cf, in_df, 0u, ebx, edi, esi, of, pf, sf, zf, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
+    t15 = XiFileImpl_read_timestamp_dat(XI_CAST(unsigned char *, in_ebp), t14, af, cf, in_df, 0u, ebx, edi, esi, of, pf, sf, zf, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t16 = (*out_edx);
     eax = t15;
     edx = t16;
@@ -229,7 +229,7 @@ E_101c2fac:
     *out_edx = t17;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4d4u);
 
-    t18 = TextInputFiles_OpenHexPath(XI_CAST(unsigned char *, in_ebp), t17, af, cf, in_df, 0u, ebx, edi, esi, of, pf, sf, zf, (pnx_esp - 0x8u), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t18 = TextInputFiles_OpenHexPath(XI_CAST(unsigned char *, in_ebp), t17, af, cf, in_df, 0u, ebx, edi, esi, of, pf, sf, zf, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t19 = (*out_edx);
     eax = t18;
     edx = t19;

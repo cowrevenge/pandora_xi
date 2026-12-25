@@ -131,7 +131,7 @@ L_101f9899: ;
     *out_ebx = ebx;
     *out_eax = cow_f2bits(loc_8_f);
     pnx_esp = pnx_sp0_src - 0x28u;
-    t23 = (uint32_t)(uintptr_t)((YkWndMapMain_do_world_to_map_pos((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t22, cow_f2bits(loc_10_f), cow_f2bits(loc_8_f), edx, eax, edi, edi), 0u));
+    t23 = (uint32_t)(uintptr_t)((YkWndMapMain_do_world_to_map_pos((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t22, cow_f2bits(loc_10_f), cow_f2bits(loc_8_f), edx, eax, edi, edi, (uint32_t *)(uintptr_t)(out_ecx)), 0u));
     if ((uint8_t)t23 == 0u)
     {
         eax = t23;

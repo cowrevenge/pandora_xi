@@ -132,7 +132,7 @@ E_1012a558:
     t7 = ebp + (uint16_t)edi;
     xi_st32(pnx_sp0 + (-28), (uint32_t)(t7));
     pnx_esp = pnx_sp0_src - 0x10u;
-    fn_10312090(t7, (uint32_t)(uintptr_t)(self + 8u), 2u, eax, (*out_edx), (uint32_t *)(uintptr_t)(out_edx));
+    *out_eax = (uint32_t)(uintptr_t)(fn_10312090(t7, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 8u), 2u, eax, (*out_edx), (uint32_t *)(uintptr_t)(out_edx)));
 E_1012a56e:
     xi_st32(pnx_sp0 + (-32), (uint32_t)(0x1011d980u));
     xi_st32(pnx_sp0 + (-36), (uint32_t)(0x1011d970u));

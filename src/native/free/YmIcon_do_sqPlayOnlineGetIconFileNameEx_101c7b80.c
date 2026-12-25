@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmIcon_do_sqPlayOnlineGetIconFileNameEx_101c7b80.h"
 #include "YmIcon_do_sqPlayOnlineGetIconFileNameEx_inner_step_101c7b40.h"
+#include "sqPlayOnlineGetIconFileNameEx_10310997.h"
 #include "xiGetTime_100dbe10.h"
 
 uint32_t YmIcon_do_sqPlayOnlineGetIconFileNameEx(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -127,7 +128,7 @@ E_101c7beb:
     *out_eax = eax;
     *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-512));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20cu);
-    t6 = pnx_gcall_at(pnx_esp, 0x10310997u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-512))), 0x1ffu, 2u, (uint32_t)(uintptr_t)(arg1));
+    t6 = (sqPlayOnlineGetIconFileNameEx(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     t7 = (*out_ecx);
     if ((int32_t)t6 >= 0)
     {
@@ -155,7 +156,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20cu);
     xi_st32(XI_PTRP(unsigned char *, edi * 4u + (uint32_t)(uintptr_t)(self)), (uint32_t)(t8));
     xi_st16(XI_PTRP(unsigned char *, edi * 2u + (uint32_t)(uintptr_t)(self) + 0x10u), (uint16_t)((uint16_t)(uint32_t)((int32_t)(arg1 + ((uint32_t)((int32_t)arg1 >> 0x1fu) & 3u)) >> 2u)));
     *out_eax = (uint32_t)((int32_t)(arg1 + ((uint32_t)((int32_t)arg1 >> 0x1fu) & 3u)) >> 2u);
-    t10 = xiGetTime(0u, XI_CAST(unsigned char *, t9), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx));
+    t10 = xiGetTime(0u, XI_CAST(unsigned char *, t9), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     xi_st32(XI_PTRP(unsigned char *, edi * 4u + (uint32_t)(uintptr_t)(self) + 0x18u), (uint32_t)(t10));
     eax = xi_ld32(XI_PTRP(unsigned char *, edi * 4u + (uint32_t)(uintptr_t)(self)));
     loc_204 = xi_ld32(pnx_sp0 + (-516));

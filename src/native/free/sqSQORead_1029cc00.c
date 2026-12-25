@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1029cc00.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqSQORead_1029cc00.h"
+#include "sqIOReadItems_10292420.h"
 #include "sq_debug_printf_102858b0.h"
 
 uint32_t sqSQORead(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
@@ -58,7 +59,7 @@ unsigned af;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x20u);
-    t1 = pnx_gcall_at(pnx_esp, 0x10292420u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))), 1u, 1u, (uint32_t)(uintptr_t)(arg1));
+    t1 = sqIOReadItems(XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), 1u, 1u, arg1, edi, edx, esi, (pnx_esp - 0x14u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 == 1u)
@@ -93,7 +94,7 @@ L_1029cc44: ;
     *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-7));
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x14u;
-    t8 = pnx_gcall_at(pnx_esp, 0x10292420u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-7))), 1u, 1u, (uint32_t)(uintptr_t)(arg1));
+    t8 = sqIOReadItems(XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-7)), 1u, 1u, arg1, edi, edx, esi, (pnx_esp - 0x14u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t9 = (*out_ecx);
     t10 = (*out_edx);
     if (t8 == 1u)
@@ -129,7 +130,7 @@ L_1029cc80: ;
     *out_ecx = ecx;
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-6));
     pnx_esp = pnx_sp0_src - 0x14u;
-    t15 = pnx_gcall_at(pnx_esp, 0x10292420u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-6))), 1u, 1u, (uint32_t)(uintptr_t)(arg1));
+    t15 = sqIOReadItems(XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-6)), 1u, 1u, arg1, edi, edx, esi, (pnx_esp - 0x14u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t16 = (*out_ecx);
     t17 = (*out_edx);
     if (t15 == 1u)
@@ -165,7 +166,7 @@ L_1029ccbc: ;
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x14u;
-    t22 = pnx_gcall_at(pnx_esp, 0x10292420u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-5))), 1u, 1u, (uint32_t)(uintptr_t)(arg1));
+    t22 = sqIOReadItems(XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-5)), 1u, 1u, arg1, edi, edx, esi, (pnx_esp - 0x14u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t23 = (*out_ecx);
     t24 = (*out_edx);
     if (t22 == 1u) goto L_1029ccf8;

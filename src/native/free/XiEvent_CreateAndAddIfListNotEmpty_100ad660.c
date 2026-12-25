@@ -46,7 +46,7 @@ uint32_t eax;
         ecx = t4;
         edx = t5;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t6 = Allocator_Generic(0x1304u, machine_eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
+        t6 = Allocator_Generic(0x1304u, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t7 = (*out_edx);
         if (t6 == 0u)
         {

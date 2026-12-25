@@ -157,7 +157,7 @@ E_100ea888:
     xi_st32(pnx_sp0 + (-36), (uint32_t)(0x14u));
     xi_st32(pnx_sp0 + (-40), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-20))));
     pnx_esp = pnx_sp0_src - 0x4u;
-    CTkChat_OnDrawPrimitive_shared_step_c_shared_step(0u, XI_CAST(unsigned char *, arg3 + 0xa0u), (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), 0x14u, arg3 + 0xa0u, eax, in_ebx, arg3 + 0xa0u, edx, in_esi, (pnx_esp - 0x28u), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
+    *out_eax = CTkChat_OnDrawPrimitive_shared_step_c_shared_step(0u, XI_CAST(unsigned char *, arg3 + 0xa0u), (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), 0x14u, arg3 + 0xa0u, eax, in_ebx, arg3 + 0xa0u, edx, in_esi, (pnx_esp - 0x28u), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
     xi_st32(pnx_sp0 + (-44), (uint32_t)(arg3 + 8u));
     xi_st32(pnx_sp0 + (-48), (uint32_t)(arg3 + 0x8cu));
     xi_st32(pnx_sp0 + (-52), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-20))));
@@ -204,7 +204,7 @@ E_100ea8ea:
     xi_st32(pnx_sp0 + (-36), (uint32_t)(0x14u));
     xi_st32(pnx_sp0 + (-40), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-20))));
     pnx_esp = pnx_sp0_src - 0x4u;
-    CTkChat_OnDrawPrimitive_shared_step_c_shared_step(0u, XI_CAST(unsigned char *, arg3 + 0xa0u), (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), 0x14u, arg3 + 0xa0u, eax, in_ebx, arg3 + 0xa0u, edx, in_esi, (pnx_esp - 0x28u), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
+    *out_eax = CTkChat_OnDrawPrimitive_shared_step_c_shared_step(0u, XI_CAST(unsigned char *, arg3 + 0xa0u), (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), 0x14u, arg3 + 0xa0u, eax, in_ebx, arg3 + 0xa0u, edx, in_esi, (pnx_esp - 0x28u), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
     xi_st32(pnx_sp0 + (-44), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-48), (uint32_t)(arg3 + 0x8cu));
     xi_st32(pnx_sp0 + (-52), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-20))));
@@ -231,7 +231,7 @@ E_100ea92c:
     xi_st32(pnx_sp0 + (-36), (uint32_t)(0x14u));
     xi_st32(pnx_sp0 + (-40), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-20))));
     pnx_esp = pnx_sp0_src - 0x4u;
-    CTkChat_OnDrawPrimitive_shared_step_c_shared_step(0u, XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-20))), (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), 0x14u, arg3 + 0xa0u, eax, in_ebx, (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), edx, in_esi, (pnx_esp - 0x28u), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
+    *out_eax = CTkChat_OnDrawPrimitive_shared_step_c_shared_step(0u, XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-20))), (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), 0x14u, arg3 + 0xa0u, eax, in_ebx, (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), edx, in_esi, (pnx_esp - 0x28u), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
     xi_st32(pnx_sp0 + (-44), (uint32_t)(arg3 + 8u));
     xi_st32(pnx_sp0 + (-48), (uint32_t)(arg3 + 0x8cu));
     xi_st32(pnx_sp0 + (-52), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-20))));

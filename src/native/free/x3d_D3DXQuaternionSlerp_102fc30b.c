@@ -5,7 +5,7 @@
 #include "a_sin_1030a700.h"
 #include "pnx_simd.h"
 
-void x3d_D3DXQuaternionSlerp(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t ecx, uint32_t edx, uint32_t in_eax, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void x3d_D3DXQuaternionSlerp(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t ecx, uint32_t edx, uint32_t in_eax, uint32_t in_ebx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -85,7 +85,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
         { /* pfmul mm0, mm1 */ pnx_mm[0] = n3d_pfmul(pnx_mm[0], pnx_mm[1]); }
         *out_ecx = t2;
         *out_edx = t3;
-        t4 = (a_sin(XI_CAST(unsigned char *, in_ecx), eax, 0u, &pnx_callee_ebx, &pnx_callee_esi), 0u);
+        t4 = (a_sin(XI_CAST(unsigned char *, (*out_ecx)), eax, 0u, &pnx_callee_ebx, &pnx_callee_esi), 0u);
         t5 = (*out_ecx);
         t6 = (*out_edx);
         t7 = machine_ebx;
@@ -96,7 +96,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
         { /* pfmul mm0, mm1 */ pnx_mm[0] = n3d_pfmul(pnx_mm[0], pnx_mm[1]); }
         *out_ebx = t7;
         *out_esi = t8;
-        (a_sin(XI_CAST(unsigned char *, in_ecx), eax, 0u, &pnx_callee_ebx, &pnx_callee_esi), 0u);
+        (a_sin(XI_CAST(unsigned char *, (*out_ecx)), eax, 0u, &pnx_callee_ebx, &pnx_callee_esi), 0u);
         { /* movd mm4, dword ptr [esp + 0x28] */ uint32_t A = (uint32_t)(pnx_sp0_src + (uint32_t)(16)); pnx_mm[4] = (uint64_t)(uint32_t)xi_ld32(XI_PTR(unsigned char *, A) + (0)); }
         { /* movd mm1, dword ptr [esp + 4] */ uint32_t A = (uint32_t)(pnx_sp0_src + (uint32_t)(-20)); pnx_mm[1] = (uint64_t)(uint32_t)xi_ld32(XI_PTR(unsigned char *, A) + (0)); }
         { /* movd mm7, dword ptr [esp + 0xc] */ uint32_t A = (uint32_t)(pnx_sp0_src + (uint32_t)(-12)); pnx_mm[7] = (uint64_t)(uint32_t)xi_ld32(XI_PTR(unsigned char *, A) + (0)); }

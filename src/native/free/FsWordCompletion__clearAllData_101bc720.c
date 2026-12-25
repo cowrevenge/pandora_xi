@@ -10,7 +10,7 @@ void FsWordCompletion__clearAllData(uint32_t param_1, uint32_t pnx_sp0_src, uint
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if ((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (12)) != 0) {
-        pnx_gcall_at(pnx_esp, 0x101907d0u, 0x7u, (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)(param_1), (uint32_t)(uintptr_t)((*out_edx)), 1u, (uint32_t)(uintptr_t)((*out_eax)));
+        *out_eax = pnx_gcall_at(pnx_esp, 0x101907d0u, 0x7u, (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)(param_1), (uint32_t)(uintptr_t)((*out_edx)), 1u, (uint32_t)(uintptr_t)((*out_eax)));
       }
       *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;
 /* COW_LIFTED END */

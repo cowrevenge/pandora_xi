@@ -1,12 +1,15 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10241270.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_lobbywin_fn_10241270_10241270.h"
+#include "CIwPatchSub4_menu_lobbywin_1023aef0.h"
 #include "CTkMenuCtrlData_GetWindowLocate_10118f70.h"
 #include "fn_10312031_10312031.h"
 
-void menu_lobbywin_fn_10241270(uint32_t pnx_entry, struct menu_lobbywin *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void menu_lobbywin_fn_10241270(uint32_t pnx_entry, struct menu_lobbywin *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
@@ -770,7 +773,7 @@ E_102416ad:
         xi_st32(pnx_sp0 + (-1320), (uint32_t)(t168));
         *out_edx = t168;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x514u);
-        pnx_gcall_at(pnx_esp, 0x1023aef0u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(t168), (uint32_t)(uintptr_t)(t167), (uint32_t)(uintptr_t)(t166), (uint32_t)(uintptr_t)(t165), (uint32_t)(uintptr_t)(t164));
+        (pnx_gcall(0x1023aef0u, 0x6u, 0u, (uint32_t)(uintptr_t)(XI_CAST(unsigned char *, (*out_ecx))), (uint32_t)(uintptr_t)(edx), 5u, (uint32_t)(uintptr_t)(t168), (uint32_t)(uintptr_t)(t167), (uint32_t)(uintptr_t)(t166), (uint32_t)(uintptr_t)(t165), (uint32_t)(uintptr_t)(t164)), 0u);
         t169 = (*out_edx);
         edx = t169;
     }
@@ -797,7 +800,7 @@ E_102416f8:
     *out_eax = t173;
     *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-1024));
     pnx_esp = pnx_sp0_src - 0x50cu;
-    t174 = fn_10312031(0u, XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-1024))), 0x103886f0u, t173, in_ebp, edx, in_esi, in_esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t174 = fn_10312031(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-1024)), 0x103886f0u, in_ebp, edx, in_esi, in_esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t175 = (*out_ecx);
     xi_st32(pnx_sp0 + (-1316), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-1024))));
     pnx_esp = pnx_sp0_src - 0x520u;

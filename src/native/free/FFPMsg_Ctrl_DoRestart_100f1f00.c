@@ -107,7 +107,7 @@ E_100f1f20:
         *out_ecx = ecx;
         *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-        t3 = pnx_gcall_at(pnx_esp, 0x10310dc2u, 0x0u, 0u, 0u, 0u, 0u);
+        t3 = (sqPolconGetMessageServiceStat(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
         t4 = (*out_ecx);
         t5 = (*out_edx);
         if (t3 != 1u)
@@ -132,7 +132,7 @@ E_100f1f39:
                 xi_st32(pnx_sp0 + (-20), (uint32_t)(0x1060u));
                 *out_eax = eax;
                 pnx_esp = pnx_sp0_src - 0x8u;
-                t6 = Allocator_Generic(0x1060u, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+                t6 = Allocator_Generic(0x1060u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
                 t7 = (*out_ecx);
                 t8 = (*out_edx);
                 if (t6 == 0u)
@@ -172,7 +172,7 @@ E_100f1f5f:
                 xi_st32(pnx_sp0 + (-20), (uint32_t)(0x1060u));
                 *out_eax = eax;
                 pnx_esp = pnx_sp0_src - 0x8u;
-                t12 = Allocator_Generic(0x1060u, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+                t12 = Allocator_Generic(0x1060u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
                 t13 = (*out_ecx);
                 t14 = (*out_edx);
                 if (t12 == 0u)

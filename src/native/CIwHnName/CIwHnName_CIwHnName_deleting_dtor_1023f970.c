@@ -31,7 +31,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         ecx = t2;
         edx = t3;
         pnx_esp = pnx_sp0_src - 0x4u;
-        operator_delete((uint32_t)(uintptr_t)(self), in_eax);
+        operator_delete((uint32_t)(uintptr_t)(self), (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx));
         t4 = (*out_edx);
         edx = t4;
     }

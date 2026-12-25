@@ -5,6 +5,7 @@
 #include "YkZip_CalcComp_102114d0.h"
 #include "YkZip_Read_10211440.h"
 #include "YkZip_WriteComp_10211530.h"
+#include "YkZip_pack_dos_time_101c8c90.h"
 
 void YkZip_Close(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -93,7 +94,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x40u);
     xi_st32(pnx_sp0 + (-60), (uint32_t)(arg3));
     xi_st32(pnx_sp0 + (-8), (uint32_t)(arg2));
     *out_edx = arg3;
-    pnx_gcall_at(pnx_esp, 0x101c8c90u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg3), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-20))), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-22))));
+    (YkZip_pack_dos_time(XI_CAST(unsigned char *, (*out_ecx)), arg3, (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), (uint32_t)(pnx_sp0_src + (uint32_t)(-22)), edx, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t7 = (*out_edx);
     xi_st32(pnx_sp0 + (-52), (uint32_t)(0xeu));
     xi_st32(pnx_sp0 + (-56), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-32))));

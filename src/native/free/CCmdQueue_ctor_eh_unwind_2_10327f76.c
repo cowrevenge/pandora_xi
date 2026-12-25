@@ -8,6 +8,6 @@ uint32_t CCmdQueue_ctor_eh_unwind_2(uint32_t in_eax, uint32_t in_ebp, uint32_t i
     uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
-return (CGenericList_dtor(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, in_ebp) + (-16)) + 0x38u), in_eax, in_edx, 0u, 0u, pnx_esp, &pnx_callee_ecx, &pnx_callee_edx), *out_eax);
+return (CGenericList_dtor(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, in_ebp) + (-16)) + 0x38u), in_edx, 0u, 0u, pnx_esp, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, &pnx_callee_edx), *out_eax);
     return 0u;
 }

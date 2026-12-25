@@ -91,7 +91,7 @@ E_10295140:
     *out_eax = t2;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t4 = sqmoMixerMotionEntrySize(XI_CAST(unsigned char *, t1), edx, (pnx_esp - 0x8u), t1, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t4 = sqmoMixerMotionEntrySize(XI_CAST(unsigned char *, (*out_ecx)), t1, (pnx_esp - 0x8u), t1, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t5 = (*out_edx);
     edi = xi_ld32(XI_PTR(unsigned char *, t1) + (48));
     eax = 0u;
@@ -234,7 +234,7 @@ E_10295261:
     t19 = arg_0x8;
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t20 = (sqmoChannelMotion_Dispatch(XI_CAST(uint32_t *, ecx), edi, ebp, ebx, edi, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t20 = (sqmoChannelMotion_Dispatch(ecx, edi, ebp, ebx, edi, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     eax = t20;
     esi = t19;
     goto L_1029526f;

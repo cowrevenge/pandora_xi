@@ -53,7 +53,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t14 = (*out_edx);
     xi_st32(self + (2156), (uint32_t)(t12));
     pnx_esp = pnx_sp0_src - 0xcu;
-    t15 = Allocator_Generic(t12, in_eax, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+    t15 = Allocator_Generic(t12, (pnx_esp - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     xi_st32(self + (2160), (uint32_t)(t15));
     xi_st32(self + (2164), (uint32_t)(0xffffffffu));
     return t15;

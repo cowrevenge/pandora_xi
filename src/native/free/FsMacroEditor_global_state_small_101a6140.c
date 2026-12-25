@@ -8,6 +8,7 @@ uint32_t FsMacroEditor_global_state_small(uint32_t arg0, uint32_t arg1, uint32_t
     uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
 const uint32_t low = (uint8_t)arg1;
 
     /* 101a6140: mov al, byte ptr [esp + 8]
@@ -30,7 +31,7 @@ const uint32_t low = (uint8_t)arg1;
     /* 101a614e: jmp 0x101a2b60
        Tail call with ecx set to the global object pointer.  The target ends in a bare ret,
        so the caller pops its stack arguments.  Pass this function's stack arguments through. */
-    (TextInputFiles_do_reload_user_data(XI_CAST(uint32_t *, ecx), (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    *out_eax = (TextInputFiles_do_reload_user_data(XI_CAST(uint32_t *, ecx), (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
 
     /* eax and edx are whatever the tail-called target left in them. */
     return (*out_eax);

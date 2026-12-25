@@ -10,6 +10,7 @@
 
 uint32_t script_file_stack_push(unsigned char *self, uint32_t arg1, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -33,11 +34,11 @@ uint32_t eax;
     uint32_t t9;
     if (xi_ld32(self + (556)) != 0x40u) goto L_100647e8;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (uint32_t)(uintptr_t)(fn_10313cef((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0x10353ae8u, (*out_eax), 0u, 0u, in_edx, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
+    t1 = (uint32_t)(uintptr_t)(fn_10313cef((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0x10353ae8u, 0u, 0u, in_edx, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
     return t1 & 0xffffff00u;
 L_100647e8: ;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t2 = Allocator_Generic(0xcu, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+    t2 = Allocator_Generic(0xcu, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t3 = (*out_edx);
     if (t2 == 0u) goto L_10064840;
     eax = t2;
@@ -65,14 +66,14 @@ L_100647e8: ;
     edx = t8;
     *out_ebx = arg1;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t9 = fn_10313cef(XI_CAST(unsigned char *, ecx), 0x10353ad8u, (*out_eax), 0u, 0u, edx, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t9 = fn_10313cef(XI_CAST(unsigned char *, ecx), 0x10353ad8u, 0u, 0u, edx, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t10 = (*out_edx);
     *out_edi = (uint32_t)(uintptr_t)(self);
     *out_edx = t10;
-    t11 = (script_file_close_and_free(esi, eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t11 = (script_file_close_and_free(esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t12 = (*out_ecx);
     t13 = (*out_edx);
-    t14 = operator_delete(esi, eax);
+    t14 = operator_delete(esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
     *out_ebx = in_ebx;
     *out_edi = in_edi;
     return t14 & 0xffffff00u;

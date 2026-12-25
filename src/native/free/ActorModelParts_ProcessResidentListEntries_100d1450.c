@@ -93,7 +93,7 @@ L_100d1483: ;
                         eax = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, esi) + (32));
                         *out_edx = edx;
                         pnx_esp = pnx_sp0_src - 0x8u;
-                        t8 = YmResource_AddRef_wrapper(XI_CAST(unsigned char *, esi), eax, (uint32_t *)(uintptr_t)(out_edx));
+                        t8 = YmResource_AddRef_wrapper(XI_CAST(unsigned char *, esi), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
                         t9 = (*out_edx);
                         eax = t8;
                         edx = t9;

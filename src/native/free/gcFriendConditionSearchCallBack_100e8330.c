@@ -3,6 +3,7 @@
 #include "gcFriendConditionSearchCallBack_100e8330.h"
 #include "gcFriendPolDbFormRelease_100e8160.h"
 #include "gcFriendPolDbTableRelease_100e7ea0.h"
+#include "sqPlayOnlineGetFixedFormResourceString_103118b7.h"
 
 uint32_t gcFriendConditionSearchCallBack(uint32_t pnx_entry, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -80,7 +81,7 @@ E_100e83ce:
                 xi_st32(pnx_sp0 + (-1288), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-512))));
                 *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-512));
                 pnx_esp = pnx_sp0_src - 0x500u;
-                pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (2088))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-1024))), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-512))), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-1024))));
+                *out_eax = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (2088))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-1024))), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-512))), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-1024))));
                 t11 = (*out_edx);
                 edx = t11;
             }
@@ -96,13 +97,13 @@ E_100e8341:
         xi_st32(pnx_sp0 + (-1296), (uint32_t)(3u));
         *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-1280));
         pnx_esp = pnx_sp0_src - 0x500u;
-        t2 = pnx_gcall_at(pnx_esp, 0x103118b7u, 0x0u, 0u, 0u, 0u, 4u, 3u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-1280))), 0xffu, (uint32_t)(uintptr_t)(t1));
+        t2 = (sqPlayOnlineGetFixedFormResourceString(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
         xi_st32(pnx_sp0 + (-1300), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-1280))));
         xi_st32(pnx_sp0 + (-1304), (uint32_t)(0x103d3c84u));
         *out_edx = (XI_GLOBAL(uint32_t, 0x104df770u));
         t3 = (XI_GLOBAL(uint32_t, 0x104df770u));
         pnx_esp = pnx_sp0_src - 0x510u;
-        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t3) + (2088))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-1280))), 0x103d3c84u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-1280))));
+        *out_eax = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t3) + (2088))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-1280))), 0x103d3c84u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-1280))));
         t4 = (*out_edx);
         edx = t4;
     }
@@ -119,7 +120,7 @@ E_100e8402:
         ecx = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (1516));
 E_100e83fb:
         pnx_esp = pnx_sp0_src - 0x500u;
-        (gcFriendPolDbTableRelease((*out_eax), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        *out_eax = (gcFriendPolDbTableRelease((*out_eax), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t12 = (*out_edx);
         edx = t12;
     }

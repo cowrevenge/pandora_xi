@@ -137,7 +137,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x28u);
                     t18 = (*out_edx);
                     *out_edx = t18;
                     pnx_esp = pnx_sp0_src - 0x1cu;
-                    t19 = (XiDancerActor_CXiDancerActor_SetPosition(t17, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                    t19 = (XiDancerActor_CXiDancerActor_SetPosition(t17, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
                     t20 = (*out_edx);
                     t21 = xi_ld32(self + (32));
                     xi_st32(pnx_sp0 + (-28), (uint32_t)(t21));

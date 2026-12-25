@@ -3,7 +3,7 @@
 #include "FDtBrowser_bit_math_small_1010a530.h"
 #include "FDtHist_HasDefaultNode_1010f210.h"
 
-uint32_t FDtBrowser_bit_math_small(unsigned char *self, uint32_t eax_in, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t in_ecx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t FDtBrowser_bit_math_small(unsigned char *self, uint32_t eax_in, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
 const uint32_t loaded = xi_ld32(self + (2288));
 
@@ -19,7 +19,7 @@ const uint32_t loaded = xi_ld32(self + (2288));
      * The target ends in a bare ret, so the caller pops its arguments.
      */
     *out_ecx = loaded;
-    const uint32_t result = FDtHist_HasDefaultNode(XI_CAST(unsigned char *, in_ecx));
+    const uint32_t result = FDtHist_HasDefaultNode(XI_CAST(unsigned char *, (*out_ecx)));
 
     /*
      * The tail call leaves eax/edx exactly as the target left them.

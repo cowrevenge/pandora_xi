@@ -5,6 +5,8 @@
 
 uint32_t album_photo_make_filenames_inner_step_a(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t pnx_sp0_src)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -18,7 +20,7 @@ uint32_t t1;
     {
         t1 = arg1 * arg2 * 4u;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t2 = Allocator_Generic(t1, in_eax, (pnx_esp - 0x8u), &pnx_callee_edx);
+        t2 = Allocator_Generic(t1, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         xi_st32(self + (12), (uint32_t)(t2));
     }
     return (uint32_t)(uintptr_t)(self);

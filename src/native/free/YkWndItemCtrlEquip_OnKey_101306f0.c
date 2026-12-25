@@ -173,7 +173,7 @@ L_10130821: ;
     *out_eax = (uint32_t)(int16_t)arg1 - 6u;
     *out_edx = in_edx;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t16 = (CTkEquip_CloseEquip(XI_CAST(uint32_t *, ecx), eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t16 = (CTkEquip_CloseEquip(XI_CAST(uint32_t *, ecx), (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t17 = (*out_edx);
     eax = t16;
     edx = t17;
@@ -249,7 +249,7 @@ L_1013090e: ;
         *out_ebx = (uint32_t)(int16_t)arg1;
         *out_edx = arg4;
         t48 = (XI_GLOBAL(uint32_t, 0x105781a8u));
-        t49 = CTkEquip_SetEquip(XI_CAST(unsigned char *, t48), arg4, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
+        t49 = CTkEquip_SetEquip(XI_CAST(unsigned char *, t48), arg4, in_ebp, 0u, in_edi, in_esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t50 = (*out_ecx);
         t51 = (*out_edx);
         if ((uint8_t)t49 != 0u)

@@ -7,6 +7,7 @@
 #include "png_error_102bc97e.h"
 #include "png_get_uint_32_102c453c.h"
 #include "png_set_gAMA_102c7f2d.h"
+#include "png_set_gAMA_fixed_102c7fa7.h"
 #include "png_warning_102bca0a.h"
 
 void png_handle_gAMA(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t pnx_sp0_src, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -125,7 +126,7 @@ E_102c4c88:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(t8));
     xi_st32(pnx_sp0 + (-32), (uint32_t)(arg1));
     pnx_esp = pnx_sp0_src - 0xcu;
-    png_crc_finish(0u, XI_CAST(unsigned char *, (*out_ecx)), arg1, t8, (*out_eax), in_ebx, edi, t7, in_esi, in_ebx, edi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    *out_eax = png_crc_finish(0u, XI_CAST(unsigned char *, (*out_ecx)), arg1, t8, (*out_eax), in_ebx, edi, t7, in_esi, in_ebx, edi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
 L_102c4d6b: ;
 E_102c4d6b:
     *out_ebx = xi_ld32(pnx_sp0 + (-8));
@@ -215,7 +216,7 @@ E_102c4cd2:
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(4));
     *out_ecx = ecx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t9 = (png_crc_read(arg1, (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 4u, (*out_eax), 0u, edi, 0u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t9 = (png_crc_read(arg1, (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 4u, edi, 0u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t10 = (*out_ecx);
     t11 = (*out_edx);
     xi_st32(pnx_sp0 + (-32), (uint32_t)(0u));
@@ -263,7 +264,7 @@ E_102c4d25:
             xi_st32(pnx_sp0 + (-32), (uint32_t)(0x103c8934u));
             xi_st32(pnx_sp0 + (-36), (uint32_t)(0x103d03e0u));
             *out_ebx = arg2;
-            fn_10314d95(XI_CAST(unsigned char *, (*out_ecx)), 0x103d03e0u, 0x103c8934u, (*out_eax), 0u, edi, t19, 0u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+            *out_eax = fn_10314d95(XI_CAST(unsigned char *, (*out_ecx)), 0x103d03e0u, 0x103c8934u, 0u, edi, t19, 0u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         }
         else
         {
@@ -273,7 +274,7 @@ E_102c4d00:
             xi_st32(pnx_sp0 + (-20), (uint32_t)(0x103c8984u));
             xi_st32(pnx_sp0 + (-24), (uint32_t)(arg1));
             pnx_esp = pnx_sp0_src - 0x10u;
-            (png_warning(0u, arg1, 0x103c8984u, eax, in_esi, in_esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            *out_eax = (png_warning(0u, arg1, 0x103c8984u, eax, in_esi, in_esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         }
     }
     goto L_102c4d6b;
@@ -296,6 +297,6 @@ E_102c4d45:
     xi_st32(pnx_sp0 + (-40), (uint32_t)(arg2));
     xi_st32(pnx_sp0 + (-44), (uint32_t)(arg1));
     pnx_esp = pnx_sp0_src - 0x20u;
-    pnx_gcall_at(pnx_esp, 0x102c7fa7u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(edi));
+    *out_eax = (png_set_gAMA_fixed(0u, XI_CAST(unsigned char *, (*out_ecx)), arg1, arg2, edi, in_ebp, in_ebx, edi, edx, in_esi, edi, (pnx_esp - 0x10u), edi, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     goto L_102c4d6b;
 }

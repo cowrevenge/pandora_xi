@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiSkeletonActor_XiSkeletonActor_Create_100d4330.h"
 #include "CXiSkeletonActor_LoadSkeletonSync_100d2f60.h"
+#include "Mem_AllocFromArea_10028fd0.h"
 #include "XiSkeletonActor_fn_100d7020_100d7020.h"
 #include "YmTask_fn_100748f0_100748f0.h"
 
@@ -100,7 +101,7 @@ E_100d4369:
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t6 = pnx_gcall_at(pnx_esp, 0x10028fd0u, 0x0u, 0u, 0u, 0u, 2u, 0x48u, 4u);
+    t6 = Mem_AllocFromArea(XI_CAST(unsigned char *, (*out_ecx)), 0x48u, 4u, ebx, edi, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t7 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0xcu;
     t8 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t6), t7, (uint32_t *)(uintptr_t)(out_edx)), 0u);

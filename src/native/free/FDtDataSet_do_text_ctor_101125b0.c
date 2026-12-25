@@ -184,7 +184,7 @@ E_101125f6:
     *out_eax = eax;
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-384));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1acu);
-    t7 = (FDtDataSet_wraps__copyData(eax, (uint32_t)(pnx_sp0_src + (uint32_t)(-384)), 0x20u, (uint32_t)(pnx_sp0_src + (uint32_t)(-412)), 0x23u, eax, ebx, edi, esi, 0u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t7 = (FDtDataSet_wraps__copyData(eax, (uint32_t)(pnx_sp0_src + (uint32_t)(-384)), 0x20u, (uint32_t)(pnx_sp0_src + (uint32_t)(-412)), 0x23u, ebx, edi, esi, 0u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t8 = (*out_edx);
     eax = t7;
     edx = t8;
@@ -199,7 +199,7 @@ E_1011261c:
     *out_eax = t9;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1acu);
-    t10 = (GNString_ctor_PCUc((uint32_t)(pnx_sp0_src + (uint32_t)(-392)), t9, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t10 = (GNString_ctor_PCUc((uint32_t)(pnx_sp0_src + (uint32_t)(-392)), t9, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t11 = (*out_edx);
     eax = t10;
     edx = t11;

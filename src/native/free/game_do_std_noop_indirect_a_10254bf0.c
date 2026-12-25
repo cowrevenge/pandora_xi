@@ -136,7 +136,7 @@ E_10254c3e:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(eax * 4u));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t2 = Allocator_Generic(eax * 4u, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+    t2 = Allocator_Generic(eax * 4u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t3 = (*out_ecx);
     t4 = (*out_edx);
     xi_st32(pnx_sp0 + (-8), (uint32_t)(t2));
@@ -191,7 +191,7 @@ E_10254c71:
     t10 = xi_ld32(self + (8));
     xi_st32(pnx_sp0 + (-32), (uint32_t)(t10));
     xi_st32(pnx_sp0 + (-36), (uint32_t)(edi));
-    (game_do_std_noop_indirect_a_shared_step_a(edi, t10, ebx + 4u), 0u);
+    *out_eax = (game_do_std_noop_indirect_a_shared_step_a(edi, t10, ebx + 4u), 0u);
     t11 = xi_ld32(self + (8));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(t11));
     t12 = xi_ld32(self + (4));
@@ -202,7 +202,7 @@ E_10254c71:
     t14 = (*out_edx);
     t15 = xi_ld32(self + (4));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(t15));
-    operator_delete(t15, (*out_eax));
+    *out_eax = operator_delete(t15, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
     t16 = xi_ld32(pnx_sp0 + (-4)) * 4u + xi_ld32(pnx_sp0 + (-8));
     t17 = xi_ld32(self + (4));
     t18 = xi_ld32(pnx_sp0 + (-8));
@@ -248,13 +248,13 @@ E_10254cfe:
     xi_st32(pnx_sp0 + (-24), (uint32_t)(eax));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(edi));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    (game_do_std_noop_indirect_a_shared_step_a(edi, eax, edi + 4u), 0u);
+    *out_eax = (game_do_std_noop_indirect_a_shared_step_a(edi, eax, edi + 4u), 0u);
     t24 = xi_ld32(self + (8));
     xi_st32(pnx_sp0 + (-20), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
     t25 = 1u - (uint32_t)((int32_t)(t24 - edi) >> 2u);
     xi_st32(pnx_sp0 + (-24), (uint32_t)(t25));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(t24));
-    (game_do_std_noop_indirect_a_inner_step(t24, t25, XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(4)))), 0u);
+    *out_eax = (game_do_std_noop_indirect_a_inner_step(t24, t25, XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(4)))), 0u);
     if (edi == xi_ld32(self + (8))) goto L_10254d87;
     eax = xi_ld32(self + (8));
 L_10254d2f: ;
@@ -280,7 +280,7 @@ E_10254d4d:
     xi_st32(pnx_sp0 + (-24), (uint32_t)(eax));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(eax - 4u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    (game_do_std_noop_indirect_a_shared_step_a(eax - 4u, eax, eax), 0u);
+    *out_eax = (game_do_std_noop_indirect_a_shared_step_a(eax - 4u, eax, eax), 0u);
     if (edi == xi_ld32(self + (8)) - 4u) goto L_10254d71;
     eax = xi_ld32(self + (8)) - 4u;
     ecx = xi_ld32(self + (8));

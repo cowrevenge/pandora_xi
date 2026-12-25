@@ -399,7 +399,7 @@ E_10246f0b:
     xi_st32(pnx_sp0 + (-40), (uint32_t)(esi));
     *out_edi = edi;
     pnx_esp = pnx_sp0_src - 0x1cu;
-    fn_10311f70(XI_CAST(unsigned char *, (*out_ecx)), esi, (*out_eax), edi, edx, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx));
+    fn_10311f70(XI_CAST(unsigned char *, (*out_ecx)), esi, edi, edx, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx));
 E_10246f11:
     loc_18 = xi_ld32(pnx_sp0 + (-24));
     loc_1c = xi_ld32(pnx_sp0 + (-28));

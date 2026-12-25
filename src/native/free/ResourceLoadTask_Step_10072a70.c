@@ -219,7 +219,7 @@ E_10072ac2:
     loc_10 = t6;
 E_10072acd:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    (YmResourceFile_fn_10074280(loc_10), 0u);
+    *out_eax = (YmResourceFile_fn_10074280(loc_10), 0u);
     t7 = xi_ld32(self + (61));
     xi_st32(pnx_sp0 + (-16), (uint32_t)(t7));
     t8 = xi_ld32(self + (56));
@@ -266,7 +266,7 @@ E_10072b18:
     xi_st32(pnx_sp0 + (-20), (uint32_t)(0x10354658u));
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x14u;
-    (ErrorReport_NoOpVarargsA(), 0u);
+    *out_eax = (ErrorReport_NoOpVarargsA(), 0u);
     t14 = (*out_edx);
     if (xi_ld32(self + (61)) == 0u)
     {
@@ -324,7 +324,7 @@ E_10072b62:
     xi_st32(pnx_sp0 + (-16), (uint32_t)(edi));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t20 = Allocator_Generic(edi, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+    t20 = Allocator_Generic(edi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t21 = (*out_edx);
     xi_st32(self + (56), (uint32_t)(t20));
     if (t20 == 0u)
@@ -368,7 +368,7 @@ E_10072b9b:
         xi_st32(pnx_sp0 + (-16), (uint32_t)(eax));
         *out_edx = eax;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-        (YmResourceFile_fn_10074180(0u, XI_CAST(struct YmResourceFile *, (XI_GLOBAL(uint32_t, 0x1047d128u))), eax, eax, (XI_GLOBAL(uint32_t, 0x1047d128u)), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        *out_eax = (YmResourceFile_fn_10074180(0u, XI_CAST(struct YmResourceFile *, (XI_GLOBAL(uint32_t, 0x1047d128u))), eax, eax, (XI_GLOBAL(uint32_t, 0x1047d128u)), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         t27 = (*out_edx);
         edx = t27;
     }
@@ -411,7 +411,7 @@ E_10072bc7:
 ;
     *out_eax = eax + 1u;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t31 = Allocator_Generic(0x20u, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+    t31 = Allocator_Generic(0x20u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t32 = (*out_edx);
     if (t31 == 0u)
     {

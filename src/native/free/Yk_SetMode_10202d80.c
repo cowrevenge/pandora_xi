@@ -108,7 +108,7 @@ E_10202eb9:
 E_10202ebd:
         *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-        t14 = CTkMenuMng_CTkMenuMng_ResetCurMCD(XI_CAST(struct CTkMenuMng *, 0x10621838u), 0u, 0x10621838u, eax, (pnx_esp - 0x8u));
+        t14 = CTkMenuMng_CTkMenuMng_ResetCurMCD(XI_CAST(struct CTkMenuMng *, 0x10621838u), 0u, 0x10621838u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax));
         t15 = (XI_GLOBAL(uint32_t, 0x1057876cu));
         xi_st8(XI_PTR(unsigned char *, t15) + (89), (uint8_t)(0u));
         XI_GLOBAL(uint32_t, 0x103852acu) = (uint32_t)(0x80808080u);

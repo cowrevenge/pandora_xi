@@ -3,6 +3,7 @@
 #include "gcFriendReRegist_100e6a60.h"
 #include "YkWndFriendMain_fn_100e7660_100e7660.h"
 #include "gcFriendAllListAdd_100e7b60.h"
+#include "gcFriendAllListGet_100e7b20.h"
 #include "gcFriendHandleNameGet_100e7650.h"
 #include "gcFriendHandleNoGet_100e7630.h"
 #include "gcFriendLevelGet_100e7670.h"
@@ -80,7 +81,7 @@ L_100e6a89: ;
     eax = t13;
     t14 = eax * 0x100u + (XI_GLOBAL(uint32_t, 0x104df770u)) + 0xa90u;
     pnx_esp = pnx_sp0_src - 0xcu;
-    pnx_gcall_at(pnx_esp, 0x100e7b20u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(t14));
+    gcFriendAllListGet(0u, XI_CAST(unsigned char *, (*out_ecx)), eax, t14, edx, in_esi, in_esi, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     xi_st8(XI_PTR(unsigned char *, eax * 0x100u + (XI_GLOBAL(uint32_t, 0x104df770u)) + 0xb88u), (uint8_t)((uint8_t)arg1));
     t15 = xi_ld32(XI_PTR(unsigned char *, arg3) + (252));
     xi_st32(XI_PTR(unsigned char *, eax * 0x100u + (XI_GLOBAL(uint32_t, 0x104df770u)) + 0xb8cu), (uint32_t)(t15));

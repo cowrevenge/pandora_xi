@@ -26,7 +26,7 @@ uint32_t edx;
 E_101d5dd0:
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    (YkMyroom_fn_101779c0(0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (YkMyroom_fn_101779c0(&pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t1 = (*out_edx);
     edx = t1;
 E_101d5dd8:

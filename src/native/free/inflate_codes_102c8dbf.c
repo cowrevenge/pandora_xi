@@ -848,7 +848,7 @@ L_102c92db: ;
 E_102c92db:
     xi_st32(XI_PTR(unsigned char *, edi) + (52), (uint32_t)(edx));
     pnx_esp = pnx_sp0_src - 0x24u;
-    inflate_flush(edi, esi, loc_2c, in_edi, edx, esi, ebx, edi, (pnx_esp - 0x14u), esi, loc_2c, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    *out_eax = inflate_flush(edi, esi, loc_2c, in_edi, edx, esi, ebx, edi, (pnx_esp - 0x14u), esi, loc_2c, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
 E_102c92e5:
     *out_ebx = in_ebx;
     *out_esi = in_esi;

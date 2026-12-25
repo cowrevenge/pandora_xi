@@ -63,7 +63,7 @@ L_1031788c: ;
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0xffffffffu));
     *out_ebp = (uint32_t)(pnx_sp0_src + (uint32_t)(-4));
     pnx_esp = pnx_sp0_src - 0x30u;
-    free_EH_prolog_fragment_d_103178ad(XI_CAST(uint32_t *, ecx), &pnx_callee_eax);
+    free_EH_prolog_fragment_d_103178ad(XI_CAST(uint32_t *, ecx), in_ebx, in_edi, in_esi, 0u, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx));
     t6 = (*out_edx);
     t7 = xi_ld32(pnx_sp0 + (-20));
     xi_st32(XI_PTR(unsigned char *, in_fs_base) + (0), (uint32_t)(t7));

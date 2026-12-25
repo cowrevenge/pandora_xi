@@ -27,13 +27,13 @@ uint32_t eax;
         goto L_10149978;
     }
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (YkWndItemCtrlPost_wraps_send_0x0BE_merits(1u, (uint32_t)(int16_t)arg2 - 2u), 0u);
+    t1 = (YkWndItemCtrlPost_wraps_send_0x0BE_merits(1u, (uint32_t)(int16_t)arg2 - 2u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
     t2 = (*out_edx);
     *out_edx = t2;
     return;
 L_10149970: ;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t3 = (YkWndItemCtrlPost_wraps_send_0x0BE_merits(0u, (uint32_t)(int16_t)arg2 - 1u), 0u);
+    t3 = (YkWndItemCtrlPost_wraps_send_0x0BE_merits(0u, (uint32_t)(int16_t)arg2 - 1u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
     t4 = (*out_edx);
     eax = t3;
     edx = t4;

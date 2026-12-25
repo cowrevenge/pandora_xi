@@ -23,8 +23,8 @@ void sqshIOLoadByFormat(uint32_t param_1, uint32_t in_cf, uint32_t in_df, uint32
       if (cVar1 == '\0') {
         cVar1 = sqmdIO_path_has_extension(in_esi, 272341292u, in_df, 0u, (pnx_esp - 0xcu), &pnx_callee_ebx);
         if (cVar1 == '\0') {
-          sq_debug_printf(272316316u, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-          sq_debug_printf(272341216u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+          *out_eax = sq_debug_printf(272316316u, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+          *out_eax = sq_debug_printf(272341216u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
           *out_eax = (uint32_t)(0); return;
         }
       }

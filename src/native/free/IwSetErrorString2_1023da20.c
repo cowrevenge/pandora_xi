@@ -45,7 +45,7 @@ uint32_t eax = eax0;
     *out_eax = eax;
     *out_edx = edx;
     *out_ecx = (uint32_t)(uintptr_t)(self);
-    (IwErrorList_add_line((unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, edx, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    *out_eax = (uint32_t)(uintptr_t)((IwErrorList_add_line((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, edx, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
 
     /* 1023da37: ret 4 */
     *out_edx = (*out_edx);

@@ -1,8 +1,9 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101eb980.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndFriendMenuMess_YkWndFriendMenuMess_OnDrawPrimitive_101eb980.h"
+#include "YkWndFriendMenuMess_fn_101c9d50_101c9d50.h"
 
-uint32_t YkWndFriendMenuMess_YkWndFriendMenuMess_OnDrawPrimitive(struct YkWndFriendMenuMess *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t YkWndFriendMenuMess_YkWndFriendMenuMess_OnDrawPrimitive(struct YkWndFriendMenuMess *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -19,7 +20,7 @@ uint32_t t1;
     *out_ecx = t1;
     *out_edx = t2;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    pnx_gcall_at(pnx_esp, 0x101c9d50u, 0x0u, 0u, 0u, 0u, 5u, 0x6cu, (uint32_t)(uintptr_t)(t2), (uint32_t)(uintptr_t)(t1), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self + 0x14u)), 0x80808080u);
+    YkWndFriendMenuMess_fn_101c9d50(0u, XI_CAST(struct YkWndFriendMenuMess *, (*out_ecx)), 0x6cu, t2, t1, (uint32_t)(uintptr_t)(self + 0x14u), 0x80808080u, in_eax, in_ebp, in_ebx, in_edi, in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_eax, (pnx_esp - 0x18u), 0x6cu, t2, t1, (uint32_t)(uintptr_t)(self + 0x14u), 0x80808080u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t3 = (*out_ecx);
     t4 = (*out_edx);
     t5 = (t3 & 0xffff0000u) | (uint16_t)((self->field_0x5e) + 0x12u);

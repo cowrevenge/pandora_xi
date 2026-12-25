@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10251dc0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "StMemWindowProcess_10251dc0.h"
+#include "StMemWindowDraw_do_FindArena_10275630.h"
 #include "StMemWindowProcess_compute_helper_10252130.h"
 #include "StMemWindowProcess_inner_step_10252480.h"
 #include "StMemWindowProcess_inner_step_a_102520f0.h"
@@ -171,7 +172,7 @@ L_10251f6a: ;
             *out_ecx = ecx;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x8u;
-            t16 = pnx_gcall_at(pnx_esp, 0x10275630u, 0x0u, 0u, 0u, 0u, 3u, 0u, (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
+            t16 = StMemWindowDraw_do_FindArena(XI_CAST(unsigned char *, (*out_ecx)), 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
             t17 = (*out_ecx);
             t18 = (*out_edx);
             *out_edx = t18;

@@ -682,7 +682,7 @@ E_1016ffc9:
     xi_st32(pnx_sp0 + (-104), (uint32_t)(4u));
     xi_st32(pnx_sp0 + (-108), (uint32_t)(ecx * 0x24u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x64u);
-    t49 = Mem_AllocObject(XI_CAST(unsigned char *, ecx), ecx * 0x24u, 4u, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx));
+    t49 = Mem_AllocObject(XI_CAST(unsigned char *, ecx), ecx * 0x24u, 4u, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t50 = (*out_edx);
     eax = t49;
     edx = t50;
@@ -805,7 +805,7 @@ E_101700ed:
         xi_st32(XI_PTR(unsigned char *, t63) + (0), (uint32_t)(t64));
         xi_st32(pnx_sp0 + (-108), (uint32_t)(t64 * 0xc0u));
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x64u);
-        t65 = Mem_AllocObject(XI_CAST(unsigned char *, t64 * 0xc0u), t64 * 0xc0u, xi_ld32(pnx_sp0 + (-104)), edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx));
+        t65 = Mem_AllocObject(XI_CAST(unsigned char *, t64 * 0xc0u), t64 * 0xc0u, xi_ld32(pnx_sp0 + (-104)), edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         eax = t65;
         esi = t62;
         edi = t63;

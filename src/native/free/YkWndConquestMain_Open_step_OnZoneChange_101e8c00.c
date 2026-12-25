@@ -7,7 +7,7 @@
 #include "YkWndConquestMain_Open_step_OnZoneChange_inner_step_b_101e6ce0.h"
 #include "YkWndConquestMain_YkWndConquestMain_OnDrawCalc_shared_step_a_101e6eb0.h"
 
-void YkWndConquestMain_Open_step_OnZoneChange(unsigned char *self, uint32_t in_ecx, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
+void YkWndConquestMain_Open_step_OnZoneChange(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -52,7 +52,7 @@ uint32_t ebx;
     t2 = arg_0x4;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (YkWndConquestMain_OnZoneChange(XI_CAST(unsigned char *, in_ecx), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (YkWndConquestMain_OnZoneChange(XI_CAST(unsigned char *, (*out_ecx)), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t3 = (*out_edx);
     if ((int32_t)t2 < 0) goto L_101e8d17;
     edx = t3;

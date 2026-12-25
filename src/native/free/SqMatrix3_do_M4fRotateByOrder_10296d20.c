@@ -3,10 +3,9 @@
 #include "SqMatrix3_do_M4fRotateByOrder_10296d20.h"
 #include "M4fRotateByOrder_10296de0.h"
 
-uint32_t SqMatrix3_do_M4fRotateByOrder(uint32_t arg5, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, float arg_0x8, float arg_0xc, float arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t SqMatrix3_do_M4fRotateByOrder(uint32_t arg5, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, float arg_0x8, float arg_0xc, float arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 double d1;
     double d2;
@@ -24,7 +23,7 @@ double d1;
     d6 = (double)(float)xi_fr(pnx_fcw, cos((double)arg_0x8));
     *out_eax = arg5;
     *out_edx = in_edx;
-    t7 = (M4fRotateByOrder(XI_CAST(unsigned char *, arg1), cow_f2bits(d6), cow_f2bits(d5), cow_f2bits(d4), cow_f2bits(d3), cow_f2bits(d2), cow_f2bits(d1), arg5, cow_f2bits(d6), cow_f2bits(d5), cow_f2bits(d4), cow_f2bits(d3), cow_f2bits(d2), cow_f2bits(d1), pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t7 = (M4fRotateByOrder(XI_CAST(unsigned char *, (*out_ecx)), arg1, cow_f2bits(d6), cow_f2bits(d5), cow_f2bits(d4), cow_f2bits(d3), cow_f2bits(d2), cow_f2bits(d1), arg5, cow_f2bits(d5), cow_f2bits(d4), cow_f2bits(d3), cow_f2bits(d2), cow_f2bits(d1), pnx_st, pnx_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t8 = (*out_edx);
     *out_edx = t8;
     return t7;

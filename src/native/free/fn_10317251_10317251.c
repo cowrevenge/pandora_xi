@@ -3,6 +3,7 @@
 #include "fn_10317251_10317251.h"
 #include "fn_103185ec_103185ec.h"
 #include "free_NMSG_WRITE_10321d5c_10321d5c.h"
+#include "free_exit_103158ff_103158ff.h"
 
 void fn_10317251(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -47,6 +48,6 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
 E_1031725f:
     pnx_esp = pnx_sp0_src - 0x0u;
 
-    pnx_gcall_at(pnx_esp, 0x103158ffu, 0x0u, 0u, 0u, 0u, 1u, 3u);
+    free_exit_103158ff(XI_CAST(unsigned char *, (*out_ecx)), 3u, eax, in_ebx, in_edi, edx, in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
     XI_TRAP(0x10317263u, "no way on");
 }

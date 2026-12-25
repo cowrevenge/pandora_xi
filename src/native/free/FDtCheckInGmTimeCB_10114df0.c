@@ -32,11 +32,11 @@ uint32_t eax;
     }
 E_10114df0:
     *out_edx = in_edx;
-    t1 = (uint32_t)(uintptr_t)(xiGetTime(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)));
+    t1 = (uint32_t)(uintptr_t)(xiGetTime(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     *out_edx = t3;
-    t4 = (sqLocalTime(t1, 0u, (pnx_esp - 0x8u), t1, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t4 = (sqLocalTime(t1, 0u, (pnx_esp - 0x8u), t1, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t5 = (*out_edx);
     if (t4 == 0u)
     {

@@ -11,6 +11,7 @@
 
 void YkWndBlackMain_YkWndBlackMain_MakeList(uint32_t pnx_entry, struct YkWndBlackMain *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x1cu;
 uint32_t eax;
@@ -82,7 +83,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
 ;
     self->field_0x45 = (uint8_t)(0x18u);
 ;
-    (YkWndBlackMain_YkWndBlackMain_free_list((uint32_t)(uintptr_t)(self), eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = (YkWndBlackMain_YkWndBlackMain_free_list((uint32_t)(uintptr_t)(self), eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t3 = (*out_ecx);
     t4 = (*out_edx);
     if ((self->field_0x54) != 0u)
@@ -104,7 +105,7 @@ E_101deced:
         xi_st32(pnx_sp0 + (-16), (uint32_t)(0x6270u));
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0x4u;
-        t5 = Allocator_Generic(0x6270u, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+        t5 = Allocator_Generic(0x6270u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t6 = (*out_ecx);
         t7 = (*out_edx);
         if (t5 == 0u)
@@ -184,7 +185,7 @@ E_101ded39:
     xi_st32(pnx_sp0 + (-24), (uint32_t)(1u));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    (YkWndListItem_Set(XI_CAST(unsigned char *, t15 * 0x54u + t16), 0u, 1u, t17, 0x80808080u, t17, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = (YkWndListItem_Set(XI_CAST(unsigned char *, t15 * 0x54u + t16), 0u, 1u, t17, 0x80808080u, t17, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t18 = (*out_ecx);
     t19 = (*out_edx);
     xi_st32(pnx_sp0 + (-16), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-4))));
@@ -217,7 +218,7 @@ E_101ded8a:
     *out_esi = (uint32_t)(uintptr_t)(self);
     *out_edi = edi;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    (YkWndList_SetItem(XI_PTRP(unsigned char *, self), t25, t24, 1u, t25, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = (YkWndList_SetItem(XI_PTRP(unsigned char *, self), t25, t24, 1u, t25, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     *out_ebx = xi_ld32(pnx_sp0 + (-8));
     *out_esi = xi_ld32(pnx_sp0 + (-12));
     *out_edi = edi;

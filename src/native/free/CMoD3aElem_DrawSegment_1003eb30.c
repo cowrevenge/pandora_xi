@@ -6,7 +6,9 @@
 void CMoD3aElem_DrawSegment(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
 uint32_t eax;
     ;
     switch (pnx_entry)
@@ -35,7 +37,7 @@ E_1003eb3e:
         }
 E_1003eb44:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        (YmMmdElem_fn_1003e910(XI_CAST(uint32_t *, eax), (XI_GLOBAL(uint32_t, 0x1047bfa8u)), 0x1047bc0cu, (uint32_t *)(uintptr_t)(uintptr_t)(self), eax, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx), 0u);
+        (YmMmdElem_fn_1003e910(XI_CAST(uint32_t *, eax), (XI_GLOBAL(uint32_t, 0x1047bfa8u)), 0x1047bc0cu, (uint32_t *)(uintptr_t)(uintptr_t)(self), (pnx_esp - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx, &pnx_callee_esi), 0u);
     }
 E_1003eb58:
     return;

@@ -129,7 +129,7 @@ E_102628d8:
     t16 = arg_0xc;
     xi_st32(pnx_sp0 + (-24), (uint32_t)(t16));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    (DeleteMediaType(t16, 0u, ebx, edi, esi, (pnx_esp - 0x8u), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi), 0u);
+    (DeleteMediaType(t16, 0u, ebx, edi, esi, (pnx_esp - 0x8u), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, &pnx_callee_esi), 0u);
     if (esi == 0u) goto L_10262910;
 E_102628e6:
     xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))));

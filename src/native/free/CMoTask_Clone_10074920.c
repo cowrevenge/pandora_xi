@@ -3,6 +3,7 @@
 #include "CMoTask_Clone_10074920.h"
 #include "CMoTask_Clone_shared_step_10074850.h"
 #include "CMoTask_Constructor_10074740.h"
+#include "Mem_AllocFromArea_10028fd0.h"
 #include "YmTask_fn_100749f0_100749f0.h"
 
 uint32_t CMoTask_Clone(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -37,7 +38,7 @@ E_10074920:
 ;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t1 = pnx_gcall_at(pnx_esp, 0x10028fd0u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(arg1), 4u);
+    t1 = Mem_AllocFromArea(XI_CAST(unsigned char *, (*out_ecx)), arg1, 4u, 0u, edi, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_edx);
     XI_GLOBAL(uint8_t, 0x1047d13cu) = (uint8_t)(1u);
 ;

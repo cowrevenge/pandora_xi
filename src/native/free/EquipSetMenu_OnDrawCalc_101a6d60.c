@@ -5,9 +5,12 @@
 #include "CTkTitle_SetMessageNoUpper_10150cd0.h"
 #include "EquipSetMenu_get_set_entry_101a8960.h"
 #include "NetCellFont_AddEntry_1011ae10.h"
+#include "fn_10312031_10312031.h"
 
-void EquipSetMenu_OnDrawCalc(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void EquipSetMenu_OnDrawCalc(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x8u;
 uint32_t eax;
@@ -93,7 +96,7 @@ E_101a6d92:
     *out_ebx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x25u);
     *out_edx = t9;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t10 = (uint32_t)(uintptr_t)(pnx_gcall_at(pnx_esp, 0x10312031u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x25u)), (uint32_t)(uintptr_t)(t7), (uint32_t)(uintptr_t)(t5), (uint32_t)(uintptr_t)(in_ebx), (uint32_t)(uintptr_t)(in_edi)));
+    t10 = (uint32_t)(uintptr_t)(fn_10312031(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x25u), t7, in_ebp, edx, in_esi, in_esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
     t11 = (*out_edx);
     *out_edi = edi;
     *out_edx = t11;

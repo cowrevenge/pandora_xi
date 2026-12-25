@@ -3,6 +3,7 @@
 #include "KaHelpMes_Exec_102213e0.h"
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
 #include "KaHelpMes_char_width_10221770.h"
+#include "KaHelpMes_next_char_to_sq_1011d050.h"
 #include "KaHelpMes_update_scroll_10220e90.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
@@ -101,7 +102,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x18u);
                 *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-4));
                 *out_edx = in_edx;
                 pnx_esp = pnx_sp0_src - 0xcu;
-                t3 = pnx_gcall_at(pnx_esp, 0x1011d050u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-4))), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(in_ebx));
+                t3 = KaHelpMes_next_char_to_sq(XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), edx, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
                 t4 = (*out_ecx);
                 t5 = (*out_edx);
                 xi_st32(pnx_sp0 + (-20), (uint32_t)(t3));

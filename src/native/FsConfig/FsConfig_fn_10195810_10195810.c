@@ -60,7 +60,7 @@ E_10195810:
 E_10195829:
     *out_eax = 0u;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t1 = pnx_gcall_at(pnx_esp, 0x10310b70u, 0x0u, 0u, 0u, 0u, 0u);
+    t1 = (pol_viewer_api_slot_ae4(XI_CAST(unsigned char *, (*out_ecx)), 0u), 0u);
     eax = t1;
 E_1019582e:
     if (eax == 0u) goto L_10195859;
@@ -102,7 +102,7 @@ E_10195863:
 E_10195875:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t2 = pnx_gcall_at(pnx_esp, 0x10310b7bu, 0x0u, 0u, 0u, 0u, 0u);
+    t2 = (pol_viewer_api_slot_ae8(XI_CAST(unsigned char *, (*out_ecx)), 0u), 0u);
     eax = t2;
 E_1019587a:
     if (eax == 0u) goto L_1019589f;

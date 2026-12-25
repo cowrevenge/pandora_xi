@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void TextInputFiles_logic_small_b(unsigned char *self);
+void TextInputFiles_logic_small_b(unsigned char *self, uint32_t pnx_sp0_src);

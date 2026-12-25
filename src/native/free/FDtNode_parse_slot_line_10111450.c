@@ -58,7 +58,7 @@ L_101114a3: ;
     *out_eax = eax + 4u;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t9 = (fn_103128b2(eax + 4u, (pnx_esp - 0x8u)), 0u);
+    t9 = (fn_103128b2(eax + 4u, (pnx_esp - 0x8u), &pnx_callee_ecx), 0u);
     t10 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0xcu;
     t11 = (uint32_t)(uintptr_t)(FDtNode_addSlot((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t9, arg2, eax, edx, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)));

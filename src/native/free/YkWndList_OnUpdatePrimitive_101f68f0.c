@@ -28,7 +28,7 @@ uint32_t YkWndList_OnUpdatePrimitive(unsigned char *self, uint32_t eax, uint32_t
     *out_eax = (uint32_t)(uintptr_t)(buf);
     /* (*out_edx) is left as it was on entry, matching the original. */
 
-    (CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, ecx1), (uint32_t)(uintptr_t)(buf), 0u, (pnx_esp - 0x8u), (uint32_t)(uintptr_t)(buf), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = (CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, ecx1), (uint32_t)(uintptr_t)(buf), 0u, (pnx_esp - 0x8u), (uint32_t)(uintptr_t)(buf), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
 
     /* After the first call, read the two 16-bit results from the buffer. */
     const uint16_t w0 = (uint16_t)xi_ld16(pnx_sp0 + (-8));
@@ -48,7 +48,7 @@ uint32_t YkWndList_OnUpdatePrimitive(unsigned char *self, uint32_t eax, uint32_t
     /* mov word ptr [esi + 0x2a], dx */
     xi_st16(self + (42), (uint16_t)(w1));
 
-    (YkWndList_YkWndList_PrintHelp(0u, (struct YkWndList *)(uintptr_t)(uintptr_t)(self), 0u, (*out_edx), in_esi, in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    *out_eax = (uint32_t)(uintptr_t)((YkWndList_YkWndList_PrintHelp(0u, (struct YkWndList *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, (*out_edx), in_esi, in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
 
     /* Original restores esi and edi from the stack before returning. */
     *out_esi = entry_esi;

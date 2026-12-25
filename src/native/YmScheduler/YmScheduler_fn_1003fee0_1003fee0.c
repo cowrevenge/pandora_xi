@@ -581,7 +581,7 @@ E_10040138:
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0x3cu;
 
-        t47 = Allocator_Generic(0x48u, (*out_eax), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
+        t47 = Allocator_Generic(0x48u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t48 = (*out_edx);
         eax = t47;
         edx = t48;

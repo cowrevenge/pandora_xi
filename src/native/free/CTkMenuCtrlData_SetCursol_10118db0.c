@@ -129,7 +129,7 @@ E_10118df5:
                 *out_edx = edx;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
 
-                t4 = (CTkDrawCtrlButton_SetMenuCtrlID(XI_CAST(unsigned char *, 0u), 0u, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t4 = (CTkDrawCtrlButton_SetMenuCtrlID(XI_CAST(unsigned char *, (*out_ecx)), 0u, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
                 t5 = (*out_edx);
                 eax = t4;
                 edx = t5;
@@ -159,7 +159,7 @@ E_10118e16:
                 *out_edx = edx;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
 
-                t9 = (CTkDrawCtrlButton_SetMenuCtrlID(XI_CAST(unsigned char *, 3u), 3u, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t9 = (CTkDrawCtrlButton_SetMenuCtrlID(XI_CAST(unsigned char *, (*out_ecx)), 3u, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
                 t10 = (*out_edx);
                 eax = t9;
                 edx = t10;

@@ -119,7 +119,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
     t5 = (*out_edx);
     xi_st32(pnx_sp0 + (-68), (uint32_t)(0x10u));
     pnx_esp = pnx_sp0_src - 0x38u;
-    t6 = Allocator_Generic(0x10u, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+    t6 = Allocator_Generic(0x10u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t7 = (*out_edx);
     if (t6 == 0u)
     {
@@ -187,7 +187,7 @@ E_1011b0b4:
     xi_st32(pnx_sp0 + (-44), (uint32_t)(0x26u));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x20u;
-    t20 = Allocator_Generic(0x26u, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+    t20 = Allocator_Generic(0x26u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t21 = (*out_edx);
     if (t20 == 0u)
     {
@@ -230,7 +230,7 @@ E_1011b0dd:
     *out_ebx = arg1;
     *out_edx = t26;
     pnx_esp = pnx_sp0_src - 0x28u;
-    (CTkMenuData_menu_frames(XI_CAST(unsigned char *, eax), ebp, t26, t25, 0u, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = (CTkMenuData_menu_frames(XI_CAST(unsigned char *, eax), ebp, t26, t25, 0u, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t27 = (*out_ecx);
     t28 = (*out_edx);
     xi_st8(pnx_sp0 + (-21), (uint8_t)(1u));
@@ -246,7 +246,7 @@ E_1011b0fe:
     xi_st32(pnx_sp0 + (-44), (uint32_t)(t29));
     *out_eax = t29;
     pnx_esp = pnx_sp0_src - 0x20u;
-    t30 = Allocator_Generic(t29, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+    t30 = Allocator_Generic(t29, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t31 = (*out_ecx);
     t32 = (*out_edx);
     if (t30 == 0u)
@@ -354,7 +354,7 @@ E_1011b19b:
     xi_st32(pnx_sp0 + (-44), (uint32_t)(eax));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x28u;
-    t39 = operator_delete(eax, (*out_eax));
+    t39 = operator_delete(eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
     eax = t39;
 L_1011b1a4: ;
 E_1011b1a4:

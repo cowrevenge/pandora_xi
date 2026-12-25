@@ -4,13 +4,21 @@
 #include "SqDebug_InvokeCallback18_10285810.h"
 #include "SqMat44_Multiply_10280160.h"
 #include "SqMatrixConnect_SetIdentity_1027ebf0.h"
+#include "SqhiNode_do_sq_matrix44_copy_10292000.h"
 #include "SqhiNode_do_sq_matrix44_copy_shared_step_10280020.h"
 #include "sq_matrix44_copy_1027eb30.h"
 
 void SqhiNode_do_sq_matrix44_copy(unsigned char *self, uint32_t arg1, uint32_t in_af, uint32_t in_cf, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_af, uint32_t machine_cf, uint32_t machine_of, uint32_t machine_pf, uint32_t machine_sf, uint32_t machine_zf, uint32_t pnx_sp0_src, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
 {
+    uint32_t pnx_callee_af = 0u;
+    uint32_t pnx_callee_cf = 0u;
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_of = 0u;
+    uint32_t pnx_callee_pf = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
+    uint32_t pnx_callee_sf = 0u;
+    uint32_t pnx_callee_zf = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -173,7 +181,7 @@ L_1029209d: ;
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x0u;
-    t21 = pnx_gcall_at(pnx_esp, 0x10292000u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
+    t21 = (SqhiNode_do_sq_matrix44_copy(XI_CAST(unsigned char *, (*out_ecx)), esi, 0u, 0u, in_edi, edx, esi, 0u, pf, sf, zf, 0u, 0u, 0u, pf, sf, zf, (pnx_esp - 0x10u), &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), 0u);
     t22 = (*out_ecx);
     t23 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, esi) + (112)) != 0u)

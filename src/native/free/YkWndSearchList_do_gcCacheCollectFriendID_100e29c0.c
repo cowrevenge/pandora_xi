@@ -60,7 +60,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     if ((xi_ld32(XI_PTR(unsigned char *, arg1) + (0)) & 0x1000000u) != 0u)
     {
         pnx_esp = pnx_sp0_src - 0x8u;
-        t3 = gcCacheSubmitQueryByString2_do_game_touch_globals_indirect_a(XI_CAST(unsigned char *, 0u), arg1 + 0x390u, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        t3 = gcCacheSubmitQueryByString2_do_game_touch_globals_indirect_a(XI_CAST(unsigned char *, (*out_ecx)), 0u, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         xi_st16(XI_PTR(unsigned char *, arg1) + (908), (uint16_t)((uint16_t)t3));
         if ((uint16_t)t3 > 0x40u)
         {

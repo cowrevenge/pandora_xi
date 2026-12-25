@@ -119,7 +119,7 @@ E_1026f122:
         t7 = xi_ld32(XI_PTR(unsigned char *, esi) + (184));
         *out_eax = t7;
         pnx_esp = pnx_sp0_src - 0x14u;
-        t8 = (chnBlendBuild_forward_helper(XI_CAST(unsigned char *, t7), 0x1027dfe0u, (pnx_esp - 0x10u), t7), 0u);
+        t8 = (chnBlendBuild_forward_helper(XI_CAST(unsigned char *, (*out_ecx)), t7, (pnx_esp - 0x10u), t7), 0u);
         eax = t8;
         loc_18 = esi;
 E_1026f134:

@@ -58,7 +58,7 @@ uint32_t cf;
     }
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (uint32_t)(uintptr_t)((KmItem_KmItem_check_zone_flag((uint32_t)(uintptr_t)(self), in_esi, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t1 = (uint32_t)(uintptr_t)((KmItem_KmItem_check_zone_flag((uint32_t)(uintptr_t)(self), in_esi, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
     t2 = (*out_edx);
     if ((uint8_t)t1 != 1u)
     {
@@ -97,7 +97,7 @@ L_1021c4f8: ;
         edx = t8;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x8u;
-        gcZoneFlgOrSet(0x400000u, eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        gcZoneFlgOrSet(0x400000u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t9 = (*out_edx);
         edx = t9;
     }

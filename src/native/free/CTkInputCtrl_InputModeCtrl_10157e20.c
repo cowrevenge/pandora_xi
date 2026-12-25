@@ -269,7 +269,7 @@ E_10157f75:
         *out_eax = eax;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-        t24 = CTkMenuMng_CTkMenuMng_ResetCurMCD(XI_CAST(struct CTkMenuMng *, 0x10621838u), 0u, 0x10621838u, eax, (pnx_esp - 0x8u));
+        t24 = CTkMenuMng_CTkMenuMng_ResetCurMCD(XI_CAST(struct CTkMenuMng *, 0x10621838u), 0u, 0x10621838u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax));
         t25 = (*out_ecx);
         t26 = (*out_edx);
         pnx_esp = pnx_sp0_src - 0x8u;

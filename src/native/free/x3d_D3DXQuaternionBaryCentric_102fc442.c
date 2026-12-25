@@ -62,7 +62,7 @@ E_102fc442:
     *out_ecx = (uint32_t)(uintptr_t)(self);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
 
-    t3 = (x3d_D3DXQuaternionSlerp((uint32_t)(pnx_sp0_src + (uint32_t)(-40)), t2, t1, xi_ld32(pnx_sp0 + (-44)), ecx, edx, eax, ebx, ecx, esi, ebx, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t3 = (x3d_D3DXQuaternionSlerp((uint32_t)(pnx_sp0_src + (uint32_t)(-40)), t2, t1, xi_ld32(pnx_sp0 + (-44)), ecx, edx, eax, ebx, esi, ebx, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t4 = (*out_ecx);
     t5 = in_ebx;
     t6 = in_esi;
@@ -83,7 +83,7 @@ E_102fc475:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
 
-    t10 = (x3d_D3DXQuaternionSlerp((uint32_t)(pnx_sp0_src + (uint32_t)(-24)), t9, t8, t7, ecx, edx, eax, ebx, ecx, esi, ebx, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t10 = (x3d_D3DXQuaternionSlerp((uint32_t)(pnx_sp0_src + (uint32_t)(-24)), t9, t8, t7, ecx, edx, eax, ebx, esi, ebx, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t11 = in_ebx;
     t12 = in_esi;
     eax = t10;
@@ -106,7 +106,7 @@ E_102fc488:
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-24));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
 
-    (x3d_D3DXQuaternionSlerp(t13, (uint32_t)(pnx_sp0_src + (uint32_t)(-40)), (uint32_t)(pnx_sp0_src + (uint32_t)(-24)), xi_ld32(pnx_sp0 + (-44)), ecx, edx, eax, ebx, ecx, esi, ebx, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    (x3d_D3DXQuaternionSlerp(t13, (uint32_t)(pnx_sp0_src + (uint32_t)(-40)), (uint32_t)(pnx_sp0_src + (uint32_t)(-24)), xi_ld32(pnx_sp0 + (-44)), ecx, edx, eax, ebx, esi, ebx, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t14 = (*out_edx);
     t15 = in_ebx;
     t16 = in_esi;

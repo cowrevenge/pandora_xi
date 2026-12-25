@@ -45,7 +45,7 @@ E_10252c5e:
     xi_st32(pnx_sp0 + (-12), (uint32_t)(t2));
     *out_ecx = t2;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    (Mdl_SetSlotVisible(t2, t1, eax, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx), 0u);
+    (Mdl_SetSlotVisible(t2, t1, esi, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx), 0u);
     t3 = (*out_ecx);
     ecx = t3;
 E_10252c6c:

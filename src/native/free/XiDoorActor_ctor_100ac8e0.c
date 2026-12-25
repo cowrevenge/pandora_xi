@@ -21,8 +21,8 @@ void XiDoorActor_ctor(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax,
     uint32_t puVar1;
     uint32_t pvVar2;
     int iVar3;
-    CXiControlActor_Constructor(XI_CAST(unsigned char *, param_1), 0u, (*out_eax), (*out_edx), 0u, (pnx_esp - 0x4u), &pnx_callee_ecx, &pnx_callee_edx);
-      (OcclusionQuery_Init(XI_CAST(uint32_t *, (uint32_t)((int)param_1 + 0x88c))), 0u);
+    *out_eax = CXiControlActor_Constructor(XI_CAST(unsigned char *, param_1), 0u, (*out_eax), (*out_edx), 0u, (pnx_esp - 0x4u), &pnx_callee_ecx, &pnx_callee_edx);
+      *out_eax = (OcclusionQuery_Init(XI_CAST(uint32_t *, (uint32_t)((int)param_1 + 0x88c))), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x1032fd58u));
       xi_st32(XI_PTR(unsigned char *, param_1) + (1636), (uint32_t)(0));
       xi_st8(XI_PTR(unsigned char *, param_1) + (2168), (uint8_t)(0));
@@ -43,7 +43,7 @@ void XiDoorActor_ctor(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax,
         puVar1 = puVar1 + 4u * (uint32_t)(4);
         iVar3 = iVar3 + -1;
       } while (iVar3 != 0);
-      (XiActor_fn_10085000(XI_CAST(uint32_t *, param_1), 0x3f800000), 0u);
+      *out_eax = (XiActor_fn_10085000(XI_CAST(uint32_t *, param_1), 0x3f800000), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (2172), (uint32_t)(0xffffffff));
       xi_st32(XI_PTR(unsigned char *, param_1) + (2176), (uint32_t)(0));
       xi_st32(XI_PTR(unsigned char *, param_1) + (2160), (uint32_t)(0));
@@ -54,10 +54,10 @@ void XiDoorActor_ctor(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax,
       else {
         pvVar2 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1065cb04u))) + (428))) + (20));
       }
-      (XiActor_SetModel(XI_CAST(uint32_t *, param_1), pvVar2), 0u);
+      *out_eax = (XiActor_SetModel(XI_CAST(uint32_t *, param_1), pvVar2), 0u);
       xi_st8(XI_PTR(unsigned char *, param_1) + (178), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, param_1) + (178)) | 1));
       xi_st8(XI_PTR(unsigned char *, param_1) + (176), (uint8_t)(1));
-      (glow_tasks_walk(param_1, 4u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+      *out_eax = (glow_tasks_walk(param_1, 4u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */
 }

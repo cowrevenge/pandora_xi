@@ -173,7 +173,7 @@ E_1005752d:
 E_10057537:
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-        t14 = (CXiSchStatus_Release(ecx, eax, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t14 = (CXiSchStatus_Release(ecx, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         t15 = (*out_edx);
         eax = t14;
         edx = t15;
@@ -218,7 +218,7 @@ L_10057572: ;
 E_10057572:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t24 = (script_value_free_owned_string(edi - 8u, eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t24 = (script_value_free_owned_string(edi - 8u, eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t25 = (*out_edx);
     if (ebx != 1u)
     {

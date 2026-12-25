@@ -87,7 +87,7 @@ E_10196470:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t1 = pnx_gcall_at(pnx_esp, 0x10310e30u, 0x0u, 0u, 0u, 0u, 0u);
+    t1 = (pol_viewer_api_slot_e2c(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     eax = t1;
@@ -105,7 +105,7 @@ E_10196482:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t4 = pnx_gcall_at(pnx_esp, 0x10310e3bu, 0x0u, 0u, 0u, 0u, 0u);
+    t4 = (pol_viewer_api_slot_e30(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     t5 = (*out_ecx);
     t6 = (*out_edx);
     eax = t4;
@@ -139,7 +139,7 @@ E_1019649e:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t10 = pnx_gcall_at(pnx_esp, 0x10310e3bu, 0x0u, 0u, 0u, 0u, 0u);
+    t10 = (pol_viewer_api_slot_e30(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     t11 = (*out_ecx);
     t12 = (*out_edx);
     eax = t10;
@@ -158,7 +158,7 @@ E_101964a8:
     *out_edx = arg1 == 0u;
     t13 = (XI_GLOBAL(uint32_t, 0x10379a14u));
     pnx_esp = pnx_sp0_src - 0x18u;
-    t14 = pnx_gcall_at(pnx_esp, 0x10310e67u, 0x0u, 0u, 0u, 0u, 0u);
+    t14 = (pol_viewer_api_slot_e40(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     t15 = (*out_ecx);
     t16 = (*out_edx);
     eax = t14;
@@ -173,7 +173,7 @@ E_101964db:
     *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-12));
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x1cu;
-    t17 = pnx_gcall_at(pnx_esp, 0x10310e72u, 0x0u, 0u, 0u, 0u, 0u);
+    t17 = (pol_viewer_api_slot_e44(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     t18 = (*out_ecx);
     t19 = (*out_edx);
     eax = t17;
@@ -186,7 +186,7 @@ E_101964ee:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t20 = pnx_gcall_at(pnx_esp, 0x10310e46u, 0x0u, 0u, 0u, 0u, 0u);
+    t20 = (pol_viewer_api_slot_e34(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     t21 = (*out_ecx);
     t22 = (*out_edx);
     eax = t20;
@@ -199,7 +199,7 @@ E_101964fa:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t23 = pnx_gcall_at(pnx_esp, 0x10310e51u, 0x0u, 0u, 0u, 0u, 0u);
+    t23 = (pol_viewer_api_slot_e38(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     t24 = (*out_ecx);
     t25 = (*out_edx);
     eax = t23;
@@ -228,7 +228,7 @@ E_1019650e:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t29 = pnx_gcall_at(pnx_esp, 0x10310e51u, 0x0u, 0u, 0u, 0u, 0u);
+    t29 = (pol_viewer_api_slot_e38(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     t30 = (*out_ecx);
     t31 = (*out_edx);
     eax = t29;
@@ -239,7 +239,7 @@ E_10196513:
 L_10196518: ;
 E_10196518:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    pnx_gcall_at(pnx_esp, 0x10310e5cu, 0x0u, 0u, 0u, 0u, 0u);
+    (pol_viewer_api_slot_e3c(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
 E_1019651d:
     *out_esi = xi_ld32(pnx_sp0 + (-16));
     *out_edi = xi_ld32(pnx_sp0 + (-20));
@@ -248,7 +248,7 @@ L_1019652a: ;
 E_1019652a:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t32 = pnx_gcall_at(pnx_esp, 0x10310e5cu, 0x0u, 0u, 0u, 0u, 0u);
+    t32 = (pol_viewer_api_slot_e3c(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     eax = t32;
     loc_10 = xi_ld32(pnx_sp0 + (-16));
     loc_14 = xi_ld32(pnx_sp0 + (-20));

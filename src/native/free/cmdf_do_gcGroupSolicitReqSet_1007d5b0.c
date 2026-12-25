@@ -131,7 +131,7 @@ E_1007d615:
                 *out_ecx = ecx;
                 *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-                t3 = gcGroupSolicitReqSet(XI_CAST(unsigned char *, loc_10), 0u, loc_8, loc_8, edx, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+                t3 = gcGroupSolicitReqSet(XI_CAST(unsigned char *, (*out_ecx)), loc_10, 0u, loc_8, edx, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
                 t4 = (*out_ecx);
                 t5 = (*out_edx);
                 if ((uint8_t)t3 != 0u)

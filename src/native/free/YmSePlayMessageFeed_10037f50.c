@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmSePlayMessageFeed_10037f50.h"
 #include "SoundVolume_SetVolumeScalar_10036f00.h"
+#include "SqsSePlay_10072290.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
 void YmSePlayMessageFeed(unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
@@ -38,7 +39,7 @@ double d6;
     *out_ecx = t1;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x18u);
-    t2 = pnx_gcall_at(pnx_esp, 0x10072290u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-4))), 0x3du, 0x35313030u);
+    t2 = SqsSePlay(XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), 0x3du, 0x35313030u, 0u, 0u, 0u, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
     t3 = (*out_ecx);
     t4 = (*out_edx);
     t5 = xi_ld32(XI_PTR(unsigned char *, t2) + (0));

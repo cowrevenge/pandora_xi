@@ -158,7 +158,7 @@ E_102c5937:
     xi_st32(pnx_sp0 + (-32), (uint32_t)(arg3));
     xi_st32(pnx_sp0 + (-36), (uint32_t)(arg1));
     pnx_esp = pnx_sp0_src - 0x10u;
-    png_crc_finish(0u, XI_CAST(unsigned char *, (*out_ecx)), arg1, arg3, (*out_eax), in_ebx, in_edi, edx, in_esi, in_ebx, in_edi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    *out_eax = png_crc_finish(0u, XI_CAST(unsigned char *, (*out_ecx)), arg1, arg3, (*out_eax), in_ebx, in_edi, edx, in_esi, in_ebx, in_edi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
 E_102c5940:
 L_102c5a32: ;
 E_102c5a32:
@@ -234,7 +234,7 @@ E_102c5948:
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-12));
     *out_ecx = ecx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t8 = (png_crc_read(arg1, (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), eax, (*out_eax), in_ebx, 0u, 0u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t8 = (png_crc_read(arg1, (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), eax, 0u, 0u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t9 = (*out_ecx);
     t10 = (*out_edx);
     eax = t8;
@@ -283,7 +283,7 @@ E_102c598f:
         xi_st32(pnx_sp0 + (-24), (uint32_t)(0x103c8ee4u));
         xi_st32(pnx_sp0 + (-28), (uint32_t)(arg1));
         pnx_esp = pnx_sp0_src - 0x14u;
-        (png_warning(0u, arg1, 0x103c8ee4u, eax, in_esi, in_esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        *out_eax = (png_warning(0u, arg1, 0x103c8ee4u, eax, in_esi, in_esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
 E_102c599a: ;
     }
     goto L_102c5a32;
@@ -305,7 +305,7 @@ E_102c5a21:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(arg2));
     xi_st32(pnx_sp0 + (-32), (uint32_t)(arg1));
     pnx_esp = pnx_sp0_src - 0x14u;
-    (png_set_bKGD(arg1, arg2, arg1 + 0x138u, eax, 0u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = (png_set_bKGD(arg1, arg2, arg1 + 0x138u, eax, 0u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
 E_102c5a2f:
     goto L_102c5a32;
 L_102c59cd: ;

@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100a0660.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "send_0x05B_eventend_b_100a0660.h"
+#include "gcZoneSendQueSearch_100fc3c0.h"
 #include "net_get_pending_tag_buffer_100a0570.h"
 #include "net_get_pending_tag_count_100a0580.h"
 
@@ -23,7 +24,7 @@ uint32_t eax;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    t1 = pnx_gcall_at(pnx_esp, 0x100fc3c0u, 0x0u, 0u, 0u, 0u, 3u, 0x5bu, 0u, 0u);
+    t1 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 0x5bu, 0u, 0u, (*out_ecx), 0u, edx, edx, 0x5bu, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     if (t1 == 0u)
     {
         eax = t1;

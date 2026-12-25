@@ -19,7 +19,7 @@ uint32_t eax;
     *out_eax = arg1;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
-    t1 = (sqLocalTime(arg1, 0u, (pnx_esp - 0x8u), arg1, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = (sqLocalTime(arg1, 0u, (pnx_esp - 0x8u), arg1, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 == 0u) goto L_101c8cf9;

@@ -241,7 +241,7 @@ E_102987d4:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t19 = game_in_file_sqimImageTIFF_a(XI_CAST(unsigned char *, ecx), ebp, af, cf, in_df, edi, edx, esi, of, pf, sf, zf, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx));
+    t19 = game_in_file_sqimImageTIFF_a(XI_CAST(unsigned char *, ecx), ebp, af, cf, in_df, eax, edi, edx, esi, of, pf, sf, zf, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx));
     t20 = (*out_ecx);
     t21 = (*out_edx);
     eax = t19;

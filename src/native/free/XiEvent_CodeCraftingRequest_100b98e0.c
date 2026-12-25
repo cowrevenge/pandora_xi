@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiEvent_CodeCraftingRequest_100b98e0.h"
 #include "XiEvent_getwork_100af4b0.h"
+#include "gcZoneSendQueSearch_100fc3c0.h"
 
 void XiEvent_CodeCraftingRequest(unsigned char *self, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -86,7 +87,7 @@ uint32_t eax;
 L_100b9914: ;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t45 = pnx_gcall_at(pnx_esp, 0x100fc3c0u, 0x0u, 0u, 0u, 0u, 3u, 0x58u, 0u, 0u);
+    t45 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 0x58u, 0u, 0u, (*out_ecx), edi, edx, edx, 0x58u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t46 = (*out_edx);
     if (t45 == 0u) goto L_100b9b42;
     eax = t45;
@@ -122,7 +123,7 @@ L_100b997c: ;
 L_100b999e: ;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t32 = pnx_gcall_at(pnx_esp, 0x100fc3c0u, 0x0u, 0u, 0u, 0u, 3u, 0x58u, 0u, 0u);
+    t32 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 0x58u, 0u, 0u, (*out_ecx), edi, edx, edx, 0x58u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t33 = (*out_edx);
     if (t32 == 0u) goto L_100b9b42;
     eax = t32;
@@ -162,7 +163,7 @@ L_100b999e: ;
 L_100b9a28: ;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t21 = pnx_gcall_at(pnx_esp, 0x100fc3c0u, 0x0u, 0u, 0u, 0u, 3u, 0x58u, 0u, 0u);
+    t21 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 0x58u, 0u, 0u, (*out_ecx), edi, edx, edx, 0x58u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t22 = (*out_edx);
     if (t21 == 0u) goto L_100b9b42;
     eax = t21;
@@ -199,7 +200,7 @@ L_100b9a46: ;
 L_100b9aa5: ;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t19 = pnx_gcall_at(pnx_esp, 0x100fc3c0u, 0x0u, 0u, 0u, 0u, 3u, 0x58u, 0u, 0u);
+    t19 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 0x58u, 0u, 0u, (*out_ecx), edi, edx, edx, 0x58u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t20 = (*out_edx);
     if (t19 == 0u) goto L_100b9b42;
     eax = t19;
@@ -210,7 +211,7 @@ L_100b9aa5: ;
 L_100b9ac5: ;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t4 = pnx_gcall_at(pnx_esp, 0x100fc3c0u, 0x0u, 0u, 0u, 0u, 3u, 0x58u, 0u, 0u);
+    t4 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 0x58u, 0u, 0u, (*out_ecx), edi, edx, edx, 0x58u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t5 = (*out_edx);
     if (t4 != 0u)
     {

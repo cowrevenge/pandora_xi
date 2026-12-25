@@ -7,6 +7,7 @@
 #include "SqmoFrameChannel_in_file_sqmoFrameChannel_b_shared_step_a_1027d130.h"
 #include "StAvatarControlCameraUpdate_1024e780.h"
 #include "StAvatar_GetCameraMatrix_1024f070.h"
+#include "StAvatar_ProjectNodes_1024f2e0.h"
 #include "StAvatar_SetFlagsBoth_1024e740.h"
 #include "StAvatar_UpdateHeading_1024f0d0.h"
 #include "StTrigger_FindIndexAtLeast_10252ec0.h"
@@ -493,7 +494,7 @@ E_1024e658:
     *out_edx = esi + 0x98u;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x3cu);
 
-    t54 = (StAvatar_SetFlagsBoth(esi, ecx, esi + 0x98u, eax, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t54 = (StAvatar_SetFlagsBoth(esi, ecx, esi + 0x98u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t55 = (*out_ecx);
     t56 = (*out_edx);
     eax = t54;
@@ -507,7 +508,7 @@ E_1024e669:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x3cu);
 
-    pnx_gcall_at(pnx_esp, 0x1024f2e0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
+    (StAvatar_ProjectNodes(0u, XI_CAST(unsigned char *, (*out_ecx)), esi, ebp, ebx, edi, edx, esi, in_fswx, ebp, esi, (pnx_esp - 0x8u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t57 = (*out_ecx);
     t58 = (*out_edx);
     ecx = t57;

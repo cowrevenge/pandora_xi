@@ -84,7 +84,7 @@ L_1010a306: ;
         t12 = (*out_edx);
         *out_ecx = t11;
         *out_edx = t12;
-        operator_delete(edi, eax);
+        operator_delete(edi, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx));
         t13 = (*out_ecx);
         t14 = (*out_edx);
         ecx = t13;

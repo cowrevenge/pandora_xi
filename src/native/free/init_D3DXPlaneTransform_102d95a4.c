@@ -5,6 +5,7 @@
 
 uint32_t init_D3DXPlaneTransform(uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -30,7 +31,7 @@ uint32_t init_D3DXPlaneTransform(uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_
      * pops the return address plus N argument bytes, the target must pop
      * N = 12 bytes, i.e. it is an stdcall callee with three stack arguments.
      */
-    D3DXCpuOptimizations(1u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), 1u, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
+    D3DXCpuOptimizations(1u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), 1u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
 
     const uint32_t target = (XI_GLOBAL(uint32_t, 0x103cc498u));
 

@@ -14,6 +14,7 @@
 
 void KaMenuMagicSortSubA_make_spell_list(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x2cu;
 uint32_t eax;
@@ -126,7 +127,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2cu);
     t1 = (get_font_by_index(4u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
     t2 = (*out_edx);
     t3 = (XI_GLOBAL(uint32_t, 0x10667a7cu));
-    (KaMenuMagicSel_merge_spell_lists(t3, eax, ebp, edi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = (KaMenuMagicSel_merge_spell_lists(t3, eax, ebp, edi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t4 = (*out_ecx);
     t5 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10667a7cu))) + (2176));
     xi_st32(self + (8), (uint32_t)(0u));
@@ -175,7 +176,7 @@ E_101dfe9a:
         edx = t6;
 E_101dfeaa:
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2cu);
-        operator_delete(eax, (*out_eax));
+        *out_eax = operator_delete(eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
         t8 = (*out_edx);
         xi_st32(self + (12), (uint32_t)(0u));
         edx = t8;
@@ -188,7 +189,7 @@ E_101dfebb:
         *out_eax = xi_ld32(self + (8)) * 8u - xi_ld32(self + (8));
         t10 = xi_ld32(self + (8));
         pnx_esp = pnx_sp0_src - 0x24u;
-        t11 = Allocator_Generic(t9, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+        t11 = Allocator_Generic(t9, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t12 = (*out_edx);
         if (t11 == 0u)
         {
@@ -290,7 +291,7 @@ E_101dffe2:
             *out_eax = eax;
             t37 = (XI_GLOBAL(uint32_t, 0x106631e8u));
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2cu);
-            t38 = (CTkMenuResource_get_entry(t37, ebp - 0x200u, eax, ebp, ebx, edi, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t38 = (CTkMenuResource_get_entry(t37, ebp - 0x200u, ebp, ebx, edi, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
             t39 = (*out_ecx);
             t40 = (*out_edx);
             if (t38 != 0u)
@@ -375,9 +376,9 @@ E_101e00a1:
                     t45 = xi_ld16(XI_PTR(unsigned char *, loc_10) + (64)) + 1u;
                     t46 = xi_ld32(self + (12)) + xi_ld32(self + (4)) * 0x54u;
                 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2cu);
-                    (YkWndListItem_Set(XI_CAST(unsigned char *, t46), 0u, 0x1du, t45, 0x80808080u, loc_10, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                    *out_eax = (YkWndListItem_Set(XI_CAST(unsigned char *, t46), 0u, 0x1du, t45, 0x80808080u, loc_10, (uint32_t *)(uintptr_t)(out_edx)), 0u);
                     t47 = (*out_edx);
-                    (YkWndListItem_Set(XI_CAST(unsigned char *, t46), 1u, 0x1cu, ebp + 1u, loc_1c, t47, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                    *out_eax = (YkWndListItem_Set(XI_CAST(unsigned char *, t46), 1u, 0x1cu, ebp + 1u, loc_1c, t47, (uint32_t *)(uintptr_t)(out_edx)), 0u);
                     xi_st32(XI_PTR(unsigned char *, t46) + (72), (uint32_t)(ebx + 1u));
                     t48 = xi_ld32(self + (4)) + 1u;
                     xi_st32(self + (4), (uint32_t)(t48));

@@ -15,6 +15,7 @@
 #include "Gfx_SetGammaG_10002c80.h"
 #include "Gfx_SetGammaR_10002c30.h"
 #include "YmSoundElem_SetBaseVolume_10035e80.h"
+#include "YmSoundElem_set_master_volume_and_reset_10035ec0.h"
 
 uint32_t FsSystemConfigCallback(uint32_t pnx_entry, uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -186,7 +187,7 @@ E_101aa698:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t51 = (YmSoundElem_SetBaseVolume(XI_CAST(unsigned char *, loc_10), edx, (pnx_esp - 0x8u), loc_10, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t51 = (YmSoundElem_SetBaseVolume(XI_CAST(unsigned char *, (*out_ecx)), loc_10, (pnx_esp - 0x8u), loc_10, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t52 = (*out_ecx);
     t53 = (*out_edx);
     eax = t51;
@@ -195,7 +196,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
 E_101aa69d:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    pnx_gcall_at(pnx_esp, 0x10035ec0u, 0x0u, 0u, 0u, 0u, 1u, 0x3f800000u);
+    (YmSoundElem_set_master_volume_and_reset(XI_CAST(unsigned char *, (*out_ecx)), 0x3f800000u, (pnx_esp - 0x8u), 0x3f800000u, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t54 = (*out_edx);
     edx = t54;
 E_101aa6aa:

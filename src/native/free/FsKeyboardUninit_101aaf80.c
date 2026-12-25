@@ -13,10 +13,10 @@ void FsKeyboardUninit(uint32_t param_1, uint32_t param_2, uint32_t pnx_sp0_src, 
 
     if (param_1 == 0x19) {
         if (param_2 == 0) {
-          (FsKeyboard_fsUninitKeyboard(0u, (pnx_esp - 0x8u), &pnx_callee_edx), 0u);
+          *out_eax = (FsKeyboard_fsUninitKeyboard(0u, (pnx_esp - 0x8u), &pnx_callee_edx), 0u);
           *out_eax = (uint32_t)(1); return;
         }
-        (FsKeyboard_fsUninitKeyboard(1u, (pnx_esp - 0x8u), &pnx_callee_edx), 0u);
+        *out_eax = (FsKeyboard_fsUninitKeyboard(1u, (pnx_esp - 0x8u), &pnx_callee_edx), 0u);
       }
       *out_eax = (uint32_t)(1); return;
 /* COW_LIFTED END */

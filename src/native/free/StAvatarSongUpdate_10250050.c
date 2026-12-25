@@ -7,9 +7,8 @@
 #include "StAvatar_GetValue2B_10251390.h"
 #include "YmMusicServer_PlayNow_100378b0.h"
 
-void StAvatarSongUpdate(unsigned char *self, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void StAvatarSongUpdate(unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -78,7 +77,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x1cu);
             xi_st32(pnx_sp0 + (-16), (uint32_t)(t10));
             *out_ecx = t10;
             pnx_esp = pnx_sp0_src - 0xcu;
-            (YmMusicServer_PlayNow(t10, edx, (pnx_esp - 0x8u), pnx_st, pnx_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            *out_eax = (YmMusicServer_PlayNow(t10, edx, (pnx_esp - 0x8u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t11 = (*out_ecx);
             ecx = t11;
         }
@@ -90,7 +89,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x1cu);
             *out_ecx = xi_ld32(XI_PTR(unsigned char *, esi) + (8));
             t7 = xi_ld32(XI_PTR(unsigned char *, esi) + (8));
             pnx_esp = pnx_sp0_src - 0xcu;
-            (YmMusicServer_PlayNow(t6, t6, (pnx_esp - 0x8u), pnx_st, pnx_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            *out_eax = (YmMusicServer_PlayNow(t6, t6, (pnx_esp - 0x8u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t8 = (*out_ecx);
             t9 = (xi_ld32(XI_PTR(unsigned char *, esi) + (0)) & 0xffff00ffu) | (xi_ld32(XI_PTR(unsigned char *, esi) + (0)) >> 8u & 0xfbu) << 8u;
             xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(t9));
@@ -125,7 +124,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x1cu);
             ecx = (XI_GLOBAL(uint32_t, 0x1046393cu));
             xi_st32(pnx_sp0 + (-16), (uint32_t)(0xffffffffu));
             pnx_esp = pnx_sp0_src - 0xcu;
-            (LobbyThread_SendCmd6(0xffffffffu, 0u, edi, esi, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            *out_eax = (LobbyThread_SendCmd6(0xffffffffu, 0u, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         }
     }
     t17 = (xi_ld32(XI_PTR(unsigned char *, esi) + (0)) & 0xffff00ffu) | ((xi_ld32(XI_PTR(unsigned char *, esi) + (0)) >> 8u & 0xfdu) << 8u >> 8u | 4u) << 8u;
@@ -165,7 +164,7 @@ L_10250145: ;
                         xi_st32(pnx_sp0 + (-20), (uint32_t)(0u));
                         xi_st32(pnx_sp0 + (-24), (uint32_t)(0xffffffffu));
                         pnx_esp = pnx_sp0_src - 0xcu;
-                        (SqsMusicVolumeTranslate(0xffffffffu, 0u, 0x2du, 0u, edi, esi, (pnx_esp - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                        *out_eax = (SqsMusicVolumeTranslate(0xffffffffu, 0u, 0x2du, 0u, edi, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                     }
                 }
                 t25 = (xi_ld32(XI_PTR(unsigned char *, esi) + (0)) & 0xffff00ffu) | (uint8_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)) >> 8u | 2u) << 8u;

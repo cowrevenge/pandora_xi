@@ -7,8 +7,9 @@ void YkWndPartyLeader1SubE_wraps_send_0x0DB_config_language(uint32_t param_1, ui
 {
     uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
 *out_eax = param_1;
-*out_eax = send_0x0DB_config_language(1u, (*out_eax), (pnx_esp - 0xcu), &pnx_callee_eax);
+*out_eax = send_0x0DB_config_language(1u, (*out_eax), (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx);
 return;
 /* COW_LIFTED END */
 }

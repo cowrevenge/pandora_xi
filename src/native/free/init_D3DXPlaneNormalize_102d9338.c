@@ -5,6 +5,7 @@
 
 void init_D3DXPlaneNormalize(uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -14,7 +15,7 @@ void init_D3DXPlaneNormalize(uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t ar
 /* 102d9338: push 1
        102d933a: call 0x102e7670
        The callee is stdcall and ends in ret 4. */
-    D3DXCpuOptimizations(1u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), 1u, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
+    D3DXCpuOptimizations(1u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), 1u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
 
     /* 102d933f: jmp dword ptr [0x103cc464]
        Tail call through an import slot.  The imported function is stdcall

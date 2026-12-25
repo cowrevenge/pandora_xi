@@ -2148,7 +2148,7 @@ E_10049d52:
     d248 = (double)xi_ldf32(pnx_sp0 + (-48));
     xi_fpush(pnx_st, pnx_top, d247);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x5cu);
-    t249 = free_CIfmod_103138fa(eax, (uint32_t *)(uintptr_t)(out_edx));
+    t249 = free_CIfmod_103138fa(ebp, ebx, (*out_edx), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t250 = (*out_edx);
     edx = t250;
     edi = eax;
@@ -2306,7 +2306,7 @@ E_10049e0b:
     d226 = (double)xi_ldf32(pnx_sp0 + (-44));
     xi_fpush(pnx_st, pnx_top, d225);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x5cu);
-    t227 = free_CIfmod_103138fa(eax, (uint32_t *)(uintptr_t)(out_edx));
+    t227 = free_CIfmod_103138fa(ebp, ebx, (*out_edx), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t228 = (*out_edx);
     edx = t228;
     edi = eax;
@@ -3138,7 +3138,7 @@ E_1004a163:
     d102 = (double)xi_ldf32(pnx_sp0 + (-64));
     xi_fpush(pnx_st, pnx_top, d101);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x5cu);
-    t103 = free_CIfmod_103138fa(eax, (uint32_t *)(uintptr_t)(out_edx));
+    t103 = free_CIfmod_103138fa(ebp, ebx, (*out_edx), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     eax = t103;
     x0 = d102;
 E_1004a172:
@@ -3323,7 +3323,7 @@ E_1004a2e3:
     d67 = (double)xi_ldf32(pnx_sp0 + (-60));
     xi_fpush(pnx_st, pnx_top, d66);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x5cu);
-    t68 = free_CIfmod_103138fa(eax, (uint32_t *)(uintptr_t)(out_edx));
+    t68 = free_CIfmod_103138fa(ebp, ebx, (*out_edx), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     eax = t68;
     x0 = d67;
 E_1004a2f2:
@@ -3508,7 +3508,7 @@ E_1004a463:
     d32 = (double)xi_ldf32(pnx_sp0 + (-56));
     xi_fpush(pnx_st, pnx_top, d31);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x5cu);
-    t33 = free_CIfmod_103138fa(eax, (uint32_t *)(uintptr_t)(out_edx));
+    t33 = free_CIfmod_103138fa(ebp, ebx, (*out_edx), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     eax = t33;
     x0 = d32;
 E_1004a472:

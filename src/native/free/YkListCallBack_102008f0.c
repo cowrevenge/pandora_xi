@@ -176,7 +176,7 @@ E_10200936:
     xi_st32(pnx_sp0 + (-44), (uint32_t)(arg3 + 0x30u));
     *out_ebx = arg3 + 0x20u;
     *out_edx = t24;
-    t25 = fn_10312031(0u, XI_CAST(unsigned char *, arg3 + 0x30u), 0x1034f7e0u, t22, in_ebp, edx, in_esi, in_esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t25 = fn_10312031(0u, XI_CAST(unsigned char *, (*out_ecx)), arg3 + 0x30u, 0x1034f7e0u, in_ebp, edx, in_esi, in_esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t26 = (*out_edx);
     t27 = xi_ld32(pnx_sp0 + (-4));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(0x80808080u));

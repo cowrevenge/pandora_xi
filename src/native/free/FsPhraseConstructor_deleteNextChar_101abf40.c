@@ -4,6 +4,7 @@
 #include "FsPhraseConstructor_FsPhraseConstructor_convertFirstWord_101acac0.h"
 #include "FsPhraseConstructor_FsPhraseConstructor_convertPhrase_101ac990.h"
 #include "FsPhraseConstructor_fn_1018fa80_1018fa80.h"
+#include "FsPhraseConstructor_fn_1018fb00_1018fb00.h"
 #include "Text_ClassifyChar_1018fa20.h"
 
 void FsPhraseConstructor_deleteNextChar(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -213,7 +214,7 @@ E_101ac043:
             xi_st32(pnx_sp0 + (-1400), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-904))));
             *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-904));
             pnx_esp = pnx_sp0_src - 0x55cu;
-            t12 = pnx_gcall_at(pnx_esp, 0x1018fb00u, 0x0u, 0u, 0u, 0u, 7u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-904))), (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-1388))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-1384))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-1380))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-1376))));
+            t12 = FsPhraseConstructor_fn_1018fb00(0u, XI_CAST(struct FsPhraseConstructor *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-904)), esi, ebx, edi, edx, esi, ebx, esi, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
             eax = t12;
 E_101ac052:
             xi_st32(pnx_sp0 + (-1372), (uint32_t)(eax));

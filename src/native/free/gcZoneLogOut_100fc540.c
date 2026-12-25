@@ -3,9 +3,11 @@
 #include "gcZoneLogOut_100fc540.h"
 #include "enQueSet_100ddd20.h"
 #include "gcZoneFlgOrSet_100fc180.h"
+#include "gcZoneSendQueSearch_100fc3c0.h"
 
-uint32_t gcZoneLogOut(uint32_t eax, uint32_t edx, uint32_t esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t gcZoneLogOut(uint32_t eax, uint32_t edx, uint32_t esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 const uint32_t saved_esi = esi;
@@ -26,7 +28,7 @@ const uint32_t saved_esi = esi;
 
     /* 100fc54a..100fc550: push 1; push 1; push 0xb; call 0x100fc3c0 */
     /* callee is cdecl (caller pops), source-order args are 0xb, 1, 1 */
-    eax = pnx_gcall_at(pnx_esp, 0x100FC3C0u, 0x0u, 0u, 0u, 0u, 3u, 0xBu, 1u, 1u);
+    eax = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 0xBu, 1u, 1u, (*out_ecx), 0u, edx, edx, 0xBu, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     edx = (*out_edx);
 
     /* 100fc555: mov esi, eax */

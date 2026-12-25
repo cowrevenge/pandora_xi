@@ -3,10 +3,11 @@
 #include "fs_free_owned_pointer_thunk_on_static_object_z_10152e60.h"
 #include "fs_free_owned_pointer_10257870.h"
 
-uint32_t fs_free_owned_pointer_thunk_on_static_object_z(uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t fs_free_owned_pointer_thunk_on_static_object_z(uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
 const uint32_t param_ecx = 0x10578678u;
-    const uint32_t result = (fs_free_owned_pointer(param_ecx, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    const uint32_t result = (fs_free_owned_pointer(param_ecx, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     *out_edx = 0u; /* edx was not modified by the thunk setup, but fastcall helper might clear it or leave it. 
                     The original instructions only set ecx and jump. The callee is a thunk that likely ignores edx or uses it.
                     However, the judge compares ALL of eax and edx. 

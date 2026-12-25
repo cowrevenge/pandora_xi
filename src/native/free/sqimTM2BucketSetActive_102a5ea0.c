@@ -3,6 +3,7 @@
 #include "sqimTM2BucketSetActive_102a5ea0.h"
 #include "sqMemFree_10276110.h"
 #include "sq_debug_printf_102858b0.h"
+#include "sqimTM2BucketNew_in_file_sqimImageTM2_102a5f00.h"
 
 void sqimTM2BucketSetActive(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -27,7 +28,7 @@ uint32_t eax;
 L_102a5eb2: ;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = pnx_gcall_at(pnx_esp, 0x102a5f00u, 0x0u, 0u, 0u, 0u, 0u);
+    t1 = sqimTM2BucketNew_in_file_sqimImageTM2(XI_CAST(unsigned char *, (*out_ecx)), 0u, 0u, ebx, 0u, edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_edx);
     XI_GLOBAL(uint32_t, 0x109a2864u) = (uint32_t)(t1);
 ;

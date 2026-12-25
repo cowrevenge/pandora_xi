@@ -91,7 +91,7 @@ E_10313e24:
 E_10313e27:
     *out_eax = in_eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-    t2 = (uint32_t)(uintptr_t)(free_lseek_1031f0f0((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), esi, 0u, 1u, (*out_eax), in_edx, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
+    t2 = (uint32_t)(uintptr_t)(free_lseek_1031f0f0((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), esi, 0u, 1u, edi, in_edx, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
     t3 = (*out_edx);
     if ((int32_t)t2 < 0)
     {
@@ -170,7 +170,7 @@ E_10313ec8:
 E_10313eef:
                     *out_eax = eax;
                 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-                    t8 = free_lseek_1031f0f0(XI_CAST(unsigned char *, ecx), loc_10, 0u, 2u, (*out_eax), edx, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+                    t8 = free_lseek_1031f0f0(XI_CAST(unsigned char *, ecx), loc_10, 0u, 2u, edi, edx, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
                     t9 = (*out_ecx);
                     t10 = (*out_edx);
                     if (t8 != loc_8)
@@ -180,7 +180,7 @@ E_10313eef:
                         edx = t10;
 E_10313f20:
                     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-                        free_lseek_1031f0f0(XI_CAST(unsigned char *, ecx), loc_10, loc_8, 0u, (*out_eax), edx, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+                        free_lseek_1031f0f0(XI_CAST(unsigned char *, ecx), loc_10, loc_8, 0u, edi, edx, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
                         t11 = (*out_edx);
                         if (arg_0x4 > 0x200u)
                         {

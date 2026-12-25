@@ -2,12 +2,15 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "mdlLoadDMB_1026ea20.h"
 #include "Mdl_UpdateSlotFlags_102703e0.h"
+#include "Mdl_do_sqmdModelShow_10273830.h"
+#include "SceneCamera_ApplySceneToModel_10273700.h"
 #include "sqTimerNow_102750b0.h"
 #include "sq_debug_printf_102858b0.h"
 #include "sqmdIOLoadByFormat_1028bd30.h"
 
-uint32_t mdlLoadDMB(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t mdlLoadDMB(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -138,7 +141,7 @@ E_1026ea28:
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t4 = (sqmdIOLoadByFormat(ecx, 0u, 0u, 0u, 0u, edi, esi, 0u, 0u, 0u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t4 = (sqmdIOLoadByFormat(ecx, 0u, 0u, 0u, 0u, edi, esi, 0u, 0u, 0u, in_zf, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t5 = (*out_edx);
     eax = t4;
     edx = t5;
@@ -344,7 +347,7 @@ E_1026eb7f:
     *out_ecx = arg3;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t58 = pnx_gcall_at(pnx_esp, 0x10273700u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(edi), (uint32_t)(uintptr_t)(arg3));
+    t58 = (SceneCamera_ApplySceneToModel(XI_CAST(unsigned char *, (*out_ecx)), edi, arg3, 0u, 0u, edi, edx, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t59 = (*out_ecx);
     t60 = (*out_edx);
     eax = t58;
@@ -354,7 +357,7 @@ E_1026eb8a:
     *out_ebx = arg1;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x14u;
-    pnx_gcall_at(pnx_esp, 0x10273830u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(edi), 1u);
+    (Mdl_do_sqmdModelShow(0u, XI_CAST(unsigned char *, (*out_ecx)), edi, 1u, in_ebx, edi, edx, esi, in_zf, esi, (pnx_esp - 0xcu), edi, 1u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t61 = (*out_edx);
     edx = t61;
 E_1026eb92:

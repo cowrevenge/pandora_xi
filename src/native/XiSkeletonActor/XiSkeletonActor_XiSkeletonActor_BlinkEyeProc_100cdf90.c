@@ -169,7 +169,7 @@ E_100ce046:
                             xi_st32(pnx_sp0 + (-36), (uint32_t)(0x3f800000u));
                             xi_st32(pnx_sp0 + (-40), (uint32_t)(eax));
                         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-                            (CXiSkeletonActor_SetSlotMotion((uint32_t)(uintptr_t)(self), eax, 0x3f800000u, 0x3f800000u, 1u, 0x3f800000u, 0x3f800000u, 3u, eax, 0u, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                            (CXiSkeletonActor_SetSlotMotion((uint32_t)(uintptr_t)(self), eax, 0x3f800000u, 0x3f800000u, 1u, 0x3f800000u, 0x3f800000u, 3u, 0u, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
                             loc_c = xi_ld32(pnx_sp0 + (-12));
                         }
                     }

@@ -38,7 +38,7 @@ E_102612f0:
     t2 = xi_ld32(self + (60));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(t2));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    operator_delete(t2, (*out_eax));
+    operator_delete(t2, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx);
     t3 = (*out_edx);
     if (xi_ld32(self + (24)) == 0u)
     {

@@ -173,7 +173,7 @@ E_102353a6:
 L_102353ec: ;
 E_102353ec:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    (NameGen_debug_printf(ecx, eax, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (NameGen_debug_printf(ecx, 0u, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     xi_st8(XI_PTR(unsigned char *, edi) + (0), (uint8_t)(0u));
 L_102353ff: ;
 E_102353ff:

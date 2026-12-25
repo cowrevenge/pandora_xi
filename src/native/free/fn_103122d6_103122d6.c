@@ -19,9 +19,9 @@ void fn_103122d6(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t 
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t uVar1;
-    (free_lock_file_103171ad(param_4, 0u, in_edi, (*out_edx), in_esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_edx), 0u);
+    *out_eax = (free_lock_file_103171ad(param_4, 0u, in_ebx, in_edi, (*out_edx), in_esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_edx), 0u);
       uVar1 = free_fwrite_lk_10312305(0u, 0u, param_1, param_2, param_3, param_4, in_esi, in_ebx, in_edi, in_esi, (pnx_esp - 0x14u), param_1, param_4, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-      (free_unlock_file_103171ff(0u, 0u, param_4, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_edx), 0u);
+      *out_eax = (free_unlock_file_103171ff(0u, 0u, param_4, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_edx), 0u);
       *out_eax = (uint32_t)(uVar1); return;
 /* COW_LIFTED END */
 }

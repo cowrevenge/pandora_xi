@@ -4,9 +4,12 @@
 #include "free_doserrno_10319c92_10319c92.h"
 #include "free_dosmaperr_10319c16_10319c16.h"
 #include "free_errno_10319c89_10319c89.h"
+#include "free_lseek_lk_1031f155_1031f155.h"
 
 uint32_t free_write_lk_10319884(uint32_t pnx_entry, unsigned char *self, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x438u;
 uint32_t eax;
@@ -153,7 +156,7 @@ E_103198c6:
         *out_ecx = (uint32_t)(uintptr_t)(self);
         *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x424u);
-        pnx_gcall_at(pnx_esp, 0x1031f155u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t1), 0u, 2u);
+        *out_eax = free_lseek_lk_1031f155(0u, XI_CAST(unsigned char *, (*out_ecx)), t1, 0u, 2u, edi, edx, esi, edi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t2 = (*out_ecx);
         t3 = (*out_edx);
         ecx = t2;

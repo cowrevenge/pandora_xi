@@ -170,7 +170,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
     xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(t2));
     *out_ecx = t3;
     *out_edx = t4;
-    t5 = (sqInetGetSafeUdpPort(XI_CAST(unsigned char *, 0u), edx), 0u);
+    t5 = (sqInetGetSafeUdpPort(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     t6 = (*out_ecx);
     t7 = (*out_edx);
     xi_st32(pnx_sp0 + (-28), (uint32_t)(t5));

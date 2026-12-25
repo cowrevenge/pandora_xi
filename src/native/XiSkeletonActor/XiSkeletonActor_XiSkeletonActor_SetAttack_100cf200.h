@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t XiSkeletonActor_XiSkeletonActor_SetAttack(struct XiSkeletonActor *self, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t arg_0x4);
+uint32_t XiSkeletonActor_XiSkeletonActor_SetAttack(struct XiSkeletonActor *self, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax);

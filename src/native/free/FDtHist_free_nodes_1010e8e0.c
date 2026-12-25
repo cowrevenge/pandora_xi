@@ -136,7 +136,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
         t3 = (NetCellFont_Release(XI_CAST(unsigned char *, edi + 0x18u), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t4 = (*out_ecx);
         t5 = (*out_edx);
-        t6 = operator_delete(edi, (*out_eax));
+        t6 = operator_delete(edi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
         t7 = (*out_edx);
         eax = t6;
         edx = t7;
@@ -200,7 +200,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
         t15 = (NetCellFont_Release(XI_CAST(unsigned char *, ebx + 0x18u), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t16 = (*out_ecx);
         t17 = (*out_edx);
-        t18 = operator_delete(ebx, (*out_eax));
+        t18 = operator_delete(ebx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
         t19 = (*out_ecx);
         t20 = (*out_edx);
         eax = t18;
@@ -239,7 +239,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
         t27 = (GNString_dtor_thunk_1010ea00(eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t28 = (*out_ecx);
         t29 = (*out_edx);
-        t30 = operator_delete(esi, (*out_eax));
+        t30 = operator_delete(esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
         t31 = (*out_ecx);
         t32 = (*out_edx);
         eax = t30;
@@ -273,7 +273,7 @@ E_1010e9d9:
         eax = (eax & 0xffffff00u) | (uint8_t)arg1;
 E_1010e9e4:
         pnx_esp = pnx_sp0_src - 0x4u;
-        operator_delete((uint32_t)(uintptr_t)(self), (*out_eax));
+        operator_delete((uint32_t)(uintptr_t)(self), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
     }
 E_1010e9ed:
     *out_ebx = in_ebx;

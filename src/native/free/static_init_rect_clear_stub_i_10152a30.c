@@ -4,7 +4,7 @@
 #include "atexit_with_fs_free_owned_pointer_thunk_on_static_object_j_10152a50.h"
 #include "rect_clear_on_static_object_j_10152a40.h"
 
-void static_init_rect_clear_stub_i(uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+void static_init_rect_clear_stub_i(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_edx = 0u;
@@ -12,8 +12,8 @@ void static_init_rect_clear_stub_i(uint32_t in_eax, uint32_t pnx_sp0_src, uint32
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (rect_clear_on_static_object_j(in_eax, &pnx_callee_edx), 0u);
-    pnx_tail_10152a50_10152a30((uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)(in_eax), (uint32_t)(uintptr_t)(pnx_esp), (uint32_t)(uintptr_t)(&pnx_callee_edx));
+    *out_eax = (rect_clear_on_static_object_j((*out_eax), &pnx_callee_edx), 0u);
+    pnx_tail_10152a50_10152a30((uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)(pnx_esp), (uint32_t)(uintptr_t)(&pnx_callee_edx));
     return;
       return;
 /* COW_LIFTED END */

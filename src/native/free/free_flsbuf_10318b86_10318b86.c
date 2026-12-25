@@ -3,6 +3,8 @@
 #include "free_flsbuf_10318b86_10318b86.h"
 #include "free_getbuf_10323b8a_10323b8a.h"
 #include "free_isatty_10323bce_10323bce.h"
+#include "free_lseek_1031f0f0_1031f0f0.h"
+#include "free_write_1031981f_1031981f.h"
 
 uint32_t free_flsbuf_10318b86(unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -114,7 +116,7 @@ L_10318bf8: ;
         xi_st32(pnx_sp0 + (-28), (uint32_t)(ebx));
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0xcu;
-        t18 = pnx_gcall_at(pnx_esp, 0x1031981fu, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(ebx), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))), 1u);
+        t18 = free_write_1031981f(XI_CAST(unsigned char *, (*out_ecx)), ebx, (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 1u, eax, ebx, edi, edx, esi, (pnx_esp - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t19 = (*out_edx);
         arg_0x8 = (uint32_t)(t18);
         eax = t18;
@@ -150,7 +152,7 @@ L_10318bf8: ;
                 *out_ecx = ecx;
                 *out_edx = edx;
                 pnx_esp = pnx_sp0_src - 0x10u;
-                pnx_gcall_at(pnx_esp, 0x1031f0f0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(ebx), 0u, 2u);
+                free_lseek_1031f0f0(XI_CAST(unsigned char *, (*out_ecx)), ebx, 0u, 2u, edi, edx, esi, (pnx_esp - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
                 t15 = (*out_ecx);
                 t16 = (*out_edx);
                 ecx = t15;
@@ -168,7 +170,7 @@ L_10318bf8: ;
             *out_ecx = ecx;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x10u;
-            t12 = pnx_gcall_at(pnx_esp, 0x1031981fu, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(ebx), (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(edi));
+            t12 = free_write_1031981f(XI_CAST(unsigned char *, (*out_ecx)), ebx, eax, edi, eax, ebx, edi, edx, esi, (pnx_esp - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
             t13 = (*out_ecx);
             t14 = (*out_edx);
             arg_0x8 = (uint32_t)(t12);

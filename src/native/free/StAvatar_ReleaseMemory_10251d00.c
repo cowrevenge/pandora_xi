@@ -38,7 +38,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         XI_GLOBAL(uint32_t, 0x10669400u) = (uint32_t)(0u);
 ;
         pnx_esp = pnx_sp0_src - 0x4u;
-        (YmFreeMem_prefixed(XI_CAST(unsigned char *, t6), edx, (pnx_esp - 0x8u), t6), 0u);
+        (YmFreeMem_prefixed(XI_CAST(unsigned char *, (*out_ecx)), t6, (pnx_esp - 0x8u), t6), 0u);
         XI_GLOBAL(uint32_t, 0x10669408u) = (uint32_t)(0u);
 ;
         XI_GLOBAL(uint32_t, 0x10669404u) = (uint32_t)(0u);

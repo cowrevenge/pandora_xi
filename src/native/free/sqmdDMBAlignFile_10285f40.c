@@ -91,7 +91,7 @@ E_10285f6e:
         t7 = (XI_GLOBAL(uint32_t, 0x109a2788u));
         pnx_esp = pnx_sp0_src - 0x10u;
 
-        t8 = fn_10314d95(XI_CAST(unsigned char *, (*out_ecx)), t7, 0x103b7f58u, (*out_eax), ebx, 0u, edx, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        t8 = fn_10314d95(XI_CAST(unsigned char *, (*out_ecx)), t7, 0x103b7f58u, ebx, 0u, edx, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t9 = (*out_ecx);
         t10 = (*out_edx);
         eax = t8;

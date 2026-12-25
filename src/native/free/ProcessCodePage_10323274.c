@@ -89,7 +89,7 @@ L_103232bd: ;
 L_103232d0: ;
     xi_st32(pnx_sp0 + (-20), (uint32_t)(esi));
     pnx_esp = pnx_sp0_src - 0x10u;
-    fn_10312827(XI_CAST(unsigned char *, esi), esi, 0u, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
+    fn_10312827(XI_CAST(unsigned char *, (*out_ecx)), esi, 0u, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
 L_103232d7: ;
     *out_esi = xi_ld32(pnx_sp0 + (-16));
     *out_ebp = xi_ld32(pnx_sp0 + (-4));

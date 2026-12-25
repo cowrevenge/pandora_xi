@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "recv_0x02D_battle_message2_1009eb10.h"
 #include "CXiSchStatus_build_message_shared_step_1009e370.h"
+#include "GetMessageColor_1009e700.h"
 #include "MessageFilter_100ad950.h"
 #include "SearthPcNameIndex_100a1770.h"
 #include "XiEvent_CreateAndAddIfListNotEmpty_100ad660.h"
@@ -208,7 +209,7 @@ E_1009eba9:
     *out_ecx = t19;
     *out_edx = t20;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t22 = pnx_gcall_at(pnx_esp, 0x1009e700u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(edi), (uint32_t)(uintptr_t)(t21), (uint32_t)(uintptr_t)(t20));
+    t22 = GetMessageColor(0u, XI_CAST(unsigned char *, (*out_ecx)), edi, t21, t20, in_ebx, edi, edx, in_esi, in_esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t23 = (*out_ecx);
     t24 = (*out_edx);
     xi_st8(pnx_sp0 + (-12), (uint8_t)((uint8_t)t22));

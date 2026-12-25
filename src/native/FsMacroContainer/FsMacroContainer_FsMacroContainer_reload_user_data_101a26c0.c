@@ -40,7 +40,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-660), (uint32_t)(arg1));
     xi_st32(pnx_sp0 + (-664), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-640))));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x2acu);
-    (FsMacroContainer_fn_101a2610((uint32_t)(pnx_sp0_src + (uint32_t)(-640)), arg1, arg2, 0u, (*out_edx), in_esi, (pnx_esp - 0x10u)), 0u);
+    (FsMacroContainer_fn_101a2610((uint32_t)(pnx_sp0_src + (uint32_t)(-640)), arg1, arg2, 0u, (*out_edx), in_esi, (pnx_esp - 0x10u), &pnx_callee_ecx), 0u);
     if (arg1 != 0u)
     {
         eax = 0x101a1e20u;

@@ -63,7 +63,7 @@ E_10323b06:
     eax = xi_ld32(XI_PTR(unsigned char *, 0x109f82e0u + (uint32_t)((int32_t)arg1 >> 5u) * 4u));
 E_10323b26:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    (free_lock_fhandle_10320d4f(arg1, 0u, 0u, 0u, in_edx, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = (free_lock_fhandle_10320d4f(arg1, 0u, 0u, 0u, in_edx, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t1 = (*out_edx);
     if (!(xi_ld8(XI_PTR(unsigned char *, (arg1 & 0x1fu) * 0x24u + xi_ld32(XI_PTR(unsigned char *, 0x109f82e0u + (uint32_t)((int32_t)arg1 >> 5u) * 4u)) + 4u)) & 1u))
     {
@@ -138,7 +138,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
 L_10323b6d: ;
 E_10323b6d:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    (free_unlock_fhandle_10320dae(arg1, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = (free_unlock_fhandle_10320dae(arg1, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     eax = esi;
 L_10323b86: ;
 E_10323b86:

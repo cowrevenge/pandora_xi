@@ -14,5 +14,5 @@ void MenuPanels_forward_indirect_inner_step(unsigned char *self, uint32_t ecx, u
 
     /* 1022398b: mov ecx, esi; 1022398d: pop esi; 1022398e: jmp 0x10257860 */
     *out_esi = saved_esi;
-    (fs_free_owned_pointer((uint32_t)(uintptr_t)(self), 0u, &pnx_callee_edx), 0u);
+    (fs_free_owned_pointer((uint32_t)(uintptr_t)(self), 0u, (pnx_esp - 0x4u), &pnx_callee_edx), 0u);
 }

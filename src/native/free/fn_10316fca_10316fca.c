@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10316fca.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "fn_10316fca_10316fca.h"
+#include "free_freebuf_103187bd_103187bd.h"
 #include "free_lock_file_103171ad_103171ad.h"
 #include "free_unlock_file_103171ff_103171ff.h"
 
@@ -36,7 +37,7 @@ L_10316ffa: ;
     *out_eax = in_eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (free_lock_file_103171ad(arg1, 0u, edi, in_edx, in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = (free_lock_file_103171ad(arg1, 0u, in_ebx, edi, in_edx, in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     *out_ecx = t2;
@@ -47,7 +48,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t6 = (*out_edx);
     *out_edx = t6;
     pnx_esp = pnx_sp0_src - 0x8u;
-    pnx_gcall_at(pnx_esp, 0x103187bdu, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg1));
+    *out_eax = free_freebuf_103187bd(XI_CAST(unsigned char *, (*out_ecx)), arg1, eax, edx, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
     t7 = (*out_edx);
     xi_st16(XI_PTR(unsigned char *, arg1) + (12), (uint16_t)(xi_ld16(XI_PTR(unsigned char *, arg1) + (12)) & 0xc2f3u));
     if ((arg3 & 4u) == 0u)
@@ -70,7 +71,7 @@ L_1031705e: ;
     loc_8 = 0u;
 L_1031706a: ;
     pnx_esp = pnx_sp0_src - 0x14u;
-    (free_unlock_file_103171ff(0u, arg1, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = (free_unlock_file_103171ff(0u, arg1, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     eax = loc_8;
     goto L_10317075;
 L_10317032: ;

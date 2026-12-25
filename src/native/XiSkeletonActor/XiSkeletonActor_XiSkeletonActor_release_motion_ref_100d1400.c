@@ -72,7 +72,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x10u);
         t9 = (*out_edx);
         xi_st32(pnx_sp0 + (-8), (uint32_t)(arg2));
         *out_edx = t9;
-        t10 = operator_delete(arg2, eax);
+        t10 = operator_delete(arg2, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx));
         t11 = (*out_edx);
         eax = t10;
         edx = t11;

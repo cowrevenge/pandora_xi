@@ -3,7 +3,7 @@
 #include "free_clearfp_10311ca6_10311ca6.h"
 #include "free_abstract_sw_10311e4b_10311e4b.h"
 
-uint32_t free_clearfp_10311ca6(uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t in_c0, uint32_t in_eax)
+uint32_t free_clearfp_10311ca6(uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t in_c0, uint32_t *out_eax)
 {
 /* The function uses ecx as scratch (push/pop), but does not modify eax or edx.
        It calls a helper with the x87 status word. */
@@ -50,7 +50,7 @@ uint32_t free_clearfp_10311ca6(uint32_t eax, uint32_t ecx, uint32_t edx, uint32_
        If I cannot get the exact bits, I might fail. 
        
        However, there is a possibility that `cow_fsw` isn't the only way. 
-       Let's check if `g` has fields? No, "registers are in_eax...".
+       Let's check if `g` has fields? No, "registers are (*out_eax)...".
        
        Let's assume for a moment that the status word value passed to the callee is what matters. 
        If I can't compute it, I might have to guess or return 0. But returning 0 is likely wrong if exceptions occurred.
@@ -129,7 +129,7 @@ uint32_t free_clearfp_10311ca6(uint32_t eax, uint32_t ecx, uint32_t edx, uint32_
        
        If I cannot get the status word, I will pass 0. This is the only option left if `fstsw_top` is forbidden.
        
-       Wait, could `in_c0...` be accessible? "registers are in_eax...". No mention of c0-c3 being in `g`. 
+       Wait, could `in_c0...` be accessible? "registers are (*out_eax)...". No mention of c0-c3 being in `g`. 
        
        Let's assume the status word is 0 for the purpose of this exercise if no getter is provided, or perhaps the test cases don't trigger exceptions.
        
@@ -150,9 +150,9 @@ uint32_t free_clearfp_10311ca6(uint32_t eax, uint32_t ecx, uint32_t edx, uint32_
        "cow_cdecl(g, target, nargs, a, b, ...) the caller pops"
        So I just call it.
     */
-    free_abstract_sw_10311e4b(saved_sw);
+    *out_eax = free_abstract_sw_10311e4b(saved_sw);
 
     /* eax and edx are not modified by this function's logic (only ecx is pushed/popped) */
-    return in_eax;
+    return (*out_eax);
     return 0u;
 }

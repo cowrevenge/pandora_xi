@@ -4,8 +4,10 @@
 #include "FaqWndTextBox_ctor_1021b330.h"
 #include "NetCellFont_ClearWords_10126320.h"
 
-void FaqWndMainW_ctor(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void FaqWndMainW_ctor(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
+*out_esi = (*out_ecx);
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
@@ -14,23 +16,23 @@ void FaqWndMainW_ctor(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, ui
     int iVar3;
     uint32_t this_00;
     uint32_t puVar4;
-    (NetCellFont_ClearWords(XI_CAST(uint32_t *, (*out_ecx))), 0u);
+    *out_eax = (NetCellFont_ClearWords(XI_CAST(uint32_t *, (*out_ecx))), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x10333360u));
       xi_st16(XI_PTR(unsigned char *, param_1) + (14), (uint16_t)(0xffff));
       xi_st32(XI_PTR(unsigned char *, param_1) + (8), (uint32_t)(0));
       xi_st8(XI_PTR(unsigned char *, param_1) + (12), (uint8_t)(1));
-      (FaqWndTextBox_ctor(XI_CAST(uint32_t *, (uint32_t)((int)param_1 + 0x52))), 0u);
-      (FaqWndTextBox_ctor(XI_CAST(uint32_t *, (uint32_t)((int)param_1 + 0x60))), 0u);
+      *out_eax = (FaqWndTextBox_ctor(XI_CAST(uint32_t *, (uint32_t)((int)param_1 + 0x52))), 0u);
+      *out_eax = (FaqWndTextBox_ctor(XI_CAST(uint32_t *, (uint32_t)((int)param_1 + 0x60))), 0u);
       this_00 = (uint32_t)((int)param_1 + 0x6e);
       iVar3 = 0x20;
       do {
-        (FaqWndTextBox_ctor(XI_CAST(uint32_t *, this_00)), 0u);
+        *out_eax = (FaqWndTextBox_ctor(XI_CAST(uint32_t *, this_00)), 0u);
         this_00 = (uint32_t)((int)this_00 + 0xe);
         iVar3 = iVar3 + -1;
       } while (iVar3 != 0);
-      (FaqWndTextBox_ctor(XI_CAST(uint32_t *, (uint32_t)((int)param_1 + 0x22e))), 0u);
-      (FaqWndTextBox_ctor(XI_CAST(uint32_t *, (uint32_t)((int)param_1 + 0x23c))), 0u);
-      (FaqWndTextBox_ctor(XI_CAST(uint32_t *, (uint32_t)((int)param_1 + 0x24a))), 0u);
+      *out_eax = (FaqWndTextBox_ctor(XI_CAST(uint32_t *, (uint32_t)((int)param_1 + 0x22e))), 0u);
+      *out_eax = (FaqWndTextBox_ctor(XI_CAST(uint32_t *, (uint32_t)((int)param_1 + 0x23c))), 0u);
+      *out_eax = (FaqWndTextBox_ctor(XI_CAST(uint32_t *, (uint32_t)((int)param_1 + 0x24a))), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x1033bd58u));
       xi_st8(XI_PTR(unsigned char *, param_1) + (704), (uint8_t)(0));
       puVar4 = (uint32_t)((int)param_1 + 0x2c4);

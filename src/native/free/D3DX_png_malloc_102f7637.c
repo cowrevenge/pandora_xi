@@ -21,7 +21,7 @@ uint32_t eax;
     *out_eax = in_eax;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = fn_10312fd6(arg2, (pnx_esp - 0x8u));
+    t1 = fn_10312fd6(arg2, (pnx_esp - 0x8u), &pnx_callee_ecx);
     t2 = (*out_edx);
     if (t1 != 0u)
     {

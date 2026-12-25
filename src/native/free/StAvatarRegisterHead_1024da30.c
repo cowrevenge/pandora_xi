@@ -4,16 +4,20 @@
 #include "Shader_SetFlagBit0_102778e0.h"
 #include "StAvatarRegisterHead_step_GetItemKind2_102700e0.h"
 #include "StAvatar_GetValue2B_10251390.h"
+#include "StChannel_RegisterItem_10251090.h"
 #include "StModelItem_Activate_10252a20.h"
 #include "fn_10312980_10312980.h"
 #include "sqmdModel_GetItemName_10279ad0.h"
+#include "sqsdAnisoSetNumDrawTris_10277910.h"
 
-void StAvatarRegisterHead(uint32_t pnx_entry, unsigned char *self, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void StAvatarRegisterHead(uint32_t pnx_entry, unsigned char *self, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x28u;
 unsigned af;
@@ -140,7 +144,7 @@ E_1024db31:
             *out_ecx = ecx;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0xcu;
-            pnx_gcall_at(pnx_esp, 0x10277910u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(ebx), 3u, (uint32_t)(uintptr_t)(loc_14), (uint32_t)(uintptr_t)(loc_10));
+            (sqsdAnisoSetNumDrawTris(XI_CAST(unsigned char *, (*out_ecx)), ebx, 3u, eax, edx, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t12 = (*out_ecx);
             t13 = (*out_edx);
             if (xi_ld32(XI_PTR(unsigned char *, esi) + (8)) == 6u)
@@ -302,7 +306,7 @@ E_1024daf7:
             xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(t16));
             *out_edx = t16;
             pnx_esp = pnx_sp0_src - 0x1cu;
-            pnx_gcall_at(pnx_esp, 0x10251090u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(esi - 8u), 0xffffffffu, (uint32_t)(uintptr_t)(t15));
+            StChannel_RegisterItem(0u, XI_CAST(unsigned char *, (*out_ecx)), esi - 8u, 0xffffffffu, t15, edx, esi, in_fswx, edi, esi, (pnx_esp - 0x10u), esi - 8u, 0xffffffffu, t15, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
             t17 = (*out_edx);
             edx = t17;
             loc_4 = xi_ld32(pnx_sp0 + (-4));

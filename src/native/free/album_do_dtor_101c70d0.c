@@ -61,7 +61,7 @@ E_101c7101:
     t3 = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, eax) + (4));
     t4 = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, eax) + (6));
     pnx_esp = pnx_sp0_src - 0x4u;
-    fn_10312031(0u, XI_CAST(unsigned char *, arg3), 0x1037ce54u, t4, in_ebp, edx, in_esi, in_esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    fn_10312031(0u, XI_CAST(unsigned char *, (*out_ecx)), arg3, 0x1037ce54u, in_ebp, edx, in_esi, in_esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     return 0u;
 L_101c7126: ;
 E_101c7126:

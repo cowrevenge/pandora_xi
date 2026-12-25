@@ -9,6 +9,7 @@ uint32_t CXiAtelActor_ConstructAtelSubObject(unsigned char *self, uint32_t arg1,
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -55,7 +56,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         ebp = t3;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x14u;
-        (CXiAtelActor_ConstructAtelSubObject_step_free_buffer(ebp, (uint32_t)(uintptr_t)(self), 0u, 0u, arg1, 0u, edi, esi, (pnx_esp - 0x18u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (CXiAtelActor_ConstructAtelSubObject_step_free_buffer(ebp, (uint32_t)(uintptr_t)(self), 0u, 0u, arg1, 0u, esi, (pnx_esp - 0x18u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         t5 = (*out_edx);
         if ((int32_t)arg1 <= 0)
         {

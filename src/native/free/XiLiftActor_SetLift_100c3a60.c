@@ -144,7 +144,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x28u);
         t22 = (*out_edx);
         xi_st32(pnx_sp0 + (-32), (uint32_t)(t20 << 6u));
         pnx_esp = pnx_sp0_src - 0x1cu;
-        t23 = Mem_AllocObject(XI_CAST(unsigned char *, t21), t20 << 6u, 4u, t22, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx));
+        t23 = Mem_AllocObject(XI_CAST(unsigned char *, t21), t20 << 6u, 4u, t22, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t24 = (*out_edx);
         xi_st32(self + (1480), (uint32_t)(t23));
         if (t23 == 0u)

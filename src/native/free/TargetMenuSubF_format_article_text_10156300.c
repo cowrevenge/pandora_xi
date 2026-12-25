@@ -62,7 +62,7 @@ L_10156339: ;
     *out_eax = t17;
     *out_edx = t16;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t18 = (TargetMenuSubF_do_AppendN(t15, t17, t16, t15, arg1, 0xffffffffu, arg3, t14, in_cf, in_df, 0u, in_ebp, in_ebx, in_edi, in_esi, in_of, 0u, in_sf, in_zf, (pnx_esp - 0x2cu), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t18 = (TargetMenuSubF_do_AppendN(t15, t17, t16, t15, arg1, 0xffffffffu, arg3, t14, in_cf, in_df, in_ebp, in_ebx, in_edi, in_esi, in_of, 0u, in_sf, in_zf, (pnx_esp - 0x2cu), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t19 = (*out_edx);
     *out_edx = t19;
     return;

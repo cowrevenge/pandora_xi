@@ -6,6 +6,8 @@
 void MenuPanels_Alloc(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src)
 {
     uint32_t pnx_esp = pnx_sp0_src;
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
 uint32_t t1;
     uint32_t t2;
@@ -14,7 +16,7 @@ uint32_t t1;
     xi_st32(self + (4), (uint32_t)(arg2));
     t1 = arg1 * 4u + arg2;
     xi_st32(self + (0), (uint32_t)(arg1));
-    t2 = Allocator_Generic(t1, in_eax, (pnx_esp - 0x10u), &pnx_callee_edx);
+    t2 = Allocator_Generic(t1, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     xi_st32(self + (8), (uint32_t)(t2));
     xi_st32(self + (12), (uint32_t)(t2));
     t3 = arg1 * 4u + t2;

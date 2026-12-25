@@ -87,7 +87,7 @@ L_101d9244: ;
     t5 = (get_font_by_index(1u, &pnx_callee_eax), 0u);
     t6 = (*out_edx);
     *out_edx = t6;
-    t7 = YkWndAuctionMain_OnInitialUpdatePrimitive_shared_step(XI_CAST(unsigned char *, esi), esi, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t7 = YkWndAuctionMain_OnInitialUpdatePrimitive_shared_step(XI_CAST(unsigned char *, (*out_ecx)), esi, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t8 = (*out_edx);
     if ((uint8_t)t7 == 0u)
     {

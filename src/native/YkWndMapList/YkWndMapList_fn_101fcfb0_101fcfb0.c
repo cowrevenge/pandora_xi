@@ -62,7 +62,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
                     t4 = (eax & 0xffff0000u) | (self->field_0x18);
                     t5 = (ecx & 0xffffff00u) | (self->field_0x17);
                     pnx_esp = pnx_sp0_src - 0x8u;
-                    t6 = send_0x0D8_dungeon_param(t5, t4, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x3cu), 0u, edx, (pnx_esp - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+                    t6 = send_0x0D8_dungeon_param(t5, t4, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x3cu), 0u, edx, (pnx_esp - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
                     eax = t6;
                 }
             }

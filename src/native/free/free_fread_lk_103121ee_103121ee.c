@@ -189,7 +189,7 @@ E_10312279:
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x14u;
 
-    t14 = free_read_103195e1(XI_CAST(unsigned char *, ecx), t13, ebx, eax, (*out_eax), edi, edx, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t14 = free_read_103195e1(XI_CAST(unsigned char *, ecx), t13, ebx, eax, edi, edx, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t15 = (*out_edx);
     eax = t14;
     edx = t15;

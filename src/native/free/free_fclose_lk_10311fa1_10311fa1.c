@@ -2,7 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_fclose_lk_10311fa1_10311fa1.h"
 #include "fn_10312eed_10312eed.h"
+#include "free_close_10315ddf_10315ddf.h"
 #include "free_flush_10318845_10318845.h"
+#include "free_freebuf_103187bd_103187bd.h"
 
 uint32_t free_fclose_lk_10311fa1(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -43,14 +45,14 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         *out_ecx = t2;
         *out_edx = t3;
         pnx_esp = pnx_sp0_src - 0x8u;
-        t4 = pnx_gcall_at(pnx_esp, 0x103187bdu, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(in_edi));
+        t4 = free_freebuf_103187bd(XI_CAST(unsigned char *, (*out_ecx)), arg1, eax, edx, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
         t5 = (*out_ecx);
         t6 = (*out_edx);
         t7 = xi_ld32(XI_PTR(unsigned char *, arg1) + (16));
         *out_ecx = t5;
         *out_edx = t6;
         pnx_esp = pnx_sp0_src - 0x4u;
-        t8 = pnx_gcall_at(pnx_esp, 0x10315ddfu, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t7), (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg1));
+        t8 = free_close_10315ddf(XI_CAST(unsigned char *, (*out_ecx)), t7, edi, edx, in_esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t9 = (*out_ecx);
         t10 = (*out_edx);
         if ((int32_t)t8 >= 0)

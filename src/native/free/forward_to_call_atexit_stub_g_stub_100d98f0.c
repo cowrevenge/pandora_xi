@@ -4,7 +4,7 @@
 #include "call_atexit_stub_g_100d9910.h"
 #include "forward_to_call_atexit_stub_g_stub_forward_helper_100d9900.h"
 
-void forward_to_call_atexit_stub_g_stub(uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+void forward_to_call_atexit_stub_g_stub(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_edx = 0u;
@@ -12,8 +12,8 @@ void forward_to_call_atexit_stub_g_stub(uint32_t in_eax, uint32_t pnx_sp0_src, u
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (forward_to_call_atexit_stub_g_stub_forward_helper(in_eax, &pnx_callee_edx), 0u);
-    pnx_tail_100d9910_100d98f0((uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)(in_eax), (uint32_t)(uintptr_t)(pnx_esp), (uint32_t)(uintptr_t)(&pnx_callee_edx));
+    *out_eax = (forward_to_call_atexit_stub_g_stub_forward_helper((*out_eax), &pnx_callee_edx), 0u);
+    pnx_tail_100d9910_100d98f0((uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)(pnx_esp), (uint32_t)(uintptr_t)(&pnx_callee_edx));
     return;
       return;
 /* COW_LIFTED END */

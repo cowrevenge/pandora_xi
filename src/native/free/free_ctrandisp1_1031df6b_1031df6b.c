@@ -80,7 +80,7 @@ E_1031df96:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2d8u);
 
-    t13 = pnx_gcall_at(pnx_esp, 0x1031de33u, 0x0u, 0u, 0u, 0u, 0u);
+    t13 = (free_cintrindisp1_fragment_1031de33(XI_CAST(unsigned char *, (*out_ecx)), eax, 0u, edx), 0u);
     t14 = (*out_edx);
     eax = t13;
     edx = t14;

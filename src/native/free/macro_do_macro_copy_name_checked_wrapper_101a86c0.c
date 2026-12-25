@@ -63,7 +63,7 @@ E_101a870b:
     t1 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + (uint8_t)edi * 0x50u + 4u);
     *out_edx = arg1;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    (macro_copy_name_checked_wrapper((uint8_t)edi * 0x50u, t1, eax, 0u, edi, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (macro_copy_name_checked_wrapper((uint8_t)edi * 0x50u, t1, 0u, edi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t2 = (*out_edx);
     *out_eax = arg2;
     *out_edx = t2;

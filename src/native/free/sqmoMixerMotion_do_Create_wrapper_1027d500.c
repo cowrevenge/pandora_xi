@@ -2,10 +2,17 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqmoMixerMotion_do_Create_wrapper_1027d500.h"
 #include "SqmoPlaybackChannel_Create_wrapper_10292ba0.h"
+#include "SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_d_102930c0.h"
 
-uint32_t sqmoMixerMotion_do_Create_wrapper(uint32_t arg1, uint32_t arg2, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t sqmoMixerMotion_do_Create_wrapper(uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -57,7 +64,7 @@ L_1027d530: ;
 L_1027d544: ;
     *out_edx = arg2;
     pnx_esp = pnx_sp0_src - 0x8u;
-    pnx_gcall_at(pnx_esp, 0x102930c0u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(edi), (uint32_t)(uintptr_t)(arg2));
+    (SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_d(0u, XI_CAST(unsigned char *, (*out_ecx)), edi, arg2, in_ebp, in_ebx, edi, (*out_edx), in_esi, in_fswx, in_ebp, in_ebx, edi, in_esi, (pnx_esp - 0xcu), edi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t8 = (*out_edx);
     *out_edx = t8;
     return edi;

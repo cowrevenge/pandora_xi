@@ -1,14 +1,17 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102ae020.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "game_in_file_sqshCurves_a_102ae020.h"
+#include "game_in_file_sqshCurves_a_step_sq_vec3_copy_102ae330.h"
 #include "game_in_file_sqshCurves_a_step_sq_vec3_copy_a_102ae180.h"
 #include "sq_debug_printf_102858b0.h"
 
-void game_in_file_sqshCurves_a(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void game_in_file_sqshCurves_a(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -124,7 +127,7 @@ L_102ae0e4: ;
     eax = eax * 3u;
     t10 = eax * 4u + edx;
     pnx_esp = pnx_sp0_src - 0x1cu;
-    pnx_gcall_at(pnx_esp, 0x102ae330u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(t10), (uint32_t)(uintptr_t)(edi), (uint32_t)(uintptr_t)(arg3), (uint32_t)(uintptr_t)(arg4), (uint32_t)(uintptr_t)(arg5));
+    (game_in_file_sqshCurves_a_step_sq_vec3_copy(0u, XI_CAST(unsigned char *, (*out_ecx)), t10, edi, arg3, arg4, arg5, in_ebx, edi, edx, esi, edi, esi, (pnx_esp - 0x18u), t10, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     return;
 L_102ae112: ;
     t11 = eax * 4u + edx;

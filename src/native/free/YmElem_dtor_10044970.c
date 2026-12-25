@@ -260,7 +260,7 @@ E_10044a64:
         *out_eax = eax;
         *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-        t28 = (YmElem_free_block(XI_CAST(unsigned char *, eax), edx, (pnx_esp - 0x8u), eax), 0u);
+        t28 = (YmElem_free_block(XI_CAST(unsigned char *, (*out_ecx)), eax, (pnx_esp - 0x8u), eax), 0u);
         t29 = (*out_edx);
         xi_st32(self + (264), (uint32_t)(0u));
         eax = t28;

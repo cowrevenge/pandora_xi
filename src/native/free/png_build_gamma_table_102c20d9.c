@@ -475,7 +475,7 @@ E_102c24a5:
                 *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x48u);
 
-                t101 = free_CIpow_fragment_10312ce9(cow_dlo(d100), cow_dhi(d100), cow_dlo(d99), cow_dhi(d99), ecx, edx, eax, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_edx));
+                t101 = free_CIpow_fragment_10312ce9(cow_dlo(d100), cow_dhi(d100), cow_dlo(d99), cow_dhi(d99), ecx, edx, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
                 t102 = (*out_ecx);
                 t103 = (*out_edx);
                 d104 = xi_fpop(pnx_st, pnx_top);
@@ -570,7 +570,7 @@ E_102c23a2:
                 *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x48u);
 
-                t71 = free_CIpow_fragment_10312ce9(cow_dlo(d70), cow_dhi(d70), cow_dlo(loc_34_d), cow_dhi(loc_34_d), ecx, edx, eax, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_edx));
+                t71 = free_CIpow_fragment_10312ce9(cow_dlo(d70), cow_dhi(d70), cow_dlo(loc_34_d), cow_dhi(loc_34_d), ecx, edx, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
                 t72 = (*out_ecx);
                 t73 = (*out_edx);
                 d74 = xi_fpop(pnx_st, pnx_top);
@@ -751,7 +751,7 @@ E_102c2575:
                 *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x48u);
 
-                t127 = free_CIpow_fragment_10312ce9(cow_dlo(d126), cow_dhi(d126), cow_dlo(d125), cow_dhi(d125), ecx, edx, eax, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_edx));
+                t127 = free_CIpow_fragment_10312ce9(cow_dlo(d126), cow_dhi(d126), cow_dlo(d125), cow_dhi(d125), ecx, edx, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
                 t128 = (*out_ecx);
                 t129 = (*out_edx);
                 d130 = xi_fpop(pnx_st, pnx_top);
@@ -866,7 +866,7 @@ E_102c2659:
                     *out_edx = edx;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x48u);
 
-                    t152 = free_CIpow_fragment_10312ce9(cow_dlo(d151), cow_dhi(d151), cow_dlo(d150), cow_dhi(d150), ecx, edx, eax, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_edx));
+                    t152 = free_CIpow_fragment_10312ce9(cow_dlo(d151), cow_dhi(d151), cow_dlo(d150), cow_dhi(d150), ecx, edx, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
                     t153 = (*out_ecx);
                     t154 = (*out_edx);
                     d155 = xi_fpop(pnx_st, pnx_top);
@@ -956,7 +956,7 @@ E_102c214f:
             *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x48u);
 
-            t9 = free_CIpow_fragment_10312ce9(cow_dlo(d8), cow_dhi(d8), cow_dlo(d7), cow_dhi(d7), ecx, edx, eax, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_edx));
+            t9 = free_CIpow_fragment_10312ce9(cow_dlo(d8), cow_dhi(d8), cow_dlo(d7), cow_dhi(d7), ecx, edx, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
             t10 = (*out_ecx);
             t11 = (*out_edx);
             d12 = xi_fpop(pnx_st, pnx_top);
@@ -1026,7 +1026,7 @@ E_102c21c1:
                 *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x48u);
 
-                t27 = free_CIpow_fragment_10312ce9(cow_dlo(d26), cow_dhi(d26), cow_dlo(d25), cow_dhi(d25), ecx, edx, eax, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_edx));
+                t27 = free_CIpow_fragment_10312ce9(cow_dlo(d26), cow_dhi(d26), cow_dlo(d25), cow_dhi(d25), ecx, edx, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
                 t28 = (*out_ecx);
                 t29 = (*out_edx);
                 d30 = xi_fpop(pnx_st, pnx_top);
@@ -1099,7 +1099,7 @@ E_102c2241:
                 *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x48u);
 
-                t43 = free_CIpow_fragment_10312ce9(cow_dlo(d42), cow_dhi(d42), cow_dlo(loc_34_d), cow_dhi(loc_34_d), ecx, edx, eax, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_edx));
+                t43 = free_CIpow_fragment_10312ce9(cow_dlo(d42), cow_dhi(d42), cow_dlo(loc_34_d), cow_dhi(loc_34_d), ecx, edx, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
                 t44 = (*out_ecx);
                 t45 = (*out_edx);
                 d46 = xi_fpop(pnx_st, pnx_top);

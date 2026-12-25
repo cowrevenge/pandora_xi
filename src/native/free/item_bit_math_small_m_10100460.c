@@ -3,7 +3,7 @@
 #include "item_bit_math_small_m_10100460.h"
 #include "item_bit_math_routine_a_101003e0.h"
 
-uint32_t item_bit_math_small_m(uint32_t arg2, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_edx)
+uint32_t item_bit_math_small_m(uint32_t arg2, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 uint32_t arg0 = arg_0x4;
@@ -14,9 +14,9 @@ uint32_t arg0 = arg_0x4;
     arg_0x8 = (uint32_t)(0x1Du);
     arg_0xc = (uint32_t)(arg2);
 
-    (item_bit_math_routine_a(arg0, 0x1Du, arg2), 0u);
+    *out_eax = (item_bit_math_routine_a(arg0, 0x1Du, arg2), 0u);
 
     *out_edx = (*out_edx);
-    return in_eax;
+    return (*out_eax);
     return 0u;
 }

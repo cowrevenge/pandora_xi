@@ -23,7 +23,7 @@ const unsigned char *buf = pnx_sp0 - (84);
        102ef29b: call 0x102ef17e              -> thiscall-style, caller pops
     */
     *out_ecx = (uint32_t)(uintptr_t)(buf);
-    (D3DX_png_format_buffer((uint32_t)(uintptr_t)(buf), arg0, arg1), 0u);
+    *out_eax = (D3DX_png_format_buffer((uint32_t)(uintptr_t)(buf), arg0, arg1), 0u);
 
     /*
        102ef2a0: lea eax, [ebp - 0x50]        -> buf
@@ -32,7 +32,7 @@ const unsigned char *buf = pnx_sp0 - (84);
        102ef2a7: call 0x102ef252              -> cdecl, caller pops
     */
     *out_eax = (uint32_t)(uintptr_t)(buf);
-    (D3DX_png_warning(0u, arg0, (uint32_t)(uintptr_t)(buf), (*out_eax), in_edx, (pnx_esp - 0xcu), &pnx_callee_edx), 0u);
+    *out_eax = (D3DX_png_warning(0u, arg0, (uint32_t)(uintptr_t)(buf), (*out_eax), in_edx, (pnx_esp - 0xcu), &pnx_callee_edx), 0u);
 
     /*
        102ef2af: leave

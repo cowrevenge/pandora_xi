@@ -2,6 +2,10 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FFMsg_MsgOperation_scanMessageFile_100f5f70.h"
 #include "FFMsg_MsgOperation_getDirEntry_100f42d0.h"
+#include "sqPlayOnlineGetBlackInfo_1030ff89.h"
+#include "sqPlayOnlineGetFriendInfo_1030ff73.h"
+#include "sqPlayOnlineGetHandleNameInfo_1030ffb5.h"
+#include "sqPlayOnlineGetMessageHeaderByFileName_1031046f.h"
 
 uint32_t FFMsg_MsgOperation_scanMessageFile(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_sf, uint32_t machine_ebp, uint32_t machine_edi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -126,7 +130,7 @@ E_100f5f9f:
     xi_st32(pnx_sp0 + (-524), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-464))));
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-464));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x204u);
-    t4 = pnx_gcall_at(pnx_esp, 0x1031046fu, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-464))), (uint32_t)(uintptr_t)(t3));
+    t4 = (sqPlayOnlineGetMessageHeaderByFileName(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     if (t4 != 0u) goto L_100f61cc;
 E_100f5fb9:
     t5 = xi_ld32(pnx_sp0 + (-402));
@@ -174,7 +178,7 @@ E_100f6023:
     *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-448));
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-392));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x204u);
-    t9 = pnx_gcall_at(pnx_esp, 0x1030ffb5u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t8), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-392))));
+    t9 = (sqPlayOnlineGetHandleNameInfo(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     t10 = (*out_ecx);
     t11 = (*out_edx);
     if ((int32_t)t9 < 0)
@@ -218,7 +222,7 @@ E_100f6081:
     *out_ecx = ecx;
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-352));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x204u);
-    t14 = pnx_gcall_at(pnx_esp, 0x1030ff89u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ebp), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-352))));
+    t14 = (sqPlayOnlineGetBlackInfo(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     t15 = (*out_ecx);
     t16 = (*out_edx);
     if (t14 != 0u)
@@ -306,7 +310,7 @@ E_100f610b:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x204u);
-    t20 = pnx_gcall_at(pnx_esp, 0x1030ff73u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ebp), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-176))));
+    t20 = (sqPlayOnlineGetFriendInfo(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     t21 = (*out_ecx);
     t22 = (*out_edx);
     if (t20 != 0u)

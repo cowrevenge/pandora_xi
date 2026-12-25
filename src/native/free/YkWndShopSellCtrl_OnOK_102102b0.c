@@ -33,7 +33,7 @@ uint32_t eax;
                 *out_ecx = arg1;
                 *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-                t2 = gcShopSellReq(t1, eax, (pnx_esp - 0xcu), &pnx_callee_eax);
+                t2 = gcShopSellReq(t1, eax, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx));
                 t3 = (*out_ecx);
                 t4 = (*out_edx);
                 if ((uint8_t)t2 != 0u)

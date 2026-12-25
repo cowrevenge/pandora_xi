@@ -35,6 +35,6 @@ const uint32_t obj = (XI_GLOBAL(uint32_t, 0x10578428u));
      * path uses ret 4, and the tail callee is treated as popping its own
      * stack argument.
      */
-    return MeritConfirmMenuSubA_OnKey_step_reset_thunk_b_shared_step(XI_CAST(unsigned char *, arg), 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), arg);
+    return MeritConfirmMenuSubA_OnKey_step_reset_thunk_b_shared_step(XI_CAST(unsigned char *, (*out_ecx)), arg, 0u, 0u, 0u, (pnx_esp - 0x8u), arg);
     return 0u;
 }

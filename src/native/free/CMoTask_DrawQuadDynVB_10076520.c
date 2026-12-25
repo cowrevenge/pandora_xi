@@ -7,7 +7,7 @@
 #include "DynVB_Unlock_100441a0.h"
 #include "TexRef_SetTexture_10075960.h"
 
-void CMoTask_DrawQuadDynVB(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_ecx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void CMoTask_DrawQuadDynVB(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -64,7 +64,7 @@ double d10;
     uint32_t t46;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (DynVB_Reserve(XI_CAST(unsigned char *, 4u), 4u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
+    t1 = (DynVB_Reserve(XI_CAST(unsigned char *, (*out_ecx)), 4u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
     t2 = (*out_edx);
     *out_edx = t2;
     t3 = DynVB_Lock(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bba8u))), eax, in_ebx, in_edi, in_esi, in_ebx, in_edi, in_esi, (pnx_esp - 0x4u), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
@@ -106,7 +106,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     xi_stf32(XI_PTR(unsigned char *, t3) + (108), (float)((float)d12));
     xi_stf32(XI_PTR(unsigned char *, t3) + (80), (float)((float)d12));
     *out_edx = t4;
-    t13 = (DynVB_Unlock(XI_CAST(unsigned char *, in_ecx)), 0u);
+    t13 = (DynVB_Unlock(XI_CAST(unsigned char *, (*out_ecx))), 0u);
     t14 = (*out_edx);
     if ((uint8_t)arg3 == 0u)
     {

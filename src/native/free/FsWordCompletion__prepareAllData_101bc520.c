@@ -7,7 +7,7 @@
 #include "TextInputFiles_GetUsed_101bc9b0.h"
 #include "operator_delete_10311bf0.h"
 
-uint32_t FsWordCompletion__prepareAllData(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t FsWordCompletion__prepareAllData(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -181,7 +181,7 @@ E_101bc591:
             t8 = xi_ld32(self + (12));
             xi_st32(pnx_sp0 + (-552), (uint32_t)(t8));
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x224u);
-            operator_delete(t8, (*out_eax));
+            operator_delete(t8, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
             t9 = (*out_ecx);
             t10 = (*out_edx);
             ecx = t9;
@@ -191,7 +191,7 @@ E_101bc59d:
             xi_st32(pnx_sp0 + (-560), (uint32_t)(ebp * 4u));
             xi_st32(pnx_sp0 + (-564), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xcu));
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x224u);
-            (TextInputFiles_AllocZeroed((uint32_t)(uintptr_t)(self + 0xcu), XI_CAST(unsigned char *, ebp * 4u), 0x1037c9e8u, xi_ld32(pnx_sp0 + (-552)), 0u, eax, edi, edx, esi, edi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            (TextInputFiles_AllocZeroed(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(uintptr_t)(self + 0xcu), ebp * 4u, in_df, eax, edi, edx, esi, edi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
 E_101bc5b0:
             loc_218 = xi_ld32(pnx_sp0 + (-536));
             loc_21c = xi_ld32(pnx_sp0 + (-540));
@@ -206,7 +206,7 @@ E_101bc571:
         xi_st32(pnx_sp0 + (-556), (uint32_t)(ebp * 4u));
         xi_st32(pnx_sp0 + (-560), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xcu));
         pnx_esp = pnx_sp0_src - 0x220u;
-        (TextInputFiles_AllocZeroed((uint32_t)(uintptr_t)(self + 0xcu), XI_CAST(unsigned char *, ebp * 4u), 0x1037c9e8u, loc_224, 0u, eax, edi, edx, esi, edi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        (TextInputFiles_AllocZeroed(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(uintptr_t)(self + 0xcu), ebp * 4u, in_df, eax, edi, edx, esi, edi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
 E_101bc587:
         loc_218 = xi_ld32(pnx_sp0 + (-536));
         loc_21c = xi_ld32(pnx_sp0 + (-540));

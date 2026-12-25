@@ -8,7 +8,7 @@
 #include "YmMenuShape_Draw_1011fb60.h"
 #include "mojishadow_10129f00.h"
 
-void menu_roomlist_fn_101f6a60(uint32_t pnx_entry, struct menu_roomlist *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void menu_roomlist_fn_101f6a60(uint32_t pnx_entry, struct menu_roomlist *self, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -143,7 +143,7 @@ E_101f6b24:
 E_101f6b57:
             t11 = (self->field_0x38);
             pnx_esp = pnx_sp0_src - 0x18u;
-            (YkWndListItem_DrawColor_wrapper(ebp + t11, (uint32_t)(uintptr_t)(self), edi, ecx + edx, ebx, eax, ebp, ebx, edi, 0u, 0u, in_of, 0u, in_sf, in_zf, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            (YkWndListItem_DrawColor_wrapper(ebp + t11, (uint32_t)(uintptr_t)(self), edi, ecx + edx, ebx, eax, in_df, ebp, ebx, edi, 0u, 0u, in_of, 0u, in_sf, in_zf, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t12 = (*out_ecx);
             ecx = t12;
         }
@@ -155,7 +155,7 @@ E_101f6b57:
 E_101f6b3f:
             t9 = (self->field_0x38);
             pnx_esp = pnx_sp0_src - 0x18u;
-            (YkWndListItem_DrawColor(0u, XI_CAST(unsigned char *, ebp + t9), (uint32_t)(uintptr_t)(self), edi, ecx + edx, ebx, eax, 0x80803040u, ebx, edi, edx, in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, ebp, ebx, edi, in_esi, (pnx_esp - 0x1cu), ecx + edx, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            (YkWndListItem_DrawColor(0u, XI_CAST(unsigned char *, ebp + t9), (uint32_t)(uintptr_t)(self), edi, ecx + edx, ebx, eax, 0x80803040u, in_cf, in_df, ebp, ebx, edi, edx, in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, ebp, ebx, edi, in_esi, (pnx_esp - 0x1cu), ecx + edx, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
             t10 = (*out_ecx);
             ecx = t10;
         }
@@ -219,7 +219,7 @@ E_101f6b7b:
     t14 = loc_8 + ((ecx & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, edi * 2u + (self->field_0x30))));
     *out_edx = t13;
     pnx_esp = pnx_sp0_src - 0x18u;
-    (YkWndListItem_DrawColor_wrapper((uint32_t)(uintptr_t)(ebp + (self->field_0x38)), (uint32_t)(uintptr_t)(self), edi, t14, ebx, t13, ebp, ebx, edi, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (YkWndListItem_DrawColor_wrapper((uint32_t)(uintptr_t)(ebp + (self->field_0x38)), (uint32_t)(uintptr_t)(self), edi, t14, ebx, t13, 0u, ebp, ebx, edi, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t15 = (*out_edx);
     if ((int32_t)(edi + 1u) < (int16_t)(uintptr_t)(self->field_0x16))
     {

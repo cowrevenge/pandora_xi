@@ -11,6 +11,7 @@
 uint32_t script_value_sub(unsigned char *self, uint32_t arg1, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x18u;
 double d15;
@@ -306,7 +307,7 @@ L_10068a02: ;
 L_10068a1d: ;
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t42 = script_value_to_string(XI_CAST(unsigned char *, ecx), 0u, edx, in_esi, (pnx_esp - 0x4u));
+    t42 = script_value_to_string(XI_CAST(unsigned char *, ecx), 0u, edx, in_esi, (pnx_esp - 0x4u), &pnx_callee_ecx);
     eax = t42;
 L_10068a47: ;
     xi_st32(pnx_sp0 + (-8), (uint32_t)(eax));

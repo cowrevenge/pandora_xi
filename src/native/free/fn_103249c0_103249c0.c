@@ -1,10 +1,16 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_103249c0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "fn_103249c0_103249c0.h"
+#include "free_mtold12_10325f1b_10325f1b.h"
 #include "free_multtenpow12_1032657c_1032657c.h"
 
-uint32_t fn_103249c0(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t pnx_sp0_src, uint32_t arg_0x0, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t fn_103249c0(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t pnx_sp0_src, uint32_t arg_0x0, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0xcu;
 uint32_t eax;
@@ -154,7 +160,7 @@ E_10324a97:
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
 
-    pnx_gcall_at(pnx_esp, 0x10325f1bu, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(in_ebp - 0x5cu), (uint32_t)(uintptr_t)(t11), (uint32_t)(uintptr_t)(in_ebp - 0x40u));
+    (free_mtold12_10325f1b(0u, XI_CAST(unsigned char *, (*out_ecx)), in_ebp - 0x5cu, t11, in_ebp - 0x40u, ebx, edi, esi, ebx, edi, esi, (pnx_esp - 0x10u), in_ebp - 0x5cu, in_ebp - 0x40u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t12 = (*out_edx);
     edx = t12;
 E_10324aa7:

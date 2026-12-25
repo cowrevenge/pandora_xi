@@ -5,7 +5,7 @@
 #include "gcConfFlagGet_100e47c0.h"
 #include "get_font_by_index_101c8c30.h"
 
-void YkWndPartyLeader1_fn_102060b0(uint32_t param_1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+void YkWndPartyLeader1_fn_102060b0(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
@@ -22,12 +22,12 @@ void YkWndPartyLeader1_fn_102060b0(uint32_t param_1, uint32_t in_eax, uint32_t p
       if (cVar2 == '\0') {
         uVar1 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, piVar3) + (0))) + (3112));
         xi_st8(XI_PTR(unsigned char *, param_1) + (44), (uint8_t)(0));
-        (CTkMenuCtrlData_set_button_state(xi_ld32(XI_PTR(unsigned char *, param_1) + (8)), 0xb, uVar1, in_eax, (pnx_esp - 0xcu), &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        *out_eax = (CTkMenuCtrlData_set_button_state(xi_ld32(XI_PTR(unsigned char *, param_1) + (8)), 0xb, uVar1, (*out_eax), (pnx_esp - 0xcu), &pnx_callee_ecx, &pnx_callee_edx), 0u);
         return;
       }
       uVar1 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, piVar3) + (0))) + (3120));
       xi_st8(XI_PTR(unsigned char *, param_1) + (44), (uint8_t)(1));
-      (CTkMenuCtrlData_set_button_state(xi_ld32(XI_PTR(unsigned char *, param_1) + (8)), 0xb, uVar1, in_eax, (pnx_esp - 0xcu), &pnx_callee_ecx, &pnx_callee_edx), 0u);
+      *out_eax = (CTkMenuCtrlData_set_button_state(xi_ld32(XI_PTR(unsigned char *, param_1) + (8)), 0xb, uVar1, (*out_eax), (pnx_esp - 0xcu), &pnx_callee_ecx, &pnx_callee_edx), 0u);
       return;
 /* COW_LIFTED END */
 }

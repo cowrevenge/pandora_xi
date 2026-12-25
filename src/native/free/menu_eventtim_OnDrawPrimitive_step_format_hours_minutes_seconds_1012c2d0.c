@@ -5,7 +5,7 @@
 #include "draw_string_101c9780.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
-void menu_eventtim_OnDrawPrimitive_step_format_hours_minutes_seconds(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+void menu_eventtim_OnDrawPrimitive_step_format_hours_minutes_seconds(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -54,7 +54,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         edi = t5;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t8 = YkCommon_MeasureText(edi, XI_CAST(unsigned char *, in_edi), in_esi, 0u, edi, in_esi, 0u, edi, in_esi, (pnx_esp - 0x10u), edi, &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t8 = YkCommon_MeasureText(0u, XI_CAST(unsigned char *, (*out_ecx)), edi, in_ebx, edi, in_esi, in_ebx, edi, in_esi, (pnx_esp - 0x10u), edi, &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t9 = (*out_edx);
         t10 = (uint32_t)(int16_t)(xi_ld16(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (62)) - xi_ld16(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (58))) - t8 - (uint32_t)((int32_t)((uint32_t)(int16_t)(xi_ld16(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (62)) - xi_ld16(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (58))) - t8) >> 0x1fu);
         eax = arg1 + (uint32_t)((int32_t)t10 >> 1u);

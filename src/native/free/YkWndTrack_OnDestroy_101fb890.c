@@ -36,7 +36,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     xi_st8(self + (69), (uint8_t)(0x18u));
     xi_st16(self + (112), (uint16_t)(0xffffu));
     xi_st8(self + (100), (uint8_t)(1u));
-    t3 = (uint32_t)(uintptr_t)((YkWndTrack_YkWndTrack_free_lists((struct YkWndTrack *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, t2, (pnx_esp - 0x4u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t3 = (uint32_t)(uintptr_t)((YkWndTrack_YkWndTrack_free_lists((struct YkWndTrack *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t2, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
     t4 = (*out_edx);
     *out_edx = t4;
     (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10385040u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)), 0u);

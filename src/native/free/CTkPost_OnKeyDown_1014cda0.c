@@ -69,7 +69,7 @@ E_1014cdbb:
     *out_eax = eax;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t1 = SendReq_Post_Delivery_Control(0xfu, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax));
+    t1 = SendReq_Post_Delivery_Control(0xfu, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
     t2 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t2;

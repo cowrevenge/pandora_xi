@@ -152,7 +152,7 @@ E_101d3aff:
         *out_eax = eax;
         *out_ecx = ecx;
         pnx_esp = pnx_sp0_src - 0x14u;
-        t11 = Mem_AllocDefault(0xf4u, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
+        t11 = Mem_AllocDefault(0xf4u, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t12 = (*out_ecx);
         if (t11 == 0u)
         {

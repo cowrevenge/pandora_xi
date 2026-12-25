@@ -200,7 +200,7 @@ L_100f210b: ;
     {
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0x10u;
-        t13 = Allocator_Generic(0x1060u, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+        t13 = Allocator_Generic(0x1060u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t14 = (*out_edx);
         if (t13 == 0u)
         {

@@ -37,7 +37,7 @@ uint32_t eax;
         *out_ecx = (uint32_t)(uintptr_t)(self);
         *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x18u);
-        (SqVtx_in_file_sqVtx(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(4))), eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (SqVtx_in_file_sqVtx(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(4))), (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t1 = (*out_ecx);
         t2 = (*out_edx);
         xi_st32(XI_PTR(unsigned char *, esi) + (52), (uint32_t)(0u));

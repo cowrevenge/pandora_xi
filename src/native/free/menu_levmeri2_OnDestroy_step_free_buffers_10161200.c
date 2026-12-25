@@ -17,17 +17,17 @@ void menu_levmeri2_OnDestroy_step_free_buffers(unsigned char *self, uint32_t ent
     *out_eax = xi_ld32(XI_PTR(unsigned char *, in_esi) + (28));
     if ((*out_eax) != 0u)
     {
-        operator_delete((*out_eax), (*out_eax));
+        operator_delete((*out_eax), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx);
         xi_st32(XI_PTR(unsigned char *, in_esi) + (28), (uint32_t)(0u));
     }
 
-    (CTkMenuResource_free_buffers(XI_CAST(unsigned char *, in_esi), 0u, 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_edi, &pnx_callee_esi), 0u);
+    (CTkMenuResource_free_buffers(XI_CAST(unsigned char *, in_esi), 0u, 0u, 0u, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_edi, &pnx_callee_esi), 0u);
 
     *out_edi = xi_ld32(XI_PTR(unsigned char *, in_esi) + (24));
     if (in_edi != 0u)
     {
         (file_buffer_free(XI_CAST(unsigned char *, in_edi), 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, &pnx_callee_edx), 0u);
-        operator_delete(in_edi, (*out_eax));
+        operator_delete(in_edi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx);
         xi_st32(XI_PTR(unsigned char *, in_esi) + (24), (uint32_t)(0u));
     }
 

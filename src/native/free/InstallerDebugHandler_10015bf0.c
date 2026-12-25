@@ -4,11 +4,10 @@
 #include "InstallerDebugHandler_get_global_helper_10016480.h"
 #include "fn_10312031_10312031.h"
 
-uint32_t InstallerDebugHandler(unsigned char *self, uint32_t param_1, uint32_t in_ebp, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uint32_t InstallerDebugHandler(unsigned char *self, uint32_t param_1, uint32_t in_ebp, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -43,7 +42,7 @@ uint32_t ebp = in_ebp;
             case 2u:
             {
                 const uint32_t v = (InstallerDebugHandler_get_global_helper(&pnx_callee_eax), 0u);
-                fn_10312031(0u, XI_PTRP(unsigned char *, buf), 0x1035065cu, v, ebp, edx, esi, esi, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
+                fn_10312031((*out_ecx), XI_PTRP(unsigned char *, buf), 0x1035065cu, v, ebp, edx, esi, esi, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx, &pnx_callee_esi);
                 break;
             }
 

@@ -65,7 +65,7 @@ E_1026ee94:
     t1 = eax * 0xc0u + (XI_GLOBAL(uint32_t, 0x1099aedcu));
     *out_ecx = t1;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    (SqChannelDefaults_InitDefaults(XI_CAST(uint32_t *, t1)), 0u);
+    *out_eax = (SqChannelDefaults_InitDefaults(XI_CAST(uint32_t *, t1)), 0u);
     t2 = (*out_ecx);
     ecx = t2;
     esi = eax * 0xc0u;

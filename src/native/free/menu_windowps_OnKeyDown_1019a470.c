@@ -219,7 +219,7 @@ E_1019a4b3:
         t63 = xi_ld32(self + (60));
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
 
-    t64 = (uint32_t)(uintptr_t)((menu_windowps_fn_1019a810((uint32_t)(uintptr_t)(self), t62, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t64 = (uint32_t)(uintptr_t)((menu_windowps_fn_1019a810((uint32_t)(uintptr_t)(self), t62, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
         t65 = (*out_ecx);
         t66 = (*out_edx);
         eax = t64;
@@ -563,7 +563,7 @@ E_1019a64a:
 E_1019a655:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
 
-    t18 = (CTkMenuCtrlData_CTkMenuCtrlData_SetCursolNoSelect(0u, XI_CAST(struct CTkMenuCtrlData *, ecx), arg2, in_af, in_cf, in_df, (uint32_t)(int16_t)arg1 - 1u, in_ebp, ebx, edi, arg2, in_esi, in_of, in_pf, in_sf, in_zf, edi, in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t18 = (CTkMenuCtrlData_CTkMenuCtrlData_SetCursolNoSelect(0u, XI_CAST(struct CTkMenuCtrlData *, ecx), arg2, in_af, in_cf, in_df, (uint32_t)(int16_t)arg1 - 1u, in_ebp, ebx, edi, arg2, in_esi, in_of, in_pf, in_sf, in_zf, edi, in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t19 = (*out_edx);
     eax = t18;
     edx = t19;

@@ -158,7 +158,7 @@ E_1021eba3:
 E_1021ebac:
                 *out_eax = eax;
                 pnx_esp = pnx_sp0_src - 0x1cu;
-                t4 = Mem_AllocDefault(0x7cu, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
+                t4 = Mem_AllocDefault(0x7cu, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
                 if (t4 == 0u) goto L_1021ebe5;
                 eax = t4;
 E_1021ebba:

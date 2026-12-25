@@ -44,7 +44,7 @@ uint32_t eax;
     *out_eax = t1;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x28u);
-    t2 = FDtObject_writeLine_DtObjectCFR13FDtFileWrit_10112810(arg1, 1u, 0x1036bf24u, 0x1036bf3cu, t1, 0u, 0u, edx, esi, (pnx_esp - 0x18u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t2 = FDtObject_writeLine_DtObjectCFR13FDtFileWrit_10112810(arg1, 1u, 0x1036bf24u, 0x1036bf3cu, t1, 0u, 0u, edx, esi, (pnx_esp - 0x18u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
     t3 = (*out_edx);
     xi_st32(pnx_sp0 + (-20), (uint32_t)(arg1));
     *out_edx = t3;

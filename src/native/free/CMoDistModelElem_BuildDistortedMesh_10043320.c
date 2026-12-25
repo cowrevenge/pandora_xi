@@ -187,7 +187,7 @@ E_10043385:
         t5 = xi_ld16(XI_PTR(unsigned char *, loc_1c) + (54));
         t6 = (XI_GLOBAL(uint32_t, 0x1047bbb0u));
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2cu);
-        t7 = (DynVB_Reserve(XI_CAST(unsigned char *, t4), t4, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
+        t7 = (DynVB_Reserve(XI_CAST(unsigned char *, (*out_ecx)), t4, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
         t8 = (*out_ecx);
         t9 = (*out_edx);
         eax = t7;
@@ -197,7 +197,7 @@ E_10043385:
         loc_14 = t4;
 E_100433a2:
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2cu);
-        t10 = Mem_AllocObject(XI_CAST(unsigned char *, ecx), esi * 0x24u, 4u, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx));
+        t10 = Mem_AllocObject(XI_CAST(unsigned char *, ecx), esi * 0x24u, 4u, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t11 = (*out_edx);
         eax = t10;
         edx = t11;
@@ -337,7 +337,7 @@ E_100434d4:
         *out_edx = edx;
         t33 = (XI_GLOBAL(uint32_t, 0x1047bbb0u));
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2cu);
-        t34 = pnx_gcall_at(pnx_esp, 0x100441a0u, 0x0u, 0u, 0u, 0u, 0u);
+        t34 = (DynVB_Unlock(XI_CAST(unsigned char *, (*out_ecx))), 0u);
         t35 = (*out_ecx);
         t36 = (*out_edx);
         eax = t34;
@@ -345,7 +345,7 @@ E_100434d4:
         edx = t36;
 E_100434df:
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2cu);
-        (YmFreeMem_prefixed(XI_CAST(unsigned char *, ebp), edx, (pnx_esp - 0x8u), ebp), 0u);
+        (YmFreeMem_prefixed(XI_CAST(unsigned char *, (*out_ecx)), ebp, (pnx_esp - 0x8u), ebp), 0u);
 E_100434e5:
         if (loc_c != 0u)
         {
@@ -392,7 +392,7 @@ E_1004355e:
 L_10043521: ;
 E_10043521:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2cu);
-    (YmFreeMem_prefixed(XI_CAST(unsigned char *, ebp), edx, (pnx_esp - 0x8u), ebp), 0u);
+    (YmFreeMem_prefixed(XI_CAST(unsigned char *, (*out_ecx)), ebp, (pnx_esp - 0x8u), ebp), 0u);
 E_10043527:
     goto L_1004352a;
 }

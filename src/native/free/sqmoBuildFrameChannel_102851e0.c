@@ -281,7 +281,7 @@ E_102852e1:
     xi_st8(XI_PTR(unsigned char *, ebx + t35), (uint8_t)(0u));
     *out_ecx = ecx;
     pnx_esp = pnx_sp0_src - 0x10u;
-    (SqmoFrameChannel_Apply(esi, ebx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (SqmoFrameChannel_Apply(esi, ebx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t36 = (*out_ecx);
     ecx = t36;
 E_102852ef:

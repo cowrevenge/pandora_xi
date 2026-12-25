@@ -43,7 +43,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             t5 = (edx & 0xffff0000u) | (XI_GLOBAL(uint16_t, 0x1057825eu));
             *out_edx = t5;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-            t6 = menu_mp_OnDrawCalc_step_zone_is_monstrosity_lobby_step_send_0x102_extended_job(ecx, t5, in_df, eax, edi, 0u, (pnx_esp - 0x18u));
+            t6 = menu_mp_OnDrawCalc_step_zone_is_monstrosity_lobby_step_send_0x102_extended_job(ecx, t5, in_df, eax, edi, 0u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_ecx));
             t7 = (*out_edx);
             if ((XI_GLOBAL(uint8_t, 0x1057825cu)) & 1u)
             {

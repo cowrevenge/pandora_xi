@@ -8,6 +8,7 @@
 #include "FDtSendReportX_reset_member_helper_1010f5f0.h"
 #include "FDtSendReportX_step_reset_member_for_FDtHistPathIter_dtor_101139c0.h"
 #include "FDtXi_fn_10114b40_10114b40.h"
+#include "gcZoneSendQueSearch_100fc3c0.h"
 
 void FDtSendReportX(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -189,7 +190,7 @@ E_10113410:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x224u);
-    t1 = pnx_gcall_at(pnx_esp, 0x100fc3c0u, 0x0u, 0u, 0u, 0u, 3u, 0xd3u, 1u, 1u);
+    t1 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 0xd3u, 1u, 1u, (*out_ecx), edi, edx, edx, 0xd3u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     eax = t1;
@@ -318,7 +319,7 @@ E_10113547:
                 *out_eax = eax;
                 *out_edx = edx;
                 pnx_esp = pnx_sp0_src - 0x230u;
-                t19 = pnx_gcall_at(pnx_esp, 0x100fc3c0u, 0x0u, 0u, 0u, 0u, 3u, 0xd3u, 2u, 2u);
+                t19 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 0xd3u, 2u, 2u, (*out_ecx), edi, edx, edx, 0xd3u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
                 t20 = (*out_edx);
                 eax = t19;
                 edx = t20;
@@ -494,7 +495,7 @@ E_101136c6:
                 *out_eax = (uint16_t)t39;
                 *out_edx = edx;
                 pnx_esp = pnx_sp0_src - 0x230u;
-                t40 = pnx_gcall_at(pnx_esp, 0x100fc3c0u, 0x0u, 0u, 0u, 0u, 3u, 0xd3u, (uint32_t)(uintptr_t)((uint16_t)t39), (uint32_t)(uintptr_t)((uint16_t)t39));
+                t40 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 0xd3u, (uint16_t)t39, (uint16_t)t39, (*out_ecx), edi, edx, edx, 0xd3u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
                 t41 = (*out_edx);
                 eax = t40;
                 edx = t41;
@@ -663,7 +664,7 @@ E_10113819:
         xi_st32(pnx_sp0 + (-572), (uint32_t)(0xd3u));
         *out_eax = t55;
         pnx_esp = pnx_sp0_src - 0x230u;
-        t56 = pnx_gcall_at(pnx_esp, 0x100fc3c0u, 0x0u, 0u, 0u, 0u, 3u, 0xd3u, (uint32_t)(uintptr_t)(t55), (uint32_t)(uintptr_t)(t55));
+        t56 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 0xd3u, t55, t55, (*out_ecx), edi, edx, edx, 0xd3u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         eax = t56;
 E_1011382e:
         if (eax == 0u)

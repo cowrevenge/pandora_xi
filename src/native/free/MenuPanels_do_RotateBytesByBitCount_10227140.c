@@ -34,7 +34,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t5 = xi_ld32(self + (0));
     xi_st32(self + (4), (uint32_t)(t4));
     pnx_esp = pnx_sp0_src - 0x8u;
-    t6 = Mem_AllocDefault(0x7cu, (*out_edx), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
+    t6 = Mem_AllocDefault(0x7cu, (*out_edx), (pnx_esp - 0x8u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
     if (t6 == 0u) goto L_10227186;
     eax = t6;
     edi = t5;

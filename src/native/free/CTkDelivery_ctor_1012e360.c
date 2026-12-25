@@ -4,8 +4,9 @@
 #include "Allocator_Generic_10311bfb.h"
 #include "NetCellFont_ClearWords_10126320.h"
 
-uint32_t CTkDelivery_ctor(unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uint32_t CTkDelivery_ctor(unsigned char *self, uint32_t in_df, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -15,7 +16,7 @@ uint32_t eax;
     uint32_t t2;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (NetCellFont_ClearWords((uint32_t *)(uintptr_t)(uintptr_t)(self + 4u)), 0u);
+    *out_eax = (uint32_t)(uintptr_t)((NetCellFont_ClearWords((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u)), 0u));
     t1 = (*out_edx);
     xi_st16(self + (14), (uint16_t)(0xffffu));
     xi_st32(self + (8), (uint32_t)(0u));
@@ -40,7 +41,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     xi_st32(self + (492), (uint32_t)(0u));
     if ((XI_GLOBAL(uint32_t, 0x1057819cu)) != 0u) goto L_1012e40b;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t2 = Allocator_Generic(4u, in_eax, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+    t2 = Allocator_Generic(4u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
     if (t2 == 0u) goto L_1012e405;
     eax = t2;
     xi_st32(XI_PTR(unsigned char *, eax) + (0), (uint32_t)(0x10333580u));

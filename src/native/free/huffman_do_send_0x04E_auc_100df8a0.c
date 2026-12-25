@@ -16,7 +16,7 @@ uint32_t eax;
     uint32_t t3;
     uint32_t t4;
     *out_edx = in_edx;
-    t1 = send_0x04E_auc(1u, 0u);
+    t1 = send_0x04E_auc(1u, 0u, &pnx_callee_ecx);
     t2 = (*out_edx);
     if (t1 == 0u)
     {

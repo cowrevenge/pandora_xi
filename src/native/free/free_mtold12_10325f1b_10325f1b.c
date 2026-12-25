@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10325f1b.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_mtold12_10325f1b_10325f1b.h"
+#include "free_add_12_10325e62_10325e62.h"
 #include "free_shl_12_10325ec0_10325ec0.h"
 
 void free_mtold12_10325f1b(uint32_t pnx_entry, unsigned char *self, uint32_t arg2, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -126,7 +127,7 @@ E_10325f56:
         *out_ecx = ecx;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x18u;
-        t7 = pnx_gcall_at(pnx_esp, 0x10325e62u, 0x0u, 0u, 0u, 0u, 6u, (uint32_t)(uintptr_t)(ebx), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-20))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-40))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-36))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-32))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-28))));
+        t7 = free_add_12_10325e62(XI_CAST(unsigned char *, (*out_ecx)), ebx, (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), edi, edx, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t8 = (*out_ecx);
         t9 = (*out_edx);
         eax = t7;
@@ -155,7 +156,7 @@ E_10325f66:
         *out_ecx = ecx;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x24u;
-        t15 = pnx_gcall_at(pnx_esp, 0x10325e62u, 0x0u, 0u, 0u, 0u, 6u, (uint32_t)(uintptr_t)(ebx), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-20))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-52))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-48))), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-20))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-40))));
+        t15 = free_add_12_10325e62(XI_CAST(unsigned char *, (*out_ecx)), ebx, (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), edi, edx, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t16 = (*out_ecx);
         t17 = (*out_edx);
         eax = t15;

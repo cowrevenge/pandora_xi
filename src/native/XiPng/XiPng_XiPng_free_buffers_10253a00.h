@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void XiPng_XiPng_free_buffers(struct XiPng *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx);
+void XiPng_XiPng_free_buffers(struct XiPng *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx);

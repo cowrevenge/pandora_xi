@@ -5,8 +5,10 @@
 #include "TextInputFiles_ShortcutCtor_101ade00.h"
 #include "TextInputFiles_ShortcutSet_101adec0.h"
 
-void FsShortcutManager_Constructor(uint32_t param_1, uint32_t *out_eax, uint32_t *out_edx)
+void FsShortcutManager_Constructor(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
+*out_esi = (*out_ecx);
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
@@ -18,28 +20,28 @@ void FsShortcutManager_Constructor(uint32_t param_1, uint32_t *out_eax, uint32_t
     iVar4 = 0x20;
       this_00 = (uint32_t)((int)param_1 + 4);
       do {
-        (TextInputFiles_ShortcutCtor(this_00), 0u);
+        *out_eax = (TextInputFiles_ShortcutCtor(this_00), 0u);
         this_00 = (uint32_t)((int)this_00 + 0x108);
         iVar4 = iVar4 + -1;
       } while (iVar4 != 0);
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x10337920u));
-      (FsTextInput_SetName((uint32_t)((int)param_1 + 4), 54u, 270198784u, 272448644u, 4u), 0u);
-      (FsTextInput_SetName((uint32_t)((int)param_1 + 0x10c), 55u, 270199008u, 272448644u, 2u), 0u);
-      (FsTextInput_SetName((uint32_t)((int)param_1 + 0xd6c), 63u, 270198816u, 272448644u, 4u), 0u);
-      (FsTextInput_SetName((uint32_t)((int)param_1 + 0x214), 56u, 270198128u, 272084268u, 2u), 0u);
-      (FsTextInput_SetName((uint32_t)((int)param_1 + 0x424), 58u, 270198128u, 272084388u, 2u), 0u);
-      (FsTextInput_SetName((uint32_t)((int)param_1 + 0x52c), 59u, 270198704u, 272084544u, 1u), 0u);
-      (FsTextInput_SetName((uint32_t)((int)param_1 + 0x634), 60u, 270198128u, 272084260u, 2u), 0u);
-      (FsTextInput_SetName((uint32_t)((int)param_1 + 0x73c), 130u, 270198704u, 272037344u, 3u), 0u);
-      (FsTextInput_SetName((uint32_t)((int)param_1 + 0x844), 61u, 270198736u, 272032676u, 1u), 0u);
-      (FsTextInput_SetName((uint32_t)((int)param_1 + 0x94c), 127u, 270199216u, 272448644u, 4u), 0u);
-      (FsTextInput_SetName((uint32_t)((int)param_1 + 0xa54), 128u, 270199248u, 272448644u, 4u), 0u);
-      (FsTextInput_SetName((uint32_t)((int)param_1 + 0x1084), 159u, 270199296u, 272448644u, 4u), 0u);
-      (FsTextInput_SetName((uint32_t)((int)param_1 + 0xb5c), 129u, 270198704u, 272084532u, 1u), 0u);
-      (FsTextInput_SetName((uint32_t)((int)param_1 + 0x31c), 57u, 270198848u, 272448644u, 4u), 0u);
-      (FsTextInput_SetName((uint32_t)((int)param_1 + 0xc64), 62u, 270198128u, 272084356u, 2u), 0u);
-      (FsTextInput_SetName((uint32_t)((int)param_1 + 0x1dec), 173u, 270198128u, 272084320u, 2u), 0u);
-      (FsTextInput_SetName((uint32_t)((int)param_1 + 0x1ef4), 174u, 270198128u, 272084336u, 2u), 0u);
+      *out_eax = (FsTextInput_SetName((uint32_t)((int)param_1 + 4), 54u, 270198784u, 272448644u, 4u), 0u);
+      *out_eax = (FsTextInput_SetName((uint32_t)((int)param_1 + 0x10c), 55u, 270199008u, 272448644u, 2u), 0u);
+      *out_eax = (FsTextInput_SetName((uint32_t)((int)param_1 + 0xd6c), 63u, 270198816u, 272448644u, 4u), 0u);
+      *out_eax = (FsTextInput_SetName((uint32_t)((int)param_1 + 0x214), 56u, 270198128u, 272084268u, 2u), 0u);
+      *out_eax = (FsTextInput_SetName((uint32_t)((int)param_1 + 0x424), 58u, 270198128u, 272084388u, 2u), 0u);
+      *out_eax = (FsTextInput_SetName((uint32_t)((int)param_1 + 0x52c), 59u, 270198704u, 272084544u, 1u), 0u);
+      *out_eax = (FsTextInput_SetName((uint32_t)((int)param_1 + 0x634), 60u, 270198128u, 272084260u, 2u), 0u);
+      *out_eax = (FsTextInput_SetName((uint32_t)((int)param_1 + 0x73c), 130u, 270198704u, 272037344u, 3u), 0u);
+      *out_eax = (FsTextInput_SetName((uint32_t)((int)param_1 + 0x844), 61u, 270198736u, 272032676u, 1u), 0u);
+      *out_eax = (FsTextInput_SetName((uint32_t)((int)param_1 + 0x94c), 127u, 270199216u, 272448644u, 4u), 0u);
+      *out_eax = (FsTextInput_SetName((uint32_t)((int)param_1 + 0xa54), 128u, 270199248u, 272448644u, 4u), 0u);
+      *out_eax = (FsTextInput_SetName((uint32_t)((int)param_1 + 0x1084), 159u, 270199296u, 272448644u, 4u), 0u);
+      *out_eax = (FsTextInput_SetName((uint32_t)((int)param_1 + 0xb5c), 129u, 270198704u, 272084532u, 1u), 0u);
+      *out_eax = (FsTextInput_SetName((uint32_t)((int)param_1 + 0x31c), 57u, 270198848u, 272448644u, 4u), 0u);
+      *out_eax = (FsTextInput_SetName((uint32_t)((int)param_1 + 0xc64), 62u, 270198128u, 272084356u, 2u), 0u);
+      *out_eax = (FsTextInput_SetName((uint32_t)((int)param_1 + 0x1dec), 173u, 270198128u, 272084320u, 2u), 0u);
+      *out_eax = (FsTextInput_SetName((uint32_t)((int)param_1 + 0x1ef4), 174u, 270198128u, 272084336u, 2u), 0u);
       iVar4 = (int32_t)xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10456a28u))) + (8));
       uVar1 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10456a28u))) + (24)) >> 7 & 1;
       if (((uVar1 != 0) && ((iVar4 == 2 || (iVar4 == 3)))) || (pcVar3 = 0x1037ad3cu, iVar4 != 0)
@@ -50,8 +52,8 @@ void FsShortcutManager_Constructor(uint32_t param_1, uint32_t *out_eax, uint32_t
          ) {
         pcVar2 = 0x1037ad3cu;
       }
-      (TextInputFiles_ShortcutSet((uint32_t)((int)param_1 + 0x1ffc), 0xb4, 0x101ae570u, pcVar2, pcVar3, 2), 0u);
-      (FsTextInput_SetName((uint32_t)((int)param_1 + 0xf7c), 65u, 270199328u, 272448644u, 4u), 0u);
+      *out_eax = (TextInputFiles_ShortcutSet((uint32_t)((int)param_1 + 0x1ffc), 0xb4, 0x101ae570u, pcVar2, pcVar3, 2), 0u);
+      *out_eax = (FsTextInput_SetName((uint32_t)((int)param_1 + 0xf7c), 65u, 270199328u, 272448644u, 4u), 0u);
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */
 }

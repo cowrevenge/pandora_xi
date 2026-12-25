@@ -21,7 +21,7 @@ uint32_t sqshQuadMeshCalcVertexIndices_logic_small_t(uint32_t param1, uint32_t p
 
     /* Match the stack pointer just before the original's argument pushes. */
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (sqshQuadMeshCalcVertexIndices_logic_small_b(param1, XI_CAST(uint32_t *, param2)), 0u);
+    *out_eax = (sqshQuadMeshCalcVertexIndices_logic_small_b(param1, XI_CAST(uint32_t *, param2)), 0u);
 
     /* Original:
        push esi
@@ -34,7 +34,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
        stack, so the second callee sees them below its own argument.  Preserve
        that by starting the second call from the original pre-push stack pointer. */
     pnx_esp = pnx_sp0_src - 0x4u;
-    (sqshQuadMeshCalcVertexIndices_logic_small_m(param2), 0u);
+    *out_eax = (sqshQuadMeshCalcVertexIndices_logic_small_m(param2), 0u);
 
     /* The original restores esi from the saved value pushed at entry. */
     *out_esi = entry_esi;

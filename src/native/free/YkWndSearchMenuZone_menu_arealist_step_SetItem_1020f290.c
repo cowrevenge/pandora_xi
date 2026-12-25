@@ -101,7 +101,7 @@ E_1020f2b7:
         *out_eax = eax;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
 
-        t6 = Allocator_Generic(0x3f0u, (*out_eax), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
+        t6 = pnx_gcall(0x10311bfbu, 0x1u, (uint32_t)(uintptr_t)((*out_eax)), 0u, 0u, 0u);
         t7 = (*out_ecx);
         t8 = (*out_edx);
         eax = t6;
@@ -151,7 +151,7 @@ E_1020f2e9:
         *out_eax = t12;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
 
-        t13 = Allocator_Generic(t12, (*out_eax), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
+        t13 = pnx_gcall(0x10311bfbu, 0x1u, (uint32_t)(uintptr_t)((*out_eax)), 0u, 0u, 0u);
         eax = t13;
 E_1020f2f5:
         xi_st32(self + (100), (uint32_t)(eax));
@@ -191,7 +191,7 @@ E_1020f33f:
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x14u;
 
-    t22 = (YkWndSearchMenuZone_menu_arealist_step_SetItem_inner_step_a((pnx_esp - 0x4u), edi), 0u);
+    t22 = (pnx_gcall(0x100a36a0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(edi)), 0u);
     t23 = (*out_edx);
     eax = t22;
     edx = t23;

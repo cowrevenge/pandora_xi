@@ -26,7 +26,7 @@ uint32_t eax;
     t1 = (self->field_0x4);
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    FDtObject_writeLine_DtObjectCFR13FDtFileWrit_10112810(arg1, 0u, 0x1036bf24u, 0x1036bf1cu, t1, 0u, 0u, edx, esi, (pnx_esp - 0x18u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    FDtObject_writeLine_DtObjectCFR13FDtFileWrit_10112810(arg1, 0u, 0x1036bf24u, 0x1036bf1cu, t1, 0u, 0u, edx, esi, (pnx_esp - 0x18u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_edx);
     edx = t2;
     esi = ((uint32_t)(uintptr_t)self->field_0x3c);

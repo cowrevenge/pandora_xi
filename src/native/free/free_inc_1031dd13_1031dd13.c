@@ -1,9 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1031dd13.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_inc_1031dd13_1031dd13.h"
+#include "free_filbuf_10319505_10319505.h"
 
-uint32_t free_inc_1031dd13(uint32_t param, uint32_t *out_edx)
+uint32_t free_inc_1031dd13(uint32_t param, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
 uint32_t edx = param;
 
     /* 1031dd17: dec dword ptr [edx + 4] */
@@ -18,7 +23,7 @@ uint32_t edx = param;
         /* 1031dd25: push edx */
         /* 1031dd26: call 0x10319505 */
         *out_edx = edx;
-        const uint32_t eax = pnx_gcall(0x10319505u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(edx));
+        const uint32_t eax = free_filbuf_10319505(0u, XI_CAST(unsigned char *, (*out_ecx)), edx, in_edi, edx, in_esi, in_edi, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
 
         /* 1031dd2b: pop ecx */
         /* 1031dd2c: ret */

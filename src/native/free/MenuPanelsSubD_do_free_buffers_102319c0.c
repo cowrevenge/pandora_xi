@@ -80,7 +80,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t11 = 0x10483164u + ((uint8_t)arg1 << 0xcu);
     *out_ecx = t9;
     *out_edx = t10;
-    (module_do_qsort(XI_CAST(unsigned char *, 0x106689e0u), t11, t11, edi, edx, (pnx_esp - 0xcu), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (module_do_qsort(XI_CAST(unsigned char *, (*out_ecx)), 0x106689e0u, t11, edi, edx, (pnx_esp - 0xcu), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t12 = (*out_ecx);
     t13 = (*out_edx);
     eax = 0u;

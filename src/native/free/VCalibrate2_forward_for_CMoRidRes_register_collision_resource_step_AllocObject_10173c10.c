@@ -206,7 +206,7 @@ L_10173d65: ;
     xi_st32(pnx_sp0 + (-732), (uint32_t)(4u));
     xi_st32(pnx_sp0 + (-736), (uint32_t)(esi * 0xf4u));
     pnx_esp = pnx_sp0_src - 0x2d8u;
-    t5 = Mem_AllocObject(XI_CAST(unsigned char *, ecx), esi * 0xf4u, 4u, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx));
+    t5 = Mem_AllocObject(XI_CAST(unsigned char *, ecx), esi * 0xf4u, 4u, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     xi_st32(XI_PTR(unsigned char *, ebp) + (12), (uint32_t)(t5));
     edi = t5;
     eax = 0u;

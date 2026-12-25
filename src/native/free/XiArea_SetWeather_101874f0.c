@@ -191,7 +191,7 @@ E_10187595:
         *out_eax = eax;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-        t17 = Mem_AllocDefault(0x46u, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
+        t17 = Mem_AllocDefault(0x46u, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t18 = (*out_edx);
         if (t17 == 0u)
         {

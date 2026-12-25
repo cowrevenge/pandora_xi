@@ -4,6 +4,7 @@
 #include "SqQuat_Set_1027a740.h"
 #include "SqVec_SetXyz_10274690.h"
 #include "SqhiNode_AppendChild_10291f30.h"
+#include "SqskSkeleton_SetNodeCount_1027c4e0.h"
 #include "sqIOReadItems_10292420.h"
 #include "sqMemFree_10276110.h"
 #include "sqMemPoolAlloc_10275da0.h"
@@ -167,7 +168,7 @@ E_1027b832:
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-80));
     *out_edx = in_edx;
     pnx_esp = pnx_sp0_src - 0x74u;
-    t7 = pnx_gcall_at(pnx_esp, 0x10292420u, 0x0u, 0u, 0u, 0u, 11u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-80))), 1u, 0x50u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(in_ebx), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-140))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-136))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-132))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-128))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-124))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-120))));
+    t7 = sqIOReadItems(XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-80)), 1u, 0x50u, arg1, 0u, edx, esi, (pnx_esp - 0x30u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t8 = (*out_edx);
     xi_st32(pnx_sp0 + (-164), (uint32_t)(arg1));
     xi_st32(pnx_sp0 + (-168), (uint32_t)(1u));
@@ -176,7 +177,7 @@ E_1027b832:
     *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-140));
     *out_edx = t8;
     pnx_esp = pnx_sp0_src - 0x84u;
-    pnx_gcall_at(pnx_esp, 0x10292420u, 0x0u, 0u, 0u, 0u, 11u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-140))), 4u, 1u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-80))), 1u, 0x50u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(in_ebx), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-140))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-136))));
+    sqIOReadItems(XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-140)), 4u, 1u, arg1, 0u, edx, esi, (pnx_esp - 0x30u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t9 = (*out_ecx);
     t10 = (*out_edx);
     if ((int32_t)xi_ld32(pnx_sp0 + (-140)) >= 0)
@@ -228,7 +229,7 @@ E_1027b88b:
     *out_eax = t17;
     *out_edx = t16;
     pnx_esp = pnx_sp0_src - 0x88u;
-    t18 = pnx_gcall_at(pnx_esp, 0x1027c4e0u, 0x0u, 0u, 0u, 0u, 7u, (uint32_t)(uintptr_t)(t14), (uint32_t)(uintptr_t)(t17), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(in_ebp), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-144))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-140))));
+    t18 = (SqskSkeleton_SetNodeCount(0u, XI_CAST(unsigned char *, (*out_ecx)), t14, t17, ebp, ebx, in_edi, edx, esi, ebp, ebx, in_edi, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t19 = (*out_edx);
     xi_st32(pnx_sp0 + (-168), (uint32_t)(0xf0u));
     xi_st32(pnx_sp0 + (-172), (uint32_t)(0x103b40ecu));
@@ -249,7 +250,7 @@ E_1027b88b:
     xi_st32(pnx_sp0 + (-124), (uint32_t)(t22));
     *out_edx = t24;
     pnx_esp = pnx_sp0_src - 0x98u;
-    sqIOReadItems(XI_CAST(unsigned char *, t22), 4u, t21 << 4u, arg1, 1u, 0u, edx, esi, (pnx_esp - 0x30u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    sqIOReadItems(XI_CAST(unsigned char *, (*out_ecx)), t22, 4u, t21 << 4u, arg1, 0u, edx, esi, (pnx_esp - 0x30u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t25 = (*out_edx);
     xi_st32(pnx_sp0 + (-128), (uint32_t)(0u));
     if ((int32_t)xi_ld32(pnx_sp0 + (-140)) <= 0)

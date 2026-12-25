@@ -346,7 +346,7 @@ E_102dc437:
     t27 = ebx * loc_18 * 4u;
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x20u;
-    t28 = Allocator_Generic(t27, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+    t28 = Allocator_Generic(t27, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t29 = (*out_edx);
     xi_st32(self + (4), (uint32_t)(t28));
     if (t28 == 0u)

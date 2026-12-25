@@ -177,7 +177,7 @@ E_10223302:
     *out_ecx = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
-    t9 = FsWordCategory_do_GetCell(XI_CAST(unsigned char *, loc_1c), loc_1c, esi, (pnx_esp - 0x8u));
+    t9 = FsWordCategory_do_GetCell(XI_CAST(unsigned char *, (*out_ecx)), loc_1c, esi, (pnx_esp - 0x8u));
     t10 = (*out_ecx);
     t11 = (*out_edx);
     eax = t9;
@@ -195,7 +195,7 @@ E_10223310:
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x1cu;
-    t14 = DrawAbilityList_do_GetCell(XI_CAST(unsigned char *, loc_20), loc_20, esi, (pnx_esp - 0x8u));
+    t14 = DrawAbilityList_do_GetCell(XI_CAST(unsigned char *, (*out_ecx)), loc_20, esi, (pnx_esp - 0x8u));
     t15 = (*out_edx);
     eax = t14;
     edx = t15;

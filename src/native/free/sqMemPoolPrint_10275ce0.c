@@ -3,7 +3,7 @@
 #include "sqMemPoolPrint_10275ce0.h"
 #include "sq_debug_printf_102858b0.h"
 
-void sqMemPoolPrint(uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+void sqMemPoolPrint(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
@@ -22,11 +22,11 @@ void sqMemPoolPrint(uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, ui
         if (iVar3 != (XI_GLOBAL(uint32_t, 0x1099d1f8u))) {
           pcVar1 = 0x103d3c84u;
         }
-        sq_debug_printf(0x103b2bacu, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-        sq_debug_printf(0x103b2b94u, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-        sq_debug_printf(0x103b2b80u, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-        sq_debug_printf(0x103b2b6cu, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-        sq_debug_printf(0x103b2b58u, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        *out_eax = sq_debug_printf(0x103b2bacu, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        *out_eax = sq_debug_printf(0x103b2b94u, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        *out_eax = sq_debug_printf(0x103b2b80u, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        *out_eax = sq_debug_printf(0x103b2b6cu, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        *out_eax = sq_debug_printf(0x103b2b58u, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         puVar2 = puVar2 + 4u * (uint32_t)(0x18);
         iVar3 = iVar3 + 1;
       } while (iVar3 < 8);

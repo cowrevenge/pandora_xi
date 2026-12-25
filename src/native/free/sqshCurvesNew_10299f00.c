@@ -255,7 +255,7 @@ E_10299fca:
 E_10299fe1:
     xi_st32(pnx_sp0 + (-40), (uint32_t)(esi));
     pnx_esp = pnx_sp0_src - 0x1cu;
-    (SqshCurves_RebuildIndex(esi, XI_CAST(unsigned char *, xi_ld32(pnx_sp0 + (-36))), 4u, edi, edx, esi, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    (SqshCurves_RebuildIndex(0u, XI_CAST(unsigned char *, (*out_ecx)), esi, edi, edx, esi, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
 E_10299fe7:
     *out_ebx = xi_ld32(pnx_sp0 + (-4));
     *out_esi = xi_ld32(pnx_sp0 + (-8));

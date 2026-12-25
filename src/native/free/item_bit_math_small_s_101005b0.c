@@ -3,7 +3,7 @@
 #include "item_bit_math_small_s_101005b0.h"
 #include "item_bit_math_routine_a_101003e0.h"
 
-uint32_t item_bit_math_small_s(uint32_t eax, uint32_t edx, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_edx)
+uint32_t item_bit_math_small_s(uint32_t eax, uint32_t edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 uint32_t arg1;
@@ -32,13 +32,13 @@ uint32_t arg1;
      */
     arg1 = arg_0x4;
 
-    (item_bit_math_routine_a(arg1, arg2, arg3), 0u);
+    *out_eax = (item_bit_math_routine_a(arg1, arg2, arg3), 0u);
 
     /*
      * The judge compares eax and edx.  The tail-called function leaves
      * both registers as it last wrote them; preserve that state.
      */
     *out_edx = (*out_edx);
-    return in_eax;
+    return (*out_eax);
     return 0u;
 }

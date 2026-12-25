@@ -50,7 +50,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
                 *out_ecx = ecx;
                 *out_edx = edx;
                 pnx_esp = pnx_sp0_src - 0x4u;
-                operator_delete(eax, eax);
+                operator_delete(eax, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx));
                 t4 = (*out_ecx);
                 t5 = (*out_edx);
                 xi_st32(XI_PTR(unsigned char *, esi) + (28), (uint32_t)(0u));
@@ -66,7 +66,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
                 eax = xi_ld32(XI_PTR(unsigned char *, esi) + (32));
                 *out_eax = eax;
                 pnx_esp = pnx_sp0_src - 0x4u;
-                t6 = operator_delete(eax, eax);
+                t6 = operator_delete(eax, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx));
                 xi_st32(XI_PTR(unsigned char *, esi) + (32), (uint32_t)(0u));
                 eax = t6;
             }

@@ -13,6 +13,7 @@
 #include "fn_10312031_10312031.h"
 #include "fn_103149e0_103149e0.h"
 #include "sqPlayOnlineGetActiveHandleNameNumber_10310070.h"
+#include "sqPlayOnlineGetHandleNameInfo_1030ffb5.h"
 
 void CIwNameMenu_OnKeyDown(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -182,7 +183,7 @@ L_10238541: ;
 E_10238541:
     t40 = (XI_GLOBAL(uint32_t, 0x10662da0u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x70u);
-    t41 = (TextInputFiles_CloseTextInput(t40, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t41 = (TextInputFiles_CloseTextInput(t40, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t42 = (*out_ecx);
     t43 = (*out_edx);
     eax = t41;
@@ -233,7 +234,7 @@ E_10238588:
         *out_eax = eax;
         *out_ecx = 0xau;
         pnx_esp = pnx_sp0_src - 0x74u;
-        t20 = pnx_gcall_at(pnx_esp, 0x10310070u, 0x0u, 0u, 0u, 0u, 0u);
+        t20 = (sqPlayOnlineGetActiveHandleNameNumber(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
         t21 = (*out_ecx);
         eax = t20;
         ecx = t21;
@@ -247,7 +248,7 @@ E_10238591:
             *out_ecx = ecx;
             *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-40));
             pnx_esp = pnx_sp0_src - 0x74u;
-            t22 = pnx_gcall_at(pnx_esp, 0x1030ffb5u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-40))));
+            t22 = (sqPlayOnlineGetHandleNameInfo(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
             t23 = (*out_ecx);
             t24 = (*out_edx);
             eax = t22;
@@ -263,7 +264,7 @@ E_102385a3:
                 *out_ebx = ebx;
                 *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-72));
                 pnx_esp = pnx_sp0_src - 0x6cu;
-                fn_10312031(0u, XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-72))), 0x1034f7e0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-32)), in_ebp, edx, in_esi, in_esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+                fn_10312031(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-72)), 0x1034f7e0u, in_ebp, edx, in_esi, in_esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
                 t25 = (*out_ecx);
                 ecx = t25;
 E_102385b7: ;
@@ -327,7 +328,7 @@ E_102385f6:
     }
 E_102385fd:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x70u);
-    t32 = (TextInputFiles_CloseTextInput((XI_GLOBAL(uint32_t, 0x10662da0u)), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t32 = (TextInputFiles_CloseTextInput((XI_GLOBAL(uint32_t, 0x10662da0u)), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     eax = t32;
 E_10238608:
     xi_st32(pnx_sp0 + (-116), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-104))));
@@ -357,7 +358,7 @@ L_10238631: ;
 E_10238631:
     t7 = (XI_GLOBAL(uint32_t, 0x10662da0u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x70u);
-    t8 = (TextInputFiles_CloseTextInput(t7, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t8 = (TextInputFiles_CloseTextInput(t7, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t9 = (*out_ecx);
     t10 = (*out_edx);
     eax = t8;

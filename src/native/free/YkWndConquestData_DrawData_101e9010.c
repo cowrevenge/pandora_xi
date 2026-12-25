@@ -82,7 +82,7 @@ E_101e9077:
     t5 = xi_ld32(XI_PTRP(unsigned char *, arg3 * 4u + (uint32_t)(uintptr_t)(self) + 0x58u));
     *out_edi = arg2 + 0xdu;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    (YkCommon_DrawFractionItem1A(XI_CAST(unsigned char *, arg1 + 0x14u), arg2 + 0xdu, t5, 1u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
+    (YkCommon_DrawFractionItem1A(XI_CAST(unsigned char *, (*out_ecx)), arg1 + 0x14u, arg2 + 0xdu, t5, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -97,7 +97,7 @@ E_101e908d:
     t6 = xi_ld32(self + (100));
     *out_edi = arg2 + 0xdu;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    (YkCommon_DrawFractionItem1A(XI_CAST(unsigned char *, arg1 + 0x14u), arg2 + 0xdu, t6, 1u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
+    (YkCommon_DrawFractionItem1A(XI_CAST(unsigned char *, (*out_ecx)), arg1 + 0x14u, arg2 + 0xdu, t6, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -110,7 +110,7 @@ E_101e90a9:
     t7 = xi_ld32(XI_PTRP(unsigned char *, arg3 * 4u + (uint32_t)(uintptr_t)(self) + 0x58u));
     *out_edi = arg2 + 0xdu;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    (YkCommon_DrawFractionItem1A(XI_CAST(unsigned char *, arg1 + 0x14u), arg2 + 0xdu, t7, 0u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
+    (YkCommon_DrawFractionItem1A(XI_CAST(unsigned char *, (*out_ecx)), arg1 + 0x14u, arg2 + 0xdu, t7, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -121,7 +121,7 @@ E_101e90bf:
     t8 = xi_ld32(self + (100));
     *out_edi = arg2 + 0xdu;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    (YkCommon_DrawFractionItem1A(XI_CAST(unsigned char *, arg1 + 0x14u), arg2 + 0xdu, t8, 0u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
+    (YkCommon_DrawFractionItem1A(XI_CAST(unsigned char *, (*out_ecx)), arg1 + 0x14u, arg2 + 0xdu, t8, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;

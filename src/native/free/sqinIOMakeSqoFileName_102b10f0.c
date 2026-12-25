@@ -85,7 +85,7 @@ E_102b10f0:
     *out_ecx = xi_ld32(XI_PTR(unsigned char *, arg1) + (28));
     t2 = xi_ld32(XI_PTR(unsigned char *, arg1) + (28));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    fn_10312031(0u, XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-12))), 0x10352ff0u, t1, in_ebp, edx, esi, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    fn_10312031(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), 0x10352ff0u, in_ebp, edx, esi, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t3 = (*out_ecx);
     ecx = t3;
 E_102b1116:
@@ -270,7 +270,7 @@ E_102b11db:
     *out_eax = t22;
     *out_edx = arg2;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t24 = (sqinIOSaveInfluenceFile(XI_CAST(unsigned char *, (ecx & 0xffffff00u) | t23), xi_ld32(pnx_sp0 + (-32)), xi_ld32(pnx_sp0 + (-28)), af, cf, in_df, ebx, edi, edx, esi, of, pf, sf, zf, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t24 = (sqinIOSaveInfluenceFile(XI_CAST(unsigned char *, (ecx & 0xffffff00u) | t23), xi_ld32(pnx_sp0 + (-32)), xi_ld32(pnx_sp0 + (-28)), af, cf, in_df, 0u, ebx, edi, edx, esi, of, pf, sf, zf, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t25 = (*out_ecx);
     t26 = (*out_edx);
     eax = t24;

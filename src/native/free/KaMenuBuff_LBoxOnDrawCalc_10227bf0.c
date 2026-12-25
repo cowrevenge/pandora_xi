@@ -21,6 +21,7 @@
 
 void KaMenuBuff_LBoxOnDrawCalc(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x30u;
 double d43;
@@ -151,7 +152,7 @@ E_10227c0d:
         xi_st8(self + (101), (uint8_t)((uint8_t)eax));
         *out_eax = eax;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
-    t4 = (uint32_t)(uintptr_t)((KaMenuBuff_KaMenuBuff_get_icon_texture((struct KaMenuBuff *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t)(uintptr_t)(self), 0u, (uint32_t *)(uintptr_t)(out_ecx)), 0u));
+    t4 = (uint32_t)(uintptr_t)((KaMenuBuff_KaMenuBuff_get_icon_texture((struct KaMenuBuff *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t)(uintptr_t)(self), 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx)), 0u));
         t5 = (*out_ecx);
         t6 = (*out_edx);
         eax = t4;
@@ -460,7 +461,7 @@ E_10227dbb:
                         t38 = (TargetMenu_SetText(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))), t36, 2u, eax, edx, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                         t39 = (*out_edx);
                         xi_st8(self + (886), (uint8_t)(1u));
-                        t40 = (XiString_dtor((uint32_t)(pnx_sp0_src + (uint32_t)(-12)), eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                        t40 = (XiString_dtor((uint32_t)(pnx_sp0_src + (uint32_t)(-12)), eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
                         t41 = (*out_ecx);
                         t42 = (*out_edx);
                         eax = t40;

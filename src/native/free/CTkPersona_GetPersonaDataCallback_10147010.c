@@ -12,7 +12,7 @@ uint32_t CTkPersona_GetPersonaDataCallback(unsigned char *self, uint32_t edx, ui
     if (eax != 0u)
     {
         *out_eax = eax;
-        (KaHelpMes_ResetLoadMes(XI_CAST(uint32_t *, eax + 0x20u), 0x40u), 0u);
+        *out_eax = (KaHelpMes_ResetLoadMes(XI_CAST(uint32_t *, eax + 0x20u), 0x40u), 0u);
         eax = (*out_eax);
         edx = (*out_edx);
     }

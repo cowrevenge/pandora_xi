@@ -4,6 +4,7 @@
 #include "YkWndListItem_Set_101f4b20.h"
 #include "YkWndSearchMain_YkWndSearchMain_read_members_for_YkWndSearchMenuZone_MakeListBase_1020b4a0.h"
 #include "YkWndSearchMain_fn_1020b4b0_1020b4b0.h"
+#include "chat_get_channel_label_string_101cbc10.h"
 
 uint32_t YkWndSearchMenuZone_MakeListBase(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -260,7 +261,7 @@ L_1020a8c8: ;
             *out_eax = eax;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x18u;
-            t18 = pnx_gcall_at(pnx_esp, 0x101cbc10u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(eax), 0u, 0x80808080u, (uint32_t)(uintptr_t)(in_edi));
+            t18 = (chat_get_channel_label_string(XI_CAST(unsigned char *, (*out_ecx)), eax, 0u, edx, (pnx_esp - 0x14u), eax, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t19 = (*out_edx);
             pnx_esp = pnx_sp0_src - 0x10u;
             t20 = (YkWndListItem_Set(XI_CAST(unsigned char *, arg1), 6u, 0x23u, t18, 0x80808080u, t19, (uint32_t *)(uintptr_t)(out_edx)), 0u);

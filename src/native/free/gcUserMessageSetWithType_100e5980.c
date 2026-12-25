@@ -6,6 +6,7 @@
 #include "gcCacheGetInstallTime_100e3220.h"
 #include "gcCacheSaveUserMessage_100e32d0.h"
 #include "gcUserMessageReady_100e57c0.h"
+#include "gcZoneSendQueSearch_100fc3c0.h"
 #include "ntSysGetCliExCode_100da550.h"
 #include "ntSysGetSrvExCode_100da530.h"
 
@@ -75,7 +76,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t7 = (*out_ecx);
     t8 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0x14u;
-    t9 = pnx_gcall_at(pnx_esp, 0x100fc3c0u, 0x0u, 0u, 0u, 0u, 3u, 0xe0u, 0u, 0u);
+    t9 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 0xe0u, 0u, 0u, (*out_ecx), edi, (*out_edx), (*out_edx), 0xe0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     if (t9 == 0u)
     {
         eax = t9;

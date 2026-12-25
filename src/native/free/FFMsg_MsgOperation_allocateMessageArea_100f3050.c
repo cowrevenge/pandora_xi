@@ -90,7 +90,7 @@ E_100f3050:
 E_100f306c:
         *out_ebx = 0u;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-        (fn_10312eed((unsigned char *)(uintptr_t)(uintptr_t)(self), eax, ebp, 0u, edi, in_edx, 0u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        *out_eax = (uint32_t)(uintptr_t)((fn_10312eed((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, ebp, 0u, edi, in_edx, 0u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
         t1 = (*out_ecx);
         t2 = (*out_edx);
         ecx = t1;
@@ -189,7 +189,7 @@ E_100f312b:
     xi_st32(self + (152), (uint32_t)(t3));
     *out_eax = t3;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t4 = fn_10312fd6(t3, (pnx_esp - 0x10u));
+    t4 = fn_10312fd6(t3, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx));
     eax = t4;
 E_100f3140:
     xi_st32(self + (156), (uint32_t)(eax));
@@ -239,7 +239,7 @@ E_100f318c:
 E_100f319a:
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0x20u;
-        t12 = (sqPlayOnlineMessageCreateBody(XI_CAST(unsigned char *, eax), edx), 0u);
+        t12 = (sqPlayOnlineMessageCreateBody(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
         eax = t12;
 E_100f31a0:
         xi_st32(self + (188), (uint32_t)(eax));

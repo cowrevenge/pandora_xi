@@ -57,7 +57,7 @@ L_10118ba1: ;
     xi_st32(pnx_sp0 + (-16), (uint32_t)(arg1));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t5 = (CTkDrawCtrlButton_SetMenuCtrlID(XI_CAST(unsigned char *, arg1), arg1, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t5 = (CTkDrawCtrlButton_SetMenuCtrlID(XI_CAST(unsigned char *, (*out_ecx)), arg1, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     eax = t5;
 L_10118bad: ;
     return;

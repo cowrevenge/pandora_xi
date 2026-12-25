@@ -369,7 +369,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0xf0u);
     if ((uint32_t)(int16_t)arg1 != 6u) goto L_10229165;
     *out_edx = arg1;
     pnx_esp = pnx_sp0_src - 0xc4u;
-    (MenuPanelsSubB_wraps_GetBlock2CFD8((unsigned char *)(uintptr_t)(uintptr_t)(self), eax, (pnx_esp - 0x4u)), 0u);
+    (MenuPanelsSubB_wraps_GetBlock2CFD8((unsigned char *)(uintptr_t)(uintptr_t)(self), (pnx_esp - 0x4u), &pnx_callee_eax), 0u);
     t83 = (*out_edx);
     xi_st32(pnx_sp0 + (-176), (uint32_t)(1u));
     t84 = xi_ld32(self + (8));

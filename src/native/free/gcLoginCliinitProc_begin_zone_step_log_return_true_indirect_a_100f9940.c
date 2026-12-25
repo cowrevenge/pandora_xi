@@ -96,7 +96,7 @@ L_100f99fd: ;
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t13 = pnx_gcall_at(pnx_esp, 0x100f9b20u, 0x0u, 0u, 0u, 0u, 0u);
+    t13 = (gcLoginCliinitProc_begin_zone_step_log_return_true_indirect_a_step_gcZoneRecvCallBack2(XI_CAST(unsigned char *, (*out_ecx)), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t14 = (*out_ecx);
     t15 = (*out_edx);
     t16 = (FDtXi_clear_work_area(), 0u);

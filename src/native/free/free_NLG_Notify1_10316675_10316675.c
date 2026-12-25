@@ -2,7 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_NLG_Notify1_10316675_10316675.h"
 
-uint32_t free_NLG_Notify1_10316675(unsigned char *ecx_arg, uint32_t ebx, uint32_t ecx, uint32_t in_eax, uint32_t old_ebx, uint32_t *out_ebx)
+uint32_t free_NLG_Notify1_10316675(unsigned char *ecx_arg, uint32_t ebx, uint32_t ecx, uint32_t old_ebx, uint32_t *out_eax, uint32_t *out_ebx)
 {
 /*
        Original:
@@ -28,7 +28,7 @@ uint32_t free_NLG_Notify1_10316675(unsigned char *ecx_arg, uint32_t ebx, uint32_
     *out_ebx = 0x103d0370u;
 
     /* Tail call to __NLG_Notify1.  It is stdcall-like with one word popped. */
-    pnx_gcall(0x10316688u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(ecx_arg)));
+    *out_eax = (uint32_t)(uintptr_t)(pnx_gcall(0x10316688u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(ecx_arg))));
 
     /*
        The target restores the caller's EBX (as seen by the judge).
@@ -39,6 +39,6 @@ uint32_t free_NLG_Notify1_10316675(unsigned char *ecx_arg, uint32_t ebx, uint32_
     */
     *out_ebx = old_ebx;
 
-    return in_eax;
+    return (*out_eax);
     return 0u;
 }

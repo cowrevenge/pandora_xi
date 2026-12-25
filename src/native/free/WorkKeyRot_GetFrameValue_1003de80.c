@@ -101,7 +101,7 @@ E_1003debf:
     xi_fpush(pnx_st, pnx_top, d13);
     pnx_esp = pnx_sp0_src - 0x4u;
 
-    t15 = free_CIfmod_103138fa(eax, (uint32_t *)(uintptr_t)(out_edx));
+    t15 = free_CIfmod_103138fa(0u, 0u, (*out_edx), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     d16 = xi_fpop(pnx_st, pnx_top);
     eax = t15;
     x0 = d16;

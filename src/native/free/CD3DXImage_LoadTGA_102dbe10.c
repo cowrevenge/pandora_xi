@@ -259,7 +259,7 @@ E_102dbf9c:
 E_102dbfaf:
         *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x3cu);
-        t8 = Allocator_Generic(0x400u, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+        t8 = Allocator_Generic(0x400u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         xi_st32(self + (8), (uint32_t)(t8));
         if (t8 != 0u)
         {
@@ -481,7 +481,7 @@ L_102dc18e: ;
 E_102dc18e:
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x3cu;
-    t30 = Allocator_Generic(eax, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+    t30 = Allocator_Generic(eax, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t31 = (*out_edx);
     xi_st32(self + (4), (uint32_t)(t30));
     if (t30 == 0u)

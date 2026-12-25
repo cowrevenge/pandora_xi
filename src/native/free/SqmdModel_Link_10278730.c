@@ -2,11 +2,16 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqmdModel_Link_10278730.h"
 #include "SqmdModel_GetItemNameKind3_10279b60.h"
+#include "SqmdModel_LinkShape_10278810.h"
 #include "fn_10312980_10312980.h"
 #include "sq_debug_printf_102858b0.h"
 
 void SqmdModel_Link(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x10u;
 uint32_t eax;
@@ -111,7 +116,7 @@ E_102787a6:
             *out_ecx = arg4;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x10u;
-            pnx_gcall_at(pnx_esp, 0x10278810u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(edi), (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(arg3), (uint32_t)(uintptr_t)(arg4));
+            (SqmdModel_LinkShape(0u, XI_CAST(unsigned char *, (*out_ecx)), arg1, edi, arg2, arg3, arg4, eax, in_ebp, in_ebx, edi, edx, in_esi, in_ebp, in_ebx, edi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
             t10 = (*out_ecx);
             t11 = (*out_edx);
             ecx = t10;
@@ -159,7 +164,7 @@ E_102787d3:
 E_102787f1:
             *out_ecx = ecx;
             pnx_esp = pnx_sp0_src - 0x10u;
-            pnx_gcall_at(pnx_esp, 0x10278810u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(edi), (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(arg3), (uint32_t)(uintptr_t)(arg4));
+            (SqmdModel_LinkShape(0u, XI_CAST(unsigned char *, (*out_ecx)), arg1, edi, arg2, arg3, arg4, eax, in_ebp, in_ebx, edi, edx, in_esi, in_ebp, in_ebx, edi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
             t18 = (*out_ecx);
             ecx = t18;
         }

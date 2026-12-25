@@ -31,7 +31,7 @@ E_1019a936:
         *out_eax = t1;
         *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t2 = gcConfSet2(0u, t1, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax));
+        t2 = gcConfSet2(0u, t1, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
         t3 = (*out_edx);
         eax = t2;
         edx = t3;

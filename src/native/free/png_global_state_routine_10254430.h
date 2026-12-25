@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void png_global_state_routine(uint32_t *out_ecx, uint32_t *out_edx);
+void png_global_state_routine(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx);

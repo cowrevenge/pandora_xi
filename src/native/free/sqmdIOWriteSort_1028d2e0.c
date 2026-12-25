@@ -155,7 +155,7 @@ E_1028d34d:
         *out_ebx = ebx;
         *out_ecx = ecx;
         pnx_esp = pnx_sp0_src - 0x10u;
-        fn_10314d95(XI_CAST(unsigned char *, (*out_ecx)), arg2, 0x103ba464u, (*out_eax), ebx, 0u, edx, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        fn_10314d95(XI_CAST(unsigned char *, (*out_ecx)), arg2, 0x103ba464u, ebx, 0u, edx, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t9 = (*out_ecx);
         t10 = (*out_edx);
         ecx = t9;

@@ -97,6 +97,6 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t14 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0x8u;
     *out_edx = t14;
-    YkWndPartySolo1_dtor((uint32_t *)(uintptr_t)(uintptr_t)(self), t14, 0u, t13, 0u, pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (0))), &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi); return;
+    YkWndPartySolo1_dtor((uint32_t *)(uintptr_t)(uintptr_t)(self), t14, 0u, 0u, pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (0))), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi); return;
     return;
 }

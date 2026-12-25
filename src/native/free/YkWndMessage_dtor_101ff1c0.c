@@ -95,7 +95,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         *out_eax = eax;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x8u;
-        t11 = operator_delete(eax, eax);
+        t11 = operator_delete(eax, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx));
         t12 = (*out_edx);
         xi_st32(self + (512), (uint32_t)(0u));
         eax = t11;

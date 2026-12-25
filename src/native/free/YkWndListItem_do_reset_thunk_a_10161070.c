@@ -28,7 +28,7 @@ uint32_t eax;
     {
         *out_eax = arg1;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t3 = (uint32_t)(uintptr_t)((CTkMenuResource_get_entry((uint32_t)(uintptr_t)(self), arg1, eax, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x8u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t3 = (uint32_t)(uintptr_t)((CTkMenuResource_get_entry((uint32_t)(uintptr_t)(self), arg1, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
         t4 = (*out_edx);
         eax = t3;
         edx = t4;

@@ -6,11 +6,16 @@
 #include "XiActor_CXiActor_Construct_1008a120.h"
 #include "XiModelActor_ctor_P10YmResource_100c41b0.h"
 
-void XiModelActor_create_furniture(uint32_t param_1, uint32_t param_2, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void XiModelActor_create_furniture(uint32_t param_1, uint32_t param_2, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+*out_eax = param_2;
+*out_edi = (*out_ecx);
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
@@ -19,14 +24,14 @@ void XiModelActor_create_furniture(uint32_t param_1, uint32_t param_2, uint32_t 
     uint32_t uVar2;
     uint32_t uVar3;
     uint32_t local_4;
-    (XiModelActor_ctor_P10YmResource(param_1, (*out_eax), 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_edx), 0u);
+    (XiModelActor_ctor_P10YmResource(param_1, (*out_eax), 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x103306a0u));
       uVar3 = 0x3ff;
       iVar1 = (XI_GLOBAL(uint32_t, 0x10481aecu));
       while ((iVar1 != 0 && (uVar3 = uVar3 - 1, uVar3 != 0))) {
         iVar1 = xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + 4u * (uint32_t)(uVar3)));
       }
-      this_00 = (uint32_t)Mem_AllocDefault(684u, (*out_edx), (pnx_esp - 0x8u), &pnx_callee_edx);
+      this_00 = (uint32_t)Mem_AllocDefault(684u, (*out_edx), (pnx_esp - 0x8u), &pnx_callee_ecx, &pnx_callee_edx);
       if (this_00 == (uint32_t)0x0) {
         iVar1 = 0;
       }

@@ -3,6 +3,7 @@
 #include "CTkItemDataMenber_Init_10159a20.h"
 #include "CKaTarget_GetTargetActor_101598a0.h"
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
+#include "CTkItemDataMenber_init_icon_matrix_10159b10.h"
 #include "ZoneMap_QueryBoxHeightGlobal_10177770.h"
 #include "config_get_value_10193850.h"
 #include "free_ftol_10311c6c_10311c6c.h"
@@ -124,7 +125,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x28u);
     xi_stf32(XI_PTR(unsigned char *, t22) + (0), (float)((float)d24));
     d25 = xi_fr(pnx_fcw, d23 * (double)xi_ldf32(XI_PTR(unsigned char *, t22) + (8)));
     xi_stf32(XI_PTR(unsigned char *, t22) + (8), (float)((float)d25));
-    pnx_gcall_at(pnx_esp, 0x10159b10u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t22));
+    (CTkItemDataMenber_init_icon_matrix(XI_CAST(unsigned char *, (*out_ecx)), t22, edx, 0u, (pnx_esp - 0x8u), pnx_st, pnx_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-4))));
     d26 = xi_fr(pnx_fcw, (double)xi_ldf32(self + (16)) + (double)xi_ldf32(XI_PTR(unsigned char *, t22) + (0)));
     xi_stf32(self + (16), (float)((float)d26));

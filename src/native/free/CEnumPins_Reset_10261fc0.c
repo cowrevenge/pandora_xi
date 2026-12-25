@@ -6,6 +6,7 @@
 uint32_t CEnumPins_Reset(uint32_t pnx_entry, uint32_t arg1, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x4u;
 uint32_t eax;
@@ -46,7 +47,7 @@ E_10261fd8:
     xi_st32(XI_PTR(unsigned char *, arg1) + (8), (uint32_t)(eax));
     xi_st32(XI_PTR(unsigned char *, arg1) + (4), (uint32_t)(0u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    (CBaseList_RemoveAll(XI_CAST(uint32_t *, arg1 + 0x18u), eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (CBaseList_RemoveAll(XI_CAST(uint32_t *, arg1 + 0x18u), eax, (pnx_esp - 0x4u), &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t7 = (*out_edx);
     edx = t7;
 E_10261fea:

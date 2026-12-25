@@ -4,7 +4,7 @@
 #include "YmSchedulerTask_YmSchedulerTask_call_atexit_c_100571b0.h"
 #include "YmSchedulerTask_YmSchedulerTask_clear_global_b_100571a0.h"
 
-void YmSchedulerTask_YmSchedulerTask_static_init_YmSchedulerTask_clear_global_b(uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+void YmSchedulerTask_YmSchedulerTask_static_init_YmSchedulerTask_clear_global_b(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_edx = 0u;
@@ -12,8 +12,8 @@ void YmSchedulerTask_YmSchedulerTask_static_init_YmSchedulerTask_clear_global_b(
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (YmSchedulerTask_YmSchedulerTask_clear_global_b(), 0u);
-    pnx_tail_100571b0_10057190((uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)(in_eax), (uint32_t)(uintptr_t)(pnx_esp), (uint32_t)(uintptr_t)(&pnx_callee_edx));
+    *out_eax = (YmSchedulerTask_YmSchedulerTask_clear_global_b(), 0u);
+    pnx_tail_100571b0_10057190((uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)(pnx_esp), (uint32_t)(uintptr_t)(&pnx_callee_edx));
     return;
       return;
 /* COW_LIFTED END */

@@ -317,7 +317,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
 ;
     *out_ecx = t28;
     *out_edx = t29;
-    (AuctionMenu_ResetRecords(), 0u);
+    *out_eax = (AuctionMenu_ResetRecords(), 0u);
     t30 = (*out_ecx);
     t31 = (*out_edx);
     XI_GLOBAL(uint8_t, 0x1047d6a0u) = (uint8_t)(0u);

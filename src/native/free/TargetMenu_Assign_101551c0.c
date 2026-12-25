@@ -63,7 +63,7 @@ unsigned af;
     }
 E_101551c0:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
-    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (0))) + (4))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)));
+    *out_eax = (uint32_t)(uintptr_t)(pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (0))) + (4))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self))));
     t1 = (*out_ecx);
     ecx = t1;
 E_101551cf:
@@ -121,7 +121,7 @@ E_1015520f:
     t5 = ebx + ecx + edx;
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t6 = Allocator_Generic(t5, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+    t6 = Allocator_Generic(t5, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     eax = t6;
 E_10155219:
     xi_st32(self + (4), (uint32_t)(eax));
@@ -179,7 +179,7 @@ E_10155267:
 E_1015529f:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
-    (Entry_SetFields4((uint32_t *)(uintptr_t)(uintptr_t)(self + 0x14u), loc_28, loc_24, loc_20, arg5), 0u);
+    *out_eax = (uint32_t)(uintptr_t)((Entry_SetFields4((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u), loc_28, loc_24, loc_20, arg5), 0u));
     t16 = (*out_ecx);
     t17 = (*out_edx);
     ecx = t16;

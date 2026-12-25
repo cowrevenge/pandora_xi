@@ -67,7 +67,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t9 = (*out_edx);
     *out_edx = t9;
     pnx_esp = pnx_sp0_src - 0xcu;
-    (M4fPrint(0u, XI_CAST(unsigned char *, arg2), 0u, 0u, in_edi, edx, in_esi, (pnx_esp - 0x20u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    (M4fPrint(0u, XI_CAST(unsigned char *, (*out_ecx)), arg2, 0u, in_edi, edx, in_esi, (pnx_esp - 0x20u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t10 = (*out_edx);
     *out_edx = t10;
     return 0u;

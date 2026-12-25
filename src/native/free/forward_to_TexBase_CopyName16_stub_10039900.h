@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t forward_to_TexBase_CopyName16_stub(unsigned char *self, uint32_t param2, uint32_t ecx, uint32_t in_eax);
+uint32_t forward_to_TexBase_CopyName16_stub(unsigned char *self, uint32_t param2, uint32_t ecx, uint32_t *out_eax);

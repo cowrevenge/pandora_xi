@@ -248,7 +248,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0xd0u);
     xi_st32(pnx_sp0 + (-128), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-132), (uint32_t)(esi));
     pnx_esp = pnx_sp0_src - 0x70u;
-    (M4fPrint(0u, XI_CAST(unsigned char *, esi), 0u, 0u, in_edi, edx, esi, (pnx_esp - 0x20u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    (M4fPrint(0u, XI_CAST(unsigned char *, (*out_ecx)), esi, 0u, in_edi, edx, esi, (pnx_esp - 0x20u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     return 0u;
 L_1027f156: ;
     xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-64), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0))));

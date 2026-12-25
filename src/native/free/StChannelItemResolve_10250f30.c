@@ -184,7 +184,7 @@ E_10250fbd:
     *out_eax = eax;
     *out_edx = t22;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t23 = (StChannelItem_debug_printf(ecx, eax, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t23 = (StChannelItem_debug_printf(ecx, 0u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t24 = (*out_ecx);
     t25 = (*out_edx);
     eax = t23;

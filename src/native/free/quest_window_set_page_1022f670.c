@@ -162,7 +162,7 @@ L_1022f6a1: ;
     xi_st32(pnx_sp0 + (-24), (uint32_t)(0u));
     xi_st32(self + (28), (uint32_t)(0x10233540u));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0u));
-    gcZoneSendQue_SetIfNotQueued(XI_CAST(unsigned char *, 0u), 0u, 0u, (*out_edx), (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    gcZoneSendQue_SetIfNotQueued(XI_CAST(unsigned char *, (*out_ecx)), 0u, 0u, (*out_edx), (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     xi_st32(self + (100), (uint32_t)(1u));
     *out_ebx = in_ebx;
     *out_edi = in_edi;

@@ -29,8 +29,8 @@ void XiString_Assign_cstr_wrapper_a(uint32_t param_1, uint32_t param_2, uint32_t
         *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(0) & 0xffu)); return;
       }
       uVar2 = XiString_Assign_cstr_wrapper_a_step_GetEntryPtr(iVar1, (*out_edx), (pnx_esp - 0x8u));
-      (XiString_Assign_cstr(uVar2, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
-      (TargetMenu_IndexOf_wrapper_shared_step((*out_ecx), param_2, &pnx_callee_edx), 0u);
+      *out_eax = (XiString_Assign_cstr(uVar2, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+      *out_eax = (TargetMenu_IndexOf_wrapper_shared_step((*out_ecx), param_2, (pnx_esp - 0x4u), &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
       *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;
 /* COW_LIFTED END */
 }

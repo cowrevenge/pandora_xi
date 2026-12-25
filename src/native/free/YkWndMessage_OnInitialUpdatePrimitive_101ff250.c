@@ -58,7 +58,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x34u);
     t8 = xi_ld32(pnx_sp0 + (-10));
     xi_st16(self + (22), (uint16_t)((uint16_t)(xi_ld32(pnx_sp0 + (-12)) + 2u)));
     xi_st16(self + (24), (uint16_t)((uint16_t)(t8 + 2u)));
-    (YkWndMessage_YkWndMessage_start_text_input((struct YkWndMessage *)(uintptr_t)(uintptr_t)(self), t7, t8 + 2u, t7, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (YkWndMessage_YkWndMessage_start_text_input((struct YkWndMessage *)(uintptr_t)(uintptr_t)(self), t7, t8 + 2u, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t9 = (*out_edx);
     t10 = (XI_GLOBAL(uint32_t, 0x1062193cu));
     xi_st8(XI_PTR(unsigned char *, t10) + (76), (uint8_t)(1u));

@@ -4,7 +4,7 @@
 
 uint32_t ntTimeNowGet_wrapper_a(uint32_t eax, uint32_t edx, uint32_t *out_eax, uint32_t *out_edx)
 {
-pnx_gcall(0x100dc120u, 0x0u, 0u, 0u, 0u, 0u);
+*out_eax = pnx_gcall(0x100dc120u, 0x0u, 0u, 0u, 0u, 0u);
 
 
     eax -= (XI_GLOBAL(uint32_t, 0x106627E0u));

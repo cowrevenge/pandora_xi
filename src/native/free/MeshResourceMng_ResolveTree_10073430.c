@@ -6,6 +6,7 @@
 #include "MeshResourceMng_CreateResourceByKind_10071270.h"
 #include "MeshResourceMng_ResolveTree_shared_step_100711e0.h"
 #include "MeshResourceMng_ResolveTree_shared_step_a_100711d0.h"
+#include "YmGetMem_or_error_100286b0.h"
 #include "YmResourceFile_PreSet_10071e50.h"
 #include "YmResourceFile_SetDvdPos_10074140.h"
 #include "YmResourceFile_fn_10073a60_10073a60.h"
@@ -523,7 +524,7 @@ E_10073537:
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x41cu;
-    t24 = pnx_gcall_at(pnx_esp, 0x100286b0u, 0x0u, 0u, 0u, 0u, 5u, 0x40u, 1u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-1064))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-1060))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-1056))));
+    t24 = YmGetMem_or_error(0u, XI_CAST(unsigned char *, (*out_ecx)), 0x40u, 1u, edi, edx, esi, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t25 = (*out_edx);
     XI_GLOBAL(uint8_t, 0x1047d12cu) = (uint8_t)(1u);
 ;
@@ -539,7 +540,7 @@ E_1007355f:
         esi = t24;
 E_10073550:
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x428u);
-        (CMoResource_ConstructBase(esi, esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (CMoResource_ConstructBase(esi, esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(0x1032c934u));
     }
 E_10073561:

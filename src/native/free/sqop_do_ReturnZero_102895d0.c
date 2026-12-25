@@ -3,6 +3,7 @@
 #include "sqop_do_ReturnZero_102895d0.h"
 #include "SqScriptRead_ReturnZero_1028a100.h"
 #include "fn_103122d6_103122d6.h"
+#include "sqIOSwapBytes_10292150.h"
 
 uint32_t sqop_do_ReturnZero(unsigned char *self, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -40,7 +41,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x14u);
         xi_st32(pnx_sp0 + (-12), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
         *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(4));
         pnx_esp = pnx_sp0_src - 0x0u;
-        pnx_gcall_at(pnx_esp, 0x10292150u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))), 4u, 1u);
+        *out_eax = (sqIOSwapBytes(XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 4u, 1u, (pnx_esp - 0x10u), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 1u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t5 = (*out_ecx);
         ecx = t5;
     }

@@ -4,6 +4,7 @@
 #include "CMoElem_Constructor_10044890.h"
 #include "CXiControlActor_SetVec4_100a57c0.h"
 #include "CXiSkeletonActor_Constructor_1Arg_100c52a0.h"
+#include "Mem_AllocFromArea_10028fd0.h"
 #include "XiActor_SetModel_10085010.h"
 #include "YmResource_AddRef_10071e90.h"
 #include "YmTask_fn_100748f0_100748f0.h"
@@ -103,7 +104,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
     xi_st32(self + (469), (uint32_t)(0u));
     *out_edx = t3;
     pnx_esp = pnx_sp0_src - 0x1cu;
-    t4 = pnx_gcall_at(pnx_esp, 0x10028fd0u, 0x0u, 0u, 0u, 0u, 2u, 0xa0cu, 4u);
+    t4 = Mem_AllocFromArea(XI_CAST(unsigned char *, (*out_ecx)), 0xa0cu, 4u, ebx, edi, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t5 = (*out_edx);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
     t6 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t4), t5, (uint32_t *)(uintptr_t)(out_edx)), 0u);

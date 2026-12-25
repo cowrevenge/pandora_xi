@@ -14,7 +14,7 @@ void XiSkeletonActor_IsDirectionLock_c_wrapper(uint32_t *param_1, uint32_t pnx_s
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if ((*(uint32_t *)((char *)(param_1) + 0u)) != 0) {
-        XiSkeletonActor_IsDirectionLock_c(XI_CAST(unsigned char *, (*out_ecx)), (*out_eax), (*out_edx), (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        *out_eax = XiSkeletonActor_IsDirectionLock_c(XI_CAST(unsigned char *, (*out_ecx)), (*out_eax), (*out_edx), (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0);
 ;
       }

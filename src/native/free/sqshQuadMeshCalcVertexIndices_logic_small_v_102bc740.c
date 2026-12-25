@@ -35,7 +35,7 @@ uint32_t esp = (uint32_t)(pnx_sp0_src + (uint32_t)(0));
      * call, so push them manually and invoke the callee with zero arguments.
      */
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (sqshQuadMeshCalcVertexIndices_logic_small(0u, (uint32_t)0), 0u);
+    *out_eax = (sqshQuadMeshCalcVertexIndices_logic_small(0u, (uint32_t)0), 0u);
     esp = (uint32_t)(pnx_sp0_src + (uint32_t)(0));
 
     /* 102bc750: push esi
@@ -51,7 +51,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
      * are still below this argument when the second call is made.
      */
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (sqshQuadMeshCalcVertexIndices_logic_small_u(0u, 0u, 0u, 0u, &pnx_callee_esi), 0u);
+    *out_eax = (sqshQuadMeshCalcVertexIndices_logic_small_u(0u, 0u, 0u, 0u, &pnx_callee_esi), 0u);
     esp = (uint32_t)(pnx_sp0_src + (uint32_t)(0));
 
     /* 102bc756: add esp, 0xc */

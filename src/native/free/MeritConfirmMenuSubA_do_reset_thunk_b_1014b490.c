@@ -8,6 +8,8 @@
 
 uint32_t MeritConfirmMenuSubA_do_reset_thunk_b(uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -29,7 +31,7 @@ uint32_t eax;
     t1 = arg_0x4;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (CTkMenuResource_get_entry((XI_GLOBAL(uint32_t, 0x10578428u)), t1, eax, 0u, ebx, edi, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t2 = (CTkMenuResource_get_entry((XI_GLOBAL(uint32_t, 0x10578428u)), t1, 0u, ebx, edi, esi, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t3 = (*out_edx);
     if (t2 == 0u)
     {

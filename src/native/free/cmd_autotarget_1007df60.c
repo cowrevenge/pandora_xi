@@ -126,7 +126,7 @@ E_1007dfef:
     xi_st32(pnx_sp0 + (-100), (uint32_t)(5u));
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x5cu);
-    gcConfSet2(5u, eax, (pnx_esp - 0xcu), &pnx_callee_eax);
+    gcConfSet2(5u, eax, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx));
     t6 = (*out_edx);
     edi = (uint32_t)(pnx_sp0_src + (uint32_t)(-84));
     eax = 0u;
@@ -170,7 +170,7 @@ E_1007e03d:
     xi_st32(pnx_sp0 + (-100), (uint32_t)(5u));
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x5cu);
-    gcConfSet2(5u, 1u, (pnx_esp - 0xcu), &pnx_callee_eax);
+    gcConfSet2(5u, 1u, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx));
     t8 = (*out_edx);
     edi = (uint32_t)(pnx_sp0_src + (uint32_t)(-84));
     eax = 0u;

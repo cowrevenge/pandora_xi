@@ -68,7 +68,7 @@ L_10066929: ;
     xi_st32(pnx_sp0 + (-40), (uint32_t)(arg2 + 1u));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x24u;
-    t6 = (fn_103128b2(arg2 + 1u, (pnx_esp - 0x8u)), 0u);
+    t6 = (fn_103128b2(arg2 + 1u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
     xi_st32(XI_PTR(unsigned char *, arg1) + (8), (uint32_t)(t6));
     xi_st8(XI_PTR(unsigned char *, arg1) + (4), (uint8_t)(3u));
     *out_esi = xi_ld32(pnx_sp0 + (-36));

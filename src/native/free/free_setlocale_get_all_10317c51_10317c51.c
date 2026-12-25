@@ -74,7 +74,7 @@ E_10317c61:
         *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
 
-        t1 = fn_10312fd6(0x351u, (pnx_esp - 0x10u));
+        t1 = fn_10312fd6(0x351u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx));
         t2 = (*out_edx);
         eax = t1;
         edx = t2;

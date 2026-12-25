@@ -3,10 +3,10 @@
 #include "AtelIdle_global_state_small_10087a70.h"
 #include "content_touch_globals_indirect_10087a50.h"
 
-uint32_t AtelIdle_global_state_small(uint32_t eax, uint32_t edx_after_call, uint32_t *out_edx)
+uint32_t AtelIdle_global_state_small(uint32_t eax, uint32_t edx_after_call, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-(content_touch_globals_indirect(&pnx_callee_eax), 0u);
+*out_eax = (content_touch_globals_indirect(&pnx_callee_eax), 0u);
 
     const uint32_t ecx = (XI_GLOBAL(uint32_t, 0x10480980u));
 

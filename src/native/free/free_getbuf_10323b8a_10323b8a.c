@@ -6,6 +6,7 @@
 void free_getbuf_10323b8a(uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
+    uint32_t pnx_callee_ecx = 0u;
 uint32_t edx;
     uint32_t t1;
     uint32_t t2;
@@ -14,7 +15,7 @@ uint32_t edx;
     XI_GLOBAL(uint32_t, 0x109b271cu) = (uint32_t)((XI_GLOBAL(uint32_t, 0x109b271cu)) + 1u);
 ;
     *out_edx = in_edx;
-    t1 = fn_10312fd6(0x1000u, (pnx_esp - 0x8u));
+    t1 = fn_10312fd6(0x1000u, (pnx_esp - 0x8u), &pnx_callee_ecx);
     t2 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, arg1) + (8), (uint32_t)(t1));
     if (t1 == 0u)

@@ -10,6 +10,7 @@
 
 void XiAtelBuff_CheckHide(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_edi, uint32_t in_esi, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x8u;
 uint32_t eax;
@@ -114,7 +115,7 @@ E_1008e50f:
 L_1008e51c: ;
 E_1008e51c:
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-        (XiActor_fn_10085a10(ecx, eax, 0u, 0u, edi, 0u, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (XiActor_fn_10085a10(ecx, 0u, 0u, edi, 0u, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         eax = xi_ld32(self + (288)) & 0xfffeffffu;
 L_1008e56d: ;
 E_1008e56d:

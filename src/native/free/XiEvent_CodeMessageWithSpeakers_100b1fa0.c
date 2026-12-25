@@ -123,7 +123,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x80u);
                 }
                 *out_edx = edx;
                 pnx_esp = pnx_sp0_src - 0x54u;
-                fn_10312031(0u, XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-64))), 0x1035bb48u, loc_60, ebp, edx, in_esi, in_esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+                *out_eax = fn_10312031(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-64)), 0x1035bb48u, ebp, edx, in_esi, in_esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
                 t10 = (*out_edx);
                 t11 = xi_ld32(XI_PTR(unsigned char *, edi) + (0));
                 XI_GLOBAL(uint16_t, 0x10482f40u) = (uint16_t)((uint16_t)ebp);
@@ -170,7 +170,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x80u);
                 xi_st32(pnx_sp0 + (-120), (uint32_t)(t16));
                 xi_st32(pnx_sp0 + (-124), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-64))));
                 pnx_esp = pnx_sp0_src - 0x74u;
-                (EventMessDecodePutMoute(XI_CAST(unsigned char *, t17), (uint32_t)(pnx_sp0_src + (uint32_t)(-64)), t16, 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-80)), 0u, 1u, xi_ld32(pnx_sp0 + (-100)), t16, (uint32_t)(pnx_sp0_src + (uint32_t)(-64)), t16, (pnx_esp - 0x24u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                *out_eax = (EventMessDecodePutMoute(XI_CAST(unsigned char *, t17), (uint32_t)(pnx_sp0_src + (uint32_t)(-64)), t16, 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-80)), 0u, 1u, xi_ld32(pnx_sp0 + (-100)), t16, (uint32_t)(pnx_sp0_src + (uint32_t)(-64)), t16, (pnx_esp - 0x24u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                 xi_st16(XI_PTR(unsigned char *, xi_ld32(self + (608))) + (356), (uint16_t)((uint16_t)t12));
                 ebp = xi_ld32(pnx_sp0 + (-88));
                 edi = xi_ld32(pnx_sp0 + (-92));

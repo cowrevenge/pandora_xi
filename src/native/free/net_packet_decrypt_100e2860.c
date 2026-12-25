@@ -114,7 +114,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10b8u);
     xi_st32(pnx_sp0 + (-4316), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-4168))));
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-4168));
     pnx_esp = pnx_sp0_src - 0x10ccu;
-    blowfish_init_key((uint32_t)(pnx_sp0_src + (uint32_t)(-4184)), (uint32_t)(pnx_sp0_src + (uint32_t)(-4168)), 0x1048u, 0x10u);
+    *out_eax = blowfish_init_key((uint32_t)(pnx_sp0_src + (uint32_t)(-4184)), (uint32_t)(pnx_sp0_src + (uint32_t)(-4168)), 0x1048u, 0x10u);
     t7 = (*out_edx);
     t8 = xi_ld32(XI_PTR(unsigned char *, arg2) + (0)) - 0xcu;
     xi_st32(pnx_sp0 + (-4320), (uint32_t)(t8));
@@ -146,7 +146,7 @@ E_100e2923:
     xi_st32(pnx_sp0 + (-4288), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-4272))));
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-4272));
     pnx_esp = pnx_sp0_src - 0x10bcu;
-    (MD5Init(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-4272)))), 0u);
+    *out_eax = (MD5Init(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-4272)))), 0u);
     t10 = (*out_edx);
     t11 = xi_ld32(XI_PTR(unsigned char *, arg2) + (0)) - 0x1cu;
     xi_st32(pnx_sp0 + (-4292), (uint32_t)(t11));

@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FFMsg_MsgOperation__PMsg_GetPolInfo_100f63c0.h"
 #include "NT_SYS_getChrName_100db6d0.h"
+#include "sqPlayOnlineGetCharacterInfo_1030ffe1.h"
 #include "sqPlayOnlineGetCurrentContentsClass_1031012b.h"
 
 uint32_t FFMsg_MsgOperation__PMsg_GetPolInfo(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_cf, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -162,7 +163,7 @@ E_100f642d:
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x78u;
-    t6 = pnx_gcall_at(pnx_esp, 0x1030ffe1u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ebp), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-104))));
+    t6 = (sqPlayOnlineGetCharacterInfo(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     t7 = (*out_ecx);
     t8 = (*out_edx);
     if ((int32_t)t6 < 0)
@@ -181,7 +182,7 @@ E_100f6446:
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x78u;
-    t9 = pnx_gcall_at(pnx_esp, 0x1031012bu, 0x0u, 0u, 0u, 0u, 0u);
+    t9 = (sqPlayOnlineGetCurrentContentsClass(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     t10 = (*out_ecx);
     t11 = (*out_edx);
     if ((uint16_t)t9 != xi_ld16(pnx_sp0 + (-102)))

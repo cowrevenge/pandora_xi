@@ -5,11 +5,14 @@
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 #include "FsWordCategory_do_GetCell_10223a90.h"
 #include "XiAtelMess_fn_10223930_10223930.h"
+#include "fn_10312031_10312031.h"
 #include "menu_abisortw_fn_10224120_10224120.h"
 
-void UseCallBack(uint32_t arg2, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void UseCallBack(uint32_t arg2, uint32_t in_ebp, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x94u;
 uint32_t eax;
@@ -99,7 +102,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x98u);
         t9 = (*out_edx);
         *out_ecx = t8;
         pnx_esp = pnx_sp0_src - 0x84u;
-        t10 = FsWordCategory_do_GetCell(XI_CAST(unsigned char *, xi_ld32(pnx_sp0 + (-140))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-140))), esi, (pnx_esp - 0x8u));
+        t10 = FsWordCategory_do_GetCell(XI_CAST(unsigned char *, (*out_ecx)), xi_ld32(pnx_sp0 + (-140)), esi, (pnx_esp - 0x8u));
         t11 = (*out_ecx);
         xi_st32(pnx_sp0 + (-140), (uint32_t)(t10));
         xi_st32(pnx_sp0 + (-144), (uint32_t)(0x1038621cu));
@@ -114,7 +117,7 @@ L_10224fa6: ;
         *out_ecx = ecx;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x88u;
-        pnx_gcall_at(pnx_esp, 0x10312031u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-128))), (uint32_t)(uintptr_t)(loc_90), (uint32_t)(uintptr_t)(loc_8c), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-136))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-132))));
+        fn_10312031(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-128)), loc_90, in_ebp, edx, esi, esi, (pnx_esp - 0x18u), &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t27 = (*out_ecx);
         t28 = (*out_edx);
         xi_st32(pnx_sp0 + (-136), (uint32_t)(0u));
@@ -170,7 +173,7 @@ L_10224f43: ;
     *out_ecx = t15;
     *out_edx = t16;
     pnx_esp = pnx_sp0_src - 0x84u;
-    t17 = FsWordCategory_do_GetCell(XI_CAST(unsigned char *, xi_ld32(pnx_sp0 + (-140))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-140))), esi, (pnx_esp - 0x8u));
+    t17 = FsWordCategory_do_GetCell(XI_CAST(unsigned char *, (*out_ecx)), xi_ld32(pnx_sp0 + (-140)), esi, (pnx_esp - 0x8u));
     t18 = (*out_ecx);
     t19 = (*out_edx);
     xi_st32(pnx_sp0 + (-140), (uint32_t)(t17));
@@ -195,7 +198,7 @@ L_10224f78: ;
     t24 = (*out_edx);
     *out_ecx = t23;
     pnx_esp = pnx_sp0_src - 0x84u;
-    t25 = FsWordCategory_do_GetCell(XI_CAST(unsigned char *, xi_ld32(pnx_sp0 + (-140))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-140))), esi, (pnx_esp - 0x8u));
+    t25 = FsWordCategory_do_GetCell(XI_CAST(unsigned char *, (*out_ecx)), xi_ld32(pnx_sp0 + (-140)), esi, (pnx_esp - 0x8u));
     t26 = (*out_ecx);
     xi_st32(pnx_sp0 + (-140), (uint32_t)(t25));
     xi_st32(pnx_sp0 + (-144), (uint32_t)(0x103861f0u));

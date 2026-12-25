@@ -133,7 +133,7 @@ E_1022b48a:
     *out_ecx = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t4 = CastCallBack_do_GetCell(XI_CAST(unsigned char *, loc_18), loc_18, esi, (pnx_esp - 0x8u));
+    t4 = CastCallBack_do_GetCell(XI_CAST(unsigned char *, (*out_ecx)), loc_18, esi, (pnx_esp - 0x8u));
     t5 = (*out_ecx);
     t6 = (*out_edx);
     eax = t4;

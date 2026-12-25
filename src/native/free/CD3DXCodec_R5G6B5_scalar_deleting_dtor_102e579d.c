@@ -5,6 +5,8 @@
 
 uint32_t CD3DXCodec_R5G6B5_scalar_deleting_dtor(unsigned char *self, uint32_t eax, uint32_t ecx, uint32_t esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_ecx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 /* Emulate the prologue push of esi so callees see the same stack layout. */
@@ -30,7 +32,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
          * The callee is cdecl with one stack argument (self). cow_cdecl pushes
          * the argument and pops it after the call, matching the original.
          */
-        operator_delete((uint32_t)(uintptr_t)(self), 0u);
+        operator_delete((uint32_t)(uintptr_t)(self), (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx);
 
         /* pop ecx after the call sets ecx to the popped argument value. */
         *out_ecx = (uint32_t)(uintptr_t)(self);

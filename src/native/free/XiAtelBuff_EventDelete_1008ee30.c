@@ -44,7 +44,7 @@ uint32_t eax;
         t1 = xi_ld32(self + (292)) & 0xfffdffffu;
         xi_st32(self + (292), (uint32_t)(t1));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        (XiAtelBuff_MotionSetChg((unsigned char *)(uintptr_t)(uintptr_t)(self), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        *out_eax = (uint32_t)(uintptr_t)((XiAtelBuff_MotionSetChg((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
         t2 = xi_ld32(self + (292)) & 0x1fffffffu;
         t3 = xi_ld32(self + (212));
         xi_st32(self + (292), (uint32_t)(t2));
@@ -93,7 +93,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
                 t19 = (XiEvent_RestoreActer(XI_CAST(unsigned char *, edi), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                 t20 = (*out_ecx);
                 t21 = (*out_edx);
-                operator_delete(edi, (*out_eax));
+                *out_eax = operator_delete(edi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
             }
             xi_st32(self + (212), (uint32_t)(0u));
         }

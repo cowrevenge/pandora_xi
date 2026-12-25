@@ -3,6 +3,7 @@
 #include "FFMsgSubN_state_step_begin_file_read_100f6aa0.h"
 #include "FFMsgSubN_state_step_begin_file_read_inner_step_100f44b0.h"
 #include "FFMsg_MsgOperation_InitMessageRecvOperation_100f3240.h"
+#include "pol_viewer_api_slot_1fc_1030ff1b.h"
 
 uint32_t FFMsgSubN_state_step_begin_file_read(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -64,7 +65,7 @@ E_100f6ab8:
         *out_eax = in_eax;
         *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-        t1 = pnx_gcall_at(pnx_esp, 0x1030ff1bu, 0x0u, 0u, 0u, 0u, 4u, 1u, (uint32_t)(uintptr_t)(arg1 + 0xe48u), 0x200u, 0u);
+        t1 = (pol_viewer_api_slot_1fc(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
         t2 = (*out_edx);
         eax = t1;
         edx = t2;
@@ -93,7 +94,7 @@ E_100f6ad7:
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-4));
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t3 = FFMsgSubN_state_step_begin_file_read_inner_step(0u, XI_CAST(unsigned char *, arg2), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), 0u, in_edi, edx, esi, in_edi, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t3 = FFMsgSubN_state_step_begin_file_read_inner_step((*out_ecx), XI_CAST(unsigned char *, arg2), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), 0u, 0u, edx, esi, 0u, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t4 = (*out_edx);
     eax = t3;
     edx = t4;

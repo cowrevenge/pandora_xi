@@ -51,7 +51,7 @@ E_10253e90:
     t2 = xi_ld32(XI_PTR(unsigned char *, t1) + (12)) * 4u + xi_ld32(XI_PTR(unsigned char *, t1) + (24)) + 0x3du;
     t3 = xi_ld32(XI_PTR(unsigned char *, t1) + (24));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t4 = Mem_AllocObject(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t1) + (12))), t2, 4u, t3, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx));
+    t4 = Mem_AllocObject(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t1) + (12))), t2, 4u, t3, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t5 = (*out_edx);
     if (t4 != 0u)
     {

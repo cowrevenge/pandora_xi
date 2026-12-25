@@ -7,9 +7,8 @@
 #include "sqMemFree_10276110.h"
 #include "sqMemPoolAlloc_10275da0.h"
 
-uint32_t SqimImage_in_file_sqimImage_a(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t machine_eax, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t SqimImage_in_file_sqimImage_a(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -36,7 +35,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     return (fn_103122d6(arg_0x4, arg_0x8, arg_0xc, arg_0x10, in_ebx, edi, esi, pnx_esp, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), *out_eax);
 L_10298ac2: ;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = sqMemPoolAlloc(0u, 1u, arg2 * (uint32_t)(uintptr_t)(arg3), 0x103bbc70u, 0x182u, in_df, ebp, in_ebx, edi, esi, edi, esi, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t1 = sqMemPoolAlloc(0u, 1u, arg2 * (uint32_t)(uintptr_t)(arg3), 0x103bbc70u, 0x182u, in_df, ebp, in_ebx, edi, esi, edi, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     if (t1 != 0u)
     {
         eax = t1;
@@ -63,14 +62,14 @@ L_10298ae9: ;
     t5 = (*out_ecx);
     t6 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0x10u;
-    (SqimImage_in_file_sqimImage_a_shared_step(ebp, arg2 * arg3, t4, t6), 0u);
+    *out_eax = (SqimImage_in_file_sqimImage_a_shared_step(ebp, arg2 * (uint32_t)(uintptr_t)(arg3), t4, t6), 0u);
     *out_ecx = arg4;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t7 = (fn_103122d6(ebp, arg2, (uint32_t)(uintptr_t)(arg3), arg4, in_ebx, edi, esi, (pnx_esp - 0x1cu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t7 = (fn_103122d6(ebp, arg2, (uint32_t)(uintptr_t)(arg3), arg4, in_ebx, edi, esi, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t8 = (*out_ecx);
     t9 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0x14u;
-    sqMemFree(ebp, 0x103bbc70u, 0x18cu, in_df, (pnx_esp - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    *out_eax = sqMemFree(ebp, 0x103bbc70u, 0x18cu, in_df, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     return t7;
     return eax;
 }

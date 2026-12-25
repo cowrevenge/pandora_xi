@@ -127,7 +127,7 @@ E_1014fde6:
     t11 = ((eax & 0xffff0000u) | xi_ld16(self + (20))) + 5u;
     t12 = ((t10 & 0xffff0000u) | (uint16_t)(xi_ld16(self + (24)) - xi_ld16(self + (20)))) - 0xdu;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    CTkSubWindow_do_strstr(t12, t11, t10, ecx, edx, 1u, 0u, 0u, 0u, 0u, edi, 0u, (pnx_esp - 0x20u), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    CTkSubWindow_do_strstr(t12, t11, t10, ecx, edx, 1u, 0u, 0u, 0u, 0u, edi, 0u, 0u, (pnx_esp - 0x20u), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     *out_esi = in_esi;
     *out_edi = in_edi;
     return;

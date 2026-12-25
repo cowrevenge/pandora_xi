@@ -124,7 +124,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x30u);
     t1 = (uint32_t)(uintptr_t)(CMoTask_Constructor((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_eax, in_edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)));
     t2 = (*out_edx);
     *out_edx = t2;
-    (CMoAttachments_Construct((uint32_t)(uintptr_t)(self + 0x34u), esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (CMoAttachments_Construct((uint32_t)(uintptr_t)(self + 0x34u), esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t3 = (*out_edx);
     xi_st32(self + (0), (uint32_t)(0x1032ab60u));
     xi_st32(self + (52), (uint32_t)(0x1032ab44u));
@@ -232,7 +232,7 @@ E_1003cdc8:
             xi_st32(pnx_sp0 + (-52), (uint32_t)(4u));
             xi_st32(pnx_sp0 + (-56), (uint32_t)(0x60u));
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x30u);
-            t21 = Mem_AllocObject(XI_CAST(unsigned char *, ecx), 0x60u, 4u, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx));
+            t21 = Mem_AllocObject(XI_CAST(unsigned char *, ecx), 0x60u, 4u, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
             t22 = (*out_edx);
             xi_st32(self + (196), (uint32_t)(t21));
             if (!(xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (116))) + (112)) >> 0x13u & 1u))

@@ -1,10 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10315dad.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_endthreadex_10315dad_10315dad.h"
+#include "free_amsg_exit_1031680c_1031680c.h"
 #include "free_freeptd_1031a0b4_1031a0b4.h"
 #include "free_getptd_1031a04d_1031a04d.h"
 
-void free_endthreadex_10315dad(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void free_endthreadex_10315dad(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x8u;
@@ -60,7 +61,7 @@ E_10315db8:
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x4u;
 
-    t4 = free_getptd_1031a04d(XI_CAST(unsigned char *, ecx), 0u, 0u, edx, esi, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t4 = free_getptd_1031a04d(XI_CAST(unsigned char *, ecx), in_ebp, in_ebx, in_edi, edx, esi, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t5 = (*out_ecx);
     t6 = (*out_edx);
     eax = t4;
@@ -76,7 +77,7 @@ E_10315dc4:
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0x10u));
     pnx_esp = pnx_sp0_src - 0x4u;
 
-    pnx_gcall_at(pnx_esp, 0x1031680cu, 0x0u, 0u, 0u, 0u, 1u, 0x10u);
+    *out_eax = free_amsg_exit_1031680c(0u, XI_CAST(unsigned char *, (*out_ecx)), 0x10u, in_ebp, in_ebx, in_edi, edx, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     XI_TRAP(0x10315dc6u, "no way on");
 L_10315dcc: ;
 E_10315dcc:
@@ -93,6 +94,6 @@ E_10315dd2:
     xi_st32(pnx_sp0 + (-8), (uint32_t)(arg1));
     pnx_esp = pnx_sp0_src - 0x4u;
 
-    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291dcu)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg1));   /* kernel32.dll!ExitThread */
+    *out_eax = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291dcu)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg1));   /* kernel32.dll!ExitThread */
     XI_TRAP(0x10315dd7u, "no way on");
 }

@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101ba350.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqPlayOnlineVulgarReplaceOffensiveWord_wrapper_101ba350.h"
+#include "sqPlayOnlineVulgarReplaceOffensiveWord_10310577.h"
 
 uint32_t sqPlayOnlineVulgarReplaceOffensiveWord_wrapper(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_eax, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -46,7 +47,7 @@ E_101ba35e:
             while (ecx) { { uint8_t a = (uint8_t)eax, b = xi_ld8(XI_PTR(unsigned char *, edi) + (0)), r = (uint8_t)(a - b); cf = a < b; of = ((a ^ b) & (a ^ r)) >> 7 & 1u; af = ((a ^ b ^ r) >> 4) & 1u; zf = r == 0; sf = (r >> 7) & 1u; pf = PARITY(r); } edi += (in_df ? (uint32_t)-1 : 1u); ecx--; if (zf) break; }
             t1 = ~ecx - 1u;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-            pnx_gcall_at(pnx_esp, 0x10310577u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(edx), (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(t1));
+            (sqPlayOnlineVulgarReplaceOffensiveWord(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
 E_101ba378: ;
         }
     }

@@ -71,7 +71,7 @@ E_1006154c:
     d5 = (double)xi_ldf32(self + (124));
     xi_fpush(pnx_st, pnx_top, d4);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t6 = free_CIfmod_103138fa(eax, (uint32_t *)(uintptr_t)(out_edx));
+    t6 = free_CIfmod_103138fa(0u, 0u, (*out_edx), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t7 = (*out_edx);
     eax = t6;
     edx = t7;

@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t CTkChat_OnInitialUpdatePrimitive_test_member_helper(uint32_t in_eax);
+uint32_t CTkChat_OnInitialUpdatePrimitive_test_member_helper(uint32_t *out_eax);

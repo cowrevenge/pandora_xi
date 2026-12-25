@@ -18,6 +18,7 @@
 
 uint32_t CXiSkeletonActor_ComputeCameraFade(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x60u;
 double d20;
@@ -743,7 +744,7 @@ E_100cd3c3:
     {
 E_100cd3c7:
         pnx_esp = pnx_sp0_src - 0x48u;
-    t63 = (uint32_t)(uintptr_t)((XiActor_fn_10085ad0((uint32_t)(uintptr_t)(self), eax, 0u, ebx, 0u, esi, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t63 = (uint32_t)(uintptr_t)((XiActor_fn_10085ad0((uint32_t)(uintptr_t)(self), 0u, ebx, 0u, esi, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
         eax = t63;
 E_100cd3ce: ;
     }

@@ -48,7 +48,7 @@ uint32_t eax;
     {
         eax = (XI_GLOBAL(uint32_t, 0x105781bcu));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        (CTkInspect_do_Rebuild(0xffffu, 2u, eax, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (CTkInspect_do_Rebuild(0xffffu, 2u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t13 = arg_0x8;
         *out_edx = t13;
         t14 = (XI_GLOBAL(uint32_t, 0x105781bcu));

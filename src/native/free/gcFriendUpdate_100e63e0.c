@@ -6,11 +6,13 @@
 #include "NetCellFont_ClearBit0Slot_100e6370.h"
 #include "gcCacheGetQueryIdInfoArea_100e1ad0.h"
 #include "gcCacheSubmitQueryByIdList_100e6650.h"
+#include "gcFriendAllListGet_100e7b20.h"
 #include "gcFriendChrUpdateBussyCheck_100e67e0.h"
 #include "gcFriendChrUpdateTimingCheck_100e6790.h"
 
 uint32_t gcFriendUpdate(uint32_t pnx_entry, unsigned char *self, uint32_t in_cf, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x20u;
 unsigned cf;
@@ -157,7 +159,7 @@ E_100e6440:
         *out_edx = edx;
         t9 = (XI_GLOBAL(uint32_t, 0x104df770u));
         pnx_esp = pnx_sp0_src - 0x20u;
-        t10 = pnx_gcall_at(pnx_esp, 0x100e7b20u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ebp), (uint32_t)(uintptr_t)(t8));
+        t10 = gcFriendAllListGet(0u, XI_CAST(unsigned char *, (*out_ecx)), ebp, t8, edx, esi, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t11 = (*out_ecx);
         t12 = (*out_edx);
         eax = t10;
@@ -376,7 +378,7 @@ E_100e641e:
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x14u;
-    t5 = pnx_gcall_at(pnx_esp, 0x100e67e0u, 0x0u, 0u, 0u, 0u, 0u);
+    t5 = gcFriendChrUpdateBussyCheck(XI_CAST(unsigned char *, (*out_ecx)), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx));
     t6 = (*out_ecx);
     t7 = (*out_edx);
     eax = t5;

@@ -6,6 +6,8 @@
 #include "gcFriendSttsFlgMsgClear_100e63c0.h"
 #include "gcFriendSttsFlgMsgSet_100e63b0.h"
 #include "gcFrinedNumGet_100e6b10.h"
+#include "sqPlayOnlineGetDirectoryName_1030ff10.h"
+#include "sqPlayOnlineGetMessageHeaderByFileName_1031046f.h"
 
 uint32_t FFMsg_MsgOperation__PMsg_CheckFriendMessage(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_sf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -107,7 +109,7 @@ E_100f5d1f:
         *out_ecx = ecx;
         *out_edx = arg1 + 0xc48u;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x60u);
-        t1 = pnx_gcall_at(pnx_esp, 0x1030ff10u, 0x0u, 0u, 0u, 0u, 4u, 7u, (uint32_t)(uintptr_t)(arg1 + 0xc48u), 0x200u, 0u);
+        t1 = (sqPlayOnlineGetDirectoryName(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
         t2 = (*out_ecx);
         t3 = (*out_edx);
         *out_ecx = t2;
@@ -201,7 +203,7 @@ E_100f5d97:
     *out_ecx = t15;
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-72));
     pnx_esp = pnx_sp0_src - 0x60u;
-    t16 = pnx_gcall_at(pnx_esp, 0x1031046fu, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-72))), (uint32_t)(uintptr_t)(t15));
+    t16 = (sqPlayOnlineGetMessageHeaderByFileName(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     t17 = (*out_ecx);
     t18 = (*out_edx);
     if (t16 != 0u)

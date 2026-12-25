@@ -236,7 +236,7 @@ E_10324444:
         xi_st32(pnx_sp0 + (-20), (uint32_t)(esi));
         *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-        t24 = free_filwbuf_10326275(XI_CAST(unsigned char *, (*out_ecx)), esi, in_edx, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+        t24 = free_filwbuf_10326275(XI_CAST(unsigned char *, (*out_ecx)), esi, in_edx, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         eax = t24;
 E_1032444a: ;
     }

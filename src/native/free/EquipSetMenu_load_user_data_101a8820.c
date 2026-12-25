@@ -50,7 +50,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x16cu);
     xi_st32(pnx_sp0 + (-340), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-320))));
     *out_ebx = arg1;
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-320));
-    (EquipSetMenu_make_file_name((uint32_t)(pnx_sp0_src + (uint32_t)(-320)), arg1, 0u, (*out_edx), in_esi, (pnx_esp - 0xcu)), 0u);
+    (EquipSetMenu_make_file_name((uint32_t)(pnx_sp0_src + (uint32_t)(-320)), arg1, 0u, (*out_edx), in_esi, (pnx_esp - 0xcu), &pnx_callee_ecx), 0u);
     t3 = (*out_edx);
     xi_st32(pnx_sp0 + (-336), (uint32_t)(1u));
     xi_st32(pnx_sp0 + (-340), (uint32_t)(uintptr_t)(self));

@@ -538,7 +538,7 @@ E_10023953:
     t54 = xi_ld16(self + (100));
     t55 = xi_ld16(self + (102));
     pnx_esp = pnx_sp0_src - 0x4cu;
-    t56 = Mem_AllocObject(XI_CAST(unsigned char *, t54), t53, 4u, (uint32_t)((int32_t)(t54 + t55) >> 0x1fu) & 3u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx));
+    t56 = Mem_AllocObject(XI_CAST(unsigned char *, t54), t53, 4u, (uint32_t)((int32_t)(t54 + t55) >> 0x1fu) & 3u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t57 = (*out_ecx);
     t58 = (*out_edx);
     eax = t56;
@@ -808,7 +808,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4cu);
 E_10023bb2:
         xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-80), (uint32_t)((XI_GLOBAL(uint32_t, 0x10456e38u))));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4cu);
-        (YmFreeMem_prefixed(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10456e38u))), edx, (pnx_esp - 0x8u), (XI_GLOBAL(uint32_t, 0x10456e38u))), 0u);
+        (YmFreeMem_prefixed(XI_CAST(unsigned char *, (*out_ecx)), (XI_GLOBAL(uint32_t, 0x10456e38u)), (pnx_esp - 0x8u), (XI_GLOBAL(uint32_t, 0x10456e38u))), 0u);
 E_10023bbd: ;
     }
 E_10023bc0:

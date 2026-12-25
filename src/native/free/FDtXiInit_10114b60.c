@@ -94,7 +94,7 @@ uint32_t eax;
     }
 E_10114b60:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t1 = Allocator_Generic(0x490u, (*out_eax), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
+    t1 = Allocator_Generic(0x490u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 == 0u)
@@ -133,7 +133,7 @@ E_10114b8b:
             t7 = (FDtXi_FDtXi_free_global_buffers(XI_CAST(struct FDtXi *, esi), in_edi, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t8 = (*out_ecx);
             t9 = (*out_edx);
-            t10 = operator_delete(esi, (*out_eax));
+            t10 = operator_delete(esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
             t11 = (*out_ecx);
             t12 = (*out_edx);
             eax = t10;
@@ -153,7 +153,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     *out_ecx = t14;
     *out_edx = t15;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t16 = pnx_gcall_at(pnx_esp, 0x1010f8b0u, 0x0u, 0u, 0u, 0u, 0u);
+    t16 = (FDtXiInit_inner_step(XI_CAST(unsigned char *, (*out_ecx)), eax, edx, (pnx_esp - 0x4u)), 0u);
     t17 = (*out_ecx);
     t18 = (*out_edx);
     *out_ecx = t17;

@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FFMsg_MsgOperation_checkMessageLimit_100f6980.h"
 #include "FFMsg_MsgOperation_getDirEntry_100f42d0.h"
+#include "sqPlayOnlineGetMessageHeaderByFileName_1031046f.h"
 
 void FFMsg_MsgOperation_checkMessageLimit(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_sf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -83,7 +84,7 @@ E_100f69a3:
         *out_ecx = arg1;
         *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-72));
         pnx_esp = pnx_sp0_src - 0x58u;
-        t2 = pnx_gcall_at(pnx_esp, 0x1031046fu, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-72))), (uint32_t)(uintptr_t)(arg1));
+        t2 = (sqPlayOnlineGetMessageHeaderByFileName(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
         t3 = (*out_ecx);
         t4 = (*out_edx);
         if (t2 != 0u)

@@ -16,9 +16,9 @@ void RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_h(uint32_t p
       if ((((int8_t)xi_ld8(XI_PTR(unsigned char *, param_2) + (12)) == '\x01') && (cVar1 = (int8_t)xi_ld8(XI_PTR(unsigned char *, param_2) + (6)), -1 < cVar1)) &&
          (cVar1 < '\b')) {
         uVar2 = RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_step_b(param_1, (int)(int8_t)xi_ld8(XI_PTR(unsigned char *, param_2) + (5)), (int)cVar1, param_1 + (cVar1 * 9 + 0x58fb) * 8, param_2 + 0x10, 0u);
-        (RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_step_a(XI_CAST(uint32_t *, param_1), (int)(int8_t)xi_ld8(XI_PTR(unsigned char *, param_2) + (5)), (int)(int8_t)xi_ld8(XI_PTR(unsigned char *, param_2) + (13))), 0u);
+        *out_eax = (RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_step_a(XI_CAST(uint32_t *, param_1), (int)(int8_t)xi_ld8(XI_PTR(unsigned char *, param_2) + (5)), (int)(int8_t)xi_ld8(XI_PTR(unsigned char *, param_2) + (13))), 0u);
       }
-      (delivery_request_set_item_and_flag(XI_CAST(uint32_t *, param_1), (uint32_t)xi_ld8(XI_PTR(unsigned char *, param_2) + (4)), (int)(int8_t)xi_ld8(XI_PTR(unsigned char *, param_2) + (12))), 0u);
+      *out_eax = (delivery_request_set_item_and_flag(XI_CAST(uint32_t *, param_1), (uint32_t)xi_ld8(XI_PTR(unsigned char *, param_2) + (4)), (int)(int8_t)xi_ld8(XI_PTR(unsigned char *, param_2) + (12))), 0u);
       *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(uVar2) & 0xffu)); return;
 /* COW_LIFTED END */
 }

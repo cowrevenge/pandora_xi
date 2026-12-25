@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t XiAtelBuff_XiAtelBuff_Idle_step_send_0x11D_jump(struct XiAtelBuff *self, uint32_t pnx_sp0_src);
+uint32_t XiAtelBuff_XiAtelBuff_Idle_step_send_0x11D_jump(struct XiAtelBuff *self, uint32_t pnx_sp0_src, uint32_t *out_ecx);

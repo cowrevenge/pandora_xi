@@ -5,7 +5,9 @@
 
 void KzAfb_check_version_thunk(unsigned char *self, uint32_t in_eax, uint32_t in_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
-KzAfb_check_version((uint32_t)(uintptr_t)(self + 0x30u), in_eax, 0u, &pnx_callee_ecx, &pnx_callee_edx); return; return;
+    uint32_t pnx_callee_esi = 0u;
+KzAfb_check_version((uint32_t)(uintptr_t)(self + 0x30u), 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi); return; return;
 }

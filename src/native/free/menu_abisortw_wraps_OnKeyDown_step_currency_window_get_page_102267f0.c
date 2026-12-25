@@ -11,6 +11,7 @@ void menu_abisortw_wraps_OnKeyDown_step_currency_window_get_page(unsigned char *
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -58,7 +59,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t3 = (uint32_t)(uintptr_t)((currency_window_get_page((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), &pnx_callee_eax), 0u));
                     t4 = (*out_edx);
                     *out_edx = t4;
-    t5 = (uint32_t)(uintptr_t)((KaMenuMount_do_free_buffers((uint32_t)(uintptr_t)(self), edi, eax, edi, 0u, (pnx_esp - 0x8u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t5 = (uint32_t)(uintptr_t)((KaMenuMount_do_free_buffers((uint32_t)(uintptr_t)(self), edi, edi, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u));
                     t6 = (*out_edx);
                     *out_edx = t6;
     t7 = (uint32_t)(uintptr_t)((KaListBox_KaListBox_SetCursorIndex((struct KaListBox *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t3, (uint32_t *)(uintptr_t)(out_edx)), 0u));

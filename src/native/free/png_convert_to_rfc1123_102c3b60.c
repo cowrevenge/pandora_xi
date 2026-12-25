@@ -2,13 +2,14 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "png_convert_to_rfc1123_102c3b60.h"
 #include "fn_10312031_10312031.h"
+#include "png_malloc_102c43fc.h"
 
-uint32_t png_convert_to_rfc1123(unsigned char *self, uint32_t *data, uint32_t entry_edi, uint32_t entry_esi, uint32_t in_ebp, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t png_convert_to_rfc1123(unsigned char *self, uint32_t *data, uint32_t entry_edi, uint32_t entry_esi, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
-    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
     uint32_t v = 0u;
     uint32_t rem6 = 0u;
@@ -18,7 +19,7 @@ uint32_t png_convert_to_rfc1123(unsigned char *self, uint32_t *data, uint32_t en
     uint32_t rem3 = 0u;
 if (xi_ld32(self + (528)) == 0u)
     {
-    v = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(pnx_gcall_at(pnx_esp, 0x102c43fcu, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0x1du)));
+    v = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(png_malloc(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(uintptr_t)(self), 0x1du, in_ebx, in_edi, (*out_edx), in_esi, in_edi, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi)));
         xi_st32(self + (528), (uint32_t)(v));
     }
 
@@ -31,7 +32,7 @@ if (xi_ld32(self + (528)) == 0u)
 
     const uint32_t table_addr = (uint32_t)(0x10342f54u + (rem2 * 4u));
     rem3 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(int32_t)((int32_t)(uint32_t)(*(uint8_t *)((char *)(data) + 3u)) % 32)));
-    fn_10312031(0u, XI_CAST(unsigned char *, xi_ld32(self + (528))), 0x103c8458u, rem3, in_ebp, (*out_edx), in_esi, in_esi, (pnx_esp - 0x24u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    fn_10312031(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(uintptr_t)(xi_ld32(self + (528))), 0x103c8458u, in_ebp, (*out_edx), in_esi, in_esi, (pnx_esp - 0x24u), &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
 
     const uint32_t result = xi_ld32(self + (528));
 

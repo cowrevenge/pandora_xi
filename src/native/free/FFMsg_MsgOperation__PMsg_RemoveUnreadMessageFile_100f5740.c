@@ -2,6 +2,8 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FFMsg_MsgOperation__PMsg_RemoveUnreadMessageFile_100f5740.h"
 #include "FFMsg_MsgOperation__PMsg_CheckLimOnReadFolder_shared_step_100f4250.h"
+#include "sqPlayOnlineGetDirectoryName_1030ff10.h"
+#include "sqPlayOnlineGetMessageFileNameBeforeRead_10310422.h"
 
 void FFMsg_MsgOperation__PMsg_RemoveUnreadMessageFile(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -39,13 +41,13 @@ E_100f5740:
 E_100f574e:
         *out_eax = arg1 + 0xc48u;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-        t1 = pnx_gcall_at(pnx_esp, 0x1030ff10u, 0x0u, 0u, 0u, 0u, 4u, 7u, (uint32_t)(uintptr_t)(arg1 + 0xc48u), 0x200u, 0u);
+        t1 = (sqPlayOnlineGetDirectoryName(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
         eax = t1;
 E_100f5763:
         t2 = xi_ld32(XI_PTR(unsigned char *, arg1) + (160));
         *out_ecx = arg1 + 0xe48u;
         pnx_esp = pnx_sp0_src - 0x18u;
-        pnx_gcall_at(pnx_esp, 0x10310422u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t2), (uint32_t)(uintptr_t)(arg1 + 0xe48u));
+        (sqPlayOnlineGetMessageFileNameBeforeRead(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
         t3 = (*out_ecx);
         ecx = t3;
 E_100f5776:
@@ -76,7 +78,7 @@ E_100f57a6:
     *out_eax = eax;
     *out_edx = arg1 + 8u;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t5 = FFMsg_MsgOperation__PMsg_CheckLimOnReadFolder_shared_step(arg2, XI_CAST(unsigned char *, 1u), arg1 + 8u, edx, 0u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t5 = FFMsg_MsgOperation__PMsg_CheckLimOnReadFolder_shared_step(0u, XI_CAST(unsigned char *, (*out_ecx)), arg2, edx, in_esi, in_esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t6 = (*out_edx);
     eax = t5;
     edx = t6;

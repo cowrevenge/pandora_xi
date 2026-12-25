@@ -2,11 +2,11 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiZone_KillAction_1018b7c0.h"
 #include "Scheduler_Kill_10056ef0.h"
+#include "SqsSePlay_10072290.h"
 #include "YmResourceFile_fn_10072fb0_10072fb0.h"
 
-uint32_t XiZone_KillAction(unsigned char *self, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t XiZone_KillAction(unsigned char *self, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -17,7 +17,7 @@ const unsigned char *arg0_addr = pnx_sp0 + (4);
     if (ecx == 0u)
     {
         /* Original leaves eax and edx untouched on this path. */
-        return in_eax;
+        return (*out_eax);
     }
 
     uint32_t eax = arg_0x4;
@@ -37,7 +37,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
        The callee is stdcall and pops 3 words.
        Arguments in source order are: edx, 7, eax.
     */
-    pnx_gcall_at(pnx_esp, 0x10072290u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(edx), 7u, (uint32_t)(uintptr_t)(eax));
+    *out_eax = SqsSePlay(XI_CAST(unsigned char *, (*out_ecx)), edx, 7u, eax, 0u, 0u, 0u, 0u, (pnx_esp - 0x10u), &pnx_callee_edx);
 
     /*
        The callee may have modified the first stack argument slot,
@@ -75,7 +75,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
 
-    (YmResourceFile_fn_10072fb0(eax, &pnx_callee_eax), 0u);
+    *out_eax = (YmResourceFile_fn_10072fb0(eax, (uint32_t *)(uintptr_t)(out_eax)), 0u);
 
     /*
        After FUN_10072fb0 returns with ret 4, the original stack is:
@@ -87,17 +87,17 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
        FUN_10056ef0 is thiscall with ecx = eax and two stack arguments:
        arg1 first, arg2 second.
     */
-    ecx = in_eax;
+    ecx = (*out_eax);
     *out_ecx = ecx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
 
-    (Scheduler_Kill(XI_CAST(unsigned char *, ecx), edx, arg_0xc, edx, (pnx_esp - 0xcu), &pnx_callee_edx), 0u);
+    *out_eax = (Scheduler_Kill(XI_CAST(unsigned char *, ecx), edx, arg_0xc, edx, (pnx_esp - 0xcu), &pnx_callee_edx), 0u);
 
     /*
        The original ends with ret 0xc.  The final eax and edx are
        whatever the last called function left in them.
     */
     pnx_esp = pnx_sp0_src - 0x8u;
-    return in_eax;
+    return (*out_eax);
     return eax;
 }

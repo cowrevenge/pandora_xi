@@ -18,13 +18,13 @@ uint32_t sqshQuadMeshCalcVertexIndices_logic_small_x(uint32_t param1, uint32_t p
     *out_eax = param1;
     *out_esi = param2;
 
-    (sqshQuadMeshCalcVertexIndices_logic_small(param1, XI_CAST(uint32_t *, param2)), 0u);
+    *out_eax = (sqshQuadMeshCalcVertexIndices_logic_small(param1, XI_CAST(uint32_t *, param2)), 0u);
 
     /* Original:
        push esi
        call FUN_102bc6e0
     */
-    (sqshQuadMeshCalcVertexIndices_logic_small_s(param2, 0u, 0u, &pnx_callee_esi), 0u);
+    *out_eax = (sqshQuadMeshCalcVertexIndices_logic_small_s(param2, 0u, 0u, &pnx_callee_esi), 0u);
 
     /* Original restores esi before ret. */
     *out_esi = saved_esi;

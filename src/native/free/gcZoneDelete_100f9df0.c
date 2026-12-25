@@ -27,7 +27,7 @@ if (param == 0u)
     *out_eax = param;
 
     /* Original: push eax; call 0x100f9e10; add esp, 4 */
-    (ntUdpClose(param, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx), 0u);
+    *out_eax = (ntUdpClose(param, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx), 0u);
 
     /* Original: mov al, 1 preserves the upper 24 bits of eax returned by the callee. */
     return ((*out_eax) & 0xFFFFFF00u) | 1u;

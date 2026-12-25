@@ -137,7 +137,7 @@ E_10323d9b:
     xi_st32(pnx_sp0 + (-276), (uint32_t)(eax));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x108u);
-    t12 = fn_10312fd6(eax, (pnx_esp - 0x10u));
+    t12 = fn_10312fd6(eax, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx));
     t13 = (*out_edx);
     if (t12 != 0u)
     {

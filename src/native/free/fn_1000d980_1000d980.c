@@ -73,7 +73,7 @@ uint32_t eax;
     }
 E_1000d980:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t1 = Allocator_Generic(8u, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+    t1 = Allocator_Generic(8u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     eax = t1;
@@ -200,7 +200,7 @@ E_1000da62:
     edx = t29;
 E_1000da68:
     pnx_esp = pnx_sp0_src - 0x18u;
-    operator_delete(ebx, (*out_eax));
+    operator_delete(ebx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
 E_1000da6e:
 L_1000da71: ;
 E_1000da71:

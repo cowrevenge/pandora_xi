@@ -3,6 +3,7 @@
 #include "YmCamera_Execute_1003c8a0.h"
 #include "CMoAttachments_SetCaster_1003b7b0.h"
 #include "CMoAttachments_SetTarget_1003b830.h"
+#include "Mem_AllocFromArea_10028fd0.h"
 #include "XiActor_fn_100852f0_100852f0.h"
 #include "XiActor_fn_10085310_10085310.h"
 #include "YmCameraTask_ctor_1003cc80.h"
@@ -83,7 +84,7 @@ L_1003c900: ;
     t10 = (*out_edx);
     *out_edx = t10;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t11 = pnx_gcall_at(pnx_esp, 0x10028fd0u, 0x0u, 0u, 0u, 0u, 2u, 0xc8u, 4u);
+    t11 = Mem_AllocFromArea(XI_CAST(unsigned char *, (*out_ecx)), 0xc8u, 4u, 0u, in_edi, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t12 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0x14u;
     t13 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t11), t12, (uint32_t *)(uintptr_t)(out_edx)), 0u);

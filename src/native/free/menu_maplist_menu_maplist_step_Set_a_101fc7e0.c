@@ -3,6 +3,7 @@
 #include "menu_maplist_menu_maplist_step_Set_a_101fc7e0.h"
 #include "YkWndListItem_Set_101f4b20.h"
 #include "YkWndList_SetItem_101f7020.h"
+#include "chat_get_channel_label_string_101cbc10.h"
 #include "menu_do_marker_display_enabled_101f7340.h"
 #include "menu_maplist_menu_maplist_step_Set_shared_step_101fc970.h"
 
@@ -254,7 +255,7 @@ E_101fc8e4:
                 *out_ebx = ebx;
                 *out_edx = t23;
                 pnx_esp = pnx_sp0_src - 0x12cu;
-                t24 = pnx_gcall_at(pnx_esp, 0x101cbc10u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(edi), 0u, 0x80808080u, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-304))));
+                t24 = (chat_get_channel_label_string(XI_CAST(unsigned char *, (*out_ecx)), edi, 0u, edx, (pnx_esp - 0x14u), edi, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                 t25 = (*out_edx);
                 xi_st32(pnx_sp0 + (-312), (uint32_t)(t24));
                 xi_st32(pnx_sp0 + (-316), (uint32_t)(0x21u));

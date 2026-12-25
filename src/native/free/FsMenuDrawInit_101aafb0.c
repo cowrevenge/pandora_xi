@@ -15,10 +15,10 @@ void FsMenuDrawInit(uint32_t param_1, uint32_t param_2, uint32_t pnx_sp0_src, ui
 
     if (param_1 == 0x14) {
         if (param_2 == 0) {
-          (FsMenuDrawInit_step_gcConfFlagGet(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx), (pnx_esp - 0x4u), &pnx_callee_ecx, &pnx_callee_edx), 0u);
+          *out_eax = (FsMenuDrawInit_step_gcConfFlagGet(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx), (pnx_esp - 0x4u), &pnx_callee_ecx, &pnx_callee_edx), 0u);
           *out_eax = (uint32_t)(1); return;
         }
-        (FsMenuDrawInit_step_gcConfFlagGet_a(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx), (pnx_esp - 0x4u), &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        *out_eax = (FsMenuDrawInit_step_gcConfFlagGet_a(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx), (pnx_esp - 0x4u), &pnx_callee_ecx, &pnx_callee_edx), 0u);
       }
       *out_eax = (uint32_t)(1); return;
 /* COW_LIFTED END */

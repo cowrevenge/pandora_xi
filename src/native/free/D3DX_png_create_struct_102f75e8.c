@@ -5,6 +5,7 @@
 
 uint32_t D3DX_png_create_struct(uint32_t arg1, uint32_t in_df, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -17,7 +18,7 @@ uint32_t eax;
     esi = 0x40u;
 L_102f7601: ;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = fn_10312fd6(esi, (pnx_esp - 0x8u));
+    t1 = fn_10312fd6(esi, (pnx_esp - 0x8u), &pnx_callee_ecx);
     if (t1 == 0u)
     {
         edx = t1;

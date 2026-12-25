@@ -61,7 +61,7 @@ E_10017d90:
 E_10017da3:
         *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        (sqPlayOnlineGetFixedFormResourceString(XI_CAST(unsigned char *, 4u), edx), 0u);
+        (sqPlayOnlineGetFixedFormResourceString(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
         t1 = (*out_edx);
         edx = t1;
 E_10017db9: ;

@@ -6,10 +6,12 @@
 #include "YkMyroom_fn_100a0080_100a0080.h"
 #include "YmScheduler_LoadAndExecute_10062e20.h"
 #include "YmSePlayBeep_10037c50.h"
+#include "lockstyle_set_101a8030.h"
 
 void YkMyroom_fn_101d52d0(struct YkMyroom *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -114,7 +116,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_ecx = ecx;
     *out_edx = (edx & 0xffffff00u) | (uint8_t)arg2;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t11 = pnx_gcall_at(pnx_esp, 0x101a8030u, 0x0u, 0u, 0u, 0u, 3u, 0u, 1u, 0u);
+    t11 = pnx_gcall(0x101a8030u, 0x6u, 0u, (uint32_t)(uintptr_t)(XI_CAST(unsigned char *, (*out_ecx))), (uint32_t)(uintptr_t)(edx), 3u, 0u, 1u, 1u);
     t12 = (*out_ecx);
     t13 = (*out_edx);
     if ((uint8_t)t11 != 0u) goto L_101d5367;

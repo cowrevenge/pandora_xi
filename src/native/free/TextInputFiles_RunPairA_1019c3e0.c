@@ -23,7 +23,7 @@ uint32_t eax;
 E_1019c3e0:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
-    t1 = (sqPolconSetNonOperationFunc(XI_CAST(unsigned char *, 0x1019c400u), edx), 0u);
+    t1 = (sqPolconSetNonOperationFunc(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     eax = t1;
@@ -31,7 +31,7 @@ E_1019c3e0:
     edx = t3;
 E_1019c3ef:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    (sqPolconSetNonOperationTimeEnable(XI_CAST(unsigned char *, 1u), edx), 0u);
+    (sqPolconSetNonOperationTimeEnable(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
 E_1019c3f6:
     return;
 }

@@ -50,7 +50,7 @@ L_102595a4: ;
 E_102595a4:
     *out_eax = in_eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t1 = Allocator_Generic(0x38u, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+    t1 = Allocator_Generic(0x38u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_edx);
     if (t1 == 0u)
     {
@@ -73,7 +73,7 @@ E_102595b8:
         xi_st32(XI_PTR(unsigned char *, esi) + (28), (uint32_t)(arg3));
         *out_eax = arg1;
         pnx_esp = pnx_sp0_src - 0x10u;
-        t3 = TextInputFiles_AssignCStr(XI_CAST(unsigned char *, esi + 0x20u), arg4, 0u, eax, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        t3 = TextInputFiles_AssignCStr(XI_CAST(unsigned char *, esi + 0x20u), arg4, 0u, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         xi_st32(XI_PTR(unsigned char *, esi) + (44), (uint32_t)(0u));
         xi_st32(XI_PTR(unsigned char *, esi) + (48), (uint32_t)(0u));
         xi_st32(XI_PTR(unsigned char *, esi) + (52), (uint32_t)(arg2));

@@ -177,7 +177,7 @@ E_101141ba:
                     t8 = xi_ld32(XI_PTR(unsigned char *, ebx) + (8));
                     xi_st32(pnx_sp0 + (-36), (uint32_t)(t8));
                     pnx_esp = pnx_sp0_src - 0x20u;
-                    operator_delete(t8, (*out_eax));
+                    *out_eax = operator_delete(t8, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
                     t9 = (*out_ecx);
                     t10 = (*out_edx);
                     ecx = t9;
@@ -195,7 +195,7 @@ E_101141cd:
 ;
             *out_edx = t12 + 1u & 0xfu;
             pnx_esp = pnx_sp0_src - 0x20u;
-            pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291ccu)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t11));   /* kernel32.dll!ReleaseMutex */
+            *out_eax = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291ccu)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t11));   /* kernel32.dll!ReleaseMutex */
             t13 = (*out_edx);
             edx = t13;
             loc_14 = xi_ld32(pnx_sp0 + (-20));
@@ -252,7 +252,7 @@ E_10114225:
 E_1011422e:
             xi_st32(pnx_sp0 + (-32), (uint32_t)(esi));
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-            operator_delete(esi, (*out_eax));
+            *out_eax = operator_delete(esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
             loc_14 = xi_ld32(pnx_sp0 + (-20));
             loc_18 = xi_ld32(pnx_sp0 + (-24));
             loc_1c = xi_ld32(pnx_sp0 + (-28));

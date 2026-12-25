@@ -46,7 +46,7 @@ E_1002db20:
     t1 = arg_0x4 + 2u;
     t2 = arg_0x4;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t3 = Mem_AllocObject(XI_CAST(unsigned char *, t1 * 0xau), t1 * 0xau, 4u, in_edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx));
+    t3 = Mem_AllocObject(XI_CAST(unsigned char *, t1 * 0xau), t1 * 0xau, 4u, in_edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     eax = t3;
     ecx = arg2;
     edx = t1;
@@ -153,7 +153,7 @@ E_1002dbe6:
     }
 E_1002dbf3:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    (YmFreeMem_prefixed(XI_CAST(unsigned char *, eax), edx, (pnx_esp - 0x8u), eax), 0u);
+    (YmFreeMem_prefixed(XI_CAST(unsigned char *, (*out_ecx)), eax, (pnx_esp - 0x8u), eax), 0u);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;

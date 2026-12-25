@@ -59,7 +59,7 @@ L_100eeea7: ;
 E_100eeea7:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t8 = pnx_gcall_at(pnx_esp, 0x1031000du, 0x0u, 0u, 0u, 0u, 0u);
+    t8 = (sqPlayOnlineStoreHandleNameList(XI_CAST(unsigned char *, (*out_ecx)), 0u), 0u);
     xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (79528), (uint32_t)(t8));
     if ((int32_t)xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (79528)) >= 0) goto L_100eef5a;
     eax = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (79528));
@@ -73,7 +73,7 @@ E_100eeed7:
     t6 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (79528));
     *out_eax = t6;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t7 = (sqPlayOnlineStoreHandleNameListCheck(XI_CAST(unsigned char *, t6), 0u), 0u);
+    t7 = (sqPlayOnlineStoreHandleNameListCheck(XI_CAST(unsigned char *, (*out_ecx)), 0u), 0u);
     if (t7 == 0u) goto L_100eef5c;
     eax = t7;
     sf = (int32_t)t7 < 0;
@@ -87,7 +87,7 @@ L_100eef03: ;
 E_100eef03:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t5 = pnx_gcall_at(pnx_esp, 0x1030fff7u, 0x0u, 0u, 0u, 0u, 0u);
+    t5 = (sqPlayOnlineStoreCharacterList(XI_CAST(unsigned char *, (*out_ecx)), 0u), 0u);
     xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (79528), (uint32_t)(t5));
     if ((int32_t)xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (79528)) >= 0) goto L_100eef5a;
     eax = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (79528));
@@ -102,7 +102,7 @@ E_100eef2f:
     *out_eax = (XI_GLOBAL(uint32_t, 0x104df770u));
     t3 = (XI_GLOBAL(uint32_t, 0x104df770u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t4 = (sqPlayOnlineStoreCharacterListCheck(XI_CAST(unsigned char *, t2), 0u), 0u);
+    t4 = (sqPlayOnlineStoreCharacterListCheck(XI_CAST(unsigned char *, (*out_ecx)), 0u), 0u);
     if (t4 == 0u) goto L_100eef5c;
     eax = t4;
     sf = (int32_t)t4 < 0;

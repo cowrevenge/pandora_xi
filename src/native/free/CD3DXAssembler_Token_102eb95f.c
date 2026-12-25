@@ -458,7 +458,7 @@ E_102ebaf0:
         *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-276));
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x120u);
-        t18 = (fn_103128b2((uint32_t)(pnx_sp0_src + (uint32_t)(-276)), (pnx_esp - 0x8u)), 0u);
+        t18 = (fn_103128b2((uint32_t)(pnx_sp0_src + (uint32_t)(-276)), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
         t19 = (*out_edx);
         xi_st32(self + (464), (uint32_t)(t18 - 1u));
         ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-276));

@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t YmMcb_YmMcb_forward_to_YmMcb_call_helper(uint32_t param_1, uint32_t edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_edx);
+uint32_t YmMcb_YmMcb_forward_to_YmMcb_call_helper(uint32_t param_1, uint32_t edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx);

@@ -11,8 +11,8 @@ void FsTextInput_isInputLineOn(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (FsCandidateItem_copy_from(XI_CAST(unsigned char *, (*out_ecx)), XI_CAST(uint32_t *, (*out_eax))), 0u);
-      (FsCandidateItem_set_base_vtable(XI_CAST(uint32_t *, ((uint32_t)(pnx_sp0_src + (uint32_t)(4))))), 0u);
+    *out_eax = (FsCandidateItem_copy_from(XI_CAST(unsigned char *, (*out_ecx)), XI_CAST(uint32_t *, (*out_eax))), 0u);
+      *out_eax = (FsCandidateItem_set_base_vtable(XI_CAST(uint32_t *, ((uint32_t)(pnx_sp0_src + (uint32_t)(4))))), 0u);
       *out_eax = (uint32_t)(1); return;
 /* COW_LIFTED END */
 }

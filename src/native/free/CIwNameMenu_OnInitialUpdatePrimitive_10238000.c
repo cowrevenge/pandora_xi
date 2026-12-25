@@ -44,7 +44,7 @@ uint32_t t1;
     t1 = xi_ld32(self + (8));
     xi_st8(XI_PTR(unsigned char *, t1) + (93), (uint8_t)(0u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x20u);
-    (TextInputFiles_CloseTextInput((XI_GLOBAL(uint32_t, 0x10662da0u)), (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (TextInputFiles_CloseTextInput((XI_GLOBAL(uint32_t, 0x10662da0u)), (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t2 = (*out_edx);
     t3 = xi_ld32(self + (48));
     xi_st32(pnx_sp0 + (-20), (uint32_t)(t3));
@@ -85,5 +85,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x20u);
     t17 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0x10u;
     *out_edx = t17;
-    vulgar_word_dictionary_load_wrapper(0u, t17, in_esi, pnx_esp); return;
+    vulgar_word_dictionary_load_wrapper(0u, 0u, t17, in_esi, pnx_esp); return;
 }

@@ -21,7 +21,7 @@ const unsigned char *saved_esp = pnx_sp0 + (0);
     if (v != 0u)
     {
         /* push eax / call 0x10311bf0 / add esp, 4 */
-        operator_delete(v, 0u);
+        pnx_gcall(0x10311bf0u, 0x1u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(v));
 
         /* mov dword ptr [esi + 0x5c], 0 */
         self->field_0x5c = (uint32_t)(0u);
@@ -33,7 +33,7 @@ const unsigned char *saved_esp = pnx_sp0 + (0);
     if (v != 0u)
     {
         /* push eax / call 0x10311bf0 / add esp, 4 */
-        operator_delete(v, 0u);
+        pnx_gcall(0x10311bf0u, 0x1u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(v));
 
         /* mov dword ptr [esi + 0x60], 0 */
         self->field_0x60 = (uint32_t)(0u);

@@ -5,10 +5,12 @@
 #include "FsConfig_setConfigValue_10193830.h"
 #include "config_flag_set_101938f0.h"
 #include "config_get_value_10193850.h"
+#include "lockstyle_set_101a8030.h"
 
 void ConfigEffectsMenu_OnKeyDown(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -102,21 +104,21 @@ L_1019ba0c: ;
     if (edi == 1u) goto L_1019ba4f;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t23 = pnx_gcall_at(pnx_esp, 0x101a8030u, 0x0u, 0u, 0u, 0u, 3u, 4u, 0u, 0u);
+    t23 = pnx_gcall(0x101a8030u, 0x6u, 0u, (uint32_t)(uintptr_t)(XI_CAST(unsigned char *, (*out_ecx))), (uint32_t)(uintptr_t)(edx), 3u, 4u, 0u, 0u);
     t24 = (*out_edx);
     *out_edx = t24;
     return;
 L_1019ba4f: ;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t25 = pnx_gcall_at(pnx_esp, 0x101a8030u, 0x0u, 0u, 0u, 0u, 3u, 1u, 0u, 0u);
+    t25 = pnx_gcall(0x101a8030u, 0x6u, 0u, (uint32_t)(uintptr_t)(XI_CAST(unsigned char *, (*out_ecx))), (uint32_t)(uintptr_t)(edx), 3u, 1u, 0u, 0u);
     t26 = (*out_edx);
     *out_edx = t26;
     return;
 L_1019ba5d: ;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t27 = pnx_gcall_at(pnx_esp, 0x101a8030u, 0x0u, 0u, 0u, 0u, 3u, 0u, 0u, 0u);
+    t27 = pnx_gcall(0x101a8030u, 0x6u, 0u, (uint32_t)(uintptr_t)(XI_CAST(unsigned char *, (*out_ecx))), (uint32_t)(uintptr_t)(edx), 3u, 0u, 0u, 0u);
     t28 = (*out_edx);
     *out_edx = t28;
     return;

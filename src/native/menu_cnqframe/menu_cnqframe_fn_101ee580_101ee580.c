@@ -45,7 +45,7 @@ E_101ee58b:
         *out_eax = (eax & 0xffffff00u) | (uint8_t)(eax | 0x40u);
         *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-        t1 = xiGetTime(0u, XI_PTRP(unsigned char *, self), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx));
+        t1 = xiGetTime(0u, XI_PTRP(unsigned char *, self), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t2 = (*out_edx);
         self->field_0xb0 = (uint32_t)(t1 + 3u);
 ;

@@ -143,7 +143,7 @@ E_100359ba:
     *out_eax = cow_f2bits(loc_4_f);
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t14 = (YmSoundElem__SetZoneVolume(XI_CAST(unsigned char *, cow_f2bits(loc_4_f)), edx, 0u, (pnx_esp - 0x8u), cow_f2bits(loc_4_f), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t14 = (YmSoundElem__SetZoneVolume(XI_CAST(unsigned char *, (*out_ecx)), cow_f2bits(loc_4_f), 0u, (pnx_esp - 0x8u), cow_f2bits(loc_4_f), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t15 = (*out_edx);
     eax = t14;
     edx = t15;

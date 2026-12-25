@@ -49,7 +49,7 @@ E_101c3e99:
 E_101c3ea0:
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    fn_10312031(0u, XI_CAST(unsigned char *, arg1), 0x1034f7e0u, arg3, in_ebp, edx, in_esi, in_esi, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    fn_10312031((*out_ecx), XI_CAST(unsigned char *, arg1), 0x1034f7e0u, arg3, in_ebp, edx, 0u, 0u, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t1 = (*out_edx);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
@@ -96,7 +96,7 @@ E_101c3ef7:
 E_101c3efe:
     *out_edx = arg1;
     pnx_esp = pnx_sp0_src - 0x8u;
-    fn_10312031(0u, XI_CAST(unsigned char *, arg1), 0x1034f7e0u, 0x1034f7e0u, in_ebp, edx, in_esi, in_esi, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    fn_10312031(0u, XI_CAST(unsigned char *, (*out_ecx)), arg1, 0x1034f7e0u, in_ebp, edx, in_esi, in_esi, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t3 = (*out_edx);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
@@ -107,7 +107,7 @@ L_101c3f19: ;
 E_101c3f19:
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xd0u);
     pnx_esp = pnx_sp0_src - 0x0u;
-    fn_10312031(0u, XI_CAST(unsigned char *, arg1), 0x1037cba0u, (uint32_t)(uintptr_t)(self + 0xd0u), in_ebp, edx, in_esi, in_esi, (pnx_esp - 0x18u), &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    fn_10312031(0u, XI_CAST(unsigned char *, (*out_ecx)), arg1, 0x1037cba0u, in_ebp, edx, in_esi, in_esi, (pnx_esp - 0x18u), &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t4 = (*out_edx);
     edx = t4;
 L_101c3f2c: ;

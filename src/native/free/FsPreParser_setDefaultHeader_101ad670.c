@@ -310,7 +310,7 @@ E_101ad7fa:
     *out_eax = arg1;
     *out_edx = 0u;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t14 = (uint32_t)(uintptr_t)((setHeader_11FsPreParserFPc12FS_CMD_INDEX_native((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 8u), arg1, arg1), 0u));
+    t14 = (uint32_t)(uintptr_t)((setHeader_11FsPreParserFPc12FS_CMD_INDEX_native(XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 8u), arg1), 0u));
     t15 = (*out_edx);
     eax = t14;
     edx = t15;

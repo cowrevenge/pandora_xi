@@ -6,6 +6,7 @@
 uint32_t CCmdQueue_dtor_eh_unwind_2(uint32_t *ebp, uint32_t eax, uint32_t edx, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
+    uint32_t pnx_callee_eax = 0u;
     uint32_t ecx = 0u;
 ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(ebp) + 16u))));
     ecx += 0x38u;
@@ -43,7 +44,7 @@ ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(ebp) +
        Fix: Pass `(*out_edx)` (the current value of edx on entry) as the second argument to cow_fastcall.
     */
     
-    uint32_t result = (CGenericList_dtor(XI_CAST(unsigned char *, ecx), 0u, (*out_edx), 0u, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    uint32_t result = (CGenericList_dtor(XI_CAST(unsigned char *, ecx), (*out_edx), 0u, 0u, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     return result;
     return 0u;
 }

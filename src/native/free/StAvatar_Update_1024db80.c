@@ -11,6 +11,7 @@
 #include "StAvatar_SetViewFromDancerCamera_1024f920.h"
 #include "StAvatar_Start_10250820.h"
 #include "StAvatar_UpdateInput_1024dd30.h"
+#include "StAvatar_update_trigger_items_1024fee0.h"
 #include "StChannel_ApplyItem_10251220.h"
 #include "sqTimerNow_102750b0.h"
 
@@ -186,7 +187,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         *out_ecx = ecx;
         *out_edx = t29;
         pnx_esp = pnx_sp0_src - 0x4u;
-        t30 = (StAvatarFadeUpdate(arg1, t29, (pnx_esp - 0xcu), arg1, t29, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t30 = (StAvatarFadeUpdate(arg1, t29, edi, edx, 0u, (pnx_esp - 0xcu), arg1, t29, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t31 = (*out_ecx);
         t32 = (*out_edx);
         eax = t30;
@@ -241,7 +242,7 @@ L_1024dcd3: ;
     t43 = (*out_edx);
     *out_edx = t43;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t44 = (StAvatarSongUpdate(XI_CAST(unsigned char *, t42), arg1, t40, in_edi, in_esi, 0u, (pnx_esp - 0x18u), arg1, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t44 = (StAvatarSongUpdate(XI_CAST(unsigned char *, t42), arg1, t40, in_edi, in_esi, (pnx_esp - 0x18u), arg1, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t45 = (*out_ecx);
     t46 = (*out_edx);
     *out_ecx = t45;
@@ -257,7 +258,7 @@ L_1024dcd3: ;
     *out_ecx = t51;
     *out_edx = t52;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t53 = pnx_gcall_at(pnx_esp, 0x1024fee0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg1));
+    t53 = (StAvatar_update_trigger_items(0u, XI_CAST(unsigned char *, (*out_ecx)), arg1, eax, ebp, ebx, edi, edx, in_esi, in_of, in_pf, in_sf, in_zf, ebx, edi, in_esi, (pnx_esp - 0x8u), arg1, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t54 = (*out_ecx);
     t55 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0x24u;

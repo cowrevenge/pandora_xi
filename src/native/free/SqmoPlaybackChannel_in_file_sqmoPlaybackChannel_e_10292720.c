@@ -3,7 +3,7 @@
 #include "SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_e_10292720.h"
 #include "sqMemFree_10276110.h"
 
-void SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_e(uint32_t param_1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+void SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_e(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
@@ -14,9 +14,9 @@ void SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_e(uint32_t param_1, uint32_
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if (xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (0))) + (4)) != 0) {
-        sqMemFree(in_eax, 272347732u, 220u, 0u, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        *out_eax = sqMemFree((*out_eax), 272347732u, 220u, 0u, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       }
-      sqMemFree(xi_ld32(XI_PTR(unsigned char *, param_1) + (0)), 0x103bb254u, 0xdd, 0u, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+      *out_eax = sqMemFree(xi_ld32(XI_PTR(unsigned char *, param_1) + (0)), 0x103bb254u, 0xdd, 0u, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0));
       return;
 /* COW_LIFTED END */

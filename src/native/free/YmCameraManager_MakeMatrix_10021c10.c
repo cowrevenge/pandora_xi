@@ -5,6 +5,7 @@
 #include "MathVector_Nop_100279a0.h"
 #include "MathVector_ReturnThis_10027990.h"
 #include "Matrix_Copy_100279f0.h"
+#include "Occlusion_AreAll16FloatsAccepted_1006ca60.h"
 #include "VCalibrate2_fn_10026eb0_10026eb0.h"
 #include "YmCameraManager_fn_100274b0_100274b0.h"
 #include "matrix44_rotate_x_10027b80.h"
@@ -139,7 +140,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0xe4u);
     xi_st32(pnx_sp0 + (-208), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-64))));
     *out_edx = t25;
     pnx_esp = pnx_sp0_src - 0xccu;
-    t26 = pnx_gcall_at(pnx_esp, 0x1006ca60u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-64))), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(in_ebx), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-192))));
+    t26 = Occlusion_AreAll16FloatsAccepted(XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-64)), 0u, edx, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t27 = (*out_edx);
     if ((uint8_t)t26 == 0u)
     {

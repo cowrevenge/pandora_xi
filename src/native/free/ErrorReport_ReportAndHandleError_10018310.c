@@ -54,7 +54,7 @@ E_1001832e:
 E_10018336:
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x8u;
-    (ErrorReport_RegisterCallback((*out_ecx), 0u, 0u, eax, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (ErrorReport_RegisterCallback((*out_ecx), 0u, 0u, eax, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t4 = (*out_edx);
     edx = t4;
 E_1001833b:
@@ -65,7 +65,7 @@ L_10018340: ;
 E_10018340:
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x8u;
-    pnx_gcall_at(pnx_esp, 0x100180d0u, 0x0u, 0u, 0u, 0u, 0u);
+    (ErrorReport_DispatchErrorCode(XI_CAST(unsigned char *, (*out_ecx)), 0u, 0u, edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t5 = (*out_edx);
     edx = t5;
 E_10018345:

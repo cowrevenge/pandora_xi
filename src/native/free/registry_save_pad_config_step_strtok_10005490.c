@@ -98,7 +98,7 @@ E_1000551c:
         *out_eax = eax;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x24u;
-        t6 = (fn_103128b2(eax, (pnx_esp - 0x8u)), 0u);
+        t6 = (fn_103128b2(eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
         t7 = (*out_ecx);
         t8 = (*out_edx);
         if (t6 != 1u)

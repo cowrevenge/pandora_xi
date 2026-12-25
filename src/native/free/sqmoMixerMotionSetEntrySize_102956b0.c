@@ -71,7 +71,7 @@ E_102956d0:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t2 = (chnBlendBuild_forward_helper(XI_CAST(unsigned char *, t1), edx, (pnx_esp - 0x8u), t1), 0u);
+    t2 = (chnBlendBuild_forward_helper(XI_CAST(unsigned char *, (*out_ecx)), t1, (pnx_esp - 0x8u), t1), 0u);
     t3 = (*out_ecx);
     t4 = (*out_edx);
     eax = t2;

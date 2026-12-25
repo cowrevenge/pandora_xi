@@ -11,6 +11,8 @@
 #include "sqMemFree_10276110.h"
 #include "sqMemPoolAlloc_10275da0.h"
 #include "sq_debug_printf_102858b0.h"
+#include "sqimImageTIFFRead_in_file_sqimImageTIFF_102a8010.h"
+#include "sqimImageTIFFRead_in_file_sqimImageTIFF_a_102a7e50.h"
 
 uint32_t sqimImageTIFFRead(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -328,7 +330,7 @@ E_102a6ffd:
 ;
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-62));
     pnx_esp = pnx_sp0_src - 0x54u;
-    t13 = (ntIPtryDHCP_can_position_in_the_file(XI_CAST(unsigned char *, (*out_ecx)), esi, 2u, 3u, (uint32_t)(pnx_sp0_src + (uint32_t)(-62)), in_df, (*out_eax), (uint32_t)(uintptr_t)(edi), t12, esi, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t13 = (ntIPtryDHCP_can_position_in_the_file(XI_CAST(unsigned char *, (*out_ecx)), esi, 2u, 3u, (uint32_t)(pnx_sp0_src + (uint32_t)(-62)), in_df, (uint32_t)(uintptr_t)(edi), t12, esi, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t14 = (*out_edx);
     xi_st32(pnx_sp0 + (-116), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-64))));
     xi_st32(pnx_sp0 + (-120), (uint32_t)(3u));
@@ -336,7 +338,7 @@ E_102a6ffd:
     xi_st32(pnx_sp0 + (-128), (uint32_t)(esi));
     *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-64));
     pnx_esp = pnx_sp0_src - 0x64u;
-    t15 = (ntIPtryDHCP_can_position_in_the_file(XI_CAST(unsigned char *, (*out_ecx)), esi, 2u, 3u, (uint32_t)(pnx_sp0_src + (uint32_t)(-64)), in_df, (*out_eax), (uint32_t)(uintptr_t)(edi), t14, esi, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t15 = (ntIPtryDHCP_can_position_in_the_file(XI_CAST(unsigned char *, (*out_ecx)), esi, 2u, 3u, (uint32_t)(pnx_sp0_src + (uint32_t)(-64)), in_df, (uint32_t)(uintptr_t)(edi), t14, esi, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t16 = (*out_ecx);
     t17 = (*out_edx);
     xi_st32(pnx_sp0 + (-132), (uint32_t)(0x109a286cu));
@@ -345,7 +347,7 @@ E_102a6ffd:
     xi_st32(pnx_sp0 + (-144), (uint32_t)(esi));
     *out_ecx = t16;
     pnx_esp = pnx_sp0_src - 0x74u;
-    t18 = (ntIPtryDHCP_can_position_in_the_file(XI_CAST(unsigned char *, (*out_ecx)), esi, 4u, 4u, 0x109a286cu, in_df, (*out_eax), (uint32_t)(uintptr_t)(edi), t17, esi, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t18 = (ntIPtryDHCP_can_position_in_the_file(XI_CAST(unsigned char *, (*out_ecx)), esi, 4u, 4u, 0x109a286cu, in_df, (uint32_t)(uintptr_t)(edi), t17, esi, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t19 = (*out_ecx);
     xi_st32(pnx_sp0 + (-84), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-24))));
     xi_st32(pnx_sp0 + (-88), (uint32_t)(3u));
@@ -353,7 +355,7 @@ E_102a6ffd:
     xi_st32(pnx_sp0 + (-96), (uint32_t)(esi));
     *out_ecx = t19;
     pnx_esp = pnx_sp0_src - 0x44u;
-    t20 = (ntIPtryDHCP_can_position_in_the_file(XI_CAST(unsigned char *, (*out_ecx)), esi, 2u, 3u, (uint32_t)(pnx_sp0_src + (uint32_t)(-24)), in_df, (*out_eax), (uint32_t)(uintptr_t)(edi), (uint32_t)(pnx_sp0_src + (uint32_t)(-24)), esi, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t20 = (ntIPtryDHCP_can_position_in_the_file(XI_CAST(unsigned char *, (*out_ecx)), esi, 2u, 3u, (uint32_t)(pnx_sp0_src + (uint32_t)(-24)), in_df, (uint32_t)(uintptr_t)(edi), (uint32_t)(pnx_sp0_src + (uint32_t)(-24)), esi, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t21 = (*out_ecx);
     t22 = (*out_edx);
     if (xi_ld16(pnx_sp0 + (-64)) == 0x2au)
@@ -374,7 +376,7 @@ E_102a708c:
     *out_eax = eax;
     *out_ecx = ecx;
     pnx_esp = pnx_sp0_src - 0x48u;
-    t23 = fn_10311f70(XI_CAST(unsigned char *, (*out_ecx)), esi, (*out_eax), (uint32_t)(uintptr_t)(edi), edx, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx));
+    t23 = fn_10311f70(XI_CAST(unsigned char *, (*out_ecx)), esi, (uint32_t)(uintptr_t)(edi), edx, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx));
     t24 = (*out_ecx);
     t25 = (*out_edx);
     xi_st32(pnx_sp0 + (-88), (uint32_t)(0x85u));
@@ -393,7 +395,7 @@ E_102a708c:
     *out_ecx = t27;
     *out_edx = t28;
     pnx_esp = pnx_sp0_src - 0x64u;
-    sq_debug_printf(0x103b379cu, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    *out_eax = sq_debug_printf(0x103b379cu, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t29 = (*out_ecx);
     t30 = (*out_edx);
     t31 = arg_0x8;
@@ -503,7 +505,7 @@ E_102a7172:
     xi_st32(pnx_sp0 + (-84), (uint32_t)(esi));
     *out_edi = (uint32_t)(uintptr_t)(edi);
     pnx_esp = pnx_sp0_src - 0x48u;
-    fn_10311f70(XI_CAST(unsigned char *, (*out_ecx)), esi, (*out_eax), edi, edx, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx));
+    *out_eax = fn_10311f70(XI_CAST(unsigned char *, (*out_ecx)), esi, (uint32_t)(uintptr_t)(edi), edx, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx));
     t51 = (*out_edx);
     t52 = xi_ld32(XI_PTR(unsigned char *, ebx) + (1556));
     xi_st32(pnx_sp0 + (-40), (uint32_t)(t52));
@@ -604,7 +606,7 @@ E_102a723c:
     *out_ecx = t63;
     *out_edx = t64;
     pnx_esp = pnx_sp0_src - 0x5cu;
-    sq_debug_printf(0x103be3e8u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    *out_eax = sq_debug_printf(0x103be3e8u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t65 = (*out_ecx);
     t66 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, ebx) + (0)) == 0u)
@@ -669,7 +671,7 @@ E_102a729a:
     xi_st32(pnx_sp0 + (-84), (uint32_t)(ebx));
     *out_ecx = ecx;
     pnx_esp = pnx_sp0_src - 0x30u;
-    pnx_gcall_at(pnx_esp, 0x102a7e50u, 0x0u, 0u, 0u, 0u, 9u, (uint32_t)(uintptr_t)(ebx), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-80))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-76))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-72))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-68))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-64))), (uint32_t)(uintptr_t)(loc_3c), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-56))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-52))));
+    *out_eax = (sqimImageTIFFRead_in_file_sqimImageTIFF_a(XI_CAST(unsigned char *, (*out_ecx)), ebx, ebx, (uint32_t)(uintptr_t)(edi), edx, (pnx_esp - 0x28u), ebx, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t71 = (*out_ecx);
     ecx = t71;
 L_102a72a8: ;
@@ -715,7 +717,7 @@ E_102a72a2:
     xi_st32(pnx_sp0 + (-84), (uint32_t)(ebx));
     *out_ecx = ecx;
     pnx_esp = pnx_sp0_src - 0x30u;
-    pnx_gcall_at(pnx_esp, 0x102a8010u, 0x0u, 0u, 0u, 0u, 9u, (uint32_t)(uintptr_t)(ebx), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-80))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-76))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-72))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-68))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-64))), (uint32_t)(uintptr_t)(loc_3c), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-56))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-52))));
+    *out_eax = (sqimImageTIFFRead_in_file_sqimImageTIFF(XI_CAST(unsigned char *, (*out_ecx)), ebx, edx, esi, (pnx_esp - 0x28u), ebx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t72 = (*out_ecx);
     ecx = t72;
     goto L_102a72a8;

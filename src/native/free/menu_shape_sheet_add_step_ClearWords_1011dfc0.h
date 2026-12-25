@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void menu_shape_sheet_add_step_ClearWords(uint32_t param_1, uint32_t *out_eax, uint32_t *out_edx);
+void menu_shape_sheet_add_step_ClearWords(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi);

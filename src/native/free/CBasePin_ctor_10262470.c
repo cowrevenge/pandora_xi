@@ -10,6 +10,7 @@ uint32_t CBasePin_ctor(unsigned char *self, uint32_t arg0, uint32_t arg1, uint32
 {
     uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
 (void)arg3;
 
@@ -41,7 +42,7 @@ uint32_t CBasePin_ctor(unsigned char *self, uint32_t arg0, uint32_t arg1, uint32
         n = n + 1u;
 
         uint32_t size = n + n;
-        uint32_t dst = Allocator_Generic(size, 0u, (pnx_esp - 0x8u), &pnx_callee_edx);
+        uint32_t dst = Allocator_Generic(size, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
 
         xi_st32(self + (20), (uint32_t)(dst));
 

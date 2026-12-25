@@ -3,6 +3,7 @@
 #include "cmd_nominate_10079420.h"
 #include "FsPreParser_get_currentIndex_101ad830.h"
 #include "cmd_chat_prepare_text_1018fb30.h"
+#include "gcSwitchProposal_100f8cc0.h"
 
 uint32_t cmd_nominate(uint32_t pnx_entry, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -184,7 +185,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x454u);
     xi_st32(pnx_sp0 + (-1144), (uint32_t)(t7));
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-1024));
     pnx_esp = pnx_sp0_src - 0x470u;
-    pnx_gcall_at(pnx_esp, 0x100f8cc0u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t7), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-1024))));
+    gcSwitchProposal(XI_CAST(unsigned char *, (*out_ecx)), t7, (uint32_t)(pnx_sp0_src + (uint32_t)(-1024)), in_df, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t8 = (*out_edx);
     *out_ebx = xi_ld32(pnx_sp0 + (-1120));
     *out_esi = xi_ld32(pnx_sp0 + (-1124));
@@ -787,7 +788,7 @@ E_10079790:
     xi_st32(pnx_sp0 + (-1136), (uint32_t)(t9));
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x468u;
-    pnx_gcall_at(pnx_esp, 0x100f8cc0u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t9), 0u);
+    gcSwitchProposal(XI_CAST(unsigned char *, (*out_ecx)), t9, 0u, in_df, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t10 = (*out_edx);
     *out_ebx = xi_ld32(pnx_sp0 + (-1120));
     *out_esi = xi_ld32(pnx_sp0 + (-1124));

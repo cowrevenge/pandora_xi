@@ -3,6 +3,7 @@
 #include "YkWndPartySolo1_fn_10204940_10204940.h"
 #include "YkPartyListBase_IsParty_102031f0.h"
 #include "YkWndListItem_Set_101f4b20.h"
+#include "chat_get_channel_label_string_101cbc10.h"
 #include "gcGroupChangeSet2_10203190.h"
 
 uint32_t YkWndPartySolo1_fn_10204940(struct YkWndPartySolo1 *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
@@ -147,7 +148,7 @@ L_102049f0: ;
             *out_eax = eax;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x10u;
-            t13 = pnx_gcall_at(pnx_esp, 0x101cbc10u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(eax), 0u, 0x80808080u, (uint32_t)(uintptr_t)(in_ebp));
+            t13 = (chat_get_channel_label_string(XI_CAST(unsigned char *, (*out_ecx)), eax, 0u, edx, (pnx_esp - 0x14u), eax, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t14 = (*out_edx);
             pnx_esp = pnx_sp0_src - 0xcu;
             t15 = (YkWndListItem_Set(XI_CAST(unsigned char *, arg1), 3u, 0x23u, t13, 0x80808080u, t14, (uint32_t *)(uintptr_t)(out_edx)), 0u);

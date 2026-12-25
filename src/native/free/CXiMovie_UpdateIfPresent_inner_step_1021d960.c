@@ -20,7 +20,7 @@ const uint32_t obj = xi_ld32(self + (20));
 
     /* Original: push eax; call dword ptr [ecx + 0x1c]
        No caller-side stack cleanup is present, so the callee pops the argument. */
-    pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(obj));
+    *out_eax = pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(obj));
 
 
     /* test eax, eax / jge: signed comparison */

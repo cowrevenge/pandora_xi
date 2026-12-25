@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void YmResource_fn_10176fe0(uint32_t param_1, uint32_t *out_eax, uint32_t *out_edx);
+void YmResource_fn_10176fe0(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi);

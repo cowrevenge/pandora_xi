@@ -73,7 +73,7 @@ E_101956f0:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t1 = pnx_gcall_at(pnx_esp, 0x10310e30u, 0x0u, 0u, 0u, 0u, 0u);
+    t1 = (pol_viewer_api_slot_e2c(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     eax = t1;
@@ -94,7 +94,7 @@ E_10195707:
         *out_ecx = ecx;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-        t4 = pnx_gcall_at(pnx_esp, 0x10310e3bu, 0x0u, 0u, 0u, 0u, 0u);
+        t4 = (pol_viewer_api_slot_e30(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
         t5 = (*out_ecx);
         t6 = (*out_edx);
         eax = t4;
@@ -128,7 +128,7 @@ E_1019576c:
     self->field_0x8 = (uint8_t)(0u);
 ;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    pnx_gcall_at(pnx_esp, 0x10310e5cu, 0x0u, 0u, 0u, 0u, 0u);
+    (pol_viewer_api_slot_e3c(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
 E_10195775:
     *out_ebx = in_ebx;
     *out_esi = in_esi;
@@ -151,7 +151,7 @@ E_10195727:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t10 = (FsConfig_fn_10195780(0u, esi + 0x10u, (pnx_esp - 0x8u)), 0u);
+    t10 = (FsConfig_fn_10195780(0u, esi + 0x10u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
     t11 = (*out_ecx);
     t12 = (*out_edx);
     eax = t10;

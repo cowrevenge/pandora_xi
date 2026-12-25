@@ -6,11 +6,14 @@
 
 uint32_t CD3DXCodec_X1R5G5B5_scalar_deleting_dtor(unsigned char *self, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t esi, uint32_t saved_edx, uint32_t saved_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
 /* 102e57db: mov esi, ecx */
     /* The original keeps ecx unchanged here, and the first call is a fastcall-style
        thunk with the object pointer in ecx.  edx is whatever the caller left there. */
-    (CD3DXCodec_dtor((uint32_t)(uintptr_t)(self), 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (CD3DXCodec_dtor((uint32_t)(uintptr_t)(self), 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
 
     /* 102e57e2: test byte ptr [esp + 8], 1
        After the initial push esi, [esp + 8] is the first stack argument. */
@@ -20,7 +23,7 @@ uint32_t CD3DXCodec_X1R5G5B5_scalar_deleting_dtor(unsigned char *self, uint32_t 
            102e57ea: call 0x10311bf0
            102e57ef: pop ecx
            Caller pops the one 4-byte argument. */
-        operator_delete((uint32_t)(uintptr_t)(self), 0u);
+        operator_delete((uint32_t)(uintptr_t)(self), (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx);
 
         /* The original restores ecx from the pushed value.  ecx is not compared,
            but this keeps the visible register state faithful. */

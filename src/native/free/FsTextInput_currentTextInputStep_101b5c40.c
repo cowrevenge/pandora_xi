@@ -3,15 +3,14 @@
 #include "FsTextInput_currentTextInputStep_101b5c40.h"
 #include "FsTextInput_get_wordCompletionOn_101b6e90.h"
 
-uint32_t FsTextInput_currentTextInputStep(uint32_t eax, uint32_t edx, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t FsTextInput_currentTextInputStep(uint32_t eax, uint32_t edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t EAX_new = 0u;
 uint8_t al;
 
     /* call 0x101b6e90 (cdecl, caller pops) */
-    (FsTextInput_get_wordCompletionOn((uint32_t *)(uintptr_t)(0u), &pnx_callee_eax), 0u);
-    eax = in_eax;
+    *out_eax = (FsTextInput_get_wordCompletionOn((uint32_t *)(uintptr_t)(0u), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    eax = (*out_eax);
 
     /* dec al */
     al = (uint8_t)(al - 1u);
@@ -80,7 +79,7 @@ uint8_t al;
           So final EAX is 1 if CF was 0, else 0.
           CF was 0 iff (AL_after_call - 1) == 0, i.e., AL_after_call == 1.
           
-          So result is 1 if (in_eax & 0xFF) == 1, else 0.
+          So result is 1 if ((*out_eax) & 0xFF) == 1, else 0.
           
           What about EDX? The original instructions do not touch EDX. 
           The callee might have touched it. We must preserve whatever the callee left in EDX.
@@ -89,25 +88,25 @@ uint8_t al;
           The prompt says: "Leave in eax and edx exactly what the original leaves... assign (*out_edx) = <value> in cow_fn before returning."
           
           If I just return the calculated value for EAX, and leave EDX alone (as it was updated by the call), that should be correct.
-          However, `cow_cdecl` might not automatically update `in_eax` and `(*out_edx)` in a way that persists if I overwrite them locally? 
+          However, `cow_cdecl` might not automatically update `(*out_eax)` and `(*out_edx)` in a way that persists if I overwrite them locally? 
           The example shows reading `(*out_ecx)` and returning a value. It doesn't show calling another function.
           
           Let's look at the recompiler code provided:
           `REGS_STORE; f_101b6e90(g); REGS_LOAD;`
           This implies that after the call, `eax` and `edx` (and others) are loaded from `g`.
-          So I should read `in_eax` after the call to get AL.
+          So I should read `(*out_eax)` after the call to get AL.
           And `(*out_edx)` is already in `g`. I don't need to change it unless my logic does. My logic doesn't touch EDX.
           
           So:
           1. Call callee.
-          2. Read `in_eax` to get the return value's AL.
+          2. Read `(*out_eax)` to get the return value's AL.
           3. Compute result based on AL == 1.
           4. Return result.
           5. Ensure `(*out_edx)` is whatever it was after the call (which it is, since we don't touch it).
     */
 
-    /* After cow_cdecl, in_eax holds the return value of FUN_101b6e90 */
-    uint8_t al_val = (uint8_t)(in_eax & 0xFFu);
+    /* After cow_cdecl, (*out_eax) holds the return value of FUN_101b6e90 */
+    uint8_t al_val = (uint8_t)((*out_eax) & 0xFFu);
     
     /* Determine result: 1 if al_val == 1, else 0 */
     uint32_t result = (al_val == 1u) ? 1u : 0u;

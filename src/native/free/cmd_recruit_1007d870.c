@@ -89,7 +89,7 @@ L_1007d8a4: ;
     if (eax != 0u) goto L_1007d8d5;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t7 = gcConfSet2(0xbu, 1u, (pnx_esp - 0xcu), &pnx_callee_eax);
+    t7 = gcConfSet2(0xbu, 1u, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx));
     t8 = (*out_edx);
     eax = t7;
     edx = t8;
@@ -116,7 +116,7 @@ L_1007d8d5: ;
     if (eax != 0u) goto L_1007d89d;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t9 = gcConfSet2(0xbu, eax, (pnx_esp - 0xcu), &pnx_callee_eax);
+    t9 = gcConfSet2(0xbu, eax, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx));
     t10 = (*out_edx);
     if ((uint8_t)t9 == 1u)
     {

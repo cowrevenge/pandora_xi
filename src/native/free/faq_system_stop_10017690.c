@@ -133,7 +133,7 @@ E_100176e3:
         eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10456a50u));
 E_100176ec:
         pnx_esp = pnx_sp0_src - 0x0u;
-        (sqPolSetReturnValue(XI_CAST(unsigned char *, 0u), edx), 0u);
+        (sqPolSetReturnValue(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
 E_100176f3: ;
     }
 E_100176f4:

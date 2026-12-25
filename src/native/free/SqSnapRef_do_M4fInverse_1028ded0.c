@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1028ded0.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqSnapRef_do_M4fInverse_1028ded0.h"
+#include "M4fInverse_1027f100.h"
 #include "M4fTransform_1027ef40.h"
 #include "M4fTranspose_1027f090.h"
 #include "SqVec_Normalize_10274910.h"
@@ -147,7 +148,7 @@ E_1028df22:
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-192));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x100u);
 
-    t4 = pnx_gcall_at(pnx_esp, 0x1027f100u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-192))), (uint32_t)(uintptr_t)(t3));
+    t4 = M4fInverse(XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-192)), t3, ebx, edi, edx, esi, 0u, (pnx_esp - 0xcu), t3, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     eax = t4;
     esi = t3;
 E_1028df34:

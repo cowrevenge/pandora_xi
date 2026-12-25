@@ -42,7 +42,7 @@ E_103217d0:
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
 
-    t1 = free_NLG_Notify1_10316675(XI_CAST(unsigned char *, arg3), arg3, arg3, arg1, 0u, &pnx_callee_ebx);
+    t1 = free_NLG_Notify1_10316675(XI_CAST(unsigned char *, arg3), arg3, arg3, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     eax = t1;
@@ -81,7 +81,7 @@ E_1032180f:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
 
-    t6 = free_NLG_Notify1_10316675(XI_CAST(unsigned char *, ecx), ecx, ecx, eax, 0u, &pnx_callee_ebx);
+    t6 = free_NLG_Notify1_10316675(XI_CAST(unsigned char *, ecx), ecx, ecx, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx);
     t7 = (*out_edx);
     eax = t6;
     edx = t7;

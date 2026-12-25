@@ -53,7 +53,7 @@ L_101c392c: ;
     xi_st32(pnx_sp0 + (-320), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xc4u));
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x12cu;
-    (TextInputFiles_AllocZeroed((uint32_t)(uintptr_t)(self + 0xc4u), XI_CAST(unsigned char *, t4), 0x1037cc98u, in_edi, in_df, eax, edi, edx, 0u, edi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    (TextInputFiles_AllocZeroed(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(uintptr_t)(self + 0xc4u), t4, in_df, eax, edi, edx, in_esi, edi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t5 = (*out_edx);
     xi_st32(pnx_sp0 + (-292), (uint32_t)(0x10337200u));
     xi_st32(pnx_sp0 + (-312), (uint32_t)(0x1037ccb0u));

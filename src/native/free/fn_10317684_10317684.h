@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t fn_10317684(uint32_t ebp, uint32_t ebx, uint32_t esi, uint32_t in_eax, uint32_t *out_ebx, uint32_t *out_esi);
+uint32_t fn_10317684(uint32_t ebp, uint32_t ebx, uint32_t esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_esi);

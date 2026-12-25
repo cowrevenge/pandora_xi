@@ -38,14 +38,14 @@ uint32_t eax;
         goto L_10135c5f;
     }
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (CTkEquip_do_moveCursor(0u, XI_CAST(unsigned char *, arg1), arg1, zf, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx), 0u);
+    (CTkEquip_do_moveCursor(0u, XI_CAST(unsigned char *, (*out_ecx)), arg1, zf, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx), 0u);
     return;
 L_10135c5f: ;
     if (eax != 1u) goto L_10135d5d;
     if (xi_ld16(self + (32)) != 0u) goto L_10135c84;
     eax = (eax & 0xffff0000u) | xi_ld16(self + (32));
     pnx_esp = pnx_sp0_src - 0x10u;
-    (CTkEquip_do_moveCursor(0u, XI_CAST(unsigned char *, arg1), arg1, zf, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx), 0u);
+    (CTkEquip_do_moveCursor(0u, XI_CAST(unsigned char *, (*out_ecx)), arg1, zf, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx), 0u);
     return;
 L_10135c84: ;
     if ((int16_t)xi_ld16(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (88)) < 0)

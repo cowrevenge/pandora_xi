@@ -59,7 +59,7 @@ E_101c09b0:
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-512));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x218u);
-    t1 = pnx_gcall_at(pnx_esp, 0x1030ff10u, 0x0u, 0u, 0u, 0u, 0u);
+    t1 = (sqPlayOnlineGetDirectoryName(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     t2 = (*out_edx);
     eax = t1;
     edx = t2;
@@ -90,7 +90,7 @@ E_101c09e8:
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x210u;
-    t9 = pnx_gcall_at(pnx_esp, 0x103113a5u, 0x0u, 0u, 0u, 0u, 0u);
+    t9 = (pol_viewer_api_slot_11bc(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     t10 = (*out_ecx);
     t11 = (*out_edx);
     eax = t9;
@@ -123,7 +123,7 @@ E_101c0a15:
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x210u;
-    t13 = pnx_gcall_at(pnx_esp, 0x1031139au, 0x0u, 0u, 0u, 0u, 0u);
+    t13 = (pol_viewer_api_slot_11b8(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     t14 = (*out_ecx);
     t15 = (*out_edx);
     eax = t13;

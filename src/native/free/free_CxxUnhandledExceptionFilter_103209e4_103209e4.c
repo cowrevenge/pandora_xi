@@ -63,7 +63,7 @@ E_10320a10:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
 
-    t4 = free_ValidateExecute_10324cbe(eax, (*out_eax), 0u, (*out_eax), 0u, 0u, &pnx_callee_esi);
+    t4 = free_ValidateExecute_10324cbe(eax, (*out_eax), 0u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_esi);
     t5 = (*out_edx);
     edx = t5;
     loc_8 = eax;

@@ -106,7 +106,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     *out_edx = t18;
     t19 = (XI_GLOBAL(uint32_t, 0x1099aeacu));
     pnx_esp = pnx_sp0_src - 0x0u;
-    pnx_gcall_at(pnx_esp, 0x1026db44u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t19), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-8))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-4))));
+    *out_eax = pnx_gcall_at(pnx_esp, 0x1026db44u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t19), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-8))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-4))));
     t20 = (*out_ecx);
     t21 = (*out_edx);
     eax = 0u;

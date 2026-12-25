@@ -6,6 +6,7 @@
 #include "KaHelpMes_Draw_step_KaCompassInit_10220f40.h"
 #include "KaHelpMes_Draw_step_KaCompassInit_a_10220ef0.h"
 #include "KaHelpMes_char_width_10221770.h"
+#include "KaHelpMes_next_char_to_sq_1011d050.h"
 #include "font_draw_glyph_1011bba0.h"
 
 void KaHelpMes_Draw(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -172,7 +173,7 @@ E_102215af:
                     xi_st32(pnx_sp0 + (-88), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-68))));
                     *out_eax = eax;
                     pnx_esp = pnx_sp0_src - 0x4cu;
-                    t15 = pnx_gcall_at(pnx_esp, 0x1011d050u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-68))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-84))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-80))));
+                    t15 = KaHelpMes_next_char_to_sq(XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-68)), (*out_edx), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
                     xi_st32(pnx_sp0 + (-88), (uint32_t)(0x3f800000u));
                     xi_st32(pnx_sp0 + (-92), (uint32_t)(0x3f800000u));
                     t16 = xi_ld32(pnx_sp0 + (-64));

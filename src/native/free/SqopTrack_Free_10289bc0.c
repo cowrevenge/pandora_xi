@@ -4,7 +4,7 @@
 #include "SqopTrack_Reset_10289b60.h"
 #include "sqMemFree_10276110.h"
 
-void SqopTrack_Free(uint32_t param_1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+void SqopTrack_Free(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
@@ -15,9 +15,9 @@ void SqopTrack_Free(uint32_t param_1, uint32_t in_eax, uint32_t pnx_sp0_src, uin
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if (xi_ld32(XI_PTR(unsigned char *, param_1) + (12)) != 0) {
-        sqMemFree(in_eax, 272340504u, 105u, 0u, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        *out_eax = sqMemFree((*out_eax), 272340504u, 105u, 0u, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       }
-      (SqopTrack_Reset(XI_CAST(uint32_t *, param_1)), 0u);
+      *out_eax = (SqopTrack_Reset(XI_CAST(uint32_t *, param_1)), 0u);
       return;
 /* COW_LIFTED END */
 }

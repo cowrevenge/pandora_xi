@@ -5,6 +5,7 @@
 #include "SqgxContext_SetFloat76C_102833c0.h"
 #include "SqgxLighting_ApplyLighting_102a34f0.h"
 #include "SqsdPassTest_TestSeparationHalf_102a1fc0.h"
+#include "Texture_BindFromObject_10298c70.h"
 #include "sqDrawableDraw_10285870.h"
 #include "sqgxAmbient_102833a0.h"
 #include "sqgxBlendAdd_102826e0.h"
@@ -150,7 +151,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
     *out_ecx = t17;
     *out_edx = t18;
     pnx_esp = pnx_sp0_src - 0x30u;
-    (sqgxTextureDecal(0u), 0u);
+    *out_eax = (sqgxTextureDecal(0u), 0u);
     t19 = (*out_ecx);
     t20 = (*out_edx);
     xi_st32(pnx_sp0 + (-56), (uint32_t)(arg1 + 0x14u));
@@ -189,7 +190,7 @@ E_102b2d80:
         *out_ecx = ecx;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x10u;
-        t24 = pnx_gcall_at(pnx_esp, 0x10298c70u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-24))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-20))));
+        t24 = (Texture_BindFromObject(XI_CAST(unsigned char *, (*out_ecx)), esi, edx, (pnx_esp - 0x10u), esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t25 = (*out_ecx);
         t26 = (*out_edx);
         *out_ecx = t25;
@@ -257,7 +258,7 @@ E_102b2da5:
     t54 = (*out_ecx);
     t55 = (*out_edx);
     xi_st32(pnx_sp0 + (-64), (uint32_t)(0u));
-    (sqgxTextureDecal(0u), 0u);
+    *out_eax = (sqgxTextureDecal(0u), 0u);
 L_102b2def: ;
 E_102b2def:
     *out_esi = xi_ld32(pnx_sp0 + (-20));

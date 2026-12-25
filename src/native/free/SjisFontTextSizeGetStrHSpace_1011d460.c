@@ -132,7 +132,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x28u);
         }
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0x1cu;
-        t13 = (XiString_dtor((uint32_t)(pnx_sp0_src + (uint32_t)(-12)), eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t13 = (XiString_dtor((uint32_t)(pnx_sp0_src + (uint32_t)(-12)), eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         t14 = (*out_edx);
         t15 = arg_0x8 + 1u;
         t16 = xi_ld8(XI_PTR(unsigned char *, esi) + (0));

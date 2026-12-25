@@ -40,7 +40,7 @@ uint32_t eax;
     {
         eax = t1;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        operator_delete(eax, (*out_eax));
+        *out_eax = (uint32_t)(uintptr_t)(operator_delete(eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)));
         t2 = (*out_ecx);
         t3 = (*out_edx);
         xi_st32(self + (12), (uint32_t)(0u));
@@ -52,7 +52,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         t4 = xi_ld32(self + (8)) * 0x54u;
         t5 = xi_ld32(self + (8));
         pnx_esp = pnx_sp0_src - 0x8u;
-        t6 = Allocator_Generic(t4, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+        t6 = Allocator_Generic(t4, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t7 = (*out_edx);
         if (t6 == 0u)
         {
@@ -103,7 +103,7 @@ L_101fe900: ;
         eax = t10;
         edx = t11;
         pnx_esp = pnx_sp0_src - 0x8u;
-        (YkWndTrackMenu_do_Set((unsigned char *)(uintptr_t)(uintptr_t)(self), eax, 0x80509050u, 0xffffffffu, edx, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        *out_eax = (uint32_t)(uintptr_t)((YkWndTrackMenu_do_Set((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, 0x80509050u, 0xffffffffu, edx, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
         t12 = (*out_edx);
         edx = t12;
     }

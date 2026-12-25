@@ -10,6 +10,7 @@ void YkWndMessageList_YkWndMessageList_Close(struct YkWndMessageList *self, uint
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -79,7 +80,7 @@ L_10200cbb: ;
     self->field_0x45 = (uint8_t)(0x18u);
 ;
     *out_edx = t10;
-    (YkWndMessageList_YkWndMessageList_free_lists((uint32_t)(uintptr_t)(self), eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (YkWndMessageList_YkWndMessageList_free_lists((uint32_t)(uintptr_t)(self), (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t11 = (*out_edx);
     if ((XI_GLOBAL(uint32_t, 0x105781f8u)) != 0u)
     {

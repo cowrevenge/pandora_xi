@@ -9,6 +9,7 @@
 #include "gcMainGetActivityCount_100f0630.h"
 #include "gcMainIncActivityCounter_100f0610.h"
 #include "gcZoneSendClientGameStatus_100fc7f0.h"
+#include "gcZoneSendQueSearch_100fc3c0.h"
 #include "ntSysGetCliExCode_100da550.h"
 #include "ntSysGetSrvExCode_100da530.h"
 
@@ -109,7 +110,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         *out_ecx = ecx;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x8u;
-        t9 = pnx_gcall_at(pnx_esp, 0x100fc3c0u, 0x0u, 0u, 0u, 0u, 3u, 0xe0u, 0u, 0u);
+        t9 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 0xe0u, 0u, 0u, (*out_ecx), edi, edx, edx, 0xe0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t10 = (*out_ecx);
         t11 = (*out_edx);
         if (t9 == 0u)
@@ -180,7 +181,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         t35 = (*out_ecx);
         t36 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
         xi_st32(XI_PTR(unsigned char *, t36) + (105804), (uint32_t)(t34));
-        t37 = pnx_gcall_at(pnx_esp, 0x100fc7f0u, 0x0u, 0u, 0u, 0u, 0u);
+        t37 = gcZoneSendClientGameStatus(XI_CAST(unsigned char *, (*out_ecx)), edx, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         eax = t37;
     }
     return (eax & 0xffffff00u) | 1u;

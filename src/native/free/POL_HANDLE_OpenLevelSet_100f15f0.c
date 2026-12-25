@@ -3,6 +3,8 @@
 #include "POL_HANDLE_OpenLevelSet_100f15f0.h"
 #include "POL_PossibleCheck_100f1410.h"
 #include "sqPlayOnlineGetActiveHandleNameNumber_10310070.h"
+#include "sqPlayOnlineGetHandleNameInfo_1030ffb5.h"
+#include "sqPlayOnlineSetHandleNameInfo_1030ffc0.h"
 
 uint32_t POL_HANDLE_OpenLevelSet(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -42,7 +44,7 @@ E_100f15f0:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2cu);
-    t1 = POL_PossibleCheck(XI_CAST(unsigned char *, 1u), 1u, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t1 = POL_PossibleCheck(XI_CAST(unsigned char *, (*out_ecx)), 1u, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if ((uint8_t)t1 != 0u)
@@ -62,7 +64,7 @@ E_100f160a:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2cu);
-    t4 = pnx_gcall_at(pnx_esp, 0x10310070u, 0x0u, 0u, 0u, 0u, 0u);
+    t4 = (sqPlayOnlineGetActiveHandleNameNumber(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     t5 = (*out_ecx);
     t6 = (*out_edx);
     if ((int32_t)t4 >= 0)
@@ -82,7 +84,7 @@ E_100f161a:
     xi_st32(pnx_sp0 + (-52), (uint32_t)(esi));
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-40));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2cu);
-    t7 = pnx_gcall_at(pnx_esp, 0x1030ffb5u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-40))));
+    t7 = (sqPlayOnlineGetHandleNameInfo(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     if ((int32_t)t7 < 0)
     {
         eax = t7;
@@ -103,7 +105,7 @@ E_100f1641:
     xi_st32(pnx_sp0 + (-16), (uint32_t)(t9));
     *out_eax = t9;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2cu);
-    t10 = pnx_gcall_at(pnx_esp, 0x1030ffc0u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-40))));
+    t10 = (sqPlayOnlineSetHandleNameInfo(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     eax = t10;
 L_100f1664: ;
 E_100f1664:

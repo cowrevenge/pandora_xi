@@ -166,7 +166,7 @@ E_10110d13:
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
         t9 = (FDtDataSet_empty_b(), 0u);
         t10 = (*out_edx);
-        t11 = operator_delete(loc_4, (*out_eax));
+        t11 = operator_delete(loc_4, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
         t12 = (*out_edx);
         eax = t11;
         edx = t12;
@@ -197,7 +197,7 @@ E_10110d3b:
         ecx = xi_ld32(self + (76));
 E_10110d42:
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-        t15 = FDtQuestionNode_dtor_inner_step(XI_CAST(unsigned char *, ecx), (uint32_t)(uint8_t)(1u));
+        t15 = FDtQuestionNode_dtor_inner_step(XI_CAST(unsigned char *, ecx), (uint32_t)(uint8_t)(1u), (pnx_esp - 0x8u));
         t16 = (*out_edx);
         eax = t15;
         edx = t16;

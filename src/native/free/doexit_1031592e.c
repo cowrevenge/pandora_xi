@@ -49,7 +49,7 @@ uint32_t eax;
     }
 E_1031592e:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t1 = (uint32_t)(uintptr_t)((free_lockexit_103159d3((uint32_t)(uintptr_t)(self), eax, 0u, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t1 = (uint32_t)(uintptr_t)((free_lockexit_103159d3((uint32_t)(uintptr_t)(self), eax, 0u, 0u, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if ((XI_GLOBAL(uint32_t, 0x109b2704u)) != 1u)

@@ -15,6 +15,7 @@ void KaMenuMagicSortSubA_update_cursor_help(unsigned char *self, uint32_t arg1, 
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x24u;
 uint32_t eax;
@@ -116,7 +117,7 @@ L_101e0253: ;
         xi_st32(pnx_sp0 + (-28), (uint32_t)(esi));
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0x18u;
-        t4 = (CTkMenuResource_get_entry((XI_GLOBAL(uint32_t, 0x106631e8u)), esi, eax, ebp, in_ebx, edi, esi, (pnx_esp - 0x8u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t4 = (CTkMenuResource_get_entry((XI_GLOBAL(uint32_t, 0x106631e8u)), esi, ebp, in_ebx, edi, esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         t5 = (*out_edx);
         if (t4 == 0u)
         {

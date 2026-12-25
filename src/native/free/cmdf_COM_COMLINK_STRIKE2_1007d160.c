@@ -46,7 +46,7 @@ E_1007d179:
     *out_eax = eax;
     *out_edx = t3;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t4 = gcGroupStrike2Set(XI_CAST(unsigned char *, 1u), t3, t3, 0u, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t4 = gcGroupStrike2Set(XI_CAST(unsigned char *, (*out_ecx)), 1u, t3, 0u, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t5 = (*out_edx);
     if ((uint8_t)t4 == 1u)
     {

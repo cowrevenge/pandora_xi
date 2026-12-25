@@ -112,7 +112,7 @@ E_101142ac:
 E_101142b5:
                 t10 = xi_ld32(XI_PTR(unsigned char *, esi) + (8));
                 pnx_esp = pnx_sp0_src - 0xcu;
-                operator_delete(t10, (*out_eax));
+                operator_delete(t10, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
                 t11 = (*out_ecx);
                 ecx = t11;
             }

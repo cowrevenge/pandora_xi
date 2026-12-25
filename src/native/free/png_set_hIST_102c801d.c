@@ -55,7 +55,7 @@ E_102c8036:
 L_102c8065: ;
 E_102c8065:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-            (png_warning(0u, arg1, loc_c, eax, in_esi, in_esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            *out_eax = (png_warning(0u, arg1, loc_c, eax, in_esi, in_esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         }
     }
 L_102c80a6: ;

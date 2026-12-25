@@ -4526,7 +4526,7 @@ E_10020090:
 E_1002009e:
                         *out_edx = edx;
                         pnx_esp = pnx_sp0_src - 0x1f0u;
-                        pnx_gcall_at(pnx_esp, 0x1001e4d0u, 0x0u, 0u, 0u, 0u, 0u);
+                        YmCameraManager_fn_1001e4d0(XI_CAST(struct YmCameraManager *, (*out_ecx)), edx, (pnx_esp - 0x4u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
                         t536 = (*out_edx);
                         d537 = xi_fpop(pnx_st, pnx_top);
                         edx = t536;

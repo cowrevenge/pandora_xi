@@ -1,12 +1,19 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10271f40.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "StAvatar_InitEntry_10271f40.h"
+#include "ModelMinMax_ComputeMinMax_1026fbd0.h"
 #include "SqMatrix4_ScaleAxes_102806d0.h"
 #include "StAvatar_SetEntryColor_10272810.h"
+#include "sqxfXformTD_Init_1026df20.h"
 #include "sqxfXformTD_Update_1026e210.h"
 
 void StAvatar_InitEntry(unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -79,7 +86,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x44u);
         t24 = 0x1099bcb4u + arg1 * 0x7cu;
         xi_st32(pnx_sp0 + (-52), (uint32_t)(t24));
         pnx_esp = pnx_sp0_src - 0x20u;
-        pnx_gcall_at(pnx_esp, 0x1026df20u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t24), (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-44))));
+        (sqxfXformTD_Init(XI_CAST(unsigned char *, (*out_ecx)), t24, edx, (pnx_esp - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t25 = xi_ld32(XI_PTR(unsigned char *, 0x103b1bc0u + arg1 * 0x10u));
         t26 = xi_ld32(XI_PTR(unsigned char *, 0x103b1bc8u + arg1 * 0x10u));
         t27 = xi_ld32(XI_PTR(unsigned char *, 0x103b1bc4u + arg1 * 0x10u));
@@ -100,7 +107,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x44u);
         t32 = 0x1099bf20u + arg1 * 0x7cu;
         xi_st32(pnx_sp0 + (-60), (uint32_t)(t32));
         pnx_esp = pnx_sp0_src - 0x34u;
-        pnx_gcall_at(pnx_esp, 0x1026df20u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t32), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-56))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-52))));
+        (sqxfXformTD_Init(XI_CAST(unsigned char *, (*out_ecx)), t32, edx, (pnx_esp - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t33 = xi_ld32(XI_PTR(unsigned char *, 0x103b1bc0u + arg1 * 0x10u));
         t34 = xi_ld32(XI_PTR(unsigned char *, 0x103b1bc4u + arg1 * 0x10u));
         t35 = xi_ld32(XI_PTR(unsigned char *, 0x103b1bc8u + arg1 * 0x10u));
@@ -131,7 +138,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x44u);
         t5 = 0x1099bcb4u + arg1 * 0x7cu;
         xi_st32(pnx_sp0 + (-52), (uint32_t)(t5));
         pnx_esp = pnx_sp0_src - 0x20u;
-        pnx_gcall_at(pnx_esp, 0x1026df20u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t5), (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-44))));
+        (sqxfXformTD_Init(XI_CAST(unsigned char *, (*out_ecx)), t5, edx, (pnx_esp - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         xi_st32(pnx_sp0 + (-56), (uint32_t)(t5));
         t6 = xi_ld32(XI_PTR(unsigned char *, 0x1099c30cu + arg1 * 0x7cu));
         xi_st32(XI_PTR(unsigned char *, t5) + (104), (uint32_t)(t6));
@@ -153,7 +160,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x44u);
         t14 = 0x1099bf20u + arg1 * 0x7cu;
         xi_st32(pnx_sp0 + (-60), (uint32_t)(t14));
         pnx_esp = pnx_sp0_src - 0x34u;
-        pnx_gcall_at(pnx_esp, 0x1026df20u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t14), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-56))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-52))));
+        (sqxfXformTD_Init(XI_CAST(unsigned char *, (*out_ecx)), t14, edx, (pnx_esp - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t15 = xi_ld32(XI_PTR(unsigned char *, 0x1099c30cu + arg1 * 0x7cu));
         xi_st32(XI_PTR(unsigned char *, t14) + (104), (uint32_t)(t15));
         t16 = xi_ld32(XI_PTR(unsigned char *, 0x1099c310u + arg1 * 0x7cu));
@@ -188,7 +195,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x44u);
     xi_st32(pnx_sp0 + (-60), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-24))));
     *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-24));
     pnx_esp = pnx_sp0_src - 0x28u;
-    t43 = pnx_gcall_at(pnx_esp, 0x1026fbd0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-24))));
+    t43 = ModelMinMax_ComputeMinMax(XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-24)), 0u, edi, edx, 0u, 0u, (pnx_esp - 0x8u), (uint32_t)(pnx_sp0_src + (uint32_t)(-24)), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t44 = (*out_ecx);
     if (t43 == 0u)
     {

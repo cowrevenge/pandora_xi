@@ -15,7 +15,7 @@ uint32_t t1;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (SqxfXformM_Init(XI_CAST(unsigned char *, arg1), (*out_edx), (pnx_esp - 0x8u), arg1), 0u);
+    (SqxfXformM_Init(XI_CAST(unsigned char *, (*out_ecx)), arg1, (pnx_esp - 0x8u), arg1), 0u);
     t1 = (*out_ecx);
     t2 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(0xc0003u));

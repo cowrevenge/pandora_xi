@@ -55,7 +55,7 @@ uint32_t eax;
         goto L_10251539;
     }
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    StAvatar_Update(XI_CAST(unsigned char *, 0x10669158u), 0x10669158u, 0u, 0u, in_ebp, in_ebx, in_edi, edx, esi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    StAvatar_Update(XI_CAST(unsigned char *, (*out_ecx)), 0x10669158u, 0u, 0u, in_ebp, in_ebx, in_edi, edx, esi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     return;
 L_10251539: ;
     if ((eax & 2u) == 0u) goto L_10251600;

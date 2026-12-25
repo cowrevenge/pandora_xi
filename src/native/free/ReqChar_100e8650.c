@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e8650.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "ReqChar_100e8650.h"
+#include "DebugReqCharSend_100fc830.h"
 #include "fn_103128b2_103128b2.h"
 #include "gcGmPrintSend_100e84c0.h"
 
@@ -21,17 +22,17 @@ uint32_t t1;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = gcGmPrintSend(0x10361fd8u, 0u, 0u, 0u, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t1 = gcGmPrintSend(0x10361fd8u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     *out_edx = t3;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t4 = (fn_103128b2(arg1, (pnx_esp - 0x8u)), 0u);
+    t4 = (fn_103128b2(arg1, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
     t5 = (*out_ecx);
     t6 = (*out_edx);
     *out_edx = t6;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t7 = pnx_gcall_at(pnx_esp, 0x100fc830u, 0x0u, 0u, 0u, 0u, 5u, 0x200u, (uint32_t)(uintptr_t)((uint16_t)t4), 0x3e8u, 0u, 0u);
+    t7 = DebugReqCharSend(XI_CAST(unsigned char *, (*out_ecx)), 0x200u, (uint16_t)t4, 0x3e8u, 0u, 0u, (*out_edx), (pnx_esp - 0x18u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t8 = (*out_edx);
     *out_edx = t8;
     return t7;

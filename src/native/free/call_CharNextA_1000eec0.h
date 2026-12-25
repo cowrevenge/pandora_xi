@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t call_CharNextA(unsigned char *self, uint32_t q);
+uint32_t call_CharNextA(unsigned char *self, uint32_t q, uint32_t *out_eax);

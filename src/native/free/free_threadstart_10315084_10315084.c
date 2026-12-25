@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10315084.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_threadstart_10315084_10315084.h"
+#include "free_amsg_exit_1031680c_1031680c.h"
 #include "free_endthread_10315141_10315141.h"
 #include "free_freeptd_1031a0b4_1031a0b4.h"
 
@@ -118,7 +119,7 @@ E_103150e8:
     xi_st32(pnx_sp0 + (-52), (uint32_t)(0x10u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x30u);
 
-    pnx_gcall_at(pnx_esp, 0x1031680cu, 0x0u, 0u, 0u, 0u, 1u, 0x10u);
+    free_amsg_exit_1031680c(0u, XI_CAST(unsigned char *, (*out_ecx)), 0x10u, in_ebp, in_ebx, in_edi, edx, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     XI_TRAP(0x103150eau, "no way on");
     return 0;
 L_103150f0: ;
@@ -159,7 +160,7 @@ E_10315105:
     *out_esi = esi;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x30u);
 
-    (free_endthread_10315141(0u, XI_CAST(unsigned char *, xi_ld32(pnx_sp0 + (-52))), edx, esi, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (free_endthread_10315141(0u, XI_CAST(unsigned char *, xi_ld32(pnx_sp0 + (-52))), in_ebp, in_ebx, in_edi, edx, esi, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     XI_TRAP(0x10315106u, "no way on");
     return 0;
     return eax;

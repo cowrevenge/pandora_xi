@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void fs_free_owned_pointer(uint32_t param_1, uint32_t in_eax, uint32_t *out_edx);
+void fs_free_owned_pointer(uint32_t param_1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_edx);

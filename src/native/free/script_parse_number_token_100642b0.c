@@ -89,7 +89,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
     t7 = fn_10313922(XI_CAST(unsigned char *, ecx), arg2, 0u, 0u, edi, edx, 0u, (pnx_esp - 0x8u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t8 = (*out_edx);
     d9 = xi_fpop(pnx_st, pnx_top);
-    (script_define_set_name_wrapper((uint32_t)(uintptr_t)(self), arg1, cow_f2bits((double)(float)d9), (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = (uint32_t)(uintptr_t)((script_define_set_name_wrapper((uint32_t)(uintptr_t)(self), arg1, cow_f2bits((double)(float)d9), (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx)), 0u));
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -118,7 +118,7 @@ E_100642fb:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
     t13 = (fn_100644a0(arg2, eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t14 = (*out_edx);
-    (script_define_set_int((uint32_t)(uintptr_t)(self), arg1, t13, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = (uint32_t)(uintptr_t)((script_define_set_int((uint32_t)(uintptr_t)(self), arg1, t13, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx)), 0u));
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -138,7 +138,7 @@ E_10064313:
     while (ecx) { { uint8_t a = (uint8_t)eax, b = xi_ld8(XI_PTR(unsigned char *, edi) + (0)), r = (uint8_t)(a - b); cf = a < b; of = ((a ^ b) & (a ^ r)) >> 7 & 1u; af = ((a ^ b ^ r) >> 4) & 1u; zf = r == 0; sf = (r >> 7) & 1u; pf = PARITY(r); } edi += (in_df ? (uint32_t)-1 : 1u); ecx--; if (zf) break; }
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t15 = Allocator_Generic(~ecx, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+    t15 = Allocator_Generic(~ecx, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     xi_st32(self + (24), (uint32_t)(t15));
     if (t15 != 0u)
     {

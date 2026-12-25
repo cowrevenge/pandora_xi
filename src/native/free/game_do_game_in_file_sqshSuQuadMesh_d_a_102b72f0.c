@@ -17,8 +17,8 @@ void game_do_game_in_file_sqshSuQuadMesh_d_a(uint32_t param_1, uint32_t param_2,
     int iVar1;
     iVar1 = (game_in_file_sqshSuQuadMesh_d((pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       if (iVar1 != 0) {
-        (game_do_Create(XI_CAST(unsigned char *, (*out_ecx)), iVar1, param_1, (*out_eax), (*out_edx), (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
-        (game_in_file_sqshSuQuadMesh_c(XI_CAST(uint32_t *, iVar1), param_2, (*out_eax), (pnx_esp - 0xcu), &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        *out_eax = (game_do_Create(XI_CAST(unsigned char *, (*out_ecx)), iVar1, param_1, (*out_eax), (*out_edx), (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        *out_eax = (game_in_file_sqshSuQuadMesh_c(XI_CAST(uint32_t *, iVar1), param_2, (*out_eax), (pnx_esp - 0xcu), &pnx_callee_ecx, &pnx_callee_edx), 0u);
       }
       *out_eax = (uint32_t)(iVar1); return;
 /* COW_LIFTED END */

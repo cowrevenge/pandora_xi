@@ -4,9 +4,8 @@
 #include "png_error_102bc97e.h"
 #include "png_format_buffer_102bca6b.h"
 
-void png_chunk_error(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edx)
+void png_chunk_error(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -40,7 +39,7 @@ E_102bca45:
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x58u);
 
-    (png_format_buffer(0u, t2, (uint32_t)(pnx_sp0_src + (uint32_t)(-88)), t1, in_df, in_eax, in_ebx, ecx, in_edi, in_esi, in_ebx, in_esi, (pnx_esp - 0x10u), &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    *out_eax = (png_format_buffer(0u, t2, (uint32_t)(pnx_sp0_src + (uint32_t)(-88)), t1, in_df, (*out_eax), in_ebx, ecx, in_edi, in_esi, in_ebx, in_esi, (pnx_esp - 0x10u), &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t3 = (*out_ecx);
     t4 = (*out_edx);
     ecx = t3;
@@ -51,7 +50,7 @@ E_102bca5a:
     xi_st32(pnx_sp0 + (-108), (uint32_t)(t5));
     pnx_esp = pnx_sp0_src - 0x64u;
 
-    (png_error(0u, t5, (uint32_t)(pnx_sp0_src + (uint32_t)(-88)), in_ebx, in_edi, edx, in_esi, in_ebx, in_edi, in_esi, (pnx_esp - 0xcu), t5, (uint32_t)(pnx_sp0_src + (uint32_t)(-88)), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = (png_error(0u, t5, (uint32_t)(pnx_sp0_src + (uint32_t)(-88)), in_ebx, in_edi, edx, in_esi, in_ebx, in_edi, in_esi, (pnx_esp - 0xcu), t5, (uint32_t)(pnx_sp0_src + (uint32_t)(-88)), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t6 = (*out_edx);
     edx = t6;
 E_102bca66:

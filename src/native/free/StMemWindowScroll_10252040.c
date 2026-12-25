@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10252040.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "StMemWindowScroll_10252040.h"
+#include "StMemWindowDraw_shared_step_102520c0.h"
 
 void StMemWindowScroll(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x4u;
 uint32_t eax;
@@ -69,7 +71,7 @@ E_10252074:
         *out_ecx = t6;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
 
-        t7 = pnx_gcall_at(pnx_esp, 0x102520c0u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t6), (uint32_t)(uintptr_t)(t5));
+        t7 = StMemWindowDraw_shared_step(XI_CAST(unsigned char *, (*out_ecx)), t6, t5, 0u, 0u, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx);
         t8 = (*out_ecx);
         eax = t7;
         ecx = t8;
@@ -86,7 +88,7 @@ E_1025209d:
         *out_ecx = ecx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
 
-        t13 = pnx_gcall_at(pnx_esp, 0x102520c0u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t12), (uint32_t)(uintptr_t)(t11));
+        t13 = StMemWindowDraw_shared_step(XI_CAST(unsigned char *, (*out_ecx)), t12, t11, 0u, 0u, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx);
         t14 = (*out_ecx);
         eax = t13;
         ecx = t14;

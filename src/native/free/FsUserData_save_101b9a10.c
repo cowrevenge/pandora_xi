@@ -92,7 +92,7 @@ L_101b9a43: ;
 E_101b9a43:
     xi_st32(pnx_sp0 + (-140), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-104))));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x88u);
-    (MD5Init(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-104)))), 0u);
+    *out_eax = (MD5Init(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-104)))), 0u);
     t3 = xi_ld32(self + (268));
     xi_st32(pnx_sp0 + (-144), (uint32_t)(t3));
     t4 = xi_ld32(self + (264));

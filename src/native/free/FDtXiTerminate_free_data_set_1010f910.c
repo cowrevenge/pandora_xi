@@ -140,7 +140,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
             t5 = (FDtDataSet_empty_a(), 0u);
             t6 = (*out_ecx);
             t7 = (*out_edx);
-            t8 = operator_delete(edi, (*out_eax));
+            t8 = operator_delete(edi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
             t9 = (*out_edx);
             eax = t8;
             edx = t9;
@@ -204,7 +204,7 @@ E_1010f99b:
 E_1010f9b6:
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0xcu;
-        t16 = operator_delete(eax, (*out_eax));
+        t16 = operator_delete(eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
         t17 = (*out_ecx);
         t18 = (*out_edx);
         eax = t16;
@@ -227,7 +227,7 @@ E_1010f9cc:
         t21 = (*out_edx);
         *out_ecx = t20;
         *out_edx = t21;
-        pnx_gcall_at(pnx_esp, 0x101086b0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
+        *out_eax = pnx_gcall_at(pnx_esp, 0x101086b0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
         t22 = (*out_ecx);
         t23 = (*out_edx);
         ecx = t22;
@@ -244,7 +244,7 @@ E_1010f9dc:
 E_1010f9e2:
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0xcu;
-        t24 = operator_delete(eax, (*out_eax));
+        t24 = operator_delete(eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
         t25 = (*out_ecx);
         t26 = (*out_edx);
         eax = t24;
@@ -276,7 +276,7 @@ E_1010f9f8:
     }
 E_1010fa08:
     pnx_esp = pnx_sp0_src - 0xcu;
-    operator_delete(ebp, (*out_eax));
+    *out_eax = operator_delete(ebp, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
     XI_GLOBAL(uint32_t, 0x104e1708u) = (uint32_t)(0u);
 ;
     *out_ebx = in_ebx;

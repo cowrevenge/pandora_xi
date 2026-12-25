@@ -23,7 +23,7 @@ uint32_t CTkMenuMng_empty_e_wrapper(struct YmScheduler *self, uint32_t eax, uint
        The callee is thiscall/stdcall-like: ecx is the global object and it
        pops one stack argument with ret 4. */
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x4u);
-    (CTkMenuMng_CTkMenuMng_empty_e(), 0u);
+    *out_eax = (CTkMenuMng_CTkMenuMng_empty_e(), 0u);
 
     /* pop ecx reloads the local slot, which the callee may have modified. */
     *out_ecx = xi_ld32(pnx_sp0 + (-4));

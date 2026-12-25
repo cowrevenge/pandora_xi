@@ -27,5 +27,5 @@ void CTkItemData_dtor(unsigned char *self, uint32_t ecx, uint32_t esi, uint32_t 
 
     /* 1015b89b: jmp 0x10126370 */
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (CTkObList_dtor((uint32_t *)(uintptr_t)(uintptr_t)(self), 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    (CTkObList_dtor((uint32_t *)(uintptr_t)(uintptr_t)(self), (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx), 0u);
 }

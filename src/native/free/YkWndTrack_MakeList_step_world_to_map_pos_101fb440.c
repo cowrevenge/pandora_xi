@@ -50,7 +50,7 @@ E_101fb450:
     *out_eax = t4;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
 
-    t8 = (YkWndMapMain_world_to_map_pos(XI_CAST(unsigned char *, t4), arg1, arg2, cow_f2bits(d7), cow_f2bits((double)(float)d5), (pnx_esp - 0x18u), cow_f2bits(d7), cow_f2bits((double)(float)d5), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx), 0u);
+    t8 = (YkWndMapMain_world_to_map_pos(XI_CAST(unsigned char *, (*out_ecx)), t4, arg1, arg2, cow_f2bits(d7), cow_f2bits((double)(float)d5), cow_f2bits(d7), cow_f2bits((double)(float)d5), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx), 0u);
     eax = t8;
     loc_4 = t1;
 E_101fb4a2:

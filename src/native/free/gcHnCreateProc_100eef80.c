@@ -55,7 +55,7 @@ E_100eef9d:
     *out_eax = (XI_GLOBAL(uint32_t, 0x104df770u));
     t2 = (XI_GLOBAL(uint32_t, 0x104df770u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t3 = (sqPlayOnlineStoreHandleNameListCheck(XI_CAST(unsigned char *, t1), (*out_edx)), 0u);
+    t3 = (sqPlayOnlineStoreHandleNameListCheck(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx)), 0u);
     if (t3 == 0u) goto L_100ef017;
     eax = t3;
     sf = (int32_t)t3 < 0;
@@ -82,7 +82,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t9 = (*out_ecx);
     t10 = (*out_edx);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t11 = pnx_gcall_at(pnx_esp, 0x1031000du, 0x0u, 0u, 0u, 0u, 0u);
+    t11 = (sqPlayOnlineStoreHandleNameList(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx)), 0u);
     xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (79528), (uint32_t)(t11));
     if ((int32_t)xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (79528)) >= 0) goto L_100ef015;
     eax = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (79528));

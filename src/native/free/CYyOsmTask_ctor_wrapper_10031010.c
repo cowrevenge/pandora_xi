@@ -4,17 +4,19 @@
 #include "CYyOsmTask_CYyOsmTask_ctor_10030c20.h"
 #include "MathVector_ReturnThis_10027990.h"
 
-void CYyOsmTask_ctor_wrapper(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void CYyOsmTask_ctor_wrapper(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+*out_edi = (*out_ecx);
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    (CYyOsmTask_CYyOsmTask_ctor(XI_CAST(uint32_t *, param_1)), 0u);
+    *out_eax = (CYyOsmTask_CYyOsmTask_ctor(XI_CAST(uint32_t *, param_1)), 0u);
       iVar1 = 0x101;
       do {
-        (MathVector_ReturnThis((*out_ecx), &pnx_callee_eax), 0u);
+        *out_eax = (MathVector_ReturnThis((*out_ecx), &pnx_callee_eax), 0u);
         iVar1 = iVar1 + -1;
       } while (iVar1 != 0);
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x1032a81cu));

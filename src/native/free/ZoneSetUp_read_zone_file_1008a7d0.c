@@ -83,7 +83,7 @@ L_1008a7fd: ;
 L_1008a84d: ;
     *out_eax = edi + 0x5dcu;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t11 = Allocator_Generic(edi + 0x5dcu, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+    t11 = Allocator_Generic(edi + 0x5dcu, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t12 = (*out_edx);
     *out_ebx = t11;
     *out_edx = t12;

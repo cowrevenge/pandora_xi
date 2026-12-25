@@ -6,6 +6,7 @@
 
 void XiEvent_close_query_menu(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x4u;
 uint32_t eax;
@@ -37,7 +38,7 @@ E_100ae3ac:
         t1 = (XI_GLOBAL(uint32_t, 0x1047d3e8u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
 
-        t2 = (NpcChoiceListMenu_close(0x10621838u, t1), 0u);
+        t2 = (NpcChoiceListMenu_close(0x10621838u, t1, &pnx_callee_ecx), 0u);
         t3 = (*out_edx);
         eax = t2;
         edx = t3;

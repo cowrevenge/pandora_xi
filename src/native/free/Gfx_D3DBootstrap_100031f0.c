@@ -123,7 +123,7 @@ E_10003220:
     xi_st32(pnx_sp0 + (-32), (uint32_t)(eax << 4u));
     *out_eax = eax << 4u;
     pnx_esp = pnx_sp0_src - 0x14u;
-    t7 = Allocator_Generic(eax << 4u, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+    t7 = Allocator_Generic(eax << 4u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t8 = (*out_edx);
     xi_st32(self + (68), (uint32_t)(t7));
     if (t7 == 0u)

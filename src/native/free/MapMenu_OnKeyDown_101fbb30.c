@@ -122,7 +122,7 @@ L_101fbbf4: ;
     *out_ecx = ecx;
     *out_edx = t23;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t24 = gcTrackingStartSet(XI_CAST(unsigned char *, t23), t23, edx, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t24 = gcTrackingStartSet(XI_CAST(unsigned char *, (*out_ecx)), t23, edx, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t25 = (*out_ecx);
     t26 = (*out_edx);
     if ((uint8_t)t24 != 0u)

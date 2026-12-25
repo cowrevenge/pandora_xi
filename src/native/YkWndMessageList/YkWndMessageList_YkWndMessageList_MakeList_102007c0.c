@@ -99,7 +99,7 @@ E_102007d4:
     xi_st32(pnx_sp0 + (-20), (uint32_t)(in_edi));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t1 = (YkWndMessageList_YkWndMessageList_free_lists((uint32_t)(uintptr_t)(self), eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = (YkWndMessageList_YkWndMessageList_free_lists((uint32_t)(uintptr_t)(self), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     *out_ecx = t2;
@@ -124,7 +124,7 @@ E_102007f1:
         xi_st32(pnx_sp0 + (-24), (uint32_t)(edi * 0x54u));
         *out_eax = edi * 0x54u;
         pnx_esp = pnx_sp0_src - 0xcu;
-        t9 = Allocator_Generic(edi * 0x54u, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+        t9 = Allocator_Generic(edi * 0x54u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t10 = (*out_edx);
         if (t9 == 0u)
         {
@@ -176,7 +176,7 @@ E_1020083a:
         *out_eax = (self->m_max);
         t14 = (self->m_max);
         pnx_esp = pnx_sp0_src - 0xcu;
-        t15 = Allocator_Generic(t13, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+        t15 = Allocator_Generic(t13, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         self->m_user = (uint32_t)(t15);
 ;
     }

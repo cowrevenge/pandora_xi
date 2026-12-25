@@ -5,6 +5,7 @@
 
 void SqVtx_ClearEntries(unsigned char *self, uint32_t eax, uint32_t ecx, uint32_t edi, uint32_t edx, uint32_t esi, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edi, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t param_1 = 0u;
@@ -41,7 +42,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
            cow_cdecl receives arguments in source order:
              param_1 = esi, param_2 = 1, param_3 = 3
         */
-        (sqVtxAllocateField(in_esi, 1u, 3u, 0u, 0u, (pnx_esp - 0x10u), &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        (sqVtxAllocateField(in_esi, 1u, 3u, 0u, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
 
         /* add esp, 0xc: restore esp to the position after the two saved pushes. */
         pnx_esp = pnx_sp0_src - 0x8u;

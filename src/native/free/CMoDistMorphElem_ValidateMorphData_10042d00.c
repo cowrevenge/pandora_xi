@@ -254,7 +254,7 @@ E_10042e30:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-    t24 = (DynVB_Reserve(XI_CAST(unsigned char *, 4u), 4u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
+    t24 = (DynVB_Reserve(XI_CAST(unsigned char *, (*out_ecx)), 4u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
     t25 = (*out_edx);
     eax = t24;
     edx = t25;
@@ -380,7 +380,7 @@ E_10042f48:
     xi_st32(XI_PTR(unsigned char *, esi) + (92), (uint32_t)(0u));
     xi_st32(XI_PTR(unsigned char *, esi) + (96), (uint32_t)(0x3f800000u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-    pnx_gcall_at(pnx_esp, 0x100441a0u, 0x0u, 0u, 0u, 0u, 0u);
+    (DynVB_Unlock(XI_CAST(unsigned char *, (*out_ecx))), 0u);
 E_10042f9e:
     t65 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bb88u))) + (12));
     xi_st32(pnx_sp0 + (-32), (uint32_t)(t65));
@@ -429,7 +429,7 @@ E_10042ff3:
         *out_eax = eax;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-        t75 = fn_103134c6(0x100430a0u, eax, edx, eax, ecx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        t75 = fn_103134c6(0x100430a0u, eax, edx, eax, ecx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t76 = (*out_edx);
         eax = t75;
         edx = t76;

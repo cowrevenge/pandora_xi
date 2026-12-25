@@ -135,7 +135,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         edx = t28;
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0xcu;
-        t29 = YkWndSearchMenuZone_do_search_menu_get_string_id(XI_CAST(unsigned char *, eax), eax, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        t29 = YkWndSearchMenuZone_do_search_menu_get_string_id(XI_CAST(unsigned char *, (*out_ecx)), eax, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         if ((int32_t)t29 > 1)
         {
             t30 = xi_ld32(self + (96));

@@ -255,7 +255,7 @@ E_1003f50d:
     *out_edx = (self->field_0x3a) * 3u;
     t27 = (self->field_0x3a);
     pnx_esp = pnx_sp0_src - 0x14u;
-    t28 = (DynVB_Reserve(XI_CAST(unsigned char *, t26), t26, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
+    t28 = (DynVB_Reserve(XI_CAST(unsigned char *, (*out_ecx)), t26, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
     t29 = (*out_edx);
     *out_edx = t29;
     t30 = (XI_GLOBAL(uint32_t, 0x1047bbb0u));
@@ -408,11 +408,11 @@ E_1003f726:
     *out_edx = edx;
     t67 = (XI_GLOBAL(uint32_t, 0x1047bbb0u));
     pnx_esp = pnx_sp0_src - 0x14u;
-    t68 = pnx_gcall_at(pnx_esp, 0x100441a0u, 0x0u, 0u, 0u, 0u, 0u);
+    t68 = (DynVB_Unlock(XI_CAST(unsigned char *, (*out_ecx))), 0u);
     t69 = (*out_ecx);
     t70 = (*out_edx);
     *out_edx = t70;
-    t71 = (YmFreeMem_prefixed(XI_CAST(unsigned char *, edi), edx, (pnx_esp - 0x8u), edi), 0u);
+    t71 = (YmFreeMem_prefixed(XI_CAST(unsigned char *, (*out_ecx)), edi, (pnx_esp - 0x8u), edi), 0u);
     t72 = (*out_edx);
     if ((XI_GLOBAL(uint8_t, 0x1047b9e4u)) & 1u)
     {
@@ -433,7 +433,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
         t74 = (*out_ecx);
         t75 = (*out_edx);
         *out_edx = t75;
-        t76 = fn_103134c6(0x1003f890u, eax, edx, eax, ecx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        t76 = fn_103134c6(0x1003f890u, eax, edx, eax, ecx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t77 = (*out_edx);
         eax = t76;
         edx = t77;

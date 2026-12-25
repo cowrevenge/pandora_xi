@@ -87,7 +87,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t5 = (loc_8 + 3u) >> 2u << 2u;
     *out_eax = t5;
     pnx_esp = pnx_sp0_src - 0x20u;
-    t6 = Allocator_Generic(t5, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+    t6 = Allocator_Generic(t5, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     if (t6 != 0u)
     {
         edx = t6;
@@ -118,7 +118,7 @@ L_102f570f: ;
     if (eax < xi_ld32(self + (16))) goto L_102f5703;
     t10 = xi_ld32(self + (12));
     pnx_esp = pnx_sp0_src - 0x18u;
-    operator_delete(t10, eax);
+    operator_delete(t10, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
     xi_st32(self + (12), (uint32_t)(loc_c));
     xi_st32(self + (8), (uint32_t)(loc_8));
     xi_st32(self + (16), (uint32_t)(esi));

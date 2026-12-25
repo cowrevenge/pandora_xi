@@ -5,6 +5,7 @@
 
 void script_do_fputs(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 unsigned af;
@@ -63,7 +64,7 @@ L_1006b8ba: ;
     t4 = xi_ld32(self + (4));
     *out_edx = t4;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t5 = fn_1031400a(XI_CAST(unsigned char *, (*out_ecx)), t4, (uint32_t)(uintptr_t)(xi_ld32(self + (0))), 0u, edi, (*out_edx), in_esi, eax, (pnx_esp - 0x10u), t4, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t5 = fn_1031400a(XI_CAST(unsigned char *, (*out_ecx)), t4, (uint32_t)(uintptr_t)(xi_ld32(self + (0))), 0u, edi, (*out_edx), in_esi, (pnx_esp - 0x10u), t4, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t6 = (*out_edx);
     *out_edx = t6;
     return;

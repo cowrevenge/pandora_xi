@@ -81,7 +81,7 @@ L_101770bd: ;
 E_101770bd:
     t1 = arg2 + esi + 0x80u;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t2 = Mem_AllocObject(XI_CAST(unsigned char *, ecx), t1, 4u, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx));
+    t2 = Mem_AllocObject(XI_CAST(unsigned char *, ecx), t1, 4u, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     xi_st32(self + (4), (uint32_t)(t2));
     edi = t2;
     eax = 0u;
@@ -101,7 +101,7 @@ E_101770f6:
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t4 = fn_10312031(0u, XI_CAST(unsigned char *, esi), 0x10376c9cu, t3, ebp, edx, esi, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t4 = fn_10312031(0u, XI_CAST(unsigned char *, (*out_ecx)), esi, 0x10376c9cu, ebp, edx, esi, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t5 = (*out_ecx);
     t6 = (*out_edx);
     if ((uint8_t)arg3 == 0u)

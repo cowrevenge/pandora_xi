@@ -34,7 +34,7 @@ uint32_t eax;
         *out_ebx = 0x109f82e0u + (uint32_t)((int32_t)arg1 >> 5u) * 4u;
         *out_eax = arg1 & 0x1fu;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t1 = (free_lock_1031d016(0u, XI_CAST(unsigned char *, (uint32_t)((int32_t)arg1 >> 5u)), 0x11u, in_ebp, in_edi, in_edx, esi, in_edi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        t1 = (free_lock_1031d016(0u, XI_CAST(unsigned char *, (uint32_t)((int32_t)arg1 >> 5u)), 0x11u, in_ebp, in_ebx, in_edi, in_edx, esi, in_edi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         t2 = (*out_edx);
         if (xi_ld32(XI_PTR(unsigned char *, esi) + (8)) != 0u)
         {

@@ -28,7 +28,7 @@ esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)));
 
            The callee has one stack argument and ends with a bare ret, so the
            caller pops the argument.  The pop ecx restores ecx to esi. */
-        operator_delete(esi, 0u);
+        operator_delete(esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx);
         *out_ecx = esi;
     }
 

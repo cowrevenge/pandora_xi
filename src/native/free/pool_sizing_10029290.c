@@ -66,7 +66,7 @@ E_10029290:
     xi_st32(pnx_sp0 + (-44), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-32))));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
-    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291b4u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-32))));   /* kernel32.dll!GlobalMemoryStatus */
+    *out_eax = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291b4u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-32))));   /* kernel32.dll!GlobalMemoryStatus */
     t1 = (*out_edx);
     t2 = xi_ld32(pnx_sp0 + (-24)) >> 0x14u;
     t3 = xi_ld32(pnx_sp0 + (-24));
@@ -97,7 +97,7 @@ E_100292f7:
     xi_st32(pnx_sp0 + (-44), (uint32_t)(ecx));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x20u;
-    t4 = Allocator_Generic(ecx, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+    t4 = Allocator_Generic(ecx, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t5 = (*out_ecx);
     t6 = (*out_edx);
     xi_st32(self + (12), (uint32_t)(t4));
@@ -115,7 +115,7 @@ E_10029307:
         xi_st32(pnx_sp0 + (-44), (uint32_t)(0x5a02000u));
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0x20u;
-        t7 = Allocator_Generic(0x5a02000u, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+        t7 = Allocator_Generic(0x5a02000u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t8 = (*out_ecx);
         t9 = (*out_edx);
         xi_st32(self + (12), (uint32_t)(t7));

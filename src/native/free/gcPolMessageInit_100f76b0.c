@@ -23,7 +23,7 @@ const uint32_t val = (XI_GLOBAL(uint32_t, 0x104df908u));
     *out_eax = 0u;
     *out_ecx = 0x104df8a8u;
 
-    FFPMsg_Ctrl_DoInit(XI_CAST(unsigned char *, 0x104df8a8u), 0u, 0u, 0u, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, &pnx_callee_edx);
+    *out_eax = FFPMsg_Ctrl_DoInit(XI_CAST(unsigned char *, 0x104df8a8u), 0u, 0u, 0u, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, &pnx_callee_edx);
 
     return (*out_eax);
     return eax;

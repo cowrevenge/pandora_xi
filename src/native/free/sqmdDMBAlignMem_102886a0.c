@@ -37,7 +37,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             t3 = (*out_ecx);
             t4 = (*out_edx);
             pnx_esp = pnx_sp0_src - 0xcu;
-            fn_10314d95(XI_CAST(unsigned char *, (*out_ecx)), t4, 0x103b8ec8u, in_eax, 0u, edi, t4, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+            fn_10314d95(XI_CAST(unsigned char *, (*out_ecx)), t4, 0x103b8ec8u, 0u, edi, t4, esi, (pnx_esp - 0x18u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
             esi = t1;
         }
         if (esi == 0u)

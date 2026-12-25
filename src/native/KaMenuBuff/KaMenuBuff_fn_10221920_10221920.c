@@ -50,7 +50,7 @@ E_10221920:
         eax = (self->field_0x20);
 E_1022192f:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-        operator_delete(eax - 4u, (*out_eax));
+        *out_eax = operator_delete(eax - 4u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
         t1 = (*out_ecx);
         t2 = (*out_edx);
         self->field_0x20 = (uint32_t)(0u);
@@ -71,7 +71,7 @@ E_1022194b:
         t3 = arg3 * 8u + 4u;
         *out_eax = t3;
         pnx_esp = pnx_sp0_src - 0x8u;
-        t4 = Allocator_Generic(t3, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+        t4 = Allocator_Generic(t3, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         if (t4 == 0u)
         {
 E_1022197d:

@@ -30,7 +30,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x18u);
     xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(t4));
     t5 = xi_ld32(XI_PTR(unsigned char *, t3) + (4));
     xi_st32(XI_PTR(unsigned char *, arg1) + (4), (uint32_t)(t5));
-    (script_value_free_owned_string((uint32_t)(pnx_sp0_src + (uint32_t)(-8)), 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (script_value_free_owned_string((uint32_t)(pnx_sp0_src + (uint32_t)(-8)), 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     return arg1;
     return 0u;
 }

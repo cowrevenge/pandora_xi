@@ -42,7 +42,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         xi_st32(XI_PTR(unsigned char *, edi) + (8), (uint32_t)(1u));
         xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(0x1033ceacu));
         pnx_esp = pnx_sp0_src - 0x4u;
-        TextInputFiles_AssignCStr(XI_CAST(unsigned char *, edi + 0xcu), arg1, in_df, eax, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        TextInputFiles_AssignCStr(XI_CAST(unsigned char *, edi + 0xcu), arg1, in_df, edx, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(0x1033cebcu));
         eax = edi;
     }

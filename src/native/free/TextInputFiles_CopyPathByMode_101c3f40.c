@@ -29,10 +29,10 @@ void TextInputFiles_CopyPathByMode(uint32_t *param_1, uint32_t param_2, uint32_t
         if (param_3 <= (int)(~uVar2 - 1)) {
           *out_eax = (uint32_t)(0xffffffff); return;
         }
-        fn_10312031(0u, XI_CAST(unsigned char *, param_2), 0x1034f7e0u, 0x1034f7e0u, in_ebp, (*out_edx), in_esi, in_esi, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
+        *out_eax = fn_10312031(0u, XI_CAST(unsigned char *, param_2), 0x1034f7e0u, 0x1034f7e0u, in_ebp, (*out_edx), in_esi, in_esi, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
       }
       else if ((int32_t)(*(uint32_t *)((char *)(param_1) + 8u)) == 4) {
-        fn_10312031(0u, XI_CAST(unsigned char *, param_2), 0x1034f7e0u, 0x1034f7e0u, in_ebp, (*out_edx), in_esi, in_esi, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
+        *out_eax = fn_10312031(0u, XI_CAST(unsigned char *, param_2), 0x1034f7e0u, 0x1034f7e0u, in_ebp, (*out_edx), in_esi, in_esi, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
         *out_eax = (uint32_t)(1); return;
       }
       *out_eax = (uint32_t)(1); return;

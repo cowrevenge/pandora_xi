@@ -115,7 +115,7 @@ E_100f1c8b:
         t6 = (FFMsg_MsgOperation_dtor(XI_CAST(unsigned char *, edi), 0u, edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t7 = (*out_ecx);
         t8 = (*out_edx);
-        t9 = operator_delete(edi, (*out_eax));
+        t9 = operator_delete(edi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
         t10 = (*out_edx);
         eax = t9;
         edx = t10;
@@ -134,7 +134,7 @@ E_100f1ca5:
         t12 = (FFMsg_MsgOperation_dtor(XI_CAST(unsigned char *, edi), 0u, edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t13 = (*out_ecx);
         t14 = (*out_edx);
-        t15 = operator_delete(edi, (*out_eax));
+        t15 = operator_delete(edi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
         t16 = (*out_edx);
         eax = t15;
         edx = t16;
@@ -153,7 +153,7 @@ E_100f1cbf:
         t18 = (FFMsg_MsgOperation_dtor(XI_CAST(unsigned char *, edi), 0u, edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t19 = (*out_ecx);
         t20 = (*out_edx);
-        operator_delete(edi, (*out_eax));
+        operator_delete(edi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
     }
 E_100f1ccf:
     xi_st32(self + (28), (uint32_t)(0u));

@@ -12,7 +12,7 @@ uint32_t t1;
     uint32_t t2;
     uint32_t t3;
 
-    t1 = (uint32_t)(uintptr_t)(free_getptd_1031a04d((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, 0u, in_edx, 0u, 0u, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)));
+    t1 = (uint32_t)(uintptr_t)(free_getptd_1031a04d((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, 0u, 0u, in_edx, 0u, 0u, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)));
     t2 = (*out_edx);
     t3 = xi_ld32(XI_PTR(unsigned char *, t1) + (20)) * 0x343fdu + 0x269ec3u;
     xi_st32(XI_PTR(unsigned char *, t1) + (20), (uint32_t)(t3));

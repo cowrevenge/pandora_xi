@@ -60,7 +60,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
 E_10315c94:
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0xcu;
-    (free_initptd_1031a03a(XI_CAST(uint32_t *, esi)), 0u);
+    *out_eax = (free_initptd_1031a03a(XI_CAST(uint32_t *, esi)), 0u);
     t3 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, esi) + (4), (uint32_t)(0xffffffffu));
     xi_st32(XI_PTR(unsigned char *, esi) + (72), (uint32_t)(arg3));
@@ -104,7 +104,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
         edx = t11;
 E_10315cda:
         pnx_esp = pnx_sp0_src - 0xcu;
-        (free_dosmaperr_10319c16(edi, (*out_eax), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        *out_eax = (free_dosmaperr_10319c16(edi, (*out_eax), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     }
 E_10315ce1:
     eax = 0u;

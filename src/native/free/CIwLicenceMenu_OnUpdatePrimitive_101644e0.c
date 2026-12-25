@@ -30,7 +30,7 @@ uint32_t CIwLicenceMenu_OnUpdatePrimitive(unsigned char *self, uint32_t eax, uin
     /* 101644f0: push edx
        101644f1: call 0x10118170
        The callee is thiscall and ends in ret 4. */
-    (CTkMenuCtrlData_CTkMenuCtrlData_RepositionCursol(0u, XI_CAST(struct CTkMenuCtrlData *, ecx2), edx, in_edi, edx, in_esi, in_edi, in_esi, (pnx_esp - 0x8u), edx, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    *out_eax = (CTkMenuCtrlData_CTkMenuCtrlData_RepositionCursol(0u, XI_CAST(struct CTkMenuCtrlData *, ecx2), edx, in_edi, edx, in_esi, in_edi, in_esi, (pnx_esp - 0x8u), edx, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
 
     /* 101644f6: ret
        Return eax and leave edx exactly as the callee left it. */

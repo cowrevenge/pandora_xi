@@ -170,7 +170,7 @@ E_101ed1a4:
         eax = xi_ld32(self + (8));
 E_101ed1ab:
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-        operator_delete(eax, (*out_eax));
+        *out_eax = operator_delete(eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
         t16 = (*out_ecx);
         t17 = (*out_edx);
         xi_st32(self + (8), (uint32_t)(0u));
@@ -189,7 +189,7 @@ E_101ed1c0:
         *out_eax = t18;
         t19 = xi_ld16(self + (6));
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-        t20 = Allocator_Generic(t18, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+        t20 = Allocator_Generic(t18, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t21 = (*out_edx);
         if (t20 == 0u)
         {
@@ -301,7 +301,7 @@ E_101ed260:
                     loc_4 = t31;
 E_101ed271:
                     pnx_esp = pnx_sp0_src - 0x18u;
-                    (YkWndListItem_Set(XI_CAST(unsigned char *, ebp), 0u, 0x16u, edi, 0x80808080u, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                    *out_eax = (YkWndListItem_Set(XI_CAST(unsigned char *, ebp), 0u, 0x16u, edi, 0x80808080u, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
                     t33 = (*out_edx);
                     t34 = xi_ld32(XI_PTR(unsigned char *, ebx) + (5320));
                     *out_eax = loc_4;
@@ -323,7 +323,7 @@ E_101ed271:
 E_101ed2a8:
                         t40 = (xi_ld32(XI_PTR(unsigned char *, eax) + (4)) & 0x7fffffffu) + 1u;
                         pnx_esp = pnx_sp0_src - 0x18u;
-                        (YkWndListItem_Set(XI_CAST(unsigned char *, ebp), 2u, 0xau, t40, 0x80808080u, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                        *out_eax = (YkWndListItem_Set(XI_CAST(unsigned char *, ebp), 2u, 0xau, t40, 0x80808080u, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
                         t41 = (*out_edx);
                         edx = t41;
                     }

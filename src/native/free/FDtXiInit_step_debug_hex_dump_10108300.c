@@ -20,7 +20,7 @@ uint32_t eax;
     (debug_hex_dump(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), in_ebp, in_ebx, in_edi, in_edx, in_esi, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t1 = (*out_ecx);
     t2 = (*out_edx);
-    t3 = Allocator_Generic(0x14u, eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
+    t3 = Allocator_Generic(0x14u, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     XI_GLOBAL(uint32_t, 0x104e0b00u) = (uint32_t)(t3);
 ;
     if (t3 != 0u)

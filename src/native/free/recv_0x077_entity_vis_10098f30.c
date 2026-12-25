@@ -17,7 +17,7 @@ uint32_t recv_0x077_entity_vis(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint
 
         /* Original state at the call: eax = param3 + 8, esp = (uint32_t)(pnx_sp0_src + (uint32_t)(0)), other regs unchanged. */
         *out_eax = eax;
-        (recv_0x077_entity_vis_inner_step(eax, 0u), 0u);
+        *out_eax = (recv_0x077_entity_vis_inner_step(eax, 0u), 0u);
 
         eax = (*out_eax);
     }

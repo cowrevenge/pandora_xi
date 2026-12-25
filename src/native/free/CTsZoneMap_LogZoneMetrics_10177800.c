@@ -184,7 +184,7 @@ E_10177882:
         xi_st32(pnx_sp0 + (-288), (uint32_t)(0x10377864u));
         xi_st32(pnx_sp0 + (-292), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-256))));
         pnx_esp = pnx_sp0_src - 0x110u;
-        fn_10312031(0u, XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-256))), 0x10377864u, eax, in_ebp, edx, esi, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        fn_10312031(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-256)), 0x10377864u, in_ebp, edx, esi, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
 E_10177892:
         t25 = (XI_GLOBAL(uint32_t, 0x10621c7cu)) + 1u & 0xfffu;
         t26 = (XI_GLOBAL(uint32_t, 0x10621c7cu));
@@ -287,7 +287,7 @@ E_1017796b:
 E_1017797c:
             xi_st32(pnx_sp0 + (-272), (uint32_t)(0x10631f38u));
             pnx_esp = pnx_sp0_src - 0x108u;
-            gcGmPrintSend(0x10631f38u, in_df, edi, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+            gcGmPrintSend(0x10631f38u, in_df, 0u, edi, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
 E_10177986:
             edi = 0x10631f38u;
             eax = 0u;
@@ -308,7 +308,7 @@ L_1017791d: ;
 E_1017791d:
     xi_st32(pnx_sp0 + (-272), (uint32_t)(0x10631f38u));
     pnx_esp = pnx_sp0_src - 0x108u;
-    gcGmPrintSend(0x10631f38u, in_df, edi, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    gcGmPrintSend(0x10631f38u, in_df, 0u, edi, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
 E_10177927:
     edi = 0x10631f38u;
     eax = 0u;

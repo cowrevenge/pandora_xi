@@ -4,6 +4,7 @@
 #include "CXiActor_GetModelByteEE_10084400.h"
 #include "CXiControlActor_SetVec4_100a57c0.h"
 #include "CXiSkeletonActor_Constructor_1Arg_100c52a0.h"
+#include "Mem_AllocFromArea_10028fd0.h"
 #include "XiActorHandle_SetActor_100814f0.h"
 #include "XiActor_SetModel_10085010.h"
 #include "XiActor_XiActor_clear_debug_counters_10084300.h"
@@ -188,7 +189,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x30u);
     xi_st32(pnx_sp0 + (-52), (uint32_t)(0xa0cu));
     *out_edx = t7;
     pnx_esp = pnx_sp0_src - 0x2cu;
-    t8 = pnx_gcall_at(pnx_esp, 0x10028fd0u, 0x0u, 0u, 0u, 0u, 2u, 0xa0cu, 4u);
+    t8 = Mem_AllocFromArea(XI_CAST(unsigned char *, (*out_ecx)), 0xa0cu, 4u, in_ebx, edi, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t9 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0x28u;
     t10 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t8), t9, (uint32_t *)(uintptr_t)(out_edx)), 0u);
@@ -465,7 +466,7 @@ E_10086058:
     t57 = (XI_GLOBAL(uint32_t, 0x103582d0u));
     t58 = (XI_GLOBAL(uint32_t, 0x103582d8u));
     pnx_esp = pnx_sp0_src - 0x2cu;
-    t59 = pnx_gcall_at(pnx_esp, 0x10028fd0u, 0x0u, 0u, 0u, 0u, 2u, 0xa0cu, 4u);
+    t59 = Mem_AllocFromArea(XI_CAST(unsigned char *, (*out_ecx)), 0xa0cu, 4u, 0u, edi, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t60 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0x28u;
     t61 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t59), t60, (uint32_t *)(uintptr_t)(out_edx)), 0u);

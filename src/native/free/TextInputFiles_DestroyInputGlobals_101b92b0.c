@@ -153,7 +153,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         t23 = (FsWordCompletion_dtor(XI_CAST(unsigned char *, esi + 4u), t21, (*out_edx), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t24 = (*out_ecx);
         t25 = (*out_edx);
-        t26 = operator_delete(esi, (*out_eax));
+        t26 = operator_delete(esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
         t27 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x10662d40u) = (uint32_t)(0u);
 ;

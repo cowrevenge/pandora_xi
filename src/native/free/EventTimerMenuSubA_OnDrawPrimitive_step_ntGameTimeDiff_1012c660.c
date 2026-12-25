@@ -96,7 +96,7 @@ E_1012c660:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x50u);
-    t1 = AtelIdle_wraps_GetMaskedFlagByte_b(in_eax, (uint32_t *)(uintptr_t)(out_ecx));
+    t1 = AtelIdle_wraps_GetMaskedFlagByte_b((uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 == 0u)
@@ -150,12 +150,12 @@ E_1012c673:
         *out_ecx = t15;
         *out_edx = t16;
         pnx_esp = pnx_sp0_src - 0x5cu;
-        t17 = fn_10312031(0u, XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-64))), 0x1036c010u, t14, ebp, edx, in_esi, in_esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t17 = fn_10312031(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-64)), 0x1036c010u, ebp, edx, in_esi, in_esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t18 = (*out_ecx);
         t19 = (*out_edx);
         *out_ecx = t18;
         *out_edx = t19;
-        t20 = Acter_GetMaskedFlagByte_wrapper(t17);
+        t20 = Acter_GetMaskedFlagByte_wrapper(t17, (uint32_t *)(uintptr_t)(out_eax));
         t21 = (*out_ecx);
         t22 = (*out_edx);
         if (t20 != 0u)

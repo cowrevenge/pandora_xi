@@ -27,7 +27,7 @@ uint32_t eax;
         eax = xi_ld32(self + (120));
         *out_eax = eax - 4u;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t1 = operator_delete(eax - 4u, (*out_eax));
+        t1 = operator_delete(eax - 4u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx);
         t2 = (*out_edx);
         eax = t1;
         edx = t2;

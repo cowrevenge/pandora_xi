@@ -1,7 +1,9 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1019de50.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsKeyboardConfigMenu_do_set_master_volume_and_reset_1019de50.h"
+#include "Gfx_ApplyAspectScale_10002e80.h"
 #include "YmSoundElem_SetBaseVolume_10035e80.h"
+#include "YmSoundElem_set_master_volume_and_reset_10035ec0.h"
 
 void FsKeyboardConfigMenu_do_set_master_volume_and_reset(unsigned char *self, uint32_t arg1, uint32_t pnx_sp0_src, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -49,7 +51,7 @@ L_1019de69: ;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = ((int32_t)t7 <= 0) - 1u;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t9 = pnx_gcall_at(pnx_esp, 0x10035ec0u, 0x0u, 0u, 0u, 0u, 1u, 0x3f800000u);
+    t9 = (YmSoundElem_set_master_volume_and_reset(XI_CAST(unsigned char *, (*out_ecx)), 0x3f800000u, (pnx_esp - 0x8u), 0x3f800000u, pnx_st, pnx_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t10 = (*out_ecx);
     t11 = (*out_edx);
     *out_ecx = t10;
@@ -62,7 +64,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_ecx = t13;
     *out_edx = t14;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t16 = (YmSoundElem_SetBaseVolume(XI_CAST(unsigned char *, t15), (*out_edx), (pnx_esp - 0x8u), t15, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t16 = (YmSoundElem_SetBaseVolume(XI_CAST(unsigned char *, (*out_ecx)), t15, (pnx_esp - 0x8u), t15, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t17 = (*out_ecx);
     t18 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0xcu;
@@ -73,7 +75,7 @@ L_1019deb8: ;
     t5 = arg_0x8;
     xi_st32(self + (48), (uint32_t)(t4));
     pnx_esp = pnx_sp0_src - 0x10u;
-    pnx_gcall_at(pnx_esp, 0x10002e80u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t4));
+    Gfx_ApplyAspectScale(XI_CAST(unsigned char *, (*out_ecx)), t4, (*out_edx), (pnx_esp - 0x8u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     return;
 L_1019ded5: ;
     t3 = ((int32_t)arg_0x8 <= 0) - 1u & arg_0x8;

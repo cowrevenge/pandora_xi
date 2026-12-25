@@ -3,12 +3,14 @@
 #include "XiEvent_CodeResetEntityEventVm_100b3a50.h"
 #include "XiEvent_GetActorIndex_100afb00.h"
 #include "XiEvent_XiEvent_get_operand_value_100afac0.h"
+#include "XiEvent_XiEvent_reset_entity_event_by_id_100b3cc0.h"
 #include "XiEvent_fn_100b3d70_100b3d70.h"
 #include "XiEvent_fn_100b3dc0_100b3dc0.h"
 
 void XiEvent_CodeResetEntityEventVm(unsigned char *self, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x1cu;
@@ -213,7 +215,7 @@ L_100b3bf8: ;
     t15 = xi_ld32(pnx_sp0 + (-4));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(t15));
     pnx_esp = pnx_sp0_src - 0xcu;
-    t16 = pnx_gcall_at(pnx_esp, 0x100b3cc0u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(t15), (uint32_t)(uintptr_t)(t14), (uint32_t)(uintptr_t)(t13), (uint32_t)(uintptr_t)(t12));
+    t16 = XiEvent_XiEvent_reset_entity_event_by_id(0u, XI_CAST(struct XiEvent *, (*out_ecx)), t15, t14, t13, t12, in_edi, edx, in_esi, in_esi, (pnx_esp - 0x14u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     if (t16 != 2u) goto L_100b3c54;
     xi_st8(self + (602), (uint8_t)(1u));
     *out_esi = xi_ld32(pnx_sp0 + (-12));

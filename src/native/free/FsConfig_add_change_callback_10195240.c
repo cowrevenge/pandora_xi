@@ -44,13 +44,13 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         {
             ecx = xi_ld32(XI_PTR(unsigned char *, esi) + (36));
             pnx_esp = pnx_sp0_src - 0x4u;
-            (FsConfig_add_chat_filter_callback(XI_CAST(unsigned char *, ecx), arg2, arg3, in_edi, arg3, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            *out_eax = (FsConfig_add_chat_filter_callback(XI_CAST(unsigned char *, ecx), arg2, arg3, in_edi, arg3, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         }
         else
         {
             ecx = xi_ld32(XI_PTR(unsigned char *, esi) + (36));
             pnx_esp = pnx_sp0_src - 0x8u;
-            t3 = Allocator_Generic(0x10u, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+            t3 = Allocator_Generic(0x10u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
             t4 = (*out_edx);
             if (t3 == 0u)
             {
@@ -72,7 +72,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             t6 = xi_ld32(XI_PTR(unsigned char *, esi) + (8));
             t7 = xi_ld32(XI_PTR(unsigned char *, esi) + (4));
             pnx_esp = pnx_sp0_src - 0x8u;
-            (SetChatFilterValue(0u, XI_CAST(unsigned char *, ecx), t7, t6, in_ebx, in_edi, t7, esi, esi, (pnx_esp - 0xcu), &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            *out_eax = (SetChatFilterValue(0u, XI_CAST(unsigned char *, ecx), t7, t6, in_ebx, in_edi, t7, esi, esi, (pnx_esp - 0xcu), &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         }
     }
     return 1u;

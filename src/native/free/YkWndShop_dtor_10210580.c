@@ -100,7 +100,7 @@ E_102105ad:
 E_102105ba:
             *out_eax = eax;
             pnx_esp = pnx_sp0_src - 0xcu;
-            t6 = operator_delete(eax, (*out_eax));
+            t6 = operator_delete(eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
             t7 = (*out_ecx);
             t8 = (*out_edx);
             xi_st32(XI_PTR(unsigned char *, esi) + (8), (uint32_t)(0u));
@@ -111,7 +111,7 @@ E_102105ba:
 E_102105c6:
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0xcu;
-        t9 = operator_delete(esi, (*out_eax));
+        t9 = operator_delete(esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
         t10 = (*out_ecx);
         t11 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x10664518u) = (uint32_t)(0u);
@@ -132,7 +132,7 @@ E_102105df:
             eax = t12;
 E_102105ec:
             pnx_esp = pnx_sp0_src - 0xcu;
-            operator_delete(eax, (*out_eax));
+            *out_eax = operator_delete(eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
             t13 = (*out_ecx);
             t14 = (*out_edx);
             xi_st32(XI_PTR(unsigned char *, esi) + (20), (uint32_t)(0u));
@@ -150,7 +150,7 @@ E_102105f8:
 E_102105ff:
             *out_eax = eax;
             pnx_esp = pnx_sp0_src - 0xcu;
-            t15 = operator_delete(eax, (*out_eax));
+            t15 = operator_delete(eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
             t16 = (*out_ecx);
             t17 = (*out_edx);
             xi_st32(XI_PTR(unsigned char *, esi) + (8), (uint32_t)(0u));
@@ -161,7 +161,7 @@ E_102105ff:
 E_1021060b:
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0xcu;
-        t18 = operator_delete(esi, (*out_eax));
+        t18 = operator_delete(esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
         t19 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x1066451cu) = (uint32_t)(0u);
 ;
@@ -206,6 +206,6 @@ E_10210647:
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = edx;
-    YkWndPartySolo1_dtor((uint32_t *)(uintptr_t)(uintptr_t)(self), edx, esi, eax, 0u, pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (0))), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edi), (uint32_t *)(uintptr_t)(out_edx), (uint32_t *)(uintptr_t)(out_esi)); return;
+    YkWndPartySolo1_dtor((uint32_t *)(uintptr_t)(uintptr_t)(self), edx, esi, 0u, pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (0))), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edi), (uint32_t *)(uintptr_t)(out_edx), (uint32_t *)(uintptr_t)(out_esi)); return;
     return;
 }

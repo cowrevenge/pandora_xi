@@ -5,6 +5,7 @@
 
 uint32_t gcFriendHandleNoGet(unsigned char *self, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edx = 0u;
     uint32_t ecx = 0u;
 uint32_t eax = xi_ld32(self + (152));
     uint32_t edx = xi_ld32(self + (156));
@@ -13,7 +14,7 @@ uint32_t eax = xi_ld32(self + (152));
     *out_edx = edx;
     *out_ecx = ecx;
 
-    pnx_gcall(0x103152d0u, 0x0u, 0u, 0u, 0u, 0u);
+    *out_eax = free_aullshr_103152d0(XI_CAST(unsigned char *, (*out_ecx)), eax, edx, &pnx_callee_edx);
 
     eax = (*out_eax);
     eax = (eax & 0xFFFFFF00u) | (uint8_t)((uint8_t)eax & 0x3Fu);

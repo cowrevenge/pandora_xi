@@ -3,8 +3,9 @@
 #include "fs_free_owned_pointer_thunk_on_static_object_w_10152da0.h"
 #include "fs_free_owned_pointer_10257870.h"
 
-uint32_t fs_free_owned_pointer_thunk_on_static_object_w(uint32_t ecx, uint32_t edx, uint32_t *out_edx)
+uint32_t fs_free_owned_pointer_thunk_on_static_object_w(uint32_t ecx, uint32_t edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
 /* mov ecx, 0x10578618 */
     const uint32_t new_ecx = 0x10578618u;
     
@@ -28,6 +29,6 @@ uint32_t fs_free_owned_pointer_thunk_on_static_object_w(uint32_t ecx, uint32_t e
        We need to pass (*out_edx) explicitly.
     */
     
-    return (fs_free_owned_pointer(new_ecx, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    return (fs_free_owned_pointer(new_ecx, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     return 0u;
 }

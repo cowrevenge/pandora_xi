@@ -10,7 +10,7 @@ uint32_t ecx_value = ((*out_ecx) & 0xFFFFFF00u) | xi_ld8(XI_PTR(unsigned char *,
     *out_eax = arg1;
     *out_edx = arg2;
 
-    pnx_gcall(0x1009ee60u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(arg3), (uint32_t)(uintptr_t)(ecx_value));
+    *out_eax = pnx_gcall(0x1009ee60u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(arg3), (uint32_t)(uintptr_t)(ecx_value));
 
     return (*out_eax);
     return 0u;

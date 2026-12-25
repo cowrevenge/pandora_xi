@@ -21,11 +21,11 @@ uint32_t KaMenuEvitem_fn_1022a2a0(uint32_t *param_1, uint32_t in_eax, uint32_t p
         return 1;
       }
       if (cVar1 == '\x01') {
-        return (KaMenuEvitem_KaMenuEvitem_do_InitRect((*out_ecx), in_eax, pnx_esp, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        return (KaMenuEvitem_KaMenuEvitem_do_InitRect((*out_ecx), pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
         return 1;
       }
       if (cVar1 == '\x02') {
-        return (KaMenuEvitem_KaMenuEvitem_do_InitRect_a((*out_ecx), in_eax, pnx_esp, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        return (KaMenuEvitem_KaMenuEvitem_do_InitRect_a((*out_ecx), pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
         return 1;
       }
       return 0;

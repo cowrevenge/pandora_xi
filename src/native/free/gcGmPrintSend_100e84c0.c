@@ -4,8 +4,9 @@
 #include "enQueFreeNum_100dddf0.h"
 #include "fn_10312090_10312090.h"
 #include "fn_10314982_10314982.h"
+#include "gcZoneSendQueSearch_100fc3c0.h"
 
-uint32_t gcGmPrintSend(uint32_t arg1, uint32_t in_df, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t gcGmPrintSend(uint32_t arg1, uint32_t in_df, uint32_t in_ebp, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
@@ -54,14 +55,14 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x218u);
     *out_ecx = arg1;
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-500));
     pnx_esp = pnx_sp0_src - 0x1f8u;
-    fn_10314982((uint32_t)(pnx_sp0_src + (uint32_t)(-500)), XI_CAST(unsigned char *, arg1), (uint32_t)(pnx_sp0_src + (uint32_t)(8)), xi_ld32(pnx_sp0 + (-504)), xi_ld32(pnx_sp0 + (-500)), 0u, (*out_edx), esi, esi, (pnx_esp - 0x18u), &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    fn_10314982(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-500)), arg1, (uint32_t)(pnx_sp0_src + (uint32_t)(8)), in_ebp, (*out_edx), esi, esi, (pnx_esp - 0x18u), &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     xi_st32(pnx_sp0 + (-520), (uint32_t)(2u));
     xi_st32(pnx_sp0 + (-524), (uint32_t)(1u));
     xi_st32(pnx_sp0 + (-528), (uint32_t)(0x1fu));
     pnx_esp = pnx_sp0_src - 0x1f0u;
-    t4 = pnx_gcall_at(pnx_esp, 0x100fc3c0u, 0x0u, 0u, 0u, 0u, 3u, 0x1fu, 1u, 2u);
+    t4 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 0x1fu, 1u, 2u, (*out_ecx), edi, (*out_edx), (*out_edx), 0x1fu, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     if (t4 != 0u)
     {
         esi = t4;

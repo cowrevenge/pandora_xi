@@ -4,7 +4,7 @@
 #include "menu_windowps_OnKeyDown_step_TestBit64_inner_step_10193a40.h"
 #include "menu_windowps_fn_10193a10_10193a10.h"
 
-void menu_windowps_fn_1019a810(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void menu_windowps_fn_1019a810(uint32_t param_1, uint32_t param_2, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -22,10 +22,10 @@ void menu_windowps_fn_1019a810(uint32_t param_1, uint32_t param_2, uint32_t in_e
       }
       cVar1 = menu_windowps_fn_10193a10(param_2, param_1, &pnx_callee_edx);
       if (cVar1 == '\0') {
-        (menu_windowps_OnKeyDown_step_TestBit64_inner_step(param_2, param_1, 1), 0u);
+        *out_eax = (menu_windowps_OnKeyDown_step_TestBit64_inner_step(param_2, param_1, 1), 0u);
         return;
       }
-      (menu_windowps_OnKeyDown_step_TestBit64_inner_step(param_2, param_1, 0), 0u);
+      *out_eax = (menu_windowps_OnKeyDown_step_TestBit64_inner_step(param_2, param_1, 0), 0u);
       return;
 /* COW_LIFTED END */
 }

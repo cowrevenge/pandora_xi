@@ -26,10 +26,10 @@ L_100c322b: ;
         *out_eax = eax;
         t1 = xi_ld32(XI_PTR(unsigned char *, esi) + (92));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t2 = (XiAtelMess_fn_100c3050(esi, eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t2 = (XiAtelMess_fn_100c3050(esi, eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t3 = (*out_ecx);
         t4 = (*out_edx);
-        t5 = operator_delete(esi, (*out_eax));
+        t5 = operator_delete(esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
         t6 = (*out_edx);
         if (t1 != 0u)
         {

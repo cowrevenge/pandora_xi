@@ -187,7 +187,7 @@ E_1020f998:
         xi_st32(pnx_sp0 + (-44), (uint32_t)(t7));
         *out_eax = (uint32_t)(int16_t)eax * 8u - (uint32_t)(int16_t)eax;
         pnx_esp = pnx_sp0_src - 0x20u;
-        t8 = Allocator_Generic(t7, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+        t8 = Allocator_Generic(t7, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t9 = (*out_ecx);
         t10 = (*out_edx);
         if (t8 == 0u)
@@ -292,7 +292,7 @@ E_1020fa0b:
         xi_st32(pnx_sp0 + (-48), (uint32_t)(0u));
         *out_esi = t18;
         *out_edx = t22;
-        t23 = item_look_count_entries(XI_CAST(unsigned char *, 0u), t22, t22, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        t23 = item_look_count_entries(XI_CAST(unsigned char *, (*out_ecx)), 0u, t22, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t24 = (*out_edx);
         t25 = (-((uint8_t)t23 != 0u) & 0xffdfdfe0u) - 0x7f7f7f80u;
         xi_st32(pnx_sp0 + (-44), (uint32_t)(t25));

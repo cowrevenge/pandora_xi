@@ -4,7 +4,7 @@
 #include "MathVector_ReturnThis_on_static_object_c_10029920.h"
 #include "atexit_with_MathVector_Nop_on_static_object_c_10029930.h"
 
-void static_init_MathVector_ReturnThis_stub_b(uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+void static_init_MathVector_ReturnThis_stub_b(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_edx = 0u;
@@ -12,8 +12,8 @@ void static_init_MathVector_ReturnThis_stub_b(uint32_t in_eax, uint32_t pnx_sp0_
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (MathVector_ReturnThis_on_static_object_c(in_eax, &pnx_callee_edx), 0u);
-    pnx_tail_10029930_10029910((uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)(in_eax), (uint32_t)(uintptr_t)(pnx_esp), (uint32_t)(uintptr_t)(&pnx_callee_edx));
+    *out_eax = (MathVector_ReturnThis_on_static_object_c((*out_eax), &pnx_callee_edx), 0u);
+    pnx_tail_10029930_10029910((uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)(pnx_esp), (uint32_t)(uintptr_t)(&pnx_callee_edx));
     return;
       return;
 /* COW_LIFTED END */

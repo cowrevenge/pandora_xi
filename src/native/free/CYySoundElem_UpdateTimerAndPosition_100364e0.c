@@ -3,6 +3,7 @@
 #include "CYySoundElem_UpdateTimerAndPosition_100364e0.h"
 #include "CMoGeneratorClone_ExecuteCmdList_1004e720.h"
 #include "CYySoundElem_IsTimerPositive_100367c0.h"
+#include "SoundVolume_ComputeDistanceVolumeAndPan_10036c70.h"
 #include "SqsSeVolumeDirect_10038470.h"
 #include "VCalibrate2_fn_10026eb0_10026eb0.h"
 #include "YmGenerater_MakeRefMatrix_100473f0.h"
@@ -247,7 +248,7 @@ E_100365e3:
     *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-32));
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-16));
     pnx_esp = pnx_sp0_src - 0x24u;
-    t20 = pnx_gcall_at(pnx_esp, 0x10036c70u, 0x0u, 0u, 0u, 0u, 8u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-32))), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-28))), (uint32_t)(uintptr_t)(t19), (uint32_t)(uintptr_t)(t18), (uint32_t)(uintptr_t)(t17), (uint32_t)(uintptr_t)(t16), (uint32_t)(uintptr_t)(t15));
+    t20 = SoundVolume_ComputeDistanceVolumeAndPan(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(-32)), (uint32_t)(pnx_sp0_src + (uint32_t)(-28)), t19, t18, t17, t16, t15, (pnx_esp - 0x24u), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(-32)), (uint32_t)(pnx_sp0_src + (uint32_t)(-28)), t19, t18, t17, t16, t15, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t21 = (*out_ecx);
     t22 = (*out_edx);
     if (t20 == 0u)

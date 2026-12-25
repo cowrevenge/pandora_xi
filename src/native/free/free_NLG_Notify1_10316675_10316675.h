@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t free_NLG_Notify1_10316675(unsigned char *ecx_arg, uint32_t ebx, uint32_t ecx, uint32_t in_eax, uint32_t old_ebx, uint32_t *out_ebx);
+uint32_t free_NLG_Notify1_10316675(unsigned char *ecx_arg, uint32_t ebx, uint32_t ecx, uint32_t old_ebx, uint32_t *out_eax, uint32_t *out_ebx);

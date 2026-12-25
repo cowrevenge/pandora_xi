@@ -13,7 +13,7 @@ uint32_t quest_do_ctor_wrapper(unsigned char *self, uint32_t arg1, uint32_t arg2
     *out_eax = arg3;
     *out_edx = arg1;
 
-    (quest_do_ctor((unsigned char *)(uintptr_t)(uintptr_t)(self), arg1, arg2, arg3, 0u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = (uint32_t)(uintptr_t)((quest_do_ctor((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, arg2, arg3, 0u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
 
     /* Preserve whatever the callee left in eax/edx. */
     *out_edx = (*out_edx);

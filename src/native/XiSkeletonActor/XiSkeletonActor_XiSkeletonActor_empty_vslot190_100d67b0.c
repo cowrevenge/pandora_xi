@@ -90,7 +90,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x28u);
             xi_st32(pnx_sp0 + (-32), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(8))));
             xi_st8(XI_PTR(unsigned char *, esi) + (3), (uint8_t)(0u));
             pnx_esp = pnx_sp0_src - 0x10u;
-            (XiSkeletonActor_FindModResList(0u, XI_PTRP(unsigned char *, self), (uint32_t)(pnx_sp0_src + (uint32_t)(8)), esi, arg2, 0u, in_ebp, in_ebx, in_edi, esi, in_fswx, in_edi, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            *out_eax = (XiSkeletonActor_FindModResList(0u, XI_PTRP(unsigned char *, self), (uint32_t)(pnx_sp0_src + (uint32_t)(8)), esi, arg2, 0u, in_ebp, in_ebx, in_edi, esi, in_fswx, in_edi, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
             t7 = (*out_edx);
             if (arg2 == 0u)
             {
@@ -125,7 +125,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x28u);
             t14 = (*out_ecx);
             t15 = (*out_edx);
             xi_st32(pnx_sp0 + (-20), (uint32_t)(esi));
-            t16 = operator_delete(esi, (*out_eax));
+            t16 = operator_delete(esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
             t17 = (*out_edx);
             eax = t16;
             edx = t17;

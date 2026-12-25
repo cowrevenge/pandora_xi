@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void D3DX_jpeg_free_small(uint32_t param1, uint32_t param2);
+void D3DX_jpeg_free_small(uint32_t param1, uint32_t param2, uint32_t pnx_sp0_src, uint32_t *out_ecx);

@@ -13,8 +13,8 @@ void FDtSubSlot_FDtSubSlot_call_helper(uint32_t param_1, uint32_t *out_eax, uint
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (FDtObject_ctor(XI_CAST(uint32_t *, param_1), 0), 0u);
-      (GNString_fn_10109110((param_1 + 12u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    *out_eax = (FDtObject_ctor(XI_CAST(uint32_t *, param_1), 0), 0u);
+      *out_eax = (GNString_fn_10109110((param_1 + 12u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x10332ec4u));
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */

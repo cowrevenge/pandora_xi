@@ -3,9 +3,11 @@
 #include "exception_ctor_QAEABQBDZ_1032746b.h"
 #include "Allocator_Generic_10311bfb.h"
 #include "fn_10317480_10317480.h"
+#include "fn_10317500_10317500.h"
 
 uint32_t exception_ctor_QAEABQBDZ(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -28,7 +30,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t4 = (*out_edx);
     *out_eax = t2 + 1u;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t5 = Allocator_Generic(t2 + 1u, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+    t5 = Allocator_Generic(t2 + 1u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t6 = (*out_edx);
     xi_st32(self + (4), (uint32_t)(t5));
     if (t5 != 0u)
@@ -39,7 +41,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         *out_edi = arg1;
         t7 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
         pnx_esp = pnx_sp0_src - 0x4u;
-        pnx_gcall_at(pnx_esp, 0x10317500u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(t7), (uint32_t)(uintptr_t)(in_edi));
+        fn_10317500(XI_CAST(unsigned char *, (*out_ecx)), eax, eax, 0u, edx, (pnx_esp - 0x10u), &pnx_callee_edi);
     }
     xi_st32(self + (8), (uint32_t)(1u));
     *out_edi = in_edi;

@@ -4,6 +4,7 @@
 #include "SqMem_AllocZeroed_10275d60.h"
 #include "SqimImage_in_file_sqimImage_a_shared_step_102924e0.h"
 #include "fn_103122d6_103122d6.h"
+#include "sqIOSwapBytes_10292150.h"
 #include "sqMemFree_10276110.h"
 #include "sq_debug_printf_102858b0.h"
 
@@ -61,7 +62,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0x14u;
-    sq_debug_printf(0x103bb180u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    *out_eax = sq_debug_printf(0x103bb180u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -79,7 +80,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
     t5 = (*out_ecx);
     t6 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0x14u;
-    sq_debug_printf(0x103bb158u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    *out_eax = sq_debug_printf(0x103bb158u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -131,7 +132,7 @@ E_102922b2:
 E_102922bb:
         *out_eax = arg2;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-        t11 = pnx_gcall_at(pnx_esp, 0x10292150u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(ebx), (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(arg3)));
+        t11 = (sqIOSwapBytes(XI_CAST(unsigned char *, (*out_ecx)), ebx, arg2, (uint32_t)(uintptr_t)(arg3), (pnx_esp - 0x10u), ebx, (uint32_t)(uintptr_t)(arg3), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         eax = t11;
     }
 E_102922ca:
@@ -142,7 +143,7 @@ E_102922ca:
     t13 = (*out_ecx);
     t14 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0x20u;
-    sqMemFree(ebx, 0x103bb100u, 0x78u, in_df, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    *out_eax = sqMemFree(ebx, 0x103bb100u, 0x78u, in_df, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -158,7 +159,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
     t16 = (*out_ecx);
     t17 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0x14u;
-    sq_debug_printf(0x103bb128u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    *out_eax = sq_debug_printf(0x103bb128u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;

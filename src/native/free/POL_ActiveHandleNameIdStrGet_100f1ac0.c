@@ -88,7 +88,7 @@ E_100f1af4:
     xi_st32(pnx_sp0 + (-52), (uint32_t)(ecx));
     xi_st32(pnx_sp0 + (-56), (uint32_t)(arg1));
     pnx_esp = pnx_sp0_src - 0x38u;
-    pnx_gcall_at(pnx_esp, 0x10310981u, 0x0u, 0u, 0u, 0u, 0u);
+    (sqPlayOnlineGetFriendId2Ascii(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
 E_100f1b10:
 L_100f1b13: ;
 E_100f1b13:

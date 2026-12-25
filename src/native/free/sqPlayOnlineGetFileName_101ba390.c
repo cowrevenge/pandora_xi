@@ -5,8 +5,9 @@
 #include "TextInputFiles_ClearBufferA_101ba2d0.h"
 #include "XiFileManager_XiFileManager_read_members_for_faq_knowledge_base_load_101c47d0.h"
 #include "XiFileManager_getSaveDataFileSize_101c4b80.h"
+#include "pol_viewer_api_slot_5a8_1031056c.h"
 
-uint32_t sqPlayOnlineGetFileName(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t sqPlayOnlineGetFileName(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -91,7 +92,7 @@ E_101ba3d8:
     xi_st32(pnx_sp0 + (-24), (uint32_t)(eax));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xcu));
     pnx_esp = pnx_sp0_src - 0xcu;
-    (TextInputFiles_AllocZeroed((uint32_t)(uintptr_t)(self + 0xcu), XI_CAST(unsigned char *, eax), 0x1037c930u, xi_ld32(pnx_sp0 + (-16)), 0u, eax, 0u, edx, 0u, 0u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    (TextInputFiles_AllocZeroed(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(uintptr_t)(self + 0xcu), eax, in_df, eax, in_edi, edx, in_esi, in_edi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     xi_st32(pnx_sp0 + (-20), (uint32_t)(0u));
     t6 = xi_ld32(self + (16));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(t6));
@@ -125,7 +126,7 @@ E_101ba406:
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-8));
     *out_edx = t12;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t14 = pnx_gcall_at(pnx_esp, 0x1031056cu, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t13), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))), (uint32_t)(uintptr_t)(t12));
+    t14 = (pol_viewer_api_slot_5a8(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     t15 = (*out_edx);
     xi_st32(self + (8), (uint32_t)(t14));
     if (t14 != 0u)

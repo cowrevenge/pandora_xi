@@ -88,7 +88,7 @@ E_102533b2:
         xi_st32(pnx_sp0 + (-44), (uint32_t)(t1));
         *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
-        t2 = Allocator_Generic(t1, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+        t2 = Allocator_Generic(t1, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t3 = (*out_edx);
         xi_st32(XI_PTR(unsigned char *, 0x10389d14u + arg1 * 0x14u), (uint32_t)(t2));
         if (t2 == 0u)
@@ -128,7 +128,7 @@ E_102533f1:
 E_102533f8:
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x24u;
-    XiFileStat_ctor(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-32))), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    *out_eax = XiFileStat_ctor(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-32))), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t5 = (*out_edx);
     xi_st32(pnx_sp0 + (-40), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-32))));
     t6 = xi_ld32(XI_PTR(unsigned char *, 0x10389d08u + arg1 * 0x14u));
@@ -181,7 +181,7 @@ E_10253434:
 E_10253442:
     xi_st8(XI_PTR(unsigned char *, 0x10389d0cu + arg1 * 0x14u), (uint8_t)(0u));
     pnx_esp = pnx_sp0_src - 0x24u;
-    (XiFileStat_dtor(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-32)))), 0u);
+    *out_eax = (XiFileStat_dtor(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-32)))), 0u);
     *out_esi = xi_ld32(pnx_sp0 + (-36));
     *out_edi = edi;
     return;
@@ -190,10 +190,10 @@ E_10253456:
     xi_st32(pnx_sp0 + (-40), (uint32_t)(eax));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x24u;
-    t18 = operator_delete(eax, (*out_eax));
+    t18 = operator_delete(eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
     t19 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, 0x10389d14u + arg1 * 0x14u), (uint32_t)(0u));
-    (XiFileStat_dtor(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-32)))), 0u);
+    *out_eax = (XiFileStat_dtor(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-32)))), 0u);
     loc_24 = xi_ld32(pnx_sp0 + (-36));
 L_1025346f: ;
 E_1025346f:

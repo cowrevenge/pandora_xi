@@ -153,7 +153,7 @@ E_1010e835:
             *out_eax = eax;
             *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-            t8 = (FDtHistNode_deleting_dtor(ecx, 1u, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t8 = (FDtHistNode_deleting_dtor(ecx, 1u, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
             t9 = (*out_edx);
             eax = t8;
             edx = t9;
@@ -181,7 +181,7 @@ E_1010e857:
             *out_eax = eax;
             *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-            t13 = (FDtHistNode_deleting_dtor(ecx, 1u, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t13 = (FDtHistNode_deleting_dtor(ecx, 1u, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
             t14 = (*out_edx);
             eax = t13;
             edx = t14;
@@ -210,7 +210,7 @@ E_1010e86e:
 E_1010e875:
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0xcu;
-        t19 = operator_delete(esi, (*out_eax));
+        t19 = operator_delete(esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
         t20 = (*out_edx);
         eax = t19;
         edx = t20;

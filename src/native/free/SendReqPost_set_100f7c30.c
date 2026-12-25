@@ -3,6 +3,7 @@
 #include "SendReqPost_set_100f7c30.h"
 #include "free_isctype_10315180_10315180.h"
 #include "toupper_10313bb4.h"
+#include "wng_print_100f7bc0.h"
 
 uint32_t SendReqPost_set(uint32_t pnx_entry, uint32_t arg4, uint32_t arg5, uint32_t arg2, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -117,7 +118,7 @@ E_100f7c86:
 E_100f7c8a:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t1 = pnx_gcall_at(pnx_esp, 0x100f7bc0u, 0x0u, 0u, 0u, 0u, 4u, 2u, 2u, (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(arg3));
+    t1 = wng_print(XI_CAST(unsigned char *, (*out_ecx)), 2u, 2u, arg2, arg3, edx, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     if (t1 == 0u)
     {
         eax = t1;

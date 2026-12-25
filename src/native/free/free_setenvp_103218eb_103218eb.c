@@ -5,6 +5,7 @@
 #include "fn_10312fd6_10312fd6.h"
 #include "fn_10317480_10317480.h"
 #include "fn_10317500_10317500.h"
+#include "free_amsg_exit_1031680c_1031680c.h"
 #include "free_initmbctable_103156d7_103156d7.h"
 
 void free_setenvp_103218eb(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -104,7 +105,7 @@ E_1032191d:
     t6 = edi * 4u + 4u;
     *out_eax = t6;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t7 = fn_10312fd6(t6, (pnx_esp - 0x10u));
+    t7 = fn_10312fd6(t6, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx));
     t8 = (*out_edx);
     XI_GLOBAL(uint32_t, 0x109b26e4u) = (uint32_t)(t7);
 ;
@@ -121,7 +122,7 @@ E_1032191d:
     edx = t8;
 E_10321937:
     pnx_esp = pnx_sp0_src - 0xcu;
-    pnx_gcall_at(pnx_esp, 0x1031680cu, 0x0u, 0u, 0u, 0u, 1u, 9u);
+    *out_eax = free_amsg_exit_1031680c(0u, XI_CAST(unsigned char *, (*out_ecx)), 9u, ebp, in_ebx, edi, edx, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     XI_TRAP(0x10321939u, "no way on");
 L_1032193f: ;
 E_1032193f:
@@ -149,7 +150,7 @@ E_1032194a:
 E_10321959:
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t11 = fn_10312fd6(ebp, (pnx_esp - 0x10u));
+    t11 = fn_10312fd6(ebp, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx));
     t12 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(t11));
     if (t11 != 0u)
@@ -164,7 +165,7 @@ E_10321959:
     edx = t12;
 E_10321966:
     pnx_esp = pnx_sp0_src - 0x10u;
-    pnx_gcall_at(pnx_esp, 0x1031680cu, 0x0u, 0u, 0u, 0u, 1u, 9u);
+    *out_eax = free_amsg_exit_1031680c(0u, XI_CAST(unsigned char *, (*out_ecx)), 9u, ebp, in_ebx, edi, edx, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     XI_TRAP(0x10321968u, "no way on");
 L_1032196e: ;
 E_1032196e:
@@ -193,7 +194,7 @@ E_10321982:
     *out_ebx = 0u;
     t17 = (XI_GLOBAL(uint32_t, 0x109b270cu));
     pnx_esp = pnx_sp0_src - 0x4u;
-    (fn_10312eed(XI_CAST(unsigned char *, ecx), t17, ebp, 0u, edi, edx, esi, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = (fn_10312eed(XI_CAST(unsigned char *, ecx), t17, ebp, 0u, edi, edx, esi, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     XI_GLOBAL(uint32_t, 0x109b270cu) = (uint32_t)(0u);
 ;
     xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(0u));

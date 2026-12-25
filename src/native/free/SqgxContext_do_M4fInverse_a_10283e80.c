@@ -1,10 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10283e80.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqgxContext_do_M4fInverse_a_10283e80.h"
+#include "M4fInverse_1027f100.h"
 #include "SqMat44_Multiply_10280160.h"
 
-void SqgxContext_do_M4fInverse_a(uint32_t arg1, uint32_t pnx_sp0_src, uint32_t *out_edx)
+void SqgxContext_do_M4fInverse_a(uint32_t arg1, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -19,7 +22,7 @@ double d5;
     xi_st32(pnx_sp0 + (-132), (uint32_t)(t1));
     xi_st32(pnx_sp0 + (-136), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-64))));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x98u);
-    pnx_gcall_at(pnx_esp, 0x1027f100u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-64))), (uint32_t)(uintptr_t)(t1));
+    M4fInverse(XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-64)), t1, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), t1, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx);
     xi_st32(pnx_sp0 + (-140), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-64))));
     t2 = (XI_GLOBAL(uint32_t, 0x1099d200u)) + 0x188u;
     xi_st32(pnx_sp0 + (-144), (uint32_t)(t2));

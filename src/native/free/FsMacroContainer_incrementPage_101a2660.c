@@ -27,7 +27,7 @@ uint32_t t1;
     xi_st32(pnx_sp0 + (-368), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-352))));
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-352));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x184u);
-    (FsMacroContainer_fn_101a2610((uint32_t)(pnx_sp0_src + (uint32_t)(-352)), arg1, arg2, 0u, (*out_edx), in_esi, (pnx_esp - 0x10u)), 0u);
+    (FsMacroContainer_fn_101a2610((uint32_t)(pnx_sp0_src + (uint32_t)(-352)), arg1, arg2, 0u, (*out_edx), in_esi, (pnx_esp - 0x10u), &pnx_callee_ecx), 0u);
     t1 = (*out_edx);
     xi_st32(pnx_sp0 + (-360), (uint32_t)(1u));
     xi_st32(pnx_sp0 + (-364), (uint32_t)(0u));

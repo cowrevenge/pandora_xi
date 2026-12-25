@@ -6,7 +6,7 @@
 #include "SqMatrixConnect_IsConnected_1027e460.h"
 #include "SqMatrixConnect_UpdateRange_1027e470.h"
 
-void Mdl_do_IsConnected(uint32_t param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void Mdl_do_IsConnected(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
     double pnx_callee_st = 0.0;
@@ -21,17 +21,17 @@ void Mdl_do_IsConnected(uint32_t param_1, uint32_t in_eax, uint32_t *out_ecx, ui
         if (param_1 == -1) {
           cVar1 = (SqDebug_GetFlagByte14(XI_CAST(uint32_t *, 278507264u), &pnx_callee_eax), 0u);
           if (cVar1 == '\0') {
-            (SqMatrixConnect_UpdateRange(278507232u, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
-            (SqDebug_SetByte14(XI_CAST(uint32_t *, 278507264u), 255u), 0u);
+            *out_eax = (SqMatrixConnect_UpdateRange(278507232u, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+            *out_eax = (SqDebug_SetByte14(XI_CAST(uint32_t *, 278507264u), 255u), 0u);
             return;
           }
         }
         else if (param_1 != 0) {
-          (SqMatrixConnect_UpdateRange(278507232u, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
-          (SqDebug_SetByte14(XI_CAST(uint32_t *, 278507264u), 255u), 0u);
+          *out_eax = (SqMatrixConnect_UpdateRange(278507232u, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+          *out_eax = (SqDebug_SetByte14(XI_CAST(uint32_t *, 278507264u), 255u), 0u);
           return;
         }
-        (SqDebug_SetByte14(XI_CAST(uint32_t *, 278507264u), 0u), 0u);
+        *out_eax = (SqDebug_SetByte14(XI_CAST(uint32_t *, 278507264u), 0u), 0u);
       }
       return;
 /* COW_LIFTED END */

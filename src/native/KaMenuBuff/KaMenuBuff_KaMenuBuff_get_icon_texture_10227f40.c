@@ -1,10 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10227f40.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KaMenuBuff_KaMenuBuff_get_icon_texture_10227f40.h"
+#include "KaMenuBuff_do_file_request_list_cancel_and_free_10227280.h"
 #include "KaMenuBuff_dtor_10227f10.h"
 
-void KaMenuBuff_KaMenuBuff_get_icon_texture(struct KaMenuBuff *self, uint32_t eax, uint32_t ecx, uint32_t esi, uint32_t *out_ecx)
+void KaMenuBuff_KaMenuBuff_get_icon_texture(struct KaMenuBuff *self, uint32_t eax, uint32_t ecx, uint32_t esi, uint32_t pnx_sp0_src, uint32_t *out_ecx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
 /*
      * The original does:
@@ -47,6 +50,6 @@ void KaMenuBuff_KaMenuBuff_get_icon_texture(struct KaMenuBuff *self, uint32_t ea
          *
          * The callee ends in ret 4, so it pops its own one stack argument.
          */
-        pnx_gcall(0x10227280u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg));
+        (KaMenuBuff_do_file_request_list_cancel_and_free(XI_CAST(unsigned char *, (*out_ecx)), arg, 0u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx), 0u);
     }
 }

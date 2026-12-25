@@ -3,7 +3,7 @@
 #include "KzKickSourceChannel_10029c00.h"
 #include "CYyVbMng_ReleaseVertexBuffer_1003b3c0.h"
 
-void KzKickSourceChannel(uint32_t param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void KzKickSourceChannel(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
@@ -16,19 +16,19 @@ void KzKickSourceChannel(uint32_t param_1, uint32_t in_eax, uint32_t *out_ecx, u
       iVar1 = 2;
       do {
         if (xi_ld32(XI_PTR(unsigned char *, piVar2) + (-8)) != 0) {
-          CYyVbMng_ReleaseVertexBuffer(piVar2 + 4u * (uint32_t)(-2));
+          *out_eax = CYyVbMng_ReleaseVertexBuffer(piVar2 + 4u * (uint32_t)(-2));
           xi_st32(XI_PTR(unsigned char *, piVar2) + (-8), (uint32_t)(0));
         }
         if (xi_ld32(XI_PTR(unsigned char *, piVar2) + (0)) != 0) {
-          CYyVbMng_ReleaseVertexBuffer(piVar2);
+          *out_eax = CYyVbMng_ReleaseVertexBuffer(piVar2);
           xi_st32(XI_PTR(unsigned char *, piVar2) + (0), (uint32_t)(0));
         }
         if (xi_ld32(XI_PTR(unsigned char *, piVar2) + (8)) != 0) {
-          CYyVbMng_ReleaseVertexBuffer(piVar2 + 4u * (uint32_t)(2));
+          *out_eax = CYyVbMng_ReleaseVertexBuffer(piVar2 + 4u * (uint32_t)(2));
           xi_st32(XI_PTR(unsigned char *, piVar2) + (8), (uint32_t)(0));
         }
         if (xi_ld32(XI_PTR(unsigned char *, piVar2) + (16)) != 0) {
-          CYyVbMng_ReleaseVertexBuffer(piVar2 + 4u * (uint32_t)(4));
+          *out_eax = CYyVbMng_ReleaseVertexBuffer(piVar2 + 4u * (uint32_t)(4));
           xi_st32(XI_PTR(unsigned char *, piVar2) + (16), (uint32_t)(0));
         }
         piVar2 = piVar2 + 4u * (uint32_t)(1);

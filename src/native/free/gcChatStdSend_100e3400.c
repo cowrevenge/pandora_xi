@@ -3,6 +3,7 @@
 #include "gcChatStdSend_100e3400.h"
 #include "gcGroupComlinkActiveGet_100e9730.h"
 #include "gcGroupNumGet_100e8f70.h"
+#include "gcZoneSendQueSearch_100fc3c0.h"
 #include "system_message_show_formatted_100a1ab0.h"
 
 uint32_t gcChatStdSend(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -145,7 +146,7 @@ L_100e34d4: ;
     *out_eax = eax;
     *out_ecx = ecx;
     pnx_esp = pnx_sp0_src - 0x64u;
-    t11 = pnx_gcall_at(pnx_esp, 0x100fc3c0u, 0x0u, 0u, 0u, 0u, 3u, 0xb5u, 0u, 0u);
+    t11 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 0xb5u, 0u, 0u, (*out_ecx), edi, edx, edx, 0xb5u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t12 = (*out_ecx);
     if (t11 != 0u)
     {

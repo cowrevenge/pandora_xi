@@ -116,7 +116,7 @@ L_100d7358: ;
     t11 = (*out_edx);
     *out_edx = t11;
     pnx_esp = pnx_sp0_src - 0x1cu;
-    t12 = pnx_gcall_at(pnx_esp, 0x10093db0u, 0x0u, 0u, 0u, 0u, 0u);
+    t12 = send_0x00C_gameok(XI_CAST(unsigned char *, (*out_ecx)), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t13 = (*out_edx);
     if ((uint8_t)t12 != 0u)
     {

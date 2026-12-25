@@ -231,13 +231,13 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
     t1 = (uint32_t)(uintptr_t)((CXiSchStatus_Init((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self))), 0u));
     t2 = (*out_ecx);
     t3 = (*out_edx);
-    t4 = Mem_AllocObject(XI_CAST(unsigned char *, t2), 0x5b5cu, 4u, t3, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx));
+    t4 = Mem_AllocObject(XI_CAST(unsigned char *, t2), 0x5b5cu, 4u, t3, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t5 = (*out_ecx);
     t6 = (*out_edx);
     *out_ecx = t5;
     *out_edx = t6;
     pnx_esp = pnx_sp0_src - 0x1cu;
-    t7 = Mem_AllocDefault(0x68u, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
+    t7 = Mem_AllocDefault(0x68u, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t8 = (*out_ecx);
     t9 = (*out_edx);
     if (t7 == 0u)
@@ -641,7 +641,7 @@ E_1018cc6e:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t111 = (YmFreeMem_prefixed(XI_CAST(unsigned char *, edi), edx, (pnx_esp - 0x8u), edi), 0u);
+    t111 = (YmFreeMem_prefixed(XI_CAST(unsigned char *, (*out_ecx)), edi, (pnx_esp - 0x8u), edi), 0u);
     t112 = (*out_edx);
     if (xi_ld32(self + (12)) == 0u) goto L_1018cd78;
     eax = t111;
@@ -694,7 +694,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
     edx = t118;
 E_1018ccd2:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    (YmFreeMem_prefixed(XI_CAST(unsigned char *, edi), edx, (pnx_esp - 0x8u), edi), 0u);
+    (YmFreeMem_prefixed(XI_CAST(unsigned char *, (*out_ecx)), edi, (pnx_esp - 0x8u), edi), 0u);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -722,7 +722,7 @@ E_1018ccf5:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t124 = (YmFreeMem_prefixed(XI_CAST(unsigned char *, edi), edx, (pnx_esp - 0x8u), edi), 0u);
+    t124 = (YmFreeMem_prefixed(XI_CAST(unsigned char *, (*out_ecx)), edi, (pnx_esp - 0x8u), edi), 0u);
     t125 = (*out_edx);
     if (xi_ld32(self + (12)) == 0u) goto L_1018cd78;
     eax = t124;
@@ -791,7 +791,7 @@ E_1018cd58:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t133 = (YmFreeMem_prefixed(XI_CAST(unsigned char *, edi), edx, (pnx_esp - 0x8u), edi), 0u);
+    t133 = (YmFreeMem_prefixed(XI_CAST(unsigned char *, (*out_ecx)), edi, (pnx_esp - 0x8u), edi), 0u);
     t134 = (*out_edx);
     if (xi_ld32(self + (12)) != 0u)
     {
@@ -875,7 +875,7 @@ E_1018cdcb:
 L_1018cdd9: ;
 E_1018cdd9:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    (YmFreeMem_prefixed(XI_CAST(unsigned char *, edi), edx, (pnx_esp - 0x8u), edi), 0u);
+    (YmFreeMem_prefixed(XI_CAST(unsigned char *, (*out_ecx)), edi, (pnx_esp - 0x8u), edi), 0u);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;

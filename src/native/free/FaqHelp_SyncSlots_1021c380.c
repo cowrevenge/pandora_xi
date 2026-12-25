@@ -125,7 +125,7 @@ E_1021c454:
 E_1021c45a:
                 *out_eax = eax;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-                t19 = operator_delete(eax, (*out_eax));
+                t19 = operator_delete(eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
                 t20 = (*out_ecx);
                 xi_st32(XI_PTR(unsigned char *, ebx) + (0), (uint32_t)(0u));
                 eax = t19;
@@ -185,7 +185,7 @@ E_1021c3eb:
 E_1021c3f1:
                     *out_eax = eax;
             pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-                    t7 = operator_delete(eax, (*out_eax));
+                    t7 = operator_delete(eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
                     t8 = (*out_ecx);
                     t9 = (*out_edx);
                     xi_st32(XI_PTR(unsigned char *, ebx) + (0), (uint32_t)(0u));
@@ -199,7 +199,7 @@ E_1021c400:
 E_1021c405:
                     *out_eax = eax;
                     pnx_esp = pnx_sp0_src - 0x14u;
-                    t10 = Allocator_Generic(0x1cu, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+                    t10 = Allocator_Generic(0x1cu, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
                     t11 = (*out_edx);
                     if (t10 == 0u)
                     {

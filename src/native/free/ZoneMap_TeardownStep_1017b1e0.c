@@ -85,7 +85,7 @@ L_1017b1f4: ;
     xi_st32(self + (232988), (uint32_t)(0x3f800000u));
     *out_eax = 0x3f800000u;
     *out_edx = t5;
-    t6 = (uint32_t)(uintptr_t)((ZoneMap_ReleaseBuffers((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x178u), eax, (pnx_esp - 0x4u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t6 = (uint32_t)(uintptr_t)((ZoneMap_ReleaseBuffers((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x178u), (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
     t7 = (*out_edx);
     if (xi_ld32(self + (372)) != 0u)
     {

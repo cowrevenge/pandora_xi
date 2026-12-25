@@ -28,7 +28,7 @@ uint32_t eax;
 L_102f6812: ;
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (D3DX_free_pool(XI_CAST(unsigned char *, ecx), arg1, edi, (*out_eax), edx, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = (D3DX_free_pool(XI_CAST(unsigned char *, ecx), arg1, edi, edx, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t2 = (*out_edx);
     if ((int32_t)(edi - 1u) >= 0)
     {
@@ -44,7 +44,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t3 = xi_ld32(XI_PTR(unsigned char *, arg1) + (4));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t4 = (D3DX_jpeg_free_small(arg1, t3), 0u);
+    t4 = (D3DX_jpeg_free_small(arg1, t3, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
     t5 = (*out_ecx);
     t6 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, arg1) + (4), (uint32_t)(0u));

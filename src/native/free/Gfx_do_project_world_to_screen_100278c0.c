@@ -15,9 +15,9 @@ uint32_t Gfx_do_project_world_to_screen(uint32_t param1, uint32_t param2, uint32
 *out_eax = param2;
     *out_esi = param1;
 
-    (project_world_to_screen(param1, param2, 0u, 0u, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    *out_eax = (project_world_to_screen(param1, param2, 0u, 0u, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
 
-    (Gfx_NdcToScreen(in_esi, (pnx_esp - 0x8u), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+    *out_eax = (Gfx_NdcToScreen(in_esi, (pnx_esp - 0x8u), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
 
     *out_esi = saved_esi;
 

@@ -124,7 +124,7 @@ E_1026e9c2:
             *out_ecx = ecx;
             *out_edx = edx;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-            t10 = (sqmdModelFindDMBHdr(XI_CAST(unsigned char *, t9), t9, edi, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t10 = (sqmdModelFindDMBHdr(XI_CAST(unsigned char *, (*out_ecx)), t9, 0u, 0u, edi, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t11 = (*out_ecx);
             t12 = (*out_edx);
             eax = t10;

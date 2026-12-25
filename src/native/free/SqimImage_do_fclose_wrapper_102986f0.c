@@ -57,7 +57,7 @@ L_10298706: ;
 L_10298717: ;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t7 = game_in_file_sqimImageTIFF_a(XI_CAST(unsigned char *, ecx), arg1, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx));
+    t7 = game_in_file_sqimImageTIFF_a(XI_CAST(unsigned char *, ecx), arg1, 0u, 0u, 0u, eax, 0u, edx, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx));
     t8 = (*out_edx);
     *out_edx = t8;
     return (uint8_t)-((uint8_t)t7 != 0u);

@@ -6,6 +6,7 @@
 #include "TextInputFiles_FileMngQueuePath2F4Kind3_101c48f0.h"
 #include "TextInputFiles_FileMngSubmitPath2F4Kind3_101c4930.h"
 #include "XiFileManager_isWritingTempFile_101c4a90.h"
+#include "chat_log_make_filename_1018e170.h"
 #include "operator_delete_10311bf0.h"
 
 uint32_t FsLogPage_save(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -166,7 +167,7 @@ E_1018e358:
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-256));
     *out_edx = t11;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x110u);
-    t12 = pnx_gcall_at(pnx_esp, 0x1018e170u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-256))), (uint32_t)(uintptr_t)(t11), (uint32_t)(uintptr_t)(t10));
+    t12 = (chat_log_make_filename(XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-256)), t11, t10, edx, esi, (pnx_esp - 0x10u), (uint32_t)(pnx_sp0_src + (uint32_t)(-256)), t11, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t13 = (*out_edx);
     xi_st32(pnx_sp0 + (-276), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-256))));
     *out_edx = t13;
@@ -279,7 +280,7 @@ E_1018e3f1:
         xi_st32(pnx_sp0 + (-276), (uint32_t)(eax));
         *out_eax = eax;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x110u);
-        t28 = operator_delete(eax, (*out_eax));
+        t28 = operator_delete(eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
         t29 = (*out_ecx);
         eax = t28;
         ecx = t29;
@@ -289,7 +290,7 @@ E_1018e3fa:
     xi_st32(pnx_sp0 + (-276), (uint32_t)(t30));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x108u;
-    t31 = Allocator_Generic(t30, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+    t31 = Allocator_Generic(t30, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t32 = (*out_edx);
     xi_st32(self + (208), (uint32_t)(t31));
     if (t31 == 0u)

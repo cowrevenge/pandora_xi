@@ -63,7 +63,7 @@ E_100e8090:
     *out_ecx = t1;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    pnx_gcall_at(pnx_esp, 0x10310ed5u, 0x0u, 0u, 0u, 0u, 0u);
+    *out_eax = (pol_viewer_api_slot_e6c(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     ecx = t2;
@@ -142,7 +142,7 @@ E_100e810b:
     *out_eax = t13;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t14 = pnx_gcall_at(pnx_esp, 0x10310490u, 0x0u, 0u, 0u, 0u, 0u);
+    t14 = (pol_viewer_api_slot_498(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     t15 = (*out_edx);
     eax = t14;
     edx = t15;

@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_ioinit_1031f1c8_1031f1c8.h"
 #include "fn_10312fd6_10312fd6.h"
+#include "free_amsg_exit_1031680c_1031680c.h"
 
 void free_ioinit_1031f1c8(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -108,7 +109,7 @@ E_1031f1c8:
     xi_st32(pnx_sp0 + (-92), (uint32_t)(0x480u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x58u);
 
-    t1 = fn_10312fd6(0x480u, (pnx_esp - 0x8u));
+    t1 = fn_10312fd6(0x480u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx));
     t2 = (*out_edx);
     eax = t1;
     edx = t2;
@@ -122,7 +123,7 @@ E_1031f1e2:
     xi_st32(pnx_sp0 + (-92), (uint32_t)(0x1bu));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x58u);
 
-    pnx_gcall_at(pnx_esp, 0x1031680cu, 0x0u, 0u, 0u, 0u, 1u, 0x1bu);
+    *out_eax = free_amsg_exit_1031680c(0u, XI_CAST(unsigned char *, (*out_ecx)), 0x1bu, in_ebp, ebx, edi, edx, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     XI_TRAP(0x1031f1e4u, "no way on");
 L_1031f1ea: ;
 E_1031f1ea:
@@ -160,7 +161,7 @@ E_1031f222:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x58u);
 
-    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329204u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-76))));   /* kernel32.dll!GetStartupInfoA */
+    *out_eax = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329204u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-76))));   /* kernel32.dll!GetStartupInfoA */
     t6 = (*out_ecx);
     t7 = (*out_edx);
     ecx = t6;
@@ -202,7 +203,7 @@ E_1031f265:
                 *out_eax = eax;
             pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x58u);
 
-                t11 = fn_10312fd6(0x480u, (pnx_esp - 0x8u));
+                t11 = fn_10312fd6(0x480u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx));
                 t12 = (*out_edx);
                 eax = t11;
                 edx = t12;
@@ -370,7 +371,7 @@ E_1031f373:
     xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-92), (uint32_t)((XI_GLOBAL(uint32_t, 0x109f83e0u))));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x58u);
 
-    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103292b8u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x109f83e0u))));   /* kernel32.dll!SetHandleCount */
+    *out_eax = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103292b8u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x109f83e0u))));   /* kernel32.dll!SetHandleCount */
 E_1031f37f:
     *out_ebx = xi_ld32(pnx_sp0 + (-80));
     *out_esi = xi_ld32(pnx_sp0 + (-84));

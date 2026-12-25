@@ -2,9 +2,13 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CD3DXText_OnResetDevice_102f4a63.h"
 #include "D3DXCheckTextureRequirements_102d2f60.h"
+#include "D3DXCreateTexture_102d2fd9.h"
 
 uint32_t CD3DXText_OnResetDevice(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x24u;
 uint32_t eax;
@@ -96,7 +100,7 @@ E_102f4ad4:
             t8 = xi_ld32(self + (4));
             *out_eax = eax;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x24u);
-            t9 = pnx_gcall_at(pnx_esp, 0x102d2fd9u, 0x0u, 0u, 0u, 0u, 8u, (uint32_t)(uintptr_t)(t8), (uint32_t)(uintptr_t)(t7), (uint32_t)(uintptr_t)(t6), 1u, (uint32_t)(uintptr_t)(loc_10), (uint32_t)(uintptr_t)(t5), (uint32_t)(uintptr_t)(loc_c), (uint32_t)(uintptr_t)(loc_8));
+            t9 = D3DXCreateTexture(XI_CAST(unsigned char *, (*out_ecx)), t8, t7, t6, 1u, loc_10, t5, loc_c, loc_8, 0u, 0u, edx, 0u, (pnx_esp - 0x24u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
             if ((int32_t)t9 < 0)
             {
                 eax = t9;

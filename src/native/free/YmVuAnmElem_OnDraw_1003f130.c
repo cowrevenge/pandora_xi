@@ -12,6 +12,7 @@
 #include "YmElem_GetRefMatrix_100440f0.h"
 #include "YmGenerater_MakeRefMatrix_100473f0.h"
 #include "YmMmdElem_fn_1003e9a0_1003e9a0.h"
+#include "YmVuAnmElem_wraps_ReturnZero_100440a0.h"
 #include "YmVuAnmElem_wraps_ReturnZero_a_10044070.h"
 
 void YmVuAnmElem_OnDraw(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
@@ -133,7 +134,7 @@ E_1003f160:
             xi_st8(self + (476), (uint8_t)(1u));
             t2 = (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, esi) + (5)) * 0x30u;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
-    t3 = (uint32_t)(uintptr_t)(Mem_AllocObject((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t2, 4u, in_edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx)));
+    t3 = (uint32_t)(uintptr_t)(Mem_AllocObject((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t2, 4u, in_edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
             xi_st32(self + (557), (uint32_t)(t3));
             t4 = (uint32_t)(int16_t)xi_ld16(self + (472)) * 4u - 2u;
             t5 = xi_ld16(self + (472));
@@ -240,7 +241,7 @@ E_1003f2c3:
             }
 E_1003f2c7:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
-            pnx_gcall_at(pnx_esp, 0x100441a0u, 0x0u, 0u, 0u, 0u, 0u);
+            (DynVB_Unlock(XI_CAST(unsigned char *, (*out_ecx))), 0u);
         }
 E_1003f2d2:
         t22 = xi_ld32(self + (328));
@@ -307,7 +308,7 @@ E_1003f367:
         *out_eax = t32;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x20u;
-        t34 = pnx_gcall_at(pnx_esp, 0x100440a0u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t33), (uint32_t)(uintptr_t)(t32));
+        t34 = YmVuAnmElem_wraps_ReturnZero(0u, XI_CAST(unsigned char *, (*out_ecx)), t33, t32, esi, (pnx_esp - 0xcu), t33, t32, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, &pnx_callee_esi);
         t35 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x1047b9d4u) = (uint32_t)(t34);
 ;
@@ -315,7 +316,7 @@ E_1003f367:
     t36 = (uint32_t)(uintptr_t)(YmElem_ForEachInstance(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x194u), 0x1003efc0u, (uint32_t)(uintptr_t)(self), in_ebp, in_ebx, edi, (*out_edx), esi, in_ebp, in_ebx, edi, esi, (pnx_esp - 0xcu), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
         t37 = (*out_edx);
         *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1ddu);
-        pnx_gcall_at(pnx_esp, 0x100441a0u, 0x0u, 0u, 0u, 0u, 0u);
+        (DynVB_Unlock(XI_CAST(unsigned char *, (*out_ecx))), 0u);
         t38 = (*out_ecx);
         t39 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bfa8u))) + (3772));
         *out_eax = t39;

@@ -8,13 +8,13 @@
 #include "YmAttachments_fn_1003b640_1003b640.h"
 #include "YmGenerater_create_elem_task_100531d0.h"
 #include "YmGenerater_fn_10053450_10053450.h"
+#include "YmGetMem_or_error_100286b0.h"
 #include "YmResourceFile_SetDvdPos_10074140.h"
 #include "YmResource_fn_10072030_10072030.h"
 
-uint32_t CMoGeneratorClone_CreateInstance(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CMoGeneratorClone_CreateInstance(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -73,7 +73,7 @@ E_100536c0:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0xfcu));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t1 = pnx_gcall_at(pnx_esp, 0x100286b0u, 0x0u, 0u, 0u, 0u, 5u, 0xfcu, 1u, (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(in_ebp));
+    t1 = YmGetMem_or_error(0u, XI_CAST(unsigned char *, (*out_ecx)), 0xfcu, 1u, edi, edx, esi, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t2 = (*out_edx);
     XI_GLOBAL(uint8_t, 0x1047d12cu) = (uint8_t)(1u);
 ;
@@ -93,7 +93,7 @@ E_100536e5:
         *out_eax = eax;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x14u;
-        t3 = (CMoGeneratorRes_Constructor(esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t3 = (CMoGeneratorRes_Constructor(esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         t4 = (*out_edx);
         xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(0x1032b69cu));
         xi_st32(XI_PTR(unsigned char *, esi) + (48), (uint32_t)(0x1032b680u));
@@ -115,7 +115,7 @@ E_10053709:
     xi_st32(XI_PTR(unsigned char *, esi) + (136), (uint32_t)(0x3f800000u));
     xi_st32(XI_PTR(unsigned char *, esi) + (140), (uint32_t)(0x3f800000u));
     *out_edx = t5;
-    (YmAttachments_fn_1003b640(esi + 0x30u, eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (YmAttachments_fn_1003b640(esi + 0x30u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t6 = (*out_edx);
     t7 = xi_ld32(XI_PTR(unsigned char *, esi) + (36));
     xi_st8(XI_PTR(unsigned char *, esi) + (26), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, esi) + (26)) | 5u));
@@ -160,7 +160,7 @@ E_100537ca:
         *out_ebp = (uint32_t)(uintptr_t)(self);
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x14u;
-        (YmGenerater_create_elem_task(0u, XI_CAST(unsigned char *, esi), in_df, eax, in_ebp, in_ebx, edi, edx, esi, in_fswx, edi, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        (YmGenerater_create_elem_task(0u, XI_CAST(unsigned char *, esi), in_df, eax, in_ebp, in_ebx, edi, edx, esi, in_fswx, edi, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         t18 = (*out_edx);
         edx = t18;
     }

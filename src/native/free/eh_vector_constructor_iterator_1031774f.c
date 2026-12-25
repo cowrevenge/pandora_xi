@@ -91,7 +91,7 @@ E_10317796:
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0xffffffffu));
     *out_ebp = (uint32_t)(pnx_sp0_src + (uint32_t)(-4));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2cu);
-    free_EH_prolog_fragment_103177b7(0u, eax);
+    free_EH_prolog_fragment_103177b7(0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
     t11 = (*out_edx);
     edx = t11;
 E_103177a6:

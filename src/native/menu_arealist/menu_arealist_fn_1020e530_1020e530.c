@@ -22,7 +22,7 @@ uint32_t eax;
     {
         eax = (self->field_0x60);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        operator_delete(eax, (*out_eax));
+        *out_eax = operator_delete(eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
         t1 = (*out_ecx);
         t2 = (*out_edx);
         self->field_0x60 = (uint32_t)(0u);
@@ -39,7 +39,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         eax = (self->field_0x64);
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0x4u;
-        t3 = operator_delete(eax, (*out_eax));
+        t3 = operator_delete(eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
         self->field_0x64 = (uint32_t)(0u);
 ;
         eax = t3;

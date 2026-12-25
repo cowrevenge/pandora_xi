@@ -29,7 +29,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_ecx = (XI_GLOBAL(uint32_t, 0x106218fcu));
     *out_edx = t2;
     t3 = (XI_GLOBAL(uint32_t, 0x106218fcu));
-    t4 = CTkMenuResource_do_RecvEquipList(XI_CAST(unsigned char *, t1), t1, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t4 = CTkMenuResource_do_RecvEquipList(XI_CAST(unsigned char *, (*out_ecx)), t1, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t5 = (*out_ecx);
     t6 = (*out_edx);
     if (t4 == 0u)

@@ -19,7 +19,7 @@ uint32_t eax;
     uint32_t t4;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = Mem_AllocDefault(0xc8u, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
+    t1 = Mem_AllocDefault(0xc8u, edx, (pnx_esp - 0x8u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_edx);
     if (t1 == 0u) goto L_1002b6c1;
     eax = t1;

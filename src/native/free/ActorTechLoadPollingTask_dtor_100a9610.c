@@ -96,7 +96,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
 E_100a9632:
                 *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-                (XiAtelBuff_SubLockStatus(XI_CAST(unsigned char *, eax), eax), 0u);
+                *out_eax = (XiAtelBuff_SubLockStatus(XI_CAST(unsigned char *, eax), eax), 0u);
                 t4 = (*out_edx);
                 edx = t4;
             }
@@ -135,7 +135,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
 E_100a965d:
                 *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-                (XiAtelBuff_SubLockStatus(XI_CAST(unsigned char *, eax), eax), 0u);
+                *out_eax = (XiAtelBuff_SubLockStatus(XI_CAST(unsigned char *, eax), eax), 0u);
                 t7 = (*out_edx);
                 edx = t7;
             }
@@ -154,7 +154,7 @@ E_100a9667:
         t10 = (ActorHandle_Destructor(XI_CAST(uint32_t *, esi + 8u)), 0u);
         t11 = (*out_ecx);
         t12 = (*out_edx);
-        t13 = operator_delete(esi, (*out_eax));
+        t13 = operator_delete(esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
         t14 = (*out_edx);
         eax = t13;
         edx = t14;
@@ -162,7 +162,7 @@ E_100a9667:
 E_100a9681:
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t15 = (CXiSchStatus_Release((uint32_t)(uintptr_t)(xi_ld32(self + (52))), eax, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t15 = (CXiSchStatus_Release((uint32_t)(uintptr_t)(xi_ld32(self + (52))), esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t16 = (*out_edx);
     t17 = (uint32_t)(uintptr_t)((CMoTask_Destructor((uint32_t)(uintptr_t)(self), eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u));
     t18 = (*out_ecx);
@@ -179,7 +179,7 @@ E_100a9681:
 E_100a9697:
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x8u;
-        pnx_gcall_at(pnx_esp, 0x10028710u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)));
+        *out_eax = (uint32_t)(uintptr_t)(pnx_gcall_at(pnx_esp, 0x10028710u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self))));
         t20 = (*out_edx);
         edx = t20;
     }

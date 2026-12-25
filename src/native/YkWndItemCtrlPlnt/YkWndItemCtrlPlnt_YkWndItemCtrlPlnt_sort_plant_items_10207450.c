@@ -4,16 +4,18 @@
 #include "KmItem_SortSet_1021c7a0.h"
 #include "YkWndList_GetCurPos_101f7100.h"
 
-void YkWndItemCtrlPlnt_YkWndItemCtrlPlnt_sort_plant_items(uint32_t param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void YkWndItemCtrlPlnt_YkWndItemCtrlPlnt_sort_plant_items(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ecx = 0u;
+*out_esi = (*out_ecx);
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint16_t uVar1;
-    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, in_eax) + (84))), 0x10u, 0u, 0u, 0u, 0u);
-      KmItem_SortSet(XI_CAST(unsigned char *, (*out_ecx)), 0u, 1u);
-      uVar1 = YkWndList_GetCurPos(XI_CAST(unsigned char *, (*out_ecx)), in_eax, (*out_ecx), (*out_edx), &pnx_callee_ecx);
+    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, (*out_eax)) + (84))), 0x10u, 0u, 0u, 0u, 0u);
+      *out_eax = KmItem_SortSet(XI_CAST(unsigned char *, (*out_ecx)), 0u, 1u);
+      uVar1 = YkWndList_GetCurPos(XI_CAST(unsigned char *, (*out_ecx)), (*out_eax), (*out_ecx), (*out_edx), &pnx_callee_ecx);
       xi_st16(XI_PTR(unsigned char *, param_1) + (10), (uint16_t)(uVar1));
       return;
 /* COW_LIFTED END */

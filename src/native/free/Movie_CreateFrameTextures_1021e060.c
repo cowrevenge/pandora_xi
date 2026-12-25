@@ -1,9 +1,14 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1021e060.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Movie_CreateFrameTextures_1021e060.h"
+#include "D3DXCreateTexture_102d2fd9.h"
 
 uint32_t Movie_CreateFrameTextures(unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x50u;
 uint32_t eax;
@@ -53,7 +58,7 @@ L_1021e0a0: ;
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x54u);
-    t6 = pnx_gcall_at(pnx_esp, 0x102d2fd9u, 0x0u, 0u, 0u, 0u, 8u, (uint32_t)(uintptr_t)(t5), 0x200u, 0x200u, 1u, 0u, 0x15u, 1u, (uint32_t)(uintptr_t)(edi));
+    t6 = D3DXCreateTexture(XI_CAST(unsigned char *, (*out_ecx)), t5, 0x200u, 0x200u, 1u, 0u, 0x15u, 1u, edi, 0u, edi, edx, 0u, (pnx_esp - 0x24u), &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t7 = (*out_ecx);
     t8 = (*out_edx);
     if ((int32_t)t6 < 0)

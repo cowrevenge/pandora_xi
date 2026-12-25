@@ -713,7 +713,7 @@ E_1000e29e:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x223cu);
 
-    t8 = (uint32_t)(uintptr_t)(call_CharNextA((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax));
+    t8 = (uint32_t)(uintptr_t)(call_CharNextA((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t *)(uintptr_t)(out_eax)));
     t9 = (*out_ecx);
     t10 = (*out_edx);
     eax = t8;
@@ -899,7 +899,7 @@ E_1000e3ae:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x223cu);
 
-    t44 = (uint32_t)(uintptr_t)(call_CharNextA((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax));
+    t44 = (uint32_t)(uintptr_t)(call_CharNextA((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t *)(uintptr_t)(out_eax)));
     t45 = (*out_ecx);
     t46 = (*out_edx);
     eax = t44;
@@ -1145,7 +1145,7 @@ E_1000e52a:
         *out_eax = eax;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x223cu);
 
-        t88 = call_RegCloseKey(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-16))), 0u, eax, 0u, (pnx_esp - 0x4u), &pnx_callee_esi);
+        t88 = call_RegCloseKey(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-16))), 0u, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_esi);
         t89 = (*out_ecx);
         eax = t88;
         ecx = t89;
@@ -1166,7 +1166,7 @@ L_1000e53d: ;
 E_1000e53d:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x223cu);
 
-    call_RegCloseKey(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-16))), 0u, eax, 0u, (pnx_esp - 0x4u), &pnx_callee_esi);
+    call_RegCloseKey(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-16))), 0u, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_esi);
     t93 = (*out_edx);
     edx = t93;
 E_1000e545:
@@ -1220,7 +1220,7 @@ E_1000e57f:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x223cu);
 
-    t99 = (uint32_t)(uintptr_t)(call_CharNextA((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax));
+    t99 = (uint32_t)(uintptr_t)(call_CharNextA((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t *)(uintptr_t)(out_eax)));
     t100 = (*out_ecx);
     t101 = (*out_edx);
     eax = t99;
@@ -1371,7 +1371,7 @@ E_1000e666:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x223cu);
 
-    t129 = call_RegCloseKey(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-12))), 0u, eax, 0u, (pnx_esp - 0x4u), &pnx_callee_esi);
+    t129 = call_RegCloseKey(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-12))), 0u, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_esi);
     t130 = (*out_ecx);
     t131 = (*out_edx);
     eax = t129;
@@ -1629,7 +1629,7 @@ L_1000e675: ;
 E_1000e675:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x223cu);
 
-    call_RegCloseKey(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-12))), 0u, eax, 0u, (pnx_esp - 0x4u), &pnx_callee_esi);
+    call_RegCloseKey(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-12))), 0u, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_esi);
     t134 = (*out_ecx);
     ecx = t134;
 L_1000e67d: ;
@@ -1691,7 +1691,7 @@ E_1000e6c2:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x223cu);
 
-    t145 = (uint32_t)(uintptr_t)(call_CharNextA((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax));
+    t145 = (uint32_t)(uintptr_t)(call_CharNextA((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t *)(uintptr_t)(out_eax)));
     t146 = (*out_ecx);
     t147 = (*out_edx);
     eax = t145;
@@ -1860,7 +1860,7 @@ E_1000e7a9:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x223cu);
 
-    t176 = (uint32_t)(uintptr_t)(call_CharNextA((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax));
+    t176 = (uint32_t)(uintptr_t)(call_CharNextA((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t *)(uintptr_t)(out_eax)));
     t177 = (*out_ecx);
     t178 = (*out_edx);
     eax = t176;
@@ -2006,7 +2006,7 @@ E_1000e86d:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x223cu);
 
-    t201 = (uint32_t)(uintptr_t)(call_CharNextA((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax));
+    t201 = (uint32_t)(uintptr_t)(call_CharNextA((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (uint32_t *)(uintptr_t)(out_eax)));
     t202 = (*out_ecx);
     t203 = (*out_edx);
     eax = t201;
@@ -2139,7 +2139,7 @@ E_1000e93d:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x223cu);
 
-    t229 = call_RegCloseKey(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-12))), 0u, eax, 0u, (pnx_esp - 0x4u), &pnx_callee_esi);
+    t229 = call_RegCloseKey(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-12))), 0u, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_esi);
     t230 = (*out_ecx);
     t231 = (*out_edx);
     ecx = t230;
@@ -2358,7 +2358,7 @@ E_1000e9b7:
         *out_eax = eax;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x223cu);
 
-        t236 = call_RegCloseKey(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-12))), 0u, eax, 0u, (pnx_esp - 0x4u), &pnx_callee_esi);
+        t236 = call_RegCloseKey(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-12))), 0u, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_esi);
         t237 = (*out_ecx);
         t238 = (*out_edx);
         eax = t236;
@@ -2808,7 +2808,7 @@ E_1000ebdf:
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x2340u;
 
-    t310 = call_RegCloseKey(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-8))), 0u, eax, 0u, (pnx_esp - 0x4u), &pnx_callee_esi);
+    t310 = call_RegCloseKey(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-8))), 0u, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_esi);
     t311 = (*out_ecx);
     t312 = (*out_edx);
     eax = t310;
@@ -2841,7 +2841,7 @@ E_1000ec00:
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0x2340u;
 
-        t316 = call_RegCloseKey(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-12))), 0u, eax, 0u, (pnx_esp - 0x4u), &pnx_callee_esi);
+        t316 = call_RegCloseKey(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-12))), 0u, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_esi);
         t317 = (*out_edx);
         eax = t316;
         edx = t317;
@@ -2855,7 +2855,7 @@ E_1000ec2f:
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x2340u;
 
-    t132 = call_RegCloseKey(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-12))), 0u, eax, 0u, (pnx_esp - 0x4u), &pnx_callee_esi);
+    t132 = call_RegCloseKey(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-12))), 0u, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_esi);
     t133 = (*out_edx);
     eax = t132;
     edx = t133;
@@ -2863,7 +2863,7 @@ L_1000ec37: ;
 E_1000ec37:
     pnx_esp = pnx_sp0_src - 0x2340u;
 
-    call_RegCloseKey(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-8))), 0u, eax, 0u, (pnx_esp - 0x4u), &pnx_callee_esi);
+    call_RegCloseKey(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-8))), 0u, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_esi);
 E_1000ec3f:
     *out_ebx = xi_ld32(pnx_sp0 + (-8756));
     *out_esi = xi_ld32(pnx_sp0 + (-8760));
@@ -2887,7 +2887,7 @@ E_1000ec5f:
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x2340u;
 
-    t72 = call_RegCloseKey(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-12))), 0u, eax, 0u, (pnx_esp - 0x4u), &pnx_callee_esi);
+    t72 = call_RegCloseKey(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-12))), 0u, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_esi);
     t73 = (*out_edx);
     eax = t72;
     edx = t73;
@@ -2895,7 +2895,7 @@ L_1000ec67: ;
 E_1000ec67:
     pnx_esp = pnx_sp0_src - 0x2340u;
 
-    call_RegCloseKey(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-8))), 0u, eax, 0u, (pnx_esp - 0x4u), &pnx_callee_esi);
+    call_RegCloseKey(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-8))), 0u, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_esi);
 E_1000ec6f:
     *out_ebx = xi_ld32(pnx_sp0 + (-8756));
     *out_esi = xi_ld32(pnx_sp0 + (-8760));

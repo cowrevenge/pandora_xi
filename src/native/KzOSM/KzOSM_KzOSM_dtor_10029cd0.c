@@ -72,7 +72,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x10u);
         edx = t8;
     }
     pnx_esp = pnx_sp0_src - 0x8u;
-    (KzKickSourceChannel((uint32_t)(uintptr_t)(self + 0x10u), eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (KzKickSourceChannel((uint32_t)(uintptr_t)(self + 0x10u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     *out_esi = xi_ld32(pnx_sp0 + (-8));
     return;
 }

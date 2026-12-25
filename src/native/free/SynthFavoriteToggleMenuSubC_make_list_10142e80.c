@@ -6,6 +6,7 @@
 #include "SynthFavoriteToggleMenuSubC_make_list_inner_step_10144340.h"
 #include "SynthFavoriteToggleMenuSubC_make_list_inner_step_a_100fdad0.h"
 #include "SynthFavoriteToggleMenuSubC_make_list_inner_step_b_10087c30.h"
+#include "SynthFavoriteToggleMenuSubC_wraps_zone_is_monstrosity_lobby_10141f10.h"
 #include "YkWndListItem_Set_101f4b20.h"
 #include "YkWndList_SetItem_101f7020.h"
 #include "get_font_by_index_101c8c30.h"
@@ -189,7 +190,7 @@ E_10142ea9:
         edx = t7;
 E_10142ebf:
         pnx_esp = pnx_sp0_src - 0x24u;
-        operator_delete(eax, (*out_eax));
+        *out_eax = operator_delete(eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
         t8 = (*out_ecx);
         t9 = (*out_edx);
         xi_st32(self + (12), (uint32_t)(0u));
@@ -204,7 +205,7 @@ E_10142ed0:
         *out_eax = t10;
         t11 = xi_ld32(self + (8));
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-        t12 = Allocator_Generic(t10, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+        t12 = Allocator_Generic(t10, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t13 = (*out_ecx);
         t14 = (*out_edx);
         if (t12 == 0u)
@@ -287,7 +288,7 @@ E_10142f22:
     }
 E_10142f50:
     pnx_esp = pnx_sp0_src - 0x24u;
-    (YkWndListItem_Set(XI_CAST(unsigned char *, edi), 0u, 0xeu, loc_2c, loc_28, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = (YkWndListItem_Set(XI_CAST(unsigned char *, edi), 0u, 0xeu, loc_2c, loc_28, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     xi_st32(XI_PTR(unsigned char *, edi) + (76), (uint32_t)(0u));
     xi_st32(XI_PTR(unsigned char *, edi) + (72), (uint32_t)(0xffffffffu));
     t25 = xi_ld32(self + (4)) + 1u;
@@ -333,7 +334,7 @@ E_10142f8f:
     }
 E_10142fbd:
     pnx_esp = pnx_sp0_src - 0x24u;
-    (YkWndListItem_Set(XI_CAST(unsigned char *, edi), 0u, 0xeu, loc_2c, loc_28, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = (YkWndListItem_Set(XI_CAST(unsigned char *, edi), 0u, 0xeu, loc_2c, loc_28, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     xi_st32(XI_PTR(unsigned char *, edi) + (76), (uint32_t)(0u));
     xi_st32(XI_PTR(unsigned char *, edi) + (72), (uint32_t)(0xffffffffu));
     t36 = xi_ld32(self + (4)) + 1u;
@@ -450,7 +451,7 @@ E_10143100:
                     *out_eax = eax;
                     *out_edx = edx;
                     pnx_esp = pnx_sp0_src - 0x14u;
-                    t54 = pnx_gcall_at(pnx_esp, 0x10141f10u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(ebp), (uint32_t)(uintptr_t)(in_ebp), (uint32_t)(uintptr_t)(in_ebx), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
+                    t54 = SynthFavoriteToggleMenuSubC_wraps_zone_is_monstrosity_lobby(XI_CAST(unsigned char *, (*out_ecx)), ebp, edx, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
                     t55 = (*out_edx);
                     t56 = xi_ld32(self + (12)) + xi_ld32(self + (4)) * 0x54u;
                     *out_eax = xi_ld32(self + (4)) * 0x15u;
@@ -458,7 +459,7 @@ E_10143100:
                     pnx_esp = pnx_sp0_src - 0x24u;
                     t58 = (YkWndListItem_Set(XI_CAST(unsigned char *, t56), 0u, 0x15u, ebp + 0x7400u, 0x80808080u, t55, (uint32_t *)(uintptr_t)(out_edx)), 0u);
                     t59 = (*out_edx);
-                    (YkWndListItem_Set(XI_CAST(unsigned char *, t56), 1u, 0x31u, ebp + 0x7400u, t54, t59, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                    *out_eax = (YkWndListItem_Set(XI_CAST(unsigned char *, t56), 1u, 0x31u, ebp + 0x7400u, t54, t59, (uint32_t *)(uintptr_t)(out_edx)), 0u);
                     xi_st32(XI_PTR(unsigned char *, t56) + (76), (uint32_t)(0u));
                     xi_st32(XI_PTR(unsigned char *, t56) + (72), (uint32_t)(ebp + 0x7400u));
                     t60 = xi_ld32(self + (4)) + 1u;

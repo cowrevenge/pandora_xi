@@ -9,6 +9,9 @@
 
 void YmAttachments_YmAttachments_are_both_valid(struct YmAttachments *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -60,6 +63,6 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     }
     pnx_esp = pnx_sp0_src - 0x4u;
     *out_edx = edx;
-    YmAttachments_fn_1003b640((uint32_t)(uintptr_t)(self), eax, (uint32_t *)(uintptr_t)(out_edx)); return;
+    YmAttachments_fn_1003b640((uint32_t)(uintptr_t)(self), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi); return;
     return;
 }

@@ -13,11 +13,11 @@ void sqop_do_ReturnZero_wrapper(uint32_t param_1, uint32_t param_2, uint32_t pnx
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    sqop_do_ReturnZero(XI_CAST(unsigned char *, (*out_ecx)), xi_ld32(XI_PTR(unsigned char *, param_1) + (0)), param_2, (pnx_esp - 0xcu), (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (0))), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    *out_eax = sqop_do_ReturnZero(XI_CAST(unsigned char *, (*out_ecx)), xi_ld32(XI_PTR(unsigned char *, param_1) + (0)), param_2, (pnx_esp - 0xcu), (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (0))), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       iVar1 = 2;
       do {
         param_1 = param_1 + 4u * (uint32_t)(1);
-        sqop_do_ReturnZero(XI_CAST(unsigned char *, (*out_ecx)), xi_ld32(XI_PTR(unsigned char *, param_1) + (0)), param_2, (pnx_esp - 0xcu), (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (0))), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        *out_eax = sqop_do_ReturnZero(XI_CAST(unsigned char *, (*out_ecx)), xi_ld32(XI_PTR(unsigned char *, param_1) + (0)), param_2, (pnx_esp - 0xcu), (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (0))), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
         iVar1 = iVar1 + -1;
       } while (iVar1 != 0);
       *out_eax = (uint32_t)(0); return;

@@ -98,7 +98,7 @@ L_1015e8d6: ;
     t12 = (*out_ecx);
     t13 = (*out_edx);
     xi_st32(pnx_sp0 + (-12), (uint32_t)(edi));
-    operator_delete(edi, eax);
+    operator_delete(edi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
 L_1015e908: ;
     return;
 }

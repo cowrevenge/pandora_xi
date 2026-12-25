@@ -1,9 +1,11 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101c8d10.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "sqLocalTime_101c8d10.h"
+#include "localtime_10314dd1.h"
 
-void sqLocalTime(uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_edx)
+void sqLocalTime(uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x8u;
 uint32_t eax;
@@ -46,7 +48,7 @@ L_101c8d40: ;
     xi_st32(pnx_sp0 + (-8), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0xcu);
-    t3 = pnx_gcall_at(pnx_esp, 0x10314dd1u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
+    t3 = localtime(XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 0u, edx, esi, (pnx_esp - 0x8u), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t4 = (*out_edx);
     t5 = esi + xi_ld32(XI_PTR(unsigned char *, t3) + (20));
     xi_st32(XI_PTR(unsigned char *, t3) + (20), (uint32_t)(t5));

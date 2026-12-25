@@ -248,7 +248,7 @@ E_100cd5bc:
         *out_eax = eax;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x50u);
-        t9 = (fn_103128b2((uint32_t)(pnx_sp0_src + (uint32_t)(-62)), (pnx_esp - 0x8u)), 0u);
+        t9 = (fn_103128b2((uint32_t)(pnx_sp0_src + (uint32_t)(-62)), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
         t10 = (*out_ecx);
         t11 = (*out_edx);
         eax = t9;
@@ -555,7 +555,7 @@ E_100cd7a2:
             *out_eax = eax;
             *out_edx = edx;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x50u);
-            t49 = (fn_103128b2((uint32_t)(pnx_sp0_src + (uint32_t)(-62)), (pnx_esp - 0x8u)), 0u);
+            t49 = (fn_103128b2((uint32_t)(pnx_sp0_src + (uint32_t)(-62)), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
             t50 = (*out_ecx);
             t51 = (*out_edx);
             eax = t49;

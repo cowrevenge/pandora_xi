@@ -145,7 +145,7 @@ E_101084b2:
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0x14u;
 
-        t10 = fn_10312fd6(t9, (pnx_esp - 0x10u));
+        t10 = fn_10312fd6(t9, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx));
         t11 = (*out_ecx);
         t12 = (*out_edx);
         eax = t10;
@@ -202,7 +202,7 @@ E_101084e8:
     xi_st32(pnx_sp0 + (-36), (uint32_t)(arg2));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
 
-    (NetCellFont_InitBlock(XI_CAST(unsigned char *, esi), arg2, t17, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = (NetCellFont_InitBlock(XI_CAST(unsigned char *, esi), arg2, t17, (uint32_t *)(uintptr_t)(out_edx)), 0u);
 E_101084f5:
     xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(ebx));
     t18 = xi_ld32(XI_PTR(unsigned char *, ebx) + (4));

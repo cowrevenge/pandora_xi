@@ -65,7 +65,7 @@ uint32_t eax;
         *out_ecx = 0u;
         *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t1 = (D3DX_png_read_destroy(XI_CAST(unsigned char *, loc_8), esi, loc_c, in_edi, eax, 0u, 0u, in_edi, edx, esi, (pnx_esp - 0x14u), esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        t1 = (D3DX_png_read_destroy(XI_CAST(unsigned char *, (*out_ecx)), loc_8, esi, loc_c, eax, 0u, 0u, in_edi, edx, esi, (pnx_esp - 0x14u), esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         t2 = (*out_ecx);
         t3 = (*out_edx);
         eax = t1;

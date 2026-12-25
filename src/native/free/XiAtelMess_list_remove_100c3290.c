@@ -64,10 +64,10 @@ E_100c32ba:
     xi_st32(self + (4), (uint32_t)(t4));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t5 = (XiAtelMess_fn_100c3050(arg1, eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t5 = (XiAtelMess_fn_100c3050(arg1, eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t6 = (*out_ecx);
     t7 = (*out_edx);
-    operator_delete(arg1, (*out_eax));
+    *out_eax = operator_delete(arg1, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
     *out_esi = in_esi;
     return;
 L_100c32d4: ;
@@ -77,10 +77,10 @@ E_100c32d4:
     xi_st32(XI_PTR(unsigned char *, t9) + (96), (uint32_t)(t8));
     *out_eax = t9;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t10 = (XiAtelMess_fn_100c3050(arg1, eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t10 = (XiAtelMess_fn_100c3050(arg1, eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t11 = (*out_ecx);
     t12 = (*out_edx);
-    operator_delete(arg1, (*out_eax));
+    *out_eax = operator_delete(arg1, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
 L_100c32ed: ;
 E_100c32ed:
     *out_esi = in_esi;

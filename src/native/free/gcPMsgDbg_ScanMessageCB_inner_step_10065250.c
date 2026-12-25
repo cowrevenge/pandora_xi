@@ -61,7 +61,7 @@ E_10065250:
     xi_st32(pnx_sp0 + (-1552), (uint32_t)(in_esi));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x610u);
-    (gcPMsgDbg_ScanMessageCB_return_constant_helper((uint32_t)(pnx_sp0_src + (uint32_t)(-1540)), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    *out_eax = (gcPMsgDbg_ScanMessageCB_return_constant_helper((uint32_t)(pnx_sp0_src + (uint32_t)(-1540)), (uint32_t *)(uintptr_t)(out_eax)), 0u);
     t1 = (*out_edx);
     xi_st32(pnx_sp0 + (-1556), (uint32_t)(arg1));
     *out_eax = arg1;
@@ -80,7 +80,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x610u);
     edx = t4;
 E_1006527d:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x610u);
-    (gcPMsgDbg_ScanMessageCB_noop_helper(), 0u);
+    *out_eax = (gcPMsgDbg_ScanMessageCB_noop_helper(), 0u);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -92,7 +92,7 @@ E_10065292:
     xi_st32(pnx_sp0 + (-1560), (uint32_t)(0xcu));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x60cu;
-    t5 = Allocator_Generic(0xcu, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+    t5 = Allocator_Generic(0xcu, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t6 = (*out_edx);
     if (t5 == 0u)
     {
@@ -119,7 +119,7 @@ E_100652af:
     t7 = (gcPMsgDbg_ScanMessageCB_read_members_helper((uint32_t)(pnx_sp0_src + (uint32_t)(-1540)), 0u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
     t8 = (*out_edx);
     xi_st32(pnx_sp0 + (-1560), (uint32_t)(t7));
-    t9 = (gcPMsgDbg_ScanMessageCB_inner_step_inner_step(XI_CAST(unsigned char *, edi), t7, in_df, eax, edi, t8, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t9 = (gcPMsgDbg_ScanMessageCB_inner_step_inner_step(XI_CAST(unsigned char *, edi), t7, in_df, edi, t8, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t10 = (*out_edx);
     if ((int32_t)ebx <= 1)
     {
@@ -159,7 +159,7 @@ E_100652e1:
     pnx_esp = pnx_sp0_src - 0x614u;
     t15 = (uint32_t)(uintptr_t)((gcPMsgDbg_ScanMessageCB_inner_step_step_script_error_undefined_label_shared_step((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x100u), edi, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
     t16 = (*out_edx);
-    (gcPMsgDbg_ScanMessageCB_noop_helper(), 0u);
+    *out_eax = (gcPMsgDbg_ScanMessageCB_noop_helper(), 0u);
     *out_ebx = xi_ld32(pnx_sp0 + (-1544));
     *out_esi = xi_ld32(pnx_sp0 + (-1552));
     *out_edi = xi_ld32(pnx_sp0 + (-1556));

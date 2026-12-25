@@ -10,6 +10,7 @@
 
 void CApp_ctor(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0xcu;
 uint32_t eax;
@@ -72,7 +73,7 @@ E_100013c0:
     xi_st32(self + (0), (uint32_t)(0x103295a0u));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t1 = (Camera_ReleaseAll((XI_GLOBAL(uint32_t, 0x104568fcu)), 0u, 0u, edi, 0u, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = (Camera_ReleaseAll((XI_GLOBAL(uint32_t, 0x104568fcu)), 0u, 0u, edi, 0u, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t2 = (*out_edx);
     if ((XI_GLOBAL(uint32_t, 0x104568fcu)) == 0u)
     {
@@ -128,7 +129,7 @@ E_10001401:
             *out_eax = eax;
             *out_edx = edx;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-            t10 = nt_game_shutdown_if_running(XI_CAST(unsigned char *, ecx), eax, ecx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax));
+            t10 = nt_game_shutdown_if_running(XI_CAST(unsigned char *, ecx), eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
             t11 = (*out_ecx);
             t12 = (*out_edx);
             eax = t10;
@@ -145,7 +146,7 @@ E_10001411:
         t13 = (CApp_ctor_inner_step(XI_CAST(unsigned char *, edi), eax, edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t14 = (*out_ecx);
         t15 = (*out_edx);
-        operator_delete(edi, (*out_eax));
+        *out_eax = operator_delete(edi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
         t16 = (*out_ecx);
         t17 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x10455c20u) = (uint32_t)(0u);
@@ -159,7 +160,7 @@ E_10001427:
         eax = xi_ld32(self + (4));
 E_1000142f:
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-        operator_delete(eax, (*out_eax));
+        *out_eax = operator_delete(eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
         t18 = (*out_ecx);
         t19 = (*out_edx);
         xi_st32(self + (4), (uint32_t)(0u));
@@ -172,7 +173,7 @@ E_1000143b:
         eax = xi_ld32(self + (8));
 E_10001442:
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-        operator_delete(eax, (*out_eax));
+        *out_eax = operator_delete(eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
         t20 = (*out_ecx);
         t21 = (*out_edx);
         xi_st32(self + (8), (uint32_t)(0u));
@@ -190,7 +191,7 @@ E_1000144e:
 E_10001455:
         *out_eax = eax;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-        t22 = operator_delete(eax, (*out_eax));
+        t22 = operator_delete(eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
         t23 = (*out_edx);
         xi_st32(self + (12), (uint32_t)(0u));
         eax = t22;
@@ -208,7 +209,7 @@ E_1000146b:
         *out_edx = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
         t24 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t24) + (24))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 1u);
+        *out_eax = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t24) + (24))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 1u);
         t25 = (*out_ecx);
         t26 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x104566e8u) = (uint32_t)(0u);

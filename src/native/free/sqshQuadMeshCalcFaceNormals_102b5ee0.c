@@ -4,9 +4,12 @@
 #include "SqMem_AllocZeroed_10275d60.h"
 #include "sq_debug_printf_102858b0.h"
 #include "sq_vec3_copy_10274670.h"
+#include "sqshQuadMeshCalcFaceNormals_step_Normalize_102b42e0.h"
 
 void sqshQuadMeshCalcFaceNormals(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    double pnx_callee_st = 0.0;
+    unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x6cu;
 uint32_t eax;
@@ -142,7 +145,7 @@ E_102b5f55:
     t10 = ebx + xi_ld32(XI_PTR(unsigned char *, ebp) + (80));
     xi_st32(pnx_sp0 + (-108), (uint32_t)(t10));
     pnx_esp = pnx_sp0_src - 0x3cu;
-    pnx_gcall_at(pnx_esp, 0x102b42e0u, 0x0u, 0u, 0u, 0u, 12u, (uint32_t)(uintptr_t)(t10), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-48))), 4u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-12))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-92))), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-24))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-84))), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-36))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-76))), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-48))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-68))), (uint32_t)(uintptr_t)(in_edi));
+    (sqshQuadMeshCalcFaceNormals_step_Normalize(XI_CAST(unsigned char *, (*out_ecx)), t10, (uint32_t)(pnx_sp0_src + (uint32_t)(-48)), 4u, (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), xi_ld32(pnx_sp0 + (-92)), (uint32_t)(pnx_sp0_src + (uint32_t)(-24)), esi, (pnx_esp - 0x34u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
     t11 = arg_0x4 - 1u;
     t12 = arg_0x4;
     arg_0x4 = (uint32_t)(t11);

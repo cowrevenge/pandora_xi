@@ -201,7 +201,7 @@ E_102392f6:
     t13 = xi_ld32(XI_PTR(unsigned char *, t11) + (0));
     xi_st32(self + (48), (uint32_t)(t13));
     *out_edx = t12;
-    (YmResource_AddRef(xi_ld32(XI_PTR(unsigned char *, t13) + (0)), t13, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t13) + (0))), (*out_edx), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = (YmResource_AddRef(xi_ld32(XI_PTR(unsigned char *, t13) + (0)), t13, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t13) + (0))), (*out_edx), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t14 = (*out_edx);
     eax = xi_ld32(self + (24));
     edx = t14;
@@ -294,7 +294,7 @@ E_1023938c:
     xi_st32(pnx_sp0 + (-32), (uint32_t)(0x81a9u));
     *out_edx = in_edx;
     pnx_esp = pnx_sp0_src - 0xcu;
-    (YmScheduler_LoadAndExecute(0x81a9u, 0x746f6666u, 0u, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = (YmScheduler_LoadAndExecute(0x81a9u, 0x746f6666u, 0u, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t29 = (*out_edx);
     t30 = xi_ld32(self + (24));
     xi_st32(self + (36), (uint32_t)(0x1fu));
@@ -338,7 +338,7 @@ E_102393cd:
     t26 = (*out_edx);
     xi_st32(pnx_sp0 + (-24), (uint32_t)(0u));
     pnx_esp = pnx_sp0_src - 0x14u;
-    (YmSoundElem_SetEffectVolume(0u, t26, (pnx_esp - 0x8u), 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = (YmSoundElem_SetEffectVolume(0u, t26, (pnx_esp - 0x8u), 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t27 = (*out_edx);
     t28 = xi_ld32(self + (24)) + 1u;
     xi_st32(self + (24), (uint32_t)(t28));
@@ -355,7 +355,7 @@ E_102393fa:
     xi_st32(pnx_sp0 + (-32), (uint32_t)(0x81a9u));
     *out_edx = in_edx;
     pnx_esp = pnx_sp0_src - 0xcu;
-    (YmScheduler_LoadAndExecute(0x81a9u, 0x6e696666u, 0u, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = (YmScheduler_LoadAndExecute(0x81a9u, 0x6e696666u, 0u, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t16 = (*out_edx);
     t17 = xi_ld32(self + (24)) + 1u;
     xi_st32(self + (24), (uint32_t)(t17));

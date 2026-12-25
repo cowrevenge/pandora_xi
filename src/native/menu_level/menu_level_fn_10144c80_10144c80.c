@@ -11,7 +11,7 @@ uint32_t eax = (XI_GLOBAL(uint32_t, 0x105781F8u));
     if (eax != 0u)
     {
         const uint32_t self = eax + 0x20u;
-        (KaHelpMes_ResetLoadMes(XI_CAST(uint32_t *, self), 0x40u), 0u);
+        *out_eax = (KaHelpMes_ResetLoadMes(XI_CAST(uint32_t *, self), 0x40u), 0u);
     }
 
     *out_eax = ((*out_eax) & 0xFFFFFF00u) | 1u;

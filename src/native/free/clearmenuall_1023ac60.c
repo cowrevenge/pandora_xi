@@ -7,6 +7,9 @@
 void clearmenuall(uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_esi = 0u;
 uint32_t t1;
     uint32_t t10;
     uint32_t t11;
@@ -108,7 +111,7 @@ uint32_t t1;
     t37 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x1038812cu, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t38 = (*out_edx);
     *out_edx = t38;
-    t39 = (CIwMenu_reset_list((XI_GLOBAL(uint32_t, 0x1066901cu)), 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t39 = (CIwMenu_reset_list((XI_GLOBAL(uint32_t, 0x1066901cu)), (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t40 = (*out_edx);
     *out_edx = t40;
     t41 = (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 0x10621838u), 0x10388104u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)), 0u);

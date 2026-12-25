@@ -33,7 +33,7 @@ uint32_t ecx;
     /* 10071e44: call 0x10071050 */
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_ecx = ecx;
-    (YmResource_fn_10071050((*out_eax), 0u, 0u, (pnx_esp - 0x4u), &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    *out_eax = (YmResource_fn_10071050((*out_eax), 0u, 0u, (pnx_esp - 0x4u), &pnx_callee_ecx, &pnx_callee_edx), 0u);
 
     /* 10071e49: ret 4 */
     return (*out_eax);

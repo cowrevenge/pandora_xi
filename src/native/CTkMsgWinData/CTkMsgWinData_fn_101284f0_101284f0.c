@@ -4,11 +4,10 @@
 #include "char_is_double_byte_lead_1011da80.h"
 #include "font_decode_char_1011d940.h"
 
-uint32_t CTkMsgWinData_fn_101284f0(uint32_t param1, uint32_t param2, uint32_t param3, uint32_t param4, uint32_t param5, uint32_t ebp, uint32_t pnx_sp0_src)
+uint32_t CTkMsgWinData_fn_101284f0(uint32_t param1, uint32_t param2, uint32_t param3, uint32_t param4, uint32_t param5, uint32_t ebp, uint32_t pnx_sp0_src, uint32_t *out_ecx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
 uint32_t eax;
 
@@ -98,8 +97,8 @@ uint32_t eax;
                     uint32_t len;
                     uint32_t val;
 
-                    len = (char_is_double_byte_lead(in, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
-                    val = font_decode_char(XI_CAST(unsigned char *, in), in, eax, 0u, (pnx_esp - 0x8u), &pnx_callee_ecx, &pnx_callee_edx);
+                    len = (char_is_double_byte_lead(in, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx), 0u);
+                    val = font_decode_char(XI_CAST(unsigned char *, (*out_ecx)), in, eax, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx);
 
                     xi_st16(XI_PTR(unsigned char *, out) + (0), (uint16_t)((uint16_t)val));
 

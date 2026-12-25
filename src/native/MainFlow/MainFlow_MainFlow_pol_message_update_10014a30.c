@@ -1,12 +1,16 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10014a30.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "MainFlow_MainFlow_pol_message_update_10014a30.h"
+#include "PolSysComAllRepeat_100f10f0.h"
 #include "WinMain_ShutdownActorsAndTables_10014c90.h"
 #include "gcPolMessageTerm_100f76d0.h"
 
-uint32_t MainFlow_MainFlow_pol_message_update(struct MainFlow *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t MainFlow_MainFlow_pol_message_update(struct MainFlow *self, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -38,7 +42,7 @@ uint32_t eax;
     return 0;
 L_10014a43: ;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t8 = (WinMain_ShutdownActorsAndTables((uint32_t)(uintptr_t)(self), 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t8 = (WinMain_ShutdownActorsAndTables((uint32_t)(uintptr_t)(self), 0u, in_ebx, in_edi, in_esi, 0u, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     if ((uint8_t)t8 == 0u)
     {
         eax = t8;
@@ -66,7 +70,7 @@ L_10014a5d: ;
     eax = t6;
     ecx = t5;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t7 = gcPolMessageTerm(0u, eax, 0u, 0u, 0u, (*out_edx), 0u, (pnx_esp - 0x8u));
+    t7 = gcPolMessageTerm(0u, eax, 0u, in_ebx, in_edi, (*out_edx), in_esi, (pnx_esp - 0x8u));
     if ((uint8_t)t7 != 1u)
     {
         eax = t7;
@@ -90,7 +94,7 @@ L_10014a87: ;
     }
     edx = t2;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t4 = pnx_gcall_at(pnx_esp, 0x100f10f0u, 0x0u, 0u, 0u, 0u, 0u);
+    t4 = PolSysComAllRepeat(0u, XI_CAST(unsigned char *, (*out_ecx)), in_ebx, in_edi, edx, in_esi, in_ebx, in_edi, in_esi, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     if (t4 != 0u)
     {
         eax = t4;

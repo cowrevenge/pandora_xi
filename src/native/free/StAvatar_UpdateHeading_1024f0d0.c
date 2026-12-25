@@ -11,6 +11,7 @@
 
 void StAvatar_UpdateHeading(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x9cu;
 double d10;
@@ -179,7 +180,7 @@ L_1024f2a6: ;
     xi_st32(pnx_sp0 + (-136), (uint32_t)(arg1 + 0x88u));
     xi_st32(pnx_sp0 + (-140), (uint32_t)(arg1));
     pnx_esp = pnx_sp0_src - 0x78u;
-    (StAvatar_SetFlagsBoth(arg1, arg1 + 0x88u, arg1 + 0x98u, eax, (pnx_esp - 0x24u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (StAvatar_SetFlagsBoth(arg1, arg1 + 0x88u, arg1 + 0x98u, (pnx_esp - 0x24u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     *out_ebx = xi_ld32(pnx_sp0 + (-124));
     *out_esi = xi_ld32(pnx_sp0 + (-120));
     *out_edi = xi_ld32(pnx_sp0 + (-128));

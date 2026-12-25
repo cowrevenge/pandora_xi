@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t std_out_of_range_dtor_eh_unwind(uint32_t *ebp, uint32_t in_eax, uint32_t *out_edx);
+uint32_t std_out_of_range_dtor_eh_unwind(uint32_t *ebp, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx);

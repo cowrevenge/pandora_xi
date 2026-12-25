@@ -48,6 +48,6 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
 E_102a487e:
     pnx_esp = pnx_sp0_src - 0x0u;
     *out_edx = edx;
-    sqmoFrameChannelSave(XI_CAST(unsigned char *, ecx), arg_0x4, eax, 0u, 0u, 0u, edx, 0u, pnx_esp, arg_0x8, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)); return;
+    sqmoFrameChannelSave(XI_CAST(unsigned char *, ecx), arg_0x4, 0u, eax, 0u, 0u, 0u, edx, 0u, pnx_esp, arg_0x8, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)); return;
     return;
 }

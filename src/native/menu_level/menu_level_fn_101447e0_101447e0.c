@@ -26,7 +26,7 @@ const uint32_t b = (self->field_0x10);
         *out_eax = arg;
         *out_ecx = this;
 
-        (CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, this), arg, 0u, (pnx_esp - 0x8u), arg, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        *out_eax = (CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, this), arg, 0u, (pnx_esp - 0x8u), arg, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, &pnx_callee_edx), 0u);
 
         /* eax and edx are whatever the callee left in them. */
         return (*out_eax);

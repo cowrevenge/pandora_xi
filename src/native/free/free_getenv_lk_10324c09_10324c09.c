@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_getenv_lk_10324c09_10324c09.h"
 #include "fn_10317480_10317480.h"
+#include "free_mbsnbicoll_103265f8_103265f8.h"
 #include "free_wtomb_environ_10326637_10326637.h"
 
 uint32_t free_getenv_lk_10324c09(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
@@ -86,7 +87,7 @@ L_10324c4b: ;
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t8 = pnx_gcall_at(pnx_esp, 0x103265f8u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(edi), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
+    t8 = free_mbsnbicoll_103265f8(XI_CAST(unsigned char *, (*out_ecx)), eax, arg1, edi, eax, edx, (pnx_esp - 0x18u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
     t9 = (*out_ecx);
     t10 = (*out_edx);
     if (t8 == 0u)

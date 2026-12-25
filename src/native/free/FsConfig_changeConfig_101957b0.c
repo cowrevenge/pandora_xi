@@ -2,8 +2,9 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FsConfig_changeConfig_101957b0.h"
 #include "pol_viewer_api_slot_e40_10310e67.h"
+#include "pol_viewer_api_slot_e44_10310e72.h"
 
-uint32_t FsConfig_changeConfig(uint32_t pnx_entry, uint32_t arg1, uint32_t in_esi, uint32_t in_sf, uint32_t in_zf, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t FsConfig_changeConfig(uint32_t pnx_entry, uint32_t arg1, uint32_t in_esi, uint32_t in_sf, uint32_t in_zf, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x14u;
@@ -37,7 +38,7 @@ E_101957b0:
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-8));
     *out_edx = t1;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t2 = (pol_viewer_api_slot_e40(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-8))), edx), 0u);
+    t2 = (pol_viewer_api_slot_e40(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     t3 = (*out_edx);
     if (t2 == 0u)
     {
@@ -56,7 +57,7 @@ E_101957d8:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t4 = pnx_gcall_at(pnx_esp, 0x10310e72u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(8))));
+    t4 = (pol_viewer_api_slot_e44(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     t5 = (*out_edx);
     if ((int32_t)t4 < 0)
     {

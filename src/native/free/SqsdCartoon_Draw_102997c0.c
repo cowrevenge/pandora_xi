@@ -3,6 +3,7 @@
 #include "SqsdCartoon_Draw_102997c0.h"
 #include "SqgxLighting_ApplyLighting_102a34f0.h"
 #include "SqsdPassTest_TestSeparationHalf_102a1fc0.h"
+#include "Texture_BindFromObject_10298c70.h"
 #include "sqDrawableDraw_10285870.h"
 #include "sqgxBlendOff_10283240.h"
 #include "sqgxBlendSub_10282930.h"
@@ -107,7 +108,7 @@ E_102997ef:
     *out_ecx = ecx;
     *out_edx = t5;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t6 = pnx_gcall_at(pnx_esp, 0x10298c70u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t5), (uint32_t)(uintptr_t)(arg1 + 0x14u), (uint32_t)(uintptr_t)(in_edi));
+    t6 = (Texture_BindFromObject(XI_CAST(unsigned char *, (*out_ecx)), t5, edx, (pnx_esp - 0x10u), t5, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t7 = (*out_ecx);
     t8 = (*out_edx);
     eax = t6;
@@ -117,7 +118,7 @@ E_102997f8:
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x10u;
-    (sqgxContext_SelectShaderMode(0x10000u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = (sqgxContext_SelectShaderMode(0x10000u, 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t9 = (*out_ecx);
     t10 = (*out_edx);
     ecx = t9;
@@ -158,7 +159,7 @@ E_1029981f:
     *out_ecx = t20;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x20u;
-    t21 = pnx_gcall_at(pnx_esp, 0x10298c70u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t20), 0x3f800000u, 2u);
+    t21 = (Texture_BindFromObject(XI_CAST(unsigned char *, (*out_ecx)), t20, edx, (pnx_esp - 0x10u), t20, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t22 = (*out_ecx);
     t23 = (*out_edx);
     eax = t21;

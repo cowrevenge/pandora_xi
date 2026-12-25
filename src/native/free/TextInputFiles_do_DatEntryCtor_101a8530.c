@@ -38,7 +38,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-336), (uint32_t)(arg1));
     xi_st32(pnx_sp0 + (-340), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-320))));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x16cu);
-    (TextInputFiles_do_DatEntryCtor_inner_step((uint32_t)(pnx_sp0_src + (uint32_t)(-320)), arg1, in_esi, (pnx_esp - 0xcu), arg1, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (TextInputFiles_do_DatEntryCtor_inner_step((uint32_t)(pnx_sp0_src + (uint32_t)(-320)), arg1, in_esi, (pnx_esp - 0xcu), arg1, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     xi_st32(pnx_sp0 + (-336), (uint32_t)(1u));
     xi_st32(pnx_sp0 + (-340), (uint32_t)(uintptr_t)(self));
     xi_st32(pnx_sp0 + (-344), (uint32_t)(0u));

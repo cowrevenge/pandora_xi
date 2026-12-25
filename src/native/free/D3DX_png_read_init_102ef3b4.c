@@ -89,7 +89,7 @@ L_102ef448: ;
     xi_st32(pnx_sp0 + (-88), (uint32_t)(arg1));
     *out_esi = esi;
     pnx_esp = pnx_sp0_src - 0x48u;
-    (D3DX_png_error(0u, XI_CAST(unsigned char *, edx), ecx, arg1, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    *out_eax = (D3DX_png_error(0u, XI_CAST(unsigned char *, edx), ecx, arg1, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t7 = (*out_edx);
     ecx = xi_ld32(pnx_sp0 + (-84));
     edx = t7;

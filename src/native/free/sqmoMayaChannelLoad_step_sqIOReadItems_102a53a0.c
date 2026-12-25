@@ -25,7 +25,7 @@ void sqmoMayaChannelLoad_step_sqIOReadItems(uint32_t param_1, uint32_t param_2, 
     int iVar6;
     int iVar7;
     int iVar8;
-    sqIOReadItems(XI_CAST(unsigned char *, (*out_ecx)), param_1 + 0x20, 4, 1, param_2, in_edi, (*out_edx), in_esi, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    *out_eax = sqIOReadItems(XI_CAST(unsigned char *, (*out_ecx)), param_1 + 0x20, 4, 1, param_2, in_edi, (*out_edx), in_esi, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       iVar1 = sqIOReadItems(XI_CAST(unsigned char *, (in_edi + 36u)), param_1 + 0x24, 4, 1, param_2, in_edi, (*out_edx), in_esi, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       iVar2 = sqIOReadItems(XI_CAST(unsigned char *, (*out_ecx)), param_1 + 0x28, 4, 1, param_2, in_edi, (in_edi + 40u), in_esi, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       iVar3 = sqIOReadItems(XI_CAST(unsigned char *, (*out_ecx)), param_1 + 0x2c, 4, 1, param_2, in_edi, (*out_edx), in_esi, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);

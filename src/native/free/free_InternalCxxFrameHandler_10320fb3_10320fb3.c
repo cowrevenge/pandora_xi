@@ -89,7 +89,7 @@ E_10320fc4:
         *out_esi = arg5;
         *out_ebp = (uint32_t)(pnx_sp0_src + (uint32_t)(-4));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-        (free_inconsistency_10321895(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), ebp, ebx, in_edi, in_edx, esi, in_fs_base, ebx, in_edi, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        *out_eax = (uint32_t)(uintptr_t)((free_inconsistency_10321895(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), ebp, ebx, in_edi, in_edx, esi, in_fs_base, ebx, in_edi, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
         t2 = (*out_ecx);
         t3 = (*out_edx);
         t4 = machine_ebp;
@@ -140,7 +140,7 @@ E_10320fde:
             *out_edi = 0x19930520u;
             *out_ebp = ebp;
             pnx_esp = pnx_sp0_src - 0x4u;
-            (free_FrameUnwindToState_10321308(0u, XI_CAST(unsigned char *, ecx), t10, t9, esi, edx, esi, in_fs_base, ebp, ebx, in_edi, esi, (pnx_esp - 0x1cu), t10, esi, 0xffffffffu, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            *out_eax = (free_FrameUnwindToState_10321308(0u, XI_CAST(unsigned char *, ecx), t10, t9, esi, edx, esi, in_fs_base, ebp, ebx, in_edi, esi, (pnx_esp - 0x1cu), t10, esi, 0xffffffffu, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
             t11 = machine_ebx;
             ebx = t11;
 E_10320fec:
@@ -228,7 +228,7 @@ E_1032102b:
     *out_esi = esi;
     *out_ebp = ebp;
     pnx_esp = pnx_sp0_src - 0xcu;
-    (FindHandler(0u, XI_CAST(unsigned char *, ecx), eax, t27, in_edi, edx, esi, in_fs_base, ebp, ebx, in_edi, esi, (pnx_esp - 0x24u), t27, esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    *out_eax = (FindHandler(0u, XI_CAST(unsigned char *, ecx), eax, t27, in_edi, edx, esi, in_fs_base, ebp, ebx, in_edi, esi, (pnx_esp - 0x24u), t27, esi, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
 E_10321044:
     ebx = in_ebx;
     loc_4 = xi_ld32(pnx_sp0 + (-4));

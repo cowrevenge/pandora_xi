@@ -16,8 +16,8 @@ void YkJpeg_fn_101d05e0(uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (YkGetYear((pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
-      fn_10312031(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), 275132280u, 272099448u, (*out_edx), in_esi, in_esi, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
+    *out_eax = (YkGetYear((pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+      *out_eax = fn_10312031(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), 275132280u, 272099448u, (*out_edx), in_esi, in_esi, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
       *out_eax = (uint32_t)(0x10662f78u); return;
 /* COW_LIFTED END */
 }

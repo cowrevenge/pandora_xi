@@ -59,7 +59,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t4 = arg2 + eax + ((uint8_t)arg5 == 0u);
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t5 = fn_10317500(XI_CAST(unsigned char *, t4), 0x1034a300u, eax, in_edi, edx, (pnx_esp - 0x10u), &pnx_callee_edi);
+    t5 = fn_10317500(XI_CAST(unsigned char *, (*out_ecx)), t4, eax, in_edi, edx, (pnx_esp - 0x10u), &pnx_callee_edi);
     if (arg3 == 0u)
     {
         ecx = t5;

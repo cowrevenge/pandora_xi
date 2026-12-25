@@ -23,12 +23,12 @@ void sqskIOLoadByFormat(uint32_t param_1, uint32_t in_esi, uint32_t pnx_sp0_src,
       if (cVar1 == '\0') {
         cVar1 = sqmdIO_path_has_extension(in_esi, 272341292u, 0u, 0u, (pnx_esp - 0xcu), &pnx_callee_ebx);
         if (cVar1 == '\0') {
-          sq_debug_printf(272316316u, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-          sq_debug_printf(272341216u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+          *out_eax = sq_debug_printf(272316316u, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+          *out_eax = sq_debug_printf(272341216u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
           *out_eax = (uint32_t)(0); return;
         }
       }
-      uVar2 = sqskIOLoadFile(XI_CAST(unsigned char *, (*out_ecx)), param_1, 0u, 0u, 0u, 0u, 0u, (*out_edx), in_esi, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+      uVar2 = sqskIOLoadFile(XI_CAST(unsigned char *, (*out_ecx)), param_1, 0u, 0u, 0u, 0u, 0u, 0u, (*out_edx), in_esi, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
       *out_eax = (uint32_t)(uVar2); return;
 /* COW_LIFTED END */
 }

@@ -1,10 +1,13 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10308f1f.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "D3DX_zcfree_10308f1f.h"
+#include "fn_10312eed_10312eed.h"
 
-uint32_t D3DX_zcfree(uint32_t param_1, uint32_t param_2, uint32_t in_eax)
+uint32_t D3DX_zcfree(uint32_t param_1, uint32_t param_2, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx)
 {
-pnx_gcall(0x10312eedu, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(param_2));
-    return in_eax;
+    uint32_t pnx_esp = pnx_sp0_src;
+    uint32_t pnx_callee_edx = 0u;
+*out_eax = (fn_10312eed(XI_CAST(unsigned char *, (*out_ecx)), param_2, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx), 0u);
+    return (*out_eax);
     return 0u;
 }

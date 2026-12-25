@@ -3,9 +3,8 @@
 #include "sqObjectValidate_10285720.h"
 #include "sq_debug_printf_102858b0.h"
 
-uint32_t sqObjectValidate(uint32_t param, uint32_t in_eax, uint32_t saved_esi, uint32_t pnx_sp0_src, uint32_t *out_esi)
+uint32_t sqObjectValidate(uint32_t param, uint32_t saved_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -28,11 +27,11 @@ uint32_t esi = param;
          * Therefore start it at the post-save-push stack pointer.
          */
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(eax), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
+        *out_eax = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(eax), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
 
         pnx_esp = pnx_sp0_src - 0x0u;
         *out_esi = saved_esi;
-        return in_eax;
+        return (*out_eax);
     }
 
     /*
@@ -59,7 +58,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
 
     /* Before first call: esp = (uint32_t)(pnx_sp0_src + (uint32_t)(-4)) (saved esi). cow_cdecl adds 3 args + ret. */
     pnx_esp = pnx_sp0_src - 0x4u;
-    sq_debug_printf(0x103b379cu, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    *out_eax = sq_debug_printf(0x103b379cu, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, &pnx_callee_edx);
 
     /*
      * After the original first call, esp is (uint32_t)(pnx_sp0_src + (uint32_t)(-16)) because the three pushed
@@ -71,7 +70,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     eax = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
 
     /* Before second call: cow_cdecl adds 3 args + ret from (uint32_t)(pnx_sp0_src + (uint32_t)(-16)). */
-    sq_debug_printf(0x103b7c34u, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    *out_eax = sq_debug_printf(0x103b7c34u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, &pnx_callee_edx);
 
     /*
      * Original add esp, 0x18 after the second call:
@@ -84,7 +83,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     pnx_esp = pnx_sp0_src - 0x4u;
 
     /* xor al, al: clear only the low byte of the second call's return value. */
-    eax = in_eax & 0xFFFFFF00u;
+    eax = (*out_eax) & 0xFFFFFF00u;
 
     pnx_esp = pnx_sp0_src - 0x0u;
     *out_esi = saved_esi;

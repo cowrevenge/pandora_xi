@@ -3,6 +3,7 @@
 #include "fit_font_file_load_1025d840.h"
 #include "Allocator_Generic_10311bfb.h"
 #include "FontGlyphCache_GetDevice_1025d770.h"
+#include "FontGlyphCache_create_1025d240.h"
 #include "operator_delete_10311bf0.h"
 
 uint32_t fit_font_file_load(unsigned char *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
@@ -203,7 +204,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x3cu);
     t6 = (*out_edx);
     xi_st32(pnx_sp0 + (-32), (uint32_t)(t4));
     pnx_esp = pnx_sp0_src - 0x1cu;
-    t7 = Allocator_Generic(t4, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+    t7 = Allocator_Generic(t4, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t8 = (*out_ecx);
     t9 = (*out_edx);
     xi_st32(pnx_sp0 + (-32), (uint32_t)(0u));
@@ -231,14 +232,14 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x3cu);
     xi_st8(pnx_sp0 + (-3), (uint8_t)(0u));
     *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-8));
     *out_edx = t14;
-    t15 = pnx_gcall_at(pnx_esp, 0x1025d240u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t7), (uint32_t)(uintptr_t)(t4), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))));
+    t15 = FontGlyphCache_create(XI_CAST(unsigned char *, (*out_ecx)), t7, t4, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), in_df, in_ebp, in_ebx, edi, edx, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax));
     t16 = (*out_ecx);
     t17 = (*out_edx);
     xi_st32(pnx_sp0 + (-44), (uint32_t)(t7));
     XI_GLOBAL(uint32_t, 0x10669470u) = (uint32_t)(t15);
 ;
     pnx_esp = pnx_sp0_src - 0x1cu;
-    operator_delete(t7, (*out_eax));
+    operator_delete(t7, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
     edx = 0x10669488u;
     esi = 0x21u;
 L_1025d8cb: ;

@@ -6,6 +6,7 @@
 
 void OtLink_Init(unsigned char *self, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 double d11;
@@ -38,7 +39,7 @@ double d11;
     d7 = xi_fr(pnx_fcw, (double)(int32_t)t6 / (double)xi_as_f32(arg_0xc));
     xi_stf32(self + (20), (float)((float)d7));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t8 = Mem_AllocObject(XI_CAST(unsigned char *, t2), t5, 4u, t3, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx));
+    t8 = Mem_AllocObject(XI_CAST(unsigned char *, t2), t5, 4u, t3, (pnx_esp - 0xcu), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
     t9 = (*out_edx);
     xi_st32(self + (4), (uint32_t)(t8));
     (OtLink_RelinkEntries((unsigned char *)(uintptr_t)(uintptr_t)(self)), 0u);

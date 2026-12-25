@@ -147,7 +147,7 @@ E_10287a84:
     *out_ebx = ebx;
     *out_eax = arg2;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t13 = sqmdDMBModelPackFileAdd(XI_CAST(unsigned char *, ecx), arg2, ebp, 2u, eax, arg3, af, cf, in_df, (*out_eax), ebp, ebx, edi, arg3, esi, of, pf, sf, zf, (pnx_esp - 0x18u), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t13 = sqmdDMBModelPackFileAdd(XI_CAST(unsigned char *, ecx), arg2, ebp, 2u, eax, arg3, af, cf, in_df, ebp, ebx, edi, arg3, esi, of, pf, sf, zf, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t14 = (*out_edx);
     if ((uint8_t)t13 == 0u)
     {
@@ -210,7 +210,7 @@ E_10287a04:
     *out_ebx = ebx;
     *out_eax = 0u;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t6 = sqmdDMBModelPackFileAdd(XI_CAST(unsigned char *, arg3), arg2, ebp, 4u, 0u, arg3, af, cf, in_df, (*out_eax), ebp, ebx, edi, arg2, esi, of, pf, sf, zf, (pnx_esp - 0x18u), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t6 = sqmdDMBModelPackFileAdd(XI_CAST(unsigned char *, arg3), arg2, ebp, 4u, 0u, arg3, af, cf, in_df, ebp, ebx, edi, arg2, esi, of, pf, sf, zf, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t7 = (*out_ecx);
     t8 = (*out_edx);
     if ((uint8_t)t6 == 0u)

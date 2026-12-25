@@ -3,7 +3,7 @@
 #include "ItemDescriptionMenu_OnUpdatePrimitive_1013c110.h"
 #include "CTkItemInfo_OnUpdatePrimitive_1013e560.h"
 
-uint32_t ItemDescriptionMenu_OnUpdatePrimitive(uint32_t eax, uint32_t edx, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t ItemDescriptionMenu_OnUpdatePrimitive(uint32_t eax, uint32_t edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x8u;
@@ -24,12 +24,12 @@ const unsigned char *buf = pnx_sp0 - (8);
     */
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x8u);
 
-    (CTkItemInfo_OnUpdatePrimitive((*out_ecx), XI_PTRP(uint32_t *, buf), in_eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = (CTkItemInfo_OnUpdatePrimitive((*out_ecx), XI_PTRP(uint32_t *, buf), (*out_eax), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
 
     /* The original's add esp, 8 and ret are handled by the adapter.  The
        callee's final eax and edx are the values this function returns/leaves.
     */
     *out_edx = (*out_edx);
-    return in_eax;
+    return (*out_eax);
     return 0u;
 }

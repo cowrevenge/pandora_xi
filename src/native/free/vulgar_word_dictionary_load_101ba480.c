@@ -5,8 +5,9 @@
 #include "TextInputFiles_ClearBufferB_101ba300.h"
 #include "XiFileManager_XiFileManager_read_members_for_faq_knowledge_base_load_101c47d0.h"
 #include "XiFileManager_getSaveDataFileSize_101c4b80.h"
+#include "sqPlayOnlineVulgarMapCharaEntryDictionary_1031132c.h"
 
-uint32_t vulgar_word_dictionary_load(uint32_t pnx_entry, unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t vulgar_word_dictionary_load(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -82,7 +83,7 @@ L_101ba4b3: ;
 E_101ba4b3:
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x4u;
-    (TextInputFiles_AllocZeroed((uint32_t)(uintptr_t)(self + 0x18u), XI_CAST(unsigned char *, eax), 0x1037c944u, in_edi, 0u, eax, 0u, edx, 0u, 0u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    (TextInputFiles_AllocZeroed(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(uintptr_t)(self + 0x18u), eax, in_df, eax, in_edi, edx, in_esi, in_edi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t5 = (*out_edx);
     t6 = xi_ld32(self + (28));
     t7 = xi_ld32(self + (24));
@@ -114,7 +115,7 @@ E_101ba4ee:
     *out_eax = t14;
     *out_edx = t13;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t15 = pnx_gcall_at(pnx_esp, 0x1031132cu, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t14), (uint32_t)(uintptr_t)(t13));
+    t15 = (sqPlayOnlineVulgarMapCharaEntryDictionary(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     t16 = (*out_edx);
     xi_st32(self + (20), (uint32_t)(t15));
     if (t15 != 0u) goto L_101ba511;

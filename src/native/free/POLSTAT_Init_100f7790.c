@@ -172,7 +172,7 @@ E_100f788f:
     xi_st32(XI_PTR(unsigned char *, t27) + (20), (uint32_t)(t26));
     *out_eax = t27;
     pnx_esp = pnx_sp0_src - 0x0u;
-    t28 = POL_HANDLE_OpenLevelGet(0u, ecx, edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
+    t28 = POL_HANDLE_OpenLevelGet(0u, edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     eax = t28;
 E_100f78a8:
     xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df90cu))) + (60), (uint32_t)(eax));

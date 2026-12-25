@@ -3,10 +3,12 @@
 #include "YmSoundElem_SetBaseVolume_10035e80.h"
 #include "YmSoundElem__SetEffectVolume_10036050.h"
 #include "YmSoundElem__SetSystemVolume_100360a0.h"
+#include "YmSoundElem__SetZoneVolume_10035fb0.h"
 #include "YmSoundElem_fn_100360f0_100360f0.h"
 
 void YmSoundElem_SetBaseVolume(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -27,7 +29,7 @@ uint32_t t1;
     *out_eax = t1;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
-    t2 = pnx_gcall_at(pnx_esp, 0x10035fb0u, 0x0u, 0u, 0u, 0u, 1u, 0x3f800000u);
+    t2 = (YmSoundElem__SetZoneVolume(XI_CAST(unsigned char *, (*out_ecx)), 0x3f800000u, 0u, (pnx_esp - 0x8u), 0x3f800000u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t3 = (*out_ecx);
     t4 = (*out_edx);
     *out_ecx = t3;

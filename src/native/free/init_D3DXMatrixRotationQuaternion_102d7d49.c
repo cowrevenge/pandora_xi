@@ -5,6 +5,7 @@
 
 void init_D3DXMatrixRotationQuaternion(uint32_t pnx_sp0_src)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
@@ -16,7 +17,7 @@ void init_D3DXMatrixRotationQuaternion(uint32_t pnx_sp0_src)
     /* 102d7d49: push 1
        102d7d4b: call 0x102e7670
        The callee is stdcall and ends in ret 4. */
-    D3DXCpuOptimizations(1u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), 1u, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
+    D3DXCpuOptimizations(1u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), 1u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
 
     /* 102d7d50: jmp dword ptr [0x103cc4a8]
        Tail jump: execute the indirect target with the current guest stack/registers.

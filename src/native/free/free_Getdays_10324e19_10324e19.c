@@ -2,9 +2,11 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_Getdays_10324e19_10324e19.h"
 #include "fn_10317480_10317480.h"
+#include "fn_10317500_10317500.h"
 
 uint32_t free_Getdays_10324e19(unsigned char *self, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_edi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -93,7 +95,7 @@ L_10324e6b: ;
         *out_ecx = ecx;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x10u;
-        t10 = pnx_gcall_at(pnx_esp, 0x10317500u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(esi + 1u), (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, edi) + (0))), (uint32_t)(uintptr_t)(in_edi));
+        t10 = fn_10317500(XI_CAST(unsigned char *, (*out_ecx)), esi + 1u, eax, edi, edx, (pnx_esp - 0x10u), &pnx_callee_edi);
         t11 = (*out_ecx);
         t12 = (*out_edx);
         *out_ecx = t11;
@@ -107,7 +109,7 @@ L_10324e6b: ;
         t17 = esi + t13 + 2u;
         *out_ecx = t14;
         *out_edx = t15;
-        t18 = pnx_gcall_at(pnx_esp, 0x10317500u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t17), (uint32_t)(uintptr_t)(t16), (uint32_t)(uintptr_t)(t10));
+        t18 = fn_10317500(XI_CAST(unsigned char *, (*out_ecx)), t17, eax, edi, edx, (pnx_esp - 0x10u), &pnx_callee_edi);
         t19 = (*out_ecx);
         t20 = (*out_edx);
         *out_ecx = t19;

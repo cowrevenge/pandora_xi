@@ -102,7 +102,7 @@ E_102310be:
                 xi_st32(pnx_sp0 + (-80), (uint32_t)(edx));
                 *out_edx = edx;
             pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x48u);
-    t4 = (uint32_t)(uintptr_t)(get_do_GetItemDataMenber_wrapper_a_step_get_do_get_job_level_wrapper_b((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edx, (uint32_t)(pnx_sp0_src + (uint32_t)(-60)), (uint32_t)(pnx_sp0_src + (uint32_t)(-60)), edi, (*out_edx), 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx)));
+    t4 = (uint32_t)(uintptr_t)(get_do_GetItemDataMenber_wrapper_a_step_get_do_get_job_level_wrapper_b((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edx, (uint32_t)(pnx_sp0_src + (uint32_t)(-60)), (uint32_t)(pnx_sp0_src + (uint32_t)(-60)), edi, (*out_edx), 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
                 t5 = (*out_edx);
                 xi_st8(pnx_sp0 + (-64), (uint8_t)((uint8_t)t4));
                 xi_st32(pnx_sp0 + (-76), (uint32_t)(8u));

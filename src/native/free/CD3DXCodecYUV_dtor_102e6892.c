@@ -35,7 +35,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0u));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x20u);
-    CD3DXCodecYUV_Commit((unsigned char *)(uintptr_t)(uintptr_t)(self), &pnx_callee_st, &pnx_callee_top, 0u);
+    *out_eax = (uint32_t)(uintptr_t)(CD3DXCodecYUV_Commit((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), &pnx_callee_st, &pnx_callee_top, 0u));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (xi_ld32(self + (4204)) == 0u)
@@ -51,14 +51,14 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x20u);
         xi_st32(pnx_sp0 + (-28), (uint32_t)(eax));
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0x18u;
-        t4 = operator_delete(eax, (*out_eax));
+        t4 = operator_delete(eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
         t5 = (*out_edx);
         eax = t4;
         edx = t5;
     }
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0xffffffffu));
     pnx_esp = pnx_sp0_src - 0x18u;
-    (CD3DXCodec_dtor((uint32_t)(uintptr_t)(self), eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = (uint32_t)(uintptr_t)((CD3DXCodec_dtor((uint32_t)(uintptr_t)(self), eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u));
     t6 = xi_ld32(pnx_sp0 + (-16));
     xi_st32(XI_PTR(unsigned char *, in_fs_base) + (0), (uint32_t)(t6));
     return;

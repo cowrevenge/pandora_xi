@@ -7,6 +7,7 @@
 #include "CXiSchStatus_GetResult_1018c980.h"
 #include "CXiSchStatus_GetTargetAtelBuf_1018c8c0.h"
 #include "CXiSchStatus_build_message_shared_step_1009e370.h"
+#include "GetMessageColor_1009e700.h"
 #include "MessageFilter_100ad950.h"
 #include "Scheduler_Execute_10056c70.h"
 #include "XiEvent_CreateAndAddIfListNotEmpty_100ad660.h"
@@ -216,7 +217,7 @@ L_1009e1d5: ;
                             t27 = (ecx & 0xffff0000u) | (XI_GLOBAL(uint16_t, 0x10482f40u));
                             xi_st32(pnx_sp0 + (-60), (uint32_t)(t27));
                             pnx_esp = pnx_sp0_src - 0x30u;
-                            t28 = pnx_gcall_at(pnx_esp, 0x1009e700u, 0x0u, 0u, 0u, 0u, 11u, (uint32_t)(uintptr_t)(t27), (uint32_t)(uintptr_t)(t26), (uint32_t)(uintptr_t)(ebp), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-48))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-44))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-40))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-36))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-32))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-28))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-24))), (uint32_t)(uintptr_t)(loc_14));
+                            t28 = GetMessageColor(0u, XI_CAST(unsigned char *, (*out_ecx)), t27, t26, ebp, ebx, edi, edx, esi, esi, (pnx_esp - 0x30u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
                             xi_st32(pnx_sp0 + (-64), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-24))));
                             xi_st32(pnx_sp0 + (-68), (uint32_t)(1u));
                             xi_st32(pnx_sp0 + (-72), (uint32_t)(ebp));
@@ -306,7 +307,7 @@ L_1009e2fa: ;
                                         *out_ecx = ecx;
                                         *out_edx = t55;
                                         pnx_esp = pnx_sp0_src - 0x30u;
-                                        t57 = pnx_gcall_at(pnx_esp, 0x1009e700u, 0x0u, 0u, 0u, 0u, 11u, (uint32_t)(uintptr_t)(t56), (uint32_t)(uintptr_t)(t55), (uint32_t)(uintptr_t)(ebp), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-48))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-44))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-40))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-36))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-32))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-28))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-24))), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-20))));
+                                        t57 = GetMessageColor(0u, XI_CAST(unsigned char *, (*out_ecx)), t56, t55, ebp, ebx, edi, edx, esi, esi, (pnx_esp - 0x30u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
                                         t58 = (*out_ecx);
                                         t59 = (*out_edx);
                                         xi_st32(pnx_sp0 + (-64), (uint32_t)(t57));

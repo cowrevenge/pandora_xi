@@ -27,7 +27,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0x8u;
-    t4 = (fn_10312bee(t1, (pnx_esp - 0x10u)), 0u);
+    t4 = (fn_10312bee(t1, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
     t5 = (*out_edx);
     if (t4 != 0u)
     {

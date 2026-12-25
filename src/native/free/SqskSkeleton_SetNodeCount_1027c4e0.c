@@ -3,6 +3,7 @@
 #include "SqskSkeleton_SetNodeCount_1027c4e0.h"
 #include "SqMem_AllocZeroed_10275d60.h"
 #include "SqhiNode_Nop_10291c70.h"
+#include "SqskJoint_Init_102913b0.h"
 #include "SqskJoint_Nop_10291480.h"
 #include "sqMemFree_10276110.h"
 
@@ -161,7 +162,7 @@ E_1027c5b7:
             t21 = (*out_edx);
             t22 = ebp + xi_ld32(XI_PTR(unsigned char *, arg1) + (36));
             pnx_esp = pnx_sp0_src - 0xcu;
-            pnx_gcall_at(pnx_esp, 0x102913b0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t22), (uint32_t)(uintptr_t)(t19), (uint32_t)(uintptr_t)(in_edi));
+            (SqskJoint_Init(XI_CAST(unsigned char *, (*out_ecx)), t22, edx, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t23 = ebp + xi_ld32(XI_PTR(unsigned char *, arg1) + (36));
             xi_st32(XI_PTR(unsigned char *, edi + xi_ld32(XI_PTR(unsigned char *, arg1) + (32)) + 0x64u), (uint32_t)(t23));
             xi_st8(XI_PTR(unsigned char *, edi + xi_ld32(XI_PTR(unsigned char *, arg1) + (32)) + 0x74u), (uint8_t)(0u));

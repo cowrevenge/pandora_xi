@@ -112,7 +112,7 @@ E_1015493d:
         t9 = xi_ld32(self + (124));
         *out_edx = t9;
         pnx_esp = pnx_sp0_src - 0x4u;
-        (XiAtelMess_do_InvertBytes((unsigned char *)(uintptr_t)(uintptr_t)(self + 0x64u), t9, t8, eax, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        *out_eax = (uint32_t)(uintptr_t)((XiAtelMess_do_InvertBytes((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x64u), t9, t8, eax, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
         t10 = (*out_edx);
         xi_st32(self + (120), (uint32_t)(2u));
         edx = t10;
@@ -134,11 +134,11 @@ E_10154967:
     t12 = (*out_edx);
     t13 = xi_ld32(self + (124));
     xi_st32(self + (128), (uint32_t)(t11));
-    t14 = operator_delete(t13, (*out_eax));
+    t14 = operator_delete(t13, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
     t15 = (*out_ecx);
     t16 = (*out_edx);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t17 = Allocator_Generic(t11, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+    t17 = Allocator_Generic(t11, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t18 = (*out_ecx);
     t19 = xi_ld32(self + (132));
     xi_st32(self + (124), (uint32_t)(t17));

@@ -117,6 +117,6 @@ L_10029e2d: ;
     edx = t13;
     pnx_esp = pnx_sp0_src - 0xcu;
     *out_edx = edx;
-    CYySkl_ctor_alt((uint32_t)(uintptr_t)(self + 8u), eax, pnx_esp, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)); return;
+    CYySkl_ctor_alt((uint32_t)(uintptr_t)(self + 8u), pnx_esp, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi); return;
     return;
 }

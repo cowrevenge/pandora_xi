@@ -29,7 +29,7 @@ uint32_t eax;
         *out_eax = in_eax;
         t6 = xi_ld32(self + (0));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t7 = operator_delete(t6, (*out_eax));
+        t7 = operator_delete(t6, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
         t8 = (*out_edx);
         if (!(arg1 & 1u))
         {
@@ -41,7 +41,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             ecx = t6;
             edx = t8;
             pnx_esp = pnx_sp0_src - 0x8u;
-            operator_delete((uint32_t)(uintptr_t)(self), (*out_eax));
+            *out_eax = (uint32_t)(uintptr_t)(operator_delete((uint32_t)(uintptr_t)(self), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)));
             t9 = (*out_edx);
             edx = t9;
         }
@@ -65,7 +65,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             ecx = t3;
             edx = t4;
             pnx_esp = pnx_sp0_src - 0xcu;
-            operator_delete((uint32_t)(uintptr_t)(self - 4u), (*out_eax));
+            *out_eax = (uint32_t)(uintptr_t)(operator_delete((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) - 4u), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)));
             t5 = (*out_edx);
             edx = t5;
         }

@@ -10,7 +10,7 @@ void ntTimeEnd(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (ntTickEnd(&pnx_callee_eax), 0u);
+    *out_eax = (ntTickEnd(&pnx_callee_eax), 0u);
       *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;
 /* COW_LIFTED END */
 }

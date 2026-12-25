@@ -97,7 +97,7 @@ E_10178914:
 E_10178927:
             xi_st32(pnx_sp0 + (-32), (uint32_t)(1u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-            (KO_fn_10178ac0(XI_PTRP(struct KO *, self), 1u, 0u, in_ebx, 0u, in_edx, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            *out_eax = (KO_fn_10178ac0(XI_PTRP(struct KO *, self), 1u, 0u, in_ebx, 0u, in_edx, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t1 = (*out_edx);
             self->field_0x17c = (uint32_t)(0xffffffffu);
 ;
@@ -180,7 +180,7 @@ E_101789a8:
 E_101789b9:
                 *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-                (YmResource_AddRef(ecx, eax, ecx, (*out_edx), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                *out_eax = (YmResource_AddRef(ecx, eax, ecx, (*out_edx), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                 t9 = (*out_ecx);
                 t10 = (*out_edx);
                 ecx = t9;
@@ -203,7 +203,7 @@ E_101789c6:
                 *out_eax = t11;
                 *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-                t12 = gcZoneSubMapChangeSet(XI_CAST(unsigned char *, 1u), t11, t11, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+                t12 = gcZoneSubMapChangeSet(XI_CAST(unsigned char *, (*out_ecx)), 1u, t11, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
                 t13 = (*out_edx);
                 XI_GLOBAL(uint8_t, 0x10376ee8u) = (uint8_t)((uint8_t)t12);
 ;
@@ -221,7 +221,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
             t16 = (self->field_0x12c);
             xi_st32(pnx_sp0 + (-36), (uint32_t)(t16));
             *out_edx = t16;
-            t17 = (XiZone_wraps_InitArea(t16, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xd8u), eax, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t17 = (XiZone_wraps_InitArea(t16, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xd8u), eax, 0u, 0u, edx, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t18 = (*out_ecx);
             t19 = (*out_edx);
             xi_st32(pnx_sp0 + (-32), (uint32_t)(0x30317665u));

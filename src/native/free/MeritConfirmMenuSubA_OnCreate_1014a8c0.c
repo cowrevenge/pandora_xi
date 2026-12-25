@@ -70,7 +70,7 @@ L_1014a8e5: ;
     t10 = xi_ld32(self + (88));
     t11 = (t9 & 0xffffff00u) | xi_ld8(self + (84));
     *out_edx = t11;
-    t12 = (uint32_t)(uintptr_t)((MeritConfirmMenuSubA_OnCreate_shared_step((uint32_t)(uintptr_t)(self), t11, eax, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t12 = (uint32_t)(uintptr_t)((MeritConfirmMenuSubA_OnCreate_shared_step((uint32_t)(uintptr_t)(self), t11, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
     t13 = (*out_edx);
     *out_edx = t13;
     return;

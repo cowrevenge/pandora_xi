@@ -112,7 +112,7 @@ E_1010ff43:
 E_1010ff4f:
         *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-        t3 = operator_delete(eax, (*out_eax));
+        t3 = operator_delete(eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
         t4 = (*out_edx);
         eax = t3;
         edx = t4;
@@ -144,7 +144,7 @@ E_1010ff6c:
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x10u;
-    pnx_gcall_at(pnx_esp, 0x101086b0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
+    *out_eax = pnx_gcall_at(pnx_esp, 0x101086b0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
     t9 = (*out_ecx);
     t10 = (*out_edx);
     if (edi != 0u)
@@ -176,7 +176,7 @@ E_1010ff7b:
 E_1010ff94:
         *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-        t11 = operator_delete(eax, (*out_eax));
+        t11 = operator_delete(eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
         t12 = (*out_ecx);
         t13 = (*out_edx);
         eax = t11;
@@ -200,7 +200,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
         t16 = (*out_edx);
         *out_ecx = t15;
         *out_edx = t16;
-        pnx_gcall_at(pnx_esp, 0x101086b0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
+        *out_eax = pnx_gcall_at(pnx_esp, 0x101086b0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
         t17 = (*out_ecx);
         t18 = (*out_edx);
         ecx = t17;
@@ -217,7 +217,7 @@ E_1010ffba:
 E_1010ffc1:
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0xcu;
-        t19 = operator_delete(eax, (*out_eax));
+        t19 = operator_delete(eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
         t20 = (*out_ecx);
         t21 = (*out_edx);
         eax = t19;
@@ -254,7 +254,7 @@ E_1010ffe7:
 E_1010ffee:
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0xcu;
-        pnx_gcall_at(pnx_esp, 0x101086b0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)));
+        *out_eax = pnx_gcall_at(pnx_esp, 0x101086b0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)));
         t28 = (*out_edx);
         edx = t28;
     }

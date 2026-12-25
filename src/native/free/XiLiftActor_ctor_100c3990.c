@@ -5,23 +5,25 @@
 #include "XiActor_fn_10085000_10085000.h"
 #include "XiDateTime_ctor_v_1018bbb0.h"
 
-void XiLiftActor_ctor(uint32_t param_1, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+void XiLiftActor_ctor(uint32_t param_1, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
+*out_esi = (*out_ecx);
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    CXiControlActor_Constructor(XI_CAST(unsigned char *, param_1), 0u, (*out_eax), (*out_edx), in_esi, (pnx_esp - 0x4u), &pnx_callee_ecx, &pnx_callee_edx);
-      (XiDateTime_ctor_v(XI_CAST(uint32_t *, (in_esi + 1532u))), 0u);
+    *out_eax = CXiControlActor_Constructor(XI_CAST(unsigned char *, param_1), 0u, (*out_eax), (*out_edx), 0u, (pnx_esp - 0x4u), &pnx_callee_ecx, &pnx_callee_edx);
+      *out_eax = (XiDateTime_ctor_v(XI_CAST(uint32_t *, (in_esi + 1532u))), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x10330288u));
       xi_st32(XI_PTR(unsigned char *, param_1) + (1476), (uint32_t)(0));
       xi_st8(XI_PTR(unsigned char *, param_1) + (1484), (uint8_t)(0));
       xi_st32(XI_PTR(unsigned char *, param_1) + (1480), (uint32_t)(0));
       xi_st32(XI_PTR(unsigned char *, param_1) + (1520), (uint32_t)(0));
-      (XiActor_fn_10085000(XI_CAST(uint32_t *, in_esi), 1065353216u), 0u);
+      *out_eax = (XiActor_fn_10085000(XI_CAST(uint32_t *, in_esi), 1065353216u), 0u);
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */
 }

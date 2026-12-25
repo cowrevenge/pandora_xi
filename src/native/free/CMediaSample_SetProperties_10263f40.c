@@ -184,7 +184,7 @@ L_10264045: ;
             {
                 eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (60));
                 pnx_esp = pnx_sp0_src - 0x10u;
-                (DeleteMediaType(eax, ebp, 0u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi), 0u);
+                (DeleteMediaType(eax, ebp, 0u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, &pnx_callee_esi), 0u);
                 t13 = (*out_edx);
                 edx = t13;
             }

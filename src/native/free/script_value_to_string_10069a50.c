@@ -3,11 +3,10 @@
 #include "script_value_to_string_10069a50.h"
 #include "fn_10312031_10312031.h"
 
-uint32_t script_value_to_string(unsigned char *self, uint32_t in_ebp, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src)
+uint32_t script_value_to_string(unsigned char *self, uint32_t in_ebp, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -28,11 +27,11 @@ uint32_t eax;
     return 0;
 L_10069a5f: ;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    fn_10312031(0u, XI_CAST(unsigned char *, 0x1047bf64u), 0x10352ff0u, (uint32_t)(uintptr_t)(xi_ld32(self + (0))), in_ebp, in_edx, in_esi, in_esi, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
+    fn_10312031((*out_ecx), XI_CAST(unsigned char *, 0x1047bf64u), 0x10352ff0u, (uint32_t)(uintptr_t)(xi_ld32(self + (0))), in_ebp, in_edx, in_esi, in_esi, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx, &pnx_callee_esi);
     return 0x1047bf64u;
 L_10069a7a: ;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    fn_10312031(0x1047bf64u, XI_CAST(unsigned char *, 0x10353bacu), (uint32_t)(uintptr_t)(cow_dlo((double)xi_ldf32(self + (0)))), (uint32_t)(uintptr_t)(cow_dhi((double)xi_ldf32(self + (0)))), 0u, 0u, 0u, 0u, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
+    fn_10312031(0u, XI_CAST(unsigned char *, (*out_ecx)), 0x1047bf64u, 0x10353bacu, in_ebp, in_edx, in_esi, in_esi, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx, &pnx_callee_esi);
     return 0x1047bf64u;
 L_10069a9a: ;
     XI_GLOBAL(uint8_t, 0x1047bf64u) = (uint8_t)(0u);

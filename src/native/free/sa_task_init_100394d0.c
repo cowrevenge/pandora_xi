@@ -36,7 +36,7 @@ E_100394d0:
     if ((int32_t)xi_ld32(self + (8)) <= 8) goto L_100394ec;
 E_100394da:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    (ErrorReport_NoOpVarargsA(), 0u);
+    *out_eax = (ErrorReport_NoOpVarargsA(), 0u);
     *out_esi = in_esi;
     *out_edi = in_edi;
     return;
@@ -44,7 +44,7 @@ L_100394ec: ;
 E_100394ec:
     *out_eax = in_eax;
     pnx_esp = pnx_sp0_src - 0x0u;
-    t1 = Allocator_Generic(0x10u, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+    t1 = Allocator_Generic(0x10u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 == 0u)
@@ -74,14 +74,14 @@ E_100394fa:
 L_10039507: ;
 E_10039507:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    (ErrorReport_NoOpVarargsA(), 0u);
+    *out_eax = (ErrorReport_NoOpVarargsA(), 0u);
     *out_esi = in_esi;
     *out_edi = in_edi;
     return;
 L_10039519: ;
 E_10039519:
     pnx_esp = pnx_sp0_src - 0x8u;
-    (ThreadPool_CreateSuspendedThread(esi, XI_CAST(unsigned char *, arg1), arg2, arg3, esi, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_esi), 0u);
+    *out_eax = (ThreadPool_CreateSuspendedThread(esi, XI_CAST(unsigned char *, arg1), arg2, arg3, esi, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_esi), 0u);
     xi_st32(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + xi_ld32(self + (8)) * 4u + 0xcu), (uint32_t)(esi));
     t7 = xi_ld32(self + (8)) + 1u;
     xi_st32(self + (8), (uint32_t)(t7));

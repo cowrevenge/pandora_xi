@@ -8,6 +8,7 @@
 #include "YmScheduler_LoadAndExecute_10062e20.h"
 #include "YmScheduler_LoadAndKill_10062e80.h"
 #include "free_ftol_10311c6c_10311c6c.h"
+#include "gcZoneSendQueSearch_100fc3c0.h"
 
 void XiAtelBuff_ItemEffectTask(unsigned char *self, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -195,7 +196,7 @@ L_1009f5bc: ;
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0xcu;
-    (YmScheduler_LoadAndKill(edi, 0x74737266u, t24, t24, (pnx_esp - 0x14u), &pnx_callee_eax), 0u);
+    (YmScheduler_LoadAndKill(edi, 0x74737266u, t24, t24, (pnx_esp - 0x14u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx)), 0u);
     t25 = (*out_ecx);
     t26 = (*out_edx);
     xi_st32(pnx_sp0 + (-32), (uint32_t)(0u));
@@ -248,7 +249,7 @@ L_1009f640: ;
     xi_st32(pnx_sp0 + (-28), (uint32_t)(edi));
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0xcu;
-    (YmScheduler_LoadAndKill(edi, 0x74737266u, t39, t39, (pnx_esp - 0x14u), &pnx_callee_eax), 0u);
+    (YmScheduler_LoadAndKill(edi, 0x74737266u, t39, t39, (pnx_esp - 0x14u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx)), 0u);
     t40 = (*out_edx);
     edx = t40;
 L_1009f695: ;
@@ -302,7 +303,7 @@ L_1009f725: ;
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t12 = pnx_gcall_at(pnx_esp, 0x100fc3c0u, 0x0u, 0u, 0u, 0u, 3u, 0x59u, 0u, 0u);
+    t12 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 0x59u, 0u, 0u, (*out_ecx), edi, edx, edx, 0x59u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t13 = (*out_ecx);
     t14 = (*out_edx);
     if (t12 == 0u) goto L_1009f787;
@@ -330,7 +331,7 @@ L_1009f748: ;
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t9 = pnx_gcall_at(pnx_esp, 0x100fc3c0u, 0x0u, 0u, 0u, 0u, 3u, 0x59u, 0u, 0u);
+    t9 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 0x59u, 0u, 0u, (*out_ecx), edi, edx, edx, 0x59u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t10 = (*out_ecx);
     t11 = (*out_edx);
     if (t9 == 0u) goto L_1009f787;

@@ -4,7 +4,7 @@
 #include "atexit_with_DmsgText_CallFreeData_on_static_object_a_10152e90.h"
 #include "construct_static_rect_clear_stub_10152e80.h"
 
-void forward_to_atexit_with_DmsgText_CallFreeData_on_static_object_a_stub(uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+void forward_to_atexit_with_DmsgText_CallFreeData_on_static_object_a_stub(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_edx = 0u;
@@ -12,8 +12,8 @@ void forward_to_atexit_with_DmsgText_CallFreeData_on_static_object_a_stub(uint32
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (construct_static_rect_clear_stub(in_eax, (*out_edx)), 0u);
-    pnx_tail_10152e90_10152e70((uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)(in_eax), (uint32_t)(uintptr_t)(pnx_esp), (uint32_t)(uintptr_t)(&pnx_callee_edx));
+    *out_eax = (construct_static_rect_clear_stub((*out_eax), (*out_edx)), 0u);
+    pnx_tail_10152e90_10152e70((uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)(pnx_esp), (uint32_t)(uintptr_t)(&pnx_callee_edx));
     return;
       return;
 /* COW_LIFTED END */

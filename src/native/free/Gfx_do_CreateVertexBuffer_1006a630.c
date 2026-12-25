@@ -295,7 +295,7 @@ E_1006a751:
     t19 = xi_ld32(XI_PTR(unsigned char *, ecx) + (8)) * 2u;
     xi_st32(pnx_sp0 + (-52), (uint32_t)(t19));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2cu);
-    t20 = Mem_AllocObject(XI_CAST(unsigned char *, t19), t19, 4u, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx));
+    t20 = Mem_AllocObject(XI_CAST(unsigned char *, t19), t19, 4u, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t21 = arg_0x4;
     xi_st32(self + (24), (uint32_t)(t20));
     t22 = xi_ld32(XI_PTR(unsigned char *, t21) + (12));

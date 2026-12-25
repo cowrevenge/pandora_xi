@@ -107,7 +107,7 @@ E_10005398:
             *out_eax = eax;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0xa0u;
-            t4 = (fn_103128b2(eax, (pnx_esp - 0x8u)), 0u);
+            t4 = (fn_103128b2(eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
             t5 = (*out_edx);
             t6 = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
             xi_st8(XI_PTR(unsigned char *, edi) + (0), (uint8_t)((uint8_t)t4));

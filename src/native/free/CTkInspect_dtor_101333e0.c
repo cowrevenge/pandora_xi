@@ -24,7 +24,7 @@ uint32_t eax;
         eax = (XI_GLOBAL(uint32_t, 0x105781b4u));
         *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t1 = operator_delete(eax, (*out_eax));
+        t1 = operator_delete(eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx);
         t2 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x105781b4u) = (uint32_t)(0u);
 ;

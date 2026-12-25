@@ -3,7 +3,7 @@
 #include "sqArrayRemoveAt_102a3d40.h"
 #include "sq_debug_printf_102858b0.h"
 
-void sqArrayRemoveAt(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+void sqArrayRemoveAt(uint32_t param_1, uint32_t param_2, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
@@ -14,8 +14,9 @@ void sqArrayRemoveAt(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
     if ((param_2 < 0) || (iVar1 = (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (28)) + -1, iVar1 < param_2)) {
-        sq_debug_printf(272316316u, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);        ;
-        sq_debug_printf(0x103bd890u, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        *out_eax = sq_debug_printf(272316316u, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx)
+        ;
+        *out_eax = sq_debug_printf(0x103bd890u, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       }
       else {
         xi_st32(XI_PTR(unsigned char *, param_1) + (28), (uint32_t)(iVar1));

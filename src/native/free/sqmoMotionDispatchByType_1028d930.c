@@ -22,15 +22,15 @@ void sqmoMotionDispatchByType(uint32_t param_1, uint32_t param_2, uint32_t in_eb
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t uVar1;
     if (xi_ld32(XI_PTR(unsigned char *, param_1) + (0)) == 0x50004) {
-        uVar1 = (sqmoChannelMotion_Dispatch(XI_CAST(uint32_t *, param_1), param_2, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        uVar1 = (sqmoChannelMotion_Dispatch(param_1, param_2, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
         *out_eax = (uint32_t)(uVar1); return;
       }
       if (xi_ld32(XI_PTR(unsigned char *, param_1) + (0)) == 0x50007) {
         uVar1 = sqmoMixerMotion_Sample(0u, 0u, param_1, param_2, in_edi, (*out_edx), in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0xcu), param_1, param_2, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
         *out_eax = (uint32_t)(uVar1); return;
       }
-      sq_debug_printf(272316316u, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-      sq_debug_printf(0x103ba60cu, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+      *out_eax = sq_debug_printf(272316316u, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+      *out_eax = sq_debug_printf(0x103ba60cu, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       *out_eax = (uint32_t)(0); return;
 /* COW_LIFTED END */
 }

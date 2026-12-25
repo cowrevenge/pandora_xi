@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void forward_to_YkBitmap_Free_stub(unsigned char *self);
+void forward_to_YkBitmap_Free_stub(unsigned char *self, uint32_t pnx_sp0_src);

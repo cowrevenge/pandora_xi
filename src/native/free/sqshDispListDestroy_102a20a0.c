@@ -28,7 +28,7 @@ E_102a20a0:
     t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
 
-    t2 = (sqshDispListDestroy_inner_step(XI_CAST(uint32_t *, t1), (*out_eax), (pnx_esp - 0x8u)), 0u);
+    t2 = (sqshDispListDestroy_inner_step(XI_CAST(uint32_t *, t1), (*out_eax), (pnx_esp - 0x8u), &pnx_callee_ecx), 0u);
     t3 = (*out_edx);
     eax = t2;
     edx = t3;

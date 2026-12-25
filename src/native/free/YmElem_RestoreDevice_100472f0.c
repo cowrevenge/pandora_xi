@@ -92,7 +92,7 @@ L_10047328: ;
         t9 = (*out_edx);
         xi_st32(pnx_sp0 + (-68), (uint32_t)(0x100473e0u));
         *out_edx = t9;
-        t10 = fn_103134c6(0x100473e0u, eax, edx, eax, ecx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        t10 = fn_103134c6(0x100473e0u, eax, edx, eax, ecx, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t11 = (*out_edx);
         eax = t10;
         edx = t11;

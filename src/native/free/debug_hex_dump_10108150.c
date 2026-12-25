@@ -189,7 +189,7 @@ E_101081f8:
                     *out_ecx = t6;
                     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x5cu);
-                    t7 = fn_10312031(0u, XI_CAST(unsigned char *, t6), 0x1036be9cu, t5, ebp, edx, esi, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+                    t7 = fn_10312031(0u, XI_CAST(unsigned char *, (*out_ecx)), t6, 0x1036be9cu, ebp, edx, esi, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
                     t8 = (*out_ecx);
                     t9 = (*out_edx);
                     eax = t7;
@@ -229,7 +229,7 @@ E_10108235:
                     xi_st32(pnx_sp0 + (-112), (uint32_t)(t12));
                     *out_ebx = ebx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x5cu);
-                    fn_10312031(0u, XI_CAST(unsigned char *, t12), 0x1036be98u, (uint8_t)eax, ebp, edx, esi, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+                    *out_eax = fn_10312031(0u, XI_CAST(unsigned char *, (*out_ecx)), t12, 0x1036be98u, ebp, edx, esi, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
 E_1010824a:
                     if ((uint16_t)(ebp + 1u) < 8u)
                     {
@@ -376,7 +376,7 @@ E_101082d3:
 E_101082d6:
     xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-92), (uint32_t)((XI_GLOBAL(uint32_t, 0x104e0b00u))));
     pnx_esp = pnx_sp0_src - 0x58u;
-    operator_delete((XI_GLOBAL(uint32_t, 0x104e0b00u)), (*out_eax));
+    *out_eax = operator_delete((XI_GLOBAL(uint32_t, 0x104e0b00u)), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
 E_101082e1:
     XI_GLOBAL(uint16_t, 0x104e0afcu) = (uint16_t)(0u);
 ;

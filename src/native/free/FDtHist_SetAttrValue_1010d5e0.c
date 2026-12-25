@@ -254,7 +254,7 @@ L_1010d793: ;
 L_1010d7aa: ;
     xi_st32(pnx_sp0 + (-60), (uint32_t)(arg3));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x40u);
-    GNString__shareData(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ebx) + (0)) + 0x18u), arg3, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    *out_eax = GNString__shareData(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ebx) + (0)) + 0x18u), arg3, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     return;
 L_1010d7c3: ;
     ebx = ebp;
@@ -330,7 +330,7 @@ L_1010d829: ;
 L_1010d834: ;
     xi_st32(pnx_sp0 + (-60), (uint32_t)(0x20u));
     pnx_esp = pnx_sp0_src - 0x38u;
-    t22 = Allocator_Generic(0x20u, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+    t22 = Allocator_Generic(0x20u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t23 = (*out_edx);
     if (t22 != 0u)
     {
@@ -373,7 +373,7 @@ L_1010d834: ;
             xi_st32(pnx_sp0 + (-60), (uint32_t)(esi));
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x38u;
-            (FDtHist_link_node_after(eax, XI_CAST(uint32_t *, esi)), 0u);
+            *out_eax = (FDtHist_link_node_after(eax, XI_CAST(uint32_t *, esi)), 0u);
             t31 = (*out_edx);
             xi_st16(self + (10), (uint16_t)((uint16_t)(xi_ld16(self + (10)) + 1u)));
             xi_st32(pnx_sp0 + (-60), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-36))));
@@ -382,13 +382,13 @@ L_1010d834: ;
             t32 = (NetCellFont_Copy12(edi, (uint32_t)(pnx_sp0_src + (uint32_t)(-36))), 0u);
             t33 = (*out_edx);
             xi_st32(pnx_sp0 + (-60), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-24))));
-            (NetCellFont_Copy12(edi + 0xcu, (uint32_t)(pnx_sp0_src + (uint32_t)(-24))), 0u);
+            *out_eax = (NetCellFont_Copy12(edi + 0xcu, (uint32_t)(pnx_sp0_src + (uint32_t)(-24))), 0u);
             xi_st32(pnx_sp0 + (-60), (uint32_t)(arg3));
             *out_edx = arg3;
-            GNString__shareData(XI_CAST(unsigned char *, edi + 0x18u), arg3, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+            *out_eax = GNString__shareData(XI_CAST(unsigned char *, edi + 0x18u), arg3, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
             t34 = (*out_edx);
             xi_st32(pnx_sp0 + (-60), (uint32_t)(edi));
-            FDtHist_SetAttrValue_step_AllocFromPool0(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-12))), edi, eax, t34, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx));
+            *out_eax = FDtHist_SetAttrValue_step_AllocFromPool0(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-12))), edi, eax, t34, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx));
         }
     }
 L_1010d8a5: ;

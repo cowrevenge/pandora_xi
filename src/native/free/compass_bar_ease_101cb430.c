@@ -1,10 +1,15 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101cb430.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "compass_bar_ease_101cb430.h"
+#include "compass_do_ExtraDraw_101cb280.h"
 #include "free_ftol_10311c6c_10311c6c.h"
 
 void compass_bar_ease(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg9, uint32_t arg10, uint32_t arg11, uint32_t arg12, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebx, uint32_t pnx_sp0_src, uint32_t arg_0x20, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t cf;
@@ -48,7 +53,7 @@ uint32_t cf;
     t2 = arg_0x20;
     *out_ecx = arg1;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    pnx_gcall_at(pnx_esp, 0x101cb280u, 0x0u, 0u, 0u, 0u, 11u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(arg3), (uint32_t)(uintptr_t)(arg4), (uint32_t)(uintptr_t)(arg5), (uint32_t)(uintptr_t)(arg6), (uint32_t)(uintptr_t)(t2), (uint32_t)(uintptr_t)(arg9), (uint32_t)(uintptr_t)(arg10), (uint32_t)(uintptr_t)(arg11), (uint32_t)(uintptr_t)(arg12));
+    (compass_do_ExtraDraw(XI_CAST(unsigned char *, (*out_ecx)), arg1, arg2, arg3, arg4, arg5, arg6, t2, arg9, arg10, arg11, arg12, 0u, esi, 0u, (pnx_esp - 0x30u), arg2, t2, arg9, pnx_st, pnx_top, 0u, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t3 = (*out_ecx);
     t4 = (in_ebx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, esi) + (0));
     t5 = (uint8_t)arg7 - (uint8_t)t4;

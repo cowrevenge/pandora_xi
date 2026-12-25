@@ -62,7 +62,7 @@ E_102164db:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t9 = pnx_gcall_at(pnx_esp, 0x10310a26u, 0x0u, 0u, 0u, 0u, 0u);
+    t9 = (sqKBSearchSetKeyWordCheck(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
     t10 = (*out_ecx);
     t11 = (*out_edx);
     if (t9 != 0u)

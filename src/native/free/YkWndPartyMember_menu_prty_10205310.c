@@ -4,6 +4,7 @@
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
 #include "NetCellFont_SelectNext_100e8c70.h"
 #include "YkWndPartyLeader1_fn_100e8b80_100e8b80.h"
+#include "send_0x077_group_change2_100e9420.h"
 
 void YkWndPartyMember_menu_prty(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -40,7 +41,7 @@ L_1020531e: ;
         *out_ecx = ecx;
         *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        pnx_gcall_at(pnx_esp, 0x100e9420u, 0x0u, 0u, 0u, 0u, 3u, 0u, (uint32_t)(uintptr_t)(eax + 2u), 5u);
+        send_0x077_group_change2(XI_CAST(unsigned char *, (*out_ecx)), 0u, eax + 2u, 5u, 0u, (pnx_esp - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t4 = (*out_ecx);
         t5 = (*out_edx);
         ecx = t4;

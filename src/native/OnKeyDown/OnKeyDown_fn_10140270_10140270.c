@@ -259,7 +259,7 @@ E_10140339:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t49 = YkWndCombine_fn_101e15c0(XI_CAST(struct YkWndCombine *, ecx), ecx, 0u, eax, 0u, 0u, (pnx_esp - 0x4u), 0u, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_esi);
+    t49 = YkWndCombine_fn_101e15c0(XI_CAST(struct YkWndCombine *, ecx), ecx, 0u, 0u, 0u, (pnx_esp - 0x4u), 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_esi);
     t50 = (*out_edx);
     if ((uint8_t)t49 == 0u)
     {

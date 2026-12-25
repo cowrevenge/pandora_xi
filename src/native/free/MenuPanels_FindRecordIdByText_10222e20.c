@@ -195,7 +195,7 @@ E_10222e99:
                 *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
 
-                t4 = FsWordCategory_do_GetCell(XI_CAST(unsigned char *, loc_20), loc_20, esi, (pnx_esp - 0x8u));
+                t4 = FsWordCategory_do_GetCell(XI_CAST(unsigned char *, (*out_ecx)), loc_20, esi, (pnx_esp - 0x8u));
                 t5 = (*out_ecx);
                 t6 = (*out_edx);
                 eax = t4;
@@ -215,7 +215,7 @@ E_10222ea7:
                 *out_ecx = eax;
                 pnx_esp = pnx_sp0_src - 0x20u;
 
-                t9 = DrawAbilityList_do_GetCell(XI_CAST(unsigned char *, loc_24), loc_24, esi, (pnx_esp - 0x8u));
+                t9 = DrawAbilityList_do_GetCell(XI_CAST(unsigned char *, (*out_ecx)), loc_24, esi, (pnx_esp - 0x8u));
                 t10 = (*out_ecx);
                 eax = t9;
                 ecx = t10;
@@ -284,7 +284,7 @@ E_10222f13:
                 *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
 
-                t15 = FsWordCategory_do_GetCell(XI_CAST(unsigned char *, loc_20), loc_20, esi, (pnx_esp - 0x8u));
+                t15 = FsWordCategory_do_GetCell(XI_CAST(unsigned char *, (*out_ecx)), loc_20, esi, (pnx_esp - 0x8u));
                 t16 = (*out_ecx);
                 t17 = (*out_edx);
                 eax = t15;
@@ -304,7 +304,7 @@ E_10222f21:
                 *out_ecx = eax;
                 pnx_esp = pnx_sp0_src - 0x20u;
 
-                t20 = DrawAbilityList_do_GetCell(XI_CAST(unsigned char *, loc_24), loc_24, esi, (pnx_esp - 0x8u));
+                t20 = DrawAbilityList_do_GetCell(XI_CAST(unsigned char *, (*out_ecx)), loc_24, esi, (pnx_esp - 0x8u));
                 t21 = (*out_ecx);
                 eax = t20;
                 ecx = t21;
@@ -454,7 +454,7 @@ E_10223013:
             t31 = (eax & 0xffff0000u) | (XI_GLOBAL(uint16_t, 0x10485f7au));
             pnx_esp = pnx_sp0_src - 0x1cu;
 
-            send_0x01C_command_data_req(XI_CAST(unsigned char *, t31), 1u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
+            send_0x01C_command_data_req(XI_CAST(unsigned char *, (*out_ecx)), t31, 1u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
 E_10223023: ;
         }
     }

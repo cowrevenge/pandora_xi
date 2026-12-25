@@ -9,6 +9,7 @@
 #include "KO_fn_10178a20_10178a20.h"
 #include "MapRectHitCk2_thunk_10181540.h"
 #include "Mem_AllocDefault_1002c890.h"
+#include "Mem_AllocFromArea_10028fd0.h"
 #include "NT_NT_SYS_modeGet_100db140.h"
 #include "VCalibrate2_VCalibrate2_get_member_for_MainFlow_enter_zone_as_client_10179420.h"
 #include "VCalibrate2_VCalibrate2_store_members_for_MainFlow_enter_zone_as_client_10179410.h"
@@ -529,7 +530,7 @@ E_100145c2:
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x70u;
-    t51 = Mem_AllocDefault(0x2acu, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
+    t51 = Mem_AllocDefault(0x2acu, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t52 = (*out_edx);
     if (t51 == 0u)
     {
@@ -589,7 +590,7 @@ E_100145eb:
     *out_eax = t56;
     *out_edx = t55;
     pnx_esp = pnx_sp0_src - 0x74u;
-    t57 = pnx_gcall_at(pnx_esp, 0x10028fd0u, 0x0u, 0u, 0u, 0u, 2u, 0xcb8u, 4u);
+    t57 = Mem_AllocFromArea(XI_CAST(unsigned char *, (*out_ecx)), 0xcb8u, 4u, ebx, edi, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t58 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0x70u;
     (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t57), t58, (uint32_t *)(uintptr_t)(out_edx)), 0u);

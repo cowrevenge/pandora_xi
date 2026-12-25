@@ -65,7 +65,7 @@ E_1031500d:
 E_10315022:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    (free_initptd_1031a03a(XI_CAST(uint32_t *, esi)), 0u);
+    *out_eax = (free_initptd_1031a03a(XI_CAST(uint32_t *, esi)), 0u);
     t3 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, esi) + (72), (uint32_t)(arg1));
     xi_st32(XI_PTR(unsigned char *, esi) + (76), (uint32_t)(arg3));

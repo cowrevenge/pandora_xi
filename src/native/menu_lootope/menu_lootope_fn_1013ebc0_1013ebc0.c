@@ -32,7 +32,7 @@ uint8_t b = (self->field_0x10);
     *out_ecx = new_ecx;
 
     /* push eax / call 0x10118f70 (thiscall, callee pops 1 stack argument) */
-    (CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, new_ecx), eax, 0u, (pnx_esp - 0x8u), eax, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = (CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, new_ecx), eax, 0u, (pnx_esp - 0x8u), eax, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
 
     /* edx is whatever the callee leaves; on the no-call path it was unchanged. */
     *out_edx = (*out_edx);

@@ -63,7 +63,7 @@ E_10220c32:
 E_10220c37:
         *out_eax = eax;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-        t6 = pnx_gcall_at(pnx_esp, 0x1001e4d0u, 0x0u, 0u, 0u, 0u, 0u);
+        t6 = YmCameraManager_fn_1001e4d0(XI_CAST(struct YmCameraManager *, (*out_ecx)), edx, (pnx_esp - 0x4u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         d7 = xi_fpop(pnx_st, pnx_top);
         eax = t6;
         x0 = d7;

@@ -3,6 +3,7 @@
 #include "sqshSuQuadMeshCalcFaceNormals_102b7920.h"
 #include "sq_debug_printf_102858b0.h"
 #include "sqshSuQuadMeshCalcFaceNormals_step_ZeroDwords_102b7a70.h"
+#include "sqshSuQuadMeshCalcFaceNormals_step_ZeroDwords_a_102b79b0.h"
 
 void sqshSuQuadMeshCalcFaceNormals(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -86,6 +87,6 @@ L_102b7958: ;
     return;
 L_102b7993: ;
     pnx_esp = pnx_sp0_src - 0x4u;
-    pnx_gcall_at(pnx_esp, 0x102b79b0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(esi + 8u), (uint32_t)(uintptr_t)(esi + 0x254u), (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0))));
+    (sqshSuQuadMeshCalcFaceNormals_step_ZeroDwords_a(XI_CAST(unsigned char *, (*out_ecx)), esi + 8u, esi + 0x254u, xi_ld32(XI_PTR(unsigned char *, esi) + (0)), 0u, 0u, edx, esi, (pnx_esp - 0x10u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     return;
 }

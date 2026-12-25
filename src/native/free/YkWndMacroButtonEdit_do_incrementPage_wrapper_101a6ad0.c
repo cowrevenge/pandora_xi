@@ -23,6 +23,6 @@ uint32_t YkWndMacroButtonEdit_do_incrementPage_wrapper(uint32_t arg1, uint32_t a
     const uint32_t self = (XI_GLOBAL(uint32_t, 0x10662794u));
 
     /* push eax; call 0x101a2c80 */
-    return YkWndMacroButtonEdit_do_incrementPage(XI_CAST(unsigned char *, self), arg1, (*out_eax), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_edx);
+    return YkWndMacroButtonEdit_do_incrementPage(XI_CAST(unsigned char *, self), arg1, (*out_eax), 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_edx);
     return 0u;
 }

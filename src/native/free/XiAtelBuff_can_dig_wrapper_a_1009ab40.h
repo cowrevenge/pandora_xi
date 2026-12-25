@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void XiAtelBuff_can_dig_wrapper_a(unsigned char *self, uint32_t arg0, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx);
+void XiAtelBuff_can_dig_wrapper_a(unsigned char *self, uint32_t arg0, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx);

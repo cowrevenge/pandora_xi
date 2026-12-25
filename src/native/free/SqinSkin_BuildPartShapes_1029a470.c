@@ -1,7 +1,9 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1029a470.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqinSkin_BuildPartShapes_1029a470.h"
+#include "M4fInverse_1027f100.h"
 #include "SqMat44_Multiply_10280160.h"
+#include "SqdfShape_Create_102aeeb0.h"
 #include "SqskSkeleton_Release_1027c9f0.h"
 #include "sqMemFree_10276110.h"
 #include "sqMemPoolAlloc_10275da0.h"
@@ -244,7 +246,7 @@ E_1029a4ca:
         *out_edx = edx;
         t14 = xi_ld32(XI_PTR(unsigned char *, arg1) + (36));
         pnx_esp = pnx_sp0_src - 0xacu;
-        t15 = pnx_gcall_at(pnx_esp, 0x1027f100u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ebx), (uint32_t)(uintptr_t)(t13));
+        t15 = M4fInverse(XI_CAST(unsigned char *, (*out_ecx)), ebx, t13, ebx, 0u, edx, esi, 0u, (pnx_esp - 0xcu), t13, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t16 = (*out_ecx);
         t17 = (*out_edx);
         ecx = t16;
@@ -277,7 +279,7 @@ E_1029a501:
         t22 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, loc_9c * 4u + xi_ld32(XI_PTR(unsigned char *, arg1) + (56))))) + (80));
         t23 = xi_ld32(XI_PTR(unsigned char *, loc_9c * 4u + xi_ld32(XI_PTR(unsigned char *, arg1) + (56))));
         pnx_esp = pnx_sp0_src - 0xacu;
-        t24 = pnx_gcall_at(pnx_esp, 0x102aeeb0u, 0x0u, 0u, 0u, 0u, 0u);
+        t24 = SqdfShape_Create(XI_CAST(unsigned char *, (*out_ecx)), in_df, ebp, ebx, 0u, edx, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         eax = t24;
         ebp = t22;
         esi = t23;
@@ -363,7 +365,7 @@ E_1029a5bc:
         *out_ecx = ecx;
         *out_edx = t40;
         pnx_esp = pnx_sp0_src - 0xacu;
-        t41 = pnx_gcall_at(pnx_esp, 0x1027f100u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-128))), (uint32_t)(uintptr_t)(t40));
+        t41 = M4fInverse(XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-128)), t40, ebx, 0u, edx, esi, 0u, (pnx_esp - 0xcu), t40, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t42 = (*out_ecx);
         t43 = (*out_edx);
         ecx = t42;

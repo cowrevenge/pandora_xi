@@ -34,7 +34,7 @@ L_102a8e6f: ;
     t3 = xi_ld32(pnx_sp0 + (-28));
     xi_st32(pnx_sp0 + (-44), (uint32_t)(t3));
     pnx_esp = pnx_sp0_src - 0x28u;
-    fn_10311f70(XI_CAST(unsigned char *, (*out_ecx)), t3, in_eax, 0u, t3, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, &pnx_callee_edx);
+    fn_10311f70(XI_CAST(unsigned char *, (*out_ecx)), t3, 0u, t3, (pnx_esp - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, &pnx_callee_edx);
     return xi_ld16(pnx_sp0 + (-40)) == 0x1dau;
     return eax;
 }

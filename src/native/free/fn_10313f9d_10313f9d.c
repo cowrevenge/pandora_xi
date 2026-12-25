@@ -6,8 +6,9 @@
 void fn_10313f9d(uint32_t arg, uint32_t ecx, uint32_t pnx_sp0_src, uint32_t *out_ecx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
-fn_10313f6c(arg, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_ecx, &pnx_callee_edx);
+fn_10313f6c(arg, 0u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     *out_ecx = arg;   /* pop ecx */
 }

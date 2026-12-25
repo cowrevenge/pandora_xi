@@ -3,6 +3,7 @@
 #include "FsBufferedLog_flush_pages_to_file_1018e8d0.h"
 #include "FsBufferedLog_write_page_to_file_1018e0e0.h"
 #include "FsLogPage_save_1018e310.h"
+#include "chat_log_make_filename_1018e170.h"
 #include "operator_delete_10311bf0.h"
 
 uint32_t FsBufferedLog_flush_pages_to_file(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
@@ -53,7 +54,7 @@ uint32_t eax;
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-256));
     *out_edx = t3;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x128u);
-    t4 = pnx_gcall_at(pnx_esp, 0x1018e170u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-256))), (uint32_t)(uintptr_t)(t3), (uint32_t)(uintptr_t)(t2));
+    t4 = (chat_log_make_filename(XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-256)), t3, t2, (*out_edx), in_esi, (pnx_esp - 0x10u), (uint32_t)(pnx_sp0_src + (uint32_t)(-256)), t3, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t5 = (*out_edx);
     xi_st32(pnx_sp0 + (-264), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-256))));
     *out_edx = t5;
@@ -80,7 +81,7 @@ L_1018e92c: ;
         t10 = (*out_edx);
         xi_st32(pnx_sp0 + (-272), (uint32_t)(ebx));
         *out_ecx = t9;
-        t11 = operator_delete(ebx, eax);
+        t11 = operator_delete(ebx, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx));
         t12 = (*out_ecx);
         eax = t11;
         ecx = t12;
@@ -102,7 +103,7 @@ L_1018e92c: ;
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-256));
     *out_edx = t16;
     pnx_esp = pnx_sp0_src - 0x104u;
-    t17 = pnx_gcall_at(pnx_esp, 0x1018e170u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-256))), (uint32_t)(uintptr_t)(t16), (uint32_t)(uintptr_t)(t15));
+    t17 = (chat_log_make_filename(XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-256)), t16, t15, (*out_edx), in_esi, (pnx_esp - 0x10u), (uint32_t)(pnx_sp0_src + (uint32_t)(-256)), t16, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t18 = (*out_edx);
     xi_st32(pnx_sp0 + (-272), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-256))));
     *out_edx = t18;

@@ -69,7 +69,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t15 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(t11), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t13), (uint32_t)(uintptr_t)(arg1 + 8u));
     t16 = (*out_ecx);
     t17 = (*out_edx);
-    operator_delete(arg1, (*out_eax));
+    operator_delete(arg1, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
     t18 = (*out_edx);
     *out_edx = t18;
     return ebp;

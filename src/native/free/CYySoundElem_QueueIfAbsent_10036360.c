@@ -16,7 +16,7 @@ void CYySoundElem_QueueIfAbsent(uint32_t param_1, uint32_t in_esi, uint32_t *out
           *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;
         }
         if ((XI_GLOBAL(uint32_t, 0x10463908u)) != '\0') {
-          (CYySoundElem_AppendToQueue(param_1), 0u);
+          *out_eax = (CYySoundElem_AppendToQueue(param_1), 0u);
           *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;
         }
       }

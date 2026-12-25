@@ -19,7 +19,7 @@ uint32_t eax = xi_ld32(XI_PTR(unsigned char *, param) + (4));
         *out_edi = saved_edi;
         *out_ebp = saved_ebp;
 
-        pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(param));
+        *out_eax = pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(param));
 
         eax = (*out_eax);
         edx = (*out_edx);

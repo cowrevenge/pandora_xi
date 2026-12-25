@@ -284,7 +284,7 @@ E_10292d9e:
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t43 = (SqmoPlaybackChannel_Update(arg1, ebx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t43 = (SqmoPlaybackChannel_Update(arg1, ebx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t44 = (*out_ecx);
     t45 = (*out_edx);
     if ((int32_t)(ebx + 1u) < (int32_t)arg2)

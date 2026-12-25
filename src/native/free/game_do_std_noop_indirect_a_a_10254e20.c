@@ -183,7 +183,7 @@ E_10254ee5:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
 
-    (game_do_std_noop_indirect_a_shared_step(ebp, XI_CAST(uint32_t *, ebx)), 0u);
+    *out_eax = (game_do_std_noop_indirect_a_shared_step(ebp, XI_CAST(uint32_t *, ebx)), 0u);
     t6 = (*out_ecx);
     t7 = (*out_edx);
     ecx = t6;
@@ -219,7 +219,7 @@ E_10254f19:
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
 
-    pnx_gcall_at(pnx_esp, 0x10255430u, 0x0u, 0u, 0u, 0u, 2u, 0u, 0u);
+    *out_eax = pnx_gcall_at(pnx_esp, 0x10255430u, 0x0u, 0u, 0u, 0u, 2u, 0u, 0u);
     t10 = (*out_ecx);
     t11 = (*out_edx);
     ecx = t10;
@@ -229,7 +229,7 @@ E_10254f22:
     *out_eax = t12;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
 
-    t13 = operator_delete(t12, (*out_eax));
+    t13 = operator_delete(t12, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
     t14 = (*out_edx);
     eax = t13;
     edx = t14;
@@ -252,7 +252,7 @@ E_10254f3b:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
 
-    t17 = Allocator_Generic(eax * 4u, (*out_eax), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
+    t17 = Allocator_Generic(eax * 4u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t18 = (*out_edx);
     eax = t17;
     edx = t18;

@@ -2,6 +2,7 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkEquip_OnDrawPrimitive_10132f60.h"
 #include "CTkEquip_OnDrawPrimitive_inner_step_10132db0.h"
+#include "CTkEquip_fn_10132e60_10132e60.h"
 #include "CTkInspect_fn_100eb490_100eb490.h"
 #include "CTkItemData_CTkItemData_do_GetItemDataMenber_1015bdb0.h"
 #include "CTkItemData_GetItemDataMenber_1015b9e0.h"
@@ -289,7 +290,7 @@ E_10133073:
                             *out_eax = t38;
                             *out_ecx = (uint32_t)(uintptr_t)(self);
                             *out_edx = t37;
-                            t39 = pnx_gcall_at(pnx_esp, 0x10132e60u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(ebp - 1u), (uint32_t)(uintptr_t)(ebx), (uint32_t)(uintptr_t)(t38), (uint32_t)(uintptr_t)(t37));
+                            t39 = (CTkEquip_fn_10132e60(XI_CAST(struct CTkEquip *, (*out_ecx)), ebp - 1u, ebx, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                             t40 = (*out_ecx);
                             t41 = (*out_edx);
                             eax = t39;

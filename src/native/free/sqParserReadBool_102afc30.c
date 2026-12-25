@@ -41,7 +41,7 @@ uint32_t sqParserReadBool(uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t pnx
       original pre-push esp.
     */
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    const uint32_t first = sqParserIsDelimiter((uint32_t)(uintptr_t)(ecx_slot), 0u, (pnx_esp - 0x8u), &pnx_callee_eax);
+    const uint32_t first = sqParserIsDelimiter((uint32_t)(uintptr_t)(ecx_slot), 0u, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx));
 
     /* Original: add esp, 4 after the call. */
     pnx_esp = pnx_sp0_src - 0x8u;
@@ -67,7 +67,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     */
 
     pnx_esp = pnx_sp0_src - 0x8u;
-    uint32_t r = sqScript_TokenEquals(XI_CAST(unsigned char *, esi), 0x103bd9e0u, 0u, 0u, 0u, (pnx_esp - 0xcu), esi, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx);
+    uint32_t r = sqScript_TokenEquals(XI_CAST(unsigned char *, (*out_ecx)), esi, 0x103bd9e0u, 0u, 0u, (pnx_esp - 0xcu), esi, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx);
     pnx_esp = pnx_sp0_src - 0x8u;
 
     if (r == 0u)
@@ -86,7 +86,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     }
 
     pnx_esp = pnx_sp0_src - 0x8u;
-    r = sqScript_TokenEquals(XI_CAST(unsigned char *, esi), 0x10353b90u, 0u, 0u, 0u, (pnx_esp - 0xcu), esi, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx);
+    r = sqScript_TokenEquals(XI_CAST(unsigned char *, (*out_ecx)), esi, 0x10353b90u, 0u, 0u, (pnx_esp - 0xcu), esi, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx);
     pnx_esp = pnx_sp0_src - 0x8u;
 
     if (r == 0u)
@@ -96,7 +96,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     }
 
     pnx_esp = pnx_sp0_src - 0x8u;
-    r = sqScript_TokenEquals(XI_CAST(unsigned char *, esi), 0x103bd9e8u, 0u, 0u, 0u, (pnx_esp - 0xcu), esi, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx);
+    r = sqScript_TokenEquals(XI_CAST(unsigned char *, (*out_ecx)), esi, 0x103bd9e8u, 0u, 0u, (pnx_esp - 0xcu), esi, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx);
     pnx_esp = pnx_sp0_src - 0x8u;
 
     if (r == 0u)
@@ -115,7 +115,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     }
 
     pnx_esp = pnx_sp0_src - 0x8u;
-    r = sqScript_TokenEquals(XI_CAST(unsigned char *, esi), 0x10354010u, 0u, 0u, 0u, (pnx_esp - 0xcu), esi, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx);
+    r = sqScript_TokenEquals(XI_CAST(unsigned char *, (*out_ecx)), esi, 0x10354010u, 0u, 0u, (pnx_esp - 0xcu), esi, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx);
     pnx_esp = pnx_sp0_src - 0x8u;
 
     if (r != 0u)

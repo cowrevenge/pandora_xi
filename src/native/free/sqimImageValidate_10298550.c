@@ -13,7 +13,7 @@ void sqimImageValidate(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ec
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    sq_debug_printf(272350368u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    *out_eax = sq_debug_printf(272350368u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
       *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(0xff) & 0xffu)); return;
 /* COW_LIFTED END */
 }

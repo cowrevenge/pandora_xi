@@ -170,7 +170,7 @@ E_101f10cb:
     *out_eax = arg2 - ebx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
-    t15 = (item_window_draw_gil_and_counts(arg2 - ebx, edi, 0u, ebx, edi, edx, esi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t15 = (item_window_draw_gil_and_counts(arg2 - ebx, edi, 0u, ebx, edi, edx, esi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t16 = (*out_edx);
     *out_ebx = in_ebx;
     *out_esi = in_esi;

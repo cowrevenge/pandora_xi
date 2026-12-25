@@ -108,7 +108,7 @@ E_1007dd8d:
                 *out_ecx = ecx;
                 *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-                t2 = gcGroupGetComlinkPubMessage(XI_CAST(unsigned char *, 1u), t1, eax, eax, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
+                t2 = gcGroupGetComlinkPubMessage(XI_CAST(unsigned char *, (*out_ecx)), 1u, t1, eax, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
                 t3 = (*out_ecx);
                 t4 = (*out_edx);
                 if ((uint8_t)t2 != 0u)

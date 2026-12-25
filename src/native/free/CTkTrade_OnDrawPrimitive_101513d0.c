@@ -7,11 +7,12 @@
 #include "CTkMenuCtrlData_GetButtonLocate_10118900.h"
 #include "CTkMoney_DrawMoneyStringRA_10140910.h"
 #include "KmItem_fn_100fc160_100fc160.h"
+#include "YkWndFriendMenuMess_fn_101c9d50_101c9d50.h"
 #include "gcItemMaxSpaceGet_100eb940.h"
 #include "gcItemSpaceNumGet_100eb8d0.h"
 #include "item_window_draw_gil_and_counts_101cb590.h"
 
-void CTkTrade_OnDrawPrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void CTkTrade_OnDrawPrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
@@ -168,7 +169,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
         xi_st32(pnx_sp0 + (-48), (uint32_t)(t10 - t11));
         *out_edx = t13;
         pnx_esp = pnx_sp0_src - 0x28u;
-        (item_window_draw_gil_and_counts(t10 - t11, t10, ebp, 0u, edi, edx, esi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (item_window_draw_gil_and_counts(t10 - t11, t10, ebp, 0u, edi, edx, esi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t14 = (*out_edx);
         edx = t14;
 L_1015141e: ;
@@ -333,7 +334,7 @@ E_1015156d:
             *out_eax = eax;
             *out_edx = t34;
             pnx_esp = pnx_sp0_src - 0x18u;
-            t36 = pnx_gcall_at(pnx_esp, 0x101c9d50u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(t35), (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(t34), (uint32_t)(uintptr_t)(t33), (uint32_t)(uintptr_t)(t32));
+            t36 = YkWndFriendMenuMess_fn_101c9d50(0u, XI_CAST(struct YkWndFriendMenuMess *, (*out_ecx)), t35, eax, t34, t33, t32, eax, ebp, in_ebx, edi, esi, in_fswx, in_of, in_pf, in_sf, in_zf, eax, (pnx_esp - 0x18u), t35, eax, t34, t33, t32, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
             t37 = (*out_edx);
             eax = t36;
             edx = t37;

@@ -19,7 +19,7 @@ uint32_t eax = xi_ld32(self + (24));
     *out_ecx = ecx;
     *out_edx = edx;
 
-    (CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, ecx), edx, 0u, in_df, eax, in_ebp, in_ebx, in_edi, edx, in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_edi, in_esi, (pnx_esp - 0xcu), edx, 0u, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    *out_eax = (CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, ecx), edx, 0u, in_df, eax, in_ebp, in_ebx, in_edi, edx, in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_edi, in_esi, (pnx_esp - 0xcu), edx, 0u, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
 
     *out_edx = (*out_edx);
     return (*out_eax);

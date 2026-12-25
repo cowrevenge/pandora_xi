@@ -6,6 +6,9 @@
 
 uint32_t x3d_D3DXQuaternionLn_a_native(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t eax, uint32_t edx, uint32_t in_ebx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_ebx = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     uint64_t pnx_mm[8];
     PnxXmm pnx_xmm[8];
     memset(pnx_mm, 0, sizeof pnx_mm);
@@ -42,7 +45,7 @@ E_102fc711:
     *out_ecx = (uint32_t)(uintptr_t)(self);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
 
-    pnx_gcall_at(pnx_esp, 0x1030a5e0u, 0x0u, 0u, 0u, 0u, 0u);
+    a_cos(XI_CAST(unsigned char *, (*out_ecx)), 0u, 0u, &pnx_callee_ebx, &pnx_callee_edx, &pnx_callee_esi);
     t1 = (*out_ecx);
     ecx = t1;
 E_102fc757:

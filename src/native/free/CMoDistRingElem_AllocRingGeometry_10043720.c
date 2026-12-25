@@ -118,7 +118,7 @@ E_10043720:
     xi_st32(pnx_sp0 + (-64), (uint32_t)(t2 * 0x24u));
     *out_eax = t2;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x34u);
-    t3 = Allocator_Generic(t2 * 0x24u, (*out_eax), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+    t3 = Allocator_Generic(t2 * 0x24u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t4 = (*out_ecx);
     t5 = (*out_edx);
     xi_st32(pnx_sp0 + (-32), (uint32_t)(t3));
@@ -258,7 +258,7 @@ E_100438c8:
     }
 E_100438ca:
     pnx_esp = pnx_sp0_src - 0x14u;
-    (RegisterWithProcessor(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), in_edi, in_esi, in_ebp, edi, edx, esi, in_fswx, ebp, ebx, edi, esi, (pnx_esp - 0x2cu), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    *out_eax = (uint32_t)(uintptr_t)((RegisterWithProcessor(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_edi, in_esi, in_ebp, edi, edx, esi, in_fswx, ebp, ebx, edi, esi, (pnx_esp - 0x2cu), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
     xi_st32(pnx_sp0 + (-64), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-68), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xa0u));
     t18 = xi_ld32(pnx_sp0 + (-24));
@@ -303,7 +303,7 @@ E_10043903:
             t25 = (*out_edx);
             xi_st32(pnx_sp0 + (-64), (uint32_t)(0x100439b0u));
             *out_edx = t25;
-            t26 = fn_103134c6(0x100439b0u, eax, edx, eax, ecx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+            t26 = fn_103134c6(0x100439b0u, eax, edx, eax, ecx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
             t27 = (*out_edx);
             eax = t26;
             edx = t27;
@@ -378,7 +378,7 @@ E_10043991:
         xi_st32(pnx_sp0 + (-64), (uint32_t)(edi));
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0x3cu;
-        t46 = operator_delete(edi, (*out_eax));
+        t46 = operator_delete(edi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
         t47 = (*out_edx);
         eax = t46;
         edx = t47;

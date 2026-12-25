@@ -197,7 +197,7 @@ L_101fe1ca: ;
                 *out_ebx = ebx;
                 *out_edx = t25;
                 pnx_esp = pnx_sp0_src - 0x14u;
-                (menu_bluinven_fn_101fdc20((struct menu_bluinven *)(uintptr_t)(uintptr_t)(self), t25, t24, t23, ebp, ebx, 0u, edx, esi, 0u, (pnx_esp - 0x10u)), 0u);
+                (menu_bluinven_fn_101fdc20((struct menu_bluinven *)(uintptr_t)(uintptr_t)(self), t25, t24, t23, ebp, ebx, 0u, edx, esi, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
                 t26 = (*out_edx);
                 if ((int32_t)(ebp + 1u) < 25)
                 {

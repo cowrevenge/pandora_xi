@@ -13,7 +13,7 @@ uint32_t t1;
 L_101157f3: ;
     *out_eax = arg1 + 0x2f0d4u;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (ntTcpDLLRequestShutDown_step_nt_queue_push(XI_CAST(unsigned char *, arg1 + 0x2f0d4u), (pnx_esp - 0x4u)), 0u);
+    t1 = (pnx_gcall(0x1026cfc0u, 0x2u, 0u, (uint32_t)(uintptr_t)(XI_CAST(unsigned char *, arg1 + 0x2f0d4u)), 0u, 0u), 0u);
     if ((int32_t)t1 >= 0) goto L_1011580a;
     return 0u;
 L_1011580a: ;

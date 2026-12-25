@@ -22,7 +22,7 @@ uint32_t YmCameraManager_YmCameraManager_call_helper_b(struct YmCameraManager *s
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_esi = (uint32_t)(uintptr_t)(self);
     *out_eax = arg0;
-    (Camera_SetTargetIfMoved(XI_PTRP(unsigned char *, self), arg0, 0u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    *out_eax = (Camera_SetTargetIfMoved(XI_PTRP(unsigned char *, self), arg0, 0u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, &pnx_callee_edx), 0u);
 
     /* Second call: thiscall FUN_1001ecb0(self, arg1)
        Original stack before call:
@@ -32,7 +32,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
        The callee pops its one stack argument, leaving esp = (uint32_t)(pnx_sp0_src + (uint32_t)(-4)). */
     pnx_esp = pnx_sp0_src - 0x4u;
     *out_esi = (uint32_t)(uintptr_t)(self);
-    YmCameraManager_CloseUp(XI_PTRP(unsigned char *, self), arg1, 0u, 0u, 0u, (pnx_esp - 0x8u), arg1, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx);
+    *out_eax = YmCameraManager_CloseUp(XI_PTRP(unsigned char *, self), arg1, 0u, 0u, 0u, (pnx_esp - 0x8u), arg1, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx);
 
     /* pop esi */
     *out_esi = entry_esi;

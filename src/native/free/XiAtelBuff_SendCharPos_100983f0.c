@@ -4,8 +4,10 @@
 #include "CKaTarget_GetTargetCharID_101597f0.h"
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
 #include "XiAtelBuff_IdleDefMotionReset_1008d980.h"
+#include "enDirCliToNet_100dd970.h"
 #include "fn_10026e90_10026e90.h"
 #include "free_ftol_10311c6c_10311c6c.h"
+#include "gcZoneSendQueSearch_100fc3c0.h"
 
 void XiAtelBuff_SendCharPos(unsigned char *self, uint32_t in_ebp, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
@@ -180,7 +182,7 @@ L_1009849f: ;
                         xi_st32(pnx_sp0 + (-56), (uint32_t)(0x15u));
                         *out_ecx = ecx;
                         pnx_esp = pnx_sp0_src - 0x2cu;
-                        t32 = pnx_gcall_at(pnx_esp, 0x100fc3c0u, 0x0u, 0u, 0u, 0u, 3u, 0x15u, (uint32_t)(uintptr_t)(t31), (uint32_t)(uintptr_t)(t31));
+                        t32 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 0x15u, t31, t31, (*out_ecx), in_edi, edx, edx, 0x15u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
                         t33 = (*out_ecx);
                         if (t32 != 0u)
                         {
@@ -191,7 +193,7 @@ L_1009849f: ;
                             xi_st32(pnx_sp0 + (-48), (uint32_t)(t34));
                             *out_eax = eax;
                             pnx_esp = pnx_sp0_src - 0x2cu;
-                            t35 = pnx_gcall_at(pnx_esp, 0x100dd970u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t34));
+                            t35 = (enDirCliToNet(XI_CAST(unsigned char *, (*out_ecx)), t34, edx, (pnx_esp - 0x8u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                             xi_st8(XI_PTR(unsigned char *, esi) + (20), (uint8_t)((uint8_t)t35));
                             t36 = xi_ld32(pnx_sp0 + (-32));
                             xi_st32(XI_PTR(unsigned char *, esi) + (4), (uint32_t)(t36));

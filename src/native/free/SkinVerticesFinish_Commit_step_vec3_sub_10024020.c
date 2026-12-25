@@ -4,6 +4,7 @@
 #include "KzCloth_GetIntersectionCollision_10024410.h"
 #include "MathVector_Length3_10027600.h"
 #include "SkinVerticesFinish_Commit_step_vec3_sub_step_vec3_sub_100243c0.h"
+#include "SkinVerticesFinish_Commit_step_vec3_sub_step_vec3_sub_a_10024330.h"
 #include "SkinVerticesFinish_Commit_step_vec3_sub_step_vec3_sub_b_10024220.h"
 #include "VCalibrate2_fn_10026eb0_10026eb0.h"
 #include "YmCameraManager_fn_100274b0_100274b0.h"
@@ -165,7 +166,7 @@ E_100240bb:
     t9 = arg_0x14;
     xi_st32(pnx_sp0 + (-96), (uint32_t)(t9));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4cu);
-    pnx_gcall_at(pnx_esp, 0x10024330u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(t9), (uint32_t)(uintptr_t)(t8), (uint32_t)(uintptr_t)(t7), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-12))), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-56))));
+    (SkinVerticesFinish_Commit_step_vec3_sub_step_vec3_sub_a(XI_CAST(unsigned char *, (*out_ecx)), t9, t8, t7, (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), (uint32_t)(pnx_sp0_src + (uint32_t)(-56)), (pnx_esp - 0x18u), t7, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     ebx = t9;
 E_100240dd:
     xi_st32(pnx_sp0 + (-80), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-24))));

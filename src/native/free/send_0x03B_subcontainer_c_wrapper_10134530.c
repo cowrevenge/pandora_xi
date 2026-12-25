@@ -6,6 +6,7 @@
 void send_0x03B_subcontainer_c_wrapper(unsigned char *self, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -28,7 +29,7 @@ uint32_t eax;
     arg_0x4 = (uint32_t)(t2);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_edx = t2;
-    send_0x03B_subcontainer_c(t1, t2, pnx_esp, &pnx_callee_eax); return;
+    send_0x03B_subcontainer_c(t1, t2, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx); return;
 L_1013455a: ;
     return;
 }

@@ -158,7 +158,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x38u);
                                     xi_st32(pnx_sp0 + (-48), (uint32_t)(ebp));
                                     xi_st32(pnx_sp0 + (-52), (uint32_t)(eax + edx));
                                     pnx_esp = pnx_sp0_src - 0x24u;
-                                    (YmScheduler_LoadAndKill(eax + edx, ebp, edi, esi, (pnx_esp - 0x14u), &pnx_callee_eax), 0u);
+                                    (YmScheduler_LoadAndKill(eax + edx, ebp, edi, esi, (pnx_esp - 0x14u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx)), 0u);
                                     ebp = xi_ld32(pnx_sp0 + (-36));
                                 }
                             }

@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t frame_call_helper_indirect(unsigned char *self, uint32_t eax, uint32_t edx, uint32_t *out_edx);
+uint32_t frame_call_helper_indirect(unsigned char *self, uint32_t eax, uint32_t edx, uint32_t *out_eax, uint32_t *out_edx);

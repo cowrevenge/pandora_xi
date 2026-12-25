@@ -99,7 +99,7 @@ L_10120243: ;
             t9 = (*out_edx);
             xi_st32(pnx_sp0 + (-20), (uint32_t)(esi));
             *out_edx = t9;
-            operator_delete(esi, eax);
+            operator_delete(esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
             t10 = (*out_edx);
             edx = t10;
         }
@@ -113,7 +113,7 @@ L_10120243: ;
         esi = xi_ld32(pnx_sp0 + (-16));
     }
     pnx_esp = pnx_sp0_src - 0x10u;
-    (CTkObList_RemoveAll((uint32_t *)(uintptr_t)(uintptr_t)(self), eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (CTkObList_RemoveAll((uint32_t *)(uintptr_t)(uintptr_t)(self), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     *out_ebx = ebx;
     *out_esi = esi;
     *out_edi = xi_ld32(pnx_sp0 + (-8));

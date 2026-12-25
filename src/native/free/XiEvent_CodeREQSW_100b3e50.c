@@ -1,6 +1,7 @@
 /* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100b3e50.c
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiEvent_CodeREQSW_100b3e50.h"
+#include "REQSet_100b39a0.h"
 #include "XiEvent_GetActorIndex_100afb00.h"
 #include "XiEvent_GetReqStatus_100b36d0.h"
 #include "XiEvent_XiEvent_get_operand_value_100afac0.h"
@@ -8,6 +9,7 @@
 void XiEvent_CodeREQSW(unsigned char *self, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x24u;
@@ -120,7 +122,7 @@ L_100b3f57: ;
     t21 = xi_ld32(pnx_sp0 + (-4));
     xi_st32(pnx_sp0 + (-36), (uint32_t)(t21));
     pnx_esp = pnx_sp0_src - 0x14u;
-    t22 = pnx_gcall_at(pnx_esp, 0x100b39a0u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(t21), (uint32_t)(uintptr_t)(t20), (uint32_t)(uintptr_t)(t19), (uint32_t)(uintptr_t)(t18));
+    t22 = REQSet(0u, XI_CAST(unsigned char *, (*out_ecx)), t21, t20, t19, t18, edi, edx, in_esi, in_esi, (pnx_esp - 0x14u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     if (t22 == 1u) goto L_100b3fc9;
     eax = t22 - 1u;
     if (eax == 1u) goto L_100b3fd9;

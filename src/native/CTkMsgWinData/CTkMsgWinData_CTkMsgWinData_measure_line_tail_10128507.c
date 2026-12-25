@@ -177,7 +177,7 @@ E_101285bd:
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x14u;
 
-            t7 = font_decode_char(XI_CAST(unsigned char *, esi), esi, eax, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+            t7 = font_decode_char(XI_CAST(unsigned char *, (*out_ecx)), esi, eax, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
             t8 = (*out_edx);
             edx = t8;
             edi = eax;

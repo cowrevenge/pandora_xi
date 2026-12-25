@@ -25,7 +25,7 @@ void CMediaSample_SetMediaType(uint32_t *param_1, uint32_t param_2, uint32_t in_
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
     if ((*(uint32_t *)((char *)(param_1) + 60u)) != 0) {
-        (DeleteMediaType((*out_eax), 0u, 0u, 0u, in_esi, (pnx_esp - 0x8u), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi), 0u);
+        *out_eax = (DeleteMediaType((*out_eax), 0u, 0u, 0u, in_esi, (pnx_esp - 0x8u), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_esi), 0u);
         *(uint32_t *)((char *)(param_1) + 60u) = (uint32_t)(0);
 ;
       }

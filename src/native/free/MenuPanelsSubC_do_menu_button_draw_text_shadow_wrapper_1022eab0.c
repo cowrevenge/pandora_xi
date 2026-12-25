@@ -34,7 +34,7 @@ uint32_t MenuPanelsSubC_do_menu_button_draw_text_shadow_wrapper(uint32_t a0, uin
     *out_edx = a1;
     *out_ecx = a0;
 
-    (MenuPanelsSubC_do_menu_button_draw_text_shadow(0u, XI_CAST(unsigned char *, a0), a1, a2, a3, in_ebx, in_edi, in_edx, in_esi, in_edi, in_esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    *out_eax = (MenuPanelsSubC_do_menu_button_draw_text_shadow(0u, XI_CAST(unsigned char *, a0), a1, a2, a3, in_ebx, in_edi, in_edx, in_esi, in_edi, in_esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
 
     /*
        Return exactly what the callee left in eax/edx.  If it preserves them,

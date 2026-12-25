@@ -302,7 +302,7 @@ E_10213e1a:
     *out_eax = eax;
     *out_ecx = t16;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10ccu);
-    t17 = CTkHelp_SetHelpString_wrapper_shared_step(XI_CAST(unsigned char *, 4u), 4u, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t17 = CTkHelp_SetHelpString_wrapper_shared_step(XI_CAST(unsigned char *, (*out_ecx)), 4u, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t18 = (*out_ecx);
     eax = t17;
     ecx = t18;
@@ -357,7 +357,7 @@ E_10213e68:
     *out_eax = eax;
     *out_ecx = t12;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10ccu);
-    t13 = CTkHelp_SetHelpString_wrapper_shared_step(XI_CAST(unsigned char *, 4u), 4u, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t13 = CTkHelp_SetHelpString_wrapper_shared_step(XI_CAST(unsigned char *, (*out_ecx)), 4u, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t14 = (*out_ecx);
     eax = t13;
     ecx = t14;
@@ -458,7 +458,7 @@ E_10213fc9:
             *out_eax = eax;
             *out_ecx = ecx;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10ccu);
-            t34 = CTkHelp_SetHelpString_wrapper_shared_step(XI_CAST(unsigned char *, 5u), 5u, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+            t34 = CTkHelp_SetHelpString_wrapper_shared_step(XI_CAST(unsigned char *, (*out_ecx)), 5u, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
             t35 = (*out_ecx);
             eax = t34;
             ecx = t35;
@@ -483,7 +483,7 @@ E_10213fb2:
             *out_eax = eax;
             *out_ecx = ecx;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10ccu);
-            t31 = CTkHelp_SetHelpString_wrapper_shared_step(XI_CAST(unsigned char *, 6u), 6u, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+            t31 = CTkHelp_SetHelpString_wrapper_shared_step(XI_CAST(unsigned char *, (*out_ecx)), 6u, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
             t32 = (*out_ecx);
             eax = t31;
             ecx = t32;
@@ -511,7 +511,7 @@ E_10213f94:
         *out_eax = eax;
         *out_ecx = ecx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10ccu);
-        t28 = CTkHelp_SetHelpString_wrapper_shared_step(XI_CAST(unsigned char *, 5u), 5u, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        t28 = CTkHelp_SetHelpString_wrapper_shared_step(XI_CAST(unsigned char *, (*out_ecx)), 5u, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t29 = (*out_ecx);
         eax = t28;
         ecx = t29;

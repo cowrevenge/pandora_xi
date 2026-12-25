@@ -1108,7 +1108,7 @@ E_101720f6:
     xi_st32(pnx_sp0 + (-1900), (uint32_t)(4u));
     xi_st32(pnx_sp0 + (-1904), (uint32_t)(loc_6bc * 0x1f0u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x768u);
-    t85 = Mem_AllocObject(XI_CAST(unsigned char *, ecx), loc_6bc * 0x1f0u, 4u, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx));
+    t85 = Mem_AllocObject(XI_CAST(unsigned char *, ecx), loc_6bc * 0x1f0u, 4u, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     eax = t85;
     ebx = loc_6bc * 0x1f0u;
 E_1017210f:

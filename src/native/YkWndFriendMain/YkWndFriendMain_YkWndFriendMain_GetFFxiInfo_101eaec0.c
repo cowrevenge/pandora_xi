@@ -4,6 +4,7 @@
 #include "NT_NT_SYS_getWorldNameForKita_100db7b0.h"
 #include "YkWndFriendMain_fn_100e78d0_100e78d0.h"
 #include "YkWndListItem_Set_101f4b20.h"
+#include "chat_get_channel_label_string_101cbc10.h"
 #include "gcFriendFfxiCharName_100e7950.h"
 #include "gcFriendFfxiCharPublicCheck_100e79a0.h"
 #include "gcFriendFfxiCharValidCheck_100e7900.h"
@@ -152,7 +153,7 @@ E_101eaf5d:
             *out_eax = eax;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x10u;
-            t15 = pnx_gcall_at(pnx_esp, 0x101cbc10u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(eax), 0u, 0x80808080u, (uint32_t)(uintptr_t)(in_edi));
+            t15 = (chat_get_channel_label_string(XI_CAST(unsigned char *, (*out_ecx)), eax, 0u, edx, (pnx_esp - 0x14u), eax, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t16 = (*out_edx);
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
             t17 = (YkWndListItem_Set(XI_CAST(unsigned char *, arg1), 5u, 0x23u, t15, 0x80808080u, t16, (uint32_t *)(uintptr_t)(out_edx)), 0u);
@@ -215,7 +216,7 @@ E_101eafda:
             *out_eax = eax;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x10u;
-            t27 = pnx_gcall_at(pnx_esp, 0x101cbc10u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(eax), 0u, 0x80808080u, (uint32_t)(uintptr_t)(in_edi));
+            t27 = (chat_get_channel_label_string(XI_CAST(unsigned char *, (*out_ecx)), eax, 0u, edx, (pnx_esp - 0x14u), eax, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t28 = (*out_edx);
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
             t29 = (YkWndListItem_Set(XI_CAST(unsigned char *, arg1), 5u, 0x23u, t27, 0x80808080u, t28, (uint32_t *)(uintptr_t)(out_edx)), 0u);

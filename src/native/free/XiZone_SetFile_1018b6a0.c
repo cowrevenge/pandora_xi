@@ -4,12 +4,14 @@
 #include "CMoResource_FindInScope_10072430.h"
 #include "Generator_ClearSubobjectOrSetFlag_10053890.h"
 #include "SetDefault_9XiWeatherFP9XiWeather_native_1018b010.h"
+#include "SqsSePlay_10072290.h"
 #include "XiZone_SetCurrentArea_1018b8d0.h"
 #include "pc_XiArea_RegionLoop_10186d00.h"
 
 void XiZone_SetFile(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x18u;
 uint32_t eax;
@@ -55,7 +57,7 @@ uint32_t eax;
             *out_ecx = arg1;
             *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(4));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x1cu);
-            t1 = pnx_gcall_at(pnx_esp, 0x10072290u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))), 0x2fu, 0u);
+            t1 = SqsSePlay(XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 0x2fu, 0u, 0u, 0u, 0u, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
             t2 = (*out_ecx);
             t3 = (*out_edx);
             if (xi_ld32(XI_PTR(unsigned char *, t1) + (0)) == 0u)
@@ -81,7 +83,7 @@ L_1018b6e7: ;
             *out_esi = (uint32_t)(uintptr_t)(self);
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x8u;
-            (SetDefault_9XiWeatherFP9XiWeather_native(XI_CAST(unsigned char *, loc_c), edx, (pnx_esp - 0x8u), loc_c, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            (SetDefault_9XiWeatherFP9XiWeather_native(XI_CAST(unsigned char *, (*out_ecx)), loc_c, (pnx_esp - 0x8u), loc_c, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t4 = (*out_edx);
             edx = t4;
         }
@@ -147,7 +149,7 @@ L_1018b744: ;
         *out_edx = edx;
         t12 = (XI_GLOBAL(uint32_t, 0x1065cb04u));
         pnx_esp = pnx_sp0_src - 0x8u;
-        t13 = (pc_XiArea_RegionLoop((XI_GLOBAL(uint32_t, 0x10631f24u)), t11, eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t13 = (pc_XiArea_RegionLoop((XI_GLOBAL(uint32_t, 0x10631f24u)), t11, eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t14 = (*out_edx);
         xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-12), (uint32_t)((XI_GLOBAL(uint32_t, 0x1065cb04u))));
         t15 = (XiZone_SetCurrentArea(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x1065cb04u))), (XI_GLOBAL(uint32_t, 0x1065cb04u))), 0u);

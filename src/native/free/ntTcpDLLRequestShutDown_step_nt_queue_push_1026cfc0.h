@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void ntTcpDLLRequestShutDown_step_nt_queue_push(unsigned char *self, uint32_t pnx_sp0_src);
+void ntTcpDLLRequestShutDown_step_nt_queue_push(unsigned char *self, uint32_t pnx_sp0_src, uint32_t *out_ecx);

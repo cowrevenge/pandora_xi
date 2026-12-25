@@ -5,6 +5,7 @@
 #include "fn_103122d6_103122d6.h"
 #include "fn_10313de9_10313de9.h"
 #include "fn_10314d95_10314d95.h"
+#include "sqIOSwapBytes_10292150.h"
 
 uint32_t sqmdPCKHdrSave(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -61,7 +62,7 @@ E_10287d0f:
         *out_ecx = ecx;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-        pnx_gcall_at(pnx_esp, 0x10292150u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg1), 4u, 2u);
+        *out_eax = (sqIOSwapBytes(XI_CAST(unsigned char *, (*out_ecx)), arg1, 4u, 2u, (pnx_esp - 0x10u), arg1, 2u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t4 = (*out_ecx);
         t5 = (*out_edx);
         ecx = t4;
@@ -71,7 +72,7 @@ E_10287d19:
         *out_ecx = ecx;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x0u;
-        t6 = pnx_gcall_at(pnx_esp, 0x10292150u, 0x0u, 0u, 0u, 0u, 8u, (uint32_t)(uintptr_t)(arg1 + 0x10u), 0x10u, 3u, (uint32_t)(uintptr_t)(arg1), 4u, 2u, (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
+        t6 = (sqIOSwapBytes(XI_CAST(unsigned char *, (*out_ecx)), arg1 + 0x10u, 0x10u, 3u, (pnx_esp - 0x24u), arg1 + 0x10u, 3u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t7 = (*out_ecx);
         t8 = (*out_edx);
         eax = t6;
@@ -110,7 +111,7 @@ E_10287d46:
 E_10287d4f:
         *out_eax = eax;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-        t14 = fn_10314d95(XI_CAST(unsigned char *, (*out_ecx)), (XI_GLOBAL(uint32_t, 0x109a2788u)), 0x103b896cu, (*out_eax), 0u, 0u, edx, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        t14 = fn_10314d95(XI_CAST(unsigned char *, (*out_ecx)), (XI_GLOBAL(uint32_t, 0x109a2788u)), 0x103b896cu, 0u, 0u, edx, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         eax = t14;
 E_10287d64: ;
     }

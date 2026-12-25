@@ -5,6 +5,7 @@
 
 void CXiMainToCalc_MakeResult_i(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_edi, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x8u;
@@ -18,7 +19,7 @@ uint32_t eax;
     }
 E_1018d130:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t1 = Mem_AllocObject(XI_CAST(unsigned char *, arg1 * 0x34u), arg1 * 0x34u, 4u, in_edx, (pnx_esp - 0xcu), &pnx_callee_edx);
+    t1 = Mem_AllocObject(XI_CAST(unsigned char *, arg1 * 0x34u), arg1 * 0x34u, 4u, in_edx, (pnx_esp - 0xcu), &pnx_callee_ecx, &pnx_callee_edx);
     eax = t1;
 E_1018d149:
     xi_st32(self + (32), (uint32_t)(eax));
