@@ -8,8 +8,8 @@ void sqshQuadMeshCalcVertexIndices_logic_small_g(uint32_t param, uint32_t in_esi
 {
 *out_esi = param;
 
-    (sqshQuadMeshCalcVertexIndices_logic_small_e(XI_CAST(uint32_t *, in_esi)), 0u);
-    (sqshQuadMeshCalcVertexIndices_logic_small_a(XI_CAST(uint32_t *, in_esi)), 0u);
+    (sqshQuadMeshCalcVertexIndices_logic_small_e(XI_CAST(uint32_t *, param)), 0u);
+    (sqshQuadMeshCalcVertexIndices_logic_small_a(XI_CAST(uint32_t *, param)), 0u);
 
     *out_esi = saved_esi;
 }

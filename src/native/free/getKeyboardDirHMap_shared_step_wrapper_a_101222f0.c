@@ -12,7 +12,7 @@ uint32_t eax;
     uint32_t t2;
 
     *out_edx = in_edx;
-    t1 = (getKeyboardDirHMap_shared_step(4u, &pnx_callee_eax), 0u);
+    t1 = (getKeyboardDirHMap_shared_step(4u, &pnx_callee_eax), pnx_callee_eax);
     t2 = (*out_edx);
     if ((uint8_t)t1 == 0u)
     {

@@ -22,7 +22,7 @@ L_10230e3d: ;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t2 = get_job_level(t1, in_eax);
     t3 = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
-    arg_0x4 = (uint32_t)((uint8_t)t2);
-    return (t2 & 0xffffff00u) | (uint8_t)arg_0x4 >= (uint8_t)t3;
+    xi_st8(XI_PTR(unsigned char *, pnx_sp0_src) + (4), (uint8_t)t2);
+    return (t2 & 0xffffff00u) | (uint8_t)xi_ld32(XI_PTR(unsigned char *, pnx_sp0_src) + (4)) >= (uint8_t)t3;
     return 0u;
 }

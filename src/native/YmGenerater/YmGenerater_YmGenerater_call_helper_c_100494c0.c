@@ -15,7 +15,7 @@ uint32_t eax;
     uint32_t t4;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = CMoGeneratorClone_FindCmdByType(XI_PTRP(unsigned char *, self), 0x72u, edx, (uint32_t *)(uintptr_t)(out_edx));
+    t1 = CMoGeneratorClone_FindCmdByType(XI_PTRP(unsigned char *, self), 0x72u, in_edx, (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_edx);
     if (t1 == 0u)
     {

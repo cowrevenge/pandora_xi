@@ -11,8 +11,8 @@ void NT_NT_SYS_getWorldNameForKita(uint32_t param_1, uint32_t param_2, uint32_t 
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t uVar1;
     if ((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (152)) == 3) {
-        uVar1 = (Name_LookupByKey(param_2, &pnx_callee_eax), 0u);
-        *out_eax = (uint32_t)(uVar1); return;
+        Name_LookupByKey(param_2, &pnx_callee_eax);
+        *out_eax = pnx_callee_eax; return;
       }
       *out_eax = (uint32_t)(0); return;
 /* COW_LIFTED END */

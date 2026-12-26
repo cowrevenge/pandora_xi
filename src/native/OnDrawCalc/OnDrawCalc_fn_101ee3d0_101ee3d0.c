@@ -18,6 +18,9 @@ void OnDrawCalc_fn_101ee3d0(uint32_t param_1, uint32_t param_2, uint32_t param_3
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     (draw_string(param_1, param_2, param_3, param_4, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    *out_eax = pnx_callee_eax;
+    *out_ecx = pnx_callee_ecx;
+    *out_edx = pnx_callee_edx;
       return;
 /* COW_LIFTED END */
 }

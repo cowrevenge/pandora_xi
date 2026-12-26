@@ -10,7 +10,8 @@ void XiEvent_CodeJump(uint32_t param_1, uint32_t in_eax, uint32_t *out_edx)
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint16_t uVar1;
-    uVar1 = (XiEvent_eventgetcode(XI_CAST(uint32_t *, param_1), 1, &pnx_callee_eax), 0u);
+    XiEvent_eventgetcode(XI_CAST(uint32_t *, param_1), 1, &pnx_callee_eax);
+    uVar1 = (uint16_t)(pnx_callee_eax);
       xi_st16(XI_PTR(unsigned char *, param_1) + (598), (uint16_t)(uVar1));
       return;
 /* COW_LIFTED END */

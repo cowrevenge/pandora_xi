@@ -17,7 +17,8 @@ const uint32_t arg = arg_0x4;
     *out_ecx = val;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
 
-    const uint32_t result = (SqgxVertexShaderRelease_compute_indirect_a(XI_CAST(uint32_t *, val), &pnx_callee_eax), 0u);
+    xi_st32(pnx_sp0 + 4u, val);
+    const uint32_t result = (SqgxVertexShaderRelease_compute_indirect_a(XI_CAST(uint32_t *, val), &pnx_callee_eax), pnx_callee_eax);
 
     *out_edx = (*out_edx);
     return result;

@@ -18,7 +18,8 @@ void KaMenuAbilitySelSubA_OnKeyDown_shared_step(uint32_t param_1, uint32_t *out_
          (puVar1 = (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (32)) + iVar2 * 8), puVar1 == (uint32_t)0x0)) {
         *out_eax = (uint32_t)(0); return;
       }
-      uVar3 = (menu_abisortw_fn_10225680(XI_CAST(uint32_t *, param_1), xi_ld32(XI_PTR(unsigned char *, puVar1) + (0)), &pnx_callee_eax, &pnx_callee_edx), 0u);
+      menu_abisortw_fn_10225680(XI_CAST(uint32_t *, param_1), xi_ld32(XI_PTR(unsigned char *, puVar1) + (0)), &pnx_callee_eax, &pnx_callee_edx);
+      uVar3 = pnx_callee_eax;
       *out_eax = (uint32_t)(uVar3); return;
 /* COW_LIFTED END */
 }

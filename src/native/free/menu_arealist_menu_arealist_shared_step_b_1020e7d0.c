@@ -12,7 +12,8 @@ uint32_t eax;
     uint32_t t2;
 
     *out_ecx = (uint32_t)(uintptr_t)(self);
-    t1 = (format_level_range_shared_step(arg1, &pnx_callee_eax), 0u);
+    format_level_range_shared_step(arg1, &pnx_callee_eax);
+    t1 = pnx_callee_eax;
     t2 = (*out_ecx);
     if (t1 != 0u)
     {

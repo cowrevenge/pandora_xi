@@ -13,7 +13,8 @@ void ntTcpDLLCheckError_wrapper(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *
     if ((int32_t)xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (79504)) == 0) {
         *out_eax = (uint32_t)(0); return;
       }
-      uVar1 = (ntTcpDLLCheckError(XI_CAST(uint32_t *, (*out_eax)), &pnx_callee_eax), 0u);
+      ntTcpDLLCheckError(XI_CAST(uint32_t *, (*out_eax)), &pnx_callee_eax);
+      uVar1 = pnx_callee_eax;
       *out_eax = (uint32_t)(uVar1); return;
 /* COW_LIFTED END */
 }

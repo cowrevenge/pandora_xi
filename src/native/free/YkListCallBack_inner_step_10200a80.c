@@ -10,7 +10,8 @@ void YkListCallBack_inner_step(uint32_t param_1, uint32_t *out_eax, uint32_t *ou
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    iVar1 = (YkListCallBack_inner_step_shared_step((*out_eax), &pnx_callee_eax), 0u);
+    YkListCallBack_inner_step_shared_step((*out_eax), &pnx_callee_eax);
+    iVar1 = (int)pnx_callee_eax;
       *out_eax = (uint32_t)(0x10385180u + iVar1 * 8); return;
 /* COW_LIFTED END */
 }

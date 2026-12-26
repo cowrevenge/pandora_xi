@@ -16,7 +16,7 @@ uint32_t edx;
     else
     {
         *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
         fn_10312090((uint32_t)(uintptr_t)(self + 0x1cu), arg1, 0x230u, arg1, (*out_edx), (uint32_t *)(uintptr_t)(out_edx));
         t1 = (*out_edx);
         xi_st8(self + (587), (uint8_t)(0u));

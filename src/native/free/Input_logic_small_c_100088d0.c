@@ -14,7 +14,9 @@ const uint32_t self = 0x104e1c40u;
     *out_ecx = self;
 
     /* Tail call to the target.  The target is thiscall and ends in ret 4. */
-    uint32_t result = (FsKeyboard_just(self, arg, &pnx_callee_eax), 0u);
+    FsKeyboard_just(self, arg, &pnx_callee_eax);
+    uint32_t result = pnx_callee_eax;
+    *out_eax = pnx_callee_eax;
 
     /* Preserve the callee's final edx for the judge. */
     *out_edx = (*out_edx);

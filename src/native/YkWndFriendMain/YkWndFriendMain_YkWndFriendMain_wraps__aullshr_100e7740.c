@@ -17,7 +17,8 @@ low = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(ptr) +
     *out_edx = high;
     *out_ecx = ecx;
 
-    *out_eax = free_aullshr_103152d0(XI_CAST(unsigned char *, (*out_ecx)), (*out_eax), 0u, &pnx_callee_edx);
+    *out_eax = free_aullshr_103152d0(XI_CAST(unsigned char *, (*out_ecx)), (*out_eax), (*out_edx), &pnx_callee_edx);
+    *out_edx = pnx_callee_edx;
 
     return (*out_eax) & 0x3FFu;
     return 0u;

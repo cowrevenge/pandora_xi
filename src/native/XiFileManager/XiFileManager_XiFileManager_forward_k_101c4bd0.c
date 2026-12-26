@@ -8,10 +8,10 @@ uint32_t XiFileManager_XiFileManager_forward_k(struct XiFileManager *self, uint3
     uint32_t pnx_esp = pnx_sp0_src;
     uint32_t new_self = 0u;
 new_self = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(uintptr_t)(self->m_fileImpl))));
-    (void)XiFileImpl_XiFileImpl_request_user_file_delete(XI_CAST(struct XiFileImpl *, new_self), arg1, arg2, arg3, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
+    uint32_t result = XiFileImpl_XiFileImpl_request_user_file_delete(XI_CAST(struct XiFileImpl *, new_self), arg1, arg2, arg3, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx));
 
     /* The tail-called function leaves eax and edx; cow_thiscall updates in_eax/(*out_edx). */
     *out_edx = (*out_edx);
-    return in_eax;
+    return result;
     return 0u;
 }

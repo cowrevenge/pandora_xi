@@ -1,5 +1,5 @@
 {
- "at": "2026-12-26T13:02:10",
+ "at": "2026-12-26T14:02:14",
  "cache": "on",
  "canary": {
   "at": "2026-12-26T12:02:57",
@@ -12,24 +12,24 @@
   }
  },
  "farm": {
-  "eta_hours": 7.3,
-  "provers": 19,
+  "eta_hours": 6.8,
+  "provers": 16,
   "status": {
-   "alive": 20,
-   "at": "2026-12-26T12:58:15",
-   "gold": 4793,
-   "gold_hour": 778,
+   "alive": 23,
+   "at": "2026-12-26T14:01:20",
+   "gold": 5054,
+   "gold_hour": 551,
    "judged": 21011,
    "note": "",
    "paused": false,
    "pid": 35536,
-   "plan_left": 13579,
+   "plan_left": 11707,
    "plan_started": 1798254702.0,
    "plan_total": 15260,
-   "rows_hour": 1858,
+   "rows_hour": 1710,
    "set_aside": 0,
-   "trusted": 4677,
-   "ts": 1798257495.577282,
+   "trusted": 5020,
+   "ts": 1798261280.1181595,
    "workers": 20
   },
   "supervisor": "running"
@@ -38,13 +38,13 @@
  "git": {
   "ahead": 0,
   "branch": "main",
-  "changed": 25,
-  "head": "2d67753cc 2026-12-26T12:23:13+09:00 engine all up: farm 20 of 20 provers on the calls pool, GPU repair lane running on both servers (PRO 6000 and 5090), canary 12 of 12, link_errors 0, failures 0, gol",
+  "changed": 36,
+  "head": "47373d9dd 2026-12-26T13:08:38+09:00 checkpoint 13:08: gold 4812 (trusted 4720) judged 21011",
   "last": {
-   "at": "2026-12-26T12:18:01",
+   "at": "2026-12-26T13:02:11",
    "committed": true,
-   "head": "2d67753cc",
-   "message": "engine all up: farm 20 of 20 provers on the calls pool, GPU repair lane running on both servers (PRO 6000 and 5090), canary 12 of 12, link_errors 0, failures 0, gold 4503",
+   "head": "47373d9dd",
+   "message": "checkpoint 13:08: gold 4812 (trusted 4720) judged 21011",
    "note": "",
    "pushed": true
   }
@@ -53,93 +53,93 @@
  "lane": {
   "running": true,
   "status": {
-   "at": "2026-12-26T13:02:09",
+   "at": "2026-12-26T14:02:13",
    "by_why": {
     "call args": {
      "gold": 0,
-     "tried": 19
+     "tried": 50
     },
     "call count": {
-     "gold": 2,
-     "tried": 65
+     "gold": 3,
+     "tried": 114
     },
     "callee-saved register": {
      "gold": 0,
-     "tried": 39
+     "tried": 94
     },
     "eax": {
-     "gold": 20,
-     "tried": 208
+     "gold": 48,
+     "tried": 549
     },
     "edx": {
-     "gold": 1,
-     "tried": 58
+     "gold": 6,
+     "tried": 151
     },
     "esp": {
      "gold": 0,
-     "tried": 4
+     "tried": 9
     },
     "fault": {
-     "gold": 1,
-     "tried": 80
+     "gold": 2,
+     "tried": 143
     },
     "fpu control word": {
-     "gold": 1,
-     "tried": 12
+     "gold": 2,
+     "tried": 28
     },
     "memory": {
-     "gold": 2,
-     "tried": 87
+     "gold": 9,
+     "tried": 204
     },
     "out-of-region write": {
-     "gold": 0,
-     "tried": 47
+     "gold": 1,
+     "tried": 84
     },
     "st0": {
      "gold": 2,
-     "tried": 2
+     "tried": 4
     }
    },
    "count": {
-    "failed": 114,
-    "gold": 29,
+    "failed": 327,
+    "gold": 73,
     "machinery": 2,
-    "nochange": 468,
+    "nochange": 1003,
     "nosource": 14,
-    "rejected": 8,
-    "sent": 147
+    "rejected": 25,
+    "sent": 403
    },
    "finishing": false,
-   "in_flight": 6,
+   "in_flight": 5,
    "inbox": 0,
    "judges": 6,
    "judges_alive": 6,
    "pid": 35232,
-   "repaired": 29,
+   "repaired": 73,
    "servers": [
     {
-     "calls": 264,
+     "calls": 622,
      "model": "flash",
      "name": "basalt1",
-     "secs": 5247.2,
+     "secs": 12132.1,
      "slots": 2,
-     "tokens": 783229,
+     "tokens": 1864420,
      "up": true,
      "url": "http://127.0.0.1:8092"
     },
     {
-     "calls": 435,
+     "calls": 986,
      "model": "qwen4",
      "name": "basalt2",
-     "secs": 5243.9,
+     "secs": 12273.4,
      "slots": 2,
-     "tokens": 1330123,
+     "tokens": 3020860,
      "up": true,
      "url": "http://127.0.0.1:8091"
     }
    ],
-   "ts": 1798257729.0425067,
-   "waiting": 391
+   "ts": 1798261333.4651701,
+   "waiting": 884
   },
   "trial_judges": 6
  },
@@ -147,17 +147,17 @@
  "note": "",
  "pid": 33204,
  "time": {
-  "calls": 1569,
-  "cl": 3154.7,
-  "compiled": 2916,
-  "control": 11673.4,
-  "link": 2655.9,
-  "lock": 19.3,
-  "rows": 2018,
-  "shared": 49261,
-  "syntax": 1578.4,
-  "total": 43598.9,
-  "trial": 2699.1
+  "calls": 1406,
+  "cl": 2330.6,
+  "compiled": 795,
+  "control": 13387.0,
+  "link": 2367.2,
+  "lock": 8.6,
+  "rows": 1909,
+  "shared": 49637,
+  "syntax": 1534.5,
+  "total": 61863.6,
+  "trial": 5652.7
  },
- "ts": 1798257730.8838212
+ "ts": 1798261334.088186
 }
