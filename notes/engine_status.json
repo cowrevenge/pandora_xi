@@ -1,5 +1,5 @@
 {
- "at": "2026-12-26T22:05:20",
+ "at": "2026-12-26T22:54:14",
  "cache": "on",
  "canary": {
   "at": "2026-12-26T12:02:57",
@@ -13,48 +13,48 @@
  },
  "cores": 16,
  "farm": {
-  "eta_hours": 0.0,
+  "eta_hours": null,
   "provers": 0,
   "status": {
-   "alive": 16,
-   "at": "2026-12-26T21:34:26",
+   "alive": 0,
+   "at": "2026-12-26T22:54:08",
    "gold": 6349,
-   "gold_hour": 159,
+   "gold_hour": 0,
    "judged": 21011,
-   "note": "",
+   "note": "finished",
    "paused": false,
    "pid": 32024,
-   "plan_left": 0,
-   "plan_started": 1798286755.0,
-   "plan_total": 292,
-   "rows_hour": 292,
+   "plan_left": 213,
+   "plan_started": 1798292815.0,
+   "plan_total": 213,
+   "rows_hour": 0,
    "set_aside": 0,
    "trusted": 6318,
-   "ts": 1798288466.8760376,
+   "ts": 1798293248.0288594,
    "workers": 20
   },
-  "supervisor": "running"
+  "supervisor": "down"
  },
- "finishing": false,
+ "finishing": true,
  "git": {
   "ahead": 0,
   "branch": "main",
-  "changed": 10,
-  "head": "e7ee1e617 2026-12-26T20:33:34+09:00 Pandora_XI_True64_v1-918: only true 64-bit code counts. Boxed units are not counted, judged or repaired",
+  "changed": 1,
+  "head": "1d11f7795 2026-12-26T22:06:43+09:00 checkpoint 22:06: true 64-bit gold 1321, boxed 5028 (not counted), judged 21011",
   "last": {
-   "at": "2026-12-26T20:30:21",
+   "at": "2026-12-26T22:05:20",
    "committed": true,
-   "head": "e7ee1e617",
-   "message": "Pandora_XI_True64_v1-918: only true 64-bit code counts. Boxed units are not counted, judged or repaired",
+   "head": "1d11f7795",
+   "message": "checkpoint 22:06: true 64-bit gold 1321, boxed 5028 (not counted), judged 21011",
    "note": "",
    "pushed": true
   }
  },
  "git_pushing": false,
  "lane": {
-  "running": true,
+  "running": false,
   "status": {
-   "at": "2026-12-26T22:05:18",
+   "at": "2026-12-26T22:16:24",
    "blocked": 0,
    "by_why": {
     "call args": {
@@ -112,11 +112,11 @@
     "rejected": 88,
     "sent": 1497
    },
-   "finishing": false,
+   "finishing": true,
    "in_flight": 0,
    "inbox": 0,
    "judges": 6,
-   "judges_alive": 6,
+   "judges_alive": 0,
    "pid": 14108,
    "ready": 0,
    "repaired": 220,
@@ -148,31 +148,31 @@
      "url": "http://127.0.0.1:8091"
     }
    ],
-   "ts": 1798290318.6087775,
+   "ts": 1798290984.5070994,
    "waiting": 0
   },
-  "trial_judges": 6
+  "trial_judges": 0
  },
- "next_push_in_min": 0,
+ "next_push_in_min": 11,
  "note": "",
  "pid": 2436,
  "row_scale": 2.0,
  "threads": 32,
  "time": {
-  "calls": 267,
-  "cl": 160.2,
-  "compiled": 25,
-  "control": 366.2,
-  "link": 204.7,
-  "lock": 2.8,
-  "rows": 326,
-  "run": 1132.0,
-  "self": 310.5,
-  "shared": 1602,
-  "split": 267,
-  "syntax": 137.1,
-  "total": 2037.1,
-  "trial": 88.3
+  "calls": 0,
+  "cl": 0.0,
+  "compiled": 0,
+  "control": 0.0,
+  "link": 0.0,
+  "lock": 0.0,
+  "rows": 0,
+  "run": 0.0,
+  "self": 0.0,
+  "shared": 0,
+  "split": 0,
+  "syntax": 0.0,
+  "total": 0.0,
+  "trial": 0.0
  },
- "ts": 1798290320.5871322
+ "ts": 1798293254.7005577
 }
