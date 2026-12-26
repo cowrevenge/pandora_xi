@@ -16,7 +16,8 @@ void CTkMenuMng_OnCalc_forward_helper_inner_step(uint32_t param_1, uint32_t in_e
     piVar3 = (uint32_t)((int)param_1 + 0xf8);
       iVar4 = 0x1f;
       do {
-        iVar2 = (XiEvent_CodeDeliveryBox_touch_globals_helper(&pnx_callee_eax), 0u);
+        XiEvent_CodeDeliveryBox_touch_globals_helper(&pnx_callee_eax);
+        iVar2 = (int)pnx_callee_eax;
         iVar1 = xi_ld32(XI_PTR(unsigned char *, piVar3) + (0));
         xi_st32(XI_PTR(unsigned char *, piVar3) + (0), (uint32_t)(iVar1 - iVar2));
         if (iVar1 - iVar2 < 0) {

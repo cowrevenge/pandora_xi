@@ -11,7 +11,8 @@ void TexObj_wraps_GetField8(uint32_t param_1, uint32_t *out_eax, uint32_t *out_e
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
     uint32_t piVar2;
-    piVar2 = (uint32_t)(TexMgr_GetField8((*out_ecx), &pnx_callee_eax), 0u);
+    TexMgr_GetField8((*out_ecx), &pnx_callee_eax);
+    piVar2 = pnx_callee_eax;
       iVar1 = xi_ld32(XI_PTR(unsigned char *, piVar2) + (0));
       while( 1 ) {
         if (iVar1 == 0) {

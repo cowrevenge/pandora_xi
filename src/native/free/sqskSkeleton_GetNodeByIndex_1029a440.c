@@ -8,7 +8,7 @@ void sqskSkeleton_GetNodeByIndex(uint32_t param_1, uint32_t param_2, uint32_t *o
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    if ((((param_1 == 0) || (iVar1 = (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (28)), iVar1 == 0)) || (param_2 < 0)) ||
+    if ((((param_1 == 0) || (iVar1 = (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (28)), iVar1 == 0)) || ((int32_t)param_2 < 0)) ||
          (((int32_t)((int32_t)xi_ld32(XI_PTR(unsigned char *, iVar1) + (40))) <= (int32_t)(param_2)))) {
         *out_eax = (uint32_t)(0); return;
       }

@@ -9,7 +9,7 @@ void YkJpeg_YkJpeg_PutBytes(uint32_t param_1, uint32_t param_2, uint32_t param_3
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
     iVar1 = 0;
-      if (0 < param_3) {
+      if (0 < (int32_t)param_3) {
         do {
           if ((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (16)) <= (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (12))) {
             return;

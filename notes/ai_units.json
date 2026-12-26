@@ -53,6 +53,18 @@
   "ts": "2026-12-26T15:54:33",
   "was": "fault"
  },
+ "100299c0": {
+  "attempt": 1,
+  "file": "src/native/free/MathVector_ReturnThis_on_static_object_e_100299c0.c",
+  "hsha": "208ece5059defa60d76a5809ebcca662d96bce44",
+  "inc": {
+   "MathVector_ReturnThis_10027990.h": "7a482b4eb269b6ab909a72c877169a3413b0eea3"
+  },
+  "model": "flash",
+  "sha": "3bfe6861c81c16efe77bd74d6ab8ba62e2802697",
+  "ts": "2026-12-26T18:49:28",
+  "was": "fault"
+ },
  "10029db0": {
   "attempt": 1,
   "file": "src/native/KzObject/KzObject_KzObject_deleting_dtor_10029db0.c",
@@ -98,6 +110,30 @@
   "ts": "2026-12-26T13:51:21",
   "was": "memory"
  },
+ "1003ab10": {
+  "attempt": 1,
+  "file": "src/native/free/TexObj_wraps_GetField8_1003ab10.c",
+  "hsha": "674af11273d3247a948f25230d5b59927bc23ad9",
+  "inc": {
+   "TexMgr_GetField8_1003aab0.h": "3c0c2d75a8e81ca4afeb9624a62c6994e3a3b814"
+  },
+  "model": "flash",
+  "sha": "7c8e2f757733d136cb1f43d059cdada18ae78f22",
+  "ts": "2026-12-26T18:43:17",
+  "was": "fault"
+ },
+ "1003ae50": {
+  "attempt": 1,
+  "file": "src/native/free/TexMgr_GetField8_wrapper_1003ae50.c",
+  "hsha": "9700396356ba911b7bcbee09c57abb6a3e9bbd68",
+  "inc": {
+   "TexMgr_GetField8_1003aab0.h": "3c0c2d75a8e81ca4afeb9624a62c6994e3a3b814"
+  },
+  "model": "flash",
+  "sha": "357b9a58323bc69841ed8d824208d316ee9ed873",
+  "ts": "2026-12-26T18:52:43",
+  "was": "fault"
+ },
  "1003b430": {
   "attempt": 1,
   "file": "src/native/CYyVbMng/CYyVbMng_CYyVbMng_deleting_dtor_1003b430.c",
@@ -124,6 +160,18 @@
   "sha": "aa61d5be984f7f6fc983eeae7d224e851be2a10b",
   "ts": "2026-12-26T16:12:54",
   "was": "call args"
+ },
+ "100474d0": {
+  "attempt": 1,
+  "file": "src/native/free/YmSoundElem_DisableEffect_100474d0.c",
+  "hsha": "b53acce2cd9c07d8c91a0c4a38819b6eff5ef452",
+  "inc": {
+   "CAcc_fn_10009e00_10009e00.h": "2bb2d648fc5eaf8dbda9d6ad67e9e2f9336c7b3c"
+  },
+  "model": "flash",
+  "sha": "997631b92d45c2a5273a2b0b048775964388a933",
+  "ts": "2026-12-26T18:53:29",
+  "was": "fault"
  },
  "100494c0": {
   "attempt": 1,
@@ -638,6 +686,16 @@
   "ts": "2026-12-26T16:29:55",
   "was": "memory"
  },
+ "100fe150": {
+  "attempt": 1,
+  "file": "src/native/free/item_info_format_imbue_puzzle_line_inner_step_shared_step_inner_step_100fe150.c",
+  "hsha": "67947073fb60b29aca5305d378224d5bafc118c9",
+  "inc": {},
+  "model": "qwen4",
+  "sha": "9333e989ed7343d64c3750f76bfe6a4c8a70994d",
+  "ts": "2026-12-26T18:37:02",
+  "was": "memory"
+ },
  "100fe910": {
   "attempt": 1,
   "file": "src/native/free/CTkInspect_OnDrawCalc_a_step_gcItemIndex_shared_step_100fe910.c",
@@ -998,6 +1056,16 @@
   "ts": "2026-12-26T13:04:47",
   "was": "memory"
  },
+ "1015aab0": {
+  "attempt": 1,
+  "file": "src/native/free/GetStrSKILL_1015aab0.c",
+  "hsha": "eea1cd82db65f70205751188be9de77fe59a442a",
+  "inc": {},
+  "model": "flash",
+  "sha": "d6ccc34eb8d8b5608a455a54adff0fc79696340e",
+  "ts": "2026-12-26T18:42:55",
+  "was": "memory"
+ },
  "1015ec20": {
   "attempt": 1,
   "file": "src/native/free/CTkMenuMng_SetMenuPhase_1015ec20.c",
@@ -1079,6 +1147,18 @@
   "ts": "2026-12-26T15:23:40",
   "was": "memory"
  },
+ "101918a0": {
+  "attempt": 1,
+  "file": "src/native/free/FsCSKLogic__getSJIS_101918a0.c",
+  "hsha": "dc3b35c65dcb083aba8df37f76580650d8e37166",
+  "inc": {
+   "getRow_10FsCSKLogicFi18fsCSKKeyboardState14fsCSKSelection_native_10191620.h": "a8f5d938ed82688d4f5cba61b5f47caeeb7c9418"
+  },
+  "model": "flash",
+  "sha": "44b08b77ff0018ac0a00ee47aac1e73a4582d372",
+  "ts": "2026-12-26T18:53:13",
+  "was": "fault"
+ },
  "10196b10": {
   "attempt": 1,
   "file": "src/native/menu_conf2win/menu_conf2win_fn_10196b10_10196b10.c",
@@ -1123,6 +1203,16 @@
   "sha": "49724b23066933578813d48adda3f18435c85055",
   "ts": "2026-12-26T17:16:28",
   "was": "eax"
+ },
+ "101a78a0": {
+  "attempt": 1,
+  "file": "src/native/free/macro_do_system_message_show_formatted_step_macro_do_gcItemMaxSpaceGet_b_101a78a0.c",
+  "hsha": "30a2dbcf62465bcde10a0ba31ee2395c9e46a292",
+  "inc": {},
+  "model": "flash",
+  "sha": "f54ebad444b47fa6800e6692727f2f652323874b",
+  "ts": "2026-12-26T18:36:50",
+  "was": "memory"
  },
  "101a85d0": {
   "attempt": 1,
@@ -1223,6 +1313,16 @@
   "ts": "2026-12-26T12:55:20",
   "was": "st0"
  },
+ "101d09e0": {
+  "attempt": 1,
+  "file": "src/native/YkJpeg/YkJpeg_YkJpeg_PutBytes_101d09e0.c",
+  "hsha": "354ef266f75b6cc16d01af69bdae72ea03de202d",
+  "inc": {},
+  "model": "qwen4",
+  "sha": "5c8c3f931b99d01af20704ecf090e23c1a40b268",
+  "ts": "2026-12-26T18:41:11",
+  "was": "fault"
+ },
  "101d3290": {
   "attempt": 1,
   "file": "src/native/YkMyroom/YkMyroom_YkMyroom_is_own_mog_house_101d3290.c",
@@ -1258,6 +1358,16 @@
   "sha": "46733d89bc75e6194d16d8d520052f861ef60c48",
   "ts": "2026-12-26T14:20:50",
   "was": "memory"
+ },
+ "101e15c0": {
+  "attempt": 1,
+  "file": "src/native/YkWndCombine/YkWndCombine_fn_101e15c0_101e15c0.c",
+  "hsha": "da09e91f4d7b5115e0daafa8490c109317658fb0",
+  "inc": {},
+  "model": "qwen4",
+  "sha": "2fd4bf8d7b8c95755ca88433d24109616b7f4bc1",
+  "ts": "2026-12-26T18:43:04",
+  "was": "fault"
  },
  "101e1b10": {
   "attempt": 1,
@@ -1304,6 +1414,18 @@
   "ts": "2026-12-26T17:37:10",
   "was": "edx"
  },
+ "10202c30": {
+  "attempt": 1,
+  "file": "src/native/free/YkPartyListBase_OnInitialUpdatePrimitive_10202c30.c",
+  "hsha": "300d0dcdbb09b0c7a0c072fc93985883e86ba126",
+  "inc": {
+   "get_font_by_index_101c8c30.h": "493cab33c070b4f975548f313562081891269d0b"
+  },
+  "model": "qwen4",
+  "sha": "9d34bf72d3d695dfcc0dddf533632c6bc6baddf0",
+  "ts": "2026-12-26T18:49:27",
+  "was": "fault"
+ },
  "10204f70": {
   "attempt": 1,
   "file": "src/native/YkWndPartyLeader1/YkWndPartyLeader1_fn_10204f70_10204f70.c",
@@ -1321,6 +1443,18 @@
   "sha": "9caf3b04f80142ca79036ebeb2551d04ac9ac82e",
   "ts": "2026-12-26T12:26:52",
   "was": "call count"
+ },
+ "102053d0": {
+  "attempt": 1,
+  "file": "src/native/YkWndPartyLeader1/YkWndPartyLeader1_YkWndPartyLeader1_wraps_GetPartyInfo_102053d0.c",
+  "hsha": "8069b7a0712e568eedfd170d237bdb471cb65aa9",
+  "inc": {
+   "YkPartyListBase_GetPartyInfo_10203120.h": "dae41dffc250bf83b83cecb520a9d449271b7d59"
+  },
+  "model": "qwen4",
+  "sha": "85be223836dbcb587a9305d5e219fe0f54815b5b",
+  "ts": "2026-12-26T18:40:39",
+  "was": "fault"
  },
  "10207990": {
   "attempt": 1,
@@ -1376,6 +1510,18 @@
   "ts": "2026-12-26T14:56:00",
   "was": "eax"
  },
+ "102250f0": {
+  "attempt": 1,
+  "file": "src/native/free/CTkMenuMng_OnCalc_forward_helper_inner_step_102250f0.c",
+  "hsha": "ff65f68991fa7a645e9c9d6c030e73b90083ed96",
+  "inc": {
+   "XiEvent_CodeDeliveryBox_touch_globals_helper_10014d60.h": "7ced18581021c22656e3b7c64ae25abc0ab9de0e"
+  },
+  "model": "qwen4",
+  "sha": "7eca8ec050b96ddc3de436bec2ed6b797ed9b917",
+  "ts": "2026-12-26T18:35:42",
+  "was": "memory"
+ },
  "10225220": {
   "attempt": 1,
   "file": "src/native/free/MenuPanels_ComputeDelta_10225220.c",
@@ -1411,6 +1557,16 @@
   "sha": "42a898d39a782d0e50919838cea3bedfe45d9136",
   "ts": "2026-12-26T14:49:23",
   "was": "memory"
+ },
+ "1022c730": {
+  "attempt": 1,
+  "file": "src/native/menu_miss00/menu_miss00_fn_1022c730_1022c730.c",
+  "hsha": "ca35a15f95c98f1c9ebf3281ea84b510ce597e10",
+  "inc": {},
+  "model": "flash",
+  "sha": "0d01f3d30d8dc0b6cde71d5192e3ab130ddf868c",
+  "ts": "2026-12-26T18:38:10",
+  "was": "fault"
  },
  "1022c770": {
   "attempt": 1,
@@ -1556,6 +1712,18 @@
   "ts": "2026-12-26T13:13:16",
   "was": "edx"
  },
+ "1026a160": {
+  "attempt": 1,
+  "file": "src/native/free/CMediaType_ctor_from_major_type_1026a160.c",
+  "hsha": "e316bec415aa92e2c2944c6c82db2cff3c5f3c67",
+  "inc": {
+   "CMediaType_InitMediaType_1026a510.h": "3724d0ad86e5f50a59aaf6f7432ef9d701d6c069"
+  },
+  "model": "qwen4",
+  "sha": "d8db31bfb6de902cbd33891429804328e1b2e69d",
+  "ts": "2026-12-26T18:53:02",
+  "was": "fault"
+ },
  "102746e0": {
   "attempt": 1,
   "file": "src/native/free/SqVec_Length_102746e0.c",
@@ -1564,6 +1732,26 @@
   "sha": "134ddd8fa3bdf93e7f3c5641f9aae568af46a7eb",
   "ts": "2026-12-26T12:25:31",
   "was": "fpu control word"
+ },
+ "1027a8c0": {
+  "attempt": 1,
+  "file": "src/native/free/SqBoneTransform_ComputeTransform_shared_step_1027a8c0.c",
+  "hsha": "a0dbd4dde4433dbdf84834a62153a3aa42c301e3",
+  "inc": {},
+  "model": "flash",
+  "sha": "82e2146f61d1cd727cfa6345b8833fc212a3de8c",
+  "ts": "2026-12-26T18:35:44",
+  "was": "memory"
+ },
+ "1027d290": {
+  "attempt": 1,
+  "file": "src/native/free/SqmoFrameChannel_in_file_sqmoFrameChannel_b_wrapper_shared_step_1027d290.c",
+  "hsha": "e52ecb999db30c3bf7b6f6e8dda6c6d33659816c",
+  "inc": {},
+  "model": "qwen4",
+  "sha": "3eaaec48403a83dc9fefedcb3499a9dd96d57808",
+  "ts": "2026-12-26T18:57:47",
+  "was": "fault"
  },
  "10283e50": {
   "attempt": 1,
@@ -1583,6 +1771,16 @@
   "ts": "2026-12-26T14:54:29",
   "was": "memory"
  },
+ "102934e0": {
+  "attempt": 1,
+  "file": "src/native/free/SqmoPlaybackChannel_switch_routine_102934e0.c",
+  "hsha": "8cb91a327a3d54c3f300e203d02ea8692eeb6c32",
+  "inc": {},
+  "model": "flash",
+  "sha": "58981fdee46a0f24e1a5a3968c82e771a0b0b0bf",
+  "ts": "2026-12-26T18:40:52",
+  "was": "memory"
+ },
  "102960b0": {
   "attempt": 3,
   "file": "src/native/free/sqmoChannelMotion_logic_small_a_102960b0.c",
@@ -1591,6 +1789,16 @@
   "sha": "087a481d4ecfd6410e604dbaed1527b2c03b6d41",
   "ts": "2026-12-26T13:59:28",
   "was": "memory"
+ },
+ "1029a440": {
+  "attempt": 1,
+  "file": "src/native/free/sqskSkeleton_GetNodeByIndex_1029a440.c",
+  "hsha": "4570110f543db2b0f58476da52c750bed65c2c5a",
+  "inc": {},
+  "model": "qwen4",
+  "sha": "649f86aea2a7e177dfe683665ddeb9b98fd5231c",
+  "ts": "2026-12-26T18:36:28",
+  "was": "fault"
  },
  "102a1e40": {
   "attempt": 1,
@@ -1610,6 +1818,16 @@
   "ts": "2026-12-26T16:56:02",
   "was": "eax"
  },
+ "102bc4a0": {
+  "attempt": 1,
+  "file": "src/native/free/sqshQuadMeshCalcVertexIndices_logic_small_b_102bc4a0.c",
+  "hsha": "cee04229226befcd2cdec4d78796009802b96314",
+  "inc": {},
+  "model": "flash",
+  "sha": "e00a7761d7e0a27686038212a3920314bca93091",
+  "ts": "2026-12-26T18:34:14",
+  "was": "memory"
+ },
  "102bc540": {
   "attempt": 1,
   "file": "src/native/free/sqshQuadMeshCalcVertexIndices_logic_small_g_102bc540.c",
@@ -1618,6 +1836,16 @@
   "sha": "f5ff1e812546379dccb7110574125674fcf6fea3",
   "ts": "2026-12-26T13:41:11",
   "was": "fault"
+ },
+ "102c26c3": {
+  "attempt": 1,
+  "file": "src/native/free/png_do_read_intrapixel_102c26c3.c",
+  "hsha": "07fedc8be56b57b9abeebc13bad8e6990284932d",
+  "inc": {},
+  "model": "qwen4",
+  "sha": "27e3d78e206287315784af62e55349cc6ab14cc7",
+  "ts": "2026-12-26T18:37:14",
+  "was": "memory"
  },
  "102d2f88": {
   "attempt": 1,

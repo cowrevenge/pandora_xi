@@ -10,7 +10,7 @@ void SqmoFrameChannel_in_file_sqmoFrameChannel_b_wrapper_shared_step(uint32_t pa
     int iVar1;
     int iVar2;
     iVar2 = 0;
-      if (0 < param_4) {
+      if (0 < (int)param_4) {
         do {
           if ((int8_t)xi_ld8(XI_PTR(unsigned char *, iVar2 + param_3)) == '\0') {
             iVar1 = (int32_t)xi_ld32(XI_PTR(unsigned char *, param_5 + iVar2 * 4));

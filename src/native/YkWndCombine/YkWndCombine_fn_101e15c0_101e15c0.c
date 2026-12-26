@@ -18,7 +18,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     *out_eax = pnx_gcall_at(pnx_esp, 0x100dc130u, 0x2u, 0u, (uint32_t)(uintptr_t)(self), 0u, 0u);
 
     /* mov edx, dword ptr [esi + 0x74] */
-    const uint32_t edx = xi_ld32(XI_PTR(unsigned char *, in_esi) + (116));
+    const uint32_t edx = xi_ld32(XI_PTR(unsigned char *, *out_esi) + (116));
 
     /* pop esi */
     *out_esi = arg_0x4;

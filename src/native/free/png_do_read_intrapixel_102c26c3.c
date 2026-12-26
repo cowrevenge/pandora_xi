@@ -29,6 +29,7 @@ uint32_t eax;
             {
                 if ((uint8_t)ecx != 2u) goto L_102c2726;
                 arg_0x4 = (uint32_t)(6u);
+                xi_st32(pnx_sp0 + (4), (uint32_t)(6u));
 L_102c272e: ;
                 if (edi != 0u)
                 {
@@ -39,6 +40,7 @@ L_102c273d: ;
                     t4 = xi_ld8(XI_PTR(unsigned char *, eax) + (-1));
                     t5 = xi_ld8(XI_PTR(unsigned char *, eax) + (0));
                     arg_0x8 = (uint32_t)(t3);
+                    xi_st32(pnx_sp0 + (8), (uint32_t)(t3));
                     t6 = (uint16_t)(t2 + (t4 << 8u | t5));
                     xi_st8(XI_PTR(unsigned char *, eax) + (0), (uint8_t)((uint8_t)t6));
                     t7 = arg_0x8;
@@ -87,5 +89,6 @@ L_102c26eb: ;
 L_102c2726: ;
     if ((uint8_t)ecx != 6u) goto L_102c2781;
     arg_0x4 = (uint32_t)(8u);
+    xi_st32(pnx_sp0 + (4), (uint32_t)(8u));
     goto L_102c272e;
 }

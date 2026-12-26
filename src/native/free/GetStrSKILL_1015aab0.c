@@ -71,7 +71,7 @@ uint32_t eax;
     xi_st16(pnx_sp0 + (-1544), (uint16_t)(2u));
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x650u);
+    pnx_esp = pnx_sp0_src - 0x60cu;
     t1 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xcu, 0x18u);
     t2 = (*out_ecx);
     t3 = (*out_edx);

@@ -18,7 +18,7 @@ uint32_t eax;
     uint32_t t3;
     t1 = arg_0x4;
     t2 = arg_0x8;
-    arg_0x4 = (uint32_t)(0u);
+    xi_st8(XI_PTR(unsigned char *, pnx_sp0_src) + (4), (uint8_t)(0u));
     if ((uint16_t)arg3 == 0u)
     {
         eax = t1 & 0xffffff00u;
@@ -40,8 +40,8 @@ L_100fe178: ;
         ecx = 8u;
         ebp = ebp + 1u;
     }
-    t3 = arg_0x4;
-    arg_0x8 = (uint32_t)(ecx + 0xffffu);
+    t3 = xi_ld8(XI_PTR(unsigned char *, pnx_sp0_src) + (4));
+    xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (8), (uint32_t)(ecx + 0xffffu));
     if ((uint8_t)((uint8_t)edx + 1u) < 6u)
     {
         eax = (eax & 0xffffff00u) | (uint8_t)((uint8_t)eax * 2u | (((ecx + 0xffffu & 0x1fu) != 0u ? t3 >> (ecx + 0xffffu & 0x1fu) : t3) & 1u));
@@ -65,7 +65,7 @@ L_100fe1cb: ;
     esi = esi + 0xffffu;
 L_100fe1da: ;
     if ((uint16_t)esi == 0u) goto L_100fe1f0;
-    ecx = arg_0x8;
+    ecx = xi_ld32(XI_PTR(unsigned char *, pnx_sp0_src) + (8));
     goto L_100fe178;
 L_100fe1b3: ;
     if ((uint8_t)eax < 0xbu) goto L_100fe1c0;

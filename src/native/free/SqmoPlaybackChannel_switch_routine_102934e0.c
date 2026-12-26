@@ -35,7 +35,7 @@ uint32_t eax;
 L_10293515: ;
     ecx = (ecx & 0xffffff00u) | (uint8_t)ecx >> 6u;
 L_10293525: ;
-    arg_0x8 = (uint32_t)(ecx & 1u);
+    xi_st32(pnx_sp0 + 8u, ecx & 1u);
     if ((ecx & 2u) == 0u)
     {
         eax = ecx & 1u;
@@ -43,11 +43,11 @@ L_10293525: ;
     else
     {
         eax = ecx & 1u;
-        arg_0x8 = (uint32_t)(-eax);
+        xi_st32(pnx_sp0 + 8u, -eax);
         eax = -eax;
     }
     *out_edx = arg1;
-    xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, (double)(int32_t)arg_0x8 * (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (16))));
+    xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, (double)(int32_t)xi_ld32(pnx_sp0 + 8u) * (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (16))));
     return eax;
 L_1029351a: ;
     ecx = (ecx & 0xffffff00u) | (uint8_t)ecx >> 4u;

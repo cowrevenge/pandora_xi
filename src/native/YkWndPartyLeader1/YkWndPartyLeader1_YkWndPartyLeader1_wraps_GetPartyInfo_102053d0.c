@@ -13,7 +13,8 @@ void YkWndPartyLeader1_YkWndPartyLeader1_wraps_GetPartyInfo(uint32_t *out_eax, u
     if ((XI_GLOBAL(uint32_t, 0x106643a8u)) == 0) {
         *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(0) & 0xffu)); return;
       }
-      piVar1 = (uint32_t)(YkPartyListBase_GetPartyInfo(&pnx_callee_eax), 0u);
+      YkPartyListBase_GetPartyInfo(&pnx_callee_eax);
+      piVar1 = pnx_callee_eax;
       *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(xi_ld32(XI_PTR(unsigned char *, piVar1) + (0)) != 0) & 0xffu)); return;
 /* COW_LIFTED END */
 }

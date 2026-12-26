@@ -37,7 +37,7 @@ L_101a78f4: ;
     xi_st32(pnx_sp0 + (-60), (uint32_t)(t1));
     xi_st32(pnx_sp0 + (-64), (uint32_t)(arg1));
     *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x44u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
     t2 = pnx_gcall_at(pnx_esp, 0x101a7810u, 0x0u, 0u, 0u, 0u, 8u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(t1), (uint32_t)(uintptr_t)(arg3), (uint32_t)(uintptr_t)(arg4), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(in_ebx), 0u);
     t3 = (*out_edx);
     if ((uint8_t)t2 == 1u) goto L_101a791b;

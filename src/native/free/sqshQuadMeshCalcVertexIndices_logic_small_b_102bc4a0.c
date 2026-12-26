@@ -10,7 +10,7 @@ void sqshQuadMeshCalcVertexIndices_logic_small_b(uint32_t param_1, uint32_t *par
 
     *(uint32_t *)((char *)(param_2) + 0u) = (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (0)));
 ;
-      *(uint8_t *)((char *)(param_2) + 4u) = (uint8_t)(xi_ld8(XI_PTR(unsigned char *, xi_ld8(XI_PTR(unsigned char *, param_1) + (4)) * 4) + (272399200)));
+      *(uint8_t *)((char *)(param_2) + 4u) = (uint8_t)(xi_ld8(XI_PTR(unsigned char *, (int32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, param_1) + (4)) * 4) + (272399200)));
 ;
       return;
 /* COW_LIFTED END */

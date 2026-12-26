@@ -73,6 +73,7 @@ L_1027a91d: ;
     t12 = xi_ld32(XI_PTR(unsigned char *, 0x103b4080u + edx * 4u));
     t13 = xi_ld32(XI_PTR(unsigned char *, 0x103b4080u + xi_ld32(XI_PTR(unsigned char *, 0x103b4080u + edx * 4u)) * 4u));
     d14 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, ecx + edx * 0x14u)) - xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, ecx + xi_ld32(XI_PTR(unsigned char *, 0x103b4080u + xi_ld32(XI_PTR(unsigned char *, 0x103b4080u + edx * 4u)) * 4u)) * 0x14u)) + (double)xi_ldf32(XI_PTR(unsigned char *, ecx + xi_ld32(XI_PTR(unsigned char *, 0x103b4080u + edx * 4u)) * 0x14u)))) + (XI_GLOBAL(double, 0x1032a100u)));
+    xi_st32(pnx_sp0 + (8), (uint32_t)(t11));
     arg_0x8 = (uint32_t)(t11);
     if (!((double)xi_ldf32(XI_PTR(unsigned char *, t11) + (0)) < (double)xi_ldf32(XI_PTR(unsigned char *, t10) + (0))))
     {
