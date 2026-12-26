@@ -321,7 +321,7 @@ entry	state	tier	needs	file
 10028b70	true64	gold	-	free/YmGetMemSize_10028b70.c
 100293d0	true64	gold	-	free/YmMcb_noop_indirect_100293d0.c
 100293e0	true64	gold	-	free/YmMcb_noop_indirect_a_100293e0.c
-10029900	true64	fail	-	free/MathVector_Nop_on_static_object_b_10029900.c
+10029900	true64	gold	-	free/MathVector_Nop_on_static_object_b_10029900.c
 10029940	true64	gold	-	free/MathVector_Nop_on_static_object_c_10029940.c
 10029980	true64	gold	-	free/MathVector_Nop_on_static_object_d_10029980.c
 100299a0	true64	gold	-	free/KzOSM_empty_a_100299a0.c
@@ -477,7 +477,7 @@ entry	state	tier	needs	file
 1004e620	true64	gold	-	free/ElemIdle_11YmGeneraterFP6YmElem_get_member_helper_e_1004e620.c
 100527b0	true64	gold	-	free/GeneratorClone_GetByte_100527b0.c
 100527c0	true64	fail	-	free/GeneratorClone_SetDwords_100527c0.c
-100527e0	true64	timeout	-	free/ElemGenerate_11YmGeneraterFP6YmElem_call_helper_helper_100527e0.c
+100527e0	true64	fail	-	free/ElemGenerate_11YmGeneraterFP6YmElem_call_helper_helper_100527e0.c
 100527f0	true64	gold	-	free/GeneratorClone_ReturnThis_100527f0.c
 10052800	true64	gold	-	free/GeneratorClone_Set3Dwords_10052800.c
 10052820	true64	fail	-	free/GeneratorClone_SubInto_10052820.c
@@ -3799,7 +3799,7 @@ entry	state	tier	needs	file
 10323f01	true64	gold	-	free/free_crtGetStringTypeW_seh_filter_10323f01_10323f01.c
 10323f5e	true64	-	-	free/free_crtGetStringTypeW_seh_filter_b_10323f5e_10323f5e.c
 10324be5	true64	gold	-	free/free_matherr_10324be5_10324be5.c
-10325b9e	true64	fail	-	free/fn_10325b9e_10325b9e.c
+10325b9e	true64	gold	-	free/fn_10325b9e_10325b9e.c
 10325ec0	true64	-	-	free/free_shl_12_10325ec0_10325ec0.c
 10325eee	true64	gold	-	free/free_shr_12_10325eee_10325eee.c
 1032675e	true64	gold	-	free/free_crtGetLocaleInfoW_seh_filter_1032675e_1032675e.c

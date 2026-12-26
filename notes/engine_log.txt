@@ -105,37 +105,14 @@
 12-27 02:00:12   git: committed "checkpoint 02:00: true 64-bit gold 3075, boxed 3406 (not counted), judged 21011"
 12-27 02:00:12   git: pushing 1 commit(s) to origin main
 12-27 02:00:16   git: committed, pushed
+12-27 02:58:45 checkpoint: 9981 rows carry a FAIL line; committing and pushing
+12-27 02:58:45   git: recounting the README board (tools/status.py --no-build)
+12-27 03:00:54   git: adding changes
+12-27 03:00:56   git: committed "checkpoint 03:00: true 64-bit gold 3074, boxed 3406 (not counted), judged 21011"
+12-27 03:00:56   git: pushing 1 commit(s) to origin main
+12-27 03:00:59   git: committed, pushed
 
 == farm supervisor (last 120 lines) ==
-  pool pool_boot_unjudged256 worker 19: 1 rows
-  reservoir holds 2423 rows
-drain230: pool 2423 rows across 20 workers
-   worker 0: 21 rows -> pool_w0.json
-   worker 1: 21 rows -> pool_w1.json
-   worker 2: 21 rows -> pool_w2.json
-   worker 3: 20 rows -> pool_w3.json
-   worker 4: 20 rows -> pool_w4.json
-   worker 5: 20 rows -> pool_w5.json
-   worker 6: 20 rows -> pool_w6.json
-   worker 7: 325 rows -> pool_w7.json
-   worker 8: 325 rows -> pool_w8.json
-   worker 9: 324 rows -> pool_w9.json
-   worker 10: 324 rows -> pool_w10.json
-   worker 11: 324 rows -> pool_w11.json
-   worker 12: 324 rows -> pool_w12.json
-   worker 13: 324 rows -> pool_w13.json
-   worker 14: 2 rows -> pool_w14.json
-   worker 15: 2 rows -> pool_w15.json
-   worker 16: 2 rows -> pool_w16.json
-   worker 17: 2 rows -> pool_w17.json
-   worker 18: 1 rows -> pool_w18.json
-   worker 19: 1 rows -> pool_w19.json
-  relaunched worker 1 on 4 rows of the shared plan (pid 31496)
-  relaunched worker 3 on 10 rows of the shared plan (pid 31368)
-  relaunched worker 4 on 145 rows of the shared plan (pid 17616)
-  relaunched worker 5 on 141 rows of the shared plan (pid 33456)
-  relaunched worker 6 on 138 rows of the shared plan (pid 13108)
-  relaunched worker 14 on 134 rows of the shared plan (pid 19432)
   relaunched worker 15 on 132 rows of the shared plan (pid 14820)
   relaunched worker 16 on 128 rows of the shared plan (pid 8724)
   relaunched worker 17 on 124 rows of the shared plan (pid 17256)
@@ -227,6 +204,35 @@ drain230: pool 2423 rows across 20 workers
   481 rows still carry an old stamp but nothing changed since they were asked: not asked again
   plan finished, new plan: 1 rows
   merge +0 new / 0 updated / 43 machinery answers kept out | gold 6481 (trusted 6458) judged 21011 | last hour: 27 rows booked, 0 of them gold | 0 rows left in the plan | 0 of 20 workers alive
+  calls: 11835 calling units hold a verdict older than their code; 1151 can pass now and go first, 10684 wait on a callee that is not gold yet
+  true 64-bit only: 141 of 11835 rows may be judged, 11694 still hold 32-bit addresses (notes/true64.tsv)
+  pool calls worker 0: 20 rows
+  pool calls worker 1: 20 rows
+  pool calls worker 2: 20 rows
+  pool calls worker 3: 20 rows
+  pool calls worker 4: 20 rows
+  pool calls worker 5: 20 rows
+  pool calls worker 6: 20 rows
+  stale: 385 rows had a callee proven to move, 1295 gold, 12142 other to re-ask (callee stamp on)
+  true 64-bit only: 313 of 13822 rows may be judged, 13509 still hold 32-bit addresses (notes/true64.tsv)
+  pool stale worker 7: 25 rows
+  pool stale worker 8: 25 rows
+  pool stale worker 9: 25 rows
+  pool stale worker 10: 25 rows
+  pool stale worker 11: 24 rows
+  pool stale worker 12: 24 rows
+  pool stale worker 13: 24 rows
+  true 64-bit only: 190 of 649 rows may be judged, 459 still hold 32-bit addresses (notes/true64.tsv)
+  pool pool_boot_unjudged256 worker 14: 2 rows
+  pool pool_boot_unjudged256 worker 15: 2 rows
+  pool pool_boot_unjudged256 worker 16: 2 rows
+  pool pool_boot_unjudged256 worker 17: 2 rows
+  pool pool_boot_unjudged256 worker 18: 1 rows
+  pool pool_boot_unjudged256 worker 19: 1 rows
+  2 rows still carry an old stamp but nothing changed since they were asked: not asked again
+  plan finished, new plan: 322 rows
+  merge +0 new / 0 updated / 43 machinery answers kept out | gold 6481 (trusted 6458) judged 21011 | last hour: 35 rows booked, 23 of them gold | 288 rows left in the plan | 0 of 20 workers alive
+  merge +0 new / 320 updated / 43 machinery answers kept out | gold 6483 (trusted 6460) judged 21011 | last hour: 322 rows booked, 172 of them gold | 0 rows left in the plan | 14 of 20 workers alive
 
 == repair lane (last 80 lines) ==
 18:03:07 finish asked: requests and trials in flight complete, nothing new starts
