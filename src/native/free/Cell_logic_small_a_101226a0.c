@@ -13,8 +13,9 @@ void Cell_logic_small_a(uint32_t param_1, uint32_t in_esi, uint32_t *out_eax, ui
     char cVar1;
     cVar1 = Cell_switch_routine_k(param_1);
       if (cVar1 == '\0') {
-        cVar1 = (Cell_switch_routine_l(in_esi, &pnx_callee_eax), 0u);
-        if (cVar1 == '\0') {
+        Cell_switch_routine_l(in_esi, &pnx_callee_eax);
+        *out_eax = pnx_callee_eax;
+        if (((char)pnx_callee_eax) == '\0') {
           *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(0) & 0xffu)); return;
         }
       }

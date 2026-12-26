@@ -9,7 +9,7 @@ const uint32_t handle = xi_ld32(self + (4));
 
     *out_eax = pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(handle));
 
-    const uint32_t result = (eax != 0u) ? 1u : 0xFFFFFFFFu;
+    const uint32_t result = (*out_eax != 0u) ? 1u : 0xFFFFFFFFu;
 
     *out_edx = (*out_edx);
     return result;

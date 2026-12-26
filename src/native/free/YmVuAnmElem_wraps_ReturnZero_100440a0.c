@@ -47,7 +47,7 @@ E_100440a7:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(t6));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
 
-    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t6) + (0))) + (44))), 0x10u, 0u, 0u, 0u, 6u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t6) + (0))), (uint32_t)(uintptr_t)(t6), (uint32_t)(uintptr_t)(t4 * t3), (uint32_t)(uintptr_t)(t5), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))), 0x1000u);
+    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t6) + (0))) + (44))), 0x10u, 0u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t6) + (0))), 0u, 5u, (uint32_t)(uintptr_t)(t6), (uint32_t)(uintptr_t)(t4 * t3), (uint32_t)(uintptr_t)(t5), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))), 0x1000u);
 E_100440db:
     *out_esi = xi_ld32(pnx_sp0 + (-4));
     *out_edi = xi_ld32(pnx_sp0 + (-8));

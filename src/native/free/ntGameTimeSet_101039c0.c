@@ -10,6 +10,7 @@ void ntGameTimeSet(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, ui
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
     iVar1 = pnx_gcall_at(pnx_esp, 0x100dc130u, 0x7u, (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 0u);
+      *out_eax = (uint32_t)iVar1;
       XI_GLOBAL(uint32_t, 0x104e0af8u) = (uint32_t)(param_1 - iVar1);
 ;
       *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;

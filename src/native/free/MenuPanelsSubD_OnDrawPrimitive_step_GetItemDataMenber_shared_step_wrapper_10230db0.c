@@ -14,7 +14,7 @@ uint32_t t1;
 L_10230dbb: ;
     t1 = (arg1 & 0xffff0000u) | (uint16_t)(xi_ld16(XI_PTR(unsigned char *, arg1) + (0)) - 0x2000u);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_shared_step(0u, t1, in_eax, (*out_ecx), in_of, in_pf, in_sf, in_zf, in_eax);
+    t2 = MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_shared_step(0u, t1, in_eax, (*out_ecx), in_of, in_pf, in_sf, in_zf, in_edx);
     return (t2 & 0xffffff00u) | (uint8_t)t2 != 0u;
     return 0u;
 }

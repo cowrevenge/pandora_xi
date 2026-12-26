@@ -8,9 +8,9 @@ uint32_t item_info_format_stat_line_inner_step(uint32_t param, uint32_t eax, uin
 
     if (param == 0x16u)
     {
-        eax += 4u;
+        *out_eax += 4u;
     }
 
-    return eax;
+    return *out_eax;
     return 0u;
 }

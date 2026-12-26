@@ -9,7 +9,7 @@ void RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_step(
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
     iVar1 = 0;
-      if (((param_1 != 0) && (-1 < param_3)) && (param_3 < 8)) {
+      if ((param_1 != 0) && (param_3 < 8u)) {
         if (param_2 == 1) {
           iVar1 = param_1 + 0x2ca24 + param_3 * 0x48;
         }

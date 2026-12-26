@@ -14,7 +14,8 @@ void YkWndPartyLeader1_fn_10204f70(uint32_t in_eax, uint32_t pnx_sp0_src, uint32
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    iVar1 = (CTkInputCtrl_fn_101598b0(XI_CAST(uint32_t *, (*out_ecx)), &pnx_callee_eax), 0u);
+    CTkInputCtrl_fn_101598b0(XI_CAST(uint32_t *, (*out_ecx)), &pnx_callee_eax);
+    iVar1 = (int)pnx_callee_eax;
       if (iVar1 != 0) {
         gcGroupSolicitReqSet(XI_CAST(unsigned char *, (*out_ecx)), xi_ld32(XI_PTR(unsigned char *, iVar1) + (120)), 0, 0, (*out_edx), (pnx_esp - 0x10u), &pnx_callee_ecx, &pnx_callee_edx);
       }

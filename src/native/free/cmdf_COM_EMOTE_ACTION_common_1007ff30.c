@@ -78,7 +78,7 @@ L_1007ff80: ;
     {
         eax = -cf + 1u - cf;
     }
-    arg_0x4 = (uint32_t)(eax);
+    xi_st32(pnx_sp0 + 4u, eax);
 L_1007ff9b: ;
     return 0u;
     return eax;

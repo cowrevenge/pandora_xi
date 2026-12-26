@@ -32,6 +32,7 @@ E_100e572b:
     eax = arg_0x4;
 E_100e5733:
     t1 = xi_ld8(XI_PTR(unsigned char *, eax) + (0));
+    xi_st8(XI_PTR(unsigned char *, pnx_sp0_src + 4u), (uint8_t)(t1 + 1u));
     arg_0x4 = (uint32_t)((uint8_t)(t1 + 1u));
     if ((uint8_t)(t1 + 1u) >= 0x10u) goto L_100e5781;
     edx = (in_edx & 0xffffff00u) | (uint8_t)(t1 + 1u);
@@ -44,6 +45,7 @@ E_100e5740:
         goto L_100e576f;
     }
 E_100e5758:
+    xi_st8(XI_PTR(unsigned char *, pnx_sp0_src + 4u), (uint8_t)((uint8_t)edx + 1u));
     arg_0x4 = (uint32_t)((uint8_t)((uint8_t)edx + 1u));
     if ((uint8_t)((uint8_t)edx + 1u) < 0x10u)
     {
@@ -54,6 +56,7 @@ E_100e5763:
     return 0u;
 L_100e5767: ;
 E_100e5767:
+    xi_st8(XI_PTR(unsigned char *, pnx_sp0_src + 4u), (uint8_t)0u);
     arg_0x4 = (uint32_t)(0u);
     edx = in_edx & 0xffffff00u;
     goto L_100e5740;

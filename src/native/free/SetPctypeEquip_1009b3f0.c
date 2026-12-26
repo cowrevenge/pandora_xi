@@ -14,6 +14,7 @@ uint32_t eax;
     {
         ecx = 0x10480af0u + (uint16_t)arg_0x4 * 4u;
         esi = xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + (uint16_t)arg_0x4 * 4u));
+        xi_st32(pnx_sp0 + 4u, arg2);
         arg_0x4 = (uint32_t)(arg2);
         if (xi_ld8(XI_PTR(unsigned char *, esi) + (239)) == (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, arg2) + (0)))
         {

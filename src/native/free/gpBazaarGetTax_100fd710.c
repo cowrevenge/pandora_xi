@@ -36,7 +36,7 @@ uint32_t eax;
         ecx = 3u;
         edi = (uint32_t)(pnx_sp0_src + (uint32_t)(-16));
 L_100fd752: ;
-        arg_0xc = (uint32_t)(ecx - 1u);
+        xi_st32(pnx_sp0 + 12, (uint32_t)(ecx - 1u));
         if ((int32_t)ecx <= 0) goto L_100fd7ab;
         ecx = ecx - 1u;
         t1 = xi_divu(eax, 0x64u);
@@ -75,7 +75,7 @@ L_100fd77b: ;
                     ecx = ecx + 1u;
                     goto L_100fd77b;
                 }
-                ecx = arg_0xc;
+                ecx = xi_ld32(pnx_sp0 + 12);
             }
         }
         if (esi != 0u)

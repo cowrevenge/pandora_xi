@@ -10,7 +10,7 @@ void FDtHistAttrIter_IsDone(uint32_t *param_1, uint32_t *param_2)
 
     *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0x10332e90u);
 ;
-      *(uint32_t *)((char *)(param_1) + 4u) = (uint32_t)(uintptr_t)(param_2 + 4);
+      *(uint32_t *)((char *)(param_1) + 4u) = (uint32_t)(uintptr_t)((char *)(param_2) + 4u);
 ;
       *(uint32_t *)((char *)(param_1) + 8u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_2) + 20u)));
 ;

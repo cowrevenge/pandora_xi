@@ -22,6 +22,7 @@ uint32_t edx;
         goto L_10160fa0;
     }
     t1 = arg1 * 0x20u + arg2;
+    edx = arg2;
     *out_edx = arg2;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t2 = CTkMenuResource_do_RecvEquipList(XI_CAST(unsigned char *, (*out_ecx)), t1, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));

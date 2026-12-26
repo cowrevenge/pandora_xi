@@ -6,7 +6,9 @@ void XiActor_fn_100852f0(uint32_t in_esi, uint32_t node, uint32_t saved_esi, uin
 {
 *out_esi = (XI_GLOBAL(uint32_t, 0x1047d578u));
 
-    while (in_esi != 0u)
+    node = *out_esi;
+
+    while (node != 0u)
     {
         const uint32_t vtable = xi_ld32(XI_PTR(unsigned char *, node) + (0));
         const uint32_t target = xi_ld32(XI_PTR(unsigned char *, vtable) + (396));
@@ -16,7 +18,8 @@ void XiActor_fn_100852f0(uint32_t in_esi, uint32_t node, uint32_t saved_esi, uin
 
         pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(node));
 
-        *out_esi = xi_ld32(XI_PTR(unsigned char *, in_esi) + (84));
+        node = xi_ld32(XI_PTR(unsigned char *, node) + (84));
+        *out_esi = node;
     }
 
     *out_esi = saved_esi;

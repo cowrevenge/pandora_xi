@@ -13,7 +13,8 @@ void ntGameTimeDiff(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, u
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t uVar1;
-    uVar1 = (ntGameTimeGet((pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    ntGameTimeGet((pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    uVar1 = pnx_callee_eax;
       if (param_1 < uVar1) {
         uVar1 = (param_1 - uVar1) - 1;
         *out_eax = (uint32_t)(~-(uint32_t)(0x7fffffff < uVar1) & uVar1); return;

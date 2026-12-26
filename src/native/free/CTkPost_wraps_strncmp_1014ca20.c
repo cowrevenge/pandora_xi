@@ -27,7 +27,7 @@ uint32_t eax;
         goto L_1014ca50;
     }
 L_1014ca37: ;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t1 = fn_10312980(arg1 + 4u, 0x10371a7cu, 3u, 0u);
     if (t1 == 0u)
     {

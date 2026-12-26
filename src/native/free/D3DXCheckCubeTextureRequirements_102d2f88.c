@@ -15,6 +15,7 @@ void D3DXCheckCubeTextureRequirements(uint32_t param_1, uint32_t param_2, uint32
     uint32_t pnx_callee_esi = 0u;
 *out_edx = param_4;
 *out_eax = CheckTextureRequirements(0u, 0u, param_1, param_2, param_2, 0, param_3, param_5, param_6, 5, in_edi, (*out_edx), in_esi, in_zf, in_ebx, in_edi, in_esi, (pnx_esp - 0x24u), param_1, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+*out_edx = pnx_callee_edx;
 return;
 /* COW_LIFTED END */
 }

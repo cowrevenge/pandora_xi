@@ -5,6 +5,6 @@
 uint32_t XiLiftActor_ResIDToDstFloor(uint32_t pnx_sp0_src, uint32_t arg_0x7)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-return (uint32_t)(arg_0x7) - 0x30u;
+return (uint32_t)(arg_0x7 & 0xffu) - 0x30u;
     return 0u;
 }

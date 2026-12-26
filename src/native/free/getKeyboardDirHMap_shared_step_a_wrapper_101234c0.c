@@ -11,9 +11,11 @@ void getKeyboardDirHMap_shared_step_a_wrapper(uint32_t param_1, uint32_t in_esi,
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     char cVar1;
-    cVar1 = (getKeyboardDirHMap_shared_step_a_wrapper_shared_step(param_1, &pnx_callee_eax), 0u);
+    getKeyboardDirHMap_shared_step_a_wrapper_shared_step(param_1, &pnx_callee_eax);
+    cVar1 = (char)pnx_callee_eax;
       if (cVar1 != '\0') {
-        cVar1 = (getKeyboardDirHMap_shared_step_a(in_esi, &pnx_callee_eax), 0u);
+        getKeyboardDirHMap_shared_step_a(in_esi, &pnx_callee_eax);
+        cVar1 = (char)pnx_callee_eax;
         if (cVar1 != '\0') {
           *out_eax = (uint32_t)(1); return;
         }
