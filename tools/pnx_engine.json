@@ -12,6 +12,9 @@
     "max_attempts": 3,
     "max_unit_bytes": 14000,
     "max_tokens": 4096,
+    "tune": true,
+    "min_slots": 2,
+    "max_slots": 16,
     "servers": [
       {
         "name": "basalt1",

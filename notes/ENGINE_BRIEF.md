@@ -149,6 +149,7 @@ Installed by this drop. `tools/` and `notes/` are tracked by git; `build/` is lo
 | `tools/pnx_ai.py` | the repair lane and its CPU trial judges |
 | `tools/pnx_objcache.py` | the shared object cache |
 | `tools/pnx_render.py` | renders every unit that is not gold to the generator's fixed point, builds the board, restarts the engine |
+| `tools/pnx_tune.py` | finds the fastest number of requests at once per model server; log `notes/gpu_tune.tsv` |
 | `tools/pnx_lock.py` | one process per slot, held by the operating system |
 | `tools/pnx_git.py` | add, commit, push. Main only. Never pull, reset, stash, rebase, force |
 | `tools/pnx_panel.py` | the panel, with the ENGINE block and the three buttons |
@@ -269,13 +270,24 @@ Do not estimate, do not project, do not round up.
 "farm":  workers 20, chunk 4, budget_secs 1200, prover_timeout_secs 600, cl_mp 2,
          pools "calls,stale,judge/pool_boot_unjudged256.json"
 "ai":    judges 6, max_attempts 3, max_unit_bytes 14000, max_tokens 4096,
-         servers: basalt1 http://127.0.0.1:8080 slots 2, basalt2 http://127.0.0.1:8091 slots 2
+         servers: basalt1 http://127.0.0.1:8080 slots 2, basalt2 http://127.0.0.1:8091 slots 2,
+         tune true, min_slots 2, max_slots 16
 "git":   push_minutes 60
 ```
 
 - `pools` are `queue32.py` pool names, in order. `calls` is new: calling units that are not gold and whose
   verdict is older than their code, smallest first. A pool file is named relative to `build/`.
-- `slots` is how many requests a server gets at once. A server whose `model` is empty is asked for its model list
+- The lane finds how many requests at once each server is fastest with (`tools/pnx_tune.py`). It starts at `slots`,
+  measures the TOTAL tokens per second of the server, doubles, and settles on the number with the highest total.
+  One request may get slower as long as the total is higher. A number is not used when the
+  server fails on it or the CPU trial judges fall behind. When the total falls 25% it measures the lower ones. It
+  stays between `min_slots` (2) and `max_slots` (16); a server's own entry can carry its own pair. `"tune": false`
+  keeps `slots` fixed. Every measurement is one line in `notes/gpu_tune.tsv`: time, server, slots, tokens per second,
+  answers, seconds per answer, GPU watts, and what it did next.
+- Each model server has a request limit of its own (Basalt: `max-running`). The lane cannot raise it, and requests
+  over it only wait in the server. Set it to 16 on both servers once. If a server cannot start with 16 (memory),
+  use the highest number that starts. Do not raise a GPU power cap for this.
+- A server whose `model` is empty is asked for its model list
   and the first one is used; put the model id there to choose.
 - `"farm": {"row_scale": 1}` fixes the row time budget at the judge's own; without the key it is chosen as
   section 2b says.

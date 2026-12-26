@@ -419,6 +419,10 @@ def engine_rows(eng, age, wanted, watt=None):
         rows.append(('  GPU %s' % s.get('name'), 'UP' if s.get('up') else 'DOWN',
                      '%s | %d answers%s' % (s.get('model') or '?', calls,
                                             (', %.0f s each' % (float(s.get('secs') or 0) / calls)) if calls else '')))
+        if s.get('tune'):
+            rows.append(('    requests at once', '%s' % n(s.get('slots')),
+                         '%s | %s' % ('%s tok/s' % s['tok_s'] if s.get('tok_s') else 'first measurement running',
+                                      s['tune'])))
     looked = sum(int(cnt.get(k) or 0) for k in ('nochange', 'rejected', 'sent'))
     rows.append(('  repair: units the model answered', '%d' % looked,
                  '%s failed units still waiting: %s ready (every callee gold), %s wait on a callee'

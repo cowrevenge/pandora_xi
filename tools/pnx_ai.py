@@ -55,6 +55,8 @@ AI_FIXES = os.path.join(NOTES, 'ai_fixes.jsonl')
 AI_OPINIONS = os.path.join(NOTES, 'ai_opinions.jsonl')
 SLOT_STORE = os.path.join(BUILD, 'drain230', 'w63', 'verdicts_x86.json')     # drain230.merge() folds w0..w63
 STOP = os.path.join(LANE, 'FINISH')
+TUNE = os.path.join(LANE, 'tune.json')
+TUNE_LOG = os.path.join(ROOT, 'notes', 'gpu_tune.tsv')
 STATUS = os.path.join(LANE, 'status.json')
 STATE = os.path.join(LANE, 'state.json')
 NOWIN = 0x08000000 if os.name == 'nt' else 0
@@ -530,7 +532,31 @@ class Lane:
         self._graph = {}                          # entry -> (unit mtime, [entries it calls by name])
         self.refilling = False
         self.servers = []
+        self.tuners = {}                          # server name -> pnx_tune.Tuner: how many requests at once
+        self.tuned = load_json(TUNE, {})
         self.stop = False
+
+    def save_tune(self, name, rec):
+        with self.lock:
+            self.tuned[name] = dict(rec, at=now())
+            save_json(TUNE, self.tuned)
+
+    def log_tune(self, name, r):
+        """One line in notes/gpu_tune.tsv, which goes to git with every push."""
+        gpus = load_json(os.path.join(ROOT, 'build', 'watt', 'status.json'), {}).get('gpus') or []
+        watts = ' '.join('%s:%.0f' % (g.get('i'), float(g.get('draw') or 0)) for g in gpus) or '-'
+        model = next((s.get('model') for s in self.servers if s['name'] == name), '') or '-'
+        cols = ('slots', 'running', 'tok_s', 'answers', 'secs_each', 'window_secs', 'next', 'what')
+        try:
+            waiting = len(os.listdir(os.path.join(LANE, 'inbox')))
+        except OSError:
+            waiting = 0
+        with self.lock:
+            new = not os.path.isfile(TUNE_LOG)
+            with open(TUNE_LOG, 'a', encoding='utf-8', newline='\n') as fh:
+                if new:
+                    fh.write('at\tserver\tmodel\tgpu_watts\tjudge_line\t%s\n' % '\t'.join(cols))
+                fh.write('\t'.join([now(), name, model, watts, str(waiting)] + [str(r[c]) for c in cols]) + '\n')
 
     # ---- bookkeeping
     def bump(self, name, n=1):
@@ -550,8 +576,9 @@ class Lane:
         with self.lock:
             doc = {'ts': time.time(), 'at': now(), 'pid': os.getpid(), 'count': dict(self.count),
                    'by_why': self.by_why, 'servers': [dict(name=s['name'], url=s['url'], model=s['model'],
-                                                           up=s.get('up'), slots=s['slots'],
-                                                           **self.by_server.get(s['name'], {}))
+                                                           up=s.get('up'),
+                                                           **dict(self.by_server.get(s['name'], {}),
+                                                                  **self.tuners[s['name']].status()))
                                                       for s in self.servers],
                    'waiting': self.waiting, 'ready': self.ready, 'blocked': self.blocked,
                    'in_flight': len(self.flight), 'inbox': inbox,
@@ -727,8 +754,15 @@ class Lane:
         cand, reason = None, ''
         for turn in range(2):                   # one free correction when the answer fails OUR checks
             t0 = time.time()
-            text, toks = chat(server, self.key, messages, 0.2 if n == 0 and turn == 0 else 0.6,
-                              int(self.cfg['max_tokens']))
+            tuner = self.tuners[server['name']]
+            began, answered, toks = tuner.begin(), False, 0
+            job['began'] = began
+            try:
+                text, toks = chat(server, self.key, messages, 0.2 if n == 0 and turn == 0 else 0.6,
+                                  int(self.cfg['max_tokens']))
+                answered = True
+            finally:
+                tuner.end(began, toks, answered)
             with self.lock:
                 s = self.by_server.setdefault(server['name'], {'calls': 0, 'secs': 0.0, 'tokens': 0})
                 s['calls'] += 1
@@ -772,9 +806,13 @@ class Lane:
         self.bump('sent')
 
     def proposer(self, server, slot):
+        tuner = self.tuners[server['name']]
         while not self.stop:
             if not server.get('up'):
                 time.sleep(15)
+                continue
+            if not tuner.may_run(slot):                         # over the number this server is run at now
+                time.sleep(3)
                 continue
             # the CPU judges are the narrow end: do not pile up candidates they cannot test today
             try:
@@ -782,6 +820,7 @@ class Lane:
             except OSError:
                 backlog = 0
             if backlog > 6 * int(self.cfg['judges']):
+                tuner.backlog()
                 time.sleep(20)
                 continue
             job = self.next_job()
@@ -812,6 +851,7 @@ class Lane:
                         self.flight.discard(job['entry'])
                     self.bump('server_error')
                     server['up'] = False
+                    tuner.down(job.get('began'))
                     time.sleep(30)
             except (urllib.error.URLError, OSError, ValueError, KeyError) as exc:
                 say('%s slot %d: %s on %s - the row goes back' % (server['name'], slot, repr(exc)[:160], job['entry']))
@@ -819,6 +859,7 @@ class Lane:
                     self.flight.discard(job['entry'])
                 self.bump('server_error')
                 server['up'] = False
+                tuner.down(job.get('began'))
                 time.sleep(30)
             except Exception as exc:                             # noqa: BLE001 - one row never ends the lane
                 say('%s slot %d: %r on %s' % (server['name'], slot, exc, job['entry']))
@@ -859,6 +900,7 @@ class Lane:
             os.makedirs(os.path.join(LANE, d), exist_ok=True)
         sys.path.insert(0, HERE)
         import pnx_lock                                          # noqa: E402
+        import pnx_tune                                          # noqa: E402
         if not pnx_lock.take(os.path.join(LANE, 'lane.lock')):
             say('another repair lane holds the lock (pid %s) - this one ends'
                 % (pnx_lock.holder(os.path.join(LANE, 'lane.lock')) or '?'))
@@ -877,7 +919,16 @@ class Lane:
         spawned = {}                              # slot -> when its judge was last started
         threads = []
         for s in self.servers:
-            for k in range(int(s.get('slots') or 1)):
+            tu = pnx_tune.Tuner(s['name'], int(s.get('slots') or 1),
+                                int(s.get('min_slots') or self.cfg.get('min_slots') or 2),
+                                int(s.get('max_slots') or self.cfg.get('max_slots') or 16),
+                                self.cfg.get('tune', True) is not False, self.tuned.get(s['name']), say,
+                                save=self.save_tune, record=self.log_tune)
+            self.tuners[s['name']] = tu
+            say('%s starts with %d request(s) at once%s'
+                % (s['name'], tu.level, ', moves between %d and %d to what is fastest' % (tu.min, tu.max) if tu.on else ', fixed'))
+        for s in self.servers:
+            for k in range(self.tuners[s['name']].max):
                 t = threading.Thread(target=self.proposer, args=(s, k), daemon=True)
                 t.start()
                 threads.append(t)
