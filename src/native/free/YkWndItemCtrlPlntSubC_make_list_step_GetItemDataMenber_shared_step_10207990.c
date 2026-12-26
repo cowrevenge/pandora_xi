@@ -25,7 +25,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t3 = (*out_ecx);
     t4 = (*out_edx);
     t5 = (t3 & 0xffffff00u) | xi_ld8(self + (28));
-    t6 = CheckUse_i_shared_step_a(t5, 0x1200u, t2, eax);
+    t6 = CheckUse_i_shared_step_a(t5, 0x1200u, t2, pnx_esp);
     return (uint8_t)t6;
 L_102079bd: ;
     return 0u;

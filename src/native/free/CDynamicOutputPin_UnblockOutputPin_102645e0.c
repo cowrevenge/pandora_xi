@@ -80,7 +80,7 @@ E_10264624:
         *out_eax = eax;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0xcu;
-        t7 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(edi), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(eax));
+        t7 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(edi), 0x10u, (uint32_t)(uintptr_t)(ecx), 0u, 0u, 1u, (uint32_t)(uintptr_t)(eax));
         t8 = (*out_edx);
         t9 = xi_ld32(self + (192));
         *out_ecx = t9;

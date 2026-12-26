@@ -17,7 +17,7 @@ void XiActor_CXiActor_FindNearestToTarget_Mode2(uint32_t param_1, uint32_t param
     unsigned pnx_callee_top = 0u;
 *out_eax = param_2;
 *out_ecx = param_1;
-*out_eax = XiActor_CXiActor_FindNearestToTarget(0u, 0u, (*out_ecx), (*out_eax), 2u, in_ebx, in_edi, (*out_edx), in_esi, in_fswx, in_zf, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x10u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+*out_eax = XiActor_CXiActor_FindNearestToTarget(0u, 0u, (*out_ecx), (*out_eax), 2u, (*out_ecx), (*out_edx), (*out_edx), in_esi, in_fswx, in_zf, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x10u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
 return;
 /* COW_LIFTED END */
 }

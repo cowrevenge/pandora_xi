@@ -14,6 +14,7 @@ void YmResource_fn_10073730(uint32_t param_1, uint32_t param_2, uint32_t in_esi,
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     *out_eax = (YmScheduler_dtor(XI_CAST(unsigned char *, param_1), (*out_eax), (*out_edx), (pnx_esp - 0x4u), &pnx_callee_edx), 0u);
+    *out_edx = pnx_callee_edx;
       if ((param_2 & 1) != 0) {
         *out_eax = pnx_gcall_at(pnx_esp, 0x10028710u, 0x7u, (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 1u, (uint32_t)(uintptr_t)(in_esi));
       }

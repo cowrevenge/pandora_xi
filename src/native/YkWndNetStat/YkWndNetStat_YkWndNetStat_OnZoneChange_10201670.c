@@ -5,7 +5,7 @@
 uint32_t YkWndNetStat_YkWndNetStat_OnZoneChange(struct YkWndNetStat *self, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t *out_edx)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-const uint32_t byte_arg = arg_0x8;
+const uint32_t byte_arg = arg_0x8 & 0xFFu;
 
     *out_edx = ((*out_edx) & 0xFFFFFF00u) | byte_arg;
 

@@ -20,6 +20,7 @@ double d2;
     xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(t3));
     *out_edx = (XI_GLOBAL(uint32_t, 0x1099d200u));
     t4 = (XI_GLOBAL(uint32_t, 0x1099d200u));
+    t4 = (XI_GLOBAL(uint32_t, 0x1099d200u));
     d5 = (double)xi_ldf32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (692));
     xi_fpush(pnx_st, pnx_top, d5);
     t6 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));

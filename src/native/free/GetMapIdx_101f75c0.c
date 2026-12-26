@@ -11,6 +11,7 @@ uint32_t eax;
     uint32_t zf;
     t1 = (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, 0x103821f5u + arg_0x4 * 0xeu));
     t2 = xi_ld8(XI_PTR(unsigned char *, 0x103821f5u + arg_0x4 * 0xeu));
+    xi_st32(pnx_sp0 + 4u, t1);
     arg_0x4 = (uint32_t)(t1);
     if ((int8_t)t2 >= 0)
     {
@@ -20,6 +21,7 @@ uint32_t eax;
     {
         eax = t1;
         arg_0x4 = (uint32_t)(-eax);
+        xi_st32(pnx_sp0 + 4u, arg_0x4);
         zf = -eax == 0u;
     }
     if (!zf) goto L_101f75ee;

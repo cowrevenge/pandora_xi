@@ -10,7 +10,7 @@ void YmSoundElem_init_globals_inner_step_b(uint32_t param_1, uint32_t param_2, u
     uint32_t puVar1;
     char cVar2;
     int iVar3;
-    if (param_3 < 0x10) {
+    if ((int)param_3 < 0x10) {
         puVar1 = (uint32_t)((XI_GLOBAL(uint32_t, 0x10669100u)) + param_3 * 0x108);
         xi_st32(XI_PTR(unsigned char *, puVar1) + (0), (uint32_t)(param_2));
         if (param_1 != (uint32_t)0x0) {

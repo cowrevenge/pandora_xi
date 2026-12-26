@@ -11,7 +11,7 @@ void synth_history_get_entry(uint32_t *param_1, uint32_t param_2, uint32_t param
     int iVar2;
     iVar2 = 0;
       if ((param_2 == 0) && (iVar1 = (*(uint32_t *)((char *)(param_1) + 0u)), iVar2 = iVar1, param_3 != -1)) {
-        for (; (param_3 = param_3 + -1, iVar2 = iVar1, -1 < param_3 && (iVar2 = 0, iVar1 != 0));
+        for (; (param_3 = param_3 + -1, iVar2 = iVar1, -1 < (int32_t)param_3 && (iVar2 = 0, iVar1 != 0));
             iVar1 = (int32_t)xi_ld32(XI_PTR(unsigned char *, iVar1) + (32))) {
         }
       }

@@ -24,7 +24,8 @@ uint32_t eax;
     }
     *out_edx = arg1 * 0x60u - arg1;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (uint32_t)(uintptr_t)((FsMacro_getName((uint32_t)(uintptr_t)(arg1 * 0x17cu + (uint32_t)(uintptr_t)(self) + 4u), &pnx_callee_eax), 0u));
+    FsMacro_getName((uint32_t)(uintptr_t)(arg1 * 0x17cu + (uint32_t)(uintptr_t)(self) + 4u), &pnx_callee_eax);
+    t1 = pnx_callee_eax;
     t2 = (*out_edx);
     if (t1 == 0u)
     {

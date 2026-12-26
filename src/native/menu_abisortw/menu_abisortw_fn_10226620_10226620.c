@@ -8,7 +8,7 @@ void menu_abisortw_fn_10226620(uint32_t *param_1, uint32_t param_2, uint32_t *ou
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t puVar1;
-    if (((param_2 < 0) || (((int32_t)((int32_t)(*(uint32_t *)((char *)(param_1) + 68u))) <= (int32_t)(param_2)))) ||
+    if ((((int32_t)param_2 < 0) || (((int32_t)((int32_t)(*(uint32_t *)((char *)(param_1) + 68u))) <= (int32_t)(param_2)))) ||
          (puVar1 = (uint32_t)((int32_t)(*(uint32_t *)((char *)(param_1) + 32u)) + param_2 * 8), puVar1 == (uint32_t)0x0))
       {
         *out_eax = (uint32_t)(0xffffffff); return;

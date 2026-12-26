@@ -11,19 +11,19 @@ void StMemWindowProcess_inner_step_a(uint32_t *param_1, uint32_t param_2)
     param_2 = (uint32_t)(uintptr_t)((int32_t)(*(uint32_t *)((char *)(param_1) + 36u)) + param_2);
       *(uint32_t *)((char *)(param_1) + 36u) = (uint32_t)(param_2);
 ;
-      if (param_2 < 0) {
+      if ((int32_t)param_2 < 0) {
     param_2 = (uint32_t)(uintptr_t)((int32_t)(*(uint32_t *)((char *)(param_1) + 16u)) + param_2);
         *(uint32_t *)((char *)(param_1) + 16u) = (uint32_t)(param_2);
 ;
         *(uint32_t *)((char *)(param_1) + 36u) = (uint32_t)(0);
 ;
-        if (param_2 < 0) {
+        if ((int32_t)param_2 < 0) {
           *(uint32_t *)((char *)(param_1) + 16u) = (uint32_t)(0);
 ;
           return;
         }
       }
-      else if (0xd < param_2) {
+      else if (0xd < (int32_t)param_2) {
         *(uint32_t *)((char *)(param_1) + 36u) = (uint32_t)(0xd);
 ;
       }

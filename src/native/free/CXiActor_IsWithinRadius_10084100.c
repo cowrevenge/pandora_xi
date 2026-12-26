@@ -13,7 +13,7 @@ double d2;
     double d4;
     uint32_t eax;
     uint32_t t1;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     t1 = KzCloth_PossibleCollisionSphere(arg1 + 0x34u, arg2 + 0x34u, (pnx_esp - 0xcu), pnx_st, pnx_top, 0u, &pnx_callee_edx);
     d2 = xi_fpop(pnx_st, pnx_top);
     d3 = xi_fr(pnx_fcw, d2 * d2);

@@ -14,7 +14,9 @@ void CYyBlendQue_dtor(uint32_t param_1, uint32_t param_2, uint32_t in_esi, uint3
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    *out_eax = (CYyBlendQue_CYyBlendQue_ctor_alt(XI_CAST(struct CYyBlendQue *, param_1), (*out_edx), (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_edx), 0u);
+    (void)CYyBlendQue_CYyBlendQue_ctor_alt(XI_CAST(struct CYyBlendQue *, param_1), (*out_edx), (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_edx);
+    *out_edx = pnx_callee_edx;
+    *out_eax = 0u;
       if ((param_2 & 1) != 0) {
         *out_eax = pnx_gcall_at(pnx_esp, 0x1002c8b0u, 0x7u, (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 1u, (uint32_t)(uintptr_t)(in_esi));
       }

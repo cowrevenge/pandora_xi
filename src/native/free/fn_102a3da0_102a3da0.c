@@ -21,7 +21,7 @@ uint32_t ecx;
     *out_ecx = ecx;
     *out_edx = edx;
 
-    *out_eax = (fn_103156f3(0u, XI_CAST(unsigned char *, (*out_ecx)), edx, ecx, 4u, param2, in_edi, in_esi, in_ebx, in_edi, in_esi, (pnx_esp - 0x14u), edx, ecx, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    fn_103156f3(0u, XI_CAST(unsigned char *, (*out_ecx)), edx, ecx, 4u, param2, in_edi, in_esi, in_ebx, in_edi, in_esi, (pnx_esp - 0x14u), edx, ecx, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
 
     return (*out_eax);
     return 0u;
