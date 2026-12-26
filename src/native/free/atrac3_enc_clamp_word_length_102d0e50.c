@@ -11,11 +11,11 @@ void atrac3_enc_clamp_word_length(uint32_t param_1, uint32_t param_2, uint32_t p
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    param_1 = param_1 >> (param_2 & 0x1f);
-      if (param_1 < param_3) {
+    param_1 = (uint32_t)((int32_t)param_1 >> (param_2 & 0x1f));
+      if ((int32_t)param_1 < (int32_t)param_3) {
         param_1 = param_3;
       }
-      if (7 < param_1) {
+      if (7 < (int32_t)param_1) {
         param_1 = 7;
       }
       *out_eax = (uint32_t)(param_1); return;

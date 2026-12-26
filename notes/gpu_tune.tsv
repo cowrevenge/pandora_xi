@@ -8,3 +8,5 @@ at	server	model	gpu_watts	judge_line	slots	running	tok_s	answers	secs_each	windo
 2026-12-26T19:47:09	basalt2	qwen4	0:250 1:192	0	16	15.9	433	49	115.4	525	2	holding 2 (tok/s 2: 515, 4: 478, 8: 437, 16: 433)
 2026-12-26T19:50:43	basalt2	qwen4	0:246 1:199	0	2	2.3	479	22	15.5	184	2	holding 2 (tok/s 2: 515, 4: 478, 8: 437, 16: 433)
 2026-12-26T19:53:52	basalt2	qwen4	0:249 1:222	0	2	2.0	479	28	12.8	189	2	holding 2 (tok/s 2: 515, 4: 478, 8: 437, 16: 433)
+2026-12-26T21:14:23	basalt1	flash	0:251 1:233	0	2	0.5	0	12	18.0	520	2	not enough work to measure
+2026-12-26T21:17:38	basalt2	qwen4	0:15 1:245	0	2	1.6	504	29	9.8	184	4	measuring 4 (so far 2: 504)

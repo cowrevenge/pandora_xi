@@ -1,5 +1,5 @@
 {
- "at": "2026-12-26T19:24:07",
+ "at": "2026-12-26T22:05:20",
  "classes": {
   "fail/call args": {
    "examples": [
@@ -40,6 +40,10 @@
      "raw": "10 mismatch(es), first at state 6 (call args) fault 0/0 @00000000 0fbc3e60/80000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=0fbc37d4/0fbc37d4 clean=35 afault=26 asym=0 judge=2 states=2000 blocks=12/12 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:fff004b0/fff004b0 in=eax:10c14ff8,ecx:80000000,edx:0fbc3a20,ebx:0fbc3d44,esi:10c14ff8,edi:0f89fffc,ebp:0f89fffc,esp:0fbc37d0 args=0fbc3e60,10484645,0f892176,10c14ff8"
     },
     {
+     "e": "100dbe10",
+     "raw": "1 mismatch(es), first at state 0 (call args) fault 0/0 @00000000 0fbc37cc/57a29b81 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=0fbc37d4/0fbc37d4 clean=0 afault=2000 asym=0 judge=2 states=2001 blocks=5/8 samecrash=753 inconclusive=0 brokeframe=0 noret=0 call=0:10310b18/10310b18 in=eax:0f89fffc,ecx:000000ba,edx:ffffffff,ebx:0f89fffc,esi:00000008,edi:00000001,ebp:0fbc3874,esp:0fbc37d0 args=00000000,00000000,00000000,00000000"
+    },
+    {
      "e": "100dc270",
      "raw": "10 mismatch(es), first at state 0 (call args) fault 0/0 @00000000 0fbc3744/0fbc3748 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=0fbc37d4/0fbc37d4 clean=0 afault=1 asym=0 judge=2 states=2000 blocks=0/24 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:fff002b0/fff002b0 in=eax:000000ae,ecx:00000000,edx:0fbc38a4,ebx:0f89230c,esi:0001afc0,edi:00006bf2,ebp:0fbc3fdc,esp:0fbc37d0 args=0000004a,0fbc3c24,0f89adb4,0fbc3fdc"
     },
@@ -62,10 +66,6 @@
     {
      "e": "101193f0",
      "raw": "10 mismatch(es), first at state 2 (call args) fault 0/0 @00000000 0fbc37c0/0fbc37bc x1 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=0fbc37e0/0fbc37e0 clean=56 afault=75 asym=0 judge=2 states=2008 blocks=98/99 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:101601d0/101601d0 in=eax:3f7fffff,ecx:0f8b0040,edx:58e006aa,ebx:000000e4,esi:0fbc3834,edi:987b2142,ebp:104adb4e,esp:0fbc37d0 args=00000000,00000000,0f8b8040,00000000"
-    },
-    {
-     "e": "10195780",
-     "raw": "1 mismatch(es), first at state 0 (call args) fault 0/0 @00000000 0fbc37c8/3c550893 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=0fbc37d8/0fbc37d8 clean=0 afault=2000 asym=0 judge=2 states=2001 blocks=10/12 samecrash=626 inconclusive=0 brokeframe=0 noret=0 call=0:10310e67/10310e67 in=eax:0f891690,ecx:519cfbfe,edx:109dd840,ebx:00000000,esi:0fbc3d74,edi:10c14ff8,ebp:100e3c41,esp:0fbc37d0 args=0f8b0040,00000000,00000000,00000000"
     },
     {
      "e": "1019f950",
@@ -108,10 +108,6 @@
   },
   "fail/call count": {
    "examples": [
-    {
-     "e": "100618a0",
-     "raw": "2 mismatch(es), first at state 2 (call count) fault 0/0 @00000000 00000001/00000002 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=0fbc37d8/0fbc37d8 clean=622 afault=552 asym=27 judge=2 states=2003 blocks=19/23 samecrash=525 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:103b9cea,ecx:80808080,edx:0fbc3e58,ebx:00000003,esi:10029cce,edi:0f89fffc,ebp:10c14ff8,esp:0fbc37d0 args=0f8b0040,00000000,00000000,00000000"
-    },
     {
      "e": "10118b60",
      "raw": "2 mismatch(es), first at state 1 (call count) fault 0/0 @00000000 00000003/00000001 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=0fbc37dc/0fbc37dc clean=583 afault=1143 asym=680 judge=2 states=2002 blocks=28/35 samecrash=463 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:0fbc3fdc,ecx:0f89543c,edx:0f8924b4,ebx:000000ff,esi:10851889,edi:80000000,ebp:10c14ff8,esp:0fbc37d0 args=00000000,00000000,00000000,00000000"
@@ -161,7 +157,7 @@
      "raw": "10 mismatch(es), first at state 141 (call count) fault 0/0 @00000000 00000011/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=0fbc37d4/0fbc37d4 clean=0 afault=1208 asym=0 judge=2 states=2000 blocks=4/15 samecrash=190 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:109ccb09,ecx:58585858,edx:0f897760,ebx:e6e0163c,esi:0fbc3cf0,edi:e5e23515,ebp:ffffffff,esp:0fbc37d0 args=0f89fffc,0fbc3a60,ffffffff,0fbc3fdc"
     }
    ],
-   "rows": 13
+   "rows": 12
   },
   "fail/callee-saved register": {
    "examples": [
@@ -266,7 +262,7 @@
      "raw": "10 mismatch(es), first at state 6 (callee-saved register) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=ebx 00000001/00000000 esp=0fbc37d8/0fbc37d8 clean=22 afault=56 asym=0 judge=2 states=2003 blocks=35/46 samecrash=51 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:104d239f,ecx:0f8b0040,edx:0fbc3fdc,ebx:00000001,esi:00000034,edi:0fbc3fdc,ebp:0fbc3ab8,esp:0fbc37d0 args=ffffffff,00000000,00000000,00000000"
     }
    ],
-   "rows": 287
+   "rows": 288
   },
   "fail/direction flag": {
    "examples": [
@@ -279,6 +275,10 @@
   },
   "fail/eax": {
    "examples": [
+    {
+     "e": "10002d20",
+     "raw": "10 mismatch(es), first at state 4 (eax) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=eax 0f8994b0/0f89b9d8 esp=0fbc37d4/0fbc37d4 clean=64 afault=77 asym=2 judge=2 states=2000 blocks=13/13 samecrash=38 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:100f943e,ecx:ffffffff,edx:00000001,ebx:0fbc3fdc,esi:1078e755,edi:0f89d034,ebp:10ab4c0d,esp:0fbc37d0 args=0f89fffc,0fbc3920,0fbc3fdc,0fbc3a7c"
+    },
     {
      "e": "10007ae0",
      "raw": "6 mismatch(es), first at state 3 (eax) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=eax 0f8b4040/00000000 esp=0fbc37d4/0fbc37d4 clean=500 afault=406 asym=0 judge=2 states=2012 blocks=171/229 samecrash=19 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:00000000,ecx:0f8b0040,edx:80000000,ebx:0f89a423,esi:0fbc3fdc,edi:00000000,ebp:2000013f,esp:0fbc37d0 args=00000000,00000000,00000000,00000000"
@@ -293,7 +293,11 @@
     },
     {
      "e": "1000d320",
-     "raw": "10 mismatch(es), first at state 0 (eax) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=eax 00000080/80000000 esp=0fbc37d4/0fbc37d4 clean=0 afault=0 asym=0 judge=2 states=2000 blocks=0/8 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:00000000,ecx:10c14ff8,edx:103bb85b,ebx:109a19d3,esi:08080808,edi:ffffffff,ebp:10bcc451,esp:0fbc37d0 args=10c14ff8,80000000,00000009,0fbc3fdc"
+     "raw": "10 mismatch(es), first at state 0 (eax) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=eax 00000080/80000000 esp=0fbc37d4/0fbc37d4 clean=11 afault=0 asym=0 judge=2 states=2000 blocks=8/8 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:00000000,ecx:10c14ff8,edx:103bb85b,ebx:109a19d3,esi:08080808,edi:ffffffff,ebp:10bcc451,esp:0fbc37d0 args=10c14ff8,80000000,00000009,0fbc3fdc"
+    },
+    {
+     "e": "1000d340",
+     "raw": "10 mismatch(es), first at state 2 (eax) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=eax 07000000/00000007 esp=0fbc37d4/0fbc37d4 clean=13 afault=0 asym=0 judge=2 states=2000 blocks=8/8 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:00000000,ecx:00000008,edx:ffffffff,ebx:ffffffff,esi:ffffffff,edi:00000000,ebp:107b66e1,esp:0fbc37d0 args=80000000,00000007,d2e8efc9,ffffffff"
     },
     {
      "e": "100141c0",
@@ -332,10 +336,6 @@
      "raw": "10 mismatch(es), first at state 0 (eax) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=eax 2474ff01/00000000 esp=0fbc37dc/0fbc37dc clean=27 afault=75 asym=0 judge=2 states=2000 blocks=13/13 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:00000003,ecx:03030303,edx:ffffffff,ebx:0fbc3b54,esi:10423cce,edi:80000000,ebp:0f89174c,esp:0fbc37d0 args=100c97c2,1070d058,80000000,101bd569"
     },
     {
-     "e": "1001e3b0",
-     "raw": "10 mismatch(es), first at state 16 (eax) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=eax 00000000/0fbc3c00 esp=0fbc37d8/0fbc37d8 clean=0 afault=142 asym=0 judge=2 states=2000 blocks=0/8 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:000000b1,ecx:0f8920f0,edx:00000023,ebx:ffffffff,esi:0fbc3fdc,edi:0f89fffc,ebp:0fbc38b4,esp:0fbc37d0 args=0fbc3c00,10abe59e,08080808,08080808"
-    },
-    {
      "e": "1001e3f0",
      "raw": "10 mismatch(es), first at state 18 (eax) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=eax 0fbc3fdc/00000000 esp=0fbc37d8/0fbc37d8 clean=0 afault=81 asym=0 judge=2 states=2000 blocks=7/9 samecrash=77 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:108cc0e3,ecx:0fbc3fdc,edx:10c14ff8,ebx:10c14ff8,esi:0f899894,edi:0fbc3fdc,ebp:0fbc3fdc,esp:0fbc37d0 args=10502655,10c14ff8,0fbc3974,1034f5ad"
     },
@@ -348,16 +348,8 @@
      "raw": "10 mismatch(es), first at state 0 (eax) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=eax fffffffb/00000000 esp=0fbc37d8/0fbc37d8 clean=0 afault=7 asym=0 judge=2 states=2001 blocks=0/22 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:0fbc3fdc,ecx:0fbc3fa8,edx:00000003,ebx:0fbc3a4c,esi:02020202,edi:00000003,ebp:74f521fc,esp:0fbc37d0 args=0f8b0040,00000000,00000000,00000000"
     },
     {
-     "e": "1001e760",
-     "raw": "10 mismatch(es), first at state 14 (eax) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=eax 0000000f/0f8925d0 esp=0fbc37d8/0fbc37d8 clean=0 afault=80 asym=0 judge=2 states=2000 blocks=0/8 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:0f89e8a0,ecx:0f89d10c,edx:ae809b02,ebx:00000052,esi:0000008b,edi:9be4ae64,ebp:00000008,esp:0fbc37d0 args=0f8925d0,106bfe31,0f89fffc,10c14ff8"
-    },
-    {
      "e": "1001ebb0",
      "raw": "10 mismatch(es), first at state 0 (eax) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=eax 0f8b0044/00000000 esp=0fbc37d8/0fbc37d8 clean=0 afault=5 asym=0 judge=2 states=2001 blocks=0/57 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:ffffffff,ecx:0f8b0040,edx:00000001,ebx:387540d2,esi:bf9bc308,edi:0fbc39a8,ebp:00000008,esp:0fbc37d0 args=00000000,00000000,00000000,00000000"
-    },
-    {
-     "e": "1001ec90",
-     "raw": "10 mismatch(es), first at state 8 (eax) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=eax 00000074/0f89a768 esp=0fbc37d8/0fbc37d8 clean=0 afault=80 asym=0 judge=2 states=2000 blocks=0/8 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:0f89fffc,ecx:0fbc3d00,edx:104e11b7,ebx:1021465b,esi:1013c8d0,edi:08080808,ebp:08080808,esp:0fbc37d0 args=0f89a768,0f89fffc,ffffffff,10c14ff8"
     },
     {
      "e": "10022460",
@@ -368,30 +360,26 @@
      "raw": "10 mismatch(es), first at state 111 (eax) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=eax 0000002c/00000000 esp=0fbc37d8/0fbc37d8 clean=83 afault=128 asym=0 judge=2 states=2000 blocks=11/24 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:0f89ee84,ecx:0f9189a0,edx:3c3c3c3c,ebx:0fbc3fdc,esi:3c3c3c3c,edi:80000000,ebp:105ee54b,esp:0fbc37d0 args=0f89219a,00000001,00000008,10c14ff8"
     },
     {
-     "e": "10025180",
-     "raw": "10 mismatch(es), first at state 12 (eax) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=eax 0f896d00/0f890000 esp=0fbc37d4/0fbc37d4 clean=39 afault=96 asym=7 judge=2 states=2000 blocks=9/13 samecrash=89 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:80000000,ecx:0fbc3ad4,edx:0f89fffc,ebx:0fbc3c7c,esi:00000000,edi:0fbc39f0,ebp:ffffffff,esp:0fbc37d0 args=105be65f,80000000,80000000,00000000"
-    },
-    {
      "e": "10027510",
      "raw": "10 mismatch(es), first at state 2 (eax) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=eax 0f892800/00000000 esp=0fbc37d4/0fbc37d4 clean=0 afault=76 asym=0 judge=2 states=2000 blocks=0/12 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:00000051,ecx:108481a6,edx:100eda6f,ebx:00000080,esi:0c0c0c0c,edi:0f89fffc,ebp:109d433b,esp:0fbc37d0 args=0fbc3944,0f89e3b0,10bae5ab,00000001"
     },
     {
      "e": "10027600",
      "raw": "10 mismatch(es), first at state 0 (eax) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=eax 1088e1b4/0000e1b4 esp=0fbc37d4/0fbc37d4 clean=0 afault=10 asym=0 judge=2 states=2000 blocks=5/8 samecrash=10 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:00000008,ecx:08080808,edx:10a2e364,ebx:00000000,esi:00000001,edi:08080808,ebp:00000000,esp:0fbc37d0 args=1088e1b4,10c14ff8,0fbc3f1c,80000000"
+    },
+    {
+     "e": "10027660",
+     "raw": "10 mismatch(es), first at state 0 (eax) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=eax 0f894d88/0fbc3f00 esp=0fbc37d4/0fbc37d4 clean=0 afault=56 asym=0 judge=2 states=2000 blocks=6/8 samecrash=44 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:0f89fffc,ecx:104ccc21,edx:0f897e14,ebx:0f8918a4,esi:000000b6,edi:000000da,ebp:0000001e,esp:0fbc37d0 args=0f894d88,0fbc3f00,0fbc3fdc,1056f591"
+    },
+    {
+     "e": "10028140",
+     "raw": "10 mismatch(es), first at state 1 (eax) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=eax 0fbc37c0/00000000 esp=0fbc37d8/0fbc37d8 clean=0 afault=39 asym=0 judge=2 states=2000 blocks=16/20 samecrash=37 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:80000000,ecx:0f890da8,edx:ffffffff,ebx:00000010,esi:00000001,edi:0fbc3dac,ebp:08080808,esp:0fbc37d0 args=10101010,c9526aa0,10101010,c74644e7"
     }
    ],
-   "rows": 802
+   "rows": 767
   },
   "fail/edx": {
    "examples": [
-    {
-     "e": "10002d20",
-     "raw": "10 mismatch(es), first at state 4 (edx) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=edx 0fbc3920/0f89fffc esp=0fbc37d4/0fbc37d4 clean=64 afault=77 asym=2 judge=2 states=2000 blocks=13/13 samecrash=38 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:100f943e,ecx:ffffffff,edx:00000001,ebx:0fbc3fdc,esi:1078e755,edi:0f89d034,ebp:10ab4c0d,esp:0fbc37d0 args=0f89fffc,0fbc3920,0fbc3fdc,0fbc3a7c"
-    },
-    {
-     "e": "1000d340",
-     "raw": "10 mismatch(es), first at state 0 (edx) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=edx f84fc110/0f89d68a esp=0fbc37d4/0fbc37d4 clean=0 afault=0 asym=0 judge=2 states=2000 blocks=0/8 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:0fbc38d4,ecx:00000007,edx:0f89d68a,ebx:00000007,esi:00000000,edi:00000001,ebp:80000000,esp:0fbc37d0 args=10c14ff8,08080808,00000007,00000009"
-    },
     {
      "e": "10011950",
      "raw": "10 mismatch(es), first at state 67 (edx) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=edx 0c75ff53/80000000 esp=0fbc37d8/0fbc37d8 clean=178 afault=740 asym=0 judge=2 states=2000 blocks=12/12 samecrash=740 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:0f9e24c0,ecx:0f97ac50,edx:80000000,ebx:0f89fffc,esi:0f8913c4,edi:54800640,ebp:ffffffff,esp:0fbc37d0 args=10260325,ffffffff,80004000,04040404"
@@ -441,6 +429,10 @@
      "raw": "10 mismatch(es), first at state 2 (edx) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=edx ffffffff/0f89fffc esp=0fbc37d8/0fbc37d8 clean=0 afault=43 asym=0 judge=2 states=2000 blocks=4/12 samecrash=42 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:0f8999bc,ecx:0fa383f0,edx:0f89fffc,ebx:00000004,esi:00000004,edi:00000005,ebp:00000004,esp:0fbc37d0 args=10af33fd,0f89b820,109ee751,00000004"
     },
     {
+     "e": "10049450",
+     "raw": "10 mismatch(es), first at state 0 (edx) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=edx 0f892194/00000000 esp=0fbc37d4/0fbc37d4 clean=20 afault=31 asym=0 judge=2 states=2003 blocks=26/26 samecrash=27 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:5cea1a9a,ecx:0f8949bc,edx:0f892194,ebx:0f89d634,esi:72727272,edi:00000072,ebp:00000031,esp:0fbc37d0 args=00000000,00000000,00000000,00000000"
+    },
+    {
      "e": "10056370",
      "raw": "10 mismatch(es), first at state 2 (edx) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=edx ffffffff/10632048 esp=0fbc37d8/0fbc37d8 clean=0 afault=114 asym=0 judge=2 states=2000 blocks=0/12 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:0f89eda8,ecx:0f906280,edx:ffffffff,ebx:0f8991d4,esi:0fbc3df8,edi:00000005,ebp:105b3bb2,esp:0fbc37d0 args=0fbc3e78,0f89ef34,00000004,ffffffff"
     },
@@ -483,19 +475,19 @@
     {
      "e": "10067de0",
      "raw": "10 mismatch(es), first at state 29 (edx) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=edx 00000001/80000000 esp=0fbc37d8/0fbc37d8 clean=49 afault=63 asym=0 judge=2 states=2000 blocks=19/19 samecrash=41 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:1024ffd8,ecx:0f89f204,edx:80000000,ebx:00000001,esi:0f89fffc,edi:0f891010,ebp:0fbc3fdc,esp:0fbc37d0 args=0f89f634,0f89b9e8,000000d8,0fbc3d94"
+    },
+    {
+     "e": "10069750",
+     "raw": "10 mismatch(es), first at state 5 (edx) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=edx 00000000/0fbc39cc esp=0fbc37dc/0fbc37dc clean=27 afault=48 asym=0 judge=2 states=2003 blocks=35/78 samecrash=10 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:00000009,ecx:08080808,edx:000000f3,ebx:1008c81e,esi:00000000,edi:03030303,ebp:00000001,esp:0fbc37d0 args=1030a995,0fbc39cc,00000000,0fbc3de4"
     }
    ],
-   "rows": 231
+   "rows": 244
   },
   "fail/esp": {
    "examples": [
     {
      "e": "100ae9b0",
      "raw": "10 mismatch(es), first at state 89 (esp) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=esp 0fbc37d4/0fbc37d0 esp=0fbc37d4/0fbc37d0 clean=519 afault=41 asym=0 judge=2 states=2000 blocks=10/13 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:0f897fd8,ecx:0fbc3e1c,edx:0f89741c,ebx:0fbc3ae0,esi:0fbc3fdc,edi:09090909,ebp:10c14ff8,esp:0fbc37d0 args=00000009,00000009,0fbc3a48,00000009"
-    },
-    {
-     "e": "100eb530",
-     "raw": "7 mismatch(es), first at state 103 (esp) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=esp 0fbc37d4/0fbc37d0 esp=0fbc37d4/0fbc37d0 clean=906 afault=1087 asym=0 judge=2 states=2000 blocks=16/16 samecrash=601 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:00000001,ecx:0fbc3d9c,edx:00000001,ebx:000000db,esi:00000001,edi:10751345,ebp:00000000,esp:0fbc37d0 args=ffffffff,05050505,0f89b0d4,1040c865"
     },
     {
      "e": "101315c0",
@@ -546,7 +538,7 @@
      "raw": "2 mismatch(es), first at state 143 (esp) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=esp 0fbc37e4/0fbc37d4 esp=0fbc37e4/0fbc37d4 clean=0 afault=971 asym=0 judge=2 states=2000 blocks=0/6 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:1062fca3,ecx:80000000,edx:10b58b88,ebx:0fbc3fdc,esi:80000000,edi:105f88f1,ebp:00000001,esp:0fbc37d0 args=1033a12c,2fe3842f,ffffffff,0fbc39ec"
     }
    ],
-   "rows": 14
+   "rows": 13
   },
   "fail/fault": {
    "examples": [
@@ -651,7 +643,7 @@
      "raw": "10 mismatch(es), first at state 64 (fault) fault 0/-1073741819 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=0fbc37d8/0fbc37d0 clean=239 afault=485 asym=0 judge=2 states=2000 blocks=12/37 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:1087d1d8,ecx:1078ca7e,edx:ffffffff,ebx:0000009f,esi:10459ea0,edi:80000000,ebp:00000001,esp:0fbc37d0 args=0fbc3e00,10c14ff8,80000000,0fbc3f90"
     }
    ],
-   "rows": 2338
+   "rows": 2362
   },
   "fail/fpu control word": {
    "examples": [
@@ -674,10 +666,6 @@
     {
      "e": "10024b60",
      "raw": "10 mismatch(es), first at state 41 (fpu control word) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=0fbc37e0/0fbc37e0 clean=79 afault=169 asym=0 judge=2 states=2000 blocks=7/77 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:0f89690a,ecx:0f89fffc,edx:0000008a,ebx:0fbc3e2c,esi:10239b7c,edi:102694a0,ebp:0000003c,esp:0fbc37d0 args=101b7181,0f908190,10277afe,0f89fffc"
-    },
-    {
-     "e": "10027660",
-     "raw": "10 mismatch(es), first at state 0 (fpu control word) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=0fbc37d4/0fbc37d4 clean=0 afault=56 asym=0 judge=2 states=2000 blocks=6/8 samecrash=44 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:0f89fffc,ecx:104ccc21,edx:0f897e14,ebx:0f8918a4,esi:000000b6,edi:000000da,ebp:0000001e,esp:0fbc37d0 args=0f894d88,0fbc3f00,0fbc3fdc,1056f591"
     },
     {
      "e": "10069010",
@@ -714,6 +702,10 @@
     {
      "e": "10123100",
      "raw": "10 mismatch(es), first at state 2 (fpu control word) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=0fbc37d4/0fbc37d4 clean=0 afault=18 asym=0 judge=2 states=2000 blocks=2/4 samecrash=18 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:100b58ee,ecx:00000001,edx:10478fa3,ebx:0f8998e4,esi:1022150a,edi:80000000,ebp:0f89c4e0,esp:0fbc37d0 args=10a5774b,0000000d,10398bbb,1042331a"
+    },
+    {
+     "e": "1012bfe0",
+     "raw": "10 mismatch(es), first at state 3 (fpu control word) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=0fbc37dc/0fbc37dc clean=0 afault=27 asym=1 judge=2 states=2000 blocks=0/21 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:0fa2e590,ecx:0f9ced60,edx:8096ef9a,ebx:00000000,esi:00000069,edi:0f89fffc,ebp:105678cc,esp:0fbc37d0 args=10c14ff8,0fbc3918,3f800000,10c14ff8"
     },
     {
      "e": "1016bdf0",
@@ -793,6 +785,10 @@
      "raw": "4 mismatch(es), first at state 3 (memory) fault 0/0 @0f89445c 00000000/00000006 x2 arena store=value A:1/00000000 B:1/00000006 reg=- 00000000/00000000 esp=0fbc37d8/0fbc37d8 clean=132 afault=802 asym=0 judge=2 states=2002 blocks=8/13 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:06060606,ecx:10c14ff8,edx:0fbc3ef0,ebx:10c14ff8,esi:ffffffff,edi:ffffffff,ebp:0f89c9a4,esp:0fbc37d0 args=0f8b0040,00000000,00000000,00000000"
     },
     {
+     "e": "1002a890",
+     "raw": "10 mismatch(es), first at state 46 (memory) fault 0/0 @103ddcc0 00000000/000b0000 x4 image store=missing A:1/00020000 B:0/00000000 reg=- 00000000/00000000 esp=0fbc37dc/0fbc37dc clean=3 afault=94 asym=0 judge=2 states=2000 blocks=9/9 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:102636e6,ecx:0000000e,edx:10c14ff8,ebx:0000000e,esi:6b426562,edi:10c14ff8,ebp:00000000,esp:0fbc37d0 args=0f896be0,103ddcc2,00000009,80000000"
+    },
+    {
      "e": "10030c60",
      "raw": "10 mismatch(es), first at state 2 (memory) fault 0/0 @1032a7e0 1035167c/00000000 x6 image store=extra A:0/00000000 B:1/00000000 reg=- 00000000/00000000 esp=0fbc37d4/0fbc37d4 clean=0 afault=31 asym=0 judge=2 states=2000 blocks=0/3 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:1032a320,ecx:0f8b1880,edx:1032a7f8,ebx:10c14ff8,esi:1032a7f8,edi:0fbc388c,ebp:a05bc79d,esp:0fbc37d0 args=10c14ff8,00000000,000000fa,1032a7f7"
     },
@@ -855,13 +851,9 @@
     {
      "e": "100458f0",
      "raw": "10 mismatch(es), first at state 1 (memory) fault 0/0 @0f8f0e78 3f800000/4e7e0000 x1 other store=missing A:1/3f800000 B:0/00000000 reg=- 00000000/00000000 esp=0fbc37d4/0fbc37d4 clean=9 afault=11 asym=0 judge=2 states=2000 blocks=11/13 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:3f800000,ecx:0f8f0d40,edx:00000001,ebx:000000bd,esi:0f89f720,edi:10144564,ebp:10320c86,esp:0fbc37d0 args=0f89cf24,3f800000,102aa7c5,0fbc39f4"
-    },
-    {
-     "e": "100553c0",
-     "raw": "10 mismatch(es), first at state 3 (memory) fault 0/0 @0fbc37d8 107666e5/00000000 x3 stack store=value A:1/107666e5 B:1/00000000 reg=- 00000000/00000000 esp=0fbc37d8/0fbc37d8 clean=0 afault=15 asym=0 judge=2 states=2000 blocks=0/83 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:41004100,ecx:00000001,edx:0f89fffc,ebx:0f89d0a4,esi:00000000,edi:10c04667,ebp:0fbc3b08,esp:0fbc37d0 args=0f89685c,107666e5,0fbc3a7c,10c14ff8"
     }
    ],
-   "rows": 401
+   "rows": 412
   },
   "fail/no clean state": {
    "examples": [
@@ -876,6 +868,22 @@
     {
      "e": "1000a550",
      "raw": "1 mismatch(es), first at state 0 (no clean state) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=00000000/00000000 clean=0 afault=2000 asym=0 judge=2 states=2000 blocks=0/18 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:00000000,ecx:00000000,edx:00000000,ebx:00000000,esi:00000000,edi:00000000,ebp:00000000,esp:00000000 args=00000000,00000000,00000000,00000000"
+    },
+    {
+     "e": "1000cb20",
+     "raw": "1 mismatch(es), first at state 0 (no clean state) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=00000000/00000000 clean=0 afault=2000 asym=0 judge=2 states=2000 blocks=0/77 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:00000000,ecx:00000000,edx:00000000,ebx:00000000,esi:00000000,edi:00000000,ebp:00000000,esp:00000000 args=00000000,00000000,00000000,00000000"
+    },
+    {
+     "e": "100172d0",
+     "raw": "1 mismatch(es), first at state 0 (no clean state) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=00000000/00000000 clean=0 afault=2000 asym=0 judge=2 states=2000 blocks=0/19 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:00000000,ecx:00000000,edx:00000000,ebx:00000000,esi:00000000,edi:00000000,ebp:00000000,esp:00000000 args=00000000,00000000,00000000,00000000"
+    },
+    {
+     "e": "100262c0",
+     "raw": "1 mismatch(es), first at state 0 (no clean state) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=00000000/00000000 clean=0 afault=2000 asym=0 judge=2 states=2000 blocks=0/77 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:00000000,ecx:00000000,edx:00000000,ebx:00000000,esi:00000000,edi:00000000,ebp:00000000,esp:00000000 args=00000000,00000000,00000000,00000000"
+    },
+    {
+     "e": "10029a50",
+     "raw": "1 mismatch(es), first at state 0 (no clean state) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=00000000/00000000 clean=0 afault=2000 asym=0 judge=2 states=2000 blocks=12/70 samecrash=661 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:00000000,ecx:00000000,edx:00000000,ebx:00000000,esi:00000000,edi:00000000,ebp:00000000,esp:00000000 args=00000000,00000000,00000000,00000000"
     },
     {
      "e": "1002a9f0",
@@ -898,7 +906,7 @@
      "raw": "1 mismatch(es), first at state 0 (no clean state) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=00000000/00000000 clean=0 afault=2000 asym=0 judge=2 states=2000 blocks=0/3 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:00000000,ecx:00000000,edx:00000000,ebx:00000000,esi:00000000,edi:00000000,ebp:00000000,esp:00000000 args=00000000,00000000,00000000,00000000"
     },
     {
-     "e": "10044230",
+     "e": "10044210",
      "raw": "1 mismatch(es), first at state 0 (no clean state) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=00000000/00000000 clean=0 afault=2000 asym=0 judge=2 states=2000 blocks=0/8 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:00000000,ecx:00000000,edx:00000000,ebx:00000000,esi:00000000,edi:00000000,ebp:00000000,esp:00000000 args=00000000,00000000,00000000,00000000"
     },
     {
@@ -910,8 +918,20 @@
      "raw": "1 mismatch(es), first at state 0 (no clean state) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=00000000/00000000 clean=0 afault=2000 asym=0 judge=2 states=2000 blocks=0/7 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:00000000,ecx:00000000,edx:00000000,ebx:00000000,esi:00000000,edi:00000000,ebp:00000000,esp:00000000 args=00000000,00000000,00000000,00000000"
     },
     {
+     "e": "10048000",
+     "raw": "1 mismatch(es), first at state 0 (no clean state) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=00000000/00000000 clean=0 afault=2000 asym=0 judge=2 states=2000 blocks=0/62 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:00000000,ecx:00000000,edx:00000000,ebx:00000000,esi:00000000,edi:00000000,ebp:00000000,esp:00000000 args=00000000,00000000,00000000,00000000"
+    },
+    {
+     "e": "100527e0",
+     "raw": "1 mismatch(es), first at state 0 (no clean state) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=00000000/00000000 clean=0 afault=2000 asym=2 judge=2 states=2000 blocks=0/3 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:00000000,ecx:00000000,edx:00000000,ebx:00000000,esi:00000000,edi:00000000,ebp:00000000,esp:00000000 args=00000000,00000000,00000000,00000000"
+    },
+    {
      "e": "10055040",
      "raw": "1 mismatch(es), first at state 0 (no clean state) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=00000000/00000000 clean=0 afault=2002 asym=0 judge=2 states=2002 blocks=0/56 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:00000000,ecx:00000000,edx:00000000,ebx:00000000,esi:00000000,edi:00000000,ebp:00000000,esp:00000000 args=00000000,00000000,00000000,00000000"
+    },
+    {
+     "e": "1006a480",
+     "raw": "1 mismatch(es), first at state 0 (no clean state) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=00000000/00000000 clean=0 afault=2000 asym=0 judge=2 states=2000 blocks=6/7 samecrash=588 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:00000000,ecx:00000000,edx:00000000,ebx:00000000,esi:00000000,edi:00000000,ebp:00000000,esp:00000000 args=00000000,00000000,00000000,00000000"
     },
     {
      "e": "1006a520",
@@ -922,8 +942,8 @@
      "raw": "1 mismatch(es), first at state 0 (no clean state) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=00000000/00000000 clean=0 afault=2000 asym=0 judge=2 states=2000 blocks=0/19 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:00000000,ecx:00000000,edx:00000000,ebx:00000000,esi:00000000,edi:00000000,ebp:00000000,esp:00000000 args=00000000,00000000,00000000,00000000"
     },
     {
-     "e": "10071f60",
-     "raw": "1 mismatch(es), first at state 0 (no clean state) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=00000000/00000000 clean=0 afault=2000 asym=0 judge=2 states=2000 blocks=2/7 samecrash=1410 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:00000000,ecx:00000000,edx:00000000,ebx:00000000,esi:00000000,edi:00000000,ebp:00000000,esp:00000000 args=00000000,00000000,00000000,00000000"
+     "e": "10071f50",
+     "raw": "1 mismatch(es), first at state 0 (no clean state) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=00000000/00000000 clean=0 afault=2000 asym=0 judge=2 states=2000 blocks=2/7 samecrash=1416 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:00000000,ecx:00000000,edx:00000000,ebx:00000000,esi:00000000,edi:00000000,ebp:00000000,esp:00000000 args=00000000,00000000,00000000,00000000"
     },
     {
      "e": "10084e70",
@@ -936,37 +956,9 @@
     {
      "e": "10089f50",
      "raw": "1 mismatch(es), first at state 0 (no clean state) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=00000000/00000000 clean=0 afault=2000 asym=0 judge=2 states=2000 blocks=12/14 samecrash=1984 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:00000000,ecx:00000000,edx:00000000,ebx:00000000,esi:00000000,edi:00000000,ebp:00000000,esp:00000000 args=00000000,00000000,00000000,00000000"
-    },
-    {
-     "e": "100a9200",
-     "raw": "1 mismatch(es), first at state 0 (no clean state) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=00000000/00000000 clean=0 afault=2000 asym=0 judge=2 states=2000 blocks=5/11 samecrash=1460 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:00000000,ecx:00000000,edx:00000000,ebx:00000000,esi:00000000,edi:00000000,ebp:00000000,esp:00000000 args=00000000,00000000,00000000,00000000"
-    },
-    {
-     "e": "100a97b0",
-     "raw": "1 mismatch(es), first at state 0 (no clean state) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=00000000/00000000 clean=0 afault=2000 asym=0 judge=2 states=2000 blocks=0/5 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:00000000,ecx:00000000,edx:00000000,ebx:00000000,esi:00000000,edi:00000000,ebp:00000000,esp:00000000 args=00000000,00000000,00000000,00000000"
-    },
-    {
-     "e": "100a9810",
-     "raw": "1 mismatch(es), first at state 0 (no clean state) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=00000000/00000000 clean=0 afault=2000 asym=0 judge=2 states=2000 blocks=0/5 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:00000000,ecx:00000000,edx:00000000,ebx:00000000,esi:00000000,edi:00000000,ebp:00000000,esp:00000000 args=00000000,00000000,00000000,00000000"
-    },
-    {
-     "e": "100f15a0",
-     "raw": "1 mismatch(es), first at state 0 (no clean state) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=00000000/00000000 clean=0 afault=2000 asym=0 judge=2 states=2000 blocks=4/6 samecrash=754 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:00000000,ecx:00000000,edx:00000000,ebx:00000000,esi:00000000,edi:00000000,ebp:00000000,esp:00000000 args=00000000,00000000,00000000,00000000"
-    },
-    {
-     "e": "100f17f0",
-     "raw": "1 mismatch(es), first at state 0 (no clean state) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=00000000/00000000 clean=0 afault=2006 asym=0 judge=2 states=2006 blocks=5/44 samecrash=2006 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:00000000,ecx:00000000,edx:00000000,ebx:00000000,esi:00000000,edi:00000000,ebp:00000000,esp:00000000 args=00000000,00000000,00000000,00000000"
-    },
-    {
-     "e": "100f1870",
-     "raw": "1 mismatch(es), first at state 0 (no clean state) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=00000000/00000000 clean=0 afault=2000 asym=0 judge=2 states=2000 blocks=9/11 samecrash=758 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:00000000,ecx:00000000,edx:00000000,ebx:00000000,esi:00000000,edi:00000000,ebp:00000000,esp:00000000 args=00000000,00000000,00000000,00000000"
-    },
-    {
-     "e": "100f1950",
-     "raw": "1 mismatch(es), first at state 0 (no clean state) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=00000000/00000000 clean=0 afault=2000 asym=0 judge=2 states=2000 blocks=2/4 samecrash=2000 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:00000000,ecx:00000000,edx:00000000,ebx:00000000,esi:00000000,edi:00000000,ebp:00000000,esp:00000000 args=00000000,00000000,00000000,00000000"
     }
    ],
-   "rows": 42
+   "rows": 57
   },
   "fail/out-of-region write": {
    "examples": [
@@ -995,6 +987,18 @@
      "raw": "2 mismatch(es), first at state 550 (out-of-region write) fault 0/0 @0827cf28 deadc0de/00000000 x0 other store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=0fbc37d4/0fbc37d4 clean=232 afault=639 asym=0 judge=2 states=2000 blocks=6/8 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:1035cf42,ecx:0827cf09,edx:00000001,ebx:0fbc38c8,esi:0f89fffc,edi:10aad6d2,ebp:0f89fffc,esp:0fbc37d0 args=80000000,0fbc3fdc,0fbc3ee4,ffffffff"
     },
     {
+     "e": "1001e3b0",
+     "raw": "10 mismatch(es), first at state 52 (out-of-region write) fault 0/0 @08080808 deadc0de/00000000 x0 other store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=0fbc37d8/0fbc37d8 clean=284 afault=698 asym=0 judge=2 states=2000 blocks=8/8 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:0fbc3b88,ecx:0fbc3ba0,edx:24242424,ebx:00000023,esi:0f8946b4,edi:0fbc3de8,ebp:0fbc3c9c,esp:0fbc37d0 args=08080808,0f89018c,00000023,1066eaa0"
+    },
+    {
+     "e": "1001e760",
+     "raw": "9 mismatch(es), first at state 132 (out-of-region write) fault 0/0 @0808084c deadc0de/00000000 x0 other store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=0fbc37d8/0fbc37d8 clean=590 afault=1401 asym=0 judge=2 states=2000 blocks=8/8 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:0f891e80,ecx:08080808,edx:00000044,ebx:10c14ff8,esi:10c14ff8,edi:0fbc3f74,ebp:08080808,esp:0fbc37d0 args=0f8917cc,10882f28,0f89fffc,00000000"
+    },
+    {
+     "e": "1001ec90",
+     "raw": "6 mismatch(es), first at state 46 (out-of-region write) fault 0/0 @0808084c deadc0de/00000000 x0 other store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=0fbc37d8/0fbc37d8 clean=604 afault=1390 asym=0 judge=2 states=2000 blocks=8/8 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:0fbc3fdc,ecx:08080808,edx:00000000,ebx:00000000,esi:0f89f478,edi:0000009e,ebp:00000008,esp:0fbc37d0 args=0fbc3fdc,10ac880c,00000008,00000001"
+    },
+    {
      "e": "10022230",
      "raw": "8 mismatch(es), first at state 102 (out-of-region write) fault 0/0 @08080808 deadc0de/00000000 x0 other store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=0fbc37d4/0fbc37d4 clean=452 afault=265 asym=0 judge=2 states=2000 blocks=26/26 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:00000001,ecx:08080808,edx:0f89fffc,ebx:00000000,esi:0f89eb14,edi:80000000,ebp:10c14ff8,esp:0fbc37d0 args=00000072,0fbc3998,ffffffff,0fbc3fdc"
     },
@@ -1004,11 +1008,7 @@
     },
     {
      "e": "100287b0",
-     "raw": "4 mismatch(es), first at state 82 (out-of-region write) fault 0/0 @0c929490 deadc0de/00000000 x0 other store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=0fbc37d4/0fbc37d4 clean=494 afault=1250 asym=0 judge=2 states=2000 blocks=10/10 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:104570b9,ecx:0f89fffc,edx:6fc8ece9,ebx:3faac2a2,esi:0fbc3a1c,edi:10a452ea,ebp:104570b4,esp:0fbc37d0 args=0f89dffc,fd08b4a8,0f891b28,0f89de04"
-    },
-    {
-     "e": "1002a890",
-     "raw": "10 mismatch(es), first at state 103 (out-of-region write) fault 0/0 @08080808 deadc0de/00000000 x0 other store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=0fbc37dc/0fbc37dc clean=536 afault=1310 asym=0 judge=2 states=2000 blocks=9/9 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:102636e6,ecx:0000000e,edx:10c14ff8,ebx:0000000e,esi:6b426562,edi:10c14ff8,ebp:00000000,esp:0fbc37d0 args=0f896be0,08080808,00000014,80000000"
+     "raw": "3 mismatch(es), first at state 82 (out-of-region write) fault 0/0 @0c929490 deadc0de/00000000 x0 other store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=0fbc37d4/0fbc37d4 clean=562 afault=1435 asym=0 judge=2 states=2000 blocks=10/10 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:104570b9,ecx:0f89fffc,edx:6fc8ece9,ebx:3faac2a2,esi:0fbc3a1c,edi:10a452ea,ebp:104570b4,esp:0fbc37d0 args=0f89dffc,fd08b4a8,0f891b28,0f89de04"
     },
     {
      "e": "10043ab0",
@@ -1016,7 +1016,7 @@
     },
     {
      "e": "10044070",
-     "raw": "9 mismatch(es), first at state 52 (out-of-region write) fault 0/0 @0505050c deadc0de/00000000 x0 other store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=0fbc37d4/0fbc37d4 clean=462 afault=248 asym=0 judge=2 states=2000 blocks=15/15 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:00000069,ecx:05050505,edx:107e5426,ebx:ffffffff,esi:101a8030,edi:00000016,ebp:00000001,esp:0fbc37d0 args=0f89fffc,1046703a,baf703a9,80000000"
+     "raw": "10 mismatch(es), first at state 52 (out-of-region write) fault 0/0 @0505050c deadc0de/00000000 x0 other store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=0fbc37d4/0fbc37d4 clean=583 afault=314 asym=0 judge=2 states=2000 blocks=15/15 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:00000069,ecx:05050505,edx:107e5426,ebx:ffffffff,esi:101a8030,edi:00000016,ebp:00000001,esp:0fbc37d0 args=0f89fffc,1046703a,baf703a9,80000000"
     },
     {
      "e": "1004e220",
@@ -1061,24 +1061,12 @@
     {
      "e": "100a3fe0",
      "raw": "10 mismatch(es), first at state 4 (out-of-region write) fault 0/0 @09090908 deadc0de/00000000 x0 other store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=0fbc37d4/0fbc37d4 clean=167 afault=68 asym=0 judge=2 states=2000 blocks=36/54 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:10c14ff8,ecx:00000009,edx:00000080,ebx:7b2b5363,esi:ffffffff,edi:20202020,ebp:00000009,esp:0fbc37d0 args=09090909,108af2b4,e4100c26,0fbc3938"
-    },
-    {
-     "e": "100b2dd0",
-     "raw": "6 mismatch(es), first at state 240 (out-of-region write) fault 0/0 @09090a6c deadc0de/00000000 x0 other store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=0fbc37d4/0fbc37d4 clean=370 afault=293 asym=0 judge=2 states=2006 blocks=47/54 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:0fbc3c1c,ecx:0fbc3a34,edx:ffffffff,ebx:0fbc3dc8,esi:0fbc3b24,edi:106345e5,ebp:10630550,esp:0fbc37d0 args=00000000,0fbc3f40,0f89fffc,ffffffff"
-    },
-    {
-     "e": "100b8b20",
-     "raw": "6 mismatch(es), first at state 388 (out-of-region write) fault 0/0 @09090b5c deadc0de/00000000 x0 other store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=0fbc37d4/0fbc37d4 clean=304 afault=349 asym=0 judge=2 states=2002 blocks=14/26 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:6e69616d,ecx:09090909,edx:00000089,ebx:ffffffff,esi:10c14ff8,edi:0fbc3ac0,ebp:00000065,esp:0fbc37d0 args=10a669bb,1028e932,10c14ff8,00000084"
     }
    ],
-   "rows": 246
+   "rows": 252
   },
   "fail/st0": {
    "examples": [
-    {
-     "e": "10002d80",
-     "raw": "10 mismatch(es), first at state 4 (st0) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=0fbc37d4/0fbc37d4 clean=28 afault=0 asym=0 judge=2 states=2000 blocks=6/8 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:00000000,ecx:10c14ff8,edx:00000058,ebx:10396109,esi:0f89fffc,edi:0f89fffc,ebp:0fbc39b4,esp:0fbc37d0 args=104a594c,0fbc3a3c,00000000,96e8c180"
-    },
     {
      "e": "1004e4e0",
      "raw": "10 mismatch(es), first at state 9 (st0) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=0fbc37d8/0fbc37d8 clean=80 afault=110 asym=0 judge=2 states=2000 blocks=32/32 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:1046b2ef,ecx:0f892764,edx:0fbc3fdc,ebx:10b32f67,esi:0f89c058,edi:106ad4e3,ebp:104d3673,esp:0fbc37d0 args=0f897074,0000003f,ffffffff,0000006f"
@@ -1092,13 +1080,17 @@
      "raw": "10 mismatch(es), first at state 4 (st0) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=0fbc37d4/0fbc37d4 clean=0 afault=33 asym=0 judge=2 states=2000 blocks=6/31 samecrash=27 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:00000000,ecx:00000001,edx:1025adce,ebx:00000001,esi:1018fbf6,edi:00000011,ebp:ffffffff,esp:0fbc37d0 args=00000044,00000008,0f894fac,10262278"
     }
    ],
-   "rows": 4
+   "rows": 3
   },
   "gold/": {
    "examples": [
     {
      "e": "10001d20",
      "raw": "COWDIFF PASS 10001d20 states=284 blocks=34/34 clean=100 afault=184 asym=0 grade=contract judge=2"
+    },
+    {
+     "e": "10002d80",
+     "raw": "COWDIFF PASS 10002d80 states=100 blocks=8/8 clean=100 afault=0 asym=0 grade=contract judge=2"
     },
     {
      "e": "10003040",
@@ -1110,7 +1102,7 @@
     },
     {
      "e": "100037d0",
-     "raw": "COWDIFF PASS 100037d0 states=710 blocks=65/65 clean=292 afault=418 asym=0 grade=contract judge=2 samecrash=29 inconclusive=0"
+     "raw": "COWDIFF PASS 100037d0 states=710 blocks=65/65 clean=292 afault=418 asym=0 grade=contract judge=2 samecrash=27 inconclusive=0"
     },
     {
      "e": "10005720",
@@ -1191,13 +1183,9 @@
     {
      "e": "100151d0",
      "raw": "COWDIFF PASS 100151d0 states=172 blocks=8/8 clean=100 afault=72 asym=0 grade=contract judge=2 samecrash=72 inconclusive=0"
-    },
-    {
-     "e": "10015300",
-     "raw": "COWDIFF PASS 10015300 states=268 blocks=7/7 clean=100 afault=168 asym=0 grade=contract judge=2 samecrash=168 inconclusive=0"
     }
    ],
-   "rows": 2556
+   "rows": 2663
   },
   "noisy/call args": {
    "examples": [
@@ -1369,7 +1357,7 @@
     },
     {
      "e": "10100970",
-     "raw": "10 mismatch(es), first at state 10 (eax) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=eax 0000000f/00003e28 esp=0fbc37d4/0fbc37d4 clean=0 afault=46 asym=0 judge=2 states=2000 blocks=0/11 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:105cdde8,ecx:0f896d04,edx:00000000,ebx:00000010,esi:0000ffff,edi:00000001,ebp:10a26f99,esp:0fbc37d0 args=0f898b0c,7b3d468a,0fbc3e28,00000001"
+     "raw": "10 mismatch(es), first at state 10 (eax) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=eax 0000000f/00000001 esp=0fbc37d4/0fbc37d4 clean=35 afault=116 asym=0 judge=2 states=2000 blocks=11/11 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:105cdde8,ecx:0f896d04,edx:00000000,ebx:00000010,esi:0000ffff,edi:00000001,ebp:10a26f99,esp:0fbc37d0 args=0f898b0c,7b3d468a,0fbc3e28,00000001"
     },
     {
      "e": "10100ab0",
@@ -1378,10 +1366,6 @@
     {
      "e": "10107b70",
      "raw": "10 mismatch(es), first at state 0 (eax) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=eax 00000001/00000000 esp=0fbc37d4/0fbc37d4 clean=0 afault=32 asym=0 judge=2 states=2000 blocks=0/23 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:67e555da,ecx:ffffffff,edx:10c14ff8,ebx:10343d97,esi:00000008,edi:00000008,ebp:10aa9f70,esp:0fbc37d0 args=106d5e6c,00000000,0fbc3ca4,0f89fffc"
-    },
-    {
-     "e": "1010c4d0",
-     "raw": "10 mismatch(es), first at state 2 (eax) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=eax 0f891c24/00000000 esp=0fbc37d8/0fbc37d8 clean=0 afault=76 asym=0 judge=2 states=2000 blocks=0/36 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:0f89fffc,ecx:0f89d488,edx:10599e96,ebx:00000001,esi:00000001,edi:0f89fffc,ebp:10c14ff8,esp:0fbc37d0 args=0f891c24,0fbc3fdc,1085da50,0fbc3fdc"
     },
     {
      "e": "10126480",
@@ -1394,9 +1378,13 @@
     {
      "e": "1013f180",
      "raw": "10 mismatch(es), first at state 62 (eax) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=eax 10621801/00000000 esp=0fbc37d4/0fbc37d4 clean=251 afault=695 asym=0 judge=2 states=2000 blocks=8/8 samecrash=277 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:00000000,ecx:0fbc3a10,edx:0fbc3c78,ebx:0f8986c0,esi:102b23ac,edi:0000004d,ebp:80000000,esp:0fbc37d0 args=10621838,100d920d,ffffffff,0f89d490"
+    },
+    {
+     "e": "10143630",
+     "raw": "10 mismatch(es), first at state 0 (eax) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=eax ffffffff/00000000 esp=0fbc37dc/0fbc37dc clean=0 afault=0 asym=0 judge=2 states=2001 blocks=0/34 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:0f89d97c,ecx:00000000,edx:3d58334c,ebx:107886f0,esi:00000001,edi:0fbc3fdc,ebp:80000000,esp:0fbc37d0 args=00000000,00000000,00000000,00000000"
     }
    ],
-   "rows": 46
+   "rows": 45
   },
   "noisy/edx": {
    "examples": [
@@ -1451,11 +1439,11 @@
    "examples": [
     {
      "e": "10029f00",
-     "raw": "10 mismatch(es), first at state 0 (fault) fault 0/-1073741819 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=0fbc37d8/0fbc37d0 clean=0 afault=15 asym=0 judge=2 states=2000 blocks=2/5 samecrash=15 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:0fbc3fdc,ecx:10454854,edx:00000001,ebx:0fbc3e00,esi:10e7960b,edi:1078238c,ebp:0f89fffc,esp:0fbc37d0 args=10014f3e,ffffffff,107a3a97,0fbc3f60"
+     "raw": "7 mismatch(es), first at state 20 (fault) fault 0/-1073741819 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=0fbc37d8/0fbc37c8 clean=282 afault=435 asym=0 judge=2 states=2000 blocks=5/5 samecrash=433 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:0fbc3fdc,ecx:0f89f72c,edx:0f89fffc,ebx:00000000,esi:00000001,edi:104a654d,ebp:0fbc3cd0,esp:0fbc37d0 args=00000001,10c14ff8,0fbc3f60,c0e4fa24"
     },
     {
      "e": "1002b630",
-     "raw": "10 mismatch(es), first at state 2 (fault) fault 0/-1073741819 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=0fbc37d8/0fbc37d0 clean=0 afault=14 asym=0 judge=2 states=2000 blocks=2/5 samecrash=14 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:0f8917f0,ecx:0f897aa0,edx:0fbc3bd4,ebx:f9c3ad23,esi:00000001,edi:0fbc3ac4,ebp:10334c0b,esp:0fbc37d0 args=0fbc3b30,0fbc3938,0c3c3023,0f89a0b4"
+     "raw": "10 mismatch(es), first at state 12 (fault) fault 0/-1073741819 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=0fbc37d8/0fbc37c8 clean=535 afault=941 asym=0 judge=2 states=2000 blocks=5/5 samecrash=941 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:c01e7df0,ecx:0f892f1c,edx:00000000,ebx:0f89a317,esi:107b8398,edi:0fbc3958,ebp:ffffffff,esp:0fbc37d0 args=0f893ba8,0fbc3cfc,000000fa,00000001"
     },
     {
      "e": "1002c7e0",
@@ -1526,6 +1514,10 @@
      "raw": "10 mismatch(es), first at state 8 (fault) fault 0/-1073741819 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=0fbc37d8/0fbc37cc clean=15 afault=29 asym=0 judge=2 states=2000 blocks=22/24 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:10545a24,ecx:1071d63d,edx:106d96ca,ebx:0fbc3df4,esi:c82ae67c,edi:1021a936,ebp:0fbc3c80,esp:0fbc37d0 args=80000000,10c14ff8,0f89fffc,107a761b"
     },
     {
+     "e": "101266b0",
+     "raw": "10 mismatch(es), first at state 16 (fault) fault 0/-1073741819 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=0fbc37dc/0fbc37c8 clean=18 afault=67 asym=0 judge=2 states=2000 blocks=29/33 samecrash=2 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:0fbc3f64,ecx:10146b7c,edx:ffffffff,ebx:00000001,esi:0f89fffc,edi:80000000,ebp:10c14ff8,esp:0fbc37d0 args=0f89121c,0fbc3bf4,0fbc3a68,80000000"
+    },
+    {
      "e": "101399f0",
      "raw": "10 mismatch(es), first at state 1 (fault) fault 0/-1073741819 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=0fbc37dc/0fbc37d0 clean=17 afault=70 asym=0 judge=2 states=2000 blocks=5/6 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:0f898418,ecx:0f940ec0,edx:0fbc3fd4,ebx:10a86548,esi:0fbc3fdc,edi:107d5c21,ebp:0fbc3f48,esp:0fbc37d0 args=87ee00c0,0fbc3fdc,ffffffff,10769536"
     },
@@ -1544,13 +1536,9 @@
     {
      "e": "10164230",
      "raw": "10 mismatch(es), first at state 0 (fault) fault 0/-1073741819 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=0fbc37d8/0fbc37cc clean=35 afault=8 asym=0 judge=2 states=2000 blocks=11/14 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:0f894d44,ecx:0fbc3da8,edx:10333360,ebx:5a9c79c0,esi:10809187,edi:108aa6a3,ebp:10333360,esp:0fbc37d0 args=ffffffff,10534896,00000004,5f6904ba"
-    },
-    {
-     "e": "1018c0f0",
-     "raw": "10 mismatch(es), first at state 0 (fault) fault 0/-1073741819 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=0fbc37d8/0fbc37c8 clean=0 afault=3 asym=0 judge=2 states=2000 blocks=0/12 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:cda76cf5,ecx:10c14ff8,edx:6dc6c45b,ebx:09090909,esi:a12879d5,edi:09090909,ebp:10062e0e,esp:0fbc37d0 args=00000009,00000000,0000000a,106f4663"
     }
    ],
-   "rows": 49
+   "rows": 50
   },
   "noisy/fpu control word": {
    "examples": [
@@ -1593,7 +1581,7 @@
     },
     {
      "e": "100db7f0",
-     "raw": "2 mismatch(es), first at state 70 (memory) fault 0/0 @10b2cc0c 6b1d0029/00000008 x24 image store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=0fbc37dc/0fbc37dc clean=234 afault=700 asym=0 judge=2 states=2000 blocks=8/8 samecrash=672 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:00000008,ecx:10bf6fef,edx:80000000,ebx:08080808,esi:0f89173c,edi:0f896210,ebp:0f89fffc,esp:0fbc37d0 args=106e66f9,0fbc39a8,1041beb0,106ccffe"
+     "raw": "1 mismatch(es), first at state 70 (memory) fault 0/0 @10b82c0c 02a31020/00000008 x24 image store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=0fbc37dc/0fbc37dc clean=515 afault=1484 asym=0 judge=2 states=2000 blocks=8/8 samecrash=1414 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:00000008,ecx:10bf6fef,edx:80000000,ebx:08080808,esi:0f89173c,edi:0f896210,ebp:0f89fffc,esp:0fbc37d0 args=106e66f9,0fbc39a8,1041beb0,106ccffe"
     },
     {
      "e": "100e4fd0",
@@ -1665,7 +1653,7 @@
     },
     {
      "e": "101a6c80",
-     "raw": "4 mismatch(es), first at state 71 (memory) fault 0/0 @108e890c 00000000/10333360 x1 image store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=0fbc37d4/0fbc37d4 clean=1502 afault=494 asym=0 judge=2 states=2000 blocks=4/4 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:00000004,ecx:0bbc392c,edx:0f8923bc,ebx:00000004,esi:0fbc39dc,edi:80000000,ebp:80000000,esp:0fbc37d0 args=00000000,00000000,00000003,1088e695"
+     "raw": "4 mismatch(es), first at state 71 (memory) fault 0/0 @108a590c 00000000/10333360 x1 image store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=0fbc37d4/0fbc37d4 clean=1502 afault=494 asym=0 judge=2 states=2000 blocks=4/4 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:00000004,ecx:0bbc392c,edx:0f8923bc,ebx:00000004,esi:0fbc39dc,edi:80000000,ebp:80000000,esp:0fbc37d0 args=00000000,00000000,00000003,1088e695"
     },
     {
      "e": "101e2c10",
@@ -1854,7 +1842,7 @@
      "raw": "COWDIFF PASS 100e7140 states=652 blocks=30/31 clean=266 afault=386 asym=0 grade=contract judge=2 samecrash=386 inconclusive=0"
     }
    ],
-   "rows": 154
+   "rows": 156
   },
   "timeout/timeout": {
    "examples": [
@@ -1904,11 +1892,7 @@
     },
     {
      "e": "10016300",
-     "raw": "1 mismatch(es), first at state 1697 (timeout) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=00000000/00000000 clean=0 afault=1697 asym=0 judge=2 states=2000 blocks=3/8 samecrash=1692 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:00000000,ecx:00000000,edx:00000000,ebx:00000000,esi:00000000,edi:00000000,ebp:00000000,esp:00000000 args=00000000,00000000,00000000,00000000"
-    },
-    {
-     "e": "100172d0",
-     "raw": "1 mismatch(es), first at state 1957 (timeout) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=00000000/00000000 clean=0 afault=1957 asym=0 judge=2 states=2000 blocks=0/19 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:00000000,ecx:00000000,edx:00000000,ebx:00000000,esi:00000000,edi:00000000,ebp:00000000,esp:00000000 args=00000000,00000000,00000000,00000000"
+     "raw": "1 mismatch(es), first at state 1517 (timeout) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=00000000/00000000 clean=0 afault=1517 asym=0 judge=2 states=2000 blocks=3/8 samecrash=1512 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:00000000,ecx:00000000,edx:00000000,ebx:00000000,esi:00000000,edi:00000000,ebp:00000000,esp:00000000 args=00000000,00000000,00000000,00000000"
     },
     {
      "e": "10018280",
@@ -1921,10 +1905,6 @@
     {
      "e": "10026890",
      "raw": "1 mismatch(es), first at state 901 (timeout) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=00000000/00000000 clean=0 afault=901 asym=0 judge=2 states=2000 blocks=0/65 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:00000000,ecx:00000000,edx:00000000,ebx:00000000,esi:00000000,edi:00000000,ebp:00000000,esp:00000000 args=00000000,00000000,00000000,00000000"
-    },
-    {
-     "e": "1002b390",
-     "raw": "1 mismatch(es), first at state 733 (timeout) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=00000000/00000000 clean=0 afault=733 asym=0 judge=2 states=2000 blocks=0/28 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:00000000,ecx:00000000,edx:00000000,ebx:00000000,esi:00000000,edi:00000000,ebp:00000000,esp:00000000 args=00000000,00000000,00000000,00000000"
     },
     {
      "e": "1002b6a0",
@@ -1944,7 +1924,7 @@
     },
     {
      "e": "1003b1a0",
-     "raw": "1 mismatch(es), first at state 1766 (timeout) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=00000000/00000000 clean=0 afault=1766 asym=0 judge=2 states=2000 blocks=4/12 samecrash=1262 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:00000000,ecx:00000000,edx:00000000,ebx:00000000,esi:00000000,edi:00000000,ebp:00000000,esp:00000000 args=00000000,00000000,00000000,00000000"
+     "raw": "1 mismatch(es), first at state 1698 (timeout) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=00000000/00000000 clean=0 afault=1698 asym=0 judge=2 states=2000 blocks=4/12 samecrash=1214 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:00000000,ecx:00000000,edx:00000000,ebx:00000000,esi:00000000,edi:00000000,ebp:00000000,esp:00000000 args=00000000,00000000,00000000,00000000"
     },
     {
      "e": "1003c720",
@@ -1957,9 +1937,17 @@
     {
      "e": "1003db50",
      "raw": "1 mismatch(es), first at state 518 (timeout) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=00000000/00000000 clean=0 afault=518 asym=0 judge=2 states=2000 blocks=0/3 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:00000000,ecx:00000000,edx:00000000,ebx:00000000,esi:00000000,edi:00000000,ebp:00000000,esp:00000000 args=00000000,00000000,00000000,00000000"
+    },
+    {
+     "e": "1003ddf0",
+     "raw": "1 mismatch(es), first at state 566 (timeout) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=00000000/00000000 clean=0 afault=566 asym=0 judge=2 states=2000 blocks=0/3 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:00000000,ecx:00000000,edx:00000000,ebx:00000000,esi:00000000,edi:00000000,ebp:00000000,esp:00000000 args=00000000,00000000,00000000,00000000"
+    },
+    {
+     "e": "1003eb00",
+     "raw": "1 mismatch(es), first at state 627 (timeout) fault 0/0 @00000000 00000000/00000000 x0 - store=missing A:0/00000000 B:0/00000000 reg=- 00000000/00000000 esp=00000000/00000000 clean=0 afault=627 asym=0 judge=2 states=2000 blocks=0/3 samecrash=0 inconclusive=0 brokeframe=0 noret=0 call=0:00000000/00000000 in=eax:00000000,ecx:00000000,edx:00000000,ebx:00000000,esi:00000000,edi:00000000,ebp:00000000,esp:00000000 args=00000000,00000000,00000000,00000000"
     }
    ],
-   "rows": 466
+   "rows": 458
   },
   "weak/": {
    "examples": [
@@ -2064,8 +2052,8 @@
      "raw": "COWDIFF PASS 1005f800 states=831 blocks=6/9 clean=190 afault=641 asym=0 grade=contract judge=2"
     }
    ],
-   "rows": 230
+   "rows": 234
   }
  },
- "rows_with_a_line": 8090
+ "rows_with_a_line": 8227
 }

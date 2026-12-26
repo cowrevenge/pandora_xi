@@ -26,7 +26,7 @@ entry	state	tier	needs	file
 1000d230	true64	gold	-	free/XiFileImpl_execUserDirectory_step_ByteSwap32_shared_step_1000d230.c
 1000d2e0	true64	gold	-	free/forward_to_swap_bytes_u16_stub_1000d2e0.c
 1000d2f0	true64	gold	-	free/forward_to_ByteSwap_Swap16_stub_1000d2f0.c
-1000d320	true64	fail	-	free/ByteSwap_logic_small_1000d320.c
+1000d320	true64	gold	-	free/ByteSwap_logic_small_1000d320.c
 1000d340	true64	fail	-	free/XiFileImpl_execUserDirectory_step_ByteSwap32_shared_step_wrapper_1000d340.c
 1000d620	true64	gold	-	CEnv/CEnv_Nop_1000d620.c
 1000d6d0	true64	gold	-	free/cpu_noop_indirect_1000d6d0.c
@@ -45,7 +45,7 @@ entry	state	tier	needs	file
 10015330	true64	gold	-	free/Matrix_noop_indirect_a_10015330.c
 10015740	true64	gold	-	free/YmDB_SetScreenCol_10015740.c
 100160b0	true64	gold	-	free/os_return_true_indirect_100160b0.c
-100172d0	true64	timeout	-	free/WinMain_Draw_wrapper_100172d0.c
+100172d0	true64	fail	-	free/WinMain_Draw_wrapper_100172d0.c
 10017c10	true64	fail	-	free/SetLocate_call_helper_indirect_10017c10.c
 10017d20	true64	gold	-	free/ErrorReport_NoOpVarargsA_10017d20.c
 10017d30	true64	gold	-	free/ErrorReport_NoOpVarargsB_10017d30.c
@@ -250,7 +250,7 @@ entry	state	tier	needs	file
 10074630	true64	gold	-	free/YmResource_noop_indirect_10074630.c
 10074640	true64	gold	-	free/YmResource_noop_indirect_a_10074640.c
 10078140	true64	gold	-	free/cmd_wait_10078140.c
-10080350	true64	fail	-	free/ZoneSetUp_inner_step_a_10080350.c
+10080350	true64	nocompile	-	free/ZoneSetUp_inner_step_a_10080350.c
 10080cd0	true64	fail	-	free/Actor_call_helper_indirect_10080cd0.c
 10080ce0	true64	fail	-	free/cmdf_COM_STATUSOFF_wrapper_10080ce0.c
 10081d20	true64	gold	-	free/XiActor_GetColor_10081d20.c
@@ -361,7 +361,7 @@ entry	state	tier	needs	file
 10082660	true64	gold	-	free/XiActor_OcclusionClip_10082660.c
 10082670	true64	gold	-	free/XiActor_AmIUserControlTarget_10082670.c
 10082680	true64	gold	-	free/XiActor_AmIControlActor_10082680.c
-10082690	true64	nocompile	-	free/XiActor_IsControlLock_v_10082690.c
+10082690	true64	gold	-	free/XiActor_IsControlLock_v_10082690.c
 100826a0	true64	gold	-	free/XiActor_IsControlLock_c_100826a0.c
 100826b0	true64	gold	-	free/XiActor_IsDirectionLock_v_100826b0.c
 100826c0	true64	gold	-	free/XiActor_IsDirectionLock_c_100826c0.c
@@ -397,7 +397,7 @@ entry	state	tier	needs	file
 10084ef0	true64	gold	-	YmResource/YmResource_fn_10084ef0_10084ef0.c
 10085a80	true64	fail	-	XiActor/XiActor_XiActor_store_members_10085a80.c
 10086fc0	true64	gold	-	free/spell_id_is_valid_10086fc0.c
-10087130	true64	fail	-	free/get_do_GetItemDataMenber_wrapper_a_inner_step_10087130.c
+10087130	true64	gold	-	free/get_do_GetItemDataMenber_wrapper_a_inner_step_10087130.c
 10087470	true64	gold	-	free/AtelIdle_noop_indirect_10087470.c
 10089f80	true64	gold	-	free/XiAtelBuff_wraps_fishing_resource_resend_step_shared_step_shared_step_10089f80.c
 1008a8d0	true64	gold	-	free/XiAtelBuff_empty_a_1008a8d0.c
@@ -452,13 +452,13 @@ entry	state	tier	needs	file
 100ab680	true64	gold	-	CXiGeomActor/CXiGeomActor_CXiGeomActor_return_true_100ab680.c
 100abd90	true64	gold	-	free/CXiDollActor_get_member_ptr_indirect_100abd90.c
 100abda0	true64	gold	-	free/CXiDollActor_get_member_ptr_indirect_a_100abda0.c
-100abfb0	true64	fail	-	free/vec4_copy_wrapper_100abfb0.c
+100abfb0	true64	gold	-	free/vec4_copy_wrapper_100abfb0.c
 100ac380	true64	gold	-	free/XiDoorActor_OnDrawName_100ac380.c
 100ac9c0	true64	gold	-	free/XiDoorActor_GetPtr5C4_100ac9c0.c
 100ac9d0	true64	gold	-	free/XiDoorActor_GetDir_100ac9d0.c
 100ac9e0	true64	gold	-	free/XiDoorActor_IsReadComplete_100ac9e0.c
 100ad940	true64	gold	-	free/XiEvent_noop_indirect_100ad940.c
-100b4350	true64	fail	-	XiEvent/XiEvent_fn_100b4350_100b4350.c
+100b4350	true64	gold	-	XiEvent/XiEvent_fn_100b4350_100b4350.c
 100bd180	true64	gold	-	XiEvent/XiEvent_XiEvent_return_this_100bd180.c
 100bd190	true64	gold	-	XiEvent/XiEvent_XiEvent_empty_100bd190.c
 100bd950	true64	gold	-	free/message_return_false_indirect_100bd950.c
@@ -513,7 +513,7 @@ entry	state	tier	needs	file
 100da500	true64	gold	-	free/fn_100da500_100da500.c
 100da510	true64	gold	-	free/fn_100da510_100da510.c
 100da520	true64	gold	-	free/fn_100da520_100da520.c
-100db6c0	true64	fail	-	free/NT_logic_small_a_100db6c0.c
+100db6c0	true64	gold	-	free/NT_logic_small_a_100db6c0.c
 100db6d0	true64	gold	-	free/NT_SYS_getChrName_100db6d0.c
 100db6e0	true64	gold	-	free/NT_SYS_getChrStatus_100db6e0.c
 100db6f0	true64	gold	-	free/IwLoadCharInfo_inner_step_100db6f0.c
@@ -530,11 +530,11 @@ entry	state	tier	needs	file
 100db7d0	true64	gold	-	NT/NT_NT_SYS_getArea_100db7d0.c
 100db7e0	true64	gold	-	NT/NT_NT_SYS_getLv_100db7e0.c
 100db7f0	true64	noisy	-	free/NT_SYS_setChrInfo_100db7f0.c
-100db810	true64	fail	-	free/NT_SYS_setChrName_100db810.c
+100db810	true64	nocompile	-	free/NT_SYS_setChrName_100db810.c
 100db830	true64	fail	-	free/NT_SYS_setFriendPasswd_100db830.c
-100db850	true64	fail	-	free/NT_SYS_setWorldName_100db850.c
+100db850	true64	nocompile	-	free/NT_SYS_setWorldName_100db850.c
 100db8d0	true64	gold	-	free/NT_SYS_setTownNo_100db8d0.c
-100dba90	true64	timeout	-	free/NT_SYS_setGMWorldNo_100dba90.c
+100dba90	true64	nocompile	-	free/NT_SYS_setGMWorldNo_100dba90.c
 100dbac0	true64	gold	-	free/NT_SYS_getTotalModePhase_100dbac0.c
 100dbb40	true64	gold	-	free/NT_SYS_resetDataFileParam_100dbb40.c
 100dbde0	true64	gold	-	free/net_clock_stand_up_return_true_helper_100dbde0.c
@@ -550,9 +550,9 @@ entry	state	tier	needs	file
 100dd4f0	true64	gold	-	free/game_return_true_indirect_b_100dd4f0.c
 100dd500	true64	gold	-	free/game_return_true_indirect_c_100dd500.c
 100dd510	true64	gold	-	free/game_return_true_indirect_d_100dd510.c
-100dd940	true64	fail	-	free/srand_bit_math_small_100dd940.c
+100dd940	true64	nocompile	-	free/srand_bit_math_small_100dd940.c
 100dd960	true64	gold	-	free/srand_compute_indirect_100dd960.c
-100dd9b0	true64	hang	-	free/packet_compare_small_100dd9b0.c
+100dd9b0	true64	error	-	free/packet_compare_small_100dd9b0.c
 100dddb0	true64	gold	-	free/enQueAddSizeGet_100dddb0.c
 100df890	true64	gold	-	free/huffman_return_true_indirect_100df890.c
 100dfd30	true64	gold	-	free/auction_return_true_indirect_100dfd30.c
@@ -633,7 +633,7 @@ entry	state	tier	needs	file
 100fea90	true64	-	-	free/CTkEquip_IsEquipment_wrapper_shared_step_wrapper_shared_step_100fea90.c
 100feb00	true64	weak	-	free/CTkEquip_IsEquipment_wrapper_shared_step_wrapper_shared_step_wrapper_c_100feb00.c
 100fedc0	true64	gold	-	free/item_info_format_imbue_puzzle_line_shared_step_a_inner_step_shared_step_100fedc0.c
-100fee40	true64	weak	-	free/item_info_format_imbue_puzzle_line_shared_step_a_inner_step_100fee40.c
+100fee40	true64	fail	-	free/item_info_format_imbue_puzzle_line_shared_step_a_inner_step_100fee40.c
 100fef20	true64	-	-	free/game_return_true_indirect_l_100fef20.c
 100fef60	true64	gold	-	free/game_return_true_indirect_m_100fef60.c
 100fefa0	true64	gold	-	free/item_bit_math_routine_100fefa0.c
@@ -699,7 +699,7 @@ entry	state	tier	needs	file
 10111b60	true64	gold	-	FDtDataSet/FDtDataSet_fn_10111b60_10111b60.c
 101122a0	true64	gold	-	free/FDtDataSet_empty_b_101122a0.c
 101125a0	true64	gold	-	FDtSelectionNode/FDtSelectionNode_fn_101125a0_101125a0.c
-10114110	true64	error	-	FDtXi/FDtXi_FDtXi_return_zero_10114110.c
+10114110	true64	gold	-	FDtXi/FDtXi_FDtXi_return_zero_10114110.c
 101152b0	true64	gold	-	free/game_noop_indirect_f_101152b0.c
 101152c0	true64	gold	-	free/game_noop_indirect_g_101152c0.c
 101152d0	true64	gold	-	POL/NetCellFont_ReturnOneA_101152d0.c
@@ -708,19 +708,19 @@ entry	state	tier	needs	file
 10118520	true64	gold	-	free/NetCellFont_NoOpB_10118520.c
 10119870	true64	gold	-	free/menu_button_kind_is_clickable_10119870.c
 1011c900	true64	gold	-	menu_cnqframe/menu_cnqframe_fn_1011c900_1011c900.c
-1011d970	true64	nocompile	-	free/NetCellFont_MeasureTextWidthFwd_1011d970.c
+1011d970	true64	error	-	free/NetCellFont_MeasureTextWidthFwd_1011d970.c
 1011da30	true64	gold	-	free/IsChar_1011da30.c
 1011e290	true64	gold	-	free/Cell_FindEntryByName_get_member_ptr_helper_1011e290.c
 10120b80	true64	gold	-	free/Cell_TestAny38Or0B8_10120b80.c
 10120bb0	true64	gold	-	free/Cell_TestAny1DOr9D_10120bb0.c
 10120be0	true64	gold	-	free/Cell_TestAny2AOr36_10120be0.c
-10122450	true64	fail	-	free/Cell_logic_small_10122450.c
+10122450	true64	gold	-	free/Cell_logic_small_10122450.c
 101226a0	true64	gold	-	free/Cell_logic_small_a_101226a0.c
-101228f0	true64	fail	-	free/getKeyboardDirHMap_do_getKeyboardDirHMap_shared_step_c_b_101228f0.c
-10122920	true64	fail	-	free/getKeyboardDirHMap_do_getKeyboardDirHMap_shared_step_c_a_10122920.c
+101228f0	true64	gold	-	free/getKeyboardDirHMap_do_getKeyboardDirHMap_shared_step_c_b_101228f0.c
+10122920	true64	gold	-	free/getKeyboardDirHMap_do_getKeyboardDirHMap_shared_step_c_a_10122920.c
 10122950	true64	fail	-	free/getKeyboardDirHMap_do_getKeyboardDirHMap_shared_step_c_10122950.c
-10122980	true64	fail	-	free/getKeyboardDirHMap_do_getKeyboardDirHMap_shared_step_c_e_10122980.c
-101229b0	true64	fail	-	free/getKeyboardDirHMap_do_getKeyboardDirHMap_shared_step_c_d_101229b0.c
+10122980	true64	gold	-	free/getKeyboardDirHMap_do_getKeyboardDirHMap_shared_step_c_e_10122980.c
+101229b0	true64	gold	-	free/getKeyboardDirHMap_do_getKeyboardDirHMap_shared_step_c_d_101229b0.c
 101229f0	true64	fail	-	free/getKeyboardDirHMap_do_getKeyboardDirHMap_shared_step_c_c_101229f0.c
 101234c0	true64	gold	-	free/getKeyboardDirHMap_shared_step_a_wrapper_101234c0.c
 101234f0	true64	gold	-	free/getKeyboardDirHMap_shared_step_wrapper_101234f0.c
@@ -779,23 +779,23 @@ entry	state	tier	needs	file
 1012e530	true64	gold	-	free/CTkDelivery_return_zero_d_1012e530.c
 1012e540	true64	gold	-	free/CTkDelivery_empty_e_1012e540.c
 1012e550	true64	gold	-	free/CTkDelivery_return_false_i_1012e550.c
-1012e570	true64	error	-	YkWndItemCtrlDelivery/CTkDelivery_return_const_1_a_1012e570.c
+1012e570	true64	gold	-	YkWndItemCtrlDelivery/CTkDelivery_return_const_1_a_1012e570.c
 1012e580	true64	gold	-	YkWndItemCtrlDelivery/CTkDelivery_return_const_1_b_1012e580.c
 10131570	true64	gold	-	YkWndItemCtrlEquip/YkWndItemCtrlEquip_YkWndItemCtrlEquip_empty_a_10131570.c
 10131580	true64	gold	-	YkWndItemCtrlEquip/YkWndItemCtrlEquip_YkWndItemCtrlEquip_empty_b_10131580.c
 10131a50	true64	gold	-	YkWndItemCtrlEquip/YkWndItemCtrlEquip_YkWndItemCtrlEquip_return_true_10131a50.c
 10131a60	true64	gold	-	YkWndItemCtrlEquip/YkWndItemCtrlEquip_YkWndItemCtrlEquip_return_const_1_a_10131a60.c
-10131a70	true64	error	-	YkWndItemCtrlEquip/YkWndItemCtrlEquip_YkWndItemCtrlEquip_return_const_2_10131a70.c
+10131a70	true64	gold	-	YkWndItemCtrlEquip/YkWndItemCtrlEquip_YkWndItemCtrlEquip_return_const_2_10131a70.c
 10131aa0	true64	gold	-	YkWndItemCtrlEquip/YkWndItemCtrlEquip_YkWndItemCtrlEquip_return_const_1_b_10131aa0.c
 10133370	true64	error	-	CTkEquip/CTkEquip_fn_10133370_10133370.c
-10133380	true64	error	-	CTkEquip/CTkEquip_fn_10133380_10133380.c
+10133380	true64	gold	-	CTkEquip/CTkEquip_fn_10133380_10133380.c
 10133390	true64	gold	-	CTkEquip/CTkEquip_fn_10133390_10133390.c
-101333b0	true64	error	-	CTkEquip/CTkEquip_fn_101333b0_101333b0.c
+101333b0	true64	gold	-	CTkEquip/CTkEquip_fn_101333b0_101333b0.c
 10134cf0	true64	gold	-	free/AbilitySortMenuSubC_OnDrawPrimitive_10134cf0.c
 10134e10	true64	gold	-	CTkInspect/CTkInspect_CTkInspect_return_true_a_10134e10.c
-10134e20	true64	error	-	CTkInspect/CTkInspect_CTkInspect_return_zero_a_10134e20.c
-10134e30	true64	error	-	CTkInspect/CTkInspect_CTkInspect_return_const_1_a_10134e30.c
-10134e40	true64	error	-	CTkInspect/CTkInspect_CTkInspect_return_const_3_10134e40.c
+10134e20	true64	gold	-	CTkInspect/CTkInspect_CTkInspect_return_zero_a_10134e20.c
+10134e30	true64	gold	-	CTkInspect/CTkInspect_CTkInspect_return_const_1_a_10134e30.c
+10134e40	true64	gold	-	CTkInspect/CTkInspect_CTkInspect_return_const_3_10134e40.c
 101358b0	true64	gold	-	free/FFwFontSubA_OnCreate_101358b0.c
 10135e50	true64	gold	-	free/FFwFontSubA_logic_small_10135e50.c
 10136240	true64	gold	-	free/AbilitySortMenuSubB_OnDrawPrimitive_10136240.c
@@ -805,8 +805,8 @@ entry	state	tier	needs	file
 10138fb0	true64	gold	-	free/CTkGift_CreateGiftMenber_10138fb0.c
 10138fc0	true64	gold	-	free/CTkGift_empty_10138fc0.c
 10139340	true64	gold	-	CTkGift/CTkGift_CTkGift_OnDestroyPrimitive_10139340.c
-101398a0	true64	nocompile	-	free/GilPanelMenu_return_const_1_a_101398a0.c
-101398b0	true64	error	-	free/GilPanelMenu_return_const_1_b_101398b0.c
+101398a0	true64	gold	-	free/GilPanelMenu_return_const_1_a_101398a0.c
+101398b0	true64	gold	-	free/GilPanelMenu_return_const_1_b_101398b0.c
 1013a9a0	true64	gold	-	free/CTkItemCtrlSubA_OnKeyDown_1013a9a0.c
 1013a9c0	true64	gold	-	free/CTkItemCtrlSubA_OnDrawPrimitive_1013a9c0.c
 1013e740	true64	gold	-	free/item_noop_indirect_1013e740.c
@@ -882,7 +882,7 @@ entry	state	tier	needs	file
 10153120	true64	gold	-	free/TargetMenu_noop_indirect_10153120.c
 101532b0	true64	gold	-	free/IsMbcLegal_101532b0.c
 10154f00	true64	gold	-	free/TargetMenu_GetInnerPtr10_10154f00.c
-10154f20	true64	error	-	free/TargetMenu_return_false_indirect_10154f20.c
+10154f20	true64	gold	-	free/TargetMenu_return_false_indirect_10154f20.c
 101552d0	true64	gold	-	free/TargetMenu_GetMember14_101552d0.c
 101554e0	true64	gold	-	free/TargetMenu_GetMemberC_101554e0.c
 10155600	true64	error	-	free/TargetMenu_GetField8_10155600.c
@@ -903,7 +903,7 @@ entry	state	tier	needs	file
 10160de0	true64	gold	-	free/CTkPersonaMainSubC_return_constant_10160de0.c
 10160df0	true64	gold	-	free/CTkPersonaMainSubC_return_constant_a_10160df0.c
 10161320	true64	gold	-	free/CTkPersonaMainSubD_record_offset_from_index_10161320.c
-10161330	true64	error	-	free/CTkPersonaMainSubD_return_constant_10161330.c
+10161330	true64	gold	-	free/CTkPersonaMainSubD_return_constant_10161330.c
 10161340	true64	gold	-	free/CTkPersonaMainSubD_return_constant_a_10161340.c
 10161370	true64	error	-	free/CTkPersonaMainSubD_return_true_10161370.c
 10161580	true64	gold	-	free/CTkMenuResourceSubA_record_offset_from_index_10161580.c
@@ -918,7 +918,7 @@ entry	state	tier	needs	file
 10161890	true64	gold	-	CTkDrawMessageWindow/CTkDrawMessageWindow_fn_10161890_10161890.c
 101618d0	true64	gold	-	CTkDrawMessageWindow/CTkDrawMessageWindow_fn_101618d0_101618d0.c
 10161ba0	true64	error	-	CTkDrawMessageWindow/CTkDrawMessageWindow_fn_10161ba0_10161ba0.c
-10161be0	true64	error	-	CTkDrawMessageWindow/CTkDrawMessageWindow_fn_10161be0_10161be0.c
+10161be0	true64	gold	-	CTkDrawMessageWindow/CTkDrawMessageWindow_fn_10161be0_10161be0.c
 10161e40	true64	gold	-	CTkDrawMessageWindow/CTkDrawMessageWindow_CTkDrawMessageWindow_empty_a_10161e40.c
 101624b0	true64	fail	-	CTkDrawMessageWindow/CTkDrawMessageWindow_fn_101624b0_101624b0.c
 10162500	true64	gold	-	CTkDrawMessageWindow/CTkDrawMessageWindow_CTkDrawMessageWindow_empty_10162500.c
@@ -930,15 +930,15 @@ entry	state	tier	needs	file
 10168460	true64	gold	-	free/game_noop_indirect_i_10168460.c
 1016e7c0	true64	error	-	KO/KO_KO_empty_a_1016e7c0.c
 10170b20	true64	error	-	free/game_noop_indirect_j_10170b20.c
-10170c70	true64	error	-	free/KO_return_constant_indirect_10170c70.c
+10170c70	true64	gold	-	free/KO_return_constant_indirect_10170c70.c
 10171890	true64	error	-	free/game_noop_indirect_k_10171890.c
 101718b0	true64	error	-	free/game_noop_indirect_l_101718b0.c
 101718d0	true64	error	-	free/game_noop_indirect_m_101718d0.c
 10177380	true64	error	-	free/BumpmapShader_noop_indirect_10177380.c
 101773a0	true64	error	-	free/BumpmapShader_noop_indirect_a_101773a0.c
 101773e0	true64	error	-	KO/KO_KO_empty_b_101773e0.c
-10178dd0	true64	error	-	free/identity_arg_passthrough_10178dd0.c
-10178de0	true64	error	-	free/XiZone_open_by_dvd_pos_load_compute_helper_10178de0.c
+10178dd0	true64	gold	-	free/identity_arg_passthrough_10178dd0.c
+10178de0	true64	gold	-	free/XiZone_open_by_dvd_pos_load_compute_helper_10178de0.c
 1017ad70	true64	fail	-	VCalibrate2/VCalibrate2_VCalibrate2_forward_to_zone_map_find_object_by_id_1017ad70.c
 1017c810	true64	gold	-	KO/KO_KO_empty_c_1017c810.c
 10181a40	true64	gold	-	free/KO_noop_indirect_10181a40.c
@@ -1060,7 +1060,7 @@ entry	state	tier	needs	file
 101be030	true64	gold	-	free/word_filter_list_filenames_step_forward_o_shared_step_a_101be030.c
 101be130	true64	gold	-	free/word_filter_list_filenames_step_forward_o_inner_step_a_101be130.c
 101be1c0	true64	error	-	free/word_filter_list_filenames_step_forward_o_shared_step_f_101be1c0.c
-101be1e0	true64	error	-	free/word_filter_list_filenames_step_forward_o_shared_step_e_101be1e0.c
+101be1e0	true64	gold	-	free/word_filter_list_filenames_step_forward_o_shared_step_e_101be1e0.c
 101be200	true64	gold	-	free/word_filter_list_filenames_step_forward_o_shared_step_d_101be200.c
 101be220	true64	-	-	free/word_filter_list_filenames_step_forward_o_shared_step_c_101be220.c
 101be240	true64	gold	-	free/word_filter_list_filenames_step_forward_o_shared_step_b_101be240.c
@@ -1084,12 +1084,12 @@ entry	state	tier	needs	file
 101cbec0	true64	silver	-	free/player_status_blocks_action_101cbec0.c
 101cc1c0	true64	gold	-	free/myroom_has_no_located_furniture_101cc1c0.c
 101cc320	true64	gold	-	free/YkCommon_IsNotD3_101cc320.c
-101cc470	true64	fail	-	free/mog_locker_lease_valid_101cc470.c
+101cc470	true64	gold	-	free/mog_locker_lease_valid_101cc470.c
 101cc510	true64	gold	-	CTkSubWindow/CTkSubWindow_CTkSubWindow_call_helper_for_DrawPet_101cc510.c
 101cc550	true64	gold	-	menu_raid2/menu_raid2_fn_101cc550_101cc550.c
 101cc590	true64	gold	-	free/YkWndPartyList_RecvGroupSolicitReq_shared_step_101cc590.c
 101cce00	true64	gold	-	XiSkeletonActor/XiSkeletonActor_fn_101cce00_101cce00.c
-101cece0	true64	fail	-	free/FurnitureLocatedInfo_ctor_101cece0.c
+101cece0	true64	nocompile	-	free/FurnitureLocatedInfo_ctor_101cece0.c
 101d0a20	true64	fail	-	free/JpegScreenshot_PutWordBE_101d0a20.c
 101d1b00	true64	gold	-	free/YkWndItemCtrlSeed_return_false_101d1b00.c
 101d1b10	true64	gold	-	free/YkWndItemCtrlSeed_return_false_a_101d1b10.c
@@ -1101,7 +1101,7 @@ entry	state	tier	needs	file
 101d1c60	true64	gold	-	free/YkWndItemCtrlCrystal_return_true_a_101d1c60.c
 101d3fb0	true64	gold	-	free/YkMyroom_DestroyCursor_101d3fb0.c
 101d5df0	true64	fail	-	YkMyroom/YkMyroom_YkMyroom_GetGridHeight_101d5df0.c
-101d6020	true64	fail	-	YkMyroom/YkMyroom_YkMyroom_has_no_located_furniture_101d6020.c
+101d6020	true64	gold	-	YkMyroom/YkMyroom_YkMyroom_has_no_located_furniture_101d6020.c
 101d6780	true64	error	-	menu_roomlist/menu_roomlist_fn_101d6780_101d6780.c
 101d6bc0	true64	gold	-	menu_roomlist/menu_roomlist_fn_101d6bc0_101d6bc0.c
 101d6bd0	true64	gold	-	menu_roomlist/menu_roomlist_fn_101d6bd0_101d6bd0.c
@@ -1151,7 +1151,7 @@ entry	state	tier	needs	file
 101eac60	true64	gold	-	free/menu_album_OnDrawPrimitive_101eac60.c
 101eb5f0	true64	gold	-	YkWndFriendMenuMess/YkWndFriendMenuMess_fn_101eb5f0_101eb5f0.c
 101eb840	true64	gold	-	YkWndFriendMenuMess/YkWndFriendMenuMess_YkWndFriendMenuMess_OnActive_101eb840.c
-101ebc10	true64	fail	-	YkWndFriendMenuMain/YkWndFriendMenuMain_fn_101ebc10_101ebc10.c
+101ebc10	true64	gold	-	YkWndFriendMenuMain/YkWndFriendMenuMain_fn_101ebc10_101ebc10.c
 101ebdb0	true64	fail	-	free/FriendListMenu_OnInitialUpdatePrimitive_101ebdb0.c
 101ed530	true64	gold	-	free/YkWndGuildMain_return_const_80808080_101ed530.c
 101ee400	true64	gold	-	OnDrawCalc/OnDrawCalc_OnDrawCalc_return_const_c_101ee400.c
@@ -1168,7 +1168,7 @@ entry	state	tier	needs	file
 101f1c30	true64	gold	-	free/YkWndItemCtrlUse_return_true_101f1c30.c
 101f1c40	true64	gold	-	free/YkWndItemCtrlUse_return_constant_101f1c40.c
 101f1c50	true64	gold	-	free/YkWndItemCtrlMove_return_true_101f1c50.c
-101f1c70	true64	error	-	free/YkWndItemSubH_return_constant_101f1c70.c
+101f1c70	true64	gold	-	free/YkWndItemSubH_return_constant_101f1c70.c
 101f1c90	true64	gold	-	free/YkWndItemSubB_return_true_a_101f1c90.c
 101f1ca0	true64	gold	-	free/YkWndItemSubB_return_true_101f1ca0.c
 101f1cb0	true64	gold	-	free/YkWndItemSubB_return_constant_a_101f1cb0.c
@@ -1352,7 +1352,7 @@ entry	state	tier	needs	file
 1025ee60	true64	gold	-	free/CBaseRenderer_ShouldDrawSampleNow_1025ee60.c
 1025f8b0	true64	gold	-	free/CMediaSample_empty_a_1025f8b0.c
 1025f8c0	true64	-	-	free/CMediaSample_empty_b_1025f8c0.c
-1025fb60	true64	error	-	free/CBasePin_return_const_80004001_1025fb60.c
+1025fb60	true64	gold	-	free/CBasePin_return_const_80004001_1025fb60.c
 1025ff50	true64	gold	-	free/CBaseVideoRenderer_OnWaitStart_1025ff50.c
 1025ff60	true64	gold	-	free/CBaseVideoRenderer_OnWaitEnd_1025ff60.c
 102601b0	true64	gold	-	free/CBaseVideoRenderer_SetSink_102601b0.c
@@ -1367,7 +1367,7 @@ entry	state	tier	needs	file
 10262ee0	true64	gold	-	free/CBasePin_GetMediaType_10262ee0.c
 10262f10	true64	gold	-	free/CBasePin_Active_10262f10.c
 10262f20	true64	gold	-	free/CBasePin_Run_10262f20.c
-10262f40	true64	error	-	free/CBasePin_EndOfStream_10262f40.c
+10262f40	true64	gold	-	free/CBasePin_EndOfStream_10262f40.c
 10262f80	true64	gold	-	free/CBasePin_Notify_10262f80.c
 10263280	true64	gold	-	free/CBaseOutputPin_EndOfStream_10263280.c
 10263290	true64	gold	-	free/CBaseOutputPin_BeginFlush_10263290.c
@@ -1386,7 +1386,7 @@ entry	state	tier	needs	file
 1026e360	true64	gold	-	free/sqrdLightDestroy_noop_helper_1026e360.c
 1026e740	true64	gold	-	free/StAvatar_noop_indirect_a_1026e740.c
 1026ee70	true64	gold	-	free/Mdl_return_false_indirect_1026ee70.c
-1026fba0	true64	error	-	free/Mdl_return_false_indirect_a_1026fba0.c
+1026fba0	true64	gold	-	free/Mdl_return_false_indirect_a_1026fba0.c
 1026fbb0	true64	gold	-	free/Mdl_noop_indirect_1026fbb0.c
 1026fbc0	true64	gold	-	free/Mdl_noop_indirect_a_1026fbc0.c
 102720c0	true64	gold	-	free/StAvatarScene_NoOpA_102720c0.c
@@ -1407,7 +1407,7 @@ entry	state	tier	needs	file
 10283260	true64	gold	-	free/SqgxContext_NoOpA_10283260.c
 10283b60	true64	gold	-	free/SqgxContext_noop_indirect_b_10283b60.c
 10283f60	true64	gold	-	free/SqgxContext_noop_indirect_c_10283f60.c
-10284ed0	true64	fail	-	free/SqgxVertexShaderRelease_NoOp_10284ed0.c
+10284ed0	true64	gold	-	free/SqgxVertexShaderRelease_NoOp_10284ed0.c
 10284ef0	true64	gold	-	free/sqgxVertexShaderSelect_compute_indirect_10284ef0.c
 10284f00	true64	-	-	free/sqgxVertexShaderSelect_noop_indirect_10284f00.c
 10289680	true64	gold	-	free/SqopSystem_compute_indirect_10289680.c
@@ -1427,18 +1427,18 @@ entry	state	tier	needs	file
 10291c70	true64	gold	-	free/SqhiNode_Nop_10291c70.c
 10291e90	true64	fail	-	free/sqhiNode_logic_small_10291e90.c
 102936e0	true64	gold	-	free/SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_d_inner_step_d_102936e0.c
-10294a20	true64	fail	-	free/game_compute_indirect_ag_10294a20.c
+10294a20	true64	gold	-	free/game_compute_indirect_ag_10294a20.c
 10295f00	true64	gold	-	free/SqmoChannelMotion_compute_indirect_10295f00.c
 10295f40	true64	gold	-	free/sqmoChannelMotionDestroy_noop_helper_10295f40.c
 10297540	true64	gold	-	free/SqgxContext_noop_indirect_d_10297540.c
-102981d0	true64	timeout	-	free/SqShadowVolumeDraw_in_file_sqsnShadow_step_sqgxTextureStencilClear_102981d0.c
+102981d0	true64	fail	-	free/SqShadowVolumeDraw_in_file_sqsnShadow_step_sqgxTextureStencilClear_102981d0.c
 10298fb0	true64	error	-	free/sqsdSamplingDestroy_noop_helper_10298fb0.c
 10299790	true64	-	-	free/sqsdCartoon_noop_indirect_10299790.c
 10299920	true64	gold	-	free/sqsdGlowDestroy_noop_helper_10299920.c
 1029b450	true64	gold	-	free/sqopOpcodeNew_noop_helper_1029b450.c
 1029b460	true64	gold	-	free/SqmdSort_compute_indirect_1029b460.c
 1029b4a0	true64	-	-	free/sqopOpcodeDestroy_noop_helper_1029b4a0.c
-1029b5d0	true64	fail	-	free/SqmdSort_return_false_indirect_1029b5d0.c
+1029b5d0	true64	gold	-	free/SqmdSort_return_false_indirect_1029b5d0.c
 1029bb70	true64	gold	-	free/SqgxDlist_Nop_1029bb70.c
 102a2740	true64	gold	-	machine/sqgx_draw_model_part_102a2740.c
 102a3400	true64	gold	-	free/sqrdMaterialDestroy_noop_helper_102a3400.c
@@ -1447,24 +1447,24 @@ entry	state	tier	needs	file
 102ac040	true64	gold	-	free/SqshTriStrip_noop_indirect_102ac040.c
 102b2a90	true64	gold	-	free/sqsdAmbientMapDestroy_noop_helper_102b2a90.c
 102b2c90	true64	-	-	free/sqsdBRDFDestroy_noop_helper_102b2c90.c
-102c0140	true64	fail	-	machine/png_do_gray_to_rgb_102c0140.c
-102c2784	true64	fail	-	machine/png_get_valid_102c2784.c
+102c0140	true64	nocompile	-	machine/png_do_gray_to_rgb_102c0140.c
+102c2784	true64	nocompile	-	machine/png_get_valid_102c2784.c
 102ca950	true64	gold	-	free/atrac3_enc_get_version_102ca950.c
-102cd660	true64	fail	-	free/atrac3_dec_get_version_102cd660.c
-102d0e50	true64	fail	-	free/atrac3_enc_clamp_word_length_102d0e50.c
+102cd660	true64	gold	-	free/atrac3_dec_get_version_102cd660.c
+102d0e50	true64	gold	-	free/atrac3_enc_clamp_word_length_102d0e50.c
 102d280f	true64	gold	-	free/D3DXFindClosestExternalFormat_102d280f.c
-102d2a17	true64	error	-	free/D3DXCOLOR_ctor_102d2a17.c
-102d2a1a	true64	nocompile	-	free/D3DXSaveSurfaceToFileA_102d2a1a.c
+102d2a17	true64	gold	-	free/D3DXCOLOR_ctor_102d2a17.c
+102d2a1a	true64	fail	-	free/D3DXSaveSurfaceToFileA_102d2a1a.c
 102d2a3a	true64	fail	-	free/D3DXSaveSurfaceToFileW_102d2a3a.c
 102d6740	true64	-	-	free/D3DX_empty_ctor_return_this_102d6740.c
-102d7c47	true64	nocompile	-	machine/c_D3DXMatrixRotationAxis_102d7c47.c
+102d7c47	true64	gold	-	machine/c_D3DXMatrixRotationAxis_102d7c47.c
 102d7ef1	true64	nocompile	-	free/cow_scale_orient_matrix_clear_102d7ef1.c
 102d8019	true64	gold	-	machine/D3DXMatrixLookAtRH_102d8019.c
-102d8161	true64	fail	-	machine/D3DXMatrixLookAtLH_102d8161.c
+102d8161	true64	gold	-	machine/D3DXMatrixLookAtLH_102d8161.c
 102d8be9	true64	nocompile	-	free/cow_quaternion_from_axis_angle_102d8be9.c
-102da1d8	true64	fail	-	machine/c_D3DXMatrixShadow_102da1d8.c
+102da1d8	true64	gold	-	machine/c_D3DXMatrixShadow_102da1d8.c
 102da2b2	true64	nocompile	-	free/cow_reflection_matrix_from_plane_102da2b2.c
-102e17ac	true64	fail	-	free/CD3DXCodec_Decode_102e17ac.c
+102e17ac	true64	gold	-	free/CD3DXCodec_Decode_102e17ac.c
 102e17af	true64	gold	-	free/CD3DXCodec_Encode_102e17af.c
 102e1b6a	true64	gold	-	free/D3DXCOLOR_empty_dtor_102e1b6a.c
 102e7ab7	true64	gold	-	free/CD3DXSprite_OnResetDevice_102e7ab7.c
@@ -1474,15 +1474,15 @@ entry	state	tier	needs	file
 102f58cd	true64	gold	-	free/D3DX_jdiv_round_up_102f58cd.c
 10302910	true64	gold	-	free/D3DX_jpeg_mem_init_10302910.c
 10302913	true64	gold	-	free/D3DX_jpeg_mem_term_10302913.c
-1030314e	true64	fail	-	free/D3DX_dummy_consume_data_1030314e.c
-10305630	true64	fail	-	machine/D3DX_noop_upsample_10305630.c
+1030314e	true64	gold	-	free/D3DX_dummy_consume_data_1030314e.c
+10305630	true64	nocompile	-	machine/D3DX_noop_upsample_10305630.c
 10306a9d	true64	gold	-	machine/D3DX_update_box_10306a9d.c
-10307820	true64	fail	-	free/D3DX_finish_pass2_10307820.c
+10307820	true64	gold	-	free/D3DX_finish_pass2_10307820.c
 10307b3c	true64	gold	-	machine/D3DX_create_colormap_10307b3c.c
 10311c20	true64	gold	-	free/free_fpclear_10311c20_10311c20.c
 10311ca6	true64	-	-	free/free_clearfp_10311ca6_10311ca6.c
 10311d30	true64	-	-	free/free_abstract_cw_10311d30_10311d30.c
-10311dc2	true64	fail	-	free/free_hw_cw_10311dc2_10311dc2.c
+10311dc2	true64	gold	-	free/free_hw_cw_10311dc2_10311dc2.c
 10311e4b	true64	-	-	free/free_abstract_sw_10311e4b_10311e4b.c
 10312b13	true64	gold	-	free/free_allshl_fragment_10312b13_10312b13.c
 10312faf	true64	gold	-	free/fn_10312faf_10312faf.c
@@ -1492,15 +1492,15 @@ entry	state	tier	needs	file
 103133e9	true64	gold	-	free/fn_103133e9_103133e9.c
 10314130	true64	gold	-	free/free_copysign_10314130_10314130.c
 10314151	true64	gold	-	free/free_chgsign_10314151_10314151.c
-10314508	true64	fail	-	free/free_finite_10314508_10314508.c
+10314508	true64	gold	-	free/free_finite_10314508_10314508.c
 103154e6	true64	gold	-	free/CPtoLCID_103154e6.c
 103159dc	true64	gold	-	free/free_unlockexit_103159dc_103159dc.c
 10315c20	true64	gold	-	free/free_allmul_10315c20_10315c20.c
-10316220	true64	fail	-	free/fn_10316220_10316220.c
+10316220	true64	gold	-	free/fn_10316220_10316220.c
 1031629f	true64	gold	-	machine/_JumpToContinuation_1031629f.c
 103165a8	true64	gold	-	machine/_global_unwind2_103165a8.c
 103168f0	true64	gold	-	free/free_aullrem_103168f0_103168f0.c
-10316970	true64	fail	-	free/free_aulldiv_10316970_10316970.c
+10316970	true64	gold	-	free/free_aulldiv_10316970_10316970.c
 10316d15	true64	gold	-	free/fn_10316d15_10316d15.c
 10316dab	true64	gold	-	free/perror_fragment_10316dab.c
 10317689	true64	gold	-	free/fn_10317689_10317689.c
@@ -1519,14 +1519,14 @@ entry	state	tier	needs	file
 1031ff23	true64	gold	-	free/free_statfp_1031ff23_1031ff23.c
 1031ff31	true64	gold	-	free/free_clrfp_1031ff31_1031ff31.c
 1032090c	true64	gold	-	free/free_crtGetStringTypeA_seh_filter_1032090c_1032090c.c
-10321734	true64	fail	-	free/BuildCatchObject_seh_filter_10321734.c
-103218d2	true64	fail	-	free/free_inconsistency_seh_filter_103218d2_103218d2.c
-10322ba6	true64	fail	-	free/free_init_ctype_fragment_10322ba6_10322ba6.c
+10321734	true64	gold	-	free/BuildCatchObject_seh_filter_10321734.c
+103218d2	true64	gold	-	free/free_inconsistency_seh_filter_103218d2_103218d2.c
+10322ba6	true64	gold	-	free/free_init_ctype_fragment_10322ba6_10322ba6.c
 10323f01	true64	gold	-	free/free_crtGetStringTypeW_seh_filter_10323f01_10323f01.c
 10323f5e	true64	-	-	free/free_crtGetStringTypeW_seh_filter_b_10323f5e_10323f5e.c
-10324be5	true64	error	-	free/free_matherr_10324be5_10324be5.c
-10325b9e	true64	fail	-	free/fn_10325b9e_10325b9e.c
-1032675e	true64	fail	-	free/free_crtGetLocaleInfoW_seh_filter_1032675e_1032675e.c
+10324be5	true64	gold	-	free/free_matherr_10324be5_10324be5.c
+10325b9e	true64	gold	-	free/fn_10325b9e_10325b9e.c
+1032675e	true64	gold	-	free/free_crtGetLocaleInfoW_seh_filter_1032675e_1032675e.c
 10326877	true64	-	-	free/free_crtGetLocaleInfoA_seh_filter_10326877_10326877.c
 10326a8d	true64	gold	-	free/free_crtCompareStringA_seh_filter_10326a8d_10326a8d.c
 10326afc	true64	-	-	free/free_crtCompareStringA_seh_filter_b_10326afc_10326afc.c
@@ -2202,7 +2202,7 @@ entry	state	tier	needs	file
 10103fa0	boxed	gold	raw_offset:1	free/FFWCaSetAuctionCategory_10103fa0.c
 10103fb0	boxed	gold	raw_offset:1	free/FFWCaParse_store_members_indirect_10103fb0.c
 10106c70	boxed	gold	raw_offset:1	free/game_compute_indirect_ad_10106c70.c
-10107340	boxed	fail	image_address:1	free/FFWCaBuildFormatedString_10107340.c
+10107340	boxed	gold	image_address:1	free/FFWCaBuildFormatedString_10107340.c
 10107640	boxed	gold	raw_offset:1	free/FFWCaSetPartyID_10107640.c
 10107660	boxed	gold	raw_offset:1	free/menu_link_open_group_search_store_members_helper_10107660.c
 10107670	boxed	gold	raw_offset:1	free/menu_link_open_group_search_store_members_helper_a_10107670.c
@@ -2454,7 +2454,7 @@ entry	state	tier	needs	file
 10228250	boxed	fail	raw_offset:1	free/MenuPanels_reset_buff_list_reset_member_helper_10228250.c
 102295a0	boxed	gold	raw_offset:1	free/KaMenuYN_store_members_indirect_a_102295a0.c
 1022b3b0	boxed	gold	fixed_global:1	free/KaMenuMagicCancelCallBack_1022b3b0.c
-10230a60	boxed	fail	pointer_in_u32:1	free/get_do_get_job_level_wrapper_b_inner_step_inner_step_10230a60.c
+10230a60	boxed	gold	pointer_in_u32:1	free/get_do_get_job_level_wrapper_b_inner_step_inner_step_10230a60.c
 10230b90	boxed	gold	fixed_global:1	free/quest_window_draw_text_get_global_helper_10230b90.c
 10232760	boxed	gold	fixed_global:1	free/MenuPanelsSubD_test_global_indirect_10232760.c
 10233ed0	boxed	fail	raw_offset:1	free/KaListBoxSubA_OnRecvRequest_10233ed0.c
@@ -2953,7 +2953,7 @@ entry	state	tier	needs	file
 1003d630	boxed	fail	guest_stack:4	free/YmCameraTask_SetMultiTexAlpha_thunk_1003d630.c
 1003e280	boxed	fail	raw_offset:4	free/Color_SetFromU32SwapRB_1003e280.c
 10042690	boxed	nocompile	guest_stack:4	free/CMoOtTask_SetMultiTexAlpha_10042690.c
-10043db0	boxed	nocompile	guest_stack:4	free/free_dt__Q215YmSchedulerTask39DoorAngleDriveTask_3033ymschdecript_cppFv_thunk_10043db0_10043db0.c
+10043db0	boxed	fail	guest_stack:4	free/free_dt__Q215YmSchedulerTask39DoorAngleDriveTask_3033ymschdecript_cppFv_thunk_10043db0_10043db0.c
 10043dc0	boxed	nocompile	guest_stack:4	free/free_dt__Q215YmSchedulerTask39DoorSlideDriveTask_3034ymschdecript_cppFv_thunk_10043dc0_10043dc0.c
 100527c0	boxed	fail	raw_offset:4	free/GeneratorClone_SetDwords_100527c0.c
 10054450	boxed	nocompile	guest_stack:4	free/YmGenerater_SetColor_10054450.c
@@ -3003,7 +3003,7 @@ entry	state	tier	needs	file
 100a56c0	boxed	fail	guest_stack:4	XiControlActor/XiControlActor_XiControlActor_call_atexit_a_100a56c0.c
 100a5710	boxed	fail	guest_stack:4	XiControlActor/XiControlActor_fn_100a5710_100a5710.c
 100ab060	boxed	nocompile	guest_stack:4	free/XiActor_GetMultiTexAlpha_thunk_100ab060.c
-100ac300	boxed	nocompile	guest_stack:4	YmResource/YmResource_fn_100ac300_100ac300.c
+100ac300	boxed	fail	guest_stack:4	YmResource/YmResource_fn_100ac300_100ac300.c
 100b8430	boxed	gold	fixed_global:4	XiEvent/XiEvent_fn_100b8430_100b8430.c
 100bd740	boxed	fail	guest_stack:4	free/call_atexit_stub_f_100bd740.c
 100bda50	boxed	fail	guest_stack:4	XiAtelMess/XiAtelMess_XiAtelMess_format_braced_inner_step_a_100bda50.c
@@ -3299,7 +3299,7 @@ entry	state	tier	needs	file
 10164560	boxed	fail	raw_offset:6	free/ZoneMapLoad_ResetFieldsC_10164560.c
 10164980	boxed	gold	raw_offset:6	free/ZoneMapLoad_ResetFieldsE_10164980.c
 1019f960	boxed	gold	image_address:6	machine/TextInputFiles_WaitThenHandleFileEvent_1019f960.c
-101abe50	boxed	fail	raw_offset:6	free/FsPhraseConstructor_resetResolving_101abe50.c
+101abe50	boxed	nocompile	raw_offset:6	free/FsPhraseConstructor_resetResolving_101abe50.c
 101b46a0	boxed	gold	raw_offset:6	free/FsTextInput_getCandidateList_step_convertPhrase_shared_step_101b46a0.c
 101b46f0	boxed	gold	raw_offset:6	free/FsCandidate_bit_math_small_101b46f0.c
 101b71a0	boxed	gold	raw_offset:6	free/FsTextInput_reset_working_state_101b71a0.c
@@ -4009,7 +4009,7 @@ entry	state	tier	needs	file
 102034c0	boxed	silver	number_as_address:1 raw_offset:1	free/TargetMenu_wraps_GetSelectedActer_102034c0.c
 10203c60	boxed	-	number_as_address:1 raw_offset:1	free/party_clear_block_small_10203c60.c
 10209520	boxed	gold	number_as_address:1 pointer_in_u32:1	free/YkWndItemCtrlPlntSubE_call_helper_indirect_10209520.c
-1020e800	boxed	fail	number_as_address:1 raw_offset:1	free/menu_arealist_menu_arealist_shared_step_a_1020e800.c
+1020e800	boxed	gold	number_as_address:1 raw_offset:1	free/menu_arealist_menu_arealist_shared_step_a_1020e800.c
 1020f250	boxed	gold	address_as_number:1 raw_offset:1	menu_arealist/menu_arealist_fn_1020f250_1020f250.c
 1020f280	boxed	gold	address_as_number:1 raw_offset:1	free/YkWndSearchMenuZone_OnKey_test_member_helper_1020f280.c
 10212450	boxed	gold	address_as_number:1 raw_offset:1	free/YkBufferSubA_get_member_a_10212450.c
@@ -4192,7 +4192,7 @@ entry	state	tier	needs	file
 1001a860	boxed	gold	address_as_number:1 raw_offset:2	free/CYyMotionQue_GetDuration_1001a860.c
 1001b340	boxed	gold	number_as_address:1 raw_offset:2	free/CYyMotionQue_IsActive_1001b340.c
 1001b780	boxed	fail	address_as_number:1 raw_offset:2	free/KzResfList_read_members_indirect_1001b780.c
-10025180	boxed	fail	number_as_address:1 raw_offset:2	free/CYyModelDt_GetElementCount_10025180.c
+10025180	boxed	gold	number_as_address:1 raw_offset:2	free/CYyModelDt_GetElementCount_10025180.c
 100298e0	boxed	gold	address_as_number:2 image_address:1	free/MathVector_ReturnThis_on_static_object_b_100298e0.c
 10029920	boxed	gold	address_as_number:2 image_address:1	free/MathVector_ReturnThis_on_static_object_c_10029920.c
 10029960	boxed	gold	address_as_number:2 image_address:1	free/MathVector_ReturnThis_on_static_object_d_10029960.c
@@ -4445,7 +4445,7 @@ entry	state	tier	needs	file
 10107ff0	boxed	gold	address_as_number:2 raw_offset:2	free/YkWndSearchMenuMain_OnKeyDown_shared_step_10107ff0.c
 1010e040	boxed	gold	number_as_address:2 raw_offset:2	free/NetCellFont_Copy12_1010e040.c
 1010fee0	boxed	gold	number_as_address:2 raw_offset:2	free/NetCellFont_Copy12B_1010fee0.c
-10111620	boxed	fail	number_as_address:2 raw_offset:2	free/FDtSubSlot_set_range_wrapper_10111620.c
+10111620	boxed	nocompile	number_as_address:2 raw_offset:2	free/FDtSubSlot_set_range_wrapper_10111620.c
 10114620	boxed	gold	number_as_address:2 raw_offset:2	FDtXi/FDtXi_fn_10114620_10114620.c
 1011c920	boxed	gold	address_as_number:2 raw_offset:2	free/CIwPatchSub4_do_Draw_inner_step_1011c920.c
 10123f40	boxed	gold	number_as_address:2 raw_offset:2	free/Cell_SetFlagBit2_10123f40.c
@@ -4729,7 +4729,7 @@ entry	state	tier	needs	file
 1018c870	boxed	error	guest_stack:4 pointer_in_u32:1	free/CXiSchStatus_PutMessageSP_1018c870.c
 101938f0	boxed	fail	guest_stack:4 number_as_address:1	free/config_flag_set_101938f0.c
 10199500	boxed	gold	fixed_global:1 raw_offset:4	free/FsWindowConfigMenu_switch_routine_10199500.c
-1019b7e0	boxed	fail	guest_stack:4 number_as_address:1	free/KeyLayoutMenu_do_draw_buttons_wrapper_1019b7e0.c
+1019b7e0	boxed	nocompile	guest_stack:4 number_as_address:1	free/KeyLayoutMenu_do_draw_buttons_wrapper_1019b7e0.c
 1019bf20	boxed	nocompile	guest_stack:4 number_as_address:1	free/ConfigSoftKeyboardMenu_do_word_filter_list_filenames_wrapper_wrapper_1019bf20.c
 101a0760	boxed	fail	guest_stack:4 image_address:1	free/FsFileThreadManager_doExist_101a0760.c
 101a1660	boxed	gold	address_as_number:1 raw_offset:4	free/FsHistory_prev_101a1660.c
@@ -5834,7 +5834,7 @@ entry	state	tier	needs	file
 100f19b0	boxed	fail	number_as_address:2 pointer_in_u32:2 raw_offset:1	free/POL_FILE_ComRepeatFileOpenEnd_100f19b0.c
 100f1d00	boxed	fail	number_as_address:2 pointer_in_u32:2 raw_offset:1	free/pol_viewer_api_slot_480_wrapper_100f1d00.c
 100f8030	boxed	gold	number_as_address:2 pointer_in_u32:1 raw_offset:2	free/checkPostBoxCli_bit_math_routine_100f8030.c
-100f91c0	boxed	fail	number_as_address:2 pointer_in_u32:1 raw_offset:2	free/advance_touch_globals_indirect_a_wrapper_100f91c0.c
+100f91c0	boxed	gold	number_as_address:2 pointer_in_u32:1 raw_offset:2	free/advance_touch_globals_indirect_a_wrapper_100f91c0.c
 100fcac0	boxed	fail	number_as_address:2 pointer_in_u32:1 raw_offset:2	free/send_compute_indirect_100fcac0.c
 100feb30	boxed	gold	number_as_address:2 pointer_in_u32:1 raw_offset:2	free/CTkEquip_IsEquipment_wrapper_shared_step_wrapper_shared_step_wrapper_b_inner_step_100feb30.c
 100febe0	boxed	gold	number_as_address:2 pointer_in_u32:1 raw_offset:2	free/CTkEquip_IsEquipment_wrapper_shared_step_100febe0.c
@@ -6729,7 +6729,7 @@ entry	state	tier	needs	file
 10115930	boxed	gold	address_as_number:1 number_as_address:2 raw_offset:5	free/ntTcpDLLRequestSetWork_10115930.c
 101163f0	boxed	gold	address_as_number:1 number_as_address:2 raw_offset:5	POL/gcLoginProc_inner_step_b_101163f0.c
 10116460	boxed	fail	number_as_address:3 pointer_in_u32:2 raw_offset:3	free/ntTcpDLLGetExCodeServer_10116460.c
-1011e2d0	boxed	gold	guest_stack:4 number_as_address:3 pointer_in_u32:1	free/menu_shape_sheet_create_step_ClearWords_1011e2d0.c
+1011e2d0	boxed	nocompile	guest_stack:4 number_as_address:3 pointer_in_u32:1	free/menu_shape_sheet_create_step_ClearWords_1011e2d0.c
 10123fc0	boxed	gold	address_as_number:3 number_as_address:2 raw_offset:3	free/Cell_SetFlagBit4Dirty_10123fc0.c
 1012aae0	boxed	nocompile	guest_stack:4 number_as_address:1 pointer_in_u32:3	free/menu_chatctrl_open_1012aae0.c
 1012ab00	boxed	nocompile	guest_stack:4 number_as_address:1 pointer_in_u32:3	free/CTkMagicSelect_Open_1012ab00.c
@@ -7230,7 +7230,7 @@ entry	state	tier	needs	file
 10151b70	boxed	fail	address_as_number:1 guest_stack:9 number_as_address:1	CTkTrade/CTkTrade_CTkTrade_OnZoneChange_10151b70.c
 10153070	boxed	gold	image_address:3 number_as_address:4 raw_offset:4	free/TargetMenu_bit_math_small_a_10153070.c
 101532f0	boxed	gold	guest_stack:4 number_as_address:4 raw_offset:3	free/sjis_pair_is_legal_101532f0.c
-10154070	boxed	gold	number_as_address:6 pointer_in_u32:1 raw_offset:4	free/TargetMenu_MessageSetCtor_10154070.c
+10154070	boxed	nocompile	number_as_address:6 pointer_in_u32:1 raw_offset:4	free/TargetMenu_MessageSetCtor_10154070.c
 10154a00	boxed	fail	guest_stack:7 number_as_address:1 pointer_in_u32:3	free/XiString_Assign_cstr_wrapper_a_10154a00.c
 1015b890	boxed	fail	address_as_number:3 guest_stack:7 pointer_in_u32:1	free/CTkItemData_dtor_1015b890.c
 10160f80	boxed	gold	address_as_number:1 guest_stack:8 number_as_address:2	free/CTkMenuResource_do_RecvEquipList_wrapper_10160f80.c
@@ -7556,7 +7556,7 @@ entry	state	tier	needs	file
 100e77a0	boxed	gold	number_as_address:7 pointer_in_u32:1 raw_offset:7	free/YkWndFriendMain_bit_math_routine_100e77a0.c
 10107690	boxed	gold	number_as_address:7 pointer_in_u32:1 raw_offset:7	free/FFWCaSetQueryName_10107690.c
 101086c0	boxed	gold	address_as_number:2 pointer_in_u32:1 raw_offset:12	free/NetCellFont_InitBlock_101086c0.c
-1010a6b0	boxed	gold	number_as_address:7 pointer_in_u32:2 raw_offset:6	free/FDtCondition_ctor_1010a6b0.c
+1010a6b0	boxed	nocompile	number_as_address:7 pointer_in_u32:2 raw_offset:6	free/FDtCondition_ctor_1010a6b0.c
 1011b5f0	boxed	fail	number_as_address:7 pointer_in_u32:1 raw_offset:7	free/CTkMenuData_menu_frames_a_shared_step_1011b5f0.c
 101201f0	boxed	fail	address_as_number:3 guest_stack:11 number_as_address:1	free/menu_shape_sheets_destroy_all_wrapper_101201f0.c
 10127f20	boxed	gold	address_as_number:5 number_as_address:5 raw_offset:5	CTkMsgWinData/CTkMsgWinData_CTkMsgWinData_get_line_record_10127f20.c
@@ -8253,7 +8253,7 @@ entry	state	tier	needs	file
 10176f60	boxed	-	image_address:1 number_as_address:1 pointer_in_u32:1 raw_offset:1	YmResource/YmResource_fn_10176f60_10176f60.c
 10176fe0	boxed	nocompile	image_address:1 number_as_address:1 pointer_in_u32:1 raw_offset:1	YmResource/YmResource_fn_10176fe0_10176fe0.c
 10187380	boxed	fail	image_address:1 number_as_address:1 pointer_in_u32:1 raw_offset:1	free/ZoneMap_SetVtableApplyRecord_10187380.c
-101893b0	boxed	fail	image_address:1 number_as_address:1 pointer_in_u32:1 raw_offset:1	free/WeatherRes_Construct_101893b0.c
+101893b0	boxed	nocompile	image_address:1 number_as_address:1 pointer_in_u32:1 raw_offset:1	free/WeatherRes_Construct_101893b0.c
 1018bae0	boxed	fail	fixed_global:1 image_address:1 number_as_address:1 raw_offset:1	XiZone/XiZone_XiZone_SetPtr1D8FromTable_1018bae0.c
 101aaa30	boxed	gold	fixed_global:1 number_as_address:1 pointer_in_u32:1 raw_offset:1	free/FsChatPoolConfigCallback_101aaa30.c
 101b4350	boxed	gold	fixed_global:1 number_as_address:1 pointer_in_u32:1 raw_offset:1	free/Scene_IsState70_101b4350.c
@@ -8383,7 +8383,7 @@ entry	state	tier	needs	file
 1013f320	boxed	gold	fixed_global:1 number_as_address:2 pointer_in_u32:1 raw_offset:1	menu_lnowin/menu_lnowin_fn_1013f320_1013f320.c
 1015f980	boxed	silver	fixed_global:2 number_as_address:1 pointer_in_u32:1 raw_offset:1	free/CTkMenuMng_ActiveDrawMenu_P16CTkMenuPrimitivec_1015f980.c
 10161850	boxed	fail	image_address:1 number_as_address:1 pointer_in_u32:2 raw_offset:1	free/CTkDrawMessageWindow_ctor_wrapper_a_10161850.c
-1016fc40	boxed	gold	image_address:1 number_as_address:2 pointer_in_u32:1 raw_offset:1	free/KO_wraps_ClearListFields_1016fc40.c
+1016fc40	boxed	nocompile	image_address:1 number_as_address:2 pointer_in_u32:1 raw_offset:1	free/KO_wraps_ClearListFields_1016fc40.c
 101718e0	boxed	gold	image_address:1 number_as_address:2 pointer_in_u32:1 raw_offset:1	free/KO_wraps_ResetDbgBoxList_101718e0.c
 1018e9b0	boxed	fail	image_address:1 number_as_address:2 pointer_in_u32:1 raw_offset:1	free/TextInputFiles_ConstructKind1_1018e9b0.c
 1018ea00	boxed	fail	image_address:1 number_as_address:2 pointer_in_u32:1 raw_offset:1	free/TextInputFiles_ConstructKind2_1018ea00.c
@@ -8494,7 +8494,7 @@ entry	state	tier	needs	file
 101602c0	boxed	gold	fixed_global:3 number_as_address:1 pointer_in_u32:1 raw_offset:1	CTkMenuMng/CTkMenuMng_fn_101602c0_101602c0.c
 101617b0	boxed	gold	fixed_global:2 number_as_address:1 pointer_in_u32:2 raw_offset:1	CTkMenuMng/CTkMenuMng_fn_101617b0_101617b0.c
 10161fb0	boxed	gold	fixed_global:2 image_address:1 pointer_in_u32:2 raw_offset:1	free/CTkDrawMessageWindow_dtor_10161fb0.c
-10176e80	boxed	fail	image_address:1 number_as_address:2 pointer_in_u32:1 raw_offset:2	free/MeshResource_ctor_10176e80.c
+10176e80	boxed	nocompile	image_address:1 number_as_address:2 pointer_in_u32:1 raw_offset:2	free/MeshResource_ctor_10176e80.c
 10183d70	boxed	fail	fixed_global:1 guest_stack:3 number_as_address:1 pointer_in_u32:1	free/D3DXMatrixPerspectiveFovRH_wrapper_10183d70.c
 101889c0	boxed	gold	fixed_global:1 number_as_address:2 pointer_in_u32:1 raw_offset:2	free/XiZone_FindSubArea_101889c0.c
 1018ba60	boxed	gold	address_as_number:3 fixed_global:1 number_as_address:1 pointer_in_u32:1	free/XiZone_IsReadingExtData_1018ba60.c
@@ -8688,7 +8688,7 @@ entry	state	tier	needs	file
 101df160	boxed	gold	guest_stack:4 image_address:1 number_as_address:1 raw_offset:1	free/KaMenuMagicSortSubA_wraps_DestroyDrawMenu_P15CTkMenuCtrlDatac_101df160.c
 101e2b50	boxed	fail	guest_stack:4 image_address:1 number_as_address:1 raw_offset:1	free/menu_cmbhwin_dtor_101e2b50.c
 101f1cc0	boxed	fail	fixed_global:1 guest_stack:4 number_as_address:1 pointer_in_u32:1	free/YkWndItemSubB_on_key_cancel_close_101f1cc0.c
-102053a0	boxed	fail	fixed_global:2 number_as_address:2 pointer_in_u32:1 raw_offset:2	free/CheckPartyType_102053a0.c
+102053a0	boxed	gold	fixed_global:2 number_as_address:2 pointer_in_u32:1 raw_offset:2	free/CheckPartyType_102053a0.c
 1020b930	boxed	silver	guest_stack:4 number_as_address:1 pointer_in_u32:1 raw_offset:1	free/YkWndSearchMenuName_OnDestroyPrimitive_1020b930.c
 1020c0f0	boxed	gold	address_as_number:2 image_address:1 number_as_address:2 raw_offset:2	YkWndSearchMain/YkWndSearchMain_YkWndSearchMain_set_zone_filter_digit_1020c0f0.c
 102169c0	boxed	fail	fixed_global:1 guest_stack:4 pointer_in_u32:1 raw_offset:1	free/KaHelpMes_ClearHelpMes_wrapper_102169c0.c
@@ -9327,11 +9327,11 @@ entry	state	tier	needs	file
 100eb7b0	boxed	gold	fixed_global:4 number_as_address:3 pointer_in_u32:1 raw_offset:3	free/send_global_state_small_b_100eb7b0.c
 100fbd10	boxed	gold	address_as_number:5 guest_call:1 guest_stack:4 image_address:1	free/net_clock_set_drift_wrapper_100fbd10.c
 100fcea0	boxed	gold	address_as_number:1 guest_stack:7 number_as_address:2 raw_offset:1	free/YkWndItemCtrlPlntSubB_OnDrawPrimitive_inner_step_c_100fcea0.c
-100fced0	boxed	fail	address_as_number:1 guest_stack:7 number_as_address:2 raw_offset:1	free/YkWndItemCtrlPlntSubB_OnDrawPrimitive_inner_step_b_100fced0.c
+100fced0	boxed	gold	address_as_number:1 guest_stack:7 number_as_address:2 raw_offset:1	free/YkWndItemCtrlPlntSubB_OnDrawPrimitive_inner_step_b_100fced0.c
 100fef30	boxed	gold	address_as_number:1 guest_stack:7 number_as_address:2 raw_offset:1	free/game_return_true_indirect_l_wrapper_100fef30.c
 100fef70	boxed	gold	address_as_number:1 guest_stack:7 number_as_address:2 raw_offset:1	free/game_return_true_indirect_m_wrapper_100fef70.c
 100ff090	boxed	gold	address_as_number:1 guest_stack:7 number_as_address:2 raw_offset:1	free/game_return_true_indirect_n_wrapper_100ff090.c
-100ff0d0	boxed	fail	address_as_number:1 guest_stack:7 number_as_address:2 raw_offset:1	free/game_return_true_indirect_o_wrapper_100ff0d0.c
+100ff0d0	boxed	gold	address_as_number:1 guest_stack:7 number_as_address:2 raw_offset:1	free/game_return_true_indirect_o_wrapper_100ff0d0.c
 1010c6e0	boxed	fail	guest_stack:4 number_as_address:3 pointer_in_u32:2 raw_offset:2	free/FDtDataSet_wraps_fclose_a_1010c6e0.c
 1010c750	boxed	fail	guest_stack:4 number_as_address:3 pointer_in_u32:2 raw_offset:2	free/FDtDataSet_wraps_fclose_1010c750.c
 1010c790	boxed	fail	guest_stack:4 number_as_address:3 pointer_in_u32:2 raw_offset:2	free/fn_1010c790_1010c790.c
@@ -9461,7 +9461,7 @@ entry	state	tier	needs	file
 100b9370	boxed	nocompile	guest_stack:7 number_as_address:2 pointer_in_u32:1 raw_offset:2	free/XiEvent_CodeOpenMapWindow_100b9370.c
 100ba8a0	boxed	gold	fixed_global:1 number_as_address:5 pointer_in_u32:1 raw_offset:5	free/XiEvent_CodeSetRectEventSendFlag_100ba8a0.c
 100bccd0	boxed	nocompile	address_as_number:1 guest_stack:8 number_as_address:2 raw_offset:1	XiEvent/XiEvent_XiEvent_exec_prog_if_running_100bccd0.c
-100ed7a0	boxed	fail	fixed_global:4 number_as_address:4 pointer_in_u32:1 raw_offset:3	free/gcLoginIsConnect_100ed7a0.c
+100ed7a0	boxed	gold	fixed_global:4 number_as_address:4 pointer_in_u32:1 raw_offset:3	free/gcLoginIsConnect_100ed7a0.c
 100f1380	boxed	silver	guest_stack:4 number_as_address:4 pointer_in_u32:1 raw_offset:3	free/POL_ComRepeat_wrapper_100f1380.c
 100f7390	boxed	fail	fixed_global:1 guest_stack:8 number_as_address:2 pointer_in_u32:1	free/FFMsg_do_do_StartCallbacks_wrapper_c_100f7390.c
 100f7b30	boxed	gold	fixed_global:3 number_as_address:4 pointer_in_u32:1 raw_offset:4	free/YkWndFriendMenuLv_OnKeyDown_inner_step_100f7b30.c
@@ -9474,7 +9474,7 @@ entry	state	tier	needs	file
 10107cf0	boxed	noisy	address_as_number:1 guest_stack:9 number_as_address:1 pointer_in_u32:1	free/FFWCaSetQueryJob_wrapper_10107cf0.c
 101158e0	boxed	fail	address_as_number:1 guest_stack:4 number_as_address:2 raw_offset:5	POL/ntTcpDLLRequestKeyIncrement_101158e0.c
 101172a0	boxed	gold	address_as_number:6 guest_call:1 guest_stack:4 image_address:1	free/OnKeyDown_wraps_do_WrapLine_101172a0.c
-10118f10	boxed	fail	guest_stack:4 number_as_address:1 pointer_in_u32:6 raw_offset:1	free/forward_to_CTkMenuCtrlData_SetButtonHelp_stub_10118f10.c
+10118f10	boxed	nocompile	guest_stack:4 number_as_address:1 pointer_in_u32:6 raw_offset:1	free/forward_to_CTkMenuCtrlData_SetButtonHelp_stub_10118f10.c
 1011daa0	boxed	gold	address_as_number:2 number_as_address:4 pointer_in_u32:2 raw_offset:4	free/sjis_read_char_1011daa0.c
 10138960	boxed	gold	image_address:1 number_as_address:5 pointer_in_u32:2 raw_offset:4	free/menu_fulllog_ctor_10138960.c
 10146310	boxed	gold	fixed_global:6 number_as_address:2 pointer_in_u32:2 raw_offset:2	free/CTkPersonaBattle_wraps_player_can_use_item_gate_10146310.c
@@ -9575,7 +9575,7 @@ entry	state	tier	needs	file
 100bd750	boxed	fail	address_as_number:6 guest_stack:4 image_address:2 number_as_address:1	free/YkCommon_forward_indirect_100bd750.c
 100bd7a0	boxed	fail	address_as_number:6 guest_stack:4 image_address:2 number_as_address:1	free/XiEvent_forward_indirect_100bd7a0.c
 100c1620	boxed	fail	guest_stack:7 number_as_address:1 pointer_in_u32:4 raw_offset:1	free/XiEvent_GetSingleton_wrapper_a_inner_step_100c1620.c
-100cf0b0	boxed	fail	address_as_number:1 guest_stack:10 number_as_address:1 pointer_in_u32:1	XiSkeletonActor/XiSkeletonActor_XiSkeletonActor_refresh_part_visibility_100cf0b0.c
+100cf0b0	boxed	nocompile	address_as_number:1 guest_stack:10 number_as_address:1 pointer_in_u32:1	XiSkeletonActor/XiSkeletonActor_XiSkeletonActor_refresh_part_visibility_100cf0b0.c
 100e16e0	boxed	fail	guest_stack:4 number_as_address:4 pointer_in_u32:2 raw_offset:3	free/gcStepResetError_100e16e0.c
 100e1740	boxed	fail	guest_stack:4 number_as_address:4 pointer_in_u32:2 raw_offset:3	free/gcStepShutdown_100e1740.c
 100e7310	boxed	fail	fixed_global:4 number_as_address:4 pointer_in_u32:1 raw_offset:4	free/game_call_helper_indirect_f_inner_step_100e7310.c
@@ -9663,7 +9663,7 @@ entry	state	tier	needs	file
 102da74b	boxed	fail	address_as_number:4 guest_stack:7 number_as_address:1 pointer_in_u32:1	free/CD3DXFont_scalar_deleting_dtor_102da74b.c
 102fb844	boxed	nocompile	guest_stack:6 image_address:2 number_as_address:1 raw_offset:4	free/sse2_D3DXMatrixShadow_a_native_102fb844.c
 1000d950	boxed	fail	address_as_number:2 guest_stack:8 number_as_address:1 raw_offset:3	free/fn_1000d950_1000d950.c
-1001e4d0	boxed	fail	address_as_number:2 guest_stack:7 number_as_address:3 raw_offset:2	YmCameraManager/YmCameraManager_fn_1001e4d0_1001e4d0.c
+1001e4d0	boxed	gold	address_as_number:2 guest_stack:7 number_as_address:3 raw_offset:2	YmCameraManager/YmCameraManager_fn_1001e4d0_1001e4d0.c
 10031070	boxed	fail	address_as_number:2 guest_stack:10 image_address:1 number_as_address:1	CYyOsmTask/CYyOsmTask_CYyOsmTask_wraps_Nop_10031070.c
 10035900	boxed	fail	fixed_global:5 guest_stack:6 number_as_address:2 pointer_in_u32:1	YmSoundElem/YmSoundElem_YmSoundElem_shutdown_stream_10035900.c
 100544d0	boxed	fail	address_as_number:2 guest_stack:8 number_as_address:1 raw_offset:3	free/ElemCurve_EvaluateWithFlag34_100544d0.c
@@ -10003,7 +10003,7 @@ entry	state	tier	needs	file
 101e5ba0	boxed	gold	image_address:1 number_as_address:8 pointer_in_u32:1 raw_offset:7	free/YkWndClinkItemMenuEq_ctor_101e5ba0.c
 101f1120	boxed	gold	address_as_number:4 guest_stack:7 number_as_address:2 raw_offset:4	free/YkWndItem_GetCurData_101f1120.c
 101f11e0	boxed	fail	address_as_number:1 guest_stack:9 number_as_address:4 raw_offset:3	YkWndItem/YkWndItem_YkWndItem_GetIdxData_101f11e0.c
-10213390	boxed	timeout	guest_stack:6 number_as_address:5 pointer_in_u32:2 raw_offset:4	free/menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_CloseTextInput_10213390.c
+10213390	boxed	nocompile	guest_stack:6 number_as_address:5 pointer_in_u32:2 raw_offset:4	free/menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_CloseTextInput_10213390.c
 102146f0	boxed	fail	address_as_number:1 guest_stack:8 number_as_address:1 raw_offset:7	free/menu_do_C_a_102146f0.c
 102180b0	boxed	fail	address_as_number:1 guest_stack:8 number_as_address:1 raw_offset:7	free/FaqWndMainW_scroll_by_102180b0.c
 1022a7d0	boxed	fail	address_as_number:2 guest_stack:7 number_as_address:5 raw_offset:3	KaListBox/KaListBox_KaListBox_get_entry_1022a7d0.c
@@ -10043,7 +10043,7 @@ entry	state	tier	needs	file
 100f0510	boxed	gold	fixed_global:4 number_as_address:6 pointer_in_u32:2 raw_offset:6	free/gcMainDivisionYouProcSet_100f0510.c
 1010d5b0	boxed	fail	address_as_number:5 guest_stack:10 number_as_address:2 raw_offset:1	free/FDtHist_GotoNext_1010d5b0.c
 10111650	boxed	silver	address_as_number:4 guest_stack:9 number_as_address:2 raw_offset:3	free/FDtHist_wraps_LinkedText_10111650.c
-1011adb0	boxed	fail	guest_stack:5 number_as_address:4 pointer_in_u32:7 raw_offset:2	free/CTkMenuCtrlData_SetButtonHelpString_1011adb0.c
+1011adb0	boxed	nocompile	guest_stack:5 number_as_address:4 pointer_in_u32:7 raw_offset:2	free/CTkMenuCtrlData_SetButtonHelpString_1011adb0.c
 1011ade0	boxed	fail	guest_stack:5 number_as_address:4 pointer_in_u32:7 raw_offset:2	free/CTkMenuCtrlData_SetButtonTitleString_1011ade0.c
 101310e0	boxed	fail	address_as_number:2 guest_stack:12 number_as_address:2 raw_offset:2	free/FFwTextLabel_do_ctor_101310e0.c
 1013d760	boxed	fail	guest_stack:8 number_as_address:6 pointer_in_u32:1 raw_offset:3	menu_iteminfo/menu_iteminfo_fn_1013d760_1013d760.c
@@ -10185,7 +10185,7 @@ entry	state	tier	needs	file
 1010a6e0	boxed	gold	guest_stack:4 number_as_address:7 pointer_in_u32:3 raw_offset:6	free/text_ctor_wrapper_a_1010a6e0.c
 10116fe0	boxed	gold	address_as_number:5 guest_stack:12 number_as_address:1 raw_offset:2	YmScheduler/CTkMenuMng_empty_d_wrapper_10116fe0.c
 101265d0	boxed	fail	address_as_number:2 guest_stack:5 number_as_address:2 raw_offset:11	free/CTkObList_RemoveAll_101265d0.c
-101352c0	boxed	fail	address_as_number:3 guest_stack:14 number_as_address:1 pointer_in_u32:2	CTkInspect/CTkInspect_CTkInspect_EndLine_101352c0.c
+101352c0	boxed	nocompile	address_as_number:3 guest_stack:14 number_as_address:1 pointer_in_u32:2	CTkInspect/CTkInspect_CTkInspect_EndLine_101352c0.c
 101354e0	boxed	silver	address_as_number:3 guest_stack:14 number_as_address:1 pointer_in_u32:2	CTkInspect/CTkInspect_CTkInspect_item_row_is_valid_101354e0.c
 10140910	boxed	fail	address_as_number:1 guest_stack:11 number_as_address:2 pointer_in_u32:6	free/CTkMoney_DrawMoneyStringRA_10140910.c
 10151880	boxed	fail	address_as_number:5 guest_stack:10 number_as_address:1 raw_offset:4	free/CTkTrade_OnDestroyPrimitive_10151880.c
@@ -10792,7 +10792,7 @@ entry	state	tier	needs	file
 100d99b0	boxed	nocompile	address_as_number:3 guest_stack:26 number_as_address:1 raw_offset:6	free/NT_do_get_instance_100d99b0.c
 1011aba0	boxed	fail	address_as_number:4 guest_stack:17 number_as_address:5 raw_offset:10	free/CTkMenuCtrlData_SetCursolOffsetADD_1011aba0.c
 1011ac70	boxed	fail	address_as_number:4 guest_stack:17 number_as_address:5 raw_offset:10	free/CTkMenuCtrlData_SetCursolLocate_1011ac70.c
-1011ad50	boxed	fail	guest_stack:4 number_as_address:16 pointer_in_u32:1 raw_offset:15	free/CTkMenuCtrlData_UpdateMenuFrameSize_forUS_1011ad50.c
+1011ad50	boxed	gold	guest_stack:4 number_as_address:16 pointer_in_u32:1 raw_offset:15	free/CTkMenuCtrlData_UpdateMenuFrameSize_forUS_1011ad50.c
 10131f10	boxed	silver	address_as_number:12 guest_stack:10 number_as_address:7 raw_offset:7	free/CTkEquip_IsEquipment_10131f10.c
 101547d0	boxed	fail	address_as_number:13 guest_stack:17 number_as_address:1 raw_offset:5	free/TargetMenu_do_dtor_101547d0.c
 10159440	boxed	nocompile	address_as_number:9 guest_stack:17 number_as_address:1 raw_offset:9	free/CTkInputCtrl_SetTargetActionCallBack_10159440.c
@@ -10856,7 +10856,7 @@ entry	state	tier	needs	file
 1019ea00	boxed	gold	address_as_number:1 guest_stack:7 number_as_address:4 raw_offset:26	free/credits_do_isShortcutAssined_1019ea00.c
 101d37e0	boxed	fail	address_as_number:6 guest_stack:13 number_as_address:12 raw_offset:7	YkMyroom/YkMyroom_fn_101d37e0_101d37e0.c
 1021e870	boxed	fail	image_address:7 number_as_address:15 pointer_in_u32:1 raw_offset:15	free/MenuPanels_RotateBytesByBitCount_1021e870.c
-10298f30	boxed	fail	image_address:3 number_as_address:17 pointer_in_u32:2 raw_offset:16	free/sqsdSamplingNew_step_Init_10298f30.c
+10298f30	boxed	nocompile	image_address:3 number_as_address:17 pointer_in_u32:2 raw_offset:16	free/sqsdSamplingNew_step_Init_10298f30.c
 102db00c	boxed	fail	address_as_number:5 guest_stack:19 number_as_address:3 raw_offset:11	free/CD3DXImage_dtor_102db00c.c
 10080300	boxed	silver	guest_stack:12 image_address:11 number_as_address:5 raw_offset:11	free/showHelpText_inner_step_10080300.c
 100b38a0	boxed	gold	fixed_global:4 number_as_address:17 pointer_in_u32:1 raw_offset:17	XiEvent/XiEvent_XiEvent_reset_frame_stack_100b38a0.c
@@ -11172,7 +11172,7 @@ entry	state	tier	needs	file
 10052c90	boxed	fail	guest_stack:4 image_address:1 number_as_address:1 pointer_in_u32:1 raw_offset:1	YmMmdElem/YmMmdElem_YmMmdElem_ctor_10052c90.c
 10052f00	boxed	fail	guest_stack:4 image_address:1 number_as_address:1 pointer_in_u32:1 raw_offset:1	free/CMoD3mElem_Ctor_10052f00.c
 10053180	boxed	fail	guest_stack:4 image_address:1 number_as_address:1 pointer_in_u32:1 raw_offset:1	YmNullProgElem/YmNullProgElem_ctor_10053180.c
-100618a0	boxed	fail	address_as_number:1 guest_call:1 number_as_address:2 pointer_in_u32:2 raw_offset:2	free/YmSchedulerTask_actor_is_alive_100618a0.c
+100618a0	boxed	gold	address_as_number:1 guest_call:1 number_as_address:2 pointer_in_u32:2 raw_offset:2	free/YmSchedulerTask_actor_is_alive_100618a0.c
 100d7160	boxed	timeout	guest_stack:4 image_address:1 number_as_address:1 pointer_in_u32:1 raw_offset:1	XiSkeletonActor/XiSkeletonActor_fn_100d7160_100d7160.c
 100d73d0	boxed	error	guest_stack:4 image_address:1 number_as_address:1 pointer_in_u32:1 raw_offset:1	free/XiSkeletonActor_dtor_thunk_100d73d0.c
 100eb940	boxed	gold	fixed_global:1 guest_stack:3 number_as_address:2 pointer_in_u32:1 raw_offset:1	free/gcItemMaxSpaceGet_100eb940.c
@@ -11768,7 +11768,7 @@ entry	state	tier	needs	file
 10228bc0	boxed	fail	address_as_number:1 fixed_global:1 guest_stack:7 number_as_address:2 pointer_in_u32:1	free/menu_config_OnRecvRequest_10228bc0.c
 1022c030	boxed	fail	address_as_number:1 guest_stack:4 number_as_address:3 pointer_in_u32:1 raw_offset:3	free/KaMenuMagicSel_merge_spell_lists_1022c030.c
 1022f650	boxed	fail	address_as_number:5 guest_stack:4 image_address:1 number_as_address:1 raw_offset:1	free/forward_to_KaMenuYN_dtor_stub_1022f650.c
-1022fb10	boxed	fail	address_as_number:1 guest_stack:6 number_as_address:3 pointer_in_u32:1 raw_offset:1	free/KaHelpMes_ResetLoadMes_wrapper_shared_step_1022fb10.c
+1022fb10	boxed	silver	address_as_number:1 guest_stack:6 number_as_address:3 pointer_in_u32:1 raw_offset:1	free/KaHelpMes_ResetLoadMes_wrapper_shared_step_1022fb10.c
 10230db0	boxed	gold	address_as_number:1 guest_stack:7 number_as_address:2 pointer_in_u32:1 raw_offset:1	free/MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_shared_step_wrapper_10230db0.c
 10233c40	boxed	fail	address_as_number:5 guest_stack:4 image_address:1 number_as_address:1 raw_offset:1	free/forward_to_KaMenuYN_dtor_stub_a_10233c40.c
 10234100	boxed	fail	address_as_number:5 guest_stack:4 image_address:1 number_as_address:1 raw_offset:1	free/forward_to_KaMenuYN_dtor_stub_b_10234100.c
@@ -11912,7 +11912,7 @@ entry	state	tier	needs	file
 102098f0	boxed	error	guest_stack:5 image_address:1 number_as_address:4 pointer_in_u32:1 raw_offset:3	free/YkWndItemCtrlPlntSubD_OnInitialUpdatePrimitive_102098f0.c
 1020b940	boxed	fail	guest_stack:5 image_address:2 number_as_address:3 pointer_in_u32:1 raw_offset:3	free/YkWndSearchMenuName_dtor_1020b940.c
 10216630	boxed	gold	address_as_number:1 fixed_global:2 guest_stack:8 number_as_address:2 pointer_in_u32:1	free/FaqWndMainW_wraps_SetText_wrapper_10216630.c
-1022afb0	boxed	fail	guest_stack:6 image_address:2 number_as_address:2 pointer_in_u32:2 raw_offset:2	free/MenuPanels_GetBitIndexForId_1022afb0.c
+1022afb0	boxed	nocompile	guest_stack:6 image_address:2 number_as_address:2 pointer_in_u32:2 raw_offset:2	free/MenuPanels_GetBitIndexForId_1022afb0.c
 1023c240	boxed	fail	fixed_global:1 guest_stack:5 number_as_address:1 pointer_in_u32:4 raw_offset:3	free/CIwOkMenu_Open_1023c240.c
 102517a0	boxed	fail	address_as_number:1 guest_stack:8 image_address:1 number_as_address:1 raw_offset:3	free/Dancer_SetStateIfIdle_102517a0.c
 10261d80	boxed	fail	address_as_number:5 fixed_global:1 guest_call:1 guest_stack:6 number_as_address:1	free/CEnumPins_AddRef_10261d80.c
@@ -12064,7 +12064,7 @@ entry	state	tier	needs	file
 101b9880	boxed	fail	address_as_number:1 image_address:1 number_as_address:1 pointer_in_u32:3 raw_offset:10	free/TextInputFiles_DatEntryCtor_101b9880.c
 101ba280	boxed	fail	guest_stack:5 image_address:1 number_as_address:4 pointer_in_u32:2 raw_offset:4	free/XiBootInitialize_create_acquaintance_container_step_ClearBufferA_101ba280.c
 101c2d90	boxed	weak	fixed_global:4 guest_stack:4 number_as_address:3 pointer_in_u32:3 raw_offset:2	free/XiFileImpl_touchUserDirectory_101c2d90.c
-101d1000	boxed	error	address_as_number:4 guest_call:1 guest_stack:8 image_address:1 number_as_address:2	free/screenshot_write_jpeg_alt_101d1000.c
+101d1000	boxed	nocompile	address_as_number:4 guest_call:1 guest_stack:8 image_address:1 number_as_address:2	free/screenshot_write_jpeg_alt_101d1000.c
 101d1100	boxed	nocompile	address_as_number:4 guest_call:1 guest_stack:8 image_address:1 number_as_address:2	free/screenshot_write_jpeg_101d1100.c
 101d6cd0	boxed	fail	address_as_number:2 fixed_global:1 guest_stack:10 number_as_address:2 pointer_in_u32:1	menu_roomlist/menu_roomlist_fn_101d6cd0_101d6cd0.c
 101f75c0	boxed	gold	fixed_global:2 guest_stack:5 image_address:2 number_as_address:3 raw_offset:4	free/GetMapIdx_101f75c0.c
@@ -12236,7 +12236,7 @@ entry	state	tier	needs	file
 102579a0	boxed	fail	address_as_number:2 guest_stack:8 number_as_address:2 pointer_in_u32:2 raw_offset:4	free/DmsgText_Assign_102579a0.c
 102588c0	boxed	fail	address_as_number:2 guest_stack:11 number_as_address:2 pointer_in_u32:1 raw_offset:2	free/KaBuffData_do_Assign_cstr_102588c0.c
 10264ba0	boxed	fail	address_as_number:4 fixed_global:1 guest_call:1 guest_stack:8 image_address:4	free/CDynamicOutputPin_WaitEvent_10264ba0.c
-10292bd0	boxed	timeout	address_as_number:1 guest_stack:4 number_as_address:5 pointer_in_u32:1 raw_offset:7	free/SqmoPlaybackChannel_wraps_game_in_file_sqmoPlaybackChannel_b_10292bd0.c
+10292bd0	boxed	error	address_as_number:1 guest_stack:4 number_as_address:5 pointer_in_u32:1 raw_offset:7	free/SqmoPlaybackChannel_wraps_game_in_file_sqmoPlaybackChannel_b_10292bd0.c
 10294570	boxed	-	address_as_number:1 guest_stack:4 number_as_address:4 pointer_in_u32:2 raw_offset:7	free/SqmoFrameChannel_in_file_sqmoFrameChannel_e_wrapper_10294570.c
 102a21b0	boxed	fail	address_as_number:3 guest_stack:7 number_as_address:4 pointer_in_u32:1 raw_offset:3	free/SqShadowVolumeDraw_ContainsInAnyEntry_102a21b0.c
 102a5150	boxed	noisy	address_as_number:2 guest_stack:11 number_as_address:2 pointer_in_u32:2 raw_offset:1	free/fn_102a5150_102a5150.c
@@ -12298,7 +12298,7 @@ entry	state	tier	needs	file
 1018ef00	boxed	fail	guest_stack:8 image_address:2 number_as_address:5 pointer_in_u32:1 raw_offset:3	free/FsCandidateMenu_dtor_1018ef00.c
 10196c40	boxed	fail	guest_stack:6 image_address:1 number_as_address:7 pointer_in_u32:1 raw_offset:4	free/FsLanguageConfigMenu_OnInitialUpdatePrimitive_10196c40.c
 10197050	boxed	fail	guest_stack:6 image_address:1 number_as_address:7 pointer_in_u32:1 raw_offset:4	free/FsLanguageConfigEngMenu_OnInitialUpdatePrimitive_10197050.c
-10199170	boxed	fail	address_as_number:1 guest_stack:11 image_address:1 number_as_address:2 raw_offset:4	free/menu_confyn_OnKeyDown_10199170.c
+10199170	boxed	nocompile	address_as_number:1 guest_stack:11 image_address:1 number_as_address:2 raw_offset:4	free/menu_confyn_OnKeyDown_10199170.c
 1019acc0	boxed	fail	address_as_number:1 guest_stack:11 number_as_address:3 pointer_in_u32:1 raw_offset:3	free/FsMiscConfigMenu_do_GetButtonStatus_1019acc0.c
 1019b830	boxed	fail	address_as_number:1 guest_stack:11 number_as_address:3 pointer_in_u32:1 raw_offset:3	free/KeyLayoutMenu_draw_buttons_step_GetButtonStatus_1019b830.c
 1019bfe0	boxed	fail	guest_stack:4 image_address:1 number_as_address:7 pointer_in_u32:1 raw_offset:6	free/FsLanguageConfigMenu_ctor_1019bfe0.c
@@ -12567,7 +12567,7 @@ entry	state	tier	needs	file
 10229770	boxed	fail	address_as_number:2 fixed_global:2 guest_stack:13 number_as_address:2 pointer_in_u32:3	KaMenuEvitem/KaMenuEvitem_KaMenuEvitem_do_marker_display_enabled_10229770.c
 1022bd50	boxed	fail	address_as_number:6 guest_stack:13 image_address:1 number_as_address:1 raw_offset:1	free/KaMagicIndex_ctor_1022bd50.c
 10233ba0	boxed	fail	fixed_global:2 guest_stack:6 number_as_address:6 pointer_in_u32:5 raw_offset:3	free/KaListBoxSubA_menu_guide_01_10233ba0.c
-10245000	boxed	fail	address_as_number:3 guest_stack:12 image_address:2 number_as_address:2 raw_offset:3	free/menu_chswin_OnKeyDown_10245000.c
+10245000	boxed	nocompile	address_as_number:3 guest_stack:12 image_address:2 number_as_address:2 raw_offset:3	free/menu_chswin_OnKeyDown_10245000.c
 1024b7a0	boxed	fail	address_as_number:3 guest_stack:4 number_as_address:7 pointer_in_u32:1 raw_offset:7	free/se_wave_check_magic_wrapper_1024b7a0.c
 102573e0	boxed	fail	address_as_number:1 guest_stack:9 number_as_address:6 pointer_in_u32:1 raw_offset:5	free/DmsgText_SwapEndianPair_102573e0.c
 10257d00	boxed	fail	address_as_number:1 guest_stack:10 number_as_address:3 pointer_in_u32:1 raw_offset:7	free/XiAtelMess_do_InvertBytes_10257d00.c
@@ -12607,7 +12607,7 @@ entry	state	tier	needs	file
 10044cf0	boxed	silver	guest_stack:2 image_address:6 number_as_address:8 pointer_in_u32:1 raw_offset:6	YmElem/YmElem_fn_10044cf0_10044cf0.c
 10071cb0	boxed	fail	address_as_number:9 guest_call:1 guest_stack:11 image_address:1 number_as_address:1	free/YmVtxRes_dtor_10071cb0.c
 100b63a0	boxed	fail	address_as_number:3 fixed_global:2 guest_stack:8 number_as_address:2 raw_offset:8	free/XiEvent_CodeSendEventUpdate_100b63a0.c
-100dbe10	boxed	timeout	address_as_number:3 guest_stack:13 image_address:1 number_as_address:3 raw_offset:3	free/xiGetTime_100dbe10.c
+100dbe10	boxed	fail	address_as_number:3 guest_stack:13 image_address:1 number_as_address:3 raw_offset:3	free/xiGetTime_100dbe10.c
 100f5640	boxed	gold	address_as_number:2 image_address:6 number_as_address:7 pointer_in_u32:1 raw_offset:7	free/FFMsg_MsgOperation__PMsg_DecUnreadMessage_100f5640.c
 10103ba0	boxed	gold	address_as_number:3 fixed_global:6 guest_stack:12 number_as_address:1 raw_offset:1	free/ntGameMoonPerGet_10103ba0.c
 1010f350	boxed	fail	address_as_number:4 guest_stack:11 number_as_address:2 pointer_in_u32:3 raw_offset:3	free/FaqWndMainW_GetCurrentNode_1010f350.c
@@ -12693,7 +12693,7 @@ entry	state	tier	needs	file
 101fa680	boxed	fail	address_as_number:1 fixed_global:4 guest_stack:14 image_address:4 number_as_address:1	free/map_request_conquest_and_status_101fa680.c
 10227330	boxed	fail	address_as_number:5 fixed_global:3 guest_stack:12 image_address:3 number_as_address:1	free/XiAtelMess_MesDecode_step_ctor_c_step_ctor_wrapper_f_10227330.c
 10227390	boxed	fail	address_as_number:5 fixed_global:3 guest_stack:12 image_address:3 number_as_address:1	free/XiAtelMess_MesDecode_step_ctor_b_step_ctor_wrapper_g_10227390.c
-102273f0	boxed	fail	address_as_number:5 fixed_global:3 guest_stack:12 image_address:3 number_as_address:1	free/XiAtelMess_MesDecode_step_ctor_b_step_ctor_wrapper_b_102273f0.c
+102273f0	boxed	nocompile	address_as_number:5 fixed_global:3 guest_stack:12 image_address:3 number_as_address:1	free/XiAtelMess_MesDecode_step_ctor_b_step_ctor_wrapper_b_102273f0.c
 10228200	boxed	fail	address_as_number:6 guest_stack:10 image_address:1 number_as_address:3 raw_offset:4	free/MenuPanels_ConstructBuffersAt8_10228200.c
 1023ffd0	boxed	fail	fixed_global:2 image_address:6 number_as_address:6 pointer_in_u32:1 raw_offset:9	free/LobbyMenuProc_shared_step_1023ffd0.c
 102683b0	boxed	fail	address_as_number:3 guest_stack:8 number_as_address:1 pointer_in_u32:1 raw_offset:11	free/CSourceSeeking_SetRate_inner_102683b0.c
@@ -12854,7 +12854,7 @@ entry	state	tier	needs	file
 101e5030	boxed	nocompile	fixed_global:1 guest_stack:9 image_address:10 number_as_address:6 pointer_in_u32:1	free/YkWndClinkList_CloseWindow_101e5030.c
 10204e00	boxed	fail	address_as_number:4 fixed_global:7 guest_stack:13 number_as_address:2 pointer_in_u32:1	free/YkWndParty_LeaderCallBack_10204e00.c
 10231140	boxed	fail	fixed_global:6 guest_stack:6 number_as_address:4 pointer_in_u32:7 raw_offset:4	free/MenuPanelsSubD_do_roe_get_timed_record_id_10231140.c
-10251990	boxed	fail	address_as_number:2 guest_stack:14 image_address:2 number_as_address:3 raw_offset:6	free/StDancer_GetClosestJob_10251990.c
+10251990	boxed	gold	address_as_number:2 guest_stack:14 image_address:2 number_as_address:3 raw_offset:6	free/StDancer_GetClosestJob_10251990.c
 10254de0	boxed	fail	address_as_number:10 guest_stack:10 number_as_address:2 pointer_in_u32:1 raw_offset:4	free/game_do_std_noop_indirect_a_wrapper_10254de0.c
 10257510	boxed	silver	guest_stack:2 image_address:8 number_as_address:8 pointer_in_u32:1 raw_offset:8	free/DmsgText_GetEntryPtr_10257510.c
 1025a400	boxed	fail	address_as_number:3 guest_stack:10 image_address:1 number_as_address:7 raw_offset:6	free/XiAtelMess_MesDecode_step_ctor_b_step_ptr_is_null_1025a400.c
@@ -12954,7 +12954,7 @@ entry	state	tier	needs	file
 10204840	boxed	fail	address_as_number:6 guest_stack:11 number_as_address:5 pointer_in_u32:5 raw_offset:2	YkWndPartySolo1/YkWndPartySolo1_fn_10204840_10204840.c
 1021e830	boxed	fail	address_as_number:9 guest_call:1 guest_stack:8 number_as_address:6 raw_offset:5	menu_abisortw/menu_abisortw_fn_1021e830_1021e830.c
 10225220	boxed	gold	address_as_number:8 fixed_global:3 guest_stack:9 number_as_address:2 raw_offset:7	free/MenuPanels_ComputeDelta_10225220.c
-10226870	boxed	fail	fixed_global:2 guest_stack:5 number_as_address:9 pointer_in_u32:5 raw_offset:8	free/KaMenuMount_menu_subwindo_10226870.c
+10226870	boxed	nocompile	fixed_global:2 guest_stack:5 number_as_address:9 pointer_in_u32:5 raw_offset:8	free/KaMenuMount_menu_subwindo_10226870.c
 1023e0c0	boxed	error	fixed_global:4 guest_stack:9 number_as_address:7 pointer_in_u32:5 raw_offset:4	free/Iw_show_menu_and_wait_1023e0c0.c
 10259210	boxed	fail	address_as_number:3 guest_stack:10 image_address:1 number_as_address:8 raw_offset:7	free/XiAtelMess_MesDecode_step_ctor_a_step_Append_b_10259210.c
 1025c160	boxed	fail	address_as_number:1 guest_stack:18 number_as_address:2 pointer_in_u32:2 raw_offset:6	free/DmsgText_do_ConvertCharByLanguage_1025c160.c
@@ -12993,7 +12993,7 @@ entry	state	tier	needs	file
 101ba030	boxed	fail	address_as_number:1 guest_stack:11 number_as_address:7 pointer_in_u32:3 raw_offset:8	free/FsUserDataArchive_loadAll_101ba030.c
 101ca4e0	boxed	fail	address_as_number:2 guest_stack:16 number_as_address:5 pointer_in_u32:1 raw_offset:6	menu_cnqframe/menu_cnqframe_fn_101ca4e0_101ca4e0.c
 101cc1d0	boxed	fail	address_as_number:1 guest_stack:10 number_as_address:10 pointer_in_u32:1 raw_offset:8	free/YkCommon_ActorTest1D0_101cc1d0.c
-101d7110	boxed	fail	guest_stack:5 image_address:1 number_as_address:12 pointer_in_u32:1 raw_offset:11	free/album_index_open_101d7110.c
+101d7110	boxed	nocompile	guest_stack:5 image_address:1 number_as_address:12 pointer_in_u32:1 raw_offset:11	free/album_index_open_101d7110.c
 101d7d50	boxed	fail	address_as_number:5 guest_stack:15 image_address:1 number_as_address:1 raw_offset:8	free/YkWndItemCtrlAuction_dtor_101d7d50.c
 101ec0b0	boxed	fail	address_as_number:12 guest_call:1 guest_stack:8 number_as_address:3 raw_offset:6	free/menu_mp_invntSubA_OnKey_101ec0b0.c
 101ede30	boxed	fail	address_as_number:1 fixed_global:2 guest_stack:8 number_as_address:1 raw_offset:18	free/YkWndImage_Zoom_101ede30.c
@@ -13111,7 +13111,7 @@ entry	state	tier	needs	file
 100e9730	boxed	fail	address_as_number:2 fixed_global:5 number_as_address:11 pointer_in_u32:5 raw_offset:11	free/gcGroupComlinkActiveGet_100e9730.c
 10108b00	boxed	fail	address_as_number:8 guest_stack:10 number_as_address:8 pointer_in_u32:1 raw_offset:7	free/NetCellFont_do_GetNextBlock_10108b00.c
 10109340	boxed	fail	address_as_number:4 guest_stack:11 number_as_address:8 pointer_in_u32:2 raw_offset:9	free/GNString_assign_substring_10109340.c
-1010c4d0	boxed	noisy	address_as_number:3 guest_stack:16 number_as_address:5 pointer_in_u32:1 raw_offset:9	free/BuildReportAttrLine_do__copyData_1010c4d0.c
+1010c4d0	boxed	fail	address_as_number:3 guest_stack:16 number_as_address:5 pointer_in_u32:1 raw_offset:9	free/BuildReportAttrLine_do__copyData_1010c4d0.c
 101181d0	boxed	gold	address_as_number:3 guest_stack:17 number_as_address:4 pointer_in_u32:2 raw_offset:8	CTkMenuCtrlData/CTkMenuCtrlData_CTkMenuCtrlData_GetDrawCtrlButton_101181d0.c
 1013e2f0	boxed	fail	address_as_number:4 guest_stack:13 number_as_address:8 pointer_in_u32:2 raw_offset:7	CTkItemInfo/CTkItemInfo_CTkItemInfo_show_for_item_1013e2f0.c
 1014de10	boxed	fail	address_as_number:9 guest_stack:12 number_as_address:6 pointer_in_u32:6 raw_offset:1	menu_query/menu_query_fn_1014de10_1014de10.c
@@ -13393,7 +13393,7 @@ entry	state	tier	needs	file
 100473f0	boxed	silver	guest_stack:2 image_address:15 number_as_address:15 pointer_in_u32:1 raw_offset:13	free/YmGenerater_MakeRefMatrix_100473f0.c
 10065990	boxed	fail	address_as_number:5 guest_stack:9 number_as_address:16 pointer_in_u32:1 raw_offset:15	free/script_do_script_define_get_float_step_script_define_list_pop_10065990.c
 100bd7b0	boxed	fail	address_as_number:17 guest_stack:18 number_as_address:1 pointer_in_u32:1 raw_offset:9	free/XiEvent_forward_indirect_step_file_buffer_free_100bd7b0.c
-100f84f0	boxed	gold	address_as_number:5 guest_stack:13 number_as_address:15 pointer_in_u32:2 raw_offset:11	free/RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_c_100f84f0.c
+100f84f0	boxed	nocompile	address_as_number:5 guest_stack:13 number_as_address:15 pointer_in_u32:2 raw_offset:11	free/RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_c_100f84f0.c
 10118640	boxed	fail	address_as_number:4 guest_stack:22 image_address:1 number_as_address:7 raw_offset:12	CTkMenuCtrlData/CTkMenuCtrlData_fn_10118640_10118640.c
 10118b60	boxed	fail	address_as_number:4 guest_stack:23 number_as_address:4 pointer_in_u32:3 raw_offset:12	free/CTkMenuCtrlData_SetButtonStatus_10118b60.c
 1012c280	boxed	fail	address_as_number:3 guest_stack:26 number_as_address:2 pointer_in_u32:1 raw_offset:14	free/menu_eventtim_OnDrawPrimitive_1012c280.c
@@ -13744,7 +13744,7 @@ entry	state	tier	needs	file
 100e0430	boxed	fail	address_as_number:1 guest_stack:20 number_as_address:25 pointer_in_u32:5 raw_offset:31	free/recv_0x109_bazaar_sell_100e0430.c
 10108a50	boxed	noisy	address_as_number:22 guest_stack:25 number_as_address:18 pointer_in_u32:1 raw_offset:16	free/NetCellFont_Free_10108a50.c
 1010f140	boxed	fail	address_as_number:7 guest_stack:43 image_address:5 number_as_address:3 raw_offset:24	free/FDtHist_DispSlot_1010f140.c
-1018b170	boxed	fail	fixed_global:57 image_address:1 number_as_address:13 pointer_in_u32:2 raw_offset:9	free/XiZone_Constructor_1018b170.c
+1018b170	boxed	nocompile	fixed_global:57 image_address:1 number_as_address:13 pointer_in_u32:2 raw_offset:9	free/XiZone_Constructor_1018b170.c
 101c62c0	boxed	nocompile	address_as_number:10 guest_stack:39 number_as_address:11 pointer_in_u32:1 raw_offset:21	free/XiTextInputContext_getCurrentPos_101c62c0.c
 10257330	boxed	fail	address_as_number:2 guest_stack:29 number_as_address:25 pointer_in_u32:2 raw_offset:24	free/DmsgText_swap_header_10257330.c
 10257400	boxed	fail	address_as_number:1 guest_stack:27 number_as_address:27 pointer_in_u32:1 raw_offset:26	free/DmsgText_swap_header_endian_10257400.c
@@ -14356,7 +14356,7 @@ entry	state	tier	needs	file
 1003e660	boxed	gold	address_as_number:1 fixed_global:2 guest_stack:7 number_as_address:2 pointer_in_u32:1 raw_offset:3	free/SkyDome_AddScaledToByte3_1003e660.c
 10043c90	boxed	gold	address_as_number:6 guest_call:2 guest_stack:4 image_address:2 number_as_address:1 pointer_in_u32:1	free/CMoSchOp0CTask_ScalarDeletingDtor_10043c90.c
 100acd30	boxed	fail	address_as_number:3 fixed_global:1 guest_stack:8 number_as_address:1 pointer_in_u32:1 raw_offset:2	free/XiDoorActor_ActivateEntModel_100acd30.c
-100e67e0	boxed	fail	address_as_number:2 fixed_global:3 guest_stack:7 number_as_address:2 pointer_in_u32:1 raw_offset:1	free/gcFriendChrUpdateBussyCheck_100e67e0.c
+100e67e0	boxed	gold	address_as_number:2 fixed_global:3 guest_stack:7 number_as_address:2 pointer_in_u32:1 raw_offset:1	free/gcFriendChrUpdateBussyCheck_100e67e0.c
 10103680	boxed	fail	fixed_global:1 guest_stack:4 image_address:3 number_as_address:3 pointer_in_u32:3 raw_offset:2	free/format_ipv4_address_10103680.c
 101039f0	boxed	noisy	address_as_number:2 fixed_global:3 guest_call:1 guest_stack:8 image_address:1 number_as_address:1	free/ntTimeNowGet_wrapper_101039f0.c
 101185c0	boxed	weak	address_as_number:3 guest_call:1 guest_stack:6 number_as_address:3 pointer_in_u32:1 raw_offset:2	CTkMenuCtrlData/CTkMenuCtrlData_CTkMenuCtrlData_forward_101185c0.c
@@ -14519,7 +14519,7 @@ entry	state	tier	needs	file
 102600e0	boxed	gold	address_as_number:5 guest_call:1 guest_stack:5 number_as_address:2 pointer_in_u32:2 raw_offset:5	free/CBaseVideoRenderer_OnDirectRender_102600e0.c
 1026dfb0	boxed	fail	address_as_number:1 guest_stack:8 image_address:1 number_as_address:5 pointer_in_u32:1 raw_offset:4	free/sqxfXformTDDestroy_1026dfb0.c
 102739e0	boxed	fail	address_as_number:2 guest_stack:11 image_address:1 number_as_address:3 pointer_in_u32:1 raw_offset:2	free/SceneRecord_in_file_chasm_102739e0.c
-102907e0	boxed	fail	address_as_number:1 guest_stack:6 image_address:2 number_as_address:3 pointer_in_u32:4 raw_offset:4	free/sqsnSceneLayerPreallocate_102907e0.c
+102907e0	boxed	nocompile	address_as_number:1 guest_stack:6 image_address:2 number_as_address:3 pointer_in_u32:4 raw_offset:4	free/sqsnSceneLayerPreallocate_102907e0.c
 10291c40	boxed	fail	address_as_number:1 guest_stack:8 image_address:1 number_as_address:5 pointer_in_u32:1 raw_offset:4	free/sqhiNodeDestroy_10291c40.c
 1000de00	boxed	fail	address_as_number:7 fixed_global:1 guest_call:1 guest_stack:8 number_as_address:1 raw_offset:3	free/call_CoTaskMemAlloc_1000de00.c
 10016f40	boxed	gold	address_as_number:4 fixed_global:3 guest_call:1 guest_stack:8 image_address:3 number_as_address:2	free/main_inner_step_a_10016f40.c
@@ -14754,7 +14754,7 @@ entry	state	tier	needs	file
 10159420	boxed	fail	address_as_number:5 guest_call:1 guest_stack:8 image_address:5 number_as_address:3 raw_offset:3	free/CTkInputCtrl_SendKeyEvent_10159420.c
 10190680	boxed	hang	address_as_number:1 guest_stack:14 image_address:1 number_as_address:3 pointer_in_u32:1 raw_offset:5	free/Text_CountChars_wrapper_10190680.c
 1019a220	boxed	weak	address_as_number:6 fixed_global:4 guest_call:2 guest_stack:9 image_address:2 pointer_in_u32:2	free/ConfigLogRoutingMenu_do_OpenOrCloseByFlag_1019a220.c
-101a12d0	boxed	timeout	address_as_number:3 guest_call:1 guest_stack:10 image_address:1 number_as_address:4 raw_offset:6	free/FsErrorQueue_dtor_101a12d0.c
+101a12d0	boxed	fail	address_as_number:3 guest_call:1 guest_stack:10 image_address:1 number_as_address:4 raw_offset:6	free/FsErrorQueue_dtor_101a12d0.c
 101a37a0	boxed	fail	address_as_number:5 guest_call:1 guest_stack:11 image_address:1 number_as_address:4 raw_offset:3	FsMPaletteOneMenu/FsMPaletteOneMenu_fn_101a37a0_101a37a0.c
 101b4710	boxed	fail	address_as_number:6 guest_stack:7 image_address:1 number_as_address:4 pointer_in_u32:1 raw_offset:6	free/FsCandidateMenu_init_items_101b4710.c
 101c5ec0	boxed	fail	address_as_number:8 fixed_global:1 guest_stack:9 number_as_address:4 pointer_in_u32:2 raw_offset:1	XiTextInputContext/XiTextInputContext_fn_101c5ec0_101c5ec0.c
@@ -14846,7 +14846,7 @@ entry	state	tier	needs	file
 100f7560	boxed	fail	address_as_number:1 fixed_global:2 guest_stack:16 number_as_address:2 pointer_in_u32:1 raw_offset:5	free/YkWndMessageReply1_do_do_StartCallbacks_a_wrapper_100f7560.c
 100f75c0	boxed	fail	address_as_number:1 fixed_global:2 guest_stack:16 number_as_address:2 pointer_in_u32:1 raw_offset:5	free/pol_message_request_open_shared_step_wrapper_100f75c0.c
 1010a230	boxed	error	address_as_number:4 guest_stack:15 image_address:1 number_as_address:2 pointer_in_u32:2 raw_offset:3	free/FDtBrowser_dtor_1010a230.c
-1010a640	boxed	fail	address_as_number:1 guest_call:1 guest_stack:7 number_as_address:8 pointer_in_u32:4 raw_offset:6	free/FDtBrowser_do_dtor_1010a640.c
+1010a640	boxed	error	address_as_number:1 guest_call:1 guest_stack:7 number_as_address:8 pointer_in_u32:4 raw_offset:6	free/FDtBrowser_do_dtor_1010a640.c
 10110070	boxed	error	address_as_number:4 guest_call:1 guest_stack:14 image_address:1 number_as_address:2 raw_offset:5	free/FDtHistPathIter_wraps_free_10110070.c
 1012aed0	boxed	fail	address_as_number:1 guest_stack:8 image_address:1 number_as_address:9 pointer_in_u32:1 raw_offset:7	menu_actionm1/menu_actionm1_fn_1012aed0_1012aed0.c
 10133a40	boxed	error	address_as_number:4 fixed_global:2 image_address:2 number_as_address:9 pointer_in_u32:1 raw_offset:9	free/TargetMenu_Is1FFDifferentFromActer_10133a40.c
@@ -15063,7 +15063,7 @@ entry	state	tier	needs	file
 1025cab0	boxed	silver	address_as_number:6 fixed_global:6 guest_call:2 guest_stack:11 image_address:6 number_as_address:1	free/fit_font_wrapper_load_1025cab0.c
 10260e30	boxed	fail	address_as_number:1 guest_stack:17 image_address:2 number_as_address:5 pointer_in_u32:3 raw_offset:4	free/CBaseMediaFilter_NonDelegatingQueryInterface_10260e30.c
 102701d0	boxed	fail	address_as_number:2 fixed_global:2 guest_stack:9 number_as_address:11 pointer_in_u32:1 raw_offset:7	free/Mdl_SetSlotLock_102701d0.c
-1028c510	boxed	fail	address_as_number:3 fixed_global:1 guest_stack:8 number_as_address:10 pointer_in_u32:1 raw_offset:9	free/sqmdIOWriteTextures_step_GetItemKind1_1028c510.c
+1028c510	boxed	gold	address_as_number:3 fixed_global:1 guest_stack:8 number_as_address:10 pointer_in_u32:1 raw_offset:9	free/sqmdIOWriteTextures_step_GetItemKind1_1028c510.c
 10290a30	boxed	fail	address_as_number:1 guest_stack:11 image_address:2 number_as_address:9 pointer_in_u32:1 raw_offset:8	free/sqsdGenericSetAmbientMaps_10290a30.c
 102b2aa0	boxed	fail	address_as_number:1 guest_stack:11 image_address:2 number_as_address:9 pointer_in_u32:1 raw_offset:8	free/sqsdAmbientMapSetMaps_102b2aa0.c
 102ef267	boxed	fail	address_as_number:1 guest_stack:20 image_address:2 number_as_address:2 pointer_in_u32:2 raw_offset:5	free/D3DX_png_chunk_error_102ef267.c
@@ -15148,7 +15148,7 @@ entry	state	tier	needs	file
 10205ab0	boxed	timeout	address_as_number:2 guest_stack:16 image_address:2 number_as_address:6 pointer_in_u32:1 raw_offset:7	YkWndPartySolo1/YkWndPartySolo1_fn_10205ab0_10205ab0.c
 1020d5e0	boxed	fail	address_as_number:2 fixed_global:4 guest_stack:14 image_address:4 number_as_address:4 pointer_in_u32:6	free/YkWndSearchMenuRank_OnKeyDown_1020d5e0.c
 1021de90	boxed	fail	fixed_global:1 guest_stack:4 image_address:5 number_as_address:11 pointer_in_u32:2 raw_offset:11	free/MenuPanels_ConstructWithBase_1021de90.c
-1022f370	boxed	fail	address_as_number:2 fixed_global:5 guest_stack:11 number_as_address:9 pointer_in_u32:1 raw_offset:6	free/MenuPanelsSubD_do_do_InitRect_1022f370.c
+1022f370	boxed	gold	address_as_number:2 fixed_global:5 guest_stack:11 number_as_address:9 pointer_in_u32:1 raw_offset:6	free/MenuPanelsSubD_do_do_InitRect_1022f370.c
 102645a0	boxed	fail	address_as_number:12 fixed_global:3 guest_call:3 guest_stack:10 number_as_address:1 raw_offset:5	free/CDynamicOutputPin_BlockOutputPin_102645a0.c
 10274b10	boxed	fail	address_as_number:1 fixed_global:2 guest_stack:8 number_as_address:11 pointer_in_u32:2 raw_offset:10	free/SqVec_do_Sub_wrapper_10274b10.c
 10278e30	boxed	fail	address_as_number:2 guest_stack:14 image_address:3 number_as_address:7 pointer_in_u32:2 raw_offset:6	free/sqmdModelSetLayerSort_10278e30.c
@@ -15274,7 +15274,7 @@ entry	state	tier	needs	file
 1008f2a0	boxed	silver	address_as_number:5 guest_call:1 guest_stack:8 image_address:6 number_as_address:7 raw_offset:11	free/XiAtelBuff_ReqExecHitCheck_1008f2a0.c
 100933c0	boxed	gold	address_as_number:3 fixed_global:2 guest_stack:11 number_as_address:1 pointer_in_u32:4 raw_offset:17	free/Acter_CopyPosAndSnap_100933c0.c
 100940b0	boxed	error	address_as_number:3 fixed_global:2 guest_stack:21 number_as_address:2 pointer_in_u32:3 raw_offset:7	free/XiEvent_set_area_weather_100940b0.c
-100ad550	boxed	fail	address_as_number:1 fixed_global:5 guest_stack:10 image_address:6 number_as_address:9 raw_offset:7	free/ReqEventInfo_100ad550.c
+100ad550	boxed	gold	address_as_number:1 fixed_global:5 guest_stack:10 image_address:6 number_as_address:9 raw_offset:7	free/ReqEventInfo_100ad550.c
 100c38d0	boxed	timeout	address_as_number:8 guest_call:1 guest_stack:20 image_address:1 number_as_address:2 raw_offset:6	free/XiLiftActor_OnDrawName_100c38d0.c
 100cdd60	boxed	weak	address_as_number:10 guest_stack:16 image_address:1 number_as_address:3 pointer_in_u32:2 raw_offset:6	free/XiSkeletonActor_SetDamageMotion_100cdd60.c
 100f4d10	boxed	fail	address_as_number:1 guest_stack:11 image_address:6 number_as_address:10 pointer_in_u32:1 raw_offset:9	free/FFMsg_MsgOperation__PMsg_AddFriend_100f4d10.c
@@ -15291,7 +15291,7 @@ entry	state	tier	needs	file
 1021ef60	boxed	fail	address_as_number:1 fixed_global:4 guest_stack:9 image_address:11 number_as_address:6 raw_offset:7	free/KaCompass_CheckJob_1021ef60.c
 1025ee80	boxed	fail	address_as_number:12 fixed_global:1 guest_call:2 guest_stack:11 number_as_address:4 raw_offset:8	free/CBaseRenderer_CancelNotification_1025ee80.c
 102618c0	boxed	fail	address_as_number:4 guest_call:1 guest_stack:10 number_as_address:11 pointer_in_u32:2 raw_offset:10	free/CBaseFilter_QueryFilterInfo_102618c0.c
-102825b0	boxed	fail	address_as_number:1 fixed_global:8 guest_stack:12 number_as_address:10 pointer_in_u32:1 raw_offset:6	free/SqgxContext_ResetHandles_102825b0.c
+102825b0	boxed	gold	address_as_number:1 fixed_global:8 guest_stack:12 number_as_address:10 pointer_in_u32:1 raw_offset:6	free/SqgxContext_ResetHandles_102825b0.c
 10285760	boxed	fail	address_as_number:6 guest_call:1 guest_stack:14 image_address:2 number_as_address:8 raw_offset:7	free/SqObject_Release_10285760.c
 1029b1f0	boxed	fail	address_as_number:5 guest_stack:11 image_address:2 number_as_address:10 pointer_in_u32:1 raw_offset:9	free/SqmdSort_in_file_sqmdSort_a_1029b1f0.c
 102d3157	boxed	fail	address_as_number:16 guest_stack:17 image_address:1 number_as_address:1 pointer_in_u32:2 raw_offset:1	free/CD3DXLockSurface_vector_deleting_dtor_102d3157.c
@@ -15378,7 +15378,7 @@ entry	state	tier	needs	file
 102d26bf	boxed	fail	address_as_number:3 guest_stack:9 image_address:1 number_as_address:14 pointer_in_u32:1 raw_offset:12	free/D3DXFindClosestFormat_102d26bf.c
 102de080	boxed	fail	address_as_number:9 fixed_global:1 guest_call:1 guest_stack:8 number_as_address:7 raw_offset:14	free/CD3DXBlt_BltBox2D_A8R8G8B8_102de080.c
 102de36e	boxed	fail	address_as_number:9 fixed_global:1 guest_call:1 guest_stack:8 number_as_address:7 raw_offset:14	free/CD3DXBlt_BltBox2D_X8R8G8B8_102de36e.c
-102e88fe	boxed	fail	address_as_number:8 guest_call:1 guest_stack:9 number_as_address:4 pointer_in_u32:1 raw_offset:17	free/CD3DXRenderToEnvMap_Init_102e88fe.c
+102e88fe	boxed	weak	address_as_number:8 guest_call:1 guest_stack:9 number_as_address:4 pointer_in_u32:1 raw_offset:17	free/CD3DXRenderToEnvMap_Init_102e88fe.c
 102ef059	boxed	fail	address_as_number:7 guest_call:2 guest_stack:11 number_as_address:10 pointer_in_u32:1 raw_offset:9	free/D3DX_emit_message_102ef059.c
 1031e18a	boxed	fail	address_as_number:7 guest_call:1 guest_stack:18 image_address:2 number_as_address:1 raw_offset:11	free/fdiv_fix_dispatch_case_j_1031e18a.c
 1031e1ae	boxed	fail	address_as_number:7 guest_call:1 guest_stack:18 image_address:2 number_as_address:1 raw_offset:11	free/fdiv_fix_dispatch_case_l_1031e1ae.c
@@ -15614,7 +15614,7 @@ entry	state	tier	needs	file
 1031ad51	boxed	fail	address_as_number:3 fixed_global:1 guest_stack:9 image_address:10 number_as_address:3 raw_offset:23	free/free_fFEXP_1031ad51_1031ad51.c
 10001070	boxed	fail	address_as_number:2 guest_call:1 guest_stack:26 image_address:4 number_as_address:1 raw_offset:16	free/VectorCtorIterator_CallForEachElement_10001070.c
 10015b80	boxed	fail	address_as_number:4 fixed_global:1 guest_call:1 guest_stack:21 number_as_address:9 raw_offset:14	free/App_copy_block_string_scan_routine_10015b80.c
-1002b390	boxed	timeout	address_as_number:2 guest_stack:23 image_address:2 number_as_address:7 pointer_in_u32:2 raw_offset:14	free/KzFreeMFIFO_1002b390.c
+1002b390	boxed	fail	address_as_number:2 guest_stack:23 image_address:2 number_as_address:7 pointer_in_u32:2 raw_offset:14	free/KzFreeMFIFO_1002b390.c
 10037b30	boxed	fail	address_as_number:3 fixed_global:6 guest_stack:19 number_as_address:8 pointer_in_u32:2 raw_offset:12	CTkMouse/CTkMouse_fn_10037b30_10037b30.c
 10037b90	boxed	fail	address_as_number:3 fixed_global:6 guest_stack:19 number_as_address:8 pointer_in_u32:2 raw_offset:12	CTkMoneyCtrl/CTkMoneyCtrl_fn_10037b90_10037b90.c
 10037bf0	boxed	fail	address_as_number:4 fixed_global:6 guest_stack:19 number_as_address:8 pointer_in_u32:1 raw_offset:12	free/SetMusicTrackVolume_B_10037bf0.c
@@ -15808,7 +15808,7 @@ entry	state	tier	needs	file
 1014d310	boxed	fail	address_as_number:4 fixed_global:9 guest_stack:12 number_as_address:13 pointer_in_u32:1 raw_offset:19	free/CTkPost_PhaseRecvWait_1014d310.c
 1015de50	boxed	nocompile	address_as_number:1 fixed_global:5 guest_stack:26 number_as_address:9 pointer_in_u32:2 raw_offset:15	CTkMenuMng/CTkMenuMng_CTkMenuMng_dispatch_button_key_1015de50.c
 10170c80	boxed	fail	address_as_number:3 guest_stack:22 image_address:3 number_as_address:6 pointer_in_u32:1 raw_offset:23	free/ParseZoneMeshData_step_AllocObject_10170c80.c
-10227750	boxed	fail	address_as_number:2 fixed_global:6 guest_stack:27 image_address:14 number_as_address:3 pointer_in_u32:6	free/MenuPanels_CreateAndLoadEntries_10227750.c
+10227750	boxed	nocompile	address_as_number:2 fixed_global:6 guest_stack:27 image_address:14 number_as_address:3 pointer_in_u32:6	free/MenuPanels_CreateAndLoadEntries_10227750.c
 102d8eda	boxed	fail	address_as_number:1 fixed_global:1 guest_stack:8 number_as_address:24 pointer_in_u32:1 raw_offset:23	free/c_D3DXQuaternionInverse_102d8eda.c
 102e7a78	boxed	gold	address_as_number:9 guest_call:2 guest_stack:11 number_as_address:18 pointer_in_u32:1 raw_offset:17	free/CD3DXSprite_OnLostDevice_102e7a78.c
 102ef021	boxed	fail	address_as_number:10 guest_call:2 guest_stack:24 number_as_address:8 pointer_in_u32:1 raw_offset:13	free/error_exit_102ef021.c
@@ -16187,7 +16187,7 @@ entry	state	tier	needs	file
 1024c330	boxed	fail	address_as_number:3 fixed_global:6 guest_stack:42 number_as_address:4 pointer_in_u32:1 raw_offset:31	free/JkJobChangeRoot_OnDrawCalc_1024c330.c
 102c36dc	boxed	fail	address_as_number:3 guest_stack:37 image_address:5 number_as_address:10 pointer_in_u32:2 raw_offset:30	free/png_destroy_info_struct_native_102c36dc.c
 102d9402	boxed	fail	address_as_number:1 fixed_global:1 guest_stack:7 number_as_address:38 pointer_in_u32:3 raw_offset:37	free/c_D3DXPlaneIntersectLine_102d9402.c
-10307387	boxed	fail	address_as_number:1 guest_stack:44 image_address:6 number_as_address:6 pointer_in_u32:2 raw_offset:28	free/D3DX_fill_inverse_cmap_10307387.c
+10307387	boxed	timeout	address_as_number:1 guest_stack:44 image_address:6 number_as_address:6 pointer_in_u32:2 raw_offset:28	free/D3DX_fill_inverse_cmap_10307387.c
 10021520	boxed	fail	address_as_number:20 fixed_global:2 guest_stack:42 number_as_address:3 pointer_in_u32:3 raw_offset:18	YmCameraManager/YmCameraManager_YmCameraManager_move_toward_target_10021520.c
 10030da0	boxed	fail	address_as_number:33 fixed_global:5 guest_call:5 guest_stack:28 number_as_address:9 raw_offset:8	CYyOsmTask/CYyOsmTask_CYyOsmTask_ctor_alt_inner_step_10030da0.c
 101bfbd0	boxed	fail	address_as_number:2 guest_stack:49 image_address:1 number_as_address:3 pointer_in_u32:4 raw_offset:29	XiFileImpl/XiFileImpl_XiFileImpl_request_temp_file_write_101bfbd0.c
@@ -16305,7 +16305,7 @@ entry	state	tier	needs	file
 102a60a0	boxed	fail	address_as_number:2 guest_stack:51 image_address:16 number_as_address:17 pointer_in_u32:1 raw_offset:16	free/free_GetLine_102a60a0_102a60a0.c
 102c9c50	boxed	weak	address_as_number:1 guest_stack:30 image_address:10 number_as_address:22 pointer_in_u32:1 raw_offset:39	free/atrac3_enc_select_format_102c9c50.c
 102e1b6b	boxed	fail	address_as_number:13 guest_stack:39 image_address:4 number_as_address:7 pointer_in_u32:1 raw_offset:39	free/CD3DXCodecDXT_dtor_102e1b6b.c
-100cee40	boxed	timeout	address_as_number:6 fixed_global:1 guest_stack:55 number_as_address:7 pointer_in_u32:5 raw_offset:30	XiSkeletonActor/XiSkeletonActor_CXiSkeletonActor_SetAction_100cee40.c
+100cee40	boxed	nocompile	address_as_number:6 fixed_global:1 guest_stack:55 number_as_address:7 pointer_in_u32:5 raw_offset:30	XiSkeletonActor/XiSkeletonActor_CXiSkeletonActor_SetAction_100cee40.c
 100d67b0	boxed	fail	address_as_number:12 guest_call:2 guest_stack:49 number_as_address:10 pointer_in_u32:3 raw_offset:28	XiSkeletonActor/XiSkeletonActor_XiSkeletonActor_empty_vslot190_100d67b0.c
 1014f960	boxed	fail	address_as_number:19 guest_stack:50 image_address:12 number_as_address:4 pointer_in_u32:4 raw_offset:15	free/menu_subwindo_OnDrawPrimitive_1014f960.c
 101f0a10	boxed	nocompile	address_as_number:1 fixed_global:5 guest_stack:46 number_as_address:29 pointer_in_u32:9 raw_offset:14	free/YkWndItemCtrlUse_OnKey_101f0a10.c
@@ -16554,7 +16554,7 @@ entry	state	tier	needs	file
 100f5c30	boxed	fail	address_as_number:1 guest_stack:69 image_address:14 number_as_address:16 pointer_in_u32:1 raw_offset:56	free/FFMsg_MsgOperation__PMsg_SearchMessageHeader_100f5c30.c
 10157050	boxed	fail	address_as_number:11 guest_stack:68 image_address:7 number_as_address:7 pointer_in_u32:3 raw_offset:61	free/XiAtelMess_do_GetRowInfo_10157050.c
 102ef08a	boxed	fail	address_as_number:1 guest_stack:43 image_address:15 number_as_address:34 pointer_in_u32:3 raw_offset:61	free/D3DX_format_message_102ef08a.c
-10131340	boxed	fail	address_as_number:23 guest_call:4 guest_stack:56 number_as_address:13 pointer_in_u32:1 raw_offset:61	free/FFwTextLabel_DrawString_10131340.c
+10131340	boxed	weak	address_as_number:23 guest_call:4 guest_stack:56 number_as_address:13 pointer_in_u32:1 raw_offset:61	free/FFwTextLabel_DrawString_10131340.c
 102c801d	boxed	fail	address_as_number:5 guest_stack:60 image_address:12 number_as_address:19 pointer_in_u32:3 raw_offset:59	free/png_set_hIST_102c801d.c
 10067530	boxed	fail	address_as_number:8 guest_stack:57 image_address:26 number_as_address:29 pointer_in_u32:4 raw_offset:35	free/gcPMsgDebug_do_script_parse_function_call_10067530.c
 100d8340	boxed	fail	address_as_number:3 guest_stack:74 image_address:24 number_as_address:13 pointer_in_u32:1 raw_offset:45	free/fn_100d8340_100d8340.c
@@ -17372,7 +17372,7 @@ entry	state	tier	needs	file
 1005f3c0	boxed	timeout	address_as_number:5 fixed_global:5 guest_call:1 guest_stack:8 number_as_address:3 pointer_in_u32:1 raw_offset:7	free/LockColorDriveTask_OnMove_1005f3c0.c
 1007b0a0	boxed	fail	address_as_number:1 fixed_global:7 guest_stack:8 image_address:1 number_as_address:6 pointer_in_u32:2 raw_offset:5	free/PolErrMsgLoop_1007b0a0.c
 1008a0e0	boxed	fail	address_as_number:1 fixed_global:3 guest_stack:13 image_address:2 number_as_address:3 pointer_in_u32:4 raw_offset:4	free/frame_rate_set_divisor_1008a0e0.c
-100c3e70	boxed	fail	address_as_number:2 guest_call:1 guest_stack:13 image_address:2 number_as_address:7 pointer_in_u32:1 raw_offset:4	XiModelActor/XiModelActor_fn_100c3e70_100c3e70.c
+100c3e70	boxed	weak	address_as_number:2 guest_call:1 guest_stack:13 image_address:2 number_as_address:7 pointer_in_u32:1 raw_offset:4	XiModelActor/XiModelActor_fn_100c3e70_100c3e70.c
 100d8410	boxed	fail	address_as_number:9 fixed_global:2 guest_call:2 guest_stack:10 number_as_address:4 pointer_in_u32:1 raw_offset:2	free/XiSkeletonActor_IsDirectionLock_c_100d8410.c
 100eab30	boxed	fail	address_as_number:11 fixed_global:2 guest_call:2 guest_stack:11 number_as_address:2 pointer_in_u32:1 raw_offset:1	free/game_do_OnDrawPrimitive_shared_step_c_shared_step_inner_step_b_100eab30.c
 100eadf0	boxed	fail	address_as_number:4 fixed_global:2 guest_stack:15 image_address:5 number_as_address:2 pointer_in_u32:1 raw_offset:1	free/gcInitGuild_100eadf0.c
@@ -17489,7 +17489,7 @@ entry	state	tier	needs	file
 100d8450	boxed	fail	address_as_number:12 fixed_global:1 guest_call:3 guest_stack:11 number_as_address:4 pointer_in_u32:1 raw_offset:3	free/XiSkeletonActor_IsDirectionLock_c_inner_step_100d8450.c
 10125f70	boxed	fail	address_as_number:1 fixed_global:3 guest_stack:16 image_address:4 number_as_address:5 pointer_in_u32:2 raw_offset:4	CTkMouse/CTkMouse_fn_10125f70_10125f70.c
 1012fb30	boxed	fail	address_as_number:5 fixed_global:5 guest_stack:16 image_address:1 number_as_address:3 pointer_in_u32:3 raw_offset:2	free/CTkDelivery_PhaseSendCancel_1012fb30.c
-10133870	boxed	fail	address_as_number:1 fixed_global:5 guest_stack:11 image_address:3 number_as_address:8 pointer_in_u32:2 raw_offset:5	free/CTkInspect_RecvBazar_10133870.c
+10133870	boxed	gold	address_as_number:1 fixed_global:5 guest_stack:11 image_address:3 number_as_address:8 pointer_in_u32:2 raw_offset:5	free/CTkInspect_RecvBazar_10133870.c
 101377d0	boxed	nocompile	address_as_number:1 fixed_global:8 guest_stack:11 image_address:1 number_as_address:7 pointer_in_u32:3 raw_offset:4	free/CTkFullLog_OnDestroyPrimitive_101377d0.c
 10154d00	boxed	hang	address_as_number:8 guest_call:1 guest_stack:11 image_address:3 number_as_address:3 pointer_in_u32:4 raw_offset:5	free/TargetMenuSubB_get_second_text_raw_10154d00.c
 10193b40	boxed	gold	address_as_number:3 guest_call:1 guest_stack:14 image_address:3 number_as_address:4 pointer_in_u32:1 raw_offset:9	free/FsConfig__findConfigSubject_10193b40.c
@@ -17577,7 +17577,7 @@ entry	state	tier	needs	file
 102f8787	boxed	timeout	address_as_number:7 guest_call:1 guest_stack:14 image_address:4 number_as_address:6 pointer_in_u32:1 raw_offset:5	free/D3DX_png_handle_unknown_102f8787.c
 1031ae50	boxed	fail	address_as_number:6 fixed_global:2 guest_call:1 guest_stack:11 image_address:5 number_as_address:6 raw_offset:7	free/fn_1031ae50_1031ae50.c
 1002d860	boxed	fail	address_as_number:3 guest_call:1 guest_stack:16 image_address:3 number_as_address:6 pointer_in_u32:1 raw_offset:9	YmScheduler/YmScheduler_fn_1002d860_1002d860.c
-10070fc0	boxed	timeout	address_as_number:10 fixed_global:1 guest_call:2 guest_stack:14 number_as_address:3 pointer_in_u32:1 raw_offset:8	free/YmResource_OnMove_10070fc0.c
+10070fc0	boxed	fail	address_as_number:10 fixed_global:1 guest_call:2 guest_stack:14 number_as_address:3 pointer_in_u32:1 raw_offset:8	free/YmResource_OnMove_10070fc0.c
 100a3310	boxed	fail	address_as_number:1 fixed_global:6 guest_stack:18 image_address:5 number_as_address:6 pointer_in_u32:1 raw_offset:2	free/XiEvent_CodeRankingBoard_step_InitRecord_100a3310.c
 100a8db0	boxed	fail	address_as_number:3 guest_call:1 guest_stack:13 image_address:2 number_as_address:11 pointer_in_u32:1 raw_offset:8	free/FinishTechnic_100a8db0.c
 100af970	boxed	fail	address_as_number:3 fixed_global:5 guest_stack:15 image_address:5 number_as_address:5 pointer_in_u32:1 raw_offset:5	free/XiEvent_get_work_100af970.c
@@ -17709,7 +17709,7 @@ entry	state	tier	needs	file
 10284f70	boxed	fail	address_as_number:6 guest_call:1 guest_stack:20 image_address:4 number_as_address:5 pointer_in_u32:1 raw_offset:7	free/sqmoChannelGetValue_10284f70.c
 10289500	boxed	fail	address_as_number:6 guest_call:1 guest_stack:11 image_address:2 number_as_address:12 pointer_in_u32:1 raw_offset:11	free/sqmdDMBResolveSkelRefs_10289500.c
 10292fa0	boxed	fail	address_as_number:1 fixed_global:2 guest_stack:20 image_address:4 number_as_address:7 pointer_in_u32:5 raw_offset:5	free/sqmoKeyChannel_in_file_sqmoPlaybackChannel_10292fa0.c
-1029b3c0	boxed	fail	address_as_number:7 guest_call:1 guest_stack:17 image_address:3 number_as_address:7 pointer_in_u32:3 raw_offset:6	free/SqmdSort_CreateForStrips_1029b3c0.c
+1029b3c0	boxed	nocompile	address_as_number:7 guest_call:1 guest_stack:17 image_address:3 number_as_address:7 pointer_in_u32:3 raw_offset:6	free/SqmdSort_CreateForStrips_1029b3c0.c
 102c41ff	boxed	fail	address_as_number:4 guest_call:1 guest_stack:10 image_address:1 number_as_address:14 pointer_in_u32:1 raw_offset:13	free/inflateSetDictionary_102c41ff.c
 1030b481	boxed	fail	address_as_number:6 guest_call:1 guest_stack:14 image_address:2 number_as_address:8 pointer_in_u32:2 raw_offset:11	free/D3DX_inflate_codes_new_1030b481.c
 1031981f	boxed	fail	address_as_number:3 fixed_global:1 guest_stack:17 image_address:3 number_as_address:8 pointer_in_u32:6 raw_offset:6	free/free_write_1031981f_1031981f.c
@@ -17950,7 +17950,7 @@ entry	state	tier	needs	file
 1026d568	boxed	fail	address_as_number:6 fixed_global:1 guest_call:1 guest_stack:29 image_address:5 number_as_address:1 raw_offset:15	free/perror_fragment_wrapper_m_1026d568.c
 102a8100	boxed	fail	address_as_number:2 fixed_global:11 guest_stack:11 image_address:11 number_as_address:11 pointer_in_u32:2 raw_offset:10	free/sqimImageTIFFRead_in_file_sqimImageTIFF_step_game_in_file_sqimImageTIFF_102a8100.c
 1003b980	boxed	fail	address_as_number:6 fixed_global:3 guest_call:1 guest_stack:8 number_as_address:19 pointer_in_u32:4 raw_offset:18	YmAttachments/YmAttachments_fn_1003b980_1003b980.c
-10077fb0	boxed	error	address_as_number:2 fixed_global:5 guest_call:1 guest_stack:23 image_address:7 number_as_address:11 raw_offset:10	free/CommandMainLoop_10077fb0.c
+10077fb0	boxed	nocompile	address_as_number:2 fixed_global:5 guest_call:1 guest_stack:23 image_address:7 number_as_address:11 raw_offset:10	free/CommandMainLoop_10077fb0.c
 100dc3b0	boxed	weak	address_as_number:6 fixed_global:2 guest_call:2 guest_stack:23 image_address:6 number_as_address:8 raw_offset:12	free/ntGameInit_main_work_inner_step_inner_step_100dc3b0.c
 1010baf0	boxed	fail	address_as_number:5 guest_call:2 guest_stack:22 image_address:5 number_as_address:7 pointer_in_u32:2 raw_offset:16	free/FDtBrowser_wraps_free_c_1010baf0.c
 10140ee0	boxed	fail	address_as_number:4 fixed_global:6 guest_stack:23 image_address:4 number_as_address:10 pointer_in_u32:1 raw_offset:11	free/menu_mp_pmode_OnInitialUpdatePrimitive_10140ee0.c
@@ -18318,7 +18318,7 @@ entry	state	tier	needs	file
 10077d80	boxed	fail	address_as_number:10 fixed_global:2 guest_call:1 guest_stack:28 image_address:6 number_as_address:13 raw_offset:28	free/SeekBattleActor_10077d80.c
 10114a60	boxed	fail	address_as_number:1 fixed_global:1 guest_stack:50 image_address:9 number_as_address:2 pointer_in_u32:2 raw_offset:23	free/FDtXiReadErrorInfo_10114a60.c
 10115bb0	boxed	fail	address_as_number:10 guest_call:2 guest_stack:43 image_address:2 number_as_address:5 pointer_in_u32:1 raw_offset:25	free/ntTcpDLLRequestQueryWorldList_10115bb0.c
-10116c90	boxed	gold	address_as_number:8 guest_call:2 guest_stack:36 image_address:2 number_as_address:15 pointer_in_u32:1 raw_offset:24	free/CTkDrawCtrlFrame_LocateCalc_10116c90.c
+10116c90	boxed	nocompile	address_as_number:8 guest_call:2 guest_stack:36 image_address:2 number_as_address:15 pointer_in_u32:1 raw_offset:24	free/CTkDrawCtrlFrame_LocateCalc_10116c90.c
 101a33e0	boxed	fail	address_as_number:1 fixed_global:18 guest_stack:20 image_address:7 number_as_address:21 pointer_in_u32:7 raw_offset:14	free/FsMacroController_canUseMacro_101a33e0.c
 1020c250	boxed	nocompile	address_as_number:6 fixed_global:3 guest_stack:34 image_address:11 number_as_address:17 pointer_in_u32:4 raw_offset:13	free/YkWndSearchMain_OnKeyOK_1020c250.c
 10238000	boxed	fail	address_as_number:1 fixed_global:6 guest_stack:34 image_address:1 number_as_address:12 pointer_in_u32:5 raw_offset:29	free/CIwNameMenu_OnInitialUpdatePrimitive_10238000.c
@@ -18424,7 +18424,7 @@ entry	state	tier	needs	file
 100efea0	boxed	fail	address_as_number:2 fixed_global:2 guest_stack:45 image_address:7 number_as_address:5 pointer_in_u32:1 raw_offset:35	free/gcPolChrDetach_100efea0.c
 101984f0	boxed	nocompile	address_as_number:3 fixed_global:15 guest_stack:15 image_address:16 number_as_address:21 pointer_in_u32:11 raw_offset:16	free/FsTextColorConfigMenu_OnKeyDown_101984f0.c
 101e0940	boxed	nocompile	address_as_number:1 fixed_global:13 guest_stack:22 image_address:18 number_as_address:25 pointer_in_u32:6 raw_offset:12	free/YkWndCombine_Recv_101e0940.c
-101e1000	boxed	fail	address_as_number:3 fixed_global:19 guest_stack:27 image_address:8 number_as_address:18 pointer_in_u32:12 raw_offset:10	YkWndCombine/YkWndCombine_YkWndCombine_menu_tskill_101e1000.c
+101e1000	boxed	nocompile	address_as_number:3 fixed_global:19 guest_stack:27 image_address:8 number_as_address:18 pointer_in_u32:12 raw_offset:10	YkWndCombine/YkWndCombine_YkWndCombine_menu_tskill_101e1000.c
 10275530	boxed	fail	address_as_number:7 fixed_global:1 guest_call:1 guest_stack:45 image_address:14 number_as_address:7 raw_offset:22	free/sqMemCheck_10275530.c
 10286b10	boxed	fail	address_as_number:4 fixed_global:4 guest_stack:42 image_address:10 number_as_address:8 pointer_in_u32:5 raw_offset:24	free/sqmdDMBIntArrayPad_10286b10.c
 102c43fc	boxed	fail	address_as_number:7 guest_call:1 guest_stack:38 image_address:10 number_as_address:9 pointer_in_u32:6 raw_offset:26	free/png_malloc_102c43fc.c
@@ -18499,7 +18499,7 @@ entry	state	tier	needs	file
 100cef00	boxed	fail	address_as_number:13 guest_call:2 guest_stack:46 image_address:1 number_as_address:12 pointer_in_u32:3 raw_offset:29	XiSkeletonActor/XiSkeletonActor_XiSkeletonActor_release_status_by_tag_100cef00.c
 100f4aa0	boxed	fail	address_as_number:6 guest_call:1 guest_stack:42 image_address:17 number_as_address:11 pointer_in_u32:1 raw_offset:28	free/FFMsg_MsgOperation__PMsg_GetMyHandle_100f4aa0.c
 10115580	boxed	fail	address_as_number:11 guest_call:2 guest_stack:50 image_address:6 number_as_address:6 pointer_in_u32:1 raw_offset:30	free/ntTcpDLLStart_step_ntTcpDLL_request_queue_push_10115580.c
-1018e8d0	boxed	fail	address_as_number:15 guest_call:1 guest_stack:49 image_address:1 number_as_address:6 pointer_in_u32:5 raw_offset:29	free/FsBufferedLog_flush_pages_to_file_1018e8d0.c
+1018e8d0	boxed	nocompile	address_as_number:15 guest_call:1 guest_stack:49 image_address:1 number_as_address:6 pointer_in_u32:5 raw_offset:29	free/FsBufferedLog_flush_pages_to_file_1018e8d0.c
 10260be0	boxed	fail	address_as_number:12 guest_call:2 guest_stack:42 image_address:5 number_as_address:11 pointer_in_u32:3 raw_offset:31	free/CBaseVideoRenderer_JoinFilterGraph_10260be0.c
 102661c0	boxed	gold	address_as_number:19 fixed_global:4 guest_call:4 guest_stack:53 image_address:4 number_as_address:1 raw_offset:21	free/wide_to_ansi_and_parse_int_102661c0.c
 10287300	boxed	fail	address_as_number:4 fixed_global:5 guest_stack:55 image_address:3 number_as_address:23 pointer_in_u32:5 raw_offset:11	free/sqmdDMBMaterialSave_10287300.c
@@ -18527,7 +18527,7 @@ entry	state	tier	needs	file
 1000bf30	boxed	weak	address_as_number:17 fixed_global:8 guest_call:2 guest_stack:35 number_as_address:17 pointer_in_u32:1 raw_offset:31	KO_MapLocation/KO_MapLocation_fn_1000bf30_1000bf30.c
 1005f6c0	boxed	fail	address_as_number:21 guest_call:4 guest_stack:30 image_address:4 number_as_address:20 pointer_in_u32:3 raw_offset:29	free/CMoSchedularTask_Interpret_step_ctor_P12YmParentTask_o_1005f6c0.c
 100cefa0	boxed	fail	address_as_number:15 guest_call:2 guest_stack:49 image_address:1 number_as_address:12 pointer_in_u32:1 raw_offset:31	XiSkeletonActor/XiSkeletonActor_XiSkeletonActor_kill_scheduler_by_tag_100cefa0.c
-100f1160	boxed	fail	address_as_number:12 guest_call:3 guest_stack:26 image_address:6 number_as_address:32 pointer_in_u32:1 raw_offset:31	free/NetCellFont_StepBitGuardedTask_100f1160.c
+100f1160	boxed	weak	address_as_number:12 guest_call:3 guest_stack:26 image_address:6 number_as_address:32 pointer_in_u32:1 raw_offset:31	free/NetCellFont_StepBitGuardedTask_100f1160.c
 10159cc0	boxed	fail	address_as_number:9 guest_call:3 guest_stack:32 image_address:4 number_as_address:24 pointer_in_u32:1 raw_offset:38	CTkInputCtrl/CTkInputCtrl_fn_10159cc0_10159cc0.c
 101e9110	boxed	nocompile	address_as_number:9 fixed_global:16 guest_stack:13 image_address:3 number_as_address:26 pointer_in_u32:2 raw_offset:42	free/YkWndConquestMain_menu_conquer_101e9110.c
 101fff30	boxed	nocompile	address_as_number:8 fixed_global:7 guest_stack:47 image_address:10 number_as_address:6 pointer_in_u32:3 raw_offset:30	free/YkWndMessage_do_pol_viewer_api_slot_10bc_101fff30.c
@@ -18744,7 +18744,7 @@ entry	state	tier	needs	file
 100bbaf0	boxed	nocompile	address_as_number:38 fixed_global:8 guest_stack:54 image_address:12 number_as_address:6 pointer_in_u32:1 raw_offset:26	free/XiEvent_CodeRankingBoard_100bbaf0.c
 101e4d10	boxed	-	address_as_number:5 fixed_global:3 guest_stack:71 image_address:4 number_as_address:12 pointer_in_u32:5 raw_offset:45	free/YkWndClinkList_OnKeyOK_101e4d10.c
 10287d00	boxed	fail	address_as_number:5 fixed_global:4 guest_stack:71 image_address:11 number_as_address:4 pointer_in_u32:3 raw_offset:47	free/sqmdPCKHdrSave_10287d00.c
-1031f039	boxed	fail	address_as_number:2 fixed_global:2 guest_stack:50 image_address:16 number_as_address:16 pointer_in_u32:6 raw_offset:53	free/free_stbuf_1031f039_1031f039.c
+1031f039	boxed	weak	address_as_number:2 fixed_global:2 guest_stack:50 image_address:16 number_as_address:16 pointer_in_u32:6 raw_offset:53	free/free_stbuf_1031f039_1031f039.c
 1005f540	boxed	fail	address_as_number:31 fixed_global:9 guest_call:7 guest_stack:35 number_as_address:27 pointer_in_u32:1 raw_offset:36	free/LockConstrainDriveTask_OnMove_1005f540.c
 100b4e10	boxed	fail	address_as_number:19 guest_call:2 guest_stack:56 image_address:4 number_as_address:18 pointer_in_u32:1 raw_offset:46	free/XiEvent_CodeWAITSCHEDULOR_100b4e10.c
 10160440	boxed	nocompile	address_as_number:5 fixed_global:5 guest_stack:59 image_address:11 number_as_address:18 pointer_in_u32:4 raw_offset:44	CTkMenuMng/CTkMenuMng_fn_10160440_10160440.c
@@ -20214,7 +20214,7 @@ entry	state	tier	needs	file
 100542f0	boxed	fail	address_as_number:8 fixed_global:2 guest_call:1 guest_stack:43 image_address:6 number_as_address:9 pointer_in_u32:4 raw_offset:33	free/YmGenerater_SysClose_100542f0.c
 10103330	boxed	fail	address_as_number:9 fixed_global:1 guest_call:3 guest_stack:34 image_address:3 number_as_address:19 pointer_in_u32:1 raw_offset:36	free/ntGameInit_inner_step_a_10103330.c
 101a70a0	boxed	fail	address_as_number:6 fixed_global:3 guest_call:1 guest_stack:44 image_address:3 number_as_address:8 pointer_in_u32:2 raw_offset:39	free/EquipSetMenuSubA_OnKeyDown_step_get_set_entry_101a70a0.c
-10048000	boxed	timeout	address_as_number:7 fixed_global:2 guest_call:1 guest_stack:45 image_address:2 number_as_address:12 pointer_in_u32:4 raw_offset:34	free/YmGenerater_dtor_10048000.c
+10048000	boxed	fail	address_as_number:7 fixed_global:2 guest_call:1 guest_stack:45 image_address:2 number_as_address:12 pointer_in_u32:4 raw_offset:34	free/YmGenerater_dtor_10048000.c
 100a02d0	boxed	nocompile	address_as_number:3 fixed_global:14 guest_call:1 guest_stack:33 image_address:3 number_as_address:16 pointer_in_u32:9 raw_offset:28	free/recv_0x034_eventnum_100a02d0.c
 100aad40	boxed	fail	address_as_number:21 fixed_global:4 guest_call:1 guest_stack:39 image_address:7 number_as_address:11 pointer_in_u32:1 raw_offset:23	free/XiControlActor_SetActorMove_100aad40.c
 101dcd80	boxed	nocompile	address_as_number:3 fixed_global:7 guest_call:2 guest_stack:49 image_address:9 number_as_address:11 pointer_in_u32:3 raw_offset:23	free/RecvBazarShop_101dcd80.c
@@ -20264,15 +20264,15 @@ entry	state	tier	needs	file
 100f44b0	boxed	silver	address_as_number:11 fixed_global:3 guest_call:3 guest_stack:44 image_address:18 number_as_address:6 pointer_in_u32:1 raw_offset:31	free/FFMsgSubN_state_step_begin_file_read_inner_step_100f44b0.c
 101c2e70	boxed	fail	address_as_number:16 fixed_global:1 guest_call:1 guest_stack:53 image_address:13 number_as_address:12 pointer_in_u32:2 raw_offset:19	XiFileImpl/XiFileImpl_fn_101c2e70_101c2e70.c
 101d5410	boxed	nocompile	address_as_number:10 fixed_global:7 guest_call:2 guest_stack:50 image_address:3 number_as_address:11 pointer_in_u32:5 raw_offset:29	YkMyroom/YkMyroom_YkMyroom_CheckMogTimer_101d5410.c
-10210720	boxed	timeout	address_as_number:7 fixed_global:10 guest_call:1 guest_stack:38 image_address:9 number_as_address:17 pointer_in_u32:6 raw_offset:29	free/YkWndShop_OnDestroy_10210720.c
+10210720	boxed	nocompile	address_as_number:7 fixed_global:10 guest_call:1 guest_stack:38 image_address:9 number_as_address:17 pointer_in_u32:6 raw_offset:29	free/YkWndShop_OnDestroy_10210720.c
 10322c2a	boxed	nocompile	address_as_number:21 fixed_global:19 guest_call:5 guest_stack:43 image_address:6 number_as_address:13 pointer_in_u32:3 raw_offset:8	free/free_get_qualified_locale_10322c2a_10322c2a.c
 1006c140	boxed	fail	address_as_number:22 fixed_global:4 guest_call:4 guest_stack:33 image_address:2 number_as_address:18 pointer_in_u32:3 raw_offset:33	CMoOcclusionMng/CMoOcclusionMng_CMoOcclusionMng_ctor_1006c140.c
 10018ee0	boxed	fail	address_as_number:7 fixed_global:3 guest_call:2 guest_stack:50 image_address:12 number_as_address:11 pointer_in_u32:4 raw_offset:31	free/registry_create_ffxi_key_10018ee0.c
-10029a50	boxed	timeout	address_as_number:21 fixed_global:23 guest_call:4 guest_stack:21 image_address:5 number_as_address:23 pointer_in_u32:3 raw_offset:20	free/CreateSharedVertexBuffers_10029a50.c
+10029a50	boxed	fail	address_as_number:21 fixed_global:23 guest_call:4 guest_stack:21 image_address:5 number_as_address:23 pointer_in_u32:3 raw_offset:20	free/CreateSharedVertexBuffers_10029a50.c
 10055040	boxed	fail	address_as_number:2 fixed_global:1 guest_call:1 guest_stack:47 image_address:9 number_as_address:20 pointer_in_u32:5 raw_offset:35	free/XiZone_open_by_dvd_pos_load_step_dtor_10055040.c
 10060750	boxed	fail	address_as_number:13 fixed_global:6 guest_call:1 guest_stack:43 image_address:14 number_as_address:13 pointer_in_u32:1 raw_offset:29	free/free_dt__Q215YmSchedulerTask41ScreenColorDriveTask_3026ymschdecript_cppFv_10060750_10060750.c
 10120880	boxed	fail	address_as_number:7 fixed_global:1 guest_call:1 guest_stack:52 image_address:6 number_as_address:17 pointer_in_u32:2 raw_offset:34	free/damage_number_layout_read_10120880.c
-101455e0	boxed	fail	address_as_number:5 fixed_global:3 guest_call:1 guest_stack:34 image_address:15 number_as_address:22 pointer_in_u32:2 raw_offset:38	free/CTkMyRoom2_OnInitialUpdatePrimitive_101455e0.c
+101455e0	boxed	nocompile	address_as_number:5 fixed_global:3 guest_call:1 guest_stack:34 image_address:15 number_as_address:22 pointer_in_u32:2 raw_offset:38	free/CTkMyRoom2_OnInitialUpdatePrimitive_101455e0.c
 10225b90	boxed	fail	address_as_number:2 fixed_global:1 guest_call:1 guest_stack:57 image_address:11 number_as_address:8 pointer_in_u32:4 raw_offset:36	free/KaMenuAbilitySelSubA_do_chat_parse_command_line_10225b90.c
 1025fa20	boxed	timeout	address_as_number:20 fixed_global:2 guest_call:6 guest_stack:33 image_address:1 number_as_address:21 pointer_in_u32:1 raw_offset:36	free/CRendererInputPin_BeginFlush_1025fa20.c
 10315180	boxed	fail	address_as_number:8 fixed_global:2 guest_call:1 guest_stack:47 image_address:12 number_as_address:10 pointer_in_u32:7 raw_offset:33	free/free_isctype_10315180_10315180.c

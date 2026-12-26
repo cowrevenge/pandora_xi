@@ -47,6 +47,18 @@
   "ts": "2026-12-26T12:17:24",
   "was": "eax"
  },
+ "1000d320": {
+  "attempt": 2,
+  "file": "src/native/free/ByteSwap_logic_small_1000d320.c",
+  "hsha": "0691d85cd31dbf862e99b3a4d2bc381d7c3c9b5e",
+  "inc": {
+   "ByteSwap_bit_math_routine_1000d180.h": "f5ceab7c526127b06b3650e8cf59ddd7a53f49de"
+  },
+  "model": "flash",
+  "sha": "57e483bc6a5296b22ccddbd6ee631aca4cc9efd5",
+  "ts": "2026-12-26T21:13:41",
+  "was": "eax"
+ },
  "100196c0": {
   "attempt": 1,
   "file": "src/native/free/CYyBlendQue_dtor_100196c0.c",
@@ -608,6 +620,16 @@
   "sha": "79c6c39aeb7b28a08deb22c43bc91faef44bde53",
   "ts": "2026-12-26T15:15:36",
   "was": "memory"
+ },
+ "100b4350": {
+  "attempt": 1,
+  "file": "src/native/XiEvent/XiEvent_fn_100b4350_100b4350.c",
+  "hsha": "8d0af9de93322c32ac7280cdedea85823e489532",
+  "inc": {},
+  "model": "flash",
+  "sha": "4513d6c02347620ab1a054df0f3bf2b83313fea0",
+  "ts": "2026-12-26T21:14:31",
+  "was": "eax"
  },
  "100c3ca0": {
   "attempt": 1,
@@ -1958,6 +1980,16 @@
   "sha": "27e3d78e206287315784af62e55349cc6ab14cc7",
   "ts": "2026-12-26T18:37:14",
   "was": "memory"
+ },
+ "102d0e50": {
+  "attempt": 1,
+  "file": "src/native/free/atrac3_enc_clamp_word_length_102d0e50.c",
+  "hsha": "40c17bc524728507d6ebc5bf0e5fefebe9d8c7cc",
+  "inc": {},
+  "model": "qwen4",
+  "sha": "c2333c95a9ec6a2a49eeaf41d0d4b8a3d0f0626b",
+  "ts": "2026-12-26T21:15:24",
+  "was": "eax"
  },
  "102d2f88": {
   "attempt": 1,

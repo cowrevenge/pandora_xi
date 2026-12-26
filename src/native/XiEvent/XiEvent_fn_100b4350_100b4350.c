@@ -10,14 +10,14 @@ void XiEvent_fn_100b4350(uint32_t param_1, uint32_t *out_eax)
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    if (899 < param_1) {
-        *out_eax = (uint32_t)(param_1 + 0x12fe5); return;
+    if (899 < (int32_t)param_1) {
+        *out_eax = (uint32_t)(param_1 + 0x12fe5u); return;
       }
-      if (599 < param_1) {
-        *out_eax = (uint32_t)(param_1 + 0x9adb); return;
+      if (599 < (int32_t)param_1) {
+        *out_eax = (uint32_t)(param_1 + 0x9adbu); return;
       }
-      if (299 < param_1) {
-        param_1 = param_1 + 0x6551;
+      if (299 < (int32_t)param_1) {
+        param_1 = param_1 + 0x6551u;
       }
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */
