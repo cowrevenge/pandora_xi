@@ -14,6 +14,7 @@
 void YkWndNetStat_OnDrawCalc(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 double d4;
@@ -84,7 +85,7 @@ L_10201549: ;
 L_1020155f: ;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x8u;
-    (YkWndNetStat_YkWndNetStat_OnDrawCalc_inner_step((uint32_t *)(uintptr_t)(uintptr_t)(self), loc_c), 0u);
+    (YkWndNetStat_YkWndNetStat_OnDrawCalc_inner_step((uint32_t *)(uintptr_t)(uintptr_t)(self), loc_c, &pnx_callee_eax), pnx_callee_eax);
     t9 = (*out_ecx);
     t10 = (*out_edx);
     ecx = t9;
@@ -92,17 +93,17 @@ L_1020155f: ;
 L_10201566: ;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t11 = (gcPMsgNumberOfUnreadMessage(&pnx_callee_eax), 0u);
+    t11 = (gcPMsgNumberOfUnreadMessage(&pnx_callee_eax), pnx_callee_eax);
     t12 = (*out_edx);
     *out_edx = t12;
     (YkWndNetStat_wraps_YmSePlayGetMessage_a((unsigned char *)(uintptr_t)(uintptr_t)(self + 0x1cu), (uint16_t)t11, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t13 = (*out_ecx);
     t14 = (*out_edx);
     *out_edx = t14;
-    t15 = (gcPMsgNumberOfReceivedMail(&pnx_callee_eax), 0u);
+    t15 = (gcPMsgNumberOfReceivedMail(&pnx_callee_eax), pnx_callee_eax);
     t16 = (*out_edx);
     *out_edx = t16;
-    (YkWndNetStat_wraps_YmSePlayGetMessage((uint32_t *)(uintptr_t)(uintptr_t)(self + 0x1cu), (uint16_t)t15, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (YkWndNetStat_wraps_YmSePlayGetMessage((uint32_t *)(uintptr_t)(uintptr_t)(self + 0x1cu), (uint16_t)t15, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
     t17 = (*out_ecx);
     t18 = (*out_edx);
     *out_ecx = t17;
@@ -151,7 +152,7 @@ L_10201552: ;
 L_102015a8: ;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t22 = (gcPMsgNumberOfSystemMessage(&pnx_callee_eax), 0u);
+    t22 = (gcPMsgNumberOfSystemMessage(&pnx_callee_eax), pnx_callee_eax);
     t23 = (*out_edx);
     if ((uint16_t)t22 == 0u)
     {

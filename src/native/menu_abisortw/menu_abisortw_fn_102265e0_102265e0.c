@@ -12,8 +12,8 @@ void menu_abisortw_fn_102265e0(struct menu_abisortw *self, uint32_t arg1, uint32
 uint32_t t1;
     uint32_t t2;
 
-    t1 = (menu_abisortw_fn_10226180((pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = (menu_abisortw_fn_10226180((pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
     t2 = (*out_edx);
-    (DmsgText_GetEntryPtr_wrapper(t1, arg1, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (DmsgText_GetEntryPtr_wrapper(t1, arg1, 0u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
     return;
 }

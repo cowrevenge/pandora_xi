@@ -7,9 +7,10 @@
 void cmd_random(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
+*out_ecx = (XI_GLOBAL(uint32_t, 0x103551e0u));
+*out_eax = 0u;
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
@@ -17,9 +18,9 @@ void cmd_random(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t p
     uint32_t uVar2;
     uVar2 = 0;
       if (xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x103551e0u))) + (4)) != 0) {
-        uVar2 = TextCommand_ParseNumber(XI_CAST(unsigned char *, (*out_ecx)), (*out_ecx), 0u, (*out_edx), &pnx_callee_edx);
+        uVar2 = TextCommand_ParseNumber(XI_CAST(unsigned char *, (*out_ecx)), (*out_ecx), 0u, (*out_edx), out_edx);
       }
-      cVar1 = (gcDiceSet(uVar2, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+      cVar1 = (gcDiceSet(uVar2, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
       if (cVar1 != '\x01') {
         param_3 = -param_3;
       }

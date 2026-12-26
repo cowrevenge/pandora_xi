@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void free_shr_12_10325eee(uint32_t *param_1);
+void free_shr_12_10325eee(uint32_t param_1, uint32_t in_ecx, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_esi);

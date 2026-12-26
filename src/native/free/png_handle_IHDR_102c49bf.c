@@ -158,7 +158,7 @@ E_102c4a09:
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x38u;
-    t9 = (png_get_uint_32(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-24))), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t9 = (png_get_uint_32((uint32_t)(pnx_sp0_src + (uint32_t)(-24)), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
     t10 = (*out_ecx);
     t11 = (*out_edx);
     eax = t9;
@@ -169,7 +169,7 @@ E_102c4a12:
     arg_0xc = (uint32_t)(eax);
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-20));
     pnx_esp = pnx_sp0_src - 0x3cu;
-    t12 = (png_get_uint_32(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-20))), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t12 = (png_get_uint_32((uint32_t)(pnx_sp0_src + (uint32_t)(-20)), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
     edi = eax;
     eax = t12;
 E_102c4a20:

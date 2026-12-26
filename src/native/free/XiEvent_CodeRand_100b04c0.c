@@ -7,6 +7,7 @@
 void XiEvent_CodeRand(unsigned char *self, uint32_t saved_ebp, uint32_t saved_ebx, uint32_t saved_edi, uint32_t saved_esi, uint32_t pnx_sp0_src, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_esi)
 {
     uint32_t pnx_esp = pnx_sp0_src;
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t addr = 0u;
 *out_esi = (uint32_t)(uintptr_t)(self);
@@ -15,7 +16,7 @@ void XiEvent_CodeRand(unsigned char *self, uint32_t saved_ebp, uint32_t saved_eb
     const uint32_t r = fn_103149e0(XI_CAST(unsigned char *, (*out_ecx)), 0u, (pnx_esp - 0x4u), &pnx_callee_edx);
 
     *out_esi = (uint32_t)(uintptr_t)(self);
-    (XiEvent_setwork((uint32_t)(uintptr_t)(self), 1u, 0u, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx), 0u);
+    (XiEvent_setwork((uint32_t)(uintptr_t)(self), 1u, 0u, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx), pnx_callee_eax);
 
     addr = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x256u));
     const uint16_t old = xi_ld16(XI_PTR(unsigned char *, addr) + (0));

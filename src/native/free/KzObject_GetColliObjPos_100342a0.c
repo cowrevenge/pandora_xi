@@ -8,7 +8,6 @@
 
 void KzObject_GetColliObjPos(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -45,7 +44,7 @@ uint32_t eax;
     eax = xi_ld32(self + (4));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (YmResourceFile_fn_10072fb0(eax, &pnx_callee_eax), 0u);
+    t1 = (YmResourceFile_fn_10072fb0(eax, out_eax), (*out_eax));
     t2 = (*out_edx);
     t3 = xi_ld16(XI_PTR(unsigned char *, t1) + (50)) * 0x40u + 0x40u;
     t4 = xi_ld16(XI_PTR(unsigned char *, t1) + (50));

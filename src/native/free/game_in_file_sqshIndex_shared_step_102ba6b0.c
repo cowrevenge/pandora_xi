@@ -156,7 +156,7 @@ L_102ba776: ;
     xi_st32(pnx_sp0 + (-60), (uint32_t)(ebx));
     xi_st32(pnx_sp0 + (-64), (uint32_t)(ebp));
     pnx_esp = pnx_sp0_src - 0x18u;
-    (game_in_file_sqshIndex_shared_step_step_sqshUtil_WeldVertices_shared_step(0u, ebp, ebx, edi, esi, loc_4, loc_8, t18, t17, (uint32_t)(pnx_sp0_src + (uint32_t)(12)), arg4, esi, (pnx_esp - 0x2cu), ebp, ebx, edi, esi, loc_4, loc_8, t18, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    (game_in_file_sqshIndex_shared_step_step_sqshUtil_WeldVertices_shared_step(0u, ebp, ebx, edi, esi, loc_4, loc_8, t18, t17, (uint32_t)(pnx_sp0_src + (uint32_t)(12)), arg4, esi, (pnx_esp - 0x2cu), ebp, ebx, edi, esi, loc_4, loc_8, t18, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
     if ((int32_t)(esi + 1u) < 15)
     {
         esi = esi + 1u;

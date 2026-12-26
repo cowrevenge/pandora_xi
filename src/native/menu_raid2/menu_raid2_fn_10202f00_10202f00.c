@@ -171,7 +171,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     t20 = (*out_edx);
     xi_st32(pnx_sp0 + (-12), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-16), (uint32_t)(0u));
-    (CTkInputCtrl_fn_10157860(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x1057876cu))), 0u, 0u), 0u);
+    (CTkInputCtrl_fn_10157860(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x1057876cu))), 0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     xi_st8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057876cu))) + (88), (uint8_t)(0u));
     return;
 }

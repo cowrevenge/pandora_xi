@@ -16,7 +16,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-8), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-4))));
     xi_st32(pnx_sp0 + (-12), (uint32_t)(0x10669158u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x10u);
-    t1 = (StAvatarGetClosestMonolith(XI_CAST(uint32_t *, 0x10669158u), XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-4))), &pnx_callee_eax), 0u);
+    t1 = (StAvatarGetClosestMonolith(XI_CAST(uint32_t *, 0x10669158u), XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-4))), &pnx_callee_eax), pnx_callee_eax);
     if (t1 != 0u) goto L_102519b8;
     if ((int32_t)xi_ld32(pnx_sp0 + (-4)) < 0) goto L_102519b8;
     eax = xi_ld32(pnx_sp0 + (-4));

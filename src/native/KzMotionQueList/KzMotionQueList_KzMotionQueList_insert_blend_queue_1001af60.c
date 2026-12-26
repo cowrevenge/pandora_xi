@@ -9,7 +9,6 @@
 
 void KzMotionQueList_KzMotionQueList_insert_blend_queue(struct KzMotionQueList *self, uint32_t arg4, uint32_t arg5, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x18, float arg_0x1c, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 double d10;
@@ -50,7 +49,7 @@ double d10;
         *out_eax = in_eax;
         *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t1 = (KzMotionQueList_GetTail(XI_PTRP(uint32_t *, self), &pnx_callee_eax), 0u);
+        t1 = (KzMotionQueList_GetTail(XI_PTRP(uint32_t *, self), out_eax), (*out_eax));
         t2 = (*out_ecx);
         t3 = (*out_edx);
         *out_edx = t3;
@@ -77,7 +76,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             *out_eax = eax;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x14u;
-            t6 = (CYyMoveBlendQue_ctor(eax, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t6 = (CYyMoveBlendQue_ctor(eax, out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
             t7 = (*out_edx);
             eax = t6;
             edx = t7;
@@ -123,7 +122,7 @@ L_1001b033: ;
             {
                 edx = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
                 pnx_esp = pnx_sp0_src - 0x14u;
-                (YmResource_AddRef(xi_ld32(XI_PTR(unsigned char *, edx) + (0)), eax, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, edx) + (0))), (*out_edx), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                (YmResource_AddRef(xi_ld32(XI_PTR(unsigned char *, edx) + (0)), eax, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, edx) + (0))), (*out_edx), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
                 eax = arg_0x8;
                 ecx = arg_0x4;
             }
@@ -168,7 +167,7 @@ L_1001afae: ;
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x14u;
-    t8 = (CYyMoveBlendQue_ctor(eax, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t8 = (CYyMoveBlendQue_ctor(eax, out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t9 = (*out_edx);
     if (t8 == 0u) goto L_1001b0a2;
     eax = t8;

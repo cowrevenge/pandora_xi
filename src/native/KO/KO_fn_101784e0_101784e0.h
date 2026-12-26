@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void KO_fn_101784e0();
+void KO_fn_101784e0(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx);

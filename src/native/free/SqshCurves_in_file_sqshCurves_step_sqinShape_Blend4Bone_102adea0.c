@@ -7,7 +7,6 @@
 
 void SqshCurves_in_file_sqshCurves_step_sqinShape_Blend4Bone(uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x9cu;
 double d1;
@@ -78,7 +77,7 @@ L_102adefc: ;
         xi_st32(pnx_sp0 + (-148), (uint32_t)(eax - 0x18u));
         arg_0x4 = (uint32_t)(eax + 0xcu);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0xa0u);
-        (sqinShape_Blend4Bone(eax - 0x18u, eax - 0xcu, eax, eax + 0xcu, (uint32_t)(pnx_sp0_src + (uint32_t)(-64)), (uint32_t)(pnx_sp0_src + (uint32_t)(-48)), (uint32_t)(pnx_sp0_src + (uint32_t)(-32)), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), ebp, ebx, edi, esi, (pnx_esp - 0x24u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (sqinShape_Blend4Bone(eax - 0x18u, eax - 0xcu, eax, eax + 0xcu, (uint32_t)(pnx_sp0_src + (uint32_t)(-64)), (uint32_t)(pnx_sp0_src + (uint32_t)(-48)), (uint32_t)(pnx_sp0_src + (uint32_t)(-32)), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), ebp, ebx, edi, esi, (pnx_esp - 0x24u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         arg_0xc = (uint32_t)(0u);
         if ((int32_t)ebx <= 0)
         {

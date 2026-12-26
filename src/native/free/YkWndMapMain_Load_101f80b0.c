@@ -237,7 +237,7 @@ E_101f81c7:
     xi_st32(pnx_sp0 + (-60), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x6d4u));
     *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x6d4u);
     pnx_esp = pnx_sp0_src - 0x2cu;
-    t26 = (uint32_t)(uintptr_t)((YkWndMapMain_fn_101c8c50((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x6d4u), 0x1b8u, (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t26 = (uint32_t)(uintptr_t)((YkWndMapMain_fn_101c8c50((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x6d4u), 0x1b8u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)), 0u));
     t27 = (*out_edx);
     if ((int32_t)ebp < 0)
     {

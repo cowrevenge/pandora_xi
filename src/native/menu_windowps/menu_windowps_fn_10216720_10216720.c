@@ -7,7 +7,6 @@
 
 void menu_windowps_fn_10216720(struct menu_windowps *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -47,7 +46,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         *out_eax = eax;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x4u;
-        t3 = (KaHelpMes_ClearHelpMes_wrapper(XI_CAST(unsigned char *, ecx), (pnx_esp - 0x4u), &pnx_callee_eax), 0u);
+        t3 = (KaHelpMes_ClearHelpMes_wrapper(XI_CAST(unsigned char *, ecx), (pnx_esp - 0x4u), out_eax), (*out_eax));
         t4 = (*out_edx);
         if ((XI_GLOBAL(uint32_t, 0x10664530u)) == 0u)
         {

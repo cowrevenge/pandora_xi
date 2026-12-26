@@ -7,6 +7,7 @@
 
 void YmSoundElem_do_forward_indirect_a(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x10u;
 uint32_t eax;
@@ -306,7 +307,7 @@ E_1024be8f:
         *out_ecx = ecx;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x10u;
-        *out_eax = (sound_command_play_effect_shared_step(0xffffffffu, 0u), 0u);
+        *out_eax = (sound_command_play_effect_shared_step(0xffffffffu, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         t26 = (*out_ecx);
         t27 = (*out_edx);
         ecx = t26;

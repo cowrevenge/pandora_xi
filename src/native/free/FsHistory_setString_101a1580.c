@@ -6,7 +6,6 @@
 uint32_t FsHistory_setString(unsigned char *self, uint32_t str, uint32_t param3, uint32_t eax, uint32_t ebp, uint32_t edx, uint32_t esi, uint32_t orig_ebp, uint32_t orig_ebx, uint32_t orig_edi, uint32_t orig_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
     uint32_t edx_tmp = 0u;
 if (str == 0u)
     {
@@ -81,7 +80,7 @@ if (str == 0u)
 
            Last pushed is first argument: FUN_1018fdf0(esi, eax, 0x96).
         */
-        FsHistory_do_GetCharLength(XI_CAST(unsigned char *, str), dest, 0x96u, 0x96u, 0u, 0u, (pnx_esp - 0x10u), &pnx_callee_eax);
+        FsHistory_do_GetCharLength(XI_CAST(unsigned char *, (*out_ecx)), str, dest, 0x96u, 0u, 0u, (pnx_esp - 0x10u), out_eax);
 
         /* Restore callee-saved registers to the values the original restores them to. */
         *out_ebx = orig_ebx;
@@ -129,7 +128,7 @@ if (str == 0u)
 
        => edi = self + idx * 0x97 + 4
     */
-    uint32_t dest = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + idx * 0x97u + 4u));
+    dest = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + idx * 0x97u + 4u));
     /*
        mov eax, ecx
        shr ecx, 2

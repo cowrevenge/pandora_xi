@@ -172,7 +172,7 @@ L_102235a1: ;
                 *out_edx = edx;
                 t12 = (XI_GLOBAL(uint32_t, 0x105781acu));
                 pnx_esp = pnx_sp0_src - 0x38u;
-                t13 = (TargetMenu_GetActiveEntry16(t12, edi, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+                t13 = (TargetMenu_GetActiveEntry16(t12, edi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                 t14 = (*out_ecx);
                 t15 = (*out_edx);
                 if (t13 == 0u)

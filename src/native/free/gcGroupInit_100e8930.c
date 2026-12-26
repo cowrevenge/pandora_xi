@@ -7,7 +7,6 @@
 
 uint32_t gcGroupInit(uint32_t in_df, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -242,7 +241,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     xi_st32(XI_PTR(unsigned char *, t44) + (29240), (uint32_t)(t43));
     *out_eax = t44;
     pnx_esp = pnx_sp0_src - 0x24u;
-    t45 = (gcGroupInit_inner_step(&pnx_callee_eax), 0u);
+    t45 = (gcGroupInit_inner_step(out_eax), (*out_eax));
     if (t45 == 0u) goto L_100e8b13;
     xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (38940), (uint32_t)(0u));
     xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (38944), (uint32_t)(0u));

@@ -8,7 +8,6 @@ uint32_t YmSepRes_FadeOut(uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_e
     uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
@@ -18,7 +17,7 @@ uint32_t YmSepRes_FadeOut(uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_e
       if (((XI_GLOBAL(uint32_t, 0x104638f5u)) == '\0') || ((XI_GLOBAL(uint32_t, 0x1046393cu)) == 0)) {
         return 0;
       }
-      return (SqsSeVolumeFadeOut((*out_ecx), (*out_edx), 0u, 0u, 0u, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+      return (SqsSeVolumeFadeOut((*out_ecx), (*out_edx), 0u, 0u, 0u, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
       return 1;
     return 0;   /* fell through: no tail call taken, run the epilogue */
 /* COW_LIFTED END */

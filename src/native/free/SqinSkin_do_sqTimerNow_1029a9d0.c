@@ -113,7 +113,7 @@ E_1029a9f3:
 E_1029a9fa:
                 xi_st32(pnx_sp0 + (-76), (uint32_t)(arg1));
             pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x48u);
-                SqinSkin_ReleaseIfHasData(arg1, cf, 0u, 0u, ebx, edi, esi, of, pf, sf, zf, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+                SqinSkin_ReleaseIfHasData(arg1, cf, 0u, 0u, ebx, edi, esi, of, pf, sf, zf, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
                 t4 = (*out_edx);
                 edx = t4;
 E_1029aa00:
@@ -137,7 +137,7 @@ E_1029aa03:
 E_1029aa0d:
                 xi_st32(pnx_sp0 + (-76), (uint32_t)(arg1));
             pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x48u);
-                (SqinSkin_do_sqTimerNow_inner_step(arg1), 0u);
+                (SqinSkin_do_sqTimerNow_inner_step(arg1, (uint32_t *)(uintptr_t)(out_edx)), 0u);
 E_1029aa13:
                 cf = (uint32_t)(pnx_sp0_src + (uint32_t)(-72)) < (uint32_t)(pnx_sp0_src + (uint32_t)(-76));
                 pf = PARITY((uint8_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-72))));

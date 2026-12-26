@@ -6,7 +6,6 @@
 
 void StAvatar_AdvanceTimers(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x1cu;
@@ -105,7 +104,7 @@ L_1024fcd2: ;
         arg_0x8 = xi_as_u32((float)((float)d18));
         *out_edx = t16;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x20u);
-        StModelItem_SetVec78(XI_CAST(unsigned char *, (*out_ecx)), esi + 0xccu, t16, edx, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        StModelItem_SetVec78(XI_CAST(unsigned char *, (*out_ecx)), esi + 0xccu, t16, edx, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t19 = (*out_edx);
         edx = t19;
         ebx = esi + 0xccu;
@@ -167,7 +166,7 @@ L_1024fdb1: ;
         arg_0x8 = xi_as_u32((float)((float)d39));
         *out_ecx = t37;
         pnx_esp = pnx_sp0_src - 0x8u;
-        StModelItem_SetVec78(XI_CAST(unsigned char *, (*out_ecx)), esi + 0xa8u, t37, edx, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        StModelItem_SetVec78(XI_CAST(unsigned char *, (*out_ecx)), esi + 0xa8u, t37, edx, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t40 = (*out_ecx);
         ecx = t40;
         ebx = 4u;

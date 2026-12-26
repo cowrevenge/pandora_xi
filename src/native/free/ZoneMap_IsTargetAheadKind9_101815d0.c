@@ -9,7 +9,6 @@
 
 uint32_t ZoneMap_IsTargetAheadKind9(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -51,7 +50,7 @@ double d10;
     xi_st32(pnx_sp0 + (-188), (uint32_t)(in_edi));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0xd8u);
-    t1 = XiActorHandle_GetActor(XI_CAST(unsigned char *, 0x1047d600u), edx, esi, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t1 = XiActorHandle_GetActor(XI_CAST(unsigned char *, 0x1047d600u), edx, esi, (pnx_esp - 0x4u), out_eax, (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_edx);
     if (t1 == 0u)
     {
@@ -158,7 +157,7 @@ L_10181602: ;
     xi_stf32(pnx_sp0 + (-164), (float)((float)d19));
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-168));
     pnx_esp = pnx_sp0_src - 0xc8u;
-    t20 = (uint32_t)(uintptr_t)(ZoneMapLoad_SegmentHitWithObjects(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x178u), (uint32_t)(pnx_sp0_src + (uint32_t)(-168)), (uint32_t)(pnx_sp0_src + (uint32_t)(-156)), (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), in_ebp, in_ebx, in_edi, edx, esi, in_fswx, in_ebp, in_ebx, in_edi, esi, (pnx_esp - 0x10u), pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    t20 = (uint32_t)(uintptr_t)(ZoneMapLoad_SegmentHitWithObjects(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x178u), (uint32_t)(pnx_sp0_src + (uint32_t)(-168)), (uint32_t)(pnx_sp0_src + (uint32_t)(-156)), (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), in_ebp, in_ebx, in_edi, edx, esi, in_fswx, in_ebp, in_ebx, in_edi, esi, (pnx_esp - 0x10u), pnx_st, pnx_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
     if ((uint8_t)t20 != 0u)
     {
         eax = t20;
@@ -187,7 +186,7 @@ L_10181602: ;
     edx = t25;
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0xbcu;
-    t26 = (uint32_t)(uintptr_t)((ZoneMap_GetTargetGroundKindByte_get_member_helper((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x178u), &pnx_callee_eax), 0u));
+    t26 = (uint32_t)(uintptr_t)((ZoneMap_GetTargetGroundKindByte_get_member_helper((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x178u), out_eax), (*out_eax)));
     if (t26 != 9u)
     {
         eax = t26;

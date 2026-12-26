@@ -405,7 +405,7 @@ E_102dc606:
     xi_st32(pnx_sp0 + (-376), (uint32_t)(t17));
     *out_ecx = t14;
     pnx_esp = pnx_sp0_src - 0x16cu;
-    *out_eax = (pnx_gcall(0x102ef474u, 0x7u, (uint32_t)(uintptr_t)(t13), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)(t15), 2u, (uint32_t)(uintptr_t)(t16), (uint32_t)(uintptr_t)(xi_ld32(pnx_sp0 + (-368)))), 0u);
+    *out_eax = (D3DX_png_read_info((*out_ecx), XI_CAST(unsigned char *, t17), t16, xi_ld32(pnx_sp0 + (-368)), t13, 0u, 0u, (*out_ecx), edi, t15, esi, t13, 0u, edi, t15, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t18 = (*out_ecx);
     t19 = (*out_edx);
     xi_st32(pnx_sp0 + (-380), (uint32_t)(0u));
@@ -1045,7 +1045,7 @@ E_102dc8e3:
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x160u;
-    t89 = (pnx_gcall(0x102efa3au, 0x4u, 0u, 0u, (uint32_t)(uintptr_t)(edx), 2u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(t88)), 0u);
+    t89 = (D3DX_png_read_image(ecx, t88, edx, 0u, 0u, 0u, zf, (pnx_esp - 0x10u), t88, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t90 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, esi) + (0)) != 0x29u)
     {

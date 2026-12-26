@@ -18,7 +18,7 @@ uint32_t t1;
     t1 = (self->field_0x8);
     *out_edx = arg2;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (YmResourceFile_fn_10072fb0(t1, &pnx_callee_eax), 0u);
+    t2 = (YmResourceFile_fn_10072fb0(t1, &pnx_callee_eax), pnx_callee_eax);
     t3 = (*out_edx);
     *out_edx = t3;
     pnx_esp = pnx_sp0_src - 0x10u;

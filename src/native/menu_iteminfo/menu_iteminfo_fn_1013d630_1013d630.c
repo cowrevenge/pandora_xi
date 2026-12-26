@@ -65,13 +65,13 @@ L_1013d6a7: ;
     if ((uint8_t)eax < 0x1eu) goto L_1013d6c1;
     if ((uint8_t)eax > 0x27u) goto L_1013d6c1;
     pnx_esp = pnx_sp0_src - 0xcu;
-    (CTkItemInfo_draw_rows_step_mojishadow_a(XI_PTRP(unsigned char *, self), edi, loc_4, 0u, edi, 0u, (pnx_esp - 0xcu), edi, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (CTkItemInfo_draw_rows_step_mojishadow_a(XI_PTRP(unsigned char *, self), edi, loc_4, 0u, edi, 0u, (pnx_esp - 0xcu), edi, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
     goto L_1013d744;
 L_1013d6c1: ;
     if ((uint8_t)eax < 0x32u) goto L_1013d6d8;
     if ((uint8_t)eax > 0x34u) goto L_1013d6d8;
     pnx_esp = pnx_sp0_src - 0xcu;
-    (CTkItemInfo_draw_rows_step_mojishadow(XI_PTRP(unsigned char *, self), edi, loc_4, 0u, edi, 0u, (pnx_esp - 0xcu), edi, &pnx_callee_eax), 0u);
+    (CTkItemInfo_draw_rows_step_mojishadow(XI_PTRP(unsigned char *, self), edi, loc_4, 0u, edi, 0u, (pnx_esp - 0xcu), edi, &pnx_callee_eax), pnx_callee_eax);
     goto L_1013d744;
 L_1013d6d8: ;
     if ((uint8_t)eax != 0x3cu)

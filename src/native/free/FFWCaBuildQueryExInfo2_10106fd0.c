@@ -5,7 +5,6 @@
 
 void FFWCaBuildQueryExInfo2(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg8, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -24,7 +23,7 @@ uint32_t eax;
     *out_eax = arg2;
     *out_edx = arg3;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (FFWCaBuildQueryExInfo2_do_FFWCaInitQueryInfo(arg4, XI_CAST(unsigned char *, arg1), arg2, arg3, 0u, arg4, arg5, in_edi, 0u, in_edi, edx, 0u, 0u, 0u, 0u, 0u, 0u, 0u, in_edi, 0u, (pnx_esp - 0x20u), arg1, arg5, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t1 = (FFWCaBuildQueryExInfo2_do_FFWCaInitQueryInfo(arg4, XI_CAST(unsigned char *, arg1), arg2, arg3, 0u, arg4, arg5, in_edi, 0u, in_edi, edx, 0u, 0u, 0u, 0u, 0u, 0u, 0u, in_edi, 0u, (pnx_esp - 0x20u), arg1, arg5, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if ((xi_ld8(XI_PTR(unsigned char *, arg1) + (78)) & 4u) == 0u)

@@ -36,7 +36,7 @@ uint32_t eax;
                 {
                     edx = (uint8_t)xi_ld32(self + (312));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-                    (XiAtelBuff_fn_10092710(0u, (struct XiAtelBuff *)(uintptr_t)(uintptr_t)(self), eax, in_esi, in_esi, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_esi), 0u);
+                    (XiAtelBuff_fn_10092710(0u, (struct XiAtelBuff *)(uintptr_t)(uintptr_t)(self), eax, in_esi, in_esi, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_esi), pnx_callee_eax);
                 }
             }
         }
@@ -51,10 +51,10 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_edx = arg6;
     t6 = xi_ld32(self + (312));
     pnx_esp = pnx_sp0_src - 0x10u;
-    t7 = (RecvWeather(arg6, &pnx_callee_eax), 0u);
+    t7 = (RecvWeather(arg6, &pnx_callee_eax), pnx_callee_eax);
     t8 = (*out_edx);
     xi_st16(self + (678), (uint16_t)((uint16_t)t7));
-    t9 = (uint32_t)(uintptr_t)((Acter_GetPartnerIfKind((uint32_t)(uintptr_t)(self), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t9 = (uint32_t)(uintptr_t)((Acter_GetPartnerIfKind((uint32_t)(uintptr_t)(self), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax));
     if (t9 == 0u)
     {
         xi_st32(self + (308), (uint32_t)(xi_ld32(self + (308)) & 0xffefffffu));

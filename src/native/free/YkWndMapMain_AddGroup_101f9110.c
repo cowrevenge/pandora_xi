@@ -35,7 +35,7 @@ uint32_t cf;
     if ((XI_GLOBAL(uint32_t, 0x106643a8u)) == 0u) goto L_101f9168;
     ecx = (XI_GLOBAL(uint32_t, 0x106643a8u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (YkPartyListBase_GetPartyInfo(&pnx_callee_eax), 0u);
+    t1 = (YkPartyListBase_GetPartyInfo(&pnx_callee_eax), pnx_callee_eax);
     if (t1 == 0u) goto L_101f9168;
     eax = t1;
     if ((int32_t)((uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, eax) + (19)) + 0x13u) >= 40) goto L_101f9285;
@@ -157,7 +157,7 @@ L_101f91dc: ;
         *out_edi = edi;
         *out_ebp = ebp;
         pnx_esp = pnx_sp0_src - 0x18u;
-        (YkWndMapMain_SetKind((unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, 2u, edx, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_edx), 0u);
+        (YkWndMapMain_SetKind((unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, 2u, edx, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_edx), pnx_callee_eax);
     }
 L_101f9285: ;
     *out_ebx = in_ebx;

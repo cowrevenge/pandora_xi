@@ -6,6 +6,7 @@
 
 void MenuPanelsSubC_OnDrawPrimitive_step_GetXY(uint32_t pnx_entry, unsigned char *self, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -37,7 +38,7 @@ E_1022de87:
     t3 = xi_ld32(pnx_sp0 + (-4)) + 0x3cu;
     xi_st32(pnx_sp0 + (-32), (uint32_t)(t3));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    (mojishadow(t3, t2, t1, 0u, 0x80808080u, (pnx_esp - 0x18u), &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    (mojishadow(t3, t2, t1, 0u, 0x80808080u, (pnx_esp - 0x18u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
 E_1022deae:
     *out_esi = xi_ld32(pnx_sp0 + (-12));
     return;

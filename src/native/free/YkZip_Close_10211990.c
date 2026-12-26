@@ -67,7 +67,7 @@ unsigned af;
     xi_st32(pnx_sp0 + (-56), (uint32_t)(arg1));
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x40u);
-    t3 = (YkWndMapMain_fn_101c8c50(arg1, arg2, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t3 = (YkWndMapMain_fn_101c8c50(arg1, arg2, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
     t4 = (*out_edx);
     xi_st32(pnx_sp0 + (-16), (uint32_t)(t3));
     xi_st32(pnx_sp0 + (-52), (uint32_t)(arg2));

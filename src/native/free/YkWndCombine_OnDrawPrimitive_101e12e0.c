@@ -181,7 +181,7 @@ E_101e1346:
         *out_eax = t13;
         *out_edx = t12;
         t15 = (XI_GLOBAL(uint32_t, 0x10621808u));
-        t16 = (CTkItemData_IsLoaded(t15, t14, t13, t12, 0x3f000000u, 0u, 0x80808080u, eax, ebp, ebx, edi, 0u, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t16 = (CTkItemData_IsLoaded(t15, t14, t13, t12, 0x3f000000u, 0u, 0x80808080u, ebp, ebx, edi, 0u, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t17 = (*out_ecx);
         t18 = (*out_edx);
         if (xi_ld32(self + (112)) != 2u)
@@ -362,7 +362,7 @@ E_101e14ae:
             *out_eax = eax;
             *out_edx = edx;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-            t42 = (CTkItemData_IsLoaded((XI_GLOBAL(uint32_t, 0x10621808u)), loc_38, loc_34, loc_30, 0x3f800000u, loc_28, 0x80808080u, eax, ebp, ebx, edi, 0u, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t42 = (CTkItemData_IsLoaded((XI_GLOBAL(uint32_t, 0x10621808u)), loc_38, loc_34, loc_30, 0x3f800000u, loc_28, 0x80808080u, ebp, ebx, edi, 0u, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t43 = (*out_edx);
             if (xi_ld32(self + (112)) != 2u)
             {

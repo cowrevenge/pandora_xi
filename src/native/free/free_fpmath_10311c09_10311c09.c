@@ -23,7 +23,7 @@ uint32_t t1;
     t1 = (free_cfltcvt_init_10311c21(), 0u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
-    t4 = (free_ms_p5_mp_test_fdiv_10317fb9(0u, XI_CAST(unsigned char *, t2), t3, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t4 = (free_ms_p5_mp_test_fdiv_10317fb9(0u, XI_CAST(unsigned char *, t2), t3, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
     t5 = (*out_ecx);
     t6 = (*out_edx);
     XI_GLOBAL(uint32_t, 0x109b26a4u) = (uint32_t)(t4);

@@ -109,7 +109,7 @@ E_102b2b71:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
 
-    *out_eax = (Sqgx_ResetPendingList(), 0u);
+    *out_eax = (Sqgx_ResetPendingList((uint32_t *)(uintptr_t)(out_eax)), 0u);
     t9 = (*out_ecx);
     t10 = (*out_edx);
     ecx = t9;
@@ -133,7 +133,7 @@ E_102b2b8d:
         t12 = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
         pnx_esp = pnx_sp0_src - 0x10u;
 
-        *out_eax = (sqsdAmbientMapAllocate(t12, XI_CAST(uint32_t *, ebp), t11, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        *out_eax = (sqsdAmbientMapAllocate(t12, XI_CAST(uint32_t *, ebp), t11, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t13 = (*out_ecx);
         t14 = (*out_edx);
         ecx = t13;

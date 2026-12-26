@@ -20,7 +20,7 @@ uint32_t edx;
     {
         edx = t2;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        (FsPreParser_get_currentIndex(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x10662da4u))), &pnx_callee_eax), 0u);
+        (FsPreParser_get_currentIndex(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x10662da4u))), &pnx_callee_eax), pnx_callee_eax);
     }
     return;
 }

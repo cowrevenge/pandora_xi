@@ -2,8 +2,13 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqVtx_Init_102a9570.h"
 
-void SqVtx_Init(uint32_t param_1)
+void SqVtx_Init(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx)
 {
+*out_edx = param_1;
+*out_ebx = 0u;
+*out_eax = 0u;
+*out_edx = (uint32_t)(param_1);
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */

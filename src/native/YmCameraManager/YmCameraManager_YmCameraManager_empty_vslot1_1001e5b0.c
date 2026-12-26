@@ -6,7 +6,7 @@
 
 void YmCameraManager_YmCameraManager_empty_vslot1(uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -30,7 +30,7 @@ uint32_t eax;
 L_1001e5c0: ;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (camera_manager_get_current_camera(&pnx_callee_eax), 0u);
+    t1 = (camera_manager_get_current_camera(out_eax), (*out_eax));
     t2 = (*out_edx);
     if ((XI_GLOBAL(uint32_t, 0x10456d6cu)) != t1)
     {
@@ -46,7 +46,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         *out_eax = eax;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t3 = (camera_manager_set_current_camera(0u), 0u);
+        t3 = (camera_manager_set_current_camera(0u, out_eax, &pnx_callee_ecx), (*out_eax));
         t4 = (*out_edx);
         eax = t3;
         ecx = (XI_GLOBAL(uint32_t, 0x10456d6cu));

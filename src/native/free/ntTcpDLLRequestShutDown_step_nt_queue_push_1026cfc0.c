@@ -32,7 +32,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x14u);
         xi_st32(pnx_sp0 + (-12), (uint32_t)(5u));
 
         pnx_esp = pnx_sp0_src - 0x14u;
-        (nt_queue_push(XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(uintptr_t)(self + 0x2cu), (uint32_t)(uintptr_t)(buf), 0u, 0u, (pnx_esp - 0xcu), &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx, &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), 0u);
+        (nt_queue_push(XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(uintptr_t)(self + 0x2cu), (uint32_t)(uintptr_t)(buf), 0u, 0u, (pnx_esp - 0xcu), &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx, &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), pnx_callee_eax);
     }
 
     pnx_esp = pnx_sp0_src - 0x14u;

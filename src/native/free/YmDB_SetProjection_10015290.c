@@ -12,7 +12,7 @@ void YmDB_SetProjection(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, 
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (camera_manager_set_fov(XI_CAST(uint32_t *, (*out_ecx)), (*out_eax)), 0u);
+    (camera_manager_set_fov(XI_CAST(uint32_t *, (*out_ecx)), (*out_eax), out_eax), (*out_eax));
       return;
 /* COW_LIFTED END */
 }

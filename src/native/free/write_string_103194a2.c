@@ -6,9 +6,7 @@
 void write_string(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t in_ebx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
 *out_eax = in_ebx;
 
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -20,7 +18,7 @@ void write_string(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t
           param_2 = param_2 + -1;
           cVar1 = xi_ld8(XI_PTR(unsigned char *, param_1) + (0));
           param_1 = param_1 + 1;
-          (write_char((int)cVar1, param_3, param_4, in_ebx, (*out_edx), (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+          (write_char((int)cVar1, param_3, param_4, in_ebx, (*out_edx), (pnx_esp - 0x10u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
           if (xi_ld32(XI_PTR(unsigned char *, param_4) + (0)) == -1) {
             return;
           }

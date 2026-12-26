@@ -6,7 +6,6 @@
 
 void YkSoldierSubA_deleting_dtor_step_album_index_filename(uint32_t *param_1, uint32_t edi, uint32_t esi, uint32_t in_edi, uint32_t pnx_sp0_src, uint32_t arg_0x0, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 *out_esi = (*out_ecx);
@@ -19,7 +18,7 @@ void YkSoldierSubA_deleting_dtor_step_album_index_filename(uint32_t *param_1, ui
       *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0x10338608u);
 ;
       if (iVar1 != 0) {
-        *out_eax = (album_index_filename(in_edi, (*out_eax), 0u, 0u, (pnx_esp - 0x4u), &pnx_callee_edx), 0u);
+        *out_eax = (album_index_filename(in_edi, (*out_eax), 0u, 0u, (pnx_esp - 0x4u), out_edx), 0u);
         *out_eax = pnx_gcall_at(pnx_esp, 0x1002c8b0u, 0x7u, (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 1u, (uint32_t)(uintptr_t)(in_edi));
         *(uint32_t *)((char *)(param_1) + 32u) = (uint32_t)(0);
 ;

@@ -79,7 +79,7 @@ unsigned af;
 E_1007b9d0:
     *out_ecx = (uint32_t)(uintptr_t)(self);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t1 = pnx_gcall(0x101cc0d0u, 0x5u, (uint32_t)(uintptr_t)(in_eax), 0u, (uint32_t)(uintptr_t)(in_edx), 2u, 0x7fu, 0u);
+    t1 = YkMyroom_fn_101cc0d0(XI_CAST(struct YkMyroom *, (*out_ecx)), 0x7fu, 0u, in_eax, in_ebx, in_edx, (pnx_esp - 0xcu), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if ((uint8_t)t1 != 0u)

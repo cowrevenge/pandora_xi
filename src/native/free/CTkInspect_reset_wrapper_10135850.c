@@ -5,9 +5,7 @@
 
 void CTkInspect_reset_wrapper(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
 *out_esi = (*out_ecx);
 
@@ -15,7 +13,7 @@ void CTkInspect_reset_wrapper(uint32_t param_1, uint32_t *out_eax, uint32_t *out
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (CTkInspect_CTkInspect_reset(param_1, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (CTkInspect_CTkInspect_reset(param_1, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x10333898u));
       xi_st32(XI_PTR(unsigned char *, param_1) + (116), (uint32_t)(0));
       xi_st32(XI_PTR(unsigned char *, param_1) + (184), (uint32_t)(0));

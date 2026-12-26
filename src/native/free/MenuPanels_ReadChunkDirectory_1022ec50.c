@@ -3,12 +3,13 @@
 #include "MenuPanels_ReadChunkDirectory_1022ec50.h"
 #include "MenuPanels_ReadChunk_1022f240.h"
 
-void MenuPanels_ReadChunkDirectory(uint32_t in_eax, uint32_t in_ebp, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+void MenuPanels_ReadChunkDirectory(uint32_t in_eax, uint32_t in_ebp, uint32_t pnx_sp0_src, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
+*out_ebp = 32u;
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
@@ -24,7 +25,7 @@ void MenuPanels_ReadChunkDirectory(uint32_t in_eax, uint32_t in_ebp, uint32_t pn
     _Bool bVar10;
       
       iVar6 = 0x20;
-      cVar2 = MenuPanels_ReadChunk(in_ebp, (*out_edx), 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+      cVar2 = MenuPanels_ReadChunk(in_ebp, (*out_edx), 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, out_edx);
       if (cVar2 != '\0') {
         piVar5 = 0x10668a58u;
         puVar8 = 0x10668a48u;
@@ -44,7 +45,7 @@ void MenuPanels_ReadChunkDirectory(uint32_t in_eax, uint32_t in_ebp, uint32_t pn
           iVar3 = iVar6 + 0x10;
           iVar6 = iVar6 + (uVar4 & 0x7ffff) * 0x10;
           xi_st32(XI_PTR(unsigned char *, piVar5) + (0), (uint32_t)(iVar3));
-          cVar2 = MenuPanels_ReadChunk(iVar6, (*out_edx), 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+          cVar2 = MenuPanels_ReadChunk(iVar6, (*out_edx), 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, out_edx);
           if (cVar2 == '\0') break;
           iVar3 = 4;
           bVar10 = 1;

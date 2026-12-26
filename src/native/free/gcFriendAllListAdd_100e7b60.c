@@ -50,7 +50,7 @@ E_100e7bbf:
 L_100e7bc3: ;
 E_100e7bc3:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    (XiErrDispose(esi, eax, 0u, 0u, 0u, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (XiErrDispose(esi, 0u, 0u, 0u, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
 L_100e7bcc: ;
 E_100e7bcc:
     *out_esi = in_esi;

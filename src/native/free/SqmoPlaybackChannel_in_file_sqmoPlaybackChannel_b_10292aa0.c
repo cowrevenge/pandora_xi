@@ -7,7 +7,6 @@
 
 uint32_t SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_b(unsigned char *self, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t arg_0x4, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -149,12 +148,12 @@ L_10292b62: ;
     *out_ecx = ecx;
     *out_edx = in_edx;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t18 = sq_debug_printf(0x103b379cu, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t18 = sq_debug_printf(0x103b379cu, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t19 = (*out_ecx);
     t20 = (*out_edx);
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0x103bb404u));
     pnx_esp = pnx_sp0_src - 0x10u;
-    sq_debug_printf(0x103bb404u, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    sq_debug_printf(0x103bb404u, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     return 0u;
     return eax;
 }

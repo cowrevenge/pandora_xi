@@ -8,7 +8,6 @@ void XiDancerActor_CXiDancerActor_SetPosition(uint32_t param_1, uint32_t param_2
 {
     uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
 *out_esi = (*out_ecx);
 
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -20,9 +19,9 @@ void XiDancerActor_CXiDancerActor_SetPosition(uint32_t param_1, uint32_t param_2
         xi_st32(XI_PTR(unsigned char *, iVar1) + (36), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_2) + (0))));
         xi_st32(XI_PTR(unsigned char *, iVar1) + (40), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_2) + (4))));
         xi_st32(XI_PTR(unsigned char *, iVar1) + (44), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_2) + (8))));
-        *out_eax = (XiAtelBuff_CopyAllSPos(XI_CAST(uint32_t *, (*out_ecx)), (*out_eax), 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x4u), &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        *out_eax = (XiAtelBuff_CopyAllSPos(XI_CAST(uint32_t *, (*out_ecx)), (*out_eax), 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x4u), &pnx_callee_ecx, out_edx), 0u);
       }
-      *out_eax = fn_10026e90(param_1 + 0x5fc, param_2, &pnx_callee_edx);
+      *out_eax = fn_10026e90(param_1 + 0x5fc, param_2, out_edx);
       xi_st32(XI_PTR(unsigned char *, param_1) + (1544), (uint32_t)(0x3f800000));
       return;
 /* COW_LIFTED END */

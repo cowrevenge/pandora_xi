@@ -324,7 +324,7 @@ E_1015bf3c:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t35 = (XiString_compute_indirect(XI_CAST(uint32_t *, eax)), 0u);
+    t35 = (XiString_compute_indirect(XI_CAST(uint32_t *, eax), eax, (uint32_t *)(uintptr_t)(out_eax)), 0u);
     t36 = (*out_ecx);
     t37 = (*out_edx);
     if (t35 == 0u) goto L_1015c038;
@@ -413,7 +413,7 @@ E_1015bfac:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t22 = (TargetMenuSubF_compute_indirect(XI_CAST(uint32_t *, eax)), 0u);
+    t22 = (TargetMenuSubF_compute_indirect(XI_CAST(uint32_t *, eax), eax, (uint32_t *)(uintptr_t)(out_eax)), 0u);
     t23 = (*out_ecx);
     t24 = (*out_edx);
     if (t22 == 0u) goto L_1015c038;

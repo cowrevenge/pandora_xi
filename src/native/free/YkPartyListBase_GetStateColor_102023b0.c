@@ -14,7 +14,7 @@ void YkPartyListBase_GetStateColor(uint32_t arg1, uint32_t pnx_sp0_src)
 uint32_t eax;
     uint32_t ecx;
     uint32_t t1;
-    t1 = (get_font_by_index(0xdu, &pnx_callee_eax), 0u);
+    t1 = (get_font_by_index(0xdu, &pnx_callee_eax), pnx_callee_eax);
     if (xi_ld8(XI_PTR(unsigned char *, arg1) + (48)) >= 0x19u)
     {
         eax = t1;

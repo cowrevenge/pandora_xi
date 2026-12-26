@@ -8,12 +8,11 @@ void DrawAbilityList_do_config_flag_get(uint32_t param_1, uint32_t param_2, uint
 {
     uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     char cVar1;
-    cVar1 = (KaMenuBuff_fn_10193890(2, (*out_eax), (pnx_esp - 0x8u), &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    cVar1 = (KaMenuBuff_fn_10193890(2, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
       if ((cVar1 == '\0') && (param_2 != 0xffff)) {
         if (999 < param_2) {
           *out_eax = Menu_GetTableEntry(6, param_2 + -1000);

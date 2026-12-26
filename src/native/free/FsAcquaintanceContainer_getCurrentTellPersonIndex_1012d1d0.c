@@ -15,7 +15,7 @@ uint32_t eax;
     uint32_t t2;
     uint32_t t3;
     *out_edx = in_edx;
-    t1 = (FsAcquaintanceContainer_fn_1018d9f0((XI_GLOBAL(uint32_t, 0x1066268cu)), &pnx_callee_eax), 0u);
+    t1 = (FsAcquaintanceContainer_fn_1018d9f0((XI_GLOBAL(uint32_t, 0x1066268cu)), &pnx_callee_eax), pnx_callee_eax);
     t2 = (*out_edx);
     if (t1 == 0u)
     {
@@ -25,7 +25,7 @@ uint32_t eax;
     return 0xfffffffeu;
 L_1012d1e5: ;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t3 = (CTkInputCtrl_fn_101598b0(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x1057876cu))), &pnx_callee_eax), 0u);
+    t3 = (CTkInputCtrl_fn_101598b0(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x1057876cu))), &pnx_callee_eax), pnx_callee_eax);
     if (t3 == 0u) goto L_1012d1f8;
     eax = t3;
     return 0xffffffffu;

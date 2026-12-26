@@ -72,7 +72,7 @@ L_100df548: ;
         xi_st32(pnx_sp0 + (-32), (uint32_t)(edx));
         xi_st32(pnx_sp0 + (-36), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x28u);
-        t6 = (bitstream_get_bit((uint32_t)(pnx_sp0_src + (uint32_t)(-8)), edx, &pnx_callee_eax), 0u);
+        t6 = (bitstream_get_bit((uint32_t)(pnx_sp0_src + (uint32_t)(-8)), edx, &pnx_callee_eax), pnx_callee_eax);
         if ((uint8_t)t6 != 0u) goto L_100df569;
         if (xi_ld32(XI_PTR(unsigned char *, esi) + (0)) != 0u)
         {

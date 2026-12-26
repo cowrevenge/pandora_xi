@@ -3,22 +3,22 @@
 #include "free_set_errno_1031fea9_1031fea9.h"
 #include "free_errno_10319c89_10319c89.h"
 
-void free_set_errno_1031fea9(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+void free_set_errno_1031fea9(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
+*out_eax = param_1;
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t puVar1;
     if (param_1 == 1) {
-        puVar1 = (uint32_t)(free_errno_10319c89((pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        puVar1 = (uint32_t)(free_errno_10319c89((pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
         xi_st32(XI_PTR(unsigned char *, puVar1) + (0), (uint32_t)(0x21));
       }
       else if ((1 < param_1) && (param_1 < 4)) {
-        puVar1 = (uint32_t)(free_errno_10319c89((pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        puVar1 = (uint32_t)(free_errno_10319c89((pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
         xi_st32(XI_PTR(unsigned char *, puVar1) + (0), (uint32_t)(0x22));
         return;
       }

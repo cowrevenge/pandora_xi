@@ -26,12 +26,12 @@ uint32_t edx;
 E_101d5dd0:
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    (YkMyroom_fn_101779c0(&pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (YkMyroom_fn_101779c0(&pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
     t1 = (*out_edx);
     edx = t1;
 E_101d5dd8:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    (YkMyroom_LinkFurnitures_step_CanHang(0u, XI_CAST(unsigned char *, xi_ld32(self + (20))), arg1, in_ebp, in_ebx, in_edi, edx, in_esi, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x8u), arg1, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    (YkMyroom_LinkFurnitures_step_CanHang(0u, XI_CAST(unsigned char *, xi_ld32(self + (20))), arg1, in_ebp, in_ebx, in_edi, edx, in_esi, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x8u), arg1, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
 E_101d5de5:
     *out_esi = in_esi;
     return;

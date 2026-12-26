@@ -6,7 +6,6 @@
 
 void Help_wraps_help_message_table_get_a(unsigned char *self, uint32_t arg1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t t1;
@@ -21,7 +20,7 @@ uint32_t t1;
     t2 = (XI_GLOBAL(uint32_t, 0x103860e0u));
     t3 = (XI_GLOBAL(uint32_t, 0x103860e4u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t4 = (help_message_table_get(t2, &pnx_callee_eax), 0u);
+    t4 = (help_message_table_get(t2, out_eax), (*out_eax));
     t5 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0x8u;
     (KaHelpMes_fn_10220de0((struct KaHelpMes *)(uintptr_t)(uintptr_t)(self + 0x30u), t4, t3), 0u);

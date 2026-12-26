@@ -25,12 +25,12 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
 
     /* lea ecx, [esi + 0x5c] / call 0x101c5910 */
     pnx_esp = pnx_sp0_src - 0x4u;
-    (file_request_list_cancel_and_free((unsigned char *)(uintptr_t)(uintptr_t)(self + 0x5cu), 0u, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_edx), 0u);
+    (file_request_list_cancel_and_free((unsigned char *)(uintptr_t)(uintptr_t)(self + 0x5cu), 0u, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_edx), pnx_callee_eax);
 
     /* mov ecx, esi / pop esi */
     *out_esi = saved_esi;
     pnx_esp = pnx_sp0_src - 0x4u;
 
     /* jmp 0x10257b40: tail call with ecx = self, no stack arguments, target pops zero bytes */
-    (file_buffer_release_data((uint32_t)(uintptr_t)(self), (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (file_buffer_release_data((uint32_t)(uintptr_t)(self), (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), pnx_callee_eax);
 }

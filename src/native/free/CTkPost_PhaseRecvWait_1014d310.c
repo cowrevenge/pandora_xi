@@ -7,7 +7,6 @@
 void CTkPost_PhaseRecvWait(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -55,7 +54,7 @@ L_1014d380: ;
     xi_st32(self + (28), (uint32_t)(0xffffffffu));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t4 = (uint32_t)(uintptr_t)((CTkPost_syncFocusPostwork((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (pnx_esp - 0x4u), &pnx_callee_ecx, &pnx_callee_edx), 0u));
+    t4 = (uint32_t)(uintptr_t)((CTkPost_syncFocusPostwork((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (pnx_esp - 0x4u), &pnx_callee_ecx, out_edx), 0u));
     t5 = xi_ld32(self + (8));
     xi_st8(XI_PTR(unsigned char *, t5) + (93), (uint8_t)(0u));
     xi_st32(self + (20), (uint32_t)(1u));

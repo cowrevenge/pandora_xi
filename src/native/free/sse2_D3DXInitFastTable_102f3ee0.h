@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void sse2_D3DXInitFastTable(uint32_t *param_1);
+void sse2_D3DXInitFastTable(uint32_t param_1, uint32_t *out_eax);

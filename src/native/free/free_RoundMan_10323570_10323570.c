@@ -39,7 +39,7 @@ const int32_t a2 = (int32_t)param_2;
 
         if (first == 0u)
         {
-            local_8 = (free_IncMan_1032351a(param_1, edi, edi, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+            local_8 = (free_IncMan_1032351a(param_1, edi, edi, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
         }
     }
 

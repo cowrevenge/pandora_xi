@@ -49,7 +49,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         *out_esi = (uint32_t)(uintptr_t)(self);
         *out_edi = edi;
         pnx_esp = pnx_sp0_src - 0x8u;
-        t4 = (gcPMsgDbg_forward_indirect_call_helper_helper((pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t4 = (gcPMsgDbg_forward_indirect_call_helper_helper((pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
         t5 = (*out_ecx);
         t6 = (*out_edx);
         operator_delete(edi, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx));

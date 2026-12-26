@@ -5,11 +5,10 @@
 
 uint32_t Acter_GetMaskedFlagByte_wrapper(uint32_t eax, uint32_t *out_eax)
 {
-    uint32_t pnx_callee_eax = 0u;
-*out_eax = (Acter_GetMaskedFlagByte(&pnx_callee_eax), 0u);
+    Acter_GetMaskedFlagByte(out_eax);
 
     const uint32_t ecx = (XI_GLOBAL(uint32_t, 0x1048080Cu));
-    const uint8_t al = (uint8_t)eax;
+    const uint8_t al = (uint8_t)(*out_eax);
 
     /* neg al sets CF iff al != 0; sbb eax,eax then yields 0 or 0xFFFFFFFF. */
     const uint32_t mask = (al != 0u) ? 0xFFFFFFFFu : 0u;

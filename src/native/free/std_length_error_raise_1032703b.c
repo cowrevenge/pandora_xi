@@ -33,7 +33,7 @@ E_1032703b:
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
 
-    *out_eax = (uint32_t)(uintptr_t)((pnx_gcall(0x10327074u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-32))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self))), 0u));
+    *out_eax = (uint32_t)(uintptr_t)((std_length_error_copy_ctor((uint32_t)(pnx_sp0_src + (uint32_t)(-32)), (uint32_t)(uintptr_t)(self), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u));
     t1 = (*out_ecx);
     t2 = (*out_edx);
     ecx = t1;

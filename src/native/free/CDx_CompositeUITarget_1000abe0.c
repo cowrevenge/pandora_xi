@@ -6,7 +6,6 @@
 
 void CDx_CompositeUITarget(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t t1;
@@ -73,7 +72,7 @@ uint32_t t1;
     uint32_t t9;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (CDx_SetDefaultRenderState((unsigned char *)(uintptr_t)(uintptr_t)(self), in_eax, (*out_edx), (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (CDx_SetDefaultRenderState((unsigned char *)(uintptr_t)(uintptr_t)(self), in_eax, (*out_edx), (pnx_esp - 0x4u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t1 = (*out_edx);
     t2 = xi_ld32(self + (12));
     t3 = xi_ld32(XI_PTR(unsigned char *, t2) + (0));
@@ -150,7 +149,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t50 = xi_ld32(self + (12));
     pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t50) + (0))) + (200))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t50) + (0))), (uint32_t)(uintptr_t)(t50), 0x18u, 0u);
     *out_edx = arg2;
-    (KO_MapLocation_fn_1000a3b0((struct KO_MapLocation *)(uintptr_t)(uintptr_t)(self), arg1, arg2, (*out_edx), 0u, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (KO_MapLocation_fn_1000a3b0((struct KO_MapLocation *)(uintptr_t)(uintptr_t)(self), arg1, arg2, (*out_edx), 0u, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t51 = (*out_edx);
     t52 = xi_ld32(self + (12));
     t53 = xi_ld32(XI_PTR(unsigned char *, t52) + (0));

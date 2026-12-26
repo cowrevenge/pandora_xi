@@ -25,7 +25,7 @@ unsigned cf;
 ;
     t3 = xi_ld32(XI_PTR(unsigned char *, arg1) + (4));
     *out_edx = t1;
-    t4 = (YkPartyListBase_fn_10203540(t3, &pnx_callee_eax), 0u);
+    t4 = (YkPartyListBase_fn_10203540(t3, &pnx_callee_eax), pnx_callee_eax);
     t5 = (*out_edx);
     q6 = (int64_t)cow_muls(0x2aaaaaabu, t4);
     eax = cow_qhi(q6) + (cow_qhi(q6) >> 0x1fu);

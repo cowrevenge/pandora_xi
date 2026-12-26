@@ -50,7 +50,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
                 eax = t6;
                 *out_edx = edx;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-                (KaHelpMes_SetLoadMes(XI_CAST(unsigned char *, eax + 0x20u), 2u, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                (KaHelpMes_SetLoadMes(XI_CAST(unsigned char *, eax + 0x20u), 2u, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
                 t7 = (*out_ecx);
                 t8 = (*out_edx);
                 ecx = t7;

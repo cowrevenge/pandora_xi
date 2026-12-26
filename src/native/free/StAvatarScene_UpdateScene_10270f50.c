@@ -10,7 +10,6 @@
 
 void StAvatarScene_UpdateScene(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -82,7 +81,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         eax = (XI_GLOBAL(uint32_t, 0x1099b0d8u));
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x8u;
-        t7 = (SceneCamera_UpdateCameraBlend(esi, (pnx_esp - 0x8u), esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t7 = (SceneCamera_UpdateCameraBlend(esi, (pnx_esp - 0x8u), esi, &pnx_callee_st, &pnx_callee_top, 0u, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t8 = (*out_edx);
         eax = t7;
         edx = t8;
@@ -92,7 +91,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
 ;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x4u;
-    (StAvatar_UpdateModels(XI_CAST(unsigned char *, (*out_ecx)), esi, 0u, ebx, edi, edx, esi, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    (StAvatar_UpdateModels(XI_CAST(unsigned char *, (*out_ecx)), esi, 0u, ebx, edi, edx, esi, 0u, 0u, (pnx_esp - 0x8u), out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t10 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (4), (uint32_t)((XI_GLOBAL(uint32_t, 0x1099b0f4u))));
     edx = t10;

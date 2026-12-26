@@ -59,7 +59,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x11cu);
         xi_st32(pnx_sp0 + (-268), (uint32_t)(t8));
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0x10cu;
-        t9 = (FsLogPage_InitPage(XI_CAST(uint32_t *, eax), t8), 0u);
+        t9 = (FsLogPage_InitPage(XI_CAST(uint32_t *, eax), t8, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
         eax = t9;
     }
     xi_st32(pnx_sp0 + (-268), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-256))));

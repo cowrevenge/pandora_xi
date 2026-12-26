@@ -22,7 +22,7 @@ E_1014a860:
     t1 = (uint32_t)(int16_t)arg3 + 2u;
     *out_eax = (uint32_t)(int16_t)arg2;
     *out_edx = t1;
-    t2 = (mojishadow((uint32_t)(int16_t)arg2, t1, arg4, 0u, arg5, (pnx_esp - 0x18u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t2 = (mojishadow((uint32_t)(int16_t)arg2, t1, arg4, 0u, arg5, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t3 = (*out_edx);
     eax = t2;
     edx = t3;

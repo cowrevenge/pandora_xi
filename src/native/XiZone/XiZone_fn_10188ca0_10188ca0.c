@@ -82,7 +82,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x50u);
         loc_44 = (uint32_t)(uintptr_t)(self) + 0x19cu;
 L_10188d82: ;
         pnx_esp = pnx_sp0_src - 0x3cu;
-        (vec3_scale_to(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-32))), XI_CAST(uint32_t *, loc_44), cow_f2bits(loc_40_f)), 0u);
+        (vec3_scale_to((uint32_t)(pnx_sp0_src + (uint32_t)(-32)), loc_44, cow_f2bits(loc_40_f), out_eax, (uint32_t *)(uintptr_t)(out_ecx)), (*out_eax));
 L_10188d8a: ;
         t12 = xi_ld32(pnx_sp0 + (-32));
         t13 = xi_ld32(pnx_sp0 + (-28));

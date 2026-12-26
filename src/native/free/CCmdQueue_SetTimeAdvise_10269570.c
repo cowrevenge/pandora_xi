@@ -49,7 +49,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             t3 = xi_ld32(self + (32));
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0xcu;
-            t4 = (CBaseList_GetI(t3, &pnx_callee_eax), 0u);
+            t4 = (CBaseList_GetI(t3, &pnx_callee_eax), pnx_callee_eax);
             t5 = (*out_edx);
             edx = t5;
             ebx = xi_ld32(XI_PTR(unsigned char *, t4) + (28));
@@ -61,7 +61,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             {
                 t6 = xi_ld32(self + (56));
                 pnx_esp = pnx_sp0_src - 0xcu;
-                t7 = (CBaseList_GetI(t6, &pnx_callee_eax), 0u);
+                t7 = (CBaseList_GetI(t6, &pnx_callee_eax), pnx_callee_eax);
                 if ((edi | ebx) == 0u)
                 {
                     eax = xi_ld32(self + (108)) + xi_ld32(XI_PTR(unsigned char *, t7) + (28)) + (xi_ld32(self + (104)) + xi_ld32(XI_PTR(unsigned char *, t7) + (24)) < xi_ld32(XI_PTR(unsigned char *, t7) + (24)));

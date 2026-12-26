@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void zone_map_find_object_by_id(uint32_t param_1, uint32_t *out_eax);
+void zone_map_find_object_by_id(uint32_t param_1, uint32_t *out_eax, uint32_t *out_esi);

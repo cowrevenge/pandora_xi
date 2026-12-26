@@ -9,7 +9,6 @@
 
 void CTkMyRoom2_OnDrawCalc(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t in_fswx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -55,7 +54,7 @@ double d6;
         *out_ecx = (uint32_t)(uintptr_t)(self);
         *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t1 = pnx_gcall(0x101a8030u, 0x6u, 0u, (uint32_t)(uintptr_t)(XI_CAST(unsigned char *, (*out_ecx))), (uint32_t)(uintptr_t)(edx), 3u, 0u, 1u, 1u);
+        t1 = lockstyle_set(XI_CAST(unsigned char *, (*out_ecx)), 0u, 1u, 0u, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x10u), 1u, out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t2 = (*out_ecx);
         t3 = (*out_edx);
         if ((uint8_t)t1 == 0u)
@@ -76,7 +75,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x14u;
-    t4 = (gcZoneActIndex(&pnx_callee_eax), 0u);
+    t4 = (gcZoneActIndex(out_eax), (*out_eax));
     t5 = (*out_edx);
     if ((uint16_t)t4 == 0u)
     {

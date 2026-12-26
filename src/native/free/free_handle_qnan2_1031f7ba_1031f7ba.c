@@ -34,7 +34,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     return 0u;
 L_1031f7fb: ;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t5 = (free_errno_10319c89((pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t5 = (free_errno_10319c89((pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
     t6 = (*out_ecx);
     t7 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, t5) + (0), (uint32_t)(0x21u));

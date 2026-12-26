@@ -8,7 +8,6 @@
 
 void YkWndTrack_OnCreate(unsigned char *self, uint32_t in_df, uint32_t in_edx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -50,7 +49,7 @@ double d12;
     {
         *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t1 = XiActorHandle_GetActor(XI_CAST(unsigned char *, 0x1047d600u), edx, 0u, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+        t1 = XiActorHandle_GetActor(XI_CAST(unsigned char *, 0x1047d600u), edx, 0u, (pnx_esp - 0x4u), out_eax, (uint32_t *)(uintptr_t)(out_edx));
         t2 = (*out_ecx);
         t3 = (*out_edx);
         if (t1 == 0u)
@@ -66,7 +65,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             *out_ecx = ecx;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x8u;
-            t4 = gcTrackingListReqSet(0u, XI_CAST(unsigned char *, (*out_ecx)), in_df, eax, edi, edi, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx));
+            t4 = gcTrackingListReqSet(0u, XI_CAST(unsigned char *, (*out_ecx)), in_df, eax, edi, edi, (pnx_esp - 0x4u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx));
             t5 = (*out_ecx);
             t6 = (*out_edx);
             if ((uint8_t)t4 == 0u)
@@ -82,7 +81,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
                     eax = (XI_GLOBAL(uint32_t, 0x105781f8u));
                     *out_edx = edx;
                     pnx_esp = pnx_sp0_src - 0xcu;
-                    (KaHelpMes_SetLoadMes(XI_CAST(unsigned char *, eax + 0x20u), 0x80u, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                    (KaHelpMes_SetLoadMes(XI_CAST(unsigned char *, eax + 0x20u), 0x80u, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
                     t7 = (*out_edx);
                     edx = t7;
                 }

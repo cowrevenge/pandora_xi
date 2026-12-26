@@ -22,7 +22,7 @@ uint32_t eax;
     }
 E_10117210:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t1 = (Font_DrawStringDefault(arg3, 0u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t1 = (Font_DrawStringDefault(arg3, 0u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
     eax = t1;
 E_1011721e:
     *out_edi = arg3;

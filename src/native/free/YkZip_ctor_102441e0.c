@@ -84,7 +84,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x12cu);
             xi_st32(pnx_sp0 + (-284), (uint32_t)(t5));
             *out_edx = arg2;
             pnx_esp = pnx_sp0_src - 0x10cu;
-            *out_eax = (YkZip_ctor_inner_step(edi, t5, t4, arg2, t6, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            *out_eax = (YkZip_ctor_inner_step(edi, t5, t4, arg2, t6, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
             t7 = (*out_edx);
             edx = t7;
         }

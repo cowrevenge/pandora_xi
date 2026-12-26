@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void YmCombineWeather_YmCombineWeather_set_prev_sound(uint32_t *param_1, uint32_t param_2);
+void YmCombineWeather_YmCombineWeather_set_prev_sound(uint32_t *param_1, uint32_t param_2, uint32_t *out_eax);

@@ -11,7 +11,6 @@
 
 void CTkInspect_EndLine_step_GetItemDataMenber(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -48,11 +47,11 @@ uint32_t eax;
     {
         eax = (XI_GLOBAL(uint32_t, 0x105781bcu));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        (CTkInspect_do_Rebuild(0xffffu, 2u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (CTkInspect_do_Rebuild(0xffffu, 2u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t13 = arg_0x8;
         *out_edx = t13;
         t14 = (XI_GLOBAL(uint32_t, 0x105781bcu));
-        t15 = CTkInspect_do_ntTimeNowGet_wrapper_b(XI_CAST(unsigned char *, t14), t13, 1u, in_ebp, in_ebx, in_edi, edx, in_esi, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t15 = CTkInspect_do_ntTimeNowGet_wrapper_b(XI_CAST(unsigned char *, t14), t13, 1u, in_ebp, in_ebx, in_edi, edx, in_esi, (pnx_esp - 0xcu), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t16 = (*out_ecx);
         t17 = (*out_edx);
         if ((uint8_t)t15 != 0u)
@@ -93,12 +92,12 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         t5 = (*out_edx);
         *out_edx = t5;
         pnx_esp = pnx_sp0_src - 0x4u;
-        t6 = CTkItemData_GetItemDataMenber(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10621808u))), xi_ld16(XI_PTR(unsigned char *, t2) + (0)), eax, in_ebp, in_ebx, in_edi, edx, in_esi, in_ebp, in_edi, in_esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t6 = CTkItemData_GetItemDataMenber(0u, XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10621808u))), xi_ld16(XI_PTR(unsigned char *, t2) + (0)), eax, in_ebp, in_ebx, in_edi, edx, in_esi, in_ebp, in_edi, in_esi, (pnx_esp - 0x8u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t7 = (*out_edx);
         *out_edx = t7;
         t8 = (XI_GLOBAL(uint32_t, 0x105781bcu));
         pnx_esp = pnx_sp0_src - 0x8u;
-        t9 = (YkWndItemCtrlEquip_select_slot_for_item(XI_CAST(unsigned char *, t8), t2, t6, t4, 0u, 0u, (pnx_esp - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t9 = (YkWndItemCtrlEquip_select_slot_for_item(XI_CAST(unsigned char *, t8), t2, t6, t4, 0u, 0u, (pnx_esp - 0x10u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t10 = (*out_ecx);
         t11 = (*out_edx);
         *out_edx = t11;

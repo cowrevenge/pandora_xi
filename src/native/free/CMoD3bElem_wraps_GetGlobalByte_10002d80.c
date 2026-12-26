@@ -11,7 +11,7 @@ uint32_t edx;
     uint32_t t2;
 
     *out_edx = in_edx;
-    t1 = (Acter_GetGlobalByte(&pnx_callee_eax), 0u);
+    t1 = (Acter_GetGlobalByte(&pnx_callee_eax), pnx_callee_eax);
     t2 = (*out_edx);
     if ((uint8_t)t1 == 0u)
     {

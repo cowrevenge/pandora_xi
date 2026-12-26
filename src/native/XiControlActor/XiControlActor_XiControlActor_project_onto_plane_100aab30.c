@@ -6,6 +6,8 @@
 
 uint32_t XiControlActor_XiControlActor_project_onto_plane(uint32_t arg1, uint32_t arg2, uint32_t in_fswx, uint32_t pnx_sp0_src, float arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x20u;
 double d3;
@@ -19,7 +21,7 @@ double d3;
     xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-12))));
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-12));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x24u);
-    (vec3_sub(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-12))), XI_CAST(uint32_t *, arg1), XI_CAST(uint32_t *, arg2)), 0u);
+    (vec3_sub((uint32_t)(pnx_sp0_src + (uint32_t)(-12)), arg1, arg2, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
     t1 = (*out_edx);
     xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-12))));
     xi_st32(pnx_sp0 + (-32), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-12))));

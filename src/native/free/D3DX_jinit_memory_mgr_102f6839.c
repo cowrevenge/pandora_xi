@@ -27,7 +27,7 @@ uint32_t eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (D3DX_jpeg_mem_init(&pnx_callee_eax), 0u);
+    t1 = (D3DX_jpeg_mem_init(&pnx_callee_eax), pnx_callee_eax);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     *out_ecx = t2;

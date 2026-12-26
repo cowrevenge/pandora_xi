@@ -18,7 +18,7 @@ uint32_t eax;
        10028a85: call 0x10028730
        10028a8a: add esp, 4
        The callee is cdecl with a bare ret, so the caller pops the 4-byte argument. */
-    eax = (Mem_GetPtrMinus0x20(eax, &pnx_callee_eax), 0u);
+    eax = (Mem_GetPtrMinus0x20(eax, &pnx_callee_eax), pnx_callee_eax);
 
     /* After the call and add esp, 4, esp is back at the original (uint32_t)(pnx_sp0_src + (uint32_t)(0)).
        10028a8d: mov dword ptr [esp + 4], eax */

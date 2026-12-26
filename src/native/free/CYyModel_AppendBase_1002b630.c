@@ -10,7 +10,7 @@ void CYyModel_AppendBase(uint32_t param_1, uint32_t in_eax, uint32_t *out_ecx, u
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t puVar1;
-    puVar1 = (uint32_t)(KzElemRef_fn_1002b5e0((*out_ecx), &pnx_callee_eax), 0u);
+    puVar1 = (uint32_t)(KzElemRef_fn_1002b5e0((*out_ecx), &pnx_callee_eax), pnx_callee_eax);
       xi_st32(XI_PTR(unsigned char *, puVar1) + (0), (uint32_t)(param_1));
       return;
 /* COW_LIFTED END */

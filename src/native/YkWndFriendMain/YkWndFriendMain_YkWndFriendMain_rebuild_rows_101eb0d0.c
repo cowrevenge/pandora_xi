@@ -389,7 +389,7 @@ E_101eb1ec:
             *out_ecx = ecx;
             *out_edx = edx;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x24u);
-            t39 = (gcFriendAutoReplyCheck(XI_CAST(uint32_t *, ebp), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+            t39 = (gcFriendAutoReplyCheck(ebp, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
             t40 = (*out_ecx);
             t41 = (*out_edx);
             if ((uint8_t)t39 == 0u)

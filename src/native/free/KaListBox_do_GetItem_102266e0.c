@@ -12,7 +12,6 @@
 
 void KaListBox_do_GetItem(uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg3, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t arg_0x18, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -74,7 +73,7 @@ uint32_t eax;
                 ebx = arg5 * 8u + xi_ld32(XI_PTR(unsigned char *, arg1) + (32));
                 *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-                t1 = (menu_abisortw_fn_10226620(XI_CAST(uint32_t *, arg1), arg5, &pnx_callee_eax), 0u);
+                t1 = (menu_abisortw_fn_10226620(XI_CAST(uint32_t *, arg1), arg5, out_eax), (*out_eax));
                 t2 = (*out_ecx);
                 t3 = (*out_edx);
                 if ((int32_t)t1 < 0)
@@ -89,7 +88,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
                     ebp = t1;
                     *out_edx = edx;
                     pnx_esp = pnx_sp0_src - 0x10u;
-                    t4 = (menu_sortyn_fn_102225f0(2u, &pnx_callee_eax), 0u);
+                    t4 = (menu_sortyn_fn_102225f0(2u, out_eax), (*out_eax));
                     t5 = (*out_edx);
                     if (arg_0x18 == t4)
                     {
@@ -103,7 +102,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
                         *out_ecx = ecx;
                         *out_edx = edx;
                         pnx_esp = pnx_sp0_src - 0x10u;
-                        t6 = (KaListBox_do_player_is_on_chocobo(ebp, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                        t6 = (KaListBox_do_player_is_on_chocobo(ebp, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
                         t7 = (*out_ecx);
                         t8 = (*out_edx);
                         if (t6 == 0u)
@@ -118,7 +117,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
                             *out_ecx = ecx;
                             *out_edx = edx;
                             pnx_esp = pnx_sp0_src - 0x10u;
-                            t9 = (menu_sortyn_fn_102225f0(1u, &pnx_callee_eax), 0u);
+                            t9 = (menu_sortyn_fn_102225f0(1u, out_eax), (*out_eax));
                             t10 = (*out_ecx);
                             t11 = (*out_edx);
                             arg_0x18 = (uint32_t)(t9);
@@ -134,7 +133,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
                             {
                                 *out_edx = edx;
                                 pnx_esp = pnx_sp0_src - 0x10u;
-                                t12 = (menu_sortyn_fn_102225f0(3u, &pnx_callee_eax), 0u);
+                                t12 = (menu_sortyn_fn_102225f0(3u, out_eax), (*out_eax));
                                 t13 = (*out_edx);
                                 arg_0x18 = (uint32_t)(t12);
                                 edx = t13;
@@ -158,7 +157,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
                         *out_ebx = ebx;
                         *out_edx = arg3 + 0x12u;
                         pnx_esp = pnx_sp0_src - 0x10u;
-                        (mojishadow(arg3 + 0x12u, arg4, eax, 0u, t17, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                        (mojishadow(arg3 + 0x12u, arg4, eax, 0u, t17, (pnx_esp - 0x18u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
                         t18 = (*out_edx);
                         edx = t18;
                     }
@@ -166,7 +165,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
                     *out_eax = xi_ld32(XI_PTR(unsigned char *, ebx) + (0));
                     t19 = xi_ld32(XI_PTR(unsigned char *, ebx) + (0));
                     pnx_esp = pnx_sp0_src - 0x10u;
-                    t20 = (MenuPanels_singleton_wrapper(t19, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx)), 0u);
+                    t20 = (MenuPanels_singleton_wrapper(t19, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_ecx)), (*out_eax));
                     t21 = (*out_ecx);
                     t22 = (*out_edx);
                     if (t20 == 0u)
@@ -182,7 +181,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
                         *out_eax = eax;
                         *out_edx = edx;
                         pnx_esp = pnx_sp0_src - 0x10u;
-                        t23 = (Menu_GetTableEntry_wrapper(eax, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                        t23 = (Menu_GetTableEntry_wrapper(eax, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
                         t24 = (*out_edx);
                         if (t23 == 0u)
                         {
@@ -196,7 +195,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
                             *out_eax = eax;
                             *out_edx = edx;
                             pnx_esp = pnx_sp0_src - 0x10u;
-                            t25 = (YmMenuShape_Draw(0u, XI_CAST(unsigned char *, eax), arg3, arg4, 0x80808080u, 0u, 0u, ebx, in_edi, edx, in_esi, in_fswx, ebp, ebx, in_edi, in_esi, (pnx_esp - 0x18u), 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+                            t25 = (YmMenuShape_Draw(0u, XI_CAST(unsigned char *, eax), arg3, arg4, 0x80808080u, 0u, 0u, ebx, in_edi, edx, in_esi, in_fswx, ebp, ebx, in_edi, in_esi, (pnx_esp - 0x18u), 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
                             t26 = (*out_edx);
                             eax = t25;
                             edx = t26;

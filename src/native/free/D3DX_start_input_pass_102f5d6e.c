@@ -27,7 +27,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     *out_ebx = arg1;
-    (D3DX_latch_quant_tables(XI_CAST(unsigned char *, t2), 0u, 0u, t3, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (D3DX_latch_quant_tables(XI_CAST(unsigned char *, t2), 0u, 0u, t3, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
     t4 = (*out_ecx);
     t5 = (*out_edx);
     *out_edx = t5;

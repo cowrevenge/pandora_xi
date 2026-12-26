@@ -7,7 +7,6 @@
 
 void YkWndItemUse_UseCallBack(uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -51,7 +50,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             *out_ecx = ecx;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x8u;
-            t5 = (CTkItemInfo_show_for_item_shared_step(esi, &pnx_callee_eax), 0u);
+            t5 = (CTkItemInfo_show_for_item_shared_step(esi, out_eax), (*out_eax));
             t6 = (*out_ecx);
             t7 = (*out_edx);
             if (t5 == 0x12u)

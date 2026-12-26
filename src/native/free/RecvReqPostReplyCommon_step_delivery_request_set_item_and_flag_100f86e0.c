@@ -8,7 +8,6 @@
 
 uint32_t RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -39,7 +38,7 @@ uint32_t eax;
         t2 = (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, arg2) + (5));
         *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t3 = (RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_step(arg1, t2, t1, &pnx_callee_eax), 0u);
+        t3 = (RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_step(arg1, t2, t1, out_eax), (*out_eax));
         t4 = (*out_edx);
         if (t3 == 0u)
         {
@@ -60,7 +59,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             t8 = (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, arg2) + (5));
             *out_eax = t8;
             pnx_esp = pnx_sp0_src - 0x14u;
-            t9 = (RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_step_a(XI_CAST(uint32_t *, arg1), t8, t7), 0u);
+            t9 = (RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_step_a(XI_CAST(uint32_t *, arg1), t8, t7, out_eax), (*out_eax));
             eax = t9;
     loc_4 = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffffffu) | (uint8_t)t5 << 0x18u);
         }
@@ -69,7 +68,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t11 = xi_ld8(XI_PTR(unsigned char *, arg2) + (4));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x28u;
-    t12 = (delivery_request_set_item_and_flag(XI_CAST(uint32_t *, arg1), t11, t10), 0u);
+    t12 = (delivery_request_set_item_and_flag(arg1, t11, t10, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     return (t12 & 0xffffff00u) | loc_4 >> 0x18u;
     return eax;
 }

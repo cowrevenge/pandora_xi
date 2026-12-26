@@ -48,7 +48,7 @@ E_101c4761:
         t5 = (*out_edx);
         *out_edx = t5;
         pnx_esp = pnx_sp0_src - 0xcu;
-        t6 = (XiErrDispose(0x7d3u, eax, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t6 = (XiErrDispose(0x7d3u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t7 = (*out_edx);
         eax = 0xffffffffu;
         edx = t7;

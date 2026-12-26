@@ -6,7 +6,6 @@
 
 void menu_actionm1_fn_1012b2d0(struct menu_actionm1 *self, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
@@ -69,7 +68,7 @@ L_1012b315: ;
         *out_ecx = (uint32_t)(uintptr_t)(self);
         *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x18u);
-        t3 = menu_actionm1_fn_1012af30(0u, edi, (uint32_t)(pnx_sp0_src + (uint32_t)(8)), edi, edx, esi, esi, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t3 = menu_actionm1_fn_1012af30(0u, edi, (uint32_t)(pnx_sp0_src + (uint32_t)(8)), edi, edx, esi, esi, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t4 = (*out_ecx);
         t5 = (*out_edx);
         if ((uint8_t)t3 == 0u)

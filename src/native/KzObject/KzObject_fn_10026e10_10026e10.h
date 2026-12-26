@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void KzObject_fn_10026e10(uint32_t *param_1);
+void KzObject_fn_10026e10(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx);

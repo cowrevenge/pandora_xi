@@ -5,6 +5,7 @@
 
 void XiEvent_CodeGetLanguageId(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -32,22 +33,22 @@ L_100ba122: ;
     eax = eax - 1u;
     if (eax == 1u) goto L_100ba143;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (XiEvent_setwork((uint32_t)(uintptr_t)(self), 1u, eax, 0u, (pnx_esp - 0xcu), &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    (XiEvent_setwork((uint32_t)(uintptr_t)(self), 1u, 0u, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
     xi_st16(self + (598), (uint16_t)((uint16_t)(xi_ld16(self + (598)) + 3u)));
     return;
 L_100ba143: ;
     pnx_esp = pnx_sp0_src - 0x4u;
-    (XiEvent_setwork((uint32_t)(uintptr_t)(self), 1u, eax, 0u, (pnx_esp - 0xcu), &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    (XiEvent_setwork((uint32_t)(uintptr_t)(self), 1u, 0u, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
     xi_st16(self + (598), (uint16_t)((uint16_t)(xi_ld16(self + (598)) + 3u)));
     return;
 L_100ba15c: ;
     pnx_esp = pnx_sp0_src - 0x4u;
-    (XiEvent_setwork((uint32_t)(uintptr_t)(self), 1u, eax, 0u, (pnx_esp - 0xcu), &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    (XiEvent_setwork((uint32_t)(uintptr_t)(self), 1u, 0u, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
     xi_st16(self + (598), (uint16_t)((uint16_t)(xi_ld16(self + (598)) + 3u)));
     return;
 L_100ba175: ;
     pnx_esp = pnx_sp0_src - 0x4u;
-    (XiEvent_setwork((uint32_t)(uintptr_t)(self), 1u, eax, 0u, (pnx_esp - 0xcu), &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    (XiEvent_setwork((uint32_t)(uintptr_t)(self), 1u, 0u, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
     xi_st16(self + (598), (uint16_t)((uint16_t)(xi_ld16(self + (598)) + 3u)));
     return;
 }

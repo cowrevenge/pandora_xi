@@ -6,7 +6,6 @@
 
 void ElemFog_ComputeWorldPos(unsigned char *self, uint32_t arg1, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x20u;
 double d11;
@@ -53,16 +52,16 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x24u);
             *out_eax = eax;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x10u;
-    t6 = (uint32_t)(uintptr_t)((YmElem_fn_10047450((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), &pnx_callee_eax), 0u));
+    t6 = (uint32_t)(uintptr_t)((YmElem_fn_10047450((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), out_eax), (*out_eax)));
             t7 = (*out_edx);
             d8 = (double)(float)xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-12)) * (double)xi_ldf32(XI_PTR(unsigned char *, t6) + (0)));
             xi_stf32(pnx_sp0 + (-12), (float)((float)d8));
             *out_edx = t7;
-    t9 = (uint32_t)(uintptr_t)((YmElem_fn_10047450((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), &pnx_callee_eax), 0u));
+    t9 = (uint32_t)(uintptr_t)((YmElem_fn_10047450((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), out_eax), (*out_eax)));
             t10 = (*out_edx);
             d11 = (double)(float)xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-8)) * (double)xi_ldf32(XI_PTR(unsigned char *, t9) + (4)));
             xi_stf32(pnx_sp0 + (-8), (float)((float)d11));
-    t12 = (uint32_t)(uintptr_t)((YmElem_fn_10047450((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), &pnx_callee_eax), 0u));
+    t12 = (uint32_t)(uintptr_t)((YmElem_fn_10047450((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), out_eax), (*out_eax)));
             xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-12))));
             d13 = (double)(float)xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-4)) * (double)xi_ldf32(XI_PTR(unsigned char *, t12) + (8)));
             xi_stf32(pnx_sp0 + (-4), (float)((float)d13));

@@ -5,7 +5,6 @@
 
 void YmVuLineProgElem_OnDraw(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -30,7 +29,7 @@ uint32_t eax;
         xi_st16(self + (50), (uint16_t)(xi_ld16(self + (50)) & 0x7f7fu));
         *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (uint32_t)(uintptr_t)((YmElem_GetRgbInt((uint32_t)(uintptr_t)(self), (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t1 = (uint32_t)(uintptr_t)((YmElem_GetRgbInt((uint32_t)(uintptr_t)(self), (*out_edx), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
         t2 = (*out_edx);
         if (xi_ld32(XI_PTR(unsigned char *, t1) + (4)) == 0u)
         {
@@ -43,7 +42,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             edx = t2;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x4u;
-    t3 = (uint32_t)(uintptr_t)((YmElem_GetRgbInt((uint32_t)(uintptr_t)(self), (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t3 = (uint32_t)(uintptr_t)((YmElem_GetRgbInt((uint32_t)(uintptr_t)(self), (*out_edx), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
             t4 = (*out_edx);
             if (xi_ld32(XI_PTR(unsigned char *, t3) + (4)) == 0u)
             {
@@ -64,7 +63,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             }
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x4u;
-    t8 = (uint32_t)(uintptr_t)((YmElem_GetRgbInt((uint32_t)(uintptr_t)(self), (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t8 = (uint32_t)(uintptr_t)((YmElem_GetRgbInt((uint32_t)(uintptr_t)(self), (*out_edx), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
             t9 = (*out_edx);
             xi_st32(XI_PTR(unsigned char *, t8) + (4), (uint32_t)(0u));
             eax = t8;

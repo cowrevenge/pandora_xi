@@ -9,6 +9,7 @@
 uint32_t MenuPanels_DrawTargetEntryIcons_inner_step_step_dtor(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -43,7 +44,7 @@ L_10228361: ;
 L_1022836d: ;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (KaMenuBuff_LBoxOnDrawCalc_get_member_helper(XI_CAST(uint32_t *, ecx), &pnx_callee_eax), 0u);
+    t1 = (KaMenuBuff_LBoxOnDrawCalc_get_member_helper(XI_CAST(uint32_t *, ecx), &pnx_callee_eax), pnx_callee_eax);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if ((int32_t)t1 >= 0)
@@ -82,7 +83,7 @@ L_102283c9: ;
 L_1022837f: ;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x14u;
-    t4 = (KaMenuBuff_LBoxOnDrawCalc_get_member_helper(XI_CAST(uint32_t *, ecx), &pnx_callee_eax), 0u);
+    t4 = (KaMenuBuff_LBoxOnDrawCalc_get_member_helper(XI_CAST(uint32_t *, ecx), &pnx_callee_eax), pnx_callee_eax);
     t5 = (*out_ecx);
     t6 = (*out_edx);
     if (t4 == arg1)
@@ -96,7 +97,7 @@ L_1022837f: ;
 L_10228393: ;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x14u;
-    t7 = (uint32_t)(uintptr_t)((KaMenuBuff_LBoxOnDestroyPrimitive_read_members_helper((uint32_t *)(uintptr_t)(uintptr_t)(esi * 0x10u + (uint32_t)(uintptr_t)(self) + 8u), &pnx_callee_eax), 0u));
+    t7 = (uint32_t)(uintptr_t)((KaMenuBuff_LBoxOnDestroyPrimitive_read_members_helper((uint32_t *)(uintptr_t)(uintptr_t)(esi * 0x10u + (uint32_t)(uintptr_t)(self) + 8u), &pnx_callee_eax), pnx_callee_eax));
     t8 = (*out_ecx);
     t9 = (*out_edx);
     if (t7 != 0u)
@@ -134,7 +135,7 @@ L_102283ba: ;
     goto L_102283c2;
 L_102283e6: ;
     pnx_esp = pnx_sp0_src - 0x14u;
-    (KaListBox_dtor((uint32_t)(uintptr_t)(eax * 0x10u + self + 8u), eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (KaListBox_dtor((uint32_t)(uintptr_t)(eax * 0x10u + self + 8u), eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     return loc_4;
 L_102283fe: ;
     t14 = (uint32_t)(uintptr_t)(ebx * 0x10u + (uint32_t)(uintptr_t)(self) + 8u);

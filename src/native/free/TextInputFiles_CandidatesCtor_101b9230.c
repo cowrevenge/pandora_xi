@@ -58,7 +58,7 @@ L_101b9281: ;
     edx = edx - 1u;
     xi_st32(self + (164), (uint32_t)(0u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (TextInputFiles_StringListCtor((uint32_t)(uintptr_t)(self + 0xa8u), &pnx_callee_eax), 0u);
+    (TextInputFiles_StringListCtor((uint32_t)(uintptr_t)(self + 0xa8u), &pnx_callee_eax), pnx_callee_eax);
     return (uint32_t)(uintptr_t)(self);
     return 0u;
 }

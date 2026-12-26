@@ -6,7 +6,6 @@
 
 uint32_t YkWndItemCtrlPlntSubC_make_list_step_Set(unsigned char *self, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t t1;
@@ -38,7 +37,7 @@ uint32_t t1;
     *out_eax = t2 * 0x15u;
     *out_edx = t3;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t4 = (get_font_by_index(4u, &pnx_callee_eax), 0u);
+    t4 = (get_font_by_index(4u, out_eax), (*out_eax));
     t5 = (*out_edx);
     t6 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t4) + (0))) + (516));
     t7 = t2 * 0x54u + t3;

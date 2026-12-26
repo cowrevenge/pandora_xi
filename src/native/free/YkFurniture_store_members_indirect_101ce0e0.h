@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void YkFurniture_store_members_indirect(uint32_t *param_1, uint32_t *param_2);
+void YkFurniture_store_members_indirect(uint32_t *param_1, uint32_t param_2, uint32_t *out_ecx);

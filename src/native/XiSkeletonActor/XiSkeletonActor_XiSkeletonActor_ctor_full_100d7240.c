@@ -10,7 +10,6 @@
 
 uint32_t XiSkeletonActor_XiSkeletonActor_ctor_full(struct XiSkeletonActor *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -36,13 +35,13 @@ uint32_t eax;
     uint32_t t8;
     uint32_t t9;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (CXiSkeletonActor_Constructor_1Arg((uint32_t)(uintptr_t)(self), 0u, in_ebp, in_ebx, in_edi, in_esi, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t1 = (CXiSkeletonActor_Constructor_1Arg((uint32_t)(uintptr_t)(self), 0u, in_ebp, in_ebx, in_edi, in_esi, 0u, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t2 = (self->field_0x88);
     self->sema = (uint32_t)(0x103313e8u);
 ;
     self->field_0x88 = (uint32_t)(t2 | 8u);
 ;
-    (CXiSkeletonActor_Init(0u, XI_PTRP(unsigned char *, self), in_df, in_ebp, in_ebx, in_edi, in_esi, in_fswx, in_edi, in_esi, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    (CXiSkeletonActor_Init(0u, XI_PTRP(unsigned char *, self), in_df, in_ebp, in_ebx, in_edi, in_esi, in_fswx, in_edi, in_esi, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     self->field_0xa4 = (uint32_t)(arg3);
 ;
     if (xi_ld32(XI_PTR(unsigned char *, arg2) + (160)) != 0u)

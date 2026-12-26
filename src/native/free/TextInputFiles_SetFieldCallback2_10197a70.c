@@ -5,6 +5,7 @@
 
 uint32_t TextInputFiles_SetFieldCallback2(uint32_t arg0, uint32_t arg1, unsigned char *self, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 /*
      * Original:
@@ -21,7 +22,7 @@ uint32_t TextInputFiles_SetFieldCallback2(uint32_t arg0, uint32_t arg1, unsigned
      * the first C argument, so the call is:
      *       FUN_101978e0(self, arg0, arg1)
      */
-    (FsKeyboardConfigMenu_ConfigCallback((uint32_t *)(uintptr_t)(uintptr_t)(self), arg0, arg1), 0u);
+    (FsKeyboardConfigMenu_ConfigCallback((uint32_t *)(uintptr_t)(uintptr_t)(self), arg0, arg1, &pnx_callee_eax), pnx_callee_eax);
 
     /*
      * The original then executes:

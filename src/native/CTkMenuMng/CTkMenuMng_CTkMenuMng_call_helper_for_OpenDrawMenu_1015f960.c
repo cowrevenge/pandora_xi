@@ -24,7 +24,7 @@ uint32_t CTkMenuMng_CTkMenuMng_call_helper_for_OpenDrawMenu(struct CTkMenuMng *s
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     xi_st32(pnx_sp0 + (-4), (uint32_t)(saved_esi));
 
-    const uint32_t idx = (CTkMenuMng_ActiveDrawMenu_P16CTkMenuPrimitivec(arg, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    const uint32_t idx = (CTkMenuMng_ActiveDrawMenu_P16CTkMenuPrimitivec(arg, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
 
     /* The original caller restores esi after the call. */
     *out_esi = saved_esi;

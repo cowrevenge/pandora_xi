@@ -5,7 +5,9 @@
 
 void ActerBuff_GetStringByIdLookup(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
+*out_edx = param_1;
+*out_ecx = 0u;
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
@@ -15,7 +17,7 @@ void ActerBuff_GetStringByIdLookup(uint32_t param_1, uint32_t *out_eax, uint32_t
       while ((xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + 4u * (uint32_t)(iVar2))) == 0 || (xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + 4u * (uint32_t)(iVar2)))) + (120)) != param_1))) {
         iVar2 = iVar2 + 1;
         if (0x8ff < iVar2) {
-          puVar1 = (uint32_t)(MesConv(param_1, &pnx_callee_eax), 0u);
+          puVar1 = (uint32_t)(MesConv(param_1, out_eax), (*out_eax));
           if (puVar1 == (uint32_t)0x0) {
             puVar1 = 0x103d3c84u;
           }

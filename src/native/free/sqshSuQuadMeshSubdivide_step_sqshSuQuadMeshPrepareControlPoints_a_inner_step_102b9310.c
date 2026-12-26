@@ -22,7 +22,7 @@ void sqshSuQuadMeshSubdivide_step_sqshSuQuadMeshPrepareControlPoints_a_inner_ste
 ;
       *(uint32_t *)((char *)(param_1) + 28u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 52u)));
 ;
-      uVar1 = (sqgxVertexShaderSelect_compute_indirect(&pnx_callee_eax), 0u);
+      uVar1 = (sqgxVertexShaderSelect_compute_indirect(&pnx_callee_eax), pnx_callee_eax);
       if ((uVar1 & 0x20000) == 0) {
         *(uint32_t *)((char *)(param_1) + 596u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 620u)));
 ;
@@ -37,7 +37,7 @@ void sqshSuQuadMeshSubdivide_step_sqshSuQuadMeshPrepareControlPoints_a_inner_ste
         *(uint32_t *)((char *)(param_1) + 616u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 640u)));
 ;
       }
-      uVar1 = (sqgxVertexShaderSelect_compute_indirect(&pnx_callee_eax), 0u);
+      uVar1 = (sqgxVertexShaderSelect_compute_indirect(&pnx_callee_eax), pnx_callee_eax);
       if ((uVar1 & 4) != 0) {
         *(uint32_t *)((char *)(param_1) + 1184u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 1200u)));
 ;

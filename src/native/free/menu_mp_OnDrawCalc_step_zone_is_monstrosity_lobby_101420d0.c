@@ -59,7 +59,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
                     ecx = t9;
                     edx = t10;
             pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-                    (YmScheduler_LoadAndExecute(0x113bdu, 0x72617473u, eax, eax, 0u, 0u, 0u, edi, edx, 0u, 0u, (pnx_esp - 0x18u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                    (YmScheduler_LoadAndExecute(0x113bdu, 0x72617473u, eax, eax, 0u, 0u, 0u, edi, edx, 0u, 0u, (pnx_esp - 0x18u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
                     XI_GLOBAL(uint8_t, 0x105782abu) = (uint8_t)(1u);
 ;
                 }

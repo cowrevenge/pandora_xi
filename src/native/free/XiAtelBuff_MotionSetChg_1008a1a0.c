@@ -53,7 +53,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     edx = t2;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t3 = (uint32_t)(uintptr_t)((XiAtelBuff_XiAtelBuff_can_dig((uint32_t)(uintptr_t)(self), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t3 = (uint32_t)(uintptr_t)((XiAtelBuff_XiAtelBuff_can_dig((uint32_t)(uintptr_t)(self), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax));
     t4 = (*out_edx);
     if ((uint8_t)t3 != 1u)
     {
@@ -66,7 +66,7 @@ L_1008a1ca: ;
 L_1008a1d4: ;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t5 = (uint32_t)(uintptr_t)((XiAtelBuff_fn_10087dc0((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), &pnx_callee_eax), 0u));
+    t5 = (uint32_t)(uintptr_t)((XiAtelBuff_fn_10087dc0((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), &pnx_callee_eax), pnx_callee_eax));
     t6 = (*out_ecx);
     t7 = (*out_edx);
     if ((uint8_t)t5 == 2u)
@@ -96,7 +96,7 @@ L_1008a1d4: ;
         eax = t8;
         edx = t9;
         pnx_esp = pnx_sp0_src - 0x4u;
-    t10 = (uint32_t)(uintptr_t)((XiAtelBuff_fn_1008e130((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), &pnx_callee_eax), 0u));
+    t10 = (uint32_t)(uintptr_t)((XiAtelBuff_fn_1008e130((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), &pnx_callee_eax), pnx_callee_eax));
         if ((uint8_t)t10 != 0u) goto L_1008a213;
         t11 = xi_ld32(self + (300));
         if (t11 >> 0x1eu & 1u) goto L_1008a213;

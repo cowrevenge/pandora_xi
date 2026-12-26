@@ -46,7 +46,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x1cu);
     t5 = xi_ld32(pnx_sp0 + (-8));
     xi_st32(pnx_sp0 + (-20), (uint32_t)(t5));
     *out_edx = t3;
-    t6 = (CTkMenuCtrlData_RePosition(0u, XI_CAST(unsigned char *, (self->field_0x8)), t5, t4, t4, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_edi, in_esi, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t6 = (CTkMenuCtrlData_RePosition(0u, XI_CAST(unsigned char *, (self->field_0x8)), t5, t4, t4, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_edi, in_esi, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
     t7 = (*out_edx);
     *out_edx = t7;
     return t6;

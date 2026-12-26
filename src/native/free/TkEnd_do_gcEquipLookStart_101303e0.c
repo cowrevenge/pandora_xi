@@ -48,7 +48,7 @@ const uint32_t global_ptr = (XI_GLOBAL(uint32_t, 0x105781acu));
         xi_st32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(buf) + 4u + off), (uint32_t)(edx));
         xi_st8(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(buf) + 8u + off), (uint8_t)((uint8_t)al));
 
-        node = (gcEquipLookNext(&pnx_callee_eax), 0u);
+        node = (gcEquipLookNext(&pnx_callee_eax), pnx_callee_eax);
 
         ++count;
         if (count >= 0x10u)

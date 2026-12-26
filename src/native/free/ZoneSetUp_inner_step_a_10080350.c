@@ -10,7 +10,7 @@ void ZoneSetUp_inner_step_a(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_ed
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (ZoneSetUp_inner_step_a_inner_step(268960624u, 268960656u, 268961136u, in_eax, &pnx_callee_eax), 0u);
+    (ZoneSetUp_inner_step_a_inner_step(268960624u, 268960656u, 268961136u, in_eax, &pnx_callee_eax), pnx_callee_eax);
       return;
 /* COW_LIFTED END */
 }

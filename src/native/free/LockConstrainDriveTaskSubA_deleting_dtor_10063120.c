@@ -26,7 +26,7 @@ esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) - 
             esi -= 0x7Cu;
             do
             {
-                (LockConstrainDriveTaskSubA_deleting_dtor_step_GetCaster(XI_CAST(unsigned char *, esi), 0u, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                (LockConstrainDriveTaskSubA_deleting_dtor_step_GetCaster(XI_CAST(unsigned char *, esi), 0u, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
                 edi--;
                 if (edi == 0) break;
                 esi -= 0x7Cu;
@@ -43,7 +43,7 @@ esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) - 
     }
     else
     {
-        (LockConstrainDriveTaskSubA_deleting_dtor_step_GetCaster(XI_CAST(unsigned char *, esi), 0u, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (LockConstrainDriveTaskSubA_deleting_dtor_step_GetCaster(XI_CAST(unsigned char *, esi), 0u, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
 
         if (bl & 1u)
         {

@@ -2,8 +2,12 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "xcptlookup_103207d9.h"
 
-void xcptlookup(uint32_t param_1, uint32_t param_2, uint32_t *out_eax)
+void xcptlookup(uint32_t param_1, uint32_t param_2, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+*out_edx = param_2;
+*out_ecx = (XI_GLOBAL(uint32_t, 0x103d2e8cu));
+*out_edx = (uint32_t)(param_2);
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */

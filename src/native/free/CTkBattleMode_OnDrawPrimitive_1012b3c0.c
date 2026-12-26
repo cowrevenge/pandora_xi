@@ -183,7 +183,7 @@ E_1012b43d:
                         xi_st32(pnx_sp0 + (-48), (uint32_t)(eax));
                         *out_edx = t9;
             pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-                        (CTkMenuCtrlData_Blur4Draw(ecx, eax, t9, t8, 0x1eu, 0u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                        (CTkMenuCtrlData_Blur4Draw(ecx, eax, t9, t8, 0x1eu, 0u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                         t10 = (*out_edx);
                         edx = t10;
                     }

@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void atrac3_enc_build_window_tables(uint32_t *out_eax);
+void atrac3_enc_build_window_tables(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx);

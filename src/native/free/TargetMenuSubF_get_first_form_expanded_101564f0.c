@@ -6,7 +6,7 @@
 void TargetMenuSubF_get_first_form_expanded(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edi = 0u;
 uint32_t t1;
     uint32_t t2;
     uint32_t t3;
@@ -36,7 +36,7 @@ E_101564fc:
     *out_eax = t4;
     *out_edx = t3;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t6 = (TargetMenuSubF_do_AppendN(t5, t5, t4, t3, arg1, arg2, arg3, t2, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x24u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t6 = (TargetMenuSubF_do_AppendN(t5, t5, t4, t3, arg1, arg2, arg3, t2, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x24u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t7 = (*out_edx);
     *out_edx = t7;
     return;

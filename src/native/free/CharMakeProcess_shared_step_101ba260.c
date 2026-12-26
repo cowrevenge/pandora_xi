@@ -17,6 +17,6 @@ const uint32_t ecx = (XI_GLOBAL(uint32_t, 0x10662DB8u));
     }
 
     *out_ecx = ecx;
-    return (vulgar_call_helper_indirect((pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    return (vulgar_call_helper_indirect((pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
     return 0u;
 }

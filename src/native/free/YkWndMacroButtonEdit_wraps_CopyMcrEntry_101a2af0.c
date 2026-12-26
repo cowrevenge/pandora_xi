@@ -38,7 +38,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     edx = t3;
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t4 = (uint32_t)(uintptr_t)((TextInputFiles_CopyMcrEntry((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x21d0u), edx), 0u));
+    t4 = (uint32_t)(uintptr_t)((TextInputFiles_CopyMcrEntry((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x21d0u), edx, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x21d0u), out_eax), (*out_eax)));
     xi_st8(self + (9052), (uint8_t)(1u));
     return (t4 & 0xffffff00u) | 1u;
 L_101a2b2f: ;

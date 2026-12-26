@@ -97,7 +97,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
     xi_st32(pnx_sp0 + (-20), (uint32_t)(0x10u));
     *out_edx = t2;
     t3 = xi_ld32(self + (8));
-    t4 = (CTkMenuCtrlData_RePosition(0u, XI_CAST(unsigned char *, t3), 0x10u, t2, 0x10u, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_edi, in_esi, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t4 = (CTkMenuCtrlData_RePosition(0u, XI_CAST(unsigned char *, t3), 0x10u, t2, 0x10u, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_edi, in_esi, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
     t5 = (*out_ecx);
     t6 = (*out_edx);
     eax = t4;
@@ -118,7 +118,7 @@ E_1012c162:
     xi_st32(pnx_sp0 + (-20), (uint32_t)(t8));
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t9 = (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t8, 1u, eax, (*out_edx), (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t9 = (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t8, 1u, eax, (*out_edx), (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
     t10 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t10;

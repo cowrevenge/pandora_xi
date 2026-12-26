@@ -10,7 +10,6 @@
 void faq_system_restart(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
 *out_eax = (XI_GLOBAL(uint32_t, 0x10456a28u));
 
@@ -24,7 +23,7 @@ void faq_system_restart(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_e
       if (iVar1 < 0) {
         (ErrorReport_NoOpVarargsA(), 0u);
       }
-      gcPolMessageInit((XI_GLOBAL(uint32_t, 0x10456a28u)), (*out_ecx), (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx);
+      gcPolMessageInit((XI_GLOBAL(uint32_t, 0x10456a28u)), (*out_ecx), (pnx_esp - 0x4u), out_eax, &pnx_callee_ecx);
       NetCellFont_BeginGlobalRequests((XI_GLOBAL(uint32_t, 0x10456a28u)), 0u, 0u, 0u, (*out_edx), 0u, (pnx_esp - 0x4u));
       XI_GLOBAL(uint32_t, 0x104570e0u) = (uint32_t)(0);
 ;

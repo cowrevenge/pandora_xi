@@ -7,9 +7,7 @@
 
 void YkWndPartySolo1_dtor(uint32_t *param_1, uint32_t edi, uint32_t esi, uint32_t in_edi, uint32_t pnx_sp0_src, uint32_t arg_0x0, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 *out_esi = (*out_ecx);
@@ -22,8 +20,8 @@ void YkWndPartySolo1_dtor(uint32_t *param_1, uint32_t edi, uint32_t esi, uint32_
       *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0x1033a730u);
 ;
       if (iVar1 != 0) {
-        *out_eax = (YmIcon_dtor(XI_CAST(unsigned char *, in_edi), (*out_edx), (pnx_esp - 0x4u), &pnx_callee_edx), 0u);
-        *out_eax = operator_delete(in_edi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx);
+        *out_eax = (YmIcon_dtor(XI_CAST(unsigned char *, in_edi), (*out_edx), (pnx_esp - 0x4u), out_edx), 0u);
+        *out_eax = operator_delete(in_edi, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx);
         *(uint32_t *)((char *)(param_1) + 76u) = (uint32_t)(0);
 ;
       }

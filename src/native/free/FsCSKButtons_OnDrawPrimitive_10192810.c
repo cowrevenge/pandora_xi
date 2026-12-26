@@ -194,7 +194,7 @@ E_101928ca:
         xi_st32(pnx_sp0 + (-64), (uint32_t)(ebp));
         xi_st32(pnx_sp0 + (-68), (uint32_t)(edi));
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x30u);
-        (CTkMenuCtrlData_Blur4Draw(ecx, edi, ebp, t15, 0x1eu, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (CTkMenuCtrlData_Blur4Draw(ecx, edi, ebp, t15, 0x1eu, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     }
 L_10192931: ;
 E_10192931:
@@ -281,7 +281,7 @@ E_10192991:
                 xi_st32(pnx_sp0 + (-68), (uint32_t)(ecx));
                 *out_eax = eax;
             pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x30u);
-                t21 = (CTkMenuCtrlData_Blur4Draw(edi, ecx, eax, edx, 0x1eu, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t21 = (CTkMenuCtrlData_Blur4Draw(edi, ecx, eax, edx, 0x1eu, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                 eax = t21;
             }
         }
@@ -352,7 +352,7 @@ E_10192a0e:
                 xi_st32(pnx_sp0 + (-68), (uint32_t)(ecx));
                 *out_eax = eax;
             pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x30u);
-                t24 = (CTkMenuCtrlData_Blur4Draw(edi, ecx, eax, edx, 0x1eu, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t24 = (CTkMenuCtrlData_Blur4Draw(edi, ecx, eax, edx, 0x1eu, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                 eax = t24;
             }
         }
@@ -394,7 +394,7 @@ E_10192a8a:
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x28u;
-    t27 = (CTkMenuCtrlData_Blur4Draw(esi, ecx, eax, edx, 0x1eu, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t27 = (CTkMenuCtrlData_Blur4Draw(esi, ecx, eax, edx, 0x1eu, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t28 = (*out_edx);
     *out_ebx = ebx;
     *out_esi = xi_ld32(pnx_sp0 + (-36));

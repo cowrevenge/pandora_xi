@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void packet_compare_small(uint32_t param_1);
+void packet_compare_small(uint32_t param_1, uint32_t *out_eax);

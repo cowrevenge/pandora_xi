@@ -6,7 +6,6 @@
 void ChimeTask_dtor(uint32_t param_1, uint32_t param_2, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_edx = 0u;
 *out_esi = (*out_ecx);
 
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -18,7 +17,7 @@ void ChimeTask_dtor(uint32_t param_1, uint32_t param_2, uint32_t pnx_sp0_src, ui
         XI_GLOBAL(uint32_t, 0x10463938u) = (uint32_t)((uint32_t)0x0);
 ;
       }
-      *out_eax = (CMoTask_Destructor((*out_ecx), (*out_eax), (pnx_esp - 0x4u), &pnx_callee_edx), 0u);
+      *out_eax = (CMoTask_Destructor((*out_ecx), (*out_eax), (pnx_esp - 0x4u), out_edx), 0u);
       if ((param_2 & 1) != 0) {
         *out_eax = pnx_gcall_at(pnx_esp, 0x10028710u, 0x7u, (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 1u, (uint32_t)(uintptr_t)(param_1));
       }

@@ -500,7 +500,7 @@ E_1015f62b:
 E_1015f635:
             *out_eax = eax;
             pnx_esp = pnx_sp0_src - 0x28u;
-            t41 = (pnx_gcall(0x101594f0u, 0x6u, 0u, (uint32_t)(uintptr_t)(XI_CAST(unsigned char *, ecx)), (uint32_t)(uintptr_t)(edx), 0u), 0u);
+            t41 = (CTkInputCtrl_ResetCallBack(XI_CAST(unsigned char *, ecx), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t42 = (*out_edx);
             eax = t41;
             edx = t42;

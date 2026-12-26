@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void game_in_file_sqshCurves_a_step_sq_vec3_copy_a_inner_step(uint32_t param_1, uint32_t param_2, uint32_t *out_eax);
+void game_in_file_sqshCurves_a_step_sq_vec3_copy_a_inner_step(uint32_t param_1, uint32_t param_2, uint32_t *out_eax, uint32_t *out_edx);

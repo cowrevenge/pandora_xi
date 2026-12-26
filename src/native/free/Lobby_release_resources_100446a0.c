@@ -106,14 +106,14 @@ E_100446b3:
         *out_eax = in_eax;
         *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x48u);
-        t1 = (Env_FindNextKey_compute_helper(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-56)))), 0u);
+        t1 = (Env_FindNextKey_compute_helper(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-56))), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
         t2 = (*out_edx);
         xi_st32(pnx_sp0 + (-76), (uint32_t)(0xffffffffu));
         xi_st32(pnx_sp0 + (-80), (uint32_t)(0u));
         xi_st32(pnx_sp0 + (-84), (uint32_t)(5u));
         xi_st32(pnx_sp0 + (-88), (uint32_t)(arg1));
         *out_edx = t2;
-        t3 = (XiSkeletonActor_fn_100742b0(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-56))), XI_CAST(uint32_t *, arg1), 5u, 0u, 0xffffffffu, eax, 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-56)), esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t3 = (XiSkeletonActor_fn_100742b0(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-56))), XI_CAST(uint32_t *, arg1), 5u, 0u, 0xffffffffu, 0u, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         t4 = (*out_edx);
         xi_st32(pnx_sp0 + (-76), (uint32_t)(0u));
         *out_edx = t4;
@@ -220,7 +220,7 @@ E_10044784:
         xi_st32(pnx_sp0 + (-84), (uint32_t)(7u));
         xi_st32(pnx_sp0 + (-88), (uint32_t)(arg1));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x48u);
-        (XiSkeletonActor_fn_100742b0(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-56))), XI_CAST(uint32_t *, arg1), 7u, 0u, 0xffffffffu, eax, 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-56)), esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (XiSkeletonActor_fn_100742b0(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-56))), XI_CAST(uint32_t *, arg1), 7u, 0u, 0xffffffffu, 0u, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         if (xi_ld32(pnx_sp0 + (-36)) == 0u)
         {
             loc_3c = xi_ld32(pnx_sp0 + (-60));

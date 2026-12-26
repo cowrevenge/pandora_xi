@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void send_global_state_small_c(uint32_t *out_eax);
+void send_global_state_small_c(uint32_t *out_eax, uint32_t *out_ecx);

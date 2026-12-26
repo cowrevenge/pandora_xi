@@ -40,7 +40,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x30u);
         xi_st32(pnx_sp0 + (-40), (uint32_t)(1u));
         xi_st32(pnx_sp0 + (-44), (uint32_t)(eax));
         pnx_esp = pnx_sp0_src - 0x24u;
-    t3 = (uint32_t)(uintptr_t)((CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, 1u, eax, (*out_edx), (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t3 = (uint32_t)(uintptr_t)((CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, 1u, eax, (*out_edx), (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax));
         eax = t3;
     }
     return;

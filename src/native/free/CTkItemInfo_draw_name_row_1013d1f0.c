@@ -7,6 +7,7 @@
 
 void CTkItemInfo_draw_name_row(unsigned char *self, uint32_t arg1, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -55,7 +56,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             t4 = arg_0x8;
             t5 = (uint8_t)arg1 * 0x10u + (uint32_t)(int16_t)xi_ld16(self + (848)) + 4u;
             pnx_esp = pnx_sp0_src - 0x10u;
-            (mojishadow(ebp, t5, t4, eax, 0x80808080u, (pnx_esp - 0x18u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            (mojishadow(ebp, t5, t4, eax, 0x80808080u, (pnx_esp - 0x18u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
         }
     }
     return;

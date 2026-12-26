@@ -204,7 +204,7 @@ E_10084dfe:
     *out_edx = (XI_GLOBAL(uint32_t, 0x1047d128u));
     t19 = (XI_GLOBAL(uint32_t, 0x1047d128u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t20 = (YmResourceFile_FindResourceUnder(t18, XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(4))), 7u, arg1), 0u);
+    t20 = (YmResourceFile_FindResourceUnder(t18, (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 7u, arg1, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t21 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, t20) + (0)) == 0u)
     {

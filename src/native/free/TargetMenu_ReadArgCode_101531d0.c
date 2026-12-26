@@ -32,7 +32,7 @@ uint32_t eax;
     ecx = ecx - 1u;
     *out_edx = arg2 + 1u;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (TargetMenu_Read2Byte7Bit(XI_CAST(uint32_t *, arg2 + 1u), &pnx_callee_eax), 0u);
+    t1 = (TargetMenu_Read2Byte7Bit(XI_CAST(uint32_t *, arg2 + 1u), &pnx_callee_eax), pnx_callee_eax);
     t2 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(t1));
     *out_edx = t2;

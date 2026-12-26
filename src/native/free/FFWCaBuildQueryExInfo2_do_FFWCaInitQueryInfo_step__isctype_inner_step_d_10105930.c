@@ -62,7 +62,7 @@ L_10105977: ;
     eax = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
     if ((int32_t)eax >= 384) goto L_1010596a;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t5 = (FFWCaBuildQueryExInfo2_do_FFWCaInitQueryInfo_step__isctype_inner_step_d_inner_step(&pnx_callee_eax), 0u);
+    t5 = (FFWCaBuildQueryExInfo2_do_FFWCaInitQueryInfo_step__isctype_inner_step_d_inner_step(&pnx_callee_eax), pnx_callee_eax);
     if (t5 == 0u)
     {
         eax = t5;

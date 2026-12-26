@@ -144,7 +144,7 @@ L_10150c02: ;
     *out_eax = (Gfx_SetAdditiveBlend(0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t18 = (*out_edx);
     *out_edx = t18;
-    *out_eax = pnx_gcall(0x1011bae0u, 0x6u, 0u, (uint32_t)(uintptr_t)(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x104e1b90u)))), (uint32_t)(uintptr_t)(edx), 0u);
+    *out_eax = font_moji_shape_get(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x104e1b90u))), in_ebp, in_ebx, edi, edx, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t19 = (*out_edx);
     t20 = (XI_GLOBAL(uint32_t, 0x104e1b90u));
     xi_st32(XI_PTR(unsigned char *, t20) + (100), (uint32_t)(0x80808080u));

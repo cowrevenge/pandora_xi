@@ -92,7 +92,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x40u);
     xi_st32(pnx_sp0 + (-16), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))));
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-8));
     pnx_esp = pnx_sp0_src - 0xcu;
-    t19 = (uint32_t)(uintptr_t)((XiString_c_str((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x24cu), &pnx_callee_eax), 0u));
+    t19 = (uint32_t)(uintptr_t)((XiString_c_str((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x24cu), &pnx_callee_eax), pnx_callee_eax));
     t20 = (*out_ecx);
     t21 = (*out_edx);
     xi_st32(pnx_sp0 + (-20), (uint32_t)(t19));

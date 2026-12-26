@@ -31,7 +31,7 @@ L_101e1d4c: ;
     if (xi_ld16(XI_PTR(unsigned char *, eax) + (8)) >> 0xfu == 0u) goto L_101e1d66;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t4 = (uint32_t)(uintptr_t)((YkWndCombine_do_game_get_member_indirect_b_inner_step_inner_step((uint32_t)(uintptr_t)(self), eax, &pnx_callee_eax), 0u));
+    t4 = (uint32_t)(uintptr_t)((YkWndCombine_do_game_get_member_indirect_b_inner_step_inner_step((uint32_t)(uintptr_t)(self), eax, &pnx_callee_eax), pnx_callee_eax));
     t5 = (*out_ecx);
     t6 = (*out_edx);
     if (t4 != 0u)

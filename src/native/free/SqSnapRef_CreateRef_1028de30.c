@@ -11,7 +11,7 @@ void SqSnapRef_CreateRef(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t a
     uint32_t pnx_callee_edx = 0u;
 uint32_t t1;
 
-    t1 = (sqmdSnapNew(0u, 0u, 0u, 0u, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t1 = (sqmdSnapNew(0u, 0u, 0u, 0u, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
     xi_st32(XI_PTR(unsigned char *, t1) + (40), (uint32_t)(arg2));
     xi_st32(XI_PTR(unsigned char *, t1) + (64), (uint32_t)(arg3));
     xi_st32(XI_PTR(unsigned char *, t1) + (28), (uint32_t)(2u));

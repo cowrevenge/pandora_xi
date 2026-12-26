@@ -9,9 +9,8 @@
 void KaListBox_do_free_buffers_wrapper_step_Reset_a(uint32_t *param_1, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
 *out_esi = (*out_ecx);
 
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -20,12 +19,12 @@ void KaListBox_do_free_buffers_wrapper_step_Reset_a(uint32_t *param_1, uint32_t 
 
     XI_GLOBAL(uint32_t, 0x10668edcu) = (uint32_t)(0x1e);
 ;
-      *out_eax = (MenuPanels_Reset((in_esi + 112u)), 0u);
-      *out_eax = (KaListBox_free_buffers(XI_CAST(unsigned char *, in_esi), (*out_edx), (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+      *out_eax = (MenuPanels_Reset((in_esi + 112u), &pnx_callee_ebx), 0u);
+      *out_eax = (KaListBox_free_buffers(XI_CAST(unsigned char *, in_esi), (*out_edx), (pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
       *(uint32_t *)((char *)(param_1) + 28u) = (uint32_t)(0x10231650u);
 ;
-      *out_eax = (KaMenuMagicSel_fn_10221900(0u, 0u, 1u, 1u, 0u, 0u, 0u, (pnx_esp - 0x14u), &pnx_callee_ecx, &pnx_callee_edx), 0u);
-      *out_eax = (KaListBox_SetListCnt(XI_CAST(unsigned char *, in_esi), 1u, 0u, 0u, (*out_edx), 0u, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+      *out_eax = (KaMenuMagicSel_fn_10221900(0u, 0u, 1u, 1u, 0u, 0u, 0u, (pnx_esp - 0x14u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+      *out_eax = (KaListBox_SetListCnt(XI_CAST(unsigned char *, in_esi), 1u, 0u, 0u, (*out_edx), 0u, (pnx_esp - 0xcu), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
       return;
 /* COW_LIFTED END */
 }

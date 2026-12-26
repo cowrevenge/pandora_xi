@@ -8,7 +8,6 @@
 
 void YmSoundElem_set_master_volume_and_reset(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 double d5;
@@ -28,7 +27,7 @@ double d5;
     *out_eax = t1;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
-    t2 = (YmSoundElem__SetZoneVolume(XI_CAST(unsigned char *, (*out_ecx)), 0x3f800000u, 0u, (pnx_esp - 0x8u), 0x3f800000u, pnx_st, pnx_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t2 = (YmSoundElem__SetZoneVolume(XI_CAST(unsigned char *, (*out_ecx)), 0x3f800000u, 0u, (pnx_esp - 0x8u), 0x3f800000u, pnx_st, pnx_top, 0u, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t3 = (*out_ecx);
     t4 = (*out_edx);
     d5 = xi_fpop(pnx_st, pnx_top);

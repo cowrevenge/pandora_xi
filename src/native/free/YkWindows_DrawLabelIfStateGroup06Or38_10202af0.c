@@ -104,7 +104,7 @@ E_10202b22:
     *out_ebx = arg2;
     *out_ecx = arg2 + 7u;
     pnx_esp = pnx_sp0_src - 0x10u;
-    (YkWindows_DrawLabelIfStateGroup06Or38_inner_step(arg1 - 0x3au, arg2 + 7u, t7, (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (YkWindows_DrawLabelIfStateGroup06Or38_inner_step(arg1 - 0x3au, arg2 + 7u, t7, (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t8 = (*out_ecx);
     t9 = xi_ld32(XI_PTR(unsigned char *, 0x104e1b98u + (((int16_t)xi_ld16(self + (58)) > 0) - 1u & 9u) * 4u));
     xi_st32(pnx_sp0 + (-36), (uint32_t)(t9));

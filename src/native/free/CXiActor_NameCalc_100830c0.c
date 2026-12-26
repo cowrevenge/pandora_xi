@@ -7,7 +7,6 @@
 
 uint32_t CXiActor_NameCalc(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -35,7 +34,7 @@ double d15;
     t1 = arg_0xc;
     xi_st32(XI_PTR(unsigned char *, t1) + (0), (uint32_t)(0x3f800000u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = XiActor_XiActor_calc_name_screen_pos(0u, arg1, arg2, edx, esi, in_fswx, (pnx_esp - 0xcu), pnx_st, pnx_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t2 = XiActor_XiActor_calc_name_screen_pos(0u, arg1, arg2, edx, esi, in_fswx, (pnx_esp - 0xcu), pnx_st, pnx_top, 0u, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     if ((uint8_t)t2 != 0u)
     {
         esi = t1;
@@ -105,7 +104,7 @@ L_1008315e: ;
     {
         t11 = xi_ld8(XI_PTR(unsigned char *, arg4) + (3));
         pnx_esp = pnx_sp0_src - 0x18u;
-        t12 = (app_get_frame_count(&pnx_callee_eax), 0u);
+        t12 = (app_get_frame_count(out_eax), (*out_eax));
         t13 = xi_divs(t12 << 4u, 0x168u);
         t14 = xi_mods(t12 << 4u, 0x168u);
         xi_st8(XI_PTR(unsigned char *, arg4) + (3), (uint8_t)(0u));

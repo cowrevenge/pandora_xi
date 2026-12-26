@@ -18,7 +18,7 @@ uint32_t eax;
     uint32_t t3;
     uint32_t t4;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (CIwHnName_dtor(0u, XI_PTRP(unsigned char *, self), eax, in_edx, in_esi, in_esi, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t1 = (CIwHnName_dtor(0u, XI_PTRP(unsigned char *, self), eax, in_edx, in_esi, in_esi, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (!(arg1 & 1u))

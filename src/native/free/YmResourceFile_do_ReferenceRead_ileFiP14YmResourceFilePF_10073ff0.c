@@ -48,7 +48,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-20), (uint32_t)(arg1));
     *out_edx = arg3;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x18u);
-    (YmResourceFile_ReferenceRead_ileFiP14YmResourceFilePF(arg1, arg2, arg3, arg5, 0u, esi, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    (YmResourceFile_ReferenceRead_ileFiP14YmResourceFilePF(arg1, arg2, arg3, arg5, 0u, esi, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
     t1 = (*out_edx);
     *out_edx = t1;
     return arg1;
@@ -125,7 +125,7 @@ L_10074019: ;
         xi_st32(pnx_sp0 + (-12), (uint32_t)(arg5));
         xi_st32(pnx_sp0 + (-16), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(12))));
         *out_edx = t14;
-        (ResourceLoadTask_Start(XI_CAST(unsigned char *, esi), (uint32_t)(pnx_sp0_src + (uint32_t)(12)), arg5, edx, esi, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (ResourceLoadTask_Start(XI_CAST(unsigned char *, esi), (uint32_t)(pnx_sp0_src + (uint32_t)(12)), arg5, edx, esi, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
         t15 = (*out_edx);
         edx = t15;
     }

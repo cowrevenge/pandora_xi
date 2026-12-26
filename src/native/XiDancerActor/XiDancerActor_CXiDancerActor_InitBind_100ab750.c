@@ -7,7 +7,6 @@ void XiDancerActor_CXiDancerActor_InitBind(struct XiDancerActor *self, uint32_t 
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x4u;
 uint32_t eax;
@@ -63,7 +62,7 @@ L_100ab7b9: ;
     t10 = arg_0x4;
     xi_st32(XI_PTR(unsigned char *, t6) + (160), (uint32_t)(uintptr_t)(self));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (XiDancerActor_CXiDancerActor_ApplyStateBlock(XI_PTRP(struct XiDancerActor *, self), t6, t10, t9, t8, (pnx_esp - 0x14u), t8, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    (XiDancerActor_CXiDancerActor_ApplyStateBlock(XI_PTRP(struct XiDancerActor *, self), t6, t10, t9, t8, (pnx_esp - 0x14u), t8, &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
     t11 = (xi_ld32(XI_PTR(unsigned char *, t6) + (288)) & 0xffff00ffu) | (uint8_t)(xi_ld32(XI_PTR(unsigned char *, t6) + (288)) >> 8u | 2u) << 8u;
     xi_st32(XI_PTR(unsigned char *, t6) + (288), (uint32_t)(t11));
     return;

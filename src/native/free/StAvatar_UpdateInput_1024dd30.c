@@ -11,7 +11,6 @@
 
 void StAvatar_UpdateInput(unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -74,7 +73,7 @@ double d13;
     eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (28));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = CTkInputCtrl_fn_10123a70(0x3fu, 0x4fu, 4u, (*out_edx), (pnx_esp - 0x14u), 0x4fu, 0xffffffffu, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t1 = CTkInputCtrl_fn_10123a70(0x3fu, 0x4fu, 4u, (*out_edx), (pnx_esp - 0x14u), 0x4fu, 0xffffffffu, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if ((uint8_t)t1 == 0u)
@@ -84,7 +83,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         edx = t3;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x4u;
-        t4 = CTkInputCtrl_fn_10123a70(0x3fu, 0x50u, 4u, (*out_edx), (pnx_esp - 0x14u), 0x50u, 0xffffffffu, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        t4 = CTkInputCtrl_fn_10123a70(0x3fu, 0x50u, 4u, (*out_edx), (pnx_esp - 0x14u), 0x50u, 0xffffffffu, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t5 = (*out_ecx);
         t6 = (*out_edx);
         if ((uint8_t)t4 == 0u)
@@ -178,22 +177,22 @@ L_1024de08: ;
     *out_eax = eax;
     *out_edx = t36;
     pnx_esp = pnx_sp0_src - 0x14u;
-    t37 = (uint32_t)(uintptr_t)((StAvatar_UpdateSteer(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, t36, in_ebx, in_edi, edx, in_esi, in_fswx, in_ebx, in_edi, in_esi, (pnx_esp - 0xcu), arg1, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
+    t37 = (uint32_t)(uintptr_t)((StAvatar_UpdateSteer(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, t36, in_ebx, in_edi, edx, in_esi, in_fswx, in_ebx, in_edi, in_esi, (pnx_esp - 0xcu), arg1, pnx_st, pnx_top, 0u, out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
     t38 = (*out_ecx);
     t39 = (*out_edx);
     *out_ecx = t38;
     *out_edx = t39;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t40 = (StAvatar_UpdateCameraFollow(0u, arg1, in_ebp, in_ebx, in_edi, in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x8u), pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t40 = (StAvatar_UpdateCameraFollow(0u, arg1, in_ebp, in_ebx, in_edi, in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x8u), pnx_st, pnx_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t41 = (*out_ecx);
     t42 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0xcu;
-    (camera_first_person_yaw_step(XI_CAST(unsigned char *, (*out_ecx)), arg1, in_esi, 0u, (pnx_esp - 0x8u), arg1, pnx_st, pnx_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    (camera_first_person_yaw_step(XI_CAST(unsigned char *, (*out_ecx)), arg1, in_esi, 0u, (pnx_esp - 0x8u), arg1, pnx_st, pnx_top, 0u, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     return;
 L_1024de30: ;
     t43 = arg_0x8;
     pnx_esp = pnx_sp0_src - 0x10u;
-    (StAvatarCore_MoveByAnalogStick(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), arg1, t43, in_edi, edx, in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0xcu), arg1, t43, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    (StAvatarCore_MoveByAnalogStick(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), arg1, t43, in_edi, edx, in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0xcu), arg1, t43, pnx_st, pnx_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
 L_1024de3e: ;
     return;
 }

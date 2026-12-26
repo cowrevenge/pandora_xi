@@ -9,7 +9,6 @@ void SceneCamera_SelectCamera(uint32_t arg1, uint32_t pnx_sp0_src, uint32_t *out
 {
     uint32_t pnx_callee_af = 0u;
     uint32_t pnx_callee_cf = 0u;
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_of = 0u;
     uint32_t pnx_callee_pf = 0u;
     uint32_t pnx_callee_sf = 0u;
@@ -83,7 +82,7 @@ L_1027343b: ;
     *out_ecx = ecx * 0xdu;
     *out_edx = t11;
     pnx_esp = pnx_sp0_src - 0x4u;
-    (SceneCamera_SetCameraEntry(6u, t11, t10, (pnx_esp - 0x10u), &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), 0u);
+    (SceneCamera_SetCameraEntry(6u, t11, t10, (pnx_esp - 0x10u), &pnx_callee_af, &pnx_callee_cf, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), (*out_eax));
     t12 = (*out_ecx);
     t13 = (*out_edx);
     *out_eax = (XI_GLOBAL(uint32_t, 0x1099b1ccu));

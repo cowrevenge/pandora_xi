@@ -19,7 +19,7 @@ void XiAtelBuff_dtor(unsigned char *self, uint32_t ecx, uint32_t esi, uint32_t s
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     arg_0x4 = (uint32_t)(saved_esi);
 
-    (XiAtelBuff_EventDelete((unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    (XiAtelBuff_EventDelete((unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
 
     pnx_esp = pnx_sp0_src - 0x0u;
     *out_esi = saved_esi;

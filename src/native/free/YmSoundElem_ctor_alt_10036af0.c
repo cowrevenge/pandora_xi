@@ -11,7 +11,6 @@ void YmSoundElem_ctor_alt(unsigned char *self, uint32_t in_ebp, uint32_t in_edx,
 {
     uint32_t pnx_callee_af = 0u;
     uint32_t pnx_callee_cf = 0u;
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -94,7 +93,7 @@ L_10036b55: ;
             *out_eax = eax;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0xcu;
-            t7 = (CMoResource_ReleaseChain(0u, XI_CAST(unsigned char *, edi), edi, edx, in_esi, in_esi, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            t7 = (CMoResource_ReleaseChain(0u, XI_CAST(unsigned char *, edi), edi, edx, in_esi, in_esi, (pnx_esp - 0x4u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
             t8 = (*out_edx);
             eax = t7;
             edx = t8;

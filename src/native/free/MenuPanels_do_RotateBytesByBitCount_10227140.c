@@ -7,7 +7,6 @@
 
 void MenuPanels_do_RotateBytesByBitCount(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -42,7 +41,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t8 = xi_ld32(self + (12));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t9 = CYyIcon_CYyIcon_ctor(eax, XI_CAST(struct CYyIcon *, t8), edi + 0x284u, t7, 0u, edi, (*out_edx), 0u, 0u, 0u, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t9 = CYyIcon_CYyIcon_ctor(eax, XI_CAST(struct CYyIcon *, t8), edi + 0x284u, t7, 0u, edi, (*out_edx), 0u, 0u, 0u, (pnx_esp - 0x10u), out_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     xi_st32(self + (8), (uint32_t)(t9));
     return;
 L_10227186: ;

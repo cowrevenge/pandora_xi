@@ -7,9 +7,9 @@
 void game_get_global_indirect_h_wrapper(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
+*out_eax = param_1;
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
@@ -17,9 +17,9 @@ void game_get_global_indirect_h_wrapper(uint32_t param_1, uint32_t pnx_sp0_src, 
     int iVar2;
     if (((param_1 != (uint32_t)0x0) && ((xi_ld8(XI_PTR(unsigned char *, param_1) + (0)) & 8) != 0)) &&
          (iVar1 = xi_ld32(XI_PTR(unsigned char *, param_1) + (8)), -1 < iVar1)) {
-        iVar2 = (game_get_global_indirect_h(&pnx_callee_eax), 0u);
+        iVar2 = (game_get_global_indirect_h(out_eax), (*out_eax));
         if (iVar1 < iVar2) {
-          (game_get_global_indirect_h_wrapper_inner_step(iVar1, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+          (game_get_global_indirect_h_wrapper_inner_step(iVar1, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
         }
       }
       *out_eax = (uint32_t)(0xffffffff); return;

@@ -7,11 +7,10 @@ void menu_roomlist_fn_101d67b0(uint32_t param_1, uint32_t param_2, uint32_t para
 {
     uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
 *out_eax = param_5;
 *out_ecx = param_4;
 *out_edx = param_3;
-*out_eax = YkWndFriendMenuMess_fn_101c9d50(0u, XI_CAST(struct YkWndFriendMenuMess *, 0u), (*out_ecx), (*out_edx), param_5, param_1, param_2, param_3, param_4, param_5, in_edi, in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, param_5, (pnx_esp - 0x18u), param_1, param_2, param_3, param_4, param_5, &pnx_callee_ecx, &pnx_callee_edx);
+*out_eax = YkWndFriendMenuMess_fn_101c9d50(0u, XI_CAST(struct YkWndFriendMenuMess *, 0u), (*out_ecx), (*out_edx), param_5, param_1, param_2, param_3, param_4, param_5, in_edi, in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, param_5, (pnx_esp - 0x18u), param_1, param_2, param_3, param_4, param_5, &pnx_callee_ecx, out_edx);
 return;
 /* COW_LIFTED END */
 }

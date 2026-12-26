@@ -15,7 +15,7 @@ esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)));
     /* 102db068: call 0x102db00c
        The original leaves ecx = (uint32_t)(uintptr_t)(self) at this point.  The callee has no stack
        arguments and ends with a bare ret, so the caller pops nothing. */
-    (CD3DXImage_dtor((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (*out_edx), (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (CD3DXImage_dtor((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (*out_edx), (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
 
     /* 102db06d: test byte ptr [esp + 8], 1
        After the first call, esp is (uint32_t)(pnx_sp0_src + (uint32_t)(-4)) because of the initial push esi.

@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void XiZone_Open_set_global_helper_a(uint32_t param_1);
+void XiZone_Open_set_global_helper_a(uint32_t param_1, uint32_t *out_eax);

@@ -13,7 +13,6 @@
 
 void ActorColorDriveTaskSubA_vector_deleting_dtor_step_GetCaster(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -81,13 +80,13 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x40u);
     xi_st32(pnx_sp0 + (-36), (uint32_t)(ebp));
     *out_edx = t7;
     pnx_esp = pnx_sp0_src - 0x10u;
-    (SetBlowBack_14XiControlActorFP7XiActorUifff_native(XI_CAST(unsigned char *, edi), ebp, t8, t7, t6, t5, edi, edx, in_esi, 0u, (pnx_esp - 0x18u), t5, pnx_st, pnx_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (SetBlowBack_14XiControlActorFP7XiActorUifff_native(XI_CAST(unsigned char *, edi), ebp, t8, t7, t6, t5, edi, edx, in_esi, 0u, (pnx_esp - 0x18u), t5, pnx_st, pnx_top, 0u, out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t9 = (*out_edx);
     edx = t9;
 L_10060cd0: ;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t13 = (XiActor_GetGameStatus(edi, &pnx_callee_eax), 0u);
+    t13 = (XiActor_GetGameStatus(edi, out_eax), (*out_eax));
     t14 = (*out_edx);
     if (t13 > 0x53u)
     {
@@ -144,7 +143,7 @@ L_10060ceb: ;
     xi_st32(pnx_sp0 + (-60), (uint32_t)(t18));
     *out_edx = t18;
     pnx_esp = pnx_sp0_src - 0x2cu;
-    t19 = CXiSkeletonActor_SetMotionFromSources(0u, XI_CAST(unsigned char *, edi), t18, 0x3f800000u, 0x3f800000u, t17, 0x41400000u, 0x41400000u, 0u, 0u, 0u, 0u, 0u, ebp, in_ebx, edi, edx, in_esi, in_of, in_pf, in_sf, in_zf, ebp, in_ebx, edi, in_esi, (pnx_esp - 0x30u), 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t19 = CXiSkeletonActor_SetMotionFromSources(0u, XI_CAST(unsigned char *, edi), t18, 0x3f800000u, 0x3f800000u, t17, 0x41400000u, 0x41400000u, 0u, 0u, 0u, 0u, 0u, ebp, in_ebx, edi, edx, in_esi, in_of, in_pf, in_sf, in_zf, ebp, in_ebx, edi, in_esi, (pnx_esp - 0x30u), 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t20 = (*out_edx);
     eax = t19;
     edx = t20;

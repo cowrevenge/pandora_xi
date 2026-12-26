@@ -10,7 +10,6 @@
 
 void StAvatar_UpdateNodes(uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x4cu;
 double d10;
@@ -96,7 +95,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x50u);
     *out_edx = edx;
     t6 = (XI_GLOBAL(uint32_t, 0x10389314u));
     pnx_esp = pnx_sp0_src - 0x28u;
-    t7 = (StAvatarGetClosestMonolith(XI_CAST(uint32_t *, edi), XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-36))), &pnx_callee_eax), 0u);
+    t7 = (StAvatarGetClosestMonolith(XI_CAST(uint32_t *, edi), XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-36))), out_eax), (*out_eax));
     t8 = (*out_edx);
     if ((int32_t)xi_ld32(pnx_sp0 + (-36)) < 0)
     {
@@ -165,20 +164,20 @@ L_1025044e: ;
     t28 = (*out_edx);
     *out_edx = t28;
     pnx_esp = pnx_sp0_src - 0x48u;
-    t29 = (ZoneMap_GetAddr0E4((XI_GLOBAL(uint32_t, 0x1065cb04u)), &pnx_callee_eax), 0u);
+    t29 = (ZoneMap_GetAddr0E4((XI_GLOBAL(uint32_t, 0x1065cb04u)), out_eax), (*out_eax));
     t30 = (*out_edx);
     d31 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) / (double)xi_ldf32(pnx_sp0 + (-40)));
     arg_0x4 = xi_as_u32((float)((float)d31));
     d32 = xi_fr(pnx_fcw, d31 * (double)xi_ldf32(XI_PTR(unsigned char *, t29) + (0)));
     xi_stf32(XI_PTR(unsigned char *, t23) + (20), (float)((float)d32));
     *out_edx = t30;
-    t33 = (ZoneMap_GetAddr0E4((XI_GLOBAL(uint32_t, 0x1065cb04u)), &pnx_callee_eax), 0u);
+    t33 = (ZoneMap_GetAddr0E4((XI_GLOBAL(uint32_t, 0x1065cb04u)), out_eax), (*out_eax));
     t34 = (*out_edx);
     d35 = xi_fr(pnx_fcw, (double)xi_as_f32(arg_0x4) * (double)xi_ldf32(XI_PTR(unsigned char *, t33) + (4)));
     xi_stf32(XI_PTR(unsigned char *, t23) + (24), (float)((float)d35));
     *out_edx = t34;
     t36 = (XI_GLOBAL(uint32_t, 0x1065cb04u));
-    t37 = (ZoneMap_GetAddr0E4(t36, &pnx_callee_eax), 0u);
+    t37 = (ZoneMap_GetAddr0E4(t36, out_eax), (*out_eax));
     t38 = (*out_ecx);
     t39 = (*out_edx);
     xi_st32(pnx_sp0 + (-52), (uint32_t)(t24));
@@ -186,7 +185,7 @@ L_1025044e: ;
     xi_st32(pnx_sp0 + (-60), (uint32_t)(4u));
     d40 = xi_fr(pnx_fcw, (double)xi_as_f32(arg_0x4) * (double)xi_ldf32(XI_PTR(unsigned char *, t37) + (8)));
     xi_stf32(XI_PTR(unsigned char *, t23) + (28), (float)((float)d40));
-    (StAvatar_SetEntryTransform(4u, t23, t24, (pnx_esp - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (StAvatar_SetEntryTransform(4u, t23, t24, (pnx_esp - 0x10u), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     *out_esi = xi_ld32(pnx_sp0 + (-44));
     *out_edi = xi_ld32(pnx_sp0 + (-48));
     return;

@@ -7,9 +7,8 @@ void YkWndConquestMain_YkWndConquestMain_DrawCursor(uint32_t param_1, uint32_t p
 {
     uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
 *out_eax = param_1;
-*out_eax = menu_cnqframe_fn_101ca4e0(XI_CAST(struct menu_cnqframe *, (*out_ecx)), (*out_eax), 0u, (pnx_esp - 0x8u), (*out_eax), &pnx_callee_ecx, &pnx_callee_edx);
+*out_eax = menu_cnqframe_fn_101ca4e0(XI_CAST(struct menu_cnqframe *, (*out_ecx)), (*out_eax), 0u, (pnx_esp - 0x8u), (*out_eax), &pnx_callee_ecx, out_edx);
 return;
 /* COW_LIFTED END */
 }

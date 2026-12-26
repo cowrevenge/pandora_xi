@@ -8,7 +8,6 @@
 
 void Mdl_do_IsConnected(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -16,10 +15,10 @@ void Mdl_do_IsConnected(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, 
    reading, and cowdiff against the generated original is what decides whether it is real. */
     char cVar1;
     int iVar2;
-    iVar2 = (SqMatrixConnect_IsConnected(XI_CAST(uint32_t *, 278507232u), &pnx_callee_eax), 0u);
+    iVar2 = (SqMatrixConnect_IsConnected(XI_CAST(uint32_t *, 278507232u), out_eax), (*out_eax));
       if (iVar2 != 0) {
         if (param_1 == -1) {
-          cVar1 = (SqDebug_GetFlagByte14(XI_CAST(uint32_t *, 278507264u), &pnx_callee_eax), 0u);
+          cVar1 = (SqDebug_GetFlagByte14(XI_CAST(uint32_t *, 278507264u), out_eax), (*out_eax));
           if (cVar1 == '\0') {
             *out_eax = (SqMatrixConnect_UpdateRange(278507232u, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
             *out_eax = (SqDebug_SetByte14(XI_CAST(uint32_t *, 278507264u), 255u), 0u);

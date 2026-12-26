@@ -6,10 +6,11 @@
 void VCalibrate2_fn_1017ad10(uint32_t arg1, uint32_t arg2)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_esi = 0u;
 uint32_t eax;
     uint32_t t1;
 
-    t1 = (zone_map_find_object_by_id(arg1, &pnx_callee_eax), 0u);
+    t1 = (zone_map_find_object_by_id(arg1, &pnx_callee_eax, &pnx_callee_esi), pnx_callee_eax);
     if (t1 == 0u)
     {
         eax = t1;

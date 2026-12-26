@@ -6,7 +6,6 @@
 
 uint32_t item_parse_augments_step_item_parse_synthesis_rate(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x58u;
 uint32_t eax;
@@ -37,7 +36,7 @@ L_10101ad3: ;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x5cu);
-    t1 = (item_parse_synthesis_rate(XI_CAST(uint32_t *, arg2), &pnx_callee_eax), 0u);
+    t1 = (item_parse_synthesis_rate(XI_CAST(uint32_t *, arg2), out_eax), (*out_eax));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if ((int32_t)t1 <= 0)

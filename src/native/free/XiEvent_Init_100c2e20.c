@@ -32,7 +32,7 @@ uint32_t eax;
     while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
     *out_ecx = ecx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (spell_id_is_valid((uint16_t)arg3, &pnx_callee_eax), 0u);
+    t2 = (spell_id_is_valid((uint16_t)arg3, &pnx_callee_eax), pnx_callee_eax);
     t3 = (*out_ecx);
     if ((uint8_t)t2 != 1u)
     {
@@ -50,7 +50,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     }
     *out_edx = (uint16_t)arg4;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t5 = (spell_id_is_valid((uint16_t)arg4, &pnx_callee_eax), 0u);
+    t5 = (spell_id_is_valid((uint16_t)arg4, &pnx_callee_eax), pnx_callee_eax);
     t6 = (*out_edx);
     if ((uint8_t)t5 != 1u)
     {

@@ -10,7 +10,6 @@
 
 void menu_keylayou_fn_1019b6d0(struct menu_keylayou *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -104,7 +103,7 @@ L_1019b72d: ;
 ;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x14u;
-        t7 = (FsConfig_setConfigValue(0x9du, 1u, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t7 = (FsConfig_setConfigValue(0x9du, 1u, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t8 = (*out_edx);
         eax = t7;
         edx = t8;
@@ -152,7 +151,7 @@ L_1019b72d: ;
     *out_eax = t15;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x14u;
-    t16 = (FsConfigMenu_DrawButtonShape(XI_PTRP(unsigned char *, self), t15, 0xcu, 0xdu, eax, ebp, ebx, edi, 0u, 0u, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t16 = (FsConfigMenu_DrawButtonShape(XI_PTRP(unsigned char *, self), t15, 0xcu, 0xdu, eax, ebp, ebx, edi, 0u, 0u, (pnx_esp - 0x10u), out_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t17 = (*out_edx);
     if (loc_4 >> 0x18u == 0u)
     {
@@ -172,7 +171,7 @@ L_1019b72d: ;
     t21 = (*out_edx);
     t22 = (self->field_0x3c);
     *out_ebx = ebx;
-    (FsConfigMenu_DrawButtonShape(XI_PTRP(unsigned char *, self), t22, 0xeu, 0xfu, eax, ebp, ebx, edi, 0u, 0u, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (FsConfigMenu_DrawButtonShape(XI_PTRP(unsigned char *, self), t22, 0xeu, 0xfu, eax, ebp, ebx, edi, 0u, 0u, (pnx_esp - 0x10u), out_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     *out_ebx = in_ebx;
     return;
 L_1019b782: ;

@@ -551,14 +551,33 @@ def render(m):
     _x86v = verdicts_x86()
     _g32 = sorted(e for e, x in _x86v.items() if isinstance(x, dict) and x.get('tier') == 'gold')
     _t32 = sorted(e for e in _g32 if (_x86v[e] or {}).get('verified'))
+    # THE RULE: the score is true 64-bit gold. A unit that still runs on 32-bit addresses is not counted.
+    try:
+        sys.path.insert(0, HERE)
+        import pnx_true64 as _t64
+        _d = _t64.report(say=lambda _m: None)
+        ap('## Pandora XI: %.2f%% true 64-bit (%s of %s functions, proven equal to the original)'
+           % (100.0 * _d['gold_true64'] / _d['total'], n(_d['gold_true64']), n(_d['total'])))
+        ap('')
+        ap('%s more functions are proven equal to the original but still hold 32-bit addresses inside. They are not '
+           'counted. What each one needs: `notes/true64.tsv`.' % n(_d['gold_boxed']))
+        ap('')
+        ap('| still 32-bit because of | functions |')
+        ap('| :-- | --: |')
+        for _k, _n in sorted(_d['reasons'].items(), key=lambda x: -x[1]):
+            ap('| %s | %s |' % (_k.replace('_', ' '), n(_n)))
+        ap('')
+    except Exception as _exc:                                    # noqa: BLE001 - the rest of the board still prints
+        ap('## Pandora XI: true 64-bit NOT MEASURED (%s)' % type(_exc).__name__)
+        ap('')
     if _x86v:
         _pr32 = (100.0 * len(_g32) / len(_x86v)) if _x86v else 0.0
-        ap('## Pandora XI: %.1f%% native, %.1f%% judged gold on the 32-bit judge (%s gold of %s judged '
+        ap('Boxed code included (not the score): %.1f%% native, %.1f%% judged gold on the 32-bit judge (%s gold of %s judged '
            'there), pass rate %.1f%% (gold / judged). %s of that gold survived the sabotage control on that '
            'judge.'
            % (pct(m['native'], uni), pct(len(_g32), uni), n(len(_g32)), n(len(_x86v)), _pr32, n(len(_t32))))
     else:
-        ap('## Pandora XI: %.1f%% native, %.1f%% judged gold from the x64 backlog store (%s / %s), '
+        ap('Boxed code included (not the score): %.1f%% native, %.1f%% judged gold from the x64 backlog store (%s / %s), '
            'pass rate %.1f%% (gold / judged). The 32-bit lane has not been run yet.'
            % (pct(m['native'], uni), pct(m['native_judged'], uni), n(m['native_judged']), n(uni),
               pass_rate))

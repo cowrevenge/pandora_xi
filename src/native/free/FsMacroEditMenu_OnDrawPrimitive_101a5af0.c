@@ -565,7 +565,7 @@ E_101a5d4e:
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-152));
     *out_edx = t61;
     pnx_esp = pnx_sp0_src - 0xd0u;
-    t62 = (pnx_gcall(0x101906a0u, 0x4u, 0u, 0u, (uint32_t)(uintptr_t)(edx), 6u, (uint32_t)(uintptr_t)(t61), (uint32_t)(uintptr_t)(t60), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-152))), 0x80808080u, 0x13bu, 0u), 0u);
+    t62 = (draw_string_with_gaiji_shapes(t60, t61, t60, (uint32_t)(pnx_sp0_src + (uint32_t)(-152)), 0x80808080u, 0x13bu, 0u, edx, esi, of, pf, sf, zf, ebp, 0u, edi, esi, (pnx_esp - 0x1cu), t61, t60, (uint32_t)(pnx_sp0_src + (uint32_t)(-152)), 0x80808080u, 0x13bu, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t63 = (*out_edx);
     eax = t62;
     edx = t63;

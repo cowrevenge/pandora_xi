@@ -30,10 +30,10 @@ uint32_t eax;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    t1 = (XiAtelMess_XiAtelMess_list_singleton((pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = (XiAtelMess_XiAtelMess_list_singleton((pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
     t2 = (*out_edx);
     *out_edx = t2;
-    t3 = (XiAtelMess_list_has_tail(XI_CAST(uint32_t *, t1), &pnx_callee_eax), 0u);
+    t3 = (XiAtelMess_list_has_tail(XI_CAST(uint32_t *, t1), &pnx_callee_eax), pnx_callee_eax);
     t4 = (*out_ecx);
     t5 = (*out_edx);
     if (t3 == 0u)
@@ -63,11 +63,11 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             eax = t10;
         }
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t11 = (XiAtelMess_XiAtelMess_list_singleton((pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t11 = (XiAtelMess_XiAtelMess_list_singleton((pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
         t12 = (*out_edx);
         *out_edx = t12;
         pnx_esp = pnx_sp0_src - 0x18u;
-        t13 = (XiAtelMess_fn_100c3300(XI_CAST(struct XiAtelMess *, t11), arg1, eax, arg4, 0u, arg5, 0u, 0u, edx, 0u, (pnx_esp - 0x1cu), eax, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        t13 = (XiAtelMess_fn_100c3300(XI_CAST(struct XiAtelMess *, t11), arg1, eax, arg4, 0u, arg5, 0u, 0u, edx, 0u, (pnx_esp - 0x1cu), eax, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
         t14 = (*out_edx);
         eax = t13;
         edx = t14;

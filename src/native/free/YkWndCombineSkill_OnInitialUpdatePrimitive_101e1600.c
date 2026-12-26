@@ -6,7 +6,6 @@
 
 void YkWndCombineSkill_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
@@ -32,7 +31,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-16), (uint32_t)(in_edi));
     xi_st32(pnx_sp0 + (-20), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x18u);
-    (CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, t1), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), in_esi, (pnx_esp - 0x8u), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, t1), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), in_esi, (pnx_esp - 0x8u), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), &pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     xi_st32(pnx_sp0 + (-20), (uint32_t)(2u));
     t2 = xi_ld16(pnx_sp0 + (-4));
     t3 = xi_ld32(pnx_sp0 + (-8));
@@ -41,7 +40,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x18u);
     t4 = xi_ld32(pnx_sp0 + (-6));
     xi_st16(self + (24), (uint16_t)((uint16_t)(t4 + 4u)));
     *out_eax = t4 + 4u;
-    t5 = (get_font_by_index(2u, &pnx_callee_eax), 0u);
+    t5 = (get_font_by_index(2u, out_eax), (*out_eax));
     xi_st32(pnx_sp0 + (-20), (uint32_t)(in_ebx));
     eax = t5;
     ecx = 0x1037f25cu;

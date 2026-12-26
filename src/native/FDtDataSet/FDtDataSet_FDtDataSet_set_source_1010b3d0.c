@@ -6,7 +6,6 @@
 
 uint32_t FDtDataSet_FDtDataSet_set_source(struct FDtDataSet *self, uint32_t arg1, uint32_t in_ebx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -21,7 +20,7 @@ uint32_t t1;
     xi_st32(pnx_sp0 + (-8), (uint32_t)(in_esi));
     xi_st32(pnx_sp0 + (-12), (uint32_t)(arg1));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x10u);
-    (FDtDataSet_wraps_fopen((uint32_t)(pnx_sp0_src + (uint32_t)(4)), arg1, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (FDtDataSet_wraps_fopen((uint32_t)(pnx_sp0_src + (uint32_t)(4)), arg1, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     xi_st32(pnx_sp0 + (-12), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(4));
     *out_edx = ((uint32_t)(uintptr_t)self->field_0x0);

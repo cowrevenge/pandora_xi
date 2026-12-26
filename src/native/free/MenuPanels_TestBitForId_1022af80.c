@@ -23,7 +23,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x1cu);
     xi_st32(pnx_sp0 + (-20), (uint32_t)(arg1));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(uintptr_t)(self));
     pnx_esp = pnx_sp0_src - 0x4u;
-    t2 = (uint32_t)(uintptr_t)((Acter_TestFlagTable((uint32_t)(uintptr_t)(self), arg1, in_eax, &pnx_callee_eax), 0u));
+    t2 = (uint32_t)(uintptr_t)((Acter_TestFlagTable((uint32_t)(uintptr_t)(self), arg1, in_eax, &pnx_callee_eax), pnx_callee_eax));
     return (uint8_t)t2;
     return 0u;
 }

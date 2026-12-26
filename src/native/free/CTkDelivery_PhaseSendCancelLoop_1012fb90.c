@@ -7,7 +7,6 @@
 
 void CTkDelivery_PhaseSendCancelLoop(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -40,7 +39,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
 L_1012fbbb: ;
     *out_edx = in_edx;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t2 = (CTkStringDlg_GetStatus(XI_CAST(uint32_t *, ecx), &pnx_callee_eax), 0u);
+    t2 = (CTkStringDlg_GetStatus(XI_CAST(uint32_t *, ecx), out_eax), (*out_eax));
     t3 = (*out_edx);
     if ((uint16_t)t2 == 0u)
     {

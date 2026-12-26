@@ -64,7 +64,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x28u);
                     xi_st32(pnx_sp0 + (-32), (uint32_t)(t6));
                     t7 = xi_ld32(pnx_sp0 + (-4)) + 0x3cu;
                     xi_st32(pnx_sp0 + (-36), (uint32_t)(t7));
-                    (mojishadow(t7, t6, t5, 0u, 0x80808080u, (pnx_esp - 0x18u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                    (mojishadow(t7, t6, t5, 0u, 0x80808080u, (pnx_esp - 0x18u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
                 }
             }
         }

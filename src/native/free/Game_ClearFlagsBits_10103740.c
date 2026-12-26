@@ -2,8 +2,10 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Game_ClearFlagsBits_10103740.h"
 
-void Game_ClearFlagsBits()
+void Game_ClearFlagsBits(uint32_t *out_eax)
 {
+*out_eax = (XI_GLOBAL(uint32_t, 0x104e0af4u));
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */

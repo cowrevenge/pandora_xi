@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void CMoSchedularTask_Interpret_set_member_helper_j(uint32_t *param_1, uint32_t param_2);
+void CMoSchedularTask_Interpret_set_member_helper_j(uint32_t *param_1, uint32_t param_2, uint32_t *out_eax);

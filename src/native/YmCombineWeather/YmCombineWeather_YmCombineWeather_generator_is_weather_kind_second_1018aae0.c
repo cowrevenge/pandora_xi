@@ -7,7 +7,6 @@
 
 uint32_t YmCombineWeather_YmCombineWeather_generator_is_weather_kind_second(uint32_t arg1, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -66,7 +65,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
                 *out_eax = eax;
                 *out_edx = edx;
                 pnx_esp = pnx_sp0_src - 0x4u;
-                t4 = (YmGenerater_fn_100493c0(esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t4 = (YmGenerater_fn_100493c0(esi, out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
                 t5 = (*out_edx);
                 if ((xi_ld8(XI_PTR(unsigned char *, t4) + (0)) & 4u) != 0u)
                 {
@@ -79,7 +78,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
                 *out_eax = eax;
                 *out_edx = edx;
                 pnx_esp = pnx_sp0_src - 0x4u;
-                t6 = (YmGenerater_fn_100493c0(esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t6 = (YmGenerater_fn_100493c0(esi, out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
                 t7 = (*out_edx);
                 if ((xi_ld32(XI_PTR(unsigned char *, t6) + (0)) & 0x4000000u) == 0u)
                 {
@@ -93,7 +92,7 @@ L_1018ab2a: ;
                 *out_eax = eax;
                 *out_edx = edx;
                 pnx_esp = pnx_sp0_src - 0x4u;
-                t8 = (YmGenerater_create_elem_task(0u, XI_CAST(unsigned char *, esi), in_df, eax, in_ebp, in_ebx, in_edi, edx, esi, in_fswx, in_edi, esi, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+                t8 = (YmGenerater_create_elem_task(0u, XI_CAST(unsigned char *, esi), in_df, eax, in_ebp, in_ebx, in_edi, edx, esi, in_fswx, in_edi, esi, (pnx_esp - 0x4u), out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
                 t9 = (*out_edx);
                 eax = t8;
                 edx = t9;

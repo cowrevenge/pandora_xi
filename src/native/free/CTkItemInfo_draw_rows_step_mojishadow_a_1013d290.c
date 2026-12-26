@@ -5,7 +5,6 @@
 
 void CTkItemInfo_draw_rows_step_mojishadow_a(unsigned char *self, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x2cu;
 uint32_t eax;
@@ -65,7 +64,7 @@ L_1013d2e8: ;
         *out_eax = t2;
         *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-8));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x30u);
-    t4 = (uint32_t)(uintptr_t)(CTkItemInfo_do_decode_text_line(t3, t3, t2, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1b8u), 0x1036fe74u, (pnx_esp - 0x18u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1b8u), &pnx_callee_eax));
+    t4 = (uint32_t)(uintptr_t)(CTkItemInfo_do_decode_text_line(t3, t3, t2, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1b8u), 0x1036fe74u, (pnx_esp - 0x18u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1b8u), out_eax));
         t5 = (*out_edx);
         if (t4 != 0u)
         {

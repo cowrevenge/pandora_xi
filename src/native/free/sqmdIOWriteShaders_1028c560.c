@@ -1284,7 +1284,7 @@ E_1028ca61:
     *out_ecx = t44;
     *out_edx = t45;
     pnx_esp = pnx_sp0_src - 0x50u;
-    t46 = (sqmdIOWriteShaders_compute_helper(XI_CAST(uint32_t *, edi), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t46 = (sqmdIOWriteShaders_compute_helper(edi, (uint32_t *)(uintptr_t)(out_eax)), 0u);
     t47 = (*out_ecx);
     t48 = (*out_edx);
     if ((uint8_t)t46 == 0u)

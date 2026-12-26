@@ -15,7 +15,6 @@
 
 void YkMyroom_draw_cursor_model(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0xf0u;
 double d28;
@@ -59,13 +58,13 @@ double d28;
 
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0xf4u);
-    t1 = (MathVector_ReturnThis((uint32_t)(pnx_sp0_src + (uint32_t)(-64)), &pnx_callee_eax), 0u);
+    t1 = (MathVector_ReturnThis((uint32_t)(pnx_sp0_src + (uint32_t)(-64)), out_eax), (*out_eax));
     t2 = (*out_edx);
     *out_edx = t2;
-    t3 = (MathVector_ReturnThis((uint32_t)(pnx_sp0_src + (uint32_t)(-128)), &pnx_callee_eax), 0u);
+    t3 = (MathVector_ReturnThis((uint32_t)(pnx_sp0_src + (uint32_t)(-128)), out_eax), (*out_eax));
     t4 = (*out_edx);
     *out_edx = t4;
-    (MathVector_ReturnThis((uint32_t)(pnx_sp0_src + (uint32_t)(-192)), &pnx_callee_eax), 0u);
+    (MathVector_ReturnThis((uint32_t)(pnx_sp0_src + (uint32_t)(-192)), out_eax), (*out_eax));
     t5 = (*out_edx);
     xi_st32(pnx_sp0 + (-212), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-128))));
     xi_st32(pnx_sp0 + (-216), (uint32_t)(2u));
@@ -85,7 +84,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0xf4u);
     t12 = (*out_ecx);
     t13 = (*out_edx);
     *out_edx = t13;
-    t14 = (app_get_view_matrix(&pnx_callee_eax), 0u);
+    t14 = (app_get_view_matrix(out_eax), (*out_eax));
     t15 = (*out_edx);
     xi_st32(pnx_sp0 + (-212), (uint32_t)(t14));
     xi_st32(pnx_sp0 + (-216), (uint32_t)(2u));
@@ -111,7 +110,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0xf4u);
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-208));
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-208));
     pnx_esp = pnx_sp0_src - 0xd0u;
-    t20 = (project_world_to_screen((uint32_t)(pnx_sp0_src + (uint32_t)(-208)), (uint32_t)(pnx_sp0_src + (uint32_t)(-208)), (*out_edx), 0u, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t20 = (project_world_to_screen((uint32_t)(pnx_sp0_src + (uint32_t)(-208)), (uint32_t)(pnx_sp0_src + (uint32_t)(-208)), (*out_edx), 0u, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t21 = (*out_edx);
     xi_st32(pnx_sp0 + (-240), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-208))));
     pnx_esp = pnx_sp0_src - 0xe4u;

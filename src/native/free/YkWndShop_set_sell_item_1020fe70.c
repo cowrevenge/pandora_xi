@@ -12,7 +12,7 @@ uint32_t eax;
     uint32_t t1;
     uint32_t t2;
 
-    t1 = (uint32_t)(uintptr_t)((YkWndShop_find_free_sell_slot((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u));
+    t1 = (uint32_t)(uintptr_t)((YkWndShop_find_free_sell_slot((uint32_t)(uintptr_t)(self), &pnx_callee_eax), pnx_callee_eax));
     t2 = (*out_ecx);
     if ((int32_t)t1 >= 0)
     {

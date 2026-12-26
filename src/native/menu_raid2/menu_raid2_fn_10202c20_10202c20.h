@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void menu_raid2_fn_10202c20(uint32_t *out_eax);
+void menu_raid2_fn_10202c20(uint32_t *out_eax, uint32_t *out_ecx);

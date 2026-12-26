@@ -49,7 +49,7 @@ uint32_t eax;
     *out_edx = (in_edx & 0xffffff00u) | 1u;
     t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (FDtHist_CurNode(XI_CAST(uint32_t *, arg1), &pnx_callee_eax), 0u);
+    t2 = (FDtHist_CurNode(XI_CAST(uint32_t *, arg1), &pnx_callee_eax), pnx_callee_eax);
     t3 = (*out_edx);
     if (t2 == 0u)
     {

@@ -5,12 +5,9 @@
 #include "XiTextInputContext_getDisplayStringLen_101c6060.h"
 #include "XiTextInputContext_getDisplayString_101c6020.h"
 #include "XiTextInputContext_getString_101c5e50.h"
-#include "mojishadow_10129f00.h"
 
 void CTkDbAccount__displayLine(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x2cu;
@@ -66,12 +63,12 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x30u);
     xi_st32(pnx_sp0 + (-36), (uint32_t)(t5));
     *out_edx = t5;
     pnx_esp = pnx_sp0_src - 0x14u;
-    t6 = XiTextInputContext_getDisplayStringLen(0u, XI_CAST(unsigned char *, arg2), in_esi, in_esi, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_esi);
+    t6 = XiTextInputContext_getDisplayStringLen(0u, XI_CAST(unsigned char *, arg2), in_esi, in_esi, (pnx_esp - 0x14u), out_eax, &pnx_callee_esi);
     t7 = (*out_edx);
     xi_st32(pnx_sp0 + (-40), (uint32_t)(t6));
     *out_edx = t7;
     pnx_esp = pnx_sp0_src - 0x14u;
-    t8 = XiTextInputContext_getDisplayString(arg2, XI_CAST(unsigned char *, t6), in_esi, in_esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_esi);
+    t8 = XiTextInputContext_getDisplayString(arg2, XI_CAST(unsigned char *, t6), in_esi, in_esi, (pnx_esp - 0x8u), out_eax, &pnx_callee_esi);
     t9 = (*out_edx);
     xi_st32(pnx_sp0 + (-44), (uint32_t)(t8));
     pnx_esp = pnx_sp0_src - 0x24u;
@@ -85,14 +82,14 @@ L_1012ddec: ;
     xi_st32(pnx_sp0 + (-32), (uint32_t)(0u));
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x14u;
-    t10 = XiTextInputContext_getString(XI_CAST(unsigned char *, arg2), 0u, 0u, eax, (*out_edx), (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t10 = XiTextInputContext_getString(XI_CAST(unsigned char *, arg2), 0u, 0u, eax, (*out_edx), (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_edx));
     t11 = (*out_edx);
     xi_st32(pnx_sp0 + (-32), (uint32_t)(t10));
     t12 = (uint32_t)(int16_t)xi_ld16(pnx_sp0 + (-6));
     xi_st32(pnx_sp0 + (-36), (uint32_t)(t12));
     t13 = (uint32_t)(int16_t)xi_ld16(pnx_sp0 + (-8));
     xi_st32(pnx_sp0 + (-40), (uint32_t)(t13));
-    (mojishadow(t13, t12, t10, 0u, 0u, (pnx_esp - 0x10u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    pnx_gcall_at(pnx_esp, 0x10129f00u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t13), (uint32_t)(uintptr_t)(t12), (uint32_t)(uintptr_t)(t10));
     *out_ebx = in_ebx;
     *out_edi = in_edi;
     return;

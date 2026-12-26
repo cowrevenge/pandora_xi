@@ -11,7 +11,6 @@
 
 void cloth_skin_apply(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t arg_0x14, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -133,7 +132,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x54u);
             xi_st32(pnx_sp0 + (-64), (uint32_t)(edi - 0xcu));
             xi_st32(pnx_sp0 + (-68), (uint32_t)(edi));
             *out_ecx = edi - 0xcu;
-            t34 = VCalibrate2_fn_10026eb0(XI_CAST(uint32_t *, edi), edi - 0xcu, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+            t34 = VCalibrate2_fn_10026eb0(XI_CAST(uint32_t *, edi), edi - 0xcu, out_eax, (uint32_t *)(uintptr_t)(out_edx));
             t35 = (*out_ecx);
             xi_st32(pnx_sp0 + (-72), (uint32_t)(edi + 0xcu));
             pnx_esp = pnx_sp0_src - 0x3cu;
@@ -183,7 +182,7 @@ L_1002354b: ;
             xi_st32(pnx_sp0 + (-68), (uint32_t)(ebp + 0x18u));
             *out_eax = ebp + 0xcu;
             *out_ecx = ebp + 0x18u;
-            t44 = VCalibrate2_fn_10026eb0(XI_CAST(uint32_t *, ebp + 0x18u), ebp + 0xcu, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+            t44 = VCalibrate2_fn_10026eb0(XI_CAST(uint32_t *, ebp + 0x18u), ebp + 0xcu, out_eax, (uint32_t *)(uintptr_t)(out_edx));
             t45 = (*out_ecx);
             xi_st32(pnx_sp0 + (-72), (uint32_t)(ebp + 0x24u));
             pnx_esp = pnx_sp0_src - 0x3cu;
@@ -403,7 +402,7 @@ L_10023463: ;
         xi_st32(pnx_sp0 + (-80), (uint32_t)(arg1));
         *out_eax = t27;
         pnx_esp = pnx_sp0_src - 0x44u;
-    t28 = (uint32_t)(uintptr_t)((cloth_solver_step(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, t27, arg3, arg4, t26, ebx, edi, in_esi, in_fswx, ebp, ebx, edi, in_esi, (pnx_esp - 0x18u), arg1, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
+    t28 = (uint32_t)(uintptr_t)((cloth_solver_step(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, t27, arg3, arg4, t26, ebx, edi, in_esi, in_fswx, ebp, ebx, edi, in_esi, (pnx_esp - 0x18u), arg1, pnx_st, pnx_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
         eax = t28;
         loc_30 = xi_ld32(pnx_sp0 + (-48));
         loc_34 = xi_ld32(pnx_sp0 + (-52));
@@ -412,7 +411,7 @@ L_10023463: ;
     }
     xi_st32(pnx_sp0 + (-64), (uint32_t)(arg4));
     pnx_esp = pnx_sp0_src - 0x3cu;
-    (cloth_skin_apply_step_sceVu0Normalize(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), arg4, ebp, ebx, edi, in_esi, in_zf, ebx, edi, in_esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    (cloth_skin_apply_step_sceVu0Normalize(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), arg4, ebp, ebx, edi, in_esi, in_zf, ebx, edi, in_esi, (pnx_esp - 0x8u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     *out_ebx = xi_ld32(pnx_sp0 + (-48));
     *out_esi = xi_ld32(pnx_sp0 + (-56));
     *out_edi = xi_ld32(pnx_sp0 + (-60));

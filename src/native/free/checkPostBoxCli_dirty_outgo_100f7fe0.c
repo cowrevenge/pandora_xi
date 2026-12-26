@@ -2,8 +2,10 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "checkPostBoxCli_dirty_outgo_100f7fe0.h"
 
-void checkPostBoxCli_dirty_outgo(uint32_t *param_1, uint32_t *out_eax)
+void checkPostBoxCli_dirty_outgo(uint32_t *param_1, uint32_t in_edi, uint32_t *out_eax, uint32_t *out_esi)
 {
+*out_esi = in_edi;
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */

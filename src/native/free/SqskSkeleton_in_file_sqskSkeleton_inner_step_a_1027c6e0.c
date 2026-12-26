@@ -31,7 +31,7 @@ L_1027c6f4: ;
         *out_ecx = ecx;
         *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t1 = (SqskSkeleton_in_file_sqskSkeleton_shared_step_a(XI_CAST(uint32_t *, edx), &pnx_callee_eax), 0u);
+        t1 = (SqskSkeleton_in_file_sqskSkeleton_shared_step_a(edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx)), pnx_callee_eax);
         t2 = (*out_ecx);
         t3 = (*out_edx);
         if ((int32_t)t1 <= (int32_t)esi)

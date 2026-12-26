@@ -85,7 +85,7 @@ L_100e0798: ;
 E_100e0798:
     *out_edx = arg3 + 4u;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    (gcInitBlack_do_game_do_FindByNormalizedName_shared_step(XI_CAST(uint32_t *, arg3 + 4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (gcInitBlack_do_game_do_FindByNormalizedName_shared_step(XI_CAST(uint32_t *, arg3 + 4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
     t2 = (*out_edx);
     edx = t2;
     goto L_100e07a1;

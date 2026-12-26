@@ -9,7 +9,6 @@
 
 uint32_t XiSkeletonActor_XiSkeletonActor_update_turn_to_menu_target(struct XiSkeletonActor *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x3cu;
 double d20;
@@ -82,7 +81,7 @@ double d20;
                 ecx = (XI_GLOBAL(uint32_t, 0x1057876cu));
                 xi_st32(pnx_sp0 + (-32), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x40u);
-                t1 = (CTkInputCtrl_fn_10159c80(XI_CAST(uint32_t *, ecx), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), &pnx_callee_eax), 0u);
+                t1 = (CTkInputCtrl_fn_10159c80(XI_CAST(uint32_t *, ecx), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), out_eax), (*out_eax));
                 if ((uint8_t)t1 == 0u)
                 {
                     esi = in_esi;

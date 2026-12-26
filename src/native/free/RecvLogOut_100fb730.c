@@ -168,7 +168,7 @@ E_100fb778:
         *out_ecx = (uint32_t)(uintptr_t)(self);
         *out_edx = in_edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-        t10 = (XiErrDispose(0xfa2u, eax, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t10 = (XiErrDispose(0xfa2u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t11 = (*out_ecx);
         t12 = (*out_edx);
         eax = t10;
@@ -183,7 +183,7 @@ E_100fb76c:
         *out_ecx = (uint32_t)(uintptr_t)(self);
         *out_edx = in_edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-        t7 = (XiErrDispose(0xfa6u, eax, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t7 = (XiErrDispose(0xfa6u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t8 = (*out_ecx);
         t9 = (*out_edx);
         eax = t7;

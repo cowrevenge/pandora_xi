@@ -244,7 +244,7 @@ E_102dbc76:
     xi_st32(pnx_sp0 + (-624), (uint32_t)(0x102dbb5bu));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x284u);
 
-    *out_eax = pnx_gcall(0x102ed879u, 0x7u, (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)(XI_CAST(unsigned char *, ecx)), (uint32_t)(uintptr_t)(edx), 1u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-436))));
+    *out_eax = D3DX_jpeg_start_decompress(0u, XI_CAST(unsigned char *, ecx), (uint32_t)(pnx_sp0_src + (uint32_t)(-436)), (*out_eax), in_ebp, ebx, edi, edx, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t20 = (*out_edx);
     edx = t20;
 E_102dbc8c:

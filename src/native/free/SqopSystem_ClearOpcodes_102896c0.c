@@ -69,6 +69,6 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         edx = t7;
     }
     pnx_esp = pnx_sp0_src - 0x8u;
-    (SqopSystem_Init(XI_CAST(uint32_t *, arg1)), 0u);
+    (SqopSystem_Init(arg1, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx)), pnx_callee_eax);
     return;
 }

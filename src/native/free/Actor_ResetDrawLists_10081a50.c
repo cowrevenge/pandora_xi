@@ -3,16 +3,18 @@
 #include "Actor_ResetDrawLists_10081a50.h"
 #include "XiActorHandle_SetActor_100814f0.h"
 
-void Actor_ResetDrawLists(uint32_t in_eax, uint32_t *out_edx)
+void Actor_ResetDrawLists(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
+*out_eax = (uint32_t)(0u);
+*out_ecx = (uint32_t)(0u);
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     XI_GLOBAL(uint32_t, 0x1047d578u) = (uint32_t)(0);
 ;
-      (XiActorHandle_SetActor(XI_CAST(unsigned char *, 273143296u), 0u, (*out_edx), &pnx_callee_edx), 0u);
+      (XiActorHandle_SetActor(XI_CAST(unsigned char *, 273143296u), 0u, (*out_edx), out_edx), 0u);
       XI_GLOBAL(uint32_t, 0x1048a358u) = (uint32_t)(0);
 ;
       XI_GLOBAL(uint32_t, 0x1048a368u) = (uint32_t)(0);

@@ -6,15 +6,13 @@
 void YkWndItemCtrlSeed_rebuild_help_for_seed(uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
 *out_ecx = (XI_GLOBAL(uint32_t, 0x10666e30u));
-*out_eax = FaqHelp_Rebuild(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), 0u, 3u, 18u, 0u, in_ebp, in_ebx, in_edi, in_esi, in_ebp, in_edi, in_esi, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+*out_eax = FaqHelp_Rebuild(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), 0u, 3u, 18u, 0u, in_ebp, in_ebx, in_edi, in_esi, in_ebp, in_edi, in_esi, (pnx_esp - 0x14u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
 return;
 /* COW_LIFTED END */
 }

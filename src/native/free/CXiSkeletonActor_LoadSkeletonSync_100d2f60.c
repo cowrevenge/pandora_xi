@@ -942,7 +942,7 @@ E_100d3005:
     *out_eax = eax;
     *out_edx = t18;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x58u);
-    t19 = (uint32_t)(uintptr_t)((free_SetupSkeletonCallBack_100d0d40((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t18, t17, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t19 = (uint32_t)(uintptr_t)((free_SetupSkeletonCallBack_100d0d40((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t18, t17, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
     t20 = (*out_edx);
     eax = t19;
     edx = t20;
@@ -2214,7 +2214,7 @@ E_100d38be:
     *out_eax = t375;
     *out_edx = t374;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x58u);
-    t376 = (uint32_t)(uintptr_t)((free_SetupSkeletonCallBack_100d0d40((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t375, t374, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t376 = (uint32_t)(uintptr_t)((free_SetupSkeletonCallBack_100d0d40((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t375, t374, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
     t377 = (*out_edx);
     eax = t376;
     edx = t377;
@@ -2464,7 +2464,7 @@ E_100d3eb5:
 E_100d3ebd:
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x58u);
-    t416 = (uint32_t)(uintptr_t)((CXiSkeletonActor_ChoosePendingPartStep((uint32_t)(uintptr_t)(self), eax, esi, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t416 = (uint32_t)(uintptr_t)((CXiSkeletonActor_ChoosePendingPartStep((uint32_t)(uintptr_t)(self), eax, esi, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
     eax = t416;
 E_100d3ec4:
     *out_ebx = xi_ld32(pnx_sp0 + (-76));
@@ -2588,7 +2588,7 @@ E_100d3934:
     *out_eax = t296;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x58u);
-    t298 = (uint32_t)(uintptr_t)((free_SetupSkeletonCallBack_100d0d40((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t297, t296, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t298 = (uint32_t)(uintptr_t)((free_SetupSkeletonCallBack_100d0d40((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t297, t296, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
     t299 = (*out_edx);
     eax = t298;
     edx = t299;

@@ -7,9 +7,7 @@
 void gcLoginGetIsZoneChange(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
 *out_eax = (XI_GLOBAL(uint32_t, 0x104dfd98u));
 
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -22,7 +20,7 @@ void gcLoginGetIsZoneChange(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *o
         if (-1 < cVar1) {
           bVar2 = KmItem_fn_100fc160();
           if ((bVar2 & 0x44) == 0x44) {
-            gcZoneFlgOrSet(128u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+            gcZoneFlgOrSet(128u, 0u, 0u, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx, out_edx);
             *out_eax = (uint32_t)(1); return;
           }
         }

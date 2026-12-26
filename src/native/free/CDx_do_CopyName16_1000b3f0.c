@@ -61,7 +61,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x34u);
         xi_st32(pnx_sp0 + (-48), (uint32_t)(eax));
         *out_edx = arg3;
         pnx_esp = pnx_sp0_src - 0x14u;
-    t4 = (uint32_t)(uintptr_t)((CDx_do_CopyName16_step_GetRenderTargetTop(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, arg2, arg3, arg4, arg5, arg6, arg7, in_fswx, in_esi, (pnx_esp - 0x20u), arg3, arg4, arg5, arg6, arg7, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
+    t4 = (uint32_t)(uintptr_t)((CDx_do_CopyName16_step_GetRenderTargetTop(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, arg2, arg3, arg4, arg5, arg6, arg7, in_fswx, in_esi, (pnx_esp - 0x20u), arg3, arg4, arg5, arg6, arg7, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax));
         t5 = (*out_edx);
         eax = t4;
         edx = t5;

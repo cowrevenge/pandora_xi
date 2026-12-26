@@ -2,8 +2,11 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_windowps_OnKeyDown_step_TestBit64_inner_step_10193a40.h"
 
-void menu_windowps_OnKeyDown_step_TestBit64_inner_step(uint32_t param_1, uint32_t param_2, uint32_t param_3)
+void menu_windowps_OnKeyDown_step_TestBit64_inner_step(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t *out_ecx, uint32_t *out_edx)
 {
+*out_ecx = param_1;
+*out_edx = (uint32_t)(param_2);
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */

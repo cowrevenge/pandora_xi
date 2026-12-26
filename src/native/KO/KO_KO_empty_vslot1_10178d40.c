@@ -8,7 +8,6 @@ void KO_KO_empty_vslot1(struct KO *self, uint32_t arg1, uint32_t in_edx, uint32_
 {
     uint32_t pnx_callee_af = 0u;
     uint32_t pnx_callee_cf = 0u;
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_of = 0u;
@@ -38,10 +37,10 @@ L_10178d53: ;
     *out_eax = eax;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (ZoneMap_TeardownStep(XI_PTRP(unsigned char *, self), 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x4u), &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), 0u);
+    t1 = (ZoneMap_TeardownStep(XI_PTRP(unsigned char *, self), 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x4u), &pnx_callee_af, &pnx_callee_cf, out_eax, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), (*out_eax));
     t2 = (*out_edx);
     *out_edx = t2;
-    t3 = (EffectOffscreen_FreeSplineSet(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)(self) + 0x3959cu), 0u, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t3 = (EffectOffscreen_FreeSplineSet(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)(self) + 0x3959cu), 0u, (pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t4 = (*out_edx);
     eax = t3;
     edx = t4;

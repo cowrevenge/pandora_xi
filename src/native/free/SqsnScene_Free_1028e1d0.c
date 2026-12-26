@@ -53,7 +53,7 @@ uint32_t eax;
     {
         eax = (XI_GLOBAL(uint32_t, 0x103ba68cu));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        (SqgxTexture_FreeSlot((unsigned char *)(uintptr_t)(uintptr_t)(self), eax, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx)), 0u);
+        (SqgxTexture_FreeSlot((unsigned char *)(uintptr_t)(uintptr_t)(self), eax, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx)), pnx_callee_eax);
         t1 = (*out_ecx);
         t2 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x103ba68cu) = (uint32_t)(0xffffffffu);

@@ -15,7 +15,7 @@ uint32_t eax;
     uint32_t t2;
     uint32_t t3;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (gcFriendStatusGet(XI_CAST(uint32_t *, arg3), &pnx_callee_eax), 0u);
+    t1 = (gcFriendStatusGet(XI_CAST(uint32_t *, arg3), &pnx_callee_eax), pnx_callee_eax);
     xi_st32(XI_PTR(unsigned char *, arg2) + (104), (uint32_t)((uint8_t)t1));
     if ((uint8_t)t1 > 4u) goto L_101eae44;
     eax = (uint8_t)t1;

@@ -29,7 +29,7 @@ L_1022b296: ;
         *out_ecx = ecx;
         *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t1 = (XiEvent_CodeDeliveryBox_touch_globals_helper(&pnx_callee_eax), 0u);
+        t1 = (XiEvent_CodeDeliveryBox_touch_globals_helper(&pnx_callee_eax), pnx_callee_eax);
         t2 = (*out_ecx);
         t3 = (*out_edx);
         xi_st16(XI_PTR(unsigned char *, esi) + (0), (uint16_t)((uint16_t)(xi_ld16(XI_PTR(unsigned char *, esi) + (0)) - (uint16_t)t1)));
@@ -51,7 +51,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         goto L_1022b296;
     }
     pnx_esp = pnx_sp0_src - 0x4u;
-    t4 = (NetCellFont_FindTimerKind10(&pnx_callee_eax), 0u);
+    t4 = (NetCellFont_FindTimerKind10(&pnx_callee_eax), pnx_callee_eax);
     t5 = (*out_ecx);
     t6 = (*out_edx);
     if (t4 == 0u) goto L_1022b2df;

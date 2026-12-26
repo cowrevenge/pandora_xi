@@ -53,7 +53,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x1cu);
         *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(4));
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0xcu;
-        t3 = (png_get_uint_32(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(4))), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t3 = (png_get_uint_32((uint32_t)(pnx_sp0_src + (uint32_t)(4)), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
         t4 = (*out_edx);
         t5 = t3 != xi_ld32(XI_PTR(unsigned char *, arg1) + (272));
         eax = t5;

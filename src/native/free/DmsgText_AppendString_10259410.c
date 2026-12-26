@@ -66,7 +66,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t3 = (*out_ecx);
     t4 = (*out_edx);
     *out_edx = t4;
-    (DmsgText_IsEmpty(XI_CAST(uint32_t *, t3), &pnx_callee_eax), 0u);
+    (DmsgText_IsEmpty(XI_CAST(uint32_t *, t3), &pnx_callee_eax), pnx_callee_eax);
     t5 = (*out_edx);
     *out_edx = t5;
     return;

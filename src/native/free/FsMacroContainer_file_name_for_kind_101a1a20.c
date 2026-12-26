@@ -6,7 +6,6 @@
 
 uint32_t FsMacroContainer_file_name_for_kind(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -25,7 +24,7 @@ uint32_t eax;
 L_101a1a2d: ;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (TextInputFiles_McrEntryCtor(edi, &pnx_callee_eax), 0u);
+    (TextInputFiles_McrEntryCtor(edi, out_eax), (*out_eax));
     t1 = (*out_edx);
     if (ebx != 1u)
     {
@@ -37,9 +36,9 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     edx = t1;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0xcu;
-    (TextInputFiles_McrEntryCtor((uint32_t)(uintptr_t)(self + 0x2048u), &pnx_callee_eax), 0u);
+    (TextInputFiles_McrEntryCtor((uint32_t)(uintptr_t)(self + 0x2048u), out_eax), (*out_eax));
     t2 = (*out_edx);
-    (TextInputFiles_McrEntryCtor((uint32_t)(uintptr_t)(self + 0x21d0u), &pnx_callee_eax), 0u);
+    (TextInputFiles_McrEntryCtor((uint32_t)(uintptr_t)(self + 0x21d0u), out_eax), (*out_eax));
     xi_st32(self + (0), (uint32_t)(0x103372f4u));
     xi_st32(self + (7604), (uint32_t)(0u));
     xi_st32(self + (7608), (uint32_t)(0u));
@@ -68,12 +67,12 @@ L_101a1aa6: ;
         *out_eax = eax;
         *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1dbcu);
         pnx_esp = pnx_sp0_src - 0xcu;
-    t3 = (uint32_t)(uintptr_t)((FsUserDataArchive_registerUserData_UlPcPciPF13FS_LOADRESULTPv_v(XI_CAST(unsigned char *, ecx), 1u, 0u, 0x1037aa40u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1dbcu), 4u, 0x101a23d0u, (uint32_t)(uintptr_t)(self), 0u, (pnx_esp - 0x24u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t3 = (uint32_t)(uintptr_t)((FsUserDataArchive_registerUserData_UlPcPciPF13FS_LOADRESULTPv_v(XI_CAST(unsigned char *, ecx), 1u, 0u, 0x1037aa40u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1dbcu), 4u, 0x101a23d0u, (uint32_t)(uintptr_t)(self), 0u, (pnx_esp - 0x24u), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
         t4 = (*out_edx);
         *out_edx = t4;
-        (FsUserDataArchive_registerUserData_UlPcPciPF13FS_LOADRESULTPv_v(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10662db0u))), 1u, 0u, 0x1037aa38u, (uint32_t)(uintptr_t)(self + 0x1dc6u), 0x140u, 0x101a2410u, (uint32_t)(uintptr_t)(self), 0u, (pnx_esp - 0x24u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (FsUserDataArchive_registerUserData_UlPcPciPF13FS_LOADRESULTPv_v(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10662db0u))), 1u, 0u, 0x1037aa38u, (uint32_t)(uintptr_t)(self + 0x1dc6u), 0x140u, 0x101a2410u, (uint32_t)(uintptr_t)(self), 0u, (pnx_esp - 0x24u), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t5 = (*out_edx);
-        (FsUserDataArchive_registerUserData_UlPcPciPF13FS_LOADRESULTPv_v(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10662db0u))), 1u, 0u, 0x1037aa2cu, (uint32_t)(uintptr_t)(self + 0x1f06u), 0x140u, 0x101a2440u, (uint32_t)(uintptr_t)(self), 0u, (pnx_esp - 0x24u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (FsUserDataArchive_registerUserData_UlPcPciPF13FS_LOADRESULTPv_v(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10662db0u))), 1u, 0u, 0x1037aa2cu, (uint32_t)(uintptr_t)(self + 0x1f06u), 0x140u, 0x101a2440u, (uint32_t)(uintptr_t)(self), 0u, (pnx_esp - 0x24u), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     }
     xi_st32(self + (8644), (uint32_t)(0xffffffffu));
     return (uint32_t)(uintptr_t)(self);

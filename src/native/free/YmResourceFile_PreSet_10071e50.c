@@ -32,7 +32,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x30u);
     t1 = (*out_edx);
     xi_st32(pnx_sp0 + (-32), (uint32_t)(0u));
     *out_edx = t1;
-    t2 = (ResourceIter_FindNext((uint32_t)(pnx_sp0_src + (uint32_t)(-28)), 0u, in_esi, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t2 = (ResourceIter_FindNext((uint32_t)(pnx_sp0_src + (uint32_t)(-28)), 0u, in_esi, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
     t3 = (*out_edx);
     if (t2 == 0u)
     {
@@ -44,11 +44,11 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x30u);
 L_10071e72: ;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x1cu;
-    (YmGenerater_fn_10048220(0u, XI_CAST(struct YmGenerater *, eax), in_ebp, in_edi, edx, in_esi, in_edi, in_esi, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    (YmGenerater_fn_10048220(0u, XI_CAST(struct YmGenerater *, eax), in_ebp, in_edi, edx, in_esi, in_edi, in_esi, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
     t4 = (*out_edx);
     xi_st32(pnx_sp0 + (-32), (uint32_t)(0u));
     *out_edx = t4;
-    t5 = (ResourceIter_FindNext((uint32_t)(pnx_sp0_src + (uint32_t)(-28)), 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t5 = (ResourceIter_FindNext((uint32_t)(pnx_sp0_src + (uint32_t)(-28)), 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
     t6 = (*out_edx);
     if (t5 != 0u)
     {

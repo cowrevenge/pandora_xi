@@ -5,7 +5,6 @@
 
 uint32_t item_info_format_imbue_puzzle_line_step_item_parse_augments_a(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -49,7 +48,7 @@ L_1013b1fe: ;
     xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-20))));
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-20));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x20u);
-    t9 = item_parse_augments((uint32_t)(pnx_sp0_src + (uint32_t)(-20)), arg4, 0u, 0u, 0u, 0u, in_esi, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx);
+    t9 = item_parse_augments((uint32_t)(pnx_sp0_src + (uint32_t)(-20)), arg4, 0u, 0u, 0u, 0u, in_esi, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx);
     return t9;
 L_1013b1d9: ;
     t5 = xi_ld32(XI_PTR(unsigned char *, arg3) + (5376));

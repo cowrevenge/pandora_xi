@@ -618,7 +618,7 @@ E_10218a3e:
     *out_edx = (uint32_t)(int16_t)xi_ld16(self + (592));
     t112 = xi_ld16(self + (592));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x58u);
-    t113 = (uint32_t)(uintptr_t)((FaqWndMainW_FaqWndMainW_drawFinalPage_shared_step((uint32_t)(uintptr_t)(self), t111), 0u));
+    t113 = (uint32_t)(uintptr_t)((FaqWndMainW_FaqWndMainW_drawFinalPage_shared_step((uint32_t)(uintptr_t)(self), t111, &pnx_callee_esi), 0u));
     t114 = (*out_edx);
     if ((XI_GLOBAL(uint32_t, 0x104e1d4cu)) == 0u)
     {

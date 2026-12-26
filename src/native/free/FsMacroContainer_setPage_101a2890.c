@@ -28,13 +28,13 @@ L_101a28c8: ;
 L_101a28ca: ;
         t1 = (uint32_t)((int32_t)(xi_ld32(self + (7612)) - (uint32_t)((int32_t)xi_ld32(self + (7612)) >> 0x1fu)) >> 1u);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        (FsMacroContainer_incrementPage((unsigned char *)(uintptr_t)(uintptr_t)(self), t1, 0x103d3c84u, 0u, 0u, 0u, 0u, edi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_edx), 0u);
+        (FsMacroContainer_incrementPage((unsigned char *)(uintptr_t)(uintptr_t)(self), t1, 0x103d3c84u, 0u, 0u, 0u, 0u, edi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_edx), pnx_callee_eax);
         t2 = xi_ld32(self + (7616));
         xi_st32(self + (7608), (uint32_t)(edi));
         t3 = edi + t2 * 0x14u;
         xi_st32(self + (7612), (uint32_t)(t3));
         t4 = (uint32_t)((int32_t)(t3 - (uint32_t)((int32_t)t3 >> 0x1fu)) >> 1u);
-        (FsMacroContainer_FsMacroContainer_reload_user_data((struct FsMacroContainer *)(uintptr_t)(uintptr_t)(self), t4, 0x103d3c84u, 0u, 0u, 0u, 0u, 0u, edi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_edx), 0u);
+        (FsMacroContainer_FsMacroContainer_reload_user_data((struct FsMacroContainer *)(uintptr_t)(uintptr_t)(self), t4, 0x103d3c84u, 0u, 0u, 0u, 0u, 0u, edi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_edx), pnx_callee_eax);
     }
     return xi_ld32(self + (7608));
 L_101a28b8: ;

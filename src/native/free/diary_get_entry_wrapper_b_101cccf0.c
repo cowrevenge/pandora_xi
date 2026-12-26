@@ -12,7 +12,7 @@ uint32_t eax;
     uint32_t t2;
 
     *out_edx = in_edx;
-    t1 = (uint32_t)(uintptr_t)((diary_get_entry((uint32_t)(uintptr_t)(self), arg1, &pnx_callee_eax), 0u));
+    t1 = (uint32_t)(uintptr_t)((diary_get_entry((uint32_t)(uintptr_t)(self), arg1, &pnx_callee_eax), pnx_callee_eax));
     t2 = (*out_edx);
     if (t1 != 0u)
     {

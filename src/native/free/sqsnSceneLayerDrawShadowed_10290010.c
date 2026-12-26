@@ -120,7 +120,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
     t4 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t3) + (24)) + xi_ld32(XI_PTR(unsigned char *, t2 * 0x2cu + xi_ld32(XI_PTR(unsigned char *, t3) + (72)) + 8u)) * 0xcu + 4u));
     *out_ecx = t4;
     pnx_esp = pnx_sp0_src - 0x18u;
-    *out_eax = (sqgxMatrixCamera(t4, eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = (sqgxMatrixCamera(t4, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t5 = (*out_ecx);
     if (xi_ld32(XI_PTR(unsigned char *, t2 * 0x2cu + xi_ld32(XI_PTR(unsigned char *, t3) + (72)) + 4u)) != 0u)
     {
@@ -376,7 +376,7 @@ E_1029025d:
                                 t30 = xi_ld32(XI_PTR(unsigned char *, esi) + (24));
                                 t31 = xi_ld32(XI_PTR(unsigned char *, ebp + xi_ld32(XI_PTR(unsigned char *, esi) + (72)) + 8u));
                                 pnx_esp = pnx_sp0_src - 0x1cu;
-                                t32 = (sqgxMatrixCamera(t29, eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                                t32 = (sqgxMatrixCamera(t29, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                                 t33 = (*out_ecx);
                                 t34 = (*out_edx);
                                 pnx_esp = pnx_sp0_src - 0x4u;

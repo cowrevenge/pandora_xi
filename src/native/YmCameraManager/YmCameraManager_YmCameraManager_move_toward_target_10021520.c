@@ -9,7 +9,6 @@
 
 void YmCameraManager_YmCameraManager_move_toward_target(struct YmCameraManager *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, float arg_0x8, float arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x30u;
 double d1;
@@ -46,13 +45,13 @@ double d1;
         *out_eax = arg1;
         *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x34u);
-        t2 = (Camera_SetTargetIfMoved(XI_PTRP(unsigned char *, self), arg1, in_edi, in_esi, 0u, (pnx_esp - 0x8u), pnx_st, pnx_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t2 = (Camera_SetTargetIfMoved(XI_PTRP(unsigned char *, self), arg1, in_edi, in_esi, 0u, (pnx_esp - 0x8u), pnx_st, pnx_top, 0u, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t3 = (*out_ecx);
         t4 = (*out_edx);
         xi_st32(pnx_sp0 + (-28), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x44u));
         xi_st32(pnx_sp0 + (-32), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x50u));
         *out_edx = t4;
-        t5 = (YmCameraManager_YmCameraManager_wraps_PossibleCollisionSphere((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x50u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x44u), eax, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t5 = (YmCameraManager_YmCameraManager_wraps_PossibleCollisionSphere((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x50u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x44u), (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t6 = (*out_edx);
         d7 = xi_fpop(pnx_st, pnx_top);
         d8 = (double)arg_0x8;
@@ -71,7 +70,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x34u);
             *out_eax = eax;
             *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-16));
             pnx_esp = pnx_sp0_src - 0x18u;
-            t9 = (vec3_sub(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-16))), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)(self) + 0x50u), XI_CAST(uint32_t *, (uint32_t)(uintptr_t)(self) + 0x44u)), 0u);
+            t9 = (vec3_sub((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x50u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x44u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
             t10 = (*out_ecx);
             xi_st32(pnx_sp0 + (-4), (uint32_t)(0x3f800000u));
             xi_st32(pnx_sp0 + (-40), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));

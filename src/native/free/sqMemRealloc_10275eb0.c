@@ -177,7 +177,7 @@ E_10275f2e:
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x14u;
 
-    t4 = (SqMem_ClassifyBlock(XI_CAST(uint32_t *, loc_18), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t4 = (SqMem_ClassifyBlock(loc_18, (uint32_t *)(uintptr_t)(out_eax)), 0u);
     t5 = (*out_ecx);
     t6 = (*out_edx);
     eax = t4;

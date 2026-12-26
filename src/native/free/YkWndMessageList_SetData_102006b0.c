@@ -97,7 +97,7 @@ L_10200725: ;
     xi_st32(pnx_sp0 + (-112), (uint32_t)(t4));
     *out_esi = esi;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x74u);
-    (YkWndList_SetItem((unsigned char *)(uintptr_t)(uintptr_t)(self), t4, t5, 1u, edx, esi, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    (YkWndList_SetItem((unsigned char *)(uintptr_t)(uintptr_t)(self), t4, t5, 1u, edx, esi, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
     *out_esi = in_esi;
     return;
 }

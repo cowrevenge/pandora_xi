@@ -6,7 +6,6 @@
 void png_global_state_routine(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
 *out_eax = (XI_GLOBAL(uint32_t, 0x1066942cu));
 
@@ -17,7 +16,7 @@ void png_global_state_routine(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t 
     if ((XI_GLOBAL(uint32_t, 0x1066942cu)) != 0) {
         cVar1 = xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1066942cu))) + (-1));
         if ((cVar1 == '\0') || (cVar1 == -1)) {
-          operator_delete((XI_GLOBAL(uint32_t, 0x1066942cu)) + -1, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx);
+          operator_delete((XI_GLOBAL(uint32_t, 0x1066942cu)) + -1, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx);
         }
         else {
           xi_st8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1066942cu))) + (-1), (uint8_t)(cVar1 + -1));

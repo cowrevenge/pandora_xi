@@ -39,7 +39,7 @@ uint32_t eax;
 L_10108407: ;
         *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t1 = (debug_hex_dump_with_address(esi, XI_CAST(unsigned char *, edi), 0u, 0u, 0u, eax, 0u, 0u, edi, esi, 0u, 0u, 0u, 0u, 0u, 0u, edi, esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        t1 = (debug_hex_dump_with_address(esi, XI_CAST(unsigned char *, edi), 0u, 0u, 0u, eax, 0u, 0u, edi, esi, 0u, 0u, 0u, 0u, 0u, 0u, edi, esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
         t2 = (*out_edx);
         if (xi_ld32(XI_PTR(unsigned char *, esi) + (4)) != 0u)
         {

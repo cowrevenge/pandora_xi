@@ -95,7 +95,7 @@ L_1026e52a: ;
         t9 = esi + (XI_GLOBAL(uint32_t, 0x1099aed0u));
         *out_ecx = ecx;
         pnx_esp = pnx_sp0_src - 0xcu;
-        (StAvatar_InitModel(XI_CAST(uint32_t *, t9), esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (StAvatar_InitModel(XI_CAST(uint32_t *, t9), esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
         t10 = (*out_ecx);
         if (edi != 1u)
         {

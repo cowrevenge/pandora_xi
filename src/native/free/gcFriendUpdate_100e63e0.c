@@ -287,7 +287,7 @@ E_100e6560:
                                 *out_edi = 0u;
                                 *out_eax = eax;
                                 pnx_esp = pnx_sp0_src - 0x20u;
-                                t20 = (gcCacheGetQueryIdInfoArea((uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                                t20 = (gcCacheGetQueryIdInfoArea((uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                                 eax = t20;
 E_100e6565:
                                 t21 = (XI_GLOBAL(uint32_t, 0x104df770u));

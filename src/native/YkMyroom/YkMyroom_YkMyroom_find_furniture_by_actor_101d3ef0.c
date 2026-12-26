@@ -30,7 +30,7 @@ L_101d3f0a: ;
     ecx = xi_ld32(XI_PTR(unsigned char *, edi) + (0));
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (YkFurniture_YkFurniture_get_third_actor_model(ecx, &pnx_callee_eax), 0u);
+    t1 = (YkFurniture_YkFurniture_get_third_actor_model(ecx, &pnx_callee_eax), pnx_callee_eax);
     t2 = (*out_edx);
     if (arg1 == t1) goto L_101d3f3a;
     eax = t1;

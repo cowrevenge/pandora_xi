@@ -19,21 +19,21 @@ uint32_t t1;
     if (arg3 == 1u) goto L_101fa6aa;
     if (arg3 != 2u) goto L_101fa6e5;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (ReqConquest(0x101fa7c0u, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t1 = (ReqConquest(0x101fa7c0u, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
     if ((uint8_t)t1 == 0u) goto L_101fa6e5;
     XI_GLOBAL(uint8_t, 0x106637a9u) = (uint8_t)(0u);
 ;
     return;
 L_101fa6aa: ;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t2 = (ReqCliStatus(0x101fa6f0u, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t2 = (ReqCliStatus(0x101fa6f0u, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
     if ((uint8_t)t2 == 0u) goto L_101fa6e5;
     XI_GLOBAL(uint8_t, 0x106637a8u) = (uint8_t)(0u);
 ;
     return;
 L_101fa6c3: ;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t3 = (send_0x112_battlefield_req(0x101fa6f0u, 0x101fa7c0u, 0u, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t3 = (send_0x112_battlefield_req(0x101fa6f0u, 0x101fa7c0u, 0u, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
     if ((uint8_t)t3 != 0u)
     {
         XI_GLOBAL(uint8_t, 0x106637a8u) = (uint8_t)(0u);

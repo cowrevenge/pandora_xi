@@ -6,6 +6,7 @@
 
 uint32_t sqshQuadMeshCalcVertexIndices_logic_small_x(uint32_t param1, uint32_t param2, uint32_t eax, uint32_t edx, uint32_t esi, uint32_t saved_esi, uint32_t *out_eax, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_esi = 0u;
 /* Original:
        mov eax, [esp+4]   -> eax = param1
@@ -18,7 +19,7 @@ uint32_t sqshQuadMeshCalcVertexIndices_logic_small_x(uint32_t param1, uint32_t p
     *out_eax = param1;
     *out_esi = param2;
 
-    *out_eax = (sqshQuadMeshCalcVertexIndices_logic_small(param1, XI_CAST(uint32_t *, param2)), 0u);
+    *out_eax = (sqshQuadMeshCalcVertexIndices_logic_small(param1, param2, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx), 0u);
 
     /* Original:
        push esi

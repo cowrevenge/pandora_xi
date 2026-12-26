@@ -13,7 +13,6 @@
 
 void XiEvent_CodeSetGameTime(unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x18u;
 uint32_t t1;
@@ -49,13 +48,13 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x1cu);
     XI_GLOBAL(uint8_t, 0x104886dau) = (uint8_t)(1u);
 ;
     *out_edx = t2;
-    t3 = (uint32_t)(uintptr_t)((XiEvent_getwork((uint32_t)(uintptr_t)(self), in_esi, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t3 = (uint32_t)(uintptr_t)((XiEvent_getwork((uint32_t)(uintptr_t)(self), in_esi, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
     t4 = (*out_ecx);
     t5 = (*out_edx);
     xi_st32(pnx_sp0 + (-20), (uint32_t)(t3));
     *out_ecx = t4;
     *out_edx = t5;
-    t6 = (XiDateTime_fn_1018be70(t3, &pnx_callee_eax), 0u);
+    t6 = (XiDateTime_fn_1018be70(t3, out_eax), (*out_eax));
     t7 = (*out_ecx);
     t8 = (*out_edx);
     XI_GLOBAL(uint8_t, 0x1065cb20u) = (uint8_t)(1u);

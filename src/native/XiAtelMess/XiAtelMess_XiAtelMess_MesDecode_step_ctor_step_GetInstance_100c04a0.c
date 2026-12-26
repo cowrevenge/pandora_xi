@@ -6,7 +6,6 @@
 
 uint32_t XiAtelMess_XiAtelMess_MesDecode_step_ctor_step_GetInstance(struct XiAtelMess *self, uint32_t arg1, uint32_t arg2, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -23,10 +22,10 @@ uint32_t eax;
     return arg2 & 0xffffff00u;
 L_100c04bd: ;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (CTkSocial_fn_10153ff0((pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = (CTkSocial_fn_10153ff0((pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t2 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0x14u;
-    t3 = TargetMenu_IndexOf_wrapper(0u, XI_CAST(unsigned char *, t1), arg2, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x754u), in_af, in_cf, in_df, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_esi, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t3 = TargetMenu_IndexOf_wrapper(0u, XI_CAST(unsigned char *, t1), arg2, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x754u), in_af, in_cf, in_df, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_esi, (pnx_esp - 0xcu), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     if ((uint8_t)t3 == 0u)
     {
         eax = t3;

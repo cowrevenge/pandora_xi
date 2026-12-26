@@ -13,12 +13,10 @@
 
 void gcZonePOLProc_do_gcZoneFlg(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x2730u;
@@ -262,7 +260,7 @@ E_100fab7b:
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x262cu;
-    t26 = net_cipher_encrypt(loc_2730, 0x550u, loc_2728, (uint32_t)(pnx_sp0_src + (uint32_t)(-10000)), loc_2720, loc_271c, 0u, in_ebp, in_ebx, edi, (*out_edx), 0u, (pnx_esp - 0x108u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    t26 = net_cipher_encrypt(loc_2730, 0x550u, loc_2728, (uint32_t)(pnx_sp0_src + (uint32_t)(-10000)), loc_2720, loc_271c, 0u, in_ebp, in_ebx, edi, (*out_edx), 0u, (pnx_esp - 0x108u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     t27 = (*out_edx);
     eax = t26;
     edx = t27;

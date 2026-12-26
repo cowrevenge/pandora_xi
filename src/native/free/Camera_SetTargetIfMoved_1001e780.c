@@ -7,7 +7,6 @@
 
 void Camera_SetTargetIfMoved(unsigned char *self, uint32_t arg1, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x28u;
 double d5;
@@ -27,7 +26,7 @@ double d5;
     xi_st32(pnx_sp0 + (-36), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
     *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-16));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x2cu);
-    (vec3_sub(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-16))), XI_CAST(uint32_t *, arg1), (uint32_t *)(uintptr_t)(uintptr_t)(self + 0x44u)), 0u);
+    (vec3_sub((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), arg1, (uint32_t)(uintptr_t)(self + 0x44u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t1 = (*out_ecx);
     xi_st32(pnx_sp0 + (-40), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
     *out_ecx = t1;
@@ -50,7 +49,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x2cu);
         xi_st32(pnx_sp0 + (-32), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x50u));
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0x24u;
-    t6 = (uint32_t)(uintptr_t)(VCalibrate2_fn_10026eb0((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x50u), arg1, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)));
+    t6 = (uint32_t)(uintptr_t)(VCalibrate2_fn_10026eb0((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x50u), arg1, out_eax, (uint32_t *)(uintptr_t)(out_edx)));
         eax = t6;
     }
     return;

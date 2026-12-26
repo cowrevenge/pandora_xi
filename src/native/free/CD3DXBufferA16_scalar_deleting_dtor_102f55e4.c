@@ -23,7 +23,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
      * the call site, so use a thiscall-style helper.  The callee has no stack
      * arguments, so the pop convention is immaterial here.
      */
-    (CD3DXBufferA16_dtor((unsigned char *)(uintptr_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(self), 0u, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_edx), 0u);
+    (CD3DXBufferA16_dtor((unsigned char *)(uintptr_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(self), 0u, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_edx), pnx_callee_eax);
 
     /* test byte ptr [esp + 8], 1 / je
      *

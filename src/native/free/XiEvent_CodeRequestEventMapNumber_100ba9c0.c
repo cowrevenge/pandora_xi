@@ -55,7 +55,7 @@ E_100ba9e5:
     {
 E_100ba9e8:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-        (XiEvent_setwork((uint32_t)(uintptr_t)(self), 2u, eax, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (XiEvent_setwork((uint32_t)(uintptr_t)(self), 2u, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         xi_st16(self + (598), (uint16_t)((uint16_t)(xi_ld16(self + (598)) + 4u)));
     }
 L_100ba9ff: ;

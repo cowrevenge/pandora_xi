@@ -33,7 +33,7 @@ uint32_t eax;
         *out_ecx = ecx;
         *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t1 = (CTkMenuWind_OpenMpStatusMenu_inner_step_shared_step_a(&pnx_callee_eax), 0u);
+        t1 = (CTkMenuWind_OpenMpStatusMenu_inner_step_shared_step_a(&pnx_callee_eax), pnx_callee_eax);
         t2 = (*out_ecx);
         t3 = (*out_edx);
         XI_GLOBAL(uint16_t, 0x1057825eu) = (uint16_t)((uint16_t)t1);

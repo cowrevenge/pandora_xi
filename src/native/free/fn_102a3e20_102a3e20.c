@@ -2,8 +2,15 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "fn_102a3e20_102a3e20.h"
 
-void fn_102a3e20(uint32_t param_1)
+void fn_102a3e20(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
+*out_edx = param_1;
+*out_ecx = 12u;
+*out_eax = 0u;
+*out_edi = (*out_edx);
+*out_eax = (uint32_t)(0x0u);
+*out_edx = (uint32_t)(param_1);
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */

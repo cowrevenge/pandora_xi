@@ -29,7 +29,7 @@ uint32_t eax;
 L_1001a3ef: ;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (KzMotionQueList_KzMotionQueList_CheckStatusQue(XI_CAST(struct KzMotionQueList *, edi), arg1, esi, eax, 0u, 0u, edi, (*out_edx), esi, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = (KzMotionQueList_KzMotionQueList_CheckStatusQue(XI_CAST(struct KzMotionQueList *, edi), arg1, esi, eax, 0u, 0u, edi, (*out_edx), esi, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
     t2 = (*out_edx);
     *out_edx = t2;
     t3 = (KzMotionQueList_set_weight_const(XI_CAST(uint32_t *, edi)), 0u);

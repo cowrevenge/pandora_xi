@@ -46,7 +46,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t6 = (search_menu_get_string_id(eax, &pnx_callee_eax), 0u);
+    t6 = (search_menu_get_string_id(eax, &pnx_callee_eax), pnx_callee_eax);
     t7 = (*out_ecx);
     t8 = (*out_edx);
     if (t6 == 0u) goto L_1020c22d;

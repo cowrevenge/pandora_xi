@@ -9,7 +9,6 @@
 
 uint32_t KaHelpMes_SetHelpMes(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t arg_0xa, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -171,7 +170,7 @@ L_10221193: ;
     t17 = (TargetMenu_CallIfNot3(loc_18, eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t18 = (*out_edx);
     *out_edx = t18;
-    t19 = (uint32_t)(uintptr_t)((KaHelpMes_SetDispBuffer(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), af, cf, in_df, in_ebp, ebx, edi, esi, of, pf, sf, zf, in_ebp, edi, esi, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
+    t19 = (uint32_t)(uintptr_t)((KaHelpMes_SetDispBuffer(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), af, cf, in_df, in_ebp, ebx, edi, esi, of, pf, sf, zf, in_ebp, edi, esi, (pnx_esp - 0x4u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
     t20 = (*out_edx);
     *out_ebx = xi_ld32(pnx_sp0 + (-8));
     *out_esi = xi_ld32(pnx_sp0 + (-16));

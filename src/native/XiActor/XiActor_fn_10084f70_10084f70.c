@@ -7,7 +7,6 @@
 void XiActor_fn_10084f70(uint32_t param_1, uint32_t param_2, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_edx = 0u;
 *out_esi = (*out_ecx);
 
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -16,8 +15,8 @@ void XiActor_fn_10084f70(uint32_t param_1, uint32_t param_2, uint32_t in_esi, ui
 
     xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x1032d400u));
       xi_st32(XI_PTR(unsigned char *, param_1) + (52), (uint32_t)(0x1032d3e4u));
-      *out_eax = (YmResource_dtor(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx), (pnx_esp - 0x4u), &pnx_callee_edx), 0u);
-      *out_eax = (CMoTask_Destructor(in_esi, (*out_eax), (pnx_esp - 0x4u), &pnx_callee_edx), 0u);
+      *out_eax = (YmResource_dtor(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx), (pnx_esp - 0x4u), out_edx), 0u);
+      *out_eax = (CMoTask_Destructor(in_esi, (*out_eax), (pnx_esp - 0x4u), out_edx), 0u);
       if ((param_2 & 1) != 0) {
         *out_eax = pnx_gcall_at(pnx_esp, 0x10028710u, 0x7u, (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 1u, (uint32_t)(uintptr_t)(in_esi));
       }

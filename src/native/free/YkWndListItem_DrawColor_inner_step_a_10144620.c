@@ -7,6 +7,8 @@
 uint32_t YkWndListItem_DrawColor_inner_step_a(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t t1;
@@ -30,7 +32,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t5 = YkWndListItem_DrawColor_inner_step_a_shared_step_a(t4, t1);
     t6 = (*out_ecx);
     t7 = (*out_edx);
-    t8 = (YkWndListItem_DrawColor_inner_step_a_shared_step((pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t8 = (YkWndListItem_DrawColor_inner_step_a_shared_step((pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
     t9 = (uint16_t)t5 + (XI_GLOBAL(uint16_t, 0x105782aeu)) - t8;
     return t9;
     return 0u;

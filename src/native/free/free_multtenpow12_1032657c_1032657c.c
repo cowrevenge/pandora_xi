@@ -78,7 +78,7 @@ L_103265b6: ;
                 xi_st32(pnx_sp0 + (-36), (uint32_t)(arg1));
                 *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x28u);
-                (free_ld12mul_1032635c(0u, XI_CAST(unsigned char *, 0u), arg1, esi, edi, esi, ebx, edi, esi, (pnx_esp - 0x14u), arg1, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+                (free_ld12mul_1032635c(0u, XI_CAST(unsigned char *, 0u), arg1, esi, edi, esi, ebx, edi, esi, (pnx_esp - 0x14u), arg1, esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
                 t3 = (*out_edx);
                 edx = t3;
             }

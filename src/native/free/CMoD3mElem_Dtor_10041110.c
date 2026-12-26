@@ -13,7 +13,6 @@ void CMoD3mElem_Dtor(uint32_t *param_1, uint32_t in_eax, uint32_t in_ebx, uint32
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     uint32_t pnx_callee_of = 0u;
     uint32_t pnx_callee_pf = 0u;
@@ -25,7 +24,7 @@ void CMoD3mElem_Dtor(uint32_t *param_1, uint32_t in_eax, uint32_t in_ebx, uint32
 
     *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0x1032ad80u);
 ;
-    pnx_tail_10044970_10041110((uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(XI_CAST(unsigned char *, 0u)), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)(in_ebx), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(in_pf), (uint32_t)(uintptr_t)(in_sf), (uint32_t)(uintptr_t)(in_zf), (uint32_t)(uintptr_t)(in_ebx), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(pnx_esp), (uint32_t)(uintptr_t)(&pnx_callee_af), (uint32_t)(uintptr_t)(&pnx_callee_cf), (uint32_t)(uintptr_t)(&pnx_callee_eax), (uint32_t)(uintptr_t)(&pnx_callee_ebp), (uint32_t)(uintptr_t)(&pnx_callee_ebx), (uint32_t)(uintptr_t)(&pnx_callee_ecx), (uint32_t)(uintptr_t)(&pnx_callee_edi), (uint32_t)(uintptr_t)(&pnx_callee_edx), (uint32_t)(uintptr_t)(&pnx_callee_esi), (uint32_t)(uintptr_t)(&pnx_callee_of), (uint32_t)(uintptr_t)(&pnx_callee_pf), (uint32_t)(uintptr_t)(&pnx_callee_sf), (uint32_t)(uintptr_t)(&pnx_callee_zf));
+      (YmElem_dtor(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), in_ebx, in_edi, in_esi, in_pf, in_sf, in_zf, in_ebx, in_edi, in_esi, pnx_esp, &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), pnx_callee_eax);
     return;
       return;
 /* COW_LIFTED END */

@@ -7,7 +7,6 @@
 
 void XiEvent_CodeMultiDispatch5F(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -61,7 +60,7 @@ L_100b7328: ;
     xi_st16(self + (598), (uint16_t)((uint16_t)(edi + 1u)));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t9 = (uint32_t)(uintptr_t)(XiEvent_XiEvent_KillEntityLastAction((struct XiEvent *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, in_ebp, edi, in_edx, in_esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
+    t9 = (uint32_t)(uintptr_t)(XiEvent_XiEvent_KillEntityLastAction((struct XiEvent *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, in_ebp, edi, in_edx, in_esi, (pnx_esp - 0x8u), out_eax, &pnx_callee_ebp, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     eax = t9;
 L_100b73b6: ;
     if ((uint8_t)eax == 0u)
@@ -74,35 +73,35 @@ L_100b733d: ;
     xi_st16(self + (598), (uint16_t)((uint16_t)(edi + 1u)));
     *out_eax = edi + 1u;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t8 = (uint32_t)(uintptr_t)(XiEvent_CodeLOADEXTSCHEDULERMain(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, 0u, 0u, in_ebp, in_ebx, edi, in_edx, in_esi, in_ebp, in_ebx, edi, in_esi, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
+    t8 = (uint32_t)(uintptr_t)(XiEvent_CodeLOADEXTSCHEDULERMain(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, 0u, 0u, in_ebp, in_ebx, edi, in_edx, in_esi, in_ebp, in_ebx, edi, in_esi, (pnx_esp - 0x10u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     eax = t8;
     goto L_100b73b6;
 L_100b7356: ;
     xi_st16(self + (598), (uint16_t)((uint16_t)(edi + 1u)));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t7 = (uint32_t)(uintptr_t)(XiEvent_CodeLOADEXTSCHEDULERMain(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 1u, 0u, 0u, in_ebp, in_ebx, edi, in_edx, in_esi, in_ebp, in_ebx, edi, in_esi, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
+    t7 = (uint32_t)(uintptr_t)(XiEvent_CodeLOADEXTSCHEDULERMain(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 1u, 0u, 0u, in_ebp, in_ebx, edi, in_edx, in_esi, in_ebp, in_ebx, edi, in_esi, (pnx_esp - 0x10u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     eax = t7;
     goto L_100b73b6;
 L_100b736f: ;
     xi_st16(self + (598), (uint16_t)((uint16_t)(edi + 1u)));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t6 = (uint32_t)(uintptr_t)(XiEvent_CodeLOADEXTSCHEDULERMain(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, 0u, 1u, in_ebp, in_ebx, edi, in_edx, in_esi, in_ebp, in_ebx, edi, in_esi, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
+    t6 = (uint32_t)(uintptr_t)(XiEvent_CodeLOADEXTSCHEDULERMain(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, 0u, 1u, in_ebp, in_ebx, edi, in_edx, in_esi, in_ebp, in_ebx, edi, in_esi, (pnx_esp - 0x10u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     eax = t6;
     goto L_100b73b6;
 L_100b7388: ;
     xi_st16(self + (598), (uint16_t)((uint16_t)(edi + 1u)));
     *out_eax = edi + 1u;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t5 = (uint32_t)(uintptr_t)(XiEvent_CodeLOADEXTSCHEDULERMain(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 1u, 0u, 1u, in_ebp, in_ebx, edi, in_edx, in_esi, in_ebp, in_ebx, edi, in_esi, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
+    t5 = (uint32_t)(uintptr_t)(XiEvent_CodeLOADEXTSCHEDULERMain(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 1u, 0u, 1u, in_ebp, in_ebx, edi, in_edx, in_esi, in_ebp, in_ebx, edi, in_esi, (pnx_esp - 0x10u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     eax = t5;
     goto L_100b73b6;
 L_100b73a1: ;
     xi_st16(self + (598), (uint16_t)((uint16_t)(edi + 1u)));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t4 = (uint32_t)(uintptr_t)(XiEvent_CodeWAITSCHEDULOR((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, 1u, 0u, edi, 0u, 0u, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
+    t4 = (uint32_t)(uintptr_t)(XiEvent_CodeWAITSCHEDULOR((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, 1u, 0u, edi, 0u, 0u, (pnx_esp - 0xcu), out_eax, &pnx_callee_ebp, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     eax = t4;
     goto L_100b73b6;
 }

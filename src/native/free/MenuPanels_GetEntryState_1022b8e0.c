@@ -692,7 +692,7 @@ E_1022bb8c:
                 *out_edx = edx;
                 t45 = (XI_GLOBAL(uint32_t, 0x105781acu));
                 pnx_esp = pnx_sp0_src - 0x38u;
-                t46 = (TargetMenu_GetActiveEntry16(t45, edi, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+                t46 = (TargetMenu_GetActiveEntry16(t45, edi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                 t47 = (*out_ecx);
                 t48 = (*out_edx);
                 if (t46 == 0u)

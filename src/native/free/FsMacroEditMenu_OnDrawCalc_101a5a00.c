@@ -7,7 +7,6 @@
 
 void FsMacroEditMenu_OnDrawCalc(unsigned char *self, uint32_t arg1, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x20u;
 uint32_t eax;
@@ -57,7 +56,7 @@ uint32_t eax;
         xi_st32(pnx_sp0 + (-32), (uint32_t)(0x3eu));
         *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x24u);
-        t1 = CTkInputCtrl_fn_10123a70(0x3eu, 0x89u, 1u, (*out_edx), (pnx_esp - 0x20u), 0x89u, 0xffffffffu, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        t1 = CTkInputCtrl_fn_10123a70(0x3eu, 0x89u, 1u, (*out_edx), (pnx_esp - 0x20u), 0x89u, 0xffffffffu, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t2 = (*out_ecx);
         t3 = (*out_edx);
         if ((uint8_t)t1 == 0u)
@@ -101,7 +100,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x24u);
         xi_st32(pnx_sp0 + (-32), (uint32_t)(0x3eu));
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x10u;
-        t10 = CTkInputCtrl_fn_10123a70(0x3eu, 0x8au, 1u, (*out_edx), (pnx_esp - 0x20u), 0x8au, 0xffffffffu, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        t10 = CTkInputCtrl_fn_10123a70(0x3eu, 0x8au, 1u, (*out_edx), (pnx_esp - 0x20u), 0x8au, 0xffffffffu, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t11 = (*out_edx);
         if ((uint8_t)t10 == 0u)
         {
@@ -137,7 +136,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x24u);
         }
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x10u;
-        t17 = (CTkMouse_IsLockedByMenu((XI_GLOBAL(uint32_t, 0x104e1d4cu)), (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t17 = (CTkMouse_IsLockedByMenu((XI_GLOBAL(uint32_t, 0x104e1d4cu)), (pnx_esp - 0x4u), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t18 = (*out_edx);
         if ((uint8_t)t17 == 0u)
         {

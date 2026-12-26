@@ -12,7 +12,7 @@ uint32_t eax = xi_ld32(self + (0));
     uint32_t edx = arg_0x8;
     eax = eax - edx;
 
-    (Time_SetNormalized((uint32_t)(pnx_sp0_src + (uint32_t)(8)), eax, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    (Time_SetNormalized((uint32_t)(pnx_sp0_src + (uint32_t)(8)), eax, &pnx_callee_eax, &pnx_callee_edx), pnx_callee_eax);
 
     eax = arg_0x4;
     edx = arg_0x8;

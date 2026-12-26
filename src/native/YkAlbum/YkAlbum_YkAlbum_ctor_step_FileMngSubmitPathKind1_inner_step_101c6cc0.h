@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void YkAlbum_YkAlbum_ctor_step_FileMngSubmitPathKind1_inner_step(struct YkAlbum *self);
+void YkAlbum_YkAlbum_ctor_step_FileMngSubmitPathKind1_inner_step(struct YkAlbum *self, uint32_t *out_eax, uint32_t *out_ecx);

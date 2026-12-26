@@ -8,9 +8,7 @@
 uint32_t FFwFont_dtor(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
 *out_eax = (XI_GLOBAL(uint32_t, 0x105781bcu));
 
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -18,11 +16,11 @@ uint32_t FFwFont_dtor(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if ((int32_t)xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x105781bcu))) + (28)) == 1) {
-        return (FFwFont_menu_mcresed(pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        return (FFwFont_menu_mcresed(pnx_esp, out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
         return 1;
       }
-      (CTkInspect_do_Rebuild(65535u, 2u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
-      (CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 274864184u), xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x105781bcu))) + (8)), 0, (*out_edx), &pnx_callee_edx), 0u);
+      (CTkInspect_do_Rebuild(65535u, 2u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+      (CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 274864184u), xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x105781bcu))) + (8)), 0, (*out_edx), out_edx), 0u);
       return 0;
     return 0;   /* fell through: no tail call taken, run the epilogue */
 /* COW_LIFTED END */

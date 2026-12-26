@@ -18,7 +18,7 @@ uint32_t eax;
     uint32_t t3;
     uint32_t t4;
     *out_edx = in_edx;
-    t1 = (format_level_range_shared_step(arg1, &pnx_callee_eax), 0u);
+    t1 = (format_level_range_shared_step(arg1, &pnx_callee_eax), pnx_callee_eax);
     t2 = (*out_edx);
     XI_GLOBAL(uint32_t, 0x106644f4u) = (uint32_t)(0u);
 ;

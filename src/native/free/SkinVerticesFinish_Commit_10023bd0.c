@@ -221,7 +221,7 @@ E_10023c52:
             *out_edx = edx;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4cu);
 
-    t7 = (uint32_t)(uintptr_t)((Skel_get_vertex_remap((uint32_t)(uintptr_t)(self), ebp, (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t7 = (uint32_t)(uintptr_t)((Skel_get_vertex_remap((uint32_t)(uintptr_t)(self), ebp, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u));
             t8 = (*out_edx);
             eax = t7;
             edx = t8;
@@ -242,7 +242,7 @@ E_10023c6c:
             *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-40));
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4cu);
 
-            t11 = (vec3_sub(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-40))), XI_CAST(uint32_t *, t10), XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)))), 0u);
+            t11 = (vec3_sub((uint32_t)(pnx_sp0_src + (uint32_t)(-40)), t10, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             eax = t11;
 E_10023c8f:
             xi_st32(pnx_sp0 + (-92), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-40))));
@@ -343,7 +343,7 @@ E_10023d54:
             *out_edx = edx;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4cu);
 
-    t25 = (uint32_t)(uintptr_t)((Skel_get_vertex_remap((uint32_t)(uintptr_t)(self), ebp, (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t25 = (uint32_t)(uintptr_t)((Skel_get_vertex_remap((uint32_t)(uintptr_t)(self), ebp, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u));
             t26 = (*out_edx);
             eax = t25;
             edx = t26;
@@ -364,7 +364,7 @@ E_10023d6e:
             *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-40));
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4cu);
 
-            (vec3_sub(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-40))), XI_CAST(uint32_t *, t28), XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)))), 0u);
+            (vec3_sub((uint32_t)(pnx_sp0_src + (uint32_t)(-40)), t28, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t29 = (*out_edx);
             edx = t29;
 E_10023d91:
@@ -442,7 +442,7 @@ E_10023e16:
         *out_edx = loc_34;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4cu);
 
-    t39 = (uint32_t)(uintptr_t)((Skel_get_vertex_remap((uint32_t)(uintptr_t)(self), loc_34, (uint32_t *)(uintptr_t)(out_eax)), 0u));
+    t39 = (uint32_t)(uintptr_t)((Skel_get_vertex_remap((uint32_t)(uintptr_t)(self), loc_34, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u));
         t40 = (*out_edx);
         eax = t39;
         edx = t40;

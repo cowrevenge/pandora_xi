@@ -2,8 +2,10 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "DmsgText_bit_math_small_10257ed0.h"
 
-void DmsgText_bit_math_small(uint32_t param_1)
+void DmsgText_bit_math_small(uint32_t param_1, uint32_t in_ecx, uint32_t *out_eax)
 {
+*out_eax = in_ecx;
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */

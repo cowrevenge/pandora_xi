@@ -15,7 +15,7 @@ void YmCombineWeather_FindKind5A(uint32_t in_eax, uint32_t in_ebx, uint32_t in_e
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (Resource_FindInChainByKind(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), 5u, 0u, 270052064u, 0u, in_ebx, in_edi, in_esi, in_esi, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi), 0u);
+    (Resource_FindInChainByKind(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), 5u, 0u, 270052064u, 0u, in_ebx, in_edi, in_esi, in_esi, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi), pnx_callee_eax);
       return;
 /* COW_LIFTED END */
 }

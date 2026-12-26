@@ -2,14 +2,15 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Sqgx_compute_indirect_102a3a90.h"
 
-void Sqgx_compute_indirect(uint32_t *param_1)
+void Sqgx_compute_indirect(uint32_t param_1, uint32_t *out_eax)
 {
+*out_eax = param_1;
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    *(uint32_t *)((char *)(param_1) + 28u) = (uint32_t)(0);
-;
+    xi_st32(XI_PTR(unsigned char *, param_1) + (28), (uint32_t)(0));
       return;
 /* COW_LIFTED END */
 }

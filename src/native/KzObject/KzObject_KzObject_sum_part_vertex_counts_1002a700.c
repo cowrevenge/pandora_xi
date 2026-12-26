@@ -33,7 +33,7 @@ E_1002a700:
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0u));
     *out_edx = 0u;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t1 = (KzObject_GetOsmResFile((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u);
+    t1 = (KzObject_GetOsmResFile((uint32_t)(uintptr_t)(self), &pnx_callee_eax), pnx_callee_eax);
     t2 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, t1) + (0)) == t2)
     {

@@ -27,7 +27,7 @@ E_102bc560:
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
 
-    t1 = (sqshQuadMeshCalcVertexIndices_logic_small(arg1, XI_CAST(uint32_t *, arg2)), 0u);
+    t1 = (sqshQuadMeshCalcVertexIndices_logic_small(arg1, arg2, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     eax = t1;

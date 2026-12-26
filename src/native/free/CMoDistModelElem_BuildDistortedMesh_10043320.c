@@ -220,7 +220,7 @@ E_100433c3:
         }
 E_100433c9:
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2cu);
-        t12 = (YmScheduler_fn_1003fd70(ecx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t12 = (YmScheduler_fn_1003fd70(ecx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         eax = t12;
 E_100433ce:
         esi = eax;
@@ -301,7 +301,7 @@ E_1004349b:
         *out_eax = eax;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x2cu);
-        t29 = (CMoDX_SetWorldMatrix((XI_GLOBAL(uint32_t, 0x1047bfa8u)), esi, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t29 = (CMoDX_SetWorldMatrix((XI_GLOBAL(uint32_t, 0x1047bfa8u)), esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t30 = (*out_edx);
         eax = t29;
         edx = t30;

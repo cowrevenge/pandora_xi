@@ -11,5 +11,5 @@ void gcFriendServUpdateStart(uint32_t arg, uint32_t pnx_sp0_src)
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
 uint32_t r = (POL_ComIdleCreateType(2u, 0u, (pnx_esp - 0x8u), &pnx_callee_ecx, &pnx_callee_edx), 0u);
-    (NetCellFont_InitEntry(r, 0u, 0u, arg, &pnx_callee_eax), 0u);
+    (NetCellFont_InitEntry(r, 0u, 0u, arg, &pnx_callee_eax), pnx_callee_eax);
 }

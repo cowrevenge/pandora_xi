@@ -39,7 +39,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x24u);
     *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-4));
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(8));
     pnx_esp = pnx_sp0_src - 0x10u;
-    t3 = (Chn_GetSubIndex(XI_CAST(uint32_t *, t1), &pnx_callee_eax), 0u);
+    t3 = (Chn_GetSubIndex(XI_CAST(uint32_t *, t1), &pnx_callee_eax), pnx_callee_eax);
     t4 = (*out_ecx);
     t5 = (*out_edx);
     xi_st32(pnx_sp0 + (-28), (uint32_t)(t3));

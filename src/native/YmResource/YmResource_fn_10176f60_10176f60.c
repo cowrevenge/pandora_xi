@@ -5,9 +5,7 @@
 
 void YmResource_fn_10176f60(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
 *out_esi = (*out_ecx);
 
@@ -15,7 +13,7 @@ void YmResource_fn_10176f60(uint32_t param_1, uint32_t *out_eax, uint32_t *out_e
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (CMoResource_ConstructBase(param_1, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (CMoResource_ConstructBase(param_1, 0u, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x103366c4u));
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */

@@ -8,7 +8,6 @@
 
 uint32_t FsBufferedLog_flush_pages_to_file(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -58,7 +57,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x128u);
     t5 = (*out_edx);
     xi_st32(pnx_sp0 + (-264), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-256))));
     *out_edx = t5;
-    t6 = FsLogPage_save(0u, XI_CAST(unsigned char *, arg1), (uint32_t)(pnx_sp0_src + (uint32_t)(-256)), in_df, in_ebp, ebx, in_edi, (*out_edx), in_esi, ebx, in_edi, in_esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t6 = FsLogPage_save(0u, XI_CAST(unsigned char *, arg1), (uint32_t)(pnx_sp0_src + (uint32_t)(-256)), in_df, in_ebp, ebx, in_edi, (*out_edx), in_esi, ebx, in_edi, in_esi, (pnx_esp - 0x8u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t7 = (*out_edx);
     xi_st8(self + (84), (uint8_t)((uint8_t)(xi_ld8(self + (84)) + 1u)));
     *out_edx = t7;
@@ -76,12 +75,12 @@ L_1018e92c: ;
         *out_eax = in_eax;
         *out_edx = in_edx;
         pnx_esp = pnx_sp0_src - 0x104u;
-        t8 = (FsBufferedLog_write_page_to_file(0u, XI_CAST(unsigned char *, ebx), ebx, in_edi, (*out_edx), in_esi, ebx, in_edi, in_esi, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        t8 = (FsBufferedLog_write_page_to_file(0u, XI_CAST(unsigned char *, ebx), ebx, in_edi, (*out_edx), in_esi, ebx, in_edi, in_esi, (pnx_esp - 0x4u), out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
         t9 = (*out_ecx);
         t10 = (*out_edx);
         xi_st32(pnx_sp0 + (-272), (uint32_t)(ebx));
         *out_ecx = t9;
-        t11 = operator_delete(ebx, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx));
+        t11 = operator_delete(ebx, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_ecx));
         t12 = (*out_ecx);
         eax = t11;
         ecx = t12;
@@ -108,7 +107,7 @@ L_1018e92c: ;
     xi_st32(pnx_sp0 + (-272), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-256))));
     *out_edx = t18;
     pnx_esp = pnx_sp0_src - 0x118u;
-    FsLogPage_save(0u, XI_CAST(unsigned char *, arg1), (uint32_t)(pnx_sp0_src + (uint32_t)(-256)), in_df, in_ebp, ebx, in_edi, (*out_edx), in_esi, ebx, in_edi, in_esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    FsLogPage_save(0u, XI_CAST(unsigned char *, arg1), (uint32_t)(pnx_sp0_src + (uint32_t)(-256)), in_df, in_ebp, ebx, in_edi, (*out_edx), in_esi, ebx, in_edi, in_esi, (pnx_esp - 0x8u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t19 = (*out_edx);
     *out_edx = t19;
     return 0x32u;

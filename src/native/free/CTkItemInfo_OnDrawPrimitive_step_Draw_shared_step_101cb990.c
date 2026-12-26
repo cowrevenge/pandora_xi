@@ -12,7 +12,7 @@ uint32_t eax;
     uint32_t t1;
     uint32_t t2;
 
-    t1 = (item_info_format_imbue_puzzle_line_shared_step(arg1, arg2, arg3, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t1 = (item_info_format_imbue_puzzle_line_shared_step(arg1, arg2, arg3, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
     if (t1 == 0u)
     {
         eax = t1;

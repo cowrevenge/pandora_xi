@@ -15,7 +15,7 @@ uint32_t r;
     uint32_t p2;
 
     /* 101938b5: call 0x10193850 (cdecl, caller pops 4) */
-    r = (config_get_value(arg0, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    r = (config_get_value(arg0, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
 
     /* 101938bd: mov dword ptr [esp + 4], eax */
     arg_0x4 = (uint32_t)(r);

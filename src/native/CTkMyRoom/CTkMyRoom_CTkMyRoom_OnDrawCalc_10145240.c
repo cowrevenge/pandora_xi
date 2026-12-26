@@ -179,7 +179,7 @@ E_10145269:
         *out_ecx = (uint32_t)(uintptr_t)(self);
         *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-        t1 = pnx_gcall(0x101a8030u, 0x6u, 0u, (uint32_t)(uintptr_t)(XI_CAST(unsigned char *, (*out_ecx))), (uint32_t)(uintptr_t)(edx), 3u, 0u, 1u, 1u);
+        t1 = lockstyle_set(XI_CAST(unsigned char *, (*out_ecx)), 0u, 1u, 0u, 0u, 0u, 0u, ebx, edi, edx, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x10u), 1u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t2 = (*out_ecx);
         t3 = (*out_edx);
         if ((uint8_t)t1 == 0u)
@@ -253,7 +253,7 @@ E_1014540e:
     *out_edx = edx;
     t74 = (self->field_0x8);
     pnx_esp = pnx_sp0_src - 0x10u;
-    t75 = (CTkMenuCtrlData_set_button_state(t74, 6u, loc_14, eax, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t75 = (CTkMenuCtrlData_set_button_state(t74, 6u, loc_14, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t76 = (*out_ecx);
     t77 = (*out_edx);
     eax = t75;
@@ -269,7 +269,7 @@ E_10145418:
     *out_edi = edi;
     *out_edx = t79;
     t80 = (self->field_0x8);
-    t81 = (CTkMenuCtrlData_SetButtonTitleString(t80, 6u, t78, 0u, 0u, eax, 0u, ebx, edi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t81 = (CTkMenuCtrlData_SetButtonTitleString(t80, 6u, t78, 0u, 0u, 0u, ebx, edi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t82 = (*out_ecx);
     t83 = (*out_edx);
     *out_edx = t83;
@@ -277,7 +277,7 @@ E_10145418:
     t85 = (*out_edx);
     *out_edi = edi;
     *out_edx = t85;
-    t86 = (CTkMenuCtrlData_SetButtonHelpString((uint32_t)(uintptr_t)((self->field_0x8)), 6u, t84, 0u, 0u, eax, 0u, ebx, edi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t86 = (CTkMenuCtrlData_SetButtonHelpString((uint32_t)(uintptr_t)((self->field_0x8)), 6u, t84, 0u, 0u, 0u, ebx, edi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t87 = (*out_edx);
     eax = t86;
     edx = t87;
@@ -342,7 +342,7 @@ E_10145323:
         t35 = (self->field_0x8);
         t36 = xi_ld32(XI_PTR(unsigned char *, edi) + (0));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-        t37 = (CTkMenuCtrlData_set_button_state(t35, 6u, t34, eax, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t37 = (CTkMenuCtrlData_set_button_state(t35, 6u, t34, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t38 = (*out_ecx);
         t39 = (*out_edx);
         eax = t37;
@@ -358,7 +358,7 @@ E_10145336:
     *out_edi = edi;
     *out_edx = t41;
     t42 = (self->field_0x8);
-    t43 = (CTkMenuCtrlData_SetButtonTitleString(t42, 6u, t40, 0u, 0u, eax, 0u, ebx, edi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t43 = (CTkMenuCtrlData_SetButtonTitleString(t42, 6u, t40, 0u, 0u, 0u, ebx, edi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t44 = (*out_ecx);
     t45 = (*out_edx);
     *out_edx = t45;
@@ -366,7 +366,7 @@ E_10145336:
     t47 = (*out_edx);
     *out_edi = edi;
     *out_edx = t47;
-    t48 = (CTkMenuCtrlData_SetButtonHelpString((uint32_t)(uintptr_t)((self->field_0x8)), 6u, t46, 0u, 0u, eax, 0u, ebx, edi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t48 = (CTkMenuCtrlData_SetButtonHelpString((uint32_t)(uintptr_t)((self->field_0x8)), 6u, t46, 0u, 0u, 0u, ebx, edi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t49 = (*out_edx);
     self->field_0x16 = (uint8_t)(0u);
 ;

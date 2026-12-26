@@ -10,7 +10,6 @@
 
 void SynthFavoriteToggleMenuSubA_update_cursor_help(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -51,7 +50,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         *out_ecx = (uint32_t)(uintptr_t)(self);
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0xcu;
-        t10 = (SynthFavoriteToggleMenuSubA_update_cursor_help_step_GetCurPos(0u, arg1, in_ebp, in_ebx, in_edi, edx, esi, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        t10 = (SynthFavoriteToggleMenuSubA_update_cursor_help_step_GetCurPos(0u, arg1, in_ebp, in_ebx, in_edi, edx, esi, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
         t11 = (*out_ecx);
         t12 = (*out_edx);
         eax = t10;
@@ -133,11 +132,11 @@ L_101428b8: ;
         *out_ecx = ecx;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0xcu;
-        t15 = (CTkItemData_GetItemDataMenber_wrapper_shared_step(&pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t15 = (CTkItemData_GetItemDataMenber_wrapper_shared_step(out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t16 = (*out_ecx);
         t17 = (*out_edx);
         *out_edx = t17;
-        t18 = (SynthFavoriteToggleMenuSubA_wraps_GetItemDataMenber(t15, 0u, 0u, 0u, esi, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t18 = (SynthFavoriteToggleMenuSubA_wraps_GetItemDataMenber(t15, 0u, 0u, 0u, esi, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t19 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x10371480u) = (uint32_t)(t18);
 ;

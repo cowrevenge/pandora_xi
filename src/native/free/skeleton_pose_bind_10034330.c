@@ -5,7 +5,6 @@
 
 uint32_t skeleton_pose_bind(unsigned char *self, uint32_t in_ebx, uint32_t pnx_sp0_src, uint32_t *out_eax)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -33,7 +32,7 @@ L_10034354: ;
     t1 = xi_ld32(self + (4));
     *out_eax = t1;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (YmResourceFile_fn_10072fb0(t1, &pnx_callee_eax), 0u);
+    t2 = (YmResourceFile_fn_10072fb0(t1, out_eax), (*out_eax));
     XI_GLOBAL(uint32_t, 0x1045ec24u) = (uint32_t)(t2);
 ;
     t3 = xi_ld16(XI_PTR(unsigned char *, t2) + (50));

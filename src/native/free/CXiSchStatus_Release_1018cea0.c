@@ -7,9 +7,7 @@
 void CXiSchStatus_Release(uint32_t param_1, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
 *out_esi = (*out_ecx);
 
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -18,8 +16,8 @@ void CXiSchStatus_Release(uint32_t param_1, uint32_t in_esi, uint32_t pnx_sp0_sr
 
     xi_st16(XI_PTR(unsigned char *, param_1) + (0), (uint16_t)(xi_ld16(XI_PTR(unsigned char *, param_1) + (0)) + -1));
       if (xi_ld16(XI_PTR(unsigned char *, param_1) + (0)) == 0) {
-        *out_eax = (CXiSchStatus_Destructor(XI_CAST(unsigned char *, param_1), (*out_eax), (*out_edx), (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
-        *out_eax = operator_delete(in_esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx);
+        *out_eax = (CXiSchStatus_Destructor(XI_CAST(unsigned char *, param_1), (*out_eax), (*out_edx), (pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+        *out_eax = operator_delete(in_esi, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx);
       }
       return;
 /* COW_LIFTED END */

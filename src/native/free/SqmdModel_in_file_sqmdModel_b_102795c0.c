@@ -73,7 +73,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     if ((uint8_t)arg5 == 0u) goto L_102796ac;
     ecx = t14;
     pnx_esp = pnx_sp0_src - 0x28u;
-    t15 = (SqMem_AllocZeroed(1u, 0x40u, 0x103b37ecu, 0x574u, 0u, in_ebx, edi, 0u, (pnx_esp - 0x18u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t15 = (SqMem_AllocZeroed(1u, 0x40u, 0x103b37ecu, 0x574u, 0u, in_ebx, edi, 0u, (pnx_esp - 0x18u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
     xi_st32(XI_PTR(unsigned char *, edi * 4u + xi_ld32(XI_PTR(unsigned char *, arg1) + (80))), (uint32_t)(t15));
     t16 = xi_ld32(XI_PTR(unsigned char *, edi * 4u + xi_ld32(XI_PTR(unsigned char *, arg1) + (80))));
     pnx_esp = pnx_sp0_src - 0x4u;

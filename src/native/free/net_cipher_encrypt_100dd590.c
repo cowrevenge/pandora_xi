@@ -9,7 +9,6 @@
 
 uint32_t net_cipher_encrypt(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -76,7 +75,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x90u);
     xi_st32(pnx_sp0 + (-128), (uint32_t)(arg5 - 0x1cu));
     xi_st32(pnx_sp0 + (-132), (uint32_t)(arg4 + 0x1cu));
     pnx_esp = pnx_sp0_src - 0x68u;
-    t3 = (net_cipher_encrypt_shared_step(arg4 + 0x1cu, arg5 - 0x1cu, arg6, &pnx_callee_eax), 0u);
+    t3 = (net_cipher_encrypt_shared_step(arg4 + 0x1cu, arg5 - 0x1cu, arg6, out_eax), (*out_eax));
     *out_ebx = xi_ld32(pnx_sp0 + (-108));
     *out_esi = xi_ld32(pnx_sp0 + (-116));
     *out_edi = xi_ld32(pnx_sp0 + (-120));

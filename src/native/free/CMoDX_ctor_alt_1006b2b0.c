@@ -131,7 +131,7 @@ E_1006b2f0:
         *out_eax = eax;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-        t9 = (VBPool_Constructor(eax, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t9 = (VBPool_Constructor(eax, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t10 = (*out_edx);
         XI_GLOBAL(uint32_t, 0x1047bff8u) = (uint32_t)(t9);
 ;

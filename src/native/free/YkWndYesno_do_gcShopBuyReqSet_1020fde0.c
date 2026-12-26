@@ -6,7 +6,6 @@
 
 void YkWndYesno_do_gcShopBuyReqSet(uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t t1;
@@ -18,7 +17,7 @@ uint32_t t1;
     {
         t1 = (in_edx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10664518u))) + (17));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        gcShopBuyReqSet(XI_CAST(unsigned char *, (*out_ecx)), t1, arg1, 0u, (*out_edx), (pnx_esp - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        gcShopBuyReqSet(XI_CAST(unsigned char *, (*out_ecx)), t1, arg1, 0u, (*out_edx), (pnx_esp - 0x10u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     }
     t2 = (XI_GLOBAL(uint32_t, 0x10664518u));
     xi_st8(XI_PTR(unsigned char *, t2) + (16), (uint8_t)(0u));

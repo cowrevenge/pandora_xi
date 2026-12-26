@@ -72,7 +72,7 @@ E_10326e89:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x44u);
 
-    *out_eax = pnx_gcall(0x1032724au, 0x7u, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-36)))), (uint32_t)(uintptr_t)(edx), 2u, 0x1034b478u, (uint32_t)(uintptr_t)(eax));
+    *out_eax = std_string_assign_cstr_n(0u, XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-36))), 0x1034b478u, eax, eax, in_ebp, in_ebx, in_edi, edx, in_esi, in_esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t6 = (*out_edx);
     edx = t6;
 E_10326e94:
@@ -83,7 +83,7 @@ E_10326e94:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x44u);
 
-    *out_eax = pnx_gcall(0x10326ebau, 0x6u, 0u, (uint32_t)(uintptr_t)(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-64)))), (uint32_t)(uintptr_t)(edx), 1u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-36))));
+    *out_eax = std_logic_error_ctor(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-64))), (uint32_t)(pnx_sp0_src + (uint32_t)(-36)), 0u, 0u, 0u, 0u, 0u, in_edi, edx, in_esi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     t8 = (*out_ecx);
     t9 = (*out_edx);
     ecx = t8;

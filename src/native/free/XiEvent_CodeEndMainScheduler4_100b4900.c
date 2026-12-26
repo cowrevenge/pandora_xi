@@ -8,12 +8,11 @@ void XiEvent_CodeEndMainScheduler4(uint32_t in_eax, uint32_t pnx_sp0_src, uint32
     uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (XiEvent_CodeENDLOADSCHEDULER_Main(XI_CAST(unsigned char *, (*out_ecx)), 56685u, 0u, 0u, 0u, (*out_edx), 0u, (pnx_esp - 0x8u), &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    (XiEvent_CodeENDLOADSCHEDULER_Main(XI_CAST(unsigned char *, (*out_ecx)), 56685u, 0u, 0u, 0u, (*out_edx), 0u, (pnx_esp - 0x8u), &pnx_callee_ebp, &pnx_callee_ecx, out_edx), 0u);
       return;
 /* COW_LIFTED END */
 }

@@ -5,7 +5,6 @@
 
 uint32_t Gfx_DrawLine3D(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x40u;
@@ -37,7 +36,7 @@ uint32_t t1;
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-48));
     *out_edx = (uint8_t)arg5;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x44u);
-    t6 = KO_MapLocation_fn_1000cd00(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 2u, 1u, (uint32_t)(pnx_sp0_src + (uint32_t)(-48)), 0x18u, 0u, 0u, 0u, (*out_edx), 0u, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
+    t6 = KO_MapLocation_fn_1000cd00(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 2u, 1u, (uint32_t)(pnx_sp0_src + (uint32_t)(-48)), 0x18u, 0u, 0u, 0u, (*out_edx), 0u, (pnx_esp - 0x14u), out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
     t7 = (*out_edx);
     *out_edx = t7;
     return t6;

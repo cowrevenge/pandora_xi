@@ -99,7 +99,7 @@ E_1020e3d0:
     if ((uint16_t)arg2 != 1u) goto L_1020e4b7;
 E_1020e3dc:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t25 = (uint32_t)(uintptr_t)((YkWndSearchMenuName_DisableEdit((uint32_t)(uintptr_t)(self), 1u, eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t25 = (uint32_t)(uintptr_t)((YkWndSearchMenuName_DisableEdit((uint32_t)(uintptr_t)(self), 1u, eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
     t26 = (*out_edx);
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -187,7 +187,7 @@ E_1020e481:
     eax = xi_ld32(self + (20));
 E_1020e48c:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t6 = (uint32_t)(uintptr_t)((YkWndSearchMenuName_DisableEdit((uint32_t)(uintptr_t)(self), 1u, eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t6 = (uint32_t)(uintptr_t)((YkWndSearchMenuName_DisableEdit((uint32_t)(uintptr_t)(self), 1u, eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
     t7 = (*out_edx);
     *out_esi = in_esi;
     *out_edi = in_edi;

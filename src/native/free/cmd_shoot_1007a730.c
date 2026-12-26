@@ -69,7 +69,7 @@ L_1007a771: ;
     t8 = xi_ld32(XI_PTR(unsigned char *, esi) + (4));
     *out_edx = t8;
     pnx_esp = pnx_sp0_src - 0x4u;
-    (send_0x01A_action_wrapper(xi_ld32(XI_PTR(unsigned char *, esi) + (0)), t8, 0x10u, 0u, 0u, (pnx_esp - 0x18u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (send_0x01A_action_wrapper(xi_ld32(XI_PTR(unsigned char *, esi) + (0)), t8, 0x10u, 0u, 0u, (pnx_esp - 0x18u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
     t9 = (*out_edx);
     *out_edx = t9;
     return arg3;

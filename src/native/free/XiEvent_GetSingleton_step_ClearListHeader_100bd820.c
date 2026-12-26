@@ -13,12 +13,10 @@
 void XiEvent_GetSingleton_step_ClearListHeader(uint32_t param_1, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
 *out_esi = (*out_ecx);
 
@@ -30,19 +28,19 @@ void XiEvent_GetSingleton_step_ClearListHeader(uint32_t param_1, uint32_t in_ebx
       *out_eax = (DmsgCodeNode_compute_indirect(XI_CAST(uint32_t *, (uint32_t)((int)param_1 + 0x708))), 0u);
       *out_eax = (DmsgText_ClearListHeader(XI_CAST(uint32_t *, (uint32_t)((int)param_1 + 0x714))), 0u);
       *out_eax = (DmsgText_ClearHead(XI_CAST(uint32_t *, (uint32_t)((int)param_1 + 0x720))), 0u);
-      *out_eax = (TargetMenu_LoadMessageSetByState_shared_step_c((uint32_t)((int)param_1 + 0x72c), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
-      *out_eax = (TargetMenu_LoadMessageSetByState_shared_step_a((uint32_t)((int)param_1 + 0x754), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
-      *out_eax = (YkCommon_Init((uint32_t)((int)param_1 + 0x788), 0u, in_ebx, in_edi, 0u, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
-      *out_eax = (YkCommon_Init((uint32_t)((int)param_1 + 0x7f0), 0u, in_ebx, in_edi, 0u, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
-      *out_eax = (YkCommon_Init((uint32_t)((int)param_1 + 0x858), 0u, in_ebx, in_edi, 0u, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
-      *out_eax = (YkCommon_Init((uint32_t)((int)param_1 + 0x8c0), 0u, in_ebx, in_edi, 0u, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
-      *out_eax = file_read_whole_now(0u, XI_CAST(unsigned char *, 0u), (uint32_t)((int)param_1 + 0x7f0), 55474u, in_edi, (*out_edx), in_esi, in_ebx, in_esi, (pnx_esp - 0x8u), 55474u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-      uVar1 = Scene_GetTableValue(28u, (*out_edx), (pnx_esp - 0x8u), &pnx_callee_edx);
-      *out_eax = file_read_whole_now(0u, XI_CAST(unsigned char *, 0u), (uint32_t)((int)param_1 + 0x788), uVar1, in_edi, (*out_edx), in_esi, in_ebx, in_esi, (pnx_esp - 0x8u), uVar1, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-      uVar1 = Scene_GetTableValue(34u, (*out_edx), (pnx_esp - 0x8u), &pnx_callee_edx);
-      *out_eax = file_read_whole_now(0u, XI_CAST(unsigned char *, 0u), (uint32_t)((int)param_1 + 0x858), uVar1, in_edi, (*out_edx), in_esi, in_ebx, in_esi, (pnx_esp - 0x8u), uVar1, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-      uVar1 = Scene_GetTableValue(27u, (*out_edx), (pnx_esp - 0x8u), &pnx_callee_edx);
-      *out_eax = file_read_whole_now(0u, XI_CAST(unsigned char *, 0u), (uint32_t)((int)param_1 + 0x8c0), uVar1, in_edi, (*out_edx), in_esi, in_ebx, in_esi, (pnx_esp - 0x8u), uVar1, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+      *out_eax = (TargetMenu_LoadMessageSetByState_shared_step_c((uint32_t)((int)param_1 + 0x72c), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+      *out_eax = (TargetMenu_LoadMessageSetByState_shared_step_a((uint32_t)((int)param_1 + 0x754), out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
+      *out_eax = (YkCommon_Init((uint32_t)((int)param_1 + 0x788), 0u, in_ebx, in_edi, 0u, (pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
+      *out_eax = (YkCommon_Init((uint32_t)((int)param_1 + 0x7f0), 0u, in_ebx, in_edi, 0u, (pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
+      *out_eax = (YkCommon_Init((uint32_t)((int)param_1 + 0x858), 0u, in_ebx, in_edi, 0u, (pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
+      *out_eax = (YkCommon_Init((uint32_t)((int)param_1 + 0x8c0), 0u, in_ebx, in_edi, 0u, (pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
+      *out_eax = file_read_whole_now(0u, XI_CAST(unsigned char *, 0u), (uint32_t)((int)param_1 + 0x7f0), 55474u, in_edi, (*out_edx), in_esi, in_ebx, in_esi, (pnx_esp - 0x8u), 55474u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+      uVar1 = Scene_GetTableValue(28u, (*out_edx), (pnx_esp - 0x8u), out_edx);
+      *out_eax = file_read_whole_now(0u, XI_CAST(unsigned char *, 0u), (uint32_t)((int)param_1 + 0x788), uVar1, in_edi, (*out_edx), in_esi, in_ebx, in_esi, (pnx_esp - 0x8u), uVar1, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+      uVar1 = Scene_GetTableValue(34u, (*out_edx), (pnx_esp - 0x8u), out_edx);
+      *out_eax = file_read_whole_now(0u, XI_CAST(unsigned char *, 0u), (uint32_t)((int)param_1 + 0x858), uVar1, in_edi, (*out_edx), in_esi, in_ebx, in_esi, (pnx_esp - 0x8u), uVar1, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+      uVar1 = Scene_GetTableValue(27u, (*out_edx), (pnx_esp - 0x8u), out_edx);
+      *out_eax = file_read_whole_now(0u, XI_CAST(unsigned char *, 0u), (uint32_t)((int)param_1 + 0x8c0), uVar1, in_edi, (*out_edx), in_esi, in_ebx, in_esi, (pnx_esp - 0x8u), uVar1, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */
 }

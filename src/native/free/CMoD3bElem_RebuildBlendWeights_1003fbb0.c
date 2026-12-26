@@ -94,7 +94,7 @@ E_1003fbed:
 E_1003fbf3:
         t4 = xi_ld32(self + (444));
         pnx_esp = pnx_sp0_src - 0xcu;
-    t5 = (uint32_t)(uintptr_t)((YmDistVumElem_fn_1003f440(0u, XI_CAST(struct YmDistVumElem *, ecx), (uint32_t)(uintptr_t)(self), 0x1047bc0cu, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x194u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1a8u), t4, 0u, edx, esi, in_fswx, in_ebp, in_ebx, edi, esi, (pnx_esp - 0x1cu), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x194u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1a8u), t4, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
+    t5 = (uint32_t)(uintptr_t)((YmDistVumElem_fn_1003f440(0u, XI_CAST(struct YmDistVumElem *, ecx), (uint32_t)(uintptr_t)(self), 0x1047bc0cu, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x194u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1a8u), t4, 0u, edx, esi, in_fswx, in_ebp, in_ebx, edi, esi, (pnx_esp - 0x1cu), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x194u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x1a8u), t4, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax));
         t6 = (*out_edx);
         xi_st32(self + (444), (uint32_t)(0u));
     esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x194u);

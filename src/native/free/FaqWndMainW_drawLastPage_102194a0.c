@@ -427,7 +427,7 @@ E_10219757:
     *out_edx = (uint32_t)(int16_t)xi_ld16(self + (592));
     t83 = xi_ld16(self + (592));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x30u);
-    t84 = (uint32_t)(uintptr_t)((FaqWndMainW_FaqWndMainW_drawFinalPage_shared_step((uint32_t)(uintptr_t)(self), t82), 0u));
+    t84 = (uint32_t)(uintptr_t)((FaqWndMainW_FaqWndMainW_drawFinalPage_shared_step((uint32_t)(uintptr_t)(self), t82, &pnx_callee_esi), 0u));
     t85 = (*out_edx);
     if ((XI_GLOBAL(uint32_t, 0x104e1d4cu)) != 0u)
     {

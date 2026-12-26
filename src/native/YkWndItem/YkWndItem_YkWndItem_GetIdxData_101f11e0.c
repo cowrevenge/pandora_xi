@@ -41,7 +41,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     edx = xi_ld8(XI_PTR(unsigned char *, eax) + (2));
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t3 = (CTkItemInfo_show_for_item_shared_step(eax, &pnx_callee_eax), 0u);
+    t3 = (CTkItemInfo_show_for_item_shared_step(eax, &pnx_callee_eax), pnx_callee_eax);
     t4 = (*out_edx);
     if ((self->field_0x98) == t3) goto L_101f1229;
     edx = t4;

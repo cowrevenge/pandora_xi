@@ -23,7 +23,7 @@ uint32_t eax;
     *out_edx = in_edx;
     t1 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (merit_get_count(t1, &pnx_callee_eax, &pnx_callee_ecx), 0u);
+    t2 = (merit_get_count(t1, &pnx_callee_eax, &pnx_callee_ecx), pnx_callee_eax);
     t3 = (*out_edx);
     if ((int32_t)(uint16_t)t2 <= 0)
     {

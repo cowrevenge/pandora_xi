@@ -6,7 +6,6 @@
 void call_operator_delete_stub(uint32_t param_1, uint32_t param_2, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
 *out_eax = param_2;
 
@@ -14,7 +13,7 @@ void call_operator_delete_stub(uint32_t param_1, uint32_t param_2, uint32_t pnx_
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    operator_delete((*out_eax), (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx);
+    operator_delete((*out_eax), (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx);
       return;
 /* COW_LIFTED END */
 }

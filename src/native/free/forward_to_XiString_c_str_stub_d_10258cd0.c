@@ -10,7 +10,7 @@ uint32_t forward_to_XiString_c_str_stub_d(unsigned char *self, uint32_t *out_ecx
 adjusted_self = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u));
     *out_ecx = adjusted_self;
 
-    const uint32_t result = (XiString_c_str(XI_CAST(uint32_t *, adjusted_self), &pnx_callee_eax), 0u);
+    const uint32_t result = (XiString_c_str(XI_CAST(uint32_t *, adjusted_self), &pnx_callee_eax), pnx_callee_eax);
 
     *out_edx = (*out_edx);
     return result;

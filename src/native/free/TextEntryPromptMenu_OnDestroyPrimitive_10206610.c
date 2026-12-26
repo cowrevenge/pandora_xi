@@ -39,7 +39,7 @@ E_10206610:
     edx = t2;
 E_1020661c:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (YkWndPasswd_OnDestroyPrimitive(0u, XI_CAST(unsigned char *, ecx), 0u, edx, in_esi, in_esi, (pnx_esp - 0x8u), 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    (YkWndPasswd_OnDestroyPrimitive(0u, XI_CAST(unsigned char *, ecx), 0u, edx, in_esi, in_esi, (pnx_esp - 0x8u), 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
     t3 = (*out_edx);
     t4 = (XI_GLOBAL(uint32_t, 0x1062193cu));
     xi_st8(XI_PTR(unsigned char *, t4) + (76), (uint8_t)(0u));

@@ -1399,7 +1399,7 @@ E_101f62a1:
     xi_st32(pnx_sp0 + (-384), (uint32_t)(t214));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x164u);
 
-    *out_eax = (CTkItemData_IsLoaded((XI_GLOBAL(uint32_t, 0x10621808u)), t214, ecx, eax, 0x3f000000u, 0u, t213, eax, ebp, ebx, edi, esi, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = (CTkItemData_IsLoaded((XI_GLOBAL(uint32_t, 0x10621808u)), t214, ecx, eax, 0x3f000000u, 0u, t213, ebp, ebx, edi, esi, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
 E_101f62c2:
     *out_ebx = xi_ld32(pnx_sp0 + (-344));
     *out_esi = xi_ld32(pnx_sp0 + (-352));
@@ -1491,7 +1491,7 @@ E_101f531c:
     xi_st32(pnx_sp0 + (-384), (uint32_t)(t210));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x164u);
 
-    *out_eax = (CTkItemData_IsLoaded((XI_GLOBAL(uint32_t, 0x10621808u)), t210, ebx, arg4 + 2u, 0x3f000000u, 0u, t209, eax, ebp, ebx, edi, esi, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = (CTkItemData_IsLoaded((XI_GLOBAL(uint32_t, 0x10621808u)), t210, ebx, arg4 + 2u, 0x3f000000u, 0u, t209, ebp, ebx, edi, esi, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
 E_101f5340:
     *out_ebx = xi_ld32(pnx_sp0 + (-344));
     *out_esi = xi_ld32(pnx_sp0 + (-352));
@@ -1545,7 +1545,7 @@ E_101f5389:
     t194 = (XI_GLOBAL(uint32_t, 0x10621808u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x164u);
 
-    t195 = (CTkItemData_IsLoaded(t194, t193, ebx, arg4 + 2u, 0x3f000000u, 0u, t192, eax, ebp, ebx, edi, esi, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t195 = (CTkItemData_IsLoaded(t194, t193, ebx, arg4 + 2u, 0x3f000000u, 0u, t192, ebp, ebx, edi, esi, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t196 = (*out_ecx);
     eax = t195;
     ecx = t196;

@@ -7,7 +7,6 @@
 
 uint32_t YkWndItemCtrlPlnt_Init(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -86,7 +85,7 @@ L_1020737c: ;
             *out_edx = edx;
             t11 = (XI_GLOBAL(uint32_t, 0x10621808u));
             pnx_esp = pnx_sp0_src - 0x10u;
-            t12 = CTkItemData_LoadItemDataNow_NOICON(0u, XI_CAST(unsigned char *, t11), xi_ld16(XI_PTR(unsigned char *, esi) + (0)), edi, edx, esi, edi, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+            t12 = CTkItemData_LoadItemDataNow_NOICON(0u, XI_CAST(unsigned char *, t11), xi_ld16(XI_PTR(unsigned char *, esi) + (0)), edi, edx, esi, edi, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
             t13 = (*out_ecx);
             t14 = (*out_edx);
             if (t12 == 0u)

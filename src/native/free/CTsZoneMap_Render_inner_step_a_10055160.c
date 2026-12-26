@@ -40,7 +40,7 @@ E_100551a0:
         t2 = xi_ld32(self + (8));
         xi_st32(pnx_sp0 + (-56), (uint32_t)(t2));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
-        (YmCameraTask_wraps_EvalCubicSegment_wrapper_f(XI_CAST(unsigned char *, xi_ld32(self + (20))), t2, (uint32_t)(pnx_sp0_src + (uint32_t)(-36)), (uint32_t)(pnx_sp0_src + (uint32_t)(-24)), (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), 0u, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_edx), 0u);
+        (YmCameraTask_wraps_EvalCubicSegment_wrapper_f(XI_CAST(unsigned char *, xi_ld32(self + (20))), t2, (uint32_t)(pnx_sp0_src + (uint32_t)(-36)), (uint32_t)(pnx_sp0_src + (uint32_t)(-24)), (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), 0u, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_edx), pnx_callee_eax);
         x1 = xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-24)) - (double)xi_ldf32(pnx_sp0 + (-36)));
         x0 = xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-16)) - (double)xi_ldf32(pnx_sp0 + (-28)));
     }
@@ -54,7 +54,7 @@ E_1005516a:
         xi_st32(pnx_sp0 + (-56), (uint32_t)(uintptr_t)(self));
         xi_stf32(pnx_sp0 + (-56), (float)((float)(double)(float)d1));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
-        (YmCameraTask_wraps_EvalCubicSegment_wrapper_f(XI_CAST(unsigned char *, xi_ld32(self + (20))), cow_f2bits((double)(float)d1), (uint32_t)(pnx_sp0_src + (uint32_t)(-36)), (uint32_t)(pnx_sp0_src + (uint32_t)(-24)), (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), 0u, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_edx), 0u);
+        (YmCameraTask_wraps_EvalCubicSegment_wrapper_f(XI_CAST(unsigned char *, xi_ld32(self + (20))), cow_f2bits((double)(float)d1), (uint32_t)(pnx_sp0_src + (uint32_t)(-36)), (uint32_t)(pnx_sp0_src + (uint32_t)(-24)), (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), 0u, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_edx), pnx_callee_eax);
         x1 = xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-36)) - (double)xi_ldf32(pnx_sp0 + (-24)));
         x0 = xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-28)) - (double)xi_ldf32(pnx_sp0 + (-16)));
     }

@@ -83,7 +83,7 @@ E_102b3def:
         *out_ecx = ecx;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x14u;
-        t11 = (sqmoChannel_get_key_ptr(XI_CAST(uint32_t *, arg1), ebp, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t11 = (sqmoChannel_get_key_ptr(arg1, ebp, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
         t12 = (*out_ecx);
         t13 = (*out_edx);
         *out_edx = t13;

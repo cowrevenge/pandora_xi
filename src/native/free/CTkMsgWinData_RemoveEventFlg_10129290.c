@@ -20,7 +20,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-12), (uint32_t)(in_esi));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x1cu);
-    t1 = (uint32_t)(uintptr_t)((CTkMsgWinData_CTkMsgWinData_GetTailBufferLineNo((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), &pnx_callee_eax), 0u));
+    t1 = (uint32_t)(uintptr_t)((CTkMsgWinData_CTkMsgWinData_GetTailBufferLineNo((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), &pnx_callee_eax), pnx_callee_eax));
     t2 = (*out_edx);
     xi_st32(pnx_sp0 + (-8), (uint32_t)(t1));
     if ((uint16_t)t1 == 0xffffu)
@@ -39,7 +39,7 @@ L_101292aa: ;
         xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))));
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0xcu;
-        (CTkMsgWinData_CTkMsgWinData_GetPrevString((uint32_t)(uintptr_t)(self), XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-8))), XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-4))), &pnx_callee_eax), 0u);
+        (CTkMsgWinData_CTkMsgWinData_GetPrevString((uint32_t)(uintptr_t)(self), XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-8))), XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-4))), &pnx_callee_eax), pnx_callee_eax);
         t3 = (*out_edx);
         if ((int32_t)arg1 > (int32_t)xi_ld32(XI_PTR(unsigned char *, xi_ld32(pnx_sp0 + (-4))) + (12)))
         {

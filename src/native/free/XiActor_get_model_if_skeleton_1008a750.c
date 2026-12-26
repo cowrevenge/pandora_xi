@@ -24,7 +24,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         {
             edx = t2;
             pnx_esp = pnx_sp0_src - 0x4u;
-            (XiModelActor_XiModelActor_load_model_resource_alt(XI_CAST(struct XiModelActor *, xi_ld32(self + (160))), (uint16_t)arg1, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            (XiModelActor_XiModelActor_load_model_resource_alt(XI_CAST(struct XiModelActor *, xi_ld32(self + (160))), (uint16_t)arg1, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
         }
     }
     return;

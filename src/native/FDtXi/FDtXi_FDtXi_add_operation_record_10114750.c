@@ -183,7 +183,7 @@ E_10114852:
 E_1011486b:
     xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(loc_8));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
-    (FDtXiErrorReportCtrl_AddLobbyOperationRecord(0u, XI_PTRP(unsigned char *, self), in_df, ebp, in_ebx, edi, edx, esi, ebp, in_ebx, edi, esi, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    (FDtXiErrorReportCtrl_AddLobbyOperationRecord(0u, XI_PTRP(unsigned char *, self), in_df, ebp, in_ebx, edi, edx, esi, ebp, in_ebx, edi, esi, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -229,7 +229,7 @@ E_101148cd:
 E_101148e0:
     xi_st32(XI_PTR(unsigned char *, ebp * 0x1cu + (uint32_t)(uintptr_t)(self) + 0x284u), (uint32_t)(loc_8));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
-    (FDtXiErrorReportCtrl_AddLobbyOperationRecord(0u, XI_PTRP(unsigned char *, self), in_df, ebp, in_ebx, edi, edx, esi, ebp, in_ebx, edi, esi, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    (FDtXiErrorReportCtrl_AddLobbyOperationRecord(0u, XI_PTRP(unsigned char *, self), in_df, ebp, in_ebx, edi, edx, esi, ebp, in_ebx, edi, esi, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;

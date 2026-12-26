@@ -438,7 +438,7 @@ E_101aa852:
     t7 = arg_0x8;
     *out_edx = t7;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    (Gfx_SetAspectIndex(t7, eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (Gfx_SetAspectIndex(t7, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t8 = (*out_edx);
     edx = t8;
 E_101aa85c:

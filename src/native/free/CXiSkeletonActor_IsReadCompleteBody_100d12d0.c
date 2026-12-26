@@ -8,7 +8,6 @@
 
 uint32_t CXiSkeletonActor_IsReadCompleteBody(unsigned char *self, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -42,7 +41,7 @@ uint32_t eax;
 L_100d12e9: ;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x18u);
-    t1 = (List_GetTail((uint32_t)(uintptr_t)(xi_ld32(self + (2020))), &pnx_callee_eax), 0u);
+    t1 = (List_GetTail((uint32_t)(uintptr_t)(xi_ld32(self + (2020))), out_eax), (*out_eax));
     t2 = (*out_edx);
     if (t1 == 0u)
     {
@@ -149,7 +148,7 @@ L_100d137b: ;
     edx = t15;
     xi_st32(pnx_sp0 + (-20), (uint32_t)(0u));
     pnx_esp = pnx_sp0_src - 0x10u;
-    t16 = (uint32_t)(uintptr_t)(CXiActor_GetModelPartWord(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, in_edi, edx, esi, in_edi, esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    t16 = (uint32_t)(uintptr_t)(CXiActor_GetModelPartWord(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, in_edi, edx, esi, in_edi, esi, (pnx_esp - 0x8u), out_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
     t17 = (*out_edx);
     if (t16 == 0u)
     {

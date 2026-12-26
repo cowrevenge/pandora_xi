@@ -71,14 +71,14 @@ L_1017c902: ;
             {
                 loc_18 = eax;
                 pnx_esp = pnx_sp0_src - 0x10u;
-                (XiZone_DrawElement(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), arg1, loc_18, arg3, in_df, in_ebp, ebx, edi, edx, in_esi, in_fswx, in_ebp, ebx, edi, in_esi, (pnx_esp - 0x10u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+                (XiZone_DrawElement(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), arg1, loc_18, arg3, in_df, in_ebp, ebx, edi, edx, in_esi, in_fswx, in_ebp, ebx, edi, in_esi, (pnx_esp - 0x10u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
             }
             else
             {
                 loc_18 = eax;
                 *out_ebx = ebx;
                 pnx_esp = pnx_sp0_src - 0x10u;
-                (KO_do_D3DXMatrixMultiply(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), arg1, loc_18, arg3, in_esi, in_fswx, edi, in_esi, (pnx_esp - 0x10u), arg1, loc_18, arg3, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+                (KO_do_D3DXMatrixMultiply(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), arg1, loc_18, arg3, in_esi, in_fswx, edi, in_esi, (pnx_esp - 0x10u), arg1, loc_18, arg3, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
             }
         }
         else

@@ -529,7 +529,7 @@ E_1028fa35:
                 t27 = xi_ld32(XI_PTR(unsigned char *, esi) + (28));
                 t28 = xi_ld32(XI_PTR(unsigned char *, esi) + (24));
                 pnx_esp = pnx_sp0_src - 0x3cu;
-                t29 = (sqgxMatrixCamera(t26, eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t29 = (sqgxMatrixCamera(t26, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                 t30 = (*out_ecx);
                 t31 = (*out_edx);
                 if (xi_ld8(XI_PTR(unsigned char *, esi) + (44)) == 0u)
@@ -651,7 +651,7 @@ E_1028fb04:
     *out_edx = xi_ld32(XI_PTR(unsigned char *, esi) + (24));
     t54 = xi_ld32(XI_PTR(unsigned char *, esi) + (24));
     pnx_esp = pnx_sp0_src - 0x34u;
-    t55 = (sqgxMatrixCamera(t53, eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t55 = (sqgxMatrixCamera(t53, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t56 = (*out_edx);
     d57 = (double)xi_ldf32(XI_PTR(unsigned char *, esi) + (56));
     if (!(d57 < (double)(XI_GLOBAL(float, 0x1032961cu))))
@@ -668,7 +668,7 @@ E_1028fb38:
         xi_st32(pnx_sp0 + (-60), (uint32_t)(t58));
         *out_ecx = t58;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x30u);
-        *out_eax = (sqgxTextureGetSize(t58, XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-20))), XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-24)))), 0u);
+        *out_eax = (sqgxTextureGetSize(t58, (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-24))), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t59 = (*out_ecx);
         if ((XI_GLOBAL(uint32_t, 0x103ba68cu)) != 0xffffffffu)
         {
@@ -755,7 +755,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x30u);
         *out_ecx = t81;
         *out_edx = t82;
         pnx_esp = pnx_sp0_src - 0x34u;
-        t83 = (sqgxTextureClamp(1u), 0u);
+        t83 = (sqgxTextureClamp(1u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
         t84 = (*out_ecx);
         t85 = (*out_edx);
         *out_ecx = t84;
@@ -765,13 +765,13 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x30u);
         t88 = (*out_edx);
         xi_st32(pnx_sp0 + (-60), (uint32_t)(0u));
         *out_ecx = t87;
-        t89 = (sqgxZTest(0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t89 = (sqgxZTest(0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t90 = (*out_ecx);
         t91 = (*out_edx);
         xi_st32(pnx_sp0 + (-64), (uint32_t)(1u));
         *out_ecx = t90;
         pnx_esp = pnx_sp0_src - 0x3cu;
-        t92 = (sqgxZTest(1u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t92 = (sqgxZTest(1u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t93 = (*out_ecx);
         t94 = (*out_edx);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x30u);
@@ -946,13 +946,13 @@ E_1028fd1a:
     *out_ecx = t127;
     *out_edx = t128;
     pnx_esp = pnx_sp0_src - 0x40u;
-    t129 = (sqgxTextureClamp(1u), 0u);
+    t129 = (sqgxTextureClamp(1u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
     t130 = (*out_ecx);
     t131 = (*out_edx);
     xi_st32(pnx_sp0 + (-72), (uint32_t)(0u));
     *out_ecx = t130;
     pnx_esp = pnx_sp0_src - 0x44u;
-    *out_eax = (sqgxZTest(0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = (sqgxZTest(0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t132 = (*out_ecx);
     xi_st32(pnx_sp0 + (-48), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-52), (uint32_t)(0x39u));
@@ -996,7 +996,7 @@ E_1028fd1a:
     t143 = (*out_edx);
     xi_st32(pnx_sp0 + (-48), (uint32_t)(1u));
     *out_ecx = t142;
-    t144 = (sqgxZTest(1u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t144 = (sqgxZTest(1u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t145 = (*out_ecx);
     t146 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0x0u;

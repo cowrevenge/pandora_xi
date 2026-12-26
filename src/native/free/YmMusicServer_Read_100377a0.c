@@ -9,7 +9,6 @@
 
 uint32_t YmMusicServer_Read(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg8, uint32_t arg9, uint32_t arg1, uint32_t arg3, uint32_t in_ebx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -115,7 +114,7 @@ L_100377f4: ;
 ;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x10u;
-        t7 = Mem_AllocFromArea(XI_CAST(unsigned char *, (*out_ecx)), 0x5cu, 4u, ebx, edi, esi, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        t7 = Mem_AllocFromArea(XI_CAST(unsigned char *, (*out_ecx)), 0x5cu, 4u, ebx, edi, esi, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t8 = (*out_edx);
         pnx_esp = pnx_sp0_src - 0x14u;
         t9 = (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t7), t8, (uint32_t *)(uintptr_t)(out_edx)), 0u);
@@ -132,7 +131,7 @@ L_100377f4: ;
             edx = t10;
             esi = t7;
             pnx_esp = pnx_sp0_src - 0x10u;
-            CMoTask_Constructor(XI_CAST(unsigned char *, esi), eax, edx, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+            CMoTask_Constructor(XI_CAST(unsigned char *, esi), eax, edx, (pnx_esp - 0x4u), out_eax, (uint32_t *)(uintptr_t)(out_edx));
             t11 = (*out_edx);
             xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(0x1032a990u));
             if ((XI_GLOBAL(uint32_t, 0x10463948u)) == 0u)
@@ -166,7 +165,7 @@ L_100377f4: ;
             xi_st32(XI_PTR(unsigned char *, esi) + (56), (uint32_t)(0u));
             *out_eax = arg6;
             pnx_esp = pnx_sp0_src - 0x10u;
-            t13 = (glow_tasks_walk(esi, 5u, edi, esi, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t13 = (glow_tasks_walk(esi, 5u, edi, esi, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
             eax = t13;
         }
     }

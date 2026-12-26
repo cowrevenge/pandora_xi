@@ -8,7 +8,6 @@
 
 void YkWndPartyList_ActiveCtrl(unsigned char *self, uint32_t in_ebx, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -47,7 +46,7 @@ uint32_t eax;
     if ((XI_GLOBAL(uint32_t, 0x106643e4u)) != 0u) goto L_10203a29;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (CTkInputCtrl_fn_101598b0(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x1057876cu))), &pnx_callee_eax), 0u);
+    t1 = (CTkInputCtrl_fn_101598b0(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x1057876cu))), out_eax), (*out_eax));
     t2 = (*out_edx);
     if (t1 == 0u) goto L_10203a23;
     eax = t1;
@@ -68,7 +67,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_ebx = 0u;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t7 = CTkInputCtrl_fn_10123a70(0x3bu, 0x27u, 0u, (*out_edx), (pnx_esp - 0x14u), 0x27u, 0xffffffffu, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t7 = CTkInputCtrl_fn_10123a70(0x3bu, 0x27u, 0u, (*out_edx), (pnx_esp - 0x14u), 0x27u, 0xffffffffu, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t8 = (*out_ecx);
     t9 = (*out_edx);
     if ((uint8_t)t7 == 0u)
@@ -144,7 +143,7 @@ L_102039c9: ;
     *out_ebx = 0u;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t20 = CTkInputCtrl_fn_10123a70(0x3bu, 0x28u, 0u, (*out_edx), (pnx_esp - 0x14u), 0x28u, 0xffffffffu, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t20 = CTkInputCtrl_fn_10123a70(0x3bu, 0x28u, 0u, (*out_edx), (pnx_esp - 0x14u), 0x28u, 0xffffffffu, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t21 = (*out_edx);
     if ((uint8_t)t20 == 0u) goto L_10203a29;
     edx = t21;

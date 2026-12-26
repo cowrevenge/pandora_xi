@@ -13,7 +13,6 @@
 
 void Skel_LoadBoneRotTrans(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_edi, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x88u;
 double d16;
@@ -55,7 +54,7 @@ double d16;
     xi_st32(pnx_sp0 + (-120), (uint32_t)(in_esi));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x8cu);
-    (Quat_SetIdentityChained((uint32_t)(pnx_sp0_src + (uint32_t)(-96)), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (Quat_SetIdentityChained((uint32_t)(pnx_sp0_src + (uint32_t)(-96)), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t1 = (*out_edx);
     if (xi_ld32(self + (4)) == 0u)
     {
@@ -130,18 +129,18 @@ L_1003465a: ;
                 edx = t14;
                 *out_edx = edx;
                 pnx_esp = pnx_sp0_src - 0x80u;
-                t19 = (MathVector_ReturnThis((uint32_t)(pnx_sp0_src + (uint32_t)(-64)), &pnx_callee_eax), 0u);
+                t19 = (MathVector_ReturnThis((uint32_t)(pnx_sp0_src + (uint32_t)(-64)), out_eax), (*out_eax));
                 t20 = (*out_edx);
                 *out_edx = t20;
                 t21 = (matrix44_set_identity(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-64)))), 0u);
                 t22 = (*out_edx);
                 xi_st32(pnx_sp0 + (-132), (uint32_t)(0x4096cbe4u));
                 *out_edx = t22;
-                t23 = matrix44_rotate_y(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-64))), 0x4096cbe4u, 0x4096cbe4u, pnx_st, pnx_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+                t23 = matrix44_rotate_y(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-64))), 0x4096cbe4u, 0x4096cbe4u, pnx_st, pnx_top, 0u, out_eax, (uint32_t *)(uintptr_t)(out_edx));
                 t24 = (*out_edx);
                 xi_st32(pnx_sp0 + (-132), (uint32_t)(0x1045f040u));
                 *out_edx = t24;
-                t25 = KzObject_SetPosFromVec(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-64))), 0x1045f040u, edi, edx, in_esi, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+                t25 = KzObject_SetPosFromVec(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-64))), 0x1045f040u, edi, edx, in_esi, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_edx));
                 t26 = (*out_edx);
                 *out_edx = t26;
                 (MathVector_Nop(), 0u);

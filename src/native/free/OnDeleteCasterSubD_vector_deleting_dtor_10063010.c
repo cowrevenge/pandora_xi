@@ -82,7 +82,7 @@ esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) - 
             // We must preserve (*out_edx) across calls if the callee doesn't change it? 
             // Actually, cow_fastcall will handle register passing. We need to pass current (*out_edx) as the second reg arg.
             
-            (free_dt__Q215YmSchedulerTask38LockCasterControl_2733ymschdecript_cppFv_100622c0(0u, XI_CAST(unsigned char *, call_arg), in_ebx, edi, saved_edx, esi, in_fswx, edi, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            (free_dt__Q215YmSchedulerTask38LockCasterControl_2733ymschdecript_cppFv_100622c0(0u, XI_CAST(unsigned char *, call_arg), in_ebx, edi, saved_edx, esi, in_fswx, edi, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
             
             loop_count--;
             if (loop_count == 0) break;
@@ -144,7 +144,7 @@ esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) - 
         {
             current_esi -= 0x78u;
             
-            (free_dt__Q215YmSchedulerTask38LockCasterControl_2733ymschdecript_cppFv_100622c0(0u, XI_CAST(unsigned char *, current_esi), in_ebx, edi, saved_edx, esi, in_fswx, edi, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            (free_dt__Q215YmSchedulerTask38LockCasterControl_2733ymschdecript_cppFv_100622c0(0u, XI_CAST(unsigned char *, current_esi), in_ebx, edi, saved_edx, esi, in_fswx, edi, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
             
             count--;
         }
@@ -201,7 +201,7 @@ esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) - 
         // mov ecx, esi
         // call 0x100622c0
         
-        (free_dt__Q215YmSchedulerTask38LockCasterControl_2733ymschdecript_cppFv_100622c0(0u, XI_CAST(unsigned char *, esi), in_ebx, edi, saved_edx, esi, in_fswx, edi, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        (free_dt__Q215YmSchedulerTask38LockCasterControl_2733ymschdecript_cppFv_100622c0(0u, XI_CAST(unsigned char *, esi), in_ebx, edi, saved_edx, esi, in_fswx, edi, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
         
         if ((bl & 1) != 0)
         {

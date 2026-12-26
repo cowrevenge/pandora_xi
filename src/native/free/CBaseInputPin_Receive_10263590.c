@@ -5,7 +5,6 @@
 
 uint32_t CBaseInputPin_Receive(uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x18u;
 uint32_t eax;
@@ -232,7 +231,7 @@ L_102636c3: ;
     xi_st32(pnx_sp0 + (-16), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-20), (uint32_t)(0x8004022au));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(3u));
-    CBaseFilter_NotifyEvent(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (-112))), 3u, 0x8004022au, 0u, (pnx_esp - 0x10u), &pnx_callee_eax);
+    CBaseFilter_NotifyEvent(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (-112))), 3u, 0x8004022au, 0u, (pnx_esp - 0x10u), out_eax);
     eax = 0x80040200u;
 L_102636ed: ;
     *out_esi = xi_ld32(pnx_sp0 + (-8));

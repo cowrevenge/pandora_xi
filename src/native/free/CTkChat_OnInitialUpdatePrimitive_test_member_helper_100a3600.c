@@ -5,7 +5,7 @@
 
 uint32_t CTkChat_OnInitialUpdatePrimitive_test_member_helper(uint32_t *out_eax)
 {
-*out_eax = (CTkChat_OnDrawPrimitive_call_helper_helper_shared_step((uint32_t *)(uintptr_t)(out_eax)), 0u);
+CTkChat_OnDrawPrimitive_call_helper_helper_shared_step((uint32_t *)(uintptr_t)(out_eax));
     return ((*out_eax) & 0x1fu) ? 1u : 0u;
     return 0u;
 }

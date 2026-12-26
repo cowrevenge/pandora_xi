@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void D3DX_png_set_interlace_handling(uint32_t *param_1, uint32_t *out_eax);
+void D3DX_png_set_interlace_handling(uint32_t param_1, uint32_t *out_eax);

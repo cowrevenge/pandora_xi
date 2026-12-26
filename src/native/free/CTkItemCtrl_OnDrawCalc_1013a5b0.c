@@ -215,7 +215,7 @@ E_1013a6a9:
             *out_ebx = 1u;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0xcu;
-            t23 = (CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, ecx), 1u, 0u, in_df, eax, in_ebp, in_ebx, edi, (*out_edx), in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, edi, in_esi, (pnx_esp - 0xcu), 1u, 0u, pnx_st, pnx_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            t23 = (CTkMenuCtrlData_SetCursol(0u, XI_CAST(unsigned char *, ecx), 1u, 0u, in_df, eax, in_ebp, in_ebx, edi, (*out_edx), in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, edi, in_esi, (pnx_esp - 0xcu), 1u, 0u, pnx_st, pnx_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
             t24 = (*out_edx);
             eax = t23;
             edx = t24;

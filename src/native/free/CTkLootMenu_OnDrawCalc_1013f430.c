@@ -7,7 +7,6 @@
 
 void CTkLootMenu_OnDrawCalc(unsigned char *self, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -23,7 +22,7 @@ uint32_t eax;
     uint32_t t8;
     *out_edx = (uint32_t)(uintptr_t)(self);
     t1 = (XI_GLOBAL(uint32_t, 0x10578214u));
-    t2 = (CTkLoot_GetCurLootSlotNo(t1, &pnx_callee_eax), 0u);
+    t2 = (CTkLoot_GetCurLootSlotNo(t1, out_eax), (*out_eax));
     t3 = (*out_ecx);
     t4 = (*out_edx);
     if (xi_ld16(XI_PTR(unsigned char *, t4) + (34)) != (uint16_t)t2)

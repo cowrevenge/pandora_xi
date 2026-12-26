@@ -9,8 +9,8 @@
 
 uint32_t YkJpeg_do_CopyBlock(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -54,7 +54,7 @@ L_101d079f: ;
     xi_st32(pnx_sp0 + (-1060), (uint32_t)(arg1));
     *out_edx = arg1;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x428u);
-    (YkJpeg_YkJpeg_CopyBlock(arg1, arg2, arg5, arg3, arg4, (uint32_t)(pnx_sp0_src + (uint32_t)(-1024))), 0u);
+    (YkJpeg_YkJpeg_CopyBlock(arg1, arg2, arg5, arg3, arg4, (uint32_t)(pnx_sp0_src + (uint32_t)(-1024)), ebx, out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t1 = (*out_edx);
     xi_st32(pnx_sp0 + (-1040), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-1024))));
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-1024));
@@ -80,7 +80,7 @@ L_101d07e9: ;
     xi_st32(pnx_sp0 + (-1040), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-1044), (uint32_t)(edi));
     *out_edx = t7;
-    t8 = (uint32_t)(uintptr_t)((YkJpeg_YkJpeg_EncodeBlock((struct YkJpeg *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edi, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t8 = (uint32_t)(uintptr_t)((YkJpeg_YkJpeg_EncodeBlock((struct YkJpeg *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edi, 0u, 0u, out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
     t9 = (*out_edx);
     if (ebx != 1u)
     {
@@ -106,7 +106,7 @@ L_101d07e9: ;
     xi_st32(pnx_sp0 + (-1040), (uint32_t)(1u));
     xi_st32(pnx_sp0 + (-1044), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x41cu));
     *out_edx = t13;
-    t14 = (uint32_t)(uintptr_t)((YkJpeg_YkJpeg_EncodeBlock((struct YkJpeg *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x41cu), 1u, 1u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t14 = (uint32_t)(uintptr_t)((YkJpeg_YkJpeg_EncodeBlock((struct YkJpeg *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x41cu), 1u, 1u, out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
     t15 = (*out_edx);
     xi_st32(pnx_sp0 + (-1040), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x51cu));
     *out_edx = t15;
@@ -120,7 +120,7 @@ L_101d07e9: ;
     xi_st32(pnx_sp0 + (-1040), (uint32_t)(2u));
     xi_st32(pnx_sp0 + (-1044), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x51cu));
     *out_edx = t19;
-    (YkJpeg_YkJpeg_EncodeBlock((struct YkJpeg *)(uintptr_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(self + 0x51cu), 2u, 2u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (YkJpeg_YkJpeg_EncodeBlock((struct YkJpeg *)(uintptr_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(self + 0x51cu), 2u, 2u, out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t20 = (*out_edx);
     *out_ebx = xi_ld32(pnx_sp0 + (-1032));
     *out_esi = xi_ld32(pnx_sp0 + (-1028));

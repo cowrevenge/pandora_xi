@@ -36,7 +36,7 @@ uint32_t eax;
     ecx = (XI_GLOBAL(uint32_t, 0x10662d40u));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (FsTextInput_isInputOn(XI_CAST(uint32_t *, ecx), &pnx_callee_eax), 0u);
+    t1 = (FsTextInput_isInputOn(XI_CAST(uint32_t *, ecx), &pnx_callee_eax), pnx_callee_eax);
     t2 = (*out_edx);
     if ((uint8_t)t1 != 0u)
     {
@@ -46,7 +46,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     edx = t2;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t3 = (FsKeyboard_isCtrlDown(0x104e1c40u, 0x1du, &pnx_callee_eax), 0u);
+    t3 = (FsKeyboard_isCtrlDown(0x104e1c40u, 0x1du, &pnx_callee_eax), pnx_callee_eax);
     t4 = (*out_edx);
     if ((uint8_t)t3 != 0u)
     {
@@ -56,7 +56,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     edx = t4;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t5 = (FsKeyboard_isCtrlDown(0x104e1c40u, 0x9du, &pnx_callee_eax), 0u);
+    t5 = (FsKeyboard_isCtrlDown(0x104e1c40u, 0x9du, &pnx_callee_eax), pnx_callee_eax);
     t6 = (*out_edx);
     if ((uint8_t)t5 == 0u)
     {
@@ -84,23 +84,23 @@ L_1012319e: ;
     return 0;
 L_101231ae: ;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t12 = (Cell_TestFlagBit0(0x104e1c40u, arg1, &pnx_callee_eax), 0u);
+    t12 = (Cell_TestFlagBit0(0x104e1c40u, arg1, &pnx_callee_eax), pnx_callee_eax);
     return t12;
 L_101231be: ;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t11 = (FsKeyboard_just(0x104e1c40u, arg1, &pnx_callee_eax), 0u);
+    t11 = (FsKeyboard_just(0x104e1c40u, arg1, &pnx_callee_eax), pnx_callee_eax);
     return t11;
 L_101231ce: ;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t10 = (Cursor_TakeEventFlag(0x104e1c40u, arg1, &pnx_callee_eax), 0u);
+    t10 = (Cursor_TakeEventFlag(0x104e1c40u, arg1, &pnx_callee_eax), pnx_callee_eax);
     return t10;
 L_101231de: ;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t9 = (Cell_TakeFlagBit2(0x104e1c40u, arg1, &pnx_callee_eax), 0u);
+    t9 = (Cell_TakeFlagBit2(0x104e1c40u, arg1, &pnx_callee_eax), pnx_callee_eax);
     return t9;
 L_101231ee: ;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t8 = (FsKeyboard_isCtrlDown(0x104e1c40u, arg1, &pnx_callee_eax), 0u);
+    t8 = (FsKeyboard_isCtrlDown(0x104e1c40u, arg1, &pnx_callee_eax), pnx_callee_eax);
     return t8;
 L_101231fe: ;
     return eax & 0xffffff00u;

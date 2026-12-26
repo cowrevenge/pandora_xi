@@ -242,7 +242,7 @@ E_102566b5:
                     *out_edi = edi;
                     *out_edx = t40;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-                    t41 = pnx_gcall(0x10255840u, 0x4u, 0u, 0u, (uint32_t)(uintptr_t)(edx), 3u, (uint32_t)(uintptr_t)(t40), (uint32_t)(uintptr_t)(t39), (uint32_t)(uintptr_t)(t40));
+                    t41 = std_do_std_Xran_b(0u, t40, t39, t38, in_cf, in_df, ebp, ebx, edi, edx, esi, in_of, in_pf, in_sf, in_zf, ebp, ebx, edi, esi, (pnx_esp - 0x10u), t40, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
                     t42 = (*out_edx);
                     xi_st32(XI_PTR(unsigned char *, esi) + (-12), (uint32_t)(t41));
                     xi_st32(XI_PTR(unsigned char *, esi) + (-8), (uint32_t)(t41));
@@ -269,7 +269,7 @@ E_1025663a:
                     *out_edi = t18;
                     *out_eax = t23;
                     *out_edx = t22;
-                    t25 = pnx_gcall(0x10255840u, 0x4u, 0u, 0u, (uint32_t)(uintptr_t)(edx), 3u, (uint32_t)(uintptr_t)(t24), (uint32_t)(uintptr_t)(t23), (uint32_t)(uintptr_t)(t24));
+                    t25 = std_do_std_Xran_b(0u, t24, t23, t22, in_cf, in_df, ebp, ebx, edi, edx, esi, in_of, in_pf, in_sf, in_zf, ebp, ebx, edi, esi, (pnx_esp - 0x10u), t24, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
                     t26 = (*out_edx);
                     t27 = (game_do_std_do_std_Xran_b_shared_step_b(XI_CAST(uint32_t *, ebx), (uint32_t *)(uintptr_t)(out_eax)), 0u);
                     t28 = t27 * 0x1cu + xi_ld32(XI_PTR(unsigned char *, esi) + (-16));

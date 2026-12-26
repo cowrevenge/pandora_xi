@@ -15,7 +15,7 @@ if (arg2 == 0xFFFFFFFFu)
         return 0u;
     }
 
-    uint32_t r = (DmsgText_AppendString_wrapper_a_inner_step(arg0, arg1, arg2, &pnx_callee_eax), 0u);
+    uint32_t r = (DmsgText_AppendString_wrapper_a_inner_step(arg0, arg1, arg2, &pnx_callee_eax), pnx_callee_eax);
     r = (uint32_t)(uintptr_t)((DmsgText_AppendString((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), r, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_ecx, &pnx_callee_edx), 0u));
     return r;
     return 0u;

@@ -24,7 +24,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         t1 = xi_ld32(self + (8));
         xi_st32(self + (20), (uint32_t)(arg5));
         xi_st32(self + (24), (uint32_t)(arg6));
-        (D3DXCheckTextureRequirements(t1, (uint32_t)(uintptr_t)(self + 0xcu), (uint32_t)(uintptr_t)(self + 0xcu), (uint32_t)(uintptr_t)(self + 0x1cu), 0u, (uint32_t)(uintptr_t)(self + 0x10u), 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x20u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        (D3DXCheckTextureRequirements(t1, (uint32_t)(uintptr_t)(self + 0xcu), (uint32_t)(uintptr_t)(self + 0xcu), (uint32_t)(uintptr_t)(self + 0x1cu), 0u, (uint32_t)(uintptr_t)(self + 0x10u), 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x20u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
         t2 = xi_ld32(self + (12));
         xi_stf32(self + (1156), (float)((float)0.0));
         xi_st32(self + (1140), (uint32_t)(0u));

@@ -72,14 +72,14 @@ E_10205e31:
         *out_edx = t8;
         t10 = xi_ld32(XI_PTR(unsigned char *, t7) + (0));
         t11 = ((uint32_t)(uintptr_t)self->field_0x8);
-        t12 = (CTkMenuCtrlData_set_button_state(t11, 3u, t9, eax, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t12 = (CTkMenuCtrlData_set_button_state(t11, 3u, t9, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t13 = (*out_ecx);
         t14 = (*out_edx);
         *out_edx = t14;
         t15 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 9u, 0xc2u);
         t16 = (*out_edx);
         *out_edx = t16;
-        t17 = (CTkMenuCtrlData_SetButtonHelpString((uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)self->field_0x8)), 3u, t15, 0u, 0u, eax, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t17 = (CTkMenuCtrlData_SetButtonHelpString((uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)self->field_0x8)), 3u, t15, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t18 = (*out_edx);
         eax = t17;
         edx = t18;

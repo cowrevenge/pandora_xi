@@ -16,7 +16,7 @@ uint32_t t1;
     XI_GLOBAL(uint8_t, 0x109a2796u) = (uint8_t)(0xffu);
 ;
     *out_edx = in_edx;
-    t1 = (uint32_t)(uintptr_t)((sqmdIOLoadByFormat((uint32_t)(uintptr_t)(self), 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t1 = (uint32_t)(uintptr_t)((sqmdIOLoadByFormat((uint32_t)(uintptr_t)(self), 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     XI_GLOBAL(uint8_t, 0x109a2795u) = (uint8_t)(0u);

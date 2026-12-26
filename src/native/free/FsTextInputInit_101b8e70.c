@@ -446,7 +446,7 @@ E_101b8feb:
         *out_eax = eax;
         *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-        t42 = (FsTextInputInit_step_ClearWords(eax, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t42 = (FsTextInputInit_step_ClearWords(eax, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         t43 = (*out_edx);
         eax = t42;
         edx = t43;
@@ -459,7 +459,7 @@ E_101b8ff6:
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t45 = pnx_gcall(0x101aeac0u, 0x2u, 0u, (uint32_t)(uintptr_t)(XI_CAST(unsigned char *, eax)), 0u, 1u, (uint32_t)(uintptr_t)(t44));
+    t45 = FsSkb_ctor(XI_CAST(unsigned char *, eax), t44, (pnx_esp - 0x8u));
     t46 = (*out_ecx);
     t47 = (*out_edx);
     eax = t45;
@@ -510,7 +510,7 @@ E_101b9052:
     *out_eax = t51;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t52 = (pnx_gcall(0x10192380u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(XI_CAST(uint32_t *, ecx)), (uint32_t)(uintptr_t)(t51)), 0u);
+    t52 = (TextInputFiles_FindShapeKey2Top(XI_CAST(uint32_t *, ecx), t51, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t53 = (*out_ecx);
     t54 = (*out_edx);
     eax = t52;
@@ -550,7 +550,7 @@ E_101b9081:
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t60 = (pnx_gcall(0x10191b20u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(XI_CAST(uint32_t *, eax)), (uint32_t)(uintptr_t)(t59)), 0u);
+    t60 = (TextInputFiles_FindTopShape(XI_CAST(uint32_t *, eax), t59, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t61 = (*out_ecx);
     t62 = (*out_edx);
     eax = t60;
@@ -585,7 +585,7 @@ E_101b90b2:
     *out_edx = (XI_GLOBAL(uint32_t, 0x1066269cu));
     t66 = (XI_GLOBAL(uint32_t, 0x1066269cu));
     pnx_esp = pnx_sp0_src - 0x8u;
-    t67 = (pnx_gcall(0x10192e50u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(t66)), 0u);
+    t67 = (FsCSKTools_ctor(eax, t66, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t68 = (*out_ecx);
     t69 = (*out_edx);
     eax = t67;

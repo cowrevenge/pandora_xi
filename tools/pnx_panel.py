@@ -277,14 +277,18 @@ class Model:
 
         units = int(b.get('units_total') or 0)
         den = vendor_total or units                    # judged/gold share the README denominator
-        score = engine_rows(eng, eng_age, wanted, watt) + [
+        t64 = {}
+        try:
+            t64 = json.load(open(os.path.join(repo, 'notes', 'true64.json'), encoding='utf-8'))
+        except (OSError, ValueError):
+            pass
+        score = true64_rows(t64) + engine_rows(eng, eng_age, wanted, watt) + [
             ('units native', '%s' % units, ''),
             ('compiled x64', '%s' % b.get('compiled_x64'), pct(int(b.get('compiled_x64') or 0), units)),
             ('compiled x86', '%s' % b.get('compiled_x86'), pct(int(b.get('compiled_x86') or 0), units)),
             ('judged (32-bit)', '%s' % judged, pct(judged, den)),
-            ('gold', '%s' % gold, pct(gold, den)),
-            ('gold / judged', '%s' % gold, pct(gold, judged)),
-            ('trusted gold', '%s' % trusted, pct(trusted, den)),
+            ('gold, boxed included', '%s' % gold, 'equal to the original; NOT the score'),
+            ('trusted, boxed included', '%s' % trusted, ''),
             ('DLL linked', 'YES' if b.get('dll_linked') == 1 else 'NO',
              '%s link errors' % b.get('link_errors')),
             ('compile failures', '%s' % fails, ''),
@@ -330,7 +334,7 @@ class Model:
                 last_push=(last_push[0] if last_push else '(no git)'),
                 stop_armed=os.path.isfile(os.path.join(repo, 'build', 'STOP256')),
                 score=score, drops=self.drops_cached(),
-                eng=eng, eng_age=eng_age, eng_live=eng_live, eng_wanted=wanted,
+                t64=t64, eng=eng, eng_age=eng_age, eng_live=eng_live, eng_wanted=wanted,
                 eng_tail=tail(os.path.join(repo, 'build', 'engine', 'conductor.log'), 14),
                 lane_tail=tail(os.path.join(repo, 'build', 'ai_lane', 'lane.log'), 14),
                 eng_log_age=age_of(os.path.join(repo, 'build', 'engine', 'conductor.log')),
@@ -351,6 +355,22 @@ class Model:
     def get(self):
         with self.lock:
             return dict(self.snap)
+
+
+def true64_rows(t):
+    """The score. Only true 64-bit units count (tools/pnx_true64.py); notes/true64.json is recounted every 5 minutes."""
+    if not t:
+        return [('TRUE 64-BIT', 'NOT COUNTED YET', 'python tools/pnx_true64.py')]
+    tot = float(t.get('total') or 21505)
+    rows = [('TRUE 64-BIT GOLD', '%s' % t.get('gold_true64'), '%.2f%% of %d | counted %s'
+             % (100.0 * int(t.get('gold_true64') or 0) / tot, tot, t.get('at'))),
+            ('  gold but boxed', '%s' % t.get('gold_boxed'), 'still 32-bit inside, not counted'),
+            ('  units true 64-bit', '%s' % t.get('true64'), '%s boxed' % t.get('boxed'))]
+    alone = t.get('only_this_reason') or {}
+    for k, n in sorted((t.get('reasons') or {}).items(), key=lambda x: -x[1]):
+        rows.append(('    needs ' + k.replace('_', ' '), '%s' % n, '%s need only this' % alone.get(k, 0)))
+    rows.append(('', '', ''))
+    return rows
 
 
 def engine_rows(eng, age, wanted, watt=None):
@@ -727,14 +747,17 @@ class View:
         units = int(b.get('units_total') or 0)
         gold, judged = d.get('gold') or 0, d.get('judged') or 0
         allf = int(d.get('vendor_total') or 0) or units     # the README's 21,505 - never divide judged by native-only
-        gpct = '%.3f%% gold%s' % (100.0 * gold / allf, self._delta('gold', gold)) if allf else '? gold'
+        t64 = d.get('t64') or {}
+        tg = t64.get('gold_true64')
+        gpct = ('%.2f%% true 64-bit%s' % (100.0 * int(tg) / allf, self._delta('true64', int(tg)))
+                if allf and tg is not None else 'true 64-bit: not counted yet')
         jpct = '%.1f%% judged%s' % (100.0 * judged / allf, self._delta('judged', judged)) if allf else ''
         self.big.configure(text=gpct + ('   |   %s' % jpct if jpct else ''),
                            fg='#3fb950' if gold > 0 else '#d29922')
         self.sub.configure(
-            text='gold %s (trusted %s)  |  judged %s / all %s  |  compiled x64 %s/%s  |  '
+            text='true 64-bit gold %s  |  boxed gold %s (not counted)  |  judged %s / all %s  |  compiled x64 %s/%s  |  '
                  'boot judged %s/%s  |  link_errors %s  |  failures %s'
-                 % (d.get('gold'), d.get('trusted'), d.get('judged'),
+                 % (tg if tg is not None else '-', t64.get('gold_boxed', '-'), d.get('judged'),
                     d.get('vendor_total') or b.get('units_total'),
                     b.get('compiled_x64'), units, '-', d.get('boot'),
                     b.get('link_errors'), d.get('fails')),

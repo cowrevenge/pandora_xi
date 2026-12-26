@@ -272,7 +272,7 @@ E_1029b006:
         t22 = xi_ld32(XI_PTR(unsigned char *, edi) + (36));
         t23 = arg_0xc;
         pnx_esp = pnx_sp0_src - 0x3cu;
-        t24 = (SqVec_SetXyz(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-40))), t20, t19, t18), 0u);
+        t24 = (SqVec_SetXyz((uint32_t)(pnx_sp0_src + (uint32_t)(-40)), t20, t19, t18, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t25 = (*out_ecx);
         eax = t24;
         ecx = t25;
@@ -317,7 +317,7 @@ E_1029b05b:
         *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-28));
         *out_edx = t34;
         pnx_esp = pnx_sp0_src - 0x70u;
-        t35 = (SqVec_SetXyz(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-28))), t34, t33, t32), 0u);
+        t35 = (SqVec_SetXyz((uint32_t)(pnx_sp0_src + (uint32_t)(-28)), t34, t33, t32, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t36 = (*out_edx);
         eax = t35;
         edx = t36;

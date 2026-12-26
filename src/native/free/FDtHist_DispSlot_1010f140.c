@@ -68,7 +68,7 @@ E_1010f169:
 E_1010f16e:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x24u);
-    t5 = (FDtHistIter_Next(esi, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t5 = (FDtHistIter_Next(esi, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
     t6 = (*out_edx);
     *out_edx = t6;
     t7 = (FDtHistIter_IsDone(t5, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
@@ -93,7 +93,7 @@ L_1010f198: ;
 E_1010f198:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x24u);
-    t9 = (FDtNodeSlotIter_Slot(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-24))), &pnx_callee_eax), 0u);
+    t9 = (FDtNodeSlotIter_Slot(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-24))), &pnx_callee_eax), pnx_callee_eax);
     t10 = (*out_edx);
     (FDtHistIter_dtor(eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
     *out_esi = in_esi;

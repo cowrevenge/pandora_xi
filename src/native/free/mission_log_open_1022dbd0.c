@@ -38,7 +38,7 @@ L_1022dc05: ;
     return;
 L_1022dc10: ;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (mission_log_get_data(&pnx_callee_eax), 0u);
+    t2 = (mission_log_get_data(&pnx_callee_eax), pnx_callee_eax);
     if (t2 < 0x154u) goto L_1022dc27;
     xi_st32(self + (112), (uint32_t)(0xbu));
     return;

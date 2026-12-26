@@ -22,7 +22,7 @@ uint32_t eax;
     else
     {
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t1 = (XiZone_FindSubArea(arg5, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        t1 = (XiZone_FindSubArea(arg5, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
         if (t1 != 0u)
         {
             eax = t1;
@@ -33,6 +33,6 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         }
     }
     pnx_esp = pnx_sp0_src - 0x4u;
-    (XiZone_fn_10189120(XI_CAST(struct XiZone *, eax), arg1, arg2, arg3, arg4, arg2, arg3, 0u, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    (XiZone_fn_10189120(XI_CAST(struct XiZone *, eax), arg1, arg2, arg3, arg4, arg2, arg3, 0u, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
     return;
 }

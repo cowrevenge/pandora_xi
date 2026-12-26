@@ -26,7 +26,7 @@ uint32_t CTkMenuCtrlData_GetCursolShape(unsigned char *self, uint32_t ecx, uint3
        The callee is thiscall-style with no stack arguments and a bare ret,
        so the caller pops nothing.
     */
-    eax = (CTkObList_GetHeadPosition(XI_CAST(uint32_t *, esi), &pnx_callee_eax), 0u);
+    eax = (CTkObList_GetHeadPosition(XI_CAST(uint32_t *, esi), &pnx_callee_eax), pnx_callee_eax);
 
     /* 10118b2c: mov dword ptr [esp + 4], eax */
     xi_st32(XI_PTR(unsigned char *, local) + (0), (uint32_t)(eax));

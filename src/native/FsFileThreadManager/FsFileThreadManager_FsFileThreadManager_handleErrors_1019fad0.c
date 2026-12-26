@@ -7,6 +7,7 @@
 
 void FsFileThreadManager_FsFileThreadManager_handleErrors(struct FsFileThreadManager *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t edx;
@@ -32,7 +33,7 @@ L_1019fae2: ;
     t5 = FsFileThreadManager_locked_handle_error(XI_CAST(unsigned char *, t4), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx));
     t6 = (*out_ecx);
     t7 = (*out_edx);
-    (XiErrDispose(t5, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (XiErrDispose(t5, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
     t8 = ((uint32_t)(uintptr_t)self->m_threadSync);
     t9 = FsFileThreadManager_wait_and_get_error(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t8) + (8))), t8, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx));
     t10 = (*out_edx);

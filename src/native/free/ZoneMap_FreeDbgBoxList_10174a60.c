@@ -136,5 +136,5 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     xi_st32(self + (8), (uint32_t)(0u));
     pnx_esp = pnx_sp0_src - 0x10u;
     *out_edx = edx;
-    ZoneMap_ResetDbgBoxList((uint32_t *)(uintptr_t)(uintptr_t)(self)); return;
+    ZoneMap_ResetDbgBoxList((uint32_t *)(uintptr_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax)); return;
 }

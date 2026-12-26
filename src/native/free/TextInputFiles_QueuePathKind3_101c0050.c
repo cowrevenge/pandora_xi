@@ -64,7 +64,7 @@ L_101c00d7: ;
     xi_st32(pnx_sp0 + (-560), (uint32_t)(arg4));
     xi_st32(pnx_sp0 + (-280), (uint32_t)(arg2));
     xi_st32(pnx_sp0 + (-276), (uint32_t)(arg3));
-    t3 = (XiFileImpl__convertToOpenMode(arg4, &pnx_callee_eax), 0u);
+    t3 = (XiFileImpl__convertToOpenMode(arg4, &pnx_callee_eax), pnx_callee_eax);
     xi_st32(pnx_sp0 + (-560), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-548))));
     xi_st32(pnx_sp0 + (-272), (uint32_t)(t3));
     t4 = FsFileThreadManager_FsFileThreadManager_addFileEvent(XI_CAST(struct FsFileThreadManager *, xi_ld32(self + (496))), (uint32_t)(pnx_sp0_src + (uint32_t)(-548)), edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));

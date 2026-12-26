@@ -9,13 +9,12 @@ void YkCommon_DrawEasedPercentItem1A(uint32_t param_1, uint32_t param_2, uint32_
     uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t piVar1;
-    piVar1 = (uint32_t)(get_font_by_index(1u, &pnx_callee_eax), 0u);
-      (YkCommon_DrawEasedPercentUnitScale(param_1, param_2, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, piVar1) + (0))) + (388)), xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, piVar1) + (0))) + (152)), 0x80001080, 0x80801000, param_3, param_4, (pnx_esp - 0x24u), &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    piVar1 = (uint32_t)(get_font_by_index(1u, &pnx_callee_eax), pnx_callee_eax);
+      (YkCommon_DrawEasedPercentUnitScale(param_1, param_2, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, piVar1) + (0))) + (388)), xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, piVar1) + (0))) + (152)), 0x80001080, 0x80801000, param_3, param_4, (pnx_esp - 0x24u), &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
       return;
 /* COW_LIFTED END */
 }

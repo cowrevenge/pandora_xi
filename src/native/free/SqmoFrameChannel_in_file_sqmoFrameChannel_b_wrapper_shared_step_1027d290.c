@@ -2,15 +2,17 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqmoFrameChannel_in_file_sqmoFrameChannel_b_wrapper_shared_step_1027d290.h"
 
-void SqmoFrameChannel_in_file_sqmoFrameChannel_b_wrapper_shared_step(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5)
+void SqmoFrameChannel_in_file_sqmoFrameChannel_b_wrapper_shared_step(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5, uint32_t *out_eax)
 {
+*out_eax = 0u;
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
     int iVar2;
     iVar2 = 0;
-      if (0 < (int)param_4) {
+      if (0 < param_4) {
         do {
           if ((int8_t)xi_ld8(XI_PTR(unsigned char *, iVar2 + param_3)) == '\0') {
             iVar1 = (int32_t)xi_ld32(XI_PTR(unsigned char *, param_5 + iVar2 * 4));

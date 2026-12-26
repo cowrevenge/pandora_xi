@@ -7,7 +7,6 @@
 
 void KoPlantCheck(uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -73,7 +72,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     if ((int8_t)xi_ld8(XI_PTR(unsigned char *, esi) + (1)) >= 0) goto L_10206882;
     ecx = (ecx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, esi) + (1));
     pnx_esp = pnx_sp0_src - 0x4u;
-    (system_message_decode_and_put(0u, 0x8bu, in_df, in_ebp, in_ebx, in_edi, esi, in_edi, esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    (system_message_decode_and_put(0u, 0x8bu, in_df, in_ebp, in_ebx, in_edi, esi, in_edi, esi, (pnx_esp - 0x8u), out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     return;
 L_10206882: ;
     if (xi_ld8(XI_PTR(unsigned char *, esi) + (0)) > 0xbu) goto L_102068f0;
@@ -93,31 +92,31 @@ L_10206882: ;
     return;
 L_10206892: ;
     pnx_esp = pnx_sp0_src - 0x4u;
-    (system_message_decode_and_put(0u, 0x3eu, in_df, in_ebp, in_ebx, in_edi, esi, in_edi, esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    (system_message_decode_and_put(0u, 0x3eu, in_df, in_ebp, in_ebx, in_edi, esi, in_edi, esi, (pnx_esp - 0x8u), out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     return;
 L_1020689e: ;
     pnx_esp = pnx_sp0_src - 0x4u;
-    (system_message_decode_and_put(0u, eax + 0x3fu, in_df, in_ebp, in_ebx, in_edi, esi, in_edi, esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    (system_message_decode_and_put(0u, eax + 0x3fu, in_df, in_ebp, in_ebx, in_edi, esi, in_edi, esi, (pnx_esp - 0x8u), out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     return;
 L_102068ac: ;
     pnx_esp = pnx_sp0_src - 0x4u;
-    (system_message_decode_and_put(0u, eax + 0x41u, in_df, in_ebp, in_ebx, in_edi, esi, in_edi, esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    (system_message_decode_and_put(0u, eax + 0x41u, in_df, in_ebp, in_ebx, in_edi, esi, in_edi, esi, (pnx_esp - 0x8u), out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     return;
 L_102068ba: ;
     pnx_esp = pnx_sp0_src - 0x4u;
-    (system_message_decode_and_put(0u, eax + 0x43u, in_df, in_ebp, in_ebx, in_edi, esi, in_edi, esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    (system_message_decode_and_put(0u, eax + 0x43u, in_df, in_ebp, in_ebx, in_edi, esi, in_edi, esi, (pnx_esp - 0x8u), out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     return;
 L_102068c8: ;
     pnx_esp = pnx_sp0_src - 0x4u;
-    (system_message_decode_and_put(0u, eax + 0x45u, in_df, in_ebp, in_ebx, in_edi, esi, in_edi, esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    (system_message_decode_and_put(0u, eax + 0x45u, in_df, in_ebp, in_ebx, in_edi, esi, in_edi, esi, (pnx_esp - 0x8u), out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     return;
 L_102068d6: ;
     pnx_esp = pnx_sp0_src - 0x4u;
-    (system_message_decode_and_put(0u, eax + 0x47u, in_df, in_ebp, in_ebx, in_edi, esi, in_edi, esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    (system_message_decode_and_put(0u, eax + 0x47u, in_df, in_ebp, in_ebx, in_edi, esi, in_edi, esi, (pnx_esp - 0x8u), out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     return;
 L_102068e4: ;
     pnx_esp = pnx_sp0_src - 0x4u;
-    (system_message_decode_and_put(0u, eax + 0x49u, in_df, in_ebp, in_ebx, in_edi, esi, in_edi, esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    (system_message_decode_and_put(0u, eax + 0x49u, in_df, in_ebp, in_ebx, in_edi, esi, in_edi, esi, (pnx_esp - 0x8u), out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
 L_102068f0: ;
     return;
 }

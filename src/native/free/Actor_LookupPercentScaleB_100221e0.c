@@ -27,7 +27,7 @@ uint32_t eax;
 E_100221e0:
     t1 = arg_0x4;
     *out_edx = (uint32_t)(uintptr_t)(self);
-    t2 = (Actor_MapPercentScaleIndex(t1, &pnx_callee_eax), 0u);
+    t2 = (Actor_MapPercentScaleIndex(t1, &pnx_callee_eax), pnx_callee_eax);
     t3 = (*out_edx);
     eax = t2;
     edx = t3;

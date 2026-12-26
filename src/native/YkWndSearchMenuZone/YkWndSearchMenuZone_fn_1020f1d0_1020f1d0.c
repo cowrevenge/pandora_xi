@@ -28,7 +28,7 @@ E_1020f1da:
 ;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
 
-    (YkWndSearchMenuZone_OpenZone(0u, XI_PTRP(unsigned char *, self), in_ebp, in_ebx, in_edi, (in_edx & 0xffffff00u) | (uint8_t)arg2, in_esi, in_of, in_pf, in_sf, in_zf, in_esi, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (YkWndSearchMenuZone_OpenZone(0u, XI_PTRP(unsigned char *, self), in_ebp, in_ebx, in_edi, (in_edx & 0xffffff00u) | (uint8_t)arg2, in_esi, in_of, in_pf, in_sf, in_zf, in_esi, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), pnx_callee_eax);
 E_1020f1ed:
     return;
 L_1020f1f0: ;
@@ -41,7 +41,7 @@ E_1020f1f0:
 ;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
 
-    (YkWndSearchMenuZone_OpenZone(0u, XI_PTRP(unsigned char *, self), in_ebp, in_ebx, in_edi, (in_edx & 0xffffff00u) | (uint8_t)arg2, in_esi, in_of, in_pf, in_sf, in_zf, in_esi, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (YkWndSearchMenuZone_OpenZone(0u, XI_PTRP(unsigned char *, self), in_ebp, in_ebx, in_edi, (in_edx & 0xffffff00u) | (uint8_t)arg2, in_esi, in_of, in_pf, in_sf, in_zf, in_esi, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), pnx_callee_eax);
 E_1020f202:
     return;
 }

@@ -13,7 +13,7 @@ void KzObject_SetRot(uint32_t *param_1, uint32_t *param_2, uint32_t param_3, uin
     if (((int32_t)(*(uint32_t *)((char *)(param_1) + 4u)) != 0) && ((int32_t)(*(uint32_t *)((char *)(param_1) + 12u)) != 0)) {
         XI_GLOBAL(uint32_t, 0x1045ec20u) = (uint32_t)(uintptr_t)((int32_t)(*(uint32_t *)((char *)(param_1) + 12u)));
 ;
-        XI_GLOBAL(uint32_t, 0x1045ec24u) = (uint32_t)(uintptr_t)((YmResourceFile_fn_10072fb0((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 4u))), &pnx_callee_eax), 0u));
+        XI_GLOBAL(uint32_t, 0x1045ec24u) = (uint32_t)(uintptr_t)((YmResourceFile_fn_10072fb0((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 4u))), &pnx_callee_eax), pnx_callee_eax));
 ;
         if (param_3 == 0) {
           param_3 = xi_ld16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045ec24u))) + (50)) - 1;

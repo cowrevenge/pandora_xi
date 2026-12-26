@@ -1090,7 +1090,7 @@ L_1017bb70: ;
 E_1017bb70:
     xi_st32(self + (233752), (uint32_t)(0u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x120u);
-    (CTsZoneMap_SetLayerOrder((uint32_t *)(uintptr_t)(uintptr_t)(self)), 0u);
+    (CTsZoneMap_SetLayerOrder((uint32_t *)(uintptr_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
 E_1017bb7d:
     xi_st32(pnx_sp0 + (-292), (uint32_t)(1u));
     t96 = xi_ld32(self + (234664));

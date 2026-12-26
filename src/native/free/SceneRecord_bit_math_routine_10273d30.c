@@ -57,7 +57,7 @@ L_10273d60: ;
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0xcu;
-    (SqVec_bit_math_small(XI_CAST(uint32_t *, arg1), edi, arg2, &pnx_callee_eax), 0u);
+    (SqVec_bit_math_small(XI_CAST(uint32_t *, arg1), edi, arg2, &pnx_callee_eax), pnx_callee_eax);
     t3 = (*out_ecx);
     t4 = (*out_edx);
     if ((int32_t)(edi + 1u) < (int32_t)xi_ld32(XI_PTR(unsigned char *, arg1) + (24)))

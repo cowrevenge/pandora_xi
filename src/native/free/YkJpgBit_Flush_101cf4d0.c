@@ -27,7 +27,7 @@ uint32_t eax;
 E_101cf4d0:
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t1 = (YkJpgBit_Flush_step_furniture_kind_table_get(arg1, arg2, arg3, 0x3f800000u, 0u, 0u, (pnx_esp - 0x14u), 0x3f800000u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = (YkJpgBit_Flush_step_furniture_kind_table_get(arg1, arg2, arg3, 0x3f800000u, 0u, 0u, (pnx_esp - 0x14u), 0x3f800000u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
     t2 = (*out_edx);
     if (arg3 != 0x808080ffu)
     {
@@ -40,7 +40,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
 E_101cf4f7:
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-        (YkJpgBit_Flush_step_furniture_kind_table_get(arg1, arg2, arg3, 0x3f666666u, 0u, 0u, (pnx_esp - 0x14u), 0x3f666666u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (YkJpgBit_Flush_step_furniture_kind_table_get(arg1, arg2, arg3, 0x3f666666u, 0u, 0u, (pnx_esp - 0x14u), 0x3f666666u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
         t3 = (*out_edx);
         edx = t3;
     }

@@ -8,7 +8,6 @@
 
 void menu_mcrselop_fn_101a6510(struct menu_mcrselop *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -31,7 +30,7 @@ uint32_t t1;
     *out_edx = in_edx;
     t2 = (self->field_0x6c);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t3 = (TextInputFiles_GetEntryPtr((uint32_t)(uintptr_t)((self->field_0x14)), t1, &pnx_callee_eax), 0u);
+    t3 = (TextInputFiles_GetEntryPtr((uint32_t)(uintptr_t)((self->field_0x14)), t1, out_eax), (*out_eax));
     t4 = (*out_edx);
     *out_edi = t1;
     *out_edx = t4;
@@ -48,7 +47,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_ebx = (uint32_t)(uintptr_t)(self) + 0x28u;
     *out_edx = t11;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t12 = fn_10312031(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x28u), t9, in_ebp, (*out_edx), in_esi, in_esi, (pnx_esp - 0x18u), &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t12 = fn_10312031(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x28u), t9, in_ebp, (*out_edx), in_esi, in_esi, (pnx_esp - 0x18u), out_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t13 = (*out_edx);
     *out_edi = t1 + 1u;
     pnx_esp = pnx_sp0_src - 0x4u;

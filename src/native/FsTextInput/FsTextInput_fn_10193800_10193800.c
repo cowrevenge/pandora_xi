@@ -6,8 +6,8 @@
 void FsTextInput_fn_10193800(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
+*out_ecx = (XI_GLOBAL(uint32_t, 0x106626ccu));
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
@@ -15,7 +15,7 @@ void FsTextInput_fn_10193800(uint32_t param_1, uint32_t param_2, uint32_t param_
     if ((XI_GLOBAL(uint32_t, 0x106626ccu)) == 0) {
         *out_eax = (uint32_t)(0xffffffff); return;
       }
-      FsConfig_add_change_callback(XI_CAST(unsigned char *, (*out_ecx)), param_1, param_2, param_3, 0u, 0u, (*out_edx), 0u, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_edx);
+      FsConfig_add_change_callback(XI_CAST(unsigned char *, (*out_ecx)), param_1, param_2, param_3, 0u, 0u, (*out_edx), 0u, (pnx_esp - 0x10u), out_eax, out_edx);
       *out_eax = (uint32_t)(1); return;
 /* COW_LIFTED END */
 }

@@ -33,6 +33,6 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x34u);
     xi_st32(pnx_sp0 + (-40), (uint32_t)(arg1));
     xi_st32(pnx_sp0 + (-44), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-48), (uint32_t)(uintptr_t)(self));
-    (XiSkeletonActor_get_origin_vector_inner_step((uint32_t)(uintptr_t)(self + 0x674u), (uint32_t)(uintptr_t)(self), 0u, arg1, (pnx_esp - 0x20u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    (XiSkeletonActor_get_origin_vector_inner_step((uint32_t)(uintptr_t)(self + 0x674u), (uint32_t)(uintptr_t)(self), 0u, arg1, (pnx_esp - 0x20u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
     return;
 }

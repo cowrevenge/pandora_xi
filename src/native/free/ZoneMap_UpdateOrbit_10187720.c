@@ -780,7 +780,7 @@ E_10187eec:
             *out_eax = eax;
             *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-180));
             pnx_esp = pnx_sp0_src - 0xd4u;
-            t178 = (vec3_scale_inplace(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-180))), 0x3dcccccdu), 0u);
+            t178 = (vec3_scale_inplace((uint32_t)(pnx_sp0_src + (uint32_t)(-180)), 0x3dcccccdu, (uint32_t *)(uintptr_t)(out_eax)), 0u);
             t179 = (*out_ecx);
             eax = t178;
             ecx = t179;
@@ -836,7 +836,7 @@ E_10187f2f:
             *out_ecx = ecx;
             *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-148));
             pnx_esp = pnx_sp0_src - 0xf8u;
-            (vec3_scale_inplace(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-148))), 0x3dcccccdu), 0u);
+            (vec3_scale_inplace((uint32_t)(pnx_sp0_src + (uint32_t)(-148)), 0x3dcccccdu, (uint32_t *)(uintptr_t)(out_eax)), 0u);
             t190 = (*out_ecx);
             t191 = (*out_edx);
             ecx = t190;
@@ -875,7 +875,7 @@ E_10187fa0:
                 *out_eax = eax;
                 *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x16cu);
                 pnx_esp = pnx_sp0_src - 0xc4u;
-    t201 = (uint32_t)(uintptr_t)((vec3_scale_inplace((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x16cu), 0x3f333333u), 0u));
+    t201 = (uint32_t)(uintptr_t)((vec3_scale_inplace((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x16cu), 0x3f333333u, (uint32_t *)(uintptr_t)(out_eax)), 0u));
                 t202 = (*out_ecx);
                 eax = t201;
                 ecx = t202;
@@ -900,7 +900,7 @@ E_10187f81:
                 *out_ecx = ecx;
                 *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-100));
                 pnx_esp = pnx_sp0_src - 0xccu;
-                (vec3_scale_inplace(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-100))), 0x3dcccccdu), 0u);
+                (vec3_scale_inplace((uint32_t)(pnx_sp0_src + (uint32_t)(-100)), 0x3dcccccdu, (uint32_t *)(uintptr_t)(out_eax)), 0u);
                 t197 = (*out_ecx);
                 t198 = (*out_edx);
                 ecx = t197;
@@ -941,7 +941,7 @@ E_10187fd4:
             *out_ecx = ecx;
             *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-164));
             pnx_esp = pnx_sp0_src - 0xd4u;
-            (vec3_scale_inplace(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-164))), 0x3dcccccdu), 0u);
+            (vec3_scale_inplace((uint32_t)(pnx_sp0_src + (uint32_t)(-164)), 0x3dcccccdu, (uint32_t *)(uintptr_t)(out_eax)), 0u);
             t206 = (*out_ecx);
             t207 = (*out_edx);
             ecx = t206;
@@ -997,7 +997,7 @@ E_10188017:
             *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-132));
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0xf8u;
-            t218 = (vec3_scale_inplace(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-132))), 0x3dcccccdu), 0u);
+            t218 = (vec3_scale_inplace((uint32_t)(pnx_sp0_src + (uint32_t)(-132)), 0x3dcccccdu, (uint32_t *)(uintptr_t)(out_eax)), 0u);
             t219 = (*out_edx);
             eax = t218;
             edx = t219;
@@ -1038,7 +1038,7 @@ E_10188088:
                 *out_eax = eax;
                 *out_edx = edx;
                 pnx_esp = pnx_sp0_src - 0xc4u;
-    t230 = (uint32_t)(uintptr_t)((vec3_scale_inplace((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x19cu), 0x3f333333u), 0u));
+    t230 = (uint32_t)(uintptr_t)((vec3_scale_inplace((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x19cu), 0x3f333333u, (uint32_t *)(uintptr_t)(out_eax)), 0u));
                 t231 = (*out_edx);
                 eax = t230;
                 edx = t231;
@@ -1064,7 +1064,7 @@ E_10188069:
                 *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-116));
                 *out_edx = edx;
                 pnx_esp = pnx_sp0_src - 0xccu;
-                t226 = (vec3_scale_inplace(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-116))), 0x3dcccccdu), 0u);
+                t226 = (vec3_scale_inplace((uint32_t)(pnx_sp0_src + (uint32_t)(-116)), 0x3dcccccdu, (uint32_t *)(uintptr_t)(out_eax)), 0u);
                 t227 = (*out_edx);
                 eax = t226;
                 edx = t227;

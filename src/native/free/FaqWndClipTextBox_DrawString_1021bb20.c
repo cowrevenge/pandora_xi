@@ -20,6 +20,6 @@ uint32_t t1;
     t1 = (in_eax & 0xffffff00u) | xi_ld8(self + (15));
     t2 = (in_edx & 0xffffff00u) | xi_ld8(self + (14));
     t3 = ((t1 & 0xffff0000u) | (uint8_t)arg4) * 0xeu;
-    (FaqWndTextBox_drawClipString(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), arg1, arg2, arg3, t3, t2, t1, in_ebp, in_ebx, in_edi, in_edx, in_esi, in_zf, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x1cu), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (FaqWndTextBox_drawClipString(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), arg1, arg2, arg3, t3, t2, t1, in_ebp, in_ebx, in_edi, in_edx, in_esi, in_zf, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x1cu), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), pnx_callee_eax);
     return;
 }

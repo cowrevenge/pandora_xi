@@ -2,8 +2,12 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmDB_global_state_small_10015080.h"
 
-void YmDB_global_state_small(uint32_t param_1)
+void YmDB_global_state_small(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx)
 {
+*out_ecx = (XI_GLOBAL(uint32_t, 0x104568fcu));
+*out_eax = param_1;
+*out_eax = (uint32_t)(param_1);
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */

@@ -32,7 +32,7 @@ uint32_t eax;
     uint32_t t9;
     t1 = arg_0x4;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (CTkMenuResource_get_entry((XI_GLOBAL(uint32_t, 0x10578428u)), t1, 0u, ebx, edi, esi, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t2 = (CTkMenuResource_get_entry((XI_GLOBAL(uint32_t, 0x10578428u)), t1, 0u, ebx, edi, esi, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
     t3 = (*out_edx);
     if (t2 == 0u)
     {

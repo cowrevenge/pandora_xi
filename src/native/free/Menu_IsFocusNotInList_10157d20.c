@@ -11,7 +11,7 @@ uint32_t eax;
     uint32_t edx;
     uint32_t t1;
 
-    t1 = (Menu_GetFocusedItem(XI_CAST(uint32_t *, 0x10621838u), &pnx_callee_eax), 0u);
+    t1 = (Menu_GetFocusedItem(XI_CAST(uint32_t *, 0x10621838u), &pnx_callee_eax), pnx_callee_eax);
     if (t1 != 0u)
     {
         eax = t1;

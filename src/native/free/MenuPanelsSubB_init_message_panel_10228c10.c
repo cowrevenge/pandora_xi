@@ -9,15 +9,14 @@ uint32_t MenuPanelsSubB_init_message_panel(unsigned char *self, uint32_t pnx_sp0
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x4u;
 const unsigned char *local = pnx_sp0 - (4);
     xi_st32(pnx_sp0 + (-4), (uint32_t)(uintptr_t)(self));
 
-    (KaMenuMagicSel_fn_10221900((uint32_t)(uintptr_t)(self), 0x10229180u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x14u), &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    (KaMenuMagicSel_fn_10221900((uint32_t)(uintptr_t)(self), 0x10229180u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
 
-    (KaListBox_SetListCnt((unsigned char *)(uintptr_t)(uintptr_t)(self), 0xEu, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    (KaListBox_SetListCnt((unsigned char *)(uintptr_t)(uintptr_t)(self), 0xEu, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
 
     pnx_gcall_at(pnx_esp, 0x100e47a0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(local)));
 

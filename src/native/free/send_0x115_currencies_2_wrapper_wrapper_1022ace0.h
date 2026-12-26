@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void send_0x115_currencies_2_wrapper_wrapper(uint32_t param_1, uint32_t in_eax, uint32_t *out_edx);
+void send_0x115_currencies_2_wrapper_wrapper(uint32_t param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi);

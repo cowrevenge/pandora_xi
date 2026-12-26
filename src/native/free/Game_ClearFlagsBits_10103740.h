@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void Game_ClearFlagsBits();
+void Game_ClearFlagsBits(uint32_t *out_eax);

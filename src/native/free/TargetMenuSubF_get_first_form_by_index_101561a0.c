@@ -5,7 +5,6 @@
 
 void TargetMenuSubF_get_first_form_by_index(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -60,7 +59,7 @@ L_101561e9: ;
     t11 = xi_ld32(self + (20));
     t12 = xi_ld32(self + (16));
     pnx_esp = pnx_sp0_src - 0x4u;
-    t13 = TargetMenuSubF_do_PickFormString((*out_ecx), XI_CAST(unsigned char *, t12), t11, t10, 0u, arg1, arg2, arg3, arg4, t9, t8, 0u, 0u, 0u, t11, 0u, 0u, in_edi, 0u, 0u, 0u, 0u, 0u, 0u, 0u, in_edi, 0u, (pnx_esp - 0x2cu), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t13 = TargetMenuSubF_do_PickFormString((*out_ecx), XI_CAST(unsigned char *, t12), t11, t10, 0u, arg1, arg2, arg3, arg4, t9, t8, 0u, 0u, 0u, t11, 0u, 0u, in_edi, 0u, 0u, 0u, 0u, 0u, 0u, 0u, in_edi, 0u, (pnx_esp - 0x2cu), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t14 = xi_ld32(self + (32));
     t15 = xi_ld32(self + (36));
     t16 = xi_ld32(self + (48));

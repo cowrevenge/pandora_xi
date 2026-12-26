@@ -8,7 +8,6 @@
 uint32_t net_cipher_decrypt(uint32_t pnx_entry, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x5dcu;
@@ -115,11 +114,11 @@ E_100dd74a:
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-1332));
     *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-1464));
     pnx_esp = pnx_sp0_src - 0x544u;
-    t4 = (MD5Update((uint32_t)(pnx_sp0_src + (uint32_t)(-1464)), (uint32_t)(pnx_sp0_src + (uint32_t)(-1332)), arg6 - 0x2cu, 0u, 0u, edi, esi, (pnx_esp - 0x98u), &pnx_callee_edx), 0u);
+    t4 = (MD5Update((uint32_t)(pnx_sp0_src + (uint32_t)(-1464)), (uint32_t)(pnx_sp0_src + (uint32_t)(-1332)), arg6 - 0x2cu, 0u, 0u, edi, esi, (pnx_esp - 0x98u), out_edx), 0u);
     t5 = (*out_ecx);
     xi_st32(pnx_sp0 + (-1500), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-1464))));
     pnx_esp = pnx_sp0_src - 0x548u;
-    (MD5Final((uint32_t)(pnx_sp0_src + (uint32_t)(-1464)), edi, esi, (pnx_esp - 0x98u), &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (MD5Final((uint32_t)(pnx_sp0_src + (uint32_t)(-1464)), edi, esi, (pnx_esp - 0x98u), &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u);
     esi = (uint32_t)(pnx_sp0_src + (uint32_t)(-1376));
     edi = arg6 + (uint32_t)(pnx_sp0_src + (uint32_t)(-1376));
     ecx = 4u;

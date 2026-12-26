@@ -65,7 +65,7 @@ uint32_t ebx = arg0;
                      call 0x101040e0
                      add esp, 0x14
                 */
-                (YkWndAuctionMarket_set_query_inner_step_shared_step_a(esi, eax & 0xFFFFu, arg_0x4, 0u, 0u, &pnx_callee_eax), 0u);
+                (YkWndAuctionMarket_set_query_inner_step_shared_step_a(esi, eax & 0xFFFFu, arg_0x4, 0u, 0u, &pnx_callee_eax), pnx_callee_eax);
             }
             else if (target == 0x101d77b7u)
             {

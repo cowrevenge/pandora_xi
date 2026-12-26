@@ -91,7 +91,7 @@ E_102597d1:
     }
 E_102597d7:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    (DmsgText_IsEmpty(XI_CAST(uint32_t *, ecx), &pnx_callee_eax), 0u);
+    (DmsgText_IsEmpty(XI_CAST(uint32_t *, ecx), &pnx_callee_eax), pnx_callee_eax);
     *out_esi = in_esi;
     *out_edi = in_edi;
     return;

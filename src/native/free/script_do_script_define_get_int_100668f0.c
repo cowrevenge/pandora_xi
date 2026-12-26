@@ -12,7 +12,6 @@
 
 uint32_t script_do_script_define_get_int(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -45,7 +44,7 @@ double d17;
     xi_st32(pnx_sp0 + (-44), (uint32_t)(arg2 + 1u));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x30u);
-    t1 = script_do_script_define_list_pop(0u, XI_CAST(unsigned char *, arg3), arg2 + 1u, 1u, in_ebx, in_edi, edx, in_esi, in_edi, in_esi, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t1 = script_do_script_define_list_pop(0u, XI_CAST(unsigned char *, arg3), arg2 + 1u, 1u, in_ebx, in_edi, edx, in_esi, in_edi, in_esi, (pnx_esp - 0xcu), out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 == 0u)
@@ -58,7 +57,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x30u);
     eax = t1;
     edx = t3;
     pnx_esp = pnx_sp0_src - 0x24u;
-    t4 = (script_define_get_int(XI_CAST(uint32_t *, eax), &pnx_callee_eax), 0u);
+    t4 = (script_define_get_int(XI_CAST(uint32_t *, eax), out_eax), (*out_eax));
     t5 = xi_ld32(pnx_sp0 + (-36));
     xi_st32(XI_PTR(unsigned char *, arg1) + (8), (uint32_t)(t4));
     xi_st8(XI_PTR(unsigned char *, arg1) + (4), (uint8_t)(3u));
@@ -96,7 +95,7 @@ L_10066946: ;
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x24u;
-    t10 = (script_eval_logical_expression_shared_step_b(arg2, &pnx_callee_eax), 0u);
+    t10 = (script_eval_logical_expression_shared_step_b(arg2, out_eax), (*out_eax));
     t11 = (*out_ecx);
     t12 = (*out_edx);
     xi_st32(pnx_sp0 + (-40), (uint32_t)(arg2));
@@ -121,7 +120,7 @@ L_10066997: ;
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x24u;
-    t14 = (script_eval_logical_expression_shared_step_c(arg2, &pnx_callee_eax), 0u);
+    t14 = (script_eval_logical_expression_shared_step_c(arg2, out_eax), (*out_eax));
     t15 = (*out_ecx);
     t16 = (*out_edx);
     if ((uint8_t)t14 == 0u)
@@ -133,7 +132,7 @@ L_10066997: ;
     edx = t16;
     xi_st32(pnx_sp0 + (-40), (uint32_t)(arg2));
     pnx_esp = pnx_sp0_src - 0x24u;
-    fn_10313922(XI_CAST(unsigned char *, ecx), arg2, 0u, 0u, 0u, edx, 0u, (pnx_esp - 0x8u), pnx_st, pnx_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    fn_10313922(XI_CAST(unsigned char *, ecx), arg2, 0u, 0u, 0u, edx, 0u, (pnx_esp - 0x8u), pnx_st, pnx_top, 0u, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     d17 = xi_fpop(pnx_st, pnx_top);
     xi_stf32(XI_PTR(unsigned char *, arg1) + (8), (float)((float)d17));
     xi_st8(XI_PTR(unsigned char *, arg1) + (4), (uint8_t)(2u));

@@ -10,7 +10,6 @@
 
 uint32_t cmd_query_player_by_name(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x9cu;
 uint32_t t1;
@@ -51,13 +50,13 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0xa0u);
     xi_st32(pnx_sp0 + (-128), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-104))));
     *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-104));
     pnx_esp = pnx_sp0_src - 0x78u;
-    (FFWCaClrQueryZone(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-104))), &pnx_callee_eax), 0u);
+    (FFWCaClrQueryZone(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-104))), out_eax), (*out_eax));
     t7 = (*out_ecx);
     xi_st32(pnx_sp0 + (-132), (uint32_t)(0x1047d230u));
     xi_st32(pnx_sp0 + (-136), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-104))));
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-104));
     pnx_esp = pnx_sp0_src - 0x7cu;
-    (FFWCaSetQueryName((uint32_t)(pnx_sp0_src + (uint32_t)(-104)), 0x1047d230u, &pnx_callee_eax), 0u);
+    (FFWCaSetQueryName((uint32_t)(pnx_sp0_src + (uint32_t)(-104)), 0x1047d230u, out_eax), (*out_eax));
     t8 = (*out_edx);
     xi_st32(pnx_sp0 + (-140), (uint32_t)(0x1047d230u));
     xi_st32(pnx_sp0 + (-144), (uint32_t)(arg2));
@@ -65,7 +64,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0xa0u);
     xi_st32(pnx_sp0 + (-152), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-156), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-104))));
     *out_eax = arg2;
-    t9 = (gcCacheTerminate((uint32_t)(pnx_sp0_src + (uint32_t)(-104)), 0u, 3u, arg2, 0x1047d230u, (pnx_esp - 0x20u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t9 = (gcCacheTerminate((uint32_t)(pnx_sp0_src + (uint32_t)(-104)), 0u, 3u, arg2, 0x1047d230u, (pnx_esp - 0x20u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     return t9;
     return 0u;
 }

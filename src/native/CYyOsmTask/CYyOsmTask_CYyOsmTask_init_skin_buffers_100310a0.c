@@ -7,7 +7,6 @@ void CYyOsmTask_CYyOsmTask_init_skin_buffers(struct CYyOsmTask *self, uint32_t a
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -53,7 +52,7 @@ L_100310d9: ;
         }
         ecx = ecx - 1u;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        fn_103134c6(0x10031180u, eax, edx, eax, ecx, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        fn_103134c6(0x10031180u, eax, edx, eax, ecx, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, out_edx);
     }
     if ((int32_t)((self->field_0x10) - 1u) <= 0)
     {

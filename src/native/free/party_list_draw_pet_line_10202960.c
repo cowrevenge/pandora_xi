@@ -13,7 +13,6 @@
 
 uint32_t party_list_draw_pet_line(unsigned char *self, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -73,7 +72,7 @@ L_10202976: ;
 L_1020298b: ;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     pnx_esp = pnx_sp0_src - 0x8u;
-    t6 = (menu_raid2_fn_10202c20(&pnx_callee_eax), 0u);
+    t6 = (menu_raid2_fn_10202c20(out_eax), (*out_eax));
     t7 = (*out_ecx);
     if ((uint8_t)t6 == 0u)
     {
@@ -101,7 +100,7 @@ L_1020299d: ;
     t10 = (uint32_t)(uintptr_t)((CTkTarget_fn_101cb090(ebx + 0x1au, arg2 + 7u, t9, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x38u), eax, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
         t11 = (*out_edx);
         *out_edx = t11;
-        t12 = (actor_model_is_mount_range(XI_CAST(uint32_t *, esi), &pnx_callee_eax), 0u);
+        t12 = (actor_model_is_mount_range(XI_CAST(uint32_t *, esi), out_eax), (*out_eax));
         t13 = (*out_ecx);
         t14 = (*out_edx);
         if ((uint8_t)t12 != 0u)
@@ -131,7 +130,7 @@ L_1020299d: ;
                 edx = t17;
                 *out_edx = edx;
                 pnx_esp = pnx_sp0_src - 0x10u;
-                t18 = (Acter_GetDwordIfIdMatch(&pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t18 = (Acter_GetDwordIfIdMatch(out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
                 t19 = (*out_edx);
                 *out_ebx = ebx;
                 *out_ecx = (uint32_t)(uintptr_t)(self);

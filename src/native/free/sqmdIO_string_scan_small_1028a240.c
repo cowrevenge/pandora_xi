@@ -39,7 +39,7 @@ unsigned af;
 L_1028a262: ;
     *out_edx = arg1;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (SqmdSort_return_false_indirect(&pnx_callee_eax), 0u);
+    t1 = (SqmdSort_return_false_indirect(&pnx_callee_eax), pnx_callee_eax);
     t2 = (*out_edx);
     *out_edx = t2;
     return t1 & 0xffffff00u;

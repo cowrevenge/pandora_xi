@@ -14,7 +14,7 @@ uint32_t eax;
     uint32_t t1;
     uint32_t t2;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (get_font_by_index(2u, &pnx_callee_eax), 0u);
+    t1 = (get_font_by_index(2u, &pnx_callee_eax), pnx_callee_eax);
     eax = t1;
     ecx = 0x1037f24cu;
     edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x50u);

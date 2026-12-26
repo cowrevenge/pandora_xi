@@ -227,7 +227,7 @@ E_101d4717:
     xi_st32(pnx_sp0 + (-68), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-48))));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x40u);
 
-    (Camera_SetPosition(edi, (uint32_t)(pnx_sp0_src + (uint32_t)(-48)), eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (Camera_SetPosition(edi, (uint32_t)(pnx_sp0_src + (uint32_t)(-48)), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
 L_101d4723: ;
 E_101d4723:
     t40 = xi_ld32(XI_PTRP(unsigned char *, ebx * 4u + (uint32_t)(uintptr_t)(self) + xi_ld8(XI_PTR(unsigned char *, arg_0x4) + (2)) * 4u + 0x4cu));

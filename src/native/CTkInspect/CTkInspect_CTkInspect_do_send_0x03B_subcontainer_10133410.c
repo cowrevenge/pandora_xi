@@ -7,7 +7,6 @@
 
 uint32_t CTkInspect_CTkInspect_do_send_0x03B_subcontainer(struct CTkInspect *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -62,7 +61,7 @@ L_10133431: ;
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t6 = (CTkInspect_OnCreate_shared_step(eax, &pnx_callee_eax), 0u);
+    t6 = (CTkInspect_OnCreate_shared_step(eax, out_eax), (*out_eax));
     t7 = (*out_ecx);
     t8 = (*out_edx);
     if (t6 != 8u)
@@ -82,7 +81,7 @@ L_10133448: ;
     t11 = (ecx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg1) + (2));
     *out_edx = t9;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t12 = CTkInspect_CTkInspect_do_GetSlotForEntry(0u, XI_PTRP(struct CTkInspect *, self), t11, t10, t9, in_ebp, ebx, in_edi, (*out_edx), in_esi, in_ebp, ebx, in_edi, in_esi, (pnx_esp - 0x10u), t9, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t12 = CTkInspect_CTkInspect_do_GetSlotForEntry(0u, XI_PTRP(struct CTkInspect *, self), t11, t10, t9, in_ebp, ebx, in_edi, (*out_edx), in_esi, in_ebp, ebx, in_edi, in_esi, (pnx_esp - 0x10u), t9, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t13 = (*out_ecx);
     t14 = (*out_edx);
     if ((uint8_t)t12 != 0u)

@@ -5,7 +5,6 @@
 
 void CTkDbAccount_OnDestroyPrimitive(unsigned char *self, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -45,7 +44,7 @@ uint32_t eax;
     t1 = xi_ld32(self + (312));
     xi_st8(self + (20), (uint8_t)(1u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = XiTextInputContext_getString(XI_CAST(unsigned char *, t1), 0u, 0u, in_eax, (*out_edx), (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t2 = XiTextInputContext_getString(XI_CAST(unsigned char *, t1), 0u, 0u, in_eax, (*out_edx), (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_edx));
     t3 = (*out_ecx);
     eax = t2;
     ecx = t3;
@@ -64,7 +63,7 @@ L_1012d809: ;
     edx = edx + 1u;
     t5 = xi_ld32(self + (316));
     pnx_esp = pnx_sp0_src - 0x8u;
-    t6 = XiTextInputContext_getString(XI_CAST(unsigned char *, t5), 0u, 0u, eax, (*out_edx), (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t6 = XiTextInputContext_getString(XI_CAST(unsigned char *, t5), 0u, 0u, eax, (*out_edx), (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_edx));
     t7 = (*out_ecx);
     eax = t6;
     ecx = t7;
@@ -83,7 +82,7 @@ L_1012d822: ;
     edx = edx + 1u;
     t9 = xi_ld32(self + (320));
     pnx_esp = pnx_sp0_src - 0x8u;
-    t10 = XiTextInputContext_getString(XI_CAST(unsigned char *, t9), 0u, 0u, eax, (*out_edx), (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t10 = XiTextInputContext_getString(XI_CAST(unsigned char *, t9), 0u, 0u, eax, (*out_edx), (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_edx));
     t11 = (*out_ecx);
     eax = t10;
     ecx = t11;
@@ -102,7 +101,7 @@ L_1012d83b: ;
     edx = edx + 1u;
     t13 = xi_ld32(self + (324));
     pnx_esp = pnx_sp0_src - 0x8u;
-    t14 = XiTextInputContext_getString(XI_CAST(unsigned char *, t13), 0u, 0u, eax, (*out_edx), (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t14 = XiTextInputContext_getString(XI_CAST(unsigned char *, t13), 0u, 0u, eax, (*out_edx), (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_edx));
     t15 = (*out_ecx);
     eax = t14;
     ecx = t15;

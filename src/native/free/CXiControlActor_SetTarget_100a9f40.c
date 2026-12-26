@@ -8,7 +8,6 @@
 
 void CXiControlActor_SetTarget(unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -46,7 +45,7 @@ uint32_t eax;
     eax = xi_ld32(self + (112));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x120u);
-    t1 = (XiControlActor_XiControlActor_return_true(&pnx_callee_eax), 0u);
+    t1 = (XiControlActor_XiControlActor_return_true(out_eax), (*out_eax));
     t2 = (*out_edx);
     if ((uint8_t)t1 == 0u)
     {
@@ -60,14 +59,14 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x120u);
     {
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x108u;
-        t3 = (XiActor_GetId(arg1, &pnx_callee_eax), 0u);
+        t3 = (XiActor_GetId(arg1, out_eax), (*out_eax));
         t4 = (*out_edx);
         xi_st32(pnx_sp0 + (-268), (uint32_t)(t3));
         xi_st32(pnx_sp0 + (-272), (uint32_t)(0x1035bd1cu));
         xi_st32(pnx_sp0 + (-276), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-256))));
         *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-256));
         pnx_esp = pnx_sp0_src - 0x108u;
-        fn_10312031(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-256)), 0x1035bd1cu, in_ebp, edx, in_esi, in_esi, (pnx_esp - 0x18u), &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        fn_10312031(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-256)), 0x1035bd1cu, in_ebp, edx, in_esi, in_esi, (pnx_esp - 0x18u), out_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t5 = (*out_ecx);
         xi_st32(pnx_sp0 + (-280), (uint32_t)(0u));
         xi_st32(pnx_sp0 + (-284), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-256))));

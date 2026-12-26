@@ -6,7 +6,6 @@
 
 uint32_t YkWndPartyLoots_OnOK(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -75,7 +74,7 @@ L_1020339d: ;
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t3 = NetCellFont_SelectNext(edx, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t3 = NetCellFont_SelectNext(edx, edx, out_eax, (uint32_t *)(uintptr_t)(out_edx));
     t4 = (*out_edx);
     if (t3 != 0u)
     {

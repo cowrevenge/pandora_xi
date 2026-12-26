@@ -38,7 +38,7 @@ double d10;
     xi_st32(pnx_sp0 + (-24), (uint32_t)(t1));
     d2 = (double)(XI_GLOBAL(float, 0x10344dc4u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x20u);
-    t3 = (atrac3_enc_sum_doubled(XI_CAST(uint32_t *, t1), &pnx_callee_eax), 0u);
+    t3 = (atrac3_enc_sum_doubled(XI_CAST(uint32_t *, t1), &pnx_callee_eax), pnx_callee_eax);
     xi_st32(pnx_sp0 + (-4), (uint32_t)(t3));
     t4 = t1 + arg_0x10 * 4u;
     t5 = arg_0x10;

@@ -3,8 +3,11 @@
 #include "YkWndMapMain_fn_101f90c0_101f90c0.h"
 #include "YkWndMapMain_ShowMark_101f8de0.h"
 
-void YkWndMapMain_fn_101f90c0(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void YkWndMapMain_fn_101f90c0(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
+*out_edx = param_2;
+*out_esi = 10u;
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */

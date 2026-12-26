@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void setSBCS();
+void setSBCS(uint32_t *out_eax);

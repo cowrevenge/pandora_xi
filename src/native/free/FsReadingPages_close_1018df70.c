@@ -29,7 +29,7 @@ uint32_t eax;
     if ((uint8_t)arg2 == 0u) goto L_1018dfae;
     t1 = xi_ld32(XI_PTRP(unsigned char *, esi * 0x14u + (uint32_t)(uintptr_t)(self) + 0x18u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (FsReadingPages_wraps_ntGameTimeGet(t1, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t2 = (FsReadingPages_wraps_ntGameTimeGet(t1, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
     if (t2 > 0x278d00u) goto L_1018dfba;
 L_1018dfae: ;
     return (uint32_t)(uintptr_t)(esi * 0x14u + (uint32_t)(uintptr_t)(self) + 8u);

@@ -8,7 +8,6 @@
 
 uint32_t gcChatStdSend(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -86,7 +85,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x78u);
     xi_st32(pnx_sp0 + (-104), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-84))));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x64u;
-    t10 = system_message_show_formatted(0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-84)), in_df, in_ebp, edi, edx, esi, edi, esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t10 = system_message_show_formatted(0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-84)), in_df, in_ebp, edi, edx, esi, edi, esi, (pnx_esp - 0x8u), out_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     *out_ebx = xi_ld32(pnx_sp0 + (-92));
     *out_esi = xi_ld32(pnx_sp0 + (-96));
     *out_edi = xi_ld32(pnx_sp0 + (-100));
@@ -134,7 +133,7 @@ L_100e347e: ;
     xi_st32(pnx_sp0 + (-104), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-84))));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x64u;
-    t6 = system_message_show_formatted(0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-84)), in_df, in_ebp, edi, edx, esi, edi, esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t6 = system_message_show_formatted(0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-84)), in_df, in_ebp, edi, edx, esi, edi, esi, (pnx_esp - 0x8u), out_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     *out_ebx = xi_ld32(pnx_sp0 + (-92));
     *out_esi = xi_ld32(pnx_sp0 + (-96));
     *out_edi = xi_ld32(pnx_sp0 + (-100));
@@ -146,7 +145,7 @@ L_100e34d4: ;
     *out_eax = eax;
     *out_ecx = ecx;
     pnx_esp = pnx_sp0_src - 0x64u;
-    t11 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 0xb5u, 0u, 0u, (*out_ecx), edi, edx, edx, 0xb5u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t11 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 0xb5u, 0u, 0u, (*out_ecx), edi, edx, edx, 0xb5u, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t12 = (*out_ecx);
     if (t11 != 0u)
     {

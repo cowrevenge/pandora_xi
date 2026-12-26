@@ -29,7 +29,7 @@ double d6;
     xi_st32(self + (100), (uint32_t)(0u));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (CTkMenuMng_GetHideMode(XI_CAST(uint32_t *, 0x10621838u), &pnx_callee_eax), 0u);
+    t1 = (CTkMenuMng_GetHideMode(XI_CAST(uint32_t *, 0x10621838u), &pnx_callee_eax), pnx_callee_eax);
     t2 = (*out_edx);
     if ((uint8_t)t1 != 0u)
     {

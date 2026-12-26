@@ -308,7 +308,7 @@ E_1009e4f7:
             *out_edx = xi_ld32(XI_PTR(unsigned char *, esi) + (112));
             t23 = xi_ld32(XI_PTR(unsigned char *, esi) + (112));
             pnx_esp = pnx_sp0_src - 0x14u;
-            *out_eax = pnx_gcall(0x10157c60u, 0x2u, 0u, (uint32_t)(uintptr_t)(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057876cu)))), 0u, 3u, (uint32_t)(uintptr_t)(t22), (uint32_t)(uintptr_t)(t21), 1u);
+            *out_eax = CKaTarget_CheckValidChar(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057876cu))), t22, t21, 1u, esi, (pnx_esp - 0x14u));
             t24 = (*out_edx);
             edx = t24;
         }
@@ -526,7 +526,7 @@ E_1009e602:
 E_1009e607:
     t32 = (ecx & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax) + (32))) + (20));
     pnx_esp = pnx_sp0_src - 0x14u;
-    *out_eax = (pnx_gcall(0x1022b3d0u, 0x3u, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(XI_CAST(unsigned char *, t32)), 0u, 1u, (uint32_t)(uintptr_t)(t32)), 0u);
+    *out_eax = (battle_calc_open_casttime_menu(XI_CAST(unsigned char *, t32), t32, eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax)), 0u);
     goto L_1009e614;
 L_1009e69a: ;
 E_1009e69a:

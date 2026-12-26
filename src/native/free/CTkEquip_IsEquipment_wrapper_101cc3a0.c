@@ -38,7 +38,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
 L_101cc3c7: ;
     t5 = (eax & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, arg1) + (0));
     pnx_esp = pnx_sp0_src - 0x4u;
-    t6 = (CTkEquip_IsEquipment_wrapper_shared_step(t5, arg1 + 0x10u, &pnx_callee_eax), 0u);
+    t6 = (CTkEquip_IsEquipment_wrapper_shared_step(t5, arg1 + 0x10u, &pnx_callee_eax), pnx_callee_eax);
     return (t6 & 0xffffff00u) | (uint8_t)t6 != 0u;
     return eax;
 }

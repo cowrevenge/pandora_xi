@@ -13,7 +13,7 @@ uint32_t eax;
     uint32_t t1;
     if ((int32_t)arg1 >= 0) goto L_100b3842;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (XiEvent_XiEvent_reset_frame_stack((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u);
+    t1 = (XiEvent_XiEvent_reset_frame_stack((uint32_t)(uintptr_t)(self), &pnx_callee_eax), pnx_callee_eax);
     return t1;
 L_100b3842: ;
     eax = 0u;

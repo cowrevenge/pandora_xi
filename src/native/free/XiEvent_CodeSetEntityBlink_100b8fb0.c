@@ -22,7 +22,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-24), (uint32_t)(2u));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x1cu);
-    t1 = (uint32_t)(uintptr_t)((XiEvent_XiEvent_get_operand_value((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 2u, &pnx_callee_eax), 0u));
+    t1 = (uint32_t)(uintptr_t)((XiEvent_XiEvent_get_operand_value((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 2u, &pnx_callee_eax), pnx_callee_eax));
     t2 = (*out_edx);
     xi_st32(pnx_sp0 + (-24), (uint32_t)(t1));
     pnx_esp = pnx_sp0_src - 0x14u;

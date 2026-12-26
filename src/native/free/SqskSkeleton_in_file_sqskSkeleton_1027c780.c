@@ -201,7 +201,7 @@ E_1027c83b:
             *out_ecx = ecx;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x24u;
-            t18 = (SqskSkeleton_in_file_sqskSkeleton_shared_step_a(XI_CAST(uint32_t *, t17), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+            t18 = (SqskSkeleton_in_file_sqskSkeleton_shared_step_a(t17, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
             t19 = (*out_ecx);
             t20 = (*out_edx);
             xi_st32(pnx_sp0 + (-8), (uint32_t)(t18));

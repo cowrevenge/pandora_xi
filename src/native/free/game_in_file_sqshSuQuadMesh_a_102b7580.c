@@ -205,7 +205,7 @@ E_102b7606:
     *out_ecx = ebx + 0x14u;
     *out_edx = ebp + 0x14u;
     pnx_esp = pnx_sp0_src - 0x24u;
-    *out_eax = (SqBounds_Copy(XI_CAST(uint32_t *, ebp + 0x14u), XI_CAST(uint32_t *, ebx + 0x14u)), 0u);
+    *out_eax = (SqBounds_Copy(ebp + 0x14u, ebx + 0x14u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
     t16 = (*out_ecx);
     t17 = (*out_edx);
     xi_st32(pnx_sp0 + (-48), (uint32_t)(0x234u));

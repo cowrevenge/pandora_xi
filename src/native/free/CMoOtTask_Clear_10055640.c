@@ -2,8 +2,11 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CMoOtTask_Clear_10055640.h"
 
-void CMoOtTask_Clear(uint32_t *param_1)
+void CMoOtTask_Clear(uint32_t *param_1, uint32_t *out_eax, uint32_t *out_ecx)
 {
+*out_eax = (*out_ecx);
+*out_ecx = 0u;
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */

@@ -7,7 +7,6 @@
 
 uint32_t YmGenerater_GetPos(uint32_t arg4, uint32_t arg2, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x38u;
 double d1;
@@ -98,7 +97,7 @@ L_1004a8d7: ;
     *out_ecx = t9;
     *out_edx = t11;
     pnx_esp = pnx_sp0_src - 0x14u;
-    t12 = (app_get_bg_height(&pnx_callee_eax), 0u);
+    t12 = (app_get_bg_height(out_eax), (*out_eax));
     t13 = (*out_ecx);
     t14 = (*out_edx);
     xi_st32(pnx_sp0 + (-44), (uint32_t)(t13));
@@ -108,7 +107,7 @@ L_1004a8d7: ;
     *out_eax = (uint16_t)t12;
     *out_ecx = t13;
     pnx_esp = pnx_sp0_src - 0x28u;
-    t16 = (app_get_bg_width(&pnx_callee_eax), 0u);
+    t16 = (app_get_bg_width(out_eax), (*out_eax));
     t17 = (*out_ecx);
     xi_st32(pnx_sp0 + (-48), (uint32_t)(t17));
     t18 = arg_0x4;
@@ -120,7 +119,7 @@ L_1004a8d7: ;
     *out_eax = (uint16_t)t16;
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-16));
     pnx_esp = pnx_sp0_src - 0x2cu;
-    t20 = occlusion_query_entry(XI_CAST(unsigned char *, arg4), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), t18, cow_f2bits(d19), xi_ld32(pnx_sp0 + (-44)), xi_ld32(pnx_sp0 + (-40)), xi_ld32(pnx_sp0 + (-36)), 1u, 1u, 0u, edx, (pnx_esp - 0x28u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t20 = occlusion_query_entry(XI_CAST(unsigned char *, arg4), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), t18, cow_f2bits(d19), xi_ld32(pnx_sp0 + (-44)), xi_ld32(pnx_sp0 + (-40)), xi_ld32(pnx_sp0 + (-36)), 1u, 1u, 0u, edx, (pnx_esp - 0x28u), out_eax, (uint32_t *)(uintptr_t)(out_edx));
     t21 = (*out_edx);
     if (t20 == 0u)
     {

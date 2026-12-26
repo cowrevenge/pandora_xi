@@ -51,7 +51,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x40u);
     t1 = (*out_edx);
     xi_st32(pnx_sp0 + (-48), (uint32_t)(0x1036cf44u));
     *out_edx = t1;
-    t2 = pnx_gcall(0x10120450u, 0x7u, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(XI_CAST(unsigned char *, 0x104e1bf8u)), (uint32_t)(uintptr_t)(edx), 1u, 0x1036cf44u);
+    t2 = ShapeMng_FindShape(XI_CAST(unsigned char *, 0x104e1bf8u), 0x1036cf44u, eax, ebp, ebx, edi, edx, esi, (pnx_esp - 0x8u), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t3 = (*out_edx);
     xi_st32(pnx_sp0 + (-20), (uint32_t)(t2));
     if (t2 != 0u)

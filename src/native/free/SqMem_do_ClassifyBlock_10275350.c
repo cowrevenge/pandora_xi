@@ -76,7 +76,7 @@ L_10275393: ;
     xi_st32(pnx_sp0 + (-160), (uint32_t)(esi + 0x10u));
     *out_ecx = esi + 0x10u;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0xd4u);
-    t1 = (SqMem_ClassifyBlock(XI_CAST(uint32_t *, esi + 0x10u), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t1 = (SqMem_ClassifyBlock(esi + 0x10u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
     t2 = (*out_ecx);
     if (t1 != 0u)
     {

@@ -11,13 +11,12 @@ void XiEvent_CodeCastMagicScheduler(uint32_t in_eax, uint32_t in_ebp, uint32_t i
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (CodeMAGICSCHEDULOR_7XiEventFv_native(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), 0u, 1u, in_ebx, in_edi, in_esi, in_ebp, in_edi, in_esi, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (CodeMAGICSCHEDULOR_7XiEventFv_native(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), 0u, 1u, in_ebx, in_edi, in_esi, in_ebp, in_edi, in_esi, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
       return;
 /* COW_LIFTED END */
 }

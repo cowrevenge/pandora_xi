@@ -24,7 +24,7 @@ L_100352b1: ;
 L_100352b5: ;
     t1 = xi_ld32(self + (4));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (YmResourceFile_fn_10072fb0(t1, &pnx_callee_eax), 0u);
+    t2 = (YmResourceFile_fn_10072fb0(t1, &pnx_callee_eax), pnx_callee_eax);
     if ((int32_t)xi_ld16(XI_PTR(unsigned char *, t2) + (50)) <= 0)
     {
         eax = 0u;

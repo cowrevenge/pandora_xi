@@ -198,7 +198,7 @@ E_1004e7c2:
 E_1004e7d7:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
 
-            (CMoSpline_ReleaseRef(0x30u, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            (CMoSpline_ReleaseRef(0x30u, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
 E_1004e7e1:
             loc_c = xi_ld32(pnx_sp0 + (-12));
             loc_10 = xi_ld32(pnx_sp0 + (-16));
@@ -213,7 +213,7 @@ E_1004e7e1:
 E_1004e7c8:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
 
-            (CMoSpline_ReleaseRef(xi_ld32(XI_PTR(unsigned char *, eax) + (0)) + 0x30u, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            (CMoSpline_ReleaseRef(xi_ld32(XI_PTR(unsigned char *, eax) + (0)) + 0x30u, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
 E_1004e7d2:
             loc_c = xi_ld32(pnx_sp0 + (-12));
             loc_10 = xi_ld32(pnx_sp0 + (-16));

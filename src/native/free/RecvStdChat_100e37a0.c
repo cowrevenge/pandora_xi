@@ -572,7 +572,7 @@ E_100e39e7:
     *out_ebx = ebx;
     *out_edx = t101;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x130u);
-    t102 = (pnx_gcall(0x100da170u, 0x6u, 0u, (uint32_t)(uintptr_t)(XI_CAST(unsigned char *, t100)), (uint32_t)(uintptr_t)((*out_edx)), 9u, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(t101), (uint32_t)(uintptr_t)(ebx), (uint32_t)(uintptr_t)(t100), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-272))), 0x3fu, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-248))), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-232))), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-192)))), 0u);
+    t102 = (RecvStdChat_step_chat_text_count_display_chars_c(XI_CAST(unsigned char *, t100), eax, t101, ebx, t100, (uint32_t)(pnx_sp0_src + (uint32_t)(-272)), 0x3fu, (uint32_t)(pnx_sp0_src + (uint32_t)(-248)), (uint32_t)(pnx_sp0_src + (uint32_t)(-232)), (uint32_t)(pnx_sp0_src + (uint32_t)(-192)), (*out_edx), (pnx_esp - 0x2cu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t103 = (*out_edx);
     eax = t102;
     edx = t103;
@@ -607,7 +607,7 @@ E_100e3a32:
     *out_ebx = ebx;
     *out_edx = t96;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x130u);
-    t97 = (pnx_gcall(0x100da200u, 0x6u, 0u, (uint32_t)(uintptr_t)(XI_CAST(unsigned char *, t95)), (uint32_t)(uintptr_t)((*out_edx)), 9u, (uint32_t)(uintptr_t)(t96), (uint32_t)(uintptr_t)(t95), (uint32_t)(uintptr_t)(ebx), (uint32_t)(uintptr_t)(t94), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-272))), 0x3fu, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-248))), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-232))), (uint32_t)(uintptr_t)(eax)), 0u);
+    t97 = (RecvStdChat_step_chat_text_count_display_chars_b(XI_CAST(unsigned char *, t95), t96, t95, ebx, t94, (uint32_t)(pnx_sp0_src + (uint32_t)(-272)), 0x3fu, (uint32_t)(pnx_sp0_src + (uint32_t)(-248)), (uint32_t)(pnx_sp0_src + (uint32_t)(-232)), eax, (*out_edx), (pnx_esp - 0x30u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t98 = (*out_edx);
     eax = t97;
     edx = t98;
@@ -657,7 +657,7 @@ E_100e3ad2:
         *out_eax = eax;
         *out_edx = t88;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x130u);
-        t89 = (pnx_gcall(0x100da380u, 0x6u, 0u, (uint32_t)(uintptr_t)(XI_CAST(unsigned char *, t87)), (uint32_t)(uintptr_t)(edx), 9u, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(t88), (uint32_t)(uintptr_t)(ebx), (uint32_t)(uintptr_t)(t87), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-272))), (uint32_t)(uintptr_t)(t86), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-248))), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-232))), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-192)))), 0u);
+        t89 = (RecvStdChat_step_chat_text_count_display_chars(XI_CAST(unsigned char *, t87), eax, t88, ebx, t87, (uint32_t)(pnx_sp0_src + (uint32_t)(-272)), t86, (uint32_t)(pnx_sp0_src + (uint32_t)(-248)), (uint32_t)(pnx_sp0_src + (uint32_t)(-232)), (uint32_t)(pnx_sp0_src + (uint32_t)(-192)), edx, (pnx_esp - 0x2cu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t90 = (*out_edx);
         eax = t89;
         edx = t90;
@@ -691,7 +691,7 @@ E_100e3a84:
         *out_eax = eax;
         *out_edx = t82;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x130u);
-        t83 = (pnx_gcall(0x100da2a0u, 0x6u, 0u, (uint32_t)(uintptr_t)(XI_CAST(unsigned char *, t81)), (uint32_t)(uintptr_t)(edx), 11u, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(t82), (uint32_t)(uintptr_t)(ebx), (uint32_t)(uintptr_t)(t81), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-272))), (uint32_t)(uintptr_t)(t80), (uint32_t)(uintptr_t)(t79), (uint32_t)(uintptr_t)(t78), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-248))), (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-232))), (uint32_t)(uintptr_t)(t79)), 0u);
+        t83 = (RecvStdChat_step_chat_text_count_display_chars_a(XI_CAST(unsigned char *, t81), eax, t82, ebx, t81, (uint32_t)(pnx_sp0_src + (uint32_t)(-272)), t80, t79, t78, (uint32_t)(pnx_sp0_src + (uint32_t)(-248)), (uint32_t)(pnx_sp0_src + (uint32_t)(-232)), (uint32_t)(pnx_sp0_src + (uint32_t)(-192)), edx, of, (pnx_esp - 0x34u), t79, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t84 = (*out_edx);
         eax = t83;
         edx = t84;

@@ -3,10 +3,12 @@
 #include "YkCommon_forward_indirect_100bd750.h"
 #include "MenuPanels_do_FreeBuffer_101c8050.h"
 
-void YkCommon_forward_indirect(uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_edx)
+void YkCommon_forward_indirect(uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_esi = 0u;
+*out_ecx = 0x10489948u;
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */

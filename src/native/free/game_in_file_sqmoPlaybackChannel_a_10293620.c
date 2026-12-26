@@ -40,7 +40,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         edx = t4;
     }
     pnx_esp = pnx_sp0_src - 0x4u;
-    t5 = (SqMem_AllocZeroed(arg4, 1u, 0x103bb254u, 0xefu, 0u, 0u, edi, esi, (pnx_esp - 0x18u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t5 = (SqMem_AllocZeroed(arg4, 1u, 0x103bb254u, 0xefu, 0u, 0u, edi, esi, (pnx_esp - 0x18u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
     xi_st32(XI_PTR(unsigned char *, arg1) + (4), (uint32_t)(t5));
     esi = arg3;
     edi = t5;

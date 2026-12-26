@@ -110,7 +110,7 @@ E_100ef174:
     xi_st32(pnx_sp0 + (-76), (uint32_t)(0xbb9u));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x48u);
-    t9 = (XiErrDispose(0xbb9u, eax, 0u, 0u, 0u, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t9 = (XiErrDispose(0xbb9u, 0u, 0u, 0u, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     *out_esi = xi_ld32(pnx_sp0 + (-72));
     return 0xffffffffu;
 L_100ef14e: ;
@@ -136,7 +136,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x48u);
 L_100ef189: ;
 E_100ef189:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x48u);
-    *out_eax = (pnx_gcall(0x100f9d50u, 0x1u, (uint32_t)(uintptr_t)((*out_eax)), 0u, 0u, 0u), 0u);
+    *out_eax = (NetCellFont_UpdateSession((*out_eax), 0u, 0u, 0u, esi, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     *out_esi = xi_ld32(pnx_sp0 + (-72));
     return esi;
     return eax;

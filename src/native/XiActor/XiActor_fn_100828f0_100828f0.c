@@ -2,8 +2,10 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiActor_fn_100828f0_100828f0.h"
 
-void XiActor_fn_100828f0(uint32_t *param_1, uint32_t param_2)
+void XiActor_fn_100828f0(uint32_t *param_1, uint32_t param_2, uint32_t *out_eax)
 {
+*out_eax = param_2;
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */

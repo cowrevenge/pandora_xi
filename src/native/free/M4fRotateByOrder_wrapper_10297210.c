@@ -24,7 +24,7 @@ uint32_t t1;
     xi_st32(pnx_sp0 + (-68), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-36))));
     *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-36));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x50u);
-    (M4fRotateByOrder(XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-36)), arg2, arg3, arg4, arg5, arg6, arg7, arg8, arg3, arg4, arg5, arg6, arg7, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx), 0u);
+    (M4fRotateByOrder(XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-36)), arg2, arg3, arg4, arg5, arg6, arg7, arg8, arg3, arg4, arg5, arg6, arg7, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx), pnx_callee_eax);
     t1 = (*out_ecx);
     xi_st32(pnx_sp0 + (-72), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-36))));
     xi_st32(pnx_sp0 + (-76), (uint32_t)(arg1));

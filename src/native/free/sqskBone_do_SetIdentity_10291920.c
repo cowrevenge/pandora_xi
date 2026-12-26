@@ -5,6 +5,7 @@
 
 void sqskBone_do_SetIdentity(uint32_t arg1, uint32_t arg2, uint32_t pnx_sp0_src)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -48,7 +49,7 @@ uint32_t eax;
     return;
 L_1029197a: ;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (SqMatrixConnect_SetIdentity(arg1 + 0x1cu, eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    (SqMatrixConnect_SetIdentity(arg1 + 0x1cu, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
     if (xi_ld32(XI_PTR(unsigned char *, arg1) + (132)) != 0u)
     {
         xi_st32(XI_PTR(unsigned char *, arg1) + (92), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg2) + (0))) + (0))));

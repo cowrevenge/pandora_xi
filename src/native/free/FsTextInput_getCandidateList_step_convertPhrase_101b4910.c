@@ -55,7 +55,7 @@ L_101b4947: ;
     xi_st32(pnx_sp0 + (-464), (uint32_t)(in_esi));
     xi_st32(pnx_sp0 + (-468), (uint32_t)(in_edi));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x1f0u);
-    t1 = (PushAndType_Search_get_member_helper(XI_CAST(uint32_t *, arg1), &pnx_callee_eax), 0u);
+    t1 = (PushAndType_Search_get_member_helper(XI_CAST(uint32_t *, arg1), &pnx_callee_eax), pnx_callee_eax);
     xi_st32(pnx_sp0 + (-472), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-476), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-480), (uint32_t)(t1));
@@ -115,7 +115,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x1f0u);
         loc_1e0 = t8;
     }
     pnx_esp = pnx_sp0_src - 0x1d4u;
-    (FsTextInput_getCandidateList_step_convertPhrase_shared_step(XI_CAST(uint32_t *, ecx), loc_1e0, loc_1dc, loc_1d8, &pnx_callee_eax), 0u);
+    (FsTextInput_getCandidateList_step_convertPhrase_shared_step(XI_CAST(uint32_t *, ecx), loc_1e0, loc_1dc, loc_1d8, &pnx_callee_eax), pnx_callee_eax);
     t11 = ebp + xi_ld32(self + (8652)) + 1u;
     t12 = xi_ld32(self + (4));
     t13 = xi_ld32(pnx_sp0 + (-464));

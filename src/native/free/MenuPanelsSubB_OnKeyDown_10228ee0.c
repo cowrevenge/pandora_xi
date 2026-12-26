@@ -7,7 +7,6 @@
 
 void MenuPanelsSubB_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0xecu;
 uint32_t eax;
@@ -369,13 +368,13 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0xf0u);
     if ((uint32_t)(int16_t)arg1 != 6u) goto L_10229165;
     *out_edx = arg1;
     pnx_esp = pnx_sp0_src - 0xc4u;
-    (MenuPanelsSubB_wraps_GetBlock2CFD8((unsigned char *)(uintptr_t)(uintptr_t)(self), (pnx_esp - 0x4u), &pnx_callee_eax), 0u);
+    (MenuPanelsSubB_wraps_GetBlock2CFD8((unsigned char *)(uintptr_t)(uintptr_t)(self), (pnx_esp - 0x4u), out_eax), (*out_eax));
     t83 = (*out_edx);
     xi_st32(pnx_sp0 + (-176), (uint32_t)(1u));
     t84 = xi_ld32(self + (8));
     xi_st32(pnx_sp0 + (-180), (uint32_t)(t84));
     *out_edx = t83;
-    t85 = (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t84, 1u, t84, (*out_edx), (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t85 = (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t84, 1u, t84, (*out_edx), (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t86 = (*out_edx);
     *out_edx = t86;
     return;
@@ -399,7 +398,7 @@ L_10229165: ;
     *out_eax = arg2;
     *out_edx = arg1;
     pnx_esp = pnx_sp0_src - 0xacu;
-    t87 = (uint32_t)(uintptr_t)((KaListBox_OnKeyDown((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, arg2, (*out_edx), (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t87 = (uint32_t)(uintptr_t)((KaListBox_OnKeyDown((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, arg2, (*out_edx), (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
     t88 = (*out_edx);
     *out_edx = t88;
     return;

@@ -6,7 +6,6 @@
 
 uint32_t D3DX_consume_markers(unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -80,7 +79,7 @@ L_102f5e0a: ;
     if (xi_ld8(XI_PTR(unsigned char *, edi) + (20)) == 0u) goto L_102f5e19;
     *out_esi = arg1;
     pnx_esp = pnx_sp0_src - 0x10u;
-    (D3DX_initial_setup(XI_CAST(unsigned char *, arg1), edx, esi, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (D3DX_initial_setup(XI_CAST(unsigned char *, arg1), edx, esi, (pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t6 = (*out_edx);
     xi_st8(XI_PTR(unsigned char *, edi) + (20), (uint8_t)(0u));
     edx = t6;

@@ -8,7 +8,6 @@ void CTkDelivery_PhaseGetbackKick(uint32_t param_1, uint32_t pnx_sp0_src, uint32
 {
     uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
 *out_esi = (*out_ecx);
 
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -16,7 +15,7 @@ void CTkDelivery_PhaseGetbackKick(uint32_t param_1, uint32_t pnx_sp0_src, uint32
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
     char cVar2;
-    *out_eax = (CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 274864184u), xi_ld32(XI_PTR(unsigned char *, param_1) + (8)), 0, (*out_edx), &pnx_callee_edx), 0u);
+    *out_eax = (CTkMenuMng_fn_1015db80(XI_CAST(struct CTkMenuMng *, 274864184u), xi_ld32(XI_PTR(unsigned char *, param_1) + (8)), 0, (*out_edx), out_edx), 0u);
       iVar1 = xi_ld32(XI_PTR(unsigned char *, param_1) + (444));
       if ((iVar1 < 0) || (7 < iVar1)) {
         xi_st32(XI_PTR(unsigned char *, param_1) + (444), (uint32_t)(0xffffffff));

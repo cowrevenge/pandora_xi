@@ -7,7 +7,6 @@
 
 uint32_t FsMacroContainer_onMacroProc(unsigned char *self, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -113,7 +112,7 @@ L_101a1d8c: ;
     xi_st32(pnx_sp0 + (-84), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-64))));
     *out_ecx = (uint32_t)(uintptr_t)(self);
     pnx_esp = pnx_sp0_src - 0x48u;
-    t8 = (uint32_t)(uintptr_t)(TextInputFiles_ParseWaitCommand(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-64)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x21ccu), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x21c8u), in_af, in_cf, in_df, eax, in_ebx, edi, (uint32_t)(pnx_sp0_src + (uint32_t)(-64)), in_esi, in_of, in_pf, in_sf, in_zf, edi, in_esi, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    t8 = (uint32_t)(uintptr_t)(TextInputFiles_ParseWaitCommand(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-64)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x21ccu), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x21c8u), in_af, in_cf, in_df, eax, in_ebx, edi, (uint32_t)(pnx_sp0_src + (uint32_t)(-64)), in_esi, in_of, in_pf, in_sf, in_zf, edi, in_esi, (pnx_esp - 0x10u), out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
     t9 = (*out_ecx);
     t10 = (*out_edx);
     if (t8 == 0u)

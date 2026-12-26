@@ -286,7 +286,7 @@ E_101d63c4:
     xi_st32(pnx_sp0 + (-188), (uint32_t)(t22));
     *out_edx = t22;
     pnx_esp = pnx_sp0_src - 0x90u;
-    (mojishadow(t22, t21, (uint32_t)(pnx_sp0_src + (uint32_t)(-128)), 0u, edi, (pnx_esp - 0x30u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (mojishadow(t22, t21, (uint32_t)(pnx_sp0_src + (uint32_t)(-128)), 0u, edi, (pnx_esp - 0x30u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t23 = (*out_edx);
     edx = t23;
     goto L_101d63f3;

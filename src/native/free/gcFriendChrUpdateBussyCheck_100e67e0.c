@@ -14,7 +14,7 @@ uint32_t eax;
     uint32_t t2;
     *out_ecx = (uint32_t)(uintptr_t)(self);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (gcCacheIsBusy(&pnx_callee_eax), 0u);
+    t1 = (gcCacheIsBusy(&pnx_callee_eax), pnx_callee_eax);
     t2 = (*out_ecx);
     if ((uint16_t)t1 != 0u)
     {

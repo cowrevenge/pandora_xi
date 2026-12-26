@@ -119,7 +119,7 @@ E_10060790:
     *out_eax = eax;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t6 = (camera_manager_set_scheduler_caster(t5), 0u);
+    t6 = (camera_manager_set_scheduler_caster(t5, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
     t7 = (*out_edx);
     XI_GLOBAL(uint32_t, 0x1047bf2cu) = (uint32_t)(0u);
 ;

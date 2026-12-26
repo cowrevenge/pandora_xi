@@ -125,7 +125,7 @@ L_101dbe7b: ;
     }
     *out_edx = arg2;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t13 = (YkMyroom_fn_100f1080(&pnx_callee_eax), 0u);
+    t13 = (YkMyroom_fn_100f1080(&pnx_callee_eax), pnx_callee_eax);
     t14 = (*out_edx);
     *out_edx = xi_ld8(XI_PTR(unsigned char *, arg1) + (17)) & 3u;
     return (-(t13 != (xi_ld8(XI_PTR(unsigned char *, arg1) + (17)) & 3u)) & 0x1fdfe0u) - 0x7fbfbfc0u;

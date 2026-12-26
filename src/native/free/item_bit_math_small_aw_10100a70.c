@@ -3,13 +3,17 @@
 #include "item_bit_math_small_aw_10100a70.h"
 #include "item_bit_math_routine_b_10100850.h"
 
-void item_bit_math_small_aw(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void item_bit_math_small_aw(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_ecx = 0u;
+*out_eax = param_3;
+*out_ecx = param_1;
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (item_bit_math_routine_b((*out_ecx), 1u, 137u, in_eax), 0u);
+    (item_bit_math_routine_b((*out_ecx), 1u, 137u, (*out_eax), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
       return;
 /* COW_LIFTED END */
 }

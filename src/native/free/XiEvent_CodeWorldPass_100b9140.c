@@ -5,7 +5,6 @@
 
 void XiEvent_CodeWorldPass(unsigned char *self, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -46,7 +45,7 @@ uint32_t eax;
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t3 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 0x1bu, 0u, 0u, (*out_ecx), 0u, edx, edx, 0x1bu, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t3 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 0x1bu, 0u, 0u, (*out_ecx), 0u, edx, edx, 0x1bu, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t4 = (*out_ecx);
     t5 = (*out_edx);
     if (t3 == 0u) goto L_100b9207;
@@ -73,7 +72,7 @@ L_100b91ca: ;
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t8 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 0x1bu, 0u, 0u, (*out_ecx), 0u, edx, edx, 0x1bu, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t8 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 0x1bu, 0u, 0u, (*out_ecx), 0u, edx, edx, 0x1bu, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t9 = (*out_ecx);
     t10 = (*out_edx);
     if (t8 == 0u) goto L_100b9207;

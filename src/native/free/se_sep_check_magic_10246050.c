@@ -28,7 +28,7 @@ unsigned af;
     uint32_t t4;
     unsigned zf;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (uint32_t)(uintptr_t)((LobbyThread_NextSequence((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), &pnx_callee_eax), 0u));
+    t1 = (uint32_t)(uintptr_t)((LobbyThread_NextSequence((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), &pnx_callee_eax), pnx_callee_eax));
     esi = arg1;
     edi = 0x1035d5f8u;
     ecx = 5u;

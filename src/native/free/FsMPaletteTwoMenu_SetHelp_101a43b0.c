@@ -6,7 +6,6 @@
 
 void FsMPaletteTwoMenu_SetHelp(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -30,7 +29,7 @@ L_101a43c9: ;
     t1 = xi_ld32(self + (32));
     t2 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (32))) + (7608));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t3 = (TextInputFiles_GetEntryPtr(t1, 0xffffffffu, &pnx_callee_eax), 0u);
+    t3 = (TextInputFiles_GetEntryPtr(t1, 0xffffffffu, out_eax), (*out_eax));
     t4 = (*out_ecx);
     t5 = (uint32_t)((int32_t)(t2 - (uint32_t)((int32_t)t2 >> 0x1fu)) >> 1u);
     *out_ebx = t2;

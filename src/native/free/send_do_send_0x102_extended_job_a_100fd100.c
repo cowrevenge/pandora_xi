@@ -5,7 +5,6 @@
 
 uint32_t send_do_send_0x102_extended_job_a(uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0xacu;
@@ -71,7 +70,7 @@ uint32_t eax;
     xi_st16(pnx_sp0 + (-138), (uint16_t)((uint16_t)t4));
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-156));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0xb0u);
-    t5 = send_0x102_extended_job(XI_CAST(unsigned char *, (*out_ecx)), 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-156)), in_df, 0u, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx);
+    t5 = send_0x102_extended_job(XI_CAST(unsigned char *, (*out_ecx)), 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-156)), in_df, 0u, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx);
     return t5;
 L_100fd1c0: ;
     if ((uint8_t)ecx != 0u) goto L_100fd1fc;
@@ -88,7 +87,7 @@ L_100fd1c0: ;
     xi_st32(pnx_sp0 + (-172), (uint32_t)(eax));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0xa4u;
-    t6 = send_0x102_extended_job(XI_CAST(unsigned char *, (*out_ecx)), eax, (uint32_t)(pnx_sp0_src + (uint32_t)(-156)), in_df, 0u, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx);
+    t6 = send_0x102_extended_job(XI_CAST(unsigned char *, (*out_ecx)), eax, (uint32_t)(pnx_sp0_src + (uint32_t)(-156)), in_df, 0u, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx);
     return t6;
 L_100fd1fc: ;
     return eax & 0xffffff00u;

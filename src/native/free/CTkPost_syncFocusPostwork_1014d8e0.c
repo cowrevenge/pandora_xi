@@ -15,7 +15,7 @@ uint32_t eax;
         if ((int32_t)eax < 8)
         {
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-            (SendReqPost_work(1u, eax, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            (SendReqPost_work(1u, eax, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
         }
     }
     xi_st32(self + (24), (uint32_t)(0xffffffffu));

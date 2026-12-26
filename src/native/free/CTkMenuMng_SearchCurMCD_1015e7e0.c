@@ -13,7 +13,7 @@ uint32_t CTkMenuMng_SearchCurMCD(unsigned char *self, uint32_t pnx_sp0_src)
 const unsigned char *local = pnx_sp0 + (-4);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
 
-    next = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((CTkMenuMng_fn_10126510((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), &pnx_callee_eax), 0u)));
+    next = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((CTkMenuMng_fn_10126510((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), &pnx_callee_eax), pnx_callee_eax)));
     xi_st32(pnx_sp0 + (-4), (uint32_t)(next));
 
     if (next == 0u)

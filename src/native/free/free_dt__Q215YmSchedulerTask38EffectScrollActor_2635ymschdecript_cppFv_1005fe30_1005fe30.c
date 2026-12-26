@@ -11,7 +11,6 @@
 
 uint32_t free_dt__Q215YmSchedulerTask38EffectScrollActor_2635ymschdecript_cppFv_1005fe30(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t in_fswx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 double d12;
@@ -150,7 +149,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             t26 = xi_ld32(self + (156));
             xi_st32(XI_PTR(unsigned char *, esi) + (240), (uint32_t)(t26));
             pnx_esp = pnx_sp0_src - 0x10u;
-            t27 = CYyObject_IsKindOf(XI_CAST(unsigned char *, esi), 0x10330684u, t25, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+            t27 = CYyObject_IsKindOf(XI_CAST(unsigned char *, esi), 0x10330684u, t25, out_eax, (uint32_t *)(uintptr_t)(out_edx));
             t28 = (*out_edx);
             if ((uint8_t)t27 == 0u)
             {
@@ -194,7 +193,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
                 t8 = (*out_edx);
                 *out_edx = t8;
                 pnx_esp = pnx_sp0_src - 0x10u;
-    t9 = (uint32_t)(uintptr_t)((PathDriveActorTask_fn_1005edc0(XI_CAST(struct PathDriveActorTask *, t7), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x90u), 0u, (pnx_esp - 0x8u), pnx_st, pnx_top, 0u, &pnx_callee_eax), 0u));
+    t9 = (uint32_t)(uintptr_t)((PathDriveActorTask_fn_1005edc0(XI_CAST(struct PathDriveActorTask *, t7), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x90u), 0u, (pnx_esp - 0x8u), pnx_st, pnx_top, 0u, out_eax), (*out_eax)));
                 t10 = (*out_edx);
                 eax = t9;
                 edx = t10;

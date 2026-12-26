@@ -6,6 +6,8 @@
 
 void game_in_file_sqStructArray_e_wrapper_a(uint32_t arg1, uint32_t arg2, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_edi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -32,7 +34,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t3 = xi_ld32(XI_PTR(unsigned char *, arg1) + (20));
     *out_edx = arg2;
     pnx_esp = pnx_sp0_src - 0x4u;
-    (game_in_file_sqStructArray_e_wrapper_a_shared_step(XI_CAST(uint32_t *, arg1), t3, arg2), 0u);
+    (game_in_file_sqStructArray_e_wrapper_a_shared_step(arg1, t3, arg2, ecx, &pnx_callee_eax, &pnx_callee_edi), pnx_callee_eax);
     t4 = (*out_edx);
     t5 = xi_ld32(XI_PTR(unsigned char *, arg1) + (20)) + 1u;
     xi_st32(XI_PTR(unsigned char *, arg1) + (20), (uint32_t)(t5));

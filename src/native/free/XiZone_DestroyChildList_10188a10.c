@@ -6,7 +6,6 @@
 
 void XiZone_DestroyChildList(unsigned char *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -33,7 +32,7 @@ uint32_t eax;
     {
         ecx = xi_ld32(self + (4));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t1 = (XiZone_DestroyChildList(XI_CAST(unsigned char *, ecx), in_eax, 0u, in_edi, in_edx, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t1 = (XiZone_DestroyChildList(XI_CAST(unsigned char *, ecx), in_eax, 0u, in_edi, in_edx, (pnx_esp - 0x4u), out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t2 = (*out_edx);
         eax = t1;
         edx = t2;
@@ -47,7 +46,7 @@ L_10188a28: ;
         *out_edx = edx;
         t3 = xi_ld32(XI_PTR(unsigned char *, esi) + (8));
         pnx_esp = pnx_sp0_src - 0x8u;
-        t4 = (YmCombineWeather_Release(0u, XI_CAST(unsigned char *, esi), in_ebx, in_edi, edx, esi, in_ebx, esi, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        t4 = (YmCombineWeather_Release(0u, XI_CAST(unsigned char *, esi), in_ebx, in_edi, edx, esi, in_ebx, esi, (pnx_esp - 0x4u), out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
         t5 = (*out_ecx);
         t6 = (*out_edx);
         *out_edx = t6;

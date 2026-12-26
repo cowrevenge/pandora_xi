@@ -158,7 +158,7 @@ E_10215487:
     xi_st16(XI_PTR(unsigned char *, t19) + (24), (uint16_t)((uint16_t)t21));
     xi_st16(XI_PTR(unsigned char *, t19) + (26), (uint16_t)(0u));
     pnx_esp = pnx_sp0_src - 0x20u;
-    (game_call_helper_indirect_h_shared_step_shared_step(t19, (uint32_t)(uintptr_t)(self + 0x17cu), 0x80808000u, eax, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (game_call_helper_indirect_h_shared_step_shared_step(t19, (uint32_t)(uintptr_t)(self + 0x17cu), 0x80808000u, eax, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     xi_st32(pnx_sp0 + (-12), (uint32_t)(0u));
     eax = 0u;
     ecx = t19 + 0x10u;

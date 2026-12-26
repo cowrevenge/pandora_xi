@@ -78,7 +78,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         *out_edx = t8;
         t9 = (YkFurniture_ResetColor(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ebp) + (0))), 0xffffffffu, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t10 = (*out_edx);
-        t11 = (PlantMenu_GetWord58(XI_CAST(uint32_t *, xi_ld32(XI_PTR(unsigned char *, ebp) + (0))), &pnx_callee_eax), 0u);
+        t11 = (PlantMenu_GetWord58(XI_CAST(uint32_t *, xi_ld32(XI_PTR(unsigned char *, ebp) + (0))), &pnx_callee_eax), pnx_callee_eax);
         self->field_0x7e6 = (uint16_t)((uint16_t)t11);
 ;
     }

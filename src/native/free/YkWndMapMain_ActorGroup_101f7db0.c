@@ -10,7 +10,6 @@
 
 void YkWndMapMain_ActorGroup(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -67,7 +66,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             *out_eax = eax;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x18u;
-            t3 = XiActorHandle_GetActor(XI_CAST(unsigned char *, 0x1047d600u), edx, esi, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+            t3 = XiActorHandle_GetActor(XI_CAST(unsigned char *, 0x1047d600u), edx, esi, (pnx_esp - 0x4u), out_eax, (uint32_t *)(uintptr_t)(out_edx));
             t4 = (*out_edx);
             if (t3 != 0u)
             {
@@ -87,7 +86,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
                 *out_eax = t11;
                 *out_edx = t7;
                 t12 = (XI_GLOBAL(uint32_t, 0x10631f24u));
-                t13 = CheckFloorNumber(XI_CAST(unsigned char *, t12), t7, t9, t11, esi, (pnx_esp - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+                t13 = CheckFloorNumber(XI_CAST(unsigned char *, t12), t7, t9, t11, esi, (pnx_esp - 0x10u), out_eax, (uint32_t *)(uintptr_t)(out_edx));
                 t14 = (*out_ecx);
                 t15 = (*out_edx);
                 *out_edx = t15;
@@ -95,7 +94,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
                 t17 = (*out_ecx);
                 t18 = (*out_edx);
                 *out_edx = t18;
-                t19 = NetCellFont_SelectNext(edx, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+                t19 = NetCellFont_SelectNext(edx, edx, out_eax, (uint32_t *)(uintptr_t)(out_edx));
                 t20 = (*out_edx);
                 if (t19 == 0u) goto L_101f7eb5;
                 eax = t19;
@@ -125,7 +124,7 @@ L_101f7e54: ;
                         *out_edx = t25;
                         t26 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
                         pnx_esp = pnx_sp0_src - 0x14u;
-                        t27 = (MapGroupCallBack(t25, esi, t24, t21, t22, t23, 0u, 0u, esi, (pnx_esp - 0x1cu), esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+                        t27 = (MapGroupCallBack(t25, esi, t24, t21, t22, t23, 0u, 0u, esi, (pnx_esp - 0x1cu), esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
                         t28 = (*out_ecx);
                         t29 = (*out_edx);
                         eax = t27;
@@ -136,7 +135,7 @@ L_101f7e54: ;
                 *out_eax = eax;
                 *out_edx = edx;
                 pnx_esp = pnx_sp0_src - 0x14u;
-                t30 = NetCellFont_SelectNext(edx, edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+                t30 = NetCellFont_SelectNext(edx, edx, out_eax, (uint32_t *)(uintptr_t)(out_edx));
                 t31 = (*out_edx);
                 if (t30 != 0u)
                 {

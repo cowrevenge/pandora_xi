@@ -24,7 +24,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-8), (uint32_t)(in_edi));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0xcu);
-    t1 = (List_GetTail((uint32_t)(uintptr_t)((self->mod_resf)), &pnx_callee_eax), 0u);
+    t1 = (List_GetTail((uint32_t)(uintptr_t)((self->mod_resf)), &pnx_callee_eax), pnx_callee_eax);
     t2 = (*out_edx);
     if (t1 == 0u)
     {

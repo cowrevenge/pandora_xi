@@ -17,7 +17,7 @@ uint32_t eax;
      * The original call leaves ecx unchanged, so pass the incoming ecx as self.
      * The callee ends in a bare ret, so the caller pops (thiscall_cdecl).
      */
-    eax = (XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack((*out_ecx), &pnx_callee_eax), 0u);
+    eax = (XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack((*out_ecx), &pnx_callee_eax), pnx_callee_eax);
 
     /* 1002c755: mov ecx, dword ptr [eax] */
     ecx = xi_ld32(XI_PTR(unsigned char *, eax) + (0));

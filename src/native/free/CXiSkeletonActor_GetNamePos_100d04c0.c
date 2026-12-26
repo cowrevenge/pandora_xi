@@ -5,7 +5,6 @@
 
 void CXiSkeletonActor_GetNamePos(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x2cu;
@@ -35,7 +34,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x30u);
     xi_stf32(XI_PTR(unsigned char *, arg1) + (4), (float)((float)d4));
     *out_eax = arg3;
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-16));
-    t5 = (uint32_t)(uintptr_t)(CXiActor_NameCalc((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), arg2, arg3, (pnx_esp - 0x14u), arg2, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)));
+    t5 = (uint32_t)(uintptr_t)(CXiActor_NameCalc((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), arg2, arg3, (pnx_esp - 0x14u), arg2, pnx_st, pnx_top, 0u, out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)));
     t6 = (*out_edx);
     *out_edx = t6;
     return;

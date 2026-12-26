@@ -10,14 +10,13 @@ void CTkMenuMng_reset_gmtell_choices(uint32_t *param_1, uint32_t in_eax, uint32_
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     *(uint16_t *)((char *)(param_1) + 1352u) = (uint16_t)(0xffff);
 ;
-    pnx_tail_1014def0_1014e620((uint32_t)(uintptr_t)(XI_CAST(struct menu_query *, (*out_ecx))), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)((*out_edx)), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)(pnx_esp), (uint32_t)(uintptr_t)(&pnx_callee_eax), (uint32_t)(uintptr_t)(&pnx_callee_ebx), (uint32_t)(uintptr_t)(&pnx_callee_ecx), (uint32_t)(uintptr_t)(&pnx_callee_edi), (uint32_t)(uintptr_t)(&pnx_callee_edx));
+      (menu_query_fn_1014def0(XI_CAST(struct menu_query *, (*out_ecx)), 0u, 0u, 0u, (*out_edx), 0u, pnx_esp, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx), pnx_callee_eax);
     return;
       return;
 /* COW_LIFTED END */

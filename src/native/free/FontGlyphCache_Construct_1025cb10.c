@@ -8,6 +8,7 @@
 
 uint32_t FontGlyphCache_Construct(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x3cu;
 uint32_t eax;
@@ -153,7 +154,7 @@ E_1025cb96:
     xi_st32(pnx_sp0 + (-44), (uint32_t)(0x6000u));
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x20u;
-    *out_eax = (FontGlyphCache_init_tiles(esi, 0x6000u, eax, 0u, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = (FontGlyphCache_init_tiles(esi, 0x6000u, eax, 0u, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t15 = (*out_edx);
     edx = t15;
 E_1025cba6:

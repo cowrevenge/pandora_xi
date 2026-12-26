@@ -48,7 +48,7 @@ L_1025c12c: ;
     *out_ecx = t5;
     *out_edx = t6;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t7 = (char_is_double_byte_lead(arg3, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t7 = (char_is_double_byte_lead(arg3, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
     t8 = (*out_ecx);
     t9 = (*out_edx);
     *out_edx = t9;

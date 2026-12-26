@@ -97,7 +97,7 @@ L_10313de6: ;
 L_10313dd8: ;
     *out_edx = in_edx;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t11 = (free_errno_10319c89((pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t11 = (free_errno_10319c89((pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
     t12 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, t11) + (0), (uint32_t)(0x16u));
     eax = 0xffffffffu;

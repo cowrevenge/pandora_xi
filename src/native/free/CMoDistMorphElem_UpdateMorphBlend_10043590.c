@@ -142,7 +142,7 @@ E_10043616:
             t18 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t17) + (36))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x1047cf7cu))), (uint32_t)(uintptr_t)(t10), (uint32_t)(uintptr_t)(t10), (uint32_t)(uintptr_t)(t15));
             t19 = (*out_edx);
             *out_edx = t19;
-            (CMoDX_SetWorldMatrix((XI_GLOBAL(uint32_t, 0x1047bfa8u)), t10, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            (CMoDX_SetWorldMatrix((XI_GLOBAL(uint32_t, 0x1047bfa8u)), t10, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t20 = (*out_edx);
             t21 = xi_ld32(self + (444));
             (YmDistVumElem_fn_1003f440(0u, XI_CAST(struct YmDistVumElem *, loc_8), (uint32_t)(uintptr_t)(self), 0x1047bc0cu, (uint32_t)(uintptr_t)(self + 0x194u), (uint32_t)(uintptr_t)(self + 0x1a8u), t21, 1u, t20, esi, in_fswx, in_ebp, in_ebx, edi, esi, (pnx_esp - 0x1cu), (uint32_t)(uintptr_t)(self + 0x194u), (uint32_t)(uintptr_t)(self + 0x1a8u), t21, 1u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);

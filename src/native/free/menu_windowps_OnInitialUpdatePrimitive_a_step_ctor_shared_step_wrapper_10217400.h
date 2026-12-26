@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void menu_windowps_OnInitialUpdatePrimitive_a_step_ctor_shared_step_wrapper(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t *out_eax, uint32_t *out_edx);
+void menu_windowps_OnInitialUpdatePrimitive_a_step_ctor_shared_step_wrapper(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi);

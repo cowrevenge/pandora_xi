@@ -79,7 +79,7 @@ L_1003325e: ;
     d13 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) - (double)arg_0xc);
     arg_0x8 = (float)((float)d13);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x28u);
-    (Quat_SetIdentityChained((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), &pnx_callee_eax, &pnx_callee_edx), 0u);
+    (Quat_SetIdentityChained((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), &pnx_callee_eax, &pnx_callee_edx), pnx_callee_eax);
     d14 = (double)(float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)arg_0x8 * (double)xi_ldf32(self + (0))) + xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-32)) * (double)arg_0xc));
     xi_stf32(pnx_sp0 + (-16), (float)((float)d14));
     d15 = (double)(float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)arg_0x8 * (double)xi_ldf32(self + (4))) + xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-28)) * (double)arg_0xc));

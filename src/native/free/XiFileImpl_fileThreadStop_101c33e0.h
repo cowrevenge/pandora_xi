@@ -3,4 +3,3 @@
 #include "xi_native.h"
 #include "classes.h"
 void XiFileImpl_fileThreadStop(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx);
-extern void pnx_tail_1019fa90_101c33e0(uint32_t a0, uint32_t a1, uint32_t a2);

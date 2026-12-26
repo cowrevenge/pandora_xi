@@ -26,10 +26,10 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     (script_dump_defines_reset_member_helper((uint32_t *)(uintptr_t)(uintptr_t)(self + 0x10cu)), 0u);
     t1 = (*out_edx);
     *out_edx = t1;
-    (script_define_list_pop((uint32_t *)(uintptr_t)(uintptr_t)(self + 0x10cu), &pnx_callee_eax), 0u);
+    (script_define_list_pop((uint32_t *)(uintptr_t)(uintptr_t)(self + 0x10cu), &pnx_callee_eax), pnx_callee_eax);
     t2 = (*out_edx);
     *out_edx = t2;
-    t3 = (uint32_t)(uintptr_t)((script_define_list_pop((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x10cu), &pnx_callee_eax), 0u));
+    t3 = (uint32_t)(uintptr_t)((script_define_list_pop((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x10cu), &pnx_callee_eax), pnx_callee_eax));
     t4 = (*out_edx);
     if (t3 == 0u) goto L_100659f8;
     eax = t3;
@@ -68,7 +68,7 @@ L_100659e7: ;
     if (ecx == 0u) goto L_10065a01;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t5 = (uint32_t)(uintptr_t)((script_define_list_pop((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x10cu), &pnx_callee_eax), 0u));
+    t5 = (uint32_t)(uintptr_t)((script_define_list_pop((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x10cu), &pnx_callee_eax), pnx_callee_eax));
     t6 = (*out_edx);
     if (t5 != 0u)
     {

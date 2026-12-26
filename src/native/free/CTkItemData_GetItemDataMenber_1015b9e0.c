@@ -238,7 +238,7 @@ L_1015bad5: ;
 E_1015bad5:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    (CTkObList_AddHead((uint32_t)(uintptr_t)(self), esi, eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (CTkObList_AddHead((uint32_t)(uintptr_t)(self), esi, eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t31 = (*out_edx);
     edx = t31;
 L_1015badd: ;

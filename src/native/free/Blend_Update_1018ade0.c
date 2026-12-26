@@ -154,7 +154,7 @@ E_1018ae6f:
                 *out_edx = t16;
                 t18 = (Env_BlendKeys(XI_CAST(unsigned char *, t14), t17, t16, t15, 0u, 0u, edi, 0u, 0u, (pnx_esp - 0x10u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                 t19 = (*out_edx);
-                (Blend_FreeResult((uint32_t *)(uintptr_t)(uintptr_t)(self), eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                (Blend_FreeResult((uint32_t *)(uintptr_t)(uintptr_t)(self), eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
                 t20 = xi_ld32(self + (8));
                 d21 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) - (double)xi_ldf32(self + (28)));
                 xi_st32(self + (32), (uint32_t)(t14));

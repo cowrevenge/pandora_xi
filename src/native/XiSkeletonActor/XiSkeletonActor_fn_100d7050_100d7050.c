@@ -22,7 +22,7 @@ uint32_t eax;
     }
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (XiSkeletonActor_fn_100d7090(XI_PTRP(uint32_t *, self), &pnx_callee_eax), 0u);
+    t1 = (XiSkeletonActor_fn_100d7090(XI_PTRP(uint32_t *, self), &pnx_callee_eax), pnx_callee_eax);
     t2 = (*out_edx);
     if (t1 == 0u)
     {

@@ -27,7 +27,7 @@ uint32_t eax;
     t1 = (uint32_t)(int8_t)(uintptr_t)(self->field_0x6);
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (YkFurniture_YkFurniture_compute(t1, &pnx_callee_eax), 0u);
+    t2 = (YkFurniture_YkFurniture_compute(t1, &pnx_callee_eax), pnx_callee_eax);
     t3 = (*out_edx);
     if ((int32_t)xi_ld32(XI_PTR(unsigned char *, arg1) + (0)) >= (int32_t)xi_ld8(XI_PTR(unsigned char *, t2) + (0)))
     {
@@ -48,7 +48,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     }
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t4 = (YkFurniture_GetXSize((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u);
+    t4 = (YkFurniture_GetXSize((uint32_t)(uintptr_t)(self), &pnx_callee_eax), pnx_callee_eax);
     t5 = (*out_edx);
     if ((int32_t)(t4 + xi_ld32(XI_PTR(unsigned char *, arg1) + (0))) < (int32_t)xi_ld8(XI_PTR(unsigned char *, esi) + (1)))
     {
@@ -58,20 +58,20 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     {
         edx = t5;
         pnx_esp = pnx_sp0_src - 0x10u;
-        t6 = (YkFurniture_GetXSize((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u);
+        t6 = (YkFurniture_GetXSize((uint32_t)(uintptr_t)(self), &pnx_callee_eax), pnx_callee_eax);
         t7 = xi_ld8(XI_PTR(unsigned char *, esi) + (1)) - t6;
         xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(t7));
         edx = t7;
     }
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t8 = (YkFurniture_GetZSize((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u);
+    t8 = (YkFurniture_GetZSize((uint32_t)(uintptr_t)(self), &pnx_callee_eax), pnx_callee_eax);
     t9 = (*out_edx);
     if ((int32_t)(t8 + xi_ld32(XI_PTR(unsigned char *, arg3) + (0))) >= (int32_t)xi_ld8(XI_PTR(unsigned char *, esi) + (3)))
     {
         edx = t9;
         pnx_esp = pnx_sp0_src - 0x10u;
-        t10 = (YkFurniture_GetZSize((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u);
+        t10 = (YkFurniture_GetZSize((uint32_t)(uintptr_t)(self), &pnx_callee_eax), pnx_callee_eax);
         t11 = xi_ld8(XI_PTR(unsigned char *, esi) + (3)) - t10;
         xi_st32(XI_PTR(unsigned char *, arg3) + (0), (uint32_t)(t11));
     }

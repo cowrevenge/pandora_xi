@@ -5,7 +5,6 @@
 
 uint32_t XiDateTime_AddSeconds(unsigned char *self, uint32_t arg, uint32_t ecx, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     uint32_t result = 0u;
 uint32_t eax = arg;
     uint32_t edx = xi_ld32(self + (0));
@@ -32,7 +31,7 @@ uint32_t eax = arg;
      * argument.  Since the original has already written the computed value
      * into [esp + 4], pass that same value as the callee's stack argument.
      */
-    result = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((Time_Normalize((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, eax, edx, &pnx_callee_edx), 0u)));
+    result = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((Time_Normalize((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, eax, edx, out_edx), 0u)));
     /*
      * eax and edx are compared after return.  The target's final values are
      * what the original leaves; cow_thiscall returns eax and leaves edx in

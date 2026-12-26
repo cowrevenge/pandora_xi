@@ -8,7 +8,6 @@
 
 uint32_t CCmdQueue_Remove(unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x2cu;
 uint32_t eax;
@@ -81,7 +80,7 @@ L_10269461: ;
     *out_ecx = esi;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x28u;
-    t3 = (CBaseList_GetI(eax, &pnx_callee_eax), 0u);
+    t3 = (CBaseList_GetI(eax, out_eax), (*out_eax));
     t4 = (*out_ecx);
     t5 = (*out_edx);
     if (t3 == arg1)
@@ -95,7 +94,7 @@ L_10269461: ;
     *out_ecx = esi;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x28u;
-    (CBaseList_GetNextI(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-24))), &pnx_callee_eax), 0u);
+    (CBaseList_GetNextI(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-24))), out_eax), (*out_eax));
     t6 = (*out_ecx);
     t7 = (*out_edx);
     if (xi_ld32(pnx_sp0 + (-24)) != 0u)

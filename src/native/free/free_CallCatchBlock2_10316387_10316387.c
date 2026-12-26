@@ -5,7 +5,6 @@
 
 uint32_t free_CallCatchBlock2_10316387(uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t pnx_sp0_src, uint32_t *out_eax)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -32,7 +31,7 @@ uint32_t t1;
     xi_st32(pnx_sp0 + (-36), (uint32_t)(arg3));
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-24));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x28u);
-    t2 = free_CallSettingFrame_103217d0(0u, XI_CAST(unsigned char *, arg1), arg3, arg1, arg5, in_ebp, in_ebx, in_edi, in_edx, in_esi, in_edi, in_esi, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    t2 = free_CallSettingFrame_103217d0(0u, XI_CAST(unsigned char *, arg1), arg3, arg1, arg5, in_ebp, in_ebx, in_edi, in_edx, in_esi, in_edi, in_esi, (pnx_esp - 0x10u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
     t3 = xi_ld32(pnx_sp0 + (-24));
     xi_st32(XI_PTR(unsigned char *, in_fs_base) + (0), (uint32_t)(t3));
     return t2;

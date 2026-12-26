@@ -6,7 +6,6 @@
 
 uint32_t CTkMenuCtrlData_do_ResizeWindow(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -72,10 +71,10 @@ L_1011a828: ;
     *out_eax = t7;
     *out_edx = t8;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t10 = (uint32_t)(uintptr_t)((CTkMenuCtrlData_ResizeWindow((uint32_t)(uintptr_t)(self), XI_CAST(unsigned char *, t8), edi, t7, ecx - edi, 1u, 1u, 0u, 0u, ebx, edi, (*out_edx), 0u, 0u, ebx, edi, 0u, (pnx_esp - 0x20u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
+    t10 = (uint32_t)(uintptr_t)((CTkMenuCtrlData_ResizeWindow((uint32_t)(uintptr_t)(self), XI_CAST(unsigned char *, t8), edi, t7, ecx - edi, 1u, 1u, 0u, 0u, ebx, edi, (*out_edx), 0u, 0u, ebx, edi, 0u, (pnx_esp - 0x20u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
     t11 = (*out_edx);
     t12 = (t10 & 0xffff0000u) | xi_ld16(self + (180));
-    (NetCellFont_PlaceCursorObject((unsigned char *)(uintptr_t)(uintptr_t)(self), t12, t12, t11, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (NetCellFont_PlaceCursorObject((unsigned char *)(uintptr_t)(uintptr_t)(self), t12, t12, t11, (pnx_esp - 0xcu), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t13 = xi_ld32(self + (180));
     xi_st32(XI_PTR(unsigned char *, xi_ld32(self + (136))) + (16), (uint32_t)(t13));
     t14 = xi_ld32(self + (176));

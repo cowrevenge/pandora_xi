@@ -10,6 +10,7 @@
 void CTkInputCtrl_Loop_step_GetFlag82(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_eax, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x10u;
 uint32_t eax;
@@ -54,12 +55,12 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
 E_10158402:
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t3 = (uint32_t)(uintptr_t)((Target_GetFlag82((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), &pnx_callee_eax), 0u));
+    t3 = (uint32_t)(uintptr_t)((Target_GetFlag82((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), &pnx_callee_eax), pnx_callee_eax));
         t4 = (*out_ecx);
         t5 = (*out_edx);
         *out_edx = (t5 & 0xffffff00u) | (uint8_t)t3;
         t6 = xi_ld32(pnx_sp0 + (-4));
-        t7 = (Target_GetFlag83(XI_CAST(uint32_t *, t4), &pnx_callee_eax), 0u);
+        t7 = (Target_GetFlag83(XI_CAST(uint32_t *, t4), &pnx_callee_eax), pnx_callee_eax);
         t8 = (*out_ecx);
         t9 = (*out_edx);
         if (xi_ld32(self + (208)) == 0u)
@@ -80,14 +81,14 @@ E_10158429:
         if ((uint8_t)edx == 0u) goto L_10158441;
 E_1015842d:
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-        t10 = (config_get_value(0xc0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t10 = (config_get_value(0xc0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
         if (t10 != 1u) goto L_10158441;
         eax = t10;
 E_1015843f:
 L_10158443: ;
 E_10158443:
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-        (CTkInputCtrl_Loop_step_GetFlag82_step_ReleaseSlotD0(XI_CAST(uint32_t *, edi), eax, (uint8_t)loc_4, (uint8_t)loc_8, eax, 0u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (CTkInputCtrl_Loop_step_GetFlag82_step_ReleaseSlotD0(XI_CAST(uint32_t *, edi), eax, (uint8_t)loc_4, (uint8_t)loc_8, eax, 0u, 0u, (pnx_esp - 0x10u), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     }
 E_10158461:
     *out_esi = in_esi;

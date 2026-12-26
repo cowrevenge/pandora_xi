@@ -399,7 +399,7 @@ E_1004680a:
     xi_st32(pnx_sp0 + (-232), (uint32_t)(t4));
     t5 = (XI_GLOBAL(uint32_t, 0x1047bfa8u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xe4u);
-    (CMoDX_SetViewMatrix(t5, t4, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (CMoDX_SetViewMatrix(t5, t4, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t6 = (*out_ecx);
     ecx = t6;
     ebx = t3;
@@ -481,7 +481,7 @@ E_100469bd:
     xi_st32(pnx_sp0 + (-232), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xa0u));
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xe4u);
-    (CMoDX_SetWorldMatrix((XI_GLOBAL(uint32_t, 0x1047bfa8u)), (uint32_t)(uintptr_t)(self + 0xa0u), eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (CMoDX_SetWorldMatrix((XI_GLOBAL(uint32_t, 0x1047bfa8u)), (uint32_t)(uintptr_t)(self + 0xa0u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t44 = (*out_edx);
     edx = t44;
 E_100469cf:

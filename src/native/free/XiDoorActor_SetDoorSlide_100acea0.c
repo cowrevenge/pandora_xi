@@ -5,14 +5,15 @@
 
 void XiDoorActor_SetDoorSlide(uint32_t param_1, uint32_t param_2, uint32_t *param_3, uint32_t eax, uint32_t ecx, uint32_t edi, uint32_t edx, uint32_t esi, uint32_t pnx_sp0_src, uint32_t arg_0x0, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
+*out_edx = param_2;
+*out_eax = (*out_edx);
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
@@ -28,7 +29,7 @@ void XiDoorActor_SetDoorSlide(uint32_t param_1, uint32_t param_2, uint32_t *para
          tail jmp hands to 0x100acef0 - the lift passed the first eax ((edx<<4)+ecx) instead. */
       *out_eax = (uint32_t)(((*out_edx) + 0x63u) << 4);
       xi_st32(XI_PTR(unsigned char *, (param_2 + 99) * 0x10 + param_1), (uint32_t)(0x3f800000));
-      (XiDoorActor_MakeDoorMatrix(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx), (*out_eax), 0u, 0u, 0u, 0u, pnx_esp, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+      (XiDoorActor_MakeDoorMatrix(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx), (*out_eax), 0u, 0u, 0u, 0u, pnx_esp, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
     return;
       return;
 /* COW_LIFTED END */

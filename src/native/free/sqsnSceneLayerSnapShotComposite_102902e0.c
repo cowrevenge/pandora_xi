@@ -71,6 +71,6 @@ L_10290408: ;
     xi_stf32(pnx_sp0 + (-268), (float)((float)(double)(float)(double)(int32_t)t3));
     xi_st32(pnx_sp0 + (-272), (uint32_t)(t3));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x114u);
-    (SqgxTextureImage_CompositeBlendPasses(0u, XI_CAST(unsigned char *, (*out_ecx)), t3, cow_f2bits((double)(float)(double)(int32_t)t3), in_esi, in_edi, in_esi, (pnx_esp - 0xcu), t3, cow_f2bits((double)(float)(double)(int32_t)t3), pnx_st, pnx_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (SqgxTextureImage_CompositeBlendPasses(0u, XI_CAST(unsigned char *, (*out_ecx)), t3, cow_f2bits((double)(float)(double)(int32_t)t3), in_esi, in_edi, in_esi, (pnx_esp - 0xcu), t3, cow_f2bits((double)(float)(double)(int32_t)t3), pnx_st, pnx_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), pnx_callee_eax);
     return;
 }

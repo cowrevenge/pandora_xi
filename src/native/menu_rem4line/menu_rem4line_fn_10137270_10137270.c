@@ -220,7 +220,7 @@ E_101372da:
             xi_st32(pnx_sp0 + (-40), (uint32_t)(1u));
             *out_edi = edi;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x24u);
-            *out_eax = (CTkMenuCtrlData_EnableDrawButton(ecx, 1u, eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            *out_eax = (CTkMenuCtrlData_EnableDrawButton(ecx, 1u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             xi_st32(pnx_sp0 + (-40), (uint32_t)(0u));
             xi_st32(pnx_sp0 + (-44), (uint32_t)(0u));
             xi_st32(pnx_sp0 + (-48), (uint32_t)(1u));

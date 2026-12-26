@@ -837,7 +837,7 @@ E_10065026:
             *out_eax = eax;
             *out_edx = edx;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x72cu);
-            t69 = (script_define_set_int(edi, eax, xi_ld32(pnx_sp0 + (-1840)), (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t69 = (script_define_set_int(edi, eax, xi_ld32(pnx_sp0 + (-1840)), (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
             t70 = (*out_edx);
             eax = t69;
             edx = t70;
@@ -885,7 +885,7 @@ E_1006504a:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x72cu);
-    t74 = (script_define_set_int(edi, eax, xi_ld32(pnx_sp0 + (-1840)), (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t74 = (script_define_set_int(edi, eax, xi_ld32(pnx_sp0 + (-1840)), (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t75 = (*out_edx);
     eax = t74;
     edx = t75;

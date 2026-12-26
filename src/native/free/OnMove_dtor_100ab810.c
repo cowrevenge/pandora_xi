@@ -24,5 +24,5 @@ void OnMove_dtor(unsigned char *self, uint32_t ecx, uint32_t esi, uint32_t in_eb
 
     /* mov ecx, esi ; pop esi ; jmp 0x100c5c00 */
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (XiSkeletonActor_dtor(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), in_ebx, in_edi, in_edx, in_esi, in_fswx, in_pf, in_sf, in_zf, in_edi, in_esi, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (XiSkeletonActor_dtor(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), in_ebx, in_edi, in_edx, in_esi, in_fswx, in_pf, in_sf, in_zf, in_edi, in_esi, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), pnx_callee_eax);
 }

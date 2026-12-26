@@ -2,8 +2,15 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CIwPatchSub4_init_10163f30.h"
 
-void CIwPatchSub4_init(uint32_t param_1)
+void CIwPatchSub4_init(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
+*out_edx = (*out_ecx);
+*out_esi = 0u;
+*out_ecx = 64u;
+*out_eax = 0u;
+*out_eax = (uint32_t)(0x0u);
+*out_edx = (uint32_t)(param_1);
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */

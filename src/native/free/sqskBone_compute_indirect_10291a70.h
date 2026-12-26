@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void sqskBone_compute_indirect(uint32_t *param_1);
+void sqskBone_compute_indirect(uint32_t param_1, uint32_t *out_eax);

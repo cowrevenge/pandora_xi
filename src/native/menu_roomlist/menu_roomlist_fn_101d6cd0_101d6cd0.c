@@ -6,7 +6,6 @@
 
 void menu_roomlist_fn_101d6cd0(struct menu_roomlist *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -22,7 +21,7 @@ uint32_t eax;
     *out_edx = in_edx;
     t1 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (menu_roomlist_fn_100f97a0(t1, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t2 = (menu_roomlist_fn_100f97a0(t1, out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t3 = (*out_edx);
     if (t2 != 0u)
     {
@@ -36,7 +35,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         *out_eax = eax;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x4u;
-        t4 = (CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, ((uint32_t)(uintptr_t)self->field_0x8)), 5u, 2u, 0u, edx, 0u, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        t4 = (CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, ((uint32_t)(uintptr_t)self->field_0x8)), 5u, 2u, 0u, edx, 0u, (pnx_esp - 0xcu), out_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
         t5 = (*out_edx);
         eax = t4;
         edx = t5;

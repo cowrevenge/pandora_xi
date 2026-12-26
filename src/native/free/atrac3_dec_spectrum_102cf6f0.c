@@ -6,7 +6,6 @@
 
 uint32_t atrac3_dec_spectrum(unsigned char *self, uint32_t arg4, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -88,7 +87,7 @@ L_102cf749: ;
         t14 = xi_ld32(XI_PTR(unsigned char *, 0x103cc308u + t11 * 4u));
         t15 = arg_0x4;
         pnx_esp = pnx_sp0_src - 0x8u;
-        (atrac3_dec_read_mantissas(t13, esi, t15, ebp, t14, t13, t12, t10, edi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax), 0u);
+        (atrac3_dec_read_mantissas(t13, esi, t15, ebp, t14, t13, t12, t10, edi, &pnx_callee_st, &pnx_callee_top, 0u, out_eax), (*out_eax));
         edi = edi + 6u;
     }
     if ((int32_t)(ebx + 1u) < (int32_t)arg3)

@@ -71,7 +71,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x1fcu);
     xi_st32(pnx_sp0 + (-480), (uint32_t)(arg3 + edi));
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x1dcu;
-    t4 = (char_is_double_byte_lead(arg3 + edi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t4 = (char_is_double_byte_lead(arg3 + edi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
     t5 = (*out_edx);
     xi_st32(pnx_sp0 + (-460), (uint32_t)(esi + t4));
     if ((int32_t)(esi + t4) >= (int32_t)arg2)

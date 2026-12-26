@@ -3,11 +3,13 @@
 #include "StMemWindowInit_10251d60.h"
 #include "StMemWindowDraw_do_FindArena_10275630.h"
 
-void StMemWindowInit(uint32_t *param_1, uint32_t in_eax, uint32_t in_edi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+void StMemWindowInit(uint32_t *param_1, uint32_t in_edi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
+*out_edi = 0u;
+*out_eax = (uint32_t)(31u);
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
@@ -16,7 +18,7 @@ void StMemWindowInit(uint32_t *param_1, uint32_t in_eax, uint32_t in_edi, uint32
 ;
       *(uint32_t *)((char *)(param_1) + 4u) = (uint32_t)(1);
 ;
-      uVar1 = StMemWindowDraw_do_FindArena(XI_CAST(unsigned char *, (*out_ecx)), in_edi, (pnx_esp - 0x8u), &pnx_callee_ecx, &pnx_callee_edx);
+      uVar1 = StMemWindowDraw_do_FindArena(XI_CAST(unsigned char *, (*out_ecx)), in_edi, (pnx_esp - 0x8u), &pnx_callee_ecx, out_edx);
       *(uint32_t *)((char *)(param_1) + 8u) = (uint32_t)(uVar1);
 ;
       *(uint32_t *)((char *)(param_1) + 28u) = (uint32_t)(10);

@@ -48,14 +48,14 @@ E_101e1ca2:
     eax = (eax & 0xffffff00u) | (uint8_t)arg2;
 E_101e1cad:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    (YkWndCombine_do_game_get_member_indirect_b((unsigned char *)(uintptr_t)(uintptr_t)(self), arg1, 0u, 0u, edx, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), 0u);
+    (YkWndCombine_do_game_get_member_indirect_b((unsigned char *)(uintptr_t)(uintptr_t)(self), arg1, 0u, 0u, edx, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), pnx_callee_eax);
     *out_esi = in_esi;
     *out_edi = in_edi;
     return;
 L_101e1cb7: ;
 E_101e1cb7:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    (YkWndCombine_Recv_inner_step_shared_step_inner_step((uint32_t)(uintptr_t)(self), arg1, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (YkWndCombine_Recv_inner_step_shared_step_inner_step((uint32_t)(uintptr_t)(self), arg1, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
 L_101e1cbc: ;
 E_101e1cbc:
     *out_esi = in_esi;

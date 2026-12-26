@@ -24,7 +24,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t2 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, arg1) + (88), (uint32_t)(0u));
     pnx_esp = pnx_sp0_src - 0x4u;
-    (SqMatrixConnect_SetIdentity(arg1 + 0x5cu, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (SqMatrixConnect_SetIdentity(arg1 + 0x5cu, out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     xi_st32(XI_PTR(unsigned char *, arg1) + (156), (uint32_t)(0u));
     return;
 }

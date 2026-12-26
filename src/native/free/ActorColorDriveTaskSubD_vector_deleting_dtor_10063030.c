@@ -5,7 +5,6 @@
 
 void ActorColorDriveTaskSubD_vector_deleting_dtor(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -43,7 +42,7 @@ L_10061855: ;
         *out_eax = eax;
         *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t2 = (ActorColorDriveTaskSubD_vector_deleting_dtor_step_dtor(0u, XI_CAST(unsigned char *, esi - 0x7cu), in_ebx, edi, edx, esi, esi, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        t2 = (ActorColorDriveTaskSubD_vector_deleting_dtor_step_dtor(0u, XI_CAST(unsigned char *, esi - 0x7cu), in_ebx, edi, edx, esi, esi, (pnx_esp - 0x4u), out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
         t3 = (*out_ecx);
         t4 = (*out_edx);
         if (edi != 1u)
@@ -72,7 +71,7 @@ L_10061879: ;
     *out_eax = in_eax;
     *out_edx = in_edx;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t6 = (uint32_t)(uintptr_t)((ActorColorDriveTaskSubD_vector_deleting_dtor_step_dtor(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) - 0x34u), in_ebx, edi, edx, esi, esi, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
+    t6 = (uint32_t)(uintptr_t)((ActorColorDriveTaskSubD_vector_deleting_dtor_step_dtor(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) - 0x34u), in_ebx, edi, edx, esi, esi, (pnx_esp - 0x4u), out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
     t7 = (*out_ecx);
     t8 = (*out_edx);
     if (!(arg1 & 1u))

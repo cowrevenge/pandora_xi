@@ -55,7 +55,14 @@ def counts():
         except (OSError, ValueError):
             continue
         g = [v for v in d.values() if (v or {}).get('tier') == 'gold']
-        return {'gold': len(g), 'trusted': sum(1 for v in g if v.get('verified')), 'judged': len(d)}
+        out = {'gold': len(g), 'trusted': sum(1 for v in g if v.get('verified')), 'judged': len(d)}
+        try:
+            sys.path.insert(0, HERE)
+            import pnx_true64                                    # noqa: E402
+            out.update(pnx_true64.report(say=lambda _m: None))   # recounted now, and the lists go into this commit
+        except Exception as exc:                                 # noqa: BLE001 - a commit never waits on the count
+            out['true64_error'] = repr(exc)[:200]
+        return out
     return {}
 
 
@@ -125,8 +132,13 @@ def checkpoint(push=True, message=None, say=print):
     rc, _txt = git('diff', '--cached', '--quiet')
     if rc == 1:                                 # 1 = something is staged
         c = counts()
-        msg = message or ('checkpoint %s: gold %s (trusted %s) judged %s'
-                          % (time.strftime('%H:%M'), c.get('gold', '?'), c.get('trusted', '?'), c.get('judged', '?')))
+        msg = message or ('checkpoint %s: true 64-bit gold %s, boxed %s (not counted), judged %s'
+                          % (time.strftime('%H:%M'), c.get('gold_true64', '?'), c.get('gold_boxed', '?'),
+                             c.get('judged', '?')))
+        lists = [p for p in ('notes/true64.json', 'notes/true64.tsv', 'types/pointers64.csv')
+                 if os.path.isfile(os.path.join(ROOT, p))]
+        if lists:
+            git('add', '--', *lists)
         rc, txt = git('commit', '-m', msg)
         if rc != 0:
             out['note'] = 'git commit failed: %s' % txt[-300:]

@@ -36,7 +36,7 @@ uint32_t eax;
 E_10222600:
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    (KaMenuYN_KaMenuYN_wraps_InitRect((uint32_t)(uintptr_t)(self), arg6 + 3u, eax, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (KaMenuYN_KaMenuYN_wraps_InitRect((uint32_t)(uintptr_t)(self), arg6 + 3u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t1 = (*out_ecx);
     t2 = (*out_edx);
     if ((int32_t)(uintptr_t)(self->field_0x44) <= 0)

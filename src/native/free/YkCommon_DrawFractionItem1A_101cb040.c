@@ -13,7 +13,7 @@ uint32_t eax;
     uint32_t t1;
     uint32_t t2;
     *out_ecx = (uint32_t)(uintptr_t)(self);
-    t1 = (get_font_by_index(1u, &pnx_callee_eax), 0u);
+    t1 = (get_font_by_index(1u, &pnx_callee_eax), pnx_callee_eax);
     t2 = (*out_ecx);
     if ((uint8_t)arg4 == 0u)
     {

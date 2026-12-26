@@ -7,7 +7,6 @@
 
 void YkWndClinkItem_YkWndClinkItem_OnCalc_a(struct YkWndClinkItem *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -30,7 +29,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-12), (uint32_t)(in_esi));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x18u);
-    t1 = YkWndClinkItem_do_gcGroupComlinkActiveGet(XI_CAST(unsigned char *, 0x10663510u), in_eax, 0u, 0u, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_esi);
+    t1 = YkWndClinkItem_do_gcGroupComlinkActiveGet(XI_CAST(unsigned char *, 0x10663510u), in_eax, 0u, 0u, (pnx_esp - 0x4u), out_eax, &pnx_callee_ebx, &pnx_callee_esi);
     t2 = (*out_edx);
     *out_esi = (uint32_t)(uintptr_t)(self);
     *out_edx = t2;

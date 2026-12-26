@@ -6,10 +6,9 @@
 void CXiSkeletonActor_GetEidMatrix(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_edx = 0u;
 *out_eax = param_3;
 *out_edx = param_2;
-*out_eax = CXiSkeletonActor_GetEidMatrix_step_get_member_ptr_for_SetAttack(XI_CAST(unsigned char *, (param_1 + 1652u)), 0u, (*out_edx), (*out_eax), param_3, (pnx_esp - 0x10u), &pnx_callee_edx);
+*out_eax = CXiSkeletonActor_GetEidMatrix_step_get_member_ptr_for_SetAttack(XI_CAST(unsigned char *, (param_1 + 1652u)), 0u, (*out_edx), (*out_eax), param_3, (pnx_esp - 0x10u), out_edx);
 return;
 /* COW_LIFTED END */
 }

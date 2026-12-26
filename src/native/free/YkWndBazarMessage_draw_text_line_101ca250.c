@@ -8,7 +8,6 @@
 
 uint32_t YkWndBazarMessage_draw_text_line(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x148u;
 uint32_t eax;
@@ -52,7 +51,7 @@ L_101ca291: ;
         ecx = (ecx & 0xffffff00u) | t1;
         xi_st32(pnx_sp0 + (-288), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-256))));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x14cu);
-        (YkRecvCallBack_wraps_sqPlayOnlineVulgarReplaceOffensiveWord_wrapper((uint32_t)(pnx_sp0_src + (uint32_t)(-256)), 0u, 0u, edi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (YkRecvCallBack_wraps_sqPlayOnlineVulgarReplaceOffensiveWord_wrapper((uint32_t)(pnx_sp0_src + (uint32_t)(-256)), 0u, 0u, edi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         xi_st32(pnx_sp0 + (-268), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-256))));
         eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-256));
         ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-256));
@@ -136,7 +135,7 @@ L_101ca327: ;
     t11 = ebx + (uint32_t)(int16_t)arg2 - xi_ld32(pnx_sp0 + (-260)) - 0x10u;
     xi_st32(pnx_sp0 + (-328), (uint32_t)(t11));
     pnx_esp = pnx_sp0_src - 0x108u;
-    (mojishadow(t11, (uint32_t)(int16_t)arg3, 0x1036c9a4u, 0u, arg5, (pnx_esp - 0x30u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (mojishadow(t11, (uint32_t)(int16_t)arg3, 0x1036c9a4u, 0u, arg5, (pnx_esp - 0x30u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     *out_ebx = xi_ld32(pnx_sp0 + (-276));
     *out_esi = xi_ld32(pnx_sp0 + (-280));
     *out_edi = xi_ld32(pnx_sp0 + (-284));

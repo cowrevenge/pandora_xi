@@ -5,13 +5,12 @@
 
 void YkWndItemCtrlPlntSubB_OnDrawPrimitive_inner_step_d(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint16_t uVar1;
     int iVar2;
-    iVar2 = (YkWndItemCtrlPlntSubB_OnDrawPrimitive_inner_step_shared_step(&pnx_callee_eax), 0u);
+    iVar2 = (YkWndItemCtrlPlntSubB_OnDrawPrimitive_inner_step_shared_step(out_eax), (*out_eax));
       uVar1 = 0;
       if (iVar2 != 0) {
         uVar1 = xi_ld16(XI_PTR(unsigned char *, iVar2) + (106));

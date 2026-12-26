@@ -11,7 +11,7 @@
 
 uint32_t KzObject_ConnectOSM(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -39,7 +39,7 @@ uint32_t eax;
     *out_edx = in_edx;
     t1 = (XI_GLOBAL(uint32_t, 0x1047d128u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (YmResourceFile_fn_10072fb0(arg1, &pnx_callee_eax), 0u);
+    t2 = (YmResourceFile_fn_10072fb0(arg1, out_eax), (*out_eax));
     t3 = (*out_ecx);
     t4 = (*out_edx);
     if ((xi_ld8(XI_PTR(unsigned char *, t2) + (50)) & 0x7fu) == 0u)
@@ -71,7 +71,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t7 = (KzOSM_fn_10025010(eax, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t7 = (KzOSM_fn_10025010(eax, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t8 = (*out_edx);
     if (t7 == 0u) goto L_10029ff7;
     eax = t7;
@@ -106,7 +106,7 @@ L_10029fd8: ;
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t13 = (KzOSM_fn_10029c90(&pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t13 = (KzOSM_fn_10029c90(out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t14 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(0x1032a72cu));
     eax = t13;

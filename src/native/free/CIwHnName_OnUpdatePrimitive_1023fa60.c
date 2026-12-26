@@ -9,7 +9,6 @@ uint32_t CIwHnName_OnUpdatePrimitive(unsigned char *self, uint32_t eax, uint32_t
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
 /* 1023fa60: mov ax, word ptr [ecx + 0x24] */
     const uint16_t v = xi_ld16(self + (36));
@@ -37,7 +36,7 @@ uint32_t CIwHnName_OnUpdatePrimitive(unsigned char *self, uint32_t eax, uint32_t
     *out_edx = edx;
 
     /* 1023fa75: call 0x10118170 */
-    *out_eax = (CTkMenuCtrlData_CTkMenuCtrlData_RepositionCursol(0u, XI_CAST(struct CTkMenuCtrlData *, self2), arg, in_edi, edx, in_esi, in_edi, in_esi, (pnx_esp - 0x8u), arg, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    *out_eax = (CTkMenuCtrlData_CTkMenuCtrlData_RepositionCursol(0u, XI_CAST(struct CTkMenuCtrlData *, self2), arg, in_edi, edx, in_esi, in_edi, in_esi, (pnx_esp - 0x8u), arg, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u);
 
     /* 1023fa7a: ret */
     return (*out_eax);

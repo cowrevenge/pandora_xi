@@ -11,7 +11,6 @@
 
 void menu_cmbhwin_fn_101e2e90(struct menu_cmbhwin *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -97,7 +96,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
                         *out_edi = (uint32_t)(uintptr_t)(self);
                         *out_edx = edx;
                         pnx_esp = pnx_sp0_src - 0xcu;
-                        t9 = (CTkItemInfo_CTkItemInfo_open_or_reset(XI_CAST(struct CTkItemInfo *, (XI_GLOBAL(uint32_t, 0x10578204u))), t8, 0u, 0u, 0u, eax, (*out_edx), (pnx_esp - 0x14u), &pnx_callee_eax), 0u);
+                        t9 = (CTkItemInfo_CTkItemInfo_open_or_reset(XI_CAST(struct CTkItemInfo *, (XI_GLOBAL(uint32_t, 0x10578204u))), t8, 0u, 0u, 0u, eax, (*out_edx), (pnx_esp - 0x14u), out_eax), (*out_eax));
                         t10 = (*out_edx);
                         eax = t9;
                         edx = t10;
@@ -114,7 +113,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     {
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0xcu;
-        t11 = (synth_history_get_entry(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x106634b8u))), 0u, esi, &pnx_callee_eax), 0u);
+        t11 = (synth_history_get_entry(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x106634b8u))), 0u, esi, out_eax), (*out_eax));
         t12 = (*out_edx);
         if (t11 == 0u)
         {
@@ -130,7 +129,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             *out_eax = eax;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0xcu;
-            t13 = (SynthFavoriteToggleMenu_update_cursor_help_inner_step(XI_CAST(unsigned char *, eax), 0x106634d4u, esi, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            t13 = (SynthFavoriteToggleMenu_update_cursor_help_inner_step(XI_CAST(unsigned char *, eax), 0x106634d4u, esi, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
             t14 = (*out_edx);
             *out_edx = t14;
             t15 = (XI_GLOBAL(uint32_t, 0x106634acu));

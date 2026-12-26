@@ -7,9 +7,7 @@
 void menu_abisortw_fn_10226180(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
@@ -18,8 +16,8 @@ void menu_abisortw_fn_10226180(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t
     if (((XI_GLOBAL(uint32_t, 0x10667140u)) & 1) == 0) {
         XI_GLOBAL(uint32_t, 0x10667140u) = (uint32_t)((XI_GLOBAL(uint32_t, 0x10667140u)) | 1);
 ;
-        *out_eax = (MenuPanels_singleton_step_rect_clear(275149000u, 0u, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
-        *out_eax = fn_103134c6(270688704u, (*out_eax), (*out_edx), (*out_eax), (*out_ecx), (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        *out_eax = (MenuPanels_singleton_step_rect_clear(275149000u, 0u, (pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
+        *out_eax = fn_103134c6(270688704u, (*out_eax), (*out_edx), (*out_eax), (*out_ecx), (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx, out_edx);
       }
       *out_eax = (uint32_t)(0x106670c8u); return;
 /* COW_LIFTED END */

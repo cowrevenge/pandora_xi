@@ -500,7 +500,7 @@ E_1010ce98:
                         t61 = (*out_edx);
                         xi_st32(pnx_sp0 + (-424), (uint32_t)(t60));
                         *out_edx = t61;
-                        t62 = (FDtDataSet_ctor(edi, t60, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                        t62 = (FDtDataSet_ctor(edi, t60, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
                         t63 = (*out_edx);
                         eax = t62;
                         edx = t63;

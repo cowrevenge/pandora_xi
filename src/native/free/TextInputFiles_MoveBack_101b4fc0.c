@@ -5,7 +5,6 @@
 
 void TextInputFiles_MoveBack(unsigned char *self, uint32_t pnx_sp0_src, uint32_t *out_eax)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -26,7 +25,7 @@ L_101b4feb: ;
     t1 = (uint32_t)(uintptr_t)(eax + (uint32_t)(uintptr_t)(self) - 2u);
     *out_eax = t1;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (menu_cnqframe_fn_1011c900(t1, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t2 = (menu_cnqframe_fn_1011c900(t1, out_eax, &pnx_callee_ecx, &pnx_callee_edx), (*out_eax));
     if ((uint8_t)t2 != 0u) goto L_101b5012;
     t3 = xi_ld32(self + (456)) - 2u;
     xi_st32(self + (456), (uint32_t)(t3));

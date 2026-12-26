@@ -11,7 +11,6 @@
 
 void CTkSpoolMsg_OnDrawPrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -161,7 +160,7 @@ E_10137176:
         *out_ecx = ecx;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x1cu;
-        t18 = (CTkDrawMessageWindow_draw_row(eax + 4u, xi_ld32(pnx_sp0 + (-116)), xi_ld32(pnx_sp0 + (-112)), xi_ld32(pnx_sp0 + (-108)), xi_ld32(pnx_sp0 + (-104)), (pnx_esp - 0x60u), &pnx_callee_eax, &pnx_callee_ecx), 0u);
+        t18 = (CTkDrawMessageWindow_draw_row(eax + 4u, xi_ld32(pnx_sp0 + (-116)), xi_ld32(pnx_sp0 + (-112)), xi_ld32(pnx_sp0 + (-108)), xi_ld32(pnx_sp0 + (-104)), (pnx_esp - 0x60u), out_eax, &pnx_callee_ecx), (*out_eax));
         t19 = (*out_ecx);
         t20 = (*out_edx);
         t21 = xi_ld32(pnx_sp0 + (-4)) - 0x10u;

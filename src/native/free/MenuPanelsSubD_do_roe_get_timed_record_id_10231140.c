@@ -9,13 +9,15 @@
 #include "roe_get_timed_record_id_100990c0.h"
 #include "roe_touch_globals_indirect_100990d0.h"
 
-void MenuPanelsSubD_do_roe_get_timed_record_id(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void MenuPanelsSubD_do_roe_get_timed_record_id(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
+*out_eax = (XI_GLOBAL(uint32_t, 0x10668ed0u));
+*out_ebp = 2155905152u;
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
@@ -32,19 +34,19 @@ void MenuPanelsSubD_do_roe_get_timed_record_id(uint32_t param_1, uint32_t param_
           else {
             iVar4 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_2) + (5476))) + (0));
           }
-          iVar2 = (MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_step_menu_button_draw_text_shadow_shared_step(param_1, &pnx_callee_eax), 0u);
+          iVar2 = (MenuPanelsSubD_OnDrawPrimitive_step_GetItemDataMenber_step_menu_button_draw_text_shadow_shared_step(param_1, out_eax), (*out_eax));
           *out_eax = (uint32_t)((-(uint32_t)(iVar4 != iVar2) & 0x400000) + 0x80404040); return;
         }
       }
-      cVar1 = MenuPanelsSubD_do_GetItemDataMenber(0u, 0u, param_1, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_edi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_esi);
+      cVar1 = MenuPanelsSubD_do_GetItemDataMenber(0u, 0u, param_1, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_edi, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_esi);
       if (cVar1 != '\0') {
         *out_eax = (uint32_t)(-0x7f6f6fc0); return;
       }
-      uVar3 = (roe_get_timed_record_id(&pnx_callee_eax), 0u);
+      uVar3 = (roe_get_timed_record_id(out_eax), (*out_eax));
       if ((uVar3 & 0xffff) + 0xe000 == (param_1 & 0xffff)) {
         *out_eax = (uint32_t)(-0x7fafaf60); return;
       }
-      uVar3 = (roe_touch_globals_indirect(&pnx_callee_eax), 0u);
+      uVar3 = (roe_touch_globals_indirect(out_eax), (*out_eax));
       if ((uVar3 & 0xffff) + 0xe000 == (param_1 & 0xffff)) {
         *out_eax = (uint32_t)(-0x7fafaf60); return;
       }

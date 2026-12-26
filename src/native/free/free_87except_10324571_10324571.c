@@ -192,7 +192,7 @@ L_10324634: ;
     xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-108), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, arg2) + (0))));
     t17 = xi_ld32(XI_PTR(unsigned char *, arg2) + (0));
     pnx_esp = pnx_sp0_src - 0x6cu;
-    (free_set_errno_1031fea9(t17, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (free_set_errno_1031fea9(t17, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t18 = (*out_edx);
     edx = t18;
 L_1032463c: ;

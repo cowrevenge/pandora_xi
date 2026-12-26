@@ -12,7 +12,6 @@
 
 uint32_t ModelBaseDraw_ClampPointToLocalEllipse(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x94u;
 double d10;
@@ -58,7 +57,7 @@ double d10;
 ;
     xi_st32(pnx_sp0 + (-132), (uint32_t)(in_esi));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x98u);
-    (MathVector_ReturnThis((uint32_t)(pnx_sp0_src + (uint32_t)(-64)), &pnx_callee_eax), 0u);
+    (MathVector_ReturnThis((uint32_t)(pnx_sp0_src + (uint32_t)(-64)), out_eax), (*out_eax));
     xi_st32(pnx_sp0 + (-136), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-96))));
     xi_st32(pnx_sp0 + (-140), (uint32_t)(arg2));
     xi_st32(pnx_sp0 + (-144), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-80))));
@@ -82,7 +81,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x98u);
     xi_st32(pnx_sp0 + (-136), (uint32_t)(0x40000000u));
     xi_st32(pnx_sp0 + (-140), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-112))));
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-112));
-    (vec3_scale_inplace(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-112))), 0x40000000u), 0u);
+    (vec3_scale_inplace((uint32_t)(pnx_sp0_src + (uint32_t)(-112)), 0x40000000u, out_eax), (*out_eax));
     t5 = (*out_edx);
     t6 = xi_ld32(XI_PTR(unsigned char *, arg4) + (4));
     xi_st32(pnx_sp0 + (-128), (uint32_t)(t6));
@@ -182,11 +181,11 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x98u);
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x84u;
-    t18 = (Mat4_InvertOrthonormal(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-64))), 0u, 0u, 0u, in_esi, (pnx_esp - 0x4u), &pnx_callee_eax), 0u);
+    t18 = (Mat4_InvertOrthonormal(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-64))), 0u, 0u, 0u, in_esi, (pnx_esp - 0x4u), out_eax), (*out_eax));
     t19 = (*out_edx);
     xi_st32(pnx_sp0 + (-136), (uint32_t)(arg1));
     *out_edx = t19;
-    t20 = Mat4_TransformNormalInPlace(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-64))), arg1, 0u, edx, in_esi, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t20 = Mat4_TransformNormalInPlace(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-64))), arg1, 0u, edx, in_esi, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_edx));
     t21 = (*out_ecx);
     t22 = (*out_edx);
     xi_st32(pnx_sp0 + (-136), (uint32_t)(arg1));
@@ -201,7 +200,7 @@ L_1002b33f: ;
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x84u;
-    t26 = VCalibrate2_fn_10026eb0(XI_CAST(uint32_t *, arg1), arg3, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t26 = VCalibrate2_fn_10026eb0(XI_CAST(uint32_t *, arg1), arg3, out_eax, (uint32_t *)(uintptr_t)(out_edx));
     t27 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, arg1) + (12), (uint32_t)(0x3f800000u));
     t28 = (MathVector_Nop(), 0u);

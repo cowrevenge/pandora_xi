@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void vec3_float_math_small_b(uint32_t *param_1, uint32_t param_2);
+void vec3_float_math_small_b(uint32_t param_1, uint32_t param_2, uint32_t *out_eax);

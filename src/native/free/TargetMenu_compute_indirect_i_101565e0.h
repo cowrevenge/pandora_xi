@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void TargetMenu_compute_indirect_i(uint32_t *param_1, uint32_t *out_eax);
+void TargetMenu_compute_indirect_i(uint32_t param_1, uint32_t *out_eax);

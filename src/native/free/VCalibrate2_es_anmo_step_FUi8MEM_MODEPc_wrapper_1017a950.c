@@ -200,7 +200,7 @@ E_1017a9fb:
         *out_eax = esi * 0x6cu - esi;
         *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x24u);
-        t7 = (YmGetMem_FUi8MEM_MODEPc_wrapper(t6, eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t7 = (YmGetMem_FUi8MEM_MODEPc_wrapper(t6, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t8 = (*out_edx);
         if (t7 == 0u)
         {
@@ -229,7 +229,7 @@ E_1017aa2b:
                 *out_eax = eax;
                 *out_edx = edx;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x24u);
-                t9 = (VCalibrate2_es_anmo_step_FUi8MEM_MODEPc_wrapper_inner_step(XI_CAST(uint32_t *, ebx)), 0u);
+                t9 = (VCalibrate2_es_anmo_step_FUi8MEM_MODEPc_wrapper_inner_step(XI_CAST(uint32_t *, ebx), ebx, (uint32_t *)(uintptr_t)(out_eax)), 0u);
                 t10 = (*out_edx);
                 if (esi != 1u)
                 {

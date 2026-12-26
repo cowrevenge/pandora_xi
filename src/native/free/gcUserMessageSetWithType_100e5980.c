@@ -12,7 +12,6 @@
 
 uint32_t gcUserMessageSetWithType(uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -53,7 +52,7 @@ uint32_t eax;
         goto L_100e5a77;
     }
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = gcUserMessageReady(in_df, (*out_edx), (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t1 = gcUserMessageReady(in_df, (*out_edx), (pnx_esp - 0x4u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     if ((uint8_t)t1 == 0u)
     {
         eax = t1;
@@ -76,7 +75,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t7 = (*out_ecx);
     t8 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0x14u;
-    t9 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 0xe0u, 0u, 0u, (*out_ecx), edi, (*out_edx), (*out_edx), 0xe0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t9 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 0xe0u, 0u, 0u, (*out_ecx), edi, (*out_edx), (*out_edx), 0xe0u, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     if (t9 == 0u)
     {
         eax = t9;
@@ -94,7 +93,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_ecx = ecx;
     *out_edx = t10;
     pnx_esp = pnx_sp0_src - 0x1cu;
-    t11 = (gcCacheGetInstallTime(0u, (*out_edx), esi, esi, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t11 = (gcCacheGetInstallTime(0u, (*out_edx), esi, esi, (pnx_esp - 0x4u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t12 = (*out_ecx);
     t13 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, ebx) + (132), (uint32_t)(t11));
@@ -107,19 +106,19 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_ecx = t15;
     *out_edx = t16;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t17 = (gcCacheGetInstallTimeSize(&pnx_callee_eax), 0u);
+    t17 = (gcCacheGetInstallTimeSize(out_eax), (*out_eax));
     t18 = (*out_ecx);
     t19 = (*out_edx);
     xi_st8(XI_PTR(unsigned char *, ebx) + (139), (uint8_t)((uint8_t)t17));
     *out_ecx = t18;
     *out_edx = t19;
-    t20 = (ntSysGetSrvExCode(&pnx_callee_eax), 0u);
+    t20 = (ntSysGetSrvExCode(out_eax), (*out_eax));
     t21 = (*out_ecx);
     t22 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, ebx) + (140), (uint32_t)(t20));
     *out_ecx = t21;
     *out_edx = t22;
-    t23 = (ntSysGetCliExCode(&pnx_callee_eax), 0u);
+    t23 = (ntSysGetCliExCode(out_eax), (*out_eax));
     t24 = (*out_ecx);
     t25 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, ebx) + (144), (uint32_t)(t23));

@@ -15,5 +15,5 @@ void gcPMsgDebug_inner_step_a(unsigned char *self, uint32_t old_esi, uint32_t pn
 
     *out_esi = old_esi;
 
-    (gcPMsgDebug_inner_step_a_shared_step((unsigned char *)(uintptr_t)(uintptr_t)(self + 4u), (*out_edx), (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (gcPMsgDebug_inner_step_a_shared_step((unsigned char *)(uintptr_t)(uintptr_t)(self + 4u), (*out_edx), (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
 }

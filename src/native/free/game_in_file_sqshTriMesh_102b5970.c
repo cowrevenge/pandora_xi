@@ -151,7 +151,7 @@ E_102b5a30:
         edx = t16;
 E_102b5a47:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-        (pnx_gcall(0x102b56d0u, 0x6u, 0u, (uint32_t)(uintptr_t)(XI_CAST(unsigned char *, (*out_ecx))), (uint32_t)(uintptr_t)(edx), 2u, (uint32_t)(uintptr_t)(arg1), 0u), 0u);
+        (sqshTriMeshCalcVertexIndices(0u, XI_CAST(unsigned char *, (*out_ecx)), arg1, 0u, edi, edx, esi, in_ebp, in_ebx, edi, esi, (pnx_esp - 0xcu), arg1, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     }
 E_102b5a52:
     *out_ebx = in_ebx;

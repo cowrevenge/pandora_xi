@@ -547,7 +547,7 @@ E_10219f00:
     *out_edx = t98;
     t99 = (self->field_0x254);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x30u);
-    t100 = (FaqWndMainW_FaqWndMainW_drawFinalPage_shared_step((uint32_t)(uintptr_t)(self), t98), 0u);
+    t100 = (FaqWndMainW_FaqWndMainW_drawFinalPage_shared_step((uint32_t)(uintptr_t)(self), t98, &pnx_callee_esi), 0u);
     t101 = (*out_edx);
     if ((XI_GLOBAL(uint32_t, 0x104e1d4cu)) != 0u)
     {

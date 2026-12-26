@@ -426,7 +426,7 @@ E_102ad6c9:
                     xi_st32(pnx_sp0 + (-108), (uint32_t)(edi));
                     pnx_esp = pnx_sp0_src - 0x68u;
 
-                    (SqshCurves_in_file_sqshCurves_a_inner_step(XI_CAST(uint32_t *, edi)), 0u);
+                    (SqshCurves_in_file_sqshCurves_a_inner_step(edi, (uint32_t *)(uintptr_t)(out_eax)), 0u);
 E_102ad6cf: ;
                 }
 E_102ad6d2:

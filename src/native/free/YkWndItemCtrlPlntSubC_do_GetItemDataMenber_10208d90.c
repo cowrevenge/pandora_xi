@@ -178,7 +178,7 @@ L_10208e8c: ;
                                 xi_st32(pnx_sp0 + (-204), (uint32_t)(esi));
                                 *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-128));
                                 pnx_esp = pnx_sp0_src - 0xa4u;
-                                t16 = (mojishadow(esi, arg3, (uint32_t)(pnx_sp0_src + (uint32_t)(-128)), 0u, 0x80808080u, (pnx_esp - 0x30u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                                t16 = (mojishadow(esi, arg3, (uint32_t)(pnx_sp0_src + (uint32_t)(-128)), 0u, 0x80808080u, (pnx_esp - 0x30u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                                 t17 = (*out_edx);
                                 if (edi != 1u)
                                 {

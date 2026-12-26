@@ -31,7 +31,7 @@ uint32_t eax;
     }
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (menu_abisortw_fn_10221b80(XI_PTRP(uint32_t *, self), &pnx_callee_eax), 0u);
+    t1 = (menu_abisortw_fn_10221b80(XI_PTRP(uint32_t *, self), &pnx_callee_eax), pnx_callee_eax);
     t2 = (*out_edx);
     *out_edx = t2;
     return t1;
@@ -51,7 +51,7 @@ L_1022a5cb: ;
         if (edi == 8u) goto L_1022a600;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x4u;
-        t3 = (OnKeyDown_OnCreate_return_constant_helper(ecx, &pnx_callee_eax), 0u);
+        t3 = (OnKeyDown_OnCreate_return_constant_helper(ecx, &pnx_callee_eax), pnx_callee_eax);
         t4 = (*out_ecx);
         t5 = (*out_edx);
         if ((int32_t)(t5 + (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, t3) + (2))) >= (int16_t)((self->field_0x82) - (self->field_0x7e)))
@@ -77,7 +77,7 @@ L_1022a600: ;
 L_1022a609: ;
     *out_edx = in_edx;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t6 = (menu_abisortw_fn_10221b80(XI_PTRP(uint32_t *, self), &pnx_callee_eax), 0u);
+    t6 = (menu_abisortw_fn_10221b80(XI_PTRP(uint32_t *, self), &pnx_callee_eax), pnx_callee_eax);
     t7 = (*out_edx);
     *out_edx = t7;
     return t6;

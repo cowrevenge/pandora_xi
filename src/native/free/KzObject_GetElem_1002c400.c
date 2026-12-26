@@ -9,7 +9,6 @@
 
 uint32_t KzObject_GetElem(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x3cu;
 double d5;
@@ -34,7 +33,7 @@ double d5;
     if (arg2 != 2u) goto L_1002c4b2;
     *out_edx = 0u;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x40u);
-    t1 = (uint32_t)(uintptr_t)((XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u));
+    t1 = (uint32_t)(uintptr_t)((XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack((uint32_t)(uintptr_t)(self), out_eax), (*out_eax)));
     t2 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, t1) + (0)) == 0u)
     {
@@ -67,7 +66,7 @@ L_1002c43b: ;
     xi_st32(pnx_sp0 + (-52), (uint32_t)(2u));
     t3 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
     pnx_esp = pnx_sp0_src - 0x2cu;
-    (KzModelHd_SendTexture(XI_CAST(unsigned char *, t3), 2u, (uint32_t)(pnx_sp0_src + (uint32_t)(-32)), edx, 0u, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (KzModelHd_SendTexture(XI_CAST(unsigned char *, t3), 2u, (uint32_t)(pnx_sp0_src + (uint32_t)(-32)), edx, 0u, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t4 = (*out_ecx);
     d5 = (double)(float)(double)xi_ldf32(self + (36));
     xi_stf32(pnx_sp0 + (-16), (float)((float)d5));
@@ -96,7 +95,7 @@ L_1002c4b2: ;
     }
     *out_edx = 0u;
     pnx_esp = pnx_sp0_src - 0x34u;
-    t10 = (uint32_t)(uintptr_t)((XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u));
+    t10 = (uint32_t)(uintptr_t)((XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack((uint32_t)(uintptr_t)(self), out_eax), (*out_eax)));
     t11 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, t10) + (0)) != 0u)
     {

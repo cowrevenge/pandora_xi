@@ -8,11 +8,10 @@ void LobbyThread_SendCmd6(uint32_t param_1, uint32_t in_ebx, uint32_t in_edi, ui
     uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
 *out_eax = param_1;
 *out_ecx = (XI_GLOBAL(uint32_t, 0x106690b0u));
-*out_eax = SqsIopCommandEntry(0u, 0u, 6u, (*out_eax), 0u, 0u, 0u, 0u, 0u, 0u, param_1, in_ebx, (*out_ecx), in_edi, in_esi, (pnx_esp - 0x24u), &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+*out_eax = SqsIopCommandEntry(0u, 0u, 6u, (*out_eax), 0u, 0u, 0u, 0u, 0u, 0u, param_1, in_ebx, (*out_ecx), in_edi, in_esi, (pnx_esp - 0x24u), &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
 return;
 /* COW_LIFTED END */
 }

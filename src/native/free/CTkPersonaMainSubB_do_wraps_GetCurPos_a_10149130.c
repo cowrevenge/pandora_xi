@@ -58,7 +58,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     }
     ecx = eax * 0x54u + edx;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t8 = (YkWndItem_get_row_color(ecx, 1u, &pnx_callee_eax), 0u);
+    t8 = (YkWndItem_get_row_color(ecx, 1u, &pnx_callee_eax), pnx_callee_eax);
     if (t8 == 0x80404040u)
     {
         eax = t8;

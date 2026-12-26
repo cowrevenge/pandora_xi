@@ -353,7 +353,7 @@ E_101d04f5:
             *out_eax = arg3;
             *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-1024));
             pnx_esp = pnx_sp0_src - 0x418u;
-            t42 = (YkJpeg_YkJpeg_CopyBlock(arg1, arg2, arg3, loc_424, loc_420, (uint32_t)(pnx_sp0_src + (uint32_t)(-1024))), 0u);
+            t42 = (YkJpeg_YkJpeg_CopyBlock(arg1, arg2, arg3, loc_424, loc_420, (uint32_t)(pnx_sp0_src + (uint32_t)(-1024)), ebx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
             t43 = (*out_edx);
             eax = t42;
             edx = t43;

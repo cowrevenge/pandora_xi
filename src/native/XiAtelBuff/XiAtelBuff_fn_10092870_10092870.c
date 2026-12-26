@@ -32,7 +32,7 @@ uint32_t eax;
 L_1009289a: ;
         *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        (CXiSkeletonActor_ReleaseListEntriesMatching(XI_CAST(unsigned char *, (self->field_0xa0)), loc_8, eax, edx, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (CXiSkeletonActor_ReleaseListEntriesMatching(XI_CAST(unsigned char *, (self->field_0xa0)), loc_8, eax, edx, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
         t1 = (*out_edx);
         edx = t1;
 L_100928a5: ;

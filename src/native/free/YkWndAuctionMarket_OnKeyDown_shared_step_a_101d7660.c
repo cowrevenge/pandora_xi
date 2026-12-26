@@ -5,13 +5,14 @@
 
 void YkWndAuctionMarket_OnKeyDown_shared_step_a(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
+*out_edx = param_2;
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t puVar1;
     char cVar2;
-    cVar2 = YkWndAuctionMain_OnInitialUpdatePrimitive_shared_step_shared_step((*out_edx), (*out_edx), &pnx_callee_edx);
+    cVar2 = YkWndAuctionMain_OnInitialUpdatePrimitive_shared_step_shared_step((*out_edx), (*out_edx), out_edx);
       if (cVar2 != '\0') {
         puVar1 = (uint32_t)((*out_ecx) + 8 + (*out_edx) * 0x14);
         xi_st32(XI_PTR(unsigned char *, puVar1) + (0), (uint32_t)(0));

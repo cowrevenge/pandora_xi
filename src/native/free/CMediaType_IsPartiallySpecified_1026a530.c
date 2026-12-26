@@ -2,8 +2,15 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CMediaType_IsPartiallySpecified_1026a530.h"
 
-void CMediaType_IsPartiallySpecified(uint32_t param_1, uint32_t *out_eax)
+void CMediaType_IsPartiallySpecified(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+*out_eax = (*out_ecx);
+*out_ecx = 4u;
+*out_edi = 0x1034a118u;
+*out_esi = (*out_eax);
+*out_edx = 0u;
+*out_edx = (uint32_t)(0x0u);
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */

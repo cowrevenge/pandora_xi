@@ -85,7 +85,7 @@ E_101f6a83:
     t2 = (uint32_t)(int16_t)(uintptr_t)(self->field_0x2a) + (uint32_t)(int8_t)(uintptr_t)(self->field_0x2d) + (uint32_t)(int8_t)(uintptr_t)(self->field_0x45);
     t3 = (uint32_t)(int16_t)(uintptr_t)(self->field_0x28) + (uint32_t)(int8_t)(uintptr_t)(self->field_0x2c) + (uint32_t)(int8_t)(uintptr_t)(self->field_0x44);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    (mojishadow(t3, t2, eax, 0u, 0x80804040u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (mojishadow(t3, t2, eax, 0u, 0x80804040u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     *out_edi = in_edi;

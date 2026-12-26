@@ -5,9 +5,7 @@
 
 uint32_t DmsgText_CopyWithoutMarker(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -41,7 +39,7 @@ L_1025b66c: ;
 L_1025b62f: ;
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (char_is_double_byte_lead(esi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t1 = (char_is_double_byte_lead(esi, out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
     if (arg2 == 0u)
     {
         eax = t1;

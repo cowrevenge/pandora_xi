@@ -135,7 +135,7 @@ E_101e2d13:
     t15 = (XI_GLOBAL(uint32_t, 0x10578204u));
     t16 = (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t14, 1u, t12, (*out_edx), (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t17 = (*out_edx);
-    (CTkItemInfo_fn_1013bf40(t15), 0u);
+    (CTkItemInfo_fn_1013bf40(t15, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t18 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x106634bcu))) + (8));
     *out_edx = (XI_GLOBAL(uint32_t, 0x106634bcu));
     t19 = (XI_GLOBAL(uint32_t, 0x106634bcu));

@@ -9,6 +9,7 @@
 void KzOSM_fn_1002a0c0(struct KzOSM *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -36,7 +37,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_edx = edx;
     t3 = (self->field_0x1c);
     pnx_esp = pnx_sp0_src - 0x8u;
-    t4 = (KzObject_GetOsmResFile((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u);
+    t4 = (KzObject_GetOsmResFile((uint32_t)(uintptr_t)(self), &pnx_callee_eax), pnx_callee_eax);
     t5 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, t4) + (0)) == 0u)
     {
@@ -93,7 +94,7 @@ L_1002a0f7: ;
     }
     pnx_esp = pnx_sp0_src - 0x10u;
     *out_edx = edx;
-    YmWdRes_Open((uint32_t)(uintptr_t)(self + 8u), eax, pnx_esp, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)); return;
+    YmWdRes_Open((uint32_t)(uintptr_t)(self + 8u), eax, pnx_esp, &pnx_callee_ebx, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)); return;
     return;
 L_1002a124: ;
     return;

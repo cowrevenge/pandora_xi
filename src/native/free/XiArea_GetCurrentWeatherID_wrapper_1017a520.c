@@ -6,7 +6,6 @@
 
 uint32_t XiArea_GetCurrentWeatherID_wrapper(unsigned char *self, uint32_t arg1, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x10u;
 uint32_t t1;
@@ -19,7 +18,7 @@ uint32_t t1;
     xi_st32(XI_PTR(unsigned char *, arg1) + (352), (uint32_t)(0u));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x14u);
-    t1 = (XiArea_GetCurrentWeatherID((XI_GLOBAL(uint32_t, 0x1065cb04u)), &pnx_callee_eax), 0u);
+    t1 = (XiArea_GetCurrentWeatherID((XI_GLOBAL(uint32_t, 0x1065cb04u)), out_eax), (*out_eax));
     t2 = (*out_edx);
     xi_st32(pnx_sp0 + (-12), (uint32_t)(t1));
     xi_st32(pnx_sp0 + (-16), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));

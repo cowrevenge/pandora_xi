@@ -6,7 +6,6 @@
 
 void FsMPaletteOneMenu_fn_101a3d00(struct FsMPaletteOneMenu *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -30,7 +29,7 @@ L_101a3d19: ;
     t1 = ((uint32_t)(uintptr_t)self->field_0x20);
     t2 = xi_ld32(XI_PTR(unsigned char *, ((uint32_t)(uintptr_t)self->field_0x20)) + (7608));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t3 = (TextInputFiles_GetEntryPtr(t1, 0xffffffffu, &pnx_callee_eax), 0u);
+    t3 = (TextInputFiles_GetEntryPtr(t1, 0xffffffffu, out_eax), (*out_eax));
     t4 = (*out_ecx);
     t5 = (uint32_t)((int32_t)(t2 - (uint32_t)((int32_t)t2 >> 0x1fu)) >> 1u);
     *out_eax = t5;

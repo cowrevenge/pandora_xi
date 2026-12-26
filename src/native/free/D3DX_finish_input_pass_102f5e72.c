@@ -2,8 +2,10 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "D3DX_finish_input_pass_102f5e72.h"
 
-void D3DX_finish_input_pass(uint32_t param_1)
+void D3DX_finish_input_pass(uint32_t param_1, uint32_t *out_eax)
 {
+*out_eax = param_1;
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */

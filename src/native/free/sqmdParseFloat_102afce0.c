@@ -6,8 +6,6 @@
 
 uint32_t sqmdParseFloat(uint32_t param, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -17,7 +15,7 @@ const unsigned char *local = pnx_sp0 - (4);
 
     /* lea eax, [esp] ; push eax ; call FUN_102afbc0 */
     *out_eax = (uint32_t)(uintptr_t)(local);
-    uint32_t r1 = sqParserIsDelimiter((uint32_t)(uintptr_t)(local), 0u, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx));
+    uint32_t r1 = sqParserIsDelimiter((uint32_t)(uintptr_t)(local), 0u, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_ecx));
 
     /* test al, al ; je fail */
     if ((uint8_t)r1 == 0u)
@@ -39,7 +37,7 @@ const unsigned char *local = pnx_sp0 - (4);
     *out_ecx = param;
     *out_edx = local_value;
 
-    uint32_t r2 = sqParserReadNumber(XI_CAST(unsigned char *, (*out_ecx)), local_value, param, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx);
+    uint32_t r2 = sqParserReadNumber(XI_CAST(unsigned char *, (*out_ecx)), local_value, param, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), &pnx_callee_st, &pnx_callee_top, 0u, out_eax, (uint32_t *)(uintptr_t)(out_ecx), out_edx);
 
     /* test al, al ; je fail */
     if ((uint8_t)r2 == 0u)

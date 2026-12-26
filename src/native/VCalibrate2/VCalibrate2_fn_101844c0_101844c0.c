@@ -280,7 +280,7 @@ E_101844ef:
             xi_st32(pnx_sp0 + (-256), (uint32_t)(0x31305f6cu));
             *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xfcu);
-            t1 = (KO_ClearFakePointLight(0x31305f6cu, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+            t1 = (KO_ClearFakePointLight(0x31305f6cu, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             eax = t1;
 E_101844f9:
             xi_st32(pnx_sp0 + (-220), (uint32_t)(eax));

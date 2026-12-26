@@ -6,7 +6,6 @@
 
 void YkWndMacroButtonEdit_YkWndMacroButtonEdit_OnDrawPrimitive(struct YkWndMacroButtonEdit *self, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
@@ -33,7 +32,7 @@ uint32_t eax;
         *out_eax = in_eax;
         *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x18u);
-        t1 = (get_font_by_index(2u, &pnx_callee_eax), 0u);
+        t1 = (get_font_by_index(2u, out_eax), (*out_eax));
         t2 = (*out_edx);
         if (t1 == 0u)
         {
@@ -51,7 +50,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x18u);
             xi_st16(pnx_sp0 + (-2), (uint16_t)(0u));
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x10u;
-            t4 = (CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, t3), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), in_esi, (pnx_esp - 0x8u), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t4 = (CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, t3), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), in_esi, (pnx_esp - 0x8u), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), &pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
             t5 = (*out_edx);
             eax = t4;
             edx = t5;

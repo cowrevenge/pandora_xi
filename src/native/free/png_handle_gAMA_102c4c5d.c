@@ -235,7 +235,7 @@ E_102c4ced:
         *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(4));
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x10u;
-        t15 = (png_get_uint_32(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(4))), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t15 = (png_get_uint_32((uint32_t)(pnx_sp0_src + (uint32_t)(4)), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
         t16 = (*out_edx);
         arg_0xc = (uint32_t)(t15);
         if (t15 != 0u)

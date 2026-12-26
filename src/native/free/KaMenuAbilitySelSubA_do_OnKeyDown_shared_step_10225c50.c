@@ -10,15 +10,16 @@ void KaMenuAbilitySelSubA_do_OnKeyDown_shared_step(uint32_t in_cf, uint32_t in_d
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
+*out_ecx = (XI_GLOBAL(uint32_t, 0x10667164u));
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t uVar1;
     if ((XI_GLOBAL(uint32_t, 0x10667164u)) != 0) {
-        uVar1 = (KaMenuAbilitySelSubA_OnKeyDown_shared_step((*out_ecx), &pnx_callee_eax, &pnx_callee_edx), 0u);
-        (KaMenuAbilitySelSubA_do_chat_parse_command_line(0u, 0u, uVar1, in_cf, in_df, in_eax, in_ebp, in_edi, in_esi, in_of, in_pf, in_sf, in_zf, in_edi, (pnx_esp - 0x8u), &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+        uVar1 = (KaMenuAbilitySelSubA_OnKeyDown_shared_step((*out_ecx), &pnx_callee_eax, out_edx), pnx_callee_eax);
+        (KaMenuAbilitySelSubA_do_chat_parse_command_line(0u, 0u, uVar1, in_cf, in_df, in_eax, in_ebp, in_edi, in_esi, in_of, in_pf, in_sf, in_zf, in_edi, (pnx_esp - 0x8u), &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u);
       }
       return;
 /* COW_LIFTED END */

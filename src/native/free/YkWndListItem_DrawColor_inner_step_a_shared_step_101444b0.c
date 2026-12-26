@@ -4,11 +4,12 @@
 #include "YkWndListItem_do_GetItemDataMenber_10141ed0.h"
 #include "menu_mp_fn_10141c20_10141c20.h"
 
-void YkWndListItem_DrawColor_inner_step_a_shared_step(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void YkWndListItem_DrawColor_inner_step_a_shared_step(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
+*out_edi = 0u;
+*out_esi = 0u;
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
@@ -19,12 +20,12 @@ void YkWndListItem_DrawColor_inner_step_a_shared_step(uint32_t pnx_sp0_src, uint
     iVar4 = 0;
       iVar3 = 0;
       do {
-        uVar1 = menu_mp_fn_10141c20(iVar3, (*out_eax), &pnx_callee_eax);
+        uVar1 = menu_mp_fn_10141c20(iVar3, (*out_eax), out_eax);
         if ((uVar1 == 0) || (uVar1 == 0xffff)) {
           iVar2 = 0;
         }
         else {
-          iVar2 = YkWndListItem_do_GetItemDataMenber(uVar1 + 0x7400, (*out_eax), 0u, 0u, 0u, (*out_edx), (pnx_esp - 0x8u), &pnx_callee_edx);
+          iVar2 = YkWndListItem_do_GetItemDataMenber(uVar1 + 0x7400, (*out_eax), 0u, 0u, 0u, (*out_edx), (pnx_esp - 0x8u), out_edx);
         }
         iVar4 = iVar4 + iVar2;
         iVar3 = iVar3 + 1;

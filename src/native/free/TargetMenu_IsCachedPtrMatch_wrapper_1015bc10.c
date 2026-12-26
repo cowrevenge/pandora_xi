@@ -6,7 +6,6 @@
 
 uint32_t TargetMenu_IsCachedPtrMatch_wrapper(unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -23,7 +22,7 @@ uint32_t eax;
     uint32_t t7;
     *out_eax = arg1;
     *out_edx = in_edx;
-    t1 = (uint32_t)(uintptr_t)(CTkItemData_CTkItemData_do_BitFilterCalc(0u, (struct CTkItemData *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, eax, in_ebp, in_ebx, in_edi, edx, in_esi, in_edi, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    t1 = (uint32_t)(uintptr_t)(CTkItemData_CTkItemData_do_BitFilterCalc(0u, (struct CTkItemData *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, eax, in_ebp, in_ebx, in_edi, edx, in_esi, in_edi, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
     t2 = (*out_edx);
     if (t1 == 0u)
     {

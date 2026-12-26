@@ -20,7 +20,7 @@ uint32_t eax;
     uint32_t t7;
     uint32_t t8;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (TexObj_wraps_GetField8((XI_GLOBAL(uint32_t, 0x1047b970u)), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = (TexObj_wraps_GetField8((XI_GLOBAL(uint32_t, 0x1047b970u)), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
     if (t1 != 0u)
     {
         eax = t1;

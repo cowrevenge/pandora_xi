@@ -25,7 +25,7 @@ uint32_t eax;
     eax = t1;
     edx = t2;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t3 = (TextInputFiles_ReturnThis(eax, &pnx_callee_eax), 0u);
+    t3 = (TextInputFiles_ReturnThis(eax, &pnx_callee_eax), pnx_callee_eax);
     XI_GLOBAL(uint32_t, 0x106627ecu) = (uint32_t)(t3);
 ;
     return;

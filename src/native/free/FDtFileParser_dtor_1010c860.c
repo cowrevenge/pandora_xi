@@ -6,9 +6,7 @@
 void FDtFileParser_dtor(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
 *out_esi = (*out_ecx);
 
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -17,12 +15,12 @@ void FDtFileParser_dtor(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_ea
     uint32_t this_00;
     int iVar1;
     xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x10332e6cu));
-      *out_eax = (NetCellFont_Release(XI_CAST(unsigned char *, (uint32_t)((int)param_1 + 0x8e0)), (*out_edx), (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+      *out_eax = (NetCellFont_Release(XI_CAST(unsigned char *, (uint32_t)((int)param_1 + 0x8e0)), (*out_edx), (pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
       this_00 = (uint32_t)((int)param_1 + 0x8dc);
       iVar1 = 0x10;
       do {
         this_00 = (uint32_t)((int)this_00 + -8);
-        *out_eax = (NetCellFont_Release(XI_CAST(unsigned char *, this_00), (*out_edx), (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        *out_eax = (NetCellFont_Release(XI_CAST(unsigned char *, this_00), (*out_edx), (pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
         iVar1 = iVar1 + -1;
       } while (iVar1 != 0);
       return;

@@ -5,7 +5,6 @@
 
 uint32_t KO_MapLocation_fn_1000bf30(struct KO_MapLocation *self, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x7cu;
@@ -69,7 +68,7 @@ L_1000bfc9: ;
     while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
     xi_st32(pnx_sp0 + (-124), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-104))));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x80u);
-    t6 = Light_ApplyTimeOfDayTint(0u, XI_PTRP(unsigned char *, self), (uint32_t)(pnx_sp0_src + (uint32_t)(-104)), (pnx_esp - 0x8u), (uint32_t)(pnx_sp0_src + (uint32_t)(-104)), pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ecx);
+    t6 = Light_ApplyTimeOfDayTint(0u, XI_PTRP(unsigned char *, self), (uint32_t)(pnx_sp0_src + (uint32_t)(-104)), (pnx_esp - 0x8u), (uint32_t)(pnx_sp0_src + (uint32_t)(-104)), pnx_st, pnx_top, 0u, out_eax, &pnx_callee_ecx);
     if ((uint8_t)t6 != 1u) goto L_1000c009;
     xi_st32(pnx_sp0 + (-116), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-104))));
     xi_st32(pnx_sp0 + (-120), (uint32_t)(arg1));

@@ -7,7 +7,6 @@
 
 void CIwHnCancelSubA_OnDrawPrimitive(unsigned char *self, uint32_t in_cf, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -44,7 +43,7 @@ uint32_t eax;
         *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-44));
         t1 = xi_ld16(self + (20));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x4cu);
-        t2 = POL_ActiveHandleNameStrGet(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-44)), in_edi, edx, esi, in_edi, esi, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t2 = POL_ActiveHandleNameStrGet(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-44)), in_edi, edx, esi, in_edi, esi, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t3 = (*out_ecx);
         if ((int32_t)t2 < 0)
         {
@@ -72,7 +71,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x4cu);
         *out_ecx = ecx;
         *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-28));
         pnx_esp = pnx_sp0_src - 0x34u;
-        t7 = POL_ActiveHandleNameIdStrGet(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-28)), in_cf, edx, esi, in_of, in_pf, in_sf, in_zf, esi, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t7 = POL_ActiveHandleNameIdStrGet(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-28)), in_cf, edx, esi, in_of, in_pf, in_sf, in_zf, esi, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t8 = (*out_ecx);
         t9 = (*out_edx);
         if ((int32_t)t7 < 0)

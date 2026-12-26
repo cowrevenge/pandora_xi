@@ -85,7 +85,7 @@ L_1007984b: ;
     }
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x3ecu;
-    t6 = (CTkInputCtrl_fn_101598b0(XI_CAST(uint32_t *, ecx), &pnx_callee_eax), 0u);
+    t6 = (CTkInputCtrl_fn_101598b0(XI_CAST(uint32_t *, ecx), &pnx_callee_eax), pnx_callee_eax);
     t7 = (*out_ecx);
     t8 = (*out_edx);
     if (t6 == 0u)

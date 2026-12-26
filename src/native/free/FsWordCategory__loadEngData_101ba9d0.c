@@ -6,7 +6,6 @@
 
 uint32_t FsWordCategory__loadEngData(unsigned char *self, uint32_t arg1, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -85,7 +84,7 @@ L_101baa44: ;
     *out_ebx = (uint32_t)(uintptr_t)(self);
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(8));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x28u);
-    t7 = FsWordCategory_FsWordCategory_parse_eng_entries(0u, edi + edx, (uint32_t)(pnx_sp0_src + (uint32_t)(8)), in_af, in_cf, in_df, in_ebx, edi, esi, in_of, in_pf, in_sf, in_zf, in_ebx, edi, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t7 = FsWordCategory_FsWordCategory_parse_eng_entries(0u, edi + edx, (uint32_t)(pnx_sp0_src + (uint32_t)(8)), in_af, in_cf, in_df, in_ebx, edi, esi, in_of, in_pf, in_sf, in_zf, in_ebx, edi, (pnx_esp - 0xcu), out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t8 = xi_ld32(pnx_sp0 + (-8));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(t8));
     t9 = (uint8_t)arg_0x8 - 1u;

@@ -115,7 +115,7 @@ E_102047e1:
         *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
 
-        t8 = (YkWindows_do_GetButtonStatus_a(esi, eax, 0u, (pnx_esp - 0x8u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t8 = (YkWindows_do_GetButtonStatus_a(esi, eax, 0u, (pnx_esp - 0x8u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         t9 = (*out_edx);
         eax = t8;
         edx = t9;

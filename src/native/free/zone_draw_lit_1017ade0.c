@@ -113,7 +113,7 @@ L_1017ae9c: ;
 E_1017ae9c:
             t17 = xi_ld32(XI_PTR(unsigned char *, ebp) + (100));
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-            (ZoneMap_DrawMeshById(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), t17, xi_ld32(XI_PTR(unsigned char *, edi) + (0)), ebx, edi, esi, in_fswx, ebp, ebx, edi, esi, (pnx_esp - 0xcu), t17, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            (ZoneMap_DrawMeshById(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), t17, xi_ld32(XI_PTR(unsigned char *, edi) + (0)), ebx, edi, esi, in_fswx, ebp, ebx, edi, esi, (pnx_esp - 0xcu), t17, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
             if ((int32_t)(esi + 1u) < (int32_t)xi_ld8(XI_PTR(unsigned char *, ebx) + (0)))
             {
                 esi = esi + 1u;

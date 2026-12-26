@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void checkPostBoxCli_dirty_outgo(uint32_t *param_1, uint32_t *out_eax);
+void checkPostBoxCli_dirty_outgo(uint32_t *param_1, uint32_t in_edi, uint32_t *out_eax, uint32_t *out_esi);

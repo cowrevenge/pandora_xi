@@ -59,7 +59,7 @@ L_1010f4aa: ;
 L_1010f4b2: ;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t3 = (uint32_t)(uintptr_t)((FDtNodeSlotIter_Slot((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u), &pnx_callee_eax), 0u));
+    t3 = (uint32_t)(uintptr_t)((FDtNodeSlotIter_Slot((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u), &pnx_callee_eax), pnx_callee_eax));
     t4 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, t3) + (36)) == 0u)
     {
@@ -71,7 +71,7 @@ L_1010f4b2: ;
     esi = xi_ld32(XI_PTR(unsigned char *, t3) + (36));
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t5 = (FDtCondition_IsEmpty(XI_CAST(uint32_t *, esi), &pnx_callee_eax), 0u);
+    t5 = (FDtCondition_IsEmpty(XI_CAST(uint32_t *, esi), &pnx_callee_eax), pnx_callee_eax);
     t6 = (*out_edx);
     if ((uint8_t)t5 != 0u)
     {

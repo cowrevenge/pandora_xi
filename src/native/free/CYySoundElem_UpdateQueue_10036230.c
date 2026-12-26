@@ -117,7 +117,7 @@ L_10036302: ;
 L_10036308: ;
     t6 = xi_ld32(XI_PTR(unsigned char *, ecx) + (404));
     pnx_esp = pnx_sp0_src - 0x4u;
-    t7 = (CYySoundElem_UpdateOne(XI_CAST(unsigned char *, ecx), eax, 0u, 0u, edi, edx, esi, 0u, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t7 = (CYySoundElem_UpdateOne(XI_CAST(unsigned char *, ecx), eax, 0u, 0u, edi, edx, esi, 0u, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
     t8 = (*out_edx);
     if (t6 != 0u)
     {

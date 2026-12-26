@@ -169,7 +169,7 @@ E_1014921b:
         *out_ecx = ecx;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x38u);
-        t9 = (Acter_TestFlagBit(0xc98u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t9 = (Acter_TestFlagBit(0xc98u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t10 = (*out_ecx);
         t11 = (*out_edx);
         if ((uint8_t)t9 == 0u)
@@ -191,7 +191,7 @@ E_10149231:
         *out_ecx = ecx;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x38u);
-        t12 = (Acter_TestFlagBit(0xc99u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t12 = (Acter_TestFlagBit(0xc99u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t13 = (*out_ecx);
         t14 = (*out_edx);
         if ((uint8_t)t12 == 0u)
@@ -336,7 +336,7 @@ E_10149375:
 E_1014937e:
                 *out_eax = eax;
                 pnx_esp = pnx_sp0_src - 0x3cu;
-                t30 = (Acter_TestFlagBit(0x80bu, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t30 = (Acter_TestFlagBit(0x80bu, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                 if ((uint8_t)t30 == 0u)
                 {
                     eax = loc_1c;

@@ -38,7 +38,7 @@ uint32_t eax;
     xi_st32(pnx_sp0 + (-268), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-264), (uint32_t)(0u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x240u);
-    t1 = (uint32_t)(uintptr_t)((XiFileImpl__getSysFileName((uint32_t)(uintptr_t)(self), arg1, (uint32_t)(pnx_sp0_src + (uint32_t)(-260)), in_ebp, in_esi, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t1 = (uint32_t)(uintptr_t)((XiFileImpl__getSysFileName((uint32_t)(uintptr_t)(self), arg1, (uint32_t)(pnx_sp0_src + (uint32_t)(-260)), in_ebp, in_esi, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax));
     if ((int32_t)t1 >= 0) goto L_101c110f;
     eax = t1;
     return 0xffffffffu;

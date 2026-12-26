@@ -8,7 +8,6 @@ uint32_t YNCallBack_do_ctor_a_wrapper(uint32_t arg0, uint32_t arg1, uint32_t arg
     uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
 /* Original sets these before the call; the callee may observe them. */
     *out_eax = arg3;
@@ -23,7 +22,7 @@ uint32_t YNCallBack_do_ctor_a_wrapper(uint32_t arg0, uint32_t arg1, uint32_t arg
      *
      * The callee ends in `ret 12`, so it pops the three stack arguments.
      */
-    *out_eax = (YNCallBack_do_ctor_a(0u, XI_CAST(unsigned char *, arg0), arg1, arg2, arg3, in_edi, in_esi, in_edi, in_esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    *out_eax = (YNCallBack_do_ctor_a(0u, XI_CAST(unsigned char *, arg0), arg1, arg2, arg3, in_edi, in_esi, in_edi, in_esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u);
 
     /* eax and edx are whatever the callee left there. */
     return (*out_eax);

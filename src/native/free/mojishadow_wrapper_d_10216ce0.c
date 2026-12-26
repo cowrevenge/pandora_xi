@@ -24,7 +24,7 @@ uint32_t eax;
     }
     *out_eax = arg3;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (mojishadow(arg1, arg2, arg3, 0u, arg5, (pnx_esp - 0x18u), &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t1 = (mojishadow(arg1, arg2, arg3, 0u, arg5, (pnx_esp - 0x18u), out_eax, &pnx_callee_ecx, &pnx_callee_edx), (*out_eax));
     return (t1 & 0xffffff00u) | 1u;
 L_10216d20: ;
     return eax & 0xffffff00u;

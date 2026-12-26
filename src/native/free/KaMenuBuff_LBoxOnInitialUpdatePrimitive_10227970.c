@@ -9,7 +9,6 @@
 
 void KaMenuBuff_LBoxOnInitialUpdatePrimitive(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -37,7 +36,7 @@ uint32_t eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t2 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (0))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x106671bcu))));
     t3 = (*out_edx);
-    t4 = (uint32_t)(uintptr_t)((KaMenuBuff_fn_10221920(0u, (struct KaMenuBuff *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0x10227f70u, 0x10228080u, 0u, 0u, 0x24u, in_ebp, in_ebx, in_edi, t3, in_esi, in_esi, (pnx_esp - 0x18u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
+    t4 = (uint32_t)(uintptr_t)((KaMenuBuff_fn_10221920(0u, (struct KaMenuBuff *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0x10227f70u, 0x10228080u, 0u, 0u, 0x24u, in_ebp, in_ebx, in_edi, t3, in_esi, in_esi, (pnx_esp - 0x18u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
     t5 = (*out_edx);
     xi_st32(self + (88), (uint32_t)(9u));
     *out_edx = t5;

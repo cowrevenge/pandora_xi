@@ -9,7 +9,6 @@
 
 void EquipSetMenu_OnDrawPrimitive(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x30u;
@@ -76,12 +75,12 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x34u);
     xi_st32(pnx_sp0 + (-40), (uint32_t)(t4));
     *out_edx = t3;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t5 = XiTextInputContext_getDisplayStringLen(0u, XI_CAST(unsigned char *, ecx), in_esi, in_esi, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_esi);
+    t5 = XiTextInputContext_getDisplayStringLen(0u, XI_CAST(unsigned char *, ecx), in_esi, in_esi, (pnx_esp - 0x14u), out_eax, &pnx_callee_esi);
     t6 = (*out_edx);
     xi_st32(pnx_sp0 + (-44), (uint32_t)(t5));
     *out_edx = t6;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t7 = XiTextInputContext_getDisplayString((uint32_t)(uintptr_t)(xi_ld32(self + (28))), XI_CAST(unsigned char *, t5), 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_esi);
+    t7 = XiTextInputContext_getDisplayString((uint32_t)(uintptr_t)(xi_ld32(self + (28))), XI_CAST(unsigned char *, t5), 0u, 0u, (pnx_esp - 0x8u), out_eax, &pnx_callee_esi);
     t8 = (*out_edx);
     xi_st32(pnx_sp0 + (-48), (uint32_t)(t7));
     *out_edx = t8;

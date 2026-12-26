@@ -120,7 +120,7 @@ E_1019efa9:
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x5cu);
-    t1 = (isShortcutAssined(eax, &pnx_callee_eax), 0u);
+    t1 = (isShortcutAssined(eax, &pnx_callee_eax), pnx_callee_eax);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     eax = t1;
@@ -375,7 +375,7 @@ L_1019f12f: ;
 E_1019f12f:
     xi_st32(pnx_sp0 + (-96), (uint32_t)(eax));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x5cu);
-    t14 = (isShortcutAssined(eax, &pnx_callee_eax), 0u);
+    t14 = (isShortcutAssined(eax, &pnx_callee_eax), pnx_callee_eax);
     eax = t14;
 E_1019f137:
     t15 = xi_ld32(XI_PTR(unsigned char *, esi) + (52)) + 1u;

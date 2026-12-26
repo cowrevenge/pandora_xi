@@ -21,7 +21,7 @@ uint32_t eax;
     uint32_t t7;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (CTkEventMsg_OnInitialUpdatePrimitive(XI_PTRP(unsigned char *, self), 0u, 0u, 0u, 0u, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = (CTkEventMsg_OnInitialUpdatePrimitive(XI_PTRP(unsigned char *, self), 0u, 0u, 0u, 0u, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if ((XI_GLOBAL(uint8_t, 0x10485a70u)) == 1u)
@@ -41,7 +41,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_edx = t4;
     t5 = (XI_GLOBAL(uint32_t, 0x104e1d4cu));
     pnx_esp = pnx_sp0_src - 0x4u;
-    t6 = (CTkObList_GetHeadPosition(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)(self) + 0x14u), &pnx_callee_eax), 0u);
+    t6 = (CTkObList_GetHeadPosition(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)(self) + 0x14u), &pnx_callee_eax), pnx_callee_eax);
     t7 = (*out_edx);
     self->field_0x58 = (uint32_t)(t6);
 ;

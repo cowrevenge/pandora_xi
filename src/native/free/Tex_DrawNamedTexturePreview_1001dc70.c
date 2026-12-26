@@ -8,7 +8,6 @@
 
 void Tex_DrawNamedTexturePreview(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x30u;
 double d12;
@@ -42,7 +41,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x34u);
     xi_st32(pnx_sp0 + (-40), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-20))));
     *out_edx = t1;
     t2 = (XI_GLOBAL(uint32_t, 0x1047b970u));
-    t3 = (uint32_t)(uintptr_t)((TexMgr_FindByName(t2, (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), (uint32_t)(uintptr_t)(self), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t3 = (uint32_t)(uintptr_t)((TexMgr_FindByName(t2, (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), (uint32_t)(uintptr_t)(self), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
     t4 = (*out_ecx);
     t5 = (*out_edx);
     if (t3 == 0u)
@@ -89,7 +88,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x34u);
         xi_st32(pnx_sp0 + (-40), (uint32_t)(arg1));
         *out_ebx = arg1;
         *out_edx = t11;
-        t13 = (Tex_DrawNamedTexturePreview_step_DrawPrimitiveUP(0u, arg1, cow_f2bits(d12), (pnx_esp - 0xcu), arg1, cow_f2bits(d12), pnx_st, pnx_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t13 = (Tex_DrawNamedTexturePreview_step_DrawPrimitiveUP(0u, arg1, cow_f2bits(d12), (pnx_esp - 0xcu), arg1, cow_f2bits(d12), pnx_st, pnx_top, 0u, out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t14 = (*out_edx);
         eax = t13;
         edx = t14;

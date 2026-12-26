@@ -66,7 +66,7 @@ L_101cef12: ;
 L_101cef3c: ;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t4 = (YkFurniture_GetY(XI_CAST(uint32_t *, arg1), &pnx_callee_eax), 0u);
+    t4 = (YkFurniture_GetY(XI_CAST(uint32_t *, arg1), &pnx_callee_eax), pnx_callee_eax);
     t5 = (*out_ecx);
     t6 = (*out_edx);
     if (t4 != 0u)

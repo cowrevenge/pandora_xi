@@ -26,7 +26,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     /* Original: mov dword ptr [esp + 8], eax; jmp 0x10087d10.
        Reproduce the stack write, then tail-call with the updated second
        argument. */
-    arg_0x8 = (uint32_t)(eax);
+    xi_st32(pnx_sp0 + 8u, eax);
 
     eax = XiEvent_read_password_digits_shared_step(param1, eax, 0u, eax);
 

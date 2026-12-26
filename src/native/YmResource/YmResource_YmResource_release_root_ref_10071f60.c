@@ -10,7 +10,7 @@ void YmResource_YmResource_release_root_ref(uint32_t in_eax, uint32_t *out_ecx, 
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    iVar1 = (YmResource_YmResource_GetRootParent((*out_ecx), &pnx_callee_eax), 0u);
+    iVar1 = (YmResource_YmResource_GetRootParent((*out_ecx), &pnx_callee_eax), pnx_callee_eax);
       xi_st32(XI_PTR(unsigned char *, iVar1) + (28), (uint32_t)((int32_t)xi_ld32(XI_PTR(unsigned char *, iVar1) + (28)) + -1));
       return;
 /* COW_LIFTED END */

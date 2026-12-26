@@ -10,9 +10,7 @@
 void XiDoorActor_ctor(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
 *out_esi = (*out_ecx);
 
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -21,7 +19,7 @@ void XiDoorActor_ctor(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax,
     uint32_t puVar1;
     uint32_t pvVar2;
     int iVar3;
-    *out_eax = CXiControlActor_Constructor(XI_CAST(unsigned char *, param_1), 0u, (*out_eax), (*out_edx), 0u, (pnx_esp - 0x4u), &pnx_callee_ecx, &pnx_callee_edx);
+    *out_eax = CXiControlActor_Constructor(XI_CAST(unsigned char *, param_1), 0u, (*out_eax), (*out_edx), 0u, (pnx_esp - 0x4u), &pnx_callee_ecx, out_edx);
       *out_eax = (OcclusionQuery_Init(XI_CAST(uint32_t *, (uint32_t)((int)param_1 + 0x88c))), 0u);
       xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x1032fd58u));
       xi_st32(XI_PTR(unsigned char *, param_1) + (1636), (uint32_t)(0));
@@ -57,7 +55,7 @@ void XiDoorActor_ctor(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax,
       *out_eax = (XiActor_SetModel(XI_CAST(uint32_t *, param_1), pvVar2), 0u);
       xi_st8(XI_PTR(unsigned char *, param_1) + (178), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, param_1) + (178)) | 1));
       xi_st8(XI_PTR(unsigned char *, param_1) + (176), (uint8_t)(1));
-      *out_eax = (glow_tasks_walk(param_1, 4u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+      *out_eax = (glow_tasks_walk(param_1, 4u, 0u, 0u, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
       *out_eax = (uint32_t)(param_1); return;
 /* COW_LIFTED END */
 }

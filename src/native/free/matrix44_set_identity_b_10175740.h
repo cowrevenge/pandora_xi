@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void matrix44_set_identity_b(uint32_t *param_1);
+void matrix44_set_identity_b(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx);

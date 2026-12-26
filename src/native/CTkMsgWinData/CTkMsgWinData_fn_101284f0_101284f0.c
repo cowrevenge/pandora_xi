@@ -97,7 +97,7 @@ uint32_t eax;
                     uint32_t len;
                     uint32_t val;
 
-                    len = (char_is_double_byte_lead(in, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx), 0u);
+                    len = (char_is_double_byte_lead(in, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx), pnx_callee_eax);
                     val = font_decode_char(XI_CAST(unsigned char *, (*out_ecx)), in, eax, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx);
 
                     xi_st16(XI_PTR(unsigned char *, out) + (0), (uint16_t)((uint16_t)val));

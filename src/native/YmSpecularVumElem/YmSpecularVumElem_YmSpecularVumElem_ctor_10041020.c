@@ -31,7 +31,7 @@ uint32_t eax;
     }
 E_10041020:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    (CMoElem_Constructor((uint32_t)(uintptr_t)(self), 0u, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    (CMoElem_Constructor((uint32_t)(uintptr_t)(self), 0u, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
     t1 = (self->field_0x198);
     self->field_0x0 = (void *)(uintptr_t)(0x1032ad20u);
 ;

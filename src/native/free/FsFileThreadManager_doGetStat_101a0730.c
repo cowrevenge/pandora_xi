@@ -12,7 +12,7 @@ uint32_t FsFileThreadManager_doGetStat(uint32_t a0, uint32_t a1, uint32_t a2, ui
     (void)a1;
     (void)a2;
     const unsigned char *ecx = pnx_sp0 + (12);
-    *out_eax = pnx_gcall(0x101be6c0u, 0x4u, 0u, 0u, (uint32_t)(uintptr_t)((*out_edx)), 2u, 0x1066278cu, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(ecx)));
+    *out_eax = TextInputFiles_FillSizeAndThreeDates(0x1066278cu, (uint32_t)(uintptr_t)(ecx), 0u, 0u, (*out_edx), 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
 
     *out_edx = (*out_edx);
     return (*out_eax);

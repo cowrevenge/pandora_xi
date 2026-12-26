@@ -25,14 +25,14 @@ uint32_t eax;
         {
             eax = (XI_GLOBAL(uint32_t, 0x105781f8u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-            (KaHelpMes_SetLoadMes(XI_CAST(unsigned char *, eax + 0x20u), 4u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_edx), 0u);
+            (KaHelpMes_SetLoadMes(XI_CAST(unsigned char *, eax + 0x20u), 4u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_edx), pnx_callee_eax);
             t1 = (*out_ecx);
             ecx = t1;
         }
         t2 = (ecx & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663888u))) + (258));
         t3 = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10663888u))) + (256));
         pnx_esp = pnx_sp0_src - 0x4u;
-        (gcMapGroup(t3, t2, 0x101f7ec0u, eax, (pnx_esp - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx), 0u);
+        (gcMapGroup(t3, t2, 0x101f7ec0u, eax, (pnx_esp - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx), pnx_callee_eax);
         xi_st8(self + (2629), (uint8_t)(1u));
     }
     return;

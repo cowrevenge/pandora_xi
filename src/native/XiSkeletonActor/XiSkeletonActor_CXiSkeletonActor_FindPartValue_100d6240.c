@@ -41,7 +41,7 @@ L_100d6251: ;
     arg_0x4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x674u);
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x674u), &pnx_callee_eax), 0u);
+    t1 = (XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x674u), &pnx_callee_eax), pnx_callee_eax);
     t2 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, t1) + (0)) == 0u)
     {
@@ -55,7 +55,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
 L_100d6272: ;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t3 = (KzObject_GetOsmResFile(ebx, &pnx_callee_eax), 0u);
+    t3 = (KzObject_GetOsmResFile(ebx, &pnx_callee_eax), pnx_callee_eax);
     t4 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, t3) + (0)) == 0u)
     {

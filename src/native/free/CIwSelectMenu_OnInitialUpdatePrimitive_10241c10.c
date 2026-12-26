@@ -7,7 +7,8 @@ void CIwSelectMenu_OnInitialUpdatePrimitive(uint32_t param_1, uint32_t param_2, 
 {
     uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
+*out_ecx = param_4;
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
@@ -18,7 +19,7 @@ void CIwSelectMenu_OnInitialUpdatePrimitive(uint32_t param_1, uint32_t param_2, 
       else {
         iVar1 = -0x7fafafb0;
       }
-      YkWndFriendMenuMess_fn_101c9d50(0u, XI_CAST(struct YkWndFriendMenuMess *, 0u), (*out_ecx), (*out_edx), in_eax, param_1, param_2, param_3, param_4 + 0x10, iVar1, in_edi, in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_eax, (pnx_esp - 0x18u), param_1, param_2, param_3, param_4 + 0x10, iVar1, &pnx_callee_ecx, &pnx_callee_edx);
+      YkWndFriendMenuMess_fn_101c9d50(0u, XI_CAST(struct YkWndFriendMenuMess *, 0u), (*out_ecx), (*out_edx), in_eax, param_1, param_2, param_3, param_4 + 0x10, iVar1, in_edi, in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_eax, (pnx_esp - 0x18u), param_1, param_2, param_3, param_4 + 0x10, iVar1, &pnx_callee_ecx, out_edx);
       return;
 /* COW_LIFTED END */
 }

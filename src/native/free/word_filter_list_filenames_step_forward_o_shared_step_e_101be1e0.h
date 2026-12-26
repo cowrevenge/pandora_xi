@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-uint32_t word_filter_list_filenames_step_forward_o_shared_step_e(uint32_t byteArg, uint32_t wordArg, uint32_t eaxIn);
+uint32_t word_filter_list_filenames_step_forward_o_shared_step_e(uint32_t byteArg, uint32_t wordArg, uint32_t eaxIn, uint32_t *out_eax);

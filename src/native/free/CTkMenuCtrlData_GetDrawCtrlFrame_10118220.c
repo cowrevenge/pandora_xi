@@ -25,7 +25,7 @@ esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 
        No stack arguments; callee returns with bare ret.
     */
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    result = (CTkObList_GetHeadPosition(XI_CAST(uint32_t *, esi), &pnx_callee_eax), 0u);
+    result = (CTkObList_GetHeadPosition(XI_CAST(uint32_t *, esi), &pnx_callee_eax), pnx_callee_eax);
 
     /* 1011822c: mov dword ptr [esp + 4], eax */
     xi_st32(XI_PTR(unsigned char *, local) + (0), (uint32_t)(result));

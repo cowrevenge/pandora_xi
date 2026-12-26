@@ -281,6 +281,6 @@ E_101151c9:
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = edx;
-    FDtXi_clear_work_area(); return;
+    FDtXi_clear_work_area((uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edi)); return;
     return;
 }

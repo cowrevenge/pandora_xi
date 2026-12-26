@@ -51,7 +51,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
                     eax = t7;
                     edx = t8;
                     pnx_esp = pnx_sp0_src - 0x4u;
-                    (XiSkeletonActor_fn_100ce0e0(XI_CAST(struct XiSkeletonActor *, xi_ld32(self + (160))), 0u, 0u, 0u, edx, 0u, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+                    (XiSkeletonActor_fn_100ce0e0(XI_CAST(struct XiSkeletonActor *, xi_ld32(self + (160))), 0u, 0u, 0u, edx, 0u, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
                     xi_st16(self + (334), (uint16_t)((uint16_t)(xi_ld16(self + (334)) - 1u)));
                     xi_st16(self + (336), (uint16_t)(0x8eu));
                 }
@@ -61,6 +61,6 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     return;
 L_10087ef0: ;
     pnx_esp = pnx_sp0_src - 0x4u;
-    XiAtelBuff_StopMouth((uint32_t *)(uintptr_t)(uintptr_t)(self), in_eax, pnx_esp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)); return;
+    XiAtelBuff_StopMouth((uint32_t *)(uintptr_t)(uintptr_t)(self), pnx_esp, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi); return;
     return;
 }

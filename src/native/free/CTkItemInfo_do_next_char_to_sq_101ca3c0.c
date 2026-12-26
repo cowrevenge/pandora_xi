@@ -66,7 +66,7 @@ L_101ca3f1: ;
     t7 = (uint32_t)(int16_t)arg1 - esi;
     xi_st32(pnx_sp0 + (-32), (uint32_t)(t7));
     pnx_esp = pnx_sp0_src - 0x10u;
-    (mojishadow(t7, (uint32_t)(int16_t)arg2, ebx, 0u, arg4, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (mojishadow(t7, (uint32_t)(int16_t)arg2, ebx, 0u, arg4, (pnx_esp - 0x18u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     return esi + (uint32_t)(int16_t)arg1;
     return 0u;
 }

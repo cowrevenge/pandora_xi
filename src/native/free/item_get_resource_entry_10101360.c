@@ -6,7 +6,6 @@
 
 uint32_t item_get_resource_entry(uint32_t arg1, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -30,7 +29,7 @@ uint32_t eax;
     uint32_t t9;
     *out_ecx = 0u;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (item_get_resource_entry_get_global_helper(&pnx_callee_eax), 0u);
+    t1 = (item_get_resource_entry_get_global_helper(out_eax), (*out_eax));
     t2 = (*out_ecx);
     t3 = xi_ld32(XI_PTR(unsigned char *, arg_0x8) + (4)) & 3u;
     t4 = arg_0x8;
@@ -78,7 +77,7 @@ L_10101417: ;
         *out_esi = esi;
         *out_eax = t9;
         pnx_esp = pnx_sp0_src - 0x10u;
-        t10 = item_get_resource_entry_shared_step(arg1, esi, t9, ecx, 0u, ebp, 0u, edi, esi, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_esi);
+        t10 = item_get_resource_entry_shared_step(arg1, esi, t9, ecx, 0u, ebp, 0u, edi, esi, (pnx_esp - 0x14u), out_eax, &pnx_callee_ebx, &pnx_callee_esi);
         t11 = arg_0x8;
         xi_st32(XI_PTR(unsigned char *, t11) + (0), (uint32_t)(t10));
         arg_0x8 = (uint32_t)(t11 + 4u);

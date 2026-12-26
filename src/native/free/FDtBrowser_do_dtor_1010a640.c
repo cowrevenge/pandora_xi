@@ -8,12 +8,10 @@
 void FDtBrowser_do_dtor(uint32_t param_1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
 *out_esi = (*out_ecx);
 
@@ -23,8 +21,8 @@ void FDtBrowser_do_dtor(uint32_t param_1, uint32_t in_ebp, uint32_t in_ebx, uint
     int iVar1;
     iVar1 = xi_ld32(XI_PTR(unsigned char *, param_1) + (2288));
       if (iVar1 != 0) {
-        *out_eax = (FDtHist_dtor(0u, XI_CAST(unsigned char *, 0u), in_edi, in_ebx, in_edi, (*out_edx), in_esi, in_ebp, in_edi, in_esi, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
-        *out_eax = operator_delete(in_edi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx);
+        *out_eax = (FDtHist_dtor(0u, XI_CAST(unsigned char *, 0u), in_edi, in_ebx, in_edi, (*out_edx), in_esi, in_ebp, in_edi, in_esi, (pnx_esp - 0x4u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
+        *out_eax = operator_delete(in_edi, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx);
       }
       xi_st32(XI_PTR(unsigned char *, param_1) + (2288), (uint32_t)(0));
       *out_eax = (FDtDataSet_fn_1010c950(XI_CAST(struct FDtDataSet *, (*out_ecx)), (pnx_esp - 0x4u)), 0u);

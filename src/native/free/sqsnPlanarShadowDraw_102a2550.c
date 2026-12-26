@@ -171,7 +171,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
         *out_ecx = t11;
         *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-16));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-        t15 = (PackVec4(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-16))), cow_f2bits((double)(float)d14), cow_f2bits((double)(float)d13), cow_f2bits((double)(float)d12), 0x3f800000u), 0u);
+        t15 = (PackVec4((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), cow_f2bits((double)(float)d14), cow_f2bits((double)(float)d13), cow_f2bits((double)(float)d12), 0x3f800000u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
         t16 = (*out_ecx);
         t17 = (*out_edx);
         xi_st32(pnx_sp0 + (-52), (uint32_t)(0x3f800000u));
@@ -208,7 +208,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
         xi_st32(pnx_sp0 + (-68), (uint32_t)(0u));
         *out_ecx = t30;
         pnx_esp = pnx_sp0_src - 0x40u;
-        t32 = (sqgxZTest(0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t32 = (sqgxZTest(0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t33 = (*out_ecx);
         t34 = (*out_edx);
         d35 = (double)xi_ldf32(XI_PTR(unsigned char *, ebx) + (56));
@@ -364,7 +364,7 @@ E_102a2714:
         *out_ecx = ecx;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x14u;
-        t65 = (sqgxAlphaDstTest(0u, 0u), 0u);
+        t65 = (sqgxAlphaDstTest(0u, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t66 = (*out_ecx);
         t67 = (*out_edx);
         xi_st32(pnx_sp0 + (-32), (uint32_t)(0xfffffffcu));
@@ -386,7 +386,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
         t76 = (*out_edx);
         xi_st32(pnx_sp0 + (-40), (uint32_t)(1u));
         pnx_esp = pnx_sp0_src - 0x24u;
-        *out_eax = (sqgxZTest(1u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        *out_eax = (sqgxZTest(1u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         loc_14 = xi_ld32(pnx_sp0 + (-20));
     }
 E_102a273a:

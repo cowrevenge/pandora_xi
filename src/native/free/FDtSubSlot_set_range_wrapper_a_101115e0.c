@@ -19,7 +19,7 @@ void FDtSubSlot_set_range_wrapper_a(uint32_t *param_1, uint32_t param_2, uint32_
 ;
           return;
         }
-        iVar1 = (FDtHist_wraps_LinkedText_shared_step(XI_CAST(uint32_t *, (*out_ecx)), (int32_t)xi_ld32(XI_PTR(unsigned char *, param_3) + (16)), &pnx_callee_eax), 0u);
+        iVar1 = (FDtHist_wraps_LinkedText_shared_step(XI_CAST(uint32_t *, (*out_ecx)), (int32_t)xi_ld32(XI_PTR(unsigned char *, param_3) + (16)), &pnx_callee_eax), pnx_callee_eax);
         if (iVar1 != 0) {
           (FDtSubSlot_FDtSubSlot_set_range(XI_CAST(uint32_t *, (*out_ecx)), param_2, param_3), 0u);
         }

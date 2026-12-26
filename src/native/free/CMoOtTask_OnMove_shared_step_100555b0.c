@@ -5,7 +5,6 @@
 
 void CMoOtTask_OnMove_shared_step(unsigned char *self, uint32_t arg, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax)
 {
-    uint32_t pnx_callee_eax = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     uint32_t addr = 0u;
@@ -25,5 +24,5 @@ addr = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) +
     *out_eax = addr;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
 
-    (CXiSkeletonActor_do_IsFloatClassAccepted(XI_CAST(unsigned char *, global_self), tail_arg, 0u, 0u, (pnx_esp - 0x8u), tail_arg, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax), 0u);
+    (CXiSkeletonActor_do_IsFloatClassAccepted(XI_CAST(unsigned char *, global_self), tail_arg, 0u, 0u, (pnx_esp - 0x8u), tail_arg, &pnx_callee_st, &pnx_callee_top, 0u, out_eax), (*out_eax));
 }

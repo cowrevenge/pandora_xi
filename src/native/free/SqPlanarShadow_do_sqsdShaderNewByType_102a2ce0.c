@@ -224,7 +224,7 @@ E_102a2d3f:
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
 
-        t16 = (Sqgx_CheckShadowGroupMember(edi, arg3, arg2, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t16 = (Sqgx_CheckShadowGroupMember(edi, arg3, arg2, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t17 = (*out_ecx);
         t18 = (*out_edx);
         eax = t16;
@@ -328,7 +328,7 @@ E_102a2dc9:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
 
-    t46 = (SqPlanarShadow_do_sqsdShaderNewByType_shared_step(1u), 0u);
+    t46 = (SqPlanarShadow_do_sqsdShaderNewByType_shared_step(1u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
     t47 = (*out_ecx);
     t48 = (*out_edx);
     eax = t46;
@@ -404,7 +404,7 @@ E_102a2e14:
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x3cu;
 
-    t67 = (SqPlanarShadow_do_sqsdShaderNewByType_shared_step(0xffffffffu), 0u);
+    t67 = (SqPlanarShadow_do_sqsdShaderNewByType_shared_step(0xffffffffu, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
     t68 = (*out_ecx);
     t69 = (*out_edx);
     eax = t67;

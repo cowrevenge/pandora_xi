@@ -10,10 +10,10 @@ void XiFileImpl_swap_header_words(uint32_t *param_1, uint32_t param_2, uint32_t 
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t uVar1;
-    uVar1 = (ByteSwap_ByteSwap32(in_eax, &pnx_callee_eax), 0u);
+    uVar1 = (ByteSwap_ByteSwap32(in_eax, &pnx_callee_eax), pnx_callee_eax);
       *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(uVar1);
 ;
-    uVar1 = (uint32_t)(uintptr_t)((ByteSwap_ByteSwap32((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 4u))), &pnx_callee_eax), 0u));
+    uVar1 = (uint32_t)(uintptr_t)((ByteSwap_ByteSwap32((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 4u))), &pnx_callee_eax), pnx_callee_eax));
       *(uint32_t *)((char *)(param_1) + 4u) = (uint32_t)(uVar1);
 ;
       return;

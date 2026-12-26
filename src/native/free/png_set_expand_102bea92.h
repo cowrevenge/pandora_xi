@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void png_set_expand(uint32_t *param_1);
+void png_set_expand(uint32_t param_1, uint32_t *out_eax);

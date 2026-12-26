@@ -22,7 +22,7 @@ L_1019c0c6: ;
     t1 = xi_ld32(XI_PTR(unsigned char *, 0x1037a0b8u + esi * 8u));
     *out_ecx = ecx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (config_get_value(t1, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t2 = (config_get_value(t1, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
     t3 = (*out_ecx);
     xi_st8(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + (uint32_t)((int32_t)(esi - (uint32_t)((int32_t)esi >> 0x1fu)) >> 1u) + 0x18u), (uint8_t)(t2 != 0u));
     if ((int32_t)(esi + 2u) < 14)

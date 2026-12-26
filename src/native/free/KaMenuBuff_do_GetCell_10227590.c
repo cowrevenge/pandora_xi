@@ -104,7 +104,7 @@ L_10227603: ;
     t12 = (*out_edx);
     *out_edx = t12;
     pnx_esp = pnx_sp0_src - 0xcu;
-    (TargetMenuSubB_wraps_Assign_cstr(arg1, 3u, t11, t9, (pnx_esp - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (TargetMenuSubB_wraps_Assign_cstr(arg1, 3u, t11, t9, (pnx_esp - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
     t13 = (*out_edx);
     *out_edx = t13;
     return;

@@ -7,12 +7,10 @@
 void sqimTM2LoadFile_in_file_sqimImageTM2(uint32_t param_1, uint32_t param_2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
@@ -21,11 +19,11 @@ void sqimTM2LoadFile_in_file_sqimImageTM2(uint32_t param_1, uint32_t param_2, ui
     if (param_1 < 1) {
         *out_eax = (uint32_t)(0); return;
       }
-      iVar1 = sqMemPoolAlloc(0u, 0u, 1, param_1, 0x103bde10u, 0x3f4, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+      iVar1 = sqMemPoolAlloc(0u, 0u, 1, param_1, 0x103bde10u, 0x3f4, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, (pnx_esp - 0x14u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
       if (iVar1 == 0) {
         *out_eax = (uint32_t)(0); return;
       }
-      game_do_fread(iVar1, 1, param_1, param_2, (*out_eax), 0u, 0u, (pnx_esp - 0x14u), &pnx_callee_ecx, &pnx_callee_edx);
+      game_do_fread(iVar1, 1, param_1, param_2, (*out_eax), 0u, 0u, (pnx_esp - 0x14u), &pnx_callee_ecx, out_edx);
       *out_eax = (uint32_t)(iVar1); return;
 /* COW_LIFTED END */
 }

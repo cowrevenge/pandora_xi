@@ -7,7 +7,6 @@ uint32_t CTkItemCtrl_CTkItemCtrl_OnInitialUpdatePrimitive(struct CTkItemCtrl *se
 {
     uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
 const uint32_t eax = (uint32_t)(uintptr_t)(self) + 0x14u;
@@ -19,7 +18,7 @@ const uint32_t eax = (uint32_t)(uintptr_t)(self) + 0x14u;
 
     const uint32_t ecx = (self->field_0x8);
 
-    *out_eax = (CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, ecx), eax, 0u, (pnx_esp - 0x8u), eax, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    *out_eax = (CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, ecx), eax, 0u, (pnx_esp - 0x8u), eax, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, out_edx), 0u);
 
     *out_edx = edx_after;
     return (*out_eax);

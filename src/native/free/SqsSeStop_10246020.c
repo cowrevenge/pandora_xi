@@ -8,11 +8,10 @@ void SqsSeStop(uint32_t param_1, uint32_t param_2, uint32_t in_ebx, uint32_t in_
     uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
 *out_eax = param_2;
 *out_ecx = param_1;
-*out_eax = SqsIopCommandEntry(0u, 0u, 0, param_1, param_2, 0, 0, 0, 0, 0, param_2, in_ebx, (*out_ecx), in_edi, in_esi, (pnx_esp - 0x24u), &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+*out_eax = SqsIopCommandEntry(0u, 0u, 0, param_1, param_2, 0, 0, 0, 0, 0, param_2, in_ebx, (*out_ecx), in_edi, in_esi, (pnx_esp - 0x24u), &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
 return;
 /* COW_LIFTED END */
 }

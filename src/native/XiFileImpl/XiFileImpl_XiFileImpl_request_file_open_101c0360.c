@@ -7,7 +7,6 @@
 
 uint32_t XiFileImpl_XiFileImpl_request_file_open(struct XiFileImpl *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x134u;
@@ -42,7 +41,7 @@ uint32_t eax;
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-284));
     *out_edx = 0u;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x138u);
-    t1 = (path_join_slash((uint32_t)(uintptr_t)(self), arg1, (uint32_t)(pnx_sp0_src + (uint32_t)(-284)), 0u, in_esi, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = (path_join_slash((uint32_t)(uintptr_t)(self), arg1, (uint32_t)(pnx_sp0_src + (uint32_t)(-284)), 0u, in_esi, (pnx_esp - 0xcu), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t2 = (*out_edx);
     if ((int32_t)t1 >= 0) goto L_101c03dc;
     eax = t1;
@@ -56,7 +55,7 @@ L_101c03dc: ;
     xi_st32(pnx_sp0 + (-20), (uint32_t)(arg3));
     *out_eax = arg3;
     pnx_esp = pnx_sp0_src - 0x12cu;
-    t3 = (XiFileImpl__convertToOpenMode(arg4, &pnx_callee_eax), 0u);
+    t3 = (XiFileImpl__convertToOpenMode(arg4, out_eax), (*out_eax));
     xi_st32(pnx_sp0 + (-304), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-292))));
     xi_st32(pnx_sp0 + (-16), (uint32_t)(t3));
     t4 = FsFileThreadManager_FsFileThreadManager_addFileEvent(XI_CAST(struct FsFileThreadManager *, (self->m_threadManager)), (uint32_t)(pnx_sp0_src + (uint32_t)(-292)), (uint32_t)(pnx_sp0_src + (uint32_t)(-292)), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));

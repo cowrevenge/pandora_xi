@@ -15,7 +15,7 @@ uint32_t eax;
     uint32_t t3;
 
     *out_edx = arg1;
-    t1 = (SqmdModel_in_file_sqmdModel_a(XI_CAST(uint32_t *, arg1), arg3, arg4, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = (SqmdModel_in_file_sqmdModel_a(XI_CAST(uint32_t *, arg1), arg3, arg4, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
     t2 = (*out_edx);
     if (t1 == 0u)
     {

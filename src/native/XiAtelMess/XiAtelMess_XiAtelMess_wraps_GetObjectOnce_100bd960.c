@@ -23,7 +23,7 @@ uint32_t eax;
     }
     t1 = (uint32_t)(int16_t)eax + 0x200u;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (XiAtelMess_fn_10223930((pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t2 = (XiAtelMess_fn_10223930((pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
     t3 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0x4u;
     FsWordCategory_do_GetCell(XI_CAST(unsigned char *, (*out_ecx)), t1, 0u, (pnx_esp - 0x8u));

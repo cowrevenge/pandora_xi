@@ -6,7 +6,6 @@
 
 void FsMacroEditOne_refresh_lines(unsigned char *self, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t ecx;
@@ -21,7 +20,7 @@ uint32_t ecx;
         ecx = xi_ld32(self + (32));
         t1 = xi_ld32(XI_PTR(unsigned char *, ecx) + (7608));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t2 = (TextInputFiles_GetEntryPtr(ecx, 0xffffffffu, &pnx_callee_eax), 0u);
+        t2 = (TextInputFiles_GetEntryPtr(ecx, 0xffffffffu, out_eax), (*out_eax));
         t3 = (*out_ecx);
         t4 = (uint32_t)((int32_t)(t1 - (uint32_t)((int32_t)t1 >> 0x1fu)) >> 1u);
         *out_ebx = t1;

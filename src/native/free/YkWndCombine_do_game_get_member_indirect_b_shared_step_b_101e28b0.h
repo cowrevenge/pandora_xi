@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void YkWndCombine_do_game_get_member_indirect_b_shared_step_b(unsigned char *self, uint32_t src);
+void YkWndCombine_do_game_get_member_indirect_b_shared_step_b(unsigned char *self, uint32_t src, uint32_t *out_eax);

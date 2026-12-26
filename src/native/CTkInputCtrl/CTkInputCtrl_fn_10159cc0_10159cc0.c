@@ -63,7 +63,7 @@ L_10159ce9: ;
 E_10159ce9:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t4 = (CTkInputCtrl_fn_10159c80(XI_CAST(uint32_t *, ecx), arg1, eax, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t4 = (CTkInputCtrl_fn_10159c80(XI_CAST(uint32_t *, ecx), arg1, eax, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t5 = (*out_edx);
     if ((uint8_t)t4 != 0u)
     {

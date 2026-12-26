@@ -33,7 +33,7 @@ uint32_t ecx;
     xi_st32(pnx_sp0 + (-44), (uint32_t)(in_edi));
     xi_st32(pnx_sp0 + (-48), (uint32_t)(arg1));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x48u);
-    t1 = (uint32_t)(uintptr_t)((YkBitmap_dtor((uint32_t)(uintptr_t)(self), arg1, &pnx_callee_eax), 0u));
+    t1 = (uint32_t)(uintptr_t)((YkBitmap_dtor((uint32_t)(uintptr_t)(self), arg1, &pnx_callee_eax), pnx_callee_eax));
     if (t1 != 0u)
     {
         esi = t1;

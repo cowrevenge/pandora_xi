@@ -89,7 +89,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     }
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t6 = (Acter_NoneOfIdsInTable(&pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t6 = (Acter_NoneOfIdsInTable(&pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
     t7 = (*out_ecx);
     t8 = (*out_edx);
     if ((uint8_t)t6 == 0u)
@@ -157,7 +157,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     ecx = (XI_GLOBAL(uint32_t, 0x10578198u));
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t19 = (CTkDelivery_CTkDelivery_IsOpenDelivery(XI_CAST(uint32_t *, ecx), &pnx_callee_eax), 0u);
+    t19 = (CTkDelivery_CTkDelivery_IsOpenDelivery(XI_CAST(uint32_t *, ecx), &pnx_callee_eax), pnx_callee_eax);
     t20 = (*out_edx);
     if ((uint8_t)t19 != 0u)
     {

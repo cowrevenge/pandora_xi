@@ -28,7 +28,7 @@ L_100a2b32: ;
         }
         *out_ebx = (uint32_t)(uintptr_t)(self) + 0xf0u;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t1 = (YmTask_fn_100a2b70(XI_PTRP(uint32_t *, self), XI_CAST(uint32_t *, edi), eax, &pnx_callee_eax), 0u);
+        t1 = (YmTask_fn_100a2b70(XI_PTRP(uint32_t *, self), XI_CAST(uint32_t *, edi), eax, &pnx_callee_eax), pnx_callee_eax);
         self->field_0x6c = (void *)(uintptr_t)(t1 + ((uint32_t)(uintptr_t)self->field_0x6c));
 ;
     }

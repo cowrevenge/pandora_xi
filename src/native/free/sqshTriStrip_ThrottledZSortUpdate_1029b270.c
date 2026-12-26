@@ -7,7 +7,6 @@
 
 void sqshTriStrip_ThrottledZSortUpdate(uint32_t arg1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -60,7 +59,7 @@ double d11;
             xi_st32(pnx_sp0 + (-168), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-64))));
             t4 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ecx) + (24)) + xi_ld32(XI_PTR(unsigned char *, ecx) + (28)) * 0xcu + 4u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0xccu);
-            t5 = M4fInverse(XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-64)), t3, in_ebx, in_edi, edx, in_esi, 0u, (pnx_esp - 0xcu), t3, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+            t5 = M4fInverse(XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(pnx_sp0_src + (uint32_t)(-64)), t3, in_ebx, in_edi, edx, in_esi, 0u, (pnx_esp - 0xcu), t3, &pnx_callee_st, &pnx_callee_top, 0u, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
             xi_st32(pnx_sp0 + (-172), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-64))));
             xi_st32(pnx_sp0 + (-176), (uint32_t)(t4));
             xi_st32(pnx_sp0 + (-180), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-128))));
@@ -88,7 +87,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0xccu);
             *out_eax = t12;
             *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-152));
             pnx_esp = pnx_sp0_src - 0xa8u;
-            t14 = (sqshTriStripZSort(0u, XI_CAST(unsigned char *, t13), t13, t12, (uint32_t)(pnx_sp0_src + (uint32_t)(-152)), (uint32_t)(pnx_sp0_src + (uint32_t)(-140)), arg1 + 0x38u, in_edi, edx, in_esi, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x18u), t13, (uint32_t)(pnx_sp0_src + (uint32_t)(-140)), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            t14 = (sqshTriStripZSort(0u, XI_CAST(unsigned char *, t13), t13, t12, (uint32_t)(pnx_sp0_src + (uint32_t)(-152)), (uint32_t)(pnx_sp0_src + (uint32_t)(-140)), arg1 + 0x38u, in_edi, edx, in_esi, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x18u), t13, (uint32_t)(pnx_sp0_src + (uint32_t)(-140)), &pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
             t15 = (*out_edx);
             xi_st32(XI_PTR(unsigned char *, arg1) + (32), (uint32_t)(0u));
             eax = t14;

@@ -14,7 +14,7 @@ uint32_t eax;
     uint32_t t2;
 
     *out_edx = in_edx;
-    t1 = (game_test_member_indirect(arg1, arg2, &pnx_callee_eax), 0u);
+    t1 = (game_test_member_indirect(arg1, arg2, &pnx_callee_eax), pnx_callee_eax);
     t2 = (*out_edx);
     if ((uint8_t)t1 == 0u)
     {

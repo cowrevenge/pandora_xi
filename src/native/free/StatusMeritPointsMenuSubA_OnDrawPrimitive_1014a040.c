@@ -81,7 +81,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x80u);
             {
                 *out_edx = edx;
                 pnx_esp = pnx_sp0_src - 0x4cu;
-                t3 = (StatusMeritPointsMenuSubA_do_GetCurPos(ecx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t3 = (StatusMeritPointsMenuSubA_do_GetCurPos(ecx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
                 t4 = (*out_edx);
                 eax = t3;
                 edx = t4;

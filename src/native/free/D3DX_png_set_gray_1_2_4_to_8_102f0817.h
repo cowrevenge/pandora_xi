@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void D3DX_png_set_gray_1_2_4_to_8(uint32_t *param_1);
+void D3DX_png_set_gray_1_2_4_to_8(uint32_t param_1, uint32_t *out_eax);

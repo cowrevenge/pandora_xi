@@ -23,7 +23,7 @@ uint32_t eax;
     uint32_t t7;
     uint32_t t8;
     *out_ecx = arg3;
-    t1 = (fn_103121bf(arg1, arg2, arg3, arg4, 0u, in_edi, esi, (pnx_esp - 0x1cu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = (fn_103121bf(arg1, arg2, arg3, arg4, 0u, in_edi, esi, (pnx_esp - 0x1cu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if ((XI_GLOBAL(uint8_t, 0x109a282du)) == 0u)

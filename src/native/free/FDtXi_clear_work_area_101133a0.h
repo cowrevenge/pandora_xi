@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void FDtXi_clear_work_area();
+void FDtXi_clear_work_area(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi);

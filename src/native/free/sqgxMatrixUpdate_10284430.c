@@ -9,9 +9,7 @@
 
 void sqgxMatrixUpdate(uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x1dcu;
 double d10;
@@ -138,7 +136,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x1e0u);
     xi_st32(pnx_sp0 + (-468), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-192))));
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-192));
     pnx_esp = pnx_sp0_src - 0x1c0u;
-    t7 = M4fInverse(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-192))), t6, (uint32_t)(pnx_sp0_src + (uint32_t)(-128)), ebx, edi, (*out_edx), esi, 0u, (pnx_esp - 0xdcu), t6, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    t7 = M4fInverse(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-192))), t6, (uint32_t)(pnx_sp0_src + (uint32_t)(-128)), ebx, edi, (*out_edx), esi, 0u, (pnx_esp - 0xdcu), t6, pnx_st, pnx_top, 0u, out_eax, &pnx_callee_ecx, out_edx);
     if (xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1099d200u))) + (1876)) == 0u)
     {
         edx = (XI_GLOBAL(uint32_t, 0x1099d200u));
@@ -247,7 +245,7 @@ L_1028470b: ;
     xi_st32(pnx_sp0 + (-452), (uint32_t)(t18));
     xi_st32(pnx_sp0 + (-456), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-192))));
     pnx_esp = pnx_sp0_src - 0x1c0u;
-    M4fInverse(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-192))), t18, xi_ld32(pnx_sp0 + (-448)), ebx, edi, (*out_edx), esi, 0u, (pnx_esp - 0xdcu), t18, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    M4fInverse(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-192))), t18, xi_ld32(pnx_sp0 + (-448)), ebx, edi, (*out_edx), esi, 0u, (pnx_esp - 0xdcu), t18, pnx_st, pnx_top, 0u, out_eax, &pnx_callee_ecx, out_edx);
     xi_st32(pnx_sp0 + (-460), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-192))));
     t19 = (XI_GLOBAL(uint32_t, 0x1099d200u)) + 0x188u;
     xi_st32(pnx_sp0 + (-464), (uint32_t)(t19));
@@ -267,7 +265,7 @@ L_102847a9: ;
     xi_st32(pnx_sp0 + (-452), (uint32_t)(t23));
     xi_st32(pnx_sp0 + (-456), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-320))));
     pnx_esp = pnx_sp0_src - 0x1c8u;
-    M4fInverse(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-320))), t23, xi_ld32(pnx_sp0 + (-448)), ebx, edi, (*out_edx), esi, 0u, (pnx_esp - 0xdcu), t23, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    M4fInverse(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-320))), t23, xi_ld32(pnx_sp0 + (-448)), ebx, edi, (*out_edx), esi, 0u, (pnx_esp - 0xdcu), t23, pnx_st, pnx_top, 0u, out_eax, &pnx_callee_ecx, out_edx);
     xi_st32(pnx_sp0 + (-460), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-320))));
     t24 = (XI_GLOBAL(uint32_t, 0x1099d200u)) + 0x1c8u;
     xi_st32(pnx_sp0 + (-464), (uint32_t)(t24));

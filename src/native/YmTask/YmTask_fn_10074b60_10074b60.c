@@ -6,7 +6,6 @@
 
 void YmTask_fn_10074b60(struct YmTask *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -35,7 +34,7 @@ uint32_t eax;
 L_10074b74: ;
     t2 = xi_ld32(XI_PTR(unsigned char *, ecx) + (12));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t3 = CMoTask_Release(XI_CAST(unsigned char *, ecx), (pnx_esp - 0x4u), &pnx_callee_eax);
+    t3 = CMoTask_Release(XI_CAST(unsigned char *, ecx), (pnx_esp - 0x4u), out_eax);
     t4 = (*out_edx);
     if (t2 != 0u)
     {

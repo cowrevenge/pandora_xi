@@ -12,7 +12,7 @@ void MenuPanels_do_file_request_list_cancel_and_free(unsigned char *self, uint32
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-(file_request_list_cancel_and_free((unsigned char *)(uintptr_t)(uintptr_t)(self + 0x78u), 0u, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_edx), 0u);
+(file_request_list_cancel_and_free((unsigned char *)(uintptr_t)(uintptr_t)(self + 0x78u), 0u, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_edx), pnx_callee_eax);
     (MenuPanels_forward_indirect_f_shared_step((uint32_t)(uintptr_t)(self + 0xcu), 0u, (pnx_esp - 0x4u), &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
 
     const uint32_t p8 = xi_ld32(self + (8));

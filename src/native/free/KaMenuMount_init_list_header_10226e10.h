@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void KaMenuMount_init_list_header(uint32_t *param_1);
+void KaMenuMount_init_list_header(uint32_t *param_1, uint32_t *out_ecx, uint32_t *out_edx);

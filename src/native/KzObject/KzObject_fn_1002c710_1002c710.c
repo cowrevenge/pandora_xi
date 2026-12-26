@@ -23,7 +23,7 @@ uint32_t p;
      * (none here).  Use cow_thiscall_cdecl to set ecx while preserving the
      * caller-pops convention.
      */
-    p = (XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack(ecx_in, &pnx_callee_eax), 0u);
+    p = (XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack(ecx_in, &pnx_callee_eax), pnx_callee_eax);
 
     /* 1002c715: mov ecx, dword ptr [eax] */
     ecx = xi_ld32(XI_PTR(unsigned char *, p) + (0));

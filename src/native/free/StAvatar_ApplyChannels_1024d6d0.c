@@ -28,7 +28,7 @@ uint32_t ebx;
     uint32_t t8;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (StModelItem_Activate(arg1 + 0xa8u, 0x80u, (pnx_esp - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = (StModelItem_Activate(arg1 + 0xa8u, 0x80u, (pnx_esp - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
     t2 = (*out_edx);
     if ((xi_ld8(XI_PTR(unsigned char *, arg1) + (0)) & 0x20u) == 0u)
     {
@@ -43,7 +43,7 @@ L_1024d6fa: ;
         t5 = (*out_ecx);
         t6 = xi_ld32(XI_PTR(unsigned char *, edi) + (12));
         *out_edx = t6;
-        (Mdl_SetChannelFlag80(XI_CAST(unsigned char *, (*out_ecx)), t6, 1u, edi, esi, (pnx_esp - 0x18u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        (Mdl_SetChannelFlag80(XI_CAST(unsigned char *, (*out_ecx)), t6, 1u, edi, esi, (pnx_esp - 0x18u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
         t7 = (*out_edx);
         if ((int32_t)(esi + 1u) < 4)
         {

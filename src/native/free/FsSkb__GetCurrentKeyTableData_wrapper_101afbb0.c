@@ -6,7 +6,6 @@
 
 uint32_t FsSkb__GetCurrentKeyTableData_wrapper(unsigned char *self, uint32_t eax, uint32_t ecx, uint32_t esi, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
 uint32_t r630;
     uint32_t edi;
     uint32_t old;
@@ -46,7 +45,7 @@ uint32_t r630;
     *out_edi = edi;
     *out_eax = old;
 
-    rb40 = (uint32_t)(uintptr_t)((FsSkb__GetCurrentKeyTableData_wrapper_shared_step((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edi, &pnx_callee_eax), 0u));
+    rb40 = (uint32_t)(uintptr_t)((FsSkb__GetCurrentKeyTableData_wrapper_shared_step((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edi, out_eax), (*out_eax)));
     /* 101afbcb: test al, al / 101afbcd: je */
     if ((uint8_t)rb40 == 0u)
     {

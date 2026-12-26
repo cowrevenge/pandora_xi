@@ -11,7 +11,6 @@
 
 void FFwFontSubA_OnKeyDown_step_ClipCursor(unsigned char *self, uint32_t arg1, uint32_t in_edi, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -120,7 +119,7 @@ L_10135b13: ;
 L_10135b50: ;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t13 = (uint32_t)(uintptr_t)(CTkInspect_do_ntTimeNowGet_wrapper_b((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), loc_c, loc_8, 0u, 0u, 0u, edx, 0u, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    t13 = (uint32_t)(uintptr_t)(CTkInspect_do_ntTimeNowGet_wrapper_b((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), loc_c, loc_8, 0u, 0u, 0u, edx, 0u, (pnx_esp - 0xcu), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
     t14 = (*out_ecx);
     t15 = (*out_edx);
     if ((uint8_t)t13 != 0u)
@@ -142,7 +141,7 @@ L_10135b50: ;
         edx = t17;
     }
     pnx_esp = pnx_sp0_src - 0x4u;
-    (YkWndItemCtrlEquip_select_slot_for_item((unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (YkWndItemCtrlEquip_select_slot_for_item((unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x10u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     xi_st8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x105781c8u))) + (4), (uint8_t)(0u));
     goto L_10135b77;
 L_10135b31: ;

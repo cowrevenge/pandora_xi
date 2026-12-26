@@ -55,7 +55,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x18u);
                 xi_st32(pnx_sp0 + (-20), (uint32_t)(arg1));
                 *out_edx = arg2;
                 pnx_esp = pnx_sp0_src - 0x0u;
-                t2 = (YmResourceFile_fn_10072fb0(arg1, &pnx_callee_eax), 0u);
+                t2 = (YmResourceFile_fn_10072fb0(arg1, &pnx_callee_eax), pnx_callee_eax);
                 t3 = (*out_edx);
                 *out_edx = t3;
                 pnx_esp = pnx_sp0_src - 0x10u;

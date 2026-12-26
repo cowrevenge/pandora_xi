@@ -5,7 +5,6 @@
 
 void SqmdSort_AllocLists(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -33,7 +32,7 @@ uint32_t eax;
     *out_ecx = arg1;
     *out_edx = t1 * 4u;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t3 = sqMemPoolAlloc(0u, 1u, t1 * 4u, 0x103bc66cu, 0xb3u, in_df, in_ebp, in_ebx, edi, esi, edi, esi, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t3 = sqMemPoolAlloc(0u, 1u, t1 * 4u, 0x103bc66cu, 0xb3u, in_df, in_ebp, in_ebx, edi, esi, edi, esi, (pnx_esp - 0x14u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t4 = (*out_ecx);
     t5 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)(t3));
@@ -62,7 +61,7 @@ L_1029b36d: ;
             *out_eax = eax;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0xcu;
-            t6 = sqMemPoolAlloc(0u, 1u, eax * 4u, 0x103bc66cu, 0xb7u, in_df, in_ebp, in_ebx, edi, esi, edi, esi, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+            t6 = sqMemPoolAlloc(0u, 1u, eax * 4u, 0x103bc66cu, 0xb7u, in_df, in_ebp, in_ebx, edi, esi, edi, esi, (pnx_esp - 0x14u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
             t7 = (*out_edx);
             t8 = xi_ld32(XI_PTR(unsigned char *, arg2) + (0));
             xi_st32(XI_PTR(unsigned char *, edi * 4u + t8), (uint32_t)(t6));

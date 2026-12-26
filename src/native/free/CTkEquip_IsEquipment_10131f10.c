@@ -61,7 +61,7 @@ L_10131f74: ;
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t4 = (gcEquipLookNext(&pnx_callee_eax), 0u);
+    t4 = (gcEquipLookNext(&pnx_callee_eax), pnx_callee_eax);
     t5 = (*out_ecx);
     t6 = (*out_edx);
     if ((int32_t)(esi + 1u) < 16)

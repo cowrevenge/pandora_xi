@@ -5,6 +5,8 @@
 
 void sqsdBRDFNew_inner_step(uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 uint32_t t1;
     t1 = arg_0x4;
@@ -16,6 +18,6 @@ uint32_t t1;
     xi_st32(XI_PTR(unsigned char *, t1) + (76), (uint32_t)(1u));
     xi_st32(XI_PTR(unsigned char *, t1) + (84), (uint32_t)(0u));
     arg_0x4 = (uint32_t)(t1 + 0x14u);
-    SqrdMaterial_Init(XI_CAST(uint32_t *, 0u)); return;
+    SqrdMaterial_Init(0u, &pnx_callee_eax, &pnx_callee_ecx); return;
     return;
 }

@@ -7,10 +7,11 @@
 uint32_t menu_iteminfo_fn_1013d760(uint32_t param_1, uint32_t esi, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t arg_0x0, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
+*out_esi = (*out_ecx);
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
@@ -19,7 +20,7 @@ uint32_t menu_iteminfo_fn_1013d760(uint32_t param_1, uint32_t esi, uint32_t in_e
         cVar1 = TargetMenu_IsCachedPtrMatch(XI_CAST(unsigned char *, (*out_ecx)));
         if ((cVar1 != '\0') && (xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (28))) + (5300)) != 0)) {
           { uint32_t v = arg_0x0; pnx_esp = pnx_sp0_src - 0x0u; *out_esi = v; } /* pop esi */
-          return (menu_iteminfo_fn_1013d630(XI_CAST(struct menu_iteminfo *, (*out_ecx)), 0u, (*out_edx), 0u, pnx_esp, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+          return (menu_iteminfo_fn_1013d630(XI_CAST(struct menu_iteminfo *, (*out_ecx)), 0u, (*out_edx), 0u, pnx_esp, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u);
           return 1;
         }
       }

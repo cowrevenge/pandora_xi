@@ -2,8 +2,12 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmSoundElem_GetDataBuffer_100361f0.h"
 
-void YmSoundElem_GetDataBuffer()
+void YmSoundElem_GetDataBuffer(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi)
 {
+*out_ecx = 64u;
+*out_eax = 0u;
+*out_edi = 0x10462590u;
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */

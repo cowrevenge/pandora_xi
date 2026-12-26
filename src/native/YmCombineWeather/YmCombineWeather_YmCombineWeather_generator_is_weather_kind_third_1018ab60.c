@@ -7,7 +7,6 @@
 
 uint32_t YmCombineWeather_YmCombineWeather_generator_is_weather_kind_third(uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -57,7 +56,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             *out_eax = eax;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x4u;
-            t3 = (YmGenerater_fn_100493c0(esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t3 = (YmGenerater_fn_100493c0(esi, out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
             t4 = (*out_ecx);
             t5 = (*out_edx);
             if ((xi_ld8(XI_PTR(unsigned char *, t3) + (0)) & 4u) != 0u)
@@ -72,7 +71,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             *out_eax = eax;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x4u;
-            t6 = (YmGenerater_fn_100493c0(esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t6 = (YmGenerater_fn_100493c0(esi, out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
             t7 = (*out_ecx);
             t8 = (*out_edx);
             if ((xi_ld32(XI_PTR(unsigned char *, t6) + (0)) & 0x4000000u) == 0u)
@@ -87,7 +86,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
 L_1018aba0: ;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x4u;
-            t9 = (YmCombineWeather_YmCombineWeather_release_resource(XI_CAST(uint32_t *, esi), 0u, 0u, 0u, esi, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t9 = (YmCombineWeather_YmCombineWeather_release_resource(XI_CAST(uint32_t *, esi), 0u, 0u, 0u, esi, 0u, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
             t10 = (*out_edx);
             eax = t9;
             edx = t10;

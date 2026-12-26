@@ -5,7 +5,7 @@
 
 uint32_t Input_logic_small_b(uint32_t arg, uint32_t eax, uint32_t edx, uint32_t *out_eax, uint32_t *out_edx)
 {
-*out_eax = (Cell_TestFlagBit3(0x104e1c40u, arg, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+Cell_TestFlagBit3(0x104e1c40u, arg, (uint32_t *)(uintptr_t)(out_eax));
 
     /* The tail-called function leaves eax and edx; preserve both for the caller. */
     *out_edx = (*out_edx);

@@ -7,7 +7,6 @@
 
 uint32_t CIwWarnMenu_OnDrawPrimitive(unsigned char *self, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0xb0u;
@@ -164,7 +163,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0xb4u);
     xi_st32(pnx_sp0 + (-124), (uint32_t)(t29));
     *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-100));
     pnx_esp = pnx_sp0_src - 0x70u;
-    (IwMenu_DrawMessageText(t29, (uint32_t)(pnx_sp0_src + (uint32_t)(-100)), in_esi, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    (IwMenu_DrawMessageText(t29, (uint32_t)(pnx_sp0_src + (uint32_t)(-100)), in_esi, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t34 = (*out_ecx);
     xi_st16(pnx_sp0 + (-98), (uint16_t)((uint16_t)(xi_ld16(pnx_sp0 + (-98)) + 0x30u)));
     xi_st32(pnx_sp0 + (-128), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-100))));
@@ -172,7 +171,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0xb4u);
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-68));
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-100));
     pnx_esp = pnx_sp0_src - 0x74u;
-    t35 = (IwMenu_DrawMessageText((uint32_t)(pnx_sp0_src + (uint32_t)(-68)), (uint32_t)(pnx_sp0_src + (uint32_t)(-100)), in_esi, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t35 = (IwMenu_DrawMessageText((uint32_t)(pnx_sp0_src + (uint32_t)(-68)), (uint32_t)(pnx_sp0_src + (uint32_t)(-100)), in_esi, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t36 = (*out_edx);
     *out_edx = t36;
     return t35;

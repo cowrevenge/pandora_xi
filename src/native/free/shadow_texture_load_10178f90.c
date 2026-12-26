@@ -11,7 +11,6 @@
 
 void shadow_texture_load(unsigned char *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -58,7 +57,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x80u);
     xi_st32(self + (233772), (uint32_t)(0u));
     *out_eax = eax;
     *out_edx = t3;
-    t4 = (app_get_bg_height(&pnx_callee_eax), 0u);
+    t4 = (app_get_bg_height(out_eax), (*out_eax));
     t5 = (*out_edx);
     xi_st32(pnx_sp0 + (-84), (uint32_t)((uint16_t)t4));
     xi_st32(pnx_sp0 + (-104), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-64))));
@@ -135,7 +134,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x80u);
     while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)((uint32_t)eax)); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
     *out_edx = t8;
     pnx_esp = pnx_sp0_src - 0x70u;
-    (shadow_texture_load_inner_step((uint32_t *)(uintptr_t)(uintptr_t)(self + 0x178u)), 0u);
+    (shadow_texture_load_inner_step((uint32_t *)(uintptr_t)(uintptr_t)(self + 0x178u), out_eax), (*out_eax));
     t11 = (*out_edx);
     xi_st32(self + (233788), (uint32_t)(0x3f800000u));
     xi_st32(self + (233792), (uint32_t)(0x3f800000u));
@@ -151,7 +150,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x80u);
     xi_st32(self + (233832), (uint32_t)(0u));
     xi_st32(self + (233852), (uint32_t)(0x42480000u));
     *out_edx = t11;
-    t12 = (uint32_t)(uintptr_t)((shadow_texture_load_step_AllocObject((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34330u), 0x3f333333u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t12 = (uint32_t)(uintptr_t)((shadow_texture_load_step_AllocObject((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34330u), 0x3f333333u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u));
     t13 = (*out_edx);
     (shadow_texture_load_step_AllocObject_a(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self + 0x34330u), in_df, t12, in_ebp, in_ebx, edi, in_esi, t12, in_ebp, in_ebx, edi, in_esi, (pnx_esp - 0x4u), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t14 = xi_ld32(self + (234656));

@@ -3,15 +3,16 @@
 #include "KzObject_fn_10074df0_10074df0.h"
 #include "YmTask_fn_100748f0_100748f0.h"
 
-void KzObject_fn_10074df0(uint32_t param_1, uint32_t param_2, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void KzObject_fn_10074df0(uint32_t param_1, uint32_t param_2, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_edx = 0u;
+*out_esi = (*out_ecx);
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
     xi_st32(XI_PTR(unsigned char *, param_1) + (3416), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (3416))) + (12))));
-      (YmTask_fn_100748f0(XI_CAST(struct YmTask *, (*out_ecx)), (*out_edx), &pnx_callee_edx), 0u);
+      (YmTask_fn_100748f0(XI_CAST(struct YmTask *, (*out_ecx)), (*out_edx), out_edx), 0u);
       xi_st32(XI_PTR(unsigned char *, (*out_ecx)) + (8), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (3412))));
       iVar1 = xi_ld32(XI_PTR(unsigned char *, param_1) + (3412));
       if (iVar1 == xi_ld32(XI_PTR(unsigned char *, param_1) + (3404))) {

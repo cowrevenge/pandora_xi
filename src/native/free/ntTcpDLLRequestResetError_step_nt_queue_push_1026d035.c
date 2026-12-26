@@ -9,7 +9,6 @@ void ntTcpDLLRequestResetError_step_nt_queue_push(uint32_t arg1, uint32_t in_ebp
 {
     uint32_t pnx_callee_af = 0u;
     uint32_t pnx_callee_cf = 0u;
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_esi = 0u;
     uint32_t pnx_callee_of = 0u;
@@ -87,7 +86,7 @@ L_1026d070: ;
     xi_st32(pnx_sp0 + (-32), (uint32_t)(arg1 + 0x803cu));
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-20));
     pnx_esp = pnx_sp0_src - 0x4u;
-    (nt_queue_push(XI_CAST(unsigned char *, ecx), arg1 + 0x803cu, (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), 0u, 0u, (pnx_esp - 0x10u), &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), 0u);
+    (nt_queue_push(XI_CAST(unsigned char *, ecx), arg1 + 0x803cu, (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), 0u, 0u, (pnx_esp - 0x10u), &pnx_callee_af, &pnx_callee_cf, out_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), (*out_eax));
     t7 = (*out_edx);
     edx = t7;
     goto L_1026d04f;
@@ -96,7 +95,7 @@ L_1026d0a5: ;
     xi_st32(pnx_sp0 + (-32), (uint32_t)(arg1 + 0x4034u));
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-20));
     pnx_esp = pnx_sp0_src - 0x14u;
-    t6 = (nt_queue_push(XI_CAST(unsigned char *, arg1 + 0x4034u), arg1 + 0x4034u, (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), 0u, 0u, (pnx_esp - 0x10u), &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), 0u);
+    t6 = (nt_queue_push(XI_CAST(unsigned char *, arg1 + 0x4034u), arg1 + 0x4034u, (uint32_t)(pnx_sp0_src + (uint32_t)(-20)), 0u, 0u, (pnx_esp - 0x10u), &pnx_callee_af, &pnx_callee_cf, out_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), (*out_eax));
     eax = t6;
     goto L_1026d087;
 }

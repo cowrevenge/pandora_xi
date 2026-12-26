@@ -6,7 +6,6 @@
 void KaListBox_EnableDraw(unsigned char *self, uint32_t edx_tail, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
 uint32_t p = xi_ld32(self + (8));
     if (p != 0u)
@@ -20,5 +19,5 @@ uint32_t p = xi_ld32(self + (8));
     *out_eax = p;
     *out_edx = edx_tail;
 
-    KaListBox_EnableDrawButton((unsigned char *)(uintptr_t)(uintptr_t)(self), edx_tail, 0u, 0u, (pnx_esp - 0x4u), &pnx_callee_edx, &pnx_callee_esi);
+    KaListBox_EnableDrawButton((unsigned char *)(uintptr_t)(uintptr_t)(self), edx_tail, 0u, 0u, (pnx_esp - 0x4u), out_edx, &pnx_callee_esi);
 }

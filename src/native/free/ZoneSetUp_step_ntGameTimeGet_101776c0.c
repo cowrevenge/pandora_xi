@@ -24,7 +24,7 @@ double d4;
     t2 = arg2 * 0x3cu - arg1 * 0x3cu;
     arg_0xc = (uint32_t)(t2);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t3 = (ntGameTimeGet((pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t3 = (ntGameTimeGet((pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
     d4 = (double)(XI_GLOBAL(float, 0x1032961cu));
     t5 = arg_0xc;
     XI_GLOBAL(uint8_t, 0x1065ca28u) = (uint8_t)(1u);

@@ -324,7 +324,7 @@ E_1003582b:
         *out_ecx = ecx;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0xcu;
-        t19 = (YmSoundElem_init_globals_inner_step_a(0x104637f0u, esi), 0u);
+        t19 = (YmSoundElem_init_globals_inner_step_a(0x104637f0u, esi, (uint32_t *)(uintptr_t)(out_eax)), 0u);
         t20 = (*out_ecx);
         t21 = (*out_edx);
         eax = t19;
@@ -409,7 +409,7 @@ E_100358b0:
         *out_ecx = ecx;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0xcu;
-        t33 = (YmSoundElem_init_globals_inner_step_a(0x104637f0u, esi), 0u);
+        t33 = (YmSoundElem_init_globals_inner_step_a(0x104637f0u, esi, (uint32_t *)(uintptr_t)(out_eax)), 0u);
         t34 = (*out_ecx);
         t35 = (*out_edx);
         eax = t33;

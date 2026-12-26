@@ -5,7 +5,6 @@
 
 void YkWndClinkList_fn_101e5240(struct YkWndClinkList *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t t1;
@@ -17,7 +16,7 @@ uint32_t t1;
     uint32_t t7;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (get_font_by_index(1u, &pnx_callee_eax), 0u);
+    t1 = (get_font_by_index(1u, out_eax), (*out_eax));
     t2 = (*out_edx);
     t3 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t1) + (0))) + (388));
     t4 = xi_ld32(XI_PTR(unsigned char *, t1) + (0));
@@ -25,7 +24,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
 ;
     *out_eax = t4;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t5 = (get_font_by_index(1u, &pnx_callee_eax), 0u);
+    t5 = (get_font_by_index(1u, out_eax), (*out_eax));
     t6 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t5) + (0))) + (388));
     t7 = xi_ld32(XI_PTR(unsigned char *, t5) + (0));
     self->field_0x1c = (uint32_t)(t6);

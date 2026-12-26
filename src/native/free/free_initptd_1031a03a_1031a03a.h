@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void free_initptd_1031a03a(uint32_t *param_1);
+void free_initptd_1031a03a(uint32_t param_1, uint32_t *out_eax);

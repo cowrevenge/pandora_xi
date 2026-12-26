@@ -5,12 +5,11 @@
 
 void ntTcpDLLRequestDeleteObject(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (FontGlyphCache_MarkState3(param_1 + 0x3f12c, &pnx_callee_eax), 0u);
+    (FontGlyphCache_MarkState3(param_1 + 0x3f12c, out_eax), (*out_eax));
       xi_st32(XI_PTR(unsigned char *, param_1) + (324008), (uint32_t)(10));
       *out_eax = (uint32_t)(1); return;
 /* COW_LIFTED END */

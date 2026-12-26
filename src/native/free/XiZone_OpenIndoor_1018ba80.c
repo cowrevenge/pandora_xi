@@ -3,19 +3,20 @@
 #include "XiZone_OpenIndoor_1018ba80.h"
 #include "KO_fn_10178a20_10178a20.h"
 
-void XiZone_OpenIndoor(uint32_t param_1, uint32_t in_eax, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+void XiZone_OpenIndoor(uint32_t param_1, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
+*out_eax = param_1;
+*out_ecx = (XI_GLOBAL(uint32_t, 0x10631f24u));
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (KO_fn_10178a20(0u, XI_CAST(struct KO *, 0u), (*out_ecx), 1u, in_eax, in_esi, in_esi, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (KO_fn_10178a20(0u, XI_CAST(struct KO *, 0u), (*out_ecx), 1u, (*out_eax), in_esi, in_esi, (pnx_esp - 0xcu), out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
       return;
 /* COW_LIFTED END */
 }

@@ -14,7 +14,6 @@
 
 void StDancer_Update(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -55,12 +54,12 @@ uint32_t eax;
         goto L_10251539;
     }
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    StAvatar_Update(XI_CAST(unsigned char *, (*out_ecx)), 0x10669158u, 0u, 0u, in_ebp, in_ebx, in_edi, edx, esi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    StAvatar_Update(XI_CAST(unsigned char *, (*out_ecx)), 0x10669158u, 0u, 0u, in_ebp, in_ebx, in_edi, edx, esi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     return;
 L_10251539: ;
     if ((eax & 2u) == 0u) goto L_10251600;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t1 = (uint32_t)(uintptr_t)(Dancer_InitDevice(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, in_ebp, in_ebx, in_edi, in_edx, esi, in_edi, esi, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    t1 = (uint32_t)(uintptr_t)(Dancer_InitDevice(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, in_ebp, in_ebx, in_edi, in_edx, esi, in_edi, esi, (pnx_esp - 0x4u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if ((uint8_t)t1 != 0u)
@@ -79,7 +78,7 @@ L_10251539: ;
     return;
 L_10251564: ;
     pnx_esp = pnx_sp0_src - 0x8u;
-    StAvatarInit(0u, XI_CAST(unsigned char *, ecx), 0x10669158u, in_ebx, in_edi, edx, esi, in_ebx, in_edi, esi, (pnx_esp - 0x8u), 0x10669158u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    StAvatarInit(0u, XI_CAST(unsigned char *, ecx), 0x10669158u, in_ebx, in_edi, edx, esi, in_ebx, in_edi, esi, (pnx_esp - 0x8u), 0x10669158u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t5 = (*out_edx);
     if (xi_ld32(self + (12)) != 0u)
     {
@@ -123,7 +122,7 @@ L_102515dc: ;
     t23 = xi_ld32(XI_PTR(unsigned char *, esi) + (-4)) >> 1u & 1u;
     *out_ecx = ecx;
     pnx_esp = pnx_sp0_src - 0x4u;
-    (StAvatar_SetFlagBit(0x10669158u, xi_ld32(XI_PTR(unsigned char *, esi) + (0)), t23, &pnx_callee_eax), 0u);
+    (StAvatar_SetFlagBit(0x10669158u, xi_ld32(XI_PTR(unsigned char *, esi) + (0)), t23, out_eax), (*out_eax));
     t24 = (*out_ecx);
     if ((int32_t)(esi + 8u) < (int32_t)0x1038990cu)
     {

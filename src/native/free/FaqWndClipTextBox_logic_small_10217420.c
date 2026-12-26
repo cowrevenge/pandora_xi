@@ -13,7 +13,7 @@ uint32_t t1;
     uint32_t t3;
     uint32_t t4;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (uint32_t)(uintptr_t)((menu_logic_small((uint32_t)(uintptr_t)(self), arg1, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t1 = (uint32_t)(uintptr_t)((menu_logic_small((uint32_t)(uintptr_t)(self), arg1, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     xi_st8(XI_PTRP(unsigned char *, self) + (14), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, arg1) + (14))));

@@ -41,7 +41,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     eax = t1;
     edx = t2;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t3 = (TargetMenu_GetObjectPtr(XI_CAST(uint32_t *, eax), &pnx_callee_eax), 0u);
+    t3 = (TargetMenu_GetObjectPtr(XI_CAST(uint32_t *, eax), &pnx_callee_eax), pnx_callee_eax);
     t4 = (*out_ecx);
     if (t3 != 0u)
     {

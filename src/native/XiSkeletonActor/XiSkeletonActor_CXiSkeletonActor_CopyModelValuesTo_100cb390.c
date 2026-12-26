@@ -32,7 +32,7 @@ double d11;
 L_100cb3a4: ;
         *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t1 = (XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x674u), &pnx_callee_eax), 0u);
+        t1 = (XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x674u), &pnx_callee_eax), pnx_callee_eax);
         t2 = (*out_edx);
         if (xi_ld32(XI_PTR(unsigned char *, t1) + (0)) == 0u)
         {
@@ -44,7 +44,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             ebx = xi_ld32(XI_PTR(unsigned char *, t1) + (0));
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x10u;
-            t3 = (XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack(arg1 + 0x674u, &pnx_callee_eax), 0u);
+            t3 = (XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack(arg1 + 0x674u, &pnx_callee_eax), pnx_callee_eax);
             t4 = (*out_edx);
             if (xi_ld32(XI_PTR(unsigned char *, t3) + (0)) == 0u)
             {
@@ -56,10 +56,10 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
                 esi = xi_ld32(XI_PTR(unsigned char *, t3) + (0));
                 *out_edx = edx;
                 pnx_esp = pnx_sp0_src - 0x10u;
-                t5 = (KzMotionQueList_GetTail(XI_CAST(uint32_t *, ebx + edi + 0x24u), &pnx_callee_eax), 0u);
+                t5 = (KzMotionQueList_GetTail(XI_CAST(uint32_t *, ebx + edi + 0x24u), &pnx_callee_eax), pnx_callee_eax);
                 t6 = (*out_edx);
                 *out_edx = t6;
-                t7 = (KzMotionQueList_GetTail(XI_CAST(uint32_t *, edi + esi + 0x24u), &pnx_callee_eax), 0u);
+                t7 = (KzMotionQueList_GetTail(XI_CAST(uint32_t *, edi + esi + 0x24u), &pnx_callee_eax), pnx_callee_eax);
                 t8 = (*out_edx);
                 if (t7 == 0u)
                 {

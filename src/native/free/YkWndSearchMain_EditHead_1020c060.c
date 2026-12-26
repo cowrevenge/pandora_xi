@@ -6,7 +6,6 @@
 
 uint32_t YkWndSearchMain_EditHead(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -77,7 +76,7 @@ L_1020c0c7: ;
     t12 = (*out_edx);
     *out_ebx = ebx;
     *out_edx = t12;
-    t13 = fn_10312031(0u, XI_CAST(unsigned char *, (*out_ecx)), arg2 + 4u, 0x1034f7e0u, in_ebp, edx, in_esi, in_esi, (pnx_esp - 0x18u), &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t13 = fn_10312031(0u, XI_CAST(unsigned char *, (*out_ecx)), arg2 + 4u, 0x1034f7e0u, in_ebp, edx, in_esi, in_esi, (pnx_esp - 0x18u), out_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t14 = (*out_edx);
     *out_ebx = in_ebx;
     *out_edx = t14;

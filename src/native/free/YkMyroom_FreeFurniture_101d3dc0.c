@@ -33,7 +33,7 @@ L_101d3dda: ;
         edi = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
         *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t1 = (YkFurniture_dtor(XI_CAST(unsigned char *, edi), eax, edi, (*out_edx), (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t1 = (YkFurniture_dtor(XI_CAST(unsigned char *, edi), eax, edi, (*out_edx), (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
         t2 = (*out_ecx);
         t3 = (*out_edx);
         *out_edx = t3;

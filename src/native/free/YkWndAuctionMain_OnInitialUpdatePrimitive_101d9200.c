@@ -9,7 +9,6 @@
 
 void YkWndAuctionMain_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -84,7 +83,7 @@ L_101d92a9: ;
 L_101d9244: ;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t5 = (get_font_by_index(1u, &pnx_callee_eax), 0u);
+    t5 = (get_font_by_index(1u, out_eax), (*out_eax));
     t6 = (*out_edx);
     *out_edx = t6;
     t7 = YkWndAuctionMain_OnInitialUpdatePrimitive_shared_step(XI_CAST(unsigned char *, (*out_ecx)), esi, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
@@ -105,7 +104,7 @@ L_101d9244: ;
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t9 = (CTkMenuCtrlData_set_button_state((uint32_t)(uintptr_t)(xi_ld32(self + (8))), 3u, eax, eax, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t9 = (CTkMenuCtrlData_set_button_state((uint32_t)(uintptr_t)(xi_ld32(self + (8))), 3u, eax, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t10 = (*out_edx);
     xi_st8(self + (21), (uint8_t)(2u));
     eax = t9;
@@ -118,7 +117,7 @@ L_101d92b1: ;
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t11 = (CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, xi_ld32(self + (8))), 5u, 2u, 0u, edx, esi, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t11 = (CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, xi_ld32(self + (8))), 5u, 2u, 0u, edx, esi, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t12 = (*out_edx);
     xi_st8(self + (20), (uint8_t)(0u));
     eax = t11;

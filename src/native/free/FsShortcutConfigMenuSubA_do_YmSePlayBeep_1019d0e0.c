@@ -8,7 +8,6 @@ void FsShortcutConfigMenuSubA_do_YmSePlayBeep(uint32_t param_1, uint32_t param_2
 {
     uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
 *out_esi = (*out_ecx);
@@ -23,7 +22,7 @@ void FsShortcutConfigMenuSubA_do_YmSePlayBeep(uint32_t param_1, uint32_t param_2
       }
       if ((1 < bVar1) && (bVar1 < 0xc)) {
     switchD_1019d114_caseD_47:
-        *out_eax = (YmSePlayBeep(XI_CAST(unsigned char *, param_1), (*out_edx), 0u, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        *out_eax = (YmSePlayBeep(XI_CAST(unsigned char *, param_1), (*out_edx), 0u, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, out_edx), 0u);
         xi_st8(XI_PTR(unsigned char *, param_1) + (40), (uint8_t)(0));
         return;
       }
@@ -40,7 +39,7 @@ void FsShortcutConfigMenuSubA_do_YmSePlayBeep(uint32_t param_1, uint32_t param_2
       case 0x52:
         goto switchD_1019d114_caseD_47;
       default:
-        *out_eax = (FsKeyboardConfigMenuInterfaceSubA_OnDrawCalc(XI_CAST(unsigned char *, in_ecx), (*out_eax), (*out_edx), (pnx_esp - 0x8u), &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        *out_eax = (FsKeyboardConfigMenuInterfaceSubA_OnDrawCalc(XI_CAST(unsigned char *, in_ecx), (*out_eax), (*out_edx), (pnx_esp - 0x8u), &pnx_callee_ecx, out_edx), 0u);
         xi_st8(XI_PTR(unsigned char *, param_1) + (40), (uint8_t)(0));
         return;
       }

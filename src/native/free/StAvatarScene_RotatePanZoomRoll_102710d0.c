@@ -12,7 +12,6 @@
 
 void StAvatarScene_RotatePanZoomRoll(uint32_t arg2, uint32_t arg3, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x6cu;
@@ -159,7 +158,7 @@ L_102711b0: ;
     *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-64));
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-48));
     pnx_esp = pnx_sp0_src - 0x4cu;
-    t18 = (SqQuatMul_RotateVec(0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-64)), esi + 0x68u, (uint32_t)(pnx_sp0_src + (uint32_t)(-48)), (pnx_esp - 0x10u), (uint32_t)(pnx_sp0_src + (uint32_t)(-64)), esi + 0x68u, (uint32_t)(pnx_sp0_src + (uint32_t)(-48)), pnx_st, pnx_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t18 = (SqQuatMul_RotateVec(0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-64)), esi + 0x68u, (uint32_t)(pnx_sp0_src + (uint32_t)(-48)), (pnx_esp - 0x10u), (uint32_t)(pnx_sp0_src + (uint32_t)(-64)), esi + 0x68u, (uint32_t)(pnx_sp0_src + (uint32_t)(-48)), pnx_st, pnx_top, 0u, out_eax, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t19 = (*out_ecx);
     t20 = (*out_edx);
     xi_st32(pnx_sp0 + (-80), (uint32_t)(esi));

@@ -11,7 +11,7 @@ void Actor_call_helper_indirect(uint32_t param_1, uint32_t in_eax, uint32_t *out
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t uVar1;
-    uVar1 = (AbilitySortMenuSubI_OnDestroyPrimitive_get_global_helper(&pnx_callee_eax), 0u);
+    uVar1 = (AbilitySortMenuSubI_OnDestroyPrimitive_get_global_helper(&pnx_callee_eax), pnx_callee_eax);
       (cmdf_COM_STATUSOFF((uint32_t)(uint16_t)(uVar1 | 0x40)), 0u);
       return;
 /* COW_LIFTED END */

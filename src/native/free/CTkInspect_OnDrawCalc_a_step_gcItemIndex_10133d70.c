@@ -10,7 +10,6 @@
 
 void CTkInspect_OnDrawCalc_a_step_gcItemIndex(unsigned char *self, uint32_t in_eax, uint32_t in_edi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -75,7 +74,7 @@ L_10133db1: ;
         edx = t7;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x18u;
-        t8 = (CTkInspect_OnDrawCalc_a_step_gcItemIndex_shared_step(ebx + 0x10u, (uint32_t)(int16_t)eax, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t8 = (CTkInspect_OnDrawCalc_a_step_gcItemIndex_shared_step(ebx + 0x10u, (uint32_t)(int16_t)eax, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t9 = (*out_edx);
         xi_st8(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + (uint32_t)(int16_t)eax + 0x22u), (uint8_t)((uint8_t)t8));
         edx = t9;
@@ -93,7 +92,7 @@ L_10133db1: ;
 L_10133df1: ;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t10 = (get_font_by_index(1u, &pnx_callee_eax), 0u);
+    t10 = (get_font_by_index(1u, out_eax), (*out_eax));
     t11 = (*out_edx);
     if (ebp == 0u)
     {
@@ -115,10 +114,10 @@ L_10133df1: ;
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t12 = (CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, ecx), loc_20, 0x11u, edi, edx, 0u, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t12 = (CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, ecx), loc_20, 0x11u, edi, edx, 0u, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t13 = (*out_edx);
     *out_edi = edi;
-    (CTkMenuCtrlData_set_button_state((uint32_t)(uintptr_t)(xi_ld32(self + (8))), 0x11u, edi, eax, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (CTkMenuCtrlData_set_button_state((uint32_t)(uintptr_t)(xi_ld32(self + (8))), 0x11u, edi, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     if (xi_ld32(self + (28)) != 2u) goto L_10133e43;
     xi_st8(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (97), (uint8_t)(1u));
     *out_edi = in_edi;

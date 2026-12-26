@@ -7,12 +7,11 @@ uint32_t CSourceSeeking_SetRate_inner(unsigned char *self, uint32_t arg4, uint32
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x8u;
 const unsigned char *sp1 = pnx_sp0 + (-8);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (CMediaPosition_ctor_inner((uint32_t)(uintptr_t)(self), arg1, arg2, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    (CMediaPosition_ctor_inner((uint32_t)(uintptr_t)(self), arg1, arg2, &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
     xi_st32(self + (24), (uint32_t)(0u));
     xi_st32(self + (28), (uint32_t)(0u));
     xi_st32(self + (32), (uint32_t)(0u));

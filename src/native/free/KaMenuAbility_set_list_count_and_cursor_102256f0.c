@@ -60,7 +60,7 @@ E_1022571a:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
     t2 = (uint32_t)(uintptr_t)((KaListBox_free_buffers((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
                 t3 = (*out_edx);
-                (KaMenuMagicSel_fn_10221900((uint32_t)(uintptr_t)(self), 0x102257d0u, t1, 0u, ebx, edi, 0u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                (KaMenuMagicSel_fn_10221900((uint32_t)(uintptr_t)(self), 0x102257d0u, t1, 0u, ebx, edi, 0u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                 ebx = 0u;
                 ebp = t1;
                 edi = 0u;

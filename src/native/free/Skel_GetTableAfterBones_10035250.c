@@ -12,7 +12,7 @@ uint32_t Skel_GetTableAfterBones(unsigned char *self, uint32_t pnx_sp0_src)
 uint32_t eax;
     uint32_t t1;
 
-    t1 = (uint32_t)(uintptr_t)((KzObject_GetOsmResId((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u));
+    t1 = (uint32_t)(uintptr_t)((KzObject_GetOsmResId((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax));
     if (t1 != 0u)
     {
         eax = t1;

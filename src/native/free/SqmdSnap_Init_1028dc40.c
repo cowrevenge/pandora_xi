@@ -2,46 +2,32 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SqmdSnap_Init_1028dc40.h"
 
-void SqmdSnap_Init(uint32_t *param_1)
+void SqmdSnap_Init(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx)
 {
+*out_eax = param_1;
+*out_ecx = 0u;
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0x1c0002);
-;
-      *(uint32_t *)((char *)(param_1) + 8u) = (uint32_t)(0x1028dc90u);
-;
-      *(uint32_t *)((char *)(param_1) + 12u) = (uint32_t)(0x1028dcc0u);
-;
-      *(uint32_t *)((char *)(param_1) + 16u) = (uint32_t)(0x1028dd40u);
-;
-      *(uint8_t *)((char *)(param_1) + 20u) = (uint8_t)(0xff);
-;
-      *(uint32_t *)((char *)(param_1) + 24u) = (uint32_t)(0x1028dd70u);
-;
-      *(uint32_t *)((char *)(param_1) + 28u) = (uint32_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 32u) = (uint32_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 36u) = (uint32_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 40u) = (uint32_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 64u) = (uint32_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 68u) = (uint32_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 44u) = (uint32_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 48u) = (uint32_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 52u) = (uint32_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 56u) = (uint32_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 60u) = (uint32_t)(0);
-;
+    xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x1c0002));
+      xi_st32(XI_PTR(unsigned char *, param_1) + (8), (uint32_t)(0x1028dc90u));
+      xi_st32(XI_PTR(unsigned char *, param_1) + (12), (uint32_t)(0x1028dcc0u));
+      xi_st32(XI_PTR(unsigned char *, param_1) + (16), (uint32_t)(0x1028dd40u));
+      xi_st8(XI_PTR(unsigned char *, param_1) + (20), (uint8_t)(0xff));
+      xi_st32(XI_PTR(unsigned char *, param_1) + (24), (uint32_t)(0x1028dd70u));
+      xi_st32(XI_PTR(unsigned char *, param_1) + (28), (uint32_t)(0));
+      xi_st32(XI_PTR(unsigned char *, param_1) + (32), (uint32_t)(0));
+      xi_st32(XI_PTR(unsigned char *, param_1) + (36), (uint32_t)(0));
+      xi_st32(XI_PTR(unsigned char *, param_1) + (40), (uint32_t)(0));
+      xi_st32(XI_PTR(unsigned char *, param_1) + (64), (uint32_t)(0));
+      xi_st32(XI_PTR(unsigned char *, param_1) + (68), (uint32_t)(0));
+      xi_st32(XI_PTR(unsigned char *, param_1) + (44), (uint32_t)(0));
+      xi_st32(XI_PTR(unsigned char *, param_1) + (48), (uint32_t)(0));
+      xi_st32(XI_PTR(unsigned char *, param_1) + (52), (uint32_t)(0));
+      xi_st32(XI_PTR(unsigned char *, param_1) + (56), (uint32_t)(0));
+      xi_st32(XI_PTR(unsigned char *, param_1) + (60), (uint32_t)(0));
       return;
 /* COW_LIFTED END */
 }

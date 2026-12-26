@@ -10,7 +10,6 @@ void call_getKeyboard_stub_b(uint32_t param_1, uint32_t in_eax, uint32_t in_ebx,
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
@@ -18,7 +17,7 @@ void call_getKeyboard_stub_b(uint32_t param_1, uint32_t in_eax, uint32_t in_ebx,
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    getKeyboard(0u, XI_CAST(unsigned char *, 0u), param_1, 7u, (*out_edx), in_esi, in_fswx, in_ebx, in_edi, in_esi, (pnx_esp - 0x8u), 7u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    getKeyboard(0u, XI_CAST(unsigned char *, 0u), param_1, 7u, (*out_edx), in_esi, in_fswx, in_ebx, in_edi, in_esi, (pnx_esp - 0x8u), 7u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
       return;
 /* COW_LIFTED END */
 }

@@ -5,11 +5,13 @@
 #include "config_get_value_10193850.h"
 #include "mouse_wheel_mode_is_camera_1025e070.h"
 
-void CTkMouse_CTkMouse_OnMButtonDown(uint32_t *param_1, uint32_t in_eax, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
+void CTkMouse_CTkMouse_OnMButtonDown(uint32_t *param_1, uint32_t in_eax, uint32_t in_esi, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
+*out_esi = (*out_ecx);
+*out_ebx = 4u;
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
@@ -32,9 +34,9 @@ void CTkMouse_CTkMouse_OnMButtonDown(uint32_t *param_1, uint32_t in_eax, uint32_
 ;
         *(uint8_t *)((char *)(param_1) + 54u) = (uint8_t)(1);
 ;
-        cVar1 = (mouse_wheel_mode_is_camera(&pnx_callee_eax), 0u);
+        cVar1 = (mouse_wheel_mode_is_camera(&pnx_callee_eax), pnx_callee_eax);
         if ((cVar1 != '\0') && (((*(uint8_t *)((char *)(param_1) + 88u)) & 3) == 0)) {
-          iVar2 = (config_get_value(144u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+          iVar2 = (config_get_value(144u, &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
           if (iVar2 != 0) {
             (CTkMouse_ResetMouseMoveCenter(XI_CAST(unsigned char *, in_esi)), 0u);
             *(uint8_t *)((char *)(param_1) + 77u) = (uint8_t)(4);

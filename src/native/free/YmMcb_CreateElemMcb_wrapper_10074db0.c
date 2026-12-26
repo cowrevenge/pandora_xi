@@ -6,7 +6,6 @@
 uint32_t YmMcb_CreateElemMcb_wrapper(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_edx = 0u;
 uint32_t t1;
     uint32_t t2;
     uint32_t t3;
@@ -18,7 +17,7 @@ uint32_t t1;
     t2 = xi_ld32(self + (3416));
     xi_st32(self + (3416), (uint32_t)(t1));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t2), in_edx, &pnx_callee_edx), 0u);
+    (YmTask_fn_100748f0(XI_CAST(struct YmTask *, t2), in_edx, out_edx), 0u);
     t3 = (*out_ecx);
     t4 = xi_ld32(self + (3408));
     xi_st32(XI_PTR(unsigned char *, t3) + (12), (uint32_t)(t4));

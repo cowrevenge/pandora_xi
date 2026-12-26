@@ -33,7 +33,7 @@ uint32_t edi;
             *out_ecx = (uint32_t)(uintptr_t)(self);
             *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-            t2 = (SqmdDMB_TraceDelta(arg1, &pnx_callee_eax), 0u);
+            t2 = (SqmdDMB_TraceDelta(arg1, &pnx_callee_eax), pnx_callee_eax);
             t3 = (*out_ecx);
             t4 = (*out_edx);
             pnx_esp = pnx_sp0_src - 0xcu;

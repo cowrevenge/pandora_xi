@@ -5,7 +5,8 @@
 
 void ntSysGetLastTeller(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
+*out_ecx = (XI_GLOBAL(uint32_t, 0x1066268cu));
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
@@ -13,7 +14,7 @@ void ntSysGetLastTeller(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
     if ((XI_GLOBAL(uint32_t, 0x1066268cu)) == 0) {
         *out_eax = (uint32_t)(0); return;
       }
-      uVar1 = (FsAcquaintanceContainer_getRecvPerson((*out_ecx), 0u, &pnx_callee_eax), 0u);
+      uVar1 = (FsAcquaintanceContainer_getRecvPerson((*out_ecx), 0u, out_eax), (*out_eax));
       *out_eax = (uint32_t)(uVar1); return;
 /* COW_LIFTED END */
 }

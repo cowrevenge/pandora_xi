@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void MogLayout4Menu_OnActive();
+void MogLayout4Menu_OnActive(uint32_t *out_eax);

@@ -28,7 +28,7 @@ double d7;
     t2 = arg_0x8;
     t3 = xi_ld32(XI_PTR(unsigned char *, arg1) + (32));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t4 = (SqMatrixConnect_IsConnected(XI_CAST(uint32_t *, t1), &pnx_callee_eax), 0u);
+    t4 = (SqMatrixConnect_IsConnected(XI_CAST(uint32_t *, t1), &pnx_callee_eax), pnx_callee_eax);
     t5 = (*out_edx);
     if (t4 == 0u)
     {

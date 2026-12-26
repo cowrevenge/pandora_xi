@@ -12,7 +12,6 @@
 
 void SetDefault_9XiWeatherFP9XiWeather_native(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
@@ -74,7 +73,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_eax = t4;
     *out_ecx = t5;
     *out_edx = t6;
-    t7 = (Camera_SetClearColorRGB(t6, t5, t4, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t7 = (Camera_SetClearColorRGB(t6, t5, t4, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t8 = (*out_ecx);
     t9 = (*out_edx);
     t10 = (t7 & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1065ca92u));
@@ -83,7 +82,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_ecx = t11;
     *out_edx = t12;
     pnx_esp = pnx_sp0_src - 0x4u;
-    (SetDefault_9XiWeatherFP9XiWeather_shared_step(t12, t11, t10, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (SetDefault_9XiWeatherFP9XiWeather_shared_step(t12, t11, t10, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t13 = (*out_ecx);
     t14 = (*out_edx);
     *out_eax = (XI_GLOBAL(uint32_t, 0x1065ca94u));
@@ -106,11 +105,11 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         ecx = (XI_GLOBAL(uint32_t, 0x1065cb04u));
         edx = t19;
         pnx_esp = pnx_sp0_src - 0x20u;
-        (XiZone_DestroyChildList(XI_CAST(unsigned char *, ecx), eax, 0u, 0u, edx, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (XiZone_DestroyChildList(XI_CAST(unsigned char *, ecx), eax, 0u, 0u, edx, (pnx_esp - 0x4u), out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t20 = (*out_ecx);
         t21 = (*out_edx);
         *out_edx = t21;
-        t22 = (ZoneMap_GetCurrent(&pnx_callee_eax), 0u);
+        t22 = (ZoneMap_GetCurrent(out_eax), (*out_eax));
         t23 = (*out_edx);
         if (t22 == 0u)
         {
@@ -142,13 +141,13 @@ L_1018b0a3: ;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t26 = (Camera_SetClearColorRGB(0x80u, 0x80u, 0x80u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t26 = (Camera_SetClearColorRGB(0x80u, 0x80u, 0x80u, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t27 = (*out_ecx);
     t28 = (*out_edx);
     *out_ecx = t27;
     *out_edx = t28;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t29 = (SetDefault_9XiWeatherFP9XiWeather_shared_step(0x80u, 0x80u, 0x80u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t29 = (SetDefault_9XiWeatherFP9XiWeather_shared_step(0x80u, 0x80u, 0x80u, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t30 = (*out_ecx);
     t31 = (*out_edx);
     *out_ecx = t30;

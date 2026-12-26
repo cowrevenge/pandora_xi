@@ -8,7 +8,6 @@ uint32_t CYySoundElem_UpdateFromCamera_shared_step(uint32_t pnx_entry, unsigned 
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x34u;
@@ -74,7 +73,7 @@ E_10056187:
     xi_st32(pnx_sp0 + (-52), (uint32_t)(t2));
     *out_eax = t2;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x24u);
-    t3 = (CYySoundElem_UpdateFromCamera_shared_step_inner_step(0u, t2, t1, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), arg2, in_edi, esi, in_fswx, ebp, esi, (pnx_esp - 0x14u), t2, t1, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    t3 = (CYySoundElem_UpdateFromCamera_shared_step_inner_step(0u, t2, t1, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), arg2, in_edi, esi, in_fswx, ebp, esi, (pnx_esp - 0x14u), t2, t1, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u);
     d4 = xi_fpop(pnx_st, pnx_top);
     eax = t3;
     x0 = d4;

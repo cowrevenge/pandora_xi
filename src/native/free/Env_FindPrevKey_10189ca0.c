@@ -13,6 +13,7 @@
 
 void Env_FindPrevKey(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x60u;
 uint32_t eax;
@@ -125,7 +126,7 @@ E_10189cd8:
     xi_st32(pnx_sp0 + (-92), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-44))));
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x50u);
-    t5 = (YmResourceFile_FindResourceUnder(esi, XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-44))), 1u, 0x6f646e69u), 0u);
+    t5 = (YmResourceFile_FindResourceUnder(esi, (uint32_t)(pnx_sp0_src + (uint32_t)(-44)), 1u, 0x6f646e69u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t6 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, t5) + (0)) == 0u)
     {
@@ -144,14 +145,14 @@ E_10189cf3:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x50u);
-    t7 = (Env_FindNextKey_compute_helper(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-28)))), 0u);
+    t7 = (Env_FindNextKey_compute_helper(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-28))), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
     t8 = (*out_edx);
     xi_st32(pnx_sp0 + (-84), (uint32_t)(0xffffffffu));
     xi_st32(pnx_sp0 + (-88), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-92), (uint32_t)(0x3du));
     xi_st32(pnx_sp0 + (-96), (uint32_t)(esi));
     *out_edx = t8;
-    t9 = (XiSkeletonActor_fn_100742b0(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-28))), XI_CAST(uint32_t *, esi), 0x3du, 0u, 0xffffffffu, eax, ebx, (uint32_t)(pnx_sp0_src + (uint32_t)(-28)), esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t9 = (XiSkeletonActor_fn_100742b0(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-28))), XI_CAST(uint32_t *, esi), 0x3du, 0u, 0xffffffffu, ebx, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t10 = (*out_edx);
     xi_st32(pnx_sp0 + (-84), (uint32_t)(0u));
     *out_edx = t10;
@@ -229,7 +230,7 @@ E_10189d68:
     xi_st32(pnx_sp0 + (-84), (uint32_t)(esi));
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x50u);
-    t13 = (WeatherRes_IsTimeKeyName(esi, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t13 = (WeatherRes_IsTimeKeyName(esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
     t14 = (*out_edx);
     if ((uint8_t)t13 == 0u)
     {

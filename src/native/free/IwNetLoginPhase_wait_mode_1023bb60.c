@@ -7,7 +7,6 @@
 
 uint32_t IwNetLoginPhase_wait_mode(uint32_t arg4, uint32_t arg3, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 double d15;
@@ -36,7 +35,7 @@ double d15;
     uint32_t t8;
     uint32_t t9;
     *out_edx = in_edx;
-    LobbyUi_WaitForState1(XI_CAST(unsigned char *, (*out_ecx)), 0u, edx, (pnx_esp - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    LobbyUi_WaitForState1(XI_CAST(unsigned char *, (*out_ecx)), 0u, edx, (pnx_esp - 0x10u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t1 = (*out_edx);
     t2 = arg_0x8;
     t3 = arg_0x4;
@@ -48,7 +47,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t7 = (*out_edx);
     *out_edx = t7;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t8 = LobbyUi_WaitForState1(XI_CAST(unsigned char *, (*out_ecx)), 0u, edx, (pnx_esp - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t8 = LobbyUi_WaitForState1(XI_CAST(unsigned char *, (*out_ecx)), 0u, edx, (pnx_esp - 0x10u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t9 = (*out_edx);
     if ((int32_t)t8 < 0)
     {
@@ -86,7 +85,7 @@ L_1023bbaf: ;
     *out_edx = t14;
     t16 = (XI_GLOBAL(uint32_t, 0x103601bcu));
     pnx_esp = pnx_sp0_src - 0x8u;
-    t17 = (NT_NT_SYS_modeGet(XI_CAST(uint32_t *, t16), &pnx_callee_eax), 0u);
+    t17 = (NT_NT_SYS_modeGet(XI_CAST(uint32_t *, t16), out_eax), (*out_eax));
     t18 = (*out_ecx);
     t19 = (*out_edx);
     if (t17 == esi) goto L_1023bc03;
@@ -97,7 +96,7 @@ L_1023bbaf: ;
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t20 = LobbyUi_WaitForState1(XI_CAST(unsigned char *, (*out_ecx)), 0u, edx, (pnx_esp - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t20 = LobbyUi_WaitForState1(XI_CAST(unsigned char *, (*out_ecx)), 0u, edx, (pnx_esp - 0x10u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t21 = (*out_edx);
     if ((int32_t)t20 >= 0)
     {

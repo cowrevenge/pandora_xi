@@ -30,7 +30,7 @@ uint32_t eax;
 L_1027c72e: ;
     *out_ecx = (uint32_t)(uintptr_t)(self);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (SqMem_AllocZeroed(eax, 4u, 0x103b40ecu, 0x2f4u, 0u, ebx, edi, 0u, (pnx_esp - 0x18u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = (SqMem_AllocZeroed(eax, 4u, 0x103b40ecu, 0x2f4u, 0u, ebx, edi, 0u, (pnx_esp - 0x18u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
     t2 = (*out_ecx);
     if ((int32_t)xi_ld32(XI_PTR(unsigned char *, arg1) + (40)) <= 0)
     {
@@ -48,7 +48,7 @@ L_1027c752: ;
         *out_ecx = ecx;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x4u;
-        t4 = (SqskSkeleton_in_file_sqskSkeleton_shared_step_a(XI_CAST(uint32_t *, t3), &pnx_callee_eax), 0u);
+        t4 = (SqskSkeleton_in_file_sqskSkeleton_shared_step_a(t3, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx)), pnx_callee_eax);
         t5 = (*out_ecx);
         t6 = (*out_edx);
         xi_st32(XI_PTR(unsigned char *, ebx + t6 * 4u), (uint32_t)(t4));

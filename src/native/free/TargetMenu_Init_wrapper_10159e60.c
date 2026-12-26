@@ -8,7 +8,6 @@ void TargetMenu_Init_wrapper(uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *ou
     uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
 *out_esi = 0x10579d38u;
 
@@ -20,7 +19,7 @@ void TargetMenu_Init_wrapper(uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *ou
     this = 0x10579d38u;
       iVar1 = 100;
       do {
-        (TargetMenu_Init(this, 0u, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
+        (TargetMenu_Init(this, 0u, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), pnx_callee_eax);
         this = this + 0x15ac;
         iVar1 = iVar1 + -1;
       } while (iVar1 != 0);

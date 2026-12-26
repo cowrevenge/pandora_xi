@@ -7,7 +7,6 @@
 
 void CTkDrawCtrlButton_ctor(uint32_t param_1, uint32_t param_2, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_edx = 0u;
 *out_esi = (*out_ecx);
 
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -32,7 +31,7 @@ void CTkDrawCtrlButton_ctor(uint32_t param_1, uint32_t param_2, uint32_t in_esi,
       xi_st16(XI_PTR(unsigned char *, param_1) + (58), (uint16_t)(0));
       xi_st32(XI_PTR(unsigned char *, param_1) + (64), (uint32_t)(0));
       xi_st32(XI_PTR(unsigned char *, param_1) + (68), (uint32_t)(0));
-      *out_eax = (CTkDrawCtrlButton_SetMenuCtrlID(XI_CAST(unsigned char *, in_esi), 0u, (*out_edx), &pnx_callee_edx), 0u);
+      *out_eax = (CTkDrawCtrlButton_SetMenuCtrlID(XI_CAST(unsigned char *, in_esi), 0u, (*out_edx), out_edx), 0u);
       xi_st16(XI_PTR(unsigned char *, param_1) + (40), (uint16_t)(0xffff));
       xi_st32(XI_PTR(unsigned char *, param_1) + (32), (uint32_t)(0x3f800000));
       xi_st32(XI_PTR(unsigned char *, param_1) + (28), (uint32_t)(0x3f800000));

@@ -41,7 +41,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     edx = t3;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t4 = (char_is_double_byte_lead(ecx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t4 = (char_is_double_byte_lead(ecx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
     t5 = (*out_edx);
     if (xi_ld8(XI_PTR(unsigned char *, arg1 + esi + t4)) != 0u)
     {

@@ -227,7 +227,7 @@ E_10192029:
                         xi_st32(pnx_sp0 + (-56), (uint32_t)(esi));
                         *out_edx = edx;
                         pnx_esp = pnx_sp0_src - 0x24u;
-                        (CTkMenuCtrlData_Blur4Draw(ecx, esi, eax, edx, 0x1eu, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                        (CTkMenuCtrlData_Blur4Draw(ecx, esi, eax, edx, 0x1eu, esi, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                         t8 = (*out_edx);
                         edx = t8;
                         ebp = xi_ld32(pnx_sp0 + (-16));

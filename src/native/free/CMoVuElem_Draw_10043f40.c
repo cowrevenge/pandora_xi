@@ -32,7 +32,7 @@ uint32_t ebx;
     uint32_t t8;
     uint32_t t9;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (DynVBCtor_ReturnZero(&pnx_callee_eax), 0u);
+    t1 = (DynVBCtor_ReturnZero(&pnx_callee_eax), pnx_callee_eax);
     if (xi_ld32(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + t1 * 0x20u + 4u)) != 0u)
     {
         ebx = t1;
@@ -63,7 +63,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             t7 = (XI_GLOBAL(uint32_t, 0x1047bfa8u));
             t8 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bfa8u))) + (3772))) + (0));
             t9 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bfa8u))) + (3772));
-            t10 = (Gfx_CalcFVFStride(arg4, &pnx_callee_eax), 0u);
+            t10 = (Gfx_CalcFVFStride(arg4, &pnx_callee_eax), pnx_callee_eax);
             t11 = (*out_edx);
             t12 = xi_ld32(XI_PTR(unsigned char *, esi) + (4));
             pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t8) + (332))), 0x10u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(t12), (uint32_t)(uintptr_t)(t9), 0u, (uint32_t)(uintptr_t)(t12), (uint32_t)(uintptr_t)(t10));

@@ -5,7 +5,6 @@
 
 void YmSepRes_set_effect_volume(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -24,7 +23,7 @@ uint32_t eax;
     *out_eax = arg3;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (SqsSeVolumeDirect(arg1, arg3, arg2, eax, (pnx_esp - 0x10u), &pnx_callee_eax), 0u);
+    t1 = (SqsSeVolumeDirect(arg1, arg3, arg2, eax, (pnx_esp - 0x10u), out_eax), (*out_eax));
     t2 = (*out_edx);
     XI_GLOBAL(uint8_t, 0x10463909u) = (uint8_t)(1u);
 ;
@@ -41,7 +40,7 @@ L_10036c3f: ;
         *out_eax = arg1;
         *out_edx = arg3;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t3 = (SqsSeVolumeDirect(arg1, arg3, 0u, eax, (pnx_esp - 0x10u), &pnx_callee_eax), 0u);
+        t3 = (SqsSeVolumeDirect(arg1, arg3, 0u, eax, (pnx_esp - 0x10u), out_eax), (*out_eax));
         t4 = (*out_edx);
         eax = t3;
         edx = t4;

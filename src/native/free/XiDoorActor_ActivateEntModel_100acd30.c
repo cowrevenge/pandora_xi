@@ -29,7 +29,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         t3 = (*out_edx);
         t4 = (uint8_t)-((uint8_t)arg1 != 0u);
         t5 = (t1 & 0xffffff00u) | (t1 & 0x79u) | 0x79u;
-        t6 = (VCalibrate2_fn_10186d60((XI_GLOBAL(uint32_t, 0x10631f24u)), t5, t4, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t6 = (VCalibrate2_fn_10186d60((XI_GLOBAL(uint32_t, 0x10631f24u)), t5, t4, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
         eax = t6;
     }
     return;

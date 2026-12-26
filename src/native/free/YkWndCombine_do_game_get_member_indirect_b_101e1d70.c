@@ -9,7 +9,6 @@
 
 void YkWndCombine_do_game_get_member_indirect_b(unsigned char *self, uint32_t arg1, uint32_t in_af, uint32_t in_cf, uint32_t in_edx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -69,7 +68,7 @@ L_101e1d8a: ;
     t12 = in_sf;
     t13 = in_of;
     *out_edx = t7;
-    t14 = (uint32_t)(uintptr_t)((game_get_member_indirect_b((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), &pnx_callee_eax), 0u));
+    t14 = (uint32_t)(uintptr_t)((game_get_member_indirect_b((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), out_eax), (*out_eax)));
     t15 = (*out_edx);
     *out_cf = in_cf;
     *out_pf = in_pf;

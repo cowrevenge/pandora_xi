@@ -50,7 +50,7 @@ L_10072ca4: ;
             {
                 *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-                (YmResourceFile_Sub(0u, eax, edx, in_esi, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+                (YmResourceFile_Sub(0u, eax, edx, in_esi, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
                 t3 = (*out_edx);
                 eax = 0u;
                 edx = t3;
@@ -61,7 +61,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
                 *out_edx = edx;
                 t1 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
                 pnx_esp = pnx_sp0_src - 0x4u;
-                (YmResourceFile_Sub(0u, eax, edx, in_esi, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+                (YmResourceFile_Sub(0u, eax, edx, in_esi, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
                 t2 = (*out_edx);
                 eax = t1;
                 edx = t2;

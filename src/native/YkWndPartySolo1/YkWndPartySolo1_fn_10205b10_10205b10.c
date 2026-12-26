@@ -6,12 +6,10 @@
 
 void YkWndPartySolo1_fn_10205b10(struct YkWndPartySolo1 *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x2cu;
@@ -47,7 +45,7 @@ L_10205b3d: ;
         *out_ebx = esi + 1u;
         *out_edi = (uint32_t)(uintptr_t)(self);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x30u);
-        (CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, ecx), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), esi + 1u, 1u, 1u, ebx, 0u, edx, (pnx_esp - 0x14u), &pnx_callee_edx), 0u);
+        (CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, ecx), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), esi + 1u, 1u, 1u, ebx, 0u, edx, (pnx_esp - 0x14u), out_edx), 0u);
         if (((self->field_0x2c) & 1u << (xi_ld8(XI_PTR(unsigned char *, 0x10385388u + esi + xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10456a28u))) + (8)) * 5u)) & 0x1fu)) == 0u)
         {
             eax = (self->field_0x2c);
@@ -66,7 +64,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x30u);
             xi_st32(pnx_sp0 + (-44), (uint32_t)(t2));
             *out_eax = t1;
             pnx_esp = pnx_sp0_src - 0x18u;
-            t3 = (YmMenuShape_Draw(0u, XI_CAST(unsigned char *, (self->field_0x34)), t2, t1, 0x80808080u, 0u, 0u, ebx, in_edi, edx, esi, in_fswx, in_ebp, ebx, in_edi, esi, (pnx_esp - 0x18u), 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+            t3 = (YmMenuShape_Draw(0u, XI_CAST(unsigned char *, (self->field_0x34)), t2, t1, 0x80808080u, 0u, 0u, ebx, in_edi, edx, esi, in_fswx, in_ebp, ebx, in_edi, esi, (pnx_esp - 0x18u), 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
             eax = t3;
         }
         if ((int32_t)ebx < (int32_t)((uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, ((uint32_t)(uintptr_t)self->field_0x8)) + (88)) - 1u))

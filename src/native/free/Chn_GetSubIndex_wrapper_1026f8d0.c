@@ -33,7 +33,7 @@ uint32_t eax;
         t2 = arg1 * 0xc0u + (XI_GLOBAL(uint32_t, 0x1099aedcu));
         *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t3 = (Chn_GetSubIndex(XI_CAST(uint32_t *, t2), &pnx_callee_eax), 0u);
+        t3 = (Chn_GetSubIndex(XI_CAST(uint32_t *, t2), &pnx_callee_eax), pnx_callee_eax);
         t4 = (*out_edx);
         xi_st32(XI_PTR(unsigned char *, arg3) + (0), (uint32_t)(t3));
         eax = t3;

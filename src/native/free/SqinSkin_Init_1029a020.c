@@ -3,8 +3,12 @@
 #include "SqinSkin_Init_1029a020.h"
 #include "SqinShape_Reset_102aec70.h"
 
-void SqinSkin_Init(uint32_t param_1, uint32_t in_esi, uint32_t *out_ecx, uint32_t *out_edx)
+void SqinSkin_Init(uint32_t param_1, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
+*out_ecx = 18u;
+*out_eax = 0u;
+*out_edi = in_esi;
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */

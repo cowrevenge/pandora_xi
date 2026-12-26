@@ -2,8 +2,10 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiEvent_CodeReturn_100b0760.h"
 
-void XiEvent_CodeReturn(uint32_t param_1)
+void XiEvent_CodeReturn(uint32_t param_1, uint32_t *out_edx)
 {
+*out_edx = 0u;
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */

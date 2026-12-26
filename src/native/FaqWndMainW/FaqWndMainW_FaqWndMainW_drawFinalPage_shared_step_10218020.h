@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void FaqWndMainW_FaqWndMainW_drawFinalPage_shared_step(uint32_t param_1, uint32_t param_2);
+void FaqWndMainW_FaqWndMainW_drawFinalPage_shared_step(uint32_t param_1, uint32_t param_2, uint32_t *out_esi);

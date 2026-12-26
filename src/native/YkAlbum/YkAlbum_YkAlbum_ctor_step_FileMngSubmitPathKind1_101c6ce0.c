@@ -41,7 +41,7 @@ E_101c6ce0:
     xi_st32(pnx_sp0 + (-20), (uint32_t)(in_edi));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    (YkAlbum_YkAlbum_ctor_step_FileMngSubmitPathKind1_inner_step(XI_PTRP(struct YkAlbum *, self)), 0u);
+    (YkAlbum_YkAlbum_ctor_step_FileMngSubmitPathKind1_inner_step(XI_PTRP(struct YkAlbum *, self), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
     t1 = (*out_edx);
     xi_st32(pnx_sp0 + (-24), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(0u));
@@ -104,7 +104,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
     edx = t5;
 E_101c6d6c:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    (YkAlbum_YkAlbum_ctor_step_FileMngSubmitPathKind1_inner_step(XI_PTRP(struct YkAlbum *, self)), 0u);
+    (YkAlbum_YkAlbum_ctor_step_FileMngSubmitPathKind1_inner_step(XI_PTRP(struct YkAlbum *, self), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
     *out_esi = xi_ld32(pnx_sp0 + (-16));
     *out_edi = xi_ld32(pnx_sp0 + (-20));
     return 4u;
@@ -122,7 +122,7 @@ E_101c6d80:
     edx = t8;
 E_101c6d9b:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    (YkAlbum_YkAlbum_ctor_step_FileMngSubmitPathKind1_inner_step(XI_PTRP(struct YkAlbum *, self)), 0u);
+    (YkAlbum_YkAlbum_ctor_step_FileMngSubmitPathKind1_inner_step(XI_PTRP(struct YkAlbum *, self), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
     *out_esi = xi_ld32(pnx_sp0 + (-16));
     *out_edi = xi_ld32(pnx_sp0 + (-20));
     return 6u;

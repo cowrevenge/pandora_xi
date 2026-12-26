@@ -9,7 +9,6 @@
 
 void XiModelActor_XiModelActor_load_model(struct XiModelActor *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x30u;
 double d10;
@@ -209,7 +208,7 @@ L_100c45d0: ;
     xi_st32(pnx_sp0 + (-36), (uint32_t)(ecx));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x20u;
-    t33 = (YmResourceFile_fn_10072fb0(ecx, &pnx_callee_eax), 0u);
+    t33 = (YmResourceFile_fn_10072fb0(ecx, out_eax), (*out_eax));
     self->field_0x5c4 = (uint32_t)(t33);
 ;
     self->field_0x774 = (void *)(uintptr_t)(4u);
@@ -239,7 +238,7 @@ L_100c460e: ;
         *out_eax = eax;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x20u;
-        t21 = (YmResource_YmResource_GetRootParent(ecx, &pnx_callee_eax), 0u);
+        t21 = (YmResource_YmResource_GetRootParent(ecx, out_eax), (*out_eax));
         t22 = (*out_edx);
         if (t21 == 0u)
         {
@@ -264,7 +263,7 @@ L_100c460e: ;
             *out_eax = xi_ld32(XI_PTR(unsigned char *, t23) + (0));
             *out_edx = t24;
             t25 = xi_ld32(XI_PTR(unsigned char *, t23) + (0));
-            t26 = (YmResourceFile_fn_10072fb0(t25, &pnx_callee_eax), 0u);
+            t26 = (YmResourceFile_fn_10072fb0(t25, out_eax), (*out_eax));
             t27 = (*out_edx);
             self->field_0x5c4 = (uint32_t)(t26);
 ;
@@ -288,7 +287,7 @@ L_100c460e: ;
         *out_eax = xi_ld32(XI_PTR(unsigned char *, t28) + (0));
         *out_edx = t29;
         t30 = xi_ld32(XI_PTR(unsigned char *, t28) + (0));
-        t31 = (YmResourceFile_fn_10072fb0(t30, &pnx_callee_eax), 0u);
+        t31 = (YmResourceFile_fn_10072fb0(t30, out_eax), (*out_eax));
         t32 = (*out_edx);
         self->field_0x5c4 = (uint32_t)(t31);
 ;

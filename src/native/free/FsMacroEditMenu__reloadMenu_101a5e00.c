@@ -29,7 +29,7 @@ uint32_t ebp;
     *out_edx = -((uint8_t)(xi_ld8(XI_PTR(unsigned char *, xi_ld32(self + (24))) + (12)) - 1u) != 0u) & 0xau;
     t1 = xi_ld8(XI_PTR(unsigned char *, xi_ld32(self + (24))) + (12));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (FsMacroEditOne_get_active_modifier_key(XI_CAST(uint32_t *, xi_ld32(self + (24))), &pnx_callee_eax), 0u);
+    t2 = (FsMacroEditOne_get_active_modifier_key(XI_CAST(uint32_t *, xi_ld32(self + (24))), &pnx_callee_eax), pnx_callee_eax);
     t3 = (*out_edx);
     t4 = t3 + (uint32_t)(int8_t)t2;
     *out_edx = t3;

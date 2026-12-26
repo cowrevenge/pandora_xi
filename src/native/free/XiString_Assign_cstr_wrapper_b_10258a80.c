@@ -15,7 +15,7 @@ uint32_t t1;
     xi_st32(self + (12), (uint32_t)(arg3));
     xi_st32(self + (16), (uint32_t)(arg4));
     *out_edx = arg4;
-    (XiString_Assign_cstr((uint32_t)(uintptr_t)(self + 0x14u), 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (XiString_Assign_cstr((uint32_t)(uintptr_t)(self + 0x14u), 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
     t1 = (*out_edx);
     *out_edx = t1;
     return;

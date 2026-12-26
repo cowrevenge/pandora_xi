@@ -66,7 +66,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x5cu);
     xi_st32(pnx_sp0 + (-104), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-88))));
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-88));
     *out_edx = t6;
-    t7 = (vec3_sub(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-88))), XI_CAST(uint32_t *, t4), XI_CAST(uint32_t *, xi_ld32(pnx_sp0 + (-96)))), 0u);
+    t7 = (vec3_sub((uint32_t)(pnx_sp0_src + (uint32_t)(-88)), t4, xi_ld32(pnx_sp0 + (-96)), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t8 = (*out_edx);
     *out_edx = t8;
     t9 = (MathVector_ReturnThis((uint32_t)(pnx_sp0_src + (uint32_t)(-64)), (uint32_t *)(uintptr_t)(out_eax)), 0u);

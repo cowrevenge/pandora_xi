@@ -8,9 +8,10 @@
 void MenuPanels_GetSlotInfo(uint32_t param_1, uint32_t *param_2, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
+*out_eax = param_1;
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
@@ -21,7 +22,7 @@ void MenuPanels_GetSlotInfo(uint32_t param_1, uint32_t *param_2, uint32_t *out_e
     uint32_t uVar5;
     int iVar6;
     iVar2 = MenuPanels_ResolveAlias(XI_CAST(unsigned char *, (*out_ecx)), (*out_eax));
-      iVar3 = MenuPanels_ComputeCount(XI_CAST(unsigned char *, 0x10666ec0u), iVar2, 0, 0, 0, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx);
+      iVar3 = MenuPanels_ComputeCount(XI_CAST(unsigned char *, 0x10666ec0u), iVar2, 0, 0, 0, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, out_edx);
       *(uint32_t *)((char *)(param_2) + 0u) = (uint32_t)(0xffffffff);
 ;
       if (iVar3 < 0) {
@@ -75,8 +76,8 @@ void MenuPanels_GetSlotInfo(uint32_t param_1, uint32_t *param_2, uint32_t *out_e
       }
       uVar5 = 0x78;
     L_10222dc5:
-      iVar3 = MenuPanels_ComputeCount(XI_CAST(unsigned char *, 0x10666ec0u), iVar2, iVar6, uVar5, uVar5, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx);
-      uVar5 = MenuPanels_ComputeDelta(XI_CAST(unsigned char *, 0x10666ec0u), iVar2, iVar6, uVar5, uVar5, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx);
+      iVar3 = MenuPanels_ComputeCount(XI_CAST(unsigned char *, 0x10666ec0u), iVar2, iVar6, uVar5, uVar5, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, out_edx);
+      uVar5 = MenuPanels_ComputeDelta(XI_CAST(unsigned char *, 0x10666ec0u), iVar2, iVar6, uVar5, uVar5, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, out_edx);
       *(uint32_t *)((char *)(param_2) + 0u) = (uint32_t)(uVar5);
 ;
       *out_eax = (uint32_t)(iVar3); return;

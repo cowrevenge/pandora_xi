@@ -12,7 +12,6 @@ void SqhiNode_do_sq_matrix44_copy(unsigned char *self, uint32_t arg1, uint32_t i
 {
     uint32_t pnx_callee_af = 0u;
     uint32_t pnx_callee_cf = 0u;
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_of = 0u;
     uint32_t pnx_callee_pf = 0u;
     double pnx_callee_st = 0.0;
@@ -77,7 +76,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
         *out_ecx = ecx;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-        (SqMatrixConnect_SetIdentity(0x109a27a8u, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (SqMatrixConnect_SetIdentity(0x109a27a8u, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t5 = (*out_ecx);
         t6 = (*out_edx);
         ecx = t5;
@@ -181,7 +180,7 @@ L_1029209d: ;
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x0u;
-    t21 = (SqhiNode_do_sq_matrix44_copy(XI_CAST(unsigned char *, (*out_ecx)), esi, 0u, 0u, in_edi, edx, esi, 0u, pf, sf, zf, 0u, 0u, 0u, pf, sf, zf, (pnx_esp - 0x10u), &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), 0u);
+    t21 = (SqhiNode_do_sq_matrix44_copy(XI_CAST(unsigned char *, (*out_ecx)), esi, 0u, 0u, in_edi, edx, esi, 0u, pf, sf, zf, 0u, 0u, 0u, pf, sf, zf, (pnx_esp - 0x10u), &pnx_callee_af, &pnx_callee_cf, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), (*out_eax));
     t22 = (*out_ecx);
     t23 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, esi) + (112)) != 0u)

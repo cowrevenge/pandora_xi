@@ -8,7 +8,6 @@ uint32_t FsTextBuffer_do_memmove(unsigned char *self, uint32_t arg1, uint32_t in
     uint32_t pnx_callee_df = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -48,7 +47,7 @@ L_101b4cc9: ;
     t1 = (uint32_t)(uintptr_t)(ecx + (uint32_t)(uintptr_t)(self) + 2u);
     *out_ecx = ecx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    fn_10314a10(0u, t1, (uint32_t)(uintptr_t)(ecx + (uint32_t)(uintptr_t)(self)), eax - ecx, in_df, eax, ecx, in_edi, in_esi, (pnx_esp - 0x10u), &pnx_callee_df, &pnx_callee_ebp, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    fn_10314a10(0u, t1, (uint32_t)(uintptr_t)(ecx + (uint32_t)(uintptr_t)(self)), eax - ecx, in_df, eax, ecx, in_edi, in_esi, (pnx_esp - 0x10u), &pnx_callee_df, &pnx_callee_ebp, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     t2 = (*out_ecx);
     xi_st16(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + xi_ld32(self + (456))), (uint16_t)((uint16_t)arg1));
     goto L_101b4cf6;

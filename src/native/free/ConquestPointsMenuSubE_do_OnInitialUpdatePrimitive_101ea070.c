@@ -6,7 +6,6 @@
 
 void ConquestPointsMenuSubE_do_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -29,7 +28,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t3 = (*out_edx);
     *out_ecx = t2;
     *out_edx = t3;
-    t4 = (get_font_by_index(4u, &pnx_callee_eax), 0u);
+    t4 = (get_font_by_index(4u, out_eax), (*out_eax));
     t5 = (*out_ecx);
     t6 = (*out_edx);
     if (t4 == 0u)
@@ -50,7 +49,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     }
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t9 = (get_font_by_index(2u, &pnx_callee_eax), 0u);
+    t9 = (get_font_by_index(2u, out_eax), (*out_eax));
     if (t9 != 0u)
     {
         eax = t9;

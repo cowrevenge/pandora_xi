@@ -2,8 +2,14 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "MenuPanels_InitFieldsDTo38_1021eeb0.h"
 
-void MenuPanels_InitFieldsDTo38(uint32_t param_1)
+void MenuPanels_InitFieldsDTo38(uint32_t param_1, uint32_t in_ecx, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
+*out_eax = in_ecx;
+*out_edx = 0u;
+*out_esi = 4294967293u;
+*out_eax = (uint32_t)(param_1);
+*out_edx = (uint32_t)(0x0u);
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */

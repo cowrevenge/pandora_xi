@@ -84,7 +84,7 @@ E_10034bf1:
         (KzObject_fn_10027340(XI_CAST(uint32_t *, t9), XI_CAST(uint32_t *, ebp - 0x18u), XI_CAST(uint32_t *, t8)), 0u);
         t11 = (*out_edx);
         t12 = esi * 0x40u + (XI_GLOBAL(uint32_t, 0x1045ec20u));
-        (KzObject_fn_10027d10(XI_CAST(struct KzObject *, edi + (XI_GLOBAL(uint32_t, 0x1045ec20u))), t12, ebx, edi, esi, (pnx_esp - 0x8u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (KzObject_fn_10027d10(XI_CAST(struct KzObject *, edi + (XI_GLOBAL(uint32_t, 0x1045ec20u))), t12, ebx, edi, esi, (pnx_esp - 0x8u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
         t13 = arg_0x4;
         xi_st32(XI_PTR(unsigned char *, 0x1045ec28u + ebx * 4u), (uint32_t)(1u));
         arg_0x4 = (uint32_t)(t13 + 0x1eu);

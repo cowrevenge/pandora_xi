@@ -294,7 +294,7 @@ E_10217c21:
     pnx_esp = pnx_sp0_src - 0x10u;
     t18 = FDtXiGetGmNoticeFile();
     t19 = (*out_edx);
-    t20 = (FaqWndMainW_OpenWindow_step_ctor(edi, esi, 0u, t18, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t20 = (FaqWndMainW_OpenWindow_step_ctor(edi, esi, 0u, t18, esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     XI_GLOBAL(uint32_t, 0x104e170cu) = (uint32_t)(t20);
 ;
     *out_ebx = in_ebx;

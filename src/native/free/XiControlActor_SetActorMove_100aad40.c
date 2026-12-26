@@ -103,7 +103,7 @@ E_100aadc6:
     *out_eax = eax;
     *out_edx = arg2;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x48u);
-    t14 = (uint32_t)(uintptr_t)((vec3_scale_inplace((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x120u), arg2), 0u));
+    t14 = (uint32_t)(uintptr_t)((vec3_scale_inplace((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x120u), arg2, (uint32_t *)(uintptr_t)(out_eax)), 0u));
     t15 = (*out_edx);
     eax = t14;
     edx = t15;

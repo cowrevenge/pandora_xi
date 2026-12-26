@@ -6,6 +6,23 @@ You are not asked to write or change any of this code.
 
 Say "the user" when you write about the person who owns this machine.
 
+## 0. THE RULE: only true 64-bit code counts
+
+The goal is a true 64-bit system, proven. A unit that still depends on 32-bit addresses is BOXED and is not
+progress, also when the judge says gold. `tools/pnx_true64.py` decides, from the code:
+
+- The score is `gold_true64` in `notes/true64.json`, first line of the panel. Report that number and no other as
+  progress. `gold_boxed` is named separately and never added to it.
+- The farm judges only true 64-bit units, the GPU lane repairs only true 64-bit units, and an edit that adds 32-bit
+  code is refused before it is compiled. Few rows are left under this rule. **An idle farm is correct.** Do not
+  switch the rule off to keep the machine busy (`"true64_only"` in `tools/pnx_engine.json`), only the user does that.
+- `notes/true64.tsv`: one line per unit, those that need least first, with what it needs.
+  `python tools/pnx_true64.py unit 100a45f0` shows the lines in one unit.
+- `types/pointers64.csv`: what is held in a 32-bit number and is really a pointer. It is the work list for the types.
+- Do not write units by hand to raise the number. The generator has to write them from real types; that comes as a drop.
+
+What the scan cannot see: a pointer that is only copied around in 32-bit numbers and that no unit uses as an address.
+
 ## 1. What runs now
 
 Three things run at the same time, all day. None of them is you.
@@ -149,6 +166,7 @@ Installed by this drop. `tools/` and `notes/` are tracked by git; `build/` is lo
 | `tools/pnx_ai.py` | the repair lane and its CPU trial judges |
 | `tools/pnx_objcache.py` | the shared object cache |
 | `tools/pnx_render.py` | renders every unit that is not gold to the generator's fixed point, builds the board, restarts the engine |
+| `tools/pnx_true64.py` | THE RULE: which units are true 64-bit, what the others need |
 | `tools/pnx_tune.py` | finds the fastest number of requests at once per model server; log `notes/gpu_tune.tsv` |
 | `tools/pnx_lock.py` | one process per slot, held by the operating system |
 | `tools/pnx_git.py` | add, commit, push. Main only. Never pull, reset, stash, rebase, force |

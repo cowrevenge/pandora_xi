@@ -8,7 +8,6 @@
 
 void sqshUtil_WeldVertices(uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t arg_0x18, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 double d1;
@@ -58,12 +57,12 @@ double d1;
     *out_eax = eax;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t3 = (SqMem_AllocZeroed(t2, 4u, 0x103bfebcu, 0x57u, ebp, ebx, edi, esi, (pnx_esp - 0x18u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t3 = (SqMem_AllocZeroed(t2, 4u, 0x103bfebcu, 0x57u, ebp, ebx, edi, esi, (pnx_esp - 0x18u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t4 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, arg5) + (0), (uint32_t)(t3));
     *out_ecx = arg5;
     pnx_esp = pnx_sp0_src - 0x24u;
-    t5 = (SqMem_AllocZeroed(t2, 4u, 0x103bfebcu, 0x58u, ebp, ebx, edi, esi, (pnx_esp - 0x18u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t5 = (SqMem_AllocZeroed(t2, 4u, 0x103bfebcu, 0x58u, ebp, ebx, edi, esi, (pnx_esp - 0x18u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t6 = (*out_ecx);
     if ((int32_t)t2 <= 0)
     {
@@ -143,7 +142,7 @@ L_102b413b: ;
     *out_eax = ebx - loc_10;
     *out_edx = arg4;
     pnx_esp = pnx_sp0_src - 0x20u;
-    t11 = (SqMem_AllocZeroed(ebx - loc_10, 0xcu, 0x103bfebcu, 0x79u, ebp, ebx, edi, esi, (pnx_esp - 0x18u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t11 = (SqMem_AllocZeroed(ebx - loc_10, 0xcu, 0x103bfebcu, 0x79u, ebp, ebx, edi, esi, (pnx_esp - 0x18u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t12 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, arg3) + (0), (uint32_t)(t11));
     if ((int32_t)ebx <= 0)
@@ -191,11 +190,11 @@ L_102b41eb: ;
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x28u;
-    t17 = sqMemFree(ebp, 0x103bfebcu, 0x86u, in_df, (pnx_esp - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t17 = sqMemFree(ebp, 0x103bfebcu, 0x86u, in_df, (pnx_esp - 0x10u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t18 = (*out_edx);
     *out_edx = t18;
     pnx_esp = pnx_sp0_src - 0x28u;
-    t19 = sqMemFree(arg1, 0x103bfebcu, 0x87u, in_df, (pnx_esp - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t19 = sqMemFree(arg1, 0x103bfebcu, 0x87u, in_df, (pnx_esp - 0x10u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t20 = (*out_edx);
     *out_edx = t20;
     return;

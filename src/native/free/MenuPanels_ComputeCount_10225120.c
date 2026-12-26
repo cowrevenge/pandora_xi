@@ -37,7 +37,7 @@ double d10;
     t1 = xi_ld16(XI_PTR(unsigned char *, arg1 * 0x30u + ecx + 8u));
     *out_edx = t1;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (uint32_t)(uintptr_t)((MenuPanels_FindByteIndex((uint32_t)(uintptr_t)(self), t1, &pnx_callee_eax), 0u));
+    t2 = (uint32_t)(uintptr_t)((MenuPanels_FindByteIndex((uint32_t)(uintptr_t)(self), t1, &pnx_callee_eax), pnx_callee_eax));
     t3 = (*out_ecx);
     t4 = (*out_edx);
     if (t2 == 0xffu) goto L_1022520e;

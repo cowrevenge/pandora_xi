@@ -6,7 +6,6 @@
 void CTkMenuMng_fn_10126480(struct CTkMenuMng *self, uint32_t arg1, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -14,7 +13,7 @@ uint32_t eax;
     uint32_t t1;
     uint32_t t2;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = CTkMenuMng_fn_101263b0(XI_PTRP(struct CTkMenuMng *, self), 0u, 0u, 0u, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_edx);
+    t1 = CTkMenuMng_fn_101263b0(XI_PTRP(struct CTkMenuMng *, self), 0u, 0u, 0u, (pnx_esp - 0x4u), &pnx_callee_eax, out_edx);
     if (((uint32_t)(uintptr_t)self->field_0x0) != 0u)
     {
         eax = t1;

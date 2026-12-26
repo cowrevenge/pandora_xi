@@ -115,7 +115,7 @@ E_102b3e8d:
         *out_ecx = ecx;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x14u;
-        t14 = (sqmoChannel_get_key_ptr(XI_CAST(uint32_t *, arg1), ebp, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t14 = (sqmoChannel_get_key_ptr(arg1, ebp, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
         t15 = (*out_ecx);
         t16 = (*out_edx);
         xi_st32(pnx_sp0 + (-24), (uint32_t)(t14));

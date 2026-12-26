@@ -55,7 +55,7 @@ E_10146258:
         t2 = xi_ld32(self + (276));
         *out_ecx = t2;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-        (mojishadow(t2, t1, (uint32_t)(uintptr_t)(self + 0x94u), eax, 0x80808080u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (mojishadow(t2, t1, (uint32_t)(uintptr_t)(self + 0x94u), eax, 0x80808080u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t3 = (*out_ecx);
         ecx = t3;
     }
@@ -83,7 +83,7 @@ E_10146289:
         *out_eax = t5;
         *out_edx = t4;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t6 = (uint32_t)(uintptr_t)((mojishadow(t5, t4, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x11cu), eax, 0x80808080u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t6 = (uint32_t)(uintptr_t)((mojishadow(t5, t4, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x11cu), eax, 0x80808080u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
         t7 = (*out_edx);
         eax = t6;
         edx = t7;

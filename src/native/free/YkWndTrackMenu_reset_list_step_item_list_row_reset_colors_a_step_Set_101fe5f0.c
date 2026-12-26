@@ -6,7 +6,6 @@
 
 void YkWndTrackMenu_reset_list_step_item_list_row_reset_colors_a_step_Set(unsigned char *self, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t t1;
@@ -24,7 +23,7 @@ uint32_t t1;
     t1 = xi_ld32(self + (4));
     t2 = xi_ld32(self + (12));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t3 = (get_font_by_index(4u, &pnx_callee_eax), 0u);
+    t3 = (get_font_by_index(4u, out_eax), (*out_eax));
     t4 = t2 + t1 * 0x54u;
     t5 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t3) + (0))) + (636));
     *out_eax = t5;

@@ -90,7 +90,7 @@ L_102ae1d2: ;
         xi_stf32(pnx_sp0 + (-24), (float)((float)d8));
         d9 = (double)(float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, d7 * d7) * d7);
         xi_stf32(pnx_sp0 + (-20), (float)((float)d9));
-        t10 = (game_in_file_sqshCurves_a_step_sq_vec3_copy_a_inner_step(t4, arg2 - 3u, &pnx_callee_eax), 0u);
+        t10 = (game_in_file_sqshCurves_a_step_sq_vec3_copy_a_inner_step(t4, arg2 - 3u, &pnx_callee_eax), pnx_callee_eax);
         xi_st32(pnx_sp0 + (-76), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-32))));
         xi_st32(pnx_sp0 + (-80), (uint32_t)(t10));
         xi_st32(pnx_sp0 + (-84), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));

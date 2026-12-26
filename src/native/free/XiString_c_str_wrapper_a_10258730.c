@@ -12,7 +12,7 @@ void XiString_c_str_wrapper_a(unsigned char *self, uint32_t arg4, uint32_t arg1,
     uint32_t pnx_callee_edx = 0u;
 uint32_t t1;
 
-    t1 = (uint32_t)(uintptr_t)((XiString_c_str((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xcu), &pnx_callee_eax), 0u));
+    t1 = (uint32_t)(uintptr_t)((XiString_c_str((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xcu), &pnx_callee_eax), pnx_callee_eax));
     TargetMenuSubB_do_IsTypeOne(arg3, arg1, arg2, arg3, arg4, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x18u), &pnx_callee_ecx, &pnx_callee_edx);
     return;
 }

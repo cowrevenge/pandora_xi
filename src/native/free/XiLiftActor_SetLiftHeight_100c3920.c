@@ -8,7 +8,6 @@
 
 void XiLiftActor_SetLiftHeight(unsigned char *self, uint32_t arg1, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x50u;
@@ -27,7 +26,7 @@ uint32_t edx;
     xi_st32(pnx_sp0 + (-72), (uint32_t)(in_edi));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x54u);
-    t1 = (uint32_t)(uintptr_t)((XiLiftActor_GetModelNum((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u));
+    t1 = (uint32_t)(uintptr_t)((XiLiftActor_GetModelNum((uint32_t)(uintptr_t)(self), out_eax), (*out_eax)));
     t2 = (*out_edx);
     if ((int32_t)t1 <= 0)
     {
@@ -49,7 +48,7 @@ L_100c3932: ;
     t4 = (uint32_t)(uintptr_t)((XiLiftActor_SetLiftMatrix((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), esi, (uint32_t)(pnx_sp0_src + (uint32_t)(-64)), 0u, (pnx_esp - 0xcu), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
     t5 = (*out_edx);
     *out_edx = t5;
-    t6 = (uint32_t)(uintptr_t)((XiLiftActor_GetModelNum((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u));
+    t6 = (uint32_t)(uintptr_t)((XiLiftActor_GetModelNum((uint32_t)(uintptr_t)(self), out_eax), (*out_eax)));
     t7 = (*out_edx);
     if ((int32_t)(esi + 1u) < (int32_t)t6)
     {

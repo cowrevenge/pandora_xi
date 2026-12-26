@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void CYyObject_fn_1016fc90(uint32_t *param_1);
+void CYyObject_fn_1016fc90(uint32_t *param_1, uint32_t *out_eax);

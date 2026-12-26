@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void recv_0x064_inner_step(uint32_t param_1, uint32_t param_2, uint32_t param_3);
+void recv_0x064_inner_step(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t *out_ecx, uint32_t *out_edx);

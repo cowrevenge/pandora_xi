@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void YmScheduler_fn_1001e050(uint32_t param_1, uint32_t param_2);
+void YmScheduler_fn_1001e050(uint32_t param_1, uint32_t param_2, uint32_t *out_eax);

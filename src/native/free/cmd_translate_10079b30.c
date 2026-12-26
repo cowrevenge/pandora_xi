@@ -6,7 +6,6 @@
 
 uint32_t cmd_translate(unsigned char *self, uint32_t arg3, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -39,12 +38,12 @@ L_10079b46: ;
     ecx = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x103551e0u))) + (8))) + (1)));
         t4 = (in_edx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, eax) + (0));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t5 = cmd_translate_inner_step(XI_CAST(unsigned char *, ecx), t4, eax, t4, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        t5 = cmd_translate_inner_step(XI_CAST(unsigned char *, ecx), t4, eax, t4, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t6 = (*out_edx);
         t7 = (t6 & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x103551e0u))) + (8))) + (1));
         t8 = (XI_GLOBAL(uint32_t, 0x103551e0u));
         pnx_esp = pnx_sp0_src - 0x4u;
-        t9 = cmd_translate_inner_step(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t8) + (8))), t7, t8, t7, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        t9 = cmd_translate_inner_step(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t8) + (8))), t7, t8, t7, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t10 = (*out_edx);
         eax = t9;
         edx = t10;
@@ -72,7 +71,7 @@ L_10079b6f: ;
 L_10079b74: ;
         t1 = (ecx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, eax) + (0));
         pnx_esp = pnx_sp0_src - 0x8u;
-        t2 = cmd_translate_inner_step(XI_CAST(unsigned char *, t1), t1, eax, edx, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        t2 = cmd_translate_inner_step(XI_CAST(unsigned char *, t1), t1, eax, edx, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t3 = (*out_edx);
         eax = t2;
         edx = t3;
@@ -83,7 +82,7 @@ L_10079bdc: ;
     *out_edx = edx;
     t13 = (XI_GLOBAL(uint32_t, 0x103551e0u));
     pnx_esp = pnx_sp0_src - 0x4u;
-    t14 = send_0x02B_translate(XI_CAST(unsigned char *, (*out_ecx)), esi, t12, eax, 0x10079d40u, 0u, (pnx_esp - 0x18u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t14 = send_0x02B_translate(XI_CAST(unsigned char *, (*out_ecx)), esi, t12, eax, 0x10079d40u, 0u, (pnx_esp - 0x18u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t15 = (*out_edx);
     if ((uint8_t)t14 != 0u)
     {

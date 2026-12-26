@@ -20,7 +20,7 @@ uint32_t t1;
     t3 = -((uint8_t)t1 != 0u) & arg3;
     *out_edx = arg3;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t4 = (item_info_format_imbue_puzzle_line_step_ntGameTimeGet_shared_step_b(t2, t3, &pnx_callee_eax), 0u);
+    t4 = (item_info_format_imbue_puzzle_line_step_ntGameTimeGet_shared_step_b(t2, t3, &pnx_callee_eax), pnx_callee_eax);
     t5 = (*out_edx);
     *out_edx = t5;
     return t4;

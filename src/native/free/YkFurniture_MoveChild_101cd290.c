@@ -24,6 +24,6 @@ uint32_t t1;
     t3 = xi_ld32(self + (24));
     t4 = (uint32_t)(int8_t)xi_ld8(self + (6));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (YkFurniture_SetPosInt((unsigned char *)(uintptr_t)(uintptr_t)(self), t4, t1, t3, arg2 + t2, 0u, 0u, (pnx_esp - 0x14u), t4, arg2 + t2, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (YkFurniture_SetPosInt((unsigned char *)(uintptr_t)(uintptr_t)(self), t4, t1, t3, arg2 + t2, 0u, 0u, (pnx_esp - 0x14u), t4, arg2 + t2, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), pnx_callee_eax);
     return;
 }

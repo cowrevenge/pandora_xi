@@ -8,7 +8,6 @@
 
 void menu_mp_fn_10143af0(struct menu_mp *self, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x30u;
 uint32_t eax;
@@ -59,7 +58,7 @@ L_10143b18: ;
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x34u);
-    t2 = menu_mp_fn_10141c20(t1, eax, &pnx_callee_eax);
+    t2 = menu_mp_fn_10141c20(t1, eax, out_eax);
     t3 = (*out_ecx);
     t4 = (*out_edx);
     if ((uint16_t)t2 == 0u)

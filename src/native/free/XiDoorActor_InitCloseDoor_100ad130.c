@@ -59,7 +59,7 @@ L_100ad17b: ;
     xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-4))));
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-4));
     pnx_esp = pnx_sp0_src - 0xcu;
-    t2 = (YmResourceFile_FindResourceUnder((uint32_t)(uintptr_t)(xi_ld32(self + (0))), XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-4))), 7u, edi), 0u);
+    t2 = (YmResourceFile_FindResourceUnder((uint32_t)(uintptr_t)(xi_ld32(self + (0))), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), 7u, edi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
     t3 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, t2) + (0)) == 0u)
     {

@@ -32,7 +32,7 @@ uint32_t eax;
             edx = edx + 1u;
             *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (uint32_t)(uintptr_t)((YmResourceFile_FindFile((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u));
+    t1 = (uint32_t)(uintptr_t)((YmResourceFile_FindFile((uint32_t)(uintptr_t)(self), &pnx_callee_eax), pnx_callee_eax));
             t2 = (*out_edx);
             eax = t1;
             edx = t2;

@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void CTkInputCtrl_Init(uint32_t *param_1, uint32_t in_esi, uint32_t *out_edx);
+void CTkInputCtrl_Init(uint32_t *param_1, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi);

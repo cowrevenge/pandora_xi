@@ -70,7 +70,7 @@ void CTkItemData_do_do_GetEntryPtr_a_f(uint32_t param_1, uint32_t in_ebp, uint32
       xi_st32(XI_PTR(unsigned char *, param_1) + (5352), (uint32_t)(param_1 + 0x334));
       xi_st32(XI_PTR(unsigned char *, param_1) + (5356), (uint32_t)(param_1 + 0x330));
       xi_st32(XI_PTR(unsigned char *, param_1) + (5360), (uint32_t)(param_1 + 0x14af));
-      (CTkItemData_do_GetEntryPtr_a(0u, 0u, param_1, param_1 + 0xec, 1, in_ebp, in_ebx, in_edi, (in_esi + 5295u), in_esi, in_zf, in_edi, in_esi, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+      (CTkItemData_do_GetEntryPtr_a(0u, 0u, param_1, param_1 + 0xec, 1, in_ebp, in_ebx, in_edi, (in_esi + 5295u), in_esi, in_zf, in_edi, in_esi, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), pnx_callee_eax);
       xi_st32(XI_PTR(unsigned char *, param_1) + (5400), (uint32_t)(param_1 + 0xd8));
       return;
 /* COW_LIFTED END */

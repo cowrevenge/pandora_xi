@@ -3,9 +3,10 @@
 #include "XiEvent_XiEvent_flush_pending_frame_100bd0e0.h"
 #include "XiEvent_XiEvent_reset_frame_stack_100b38a0.h"
 
-void XiEvent_XiEvent_flush_pending_frame(uint32_t param_1, uint32_t *out_eax, uint32_t *out_edx)
+void XiEvent_XiEvent_flush_pending_frame(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
+*out_ebx = (*out_ecx);
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
@@ -13,7 +14,7 @@ void XiEvent_XiEvent_flush_pending_frame(uint32_t param_1, uint32_t *out_eax, ui
     uint32_t puVar2;
     uint32_t puVar3;
     if ((int8_t)xi_ld8(XI_PTR(unsigned char *, param_1) + (603)) != '\0') {
-        (XiEvent_XiEvent_reset_frame_stack(param_1, &pnx_callee_eax), 0u);
+        (XiEvent_XiEvent_reset_frame_stack(param_1, out_eax), (*out_eax));
         if ((int16_t)xi_ld16(XI_PTR(unsigned char *, param_1) + (548)) != 0xff) {
           xi_st16(XI_PTR(unsigned char *, param_1) + (600), (uint16_t)(0));
           puVar2 = (uint32_t)(param_1 + 0x224);

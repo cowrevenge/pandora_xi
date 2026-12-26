@@ -9,10 +9,9 @@ uint32_t acos_fragment(uint32_t p1, uint32_t p2, uint32_t p3, uint32_t p4, uint3
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
 *out_edx = 0x103CFFE0u;
-    return fn_1031ddeb(0u, XI_CAST(unsigned char *, (*out_ecx)), p1, p2, p3, p4, in_ebx, (pnx_esp - 0x14u), p1, p2, p3, p4, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx);
+    return fn_1031ddeb(0u, XI_CAST(unsigned char *, (*out_ecx)), p1, p2, p3, p4, in_ebx, (pnx_esp - 0x14u), p1, p2, p3, p4, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), out_edx);
     return 0u;
 }

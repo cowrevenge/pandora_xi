@@ -6,9 +6,7 @@
 void sqmdModelValidate(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
 *out_eax = param_1;
 
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -17,13 +15,13 @@ void sqmdModelValidate(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax
     uint32_t uVar1;
     uVar1 = xi_ld32(XI_PTR(unsigned char *, param_1) + (168));
       if ((uVar1 & 1) == 0) {
-        *out_eax = sq_debug_printf(272316316u, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-        uVar1 = sq_debug_printf(272316488u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        *out_eax = sq_debug_printf(272316316u, (pnx_esp - 0x10u), out_eax, &pnx_callee_ecx, out_edx);
+        uVar1 = sq_debug_printf(272316488u, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx, out_edx);
         *out_eax = (uint32_t)(uVar1 & 0xffffff00); return;
       }
       if ((uVar1 & 2) == 0) {
-        *out_eax = sq_debug_printf(272316316u, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-        uVar1 = sq_debug_printf(272316444u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        *out_eax = sq_debug_printf(272316316u, (pnx_esp - 0x10u), out_eax, &pnx_callee_ecx, out_edx);
+        uVar1 = sq_debug_printf(272316444u, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx, out_edx);
         *out_eax = (uint32_t)(uVar1 & 0xffffff00); return;
       }
       *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)((((uint32_t)((uVar1 >> 8)) & 0xffffffu) << 8 | ((uint32_t)(0xff) & 0xffu))) & 0xffu)); return;

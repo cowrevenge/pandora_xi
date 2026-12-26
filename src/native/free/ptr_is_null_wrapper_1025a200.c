@@ -80,7 +80,7 @@ E_1025a234:
     }
 E_1025a23a:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    (ptr_is_null(XI_CAST(uint32_t *, ecx), &pnx_callee_eax), 0u);
+    (ptr_is_null(XI_CAST(uint32_t *, ecx), &pnx_callee_eax), pnx_callee_eax);
     *out_esi = in_esi;
     *out_edi = in_edi;
     return;

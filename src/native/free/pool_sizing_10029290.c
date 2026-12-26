@@ -148,7 +148,7 @@ E_1002932b:
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x30u;
-    t11 = (YmDataMcb_SysInit_wrapper_d(t10, edi - 0x80u, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t11 = (YmDataMcb_SysInit_wrapper_d(t10, edi - 0x80u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t12 = (*out_ecx);
     t13 = (*out_edx);
     xi_st32(pnx_sp0 + (-60), (uint32_t)(0x9fff80u));

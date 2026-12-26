@@ -15,7 +15,7 @@ void AtelIdle_open_content_time_menu_step_ResetHelpAndTitle_thunk_inner_step(uin
 ;
       *(uint32_t *)((char *)(param_1) + 20u) = (uint32_t)(0x5a);
 ;
-    pnx_tail_1013a010_10139f90((uint32_t)(uintptr_t)(XI_CAST(unsigned char *, (*out_ecx))), (uint32_t)(uintptr_t)(in_eax), (uint32_t)(uintptr_t)(0u), (uint32_t)(uintptr_t)((*out_edx)), (uint32_t)(uintptr_t)(pnx_esp), (uint32_t)(uintptr_t)(&pnx_callee_eax));
+      (TargetMenu_TickHelp(XI_CAST(unsigned char *, (*out_ecx)), in_eax, 0u, (*out_edx), pnx_esp, &pnx_callee_eax), pnx_callee_eax);
     return;
       return;
 /* COW_LIFTED END */

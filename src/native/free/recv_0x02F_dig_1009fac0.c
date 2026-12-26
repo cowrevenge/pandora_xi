@@ -28,7 +28,7 @@ uint32_t eax;
     t1 = xi_ld16(XI_PTR(unsigned char *, arg3) + (8));
     *out_ecx = t1;
     *out_edx = arg3;
-    t2 = (spell_id_is_valid(t1, &pnx_callee_eax), 0u);
+    t2 = (spell_id_is_valid(t1, &pnx_callee_eax), pnx_callee_eax);
     t3 = (*out_ecx);
     t4 = (*out_edx);
     if ((uint8_t)t2 != 0u)

@@ -18,7 +18,7 @@ void png_destroy_struct_2(unsigned char *self, uint32_t arg1, uint32_t arg2, uin
         if (arg2 == 0u)
         {
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x270u);
-            (fn_10312eed((unsigned char *)(uintptr_t)(uintptr_t)(self), arg1, in_ebp, 0u, 0u, in_edx, 0u, 0u, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+            (fn_10312eed((unsigned char *)(uintptr_t)(uintptr_t)(self), arg1, in_ebp, 0u, 0u, in_edx, 0u, 0u, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
         }
         else
         {

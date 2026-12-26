@@ -364,7 +364,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xb8u);
     xi_st32(pnx_sp0 + (-192), (uint32_t)(arg1));
     *out_edx = t51;
     pnx_esp = pnx_sp0_src - 0xb0u;
-    t52 = (YkWndMapMain_fn_101c8c50(arg1, ebx, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t52 = (YkWndMapMain_fn_101c8c50(arg1, ebx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
     t53 = (*out_edx);
     if (xi_ld32(pnx_sp0 + (-152)) == t52)
     {

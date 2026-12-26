@@ -58,7 +58,7 @@ L_1018ed03: ;
     esi = t1;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t3 = (FsBufferedLog_pager_is_loaded(ecx, esi, &pnx_callee_eax), 0u);
+    t3 = (FsBufferedLog_pager_is_loaded(ecx, esi, &pnx_callee_eax), pnx_callee_eax);
     t4 = (*out_ecx);
     t5 = (*out_edx);
     if ((uint8_t)t3 == 0u)
@@ -69,7 +69,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         {
             *out_edx = esi - 2u;
             pnx_esp = pnx_sp0_src - 0x8u;
-            (FsBufferedLog_pager_unload(ecx, esi - 2u, 0u, 0u, esi, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            (FsBufferedLog_pager_unload(ecx, esi - 2u, 0u, 0u, esi, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
             t6 = (*out_edx);
             edx = t6;
         }

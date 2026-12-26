@@ -193,7 +193,7 @@ E_10024100:
         *out_eax = t14;
         *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-48));
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4cu);
-        t15 = (vec3_sub(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-48))), XI_CAST(uint32_t *, t14), XI_CAST(uint32_t *, ebx)), 0u);
+        t15 = (vec3_sub((uint32_t)(pnx_sp0_src + (uint32_t)(-48)), t14, ebx, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t16 = (*out_ecx);
         eax = t15;
         ecx = t16;

@@ -51,7 +51,7 @@ E_1026f287:
 E_1026f292:
             *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-            (Mdl_SetChannelActive(0u, XI_CAST(unsigned char *, ecx), esi, 0u, arg1, esi, esi, (pnx_esp - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            (Mdl_SetChannelActive(0u, XI_CAST(unsigned char *, ecx), esi, 0u, arg1, esi, esi, (pnx_esp - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
             t1 = (*out_ecx);
             t2 = (*out_edx);
             ecx = t1;

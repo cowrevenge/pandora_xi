@@ -20,7 +20,7 @@ uint32_t eax;
     uint32_t t2;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (CTkItemData_GetItemDataMenber_wrapper_shared_step(&pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = (CTkItemData_GetItemDataMenber_wrapper_shared_step(&pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
     t2 = (*out_edx);
     if ((int32_t)t1 <= 0)
     {
@@ -54,10 +54,10 @@ L_10142918: ;
     edx = edx + 1u;
 L_10142924: ;
     pnx_esp = pnx_sp0_src - 0x8u;
-    (YkWndList_SetCurPos(XI_CAST(unsigned char *, ecx), 0u, 0u, 0u, eax, 0u, 0u, edi, (*out_edx), esi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (YkWndList_SetCurPos(XI_CAST(unsigned char *, ecx), 0u, 0u, 0u, eax, 0u, 0u, edi, (*out_edx), esi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
     return;
 L_10142930: ;
     pnx_esp = pnx_sp0_src - 0x8u;
-    (YkWndList_SetCurPos(XI_CAST(unsigned char *, ecx), edx, 0u, 0u, eax, 0u, 0u, edi, (*out_edx), esi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (YkWndList_SetCurPos(XI_CAST(unsigned char *, ecx), edx, 0u, 0u, eax, 0u, 0u, edi, (*out_edx), esi, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
     return;
 }

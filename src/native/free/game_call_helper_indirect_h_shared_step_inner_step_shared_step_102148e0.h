@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void game_call_helper_indirect_h_shared_step_inner_step_shared_step(uint32_t param_1, uint32_t param_2);
+void game_call_helper_indirect_h_shared_step_inner_step_shared_step(uint32_t param_1, uint32_t param_2, uint32_t *out_esi);

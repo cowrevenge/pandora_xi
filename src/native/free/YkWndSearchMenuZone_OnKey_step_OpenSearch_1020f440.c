@@ -106,7 +106,7 @@ E_1020f490:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t12 = (YkWndSearchMenuZone_OnKey_step_OpenSearch_inner_step(XI_CAST(uint32_t *, esi), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t12 = (YkWndSearchMenuZone_OnKey_step_OpenSearch_inner_step(esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t13 = (*out_ecx);
     t14 = (*out_edx);
     *out_edx = t14;

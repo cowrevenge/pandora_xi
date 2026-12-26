@@ -7,7 +7,6 @@
 
 uint32_t XiZone_KillAction(unsigned char *self, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 const unsigned char *arg0_addr = pnx_sp0 + (4);
@@ -37,7 +36,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
        The callee is stdcall and pops 3 words.
        Arguments in source order are: edx, 7, eax.
     */
-    *out_eax = SqsSePlay(XI_CAST(unsigned char *, (*out_ecx)), edx, 7u, eax, 0u, 0u, 0u, 0u, (pnx_esp - 0x10u), &pnx_callee_edx);
+    *out_eax = SqsSePlay(XI_CAST(unsigned char *, (*out_ecx)), edx, 7u, eax, 0u, 0u, 0u, 0u, (pnx_esp - 0x10u), out_edx);
 
     /*
        The callee may have modified the first stack argument slot,
@@ -91,7 +90,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_ecx = ecx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
 
-    *out_eax = (Scheduler_Kill(XI_CAST(unsigned char *, ecx), edx, arg_0xc, edx, (pnx_esp - 0xcu), &pnx_callee_edx), 0u);
+    *out_eax = (Scheduler_Kill(XI_CAST(unsigned char *, ecx), edx, arg_0xc, edx, (pnx_esp - 0xcu), out_edx), 0u);
 
     /*
        The original ends with ret 0xc.  The final eax and edx are

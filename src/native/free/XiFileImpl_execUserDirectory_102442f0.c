@@ -11,7 +11,6 @@
 uint32_t XiFileImpl_execUserDirectory(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_df = 0u;
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -290,7 +289,7 @@ L_10244496: ;
         ecx = (ecx & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10669091u));
         *out_edx = arg1;
         pnx_esp = pnx_sp0_src - 0xcu;
-        (XiFileImpl_execUserDirectory_step_Checksum(0u, arg2, ebp, in_ebx, edi, edx, esi, ebp, in_ebx, edi, esi, (pnx_esp - 0xcu), arg2, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        (XiFileImpl_execUserDirectory_step_Checksum(0u, arg2, ebp, in_ebx, edi, edx, esi, ebp, in_ebx, edi, esi, (pnx_esp - 0xcu), arg2, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
         t16 = (*out_edx);
         edx = t16;
     }
@@ -338,12 +337,12 @@ L_102444c8: ;
         t23 = (*out_edx);
         *out_edx = t23;
         pnx_esp = pnx_sp0_src - 0xcu;
-        t24 = (XiFileImpl_wraps_Swap16(XI_CAST(unsigned char *, t22), arg2, edx, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t24 = (XiFileImpl_wraps_Swap16(XI_CAST(unsigned char *, t22), arg2, edx, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t25 = (*out_ecx);
         t26 = (*out_edx);
         *out_edx = t26;
         pnx_esp = pnx_sp0_src - 0x1cu;
-        (XiFileImpl_stamp_md5_into_header(arg2, ebp, esi, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (XiFileImpl_stamp_md5_into_header(arg2, ebp, esi, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t27 = (*out_edx);
         edx = t27;
     }

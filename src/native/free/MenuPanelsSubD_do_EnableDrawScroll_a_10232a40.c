@@ -9,7 +9,6 @@
 
 void MenuPanelsSubD_do_EnableDrawScroll_a(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -40,7 +39,7 @@ uint32_t eax;
         *out_ecx = (uint32_t)(uintptr_t)(self);
         *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t1 = (MenuPanelsSubD_test_global_indirect(&pnx_callee_eax), 0u);
+        t1 = (MenuPanelsSubD_test_global_indirect(out_eax), (*out_eax));
         t2 = (*out_ecx);
         t3 = (*out_edx);
         if ((uint8_t)t1 == 0u)
@@ -55,7 +54,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             *out_ecx = ecx;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x4u;
-            t4 = MenuPanelsSubD_do_GetItemDataMenber(0u, arg1 - 0x2000u, arg1 - 0x2000u, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_edi, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, &pnx_callee_esi);
+            t4 = MenuPanelsSubD_do_GetItemDataMenber(0u, arg1 - 0x2000u, arg1 - 0x2000u, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_edi, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, &pnx_callee_esi);
             t5 = (*out_ecx);
             t6 = (*out_edx);
             if ((uint8_t)t4 != 0u)
@@ -69,7 +68,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
                 edx = t6;
                 *out_edx = edx;
                 pnx_esp = pnx_sp0_src - 0x4u;
-                t7 = recv_do_gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 0u, arg1, edx, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+                t7 = recv_do_gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 0u, arg1, edx, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
                 t8 = (*out_edx);
                 t9 = (XI_GLOBAL(uint32_t, 0x10668ed0u));
                 XI_GLOBAL(uint32_t, 0x10668edcu) = (uint32_t)(0u);

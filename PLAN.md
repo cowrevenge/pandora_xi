@@ -44,6 +44,11 @@ Machine work end to end. The only step that needs care is step 1, everything aft
 5. **Renderer.** RENDERER.md.
 6. **Assets.** HD pack by file number, retail fallback, HD on by default. Spec: docs/STEP6_ASSETS.md.
 
+## The 64-bit rule
+Only true 64-bit units count (RULES.md, first rule). `notes/true64.tsv` says what every unit still needs and
+`types/pointers64.csv` lists every parameter, global and field that holds a pointer in a 32-bit number. Steps 1 and 2
+are done when both lists are empty. The boxed build is a test reference only, never the product and never a stage of it.
+
 ## Board
 Same rule as the disassembly: proven and guessed are two numbers. Progress is counted in judged native units
 until the 64-bit build boots, then in what boots and plays.

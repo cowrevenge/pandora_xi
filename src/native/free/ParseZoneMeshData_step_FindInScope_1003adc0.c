@@ -57,7 +57,7 @@ L_1003adf1: ;
     }
     edx = t4;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t5 = (uint32_t)(uintptr_t)((TexMgr_GetField8((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u));
+    t5 = (uint32_t)(uintptr_t)((TexMgr_GetField8((uint32_t)(uintptr_t)(self), &pnx_callee_eax), pnx_callee_eax));
     if (xi_ld32(XI_PTR(unsigned char *, t5) + (0)) == 0u)
     {
         ecx = xi_ld32(XI_PTR(unsigned char *, t5) + (0));

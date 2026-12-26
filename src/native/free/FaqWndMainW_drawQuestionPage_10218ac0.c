@@ -937,7 +937,7 @@ E_1021941a:
     xi_st32(pnx_sp0 + (-208), (uint32_t)(t174));
     *out_edx = t174;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xccu);
-    (FaqWndMainW_FaqWndMainW_drawFinalPage_shared_step((uint32_t)(uintptr_t)(self), t174), 0u);
+    (FaqWndMainW_FaqWndMainW_drawFinalPage_shared_step((uint32_t)(uintptr_t)(self), t174, &pnx_callee_esi), 0u);
     t175 = (*out_edx);
     if ((XI_GLOBAL(uint32_t, 0x104e1d4cu)) == 0u)
     {

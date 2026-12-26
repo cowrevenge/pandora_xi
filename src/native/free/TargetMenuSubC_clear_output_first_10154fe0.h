@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void TargetMenuSubC_clear_output_first(uint32_t *param_1, uint32_t *out_eax);
+void TargetMenuSubC_clear_output_first(uint32_t param_1, uint32_t *out_eax);

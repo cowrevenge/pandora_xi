@@ -258,7 +258,7 @@ E_10299139:
         *out_ecx = t14;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-        t15 = (sqgxTextureClamp(t14), 0u);
+        t15 = (sqgxTextureClamp(t14, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
         t16 = (*out_ecx);
         t17 = (*out_edx);
         eax = t15;

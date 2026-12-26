@@ -170,13 +170,13 @@ E_100acc58:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(7u));
     xi_st32(pnx_sp0 + (-32), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-4))));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t14 = (YmResourceFile_FindResourceUnder(xi_ld32(XI_PTR(unsigned char *, arg1) + (0)), XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-4))), 7u, 0x6e65706fu), 0u);
+    t14 = (YmResourceFile_FindResourceUnder(xi_ld32(XI_PTR(unsigned char *, arg1) + (0)), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), 7u, 0x6e65706fu, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     xi_st32(pnx_sp0 + (-24), (uint32_t)(0x736f6c63u));
     t15 = xi_ld32(XI_PTR(unsigned char *, t14) + (0));
     xi_st32(self + (2180), (uint32_t)(t15));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(7u));
     xi_st32(pnx_sp0 + (-32), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
-    t16 = (YmResourceFile_FindResourceUnder(xi_ld32(XI_PTR(unsigned char *, arg1) + (0)), XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(4))), 7u, 0x736f6c63u), 0u);
+    t16 = (YmResourceFile_FindResourceUnder(xi_ld32(XI_PTR(unsigned char *, arg1) + (0)), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 7u, 0x736f6c63u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     eax = t16;
 L_100acce0: ;
 E_100acce0:

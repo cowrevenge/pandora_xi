@@ -61,7 +61,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     pnx_esp = pnx_sp0_src - 0x4u;
     *out_eax = pnx_gcall_at(pnx_esp, 0x10153180u, 0x0u, 0u, 0u, 0u, 6u, (uint32_t)(uintptr_t)(eax), 0x100u, 0xau, 0x72u, 1u, (uint32_t)(uintptr_t)(esi + 2u));
     t8 = (*out_edx);
-    *out_eax = pnx_gcall(0x10210e30u, 0x0u, 0u, 0u, 0u, 7u, 0x10204e00u, 0u, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x10664400u))), 0u, 0u, 1u, 0u);
+    *out_eax = menu_holdtime_fn_10210e30(XI_CAST(struct menu_holdtime *, (XI_GLOBAL(uint32_t, 0x10664520u))), 0x10204e00u, 0u, (XI_GLOBAL(uint32_t, 0x10664400u)), 0u, 0u, 1u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, esi, 0u, 0u, 0u, 0u, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
     return;
 L_10204eb7: ;
     pnx_esp = pnx_sp0_src - 0x4u;

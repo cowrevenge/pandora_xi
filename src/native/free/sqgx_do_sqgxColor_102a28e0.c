@@ -142,7 +142,7 @@ E_102a298a:
     *out_edx = edx;
     t15 = xi_ld32(XI_PTR(unsigned char *, ebp) + (36));
     pnx_esp = pnx_sp0_src - 0x4cu;
-    t16 = (sqgxMatrixCamera(t14, eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t16 = (sqgxMatrixCamera(t14, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t17 = (*out_ecx);
     t18 = (*out_edx);
     eax = t16;

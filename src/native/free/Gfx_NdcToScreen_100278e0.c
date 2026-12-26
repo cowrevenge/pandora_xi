@@ -14,7 +14,7 @@ double d4;
     uint32_t t2;
     uint32_t t3;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (CAcc_fn_10009e00((XI_GLOBAL(uint32_t, 0x1045666cu)), &pnx_callee_eax), 0u);
+    t1 = (CAcc_fn_10009e00((XI_GLOBAL(uint32_t, 0x1045666cu)), &pnx_callee_eax), pnx_callee_eax);
     t2 = xi_ld32(XI_PTR(unsigned char *, t1) + (8)) >> 1u;
     t3 = xi_ld32(XI_PTR(unsigned char *, t1) + (12)) >> 1u;
     d4 = xi_fr(pnx_fcw, (double)(int32_t)t2 * xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (0)) + (double)(XI_GLOBAL(float, 0x1032961cu))));

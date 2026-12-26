@@ -63,7 +63,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x60u);
                 *out_ecx = (XI_GLOBAL(uint32_t, 0x106643e0u));
                 t4 = (XI_GLOBAL(uint32_t, 0x106643e0u));
                 pnx_esp = pnx_sp0_src - 0x40u;
-                t5 = (focus_target_command_string(t4, &pnx_callee_eax), 0u);
+                t5 = (focus_target_command_string(t4, &pnx_callee_eax), pnx_callee_eax);
                 t6 = (*out_ecx);
                 xi_st32(pnx_sp0 + (-72), (uint32_t)(t5));
                 xi_st32(pnx_sp0 + (-76), (uint32_t)(0x10385488u));

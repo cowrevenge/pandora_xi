@@ -26,7 +26,7 @@ uint32_t eax;
     uint32_t t9;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
-    t1 = (search_menu_get_string_id(arg2, &pnx_callee_eax), 0u);
+    t1 = (search_menu_get_string_id(arg2, &pnx_callee_eax), pnx_callee_eax);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 == 0u)
@@ -64,7 +64,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
                 *out_ecx = ecx;
                 *out_edx = edx;
                 pnx_esp = pnx_sp0_src - 0xcu;
-                (YkWndSearchList_do_search_menu_get_string_id_shared_step(arg1, edi, &pnx_callee_eax), 0u);
+                (YkWndSearchList_do_search_menu_get_string_id_shared_step(arg1, edi, &pnx_callee_eax), pnx_callee_eax);
                 t8 = (*out_ecx);
                 t9 = (*out_edx);
                 ecx = t8;

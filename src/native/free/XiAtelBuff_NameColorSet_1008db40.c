@@ -596,7 +596,7 @@ E_1008de89:
 E_1008de95:
     *out_eax = eax + 4u;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t33 = (uint32_t)(uintptr_t)((YmCameraManager_YmCameraManager_wraps_PossibleCollisionSphere(eax + 4u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u), eax, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t33 = (uint32_t)(uintptr_t)((YmCameraManager_YmCameraManager_wraps_PossibleCollisionSphere(eax + 4u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u), (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
     d34 = xi_fpop(pnx_st, pnx_top);
     if (!(d34 < (double)(XI_GLOBAL(float, 0x1032d6bcu)))) goto L_1008e0c2;
 E_1008deb6:

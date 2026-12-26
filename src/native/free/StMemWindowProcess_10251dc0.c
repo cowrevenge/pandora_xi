@@ -10,7 +10,6 @@
 
 uint32_t StMemWindowProcess(uint32_t arg1, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -231,7 +230,7 @@ L_10251f7a: ;
 L_10251dfd: ;
     *out_edx = in_edx;
     pnx_esp = pnx_sp0_src - 0xcu;
-    (StMemWindowScroll(arg1, 0xffffffffu, in_edi, in_esi, (pnx_esp - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_esi), 0u);
+    (StMemWindowScroll(arg1, 0xffffffffu, in_edi, in_esi, (pnx_esp - 0x10u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_esi), (*out_eax));
     t2 = (*out_edx);
     edx = t2;
     goto L_10251e0f;
@@ -244,7 +243,7 @@ L_10251e07: ;
     goto L_10251e0f;
 L_10251e40: ;
     pnx_esp = pnx_sp0_src - 0x8u;
-    (StMemWindowScroll(arg1, 1u, in_edi, in_esi, (pnx_esp - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_esi), 0u);
+    (StMemWindowScroll(arg1, 1u, in_edi, in_esi, (pnx_esp - 0x10u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_esi), (*out_eax));
     goto L_10251e52;
 L_10251e4a: ;
     pnx_esp = pnx_sp0_src - 0x4u;
@@ -253,7 +252,7 @@ L_10251e4a: ;
 L_10251e8c: ;
     t5 = 1u - xi_ld32(XI_PTR(unsigned char *, arg1) + (48));
     pnx_esp = pnx_sp0_src - 0x8u;
-    (StMemWindowScroll(arg1, t5, in_edi, in_esi, (pnx_esp - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_esi), 0u);
+    (StMemWindowScroll(arg1, t5, in_edi, in_esi, (pnx_esp - 0x10u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_esi), (*out_eax));
     goto L_10251eb0;
 L_10251e9f: ;
     t6 = 1u - xi_ld32(XI_PTR(unsigned char *, arg1) + (40));
@@ -264,7 +263,7 @@ L_10251ef3: ;
     t9 = xi_ld32(XI_PTR(unsigned char *, arg1) + (48)) - 1u;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x8u;
-    (StMemWindowScroll(arg1, t9, in_edi, in_esi, (pnx_esp - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_esi), 0u);
+    (StMemWindowScroll(arg1, t9, in_edi, in_esi, (pnx_esp - 0x10u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_esi), (*out_eax));
     t10 = (*out_edx);
     edx = t10;
     goto L_10251f0b;

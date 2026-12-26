@@ -90,7 +90,7 @@ E_1007d941:
 E_1007d94b:
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    *out_eax = pnx_gcall(0x1020c3e0u, 0x5u, (uint32_t)(uintptr_t)(eax), 0u, (uint32_t)(uintptr_t)(edx), 0u);
+    *out_eax = YkWndSearchList_fn_1020c3e0(eax, edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     t3 = (*out_edx);
     *out_edx = t3;
     return arg3;
@@ -132,7 +132,7 @@ E_1007d984:
 E_1007d98e:
     t13 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x103551e0u))) + (8));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    *out_eax = pnx_gcall(0x1020c410u, 0x5u, (uint32_t)(uintptr_t)((*out_eax)), 0u, (uint32_t)(uintptr_t)(t13), 1u, (uint32_t)(uintptr_t)(t13));
+    *out_eax = YkWndSearchList_YkWndSearchList_wraps_AddMsg(t13, (*out_eax), t13, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
     t14 = (*out_edx);
     *out_edx = t14;
     return arg3;

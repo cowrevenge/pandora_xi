@@ -6,12 +6,11 @@
 
 uint32_t XiSkeletonActor_set_weapon_visible(uint32_t edx, uint32_t in_ecx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t ecx = in_ecx;
     /* 1002c730: call 0x1002b5a0 */
-    const uint32_t eax = (XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack(ecx, &pnx_callee_eax), 0u);
+    const uint32_t eax = (XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack(ecx, out_eax), (*out_eax));
 
     /* 1002c735: mov ecx, dword ptr [eax] */
     ecx = xi_ld32(XI_PTR(unsigned char *, eax) + (0));

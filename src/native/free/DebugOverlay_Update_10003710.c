@@ -66,7 +66,7 @@ uint32_t eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x34u);
     t1 = (uint32_t)(uintptr_t)((InputDevices_DrawActorAxes(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_ebp, in_ebx, edi, esi, in_ebp, in_ebx, edi, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
     t2 = (*out_edx);
-    *out_eax = (uint32_t)(uintptr_t)((pnx_gcall(0x10003b60u, 0x2u, 0u, (uint32_t)(uintptr_t)((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self))), 0u, 0u), 0u));
+    *out_eax = (uint32_t)(uintptr_t)((Debug_DrawTextTable(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_ebp, in_ebx, edi, esi, in_ebp, in_ebx, edi, esi, (pnx_esp - 0x4u), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
     *out_ebx = in_ebx;
     return;
 L_10003741: ;

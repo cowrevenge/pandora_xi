@@ -90,7 +90,7 @@ L_100872db: ;
             {
                 *out_edx = edx;
                 pnx_esp = pnx_sp0_src - 0x4u;
-                (Help_wraps_help_message_table_get(XI_CAST(unsigned char *, ecx + 0x20u), 0x80000000u, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                (Help_wraps_help_message_table_get(XI_CAST(unsigned char *, ecx + 0x20u), 0x80000000u, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
                 t10 = (*out_ecx);
                 t11 = (*out_edx);
                 ecx = t10;
@@ -177,7 +177,7 @@ L_10087384: ;
         {
             *out_edx = edx;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-            (Help_wraps_help_message_table_get_a(XI_CAST(unsigned char *, ecx + 0x20u), 0x40000000u, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            (Help_wraps_help_message_table_get_a(XI_CAST(unsigned char *, ecx + 0x20u), 0x40000000u, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
             t19 = (*out_edx);
             if ((XI_GLOBAL(uint32_t, 0x105781f8u)) != 0u)
             {

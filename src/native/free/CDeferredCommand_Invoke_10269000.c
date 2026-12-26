@@ -5,7 +5,6 @@
 
 uint32_t CDeferredCommand_Invoke(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -59,7 +58,7 @@ L_10269019: ;
     xi_st32(pnx_sp0 + (-72), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x48u));
     *out_eax = t1;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x6cu);
-    t2 = (uint32_t)(uintptr_t)(CBaseDispatch_GetTypeInfo(0u, XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-44))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x48u), t1, 0u, 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-44)), ebx, edi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x48u), in_esi, ebp, edi, in_esi, (pnx_esp - 0x18u), (uint32_t)(pnx_sp0_src + (uint32_t)(-44)), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    t2 = (uint32_t)(uintptr_t)(CBaseDispatch_GetTypeInfo(0u, XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-44))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x48u), t1, 0u, 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-44)), ebx, edi, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x48u), in_esi, ebp, edi, in_esi, (pnx_esp - 0x18u), (uint32_t)(pnx_sp0_src + (uint32_t)(-44)), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
     t3 = (*out_edx);
     if ((int32_t)t2 < 0)
     {

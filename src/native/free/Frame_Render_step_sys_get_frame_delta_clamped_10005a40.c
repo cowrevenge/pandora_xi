@@ -1326,7 +1326,7 @@ E_10005cd2:
             *out_eax = eax;
             *out_edx = edx;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1a0u);
-            t42 = (Cell_ClearByte(0x104e1c40u, loc_1a4), 0u);
+            t42 = (Cell_ClearByte(0x104e1c40u, loc_1a4, (uint32_t *)(uintptr_t)(out_eax)), 0u);
             t43 = (*out_edx);
             eax = t42;
             edx = t43;
@@ -1340,7 +1340,7 @@ E_10005cb7:
             *out_eax = eax;
             *out_edx = edx;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1a0u);
-            t38 = (Cell_ClearByte(0x104e1c40u, loc_1a4), 0u);
+            t38 = (Cell_ClearByte(0x104e1c40u, loc_1a4, (uint32_t *)(uintptr_t)(out_eax)), 0u);
             t39 = (*out_edx);
             eax = t38;
             edx = t39;
@@ -1349,7 +1349,7 @@ E_10005cbc:
             *out_eax = eax;
             *out_edx = edx;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1a0u);
-            t40 = (Cell_SetFlagBit8(0x104e1c40u, esi), 0u);
+            t40 = (Cell_SetFlagBit8(0x104e1c40u, esi, (uint32_t *)(uintptr_t)(out_eax)), 0u);
             t41 = (*out_edx);
             eax = t40;
             edx = t41;
@@ -1403,7 +1403,7 @@ E_10005de9:
         *out_ebx = ebx;
         *out_eax = eax;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1a0u);
-        t77 = pnx_gcall(0x101b29f0u, 0x1u, (uint32_t)(uintptr_t)(eax), 0u, 0u, 1u, 0x1bu);
+        t77 = FsTextInput_fn_101b29f0((XI_GLOBAL(uint32_t, 0x10662d40u)), XI_CAST(struct FsTextInput *, 0x1bu), 0u, cf, in_df, eax, ebp, ebx, edi, esi, of, pf, sf, zf, ebp, ebx, edi, esi, (pnx_esp - 0xcu), 0x1bu, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t78 = (*out_edx);
         eax = t77;
         edx = t78;
@@ -2194,7 +2194,7 @@ E_10005e00:
     *out_ebx = ebx;
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1a0u);
-    t79 = pnx_gcall(0x101b29f0u, 0x1u, (uint32_t)(uintptr_t)(eax), 0u, 0u, 1u, 0xdu);
+    t79 = FsTextInput_fn_101b29f0((XI_GLOBAL(uint32_t, 0x10662d40u)), XI_CAST(struct FsTextInput *, 0xdu), 0u, cf, in_df, eax, ebp, ebx, edi, esi, of, pf, sf, zf, ebp, ebx, edi, esi, (pnx_esp - 0xcu), 0xdu, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t80 = (*out_edx);
     eax = t79;
     edx = t80;

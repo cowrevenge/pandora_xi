@@ -76,7 +76,7 @@ E_102f1b36:
 E_102f1b50:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
 
-        (D3DX_png_build_gamma_table(0u, esi, in_eax, ebx, edi, (*out_edx), esi, in_fswx, of, pf, sf, zf, ebx, edi, esi, (pnx_esp - 0x8u), esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        (D3DX_png_build_gamma_table(0u, esi, in_eax, ebx, edi, (*out_edx), esi, in_fswx, of, pf, sf, zf, ebx, edi, esi, (pnx_esp - 0x8u), esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
         loc_18 = esi;
 E_102f1b56:
         if (edi == 3u)

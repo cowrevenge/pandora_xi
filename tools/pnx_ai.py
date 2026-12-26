@@ -427,6 +427,12 @@ def check_candidate(old, new, proto):
             return 'the edit adds %s (rule 2)' % label
     if cn.count('{') != cn.count('}'):
         return 'braces do not balance'
+    sys.path.insert(0, HERE)
+    import pnx_true64                                            # noqa: E402
+    worse = pnx_true64.adds_box(old, new)
+    if worse:
+        return ('the edit adds 32-bit code (%s). UNIT must be true 64-bit: no address kept in a 32-bit number, no '
+                'fixed address, no byte offsets into an object' % worse)
     return None
 
 
@@ -625,12 +631,15 @@ class Lane:
                 for c in callees:
                     waiting_on[c] = waiting_on.get(c, 0) + 1
         n_ready = n_blocked = 0
+        sys.path.insert(0, HERE)
+        import pnx_true64                                        # noqa: E402
+        box = pnx_true64.boxed_units(60) if pnx_true64.only_true64() else ()
         for e, (t_raw, raw, r_tier, r_why) in raws.items():
             v = {'tier': r_tier, 'why': r_why}
             if 'COWDIFF PASS' in raw[:40] or r_tier not in ('fail', 'noisy') or r_why not in REPAIRABLE:
                 continue
             up = us.get(e)
-            if not up:
+            if not up or e in box:                               # THE RULE: a boxed unit is not worth a repair
                 continue
             try:
                 st = os.stat(up)

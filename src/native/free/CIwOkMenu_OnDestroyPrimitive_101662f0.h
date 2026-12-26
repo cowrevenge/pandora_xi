@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void CIwOkMenu_OnDestroyPrimitive(uint32_t *param_1);
+void CIwOkMenu_OnDestroyPrimitive(uint32_t *param_1, uint32_t *out_eax);

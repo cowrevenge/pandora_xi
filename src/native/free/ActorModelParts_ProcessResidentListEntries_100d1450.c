@@ -7,7 +7,6 @@
 
 void ActorModelParts_ProcessResidentListEntries(unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -47,7 +46,7 @@ uint32_t eax;
             xi_st32(pnx_sp0 + (-8), (uint32_t)(arg1));
             *out_eax = arg1;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0xcu);
-    t1 = (uint32_t)(uintptr_t)((CXiActor_SpawnResourceGenerators(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, in_ebp, in_ebx, edi, edx, esi, in_fswx, in_ebp, esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
+    t1 = (uint32_t)(uintptr_t)((CXiActor_SpawnResourceGenerators(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, in_ebp, in_ebx, edi, edx, esi, in_fswx, in_ebp, esi, (pnx_esp - 0x8u), out_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
             t2 = (*out_edx);
             eax = t1;
             edx = t2;
@@ -93,7 +92,7 @@ L_100d1483: ;
                         eax = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, esi) + (32));
                         *out_edx = edx;
                         pnx_esp = pnx_sp0_src - 0x8u;
-                        t8 = YmResource_AddRef_wrapper(XI_CAST(unsigned char *, esi), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+                        t8 = YmResource_AddRef_wrapper(XI_CAST(unsigned char *, esi), out_eax, (uint32_t *)(uintptr_t)(out_edx));
                         t9 = (*out_edx);
                         eax = t8;
                         edx = t9;

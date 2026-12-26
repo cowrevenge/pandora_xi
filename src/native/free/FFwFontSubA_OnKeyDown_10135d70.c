@@ -10,10 +10,8 @@
 void FFwFontSubA_OnKeyDown(uint32_t param_1, uint32_t param_2, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
 *out_edx = param_1;
 
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -23,20 +21,20 @@ void FFwFontSubA_OnKeyDown(uint32_t param_1, uint32_t param_2, uint32_t pnx_sp0_
     switch((short)param_1) {
       case 1:
       case 2:
-        *out_eax = FFwFontSubA_OnKeyDown_inner_step(XI_CAST(uint32_t *, param_1), (*out_eax), (pnx_esp - 0x8u), &pnx_callee_ecx, &pnx_callee_edx);
+        *out_eax = FFwFontSubA_OnKeyDown_inner_step(XI_CAST(uint32_t *, param_1), (*out_eax), (pnx_esp - 0x8u), &pnx_callee_ecx, out_edx);
         return;
       case 3:
       case 4:
-        *out_eax = (FFwFontSubA_OnKeyDown_step_moveCursor(XI_CAST(unsigned char *, (*out_ecx)), param_1, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx), 0u);
+        *out_eax = (FFwFontSubA_OnKeyDown_step_moveCursor(XI_CAST(unsigned char *, (*out_ecx)), param_1, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx), (*out_eax));
         break;
       case 5:
-        *out_eax = (FFwFontSubA_OnKeyDown_step_ClipCursor(XI_CAST(unsigned char *, (*out_ecx)), param_2, 0u, (*out_edx), (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx), 0u);
+        *out_eax = (FFwFontSubA_OnKeyDown_step_ClipCursor(XI_CAST(unsigned char *, (*out_ecx)), param_2, 0u, (*out_edx), (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx), (*out_eax));
         return;
       case 6:
-        *out_eax = FFwFontSubA_wraps_assign_next_row_index_a(XI_CAST(uint32_t *, (*out_ecx)), (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+        *out_eax = FFwFontSubA_wraps_assign_next_row_index_a(XI_CAST(uint32_t *, (*out_ecx)), (pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, out_edx);
         return;
       case 8:
-        *out_eax = (FFwFontSubA_wraps_assign_next_row_index(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx), (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        *out_eax = (FFwFontSubA_wraps_assign_next_row_index(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx), (pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
         return;
       }
       return;

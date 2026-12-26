@@ -2,8 +2,13 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndMapMain_RenameMark_101f8e30.h"
 
-void YkWndMapMain_RenameMark(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t *param_4)
+void YkWndMapMain_RenameMark(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t *param_4, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx)
 {
+*out_eax = param_2;
+*out_edx = param_3;
+*out_edx = 0u;
+*out_edi = (*out_eax);
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */

@@ -7,7 +7,6 @@
 
 uint32_t send_0x05B_eventend_b(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -24,7 +23,7 @@ uint32_t eax;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    t1 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 0x5bu, 0u, 0u, (*out_ecx), 0u, edx, edx, 0x5bu, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t1 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 0x5bu, 0u, 0u, (*out_ecx), 0u, edx, edx, 0x5bu, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     if (t1 == 0u)
     {
         eax = t1;
@@ -41,7 +40,7 @@ uint32_t eax;
     *out_edx = t3;
     t4 = (XI_GLOBAL(uint16_t, 0x10485f7cu));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t5 = (net_get_pending_tag_count(&pnx_callee_eax), 0u);
+    t5 = (net_get_pending_tag_count(out_eax), (*out_eax));
     t6 = (*out_ecx);
     t7 = (*out_edx);
     xi_st16(XI_PTR(unsigned char *, t6) + (18), (uint16_t)((uint16_t)t5));
@@ -53,7 +52,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         *out_ecx = ecx;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t8 = (net_get_pending_tag_buffer(&pnx_callee_eax), 0u);
+        t8 = (net_get_pending_tag_buffer(out_eax), (*out_eax));
         t9 = (*out_ecx);
         t10 = (*out_edx);
         xi_st32(XI_PTR(unsigned char *, t9) + (8), (uint32_t)(t8));

@@ -29,7 +29,7 @@ uint32_t eax;
 E_1002b390:
     xi_st32(pnx_sp0 + (-16), (uint32_t)(in_esi));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t1 = (Skel_get_first_entry_data((pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t1 = (Skel_get_first_entry_data((pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
     eax = t1;
 E_1002b39e:
     t2 = xi_ld32(XI_PTR(unsigned char *, arg1 * 0x12u + eax + 6u));

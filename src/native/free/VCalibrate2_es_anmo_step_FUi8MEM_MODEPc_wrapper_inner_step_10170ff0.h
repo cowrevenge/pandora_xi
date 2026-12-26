@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void VCalibrate2_es_anmo_step_FUi8MEM_MODEPc_wrapper_inner_step(uint32_t *param_1);
+void VCalibrate2_es_anmo_step_FUi8MEM_MODEPc_wrapper_inner_step(uint32_t *param_1, uint32_t in_ecx, uint32_t *out_eax);

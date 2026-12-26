@@ -8,7 +8,6 @@
 
 uint32_t DmsgText_do_GetDwordEntry(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -106,7 +105,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t19 = DmsgText_GetDwordEntry(arg2, 2u, (uint32_t *)(uintptr_t)(out_edx));
     t20 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0x18u;
-    (TargetMenu_InitTextRecord(0u, XI_CAST(unsigned char *, arg1), t19, t16, t13, t10, t7, t4, in_ebx, in_edi, in_esi, in_edi, in_esi, (pnx_esp - 0x1cu), &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    (TargetMenu_InitTextRecord(0u, XI_CAST(unsigned char *, arg1), t19, t16, t13, t10, t7, t4, in_ebx, in_edi, in_esi, in_edi, in_esi, (pnx_esp - 0x1cu), out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     return 1u;
 L_1015d69c: ;
     *out_eax = eax;

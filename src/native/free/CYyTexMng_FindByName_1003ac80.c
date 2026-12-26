@@ -15,7 +15,7 @@ uint32_t eax;
     uint32_t esi;
     uint32_t t1;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (uint32_t)(uintptr_t)((TexMgr_GetField8((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u));
+    t1 = (uint32_t)(uintptr_t)((TexMgr_GetField8((uint32_t)(uintptr_t)(self), &pnx_callee_eax), pnx_callee_eax));
     if (xi_ld32(XI_PTR(unsigned char *, t1) + (0)) == 0u)
     {
         edx = xi_ld32(XI_PTR(unsigned char *, t1) + (0));

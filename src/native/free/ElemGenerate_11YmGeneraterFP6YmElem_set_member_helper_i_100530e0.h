@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void ElemGenerate_11YmGeneraterFP6YmElem_set_member_helper_i(uint32_t *param_1, uint32_t param_2);
+void ElemGenerate_11YmGeneraterFP6YmElem_set_member_helper_i(uint32_t *param_1, uint32_t param_2, uint32_t *out_eax);

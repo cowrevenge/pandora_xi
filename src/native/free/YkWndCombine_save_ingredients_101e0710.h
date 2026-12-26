@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void YkWndCombine_save_ingredients(uint32_t param_1);
+void YkWndCombine_save_ingredients(uint32_t param_1, uint32_t *out_ecx);

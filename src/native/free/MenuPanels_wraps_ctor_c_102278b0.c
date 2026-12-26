@@ -7,10 +7,10 @@
 void MenuPanels_wraps_ctor_c(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
 *out_esi = (*out_ecx);
+*out_ecx = (uint32_t)(8u);
 
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
@@ -18,7 +18,7 @@ void MenuPanels_wraps_ctor_c(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *o
     int iVar1;
     uint32_t this_00;
     uint32_t puVar2;
-    *out_eax = (KaListBox_ctor(param_1, 0u, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    *out_eax = (KaListBox_ctor(param_1, 0u, (pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
       this_00 = (uint32_t)((int)param_1 + 0x68);
       iVar1 = 0x20;
       do {

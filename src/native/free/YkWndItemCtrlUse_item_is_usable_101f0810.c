@@ -56,7 +56,7 @@ L_101f0822: ;
     t6 = (edx & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, arg1) + (0));
     *out_edx = t6;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t7 = (CTkEquip_IsEquipment_wrapper_shared_step(t6, arg1 + 0x10u, &pnx_callee_eax), 0u);
+    t7 = (CTkEquip_IsEquipment_wrapper_shared_step(t6, arg1 + 0x10u, &pnx_callee_eax), pnx_callee_eax);
     t8 = (*out_edx);
     *out_edx = t8;
     return (-((uint8_t)t7 != 0u) & 0x3050u) - 0x7fbfbfc0u;

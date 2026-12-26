@@ -26,7 +26,7 @@ uint32_t ecx;
     xi_st32(XI_PTR(unsigned char *, ecx) + (0), (uint32_t)(t1));
     t2 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (28))) + (20));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (D3DX_inflate_blocks_reset(0u, XI_CAST(unsigned char *, ecx), t2, arg1, 0u, in_ebx, in_edi, 0u, in_esi, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    (D3DX_inflate_blocks_reset(0u, XI_CAST(unsigned char *, ecx), t2, arg1, 0u, in_ebx, in_edi, 0u, in_esi, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
     t3 = (*out_edx);
     *out_edx = t3;
     return 0u;

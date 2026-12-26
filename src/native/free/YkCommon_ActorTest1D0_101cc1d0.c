@@ -25,7 +25,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     }
     edx = t2;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t3 = (XiActor_CXiActor_IsFlag1d0Clear(XI_CAST(uint32_t *, arg1), &pnx_callee_eax), 0u);
+    t3 = (XiActor_CXiActor_IsFlag1d0Clear(XI_CAST(uint32_t *, arg1), &pnx_callee_eax), pnx_callee_eax);
     if ((uint8_t)t3 != 0u) goto L_101cc1f8;
     if (!(xi_ld32(XI_PTR(unsigned char *, arg1) + (464)) >> 8u & 1u))
     {

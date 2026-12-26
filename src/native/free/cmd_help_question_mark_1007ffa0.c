@@ -159,7 +159,7 @@ E_10080058:
 E_1008005e:
     xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(int16_t)eax));
     pnx_esp = pnx_sp0_src - 0x18u;
-    *out_eax = (pnx_gcall(0x10080210u, 0x4u, 0u, 0u, (uint32_t)(uintptr_t)((uint32_t)(int16_t)eax), 1u, (uint32_t)(uintptr_t)((uint32_t)(int16_t)eax)), 0u);
+    *out_eax = (showHelpText((uint32_t)(int16_t)eax, edi, (uint32_t)(int16_t)eax, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t9 = (*out_edx);
     *out_esi = xi_ld32(pnx_sp0 + (-24));
     *out_edi = in_edi;

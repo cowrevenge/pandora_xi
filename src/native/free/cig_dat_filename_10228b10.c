@@ -25,7 +25,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         ecx = (XI_GLOBAL(uint32_t, 0x10662db0u));
         edx = t2;
         pnx_esp = pnx_sp0_src - 0x4u;
-        (FsUserDataArchive_registerUserData_UlPcPciPF13FS_LOADRESULTPv_v(XI_CAST(unsigned char *, ecx), 3u, 0u, 0x103862a0u, (uint32_t)(uintptr_t)(self), 1u, 0u, 0u, 0u, (pnx_esp - 0x24u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (FsUserDataArchive_registerUserData_UlPcPciPF13FS_LOADRESULTPv_v(XI_CAST(unsigned char *, ecx), 3u, 0u, 0x103862a0u, (uint32_t)(uintptr_t)(self), 1u, 0u, 0u, 0u, (pnx_esp - 0x24u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
     }
     return (uint32_t)(uintptr_t)(self);
     return eax;

@@ -8,7 +8,6 @@
 
 void KaListBox_KaListBox_do_InitRect(struct KaListBox *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -49,9 +48,9 @@ L_10230d2d: ;
                 *out_eax = eax;
                 *out_edx = edx;
                 pnx_esp = pnx_sp0_src - 0x4u;
-                t3 = (KaMenuMagicSel_fn_10221900((uint32_t)(uintptr_t)(self), 0u, esi, 0u, 0u, 0u, esi, (pnx_esp - 0x14u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t3 = (KaMenuMagicSel_fn_10221900((uint32_t)(uintptr_t)(self), 0u, esi, 0u, 0u, 0u, esi, (pnx_esp - 0x14u), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
                 t4 = (*out_edx);
-                (KaListBox_SetListCnt(XI_PTRP(unsigned char *, self), esi, 0u, 0u, t4, esi, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                (KaListBox_SetListCnt(XI_PTRP(unsigned char *, self), esi, 0u, 0u, t4, esi, (pnx_esp - 0xcu), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
                 eax = 0u;
                 edx = 0x1048058cu;
 L_10230d5f: ;
@@ -79,7 +78,7 @@ L_10230d5f: ;
                 self->field_0x8f = (uint8_t)(1u);
 ;
                 pnx_esp = pnx_sp0_src - 0x8u;
-                (KaListBox_SetCursor(XI_PTRP(unsigned char *, self), arg1, eax, edx, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                (KaListBox_SetCursor(XI_PTRP(unsigned char *, self), arg1, eax, edx, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
             }
         }
     }

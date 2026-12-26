@@ -8,12 +8,10 @@
 void CTkMenuResource_get_entry(uint32_t param_1, uint32_t param_2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
 *out_esi = (*out_ecx);
 
@@ -22,11 +20,11 @@ void CTkMenuResource_get_entry(uint32_t param_1, uint32_t param_2, uint32_t in_e
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
     if ((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (12)) == 0) {
-        *out_eax = (CTkMenuResource_load(0u, XI_CAST(unsigned char *, 0u), param_1, in_edi, in_esi, in_edi, in_esi, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+        *out_eax = (CTkMenuResource_load(0u, XI_CAST(unsigned char *, 0u), param_1, in_edi, in_esi, in_edi, in_esi, (pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
       }
-      iVar1 = CTkMenuResource_find_entry(XI_CAST(unsigned char *, (*out_ecx)), param_2, (pnx_esp - 0x8u), &pnx_callee_eax);
+      iVar1 = CTkMenuResource_find_entry(XI_CAST(unsigned char *, (*out_ecx)), param_2, (pnx_esp - 0x8u), out_eax);
       if (iVar1 == 0) {
-        *out_eax = CTkMenuResource_request_file(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), param_2, in_ebx, in_edi, (*out_edx), in_esi, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+        *out_eax = CTkMenuResource_request_file(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), param_2, in_ebx, in_edi, (*out_edx), in_esi, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x8u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
       }
       return;
 /* COW_LIFTED END */

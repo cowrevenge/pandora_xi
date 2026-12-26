@@ -8,7 +8,6 @@
 
 uint32_t DmsgText_ComputeTotalSize(uint32_t arg1, uint32_t in_df, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 unsigned af;
@@ -40,7 +39,7 @@ unsigned af;
     unsigned zf;
     *out_edx = arg1;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (DmsgText_GetWord40(XI_CAST(uint32_t *, arg1), &pnx_callee_eax), 0u);
+    t1 = (DmsgText_GetWord40(XI_CAST(uint32_t *, arg1), out_eax), (*out_eax));
     t2 = (*out_edx);
     t3 = xi_ld32(XI_PTR(unsigned char *, t2) + (40));
     if (xi_ld32(XI_PTR(unsigned char *, t2) + (40)) == 0u)

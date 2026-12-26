@@ -9,7 +9,6 @@
 
 void SceneCamera_ApplySceneToModel(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -33,7 +32,7 @@ uint32_t eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (SqmdModel_Link(0u, XI_CAST(unsigned char *, (*out_ecx)), arg1, 0x1099b13cu, arg2, 0xffu, eax, in_ebp, in_ebx, edi, edx, in_esi, in_ebx, edi, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t1 = (SqmdModel_Link(0u, XI_CAST(unsigned char *, (*out_ecx)), arg1, 0x1099b13cu, arg2, 0xffu, eax, in_ebp, in_ebx, edi, edx, in_esi, in_ebx, edi, (pnx_esp - 0x14u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (arg2 != 2u)
@@ -53,7 +52,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x8u;
-    (sqmdModelSetLayerSort(XI_CAST(unsigned char *, (*out_ecx)), arg1, loc_c, arg1, loc_c, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (sqmdModelSetLayerSort(XI_CAST(unsigned char *, (*out_ecx)), arg1, loc_c, arg1, loc_c, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t4 = (*out_ecx);
     t5 = (*out_edx);
     *out_eax = (XI_GLOBAL(uint32_t, 0x1099b100u));
@@ -61,7 +60,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_edx = t5;
     t6 = (XI_GLOBAL(uint32_t, 0x1099b100u));
     pnx_esp = pnx_sp0_src - 0x4u;
-    t7 = (sqmdModelAddShadowLightInLayer(XI_CAST(unsigned char *, (*out_ecx)), arg1, 0x1099b13cu, arg2, t6, 0xffu, edx, (pnx_esp - 0x18u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t7 = (sqmdModelAddShadowLightInLayer(XI_CAST(unsigned char *, (*out_ecx)), arg1, 0x1099b13cu, arg2, t6, 0xffu, edx, (pnx_esp - 0x18u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t8 = (*out_ecx);
     t9 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0x8u;
@@ -83,7 +82,7 @@ L_10273758: ;
         loc_c = 0xffu;
     }
     pnx_esp = pnx_sp0_src - 0x1cu;
-    (sqmdModelAddIllumLight(XI_CAST(unsigned char *, (*out_ecx)), arg1, 0x1099b13cu, eax, loc_c, edx, (pnx_esp - 0x14u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (sqmdModelAddIllumLight(XI_CAST(unsigned char *, (*out_ecx)), arg1, 0x1099b13cu, eax, loc_c, edx, (pnx_esp - 0x14u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     if ((int32_t)(edi + 4u) < (int32_t)0x1099bb88u)
     {
         edi = edi + 4u;

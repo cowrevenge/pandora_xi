@@ -6,7 +6,6 @@
 
 uint32_t OnMove__Q215YmSchedulerTask38LiftMoveDriveTask_2957ymschdecript_cppFv(unsigned char *self, uint32_t in_edx, uint32_t in_fswx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 double d1;
@@ -48,7 +47,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t5 = (*out_edx);
     t6 = xi_ld32(self + (128));
     *out_edx = t5;
-    t7 = (XiLiftActor_SetLiftHeight(XI_CAST(unsigned char *, t4), t6, 0u, (*out_edx), 0u, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t7 = (XiLiftActor_SetLiftHeight(XI_CAST(unsigned char *, t4), t6, 0u, (*out_edx), 0u, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t8 = (*out_edx);
     t9 = (uint32_t)(uintptr_t)(YmAttachments_YmAttachments_GetCaster((struct YmAttachments *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), (*out_edx), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)));
     t10 = xi_ld32(self + (132));
@@ -68,7 +67,7 @@ L_1006014f: ;
     t15 = (uint32_t)(uintptr_t)(YmAttachments_YmAttachments_GetCaster((struct YmAttachments *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34u), (*out_edx), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)));
     t16 = (*out_edx);
     *out_edx = t16;
-    t17 = (XiLiftActor_SetLiftHeight(XI_CAST(unsigned char *, t15), cow_f2bits(d14), 0u, (*out_edx), 0u, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t17 = (XiLiftActor_SetLiftHeight(XI_CAST(unsigned char *, t15), cow_f2bits(d14), 0u, (*out_edx), 0u, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t18 = (*out_edx);
     *out_edx = t18;
     return t17 & 0xffffff00u;

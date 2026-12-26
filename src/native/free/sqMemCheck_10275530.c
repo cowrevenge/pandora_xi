@@ -59,7 +59,7 @@ L_10275563: ;
     *out_ecx = esi + 0x10u;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x88u;
-    t4 = (SqMem_ClassifyBlock(XI_CAST(uint32_t *, esi + 0x10u), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t4 = (SqMem_ClassifyBlock(esi + 0x10u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
     t5 = (*out_ecx);
     t6 = (*out_edx);
     if (t4 == 2u)

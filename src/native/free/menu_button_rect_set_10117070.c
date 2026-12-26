@@ -9,7 +9,6 @@ void menu_button_rect_set(unsigned char *self, uint32_t pnx_sp0_src, uint32_t ar
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -36,7 +35,7 @@ L_10117099: ;
 L_1011709c: ;
     t1 = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, xi_ld32(self + (4))) + (58));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (CTkMenuCtrlData_GetButtonScale(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (4))) + (92))), eax, t1, 0u, edx, 0u, (pnx_esp - 0xcu), &pnx_callee_edi, &pnx_callee_edx), 0u);
+    (CTkMenuCtrlData_GetButtonScale(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (4))) + (92))), eax, t1, 0u, edx, 0u, (pnx_esp - 0xcu), &pnx_callee_edi, out_edx), 0u);
     return;
 L_101170b0: ;
     t2 = xi_ld32(self + (4));

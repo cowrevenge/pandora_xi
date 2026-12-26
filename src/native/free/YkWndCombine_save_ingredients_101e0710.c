@@ -2,8 +2,10 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndCombine_save_ingredients_101e0710.h"
 
-void YkWndCombine_save_ingredients(uint32_t param_1)
+void YkWndCombine_save_ingredients(uint32_t param_1, uint32_t *out_ecx)
 {
+*out_ecx = 10u;
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */

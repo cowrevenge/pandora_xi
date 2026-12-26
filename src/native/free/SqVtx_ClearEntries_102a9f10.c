@@ -42,7 +42,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
            cow_cdecl receives arguments in source order:
              param_1 = esi, param_2 = 1, param_3 = 3
         */
-        (sqVtxAllocateField(in_esi, 1u, 3u, 0u, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        (sqVtxAllocateField(in_esi, 1u, 3u, 0u, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
 
         /* add esp, 0xc: restore esp to the position after the two saved pushes. */
         pnx_esp = pnx_sp0_src - 0x8u;

@@ -115,7 +115,7 @@ E_101cc8f3:
     xi_st32(pnx_sp0 + (-28), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u));
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t7 = (YkWndMapMain_fn_101c8c50((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u), t6, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t7 = (YkWndMapMain_fn_101c8c50((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u), t6, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
     t8 = (*out_edx);
     if (xi_ld32(pnx_sp0 + (-4)) == t7) goto L_101cc925;
     eax = t7;

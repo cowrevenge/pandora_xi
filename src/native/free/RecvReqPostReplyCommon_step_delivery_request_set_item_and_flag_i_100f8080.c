@@ -8,7 +8,6 @@
 
 void RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_i(uint32_t param_1, uint32_t param_2, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
@@ -16,7 +15,7 @@ void RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_i(uint32_t p
     int iVar2;
     uVar1 = 0;
       if ((int8_t)xi_ld8(XI_PTR(unsigned char *, param_2) + (12)) == '\x01') {
-        iVar2 = (RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_step(param_1, (int)(int8_t)xi_ld8(XI_PTR(unsigned char *, param_2) + (5)), (int)(int8_t)xi_ld8(XI_PTR(unsigned char *, param_2) + (6)), &pnx_callee_eax), 0u);
+        iVar2 = (RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_step(param_1, (int)(int8_t)xi_ld8(XI_PTR(unsigned char *, param_2) + (5)), (int)(int8_t)xi_ld8(XI_PTR(unsigned char *, param_2) + (6)), out_eax), (*out_eax));
         if (iVar2 != 0) {
           uVar1 = RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_step_b(param_1, (int)(int8_t)xi_ld8(XI_PTR(unsigned char *, param_2) + (5)), (int)(int8_t)xi_ld8(XI_PTR(unsigned char *, param_2) + (6)), iVar2, param_2 + 0x10, 0u);
           *out_eax = (RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_step_a(XI_CAST(uint32_t *, param_1), (int)(int8_t)xi_ld8(XI_PTR(unsigned char *, param_2) + (5)), (int)(int8_t)xi_ld8(XI_PTR(unsigned char *, param_2) + (13))), 0u);

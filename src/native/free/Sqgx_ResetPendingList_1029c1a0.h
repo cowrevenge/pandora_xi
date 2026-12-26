@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void Sqgx_ResetPendingList();
+void Sqgx_ResetPendingList(uint32_t *out_eax);

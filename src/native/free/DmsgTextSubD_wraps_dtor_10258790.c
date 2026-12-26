@@ -7,7 +7,6 @@ void DmsgTextSubD_wraps_dtor(uint32_t *param_1, uint32_t in_eax, uint32_t pnx_sp
 {
     uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
 *out_esi = (*out_ecx);
 
@@ -17,7 +16,7 @@ void DmsgTextSubD_wraps_dtor(uint32_t *param_1, uint32_t in_eax, uint32_t pnx_sp
 
     *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0x1033ce8cu);
 ;
-      (XiString_dtor((*out_ecx), in_eax, (pnx_esp - 0x4u), &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
+      (XiString_dtor((*out_ecx), in_eax, (pnx_esp - 0x4u), &pnx_callee_ecx, out_edx, &pnx_callee_esi), 0u);
       *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0x1033ce88u);
 ;
       return;

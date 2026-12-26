@@ -13,6 +13,6 @@ ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((self->atel_work)));
         return 0u;
     }
 
-    return (IsCliRdy(XI_CAST(uint32_t *, ecx), &pnx_callee_eax), 0u);
+    return (IsCliRdy(XI_CAST(uint32_t *, ecx), &pnx_callee_eax), pnx_callee_eax);
     return 0u;
 }

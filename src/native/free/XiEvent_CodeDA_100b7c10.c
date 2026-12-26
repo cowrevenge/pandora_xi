@@ -9,13 +9,12 @@ void XiEvent_CodeDA(uint32_t param_1, uint32_t in_eax, uint32_t pnx_sp0_src, uin
     uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t uVar1;
-    uVar1 = (config_get_value(0x43, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
-      (XiEvent_setwork(1, uVar1, in_eax, 0u, (pnx_esp - 0xcu), &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    uVar1 = (config_get_value(0x43, &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
+      (XiEvent_setwork(1, uVar1, 0u, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
       xi_st16(XI_PTR(unsigned char *, param_1) + (598), (uint16_t)(xi_ld16(XI_PTR(unsigned char *, param_1) + (598)) + 3));
       return;
 /* COW_LIFTED END */

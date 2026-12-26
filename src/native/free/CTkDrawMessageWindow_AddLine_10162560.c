@@ -170,7 +170,7 @@ E_101625d4:
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(4));
     t9 = xi_ld32(self + (24));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
-    t10 = (CTkMsgWinData_CTkMsgWinData_GetPrevString(t9, XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-8))), XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(4))), &pnx_callee_eax), 0u);
+    t10 = (CTkMsgWinData_CTkMsgWinData_GetPrevString(t9, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(4))), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
     t11 = (*out_ecx);
     t12 = (*out_edx);
     if (t10 == 0u)
@@ -233,7 +233,7 @@ E_1016260c:
 E_10162617:
                     t13 = xi_ld32(self + (32));
                 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
-                    (CTkSpoolMsgBase_EnableDraw(0u, XI_CAST(unsigned char *, t13), ebp, ebx, edi, edx, in_esi, in_esi, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+                    (CTkSpoolMsgBase_EnableDraw(0u, XI_CAST(unsigned char *, t13), ebp, ebx, edi, edx, in_esi, in_esi, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
                     t14 = (*out_ecx);
                     ecx = t14;
                     loc_c = xi_ld32(pnx_sp0 + (-12));
@@ -268,7 +268,7 @@ E_10162651:
         *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-8));
         t17 = xi_ld32(self + (24));
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x18u);
-        t18 = (CTkMsgWinData_CTkMsgWinData_GetPrevString(t17, XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-8))), XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(4))), &pnx_callee_eax), 0u);
+        t18 = (CTkMsgWinData_CTkMsgWinData_GetPrevString(t17, (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(4))), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
         t19 = (*out_ecx);
         t20 = (*out_edx);
         if (t18 == 0u)

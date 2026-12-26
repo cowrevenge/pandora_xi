@@ -3,8 +3,11 @@
 #include "XiEvent_CodeSetEventHideFlag_100b3500.h"
 #include "XiAtelBuff_SetEventHideFlag_1008e4b0.h"
 
-void XiEvent_CodeSetEventHideFlag(uint32_t param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void XiEvent_CodeSetEventHideFlag(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
+*out_esi = (*out_ecx);
+*out_eax = 0u;
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */

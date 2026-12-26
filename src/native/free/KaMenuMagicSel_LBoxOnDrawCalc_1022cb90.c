@@ -165,7 +165,7 @@ E_1022cc33:
                     *out_eax = eax;
                     *out_edx = edx;
                     pnx_esp = pnx_sp0_src - 0x18u;
-                    t15 = (KaMenuMagicSel_wraps_GetEntryPtr(eax, xi_ld32(pnx_sp0 + (-28)), eax, 0u, edi, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                    t15 = (KaMenuMagicSel_wraps_GetEntryPtr(eax, xi_ld32(pnx_sp0 + (-28)), 0u, edi, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                     t16 = (*out_edx);
                     eax = t15;
                     edx = t16;

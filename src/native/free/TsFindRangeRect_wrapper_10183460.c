@@ -21,7 +21,7 @@ L_1018346c: ;
     if (xi_ld32(XI_PTR(unsigned char *, esi) + (0)) == 0u) goto L_1018347e;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (TsFindRangeRect(XI_CAST(uint32_t *, esi + 0x44u), arg1, &pnx_callee_eax), 0u);
+    t1 = (TsFindRangeRect(XI_CAST(uint32_t *, esi + 0x44u), arg1, &pnx_callee_eax), pnx_callee_eax);
     t2 = (*out_edx);
     if (t1 != 0u)
     {

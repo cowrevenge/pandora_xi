@@ -173,13 +173,13 @@ E_1023df77:
     xi_st32(pnx_sp0 + (-268), (uint32_t)(t14));
     xi_st32(pnx_sp0 + (-272), (uint32_t)(ebx));
     *out_edx = t14;
-    *out_eax = (NT_SYS_setChrName(ebx, t14, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = (NT_SYS_setChrName(ebx, t14, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t15 = (*out_edx);
     t16 = (XI_GLOBAL(uint32_t, 0x10668fccu)) + 0x2cu;
     xi_st32(pnx_sp0 + (-268), (uint32_t)(t16));
     xi_st32(pnx_sp0 + (-272), (uint32_t)(ebx));
     *out_edx = t15;
-    *out_eax = (NT_SYS_setWorldName(ebx, t16, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = (NT_SYS_setWorldName(ebx, t16, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t17 = (*out_edx);
     edi = (XI_GLOBAL(uint32_t, 0x10668fccu)) + 0x1cu;
     eax = 0u;

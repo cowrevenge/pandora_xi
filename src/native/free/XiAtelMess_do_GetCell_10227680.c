@@ -108,7 +108,7 @@ L_10227708: ;
     t5 = (*out_edx);
     *out_edx = t5;
     pnx_esp = pnx_sp0_src - 0xcu;
-    (XiString_Assign_cstr_wrapper(XI_CAST(unsigned char *, arg1), t4, t2, edx, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (XiString_Assign_cstr_wrapper(XI_CAST(unsigned char *, arg1), t4, t2, edx, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
     t6 = (*out_edx);
     edx = t6;
 L_1022772d: ;

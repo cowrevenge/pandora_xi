@@ -6,6 +6,8 @@
 
 void sqshQuadMeshCalcVertexIndices_logic_small_j(uint32_t param1, uint32_t param2, uint32_t esi, uint32_t saved_esi, uint32_t pnx_sp0_src, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x10u;
 /*
@@ -27,7 +29,7 @@ void sqshQuadMeshCalcVertexIndices_logic_small_j(uint32_t param1, uint32_t param
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     xi_st32(pnx_sp0 + (-4), (uint32_t)(saved_esi));
 
-    (sqshQuadMeshCalcVertexIndices_logic_small(param1, XI_CAST(uint32_t *, param2)), 0u);
+    (sqshQuadMeshCalcVertexIndices_logic_small(param1, param2, &pnx_callee_eax, &pnx_callee_ecx), pnx_callee_eax);
 
     /*
        After the first call the original still has the first call's two

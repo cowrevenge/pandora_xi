@@ -85,7 +85,7 @@ L_1021c2aa: ;
     *out_edx = edx;
     t13 = arg_0x8;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t14 = (FaqHelp_SetId(t13 + 0x6cu, t12, edi, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t14 = (FaqHelp_SetId(t13 + 0x6cu, t12, edi, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
     t15 = (*out_edx);
     if ((uint8_t)t14 == 1u)
     {
@@ -131,7 +131,7 @@ L_1021c25c: ;
     *out_edx = arg_0x8;
     t7 = arg_0x8;
     pnx_esp = pnx_sp0_src - 0x10u;
-    (FaqHelp_Reset(XI_CAST(uint32_t *, t7 + 0x6cu), &pnx_callee_eax), 0u);
+    (FaqHelp_Reset(XI_CAST(uint32_t *, t7 + 0x6cu), &pnx_callee_eax), pnx_callee_eax);
     t8 = (*out_edx);
     *out_edx = t8;
     FaqHelp_RemoveByKey(XI_PTRP(unsigned char *, self), edi, (pnx_esp - 0x8u), edi, (uint32_t *)(uintptr_t)(out_edx));

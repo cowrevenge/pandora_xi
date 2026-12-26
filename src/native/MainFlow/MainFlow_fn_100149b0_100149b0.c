@@ -27,7 +27,7 @@ uint32_t eax;
         ecx = (XI_GLOBAL(uint32_t, 0x1046393cu));
         *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        (LobbyThread_SendCmd6(0xffffffffu, 0u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (LobbyThread_SendCmd6(0xffffffffu, 0u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
         t1 = (*out_edx);
         edx = t1;
     }
@@ -39,9 +39,9 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
 ;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x8u;
-    (NT_NT_SYS_modeGet(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x103601bcu))), &pnx_callee_eax), 0u);
+    (NT_NT_SYS_modeGet(XI_CAST(uint32_t *, (XI_GLOBAL(uint32_t, 0x103601bcu))), &pnx_callee_eax), pnx_callee_eax);
     t2 = (*out_edx);
-    t3 = (WinMain_ShutdownActorsAndTables((uint32_t)(uintptr_t)(self), 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t3 = (WinMain_ShutdownActorsAndTables((uint32_t)(uintptr_t)(self), 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
     if ((uint8_t)t3 != 0u)
     {
         eax = t3;

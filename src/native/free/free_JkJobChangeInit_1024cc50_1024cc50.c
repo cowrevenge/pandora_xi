@@ -228,7 +228,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x24u);
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0xc0a00000u));
     xi_st32(pnx_sp0 + (-4), (uint32_t)(0x42200000u));
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-12));
-    t31 = (Camera_SetPosition(t30, (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t31 = (Camera_SetPosition(t30, (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t32 = (*out_ecx);
     t33 = (*out_edx);
     *out_edx = t33;

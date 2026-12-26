@@ -6,7 +6,6 @@
 
 void CMoTask_DrawQuadStates(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x7cu;
@@ -338,7 +337,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x80u);
     xi_st32(pnx_sp0 + (-124), (uint32_t)(5u));
     *out_edx = (XI_GLOBAL(uint32_t, 0x1047bfa8u));
     t62 = (XI_GLOBAL(uint32_t, 0x1047bfa8u));
-    KO_MapLocation_fn_1000cd00(XI_CAST(struct KO_MapLocation *, xi_ld32(XI_PTR(unsigned char *, t62) + (3528))), 5u, 2u, 0x1047d180u, 0x1cu, 0u, 0u, edi, edx, esi, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
+    KO_MapLocation_fn_1000cd00(XI_CAST(struct KO_MapLocation *, xi_ld32(XI_PTR(unsigned char *, t62) + (3528))), 5u, 2u, 0x1047d180u, 0x1cu, 0u, 0u, edi, edx, esi, (pnx_esp - 0x14u), out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
     t63 = (*out_edx);
     xi_st32(pnx_sp0 + (-32), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-52), (uint32_t)(0u));
@@ -431,7 +430,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x80u);
     xi_st32(pnx_sp0 + (-120), (uint32_t)(4u));
     xi_st32(pnx_sp0 + (-124), (uint32_t)(3u));
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-100));
-    KO_MapLocation_fn_1000cd00(XI_CAST(struct KO_MapLocation *, xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bfa8u))) + (3528))), 3u, 4u, (uint32_t)(pnx_sp0_src + (uint32_t)(-100)), 0x14u, 0u, 0u, edi, edx, esi, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
+    KO_MapLocation_fn_1000cd00(XI_CAST(struct KO_MapLocation *, xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bfa8u))) + (3528))), 3u, 4u, (uint32_t)(pnx_sp0_src + (uint32_t)(-100)), 0x14u, 0u, 0u, edi, edx, esi, (pnx_esp - 0x14u), out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
     t90 = (*out_edx);
     xi_st32(pnx_sp0 + (-112), (uint32_t)(1u));
     xi_st32(pnx_sp0 + (-116), (uint32_t)(7u));

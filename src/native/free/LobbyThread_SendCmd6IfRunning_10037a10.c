@@ -8,7 +8,6 @@ void LobbyThread_SendCmd6IfRunning(uint32_t in_eax, uint32_t pnx_sp0_src, uint32
     uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
 *out_ecx = (XI_GLOBAL(uint32_t, 0x1046393cu));
 
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -16,7 +15,7 @@ void LobbyThread_SendCmd6IfRunning(uint32_t in_eax, uint32_t pnx_sp0_src, uint32
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if ((XI_GLOBAL(uint32_t, 0x1046393cu)) != 0) {
-        (LobbyThread_SendCmd6(0xffffffff, 0u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        (LobbyThread_SendCmd6(0xffffffff, 0u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
       }
       return;
 /* COW_LIFTED END */

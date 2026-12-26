@@ -445,6 +445,21 @@ def due(have, e, since):
 
 
 def pool(have):
+    """The rows of this pool that may be judged. THE RULE: only true 64-bit units (tools/pnx_true64.py). A verdict on
+    a unit that still runs on 32-bit addresses proves nothing this project keeps."""
+    rows = _pool(have)
+    sys.path.insert(0, os.path.join(ROOT, 'tools'))
+    import pnx_true64 as _T64
+    if not _T64.only_true64():
+        return rows
+    box = _T64.boxed_units()
+    keep = [e for e in rows if e not in box]
+    print('  true 64-bit only: %d of %d rows may be judged, %d still hold 32-bit addresses (notes/true64.tsv)'
+          % (len(keep), len(rows), len(rows) - len(keep)), flush=True)
+    return keep
+
+
+def _pool(have):
     mode = os.environ.get('XPOOL', 'todo')
     if mode == 'noanswer':
         # PASS 234: the rows the predicate above still allows. SMALLEST generated unit FIRST: this pool exists

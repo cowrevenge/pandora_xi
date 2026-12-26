@@ -3,9 +3,13 @@
 #include "menu_do_doKeydown_inner_step_c_10214610.h"
 #include "menu_do_C_10214760.h"
 
-void menu_do_doKeydown_inner_step_c(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_edx)
+void menu_do_doKeydown_inner_step_c(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_esp = pnx_sp0_src;
+*out_edx = 0u;
+*out_esi = 0u;
+*out_esi = 0u;
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */

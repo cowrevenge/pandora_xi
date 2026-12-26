@@ -3,11 +3,12 @@
 #include "gmtell_close_window_100a3ed0.h"
 #include "CTkMenuMng_DestroyGMTellWindow_1015eb70.h"
 
-void gmtell_close_window(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+void gmtell_close_window(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_ecx = 0u;
 *out_eax = (XI_GLOBAL(uint32_t, 0x10487f14u));
+*out_ebx = 0u;
 
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a

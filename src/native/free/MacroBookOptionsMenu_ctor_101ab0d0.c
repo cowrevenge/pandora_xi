@@ -20,6 +20,7 @@
 
 void MacroBookOptionsMenu_ctor(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x10u;
 uint32_t eax;
@@ -300,7 +301,7 @@ E_101ab114:
         *out_edx = (XI_GLOBAL(uint32_t, 0x1066279cu));
         t13 = (XI_GLOBAL(uint32_t, 0x1066279cu));
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-        t14 = pnx_gcall(0x101a36f0u, 0x6u, 0u, (uint32_t)(uintptr_t)(XI_CAST(unsigned char *, eax)), (uint32_t)(uintptr_t)(edx), 2u, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x10662794u))), (uint32_t)(uintptr_t)(t13));
+        t14 = MacroBookOptionsMenu_ctor_step_ClearWords_c(XI_CAST(unsigned char *, eax), (XI_GLOBAL(uint32_t, 0x10662794u)), t13, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t15 = (*out_ecx);
         t16 = (*out_edx);
         eax = t14;
@@ -594,7 +595,7 @@ E_101ab2d8:
             *out_eax = eax;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x10u;
-            t69 = (MacroBookOptionsMenu_wraps_ClearWords_a(eax, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t69 = (MacroBookOptionsMenu_wraps_ClearWords_a(eax, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
             t70 = (*out_ecx);
             t71 = (*out_edx);
             eax = t69;
@@ -727,7 +728,7 @@ E_101ab3a5:
             *out_eax = eax;
             *out_edx = edx;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-            t90 = (MacroBookOptionsMenu_wraps_BuildSlotLinks(eax, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t90 = (MacroBookOptionsMenu_wraps_BuildSlotLinks(eax, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
             t91 = (*out_ecx);
             t92 = (*out_edx);
             eax = t90;
@@ -802,7 +803,7 @@ E_101ab400:
             *out_eax = eax;
             *out_edx = edx;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-            t105 = (EquipSetMenu_ctor(eax, (XI_GLOBAL(uint32_t, 0x106627d4u)), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t105 = (EquipSetMenu_ctor(eax, (XI_GLOBAL(uint32_t, 0x106627d4u)), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
             t106 = (*out_ecx);
             t107 = (*out_edx);
             eax = t105;

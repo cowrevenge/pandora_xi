@@ -50,7 +50,7 @@ L_10311ffb: ;
     t5 = (*out_ecx);
     t6 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0x8u;
-    (free_unlock_file_103171ff(0u, esi, t6, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (free_unlock_file_103171ff(0u, esi, t6, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
     t7 = (*out_edx);
     *out_edx = t7;
     return t4;

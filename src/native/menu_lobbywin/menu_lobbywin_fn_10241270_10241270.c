@@ -773,7 +773,7 @@ E_102416ad:
         xi_st32(pnx_sp0 + (-1320), (uint32_t)(t168));
         *out_edx = t168;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x514u);
-        (pnx_gcall(0x1023aef0u, 0x6u, 0u, (uint32_t)(uintptr_t)(XI_CAST(unsigned char *, (*out_ecx))), (uint32_t)(uintptr_t)(edx), 5u, (uint32_t)(uintptr_t)(t168), (uint32_t)(uintptr_t)(t167), (uint32_t)(uintptr_t)(t166), (uint32_t)(uintptr_t)(t165), (uint32_t)(uintptr_t)(t164)), 0u);
+        (CIwPatchSub4_menu_lobbywin(0u, XI_CAST(unsigned char *, (*out_ecx)), t168, t167, t166, t165, t164, edx, in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, edi, in_esi, (pnx_esp - 0x18u), t168, t167, t166, t165, t164, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         t169 = (*out_edx);
         edx = t169;
     }

@@ -46,7 +46,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x18u);
     xi_st32(pnx_sp0 + (-20), (uint32_t)(arg1));
     *out_edx = t5;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t7 = (XiEvent_get_actor_slot((XI_GLOBAL(uint32_t, 0x1065cb04u)), arg1, &pnx_callee_eax), 0u);
+    t7 = (XiEvent_get_actor_slot((XI_GLOBAL(uint32_t, 0x1065cb04u)), arg1, &pnx_callee_eax), pnx_callee_eax);
     t8 = (*out_edx);
     xi_st32(pnx_sp0 + (-20), (uint32_t)(t7));
     pnx_esp = pnx_sp0_src - 0x10u;

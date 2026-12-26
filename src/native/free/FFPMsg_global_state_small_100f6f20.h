@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void FFPMsg_global_state_small();
+void FFPMsg_global_state_small(uint32_t *out_eax);

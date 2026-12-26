@@ -68,7 +68,7 @@ fail:
         goto fail_eq_dec;
 
     dst = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + len - 2u);
-    res = (menu_cnqframe_fn_1011c900(dst, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    res = (menu_cnqframe_fn_1011c900(dst, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
 
     if ((res & 0xFFu) != 0u)
         goto fail_eq_dec;
@@ -99,7 +99,7 @@ fail_ne:
         goto fail_ne_dec;
 
     dst = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + len - 2u);
-    res = (menu_cnqframe_fn_1011c900(dst, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    res = (menu_cnqframe_fn_1011c900(dst, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
 
     if ((res & 0xFFu) != 0u)
         goto fail_ne_dec;

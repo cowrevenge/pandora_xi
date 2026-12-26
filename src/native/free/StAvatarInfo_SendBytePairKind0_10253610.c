@@ -5,7 +5,6 @@
 
 uint32_t StAvatarInfo_SendBytePairKind0(uint32_t arg2, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x5, uint32_t *out_eax)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0xcu;
@@ -20,7 +19,7 @@ uint32_t t1;
     arg_0x5 = (uint32_t)((uint8_t)arg2);
     *out_eax = (in_eax & 0xffffff00u) | t1;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x10u);
-    t2 = (FsConfig_fn_102532e0(0u, (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 2u, 0u, 0u, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_edx), 0u);
+    t2 = (FsConfig_fn_102532e0(0u, (uint32_t)(pnx_sp0_src + (uint32_t)(4)), 2u, 0u, 0u, (pnx_esp - 0x10u), out_eax, &pnx_callee_edx), (*out_eax));
     return t2;
     return 0u;
 }

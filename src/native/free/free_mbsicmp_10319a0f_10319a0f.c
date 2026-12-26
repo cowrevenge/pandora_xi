@@ -189,7 +189,7 @@ E_10319a21:
         *out_eax = in_eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
 
-    t4 = (uint32_t)(uintptr_t)(pnx_gcall(0x10314060u, 0x7u, (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(in_edx), 2u, (uint32_t)(uintptr_t)(t3), (uint32_t)(uintptr_t)(t2)));
+    t4 = (uint32_t)(uintptr_t)(free_strcmpi_10314060((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t3, t2, (*out_eax), ebp, ebx, (uint32_t)(uintptr_t)(self), in_edx, esi, in_edx, (uint32_t *)(uintptr_t)(out_edx)));
         t5 = (*out_edx);
         eax = t4;
         edx = t5;

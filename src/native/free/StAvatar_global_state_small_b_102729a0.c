@@ -2,8 +2,12 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "StAvatar_global_state_small_b_102729a0.h"
 
-void StAvatar_global_state_small_b(uint32_t param_1, uint32_t *out_eax)
+void StAvatar_global_state_small_b(uint32_t param_1, uint32_t *out_eax, uint32_t *out_edx)
 {
+*out_eax = param_1;
+*out_edx = (XI_GLOBAL(uint32_t, 0x1099b164u));
+*out_eax = 0u;
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */

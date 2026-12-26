@@ -18,7 +18,7 @@ uint32_t ecx;
         {
             ecx = (XI_GLOBAL(uint32_t, 0x10663888u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-            (YkWndMapMain_Close(XI_CAST(unsigned char *, ecx), 1u, (*out_edx), (pnx_esp - 0x8u), 1u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            (YkWndMapMain_Close(XI_CAST(unsigned char *, ecx), 1u, (*out_edx), (pnx_esp - 0x8u), 1u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
         }
         XI_GLOBAL(uint8_t, 0x104882b4u) = (uint8_t)(8u);
 ;

@@ -56,6 +56,6 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x30u);
     t13 = xi_ld32(XI_PTR(unsigned char *, arg1) + (40));
     xi_st32(pnx_sp0 + (-44), (uint32_t)(t13));
     pnx_esp = pnx_sp0_src - 0x1cu;
-    (Drawable_wraps_SetInverseFactor(t13, t12, t11, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (Drawable_wraps_SetInverseFactor(t13, t12, t11, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     return;
 }

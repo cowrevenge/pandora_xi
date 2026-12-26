@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void YkWndSearchMenuZone_OnKey_step_OpenSearch_inner_step(uint32_t *param_1, uint32_t *out_eax);
+void YkWndSearchMenuZone_OnKey_step_OpenSearch_inner_step(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx);

@@ -226,7 +226,7 @@ E_1027ae1a:
             *out_ecx = t28;
             *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-12));
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-            (SqVec_SetXyz(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-12))), 0u, t28, cow_f2bits(d27)), 0u);
+            (SqVec_SetXyz((uint32_t)(pnx_sp0_src + (uint32_t)(-12)), 0u, t28, cow_f2bits(d27), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             t29 = (*out_ecx);
             t30 = (*out_edx);
             ecx = t29;
@@ -250,7 +250,7 @@ E_1027ae02:
             xi_st32(pnx_sp0 + (-36), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-12))));
             *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-12));
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-            t26 = (SqVec_SetXyz(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-12))), 0u, 0u, 0x3f800000u), 0u);
+            t26 = (SqVec_SetXyz((uint32_t)(pnx_sp0_src + (uint32_t)(-12)), 0u, 0u, 0x3f800000u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
             eax = t26;
 E_1027ae15: ;
         }

@@ -13,14 +13,14 @@ void getKeyboardDirHMap(uint32_t param_1, uint32_t in_esi, uint32_t *out_eax, ui
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     char cVar1;
-    cVar1 = (getKeyboardDirHMap_shared_step_c(param_1, &pnx_callee_eax), 0u);
-      if (cVar1 != '\0') {
-        cVar1 = (getKeyboardDirHMap_shared_step_a(in_esi, &pnx_callee_eax), 0u);
-        if (cVar1 != '\0') {
-          cVar1 = (getKeyboardDirHMap_shared_step_b(in_esi, &pnx_callee_eax), 0u);
-          if (cVar1 != '\0') {
-            cVar1 = (getKeyboardDirHMap_shared_step(in_esi, &pnx_callee_eax), 0u);
-            if (cVar1 != '\0') {
+    getKeyboardDirHMap_shared_step_c(param_1, &pnx_callee_eax);
+      if ((char)pnx_callee_eax != '\0') {
+        getKeyboardDirHMap_shared_step_a(in_esi, &pnx_callee_eax);
+        if ((char)pnx_callee_eax != '\0') {
+          getKeyboardDirHMap_shared_step_b(in_esi, &pnx_callee_eax);
+          if ((char)pnx_callee_eax != '\0') {
+            getKeyboardDirHMap_shared_step(in_esi, &pnx_callee_eax);
+            if ((char)pnx_callee_eax != '\0') {
               *out_eax = (uint32_t)(1); return;
             }
           }

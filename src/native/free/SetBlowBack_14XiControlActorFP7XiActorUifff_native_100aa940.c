@@ -9,7 +9,6 @@
 
 void SetBlowBack_14XiControlActorFP7XiActorUifff_native(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, float arg_0x14, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x30u;
@@ -64,7 +63,7 @@ double d24;
     if (arg1 == 0u) goto L_100aaad5;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x34u);
-    t1 = (uint32_t)(uintptr_t)((XiActor_GetGameStatus((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u));
+    t1 = (uint32_t)(uintptr_t)((XiActor_GetGameStatus((uint32_t)(uintptr_t)(self), out_eax), (*out_eax)));
     t2 = (*out_edx);
     if (t1 - 2u > 0x3cu)
     {
@@ -84,7 +83,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x34u);
 L_100aa96f: ;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t4 = (uint32_t)(uintptr_t)((XiActor_GetGameStatus((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u));
+    t4 = (uint32_t)(uintptr_t)((XiActor_GetGameStatus((uint32_t)(uintptr_t)(self), out_eax), (*out_eax)));
     t5 = (*out_edx);
     xi_st32(pnx_sp0 + (-28), (uint32_t)(t4));
     *out_edx = t5;
@@ -95,7 +94,7 @@ L_100aa96f: ;
         edx = t7;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x18u;
-    t8 = (uint32_t)(uintptr_t)((XiActor_GetGameStatus((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u));
+    t8 = (uint32_t)(uintptr_t)((XiActor_GetGameStatus((uint32_t)(uintptr_t)(self), out_eax), (*out_eax)));
         t9 = (*out_edx);
         xi_st32(pnx_sp0 + (-28), (uint32_t)(t8));
     t10 = (uint32_t)(uintptr_t)(XiActor_fn_10084370((struct XiActor *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t8, eax, (uint32_t)(uintptr_t)(self), (pnx_esp - 0x8u), t8));
@@ -157,7 +156,7 @@ L_100aa96f: ;
             xi_st32(pnx_sp0 + (-44), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
             xi_st32(pnx_sp0 + (-48), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x130u));
             pnx_esp = pnx_sp0_src - 0x18u;
-            (vec3_scale_to((uint32_t *)(uintptr_t)(uintptr_t)(self + 0x130u), XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-16))), arg3), 0u);
+            (vec3_scale_to((uint32_t)(uintptr_t)(self + 0x130u), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), arg3, out_eax, &pnx_callee_ecx), (*out_eax));
             d37 = (double)arg_0x14;
             d38 = (double)(XI_GLOBAL(float, 0x103295d8u));
             xi_st32(self + (320), (uint32_t)(arg4));

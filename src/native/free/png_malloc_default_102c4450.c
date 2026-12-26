@@ -33,7 +33,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         if ((xi_ld8(XI_PTR(unsigned char *, arg1) + (110)) & 0x10u) == 0u)
         {
             pnx_esp = pnx_sp0_src - 0x4u;
-            (png_error(0u, arg1, 0x103c8674u, in_ebx, in_edi, edx, esi, in_ebx, in_edi, esi, (pnx_esp - 0xcu), arg1, 0x103c8674u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            (png_error(0u, arg1, 0x103c8674u, in_ebx, in_edi, edx, esi, in_ebx, in_edi, esi, (pnx_esp - 0xcu), arg1, 0x103c8674u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
             t3 = (*out_edx);
             edx = t3;
         }

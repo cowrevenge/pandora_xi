@@ -202,5 +202,5 @@ E_1018b5d0:
     pnx_esp = pnx_sp0_src - 0x0u;
     *out_esi = in_esi;
     *out_edx = edx;
-    XiZone_XiZone_forward_for_OpenByDvdPos_6XiZoneFi(eax, (uint32_t *)(uintptr_t)(out_edx)); return;
+    XiZone_XiZone_forward_for_OpenByDvdPos_6XiZoneFi(eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)); return;
 }

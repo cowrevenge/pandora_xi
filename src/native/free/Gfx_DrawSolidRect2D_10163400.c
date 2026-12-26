@@ -7,10 +7,8 @@
 
 void Gfx_DrawSolidRect2D(uint32_t arg2, uint32_t in_ecx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x60u;
 double d11;
@@ -83,7 +81,7 @@ double d11;
     xi_st32(pnx_sp0 + (-4), (uint32_t)(arg2));
     *out_edx = (uint32_t)(int16_t)t7;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x64u);
-    (CDx_SetDefaultRenderState(XI_CAST(unsigned char *, in_ecx), arg2, (*out_edx), (pnx_esp - 0x54u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    (CDx_SetDefaultRenderState(XI_CAST(unsigned char *, in_ecx), arg2, (*out_edx), (pnx_esp - 0x54u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
     t13 = (*out_edx);
     xi_st32(pnx_sp0 + (-84), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-88), (uint32_t)(7u));

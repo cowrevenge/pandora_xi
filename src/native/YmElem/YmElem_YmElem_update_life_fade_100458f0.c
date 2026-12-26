@@ -16,7 +16,7 @@ double d1;
     eax = xi_fsw(d1, (double)(XI_GLOBAL(float, 0x10329a18u)), (*pnx_top), 0u, in_fswx) & 0x100u;
     d2 = (double)(float)(double)(self->field_0x12c);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (CMoOtTask_OnMove_shared_step(XI_PTRP(unsigned char *, self), cow_f2bits(d2), (pnx_esp - 0x8u), cow_f2bits(d2), &pnx_callee_eax), 0u);
+    (CMoOtTask_OnMove_shared_step(XI_PTRP(unsigned char *, self), cow_f2bits(d2), (pnx_esp - 0x8u), cow_f2bits(d2), &pnx_callee_eax), pnx_callee_eax);
     return;
 L_10045915: ;
     self->field_0x138 = (uint32_t)(0x3f800000u);

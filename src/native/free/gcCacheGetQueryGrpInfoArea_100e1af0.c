@@ -3,9 +3,11 @@
 #include "gcCacheGetQueryGrpInfoArea_100e1af0.h"
 #include "gcCacheGetLocalWorkArea_100e19c0.h"
 
-void gcCacheGetQueryGrpInfoArea(uint32_t *out_ecx, uint32_t *out_edx)
+void gcCacheGetQueryGrpInfoArea(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+*out_eax = (XI_GLOBAL(uint32_t, 0x104df770u));
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
@@ -13,7 +15,7 @@ void gcCacheGetQueryGrpInfoArea(uint32_t *out_ecx, uint32_t *out_edx)
     if ((XI_GLOBAL(uint32_t, 0x104df770u)) == 0) {
         return;
       }
-      (gcCacheGetLocalWorkArea(xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (79516)), &pnx_callee_eax), 0u);
+      (gcCacheGetLocalWorkArea(xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df770u))) + (79516)), out_eax, &pnx_callee_ecx), (*out_eax));
       return;
 /* COW_LIFTED END */
 }

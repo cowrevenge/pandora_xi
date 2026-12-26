@@ -5,7 +5,6 @@
 
 void FsTextInputDisplay_FsTextInputDisplay__openModeTag(struct FsTextInputDisplay *self, uint32_t arg1, uint32_t pnx_sp0_src, uint32_t *out_eax)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t esi;
@@ -34,7 +33,7 @@ L_101b8cd7: ;
 L_101b8d14: ;
     *out_eax = arg1 - 2u;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (get_font_by_index(0xfu, &pnx_callee_eax), 0u);
+    t2 = (get_font_by_index(0xfu, out_eax), (*out_eax));
     t3 = xi_ld32(XI_PTR(unsigned char *, esi * 4u + xi_ld32(XI_PTR(unsigned char *, t2) + (0)) - 4u));
     self->field_0x30 = (uint32_t)(t3);
 ;

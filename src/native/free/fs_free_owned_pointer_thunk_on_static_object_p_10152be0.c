@@ -5,9 +5,10 @@
 
 uint32_t fs_free_owned_pointer_thunk_on_static_object_p(uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
+    uint32_t pnx_esp = pnx_sp0_src;
 uint32_t result;
 
-    result = (pnx_gcall(0x10257870u, 0x1u, 0u, 0u, 0u, 1u, 0x105784E8u), 0u);
+    result = (fs_free_owned_pointer(0x105784E8u, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
 
     return result;
     return 0u;

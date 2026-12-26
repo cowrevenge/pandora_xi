@@ -7,6 +7,7 @@ void SqinSkin_in_file_sqinSkin_a_shared_step(uint32_t param, uint32_t eax, uint3
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -26,7 +27,7 @@ if (param == 0u)
      *
      * The target must see the same stack pointer as this function did:
      *   [esp]     = return;
-    (SqdfShape_in_file_sqdfShape_c(adjusted, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    (SqdfShape_in_file_sqdfShape_c(adjusted, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx), pnx_callee_eax);
     /* (closed by tools/nativeize.py: a rewrite removed the end of this vendor comment) */
 
 }

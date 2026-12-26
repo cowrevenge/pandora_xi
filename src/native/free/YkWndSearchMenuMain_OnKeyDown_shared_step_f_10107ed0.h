@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void YkWndSearchMenuMain_OnKeyDown_shared_step_f(uint32_t *param_1, uint32_t param_2, uint32_t *out_eax);
+void YkWndSearchMenuMain_OnKeyDown_shared_step_f(uint32_t param_1, uint32_t param_2, uint32_t *out_eax, uint32_t *out_ecx);

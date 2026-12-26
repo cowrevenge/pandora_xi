@@ -6,7 +6,6 @@
 
 void KaHelpMes_Draw_step_KaCompassInit(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t *out_eax)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -34,7 +33,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             t3 = xi_ld32(self + (20));
             t4 = edi + (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, eax) + (32)) - (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, eax) + (34));
             pnx_esp = pnx_sp0_src - 0x8u;
-            (YmMenuShape_Draw(0u, XI_CAST(unsigned char *, eax), t4, arg2, t3, 0u, 0u, in_ebx, edi, in_edx, in_esi, in_fswx, in_ebp, in_ebx, edi, in_esi, (pnx_esp - 0x18u), 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+            (YmMenuShape_Draw(0u, XI_CAST(unsigned char *, eax), t4, arg2, t3, 0u, 0u, in_ebx, edi, in_edx, in_esi, in_fswx, in_ebp, in_ebx, edi, in_esi, (pnx_esp - 0x18u), 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), (*out_eax));
         }
     }
     return;

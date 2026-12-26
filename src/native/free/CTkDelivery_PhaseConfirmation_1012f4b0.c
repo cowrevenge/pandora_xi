@@ -5,7 +5,6 @@
 
 void CTkDelivery_PhaseConfirmation(unsigned char *self, uint32_t pnx_sp0_src, uint32_t *out_eax)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -18,7 +17,7 @@ uint32_t eax;
     ecx = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (182808));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (SendReqPost_confirm((pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t1 = (SendReqPost_confirm((pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, &pnx_callee_edx), (*out_eax));
     if ((uint8_t)t1 == 0u) goto L_1012f4e0;
     xi_st32(self + (448), (uint32_t)(0x12cu));
     xi_st16(self + (436), (uint16_t)(4u));

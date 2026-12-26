@@ -22,7 +22,7 @@ uint32_t eax;
     ecx = ((uint32_t)(uintptr_t)(self) & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, 0x10483160u + (uint8_t)arg1));
     t1 = (arg1 & 0xffffff00u) | (uint8_t)arg1 != 0u;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (send_0x116_unity_menu(t1, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t2 = (send_0x116_unity_menu(t1, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
     if ((uint8_t)t2 == 0u)
     {
         eax = t2;

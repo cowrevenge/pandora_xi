@@ -5,7 +5,6 @@
 
 uint32_t ntTcpDLLGetError_wrapper(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x108u;
 uint32_t t1;
@@ -18,7 +17,7 @@ uint32_t t1;
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-256));
     *out_edx = t1;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x10cu);
-    t2 = (ntTcpDLLGetError(t1, XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-256))), &pnx_callee_eax), 0u);
+    t2 = (ntTcpDLLGetError(t1, XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-256))), out_eax), (*out_eax));
     t3 = (*out_edx);
     *out_edx = t3;
     return t2;

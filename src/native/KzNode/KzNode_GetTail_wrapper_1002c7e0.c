@@ -22,7 +22,7 @@ uint32_t ecx;
 L_1002c7f1: ;
     *out_edx = (uint32_t)(uintptr_t)(self);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (List_GetTail(ecx, &pnx_callee_eax), 0u);
+    t1 = (List_GetTail(ecx, &pnx_callee_eax), pnx_callee_eax);
     t2 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, t1) + (4), (uint32_t)(t2));
     xi_st32(XI_PTR(unsigned char *, t2) + (8), (uint32_t)(t1));

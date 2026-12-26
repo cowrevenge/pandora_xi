@@ -2,8 +2,14 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "atrac3_dec_clear_uncoded_band_102cf240.h"
 
-void atrac3_dec_clear_uncoded_band(uint32_t param_1, uint32_t param_2)
+void atrac3_dec_clear_uncoded_band(uint32_t param_1, uint32_t param_2, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
+*out_edx = param_1;
+*out_edi = in_esi;
+*out_eax = 0u;
+*out_ecx = 128u;
+*out_edx = (uint32_t)(param_1);
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */

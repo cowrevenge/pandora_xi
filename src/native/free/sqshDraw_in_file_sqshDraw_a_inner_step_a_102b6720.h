@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void sqshDraw_in_file_sqshDraw_a_inner_step_a(uint32_t *param_1);
+void sqshDraw_in_file_sqshDraw_a_inner_step_a(uint32_t param_1, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi);

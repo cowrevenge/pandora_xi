@@ -119,7 +119,7 @@ L_101ca5fc: ;
     *out_edx = edx;
     t9 = xi_ld8(XI_PTR(unsigned char *, esi) + (0));
     pnx_esp = pnx_sp0_src - 0x14u;
-    t10 = (menu_cnqframe_fn_1011c900(esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t10 = (menu_cnqframe_fn_1011c900(esi, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
     t11 = (*out_edx);
     if ((uint8_t)t10 == 0u)
     {

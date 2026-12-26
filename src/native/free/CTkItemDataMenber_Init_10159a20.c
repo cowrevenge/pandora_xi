@@ -10,7 +10,6 @@
 
 void CTkItemDataMenber_Init(unsigned char *self, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x24u;
 double d16;
@@ -115,7 +114,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x28u);
     d19 = (double)(float)(double)(int32_t)(uint32_t)(int16_t)t17;
     xi_stf32(pnx_sp0 + (-8), (float)((float)d19));
     *out_edx = t18;
-    t20 = (config_get_value(0xc4u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t20 = (config_get_value(0xc4u, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t21 = (*out_edx);
     xi_st32(pnx_sp0 + (-12), (uint32_t)(t20));
     t22 = arg_0x4;
@@ -125,7 +124,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x28u);
     xi_stf32(XI_PTR(unsigned char *, t22) + (0), (float)((float)d24));
     d25 = xi_fr(pnx_fcw, d23 * (double)xi_ldf32(XI_PTR(unsigned char *, t22) + (8)));
     xi_stf32(XI_PTR(unsigned char *, t22) + (8), (float)((float)d25));
-    (CTkItemDataMenber_init_icon_matrix(XI_CAST(unsigned char *, (*out_ecx)), t22, edx, 0u, (pnx_esp - 0x8u), pnx_st, pnx_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (CTkItemDataMenber_init_icon_matrix(XI_CAST(unsigned char *, (*out_ecx)), t22, edx, 0u, (pnx_esp - 0x8u), pnx_st, pnx_top, 0u, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-4))));
     d26 = xi_fr(pnx_fcw, (double)xi_ldf32(self + (16)) + (double)xi_ldf32(XI_PTR(unsigned char *, t22) + (0)));
     xi_stf32(self + (16), (float)((float)d26));

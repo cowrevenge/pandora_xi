@@ -3,8 +3,12 @@
 #include "game_call_helper_indirect_h_shared_step_inner_step_10214820.h"
 #include "game_call_helper_indirect_h_shared_step_inner_step_shared_step_102148e0.h"
 
-void game_call_helper_indirect_h_shared_step_inner_step(uint32_t param_1, uint32_t in_eax, uint32_t *out_edx)
+void game_call_helper_indirect_h_shared_step_inner_step(uint32_t param_1, uint32_t in_eax, uint32_t *out_edx, uint32_t *out_esi)
 {
+*out_edx = 0u;
+*out_esi = 0u;
+*out_esi = 0u;
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */

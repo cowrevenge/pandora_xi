@@ -12,7 +12,6 @@
 
 uint32_t gcCacheCollectFriendID(uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -112,7 +111,7 @@ L_100e30a3: ;
             *out_ecx = ecx;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x10u;
-            t11 = (gcFriendRealCheck(XI_CAST(uint32_t *, esi), &pnx_callee_eax), 0u);
+            t11 = (gcFriendRealCheck(XI_CAST(uint32_t *, esi), out_eax), (*out_eax));
             t12 = (*out_ecx);
             t13 = (*out_edx);
             if ((uint8_t)t11 == 0u)
@@ -128,7 +127,7 @@ L_100e30a3: ;
                 *out_ecx = ecx;
                 *out_edx = edx;
                 pnx_esp = pnx_sp0_src - 0x10u;
-                t14 = (gcFriendActiveCheck(XI_CAST(uint32_t *, esi), &pnx_callee_eax), 0u);
+                t14 = (gcFriendActiveCheck(XI_CAST(uint32_t *, esi), out_eax), (*out_eax));
                 t15 = (*out_ecx);
                 t16 = (*out_edx);
                 if ((uint8_t)t14 == 0u)
@@ -144,7 +143,7 @@ L_100e30a3: ;
                     *out_ecx = ecx;
                     *out_edx = edx;
                     pnx_esp = pnx_sp0_src - 0x10u;
-                    t17 = (gcFriendActiveCharContentsCheckFfxi(esi, &pnx_callee_eax), 0u);
+                    t17 = (gcFriendActiveCharContentsCheckFfxi(esi, out_eax), (*out_eax));
                     t18 = (*out_ecx);
                     t19 = (*out_edx);
                     if ((uint8_t)t17 == 0u)
@@ -159,7 +158,7 @@ L_100e30a3: ;
                         edx = t19;
                         *out_edx = edx;
                         pnx_esp = pnx_sp0_src - 0x10u;
-                        t20 = (gcFriendFfxiWorldNoGet(esi, &pnx_callee_eax), 0u);
+                        t20 = (gcFriendFfxiWorldNoGet(esi, out_eax), (*out_eax));
                         t21 = (*out_edx);
                         if ((uint16_t)t20 != loc_4)
                         {
@@ -172,7 +171,7 @@ L_100e30a3: ;
                             ecx = loc_4;
                             edx = t21;
                             pnx_esp = pnx_sp0_src - 0x10u;
-                            t22 = (YkWndFriendMain_fn_100e78d0(esi, &pnx_callee_eax), 0u);
+                            t22 = (YkWndFriendMain_fn_100e78d0(esi, out_eax), (*out_eax));
                             xi_st32(XI_PTR(unsigned char *, arg2 + (uint16_t)edi * 4u), (uint32_t)(t22));
                             eax = t22;
                             ecx = (uint16_t)edi;

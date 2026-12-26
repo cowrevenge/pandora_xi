@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void CXiSkeletonActor_IsMotionLock_Set(uint32_t *param_1, uint32_t param_2);
+void CXiSkeletonActor_IsMotionLock_Set(uint32_t *param_1, uint32_t param_2, uint32_t *out_edx);

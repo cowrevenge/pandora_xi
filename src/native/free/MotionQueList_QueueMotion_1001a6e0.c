@@ -6,7 +6,6 @@
 
 void MotionQueList_QueueMotion(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg8, uint32_t arg9, uint32_t arg10, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -25,7 +24,7 @@ uint32_t eax;
     uint32_t t5;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (XiActor_GetMotStop(arg1, &pnx_callee_eax), 0u);
+    t1 = (XiActor_GetMotStop(arg1, out_eax), (*out_eax));
     t2 = (*out_edx);
     if (t1 == 0u) goto L_1001a702;
     edx = t2;
@@ -41,7 +40,7 @@ L_1001a702: ;
         {
             *out_eax = arg8 * 5u;
             pnx_esp = pnx_sp0_src - 0xcu;
-    t5 = (uint32_t)(uintptr_t)((KzMotionQueList_AppendSync(0u, (unsigned char *)(uintptr_t)(uintptr_t)(arg8 * 0x14u + (uint32_t)(uintptr_t)(self)), arg2, arg3, arg4, arg5, arg6, arg7, arg9, arg10, in_edi, in_esi, (pnx_esp - 0x24u), arg2, arg3, arg4, arg5, arg6, arg7, arg9, arg10, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
+    t5 = (uint32_t)(uintptr_t)((KzMotionQueList_AppendSync(0u, (unsigned char *)(uintptr_t)(uintptr_t)(arg8 * 0x14u + (uint32_t)(uintptr_t)(self)), arg2, arg3, arg4, arg5, arg6, arg7, arg9, arg10, in_edi, in_esi, (pnx_esp - 0x24u), arg2, arg3, arg4, arg5, arg6, arg7, arg9, arg10, &pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
             if (arg8 == 0u)
             {
                 eax = t5;

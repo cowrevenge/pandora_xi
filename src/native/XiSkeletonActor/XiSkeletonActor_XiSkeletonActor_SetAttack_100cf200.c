@@ -9,7 +9,6 @@ uint32_t XiSkeletonActor_XiSkeletonActor_SetAttack(struct XiSkeletonActor *self,
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
 /* add ecx, 0x674 */
     const uint32_t adjusted_self = (uint32_t)(uintptr_t)(self) + 0x674u;
 
@@ -38,7 +37,7 @@ uint32_t XiSkeletonActor_XiSkeletonActor_SetAttack(struct XiSkeletonActor *self,
            ends in ret 8, so it pops two stack argument words. Use thiscall
            with ecx = loaded_ecx and two stack args.
         */
-        *out_eax = (KzObject_KzObject_call_helper_for_XiSkeletonActor_SetAttack(loaded_ecx, arg1, 0u, (pnx_esp - 0xcu), &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        *out_eax = (KzObject_KzObject_call_helper_for_XiSkeletonActor_SetAttack(loaded_ecx, arg1, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, &pnx_callee_edx), 0u);
     }
 
     /*

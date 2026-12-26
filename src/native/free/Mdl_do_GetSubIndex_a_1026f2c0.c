@@ -52,7 +52,7 @@ L_1026f2d4: ;
             xi_st32(XI_PTR(unsigned char *, esi) + (152), (uint32_t)(t4));
             *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-            t5 = (Chn_GetSubIndex(XI_CAST(uint32_t *, esi), &pnx_callee_eax), 0u);
+            t5 = (Chn_GetSubIndex(XI_CAST(uint32_t *, esi), &pnx_callee_eax), pnx_callee_eax);
             t6 = (*out_edx);
             if ((int32_t)xi_ld32(XI_PTR(unsigned char *, esi) + (152)) < (int32_t)(t5 * 2u))
             {
@@ -68,7 +68,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             *out_ecx = ecx;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0xcu;
-            (Mdl_do_GetFlagByte14(edi, eax, ecx, edx, &pnx_callee_eax), 0u);
+            (Mdl_do_GetFlagByte14(edi, eax, ecx, edx, &pnx_callee_eax), pnx_callee_eax);
             t7 = (*out_ecx);
             t8 = (*out_edx);
             ecx = t7;

@@ -546,7 +546,7 @@ E_100145e1:
 E_100145d3:
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0x70u;
-        t53 = (XiActor_CXiActor_Construct(eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t53 = (XiActor_CXiActor_Construct(eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         XI_GLOBAL(uint32_t, 0x10480af0u) = (uint32_t)(t53);
 ;
         eax = t53;

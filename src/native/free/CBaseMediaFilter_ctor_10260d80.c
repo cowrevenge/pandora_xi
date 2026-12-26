@@ -12,7 +12,7 @@ uint32_t t1;
     uint32_t t2;
     uint32_t t3;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (CUnknown_ctor((uint32_t)(uintptr_t)(self), arg1, arg2, 0u, 0u, 0u, &pnx_callee_eax), 0u);
+    (CUnknown_ctor((uint32_t)(uintptr_t)(self), arg1, arg2, 0u, 0u, 0u, &pnx_callee_eax), pnx_callee_eax);
     xi_st32(self + (16), (uint32_t)(0u));
     xi_st32(self + (20), (uint32_t)(0u));
     xi_st32(self + (24), (uint32_t)(0u));

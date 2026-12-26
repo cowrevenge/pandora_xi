@@ -39,7 +39,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
                 edx = t2;
 E_1014afef:
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-                (mojishadow(arg2, arg3, eax, 0u, 0x80808080u, (pnx_esp - 0x18u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                (mojishadow(arg2, arg3, eax, 0u, 0x80808080u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
             }
         }
     }

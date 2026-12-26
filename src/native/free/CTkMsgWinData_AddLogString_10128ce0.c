@@ -418,7 +418,7 @@ E_10128e35:
     t31 = arg_0x4;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x67cu);
 
-    t32 = pnx_gcall(0x1012a360u, 0x6u, 0u, (uint32_t)(uintptr_t)(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-1596)))), (uint32_t)(uintptr_t)(edx), 0u);
+    t32 = NetCellFont_InitTextLayout(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-1596))), edx, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     eax = t32;
     edi = t31;
 E_10128e50:

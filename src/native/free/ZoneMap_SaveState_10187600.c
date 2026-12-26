@@ -11,7 +11,6 @@ void ZoneMap_SaveState(uint32_t param_1, uint32_t in_eax, uint32_t in_ebx, uint3
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
@@ -46,7 +45,7 @@ void ZoneMap_SaveState(uint32_t param_1, uint32_t in_eax, uint32_t in_ebx, uint3
         xi_st32(XI_PTR(unsigned char *, param_1) + (424), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (112))));
         return;
       }
-      (ZoneMap_UpdateOrbit(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), (XI_GLOBAL(uint32_t, 0x1065cb18u)), in_ebx, in_edi, in_esi, in_fswx, in_ebx, in_esi, (pnx_esp - 0x8u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+      (ZoneMap_UpdateOrbit(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), (XI_GLOBAL(uint32_t, 0x1065cb18u)), in_ebx, in_edi, in_esi, in_fswx, in_ebx, in_esi, (pnx_esp - 0x8u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
       return;
 /* COW_LIFTED END */
 }

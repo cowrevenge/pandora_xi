@@ -5,6 +5,7 @@
 
 uint32_t forward_to_help_set_member_indirect_stub(unsigned char *self, uint32_t param2)
 {
-return (uint32_t)(uintptr_t)((help_set_member_indirect((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x30u), param2), 0u));
+    uint32_t pnx_callee_eax = 0u;
+return (uint32_t)(uintptr_t)((help_set_member_indirect((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x30u), param2, &pnx_callee_eax), pnx_callee_eax));
     return 0u;
 }

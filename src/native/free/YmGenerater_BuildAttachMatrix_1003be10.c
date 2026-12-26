@@ -15,11 +15,9 @@
 
 uint32_t YmGenerater_BuildAttachMatrix(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x7cu;
@@ -353,7 +351,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x44u);
     xi_st32(pnx_sp0 + (-120), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-12))));
     xi_st32(pnx_sp0 + (-124), (uint32_t)(arg1));
     pnx_esp = pnx_sp0_src - 0x24u;
-    YmAttachments_fn_1003b980(arg1, (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), (uint32_t)(pnx_sp0_src + (uint32_t)(-24)), 1u, XI_CAST(double *, (uint32_t)(pnx_sp0_src + (uint32_t)(-24))), XI_CAST(unsigned *, xi_ld32(pnx_sp0 + (-104))), 0u, &pnx_callee_eax, &pnx_callee_edx);
+    YmAttachments_fn_1003b980(arg1, (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), (uint32_t)(pnx_sp0_src + (uint32_t)(-24)), 1u, XI_CAST(double *, (uint32_t)(pnx_sp0_src + (uint32_t)(-24))), XI_CAST(unsigned *, xi_ld32(pnx_sp0 + (-104))), 0u, out_eax, out_edx);
     d115 = xi_fpop(pnx_st, pnx_top);
     loc_34_f = cow_bits2f(0u);
 L_1003c603: ;
@@ -410,7 +408,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x44u);
     xi_st32(pnx_sp0 + (-120), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-24))));
     xi_st32(pnx_sp0 + (-124), (uint32_t)(arg1));
     pnx_esp = pnx_sp0_src - 0x24u;
-    YmAttachments_fn_1003b980(arg1, (uint32_t)(pnx_sp0_src + (uint32_t)(-24)), (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), 0u, XI_CAST(double *, (uint32_t)(pnx_sp0_src + (uint32_t)(-24))), XI_CAST(unsigned *, xi_ld32(pnx_sp0 + (-104))), 0u, &pnx_callee_eax, &pnx_callee_edx);
+    YmAttachments_fn_1003b980(arg1, (uint32_t)(pnx_sp0_src + (uint32_t)(-24)), (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), 0u, XI_CAST(double *, (uint32_t)(pnx_sp0_src + (uint32_t)(-24))), XI_CAST(unsigned *, xi_ld32(pnx_sp0 + (-104))), 0u, out_eax, out_edx);
     d112 = xi_fpop(pnx_st, pnx_top);
     loc_34_f = cow_bits2f(0u);
     goto L_1003c603;
@@ -440,7 +438,7 @@ E_1003bf95:
         xi_st32(pnx_sp0 + (-120), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-24))));
         xi_st32(pnx_sp0 + (-124), (uint32_t)(arg1));
         pnx_esp = pnx_sp0_src - 0x24u;
-        YmAttachments_fn_1003b980(arg1, (uint32_t)(pnx_sp0_src + (uint32_t)(-24)), (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), 0u, XI_CAST(double *, (uint32_t)(pnx_sp0_src + (uint32_t)(-12))), XI_CAST(unsigned *, xi_ld32(pnx_sp0 + (-104))), 0u, &pnx_callee_eax, &pnx_callee_edx);
+        YmAttachments_fn_1003b980(arg1, (uint32_t)(pnx_sp0_src + (uint32_t)(-24)), (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), 0u, XI_CAST(double *, (uint32_t)(pnx_sp0_src + (uint32_t)(-12))), XI_CAST(unsigned *, xi_ld32(pnx_sp0 + (-104))), 0u, out_eax, out_edx);
         d109 = xi_fpop(pnx_st, pnx_top);
         xi_stf32(pnx_sp0 + (-52), (float)((float)(double)(float)d109));
         loc_34_f = (double)(float)d109;
@@ -479,7 +477,7 @@ E_1003c009:
         xi_st32(pnx_sp0 + (-120), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-24))));
         xi_st32(pnx_sp0 + (-124), (uint32_t)(arg1));
         pnx_esp = pnx_sp0_src - 0x24u;
-        YmAttachments_fn_1003b980(arg1, (uint32_t)(pnx_sp0_src + (uint32_t)(-24)), (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), 0u, XI_CAST(double *, (uint32_t)(pnx_sp0_src + (uint32_t)(-12))), XI_CAST(unsigned *, xi_ld32(pnx_sp0 + (-104))), 0u, &pnx_callee_eax, &pnx_callee_edx);
+        YmAttachments_fn_1003b980(arg1, (uint32_t)(pnx_sp0_src + (uint32_t)(-24)), (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), 0u, XI_CAST(double *, (uint32_t)(pnx_sp0_src + (uint32_t)(-12))), XI_CAST(unsigned *, xi_ld32(pnx_sp0 + (-104))), 0u, out_eax, out_edx);
         d106 = xi_fpop(pnx_st, pnx_top);
         xi_stf32(pnx_sp0 + (-52), (float)((float)(double)(float)d106));
         loc_34_f = (double)(float)d106;
@@ -560,7 +558,7 @@ E_1003c101:
     xi_st32(pnx_sp0 + (-120), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-24))));
     xi_st32(pnx_sp0 + (-124), (uint32_t)(arg1));
     pnx_esp = pnx_sp0_src - 0x24u;
-    YmAttachments_fn_1003b980(arg1, (uint32_t)(pnx_sp0_src + (uint32_t)(-24)), (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), 0u, XI_CAST(double *, (uint32_t)(pnx_sp0_src + (uint32_t)(-12))), XI_CAST(unsigned *, xi_ld32(pnx_sp0 + (-104))), 0u, &pnx_callee_eax, &pnx_callee_edx);
+    YmAttachments_fn_1003b980(arg1, (uint32_t)(pnx_sp0_src + (uint32_t)(-24)), (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), 0u, XI_CAST(double *, (uint32_t)(pnx_sp0_src + (uint32_t)(-12))), XI_CAST(unsigned *, xi_ld32(pnx_sp0 + (-104))), 0u, out_eax, out_edx);
     d98 = xi_fpop(pnx_st, pnx_top);
     xi_stf32(pnx_sp0 + (-52), (float)((float)(double)(float)d98));
     loc_34_f = (double)(float)d98;

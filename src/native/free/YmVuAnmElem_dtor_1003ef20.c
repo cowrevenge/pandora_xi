@@ -11,7 +11,6 @@ void YmVuAnmElem_dtor(unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uin
 {
     uint32_t pnx_callee_af = 0u;
     uint32_t pnx_callee_cf = 0u;
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -46,7 +45,7 @@ uint32_t eax;
         eax = (in_eax & 0xffffff00u) | t1;
         *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        (YmTask_fn_10043f00((struct YmTask *)(uintptr_t)(uintptr_t)(self + 0x1ddu), eax, edx, in_esi, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        (YmTask_fn_10043f00((struct YmTask *)(uintptr_t)(uintptr_t)(self + 0x1ddu), eax, edx, in_esi, (pnx_esp - 0x4u), out_eax, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
         t2 = (*out_ecx);
         t3 = (*out_edx);
         t4 = xi_ld32(self + (557));

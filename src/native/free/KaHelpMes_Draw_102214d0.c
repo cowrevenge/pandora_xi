@@ -185,7 +185,7 @@ E_102215af:
                     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-56));
                     t17 = (XI_GLOBAL(uint32_t, 0x104e1b90u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x54u);
-                    t18 = (font_draw_glyph(t17, t15, (uint32_t)(pnx_sp0_src + (uint32_t)(-56)), 0x3f800000u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                    t18 = (font_draw_glyph(t17, t15, (uint32_t)(pnx_sp0_src + (uint32_t)(-56)), 0x3f800000u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                     t19 = (*out_ecx);
                     t20 = (*out_edx);
                     xi_st32(pnx_sp0 + (-88), (uint32_t)(t15));

@@ -9,7 +9,8 @@ void YkMyroom_YkMyroom_GetGridHeight(uint32_t in_eax, uint32_t *out_ecx, uint32_
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
-    pnx_tail_101cec20_101d5df0((uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), (uint32_t)(uintptr_t)(in_eax), (uint32_t)(uintptr_t)(&pnx_callee_eax));
+
+    (FurnitureLocatedInfo_GetGridHeight((*out_ecx), (*out_edx), in_eax, &pnx_callee_eax), pnx_callee_eax);
     return;
       return;
 /* COW_LIFTED END */

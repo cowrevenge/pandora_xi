@@ -16,5 +16,5 @@ uint32_t arg = arg_0x4;
 
     arg_0x4 = (uint32_t)(arg);
 
-    (YkWndSearchMenuZone_menu_arealist_step_SetItem_inner_step_a_inner_step(arg, &pnx_callee_eax), 0u);
+    (YkWndSearchMenuZone_menu_arealist_step_SetItem_inner_step_a_inner_step(arg, &pnx_callee_eax), pnx_callee_eax);
 }

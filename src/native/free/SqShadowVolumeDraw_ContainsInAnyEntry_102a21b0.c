@@ -26,7 +26,7 @@ L_102a21c8: ;
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (SqShadowVolumeDraw_ContainsInt(edi, arg2, &pnx_callee_eax), 0u);
+    t1 = (SqShadowVolumeDraw_ContainsInt(edi, arg2, &pnx_callee_eax), pnx_callee_eax);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 != 0u) goto L_102a21e8;

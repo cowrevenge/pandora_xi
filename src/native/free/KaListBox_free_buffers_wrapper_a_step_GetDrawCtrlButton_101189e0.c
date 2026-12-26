@@ -39,7 +39,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         t4 = (uint32_t)(int16_t)xi_ld16(self + (84));
         t5 = (uint32_t)(int16_t)xi_ld16(self + (82));
         pnx_esp = pnx_sp0_src - 0x8u;
-        (CTkDrawCtrlButton_LocateCalc(XI_CAST(unsigned char *, eax), t5, t4, t3, (pnx_esp - 0x10u), t5, t3, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx), 0u);
+        (CTkDrawCtrlButton_LocateCalc(XI_CAST(unsigned char *, eax), t5, t4, t3, (pnx_esp - 0x10u), t5, t3, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx), pnx_callee_eax);
     }
     if ((int32_t)(edi + 1u) < (int16_t)xi_ld16(self + (88)))
     {

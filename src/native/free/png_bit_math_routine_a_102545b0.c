@@ -7,7 +7,6 @@
 
 void png_bit_math_routine_a(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -38,7 +37,7 @@ uint32_t eax;
     *out_eax = t1;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = operator_delete(t1, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx));
+    t2 = operator_delete(t1, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_ecx));
     t3 = (*out_edx);
     xi_st32(self + (36), (uint32_t)(0u));
     xi_st32(self + (40), (uint32_t)(0u));
@@ -47,7 +46,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_ecx = t4;
     *out_edx = t3;
     pnx_esp = pnx_sp0_src - 0x10u;
-    operator_delete(t4, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx));
+    operator_delete(t4, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_ecx));
     t5 = (*out_ecx);
     t6 = (*out_edx);
     xi_st32(self + (20), (uint32_t)(0u));
@@ -68,7 +67,7 @@ L_102545e9: ;
     {
         eax = xi_ld32(XI_PTR(unsigned char *, esi) + (4));
         pnx_esp = pnx_sp0_src - 0x14u;
-        t7 = (std_compute_indirect(eax, &pnx_callee_eax), 0u);
+        t7 = (std_compute_indirect(eax, out_eax), (*out_eax));
         if (xi_ld8(XI_PTR(unsigned char *, t7) + (0)) == 0u)
         {
             eax = t7;
@@ -77,7 +76,7 @@ L_102545e9: ;
         t8 = xi_ld32(XI_PTR(unsigned char *, esi) + (4));
         *out_edx = t8;
         pnx_esp = pnx_sp0_src - 0x10u;
-        t9 = (std_compute_indirect(t8, &pnx_callee_eax), 0u);
+        t9 = (std_compute_indirect(t8, out_eax), (*out_eax));
         t10 = (*out_edx);
         if (xi_ld8(XI_PTR(unsigned char *, t9) + (0)) == 0xffu)
         {
@@ -89,7 +88,7 @@ L_102545e9: ;
         *out_ecx = esi;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x10u;
-        t12 = (std_compute_indirect(t11, &pnx_callee_eax), 0u);
+        t12 = (std_compute_indirect(t11, out_eax), (*out_eax));
         t13 = (*out_ecx);
         t14 = (*out_edx);
         xi_st8(XI_PTR(unsigned char *, t12) + (0), (uint8_t)((uint8_t)(xi_ld8(XI_PTR(unsigned char *, t12) + (0)) - 1u)));
@@ -108,7 +107,7 @@ L_1025462e: ;
 L_1025463e: ;
     t19 = xi_ld32(self + (4));
     pnx_esp = pnx_sp0_src - 0x10u;
-    operator_delete(t19, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx));
+    operator_delete(t19, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_ecx));
     xi_st32(self + (4), (uint32_t)(0u));
     xi_st32(self + (8), (uint32_t)(0u));
     xi_st32(self + (12), (uint32_t)(0u));
@@ -119,7 +118,7 @@ L_1025461b: ;
     *out_ecx = esi;
     *out_edx = t16;
     pnx_esp = pnx_sp0_src - 0x10u;
-    (call_operator_delete_stub(t16, t15, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (call_operator_delete_stub(t16, t15, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t17 = (*out_ecx);
     t18 = (*out_edx);
     ecx = t17;

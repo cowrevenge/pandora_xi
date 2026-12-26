@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void YkWndMapMain_request_map_markers(uint32_t *param_1, uint32_t *out_edx);
+void YkWndMapMain_request_map_markers(uint32_t *param_1, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi);

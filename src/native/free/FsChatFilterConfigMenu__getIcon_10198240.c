@@ -66,7 +66,7 @@ L_101982a8: ;
     eax = (uint8_t)eax;
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x30u);
     pnx_esp = pnx_sp0_src - 0x8u;
-    t3 = (uint32_t)(uintptr_t)((bitset_test_offset_30(eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x30u), &pnx_callee_eax), 0u));
+    t3 = (uint32_t)(uintptr_t)((bitset_test_offset_30(eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x30u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx)), pnx_callee_eax));
     t4 = (*out_ecx);
     if ((uint8_t)t3 == 0u)
     {
@@ -79,7 +79,7 @@ L_101982d4: ;
     goto L_101982dc;
 L_101982f7: ;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t7 = (uint32_t)(uintptr_t)((bitset_test_offset_30(eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x30u), &pnx_callee_eax), 0u));
+    t7 = (uint32_t)(uintptr_t)((bitset_test_offset_30(eax, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x30u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx)), pnx_callee_eax));
     if ((uint8_t)t7 == 0u) goto L_10198312;
     return 1u;
 L_10198312: ;

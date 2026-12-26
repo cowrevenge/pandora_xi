@@ -1812,7 +1812,7 @@ E_1009493a:
 E_1009492f:
         *out_eax = eax;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x34u);
-        t343 = (XiActor_CXiActor_Construct(eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t343 = (XiActor_CXiActor_Construct(eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         esi = t343;
     }
 E_1009493c:
@@ -2060,7 +2060,7 @@ E_1009500b:
     *out_esi = esi;
     *out_edi = edi;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x34u);
-    t454 = (pnx_gcall(0x1008f740u, 0x6u, 0u, (uint32_t)(uintptr_t)(XI_CAST(unsigned char *, esi)), (uint32_t)(uintptr_t)(t452), 0u), 0u);
+    t454 = (XiAtelBuff_ObjectNew(0u, XI_CAST(unsigned char *, esi), in_af, in_cf, in_df, in_ebp, in_ebx, edi, t452, esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, edi, esi, (pnx_esp - 0x4u), pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t455 = (*out_edx);
     *out_edx = t455;
     t456 = (XiFileManager_finishAll(eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
@@ -2324,7 +2324,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x34u);
     t530 = xi_ld16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (265650));
     xi_st32(XI_PTR(unsigned char *, esi) + (300), (uint32_t)(t529));
     *out_edx = ((uint32_t)(int8_t)(t530 >> 6u) << 0xdu ^ t528) & 0x2000u;
-    t531 = (pnx_gcall(0x10095650u, 0x1u, (uint32_t)(uintptr_t)(t529), 0u, 0u, 0u), 0u);
+    t531 = (ZoneSetUp_forward_helper(t529, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t532 = (*out_ecx);
     t533 = (*out_edx);
     *out_ebx = 0u;

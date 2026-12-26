@@ -2,8 +2,12 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_chswin_OnKeyDown_inner_step_a_10245070.h"
 
-void menu_chswin_OnKeyDown_inner_step_a(uint32_t param_1)
+void menu_chswin_OnKeyDown_inner_step_a(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx)
 {
+*out_ecx = (XI_GLOBAL(uint32_t, 0x10669080u));
+*out_eax = 1u;
+*out_eax = (uint32_t)(0x1u);
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */

@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void SqVec_float_math_small_m(uint32_t *param_1);
+void SqVec_float_math_small_m(uint32_t param_1, uint32_t *out_eax);

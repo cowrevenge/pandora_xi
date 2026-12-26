@@ -389,7 +389,7 @@ E_100d56bc:
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0xf8u;
-    t46 = (vec3_scale_inplace(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-200))), 0xbf800000u), 0u);
+    t46 = (vec3_scale_inplace((uint32_t)(pnx_sp0_src + (uint32_t)(-200)), 0xbf800000u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
     t47 = (*out_edx);
     eax = t46;
     edx = t47;

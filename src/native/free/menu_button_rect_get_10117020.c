@@ -8,7 +8,6 @@ void menu_button_rect_get(unsigned char *self, uint32_t pnx_sp0_src, uint32_t ar
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -35,7 +34,7 @@ L_10117049: ;
 L_1011704c: ;
     t1 = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, xi_ld32(self + (4))) + (58));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (4))) + (92))), eax, t1, 1u, 0u, 0u, 0u, edx, (pnx_esp - 0x14u), &pnx_callee_edx), 0u);
+    (CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (4))) + (92))), eax, t1, 1u, 0u, 0u, 0u, edx, (pnx_esp - 0x14u), out_edx), 0u);
     return;
 L_10117064: ;
     t2 = xi_ld32(self + (4));

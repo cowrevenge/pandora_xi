@@ -6,7 +6,6 @@
 
 uint32_t ntTcpDLL_do_MarkState3(unsigned char *self, uint32_t in_ebp, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x4u;
 uint32_t t1;
@@ -23,7 +22,7 @@ uint32_t t1;
     *out_edx = in_edx;
     t1 = (XI_GLOBAL(uint32_t, 0x1099aeb0u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0xcu);
-    t2 = (FontGlyphCache_MarkState3(t1, &pnx_callee_eax), 0u);
+    t2 = (FontGlyphCache_MarkState3(t1, out_eax), (*out_eax));
     t3 = (*out_ecx);
     t4 = (*out_edx);
     *out_cf = 0u;

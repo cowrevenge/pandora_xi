@@ -9,9 +9,8 @@ void png_memcpy_check(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint
     uint32_t pnx_callee_df = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
-*out_eax = fn_103169e0(0u, 0u, param_2, param_3, param_4, (*out_eax), (*out_ecx), in_edi, in_esi, (pnx_esp - 0x10u), &pnx_callee_df, &pnx_callee_ebp, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+*out_eax = fn_103169e0(0u, 0u, param_2, param_3, param_4, (*out_eax), (*out_ecx), in_edi, in_esi, (pnx_esp - 0x10u), &pnx_callee_df, &pnx_callee_ebp, &pnx_callee_edi, out_edx, &pnx_callee_esi);
 return;
 /* COW_LIFTED END */
 }

@@ -10,7 +10,6 @@
 uint32_t FsUserData_save(uint32_t pnx_entry, unsigned char *self, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x9cu;
@@ -101,11 +100,11 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x88u);
     *out_eax = t4;
     *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-104));
     pnx_esp = pnx_sp0_src - 0x4u;
-    t5 = (MD5Update((uint32_t)(pnx_sp0_src + (uint32_t)(-104)), t4, t3, 0u, 0u, edi, esi, (pnx_esp - 0x98u), &pnx_callee_edx), 0u);
+    t5 = (MD5Update((uint32_t)(pnx_sp0_src + (uint32_t)(-104)), t4, t3, 0u, 0u, edi, esi, (pnx_esp - 0x98u), out_edx), 0u);
     t6 = (*out_ecx);
     xi_st32(pnx_sp0 + (-156), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-104))));
     pnx_esp = pnx_sp0_src - 0x8u;
-    (MD5Final((uint32_t)(pnx_sp0_src + (uint32_t)(-104)), edi, esi, (pnx_esp - 0x98u), &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (MD5Final((uint32_t)(pnx_sp0_src + (uint32_t)(-104)), edi, esi, (pnx_esp - 0x98u), &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u);
     t7 = xi_ld32(pnx_sp0 + (-16));
     xi_st32(pnx_sp0 + (-120), (uint32_t)(t7));
     t8 = xi_ld32(pnx_sp0 + (-12));

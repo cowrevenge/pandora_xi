@@ -8,7 +8,6 @@ uint32_t InstallerDebugHandler(unsigned char *self, uint32_t param_1, uint32_t i
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x108u;
@@ -41,8 +40,8 @@ uint32_t ebp = in_ebp;
 
             case 2u:
             {
-                const uint32_t v = (InstallerDebugHandler_get_global_helper(&pnx_callee_eax), 0u);
-                fn_10312031((*out_ecx), XI_PTRP(unsigned char *, buf), 0x1035065cu, v, ebp, edx, esi, esi, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx, &pnx_callee_esi);
+                const uint32_t v = (InstallerDebugHandler_get_global_helper(&pnx_callee_eax), pnx_callee_eax);
+                fn_10312031((*out_ecx), XI_PTRP(unsigned char *, buf), 0x1035065cu, v, ebp, edx, esi, esi, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), out_edx, &pnx_callee_esi);
                 break;
             }
 

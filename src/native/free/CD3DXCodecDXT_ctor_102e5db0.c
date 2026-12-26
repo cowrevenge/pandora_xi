@@ -6,7 +6,6 @@
 uint32_t CD3DXCodecDXT_ctor(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -24,7 +23,7 @@ uint32_t eax;
     uint32_t t8;
     uint32_t t9;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    CD3DXCodec_ctor((unsigned char *)(uintptr_t)(uintptr_t)(self), arg1, 0u, 1u, eax, 0u, 0u, edi, in_edx, 0u, (pnx_esp - 0x10u), 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx);
+    CD3DXCodec_ctor((unsigned char *)(uintptr_t)(uintptr_t)(self), arg1, 0u, 1u, eax, 0u, 0u, edi, in_edx, 0u, (pnx_esp - 0x10u), 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, out_edx);
     xi_st32(self + (0), (uint32_t)(0x10346150u));
     if (xi_ld32(XI_PTR(unsigned char *, arg1) + (24)) == 1u)
     {

@@ -478,7 +478,7 @@ E_1029d377:
     *out_eax = eax;
     *out_edx = arg1;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t78 = (sqmdParseItemCount_in_file_sqmdModel_d(XI_CAST(uint32_t *, arg1), t77, 0u, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t78 = (sqmdParseItemCount_in_file_sqmdModel_d(XI_CAST(uint32_t *, arg1), t77, 0u, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t79 = (*out_edx);
     *out_edx = t79;
     return (t78 & 0xffffff00u) | (uint8_t)(t78 | 0xffu);

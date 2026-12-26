@@ -389,7 +389,7 @@ E_10287ecf:
     *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-520));
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x218u);
-    *out_eax = (StChannel_AllocFromPool_shared_step(1u, 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-520)), XI_CAST(uint32_t *, 0u), XI_CAST(uint32_t *, 0u), XI_CAST(uint32_t *, 0u)), 0u);
+    *out_eax = (StChannel_AllocFromPool_shared_step(1u, 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-520)), XI_CAST(uint32_t *, 0u), XI_CAST(uint32_t *, 0u), XI_CAST(uint32_t *, 0u), (uint32_t *)(uintptr_t)(out_eax)), 0u);
     t35 = (*out_ecx);
     t36 = (*out_edx);
     ecx = t35;
@@ -464,7 +464,7 @@ E_10287f41:
     *out_ecx = ecx;
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-520));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x218u);
-    *out_eax = (StChannel_AllocFromPool_shared_step(1u, 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-520)), XI_CAST(uint32_t *, 0u), XI_CAST(uint32_t *, 0u), XI_CAST(uint32_t *, 0u)), 0u);
+    *out_eax = (StChannel_AllocFromPool_shared_step(1u, 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-520)), XI_CAST(uint32_t *, 0u), XI_CAST(uint32_t *, 0u), XI_CAST(uint32_t *, 0u), (uint32_t *)(uintptr_t)(out_eax)), 0u);
     t46 = (*out_ecx);
     t47 = (*out_edx);
     ecx = t46;

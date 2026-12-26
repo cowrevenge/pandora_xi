@@ -170,7 +170,7 @@ E_100aacba:
             *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-12));
             *out_edx = t25;
         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x1cu);
-    t26 = (uint32_t)(uintptr_t)((vec3_scale_to(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-12))), (uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x130u), t25), 0u));
+    t26 = (uint32_t)(uintptr_t)((vec3_scale_to((uint32_t)(pnx_sp0_src + (uint32_t)(-12)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x130u), t25, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)), 0u));
             t27 = (*out_edx);
             xi_st32(pnx_sp0 + (-44), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-12))));
             xi_st32(pnx_sp0 + (-48), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x130u));
@@ -178,7 +178,7 @@ E_100aacba:
             *out_ecx = (uint32_t)(pnx_sp0_src + (uint32_t)(-12));
             *out_edx = t27;
             pnx_esp = pnx_sp0_src - 0x28u;
-    t28 = (uint32_t)(uintptr_t)((vec3_sub((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x130u), (uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x130u), XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-12)))), 0u));
+    t28 = (uint32_t)(uintptr_t)((vec3_sub((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x130u), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x130u), (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
             t29 = (*out_ecx);
             t30 = (*out_edx);
             d31 = xi_fr(pnx_fcw, (double)xi_ldf32(pnx_sp0 + (-16)) - (double)(XI_GLOBAL(float, 0x1032961cu)));

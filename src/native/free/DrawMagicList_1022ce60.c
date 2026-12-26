@@ -8,7 +8,6 @@
 #include "YmMenuShape_Draw_1011fb60.h"
 #include "menu_miss00_fn_1022c730_1022c730.h"
 #include "menu_sortyn_fn_102225f0_102225f0.h"
-#include "mojishadow_10129f00.h"
 
 void DrawMagicList(uint32_t pnx_entry, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_ebp, uint32_t machine_ebx, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
@@ -173,7 +172,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
         t16 = (MenuPanels_GetRowFirstCell(t14, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t17 = (*out_ecx);
         *out_edx = arg3 + 0x12u;
-        (mojishadow(arg3 + 0x12u, arg4, t16, 0u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        pnx_gcall_at(pnx_esp, 0x10129f00u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg3 + 0x12u), (uint32_t)(uintptr_t)(arg4), (uint32_t)(uintptr_t)(t16));
         t18 = (*out_edx);
         t19 = xi_ld16(XI_PTR(unsigned char *, edi) + (66));
         t20 = xi_ld16(XI_PTR(unsigned char *, edi) + (64));

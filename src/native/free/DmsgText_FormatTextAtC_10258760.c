@@ -16,9 +16,9 @@ void DmsgText_FormatTextAtC(unsigned char *self, uint32_t arg1, uint32_t arg2, u
 uint32_t t1;
     uint32_t t2;
 
-    t1 = (uint32_t)(uintptr_t)((XiString_c_str((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xcu), &pnx_callee_eax), 0u));
+    t1 = (uint32_t)(uintptr_t)((XiString_c_str((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0xcu), &pnx_callee_eax), pnx_callee_eax));
     *out_edx = arg1;
-    (DmsgText_ExpandFormCodes(0u, XI_CAST(unsigned char *, arg2), arg1, arg2, arg3, t1, in_af, in_cf, in_df, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    (DmsgText_ExpandFormCodes(0u, XI_CAST(unsigned char *, arg2), arg1, arg2, arg3, t1, in_af, in_cf, in_df, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
     t2 = (*out_edx);
     *out_edx = t2;
     return;

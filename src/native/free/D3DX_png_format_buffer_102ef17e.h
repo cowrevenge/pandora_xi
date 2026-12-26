@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void D3DX_png_format_buffer(uint32_t param_1, uint32_t param_2, uint32_t param_3);
+void D3DX_png_format_buffer(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi);

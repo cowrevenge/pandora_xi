@@ -41,7 +41,7 @@ unsigned af;
     *out_ecx = ecx;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (cmd_recruit_get_global_helper(&pnx_callee_eax), 0u);
+    t1 = (cmd_recruit_get_global_helper(&pnx_callee_eax), pnx_callee_eax);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if ((uint8_t)t1 != 0u)

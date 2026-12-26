@@ -32,7 +32,7 @@ uint32_t eax;
     t4 = xi_ld32(XI_PTR(unsigned char *, arg1) + (36));
     *out_ecx = t2;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t5 = (SqmoPlaybackChannel_Create_wrapper(t4, t3, t2, t1, (pnx_esp - 0x14u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t5 = (SqmoPlaybackChannel_Create_wrapper(t4, t3, t2, t1, (pnx_esp - 0x14u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
     t6 = (*out_ecx);
     if (xi_ld32(XI_PTR(unsigned char *, arg1) + (52)) == 0u)
     {
@@ -64,7 +64,7 @@ L_1027d530: ;
 L_1027d544: ;
     *out_edx = arg2;
     pnx_esp = pnx_sp0_src - 0x8u;
-    (SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_d(0u, XI_CAST(unsigned char *, (*out_ecx)), edi, arg2, in_ebp, in_ebx, edi, (*out_edx), in_esi, in_fswx, in_ebp, in_ebx, edi, in_esi, (pnx_esp - 0xcu), edi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    (SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_d(0u, XI_CAST(unsigned char *, (*out_ecx)), edi, arg2, in_ebp, in_ebx, edi, (*out_edx), in_esi, in_fswx, in_ebp, in_ebx, edi, in_esi, (pnx_esp - 0xcu), edi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
     t8 = (*out_edx);
     *out_edx = t8;
     return edi;

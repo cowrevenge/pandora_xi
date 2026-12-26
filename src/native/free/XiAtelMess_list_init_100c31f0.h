@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void XiAtelMess_list_init(uint32_t *param_1);
+void XiAtelMess_list_init(uint32_t *param_1, uint32_t *out_eax, uint32_t *out_ecx);

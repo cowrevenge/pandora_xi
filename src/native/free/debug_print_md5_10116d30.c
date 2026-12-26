@@ -20,7 +20,7 @@ uint32_t t1;
     xi_st32(pnx_sp0 + (-264), (uint32_t)(arg2));
     *out_ecx = arg2;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x118u);
-    t1 = (NetCellFont_AddOne(arg2, &pnx_callee_eax), 0u);
+    t1 = (NetCellFont_AddOne(arg2, &pnx_callee_eax), pnx_callee_eax);
     t2 = (*out_ecx);
     xi_st32(pnx_sp0 + (-268), (uint32_t)(t1));
     xi_st32(pnx_sp0 + (-272), (uint32_t)(0x1036c178u));

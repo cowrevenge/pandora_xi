@@ -110,7 +110,7 @@ E_10170cee:
     {
 E_10170cf6:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
-        (CYyObject_fn_1016fc90(XI_PTRP(uint32_t *, self)), 0u);
+        (CYyObject_fn_1016fc90(XI_PTRP(uint32_t *, self), (uint32_t *)(uintptr_t)(out_eax)), 0u);
     }
 E_10170cfb:
     *out_ebx = in_ebx;

@@ -76,7 +76,7 @@ E_100185a0:
     *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u);
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-    t1 = pnx_gcall(0x101be510u, 0x4u, 0u, 0u, (uint32_t)(uintptr_t)(edx), 1u, (uint32_t)(uintptr_t)(arg1));
+    t1 = XiFileBase_getFileSize(arg1, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if ((int32_t)t1 <= 0)

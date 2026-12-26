@@ -62,7 +62,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     t7 = (XI_GLOBAL(uint32_t, 0x10578204u));
     t8 = (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), t6, 1u, t4, (*out_edx), (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t9 = (*out_edx);
-    (CTkItemInfo_fn_1013bf40(t7), 0u);
+    (CTkItemInfo_fn_1013bf40(t7, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t10 = (XI_GLOBAL(uint32_t, 0x10664514u));
     t11 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10664514u))) + (8));
     xi_st8(XI_PTR(unsigned char *, t10) + (58), (uint8_t)(0u));

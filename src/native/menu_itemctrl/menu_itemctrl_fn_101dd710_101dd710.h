@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void menu_itemctrl_fn_101dd710(uint32_t param_1, uint32_t param_2, uint32_t param_3);
+void menu_itemctrl_fn_101dd710(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_ecx, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx);

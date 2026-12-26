@@ -379,7 +379,7 @@ E_1001bdc7:
     xi_st32(pnx_sp0 + (-184), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-80))));
     xi_st32(pnx_sp0 + (-188), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-96))));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xb4u);
-    (KzAfterImage_KzAfterImage_push_trail_point_second((uint32_t)(uintptr_t)(self), XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-96))), XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-80)))), 0u);
+    (KzAfterImage_KzAfterImage_push_trail_point_second((uint32_t)(uintptr_t)(self), (uint32_t)(pnx_sp0_src + (uint32_t)(-96)), XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-80))), (uint32_t *)(uintptr_t)(out_eax)), 0u);
 E_1001bdd8:
     t24 = xi_ld32(self + (5280)) + 1u;
     t25 = xi_ld32(self + (5292));

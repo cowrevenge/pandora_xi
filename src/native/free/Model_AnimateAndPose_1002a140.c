@@ -12,7 +12,6 @@
 
 uint32_t Model_AnimateAndPose(unsigned char *self, uint32_t arg4, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x5, uint32_t arg_0x6, uint32_t arg_0x7, uint32_t arg_0x14, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -248,7 +247,7 @@ L_1002a25f: ;
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x24u;
-    t28 = skeleton_pose_bind(XI_CAST(unsigned char *, edi + 8u), ebx, (pnx_esp - 0x4u), &pnx_callee_eax);
+    t28 = skeleton_pose_bind(XI_CAST(unsigned char *, edi + 8u), ebx, (pnx_esp - 0x4u), out_eax);
     t29 = (*out_edx);
     if ((uint8_t)t28 != 0u)
     {
@@ -279,7 +278,7 @@ L_1002a25b: ;
 L_1002a277: ;
     xi_st32(pnx_sp0 + (-40), (uint32_t)(esi));
     pnx_esp = pnx_sp0_src - 0x24u;
-    t30 = MotionQueue_UpdateAllChannels(edi + 0x24u, XI_CAST(unsigned char *, esi), eax, ebp, ebx, edi, edx, esi, ebp, ebx, edi, esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t30 = MotionQueue_UpdateAllChannels(edi + 0x24u, XI_CAST(unsigned char *, esi), eax, ebp, ebx, edi, edx, esi, ebp, ebx, edi, esi, (pnx_esp - 0x8u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t31 = (*out_edx);
     if ((uint8_t)t30 != 0u)
     {
@@ -359,7 +358,7 @@ L_1002a297: ;
 L_1002a2ee: ;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x24u;
-    (Skel_LoadBoneRotTrans(XI_CAST(unsigned char *, ebp), ebp, ebx, edi, edx, esi, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (Skel_LoadBoneRotTrans(XI_CAST(unsigned char *, ebp), ebp, ebx, edi, edx, esi, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t41 = (*out_edx);
     if (xi_ld32(pnx_sp0 + (-12)) == 0u)
     {
@@ -383,7 +382,7 @@ L_1002a2ee: ;
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x24u;
-    t42 = (skeleton_pose_compose(0u, XI_CAST(unsigned char *, ecx), arg2, edi, 0u, loc_28, ebx, edi, edx, esi, ebp, ebx, edi, esi, (pnx_esp - 0x14u), edi, loc_28, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t42 = (skeleton_pose_compose(0u, XI_CAST(unsigned char *, ecx), arg2, edi, 0u, loc_28, ebx, edi, edx, esi, ebp, ebx, edi, esi, (pnx_esp - 0x14u), edi, loc_28, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t43 = (*out_edx);
     if (edi == 0u)
     {
@@ -396,11 +395,11 @@ L_1002a2ee: ;
         xi_st32(pnx_sp0 + (-40), (uint32_t)(arg2 + 0x30u));
         *out_eax = eax;
         pnx_esp = pnx_sp0_src - 0x24u;
-        t44 = (XiActor_GetGameStatus(esi, &pnx_callee_eax), 0u);
+        t44 = (XiActor_GetGameStatus(esi, out_eax), (*out_eax));
         xi_st32(pnx_sp0 + (-44), (uint32_t)(t44));
         xi_st32(pnx_sp0 + (-48), (uint32_t)(arg4));
         *out_edx = arg4;
-        (LookAt_8KzObjectFPfP6KzElemi_native(xi_ld32(pnx_sp0 + (-20)), XI_CAST(unsigned char *, arg4), t44, arg2 + 0x30u, 0u, ebp, ebx, edi, edx, esi, 0u, ebp, ebx, edi, esi, (pnx_esp - 0x10u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        (LookAt_8KzObjectFPfP6KzElemi_native(xi_ld32(pnx_sp0 + (-20)), XI_CAST(unsigned char *, arg4), t44, arg2 + 0x30u, 0u, ebp, ebx, edi, edx, esi, 0u, ebp, ebx, edi, esi, (pnx_esp - 0x10u), &pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
         t45 = (*out_edx);
         t46 = arg_0x14;
         xi_st32(pnx_sp0 + (-40), (uint32_t)(t46));
@@ -423,7 +422,7 @@ L_1002a2ee: ;
         *out_eax = eax;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x24u;
-        t48 = (skeleton_pose_compose(0u, XI_CAST(unsigned char *, ebp), arg2, 0u, 1u, (uint32_t)(pnx_sp0_src + (uint32_t)(4)), ebx, edi, edx, esi, ebp, ebx, edi, esi, (pnx_esp - 0x14u), 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(4)), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        t48 = (skeleton_pose_compose(0u, XI_CAST(unsigned char *, ebp), arg2, 0u, 1u, (uint32_t)(pnx_sp0_src + (uint32_t)(4)), ebx, edi, edx, esi, ebp, ebx, edi, esi, (pnx_esp - 0x14u), 0u, (uint32_t)(pnx_sp0_src + (uint32_t)(4)), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
         t49 = (*out_edx);
         eax = t48;
         edx = t49;
@@ -434,7 +433,7 @@ L_1002a2ee: ;
     xi_st32(pnx_sp0 + (-52), (uint32_t)(arg2));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x24u;
-    t50 = (skeleton_pose_compose(0u, XI_CAST(unsigned char *, ebp), arg2, 0u, 2u, 0u, ebx, edi, edx, esi, ebp, ebx, edi, esi, (pnx_esp - 0x14u), 0u, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t50 = (skeleton_pose_compose(0u, XI_CAST(unsigned char *, ebp), arg2, 0u, 2u, 0u, ebx, edi, edx, esi, ebp, ebx, edi, esi, (pnx_esp - 0x14u), 0u, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     *out_ebx = xi_ld32(pnx_sp0 + (-24));
     *out_esi = xi_ld32(pnx_sp0 + (-32));
     *out_edi = xi_ld32(pnx_sp0 + (-36));

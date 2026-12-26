@@ -1362,7 +1362,7 @@ E_101650e7:
         *out_eax = eax;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-        t23 = (CTkSubWindow_ctor(eax, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t23 = (CTkSubWindow_ctor(eax, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         t24 = (*out_ecx);
         t25 = (*out_edx);
         eax = t23;
@@ -1534,7 +1534,7 @@ E_101651c5:
         *out_eax = eax;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0xcu;
-        t55 = pnx_gcall(0x10124440u, 0x2u, 0u, (uint32_t)(uintptr_t)(XI_CAST(unsigned char *, eax)), 0u, 0u);
+        t55 = Cursor_Init(XI_CAST(unsigned char *, eax), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
         t56 = (*out_ecx);
         t57 = (*out_edx);
         eax = t55;
@@ -1806,7 +1806,7 @@ E_10165320:
         *out_eax = eax;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0xcu;
-        t103 = (menu_actionm1_ctor(eax, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t103 = (menu_actionm1_ctor(eax, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         t104 = (*out_ecx);
         t105 = (*out_edx);
         eax = t103;
@@ -1870,7 +1870,7 @@ E_1016536a:
         *out_eax = eax;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0xcu;
-        t115 = (CTkFullLog_ctor(eax, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t115 = (CTkFullLog_ctor(eax, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         t116 = (*out_ecx);
         t117 = (*out_edx);
         eax = t115;
@@ -2212,7 +2212,7 @@ E_101654fb:
         *out_eax = eax;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0xcu;
-        t178 = (CTkObList_ctor(XI_CAST(uint32_t *, esi + 0x14u)), 0u);
+        t178 = (CTkObList_ctor(XI_CAST(uint32_t *, esi + 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
         t179 = (*out_edx);
         eax = t178;
         edx = t179;
@@ -2495,7 +2495,7 @@ E_10165663:
         *out_eax = eax;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0xcu;
-        t230 = (CTkItemCtrl_ctor(eax, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t230 = (CTkItemCtrl_ctor(eax, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         t231 = (*out_ecx);
         t232 = (*out_edx);
         eax = t230;
@@ -2765,7 +2765,7 @@ E_101657b8:
         *out_eax = eax;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0xcu;
-        t278 = (CTkDrawMessageWindow_ctor_wrapper_a(eax, (XI_GLOBAL(uint32_t, 0x10578158u)), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t278 = (CTkDrawMessageWindow_ctor_wrapper_a(eax, (XI_GLOBAL(uint32_t, 0x10578158u)), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         t279 = (*out_ecx);
         t280 = (*out_edx);
         eax = t278;
@@ -2798,7 +2798,7 @@ E_101657e1:
         *out_edx = (XI_GLOBAL(uint32_t, 0x1057815cu));
         t284 = (XI_GLOBAL(uint32_t, 0x1057815cu));
         pnx_esp = pnx_sp0_src - 0xcu;
-        t285 = (CTkDrawMessageWindow_ctor_wrapper(eax, t284, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t285 = (CTkDrawMessageWindow_ctor_wrapper(eax, t284, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         t286 = (*out_ecx);
         t287 = (*out_edx);
         eax = t285;
@@ -3061,7 +3061,7 @@ E_1016594b:
         *out_eax = eax;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0xcu;
-        t332 = (CTkDbAccount_ctor(eax, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t332 = (CTkDbAccount_ctor(eax, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         t333 = (*out_ecx);
         t334 = (*out_edx);
         eax = t332;
@@ -3346,7 +3346,7 @@ E_10165ad4:
         *out_eax = eax;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0xcu;
-        t380 = (TkInit_step_ClearWords_b(eax, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t380 = (TkInit_step_ClearWords_b(eax, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         t381 = (*out_ecx);
         t382 = (*out_edx);
         eax = t380;

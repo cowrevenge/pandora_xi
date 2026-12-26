@@ -151,7 +151,7 @@ E_101a050e:
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
 
-    t1 = pnx_gcall(0x101be510u, 0x4u, 0u, 0u, (uint32_t)(uintptr_t)(edx), 1u, (uint32_t)(uintptr_t)((uint32_t)(pnx_sp0_src + (uint32_t)(12))));
+    t1 = XiFileBase_getFileSize((uint32_t)(pnx_sp0_src + (uint32_t)(12)), 0u, 0u, edi, edx, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_edx);
     eax = t1;
     edx = t2;

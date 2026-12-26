@@ -99,7 +99,7 @@ E_1007f422:
     *out_edx = t4;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
 
-    (send_0x01A_action_wrapper(xi_ld32(XI_PTR(unsigned char *, eax) + (0)), t4, 0x18u, edx, edx, (pnx_esp - 0x18u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (send_0x01A_action_wrapper(xi_ld32(XI_PTR(unsigned char *, eax) + (0)), t4, 0x18u, edx, edx, (pnx_esp - 0x18u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
     t5 = (*out_edx);
     edx = t5;
 E_1007f432:
@@ -141,7 +141,7 @@ E_1007f461:
     t7 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
 
-    (send_0x01A_action_wrapper(t7, t6, 0x18u, loc_14, loc_10, (pnx_esp - 0x18u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (send_0x01A_action_wrapper(t7, t6, 0x18u, loc_14, loc_10, (pnx_esp - 0x18u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
     t8 = (*out_edx);
     edx = t8;
 E_1007f46f:

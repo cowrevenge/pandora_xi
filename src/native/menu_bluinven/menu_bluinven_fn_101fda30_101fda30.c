@@ -25,7 +25,7 @@ uint32_t eax;
     self->field_0x54 = (uint32_t)(eax | esi);
 ;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (menu_bluinven_fn_101fd9f0((uint32_t)(uintptr_t)(self), 0xffffu, &pnx_callee_eax), 0u);
+    t2 = (menu_bluinven_fn_101fd9f0((uint32_t)(uintptr_t)(self), 0xffffu, &pnx_callee_eax), pnx_callee_eax);
     t3 = (*out_ecx);
     if (t2 == 0u)
     {

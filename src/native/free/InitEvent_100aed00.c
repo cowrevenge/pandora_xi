@@ -142,7 +142,7 @@ L_100aee1d: ;
             XI_GLOBAL(uint8_t, 0x1035cfa0u) = (uint8_t)((XI_GLOBAL(uint8_t, 0x10487f80u)));
 ;
             pnx_esp = pnx_sp0_src - 0x8u;
-            *out_eax = (pnx_gcall(0x100a6070u, 0x1u, 0u, 0u, 0u, 1u, 0u), 0u);
+            *out_eax = (XiControlActor_SetAutoRunning(0u, (pnx_esp - 0x8u), 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
         }
     }
     eax = 0x10480af0u;

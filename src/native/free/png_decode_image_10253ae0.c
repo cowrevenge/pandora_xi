@@ -322,7 +322,7 @@ E_10253b98:
     xi_st32(pnx_sp0 + (-80), (uint32_t)(t23));
     pnx_esp = pnx_sp0_src - 0x48u;
 
-    *out_eax = (pnx_gcall(0x102bd021u, 0x7u, (uint32_t)(uintptr_t)(t23), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)(t23), 2u, (uint32_t)(uintptr_t)(t23), (uint32_t)(uintptr_t)(t22)), 0u);
+    *out_eax = (png_read_info(0u, XI_CAST(unsigned char *, (*out_ecx)), t23, t22, in_ebx, (*out_ecx), edi, t23, esi, eax, in_ebx, edi, t23, esi, t23, t22, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
 E_10253ba5:
     xi_st32(pnx_sp0 + (-84), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-88), (uint32_t)(0u));

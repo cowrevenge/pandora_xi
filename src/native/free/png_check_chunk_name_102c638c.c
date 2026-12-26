@@ -52,7 +52,7 @@ L_102c63ca: ;
     if ((uint8_t)eax >= 0x61u) goto L_102c63ed;
 L_102c63dd: ;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (png_chunk_error(0u, XI_CAST(unsigned char *, (*out_ecx)), arg1, 0x103c9484u, in_ebx, in_edi, in_edx, in_esi, (pnx_esp - 0xcu), arg1, 0x103c9484u, &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx), 0u);
+    (png_chunk_error(0u, XI_CAST(unsigned char *, (*out_ecx)), arg1, 0x103c9484u, in_ebx, in_edi, in_edx, in_esi, (pnx_esp - 0xcu), arg1, 0x103c9484u, &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx), pnx_callee_eax);
 L_102c63ed: ;
     return;
 }

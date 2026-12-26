@@ -85,7 +85,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x4cu);
     xi_st32(pnx_sp0 + (-52), (uint32_t)(t12));
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-28));
     pnx_esp = pnx_sp0_src - 0x28u;
-    t17 = (IwMenu_DrawMessageText(t12, (uint32_t)(pnx_sp0_src + (uint32_t)(-28)), in_esi, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t17 = (IwMenu_DrawMessageText(t12, (uint32_t)(pnx_sp0_src + (uint32_t)(-28)), in_esi, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
     t18 = (*out_edx);
     *out_edx = t18;
     return t17;

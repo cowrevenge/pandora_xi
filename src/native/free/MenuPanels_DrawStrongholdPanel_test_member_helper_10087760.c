@@ -5,7 +5,7 @@
 
 uint32_t MenuPanels_DrawStrongholdPanel_test_member_helper(uint32_t eax, uint32_t *out_eax)
 {
-*out_eax = (Acter_GetMaskedFlagByte((uint32_t *)(uintptr_t)(out_eax)), 0u);
+Acter_GetMaskedFlagByte((uint32_t *)(uintptr_t)(out_eax));
 
     /* neg al sets CF iff the original al was nonzero.
        sbb eax, eax then makes eax either 0 or 0xFFFFFFFF.

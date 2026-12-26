@@ -9,7 +9,6 @@ void YkWndMapMain_OnDrawCalc_step_GetItemDataMenber_shared_step(uint32_t param_1
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -17,8 +16,8 @@ void YkWndMapMain_OnDrawCalc_step_GetItemDataMenber_shared_step(uint32_t param_1
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint8_t uVar1;
     uint32_t uVar2;
-    uVar2 = YkWndMapMain_OnDrawCalc_step_GetItemDataMenber_shared_step_step_do_world_to_map_pos(XI_CAST(unsigned char *, param_1), 0u, in_ebx, in_edi, 1u, in_ebx, (pnx_esp - 0x14u), 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx);
-      uVar1 = YkWndMapMain_OnDrawCalc_step_GetItemDataMenber_shared_step_step_do_world_to_map_pos(XI_CAST(unsigned char *, param_1), uVar2, param_2, param_3, 0, in_ebx, (pnx_esp - 0x14u), uVar2, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx);
+    uVar2 = YkWndMapMain_OnDrawCalc_step_GetItemDataMenber_shared_step_step_do_world_to_map_pos(XI_CAST(unsigned char *, param_1), 0u, in_ebx, in_edi, 1u, in_ebx, (pnx_esp - 0x14u), 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, out_edx);
+      uVar1 = YkWndMapMain_OnDrawCalc_step_GetItemDataMenber_shared_step_step_do_world_to_map_pos(XI_CAST(unsigned char *, param_1), uVar2, param_2, param_3, 0, in_ebx, (pnx_esp - 0x14u), uVar2, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, out_edx);
       xi_st8(XI_PTR(unsigned char *, param_1) + (161), (uint8_t)(uVar1));
       xi_st32(XI_PTR(unsigned char *, param_1) + (156), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (1716))));
       return;

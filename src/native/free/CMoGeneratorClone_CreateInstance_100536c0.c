@@ -115,7 +115,7 @@ E_10053709:
     xi_st32(XI_PTR(unsigned char *, esi) + (136), (uint32_t)(0x3f800000u));
     xi_st32(XI_PTR(unsigned char *, esi) + (140), (uint32_t)(0x3f800000u));
     *out_edx = t5;
-    (YmAttachments_fn_1003b640(esi + 0x30u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    (YmAttachments_fn_1003b640(esi + 0x30u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     t6 = (*out_edx);
     t7 = xi_ld32(XI_PTR(unsigned char *, esi) + (36));
     xi_st8(XI_PTR(unsigned char *, esi) + (26), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, esi) + (26)) | 5u));

@@ -8,7 +8,6 @@
 
 void CTkStringDlg_OnDrawCalc(unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -47,7 +46,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x18u);
     {
         edx = t2;
         pnx_esp = pnx_sp0_src - 0xcu;
-        t3 = CTkMenuMng_CTkMenuMng_IsNoWindow(eax, 0x10621838u, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+        t3 = CTkMenuMng_CTkMenuMng_IsNoWindow(eax, 0x10621838u, out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
         t4 = (*out_edx);
         if ((uint8_t)t3 != 0u)
         {

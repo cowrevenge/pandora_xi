@@ -1,4 +1,5 @@
 {
+  "true64_only": true,
   "farm": {
     "workers": 20,
     "chunk": 4,

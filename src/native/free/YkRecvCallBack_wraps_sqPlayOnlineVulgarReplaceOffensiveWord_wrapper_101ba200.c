@@ -8,8 +8,9 @@ void YkRecvCallBack_wraps_sqPlayOnlineVulgarReplaceOffensiveWord_wrapper(uint32_
     uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
+*out_ecx = (XI_GLOBAL(uint32_t, 0x10662db8u));
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
@@ -17,7 +18,7 @@ void YkRecvCallBack_wraps_sqPlayOnlineVulgarReplaceOffensiveWord_wrapper(uint32_
     if ((XI_GLOBAL(uint32_t, 0x10662db8u)) == 0) {
         *out_eax = (uint32_t)(0xffffffff); return;
       }
-      uVar1 = sqPlayOnlineVulgarReplaceOffensiveWord_wrapper(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), param_1, in_cf, in_df, (*out_eax), in_edi, in_esi, in_of, in_pf, in_sf, in_zf, in_edi, in_esi, (pnx_esp - 0x8u), &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+      uVar1 = sqPlayOnlineVulgarReplaceOffensiveWord_wrapper(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), param_1, in_cf, in_df, (*out_eax), in_edi, in_esi, in_of, in_pf, in_sf, in_zf, in_edi, in_esi, (pnx_esp - 0x8u), &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
       *out_eax = (uint32_t)(uVar1); return;
 /* COW_LIFTED END */
 }

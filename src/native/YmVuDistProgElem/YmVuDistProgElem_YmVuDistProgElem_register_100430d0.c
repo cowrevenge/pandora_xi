@@ -11,7 +11,6 @@ void YmVuDistProgElem_YmVuDistProgElem_register(uint32_t pnx_entry, uint32_t arg
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
@@ -27,7 +26,7 @@ uint32_t t1;
     }
 E_100430d0:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    (RegisterWithProcessor(0u, XI_CAST(unsigned char *, arg3), in_df, in_ebp, in_ebx, in_edi, in_edx, in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    (RegisterWithProcessor(0u, XI_CAST(unsigned char *, arg3), in_df, in_ebp, in_ebx, in_edi, in_edx, in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
 E_100430dc:
     xi_st32(XI_PTR(unsigned char *, arg3) + (208), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, arg2) + (0))));
     t1 = xi_ld32(XI_PTR(unsigned char *, arg2) + (4));

@@ -6,7 +6,6 @@
 uint32_t png_free_default(uint32_t param1, uint32_t param2, uint32_t entry_eax, uint32_t entry_edx, uint32_t entry_ecx, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_edx = 0u;
 if (param1 == 0u)
     {
         *out_edx = entry_edx;
@@ -21,7 +20,7 @@ if (param1 == 0u)
         return entry_eax;
     }
 
-    *out_eax = (fn_10312eed(XI_CAST(unsigned char *, (*out_ecx)), param2, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx), 0u);
+    *out_eax = (fn_10312eed(XI_CAST(unsigned char *, (*out_ecx)), param2, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), out_edx), 0u);
 
     /* Original executes: pop ecx, loading the call return address into ecx. */
     *out_ecx = 0x102c44bdu;

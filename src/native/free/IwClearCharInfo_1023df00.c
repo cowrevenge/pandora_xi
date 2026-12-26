@@ -6,12 +6,14 @@
 void IwClearCharInfo(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
+*out_eax = param_1;
+*out_ecx = (XI_GLOBAL(uint32_t, 0x103601bcu));
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    (NT_SYS_setChrName((*out_eax), 271905464u, param_1, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    (NT_SYS_setChrName((*out_eax), 271905464u, out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
       *out_eax = (uint32_t)(0); return;
 /* COW_LIFTED END */
 }

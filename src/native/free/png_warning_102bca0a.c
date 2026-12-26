@@ -73,7 +73,7 @@ E_102bca2c:
 E_102bca3c:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
 
-        (png_default_warning(XI_CAST(unsigned char *, (*out_ecx)), arg1, 0u, 0u, arg1, esi, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (png_default_warning(XI_CAST(unsigned char *, (*out_ecx)), arg1, 0u, 0u, arg1, esi, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
         t5 = (*out_edx);
         edx = t5;
     }

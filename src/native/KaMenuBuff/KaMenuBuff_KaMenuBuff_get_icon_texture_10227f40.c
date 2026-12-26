@@ -8,7 +8,9 @@ void KaMenuBuff_KaMenuBuff_get_icon_texture(struct KaMenuBuff *self, uint32_t ea
 {
     uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
 /*
      * The original does:
      *   push esi
@@ -21,7 +23,7 @@ void KaMenuBuff_KaMenuBuff_get_icon_texture(struct KaMenuBuff *self, uint32_t ea
      * observable state is used.  The first call is made with ecx still equal to
      * the incoming self pointer.
      */
-    (KaMenuBuff_dtor((uint32_t)(uintptr_t)(self), 0u, &pnx_callee_edx), 0u);
+    (KaMenuBuff_dtor((uint32_t)(uintptr_t)(self), 0u, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx, &pnx_callee_esi), 0u);
 
     const uint32_t b = (self->field_0x65);
 
@@ -50,6 +52,6 @@ void KaMenuBuff_KaMenuBuff_get_icon_texture(struct KaMenuBuff *self, uint32_t ea
          *
          * The callee ends in ret 4, so it pops its own one stack argument.
          */
-        (KaMenuBuff_do_file_request_list_cancel_and_free(XI_CAST(unsigned char *, (*out_ecx)), arg, 0u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx), 0u);
+        (KaMenuBuff_do_file_request_list_cancel_and_free(XI_CAST(unsigned char *, (*out_ecx)), arg, 0u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx), pnx_callee_eax);
     }
 }

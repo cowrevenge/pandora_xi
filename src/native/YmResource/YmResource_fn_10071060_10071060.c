@@ -52,7 +52,7 @@ L_10071081: ;
 L_1007108b: ;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t4 = (YmResource_YmResource_get_root_ref_count(&pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t4 = (YmResource_YmResource_get_root_ref_count(&pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
     t5 = (*out_edx);
     *out_edx = t5;
     return (t4 & 0xffffff00u) | t4 == 0u;

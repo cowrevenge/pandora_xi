@@ -29,7 +29,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             t2 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
             t3 = (*out_edx);
             pnx_esp = pnx_sp0_src - 0x8u;
-            (SqsMusicVolumeTranslate(0xffffffffu, t2, 0u, 0u, 0u, esi, (pnx_esp - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            (SqsMusicVolumeTranslate(0xffffffffu, t2, 0u, 0u, 0u, esi, (pnx_esp - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
         }
     }
     return;

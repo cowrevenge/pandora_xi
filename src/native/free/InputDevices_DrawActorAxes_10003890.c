@@ -375,7 +375,7 @@ E_10003a7e:
                     *out_edx = t39;
                     pnx_esp = pnx_sp0_src - 0xecu;
 
-                    t40 = (vec3_sub(XI_CAST(uint32_t *, 0x1034f730u), XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-208))), XI_CAST(uint32_t *, t39)), 0u);
+                    t40 = (vec3_sub(0x1034f730u, (uint32_t)(pnx_sp0_src + (uint32_t)(-208)), t39, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                     t41 = (*out_edx);
                     eax = t40;
                     edx = t41;

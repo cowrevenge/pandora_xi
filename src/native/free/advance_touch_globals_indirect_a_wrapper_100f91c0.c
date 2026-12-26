@@ -6,15 +6,14 @@
 
 void advance_touch_globals_indirect_a_wrapper(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t uVar1;
     if (param_1 != (uint32_t)0x0) {
-        uVar1 = (advance_touch_globals_indirect(&pnx_callee_eax), 0u);
+        uVar1 = (advance_touch_globals_indirect(out_eax), (*out_eax));
         xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(uVar1));
-        uVar1 = (advance_touch_globals_indirect_a(&pnx_callee_eax), 0u);
+        uVar1 = (advance_touch_globals_indirect_a(out_eax), (*out_eax));
         xi_st32(XI_PTR(unsigned char *, param_1) + (4), (uint32_t)(uVar1));
       }
       *out_eax = (uint32_t)(param_1); return;

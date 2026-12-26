@@ -3,16 +3,17 @@
 #include "TexMgr_Enqueue_1003ab80.h"
 #include "TexMgr_set_tail_link_1003ab40.h"
 
-void TexMgr_Enqueue(uint32_t param_1, uint32_t *out_ecx, uint32_t *out_edx)
+void TexMgr_Enqueue(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
+*out_eax = param_1;
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     xi_st32(XI_PTR(unsigned char *, param_1) + (60), (uint32_t)(1));
-    pnx_tail_1003ab40_1003ab80((uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)(param_1), (uint32_t)(uintptr_t)(&pnx_callee_ecx), (uint32_t)(uintptr_t)(&pnx_callee_edx));
+    pnx_tail_1003ab40_1003ab80((uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)(param_1), (uint32_t)(uintptr_t)(&pnx_callee_ecx), (uint32_t)(uintptr_t)(out_edx));
     return;
       return;
 /* COW_LIFTED END */

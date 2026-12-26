@@ -9,7 +9,6 @@
 
 void gcFriendCmpDefault(uint32_t param_1, uint32_t param_2, uint32_t in_ebx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
@@ -17,16 +16,16 @@ void gcFriendCmpDefault(uint32_t param_1, uint32_t param_2, uint32_t in_ebx, uin
     uint32_t uVar2;
     uint32_t uVar3;
     int iVar4;
-    cVar1 = (gcFriendBlackCheck(XI_CAST(uint32_t *, in_ebx), &pnx_callee_eax), 0u);
+    cVar1 = (gcFriendBlackCheck(XI_CAST(uint32_t *, in_ebx), out_eax), (*out_eax));
       if (cVar1 == '\0') {
-        cVar1 = (gcFriendRealCheck(XI_CAST(uint32_t *, param_1), &pnx_callee_eax), 0u);
+        cVar1 = (gcFriendRealCheck(XI_CAST(uint32_t *, param_1), out_eax), (*out_eax));
         if (cVar1 == '\0') {
           uVar3 = 3;
         }
         else {
-          cVar1 = (gcFriendAutoReplyCheck(XI_CAST(uint32_t *, param_1), &pnx_callee_eax), 0u);
+          cVar1 = (gcFriendAutoReplyCheck(XI_CAST(uint32_t *, param_1), out_eax), (*out_eax));
           if (cVar1 == '\0') {
-            cVar1 = (gcFriendOnlineCheck(XI_CAST(uint32_t *, param_1), &pnx_callee_eax), 0u);
+            cVar1 = (gcFriendOnlineCheck(XI_CAST(uint32_t *, param_1), out_eax), (*out_eax));
             uVar3 = (uint32_t)(cVar1 == '\0');
           }
           else {
@@ -37,16 +36,16 @@ void gcFriendCmpDefault(uint32_t param_1, uint32_t param_2, uint32_t in_ebx, uin
       else {
         uVar3 = 4;
       }
-      cVar1 = (gcFriendBlackCheck(XI_CAST(uint32_t *, param_2), &pnx_callee_eax), 0u);
+      cVar1 = (gcFriendBlackCheck(XI_CAST(uint32_t *, param_2), out_eax), (*out_eax));
       if (cVar1 == '\0') {
-        cVar1 = (gcFriendRealCheck(XI_CAST(uint32_t *, param_2), &pnx_callee_eax), 0u);
+        cVar1 = (gcFriendRealCheck(XI_CAST(uint32_t *, param_2), out_eax), (*out_eax));
         if (cVar1 == '\0') {
           uVar2 = 3;
         }
         else {
-          cVar1 = (gcFriendAutoReplyCheck(XI_CAST(uint32_t *, param_2), &pnx_callee_eax), 0u);
+          cVar1 = (gcFriendAutoReplyCheck(XI_CAST(uint32_t *, param_2), out_eax), (*out_eax));
           if (cVar1 == '\0') {
-            cVar1 = (gcFriendOnlineCheck(XI_CAST(uint32_t *, param_2), &pnx_callee_eax), 0u);
+            cVar1 = (gcFriendOnlineCheck(XI_CAST(uint32_t *, param_2), out_eax), (*out_eax));
             uVar2 = (uint32_t)(cVar1 == '\0');
           }
           else {

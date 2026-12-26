@@ -8,7 +8,6 @@
 
 void OnDeleteCasterSubB_vector_deleting_dtor_step_GetCaster(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -38,7 +37,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         t4 = (*out_edx);
         *out_edx = t4;
         pnx_esp = pnx_sp0_src - 0x10u;
-        t5 = (XiSkeletonActor_ShowWeapon(XI_CAST(unsigned char *, t3), t2, 0u, eax, edx, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t5 = (XiSkeletonActor_ShowWeapon(XI_CAST(unsigned char *, t3), t2, 0u, eax, edx, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t6 = (*out_edx);
         eax = t5;
         edx = t6;

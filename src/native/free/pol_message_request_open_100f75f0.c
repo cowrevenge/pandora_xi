@@ -5,7 +5,6 @@
 
 uint32_t pol_message_request_open(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg3, uint32_t pnx_sp0_src, uint32_t *out_eax)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x14u;
 uint32_t ecx;
@@ -25,7 +24,7 @@ L_100f7600: ;
     xi_st32(pnx_sp0 + (-20), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(4));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x18u);
-    t1 = pol_message_request_open_shared_step(XI_CAST(unsigned char *, ecx), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), arg3, arg4, arg5, arg6, (pnx_esp - 0x18u), &pnx_callee_eax);
+    t1 = pol_message_request_open_shared_step(XI_CAST(unsigned char *, ecx), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), arg3, arg4, arg5, arg6, (pnx_esp - 0x18u), out_eax);
     return t1;
     return 0u;
 }

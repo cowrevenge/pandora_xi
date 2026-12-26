@@ -9,7 +9,6 @@ void XiActor_KillAllGenerater(unsigned char *self, uint32_t in_eax, uint32_t in_
 {
     uint32_t pnx_callee_af = 0u;
     uint32_t pnx_callee_cf = 0u;
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_esi = 0u;
     uint32_t pnx_callee_of = 0u;
     uint32_t pnx_callee_pf = 0u;
@@ -78,7 +77,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t5 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t4) + (24))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
     t6 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0x10u;
-    t7 = CYyObject_IsKindOf(XI_CAST(unsigned char *, t5), 0x1032b108u, t6, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t7 = CYyObject_IsKindOf(XI_CAST(unsigned char *, t5), 0x1032b108u, t6, out_eax, (uint32_t *)(uintptr_t)(out_edx));
     t8 = (*out_edx);
     if ((uint8_t)t7 == 0u)
     {
@@ -114,7 +113,7 @@ L_100855b7: ;
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t15 = (CMoSchedularTask_do_Stop(0u, XI_CAST(unsigned char *, ecx), edi, in_ebx, edi, edx, esi, in_fswx, in_pf, in_sf, in_zf, esi, (pnx_esp - 0x10u), edi, &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), 0u);
+    t15 = (CMoSchedularTask_do_Stop(0u, XI_CAST(unsigned char *, ecx), edi, in_ebx, edi, edx, esi, in_fswx, in_pf, in_sf, in_zf, esi, (pnx_esp - 0x10u), edi, &pnx_callee_af, &pnx_callee_cf, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), (*out_eax));
     t16 = (*out_edx);
     eax = t15;
     edx = t16;
@@ -142,7 +141,7 @@ L_100855c5: ;
     t21 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t20) + (24))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
     t22 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0x10u;
-    t23 = CYyObject_IsKindOf(XI_CAST(unsigned char *, t21), 0x1032b108u, t22, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t23 = CYyObject_IsKindOf(XI_CAST(unsigned char *, t21), 0x1032b108u, t22, out_eax, (uint32_t *)(uintptr_t)(out_edx));
     if ((uint8_t)t23 == 0u)
     {
         eax = t23;
@@ -174,7 +173,7 @@ L_100855ff: ;
 L_10085604: ;
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t30 = (CMoSchedularTask_do_Stop(0u, XI_CAST(unsigned char *, ecx), edi, in_ebx, edi, edx, esi, in_fswx, in_pf, in_sf, in_zf, esi, (pnx_esp - 0x10u), edi, &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), 0u);
+    t30 = (CMoSchedularTask_do_Stop(0u, XI_CAST(unsigned char *, ecx), edi, in_ebx, edi, edx, esi, in_fswx, in_pf, in_sf, in_zf, esi, (pnx_esp - 0x10u), edi, &pnx_callee_af, &pnx_callee_cf, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), (*out_eax));
     eax = t30;
     goto L_100855c2;
 L_1008560f: ;

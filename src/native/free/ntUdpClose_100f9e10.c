@@ -24,9 +24,7 @@
 void ntUdpClose(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
@@ -37,25 +35,25 @@ void ntUdpClose(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint3
       }
       iVar1 = xi_ld32(XI_PTR(unsigned char *, param_1) + (0));
       if ((iVar1 != 0) && ((int8_t)xi_ld8(XI_PTR(unsigned char *, iVar1) + (4)) == '\x02')) {
-        *out_eax = call_closesocket(0u, 0u, iVar1, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_esi);
+        *out_eax = call_closesocket(0u, 0u, iVar1, (pnx_esp - 0x8u), out_eax, &pnx_callee_esi);
       }
-      *out_eax = (FDtXiGmParamEnd(0u, (*out_edx), (pnx_esp - 0x4u), &pnx_callee_ecx, &pnx_callee_edx), 0u);
-      *out_eax = (gcSwitchEnd(&pnx_callee_eax), 0u);
-      *out_eax = (gcBazaarEnd(&pnx_callee_eax), 0u);
-      *out_eax = (gcTrackingEnd(&pnx_callee_eax), 0u);
-      *out_eax = (ntUdpClose_return_true_helper_f(&pnx_callee_eax), 0u);
-      *out_eax = (ntUdpClose_return_true_helper_b(&pnx_callee_eax), 0u);
-      *out_eax = (ntUdpClose_return_true_helper_c(&pnx_callee_eax), 0u);
-      *out_eax = (gcGmEnd(&pnx_callee_eax), 0u);
-      *out_eax = (ntUdpClose_return_true_helper_d(&pnx_callee_eax), 0u);
-      *out_eax = (gcShopEnd(&pnx_callee_eax), 0u);
+      *out_eax = (FDtXiGmParamEnd(0u, (*out_edx), (pnx_esp - 0x4u), &pnx_callee_ecx, out_edx), 0u);
+      *out_eax = (gcSwitchEnd(out_eax), (*out_eax));
+      *out_eax = (gcBazaarEnd(out_eax), (*out_eax));
+      *out_eax = (gcTrackingEnd(out_eax), (*out_eax));
+      *out_eax = (ntUdpClose_return_true_helper_f(out_eax), (*out_eax));
+      *out_eax = (ntUdpClose_return_true_helper_b(out_eax), (*out_eax));
+      *out_eax = (ntUdpClose_return_true_helper_c(out_eax), (*out_eax));
+      *out_eax = (gcGmEnd(out_eax), (*out_eax));
+      *out_eax = (ntUdpClose_return_true_helper_d(out_eax), (*out_eax));
+      *out_eax = (gcShopEnd(out_eax), (*out_eax));
       *out_eax = ntUdpClose_inner_step();
-      *out_eax = (ntUdpClose_return_true_helper_e(&pnx_callee_eax), 0u);
-      *out_eax = (ntUdpClose_return_true_helper_g(&pnx_callee_eax), 0u);
-      *out_eax = (ntUdpClose_return_true_helper_h(&pnx_callee_eax), 0u);
-      *out_eax = (ntUdpClose_return_true_helper(&pnx_callee_eax), 0u);
-      *out_eax = (gcChatEnd(&pnx_callee_eax), 0u);
-      *out_eax = (ntUdpClose_return_true_helper_a(&pnx_callee_eax), 0u);
+      *out_eax = (ntUdpClose_return_true_helper_e(out_eax), (*out_eax));
+      *out_eax = (ntUdpClose_return_true_helper_g(out_eax), (*out_eax));
+      *out_eax = (ntUdpClose_return_true_helper_h(out_eax), (*out_eax));
+      *out_eax = (ntUdpClose_return_true_helper(out_eax), (*out_eax));
+      *out_eax = (gcChatEnd(out_eax), (*out_eax));
+      *out_eax = (ntUdpClose_return_true_helper_a(out_eax), (*out_eax));
       *out_eax = ntUdpClose_step_free(XI_CAST(unsigned char *, (*out_ecx)), param_1, 0u, (*out_eax), 0u, (*out_edx), 0u, (*out_eax), (pnx_esp - 0x8u));
       xi_st8(XI_PTR(unsigned char *, param_1) + (12), (uint8_t)(0));
       XI_GLOBAL(uint32_t, 0x104dfd98u) = (uint32_t)(0);

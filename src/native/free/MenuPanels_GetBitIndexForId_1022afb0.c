@@ -26,9 +26,9 @@ uint32_t ecx;
     default: break;
     }
 E_1022afb0:
-    t1 = (CTkSocial_fn_10153ff0((pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = (CTkSocial_fn_10153ff0((pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
     t2 = (*out_edx);
-    t3 = (TargetMenu_GetWordAt(t1, arg1, &pnx_callee_eax), 0u);
+    t3 = (TargetMenu_GetWordAt(t1, arg1, &pnx_callee_eax), pnx_callee_eax);
     t4 = (uint16_t)t3 >> 5u;
     xi_st32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)(t4));
     if ((int32_t)(t3 & 0x1fu) >= 0)

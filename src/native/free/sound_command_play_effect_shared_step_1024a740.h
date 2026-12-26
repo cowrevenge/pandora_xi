@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void sound_command_play_effect_shared_step(uint32_t param_1, uint32_t param_2);
+void sound_command_play_effect_shared_step(uint32_t param_1, uint32_t param_2, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi);

@@ -11,7 +11,6 @@ void ErrorReport_RegisterCallback(uint32_t param_1, uint32_t in_cf, uint32_t in_
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
@@ -23,9 +22,9 @@ void ErrorReport_RegisterCallback(uint32_t param_1, uint32_t in_cf, uint32_t in_
         XI_GLOBAL(uint32_t, 0x10456c14u) = (uint32_t)(param_1);
 ;
       }
-      iVar1 = ErrorReport_alloc_callback_node(XI_CAST(unsigned char *, (*out_ecx)), param_1, 0x10018280u, (XI_GLOBAL(uint32_t, 0x10456c14u)), in_eax, (*out_edx), (pnx_esp - 0x10u), &pnx_callee_ecx, &pnx_callee_edx);
+      iVar1 = ErrorReport_alloc_callback_node(XI_CAST(unsigned char *, (*out_ecx)), param_1, 0x10018280u, (XI_GLOBAL(uint32_t, 0x10456c14u)), in_eax, (*out_edx), (pnx_esp - 0x10u), &pnx_callee_ecx, out_edx);
       if (iVar1 < 1) {
-        (pol_error_message_show_ok_menu(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), param_1, 0, in_cf, in_df, in_ebp, in_ebx, in_edi, in_esi, in_of, in_pf, in_sf, in_zf, in_ebx, in_edi, in_esi, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+        (pol_error_message_show_ok_menu(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), param_1, 0, in_cf, in_df, in_ebp, in_ebx, in_edi, in_esi, in_of, in_pf, in_sf, in_zf, in_ebx, in_edi, in_esi, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
         return;
       }
       XI_GLOBAL(uint32_t, 0x10456d17u) = (uint32_t)(1);

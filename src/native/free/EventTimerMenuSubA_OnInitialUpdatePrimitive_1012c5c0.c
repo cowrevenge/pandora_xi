@@ -44,7 +44,7 @@ L_1012c5df: ;
         *out_ecx = ecx;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x8u;
-        t4 = (get_font_by_index(4u, &pnx_callee_eax), 0u);
+        t4 = (get_font_by_index(4u, &pnx_callee_eax), pnx_callee_eax);
         t5 = (*out_ecx);
         t6 = (*out_edx);
         if (t4 == 0u)

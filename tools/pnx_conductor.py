@@ -576,6 +576,13 @@ def run():
                                   os.path.join(BUILD, 'ai_lane', 'lane.log'), env)
             say('started the repair lane (pid %d)' % state['lane'].pid)
 
+        # ---- true 64-bit against boxed, counted from the tree and the store
+        if time.time() - state.get('t64_at', 0) > 300 and not state['pushing'] \
+                and (state.get('t64') is None or state['t64'].poll() is not None):
+            state['t64_at'] = time.time()
+            state['t64'] = spawn([PY, os.path.join(HERE, 'pnx_true64.py')], os.path.join(ENGINE, 'true64.log'),
+                                 dict(os.environ))
+
         # ---- what the panel reads
         lst = load(LANE_STATUS)
         if time.time() - state.get('git_at', 0) > 120 and not state['pushing']:

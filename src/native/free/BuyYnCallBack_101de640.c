@@ -33,7 +33,7 @@ uint32_t eax;
         *out_edx = in_edx;
         t1 = (XI_GLOBAL(uint32_t, 0x10663488u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t2 = (menu_itemctrl_fn_101de080(t1, &pnx_callee_eax), 0u);
+        t2 = (menu_itemctrl_fn_101de080(t1, &pnx_callee_eax), pnx_callee_eax);
         t3 = (*out_edx);
         if ((int32_t)t2 >= 0)
         {
@@ -42,7 +42,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             esi = t1;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x4u;
-            t4 = (menu_itemctrl_fn_101de080(esi, &pnx_callee_eax), 0u);
+            t4 = (menu_itemctrl_fn_101de080(esi, &pnx_callee_eax), pnx_callee_eax);
             t5 = (*out_ecx);
             t6 = (*out_edx);
             if (arg1 != t4)
@@ -59,7 +59,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
                 t7 = (uint32_t)(int16_t)(XI_GLOBAL(uint16_t, 0x1066347au));
                 *out_edx = edx;
                 pnx_esp = pnx_sp0_src - 0x4u;
-                t8 = (menu_itemctrl_fn_101de080(esi, &pnx_callee_eax), 0u);
+                t8 = (menu_itemctrl_fn_101de080(esi, &pnx_callee_eax), pnx_callee_eax);
                 t9 = (*out_ecx);
                 t10 = (*out_edx);
                 pnx_esp = pnx_sp0_src - 0x8u;

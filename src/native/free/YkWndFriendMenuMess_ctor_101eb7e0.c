@@ -6,7 +6,6 @@
 
 void YkWndFriendMenuMess_ctor(uint32_t *param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
 *out_esi = (*out_ecx);
 
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
@@ -22,11 +21,11 @@ void YkWndFriendMenuMess_ctor(uint32_t *param_1, uint32_t *out_eax, uint32_t *ou
 ;
       *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0x10339de8u);
 ;
-      piVar1 = (uint32_t)(get_font_by_index(1u, &pnx_callee_eax), 0u);
+      piVar1 = (uint32_t)(get_font_by_index(1u, out_eax), (*out_eax));
       if (piVar1 != (uint32_t)0x0) {
         *(uint32_t *)((char *)(param_1) + 80u) = (uint32_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, piVar1) + (0))) + (524)));
 ;
-        piVar1 = (uint32_t)(get_font_by_index(2u, &pnx_callee_eax), 0u);
+        piVar1 = (uint32_t)(get_font_by_index(2u, out_eax), (*out_eax));
         *(uint32_t *)((char *)(param_1) + 84u) = (uint32_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, piVar1) + (0))) + (368)));
 ;
       }

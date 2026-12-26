@@ -24,7 +24,7 @@ uint32_t eax;
     *out_edx = in_edx;
     t1 = (XI_GLOBAL(uint32_t, 0x10662da4u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (FsPreParser_get_ptr_defaultHeader(t1, &pnx_callee_eax), 0u);
+    t2 = (FsPreParser_get_ptr_defaultHeader(t1, &pnx_callee_eax), pnx_callee_eax);
     t3 = (*out_ecx);
     t4 = (*out_edx);
     if (t2 == 0u) goto L_1014ffc8;

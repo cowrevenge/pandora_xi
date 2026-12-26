@@ -8,7 +8,6 @@
 
 void CXiSkeletonActor_DrawResourceShadows(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -88,7 +87,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x18u);
                 xi_st32(pnx_sp0 + (-16), (uint32_t)(t4));
                 *out_eax = eax;
                 pnx_esp = pnx_sp0_src - 0xcu;
-    t5 = (uint32_t)(uintptr_t)((CXiActor_SpawnResourceGenerators(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t4, in_ebp, in_ebx, edi, t4, esi, in_fswx, in_ebp, esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
+    t5 = (uint32_t)(uintptr_t)((CXiActor_SpawnResourceGenerators(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t4, in_ebp, in_ebx, edi, t4, esi, in_fswx, in_ebp, esi, (pnx_esp - 0x8u), out_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
                 t6 = (*out_edx);
                 eax = t5;
                 edx = t6;
@@ -101,7 +100,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x18u);
     *out_eax = eax;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t7 = (uint32_t)(uintptr_t)((XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x674u), &pnx_callee_eax), 0u));
+    t7 = (uint32_t)(uintptr_t)((XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x674u), out_eax), (*out_eax)));
     t8 = (*out_edx);
     if (t7 == 0u)
     {
@@ -130,7 +129,7 @@ L_100d6312: ;
             *out_eax = eax;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0xcu;
-            t9 = (KzObject_GetOsmResFile(ecx, &pnx_callee_eax), 0u);
+            t9 = (KzObject_GetOsmResFile(ecx, out_eax), (*out_eax));
             t10 = (*out_edx);
             if (t9 == 0u)
             {
@@ -178,7 +177,7 @@ L_100d6323: ;
                             t14 = xi_ld32(pnx_sp0 + (-4));
                             xi_st32(pnx_sp0 + (-20), (uint32_t)(t14));
                             pnx_esp = pnx_sp0_src - 0x10u;
-                            (CXiActor_SpawnResourceGenerators(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), t14, in_ebp, in_ebx, edi, edx, esi, in_fswx, in_ebp, esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+                            (CXiActor_SpawnResourceGenerators(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), t14, in_ebp, in_ebx, edi, edx, esi, in_fswx, in_ebp, esi, (pnx_esp - 0x8u), out_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
                             t15 = (*out_edx);
                             edx = t15;
                             loc_4 = xi_ld32(pnx_sp0 + (-4));

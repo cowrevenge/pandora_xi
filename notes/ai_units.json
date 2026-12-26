@@ -17,6 +17,18 @@
   "ts": "2026-12-26T12:24:39",
   "was": "eax"
  },
+ "100088b0": {
+  "attempt": 2,
+  "file": "src/native/free/Input_logic_small_b_100088b0.c",
+  "hsha": "4ea2860bc9581b3069d2ef753d9106200d63e37a",
+  "inc": {
+   "Cell_TestFlagBit3_101240b0.h": "af76e5f36b690bc5cd489423b75fd10ad69acb4a"
+  },
+  "model": "qwen4",
+  "sha": "2e9499e73a04ab1c7d522cb0487f1fa77ad7edf3",
+  "ts": "2026-12-26T19:40:10",
+  "was": "eax"
+ },
  "100088d0": {
   "attempt": 1,
   "file": "src/native/free/Input_logic_small_c_100088d0.c",
@@ -299,6 +311,18 @@
   "ts": "2026-12-26T16:11:28",
   "was": "fault"
  },
+ "10087690": {
+  "attempt": 2,
+  "file": "src/native/free/AtelIdle_wraps_GetMaskedFlagByte_b_10087690.c",
+  "hsha": "ff0e14aea8c5f25ee631a8b39b661483e7cbf8c0",
+  "inc": {
+   "Acter_GetMaskedFlagByte_10087660.h": "71ccd098d081b4a113eaae0fbc99804e249e520c"
+  },
+  "model": "flash",
+  "sha": "dd033ba1791d168428515401c017cf68ed6ee7c6",
+  "ts": "2026-12-26T19:39:30",
+  "was": "eax"
+ },
  "100876b0": {
   "attempt": 2,
   "file": "src/native/free/content_flags_get_if_active_100876b0.c",
@@ -315,6 +339,42 @@
   "model": "qwen4",
   "sha": "2ee50a895ab645961e1e1e5fa1d592f8df5f34a9",
   "ts": "2026-12-26T12:41:51",
+  "was": "eax"
+ },
+ "10087740": {
+  "attempt": 2,
+  "file": "src/native/free/Acter_GetMaskedFlagByte_wrapper_10087740.c",
+  "hsha": "20c08f4d7e4567df4abaf02850aefea8d7c237da",
+  "inc": {
+   "Acter_GetMaskedFlagByte_10087660.h": "71ccd098d081b4a113eaae0fbc99804e249e520c"
+  },
+  "model": "qwen4",
+  "sha": "8667f9e00269c553e6c4c2245ba7030ee6d7075b",
+  "ts": "2026-12-26T19:38:11",
+  "was": "eax"
+ },
+ "10087760": {
+  "attempt": 2,
+  "file": "src/native/free/MenuPanels_DrawStrongholdPanel_test_member_helper_10087760.c",
+  "hsha": "ccf62ccb2413029e761525eeb9c778fa714e894d",
+  "inc": {
+   "Acter_GetMaskedFlagByte_10087660.h": "71ccd098d081b4a113eaae0fbc99804e249e520c"
+  },
+  "model": "flash",
+  "sha": "87e4f39977962f514bb0f5c0e72a1d3f7e408a69",
+  "ts": "2026-12-26T19:46:56",
+  "was": "eax"
+ },
+ "10087850": {
+  "attempt": 2,
+  "file": "src/native/free/AtelIdle_wraps_GetMaskedFlagByte_a_10087850.c",
+  "hsha": "55c6c2b5197c8f1f366ba89b701692f071562f2c",
+  "inc": {
+   "Acter_GetMaskedFlagByte_10087660.h": "71ccd098d081b4a113eaae0fbc99804e249e520c"
+  },
+  "model": "flash",
+  "sha": "aa95e1e782ca2be9f1f91c75d182ce21f40bf915",
+  "ts": "2026-12-26T19:38:44",
   "was": "eax"
  },
  "10087870": {
@@ -343,6 +403,19 @@
   "sha": "8f916f527d56d9792694297541fd126f97d59ca0",
   "ts": "2026-12-26T12:57:16",
   "was": "eax"
+ },
+ "10087cf0": {
+  "attempt": 1,
+  "file": "src/native/free/YkWndClinkItem_do_free_lists_shared_step_a_wrapper_10087cf0.c",
+  "hsha": "ba857e55525f14321d3de60ab2bde4b4d679f655",
+  "inc": {
+   "XiAtelMess_fn_10087cb0_10087cb0.h": "17089f08a5502e693441e4ad44c4543a1f3819b3",
+   "XiEvent_read_password_digits_shared_step_10087d10.h": "40819ba0bd201724e323108c14b33d3b574518eb"
+  },
+  "model": "flash",
+  "sha": "ece9e1c8f4b926ab4cf53ac83705e81605e003a2",
+  "ts": "2026-12-26T19:32:12",
+  "was": "memory"
  },
  "10096220": {
   "attempt": 1,
@@ -433,6 +506,18 @@
   "sha": "bb3ecbaa0362457aafac7afe62397128bf2a89fd",
   "ts": "2026-12-26T16:58:06",
   "was": "edx"
+ },
+ "100a3600": {
+  "attempt": 2,
+  "file": "src/native/free/CTkChat_OnInitialUpdatePrimitive_test_member_helper_100a3600.c",
+  "hsha": "cb5a41502bcd67fef2c67407a6c8a056dde02c4a",
+  "inc": {
+   "CTkChat_OnDrawPrimitive_call_helper_helper_shared_step_100a35e0.h": "846d80288a75222ab94dad6191e006275751615f"
+  },
+  "model": "flash",
+  "sha": "79a83e3c5fd46f5ed7b2f0bedf36583ecaed9756",
+  "ts": "2026-12-26T19:39:43",
+  "was": "eax"
  },
  "100a3610": {
   "attempt": 1,
@@ -993,6 +1078,21 @@
   "ts": "2026-12-26T16:39:00",
   "was": "edx"
  },
+ "101235f0": {
+  "attempt": 2,
+  "file": "src/native/free/getKeyboardDirHMap_101235f0.c",
+  "hsha": "fceca29bd64c04d8dfc956eb5237d707c32dcc2a",
+  "inc": {
+   "getKeyboardDirHMap_shared_step_10121640.h": "5098831809158ba417d451719651ca7ba5c830fe",
+   "getKeyboardDirHMap_shared_step_a_10121310.h": "5d889ab88aff672d34bd3511bacfe079d4d9f6f9",
+   "getKeyboardDirHMap_shared_step_b_10121530.h": "57ec9ed3ff4bc011967724ddeb2a44632c9e0011",
+   "getKeyboardDirHMap_shared_step_c_10121200.h": "89e98f556abd767fbb21d5b2face656a2aaeb5f4"
+  },
+  "model": "qwen4",
+  "sha": "35a54abd34ded81ffc9abe70604dab09c1e2a623",
+  "ts": "2026-12-26T19:26:42",
+  "was": "eax"
+ },
  "10123df0": {
   "attempt": 1,
   "file": "src/native/free/Cursor_TestAnyB8Or38_10123df0.c",
@@ -1386,6 +1486,18 @@
   "sha": "75153824cf213b58ba2295e6596d71ca1904352e",
   "ts": "2026-12-26T13:25:37",
   "was": "eax"
+ },
+ "101efee0": {
+  "attempt": 1,
+  "file": "src/native/free/GetItemDataHistory_ctor_101efee0.c",
+  "hsha": "1f82ad947ec587c8f487e3c91b2400de5af210d2",
+  "inc": {
+   "item_name_cache_find_free_101efec0.h": "26c68c4a5a02190f59b3dd5fa70df97b76fd61a6"
+  },
+  "model": "flash",
+  "sha": "6c00ff1f968e39fc64fd1bcd30e0bc1a0aee04eb",
+  "ts": "2026-12-26T19:28:31",
+  "was": "memory"
  },
  "101f75c0": {
   "attempt": 2,

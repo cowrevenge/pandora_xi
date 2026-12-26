@@ -272,7 +272,7 @@ E_10214225:
     xi_st16(XI_PTR(unsigned char *, ebx) + (26), (uint16_t)(0u));
     pnx_esp = pnx_sp0_src - 0xb8u;
 
-    (game_call_helper_indirect_h_shared_step_shared_step(ebx, xi_ld32(pnx_sp0 + (-192)), xi_ld32(pnx_sp0 + (-188)), eax, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (game_call_helper_indirect_h_shared_step_shared_step(ebx, xi_ld32(pnx_sp0 + (-192)), xi_ld32(pnx_sp0 + (-188)), eax, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
     esi = ebx + 0x10u;
 E_102142a1:
     xi_st32(self + (308), (uint32_t)(0u));

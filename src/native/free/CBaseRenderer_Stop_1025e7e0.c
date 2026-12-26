@@ -7,7 +7,6 @@
 
 uint32_t CBaseRenderer_Stop(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -82,7 +81,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x20u);
             ecx = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, edi) + (108))) + (24));
             xi_st32(pnx_sp0 + (-28), (uint32_t)(edi));
             pnx_esp = pnx_sp0_src - 0x18u;
-            CBaseFilter_Stop(0u, XI_CAST(unsigned char *, ecx), edi, ebx, edi, edx, in_esi, in_fs_base, in_ebp, ebx, edi, in_esi, (pnx_esp - 0x8u), edi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+            CBaseFilter_Stop(0u, XI_CAST(unsigned char *, ecx), edi, ebx, edi, edx, in_esi, in_fs_base, in_ebp, ebx, edi, in_esi, (pnx_esp - 0x8u), edi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
             t6 = (*out_edx);
             if (xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, edi) + (108))) + (156)) == 0u)
             {
@@ -129,7 +128,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x20u);
             *out_edx = t19;
             t21 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x103291c4u))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t18), (uint32_t)(uintptr_t)(t20));
             t22 = (*out_edx);
-            t23 = (CBaseRenderer_WaitForReceiveToComplete(0u, XI_CAST(unsigned char *, edi - 0xcu), ebx, edi, t22, in_esi, ebx, edi, in_esi, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            t23 = (CBaseRenderer_WaitForReceiveToComplete(0u, XI_CAST(unsigned char *, edi - 0xcu), ebx, edi, t22, in_esi, ebx, edi, in_esi, (pnx_esp - 0x4u), out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
             t24 = (*out_ecx);
             t25 = (*out_edx);
             xi_st32(XI_PTR(unsigned char *, edi) + (84), (uint32_t)(0u));

@@ -3,4 +3,3 @@
 #include "xi_native.h"
 #include "classes.h"
 void YmCameraTask_GetRuntimeClass_thunk(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx);
-extern void pnx_tail_1003cc70_1003d620(uint32_t a0);

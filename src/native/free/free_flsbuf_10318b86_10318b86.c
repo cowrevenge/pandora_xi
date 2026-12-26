@@ -86,7 +86,7 @@ L_10318be6: ;
         xi_st32(pnx_sp0 + (-16), (uint32_t)(ebx));
         *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x20u);
-        t5 = (free_isatty_10323bce(ebx, &pnx_callee_eax), 0u);
+        t5 = (free_isatty_10323bce(ebx, &pnx_callee_eax), pnx_callee_eax);
         t6 = (*out_edx);
         if (t5 != 0u)
         {

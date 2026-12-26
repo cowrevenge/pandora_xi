@@ -204,7 +204,7 @@ E_101d7907:
 E_101d790f:
     *out_edx = ebp + 8u;
     pnx_esp = pnx_sp0_src - 0x0u;
-    t30 = (YkWndMapMain_fn_101c8c50(ebp + 8u, 0x528u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t30 = (YkWndMapMain_fn_101c8c50(ebp + 8u, 0x528u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
     t31 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, ebp) + (0)) == t30)
     {
@@ -275,7 +275,7 @@ L_101d7930: ;
 E_101d7930:
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x0u;
-    t32 = (YkWndMapMain_fn_101c8c50(ebp + 0x530u, 0x42u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t32 = (YkWndMapMain_fn_101c8c50(ebp + 0x530u, 0x42u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
     t33 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, ebp) + (4)) == t32)
     {

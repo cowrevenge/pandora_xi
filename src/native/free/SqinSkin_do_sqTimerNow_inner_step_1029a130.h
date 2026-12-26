@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void SqinSkin_do_sqTimerNow_inner_step(uint32_t param_1);
+void SqinSkin_do_sqTimerNow_inner_step(uint32_t param_1, uint32_t *out_edx);

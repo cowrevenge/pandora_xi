@@ -11,7 +11,6 @@
 
 void XiSkeletonActor_ShowWeapon(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -47,7 +46,7 @@ L_100d5f2d: ;
     t1 = (arg1 + 0x30u) << 0x18u | 0x706577u;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (uint32_t)(uintptr_t)((XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x674u), &pnx_callee_eax), 0u));
+    t2 = (uint32_t)(uintptr_t)((XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x674u), out_eax), (*out_eax)));
     t3 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, t2) + (0)) == 0u)
     {
@@ -60,7 +59,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
 L_100d5f50: ;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t4 = (KzObject_GetOsmResFile(ebp, &pnx_callee_eax), 0u);
+    t4 = (KzObject_GetOsmResFile(ebp, out_eax), (*out_eax));
     t5 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, t4) + (0)) == 0u)
     {
@@ -84,7 +83,7 @@ L_100d5f5f: ;
         edx = t7;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x18u;
-        XiSkeletonActor_set_weapon_visible((uint32_t)(uintptr_t)(self + 0x674u), esi, 0u, arg2, 0u, arg2, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+        XiSkeletonActor_set_weapon_visible((uint32_t)(uintptr_t)(self + 0x674u), esi, 0u, arg2, 0u, arg2, out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
         t8 = (*out_edx);
         edx = t8;
     }
@@ -112,7 +111,7 @@ L_100d5f93: ;
     }
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t9 = (uint32_t)(uintptr_t)((XiActor_GetGameStatus((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u));
+    t9 = (uint32_t)(uintptr_t)((XiActor_GetGameStatus((uint32_t)(uintptr_t)(self), out_eax), (*out_eax)));
     t10 = (*out_edx);
     if (t9 != 1u)
     {

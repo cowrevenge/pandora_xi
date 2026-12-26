@@ -43,7 +43,7 @@ double d3;
         t4 = xi_ld32(XI_PTR(unsigned char *, 0x1035bc68u + eax));
         t5 = arg_0x10;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        (SetBlowBack_14XiControlActorFP7XiActorUifff_native((unsigned char *)(uintptr_t)(uintptr_t)(self), arg1, arg2, t5, loc_4, t4, 0u, 0u, 0u, 0u, (pnx_esp - 0x18u), t4, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+        (SetBlowBack_14XiControlActorFP7XiActorUifff_native((unsigned char *)(uintptr_t)(uintptr_t)(self), arg1, arg2, t5, loc_4, t4, 0u, 0u, 0u, 0u, (pnx_esp - 0x18u), t4, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx), pnx_callee_eax);
     }
     return;
 }

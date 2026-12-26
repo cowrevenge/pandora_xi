@@ -12,7 +12,7 @@ uint32_t CCmdQueue_dtor_eh_unwind_1(uint32_t *ebp, uint32_t pnx_sp0_src, uint32_
 ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(ebp) + 16u))));
     ecx = (uint32_t)(ecx + 0x20u);
 
-    uint32_t result = (CGenericList_dtor(XI_CAST(unsigned char *, ecx), (*out_edx), 0u, 0u, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    uint32_t result = (CGenericList_dtor(XI_CAST(unsigned char *, ecx), (*out_edx), 0u, 0u, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
 
     *out_edx = (*out_edx);
     return result;

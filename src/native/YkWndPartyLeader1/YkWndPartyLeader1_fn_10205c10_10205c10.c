@@ -13,7 +13,7 @@ uint32_t t1;
     uint32_t t3;
     uint32_t t4;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (get_font_by_index(1u, &pnx_callee_eax), 0u);
+    t1 = (get_font_by_index(1u, &pnx_callee_eax), pnx_callee_eax);
     t2 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t1) + (0))) + (1932));
     t3 = xi_ld32(XI_PTR(unsigned char *, t1) + (0));
     t4 = ((uint32_t)(uintptr_t)self->field_0x8);

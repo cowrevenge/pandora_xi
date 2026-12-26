@@ -7,6 +7,7 @@
 uint32_t D3DX_png_chunk_warning(uint32_t arg0, uint32_t arg1, uint32_t eax, uint32_t ebp, uint32_t ecx, uint32_t edx, uint32_t in_ebp, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx)
 {
     uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x54u;
 const unsigned char *buf = pnx_sp0 - (84);
@@ -23,7 +24,7 @@ const unsigned char *buf = pnx_sp0 - (84);
        102ef29b: call 0x102ef17e              -> thiscall-style, caller pops
     */
     *out_ecx = (uint32_t)(uintptr_t)(buf);
-    *out_eax = (D3DX_png_format_buffer((uint32_t)(uintptr_t)(buf), arg0, arg1), 0u);
+    *out_eax = (D3DX_png_format_buffer((uint32_t)(uintptr_t)(buf), arg0, arg1, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_edx, &pnx_callee_esi), 0u);
 
     /*
        102ef2a0: lea eax, [ebp - 0x50]        -> buf

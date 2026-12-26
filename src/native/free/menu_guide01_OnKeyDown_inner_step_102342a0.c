@@ -25,7 +25,7 @@ uint32_t ecx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         t2 = (KaListBox_fn_10233fd0(XI_CAST(struct KaListBox *, ecx), t1, (pnx_esp - 0x8u), t1), 0u);
         t3 = (*out_edx);
-        (KaListBox_KaListBox_do_GetItemDataMenber(0u, (struct KaListBox *)(uintptr_t)(uintptr_t)(self), t2, in_eax, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_ebx, in_edi, in_esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        (KaListBox_KaListBox_do_GetItemDataMenber(0u, (struct KaListBox *)(uintptr_t)(uintptr_t)(self), t2, in_eax, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_ebx, in_edi, in_esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
     }
     return;
 }

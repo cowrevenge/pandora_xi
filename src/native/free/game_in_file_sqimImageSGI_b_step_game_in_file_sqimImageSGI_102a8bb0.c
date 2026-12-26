@@ -51,7 +51,7 @@ L_102a8bd4: ;
     t1 = ebx + xi_ld16(XI_PTR(unsigned char *, arg1) + (6)) * edi;
     *out_ebx = ebx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (game_in_file_sqimImageSGI(0u, arg1, t1, edi, 0u, 1u, in_ebp, ebx, edi, in_esi, ebx, edi, in_esi, (pnx_esp - 0x18u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t2 = (game_in_file_sqimImageSGI(0u, arg1, t1, edi, 0u, 1u, in_ebp, ebx, edi, in_esi, ebx, edi, in_esi, (pnx_esp - 0x18u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
     if ((int32_t)(edi + 1u) < (int32_t)xi_ld16(XI_PTR(unsigned char *, arg1) + (8)))
     {
         eax = t2;
@@ -72,17 +72,17 @@ L_102a8c0f: ;
     *out_ecx = ebx + xi_ld16(XI_PTR(unsigned char *, arg1) + (6)) * edi * 2u;
     t4 = xi_ld16(XI_PTR(unsigned char *, arg1) + (6));
     pnx_esp = pnx_sp0_src - 0xcu;
-    (game_in_file_sqimImageSGI(0u, arg1, t3, edi, 0u, 3u, in_ebp, ebx, edi, in_esi, ebx, edi, in_esi, (pnx_esp - 0x18u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    (game_in_file_sqimImageSGI(0u, arg1, t3, edi, 0u, 3u, in_ebp, ebx, edi, in_esi, ebx, edi, in_esi, (pnx_esp - 0x18u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
     t5 = (*out_ecx);
     t6 = ebx + xi_ld16(XI_PTR(unsigned char *, arg1) + (6)) * edi * 3u + 1u;
     *out_ebx = ebx;
     pnx_esp = pnx_sp0_src - 0xcu;
-    (game_in_file_sqimImageSGI(0u, arg1, t6, edi, 1u, 3u, in_ebp, ebx, edi, in_esi, ebx, edi, in_esi, (pnx_esp - 0x28u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    (game_in_file_sqimImageSGI(0u, arg1, t6, edi, 1u, 3u, in_ebp, ebx, edi, in_esi, ebx, edi, in_esi, (pnx_esp - 0x28u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
     t7 = ebx + xi_ld16(XI_PTR(unsigned char *, arg1) + (6)) * edi * 3u + 2u;
     *out_ebx = ebx;
     *out_edx = t7;
     pnx_esp = pnx_sp0_src - 0x10u;
-    (game_in_file_sqimImageSGI(0u, arg1, t7, edi, 2u, 3u, in_ebp, ebx, edi, in_esi, ebx, edi, in_esi, (pnx_esp - 0x28u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    (game_in_file_sqimImageSGI(0u, arg1, t7, edi, 2u, 3u, in_ebp, ebx, edi, in_esi, ebx, edi, in_esi, (pnx_esp - 0x28u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
     t8 = (*out_edx);
     if ((int32_t)(edi + 1u) < (int32_t)xi_ld16(XI_PTR(unsigned char *, arg1) + (8)))
     {
@@ -101,13 +101,13 @@ L_102a8c85: ;
     *out_ebx = ebx;
     *out_edx = t9;
     pnx_esp = pnx_sp0_src - 0x24u;
-    (game_in_file_sqimImageSGI(0u, arg1, t9, edi, 0u, 2u, in_ebp, ebx, edi, in_esi, ebx, edi, in_esi, (pnx_esp - 0x18u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    (game_in_file_sqimImageSGI(0u, arg1, t9, edi, 0u, 2u, in_ebp, ebx, edi, in_esi, ebx, edi, in_esi, (pnx_esp - 0x18u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
     t10 = (*out_edx);
     t11 = ebx + xi_ld16(XI_PTR(unsigned char *, arg1) + (6)) * edi * 2u + 1u;
     *out_ebx = ebx;
     t12 = xi_ld16(XI_PTR(unsigned char *, arg1) + (6));
     pnx_esp = pnx_sp0_src - 0xcu;
-    t13 = (game_in_file_sqimImageSGI(0u, arg1, t11, edi, 1u, 2u, in_ebp, ebx, edi, in_esi, ebx, edi, in_esi, (pnx_esp - 0x28u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t13 = (game_in_file_sqimImageSGI(0u, arg1, t11, edi, 1u, 2u, in_ebp, ebx, edi, in_esi, ebx, edi, in_esi, (pnx_esp - 0x28u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
     if ((int32_t)(edi + 1u) < (int32_t)xi_ld16(XI_PTR(unsigned char *, arg1) + (8)))
     {
         eax = t13;
@@ -127,22 +127,22 @@ L_102a8cd6: ;
         *out_ebx = ebx;
         *out_ecx = t14;
         pnx_esp = pnx_sp0_src - 0x10u;
-        (game_in_file_sqimImageSGI(0u, arg1, t14, edi, 0u, 4u, in_ebp, ebx, edi, in_esi, ebx, edi, in_esi, (pnx_esp - 0x18u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        (game_in_file_sqimImageSGI(0u, arg1, t14, edi, 0u, 4u, in_ebp, ebx, edi, in_esi, ebx, edi, in_esi, (pnx_esp - 0x18u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
         t15 = (*out_ecx);
         t16 = ebx + xi_ld16(XI_PTR(unsigned char *, arg1) + (6)) * edi * 4u + 1u;
         *out_ebx = ebx;
         pnx_esp = pnx_sp0_src - 0xcu;
-        t17 = (game_in_file_sqimImageSGI(0u, arg1, t16, edi, 1u, 4u, in_ebp, ebx, edi, in_esi, ebx, edi, in_esi, (pnx_esp - 0x28u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        t17 = (game_in_file_sqimImageSGI(0u, arg1, t16, edi, 1u, 4u, in_ebp, ebx, edi, in_esi, ebx, edi, in_esi, (pnx_esp - 0x28u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
         t18 = ebx + xi_ld16(XI_PTR(unsigned char *, arg1) + (6)) * edi * 4u + 2u;
         *out_ebx = ebx;
         *out_edx = t18;
         pnx_esp = pnx_sp0_src - 0x10u;
-        (game_in_file_sqimImageSGI(0u, arg1, t18, edi, 2u, 4u, in_ebp, ebx, edi, in_esi, ebx, edi, in_esi, (pnx_esp - 0x28u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        (game_in_file_sqimImageSGI(0u, arg1, t18, edi, 2u, 4u, in_ebp, ebx, edi, in_esi, ebx, edi, in_esi, (pnx_esp - 0x28u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
         t19 = (*out_edx);
         t20 = ebx + xi_ld16(XI_PTR(unsigned char *, arg1) + (6)) * edi * 4u + 3u;
         *out_ebx = ebx;
         pnx_esp = pnx_sp0_src - 0x24u;
-        (game_in_file_sqimImageSGI(0u, arg1, t20, edi, 3u, 4u, in_ebp, ebx, edi, in_esi, ebx, edi, in_esi, (pnx_esp - 0x28u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+        (game_in_file_sqimImageSGI(0u, arg1, t20, edi, 3u, 4u, in_ebp, ebx, edi, in_esi, ebx, edi, in_esi, (pnx_esp - 0x28u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
         if ((int32_t)(edi + 1u) < (int32_t)xi_ld16(XI_PTR(unsigned char *, arg1) + (8)))
         {
             edx = xi_ld16(XI_PTR(unsigned char *, arg1) + (8));

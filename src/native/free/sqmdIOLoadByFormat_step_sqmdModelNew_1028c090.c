@@ -35,7 +35,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     xi_st32(pnx_sp0 + (-12), (uint32_t)(t1));
     *out_ecx = arg1;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t3 = (sqParserProcessFile_wrapper(t1, arg1, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t3 = (sqParserProcessFile_wrapper(t1, arg1, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
     t4 = (*out_ecx);
     if ((uint8_t)t3 != 0u) goto L_1028c0bd;
     eax = t3;

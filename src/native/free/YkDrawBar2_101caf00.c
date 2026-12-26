@@ -6,7 +6,6 @@
 
 void YkDrawBar2(uint32_t arg4, uint32_t arg5, uint32_t arg7, uint32_t arg8, uint32_t arg9, uint32_t arg10, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t pnx_sp0_src, uint32_t arg_0x18, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -75,7 +74,7 @@ uint32_t cf;
     *out_eax = arg1;
     *out_edx = arg2;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t9 = (YkCommon_DrawFractionRange(arg1, arg2, arg3, arg4, cow_f2bits(loc_4_f), t8, arg7, arg8, arg9, arg10, 0u, 0u, (pnx_esp - 0x2cu), arg2, cow_f2bits(loc_4_f), t8, arg7, pnx_st, pnx_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t9 = (YkCommon_DrawFractionRange(arg1, arg2, arg3, arg4, cow_f2bits(loc_4_f), t8, arg7, arg8, arg9, arg10, 0u, 0u, (pnx_esp - 0x2cu), arg2, cow_f2bits(loc_4_f), t8, arg7, pnx_st, pnx_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t10 = (*out_edx);
     t11 = (in_ebx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, edi) + (0));
     t12 = (uint8_t)arg5 - (uint8_t)t11;

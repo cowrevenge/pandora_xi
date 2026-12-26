@@ -28,6 +28,6 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x48u);
     t4 = xi_ld32(XI_PTR(unsigned char *, arg1) + (12));
     xi_st32(pnx_sp0 + (-4), (uint32_t)(t4));
     xi_st32(pnx_sp0 + (-68), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-64))));
-    (KzObject_fn_10027d10(XI_CAST(struct KzObject *, t1), (uint32_t)(pnx_sp0_src + (uint32_t)(-64)), 0u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (KzObject_fn_10027d10(XI_CAST(struct KzObject *, t1), (uint32_t)(pnx_sp0_src + (uint32_t)(-64)), 0u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
     return;
 }

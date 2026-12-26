@@ -9,7 +9,6 @@
 
 uint32_t XiSkeletonActor_CollisionMouseCursor_step_CallPartIndex(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t in_fswx, uint32_t pnx_sp0_src, float arg_0x48, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0xcu;
 double d7;
@@ -34,7 +33,7 @@ double d7;
     xi_st32(pnx_sp0 + (-8), (uint32_t)(arg1));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x10u);
-    t1 = (uint32_t)(uintptr_t)(KzObject_fn_1002c600((struct KzObject *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, 0u, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)));
+    t1 = (uint32_t)(uintptr_t)(KzObject_fn_1002c600((struct KzObject *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, 0u, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_edx)));
     t2 = (*out_edx);
     if (t1 != 0u)
     {
@@ -72,7 +71,7 @@ L_1002c69e: ;
     *out_eax = eax;
     *out_edx = arg2;
     pnx_esp = pnx_sp0_src - 0x0u;
-    t9 = (vec3_scale_to(XI_CAST(uint32_t *, arg2), XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(60))), cow_f2bits(d8)), 0u);
+    t9 = (vec3_scale_to(arg2, (uint32_t)(pnx_sp0_src + (uint32_t)(60)), cow_f2bits(d8), out_eax, (uint32_t *)(uintptr_t)(out_ecx)), (*out_eax));
     t10 = (*out_edx);
     t11 = (MathVector_Nop(), 0u);
     return (t11 & 0xffffff00u) | 1u;
@@ -82,7 +81,7 @@ L_1002c6e3: ;
     *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(60));
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x0u;
-    t12 = VCalibrate2_fn_10026eb0(XI_CAST(uint32_t *, arg2), (uint32_t)(pnx_sp0_src + (uint32_t)(60)), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t12 = VCalibrate2_fn_10026eb0(XI_CAST(uint32_t *, arg2), (uint32_t)(pnx_sp0_src + (uint32_t)(60)), out_eax, (uint32_t *)(uintptr_t)(out_edx));
     t13 = (*out_edx);
     t14 = (MathVector_Nop(), 0u);
     return (t14 & 0xffffff00u) | 1u;

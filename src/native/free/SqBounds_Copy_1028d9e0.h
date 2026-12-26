@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void SqBounds_Copy(uint32_t *param_1, uint32_t *param_2);
+void SqBounds_Copy(uint32_t param_1, uint32_t param_2, uint32_t *out_eax, uint32_t *out_ecx);

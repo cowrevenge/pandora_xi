@@ -37,7 +37,7 @@ uint32_t eax;
                 *out_eax = eax;
                 *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-                t1 = (KaListBox_fn_1022a6d0(XI_PTRP(uint32_t *, self), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t1 = (KaListBox_fn_1022a6d0(XI_PTRP(uint32_t *, self), (pnx_esp - 0x4u), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
                 t2 = (*out_edx);
                 eax = t1;
                 edx = t2;

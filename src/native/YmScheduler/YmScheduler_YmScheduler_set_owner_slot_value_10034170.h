@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void YmScheduler_YmScheduler_set_owner_slot_value(uint32_t param_1, uint32_t param_2);
+void YmScheduler_YmScheduler_set_owner_slot_value(uint32_t param_1, uint32_t param_2, uint32_t *out_eax);

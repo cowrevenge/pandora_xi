@@ -7,9 +7,7 @@
 void sound_command_debug_print_state(uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_df = 0u;
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x30u;
@@ -111,7 +109,7 @@ L_1024b669: ;
                 xi_st32(pnx_sp0 + (-48), (uint32_t)(esi + 0x34u));
                 *out_ebx = 0x20u - 0x10354650u;
                 pnx_esp = pnx_sp0_src - 0x24u;
-                fn_10312031(0u, XI_CAST(unsigned char *, (*out_ecx)), esi + 0x34u, 0x10388cbcu, in_ebp, edx, esi, esi, (pnx_esp - 0x18u), &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx, &pnx_callee_esi);
+                fn_10312031(0u, XI_CAST(unsigned char *, (*out_ecx)), esi + 0x34u, 0x10388cbcu, in_ebp, edx, esi, esi, (pnx_esp - 0x18u), out_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), out_edx, &pnx_callee_esi);
             }
         }
         t9 = arg_0x4;

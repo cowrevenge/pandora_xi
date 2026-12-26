@@ -406,7 +406,7 @@ E_10138d4c:
     xi_st32(pnx_sp0 + (-3360), (uint32_t)(0x10138f50u));
     *out_edx = t17;
     pnx_esp = pnx_sp0_src - 0xd04u;
-    t18 = (uint32_t)(uintptr_t)(pnx_gcall(0x10210e30u, 0x0u, 0u, 0u, 0u, 7u, 0x10138f50u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x2cu)), (uint32_t)(uintptr_t)(t16), 0u, 0u, 1u, 0u));
+    t18 = (uint32_t)(uintptr_t)(menu_holdtime_fn_10210e30(XI_CAST(struct menu_holdtime *, (XI_GLOBAL(uint32_t, 0x10664520u))), 0x10138f50u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x2cu), t16, 0u, 0u, 1u, 0u, 0u, 0u, 0u, in_ebp, in_ebx, 0u, esi, 0u, 0u, 0u, 0u, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx)));
     t19 = (*out_edx);
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -430,7 +430,7 @@ E_10138d82:
     xi_st32(pnx_sp0 + (-3360), (uint32_t)(0x10138f70u));
     *out_edx = t13;
     pnx_esp = pnx_sp0_src - 0xd04u;
-    t14 = (uint32_t)(uintptr_t)(pnx_gcall(0x10210e30u, 0x0u, 0u, 0u, 0u, 7u, 0x10138f70u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x2cu)), (uint32_t)(uintptr_t)(t12), 0u, 0u, 1u, 0u));
+    t14 = (uint32_t)(uintptr_t)(menu_holdtime_fn_10210e30(XI_CAST(struct menu_holdtime *, (XI_GLOBAL(uint32_t, 0x10664520u))), 0x10138f70u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x2cu), t12, 0u, 0u, 1u, 0u, 0u, 0u, 0u, in_ebp, in_ebx, 0u, esi, 0u, 0u, 0u, 0u, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx)));
     t15 = (*out_edx);
     *out_esi = in_esi;
     *out_edi = in_edi;
@@ -454,7 +454,7 @@ E_10138db8:
     xi_st32(pnx_sp0 + (-3360), (uint32_t)(0x10138f90u));
     *out_edx = t9;
     pnx_esp = pnx_sp0_src - 0xd04u;
-    t10 = (uint32_t)(uintptr_t)(pnx_gcall(0x10210e30u, 0x0u, 0u, 0u, 0u, 7u, 0x10138f90u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x2cu)), (uint32_t)(uintptr_t)(t8), 0u, 0u, 1u, 0u));
+    t10 = (uint32_t)(uintptr_t)(menu_holdtime_fn_10210e30(XI_CAST(struct menu_holdtime *, (XI_GLOBAL(uint32_t, 0x10664520u))), 0x10138f90u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x2cu), t8, 0u, 0u, 1u, 0u, 0u, 0u, 0u, in_ebp, in_ebx, 0u, esi, 0u, 0u, 0u, 0u, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx)));
     t11 = (*out_edx);
     *out_esi = in_esi;
     *out_edi = in_edi;

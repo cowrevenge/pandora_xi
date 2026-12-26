@@ -6,7 +6,6 @@
 uint32_t POLSTAT_HandleStoreAutoCallBack(uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
@@ -34,7 +33,7 @@ uint32_t eax;
 L_100f7ade: ;
     t2 = xi_ld32(XI_PTR(unsigned char *, eax) + (60));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t3 = POL_HANDLE_OpenLevelSet(0u, XI_CAST(unsigned char *, (*out_ecx)), t2, edx, in_esi, in_esi, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx, &pnx_callee_esi);
+    t3 = POL_HANDLE_OpenLevelSet(0u, XI_CAST(unsigned char *, (*out_ecx)), t2, edx, in_esi, in_esi, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), out_edx, &pnx_callee_esi);
     t4 = (XI_GLOBAL(uint32_t, 0x104df90cu));
     xi_st8(XI_PTR(unsigned char *, t4) + (68), (uint8_t)(0u));
     eax = t3;

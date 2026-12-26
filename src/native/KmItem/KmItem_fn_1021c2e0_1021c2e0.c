@@ -30,7 +30,7 @@ uint32_t eax;
     {
         *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        (FaqHelp_Reset(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)(self) + (uint8_t)arg2 * 0x18u + 0x6cu), &pnx_callee_eax), 0u);
+        (FaqHelp_Reset(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)(self) + (uint8_t)arg2 * 0x18u + 0x6cu), &pnx_callee_eax), pnx_callee_eax);
         t1 = (*out_edx);
         *out_edx = t1;
         FaqHelp_RemoveByKey(XI_PTRP(unsigned char *, self), arg2, (pnx_esp - 0x8u), arg2, (uint32_t *)(uintptr_t)(out_edx));
@@ -44,7 +44,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t4 = (*out_edx);
     t5 = (t3 & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, arg1) + (0));
     *out_edx = t4;
-    t6 = (FaqHelp_SetId((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + (uint8_t)arg2 * 0x18u + 0x6cu), t5, arg2, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t6 = (FaqHelp_SetId((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + (uint8_t)arg2 * 0x18u + 0x6cu), t5, arg2, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
     t7 = (*out_edx);
     if ((uint8_t)t6 == 1u)
     {

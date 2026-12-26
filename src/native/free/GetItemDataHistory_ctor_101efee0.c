@@ -18,9 +18,10 @@ uint32_t eax;
     uint32_t t4;
     uint32_t t5;
     *out_edx = (uint32_t)(uintptr_t)(self);
-    t1 = (uint32_t)(uintptr_t)((item_name_cache_find_free((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u));
+    item_name_cache_find_free((uint32_t)(uintptr_t)(self), &pnx_callee_eax);
+    t1 = pnx_callee_eax;
     t2 = in_ecx;
-    t3 = in_edx;
+    t3 = (uint32_t)(uintptr_t)(self);
     if ((int32_t)t1 >= 0)
     {
         eax = t1;

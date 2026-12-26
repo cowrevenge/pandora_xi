@@ -4,7 +4,9 @@
 
 uint32_t XiAtelMess_MesDecode_step_ctor_shared_step_b(uint32_t dst, uint32_t value, uint32_t eax, uint32_t ecx, uint32_t *out_eax, uint32_t *out_ecx)
 {
-const uint8_t c = (uint8_t)value;
+*out_eax = dst;
+
+    const uint8_t c = (uint8_t)value;
 
     /* mov cl, byte ptr [esp + 8] preserves the upper 24 bits of ecx. */
     *out_ecx = ((*out_ecx) & 0xFFFFFF00u) | (uint32_t)c;

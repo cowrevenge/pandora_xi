@@ -43,7 +43,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         xi_st32(XI_PTR(unsigned char *, arg1) + (16), (uint32_t)(0u));
         t9 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (16784));
         pnx_esp = pnx_sp0_src - 0x10u;
-        (dptoul_inner_step(XI_CAST(uint32_t *, arg1), t9, 0xbb8u), 0u);
+        (dptoul_inner_step(arg1, t9, 0xbb8u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
     }
     return;
 }

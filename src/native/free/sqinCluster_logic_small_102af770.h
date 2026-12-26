@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void sqinCluster_logic_small(uint32_t param_1, uint32_t param_2);
+void sqinCluster_logic_small(uint32_t param_1, uint32_t param_2, uint32_t *out_eax);

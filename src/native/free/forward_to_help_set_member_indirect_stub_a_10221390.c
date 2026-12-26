@@ -5,8 +5,9 @@
 
 uint32_t forward_to_help_set_member_indirect_stub_a(unsigned char *self, uint32_t param2)
 {
+    uint32_t pnx_callee_eax = 0u;
     uint32_t new_self = 0u;
 new_self = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x18u));
-    return (help_set_member_indirect(XI_CAST(uint32_t *, new_self), param2), 0u);
+    return (help_set_member_indirect(XI_CAST(uint32_t *, new_self), param2, &pnx_callee_eax), pnx_callee_eax);
     return 0u;
 }

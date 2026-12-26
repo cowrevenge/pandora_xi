@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void YmSoundElem_GetDataBuffer();
+void YmSoundElem_GetDataBuffer(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi);

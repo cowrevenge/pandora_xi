@@ -12,7 +12,7 @@ uint32_t CTkMenuCtrlData_GetButtonShape(unsigned char *self, uint32_t *out0, uin
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
 esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u));
     const unsigned char *local = pnx_sp0 - (4);
-    uint32_t val = (CTkObList_GetHeadPosition(XI_CAST(uint32_t *, esi), &pnx_callee_eax), 0u);
+    uint32_t val = (CTkObList_GetHeadPosition(XI_CAST(uint32_t *, esi), &pnx_callee_eax), pnx_callee_eax);
     xi_st32(pnx_sp0 + (-4), (uint32_t)(val));
 
     for (;;)

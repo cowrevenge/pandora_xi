@@ -37,7 +37,7 @@ uint32_t eax;
     *out_ecx = t2;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (game_in_file_sqshDraw_shared_step_a(t2, t1), 0u);
+    (game_in_file_sqshDraw_shared_step_a(t2, t1, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t3 = (*out_ecx);
     t4 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, arg1) + (36)) != 1u)
@@ -75,7 +75,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t14 = xi_ld32(XI_PTR(unsigned char *, arg1) + (92));
     *out_edx = t14;
     pnx_esp = pnx_sp0_src - 0x4u;
-    (game_in_file_sqshDraw_a_shared_step_b(t14, 0u), 0u);
+    (game_in_file_sqshDraw_a_shared_step_b(t14, 0u, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t15 = (*out_edx);
     t16 = xi_ld32(XI_PTR(unsigned char *, arg1) + (104));
     t17 = xi_ld32(XI_PTR(unsigned char *, arg1) + (100));

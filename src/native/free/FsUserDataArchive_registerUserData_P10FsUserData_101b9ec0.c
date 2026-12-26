@@ -29,7 +29,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         eax = t1;
         edx = t2;
         pnx_esp = pnx_sp0_src - 0x4u;
-        t3 = (TextInputFiles_InitCopy(eax, arg1, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t3 = (TextInputFiles_InitCopy(eax, arg1, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
         eax = t3;
     }
     if (xi_ld32(self + (4)) != 0u)

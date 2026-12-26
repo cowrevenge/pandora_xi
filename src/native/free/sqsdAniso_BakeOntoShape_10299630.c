@@ -13,7 +13,6 @@
 
 uint32_t sqsdAniso_BakeOntoShape(uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -80,7 +79,7 @@ L_10299650: ;
     *out_ecx = ecx;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x24u);
-    (sqgxContext_SelectShaderMode(loc_14, 0u, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (sqgxContext_SelectShaderMode(loc_14, 0u, 0u, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t1 = (*out_ecx);
     t2 = (*out_edx);
     if (xi_ld32(XI_PTR(unsigned char *, arg1) + (88)) == 0u)
@@ -141,7 +140,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x24u);
     *out_ecx = arg2;
     *out_edx = t7;
     pnx_esp = pnx_sp0_src - 0xcu;
-    (sqDrawableDraw(XI_CAST(unsigned char *, arg2), eax, ecx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx)), 0u);
+    (sqDrawableDraw(XI_CAST(unsigned char *, arg2), eax, ecx, out_eax, (uint32_t *)(uintptr_t)(out_ecx)), (*out_eax));
     t8 = (*out_ecx);
     t9 = (*out_edx);
     *out_ecx = t8;
@@ -157,14 +156,14 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x24u);
     t14 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, esi) + (100), (uint32_t)(t5));
     *out_ecx = t13;
-    t15 = (SqshDispList_Create((pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t15 = (SqshDispList_Create((pnx_esp - 0x4u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t16 = (*out_ecx);
     xi_st32(XI_PTR(unsigned char *, t15) + (68), (uint32_t)(t10));
     xi_st32(pnx_sp0 + (-24), (uint32_t)(arg2 + 0x14u));
     xi_st32(pnx_sp0 + (-28), (uint32_t)(t15 + 0x14u));
     *out_eax = t15 + 0x14u;
     *out_edx = arg2 + 0x14u;
-    t17 = (SqBounds_Copy(XI_CAST(uint32_t *, t15 + 0x14u), XI_CAST(uint32_t *, arg2 + 0x14u)), 0u);
+    t17 = (SqBounds_Copy(t15 + 0x14u, arg2 + 0x14u, out_eax, (uint32_t *)(uintptr_t)(out_ecx)), (*out_eax));
     t18 = (*out_edx);
     xi_st32(pnx_sp0 + (-32), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(8))));
     pnx_esp = pnx_sp0_src - 0x14u;

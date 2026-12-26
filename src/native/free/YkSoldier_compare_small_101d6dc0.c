@@ -3,10 +3,11 @@
 #include "YkSoldier_compare_small_101d6dc0.h"
 #include "soldier_copy_block_routine_101d7080.h"
 
-void YkSoldier_compare_small(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void YkSoldier_compare_small(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_edx = 0u;
+*out_esi = (*out_ecx);
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
@@ -23,7 +24,7 @@ void YkSoldier_compare_small(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *o
           piVar2 = piVar2 + 4u * (uint32_t)(2);
         } while (iVar1 < 100);
       }
-      soldier_copy_block_routine(XI_CAST(unsigned char *, (*out_ecx)), 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_edx);
+      soldier_copy_block_routine(XI_CAST(unsigned char *, (*out_ecx)), 0u, 0u, (pnx_esp - 0x8u), out_edx);
       *out_eax = (uint32_t)(param_1 + 800); return;
 /* COW_LIFTED END */
 }

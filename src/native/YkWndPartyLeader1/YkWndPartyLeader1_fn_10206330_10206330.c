@@ -53,7 +53,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_eax = (uint32_t)eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     pnx_esp = pnx_sp0_src - 0x0u;
-    *out_eax = (YkWndPartyLeader1_fn_10202d30(0x10205350u, (uint32_t)eax, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx), 0u);
+    *out_eax = (YkWndPartyLeader1_fn_10202d30(0x10205350u, (uint32_t)eax, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x1cu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx), 0u);
 
     return (*out_eax);
     return eax;

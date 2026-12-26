@@ -124,7 +124,7 @@ E_10026909:
         t9 = (*out_edx);
         t10 = (self->field_0x8);
         *out_edx = t9;
-        (TexMgr_Enqueue(t10, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (TexMgr_Enqueue(t10, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         t11 = (*out_edx);
         xi_st32(XI_PTR(unsigned char *, (self->field_0x8)) + (4), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, (self->field_0x8)) + (4)) + 1u));
         edx = t11;

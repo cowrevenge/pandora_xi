@@ -7,7 +7,6 @@
 
 uint32_t CMoSchedularTask_do_GetCaster(unsigned char *self, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x24u;
 double d1;
@@ -187,7 +186,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x28u);
             t44 = xi_ld32(pnx_sp0 + (-4));
             xi_st32(XI_PTR(unsigned char *, edi) + (240), (uint32_t)(t44));
             pnx_esp = pnx_sp0_src - 0x1cu;
-            t45 = CYyObject_IsKindOf(XI_CAST(unsigned char *, edi), 0x10330684u, t44, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+            t45 = CYyObject_IsKindOf(XI_CAST(unsigned char *, edi), 0x10330684u, t44, out_eax, (uint32_t *)(uintptr_t)(out_edx));
             t46 = (*out_edx);
             if ((uint8_t)t45 == 0u)
             {

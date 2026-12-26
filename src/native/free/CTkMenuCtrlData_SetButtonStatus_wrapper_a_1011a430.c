@@ -27,7 +27,7 @@ uint32_t eax;
 L_1011a43f: ;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (CTkMenuCtrlData_SetButtonStatus((unsigned char *)(uintptr_t)(uintptr_t)(self), 5u, esi, 0u, edx, esi, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    (CTkMenuCtrlData_SetButtonStatus((unsigned char *)(uintptr_t)(uintptr_t)(self), 5u, esi, 0u, edx, esi, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
     t1 = (*out_edx);
     if ((int32_t)(esi + 1u) <= (int16_t)xi_ld16(self + (88)))
     {

@@ -3,15 +3,15 @@
 #include "control_stick_vector_get_1025e090.h"
 #include "VCalibrate2_fn_10026eb0_10026eb0.h"
 
-void control_stick_vector_get(uint32_t param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void control_stick_vector_get(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
+*out_eax = param_1;
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
-    VCalibrate2_fn_10026eb0(XI_CAST(uint32_t *, 275227272u), in_eax, &pnx_callee_eax, &pnx_callee_edx);
+    VCalibrate2_fn_10026eb0(XI_CAST(uint32_t *, 275227272u), (*out_eax), out_eax, out_edx);
       return;
 /* COW_LIFTED END */
 }

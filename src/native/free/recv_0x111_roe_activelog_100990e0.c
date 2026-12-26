@@ -60,7 +60,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x0u;
-    t5 = (roe_get_timed_record_id(&pnx_callee_eax), 0u);
+    t5 = (roe_get_timed_record_id(&pnx_callee_eax), pnx_callee_eax);
     t6 = (*out_ecx);
     t7 = (*out_edx);
     if ((uint16_t)t5 == 0u)
@@ -75,7 +75,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         *out_ecx = ecx;
         *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t8 = (roe_get_timed_record_id(&pnx_callee_eax), 0u);
+        t8 = (roe_get_timed_record_id(&pnx_callee_eax), pnx_callee_eax);
         t9 = (*out_ecx);
         t10 = (*out_edx);
         if ((uint16_t)t8 == (XI_GLOBAL(uint16_t, 0x10487eecu)))
@@ -100,7 +100,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     }
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x0u;
-    t13 = (roe_get_timed_record_id(&pnx_callee_eax), 0u);
+    t13 = (roe_get_timed_record_id(&pnx_callee_eax), pnx_callee_eax);
     t14 = (*out_edx);
     XI_GLOBAL(uint16_t, 0x10487eecu) = (uint16_t)((uint16_t)t13);
 ;

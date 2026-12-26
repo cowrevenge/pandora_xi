@@ -5,12 +5,11 @@
 
 void CTkEquip_OnDrawPrimitive_inner_step(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t piVar1;
-    piVar1 = (uint32_t)(get_font_by_index(4u, &pnx_callee_eax), 0u);
+    piVar1 = (uint32_t)(get_font_by_index(4u, out_eax), (*out_eax));
       switch(param_1) {
       default:
         *out_eax = (uint32_t)(0); return;

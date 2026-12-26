@@ -139,7 +139,7 @@ E_102036f0:
     t1 = (XI_GLOBAL(uint32_t, 0x106643e0u));
     t2 = (XI_GLOBAL(uint32_t, 0x106643fcu));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t3 = (menu_raid2_fn_10202c20((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t3 = (menu_raid2_fn_10202c20((uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
     t4 = (*out_edx);
     if ((uint32_t)(int16_t)arg1 - 1u > 8u)
     {

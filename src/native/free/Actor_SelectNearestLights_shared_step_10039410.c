@@ -11,7 +11,7 @@ void Actor_SelectNearestLights_shared_step(unsigned char *self, uint32_t arg1, u
 uint32_t t1;
     uint32_t t2;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (config_get_value(0xc8u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = (config_get_value(0xc8u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
     if (t1 != 0u) goto L_10039432;
     xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(0u));
     return;

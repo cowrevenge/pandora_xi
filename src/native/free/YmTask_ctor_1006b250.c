@@ -13,7 +13,7 @@ uint32_t t1;
     uint32_t t2;
     xi_st32(self + (0), (uint32_t)(0x10329c70u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (YmTask_YmTask_ctor_step_release_owned_object(in_eax, in_edx, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = (YmTask_YmTask_ctor_step_release_owned_object(in_eax, in_edx, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
     t2 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0x4u;
     *out_edx = t2;

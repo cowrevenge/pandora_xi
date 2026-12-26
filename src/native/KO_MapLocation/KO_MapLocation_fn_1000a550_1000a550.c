@@ -22,6 +22,6 @@ void KO_MapLocation_fn_1000a550(struct KO_MapLocation *self, uint32_t arg1, uint
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0u));
     xi_st32(pnx_sp0 + (-4), (uint32_t)(0x3f800000u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x28u);
-    (KO_MapLocation_fn_1000a5a0(XI_PTRP(struct KO_MapLocation *, self), arg1, arg2, arg3, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), 0xffffffffu, 0u, (pnx_esp - 0x18u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    (KO_MapLocation_fn_1000a5a0(XI_PTRP(struct KO_MapLocation *, self), arg1, arg2, arg3, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), 0xffffffffu, 0u, (pnx_esp - 0x18u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_edx), pnx_callee_eax);
     return;
 }

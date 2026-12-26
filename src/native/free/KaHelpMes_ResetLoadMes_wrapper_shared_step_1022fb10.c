@@ -12,7 +12,6 @@ uint32_t KaHelpMes_ResetLoadMes_wrapper_shared_step(uint32_t *param_1, uint32_t 
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
@@ -20,15 +19,15 @@ uint32_t KaHelpMes_ResetLoadMes_wrapper_shared_step(uint32_t *param_1, uint32_t 
     int iVar1;
     iVar1 = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 104u)));
       if (iVar1 == 0) {
-        return (quest_window_set_page(XI_CAST(unsigned char *, (*out_ecx)), in_eax, in_ebx, in_edi, (*out_edx), in_esi, pnx_esp, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx), 0u);
+        return (quest_window_set_page(XI_CAST(unsigned char *, (*out_ecx)), in_eax, in_ebx, in_edi, (*out_edx), in_esi, pnx_esp, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx), pnx_callee_eax);
         return 1;
       }
       if (iVar1 == 1) {
-        return (quest_do_free_buffers(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), in_ebx, in_edi, (*out_edx), in_esi, in_edi, in_esi, pnx_esp, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+        return (quest_do_free_buffers(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), in_ebx, in_edi, (*out_edx), in_esi, in_edi, in_esi, pnx_esp, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
         return 1;
       }
       if (iVar1 == 2) {
-        return (quest_window_set_page2(XI_CAST(unsigned char *, (*out_ecx)), 0u, (*out_edx), 0u, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
+        return (quest_window_set_page2(XI_CAST(unsigned char *, (*out_ecx)), 0u, (*out_edx), 0u, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
         return 1;
       }
       return 0;

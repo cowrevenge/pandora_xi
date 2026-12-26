@@ -5,7 +5,6 @@
 
 uint32_t FDtSendReportX_step_gcZoneActIndex(uint32_t arg2, uint32_t in_df, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x28u;
 uint32_t eax;
@@ -29,7 +28,7 @@ uint32_t eax;
     xi_st8(pnx_sp0 + (-32), (uint8_t)((uint8_t)eax));
     *out_eax = eax;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x2cu);
-    t1 = (gcZoneActIndex(&pnx_callee_eax), 0u);
+    t1 = (gcZoneActIndex(out_eax), (*out_eax));
     if (xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + (uint16_t)t1 * 4u)) != 0u)
     {
         eax = xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + (uint16_t)t1 * 4u));

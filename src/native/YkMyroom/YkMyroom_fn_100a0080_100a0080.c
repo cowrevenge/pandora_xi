@@ -13,7 +13,7 @@ void YkMyroom_fn_100a0080(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
     short sVar1;
     uint32_t uVar2;
     int iVar3;
-    uVar2 = (YkMyroom_fn_100fc300(&pnx_callee_eax), 0u);
+    uVar2 = (YkMyroom_fn_100fc300(&pnx_callee_eax), pnx_callee_eax);
       if (((short)uVar2 != 0) && (sVar1 = Acter_IndexIfMatchesKinds(uVar2, in_eax), sVar1 != 0)) {
         return;
       }

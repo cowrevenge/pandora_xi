@@ -7,7 +7,6 @@
 
 uint32_t gcFriendServUpdatePolling(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -78,7 +77,7 @@ L_100e7ab8: ;
     t6 = (*out_ecx);
     t7 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0x10u;
-    t8 = (NetCellFont_InitEntry(t5, 0u, 0u, 0x100e7b00u, &pnx_callee_eax), 0u);
+    t8 = (NetCellFont_InitEntry(t5, 0u, 0u, 0x100e7b00u, out_eax), (*out_eax));
     if ((int32_t)t8 >= 0)
     {
         eax = t8;

@@ -9,21 +9,20 @@ void sqmdParseItemCount_in_file_sqmdModel_a(uint32_t *param_1, uint32_t param_2,
     uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     char cVar1;
     uint32_t uVar2;
-    cVar1 = sqmdModelPreallocate(XI_CAST(unsigned char *, (*out_ecx)), in_esi, in_edi, in_eax, (*out_edx), (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    cVar1 = sqmdModelPreallocate(XI_CAST(unsigned char *, (*out_ecx)), in_esi, in_edi, in_eax, (*out_edx), (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, out_edx);
       if (cVar1 != '\0') {
-        uVar2 = (SqMem_AllocZeroed(in_edi, 4u, 272316396u, 1267u, 0u, 0u, in_edi, in_esi, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        uVar2 = (SqMem_AllocZeroed(in_edi, 4u, 272316396u, 1267u, 0u, 0u, in_edi, in_esi, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
         *(uint32_t *)((char *)(param_1) + 112u) = (uint32_t)(uVar2);
 ;
-        uVar2 = (SqMem_AllocZeroed(in_edi, 4u, 272316396u, 1268u, 0u, 0u, in_edi, in_esi, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        uVar2 = (SqMem_AllocZeroed(in_edi, 4u, 272316396u, 1268u, 0u, 0u, in_edi, in_esi, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
         *(uint32_t *)((char *)(param_1) + 116u) = (uint32_t)(uVar2);
 ;
-        uVar2 = (SqMem_AllocZeroed(in_edi, 4u, 272316396u, 1269u, 0u, 0u, in_edi, in_esi, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        uVar2 = (SqMem_AllocZeroed(in_edi, 4u, 272316396u, 1269u, 0u, 0u, in_edi, in_esi, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
         *(uint32_t *)((char *)(param_1) + 120u) = (uint32_t)(uVar2);
 ;
         *(uint32_t *)((char *)(param_1) + 128u) = (uint32_t)(param_2);

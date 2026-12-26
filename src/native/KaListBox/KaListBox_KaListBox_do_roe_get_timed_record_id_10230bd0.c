@@ -10,7 +10,6 @@
 
 void KaListBox_KaListBox_do_roe_get_timed_record_id(struct KaListBox *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -76,7 +75,7 @@ L_10230c01: ;
                 *out_ecx = ecx;
                 *out_edx = edx;
                 pnx_esp = pnx_sp0_src - 0x4u;
-                t4 = (roe_get_timed_record_id(&pnx_callee_eax), 0u);
+                t4 = (roe_get_timed_record_id(out_eax), (*out_eax));
                 t5 = (*out_ecx);
                 t6 = (*out_edx);
                 if ((uint16_t)t4 == 0u)
@@ -95,7 +94,7 @@ L_10230c01: ;
                 *out_eax = eax;
                 *out_edx = edx;
                 pnx_esp = pnx_sp0_src - 0x8u;
-                t7 = (roe_touch_globals_indirect(&pnx_callee_eax), 0u);
+                t7 = (roe_touch_globals_indirect(out_eax), (*out_eax));
                 t8 = (*out_edx);
                 if ((uint16_t)t7 == 0u)
                 {
@@ -111,15 +110,15 @@ L_10230c01: ;
                 *out_eax = eax;
                 *out_edx = edx;
                 pnx_esp = pnx_sp0_src - 0x8u;
-                t9 = (KaMenuMagicSel_fn_10221900(0u, esi, 0u, 8u, ebx, 0u, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t9 = (KaMenuMagicSel_fn_10221900(0u, esi, 0u, 8u, ebx, 0u, esi, (pnx_esp - 0x14u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
                 t10 = (*out_edx);
                 *out_edx = t10;
-                t11 = (KaListBox_SetListCnt(XI_PTRP(unsigned char *, self), esi, 0u, 0u, edx, esi, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                t11 = (KaListBox_SetListCnt(XI_PTRP(unsigned char *, self), esi, 0u, 0u, edx, esi, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
                 t12 = (*out_ecx);
                 t13 = (*out_edx);
                 *out_ecx = t12;
                 *out_edx = t13;
-                t14 = (roe_get_timed_record_id(&pnx_callee_eax), 0u);
+                t14 = (roe_get_timed_record_id(out_eax), (*out_eax));
                 t15 = (*out_ecx);
                 t16 = (*out_edx);
                 if ((uint16_t)t14 == 0u)
@@ -152,7 +151,7 @@ L_10230c01: ;
                             *out_ecx = ecx;
                             *out_edx = edx;
                             pnx_esp = pnx_sp0_src - 0xcu;
-                            t17 = (roe_get_timed_record_id(&pnx_callee_eax), 0u);
+                            t17 = (roe_get_timed_record_id(out_eax), (*out_eax));
                             t18 = (*out_ecx);
                             t19 = (*out_edx);
                             t20 = (uint16_t)t17 + 0xe000u;
@@ -168,7 +167,7 @@ L_10230c01: ;
                 *out_ecx = ecx;
                 *out_edx = edx;
                 pnx_esp = pnx_sp0_src - 0xcu;
-                t21 = (roe_touch_globals_indirect(&pnx_callee_eax), 0u);
+                t21 = (roe_touch_globals_indirect(out_eax), (*out_eax));
                 t22 = (*out_ecx);
                 t23 = (*out_edx);
                 if ((uint16_t)t21 == 0u)
@@ -194,7 +193,7 @@ L_10230c01: ;
                                 ebx = esi * 8u + (self->field_0x20);
                                 *out_eax = eax;
                                 pnx_esp = pnx_sp0_src - 0xcu;
-                                t24 = (roe_touch_globals_indirect(&pnx_callee_eax), 0u);
+                                t24 = (roe_touch_globals_indirect(out_eax), (*out_eax));
                                 t25 = (uint16_t)t24 + 0xe000u;
                                 xi_st32(XI_PTR(unsigned char *, ebx) + (0), (uint32_t)(t25));
                                 eax = t25;
@@ -234,7 +233,7 @@ L_10230ca8: ;
                 self->field_0x8e = (uint8_t)(1u);
 ;
                 pnx_esp = pnx_sp0_src - 0xcu;
-                (KaListBox_SetCursor(XI_PTRP(unsigned char *, self), arg1, eax, edx, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                (KaListBox_SetCursor(XI_PTRP(unsigned char *, self), arg1, eax, edx, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
             }
         }
     }

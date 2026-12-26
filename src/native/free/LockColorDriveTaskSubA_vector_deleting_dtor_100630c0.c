@@ -31,7 +31,7 @@ adjusted_self = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t
             do
             {
                 esi_val -= 0x78u;
-                (LockColorDriveTaskSubA_vector_deleting_dtor_step_GetCaster(XI_CAST(unsigned char *, esi_val), 0, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_edx), 0u);
+                (LockColorDriveTaskSubA_vector_deleting_dtor_step_GetCaster(XI_CAST(unsigned char *, esi_val), 0, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_edx), pnx_callee_eax);
                 edi_val--;
             } while (edi_val != 0);
         }
@@ -46,7 +46,7 @@ adjusted_self = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t
     else
     {
         uint32_t esi_val = adjusted_self;
-        (LockColorDriveTaskSubA_vector_deleting_dtor_step_GetCaster(XI_CAST(unsigned char *, esi_val), 0, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_edx), 0u);
+        (LockColorDriveTaskSubA_vector_deleting_dtor_step_GetCaster(XI_CAST(unsigned char *, esi_val), 0, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_edx), pnx_callee_eax);
         
         if (flag & 1u)
         {

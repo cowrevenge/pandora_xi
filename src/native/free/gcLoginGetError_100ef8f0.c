@@ -35,7 +35,7 @@ E_100ef907:
         xi_st32(pnx_sp0 + (-8), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-4))));
         xi_st32(pnx_sp0 + (-12), (uint32_t)(ecx));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-        (ntTcpDLLGetError(ecx, XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-4))), &pnx_callee_eax), 0u);
+        (ntTcpDLLGetError(ecx, XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-4))), &pnx_callee_eax), pnx_callee_eax);
 E_100ef912:
         eax = xi_ld32(pnx_sp0 + (-4));
         loc_4 = xi_ld32(pnx_sp0 + (-4));

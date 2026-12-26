@@ -24,12 +24,10 @@
 
 uint32_t DeleteMenuProc(uint32_t pnx_entry, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t in_zf, uint32_t machine_ebp, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
@@ -256,7 +254,7 @@ E_1023b2b8:
 E_1023b2d0:
     xi_st32(pnx_sp0 + (-276), (uint32_t)(0x74u));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x110u);
-    *out_eax = (pnx_gcall(0x1023e4a0u, 0x0u, 0u, 0u, 0u, 1u, 0x74u), 0u);
+    *out_eax = (IwErrorConst(0x74u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
 L_1023b4ae: ;
 E_1023b4ae:
     xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10669080u))) + (28), (uint32_t)(0u));
@@ -330,7 +328,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x110u);
     xi_st32(pnx_sp0 + (-276), (uint32_t)(t74));
     *out_ecx = t75;
     *out_edx = t76;
-    t77 = (pnx_gcall(0x1023e4a0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t74)), 0u);
+    t77 = (IwErrorConst(t74, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t78 = (*out_ecx);
     t79 = (*out_edx);
     eax = t77;
@@ -402,7 +400,7 @@ E_1023b2fe:
     *out_ecx = ecx;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x110u);
-    t19 = (pnx_gcall(0x1023e420u, 0x0u, 0u, 0u, 0u, 0u), 0u);
+    t19 = (IwConfirmConst(0u, edi, esi, zf, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t20 = (*out_ecx);
     t21 = (*out_edx);
     if ((int32_t)t19 < 0)
@@ -472,7 +470,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x110u);
     t34 = (XI_GLOBAL(uint32_t, 0x1066908cu));
     t35 = (XI_GLOBAL(uint32_t, 0x10669080u));
     pnx_esp = pnx_sp0_src - 0x8u;
-    t36 = pnx_gcall(0x1023b550u, 0x4u, 0u, 0u, 2u, 4u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t33));
+    t36 = IwNetLoginPhase(0u, 0u, 1u, 0u, 2u, esi, zf, ebp, in_ebx, edi, esi, (pnx_esp - 0x130u), 0u, 0u, 2u, t33, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     t37 = (*out_ecx);
     t38 = (*out_edx);
     if ((int32_t)t36 >= 0) goto L_1023b3f9;

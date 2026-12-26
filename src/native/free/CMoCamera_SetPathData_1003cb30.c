@@ -5,9 +5,8 @@
 
 void CMoCamera_SetPathData(uint32_t *param_1, uint32_t param_2, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
 *out_edx = param_2;
 *out_eax = (*out_ecx);
@@ -48,7 +47,7 @@ void CMoCamera_SetPathData(uint32_t *param_1, uint32_t param_2, uint32_t *out_ea
         puVar2 = (uint32_t)((int)puVar2 + 1);
         puVar3 = (uint32_t)((int)puVar3 + 1);
       }
-      (YmAttachments_fn_1003b640(((*out_eax) + 48u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
+      (YmAttachments_fn_1003b640(((*out_eax) + 48u), out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
       return;
 /* COW_LIFTED END */
 }

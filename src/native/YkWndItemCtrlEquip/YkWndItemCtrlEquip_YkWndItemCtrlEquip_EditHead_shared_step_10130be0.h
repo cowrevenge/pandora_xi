@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void YkWndItemCtrlEquip_YkWndItemCtrlEquip_EditHead_shared_step(uint32_t *param_1);
+void YkWndItemCtrlEquip_YkWndItemCtrlEquip_EditHead_shared_step(uint32_t *param_1, uint32_t *out_ecx);

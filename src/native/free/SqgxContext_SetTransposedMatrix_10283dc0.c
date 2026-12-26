@@ -3,8 +3,11 @@
 #include "SqgxContext_SetTransposedMatrix_10283dc0.h"
 #include "M4fTranspose_1027f090.h"
 
-void SqgxContext_SetTransposedMatrix(uint32_t param_1, uint32_t *out_ecx, uint32_t *out_edx)
+void SqgxContext_SetTransposedMatrix(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+*out_eax = param_1;
+*out_eax = (XI_GLOBAL(uint32_t, 0x1099d200u));
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */

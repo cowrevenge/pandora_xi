@@ -35,7 +35,7 @@ uint32_t eax;
     eax = (XI_GLOBAL(uint32_t, 0x1057847cu));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (TargetMenu_IsEvent((pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = (TargetMenu_IsEvent((pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
     t2 = (*out_edx);
     if ((uint8_t)t1 != 0u)
     {
@@ -50,7 +50,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
 L_1013a099: ;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t3 = (TargetMenu_AdvanceHelpTimer_call_helper_helper(&pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t3 = (TargetMenu_AdvanceHelpTimer_call_helper_helper(&pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
     t4 = (*out_edx);
     if ((uint8_t)t3 == 0u)
     {
@@ -61,7 +61,7 @@ L_1013a099: ;
     edx = t4;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t5 = (TargetMenu_wraps_IsEmpty(&pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t5 = (TargetMenu_wraps_IsEmpty(&pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
     t6 = (*out_edx);
     if ((uint8_t)t5 == 0u)
     {

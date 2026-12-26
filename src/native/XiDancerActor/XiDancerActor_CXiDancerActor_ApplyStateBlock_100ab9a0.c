@@ -8,7 +8,6 @@
 
 void XiDancerActor_CXiDancerActor_ApplyStateBlock(struct XiDancerActor *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x10, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
     unsigned pnx_callee_top = 0u;
@@ -54,13 +53,13 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t4 = (CopyPair_CopyReturnZ(XI_CAST(uint32_t *, arg1 + 4u), XI_CAST(uint32_t *, arg2)), 0u);
     t5 = (*out_edx);
     *out_edx = t5;
-    t6 = (XiDancerActor_CXiDancerActor_SetPosition((uint32_t)(uintptr_t)(self), arg2, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t6 = (XiDancerActor_CXiDancerActor_SetPosition((uint32_t)(uintptr_t)(self), arg2, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t7 = (*out_edx);
     *out_edx = t7;
     t8 = (CopyPair_CopyReturnZ(XI_CAST(uint32_t *, arg1 + 0x14u), XI_CAST(uint32_t *, arg3)), 0u);
     t9 = (*out_edx);
     *out_edx = t9;
-    (XiDancerActor_CXiDancerActor_SetAnglesWrapped(XI_PTRP(struct XiDancerActor *, self), arg3, eax, 0u, (pnx_esp - 0x8u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (XiDancerActor_CXiDancerActor_SetAnglesWrapped(XI_PTRP(struct XiDancerActor *, self), arg3, eax, 0u, (pnx_esp - 0x8u), &pnx_callee_st, &pnx_callee_top, 0u, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t10 = (*out_edx);
     xi_st8(XI_PTR(unsigned char *, arg1) + (238), (uint8_t)(0u));
     t11 = xi_ld32(XI_PTR(unsigned char *, arg1) + (288));

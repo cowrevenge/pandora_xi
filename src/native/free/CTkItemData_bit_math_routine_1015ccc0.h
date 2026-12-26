@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void CTkItemData_bit_math_routine(uint32_t *param_1);
+void CTkItemData_bit_math_routine(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx);

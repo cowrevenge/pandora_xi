@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void ntTcpClient_shared_step_b(uint32_t *param_1, uint32_t *out_eax);
+void ntTcpClient_shared_step_b(uint32_t param_1, uint32_t *out_eax);

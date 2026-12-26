@@ -91,7 +91,7 @@ uint32_t flag;
     *out_edi = dst;
     *out_ebp = len_minus_one;
 
-    (FsTextInput_getCandidateList_step_convertPhrase_shared_step(XI_CAST(uint32_t *, this_arg), first_arg, second_arg, third_arg, &pnx_callee_eax), 0u);
+    (FsTextInput_getCandidateList_step_convertPhrase_shared_step(XI_CAST(uint32_t *, this_arg), first_arg, second_arg, third_arg, &pnx_callee_eax), pnx_callee_eax);
 
     *out_ebx = saved_ebx;
     *out_esi = saved_esi;

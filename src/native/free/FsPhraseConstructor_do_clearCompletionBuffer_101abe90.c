@@ -3,9 +3,12 @@
 #include "FsPhraseConstructor_do_clearCompletionBuffer_101abe90.h"
 #include "FsPhraseConstructor_clearCompletionBuffer_101acf90.h"
 
-void FsPhraseConstructor_do_clearCompletionBuffer(uint32_t *param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void FsPhraseConstructor_do_clearCompletionBuffer(uint32_t *param_1, uint32_t in_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
+*out_esi = (*out_ecx);
+*out_ebx = 0u;
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
@@ -32,7 +35,7 @@ void FsPhraseConstructor_do_clearCompletionBuffer(uint32_t *param_1, uint32_t in
         *(uint32_t *)((char *)(param_1) + 164u) = (uint32_t)(iVar1 + -1);
 ;
       }
-      (FsPhraseConstructor_clearCompletionBuffer(XI_CAST(uint32_t *, (*out_ecx)), &pnx_callee_eax), 0u);
+      (FsPhraseConstructor_clearCompletionBuffer(XI_CAST(uint32_t *, (*out_ecx)), &pnx_callee_eax), pnx_callee_eax);
       *(uint8_t *)((char *)(param_1) + 0u) = (uint8_t)(0);
 ;
       *(uint8_t *)((char *)(param_1) + 1u) = (uint8_t)(0);

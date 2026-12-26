@@ -26,7 +26,7 @@ uint32_t cf;
     edi = 0u;
 L_10068076: ;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (uint32_t)(uintptr_t)((gcPMsgDbg_ScanMessageCB_read_members_helper((uint32_t)(uintptr_t)(self), edi, &pnx_callee_eax), 0u));
+    t1 = (uint32_t)(uintptr_t)((gcPMsgDbg_ScanMessageCB_read_members_helper((uint32_t)(uintptr_t)(self), edi, &pnx_callee_eax), pnx_callee_eax));
     t2 = (*out_ecx);
     eax = t1;
     ecx = t2;

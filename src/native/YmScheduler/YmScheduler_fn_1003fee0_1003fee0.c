@@ -224,7 +224,7 @@ L_1003ff5c: ;
 E_1003ff5c:
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x3cu);
 
-            t5 = (YmScheduler_fn_1003fd70((uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t5 = (YmScheduler_fn_1003fd70((uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
             eax = t5;
 E_1003ff63:
             esi = eax + ebp;
@@ -486,7 +486,7 @@ E_1004006f:
 E_1004007c:
         pnx_esp = pnx_sp0_src - 0x3cu;
 
-        t42 = (YmScheduler_fn_1003fd70((uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t42 = (YmScheduler_fn_1003fd70((uint32_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
         t43 = (*out_ecx);
         t44 = (*out_edx);
         eax = t42;

@@ -14,7 +14,7 @@ uint32_t esi = (uint32_t)(uintptr_t)(self);
     uint32_t eax;
     uint32_t ecx;
     const unsigned char *local = pnx_sp0 - (4);
-    eax = (Menu_GetFocusedItem(XI_CAST(uint32_t *, 0x10621838u), &pnx_callee_eax), 0u);
+    eax = (Menu_GetFocusedItem(XI_CAST(uint32_t *, 0x10621838u), &pnx_callee_eax), pnx_callee_eax);
 
     if (eax != esi)
     {
@@ -27,7 +27,7 @@ uint32_t esi = (uint32_t)(uintptr_t)(self);
 
     esi = (uint32_t)(esi + 0x14u);
 
-    eax = (CTkObList_GetHeadPosition(XI_CAST(uint32_t *, esi), &pnx_callee_eax), 0u);
+    eax = (CTkObList_GetHeadPosition(XI_CAST(uint32_t *, esi), &pnx_callee_eax), pnx_callee_eax);
     xi_st32(pnx_sp0 + (-4), (uint32_t)(eax));
 
     for (;;)

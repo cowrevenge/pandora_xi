@@ -153,7 +153,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     xi_st32(pnx_sp0 + (-12), (uint32_t)(0x1067a2a8u));
     *out_ecx = t6;
     pnx_esp = pnx_sp0_src - 0x0u;
-    t8 = (ntTcp_init_socket_state(0x1067a2a8u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t8 = (ntTcp_init_socket_state(0x1067a2a8u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t9 = (*out_ecx);
     t10 = (*out_edx);
     if (t8 != 0u)

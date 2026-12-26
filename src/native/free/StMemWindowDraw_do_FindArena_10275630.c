@@ -41,7 +41,7 @@ L_10275660: ;
     *out_ecx = ecx;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t3 = (SqMem_ClassifyBlock(XI_CAST(uint32_t *, arg1), &pnx_callee_eax), 0u);
+    t3 = (SqMem_ClassifyBlock(arg1, &pnx_callee_eax), pnx_callee_eax);
     t4 = (*out_ecx);
     t5 = (*out_edx);
     if (t3 != 3u)
@@ -54,7 +54,7 @@ L_10275660: ;
 L_10275672: ;
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t6 = (SqMem_GetPayloadEnd(arg1 - 0x10u, &pnx_callee_eax), 0u);
+    t6 = (SqMem_GetPayloadEnd(arg1 - 0x10u, &pnx_callee_eax), pnx_callee_eax);
     t7 = (*out_edx);
     if (t6 < xi_ld32(XI_PTR(unsigned char *, t7) + (88)))
     {

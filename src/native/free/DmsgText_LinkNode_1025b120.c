@@ -81,7 +81,7 @@ L_1025b138: ;
     }
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x4u;
-    (DmsgText_HasNoHead(XI_CAST(uint32_t *, ecx), &pnx_callee_eax), 0u);
+    (DmsgText_HasNoHead(XI_CAST(uint32_t *, ecx), &pnx_callee_eax), pnx_callee_eax);
     t4 = (*out_edx);
     *out_edx = t4;
     return;

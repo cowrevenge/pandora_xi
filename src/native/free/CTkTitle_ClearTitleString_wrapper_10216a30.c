@@ -16,6 +16,6 @@ xi_st16(self + (48), (uint16_t)(0xFFFFu));
 
     if (ecx != 0u)
     {
-        (CTkTitle_ClearTitleString(2u, 2u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        (CTkTitle_ClearTitleString(2u, 2u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
     }
 }

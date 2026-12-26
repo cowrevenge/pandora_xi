@@ -35,7 +35,7 @@ L_101cbad8: ;
     else
     {
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (uint32_t)(uintptr_t)((CTkChat_OnDrawPrimitive_shared_step_c((uint32_t)(uintptr_t)(self), 0u, esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u));
+    t1 = (uint32_t)(uintptr_t)((CTkChat_OnDrawPrimitive_shared_step_c((uint32_t)(uintptr_t)(self), 0u, esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax));
         esi = t1;
         edi = arg2;
         ecx = 5u;

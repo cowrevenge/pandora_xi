@@ -66,7 +66,7 @@ uint32_t eax;
     ecx = (XI_GLOBAL(uint32_t, 0x10662d40u));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (FsTextInput_isInputOn(XI_CAST(uint32_t *, ecx), &pnx_callee_eax), 0u);
+    t1 = (FsTextInput_isInputOn(XI_CAST(uint32_t *, ecx), &pnx_callee_eax), pnx_callee_eax);
     t2 = (*out_edx);
     if ((uint8_t)t1 != 0u) goto L_1012395c;
     edx = t2;
@@ -97,22 +97,22 @@ L_10123759: ;
     t9 = (*out_edx);
     *out_ecx = t8;
     *out_edx = t9;
-    t10 = (Cell_TestAny1DOr9D(&pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t10 = (Cell_TestAny1DOr9D(&pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
     t11 = (*out_ecx);
     t12 = (*out_edx);
     *out_ecx = t11;
     *out_edx = t12;
     t13 = xi_ld32(pnx_sp0 + (-12));
-    t14 = (Cell_TestAny38Or0B8(&pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t14 = (Cell_TestAny38Or0B8(&pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
     t15 = (*out_ecx);
     t16 = (*out_edx);
     *out_ecx = t15;
     *out_edx = t16;
-    t17 = (Cell_TestAny2AOr36(&pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t17 = (Cell_TestAny2AOr36(&pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
     t18 = (*out_ecx);
     t19 = (*out_edx);
     *out_edx = t19;
-    t20 = (FsTextInput_setSetting(&pnx_callee_eax), 0u);
+    t20 = (FsTextInput_setSetting(&pnx_callee_eax), pnx_callee_eax);
     t21 = (*out_edx);
     if (((XI_GLOBAL(uint32_t, 0x1036e0f8u)) | (XI_GLOBAL(uint32_t, 0x1036e0fcu))) == 0u)
     {
@@ -201,7 +201,7 @@ L_1012383e: ;
                     t24 = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, esi) + (-1));
                     *out_edx = edx;
                     pnx_esp = pnx_sp0_src - 0x18u;
-                    t25 = (FsKeyboard_isCtrlDown(0x104e1c40u, t24, &pnx_callee_eax), 0u);
+                    t25 = (FsKeyboard_isCtrlDown(0x104e1c40u, t24, &pnx_callee_eax), pnx_callee_eax);
                     t26 = (*out_edx);
                     if ((uint8_t)t25 == 0u)
                     {

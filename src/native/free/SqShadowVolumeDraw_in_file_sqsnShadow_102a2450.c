@@ -97,7 +97,7 @@ E_102a2450:
     t3 = arg_0x8;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
 
-    t4 = (SqShadowVolumeDraw_in_file_sqsnShadow_step_sqgxTextureStencilClear(t1, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t4 = (SqShadowVolumeDraw_in_file_sqsnShadow_step_sqgxTextureStencilClear(t1, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t5 = (*out_edx);
     eax = t4;
     edx = t5;

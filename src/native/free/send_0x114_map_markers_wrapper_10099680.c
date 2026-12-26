@@ -12,7 +12,7 @@ uint32_t eax;
     uint32_t t1;
     uint32_t t2;
 
-    t1 = (send_0x114_map_markers(&pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t1 = (send_0x114_map_markers(&pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
     if ((uint8_t)t1 == 0u)
     {
         eax = t1;

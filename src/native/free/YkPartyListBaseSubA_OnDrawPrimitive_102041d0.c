@@ -204,7 +204,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
     xi_st32(pnx_sp0 + (-56), (uint32_t)(t5));
     *out_ecx = (uint32_t)(uintptr_t)(self);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
-    (YkPartyListBaseSubA_wraps_DrawTruncated(t5, t4, t8, 0x80808080u, 0u, 0u, ebp, ebx, edi, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (YkPartyListBaseSubA_wraps_DrawTruncated(t5, t4, t8, 0x80808080u, 0u, 0u, ebp, ebx, edi, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t9 = (*out_ecx);
     t10 = (uint32_t)(int16_t)xi_ld16(self + (70));
     xi_st32(pnx_sp0 + (-44), (uint32_t)(t10));

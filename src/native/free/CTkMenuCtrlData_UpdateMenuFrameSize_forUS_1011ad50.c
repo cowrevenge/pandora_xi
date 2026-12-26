@@ -3,13 +3,15 @@
 #include "CTkMenuCtrlData_UpdateMenuFrameSize_forUS_1011ad50.h"
 #include "CTkMenuCtrlData_GetDrawCtrlFrame_10118220.h"
 
-void CTkMenuCtrlData_UpdateMenuFrameSize_forUS(uint32_t param_1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_edx)
+void CTkMenuCtrlData_UpdateMenuFrameSize_forUS(uint32_t param_1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
+*out_edi = (*out_ecx);
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
@@ -17,7 +19,7 @@ void CTkMenuCtrlData_UpdateMenuFrameSize_forUS(uint32_t param_1, uint32_t in_eax
     int iVar2;
     short sVar3;
     short sVar4;
-    iVar2 = CTkMenuCtrlData_GetDrawCtrlFrame(XI_CAST(unsigned char *, param_1), in_eax, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x4u), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
+    iVar2 = CTkMenuCtrlData_GetDrawCtrlFrame(XI_CAST(unsigned char *, param_1), in_eax, (*out_ecx), 0u, 0u, 0u, 0u, (pnx_esp - 0x4u), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
       if (iVar2 != 0) {
         iVar1 = (int32_t)xi_ld32(XI_PTR(unsigned char *, iVar2) + (8));
         sVar3 = (int16_t)xi_ld16(XI_PTR(unsigned char *, iVar1) + (38)) - (int16_t)xi_ld16(XI_PTR(unsigned char *, iVar1) + (36));

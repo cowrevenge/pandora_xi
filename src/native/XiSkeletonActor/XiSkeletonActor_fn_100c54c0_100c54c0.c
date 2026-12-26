@@ -8,7 +8,6 @@
 
 void XiSkeletonActor_fn_100c54c0(uint32_t in_edi, uint32_t in_edx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -34,7 +33,7 @@ double d16;
     uint32_t t9;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = XiActorHandle_GetActor(XI_CAST(unsigned char *, 0x1047d600u), edx, esi, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t1 = XiActorHandle_GetActor(XI_CAST(unsigned char *, 0x1047d600u), edx, esi, (pnx_esp - 0x4u), out_eax, (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_edx);
     if (t1 == 0u)
     {
@@ -62,7 +61,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         edx = t7;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x4u;
-        t8 = ActorHandle_ResolveObject(XI_CAST(unsigned char *, 0x10487f58u), esi, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+        t8 = ActorHandle_ResolveObject(XI_CAST(unsigned char *, 0x10487f58u), esi, (pnx_esp - 0x4u), out_eax, (uint32_t *)(uintptr_t)(out_edx));
         t9 = (*out_edx);
         if (t8 == 0u)
         {
@@ -77,7 +76,7 @@ L_100c54fa: ;
         pnx_esp = pnx_sp0_src - 0x4u;
         pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t10) + (1016))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(eax));
         t11 = (*out_edx);
-        t12 = XiActor_GetRace(0u, XI_CAST(unsigned char *, esi), in_edi, t11, esi, in_edi, esi, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t12 = XiActor_GetRace(0u, XI_CAST(unsigned char *, esi), in_edi, t11, esi, in_edi, esi, (pnx_esp - 0x4u), out_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t13 = (*out_edx);
         if (t12 == 5u)
         {
@@ -87,7 +86,7 @@ L_100c54fa: ;
         }
         edx = t13;
         pnx_esp = pnx_sp0_src - 0x4u;
-        t14 = XiActor_GetRace(0u, XI_CAST(unsigned char *, esi), in_edi, edx, esi, in_edi, esi, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t14 = XiActor_GetRace(0u, XI_CAST(unsigned char *, esi), in_edi, edx, esi, in_edi, esi, (pnx_esp - 0x4u), out_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
         t15 = (*out_edx);
         if (t14 != 6u)
         {

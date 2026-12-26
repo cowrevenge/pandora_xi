@@ -22,7 +22,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x18u);
     xi_st32(pnx_sp0 + (-16), (uint32_t)(arg2));
     xi_st32(pnx_sp0 + (-20), (uint32_t)(arg1));
     *out_edx = arg2;
-    (YmResourceFile_FindResourceUnder(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t2) + (0))) + (0)), XI_CAST(uint32_t *, arg1), arg2, arg3), 0u);
+    (YmResourceFile_FindResourceUnder(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t2) + (0))) + (0)), arg1, arg2, arg3, out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t3 = (*out_edx);
     *out_edx = t3;
     return arg1;

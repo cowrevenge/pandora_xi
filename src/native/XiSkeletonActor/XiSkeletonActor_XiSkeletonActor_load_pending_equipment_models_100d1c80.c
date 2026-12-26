@@ -14,7 +14,6 @@
 
 void XiSkeletonActor_XiSkeletonActor_load_pending_equipment_models(struct XiSkeletonActor *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
@@ -118,7 +117,7 @@ L_100d1ca6: ;
     }
     edx = xi_ld32(XI_PTR(unsigned char *, eax) + (300)) >> 0x16u;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t4 = XiActor_GetRace(0u, XI_PTRP(unsigned char *, self), edi, edx, in_esi, edi, in_esi, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t4 = XiActor_GetRace(0u, XI_PTRP(unsigned char *, self), edi, edx, in_esi, edi, in_esi, (pnx_esp - 0x4u), out_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t5 = (*out_edx);
     if (t4 == 0u)
     {
@@ -130,7 +129,7 @@ L_100d1ca6: ;
     if ((int32_t)eax >= 9) goto L_100d1e44;
 L_100d1cdb: ;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t6 = XiActor_GetRace(0u, XI_PTRP(unsigned char *, self), edi, edx, in_esi, edi, in_esi, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t6 = XiActor_GetRace(0u, XI_PTRP(unsigned char *, self), edi, edx, in_esi, edi, in_esi, (pnx_esp - 0x4u), out_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t7 = (*out_edx);
     if ((int32_t)t6 < 9)
     {
@@ -147,7 +146,7 @@ L_100d1cdb: ;
     xi_st32(pnx_sp0 + (-32), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-4))));
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t9 = CMoResource_FindOrCreateTask(0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), t8, edi, in_esi, edi, in_esi, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t9 = CMoResource_FindOrCreateTask(0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), t8, edi, in_esi, edi, in_esi, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t10 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-8), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, t9) + (0))));
     if (xi_ld32(XI_PTR(unsigned char *, t9) + (0)) == 0u)
@@ -168,7 +167,7 @@ L_100d1cdb: ;
         xi_st32(pnx_sp0 + (-40), (uint32_t)(eax));
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x18u;
-        (CXiSkeletonActor_AddListEntry((uint32_t)(uintptr_t)(self), eax, 1u, edi, 3u, (pnx_esp - 0x14u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (CXiSkeletonActor_AddListEntry((uint32_t)(uintptr_t)(self), eax, 1u, edi, 3u, (pnx_esp - 0x14u), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t11 = (*out_edx);
         *out_edx = t11;
         t12 = YmResource_fn_10071060(XI_CAST(struct YmResource *, (uint32_t)(pnx_sp0_src + (uint32_t)(-8))), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx));
@@ -215,7 +214,7 @@ L_100d1cdb: ;
             xi_st32(pnx_sp0 + (-40), (uint32_t)(0x100d1400u));
             *out_eax = eax;
             pnx_esp = pnx_sp0_src - 0x18u;
-            t24 = (YmResource_fn_100710f0(0u, XI_CAST(struct YmResource *, (uint32_t)(pnx_sp0_src + (uint32_t)(-8))), 0x100d1400u, edi, (uint32_t)(uintptr_t)(self), 0u, in_ebx, edi, edx, in_esi, in_ebx, edi, in_esi, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+            t24 = (YmResource_fn_100710f0(0u, XI_CAST(struct YmResource *, (uint32_t)(pnx_sp0_src + (uint32_t)(-8))), 0x100d1400u, edi, (uint32_t)(uintptr_t)(self), 0u, in_ebx, edi, edx, in_esi, in_ebx, edi, in_esi, (pnx_esp - 0x14u), out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
             eax = t24;
         }
         else
@@ -227,7 +226,7 @@ L_100d1cdb: ;
             xi_st32(pnx_sp0 + (-32), (uint32_t)(t16));
             *out_eax = eax;
             pnx_esp = pnx_sp0_src - 0x18u;
-            t17 = (ActorModelParts_ProcessResidentListEntries(XI_PTRP(unsigned char *, self), t16, t15, 0u, edi, edx, 0u, 0u, (pnx_esp - 0xcu), t15, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+            t17 = (ActorModelParts_ProcessResidentListEntries(XI_PTRP(unsigned char *, self), t16, t15, 0u, edi, edx, 0u, 0u, (pnx_esp - 0xcu), t15, out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
             eax = t17;
         }
     }
@@ -239,7 +238,7 @@ L_100d1cdb: ;
     *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-4));
     t26 = (self->field_0x8a0);
     pnx_esp = pnx_sp0_src - 0x18u;
-    t27 = CMoResource_FindOrCreateTask(0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), t25, edi, in_esi, edi, in_esi, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t27 = CMoResource_FindOrCreateTask(0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), t25, edi, in_esi, edi, in_esi, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t28 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-8), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, t27) + (0))));
     if (xi_ld32(XI_PTR(unsigned char *, t27) + (0)) == 0u) goto L_100d1f05;
@@ -253,7 +252,7 @@ L_100d1cdb: ;
     xi_st32(pnx_sp0 + (-40), (uint32_t)(eax));
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x18u;
-    (CXiSkeletonActor_AddListEntry((uint32_t)(uintptr_t)(self), eax, 2u, edi, 3u, (pnx_esp - 0x14u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (CXiSkeletonActor_AddListEntry((uint32_t)(uintptr_t)(self), eax, 2u, edi, 3u, (pnx_esp - 0x14u), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t29 = (*out_edx);
     *out_edx = t29;
     t30 = YmResource_fn_10071060(XI_CAST(struct YmResource *, (uint32_t)(pnx_sp0_src + (uint32_t)(-8))), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx));
@@ -271,7 +270,7 @@ L_100d1cdb: ;
     t34 = xi_ld32(pnx_sp0 + (-8));
     xi_st32(pnx_sp0 + (-32), (uint32_t)(t34));
     pnx_esp = pnx_sp0_src - 0x18u;
-    (ActorModelParts_ProcessResidentListEntries(XI_PTRP(unsigned char *, self), t34, t33, 0u, edi, edx, 0u, 0u, (pnx_esp - 0xcu), t33, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (ActorModelParts_ProcessResidentListEntries(XI_PTRP(unsigned char *, self), t34, t33, 0u, edi, edx, 0u, 0u, (pnx_esp - 0xcu), t33, out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     *out_ebx = xi_ld32(pnx_sp0 + (-12));
     *out_esi = xi_ld32(pnx_sp0 + (-20));
     *out_edi = xi_ld32(pnx_sp0 + (-24));
@@ -310,7 +309,7 @@ L_100d1ef3: ;
     xi_st32(pnx_sp0 + (-36), (uint32_t)(edi));
     xi_st32(pnx_sp0 + (-40), (uint32_t)(0x100d1400u));
     pnx_esp = pnx_sp0_src - 0x18u;
-    (YmResource_fn_100710f0(0u, XI_CAST(struct YmResource *, (uint32_t)(pnx_sp0_src + (uint32_t)(-8))), 0x100d1400u, edi, (uint32_t)(uintptr_t)(self), 0u, in_ebx, edi, edx, in_esi, in_ebx, edi, in_esi, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    (YmResource_fn_100710f0(0u, XI_CAST(struct YmResource *, (uint32_t)(pnx_sp0_src + (uint32_t)(-8))), 0x100d1400u, edi, (uint32_t)(uintptr_t)(self), 0u, in_ebx, edi, edx, in_esi, in_ebx, edi, in_esi, (pnx_esp - 0x14u), out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
 L_100d1f05: ;
     *out_ebx = xi_ld32(pnx_sp0 + (-12));
     *out_esi = xi_ld32(pnx_sp0 + (-20));
@@ -331,7 +330,7 @@ L_100d1e44: ;
     xi_st32(pnx_sp0 + (-32), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-4))));
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t44 = CMoResource_FindOrCreateTask(0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), t43, edi, in_esi, edi, in_esi, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t44 = CMoResource_FindOrCreateTask(0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), t43, edi, in_esi, edi, in_esi, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t45 = (*out_edx);
     xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-8), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, t44) + (0))));
     if (xi_ld32(XI_PTR(unsigned char *, t44) + (0)) == 0u) goto L_100d1f05;
@@ -345,7 +344,7 @@ L_100d1e44: ;
     xi_st32(pnx_sp0 + (-40), (uint32_t)(eax));
     *out_edx = edx;
     pnx_esp = pnx_sp0_src - 0x18u;
-    (CXiSkeletonActor_AddListEntry((uint32_t)(uintptr_t)(self), eax, 1u, edi, 3u, (pnx_esp - 0x14u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (CXiSkeletonActor_AddListEntry((uint32_t)(uintptr_t)(self), eax, 1u, edi, 3u, (pnx_esp - 0x14u), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t46 = (*out_edx);
     *out_edx = t46;
     t47 = YmResource_fn_10071060(XI_CAST(struct YmResource *, (uint32_t)(pnx_sp0_src + (uint32_t)(-8))), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx));
@@ -363,7 +362,7 @@ L_100d1e44: ;
     t51 = xi_ld32(pnx_sp0 + (-8));
     xi_st32(pnx_sp0 + (-32), (uint32_t)(t51));
     pnx_esp = pnx_sp0_src - 0x18u;
-    (ActorModelParts_ProcessResidentListEntries(XI_PTRP(unsigned char *, self), t51, t50, 0u, edi, edx, 0u, 0u, (pnx_esp - 0xcu), t50, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (ActorModelParts_ProcessResidentListEntries(XI_PTRP(unsigned char *, self), t51, t50, 0u, edi, edx, 0u, 0u, (pnx_esp - 0xcu), t50, out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     *out_ebx = xi_ld32(pnx_sp0 + (-12));
     *out_esi = xi_ld32(pnx_sp0 + (-20));
     *out_edi = xi_ld32(pnx_sp0 + (-24));

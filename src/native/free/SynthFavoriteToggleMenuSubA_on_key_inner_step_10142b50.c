@@ -13,7 +13,7 @@ uint32_t eax;
     uint32_t ecx;
     uint32_t t1;
 
-    t1 = (SynthFavoriteToggleMenuSubA_wraps_GetItemDataMenber(arg1, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t1 = (SynthFavoriteToggleMenuSubA_wraps_GetItemDataMenber(arg1, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
     if ((int32_t)(XI_GLOBAL(uint32_t, 0x10371480u)) < 0)
     {
         eax = t1;

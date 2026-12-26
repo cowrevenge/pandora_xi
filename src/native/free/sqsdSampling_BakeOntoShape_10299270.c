@@ -143,7 +143,7 @@ E_102992b0:
     *out_edx = t15;
     pnx_esp = pnx_sp0_src - 0x10u;
 
-    t16 = (SqBounds_Copy(XI_CAST(uint32_t *, eax + 0x14u), XI_CAST(uint32_t *, t15)), 0u);
+    t16 = (SqBounds_Copy(eax + 0x14u, t15, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
     t17 = (*out_edx);
     edx = t17;
     esi = eax;

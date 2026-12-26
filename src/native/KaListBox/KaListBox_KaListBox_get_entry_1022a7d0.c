@@ -38,7 +38,7 @@ L_1022a7ed: ;
     return 0xffffffffu;
 L_1022a7f9: ;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (KaListBox_get_entry_get_member_helper(XI_CAST(uint32_t *, eax), &pnx_callee_eax), 0u);
+    t1 = (KaListBox_get_entry_get_member_helper(XI_CAST(uint32_t *, eax), &pnx_callee_eax), pnx_callee_eax);
     return (uint32_t)(int16_t)t1;
     return eax;
 }

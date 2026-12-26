@@ -38,7 +38,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     return eax & 0xffffff00u;
 L_101cc410: ;
     pnx_esp = pnx_sp0_src - 0x4u;
-    t4 = (gcZoneDebugErrPrintFlgGet(&pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t4 = (gcZoneDebugErrPrintFlgGet(&pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
     t5 = (*out_ecx);
     t6 = (*out_edx);
     if (t4 != 0u)

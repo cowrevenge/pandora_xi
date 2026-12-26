@@ -7,7 +7,6 @@
 
 void FsKeyboardConfigMenu_do_set_master_volume_and_reset(unsigned char *self, uint32_t arg1, uint32_t pnx_sp0_src, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 double d8;
@@ -51,7 +50,7 @@ L_1019de69: ;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = ((int32_t)t7 <= 0) - 1u;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t9 = (YmSoundElem_set_master_volume_and_reset(XI_CAST(unsigned char *, (*out_ecx)), 0x3f800000u, (pnx_esp - 0x8u), 0x3f800000u, pnx_st, pnx_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t9 = (YmSoundElem_set_master_volume_and_reset(XI_CAST(unsigned char *, (*out_ecx)), 0x3f800000u, (pnx_esp - 0x8u), 0x3f800000u, pnx_st, pnx_top, 0u, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t10 = (*out_ecx);
     t11 = (*out_edx);
     *out_ecx = t10;
@@ -64,7 +63,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_ecx = t13;
     *out_edx = t14;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t16 = (YmSoundElem_SetBaseVolume(XI_CAST(unsigned char *, (*out_ecx)), t15, (pnx_esp - 0x8u), t15, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t16 = (YmSoundElem_SetBaseVolume(XI_CAST(unsigned char *, (*out_ecx)), t15, (pnx_esp - 0x8u), t15, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t17 = (*out_ecx);
     t18 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0xcu;

@@ -5,7 +5,6 @@
 
 void TexMgr_FindByName(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
@@ -13,7 +12,7 @@ void TexMgr_FindByName(uint32_t param_1, uint32_t param_2, uint32_t param_3, uin
     uint32_t piVar2;
     uint32_t uVar3;
     int iVar4;
-    piVar2 = (uint32_t)(TexMgr_GetField8((*out_ecx), &pnx_callee_eax), 0u);
+    piVar2 = (uint32_t)(TexMgr_GetField8((*out_ecx), out_eax), (*out_eax));
       iVar1 = xi_ld32(XI_PTR(unsigned char *, piVar2) + (0));
       do {
         if (iVar1 == 0) {

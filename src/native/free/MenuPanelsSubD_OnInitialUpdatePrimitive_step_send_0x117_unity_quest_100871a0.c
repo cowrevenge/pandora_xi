@@ -25,7 +25,7 @@ uint32_t eax;
     return in_eax & 0xffffff00u;
 L_100871bd: ;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (send_0x117_unity_quest(2u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t1 = (send_0x117_unity_quest(2u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
     if ((uint8_t)t1 == 0u)
     {
         eax = t1;
@@ -40,7 +40,7 @@ L_100871d3: ;
     return in_eax & 0xffffff00u;
 L_100871df: ;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (send_0x117_unity_quest(1u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t2 = (send_0x117_unity_quest(1u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
     if ((uint8_t)t2 == 0u)
     {
         eax = t2;
@@ -55,7 +55,7 @@ L_100871f5: ;
     return in_eax & 0xffffff00u;
 L_10087201: ;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t3 = (send_0x117_unity_quest(0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t3 = (send_0x117_unity_quest(0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
     if ((uint8_t)t3 == 0u)
     {
         eax = t3;

@@ -3,9 +3,10 @@
 #include "YmAttachments_fn_1003b640_1003b640.h"
 #include "ActorHandle_SetFields_10081530.h"
 
-void YmAttachments_fn_1003b640(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void YmAttachments_fn_1003b640(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
 *out_esi = (*out_ecx);
+*out_edi = 0u;
 
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a

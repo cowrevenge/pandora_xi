@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void XiActor_fn_100828f0(uint32_t *param_1, uint32_t param_2);
+void XiActor_fn_100828f0(uint32_t *param_1, uint32_t param_2, uint32_t *out_eax);

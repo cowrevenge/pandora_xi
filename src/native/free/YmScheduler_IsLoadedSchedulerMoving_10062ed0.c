@@ -8,7 +8,6 @@
 
 uint32_t YmScheduler_IsLoadedSchedulerMoving(unsigned char *self, uint32_t arg4, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
@@ -36,7 +35,7 @@ uint32_t eax;
     *out_eax = t1;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x14u);
-    t2 = (ResourceIter_FindOrStartTask((uint32_t)(pnx_sp0_src + (uint32_t)(-4)), t1, 1u, 0u, edx, 0u, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t2 = (ResourceIter_FindOrStartTask((uint32_t)(pnx_sp0_src + (uint32_t)(-4)), t1, 1u, 0u, edx, 0u, (pnx_esp - 0x10u), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
     t3 = (*out_edx);
     t4 = xi_ld32(XI_PTR(unsigned char *, t2) + (0));
     arg_0x4 = (uint32_t)(t4);
@@ -73,7 +72,7 @@ L_10062f03: ;
     *out_eax = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
     t8 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
     pnx_esp = pnx_sp0_src - 0x4u;
-    t9 = Scheduler_IsMoving(0u, XI_CAST(unsigned char *, t8), arg3, arg4, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t9 = Scheduler_IsMoving(0u, XI_CAST(unsigned char *, t8), arg3, arg4, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, (pnx_esp - 0xcu), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     return t9;
 L_10062f39: ;
     return eax & 0xffffff00u;

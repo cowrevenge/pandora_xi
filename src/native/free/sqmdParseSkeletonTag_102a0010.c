@@ -657,7 +657,7 @@ E_102a026c:
         *out_ecx = ecx;
         *out_edx = edx;
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x21cu);
-        (sqmdDMBBuildUpdaters_shared_step(ebp, ebx), 0u);
+        (sqmdDMBBuildUpdaters_shared_step(ebp, ebx, (uint32_t *)(uintptr_t)(out_eax)), 0u);
         t94 = (*out_ecx);
         t95 = (*out_edx);
         t96 = xi_ld32(XI_PTR(unsigned char *, esi) + (28));

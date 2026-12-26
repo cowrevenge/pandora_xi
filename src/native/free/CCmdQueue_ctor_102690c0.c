@@ -6,7 +6,6 @@
 
 uint32_t CCmdQueue_ctor(unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x1cu;
@@ -49,7 +48,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x20u);
     t7 = (*out_edx);
     xi_st32(pnx_sp0 + (-28), (uint32_t)(1u));
     xi_st8(pnx_sp0 + (-4), (uint8_t)(2u));
-    FitFont_CreateEvent((unsigned char *)(uintptr_t)(uintptr_t)(self + 0x50u), 1u, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_esi);
+    FitFont_CreateEvent((unsigned char *)(uintptr_t)(uintptr_t)(self + 0x50u), 1u, 0u, (pnx_esp - 0x8u), out_eax, &pnx_callee_esi);
     t8 = (*out_edx);
     t9 = xi_ld32(pnx_sp0 + (-12));
     xi_st32(self + (84), (uint32_t)(0u));

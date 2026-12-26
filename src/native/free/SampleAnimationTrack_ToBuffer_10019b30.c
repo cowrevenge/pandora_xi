@@ -8,7 +8,6 @@
 
 uint32_t SampleAnimationTrack_ToBuffer(unsigned char *self, uint32_t arg5, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x68u;
 double d1;
@@ -88,7 +87,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x6cu);
     xi_st32(pnx_sp0 + (-64), (uint32_t)(t2));
     d4 = xi_fr(pnx_fcw, (double)xi_as_f32(arg_0x10) - (double)(int64_t)cow_i64(t2, 0u));
     arg_0x10 = xi_as_u32((float)((float)d4));
-    (Quat_SetIdentityChained((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (Quat_SetIdentityChained((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t5 = arg_0x8 * 0x15u;
     xi_st32(pnx_sp0 + (-72), (uint32_t)(t5));
     t6 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + t5 * 4u + 0x3eu);
@@ -233,7 +232,7 @@ L_10019cea: ;
     if ((int32_t)ebp < 5)
     {
         pnx_esp = pnx_sp0_src - 0x5cu;
-        (Quat_SetIdentityChained((uint32_t)(pnx_sp0_src + (uint32_t)(-32)), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (Quat_SetIdentityChained((uint32_t)(pnx_sp0_src + (uint32_t)(-32)), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t7 = arg5 + edi * 0x34u;
         t8 = xi_ld32(pnx_sp0 + (-32));
         xi_st32(XI_PTR(unsigned char *, t7) + (0), (uint32_t)(t8));

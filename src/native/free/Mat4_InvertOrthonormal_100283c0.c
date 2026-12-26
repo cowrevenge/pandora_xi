@@ -7,7 +7,6 @@
 
 void Mat4_InvertOrthonormal(unsigned char *self, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x68u;
@@ -60,7 +59,7 @@ L_100283f9: ;
     xi_st32(pnx_sp0 + (-100), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-80))));
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x60u;
-    t1 = KzObject_fn_10028140(XI_CAST(struct KzObject *, (uint32_t)(pnx_sp0_src + (uint32_t)(-64))), (uint32_t)(pnx_sp0_src + (uint32_t)(-80)), edi, edx, in_esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_edx);
+    t1 = KzObject_fn_10028140(XI_CAST(struct KzObject *, (uint32_t)(pnx_sp0_src + (uint32_t)(-64))), (uint32_t)(pnx_sp0_src + (uint32_t)(-80)), edi, edx, in_esi, (pnx_esp - 0x8u), out_eax, &pnx_callee_edx);
     d2 = (double)(float)-(double)xi_ldf32(pnx_sp0 + (-80));
     xi_stf32(pnx_sp0 + (-16), (float)((float)d2));
     d3 = (double)(float)-(double)xi_ldf32(pnx_sp0 + (-76));

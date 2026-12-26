@@ -10,6 +10,10 @@ void atrac3_enc_init(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint3
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_esi = 0u;
+*out_eax = param_1;
+*out_ecx = param_2;
+*out_edx = param_3;
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */

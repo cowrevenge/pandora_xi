@@ -3,15 +3,19 @@
 #include "FsPhraseConstructor_clear_101abbf0.h"
 #include "FsHistory_reset_101a16b0.h"
 
-void FsPhraseConstructor_clear(uint32_t param_1, uint32_t in_eax, uint32_t *out_edx)
+void FsPhraseConstructor_clear(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
+*out_esi = (*out_ecx);
+*out_edx = (uint32_t)(0u);
+*out_ecx = (uint32_t)(112u);
+*out_eax = (uint32_t)(0u);
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
     uint32_t puVar2;
-    (FsHistory_reset(param_1 + 0xa8, &pnx_callee_eax), 0u);
+    (FsHistory_reset(param_1 + 0xa8, out_eax), (*out_eax));
       xi_st8(XI_PTR(unsigned char *, param_1) + (0), (uint8_t)(0));
       xi_st32(XI_PTR(unsigned char *, param_1) + (56), (uint32_t)(0));
       xi_st32(XI_PTR(unsigned char *, param_1) + (164), (uint32_t)(0));

@@ -5,12 +5,13 @@
 
 void diary_get_entry_wrapper(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
+*out_eax = param_1;
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    iVar1 = (diary_get_entry((*out_ecx), (*out_eax), &pnx_callee_eax), 0u);
+    iVar1 = (diary_get_entry((*out_ecx), (*out_eax), out_eax), (*out_eax));
       if (iVar1 == 0) {
         *out_eax = (uint32_t)(1); return;
       }

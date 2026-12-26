@@ -14,7 +14,7 @@ void FFWCaGetAreaType_wrapper_a(uint32_t param_1, uint32_t param_2, uint32_t par
       if (param_1 != 0) {
         puVar1 = 0x10364990u;
       }
-      (FFWCaGetAreaType(param_3, 0x1f, param_2, puVar1, &pnx_callee_eax), 0u);
+      (FFWCaGetAreaType(param_3, 0x1f, param_2, puVar1, &pnx_callee_eax), pnx_callee_eax);
       return;
 /* COW_LIFTED END */
 }

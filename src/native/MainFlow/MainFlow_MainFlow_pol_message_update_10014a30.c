@@ -42,7 +42,7 @@ uint32_t eax;
     return 0;
 L_10014a43: ;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t8 = (WinMain_ShutdownActorsAndTables((uint32_t)(uintptr_t)(self), 0u, in_ebx, in_edi, in_esi, 0u, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t8 = (WinMain_ShutdownActorsAndTables((uint32_t)(uintptr_t)(self), 0u, in_ebx, in_edi, in_esi, 0u, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
     if ((uint8_t)t8 == 0u)
     {
         eax = t8;

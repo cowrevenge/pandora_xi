@@ -5,7 +5,6 @@
 
 uint32_t RandAndHeader_Next(uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -30,7 +29,7 @@ uint32_t eax;
         if (eax == 0x271u)
         {
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-            (rand_seed(0x1105u, &pnx_callee_edx), 0u);
+            (rand_seed(0x1105u, out_edx), 0u);
         }
         ecx = 0u;
 L_1006be46: ;

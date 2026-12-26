@@ -465,7 +465,7 @@ E_1002b796:
     *out_eax = t14;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8cu);
-    t15 = (uint32_t)(uintptr_t)((XiSkeletonActor_fn_1002c2d0((uint32_t)(uintptr_t)(self), arg1, arg2, t14, arg6, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t15 = (uint32_t)(uintptr_t)((XiSkeletonActor_fn_1002c2d0((uint32_t)(uintptr_t)(self), arg1, arg2, t14, arg6, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u));
     t16 = (*out_edx);
     eax = t15;
     edx = t16;
@@ -489,7 +489,7 @@ E_1002b7c5:
     *out_eax = arg2;
     *out_edx = t18;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8cu);
-    t19 = (uint32_t)(uintptr_t)((XiSkeletonActor_fn_1002c2d0((uint32_t)(uintptr_t)(self), arg1, arg2, t18, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t19 = (uint32_t)(uintptr_t)((XiSkeletonActor_fn_1002c2d0((uint32_t)(uintptr_t)(self), arg1, arg2, t18, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u));
     t20 = (*out_edx);
     eax = t19;
     edx = t20;

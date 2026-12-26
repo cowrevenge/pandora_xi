@@ -386,7 +386,7 @@ E_1006c7ce:
     t68 = (XI_GLOBAL(uint32_t, 0x1047bfa8u));
     pnx_esp = pnx_sp0_src - 0x8u;
 
-    t69 = (KO_MapLocation_fn_1000a390(xi_ld32(XI_PTR(unsigned char *, t68) + (3528)), 1u, 0u, 0x3f800000u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t69 = (KO_MapLocation_fn_1000a390(xi_ld32(XI_PTR(unsigned char *, t68) + (3528)), 1u, 0u, 0x3f800000u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t70 = (*out_edx);
     eax = t69;
     edx = t70;

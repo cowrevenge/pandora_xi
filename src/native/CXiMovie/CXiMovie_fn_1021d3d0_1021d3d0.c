@@ -11,10 +11,8 @@
 void CXiMovie_fn_1021d3d0(uint32_t param_1, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
@@ -22,21 +20,21 @@ void CXiMovie_fn_1021d3d0(uint32_t param_1, uint32_t in_edi, uint32_t in_esi, ui
     char cVar1;
     int iVar2;
     uint32_t this;
-    iVar2 = (fn_1031201e(in_esi, 271905488u, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    iVar2 = (fn_1031201e(in_esi, 271905488u, (pnx_esp - 0xcu), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
       if (iVar2 != 0) {
-        *out_eax = fn_10311f70(XI_CAST(unsigned char *, (*out_ecx)), iVar2, in_edi, (*out_edx), (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx);
-        this = (uint32_t)Mem_AllocDefault(40u, (*out_edx), (pnx_esp - 0x8u), &pnx_callee_ecx, &pnx_callee_edx);
+        *out_eax = fn_10311f70(XI_CAST(unsigned char *, (*out_ecx)), iVar2, in_edi, (*out_edx), (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx);
+        this = (uint32_t)Mem_AllocDefault(40u, (*out_edx), (pnx_esp - 0x8u), &pnx_callee_ecx, out_edx);
         if (this == (uint32_t)0x0) {
           XI_GLOBAL(uint32_t, 0x10666e7cu) = (uint32_t)((uint32_t)0x0);
 ;
         }
         else {
-          XI_GLOBAL(uint32_t, 0x10666e7cu) = (uint32_t)((uint32_t)CXiMovie_CXiMovie_ctor(0u, XI_CAST(struct CXiMovie *, 0u), this, in_edi, (*out_edx), in_esi, in_esi, (pnx_esp - 0x4u), &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
+          XI_GLOBAL(uint32_t, 0x10666e7cu) = (uint32_t)((uint32_t)CXiMovie_CXiMovie_ctor(0u, XI_CAST(struct CXiMovie *, 0u), this, in_edi, (*out_edx), in_esi, in_esi, (pnx_esp - 0x4u), &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
 ;
           if ((XI_GLOBAL(uint32_t, 0x10666e7cu)) != (uint32_t)0x0) {
-            cVar1 = (MenuPanels_InitAndMarkReady((XI_GLOBAL(uint32_t, 0x10666e7cu)), in_esi, 0u, in_esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_edx), 0u);
+            cVar1 = (MenuPanels_InitAndMarkReady((XI_GLOBAL(uint32_t, 0x10666e7cu)), in_esi, 0u, in_esi, (pnx_esp - 0x8u), out_eax, out_edx), (*out_eax));
             if (cVar1 == '\0') {
-              *out_eax = (CXiMovie_CXiMovie_DestroyGlobal(&pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+              *out_eax = (CXiMovie_CXiMovie_DestroyGlobal(out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
               *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(0) & 0xffu)); return;
             }
             *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;

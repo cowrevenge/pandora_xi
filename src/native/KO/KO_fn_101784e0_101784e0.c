@@ -2,8 +2,15 @@
    by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KO_fn_101784e0_101784e0.h"
 
-void KO_fn_101784e0()
+void KO_fn_101784e0(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
+*out_ecx = 7168u;
+*out_eax = 0u;
+*out_edi = 0x10632040u;
+*out_ecx = (uint32_t)(64u);
+*out_eax = (uint32_t)(0u);
+*out_edx = (uint32_t)(0x3u);
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */

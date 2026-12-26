@@ -5,6 +5,10 @@
 
 void KaMenuAbilitySel_OnKeyDown_inner_step(unsigned char *self, uint32_t in_df, uint32_t pnx_sp0_src)
 {
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ebp = 0u;
+    uint32_t pnx_callee_edx = 0u;
+    uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t cf;
@@ -82,7 +86,7 @@ L_10224392: ;
             t2 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10667150u))) + (5984));
             t3 = xi_ld32(self + (100));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-            (KaMenuAbilitySel_OnKeyDown_inner_step_inner_step((uint32_t *)(uintptr_t)(uintptr_t)(self), t3, t2), 0u);
+            (KaMenuAbilitySel_OnKeyDown_inner_step_inner_step((uint32_t *)(uintptr_t)(uintptr_t)(self), t3, t2, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_edx, &pnx_callee_esi), pnx_callee_eax);
         }
     }
     return;

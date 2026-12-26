@@ -12,7 +12,7 @@ void YkWindows_ShowMapTitleIfAllowed(uint32_t param_1, uint32_t in_eax, uint32_t
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     char cVar1;
-    cVar1 = (YkWindows_CanShowMapTitle(XI_CAST(uint32_t *, param_1), &pnx_callee_eax), 0u);
+    cVar1 = (YkWindows_CanShowMapTitle(XI_CAST(uint32_t *, param_1), &pnx_callee_eax), pnx_callee_eax);
       if (cVar1 != '\0') {
         (map_request_conquest_and_status(xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd98u))) + (246608)), (pnx_esp - 0x10u)), 0u);
       }

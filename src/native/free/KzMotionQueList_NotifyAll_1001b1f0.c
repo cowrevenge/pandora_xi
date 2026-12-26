@@ -15,7 +15,7 @@ uint32_t edx;
     uint32_t t3;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (XiActor_GetMotStop(arg1, &pnx_callee_eax), 0u);
+    t1 = (XiActor_GetMotStop(arg1, &pnx_callee_eax), pnx_callee_eax);
     t2 = (*out_edx);
     if (t1 == 0u)
     {

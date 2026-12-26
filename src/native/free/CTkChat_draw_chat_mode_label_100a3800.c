@@ -9,9 +9,7 @@
 void CTkChat_draw_chat_mode_label(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t *param_5, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
@@ -20,7 +18,7 @@ void CTkChat_draw_chat_mode_label(uint32_t param_1, uint32_t param_2, uint32_t p
     int iVar3;
     uint32_t puVar4;
     int iVar5;
-    sVar2 = (player_get_linkshell_id(&pnx_callee_eax), 0u);
+    sVar2 = (player_get_linkshell_id(out_eax), (*out_eax));
       xi_st32(XI_PTR(unsigned char *, param_2) + (0), (uint32_t)(0));
       if (sVar2 != 0) {
         iVar5 = 0;
@@ -41,7 +39,7 @@ void CTkChat_draw_chat_mode_label(uint32_t param_1, uint32_t param_2, uint32_t p
 ;
         *out_eax = (uint32_t)(xi_ld32(XI_PTR(unsigned char *, 0x1035ba98u + 4u * (uint32_t)(iVar5)))); return;
       }
-      cVar1 = gcGroupComlinkActiveGet(XI_CAST(unsigned char *, (*out_ecx)), param_2, param_3, param_4, param_1, (*out_eax), &pnx_callee_edx);
+      cVar1 = gcGroupComlinkActiveGet(XI_CAST(unsigned char *, (*out_ecx)), param_2, param_3, param_4, param_1, (*out_eax), out_edx);
       if (cVar1 == '\0') {
         *(uint32_t *)((char *)(param_5) + 0u) = (uint32_t)(0x80808080);
 ;
@@ -50,7 +48,7 @@ void CTkChat_draw_chat_mode_label(uint32_t param_1, uint32_t param_2, uint32_t p
       }
       *(uint32_t *)((char *)(param_5) + 0u) = (uint32_t)(0x80806060);
 ;
-      puVar4 = (uint32_t)(CTkChat_OnDrawPrimitive_shared_step_c(xi_ld32(XI_PTR(unsigned char *, param_2) + (0)) + 9, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+      puVar4 = (uint32_t)(CTkChat_OnDrawPrimitive_shared_step_c(xi_ld32(XI_PTR(unsigned char *, param_2) + (0)) + 9, 0u, 0u, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
       *out_eax = (uint32_t)(puVar4); return;
 /* COW_LIFTED END */
 }

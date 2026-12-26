@@ -13,7 +13,6 @@
 
 void buff_window_icon_callback(uint32_t arg4, uint32_t arg1, uint32_t arg3, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x14, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 double d14;
@@ -49,11 +48,11 @@ double d14;
     uint32_t t9;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (ntGameTimeGet((pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = (ntGameTimeGet((pnx_esp - 0x4u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t2 = (*out_edx);
     t3 = arg_0x14;
     *out_edx = t2;
-    t4 = (buff_window_icon_callback_shared_step(arg1, t3, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t4 = (buff_window_icon_callback_shared_step(arg1, t3, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
     t5 = (*out_ecx);
     t6 = (*out_edx);
     if (t4 == 0u)
@@ -70,7 +69,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         edi = t4;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0xcu;
-        t7 = (config_get_value(0xc3u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t7 = (config_get_value(0xc3u, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t8 = (*out_edx);
         if (t7 == 0u)
         {
@@ -89,7 +88,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
                 edx = xi_ld32(XI_PTR(unsigned char *, arg1 + arg_0x14 * 4u + 0x2f0u));
                 *out_edx = edx;
                 pnx_esp = pnx_sp0_src - 0x10u;
-                t9 = (buff_window_icon_callback_read_members_helper_a(edi, &pnx_callee_eax), 0u);
+                t9 = (buff_window_icon_callback_read_members_helper_a(edi, out_eax), (*out_eax));
                 t10 = (*out_edx);
                 if (t9 == 0xffu)
                 {
@@ -126,10 +125,10 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         }
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x10u;
-        t17 = (buff_window_icon_callback_read_members_helper(edi, &pnx_callee_eax), 0u);
+        t17 = (buff_window_icon_callback_read_members_helper(edi, out_eax), (*out_eax));
         t18 = (*out_edx);
         xi_st8(XI_PTR(unsigned char *, arg1 + arg_0x14 + 0x2d0u), (uint8_t)((uint8_t)t17));
-        t19 = (MenuPanels_DrawTargetEntryIcons_get_member_helper(XI_CAST(uint32_t *, edi), &pnx_callee_eax), 0u);
+        t19 = (MenuPanels_DrawTargetEntryIcons_get_member_helper(XI_CAST(uint32_t *, edi), out_eax), (*out_eax));
         t20 = (XI_GLOBAL(uint32_t, 0x106671b8u));
         arg_0x14 = (uint32_t)(0x3fc00000u);
         if (t20 == 0u)
@@ -143,7 +142,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             edx = t19;
             *out_edx = edx;
             pnx_esp = pnx_sp0_src - 0x10u;
-            t21 = (KaListBox_KaListBox_get_member_for_MenuPanels_DrawTargetEntryIcons(XI_CAST(uint32_t *, ecx), &pnx_callee_eax), 0u);
+            t21 = (KaListBox_KaListBox_get_member_for_MenuPanels_DrawTargetEntryIcons(XI_CAST(uint32_t *, ecx), out_eax), (*out_eax));
             t22 = (*out_edx);
             if ((uint8_t)t21 != 1u)
             {
@@ -159,7 +158,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         *out_eax = arg3 + 1u;
         *out_edx = edx;
         pnx_esp = pnx_sp0_src - 0x10u;
-        t24 = (status_icon_draw(XI_CAST(unsigned char *, edx), arg3 + 1u, arg4 + 1u, t23, ebx, 0u, t23, pnx_st, pnx_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t24 = (status_icon_draw(XI_CAST(unsigned char *, edx), arg3 + 1u, arg4 + 1u, t23, ebx, 0u, t23, pnx_st, pnx_top, 0u, out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
         t25 = (*out_edx);
         eax = t24;
         edx = t25;

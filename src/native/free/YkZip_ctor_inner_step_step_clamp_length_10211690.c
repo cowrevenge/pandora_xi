@@ -7,7 +7,6 @@
 
 uint32_t YkZip_ctor_inner_step_step_clamp_length(unsigned char *self, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x5cu;
 uint32_t eax;
@@ -96,7 +95,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x60u);
         *out_ecx = ecx;
         *out_edx = t5;
         pnx_esp = pnx_sp0_src - 0x30u;
-        t6 = (ByteSwap_ByteSwap32(t5, &pnx_callee_eax), 0u);
+        t6 = (ByteSwap_ByteSwap32(t5, out_eax), (*out_eax));
         t7 = (*out_ecx);
         t8 = (*out_edx);
         xi_st32(pnx_sp0 + (-36), (uint32_t)(t6));
@@ -144,7 +143,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x60u);
         *out_ecx = t24;
         *out_edx = t25;
         pnx_esp = pnx_sp0_src - 0x44u;
-        t26 = (ByteSwap_ByteSwap32(t25, &pnx_callee_eax), 0u);
+        t26 = (ByteSwap_ByteSwap32(t25, out_eax), (*out_eax));
         t27 = (*out_ecx);
         t28 = (*out_edx);
         xi_st32(pnx_sp0 + (-20), (uint32_t)(t26));
@@ -153,14 +152,14 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x60u);
         *out_eax = t29;
         *out_edx = t28;
         pnx_esp = pnx_sp0_src - 0x48u;
-        t30 = (ByteSwap_ByteSwap32(t29, &pnx_callee_eax), 0u);
+        t30 = (ByteSwap_ByteSwap32(t29, out_eax), (*out_eax));
         t31 = (*out_edx);
         xi_st32(pnx_sp0 + (-16), (uint32_t)(t30));
         t32 = xi_ld32(pnx_sp0 + (-12));
         xi_st32(pnx_sp0 + (-84), (uint32_t)(t32));
         *out_ecx = t32;
         pnx_esp = pnx_sp0_src - 0x4cu;
-        t33 = (ByteSwap_ByteSwap32(t32, &pnx_callee_eax), 0u);
+        t33 = (ByteSwap_ByteSwap32(t32, out_eax), (*out_eax));
         t34 = (*out_ecx);
         xi_st32(pnx_sp0 + (-12), (uint32_t)(t33));
         t35 = xi_ld32(pnx_sp0 + (-8));

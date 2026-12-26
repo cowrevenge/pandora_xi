@@ -329,7 +329,7 @@ E_101e587b:
     xi_st32(pnx_sp0 + (-64), (uint32_t)(t63));
     *out_edx = t64;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x24u);
-    t65 = (CTkItemData_IsLoaded((XI_GLOBAL(uint32_t, 0x10621808u)), t63, xi_ld32(pnx_sp0 + (-60)), xi_ld32(pnx_sp0 + (-56)), 0x3f800000u, 0u, xi_ld32(pnx_sp0 + (-44)), eax, ebp, 0u, edi, esi, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t65 = (CTkItemData_IsLoaded((XI_GLOBAL(uint32_t, 0x10621808u)), t63, xi_ld32(pnx_sp0 + (-60)), xi_ld32(pnx_sp0 + (-56)), 0x3f800000u, 0u, xi_ld32(pnx_sp0 + (-44)), ebp, 0u, edi, esi, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t66 = (*out_edx);
     *out_ebx = xi_ld32(pnx_sp0 + (-24));
     *out_esi = xi_ld32(pnx_sp0 + (-32));
@@ -402,7 +402,7 @@ E_101e59c5:
     xi_st32(pnx_sp0 + (-64), (uint32_t)(t20));
     *out_edx = t21;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x24u);
-    t22 = (CTkItemData_IsLoaded((XI_GLOBAL(uint32_t, 0x10621808u)), t20, xi_ld32(pnx_sp0 + (-60)), xi_ld32(pnx_sp0 + (-56)), 0x3f800000u, 0u, xi_ld32(pnx_sp0 + (-44)), eax, ebp, 0u, edi, esi, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t22 = (CTkItemData_IsLoaded((XI_GLOBAL(uint32_t, 0x10621808u)), t20, xi_ld32(pnx_sp0 + (-60)), xi_ld32(pnx_sp0 + (-56)), 0x3f800000u, 0u, xi_ld32(pnx_sp0 + (-44)), ebp, 0u, edi, esi, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t23 = (*out_edx);
     eax = t22;
     edx = t23;
@@ -463,7 +463,7 @@ E_101e5a80:
     *out_eax = t32;
     *out_edx = t31;
     pnx_esp = pnx_sp0_src - 0x18u;
-    t34 = (CTkItemData_IsLoaded((XI_GLOBAL(uint32_t, 0x10621808u)), 0x200u, t33, t32, 0x3f800000u, 0u, 0x80808080u, eax, ebp, 0u, edi, esi, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t34 = (CTkItemData_IsLoaded((XI_GLOBAL(uint32_t, 0x10621808u)), 0x200u, t33, t32, 0x3f800000u, 0u, 0x80808080u, ebp, 0u, edi, esi, (pnx_esp - 0x20u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     t35 = (*out_edx);
     *out_ebx = in_ebx;
     *out_esi = in_esi;

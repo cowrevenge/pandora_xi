@@ -61,7 +61,7 @@ uint32_t eax;
                 t2 = xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x106627c4u))) + (108));
                 t3 = (self->field_0x14);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x38u);
-                t4 = (TextInputFiles_GetEntryPtr(t3, t1, &pnx_callee_eax), 0u);
+                t4 = (TextInputFiles_GetEntryPtr(t3, t1, &pnx_callee_eax), pnx_callee_eax);
                 t5 = (*out_ecx);
                 t6 = (*out_edx);
                 if (t4 == 0u)
@@ -77,7 +77,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x38u);
                     xi_st32(pnx_sp0 + (-28), (uint32_t)(edi));
                     t7 = (self->field_0x14);
                     pnx_esp = pnx_sp0_src - 0x18u;
-                    t8 = (TextInputFiles_GetEntryPtr(t7, edi, &pnx_callee_eax), 0u);
+                    t8 = (TextInputFiles_GetEntryPtr(t7, edi, &pnx_callee_eax), pnx_callee_eax);
                     t9 = (*out_ecx);
                     eax = t8;
                     ecx = t9;
@@ -135,11 +135,11 @@ L_101a66c4: ;
 ;
                 }
                 pnx_esp = pnx_sp0_src - 0x14u;
-                (TextInputFiles_CloseTextInput((XI_GLOBAL(uint32_t, 0x10662da0u)), (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+                (TextInputFiles_CloseTextInput((XI_GLOBAL(uint32_t, 0x10662da0u)), (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
                 t15 = (*out_edx);
                 t16 = (self->field_0x20);
                 xi_st32(pnx_sp0 + (-24), (uint32_t)(t16));
-                (XiTextInputManager_textInputManagerOn((XI_GLOBAL(uint32_t, 0x10662da0u)), t16, edi, in_esi, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                (XiTextInputManager_textInputManagerOn((XI_GLOBAL(uint32_t, 0x10662da0u)), t16, edi, in_esi, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
                 xi_st8(XI_PTR(unsigned char *, (self->field_0x8)) + (97), (uint8_t)(0u));
                 xi_st8(XI_PTR(unsigned char *, (self->field_0x8)) + (98), (uint8_t)(0u));
             }

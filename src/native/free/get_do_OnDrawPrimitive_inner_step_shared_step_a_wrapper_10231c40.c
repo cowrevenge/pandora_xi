@@ -10,13 +10,14 @@ void get_do_OnDrawPrimitive_inner_step_shared_step_a_wrapper(uint32_t param_1, u
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
+*out_ecx = param_1;
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     if (param_1 != 0) {
-        (get_do_OnDrawPrimitive_inner_step_shared_step_a(XI_CAST(unsigned char *, (*out_ecx)), param_2, param_3, param_4, 0u, 0u, 0u, (pnx_esp - 0x10u), param_3, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx), 0u);
+        (get_do_OnDrawPrimitive_inner_step_shared_step_a(XI_CAST(unsigned char *, (*out_ecx)), param_2, param_3, param_4, 0u, 0u, 0u, (pnx_esp - 0x10u), param_3, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx), pnx_callee_eax);
       }
       return;
 /* COW_LIFTED END */

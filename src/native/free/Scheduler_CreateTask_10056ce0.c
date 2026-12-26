@@ -63,7 +63,7 @@ E_10056d1f:
         esi = t1;
 E_10056d09:
         pnx_esp = pnx_sp0_src - 0x8u;
-    t4 = (uint32_t)(uintptr_t)((YmSchedulerTask_YmSchedulerTask_ctor_base(esi, (uint32_t)(uintptr_t)(self), arg4, arg3, (pnx_esp - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
+    t4 = (uint32_t)(uintptr_t)((YmSchedulerTask_YmSchedulerTask_ctor_base(esi, (uint32_t)(uintptr_t)(self), arg4, arg3, (pnx_esp - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax));
         t5 = (*out_edx);
         edx = t5;
         esi = t4;

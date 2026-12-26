@@ -7,9 +7,7 @@
 void XiZone_DrawScene(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
     uint32_t pnx_callee_esi = 0u;
 *out_eax = (XI_GLOBAL(uint32_t, 0x1065cb04u));
 
@@ -18,17 +16,17 @@ void XiZone_DrawScene(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax,
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t puVar1;
     if ((XI_GLOBAL(uint32_t, 0x1065cb04u)) != 0) {
-        (ZoneMap_Update(param_1, 0u, 0u, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
+        (ZoneMap_Update(param_1, 0u, 0u, (pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
         if ((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (24)) != 0) {
           pnx_gcall_at(pnx_esp, 0x1003db60u, 0x7u, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x1065cb04u))), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 0u);
         }
         if ((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (448)) != 0) {
           puVar1 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (448))) + (32));
           if (puVar1 != (uint32_t)0x0) {
-            (XiZone_SetCurrentSound((*out_ecx), xi_ld32(XI_PTR(unsigned char *, puVar1) + (0)), (XI_GLOBAL(uint32_t, 0x1065cb04u)), (pnx_esp - 0x8u), &pnx_callee_edx), 0u);
+            (XiZone_SetCurrentSound((*out_ecx), xi_ld32(XI_PTR(unsigned char *, puVar1) + (0)), (XI_GLOBAL(uint32_t, 0x1065cb04u)), (pnx_esp - 0x8u), out_edx), 0u);
             return;
           }
-          (XiZone_SetCurrentSound((*out_ecx), 0u, (XI_GLOBAL(uint32_t, 0x1065cb04u)), (pnx_esp - 0x8u), &pnx_callee_edx), 0u);
+          (XiZone_SetCurrentSound((*out_ecx), 0u, (XI_GLOBAL(uint32_t, 0x1065cb04u)), (pnx_esp - 0x8u), out_edx), 0u);
         }
       }
       return;

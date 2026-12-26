@@ -27,7 +27,7 @@ uint32_t eax;
     ecx = xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + (uint32_t)(int16_t)eax * 4u));
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (XiAtelBuff_XiAtelBuff_can_dig(ecx, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = (XiAtelBuff_XiAtelBuff_can_dig(ecx, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
     t2 = (*out_edx);
     *out_edx = t2;
     return (t1 & 0xffffff00u) | (uint8_t)t1 == 1u;

@@ -60,5 +60,5 @@ void YkWndMapMain_do_world_to_map_pos(unsigned char *self, uint32_t pnx_sp0_src,
     (void)arg4;
     (void)arg3;
 
-    (YkWndMapMain_do_world_to_map_pos_inner_step((uint32_t *)(uintptr_t)(uintptr_t)(self), arg0, arg1, arg2, arg3, arg4, arg5, &pnx_callee_eax), 0u);
+    (YkWndMapMain_do_world_to_map_pos_inner_step((uint32_t *)(uintptr_t)(uintptr_t)(self), arg0, arg1, arg2, arg3, arg4, arg5, &pnx_callee_eax), pnx_callee_eax);
 }

@@ -49,7 +49,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     }
     xi_st32(self + (24), (uint32_t)(eax));
     pnx_esp = pnx_sp0_src - 0x4u;
-    *out_eax = (pnx_gcall(0x101b9690u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(XI_CAST(uint32_t *, eax))), 0u);
+    *out_eax = (FsTinyString_init(XI_CAST(uint32_t *, eax), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
     xi_st32(self + (28), (uint32_t)(0x10337364u));
     xi_st32(self + (32), (uint32_t)(arg1));
     xi_st32(self + (0), (uint32_t)(0x10337418u));

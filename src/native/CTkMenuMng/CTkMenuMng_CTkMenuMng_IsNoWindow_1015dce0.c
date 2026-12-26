@@ -5,7 +5,6 @@
 
 uint32_t CTkMenuMng_CTkMenuMng_IsNoWindow(uint32_t eax, uint32_t ecx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
 const uint32_t obj = (XI_GLOBAL(uint32_t, 0x105781CCu));
     const uint8_t flag = xi_ld8(XI_PTR(unsigned char *, obj) + (72));
 
@@ -24,7 +23,7 @@ const uint32_t obj = (XI_GLOBAL(uint32_t, 0x105781CCu));
      * The original does not set ecx before the call, so pass the caller's ecx through.
      * It ends in a bare ret, so the caller pops any stack arguments (none here).
      */
-    const uint32_t callee_result = (CTkMenuMng_CTkMenuMng_IsHideMode(XI_CAST(uint32_t *, (*out_ecx)), &pnx_callee_eax), 0u);
+    const uint32_t callee_result = (CTkMenuMng_CTkMenuMng_IsHideMode(XI_CAST(uint32_t *, (*out_ecx)), out_eax), (*out_eax));
 
     /*
      * test al, al / setne al:

@@ -8,7 +8,6 @@
 
 uint32_t BoneShadow_Construct(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_edi = 0u;
@@ -48,17 +47,17 @@ uint32_t eax;
     *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (app_get_bg_height(&pnx_callee_eax), 0u);
+    t1 = (app_get_bg_height(out_eax), (*out_eax));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     *out_edx = t3;
     pnx_esp = pnx_sp0_src - 0x10u;
-    t4 = (app_get_bg_width(&pnx_callee_eax), 0u);
+    t4 = (app_get_bg_width(out_eax), (*out_eax));
     t5 = (*out_edx);
     *out_edx = t5;
     t6 = (XI_GLOBAL(uint32_t, 0x1045666cu));
     pnx_esp = pnx_sp0_src - 0x14u;
-    t7 = KO_MapLocation_fn_1000a6e0(XI_CAST(struct KO_MapLocation *, t6), t4, t1, 0x1045b81cu, 1u, eax, 0u, 0u, 0u, 0u, (pnx_esp - 0x18u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t7 = KO_MapLocation_fn_1000a6e0(XI_CAST(struct KO_MapLocation *, t6), t4, t1, 0x1045b81cu, 1u, eax, 0u, 0u, 0u, 0u, (pnx_esp - 0x18u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t8 = (*out_ecx);
     t9 = (*out_edx);
     XI_GLOBAL(uint32_t, 0x1045b818u) = (uint32_t)(t7);

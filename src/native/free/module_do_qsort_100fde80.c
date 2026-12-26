@@ -43,12 +43,12 @@ L_100fde9d: ;
             *out_ecx = ecx;
             *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-            t1 = (module_do_qsort_inner_step(arg2, ebx, 2u, &pnx_callee_eax), 0u);
+            t1 = (module_do_qsort_inner_step(arg2, ebx, 2u, &pnx_callee_eax), pnx_callee_eax);
             t2 = (*out_ecx);
             t3 = (*out_edx);
             *out_edx = t3;
             pnx_esp = pnx_sp0_src - 0x20u;
-            t4 = (module_do_qsort_inner_step(arg2, ebx, 1u, &pnx_callee_eax), 0u);
+            t4 = (module_do_qsort_inner_step(arg2, ebx, 1u, &pnx_callee_eax), pnx_callee_eax);
             t5 = (*out_edx);
             if (ebx != 0u)
             {
@@ -100,7 +100,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
                 ecx = t11;
                 edx = t12;
                 pnx_esp = pnx_sp0_src - 0x20u;
-                (fn_103156f3(0u, XI_CAST(unsigned char *, (*out_ecx)), arg1, 0xcu, 8u, 0x100fde10u, in_edi, esi, ebx, in_edi, esi, (pnx_esp - 0x14u), arg1, 0xcu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+                (fn_103156f3(0u, XI_CAST(unsigned char *, (*out_ecx)), arg1, 0xcu, 8u, 0x100fde10u, in_edi, esi, ebx, in_edi, esi, (pnx_esp - 0x14u), arg1, 0xcu, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
             }
         }
     }

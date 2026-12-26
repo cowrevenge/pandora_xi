@@ -206,7 +206,7 @@ E_10319df1:
     *out_ebx = arg2;
     *out_eax = in_eax;
     pnx_esp = pnx_sp0_src - 0xcu;
-    t20 = (uint32_t)(uintptr_t)((pnx_gcall(0x10323cb9u, 0x7u, (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(in_edx), 2u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(t19)), 0u));
+    t20 = (uint32_t)(uintptr_t)((free_getcwd_10323cb9(arg1, t19, (*out_eax), 0u, (uint32_t)(uintptr_t)(self), edi, in_edx, 0u, (uint32_t *)(uintptr_t)(out_eax)), 0u));
     t21 = (*out_edx);
     eax = t20;
     edx = t21;

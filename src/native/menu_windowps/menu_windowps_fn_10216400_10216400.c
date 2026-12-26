@@ -7,7 +7,6 @@
 void menu_windowps_fn_10216400(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
     uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
@@ -15,17 +14,17 @@ void menu_windowps_fn_10216400(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t
 
     *out_eax = (sqKBSearchUnInit(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx)), 0u);
       if ((XI_GLOBAL(uint32_t, 0x1066454cu)) != 0) {
-        *out_eax = operator_delete((XI_GLOBAL(uint32_t, 0x1066454cu)), (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx);
+        *out_eax = operator_delete((XI_GLOBAL(uint32_t, 0x1066454cu)), (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx);
         XI_GLOBAL(uint32_t, 0x1066454cu) = (uint32_t)(0);
 ;
       }
       if ((XI_GLOBAL(uint32_t, 0x10664548u)) != 0) {
-        *out_eax = operator_delete((XI_GLOBAL(uint32_t, 0x10664548u)), (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx);
+        *out_eax = operator_delete((XI_GLOBAL(uint32_t, 0x10664548u)), (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx);
         XI_GLOBAL(uint32_t, 0x10664548u) = (uint32_t)(0);
 ;
       }
       if ((XI_GLOBAL(uint32_t, 0x10664540u)) != 0) {
-        *out_eax = operator_delete((XI_GLOBAL(uint32_t, 0x10664540u)), (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx);
+        *out_eax = operator_delete((XI_GLOBAL(uint32_t, 0x10664540u)), (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx);
         XI_GLOBAL(uint32_t, 0x10664540u) = (uint32_t)(0);
 ;
       }

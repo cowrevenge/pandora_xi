@@ -445,7 +445,7 @@ E_100d4c01:
         xi_st32(pnx_sp0 + (-140), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
         *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-16));
     pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x80u);
-        t12 = (vec3_sub(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-16))), XI_CAST(uint32_t *, eax), XI_CAST(uint32_t *, xi_ld32(pnx_sp0 + (-132)))), 0u);
+        t12 = (vec3_sub((uint32_t)(pnx_sp0_src + (uint32_t)(-16)), eax, xi_ld32(pnx_sp0 + (-132)), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
         eax = t12;
 E_100d4c0c:
         xi_st32(pnx_sp0 + (-144), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
@@ -1038,7 +1038,7 @@ E_100d5077:
                                 *out_edx = edx;
                                 t91 = xi_ld32(XI_PTR(unsigned char *, ebx) + (0));
                                 pnx_esp = pnx_sp0_src - 0x8cu;
-                                t92 = (YmResourceFile_FindResourceUnder(t91, XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-104))), 0x3du, ebp), 0u);
+                                t92 = (YmResourceFile_FindResourceUnder(t91, (uint32_t)(pnx_sp0_src + (uint32_t)(-104)), 0x3du, ebp, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                                 t93 = (*out_ecx);
                                 t94 = (*out_edx);
                                 eax = t92;
@@ -1061,7 +1061,7 @@ E_100d5098:
                                 *out_edx = eax;
                                 t95 = xi_ld32(XI_PTR(unsigned char *, ebx) + (0));
                                 pnx_esp = pnx_sp0_src - 0x8cu;
-                                t96 = (YmResourceFile_FindResourceUnder(t95, XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-92))), 0x3du, eax), 0u);
+                                t96 = (YmResourceFile_FindResourceUnder(t95, (uint32_t)(pnx_sp0_src + (uint32_t)(-92)), 0x3du, eax, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                                 t97 = (*out_ecx);
                                 t98 = (*out_edx);
                                 eax = t96;
@@ -1494,7 +1494,7 @@ E_100d5330:
                 xi_st32(pnx_sp0 + (-152), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-84))));
                 *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-84));
                 pnx_esp = pnx_sp0_src - 0x8cu;
-                t143 = (YmResourceFile_FindResourceUnder(xi_ld32(XI_PTR(unsigned char *, xi_ld32(pnx_sp0 + (-120))) + (0)), XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-84))), 5u, edi), 0u);
+                t143 = (YmResourceFile_FindResourceUnder(xi_ld32(XI_PTR(unsigned char *, xi_ld32(pnx_sp0 + (-120))) + (0)), (uint32_t)(pnx_sp0_src + (uint32_t)(-84)), 5u, edi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
                 t144 = (*out_edx);
                 eax = t143;
                 edx = t144;

@@ -6,7 +6,6 @@
 
 void KaHelpMes_SetLoadMes(unsigned char *self, uint32_t arg1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t eax;
@@ -31,7 +30,7 @@ uint32_t eax;
     *out_eax = eax;
     *out_edx = t3;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t4 = (help_message_table_get(t3, &pnx_callee_eax), 0u);
+    t4 = (help_message_table_get(t3, out_eax), (*out_eax));
     t5 = (*out_edx);
     pnx_esp = pnx_sp0_src - 0x8u;
     t6 = (uint32_t)(uintptr_t)((KaHelpMes_fn_10220de0((struct KaHelpMes *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t4, t2), 0u));

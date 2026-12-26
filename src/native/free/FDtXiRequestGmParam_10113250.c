@@ -5,7 +5,6 @@
 
 void FDtXiRequestGmParam(uint32_t *out_eax, uint32_t *out_ecx)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
 const uint32_t counter_addr = 0x104E1B5Cu;
 
@@ -16,7 +15,7 @@ const uint32_t counter_addr = 0x104E1B5Cu;
         xi_st16(XI_PTR(unsigned char *, counter_addr) + (0), (uint16_t)((uint16_t)1u));
     }
 
-    uint32_t p = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 0xD4u, 0u, 0u, (*out_ecx), 0u, 0u, 0u, 0xD4u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx);
+    uint32_t p = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 0xD4u, 0u, 0u, (*out_ecx), 0u, 0u, 0u, 0xD4u, out_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx);
 
     if (p != 0u)
     {

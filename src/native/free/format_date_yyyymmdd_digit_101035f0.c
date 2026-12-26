@@ -5,7 +5,6 @@
 
 uint32_t format_date_yyyymmdd_digit(uint32_t arg1, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0x28u;
 uint32_t t1;
@@ -24,7 +23,7 @@ L_10103615: ;
     xi_st32(pnx_sp0 + (-36), (uint32_t)(0x103647f0u));
     xi_st32(pnx_sp0 + (-40), (uint32_t)(arg1));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x2cu);
-    (fn_10313683(XI_CAST(unsigned char *, (*out_ecx)), arg1, 0x103647f0u, 0u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx), 0u);
+    (fn_10313683(XI_CAST(unsigned char *, (*out_ecx)), arg1, 0x103647f0u, 0u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), out_edx), 0u);
     t1 = (XI_GLOBAL(uint32_t, 0x104e0af4u));
     xi_st32(XI_PTR(unsigned char *, t1) + (1080), (uint32_t)(0u));
     *out_edx = 0u;

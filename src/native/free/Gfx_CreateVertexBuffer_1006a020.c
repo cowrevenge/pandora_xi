@@ -15,7 +15,7 @@ uint32_t t1;
     xi_st32(pnx_sp0 + (-8), (uint32_t)(in_edi));
     xi_st32(pnx_sp0 + (-12), (uint32_t)(arg1));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x24u);
-    t1 = (Gfx_CalcFVFStride(arg1, &pnx_callee_eax), 0u);
+    t1 = (Gfx_CalcFVFStride(arg1, &pnx_callee_eax), pnx_callee_eax);
     xi_st32(pnx_sp0 + (-12), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
     xi_st32(pnx_sp0 + (-16), (uint32_t)(1u));
     xi_st32(pnx_sp0 + (-20), (uint32_t)(arg1));

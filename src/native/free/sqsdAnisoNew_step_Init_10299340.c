@@ -3,8 +3,10 @@
 #include "sqsdAnisoNew_step_Init_10299340.h"
 #include "SqrdMaterial_Init_102a33b0.h"
 
-void sqsdAnisoNew_step_Init(uint32_t param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void sqsdAnisoNew_step_Init(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
+*out_eax = (uint32_t)(0u);
+
 /* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */

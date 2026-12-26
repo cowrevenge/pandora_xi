@@ -21,7 +21,7 @@ uint32_t YkWndFriendMenuMain_fn_101ebc10(struct YkWndFriendMenuMain *self, uint3
      * ecx is the implicit object pointer.
      */
     const uint32_t eax_after_call =
-        (POLSTAT_OpenLevelGet(&pnx_callee_eax), 0u);
+        (POLSTAT_OpenLevelGet(&pnx_callee_eax), pnx_callee_eax);
 
     /*
      * Preserve the original's explicit save/restore of esi around the call.

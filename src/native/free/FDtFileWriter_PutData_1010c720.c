@@ -42,6 +42,6 @@ uint32_t edi;
     length = (uint32_t)(~ecx - 1u);
 
     saved_edi = in_edi;
-    (fn_103122d6(str, 1u, length, first, 0u, edi, 0u, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    (fn_103122d6(str, 1u, length, first, 0u, edi, 0u, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
     *out_edi = saved_edi;
 }

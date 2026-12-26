@@ -77,7 +77,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x1cu);
     xi_st32(pnx_sp0 + (-20), (uint32_t)(t10));
     t11 = xi_ld32(self + (8));
     xi_st16(self + (882), (uint16_t)((uint16_t)t9));
-    (CTkMenuCtrlData_RePosition(0u, XI_CAST(unsigned char *, t11), t10, t9, t9, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_edi, in_esi, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    (CTkMenuCtrlData_RePosition(0u, XI_CAST(unsigned char *, t11), t10, t9, t9, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_edi, in_esi, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
     return;
 L_1013e5ca: ;
     xi_st32(pnx_sp0 + (-8), (uint32_t)(0x82u));

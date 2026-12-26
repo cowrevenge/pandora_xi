@@ -738,7 +738,7 @@ E_10088680:
     *out_eax = eax;
     *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
-    t106 = pnx_gcall(0x10088bd0u, 0x6u, 0u, (uint32_t)(uintptr_t)(XI_PTRP(unsigned char *, self)), (uint32_t)(uintptr_t)(edx), 0u);
+    t106 = fishing_update_target_window(0u, XI_PTRP(unsigned char *, self), ebx, edi, edx, in_esi, in_fswx, in_of, sf, in_zf, edi, in_esi, (pnx_esp - 0x4u), pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
     t107 = (*out_ecx);
     t108 = (*out_edx);
     eax = t106;

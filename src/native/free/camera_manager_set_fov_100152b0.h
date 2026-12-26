@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void camera_manager_set_fov(uint32_t *param_1, uint32_t param_2);
+void camera_manager_set_fov(uint32_t *param_1, uint32_t param_2, uint32_t *out_eax);

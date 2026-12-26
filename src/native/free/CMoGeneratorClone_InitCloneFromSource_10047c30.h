@@ -2,4 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "classes.h"
-void CMoGeneratorClone_InitCloneFromSource(uint32_t param_1, uint32_t *param_2, uint32_t in_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx);
+void CMoGeneratorClone_InitCloneFromSource(uint32_t param_1, uint32_t *param_2, uint32_t in_ebx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx);

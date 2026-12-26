@@ -35,7 +35,7 @@ L_101a87b9: ;
         *out_ebx = ebx;
         *out_edx = t1;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        (macro_set_default_name(t2, t1, 0u, esi, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        (macro_set_default_name(t2, t1, 0u, esi, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
         t3 = (*out_edx);
         if ((int32_t)(esi + 0x50u) < 1600)
         {

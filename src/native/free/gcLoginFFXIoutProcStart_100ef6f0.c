@@ -36,12 +36,12 @@ uint32_t edx;
         *out_ecx = t3;
         *out_edx = edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t4 = (NetCellFont_AcquireIfFree(3u, 0x100f1870u, 0x100f1900u, 0u, (pnx_esp - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t4 = (NetCellFont_AcquireIfFree(3u, 0x100f1870u, 0x100f1900u, 0u, (pnx_esp - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
         t5 = (*out_ecx);
         t6 = (*out_edx);
         *out_edx = t6;
         pnx_esp = pnx_sp0_src - 0xcu;
-        (NetCellFont_InitEntry(t4, 0xffffffffu, 0u, 0u, &pnx_callee_eax), 0u);
+        (NetCellFont_InitEntry(t4, 0xffffffffu, 0u, 0u, &pnx_callee_eax), pnx_callee_eax);
         t7 = (*out_edx);
         edx = t7;
     }

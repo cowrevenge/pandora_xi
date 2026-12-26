@@ -7,6 +7,7 @@
 
 uint32_t FDtFileParser_DoFileParse(uint32_t pnx_entry, unsigned char *self, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
 {
+    uint32_t pnx_callee_esi = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
     uint32_t pnx_esp = pnx_sp0_src - 0xcu;
 unsigned af;
@@ -266,7 +267,7 @@ E_1010cab0:
                             *out_eax = eax;
                             *out_edx = t20;
                         pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-                            t21 = (FDtDataSet_ctor(eax, t20, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+                            t21 = (FDtDataSet_ctor(eax, t20, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
                             t22 = (*out_ecx);
                             t23 = (*out_edx);
                             eax = t21;

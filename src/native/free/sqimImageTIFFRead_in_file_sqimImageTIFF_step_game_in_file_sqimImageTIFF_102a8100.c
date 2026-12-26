@@ -6,7 +6,6 @@
 
 uint32_t sqimImageTIFFRead_in_file_sqimImageTIFF_step_game_in_file_sqimImageTIFF(uint32_t arg1, uint32_t in_edi, uint32_t pnx_sp0_src, uint32_t *out_eax)
 {
-    uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
@@ -20,7 +19,7 @@ uint32_t eax;
     t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (1592));
     t2 = xi_ld32(XI_PTR(unsigned char *, arg1) + (1580));
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t3 = game_in_file_sqimImageTIFF(arg1, 0x102a8270u, 0u, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    t3 = game_in_file_sqimImageTIFF(arg1, 0x102a8270u, 0u, (pnx_esp - 0x10u), out_eax, &pnx_callee_ecx, &pnx_callee_edx);
     if ((uint8_t)t3 != 0u)
     {
         edi = t1 * (uint32_t)(uintptr_t)(t2);
@@ -45,7 +44,7 @@ L_102a8139: ;
     if (!(xi_ld8(XI_PTR(unsigned char *, eax) + (1)) & 1u)) goto L_102a8180;
     *out_eax = eax;
     pnx_esp = pnx_sp0_src - 0x8u;
-    t4 = sq_debug_printf(0x103be4a0u, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    t4 = sq_debug_printf(0x103be4a0u, (pnx_esp - 0xcu), out_eax, &pnx_callee_ecx, &pnx_callee_edx);
     XI_GLOBAL(uint32_t, 0x109a2870u) = (uint32_t)(0x102a8490u);
 ;
     return t4 & 0xffffff00u;

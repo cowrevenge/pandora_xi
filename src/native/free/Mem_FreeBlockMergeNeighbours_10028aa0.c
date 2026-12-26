@@ -18,7 +18,7 @@ uint32_t eax;
     uint32_t t6;
     t1 = arg_0x4;
     *out_edx = in_edx;
-    t2 = (Mem_GetPtrMinus0x20(t1, &pnx_callee_eax), 0u);
+    t2 = (Mem_GetPtrMinus0x20(t1, &pnx_callee_eax), pnx_callee_eax);
     t3 = (*out_edx);
     arg_0x4 = (uint32_t)(t2);
     edx = t3;
