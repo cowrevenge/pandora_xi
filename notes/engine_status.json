@@ -1,5 +1,5 @@
 {
- "at": "2026-12-26T23:58:21",
+ "at": "2026-12-27T00:58:33",
  "cache": "on",
  "canary": {
   "at": "2026-12-26T12:02:57",
@@ -13,24 +13,24 @@
  },
  "cores": 16,
  "farm": {
-  "eta_hours": 0.3,
-  "provers": 2,
+  "eta_hours": 0.0,
+  "provers": 0,
   "status": {
-   "alive": 27,
-   "at": "2026-12-26T23:37:20",
-   "gold": 6374,
-   "gold_hour": 1469,
+   "alive": 1,
+   "at": "2026-12-27T00:33:23",
+   "gold": 6482,
+   "gold_hour": 451,
    "judged": 21011,
    "note": "",
    "paused": false,
    "pid": 29464,
-   "plan_left": 626,
+   "plan_left": 0,
    "plan_started": 1798293543.0,
    "plan_total": 2423,
-   "rows_hour": 1797,
+   "rows_hour": 702,
    "set_aside": 0,
-   "trusted": 6350,
-   "ts": 1798295840.3442929,
+   "trusted": 6459,
+   "ts": 1798299203.8320634,
    "workers": 20
   },
   "supervisor": "running"
@@ -39,13 +39,13 @@
  "git": {
   "ahead": 0,
   "branch": "main",
-  "changed": 12,
-  "head": "57ae90a3a 2026-12-26T23:01:03+09:00 Pandora_XI_Type64_v1-510: 2339 units rewritten as true 64-bit code, each proven to compile to the same 32-bit code as before",
+  "changed": 2,
+  "head": "40fad766c 2026-12-27T00:00:51+09:00 checkpoint 00:00: true 64-bit gold 3075, boxed 3406 (not counted), judged 21011",
   "last": {
-   "at": "2026-12-26T22:58:41",
+   "at": "2026-12-26T23:58:21",
    "committed": true,
-   "head": "57ae90a3a",
-   "message": "Pandora_XI_Type64_v1-510: 2339 units rewritten as true 64-bit code, each proven to compile to the same 32-bit code as before",
+   "head": "40fad766c",
+   "message": "checkpoint 00:00: true 64-bit gold 3075, boxed 3406 (not counted), judged 21011",
    "note": "",
    "pushed": true
   }
@@ -54,7 +54,7 @@
  "lane": {
   "running": true,
   "status": {
-   "at": "2026-12-26T23:58:19",
+   "at": "2026-12-27T00:58:30",
    "blocked": 0,
    "by_why": {
     "call args": {
@@ -91,11 +91,11 @@
     },
     "memory": {
      "gold": 55,
-     "tried": 1148
+     "tried": 1150
     },
     "out-of-region write": {
      "gold": 2,
-     "tried": 589
+     "tried": 590
     },
     "st0": {
      "gold": 2,
@@ -103,55 +103,55 @@
     }
    },
    "count": {
-    "failed": 1306,
+    "failed": 1307,
     "gold": 225,
     "machinery": 18,
     "moved": 1,
-    "nochange": 4250,
+    "nochange": 4252,
     "nosource": 33,
     "rejected": 97,
-    "sent": 1550
+    "sent": 1551
    },
    "finishing": false,
-   "in_flight": 2,
+   "in_flight": 0,
    "inbox": 0,
    "judges": 6,
    "judges_alive": 6,
    "pid": 31340,
-   "ready": 2,
+   "ready": 0,
    "repaired": 225,
    "servers": [
     {
-     "active": 1,
-     "calls": 192,
+     "active": 0,
+     "calls": 195,
      "model": "flash",
      "name": "basalt1",
-     "secs": 16012.9,
+     "secs": 16043.3,
      "slots": 2,
      "tok_s": 564,
-     "tokens": 523589,
+     "tokens": 533981,
      "tune": "not enough work to measure",
      "up": true,
      "url": "http://127.0.0.1:8092"
     },
     {
-     "active": 1,
-     "calls": 340,
+     "active": 0,
+     "calls": 341,
      "model": "qwen4",
      "name": "basalt2",
-     "secs": 8523.7,
+     "secs": 8529.4,
      "slots": 2,
      "tok_s": 572,
-     "tokens": 932244,
+     "tokens": 935365,
      "tune": "not enough work to measure",
      "up": true,
      "url": "http://127.0.0.1:8091"
     }
    ],
-   "ts": 1798297099.9854078,
+   "ts": 1798300710.6233115,
    "waiting": 0
   },
-  "trial_judges": 6
+  "trial_judges": 3
  },
  "next_push_in_min": 0,
  "note": "",
@@ -159,20 +159,20 @@
  "row_scale": 2.0,
  "threads": 32,
  "time": {
-  "calls": 2707,
-  "cl": 2182.2,
-  "compiled": 70,
-  "control": 6470.4,
-  "link": 2848.7,
-  "lock": 26.9,
-  "rows": 2629,
-  "run": 19642.2,
-  "self": 2600.1,
-  "shared": 14057,
-  "split": 2707,
-  "syntax": 1916.9,
-  "total": 30085.2,
-  "trial": 1682.9
+  "calls": 32,
+  "cl": 14.0,
+  "compiled": 0,
+  "control": 38.5,
+  "link": 16.3,
+  "lock": 0.0,
+  "rows": 39,
+  "run": 219.7,
+  "self": 29.5,
+  "shared": 160,
+  "split": 32,
+  "syntax": 12.0,
+  "total": 297.3,
+  "trial": 27.5
  },
- "ts": 1798297101.4719315
+ "ts": 1798300713.3279128
 }

@@ -87,10 +87,14 @@
 12-26 22:58:15 conductor up (pid 24680). farm {"workers": 20, "chunk": 4, "budget_secs": 1200, "prover_timeout_secs": 600, "cl_mp": 2, "pools": "calls,stale,judge/pool_boot_unjudged256.json"}, lane 6, push every 60 min
 12-26 22:58:16 starting the farm: 20 workers, chunk 4, pools calls,stale,judge/pool_boot_unjudged256.json, shared cache on
 12-26 22:58:21 started the repair lane (pid 31340)
+12-26 23:58:21 checkpoint: 9981 rows carry a FAIL line; committing and pushing
+12-26 23:58:21   git: recounting the README board (tools/status.py --no-build)
+12-27 00:00:48   git: adding changes
+12-27 00:00:51   git: committed "checkpoint 00:00: true 64-bit gold 3075, boxed 3406 (not counted), judged 21011"
+12-27 00:00:51   git: pushing 1 commit(s) to origin main
+12-27 00:00:55   git: committed, pushed
 
 == farm supervisor (last 120 lines) ==
-  relaunched worker 0 on 1 rows of the shared plan (pid 4264)
-  merge +0 new / 672 updated / 43 machinery answers kept out | gold 6349 (trusted 6318) judged 21011 | last hour: 292 rows booked, 159 of them gold | 0 rows left in the plan | 16 of 20 workers alive
   calls: 11839 calling units hold a verdict older than their code; 1121 can pass now and go first, 10718 wait on a callee that is not gold yet
   true 64-bit only: 86 of 11839 rows may be judged, 11753 still hold 32-bit addresses (notes/true64.tsv)
   pool calls: empty
@@ -209,6 +213,8 @@ drain230: pool 2423 rows across 20 workers
   relaunched worker 6 on 43 rows of the shared plan (pid 8768)
   relaunched worker 8 on 38 rows of the shared plan (pid 8816)
   relaunched worker 13 on 19 rows of the shared plan (pid 27048)
+  merge +0 new / 662 updated / 43 machinery answers kept out | gold 6482 (trusted 6459) judged 21011 | last hour: 2423 rows booked, 1892 of them gold | 0 rows left in the plan | 19 of 20 workers alive
+  merge +0 new / 39 updated / 43 machinery answers kept out | gold 6482 (trusted 6459) judged 21011 | last hour: 702 rows booked, 451 of them gold | 0 rows left in the plan | 1 of 20 workers alive
 
 == repair lane (last 80 lines) ==
 18:03:07 finish asked: requests and trials in flight complete, nothing new starts
