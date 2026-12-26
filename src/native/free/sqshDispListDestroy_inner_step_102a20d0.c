@@ -1,25 +1,17 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102a20d0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102a20d0 */
+#define XI_TYPED
 #include "sqshDispListDestroy_inner_step_102a20d0.h"
-#include "sqopOpcodeDestroy_in_file_sqgxDlist_1029b960.h"
 
-void sqshDispListDestroy_inner_step(uint32_t *param, uint32_t eax, uint32_t pnx_sp0_src, uint32_t *out_ecx)
+void sqshDispListDestroy_inner_step(struct o_102a20d0_0 *param, uint32_t eax, void *out_ecx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_edx = 0u;
     uint32_t v = 0u;
-v = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param) + 68u))));
+    v = param->f_44;
     if (v == 0u)
+    {
         return;
-
-    /*
-     * The original does:
-     *   mov dword ptr [esp + 4], eax
-     *   jmp 0x1029b960
-     *
-     * So the callee is entered with the *same* esp as this function had at entry:
-     *   [esp]     = caller's return;
-    (sqopOpcodeDestroy_in_file_sqgxDlist(XI_CAST(unsigned char *, (*out_ecx)), v, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx), 0u);
-    /* (closed by tools/nativeize.py: a rewrite removed the end of this vendor comment) */
-
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define sqshDispListDestroy_inner_step(a0, a1, a2, a3) sqshDispListDestroy_inner_step((struct o_102a20d0_0 *)(uintptr_t)(a0), (a1), (void *)(uintptr_t)(a3))

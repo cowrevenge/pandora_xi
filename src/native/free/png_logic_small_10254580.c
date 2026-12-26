@@ -1,22 +1,20 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10254580.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10254580 */
+#define XI_TYPED
 #include "png_logic_small_10254580.h"
 
-uint32_t png_logic_small(unsigned char *self, uint32_t dst1, uint32_t eax, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t *out_edx)
+uint32_t png_logic_small(struct o_10254580_0 *self, uint16_t *dst1, uint32_t eax, uint16_t *arg_0x8, uint16_t **out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-uint32_t edx = dst1;
-
-    uint16_t v1 = (uint16_t)xi_ld16(self + (22));
-    xi_st16(XI_PTR(unsigned char *, edx) + (0), (uint16_t)(v1));
-
-    uint16_t v2 = (uint16_t)xi_ld16(self + (20));
-    eax = (eax & 0xFFFF0000u) | (uint32_t)v2;
-
-    uint32_t ecx = arg_0x8;
-    xi_st16(XI_PTR(unsigned char *, ecx) + (0), (uint16_t)(v2));
-
+    uint16_t *edx = dst1;
+    uint16_t v1 = (uint16_t)self->f_16;
+    *edx = (uint16_t)v1;
+    uint16_t v2 = (uint16_t)self->f_14;
+    eax = (eax & 0xFFFF0000u) | ((uint32_t)v2);
+    uint16_t *ecx = arg_0x8;
+    *ecx = (uint16_t)v2;
     *out_edx = edx;
     return eax;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define png_logic_small(a0, a1, a2, a3, a4, a5) png_logic_small((struct o_10254580_0 *)(uintptr_t)(a0), (uint16_t *)(uintptr_t)(a1), (a2), (uint16_t *)(uintptr_t)(a4), (uint16_t **)(uintptr_t)(a5))

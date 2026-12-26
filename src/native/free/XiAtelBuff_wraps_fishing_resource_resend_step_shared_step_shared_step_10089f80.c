@@ -1,13 +1,12 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10089f80.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10089f80 */
+#define XI_TYPED
 #include "XiAtelBuff_wraps_fishing_resource_resend_step_shared_step_shared_step_10089f80.h"
 
-void XiAtelBuff_wraps_fishing_resource_resend_step_shared_step_shared_step(uint32_t param_1, uint32_t param_2, uint32_t *out_eax)
+void XiAtelBuff_wraps_fishing_resource_resend_step_shared_step_shared_step(uintptr_t param_1, uint32_t param_2, uint32_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *out_eax = (uint32_t)(((param_2 * 2 - param_1) + 1) * 3); return;
-/* COW_LIFTED END */
+    *out_eax = (uint32_t)((((param_2 * 2) - (uint32_t)param_1) + 1) * 3);
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiAtelBuff_wraps_fishing_resource_resend_step_shared_step_shared_step(a0, a1, a2) XiAtelBuff_wraps_fishing_resource_resend_step_shared_step_shared_step((uintptr_t)(uintptr_t)(a0), (a1), (a2))

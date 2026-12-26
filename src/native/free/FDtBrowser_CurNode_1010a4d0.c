@@ -1,16 +1,19 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1010a4d0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1010a4d0 */
+#define XI_TYPED
 #include "FDtBrowser_CurNode_1010a4d0.h"
 #include "FDtHist_CurNode_1010d220.h"
 
-uint32_t FDtBrowser_CurNode(unsigned char *self)
+uintptr_t FDtBrowser_CurNode(struct o_1010a4d0_0 *self)
 {
-    uint32_t pnx_callee_eax = 0u;
-const uint32_t p = xi_ld32(self + (2288));
-    if (p == 0u)
+    uintptr_t pnx_callee_eax = 0u;
+    struct o_1010a4d0_p *p = self->f_8f0;
+    if (p == 0)
     {
         return 0u;
     }
-    return (FDtHist_CurNode(XI_CAST(uint32_t *, p), &pnx_callee_eax), pnx_callee_eax);
+    return (FDtHist_CurNode(p, &pnx_callee_eax), pnx_callee_eax);
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FDtBrowser_CurNode(a0) ((uint32_t)(uintptr_t)FDtBrowser_CurNode((struct o_1010a4d0_0 *)(uintptr_t)(a0)))

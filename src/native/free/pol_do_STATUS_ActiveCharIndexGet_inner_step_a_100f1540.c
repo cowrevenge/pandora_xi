@@ -1,13 +1,12 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100f1540.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100f1540 */
+#define XI_TYPED
 #include "pol_do_STATUS_ActiveCharIndexGet_inner_step_a_100f1540.h"
 
-void pol_do_STATUS_ActiveCharIndexGet_inner_step_a(uint32_t *param_1, uint32_t *out_eax)
+void pol_do_STATUS_ActiveCharIndexGet_inner_step_a(struct o_100f1540_0 *param_1, uint32_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *out_eax = (uint32_t)(uintptr_t)((uint32_t)((*(uint32_t *)((char *)(param_1) + 16u)) >> 0xf & 0xffffff01 | (*(uint32_t *)((char *)(param_1) + 20u)) << 0x11)); return;
-/* COW_LIFTED END */
+    *out_eax = (uint32_t)((uint32_t)((uint32_t)(((param_1->f_10 >> 0xf) & 0xffffff01) | (param_1->f_14 << 0x11))));
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define pol_do_STATUS_ActiveCharIndexGet_inner_step_a(a0, a1) pol_do_STATUS_ActiveCharIndexGet_inner_step_a((struct o_100f1540_0 *)(uintptr_t)(a0), (a1))

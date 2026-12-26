@@ -1,11 +1,12 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102c455f.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102c455f */
+#define XI_TYPED
 #include "png_get_int_32_102c455f.h"
 
-uint32_t png_get_int_32(uint32_t arg1)
+uint32_t png_get_int_32(struct o_102c455f_0 *arg1)
 {
-;
-
-    return xi_ld8(XI_PTR(unsigned char *, arg1) + (0)) * 0x1000000u + xi_ld8(XI_PTR(unsigned char *, arg1) + (1)) * 0x10000u + xi_ld8(XI_PTR(unsigned char *, arg1) + (2)) * 0x100u + xi_ld8(XI_PTR(unsigned char *, arg1) + (3));
+    return (((arg1->f_0 * 0x1000000u) + (arg1->f_1 * 0x10000u)) + (arg1->f_2 * 0x100u)) + arg1->f_3;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define png_get_int_32(a0) png_get_int_32((struct o_102c455f_0 *)(uintptr_t)(a0))

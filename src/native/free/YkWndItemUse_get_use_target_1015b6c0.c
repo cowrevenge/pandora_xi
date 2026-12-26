@@ -1,29 +1,37 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1015b6c0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1015b6c0 */
+#define XI_TYPED
 #include "YkWndItemUse_get_use_target_1015b6c0.h"
 
-uint32_t YkWndItemUse_get_use_target(unsigned char *self)
+uintptr_t YkWndItemUse_get_use_target(struct o_1015b6c0_0 *self)
 {
-uint32_t eax;
-    uint32_t ecx;
-
-    if (xi_ld32(self + (5300)) == 0u)
+    uintptr_t eax;
+    uint32_t *ecx;
+    if (self->f_14b4 == 0)
     {
-        eax = xi_ld32(self + (5300));
+        eax = self->f_14b4;
         goto L_1015b6ec;
     }
-    eax = xi_ld32(self + (5300));
-    if (xi_ld16(XI_PTR(unsigned char *, eax) + (0)) == 5u)
+    eax = self->f_14b4;
+    if ((*((uint16_t *)eax)) == 5u)
     {
-        eax = (eax & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, eax) + (0));
+        eax = ((uint32_t)eax & 0xffff0000u) | (*((uint16_t *)eax));
         goto L_1015b6ec;
     }
-    eax = (eax & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, eax) + (0));
-    if ((uint16_t)eax == 4u) goto L_1015b6ec;
-    if (xi_ld32(self + (5308)) == 0u) goto L_1015b6ec;
-    ecx = xi_ld32(self + (5308));
-    return xi_ld32(XI_PTR(unsigned char *, ecx) + (0)) >> 0xau & 1u;
-L_1015b6ec: ;
-    return eax & 0xffffff00u;
+    eax = ((uint32_t)eax & 0xffff0000u) | (*((uint16_t *)eax));
+    if (((uint16_t)eax) == 4u)
+    {
+        goto L_1015b6ec;
+    }
+    if (self->f_14bc == 0)
+    {
+        goto L_1015b6ec;
+    }
+    ecx = self->f_14bc;
+    return ((*ecx) >> 0xau) & 1u;
+L_1015b6ec:;
+    return (uint32_t)eax & 0xffffff00u;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndItemUse_get_use_target(a0) ((uint32_t)(uintptr_t)YkWndItemUse_get_use_target((struct o_1015b6c0_0 *)(uintptr_t)(a0)))

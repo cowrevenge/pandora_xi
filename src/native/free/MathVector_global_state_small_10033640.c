@@ -1,22 +1,20 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10033640.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10033640 */
+#define XI_TYPED
 #include "MathVector_global_state_small_10033640.h"
 #include "MathVector_Nop_100279a0.h"
 
-uint32_t MathVector_global_state_small(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t MathVector_global_state_small(uint32_t in_eax, void *out_ecx, void *out_edx)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    if (((XI_GLOBAL(uint32_t, 0x1045b778u)) & 1) == 0) {
-        XI_GLOBAL(uint32_t, 0x1045b778u) = (uint32_t)((XI_GLOBAL(uint32_t, 0x1045b778u)) | 1);
-;
+    if ((g_1045b778.f_0_4 & 1) == 0)
+    {
+        g_1045b778.f_0_4 = (uint32_t)(g_1045b778.f_0_4 | 1);
         return (MathVector_Nop(), 0u);
         return 1;
-      }
-      return 0;
-    return 0;   /* fell through: no tail call taken, run the epilogue */
-/* COW_LIFTED END */
+    }
+    return 0;
+    return 0;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define MathVector_global_state_small(a0, a1, a2) MathVector_global_state_small((a0), (void *)(uintptr_t)(a1), (void *)(uintptr_t)(a2))

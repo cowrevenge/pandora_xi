@@ -215,6 +215,19 @@ def prototype(header_path):
     return None
 
 
+def return_type(header_path):
+    """The return type a true 64-bit header declares when it is a pointer or a pointer-wide word, else None."""
+    try:
+        txt = open(header_path, encoding='utf-8', errors='replace').read()
+    except (OSError, TypeError):
+        return None
+    if 'XI_TYPED' not in txt:
+        return None
+    m = re.search(r'(?m)^([A-Za-z_][\w\s\*]*?)\b(\w+)\s*\([^;]*\)\s*;', re.sub(r'/\*.*?\*/', '', txt, flags=re.S))
+    t = re.sub(r'\s+', ' ', m.group(1)).strip() if m else ''
+    return t if t.endswith('*') or t == 'uintptr_t' else None
+
+
 def _split_args(arglist):
     out, depth, cur = [], 0, ''
     for ch in arglist:
@@ -255,7 +268,7 @@ def _is_int_type(ctype):
         return False
     if c.endswith('*'):
         return True
-    return bool(re.fullmatch(r'(unsigned\s+|signed\s+)?(u?int(8|16|32|64)_t|char|short|int|long|bool)', c))
+    return bool(re.fullmatch(r'(unsigned\s+|signed\s+)?(u?int(8|16|32|64|ptr)_t|char|short|int|long|bool)', c))
 
 
 def classify(params):
@@ -558,7 +571,9 @@ def stub_for(entry, want_name=None, force=False):
     lines = []
     prot = ', '.join('%s %s' % (c, n) for (c, n) in params) or 'void'
     retctype = 'uint32_t' if ret != 'void' else 'void'
-    lines.append('%s %s(%s) {' % (retctype, name, prot))
+    typed_ret = return_type(idx.get('h')) if ret != 'void' else None
+    # the name in brackets: a true 64-bit header may define a macro of this name for its old callers
+    lines.append('%s (%s)(%s) {' % (typed_ret or retctype, name, prot))
     lines.append('    Guest *g = pnx_ref_guest;   /* the guest the unit under test is running */')
     _sp0 = bool(STUB_ESP and any(_n == 'pnx_sp0_src' for (_c, _n) in params))
     if STUB_ESP:
@@ -603,6 +618,8 @@ def stub_for(entry, want_name=None, force=False):
         lines.append('    if (%s) *%s = g->%s;' % (pname, pname, regname))
     if ret == 'void':
         lines.append('    return;')
+    elif typed_ret:
+        lines.append('    return (%s)pnx_ref_r;' % typed_ret)
     elif ret == 'u32':
         lines.append('    return pnx_ref_r;')
     else:

@@ -1,23 +1,16 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101d0860.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101d0860 */
+#define XI_TYPED
 #include "YkJpeg_Init_101d0860.h"
 
-void YkJpeg_Init(uint32_t *param_1)
+void YkJpeg_Init(struct o_101d0860_0 *param_1)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *(uint32_t *)((char *)(param_1) + 8u) = (uint32_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 4u) = (uint32_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 16u) = (uint32_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 20u) = (uint32_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 24u) = (uint32_t)(0);
-;
-      return;
-/* COW_LIFTED END */
+    param_1->f_8 = 0;
+    param_1->f_4 = 0;
+    param_1->f_10 = 0;
+    param_1->f_14 = 0;
+    param_1->f_18 = 0;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkJpeg_Init(a0) YkJpeg_Init((struct o_101d0860_0 *)(uintptr_t)(a0))

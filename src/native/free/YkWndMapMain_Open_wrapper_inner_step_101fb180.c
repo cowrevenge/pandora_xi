@@ -1,11 +1,14 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101fb180.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101fb180 */
+#define XI_TYPED
 #include "YkWndMapMain_Open_wrapper_inner_step_101fb180.h"
 
-void YkWndMapMain_Open_wrapper_inner_step(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3)
+void YkWndMapMain_Open_wrapper_inner_step(struct o_101fb180_0 *self, uint32_t arg1, uint32_t arg2, uint32_t arg3)
 {
-xi_st32(self + (2636), (uint32_t)(arg1));
-    xi_st8(self + (2640), (uint8_t)((uint8_t)arg2));
-    xi_st8(self + (2641), (uint8_t)((uint8_t)arg3));
+    self->f_a4c = arg1;
+    self->f_a50 = (uint8_t)((uint8_t)arg2);
+    self->f_a51 = (uint8_t)((uint8_t)arg3);
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndMapMain_Open_wrapper_inner_step(a0, a1, a2, a3) YkWndMapMain_Open_wrapper_inner_step((struct o_101fb180_0 *)(uintptr_t)(a0), (a1), (a2), (a3))

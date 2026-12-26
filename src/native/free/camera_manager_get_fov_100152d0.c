@@ -1,10 +1,10 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100152d0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100152d0 */
+#define XI_TYPED
 #include "camera_manager_get_fov_100152d0.h"
 
 uint32_t camera_manager_get_fov(double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-xi_fpush(pnx_st, pnx_top, (double)xi_ldf32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104568fcu))) + (760)));
+    xi_fpush(pnx_st, pnx_top, (double)((struct o_10014d20_ecx *)g_104568fc)->f_2f8);
     return 0u;
     return 0u;
 }

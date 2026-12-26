@@ -1,19 +1,17 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1003ab50.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1003ab50 */
+#define XI_TYPED
 #include "TexMgr_logic_small_1003ab50.h"
 
-void TexMgr_logic_small(uint32_t param_1, uint32_t param_2, uint32_t *out_eax, uint32_t *out_edx)
+void TexMgr_logic_small(struct o_1003ab50_0 *param_1, struct o_1003ab50_0 **param_2, struct o_1003ab50_0 ***out_eax, struct o_1003ab50_0 **out_edx)
 {
-*out_eax = param_2;
-*out_edx = param_1;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    iVar1 = xi_ld32(XI_PTR(unsigned char *, param_2) + (0));
-      xi_st32(XI_PTR(unsigned char *, param_2) + (0), (uint32_t)(param_1));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (56), (uint32_t)(iVar1));
-      return;
-/* COW_LIFTED END */
+    *out_eax = param_2;
+    *out_edx = param_1;
+    struct o_1003ab50_0 *iVar1;
+    iVar1 = *param_2;
+    *param_2 = param_1;
+    param_1->f_38 = iVar1;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define TexMgr_logic_small(a0, a1, a2, a3) TexMgr_logic_small((struct o_1003ab50_0 *)(uintptr_t)(a0), (struct o_1003ab50_0 **)(uintptr_t)(a1), (struct o_1003ab50_0 ***)(uintptr_t)(a2), (struct o_1003ab50_0 **)(uintptr_t)(a3))

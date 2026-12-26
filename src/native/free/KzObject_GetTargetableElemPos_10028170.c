@@ -1,21 +1,23 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10028170.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10028170 */
+#define XI_TYPED
 #include "KzObject_GetTargetableElemPos_10028170.h"
 
-void KzObject_GetTargetableElemPos(unsigned char *self, uint32_t arg1, uint32_t arg2, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+void KzObject_GetTargetableElemPos(struct o_10028170_0 *self, struct o_10028170_1 *arg1, struct o_10028170_2 *arg2, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-double d1;
+    double d1;
     double d2;
     double d3;
     double d4;
-
-    d1 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(self + (48)) * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (12))) + xi_fr(pnx_fcw, (double)xi_ldf32(self + (16)) * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (4)))) + xi_fr(pnx_fcw, (double)xi_ldf32(self + (32)) * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (8)))) + xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (0)) * (double)xi_ldf32(self + (0))));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (0), (float)((float)d1));
-    d2 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(self + (52)) * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (12))) + xi_fr(pnx_fcw, (double)xi_ldf32(self + (20)) * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (4)))) + xi_fr(pnx_fcw, (double)xi_ldf32(self + (4)) * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (0)))) + xi_fr(pnx_fcw, (double)xi_ldf32(self + (36)) * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (8))));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (4), (float)((float)d2));
-    d3 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(self + (56)) * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (12))) + xi_fr(pnx_fcw, (double)xi_ldf32(self + (24)) * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (4)))) + xi_fr(pnx_fcw, (double)xi_ldf32(self + (8)) * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (0)))) + xi_fr(pnx_fcw, (double)xi_ldf32(self + (40)) * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (8))));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (8), (float)((float)d3));
-    d4 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(self + (60)) * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (12))) + xi_fr(pnx_fcw, (double)xi_ldf32(self + (28)) * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (4)))) + xi_fr(pnx_fcw, (double)xi_ldf32(self + (12)) * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (0)))) + xi_fr(pnx_fcw, (double)xi_ldf32(self + (44)) * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (8))));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (12), (float)((float)d4));
+    d1 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)self->f_30) * ((double)arg2->f_c)) + xi_fr(pnx_fcw, ((double)self->f_10) * ((double)arg2->f_4))) + xi_fr(pnx_fcw, ((double)self->f_20) * ((double)arg2->f_8))) + xi_fr(pnx_fcw, ((double)arg2->f_0) * ((double)self->f_0)));
+    arg1->f_0 = (float)((float)d1);
+    d2 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)self->f_34) * ((double)arg2->f_c)) + xi_fr(pnx_fcw, ((double)self->f_14) * ((double)arg2->f_4))) + xi_fr(pnx_fcw, ((double)self->f_4) * ((double)arg2->f_0))) + xi_fr(pnx_fcw, ((double)self->f_24) * ((double)arg2->f_8)));
+    arg1->f_4 = (float)((float)d2);
+    d3 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)self->f_38) * ((double)arg2->f_c)) + xi_fr(pnx_fcw, ((double)self->f_18) * ((double)arg2->f_4))) + xi_fr(pnx_fcw, ((double)self->f_8) * ((double)arg2->f_0))) + xi_fr(pnx_fcw, ((double)self->f_28) * ((double)arg2->f_8)));
+    arg1->f_8 = (float)((float)d3);
+    d4 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)self->f_3c) * ((double)arg2->f_c)) + xi_fr(pnx_fcw, ((double)self->f_1c) * ((double)arg2->f_4))) + xi_fr(pnx_fcw, ((double)self->f_c) * ((double)arg2->f_0))) + xi_fr(pnx_fcw, ((double)self->f_2c) * ((double)arg2->f_8)));
+    arg1->f_c = (float)((float)d4);
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define KzObject_GetTargetableElemPos(a0, a1, a2, a3, a4, a5) KzObject_GetTargetableElemPos((struct o_10028170_0 *)(uintptr_t)(a0), (struct o_10028170_1 *)(uintptr_t)(a1), (struct o_10028170_2 *)(uintptr_t)(a2), (a3), (a4), (a5))

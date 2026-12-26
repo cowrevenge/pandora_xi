@@ -1,25 +1,19 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10200650.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10200650 */
+#define XI_TYPED
 #include "YkWndMessageList_GetData_10200650.h"
 
-void YkWndMessageList_GetData(uint32_t *param_1, uint32_t *param_2, uint32_t *param_3)
+void YkWndMessageList_GetData(struct o_10200650_0 *param_1, uint32_t *param_2, uint32_t *param_3)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    if ((((int32_t)(*(uint32_t *)((char *)(param_1) + 104u)) == 0) || ((int32_t)(*(uint32_t *)((char *)(param_1) + 108u)) == 0)) ||
-         ((int32_t)(*(uint32_t *)((char *)(param_1) + 80u)) <= (int32_t)(*(uint32_t *)((char *)(param_1) + 84u)))) {
-        *(uint32_t *)((char *)(param_2) + 0u) = (uint32_t)(0);
-;
-        *(uint32_t *)((char *)(param_3) + 0u) = (uint32_t)(0);
-;
+    if (((((int32_t)param_1->f_68) == 0) || (((int32_t)param_1->f_6c) == 0)) || (((int32_t)param_1->f_50) <= ((int32_t)param_1->f_54)))
+    {
+        *param_2 = 0;
+        *param_3 = 0;
         return;
-      }
-      *(uint32_t *)((char *)(param_2) + 0u) = (uint32_t)(uintptr_t)((int32_t)(*(uint32_t *)((char *)(param_1) + 104u)) + (int32_t)(*(uint32_t *)((char *)(param_1) + 84u)) * 0x54);
-;
-      *(uint32_t *)((char *)(param_3) + 0u) = (uint32_t)(uintptr_t)((int32_t)(*(uint32_t *)((char *)(param_1) + 84u)) * 0x50 + (int32_t)(*(uint32_t *)((char *)(param_1) + 108u)));
-;
-      return;
-/* COW_LIFTED END */
+    }
+    *param_2 = (uint32_t)((uint32_t)(((int32_t)param_1->f_68) + (((int32_t)param_1->f_54) * 0x54)));
+    *param_3 = (uint32_t)((uint32_t)((((int32_t)param_1->f_54) * 0x50) + ((int32_t)param_1->f_6c)));
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndMessageList_GetData(a0, a1, a2) YkWndMessageList_GetData((struct o_10200650_0 *)(uintptr_t)(a0), (a1), (a2))

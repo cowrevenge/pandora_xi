@@ -1,20 +1,19 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100711e0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100711e0 */
+#define XI_TYPED
 #include "MeshResourceMng_ResolveTree_shared_step_100711e0.h"
 
-uint32_t MeshResourceMng_ResolveTree_shared_step(unsigned char *self, uint32_t arg, uint32_t edx, uint32_t *out_edx)
+struct o_100711e0_1 *MeshResourceMng_ResolveTree_shared_step(struct o_100711e0_0 *self, struct o_100711e0_1 *arg, uint32_t edx, uint32_t *out_edx)
 {
-uint32_t eax = arg;
-
-    if (eax != 0u)
+    struct o_100711e0_1 *eax = arg;
+    if (eax != 0)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, eax) + (20));
-        xi_st32(self + (4), (uint32_t)(eax));
+        eax = eax->f_14;
+        self->f_4 = eax;
     }
-
-    /* edx is never written by the original; preserve it exactly. */
-    *out_edx = (*out_edx);
-
+    *out_edx = *out_edx;
     return eax;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define MeshResourceMng_ResolveTree_shared_step(a0, a1, a2, a3) ((uint32_t)(uintptr_t)MeshResourceMng_ResolveTree_shared_step((struct o_100711e0_0 *)(uintptr_t)(a0), (struct o_100711e0_1 *)(uintptr_t)(a1), (a2), (a3)))

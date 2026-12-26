@@ -1,21 +1,16 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102ca1e0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102ca1e0 */
+#define XI_TYPED
 #include "atrac3_dec_get_buffer_sizes_102ca1e0.h"
 
-void atrac3_dec_get_buffer_sizes(uint32_t *param_1, uint32_t *param_2, uint32_t *out_eax)
+void atrac3_dec_get_buffer_sizes(struct o_102ca1e0_0 *param_1, struct o_102ca1e0_1 *param_2, uint32_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *(uint32_t *)((char *)(param_2) + 0u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 16u)));
-;
-      *(uint32_t *)((char *)(param_2) + 4u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 20u)));
-;
-      *(uint32_t *)((char *)(param_2) + 8u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 40u)));
-;
-      *(uint32_t *)((char *)(param_2) + 12u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 44u)));
-;
-      *out_eax = (uint32_t)(0); return;
-/* COW_LIFTED END */
+    param_2->f_0 = param_1->f_10;
+    param_2->f_4 = param_1->f_14;
+    param_2->f_8 = param_1->f_28;
+    param_2->f_c = param_1->f_2c;
+    *out_eax = 0;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define atrac3_dec_get_buffer_sizes(a0, a1, a2) atrac3_dec_get_buffer_sizes((struct o_102ca1e0_0 *)(uintptr_t)(a0), (struct o_102ca1e0_1 *)(uintptr_t)(a1), (a2))

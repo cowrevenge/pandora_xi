@@ -1,14 +1,16 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101ac210.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101ac210 */
+#define XI_TYPED
 #include "FsPhraseConstructor_getFinalIndexedStringLen_101ac210.h"
 
-uint32_t FsPhraseConstructor_getFinalIndexedStringLen(unsigned char *self)
+uint32_t FsPhraseConstructor_getFinalIndexedStringLen(struct o_101ac210_0 *self)
 {
-if ((uint8_t)xi_ld8(self + (3108)) == 0u)
+    if (((uint8_t)self->f_c24) == 0u)
     {
-        return xi_ld32(self + (3104));
+        return self->f_c20;
     }
-
-    return xi_ld32(self + (2184));
+    return self->f_888;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsPhraseConstructor_getFinalIndexedStringLen(a0) FsPhraseConstructor_getFinalIndexedStringLen((struct o_101ac210_0 *)(uintptr_t)(a0))

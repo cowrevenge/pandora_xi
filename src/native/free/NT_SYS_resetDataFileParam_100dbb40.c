@@ -1,15 +1,14 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100dbb40.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100dbb40 */
+#define XI_TYPED
 #include "NT_SYS_resetDataFileParam_100dbb40.h"
 #include "nt_sys_clear_restart_flags_10017660.h"
 
-void NT_SYS_resetDataFileParam(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void NT_SYS_resetDataFileParam(uint32_t *out_eax, void *out_ecx, void *out_edx)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
     (nt_sys_clear_restart_flags(), 0u);
-      *out_eax = (uint32_t)(0); return;
-/* COW_LIFTED END */
+    *out_eax = 0;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define NT_SYS_resetDataFileParam(a0, a1, a2) NT_SYS_resetDataFileParam((a0), (void *)(uintptr_t)(a1), (void *)(uintptr_t)(a2))

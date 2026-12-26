@@ -1,16 +1,18 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10100240.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10100240 */
+#define XI_TYPED
 #include "item_logic_small_f_10100240.h"
 
-void item_logic_small_f(uint32_t arg1, uint32_t arg3, uint32_t in_edx, uint32_t *out_edx)
+void item_logic_small_f(struct o_10100240_0 *arg1, uint32_t arg3, uint32_t in_edx, uint32_t *out_edx)
 {
-uint32_t t1;
+    uint32_t t1;
     uint32_t t2;
-
-    t1 = xi_ld8(XI_PTR(unsigned char *, arg1) + (40));
-    xi_st8(XI_PTR(unsigned char *, arg1) + (40), (uint8_t)((uint8_t)(t1 - (uint8_t)arg3)));
-    t2 = xi_ld8(XI_PTR(unsigned char *, arg1) + (41));
-    xi_st8(XI_PTR(unsigned char *, arg1) + (41), (uint8_t)((uint8_t)(t2 - (uint8_t)arg3)));
-    *out_edx = (in_edx & 0xffffff00u) | (uint8_t)(t2 - (uint8_t)arg3);
+    t1 = arg1->f_28;
+    arg1->f_28 = (uint8_t)((uint8_t)(t1 - ((uint8_t)arg3)));
+    t2 = arg1->f_29;
+    arg1->f_29 = (uint8_t)((uint8_t)(t2 - ((uint8_t)arg3)));
+    *out_edx = (in_edx & 0xffffff00u) | ((uint8_t)(t2 - ((uint8_t)arg3)));
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define item_logic_small_f(a0, a1, a2, a3) item_logic_small_f((struct o_10100240_0 *)(uintptr_t)(a0), (a1), (a2), (a3))

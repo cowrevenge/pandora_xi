@@ -1,27 +1,22 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101002b0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101002b0 */
+#define XI_TYPED
 #include "item_logic_small_i_101002b0.h"
 
-uint32_t item_logic_small_i(uint32_t param1, uint32_t param2, uint32_t param3, uint32_t eax, uint32_t entry_edx, uint32_t *out_ecx, uint32_t *out_edx)
+struct o_101002b0_0 *item_logic_small_i(struct o_101002b0_0 *param1, uint32_t param2, uint32_t param3, uint32_t eax, uint32_t entry_edx, uint32_t *out_ecx, uint32_t *out_edx)
 {
-(void)param2;
-
-    const uint32_t p = param1;
-    const uint8_t c = (uint8_t)param3;
-
-    /* mov cl, byte ptr [esp + 0xc] */
-    *out_ecx = ((*out_ecx) & 0xFFFFFF00u) | (uint32_t)c;
-
-    /* mov dl, byte ptr [eax + 0x2b]; sub dl, cl; mov byte ptr [eax + 0x2b], dl */
-    uint8_t r1 = (uint8_t)((uint8_t)xi_ld8(XI_PTR(unsigned char *, p) + (43)) - c);
-    xi_st8(XI_PTR(unsigned char *, p) + (43), (uint8_t)(r1));
-    *out_edx = (entry_edx & 0xFFFFFF00u) | (uint32_t)r1;
-
-    /* mov dl, byte ptr [eax + 0x2c]; sub dl, cl; mov byte ptr [eax + 0x2c], dl */
-    uint8_t r2 = (uint8_t)((uint8_t)xi_ld8(XI_PTR(unsigned char *, p) + (44)) - c);
-    xi_st8(XI_PTR(unsigned char *, p) + (44), (uint8_t)(r2));
-    *out_edx = (entry_edx & 0xFFFFFF00u) | (uint32_t)r2;
-
+    (void)param2;
+    struct o_101002b0_0 *p = param1;
+    uint8_t c = (uint8_t)param3;
+    *out_ecx = ((*out_ecx) & 0xFFFFFF00u) | ((uint32_t)c);
+    uint8_t r1 = (uint8_t)(((uint8_t)p->f_2b) - c);
+    p->f_2b = (uint8_t)r1;
+    *out_edx = (entry_edx & 0xFFFFFF00u) | ((uint32_t)r1);
+    uint8_t r2 = (uint8_t)(((uint8_t)p->f_2c) - c);
+    p->f_2c = (uint8_t)r2;
+    *out_edx = (entry_edx & 0xFFFFFF00u) | ((uint32_t)r2);
     return p;
-    return 0u;
+    return 0;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define item_logic_small_i(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)item_logic_small_i((struct o_101002b0_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (a5), (a6)))

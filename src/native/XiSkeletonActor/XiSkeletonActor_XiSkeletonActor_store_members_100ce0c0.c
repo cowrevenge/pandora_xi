@@ -1,20 +1,18 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100ce0c0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100ce0c0 */
+#define XI_TYPED
 #include "XiSkeletonActor_XiSkeletonActor_store_members_100ce0c0.h"
 
-void XiSkeletonActor_XiSkeletonActor_store_members(uint32_t *param_1)
+void XiSkeletonActor_XiSkeletonActor_store_members(struct o_100ce0c0_0 *param_1)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
     char cVar1;
-    cVar1 = (uint32_t)(uintptr_t)((*(uint8_t *)((char *)(param_1) + 2218u)) + -1);
-      *(uint8_t *)((char *)(param_1) + 2218u) = (uint8_t)(cVar1);
-;
-      if (cVar1 < '\0') {
-        *(uint8_t *)((char *)(param_1) + 2218u) = (uint8_t)(0);
-;
-      }
-      return;
-/* COW_LIFTED END */
+    cVar1 = (uint32_t)((uint32_t)(param_1->f_8aa + (-1)));
+    param_1->f_8aa = (uint8_t)cVar1;
+    if (cVar1 < '\0')
+    {
+        param_1->f_8aa = (uint8_t)0;
+    }
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiSkeletonActor_XiSkeletonActor_store_members(a0) XiSkeletonActor_XiSkeletonActor_store_members((struct o_100ce0c0_0 *)(uintptr_t)(a0))

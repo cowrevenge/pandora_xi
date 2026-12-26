@@ -1,21 +1,21 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10027cf0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10027cf0 */
+#define XI_TYPED
 #include "KzObject_GetPos_10027cf0.h"
 
-uint32_t KzObject_GetPos(unsigned char *self, uint32_t *src)
+uint32_t KzObject_GetPos(struct o_10027cf0_0 *self, struct o_10027cf0_1 *src)
 {
     uint32_t v0 = 0u;
     uint32_t v1 = 0u;
     uint32_t v2 = 0u;
-v0 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(src) + 0u))));
-    xi_st32(self + (48), (uint32_t)(v0));
-
-    v1 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(src) + 4u))));
-    xi_st32(self + (52), (uint32_t)(v1));
-
-    v2 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(src) + 8u))));
-    xi_st32(self + (56), (uint32_t)(v2));
-
+    v0 = src->f_0;
+    self->f_30 = v0;
+    v1 = src->f_4;
+    self->f_34 = v1;
+    v2 = src->f_8;
+    self->f_38 = v2;
     return v2;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define KzObject_GetPos(a0, a1) KzObject_GetPos((struct o_10027cf0_0 *)(uintptr_t)(a0), (struct o_10027cf0_1 *)(uintptr_t)(a1))

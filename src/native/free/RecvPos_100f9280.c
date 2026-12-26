@@ -1,35 +1,43 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100f9280.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100f9280 */
+#define XI_TYPED
 #include "RecvPos_100f9280.h"
 
-uint32_t RecvPos(uint32_t arg1, uint32_t arg2, uint32_t *out_edx)
+uint32_t RecvPos(struct o_100f9280_0 *arg1, struct o_100f9280_1 *arg2, struct o_100f9280_1 **out_edx)
 {
-uint32_t cf;
+    uint32_t cf;
     uint32_t eax;
-
-    if (arg1 != 0u) goto L_100f9293;
-    return -(arg2 != 0u);
-L_100f9293: ;
-    if (arg2 != 0u) goto L_100f92a2;
+    if (arg1 != 0)
+    {
+        goto L_100f9293;
+    }
+    return -(arg2 != 0);
+L_100f9293:;
+    if (arg2 != 0)
+    {
+        goto L_100f92a2;
+    }
     *out_edx = arg2;
     return 1u;
-L_100f92a2: ;
-    if (xi_ld32(XI_PTR(unsigned char *, arg2) + (0)) != xi_ld32(XI_PTR(unsigned char *, arg1) + (0)))
+L_100f92a2:;
+    if (arg2->f_0 != arg1->f_0)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
-        cf = xi_ld32(XI_PTR(unsigned char *, arg2) + (0)) < xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
+        eax = arg1->f_0;
+        cf = arg2->f_0 < arg1->f_0;
         goto L_100f92b8;
     }
-    if (xi_ld32(XI_PTR(unsigned char *, arg2) + (4)) != xi_ld32(XI_PTR(unsigned char *, arg1) + (4)))
+    if (arg2->f_4 != arg1->f_4)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (4));
-        cf = xi_ld32(XI_PTR(unsigned char *, arg2) + (4)) < xi_ld32(XI_PTR(unsigned char *, arg1) + (4));
+        eax = arg1->f_4;
+        cf = arg2->f_4 < arg1->f_4;
         goto L_100f92b8;
     }
     *out_edx = arg2;
     return 0u;
-L_100f92b8: ;
+L_100f92b8:;
     *out_edx = arg2;
-    return (-cf & 2u) - 1u;
+    return ((-cf) & 2u) - 1u;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define RecvPos(a0, a1, a2) RecvPos((struct o_100f9280_0 *)(uintptr_t)(a0), (struct o_100f9280_1 *)(uintptr_t)(a1), (struct o_100f9280_1 **)(uintptr_t)(a2))

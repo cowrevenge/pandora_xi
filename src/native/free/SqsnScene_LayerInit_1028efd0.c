@@ -1,30 +1,28 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1028efd0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1028efd0 */
+#define XI_TYPED
 #include "SqsnScene_LayerInit_1028efd0.h"
 
-void SqsnScene_LayerInit(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx)
+void SqsnScene_LayerInit(struct o_1028efd0_0 *param_1, struct o_1028efd0_0 **out_eax, uint32_t *out_ecx)
 {
-*out_eax = param_1;
-*out_ecx = 0u;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    if (param_1 != (uint32_t)0x0) {
-        xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0));
-        xi_st32(XI_PTR(unsigned char *, param_1) + (4), (uint32_t)(0));
-        xi_st32(XI_PTR(unsigned char *, param_1) + (8), (uint32_t)(0));
-        xi_st32(XI_PTR(unsigned char *, param_1) + (16), (uint32_t)(8));
-        xi_st8(XI_PTR(unsigned char *, param_1) + (24), (uint8_t)(1));
-        xi_st8(XI_PTR(unsigned char *, param_1) + (25), (uint8_t)(0));
-        xi_st32(XI_PTR(unsigned char *, param_1) + (20), (uint32_t)(0x3f800000));
-        xi_st32(XI_PTR(unsigned char *, param_1) + (28), (uint32_t)(0));
-        xi_st32(XI_PTR(unsigned char *, param_1) + (32), (uint32_t)(0));
-        xi_st32(XI_PTR(unsigned char *, param_1) + (36), (uint32_t)(0));
-        xi_st32(XI_PTR(unsigned char *, param_1) + (40), (uint32_t)(0));
-        xi_st32(XI_PTR(unsigned char *, param_1) + (12), (uint32_t)(0));
-      }
-      return;
-/* COW_LIFTED END */
+    *out_eax = param_1;
+    *out_ecx = 0u;
+    if (param_1 != 0)
+    {
+        param_1->f_0 = 0;
+        param_1->f_4 = 0;
+        param_1->f_8 = 0;
+        param_1->f_10 = 8;
+        param_1->f_18 = (uint8_t)1;
+        param_1->f_19 = (uint8_t)0;
+        param_1->f_14 = 0x3f800000;
+        param_1->f_1c = 0;
+        param_1->f_20 = 0;
+        param_1->f_24 = 0;
+        param_1->f_28 = 0;
+        param_1->f_c = 0;
+    }
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define SqsnScene_LayerInit(a0, a1, a2) SqsnScene_LayerInit((struct o_1028efd0_0 *)(uintptr_t)(a0), (struct o_1028efd0_0 **)(uintptr_t)(a1), (a2))

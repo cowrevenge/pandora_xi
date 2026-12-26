@@ -1,22 +1,24 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10100720.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10100720 */
+#define XI_TYPED
 #include "item_logic_small_l_10100720.h"
 
-void item_logic_small_l(uint32_t arg1, uint32_t arg3, uint32_t in_edx, uint32_t *out_edx)
+void item_logic_small_l(struct o_10100720_0 *arg1, uint32_t arg3, uint32_t in_edx, uint32_t *out_edx)
 {
-uint32_t t1;
+    uint32_t t1;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
-
-    t1 = xi_ld8(XI_PTR(unsigned char *, arg1) + (40));
-    xi_st8(XI_PTR(unsigned char *, arg1) + (40), (uint8_t)((uint8_t)((uint8_t)arg3 + t1)));
-    t2 = xi_ld8(XI_PTR(unsigned char *, arg1) + (41));
-    xi_st8(XI_PTR(unsigned char *, arg1) + (41), (uint8_t)((uint8_t)((uint8_t)arg3 + t2)));
-    t3 = xi_ld8(XI_PTR(unsigned char *, arg1) + (43));
-    xi_st8(XI_PTR(unsigned char *, arg1) + (43), (uint8_t)((uint8_t)((uint8_t)arg3 + t3)));
-    t4 = xi_ld8(XI_PTR(unsigned char *, arg1) + (44));
-    xi_st8(XI_PTR(unsigned char *, arg1) + (44), (uint8_t)((uint8_t)((uint8_t)arg3 + t4)));
-    *out_edx = (in_edx & 0xffffff00u) | (uint8_t)((uint8_t)arg3 + t4);
+    t1 = arg1->f_28;
+    arg1->f_28 = (uint8_t)((uint8_t)(((uint8_t)arg3) + t1));
+    t2 = arg1->f_29;
+    arg1->f_29 = (uint8_t)((uint8_t)(((uint8_t)arg3) + t2));
+    t3 = arg1->f_2b;
+    arg1->f_2b = (uint8_t)((uint8_t)(((uint8_t)arg3) + t3));
+    t4 = arg1->f_2c;
+    arg1->f_2c = (uint8_t)((uint8_t)(((uint8_t)arg3) + t4));
+    *out_edx = (in_edx & 0xffffff00u) | ((uint8_t)(((uint8_t)arg3) + t4));
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define item_logic_small_l(a0, a1, a2, a3) item_logic_small_l((struct o_10100720_0 *)(uintptr_t)(a0), (a1), (a2), (a3))

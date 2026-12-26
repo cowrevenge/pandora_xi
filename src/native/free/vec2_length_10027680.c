@@ -1,11 +1,10 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10027680.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10027680 */
+#define XI_TYPED
 #include "vec2_length_10027680.h"
 
-uint32_t vec2_length(uint32_t in_eax, uint32_t pnx_sp0_src, float arg_0x4, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uint32_t vec2_length(uint32_t in_eax, float arg_0x4, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-double d1;
+    double d1;
     double d2;
     d1 = (double)arg_0x4;
     d2 = (double)arg_0x8;
@@ -13,3 +12,6 @@ double d1;
     return in_eax;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define vec2_length(a0, a1, a2, a3, a4, a5, a6) vec2_length((a0), (a2), (a3), (a4), (a5), (a6))

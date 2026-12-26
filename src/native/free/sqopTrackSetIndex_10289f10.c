@@ -1,15 +1,24 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10289f10.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10289f10 */
+#define XI_TYPED
 #include "sqopTrackSetIndex_10289f10.h"
 
-uint32_t sqopTrackSetIndex(uint32_t arg1, uint32_t arg2)
+uintptr_t sqopTrackSetIndex(uintptr_t arg1, uintptr_t arg2)
 {
-if ((int32_t)arg2 < 0) goto L_10289f24;
-    if ((int32_t)arg2 >= (int32_t)xi_ld32(XI_PTR(unsigned char *, arg1) + (4))) goto L_10289f24;
-    xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(arg2));
+    if (((int32_t)arg2) < 0)
+    {
+        goto L_10289f24;
+    }
+    if (((int32_t)arg2) >= ((int32_t)((struct o_10289f10_0 *)arg1)->f_4))
+    {
+        goto L_10289f24;
+    }
+    ((struct o_10289f10_0 *)arg1)->f_0 = arg2;
     return arg2;
-L_10289f24: ;
-    xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(0xffffffffu));
+L_10289f24:;
+    ((struct o_10289f10_0 *)arg1)->f_0 = 0xffffffffu;
     return 0xffffffffu;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define sqopTrackSetIndex(a0, a1) ((uint32_t)(uintptr_t)sqopTrackSetIndex((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1)))

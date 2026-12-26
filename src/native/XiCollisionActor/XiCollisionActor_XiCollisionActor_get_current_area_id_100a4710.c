@@ -1,13 +1,12 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100a4710.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100a4710 */
+#define XI_TYPED
 #include "XiCollisionActor_XiCollisionActor_get_current_area_id_100a4710.h"
 
-void XiCollisionActor_XiCollisionActor_get_current_area_id(uint32_t *param_1, uint32_t *out_eax)
+void XiCollisionActor_XiCollisionActor_get_current_area_id(struct o_100a4710_0 *param_1, uint32_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *out_eax = (uint32_t)(uintptr_t)((uint32_t)((*(uint32_t *)((char *)(param_1) + 1508u)))); return;
-/* COW_LIFTED END */
+    *out_eax = param_1->f_5e4;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiCollisionActor_XiCollisionActor_get_current_area_id(a0, a1) XiCollisionActor_XiCollisionActor_get_current_area_id((struct o_100a4710_0 *)(uintptr_t)(a0), (a1))

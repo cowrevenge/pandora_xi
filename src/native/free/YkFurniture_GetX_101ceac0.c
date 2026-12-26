@@ -1,13 +1,12 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101ceac0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101ceac0 */
+#define XI_TYPED
 #include "YkFurniture_GetX_101ceac0.h"
 
-void YkFurniture_GetX(uint32_t *param_1, uint32_t *out_eax)
+void YkFurniture_GetX(struct o_101ceac0_0 *param_1, uint32_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *out_eax = (uint32_t)(uintptr_t)((uint32_t)((*(uint32_t *)((char *)(param_1) + 20u)))); return;
-/* COW_LIFTED END */
+    *out_eax = param_1->f_14;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkFurniture_GetX(a0, a1) YkFurniture_GetX((struct o_101ceac0_0 *)(uintptr_t)(a0), (a1))

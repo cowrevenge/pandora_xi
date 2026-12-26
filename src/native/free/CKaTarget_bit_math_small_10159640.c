@@ -1,19 +1,21 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10159640.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10159640 */
+#define XI_TYPED
 #include "CKaTarget_bit_math_small_10159640.h"
 
-uint32_t CKaTarget_bit_math_small(unsigned char *self)
+uintptr_t CKaTarget_bit_math_small(struct o_10159640_0 *self)
 {
-uint32_t eax;
-
-    if (xi_ld32(self + (8)) != 0u)
+    uintptr_t eax;
+    if (self->f_8 != 0)
     {
-        eax = xi_ld32(self + (8));
+        eax = self->f_8;
         goto L_1015964a;
     }
-    eax = xi_ld32(self + (8));
-    return eax & 0xffffff00u;
-L_1015964a: ;
-    return (xi_ld32(XI_PTR(unsigned char *, eax) + (120)) & 0xff000000u) | (xi_ld32(XI_PTR(unsigned char *, eax) + (120)) & 0xff000000u) == 0x1000000u;
+    eax = self->f_8;
+    return (uint32_t)eax & 0xffffff00u;
+L_1015964a:;
+    return (((struct o_10159640_eax *)eax)->f_78 & 0xff000000u) | ((((struct o_10159640_eax *)eax)->f_78 & 0xff000000u) == 0x1000000u);
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CKaTarget_bit_math_small(a0) ((uint32_t)(uintptr_t)CKaTarget_bit_math_small((struct o_10159640_0 *)(uintptr_t)(a0)))

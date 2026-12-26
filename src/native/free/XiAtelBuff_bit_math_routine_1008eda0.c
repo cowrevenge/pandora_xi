@@ -1,27 +1,26 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1008eda0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1008eda0 */
+#define XI_TYPED
 #include "XiAtelBuff_bit_math_routine_1008eda0.h"
 
-void XiAtelBuff_bit_math_routine(unsigned char *self, uint32_t in_eax, uint32_t *out_edx)
+void XiAtelBuff_bit_math_routine(struct o_1008eda0_0 *self, uint32_t in_eax, uint32_t *out_edx)
 {
-uint32_t eax;
+    uintptr_t eax;
     uint32_t ecx;
     uint32_t edx;
-
-    if ((int8_t)xi_ld8(self + (288)) < 0)
+    if (((int8_t)self->f_120) < 0)
     {
-        eax = (in_eax & 0xffffff00u) | xi_ld8(self + (288));
+        eax = (in_eax & 0xffffff00u) | self->f_120;
         goto L_1008edb5;
     }
-    ecx = xi_ld32(self + (212));
+    ecx = self->f_d4;
     eax = ecx + 0x24u;
     edx = 0x10u;
-L_100b669a: ;
-    xi_st16(XI_PTR(unsigned char *, eax) + (2), (uint16_t)(0u));
-    xi_st16(XI_PTR(unsigned char *, eax) + (0), (uint16_t)(0xffu));
-    xi_st32(XI_PTR(unsigned char *, eax) + (24), (uint32_t)(0xbf800000u));
-    xi_st32(XI_PTR(unsigned char *, eax) + (28), (uint32_t)(0u));
-    xi_st8(XI_PTR(unsigned char *, eax) + (22), (uint8_t)(0u));
+L_100b669a:;
+    ((struct o_1008eda0_eax *)eax)->f_2 = (uint16_t)0u;
+    ((struct o_1008eda0_eax *)eax)->f_0 = (uint16_t)0xffu;
+    ((struct o_1008eda0_eax *)eax)->f_18 = 0xbf800000u;
+    ((struct o_1008eda0_eax *)eax)->f_1c = 0u;
+    ((struct o_1008eda0_eax *)eax)->f_16 = (uint8_t)0u;
     if (edx != 1u)
     {
         eax = eax + 0x20u;
@@ -32,6 +31,9 @@ L_100b669a: ;
     edx = edx - 1u;
     *out_edx = edx;
     return;
-L_1008edb5: ;
+L_1008edb5:;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiAtelBuff_bit_math_routine(a0, a1, a2) XiAtelBuff_bit_math_routine((struct o_1008eda0_0 *)(uintptr_t)(a0), (a1), (a2))

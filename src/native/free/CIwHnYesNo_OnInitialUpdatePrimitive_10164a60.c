@@ -1,23 +1,25 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10164a60.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10164a60 */
+#define XI_TYPED
 #include "CIwHnYesNo_OnInitialUpdatePrimitive_10164a60.h"
 
-void CIwHnYesNo_OnInitialUpdatePrimitive(unsigned char *self, uint32_t *out_edx)
+void CIwHnYesNo_OnInitialUpdatePrimitive(struct o_10164a60_0 *self, struct o_10164a60_t2 **out_edx)
 {
-uint32_t t1;
-    uint32_t t2;
-
-    if ((int32_t)xi_ld32(self + (44)) < 0)
+    uint32_t t1;
+    struct o_10164a60_t2 *t2;
+    if (((int32_t)self->f_2c) < 0)
     {
-        xi_st32(self + (44), (uint32_t)(0u));
+        self->f_2c = 0u;
     }
-    xi_st8(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (93), (uint8_t)(0u));
-    t1 = xi_ld32(self + (44));
-    xi_st32(self + (48), (uint32_t)(t1));
-    xi_st8(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (133), (uint8_t)(0u));
-    t2 = xi_ld32(self + (8));
-    xi_st8(XI_PTR(unsigned char *, t2) + (134), (uint8_t)(0u));
-    xi_st8(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (132), (uint8_t)(0u));
+    self->f_8->f_5d = (uint8_t)0u;
+    t1 = self->f_2c;
+    self->f_30 = t1;
+    self->f_8->f_85 = (uint8_t)0u;
+    t2 = self->f_8;
+    t2->f_86 = (uint8_t)0u;
+    self->f_8->f_84 = (uint8_t)0u;
     *out_edx = t2;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CIwHnYesNo_OnInitialUpdatePrimitive(a0, a1) CIwHnYesNo_OnInitialUpdatePrimitive((struct o_10164a60_0 *)(uintptr_t)(a0), (struct o_10164a60_t2 **)(uintptr_t)(a1))

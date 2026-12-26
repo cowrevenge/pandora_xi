@@ -19,7 +19,26 @@ progress, also when the judge says gold. `tools/pnx_true64.py` decides, from the
 - `notes/true64.tsv`: one line per unit, those that need least first, with what it needs.
   `python tools/pnx_true64.py unit 100a45f0` shows the lines in one unit.
 - `types/pointers64.csv`: what is held in a 32-bit number and is really a pointer. It is the work list for the types.
-- Do not write units by hand to raise the number. The generator has to write them from real types; that comes as a drop.
+- Do not write units by hand to raise the number. Converted units come as a drop.
+
+### How units become true 64-bit
+
+`tools/type64/` rewrites boxed units. It works out what every value is over all units together (a number, a pointer and
+to what, or a word that may be either), then writes the unit with real structs, real variables and real pointers
+(`types/objects64.h`, `types/globals64.c`). It keeps a unit only when the old text and the new text compile to the same
+32-bit machine code (clang -O2, both behind one wrapper) and the new one compiles for 64-bit with every pointer-width
+warning an error. It is run where the drops are made; you do not run it.
+
+- `notes/typed64.json`: the units it wrote. A unit in it starts with `#define XI_TYPED`. Its gold from before does not
+  count until the judge has judged the new text: the panel shows how many wait. The farm asks them by itself.
+- `notes/type64_left.tsv`: every other unit and why it is not converted yet.
+- A 64-bit header ends with a macro of the function's own name. It lets callers that still hold 32-bit words, and the
+  judge's wrapper, call it with the old argument list. It is not used by true 64-bit callers.
+- `tools/nativeize.py` never writes over such a unit.
+- If a converted unit is NOT gold after the judge and it was gold before, report its entry and its line from
+  `notes/fail_lines.tsv`. Do not repair it by hand.
+- `types/globals64.c` holds the variables of the 64-bit build. They start at zero: the start values from the user's own
+  game file are not loaded yet, so the 64-bit DLL links but cannot run yet.
 
 What the scan cannot see: a pointer that is only copied around in 32-bit numbers and that no unit uses as an address.
 

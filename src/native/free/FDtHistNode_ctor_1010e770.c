@@ -1,23 +1,17 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1010e770.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1010e770 */
+#define XI_TYPED
 #include "FDtHistNode_ctor_1010e770.h"
 
-void FDtHistNode_ctor(uint32_t *param_1, uint32_t param_2, uint32_t *out_eax, uint32_t *out_ecx)
+void FDtHistNode_ctor(struct o_1010e770_0 *param_1, uint32_t param_2, uint32_t *out_eax, uint32_t *out_ecx)
 {
-*out_eax = (*out_ecx);
-*out_ecx = param_2;
-*out_ecx = (uint32_t)(0u);
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(param_2);
-;
-      *(uint32_t *)((char *)(param_1) + 8u) = (uint32_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 4u) = (uint32_t)(0);
-;
-      return;
-/* COW_LIFTED END */
+    *out_eax = *out_ecx;
+    *out_ecx = param_2;
+    *out_ecx = 0u;
+    param_1->f_0 = param_2;
+    param_1->f_8 = 0;
+    param_1->f_4 = 0;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FDtHistNode_ctor(a0, a1, a2, a3) FDtHistNode_ctor((struct o_1010e770_0 *)(uintptr_t)(a0), (a1), (a2), (a3))

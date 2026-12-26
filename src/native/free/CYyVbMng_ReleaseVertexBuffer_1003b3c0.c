@@ -1,33 +1,41 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1003b3c0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1003b3c0 */
+#define XI_TYPED
 #include "CYyVbMng_ReleaseVertexBuffer_1003b3c0.h"
 
-uint32_t CYyVbMng_ReleaseVertexBuffer(uint32_t arg1)
+struct o_1003b3c0_eax *CYyVbMng_ReleaseVertexBuffer(uint32_t *arg1)
 {
-uint32_t eax;
-    uint32_t ecx;
-
-    if (xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047b978u))) + (8)) == 0u) goto L_1003b3f4;
-    eax = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047b978u))) + (8));
-L_1003b3d2: ;
-    if (xi_ld32(XI_PTR(unsigned char *, eax) + (4)) != 3u)
+    struct o_1003b3c0_eax *eax;
+    struct o_1003b3c0_eax *ecx;
+    if (g_1047b978->f_8 == 0)
     {
-        ecx = xi_ld32(XI_PTR(unsigned char *, eax) + (8));
+        goto L_1003b3f4;
+    }
+    eax = g_1047b978->f_8;
+L_1003b3d2:;
+    if (eax->f_4 != 3u)
+    {
+        ecx = eax->f_8;
         goto L_1003b3e6;
     }
-    ecx = xi_ld32(XI_PTR(unsigned char *, eax) + (8));
-    if (xi_ld32(XI_PTR(unsigned char *, eax) + (28)) == xi_ld32(XI_PTR(unsigned char *, arg1) + (0))) goto L_1003b3f1;
-L_1003b3e6: ;
-    if (ecx != 0u)
+    ecx = eax->f_8;
+    if (eax->f_1c == (*arg1))
+    {
+        goto L_1003b3f1;
+    }
+L_1003b3e6:;
+    if (ecx != 0)
     {
         eax = ecx;
         goto L_1003b3d2;
     }
     eax = ecx;
     return eax;
-L_1003b3f1: ;
-    xi_st32(XI_PTR(unsigned char *, eax) + (4), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, eax) + (4)) - 1u));
-L_1003b3f4: ;
-    return 0u;
+L_1003b3f1:;
+    eax->f_4 = (uint32_t)(eax->f_4 - 1u);
+L_1003b3f4:;
+    return 0;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CYyVbMng_ReleaseVertexBuffer(a0) ((uint32_t)(uintptr_t)CYyVbMng_ReleaseVertexBuffer((uint32_t *)(uintptr_t)(a0)))

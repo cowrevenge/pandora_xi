@@ -1,10 +1,13 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10186fd0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10186fd0 */
+#define XI_TYPED
 #include "ZoneMap_GetFloatRef18Plus44_10186fd0.h"
 
-uint32_t ZoneMap_GetFloatRef18Plus44(unsigned char *self, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+struct o_10186fd0_r *ZoneMap_GetFloatRef18Plus44(struct o_10186fd0_0 *self, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-xi_fpush(pnx_st, pnx_top, (double)xi_ldf32(XI_PTR(unsigned char *, xi_ld32(self + (24))) + (68)));
-    return xi_ld32(self + (24));
-    return 0u;
+    xi_fpush(pnx_st, pnx_top, (double)self->f_18->f_44);
+    return self->f_18;
+    return 0;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define ZoneMap_GetFloatRef18Plus44(a0, a1, a2, a3) ((uint32_t)(uintptr_t)ZoneMap_GetFloatRef18Plus44((struct o_10186fd0_0 *)(uintptr_t)(a0), (a1), (a2), (a3)))

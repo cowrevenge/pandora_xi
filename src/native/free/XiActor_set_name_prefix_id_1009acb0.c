@@ -1,18 +1,20 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1009acb0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1009acb0 */
+#define XI_TYPED
 #include "XiActor_set_name_prefix_id_1009acb0.h"
 
-void XiActor_set_name_prefix_id(unsigned char *self, uint32_t arg1)
+void XiActor_set_name_prefix_id(struct o_1009acb0_0 *self, uint32_t arg1)
 {
-uint32_t t1;
+    uint32_t t1;
     uint32_t t2;
-
-    if (xi_ld16(self + (528)) != (uint16_t)arg1)
+    if (self->f_210 != ((uint16_t)arg1))
     {
-        t1 = xi_ld32(self + (300));
-        xi_st16(self + (528), (uint16_t)((uint16_t)arg1));
-        t2 = (t1 & 0xffffff00u) | (uint8_t)(t1 | 0x80u);
-        xi_st32(self + (300), (uint32_t)(t2));
+        t1 = self->f_12c;
+        self->f_210 = (uint16_t)((uint16_t)arg1);
+        t2 = (t1 & 0xffffff00u) | ((uint8_t)(t1 | 0x80u));
+        self->f_12c = t2;
     }
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiActor_set_name_prefix_id(a0, a1) XiActor_set_name_prefix_id((struct o_1009acb0_0 *)(uintptr_t)(a0), (a1))

@@ -1,25 +1,36 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102c2e6f.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102c2e6f */
+#define XI_TYPED
 #include "png_get_sCAL_102c2e6f.h"
 
-uint32_t png_get_sCAL(uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t *out_edx)
+uint32_t png_get_sCAL(double *arg4, double *arg5, uint32_t arg1, struct o_102c2e6f_3 *arg2, uint32_t *arg3, double **out_edx)
 {
-double d2;
+    double d2;
     double d3;
     uint32_t t1;
-
-    if (arg1 == 0u) goto L_102c2eaf;
-    if (arg2 == 0u) goto L_102c2eaf;
-    if ((xi_ld32(XI_PTR(unsigned char *, arg2) + (8)) & 0x4000u) == 0u) goto L_102c2eaf;
-    t1 = xi_ld8(XI_PTR(unsigned char *, arg2) + (220));
-    xi_st32(XI_PTR(unsigned char *, arg3) + (0), (uint32_t)(t1));
-    d2 = xi_ldf64(XI_PTR(unsigned char *, arg2) + (224));
-    xi_stf64(XI_PTR(unsigned char *, arg4) + (0), (double)(d2));
-    d3 = xi_ldf64(XI_PTR(unsigned char *, arg2) + (232));
-    xi_stf64(XI_PTR(unsigned char *, arg5) + (0), (double)(d3));
+    if (arg1 == 0u)
+    {
+        goto L_102c2eaf;
+    }
+    if (arg2 == 0)
+    {
+        goto L_102c2eaf;
+    }
+    if ((arg2->f_8 & 0x4000u) == 0u)
+    {
+        goto L_102c2eaf;
+    }
+    t1 = arg2->f_dc;
+    *arg3 = t1;
+    d2 = arg2->f_e0;
+    *arg4 = (double)d2;
+    d3 = arg2->f_e8;
+    *arg5 = (double)d3;
     *out_edx = arg4;
     return 0x4000u;
-L_102c2eaf: ;
+L_102c2eaf:;
     return 0u;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define png_get_sCAL(a0, a1, a2, a3, a4, a5) png_get_sCAL((double *)(uintptr_t)(a0), (double *)(uintptr_t)(a1), (a2), (struct o_102c2e6f_3 *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (double **)(uintptr_t)(a5))

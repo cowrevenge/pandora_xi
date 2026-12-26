@@ -1,20 +1,26 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101bc7b0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101bc7b0 */
+#define XI_TYPED
 #include "TextInputFiles_Set_101bc7b0.h"
 
-uint32_t TextInputFiles_Set(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3)
+uint32_t TextInputFiles_Set(struct o_101bc7b0_0 *self, uint32_t arg1, uint32_t arg2, uint32_t arg3)
 {
-if ((int32_t)arg2 >= 0) goto L_101bc7bd;
+    if (((int32_t)arg2) >= 0)
+    {
+        goto L_101bc7bd;
+    }
     return arg2 & 0xffffff00u;
-L_101bc7bd: ;
-    xi_st32(self + (8), (uint32_t)(arg2));
-    xi_st32(self + (16), (uint32_t)(arg2));
-    xi_st32(self + (4), (uint32_t)(arg1));
-    xi_st32(self + (12), (uint32_t)(arg1));
-    xi_st8(self + (20), (uint8_t)((uint8_t)arg3));
-    xi_st8(self + (21), (uint8_t)((uint8_t)(arg3 >> 8u)));
-    xi_st8(self + (22), (uint8_t)((uint8_t)(arg3 >> 0x10u)));
-    xi_st8(self + (23), (uint8_t)(arg3 >> 0x18u));
-    return (((arg3 & 0xffff0000u) | arg3 >> 0x10u) & 0xffffff00u) | 1u;
+L_101bc7bd:;
+    self->f_8 = arg2;
+    self->f_10 = arg2;
+    self->f_4 = arg1;
+    self->f_c = arg1;
+    self->f_14 = (uint8_t)((uint8_t)arg3);
+    self->f_15 = (uint8_t)((uint8_t)(arg3 >> 8u));
+    self->f_16 = (uint8_t)((uint8_t)(arg3 >> 0x10u));
+    self->f_17 = (uint8_t)(arg3 >> 0x18u);
+    return (((arg3 & 0xffff0000u) | (arg3 >> 0x10u)) & 0xffffff00u) | 1u;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define TextInputFiles_Set(a0, a1, a2, a3) TextInputFiles_Set((struct o_101bc7b0_0 *)(uintptr_t)(a0), (a1), (a2), (a3))

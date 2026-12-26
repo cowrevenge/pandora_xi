@@ -1,24 +1,24 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100facd0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100facd0 */
+#define XI_TYPED
 #include "gcZone_copy_block_small_100facd0.h"
 
-void gcZone_copy_block_small(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t eax, uint32_t *out_eax, uint32_t *out_ecx)
+void gcZone_copy_block_small(uint32_t param_1, uint32_t param_2, uintptr_t param_3, uint32_t eax, uintptr_t *out_eax, uint32_t *out_ecx)
 {
-*out_ecx = param_1;
-*out_eax = param_3;
-*out_ecx = 12u;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    const uint32_t cow_eax_base = (uint32_t)(param_3);   /* what the guest left in the rest of eax when it wrote only the low part */
-    int iVar1;
-    uint32_t puVar2;
+    *out_ecx = param_1;
+    *out_eax = param_3;
+    *out_ecx = 12u;
+    uintptr_t cow_eax_base = param_3;
+    uint32_t iVar1;
+    uintptr_t puVar2;
     puVar2 = (uint32_t)(param_1 + 0x3c409);
-      for (iVar1 = 0xc; param_3 = param_3 + 4u * (uint32_t)(1), iVar1 != 0; iVar1 = iVar1 + -1) {
-        xi_st32(XI_PTR(unsigned char *, puVar2) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_3) + (0))));
-        puVar2 = puVar2 + 4u * (uint32_t)(1);
-      }
-      *out_eax = (uint32_t)((cow_eax_base & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;
-/* COW_LIFTED END */
+    for (iVar1 = 0xc; (param_3 = param_3 + (4u * 1), iVar1 != 0); iVar1 = iVar1 + (-1))
+    {
+        *((uint32_t *)puVar2) = *((uint32_t *)param_3);
+        puVar2 = puVar2 + (4u * 1);
+    }
+    *out_eax = (uint32_t)(((uint32_t)cow_eax_base & 0xffffff00u) | (1 & 0xffu));
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define gcZone_copy_block_small(a0, a1, a2, a3, a4, a5) gcZone_copy_block_small((a0), (a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a4), (a5))

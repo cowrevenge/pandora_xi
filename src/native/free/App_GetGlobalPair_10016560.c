@@ -1,15 +1,12 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10016560.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10016560 */
+#define XI_TYPED
 #include "App_GetGlobalPair_10016560.h"
 
 uint32_t App_GetGlobalPair(uint32_t *dst1, uint32_t *dst2)
 {
-*(uint32_t *)((char *)(dst1) + 0u) = (uint32_t)((XI_GLOBAL(uint32_t, 0x10456A60u)));
-;
-    uint32_t result = (XI_GLOBAL(uint32_t, 0x10456C04u));
-    *(uint32_t *)((char *)(dst2) + 0u) = (uint32_t)(result);
-;
-
+    *dst1 = g_10456a60;
+    uint32_t result = g_10456c04;
+    *dst2 = result;
     return result;
     return 0u;
 }

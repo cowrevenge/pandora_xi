@@ -1,19 +1,14 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10134ef0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10134ef0 */
+#define XI_TYPED
 #include "CTkInspect_CTkInspect_OnInitialUpdatePrimitive_10134ef0.h"
 
-void CTkInspect_CTkInspect_OnInitialUpdatePrimitive(uint32_t *param_1)
+void CTkInspect_CTkInspect_OnInitialUpdatePrimitive(struct o_10134ef0_0 *param_1)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *(uint8_t *)((char *)(param_1) + 4u) = (uint8_t)(0);
-;
-      *(uint8_t *)((char *)(param_1) + 5u) = (uint8_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 8u) = (uint32_t)(0);
-;
-      return;
-/* COW_LIFTED END */
+    param_1->f_4 = (uint8_t)0;
+    param_1->f_5 = (uint8_t)0;
+    param_1->f_8 = 0;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkInspect_CTkInspect_OnInitialUpdatePrimitive(a0) CTkInspect_CTkInspect_OnInitialUpdatePrimitive((struct o_10134ef0_0 *)(uintptr_t)(a0))

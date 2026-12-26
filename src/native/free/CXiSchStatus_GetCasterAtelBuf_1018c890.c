@@ -1,41 +1,43 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1018c890.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1018c890 */
+#define XI_TYPED
 #include "CXiSchStatus_GetCasterAtelBuf_1018c890.h"
 
-uint32_t CXiSchStatus_GetCasterAtelBuf(unsigned char *self, uint32_t in_edx, uint32_t *out_edx)
+struct o_1018c890_eax *CXiSchStatus_GetCasterAtelBuf(struct o_1018c890_0 *self, uint32_t in_edx, uint32_t *out_edx)
 {
-uint32_t eax;
-    uint32_t ecx;
+    struct o_1018c890_eax *eax;
+    struct o_1018c890_ecx *ecx;
     uint32_t edx;
-
-    if (xi_ld32(self + (12)) == 0u)
+    if (self->f_c == 0)
     {
         edx = in_edx;
         goto L_1018c8b0;
     }
-    ecx = xi_ld32(self + (12));
-    if (xi_ld32(XI_PTR(unsigned char *, ecx) + (4)) == 0u)
+    ecx = self->f_c;
+    if (ecx->f_4 == 0)
     {
         edx = in_edx;
         goto L_1018c8b0;
     }
-    eax = xi_ld32(XI_PTR(unsigned char *, ecx) + (4));
-    if (xi_ld32(XI_PTR(unsigned char *, eax) + (0)) == 0u)
+    eax = ecx->f_4;
+    if (eax->f_0 == 0)
     {
         edx = in_edx;
         goto L_1018c8b0;
     }
-    eax = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
-    if (xi_ld32(XI_PTR(unsigned char *, eax) + (120)) == xi_ld32(XI_PTR(unsigned char *, ecx) + (8)))
+    eax = eax->f_0;
+    if (eax->f_78 == ecx->f_8)
     {
-        edx = xi_ld32(XI_PTR(unsigned char *, eax) + (120));
+        edx = eax->f_78;
         goto L_1018c8b2;
     }
-    edx = xi_ld32(XI_PTR(unsigned char *, eax) + (120));
-L_1018c8b0: ;
-    eax = 0u;
-L_1018c8b2: ;
+    edx = eax->f_78;
+L_1018c8b0:;
+    eax = 0;
+L_1018c8b2:;
     *out_edx = edx;
     return eax;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CXiSchStatus_GetCasterAtelBuf(a0, a1, a2) ((uint32_t)(uintptr_t)CXiSchStatus_GetCasterAtelBuf((struct o_1018c890_0 *)(uintptr_t)(a0), (a1), (a2)))

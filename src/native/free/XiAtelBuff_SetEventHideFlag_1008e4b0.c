@@ -1,12 +1,14 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1008e4b0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1008e4b0 */
+#define XI_TYPED
 #include "XiAtelBuff_SetEventHideFlag_1008e4b0.h"
 
-void XiAtelBuff_SetEventHideFlag(unsigned char *self, uint32_t arg1)
+void XiAtelBuff_SetEventHideFlag(struct o_1008e4b0_0 *self, uint32_t arg1)
 {
-uint32_t t1;
-
-    t1 = (arg1 & 1u) << 0x11u ^ (xi_ld32(self + (288)) & 0xfffdffffu);
-    xi_st32(self + (288), (uint32_t)(t1));
+    uint32_t t1;
+    t1 = ((arg1 & 1u) << 0x11u) ^ (self->f_120 & 0xfffdffffu);
+    self->f_120 = t1;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiAtelBuff_SetEventHideFlag(a0, a1) XiAtelBuff_SetEventHideFlag((struct o_1008e4b0_0 *)(uintptr_t)(a0), (a1))

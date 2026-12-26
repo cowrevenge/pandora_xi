@@ -1,12 +1,14 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100155d0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100155d0 */
+#define XI_TYPED
 #include "Camera_GetByte0B_100155d0.h"
 
-uint32_t Camera_GetByte0B()
+uintptr_t Camera_GetByte0B(void)
 {
-uint32_t eax = (XI_GLOBAL(uint32_t, 0x104568FCu));
-    eax = (eax & 0xFFFFFF00u) | (uint32_t)(uint8_t)xi_ld8(XI_PTR(unsigned char *, eax) + (11));
-
+    uintptr_t eax = g_104568fc;
+    eax = ((uint32_t)eax & 0xFFFFFF00u) | ((uint32_t)((uint8_t)((struct o_10014d20_ecx *)eax)->f_b_1));
     return eax;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define Camera_GetByte0B() ((uint32_t)(uintptr_t)Camera_GetByte0B())

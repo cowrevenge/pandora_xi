@@ -1,13 +1,12 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1013ab90.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1013ab90 */
+#define XI_TYPED
 #include "menu_itemyinf_fn_1013ab90_1013ab90.h"
 
-void menu_itemyinf_fn_1013ab90(uint32_t *out_eax)
+void menu_itemyinf_fn_1013ab90(struct o_1036fbb0 **out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *out_eax = (uint32_t)(0x1036fbb0u); return;
-/* COW_LIFTED END */
+    *out_eax = &g_1036fbb0;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define menu_itemyinf_fn_1013ab90(a0) menu_itemyinf_fn_1013ab90((struct o_1036fbb0 **)(uintptr_t)(a0))

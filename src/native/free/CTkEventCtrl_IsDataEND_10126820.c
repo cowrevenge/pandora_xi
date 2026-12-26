@@ -1,27 +1,29 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10126820.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10126820 */
+#define XI_TYPED
 #include "CTkEventCtrl_IsDataEND_10126820.h"
 
-uint32_t CTkEventCtrl_IsDataEND(unsigned char *self)
+uintptr_t CTkEventCtrl_IsDataEND(struct o_10126820_0 *self)
 {
-uint32_t eax;
-
-    if (xi_ld32(self + (28)) != 0u)
+    uintptr_t eax;
+    if (self->f_1c != 0)
     {
-        eax = xi_ld32(self + (28));
+        eax = self->f_1c;
         goto L_1012682a;
     }
-    eax = xi_ld32(self + (28));
-    return (eax & 0xffffff00u) | 1u;
-L_1012682a: ;
-    if (xi_ld32(XI_PTR(unsigned char *, eax) + (2088)) != 0u)
+    eax = self->f_1c;
+    return ((uint32_t)eax & 0xffffff00u) | 1u;
+L_1012682a:;
+    if (((struct o_10126820_eax *)eax)->f_828 != 0)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, eax) + (2088));
+        eax = ((struct o_10126820_eax *)eax)->f_828;
         goto L_10126837;
     }
-    eax = xi_ld32(XI_PTR(unsigned char *, eax) + (2088));
-    return (eax & 0xffffff00u) | 1u;
-L_10126837: ;
-    return (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, eax) + (0)) == 0u;
+    eax = ((struct o_10126820_eax *)eax)->f_828;
+    return ((uint32_t)eax & 0xffffff00u) | 1u;
+L_10126837:;
+    return ((uint32_t)eax & 0xffffff00u) | (((struct o_10126820_eax *)eax)->f_0 == 0u);
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkEventCtrl_IsDataEND(a0) ((uint32_t)(uintptr_t)CTkEventCtrl_IsDataEND((struct o_10126820_0 *)(uintptr_t)(a0)))

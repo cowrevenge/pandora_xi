@@ -1,11 +1,14 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e79d0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100e79d0 */
+#define XI_TYPED
 #include "game_compute_indirect_d_100e79d0.h"
 
-uint32_t game_compute_indirect_d(uint32_t param)
+uintptr_t game_compute_indirect_d(uintptr_t param)
 {
-uint32_t eax = param;
-    eax = (eax & 0xFFFF0000u) | (uint32_t)xi_ld8(XI_PTR(unsigned char *, eax) + (205));
+    uintptr_t eax = param;
+    eax = ((uint32_t)eax & 0xFFFF0000u) | ((uint32_t)((struct o_100e79d0_0 *)eax)->f_cd);
     return eax;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define game_compute_indirect_d(a0) ((uint32_t)(uintptr_t)game_compute_indirect_d((uintptr_t)(uintptr_t)(a0)))

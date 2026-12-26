@@ -329,7 +329,7 @@ def scan(say=None):
         f = r['facts']
         if f:
             n = sum(1 for i, (t, nm) in enumerate(f['params'])
-                    if ('P', e, i) in ptr and '*' not in t and not nm.startswith('pnx_'))
+                    if ('P', e, i) in ptr and '*' not in t and 'uintptr_t' not in t and not nm.startswith('pnx_'))
             n += sum(1 for g in f['globals'] if ('G', g) in ptr)
             n += sum(1 for s in f['fields'] if tuple(s) in narrow_f)
             if n:
@@ -345,12 +345,17 @@ def store():
 
 
 def totals(units_why, st):
-    gold = [e for e, v in st.items() if (v or {}).get('tier') == 'gold']
+    # a verdict from before a unit was rewritten in 64-bit is about the old text: it does not count until the judge
+    # has seen the new one
+    since = load(os.path.join(ROOT, 'notes', 'typed64.json'))
+    at = since.get('installed') or ''
+    old = set(e for e in (since.get('units') or {}) if str((st.get(e) or {}).get('ts') or '')[:19] < at)
+    gold = [e for e, v in st.items() if (v or {}).get('tier') == 'gold' and e not in old]
     true = set(e for e, w in units_why.items() if not w)
     tg = [e for e in gold if e in true]
     return {'total': TOTAL, 'units': len(units_why), 'true64': len(true), 'boxed': len(units_why) - len(true),
             'gold_true64': len(tg), 'trusted_true64': sum(1 for e in tg if st[e].get('verified')),
-            'gold_boxed': len(gold) - len(tg), 'judged': len(st)}
+            'gold_boxed': len(gold) - len(tg), 'judged': len(st), 'waiting_for_judge': len(old & true)}
 
 
 _MEMO = {'at': 0.0, 'why': None}
@@ -435,6 +440,7 @@ def report(say=print):
 def show(doc, say=print):
     say('  TRUE 64-BIT GOLD  %d of %d = %.2f%%   (%d survived the sabotage control)'
         % (doc['gold_true64'], doc['total'], 100.0 * doc['gold_true64'] / doc['total'], doc['trusted_true64']))
+    say('  rewritten in 64-bit, waiting for the judge: %d' % doc.get('waiting_for_judge', 0))
     say('  gold but boxed    %d   equal to the original, still 32-bit inside, not counted' % doc['gold_boxed'])
     say('  units             %d true 64-bit, %d boxed' % (doc['true64'], doc['boxed']))
     say('  what the boxed ones need (units; in brackets those that need only this):')

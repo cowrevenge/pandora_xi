@@ -1,18 +1,18 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100d2ef0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100d2ef0 */
+#define XI_TYPED
 #include "XiSkeletonActor_GetBattleInSchResId_100d2ef0.h"
 
-uint32_t XiSkeletonActor_GetBattleInSchResId(unsigned char *self)
+uint32_t XiSkeletonActor_GetBattleInSchResId(struct o_100d2ef0_0 *self)
 {
-int32_t eax = (int32_t)(int8_t)xi_ld8(self + (2172));
-
+    int32_t eax = (int32_t)((int8_t)self->f_87c);
     if (eax < 0)
     {
         eax = 0;
     }
-
     eax += 0x30;
-
-    return ((uint32_t)eax << 24) | 0x74756Fu;
+    return (eax << 24) | 0x74756Fu;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiSkeletonActor_GetBattleInSchResId(a0) XiSkeletonActor_GetBattleInSchResId((struct o_100d2ef0_0 *)(uintptr_t)(a0))

@@ -111,6 +111,9 @@ def _align_call(shim, fname, header_text):
     Returns (new_shim, record) or (None, why). This is the whole rule; a shim may contain several such calls
     (its own row's entry point, and the installed callees it forwards to), and every one of them is marshalling.
     """
+    if 'XI_TYPED' in (header_text or ''):
+        # a true 64-bit unit: its header carries a macro that takes the old argument list, so the call is right
+        return None, 'typed header'
     try:
         if not shim or not header_text or not fname:
             return None, 'missing input'

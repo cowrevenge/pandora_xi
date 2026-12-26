@@ -1,15 +1,13 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101a1e10.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101a1e10 */
+#define XI_TYPED
 #include "FsMacroContainer_FsMacroContainer_store_members_101a1e10.h"
 
-void FsMacroContainer_FsMacroContainer_store_members(uint32_t *param_1, uint32_t *out_eax)
+void FsMacroContainer_FsMacroContainer_store_members(struct o_101a1e10_0 *param_1, uint32_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *(uint32_t *)((char *)(param_1) + 8644u) = (uint32_t)(0xffffffff);
-;
-      *out_eax = (uint32_t)(1); return;
-/* COW_LIFTED END */
+    param_1->f_21c4 = 0xffffffff;
+    *out_eax = 1;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsMacroContainer_FsMacroContainer_store_members(a0, a1) FsMacroContainer_FsMacroContainer_store_members((struct o_101a1e10_0 *)(uintptr_t)(a0), (a1))

@@ -1,22 +1,16 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100c31f0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100c31f0 */
+#define XI_TYPED
 #include "XiAtelMess_list_init_100c31f0.h"
 
-void XiAtelMess_list_init(uint32_t *param_1, uint32_t *out_eax, uint32_t *out_ecx)
+void XiAtelMess_list_init(struct o_100c31f0_0 *param_1, uint32_t *out_eax, uint32_t *out_ecx)
 {
-*out_eax = (*out_ecx);
-*out_ecx = 0u;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 4u) = (uint32_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 8u) = (uint32_t)(0);
-;
-      return;
-/* COW_LIFTED END */
+    *out_eax = *out_ecx;
+    *out_ecx = 0u;
+    param_1->f_0 = 0;
+    param_1->f_4 = 0;
+    param_1->f_8 = 0;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiAtelMess_list_init(a0, a1, a2) XiAtelMess_list_init((struct o_100c31f0_0 *)(uintptr_t)(a0), (a1), (a2))

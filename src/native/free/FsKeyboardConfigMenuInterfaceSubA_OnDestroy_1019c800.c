@@ -1,19 +1,21 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1019c800.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1019c800 */
+#define XI_TYPED
 #include "FsKeyboardConfigMenuInterfaceSubA_OnDestroy_1019c800.h"
 
-uint32_t FsKeyboardConfigMenuInterfaceSubA_OnDestroy(unsigned char *self, uint32_t field8, uint32_t stack_byte, uint32_t *out_edx)
+uint32_t FsKeyboardConfigMenuInterfaceSubA_OnDestroy(struct o_1019c800_0 *self, uint32_t field8, uint32_t stack_byte, uint32_t *out_edx)
 {
-if (field8 == 0u)
+    if (field8 == 0u)
     {
-        xi_st8(self + (40), (uint8_t)(0u));
-        *out_edx = (*out_edx);
+        self->f_28 = (uint8_t)0u;
+        *out_edx = *out_edx;
         return 0u;
     }
-
-    const uint32_t eax = (field8 & 0xFFFFFF00u) | (uint8_t)stack_byte;
-    xi_st8(self + (40), (uint8_t)((uint8_t)eax));
-    *out_edx = (*out_edx);
+    uint32_t eax = (field8 & 0xFFFFFF00u) | ((uint8_t)stack_byte);
+    self->f_28 = (uint8_t)((uint8_t)eax);
+    *out_edx = *out_edx;
     return eax;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsKeyboardConfigMenuInterfaceSubA_OnDestroy(a0, a1, a2, a3) FsKeyboardConfigMenuInterfaceSubA_OnDestroy((struct o_1019c800_0 *)(uintptr_t)(a0), (a1), (a2), (a3))

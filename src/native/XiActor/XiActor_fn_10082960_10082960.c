@@ -1,16 +1,17 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10082960.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10082960 */
+#define XI_TYPED
 #include "XiActor_fn_10082960_10082960.h"
 
-void XiActor_fn_10082960(uint32_t *param_1, uint32_t *out_eax)
+void XiActor_fn_10082960(struct o_10082960_0 *param_1, uint32_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    if ((((int32_t)((*(uint32_t *)((char *)(param_1) + 164u))) < (int32_t)(0x52))) || (((int32_t)(0x52) < (int32_t)((*(uint32_t *)((char *)(param_1) + 164u)))))) {
-        *out_eax = (uint32_t)(0); return;
-      }
-      *out_eax = (uint32_t)(1); return;
-/* COW_LIFTED END */
+    if ((((int32_t)param_1->f_a4) < ((int32_t)0x52)) || (((int32_t)0x52) < ((int32_t)param_1->f_a4)))
+    {
+        *out_eax = 0;
+        return;
+    }
+    *out_eax = 1;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiActor_fn_10082960(a0, a1) XiActor_fn_10082960((struct o_10082960_0 *)(uintptr_t)(a0), (a1))

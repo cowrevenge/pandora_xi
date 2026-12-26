@@ -1,15 +1,16 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101938d0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101938d0 */
+#define XI_TYPED
 #include "TextInputFiles_TestBit_101938d0.h"
 
-uint32_t TextInputFiles_TestBit(uint32_t value, uint32_t shift, uint32_t edx_in, uint32_t *out_edx)
+uint32_t TextInputFiles_TestBit(uintptr_t value, uint32_t shift, uintptr_t edx_in, uintptr_t *out_edx)
 {
-uint32_t eax = 1u << (shift & 31u);
-    uint32_t al = ((value & eax) != 0u) ? 1u : 0u;
-
+    uint32_t eax = 1u << (shift & 31u);
+    uint32_t al = (((uint32_t)value & eax) != 0u) ? 1u : 0u;
     eax = (eax & 0xFFFFFF00u) | al;
-
     *out_edx = edx_in;
     return eax;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define TextInputFiles_TestBit(a0, a1, a2, a3) TextInputFiles_TestBit((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

@@ -1,15 +1,13 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1026d2eb.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1026d2eb */
+#define XI_TYPED
 #include "ntTcpClient_compute_helper_1026d2eb.h"
 
-void ntTcpClient_compute_helper(uint32_t param_1, uint32_t *out_eax)
+void ntTcpClient_compute_helper(struct o_1026d2eb_0 *param_1, struct o_1026d2eb_0 **out_eax)
 {
-*out_eax = param_1;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *out_eax = (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (65620))); return;
-/* COW_LIFTED END */
+    *out_eax = param_1;
+    *out_eax = param_1->f_10054;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define ntTcpClient_compute_helper(a0, a1) ntTcpClient_compute_helper((struct o_1026d2eb_0 *)(uintptr_t)(a0), (struct o_1026d2eb_0 **)(uintptr_t)(a1))

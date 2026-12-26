@@ -1,13 +1,12 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10273380.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10273380 */
+#define XI_TYPED
 #include "game_get_global_indirect_i_10273380.h"
 
-void game_get_global_indirect_i(uint32_t *out_eax)
+void game_get_global_indirect_i(uintptr_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *out_eax = (uint32_t)((XI_GLOBAL(uint32_t, 0x1099b0f4u))); return;
-/* COW_LIFTED END */
+    *out_eax = g_1099b0f4;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define game_get_global_indirect_i(a0) game_get_global_indirect_i((uintptr_t *)(uintptr_t)(a0))

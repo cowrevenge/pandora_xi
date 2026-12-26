@@ -1,31 +1,28 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102d7919.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102d7919 */
+#define XI_TYPED
 #include "c_D3DXMatrixScaling_102d7919.h"
 
-void c_D3DXMatrixScaling(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t *out_eax)
+void c_D3DXMatrixScaling(struct o_102d7919_0 *param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, struct o_102d7919_0 **out_eax)
 {
-*out_eax = param_1;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    xi_st32(XI_PTR(unsigned char *, param_1) + (56), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(param_2));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (52), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (20), (uint32_t)(param_3));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (48), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (40), (uint32_t)(param_4));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (44), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (36), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (32), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (28), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (24), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (16), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (12), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (8), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (4), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (60), (uint32_t)(0x3f800000));
-      return;
-/* COW_LIFTED END */
+    *out_eax = param_1;
+    param_1->f_38 = 0;
+    param_1->f_0 = param_2;
+    param_1->f_34 = 0;
+    param_1->f_14 = param_3;
+    param_1->f_30 = 0;
+    param_1->f_28 = param_4;
+    param_1->f_2c = 0;
+    param_1->f_24 = 0;
+    param_1->f_20 = 0;
+    param_1->f_1c = 0;
+    param_1->f_18 = 0;
+    param_1->f_10 = 0;
+    param_1->f_c = 0;
+    param_1->f_8 = 0;
+    param_1->f_4 = 0;
+    param_1->f_3c = 0x3f800000;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define c_D3DXMatrixScaling(a0, a1, a2, a3, a4) c_D3DXMatrixScaling((struct o_102d7919_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (struct o_102d7919_0 **)(uintptr_t)(a4))

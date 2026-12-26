@@ -1,21 +1,15 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10212100.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10212100 */
+#define XI_TYPED
 #include "quest_number_format_reset_10212100.h"
 
-void quest_number_format_reset(uint32_t *param_1)
+void quest_number_format_reset(struct o_10212100_0 *param_1)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *(uint8_t *)((char *)(param_1) + 40u) = (uint8_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 32u) = (uint32_t)(0xffffffff);
-;
-      *(uint32_t *)((char *)(param_1) + 36u) = (uint32_t)(0xffffffff);
-;
-      *(uint8_t *)((char *)(param_1) + 41u) = (uint8_t)(uintptr_t)((*(uint8_t *)((char *)(param_1) + 41u)) & 0xfe);
-;
-      return;
-/* COW_LIFTED END */
+    param_1->f_28 = (uint8_t)0;
+    param_1->f_20 = 0xffffffff;
+    param_1->f_24 = 0xffffffff;
+    param_1->f_29 = (uint8_t)((uint32_t)(param_1->f_29 & 0xfe));
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define quest_number_format_reset(a0) quest_number_format_reset((struct o_10212100_0 *)(uintptr_t)(a0))

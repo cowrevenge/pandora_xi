@@ -1,15 +1,12 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10043dd0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10043dd0 */
+#define XI_TYPED
 #include "DynVBCtor_ToggleByte45_10043dd0.h"
 
-void DynVBCtor_ToggleByte45(uint32_t *param_1)
+void DynVBCtor_ToggleByte45(struct o_10043dd0_0 *param_1)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *(uint8_t *)((char *)(param_1) + 69u) = (uint8_t)(uintptr_t)('\x01' - (*(uint8_t *)((char *)(param_1) + 69u)));
-;
-      return;
-/* COW_LIFTED END */
+    param_1->f_45 = (uint8_t)((uint32_t)('\x01' - param_1->f_45));
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define DynVBCtor_ToggleByte45(a0) DynVBCtor_ToggleByte45((struct o_10043dd0_0 *)(uintptr_t)(a0))

@@ -1,45 +1,27 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1001bbb0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1001bbb0 */
+#define XI_TYPED
 #include "KzAfterImage_KzAfterImage_shift_trail_history_1001bbb0.h"
 
-void KzAfterImage_KzAfterImage_shift_trail_history(uint32_t *param_1)
+void KzAfterImage_KzAfterImage_shift_trail_history(struct o_1001bbb0_0 *param_1)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *(uint32_t *)((char *)(param_1) + 5184u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 5200u)));
-;
-      *(uint32_t *)((char *)(param_1) + 5188u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 5204u)));
-;
-      *(uint32_t *)((char *)(param_1) + 5192u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 5208u)));
-;
-      *(uint32_t *)((char *)(param_1) + 5196u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 5212u)));
-;
-      *(uint32_t *)((char *)(param_1) + 5232u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 5248u)));
-;
-      *(uint32_t *)((char *)(param_1) + 5236u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 5252u)));
-;
-      *(uint32_t *)((char *)(param_1) + 5240u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 5256u)));
-;
-      *(uint32_t *)((char *)(param_1) + 5244u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 5260u)));
-;
-      *(uint32_t *)((char *)(param_1) + 5200u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 5216u)));
-;
-      *(uint32_t *)((char *)(param_1) + 5204u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 5220u)));
-;
-      *(uint32_t *)((char *)(param_1) + 5208u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 5224u)));
-;
-      *(uint32_t *)((char *)(param_1) + 5212u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 5228u)));
-;
-      *(uint32_t *)((char *)(param_1) + 5248u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 5264u)));
-;
-      *(uint32_t *)((char *)(param_1) + 5252u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 5268u)));
-;
-      *(uint32_t *)((char *)(param_1) + 5256u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 5272u)));
-;
-      *(uint32_t *)((char *)(param_1) + 5260u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 5276u)));
-;
-      return;
-/* COW_LIFTED END */
+    param_1->f_1440 = param_1->f_1450;
+    param_1->f_1444 = param_1->f_1454;
+    param_1->f_1448 = param_1->f_1458;
+    param_1->f_144c = param_1->f_145c;
+    param_1->f_1470 = param_1->f_1480;
+    param_1->f_1474 = param_1->f_1484;
+    param_1->f_1478 = param_1->f_1488;
+    param_1->f_147c = param_1->f_148c;
+    param_1->f_1450 = param_1->f_1460;
+    param_1->f_1454 = param_1->f_1464;
+    param_1->f_1458 = param_1->f_1468;
+    param_1->f_145c = param_1->f_146c;
+    param_1->f_1480 = param_1->f_1490;
+    param_1->f_1484 = param_1->f_1494;
+    param_1->f_1488 = param_1->f_1498;
+    param_1->f_148c = param_1->f_149c;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define KzAfterImage_KzAfterImage_shift_trail_history(a0) KzAfterImage_KzAfterImage_shift_trail_history((struct o_1001bbb0_0 *)(uintptr_t)(a0))

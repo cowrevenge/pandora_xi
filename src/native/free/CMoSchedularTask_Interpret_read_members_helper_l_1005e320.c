@@ -1,10 +1,13 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1005e320.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1005e320 */
+#define XI_TYPED
 #include "CMoSchedularTask_Interpret_read_members_helper_l_1005e320.h"
 
-uint32_t CMoSchedularTask_Interpret_read_members_helper_l(unsigned char *self)
+uint32_t CMoSchedularTask_Interpret_read_members_helper_l(struct o_1005e320_0 *self)
 {
-const uint32_t ptr = xi_ld32(self + (12));
-return (uint32_t)(uintptr_t)((uint32_t)(int32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, ptr) + (30)));
+    struct o_1005e320_ptr *ptr = self->f_c;
+    return (uint32_t)((uint32_t)((uint32_t)((int32_t)((int16_t)ptr->f_1e))));
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CMoSchedularTask_Interpret_read_members_helper_l(a0) CMoSchedularTask_Interpret_read_members_helper_l((struct o_1005e320_0 *)(uintptr_t)(a0))

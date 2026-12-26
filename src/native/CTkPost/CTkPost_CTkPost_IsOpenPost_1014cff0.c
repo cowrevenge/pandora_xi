@@ -1,12 +1,14 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1014cff0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1014cff0 */
+#define XI_TYPED
 #include "CTkPost_CTkPost_IsOpenPost_1014cff0.h"
 
-uint32_t CTkPost_CTkPost_IsOpenPost(struct CTkPost *self, uint32_t eax)
+uint32_t CTkPost_CTkPost_IsOpenPost(struct x_CTkPost *self, uint32_t eax)
 {
     uint32_t val = 0u;
-val = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((self->m_PostPhase)));
-    /* setne al: sets al to 1 if val != 0, else 0; upper 24 bits of eax remain as loaded */
+    val = self->m_PostPhase;
     return (val & 0xFFFFFF00u) | ((val != 0u) ? 1u : 0u);
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkPost_CTkPost_IsOpenPost(a0, a1) CTkPost_CTkPost_IsOpenPost((struct x_CTkPost *)(uintptr_t)(a0), (a1))

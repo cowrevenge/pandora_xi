@@ -1,17 +1,19 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1000d3e0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1000d3e0 */
+#define XI_TYPED
 #include "CEnv_CEnv_wraps_cpu_detect_vendor_1000d3e0.h"
 #include "CEnv_CEnv_UpdateStereoMode_wrapper_1000d600.h"
 #include "cpu_detect_vendor_1000d400.h"
 
-void CEnv_CEnv_wraps_cpu_detect_vendor(struct CEnv *self, uint32_t saved_esi, uint32_t *out_ecx, uint32_t *out_esi)
+void CEnv_CEnv_wraps_cpu_detect_vendor(struct x_CEnv *self, struct x_CEnv *saved_esi, struct x_CEnv **out_ecx, struct x_CEnv **out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
+    struct x_CEnv *pnx_callee_eax = 0;
     uint32_t pnx_callee_edx = 0u;
-*out_esi = (uint32_t)(uintptr_t)(self);
-    cpu_detect_vendor(XI_PTRP(unsigned char *, self), &pnx_callee_edx);
-
+    *out_esi = self;
+    cpu_detect_vendor(self, &pnx_callee_edx);
     *out_esi = saved_esi;
-    *out_ecx = (uint32_t)(uintptr_t)(self);
-    (CEnv_CEnv_UpdateStereoMode_wrapper((uint32_t)(uintptr_t)(self), &pnx_callee_eax, &pnx_callee_edx), pnx_callee_eax);
+    *out_ecx = self;
+    (CEnv_CEnv_UpdateStereoMode_wrapper(self, &pnx_callee_eax, &pnx_callee_edx), pnx_callee_eax);
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CEnv_CEnv_wraps_cpu_detect_vendor(a0, a1, a2, a3) CEnv_CEnv_wraps_cpu_detect_vendor((struct x_CEnv *)(uintptr_t)(a0), (struct x_CEnv *)(uintptr_t)(a1), (struct x_CEnv **)(uintptr_t)(a2), (struct x_CEnv **)(uintptr_t)(a3))

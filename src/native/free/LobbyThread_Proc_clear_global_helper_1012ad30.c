@@ -1,15 +1,9 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1012ad30.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1012ad30 */
+#define XI_TYPED
 #include "LobbyThread_Proc_clear_global_helper_1012ad30.h"
 
-void LobbyThread_Proc_clear_global_helper()
+void LobbyThread_Proc_clear_global_helper(void)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    XI_GLOBAL(uint32_t, 0x10578175u) = (uint32_t)(0);
-;
-      return;
-/* COW_LIFTED END */
+    g_10578174.f_1_4 = 0;
+    return;
 }

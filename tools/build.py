@@ -130,7 +130,9 @@ SUPPORT = [os.path.join(ROOT, 'runtime', 'xi_image.c'),
            # pnx_tail_dll.c) and every pnxm_*_impl installable (defined in pnxm_product.c, whose
            # header says the standalone x64 DLL links it). They must ride the list, not memory.
            os.path.join(ROOT, 'runtime', 'pnx_tail_dll.c'),
-           os.path.join(ROOT, 'runtime', 'pnxm_product.c')]
+           os.path.join(ROOT, 'runtime', 'pnxm_product.c'),
+           # the variables of the true 64-bit units (tools/type64)
+           os.path.join(ROOT, 'types', 'globals64.c')]
 
 
 def support_objs(arch):

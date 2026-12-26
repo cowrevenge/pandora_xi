@@ -1,35 +1,34 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1025d650.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1025d650 */
+#define XI_TYPED
 #include "FontGlyphCache_find_oldest_tile_1025d650.h"
 
-uint32_t FontGlyphCache_find_oldest_tile(unsigned char *self)
+uint32_t FontGlyphCache_find_oldest_tile(struct o_1025d650_0 *self)
 {
-uint32_t eax;
+    uint32_t eax;
     uint32_t ebx;
-    uint32_t ecx;
+    uintptr_t ecx;
     uint32_t edi;
     uint32_t edx;
     uint32_t esi;
-
-    if ((int32_t)(xi_ld32(self + (56)) * xi_ld32(self + (56))) <= 0)
+    if (((int32_t)(self->f_38 * self->f_38)) <= 0)
     {
         eax = 0xffffffffu;
     }
     else
     {
-        edx = xi_ld32(self + (56)) * xi_ld32(self + (56));
-        ebx = xi_ld32(self + (76));
+        edx = self->f_38 * self->f_38;
+        ebx = self->f_4c;
         eax = 0xffffffffu;
-        ecx = xi_ld32(self + (68)) + 0x1cu;
+        ecx = self->f_44 + 0x1cu;
         esi = 0u;
-L_1025d66b: ;
-        if ((int32_t)xi_ld32(XI_PTR(unsigned char *, ecx) + (0)) < (int32_t)ebx)
+    L_1025d66b:;
+        if (((int32_t)(*((uint32_t *)ecx))) < ((int32_t)ebx))
         {
-            edi = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
+            edi = *((uint32_t *)ecx);
             eax = esi;
             ebx = edi;
         }
-        if ((int32_t)(esi + 1u) < (int32_t)edx)
+        if (((int32_t)(esi + 1u)) < ((int32_t)edx))
         {
             ecx = ecx + 0x24u;
             esi = esi + 1u;
@@ -39,3 +38,6 @@ L_1025d66b: ;
     return eax;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FontGlyphCache_find_oldest_tile(a0) FontGlyphCache_find_oldest_tile((struct o_1025d650_0 *)(uintptr_t)(a0))

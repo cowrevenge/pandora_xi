@@ -1,17 +1,13 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10026fd0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10026fd0 */
+#define XI_TYPED
 #include "Vec2_Add_10026fd0.h"
 
-void Vec2_Add(uint32_t *param_1, uint32_t *param_2, uint32_t *param_3)
+void Vec2_Add(struct o_10026fd0_0 *param_1, struct o_10026fd0_1 *param_2, struct o_10026fd0_2 *param_3)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *(float *)((char *)(param_1) + 0u) = (*(float *)((char *)(param_2) + 0u)) + (*(float *)((char *)(param_3) + 0u));
-;
-      *(float *)((char *)(param_1) + 4u) = (*(float *)((char *)(param_2) + 4u)) + (*(float *)((char *)(param_3) + 4u));
-;
-      return;
-/* COW_LIFTED END */
+    param_1->f_0 = param_2->f_0 + param_3->f_0;
+    param_1->f_4 = param_2->f_4 + param_3->f_4;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define Vec2_Add(a0, a1, a2) Vec2_Add((struct o_10026fd0_0 *)(uintptr_t)(a0), (struct o_10026fd0_1 *)(uintptr_t)(a1), (struct o_10026fd0_2 *)(uintptr_t)(a2))

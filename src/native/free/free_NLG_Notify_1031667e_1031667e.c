@@ -1,13 +1,16 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1031667e.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1031667e */
+#define XI_TYPED
 #include "free_NLG_Notify_1031667e_1031667e.h"
 
-void free_NLG_Notify_1031667e(uint32_t eax, uint32_t *ebp)
+void free_NLG_Notify_1031667e(uint32_t eax, struct o_1031667e_1 *ebp)
 {
     uint32_t v = 0u;
-const uint32_t base = 0x103D0370u;
-    v = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(ebp) + 8u))));
-    xi_st32(XI_PTR(unsigned char *, base) + (8), (uint32_t)(v));
-    xi_st32(XI_PTR(unsigned char *, base) + (4), (uint32_t)(eax));
-    xi_st32(XI_PTR(unsigned char *, base) + (12), (uint32_t)(uintptr_t)(ebp));
+    struct o_103d0370 *base = &g_103d0370;
+    v = ebp->f_8;
+    base->f_8 = v;
+    base->f_4 = eax;
+    base->f_c = ebp;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define free_NLG_Notify_1031667e(a0, a1) free_NLG_Notify_1031667e((a0), (struct o_1031667e_1 *)(uintptr_t)(a1))

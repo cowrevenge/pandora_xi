@@ -1,14 +1,14 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10296480.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10296480 */
+#define XI_TYPED
 #include "SqMatrixSet_copy_block_small_10296480.h"
 
-uint32_t SqMatrixSet_copy_block_small(uint32_t dst, uint32_t src, uint32_t in_df, uint32_t in_eax, uint32_t *out_ecx)
+uint32_t SqMatrixSet_copy_block_small(uintptr_t dst, uintptr_t src, uint32_t in_df, uint32_t in_eax, uint32_t *out_ecx)
 {
-if (in_df)
+    if (in_df)
     {
         for (uint32_t i = 0u; i < 9u; ++i)
         {
-            xi_st32(XI_PTR(unsigned char *, dst) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, src) + (0))));
+            *((uint32_t *)dst) = *((uint32_t *)src);
             dst -= 4u;
             src -= 4u;
         }
@@ -17,13 +17,15 @@ if (in_df)
     {
         for (uint32_t i = 0u; i < 9u; ++i)
         {
-            xi_st32(XI_PTR(unsigned char *, dst) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, src) + (0))));
+            *((uint32_t *)dst) = *((uint32_t *)src);
             dst += 4u;
             src += 4u;
         }
     }
-
     *out_ecx = 0u;
     return in_eax;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define SqMatrixSet_copy_block_small(a0, a1, a2, a3, a4) SqMatrixSet_copy_block_small((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4))

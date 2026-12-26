@@ -1,12 +1,14 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10162ef0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10162ef0 */
+#define XI_TYPED
 #include "CTkDrawMessageWindow_recalcStringNeckTime_toMAX_10162ef0.h"
 
-void CTkDrawMessageWindow_recalcStringNeckTime_toMAX(unsigned char *self)
+void CTkDrawMessageWindow_recalcStringNeckTime_toMAX(struct o_10162e00_0 *self)
 {
-const uint32_t a = (uint32_t)(int32_t)(int16_t)xi_ld16(self + (84));
-    const uint32_t b = (uint32_t)(int32_t)(int16_t)xi_ld16(self + (78));
-    const uint32_t product = (uint32_t)(a * b);
-
-    xi_st32(self + (52), (uint32_t)(product));
+    uint32_t a = (uint32_t)((int32_t)((int16_t)self->f_54));
+    uint32_t b = (uint32_t)((int32_t)((int16_t)self->f_4e));
+    uint32_t product = (uint32_t)(a * b);
+    self->f_34 = product;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkDrawMessageWindow_recalcStringNeckTime_toMAX(a0) CTkDrawMessageWindow_recalcStringNeckTime_toMAX((struct o_10162e00_0 *)(uintptr_t)(a0))

@@ -1,15 +1,17 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1003df90.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1003df90 */
+#define XI_TYPED
 #include "WorkKeyTimeRot_logic_routine_1003df90.h"
 
-void WorkKeyTimeRot_logic_routine(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t *out_edx)
+void WorkKeyTimeRot_logic_routine(struct o_1003df90_0 *self, uint32_t *arg1, struct o_1003df90_2 *arg2, uint32_t in_edx, uint32_t *out_edx)
 {
-uint32_t t1;
+    uint32_t t1;
     uint32_t t2;
-
-    t1 = (((xi_ld8(XI_PTR(unsigned char *, arg2) + (2)) + xi_ld8(self + (2))) << 0x10u | (uint8_t)(xi_ld8(XI_PTR(unsigned char *, arg2) + (1)) + xi_ld8(self + (1))) << 8u | (uint8_t)(xi_ld8(XI_PTR(unsigned char *, arg2) + (0)) + xi_ld8(self + (0)))) & 0xffffffu) | (uint8_t)(xi_ld8(XI_PTR(unsigned char *, arg2) + (3)) + xi_ld8(self + (3))) << 0x18u;
-    t2 = xi_ld8(self + (3));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(t1));
+    t1 = (((((arg2->f_2 + self->f_2) << 0x10u) | (((uint8_t)(arg2->f_1 + self->f_1)) << 8u)) | ((uint8_t)(arg2->f_0 + self->f_0))) & 0xffffffu) | (((uint8_t)(arg2->f_3 + self->f_3)) << 0x18u);
+    t2 = self->f_3;
+    *arg1 = t1;
     *out_edx = (in_edx & 0xffffff00u) | t2;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define WorkKeyTimeRot_logic_routine(a0, a1, a2, a3, a4) WorkKeyTimeRot_logic_routine((struct o_1003df90_0 *)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (struct o_1003df90_2 *)(uintptr_t)(a2), (a3), (a4))

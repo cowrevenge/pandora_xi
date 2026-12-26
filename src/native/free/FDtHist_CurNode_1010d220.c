@@ -1,24 +1,28 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1010d220.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1010d220 */
+#define XI_TYPED
 #include "FDtHist_CurNode_1010d220.h"
 
-void FDtHist_CurNode(uint32_t *param_1, uint32_t *out_eax)
+void FDtHist_CurNode(struct o_1010a4d0_p *param_1, uintptr_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t piVar1;
+    struct o_1010d220_piVar1 *piVar1;
     uint32_t uVar2;
-    uVar2 = (uint32_t)(uintptr_t)((uint32_t)(*(uint16_t *)((char *)(param_1) + 68u)));
-      if (uVar2 < (*(uint16_t *)((char *)(param_1) + 42u))) {
-    piVar1 = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 52u)));
-        for (; uVar2 != 0; uVar2 = uVar2 - 1) {
-          piVar1 = (uint32_t)xi_ld32(XI_PTR(unsigned char *, piVar1) + (8));
+    uVar2 = (uint32_t)((uint32_t)((uint32_t)param_1->f_44));
+    if (uVar2 < param_1->f_2a)
+    {
+        piVar1 = param_1->f_34;
+        for (; uVar2 != 0; uVar2 = uVar2 - 1)
+        {
+            piVar1 = piVar1->f_8;
         }
-        if (xi_ld32(XI_PTR(unsigned char *, piVar1) + (0)) != 0) {
-          *out_eax = (uint32_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, piVar1) + (0))) + (4))); return;
+        if (piVar1->f_0 != 0)
+        {
+            *out_eax = piVar1->f_0->f_4;
+            return;
         }
-      }
-      *out_eax = (uint32_t)(((*out_eax) & 0xffff0000u) | ((uint32_t)(0) & 0xffffu)); return;
-/* COW_LIFTED END */
+    }
+    *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffff0000u) | (0 & 0xffffu));
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FDtHist_CurNode(a0, a1) FDtHist_CurNode((struct o_1010a4d0_p *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

@@ -1,45 +1,27 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10280020.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10280020 */
+#define XI_TYPED
 #include "SqhiNode_do_sq_matrix44_copy_shared_step_10280020.h"
 
-void SqhiNode_do_sq_matrix44_copy_shared_step(uint32_t *param_1, uint32_t *param_2, uint32_t *param_3)
+void SqhiNode_do_sq_matrix44_copy_shared_step(struct o_10280020_0 *param_1, struct o_10280020_1 *param_2, struct o_10280020_2 *param_3)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *(float *)((char *)(param_1) + 0u) = (*(float *)((char *)(param_2) + 0u)) - (*(float *)((char *)(param_3) + 0u));
-;
-      *(float *)((char *)(param_1) + 4u) = (*(float *)((char *)(param_2) + 4u)) - (*(float *)((char *)(param_3) + 4u));
-;
-      *(float *)((char *)(param_1) + 8u) = (*(float *)((char *)(param_2) + 8u)) - (*(float *)((char *)(param_3) + 8u));
-;
-      *(float *)((char *)(param_1) + 12u) = (*(float *)((char *)(param_2) + 12u)) - (*(float *)((char *)(param_3) + 12u));
-;
-      *(float *)((char *)(param_1) + 16u) = (*(float *)((char *)(param_2) + 16u)) - (*(float *)((char *)(param_3) + 16u));
-;
-      *(float *)((char *)(param_1) + 20u) = (*(float *)((char *)(param_2) + 20u)) - (*(float *)((char *)(param_3) + 20u));
-;
-      *(float *)((char *)(param_1) + 24u) = (*(float *)((char *)(param_2) + 24u)) - (*(float *)((char *)(param_3) + 24u));
-;
-      *(float *)((char *)(param_1) + 28u) = (*(float *)((char *)(param_2) + 28u)) - (*(float *)((char *)(param_3) + 28u));
-;
-      *(float *)((char *)(param_1) + 32u) = (*(float *)((char *)(param_2) + 32u)) - (*(float *)((char *)(param_3) + 32u));
-;
-      *(float *)((char *)(param_1) + 36u) = (*(float *)((char *)(param_2) + 36u)) - (*(float *)((char *)(param_3) + 36u));
-;
-      *(float *)((char *)(param_1) + 40u) = (*(float *)((char *)(param_2) + 40u)) - (*(float *)((char *)(param_3) + 40u));
-;
-      *(float *)((char *)(param_1) + 44u) = (*(float *)((char *)(param_2) + 44u)) - (*(float *)((char *)(param_3) + 44u));
-;
-      *(float *)((char *)(param_1) + 48u) = (*(float *)((char *)(param_2) + 48u)) - (*(float *)((char *)(param_3) + 48u));
-;
-      *(float *)((char *)(param_1) + 52u) = (*(float *)((char *)(param_2) + 52u)) - (*(float *)((char *)(param_3) + 52u));
-;
-      *(float *)((char *)(param_1) + 56u) = (*(float *)((char *)(param_2) + 56u)) - (*(float *)((char *)(param_3) + 56u));
-;
-      *(float *)((char *)(param_1) + 60u) = (*(float *)((char *)(param_2) + 60u)) - (*(float *)((char *)(param_3) + 60u));
-;
-      return;
-/* COW_LIFTED END */
+    param_1->f_0 = param_2->f_0 - param_3->f_0;
+    param_1->f_4 = param_2->f_4 - param_3->f_4;
+    param_1->f_8 = param_2->f_8 - param_3->f_8;
+    param_1->f_c = param_2->f_c - param_3->f_c;
+    param_1->f_10 = param_2->f_10 - param_3->f_10;
+    param_1->f_14 = param_2->f_14 - param_3->f_14;
+    param_1->f_18 = param_2->f_18 - param_3->f_18;
+    param_1->f_1c = param_2->f_1c - param_3->f_1c;
+    param_1->f_20 = param_2->f_20 - param_3->f_20;
+    param_1->f_24 = param_2->f_24 - param_3->f_24;
+    param_1->f_28 = param_2->f_28 - param_3->f_28;
+    param_1->f_2c = param_2->f_2c - param_3->f_2c;
+    param_1->f_30 = param_2->f_30 - param_3->f_30;
+    param_1->f_34 = param_2->f_34 - param_3->f_34;
+    param_1->f_38 = param_2->f_38 - param_3->f_38;
+    param_1->f_3c = param_2->f_3c - param_3->f_3c;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define SqhiNode_do_sq_matrix44_copy_shared_step(a0, a1, a2) SqhiNode_do_sq_matrix44_copy_shared_step((struct o_10280020_0 *)(uintptr_t)(a0), (struct o_10280020_1 *)(uintptr_t)(a1), (struct o_10280020_2 *)(uintptr_t)(a2))

@@ -1,36 +1,36 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10071e90.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10071e90 */
+#define XI_TYPED
 #include "YmResource_AddRef_10071e90.h"
 
-void YmResource_AddRef(uint32_t param_1, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t *out_eax, uint32_t *out_edx)
+void YmResource_AddRef(uintptr_t param_1, uintptr_t eax, uintptr_t ecx, uintptr_t edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
     uint16_t uVar1;
-    uint32_t piVar2;
-    int iVar3;
-    while( 1 ) {
-        uVar1 = xi_ld16(XI_PTR(unsigned char *, param_1) + (24));
-        xi_st16(XI_PTR(unsigned char *, param_1) + (24), (uint16_t)((uVar1 + 1 ^ uVar1) & 0x7fff ^ uVar1));
-        piVar2 = xi_ld32(XI_PTR(unsigned char *, param_1) + (40));
-        /* 0x10071ea5: mov eax, dword ptr [ecx + 0x28]. The machine lift kept this in a C local, so on the
-           way out through the entry's `ret` the guest saw whatever the ADAPTER's one-shot replay of
-           0x10071e90 had left in eax - the flags word (0x00000007 in the state that caught it) where the
-           original returns the last `next` pointer (0x009b4100). eax is the witnessed register of this
-           contract, so the loop has to leave the guest registers where the bytes leave them, per iteration. */
+    uintptr_t piVar2;
+    uintptr_t iVar3;
+    while (1)
+    {
+        uVar1 = ((struct o_1001b7b0_q *)param_1)->f_18;
+        ((struct o_1001b7b0_q *)param_1)->f_18 = (uint16_t)((((uVar1 + 1) ^ uVar1) & 0x7fff) ^ uVar1);
+        piVar2 = ((struct o_1001b7b0_q *)param_1)->f_28;
         *out_eax = piVar2;
-        if (piVar2 == (uint32_t)0x0) {
-          iVar3 = 0;
-          *out_edx = 0u;                                    /* 0x10071eb0: xor edx, edx */
+        if (piVar2 == 0)
+        {
+            iVar3 = 0;
+            *out_edx = 0u;
         }
-        else {
-          iVar3 = xi_ld32(XI_PTR(unsigned char *, piVar2) + (0));
-          *out_edx = (uint32_t)iVar3;                       /* 0x10071eac: mov edx, dword ptr [eax] */
+        else
+        {
+            iVar3 = ((struct o_1001b7b0_q *)piVar2)->f_0;
+            *out_edx = iVar3;
         }
-        if (iVar3 == param_1) break;
-        param_1 = xi_ld32(XI_PTR(unsigned char *, piVar2) + (0));
-      }
-      return;
-/* COW_LIFTED END */
+        if (iVar3 == param_1)
+        {
+            break;
+        }
+        param_1 = ((struct o_1001b7b0_q *)piVar2)->f_0;
+    }
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YmResource_AddRef(a0, a1, a2, a3, a4, a5) YmResource_AddRef((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

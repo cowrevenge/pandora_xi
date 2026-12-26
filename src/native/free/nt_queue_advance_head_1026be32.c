@@ -1,20 +1,22 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1026be32.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1026be32 */
+#define XI_TYPED
 #include "nt_queue_advance_head_1026be32.h"
 
-void nt_queue_advance_head(uint32_t arg1, uint32_t arg2)
+void nt_queue_advance_head(struct o_1026be32_0 *arg1, struct o_1026be32_0 *arg2)
 {
-uint32_t loc_8;
-    uint32_t t1;
-
-    t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (24));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (24), (uint32_t)(arg2));
-    xi_st32(XI_PTR(unsigned char *, arg2) + (20), (uint32_t)(arg1));
-    xi_st32(XI_PTR(unsigned char *, arg2) + (24), (uint32_t)(t1));
-    if (t1 != 0u)
+    struct o_1026be32_0 *loc_8;
+    struct o_1026be32_0 *t1;
+    t1 = arg1->f_18;
+    arg1->f_18 = arg2;
+    arg2->f_14 = arg1;
+    arg2->f_18 = t1;
+    if (t1 != 0)
     {
         loc_8 = t1;
-        xi_st32(XI_PTR(unsigned char *, loc_8) + (20), (uint32_t)(arg2));
+        loc_8->f_14 = arg2;
     }
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define nt_queue_advance_head(a0, a1) nt_queue_advance_head((struct o_1026be32_0 *)(uintptr_t)(a0), (struct o_1026be32_0 *)(uintptr_t)(a1))

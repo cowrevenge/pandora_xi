@@ -1,11 +1,12 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e7670.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100e7670 */
+#define XI_TYPED
 #include "gcFriendLevelGet_100e7670.h"
 
-uint32_t gcFriendLevelGet(uint32_t param, uint32_t eax)
+uint32_t gcFriendLevelGet(uintptr_t param, uint32_t eax)
 {
-/* mov eax, [esp+4]; mov al, [eax+8]; and al, 3
-       Only the low byte of eax is modified; upper 3 bytes remain from param. */
-    return (param & 0xFFFFFF00u) | ((uint32_t)(xi_ld8(XI_PTR(unsigned char *, param) + (8)) & 0x3u));
+    return ((uint32_t)param & 0xFFFFFF00u) | ((uint32_t)(((struct o_100e7670_0 *)param)->f_8 & 0x3u));
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define gcFriendLevelGet(a0, a1) gcFriendLevelGet((uintptr_t)(uintptr_t)(a0), (a1))

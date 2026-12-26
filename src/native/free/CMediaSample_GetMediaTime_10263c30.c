@@ -1,10 +1,10 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10263c30.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10263c30 */
+#define XI_TYPED
 #include "CMediaSample_GetMediaTime_10263c30.h"
 
-uint32_t CMediaSample_GetMediaTime(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t *out_edx)
+uint32_t CMediaSample_GetMediaTime(struct o_10263c30_0 *arg1, struct o_10263c30_1 *arg2, struct o_10263c30_2 *arg3, uint32_t *out_edx)
 {
-uint32_t t1;
+    uint32_t t1;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
@@ -12,23 +12,28 @@ uint32_t t1;
     uint32_t t6;
     uint32_t t7;
     uint32_t t8;
-
-    if ((xi_ld8(XI_PTR(unsigned char *, arg1) + (4)) & 0x20u) != 0u) goto L_10263c42;
+    if ((arg1->f_4 & 0x20u) != 0u)
+    {
+        goto L_10263c42;
+    }
     return 0x80040251u;
-L_10263c42: ;
-    t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (48));
-    xi_st32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)(t1));
-    t2 = xi_ld32(XI_PTR(unsigned char *, arg1) + (52));
-    xi_st32(XI_PTR(unsigned char *, arg2) + (4), (uint32_t)(t2));
-    t3 = xi_ld32(XI_PTR(unsigned char *, arg1) + (56));
-    t4 = t3 + xi_ld32(XI_PTR(unsigned char *, arg1) + (48));
-    t5 = xi_ld32(XI_PTR(unsigned char *, arg1) + (52));
-    t6 = xi_ld32(XI_PTR(unsigned char *, arg1) + (56));
-    t7 = xi_ld32(XI_PTR(unsigned char *, arg1) + (48));
-    xi_st32(XI_PTR(unsigned char *, arg3) + (0), (uint32_t)(t4));
-    t8 = t5 + (uint32_t)((int32_t)t6 >> 0x1fu) + (t3 + t7 < t3);
-    xi_st32(XI_PTR(unsigned char *, arg3) + (4), (uint32_t)(t8));
+L_10263c42:;
+    t1 = arg1->f_30;
+    arg2->f_0 = t1;
+    t2 = arg1->f_34;
+    arg2->f_4 = t2;
+    t3 = arg1->f_38;
+    t4 = t3 + arg1->f_30;
+    t5 = arg1->f_34;
+    t6 = arg1->f_38;
+    t7 = arg1->f_30;
+    arg3->f_0 = t4;
+    t8 = (t5 + ((uint32_t)(((int32_t)t6) >> 0x1fu))) + ((t3 + t7) < t3);
+    arg3->f_4 = t8;
     *out_edx = t8;
     return 0u;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CMediaSample_GetMediaTime(a0, a1, a2, a3) CMediaSample_GetMediaTime((struct o_10263c30_0 *)(uintptr_t)(a0), (struct o_10263c30_1 *)(uintptr_t)(a1), (struct o_10263c30_2 *)(uintptr_t)(a2), (a3))

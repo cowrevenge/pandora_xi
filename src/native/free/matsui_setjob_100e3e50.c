@@ -1,15 +1,12 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e3e50.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100e3e50 */
+#define XI_TYPED
 #include "matsui_setjob_100e3e50.h"
 
-void matsui_setjob(uint32_t *param_1, uint32_t param_2)
+void matsui_setjob(struct o_100db890_0 *param_1, uint32_t param_2)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *(uint8_t *)((char *)(param_1) + 2u) = (uint8_t)(param_2);
-;
-      return;
-/* COW_LIFTED END */
+    param_1->f_2 = (uint8_t)param_2;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define matsui_setjob(a0, a1) matsui_setjob((struct o_100db890_0 *)(uintptr_t)(a0), (a1))

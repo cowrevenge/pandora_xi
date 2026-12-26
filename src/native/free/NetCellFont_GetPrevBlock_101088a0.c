@@ -1,24 +1,19 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101088a0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101088a0 */
+#define XI_TYPED
 #include "NetCellFont_GetPrevBlock_101088a0.h"
 
-uint32_t NetCellFont_GetPrevBlock(uint32_t param, unsigned char *ecx0, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t *out_ecx)
+uint32_t NetCellFont_GetPrevBlock(uintptr_t param, uintptr_t ecx0, uint32_t eax, uintptr_t ecx, uint32_t edx, uint32_t *out_ecx)
 {
-const uint16_t w = xi_ld16(XI_PTR(unsigned char *, param) + (4));
-
+    uint16_t w = ((struct o_101088a0_0 *)param)->f_4;
     if (w == 0u)
     {
-        /* Original: mov cx, 0 leaves the high 16 bits of ecx unchanged. */
-        *out_ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(ecx0) & 0xFFFF0000u));
-
-        /* edx is never written by the original, so leave it alone. */
+        *out_ecx = (uint32_t)((uint32_t)((uint32_t)((uint32_t)((uint32_t)ecx0 & 0xFFFF0000u))));
         return 0u;
     }
-
-    /* Original: mov cx, w; and ecx, 0xffff -> ecx = zero-extended w. */
     *out_ecx = (uint32_t)w;
-
-    /* Original: sub eax, ecx with eax = param. */
-    return (uint32_t)(param - (uint32_t)w);
+    return (uint32_t)((uint32_t)param - ((uint32_t)w));
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define NetCellFont_GetPrevBlock(a0, a1, a2, a3, a4, a5) NetCellFont_GetPrevBlock((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5))

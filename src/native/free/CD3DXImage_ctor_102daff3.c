@@ -1,27 +1,18 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102daff3.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102daff3 */
+#define XI_TYPED
 #include "CD3DXImage_ctor_102daff3.h"
 
-void CD3DXImage_ctor(uint32_t *param_1)
+void CD3DXImage_ctor(struct o_102daff3_0 *param_1)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 4u) = (uint32_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 8u) = (uint32_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 56u) = (uint32_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 60u) = (uint32_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 76u) = (uint32_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 80u) = (uint32_t)(0);
-;
-      return;
-/* COW_LIFTED END */
+    param_1->f_0 = 0;
+    param_1->f_4 = 0;
+    param_1->f_8 = 0;
+    param_1->f_38 = 0;
+    param_1->f_3c = 0;
+    param_1->f_4c = 0;
+    param_1->f_50 = 0;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CD3DXImage_ctor(a0) CD3DXImage_ctor((struct o_102daff3_0 *)(uintptr_t)(a0))

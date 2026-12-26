@@ -1,12 +1,15 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101aebe0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101aebe0 */
+#define XI_TYPED
 #include "FsSkb__onModeSet_101aebe0.h"
 
-uint32_t FsSkb__onModeSet(unsigned char *self)
+uint32_t FsSkb__onModeSet(struct o_101aebe0_0 *self)
 {
-const uint32_t v = xi_ld32(self + (44));
-    const int32_t s = (int32_t)v;
-    const uint32_t low = ((s >= 0 && s <= 2) || s == 4) ? 1u : 0u;
+    uint32_t v = self->f_2c;
+    int32_t s = (int32_t)v;
+    uint32_t low = (((s >= 0) && (s <= 2)) || (s == 4)) ? 1u : 0u;
     return (v & 0xFFFFFF00u) | low;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsSkb__onModeSet(a0) FsSkb__onModeSet((struct o_101aebe0_0 *)(uintptr_t)(a0))

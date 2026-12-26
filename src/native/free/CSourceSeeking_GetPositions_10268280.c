@@ -1,36 +1,38 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10268280.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10268280 */
+#define XI_TYPED
 #include "CSourceSeeking_GetPositions_10268280.h"
 
-uint32_t CSourceSeeking_GetPositions(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t *out_edx)
+uint32_t CSourceSeeking_GetPositions(struct o_10268280_0 *arg1, struct o_10268280_1 *arg2, struct o_10268280_2 *arg3, uint32_t in_edx, uint32_t *out_edx)
 {
-uint32_t edx;
+    uint32_t edx;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
-
-    if (arg2 == 0u)
+    if (arg2 == 0)
     {
         edx = in_edx;
     }
     else
     {
-        t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (24));
-        xi_st32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)(t1));
-        t2 = xi_ld32(XI_PTR(unsigned char *, arg1) + (28));
-        xi_st32(XI_PTR(unsigned char *, arg2) + (4), (uint32_t)(t2));
+        t1 = arg1->f_18;
+        arg2->f_0 = t1;
+        t2 = arg1->f_1c;
+        arg2->f_4 = t2;
         edx = t2;
     }
-    if (arg3 != 0u)
+    if (arg3 != 0)
     {
-        t3 = xi_ld32(XI_PTR(unsigned char *, arg1) + (32));
-        xi_st32(XI_PTR(unsigned char *, arg3) + (0), (uint32_t)(t3));
-        t4 = xi_ld32(XI_PTR(unsigned char *, arg1) + (36));
-        xi_st32(XI_PTR(unsigned char *, arg3) + (4), (uint32_t)(t4));
+        t3 = arg1->f_20;
+        arg3->f_0 = t3;
+        t4 = arg1->f_24;
+        arg3->f_4 = t4;
         edx = t3;
     }
     *out_edx = edx;
     return 0u;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CSourceSeeking_GetPositions(a0, a1, a2, a3, a4) CSourceSeeking_GetPositions((struct o_10268280_0 *)(uintptr_t)(a0), (struct o_10268280_1 *)(uintptr_t)(a1), (struct o_10268280_2 *)(uintptr_t)(a2), (a3), (a4))

@@ -1,11 +1,14 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100f98a0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100f98a0 */
+#define XI_TYPED
 #include "recv_0x067_pet_sync_inner_step_a_100f98a0.h"
 
-void recv_0x067_pet_sync_inner_step_a(uint32_t target, uint32_t value)
+void recv_0x067_pet_sync_inner_step_a(struct o_100f98a0_0 *target, uintptr_t value)
 {
-if (target != 0u)
+    if (target != 0)
     {
-        xi_st8(XI_PTR(unsigned char *, target) + (265282), (uint8_t)((uint8_t)value));
+        target->f_40c42 = (uint8_t)((uint8_t)value);
     }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define recv_0x067_pet_sync_inner_step_a(a0, a1) recv_0x067_pet_sync_inner_step_a((struct o_100f98a0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1))

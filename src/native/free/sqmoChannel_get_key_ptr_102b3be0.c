@@ -1,15 +1,13 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102b3be0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102b3be0 */
+#define XI_TYPED
 #include "sqmoChannel_get_key_ptr_102b3be0.h"
 
-void sqmoChannel_get_key_ptr(uint32_t param_1, uint32_t param_2, uint32_t *out_eax, uint32_t *out_ecx)
+void sqmoChannel_get_key_ptr(struct o_102b3be0_0 *param_1, uint32_t param_2, uint32_t *out_eax, struct o_102b3be0_0 **out_ecx)
 {
-*out_ecx = param_1;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *out_eax = (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (32)) * param_2 + xi_ld32(XI_PTR(unsigned char *, param_1) + (36))); return;
-/* COW_LIFTED END */
+    *out_ecx = param_1;
+    *out_eax = (uint32_t)((param_1->f_20 * param_2) + param_1->f_24);
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define sqmoChannel_get_key_ptr(a0, a1, a2, a3) sqmoChannel_get_key_ptr((struct o_102b3be0_0 *)(uintptr_t)(a0), (a1), (a2), (struct o_102b3be0_0 **)(uintptr_t)(a3))

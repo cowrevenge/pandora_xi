@@ -1,21 +1,23 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1026a340.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1026a340 */
+#define XI_TYPED
 #include "CMediaType_SetSubtype_1026a340.h"
 
-uint32_t CMediaType_SetSubtype(unsigned char *self, uint32_t arg1, uint32_t *out_edx)
+uint32_t CMediaType_SetSubtype(struct o_1026a340_0 *self, struct o_1026a340_1 *arg1, uint32_t *out_edx)
 {
-uint32_t t1;
+    uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-
-    xi_st32(XI_PTRP(unsigned char *, self) + (16), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, arg1) + (0))));
-    t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (4));
-    xi_st32(self + (20), (uint32_t)(t1));
-    t2 = xi_ld32(XI_PTR(unsigned char *, arg1) + (8));
-    xi_st32(self + (24), (uint32_t)(t2));
-    t3 = xi_ld32(XI_PTR(unsigned char *, arg1) + (12));
-    xi_st32(self + (28), (uint32_t)(t3));
+    self->f_10 = arg1->f_0;
+    t1 = arg1->f_4;
+    self->f_14 = t1;
+    t2 = arg1->f_8;
+    self->f_18 = t2;
+    t3 = arg1->f_c;
+    self->f_1c = t3;
     *out_edx = t2;
     return t3;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CMediaType_SetSubtype(a0, a1, a2) CMediaType_SetSubtype((struct o_1026a340_0 *)(uintptr_t)(a0), (struct o_1026a340_1 *)(uintptr_t)(a1), (a2))

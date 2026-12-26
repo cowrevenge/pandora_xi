@@ -1,21 +1,23 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102d6a2f.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102d6a2f */
+#define XI_TYPED
 #include "D3DXVECTOR3_operator_div_102d6a2f.h"
 
-void D3DXVECTOR3_operator_div(unsigned char *self, uint32_t arg1, uint32_t pnx_sp0_src, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+void D3DXVECTOR3_operator_div(struct o_102d6a2f_0 *self, struct o_102d6a2f_1 *arg1, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-double d1;
+    double d1;
     double d2;
     double d3;
     double d4;
-    d1 = xi_fr(pnx_fcw, 1.0 / (double)arg_0x8);
+    d1 = xi_fr(pnx_fcw, 1.0 / ((double)arg_0x8));
     arg_0x8 = (float)((float)d1);
-    d2 = xi_fr(pnx_fcw, (double)arg_0x8 * (double)xi_ldf32(self + (0)));
-    d3 = xi_fr(pnx_fcw, (double)arg_0x8 * (double)xi_ldf32(self + (4)));
-    d4 = xi_fr(pnx_fcw, d1 * (double)xi_ldf32(self + (8)));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (0), (float)((float)d2));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (4), (float)((float)d3));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (8), (float)((float)d4));
+    d2 = xi_fr(pnx_fcw, ((double)arg_0x8) * ((double)self->f_0));
+    d3 = xi_fr(pnx_fcw, ((double)arg_0x8) * ((double)self->f_4));
+    d4 = xi_fr(pnx_fcw, d1 * ((double)self->f_8));
+    arg1->f_0 = (float)((float)d2);
+    arg1->f_4 = (float)((float)d3);
+    arg1->f_8 = (float)((float)d4);
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define D3DXVECTOR3_operator_div(a0, a1, a2, a3, a4, a5, a6) D3DXVECTOR3_operator_div((struct o_102d6a2f_0 *)(uintptr_t)(a0), (struct o_102d6a2f_1 *)(uintptr_t)(a1), (a3), (a4), (a5), (a6))

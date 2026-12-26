@@ -1,16 +1,17 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100a4b50.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100a4b50 */
+#define XI_TYPED
 #include "XiSkeletonActor2_XiSkeletonActor2_empty_vslot238_100a4b50.h"
 
-void XiSkeletonActor2_XiSkeletonActor2_empty_vslot238(struct XiSkeletonActor2 *self, uint32_t arg1, uint32_t in_eax, uint32_t *out_edx)
+void XiSkeletonActor2_XiSkeletonActor2_empty_vslot238(struct x_XiSkeletonActor2 *self, uint32_t arg1, uint32_t in_eax, uint32_t *out_edx)
 {
-if ((self->field_0xa0c) != (uint32_t)(int8_t)arg1)
+    if (self->f_a0c != ((uint32_t)((int8_t)arg1)))
     {
-        self->field_0xa10 = (uint8_t)((self->field_0xa10) | 1u);
-;
-        self->field_0xa0c = (uint8_t)((uint8_t)arg1);
-;
+        self->f_a10 = (uint8_t)(self->f_a10 | 1u);
+        self->f_a0c = (uint8_t)((uint8_t)arg1);
     }
-    *out_edx = (uint32_t)(int8_t)arg1;
+    *out_edx = (uint32_t)((int8_t)arg1);
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiSkeletonActor2_XiSkeletonActor2_empty_vslot238(a0, a1, a2, a3) XiSkeletonActor2_XiSkeletonActor2_empty_vslot238((struct x_XiSkeletonActor2 *)(uintptr_t)(a0), (a1), (a2), (a3))

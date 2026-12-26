@@ -1,20 +1,19 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100ac9f0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100ac9f0 */
+#define XI_TYPED
 #include "XiDoorActor_CollisionMouseCursor_100ac9f0.h"
 
-uint32_t XiDoorActor_CollisionMouseCursor(uint32_t src, uint32_t dst, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uintptr_t XiDoorActor_CollisionMouseCursor(uintptr_t src, uint32_t *dst, uintptr_t *out_eax, uint32_t *out_ecx, uint32_t **out_edx)
 {
-*out_eax = src;
+    *out_eax = src;
     *out_edx = dst;
-
-    const uint32_t ecx = xi_ld32(XI_PTR(unsigned char *, src) + (12));
+    uint32_t ecx = ((struct o_100ac9f0_0 *)src)->f_c;
     *out_ecx = ecx;
-
-    const uint32_t eax = (src & 0xFFFFFF00u) | 1u;
+    uintptr_t eax = ((uint32_t)src & 0xFFFFFF00u) | 1u;
     *out_eax = eax;
-
-    xi_st32(XI_PTR(unsigned char *, dst) + (0), (uint32_t)(ecx));
-
+    *dst = ecx;
     return eax;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiDoorActor_CollisionMouseCursor(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)XiDoorActor_CollisionMouseCursor((uintptr_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (a3), (uint32_t **)(uintptr_t)(a4)))

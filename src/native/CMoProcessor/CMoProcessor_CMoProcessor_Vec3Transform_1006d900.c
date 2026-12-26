@@ -1,27 +1,29 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1006d900.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1006d900 */
+#define XI_TYPED
 #include "CMoProcessor_CMoProcessor_Vec3Transform_1006d900.h"
 
-void CMoProcessor_CMoProcessor_Vec3Transform(uint32_t arg1, uint32_t arg2, uint32_t arg3, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+void CMoProcessor_CMoProcessor_Vec3Transform(struct o_1006d900_0 *arg1, struct o_1006d900_1 *arg2, struct o_1006d900_2 *arg3, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-double d1;
+    double d1;
     double d2;
     double d3;
     double d4;
     double d5;
     double d6;
     double d7;
-
-    d1 = (double)xi_ldf32(XI_PTR(unsigned char *, arg3) + (8));
-    d2 = (double)xi_ldf32(XI_PTR(unsigned char *, arg3) + (4));
-    d3 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d1 * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (32))) + xi_fr(pnx_fcw, d2 * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (16)))) + xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg3) + (0)) * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (0)))) + (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (48)));
-    d4 = (double)xi_ldf32(XI_PTR(unsigned char *, arg3) + (0));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (0), (float)((float)d3));
-    d5 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d1 * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (36))) + xi_fr(pnx_fcw, d2 * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (20)))) + xi_fr(pnx_fcw, d4 * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (4)))) + (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (52)));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (4), (float)((float)d5));
-    d6 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d1 * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (40))) + xi_fr(pnx_fcw, d2 * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (24)))) + xi_fr(pnx_fcw, d4 * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (8)))) + (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (56)));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (8), (float)((float)d6));
-    d7 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d1 * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (44))) + xi_fr(pnx_fcw, d2 * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (28)))) + xi_fr(pnx_fcw, d4 * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (12)))) + (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (60)));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (12), (float)((float)d7));
+    d1 = (double)arg3->f_8;
+    d2 = (double)arg3->f_4;
+    d3 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d1 * ((double)arg2->f_20)) + xi_fr(pnx_fcw, d2 * ((double)arg2->f_10))) + xi_fr(pnx_fcw, ((double)arg3->f_0) * ((double)arg2->f_0))) + ((double)arg2->f_30));
+    d4 = (double)arg3->f_0;
+    arg1->f_0 = (float)((float)d3);
+    d5 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d1 * ((double)arg2->f_24)) + xi_fr(pnx_fcw, d2 * ((double)arg2->f_14))) + xi_fr(pnx_fcw, d4 * ((double)arg2->f_4))) + ((double)arg2->f_34));
+    arg1->f_4 = (float)((float)d5);
+    d6 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d1 * ((double)arg2->f_28)) + xi_fr(pnx_fcw, d2 * ((double)arg2->f_18))) + xi_fr(pnx_fcw, d4 * ((double)arg2->f_8))) + ((double)arg2->f_38));
+    arg1->f_8 = (float)((float)d6);
+    d7 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d1 * ((double)arg2->f_2c)) + xi_fr(pnx_fcw, d2 * ((double)arg2->f_1c))) + xi_fr(pnx_fcw, d4 * ((double)arg2->f_c))) + ((double)arg2->f_3c));
+    arg1->f_c = (float)((float)d7);
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CMoProcessor_CMoProcessor_Vec3Transform(a0, a1, a2, a3, a4, a5) CMoProcessor_CMoProcessor_Vec3Transform((struct o_1006d900_0 *)(uintptr_t)(a0), (struct o_1006d900_1 *)(uintptr_t)(a1), (struct o_1006d900_2 *)(uintptr_t)(a2), (a3), (a4), (a5))

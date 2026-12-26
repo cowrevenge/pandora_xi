@@ -1,19 +1,14 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1012cad0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1012cad0 */
+#define XI_TYPED
 #include "YkWndYesno_answer_no_1012cad0.h"
 
-void YkWndYesno_answer_no(uint32_t *param_1)
+void YkWndYesno_answer_no(struct o_1012cad0_0 *param_1)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *(uint8_t *)((char *)(param_1) + 36u) = (uint8_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 28u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 24u)));
-;
-      *(uint32_t *)((char *)(param_1) + 32u) = (uint32_t)(0);
-;
-      return;
-/* COW_LIFTED END */
+    param_1->f_24 = (uint8_t)0;
+    param_1->f_1c = param_1->f_18;
+    param_1->f_20 = 0;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndYesno_answer_no(a0) YkWndYesno_answer_no((struct o_1012cad0_0 *)(uintptr_t)(a0))

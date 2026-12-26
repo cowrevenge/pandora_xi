@@ -1,15 +1,9 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10283270.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10283270 */
+#define XI_TYPED
 #include "StAvatarRender_reset_global_helper_10283270.h"
 
-void StAvatarRender_reset_global_helper()
+void StAvatarRender_reset_global_helper(void)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    XI_GLOBAL(uint32_t, 0x109a2720u) = (uint32_t)(1);
-;
-      return;
-/* COW_LIFTED END */
+    g_109a2720 = 1;
+    return;
 }

@@ -1,24 +1,29 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10109540.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10109540 */
+#define XI_TYPED
 #include "FaqWndMainW__InputCB_shared_step_10109540.h"
 
-uint32_t FaqWndMainW__InputCB_shared_step(unsigned char *self, uint32_t in_df)
+uintptr_t FaqWndMainW__InputCB_shared_step(struct o_10109540_0 *self, uintptr_t in_df)
 {
-unsigned af;
-    unsigned cf;
-    uint32_t eax;
+    uint32_t af;
+    uint32_t cf;
+    uintptr_t eax;
     uint32_t ecx;
-    uint32_t edi;
-    unsigned of;
-    unsigned pf;
-    unsigned sf;
-    uint32_t t1;
-    unsigned zf;
-
-    if (xi_ld32(self + (4)) == 0u) goto L_1010955d;
-    eax = xi_ld32(self + (4));
-    if (xi_ld32(XI_PTR(unsigned char *, eax) + (4)) == 0u) goto L_1010955d;
-    edi = xi_ld32(XI_PTR(unsigned char *, eax) + (4));
+    uintptr_t edi;
+    uint32_t of;
+    uint32_t pf;
+    uint32_t sf;
+    uintptr_t t1;
+    uint32_t zf;
+    if (self->f_4 == 0)
+    {
+        goto L_1010955d;
+    }
+    eax = self->f_4;
+    if (((struct o_10109540_eax *)eax)->f_4 == 0)
+    {
+        goto L_1010955d;
+    }
+    edi = ((struct o_10109540_eax *)eax)->f_4;
     eax = 0u;
     ecx = 0xffffffffu;
     cf = 0u;
@@ -27,10 +32,32 @@ unsigned af;
     zf = 1u;
     sf = 0u;
     of = 0u;
-    while (ecx) { { uint8_t a = (uint8_t)eax, b = xi_ld8(XI_PTR(unsigned char *, edi) + (0)), r = (uint8_t)(a - b); cf = a < b; of = ((a ^ b) & (a ^ r)) >> 7 & 1u; af = ((a ^ b ^ r) >> 4) & 1u; zf = r == 0; sf = (r >> 7) & 1u; pf = PARITY(r); } edi += (in_df ? (uint32_t)-1 : 1u); ecx--; if (zf) break; }
-    t1 = ~ecx - 1u;
+    while (ecx)
+    {
+        {
+            uint8_t a = (uint8_t)eax;
+            uint8_t b = *((uint8_t *)edi);
+            uint8_t r = (uint8_t)(a - b);
+            cf = a < b;
+            of = (((a ^ b) & (a ^ r)) >> 7) & 1u;
+            af = (((a ^ b) ^ r) >> 4) & 1u;
+            zf = r == 0;
+            sf = (r >> 7) & 1u;
+            pf = PARITY(r);
+        }
+        edi += in_df ? ((uint32_t)(-1)) : 1u;
+        ecx--;
+        if (zf)
+        {
+            break;
+        }
+    }
+    t1 = (~ecx) - 1u;
     return t1;
-L_1010955d: ;
+L_1010955d:;
     return 0u;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FaqWndMainW__InputCB_shared_step(a0, a1) ((uint32_t)(uintptr_t)FaqWndMainW__InputCB_shared_step((struct o_10109540_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1)))

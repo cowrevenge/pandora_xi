@@ -1,10 +1,13 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10144360.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10144360 */
+#define XI_TYPED
 #include "AbilitySortMenuSubF_OnKeyDown_read_members_helper_10144360.h"
 
-uint32_t AbilitySortMenuSubF_OnKeyDown_read_members_helper(unsigned char *self)
+uint32_t AbilitySortMenuSubF_OnKeyDown_read_members_helper(struct o_10144360_0 *self)
 {
-uint32_t val = xi_ld32(self + (24));
+    uint32_t val = self->f_18;
     return (val & 0xFFFFFF00u) | ((val != 0) ? 1u : 0u);
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define AbilitySortMenuSubF_OnKeyDown_read_members_helper(a0) AbilitySortMenuSubF_OnKeyDown_read_members_helper((struct o_10144360_0 *)(uintptr_t)(a0))

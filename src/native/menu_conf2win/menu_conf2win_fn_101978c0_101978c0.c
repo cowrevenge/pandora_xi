@@ -1,23 +1,20 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101978c0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101978c0 */
+#define XI_TYPED
 #include "menu_conf2win_fn_101978c0_101978c0.h"
 
-uint32_t menu_conf2win_fn_101978c0(struct menu_conf2win *self, uint32_t value, uint32_t eax, uint32_t edx, uint32_t *out_edx)
+uint32_t menu_conf2win_fn_101978c0(struct x_menu_conf2win *self, uint32_t value, uint32_t eax, uint32_t edx, uint32_t *out_edx)
 {
-if (value == 8u)
+    if (value == 8u)
     {
-        /* xor al, al: zero the low byte of eax, preserve the upper 24 bits. */
         eax &= 0xFFFFFF00u;
-
-        self->field_0x20 = (uint8_t)(0u);
-;
-        self->field_0x21 = (uint8_t)(0u);
-;
-        self->field_0x48 = (uint8_t)(0u);
-;
+        self->f_20 = (uint8_t)0u;
+        self->f_21 = (uint8_t)0u;
+        self->f_48 = (uint8_t)0u;
     }
-
     *out_edx = edx;
     return eax;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define menu_conf2win_fn_101978c0(a0, a1, a2, a3, a4) menu_conf2win_fn_101978c0((struct x_menu_conf2win *)(uintptr_t)(a0), (a1), (a2), (a3), (a4))

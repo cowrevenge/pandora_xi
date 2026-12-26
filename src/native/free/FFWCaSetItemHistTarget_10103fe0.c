@@ -1,19 +1,16 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10103fe0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10103fe0 */
+#define XI_TYPED
 #include "FFWCaSetItemHistTarget_10103fe0.h"
 
-void FFWCaSetItemHistTarget(uint32_t *obj, uint32_t value)
+void FFWCaSetItemHistTarget(struct o_10103fe0_0 *obj, uint32_t value)
 {
-uint32_t cl;
-
-    *(uint16_t *)((char *)(obj) + 2u) = (uint16_t)((uint16_t)value);
-;
-
-    cl = (uint32_t)(uintptr_t)((*(uint8_t *)((char *)(obj) + 5u)));
+    uint32_t cl;
+    obj->f_2 = (uint16_t)((uint16_t)value);
+    cl = (uint32_t)((uintptr_t)obj->f_5);
     cl = (cl + 1u) & 0xFFu;
-
-    *(uint16_t *)((char *)(obj) + 6u) = (uint16_t)((uint16_t)0u);
-;
-    *(uint8_t *)((char *)(obj) + 5u) = (uint8_t)((uint8_t)cl);
-;
+    obj->f_6 = (uint16_t)((uint16_t)0u);
+    obj->f_5 = (uint8_t)((uint8_t)cl);
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FFWCaSetItemHistTarget(a0, a1) FFWCaSetItemHistTarget((struct o_10103fe0_0 *)(uintptr_t)(a0), (a1))

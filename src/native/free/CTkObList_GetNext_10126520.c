@@ -1,37 +1,45 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10126520.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10126520 */
+#define XI_TYPED
 #include "CTkObList_GetNext_10126520.h"
 
-uint32_t CTkObList_GetNext(uint32_t arg1, uint32_t in_edx, uint32_t *out_edx)
+uintptr_t CTkObList_GetNext(uintptr_t *arg1, uintptr_t in_edx, uintptr_t *out_edx)
 {
-uint32_t eax;
-    uint32_t edx;
-    uint32_t t1;
-
-    if (xi_ld32(XI_PTR(unsigned char *, arg1) + (0)) != 0u)
+    uintptr_t eax;
+    uintptr_t edx;
+    uintptr_t t1;
+    if ((*arg1) != 0)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
+        eax = *arg1;
         goto L_1012652f;
     }
     edx = in_edx;
-L_1012652a: ;
+L_1012652a:;
     *out_edx = edx;
     return 0u;
-L_1012652f: ;
-    if (xi_ld8(XI_PTR(unsigned char *, eax) + (20)) == 0u) goto L_10126543;
-    edx = (in_edx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, eax) + (20));
-L_10126536: ;
-    if (xi_ld32(XI_PTR(unsigned char *, eax) + (0)) == 0u) goto L_1012652a;
-    eax = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
-    if (xi_ld8(XI_PTR(unsigned char *, eax) + (20)) != 0u)
+L_1012652f:;
+    if (((struct o_10126520_1 *)eax)->f_14 == 0u)
     {
-        edx = (edx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, eax) + (20));
+        goto L_10126543;
+    }
+    edx = ((uint32_t)in_edx & 0xffffff00u) | ((struct o_10126520_1 *)eax)->f_14;
+L_10126536:;
+    if (((struct o_10126520_1 *)eax)->f_0 == 0)
+    {
+        goto L_1012652a;
+    }
+    eax = ((struct o_10126520_1 *)eax)->f_0;
+    if (((struct o_10126520_1 *)eax)->f_14 != 0u)
+    {
+        edx = ((uint32_t)edx & 0xffffff00u) | ((struct o_10126520_1 *)eax)->f_14;
         goto L_10126536;
     }
-L_10126543: ;
-    t1 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(t1));
+L_10126543:;
+    t1 = ((struct o_10126520_1 *)eax)->f_0;
+    *arg1 = t1;
     *out_edx = t1;
-    return xi_ld32(XI_PTR(unsigned char *, eax) + (16));
+    return ((struct o_10126520_1 *)eax)->f_10;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkObList_GetNext(a0, a1, a2) ((uint32_t)(uintptr_t)CTkObList_GetNext((uintptr_t *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2)))

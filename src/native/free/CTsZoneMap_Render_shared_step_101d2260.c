@@ -1,40 +1,36 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101d2260.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101d2260 */
+#define XI_TYPED
 #include "CTsZoneMap_Render_shared_step_101d2260.h"
 
 void CTsZoneMap_Render_shared_step(uint32_t arg1, uint32_t arg2)
 {
-uint32_t eax;
+    uint32_t eax;
     uint32_t ecx;
     uint32_t t1;
     uint32_t t2;
-
-    if ((arg1 | arg2) != 0u) goto L_101d227d;
-    XI_GLOBAL(uint32_t, 0x10663188u) = (uint32_t)(0u);
-;
-    XI_GLOBAL(uint32_t, 0x1066318cu) = (uint32_t)(0u);
-;
-    return;
-L_101d227d: ;
-    if ((((XI_GLOBAL(uint32_t, 0x10663188u)) & arg1) | ((XI_GLOBAL(uint32_t, 0x1066318cu)) & arg2)) == 0u)
+    if ((arg1 | arg2) != 0u)
     {
-        eax = (XI_GLOBAL(uint32_t, 0x1066318cu));
-        ecx = (XI_GLOBAL(uint32_t, 0x10663188u));
+        goto L_101d227d;
+    }
+    g_10662f78.f_210 = 0u;
+    g_10662f78.f_214 = 0u;
+    return;
+L_101d227d:;
+    if (((g_10662f78.f_210 & arg1) | (g_10662f78.f_214 & arg2)) == 0u)
+    {
+        eax = g_10662f78.f_214;
+        ecx = g_10662f78.f_210;
         goto L_101d22b0;
     }
-    eax = (XI_GLOBAL(uint32_t, 0x1066318cu));
-    ecx = (XI_GLOBAL(uint32_t, 0x10663188u));
-    t1 = ecx & ~arg1;
-    XI_GLOBAL(uint32_t, 0x10663188u) = (uint32_t)(t1);
-;
-    t2 = eax & ~arg2;
-    XI_GLOBAL(uint32_t, 0x1066318cu) = (uint32_t)(t2);
-;
+    eax = g_10662f78.f_214;
+    ecx = g_10662f78.f_210;
+    t1 = ecx & (~arg1);
+    g_10662f78.f_210 = t1;
+    t2 = eax & (~arg2);
+    g_10662f78.f_214 = t2;
     return;
-L_101d22b0: ;
-    XI_GLOBAL(uint32_t, 0x10663188u) = (uint32_t)(ecx | arg1);
-;
-    XI_GLOBAL(uint32_t, 0x1066318cu) = (uint32_t)(eax | arg2);
-;
+L_101d22b0:;
+    g_10662f78.f_210 = (uint32_t)(ecx | arg1);
+    g_10662f78.f_214 = (uint32_t)(eax | arg2);
     return;
 }

@@ -1,19 +1,16 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10274e30.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10274e30 */
+#define XI_TYPED
 #include "SqVec_float_math_small_m_10274e30.h"
 
-void SqVec_float_math_small_m(uint32_t param_1, uint32_t *out_eax)
+void SqVec_float_math_small_m(struct o_10274e30_0 *param_1, struct o_10274e30_0 **out_eax)
 {
-*out_eax = param_1;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    xi_stf32(XI_PTR(unsigned char *, param_1) + (0), (float)(-xi_ldf32(XI_PTR(unsigned char *, param_1) + (0))));
-      xi_stf32(XI_PTR(unsigned char *, param_1) + (4), (float)(-xi_ldf32(XI_PTR(unsigned char *, param_1) + (4))));
-      xi_stf32(XI_PTR(unsigned char *, param_1) + (8), (float)(-xi_ldf32(XI_PTR(unsigned char *, param_1) + (8))));
-      xi_stf32(XI_PTR(unsigned char *, param_1) + (12), (float)(-xi_ldf32(XI_PTR(unsigned char *, param_1) + (12))));
-      return;
-/* COW_LIFTED END */
+    *out_eax = param_1;
+    param_1->f_0 = (float)(-param_1->f_0);
+    param_1->f_4 = (float)(-param_1->f_4);
+    param_1->f_8 = (float)(-param_1->f_8);
+    param_1->f_c = (float)(-param_1->f_c);
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define SqVec_float_math_small_m(a0, a1) SqVec_float_math_small_m((struct o_10274e30_0 *)(uintptr_t)(a0), (struct o_10274e30_0 **)(uintptr_t)(a1))

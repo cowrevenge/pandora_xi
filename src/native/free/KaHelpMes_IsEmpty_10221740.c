@@ -1,26 +1,34 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10221740.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10221740 */
+#define XI_TYPED
 #include "KaHelpMes_IsEmpty_10221740.h"
 
-uint32_t KaHelpMes_IsEmpty(unsigned char *self)
+uint32_t KaHelpMes_IsEmpty(struct o_10221740_0 *self)
 {
-uint32_t eax;
-
-    if (xi_ld32(self + (100)) == 0u)
+    uint32_t eax;
+    if (self->f_64 == 0u)
     {
-        eax = xi_ld32(self + (100));
+        eax = self->f_64;
         goto L_1022174a;
     }
-    eax = xi_ld32(self + (100));
+    eax = self->f_64;
     return eax & 0xffffff00u;
-L_1022174a: ;
-    if ((int32_t)xi_ld32(self + (112)) < 4) goto L_10221753;
+L_1022174a:;
+    if (((int32_t)self->f_70) < 4)
+    {
+        goto L_10221753;
+    }
     return (eax & 0xffffff00u) | 1u;
-L_10221753: ;
-    if (xi_ld32(self + (72)) != 0u) goto L_1022175d;
-    eax = xi_ld32(self + (72));
+L_10221753:;
+    if (self->f_48 != 0u)
+    {
+        goto L_1022175d;
+    }
+    eax = self->f_48;
     return (eax & 0xffffff00u) | 1u;
-L_1022175d: ;
-    return (xi_ld32(self + (80)) & 0xffffff00u) | xi_ld32(self + (80)) == 0u;
+L_1022175d:;
+    return (self->f_50 & 0xffffff00u) | (self->f_50 == 0u);
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define KaHelpMes_IsEmpty(a0) KaHelpMes_IsEmpty((struct o_10221740_0 *)(uintptr_t)(a0))

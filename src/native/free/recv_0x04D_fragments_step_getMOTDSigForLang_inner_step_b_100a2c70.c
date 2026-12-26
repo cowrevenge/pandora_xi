@@ -1,56 +1,73 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100a2c70.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100a2c70 */
+#define XI_TYPED
 #include "recv_0x04D_fragments_step_getMOTDSigForLang_inner_step_b_100a2c70.h"
 
-uint32_t recv_0x04D_fragments_step_getMOTDSigForLang_inner_step_b(unsigned char *self, uint32_t arg1, uint32_t in_eax)
+uint32_t recv_0x04D_fragments_step_getMOTDSigForLang_inner_step_b(struct o_100a2c70_0 *self, struct o_100a2c70_1 *arg1, uint32_t in_eax)
 {
-uint32_t eax;
-    uint32_t ecx;
+    uint32_t eax;
+    struct o_100a2c70_ecx *ecx;
     uint32_t edx;
     uint32_t esi;
-
-    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, arg1) + (16)) < 0)
+    if (((int32_t)arg1->f_10) < 0)
     {
         eax = in_eax;
         goto L_100a2cbf;
     }
-    edx = xi_ld32(XI_PTR(unsigned char *, arg1) + (16));
-    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, arg1) + (20)) < 0)
+    edx = arg1->f_10;
+    if (((int32_t)arg1->f_14) < 0)
     {
         eax = in_eax;
         goto L_100a2cbf;
     }
-    esi = xi_ld32(XI_PTR(unsigned char *, arg1) + (20));
-    if ((int32_t)edx < (int32_t)xi_ld32(self + (104)))
+    esi = arg1->f_14;
+    if (((int32_t)edx) < ((int32_t)self->f_68))
     {
         eax = in_eax;
         goto L_100a2cbf;
     }
-    if ((int32_t)xi_ld32(self + (108)) < (int32_t)edx)
+    if (((int32_t)self->f_6c) < ((int32_t)edx))
     {
         eax = in_eax;
         goto L_100a2cbf;
     }
-    if (xi_ld32(self + (72)) == 0u)
+    if (self->f_48 == 0)
     {
         eax = in_eax;
         goto L_100a2cb8;
     }
-    ecx = xi_ld32(self + (72));
-    if (xi_ld32(XI_PTR(unsigned char *, ecx) + (20)) == 0u)
+    ecx = self->f_48;
+    if (ecx->f_14 == 0u)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, ecx) + (16));
+        eax = ecx->f_10;
         goto L_100a2cb8;
     }
-    eax = xi_ld32(XI_PTR(unsigned char *, ecx) + (16));
-    if ((int32_t)eax <= 0) goto L_100a2cb8;
-    if ((int32_t)eax < (int32_t)xi_ld32(XI_PTR(unsigned char *, arg1) + (12))) goto L_100a2cbf;
-    if ((int32_t)eax <= (int32_t)edx) goto L_100a2cbf;
-    if ((int32_t)eax < (int32_t)esi) goto L_100a2cbf;
-    if ((int32_t)eax < (int32_t)(edx + esi)) goto L_100a2cbf;
-L_100a2cb8: ;
+    eax = ecx->f_10;
+    if (((int32_t)eax) <= 0)
+    {
+        goto L_100a2cb8;
+    }
+    if (((int32_t)eax) < ((int32_t)arg1->f_c))
+    {
+        goto L_100a2cbf;
+    }
+    if (((int32_t)eax) <= ((int32_t)edx))
+    {
+        goto L_100a2cbf;
+    }
+    if (((int32_t)eax) < ((int32_t)esi))
+    {
+        goto L_100a2cbf;
+    }
+    if (((int32_t)eax) < ((int32_t)(edx + esi)))
+    {
+        goto L_100a2cbf;
+    }
+L_100a2cb8:;
     return (eax & 0xffffff00u) | 1u;
-L_100a2cbf: ;
+L_100a2cbf:;
     return eax & 0xffffff00u;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define recv_0x04D_fragments_step_getMOTDSigForLang_inner_step_b(a0, a1, a2) recv_0x04D_fragments_step_getMOTDSigForLang_inner_step_b((struct o_100a2c70_0 *)(uintptr_t)(a0), (struct o_100a2c70_1 *)(uintptr_t)(a1), (a2))

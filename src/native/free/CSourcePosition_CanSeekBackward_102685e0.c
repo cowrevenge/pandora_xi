@@ -1,17 +1,18 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102685e0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102685e0 */
+#define XI_TYPED
 #include "CSourcePosition_CanSeekBackward_102685e0.h"
 
-void CSourcePosition_CanSeekBackward(uint32_t param_1, uint32_t param_2, uint32_t *out_eax)
+void CSourcePosition_CanSeekBackward(uint32_t param_1, uint32_t *param_2, uint32_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    if (param_2 == (uint32_t)0x0) {
-        *out_eax = (uint32_t)(0x80004003); return;
-      }
-      xi_st32(XI_PTR(unsigned char *, param_2) + (0), (uint32_t)(0xffffffff));
-      *out_eax = (uint32_t)(0); return;
-/* COW_LIFTED END */
+    if (param_2 == 0)
+    {
+        *out_eax = 0x80004003;
+        return;
+    }
+    *param_2 = 0xffffffff;
+    *out_eax = 0;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CSourcePosition_CanSeekBackward(a0, a1, a2) CSourcePosition_CanSeekBackward((a0), (uint32_t *)(uintptr_t)(a1), (a2))

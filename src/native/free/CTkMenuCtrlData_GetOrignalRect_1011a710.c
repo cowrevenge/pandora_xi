@@ -1,18 +1,18 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1011a710.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1011a710 */
+#define XI_TYPED
 #include "CTkMenuCtrlData_GetOrignalRect_1011a710.h"
 
-uint32_t CTkMenuCtrlData_GetOrignalRect(unsigned char *self, uint32_t dest)
+uint32_t CTkMenuCtrlData_GetOrignalRect(struct o_1011a710_0 *self, uintptr_t dest)
 {
-uint32_t v1;
+    uint32_t v1;
     uint32_t v2;
-
-    v1 = xi_ld32(self + (66));
-    xi_st32(XI_PTR(unsigned char *, dest) + (0), (uint32_t)(v1));
-
-    v2 = xi_ld32(self + (70));
-    xi_st32(XI_PTR(unsigned char *, dest) + (4), (uint32_t)(v2));
-
-    return (dest & 0xFFFFFF00u) | 0x00000001u;
+    v1 = self->f_42;
+    ((struct o_1011a710_1 *)dest)->f_0 = v1;
+    v2 = self->f_46;
+    ((struct o_1011a710_1 *)dest)->f_4 = v2;
+    return ((uint32_t)dest & 0xFFFFFF00u) | 0x00000001u;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkMenuCtrlData_GetOrignalRect(a0, a1) CTkMenuCtrlData_GetOrignalRect((struct o_1011a710_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1))

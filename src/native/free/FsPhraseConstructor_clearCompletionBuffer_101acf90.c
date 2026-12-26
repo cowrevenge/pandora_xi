@@ -1,17 +1,14 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101acf90.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101acf90 */
+#define XI_TYPED
 #include "FsPhraseConstructor_clearCompletionBuffer_101acf90.h"
 
-void FsPhraseConstructor_clearCompletionBuffer(uint32_t *param_1, uint32_t *out_eax)
+void FsPhraseConstructor_clearCompletionBuffer(struct o_101acf90_0 *param_1, uint32_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *(uint32_t *)((char *)(param_1) + 3184u) = (uint32_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 3188u) = (uint32_t)(0);
-;
-      *out_eax = (uint32_t)(1); return;
-/* COW_LIFTED END */
+    param_1->f_c70 = 0;
+    param_1->f_c74 = 0;
+    *out_eax = 1;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsPhraseConstructor_clearCompletionBuffer(a0, a1) FsPhraseConstructor_clearCompletionBuffer((struct o_101acf90_0 *)(uintptr_t)(a0), (a1))

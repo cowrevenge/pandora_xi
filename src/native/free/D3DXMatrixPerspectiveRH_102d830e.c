@@ -1,35 +1,37 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102d830e.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102d830e */
+#define XI_TYPED
 #include "D3DXMatrixPerspectiveRH_102d830e.h"
 
-void D3DXMatrixPerspectiveRH(uint32_t arg1, uint32_t pnx_sp0_src, float arg_0x8, float arg_0xc, float arg_0x10, float arg_0x14, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+void D3DXMatrixPerspectiveRH(struct o_102d830e_0 *arg1, float arg_0x8, float arg_0xc, float arg_0x10, float arg_0x14, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-double d1;
+    double d1;
     double d2;
     double d3;
     double d4;
     double d5;
     d1 = (double)arg_0x10;
-    xi_st32(XI_PTR(unsigned char *, arg1) + (44), (uint32_t)(0xbf800000u));
-    d2 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, d1 + d1) / (double)arg_0x8);
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (0), (float)((float)d2));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (4), (float)((float)0.0));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (8), (float)((float)0.0));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (12), (float)((float)0.0));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (16), (float)((float)0.0));
-    d3 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, d1 + d1) / (double)arg_0xc);
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (20), (float)((float)d3));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (24), (float)((float)0.0));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (28), (float)((float)0.0));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (32), (float)((float)0.0));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (36), (float)((float)0.0));
-    d4 = xi_fr(pnx_fcw, (double)arg_0x14 / xi_fr(pnx_fcw, (double)arg_0x10 - (double)arg_0x14));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (40), (float)((float)d4));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (48), (float)((float)0.0));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (52), (float)((float)0.0));
-    d5 = xi_fr(pnx_fcw, d4 * (double)arg_0x10);
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (56), (float)((float)d5));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (60), (float)((float)0.0));
+    arg1->f_2c = 0xbf800000u;
+    d2 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, d1 + d1) / ((double)arg_0x8));
+    arg1->f_0 = (float)((float)d2);
+    arg1->f_4 = (float)((float)0.0);
+    arg1->f_8 = (float)((float)0.0);
+    arg1->f_c = (float)((float)0.0);
+    arg1->f_10 = (float)((float)0.0);
+    d3 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, d1 + d1) / ((double)arg_0xc));
+    arg1->f_14 = (float)((float)d3);
+    arg1->f_18 = (float)((float)0.0);
+    arg1->f_1c = (float)((float)0.0);
+    arg1->f_20 = (float)((float)0.0);
+    arg1->f_24 = (float)((float)0.0);
+    d4 = xi_fr(pnx_fcw, ((double)arg_0x14) / xi_fr(pnx_fcw, ((double)arg_0x10) - ((double)arg_0x14)));
+    arg1->f_28 = (float)((float)d4);
+    arg1->f_30 = (float)((float)0.0);
+    arg1->f_34 = (float)((float)0.0);
+    d5 = xi_fr(pnx_fcw, d4 * ((double)arg_0x10));
+    arg1->f_38 = (float)((float)d5);
+    arg1->f_3c = (float)((float)0.0);
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define D3DXMatrixPerspectiveRH(a0, a1, a2, a3, a4, a5, a6, a7, a8) D3DXMatrixPerspectiveRH((struct o_102d830e_0 *)(uintptr_t)(a0), (a2), (a3), (a4), (a5), (a6), (a7), (a8))

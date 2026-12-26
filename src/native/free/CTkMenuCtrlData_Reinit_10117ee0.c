@@ -1,26 +1,28 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10117ee0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10117ee0 */
+#define XI_TYPED
 #include "CTkMenuCtrlData_Reinit_10117ee0.h"
 
-void CTkMenuCtrlData_Reinit(unsigned char *self, uint32_t in_eax, uint32_t in_edx)
+void CTkMenuCtrlData_Reinit(struct o_10117ee0_0 *self, uintptr_t in_eax, uint32_t in_edx)
 {
-uint32_t eax;
+    uintptr_t eax;
     uint32_t edx;
-    uint32_t t1;
-
-    if ((int8_t)xi_ld8(self + (111)) <= 0)
+    uintptr_t t1;
+    if (((int8_t)self->f_6f) <= 0)
     {
         eax = in_eax;
     }
     else
     {
-        edx = (in_edx & 0xffffff00u) | xi_ld8(self + (111));
-        t1 = (XI_GLOBAL(uint32_t, 0x1057876cu));
-        xi_st16(XI_PTR(unsigned char *, t1) + (106), (uint16_t)((uint16_t)(xi_ld16(XI_PTR(unsigned char *, t1) + (106)) - (uint16_t)(uint32_t)(int8_t)edx)));
-        xi_st8(self + (111), (uint8_t)(0u));
+        edx = (in_edx & 0xffffff00u) | self->f_6f;
+        t1 = g_1057876c;
+        ((struct o_10117ee0_1 *)t1)->f_6a = (uint16_t)((uint16_t)(((struct o_10117ee0_1 *)t1)->f_6a - ((uint16_t)((uint32_t)((int8_t)edx)))));
+        self->f_6f = (uint8_t)0u;
         eax = t1;
     }
-    xi_st8(self + (112), (uint8_t)(0u));
-    xi_st8(self + (110), (uint8_t)(0u));
+    self->f_70 = (uint8_t)0u;
+    self->f_6e = (uint8_t)0u;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkMenuCtrlData_Reinit(a0, a1, a2) CTkMenuCtrlData_Reinit((struct o_10117ee0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2))

@@ -1,26 +1,20 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10097370.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10097370 */
+#define XI_TYPED
 #include "Acter_logic_small_10097370.h"
 
-uint32_t Acter_logic_small(uint32_t param1, uint32_t param2, uint32_t eax, uint32_t edx, uint32_t *out_ecx)
+struct o_10097370_0 *Acter_logic_small(struct o_10097370_0 *param1, uint32_t param2, uint32_t eax, uint32_t edx, uint32_t *out_ecx)
 {
-if (param1 != 0u)
+    if (param1 != 0)
     {
-        /* mov cl, byte ptr [esp + 8] */
-        *out_ecx = ((*out_ecx) & 0xFFFFFF00u) | (uint8_t)param2;
-
-        /* mov byte ptr [eax], 1 */
-        xi_st8(XI_PTR(unsigned char *, param1) + (0), (uint8_t)(1u));
-
-        /* test cl, cl / sete cl */
-        const uint8_t v = (param2 == 0u) ? 1u : 0u;
+        *out_ecx = ((*out_ecx) & 0xFFFFFF00u) | ((uint8_t)param2);
+        param1->f_0 = (uint8_t)1u;
+        uint8_t v = (param2 == 0u) ? 1u : 0u;
         *out_ecx = ((*out_ecx) & 0xFFFFFF00u) | v;
-
-        /* mov byte ptr [eax + 4], cl */
-        xi_st8(XI_PTR(unsigned char *, param1) + (4), (uint8_t)(v));
+        param1->f_4 = (uint8_t)v;
     }
-
-    /* eax is the value loaded from [esp + 4]; edx is never written. */
     return param1;
-    return 0u;
+    return 0;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define Acter_logic_small(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)Acter_logic_small((struct o_10097370_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4)))

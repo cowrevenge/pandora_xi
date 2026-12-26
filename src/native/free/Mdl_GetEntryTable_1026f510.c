@@ -1,24 +1,32 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1026f510.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1026f510 */
+#define XI_TYPED
 #include "Mdl_GetEntryTable_1026f510.h"
 
-uint32_t Mdl_GetEntryTable(uint32_t arg1, uint32_t arg2)
+uint32_t Mdl_GetEntryTable(uintptr_t *arg1, uint32_t *arg2)
 {
-uint32_t ecx;
-
-    if ((int32_t)(XI_GLOBAL(uint32_t, 0x1099aed8u)) <= 0) goto L_1026f543;
-    if ((XI_GLOBAL(uint32_t, 0x1099aedcu)) == 0u) goto L_1026f543;
-    ecx = (XI_GLOBAL(uint32_t, 0x1099aedcu));
-    if (arg1 != 0u)
+    uintptr_t ecx;
+    if (((int32_t)g_1099aed8) <= 0)
     {
-        xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(ecx));
+        goto L_1026f543;
     }
-    if (arg2 != 0u)
+    if (g_1099aedc == 0)
     {
-        xi_st32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)((XI_GLOBAL(uint32_t, 0x1099aed8u))));
+        goto L_1026f543;
+    }
+    ecx = g_1099aedc;
+    if (arg1 != 0)
+    {
+        *arg1 = ecx;
+    }
+    if (arg2 != 0)
+    {
+        *arg2 = g_1099aed8;
     }
     return 1u;
-L_1026f543: ;
+L_1026f543:;
     return 0u;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define Mdl_GetEntryTable(a0, a1) Mdl_GetEntryTable((uintptr_t *)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1))

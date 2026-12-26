@@ -1,10 +1,10 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1027ff80.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1027ff80 */
+#define XI_TYPED
 #include "Mat4x4_float_math_routine_a_1027ff80.h"
 
-void Mat4x4_float_math_routine_a(uint32_t arg1, uint32_t arg2, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+void Mat4x4_float_math_routine_a(struct o_1027ff80_0 *arg1, struct o_1027ff80_1 *arg2, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-double d1;
+    double d1;
     double d10;
     double d11;
     double d12;
@@ -20,38 +20,40 @@ double d1;
     double d7;
     double d8;
     double d9;
-
-    d1 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (0)) + (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (0)));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (0), (float)((float)d1));
-    d2 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (4)) + (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (4)));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (4), (float)((float)d2));
-    d3 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (8)) + (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (8)));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (8), (float)((float)d3));
-    d4 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (12)) + (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (12)));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (12), (float)((float)d4));
-    d5 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (16)) + (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (16)));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (16), (float)((float)d5));
-    d6 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (20)) + (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (20)));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (20), (float)((float)d6));
-    d7 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (24)) + (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (24)));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (24), (float)((float)d7));
-    d8 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (28)) + (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (28)));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (28), (float)((float)d8));
-    d9 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (32)) + (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (32)));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (32), (float)((float)d9));
-    d10 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (36)) + (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (36)));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (36), (float)((float)d10));
-    d11 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (40)) + (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (40)));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (40), (float)((float)d11));
-    d12 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (44)) + (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (44)));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (44), (float)((float)d12));
-    d13 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (48)) + (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (48)));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (48), (float)((float)d13));
-    d14 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (52)) + (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (52)));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (52), (float)((float)d14));
-    d15 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (56)) + (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (56)));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (56), (float)((float)d15));
-    d16 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (60)) + (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (60)));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (60), (float)((float)d16));
+    d1 = xi_fr(pnx_fcw, ((double)arg1->f_0) + ((double)arg2->f_0));
+    arg1->f_0 = (float)((float)d1);
+    d2 = xi_fr(pnx_fcw, ((double)arg2->f_4) + ((double)arg1->f_4));
+    arg1->f_4 = (float)((float)d2);
+    d3 = xi_fr(pnx_fcw, ((double)arg2->f_8) + ((double)arg1->f_8));
+    arg1->f_8 = (float)((float)d3);
+    d4 = xi_fr(pnx_fcw, ((double)arg2->f_c) + ((double)arg1->f_c));
+    arg1->f_c = (float)((float)d4);
+    d5 = xi_fr(pnx_fcw, ((double)arg2->f_10) + ((double)arg1->f_10));
+    arg1->f_10 = (float)((float)d5);
+    d6 = xi_fr(pnx_fcw, ((double)arg2->f_14) + ((double)arg1->f_14));
+    arg1->f_14 = (float)((float)d6);
+    d7 = xi_fr(pnx_fcw, ((double)arg2->f_18) + ((double)arg1->f_18));
+    arg1->f_18 = (float)((float)d7);
+    d8 = xi_fr(pnx_fcw, ((double)arg2->f_1c) + ((double)arg1->f_1c));
+    arg1->f_1c = (float)((float)d8);
+    d9 = xi_fr(pnx_fcw, ((double)arg2->f_20) + ((double)arg1->f_20));
+    arg1->f_20 = (float)((float)d9);
+    d10 = xi_fr(pnx_fcw, ((double)arg2->f_24) + ((double)arg1->f_24));
+    arg1->f_24 = (float)((float)d10);
+    d11 = xi_fr(pnx_fcw, ((double)arg2->f_28) + ((double)arg1->f_28));
+    arg1->f_28 = (float)((float)d11);
+    d12 = xi_fr(pnx_fcw, ((double)arg2->f_2c) + ((double)arg1->f_2c));
+    arg1->f_2c = (float)((float)d12);
+    d13 = xi_fr(pnx_fcw, ((double)arg2->f_30) + ((double)arg1->f_30));
+    arg1->f_30 = (float)((float)d13);
+    d14 = xi_fr(pnx_fcw, ((double)arg2->f_34) + ((double)arg1->f_34));
+    arg1->f_34 = (float)((float)d14);
+    d15 = xi_fr(pnx_fcw, ((double)arg2->f_38) + ((double)arg1->f_38));
+    arg1->f_38 = (float)((float)d15);
+    d16 = xi_fr(pnx_fcw, ((double)arg2->f_3c) + ((double)arg1->f_3c));
+    arg1->f_3c = (float)((float)d16);
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define Mat4x4_float_math_routine_a(a0, a1, a2, a3, a4) Mat4x4_float_math_routine_a((struct o_1027ff80_0 *)(uintptr_t)(a0), (struct o_1027ff80_1 *)(uintptr_t)(a1), (a2), (a3), (a4))

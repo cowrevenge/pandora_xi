@@ -11142,6 +11142,21 @@ def _header_path(name):
     return _HEADER_PATHS.get(name)
 
 
+def _typed_unit_stays(cpath, hpath):
+    """True when the unit on disk is true 64-bit code written by tools/type64. This generator writes 32-bit addresses;
+    it must never write them over such a unit. PNX_KEEP_TYPED=0 restores the unconditional write."""
+    if (os.environ.get('PNX_KEEP_TYPED') or '1').strip().lower() in ('0', 'off', 'no', 'false'):
+        return False
+    try:
+        with open(cpath, encoding='utf-8', errors='replace') as fh:
+            if '#define XI_TYPED' not in fh.read(400):
+                return False
+        with open(hpath, encoding='utf-8', errors='replace') as fh:
+            return 'objects64.h' in fh.read(600)
+    except OSError:
+        return False
+
+
 def _repaired_unit_stays(entry, path, header):
     """True when the file at `path` is a repaired unit the 32-bit judge proved (tools/pnx_ai.py installed it and
     listed it in notes/ai_units.json) and this render still emits the prototype it was proved with.
@@ -11269,6 +11284,15 @@ def main():
         os.makedirs(outdir, exist_ok=True)
         fname = re.search(r'(?:uint32_t|void)\s+(\w+)\(', native).group(1)
         stem = '%s_%s' % (fname, e)           # must match the #include emitted above
+        if _typed_unit_stays(os.path.join(outdir, '%s.c' % stem), os.path.join(outdir, '%s.h' % stem)):
+            kept_repairs += 1                   # true 64-bit already (tools/type64): never written back to 32-bit
+            open(os.path.join(JUDGE_SRC, 'cow_%s.c' % e), 'w', encoding='utf-8').write(shim)
+            if sig:
+                registry[e] = sig
+            done += 1
+            if args.limit and done >= args.limit:
+                break
+            continue
         open(os.path.join(outdir, '%s.h' % stem), 'w', encoding='utf-8').write(header)
         if _repaired_unit_stays(e, os.path.join(outdir, '%s.c' % stem), header):
             kept_repairs += 1                   # judged gold with this prototype: the render does not undo it

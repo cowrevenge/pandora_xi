@@ -1,22 +1,27 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10107830.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10107830 */
+#define XI_TYPED
 #include "FFWCaClrQueryLevel_10107830.h"
 
-uint32_t FFWCaClrQueryLevel(uint32_t arg1)
+uint32_t FFWCaClrQueryLevel(struct o_10107830_0 *arg1)
 {
-uint32_t eax;
+    uint32_t eax;
     uint32_t edx;
     uint32_t t1;
-
-    if ((xi_ld32(XI_PTR(unsigned char *, arg1) + (0)) & 0x10u) == 0u) goto L_10107854;
-    eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
-    edx = xi_ld32(XI_PTR(unsigned char *, arg1) + (0)) & 0x10u;
+    if ((arg1->f_0 & 0x10u) == 0u)
+    {
+        goto L_10107854;
+    }
+    eax = arg1->f_0;
+    edx = arg1->f_0 & 0x10u;
     t1 = (eax & 0xffffff00u) | (eax & 0xefu);
-    xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(t1));
-    xi_st16(XI_PTR(unsigned char *, arg1) + (28), (uint16_t)(0xffffu));
-    xi_st16(XI_PTR(unsigned char *, arg1) + (30), (uint16_t)(0xffffu));
+    arg1->f_0 = t1;
+    arg1->f_1c = (uint16_t)0xffffu;
+    arg1->f_1e = (uint16_t)0xffffu;
     return 1u;
-L_10107854: ;
+L_10107854:;
     return 0u;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FFWCaClrQueryLevel(a0) FFWCaClrQueryLevel((struct o_10107830_0 *)(uintptr_t)(a0))

@@ -1,25 +1,30 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10112420.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10112420 */
+#define XI_TYPED
 #include "FDtNodeSlotIter_IsDone_10112420.h"
 
-uint32_t FDtNodeSlotIter_IsDone(unsigned char *self, uint32_t in_eax)
+uintptr_t FDtNodeSlotIter_IsDone(struct o_10112420_0 *self, uint32_t in_eax)
 {
-uint32_t eax;
-
-    if (xi_ld8(self + (5)) == 0u)
+    uintptr_t eax;
+    if (self->f_5 == 0u)
     {
-        eax = (in_eax & 0xffffff00u) | xi_ld8(self + (5));
+        eax = (in_eax & 0xffffff00u) | self->f_5;
         goto L_1011243b;
     }
-    if (xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (16))) + (4)) == 0u)
+    if (((struct o_10112420_eax *)self->f_10)->f_4 == 0u)
     {
-        eax = xi_ld32(self + (16));
+        eax = self->f_10;
         goto L_1011243b;
     }
-    eax = xi_ld32(self + (16));
-    if (xi_ld32(XI_PTR(unsigned char *, eax) + (8)) == 0u) goto L_1011243b;
-    return eax & 0xffffff00u;
-L_1011243b: ;
-    return (eax & 0xffffff00u) | 1u;
+    eax = self->f_10;
+    if (((struct o_10112420_eax *)eax)->f_8 == 0u)
+    {
+        goto L_1011243b;
+    }
+    return (uint32_t)eax & 0xffffff00u;
+L_1011243b:;
+    return ((uint32_t)eax & 0xffffff00u) | 1u;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FDtNodeSlotIter_IsDone(a0, a1) ((uint32_t)(uintptr_t)FDtNodeSlotIter_IsDone((struct o_10112420_0 *)(uintptr_t)(a0), (a1)))

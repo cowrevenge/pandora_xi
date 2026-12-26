@@ -364,6 +364,7 @@ def true64_rows(t):
     tot = float(t.get('total') or 21505)
     rows = [('TRUE 64-BIT GOLD', '%s' % t.get('gold_true64'), '%.2f%% of %d | counted %s'
              % (100.0 * int(t.get('gold_true64') or 0) / tot, tot, t.get('at'))),
+            ('  64-bit, waiting for the judge', '%s' % t.get('waiting_for_judge', 0), 'rewritten, new text not judged yet'),
             ('  gold but boxed', '%s' % t.get('gold_boxed'), 'still 32-bit inside, not counted'),
             ('  units true 64-bit', '%s' % t.get('true64'), '%s boxed' % t.get('boxed'))]
     alone = t.get('only_this_reason') or {}

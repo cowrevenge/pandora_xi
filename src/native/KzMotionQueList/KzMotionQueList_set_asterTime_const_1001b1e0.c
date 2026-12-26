@@ -1,15 +1,12 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1001b1e0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1001b1e0 */
+#define XI_TYPED
 #include "KzMotionQueList_set_asterTime_const_1001b1e0.h"
 
-void KzMotionQueList_set_asterTime_const(uint32_t *param_1)
+void KzMotionQueList_set_asterTime_const(struct o_1001b1e0_0 *param_1)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *(uint32_t *)((char *)(param_1) + 8u) = (uint32_t)(0);
-;
-      return;
-/* COW_LIFTED END */
+    param_1->f_8 = 0;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define KzMotionQueList_set_asterTime_const(a0) KzMotionQueList_set_asterTime_const((struct o_1001b1e0_0 *)(uintptr_t)(a0))

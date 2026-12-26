@@ -1,15 +1,9 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100354d0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100354d0 */
+#define XI_TYPED
 #include "YmSoundElem_YmSoundElem_clear_global_f_100354d0.h"
 
-void YmSoundElem_YmSoundElem_clear_global_f()
+void YmSoundElem_YmSoundElem_clear_global_f(void)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    XI_GLOBAL(uint32_t, 0x1046279cu) = (uint32_t)(0);
-;
-      return;
-/* COW_LIFTED END */
+    g_1046279c = 0;
+    return;
 }

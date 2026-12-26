@@ -1,21 +1,15 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1005ed90.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1005ed90 */
+#define XI_TYPED
 #include "PathDriveActorTask_fn_1005ed90_1005ed90.h"
 
-void PathDriveActorTask_fn_1005ed90(uint32_t *param_1, uint32_t *param_2)
+void PathDriveActorTask_fn_1005ed90(struct o_1005ed90_0 *param_1, struct o_1005ed90_1 *param_2)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *(float *)((char *)(param_1) + 0u) = (*(float *)((char *)(param_2) + 0u)) + (*(float *)((char *)(param_1) + 0u));
-;
-      *(float *)((char *)(param_1) + 4u) = (*(float *)((char *)(param_2) + 4u)) + (*(float *)((char *)(param_1) + 4u));
-;
-      *(float *)((char *)(param_1) + 8u) = (*(float *)((char *)(param_2) + 8u)) + (*(float *)((char *)(param_1) + 8u));
-;
-      *(float *)((char *)(param_1) + 12u) = (*(float *)((char *)(param_2) + 12u)) + (*(float *)((char *)(param_1) + 12u));
-;
-      return;
-/* COW_LIFTED END */
+    param_1->f_0 = param_2->f_0 + param_1->f_0;
+    param_1->f_4 = param_2->f_4 + param_1->f_4;
+    param_1->f_8 = param_2->f_8 + param_1->f_8;
+    param_1->f_c = param_2->f_c + param_1->f_c;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define PathDriveActorTask_fn_1005ed90(a0, a1) PathDriveActorTask_fn_1005ed90((struct o_1005ed90_0 *)(uintptr_t)(a0), (struct o_1005ed90_1 *)(uintptr_t)(a1))

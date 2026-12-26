@@ -1,67 +1,69 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1009ac20.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1009ac20 */
+#define XI_TYPED
 #include "CodeCHOCOBO_7XiEventFv_forward_helper_shared_step_1009ac20.h"
 
-void CodeCHOCOBO_7XiEventFv_forward_helper_shared_step(unsigned char *self, uint32_t arg1, uint32_t in_eax)
+void CodeCHOCOBO_7XiEventFv_forward_helper_shared_step(struct o_1009ac20_0 *self, uintptr_t arg1, uint32_t in_eax)
 {
-uint32_t eax;
+    uint32_t eax;
     uint32_t esi;
-
-    if (xi_ld8(self + (0)) == (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, arg1) + (0)))
+    if (self->f_0 == ((uint32_t)((int8_t)((struct o_1009ac20_1 *)arg1)->f_0)))
     {
-        eax = (in_eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg1) + (0));
+        eax = (in_eax & 0xffffff00u) | ((struct o_1009ac20_1 *)arg1)->f_0;
     }
     else
     {
-        eax = (in_eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg1) + (0));
-        xi_st8(self + (36), (uint8_t)(xi_ld8(self + (36)) | 1u));
-        xi_st8(self + (0), (uint8_t)((uint8_t)eax));
+        eax = (in_eax & 0xffffff00u) | ((struct o_1009ac20_1 *)arg1)->f_0;
+        self->f_24 = (uint8_t)(self->f_24 | 1u);
+        self->f_0 = (uint8_t)((uint8_t)eax);
     }
-    if (xi_ld16(self + (4)) == xi_ld16(XI_PTR(unsigned char *, arg1) + (2)))
+    if (self->f_4 == ((struct o_1009ac20_1 *)arg1)->f_2)
     {
-        eax = (eax & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, arg1) + (2));
-    }
-    else
-    {
-        eax = (eax & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, arg1) + (2));
-        xi_st16(self + (4), (uint16_t)((uint16_t)eax));
-        xi_st8(self + (34), (uint8_t)(xi_ld8(self + (34)) | 2u));
-    }
-    if (xi_ld16(self + (6)) == xi_ld16(XI_PTR(unsigned char *, arg1) + (4)))
-    {
-        eax = (eax & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, arg1) + (4));
+        eax = (eax & 0xffff0000u) | ((struct o_1009ac20_1 *)arg1)->f_2;
     }
     else
     {
-        eax = (eax & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, arg1) + (4));
-        xi_st16(self + (6), (uint16_t)((uint16_t)eax));
-        xi_st8(self + (34), (uint8_t)(xi_ld8(self + (34)) | 4u));
+        eax = (eax & 0xffff0000u) | ((struct o_1009ac20_1 *)arg1)->f_2;
+        self->f_4 = (uint16_t)((uint16_t)eax);
+        self->f_22 = (uint8_t)(self->f_22 | 2u);
     }
-    if (xi_ld16(self + (8)) == xi_ld16(XI_PTR(unsigned char *, arg1) + (6)))
+    if (self->f_6 == ((struct o_1009ac20_1 *)arg1)->f_4)
     {
-        eax = (eax & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, arg1) + (6));
-    }
-    else
-    {
-        eax = (eax & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, arg1) + (6));
-        xi_st16(self + (8), (uint16_t)((uint16_t)eax));
-        xi_st8(self + (34), (uint8_t)(xi_ld8(self + (34)) | 8u));
-    }
-    if (xi_ld16(self + (12)) == xi_ld16(XI_PTR(unsigned char *, arg1) + (10)))
-    {
-        eax = (eax & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, arg1) + (10));
+        eax = (eax & 0xffff0000u) | ((struct o_1009ac20_1 *)arg1)->f_4;
     }
     else
     {
-        eax = (eax & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, arg1) + (10));
-        xi_st16(self + (12), (uint16_t)((uint16_t)eax));
-        xi_st8(self + (34), (uint8_t)(xi_ld8(self + (34)) | 0x20u));
+        eax = (eax & 0xffff0000u) | ((struct o_1009ac20_1 *)arg1)->f_4;
+        self->f_6 = (uint16_t)((uint16_t)eax);
+        self->f_22 = (uint8_t)(self->f_22 | 4u);
     }
-    if (xi_ld16(self + (10)) != xi_ld16(XI_PTR(unsigned char *, arg1) + (8)))
+    if (self->f_8 == ((struct o_1009ac20_1 *)arg1)->f_6)
     {
-        esi = (arg1 & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, arg1) + (8));
-        xi_st16(self + (10), (uint16_t)((uint16_t)esi));
-        xi_st8(self + (34), (uint8_t)(xi_ld8(self + (34)) | 0x10u));
+        eax = (eax & 0xffff0000u) | ((struct o_1009ac20_1 *)arg1)->f_6;
+    }
+    else
+    {
+        eax = (eax & 0xffff0000u) | ((struct o_1009ac20_1 *)arg1)->f_6;
+        self->f_8 = (uint16_t)((uint16_t)eax);
+        self->f_22 = (uint8_t)(self->f_22 | 8u);
+    }
+    if (self->f_c == ((struct o_1009ac20_1 *)arg1)->f_a)
+    {
+        eax = (eax & 0xffff0000u) | ((struct o_1009ac20_1 *)arg1)->f_a;
+    }
+    else
+    {
+        eax = (eax & 0xffff0000u) | ((struct o_1009ac20_1 *)arg1)->f_a;
+        self->f_c = (uint16_t)((uint16_t)eax);
+        self->f_22 = (uint8_t)(self->f_22 | 0x20u);
+    }
+    if (self->f_a != ((struct o_1009ac20_1 *)arg1)->f_8)
+    {
+        esi = ((uint32_t)arg1 & 0xffff0000u) | ((struct o_1009ac20_1 *)arg1)->f_8;
+        self->f_a = (uint16_t)((uint16_t)esi);
+        self->f_22 = (uint8_t)(self->f_22 | 0x10u);
     }
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CodeCHOCOBO_7XiEventFv_forward_helper_shared_step(a0, a1, a2) CodeCHOCOBO_7XiEventFv_forward_helper_shared_step((struct o_1009ac20_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2))

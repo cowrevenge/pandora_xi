@@ -1,23 +1,17 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10103dd0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10103dd0 */
+#define XI_TYPED
 #include "gcPreferenceSaveSend_inner_step_a_10103dd0.h"
 
-uint32_t gcPreferenceSaveSend_inner_step_a(uint32_t unused_arg0, uint32_t value, uint32_t eax)
+uint32_t gcPreferenceSaveSend_inner_step_a(uintptr_t unused_arg0, uint32_t value, uint32_t eax)
 {
-(void)unused_arg0;
-
+    (void)unused_arg0;
     uint32_t x = value;
-
-    /* lea eax, [eax + eax*4 + 5] */
-    x = (uint32_t)(x + x * 4u + 5u);
-
-    /* lea eax, [eax + eax*4] */
-    x = (uint32_t)(x + x * 4u);
-
-    /* add eax, eax */
+    x = (uint32_t)((x + (x * 4u)) + 5u);
+    x = (uint32_t)(x + (x * 4u));
     x = (uint32_t)(x + x);
-
-    /* cmp eax, 0x40 / seta al: preserve upper 31 bits, set low byte by unsigned > */
-    return (x & 0xFFFFFF00u) | (x > 0x40u ? 1u : 0u);
+    return (x & 0xFFFFFF00u) | ((x > 0x40u) ? 1u : 0u);
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define gcPreferenceSaveSend_inner_step_a(a0, a1, a2) gcPreferenceSaveSend_inner_step_a((uintptr_t)(uintptr_t)(a0), (a1), (a2))

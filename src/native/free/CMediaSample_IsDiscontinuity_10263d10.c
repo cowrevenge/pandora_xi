@@ -1,13 +1,12 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10263d10.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10263d10 */
+#define XI_TYPED
 #include "CMediaSample_IsDiscontinuity_10263d10.h"
 
-void CMediaSample_IsDiscontinuity(uint32_t *param_1, uint32_t *out_eax)
+void CMediaSample_IsDiscontinuity(struct o_10263d10_0 *param_1, uint32_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *out_eax = (uint32_t)(uintptr_t)((uint32_t)((uint8_t)~(*(uint8_t *)((char *)(param_1) + 4u)) >> 2 & 1)); return;
-/* COW_LIFTED END */
+    *out_eax = (uint32_t)((uint32_t)((uint32_t)((((uint8_t)(~param_1->f_4)) >> 2) & 1)));
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CMediaSample_IsDiscontinuity(a0, a1) CMediaSample_IsDiscontinuity((struct o_10263d10_0 *)(uintptr_t)(a0), (a1))

@@ -1,10 +1,10 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10263b50.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10263b50 */
+#define XI_TYPED
 #include "CMediaSample_GetTime_10263b50.h"
 
-uint32_t CMediaSample_GetTime(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t *out_edx)
+uint32_t CMediaSample_GetTime(struct o_10263b50_0 *arg1, struct o_10263b50_1 *arg2, struct o_10263b50_2 *arg3, uint32_t *out_edx)
 {
-uint32_t ecx;
+    uint32_t ecx;
     uint32_t t1;
     uint32_t t10;
     uint32_t t2;
@@ -15,34 +15,42 @@ uint32_t ecx;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-
-    if (xi_ld32(XI_PTR(unsigned char *, arg1) + (4)) >> 8u & 1u) goto L_10263b95;
-    ecx = xi_ld32(XI_PTR(unsigned char *, arg1) + (4));
-    if ((ecx & 0x10u) != 0u) goto L_10263b69;
+    if ((arg1->f_4 >> 8u) & 1u)
+    {
+        goto L_10263b95;
+    }
+    ecx = arg1->f_4;
+    if ((ecx & 0x10u) != 0u)
+    {
+        goto L_10263b69;
+    }
     return 0x80040249u;
-L_10263b69: ;
-    t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (32));
-    xi_st32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)(t1));
-    t2 = xi_ld32(XI_PTR(unsigned char *, arg1) + (36));
-    xi_st32(XI_PTR(unsigned char *, arg2) + (4), (uint32_t)(t2));
-    t3 = xi_ld32(XI_PTR(unsigned char *, arg1) + (32)) + 1u;
-    t4 = xi_ld32(XI_PTR(unsigned char *, arg1) + (36));
-    t5 = xi_ld32(XI_PTR(unsigned char *, arg1) + (32));
-    xi_st32(XI_PTR(unsigned char *, arg3) + (0), (uint32_t)(t3));
-    t6 = t4 + (t5 + 1u < t5);
-    xi_st32(XI_PTR(unsigned char *, arg3) + (4), (uint32_t)(t6));
+L_10263b69:;
+    t1 = arg1->f_20;
+    arg2->f_0 = t1;
+    t2 = arg1->f_24;
+    arg2->f_4 = t2;
+    t3 = arg1->f_20 + 1u;
+    t4 = arg1->f_24;
+    t5 = arg1->f_20;
+    arg3->f_0 = t3;
+    t6 = t4 + ((t5 + 1u) < t5);
+    arg3->f_4 = t6;
     *out_edx = t6;
     return 0x40270u;
-L_10263b95: ;
-    t7 = xi_ld32(XI_PTR(unsigned char *, arg1) + (32));
-    xi_st32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)(t7));
-    t8 = xi_ld32(XI_PTR(unsigned char *, arg1) + (36));
-    xi_st32(XI_PTR(unsigned char *, arg2) + (4), (uint32_t)(t8));
-    t9 = xi_ld32(XI_PTR(unsigned char *, arg1) + (40));
-    xi_st32(XI_PTR(unsigned char *, arg3) + (0), (uint32_t)(t9));
-    t10 = xi_ld32(XI_PTR(unsigned char *, arg1) + (44));
-    xi_st32(XI_PTR(unsigned char *, arg3) + (4), (uint32_t)(t10));
+L_10263b95:;
+    t7 = arg1->f_20;
+    arg2->f_0 = t7;
+    t8 = arg1->f_24;
+    arg2->f_4 = t8;
+    t9 = arg1->f_28;
+    arg3->f_0 = t9;
+    t10 = arg1->f_2c;
+    arg3->f_4 = t10;
     *out_edx = t9;
     return 0u;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CMediaSample_GetTime(a0, a1, a2, a3) CMediaSample_GetTime((struct o_10263b50_0 *)(uintptr_t)(a0), (struct o_10263b50_1 *)(uintptr_t)(a1), (struct o_10263b50_2 *)(uintptr_t)(a2), (a3))

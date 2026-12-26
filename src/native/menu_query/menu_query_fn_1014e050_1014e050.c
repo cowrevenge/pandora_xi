@@ -1,17 +1,23 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1014e050.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1014e050 */
+#define XI_TYPED
 #include "menu_query_fn_1014e050_1014e050.h"
 
-void menu_query_fn_1014e050(uint32_t arg1, uint32_t in_df)
+void menu_query_fn_1014e050(uintptr_t arg1, uint32_t in_df)
 {
-uint32_t eax;
+    uint32_t eax;
     uint32_t ecx;
-    uint32_t edi;
-    ;
-
+    uintptr_t edi;
     edi = arg1;
     eax = 0xffffffffu;
     ecx = 8u;
-    while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)((uint32_t)eax)); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
+    while (ecx)
+    {
+        *((uint32_t *)edi) = eax;
+        edi += in_df ? ((uint32_t)(-4)) : 4u;
+        ecx--;
+    }
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define menu_query_fn_1014e050(a0, a1) menu_query_fn_1014e050((uintptr_t)(uintptr_t)(a0), (a1))

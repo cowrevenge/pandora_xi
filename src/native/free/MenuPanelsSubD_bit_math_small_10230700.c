@@ -1,38 +1,40 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10230700.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10230700 */
+#define XI_TYPED
 #include "MenuPanelsSubD_bit_math_small_10230700.h"
 
-uint32_t MenuPanelsSubD_bit_math_small(unsigned char *self, uint32_t arg1, uint32_t *out_edx)
+uintptr_t MenuPanelsSubD_bit_math_small(struct o_10230700_0 *self, uint32_t arg1, uint32_t *out_edx)
 {
-uint32_t eax;
+    uintptr_t eax;
     uint32_t edx;
-
-    if (xi_ld32(self + (4)) != 0u)
+    if (self->f_4 != 0)
     {
-        eax = xi_ld32(self + (4));
+        eax = self->f_4;
         goto L_1023070d;
     }
-    eax = xi_ld32(self + (4));
-    return eax & 0xffff0000u;
-L_1023070d: ;
-    if (xi_ld32(XI_PTR(unsigned char *, eax) + (5496)) != 0u)
+    eax = self->f_4;
+    return (uint32_t)eax & 0xffff0000u;
+L_1023070d:;
+    if (((struct o_10230700_eax *)eax)->f_1578 != 0)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, eax) + (5496));
+        eax = ((struct o_10230700_eax *)eax)->f_1578;
         goto L_1023071d;
     }
-    eax = xi_ld32(XI_PTR(unsigned char *, eax) + (5496));
-    return eax & 0xffff0000u;
-L_1023071d: ;
-    if ((int32_t)arg1 < (int32_t)xi_ld16(XI_PTR(unsigned char *, eax) + (0)))
+    eax = ((struct o_10230700_eax *)eax)->f_1578;
+    return (uint32_t)eax & 0xffff0000u;
+L_1023071d:;
+    if (((int32_t)arg1) < ((int32_t)((struct o_10230700_eax *)eax)->f_0))
     {
-        edx = xi_ld16(XI_PTR(unsigned char *, eax) + (0));
+        edx = ((struct o_10230700_eax *)eax)->f_0;
         goto L_10230730;
     }
-    edx = xi_ld16(XI_PTR(unsigned char *, eax) + (0));
+    edx = ((struct o_10230700_eax *)eax)->f_0;
     *out_edx = edx;
-    return eax & 0xffff0000u;
-L_10230730: ;
+    return (uint32_t)eax & 0xffff0000u;
+L_10230730:;
     *out_edx = edx;
-    return (eax & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, arg1 * 0x14u + eax + 4u));
+    return ((uint32_t)eax & 0xffff0000u) | ((struct o_10230700_eax *)eax)->a_4[(int32_t)arg1].m_0;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define MenuPanelsSubD_bit_math_small(a0, a1, a2) ((uint32_t)(uintptr_t)MenuPanelsSubD_bit_math_small((struct o_10230700_0 *)(uintptr_t)(a0), (a1), (a2)))

@@ -1,21 +1,22 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10083410.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10083410 */
+#define XI_TYPED
 #include "XiActor_GetHPPercent_10083410.h"
 
-uint32_t XiActor_GetHPPercent(unsigned char *self)
+uintptr_t XiActor_GetHPPercent(struct o_10083410_0 *self)
 {
-uint32_t eax = xi_ld32(self + (112));
-
-    if (eax != 0u)
+    uintptr_t eax = self->f_70;
+    if (eax != 0)
     {
-        const uint32_t ptr = eax;
-        eax = (eax & 0xFFFFFF00u) | (uint32_t)xi_ld8(XI_PTR(unsigned char *, ptr) + (236));
+        uintptr_t ptr = eax;
+        eax = ((uint32_t)eax & 0xFFFFFF00u) | ((uint32_t)((struct o_10083410_eax *)ptr)->f_ec);
     }
     else
     {
         eax = 0u;
     }
-
     return eax;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiActor_GetHPPercent(a0) ((uint32_t)(uintptr_t)XiActor_GetHPPercent((struct o_10083410_0 *)(uintptr_t)(a0)))

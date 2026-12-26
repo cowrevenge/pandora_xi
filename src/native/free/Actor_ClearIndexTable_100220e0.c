@@ -1,45 +1,27 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100220e0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100220e0 */
+#define XI_TYPED
 #include "Actor_ClearIndexTable_100220e0.h"
 
-void Actor_ClearIndexTable(uint32_t *param_1)
+void Actor_ClearIndexTable(struct o_100220e0_0 *param_1)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *(uint8_t *)((char *)(param_1) + 0u) = (uint8_t)(0xff);
-;
-      *(uint8_t *)((char *)(param_1) + 1u) = (uint8_t)(0xff);
-;
-      *(uint8_t *)((char *)(param_1) + 2u) = (uint8_t)(0xff);
-;
-      *(uint8_t *)((char *)(param_1) + 3u) = (uint8_t)(0xff);
-;
-      *(uint8_t *)((char *)(param_1) + 4u) = (uint8_t)(0xff);
-;
-      *(uint8_t *)((char *)(param_1) + 5u) = (uint8_t)(0xff);
-;
-      *(uint8_t *)((char *)(param_1) + 6u) = (uint8_t)(0xff);
-;
-      *(uint8_t *)((char *)(param_1) + 7u) = (uint8_t)(0xff);
-;
-      *(uint8_t *)((char *)(param_1) + 8u) = (uint8_t)(0xff);
-;
-      *(uint8_t *)((char *)(param_1) + 9u) = (uint8_t)(0xff);
-;
-      *(uint8_t *)((char *)(param_1) + 10u) = (uint8_t)(0xff);
-;
-      *(uint8_t *)((char *)(param_1) + 11u) = (uint8_t)(0xff);
-;
-      *(uint8_t *)((char *)(param_1) + 12u) = (uint8_t)(0xff);
-;
-      *(uint8_t *)((char *)(param_1) + 13u) = (uint8_t)(0xff);
-;
-      *(uint8_t *)((char *)(param_1) + 14u) = (uint8_t)(0xff);
-;
-      *(uint8_t *)((char *)(param_1) + 15u) = (uint8_t)(0xff);
-;
-      return;
-/* COW_LIFTED END */
+    param_1->f_0 = (uint8_t)0xff;
+    param_1->f_1 = (uint8_t)0xff;
+    param_1->f_2 = (uint8_t)0xff;
+    param_1->f_3 = (uint8_t)0xff;
+    param_1->f_4 = (uint8_t)0xff;
+    param_1->f_5 = (uint8_t)0xff;
+    param_1->f_6 = (uint8_t)0xff;
+    param_1->f_7 = (uint8_t)0xff;
+    param_1->f_8 = (uint8_t)0xff;
+    param_1->f_9 = (uint8_t)0xff;
+    param_1->f_a = (uint8_t)0xff;
+    param_1->f_b = (uint8_t)0xff;
+    param_1->f_c = (uint8_t)0xff;
+    param_1->f_d = (uint8_t)0xff;
+    param_1->f_e = (uint8_t)0xff;
+    param_1->f_f = (uint8_t)0xff;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define Actor_ClearIndexTable(a0) Actor_ClearIndexTable((struct o_100220e0_0 *)(uintptr_t)(a0))

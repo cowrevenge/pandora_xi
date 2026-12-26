@@ -1,10 +1,13 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10321796.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10321796 */
+#define XI_TYPED
 #include "free_DestructExceptionObject_fragment_10321796_10321796.h"
 
-uint32_t free_DestructExceptionObject_fragment_10321796(uint32_t in_ebp)
+uint32_t free_DestructExceptionObject_fragment_10321796(struct o_10321796_0 *in_ebp)
 {
-uint8_t val = xi_ld8(XI_PTR(unsigned char *, in_ebp) + (12));
+    uint8_t val = in_ebp->f_c;
     return (val != 0) ? 1u : 0u;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define free_DestructExceptionObject_fragment_10321796(a0) free_DestructExceptionObject_fragment_10321796((struct o_10321796_0 *)(uintptr_t)(a0))

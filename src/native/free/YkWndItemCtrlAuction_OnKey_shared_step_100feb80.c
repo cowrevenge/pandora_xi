@@ -1,22 +1,30 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100feb80.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100feb80 */
+#define XI_TYPED
 #include "YkWndItemCtrlAuction_OnKey_shared_step_100feb80.h"
 
-uint32_t YkWndItemCtrlAuction_OnKey_shared_step(uint32_t arg2)
+uint32_t YkWndItemCtrlAuction_OnKey_shared_step(uintptr_t arg2)
 {
-uint32_t eax;
-
-    if (arg2 == 0u) goto L_100feba2;
-    if (xi_ld8(XI_PTR(unsigned char *, arg2) + (0)) != 1u) goto L_100feba2;
-    if ((xi_ld16(XI_PTR(unsigned char *, arg2) + (2)) >> 8u & 0x20u) == 0u)
+    uint32_t eax;
+    if (arg2 == 0)
     {
-        eax = (arg2 & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, arg2) + (2));
+        goto L_100feba2;
+    }
+    if (((struct o_100feb80_0 *)arg2)->f_0 != 1u)
+    {
+        goto L_100feba2;
+    }
+    if (((((struct o_100feb80_0 *)arg2)->f_2 >> 8u) & 0x20u) == 0u)
+    {
+        eax = ((uint32_t)arg2 & 0xffff0000u) | ((struct o_100feb80_0 *)arg2)->f_2;
         goto L_100feb99;
     }
     return 0u;
-L_100feb99: ;
-    return ~eax >> 0xcu & 1u;
-L_100feba2: ;
-    return (arg2 & 0xffffff00u) | 1u;
+L_100feb99:;
+    return ((~eax) >> 0xcu) & 1u;
+L_100feba2:;
+    return ((uint32_t)arg2 & 0xffffff00u) | 1u;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndItemCtrlAuction_OnKey_shared_step(a0) YkWndItemCtrlAuction_OnKey_shared_step((uintptr_t)(uintptr_t)(a0))

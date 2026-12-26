@@ -1,19 +1,16 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10124b50.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10124b50 */
+#define XI_TYPED
 #include "CTkMouse_OnMButtonUp_10124b50.h"
 
-void CTkMouse_OnMButtonUp(uint32_t *param_1)
+void CTkMouse_OnMButtonUp(struct o_10124b50_0 *param_1)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    if (((*(uint32_t *)((char *)(param_1) + 100u)) & 4) == 0) {
-        *(uint32_t *)((char *)(param_1) + 88u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 88u)) ^ 4);
-;
-        *(uint32_t *)((char *)(param_1) + 100u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 100u)) | 4);
-;
-      }
-      return;
-/* COW_LIFTED END */
+    if ((param_1->f_64 & 4) == 0)
+    {
+        param_1->f_58 = (uint32_t)((uint32_t)(param_1->f_58 ^ 4));
+        param_1->f_64 = (uint32_t)((uint32_t)(param_1->f_64 | 4));
+    }
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkMouse_OnMButtonUp(a0) CTkMouse_OnMButtonUp((struct o_10124b50_0 *)(uintptr_t)(a0))

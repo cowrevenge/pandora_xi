@@ -1,10 +1,13 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10082070.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10082070 */
+#define XI_TYPED
 #include "CXiSkeletonActor_GetMoveSpeed_10082070.h"
 
-uint32_t CXiSkeletonActor_GetMoveSpeed(unsigned char *self, uint32_t in_eax, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uint32_t CXiSkeletonActor_GetMoveSpeed(struct o_10082070_0 *self, uint32_t in_eax, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-xi_fpush(pnx_st, pnx_top, (double)xi_ldf32(self + (152)));
+    xi_fpush(pnx_st, pnx_top, (double)self->f_98);
     return in_eax;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CXiSkeletonActor_GetMoveSpeed(a0, a1, a2, a3, a4) CXiSkeletonActor_GetMoveSpeed((struct o_10082070_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4))

@@ -1,23 +1,16 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1008a160.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1008a160 */
+#define XI_TYPED
 #include "XiAtelBuff_XiAtelBuff_set_default_motion_names_1008a160.h"
 
-void XiAtelBuff_XiAtelBuff_set_default_motion_names(uint32_t *param_1)
+void XiAtelBuff_XiAtelBuff_set_default_motion_names(struct o_1008a160_0 *param_1)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *(uint32_t *)((char *)(param_1) + 400u) = (uint32_t)(0x206c6469);
-;
-      *(uint32_t *)((char *)(param_1) + 404u) = (uint32_t)(0x20316973);
-;
-      *(uint32_t *)((char *)(param_1) + 408u) = (uint32_t)(0x206b6c77);
-;
-      *(uint32_t *)((char *)(param_1) + 412u) = (uint32_t)(0x206e7572);
-;
-      *(uint32_t *)((char *)(param_1) + 416u) = (uint32_t)(0x20316963);
-;
-      return;
-/* COW_LIFTED END */
+    param_1->f_190 = 0x206c6469;
+    param_1->f_194 = 0x20316973;
+    param_1->f_198 = 0x206b6c77;
+    param_1->f_19c = 0x206e7572;
+    param_1->f_1a0 = 0x20316963;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiAtelBuff_XiAtelBuff_set_default_motion_names(a0) XiAtelBuff_XiAtelBuff_set_default_motion_names((struct o_1008a160_0 *)(uintptr_t)(a0))

@@ -1,28 +1,30 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10119e30.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10119e30 */
+#define XI_TYPED
 #include "CTkDrawCtrlCursol_LocateCalc_10119e30.h"
 
-void CTkDrawCtrlCursol_LocateCalc(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_edx)
+void CTkDrawCtrlCursol_LocateCalc(struct o_10119e30_0 *self, struct o_10119e30_1 *arg1, struct o_10119e30_2 *in_edx, struct o_10119e30_2 **out_edx)
 {
-uint32_t edx;
-
-    if (arg1 == 0u)
+    struct o_10119e30_2 *edx;
+    if (arg1 == 0)
     {
         edx = in_edx;
     }
     else
     {
-        if (xi_ld32(self + (20)) == 0u)
+        if (self->f_14 == 0)
         {
-            edx = xi_ld32(self + (20));
+            edx = self->f_14;
         }
         else
         {
-            edx = xi_ld32(self + (20));
-            xi_st16(XI_PTRP(unsigned char *, self) + (32), (uint16_t)((uint16_t)(xi_ld16(XI_PTR(unsigned char *, arg1) + (42)) + (uint16_t)(xi_ld16(XI_PTR(unsigned char *, edx) + (36)) + xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (12))) + (0))) + (6))))));
-            xi_st16(XI_PTRP(unsigned char *, self) + (34), (uint16_t)((uint16_t)(xi_ld16(XI_PTR(unsigned char *, arg1) + (44)) + (uint16_t)(xi_ld16(XI_PTR(unsigned char *, edx) + (34)) + xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (12))) + (0))) + (8))))));
+            edx = self->f_14;
+            self->f_20 = (uint16_t)((uint16_t)(arg1->f_2a + ((uint16_t)(edx->f_24 + (*arg1->f_c)->f_6))));
+            self->f_22 = (uint16_t)((uint16_t)(arg1->f_2c + ((uint16_t)(edx->f_22 + (*arg1->f_c)->f_8))));
         }
     }
     *out_edx = edx;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkDrawCtrlCursol_LocateCalc(a0, a1, a2, a3) CTkDrawCtrlCursol_LocateCalc((struct o_10119e30_0 *)(uintptr_t)(a0), (struct o_10119e30_1 *)(uintptr_t)(a1), (struct o_10119e30_2 *)(uintptr_t)(a2), (struct o_10119e30_2 **)(uintptr_t)(a3))

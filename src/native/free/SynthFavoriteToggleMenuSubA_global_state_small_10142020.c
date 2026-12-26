@@ -1,25 +1,19 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10142020.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10142020 */
+#define XI_TYPED
 #include "SynthFavoriteToggleMenuSubA_global_state_small_10142020.h"
 
 uint32_t SynthFavoriteToggleMenuSubA_global_state_small(uint32_t param, uint32_t edx, uint32_t *out_eax, uint32_t *out_edx)
 {
-const uint32_t result = ((*out_eax) & 0xFFFFFF00u) | (param & 0xFFu);
-
+    uint32_t result = ((*out_eax) & 0xFFFFFF00u) | (param & 0xFFu);
     *out_eax = result;
-    *out_edx = (*out_edx);   /* original leaves edx unchanged */
-
-    if ((uint8_t)param <= 2u)
+    *out_edx = *out_edx;
+    if (((uint8_t)param) <= 2u)
     {
-        const uint32_t p1 = 0x1057825cu;
-        xi_st8(XI_PTR(unsigned char *, p1) + (0), (uint8_t)((uint8_t)(xi_ld8(XI_PTR(unsigned char *, p1) + (0)) | 2u)));
-
-        XI_GLOBAL(uint8_t, 0x10578260u) = (uint8_t)((uint8_t)param);
-;
-        XI_GLOBAL(uint8_t, 0x105782AAu) = (uint8_t)(1u);
-;
+        struct o_1057825c *p1 = &g_1057825c;
+        p1->f_0_1 = (uint8_t)((uint8_t)(p1->f_0_1 | 2u));
+        g_10578260 = (uint8_t)((uint8_t)param);
+        g_105782aa = (uint8_t)1u;
     }
-
     return result;
     return 0u;
 }

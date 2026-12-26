@@ -1,20 +1,22 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1025ca00.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1025ca00 */
+#define XI_TYPED
 #include "FontGlyphCache_get_tile_uv_size_1025ca00.h"
 
-void FontGlyphCache_get_tile_uv_size(unsigned char *self, uint32_t arg1, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
+void FontGlyphCache_get_tile_uv_size(struct o_1025ca00_0 *self, struct o_1025ca00_1 *arg1, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
-double d2;
+    double d2;
     double d4;
     uint32_t t1;
     uint32_t t3;
-
-    t1 = xi_ld32(self + (36));
-    d2 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (0)) / (double)(int64_t)cow_i64(t1, 0u));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (0), (float)((float)d2));
-    t3 = xi_ld32(self + (40));
-    d4 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (4)) / (double)(int64_t)cow_i64(t3, 0u));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (4), (float)((float)d4));
+    t1 = self->f_24;
+    d2 = xi_fr(pnx_fcw, ((double)arg1->f_0) / ((double)((int64_t)cow_i64(t1, 0u))));
+    arg1->f_0 = (float)((float)d2);
+    t3 = self->f_28;
+    d4 = xi_fr(pnx_fcw, ((double)arg1->f_4) / ((double)((int64_t)cow_i64(t3, 0u))));
+    arg1->f_4 = (float)((float)d4);
     *out_edx = 0u;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FontGlyphCache_get_tile_uv_size(a0, a1, a2, a3, a4, a5) FontGlyphCache_get_tile_uv_size((struct o_1025ca00_0 *)(uintptr_t)(a0), (struct o_1025ca00_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (a5))

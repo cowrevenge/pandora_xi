@@ -1,29 +1,18 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1026e140.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1026e140 */
+#define XI_TYPED
 #include "sqxfXformTD_logic_small_a_1026e140.h"
 #include "vec4_copy_1027a720.h"
 
-uint32_t sqxfXformTD_logic_small_a(uint32_t arg0, uint32_t arg1, uint32_t ecx, uint32_t edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t sqxfXformTD_logic_small_a(uint32_t arg0, struct o_1026e140_1 *arg1, uint32_t ecx, uint32_t edx, uintptr_t arg_0x4, uintptr_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-const uint32_t adjusted = arg0 + 0x68u;
-
-    /* 1026e140: mov ecx, dword ptr [esp + 4]
-       1026e144: add ecx, 0x68
-       1026e147: mov dword ptr [esp + 4], ecx
-    */
+    uintptr_t adjusted = arg0 + 0x68u;
     *out_ecx = adjusted;
-    arg_0x4 = (uint32_t)(adjusted);
-
-    /* 1026e14b: jmp 0x1027a720
-       Tail call to a cdecl callee that ends in a bare ret.
-    */
-    const uint32_t result = (vec4_copy(XI_CAST(uint32_t *, adjusted), XI_CAST(uint32_t *, arg1)), 0u);
-
-    /* Preserve the callee's edx as the original tail jump would. */
-    /* cow_cdecl leaves (*out_edx) as the callee left it; keep it explicit for the judge. */
-    *out_edx = (*out_edx);
-
+    arg_0x4 = adjusted;
+    uint32_t result = (vec4_copy(adjusted, arg1), 0u);
+    *out_edx = *out_edx;
     return result;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define sqxfXformTD_logic_small_a(a0, a1, a2, a3, a4, a5, a6, a7) sqxfXformTD_logic_small_a((a0), (struct o_1026e140_1 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (a7))

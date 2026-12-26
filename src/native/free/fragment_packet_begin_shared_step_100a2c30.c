@@ -1,45 +1,47 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100a2c30.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100a2c30 */
+#define XI_TYPED
 #include "fragment_packet_begin_shared_step_100a2c30.h"
 
-uint32_t fragment_packet_begin_shared_step(unsigned char *self, uint32_t arg1, uint32_t in_ebx)
+uintptr_t fragment_packet_begin_shared_step(struct o_100a2c30_0 *self, uintptr_t arg1, uint32_t in_ebx)
 {
-uint32_t eax;
+    uintptr_t eax;
     uint32_t ebx;
     uint32_t edx;
-
-    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, arg1) + (8)) <= 0)
+    if (((int32_t)((struct o_100a2c30_1 *)arg1)->f_8) <= 0)
     {
         eax = arg1;
         goto L_100a2c67;
     }
-    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, arg1) + (12)) < 0)
+    if (((int32_t)((struct o_100a2c30_1 *)arg1)->f_c) < 0)
     {
         eax = arg1;
         goto L_100a2c67;
     }
-    edx = xi_ld32(XI_PTR(unsigned char *, arg1) + (12));
-    if (xi_ld8(XI_PTR(unsigned char *, arg1) + (4)) != xi_ld8(self + (88)))
+    edx = ((struct o_100a2c30_1 *)arg1)->f_c;
+    if (((struct o_100a2c30_1 *)arg1)->f_4 != self->f_58)
     {
         eax = arg1;
         goto L_100a2c67;
     }
-    edx = (edx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg1) + (4));
-    ebx = (in_ebx & 0xffffff00u) | xi_ld8(self + (88));
-    if (xi_ld8(XI_PTR(unsigned char *, arg1) + (6)) != xi_ld8(self + (90)))
+    edx = (edx & 0xffffff00u) | ((struct o_100a2c30_1 *)arg1)->f_4;
+    ebx = (in_ebx & 0xffffff00u) | self->f_58;
+    if (((struct o_100a2c30_1 *)arg1)->f_6 != self->f_5a)
     {
         eax = arg1;
         goto L_100a2c67;
     }
-    edx = (edx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg1) + (6));
-    if (xi_ld8(XI_PTR(unsigned char *, arg1) + (7)) != xi_ld8(self + (91)))
+    edx = (edx & 0xffffff00u) | ((struct o_100a2c30_1 *)arg1)->f_6;
+    if (((struct o_100a2c30_1 *)arg1)->f_7 != self->f_5b)
     {
-        eax = (arg1 & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg1) + (7));
+        eax = ((uint32_t)arg1 & 0xffffff00u) | ((struct o_100a2c30_1 *)arg1)->f_7;
         goto L_100a2c67;
     }
-    eax = (arg1 & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg1) + (7));
-    return (eax & 0xffffff00u) | 1u;
-L_100a2c67: ;
-    return eax & 0xffffff00u;
+    eax = ((uint32_t)arg1 & 0xffffff00u) | ((struct o_100a2c30_1 *)arg1)->f_7;
+    return ((uint32_t)eax & 0xffffff00u) | 1u;
+L_100a2c67:;
+    return (uint32_t)eax & 0xffffff00u;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define fragment_packet_begin_shared_step(a0, a1, a2) ((uint32_t)(uintptr_t)fragment_packet_begin_shared_step((struct o_100a2c30_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2)))

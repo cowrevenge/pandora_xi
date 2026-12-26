@@ -1,32 +1,31 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102520f0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102520f0 */
+#define XI_TYPED
 #include "StMemWindowProcess_inner_step_a_102520f0.h"
 
-void StMemWindowProcess_inner_step_a(uint32_t *param_1, uint32_t param_2)
+void StMemWindowProcess_inner_step_a(struct o_102520f0_0 *param_1, uint32_t param_2)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    param_2 = (uint32_t)(uintptr_t)((int32_t)(*(uint32_t *)((char *)(param_1) + 36u)) + param_2);
-      *(uint32_t *)((char *)(param_1) + 36u) = (uint32_t)(param_2);
-;
-      if ((int32_t)param_2 < 0) {
-    param_2 = (uint32_t)(uintptr_t)((int32_t)(*(uint32_t *)((char *)(param_1) + 16u)) + param_2);
-        *(uint32_t *)((char *)(param_1) + 16u) = (uint32_t)(param_2);
-;
-        *(uint32_t *)((char *)(param_1) + 36u) = (uint32_t)(0);
-;
-        if ((int32_t)param_2 < 0) {
-          *(uint32_t *)((char *)(param_1) + 16u) = (uint32_t)(0);
-;
-          return;
+    param_2 = (uint32_t)((uint32_t)(((int32_t)param_1->f_24) + param_2));
+    param_1->f_24 = param_2;
+    if (((int32_t)param_2) < 0)
+    {
+        param_2 = (uint32_t)((uint32_t)(((int32_t)param_1->f_10) + param_2));
+        param_1->f_10 = param_2;
+        param_1->f_24 = 0;
+        if (((int32_t)param_2) < 0)
+        {
+            param_1->f_10 = 0;
+            return;
         }
-      }
-      else if (0xd < (int32_t)param_2) {
-        *(uint32_t *)((char *)(param_1) + 36u) = (uint32_t)(0xd);
-;
-      }
-      return;
-/* COW_LIFTED END */
+    }
+    else
+    {
+        if (0xd < ((int32_t)param_2))
+        {
+            param_1->f_24 = 0xd;
+        }
+    }
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define StMemWindowProcess_inner_step_a(a0, a1) StMemWindowProcess_inner_step_a((struct o_102520f0_0 *)(uintptr_t)(a0), (a1))

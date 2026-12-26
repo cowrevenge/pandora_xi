@@ -1,9 +1,8 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10080d10.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10080d10 */
+#define XI_TYPED
 #include "cmdf_COM_STATUSOFF_10080d10.h"
 
 void cmdf_COM_STATUSOFF(uint32_t param)
 {
-XI_GLOBAL(uint16_t, 0x1047d3fcu) = (uint16_t)((uint16_t)param);
-;
+    g_1047d3fc.f_0_2 = (uint16_t)((uint16_t)param);
 }

@@ -1,23 +1,22 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10203c60.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10203c60 */
+#define XI_TYPED
 #include "party_clear_block_small_10203c60.h"
 
-uint32_t party_clear_block_small(uint32_t param1, uint32_t param2, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t *out_ecx)
+uint32_t party_clear_block_small(uint32_t param1, uintptr_t param2, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t *out_ecx)
 {
-if (param1 != 0u)
+    if (param1 != 0u)
     {
-        uint32_t addr = param2;
+        uintptr_t addr = param2;
         for (uint32_t i = 0u; i < 0xAFu; ++i)
         {
-            xi_st32(XI_PTR(unsigned char *, addr) + (0), (uint32_t)(0u));
+            *((uint32_t *)addr) = 0u;
             addr += 4u;
         }
-
-        /* rep stosd leaves ecx == 0 on the non-zero path. */
         *out_ecx = 0u;
     }
-
-    /* eax is zero on both ret paths. edx is never written by the original. */
     return 0u;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define party_clear_block_small(a0, a1, a2, a3, a4, a5) party_clear_block_small((a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (a5))

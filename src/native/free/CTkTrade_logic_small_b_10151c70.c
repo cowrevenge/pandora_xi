@@ -1,20 +1,15 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10151c70.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10151c70 */
+#define XI_TYPED
 #include "CTkTrade_logic_small_b_10151c70.h"
 
-void CTkTrade_logic_small_b(uint32_t *param_1, uint32_t param_2, uint32_t param_3, uint32_t *out_eax, uint32_t *out_edx)
+void CTkTrade_logic_small_b(struct o_10151c70_0 *param_1, uint32_t param_2, uint32_t param_3, uint32_t *out_eax, uint32_t *out_edx)
 {
-*out_eax = param_2;
-*out_edx = param_3;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *(uint32_t *)((char *)(param_1) + 116u) = (uint32_t)(param_2);
-;
-      *(uint32_t *)((char *)(param_1) + 120u) = (uint32_t)(param_3);
-;
-      return;
-/* COW_LIFTED END */
+    *out_eax = param_2;
+    *out_edx = param_3;
+    param_1->f_74 = param_2;
+    param_1->f_78 = param_3;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkTrade_logic_small_b(a0, a1, a2, a3, a4) CTkTrade_logic_small_b((struct o_10151c70_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4))

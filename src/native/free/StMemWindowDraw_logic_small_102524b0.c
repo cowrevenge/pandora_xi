@@ -1,10 +1,13 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102524b0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102524b0 */
+#define XI_TYPED
 #include "StMemWindowDraw_logic_small_102524b0.h"
 
-void StMemWindowDraw_logic_small(uint32_t arg1, uint32_t arg2)
+void StMemWindowDraw_logic_small(struct o_102524b0_0 *arg1, uint32_t arg2)
 {
-xi_st32(XI_PTR(unsigned char *, arg1) + (60), (uint32_t)(arg2));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (4), (uint32_t)(0u));
+    arg1->f_3c = arg2;
+    arg1->f_4 = 0u;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define StMemWindowDraw_logic_small(a0, a1) StMemWindowDraw_logic_small((struct o_102524b0_0 *)(uintptr_t)(a0), (a1))

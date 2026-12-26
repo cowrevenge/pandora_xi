@@ -1,17 +1,15 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10039740.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10039740 */
+#define XI_TYPED
 #include "LobbyThread_fade_out_and_exit_inner_step_inner_step_10039740.h"
 
-void LobbyThread_fade_out_and_exit_inner_step_inner_step(uint32_t *param_1)
+void LobbyThread_fade_out_and_exit_inner_step_inner_step(struct o_100395b0_ecx *param_1)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    if (((*(uint32_t *)((char *)(param_1) + 8u)) != 0) && ((*(uint8_t *)((char *)(param_1) + 5u)) == '\x01')) {
-        *(uint8_t *)((char *)(param_1) + 5u) = (uint8_t)(0);
-;
-      }
-      return;
-/* COW_LIFTED END */
+    if ((param_1->f_8 != 0) && (param_1->f_5 == '\x01'))
+    {
+        param_1->f_5 = (uint8_t)0;
+    }
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define LobbyThread_fade_out_and_exit_inner_step_inner_step(a0) LobbyThread_fade_out_and_exit_inner_step_inner_step((struct o_100395b0_ecx *)(uintptr_t)(a0))

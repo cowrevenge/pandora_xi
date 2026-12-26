@@ -1,21 +1,18 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102751b0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102751b0 */
+#define XI_TYPED
 #include "SqMem_InitBlock_102751b0.h"
 
-void SqMem_InitBlock(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx)
+void SqMem_InitBlock(struct o_102751b0_0 *param_1, struct o_102751b0_0 **out_eax, uint32_t *out_ecx)
 {
-*out_eax = param_1;
-*out_ecx = 0u;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0));
-      xi_st8(XI_PTR(unsigned char *, param_1) + (4), (uint8_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (84), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (88), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (92), (uint32_t)(0));
-      return;
-/* COW_LIFTED END */
+    *out_eax = param_1;
+    *out_ecx = 0u;
+    param_1->f_0 = 0;
+    param_1->f_4 = (uint8_t)0;
+    param_1->f_54 = 0;
+    param_1->f_58 = 0;
+    param_1->f_5c = 0;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define SqMem_InitBlock(a0, a1, a2) SqMem_InitBlock((struct o_102751b0_0 *)(uintptr_t)(a0), (struct o_102751b0_0 **)(uintptr_t)(a1), (a2))

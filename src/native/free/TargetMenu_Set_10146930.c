@@ -1,12 +1,15 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10146930.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10146930 */
+#define XI_TYPED
 #include "TargetMenu_Set_10146930.h"
 
-void TargetMenu_Set(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3)
+void TargetMenu_Set(struct o_10146930_0 *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3)
 {
-xi_st16(self + (0), (uint16_t)((uint16_t)arg1));
-    xi_st16(self + (2), (uint16_t)((uint16_t)arg2));
-    xi_st16(self + (4), (uint16_t)((uint16_t)arg3));
-    xi_st16(self + (6), (uint16_t)((uint16_t)arg4));
+    self->f_0 = (uint16_t)((uint16_t)arg1);
+    self->f_2 = (uint16_t)((uint16_t)arg2);
+    self->f_4 = (uint16_t)((uint16_t)arg3);
+    self->f_6 = (uint16_t)((uint16_t)arg4);
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define TargetMenu_Set(a0, a1, a2, a3, a4) TargetMenu_Set((struct o_10146930_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4))

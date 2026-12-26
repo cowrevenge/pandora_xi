@@ -1,18 +1,18 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102d6428.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102d6428 */
+#define XI_TYPED
 #include "c_D3DXVec2BaryCentric_102d6428.h"
 
-void c_D3DXVec2BaryCentric(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t pnx_sp0_src, float arg_0x14, float arg_0x18, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
+void c_D3DXVec2BaryCentric(struct o_102d6428_0 *arg4, struct o_102d6428_1 *arg1, struct o_102d6428_2 *arg2, struct o_102d6428_3 *arg3, float arg_0x14, float arg_0x18, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, struct o_102d6428_3 **out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-double d1;
+    double d1;
     double d2;
-    ;
-
-    d1 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_faddp(xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg3) + (0)) - (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (0))) * (double)arg_0x14), xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg4) + (0)) - (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (0))) * (double)arg_0x18))) + (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (0)));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (0), (float)((float)d1));
-    d2 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_faddp(xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg3) + (4)) - (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (4))) * (double)arg_0x14), xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg4) + (4)) - (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (4))) * (double)arg_0x18))) + (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (4)));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (4), (float)((float)d2));
+    d1 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_faddp(xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg3->f_0) - ((double)arg2->f_0)) * ((double)arg_0x14)), xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg4->f_0) - ((double)arg2->f_0)) * ((double)arg_0x18)))) + ((double)arg2->f_0));
+    arg1->f_0 = (float)((float)d1);
+    d2 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_faddp(xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg3->f_4) - ((double)arg2->f_4)) * ((double)arg_0x14)), xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg4->f_4) - ((double)arg2->f_4)) * ((double)arg_0x18)))) + ((double)arg2->f_4));
+    arg1->f_4 = (float)((float)d2);
     *out_edx = arg3;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define c_D3DXVec2BaryCentric(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) c_D3DXVec2BaryCentric((struct o_102d6428_0 *)(uintptr_t)(a0), (struct o_102d6428_1 *)(uintptr_t)(a1), (struct o_102d6428_2 *)(uintptr_t)(a2), (struct o_102d6428_3 *)(uintptr_t)(a3), (a5), (a6), (a7), (a8), (a9), (struct o_102d6428_3 **)(uintptr_t)(a10))

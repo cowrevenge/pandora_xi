@@ -1,15 +1,9 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101338e0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101338e0 */
+#define XI_TYPED
 #include "CTkInspect_StopBazar_101338e0.h"
 
-void CTkInspect_StopBazar()
+void CTkInspect_StopBazar(void)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    XI_GLOBAL(uint32_t, 0x105781c0u) = (uint32_t)(0);
-;
-      return;
-/* COW_LIFTED END */
+    g_105781c0.f_0_4 = 0;
+    return;
 }

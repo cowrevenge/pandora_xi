@@ -1,18 +1,15 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1006d380.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1006d380 */
+#define XI_TYPED
 #include "CMoProcessor_GetResFile_1006d380.h"
 
-void CMoProcessor_GetResFile(uint32_t param_1, uint32_t param_2, uint32_t *out_eax)
+void CMoProcessor_GetResFile(struct o_1006d380_0 *param_1, uint32_t param_2, struct o_1006d380_0 **out_eax)
 {
-*out_eax = param_1;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    xi_stf32(XI_PTR(unsigned char *, param_1) + (0), (float)(param_2 * xi_ldf32(XI_PTR(unsigned char *, param_1) + (0))));
-      xi_stf32(XI_PTR(unsigned char *, param_1) + (4), (float)(param_2 * xi_ldf32(XI_PTR(unsigned char *, param_1) + (4))));
-      xi_stf32(XI_PTR(unsigned char *, param_1) + (8), (float)(param_2 * xi_ldf32(XI_PTR(unsigned char *, param_1) + (8))));
-      return;
-/* COW_LIFTED END */
+    *out_eax = param_1;
+    param_1->f_0 = (float)(param_2 * param_1->f_0);
+    param_1->f_4 = (float)(param_2 * param_1->f_4);
+    param_1->f_8 = (float)(param_2 * param_1->f_8);
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CMoProcessor_GetResFile(a0, a1, a2) CMoProcessor_GetResFile((struct o_1006d380_0 *)(uintptr_t)(a0), (a1), (struct o_1006d380_0 **)(uintptr_t)(a2))

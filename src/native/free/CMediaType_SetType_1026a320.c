@@ -1,26 +1,24 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1026a320.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1026a320 */
+#define XI_TYPED
 #include "CMediaType_SetType_1026a320.h"
 
-uint32_t CMediaType_SetType(unsigned char *self, uint32_t *src, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t CMediaType_SetType(struct o_1026a320_0 *self, struct o_1026a320_1 *src, uint32_t *out_eax, uint32_t *out_edx)
 {
-uint32_t edx;
+    uint32_t edx;
     uint32_t eax;
-
-    edx = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(src) + 0u)));
-    xi_st32(self + (0), (uint32_t)(edx));
-
-    edx = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(src) + 4u)));
-    xi_st32(self + (4), (uint32_t)(edx));
-
-    edx = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(src) + 8u)));
-    xi_st32(self + (8), (uint32_t)(edx));
-
-    eax = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(src) + 12u)));
-    xi_st32(self + (12), (uint32_t)(eax));
-
+    edx = src->f_0;
+    self->f_0 = edx;
+    edx = src->f_4;
+    self->f_4 = edx;
+    edx = src->f_8;
+    self->f_8 = edx;
+    eax = src->f_c;
+    self->f_c = eax;
     *out_edx = edx;
     *out_eax = eax;
     return eax;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CMediaType_SetType(a0, a1, a2, a3) CMediaType_SetType((struct o_1026a320_0 *)(uintptr_t)(a0), (struct o_1026a320_1 *)(uintptr_t)(a1), (a2), (a3))

@@ -1,21 +1,12 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10320f4e.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10320f4e */
+#define XI_TYPED
 #include "fn_10320f4e_10320f4e.h"
 
-void fn_10320f4e(uint32_t eax, uint32_t ebp, uint32_t pnx_sp0_src, uint32_t arg_0x4)
+void fn_10320f4e(uint32_t eax, uint32_t ebp, uint32_t *arg_0x4)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-/*
-     * The original tail-jumps to the compiler frame helper at 0x10320f9e.
-     * That helper only performs exception-frame plumbing and then returns
-     * with `ret 4`, so the observable effect is a final esp of (uint32_t)(pnx_sp0_src + (uint32_t)(8)).
-     *
-     * The only non-plumbing memory access before the tail jump is:
-     *   mov eax, [ebp + 8]
-     *   mov eax, [eax]
-     * where ebp = (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), hence [ebp + 8] = [(uint32_t)(pnx_sp0_src + (uint32_t)(4))].
-     * Perform that read to preserve the original's fault behavior.
-     */
-    const uint32_t p = arg_0x4;
-    (void)xi_ld32(XI_PTR(unsigned char *, p) + (0));
+    uint32_t *p = arg_0x4;
+    (void)*p;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define fn_10320f4e(a0, a1, a2, a3) fn_10320f4e((a0), (a1), (uint32_t *)(uintptr_t)(a3))

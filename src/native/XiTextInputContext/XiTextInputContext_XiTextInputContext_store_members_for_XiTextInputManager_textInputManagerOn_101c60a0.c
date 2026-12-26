@@ -1,17 +1,13 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101c60a0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101c60a0 */
+#define XI_TYPED
 #include "XiTextInputContext_XiTextInputContext_store_members_for_XiTextInputManager_textInputManagerOn_101c60a0.h"
 
-void XiTextInputContext_XiTextInputContext_store_members_for_XiTextInputManager_textInputManagerOn(uint32_t *param_1, uint32_t param_2)
+void XiTextInputContext_XiTextInputContext_store_members_for_XiTextInputManager_textInputManagerOn(struct o_101c60a0_0 *param_1, struct o_101c60a0_0 *param_2)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *(uint8_t *)((char *)(param_1) + 1684u) = (uint8_t)(1);
-;
-      *(uint32_t *)((char *)(param_1) + 1696u) = (uint32_t)(param_2);
-;
-      return;
-/* COW_LIFTED END */
+    param_1->f_694 = (uint8_t)1;
+    param_1->f_6a0 = param_2;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiTextInputContext_XiTextInputContext_store_members_for_XiTextInputManager_textInputManagerOn(a0, a1) XiTextInputContext_XiTextInputContext_store_members_for_XiTextInputManager_textInputManagerOn((struct o_101c60a0_0 *)(uintptr_t)(a0), (struct o_101c60a0_0 *)(uintptr_t)(a1))

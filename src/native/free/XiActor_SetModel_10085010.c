@@ -1,15 +1,12 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10085010.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10085010 */
+#define XI_TYPED
 #include "XiActor_SetModel_10085010.h"
 
-void XiActor_SetModel(uint32_t *param_1, uint32_t param_2)
+void XiActor_SetModel(struct x_KzObject *param_1, uintptr_t param_2)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *(uint32_t *)((char *)(param_1) + 180u) = (uint32_t)(param_2);
-;
-      return;
-/* COW_LIFTED END */
+    param_1->f_b4 = param_2;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiActor_SetModel(a0, a1) XiActor_SetModel((struct x_KzObject *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1))

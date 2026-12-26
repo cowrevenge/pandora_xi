@@ -1,18 +1,20 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10274950.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10274950 */
+#define XI_TYPED
 #include "sqinCluster_in_file_sqinCluster_shared_step_10274950.h"
 
-void sqinCluster_in_file_sqinCluster_shared_step(uint32_t arg1, uint32_t arg2, uint32_t pnx_sp0_src, float arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+void sqinCluster_in_file_sqinCluster_shared_step(struct o_10274950_0 *arg1, struct o_10274950_1 *arg2, float arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-double d1;
+    double d1;
     double d2;
     double d3;
-    d1 = xi_fr(pnx_fcw, (double)arg_0xc * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (0)));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (0), (float)((float)d1));
-    d2 = xi_fr(pnx_fcw, (double)arg_0xc * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (4)));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (4), (float)((float)d2));
-    d3 = xi_fr(pnx_fcw, (double)arg_0xc * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (8)));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (8), (float)((float)d3));
+    d1 = xi_fr(pnx_fcw, ((double)arg_0xc) * ((double)arg2->f_0));
+    arg1->f_0 = (float)((float)d1);
+    d2 = xi_fr(pnx_fcw, ((double)arg_0xc) * ((double)arg2->f_4));
+    arg1->f_4 = (float)((float)d2);
+    d3 = xi_fr(pnx_fcw, ((double)arg_0xc) * ((double)arg2->f_8));
+    arg1->f_8 = (float)((float)d3);
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define sqinCluster_in_file_sqinCluster_shared_step(a0, a1, a2, a3, a4, a5, a6) sqinCluster_in_file_sqinCluster_shared_step((struct o_10274950_0 *)(uintptr_t)(a0), (struct o_10274950_1 *)(uintptr_t)(a1), (a3), (a4), (a5), (a6))

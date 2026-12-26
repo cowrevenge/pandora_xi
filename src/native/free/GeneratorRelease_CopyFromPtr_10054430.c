@@ -1,24 +1,21 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10054430.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10054430 */
+#define XI_TYPED
 #include "GeneratorRelease_CopyFromPtr_10054430.h"
 
-uint32_t GeneratorRelease_CopyFromPtr(uint32_t *dst, uint32_t *src, uint32_t *out_edx)
+uint32_t GeneratorRelease_CopyFromPtr(struct o_10054430_0 *dst, struct o_10054430_1 *src, uint32_t *out_edx)
 {
     uint32_t edx = 0u;
     uint32_t eax = 0u;
-edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(src) + 0u))));
-    *(uint32_t *)((char *)(dst) + 0u) = (uint32_t)(edx);
-;
-
-    edx = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(src) + 4u)));
-    *(uint32_t *)((char *)(dst) + 4u) = (uint32_t)(edx);
-;
-
-    eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(src) + 8u))));
-    *(uint32_t *)((char *)(dst) + 8u) = (uint32_t)(eax);
-;
-
+    edx = src->f_0;
+    dst->f_0 = edx;
+    edx = src->f_4;
+    dst->f_4 = edx;
+    eax = src->f_8;
+    dst->f_8 = eax;
     *out_edx = edx;
     return eax;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define GeneratorRelease_CopyFromPtr(a0, a1, a2) GeneratorRelease_CopyFromPtr((struct o_10054430_0 *)(uintptr_t)(a0), (struct o_10054430_1 *)(uintptr_t)(a1), (a2))

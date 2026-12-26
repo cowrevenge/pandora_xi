@@ -1,33 +1,38 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100d5460.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100d5460 */
+#define XI_TYPED
 #include "CXiSkeletonActor_IsDirectionLock_Set_100d5460.h"
 
-void CXiSkeletonActor_IsDirectionLock_Set(unsigned char *self, uint32_t arg1, uint32_t in_eax)
+void CXiSkeletonActor_IsDirectionLock_Set(struct o_100d5460_0 *self, uint32_t arg1, uint32_t in_eax)
 {
-uint32_t eax;
+    uint32_t eax;
     uint32_t t1;
-
-    if ((uint8_t)arg1 != 1u) goto L_100d5478;
-    t1 = xi_ld32(self + (2104)) + 1u;
-    xi_st32(self + (2104), (uint32_t)(t1));
-    return;
-L_100d5478: ;
-    if ((uint8_t)arg1 != 0u)
+    if (((uint8_t)arg1) != 1u)
     {
-        eax = (in_eax & 0xffffff00u) | (uint8_t)arg1;
+        goto L_100d5478;
+    }
+    t1 = self->f_838 + 1u;
+    self->f_838 = t1;
+    return;
+L_100d5478:;
+    if (((uint8_t)arg1) != 0u)
+    {
+        eax = (in_eax & 0xffffff00u) | ((uint8_t)arg1);
     }
     else
     {
-        if ((int32_t)xi_ld32(self + (2104)) <= 0)
+        if (((int32_t)self->f_838) <= 0)
         {
-            eax = xi_ld32(self + (2104));
+            eax = self->f_838;
         }
         else
         {
-            eax = xi_ld32(self + (2104));
-            xi_st32(self + (2104), (uint32_t)(eax - 1u));
+            eax = self->f_838;
+            self->f_838 = (uint32_t)(eax - 1u);
             eax = eax - 1u;
         }
     }
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CXiSkeletonActor_IsDirectionLock_Set(a0, a1, a2) CXiSkeletonActor_IsDirectionLock_Set((struct o_100d5460_0 *)(uintptr_t)(a0), (a1), (a2))

@@ -1,16 +1,17 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1026a360.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1026a360 */
+#define XI_TYPED
 #include "CMediaType_GetSampleSize_1026a360.h"
 
-void CMediaType_GetSampleSize(uint32_t *param_1, uint32_t *out_eax)
+void CMediaType_GetSampleSize(struct o_1026a360_0 *param_1, uint32_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    if ((*(uint32_t *)((char *)(param_1) + 32u)) == 0) {
-        *out_eax = (uint32_t)(0); return;
-      }
-      *out_eax = (uint32_t)(uintptr_t)((uint32_t)((*(uint32_t *)((char *)(param_1) + 40u)))); return;
-/* COW_LIFTED END */
+    if (param_1->f_20 == 0)
+    {
+        *out_eax = 0;
+        return;
+    }
+    *out_eax = param_1->f_28;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CMediaType_GetSampleSize(a0, a1) CMediaType_GetSampleSize((struct o_1026a360_0 *)(uintptr_t)(a0), (a1))

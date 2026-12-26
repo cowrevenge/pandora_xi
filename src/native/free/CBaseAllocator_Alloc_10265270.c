@@ -1,17 +1,17 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10265270.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10265270 */
+#define XI_TYPED
 #include "CBaseAllocator_Alloc_10265270.h"
 
-void CBaseAllocator_Alloc(uint32_t *param_1, uint32_t *out_eax)
+void CBaseAllocator_Alloc(struct o_10265270_0 *param_1, uint32_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    if (((((int32_t)((*(uint32_t *)((char *)(param_1) + 56u))) < (int32_t)(1))) || (((int32_t)((*(uint32_t *)((char *)(param_1) + 64u))) < (int32_t)(1)))) ||
-         (((int32_t)((*(uint32_t *)((char *)(param_1) + 68u))) < (int32_t)(1)))) {
-        *out_eax = (uint32_t)(0x80040212); return;
-      }
-      *out_eax = (uint32_t)(uintptr_t)((uint32_t)((uint32_t)((*(uint32_t *)((char *)(param_1) + 76u)) == 0))); return;
-/* COW_LIFTED END */
+    if (((((int32_t)param_1->f_38) < ((int32_t)1)) || (((int32_t)param_1->f_40) < ((int32_t)1))) || (((int32_t)param_1->f_44) < ((int32_t)1)))
+    {
+        *out_eax = 0x80040212;
+        return;
+    }
+    *out_eax = (uint32_t)((uint32_t)((uint32_t)((uint32_t)(param_1->f_4c == 0))));
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CBaseAllocator_Alloc(a0, a1) CBaseAllocator_Alloc((struct o_10265270_0 *)(uintptr_t)(a0), (a1))

@@ -1,16 +1,24 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101cbb80.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101cbb80 */
+#define XI_TYPED
 #include "CTkItemData_do_GetItemDataMenber_inner_step_inner_step_101cbb80.h"
 
-uint32_t CTkItemData_do_GetItemDataMenber_inner_step_inner_step(uint32_t arg1, uint32_t arg2)
+uintptr_t CTkItemData_do_GetItemDataMenber_inner_step_inner_step(struct o_101cbb80_0 *arg1, uintptr_t arg2)
 {
-uint32_t t1;
-
-    if (arg1 == 0u) goto L_101cbbd7;
-    if (xi_ld8(XI_PTR(unsigned char *, arg1) + (8)) == 0u) goto L_101cbbd7;
-    t1 = xi_ld16(XI_PTR(unsigned char *, arg1) + (6));
-    return (xi_ld8(XI_PTR(unsigned char *, arg1) + (7)) & 0xfu) * 0xdu + 0x38u | (t1 >> 4u & 0xfu) * 0xd00u + 0x3800u | ((t1 & 0xfu) * 0xdu << 0x10u) + 0x380000u | 0x80000000u;
-L_101cbbd7: ;
+    uint32_t t1;
+    if (arg1 == 0)
+    {
+        goto L_101cbbd7;
+    }
+    if (arg1->f_8 == 0u)
+    {
+        goto L_101cbbd7;
+    }
+    t1 = arg1->f_6_2;
+    return (((((arg1->f_7_1 & 0xfu) * 0xdu) + 0x38u) | ((((t1 >> 4u) & 0xfu) * 0xd00u) + 0x3800u)) | ((((t1 & 0xfu) * 0xdu) << 0x10u) + 0x380000u)) | 0x80000000u;
+L_101cbbd7:;
     return arg2;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkItemData_do_GetItemDataMenber_inner_step_inner_step(a0, a1) ((uint32_t)(uintptr_t)CTkItemData_do_GetItemDataMenber_inner_step_inner_step((struct o_101cbb80_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1)))

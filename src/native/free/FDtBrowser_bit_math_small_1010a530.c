@@ -1,30 +1,20 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1010a530.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1010a530 */
+#define XI_TYPED
 #include "FDtBrowser_bit_math_small_1010a530.h"
 #include "FDtHist_HasDefaultNode_1010f210.h"
 
-uint32_t FDtBrowser_bit_math_small(unsigned char *self, uint32_t eax_in, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t *out_ecx, uint32_t *out_edx)
+uintptr_t FDtBrowser_bit_math_small(struct o_1010a530_0 *self, uint32_t eax_in, uint32_t eax, uint32_t ecx, uint32_t edx, struct o_1010a4d0_p **out_ecx, void *out_edx)
 {
-const uint32_t loaded = xi_ld32(self + (2288));
-
-    if (loaded == 0u)
+    struct o_1010a4d0_p *loaded = self->f_8f0;
+    if (loaded == 0)
     {
-        /* xor al, al: only the low byte of eax is cleared; edx is untouched. */
         return eax_in & 0xFFFFFF00u;
     }
-
-    /*
-     * Tail jmp to 0x1010f210.
-     * At the target entry, ecx holds the loaded pointer.
-     * The target ends in a bare ret, so the caller pops its arguments.
-     */
     *out_ecx = loaded;
-    const uint32_t result = FDtHist_HasDefaultNode(XI_CAST(unsigned char *, (*out_ecx)));
-
-    /*
-     * The tail call leaves eax/edx exactly as the target left them.
-     * cow_cdecl is expected to update (*out_edx) during the simulated call.
-     */
+    uintptr_t result = FDtHist_HasDefaultNode(*out_ecx);
     return result;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FDtBrowser_bit_math_small(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)FDtBrowser_bit_math_small((struct o_1010a530_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (struct o_1010a4d0_p **)(uintptr_t)(a5), (void *)(uintptr_t)(a6)))

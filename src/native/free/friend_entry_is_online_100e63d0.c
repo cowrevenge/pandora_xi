@@ -1,13 +1,12 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e63d0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100e63d0 */
+#define XI_TYPED
 #include "friend_entry_is_online_100e63d0.h"
 
-void friend_entry_is_online(uint32_t *param_1, uint32_t *out_eax)
+void friend_entry_is_online(struct o_100e63d0_0 *param_1, uint32_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *out_eax = (uint32_t)(uintptr_t)((uint32_t)((*(uint32_t *)((char *)(param_1) + 252u)) & 2)); return;
-/* COW_LIFTED END */
+    *out_eax = (uint32_t)((uint32_t)((uint32_t)(param_1->f_fc & 2)));
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define friend_entry_is_online(a0, a1) friend_entry_is_online((struct o_100e63d0_0 *)(uintptr_t)(a0), (a1))

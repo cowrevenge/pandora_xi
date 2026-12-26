@@ -1,13 +1,12 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10187000.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10187000 */
+#define XI_TYPED
 #include "ZoneMap_GetByteRef1CPlus10_10187000.h"
 
-void ZoneMap_GetByteRef1CPlus10(uint32_t param_1, uint32_t *out_eax)
+void ZoneMap_GetByteRef1CPlus10(struct o_10187000_0 *param_1, uint32_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *out_eax = (uint32_t)(xi_ld8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (28))) + (16))); return;
-/* COW_LIFTED END */
+    *out_eax = (uint32_t)param_1->f_1c->f_10;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define ZoneMap_GetByteRef1CPlus10(a0, a1) ZoneMap_GetByteRef1CPlus10((struct o_10187000_0 *)(uintptr_t)(a0), (a1))

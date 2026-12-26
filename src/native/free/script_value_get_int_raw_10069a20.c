@@ -1,20 +1,23 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10069a20.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10069a20 */
+#define XI_TYPED
 #include "script_value_get_int_raw_10069a20.h"
 
-void script_value_get_int_raw(uint32_t *param_1, uint32_t *out_eax)
+void script_value_get_int_raw(struct o_10069a20_0 *param_1, uint32_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    switch((*(uint32_t *)((char *)(param_1) + 4u))) {
-      case 0:
-      case 1:
-      case 3:
-        *out_eax = (uint32_t)(uintptr_t)((uint32_t)((*(uint32_t *)((char *)(param_1) + 0u)))); return;
-      default:
-        *out_eax = (uint32_t)(0); return;
-      }
-/* COW_LIFTED END */
+    switch (param_1->f_4)
+    {
+        case 0:
+            ;
+        case 1:
+            ;
+        case 3:
+            *out_eax = param_1->f_0;
+            return;
+        default:
+            *out_eax = 0;
+            return;
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define script_value_get_int_raw(a0, a1) script_value_get_int_raw((struct o_10069a20_0 *)(uintptr_t)(a0), (a1))

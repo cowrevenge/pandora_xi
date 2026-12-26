@@ -1,15 +1,12 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1006b4e0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1006b4e0 */
+#define XI_TYPED
 #include "script_line_buffer_clear_1006b4e0.h"
 
-void script_line_buffer_clear(uint32_t *param_1)
+void script_line_buffer_clear(uint8_t *param_1)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *(uint8_t *)((char *)(param_1) + 0u) = (uint8_t)(0);
-;
-      return;
-/* COW_LIFTED END */
+    *param_1 = (uint8_t)0;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define script_line_buffer_clear(a0) script_line_buffer_clear((uint8_t *)(uintptr_t)(a0))

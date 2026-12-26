@@ -1,25 +1,17 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102117b0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102117b0 */
+#define XI_TYPED
 #include "YkZip_ctor_alt_shared_step_102117b0.h"
 
-void YkZip_ctor_alt_shared_step(uint32_t *param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4)
+void YkZip_ctor_alt_shared_step(struct o_102117b0_0 *param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *(uint32_t *)((char *)(param_1) + 8u) = (uint32_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 16u) = (uint32_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 12u) = (uint32_t)(param_3);
-;
-      *(uint8_t *)((char *)(param_1) + 20u) = (uint8_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 4u) = (uint32_t)(param_2);
-;
-      *(uint8_t *)((char *)(param_1) + 21u) = (uint8_t)(param_4);
-;
-      return;
-/* COW_LIFTED END */
+    param_1->f_8 = 0;
+    param_1->f_10 = 0;
+    param_1->f_c = param_3;
+    param_1->f_14 = (uint8_t)0;
+    param_1->f_4 = param_2;
+    param_1->f_15 = (uint8_t)param_4;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkZip_ctor_alt_shared_step(a0, a1, a2, a3) YkZip_ctor_alt_shared_step((struct o_102117b0_0 *)(uintptr_t)(a0), (a1), (a2), (a3))

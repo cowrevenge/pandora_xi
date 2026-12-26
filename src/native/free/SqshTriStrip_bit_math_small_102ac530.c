@@ -1,17 +1,22 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102ac530.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102ac530 */
+#define XI_TYPED
 #include "SqshTriStrip_bit_math_small_102ac530.h"
 
-void SqshTriStrip_bit_math_small(uint32_t arg1, uint32_t arg2, uint32_t *out_edx)
+void SqshTriStrip_bit_math_small(struct o_102ac530_0 *arg1, uint32_t arg2, struct o_102ac530_0 **out_edx)
 {
-uint32_t t1;
-
-    if ((int32_t)arg2 >= 9) goto L_102ac54b;
-    t1 = arg2 & ((int32_t)arg2 < 0) - 1u;
-    xi_st32(XI_PTR(unsigned char *, arg1) + (80), (uint32_t)(t1));
+    uint32_t t1;
+    if (((int32_t)arg2) >= 9)
+    {
+        goto L_102ac54b;
+    }
+    t1 = arg2 & ((((int32_t)arg2) < 0) - 1u);
+    arg1->f_50 = t1;
     *out_edx = arg1;
     return;
-L_102ac54b: ;
-    xi_st32(XI_PTR(unsigned char *, arg1) + (80), (uint32_t)(9u));
+L_102ac54b:;
+    arg1->f_50 = 9u;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define SqshTriStrip_bit_math_small(a0, a1, a2) SqshTriStrip_bit_math_small((struct o_102ac530_0 *)(uintptr_t)(a0), (a1), (struct o_102ac530_0 **)(uintptr_t)(a2))

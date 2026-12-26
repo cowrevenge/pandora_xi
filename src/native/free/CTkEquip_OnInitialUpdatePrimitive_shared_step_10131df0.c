@@ -1,28 +1,31 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10131df0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10131df0 */
+#define XI_TYPED
 #include "CTkEquip_OnInitialUpdatePrimitive_shared_step_10131df0.h"
 
-void CTkEquip_OnInitialUpdatePrimitive_shared_step(unsigned char *self, uint32_t arg1, uint32_t arg2)
+void CTkEquip_OnInitialUpdatePrimitive_shared_step(struct o_10131df0_0 *self, uint32_t arg1, uint32_t arg2)
 {
-uint32_t eax;
-    uint32_t t1;
+    uintptr_t eax;
+    uintptr_t t1;
     uint32_t t2;
-
-    t1 = xi_ld32(self + (0));
-    xi_st16(self + (8), (uint16_t)((uint16_t)arg1));
-    xi_st16(self + (10), (uint16_t)((uint16_t)arg2));
-    if (t1 == 0u)
+    t1 = self->f_0;
+    self->f_8 = (uint16_t)((uint16_t)arg1);
+    self->f_a = (uint16_t)((uint16_t)arg2);
+    if (t1 == 0)
     {
         eax = t1;
         goto L_10131e25;
     }
     eax = t1;
-    xi_st16(XI_PTRP(unsigned char *, self) + (4), (uint16_t)((uint16_t)((uint16_t)arg1 + xi_ld16(XI_PTR(unsigned char *, eax) + (4)))));
-    t2 = xi_ld16(XI_PTR(unsigned char *, eax) + (6));
-    xi_st16(self + (6), (uint16_t)((uint16_t)((uint16_t)arg2 + t2)));
-    (eax & 0xffff0000u) | (uint16_t)((uint16_t)arg2 + t2); return;
-L_10131e25: ;
-    xi_st16(self + (6), (uint16_t)((uint16_t)arg2));
-    xi_st16(self + (4), (uint16_t)((uint16_t)arg1));
+    self->f_4 = (uint16_t)((uint16_t)(((uint16_t)arg1) + ((struct o_10131df0_eax *)eax)->f_4));
+    t2 = ((struct o_10131df0_eax *)eax)->f_6;
+    self->f_6 = (uint16_t)((uint16_t)(((uint16_t)arg2) + t2));
+    ((uint32_t)eax & 0xffff0000u) | ((uint16_t)(((uint16_t)arg2) + t2));
+    return;
+L_10131e25:;
+    self->f_6 = (uint16_t)((uint16_t)arg2);
+    self->f_4 = (uint16_t)((uint16_t)arg1);
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkEquip_OnInitialUpdatePrimitive_shared_step(a0, a1, a2) CTkEquip_OnInitialUpdatePrimitive_shared_step((struct o_10131df0_0 *)(uintptr_t)(a0), (a1), (a2))

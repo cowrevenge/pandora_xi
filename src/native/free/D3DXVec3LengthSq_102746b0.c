@@ -1,14 +1,16 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102746b0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102746b0 */
+#define XI_TYPED
 #include "D3DXVec3LengthSq_102746b0.h"
 
-void D3DXVec3LengthSq(uint32_t arg1, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+void D3DXVec3LengthSq(struct o_102746b0_0 *arg1, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-double d1;
+    double d1;
     double d2;
-
-    d1 = (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (4));
-    d2 = (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (8));
-    xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (0)) * (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (0))) + xi_fr(pnx_fcw, d1 * d1)) + xi_fr(pnx_fcw, d2 * d2)));
+    d1 = (double)arg1->f_4;
+    d2 = (double)arg1->f_8;
+    xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg1->f_0) * ((double)arg1->f_0)) + xi_fr(pnx_fcw, d1 * d1)) + xi_fr(pnx_fcw, d2 * d2)));
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define D3DXVec3LengthSq(a0, a1, a2, a3) D3DXVec3LengthSq((struct o_102746b0_0 *)(uintptr_t)(a0), (a1), (a2), (a3))

@@ -1,27 +1,18 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10239480.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10239480 */
+#define XI_TYPED
 #include "menu_keytops3_fn_10239480_10239480.h"
 
-void menu_keytops3_fn_10239480(uint32_t *param_1, uint32_t param_2)
+void menu_keytops3_fn_10239480(struct o_10239480_0 *param_1, uint32_t param_2)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *(uint32_t *)((char *)(param_1) + 36u) = (uint32_t)(0x80);
-;
-      *(uint32_t *)((char *)(param_1) + 28u) = (uint32_t)(0xffffffff);
-;
-      *(uint32_t *)((char *)(param_1) + 32u) = (uint32_t)(0xffffffff);
-;
-      *(uint32_t *)((char *)(param_1) + 24u) = (uint32_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 48u) = (uint32_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 52u) = (uint32_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 44u) = (uint32_t)(param_2);
-;
-      return;
-/* COW_LIFTED END */
+    param_1->f_24 = 0x80;
+    param_1->f_1c = 0xffffffff;
+    param_1->f_20 = 0xffffffff;
+    param_1->f_18 = 0;
+    param_1->f_30 = 0;
+    param_1->f_34 = 0;
+    param_1->f_2c = param_2;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define menu_keytops3_fn_10239480(a0, a1) menu_keytops3_fn_10239480((struct o_10239480_0 *)(uintptr_t)(a0), (a1))

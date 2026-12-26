@@ -1,16 +1,19 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10124360.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10124360 */
+#define XI_TYPED
 #include "NetCellFont_HalfKanaToFullWidth_10124360.h"
 
-void NetCellFont_HalfKanaToFullWidth(uint32_t arg1, uint32_t arg2, uint32_t in_eax)
+void NetCellFont_HalfKanaToFullWidth(struct o_10124360_0 *arg1, uint32_t arg2, uint32_t in_eax)
 {
-if ((uint8_t)arg2 > 0xa0u)
+    if (((uint8_t)arg2) > 0xa0u)
     {
-        if ((uint8_t)arg2 < 0xe0u)
+        if (((uint8_t)arg2) < 0xe0u)
         {
-            xi_st8(XI_PTR(unsigned char *, arg1) + (0), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, 0x1036e3b8u + (uint32_t)(int16_t)(((in_eax & 0xffff0000u) | (uint8_t)arg2) * 2u - 0x140u)))));
-            xi_st8(XI_PTR(unsigned char *, arg1) + (1), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, 0x1036e3b9u + (uint32_t)(int16_t)(((in_eax & 0xffff0000u) | (uint8_t)arg2) * 2u - 0x140u)))));
+            arg1->f_0 = (uint8_t)g_1036e3b8[(int32_t)((uint32_t)((int16_t)((((in_eax & 0xffff0000u) | ((uint8_t)arg2)) * 2u) - 0x140u)))];
+            arg1->f_1 = (uint8_t)g_1036e3b9[(int32_t)((uint32_t)((int16_t)((((in_eax & 0xffff0000u) | ((uint8_t)arg2)) * 2u) - 0x140u)))];
         }
     }
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define NetCellFont_HalfKanaToFullWidth(a0, a1, a2) NetCellFont_HalfKanaToFullWidth((struct o_10124360_0 *)(uintptr_t)(a0), (a1), (a2))

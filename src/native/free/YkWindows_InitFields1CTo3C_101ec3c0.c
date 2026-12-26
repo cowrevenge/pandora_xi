@@ -1,31 +1,20 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101ec3c0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101ec3c0 */
+#define XI_TYPED
 #include "YkWindows_InitFields1CTo3C_101ec3c0.h"
 
-void YkWindows_InitFields1CTo3C(uint32_t *param_1)
+void YkWindows_InitFields1CTo3C(struct o_101ec3c0_0 *param_1)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *(uint16_t *)((char *)(param_1) + 28u) = (uint16_t)(0xffff);
-;
-      *(uint16_t *)((char *)(param_1) + 30u) = (uint16_t)(0xffff);
-;
-      *(uint32_t *)((char *)(param_1) + 32u) = (uint32_t)(0);
-;
-      *(uint16_t *)((char *)(param_1) + 44u) = (uint16_t)(0);
-;
-      *(uint16_t *)((char *)(param_1) + 42u) = (uint16_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 48u) = (uint32_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 56u) = (uint32_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 52u) = (uint32_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 60u) = (uint32_t)(0);
-;
-      return;
-/* COW_LIFTED END */
+    param_1->f_1c = (uint16_t)0xffff;
+    param_1->f_1e = (uint16_t)0xffff;
+    param_1->f_20 = 0;
+    param_1->f_2c = (uint16_t)0;
+    param_1->f_2a = (uint16_t)0;
+    param_1->f_30 = 0;
+    param_1->f_38 = 0;
+    param_1->f_34 = 0;
+    param_1->f_3c = 0;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWindows_InitFields1CTo3C(a0) YkWindows_InitFields1CTo3C((struct o_101ec3c0_0 *)(uintptr_t)(a0))

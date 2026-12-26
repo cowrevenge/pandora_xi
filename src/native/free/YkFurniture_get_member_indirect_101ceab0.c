@@ -1,9 +1,12 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101ceab0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101ceab0 */
+#define XI_TYPED
 #include "YkFurniture_get_member_indirect_101ceab0.h"
 
-uint32_t YkFurniture_get_member_indirect(unsigned char *self)
+uint32_t YkFurniture_get_member_indirect(struct o_101ceab0_0 *self)
 {
-return (uint32_t)(int32_t)(int8_t)xi_ld8(self + (6));
+    return (uint32_t)((int32_t)((int8_t)self->f_6));
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkFurniture_get_member_indirect(a0) YkFurniture_get_member_indirect((struct o_101ceab0_0 *)(uintptr_t)(a0))

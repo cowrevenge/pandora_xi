@@ -1,16 +1,17 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10082820.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10082820 */
+#define XI_TYPED
 #include "CXiActor_IsFishingRod_10082820.h"
 
-void CXiActor_IsFishingRod(uint32_t *param_1, uint32_t *out_eax)
+void CXiActor_IsFishingRod(struct o_10082820_0 *param_1, uint32_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    if ((((int32_t)((*(uint32_t *)((char *)(param_1) + 164u))) < (int32_t)(5))) || (((int32_t)(0x24) < (int32_t)((*(uint32_t *)((char *)(param_1) + 164u)))))) {
-        *out_eax = (uint32_t)(0); return;
-      }
-      *out_eax = (uint32_t)(1); return;
-/* COW_LIFTED END */
+    if ((((int32_t)param_1->f_a4) < ((int32_t)5)) || (((int32_t)0x24) < ((int32_t)param_1->f_a4)))
+    {
+        *out_eax = 0;
+        return;
+    }
+    *out_eax = 1;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CXiActor_IsFishingRod(a0, a1) CXiActor_IsFishingRod((struct o_10082820_0 *)(uintptr_t)(a0), (a1))

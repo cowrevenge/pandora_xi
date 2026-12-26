@@ -854,6 +854,9 @@ def assemble(entries):
             return False
         shutil.copy(src, TREE)
     shutil.copy(os.path.join(ROOT, 'types', 'classes.h'), TREE)
+    _o64 = os.path.join(ROOT, 'types', 'objects64.h')            # the types of the true 64-bit units
+    if os.path.isfile(_o64):
+        shutil.copy(_o64, TREE)
     shutil.copy(os.path.join(NATIVE, 'include', 'xi_native.h'), TREE)
     if MACHINE_ON237 and os.path.isfile(MACHINE_HDR237):
         # the machine units #include "pnx_mach.h" and the prover compiles a FLAT tree, so the header has to be in it

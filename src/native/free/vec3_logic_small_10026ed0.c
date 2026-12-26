@@ -1,21 +1,21 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10026ed0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10026ed0 */
+#define XI_TYPED
 #include "vec3_logic_small_10026ed0.h"
 
-uint32_t vec3_logic_small(uint32_t dest, uint32_t *src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t vec3_logic_small(struct o_10026ed0_0 *dest, struct o_10026ed0_1 *src, uint32_t *out_eax, struct o_10026ed0_0 **out_ecx, uint32_t *out_edx)
 {
     uint32_t edx = 0u;
     uint32_t eax = 0u;
-edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(src) + 0u))));
-    xi_st32(XI_PTR(unsigned char *, dest) + (0), (uint32_t)(edx));
-
-    eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(src) + 4u))));
-    xi_st32(XI_PTR(unsigned char *, dest) + (4), (uint32_t)(eax));
-
+    edx = src->f_0;
+    dest->f_0 = edx;
+    eax = src->f_4;
+    dest->f_4 = eax;
     *out_eax = eax;
     *out_ecx = dest;
     *out_edx = edx;
-
     return eax;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define vec3_logic_small(a0, a1, a2, a3, a4) vec3_logic_small((struct o_10026ed0_0 *)(uintptr_t)(a0), (struct o_10026ed0_1 *)(uintptr_t)(a1), (a2), (struct o_10026ed0_0 **)(uintptr_t)(a3), (a4))

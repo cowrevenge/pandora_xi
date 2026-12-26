@@ -1,32 +1,37 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10233f90.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10233f90 */
+#define XI_TYPED
 #include "KaListBox_fn_10233f90_10233f90.h"
 
-void KaListBox_fn_10233f90(struct KaListBox *self, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t arg_0x4)
+void KaListBox_fn_10233f90(struct x_KaListBox *self, uint32_t in_eax, uint32_t arg_0x4)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-uint32_t eax;
+    uint32_t eax;
     uint32_t edx;
     eax = (in_eax & 0xffffff00u) | arg_0x4;
     edx = 0u;
-L_10233f98: ;
-    arg_0x4 = (uint32_t)((uint8_t)((uint8_t)eax + 1u));
-    if ((uint8_t)((uint8_t)eax + 1u) < 8u)
+L_10233f98:;
+    arg_0x4 = (uint32_t)((uint8_t)(((uint8_t)eax) + 1u));
+    if (((uint8_t)(((uint8_t)eax) + 1u)) < 8u)
     {
-        eax = (eax & 0xffffff00u) | (uint8_t)((uint8_t)eax + 1u);
+        eax = (eax & 0xffffff00u) | ((uint8_t)(((uint8_t)eax) + 1u));
     }
     else
     {
-        eax = (eax & 0xffffff00u) | (uint8_t)((uint8_t)eax + 1u);
-        arg_0x4 = (uint32_t)(0u);
+        eax = (eax & 0xffffff00u) | ((uint8_t)(((uint8_t)eax) + 1u));
+        arg_0x4 = 0u;
         eax = eax & 0xffffff00u;
     }
-    if (xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + (uint8_t)arg_0x4 * 4u + 0x68u)) != 0u) goto L_10233fc0;
-    if ((int32_t)(edx + 1u) < 8)
+    if (self->a_68[(uint8_t)arg_0x4] != 0u)
+    {
+        goto L_10233fc0;
+    }
+    if (((int32_t)(edx + 1u)) < 8)
     {
         edx = edx + 1u;
         goto L_10233f98;
     }
-L_10233fc0: ;
+L_10233fc0:;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define KaListBox_fn_10233f90(a0, a1, a2, a3) KaListBox_fn_10233f90((struct x_KaListBox *)(uintptr_t)(a0), (a1), (a3))

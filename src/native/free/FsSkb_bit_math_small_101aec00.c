@@ -1,13 +1,12 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101aec00.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101aec00 */
+#define XI_TYPED
 #include "FsSkb_bit_math_small_101aec00.h"
 
-uint32_t FsSkb_bit_math_small(unsigned char *self, uint32_t edx, uint32_t *out_edx)
+uint32_t FsSkb_bit_math_small(struct o_101aec00_0 *self, uint32_t edx, uint32_t *out_edx)
 {
-uint32_t eax = xi_ld32(self + (44));
+    uint32_t eax = self->f_2c;
     int32_t v = (int32_t)eax;
-
-    if (v < 0 || v > 1)
+    if ((v < 0) || (v > 1))
     {
         eax &= 0xFFFFFF00u;
     }
@@ -15,8 +14,10 @@ uint32_t eax = xi_ld32(self + (44));
     {
         eax = (eax & 0xFFFFFF00u) | 1u;
     }
-
-    *out_edx = (*out_edx); /* edx is unchanged by the original */
+    *out_edx = *out_edx;
     return eax;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsSkb_bit_math_small(a0, a1, a2) FsSkb_bit_math_small((struct o_101aec00_0 *)(uintptr_t)(a0), (a1), (a2))

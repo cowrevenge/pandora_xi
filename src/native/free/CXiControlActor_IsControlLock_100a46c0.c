@@ -1,13 +1,12 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100a46c0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100a46c0 */
+#define XI_TYPED
 #include "CXiControlActor_IsControlLock_100a46c0.h"
 
-void CXiControlActor_IsControlLock(uint32_t *param_1, uint32_t *out_eax)
+void CXiControlActor_IsControlLock(struct o_100a46c0_0 *param_1, uint32_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *out_eax = (uint32_t)(uintptr_t)((uint32_t)((*(uint32_t *)((char *)(param_1) + 252u)))); return;
-/* COW_LIFTED END */
+    *out_eax = param_1->f_fc;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CXiControlActor_IsControlLock(a0, a1) CXiControlActor_IsControlLock((struct o_100a46c0_0 *)(uintptr_t)(a0), (a1))

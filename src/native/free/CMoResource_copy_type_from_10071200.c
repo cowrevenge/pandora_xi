@@ -1,18 +1,19 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10071200.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10071200 */
+#define XI_TYPED
 #include "CMoResource_copy_type_from_10071200.h"
 
-uint32_t CMoResource_copy_type_from(unsigned char *self, uint32_t arg, uint32_t edx, uint32_t *out_edx)
+struct o_10071200_1 *CMoResource_copy_type_from(struct o_10071200_0 *self, struct o_10071200_1 *arg, uint32_t edx, uint32_t *out_edx)
 {
-uint32_t eax = arg;
-
-    if (eax != 0u)
+    struct o_10071200_1 *eax = arg;
+    if (eax != 0)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, eax) + (20));
-        xi_st32(self + (8), (uint32_t)(eax));
+        eax = eax->f_14;
+        self->f_8 = eax;
     }
-
-    *out_edx = (*out_edx); /* original leaves edx unchanged */
+    *out_edx = *out_edx;
     return eax;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CMoResource_copy_type_from(a0, a1, a2, a3) ((uint32_t)(uintptr_t)CMoResource_copy_type_from((struct o_10071200_0 *)(uintptr_t)(a0), (struct o_10071200_1 *)(uintptr_t)(a1), (a2), (a3)))

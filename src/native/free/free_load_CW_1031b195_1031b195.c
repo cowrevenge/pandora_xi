@@ -1,14 +1,16 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1031b195.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1031b195 */
+#define XI_TYPED
 #include "free_load_CW_1031b195_1031b195.h"
 
-void free_load_CW_1031b195(uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x6, uint32_t *out_edx, uint32_t *out_fcw)
+void free_load_CW_1031b195(uint32_t in_eax, uint32_t arg_0x4, uint32_t arg_0x6, uint32_t *out_edx, uint32_t *out_fcw)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-uint32_t t1;
+    uint32_t t1;
     t1 = arg_0x4;
     arg_0x6 = (uint32_t)((t1 & 0x300u) | 0x7fu);
     *out_fcw = arg_0x6;
     *out_edx = (t1 & 0x300u) | 0x7fu;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define free_load_CW_1031b195(a0, a1, a2, a3, a4, a5) free_load_CW_1031b195((a0), (a2), (a3), (a4), (a5))

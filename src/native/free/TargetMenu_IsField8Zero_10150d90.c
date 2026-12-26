@@ -1,11 +1,14 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10150d90.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10150d90 */
+#define XI_TYPED
 #include "TargetMenu_IsField8Zero_10150d90.h"
 
-uint32_t TargetMenu_IsField8Zero(unsigned char *self)
+uint32_t TargetMenu_IsField8Zero(struct o_10150d90_0 *self)
 {
-const uint32_t val = xi_ld32(self + (8));
-    const uint32_t al = (val == 0u) ? 1u : 0u;
+    uint32_t val = self->f_8;
+    uint32_t al = (val == 0u) ? 1u : 0u;
     return (val & 0xFFFFFF00u) | al;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define TargetMenu_IsField8Zero(a0) TargetMenu_IsField8Zero((struct o_10150d90_0 *)(uintptr_t)(a0))

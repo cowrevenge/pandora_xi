@@ -1,30 +1,32 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1006ace0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1006ace0 */
+#define XI_TYPED
 #include "Batch_float_math_routine_b_1006ace0.h"
 
-void Batch_float_math_routine_b(uint32_t arg1, uint32_t pnx_sp0_src, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
+void Batch_float_math_routine_b(struct o_1006ace0_0 *arg1, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-double d1;
+    double d1;
     double d2;
     d1 = xi_fr(pnx_fcw, cos((double)arg_0x8));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (0), (float)((float)d1));
+    arg1->f_0 = (float)((float)d1);
     d2 = xi_fr(pnx_fcw, sin((double)arg_0x8));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (4), (float)((float)d2));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (8), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (12), (uint32_t)(0u));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (16), (float)((float)-d2));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (20), (float)((float)d1));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (24), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (28), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (32), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (36), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (40), (uint32_t)(0x3f800000u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (44), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (48), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (52), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (56), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (60), (uint32_t)(0x3f800000u));
+    arg1->f_4 = (float)((float)d2);
+    arg1->f_8 = 0u;
+    arg1->f_c = 0u;
+    arg1->f_10 = (float)((float)(-d2));
+    arg1->f_14 = (float)((float)d1);
+    arg1->f_18 = 0u;
+    arg1->f_1c = 0u;
+    arg1->f_20 = 0u;
+    arg1->f_24 = 0u;
+    arg1->f_28 = 0x3f800000u;
+    arg1->f_2c = 0u;
+    arg1->f_30 = 0u;
+    arg1->f_34 = 0u;
+    arg1->f_38 = 0u;
+    arg1->f_3c = 0x3f800000u;
     *out_edx = 0x3f800000u;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define Batch_float_math_routine_b(a0, a1, a2, a3, a4, a5, a6) Batch_float_math_routine_b((struct o_1006ace0_0 *)(uintptr_t)(a0), (a2), (a3), (a4), (a5), (a6))

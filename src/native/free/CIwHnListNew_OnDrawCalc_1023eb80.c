@@ -1,23 +1,28 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1023eb80.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1023eb80 */
+#define XI_TYPED
 #include "CIwHnListNew_OnDrawCalc_1023eb80.h"
 
-void CIwHnListNew_OnDrawCalc(unsigned char *self, uint32_t *out_edx)
+void CIwHnListNew_OnDrawCalc(struct o_1023eb80_0 *self, struct o_1023eb80_edx **out_edx)
 {
-uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
-
-    if (xi_ld32(self + (24)) == 0u) goto L_1023eb93;
-    edx = xi_ld32(self + (24));
-    t1 = xi_ld32(self + (8));
-    xi_st8(XI_PTR(unsigned char *, t1) + (105), (uint8_t)(1u));
+    struct o_1023eb80_edx *edx;
+    struct o_1023eb80_edx *t1;
+    struct o_1023eb80_edx *t2;
+    if (self->f_18 == 0)
+    {
+        goto L_1023eb93;
+    }
+    edx = self->f_18;
+    t1 = self->f_8;
+    t1->f_69 = (uint8_t)1u;
     *out_edx = edx;
     return;
-L_1023eb93: ;
-    t2 = xi_ld32(self + (8));
-    xi_st8(XI_PTR(unsigned char *, t2) + (105), (uint8_t)(0u));
-    xi_st8(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (104), (uint8_t)(0u));
+L_1023eb93:;
+    t2 = self->f_8;
+    t2->f_69 = (uint8_t)0u;
+    self->f_8->f_68 = (uint8_t)0u;
     *out_edx = t2;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CIwHnListNew_OnDrawCalc(a0, a1) CIwHnListNew_OnDrawCalc((struct o_1023eb80_0 *)(uintptr_t)(a0), (struct o_1023eb80_edx **)(uintptr_t)(a1))

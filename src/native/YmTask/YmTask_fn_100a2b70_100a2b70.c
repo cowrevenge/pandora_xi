@@ -1,43 +1,35 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100a2b70.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100a2b70 */
+#define XI_TYPED
 #include "YmTask_fn_100a2b70_100a2b70.h"
 
-void YmTask_fn_100a2b70(uint32_t *param_1, uint32_t *param_2, uint32_t param_3, uint32_t *out_eax)
+void YmTask_fn_100a2b70(struct o_100a2b70_0 *param_1, struct o_100a2b70_1 *param_2, uint32_t param_3, uint32_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t uVar1;
-    if (0xec < param_3) {
+    if (0xec < param_3)
+    {
         param_3 = 0xec;
-      }
-      *(uint8_t *)((char *)(param_2) + 0u) = (uint8_t)(uintptr_t)((*(uint8_t *)((char *)(param_1) + 88u)));
-;
-      *(uint8_t *)((char *)(param_2) + 1u) = (uint8_t)(uintptr_t)((*(uint8_t *)((char *)(param_1) + 90u)));
-;
-      *(uint8_t *)((char *)(param_2) + 2u) = (uint8_t)(uintptr_t)((*(uint8_t *)((char *)(param_1) + 91u)));
-;
-      if (((*(uint8_t *)((char *)(param_1) + 88u)) == 0) || (2 < (*(uint8_t *)((char *)(param_1) + 88u)))) {
-        *(uint8_t *)((char *)(param_2) + 3u) = (uint8_t)(1);
-;
-      }
-      else {
-        *(uint8_t *)((char *)(param_2) + 3u) = (uint8_t)(uintptr_t)((*(uint8_t *)((char *)(param_1) + 64u)));
-;
-      }
-      *(uint32_t *)((char *)(param_2) + 8u) = (uint32_t)(0);
-;
-      *(uint32_t *)((char *)(param_2) + 12u) = (uint32_t)(0);
-;
-      *(uint32_t *)((char *)(param_2) + 16u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 92u)));
-;
-      *(uint32_t *)((char *)(param_2) + 20u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 96u)));
-;
-    uVar1 = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 108u)));
-      *(uint32_t *)((char *)(param_2) + 28u) = (uint32_t)(param_3);
-;
-      *(uint32_t *)((char *)(param_2) + 24u) = (uint32_t)(uVar1);
-;
-      *out_eax = (uint32_t)(param_3); return;
-/* COW_LIFTED END */
+    }
+    param_2->f_0 = (uint8_t)((uintptr_t)param_1->f_58);
+    param_2->f_1 = (uint8_t)((uintptr_t)param_1->f_5a);
+    param_2->f_2 = (uint8_t)((uintptr_t)param_1->f_5b);
+    if ((param_1->f_58 == 0) || (2 < param_1->f_58))
+    {
+        param_2->f_3 = (uint8_t)1;
+    }
+    else
+    {
+        param_2->f_3 = (uint8_t)((uintptr_t)param_1->f_40);
+    }
+    param_2->f_8 = 0;
+    param_2->f_c = 0;
+    param_2->f_10 = param_1->f_5c;
+    param_2->f_14 = param_1->f_60;
+    uVar1 = param_1->f_6c;
+    param_2->f_1c = param_3;
+    param_2->f_18 = uVar1;
+    *out_eax = param_3;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YmTask_fn_100a2b70(a0, a1, a2, a3) YmTask_fn_100a2b70((struct o_100a2b70_0 *)(uintptr_t)(a0), (struct o_100a2b70_1 *)(uintptr_t)(a1), (a2), (a3))

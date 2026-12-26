@@ -1,18 +1,15 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10255220.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10255220 */
+#define XI_TYPED
 #include "game_do_game_do_std_Xran_shared_step_f_10255220.h"
 
-uint32_t game_do_game_do_std_Xran_shared_step_f(unsigned char *self)
+uint32_t game_do_game_do_std_Xran_shared_step_f(struct o_10255220_0 *self)
 {
-uint32_t edx = xi_ld32(self + (4));
+    uint32_t edx = self->f_4;
     if (edx == 0u)
     {
         return 0u;
     }
-
-    uint32_t eax = xi_ld32(self + (8)) - edx;
-
-    /* sar eax, 2 */
+    uint32_t eax = self->f_8 - edx;
     if (eax & 0x80000000u)
     {
         eax = (eax >> 2) | 0xC0000000u;
@@ -21,7 +18,9 @@ uint32_t edx = xi_ld32(self + (4));
     {
         eax >>= 2;
     }
-
     return eax;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define game_do_game_do_std_Xran_shared_step_f(a0) game_do_game_do_std_Xran_shared_step_f((struct o_10255220_0 *)(uintptr_t)(a0))

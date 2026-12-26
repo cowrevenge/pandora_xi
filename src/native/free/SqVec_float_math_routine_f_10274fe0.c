@@ -1,22 +1,24 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10274fe0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10274fe0 */
+#define XI_TYPED
 #include "SqVec_float_math_routine_f_10274fe0.h"
 
-void SqVec_float_math_routine_f(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t pnx_sp0_src, float arg_0xc, float arg_0x14, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
+void SqVec_float_math_routine_f(struct o_10274fe0_0 *arg4, struct o_10274fe0_1 *arg1, struct o_10274fe0_2 *arg2, float arg_0xc, float arg_0x14, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, struct o_10274fe0_1 **out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-double d1;
+    double d1;
     double d2;
     double d3;
     double d4;
-    d1 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)arg_0xc * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (0))) + xi_fr(pnx_fcw, (double)arg_0x14 * (double)xi_ldf32(XI_PTR(unsigned char *, arg4) + (0))));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (0), (float)((float)d1));
-    d2 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)arg_0xc * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (4))) + xi_fr(pnx_fcw, (double)arg_0x14 * (double)xi_ldf32(XI_PTR(unsigned char *, arg4) + (4))));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (4), (float)((float)d2));
-    d3 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)arg_0xc * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (8))) + xi_fr(pnx_fcw, (double)arg_0x14 * (double)xi_ldf32(XI_PTR(unsigned char *, arg4) + (8))));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (8), (float)((float)d3));
-    d4 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)arg_0xc * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (12))) + xi_fr(pnx_fcw, (double)arg_0x14 * (double)xi_ldf32(XI_PTR(unsigned char *, arg4) + (12))));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (12), (float)((float)d4));
+    d1 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg_0xc) * ((double)arg2->f_0)) + xi_fr(pnx_fcw, ((double)arg_0x14) * ((double)arg4->f_0)));
+    arg1->f_0 = (float)((float)d1);
+    d2 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg_0xc) * ((double)arg2->f_4)) + xi_fr(pnx_fcw, ((double)arg_0x14) * ((double)arg4->f_4)));
+    arg1->f_4 = (float)((float)d2);
+    d3 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg_0xc) * ((double)arg2->f_8)) + xi_fr(pnx_fcw, ((double)arg_0x14) * ((double)arg4->f_8)));
+    arg1->f_8 = (float)((float)d3);
+    d4 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg_0xc) * ((double)arg2->f_c)) + xi_fr(pnx_fcw, ((double)arg_0x14) * ((double)arg4->f_c)));
+    arg1->f_c = (float)((float)d4);
     *out_edx = arg1;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define SqVec_float_math_routine_f(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) SqVec_float_math_routine_f((struct o_10274fe0_0 *)(uintptr_t)(a0), (struct o_10274fe0_1 *)(uintptr_t)(a1), (struct o_10274fe0_2 *)(uintptr_t)(a2), (a4), (a5), (a6), (a7), (a8), (struct o_10274fe0_1 **)(uintptr_t)(a9))

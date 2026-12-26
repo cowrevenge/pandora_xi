@@ -1,18 +1,18 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10250c20.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10250c20 */
+#define XI_TYPED
 #include "StAvatarGetClosestMonolith_10250c20.h"
 
-void StAvatarGetClosestMonolith(uint32_t *param_1, uint32_t *param_2, uint32_t *out_eax)
+void StAvatarGetClosestMonolith(struct o_10250c20_0 *param_1, uint32_t *param_2, uint32_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    if (((*(uint8_t *)((char *)(param_1) + 0u)) & 1) == 0) {
-        *out_eax = (uint32_t)(0xffffffff); return;
-      }
-      *(uint32_t *)((char *)(param_2) + 0u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 32u)));
-;
-      *out_eax = (uint32_t)(0); return;
-/* COW_LIFTED END */
+    if ((param_1->f_0 & 1) == 0)
+    {
+        *out_eax = 0xffffffff;
+        return;
+    }
+    *param_2 = param_1->f_20;
+    *out_eax = 0;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define StAvatarGetClosestMonolith(a0, a1, a2) StAvatarGetClosestMonolith((struct o_10250c20_0 *)(uintptr_t)(a0), (a1), (a2))

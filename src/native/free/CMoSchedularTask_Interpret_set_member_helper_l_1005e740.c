@@ -1,15 +1,12 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1005e740.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1005e740 */
+#define XI_TYPED
 #include "CMoSchedularTask_Interpret_set_member_helper_l_1005e740.h"
 
-void CMoSchedularTask_Interpret_set_member_helper_l(uint32_t *param_1, uint32_t param_2)
+void CMoSchedularTask_Interpret_set_member_helper_l(struct o_1005e740_0 *param_1, uint32_t param_2)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *(uint32_t *)((char *)(param_1) + 1992u) = (uint32_t)(param_2);
-;
-      return;
-/* COW_LIFTED END */
+    param_1->f_7c8 = param_2;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CMoSchedularTask_Interpret_set_member_helper_l(a0, a1) CMoSchedularTask_Interpret_set_member_helper_l((struct o_1005e740_0 *)(uintptr_t)(a0), (a1))

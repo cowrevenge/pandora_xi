@@ -1,27 +1,28 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102d850e.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102d850e */
+#define XI_TYPED
 #include "D3DXMatrixPerspectiveFovLH_tail_native_102d850e.h"
 
-uint32_t D3DXMatrixPerspectiveFovLH_tail_native(uint32_t arg1)
+struct o_102d850e_0 *D3DXMatrixPerspectiveFovLH_tail_native(struct o_102d850e_0 *arg1)
 {
-;
-
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (56), (float)((float)0.0));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (52), (float)((float)0.0));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (48), (float)((float)0.0));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (44), (float)((float)0.0));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (36), (float)((float)0.0));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (32), (float)((float)0.0));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (28), (float)((float)0.0));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (24), (float)((float)0.0));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (16), (float)((float)0.0));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (12), (float)((float)0.0));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (8), (float)((float)0.0));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (4), (float)((float)0.0));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (60), (float)((float)1.0));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (40), (float)((float)1.0));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (20), (float)((float)1.0));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (0), (float)((float)1.0));
+    arg1->f_38 = (float)((float)0.0);
+    arg1->f_34 = (float)((float)0.0);
+    arg1->f_30 = (float)((float)0.0);
+    arg1->f_2c = (float)((float)0.0);
+    arg1->f_24 = (float)((float)0.0);
+    arg1->f_20 = (float)((float)0.0);
+    arg1->f_1c = (float)((float)0.0);
+    arg1->f_18 = (float)((float)0.0);
+    arg1->f_10 = (float)((float)0.0);
+    arg1->f_c = (float)((float)0.0);
+    arg1->f_8 = (float)((float)0.0);
+    arg1->f_4 = (float)((float)0.0);
+    arg1->f_3c = (float)((float)1.0);
+    arg1->f_28 = (float)((float)1.0);
+    arg1->f_14 = (float)((float)1.0);
+    arg1->f_0 = (float)((float)1.0);
     return arg1;
-    return 0u;
+    return 0;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define D3DXMatrixPerspectiveFovLH_tail_native(a0) ((uint32_t)(uintptr_t)D3DXMatrixPerspectiveFovLH_tail_native((struct o_102d850e_0 *)(uintptr_t)(a0)))

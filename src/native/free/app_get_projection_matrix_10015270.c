@@ -1,13 +1,9 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10015270.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10015270 */
+#define XI_TYPED
 #include "app_get_projection_matrix_10015270.h"
 
 void app_get_projection_matrix(uint32_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *out_eax = (uint32_t)((XI_GLOBAL(uint32_t, 0x104568fcu)) + 0x154); return;
-/* COW_LIFTED END */
+    *out_eax = (uint32_t)(g_104568fc + 0x154);
+    return;
 }

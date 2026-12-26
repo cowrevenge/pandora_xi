@@ -1,21 +1,23 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1027b190.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1027b190 */
+#define XI_TYPED
 #include "SqQuatMul_Mul_1027b190.h"
 
-void SqQuatMul_Mul(uint32_t arg1, uint32_t arg2, uint32_t arg3, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+void SqQuatMul_Mul(struct o_1027b190_0 *arg1, struct o_1027b190_1 *arg2, struct o_1027b190_2 *arg3, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-double d1;
+    double d1;
     double d2;
     double d3;
     double d4;
-
-    d1 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (12)) * (double)xi_ldf32(XI_PTR(unsigned char *, arg3) + (0))) + xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg3) + (8)) * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (4)))) + xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg3) + (12)) * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (0)))) - xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg3) + (4)) * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (8))));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (0), (float)((float)d1));
-    d2 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg3) + (12)) * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (4))) + xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (12)) * (double)xi_ldf32(XI_PTR(unsigned char *, arg3) + (4)))) + xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (8)) * (double)xi_ldf32(XI_PTR(unsigned char *, arg3) + (0)))) - xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg3) + (8)) * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (0))));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (4), (float)((float)d2));
-    d3 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg3) + (12)) * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (8))) + xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (12)) * (double)xi_ldf32(XI_PTR(unsigned char *, arg3) + (8)))) + xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg3) + (4)) * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (0)))) - xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg3) + (0)) * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (4))));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (8), (float)((float)d3));
-    d4 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg3) + (12)) * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (12))) - xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (0)) * (double)xi_ldf32(XI_PTR(unsigned char *, arg3) + (0)))) - xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg3) + (4)) * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (4)))) - xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (8)) * (double)xi_ldf32(XI_PTR(unsigned char *, arg3) + (8))));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (12), (float)((float)d4));
+    d1 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg2->f_c) * ((double)arg3->f_0)) + xi_fr(pnx_fcw, ((double)arg3->f_8) * ((double)arg2->f_4))) + xi_fr(pnx_fcw, ((double)arg3->f_c) * ((double)arg2->f_0))) - xi_fr(pnx_fcw, ((double)arg3->f_4) * ((double)arg2->f_8)));
+    arg1->f_0 = (float)((float)d1);
+    d2 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg3->f_c) * ((double)arg2->f_4)) + xi_fr(pnx_fcw, ((double)arg2->f_c) * ((double)arg3->f_4))) + xi_fr(pnx_fcw, ((double)arg2->f_8) * ((double)arg3->f_0))) - xi_fr(pnx_fcw, ((double)arg3->f_8) * ((double)arg2->f_0)));
+    arg1->f_4 = (float)((float)d2);
+    d3 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg3->f_c) * ((double)arg2->f_8)) + xi_fr(pnx_fcw, ((double)arg2->f_c) * ((double)arg3->f_8))) + xi_fr(pnx_fcw, ((double)arg3->f_4) * ((double)arg2->f_0))) - xi_fr(pnx_fcw, ((double)arg3->f_0) * ((double)arg2->f_4)));
+    arg1->f_8 = (float)((float)d3);
+    d4 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg3->f_c) * ((double)arg2->f_c)) - xi_fr(pnx_fcw, ((double)arg2->f_0) * ((double)arg3->f_0))) - xi_fr(pnx_fcw, ((double)arg3->f_4) * ((double)arg2->f_4))) - xi_fr(pnx_fcw, ((double)arg2->f_8) * ((double)arg3->f_8)));
+    arg1->f_c = (float)((float)d4);
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define SqQuatMul_Mul(a0, a1, a2, a3, a4, a5) SqQuatMul_Mul((struct o_1027b190_0 *)(uintptr_t)(a0), (struct o_1027b190_1 *)(uintptr_t)(a1), (struct o_1027b190_2 *)(uintptr_t)(a2), (a3), (a4), (a5))

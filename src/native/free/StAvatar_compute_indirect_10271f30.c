@@ -1,16 +1,15 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10271f30.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10271f30 */
+#define XI_TYPED
 #include "StAvatar_compute_indirect_10271f30.h"
 
-void StAvatar_compute_indirect(uint32_t param_1)
+void StAvatar_compute_indirect(struct o_1099b188 **param_1)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    if (param_1 != (uint32_t)0x0) {
-        xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x1099b188));
-      }
-      return;
-/* COW_LIFTED END */
+    if (param_1 != 0)
+    {
+        *param_1 = &g_1099b188;
+    }
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define StAvatar_compute_indirect(a0) StAvatar_compute_indirect((struct o_1099b188 **)(uintptr_t)(a0))

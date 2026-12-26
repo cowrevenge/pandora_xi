@@ -1,20 +1,21 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10074870.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10074870 */
+#define XI_TYPED
 #include "Task_logic_small_10074870.h"
 
-uint32_t Task_logic_small(unsigned char *self, uint32_t arg, uint32_t *out_edx)
+struct o_10074870_1 *Task_logic_small(struct o_10074870_0 *self, struct o_10074870_1 *arg, struct o_10074870_1 **out_edx)
 {
-const uint32_t old = xi_ld32(self + (40));
-
-    if (old != 0u)
+    struct o_10074870_1 *old = self->f_28;
+    if (old != 0)
     {
         *out_edx = arg;
-        xi_st32(XI_PTR(unsigned char *, arg) + (40), (uint32_t)(old));
-        xi_st32(self + (40), (uint32_t)(arg));
+        arg->f_28 = old;
+        self->f_28 = arg;
         return old;
     }
-
-    xi_st32(self + (40), (uint32_t)(arg));
+    self->f_28 = arg;
     return arg;
-    return 0u;
+    return 0;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define Task_logic_small(a0, a1, a2) ((uint32_t)(uintptr_t)Task_logic_small((struct o_10074870_0 *)(uintptr_t)(a0), (struct o_10074870_1 *)(uintptr_t)(a1), (struct o_10074870_1 **)(uintptr_t)(a2)))

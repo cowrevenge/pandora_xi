@@ -1,26 +1,28 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102551b0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102551b0 */
+#define XI_TYPED
 #include "png_bit_math_small_f_102551b0.h"
 
-uint32_t png_bit_math_small_f(unsigned char *self, uint32_t *out_edx)
+uint32_t png_bit_math_small_f(struct o_102551b0_0 *self, uint32_t *out_edx)
 {
-uint32_t eax;
+    uint32_t eax;
     int64_t q1;
     uint32_t t2;
     uint32_t t3;
-
-    if (xi_ld32(self + (4)) != 0u)
+    if (self->f_4 != 0u)
     {
-        eax = xi_ld32(self + (4));
+        eax = self->f_4;
         goto L_102551b8;
     }
-    eax = xi_ld32(self + (4));
+    eax = self->f_4;
     return eax;
-L_102551b8: ;
-    q1 = (int64_t)cow_muls(0x2aaaaaabu, xi_ld32(self + (8)) - eax);
-    t2 = (uint32_t)((int32_t)cow_qhi(q1) >> 3u);
+L_102551b8:;
+    q1 = (int64_t)cow_muls(0x2aaaaaabu, self->f_8 - eax);
+    t2 = (uint32_t)(((int32_t)cow_qhi(q1)) >> 3u);
     t3 = t2 + (t2 >> 0x1fu);
     *out_edx = t3;
     return t3;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define png_bit_math_small_f(a0, a1) png_bit_math_small_f((struct o_102551b0_0 *)(uintptr_t)(a0), (a1))

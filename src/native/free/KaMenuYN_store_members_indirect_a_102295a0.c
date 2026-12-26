@@ -1,9 +1,12 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102295a0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102295a0 */
+#define XI_TYPED
 #include "KaMenuYN_store_members_indirect_a_102295a0.h"
 
-void KaMenuYN_store_members_indirect_a(unsigned char *self, uint32_t arg)
+void KaMenuYN_store_members_indirect_a(struct o_102295a0_0 *self, uint32_t arg)
 {
-int32_t val = (int32_t)(int16_t)arg;
-    xi_st32(self + (4), (uint32_t)((uint32_t)val));
+    int32_t val = (int32_t)((int16_t)arg);
+    self->f_4 = val;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define KaMenuYN_store_members_indirect_a(a0, a1) KaMenuYN_store_members_indirect_a((struct o_102295a0_0 *)(uintptr_t)(a0), (a1))

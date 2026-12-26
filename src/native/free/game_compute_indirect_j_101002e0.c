@@ -1,20 +1,15 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101002e0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101002e0 */
+#define XI_TYPED
 #include "game_compute_indirect_j_101002e0.h"
 
 uint32_t game_compute_indirect_j(uint32_t ptr, uint32_t third, uint32_t eax, uint32_t ecx, uint32_t *out_ecx)
 {
-const uint8_t cl = (uint8_t)(third + 0x20u);
-
-    /* mov cl, ... and add cl, 0x20 modify only the low byte of ecx. */
-    *out_ecx = ((*out_ecx) & 0xFFFFFF00u) | (uint32_t)cl;
-
-    const uint32_t addr = ptr + 0x2au;
-    const uint8_t old = xi_ld8(XI_PTR(unsigned char *, addr) + (0));
-    const uint8_t sum = (uint8_t)(old + cl);
-    xi_st8(XI_PTR(unsigned char *, addr) + (0), (uint8_t)(sum));
-
-    /* eax was loaded from [esp + 4] and is not modified afterwards. */
+    uint8_t cl = (uint8_t)(third + 0x20u);
+    *out_ecx = ((*out_ecx) & 0xFFFFFF00u) | ((uint32_t)cl);
+    uintptr_t addr = ptr + 0x2au;
+    uint8_t old = *((uint8_t *)addr);
+    uint8_t sum = (uint8_t)(old + cl);
+    *((uint8_t *)addr) = (uint8_t)sum;
     return ptr;
     return 0u;
 }

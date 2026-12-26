@@ -1,23 +1,19 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10026eb0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10026eb0 */
+#define XI_TYPED
 #include "VCalibrate2_fn_10026eb0_10026eb0.h"
 
-uint32_t VCalibrate2_fn_10026eb0(uint32_t *dest, uint32_t src, uint32_t *out_eax, uint32_t *out_edx)
+struct o_1001e3b0_1 *VCalibrate2_fn_10026eb0(struct o_1001e3b0_1 *dest, struct o_1001e3b0_1 *src, struct o_1001e3b0_1 **out_eax, uint32_t *out_edx)
 {
-*out_eax = src;
-
-    *out_edx = xi_ld32(XI_PTR(unsigned char *, src) + (0));
-    *(uint32_t *)((char *)(dest) + 0u) = (uint32_t)((*out_edx));
-;
-
-    *out_edx = xi_ld32(XI_PTR(unsigned char *, src) + (4));
-    *(uint32_t *)((char *)(dest) + 4u) = (uint32_t)((*out_edx));
-;
-
-    *out_eax = xi_ld32(XI_PTR(unsigned char *, src) + (8));
-    *(uint32_t *)((char *)(dest) + 8u) = (uint32_t)((*out_eax));
-;
-
-    return (*out_eax);
-    return 0u;
+    *out_eax = src;
+    *out_edx = src->f_0;
+    dest->f_0 = *out_edx;
+    *out_edx = src->f_4;
+    dest->f_4 = *out_edx;
+    *out_eax = src->f_8;
+    dest->f_8 = *out_eax;
+    return *out_eax;
+    return 0;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define VCalibrate2_fn_10026eb0(a0, a1, a2, a3) ((uint32_t)(uintptr_t)VCalibrate2_fn_10026eb0((struct o_1001e3b0_1 *)(uintptr_t)(a0), (struct o_1001e3b0_1 *)(uintptr_t)(a1), (struct o_1001e3b0_1 **)(uintptr_t)(a2), (a3)))

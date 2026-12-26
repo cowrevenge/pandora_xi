@@ -1,21 +1,21 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10305545.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10305545 */
+#define XI_TYPED
 #include "D3DX_start_pass_upsample_10305545.h"
 
-uint32_t D3DX_start_pass_upsample(uint32_t *param, uint32_t *out_edx)
+uint32_t D3DX_start_pass_upsample(struct o_10305545_0 *param, uint32_t *out_edx)
 {
-    uint32_t ecx = 0u;
+    struct o_10305545_ecx *ecx = 0;
     uint32_t edx = 0u;
     uint32_t eax = 0u;
-ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param) + 412u))));
-    edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param) + 272u))));
+    ecx = param->f_19c;
+    edx = param->f_110;
     *out_edx = edx;
-
-    xi_st32(XI_PTR(unsigned char *, ecx) + (92), (uint32_t)(edx));
-
-    eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param) + 96u))));
-    xi_st32(XI_PTR(unsigned char *, ecx) + (96), (uint32_t)(eax));
-
+    ecx->f_5c = edx;
+    eax = param->f_60;
+    ecx->f_60 = eax;
     return eax;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define D3DX_start_pass_upsample(a0, a1) D3DX_start_pass_upsample((struct o_10305545_0 *)(uintptr_t)(a0), (a1))

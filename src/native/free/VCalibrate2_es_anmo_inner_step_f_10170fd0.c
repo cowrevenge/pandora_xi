@@ -1,21 +1,20 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10170fd0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10170fd0 */
+#define XI_TYPED
 #include "VCalibrate2_es_anmo_inner_step_f_10170fd0.h"
 
-void VCalibrate2_es_anmo_inner_step_f(uint32_t *param_1, uint32_t *out_eax)
+void VCalibrate2_es_anmo_inner_step_f(struct o_10170fd0_0 *param_1, uint32_t *out_eax)
 {
-*out_eax = 0u;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t puVar1;
-    int iVar2;
+    *out_eax = 0u;
+    struct o_10170fd0_puVar1 *puVar1;
+    uint32_t iVar2;
     iVar2 = 0;
-      for (puVar1 = (*(uint32_t *)((char *)(param_1) + 4u)); puVar1 != (uint32_t)0x0;
-          puVar1 = (uint32_t)xi_ld32(XI_PTR(unsigned char *, puVar1) + (0))) {
-        iVar2 = iVar2 + xi_ld32(XI_PTR(unsigned char *, puVar1) + (64));
-      }
-      *out_eax = (uint32_t)(iVar2); return;
-/* COW_LIFTED END */
+    for (puVar1 = param_1->f_4; puVar1 != 0; puVar1 = puVar1->f_0)
+    {
+        iVar2 = iVar2 + puVar1->f_40;
+    }
+    *out_eax = iVar2;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define VCalibrate2_es_anmo_inner_step_f(a0, a1) VCalibrate2_es_anmo_inner_step_f((struct o_10170fd0_0 *)(uintptr_t)(a0), (a1))

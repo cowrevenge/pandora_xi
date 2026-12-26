@@ -1,15 +1,9 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10010280.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10010280 */
+#define XI_TYPED
 #include "CAppObject_clear_g_appMeshResA_indirect_10010280.h"
 
-void CAppObject_clear_g_appMeshResA_indirect()
+void CAppObject_clear_g_appMeshResA_indirect(void)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    XI_GLOBAL(uint32_t, 0x104568a0u) = (uint32_t)(0);
-;
-      return;
-/* COW_LIFTED END */
+    g_104568a0 = 0;
+    return;
 }

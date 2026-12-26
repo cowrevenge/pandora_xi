@@ -1,19 +1,16 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10100150.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10100150 */
+#define XI_TYPED
 #include "item_bit_math_small_j_10100150.h"
 
-void item_bit_math_small_j(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void item_bit_math_small_j(struct o_10100150_0 *param_1, uint32_t param_2, uint32_t param_3, struct o_10100150_0 **out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-*out_ecx = param_2;
-*out_edx = param_3;
-*out_eax = param_1;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    xi_st16(XI_PTR(unsigned char *, param_1) + (20), (uint16_t)(xi_ld16(XI_PTR(unsigned char *, param_1) + (20)) + (param_2 + -0x13) * 0x20 + param_3));
-      xi_st16(XI_PTR(unsigned char *, param_1) + (22), (uint16_t)(xi_ld16(XI_PTR(unsigned char *, param_1) + (22)) + ((0x13 - param_2) * 0x20 - param_3)));
-      return;
-/* COW_LIFTED END */
+    *out_ecx = param_2;
+    *out_edx = param_3;
+    *out_eax = param_1;
+    param_1->f_14 = (uint16_t)((param_1->f_14 + ((param_2 + (-0x13)) * 0x20)) + param_3);
+    param_1->f_16 = (uint16_t)(param_1->f_16 + (((0x13 - param_2) * 0x20) - param_3));
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define item_bit_math_small_j(a0, a1, a2, a3, a4, a5) item_bit_math_small_j((struct o_10100150_0 *)(uintptr_t)(a0), (a1), (a2), (struct o_10100150_0 **)(uintptr_t)(a3), (a4), (a5))

@@ -1,23 +1,16 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100aa380.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100aa380 */
+#define XI_TYPED
 #include "XiControlActor_Approach_100aa380.h"
 
-void XiControlActor_Approach(uint32_t *param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4)
+void XiControlActor_Approach(struct o_100aa380_0 *param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *(uint32_t *)((char *)(param_1) + 272u) = (uint32_t)(param_2);
-;
-      *(uint32_t *)((char *)(param_1) + 264u) = (uint32_t)(param_3);
-;
-      *(uint32_t *)((char *)(param_1) + 268u) = (uint32_t)(param_4);
-;
-      *(uint8_t *)((char *)(param_1) + 260u) = (uint8_t)(0);
-;
-      *(uint8_t *)((char *)(param_1) + 259u) = (uint8_t)(1);
-;
-      return;
-/* COW_LIFTED END */
+    param_1->f_110 = param_2;
+    param_1->f_108 = param_3;
+    param_1->f_10c = param_4;
+    param_1->f_104 = (uint8_t)0;
+    param_1->f_103 = (uint8_t)1;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiControlActor_Approach(a0, a1, a2, a3) XiControlActor_Approach((struct o_100aa380_0 *)(uintptr_t)(a0), (a1), (a2), (a3))

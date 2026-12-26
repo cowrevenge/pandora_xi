@@ -1,33 +1,30 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1027eb70.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1027eb70 */
+#define XI_TYPED
 #include "SqMatrixConnect_Set_1027eb70.h"
 
-void SqMatrixConnect_Set(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5, uint32_t param_6, uint32_t param_7, uint32_t param_8, uint32_t param_9, uint32_t param_10, uint32_t param_11, uint32_t param_12, uint32_t param_13, uint32_t param_14, uint32_t param_15, uint32_t param_16, uint32_t param_17, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void SqMatrixConnect_Set(struct o_1027eb70_0 *param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5, uint32_t param_6, uint32_t param_7, uint32_t param_8, uint32_t param_9, uint32_t param_10, uint32_t param_11, uint32_t param_12, uint32_t param_13, uint32_t param_14, uint32_t param_15, uint32_t param_16, uint32_t param_17, struct o_1027eb70_0 **out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-*out_eax = param_1;
-*out_ecx = param_3;
-*out_edx = param_4;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    xi_st32(XI_PTR(unsigned char *, param_1) + (4), (uint32_t)(param_3));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (8), (uint32_t)(param_4));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (12), (uint32_t)(param_5));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (16), (uint32_t)(param_6));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (20), (uint32_t)(param_7));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (24), (uint32_t)(param_8));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (28), (uint32_t)(param_9));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (32), (uint32_t)(param_10));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (36), (uint32_t)(param_11));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(param_2));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (40), (uint32_t)(param_12));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (44), (uint32_t)(param_13));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (48), (uint32_t)(param_14));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (52), (uint32_t)(param_15));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (56), (uint32_t)(param_16));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (60), (uint32_t)(param_17));
-      return;
-/* COW_LIFTED END */
+    *out_eax = param_1;
+    *out_ecx = param_3;
+    *out_edx = param_4;
+    param_1->f_4 = param_3;
+    param_1->f_8 = param_4;
+    param_1->f_c = param_5;
+    param_1->f_10 = param_6;
+    param_1->f_14 = param_7;
+    param_1->f_18 = param_8;
+    param_1->f_1c = param_9;
+    param_1->f_20 = param_10;
+    param_1->f_24 = param_11;
+    param_1->f_0 = param_2;
+    param_1->f_28 = param_12;
+    param_1->f_2c = param_13;
+    param_1->f_30 = param_14;
+    param_1->f_34 = param_15;
+    param_1->f_38 = param_16;
+    param_1->f_3c = param_17;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define SqMatrixConnect_Set(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19) SqMatrixConnect_Set((struct o_1027eb70_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (a5), (a6), (a7), (a8), (a9), (a10), (a11), (a12), (a13), (a14), (a15), (a16), (struct o_1027eb70_0 **)(uintptr_t)(a17), (a18), (a19))

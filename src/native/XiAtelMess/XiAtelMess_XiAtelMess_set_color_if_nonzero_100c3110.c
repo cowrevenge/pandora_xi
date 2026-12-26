@@ -1,13 +1,15 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100c3110.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100c3110 */
+#define XI_TYPED
 #include "XiAtelMess_XiAtelMess_set_color_if_nonzero_100c3110.h"
 
-void XiAtelMess_XiAtelMess_set_color_if_nonzero(struct XiAtelMess *self, uint32_t value)
+void XiAtelMess_XiAtelMess_set_color_if_nonzero(struct x_XiAtelMess *self, uint32_t value)
 {
-const uint32_t v = value & 0xFFu;
+    uint32_t v = value & 0xFFu;
     if (v != 0u)
     {
-        self->field_0x44 = (uint8_t)((uint8_t)v);
-;
+        self->f_44 = (uint8_t)((uint8_t)v);
     }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiAtelMess_XiAtelMess_set_color_if_nonzero(a0, a1) XiAtelMess_XiAtelMess_set_color_if_nonzero((struct x_XiAtelMess *)(uintptr_t)(a0), (a1))

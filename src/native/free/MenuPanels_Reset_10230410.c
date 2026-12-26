@@ -1,31 +1,31 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10230410.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10230410 */
+#define XI_TYPED
 #include "MenuPanels_Reset_10230410.h"
 
-void MenuPanels_Reset(uint32_t param_1, uint32_t *out_ebx)
+void MenuPanels_Reset(uintptr_t param_1, uint32_t *out_ebx)
 {
-*out_ebx = 0u;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    uint32_t puVar2;
-    xi_st32(XI_PTR(unsigned char *, param_1) + (4), (uint32_t)(0));
-      xi_st16(XI_PTR(unsigned char *, param_1) + (8), (uint16_t)(0));
-      xi_st16(XI_PTR(unsigned char *, param_1) + (10), (uint16_t)(0));
-      xi_st8(XI_PTR(unsigned char *, param_1) + (27), (uint8_t)(0));
-      iVar1 = 0;
-      puVar2 = (uint32_t)(param_1 + 0xc);
-      do {
-        xi_st16(XI_PTR(unsigned char *, puVar2) + (0), (uint16_t)(0xf200));
-        xi_st8(XI_PTR(unsigned char *, param_1 + 0x16 + iVar1), (uint8_t)(0));
+    *out_ebx = 0u;
+    uint32_t iVar1;
+    uintptr_t puVar2;
+    ((struct o_10230410_0 *)param_1)->f_4 = 0;
+    ((struct o_10230410_0 *)param_1)->f_8 = (uint16_t)0;
+    ((struct o_10230410_0 *)param_1)->f_a = (uint16_t)0;
+    ((struct o_10230410_0 *)param_1)->a_16[5] = (uint8_t)0;
+    iVar1 = 0;
+    puVar2 = param_1 + 0xc;
+    do
+    {
+        *((uint16_t *)puVar2) = (uint16_t)0xf200;
+        ((struct o_10230410_0 *)param_1)->a_16[(int32_t)iVar1] = (uint8_t)0;
         iVar1 = iVar1 + 1;
-        puVar2 = puVar2 + 2u * (uint32_t)(1);
-      } while (iVar1 < 5);
-      xi_st16(XI_PTR(unsigned char *, param_1) + (28), (uint16_t)(0));
-      xi_st8(XI_PTR(unsigned char *, param_1) + (30), (uint8_t)(0));
-      xi_st8(XI_PTR(unsigned char *, param_1) + (31), (uint8_t)(0));
-      return;
-/* COW_LIFTED END */
+        puVar2 = puVar2 + (2u * 1);
+    }
+    while (iVar1 < 5);
+    ((struct o_10230410_0 *)param_1)->f_1c = (uint16_t)0;
+    ((struct o_10230410_0 *)param_1)->f_1e = (uint8_t)0;
+    ((struct o_10230410_0 *)param_1)->f_1f = (uint8_t)0;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define MenuPanels_Reset(a0, a1) MenuPanels_Reset((uintptr_t)(uintptr_t)(a0), (a1))

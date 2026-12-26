@@ -1,69 +1,74 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10252ec0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10252ec0 */
+#define XI_TYPED
 #include "StTrigger_FindIndexAtLeast_10252ec0.h"
 
-uint32_t StTrigger_FindIndexAtLeast(uint32_t arg1, uint32_t arg2, uint32_t arg3)
+uintptr_t StTrigger_FindIndexAtLeast(struct o_10252ec0_0 *arg1, uintptr_t arg2, uint32_t arg3)
 {
-uint32_t eax;
-    uint32_t ecx;
+    uintptr_t eax;
+    uintptr_t ecx;
     uint32_t edx;
-    uint32_t esi;
+    uintptr_t esi;
     uint32_t t1;
-    uint32_t t2;
-
-    if ((int32_t)arg2 < 0)
+    uintptr_t t2;
+    if (((int32_t)arg2) < 0)
     {
         eax = arg2;
         goto L_10252f14;
     }
-    if ((int32_t)arg2 >= (int32_t)xi_ld32(XI_PTR(unsigned char *, arg1) + (52)))
+    if (((int32_t)arg2) >= ((int32_t)arg1->f_34))
     {
         eax = arg2;
         goto L_10252f14;
     }
-    if ((xi_ld32(XI_PTR(unsigned char *, arg1) + (0)) & 4u) == 0u)
+    if ((arg1->f_0 & 4u) == 0u)
     {
         eax = arg2;
         goto L_10252f14;
     }
-    edx = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
+    edx = arg1->f_0;
     if ((edx & 8u) == 0u)
     {
         eax = arg2;
         goto L_10252f14;
     }
-    t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (60));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (4), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (8), (uint32_t)(0u));
-    t2 = arg2 * 0x10u + t1;
-    if (xi_ld32(XI_PTR(unsigned char *, t2) + (12)) == 0u)
+    t1 = arg1->f_3c;
+    arg1->f_4 = 0u;
+    arg1->f_8 = 0u;
+    t2 = ((uint32_t)arg2 * 0x10u) + t1;
+    if (((struct o_10252ec0_1 *)t2)->f_c == 0)
     {
         eax = t2;
         goto L_10252f14;
     }
-    ecx = xi_ld32(XI_PTR(unsigned char *, t2) + (12));
+    ecx = ((struct o_10252ec0_1 *)t2)->f_c;
     esi = t2;
-    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, esi) + (4)) <= 0)
+    if (((int32_t)((struct o_10252ec0_1 *)esi)->f_4) <= 0)
     {
         eax = 0u;
         goto L_10252f14;
     }
-    edx = xi_ld32(XI_PTR(unsigned char *, esi) + (4));
+    edx = ((struct o_10252ec0_1 *)esi)->f_4;
     eax = 0u;
     ecx = ecx + 4u;
-L_10252f08: ;
-    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, ecx) + (0)) >= (int32_t)arg3) goto L_10252f1a;
-    if ((int32_t)(eax + 1u) < (int32_t)edx)
+L_10252f08:;
+    if (((int32_t)(*((uint32_t *)ecx))) >= ((int32_t)arg3))
+    {
+        goto L_10252f1a;
+    }
+    if (((int32_t)(eax + 1u)) < ((int32_t)edx))
     {
         eax = eax + 1u;
         ecx = ecx + 0xcu;
         goto L_10252f08;
     }
     eax = eax + 1u;
-L_10252f14: ;
+L_10252f14:;
     return 0xffffffffu;
-L_10252f1a: ;
-    xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(eax));
+L_10252f1a:;
+    ((struct o_10252ec0_1 *)esi)->f_0 = eax;
     return eax;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define StTrigger_FindIndexAtLeast(a0, a1, a2) ((uint32_t)(uintptr_t)StTrigger_FindIndexAtLeast((struct o_10252ec0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2)))

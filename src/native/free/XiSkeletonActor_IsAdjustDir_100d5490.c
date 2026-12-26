@@ -1,24 +1,29 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100d5490.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100d5490 */
+#define XI_TYPED
 #include "XiSkeletonActor_IsAdjustDir_100d5490.h"
 
-void XiSkeletonActor_IsAdjustDir(unsigned char *self, uint32_t arg1)
+void XiSkeletonActor_IsAdjustDir(struct o_100d5490_0 *self, uint32_t arg1)
 {
-uint32_t eax;
+    uint32_t eax;
     uint32_t t1;
-
-    if ((uint8_t)arg1 != 1u) goto L_100d54a8;
-    t1 = xi_ld32(self + (2156)) + 1u;
-    xi_st32(self + (2156), (uint32_t)(t1));
-    return;
-L_100d54a8: ;
-    if ((uint8_t)arg1 == 0u)
+    if (((uint8_t)arg1) != 1u)
     {
-        if ((int32_t)xi_ld32(self + (2156)) > 0)
+        goto L_100d54a8;
+    }
+    t1 = self->f_86c + 1u;
+    self->f_86c = t1;
+    return;
+L_100d54a8:;
+    if (((uint8_t)arg1) == 0u)
+    {
+        if (((int32_t)self->f_86c) > 0)
         {
-            eax = xi_ld32(self + (2156));
-            xi_st32(self + (2156), (uint32_t)(eax - 1u));
+            eax = self->f_86c;
+            self->f_86c = (uint32_t)(eax - 1u);
         }
     }
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiSkeletonActor_IsAdjustDir(a0, a1) XiSkeletonActor_IsAdjustDir((struct o_100d5490_0 *)(uintptr_t)(a0), (a1))

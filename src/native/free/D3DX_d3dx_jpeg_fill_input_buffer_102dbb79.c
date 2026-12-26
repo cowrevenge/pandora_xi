@@ -1,20 +1,20 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102dbb79.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102dbb79 */
+#define XI_TYPED
 #include "D3DX_d3dx_jpeg_fill_input_buffer_102dbb79.h"
 
-uint32_t D3DX_d3dx_jpeg_fill_input_buffer(uint32_t *param, uint32_t edx, uint32_t in_edx, uint32_t *out_ecx)
+uint32_t D3DX_d3dx_jpeg_fill_input_buffer(struct o_102dbb79_0 *param, uint32_t edx, uint32_t in_edx, uint32_t *out_ecx)
 {
-    uint32_t p = 0u;
-p = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param) + 20u))));
-    const uint32_t v1 = xi_ld32(XI_PTR(unsigned char *, p) + (28));
+    uintptr_t p = 0u;
+    p = param->f_14;
+    uint32_t v1 = ((struct o_102dbb79_p *)p)->f_1c;
     *out_ecx = v1;
-    xi_st32(XI_PTR(unsigned char *, p) + (0), (uint32_t)(v1));
-
-    const uint32_t v2 = xi_ld32(XI_PTR(unsigned char *, p) + (32));
+    ((struct o_102dbb79_p *)p)->f_0 = v1;
+    uint32_t v2 = ((struct o_102dbb79_p *)p)->f_20;
     *out_ecx = v2;
-    xi_st32(XI_PTR(unsigned char *, p) + (4), (uint32_t)(v2));
-
-    /* edx is never written by the original, so leave in_edx alone. */
-    return (p & 0xFFFFFF00u) | 1u;
+    ((struct o_102dbb79_p *)p)->f_4 = v2;
+    return ((uint32_t)p & 0xFFFFFF00u) | 1u;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define D3DX_d3dx_jpeg_fill_input_buffer(a0, a1, a2, a3) D3DX_d3dx_jpeg_fill_input_buffer((struct o_102dbb79_0 *)(uintptr_t)(a0), (a1), (a2), (a3))

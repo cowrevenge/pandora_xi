@@ -1,15 +1,15 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10150d60.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10150d60 */
+#define XI_TYPED
 #include "TargetMenu_wraps_IsEmpty_10150d60.h"
 #include "KaHelpMes_IsEmpty_10221740.h"
 
-void TargetMenu_wraps_IsEmpty(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void TargetMenu_wraps_IsEmpty(uint32_t *out_eax, struct o_10221740_0 **out_ecx, void *out_edx)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
     char cVar1;
-    cVar1 = KaHelpMes_IsEmpty(XI_CAST(unsigned char *, (*out_ecx)));
-      *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(cVar1 != '\0') & 0xffu)); return;
-/* COW_LIFTED END */
+    cVar1 = KaHelpMes_IsEmpty(*out_ecx);
+    *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | (((uint32_t)(cVar1 != '\0')) & 0xffu));
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define TargetMenu_wraps_IsEmpty(a0, a1, a2) TargetMenu_wraps_IsEmpty((a0), (struct o_10221740_0 **)(uintptr_t)(a1), (void *)(uintptr_t)(a2))

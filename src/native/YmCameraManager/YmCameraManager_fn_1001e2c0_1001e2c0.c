@@ -1,13 +1,9 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1001e2c0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1001e2c0 */
+#define XI_TYPED
 #include "YmCameraManager_fn_1001e2c0_1001e2c0.h"
 
 void YmCameraManager_fn_1001e2c0(uint32_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *out_eax = (uint32_t)((XI_GLOBAL(uint32_t, 0x10456d88u)) != 0); return;
-/* COW_LIFTED END */
+    *out_eax = (uint32_t)(g_10456d88 != 0);
+    return;
 }

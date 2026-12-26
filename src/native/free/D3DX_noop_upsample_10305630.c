@@ -1,10 +1,13 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10305630.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10305630 */
+#define XI_TYPED
 #include "D3DX_noop_upsample_10305630.h"
 
-uint32_t D3DX_noop_upsample(uint32_t ptr, uint32_t eax)
+uint32_t *D3DX_noop_upsample(uint32_t *ptr, uint32_t eax)
 {
-xi_st32(XI_PTR(unsigned char *, ptr) + (0), (uint32_t)(0u));
-    return ptr; /* eax still holds the loaded pointer after and dword ptr [eax], 0 */
-    return 0u;
+    *ptr = 0u;
+    return ptr;
+    return 0;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define D3DX_noop_upsample(a0, a1) ((uint32_t)(uintptr_t)D3DX_noop_upsample((uint32_t *)(uintptr_t)(a0), (a1)))

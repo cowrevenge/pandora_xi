@@ -1,17 +1,13 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101e5b80.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101e5b80 */
+#define XI_TYPED
 #include "YkWndClinkList_OpenWindow_inner_step_101e5b80.h"
 
-void YkWndClinkList_OpenWindow_inner_step(uint32_t *param_1, uint32_t param_2, uint32_t param_3)
+void YkWndClinkList_OpenWindow_inner_step(struct o_101e5b80_0 *param_1, uint32_t param_2, uint32_t param_3)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *(uint32_t *)((char *)(param_1) + 20u) = (uint32_t)(param_2);
-;
-      *(uint32_t *)((char *)(param_1) + 24u) = (uint32_t)(param_3);
-;
-      return;
-/* COW_LIFTED END */
+    param_1->f_14 = param_2;
+    param_1->f_18 = param_3;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndClinkList_OpenWindow_inner_step(a0, a1, a2) YkWndClinkList_OpenWindow_inner_step((struct o_101e5b80_0 *)(uintptr_t)(a0), (a1), (a2))

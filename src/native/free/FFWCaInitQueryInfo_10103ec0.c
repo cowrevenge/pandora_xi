@@ -1,28 +1,31 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10103ec0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10103ec0 */
+#define XI_TYPED
 #include "FFWCaInitQueryInfo_10103ec0.h"
 
-void FFWCaInitQueryInfo(uint32_t arg1)
+void FFWCaInitQueryInfo(uintptr_t arg1)
 {
-xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(0u));
-    xi_st16(XI_PTR(unsigned char *, arg1) + (32), (uint16_t)(0u));
-    xi_st16(XI_PTR(unsigned char *, arg1) + (34), (uint16_t)(0xffffu));
-    xi_st16(XI_PTR(unsigned char *, arg1) + (36), (uint16_t)(0xffffu));
-    xi_st16(XI_PTR(unsigned char *, arg1) + (68), (uint16_t)(0xffffu));
-    xi_st16(XI_PTR(unsigned char *, arg1) + (70), (uint16_t)(0xffffu));
-    xi_st16(XI_PTR(unsigned char *, arg1) + (72), (uint16_t)(0xffffu));
-    xi_st16(XI_PTR(unsigned char *, arg1) + (28), (uint16_t)(0xffffu));
-    xi_st16(XI_PTR(unsigned char *, arg1) + (30), (uint16_t)(0xffffu));
-    xi_st8(XI_PTR(unsigned char *, arg1) + (12), (uint8_t)(0u));
-    xi_st16(XI_PTR(unsigned char *, arg1) + (74), (uint16_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (96), (uint32_t)(0u));
-    xi_st16(XI_PTR(unsigned char *, arg1) + (78), (uint16_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (80), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (84), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (88), (uint32_t)(0u));
-    xi_st8(XI_PTR(unsigned char *, arg1) + (76), (uint8_t)(0xffu));
-    xi_st8(XI_PTR(unsigned char *, arg1) + (77), (uint8_t)(0xffu));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (92), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (100), (uint32_t)(0u));
+    ((struct o_10103ec0_0 *)arg1)->f_0 = 0u;
+    ((struct o_10103ec0_0 *)arg1)->f_20 = (uint16_t)0u;
+    ((struct o_10103ec0_0 *)arg1)->f_22 = (uint16_t)0xffffu;
+    ((struct o_10103ec0_0 *)arg1)->f_24 = (uint16_t)0xffffu;
+    ((struct o_10103ec0_0 *)arg1)->f_44 = (uint16_t)0xffffu;
+    ((struct o_10103ec0_0 *)arg1)->f_46 = (uint16_t)0xffffu;
+    ((struct o_10103ec0_0 *)arg1)->f_48 = (uint16_t)0xffffu;
+    ((struct o_10103ec0_0 *)arg1)->f_1c = (uint16_t)0xffffu;
+    ((struct o_10103ec0_0 *)arg1)->f_1e = (uint16_t)0xffffu;
+    ((struct o_10103ec0_0 *)arg1)->f_c = (uint8_t)0u;
+    ((struct o_10103ec0_0 *)arg1)->f_4a = (uint16_t)0u;
+    ((struct o_10103ec0_0 *)arg1)->f_60 = 0u;
+    ((struct o_10103ec0_0 *)arg1)->f_4e = (uint16_t)0u;
+    ((struct o_10103ec0_0 *)arg1)->f_50_4 = 0u;
+    ((struct o_10103ec0_0 *)arg1)->f_54 = 0u;
+    ((struct o_10103ec0_0 *)arg1)->f_58_4 = 0u;
+    ((struct o_10103ec0_0 *)arg1)->f_4c = (uint8_t)0xffu;
+    ((struct o_10103ec0_0 *)arg1)->f_4d = (uint8_t)0xffu;
+    ((struct o_10103ec0_0 *)arg1)->f_5c = 0u;
+    ((struct o_10103ec0_0 *)arg1)->f_64 = 0u;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FFWCaInitQueryInfo(a0) FFWCaInitQueryInfo((uintptr_t)(uintptr_t)(a0))

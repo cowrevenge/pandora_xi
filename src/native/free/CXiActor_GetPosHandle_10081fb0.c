@@ -1,21 +1,18 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10081fb0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10081fb0 */
+#define XI_TYPED
 #include "CXiActor_GetPosHandle_10081fb0.h"
 
-uint32_t CXiActor_GetPosHandle(unsigned char *self, uint32_t eax, uint32_t ecx)
+uint32_t CXiActor_GetPosHandle(struct o_10081fb0_0 *self, uint32_t eax, uint32_t ecx)
 {
-const uint32_t v = xi_ld32(self + (136));
-
+    uint32_t v = self->f_88;
     if ((v & 1u) == 0u)
     {
-        /* or al, 1; mov dword ptr [ecx + 0x88], eax */
-        xi_st32(self + (136), (uint32_t)((v & 0xFFFFFF00u) | ((v & 0xFFu) | 1u)));
-
-        /* mov al, 1 */
+        self->f_88 = (uint32_t)((v & 0xFFFFFF00u) | ((v & 0xFFu) | 1u));
         return (v & 0xFFFFFF00u) | 1u;
     }
-
-    /* xor al, al */
     return v & 0xFFFFFF00u;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CXiActor_GetPosHandle(a0, a1, a2) CXiActor_GetPosHandle((struct o_10081fb0_0 *)(uintptr_t)(a0), (a1), (a2))

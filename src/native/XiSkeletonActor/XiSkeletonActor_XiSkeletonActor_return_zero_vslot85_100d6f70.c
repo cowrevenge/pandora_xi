@@ -1,13 +1,12 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100d6f70.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100d6f70 */
+#define XI_TYPED
 #include "XiSkeletonActor_XiSkeletonActor_return_zero_vslot85_100d6f70.h"
 
-void XiSkeletonActor_XiSkeletonActor_return_zero_vslot85(uint32_t *param_1, uint32_t *out_eax)
+void XiSkeletonActor_XiSkeletonActor_return_zero_vslot85(struct o_100d6f70_0 *param_1, uint32_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *out_eax = (uint32_t)(uintptr_t)((uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)((*(uint8_t *)((char *)(param_1) + 2220u)) >> 1 & 1) & 0xffu))); return;
-/* COW_LIFTED END */
+    *out_eax = (uint32_t)((uint32_t)((uint32_t)(((*out_eax) & 0xffffff00u) | (((uint32_t)((param_1->f_8ac >> 1) & 1)) & 0xffu))));
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiSkeletonActor_XiSkeletonActor_return_zero_vslot85(a0, a1) XiSkeletonActor_XiSkeletonActor_return_zero_vslot85((struct o_100d6f70_0 *)(uintptr_t)(a0), (a1))
