@@ -10,7 +10,8 @@ void myroom_has_no_located_furniture(uint32_t *out_eax, uint32_t *out_ecx, uint3
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    iVar1 = (YkMyroom_fn_100f1080(&pnx_callee_eax), 0u);
+    YkMyroom_fn_100f1080(&pnx_callee_eax);
+    iVar1 = (int)pnx_callee_eax;
       *out_eax = (uint32_t)(iVar1 == 0); return;
 /* COW_LIFTED END */
 }

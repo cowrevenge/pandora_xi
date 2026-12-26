@@ -11,7 +11,8 @@ uint32_t eax;
     uint32_t t1;
     uint32_t t2;
 
-    t1 = (XiSkeletonActor_XiSkeletonActor_wraps_IsGlobalNonzero(0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
+    XiSkeletonActor_XiSkeletonActor_wraps_IsGlobalNonzero(0u, &pnx_callee_eax, &pnx_callee_edx);
+    t1 = pnx_callee_eax;
     if ((uint8_t)t1 < 2u)
     {
         eax = (uint8_t)t1;

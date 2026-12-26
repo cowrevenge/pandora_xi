@@ -13,6 +13,7 @@ const uint32_t p = arg_0x4;
     ecx = (ecx & 0xFFFFFF00u) | (uint32_t)(uint8_t)xi_ld8(XI_PTR(unsigned char *, p) + (1));
 
     arg_0x4 = (uint32_t)(ecx);
+    xi_st32(XI_PTR(unsigned char *, pnx_sp0_src + (4u)), ecx);
 
     *out_eax = (IsMbcLegal(ecx, (uint32_t *)(uintptr_t)(out_eax)), 0u);
 

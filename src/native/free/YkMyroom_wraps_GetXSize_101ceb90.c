@@ -10,7 +10,8 @@ uint32_t YkMyroom_wraps_GetXSize(unsigned char *self, uint32_t pnx_sp0_src, doub
     uint32_t pnx_esp = pnx_sp0_src;
 uint32_t t1;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (uint32_t)(uintptr_t)((YkFurniture_GetXSize((uint32_t)(uintptr_t)(self), &pnx_callee_eax), 0u));
+    YkFurniture_GetXSize((uint32_t)(uintptr_t)(self), &pnx_callee_eax);
+    t1 = pnx_callee_eax;
     xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, (double)(int32_t)t1 * (double)(XI_GLOBAL(float, 0x10329a30u))));
     return 0u;
     return 0u;

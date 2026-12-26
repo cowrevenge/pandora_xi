@@ -6,7 +6,7 @@
 uint32_t Input_logic_small_a(uint32_t arg, uint32_t edx, uint32_t *out_edx)
 {
     uint32_t pnx_callee_eax = 0u;
-const uint32_t result = (FsKeyboard_just(0x104e1c40u, arg, &pnx_callee_eax), 0u);
+const uint32_t result = (FsKeyboard_just(0x104e1c40u, arg, &pnx_callee_eax), pnx_callee_eax);
 
     /* The tail-called function leaves edx; cow_thiscall updates (*out_edx). */
     *out_edx = (*out_edx);

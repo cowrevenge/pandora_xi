@@ -10,7 +10,7 @@ void menu_roomlist_fn_100f97a0(uint32_t param_1, uint32_t *out_eax, uint32_t *ou
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t uVar1;
-    uVar1 = (menu_roomlist_fn_100f9760((*out_eax), &pnx_callee_eax), 0u);
+    uVar1 = (menu_roomlist_fn_100f9760((*out_eax), &pnx_callee_eax), pnx_callee_eax);
       *out_eax = (uint32_t)(uVar1 & 1); return;
 /* COW_LIFTED END */
 }

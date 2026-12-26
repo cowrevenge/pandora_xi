@@ -13,6 +13,7 @@ void Acter_call_helper_indirect_g(uint32_t *out_eax, uint32_t *out_ecx, uint32_t
    reading, and cowdiff against the generated original is what decides whether it is real. */
 
     (Acter_OffsetTableLastIndex((*out_eax), &pnx_callee_eax), 0u);
+    *out_eax = pnx_callee_eax;
       return;
 /* COW_LIFTED END */
 }

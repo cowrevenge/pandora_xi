@@ -10,6 +10,7 @@ void call_gcGroupLeaveSet_stub_a(uint32_t param_1, uint32_t pnx_sp0_src, uint32_
     uint32_t pnx_callee_ecx = 0u;
     uint32_t pnx_callee_edx = 0u;
 *out_eax = gcGroupLeaveSet(XI_CAST(unsigned char *, param_1), 5u, (*out_edx), (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+*out_eax = pnx_callee_eax;
 return;
 /* COW_LIFTED END */
 }

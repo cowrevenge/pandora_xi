@@ -9,7 +9,7 @@ double d2;
     uint32_t t1;
 
     *out_edx = in_edx;
-    (D3DXVec3LengthSq(arg1, pnx_st, pnx_top, 0u), 0u);
+    (D3DXVec3LengthSq(arg1, pnx_st, pnx_top, pnx_fcw), 0u);
     t1 = (*out_edx);
     d2 = xi_fpop(pnx_st, pnx_top);
     *out_edx = t1;

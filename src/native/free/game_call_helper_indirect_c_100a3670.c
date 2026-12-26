@@ -10,7 +10,8 @@ void game_call_helper_indirect_c(uint32_t *out_eax, uint32_t *out_ecx, uint32_t 
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t uVar1;
-    uVar1 = (game_call_helper_indirect_b_shared_step(&pnx_callee_eax), 0u);
+    game_call_helper_indirect_b_shared_step(&pnx_callee_eax);
+    uVar1 = pnx_callee_eax;
       *out_eax = (uint32_t)(uVar1 >> 0x10); return;
 /* COW_LIFTED END */
 }

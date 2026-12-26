@@ -1,0 +1,163 @@
+{
+ "at": "2026-12-26T13:02:10",
+ "cache": "on",
+ "canary": {
+  "at": "2026-12-26T12:02:57",
+  "cache": "on",
+  "on": {
+   "cache": "1",
+   "gold": 12,
+   "not_gold": {},
+   "rows": 12
+  }
+ },
+ "farm": {
+  "eta_hours": 7.3,
+  "provers": 19,
+  "status": {
+   "alive": 20,
+   "at": "2026-12-26T12:58:15",
+   "gold": 4793,
+   "gold_hour": 778,
+   "judged": 21011,
+   "note": "",
+   "paused": false,
+   "pid": 35536,
+   "plan_left": 13579,
+   "plan_started": 1798254702.0,
+   "plan_total": 15260,
+   "rows_hour": 1858,
+   "set_aside": 0,
+   "trusted": 4677,
+   "ts": 1798257495.577282,
+   "workers": 20
+  },
+  "supervisor": "running"
+ },
+ "finishing": false,
+ "git": {
+  "ahead": 0,
+  "branch": "main",
+  "changed": 25,
+  "head": "2d67753cc 2026-12-26T12:23:13+09:00 engine all up: farm 20 of 20 provers on the calls pool, GPU repair lane running on both servers (PRO 6000 and 5090), canary 12 of 12, link_errors 0, failures 0, gol",
+  "last": {
+   "at": "2026-12-26T12:18:01",
+   "committed": true,
+   "head": "2d67753cc",
+   "message": "engine all up: farm 20 of 20 provers on the calls pool, GPU repair lane running on both servers (PRO 6000 and 5090), canary 12 of 12, link_errors 0, failures 0, gold 4503",
+   "note": "",
+   "pushed": true
+  }
+ },
+ "git_pushing": false,
+ "lane": {
+  "running": true,
+  "status": {
+   "at": "2026-12-26T13:02:09",
+   "by_why": {
+    "call args": {
+     "gold": 0,
+     "tried": 19
+    },
+    "call count": {
+     "gold": 2,
+     "tried": 65
+    },
+    "callee-saved register": {
+     "gold": 0,
+     "tried": 39
+    },
+    "eax": {
+     "gold": 20,
+     "tried": 208
+    },
+    "edx": {
+     "gold": 1,
+     "tried": 58
+    },
+    "esp": {
+     "gold": 0,
+     "tried": 4
+    },
+    "fault": {
+     "gold": 1,
+     "tried": 80
+    },
+    "fpu control word": {
+     "gold": 1,
+     "tried": 12
+    },
+    "memory": {
+     "gold": 2,
+     "tried": 87
+    },
+    "out-of-region write": {
+     "gold": 0,
+     "tried": 47
+    },
+    "st0": {
+     "gold": 2,
+     "tried": 2
+    }
+   },
+   "count": {
+    "failed": 114,
+    "gold": 29,
+    "machinery": 2,
+    "nochange": 468,
+    "nosource": 14,
+    "rejected": 8,
+    "sent": 147
+   },
+   "finishing": false,
+   "in_flight": 6,
+   "inbox": 0,
+   "judges": 6,
+   "judges_alive": 6,
+   "pid": 35232,
+   "repaired": 29,
+   "servers": [
+    {
+     "calls": 264,
+     "model": "flash",
+     "name": "basalt1",
+     "secs": 5247.2,
+     "slots": 2,
+     "tokens": 783229,
+     "up": true,
+     "url": "http://127.0.0.1:8092"
+    },
+    {
+     "calls": 435,
+     "model": "qwen4",
+     "name": "basalt2",
+     "secs": 5243.9,
+     "slots": 2,
+     "tokens": 1330123,
+     "up": true,
+     "url": "http://127.0.0.1:8091"
+    }
+   ],
+   "ts": 1798257729.0425067,
+   "waiting": 391
+  },
+  "trial_judges": 6
+ },
+ "next_push_in_min": 0,
+ "note": "",
+ "pid": 33204,
+ "time": {
+  "calls": 1569,
+  "cl": 3154.7,
+  "compiled": 2916,
+  "control": 11673.4,
+  "link": 2655.9,
+  "lock": 19.3,
+  "rows": 2018,
+  "shared": 49261,
+  "syntax": 1578.4,
+  "total": 43598.9,
+  "trial": 2699.1
+ },
+ "ts": 1798257730.8838212
+}

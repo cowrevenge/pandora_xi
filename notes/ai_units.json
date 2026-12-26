@@ -8,6 +8,15 @@
   "ts": "2026-12-26T12:19:04",
   "was": "eax"
  },
+ "10008890": {
+  "attempt": 1,
+  "file": "src/native/free/Input_logic_small_a_10008890.c",
+  "hsha": "15f6ea5ef5a803045503bfdab0bfce520f5e3487",
+  "model": "flash",
+  "sha": "397ad8254f8a9723fc503ed38de544dcb0983214",
+  "ts": "2026-12-26T12:24:39",
+  "was": "eax"
+ },
  "1000d2f0": {
   "attempt": 1,
   "file": "src/native/free/forward_to_ByteSwap_Swap16_stub_1000d2f0.c",
@@ -17,6 +26,159 @@
   "ts": "2026-12-26T12:17:24",
   "was": "eax"
  },
+ "10084560": {
+  "attempt": 1,
+  "file": "src/native/XiActor/XiActor_XiActor_forward_10084560.c",
+  "hsha": "84cf9117b64c5f7562dae0a905f1274f968ac425",
+  "model": "flash",
+  "sha": "8da3f35f872dd72d4a570b6fabe155b35c770f43",
+  "ts": "2026-12-26T13:05:57",
+  "was": "fpu control word"
+ },
+ "100876b0": {
+  "attempt": 2,
+  "file": "src/native/free/content_flags_get_if_active_100876b0.c",
+  "hsha": "d0efb053032aa1b80244b69a9b080d798f1ae50a",
+  "model": "flash",
+  "sha": "0f460c02d1c65d6be1c9623021b5b6a48acdadb2",
+  "ts": "2026-12-26T12:31:19",
+  "was": "eax"
+ },
+ "10087700": {
+  "attempt": 1,
+  "file": "src/native/free/Acter_GetMaskedFlagByte_wrapper_b_10087700.c",
+  "hsha": "54dc33761bfca6f1278c52c7ac404b3ae402fdf8",
+  "model": "qwen4",
+  "sha": "2ee50a895ab645961e1e1e5fa1d592f8df5f34a9",
+  "ts": "2026-12-26T12:41:51",
+  "was": "eax"
+ },
+ "10087870": {
+  "attempt": 1,
+  "file": "src/native/free/AtelIdle_wraps_GetMaskedFlagByte_10087870.c",
+  "hsha": "92dd1b55b550df8319db7a146ba0f5e1698b6087",
+  "model": "qwen4",
+  "sha": "00300e54dc8b5fd0bfd015512bb178354aae8ad6",
+  "ts": "2026-12-26T13:04:24",
+  "was": "eax"
+ },
+ "10087a70": {
+  "attempt": 2,
+  "file": "src/native/free/AtelIdle_global_state_small_10087a70.c",
+  "hsha": "6cdbf4d488eeff03e5de89a464e716effc8809db",
+  "model": "flash",
+  "sha": "7d0d22522defd5e272b918301ef65e03566e3a6b",
+  "ts": "2026-12-26T12:45:00",
+  "was": "eax"
+ },
+ "10087ad0": {
+  "attempt": 1,
+  "file": "src/native/free/CXiSkeletonActor_ComputeCameraFade_test_member_helper_10087ad0.c",
+  "hsha": "910c3bb7315179502ff434f601b9dc49ba082ed8",
+  "model": "qwen4",
+  "sha": "8f916f527d56d9792694297541fd126f97d59ca0",
+  "ts": "2026-12-26T12:57:16",
+  "was": "eax"
+ },
+ "10096220": {
+  "attempt": 1,
+  "file": "src/native/free/Acter_OffsetTableEntry_10096220.c",
+  "hsha": "175d449e9e1a6c32835e7f90bdf515811d7488ad",
+  "model": "flash",
+  "sha": "5110957c8df73fa5e426fc34d2ec7aa1af6d6e04",
+  "ts": "2026-12-26T13:08:33",
+  "was": "eax"
+ },
+ "10096340": {
+  "attempt": 1,
+  "file": "src/native/free/Acter_call_helper_indirect_b_10096340.c",
+  "hsha": "70f8d6e7b5db6195e6539a977983d38b1d6db847",
+  "model": "flash",
+  "sha": "24e3e0addf7eafd26535c648c0f25dbbdebf5e3d",
+  "ts": "2026-12-26T12:39:18",
+  "was": "eax"
+ },
+ "10096370": {
+  "attempt": 1,
+  "file": "src/native/free/Acter_call_helper_indirect_c_10096370.c",
+  "hsha": "e9bd92d122b289c74919234aa50a6c15617e29c3",
+  "model": "flash",
+  "sha": "a3292086fbbc73d05bfd1e6870db5b66b05f08ad",
+  "ts": "2026-12-26T13:03:11",
+  "was": "eax"
+ },
+ "10096400": {
+  "attempt": 1,
+  "file": "src/native/free/Acter_call_helper_indirect_f_10096400.c",
+  "hsha": "24c535f3e4d1fa32ea07c25208802811c64cc253",
+  "model": "qwen4",
+  "sha": "85f90a79643129b01232b3e95884c8c167d271c6",
+  "ts": "2026-12-26T13:00:07",
+  "was": "eax"
+ },
+ "10096430": {
+  "attempt": 1,
+  "file": "src/native/free/Acter_call_helper_indirect_g_10096430.c",
+  "hsha": "1c3d9cfe490a48f07f6b69824fb07701e227ac33",
+  "model": "flash",
+  "sha": "e85332e70c510b308b453e4c8e084f7246a2a9e5",
+  "ts": "2026-12-26T13:03:32",
+  "was": "eax"
+ },
+ "10096490": {
+  "attempt": 1,
+  "file": "src/native/free/Acter_call_helper_indirect_h_10096490.c",
+  "hsha": "34e47db1f42c24518ef948e2e250f34a9be7c449",
+  "model": "flash",
+  "sha": "bbc84e2fa374e04f6d559e242c90112c017f148c",
+  "ts": "2026-12-26T13:03:32",
+  "was": "eax"
+ },
+ "100a3660": {
+  "attempt": 2,
+  "file": "src/native/free/game_call_helper_indirect_b_100a3660.c",
+  "hsha": "fa467acc0dd10d219571f50d1bbf4e54de1f17f9",
+  "model": "qwen4",
+  "sha": "bef800cfe062022e40d4e3cc7595af4c17451b90",
+  "ts": "2026-12-26T13:05:42",
+  "was": "eax"
+ },
+ "100a3670": {
+  "attempt": 1,
+  "file": "src/native/free/game_call_helper_indirect_c_100a3670.c",
+  "hsha": "af12e1b12d1637b2322fb80f4b5d3df790799ad3",
+  "model": "qwen4",
+  "sha": "42a941abfa48134e445528151784dba146a0de21",
+  "ts": "2026-12-26T13:06:05",
+  "was": "eax"
+ },
+ "100d43e0": {
+  "attempt": 1,
+  "file": "src/native/XiSkeletonActor/XiSkeletonActor_CXiSkeletonActor_GetSkeletonFileNo_100d43e0.c",
+  "hsha": "807b48a84681c44075decff1205cff9d8f34e3cb",
+  "model": "flash",
+  "sha": "a35f45a3818be954e0cc7668db0a96c57d03790e",
+  "ts": "2026-12-26T13:00:05",
+  "was": "eax"
+ },
+ "100f97a0": {
+  "attempt": 1,
+  "file": "src/native/menu_roomlist/menu_roomlist_fn_100f97a0_100f97a0.c",
+  "hsha": "b43d43f050ae4ac92999ee7cbc64b5f102ec2456",
+  "model": "qwen4",
+  "sha": "2d27d5db7a8d7db6ea9f5072ca99ac531c80160b",
+  "ts": "2026-12-26T13:05:58",
+  "was": "eax"
+ },
+ "10101bc0": {
+  "attempt": 1,
+  "file": "src/native/free/NetCellFont_GetTableByteForTens_10101bc0.c",
+  "hsha": "7f6a6baa672fb7d74bff6fe91ee2c39b4582d650",
+  "model": "flash",
+  "sha": "d1a998fec7a886583ab451b8c480d6ea5c9d9979",
+  "ts": "2026-12-26T12:30:25",
+  "was": "memory"
+ },
  "1010a4d0": {
   "attempt": 1,
   "file": "src/native/free/FDtBrowser_CurNode_1010a4d0.c",
@@ -24,6 +186,60 @@
   "model": "flash",
   "sha": "efad9cdbddd32a1c3dfa5acdef829b717dc53441",
   "ts": "2026-12-26T12:21:16",
+  "was": "eax"
+ },
+ "10118bc0": {
+  "attempt": 1,
+  "file": "src/native/free/CTkMenuCtrlData_GetButtonStatus_10118bc0.c",
+  "hsha": "c329cef77b37b26221c0668537ec612d93327526",
+  "model": "flash",
+  "sha": "3fa002beb223afada6b8cd65a15b34f1345f0e6e",
+  "ts": "2026-12-26T12:47:27",
+  "was": "call count"
+ },
+ "1011c900": {
+  "attempt": 1,
+  "file": "src/native/menu_cnqframe/menu_cnqframe_fn_1011c900_1011c900.c",
+  "hsha": "8a2284ff3d7deb74c4b0d8e4c82030de42f0eb7f",
+  "model": "qwen4",
+  "sha": "92ba914130a910d28e04132cd112ab7b41a64d8d",
+  "ts": "2026-12-26T12:58:16",
+  "was": "eax"
+ },
+ "1011da80": {
+  "attempt": 1,
+  "file": "src/native/free/char_is_double_byte_lead_1011da80.c",
+  "hsha": "99e0c240ef832014386e76fdb3cc066226cb2ea7",
+  "model": "qwen4",
+  "sha": "265a48a5362e119f1a6a3b50814faad77dedb923",
+  "ts": "2026-12-26T12:59:19",
+  "was": "eax"
+ },
+ "10141c20": {
+  "attempt": 1,
+  "file": "src/native/menu_mp/menu_mp_fn_10141c20_10141c20.c",
+  "hsha": "51bdf8b9d43394ddfe49c1a2a81a15b3ed6ccd4b",
+  "model": "qwen4",
+  "sha": "7f83341a9773694361f1bd1a4627f8d1a6223c96",
+  "ts": "2026-12-26T12:54:14",
+  "was": "eax"
+ },
+ "101532f0": {
+  "attempt": 1,
+  "file": "src/native/free/sjis_pair_is_legal_101532f0.c",
+  "hsha": "25fa53d3992b1dfdaa301c77f513bc5dc8682a27",
+  "model": "qwen4",
+  "sha": "49efb36de737837e7fcd0ad0eb8a5e99dc464a53",
+  "ts": "2026-12-26T13:04:47",
+  "was": "memory"
+ },
+ "10163310": {
+  "attempt": 1,
+  "file": "src/native/free/password_window_is_closed_10163310.c",
+  "hsha": "ecf0b88861513349b40c676708fac027f317b5d3",
+  "model": "qwen4",
+  "sha": "c3b7c87e3153e7ef72d361aa8d952e5d74a10496",
+  "ts": "2026-12-26T12:23:26",
   "was": "eax"
  },
  "10181570": {
@@ -35,6 +251,15 @@
   "ts": "2026-12-26T12:19:51",
   "was": "eax"
  },
+ "101889a0": {
+  "attempt": 1,
+  "file": "src/native/free/ZoneMap_GetTail_101889a0.c",
+  "hsha": "15c2f3759418b99d19e8be4ed54b899bc6b30771",
+  "model": "flash",
+  "sha": "c19ced6aa7f1868918e8140a04ac912067a36435",
+  "ts": "2026-12-26T13:06:42",
+  "was": "eax"
+ },
  "101c4cb0": {
   "attempt": 1,
   "file": "src/native/free/XiFileImpl_return_const_1_wrapper_101c4cb0.c",
@@ -42,6 +267,69 @@
   "model": "qwen4",
   "sha": "cef40cb043154b7b1ce55b2082081d0afada7729",
   "ts": "2026-12-26T12:17:36",
+  "was": "eax"
+ },
+ "101cc1c0": {
+  "attempt": 1,
+  "file": "src/native/free/myroom_has_no_located_furniture_101cc1c0.c",
+  "hsha": "2a25f59b804592e6686e7620067cc27d3e5446f7",
+  "model": "flash",
+  "sha": "d938af8b7c60650a53ab7027376d4322456be07c",
+  "ts": "2026-12-26T12:59:46",
+  "was": "eax"
+ },
+ "101ceb90": {
+  "attempt": 1,
+  "file": "src/native/free/YkMyroom_wraps_GetXSize_101ceb90.c",
+  "hsha": "4562fa2db3fd3f7732b3b5813b36a9389593721c",
+  "model": "flash",
+  "sha": "b2da001294a9c84d218e41a3117ae870ac8a3eb7",
+  "ts": "2026-12-26T13:00:33",
+  "was": "st0"
+ },
+ "101cebb0": {
+  "attempt": 1,
+  "file": "src/native/free/YkMyroom_wraps_GetZSize_101cebb0.c",
+  "hsha": "ecce28feb717affd8d246c2f027cc21c21198d41",
+  "model": "qwen4",
+  "sha": "e1c2e3325eef68ee072c3fe4f266568c829fe73a",
+  "ts": "2026-12-26T12:55:20",
+  "was": "st0"
+ },
+ "10205260": {
+  "attempt": 1,
+  "file": "src/native/free/call_gcGroupLeaveSet_stub_a_10205260.c",
+  "hsha": "84c9b87809dbd37e3b97f66e7dd12dab6306d374",
+  "model": "qwen4",
+  "sha": "9caf3b04f80142ca79036ebeb2551d04ac9ac82e",
+  "ts": "2026-12-26T12:26:52",
+  "was": "call count"
+ },
+ "10257e30": {
+  "attempt": 1,
+  "file": "src/native/free/DmsgText_GetDwordCell_wrapper_10257e30.c",
+  "hsha": "70581dbb9131e39458ff3348f8cdde2ced19f621",
+  "model": "qwen4",
+  "sha": "be3116b0049b0b65bb6a24fb429fd9f07e29b076",
+  "ts": "2026-12-26T12:31:57",
+  "was": "edx"
+ },
+ "102746e0": {
+  "attempt": 1,
+  "file": "src/native/free/SqVec_Length_102746e0.c",
+  "hsha": "dd609f1c9c8a9a29f840c8459f47f398843548b1",
+  "model": "flash",
+  "sha": "134ddd8fa3bdf93e7f3c5641f9aae568af46a7eb",
+  "ts": "2026-12-26T12:25:31",
+  "was": "fpu control word"
+ },
+ "10316d15": {
+  "attempt": 1,
+  "file": "src/native/free/fn_10316d15_10316d15.c",
+  "hsha": "47764ef81ca84e34c9fda46f95b802d0ca102346",
+  "model": "qwen4",
+  "sha": "35d2677a77cfba891a7f18446f59c28c8bef35c1",
+  "ts": "2026-12-26T12:37:27",
   "was": "eax"
  },
  "1031d2ab": {

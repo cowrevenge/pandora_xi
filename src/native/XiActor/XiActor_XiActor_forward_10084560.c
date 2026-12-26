@@ -11,7 +11,7 @@ uint32_t ecx;
     if ((self->atel_work) == 0u) goto L_1008456c;
     ecx = (self->atel_work);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    return XiActor_forward_inner_step(XI_CAST(unsigned char *, ecx), pnx_st, pnx_top, 0u);
+    return XiActor_forward_inner_step(XI_CAST(unsigned char *, ecx), pnx_st, pnx_top, pnx_fcw);
     return 0u;
 L_1008456c: ;
     xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(float, 0x103295d8u)));

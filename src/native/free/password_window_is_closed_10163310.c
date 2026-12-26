@@ -13,6 +13,6 @@ const uint32_t ecx = xi_ld32(self + (12));
         return 1u;
     }
 
-    return (password_window_is_closed_get_member_helper(XI_CAST(uint32_t *, ecx), &pnx_callee_eax), 0u);
-    return 0u;
+    password_window_is_closed_get_member_helper(XI_CAST(uint32_t *, ecx), &pnx_callee_eax);
+    return pnx_callee_eax;
 }
