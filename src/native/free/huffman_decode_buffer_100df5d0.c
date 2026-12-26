@@ -17,6 +17,7 @@ uint32_t eax;
     edx = xi_ld32(XI_PTR(unsigned char *, arg5) + (0));
     t1 = arg_0x8 - 8u;
     t2 = arg_0x8;
+    xi_st32(pnx_sp0 + 8, t1);
     arg_0x8 = (uint32_t)(t1);
     if (t2 == 8u)
     {

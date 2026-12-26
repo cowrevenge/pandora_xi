@@ -44,7 +44,8 @@ L_1019ea47: ;
     edx = t1;
 L_1019ea5b: ;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t3 = (isShortcutAssined(eax, &pnx_callee_eax), 0u);
+    isShortcutAssined(eax, &pnx_callee_eax);
+    t3 = pnx_callee_eax;
     t4 = xi_ld32(self + (52)) + 1u;
     xi_st32(self + (52), (uint32_t)(t4));
     if (t3 != 0u)

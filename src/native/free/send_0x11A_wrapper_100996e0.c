@@ -14,7 +14,7 @@ uint32_t eax;
     uint32_t t3;
 
     *out_edx = in_edx;
-    t1 = send_0x11A(XI_CAST(unsigned char *, (*out_ecx)), edx, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t1 = send_0x11A(XI_CAST(unsigned char *, (*out_ecx)), in_edx, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_edx);
     if ((uint8_t)t1 == 0u)
     {

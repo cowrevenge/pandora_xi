@@ -15,6 +15,7 @@ uint32_t eax;
     eax = xi_ld16(XI_PTR(unsigned char *, ecx) + (0));
     if ((int32_t)eax > 515) goto L_101cbc07;
     arg_0x4 = (uint32_t)(ecx + 0x10u);
+    xi_st32(pnx_sp0 + 4u, ecx + 0x10u);
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     return CTkItemData_do_GetItemDataMenber_inner_step_inner_step(ecx + 0x10u, in_edx);
 L_101cbc07: ;

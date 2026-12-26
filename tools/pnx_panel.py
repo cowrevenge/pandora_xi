@@ -169,6 +169,11 @@ class Model:
             eng = json.load(open(os.path.join(repo, 'build', 'engine', 'status.json'), encoding='utf-8'))
         except (OSError, ValueError):
             eng = {}
+        watt = {}                                                     # tools/pnx_watt.py's last sample
+        try:
+            watt = json.load(open(os.path.join(repo, 'build', 'watt', 'status.json'), encoding='utf-8'))
+        except (OSError, ValueError):
+            watt = {}
         eng_age = (time.time() - float(eng.get('ts') or 0)) if eng else None
         eng_live = eng_age is not None and eng_age < 90
         wanted = os.path.isfile(os.path.join(repo, 'build', 'engine', 'WANTED'))
@@ -272,7 +277,7 @@ class Model:
 
         units = int(b.get('units_total') or 0)
         den = vendor_total or units                    # judged/gold share the README denominator
-        score = engine_rows(eng, eng_age, wanted) + [
+        score = engine_rows(eng, eng_age, wanted, watt) + [
             ('units native', '%s' % units, ''),
             ('compiled x64', '%s' % b.get('compiled_x64'), pct(int(b.get('compiled_x64') or 0), units)),
             ('compiled x86', '%s' % b.get('compiled_x86'), pct(int(b.get('compiled_x86') or 0), units)),
@@ -348,7 +353,7 @@ class Model:
             return dict(self.snap)
 
 
-def engine_rows(eng, age, wanted):
+def engine_rows(eng, age, wanted, watt=None):
     """The ENGINE block of the scoreboard, from build/engine/status.json. Every number here was counted by the
     process that owns it; a number that process did not write shows as '-', never as a guess."""
     def n(v):
@@ -361,6 +366,14 @@ def engine_rows(eng, age, wanted):
     cnt, tm, git = ls.get('count') or {}, eng.get('time') or {}, eng.get('git') or {}
     rows = [('ENGINE', ('FINISHING' if eng.get('finishing') else 'RUNNING') if live else 'STOPPED',
              ('status written %s ago' % ago(int(age))) + ((' | ' + eng['note']) if eng.get('note') else ''))]
+    if watt:
+        rows.append(('  GPU watchdog', '%.0f W limit%s' % (float(watt.get('limit_w') or 300),
+                                                           ', DRY RUN' if watt.get('dry_run') else ''),
+                     'powers off the box after 2 samples over | last sample %s' % watt.get('at')))
+        for g in watt.get('gpus') or []:
+            over = int((watt.get('trips') or {}).get(g.get('i'), 0) or 0)
+            rows.append(('    GPU %s watts' % g.get('i'), '%.0f W' % float(g.get('draw') or 0),
+                         'cap says %.0f W%s' % (float(g.get('cap') or 0), ' | OVER x%d' % over if over else '')))
     rows.append(('  farm provers alive', '%s of %s' % (n(farm.get('provers')), n(fs.get('workers'))),
                  'supervisor %s%s' % (farm.get('supervisor'),
                                       ', %s row(s) set aside' % fs['set_aside'] if fs.get('set_aside') else '')))

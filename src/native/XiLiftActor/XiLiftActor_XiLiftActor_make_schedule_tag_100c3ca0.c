@@ -5,10 +5,9 @@
 uint32_t XiLiftActor_XiLiftActor_make_schedule_tag(uint32_t arg2, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x5, uint32_t arg_0x6, uint32_t arg_0x7)
 {
     unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-arg_0x7 = (uint32_t)((uint8_t)(arg_0x4 + 0x30u));
-    arg_0x6 = (uint32_t)((uint8_t)((uint8_t)arg2 + 0x30u));
-    arg_0x5 = (uint32_t)(0x76u);
-    arg_0x4 = (uint32_t)(0x6du);
-    return arg_0x4;
-    return 0u;
+    xi_st8(pnx_sp0 + 7u, (uint8_t)(arg_0x4 + 0x30u));
+    xi_st8(pnx_sp0 + 6u, (uint8_t)((uint8_t)arg2 + 0x30u));
+    xi_st8(pnx_sp0 + 5u, 0x76u);
+    xi_st8(pnx_sp0 + 4u, 0x6du);
+    return xi_ld32(pnx_sp0 + 4u);
 }

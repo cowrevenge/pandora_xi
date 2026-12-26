@@ -10,7 +10,8 @@ uint32_t t1;
     uint32_t t2;
 
     *out_edx = in_edx;
-    t1 = (KzMotionQueList_GetTail(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)(self) + 0x24u), &pnx_callee_eax), 0u);
+    KzMotionQueList_GetTail(XI_CAST(uint32_t *, (uint32_t)(uintptr_t)(self) + 0x24u), &pnx_callee_eax);
+    t1 = pnx_callee_eax;
     t2 = (*out_edx);
     *out_edx = t2;
     xi_fpush(pnx_st, pnx_top, (double)xi_ldf32(XI_PTR(unsigned char *, t1) + (32)));

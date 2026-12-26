@@ -29,7 +29,7 @@ uint32_t ecx;
         xi_st32(pnx_sp0 + (-28), (uint32_t)(arg1));
         xi_st32(pnx_sp0 + (-32), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))));
         *out_edi = 0u;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x34u);
+        pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x10u);
         (CTkMenuCtrlData_GetButtonLocate(XI_CAST(unsigned char *, ecx), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), arg1, 0u, 1u, in_ebx, 0u, in_edx, (pnx_esp - 0x14u), &pnx_callee_edx), 0u);
         xi_st32(pnx_sp0 + (-20), (uint32_t)(0u));
         xi_st32(pnx_sp0 + (-24), (uint32_t)(0u));

@@ -10,7 +10,8 @@ void CTkMenuMng_OnCalc_forward_helper_a_inner_step(uint32_t param_1, uint32_t in
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    iVar1 = (XiEvent_CodeDeliveryBox_touch_globals_helper(&pnx_callee_eax), 0u);
+    XiEvent_CodeDeliveryBox_touch_globals_helper(&pnx_callee_eax);
+    iVar1 = (int32_t)pnx_callee_eax;
       iVar1 = (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (8)) - iVar1;
       xi_st32(XI_PTR(unsigned char *, param_1) + (8), (uint32_t)(iVar1));
       if (iVar1 < 0) {

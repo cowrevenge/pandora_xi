@@ -68,6 +68,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t6 = (*out_edx);
     t7 = (t5 & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, ebx + edi + 1u));
     t8 = (t6 & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, ebx + edi));
+    xi_st32(XI_PTR(unsigned char *, pnx_sp0_src + 8u), t4);
     arg_0x8 = (uint32_t)(t4);
     *out_ecx = t7;
     *out_edx = t8;

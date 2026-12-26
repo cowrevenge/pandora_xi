@@ -13,7 +13,8 @@ uint32_t edx;
     uint32_t t2;
     *out_edx = in_edx;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (game_return_true_indirect_l(&pnx_callee_eax), 0u);
+    game_return_true_indirect_l(&pnx_callee_eax);
+    t1 = pnx_callee_eax;
     t2 = (*out_edx);
     if ((uint8_t)t1 == 0u)
     {

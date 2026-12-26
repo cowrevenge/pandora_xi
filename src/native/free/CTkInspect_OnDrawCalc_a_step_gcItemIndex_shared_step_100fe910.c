@@ -10,7 +10,7 @@ void CTkInspect_OnDrawCalc_a_step_gcItemIndex_shared_step(uint32_t param_1, uint
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     int iVar1;
-    iVar1 = (CTkInspect_OnCreate_shared_step((*out_eax), &pnx_callee_eax), 0u);
+    iVar1 = (int)(CTkInspect_OnCreate_shared_step((*out_eax), &pnx_callee_eax), pnx_callee_eax);
       if ((iVar1 < 0) || (7 < iVar1)) {
         *out_eax = (uint32_t)(0); return;
       }

@@ -11,8 +11,8 @@ const uint32_t a1 = param1 + 0x1Cu;
     const uint32_t a2 = param2 + 0x1Cu;
 
     /* Preserve the original's writes to the stack argument slots. */
-    arg_0x4 = (uint32_t)(a1);
-    arg_0x8 = (uint32_t)(a2);
+    xi_st32(pnx_sp0 + 4u, a1);
+    xi_st32(pnx_sp0 + 8u, a2);
 
     /*
      * Tail call to 0x1027eb30.
@@ -22,6 +22,6 @@ const uint32_t a1 = param1 + 0x1Cu;
      * tail jump, start the helper call with esp positioned so that the helper's
      * pushed arguments and address leave the target at (uint32_t)(pnx_sp0_src + (uint32_t)(0)).
      */
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0xcu); return;
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0xcu);
     (sq_matrix44_copy(a1, a2, 0u), 0u);
 }

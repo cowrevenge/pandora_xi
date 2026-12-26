@@ -11,7 +11,8 @@ uint32_t CTkMenuMng_SetMenuPhase(unsigned char *self, uint32_t arg1, uint32_t ar
 uint32_t eax;
     uint32_t t1;
 pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (uint32_t)(uintptr_t)((CTkMenuMng_fn_10126510((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), &pnx_callee_eax), 0u));
+    CTkMenuMng_fn_10126510((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), &pnx_callee_eax);
+    t1 = pnx_callee_eax;
     if ((uint8_t)arg2 != 0u)
     {
         eax = (t1 & 0xffff0000u) | (uint16_t)arg1;

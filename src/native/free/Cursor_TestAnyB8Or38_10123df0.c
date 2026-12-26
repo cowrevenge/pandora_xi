@@ -10,13 +10,13 @@ void Cursor_TestAnyB8Or38(uint32_t *out_eax, uint32_t *out_edx)
    flow. Readability rules do not apply here by design; the file's own header says it is not a
    reading, and cowdiff against the generated original is what decides whether it is real. */
     char cVar1;
-    cVar1 = (FsKeyboard_isCtrlDown(273554496u, 184u, &pnx_callee_eax), 0u);
-      if (cVar1 == '\0') {
-        cVar1 = (FsKeyboard_isCtrlDown(273554496u, 56u, &pnx_callee_eax), 0u);
-        if (cVar1 == '\0') {
-          *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(0) & 0xffu)); return;
+    FsKeyboard_isCtrlDown(273554496u, 184u, &pnx_callee_eax);
+      if (pnx_callee_eax == 0u) {
+        FsKeyboard_isCtrlDown(273554496u, 56u, &pnx_callee_eax);
+        if (pnx_callee_eax == 0u) {
+          *out_eax = (uint32_t)((pnx_callee_eax & 0xffffff00u) | ((uint32_t)(0) & 0xffu)); return;
         }
       }
-      *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;
+      *out_eax = (uint32_t)((pnx_callee_eax & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;
 /* COW_LIFTED END */
 }

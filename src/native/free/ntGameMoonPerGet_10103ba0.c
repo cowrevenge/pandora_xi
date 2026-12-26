@@ -22,6 +22,7 @@ double d5;
     t3 = xi_divu((cow_qhi(q1) + ((t2 - cow_qhi(q1)) >> 1u)) >> 0xbu, 0x54u);
     t4 = xi_modu((cow_qhi(q1) + ((t2 - cow_qhi(q1)) >> 1u)) >> 0xbu, 0x54u);
     arg_0x4 = (uint32_t)(t4 - 4u);
+    xi_st32(pnx_sp0 + 4u, arg_0x4);
     d5 = xi_fr(pnx_fcw, (double)(int32_t)arg_0x4 * (double)(XI_GLOBAL(float, 0x10331ce8u)));
     if (!(d5 < (double)(XI_GLOBAL(float, 0x103295d8u))))
     {

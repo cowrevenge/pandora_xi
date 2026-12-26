@@ -16,7 +16,8 @@ uint32_t ecx;
     t1 = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg1) + (0)));
     *out_ecx = t1;
     *out_edx = arg1;
-    t2 = (IsChar((uint8_t)t1, &pnx_callee_eax), 0u);
+    IsChar((uint8_t)t1, &pnx_callee_eax);
+    t2 = pnx_callee_eax;
     t3 = (*out_ecx);
     t4 = (*out_edx);
     if (t2 != 0u)

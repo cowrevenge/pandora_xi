@@ -14,8 +14,9 @@ void menu_miss00_fn_1022c770(uint32_t *param_1, uint32_t param_2, uint32_t *out_
       if ((XI_GLOBAL(uint32_t, 0x10667a74u)) == 0) {
         *out_eax = (uint32_t)(0); return;
       }
-      if (param_2 < 0) {
-    param_2 = (uint32_t)(uintptr_t)((menu_miss00_fn_1022c730(XI_CAST(uint32_t *, (*out_ecx)), (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 48u))), &pnx_callee_eax), 0u));
+      if ((int32_t)param_2 < 0) {
+    menu_miss00_fn_1022c730(XI_CAST(uint32_t *, (*out_ecx)), (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 48u))), &pnx_callee_eax);
+    param_2 = pnx_callee_eax;
       }
       *out_eax = (uint32_t)(iVar1 + param_2 * 100); return;
 /* COW_LIFTED END */

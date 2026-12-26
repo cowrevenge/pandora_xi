@@ -23,6 +23,7 @@ uint32_t eax;
     return eax & 0xffffff00u;
 L_10230efb: ;
     t1 = xi_ld8(XI_PTR(unsigned char *, eax) + (0));
+    xi_st8(pnx_sp0 + 4u, (uint8_t)t1);
     arg_0x4 = (uint32_t)((uint8_t)t1);
     if ((uint8_t)t1 != 0u) goto L_10230f06;
     eax = (eax & 0xffffff00u) | t1;
