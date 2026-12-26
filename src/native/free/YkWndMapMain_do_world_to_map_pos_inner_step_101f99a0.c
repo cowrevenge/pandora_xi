@@ -13,7 +13,7 @@ void YkWndMapMain_do_world_to_map_pos_inner_step(struct o_101f99a0_0 *param_1, u
     }
     psVar1 = (uint32_t)((uint32_t)((uint32_t)((param_2 * 0x20) + ((int32_t)param_1->f_6b4))));
     ((struct o_101f99a0_psVar1 *)psVar1)->f_0_2 = (uint16_t)((((uint16_t)(param_7 == 0)) * 8) + 0x81);
-    if ((-1) < param_6)
+    if ((-1) < (int32_t)param_6)
     {
         ((struct o_101f99a0_psVar1 *)psVar1)->f_1_1 = (uint8_t)(((struct o_101f99a0_psVar1 *)psVar1)->f_1_1 | 0x10);
     }

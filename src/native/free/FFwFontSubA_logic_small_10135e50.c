@@ -7,7 +7,7 @@ void FFwFontSubA_logic_small(uintptr_t param_1, uintptr_t param_2, uintptr_t in_
 {
     uint32_t iVar1;
     uintptr_t iVar2;
-    iVar2 = ((int)param_1) + 0x78;
+    iVar2 = param_1 + 0x78;
     iVar1 = 0x10;
     do
     {

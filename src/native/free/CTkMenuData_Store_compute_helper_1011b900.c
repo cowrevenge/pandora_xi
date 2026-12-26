@@ -4,7 +4,6 @@
 
 void CTkMenuData_Store_compute_helper(struct o_1011b900_0 *param_1, uint32_t *out_eax, uint32_t *out_ecx)
 {
-    *out_eax = *out_ecx;
     *out_ecx = 0u;
     param_1->f_22 = (uint16_t)0;
     param_1->f_24 = (uint16_t)0;

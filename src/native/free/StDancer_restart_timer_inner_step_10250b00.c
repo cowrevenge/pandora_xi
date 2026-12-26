@@ -5,7 +5,7 @@
 void StDancer_restart_timer_inner_step(struct o_10250b00_0 *param_1, uint32_t param_2, uint32_t param_3, uint32_t *out_eax, struct o_10250b00_0 **out_ecx)
 {
     *out_ecx = param_1;
-    if ((((param_1->f_0 & 1) != 0) && ((-1) < param_2)) && (param_2 < 5))
+    if ((((param_1->f_0 & 1) != 0) && (-1 < (int32_t)param_2)) && (param_2 < 5))
     {
         param_1->a_28[(int32_t)param_2] = param_3;
     }

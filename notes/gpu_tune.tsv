@@ -10,3 +10,18 @@ at	server	model	gpu_watts	judge_line	slots	running	tok_s	answers	secs_each	windo
 2026-12-26T19:53:52	basalt2	qwen4	0:249 1:222	0	2	2.0	479	28	12.8	189	2	holding 2 (tok/s 2: 515, 4: 478, 8: 437, 16: 433)
 2026-12-26T21:14:23	basalt1	flash	0:251 1:233	0	2	0.5	0	12	18.0	520	2	not enough work to measure
 2026-12-26T21:17:38	basalt2	qwen4	0:15 1:245	0	2	1.6	504	29	9.8	184	4	measuring 4 (so far 2: 504)
+2026-12-26T23:09:07	basalt1	flash	0:250 1:36	0	2	1.8	261	15	20.7	190	4	measuring 4 (so far 2: 261)
+2026-12-26T23:11:18	basalt2	qwen4	0:250 1:232	0	2	1.0	0	19	9.5	199	2	not enough work to measure
+2026-12-26T23:24:49	basalt1	flash	0:249 1:168	0	4	0.4	0	5	26.0	912	4	not enough work to measure
+2026-12-26T23:27:55	basalt1	flash	0:243 1:230	0	4	3.2	250	13	37.3	186	8	measuring 8 (so far 2: 261, 4: 250)
+2026-12-26T23:29:34	basalt2	qwen4	0:250 1:234	0	2	1.9	553	35	9.5	188	4	measuring 4 (so far 2: 553)
+2026-12-26T23:33:14	basalt2	qwen4	0:250 1:232	0	4	3.5	492	31	17.1	191	8	measuring 8 (so far 2: 553, 4: 492)
+2026-12-26T23:33:47	basalt1	flash	0:250 1:226	0	8	7.7	251	23	79.0	322	16	measuring 16 (so far 2: 261, 4: 250, 8: 251)
+2026-12-26T23:36:50	basalt2	qwen4	0:250 1:223	0	8	5.5	507	21	28.9	186	16	measuring 16 (so far 2: 553, 4: 492, 8: 507)
+2026-12-26T23:41:48	basalt2	qwen4	0:250 1:227	0	16	15.5	520	40	66.0	268	2	holding 2 (tok/s 2: 553, 4: 492, 8: 507, 16: 520)
+2026-12-26T23:44:54	basalt1	flash	0:250 1:235	0	16	15.6	255	38	156.4	638	2	holding 2 (tok/s 2: 261, 4: 250, 8: 251, 16: 255)
+2026-12-26T23:47:11	basalt2	qwen4	0:250 1:238	0	2	2.0	572	38	9.0	187	2	holding 2 (tok/s 2: 553, 4: 492, 8: 507, 16: 520)
+2026-12-26T23:48:40	basalt1	flash	0:250 1:30	0	2	4.5	564	12	23.4	195	2	holding 2 (tok/s 2: 261, 4: 250, 8: 251, 16: 255)
+2026-12-26T23:50:36	basalt2	qwen4	0:251 1:234	0	2	0.9	0	24	8.1	205	2	not enough work to measure
+2026-12-26T23:52:41	basalt1	flash	0:250 1:28	0	2	0.8	0	12	11.9	196	2	not enough work to measure
+2026-12-26T23:58:32	basalt1	flash	0:250 1:22	0	2	0.5	0	12	13.3	351	2	not enough work to measure

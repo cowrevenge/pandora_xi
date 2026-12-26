@@ -215,6 +215,16 @@
   "ts": "2026-12-26T17:23:27",
   "was": "fault"
  },
+ "1005ed30": {
+  "attempt": 1,
+  "file": "src/native/PathDriveActorTask/PathDriveActorTask_fn_1005ed30_1005ed30.c",
+  "hsha": "ee3b9df6acef776c8d9613c642ec3a3adbb77320",
+  "inc": {},
+  "model": "qwen4",
+  "sha": "650228443437e57d31e98f6f23b7878b686fac38",
+  "ts": "2026-12-26T23:31:44",
+  "was": "memory"
+ },
  "1006c0a0": {
   "attempt": 1,
   "file": "src/native/free/Rand_global_state_routine_1006c0a0.c",
@@ -938,6 +948,16 @@
   "ts": "2026-12-26T15:10:34",
   "was": "memory"
  },
+ "1011b900": {
+  "attempt": 1,
+  "file": "src/native/free/CTkMenuData_Store_compute_helper_1011b900.c",
+  "hsha": "0d5dfce6b2b87ae8ecf12dc83d14176e70abb7cd",
+  "inc": {},
+  "model": "qwen4",
+  "sha": "54ed4c2a4df0b03d98538d17bc20b0da78983b96",
+  "ts": "2026-12-26T23:49:37",
+  "was": "eax"
+ },
  "1011c900": {
   "attempt": 1,
   "file": "src/native/menu_cnqframe/menu_cnqframe_fn_1011c900_1011c900.c",
@@ -1123,6 +1143,18 @@
   "sha": "8fa25daf26cf02ee70f673cd7458eb695eadc6f0",
   "ts": "2026-12-26T14:18:28",
   "was": "eax"
+ },
+ "10135e50": {
+  "attempt": 2,
+  "file": "src/native/free/FFwFontSubA_logic_small_10135e50.c",
+  "hsha": "03958186b17978c35ed393802c75e6a1a2be60fb",
+  "inc": {
+   "FFwFont_bit_math_small_10134ec0.h": "8f299b4fba361cac195d02275c50cae7e86ebb7e"
+  },
+  "model": "flash",
+  "sha": "36684ead7e8a20ad19cd0d64caf8cf5641970af4",
+  "ts": "2026-12-26T23:47:45",
+  "was": "out-of-region write"
  },
  "1013f420": {
   "attempt": 1,
@@ -1530,6 +1562,16 @@
   "ts": "2026-12-26T17:34:52",
   "was": "memory"
  },
+ "101f99a0": {
+  "attempt": 1,
+  "file": "src/native/free/YkWndMapMain_do_world_to_map_pos_inner_step_101f99a0.c",
+  "hsha": "c210ccd203e3b32c712fc7f8c2acd08437c468a5",
+  "inc": {},
+  "model": "qwen4",
+  "sha": "ce499529eb0ac09282ec311d00e5f29c7686bcae",
+  "ts": "2026-12-26T23:38:41",
+  "was": "memory"
+ },
  "10200a80": {
   "attempt": 1,
   "file": "src/native/free/YkListCallBack_inner_step_10200a80.c",
@@ -1773,6 +1815,16 @@
   "sha": "febdb2c2989ea3c4fbe93f1628ae099453f4237e",
   "ts": "2026-12-26T17:58:43",
   "was": "call args"
+ },
+ "10250b00": {
+  "attempt": 2,
+  "file": "src/native/free/StDancer_restart_timer_inner_step_10250b00.c",
+  "hsha": "19041090996902a530b5e9e33bc739db7f39b084",
+  "inc": {},
+  "model": "qwen4",
+  "sha": "9e3a54761660c3301c8846ade3edd1bfb95c99df",
+  "ts": "2026-12-26T23:39:05",
+  "was": "memory"
  },
  "102520f0": {
   "attempt": 1,
