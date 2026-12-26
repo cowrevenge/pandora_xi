@@ -365,6 +365,15 @@ SHARED_IMG = (os.environ.get('PNX_SHARED_IMG') or '1').strip().lower() in ('1', 
 CL_MP = int(os.environ.get('PNX_CL_MP') or 4)
 
 
+def row_scale():
+    """PNX_ROW_SCALE: how much longer a row may run than the judge's own budget (1 = the judge's budget).
+    The engine sets it when it runs more judge processes than the machine has physical cores."""
+    try:
+        return max(1.0, min(4.0, float(os.environ.get('PNX_ROW_SCALE') or 1)))
+    except ValueError:
+        return 1.0
+
+
 def x86_scratch_220():
     """PASS 220: the NAMES of the 32-bit prover scratch (chunk tag + relative build directory).
 
@@ -1503,7 +1512,23 @@ def judge_x86(entries):
 
     # where a chunk's time goes, measured: one line per call in build/judge/timing/<tag>.jsonl
     import time as _tm
-    _T = {'cl': 0.0, 'cl_n': 0, 'link': 0.0, 'link_n': 0, 'lock': 0.0, 'syntax': 0.0}
+    _T = {'cl': 0.0, 'cl_n': 0, 'link': 0.0, 'link_n': 0, 'lock': 0.0, 'syntax': 0.0,
+          'run': 0.0, 'run_n': 0, 'self': 0.0, 'self_n': 0}
+    # the harness itself: the run that decides the verdict, and the prover's self control (the original against
+    # the original, for rows that failed). Everything not in one of these buckets is python.
+    _run0 = getattr(LP, '_pnx_run_chunk0', None) or LP.run_chunk
+    LP._pnx_run_chunk0 = _run0
+
+    def _run(*a, **k):
+        _t = _tm.time()
+        _k = 'self' if (k.get('self_check') or (len(a) > 7 and a[7])) else 'run'
+        try:
+            return _run0(*a, **k)
+        finally:
+            _T[_k] += _tm.time() - _t
+            _T[_k + '_n'] += 1
+
+    LP.run_chunk = _run
     _cl0, _link0 = _cl, _link
     # the prover's own first phase: cl /Zs over the chunk's units AND the whole bridges file, every call
     _syn0 = getattr(LP, '_pnx_syntax0', None) or LP.syntax_check
@@ -1677,6 +1702,32 @@ def judge_x86(entries):
 
     out = PROOF_X86
     sys.argv = ['lift_proof.py', '--entries', ','.join(entries), '--out', out, '--rerun']
+    if os.environ.get('PNX_POISON_INFLIGHT'):
+        # A sabotage control asks one thing: is any of these rows still gold. The prover's self control re-runs
+        # every FAILED row original-against-original (300 states each) to tell `fail` from `noisy`; in a control
+        # every row is supposed to fail, so that was a second run of all of them to choose between two answers
+        # that are both "not gold". The vendor's own switch for it.
+        sys.argv.append('--no-self')
+    _env_keep = {}
+    _scale = row_scale()
+    if _scale > 1.0:
+        # ROW TIME UNDER LOAD. The harness gives a row 30 seconds of CPU TIME (and each state of the original 1/128
+        # of that). With more judge processes than physical cores two of them share a core, and a CPU second then
+        # does roughly half the work. Measured on main 3d925e381, same judge, same units: timeouts went from 0.6%
+        # of rows (14 provers) to 5.7% (20 + 6), rows that used to finish all 2,000 states ran out at state 630 to
+        # 1,787, and 25 unchanged gold units came back silver, weak or timeout with fewer clean states.
+        # The budget is the vendor's own environment knob (lift_proof._row_budget_env uses setdefault). More time
+        # never turns a mismatch into a pass: the states, the clean target and the coverage rule are untouched, a
+        # row only gets to finish the same test. The prover's silence fuses are kept longer than the row guard,
+        # as lift_proof.main does for the unscaled one.
+        _j2 = getattr(LP, 'judge2', None)
+        _cpu = int(round(float(getattr(_j2, 'ROW_CPU_SECS', 30)) * _scale))
+        _wall = int(round(float(getattr(_j2, 'ROW_WALL_SECS', 120)) * _scale))
+        for _k, _v in (('COWDIFF_ROW_CPU_SECS', _cpu), ('COWDIFF_ROW_WALL_SECS', _wall)):
+            _env_keep[_k] = os.environ.get(_k)
+            os.environ[_k] = str(_v)
+        sys.argv += ['--solo-idle-secs', str(_wall + 15), '--requeue-idle-secs', str(_wall + 15),
+                     '--idle-secs', str(2 * _wall + 30)]
     try:
         LP.main()
     except SystemExit:
@@ -1685,6 +1736,12 @@ def judge_x86(entries):
         os.environ['PATH'] = _saved_path
         LP.cowdiff.harness_lock = _lock0
         LP.syntax_check = _syn0
+        LP.run_chunk = _run0
+        for _k, _v in _env_keep.items():
+            if _v is None:
+                os.environ.pop(_k, None)
+            else:
+                os.environ[_k] = _v
     _note_timing(_T, _tm.time() - _t_all, len(entries))
     verdicts = {}
     # same scoping as run(): the --out file is cumulative, so take only the rows we named
@@ -1736,7 +1793,9 @@ def _note_timing(t, total, n):
     try:
         doc = {'ts': __import__('time').time(), 'rows': n, 'total': round(total, 1), 'cl': round(t['cl'], 1),
                'cl_n': t['cl_n'], 'link': round(t['link'], 1), 'link_n': t['link_n'], 'lock': round(t['lock'], 1),
-               'syntax': round(t.get('syntax', 0.0), 1),
+               'syntax': round(t.get('syntax', 0.0), 1), 'run': round(t.get('run', 0.0), 1),
+               'run_n': t.get('run_n', 0), 'self': round(t.get('self', 0.0), 1), 'self_n': t.get('self_n', 0),
+               'scale': row_scale(),
                'control': 1 if os.environ.get('PNX_POISON_INFLIGHT') else 0, 'trial': 1 if CANDIDATE else 0}
         _oc = sys.modules.get('pnx_objcache')
         if _oc is not None and t.get('oc0'):
@@ -1746,10 +1805,12 @@ def _note_timing(t, total, n):
         LAST_TIMING.update(doc)
         with open(_side_file('timing'), 'a', encoding='utf-8') as fh:
             fh.write(json.dumps(doc) + '\n')
+        _known = t.get('syntax', 0.0) + t['cl'] + t['link'] + t['lock'] + t.get('run', 0.0) + t.get('self', 0.0)
         print('  time: %.0fs total = syntax check %.0fs + compile %.0fs (%d files) + link %.0fs (%d) + lock wait '
-              '%.0fs + run and the rest %.0fs'
+              '%.0fs + harness run %.0fs (%d) + self control %.0fs (%d) + python %.0fs'
               % (total, t.get('syntax', 0.0), t['cl'], t['cl_n'], t['link'], t['link_n'], t['lock'],
-                 max(0.0, total - t.get('syntax', 0.0) - t['cl'] - t['link'] - t['lock'])), flush=True)
+                 t.get('run', 0.0), t.get('run_n', 0), t.get('self', 0.0), t.get('self_n', 0),
+                 max(0.0, total - _known)), flush=True)
     except Exception as exc:                                    # noqa: BLE001
         print('  (timing not noted: %r)' % exc, flush=True)
 

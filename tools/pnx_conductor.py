@@ -297,7 +297,7 @@ def time_split():
     d = os.path.join(BUILD, 'judge', 'timing')
     t0 = time.time() - 3600
     s = {'calls': 0, 'rows': 0, 'total': 0.0, 'syntax': 0.0, 'cl': 0.0, 'link': 0.0, 'lock': 0.0, 'shared': 0,
-         'compiled': 0, 'control': 0.0, 'trial': 0.0}
+         'compiled': 0, 'control': 0.0, 'trial': 0.0, 'run': 0.0, 'self': 0.0, 'split': 0}
     try:
         names = [f for f in os.listdir(d) if f.endswith('.jsonl')]
     except OSError:
@@ -311,8 +311,9 @@ def time_split():
             if r.get('ts', 0) < t0:
                 continue
             s['calls'] += 1
-            for k in ('total', 'syntax', 'cl', 'link', 'lock'):
+            for k in ('total', 'syntax', 'cl', 'link', 'lock', 'run', 'self'):
                 s[k] += float(r.get(k) or 0)
+            s['split'] += 1 if 'run' in r else 0        # lines that carry the harness run on its own
             s['shared'] += int(r.get('shared') or 0)
             s['compiled'] += int(r.get('compiled') or 0)
             if r.get('control'):
@@ -321,7 +322,7 @@ def time_split():
                 s['trial'] += float(r.get('total') or 0)
             else:
                 s['rows'] += int(r.get('rows') or 0)
-    for k in ('total', 'syntax', 'cl', 'link', 'lock', 'control', 'trial'):
+    for k in ('total', 'syntax', 'cl', 'link', 'lock', 'control', 'trial', 'run', 'self'):
         s[k] = round(s[k], 1)
     return s
 
@@ -355,19 +356,110 @@ def fail_evidence():
         rows.sort(key=lambda r: r['e'])         # by address, so the file moves little from one commit to the next
         doc['classes'][k] = {'rows': len(rows), 'examples': [{'e': r['e'], 'raw': r['raw']} for r in rows[:25]]}
     save(os.path.join(ROOT, 'notes', 'fail_evidence.json'), doc)
+    fail_lines(newest)
     return len(newest)
 
 
+_LINE = re.compile(
+    r'first at state (\d+) \(([^)]*)\) fault (\S+) @(\S+) (\S+) x(\d+) (\S+) store=(\S+) A:(\S+) B:(\S+) '
+    r'reg=(\S+) (\S+) esp=(\S+)(?:.*?clean=(\d+))?(?:.*?states=(\d+))?(?:.*?blocks=(\S+))?(?:.*?call=(\S+))?')
+
+
+def fail_lines(newest):
+    """notes/fail_lines.tsv: one short line for EVERY row that failed, sorted by address. fail_evidence.json keeps
+    25 examples per reason; a fix for a whole class is written from all of them, and whoever writes it reads git,
+    not this machine."""
+    cols = ('entry', 'tier', 'why', 'state', 'reason', 'fault_a/b', 'addr', 'mem_a/b', 'words', 'class', 'store',
+            'stores_a', 'stores_b', 'reg', 'reg_a/b', 'esp_a/b', 'clean', 'states', 'blocks', 'call')
+    out = ['\t'.join(cols)]
+    for e in sorted(newest):
+        r = newest[e]
+        if r.get('tier') in ('gold', 'silver', 'weak') or 'COWDIFF PASS' in str(r.get('raw') or '')[:40]:
+            continue
+        m = _LINE.search(r['raw'])
+        out.append('\t'.join([e, str(r.get('tier')), str(r.get('why'))]
+                             + ([(x or '-') for x in m.groups()] if m else ['?', r['raw'][:160]])))
+    path = os.path.join(ROOT, 'notes', 'fail_lines.tsv')
+    tmp = path + '.tmp'
+    with open(tmp, 'w', encoding='utf-8', newline='\n') as fh:
+        fh.write('\n'.join(out) + '\n')
+    os.replace(tmp, path)
+
+
+def engine_log():
+    """notes/engine_log.txt: the last lines of the three logs, so a restart, a pause or a dead lane can be read
+    from git."""
+    parts = []
+    for title, path, keep, drop in (
+            ('conductor', LOG, 150, None),
+            ('farm supervisor', os.path.join(BUILD, 'drain230_supervisor.log'), 120, re.compile(r'gold kept|^\s+kept ')),
+            ('repair lane', os.path.join(BUILD, 'ai_lane', 'lane.log'), 80, None)):
+        lines = [ln for ln in tail_lines(path, 200000) if not (drop and drop.search(ln))]
+        parts.append('== %s (last %d lines) ==' % (title, keep))
+        parts += [ln[:300] for ln in lines[-keep:]]
+        parts.append('')
+    path = os.path.join(ROOT, 'notes', 'engine_log.txt')
+    with open(path + '.tmp', 'w', encoding='utf-8', newline='\n') as fh:
+        fh.write('\n'.join(parts))
+    os.replace(path + '.tmp', path)
+
+
 # ------------------------------------------------------------------------------------------------ the loop
+
+_CORES = []
+
+
+def physical_cores():
+    """Cores, not threads. os.cpu_count() counts threads (32 on a 16-core CPU with SMT)."""
+    if _CORES:
+        return _CORES[0]
+    n = os.cpu_count() or 2
+    got = 0
+    try:
+        if os.name == 'nt':
+            p = subprocess.run(['powershell', '-NoProfile', '-NonInteractive', '-Command',
+                                '(Get-CimInstance Win32_Processor | Measure-Object -Property NumberOfCores -Sum).Sum'],
+                               capture_output=True, text=True, timeout=60, creationflags=NOWIN)
+            got = int((p.stdout or '').strip() or 0)
+        else:
+            seen, phys = set(), '0'
+            for ln in open('/proc/cpuinfo', encoding='utf-8', errors='replace'):
+                if ln.startswith('physical id'):
+                    phys = ln.split(':')[1].strip()
+                elif ln.startswith('core id'):
+                    seen.add((phys, ln.split(':')[1].strip()))
+            got = len(seen)
+    except Exception:                                            # noqa: BLE001
+        got = 0
+    _CORES.append(got if 0 < got <= n else max(1, n // 2))
+    return _CORES[0]
+
+
+def row_scale(cfg):
+    """How much longer than the judge's own budget a row may run (tools/judge_native.py, ROW TIME UNDER LOAD).
+    "farm": {"row_scale": N} in tools/pnx_engine.json fixes it; without that it is 2 when the engine runs more
+    judge processes than the machine has physical cores, else 1."""
+    f = dict(FARM_DEFAULTS)
+    f.update(cfg.get('farm') or {})
+    if f.get('row_scale'):
+        try:
+            return max(1.0, min(4.0, float(f['row_scale'])))
+        except (TypeError, ValueError):
+            pass
+    busy = min(int(f['workers']), (os.cpu_count() or 8) - 2) + int((cfg.get('ai') or {}).get('judges') or 0)
+    return 2.0 if busy > physical_cores() else 1.0
+
 
 def farm_env(cfg, state):
     f = dict(FARM_DEFAULTS)
     f.update(cfg.get('farm') or {})
     cores = os.cpu_count() or 8
+    scale = row_scale(cfg)
     env = dict(os.environ)
     env.update({'DRAIN_WORKERS': str(max(1, min(int(f['workers']), cores - 2))), 'DRAIN_MINUTES': '0',
                 'XCHUNK': str(f['chunk']), 'XBUDGET': str(f['budget_secs']),
                 'PNX_PROVER_TIMEOUT': str(f['prover_timeout_secs']), 'PNX_CL_MP': str(f['cl_mp']),
+                'PNX_ROW_SCALE': '%g' % scale,
                 'DRAIN_POOLS': str(f['pools']), 'PNX_OBJCACHE': '0' if os.path.isfile(CACHE_OFF) else '1'})
     return env, f
 
@@ -376,6 +468,7 @@ def checkpoint(state):
     """Thread: evidence + status snapshot into notes/, then commit and push."""
     try:
         n = fail_evidence()
+        engine_log()
         snap = dict(state.get('last_status') or {})
         save(os.path.join(ROOT, 'notes', 'engine_status.json'), snap)
         say('checkpoint: %d rows carry a FAIL line; committing and pushing' % n)
@@ -478,6 +571,7 @@ def run():
             env = dict(os.environ)
             env['PNX_OBJCACHE'] = '0' if os.path.isfile(CACHE_OFF) else '1'
             env['PNX_CL_MP'] = str((cfg.get('farm') or {}).get('cl_mp') or 2)
+            env['PNX_ROW_SCALE'] = '%g' % row_scale(cfg)
             state['lane'] = spawn([PY, os.path.join(HERE, 'pnx_ai.py'), 'run'],
                                   os.path.join(BUILD, 'ai_lane', 'lane.log'), env)
             say('started the repair lane (pid %d)' % state['lane'].pid)
@@ -507,6 +601,7 @@ def run():
             'time': time_split(), 'git': gst, 'git_pushing': state['pushing'],
             'next_push_in_min': max(0, int((state['last_push'] + push_every - time.time()) / 60)),
             'canary': state['canary'], 'cache': 'off' if os.path.isfile(CACHE_OFF) else 'on',
+            'row_scale': row_scale(cfg), 'cores': physical_cores(), 'threads': os.cpu_count(),
         }
         state['last_status'] = doc
         save(STATUS, doc)

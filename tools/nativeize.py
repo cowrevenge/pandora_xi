@@ -5483,6 +5483,59 @@ def tail_stack_effect_198(target):
 REGWORD = (os.environ.get('PNX_REGWORD') or '1').strip().lower() in ('1', 'on', 'yes', 'true')
 _SHARED_RW = set()
 
+# CALLVAL: the value of a call to a callee that is `void` in C but hands its eax out through a pointer.
+# A void callee has no C result, so a call whose RESULT the body uses was written `(f(x), 0u)`. Since the regword
+# pass, such a callee often declares out_eax and the call passes `&pnx_callee_eax`: the callee's eax is right
+# there, and the unit still read a constant 0. The repair lane found it on its own: 46 of its first 78 repairs
+# (notes/ai_fixes.jsonl, each one gold under the 32-bit judge with a passed sabotage control) are exactly
+# `(f(.., &pnx_callee_eax), 0u)` -> `(f(.., &pnx_callee_eax), pnx_callee_eax)`. On main 3d925e381 the pattern is
+# in 3,362 units and 127 of them are gold. The call's value is what the callee left in eax, so this writes that.
+# A call that does not pass &pnx_callee_eax keeps 0u. PNX_CALLVAL=0 restores the old text.
+CALLVAL = (os.environ.get('PNX_CALLVAL') or '1').strip().lower() in ('1', 'on', 'yes', 'true')
+_CALLVAL_ARG = re.compile(r'&\s*pnx_callee_eax\b')
+
+
+def _callval(call_text):
+    return 'pnx_callee_eax' if CALLVAL and _CALLVAL_ARG.search(call_text or '') else '0u'
+
+
+# SHAREREG: THE GUEST HAS ONE EAX. In the lift a callee runs on the caller's own Guest: it finds the caller's eax
+# and edx there and leaves its own behind, and whatever the caller does next (return, read, pass it on) sees the
+# callee's value. The native call put the callee's out_eax / out_edx into a scratch local (`&pnx_callee_eax`,
+# declared `= 0u`) "that nobody here reads". So a callee that reads its register word got 0 instead of the caller's
+# value, and the caller kept its value from BEFORE the call. Pass 250 names the consequence (the shim does not
+# copy back a word the body never claimed, "over anything a callee legitimately left in the Guest") - but under
+# the judge the native callee never wrote the Guest at all, so side A had the callee's eax and side B the entry's.
+# When this unit declares the word itself (uint32_t *out_eax / *out_edx - seeded by the shim, copied back when
+# claimed), the call now hands the callee THAT word. Same rule pass 61 uses for a tail call and pass 229 for the
+# x87 stack. Handing the pointer on is a claim, so the pass-250 shim copies it back.
+# Proof on main 3d925e381: 10 of the repair lane's first 78 repairs (each gold under the 32-bit judge with a passed
+# sabotage control) are this by hand - `*out_eax = pnx_callee_eax;` after the call. 2,921 units declare out_eax and
+# make such a call; 52 of them are gold. Only eax and edx: an adapter may pop ecx or a callee-saved register after
+# the lifted body, which this file does not see. A unit without the word keeps the scratch. PNX_SHAREREG=0
+# restores the old text.
+SHAREREG = (os.environ.get('PNX_SHAREREG') or '1').strip().lower() in ('1', 'on', 'yes', 'true')
+
+
+def share_reg_words(native_body, args):
+    """(body, [registers shared]). `args` is the unit's own parameter list as it will be printed."""
+    shared = []
+    if not SHAREREG:
+        return native_body, shared
+    for reg in ('eax', 'edx'):
+        if not any(re.fullmatch(r'uint32_t\s*\*\s*out_' + reg, (a or '').strip()) for a in args):
+            continue
+        if not re.search(r'&\s*pnx_callee_' + reg + r'\b', native_body):
+            continue
+        body = re.sub(r'&\s*pnx_callee_' + reg + r'\b', 'out_' + reg, native_body)
+        body = re.sub(r'(?m)^[ \t]*uint32_t\s+pnx_callee_' + reg + r'\s*=\s*0u\s*;[ \t]*\n', '', body)
+        # a value read of the scratch (CALLVAL's `(f(..), pnx_callee_eax)`) now reads the shared word
+        body = re.sub(r'\bpnx_callee_' + reg + r'\b', '(*out_' + reg + ')', body)
+        native_body = body
+        shared.append(reg)
+    return native_body, shared
+
+
 # EAXRET: a lift that drops a call's value and then reads g->eax (`cow_cdecl(...); return g->eax;`) reads what the
 # CALLEE left there. The read pass took it for the entry value (in_eax), so the unit handed its caller back the eax
 # it was entered with: 41 of the 50 rows in notes/BYNAME_DETAIL.jsonl, side B's eax equal to the entry's eax in each.
@@ -5609,7 +5662,16 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         _probe128 = re.sub(r'\b(?:const\s+)?(?:CowU32|uint32_t)\b', 'TY', _probe128)
         _probe128 = re.sub(r'\bsp0\b', 'FRAME', _probe128)
         _probe128 = re.sub(r'\bg->(eax|ecx|edx|ebx|esi|edi|ebp)\b', 'GREG', _probe128)
-        _bad128 = [w for w in re.findall(r'[A-Za-z_]\w*', _probe128)
+        # A NUMBER'S SUFFIX IS NOT A NAME. `[A-Za-z_]\w*` finds the `u` of `0u` and the `x24u` of `0x24u`, so every
+        # prologue write of a constant (`g->eax = 0u;`, the entry's own `xor eax, eax`) was taken for an expression
+        # over an unknown name and dropped: 995 entries on main 3d925e381, 413 of them exactly `g->eax = 0u`. In the
+        # judge the vendor adapter still runs that write before the shim, so the unit's own row never showed it; a
+        # native CALLER has no adapter, and got a callee that skips its first instruction. PNX_FOLDNUM=0 puts the
+        # old reading back.
+        _word128 = (r'(?<![0-9A-Za-z_])[A-Za-z_]\w*'
+                    if (os.environ.get('PNX_FOLDNUM') or '1').strip().lower() in ('1', 'on', 'yes', 'true')
+                    else r'[A-Za-z_]\w*')
+        _bad128 = [w for w in re.findall(_word128, _probe128)
                    if w not in ('CONST', 'LOAD', 'TY', 'FRAME', 'GREG') and w not in param_names]
         if _bad128 or not re.fullmatch(r'[\w\s()+\-*/%&|^<>=?:,.]*', _e128):
             continue
@@ -8190,7 +8252,7 @@ def transpile(entry, txt, layout, names, cls, registry=None):
         if ent.get('ret') == 'void':
             # the body uses this call's RESULT; a void call has none, so the value is 0u and the
             # call still happens. `(f(x), 0u)` is valid as a statement too, so one form covers both.
-            return '(%s, 0u)' % _call
+            return '(%s, %s)' % (_call, _callval(_call))
         return _call
 
     def build_signature():
@@ -8958,7 +9020,7 @@ def transpile(entry, txt, layout, names, cls, registry=None):
                 _conv = _conv[:len(_hdr154)]
         _call = '%s(%s)' % (ent['name'], ', '.join(_conv))
         if ent.get('ret') == 'void':
-            return '(%s, 0u)' % _call
+            return '(%s, %s)' % (_call, _callval(_call))
         return _call
 
     def bridge_stmt(repl, is_tail, standalone=True):
@@ -10395,6 +10457,11 @@ def transpile(entry, txt, layout, names, cls, registry=None):
             'vendor\'s own runtime/guest.h conversion between the 10-byte encoding and a double, and the '
             'store reaches here only through the sanctioned address form (an 80-bit write to anything else '
             'refuses by name), so the unit writes the same bytes the judged side writes')
+    native_body, _shared_regs = share_reg_words(native_body, args)
+    if _shared_regs:
+        _note123('shares its own register word(s) %s with the functions it calls (SHAREREG): the guest has one of '
+                 'each, so a callee that declares out_<reg> reads this unit\'s value there and leaves its own'
+                 % ', '.join(_shared_regs))
     native = ('/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_%s.c\n'
               '   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */\n'
               '#include "%s.h"\n%s\n%s %s(%s)\n{\n%s\n%s}\n'
@@ -11062,6 +11129,17 @@ def save_registry(reg):
 
 
 _AI_UNITS = None
+_HEADER_PATHS = {}
+
+
+def _header_path(name):
+    """Path of a unit header by file name (they are unique by their address suffix)."""
+    if not _HEADER_PATHS:
+        for _dp, _d, _fs in os.walk(os.path.join(ROOT, 'src', 'native')):
+            for _f in _fs:
+                if _f.endswith('.h'):
+                    _HEADER_PATHS[_f] = os.path.join(_dp, _f)
+    return _HEADER_PATHS.get(name)
 
 
 def _repaired_unit_stays(entry, path, header):
@@ -11087,10 +11165,28 @@ def _repaired_unit_stays(entry, path, header):
     try:
         import hashlib as _hl
         with open(path, 'rb') as fh:
-            if _hl.sha1(fh.read()).hexdigest() != rec.get('sha'):
-                return False
+            raw = fh.read()
+        # The hash was taken of the file as the repair lane wrote it (CRLF on the Windows box). Git stores the
+        # same file with LF, so a fresh checkout must match too, or its first render undoes every repair.
+        lf = raw.replace(b'\r\n', b'\n')
+        if rec.get('sha') not in (_hl.sha1(raw).hexdigest(), _hl.sha1(lf).hexdigest(),
+                                  _hl.sha1(lf.replace(b'\n', b'\r\n')).hexdigest()):
+            return False
         # line endings out: this text is LF, the header on disk is whatever the platform's text mode wrote
-        return _hl.sha1(header.replace('\r\n', '\n').encode('utf-8')).hexdigest() == rec.get('hsha')
+        if _hl.sha1(header.replace('\r\n', '\n').encode('utf-8')).hexdigest() != rec.get('hsha'):
+            return False
+        # ... and the functions it calls must still have the parameter lists it was proven against. A repaired
+        # unit kept across a render that gave one of its callees a new parameter stops compiling (1020e7d0 on
+        # main 3d925e381). Records written before this check carry no 'inc'; tools/pnx_render.py compiles every
+        # kept unit after the render and writes those again.
+        for _hn, _hs in (rec.get('inc') or {}).items():
+            _hp = _header_path(_hn)
+            if not _hp:
+                return False
+            with open(_hp, 'rb') as fh:
+                if _hl.sha1(fh.read().replace(b'\r\n', b'\n')).hexdigest() != _hs:
+                    return False
+        return True
     except OSError:
         return False
 

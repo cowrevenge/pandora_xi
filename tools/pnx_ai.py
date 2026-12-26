@@ -313,7 +313,11 @@ def decode_raw(raw):
 
 
 def raw_lines():
-    """entry -> (ts seconds, raw FAIL line), newest per entry, from every worker's side file."""
+    """entry -> (ts seconds, raw line, tier, why), newest per entry, from every worker's side file.
+
+    The tier and the why are the ones the judge gave WITH that line. The counted store is merged every few
+    minutes, so for a row judged a minute ago it still holds the verdict before: on main 3d925e381 the lane sent
+    107 units to a model with a PASS line as their "failure", because the store still said fail."""
     out = {}
     try:
         names = [f for f in os.listdir(RAWDIR) if f.endswith('.jsonl')]
@@ -329,7 +333,7 @@ def raw_lines():
                     except (ValueError, KeyError, TypeError):
                         continue
                     if d.get('e') and d.get('raw') and (d['e'] not in out or out[d['e']][0] <= t):
-                        out[d['e']] = (t, d['raw'])
+                        out[d['e']] = (t, d['raw'], d.get('tier'), d.get('why'))
         except OSError:
             continue
     return out
@@ -522,6 +526,8 @@ class Lane:
         self.queue = []
         self.queue_at = 0.0
         self.waiting = 0                          # eligible rows at the last look
+        self.ready = self.blocked = 0             # of those: every callee gold / some callee not gold yet
+        self._graph = {}                          # entry -> (unit mtime, [entries it calls by name])
         self.refilling = False
         self.servers = []
         self.stop = False
@@ -547,12 +553,35 @@ class Lane:
                                                            up=s.get('up'), slots=s['slots'],
                                                            **self.by_server.get(s['name'], {}))
                                                       for s in self.servers],
-                   'waiting': self.waiting, 'in_flight': len(self.flight), 'inbox': inbox,
+                   'waiting': self.waiting, 'ready': self.ready, 'blocked': self.blocked,
+                   'in_flight': len(self.flight), 'inbox': inbox,
                    'judges': self.cfg['judges'], 'judges_alive': judges_alive,
                    'repaired': len(load_json(AI_UNITS, {})), 'finishing': self.stop}
         save_json(STATUS, doc)
 
     # ---- what to work on
+    def call_graph(self, us):
+        """entry -> entries it calls by name (an #include of another unit's header). Read once per unit text."""
+        by_header = dict((os.path.basename(p)[:-2] + '.h', e) for e, p in us.items())
+        out = {}
+        for e, p in us.items():
+            try:
+                mt = os.path.getmtime(p)
+            except OSError:
+                continue
+            hit = self._graph.get(e)
+            if hit is None or hit[0] != mt:
+                try:
+                    with open(p, encoding='utf-8', errors='replace') as fh:
+                        head = fh.read(6000)
+                except OSError:
+                    continue
+                names = re.findall(r'(?m)^[ \t]*#[ \t]*include[ \t]*"([^"]+_[0-9a-f]{8}\.h)"', head)
+                hit = (mt, sorted(set(by_header[n] for n in names if n in by_header and by_header[n] != e)))
+                self._graph[e] = hit
+            out[e] = hit[1]
+        return out
+
     def refill(self):
         """Failed units with a FAIL line newer than the unit's text, best first."""
         store = load_json(STORE, {})
@@ -560,9 +589,18 @@ class Lane:
         us = units(refresh=True)
         maxb, maxn = int(self.cfg['max_unit_bytes']), int(self.cfg['max_attempts'])
         cands = {}
-        for e, (t_raw, raw) in raws.items():
-            v = store.get(e) or {}
-            if v.get('tier') not in ('fail', 'noisy') or v.get('why') not in REPAIRABLE:
+        gold = set(e for e, v in store.items() if (v or {}).get('tier') == 'gold')
+        gold |= set(e for e, r in raws.items() if r[2] == 'gold')        # judged gold since the last merge
+        graph = self.call_graph(us)
+        waiting_on = {}                 # entry -> how many units that are not gold call it
+        for caller, callees in graph.items():
+            if caller not in gold:
+                for c in callees:
+                    waiting_on[c] = waiting_on.get(c, 0) + 1
+        n_ready = n_blocked = 0
+        for e, (t_raw, raw, r_tier, r_why) in raws.items():
+            v = {'tier': r_tier, 'why': r_why}
+            if 'COWDIFF PASS' in raw[:40] or r_tier not in ('fail', 'noisy') or r_why not in REPAIRABLE:
                 continue
             up = us.get(e)
             if not up:
@@ -577,7 +615,14 @@ class Lane:
             if row.get('mtime') == int(st.st_mtime) and (row.get('res') in ('gold', 'nochange')
                                                            or row.get('n', 0) >= maxn):
                 continue                                         # this text has its answer, or was asked enough
-            cands.setdefault(v['why'], []).append((st.st_size, e, raw, int(st.st_mtime)))
+            unproven = sorted(c for c in graph.get(e, ()) if c not in gold)
+            if unproven:
+                n_blocked += 1
+            else:
+                n_ready += 1
+            # ready before blocked; then the unit most callers wait on; then the smallest
+            cands.setdefault(v['why'], []).append(((1 if unproven else 0, -min(waiting_on.get(e, 0), 99),
+                                                    st.st_size), e, raw, int(st.st_mtime), unproven))
         order = []
         for why in cands:
             cands[why].sort()
@@ -596,9 +641,14 @@ class Lane:
         for d in ('inbox', 'work'):             # candidates of a lane that ended are still waiting for a judge
             for _dp, _dd, fs in os.walk(os.path.join(LANE, d)):
                 held.update(f.split('.')[0] for f in fs if f.endswith('.json'))
+        # A unit that calls a function which is not proven yet fails for that function's reasons, and no edit to
+        # its own body fixes that: of the first 1,206 units a model answered, 14.7% of the ready ones were repaired
+        # and 2.7% of the blocked ones. Every ready unit goes before any blocked one.
+        order.sort(key=lambda x: x[1][0])                        # stable: keeps the per-reason mix inside each half
         with self.lock:
             self.queue = [x for x in order if x[2] not in self.flight and x[2] not in held]
             self.waiting = len(self.queue)
+            self.ready, self.blocked = n_ready, n_blocked
             self.queue_at = time.time()
 
     def next_job(self):
@@ -615,12 +665,12 @@ class Lane:
                 self.refilling = False
         with self.lock:
             while self.queue:
-                why, _size, e, raw, mtime = self.queue.pop(0)
+                why, _key, e, raw, mtime, unproven = self.queue.pop(0)
                 if e in self.flight:
                     continue
                 self.flight.add(e)
                 self.waiting = len(self.queue)
-                return {'entry': e, 'why': why, 'raw': raw, 'mtime': mtime}
+                return {'entry': e, 'why': why, 'raw': raw, 'mtime': mtime, 'unproven': unproven}
         return None
 
     def done(self, e, res, why, mtime=None, note=None, attempt=True):
@@ -659,9 +709,20 @@ class Lane:
         proto = prototype(up)
         name = os.path.basename(up)[:-11]
         hist = list((self.rows.get(e) or {}).get('hist') or [])
+        evidence = decode_raw(job['raw'])
+        unproven = job.get('unproven') or []
+        if unproven:
+            us = units()
+            names = ['%s (0x%s)' % (os.path.basename(us[c])[:-11], c) for c in unproven[:6] if c in us]
+            evidence += ('\nfunctions UNIT calls that are NOT proven yet and may themselves be wrong: %s. A fault or '
+                         'a difference that happens inside one of them cannot be fixed in UNIT: answer NOCHANGE '
+                         'and name it.' % ', '.join(names))
+        elif '#include "' in unit.split('{')[0].split('\n', 3)[-1]:
+            evidence += ('\nevery function UNIT calls is already proven correct, so the difference comes from '
+                         "UNIT's own body, its parameters, or SHIM.")
         messages = [{'role': 'system', 'content': SYSTEM},
                     {'role': 'user', 'content': user_message(e, name, unit, lift, shim_for_prompt(e),
-                                                             decode_raw(job['raw']), hist)}]
+                                                             evidence, hist)}]
         n = (self.rows.get(e) or {}).get('n', 0)
         cand, reason = None, ''
         for turn in range(2):                   # one free correction when the answer fails OUR checks
@@ -796,6 +857,12 @@ class Lane:
     def run(self):
         for d in ('inbox', 'results', 'cand', 'work'):
             os.makedirs(os.path.join(LANE, d), exist_ok=True)
+        sys.path.insert(0, HERE)
+        import pnx_lock                                          # noqa: E402
+        if not pnx_lock.take(os.path.join(LANE, 'lane.lock')):
+            say('another repair lane holds the lock (pid %s) - this one ends'
+                % (pnx_lock.holder(os.path.join(LANE, 'lane.lock')) or '?'))
+            return 0
         if os.path.isfile(STOP):
             os.remove(STOP)
         # a job a judge had claimed when the last lane ended goes back in the line
@@ -807,6 +874,7 @@ class Lane:
         say('repair lane: %d server(s), %d CPU trial judge(s), key %s'
             % (len(self.servers), int(self.cfg['judges']), 'set' if self.key else 'EMPTY'))
         judges = {}
+        spawned = {}                              # slot -> when its judge was last started
         threads = []
         for s in self.servers:
             for k in range(int(s.get('slots') or 1)):
@@ -834,9 +902,14 @@ class Lane:
             for i in range(int(self.cfg['judges'])):
                 p = judges.get(i)
                 if p is not None and p.poll() is not None:
+                    if p.poll() == 17 and time.time() - spawned.get(i, 0) < 3600:
+                        # its slot is held by a judge an earlier lane left running; that one leaves when it has
+                        # been idle or is 30 minutes old. Until then the slot is taken: try again in a minute.
+                        spawned[i] = time.time() + 40
                     judges.pop(i)
                     p = None
-                if p is None and i < want and not self.stop:
+                if p is None and i < want and not self.stop and time.time() - spawned.get(i, 0) >= 20:
+                    spawned[i] = time.time()
                     log = open(os.path.join(LANE, 'judge%d.log' % i), 'a', encoding='utf-8')
                     judges[i] = subprocess.Popen([sys.executable, os.path.abspath(__file__), 'judge-worker', str(i)],
                                                  cwd=ROOT, stdout=log, stderr=subprocess.STDOUT,
@@ -979,7 +1052,17 @@ def install(JN, Q, job, cand_text, verdict):
         save_json(SLOT_STORE, slot)
         owned = load_json(AI_UNITS, {})
         hdr = read_text(unit[:-2] + '.h').replace('\r\n', '\n')
-        owned[e] = {'sha': _file_sha(unit), 'hsha': sha1(hdr),
+        # the headers of the functions it calls, as they are now: the repair was proven against THESE parameter
+        # lists, and a render that changes one of them has to write this unit again (tools/nativeize.py)
+        inc = {}
+        for hn in re.findall(r'(?m)^[ \t]*#[ \t]*include[ \t]*"([^"]+_[0-9a-f]{8}\.h)"', cand_text):
+            if hn == os.path.basename(unit)[:-2] + '.h':
+                continue
+            for dp, _d, fs in os.walk(NATIVE):
+                if hn in fs:
+                    inc[hn] = sha1(read_text(os.path.join(dp, hn)).replace('\r\n', '\n'))
+                    break
+        owned[e] = {'sha': _file_sha(unit), 'hsha': sha1(hdr), 'inc': inc,
                     'file': os.path.relpath(unit, ROOT).replace('\\', '/'),
                     'model': job.get('model'), 'ts': now(), 'was': job['why'], 'attempt': job.get('n', 0) + 1}
         save_json(AI_UNITS, owned)

@@ -19,10 +19,11 @@ uint32_t CDynamicOutputPin_DeliverBeginFlush(unsigned char *self, uint32_t eax, 
     *out_esi = entry_esi;
 
     /* 10264873: jmp 0x102632b0  (tail call; target is thiscall/cdecl with no stack args) */
-    *out_eax = (uint32_t)(uintptr_t)(CBaseOutputPin_DeliverBeginFlush(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (pnx_esp - 0x4u), &pnx_callee_eax));
+    pnx_callee_eax = (uint32_t)(uintptr_t)(CBaseOutputPin_DeliverBeginFlush(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (pnx_esp - 0x4u), &pnx_callee_eax));
 
     /* The final eax/edx are whatever the tail-callee leaves. */
+    *out_eax = pnx_callee_eax;
     *out_edx = edx;
-    return eax;
+    return pnx_callee_eax;
     return 0u;
 }

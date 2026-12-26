@@ -48,6 +48,14 @@ WORKER = (os.environ.get('XWORKER') or '').strip()
 if WORKER != '':
     WDIR = os.path.join(ROOT, 'build', 'drain230', 'w%s' % WORKER)
     os.makedirs(WDIR, exist_ok=True)
+    # ONE process per slot, held by the operating system (tools/pnx_lock.py says why). Before anything in the slot
+    # is touched: the first thing a second process would do is refresh the shim copy the first one compiles from.
+    sys.path.insert(0, os.path.join(ROOT, 'tools'))
+    import pnx_lock as _pnx_lock                                 # noqa: E402
+    if not _pnx_lock.take(os.path.join(WDIR, 'slot.lock')):
+        print('slot w%s is held by another live process (pid %s) - this one leaves, nothing was touched'
+              % (WORKER, _pnx_lock.holder(os.path.join(WDIR, 'slot.lock')) or '?'), flush=True)
+        sys.exit(_pnx_lock.BUSY)
     STORE = os.path.join(WDIR, 'verdicts_x86.json')
     MIRROR = os.path.join(WDIR, 'mirror.json')
     X64 = os.path.join(ROOT, 'build', 'judge', 'verdicts.json')     # read only; the counted x64 store
@@ -378,6 +386,34 @@ def is_current(JN, e, v, cfp_on=True):
     return cur
 
 
+def blocked(JN, have, e):
+    """True when row e links a callee that is not gold in `have`.
+
+    Measured on main 3d925e381, the 3,836 rows judged in the engine's first two hours:
+        calls nothing               750 rows   81.1% gold
+        every callee gold           730 rows   58.8% gold
+        some callee not gold      2,356 rows   16.9% gold   (772 of them `fault`: the callee's own failure)
+    A unit runs its callees for real, so it cannot pass before they do. Asked first, a blocked row costs a
+    judge run now and another when its callee is fixed."""
+    try:
+        for c in (JN.callees_of_235(e) or ()):
+            if c != e and (have.get(c) or {}).get('tier') != 'gold':
+                return True
+    except Exception:                              # noqa: BLE001 - doubt does not hold a row back
+        pass
+    return False
+
+
+def ready_first(JN, have, rows):
+    """The same rows, those that can pass now first; the given order is kept inside each half. A row that is
+    gold in the store stays in the first half whatever it calls: a stale gold is re-proved before anything else."""
+    first, later = [], []
+    for e in rows:
+        v = have.get(e) or {}
+        (later if v.get('tier') != 'gold' and blocked(JN, have, e) else first).append(e)
+    return first + later
+
+
 def changed_since(JN, e, when):
     """Did any file row e is judged from (its unit, header, shim, and those of its callees) change after `when`?"""
     try:
@@ -446,7 +482,14 @@ def pool(have):
             rows.append(e)
         sizes = unit_sizes()
         rows.sort(key=lambda e: (sizes.get(e, 0), e))
-        print('  calls: %d calling units hold a verdict older than their code' % len(rows), flush=True)
+        n_all = len(rows)
+        if (os.environ.get('PNX_READY_FIRST') or '1').strip().lower() in ('1', 'on', 'yes', 'true'):
+            n_later = sum(1 for e in rows if blocked(_J, have, e))
+            rows = ready_first(_J, have, rows)
+            print('  calls: %d calling units hold a verdict older than their code; %d can pass now and go first, '
+                  '%d wait on a callee that is not gold yet' % (n_all, n_all - n_later, n_later), flush=True)
+        else:
+            print('  calls: %d calling units hold a verdict older than their code' % n_all, flush=True)
         return rows
     if mode == 'stale':
         # PASS 220: the goal is that judged gold is the REAL number. A gold row whose bytes moved since it was

@@ -575,6 +575,15 @@
   "ts": "2026-12-26T14:02:10",
   "was": "eax"
  },
+ "100f12c0": {
+  "attempt": 1,
+  "file": "src/native/free/POL_ComIdlePreCreateFunc_100f12c0.c",
+  "hsha": "30bbba6ca138dad2009249f6ba870d45ded6bc4b",
+  "model": "flash",
+  "sha": "1579d29651ea4feda76e7b9a3c416056626fbb91",
+  "ts": "2026-12-26T18:03:15",
+  "was": "eax"
+ },
  "100f4eb0": {
   "attempt": 1,
   "file": "src/native/free/FFMsg_MsgOperation__PMsg_CreateMessage_shared_step_100f4eb0.c",
@@ -1466,6 +1475,15 @@
   "ts": "2026-12-26T17:35:23",
   "was": "memory"
  },
+ "1024c190": {
+  "attempt": 1,
+  "file": "src/native/free/sound_thread_proc_inner_step_inner_step_1024c190.c",
+  "hsha": "8b9cf1d8e3d2c5572e02c82fa93b942e986899e4",
+  "model": "flash",
+  "sha": "febdb2c2989ea3c4fbe93f1628ae099453f4237e",
+  "ts": "2026-12-26T17:58:43",
+  "was": "call args"
+ },
  "102520f0": {
   "attempt": 1,
   "file": "src/native/free/StMemWindowProcess_inner_step_a_102520f0.c",
@@ -1519,6 +1537,15 @@
   "sha": "414fd744e85c31ec6b58c0b8baa98cef65cb40a5",
   "ts": "2026-12-26T17:46:59",
   "was": "call args"
+ },
+ "10264860": {
+  "attempt": 1,
+  "file": "src/native/free/CDynamicOutputPin_DeliverBeginFlush_10264860.c",
+  "hsha": "cbbda648c9f4e34d8cadb9385f54f668c8c380b2",
+  "model": "qwen4",
+  "sha": "1d77a148f6848eeb3f2c18bfe1d6a2a6e1310d1f",
+  "ts": "2026-12-26T17:54:55",
+  "was": "eax"
  },
  "10266d20": {
   "attempt": 1,

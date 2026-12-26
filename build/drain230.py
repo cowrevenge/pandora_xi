@@ -393,6 +393,9 @@ def _snapshot_261():
 
 
 FIRST = {}                                       # i -> (first row, chunk size) of worker i's last relaunch
+SLOT_BUSY = 17                                   # tools/pnx_lock.BUSY: the worker's slot was held, it left
+BUSY_AT, BUSY_SAID = {}, set()
+PAUSED_SLOTS = set()                             # slots whose worker was ended by --pause, not by a row
 ASIDE = set()                                    # rows that killed a worker twice while asked alone
 POPENS = {}                                      # i -> subprocess.Popen, so liveness never touches the OS API
 
@@ -421,6 +424,19 @@ def _win_alive(pid):
         return bool(ok) and code.value == STILL_ACTIVE
     except Exception:                                            # noqa: BLE001
         return True                       # unknowable => assume alive; a false 'dead' relaunches and double-asks
+
+
+def _end_tree(pid):
+    """End a process and everything it started (the compiler or the harness it is waiting on)."""
+    try:
+        if os.name == 'nt':
+            subprocess.run(['taskkill', '/PID', str(int(pid)), '/T', '/F'], capture_output=True, timeout=60,
+                           creationflags=NOWIN)
+        else:
+            os.kill(int(pid), 15)
+        return True
+    except Exception:                                            # noqa: BLE001
+        return False
 
 
 def alive(i):
@@ -465,6 +481,12 @@ def supervisor(n, budget, chunk, minutes):
     other = running_supervisor()
     if other:
         print('drain230: supervisor %d is already running - this one ends' % other, flush=True)
+        return 0
+    sys.path.insert(0, os.path.join(ROOT, 'tools'))
+    import pnx_lock                                              # noqa: E402
+    if not pnx_lock.take(os.path.join(WORKDIR, 'supervisor.lock')):
+        print('drain230: another supervisor holds the lock (pid %s) - this one ends'
+              % (pnx_lock.holder(os.path.join(WORKDIR, 'supervisor.lock')) or '?'), flush=True)
         return 0
     json.dump({'pid': os.getpid()}, open(SUP_PID, 'w', encoding='utf-8'))
     # Say who is here BEFORE the plan is made (the plan reads every unit and takes minutes), and keep saying it
@@ -521,6 +543,7 @@ def supervisor(n, budget, chunk, minutes):
         time.sleep(20)
         _beat()
         if os.path.isfile(PAUSE) and not os.path.isfile(FINISH):
+            PAUSED_SLOTS.update(range(n))
             # a full build or a release is running: do NOT relaunch, or --pause is a message and not a switch
             if time.time() - last >= 120:
                 print('  paused (drain.pause): workers left down', flush=True)
@@ -644,9 +667,24 @@ def _remaining(i, own=True):
     the shared plan instead."""
     have = newest_rows()
     _p = POPENS.get(i)
-    # a worker that ran out of budget leaves with 0; one ended by --pause leaves with 15 (os.kill(pid, 15) is
-    # TerminateProcess with that exit code on Windows, SIGTERM elsewhere). Neither was killed by a row.
-    died = _p is not None and _p.poll() not in (None, 0, 15, -15)
+    _rc = _p.poll() if _p is not None else None
+    if _rc == SLOT_BUSY:
+        # the worker found its slot held by another live process and left without touching anything. That process
+        # is a worker this supervisor does not know (it outlived a pause or a restart). It ends by itself when its
+        # launch budget is over; until then this slot is simply taken. Look again in a minute, launch nothing.
+        if time.time() - BUSY_AT.get(i, 0) < 60:
+            return None
+        BUSY_AT[i] = time.time()
+        if i not in BUSY_SAID:
+            BUSY_SAID.add(i)
+            print('  worker %d: its slot is held by a process from before a pause or restart - waiting for that '
+                  'one to finish its launch' % i, flush=True)
+    elif i in BUSY_SAID:
+        BUSY_SAID.discard(i)
+    # a worker that ran out of budget leaves with 0; one ended by --pause was killed and may leave with anything.
+    # Neither was killed by a row.
+    died = _rc not in (None, 0, 15, -15, SLOT_BUSY) and i not in PAUSED_SLOTS
+    PAUSED_SLOTS.discard(i)
     src = os.path.join(WORKDIR, 'pool_w%d.json' % i)
     rows = []
     if own and os.path.isfile(src):
@@ -656,6 +694,11 @@ def _remaining(i, own=True):
         # PASS 234: the workers' own predicate, so a re-slice cannot drop a no-answer the store still holds.
         _t = plan_started()
         rows = [e for e in json.load(open(src, encoding='utf-8')) if _Q.due(have, e, _t) and e not in ASIDE]
+        if rows and (os.environ.get('PNX_READY_FIRST') or '1').strip().lower() in ('1', 'on', 'yes', 'true'):
+            # every relaunch sorts again with what is gold NOW: a row whose callee went gold in the last launch
+            # moves up, one whose callee is still failing keeps waiting
+            import judge_native as _JN1
+            rows = _Q.ready_first(_JN1, have, rows)
     if not own:
         # PASS 234: the worker's own pool ran dry. Before, this returned None and the supervisor left a core idle
         # while another pool still held thousands of rows; now it draws from the shared plan.
@@ -761,15 +804,26 @@ def main():
         return 0
     if cmd == '--pause':
         open(PAUSE, 'w').write('paused at %s\n' % time.strftime('%Y-%m-%dT%H:%M:%S'))
-        for i in range(n):
-            fp = os.path.join(WORKDIR, 'w%d.json' % i)
-            if os.path.isfile(fp):
-                try:
-                    pid = json.load(open(fp, encoding='utf-8'))['pid']
-                    os.kill(pid, 15)
-                except Exception:                                # noqa: BLE001
-                    pass
-        print('paused; kill my own worker pids if any remain')
+        # A venv python on Windows is a launcher with the real interpreter as its child, and the pid on file is
+        # the launcher's. os.kill ended the launcher only: the worker ran on with nobody watching it, and the
+        # relaunch after --resume put a second worker in its slot. End the whole tree, and the pid the worker
+        # itself wrote beside its slot lock, so a worker that already lost its launcher is ended too.
+        sys.path.insert(0, os.path.join(ROOT, 'tools'))
+        import pnx_lock                                          # noqa: E402
+        ended = 0
+        for i in range(64):
+            pids = set()
+            try:
+                pids.add(int(json.load(open(os.path.join(WORKDIR, 'w%d.json' % i), encoding='utf-8'))['pid']))
+            except Exception:                                    # noqa: BLE001
+                pass
+            real = pnx_lock.holder(os.path.join(WORKDIR, 'w%d' % i, 'slot.lock'))
+            if real:
+                pids.add(real)
+            for pid in pids:
+                if _win_alive(pid) and _end_tree(pid):
+                    ended += 1
+        print('paused: %d worker process tree(s) ended; the supervisor launches nothing until --resume' % ended)
         return 0
     if cmd == '--resume':
         if os.path.isfile(PAUSE):

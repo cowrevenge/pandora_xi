@@ -19,7 +19,7 @@ void POL_ComIdlePreCreateFunc(uint32_t param_1, uint32_t param_2, uint32_t param
       if (cVar1 == '\0') {
         *out_eax = (uint32_t)(0); return;
       }
-      uVar2 = (NetCellFont_AllocRecord(param_1, param_2, param_3, param_4, &pnx_callee_eax), 0u);
-      *out_eax = (uint32_t)(uVar2); return;
+      NetCellFont_AllocRecord(param_1, param_2, param_3, param_4, out_eax);
+      return;
 /* COW_LIFTED END */
 }

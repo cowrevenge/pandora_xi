@@ -386,10 +386,27 @@ def engine_rows(eng, age, wanted, watt=None):
     if tot > 0:
         cl, ln, lk = float(tm.get('cl') or 0), float(tm.get('link') or 0), float(tm.get('lock') or 0)
         sy = float(tm.get('syntax') or 0)
-        rows.append(('  judge time, last hour', '%d calls' % int(tm.get('calls') or 0),
-                     'syntax %d%% | compile %d%% | link %d%% | lock %d%% | run %d%% | control runs %d%% of it all'
-                     % (100 * sy / tot, 100 * cl / tot, 100 * ln / tot, 100 * lk / tot,
-                        100 * max(0.0, tot - sy - cl - ln - lk) / tot, 100 * float(tm.get('control') or 0) / tot)))
+        if tm.get('split'):
+            # the harness run is timed on its own: what is left over is python, not "running tests"
+            rn, sf = float(tm.get('run') or 0), float(tm.get('self') or 0)
+            rows.append(('  judge time, last hour', '%d calls' % int(tm.get('calls') or 0),
+                         'harness run %d%% | self control %d%% | syntax %d%% | compile %d%% | link %d%% | lock %d%% '
+                         '| python %d%%   (sabotage controls are %d%% of it all)'
+                         % (100 * rn / tot, 100 * sf / tot, 100 * sy / tot, 100 * cl / tot, 100 * ln / tot,
+                            100 * lk / tot, 100 * max(0.0, tot - rn - sf - sy - cl - ln - lk) / tot,
+                            100 * float(tm.get('control') or 0) / tot)))
+        else:
+            rows.append(('  judge time, last hour', '%d calls' % int(tm.get('calls') or 0),
+                         'syntax %d%% | compile %d%% | link %d%% | lock %d%% | everything else %d%% | control runs '
+                         '%d%% of it all'
+                         % (100 * sy / tot, 100 * cl / tot, 100 * ln / tot, 100 * lk / tot,
+                            100 * max(0.0, tot - sy - cl - ln - lk) / tot,
+                            100 * float(tm.get('control') or 0) / tot)))
+        if eng.get('row_scale'):
+            rows.append(('  row time budget', 'x%g' % float(eng['row_scale']),
+                         '%s judge processes on %s cores (%s threads)'
+                         % (n((farm.get('provers') or 0) + (lane.get('trial_judges') or 0)), n(eng.get('cores')),
+                            n(eng.get('threads')))))
         rows.append(('  objects, last hour', '%s shared' % n(tm.get('shared')),
                      '%s compiled | shared cache %s' % (n(tm.get('compiled')), eng.get('cache') or '-')))
     can = eng.get('canary') or {}
@@ -404,7 +421,8 @@ def engine_rows(eng, age, wanted, watt=None):
                                             (', %.0f s each' % (float(s.get('secs') or 0) / calls)) if calls else '')))
     looked = sum(int(cnt.get(k) or 0) for k in ('nochange', 'rejected', 'sent'))
     rows.append(('  repair: units the model answered', '%d' % looked,
-                 '%s failed units with a FAIL line still waiting' % n(ls.get('waiting'))))
+                 '%s failed units still waiting: %s ready (every callee gold), %s wait on a callee'
+                 % (n(ls.get('waiting')), n(ls.get('ready')), n(ls.get('blocked')))))
     rows.append(('  repair: model said no change', n(cnt.get('nochange', 0)), 'reasons in notes/ai_opinions.jsonl'))
     rows.append(('  repair: edits refused before the judge', n(cnt.get('rejected', 0)), 'bad format, rule or compile'))
     rows.append(('  repair: edits sent to a CPU judge', n(cnt.get('sent', 0)),
@@ -487,7 +505,7 @@ class View:
         self.score.heading('p', text='percent / note')
         self.score.column('n', width=330, anchor='w', stretch=False)
         self.score.column('c', width=130, anchor='e', stretch=False)
-        self.score.column('p', width=680, anchor='e')
+        self.score.column('p', width=680, anchor='w')       # left: right-aligned text was cut off in a wide window
         nb.add(self.score, text='Scoreboard')
         logpane = tk.Frame(nb, bg='#161b22')
         self.log = tk.Text(logpane, bg='#161b22', fg='#e6edf3', font=('Consolas', 10),

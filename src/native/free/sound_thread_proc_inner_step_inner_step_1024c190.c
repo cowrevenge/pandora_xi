@@ -27,8 +27,8 @@ L_1024c1a8: ;
         {
             eax = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
             *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-            pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, 0x10388c18u + eax * 4u))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi + 4u));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
+            pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, 0x10388c18u + eax * 4u))), (uint32_t)(uintptr_t)(esi + 4u), edx, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi + 4u));
             t1 = (*out_edx);
             ecx = (XI_GLOBAL(uint32_t, 0x106690e8u));
             edx = t1;
