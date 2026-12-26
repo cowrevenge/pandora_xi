@@ -7,6 +7,6 @@ uint32_t XiFileImpl_return_const_1_wrapper(unsigned char *self)
 {
     uint32_t pnx_callee_eax = 0u;
 uint32_t new_ecx = xi_ld32(self + (4));
-    return (XiFileImpl_XiFileImpl_return_const_1(&pnx_callee_eax), 0u);
+    return (XiFileImpl_XiFileImpl_return_const_1(&pnx_callee_eax), pnx_callee_eax);
     return 0u;
 }

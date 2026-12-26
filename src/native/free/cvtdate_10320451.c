@@ -32,7 +32,9 @@ uint32_t eax;
     else
     {
         ebx = arg_0xc;
+        xi_st32(XI_PTR(unsigned char *, pnx_sp0_src + 0xcu), (uint32_t)(ebx));
         arg_0xc = (uint32_t)(ebx);
+        xi_st32(XI_PTR(unsigned char *, pnx_sp0_src + 0xcu), (uint32_t)(arg_0xc & 3u));
         arg_0xc = (uint32_t)(arg_0xc & 3u);
         if ((arg_0xc & 3u) != 0u)
         {

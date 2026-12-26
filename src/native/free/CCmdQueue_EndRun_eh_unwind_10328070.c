@@ -5,6 +5,7 @@
 
 uint32_t CCmdQueue_EndRun_eh_unwind(uint32_t in_eax, uint32_t in_ebp, uint32_t in_edx, uint32_t *out_eax)
 {
-return (CCritSec_Unlock(XI_CAST(unsigned char *, in_ebp - 0x10u)), *out_eax);
+    CCritSec_Unlock(XI_CAST(unsigned char *, in_ebp - 0x10u));
+    *out_eax = 0u;
     return 0u;
 }

@@ -6,6 +6,6 @@
 uint32_t Input_logic_small(uint32_t arg)
 {
     uint32_t pnx_callee_eax = 0u;
-return (FsKeyboard_isCtrlDown(0x104E1C40u, arg, &pnx_callee_eax), 0u);
+return (FsKeyboard_isCtrlDown(0x104E1C40u, arg, &pnx_callee_eax), pnx_callee_eax);
     return 0u;
 }

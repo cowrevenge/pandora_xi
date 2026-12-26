@@ -1,0 +1,74 @@
+{
+ "10008870": {
+  "attempt": 1,
+  "file": "src/native/free/Input_logic_small_10008870.c",
+  "hsha": "0a395377c37b153109a1d23ca1c730dd8862582a",
+  "model": "qwen4",
+  "sha": "2044e15948c958c788e2238f53ef1ebd7bfc7d2d",
+  "ts": "2026-12-26T12:19:04",
+  "was": "eax"
+ },
+ "1000d2f0": {
+  "attempt": 1,
+  "file": "src/native/free/forward_to_ByteSwap_Swap16_stub_1000d2f0.c",
+  "hsha": "c0f62dc93b71b88bede6ea3a6b559557aeb31d97",
+  "model": "qwen4",
+  "sha": "ff534755b6dbd417ecf48360e2609f5596205d84",
+  "ts": "2026-12-26T12:17:24",
+  "was": "eax"
+ },
+ "1010a4d0": {
+  "attempt": 1,
+  "file": "src/native/free/FDtBrowser_CurNode_1010a4d0.c",
+  "hsha": "74f0b9c9f7d28561bcf6b022ac939f7e9ee991f6",
+  "model": "flash",
+  "sha": "efad9cdbddd32a1c3dfa5acdef829b717dc53441",
+  "ts": "2026-12-26T12:21:16",
+  "was": "eax"
+ },
+ "10181570": {
+  "attempt": 1,
+  "file": "src/native/free/forward_to_game_get_member_indirect_stub_10181570.c",
+  "hsha": "01c42ef09382d14ddcd0dbaee5c9399f203f7a72",
+  "model": "qwen4",
+  "sha": "b1df280dc44dce65792dabe223f77c14d4d3b0ce",
+  "ts": "2026-12-26T12:19:51",
+  "was": "eax"
+ },
+ "101c4cb0": {
+  "attempt": 1,
+  "file": "src/native/free/XiFileImpl_return_const_1_wrapper_101c4cb0.c",
+  "hsha": "a4ad4057d79b03399ceb748dc864322a73357a79",
+  "model": "qwen4",
+  "sha": "cef40cb043154b7b1ce55b2082081d0afada7729",
+  "ts": "2026-12-26T12:17:36",
+  "was": "eax"
+ },
+ "1031d2ab": {
+  "attempt": 1,
+  "file": "src/native/free/free_msize_fragment_b_1031d2ab_1031d2ab.c",
+  "hsha": "80ba9485744dabb86aae2488279f3c636e92c6a7",
+  "model": "flash",
+  "sha": "96779848661fea4b5ed41cf78d7d1a949006657f",
+  "ts": "2026-12-26T12:20:39",
+  "was": "fault"
+ },
+ "10320451": {
+  "attempt": 1,
+  "file": "src/native/free/cvtdate_10320451.c",
+  "hsha": "f795cadf9c32ad523ea13c2b87ffe06ba901225f",
+  "model": "qwen4",
+  "sha": "41e7b61f1093f91a820aa210c618dd44cca5029e",
+  "ts": "2026-12-26T12:22:51",
+  "was": "memory"
+ },
+ "10328070": {
+  "attempt": 1,
+  "file": "src/native/free/CCmdQueue_EndRun_eh_unwind_10328070.c",
+  "hsha": "19de009297df0d28a99060b8407dd15e85dac0f1",
+  "model": "flash",
+  "sha": "3b618db81097a98a6b2645e1c1ed241cf7548f4f",
+  "ts": "2026-12-26T12:18:48",
+  "was": "eax"
+ }
+}

@@ -6,6 +6,6 @@
 uint32_t forward_to_ByteSwap_Swap16_stub(uint32_t param_1)
 {
     uint32_t pnx_callee_eax = 0u;
-return (ByteSwap_Swap16(param_1, &pnx_callee_eax), 0u);
+return (ByteSwap_Swap16(param_1, &pnx_callee_eax), pnx_callee_eax);
     return 0u;
 }

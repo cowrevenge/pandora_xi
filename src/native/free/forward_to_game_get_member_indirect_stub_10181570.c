@@ -6,6 +6,7 @@
 uint32_t forward_to_game_get_member_indirect_stub(unsigned char *self)
 {
     uint32_t pnx_callee_eax = 0u;
-return (uint32_t)(uintptr_t)((game_get_member_indirect((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34330u), &pnx_callee_eax), 0u));
+    game_get_member_indirect((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34330u), &pnx_callee_eax);
+    return pnx_callee_eax;
     return 0u;
 }

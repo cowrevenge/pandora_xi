@@ -7,7 +7,7 @@ uint32_t free_msize_fragment_b_1031d2ab(uint32_t *ebp, uint32_t *out_esi)
 {
     uint32_t pnx_callee_eax = 0u;
     uint32_t pnx_callee_edx = 0u;
-*out_esi = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(ebp) + 32u)));
+*out_esi = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(ebp) - 32u)));
     return free_unlock_1031d077(9u, &pnx_callee_eax, &pnx_callee_edx);
     return 0u;
 }
