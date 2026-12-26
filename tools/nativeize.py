@@ -11061,6 +11061,40 @@ def save_registry(reg):
     json.dump(reg, open(REGISTRY, 'w'), indent=1, sort_keys=True)
 
 
+_AI_UNITS = None
+
+
+def _repaired_unit_stays(entry, path, header):
+    """True when the file at `path` is a repaired unit the 32-bit judge proved (tools/pnx_ai.py installed it and
+    listed it in notes/ai_units.json) and this render still emits the prototype it was proved with.
+
+    Without this a render writes the generator's text over every repaired unit and the gold goes with it. The
+    repair is dropped, and the generator's text written, as soon as either stops being true: the file is no
+    longer the text that was installed, or the header changed (callers now pass something else).
+    PNX_KEEP_REPAIRS=0 restores the unconditional write.
+    """
+    global _AI_UNITS
+    if (os.environ.get('PNX_KEEP_REPAIRS') or '1').strip().lower() in ('0', 'off', 'no', 'false'):
+        return False
+    if _AI_UNITS is None:
+        try:
+            _AI_UNITS = json.load(open(os.path.join(ROOT, 'notes', 'ai_units.json'), encoding='utf-8'))
+        except (OSError, ValueError):
+            _AI_UNITS = {}
+    rec = _AI_UNITS.get(entry)
+    if not isinstance(rec, dict):
+        return False
+    try:
+        import hashlib as _hl
+        with open(path, 'rb') as fh:
+            if _hl.sha1(fh.read()).hexdigest() != rec.get('sha'):
+                return False
+        # line endings out: this text is LF, the header on disk is whatever the platform's text mode wrote
+        return _hl.sha1(header.replace('\r\n', '\n').encode('utf-8')).hexdigest() == rec.get('hsha')
+    except OSError:
+        return False
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--class', dest='cls', help='only this class')
@@ -11098,6 +11132,7 @@ def main():
     os.makedirs(JUDGE_SRC, exist_ok=True)
     registry = load_registry()          # so a call can target a unit we made native on an earlier pass
     done, refusals = 0, []
+    kept_repairs = 0
     touched = set()                           # entries this run considered; see _write_report
     for fn in sorted(os.listdir(LIFTED)):
         m = re.fullmatch(r'cow_([0-9a-f]{8})\.c', fn)
@@ -11139,7 +11174,10 @@ def main():
         fname = re.search(r'(?:uint32_t|void)\s+(\w+)\(', native).group(1)
         stem = '%s_%s' % (fname, e)           # must match the #include emitted above
         open(os.path.join(outdir, '%s.h' % stem), 'w', encoding='utf-8').write(header)
-        open(os.path.join(outdir, '%s.c' % stem), 'w', encoding='utf-8').write(native)
+        if _repaired_unit_stays(e, os.path.join(outdir, '%s.c' % stem), header):
+            kept_repairs += 1                   # judged gold with this prototype: the render does not undo it
+        else:
+            open(os.path.join(outdir, '%s.c' % stem), 'w', encoding='utf-8').write(native)
         open(os.path.join(JUDGE_SRC, 'cow_%s.c' % e), 'w', encoding='utf-8').write(shim)
         if sig:
             registry[e] = sig
@@ -11181,6 +11219,8 @@ def main():
     _n_ref = _write_report(REFUSALS, ['entry', 'class', 'why'], refusals)
     by = collections.Counter(r[2].split(' ')[0] + ' ' + r[2].split(' ')[1] for r in refusals)
     print('native units written : %d  -> src/native/' % done)
+    if kept_repairs:
+        print('repaired units kept  : %d  (notes/ai_units.json: judged gold, same prototype)' % kept_repairs)
     print('refused              : %d  -> build/native_refusals.csv (%d rows kept in the census,'
           ' %s)' % (len(refusals), _n_ref, 'full run replaced it' if _full else 'merged'))
     for k, c in by.most_common(8):

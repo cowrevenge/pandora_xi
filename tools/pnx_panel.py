@@ -16,6 +16,16 @@ What it does: start / stop the pipeline, start / pause the farm, merge now, and 
 choice of source. Every button is a command you could type yourself; nothing is reset, stashed,
 rebased or force-pushed (RULES.md), and every child we start carries CREATE_NO_WINDOW so the
 golden rule (no windows near the user's game) survives even this window.
+
+THE ENGINE (tools/pnx_conductor.py) is the CPU farm and the GPU repair lane kept running by code.
+The panel reads the one small file it writes (build/engine/status.json) for every counter in the
+ENGINE block: provers alive, rows and gold booked in the last hour (counted by timestamp, not
+estimated), plan left, where the judges' time went, the GPU servers, the repair counts, the last
+push. `Start engine` / `Finish + stop engine` / `Push git now` are its three buttons. Finish asks:
+workers book the chunk they are on, model requests and trials in flight complete, one last push.
+While `Start engine` is the last thing asked, the panel starts the conductor again if it is gone.
+
+    python tools\\pnx_panel.py --selftest      read everything once, print it, open no window
 """
 import argparse
 import json
@@ -42,7 +52,7 @@ PIPE_RE = re.compile(r'campaign256|build256\.py|quarantine256|gen_seam_defs256')
 FARM_RE = re.compile(r'drain230|queue32')
 
 
-LOG_CHOICES = ('Pipeline log', 'Farm supervisor', 'Newest worker')
+LOG_CHOICES = ('Pipeline log', 'Farm supervisor', 'Newest worker', 'Engine', 'Repair lane', 'Drop output')
 
 
 def drops():
@@ -126,6 +136,11 @@ class Model:
         self._drops = []
         self._drops_at = 0.0
         self.polled_at = 0.0
+        self._store_key = None                   # (path, mtime, size) of the store the counts below came from
+        self._store_counts = (0, 0, 0)
+        self._procs = None
+        self._procs_at = 0.0
+        self._revive_at = 0.0
 
     def start(self):
         # poll on ITS OWN thread: a process list costs seconds (PowerShell), and it must never
@@ -149,7 +164,28 @@ class Model:
 
     def poll(self):
         repo = self.repo
-        procs = processes()
+        eng = {}
+        try:
+            eng = json.load(open(os.path.join(repo, 'build', 'engine', 'status.json'), encoding='utf-8'))
+        except (OSError, ValueError):
+            eng = {}
+        eng_age = (time.time() - float(eng.get('ts') or 0)) if eng else None
+        eng_live = eng_age is not None and eng_age < 90
+        wanted = os.path.isfile(os.path.join(repo, 'build', 'engine', 'WANTED'))
+        if wanted and not eng_live and time.time() - self._revive_at > 300:
+            # the user's last word was Start engine, and the conductor is gone: start it again (it refuses to run
+            # twice by itself)
+            self._revive_at = time.time()
+            try:
+                subprocess.Popen([PY, os.path.join(repo, 'tools', 'pnx_conductor.py'), 'start'], cwd=repo,
+                                 creationflags=NOWIN)
+            except OSError:
+                pass
+        # the process list costs a PowerShell start: every poll while the engine is down, once a minute while its
+        # own count is live
+        if not eng_live or time.time() - self._procs_at > 60:
+            self._procs, self._procs_at = processes(), time.time()
+        procs = self._procs
         pipe = farm = None
         if procs is not None:
             pipe = [p for p, c in procs if PIPE_RE.search(c)]
@@ -162,18 +198,28 @@ class Model:
         except (OSError, ValueError):
             pass
 
-        judged = gold = trusted = 0
+        # The store is 4.6 MB and the farm's merge replaces it: a reader that holds it open every four seconds
+        # is what made that replace fail. Read it only when it changed on disk.
+        judged, gold, trusted = self._store_counts
         for p in (os.path.join(repo, 'build', 'judge', 'verdicts_x86.json'),
                   os.path.join(repo, 'notes', 'judged_x86.json')):
             try:
-                s = json.load(open(p, encoding='utf-8'))
+                st = os.stat(p)
+            except OSError:
+                continue
+            key = (p, st.st_mtime, st.st_size)
+            if key != self._store_key:
+                try:
+                    with open(p, encoding='utf-8') as fh:
+                        s = json.load(fh)
+                except (OSError, ValueError):
+                    continue
                 judged = len(s)
                 gold = sum(1 for v in s.values() if (v or {}).get('tier') == 'gold')
                 trusted = sum(1 for v in s.values()
                               if (v or {}).get('tier') == 'gold' and v.get('verified'))
-                break
-            except (OSError, ValueError):
-                continue
+                self._store_key, self._store_counts = key, (judged, gold, trusted)
+            break
 
         # the honest denominator for judged/gold: the whole vendor set (the README counts against it).
         # units_total is NATIVE units on disk - every store row is registry-checked (drop_orphan_verdicts
@@ -213,7 +259,7 @@ class Model:
             sup_log = os.path.join(repo, 'build', 'drain230_supervisor.log')
         rate = ''
         for ln in reversed(tail(sup_log, 30)):
-            m = re.search(r'~(\d+) rows/hour', ln)
+            m = re.search(r'~(\d+) rows/hour', ln) or re.search(r'last hour: (\d+) rows booked', ln)
             if m:
                 rate = m.group(1) + '/h'
                 break
@@ -226,7 +272,7 @@ class Model:
 
         units = int(b.get('units_total') or 0)
         den = vendor_total or units                    # judged/gold share the README denominator
-        score = [
+        score = engine_rows(eng, eng_age, wanted) + [
             ('units native', '%s' % units, ''),
             ('compiled x64', '%s' % b.get('compiled_x64'), pct(int(b.get('compiled_x64') or 0), units)),
             ('compiled x86', '%s' % b.get('compiled_x86'), pct(int(b.get('compiled_x86') or 0), units)),
@@ -279,6 +325,11 @@ class Model:
                 last_push=(last_push[0] if last_push else '(no git)'),
                 stop_armed=os.path.isfile(os.path.join(repo, 'build', 'STOP256')),
                 score=score, drops=self.drops_cached(),
+                eng=eng, eng_age=eng_age, eng_live=eng_live, eng_wanted=wanted,
+                eng_tail=tail(os.path.join(repo, 'build', 'engine', 'conductor.log'), 14),
+                lane_tail=tail(os.path.join(repo, 'build', 'ai_lane', 'lane.log'), 14),
+                eng_log_age=age_of(os.path.join(repo, 'build', 'engine', 'conductor.log')),
+                lane_log_age=age_of(os.path.join(repo, 'build', 'ai_lane', 'lane.log')),
             )
 
     def worker_tail(self, repo):
@@ -295,6 +346,66 @@ class Model:
     def get(self):
         with self.lock:
             return dict(self.snap)
+
+
+def engine_rows(eng, age, wanted):
+    """The ENGINE block of the scoreboard, from build/engine/status.json. Every number here was counted by the
+    process that owns it; a number that process did not write shows as '-', never as a guess."""
+    def n(v):
+        return '-' if v is None else '%s' % v
+    if not eng:
+        return [('ENGINE', 'not started', 'press Start engine' if not wanted else 'starting...')]
+    live = age is not None and age < 90
+    farm, lane = eng.get('farm') or {}, eng.get('lane') or {}
+    fs, ls = farm.get('status') or {}, lane.get('status') or {}
+    cnt, tm, git = ls.get('count') or {}, eng.get('time') or {}, eng.get('git') or {}
+    rows = [('ENGINE', ('FINISHING' if eng.get('finishing') else 'RUNNING') if live else 'STOPPED',
+             ('status written %s ago' % ago(int(age))) + ((' | ' + eng['note']) if eng.get('note') else ''))]
+    rows.append(('  farm provers alive', '%s of %s' % (n(farm.get('provers')), n(fs.get('workers'))),
+                 'supervisor %s%s' % (farm.get('supervisor'),
+                                      ', %s row(s) set aside' % fs['set_aside'] if fs.get('set_aside') else '')))
+    rows.append(('  farm rows booked, last hour', n(fs.get('rows_hour')), 'counted by timestamp'))
+    rows.append(('  farm gold, last hour', n(fs.get('gold_hour')), ''))
+    eta = farm.get('eta_hours')
+    rows.append(('  farm plan left', n(fs.get('plan_left')),
+                 ('about %s h at this rate' % eta) if eta is not None else 'no rate yet'))
+    tot = float(tm.get('total') or 0)
+    if tot > 0:
+        cl, ln, lk = float(tm.get('cl') or 0), float(tm.get('link') or 0), float(tm.get('lock') or 0)
+        sy = float(tm.get('syntax') or 0)
+        rows.append(('  judge time, last hour', '%d calls' % int(tm.get('calls') or 0),
+                     'syntax %d%% | compile %d%% | link %d%% | lock %d%% | run %d%% | control runs %d%% of it all'
+                     % (100 * sy / tot, 100 * cl / tot, 100 * ln / tot, 100 * lk / tot,
+                        100 * max(0.0, tot - sy - cl - ln - lk) / tot, 100 * float(tm.get('control') or 0) / tot)))
+        rows.append(('  objects, last hour', '%s shared' % n(tm.get('shared')),
+                     '%s compiled | shared cache %s' % (n(tm.get('compiled')), eng.get('cache') or '-')))
+    can = eng.get('canary') or {}
+    if can:
+        on = can.get('on') or {}
+        rows.append(('  canary', 'skipped' if on.get('skipped') else '%s of %s gold' % (n(on.get('gold')), n(on.get('rows'))),
+                     (on.get('skipped') + ' | ' if on.get('skipped') else '') + 'shared cache %s' % can.get('cache')))
+    for s in ls.get('servers') or []:
+        calls = int(s.get('calls') or 0)
+        rows.append(('  GPU %s' % s.get('name'), 'UP' if s.get('up') else 'DOWN',
+                     '%s | %d answers%s' % (s.get('model') or '?', calls,
+                                            (', %.0f s each' % (float(s.get('secs') or 0) / calls)) if calls else '')))
+    looked = sum(int(cnt.get(k) or 0) for k in ('nochange', 'rejected', 'sent'))
+    rows.append(('  repair: units the model answered', '%d' % looked,
+                 '%s failed units with a FAIL line still waiting' % n(ls.get('waiting'))))
+    rows.append(('  repair: model said no change', n(cnt.get('nochange', 0)), 'reasons in notes/ai_opinions.jsonl'))
+    rows.append(('  repair: edits refused before the judge', n(cnt.get('rejected', 0)), 'bad format, rule or compile'))
+    rows.append(('  repair: edits sent to a CPU judge', n(cnt.get('sent', 0)),
+                 '%s waiting, %s of %s trial judges alive'
+                 % (n(ls.get('inbox')), n(lane.get('trial_judges')), n(ls.get('judges')))))
+    rows.append(('  repair: tested, still failing', n(int(cnt.get('failed', 0)) + int(cnt.get('machinery', 0))), ''))
+    rows.append(('  REPAIRED (gold, control passed, installed)', n(ls.get('repaired')), 'notes/ai_units.json'))
+    last = (git.get('last') or {})
+    rows.append(('  git', 'ahead %s' % n(git.get('ahead')),
+                 'last push try %s: %s%s | next in %s min'
+                 % (last.get('at') or 'never', 'pushed' if last.get('pushed') else 'NOT pushed',
+                    (' (' + last['note'] + ')') if last.get('note') else '', n(eng.get('next_push_in_min')))))
+    rows.append(('', '', ''))
+    return rows
 
 
 def head(v):
@@ -343,6 +454,13 @@ class View:
         self.btn(btns, 'Start farm', self.start_farm)
         self.btn(btns, 'Pause farm', self.pause_farm)
         self.btn(btns, 'Merge now', self.merge_now)
+        ebtns = tk.Frame(root, bg='#0d1117')
+        ebtns.pack(fill='x', padx=12, pady=(0, 6))
+        self.btn(ebtns, 'Start engine', self.start_engine)
+        self.btn(ebtns, 'Finish + stop engine', self.finish_engine)
+        self.btn(ebtns, 'Push git now', self.push_git)
+        self.engline = tk.Label(ebtns, text='', bg='#0d1117', fg='#8b949e', font=('Consolas', 10))
+        self.engline.pack(side='left', padx=8)
         self.choice = ttk.Combobox(btns, values=list(LOG_CHOICES), width=18, state='readonly')
         self.choice.set('Pipeline log')
         self.choice.pack(side='left', padx=8)
@@ -350,13 +468,13 @@ class View:
         self.logwhen.pack(side='left')
         nb = ttk.Notebook(root)
         nb.pack(fill='both', expand=True, padx=12, pady=(0, 12))
-        self.score = ttk.Treeview(nb, columns=('n', 'c', 'p'), height=14, show='headings')
+        self.score = ttk.Treeview(nb, columns=('n', 'c', 'p'), height=30, show='headings')
         self.score.heading('n', text='metric')
         self.score.heading('c', text='count')
         self.score.heading('p', text='percent / note')
-        self.score.column('n', width=280, anchor='w')
-        self.score.column('c', width=140, anchor='e')
-        self.score.column('p', width=220, anchor='e')
+        self.score.column('n', width=330, anchor='w', stretch=False)
+        self.score.column('c', width=130, anchor='e', stretch=False)
+        self.score.column('p', width=680, anchor='e')
         nb.add(self.score, text='Scoreboard')
         logpane = tk.Frame(nb, bg='#161b22')
         self.log = tk.Text(logpane, bg='#161b22', fg='#e6edf3', font=('Consolas', 10),
@@ -382,7 +500,7 @@ class View:
             try:
                 fn()
             except Exception as exc:                              # noqa: BLE001
-                self.log.insert('end', '[%s] error: %r\n' % (label, exc))
+                self.note('[%s] error: %r' % (label, exc))
         threading.Thread(target=work, daemon=True).start()
 
     def start_pipeline(self):
@@ -395,6 +513,46 @@ class View:
         for pid, c in ps:
             if PIPE_RE.search(c):
                 run(['taskkill', '/PID', str(pid), '/T', '/F'], None, 20)
+
+    def start_engine(self):
+        """CPU farm + GPU repair lane, kept running by tools/pnx_conductor.py. WANTED is the user's last word:
+        while it exists the panel starts the conductor again if it is gone."""
+        d = os.path.join(ROOT, 'build', 'engine')
+        os.makedirs(d, exist_ok=True)
+        open(os.path.join(d, 'WANTED'), 'w').write('start asked via panel %s\n' % time.strftime('%Y-%m-%d %H:%M:%S'))
+        rc, lines = run([PY, os.path.join(ROOT, 'tools', 'pnx_conductor.py'), 'start'], ROOT, 120)
+        self.note('[engine] ' + ' | '.join(lines[-2:]))
+
+    def finish_engine(self):
+        """Asks, does not kill: workers book the chunk they are on, requests and trials in flight complete, one
+        last push, then everything ends."""
+        try:
+            os.remove(os.path.join(ROOT, 'build', 'engine', 'WANTED'))
+        except OSError:
+            pass
+        rc, lines = run([PY, os.path.join(ROOT, 'tools', 'pnx_conductor.py'), 'finish'], ROOT, 60)
+        self.note('[engine] ' + ' | '.join(lines[-2:]))
+
+    def push_git(self):
+        """tools/pnx_git.py checkpoint: add, commit, push on main. Never pulls, resets or forces."""
+        self.note('[git] committing and pushing ...')
+        rc, lines = run([PY, os.path.join(ROOT, 'tools', 'pnx_git.py'), 'checkpoint'], ROOT, 2400)
+        self.note('[git] ' + ' | '.join(ln.strip() for ln in lines[-3:]))
+
+    def note(self, text):
+        """One line under the engine buttons (the log pane is redrawn twice a second, so a line there is gone)."""
+        self._note = (time.time(), text[:240])
+
+    def dropsay(self, text):
+        """What a drop printed. It used to be inserted into the log pane, which the next redraw (half a second
+        later) wiped - so a drop that failed looked exactly like one that worked. Kept here, shown under the
+        engine buttons, and readable in full under the log choice 'Drop output'."""
+        if not hasattr(self, '_droplog'):
+            self._droplog = []
+        self._droplog.extend(str(text).rstrip('\n').splitlines() or [''])
+        last = [ln for ln in str(text).splitlines() if ln.strip()]
+        if last:
+            self.note(last[-1])
 
     def start_farm(self):
         env = dict(os.environ)
@@ -427,7 +585,7 @@ class View:
         found = [p for p, _has in (self.model.get().get('drops') or [])
                  if os.path.basename(p) == pick]
         if not found:
-            self.log.insert('end', '[drop] pick a drop in the box first (zips in Downloads)\n')
+            self.dropsay('[drop] pick a drop in the box first (zips in Downloads)\n')
             return
         threading.Thread(target=self._extract_and_run, args=(found[0],), daemon=True).start()
 
@@ -435,9 +593,9 @@ class View:
         proc = getattr(self, 'drop_proc', None)
         if proc and proc.poll() is None:
             run(['taskkill', '/PID', str(proc.pid), '/T', '/F'], None, 30)
-            self.log.insert('end', '[drop] stopped pid %s and its tree\n' % proc.pid)
+            self.dropsay('[drop] stopped pid %s and its tree\n' % proc.pid)
         else:
-            self.log.insert('end', '[drop] no drop process this panel started\n')
+            self.dropsay('[drop] no drop process this panel started\n')
 
     def _extract_and_run(self, path):
         """Extract to build/drops/<stem>; if it carries install_*.py run that with python; else
@@ -450,15 +608,15 @@ class View:
         with zipfile.ZipFile(path) as z:
             z.extractall(dest)
             names = z.namelist()
-        self.log.insert('end', '[drop] %s -> %s (%d files)\n' % (path, dest, len(names)))
+        self.dropsay('[drop] %s -> %s (%d files)\n' % (path, dest, len(names)))
         installs = [os.path.join(dest, n) for n in names
                     if os.path.basename(n).startswith('install_') and n.lower().endswith('.py')]
         if not installs:
-            self.log.insert('end', '[drop] no install_*.py; top entries: %s\n'
+            self.dropsay('[drop] no install_*.py; top entries: %s\n'
                             % ', '.join(names[:12]))
             return
         for script in installs:
-            self.log.insert('end', '[drop] running %s ...\n' % os.path.basename(script))
+            self.dropsay('[drop] running %s ...\n' % os.path.basename(script))
             try:
                 proc = subprocess.Popen([PY, script], cwd=dest, stdout=subprocess.PIPE,
                                         stderr=subprocess.STDOUT, text=True,
@@ -466,12 +624,12 @@ class View:
                                         creationflags=NOWIN)
                 self.drop_proc = proc
                 out = proc.communicate(timeout=3600)[0] or ''
-                self.log.insert('end', '[drop] %s rc=%s\n%s\n'
+                self.dropsay('[drop] %s rc=%s\n%s\n'
                                 % (os.path.basename(script), proc.returncode,
                                    '\n'.join(out.splitlines()[-30:])))
             except subprocess.TimeoutExpired:
                 proc.kill()
-                self.log.insert('end', '[drop] %s TIMED OUT after 60min\n'
+                self.dropsay('[drop] %s TIMED OUT after 60min\n'
                                 % os.path.basename(script))
 
     def _loop(self):
@@ -507,12 +665,30 @@ class View:
             pipe_txt = '%s (step %s, wrote %s ago %s)' % (p_txt, d.get('camp_step') or '-',
                                                            ago(d.get('camp_age')),
                                                            self.SPIN[self._spin % len(self.SPIN)])
+        eng = d.get('eng') or {}
+        efarm, elane = eng.get('farm') or {}, eng.get('lane') or {}
+        efs, els = efarm.get('status') or {}, elane.get('status') or {}
+        if d.get('eng_live'):
+            # the conductor counted these; they are not derived from a log line
+            provers = '%s of %s' % (efarm.get('provers'), efs.get('workers', '?'))
+            rate = '%s rows/h, %s gold/h' % (efs.get('rows_hour', '?'), efs.get('gold_hour', '?'))
+            f_txt = {'running': 'RUNNING', 'old': 'OLD SUPERVISOR', 'paused': 'PAUSED'}.get(
+                efarm.get('supervisor'), 'DOWN')
+            gpu = 'GPU repair %s (%s installed)' % ('RUNNING' if elane.get('running') else 'DOWN',
+                                                    els.get('repaired', 0))
+            running = running or f_txt == 'RUNNING' or bool(elane.get('running'))
+        else:
+            provers, rate = '%s' % d.get('farm_n'), d.get('rate') or '?'
+            gpu = 'engine %s' % ('STARTING' if d.get('eng_wanted') else 'not started')
+        # two lines: the one-line header ran off the right edge of the window before the engine was added to it
         self.header.configure(
-            text='%s: pipeline %s   |   farm %s (%s provers, %s)   |   board %s   |   up %ds'
+            text='%s: pipeline %s   |   board %s   |   up %ds\nfarm %s (%s provers, %s)   |   %s'
                  % ('RUNNING' if running else 'IDLE', pipe_txt,
-                    f_txt, d.get('farm_n'), d.get('rate') or '?',
-                    'GREEN' if green else 'RED', int(time.time() - self._t0)),
+                    'GREEN' if green else 'RED', int(time.time() - self._t0),
+                    f_txt, provers, rate, gpu),
             fg='#f85149' if running else '#8b949e')
+        note = getattr(self, '_note', None)
+        self.engline.configure(text=note[1] if note and time.time() - note[0] < 120 else '')
         units = int(b.get('units_total') or 0)
         gold, judged = d.get('gold') or 0, d.get('judged') or 0
         allf = int(d.get('vendor_total') or 0) or units     # the README's 21,505 - never divide judged by native-only
@@ -530,17 +706,22 @@ class View:
             fg='#e6edf3')
         self.provs.configure(
             text='Provers: %s running   |   pipeline log %s ago   farm log %s ago   |   data refreshed %ss ago   |   stop %s   |   %s'
-                 % (d.get('farm_n'), ago(d.get('camp_age')), ago(d.get('sup_age')),
+                 % (efarm.get('provers') if d.get('eng_live') else d.get('farm_n'),
+                    ago(d.get('camp_age')), ago(d.get('sup_age')),
                     int(time.time() - self.model.polled_at) if self.model.polled_at else '...',
                     'ARMED' if d.get('stop_armed') else 'clear', d.get('last_push')),
             fg='#8b949e')
         pick = self.choice.get()
         lines = {'Pipeline log': d.get('camp_tail'),
                  'Farm supervisor': d.get('sup_tail'),
-                 'Newest worker': d.get('worker_tail')}.get(pick) or []
+                 'Newest worker': d.get('worker_tail'),
+                 'Engine': d.get('eng_tail'),
+                 'Repair lane': d.get('lane_tail'),
+                 'Drop output': getattr(self, '_droplog', [])[-200:]}.get(pick) or []
         self.log.delete('1.0', 'end')
         self.log.insert('end', '\n'.join(lines) + '\n')
-        age = {'Pipeline log': d.get('camp_age'), 'Farm supervisor': d.get('sup_age')}.get(pick)
+        age = {'Pipeline log': d.get('camp_age'), 'Farm supervisor': d.get('sup_age'),
+               'Engine': d.get('eng_log_age'), 'Repair lane': d.get('lane_log_age')}.get(pick)
         self.logwhen.configure(text='(written %s ago)' % ago(age) if age is not None else '')
         for iid in self.score.get_children():
             self.score.delete(iid)
@@ -557,12 +738,50 @@ class View:
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--repo', default=DEFAULT_REPO)
+    ap.add_argument('--selftest', action='store_true', help='read everything once, print it, open no window')
+    ap.add_argument('--replace', type=int, default=0,
+                    help='pid of an older panel to end before this one opens (a drop that updates the panel)')
+    ap.add_argument('--after', type=int, default=0, help='wait for this pid to end first (the drop installer)')
     a = ap.parse_args()
+    if not os.path.isdir(os.path.join(a.repo, 'tools')):
+        a.repo = ROOT                           # the default path is one machine's; the panel lives in its repo
+    if a.selftest:
+        m = Model(a.repo)
+        m.poll()
+        d = m.get()
+        for name, count, note in d.get('score') or []:
+            print('%-46s %-14s %s' % (name, count, note))
+        print('selftest ok: %d scoreboard rows, engine %s' % (len(d.get('score') or []),
+                                                               'live' if d.get('eng_live') else 'not live'))
+        return 0
+    if a.after or a.replace:
+        import ctypes
+
+        def gone(pid):
+            if os.name != 'nt':
+                try:
+                    os.kill(pid, 0)
+                    return False
+                except OSError:
+                    return True
+            h = ctypes.windll.kernel32.OpenProcess(0x1000, False, int(pid))
+            if not h:
+                return True
+            code = ctypes.c_ulong()
+            ok = ctypes.windll.kernel32.GetExitCodeProcess(h, ctypes.byref(code))
+            ctypes.windll.kernel32.CloseHandle(h)
+            return not (ok and code.value == 259)
+        t_end = time.time() + 3600
+        while a.after and not gone(a.after) and time.time() < t_end:
+            time.sleep(1)
+        if a.replace and not gone(a.replace):
+            time.sleep(3)                       # let the old panel show the drop's last lines
+            run(['taskkill', '/PID', str(a.replace), '/F'] if os.name == 'nt' else ['kill', str(a.replace)], None, 30)
     root = tk.Tk()
-    root.geometry('1180x640')
+    root.geometry('1180x940')
     View(root, Model(a.repo))
     root.mainloop()
 
 
 if __name__ == '__main__':
-    main()
+    sys.exit(main() or 0)

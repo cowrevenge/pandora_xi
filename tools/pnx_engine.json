@@ -1,0 +1,49 @@
+{
+  "farm": {
+    "workers": 20,
+    "chunk": 4,
+    "budget_secs": 1200,
+    "prover_timeout_secs": 600,
+    "cl_mp": 2,
+    "pools": "calls,stale,judge/pool_boot_unjudged256.json"
+  },
+  "ai": {
+    "judges": 6,
+    "max_attempts": 3,
+    "max_unit_bytes": 14000,
+    "max_tokens": 4096,
+    "servers": [
+      {
+        "name": "basalt1",
+        "url": "http://127.0.0.1:8080",
+        "model": "",
+        "slots": 2
+      },
+      {
+        "name": "basalt2",
+        "url": "http://127.0.0.1:8091",
+        "model": "",
+        "slots": 2
+      }
+    ]
+  },
+  "git": {
+    "push_minutes": 60,
+    "readme": true,
+    "paths": [
+      "src",
+      "tools",
+      "notes",
+      "runtime",
+      "platform",
+      "types",
+      "README.md",
+      "build/drain230.py",
+      "build/queue32.py"
+    ],
+    "add_new": [
+      "notes",
+      "tools"
+    ]
+  }
+}

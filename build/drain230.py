@@ -28,6 +28,7 @@ import os
 import re
 import subprocess
 import sys
+import threading
 import time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -41,6 +42,7 @@ WORKDIR = os.path.join(ROOT, 'build', 'drain230')
 SUP_LOG = os.path.join(HERE, 'drain230_supervisor.log')
 SUP_PID = os.path.join(HERE, 'drain230_supervisor.pid')
 PAUSE = os.path.join(HERE, 'drain.pause')
+NOWIN = 0x08000000 if os.name == 'nt' else 0    # the flag exists on Windows only; anywhere else Popen refuses it
 
 # PASS 239b: see merge() - an un-fingerprinted no-answer may not replace a real verdict.
 GOLDSAFE239 = (os.environ.get('PNX_DRAIN_GOLDSAFE239') or '1').strip().lower() in (
@@ -77,6 +79,12 @@ def _noanswer_239(rec):
     return rec.get('tier') in ('error', 'nocompile') and not why
 
 
+def log(msg):
+    """merge() called this and it did not exist: the first store swap that stayed locked for ten seconds (a reader
+    holding verdicts_x86.json open) ended the supervisor with NameError instead of printing one line."""
+    print('  ' + str(msg), flush=True)
+
+
 def load(path):
     for _i in range(6):
         try:
@@ -105,9 +113,39 @@ def worker_env(i):
     }
 
 
+PLAN = os.path.join(WORKDIR, 'plan.json')
+PLAN_ROWS = []                                  # every row of the plan shards() last made, in pool order
+STATUS = os.path.join(WORKDIR, 'status.json')   # what the panel reads: small, rewritten whole, never the store
+FINISH = os.path.join(HERE, 'drain.finish')     # workers leave after their current chunk, then the supervisor
+SUP_CHUNK = [1]
+
+
+def plan_started():
+    """When the current plan was made (seconds, 0 = unknown). Rows booked after this are done, rows before are due."""
+    try:
+        return float(json.load(open(PLAN, encoding='utf-8'))['started'])
+    except (OSError, ValueError, KeyError, TypeError):
+        return 0.0
+
+
+def _when(v):
+    return max((v or {}).get('ts') or '', (v or {}).get('asked') or '')
+
+
+def newest_rows():
+    """The counted store with every worker's newer verdicts over it."""
+    have = load(STORE)
+    for (k, v) in all_worker_rows().items():
+        if _when(v) > _when(have.get(k)):
+            have[k] = v
+    return have
+
+
 def launch(i, pool_file, budget, chunk):
     env = dict(os.environ)
     env.update(worker_env(i))
+    env['XPLAN'] = repr(plan_started())
+    env.pop('XREFRESH', None)                   # it would re-ask rows this plan already finished
     env['XPOOL'] = pool_file
     env['XBUDGET'] = str(budget)
     env['XCHUNK'] = str(chunk)
@@ -116,7 +154,7 @@ def launch(i, pool_file, budget, chunk):
     log.flush()
     p = subprocess.Popen([sys.executable, os.path.join(HERE, 'queue32.py')],
                          cwd=ROOT, env=env, stdout=log, stderr=subprocess.STDOUT,
-                         creationflags=0x08000000)               # never a window on the user's desktop
+                         creationflags=NOWIN)                     # never a window on the user's desktop
     POPENS[i] = p
     json.dump({'pid': p.pid, 'shard': pool_file, 'started': time.time()},
               open(os.path.join(WORKDIR, 'w%d.json' % i), 'w', encoding='utf-8'))
@@ -138,12 +176,12 @@ def all_worker_rows():
             for (k, v) in load(f).items():
                 if v:
                     prev = out.get(k)
-                    if prev is None or (v.get('ts') or '') >= (prev.get('ts') or ''):
+                    if prev is None or _when(v) >= _when(prev):
                         out[k] = v
     return out
 
 
-def shards(n):
+def shards(n, replan=False):
     """The rows nobody has answered yet, split into n DISJOINT shard files.
 
     DRAIN_POOLS is a comma list of queue32 pool specs, and the goal names two that matter: `stale` (a verdict whose
@@ -154,11 +192,26 @@ def shards(n):
     """
     sys.path.insert(0, os.path.join(ROOT, 'tools'))
     import queue32 as Q                                          # noqa: E402
-    have = load(STORE)
-    for (k, v) in all_worker_rows().items():
-        have.setdefault(k, v)
-    specs = [s.strip() for s in (os.environ.get('DRAIN_POOLS') or 'stale').split(',') if s.strip()]
+    have = newest_rows()
+    specs = [s.strip() for s in (os.environ.get('DRAIN_POOLS') or 'calls,stale').split(',') if s.strip()]
     os.makedirs(WORKDIR, exist_ok=True)
+    del PLAN_ROWS[:]
+    Q._CUR_MEMO.clear()
+    before = plan_started()
+    # A shard file belongs to the plan that wrote it. Left behind, the next plan's start time made every row in it
+    # look unasked and the worker went through the whole old shard again.
+    for f in os.listdir(WORKDIR):
+        m = re.match(r'pool_w(\d+)(_r\d+)?\.json$', f)
+        if m and not alive(int(m.group(1))):
+            try:
+                os.remove(os.path.join(WORKDIR, f))
+            except OSError:
+                pass
+    same = 0
+    # one second early: a verdict booked in the same second as the plan would otherwise be asked twice
+    json.dump({'started': float(int(time.time()) - 1)}, open(PLAN, 'w', encoding='utf-8'))
+    os.environ['XPLAN'] = repr(plan_started())      # queue32.pool reads a named file whole, whatever the store holds
+    taken = set()
     # how many workers each pool gets: as even as the worker count allows
     per = [n // len(specs) + (1 if i < n % len(specs) else 0) for i in range(len(specs))]
     files = []
@@ -172,13 +225,31 @@ def shards(n):
         except Exception as exc:                                 # noqa: BLE001
             print('  pool %s failed: %r' % (spec, exc), flush=True)
             pool = []
-        if os.environ.get('PNX_DRAIN_FORCEPOOL') == '1' and spec.endswith('.json'):
-            pass    # an operator-named file is the pool, full stop (audited 2026-12-24: the
-                    # per-worker mirror union made a genuinely-unjudged 4,349-row pool read
-                    # 'empty' - the rows had ancient no-answer verdicts in old worker stores,
-                    # so the farm re-asked 12.7k already-judged rows at 0 gold/hour instead)
-        else:
-            pool = [e for e in pool if Q.unanswered(have, e)] if spec.endswith('.json') else pool
+        if spec.endswith('.json') and os.environ.get('PNX_DRAIN_FORCEPOOL') != '1':
+            # A named file is the rows somebody wants judged. A row already judged on the bytes that are on disk
+            # has its answer; without this, every supervisor start asked the whole file again. An old or
+            # machinery verdict is not such an answer (audited 2026-12-24: ancient no-answers in old worker stores
+            # once made an unjudged 4,349-row file read 'empty'). PNX_DRAIN_FORCEPOOL=1 asks the file in full.
+            import judge_native as _JN0
+            pool = [e for e in pool
+                    if not (have.get(e) and not Q.is_noanswer_rec(have[e]) and Q.is_current(_JN0, e, have[e]))]
+        pool = [e for e in pool if e not in taken]          # one row, one worker, whichever pool named it first
+        pool = [e for e in pool if e not in ASIDE]
+        if replan and before:
+            # A plan this supervisor makes by itself must not re-ask what the last one just answered when nothing
+            # changed since: a row whose stamp can never match would keep the farm busy for ever. A row whose
+            # unit or callee was written after it was asked (a render, a repaired unit) is asked again.
+            import judge_native as _JN
+            keep = []
+            for e in pool:
+                t = Q.asked_at(have.get(e))
+                if t < before or Q.changed_since(_JN, e, t):
+                    keep.append(e)
+                else:
+                    same += 1
+            pool = keep
+        taken |= set(pool)
+        PLAN_ROWS.extend(pool)
         total += len(pool)
         if not pool:
             print('  pool %s: empty' % spec, flush=True)
@@ -186,7 +257,7 @@ def shards(n):
                 files.append((None, 0))
             wi += k
             continue
-        base = 'stale' if spec == 'stale' else re.sub(r'[^0-9a-zA-Z]+', '_', os.path.basename(spec))[:-5]
+        base = spec if not spec.endswith('.json') else re.sub(r'[^0-9a-zA-Z]+', '_', os.path.basename(spec))[:-5]
         for j in range(k):
             rows = pool[j::k]
             fp = os.path.join(WORKDIR, 'pool_w%d.json' % wi)
@@ -194,6 +265,9 @@ def shards(n):
             files.append((fp, len(rows)))
             print('  pool %s worker %d: %d rows' % (base, wi, len(rows)), flush=True)
             wi += 1
+    if same:
+        print('  %d rows still carry an old stamp but nothing changed since they were asked: not asked again' % same,
+              flush=True)
     while len(files) < n:
         files.append((None, 0))
     return files[:n], total
@@ -233,11 +307,13 @@ def merge():
             print('  kept %s (%s/%s) over an un-fingerprinted %s/%s'
                   % (e, old.get('tier'), old.get('why'), r.get('tier'), r.get('why')), flush=True)
             continue
+        if (r.get('ts') or '') < (old.get('ts') or ''):
+            continue                            # an old worker store may not overwrite a newer counted verdict
         if old.get('tier') == 'gold' and r.get('tier') != 'gold' and not same_fp:
             cur[e] = r                          # bytes moved: the gold claim is stale, replace it
             updated += 1
             continue
-        if (r.get('ts') or '') >= (old.get('ts') or ''):
+        if (r.get('ts') or '') > (old.get('ts') or ''):      # equal = merged already, not an update
             if old.get('tier') == 'gold' and r.get('tier') == 'gold' and old.get('verified') \
                     and (old.get('blocks'), old.get('clean')) == (r.get('blocks'), r.get('clean')):
                 r['verified'] = True
@@ -259,15 +335,17 @@ def merge():
     except OSError as exc:
         log('merge: could not write %s (%r) - retrying next cycle' % (tmp, exc))
         return (added, updated, kept)
+    _why = None
     for _try in range(20):
         try:
             os.replace(tmp, STORE)
             break
         except PermissionError as exc:
+            _why = repr(exc)                    # `exc` is gone when the except block ends
             time.sleep(0.5)
     else:
-        log('merge: store swap still locked after 10s (%r) - %s carries the rows, next merge retries'
-            % (exc, tmp))
+        log('merge: store swap still locked after 10s (%s) - %s carries the rows, next merge retries'
+            % (_why, tmp))
     mtmp = MIRROR + '.merge'
     try:
         with open(mtmp, 'w', encoding='utf-8') as fh:
@@ -314,6 +392,8 @@ def _snapshot_261():
         pass
 
 
+FIRST = {}                                       # i -> (first row, chunk size) of worker i's last relaunch
+ASIDE = set()                                    # rows that killed a worker twice while asked alone
 POPENS = {}                                      # i -> subprocess.Popen, so liveness never touches the OS API
 
 
@@ -321,6 +401,12 @@ def _win_alive(pid):
     """Is this pid still running? NOT os.kill(pid, 0): on Windows that opens the handle with PROCESS_TERMINATE
     and calls TerminateProcess, i.e. the liveness check KILLS the worker it was asking about (it did exactly that
     to all six workers the first time this drained)."""
+    if os.name != 'nt':
+        try:
+            os.kill(int(pid), 0)                # signal 0 only asks; it is Windows where os.kill terminates
+            return True
+        except (OSError, ValueError, TypeError):
+            return False
     try:
         import ctypes
         PROCESS_QUERY_LIMITED_INFORMATION = 0x1000
@@ -351,20 +437,64 @@ def alive(i):
     return _win_alive(d.get('pid'))
 
 
+def running_supervisor():
+    """pid of ANOTHER live supervisor, else 0. A pid file alone is not proof (the number gets reused), so the
+    supervisor also touches its status file every loop: alive means the pid exists AND the file is fresh.
+    A venv python on Windows is a launcher with the real interpreter as its child, so the parent is 'me' too."""
+    try:
+        st = json.load(open(STATUS, encoding='utf-8'))
+        pid = int(st.get('pid') or 0)
+        fresh = time.time() - os.path.getmtime(STATUS) < 300
+    except (OSError, ValueError, AttributeError, TypeError):
+        return 0
+    if not pid or not fresh or pid in (os.getpid(), os.getppid()) or not _win_alive(pid):
+        return 0
+    return pid
+
+
+def _beat():
+    try:
+        os.utime(STATUS, None)
+    except OSError:
+        pass
+
+
 def supervisor(n, budget, chunk, minutes):
     os.makedirs(WORKDIR, exist_ok=True)
-    files, total = shards(n)
+    SUP_CHUNK[0] = max(1, int(chunk))
+    other = running_supervisor()
+    if other:
+        print('drain230: supervisor %d is already running - this one ends' % other, flush=True)
+        return 0
+    json.dump({'pid': os.getpid()}, open(SUP_PID, 'w', encoding='utf-8'))
+    # Say who is here BEFORE the plan is made (the plan reads every unit and takes minutes), and keep saying it
+    # from a thread: whoever looks for a live supervisor must find this one while it plans and while it merges.
     try:
-        # the shared plan: everything every pool intended to ask, so a drained worker keeps the core busy
-        _plan = []
-        for (fp, _c) in files:
-            if fp and os.path.isfile(fp):
-                _plan += json.load(open(fp, encoding='utf-8'))
-        print('  reservoir holds %d rows' % write_reservoir(_plan), flush=True)
-    except (OSError, ValueError):
+        with open(STATUS + '.tmp', 'w', encoding='utf-8') as fh:
+            json.dump({'ts': time.time(), 'at': time.strftime('%Y-%m-%dT%H:%M:%S'), 'pid': os.getpid(),
+                       'workers': n, 'alive': 0, 'note': 'planning'}, fh)
+        os.replace(STATUS + '.tmp', STATUS)
+    except OSError:
         pass
+
+    def _beats():
+        while True:
+            time.sleep(20)
+            _beat()
+    threading.Thread(target=_beats, daemon=True).start()
+    if os.path.isfile(FINISH):
+        os.remove(FINISH)                       # a finish asked of the LAST supervisor is not asked of this one
+    files, total = shards(n)
+    # the shared plan: everything every pool intended to ask, so a drained worker keeps the core busy
+    print('  reservoir holds %d rows' % write_reservoir(PLAN_ROWS), flush=True)
+    write_status(n, 0, total)
     print('drain230: pool %d rows across %d workers' % (total, n), flush=True)
     for i in range(n):
+        if alive(i):
+            # Two processes in one slot share a store, a tree and a scratch, and that is how stores were torn. A
+            # worker the last supervisor left running finishes its launch; this loop relaunches it afterwards.
+            print('   worker %d: still running from the last supervisor - left alone' % i, flush=True)
+            continue
         # PASS 238: a small targeted pool (a 9-row repair list) leaves some workers with NO shard of
         # their own, and a diagnostic print must never be the reason the drain stops - it is a standing
         # instruction that this keep running. Such a core still gets the reservoir.
@@ -383,34 +513,71 @@ def supervisor(n, budget, chunk, minutes):
             _rows = -1
         print('   worker %d: %d rows -> %s' % (i, _rows, os.path.basename(_fp)), flush=True)
         launch(i, _fp, budget, chunk)
-    t_end = time.time() + minutes * 60
+    # DRAIN_MINUTES=0 (the default) runs until --pause: a window that ends at night is a farm that stops at night
+    t_end = (time.time() + minutes * 60) if minutes > 0 else float('inf')
+    idle_since = None
     last = time.time()
-    stats0 = _counters()
     while time.time() < t_end:
         time.sleep(20)
-        if os.path.isfile(PAUSE):
+        _beat()
+        if os.path.isfile(PAUSE) and not os.path.isfile(FINISH):
             # a full build or a release is running: do NOT relaunch, or --pause is a message and not a switch
             if time.time() - last >= 120:
                 print('  paused (drain.pause): workers left down', flush=True)
                 last = time.time()
             continue
-        for i in range(n):
-            if not alive(i):
-                rest = _remaining(i)
+        if os.path.isfile(FINISH):
+            # asked to finish: nobody is relaunched, and when the last worker has booked its chunk this ends too
+            left = sum(1 for i in range(n) if alive(i))
+            if not left:
+                merge()
+                write_status(n, 0, 0, note='finished')
+                os.remove(FINISH)
+                print('drain230: finish asked - every worker booked its chunk and left; supervisor ends', flush=True)
+                return 0
+            if time.time() - last >= 60:
+                merge()
+                write_status(n, left, 0, note='finishing')
+                print('  finishing: %d worker(s) still on their current chunk' % left, flush=True)
+                last = time.time()
+            continue
+        busy = 0
+        # Own shard first for every dead worker, THEN the shared plan: a worker that drew from the shared plan
+        # before a dead neighbour was relaunched took that neighbour's rows, and both asked them.
+        for own in (True, False):
+            for i in range(n):
+                if alive(i):
+                    busy += 1 if own else 0
+                    continue
+                rest = _remaining(i, own)
                 if rest:
-                    # rest is (path, count) - pass the PATH. Handing the tuple to launch put a non-string in the
-                    # child's environment and every relaunch died with "environment can only contain strings".
-                    pid = launch(i, rest[0], budget, chunk)
-                    print('  relaunched worker %d on %s rows (pid %d)' % (i, rest[1], pid), flush=True)
-                else:
-                    print('  worker %d finished its shard' % i, flush=True)
+                    # rest is (path, count, solo) - pass the PATH. Handing the tuple to launch put a non-string in
+                    # the child's environment and every relaunch died with "environment can only contain strings".
+                    pid = launch(i, rest[0], budget, 1 if rest[2] else chunk)
+                    print('  relaunched worker %d on %s rows%s (pid %d)'
+                          % (i, rest[1], '' if own else ' of the shared plan', pid), flush=True)
+                    busy += 1
+        if not busy:
+            # the plan is finished: merge, make a new one, and say so. An empty plan waits ten minutes and looks again
+            if idle_since is None or time.time() - idle_since >= 600:
+                merge()
+                files, total = shards(n, replan=True)
+                write_reservoir(PLAN_ROWS)
+                print('  plan finished, new plan: %d rows' % total, flush=True)
+                idle_since = time.time() if not total else None
+                for i in range(n):
+                    if files[i][0]:
+                        launch(i, files[i][0], budget, chunk)
+        elif idle_since:
+            idle_since = None
         if time.time() - last >= 120:
             (a, u, k) = merge()
             s = _counters()
-            rate = (s[0] - stats0[0]) / max(1e-9, (time.time() - (t_end - minutes * 60))) * 3600.0
-            print('  merge +%d new / %d updated / %d machinery answers kept out | gold %d (trusted %d) '
-                  'judged %d | ~%.0f rows/hour' % (a, u, k, s[0], s[1], s[2], rate), flush=True)
-            stats0 = s
+            (hr, hg, left) = _hour()
+            print('  merge +%d new / %d updated / %d machinery answers kept out | gold %d (trusted %d) judged %d '
+                  '| last hour: %d rows booked, %d of them gold | %d rows left in the plan | %d of %d workers alive'
+                  % (a, u, k, s[0], s[1], s[2], hr, hg, left, busy, n), flush=True)
+            write_status(n, busy, left, hour=(hr, hg), counters=s)
             last = time.time()
     merge()
     print('drain230 window over', flush=True)
@@ -430,7 +597,7 @@ def write_reservoir(rows):
     """
     try:
         os.makedirs(WORKDIR, exist_ok=True)
-        json.dump(sorted(set(rows)), open(RES_FILE, 'w', encoding='utf-8'), indent=0)
+        json.dump(list(dict.fromkeys(rows)), open(RES_FILE, 'w', encoding='utf-8'), indent=0)
         return len(set(rows))
     except OSError:
         return 0
@@ -443,43 +610,110 @@ def _reservoir_slice(i, have):
         pool = json.load(open(RES_FILE, encoding='utf-8'))
     except (OSError, ValueError):
         return []
+    # held = what a LIVE worker is on right now. Every shard file ever written used to count, so nothing was free.
     held = set()
-    for f in os.listdir(WORKDIR):
-        m = re.match(r'pool_w(\d+)(_r\d+)?\.json$', f)
-        if not m or int(m.group(1)) == i:
+    import queue32 as _Q
+    _t = plan_started()
+    lefts, claims = [], {}
+    for j in range(64):                         # every slot, also a worker adopted from the last supervisor
+        if j == i or not alive(j):
             continue
         try:
-            held |= set(json.load(open(os.path.join(WORKDIR, f), encoding='utf-8')))
-        except (OSError, ValueError):
-            pass
-    free = [e for e in pool if e not in have and e not in held]
+            shard = json.load(open(json.load(open(os.path.join(WORKDIR, 'w%d.json' % j),
+                                                  encoding='utf-8'))['shard'], encoding='utf-8'))
+        except (OSError, ValueError, KeyError, TypeError):
+            continue
+        held |= set(shard)
+        for e in shard:
+            claims[e] = claims.get(e, 0) + 1
+        lefts.append([e for e in shard if _Q.due(have, e, _t) and e not in ASIDE])
+    free = [e for e in pool if _Q.due(have, e, _t) and e not in held and e not in ASIDE]
+    if not free:
+        # every row left belongs to a busy worker: help the one with the most, from the end it reaches last,
+        # and only with rows no other helper already took
+        for left in sorted(lefts, key=len, reverse=True):
+            tail = [e for e in left[len(left) // 2:] if claims.get(e) == 1]
+            if len(tail) >= 20:
+                free = tail
+                break
     return free[:RES_ROWS]
 
 
-def _remaining(i):
-    """Re-slice worker i's shard from the rows still unanswered (used when relaunching)."""
-    have = load(STORE)
-    for (k, v) in all_worker_rows().items():
-        have.setdefault(k, v)
+def _remaining(i, own=True):
+    """Re-slice worker i's shard from the rows still unanswered (used when relaunching); own=False draws from
+    the shared plan instead."""
+    have = newest_rows()
+    _p = POPENS.get(i)
+    # a worker that ran out of budget leaves with 0; one ended by --pause leaves with 15 (os.kill(pid, 15) is
+    # TerminateProcess with that exit code on Windows, SIGTERM elsewhere). Neither was killed by a row.
+    died = _p is not None and _p.poll() not in (None, 0, 15, -15)
     src = os.path.join(WORKDIR, 'pool_w%d.json' % i)
     rows = []
-    if os.path.isfile(src):
+    if own and os.path.isfile(src):
         sys.path.insert(0, os.path.join(ROOT, 'tools'))
         sys.path.insert(0, HERE)
         import queue32 as _Q                                       # noqa: E402
         # PASS 234: the workers' own predicate, so a re-slice cannot drop a no-answer the store still holds.
-        rows = [e for e in json.load(open(src, encoding='utf-8')) if _Q.unanswered(have, e)]
-    if not rows:
+        _t = plan_started()
+        rows = [e for e in json.load(open(src, encoding='utf-8')) if _Q.due(have, e, _t) and e not in ASIDE]
+    if not own:
         # PASS 234: the worker's own pool ran dry. Before, this returned None and the supervisor left a core idle
         # while another pool still held thousands of rows; now it draws from the shared plan.
         rows = _reservoir_slice(i, have)
-        if rows:
-            print('  worker %d drained its shard - drawing %d rows from the reservoir' % (i, len(rows)), flush=True)
     if not rows:
         return None
+    solo = False
+    if died:
+        # A dead worker is relaunched asking ONE row at a time, so the row that kills it ends up alone. A row that
+        # was alone at the head of a launch and killed that launch too is set aside until the next supervisor
+        # start: a plan that hands rows back until they are asked would otherwise hand it round for ever.
+        solo = True
+        if FIRST.get(i) == (rows[0], 1):
+            ASIDE.add(rows[0])
+            print('  worker %d died twice on %s alone - set aside (%d set aside so far)'
+                  % (i, rows[0], len(ASIDE)), flush=True)
+            rows = rows[1:]
+            if not rows:
+                return None
+        else:
+            print('  worker %d died (exit %s) - relaunching one row at a time' % (i, _p.poll()), flush=True)
+    FIRST[i] = (rows[0], 1 if solo else SUP_CHUNK[0])
     fp = os.path.join(WORKDIR, 'pool_w%d_r%d.json' % (i, int(time.time())))
     json.dump(rows, open(fp, 'w', encoding='utf-8'), indent=0)
-    return (fp, len(rows))
+    return (fp, len(rows), solo)
+
+
+def _hour():
+    """(rows booked in the last hour, gold among them, rows of the plan still due). Counted, not estimated."""
+    import queue32 as _Q
+    have, now, t = newest_rows(), time.time(), plan_started()
+    recent = [v for v in have.values() if now - _Q._ts235((v or {}).get('ts')) < 3600]
+    try:
+        plan = json.load(open(RES_FILE, encoding='utf-8'))
+    except (OSError, ValueError):
+        plan = []
+    return (len(recent), sum(1 for v in recent if v.get('tier') == 'gold'),
+            sum(1 for e in plan if _Q.due(have, e, t) and e not in ASIDE))
+
+
+def write_status(n, busy, left, hour=None, counters=None, note=''):
+    """One small file for the panel. It used to parse the whole store every four seconds, and a reader holding the
+    store open is what makes the merge's swap fail on Windows."""
+    try:
+        if hour is None:
+            (hr, hg, left2) = _hour()
+            hour, left = (hr, hg), (left if left else left2)
+        s = counters or _counters()
+        doc = {'ts': time.time(), 'at': time.strftime('%Y-%m-%dT%H:%M:%S'), 'pid': os.getpid(), 'workers': n,
+               'alive': busy, 'rows_hour': hour[0], 'gold_hour': hour[1], 'plan_left': left,
+               'plan_total': len(PLAN_ROWS), 'plan_started': plan_started(), 'gold': s[0], 'trusted': s[1],
+               'judged': s[2], 'paused': os.path.isfile(PAUSE), 'set_aside': len(ASIDE), 'note': note}
+        tmp = STATUS + '.tmp'
+        with open(tmp, 'w', encoding='utf-8') as fh:
+            json.dump(doc, fh)
+        os.replace(tmp, STATUS)
+    except Exception as exc:                                     # noqa: BLE001 - a status line never stops the drain
+        print('  (status not written: %r)' % exc, flush=True)
 
 
 def _counters():
@@ -498,13 +732,16 @@ def main():
     n = n_workers()
     budget = float(os.environ.get('XBUDGET', '1800'))
     chunk = int(os.environ.get('XCHUNK', '1'))
-    minutes = float(os.environ.get('DRAIN_MINUTES', '240'))
+    minutes = float(os.environ.get('DRAIN_MINUTES', '0'))
     if cmd == '--start':
         if os.path.isfile(PAUSE):
             os.remove(PAUSE)
+        if running_supervisor():
+            print('supervisor %d is already running - not started twice' % running_supervisor())
+            return 0
         p = subprocess.Popen([sys.executable, os.path.join(HERE, 'drain230.py'), '--supervise'],
                              cwd=ROOT, stdout=open(SUP_LOG, 'a', encoding='utf-8'),
-                             stderr=subprocess.STDOUT, creationflags=0x08000000)
+                             stderr=subprocess.STDOUT, creationflags=NOWIN)
         json.dump({'pid': p.pid}, open(SUP_PID, 'w', encoding='utf-8'))
         print('started supervisor pid %d (%d workers, chunk %d, budget %.0fs)' % (p.pid, n, chunk, budget))
         return 0
@@ -517,6 +754,10 @@ def main():
         for i in range(n):
             print('  worker %d alive=%s' % (i, alive(i)))
         print('  counted store', _counters())
+        return 0
+    if cmd == '--finish':
+        open(FINISH, 'w').write('finish asked at %s\n' % time.strftime('%Y-%m-%dT%H:%M:%S'))
+        print('finish asked: every worker books its current chunk and leaves, then the supervisor ends')
         return 0
     if cmd == '--pause':
         open(PAUSE, 'w').write('paused at %s\n' % time.strftime('%Y-%m-%dT%H:%M:%S'))
@@ -533,11 +774,16 @@ def main():
     if cmd == '--resume':
         if os.path.isfile(PAUSE):
             os.remove(PAUSE)
-        files, total = shards(n)
-        for i in range(n):
-            if not alive(i):
-                launch(i, files[i][0], budget, chunk)
-        print('resumed %d workers on %d rows' % (n, total))
+        # The plan belongs to the supervisor. This used to make a plan of its own and launch workers itself, which
+        # moved the plan's clock under the running supervisor (rows it had finished looked unasked again).
+        if running_supervisor():
+            print('resumed: supervisor %d relaunches its workers on the rows left in its plan' % running_supervisor())
+            return 0
+        p = subprocess.Popen([sys.executable, os.path.join(HERE, 'drain230.py'), '--supervise'],
+                             cwd=ROOT, stdout=open(SUP_LOG, 'a', encoding='utf-8'),
+                             stderr=subprocess.STDOUT, creationflags=NOWIN)
+        json.dump({'pid': p.pid}, open(SUP_PID, 'w', encoding='utf-8'))
+        print('resumed: no supervisor was running - started one (pid %d)' % p.pid)
         return 0
     print('unknown command', cmd)
     return 1

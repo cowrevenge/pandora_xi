@@ -359,6 +359,12 @@ def write_verdicts(path, obj):
     os.replace(tmp, path)
 
 
+OBJCACHE = (os.environ.get('PNX_OBJCACHE') or '1').strip().lower() in ('1', 'on', 'yes', 'true')
+# its own switch: the image objects are the same compile as before, only kept in one place instead of one per worker
+SHARED_IMG = (os.environ.get('PNX_SHARED_IMG') or '1').strip().lower() in ('1', 'on', 'yes', 'true')
+CL_MP = int(os.environ.get('PNX_CL_MP') or 4)
+
+
 def x86_scratch_220():
     """PASS 220: the NAMES of the 32-bit prover scratch (chunk tag + relative build directory).
 
@@ -645,6 +651,14 @@ def _paste_stubs(shim_txt, entry, stub_src):
 
 _NATIVE_INDEX = None
 _NATIVE_COUNT = -1
+# A unit under trial (tools/pnx_ai.py): file name -> path of the candidate text. The judge then compiles, stubs
+# and fingerprints the candidate exactly as it would the installed file of that name, and src/native is not
+# touched until the candidate is gold and survived the sabotage control. Empty = the installed tree, as always.
+CANDIDATE = {}
+# entry -> the harness's own FAIL line from the last judge_x86 call (first differing state, both values, the
+# inputs). The store keeps one word of it ('eax'); a repair needs the line.
+LAST_RAW = {}
+LAST_TIMING = {}
 
 
 _REG = None
@@ -750,6 +764,8 @@ def native_files_for(entry):
                 m = re.search(r'_([0-9a-f]{8})\.(c|h)$', fn)
                 if m:
                     _NATIVE_INDEX.setdefault(m.group(1), []).append(os.path.join(dirpath, fn))
+    if CANDIDATE:
+        return [CANDIDATE.get(os.path.basename(p), p) for p in _NATIVE_INDEX.get(entry, [])]
     return _NATIVE_INDEX.get(entry, [])
 
 
@@ -1404,6 +1420,8 @@ def judge_x86(entries):
         os.makedirs(objdir, exist_ok=True)
         cmd = (['cl', '/c', '/nologo', '/MT', '/W3', '/std:c11', '/bigobj',
                 '/DCOW_TICK_MEMORY', '/DCOW_BLOCK_ENTRY']
+               # several sources in one call compile side by side (PNX_CL_MP processes, 0 = one at a time)
+               + (['/MP%d' % CL_MP] if CL_MP > 1 and len(srcs) > 1 else [])
                + list(upstream.CFLAGS)
                + ['/I', 'runtime\\win32']
                # layout/calls.c includes a header that lives in runtime/portable (gthread.h). The x64 path
@@ -1483,7 +1501,82 @@ def judge_x86(entries):
             return 'TIMEOUT after %.0fs: link %s\n' % (_prove_timeout(), exe), 1
         return (p.stdout or '') + '\n' + (p.stderr or ''), p.returncode
 
+    # where a chunk's time goes, measured: one line per call in build/judge/timing/<tag>.jsonl
+    import time as _tm
+    _T = {'cl': 0.0, 'cl_n': 0, 'link': 0.0, 'link_n': 0, 'lock': 0.0, 'syntax': 0.0}
+    _cl0, _link0 = _cl, _link
+    # the prover's own first phase: cl /Zs over the chunk's units AND the whole bridges file, every call
+    _syn0 = getattr(LP, '_pnx_syntax0', None) or LP.syntax_check
+    LP._pnx_syntax0 = _syn0
+
+    def _syn(ents):
+        _t = _tm.time()
+        try:
+            return _syn0(ents)
+        finally:
+            _T['syntax'] += _tm.time() - _t
+
+    LP.syntax_check = _syn
+
+    def _cl(env, srcs, objdir, includes):
+        _t = _tm.time()
+        try:
+            return _cl0(env, srcs, objdir, includes)
+        finally:
+            _T['cl'] += _tm.time() - _t
+            _T['cl_n'] += len(srcs)
+
+    def _link(env, objs, exe):
+        _t = _tm.time()
+        try:
+            return _link0(env, objs, exe)
+        finally:
+            _T['link'] += _tm.time() - _t
+            _T['link_n'] += 1
+
+    _lock0 = getattr(LP.cowdiff, '_pnx_lock0', None) or LP.cowdiff.harness_lock
+    LP.cowdiff._pnx_lock0 = _lock0
+
+    def _lock(*a, **k):
+        _t = _tm.time()
+        try:
+            return _lock0(*a, **k)
+        finally:
+            _T['lock'] += _tm.time() - _t
+
+    LP.cowdiff.harness_lock = _lock
+    _t_all = _tm.time()
     LP._cl, LP._link = _cl, _link
+    if OBJCACHE:
+        # one object per source content for ALL workers (tools/pnx_objcache.py says why)
+        import pnx_objcache as _OC
+        _T['oc0'] = (_OC.STATS['shared'], _OC.STATS['compiled'])
+        _ocroot = os.path.join(VENDOR_WORKING, 'build', 'pnx32_shared', 'obj')
+        _ocflags = ('v1', '/MT /W3 /std:c11 /bigobj /DCOW_TICK_MEMORY /DCOW_BLOCK_ENTRY', list(upstream.CFLAGS),
+                    (_resolve(['cl'], x86_env) or ['cl'])[0])
+
+        _private0 = getattr(LP, '_pnx_cached_obj0', None) or LP._cached_obj
+        LP._pnx_cached_obj0 = _private0             # the vendor's per-worker compile, kept for what cannot be shared
+
+        def _oc_many(env, srcs, incs):
+            def _fail(out, log):
+                raise LP.CompileError(out, log)
+            # the search order _cl hands the compiler: its CFLAGS dirs, then these two, then the caller's
+            _cf = list(upstream.CFLAGS)
+            _dirs = [_cf[_i + 1] for _i in range(len(_cf) - 1) if _cf[_i] == '/I']
+            return _OC.objects(srcs, _dirs + ['runtime\\win32', 'runtime\\portable'] + list(incs), VENDOR_WORKING, _ocroot,
+                               LP.BUILD_DIR, _ocflags, lambda s, d: _cl(env, s, d, incs), _fail,
+                               lambda s: _private0(env, s, incs, 'extra_obj'))
+
+        def _oc_extra(env, incs):
+            missing = [s for s in LP.EXTRA_SRCS
+                       if not os.path.isfile(os.path.join(VENDOR_WORKING, s.replace('\\', os.sep)))]
+            if missing:
+                raise SystemExit('COW_LIFT_EXTRA_SRCS names files that are not in the tree: %s' % ', '.join(missing))
+            return _oc_many(env, list(LP.EXTRA_SRCS), incs)
+
+        LP._cached_obj = lambda env, src, incs, subdir: _oc_many(env, [src], incs)[0]
+        LP._extra_objs = _oc_extra
     # Their translated-image object cache is a module-level constant (IMG_DIR = build/lift/img) and is
     # documented as shared "because the image is the same for everybody". The SOURCE is; the OBJECTS are not.
     # Those objects were built for x64, so a 32-bit link died with LNK1112 'module machine type x64 conflicts
@@ -1502,7 +1595,9 @@ def judge_x86(entries):
     # only, so the define comes out by swapping the imported function in THIS process for one that
     # compiles the same sources the flat way, into a directory named for the configuration.
     def _image_objs_flat(env):
-        objdir = os.path.join(VENDOR_WORKING, _x220_build, 'img')
+        # the translated image is the same for every worker, and this runs inside cowdiff.harness_lock()
+        objdir = (os.path.join(VENDOR_WORKING, 'build', 'pnx32_shared', 'img') if SHARED_IMG
+                  else os.path.join(VENDOR_WORKING, _x220_build, 'img'))
         os.makedirs(objdir, exist_ok=True)
         # the cache identity, as theirs is: the flags AND the two headers whose code is inlined into
         # every object. Drop either and a stale generation keeps serving a build that quietly lacks the
@@ -1537,8 +1632,20 @@ def judge_x86(entries):
         incs = ['generated\\all', 'runtime', 'runtime\\portable', 'generated'] + list(LP.LAYOUT_INCS)
         # our _cl, so the include set and the resolved x86 toolchain are shared with the rest of the run;
         # small batches because this command line has no response-file fallback of its own.
-        for i in range(0, len(stale), 24):
-            out, rc = _cl(env, stale[i:i + 24], objdir, incs)
+        # One round of side-by-side compiles per call: the farm caps every spawn (PNX_PROVER_TIMEOUT), a killed
+        # call keeps nothing, and 24 of these files in one call does not fit under the cap.
+        _step = max(1, min(24, CL_MP)) if SHARED_IMG else 24
+        for i in range(0, len(stale), _step):
+            part = (objdir + '.part') if SHARED_IMG else objdir
+            if SHARED_IMG:
+                shutil.rmtree(part, ignore_errors=True)
+            print('  image: compiling %d to %d of %d' % (i + 1, min(i + _step, len(stale)), len(stale)), flush=True)
+            out, rc = _cl(env, stale[i:i + _step], part, incs)
+            if rc == 0 and SHARED_IMG:
+                # whole objects only: a killed compile must not leave half a file every worker then links
+                for f in os.listdir(part):
+                    if f.endswith('.obj'):
+                        os.replace(os.path.join(part, f), os.path.join(objdir, f))
             if rc != 0:
                 # write the log BEFORE raising: their handler only prints the path it was given
                 # (lift_proof.py:1517), so a CompileError whose log was never created reports a file
@@ -1576,9 +1683,14 @@ def judge_x86(entries):
         pass
     finally:
         os.environ['PATH'] = _saved_path
+        LP.cowdiff.harness_lock = _lock0
+        LP.syntax_check = _syn0
+    _note_timing(_T, _tm.time() - _t_all, len(entries))
     verdicts = {}
     # same scoping as run(): the --out file is cumulative, so take only the rows we named
     wanted86 = set(str(x).lower() for x in entries)
+    for _e in wanted86:
+        LAST_RAW.pop(_e, None)
     if os.path.exists(out):
         try:
             for k, v in json.load(open(out, encoding='utf-8')).items():
@@ -1587,8 +1699,11 @@ def judge_x86(entries):
                     verdicts[m.group(1)] = {'tier': v.get('tier'), 'why': v.get('why'),
                                             'blocks': v.get('blocks'), 'clean': v.get('clean'),
                                             'src': 'native-x86'}
+                    if v.get('raw'):
+                        LAST_RAW[m.group(1)] = str(v.get('raw'))
         except (OSError, ValueError):
             pass
+    _note_raw(verdicts)
     old = {}
     if os.path.exists(VERDICTS):
         try:
@@ -1602,6 +1717,59 @@ def judge_x86(entries):
         tiers[v.get('tier')] = tiers.get(v.get('tier'), 0) + 1
     print('  x86 verdicts: %s' % tiers)
     return verdicts
+
+
+def _side_file(kind):
+    d = os.path.join(ROOT, 'build', 'judge', kind)
+    os.makedirs(d, exist_ok=True)
+    p = os.path.join(d, '%s.jsonl' % (re.sub(r'[^0-9A-Za-z_]+', '_', os.environ.get('PNX_X86_TAG') or 'main')))
+    try:
+        if os.path.getsize(p) > 64 * 1024 * 1024:          # one generation back is enough
+            os.replace(p, p + '.old')
+    except OSError:
+        pass
+    return p
+
+
+def _note_timing(t, total, n):
+    """One line per judge_x86 call: where the seconds went. A side note must never cost a verdict."""
+    try:
+        doc = {'ts': __import__('time').time(), 'rows': n, 'total': round(total, 1), 'cl': round(t['cl'], 1),
+               'cl_n': t['cl_n'], 'link': round(t['link'], 1), 'link_n': t['link_n'], 'lock': round(t['lock'], 1),
+               'syntax': round(t.get('syntax', 0.0), 1),
+               'control': 1 if os.environ.get('PNX_POISON_INFLIGHT') else 0, 'trial': 1 if CANDIDATE else 0}
+        _oc = sys.modules.get('pnx_objcache')
+        if _oc is not None and t.get('oc0'):
+            doc['shared'] = _oc.STATS['shared'] - t['oc0'][0]         # objects this call took from the shared cache
+            doc['compiled'] = _oc.STATS['compiled'] - t['oc0'][1]     # objects this call had to compile into it
+        LAST_TIMING.clear()
+        LAST_TIMING.update(doc)
+        with open(_side_file('timing'), 'a', encoding='utf-8') as fh:
+            fh.write(json.dumps(doc) + '\n')
+        print('  time: %.0fs total = syntax check %.0fs + compile %.0fs (%d files) + link %.0fs (%d) + lock wait '
+              '%.0fs + run and the rest %.0fs'
+              % (total, t.get('syntax', 0.0), t['cl'], t['cl_n'], t['link'], t['link_n'], t['lock'],
+                 max(0.0, total - t.get('syntax', 0.0) - t['cl'] - t['link'] - t['lock'])), flush=True)
+    except Exception as exc:                                    # noqa: BLE001
+        print('  (timing not noted: %r)' % exc, flush=True)
+
+
+def _note_raw(verdicts):
+    """Keep the harness's FAIL line for every row that has one: build/judge/raw/<tag>.jsonl, newest last.
+    Not for a unit under trial (that line describes a file that is not installed) nor for a sabotaged run."""
+    if CANDIDATE or os.environ.get('PNX_POISON_INFLIGHT'):
+        return
+    try:
+        rows = [(e, v) for e, v in verdicts.items() if LAST_RAW.get(e)]
+        if not rows:
+            return
+        now = __import__('time').strftime('%Y-%m-%dT%H:%M:%S')
+        with open(_side_file('raw'), 'a', encoding='utf-8') as fh:
+            for e, v in rows:
+                fh.write(json.dumps({'e': e, 'ts': now, 'tier': v.get('tier'), 'why': v.get('why'),
+                                     'raw': LAST_RAW[e][:900]}) + '\n')
+    except Exception as exc:                                    # noqa: BLE001
+        print('  (raw lines not noted: %r)' % exc, flush=True)
 
 
 def poison_control(entries, verdicts):

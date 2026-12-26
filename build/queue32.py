@@ -354,6 +354,60 @@ def unanswered(have, e):
     return tries < int(os.environ.get('PNX_DRAIN_NOANSWER_MAX', '2'))
 
 
+def asked_at(v):
+    """When was this row last asked? `asked` is set when a proven gold was kept over a machinery no-answer: the
+    record keeps the time of its proof, and without a second stamp the row would look unasked forever."""
+    return max(_ts235((v or {}).get('ts')), _ts235((v or {}).get('asked')))
+
+
+_CUR_MEMO = {}                  # entry -> (the record's stamps, answer); drain230.shards() empties it per plan
+
+
+def is_current(JN, e, v, cfp_on=True):
+    """Was row e judged on the bytes and the links that are on disk now? One answer per plan: two pools ask the
+    same row, and each ask reads the unit, its header, its shim and every callee."""
+    key = (v.get('fp'), v.get('cfp'), v.get('ts'))
+    hit = _CUR_MEMO.get(e)
+    if hit is not None and hit[0] == key:
+        return hit[1]
+    try:
+        cur = bool(v.get('fp') == JN.verdict_fingerprint_220(e) and linked_is_current(JN, e, v, cfp_on))
+    except Exception:                              # noqa: BLE001 - an unreadable row must be re-asked, not trusted
+        cur = False
+    _CUR_MEMO[e] = (key, cur)
+    return cur
+
+
+def changed_since(JN, e, when):
+    """Did any file row e is judged from (its unit, header, shim, and those of its callees) change after `when`?"""
+    try:
+        paths = list(JN.native_files_for(e)) + [os.path.join(ROOT, 'build', 'judge_src', 'cow_%s.c' % e)]
+        for c in (JN.callees_of_235(e) or []):
+            paths += _paths_of_235(c)
+        for p in paths:
+            # `when` is a verdict's time cut to the second: a file written in that same second is not 'after' it
+            if os.path.isfile(p) and os.path.getmtime(p) > when + 1.0:
+                return True
+    except Exception:                              # noqa: BLE001 - doubt asks
+        return True
+    return False
+
+
+def due(have, e, since):
+    """Is row e still to be asked under a plan made at `since` (seconds)?
+
+    A plan is a list of rows somebody already decided to ask, and most of them HOLD a verdict: that is what stale
+    means. unanswered() is False for all of those, so using it to re-slice a shard threw the shard away: on the
+    store of 85e300287 it keeps 169 of 3,000 stale rows. A row leaves the plan when it was asked after the plan
+    was made, whatever the answer was. A machinery no-answer leaves it too (the queue already asked it a second
+    time, alone); the `noanswer` pool is where those come back. With no plan time this is unanswered(), as before.
+    """
+    if not since:
+        return unanswered(have, e)
+    v = have.get(e)
+    return not v or asked_at(v) < since
+
+
 def pool(have):
     mode = os.environ.get('XPOOL', 'todo')
     if mode == 'noanswer':
@@ -370,6 +424,29 @@ def pool(have):
         rows.sort(key=lambda e: (sizes.get(e, 0), e))
         print('  noanswer: %d rows hold a reason the prover itself does not call an answer (%s)'
               % (len(rows), ','.join(noanswer_reasons()) or 'switch off'), flush=True)
+        return rows
+    if mode == 'calls':
+        # Units that CALL something, not gold, whose verdict is older than the code it was proved against. They
+        # come smallest first: of the 934 re-judged after the call fixes, the smallest quarter gave 17% gold and
+        # the largest 3%.
+        sys.path.insert(0, os.path.join(ROOT, 'tools'))
+        import judge_native as _J
+        rows = []
+        on_disk = units_on_disk()                  # a row with no unit cannot be asked
+        for e, v in sorted((have or {}).items()):
+            if not v or v.get('tier') == 'gold' or e not in on_disk:
+                continue
+            try:
+                if not _J.callees_of_235(e):
+                    continue
+            except Exception:                      # noqa: BLE001 - an unreadable row must be re-asked, not trusted
+                pass
+            if is_current(_J, e, v, True):
+                continue
+            rows.append(e)
+        sizes = unit_sizes()
+        rows.sort(key=lambda e: (sizes.get(e, 0), e))
+        print('  calls: %d calling units hold a verdict older than their code' % len(rows), flush=True)
         return rows
     if mode == 'stale':
         # PASS 220: the goal is that judged gold is the REAL number. A gold row whose bytes moved since it was
@@ -401,11 +478,8 @@ def pool(have):
         for e, v in sorted((have or {}).items()):
             if not v:
                 continue
-            try:
-                if v.get('fp') == _J.verdict_fingerprint_220(e) and linked_is_current(_J, e, v, cfp_on):
-                    continue                     # proved against the bytes AND the links we have
-            except Exception:                      # noqa: BLE001 - an unreadable row must be re-asked, not trusted
-                pass
+            if is_current(_J, e, v, cfp_on):
+                continue                         # proved against the bytes AND the links we have
             if e in moved:
                 linked.append(e)
             elif v.get('tier') == 'gold':
@@ -416,12 +490,13 @@ def pool(have):
               % (len(linked), len(gold), len(other), 'on' if cfp_on else 'off'), flush=True)
         return linked + gold + other
     if mode.endswith('.json') and os.path.isfile(os.path.join(HERE, mode)):
-        rows = sorted(json.load(open(os.path.join(HERE, mode), encoding='utf-8')))
+        # the order in the file is the order somebody chose (best yield first); sorting by address threw it away
+        rows = list(dict.fromkeys(json.load(open(os.path.join(HERE, mode), encoding='utf-8'))))
         # filter by what the store already holds. The file is a PLAN, not a queue position: without this a
         # restart re-asks the rows it already judged (it burned 330 rows of work and reported no growth,
         # because the printed 'judged' count and the pool both ignored the store). XREFRESH=1 re-asks anyway.
         if os.environ.get('XREFRESH', '') != '1':
-            rows = [e for e in rows if unanswered(have, e)]      # PASS 234: a no-answer is still askable
+            rows = [e for e in rows if due(have, e, float(os.environ.get('XPLAN') or 0))]
         return rows
     u = units_on_disk()                                # only rows we can actually judge
     if mode == 'changed':
@@ -522,6 +597,9 @@ def main():
     t0 = time.time()
     asked = 0
     while todo and time.time() - t0 < BUDGET:
+        if os.path.isfile(os.path.join(HERE, 'drain.finish')):
+            print('finish asked: the last chunk is booked, leaving', flush=True)
+            break
         batch, todo = todo[:CHUNK], todo[CHUNK:]
         try:
             v = JN.judge_x86(batch) or {}
@@ -564,8 +642,7 @@ def main():
                 r['cfp'] = None
             r['ts'] = time.strftime('%Y-%m-%dT%H:%M:%S%z')
             old = cur.get(e) or {}
-            if (old.get('tier') == 'error' and old.get('why') in NO_ANSWER
-                    and r.get('why') in NO_ANSWER):
+            if is_noanswer_rec(old) and is_noanswer_rec(r):     # the same test that decides who may be asked again
                 # PASS 234: a row re-asked because it never answered, that failed to answer again. Counting it is
                 # what lets the queue spend a core on it ONCE and then stop, instead of looping on it forever.
                 r['na'] = int(old.get('na') or 0) + 1
@@ -584,6 +661,7 @@ def main():
                 if _same:
                     old = dict(old)
                     old['na'] = int(old.get('na') or 0) + 1
+                    old['asked'] = r['ts']
                     old['shadow'] = '%s/%s' % (r.get('tier'), r.get('why'))
                     cur[e] = old                                # keep the proven verdict
                     print('  gold kept despite %s/%s for %s (same bytes; re-ask %s)'
