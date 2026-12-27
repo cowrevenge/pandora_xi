@@ -19,7 +19,7 @@ extern uintptr_t Event_Wait(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 uint32_t FsFileQueue_hasFileEvent(struct o_101a0f30_0 *self, uintptr_t in_edx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
-    struct o_101a0f30_v5 *ecx;
+    struct o_101a0950_1 *ecx;
     uintptr_t edx;
     uintptr_t t1;
     uint32_t t2;
@@ -41,6 +41,9 @@ L_101a0f50:;
     return t3 & 0xffffff00u;
     return 0u;
 }
+
+#undef TextInputFiles_ReleaseSemaphoreAt4
+#undef Event_Wait
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define FsFileQueue_hasFileEvent(a0, a1, a2, a3) FsFileQueue_hasFileEvent((struct o_101a0f30_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3))

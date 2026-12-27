@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t YkWndSearchList_open_name_search_inner_step(uint32_t *arg1);
+uint32_t YkWndSearchList_open_name_search_inner_step(uintptr_t *arg1);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define YkWndSearchList_open_name_search_inner_step(a0) YkWndSearchList_open_name_search_inner_step((uint32_t *)(uintptr_t)(a0))
+#define YkWndSearchList_open_name_search_inner_step(a0) YkWndSearchList_open_name_search_inner_step((uintptr_t *)(uintptr_t)(a0))
 #endif

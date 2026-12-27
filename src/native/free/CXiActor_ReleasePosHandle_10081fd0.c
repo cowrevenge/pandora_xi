@@ -4,14 +4,14 @@
 
 void CXiActor_ReleasePosHandle(struct o_10081fb0_0 *param_1, uintptr_t *out_eax)
 {
-    uint32_t uVar1;
-    uVar1 = param_1->f_88;
+    uintptr_t uVar1;
+    uVar1 = param_1->a_34[21].f_0;
     if ((((uint8_t)uVar1) & 1) == 1)
     {
-        uVar1 = uVar1 & 0xfffffffe;
-        param_1->f_88 = uVar1;
+        uVar1 = (uint32_t)uVar1 & 0xfffffffe;
+        param_1->a_34[21].f_0 = uVar1;
     }
-    *out_eax = (uint32_t)(uVar1 & 0xffffff00);
+    *out_eax = (uint32_t)((uint32_t)uVar1 & 0xffffff00);
     return;
 }
 

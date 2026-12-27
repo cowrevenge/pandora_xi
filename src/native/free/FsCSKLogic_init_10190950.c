@@ -12,13 +12,15 @@ extern void FsCSKLogic_initialUpdate(uintptr_t);
 void FsCSKLogic_init(struct o_10190950_0 *param_1, struct o_10190950_1 *param_2, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     param_1->f_4 = 0xe;
-    param_1->f_18 = (struct o_n5481 *)param_2;
+    param_1->f_18 = (struct o_n8769 *)param_2;
     param_1->f_c = 0;
     param_1->f_8 = 0;
     (FsCSKLogic_initialUpdate((uintptr_t)param_1), 0u);
     *out_eax = 1;
     return;
 }
+
+#undef FsCSKLogic_initialUpdate
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define FsCSKLogic_init(a0, a1, a2, a3) FsCSKLogic_init((struct o_10190950_0 *)(uintptr_t)(a0), (struct o_10190950_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

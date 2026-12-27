@@ -6,7 +6,7 @@
 uint32_t password_window_is_closed(struct o_10163310_0 *self)
 {
     uintptr_t pnx_callee_eax = 0u;
-    struct x_menu_actionm1 *ecx = self->f_c;
+    struct o_10163310_v0 *ecx = self->f_c;
     if (ecx == 0)
     {
         return 1u;

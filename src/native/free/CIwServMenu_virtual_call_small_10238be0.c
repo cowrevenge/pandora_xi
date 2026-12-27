@@ -2,14 +2,15 @@
 #define XI_TYPED
 #include "CIwServMenu_virtual_call_small_10238be0.h"
 
-void CIwServMenu_virtual_call_small(uint32_t pnx_entry, uint32_t arg1, struct o_10019520_0 **arg3, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+void CIwServMenu_virtual_call_small(uint32_t pnx_entry, uint32_t arg1, struct o_10001cc0_1 **arg3, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t eax;
     uintptr_t edx;
-    struct o_10019520_0 *t1;
+    struct o_10001cc0_1 *t1;
     uintptr_t t2;
     uint32_t t3;
-    struct o_10019520_0 *t4;
+    struct o_10001cc0_1 *t4;
     uintptr_t t5;
     uintptr_t t6;
     switch (pnx_entry)
@@ -57,7 +58,7 @@ E_10238bef:;
     *out_eax = (uintptr_t)(*arg3);
     *out_edx = in_edx;
     t1 = *arg3;
-    t2 = XI_CALL((uintptr_t)t1->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)arg3, (uintptr_t)6u, (uintptr_t)1u);
+    t2 = XI_CALL_AT(0, (uintptr_t)t1->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)arg3, (uintptr_t)6u, (uintptr_t)1u);
     t3 = (uint32_t)(*out_edx);
     *out_edx = t3;
     return;
@@ -66,7 +67,7 @@ E_10238bfd:;
     *out_eax = arg1;
     *out_edx = (uintptr_t)(*arg3);
     t4 = *arg3;
-    t5 = XI_CALL((uintptr_t)t4->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)arg3, (uintptr_t)5u, (uintptr_t)1u);
+    t5 = XI_CALL_AT(0, (uintptr_t)t4->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)arg3, (uintptr_t)5u, (uintptr_t)1u);
     t6 = (*out_edx);
     eax = t5;
     edx = t6;
@@ -77,4 +78,4 @@ E_10238c0a:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CIwServMenu_virtual_call_small(a0, a1, a2, a3, a4, a5, a6) CIwServMenu_virtual_call_small(((a0) == 0x10238be8u ? 1u : (a0) == 0x10238beau ? 2u : (a0) == 0x10238befu ? 3u : (a0) == 0x10238bfdu ? 4u : (a0) == 0x10238c0au ? 5u : 0u), (a1), (struct o_10019520_0 **)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))
+#define CIwServMenu_virtual_call_small(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a4) CIwServMenu_virtual_call_small(((a0) == 0x10238be8u ? 1u : (a0) == 0x10238beau ? 2u : (a0) == 0x10238befu ? 3u : (a0) == 0x10238bfdu ? 4u : (a0) == 0x10238c0au ? 5u : 0u), (a1), (struct o_10001cc0_1 **)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

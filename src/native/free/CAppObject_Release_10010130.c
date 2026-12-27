@@ -5,6 +5,7 @@
 
 uint32_t CAppObject_Release(struct o_10010130_0 *arg1, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
@@ -34,10 +35,10 @@ uint32_t CAppObject_Release(struct o_10010130_0 *arg1, uint32_t in_eax, uint32_t
             arg1->f_4 = 1u;
             *out_eax = in_eax;
             *out_edx = in_edx;
-            t2 = XI_CALL((uintptr_t)g_10329194, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)(&g_10456704));
+            t2 = XI_CALL_AT(0, (uintptr_t)g_10329194, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)(&g_10456704));
             t3 = (uint32_t)(*out_ecx);
             t4 = (uint32_t)(*out_edx);
-            operator_delete((uintptr_t)arg1, out_eax, out_ecx);
+            (XI_AT(-8) operator_delete((uintptr_t)arg1, out_eax, out_ecx));
             t5 = (uint32_t)(*out_edx);
             edx = t5;
         }
@@ -48,4 +49,4 @@ uint32_t CAppObject_Release(struct o_10010130_0 *arg1, uint32_t in_eax, uint32_t
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CAppObject_Release(a0, a1, a2, a3, a4, a5, a6) CAppObject_Release((struct o_10010130_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))
+#define CAppObject_Release(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a3) CAppObject_Release((struct o_10010130_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

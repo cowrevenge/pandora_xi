@@ -6,6 +6,7 @@
 
 void Gfx_forward_indirect_shared_step(struct o_1006a9d0_0 *self, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
     uintptr_t ecx;
@@ -15,7 +16,7 @@ void Gfx_forward_indirect_shared_step(struct o_1006a9d0_0 *self, uint32_t in_edx
     uintptr_t t3;
     uintptr_t t4;
     uint32_t t5;
-    struct o_100030c0_v5 *t6;
+    struct o_1006a9d0_v16 *t6;
     uintptr_t t7;
     if (self->f_18 == 0)
     {
@@ -34,7 +35,7 @@ void Gfx_forward_indirect_shared_step(struct o_1006a9d0_0 *self, uint32_t in_edx
             eax = self->f_1c;
             *out_ecx = (uintptr_t)self;
             *out_edx = in_edx;
-            operator_delete(eax, &pnx_callee_eax, out_ecx);
+            (XI_AT(-8) operator_delete(eax, &pnx_callee_eax, out_ecx));
             t1 = ((void *)(*out_ecx));
             t2 = (uint32_t)(*out_edx);
             self->f_1c = 0u;
@@ -53,8 +54,8 @@ void Gfx_forward_indirect_shared_step(struct o_1006a9d0_0 *self, uint32_t in_edx
     if (self->f_4 != 0)
     {
         eax = (uintptr_t)self->f_4;
-        t6 = *((struct o_100030c0_v5 **)eax);
-        XI_CALL((uintptr_t)t6->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t6, (uintptr_t)((struct o_100030c0_v5 **)eax));
+        t6 = *((struct o_1006a9d0_v16 **)eax);
+        XI_CALL_AT(-4, (uintptr_t)t6->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t6, (uintptr_t)((struct o_1006a9d0_v16 **)eax));
         t7 = (*out_ecx);
         self->f_4 = 0;
         ecx = t7;
@@ -62,11 +63,11 @@ void Gfx_forward_indirect_shared_step(struct o_1006a9d0_0 *self, uint32_t in_edx
     if (self->f_8 != 0)
     {
         eax = (uintptr_t)self->f_8;
-        XI_CALL((uintptr_t)(*((struct o_100030c0_v5 **)eax))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)((struct o_100030c0_v5 **)eax));
+        XI_CALL_AT(-4, (uintptr_t)(*((struct o_100030c0_v5 **)eax))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)((struct o_100030c0_v5 **)eax));
         self->f_8 = 0;
     }
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Gfx_forward_indirect_shared_step(a0, a1, a2, a3, a4) Gfx_forward_indirect_shared_step((struct o_1006a9d0_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))
+#define Gfx_forward_indirect_shared_step(a0, a1, a2, a3, a4) (XI_SP(a2) Gfx_forward_indirect_shared_step((struct o_1006a9d0_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

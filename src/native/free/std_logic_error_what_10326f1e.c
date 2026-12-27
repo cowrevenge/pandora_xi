@@ -1,18 +1,17 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10326f1e */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10326f1e.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "std_logic_error_what_10326f1e.h"
 
-void std_logic_error_what(struct o_10326f1e_0 *param_1, uintptr_t *out_eax)
+void std_logic_error_what(uint32_t *param_1, uint32_t *out_eax)
 {
-    uintptr_t puVar1;
-    puVar1 = param_1->f_10;
-    if (((uint32_t)puVar1) == 0x0)
-    {
-        puVar1 = (uintptr_t)(&g_1033ce70);
-    }
-    *out_eax = puVar1;
-    return;
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+    uint32_t puVar1;
+    puVar1 = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 16u)));
+      if (puVar1 == (uint32_t)0x0) {
+        puVar1 = 0x1033ce70u;
+      }
+      *out_eax = (uint32_t)(puVar1); return;
+/* COW_LIFTED END */
 }
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define std_logic_error_what(a0, a1) std_logic_error_what((struct o_10326f1e_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

@@ -1,40 +1,48 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10067de0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10067de0 */
+#define XI_TYPED
 #include "script_logic_small_10067de0.h"
-#include "script_string_scan_small_a_10067e10.h"
 
-uint32_t script_logic_small(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+/* not converted yet: script_string_scan_small_a */
+#ifdef XI_JUDGE32
+#include "script_string_scan_small_a_10067e10.h"
+#define script_string_scan_small_a(a0, a1, a2) ((uintptr_t)(uint32_t)(script_string_scan_small_a)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2)))
+#else
+extern uintptr_t script_string_scan_small_a(uintptr_t, uintptr_t, uintptr_t);
+#endif
+uintptr_t script_logic_small(struct o_10067de0_0 *self, struct o_10067de0_1 *arg1, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uint32_t eax;
     uint32_t edx;
-    uint32_t esi;
+    uintptr_t esi;
     uint32_t t1;
     uint32_t t2;
-    if (xi_ld8(XI_PTR(unsigned char *, arg1) + (0)) == 0u)
+    if (arg1->f_0 == 0u)
     {
         edx = in_edx;
         goto L_10067dfe;
     }
-    eax = (in_eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg1) + (0));
+    eax = (in_eax & 0xffffff00u) | arg1->f_0;
     edx = in_edx;
-    esi = arg1;
-L_10067dee: ;
+    esi = (uintptr_t)arg1;
+L_10067dee:;
     *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (uint32_t)(uintptr_t)(script_string_scan_small_a((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, 0u));
-    t2 = (*out_edx);
-    if (xi_ld8(XI_PTR(unsigned char *, esi) + (1)) != 0u)
+    t1 = ((uint32_t)script_string_scan_small_a((uintptr_t)self, eax, 0u));
+    t2 = (uint32_t)(*out_edx);
+    if (((struct o_10067de0_v9 *)esi)[1].f_0 != 0u)
     {
-        eax = (t1 & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, esi) + (1));
+        eax = (t1 & 0xffffff00u) | ((struct o_10067de0_v9 *)esi)[1].f_0;
         edx = t2;
-        esi = esi + 1u;
+        esi = (uintptr_t)((((struct o_10067de0_v9 *)esi) + (1)));
         goto L_10067dee;
     }
     edx = t2;
-L_10067dfe: ;
+L_10067dfe:;
     *out_edx = edx;
-    return (uint32_t)(uintptr_t)(self);
+    return (uintptr_t)self;
     return eax;
 }
+
+#undef script_string_scan_small_a
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define script_logic_small(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)script_logic_small((struct o_10067de0_0 *)(uintptr_t)(a0), (struct o_10067de0_1 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5)))

@@ -1,11 +1,10 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102b43d0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102b43d0 */
+#define XI_TYPED
 #include "sqshUtil_WeldVertices_shared_step_102b43d0.h"
 
-uint32_t sqshUtil_WeldVertices_shared_step(uint32_t arg1, uint32_t arg2, uint32_t in_fswx, uint32_t pnx_sp0_src, float arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uint32_t sqshUtil_WeldVertices_shared_step(struct o_1001e7d0_1 *arg1, struct o_1001e7d0_1 *arg2, uint32_t in_fswx, float arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-double d1;
+    double d1;
     double d2;
     double d3;
     double d4;
@@ -15,8 +14,8 @@ double d1;
     uint32_t eax;
     double loc_4_f;
     double x0;
-    d1 = (double)(float)-(double)arg_0xc;
-    d2 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (0)) - (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (0)));
+    d1 = (double)((float)(-((double)arg_0xc)));
+    d2 = xi_fr(pnx_fcw, ((double)arg1->f_0) - ((double)arg2->f_0));
     d3 = (double)arg_0xc;
     if ((xi_fsw(d2, d3, (*pnx_top), 1u, in_fswx) & 0x4100u) != 0u)
     {
@@ -29,16 +28,16 @@ double d1;
     loc_4_f = d1;
     x0 = d2;
     return eax & 0xffffff00u;
-L_102b43fc: ;
+L_102b43fc:;
     if (!(x0 < loc_4_f))
     {
-        eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(x0, loc_4_f, (*pnx_top), 0u, in_fswx);
+        eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw(x0, loc_4_f, (*pnx_top), 0u, in_fswx));
         goto L_102b440b;
     }
-    eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(x0, loc_4_f, (*pnx_top), 0u, in_fswx);
+    eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw(x0, loc_4_f, (*pnx_top), 0u, in_fswx));
     return eax & 0xffffff00u;
-L_102b440b: ;
-    d4 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (4)) - (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (4)));
+L_102b440b:;
+    d4 = xi_fr(pnx_fcw, ((double)arg1->f_4) - ((double)arg2->f_4));
     d5 = (double)arg_0xc;
     if ((xi_fsw(d4, d5, (*pnx_top), 1u, in_fswx) & 0x4100u) != 0u)
     {
@@ -49,16 +48,16 @@ L_102b440b: ;
     eax = xi_fsw(d4, d5, (*pnx_top), 1u, in_fswx) & 0x4100u;
     x0 = d4;
     return eax & 0xffffff00u;
-L_102b4426: ;
+L_102b4426:;
     if (!(x0 < loc_4_f))
     {
-        eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(x0, loc_4_f, (*pnx_top), 0u, in_fswx);
+        eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw(x0, loc_4_f, (*pnx_top), 0u, in_fswx));
         goto L_102b4435;
     }
-    eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(x0, loc_4_f, (*pnx_top), 0u, in_fswx);
+    eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw(x0, loc_4_f, (*pnx_top), 0u, in_fswx));
     return eax & 0xffffff00u;
-L_102b4435: ;
-    d6 = xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (8)) - (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (8)));
+L_102b4435:;
+    d6 = xi_fr(pnx_fcw, ((double)arg1->f_8) - ((double)arg2->f_8));
     d7 = (double)arg_0xc;
     if ((xi_fsw(d6, d7, (*pnx_top), 1u, in_fswx) & 0x4100u) != 0u)
     {
@@ -69,15 +68,18 @@ L_102b4435: ;
     eax = xi_fsw(d6, d7, (*pnx_top), 1u, in_fswx) & 0x4100u;
     x0 = d6;
     return eax & 0xffffff00u;
-L_102b4450: ;
+L_102b4450:;
     if (!(x0 < loc_4_f))
     {
-        eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(x0, loc_4_f, (*pnx_top), 0u, in_fswx);
+        eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw(x0, loc_4_f, (*pnx_top), 0u, in_fswx));
         goto L_102b445f;
     }
-    eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(x0, loc_4_f, (*pnx_top), 0u, in_fswx);
+    eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw(x0, loc_4_f, (*pnx_top), 0u, in_fswx));
     return eax & 0xffffff00u;
-L_102b445f: ;
-    return (eax & 0xffffff00u) | (uint8_t)(eax | 0xffu);
+L_102b445f:;
+    return (eax & 0xffffff00u) | ((uint8_t)(eax | 0xffu));
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define sqshUtil_WeldVertices_shared_step(a0, a1, a2, a3, a4, a5, a6, a7) sqshUtil_WeldVertices_shared_step((struct o_1001e7d0_1 *)(uintptr_t)(a0), (struct o_1001e7d0_1 *)(uintptr_t)(a1), (a2), (a4), (a5), (a6), (a7))

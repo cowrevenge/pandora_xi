@@ -12,16 +12,19 @@ extern void forward_to_DmsgTextSubD_reset_member_indirect_stub(uintptr_t, uintpt
 #endif
 void TargetMenuSubC_deleting_dtor(struct o_10154f40_0 *param_1, uint32_t param_2, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
+    XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     *out_esi = (uint32_t)(*out_ecx);
     *out_eax = (forward_to_DmsgTextSubD_reset_member_indirect_stub((uintptr_t)param_1, (uint32_t)(*out_eax), &pnx_callee_ecx, out_edx), 0u);
     if ((param_2 & 1) != 0)
     {
-        *out_eax = operator_delete(in_esi, out_eax, &pnx_callee_ecx);
+        *out_eax = (XI_AT(-8) operator_delete(in_esi, out_eax, &pnx_callee_ecx));
     }
     *out_eax = (uintptr_t)param_1;
     return;
 }
 
+#undef forward_to_DmsgTextSubD_reset_member_indirect_stub
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define TargetMenuSubC_deleting_dtor(a0, a1, a2, a3, a4, a5, a6, a7) TargetMenuSubC_deleting_dtor((struct o_10154f40_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))
+#define TargetMenuSubC_deleting_dtor(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a3) TargetMenuSubC_deleting_dtor((struct o_10154f40_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

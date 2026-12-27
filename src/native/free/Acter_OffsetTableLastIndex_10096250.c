@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "Acter_OffsetTableLastIndex_10096250.h"
 
-void Acter_OffsetTableLastIndex(struct o_10019030_0 *param_1, uintptr_t *out_eax)
+void Acter_OffsetTableLastIndex(struct o_1000f790_v127 *param_1, uintptr_t *out_eax)
 {
     if (param_1 == 0)
     {
@@ -14,4 +14,4 @@ void Acter_OffsetTableLastIndex(struct o_10019030_0 *param_1, uintptr_t *out_eax
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Acter_OffsetTableLastIndex(a0, a1) Acter_OffsetTableLastIndex((struct o_10019030_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
+#define Acter_OffsetTableLastIndex(a0, a1) Acter_OffsetTableLastIndex((struct o_1000f790_v127 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

@@ -5,6 +5,7 @@
 
 void CTkDelivery_PhaseSendRequest(struct o_1012fa10_0 *self, uint32_t in_edx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t eax;
@@ -43,7 +44,7 @@ L_1012fa6c:;
     return;
 L_1012fa32:;
     *out_edx = in_edx & 0xffffff00u;
-    t1 = (SendReqPost_send(2u, esi, &pnx_callee_eax, &pnx_callee_ecx, out_edx), (uint32_t)pnx_callee_eax);
+    t1 = ((XI_AT(-12) SendReqPost_send(2u, esi, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), (uint32_t)pnx_callee_eax);
     t2 = (uint32_t)(*out_edx);
     if (((uint8_t)t1) == 0u)
     {
@@ -73,4 +74,4 @@ L_1012fa9b:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkDelivery_PhaseSendRequest(a0, a1, a2, a3) CTkDelivery_PhaseSendRequest((struct o_1012fa10_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3))
+#define CTkDelivery_PhaseSendRequest(a0, a1, a2, a3) (XI_SP(a2) CTkDelivery_PhaseSendRequest((struct o_1012fa10_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3)))

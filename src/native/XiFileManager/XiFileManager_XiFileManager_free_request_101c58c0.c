@@ -5,6 +5,7 @@
 
 void XiFileManager_XiFileManager_free_request(void *self, struct o_10003710_v50 *arg1, uint32_t arg2, struct o_10003710_v50 *arg3, uint32_t in_df, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     uint32_t ecx;
     uintptr_t edi;
@@ -17,7 +18,7 @@ void XiFileManager_XiFileManager_free_request(void *self, struct o_10003710_v50 
         goto L_101c58d7;
     }
     *out_eax = (uintptr_t)arg1;
-    t1 = (uint32_t)operator_delete((uintptr_t)arg1, out_eax, &pnx_callee_ecx);
+    t1 = (uint32_t)(XI_AT(-8) operator_delete((uintptr_t)arg1, out_eax, &pnx_callee_ecx));
     t2 = (uint32_t)(*out_edx);
     *out_edx = t2;
     return;
@@ -54,4 +55,4 @@ L_101c58d7:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiFileManager_XiFileManager_free_request(a0, a1, a2, a3, a4, a5, a6, a7, a8) XiFileManager_XiFileManager_free_request((void *)(uintptr_t)(a0), (struct o_10003710_v50 *)(uintptr_t)(a1), (a2), (struct o_10003710_v50 *)(uintptr_t)(a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))
+#define XiFileManager_XiFileManager_free_request(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a6) XiFileManager_XiFileManager_free_request((void *)(uintptr_t)(a0), (struct o_10003710_v50 *)(uintptr_t)(a1), (a2), (struct o_10003710_v50 *)(uintptr_t)(a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

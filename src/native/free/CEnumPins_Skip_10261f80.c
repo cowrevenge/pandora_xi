@@ -1,56 +1,87 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10261f80.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10261f80 */
+#define XI_TYPED
 #include "CEnumPins_Skip_10261f80.h"
 
-uint32_t CEnumPins_Skip(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t CEnumPins_Skip(uint32_t pnx_entry, struct o_10261f80_1 *arg1, uint32_t arg2, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
-uint32_t eax;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#else
+    uint32_t l_4;
+#endif
+    uint32_t eax;
     uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
+    struct o_10049520_v4 *t1;
+    uintptr_t t2;
     uint32_t t3;
-    ;
     switch (pnx_entry)
     {
-    case 0x10261f92u: eax = (*out_eax); edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10261f92;
-    case 0x10261f9bu: eax = (*out_eax); edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10261f9b;
-    case 0x10261fabu: eax = (*out_eax); edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10261fab;
-    case 0x10261fb4u: eax = (*out_eax); edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10261fb4;
-    default: break;
+        case 1:
+            eax = (uint32_t)(*out_eax);
+            edx = (uint32_t)(*out_edx);
+            in_esi = l_4;
+            *out_esi = l_4;
+            goto E_10261f92;
+        case 2:
+            eax = (uint32_t)(*out_eax);
+            edx = (uint32_t)(*out_edx);
+            in_esi = l_4;
+            *out_esi = l_4;
+            goto E_10261f9b;
+        case 3:
+            eax = (uint32_t)(*out_eax);
+            edx = (uint32_t)(*out_edx);
+            in_esi = l_4;
+            *out_esi = l_4;
+            goto E_10261fab;
+        case 4:
+            eax = (uint32_t)(*out_eax);
+            edx = (uint32_t)(*out_edx);
+            in_esi = l_4;
+            *out_esi = l_4;
+            goto E_10261fb4;
+        default:
+            break;
     }
-E_10261f80:
-    *out_eax = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (12))) + (0));
+E_10261f80:;
+    *out_eax = (uintptr_t)(*arg1->f_c);
     *out_edx = in_edx;
-    t1 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (12))) + (0));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t2 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (20))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, arg1) + (12))));
-    t3 = (*out_edx);
-    if (t2 == xi_ld32(XI_PTR(unsigned char *, arg1) + (16))) goto L_10261f9b;
+    t1 = *arg1->f_c;
+    t2 = XI_CALL_AT(-4, (uintptr_t)t1->f_14, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)arg1->f_c);
+    t3 = (uint32_t)(*out_edx);
+    if (t2 == arg1->f_10)
+    {
+        goto L_10261f9b;
+    }
     edx = t3;
-E_10261f92:
+E_10261f92:;
     *out_esi = in_esi;
     *out_edx = edx;
     return 0x80040203u;
-L_10261f9b: ;
-E_10261f9b:
-    if (arg2 <= xi_ld32(XI_PTR(unsigned char *, arg1) + (8)) - xi_ld32(XI_PTR(unsigned char *, arg1) + (4)))
+L_10261f9b:;
+E_10261f9b:;
+    if (arg2 <= (arg1->f_8 - arg1->f_4))
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (4));
-        edx = xi_ld32(XI_PTR(unsigned char *, arg1) + (8)) - xi_ld32(XI_PTR(unsigned char *, arg1) + (4));
+        eax = arg1->f_4;
+        edx = arg1->f_8 - arg1->f_4;
         goto L_10261fb4;
     }
-    edx = xi_ld32(XI_PTR(unsigned char *, arg1) + (8)) - xi_ld32(XI_PTR(unsigned char *, arg1) + (4));
-E_10261fab:
+    edx = arg1->f_8 - arg1->f_4;
+E_10261fab:;
     *out_esi = in_esi;
     *out_edx = edx;
     return 1u;
-L_10261fb4: ;
-E_10261fb4:
-    xi_st32(XI_PTR(unsigned char *, arg1) + (4), (uint32_t)(arg2 + eax));
+L_10261fb4:;
+E_10261fb4:;
+    arg1->f_4 = (uint32_t)(arg2 + eax);
     *out_esi = in_esi;
     *out_edx = edx;
     return 0u;
     return eax;
 }
+
+#undef l_4
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CEnumPins_Skip(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a5) CEnumPins_Skip(((a0) == 0x10261f92u ? 1u : (a0) == 0x10261f9bu ? 2u : (a0) == 0x10261fabu ? 3u : (a0) == 0x10261fb4u ? 4u : 0u), (struct o_10261f80_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

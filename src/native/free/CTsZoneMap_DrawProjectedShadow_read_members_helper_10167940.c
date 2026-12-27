@@ -9,7 +9,7 @@ void CTsZoneMap_DrawProjectedShadow_read_members_helper(struct o_10167940_0 *par
         *out_eax = 0;
         return;
     }
-    *out_eax = (uintptr_t)(&param_1->p_8);
+    *out_eax = (uintptr_t)(&param_1->f_8);
     return;
 }
 

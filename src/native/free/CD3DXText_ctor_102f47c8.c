@@ -1,39 +1,39 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102f47c8.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102f47c8 */
+#define XI_TYPED
 #include "CD3DXText_ctor_102f47c8.h"
 
-void CD3DXText_ctor(uint32_t param_1, uint32_t in_ecx, uint32_t *out_eax, uint32_t *out_edx)
+void CD3DXText_ctor(struct o_102f47c8_0 *param_1, uintptr_t in_ecx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-*out_eax = in_ecx;
-*out_edx = 0u;
-*out_eax = (uint32_t)(param_1);
-*out_edx = (uint32_t)(0x0u);
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t puVar1;
-    int iVar2;
-    xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(1));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (4), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (12), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (8), (uint32_t)(0));
-      puVar1 = param_1 + 4u * (uint32_t)(0xc);
-      iVar2 = 8;
-      do {
-        xi_st32(XI_PTR(unsigned char *, puVar1) + (-32), (uint32_t)(0));
-        xi_st32(XI_PTR(unsigned char *, puVar1) + (0), (uint32_t)(0));
-        puVar1 = puVar1 + 4u * (uint32_t)(1);
-        iVar2 = iVar2 + -1;
-      } while (iVar2 != 0);
-      xi_st32(XI_PTR(unsigned char *, param_1) + (96), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (100), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (104), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (152), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (156), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (168), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (108), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (172), (uint32_t)(0));
-      return;
-/* COW_LIFTED END */
+    *out_eax = in_ecx;
+    *out_edx = 0u;
+    *out_eax = (uintptr_t)param_1;
+    *out_edx = 0x0u;
+    uintptr_t puVar1;
+    uint32_t iVar2;
+    param_1->f_0 = 1;
+    param_1->f_4 = 0;
+    param_1->f_c = 0;
+    param_1->f_8 = 0;
+    puVar1 = (uintptr_t)(&param_1->p_30);
+    iVar2 = 8;
+    do
+    {
+        ((uint32_t *)puVar1)[-8] = 0;
+        *((uint32_t *)puVar1) = 0;
+        puVar1 = (uintptr_t)(((uint32_t *)puVar1) + (1));
+        iVar2 = iVar2 + (-1);
+    }
+    while (iVar2 != 0);
+    param_1->f_60 = 0;
+    param_1->f_64 = 0;
+    param_1->f_68 = 0;
+    param_1->f_98 = 0;
+    param_1->f_9c = 0;
+    param_1->f_a8 = 0;
+    param_1->f_6c = 0;
+    param_1->f_ac = 0;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CD3DXText_ctor(a0, a1, a2, a3) CD3DXText_ctor((struct o_102f47c8_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

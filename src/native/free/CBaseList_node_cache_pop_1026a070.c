@@ -2,14 +2,14 @@
 #define XI_TYPED
 #include "CBaseList_node_cache_pop_1026a070.h"
 
-uint32_t CBaseList_node_cache_pop(struct o_1026a070_0 *self, struct o_1026a070_1 *arg1, struct o_10269ff0_0 *arg2, uint32_t in_edx, uintptr_t *out_edx)
+uint32_t CBaseList_node_cache_pop(struct o_1026a070_0 *self, struct o_1026a070_1 *arg1, struct o_1026a070_2 *arg2, uint32_t in_edx, uintptr_t *out_edx)
 {
     uintptr_t eax;
     uint32_t edi;
     uintptr_t edx;
     uintptr_t t1;
     uintptr_t t2;
-    struct o_1007e220_1 *t3;
+    struct o_1002c800_v1 *t3;
     uint32_t t4;
     uint32_t t5;
     if (arg1 == 0)
@@ -37,7 +37,7 @@ uint32_t CBaseList_node_cache_pop(struct o_1026a070_0 *self, struct o_1026a070_1
         if (self->f_4 != 0)
         {
             edx = (uintptr_t)self->f_4;
-            ((struct o_10109e50_v18 *)edx)->f_4 = (uintptr_t)arg2->f_0;
+            ((struct o_1002c800_v8 *)edx)->f_4 = (uintptr_t)arg2->f_0;
         }
         if (arg2->f_4 == 0)
         {
@@ -45,7 +45,7 @@ uint32_t CBaseList_node_cache_pop(struct o_1026a070_0 *self, struct o_1026a070_1
             arg2->f_4 = t2;
         }
         t3 = arg1->f_0;
-        self->f_4 = (struct o_10109e50_v18 *)t3;
+        self->f_4 = (struct o_1002c800_v8 *)t3;
         if (t3 == 0)
         {
             edx = (uintptr_t)t3;
@@ -55,7 +55,7 @@ uint32_t CBaseList_node_cache_pop(struct o_1026a070_0 *self, struct o_1026a070_1
         if (self->f_4 != 0)
         {
             edx = (uintptr_t)self->f_4;
-            ((struct o_10109e50_v18 *)edx)->f_4 = 0u;
+            ((struct o_1002c800_v8 *)edx)->f_4 = 0u;
         }
         arg1->f_0 = 0;
         t4 = self->f_8 - edi;
@@ -70,4 +70,4 @@ uint32_t CBaseList_node_cache_pop(struct o_1026a070_0 *self, struct o_1026a070_1
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CBaseList_node_cache_pop(a0, a1, a2, a3, a4) CBaseList_node_cache_pop((struct o_1026a070_0 *)(uintptr_t)(a0), (struct o_1026a070_1 *)(uintptr_t)(a1), (struct o_10269ff0_0 *)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a4))
+#define CBaseList_node_cache_pop(a0, a1, a2, a3, a4) CBaseList_node_cache_pop((struct o_1026a070_0 *)(uintptr_t)(a0), (struct o_1026a070_1 *)(uintptr_t)(a1), (struct o_1026a070_2 *)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a4))

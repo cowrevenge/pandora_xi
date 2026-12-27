@@ -1,41 +1,43 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1018c890.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1018c890 */
+#define XI_TYPED
 #include "CXiSchStatus_GetCasterAtelBuf_1018c890.h"
 
-uint32_t CXiSchStatus_GetCasterAtelBuf(unsigned char *self, uint32_t in_edx, uint32_t *out_edx)
+struct o_1018c890_v12 *CXiSchStatus_GetCasterAtelBuf(struct o_1018c890_0 *self, uintptr_t in_edx, uintptr_t *out_edx)
 {
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
-
-    if (xi_ld32(self + (12)) == 0u)
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    if (self->f_c == 0)
     {
         edx = in_edx;
         goto L_1018c8b0;
     }
-    ecx = xi_ld32(self + (12));
-    if (xi_ld32(XI_PTR(unsigned char *, ecx) + (4)) == 0u)
+    ecx = self->f_c;
+    if (((struct o_1018c890_v1 *)ecx)->f_4 == 0)
     {
         edx = in_edx;
         goto L_1018c8b0;
     }
-    eax = xi_ld32(XI_PTR(unsigned char *, ecx) + (4));
-    if (xi_ld32(XI_PTR(unsigned char *, eax) + (0)) == 0u)
+    eax = (uintptr_t)((struct o_1018c890_v1 *)ecx)->f_4;
+    if ((*((struct o_1018c890_v7 **)eax)) == 0)
     {
         edx = in_edx;
         goto L_1018c8b0;
     }
-    eax = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
-    if (xi_ld32(XI_PTR(unsigned char *, eax) + (120)) == xi_ld32(XI_PTR(unsigned char *, ecx) + (8)))
+    eax = (uintptr_t)(*((struct o_1018c890_v7 **)eax));
+    if (((struct o_1018c890_v7 *)eax)->f_78 == ((struct o_1018c890_v1 *)ecx)->f_8)
     {
-        edx = xi_ld32(XI_PTR(unsigned char *, eax) + (120));
+        edx = ((struct o_1018c890_v7 *)eax)->f_78;
         goto L_1018c8b2;
     }
-    edx = xi_ld32(XI_PTR(unsigned char *, eax) + (120));
-L_1018c8b0: ;
+    edx = ((struct o_1018c890_v7 *)eax)->f_78;
+L_1018c8b0:;
     eax = 0u;
-L_1018c8b2: ;
+L_1018c8b2:;
     *out_edx = edx;
-    return eax;
-    return eax;
+    return ((struct o_1018c890_v12 *)eax);
+    return ((struct o_1018c890_v12 *)eax);
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CXiSchStatus_GetCasterAtelBuf(a0, a1, a2) ((uint32_t)(uintptr_t)CXiSchStatus_GetCasterAtelBuf((struct o_1018c890_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2)))

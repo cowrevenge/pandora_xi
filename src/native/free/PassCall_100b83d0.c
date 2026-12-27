@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "PassCall_100b83d0.h"
 
-void PassCall(struct o_10026de0_0 *arg2, uintptr_t *out_edx)
+void PassCall(struct o_1000f790_1 *arg2, uintptr_t *out_edx)
 {
     uint32_t t1;
     uint32_t t2;
@@ -32,4 +32,4 @@ L_100b8403:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define PassCall(a0, a1) PassCall((struct o_10026de0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
+#define PassCall(a0, a1) PassCall((struct o_1000f790_1 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

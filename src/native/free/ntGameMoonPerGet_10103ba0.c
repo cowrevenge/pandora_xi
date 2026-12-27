@@ -1,13 +1,24 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10103ba0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10103ba0 */
+#define XI_TYPED
 #include "ntGameMoonPerGet_10103ba0.h"
-#include "free_ftol_10311c6c_10311c6c.h"
 
-uint32_t ntGameMoonPerGet(uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: free_ftol_10311c6c */
+#ifdef XI_JUDGE32
+#include "free_ftol_10311c6c_10311c6c.h"
+#define free_ftol_10311c6c(a0, a1, a2, a3) ((uintptr_t)(uint32_t)(free_ftol_10311c6c)((a0), (a1), (a2), (uint32_t *)(uintptr_t)(a3)))
+#else
+extern uintptr_t free_ftol_10311c6c(double *, unsigned *, uint32_t, uintptr_t *);
+#endif
+uint32_t ntGameMoonPerGet(uint32_t in_fswx, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-double d5;
+    XI_ENTER
+#ifdef XI_STACK
+#define a_4 (*(uint32_t *)(uintptr_t)(xi_my + (4)))
+#else
+    uint32_t a_4;
+    a_4 = arg_0x4;
+#endif
+    double d5;
     uint32_t eax;
     uint32_t edx;
     int64_t q1;
@@ -22,40 +33,49 @@ double d5;
     t3 = xi_divu((cow_qhi(q1) + ((t2 - cow_qhi(q1)) >> 1u)) >> 0xbu, 0x54u);
     t4 = xi_modu((cow_qhi(q1) + ((t2 - cow_qhi(q1)) >> 1u)) >> 0xbu, 0x54u);
     arg_0x4 = (uint32_t)(t4 - 4u);
-    xi_st32(pnx_sp0 + 4u, arg_0x4);
-    d5 = xi_fr(pnx_fcw, (double)(int32_t)arg_0x4 * (double)(XI_GLOBAL(float, 0x10331ce8u)));
-    if (!(d5 < (double)(XI_GLOBAL(float, 0x103295d8u))))
+    a_4 = arg_0x4;
+    d5 = xi_fr(pnx_fcw, ((double)((int32_t)arg_0x4)) * ((double)g_10331ce8));
+    if (!(d5 < ((double)g_103295d8)))
     {
-        eax = (t4 - 4u & 0xffff0000u) | (uint16_t)xi_fsw(d5, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 1u, in_fswx);
+        eax = ((t4 - 4u) & 0xffff0000u) | ((uint16_t)xi_fsw(d5, (double)g_103295d8, (*pnx_top), 1u, in_fswx));
         edx = t4;
         x0 = d5;
-        x0 = xi_fr(pnx_fcw, x0 + (double)(XI_GLOBAL(float, 0x10329a08u)));
+        x0 = xi_fr(pnx_fcw, x0 + ((double)g_10329a08));
     }
     else
     {
-        eax = (t4 - 4u & 0xffff0000u) | (uint16_t)xi_fsw(d5, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 1u, in_fswx);
+        eax = ((t4 - 4u) & 0xffff0000u) | ((uint16_t)xi_fsw(d5, (double)g_103295d8, (*pnx_top), 1u, in_fswx));
         edx = t4;
         x0 = d5;
-        x0 = xi_fr(pnx_fcw, x0 - (double)(XI_GLOBAL(float, 0x10329a08u)));
+        x0 = xi_fr(pnx_fcw, x0 - ((double)g_10329a08));
     }
-    if ((int32_t)edx >= 4) goto L_10103bf7;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    if (((int32_t)edx) >= 4)
+    {
+        goto L_10103bf7;
+    }
     *out_edx = edx;
     xi_fpush(pnx_st, pnx_top, -x0);
-    return free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
-L_10103bf7: ;
-    if ((int32_t)edx > 46) goto L_10103c01;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    return ((uint32_t)free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx));
+L_10103bf7:;
+    if (((int32_t)edx) > 46)
+    {
+        goto L_10103c01;
+    }
     *out_edx = edx;
     xi_fpush(pnx_st, pnx_top, x0);
-    return free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
-L_10103c01: ;
+    return ((uint32_t)free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx));
+L_10103c01:;
     *out_edx = edx;
     xi_fpush(pnx_st, pnx_top, x0);
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t6 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
-    t7 = (*out_edx);
+    t6 = ((uint32_t)free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx));
+    t7 = (uint32_t)(*out_edx);
     *out_edx = t7;
     return 0xc8u - t6;
     return eax;
 }
+
+#undef free_ftol_10311c6c
+#undef a_4
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define ntGameMoonPerGet(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a1) ntGameMoonPerGet((a0), (a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

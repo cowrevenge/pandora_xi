@@ -1,20 +1,17 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101f7bf0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101f7bf0 */
+#define XI_TYPED
 #include "MapMarkerListMenu_OnInitialUpdatePrimitive_101f7bf0.h"
 #include "YkWndMapMenu_OnInitialUpdatePrimitive_101f7c00.h"
 
-void MapMarkerListMenu_OnInitialUpdatePrimitive(uint32_t param_1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void MapMarkerListMenu_OnInitialUpdatePrimitive(struct x_FsMainConfigMenu *param_1, uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-*out_esi = (*out_ecx);
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    (YkWndMapMenu_OnInitialUpdatePrimitive(XI_CAST(uint32_t *, param_1), (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
-      return;
-/* COW_LIFTED END */
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    *out_esi = (uint32_t)(*out_ecx);
+    ((XI_AT(-4) YkWndMapMenu_OnInitialUpdatePrimitive((struct o_10145810_0 *)param_1, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), pnx_callee_eax);
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define MapMarkerListMenu_OnInitialUpdatePrimitive(a0, a1, a2, a3, a4, a5) (XI_SP(a2) MapMarkerListMenu_OnInitialUpdatePrimitive((struct x_FsMainConfigMenu *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

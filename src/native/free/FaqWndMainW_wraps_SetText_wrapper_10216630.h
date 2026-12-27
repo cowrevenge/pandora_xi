@@ -4,5 +4,5 @@
 #include "objects64.h"
 void FaqWndMainW_wraps_SetText_wrapper(void);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define FaqWndMainW_wraps_SetText_wrapper(a0) FaqWndMainW_wraps_SetText_wrapper()
+#define FaqWndMainW_wraps_SetText_wrapper(a0) (XI_SP(a0) FaqWndMainW_wraps_SetText_wrapper())
 #endif

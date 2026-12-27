@@ -4,5 +4,5 @@
 #include "objects64.h"
 void script_call_helper_indirect_a(uint32_t param_1, uintptr_t in_eax, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define script_call_helper_indirect_a(a0, a1, a2, a3) script_call_helper_indirect_a((a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3))
+#define script_call_helper_indirect_a(a0, a1, a2, a3) (XI_SP(a2) script_call_helper_indirect_a((a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3)))
 #endif

@@ -1,45 +1,49 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1008b060 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1008b060.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CalcMove_do_IsState5_1008b060.h"
 #include "CalcMove_fn_10095680_10095680.h"
 #include "CalcMove_fn_100956a0_100956a0.h"
 
-void CalcMove_do_IsState5(struct o_1008b060_0 *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+void CalcMove_do_IsState5(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uintptr_t eax;
-    uintptr_t edx;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
+uint32_t eax;
+    uint32_t edx;
     uint32_t t1;
-    struct o_1008b060_v22 *t10;
-    uintptr_t t11;
-    uintptr_t t12;
+    uint32_t t10;
+    uint32_t t11;
+    uint32_t t12;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
-    struct o_1008b060_v22 **t5;
-    struct o_1008b060_v22 *t6;
-    uintptr_t t7;
+    uint32_t t5;
+    uint32_t t6;
+    uint32_t t7;
     uint32_t t8;
-    struct o_1008b060_v22 **t9;
-    if ((((uint32_t)self->f_120 >> 8u) & 2u) == 0u)
+    uint32_t t9;
+    if ((xi_ld32(self + (288)) >> 8u & 2u) == 0u)
     {
-        eax = self->f_120;
+        eax = xi_ld32(self + (288));
         edx = in_edx;
         goto L_1008b0f9;
     }
     *out_edx = in_edx;
-    t1 = CalcMove_fn_10095680((struct o_10084370_v0 *)self, 0xffu);
-    t2 = (uint32_t)(*out_edx);
-    if (((uint8_t)t1) != 0u)
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t1 = (uint32_t)(uintptr_t)(CalcMove_fn_10095680((struct CalcMove *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0xffu));
+    t2 = (*out_edx);
+    if ((uint8_t)t1 != 0u)
     {
         eax = t1;
         edx = t2;
         goto L_1008b0f9;
     }
     edx = t2;
-    *out_edx = (uint32_t)edx;
-    t3 = (uint32_t)CalcMove_fn_100956a0((struct o_10084370_v0 *)self, 0xffu);
-    t4 = (uint32_t)(*out_edx);
-    if (((uint8_t)t3) != 0u)
+    *out_edx = edx;
+    pnx_esp = pnx_sp0_src - 0x4u;
+    t3 = (uint32_t)(uintptr_t)(CalcMove_fn_100956a0((struct CalcMove *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0xffu));
+    t4 = (*out_edx);
+    if ((uint8_t)t3 != 0u)
     {
         eax = t3;
         edx = t4;
@@ -47,50 +51,46 @@ void CalcMove_do_IsState5(struct o_1008b060_0 *self, uint32_t arg1, uint32_t arg
     }
     eax = t3;
     edx = t4;
-    if (self->f_1bd != 0u)
+    if (xi_ld8(self + (445)) != 0u)
     {
-        eax = (((uint32_t)eax) & 0xffffff00u) | self->f_1bd;
+        eax = (eax & 0xffffff00u) | xi_ld8(self + (445));
         goto L_1008b0f9;
     }
-    if (((int32_t)((arg1 - arg2) & 0xfffu)) >= 2048)
+    if ((int32_t)(arg1 - arg2 & 0xfffu) >= 2048) goto L_1008b0d3;
+    if ((int32_t)(arg1 - arg2 & 0xfffu) <= 512)
     {
-        goto L_1008b0d3;
-    }
-    if (((int32_t)((arg1 - arg2) & 0xfffu)) <= 512)
-    {
-        eax = (arg1 - arg2) & 0xfffu;
+        eax = arg1 - arg2 & 0xfffu;
         edx = arg1;
         goto L_1008b0f9;
     }
-    t5 = self->f_a0;
-    *out_eax = (uintptr_t)(*t5);
+    t5 = xi_ld32(self + (160));
+    *out_eax = xi_ld32(XI_PTR(unsigned char *, t5) + (0));
     *out_edx = arg1;
-    t6 = *t5;
-    t7 = XI_CALL((uintptr_t)t6->f_298, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)t5, (uintptr_t)0x306c7440u, (uintptr_t)t5, (uintptr_t)0u);
-    t8 = (uint32_t)(*out_edx);
+    t6 = xi_ld32(XI_PTR(unsigned char *, t5) + (0));
+    pnx_esp = pnx_sp0_src - 0x4u;
+    t7 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t6) + (664))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(t5), 0x306c7440u, (uint32_t)(uintptr_t)(t5), 0u);
+    t8 = (*out_edx);
     *out_edx = t8;
     return;
-L_1008b0d3:;
-    if (((int32_t)((arg2 - arg1) & 0xfffu)) <= 512)
+L_1008b0d3: ;
+    if ((int32_t)(arg2 - arg1 & 0xfffu) <= 512)
     {
-        eax = (arg1 - arg2) & 0xfffu;
+        eax = arg1 - arg2 & 0xfffu;
         edx = arg1;
     }
     else
     {
-        t9 = self->f_a0;
-        *out_eax = (arg1 - arg2) & 0xfffu;
-        *out_edx = (uintptr_t)(*t9);
-        t10 = *t9;
-        t11 = XI_CALL((uintptr_t)t10->f_298, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)t9, (uintptr_t)0x30727440u, (uintptr_t)t9, (uintptr_t)0u);
+        t9 = xi_ld32(self + (160));
+        *out_eax = arg1 - arg2 & 0xfffu;
+        *out_edx = xi_ld32(XI_PTR(unsigned char *, t9) + (0));
+        t10 = xi_ld32(XI_PTR(unsigned char *, t9) + (0));
+        pnx_esp = pnx_sp0_src - 0x4u;
+        t11 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t10) + (664))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(t9), 0x30727440u, (uint32_t)(uintptr_t)(t9), 0u);
         t12 = (*out_edx);
         eax = t11;
         edx = t12;
     }
-L_1008b0f9:;
+L_1008b0f9: ;
     *out_edx = edx;
     return;
 }
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define CalcMove_do_IsState5(a0, a1, a2, a3, a4, a5, a6) CalcMove_do_IsState5((struct o_1008b060_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))

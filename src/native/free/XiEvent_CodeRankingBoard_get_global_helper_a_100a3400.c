@@ -4,7 +4,7 @@
 
 void XiEvent_CodeRankingBoard_get_global_helper_a(uintptr_t *out_eax)
 {
-    *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffff0000u) | (g_10480ae4 & 0xffffu));
+    *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffff0000u) | (g_10480ae4.f_0 & 0xffffu));
     return;
 }
 

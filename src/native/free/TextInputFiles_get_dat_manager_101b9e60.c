@@ -4,8 +4,9 @@
 #include "Allocator_Generic_10311bfb.h"
 #include "TextInputFiles_Construct_101ba180.h"
 
-struct o_101b9e60_t3 *TextInputFiles_get_dat_manager(void *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+struct o_101b9e60_t3 *TextInputFiles_get_dat_manager(void *self, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     struct o_101b9e60_v1 *eax;
     uint32_t edx;
@@ -16,7 +17,7 @@ struct o_101b9e60_t3 *TextInputFiles_get_dat_manager(void *self, uint32_t in_edx
     {
         goto L_101b9e8c;
     }
-    t1 = ((struct o_101b9e60_v1 *)Allocator_Generic(XI_ROOM(0xcu), out_eax, &pnx_callee_ecx, out_edx));
+    t1 = ((struct o_101b9e60_v1 *)(XI_AT(-8) Allocator_Generic(XI_ROOM(0xcu), out_eax, &pnx_callee_ecx, out_edx)));
     t2 = (uint32_t)(*out_edx);
     if (t1 == 0)
     {
@@ -37,4 +38,4 @@ L_101b9e8c:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define TextInputFiles_get_dat_manager(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)TextInputFiles_get_dat_manager((void *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))
+#define TextInputFiles_get_dat_manager(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a2) TextInputFiles_get_dat_manager((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))))

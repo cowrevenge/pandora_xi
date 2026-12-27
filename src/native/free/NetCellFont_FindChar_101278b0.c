@@ -1,42 +1,40 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101278b0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101278b0 */
+#define XI_TYPED
 #include "NetCellFont_FindChar_101278b0.h"
 
-uint32_t NetCellFont_FindChar(uint32_t p, uint32_t first_byte, uint32_t target_byte, unsigned char *ecx, uint32_t edx, uint32_t *out_ecx, uint32_t *out_edx)
+uintptr_t NetCellFont_FindChar(struct o_10065250_v108 *p, uint32_t first_byte, uint32_t target_byte, uintptr_t ecx, uint32_t edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-uint32_t eax = p;
-
+    uintptr_t eax = (uintptr_t)p;
     uint8_t cl = (uint8_t)first_byte;
-    ecx = (unsigned char *)(uintptr_t)(uintptr_t)(((uint32_t)(uintptr_t)(ecx) & 0xFFFFFF00u) | (uint32_t)cl);
+    ecx = (uint32_t)((uint32_t)(((uint32_t)ecx & 0xFFFFFF00u) | ((uint32_t)cl)));
     if (cl == 0u)
     {
         *out_edx = edx;
-        *out_ecx = (uint32_t)(uintptr_t)(ecx);
+        *out_ecx = ecx;
         return 0u;
     }
-
     uint8_t dl = (uint8_t)target_byte;
-    edx = (edx & 0xFFFFFF00u) | (uint32_t)dl;
-
-    for (;;)
+    edx = (edx & 0xFFFFFF00u) | ((uint32_t)dl);
+    for (; ; )
     {
         if (dl == cl)
         {
             *out_edx = edx;
-            *out_ecx = (uint32_t)(uintptr_t)(ecx);
-            return eax;
+            *out_ecx = ecx;
+            return (uintptr_t)((struct o_10067de0_v9 *)eax);
         }
-
-        cl = (uint8_t)xi_ld8(XI_PTR(unsigned char *, eax) + (1));
-        ecx = (unsigned char *)(uintptr_t)(uintptr_t)(((uint32_t)(uintptr_t)(ecx) & 0xFFFFFF00u) | (uint32_t)cl);
-        eax = eax + 1u;
-
+        cl = (uint8_t)((struct o_10067de0_v9 *)eax)[1].f_0;
+        ecx = (uint32_t)((uint32_t)(((uint32_t)ecx & 0xFFFFFF00u) | ((uint32_t)cl)));
+        eax = (uintptr_t)((((struct o_10067de0_v9 *)eax) + (1)));
         if (cl == 0u)
         {
             *out_edx = edx;
-            *out_ecx = (uint32_t)(uintptr_t)(ecx);
+            *out_ecx = ecx;
             return 0u;
         }
     }
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define NetCellFont_FindChar(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)NetCellFont_FindChar((struct o_10065250_v108 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

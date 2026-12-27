@@ -1,76 +1,99 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1018eaa0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1018eaa0 */
+#define XI_TYPED
 #include "TextInputFilesSubA_do_setBlockMode_1018eaa0.h"
-#include "FsBufferedLog_flush_pages_to_file_1018e8d0.h"
 #include "FsBufferedLog_setBlockMode_1018ee20.h"
-#include "FsBufferedLog_write_page_to_file_1018e0e0.h"
 #include "operator_delete_10311bf0.h"
 
-void TextInputFilesSubA_do_setBlockMode(unsigned char *self, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: FsBufferedLog_write_page_to_file */
+#ifdef XI_JUDGE32
+#include "FsBufferedLog_write_page_to_file_1018e0e0.h"
+#ifdef XI_STACK
+#define FsBufferedLog_write_page_to_file(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13, a14, a15) (FsBufferedLog_write_page_to_file)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15))
+#else
+#define FsBufferedLog_write_page_to_file(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13, a14, a15) (FsBufferedLog_write_page_to_file)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15))
+#endif
+#else
+extern void FsBufferedLog_write_page_to_file(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#define FsBufferedLog_write_page_to_file(sp, ...) (FsBufferedLog_write_page_to_file)(__VA_ARGS__)
+#endif
+/* not converted yet: FsBufferedLog_flush_pages_to_file */
+#ifdef XI_JUDGE32
+#include "FsBufferedLog_flush_pages_to_file_1018e8d0.h"
+#ifdef XI_STACK
+#define FsBufferedLog_flush_pages_to_file(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12) ((uintptr_t)(uint32_t)(FsBufferedLog_flush_pages_to_file)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12)))
+#else
+#define FsBufferedLog_flush_pages_to_file(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12) ((uintptr_t)(uint32_t)(FsBufferedLog_flush_pages_to_file)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12)))
+#endif
+#else
+extern uintptr_t FsBufferedLog_flush_pages_to_file(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#define FsBufferedLog_flush_pages_to_file(sp, ...) (FsBufferedLog_flush_pages_to_file)(__VA_ARGS__)
+#endif
+void TextInputFilesSubA_do_setBlockMode(struct o_1018eaa0_0 *self, uintptr_t in_ebx, uint32_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
+    XI_ENTER
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t eax;
+    struct o_1018eaa0_v6 *ecx;
+    uintptr_t edi;
+    uintptr_t edx;
     uint32_t t1;
-    uint32_t t2;
+    uintptr_t t2;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
     uint32_t t7;
-    xi_st32(self + (0), (uint32_t)(0x103368d0u));
+    self->f_0 = (uintptr_t)c_103368d0;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (FsBufferedLog_setBlockMode((uint32_t)(uintptr_t)(self), 1u), 0u);
-    t1 = (*out_edx);
-    if (xi_ld32(self + (4)) == 0u)
+    (FsBufferedLog_setBlockMode((struct o_100800a0_v5 *)self, 1u), 0u);
+    t1 = (uint32_t)(*out_edx);
+    if (self->f_4 == 0)
     {
-        eax = xi_ld32(self + (4));
+        eax = (uintptr_t)self->f_4;
         edx = t1;
     }
     else
     {
-        eax = xi_ld32(self + (4));
+        eax = (uintptr_t)self->f_4;
         edx = t1;
-        if (xi_ld32(self + (12)) != 0u)
+        if (self->f_c != 0)
         {
-            ecx = xi_ld32(self + (12));
-            *out_eax = eax;
+            ecx = self->f_c;
+            *out_eax = (uintptr_t)((struct o_1018eaa0_v4 *)eax);
             *out_edx = edx;
-            pnx_esp = pnx_sp0_src - 0x4u;
-            t2 = FsBufferedLog_flush_pages_to_file(XI_CAST(unsigned char *, ecx), eax, 0u, eax, 0u, in_ebx, edi, edx, in_esi, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
-            t3 = (*out_edx);
+            t2 = FsBufferedLog_flush_pages_to_file(-12, (uintptr_t)ecx, (uintptr_t)((struct o_1018eaa0_v4 *)eax), 0u, (uintptr_t)((struct o_1018eaa0_v4 *)eax), 0u, in_ebx, edi, edx, in_esi, out_eax, out_ecx, out_edx);
+            t3 = (uint32_t)(*out_edx);
             eax = t2;
             edx = t3;
         }
     }
-    if (xi_ld32(self + (4)) != 0u)
+    if (self->f_4 != 0)
     {
-        edi = xi_ld32(self + (4));
+        edi = (uintptr_t)self->f_4;
         *out_eax = eax;
         *out_edx = edx;
-        pnx_esp = pnx_sp0_src - 0x4u;
-        t4 = (FsBufferedLog_write_page_to_file(0u, XI_CAST(unsigned char *, edi), in_ebx, edi, edx, in_esi, in_ebx, edi, in_esi, (pnx_esp - 0x4u), out_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
-        t5 = (*out_ecx);
-        t6 = (*out_edx);
+        t4 = (FsBufferedLog_write_page_to_file(-8, 0x0u, (uintptr_t)((struct o_1018eaa0_v4 *)edi), in_ebx, (uintptr_t)((struct o_1018eaa0_v4 *)edi), edx, in_esi, in_ebx, (uintptr_t)((struct o_1018eaa0_v4 *)edi), in_esi, out_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)(*out_eax));
+        t5 = (uint32_t)(*out_ecx);
+        t6 = (uint32_t)(*out_edx);
         *out_edx = t6;
-        operator_delete(edi, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_ecx));
-        t7 = (*out_edx);
-        xi_st32(self + (4), (uint32_t)(0u));
+        (XI_AT(-12) operator_delete((uintptr_t)((struct o_1018eaa0_v4 *)edi), out_eax, out_ecx));
+        t7 = (uint32_t)(*out_edx);
+        self->f_4 = 0;
         edx = t7;
     }
-    if (xi_ld32(self + (12)) != 0u)
+    if (self->f_c != 0)
     {
-        ecx = xi_ld32(self + (12));
-        pnx_esp = pnx_sp0_src - 0x8u;
-        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ecx) + (0))) + (0))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 1u);
-        xi_st32(self + (12), (uint32_t)(0u));
+        ecx = self->f_c;
+        XI_CALL_AT(-8, (uintptr_t)(*ecx->f_0), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
+        self->f_c = 0;
     }
     return;
 }
+
+#undef FsBufferedLog_write_page_to_file
+#undef FsBufferedLog_flush_pages_to_file
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define TextInputFilesSubA_do_setBlockMode(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a4) TextInputFilesSubA_do_setBlockMode((struct o_1018eaa0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

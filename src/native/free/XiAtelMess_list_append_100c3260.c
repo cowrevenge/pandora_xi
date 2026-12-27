@@ -12,14 +12,14 @@ void XiAtelMess_list_append(struct o_100c3260_0 *self, struct o_100c3260_1 *arg1
         goto L_100c327c;
     }
     self->f_0 = (uintptr_t)arg1;
-    self->f_4 = (struct o_n4478 *)arg1;
+    self->f_4 = (uintptr_t)arg1;
     *out_edx = 0u;
     return;
 L_100c327c:;
-    self->f_4->f_5c = (uintptr_t)arg1;
-    t1 = (uintptr_t)self->f_4;
+    ((struct o_100c3260_v6 *)self->f_4)->f_5c = (uintptr_t)arg1;
+    t1 = self->f_4;
     arg1->f_60 = t1;
-    self->f_4 = (struct o_n4478 *)arg1;
+    self->f_4 = (uintptr_t)arg1;
     *out_edx = t1;
     return;
 }

@@ -2,21 +2,21 @@
 #define XI_TYPED
 #include "FFWCaClrQueryLevel_10107830.h"
 
-uint32_t FFWCaClrQueryLevel(struct o_10107830_0 *arg1)
+uint32_t FFWCaClrQueryLevel(uintptr_t arg1)
 {
     uint32_t eax;
     uint32_t edx;
     uint32_t t1;
-    if ((arg1->f_0 & 0x10u) == 0u)
+    if ((((struct o_10107830_0 *)arg1)->f_0 & 0x10u) == 0u)
     {
         goto L_10107854;
     }
-    eax = arg1->f_0;
-    edx = arg1->f_0 & 0x10u;
+    eax = ((struct o_10107830_0 *)arg1)->f_0;
+    edx = ((struct o_10107830_0 *)arg1)->f_0 & 0x10u;
     t1 = (eax & 0xffffff00u) | (eax & 0xefu);
-    arg1->f_0 = t1;
-    arg1->f_1c = (uint16_t)0xffffu;
-    arg1->f_1e = (uint16_t)0xffffu;
+    ((struct o_10107830_0 *)arg1)->f_0 = t1;
+    ((struct o_10107830_0 *)arg1)->f_1c = (uint16_t)0xffffu;
+    ((struct o_10107830_0 *)arg1)->f_1e = (uint16_t)0xffffu;
     return 1u;
 L_10107854:;
     return 0u;
@@ -24,4 +24,4 @@ L_10107854:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FFWCaClrQueryLevel(a0) FFWCaClrQueryLevel((struct o_10107830_0 *)(uintptr_t)(a0))
+#define FFWCaClrQueryLevel(a0) FFWCaClrQueryLevel((uintptr_t)(uintptr_t)(a0))

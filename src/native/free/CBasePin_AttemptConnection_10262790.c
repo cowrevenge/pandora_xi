@@ -4,6 +4,7 @@
 
 uintptr_t CBasePin_AttemptConnection(struct o_10262790_0 *self, struct o_10055240_0 **arg1, uint32_t arg2, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t eax;
     uint32_t ecx;
     uintptr_t edi;
@@ -32,7 +33,7 @@ uintptr_t CBasePin_AttemptConnection(struct o_10262790_0 *self, struct o_1005524
     *out_eax = (uintptr_t)self->f_0;
     *out_edx = in_edx;
     t1 = self->f_0;
-    t2 = XI_CALL((uintptr_t)t1->f_28, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)arg1);
+    t2 = XI_CALL_AT(0, (uintptr_t)t1->f_28, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)arg1);
     t3 = (*out_edx);
     if (((int32_t)t2) >= 0)
     {
@@ -41,13 +42,13 @@ uintptr_t CBasePin_AttemptConnection(struct o_10262790_0 *self, struct o_1005524
     }
     eax = t2;
     edi = t2;
-    XI_CALL((uintptr_t)self->f_0->f_2c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)self);
+    XI_CALL_AT(-16, (uintptr_t)self->f_0->f_2c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)self);
     return edi;
 L_102627b6:;
     *out_eax = (uintptr_t)self->f_0;
     *out_edx = edx;
     t4 = self->f_0;
-    t5 = XI_CALL((uintptr_t)t4->f_20, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)arg2);
+    t5 = XI_CALL_AT(-16, (uintptr_t)t4->f_20, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)arg2);
     t6 = (*out_edx);
     if (t5 != 0)
     {
@@ -60,10 +61,10 @@ L_102627b6:;
     edx = t6;
     self->f_18 = (struct o_100030c0_v5 **)arg1;
     *out_eax = eax;
-    t7 = XI_CALL((uintptr_t)(*arg1)->f_4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*arg1), (uintptr_t)arg1);
+    t7 = XI_CALL_AT(-16, (uintptr_t)(*arg1)->f_4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*arg1), (uintptr_t)arg1);
     *out_edx = (uintptr_t)self->f_0;
     t8 = self->f_0;
-    t9 = XI_CALL((uintptr_t)t8->f_24, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)arg2);
+    t9 = XI_CALL_AT(-16, (uintptr_t)t8->f_24, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)arg2);
     t10 = (*out_edx);
     if (((int32_t)t9) < 0)
     {
@@ -74,7 +75,7 @@ L_102627b6:;
     edx = t10;
     *out_eax = (uintptr_t)(*arg1);
     t11 = *arg1;
-    t12 = XI_CALL((uintptr_t)t11->f_10, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)(&self->p_c), (uintptr_t)arg1, (uintptr_t)(&self->p_c), (uintptr_t)arg2);
+    t12 = XI_CALL_AT(-16, (uintptr_t)t11->f_10, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)(&self->p_c), (uintptr_t)arg1, (uintptr_t)(&self->p_c), (uintptr_t)arg2);
     if (((int32_t)t12) < 0)
     {
         eax = t12;
@@ -85,7 +86,7 @@ L_102627b6:;
     *out_eax = eax;
     *out_edx = (uintptr_t)self->f_0;
     t13 = self->f_0;
-    t14 = XI_CALL((uintptr_t)t13->f_30, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)arg1);
+    t14 = XI_CALL_AT(-16, (uintptr_t)t13->f_30, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)arg1);
     t15 = (uint32_t)(*out_ecx);
     t16 = (*out_edx);
     if (((int32_t)t14) >= 0)
@@ -98,18 +99,18 @@ L_102627b6:;
     edi = t14;
     *out_eax = (uintptr_t)(*arg1);
     t17 = *arg1;
-    t18 = XI_CALL((uintptr_t)t17->f_14, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)arg1);
+    t18 = XI_CALL_AT(-16, (uintptr_t)t17->f_14, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)arg1);
     eax = t18;
 L_1026281b:;
     *out_edx = (uintptr_t)self->f_0;
     t19 = self->f_0;
-    XI_CALL((uintptr_t)t19->f_2c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)self);
+    XI_CALL_AT(-16, (uintptr_t)t19->f_2c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)self);
     t20 = (*out_edx);
     if (self->f_18 != 0)
     {
         eax = (uintptr_t)self->f_18;
         edx = t20;
-        XI_CALL((uintptr_t)(*((struct o_100030c0_v5 **)eax))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*((struct o_100030c0_v5 **)eax)), (uintptr_t)((struct o_100030c0_v5 **)eax));
+        XI_CALL_AT(-16, (uintptr_t)(*((struct o_100030c0_v5 **)eax))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*((struct o_100030c0_v5 **)eax)), (uintptr_t)((struct o_100030c0_v5 **)eax));
         self->f_18 = 0;
     }
 L_10262836:;
@@ -134,4 +135,4 @@ L_10262816:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CBasePin_AttemptConnection(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)CBasePin_AttemptConnection((struct o_10262790_0 *)(uintptr_t)(a0), (struct o_10055240_0 **)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))
+#define CBasePin_AttemptConnection(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a4) CBasePin_AttemptConnection((struct o_10262790_0 *)(uintptr_t)(a0), (struct o_10055240_0 **)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))))

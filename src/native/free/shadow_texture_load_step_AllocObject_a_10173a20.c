@@ -3,12 +3,20 @@
 #include "shadow_texture_load_step_AllocObject_a_10173a20.h"
 #include "Mem_AllocObject_10028640.h"
 
-void shadow_texture_load_step_AllocObject_a(uint32_t pnx_entry, struct o_10173a20_1 *self, uint32_t in_df, uintptr_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, struct o_10173a20_8 *machine_eax, struct o_10003710_v50 *machine_ebp, struct o_10173a20_1 *machine_ebx, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+void shadow_texture_load_step_AllocObject_a(uint32_t pnx_entry, struct o_10081530_0 *self, uint32_t in_df, uintptr_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, struct o_10173a20_8 *machine_eax, struct x_YmKeyFrame *machine_ebp, struct o_10081530_0 *machine_ebx, uintptr_t machine_edi, uintptr_t machine_esi, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
+    XI_ENTER
+#ifdef XI_STACK
+#define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#else
     uint32_t l_10;
     uint32_t l_c;
     uint32_t l_8;
     uint32_t l_4;
+#endif
     uintptr_t eax;
     uintptr_t ebp;
     uintptr_t ebx;
@@ -16,7 +24,7 @@ void shadow_texture_load_step_AllocObject_a(uint32_t pnx_entry, struct o_10173a2
     uintptr_t edi;
     uintptr_t edx;
     uintptr_t esi;
-    struct o_10003710_v50 *t1;
+    struct x_YmKeyFrame *t1;
     switch (pnx_entry)
     {
         case 1:
@@ -367,13 +375,13 @@ E_10173a32:;
         }
     L_10173a50:;
     E_10173a50:;
-        if (((struct o_10173a20_v138 *)eax)->f_4 == 0)
+        if (((struct o_10063b80_v82 *)eax)->f_4 == 0)
         {
-            ecx = ((struct o_10173a20_v138 *)eax)->f_4;
+            ecx = ((struct o_10063b80_v82 *)eax)->f_4;
         }
         else
         {
-            ecx = ((struct o_10173a20_v138 *)eax)->f_4;
+            ecx = ((struct o_10063b80_v82 *)eax)->f_4;
         E_10173a57:;
             edi = (uint32_t)edi + 1u;
         }
@@ -401,7 +409,7 @@ E_10173a64:;
     if (edi != 0)
     {
     E_10173a72:;
-        t1 = ((struct o_10003710_v50 *)Mem_AllocObject(ecx, (uint32_t)edi << 6u, 4u, edx, out_ecx, out_edx));
+        t1 = ((struct x_YmKeyFrame *)(XI_AT(-28) Mem_AllocObject(ecx, (uint32_t)edi << 6u, 4u, edx, out_ecx, out_edx)));
         self->f_4 = (uintptr_t)t1;
         if (g_10621a08 == 0)
         {
@@ -473,5 +481,10 @@ E_10173ad1:;
     return;
 }
 
+#undef l_10
+#undef l_4
+#undef l_8
+#undef l_c
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define shadow_texture_load_step_AllocObject_a(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19) shadow_texture_load_step_AllocObject_a(((a0) == 0x10173a32u ? 1u : (a0) == 0x10173a3fu ? 2u : (a0) == 0x10173a44u ? 3u : (a0) == 0x10173a4bu ? 4u : (a0) == 0x10173a50u ? 5u : (a0) == 0x10173a57u ? 6u : (a0) == 0x10173a58u ? 7u : (a0) == 0x10173a5eu ? 8u : (a0) == 0x10173a64u ? 9u : (a0) == 0x10173a72u ? 10u : (a0) == 0x10173a8fu ? 11u : (a0) == 0x10173a9eu ? 12u : (a0) == 0x10173aa6u ? 13u : (a0) == 0x10173aabu ? 14u : (a0) == 0x10173ab2u ? 15u : (a0) == 0x10173ac0u ? 16u : (a0) == 0x10173acbu ? 17u : (a0) == 0x10173ad1u ? 18u : 0u), (struct o_10173a20_1 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (struct o_10173a20_8 *)(uintptr_t)(a8), (struct o_10003710_v50 *)(uintptr_t)(a9), (struct o_10173a20_1 *)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a11), (uintptr_t)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19))
+#define shadow_texture_load_step_AllocObject_a(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19) (XI_SP(a13) shadow_texture_load_step_AllocObject_a(((a0) == 0x10173a32u ? 1u : (a0) == 0x10173a3fu ? 2u : (a0) == 0x10173a44u ? 3u : (a0) == 0x10173a4bu ? 4u : (a0) == 0x10173a50u ? 5u : (a0) == 0x10173a57u ? 6u : (a0) == 0x10173a58u ? 7u : (a0) == 0x10173a5eu ? 8u : (a0) == 0x10173a64u ? 9u : (a0) == 0x10173a72u ? 10u : (a0) == 0x10173a8fu ? 11u : (a0) == 0x10173a9eu ? 12u : (a0) == 0x10173aa6u ? 13u : (a0) == 0x10173aabu ? 14u : (a0) == 0x10173ab2u ? 15u : (a0) == 0x10173ac0u ? 16u : (a0) == 0x10173acbu ? 17u : (a0) == 0x10173ad1u ? 18u : 0u), (struct o_10081530_0 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (struct o_10173a20_8 *)(uintptr_t)(a8), (struct x_YmKeyFrame *)(uintptr_t)(a9), (struct o_10081530_0 *)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a11), (uintptr_t)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19)))

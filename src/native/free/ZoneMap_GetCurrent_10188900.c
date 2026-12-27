@@ -10,7 +10,7 @@ void ZoneMap_GetCurrent(uintptr_t *out_eax)
     {
         iVar1 = g_1065cb04;
     }
-    *out_eax = (uintptr_t)((struct o_10188900_v0 *)iVar1);
+    *out_eax = iVar1;
     return;
 }
 

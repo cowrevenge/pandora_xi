@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "XiTextInputManager_doKeydown_101c6920.h"
 
-void XiTextInputManager_doKeydown(struct o_101c6920_0 *param_1, uint32_t param_2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void XiTextInputManager_doKeydown(struct o_101c6920_0 *param_1, uintptr_t param_2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     if (((int8_t)param_1->f_8) == '\0')
     {
@@ -15,4 +15,4 @@ void XiTextInputManager_doKeydown(struct o_101c6920_0 *param_1, uint32_t param_2
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiTextInputManager_doKeydown(a0, a1, a2, a3, a4) XiTextInputManager_doKeydown((struct o_101c6920_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))
+#define XiTextInputManager_doKeydown(a0, a1, a2, a3, a4) XiTextInputManager_doKeydown((struct o_101c6920_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

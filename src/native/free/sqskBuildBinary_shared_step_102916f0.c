@@ -2,14 +2,14 @@
 #define XI_TYPED
 #include "sqskBuildBinary_shared_step_102916f0.h"
 
-void sqskBuildBinary_shared_step(struct o_102916f0_0 *param_1, struct o_101bcac0_0 *param_2)
+void sqskBuildBinary_shared_step(struct o_102916f0_0 *param_1, struct o_102916f0_1 *param_2)
 {
-    param_1->f_84 = param_2->f_0;
+    param_1->f_84 = (uint32_t)param_2->a_0[0];
     param_1->f_88 = param_2->f_4;
     param_1->f_8c = param_2->f_8;
-    param_1->f_90 = (uint32_t)((uint32_t)((param_2->f_8 + param_2->f_0) + param_2->f_4));
+    param_1->f_90 = (uint32_t)((uint32_t)((param_2->f_8 + (uint32_t)param_2->a_0[0]) + param_2->f_4));
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqskBuildBinary_shared_step(a0, a1) sqskBuildBinary_shared_step((struct o_102916f0_0 *)(uintptr_t)(a0), (struct o_101bcac0_0 *)(uintptr_t)(a1))
+#define sqskBuildBinary_shared_step(a0, a1) sqskBuildBinary_shared_step((struct o_102916f0_0 *)(uintptr_t)(a0), (struct o_102916f0_1 *)(uintptr_t)(a1))

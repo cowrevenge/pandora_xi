@@ -1,67 +1,104 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1026ddcd.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1026ddcd */
+#define XI_TYPED
 #include "ntTcpDLL_do_nt_thread_create_a_1026ddcd.h"
-#include "nt_thread_create_1026d9d1.h"
 #include "perror_fragment_10316dab.h"
 
-void ntTcpDLL_do_nt_thread_create_a(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebp, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
+/* not converted yet: nt_thread_create */
+#ifdef XI_JUDGE32
+#include "nt_thread_create_1026d9d1.h"
+#ifdef XI_STACK
+#define nt_thread_create(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19) (nt_thread_create)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19))
+#else
+#define nt_thread_create(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19) (nt_thread_create)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19))
+#endif
+#else
+extern void nt_thread_create(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#define nt_thread_create(sp, ...) (nt_thread_create)(__VA_ARGS__)
+#endif
+void ntTcpDLL_do_nt_thread_create_a(uint32_t pnx_entry, void *self, uint32_t in_ebp, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_af, uintptr_t *out_cf, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_of, uintptr_t *out_pf, uintptr_t *out_sf, uintptr_t *out_zf)
 {
-    uint32_t pnx_callee_af = 0u;
-    uint32_t pnx_callee_cf = 0u;
-    uint32_t pnx_callee_ebp = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    uint32_t pnx_callee_of = 0u;
-    uint32_t pnx_callee_pf = 0u;
-    uint32_t pnx_callee_sf = 0u;
-    uint32_t pnx_callee_zf = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0xcu;
-uint32_t eax;
-    uint32_t ecx;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#else
+    uintptr_t l_10;
+    uint32_t l_c;
+    uint32_t l_8;
+    uint32_t l_4;
+#endif
+    uintptr_t pnx_callee_af = 0u;
+    uintptr_t pnx_callee_cf = 0u;
+    uintptr_t pnx_callee_ebp = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t pnx_callee_of = 0u;
+    uintptr_t pnx_callee_pf = 0u;
+    uintptr_t pnx_callee_sf = 0u;
+    uintptr_t pnx_callee_zf = 0u;
+    uint32_t eax;
+    uintptr_t ecx;
     uint32_t edx;
-    uint32_t t1;
+    struct o_1026ddcd_v12 *t1;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
-    ;
-;
     switch (pnx_entry)
     {
-    case 0x1026ddd9u: eax = (*out_eax); self = XI_CAST(unsigned char *, (*out_ecx)); in_edx = (*out_edx); in_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebp = xi_ld32(pnx_sp0 + (-4)); goto E_1026ddd9;
-    case 0x1026ddddu: eax = (*out_eax); self = XI_CAST(unsigned char *, (*out_ecx)); in_edx = (*out_edx); in_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebp = xi_ld32(pnx_sp0 + (-4)); goto E_1026dddd;
-    case 0x1026ddf2u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebp = xi_ld32(pnx_sp0 + (-4)); goto E_1026ddf2;
-    default: break;
+        case 1:
+            eax = (uint32_t)(*out_eax);
+            self = ((void *)(*out_ecx));
+            in_edx = (uint32_t)(*out_edx);
+            in_ebp = l_4;
+            *out_ebp = l_4;
+            goto E_1026ddd9;
+        case 2:
+            eax = (uint32_t)(*out_eax);
+            self = ((void *)(*out_ecx));
+            in_edx = (uint32_t)(*out_edx);
+            in_ebp = l_4;
+            *out_ebp = l_4;
+            goto E_1026dddd;
+        case 3:
+            eax = (uint32_t)(*out_eax);
+            ecx = (uintptr_t)((void *)(*out_ecx));
+            edx = (uint32_t)(*out_edx);
+            in_ebp = l_4;
+            *out_ebp = l_4;
+            goto E_1026ddf2;
+        default:
+            break;
     }
-E_1026ddcd:
-    xi_st32(pnx_sp0 + (-4), (uint32_t)(in_ebp));
-    if ((XI_GLOBAL(uint32_t, 0x1099aeacu)) != 0u)
+E_1026ddcd:;
+    l_4 = in_ebp;
+    if (g_1099aeac != 0)
     {
-E_1026dddd:
-        xi_st32(pnx_sp0 + (-8), (uint32_t)(0u));
-        xi_st32(pnx_sp0 + (-12), (uint32_t)(0x47f2u));
-        xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-16), (uint32_t)((XI_GLOBAL(uint32_t, 0x1099aeacu))));
-        *out_eax = (XI_GLOBAL(uint32_t, 0x1099aeacu));
-        *out_ecx = (uint32_t)(uintptr_t)(self);
+    E_1026dddd:;
+        l_8 = 0u;
+        l_c = 0x47f2u;
+        l_10 = (uintptr_t)g_1099aeac;
+        *out_eax = (uintptr_t)g_1099aeac;
+        *out_ecx = (uintptr_t)self;
         *out_edx = in_edx;
-        t1 = (XI_GLOBAL(uint32_t, 0x1099aeacu));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-        t2 = (nt_thread_create(0u, XI_CAST(unsigned char *, (*out_ecx)), t1, 0x47f2u, 0u, in_ebp, edx, in_esi, (pnx_esp - 0x10u), &pnx_callee_af, &pnx_callee_cf, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), 0u);
-        t3 = (*out_ecx);
-        t4 = (*out_edx);
+        t1 = g_1099aeac;
+        t2 = (nt_thread_create(-20, 0x0u, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)t1, 0x47f2u, 0u, in_ebp, edx, in_esi, &pnx_callee_af, &pnx_callee_cf, out_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), 0u);
+        t3 = (uint32_t)(*out_ecx);
+        t4 = (uint32_t)(*out_edx);
         eax = t2;
         ecx = t3;
         edx = t4;
     }
     else
     {
-E_1026ddd9:
+    E_1026ddd9:;
         eax = 0u;
-    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
+        ecx = (uintptr_t)self;
         edx = in_edx;
     }
-E_1026ddf2:
+E_1026ddf2:;
     *out_cf = 0u;
     *out_pf = PARITY(0u);
     *out_af = 0u;
@@ -70,10 +107,18 @@ E_1026ddf2:
     *out_of = 0u;
     *out_eax = eax;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x4u;
     t5 = (perror_fragment(0u), 0u);
-    t6 = (*out_edx);
+    t6 = (uint32_t)(*out_edx);
     *out_ebp = in_ebp;
     *out_edx = t6;
     return;
 }
+
+#undef nt_thread_create
+#undef l_10
+#undef l_4
+#undef l_8
+#undef l_c
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define ntTcpDLL_do_nt_thread_create_a(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) (XI_SP(a5) ntTcpDLL_do_nt_thread_create_a(((a0) == 0x1026ddd9u ? 1u : (a0) == 0x1026ddddu ? 2u : (a0) == 0x1026ddf2u ? 3u : 0u), (void *)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15)))

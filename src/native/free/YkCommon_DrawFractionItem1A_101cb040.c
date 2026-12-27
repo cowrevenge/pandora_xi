@@ -1,31 +1,40 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101cb040.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101cb040 */
+#define XI_TYPED
 #include "YkCommon_DrawFractionItem1A_101cb040.h"
-#include "get_font_by_index_101c8c30.h"
 
-void YkCommon_DrawFractionItem1A(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t pnx_sp0_src, uint32_t *out_ecx)
+/* not converted yet: get_font_by_index */
+#ifdef XI_JUDGE32
+#include "get_font_by_index_101c8c30.h"
+#define get_font_by_index(a0, a1) (get_font_by_index)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1))
+#else
+extern void get_font_by_index(uintptr_t, uintptr_t *);
+#endif
+void YkCommon_DrawFractionItem1A(void *self, uintptr_t arg4, uintptr_t arg1, uint32_t arg2, uintptr_t *out_ecx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uint32_t eax;
     uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
-    *out_ecx = (uint32_t)(uintptr_t)(self);
-    t1 = (get_font_by_index(1u, &pnx_callee_eax), pnx_callee_eax);
+    struct o_n8267 **t1;
+    uintptr_t t2;
+    *out_ecx = (uintptr_t)self;
+    t1 = (get_font_by_index(1u, &pnx_callee_eax), ((struct o_n8267 **)pnx_callee_eax));
     t2 = (*out_ecx);
-    if ((uint8_t)arg4 == 0u)
+    if (((uint8_t)arg4) == 0u)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t1) + (0))) + (388));
-        edx = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t1) + (0))) + (152));
+        eax = (*t1)->f_184;
+        edx = (*t1)->f_98;
     }
     else
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t1) + (0))) + (388));
-        edx = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t1) + (0))) + (152));
+        eax = (*t1)->f_184;
+        edx = (*t1)->f_98;
     }
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    pnx_gcall_at(pnx_esp, 0x101caec0u, 0x0u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(edx));
+    XI_CALL_AT(0, (uintptr_t)c_101caec0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)((uint32_t)arg1), (uintptr_t)arg2, (uintptr_t)eax, (uintptr_t)edx);
     return;
 }
+
+#undef get_font_by_index
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkCommon_DrawFractionItem1A(a0, a1, a2, a3, a4, a5) (XI_SP(a4) YkCommon_DrawFractionItem1A((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a5)))

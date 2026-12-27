@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "ntTcpDLLRequestShutDown_bit_math_small_1026d020.h"
 
-void ntTcpDLLRequestShutDown_bit_math_small(struct o_1026d020_0 *param_1, uintptr_t *out_eax)
+void ntTcpDLLRequestShutDown_bit_math_small(struct o_100722c0_v229 *param_1, uintptr_t *out_eax)
 {
     uint32_t uVar1;
     if (param_1->f_24 == 6)
@@ -18,4 +18,4 @@ void ntTcpDLLRequestShutDown_bit_math_small(struct o_1026d020_0 *param_1, uintpt
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define ntTcpDLLRequestShutDown_bit_math_small(a0, a1) ntTcpDLLRequestShutDown_bit_math_small((struct o_1026d020_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
+#define ntTcpDLLRequestShutDown_bit_math_small(a0, a1) ntTcpDLLRequestShutDown_bit_math_small((struct o_100722c0_v229 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

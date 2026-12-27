@@ -4,6 +4,7 @@
 
 void NetCellFont_Release(struct o_101090a0_0 *self, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t eax;
     struct o_101090a0_v0 *esi;
     struct o_101090a0_v0 *t1;
@@ -31,10 +32,10 @@ void NetCellFont_Release(struct o_101090a0_0 *self, uintptr_t in_edx, uintptr_t 
                 *out_eax = t2;
                 *out_ecx = (uintptr_t)self;
                 *out_edx = in_edx;
-                t3 = XI_CALL((uintptr_t)c_101086b0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t2);
+                t3 = XI_CALL_AT(0, (uintptr_t)c_101086b0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t2);
                 t4 = (*out_ecx);
                 t5 = (*out_edx);
-                t6 = XI_CALL((uintptr_t)c_101086b0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)esi);
+                t6 = XI_CALL_AT(-4, (uintptr_t)c_101086b0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)esi);
                 eax = t6;
             }
         }
@@ -43,4 +44,4 @@ void NetCellFont_Release(struct o_101090a0_0 *self, uintptr_t in_edx, uintptr_t 
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define NetCellFont_Release(a0, a1, a2, a3, a4, a5) NetCellFont_Release((struct o_101090a0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))
+#define NetCellFont_Release(a0, a1, a2, a3, a4, a5) (XI_SP(a2) NetCellFont_Release((struct o_101090a0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

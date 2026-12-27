@@ -16,5 +16,7 @@ void NT_SYS_getChrName(uintptr_t param_1, uintptr_t in_eax, uintptr_t *out_ecx, 
     return;
 }
 
+#undef gcLoginGetChrName
+
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define NT_SYS_getChrName(a0, a1, a2, a3) NT_SYS_getChrName((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

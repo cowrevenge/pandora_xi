@@ -1,31 +1,33 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10311ecf.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10311ecf */
+#define XI_TYPED
 #include "fn_10311ecf_10311ecf.h"
 
-uint32_t fn_10311ecf(uint32_t str)
+uint32_t fn_10311ecf(struct o_1011d1b0_v98 *str)
 {
-uint32_t ecx = str;
-    uint32_t eax = ecx + 2u;
-
-    if (xi_ld16(XI_PTR(unsigned char *, ecx) + (0)) != 0u)
+    struct o_1011d1b0_v98 *ecx = str;
+    uintptr_t eax = (uintptr_t)(&ecx->p_2);
+    if (ecx->f_0 != 0u)
     {
         uint16_t dx;
         do
         {
-            dx = xi_ld16(XI_PTR(unsigned char *, eax) + (0));
-            eax += 2u;
-        } while (dx != 0u);
+            dx = *((uint16_t *)eax);
+            eax = (uint32_t)eax + (2u);
+        }
+        while (dx != 0u);
     }
-
-    uint32_t diff = eax - ecx;
-
-    /* sar eax, 1 */
+    uint32_t diff = (uint32_t)(eax - (uintptr_t)ecx);
     if (diff & 0x80000000u)
+    {
         diff = (diff >> 1) | 0x80000000u;
+    }
     else
+    {
         diff >>= 1;
-
-    /* dec eax */
+    }
     return diff - 1u;
-    return eax;
+    return (uint32_t)eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define fn_10311ecf(a0) fn_10311ecf((struct o_1011d1b0_v98 *)(uintptr_t)(a0))

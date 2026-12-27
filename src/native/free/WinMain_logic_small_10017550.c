@@ -4,18 +4,19 @@
 #include "WinMain_forward_indirect_10017570.h"
 #include "operator_delete_10311bf0.h"
 
-void WinMain_logic_small(struct o_100027d0_6 *param_1, uint32_t param_2, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+void WinMain_logic_small(struct o_100027f0_1 *param_1, uint32_t param_2, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
+    XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     *out_esi = (uint32_t)(*out_ecx);
-    *out_eax = (WinMain_forward_indirect((struct o_10017570_0 *)param_1, (*out_edx)), 0u);
+    *out_eax = ((XI_AT(-4) WinMain_forward_indirect((struct o_10017570_0 *)param_1, (*out_edx))), 0u);
     if ((param_2 & 1) != 0)
     {
-        *out_eax = operator_delete(in_esi, out_eax, &pnx_callee_ecx);
+        *out_eax = (XI_AT(-8) operator_delete(in_esi, out_eax, &pnx_callee_ecx));
     }
     *out_eax = (uintptr_t)param_1;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define WinMain_logic_small(a0, a1, a2, a3, a4, a5, a6, a7) WinMain_logic_small((struct o_100027d0_6 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))
+#define WinMain_logic_small(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a3) WinMain_logic_small((struct o_100027f0_1 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

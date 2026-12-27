@@ -2,15 +2,15 @@
 #define XI_TYPED
 #include "YkWndMapMain_OnDrawCalc_step_GetItemDataMenber_shared_step_b_10099210.h"
 
-uintptr_t YkWndMapMain_OnDrawCalc_step_GetItemDataMenber_shared_step_b(void)
+struct o_1006eb70_5 *YkWndMapMain_OnDrawCalc_step_GetItemDataMenber_shared_step_b(void)
 {
     uint32_t flag_byte = g_10485824.f_0_1;
     if ((flag_byte & 0x08u) != 0u)
     {
-        return (uintptr_t)(&g_104858c4);
+        return (struct o_1006eb70_5 *)(&g_104858c4);
     }
-    return 0u;
-    return 0u;
+    return 0;
+    return 0;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

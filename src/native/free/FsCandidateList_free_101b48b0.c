@@ -5,6 +5,7 @@
 
 void FsCandidateList_free(struct o_101b48b0_0 *self, uintptr_t in_df, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t eax;
     uintptr_t ecx;
@@ -32,13 +33,13 @@ void FsCandidateList_free(struct o_101b48b0_0 *self, uintptr_t in_df, uintptr_t 
             *out_eax = (uintptr_t)(*((uint32_t **)ecx));
             *out_edx = in_edx;
             t1 = *((uint32_t **)ecx);
-            t2 = XI_CALL((uintptr_t)(*t1), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((uint32_t **)ecx), (uintptr_t)3u);
+            t2 = XI_CALL_AT(0, (uintptr_t)(*t1), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((uint32_t **)ecx), (uintptr_t)3u);
             t3 = (*out_edx);
             eax = t2;
             edx = t3;
         }
         t4 = self->f_21d8;
-        operator_delete(t4, out_eax, &pnx_callee_ecx);
+        (XI_AT(-16) operator_delete(t4, out_eax, &pnx_callee_ecx));
         t5 = (*out_edx);
         edx = t5;
     }
@@ -50,15 +51,15 @@ void FsCandidateList_free(struct o_101b48b0_0 *self, uintptr_t in_df, uintptr_t 
     ecx = 0x780u;
     while ((uint32_t)ecx)
     {
-        ((struct o_101b48b0_v14 *)edi)->f_0_4 = (uint32_t)eax;
+        ((struct o_101a1790_v4 *)edi)->f_0_4 = (uint32_t)eax;
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
     }
-    ((struct o_101b48b0_v14 *)edi)->f_0_1 = (uint8_t)((uint8_t)((uint8_t)((uint32_t)eax)));
+    ((struct o_101a1790_v4 *)edi)->f_0_1 = (uint8_t)((uint8_t)((uint8_t)((uint32_t)eax)));
     edi = (uint32_t)edi + (in_df ? (-1) : 1u);
     *out_edx = edx;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsCandidateList_free(a0, a1, a2, a3, a4, a5, a6) FsCandidateList_free((struct o_101b48b0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))
+#define FsCandidateList_free(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a4) FsCandidateList_free((struct o_101b48b0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

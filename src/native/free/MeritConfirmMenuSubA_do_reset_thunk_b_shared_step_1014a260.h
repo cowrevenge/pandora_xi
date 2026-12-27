@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t MeritConfirmMenuSubA_do_reset_thunk_b_shared_step(uintptr_t arg1);
+uintptr_t MeritConfirmMenuSubA_do_reset_thunk_b_shared_step(uintptr_t arg1);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define MeritConfirmMenuSubA_do_reset_thunk_b_shared_step(a0) MeritConfirmMenuSubA_do_reset_thunk_b_shared_step((uintptr_t)(uintptr_t)(a0))
+#define MeritConfirmMenuSubA_do_reset_thunk_b_shared_step(a0) ((uint32_t)(uintptr_t)MeritConfirmMenuSubA_do_reset_thunk_b_shared_step((uintptr_t)(uintptr_t)(a0)))
 #endif

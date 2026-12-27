@@ -130,5 +130,7 @@ L_10234917:;
     return eax;
 }
 
+#undef free_ftol_10311c6c
+
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define CTkMenuMng_OnLButtonDown_inner_step(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) CTkMenuMng_OnLButtonDown_inner_step((struct o_102347f0_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a5), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))

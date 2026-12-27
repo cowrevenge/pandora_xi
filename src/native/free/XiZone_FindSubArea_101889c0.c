@@ -1,22 +1,28 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101889c0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101889c0 */
+#define XI_TYPED
 #include "XiZone_FindSubArea_101889c0.h"
 #include "ZoneMap_GetCurrent_10188900.h"
 
-void XiZone_FindSubArea(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void XiZone_FindSubArea(uintptr_t param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
+    uintptr_t iVar1;
     iVar1 = (ZoneMap_GetCurrent(out_eax), (*out_eax));
-      while( 1 ) {
-        if (iVar1 == 0) {
-          *out_eax = (uint32_t)((XI_GLOBAL(uint32_t, 0x1065cb04u))); return;
+    while (1)
+    {
+        if (((struct o_101889c0_v2 *)iVar1) == 0)
+        {
+            *out_eax = g_1065cb04;
+            return;
         }
-        if (xi_ld32(XI_PTR(unsigned char *, iVar1) + (8)) == param_1) break;
-        iVar1 = xi_ld32(XI_PTR(unsigned char *, iVar1) + (4));
-      }
-      *out_eax = (uint32_t)(iVar1); return;
-/* COW_LIFTED END */
+        if (((struct o_101889c0_v2 *)iVar1)->f_8 == param_1)
+        {
+            break;
+        }
+        iVar1 = ((struct o_101889c0_v2 *)iVar1)->f_4;
+    }
+    *out_eax = (uintptr_t)((struct o_101889c0_v2 *)iVar1);
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiZone_FindSubArea(a0, a1, a2, a3) XiZone_FindSubArea((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

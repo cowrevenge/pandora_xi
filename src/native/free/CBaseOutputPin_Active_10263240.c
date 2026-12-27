@@ -4,6 +4,7 @@
 
 uintptr_t CBaseOutputPin_Active(uint32_t pnx_entry, struct o_10263240_1 *self, uintptr_t *out_eax)
 {
+    XI_ENTER
     uintptr_t eax;
     uintptr_t t1;
     switch (pnx_entry)
@@ -28,10 +29,10 @@ E_1026324a:;
 L_10263250:;
 E_10263250:;
     *out_eax = (uintptr_t)((struct o_10049520_v4 **)eax);
-    t1 = XI_CALL((uintptr_t)(*((struct o_10049520_v4 **)eax))->f_14, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*((struct o_10049520_v4 **)eax)), (uintptr_t)((struct o_10049520_v4 **)eax));
+    t1 = XI_CALL_AT(0, (uintptr_t)(*((struct o_10049520_v4 **)eax))->f_14, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*((struct o_10049520_v4 **)eax)), (uintptr_t)((struct o_10049520_v4 **)eax));
     return t1;
     return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CBaseOutputPin_Active(a0, a1, a2, a3) ((uint32_t)(uintptr_t)CBaseOutputPin_Active(((a0) == 0x1026324au ? 1u : (a0) == 0x10263250u ? 2u : 0u), (struct o_10263240_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3)))
+#define CBaseOutputPin_Active(a0, a1, a2, a3) ((uint32_t)(uintptr_t)(XI_SP(a2) CBaseOutputPin_Active(((a0) == 0x1026324au ? 1u : (a0) == 0x10263250u ? 2u : 0u), (struct o_10263240_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3))))

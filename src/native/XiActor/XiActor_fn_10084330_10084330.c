@@ -9,17 +9,19 @@
 #else
 extern uintptr_t XiAtelBuff_fn_10095790(uintptr_t, uintptr_t);
 #endif
-uint32_t XiActor_fn_10084330(struct o_10084330_0 *self, uint32_t eax, uint32_t in_eax, uintptr_t arg_0x4)
+uintptr_t XiActor_fn_10084330(struct o_1003b740_v3 *self, uintptr_t eax, uintptr_t in_eax, uintptr_t arg_0x4)
 {
     uintptr_t ecx = 0u;
-    ecx = (uintptr_t)self->f_70;
-    if (((void *)ecx) == 0)
+    ecx = self->a_34[15].f_0;
+    if (ecx == 0)
     {
-        return in_eax & 0xFFFFFF00u;
+        return (uint32_t)in_eax & 0xFFFFFF00u;
     }
-    return ((uint32_t)XiAtelBuff_fn_10095790((uintptr_t)((void *)ecx), arg_0x4));
+    return XiAtelBuff_fn_10095790(ecx, arg_0x4);
     return 0u;
 }
 
+#undef XiAtelBuff_fn_10095790
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiActor_fn_10084330(a0, a1, a2, a3, a4) XiActor_fn_10084330((struct o_10084330_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a4))
+#define XiActor_fn_10084330(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)XiActor_fn_10084330((struct o_1003b740_v3 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a4)))

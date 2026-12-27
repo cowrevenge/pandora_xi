@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "XiControlActor_fn_100a8cf0_100a8cf0.h"
 
-void XiControlActor_fn_100a8cf0(uint32_t param_1, uintptr_t *out_eax)
+void XiControlActor_fn_100a8cf0(uintptr_t param_1, uintptr_t *out_eax)
 {
-    switch (param_1)
+    switch ((uint32_t)param_1)
     {
         case 3:
             ;
@@ -43,4 +43,4 @@ void XiControlActor_fn_100a8cf0(uint32_t param_1, uintptr_t *out_eax)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiControlActor_fn_100a8cf0(a0, a1) XiControlActor_fn_100a8cf0((a0), (uintptr_t *)(uintptr_t)(a1))
+#define XiControlActor_fn_100a8cf0(a0, a1) XiControlActor_fn_100a8cf0((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

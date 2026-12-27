@@ -1,25 +1,25 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100278e0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100278e0 */
+#define XI_TYPED
 #include "Gfx_NdcToScreen_100278e0.h"
 #include "CAcc_fn_10009e00_10009e00.h"
 
-void Gfx_NdcToScreen(uint32_t arg1, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+void Gfx_NdcToScreen(struct o_10026f50_0 *arg1, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-    uint32_t pnx_callee_eax = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-double d4;
+    uintptr_t pnx_callee_eax = 0u;
+    double d4;
     double d5;
-    uint32_t t1;
+    struct o_100278e0_v1 *t1;
     uint32_t t2;
     uint32_t t3;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (CAcc_fn_10009e00((XI_GLOBAL(uint32_t, 0x1045666cu)), &pnx_callee_eax), pnx_callee_eax);
-    t2 = xi_ld32(XI_PTR(unsigned char *, t1) + (8)) >> 1u;
-    t3 = xi_ld32(XI_PTR(unsigned char *, t1) + (12)) >> 1u;
-    d4 = xi_fr(pnx_fcw, (double)(int32_t)t2 * xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (0)) + (double)(XI_GLOBAL(float, 0x1032961cu))));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (0), (float)((float)d4));
-    d5 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) - (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (4))) * (double)(int32_t)t3);
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (4), (float)((float)d5));
+    t1 = (CAcc_fn_10009e00((struct o_10009e00_0 *)g_1045666c, &pnx_callee_eax), ((struct o_100278e0_v1 *)pnx_callee_eax));
+    t2 = (uint32_t)t1->f_8 >> 1u;
+    t3 = (uint32_t)t1->f_c >> 1u;
+    d4 = xi_fr(pnx_fcw, ((double)((int32_t)t2)) * xi_fr(pnx_fcw, ((double)arg1->f_0) + ((double)g_1032961c)));
+    arg1->f_0 = (float)((float)d4);
+    d5 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)g_1032961c) - ((double)arg1->f_4)) * ((double)((int32_t)t3)));
+    arg1->f_4 = (float)((float)d5);
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define Gfx_NdcToScreen(a0, a1, a2, a3, a4) Gfx_NdcToScreen((struct o_10026f50_0 *)(uintptr_t)(a0), (a2), (a3), (a4))

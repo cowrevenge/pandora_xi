@@ -12,12 +12,12 @@ extern uintptr_t fn_10312090(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr
 uintptr_t XiString_ctor_PCci(struct o_101567a0_0 *self, uintptr_t count, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t esi, uint32_t saved_esi, uint32_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_esi)
 {
     uintptr_t pnx_callee_edx = 0u;
-    uint32_t limit = self->f_14;
-    if ((uint32_t)count <= limit)
+    uintptr_t limit = self->a_8[3];
+    if ((uint32_t)count <= (uint32_t)limit)
     {
         return 0u;
     }
-    uintptr_t source = self->f_10;
+    uintptr_t source = self->a_8[2];
     uintptr_t dest = arg_0x4;
     *out_eax = source;
     *out_ecx = dest;
@@ -28,6 +28,8 @@ uintptr_t XiString_ctor_PCci(struct o_101567a0_0 *self, uintptr_t count, uint32_
     return count;
     return 0u;
 }
+
+#undef fn_10312090
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define XiString_ctor_PCci(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) ((uint32_t)(uintptr_t)XiString_ctor_PCci((struct o_101567a0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (a6), (a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))

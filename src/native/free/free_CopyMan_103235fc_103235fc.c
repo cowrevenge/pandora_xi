@@ -1,20 +1,20 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_103235fc.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_103235fc */
+#define XI_TYPED
 #include "free_CopyMan_103235fc_103235fc.h"
 
-void free_CopyMan_103235fc(uint32_t dst, uint32_t src)
+void free_CopyMan_103235fc(uint32_t dst, uintptr_t src)
 {
-const uint32_t off = dst - src;
+    uint32_t off = dst - (uint32_t)src;
     uint32_t v;
-
-    v = xi_ld32(XI_PTR(unsigned char *, src) + (0));
-    xi_st32(XI_PTR(unsigned char *, src + off), (uint32_t)(v));
-    src += 4u;
-
-    v = xi_ld32(XI_PTR(unsigned char *, src) + (0));
-    xi_st32(XI_PTR(unsigned char *, src + off), (uint32_t)(v));
-    src += 4u;
-
-    v = xi_ld32(XI_PTR(unsigned char *, src) + (0));
-    xi_st32(XI_PTR(unsigned char *, src + off), (uint32_t)(v));
+    v = ((struct o_103235fc_1 *)src)->f_0_4;
+    *(uint32_t *)&((struct o_103235fc_1 *)src)->a_0_1[(int32_t)off] = v;
+    src = (uint32_t)src + (4u);
+    v = ((struct o_103235fc_1 *)src)->f_0_4;
+    *(uint32_t *)&((struct o_103235fc_1 *)src)->a_0_1[(int32_t)off] = v;
+    src = (uint32_t)src + (4u);
+    v = ((struct o_103235fc_1 *)src)->f_0_4;
+    *(uint32_t *)&((struct o_103235fc_1 *)src)->a_0_1[(int32_t)off] = v;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define free_CopyMan_103235fc(a0, a1) free_CopyMan_103235fc((a0), (uintptr_t)(uintptr_t)(a1))

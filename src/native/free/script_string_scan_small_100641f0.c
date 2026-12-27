@@ -1,24 +1,23 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100641f0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100641f0 */
+#define XI_TYPED
 #include "script_string_scan_small_100641f0.h"
 
-void script_string_scan_small(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edx)
+void script_string_scan_small(struct o_1003ac40_2 *self, uintptr_t arg1, uint32_t in_df, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-unsigned af;
-    unsigned cf;
-    uint32_t eax;
-    uint32_t ecx;
-    uint32_t edi;
+    XI_ENTER
+    uint32_t af;
+    uint32_t cf;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edi;
     uint32_t edx;
-    unsigned of;
-    unsigned pf;
-    unsigned sf;
-    uint32_t t1;
+    uint32_t of;
+    uint32_t pf;
+    uint32_t sf;
+    uintptr_t t1;
     uint32_t t2;
     uint32_t t3;
-    unsigned zf;
+    uint32_t zf;
     edi = arg1;
     eax = 0u;
     ecx = 0xffffffffu;
@@ -28,13 +27,31 @@ unsigned af;
     zf = 1u;
     sf = 0u;
     of = 0u;
-    while (ecx) { { uint8_t a = (uint8_t)eax, b = xi_ld8(XI_PTR(unsigned char *, edi) + (0)), r = (uint8_t)(a - b); cf = a < b; of = ((a ^ b) & (a ^ r)) >> 7 & 1u; af = ((a ^ b ^ r) >> 4) & 1u; zf = r == 0; sf = (r >> 7) & 1u; pf = PARITY(r); } edi += (in_df ? (uint32_t)-1 : 1u); ecx--; if (zf) break; }
+    while ((uint32_t)ecx)
+    {
+        {
+            uint8_t a = (uint8_t)((uint32_t)eax);
+            uint8_t b = *((uint8_t *)edi);
+            uint8_t r = (uint8_t)(a - b);
+            cf = a < b;
+            of = (((a ^ b) & (a ^ r)) >> 7) & 1u;
+            af = (((a ^ b) ^ r) >> 4) & 1u;
+            zf = r == 0;
+            sf = (r >> 7) & 1u;
+            pf = PARITY(r);
+        }
+        edi = (uint32_t)edi + (in_df ? (-1) : 1u);
+        ecx--;
+        if (zf)
+        {
+            break;
+        }
+    }
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = pnx_gcall_at(pnx_esp, 0x10311bfbu, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(~ecx), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
-    t2 = (*out_edx);
-    xi_st32(self + (12), (uint32_t)(t1));
-    if (t1 == 0u)
+    t1 = XI_CALL_AT(0, (uintptr_t)c_10311bfb, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)((uint32_t)((uint32_t)(~((uint32_t)ecx)))), (uintptr_t)in_edi, (uintptr_t)in_esi);
+    t2 = (uint32_t)(*out_edx);
+    self->f_c = t1;
+    if (t1 == 0)
     {
         eax = t1;
         edx = t2;
@@ -43,18 +60,21 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     {
         eax = t1;
         ecx = arg1;
-        edx = eax - arg1;
-L_1006421a: ;
-        t3 = xi_ld8(XI_PTR(unsigned char *, ecx) + (0));
-        xi_st8(XI_PTR(unsigned char *, ecx + edx), (uint8_t)((uint8_t)t3));
-        if ((uint8_t)t3 != 0u)
+        edx = (uint32_t)eax - (uint32_t)arg1;
+    L_1006421a:;
+        t3 = *((uint8_t *)ecx);
+        ((uint8_t *)ecx)[(int32_t)edx] = (uint8_t)((uint8_t)t3);
+        if (((uint8_t)t3) != 0u)
         {
-            eax = (eax & 0xffffff00u) | t3;
-            ecx = ecx + 1u;
+            eax = ((uint32_t)eax & 0xffffff00u) | t3;
+            ecx = (uintptr_t)(((uint8_t *)ecx) + (1));
             goto L_1006421a;
         }
-        eax = (eax & 0xffffff00u) | t3;
+        eax = ((uint32_t)eax & 0xffffff00u) | t3;
     }
     *out_edx = edx;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define script_string_scan_small(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a6) script_string_scan_small((struct o_1003ac40_2 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7)))

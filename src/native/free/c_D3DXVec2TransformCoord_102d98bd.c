@@ -1,14 +1,8 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102d98bd */
 #define XI_TYPED
 #include "c_D3DXVec2TransformCoord_102d98bd.h"
-
-/* not converted yet: WithinEpsilon */
-#ifdef XI_JUDGE32
 #include "WithinEpsilon_102d6203.h"
-#define WithinEpsilon(a0, a1, a3, a4, a5, a6, a7) ((uintptr_t)(uint32_t)(WithinEpsilon)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a3), (a4), (a5), (a6), (a7)))
-#else
-extern uintptr_t WithinEpsilon(uintptr_t, uintptr_t, float, float, double *, unsigned *, uint32_t);
-#endif
+
 void c_D3DXVec2TransformCoord(struct o_10026f50_0 *arg1, struct o_10026f50_0 *arg2, struct o_102d98bd_2 *arg3, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     double d1;
@@ -27,7 +21,7 @@ void c_D3DXVec2TransformCoord(struct o_10026f50_0 *arg1, struct o_10026f50_0 *ar
     arg1->f_0 = (float)((float)d1);
     arg1->f_4 = (float)((float)d2);
     *out_edx = (uintptr_t)arg3;
-    t4 = ((uint32_t)WithinEpsilon(cow_f2bits((double)((float)((double)((float)d3)))), cow_f2bits((double)((float)1.0)), cow_f2bits((double)((float)((double)((float)d3)))), cow_f2bits((double)((float)1.0)), pnx_st, pnx_top, 0u));
+    t4 = WithinEpsilon(cow_f2bits((double)((float)((double)((float)d3)))), cow_f2bits((double)((float)1.0)), cow_f2bits((double)((float)((double)((float)d3)))), cow_f2bits((double)((float)1.0)), pnx_st, pnx_top, 0u);
     t5 = (*out_edx);
     if (t4 != 0u)
     {

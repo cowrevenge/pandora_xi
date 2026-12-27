@@ -7,7 +7,7 @@ void LobbyUi_ConstructBase(struct o_1023d630_0 *param_1, uintptr_t *out_eax, uin
 {
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edx = 0u;
-    Yk_InitBase((struct o_101f67c0_0 *)param_1, 0, (uint32_t)(*out_edx), &pnx_callee_ecx, &pnx_callee_edx);
+    Yk_InitBase((struct o_101f67c0_0 *)param_1, 0, (*out_edx), &pnx_callee_ecx, &pnx_callee_edx);
     param_1->f_0 = (uintptr_t)c_1033c9b0;
     param_1->f_51 = (uint8_t)1;
     param_1->f_52 = (uint8_t)0;

@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void SqQuat_FromRotationX(struct o_1027abc0_0 *arg1, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw);
+void SqQuat_FromRotationX(struct o_1006eb70_2 *arg1, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define SqQuat_FromRotationX(a0, a1, a2, a3, a4, a5) SqQuat_FromRotationX((struct o_1027abc0_0 *)(uintptr_t)(a0), (a2), (a3), (a4), (a5))
+#define SqQuat_FromRotationX(a0, a1, a2, a3, a4, a5) SqQuat_FromRotationX((struct o_1006eb70_2 *)(uintptr_t)(a0), (a2), (a3), (a4), (a5))
 #endif

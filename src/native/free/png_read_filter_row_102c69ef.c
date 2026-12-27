@@ -1,200 +1,193 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102c69ef.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102c69ef */
+#define XI_TYPED
 #include "png_read_filter_row_102c69ef.h"
-#include "png_warning_102bca0a.h"
 
-void png_read_filter_row(uint32_t a0, uint32_t a1, uint32_t a2, uint32_t a3, uint32_t a4, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t esi, uint32_t in_esi, uint32_t pnx_sp0_src)
+/* not converted yet: png_warning */
+#ifdef XI_JUDGE32
+#include "png_warning_102bca0a.h"
+#ifdef XI_STACK
+#define png_warning(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9) (png_warning)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9))
+#else
+#define png_warning(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9) (png_warning)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9))
+#endif
+#else
+extern void png_warning(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#define png_warning(sp, ...) (png_warning)(__VA_ARGS__)
+#endif
+void png_read_filter_row(struct o_102c3756_1 *a0, struct o_102c69ef_1 *a1, uint8_t *a2, uint8_t *a3, uint32_t a4, uintptr_t eax, uint32_t ecx, uint32_t edx, uint32_t esi, uintptr_t in_esi)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    uint32_t pnx_callee_esi = 0u;
-if (a4 == 0u)
+    XI_ENTER
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edx = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    if (a4 == 0u)
     {
         return;
     }
-
     if (a4 == 1u)
     {
-        uint32_t p_struct = a1;
-        uint32_t base = a2;
-        uint32_t total = xi_ld32(XI_PTR(unsigned char *, p_struct) + (4));
-        uint32_t head = (uint32_t)(((int32_t)xi_ld8(XI_PTR(unsigned char *, p_struct) + (11)) + 7) >> 3);
-
-        if (head < total) /* cmp eax, ecx; jae end: unsigned */
+        struct o_102c69ef_1 *p_struct = a1;
+        uintptr_t base = (uintptr_t)a2;
+        uint32_t total = p_struct->f_4;
+        uint32_t head = (uint32_t)((((int32_t)p_struct->f_b) + 7) >> 3);
+        if (head < total)
         {
-            uint32_t write = base + head;
-            uint32_t read = write - head;
+            uintptr_t write = (uint32_t)base + head;
+            uintptr_t read = (uint32_t)write - head;
             uint32_t n = total - head;
-
             do
             {
-                xi_st8(XI_PTR(unsigned char *, write) + (0), (uint8_t)((uint8_t)(xi_ld8(XI_PTR(unsigned char *, write) + (0)) + xi_ld8(XI_PTR(unsigned char *, read) + (0)))));
+                *((uint8_t *)write) = (uint8_t)((uint8_t)((*((uint8_t *)write)) + (*((uint8_t *)read))));
                 ++write;
                 ++read;
                 --n;
-            } while (n != 0u);
+            }
+            while (n != 0u);
         }
-
         return;
     }
-
     if (a4 == 2u)
     {
-        uint32_t p_struct = a1;
-        uint32_t dst = a2;
-        uint32_t src = a3;
-        uint32_t total = xi_ld32(XI_PTR(unsigned char *, p_struct) + (4));
-
+        struct o_102c69ef_1 *p_struct = a1;
+        uintptr_t dst = (uintptr_t)a2;
+        uintptr_t src = (uintptr_t)a3;
+        uint32_t total = p_struct->f_4;
         if (total != 0u)
         {
             uint32_t i = 0u;
             do
             {
-                xi_st8(XI_PTR(unsigned char *, dst + i), (uint8_t)((uint8_t)(xi_ld8(XI_PTR(unsigned char *, dst + i)) + xi_ld8(XI_PTR(unsigned char *, src + i)))));
+                ((uint8_t *)dst)[(int32_t)i] = (uint8_t)((uint8_t)(((uint8_t *)dst)[(int32_t)i] + ((uint8_t *)src)[(int32_t)i]));
                 ++i;
-            } while (i < total); /* cmp ecx, esi; jb: unsigned */
+            }
+            while (i < total);
         }
-
         return;
     }
-
     if (a4 == 3u)
     {
-        uint32_t p_struct = a1;
-        uint32_t dst = a2;
-        uint32_t src = a3;
-        uint32_t read_base = dst;
-        uint32_t head = (uint32_t)(((int32_t)xi_ld8(XI_PTR(unsigned char *, p_struct) + (11)) + 7) >> 3);
-        uint32_t tail = xi_ld32(XI_PTR(unsigned char *, p_struct) + (4)) - head;
-
+        struct o_102c69ef_1 *p_struct = a1;
+        uintptr_t dst = (uintptr_t)a2;
+        uintptr_t src = (uintptr_t)a3;
+        uintptr_t read_base = (uintptr_t)((uint8_t *)dst);
+        uint32_t head = (uint32_t)((((int32_t)p_struct->f_b) + 7) >> 3);
+        uint32_t tail = p_struct->f_4 - head;
         if (head != 0u)
         {
             uint32_t n = head;
             do
             {
-                uint8_t v = xi_ld8(XI_PTR(unsigned char *, src) + (0));
-                v >>= 1; /* shr dl, 1: unsigned */
-                xi_st8(XI_PTR(unsigned char *, dst) + (0), (uint8_t)((uint8_t)(xi_ld8(XI_PTR(unsigned char *, dst) + (0)) + v)));
+                uint8_t v = *((uint8_t *)src);
+                v >>= 1;
+                *((uint8_t *)dst) = (uint8_t)((uint8_t)((*((uint8_t *)dst)) + v));
                 ++dst;
                 ++src;
                 --n;
-            } while (n != 0u);
+            }
+            while (n != 0u);
         }
-
         if (tail != 0u)
         {
             uint32_t n = tail;
             do
             {
-                uint32_t eax = xi_ld8(XI_PTR(unsigned char *, read_base) + (0)) + xi_ld8(XI_PTR(unsigned char *, src) + (0));
-                /* The sum is 0..510, so cdq gives edx = 0; keep the exact form anyway. */
-                int32_t edx = (int32_t)eax >> 31;
-                eax = (uint32_t)((int32_t)eax - edx);
-                eax = (uint32_t)((int32_t)eax >> 1); /* sar eax, 1: signed */
-
-                xi_st8(XI_PTR(unsigned char *, dst) + (0), (uint8_t)((uint8_t)(xi_ld8(XI_PTR(unsigned char *, dst) + (0)) + (uint8_t)eax)));
+                uintptr_t eax = (*((uint8_t *)read_base)) + (*((uint8_t *)src));
+                uint32_t edx = ((int32_t)((uint32_t)eax)) >> 31;
+                eax = (uint32_t)(((int32_t)((uint32_t)eax)) - edx);
+                eax = (uint32_t)(((int32_t)((uint32_t)eax)) >> 1);
+                *((uint8_t *)dst) = (uint8_t)((uint8_t)((*((uint8_t *)dst)) + ((uint8_t)((uint32_t)eax))));
                 ++read_base;
                 ++src;
                 ++dst;
                 --n;
-            } while (n != 0u);
+            }
+            while (n != 0u);
         }
-
         return;
     }
-
     if (a4 == 4u)
     {
-        uint32_t p_struct = a1;
-        uint32_t dst = a2;
-        uint32_t src = a3;
-        uint32_t write_ptr = dst;
-        uint32_t read_p3 = dst;
-        uint32_t read_p4_i = src;
-        uint32_t read_p4_head = src;
-        uint32_t head = (uint32_t)(((int32_t)xi_ld8(XI_PTR(unsigned char *, p_struct) + (11)) + 7) >> 3);
-        uint32_t tail = xi_ld32(XI_PTR(unsigned char *, p_struct) + (4)) - head;
-
+        struct o_102c69ef_1 *p_struct = a1;
+        uintptr_t dst = (uintptr_t)a2;
+        uintptr_t src = (uintptr_t)a3;
+        uintptr_t write_ptr = (uintptr_t)((uint8_t *)dst);
+        uintptr_t read_p3 = (uintptr_t)((uint8_t *)dst);
+        uintptr_t read_p4_i = (uintptr_t)((uint8_t *)src);
+        uintptr_t read_p4_head = (uintptr_t)((uint8_t *)src);
+        uint32_t head = (uint32_t)((((int32_t)p_struct->f_b) + 7) >> 3);
+        uint32_t tail = p_struct->f_4 - head;
         if (head != 0u)
         {
             uint32_t n = head;
             do
             {
-                xi_st8(XI_PTR(unsigned char *, dst) + (0), (uint8_t)((uint8_t)(xi_ld8(XI_PTR(unsigned char *, dst) + (0)) + xi_ld8(XI_PTR(unsigned char *, src) + (0)))));
+                *((uint8_t *)dst) = (uint8_t)((uint8_t)((*((uint8_t *)dst)) + (*((uint8_t *)src))));
                 ++dst;
                 ++src;
                 --n;
-            } while (n != 0u);
-
+            }
+            while (n != 0u);
             write_ptr = dst;
             read_p4_head = src;
         }
-
         if (tail != 0u)
         {
             uint32_t n = tail;
             do
             {
-                uint32_t p3_byte = xi_ld8(XI_PTR(unsigned char *, read_p3) + (0));
-                uint32_t p4_head_byte = xi_ld8(XI_PTR(unsigned char *, read_p4_head) + (0));
-                uint32_t p4_byte = xi_ld8(XI_PTR(unsigned char *, read_p4_i) + (0));
-
+                uint32_t p3_byte = *((uint8_t *)read_p3);
+                uint32_t p4_head_byte = *((uint8_t *)read_p4_head);
+                uint32_t p4_byte = *((uint8_t *)read_p4_i);
                 ++read_p3;
                 ++read_p4_head;
                 ++read_p4_i;
-
-                uint32_t eax = p4_head_byte - p4_byte;
+                uintptr_t eax = p4_head_byte - p4_byte;
                 uint32_t edx = p3_byte - p4_byte;
-
                 uint32_t abs_eax;
-                if ((int32_t)eax < 0)
+                if (((int32_t)((uint32_t)eax)) < 0)
                 {
-                    abs_eax = (uint32_t)(-(int32_t)eax);
+                    abs_eax = (uint32_t)(-((int32_t)((uint32_t)eax)));
                 }
                 else
                 {
-                    abs_eax = eax;
+                    abs_eax = (uint32_t)eax;
                 }
-
                 uint32_t abs_edx;
-                if ((int32_t)edx < 0)
+                if (((int32_t)edx) < 0)
                 {
-                    abs_edx = (uint32_t)(-(int32_t)edx);
+                    abs_edx = (uint32_t)(-((int32_t)edx));
                 }
                 else
                 {
                     abs_edx = edx;
                 }
-
-                uint32_t sum = eax + edx;
-                if ((int32_t)sum < 0)
+                uint32_t sum = ((uint32_t)eax) + edx;
+                if (((int32_t)sum) < 0)
                 {
-                    sum = (uint32_t)(-(int32_t)sum);
+                    sum = (uint32_t)(-((int32_t)sum));
                 }
-
                 uint32_t chosen = p3_byte;
-
-                if ((int32_t)abs_eax > (int32_t)abs_edx ||
-                    (int32_t)abs_eax > (int32_t)sum)
+                if ((((int32_t)abs_eax) > ((int32_t)abs_edx)) || (((int32_t)abs_eax) > ((int32_t)sum)))
                 {
                     chosen = p4_head_byte;
-
-                    if ((int32_t)abs_edx > (int32_t)sum)
+                    if (((int32_t)abs_edx) > ((int32_t)sum))
                     {
                         chosen = p4_byte;
                     }
                 }
-
-                xi_st8(XI_PTR(unsigned char *, write_ptr) + (0), (uint8_t)((uint8_t)(xi_ld8(XI_PTR(unsigned char *, write_ptr) + (0)) + (uint8_t)chosen)));
+                *((uint8_t *)write_ptr) = (uint8_t)((uint8_t)((*((uint8_t *)write_ptr)) + ((uint8_t)chosen)));
                 ++write_ptr;
                 --n;
-            } while (n != 0u);
+            }
+            while (n != 0u);
         }
-
         return;
     }
-
-    (png_warning(0u, a0, 0x103c9498u, eax, in_esi, in_esi, (pnx_esp - 0xcu), &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
-    xi_st8(XI_PTR(unsigned char *, a2) + (0), (uint8_t)(0u));
+    (png_warning(-12, 0x0u, (uintptr_t)a0, (uintptr_t)(&g_103c9498), eax, in_esi, in_esi, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u);
+    a2[0] = (uint8_t)0u;
 }
+
+#undef png_warning
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define png_read_filter_row(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a10) png_read_filter_row((struct o_102c3756_1 *)(uintptr_t)(a0), (struct o_102c69ef_1 *)(uintptr_t)(a1), (uint8_t *)(uintptr_t)(a2), (uint8_t *)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (a6), (a7), (a8), (uintptr_t)(uintptr_t)(a9)))

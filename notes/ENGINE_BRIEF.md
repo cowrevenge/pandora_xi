@@ -35,6 +35,16 @@ warning an error. It is run where the drops are made; you do not run it.
 - A converted unit may call a unit that is not converted yet. Its text then has a block that starts with
   `/* not converted yet: <name> */`: in the judge the call goes to the unit as it is, with a stack of its own; in the
   64-bit build it is an `extern` that is still to be written. The caller is true 64-bit and counts. The callee does not.
+- `XI_ENTER`, `XI_AT(n)`, `XI_SP(x)`, `XI_CALL_AT(n, ...)`, `xi_my` and the blocks under `#ifdef XI_STACK` exist only for
+  the judge: what is called and what is handed on by address then lies on the game's own stack, where the original has
+  it. In the 64-bit build they are empty and the `#else` part holds the real locals. Never remove them, never use them
+  for anything else. The first number of a call to a function that is not converted yet is that stack position.
+- A few units compile in both builds but could not be shown to give the same machine code. They are in the drop because
+  the judge decides about every unit anyway: gold means equal to the original.
+- Most common fix found so far: a value that is compared with `<` or `>` was an `int` in the game but is a `uint32_t`
+  in the text. Cast that one compare to `(int32_t)`; do not change the parameter's type.
+- Second most common: `XI_CALL_AT(n, g_..., 0x10u, 0u, 0u, 0u, 2u, self, x)` for a Windows function that takes one
+  argument (Sleep, SysFreeString, CoTaskMemFree, SetEvent). `self` is not an argument: make it `1u, x`.
 - Every struct has the same bytes in both builds except that a pointer is 8 bytes in the 64-bit one. Structs named
   `o_<entry>_<n>` are how one function sees an object; two views of one object were checked to agree on where every
   field lies in the 64-bit layout too.

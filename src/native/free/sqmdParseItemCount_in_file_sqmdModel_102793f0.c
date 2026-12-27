@@ -1,33 +1,29 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102793f0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102793f0 */
+#define XI_TYPED
 #include "sqmdParseItemCount_in_file_sqmdModel_102793f0.h"
 #include "SqMem_AllocZeroed_10275d60.h"
 #include "sqmdModelPreallocate_10279130.h"
 
-void sqmdParseItemCount_in_file_sqmdModel(uint32_t *param_1, uint32_t param_2, uint32_t in_eax, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+void sqmdParseItemCount_in_file_sqmdModel(struct o_102793f0_0 *param_1, uint32_t param_2, uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
     char cVar1;
     uint32_t uVar2;
-    cVar1 = sqmdModelPreallocate(XI_CAST(unsigned char *, (*out_ecx)), in_esi, in_edi, in_eax, (*out_edx), (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, out_edx);
-      if (cVar1 != '\0') {
-        uVar2 = (SqMem_AllocZeroed(in_edi, 4u, 272316396u, 1278u, 0u, 0u, in_edi, in_esi, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
-        *(uint32_t *)((char *)(param_1) + 132u) = (uint32_t)(uVar2);
-;
-        uVar2 = (SqMem_AllocZeroed(in_edi, 4u, 272316396u, 1279u, 0u, 0u, in_edi, in_esi, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
-        *(uint32_t *)((char *)(param_1) + 136u) = (uint32_t)(uVar2);
-;
-        uVar2 = (SqMem_AllocZeroed(in_edi, 4u, 272316396u, 1280u, 0u, 0u, in_edi, in_esi, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
-        *(uint32_t *)((char *)(param_1) + 140u) = (uint32_t)(uVar2);
-;
-        *(uint32_t *)((char *)(param_1) + 148u) = (uint32_t)(param_2);
-;
-      }
-      return;
-/* COW_LIFTED END */
+    cVar1 = (XI_AT(-16) sqmdModelPreallocate(((void *)(*out_ecx)), in_esi, in_edi, in_eax, (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, out_edx));
+    if (cVar1 != '\0')
+    {
+        uVar2 = (uint32_t)((XI_AT(-20) SqMem_AllocZeroed(in_edi, 4u, (uintptr_t)(&g_103b37ec), 1278u, 0u, 0u, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), pnx_callee_eax);
+        param_1->f_84 = uVar2;
+        uVar2 = (uint32_t)((XI_AT(-20) SqMem_AllocZeroed(in_edi, 4u, (uintptr_t)(&g_103b37ec), 1279u, 0u, 0u, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), pnx_callee_eax);
+        param_1->f_88 = uVar2;
+        uVar2 = ((XI_AT(-20) SqMem_AllocZeroed(in_edi, 4u, (uintptr_t)(&g_103b37ec), 1280u, 0u, 0u, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), (uint32_t)pnx_callee_eax);
+        param_1->f_8c = uVar2;
+        param_1->f_94 = param_2;
+    }
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define sqmdParseItemCount_in_file_sqmdModel(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a5) sqmdParseItemCount_in_file_sqmdModel((struct o_102793f0_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

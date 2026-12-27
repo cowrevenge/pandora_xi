@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "XiArea_get_weathers_10187460.h"
 
-void XiArea_get_weathers(struct o_1005e140_0 *param_1, uintptr_t *out_eax)
+void XiArea_get_weathers(struct o_10187460_0 *param_1, uintptr_t *out_eax)
 {
     *out_eax = param_1->f_10;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiArea_get_weathers(a0, a1) XiArea_get_weathers((struct o_1005e140_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
+#define XiArea_get_weathers(a0, a1) XiArea_get_weathers((struct o_10187460_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

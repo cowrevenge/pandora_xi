@@ -6,20 +6,26 @@
 /* not converted yet: XiEvent_reset_place_and_weather */
 #ifdef XI_JUDGE32
 #include "XiEvent_reset_place_and_weather_100940f0.h"
-#define XiEvent_reset_place_and_weather(a0, a1, a2, a4, a5, a6, a7) (XiEvent_reset_place_and_weather)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7))
+#ifdef XI_STACK
+#define XiEvent_reset_place_and_weather(sp, a0, a1, a2, a4, a5, a6, a7) (XiEvent_reset_place_and_weather)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7))
 #else
-extern void XiEvent_reset_place_and_weather(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t, uintptr_t *);
+#define XiEvent_reset_place_and_weather(sp, a0, a1, a2, a4, a5, a6, a7) (XiEvent_reset_place_and_weather)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7))
 #endif
-void XiEvent_CodeResetClockAndWeather(struct o_100afcf0_0 *self, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_ecx, uint32_t *out_edx)
+#else
+extern void XiEvent_reset_place_and_weather(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#define XiEvent_reset_place_and_weather(sp, ...) (XiEvent_reset_place_and_weather)(__VA_ARGS__)
+#endif
+void XiEvent_CodeResetClockAndWeather(struct o_100afec0_0 *self, uint32_t in_eax, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uint32_t eax;
     uintptr_t ecx;
-    uint32_t edx;
+    uintptr_t edx;
     uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
+    uintptr_t t2;
+    uintptr_t t3;
     if (g_104886da == 0u)
     {
         eax = (in_eax & 0xffffff00u) | g_104886da;
@@ -30,18 +36,20 @@ void XiEvent_CodeResetClockAndWeather(struct o_100afcf0_0 *self, uint32_t in_eax
     {
         eax = (in_eax & 0xffffff00u) | g_104886da;
         *out_edx = in_edx;
-        t1 = (EnableGameTimer_10XiDateTimeFv_native(), 0u);
-        t2 = (uint32_t)(*out_ecx);
-        t3 = *out_edx;
+        t1 = ((XI_AT(-4) EnableGameTimer_10XiDateTimeFv_native()), 0u);
+        t2 = (*out_ecx);
+        t3 = (*out_edx);
         g_1065cb20 = (uint8_t)0u;
         eax = t1;
         ecx = t2;
         edx = t3;
     }
-    (XiEvent_reset_place_and_weather(eax, edx, 0u, &pnx_callee_eax, out_ecx, (uintptr_t)out_edx, &pnx_callee_esi), (uint32_t)pnx_callee_eax);
+    (XiEvent_reset_place_and_weather(-8, eax, edx, 0u, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi), pnx_callee_eax);
     self->f_256 = (uint16_t)((uint16_t)(self->f_256 + 1u));
     return;
 }
 
+#undef XiEvent_reset_place_and_weather
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiEvent_CodeResetClockAndWeather(a0, a1, a2, a3, a4, a5) XiEvent_CodeResetClockAndWeather((struct o_100afcf0_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (a5))
+#define XiEvent_CodeResetClockAndWeather(a0, a1, a2, a3, a4, a5) (XI_SP(a3) XiEvent_CodeResetClockAndWeather((struct o_100afec0_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

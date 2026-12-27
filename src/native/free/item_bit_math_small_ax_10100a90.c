@@ -1,20 +1,14 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10100a90 */
 #define XI_TYPED
 #include "item_bit_math_small_ax_10100a90.h"
-
-/* not converted yet: item_bit_math_routine_b */
-#ifdef XI_JUDGE32
 #include "item_bit_math_routine_b_10100850.h"
-#define item_bit_math_routine_b(a0, a1, a2, a3, a4, a5, a6) (item_bit_math_routine_b)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
-#else
-extern void item_bit_math_routine_b(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#endif
+
 void item_bit_math_small_ax(struct o_101008d0_0 *param_1, uint32_t param_2, uint32_t param_3, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_ecx = 0u;
     *out_eax = param_3;
     *out_ecx = (uintptr_t)param_1;
-    (item_bit_math_routine_b((uintptr_t)((struct o_101008d0_0 *)(*out_ecx)), 1u, 32u, (uint32_t)(*out_eax), out_eax, &pnx_callee_ecx, out_edx), (uint32_t)(*out_eax));
+    (item_bit_math_routine_b((struct o_10100850_0 *)((struct o_101008d0_0 *)(*out_ecx)), 1u, 32u, (uint32_t)(*out_eax), out_eax, &pnx_callee_ecx, out_edx), (uint32_t)(*out_eax));
     return;
 }
 

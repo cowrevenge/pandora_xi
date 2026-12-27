@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "XiActor_GetMotStop_10084620.h"
 
-void XiActor_GetMotStop(struct o_1001b1f0_1 *param_1, uintptr_t *out_eax)
+void XiActor_GetMotStop(struct o_1001a3e0_1 *param_1, uintptr_t *out_eax)
 {
     if (param_1->f_70 == 0)
     {
@@ -14,4 +14,4 @@ void XiActor_GetMotStop(struct o_1001b1f0_1 *param_1, uintptr_t *out_eax)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiActor_GetMotStop(a0, a1) XiActor_GetMotStop((struct o_1001b1f0_1 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
+#define XiActor_GetMotStop(a0, a1) XiActor_GetMotStop((struct o_1001a3e0_1 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

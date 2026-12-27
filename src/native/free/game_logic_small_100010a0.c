@@ -4,6 +4,7 @@
 
 void game_logic_small(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t eax;
     uint32_t edi;
     uint32_t edx;
@@ -24,7 +25,7 @@ void game_logic_small(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3
     L_100010c1:;
         *out_eax = eax;
         *out_edx = edx;
-        t1 = XI_CALL((uintptr_t)arg4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
+        t1 = XI_CALL_AT(0, (uintptr_t)arg4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
         t2 = (uint32_t)(*out_edx);
         if (edi != 1u)
         {
@@ -42,4 +43,4 @@ void game_logic_small(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define game_logic_small(a0, a1, a2, a3, a4, a5, a6, a7) game_logic_small((a0), (a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))
+#define game_logic_small(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a5) game_logic_small((a0), (a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

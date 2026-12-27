@@ -4,11 +4,12 @@
 
 void FDtDataSet_fn_1010c950(struct o_1010c950_0 *self)
 {
+    XI_ENTER
     uint32_t **ecx;
     if (self->f_80c != 0)
     {
         ecx = self->f_80c;
-        XI_CALL((uintptr_t)(*(*ecx)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
+        XI_CALL_AT(0, (uintptr_t)(*(*ecx)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
     }
     self->f_80c = 0;
     self->f_818 = (uint16_t)0u;
@@ -18,4 +19,4 @@ void FDtDataSet_fn_1010c950(struct o_1010c950_0 *self)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FDtDataSet_fn_1010c950(a0, a1) FDtDataSet_fn_1010c950((struct o_1010c950_0 *)(uintptr_t)(a0))
+#define FDtDataSet_fn_1010c950(a0, a1) (XI_SP(a1) FDtDataSet_fn_1010c950((struct o_1010c950_0 *)(uintptr_t)(a0)))

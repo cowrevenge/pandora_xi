@@ -1,29 +1,20 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10084540 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10084540.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiActor_CXiActor_GetModelFloat9AEC0_10084540.h"
-
-/* not converted yet: XiAtelBuff_fn_1009aec0 */
-#ifdef XI_JUDGE32
 #include "XiAtelBuff_fn_1009aec0_1009aec0.h"
-#define XiAtelBuff_fn_1009aec0(a0, a1, a2, a3) ((uintptr_t)(uint32_t)(XiAtelBuff_fn_1009aec0)((struct XiAtelBuff *)(uintptr_t)(a0), (a1), (a2), (a3)))
-#else
-extern uintptr_t XiAtelBuff_fn_1009aec0(uintptr_t, double *, unsigned *, uint32_t);
-#endif
-uint32_t XiActor_CXiActor_GetModelFloat9AEC0(struct o_10084330_0 *self, uint32_t in_eax, uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+
+uint32_t XiActor_CXiActor_GetModelFloat9AEC0(struct XiActor *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-    void *ecx;
-    if (self->f_70 == 0)
-    {
-        goto L_1008454c;
-    }
-    ecx = self->f_70;
-    return ((uint32_t)XiAtelBuff_fn_1009aec0((uintptr_t)ecx, pnx_st, pnx_top, 0u));
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
+uint32_t ecx;
+    if ((self->atel_work) == 0u) goto L_1008454c;
+    ecx = (self->atel_work);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    return XiAtelBuff_fn_1009aec0(XI_CAST(struct XiAtelBuff *, ecx), pnx_st, pnx_top, 0u);
     return 0u;
-L_1008454c:;
-    xi_fpush(pnx_st, pnx_top, (double)g_103295d8);
+L_1008454c: ;
+    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(float, 0x103295d8u)));
     return 0u;
     return 0u;
 }
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define XiActor_CXiActor_GetModelFloat9AEC0(a0, a1, a2, a3, a4, a5, a6) XiActor_CXiActor_GetModelFloat9AEC0((struct o_10084330_0 *)(uintptr_t)(a0), (a1), (a2), (a4), (a5), (a6))

@@ -2,10 +2,10 @@
 #define XI_TYPED
 #include "FsPhraseConstructor_FsPhraseConstructor_getCursorPos_101ac560.h"
 
-uint32_t FsPhraseConstructor_FsPhraseConstructor_getCursorPos(struct o_101ac560_0 *self)
+uintptr_t FsPhraseConstructor_FsPhraseConstructor_getCursorPos(struct o_101ac560_0 *self)
 {
-    uint32_t a = 0u;
-    uint32_t b = 0u;
+    uintptr_t a = 0u;
+    uintptr_t b = 0u;
     a = self->f_a58;
     b = self->f_888;
     if (((int32_t)a) <= ((int32_t)b))
@@ -17,4 +17,4 @@ uint32_t FsPhraseConstructor_FsPhraseConstructor_getCursorPos(struct o_101ac560_
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsPhraseConstructor_FsPhraseConstructor_getCursorPos(a0) FsPhraseConstructor_FsPhraseConstructor_getCursorPos((struct o_101ac560_0 *)(uintptr_t)(a0))
+#define FsPhraseConstructor_FsPhraseConstructor_getCursorPos(a0) ((uint32_t)(uintptr_t)FsPhraseConstructor_FsPhraseConstructor_getCursorPos((struct o_101ac560_0 *)(uintptr_t)(a0)))

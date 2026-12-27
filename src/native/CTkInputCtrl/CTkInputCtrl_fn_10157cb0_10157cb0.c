@@ -1,46 +1,32 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10157cb0 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10157cb0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkInputCtrl_fn_10157cb0_10157cb0.h"
 #include "CTkInputCtrl_fn_101598b0_101598b0.h"
-
-/* not converted yet: TargetMenu_wraps_GetSelectedActer */
-#ifdef XI_JUDGE32
 #include "TargetMenu_wraps_GetSelectedActer_102034c0.h"
-#define TargetMenu_wraps_GetSelectedActer(a0, a1, a2, a3, a4) (TargetMenu_wraps_GetSelectedActer)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4))
-#else
-extern void TargetMenu_wraps_GetSelectedActer(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
-#endif
-void CTkInputCtrl_fn_10157cb0(struct o_10157cb0_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
-{
-    uintptr_t pnx_callee_ecx = 0u;
-    uintptr_t iVar1;
-    if (((int8_t)param_1->f_59) == '\0')
-    {
-        iVar1 = (CTkInputCtrl_fn_101598b0(((struct o_100030c0_v5 *)(*out_ecx)), out_eax), (uint32_t)(*out_eax));
-    }
-    else
-    {
-        if ((*(&g_10664390.f_18)) == 0)
-        {
-            *out_eax = 0;
-            return;
-        }
-        iVar1 = (uintptr_t)(TargetMenu_wraps_GetSelectedActer(0u, 0u, out_eax, &pnx_callee_ecx, out_edx), ((struct o_10157cb0_v5 *)(*out_eax)));
-        if (((struct o_10157cb0_v5 *)iVar1) == 0)
-        {
-            *out_eax = 0;
-            return;
-        }
-        iVar1 = (int32_t)((struct o_10157cb0_v5 *)iVar1)->f_70;
-    }
-    if (iVar1 == 0)
-    {
-        *out_eax = 0;
-        return;
-    }
-    *out_eax = (uint32_t)((uint32_t)iVar1 + 0x74);
-    return;
-}
 
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkInputCtrl_fn_10157cb0(a0, a1, a2, a3) CTkInputCtrl_fn_10157cb0((struct o_10157cb0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))
+void CTkInputCtrl_fn_10157cb0(uint32_t *param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+{
+    uint32_t pnx_callee_ecx = 0u;
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+    int iVar1;
+    if ((int8_t)(*(uint8_t *)((char *)(param_1) + 89u)) == '\0') {
+        iVar1 = (CTkInputCtrl_fn_101598b0(XI_CAST(uint32_t *, (*out_ecx)), out_eax), (*out_eax));
+      }
+      else {
+        if ((XI_GLOBAL(uint32_t, 0x106643a8u)) == 0) {
+          *out_eax = (uint32_t)(0); return;
+        }
+        iVar1 = (TargetMenu_wraps_GetSelectedActer(0u, 0u, out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+        if (iVar1 == 0) {
+          *out_eax = (uint32_t)(0); return;
+        }
+        iVar1 = (int32_t)xi_ld32(XI_PTR(unsigned char *, iVar1) + (112));
+      }
+      if (iVar1 == 0) {
+        *out_eax = (uint32_t)(0); return;
+      }
+      *out_eax = (uint32_t)(iVar1 + 0x74); return;
+/* COW_LIFTED END */
+}

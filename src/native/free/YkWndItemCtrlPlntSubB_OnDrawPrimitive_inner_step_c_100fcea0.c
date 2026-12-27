@@ -1,26 +1,40 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100fcea0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100fcea0 */
+#define XI_TYPED
 #include "YkWndItemCtrlPlntSubB_OnDrawPrimitive_inner_step_c_100fcea0.h"
-#include "YkWndItemCtrlPlntSubB_OnDrawPrimitive_inner_step_shared_step_100fcdd0.h"
 
-uint32_t YkWndItemCtrlPlntSubB_OnDrawPrimitive_inner_step_c(unsigned char *self, uint32_t arg1, uint32_t in_ebx, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ebx)
+/* not converted yet: YkWndItemCtrlPlntSubB_OnDrawPrimitive_inner_step_shared_step */
+#ifdef XI_JUDGE32
+#include "YkWndItemCtrlPlntSubB_OnDrawPrimitive_inner_step_shared_step_100fcdd0.h"
+#define YkWndItemCtrlPlntSubB_OnDrawPrimitive_inner_step_shared_step(a0) (YkWndItemCtrlPlntSubB_OnDrawPrimitive_inner_step_shared_step)((uint32_t *)(uintptr_t)(a0))
+#else
+extern void YkWndItemCtrlPlntSubB_OnDrawPrimitive_inner_step_shared_step(uintptr_t *);
+#endif
+uint32_t YkWndItemCtrlPlntSubB_OnDrawPrimitive_inner_step_c(void *self, uint32_t arg1, uint32_t in_ebx, uint32_t in_edx, uintptr_t *out_ebx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t ecx;
-    uint32_t t1;
-    if ((uint8_t)arg1 >= 4u) goto L_100fcec4;
+    uintptr_t pnx_callee_eax = 0u;
+    struct o_100fcea0_v3 *ecx;
+    struct o_100fcea0_v3 *t1;
+    if (((uint8_t)arg1) >= 4u)
+    {
+        goto L_100fcec4;
+    }
     *out_ebx = arg1;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     YkWndItemCtrlPlntSubB_OnDrawPrimitive_inner_step_shared_step(&pnx_callee_eax);
-    t1 = pnx_callee_eax;
-    if (t1 == 0u) goto L_100fcec4;
+    t1 = ((struct o_100fcea0_v3 *)pnx_callee_eax);
+    if (t1 == 0)
+    {
+        goto L_100fcec4;
+    }
     ecx = t1;
     *out_ebx = in_ebx;
-    return xi_ld16(XI_PTR(unsigned char *, ecx + (uint8_t)arg1 * 4u + 0x6cu));
-L_100fcec4: ;
+    return ecx->a_6c[(uint8_t)arg1].f_0;
+L_100fcec4:;
     *out_ebx = in_ebx;
     return 0u;
     return 0u;
 }
+
+#undef YkWndItemCtrlPlntSubB_OnDrawPrimitive_inner_step_shared_step
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndItemCtrlPlntSubB_OnDrawPrimitive_inner_step_c(a0, a1, a2, a3, a4, a5) YkWndItemCtrlPlntSubB_OnDrawPrimitive_inner_step_c((void *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5))

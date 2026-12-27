@@ -9,13 +9,15 @@
 #else
 extern void YmDataMcb_SysInit(uintptr_t, uintptr_t, uintptr_t, uintptr_t);
 #endif
-void YmDataMcb_SysInit_wrapper_a(uintptr_t param_1, uint32_t param_2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void YmDataMcb_SysInit_wrapper_a(struct o_100287b0_0 *param_1, uint32_t param_2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     *out_eax = param_2;
-    *out_ecx = param_1;
-    (YmDataMcb_SysInit((*out_ecx), (uint32_t)(*out_eax), (uintptr_t)(&g_104570cc), (uintptr_t)(&g_104570d0)), 0u);
+    *out_ecx = (uintptr_t)param_1;
+    (YmDataMcb_SysInit((uintptr_t)((struct o_100287b0_0 *)(*out_ecx)), (uint32_t)(*out_eax), (uintptr_t)(&g_104570cc), (uintptr_t)(&g_104570d0)), 0u);
     return;
 }
 
+#undef YmDataMcb_SysInit
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmDataMcb_SysInit_wrapper_a(a0, a1, a2, a3, a4) YmDataMcb_SysInit_wrapper_a((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))
+#define YmDataMcb_SysInit_wrapper_a(a0, a1, a2, a3, a4) YmDataMcb_SysInit_wrapper_a((struct o_100287b0_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

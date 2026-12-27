@@ -1,35 +1,57 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1020c140.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1020c140 */
+#define XI_TYPED
 #include "YkWndSearchMenuZone_MakeListWorld_1020c140.h"
-#include "YkWndListItem_Set_101f4b20.h"
-#include "YkWndSearchMain_YkWndSearchMain_set_zone_filter_digit_1020c0f0.h"
-#include "fn_10312031_10312031.h"
 
-uint32_t YkWndSearchMenuZone_MakeListWorld(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: YkWndListItem_Set */
+#ifdef XI_JUDGE32
+#include "YkWndListItem_Set_101f4b20.h"
+#define YkWndListItem_Set(a0, a1, a2, a3, a4, a5, a6) (YkWndListItem_Set)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
+#else
+extern void YkWndListItem_Set(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+#endif
+/* not converted yet: YkWndSearchMain_YkWndSearchMain_set_zone_filter_digit */
+#ifdef XI_JUDGE32
+#include "YkWndSearchMain_YkWndSearchMain_set_zone_filter_digit_1020c0f0.h"
+#define YkWndSearchMain_YkWndSearchMain_set_zone_filter_digit(a0, a1) ((uintptr_t)(uint32_t)(YkWndSearchMain_YkWndSearchMain_set_zone_filter_digit)((struct YkWndSearchMain *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1)))
+#else
+extern uintptr_t YkWndSearchMain_YkWndSearchMain_set_zone_filter_digit(uintptr_t, uintptr_t);
+#endif
+/* not converted yet: fn_10312031 */
+#ifdef XI_JUDGE32
+#include "fn_10312031_10312031.h"
+#ifdef XI_STACK
+#define fn_10312031(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11, a12, a13, ...) ((uintptr_t)(uint32_t)(fn_10312031)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)xi_up(xi_my + (sp), (uint32_t[]){__VA_ARGS__}, sizeof((uint32_t[]){__VA_ARGS__}) / 4), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13)))
+#else
+#define fn_10312031(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11, a12, a13, ...) ((uintptr_t)(uint32_t)(fn_10312031)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13)))
+#endif
+#else
+extern uintptr_t fn_10312031(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
+#define fn_10312031(sp, ...) (fn_10312031)(__VA_ARGS__)
+#endif
+uint32_t YkWndSearchMenuZone_MakeListWorld(struct o_1020c140_0 *self, struct o_1020c140_1 *arg1, struct o_1020c140_2 *arg2, uintptr_t in_ebp, uint32_t in_ebx, uintptr_t in_esi, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ebp = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t edx;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ebp = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uint32_t eax;
+    uintptr_t edx;
     uint32_t t1;
-    uint32_t t10;
-    uint32_t t11;
-    uint32_t t12;
+    uintptr_t t10;
+    uintptr_t t11;
+    uintptr_t t12;
     uint32_t t13;
     uint32_t t14;
     uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
+    uintptr_t t3;
+    uintptr_t t4;
     uint32_t t5;
-    uint32_t t6;
+    uintptr_t t6;
     uint32_t t7;
     uint32_t t8;
-    uint32_t t9;
-    t1 = xi_ld32(XI_PTR(unsigned char *, arg2) + (68));
-    if ((int32_t)(t1 & 0xfu) < 4)
+    uintptr_t t9;
+    t1 = arg2->f_44;
+    if (((int32_t)(t1 & 0xfu)) < 4)
     {
         eax = t1 & 0xfu;
         edx = t1;
@@ -39,30 +61,35 @@ uint32_t eax;
         edx = t1;
         eax = 3u;
     }
-    t2 = xi_ld16(XI_PTR(unsigned char *, eax * 2u + (XI_GLOBAL(uint32_t, 0x106644e4u)) + 0xeu));
-    xi_st32(XI_PTR(unsigned char *, arg2) + (72), (uint32_t)(t2));
+    t2 = g_106644e4->a_e_2[(int32_t)eax];
+    arg2->f_48 = t2;
     *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t3 = (uint32_t)(uintptr_t)(YkWndSearchMain_YkWndSearchMain_set_zone_filter_digit((struct YkWndSearchMain *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edx));
+    t3 = YkWndSearchMain_YkWndSearchMain_set_zone_filter_digit((uintptr_t)self, edx);
     t4 = (*out_edx);
-    pnx_esp = pnx_sp0_src - 0x10u;
-    t5 = (YkWndListItem_Set(XI_CAST(unsigned char *, arg1), 0u, 0x20u, t3, 0x80808080u, t4, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t5 = (YkWndListItem_Set((uintptr_t)arg1, 0u, 0x20u, t3, 0x80808080u, t4, out_edx), 0u);
     t6 = (*out_edx);
-    t7 = (YkWndListItem_Set(XI_CAST(unsigned char *, arg1), 4u, 1u, arg2 + 4u, 0x60808080u, t6, (uint32_t *)(uintptr_t)(out_edx)), 0u);
-    t8 = (*out_ecx);
+    t7 = (YkWndListItem_Set((uintptr_t)arg1, 4u, 1u, (uintptr_t)(&arg2->p_4), 0x60808080u, t6, out_edx), 0u);
+    t8 = (uint32_t)(*out_ecx);
     t9 = (*out_edx);
-    xi_st32(XI_PTR(unsigned char *, arg1) + (72), (uint32_t)(arg2));
+    arg1->f_48 = (uintptr_t)arg2;
     *out_ecx = t8;
     *out_edx = t9;
-    t10 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 9u, 0x27u);
+    t10 = XI_CALL_AT(-16, (uintptr_t)c_10152ef0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)9u, (uintptr_t)0x27u);
     t11 = (*out_ecx);
     t12 = (*out_edx);
-    *out_ebx = arg2 + 4u;
+    *out_ebx = (uintptr_t)(&arg2->p_4);
     *out_edx = t12;
-    t13 = fn_10312031(0u, XI_CAST(unsigned char *, (*out_ecx)), arg2 + 4u, 0x1034f7e0u, in_ebp, edx, in_esi, in_esi, (pnx_esp - 0x18u), &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
-    t14 = (*out_edx);
+    t13 = ((uint32_t)fn_10312031(-40, 0x0u, (*out_ecx), (uintptr_t)(&arg2->p_4), (uintptr_t)(&g_1034f7e0), in_ebp, edx, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&arg2->p_4), (uintptr_t)(&g_1034f7e0)));
+    t14 = (uint32_t)(*out_edx);
     *out_ebx = in_ebx;
     *out_edx = t14;
     return (t13 & 0xffffff00u) | 1u;
     return eax;
 }
+
+#undef YkWndListItem_Set
+#undef YkWndSearchMain_YkWndSearchMain_set_zone_filter_digit
+#undef fn_10312031
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndSearchMenuZone_MakeListWorld(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a6) YkWndSearchMenuZone_MakeListWorld((struct o_1020c140_0 *)(uintptr_t)(a0), (struct o_1020c140_1 *)(uintptr_t)(a1), (struct o_1020c140_2 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))

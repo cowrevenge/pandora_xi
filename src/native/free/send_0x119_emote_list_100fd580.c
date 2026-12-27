@@ -25,5 +25,7 @@ void send_0x119_emote_list(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *ou
     return;
 }
 
+#undef gcZoneSendQueSearch
+
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define send_0x119_emote_list(a0, a1, a2) send_0x119_emote_list((uintptr_t *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

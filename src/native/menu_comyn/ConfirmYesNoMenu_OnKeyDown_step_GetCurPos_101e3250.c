@@ -39,9 +39,9 @@ void ConfirmYesNoMenu_OnKeyDown_step_GetCurPos(uint32_t in_eax, uintptr_t *out_e
         eax = (((uint32_t)eax) * 0x54u) + (uint32_t)edx;
         eax = (uintptr_t)((struct o_101e3200_v12 *)eax)->f_48;
     L_101e328e:;
-        if (((struct o_1012a410_0 *)eax) != 0)
+        if (((struct o_101e3200_v13 *)eax) != 0)
         {
-            ((struct o_1012a410_0 *)eax)->f_9 = (uint8_t)(((struct o_1012a410_0 *)eax)->f_9 & 0x7fu);
+            ((struct o_101e3200_v13 *)eax)->f_9 = (uint8_t)(((struct o_101e3200_v13 *)eax)->f_9 & 0x7fu);
         }
     }
     return;
@@ -49,6 +49,8 @@ L_101e328c:;
     eax = 0u;
     goto L_101e328e;
 }
+
+#undef YkWndList_GetCurPos
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define ConfirmYesNoMenu_OnKeyDown_step_GetCurPos(a0, a1, a2) ConfirmYesNoMenu_OnKeyDown_step_GetCurPos((a0), (uintptr_t *)(uintptr_t)(a2))

@@ -5,12 +5,18 @@
 /* not converted yet: D3DX_png_chunk_error */
 #ifdef XI_JUDGE32
 #include "D3DX_png_chunk_error_102ef267.h"
-#define D3DX_png_chunk_error(a0, a1, a2, a4, a5, a6, a7) (D3DX_png_chunk_error)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7))
+#ifdef XI_STACK
+#define D3DX_png_chunk_error(sp, a0, a1, a2, a4, a5, a6, a7) (D3DX_png_chunk_error)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7))
+#else
+#define D3DX_png_chunk_error(sp, a0, a1, a2, a4, a5, a6, a7) (D3DX_png_chunk_error)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7))
+#endif
 #else
 extern void D3DX_png_chunk_error(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+#define D3DX_png_chunk_error(sp, ...) (D3DX_png_chunk_error)(__VA_ARGS__)
 #endif
 void D3DX_png_check_chunk_name(struct o_102f7637_0 *arg1, uintptr_t arg2, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     uint32_t eax;
     uint32_t edx;
@@ -94,7 +100,7 @@ L_102f77c6:;
     }
 L_102f77d9:;
     *out_edx = (in_edx & 0xffffff00u) | 0x29u;
-    (D3DX_png_chunk_error(0x0u, (uintptr_t)arg1, (uintptr_t)(&g_10348984), (uintptr_t)arg1, (uintptr_t)(&g_10348984), &pnx_callee_ecx, out_edx), 0u);
+    (D3DX_png_chunk_error(-12, 0x0u, (uintptr_t)arg1, (uintptr_t)(&g_10348984), (uintptr_t)arg1, (uintptr_t)(&g_10348984), &pnx_callee_ecx, out_edx), 0u);
     t1 = (uint32_t)(*out_edx);
     edx = t1;
 L_102f77e9:;
@@ -102,5 +108,7 @@ L_102f77e9:;
     return;
 }
 
+#undef D3DX_png_chunk_error
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DX_png_check_chunk_name(a0, a1, a2, a3, a4, a5) D3DX_png_check_chunk_name((struct o_102f7637_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5))
+#define D3DX_png_check_chunk_name(a0, a1, a2, a3, a4, a5) (XI_SP(a4) D3DX_png_check_chunk_name((struct o_102f7637_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5)))

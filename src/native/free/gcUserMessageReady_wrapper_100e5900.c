@@ -5,12 +5,18 @@
 /* not converted yet: gcUserMessageReady */
 #ifdef XI_JUDGE32
 #include "gcUserMessageReady_100e57c0.h"
-#define gcUserMessageReady(a0, a1, a3, a4, a5) ((uintptr_t)(uint32_t)(gcUserMessageReady)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
+#ifdef XI_STACK
+#define gcUserMessageReady(sp, a0, a1, a3, a4, a5) ((uintptr_t)(uint32_t)(gcUserMessageReady)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
 #else
-extern uintptr_t gcUserMessageReady(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t);
+#define gcUserMessageReady(sp, a0, a1, a3, a4, a5) ((uintptr_t)(uint32_t)(gcUserMessageReady)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
+#endif
+#else
+extern uintptr_t gcUserMessageReady(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#define gcUserMessageReady(sp, ...) (gcUserMessageReady)(__VA_ARGS__)
 #endif
 void gcUserMessageReady_wrapper(uintptr_t param_1, uint32_t eax, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     *out_eax = g_104dfd98;
     uintptr_t cow_eax_base = param_1;
@@ -20,7 +26,7 @@ void gcUserMessageReady_wrapper(uintptr_t param_1, uint32_t eax, uintptr_t *out_
     uintptr_t puVar4;
     if (g_104dfd98 != 0)
     {
-        cVar1 = ((uint32_t)gcUserMessageReady(0u, *out_edx, out_eax, &pnx_callee_ecx, (uintptr_t)out_edx));
+        cVar1 = gcUserMessageReady(-4, 0u, (uint32_t)(*out_edx), out_eax, &pnx_callee_ecx, out_edx);
         if (cVar1 != '\0')
         {
             puVar3 = g_104dfd98 + 0x19d50;
@@ -40,5 +46,7 @@ void gcUserMessageReady_wrapper(uintptr_t param_1, uint32_t eax, uintptr_t *out_
     return;
 }
 
+#undef gcUserMessageReady
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define gcUserMessageReady_wrapper(a0, a1, a2, a3, a4, a5) gcUserMessageReady_wrapper((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))
+#define gcUserMessageReady_wrapper(a0, a1, a2, a3, a4, a5) (XI_SP(a2) gcUserMessageReady_wrapper((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

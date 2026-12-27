@@ -1,54 +1,92 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100a3800.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100a3800 */
+#define XI_TYPED
 #include "CTkChat_draw_chat_mode_label_100a3800.h"
-#include "CTkChat_OnDrawPrimitive_shared_step_c_101c8fb0.h"
-#include "gcGroupComlinkActiveGet_100e9730.h"
 #include "menu_fulllog_fn_101cc4f0_101cc4f0.h"
-#include "player_get_linkshell_id_100e3730.h"
 
-void CTkChat_draw_chat_mode_label(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t *param_5, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: player_get_linkshell_id */
+#ifdef XI_JUDGE32
+#include "player_get_linkshell_id_100e3730.h"
+#define player_get_linkshell_id(a0) (player_get_linkshell_id)((uint32_t *)(uintptr_t)(a0))
+#else
+extern void player_get_linkshell_id(uintptr_t *);
+#endif
+/* not converted yet: gcGroupComlinkActiveGet */
+#ifdef XI_JUDGE32
+#include "gcGroupComlinkActiveGet_100e9730.h"
+#define gcGroupComlinkActiveGet(a0, a1, a2, a3, a4, a5, a6) ((uintptr_t)(uint32_t)(gcGroupComlinkActiveGet)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
+#else
+extern uintptr_t gcGroupComlinkActiveGet(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+#endif
+/* not converted yet: CTkChat_OnDrawPrimitive_shared_step_c */
+#ifdef XI_JUDGE32
+#include "CTkChat_OnDrawPrimitive_shared_step_c_101c8fb0.h"
+#ifdef XI_STACK
+#define CTkChat_OnDrawPrimitive_shared_step_c(sp, a0, a1, a2, a4, a5, a6) (CTkChat_OnDrawPrimitive_shared_step_c)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
+#else
+#define CTkChat_OnDrawPrimitive_shared_step_c(sp, a0, a1, a2, a4, a5, a6) (CTkChat_OnDrawPrimitive_shared_step_c)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
+#endif
+#else
+extern void CTkChat_OnDrawPrimitive_shared_step_c(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#define CTkChat_OnDrawPrimitive_shared_step_c(sp, ...) (CTkChat_OnDrawPrimitive_shared_step_c)(__VA_ARGS__)
+#endif
+void CTkChat_draw_chat_mode_label(struct o_100a3800_0 *param_1, uintptr_t *param_2, uintptr_t *param_3, uintptr_t param_4, uintptr_t *param_5, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
+    XI_ENTER
+    uintptr_t pnx_callee_ecx = 0u;
     char cVar1;
     short sVar2;
-    int iVar3;
-    uint32_t puVar4;
-    int iVar5;
+    struct o_100a3800_v3 *iVar3;
+    uintptr_t puVar4;
+    uint32_t iVar5;
     sVar2 = (player_get_linkshell_id(out_eax), (*out_eax));
-      xi_st32(XI_PTR(unsigned char *, param_2) + (0), (uint32_t)(0));
-      if (sVar2 != 0) {
+    *param_2 = 0;
+    if (sVar2 != 0)
+    {
         iVar5 = 0;
-        iVar3 = menu_fulllog_fn_101cc4f0();
-        if (iVar3 != 0) {
-          cVar1 = (int8_t)xi_ld8(XI_PTR(unsigned char *, iVar3) + (511));
-          if (cVar1 == '\x02') {
-            iVar5 = 1;
-          }
-          else if (cVar1 == '\x03') {
-            iVar5 = 2;
-          }
-          else if (cVar1 == '\x04') {
-            iVar5 = 3;
-          }
+        iVar3 = ((struct o_100a3800_v3 *)menu_fulllog_fn_101cc4f0());
+        if (iVar3 != 0)
+        {
+            cVar1 = (int8_t)iVar3->f_1ff;
+            if (cVar1 == '\x02')
+            {
+                iVar5 = 1;
+            }
+            else
+            {
+                if (cVar1 == '\x03')
+                {
+                    iVar5 = 2;
+                }
+                else
+                {
+                    if (cVar1 == '\x04')
+                    {
+                        iVar5 = 3;
+                    }
+                }
+            }
         }
-        *(uint32_t *)((char *)(param_5) + 0u) = (uint32_t)(0x80806060);
-;
-        *out_eax = (uint32_t)(xi_ld32(XI_PTR(unsigned char *, 0x1035ba98u + 4u * (uint32_t)(iVar5)))); return;
-      }
-      cVar1 = gcGroupComlinkActiveGet(XI_CAST(unsigned char *, (*out_ecx)), param_2, param_3, param_4, param_1, (*out_eax), out_edx);
-      if (cVar1 == '\0') {
-        *(uint32_t *)((char *)(param_5) + 0u) = (uint32_t)(0x80808080);
-;
-        puVar4 = (uint32_t)pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x7u, (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 2u, 12u, 85u);
-        *out_eax = (uint32_t)(puVar4); return;
-      }
-      *(uint32_t *)((char *)(param_5) + 0u) = (uint32_t)(0x80806060);
-;
-      puVar4 = (uint32_t)(CTkChat_OnDrawPrimitive_shared_step_c(xi_ld32(XI_PTR(unsigned char *, param_2) + (0)) + 9, 0u, 0u, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
-      *out_eax = (uint32_t)(puVar4); return;
-/* COW_LIFTED END */
+        *param_5 = 0x80806060;
+        *out_eax = g_1035ba98[(int32_t)iVar5];
+        return;
+    }
+    cVar1 = gcGroupComlinkActiveGet((uintptr_t)((void *)(*out_ecx)), (uintptr_t)param_2, (uintptr_t)param_3, param_4, (uintptr_t)param_1, (*out_eax), out_edx);
+    if (cVar1 == '\0')
+    {
+        *param_5 = 0x80808080;
+        puVar4 = XI_CALL_AT(0, (uintptr_t)c_10152ef0, 0x7u, (uintptr_t)(*out_eax), (uintptr_t)((void *)(*out_ecx)), (uintptr_t)(*out_edx), 2u, (uintptr_t)12u, (uintptr_t)85u);
+        *out_eax = puVar4;
+        return;
+    }
+    *param_5 = 0x80806060;
+    puVar4 = (CTkChat_OnDrawPrimitive_shared_step_c(-8, (uint32_t)(*param_2) + 9, 0u, 0u, out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+    *out_eax = puVar4;
+    return;
 }
+
+#undef player_get_linkshell_id
+#undef gcGroupComlinkActiveGet
+#undef CTkChat_OnDrawPrimitive_shared_step_c
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkChat_draw_chat_mode_label(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a5) CTkChat_draw_chat_mode_label((struct o_100a3800_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

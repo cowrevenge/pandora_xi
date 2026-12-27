@@ -11,6 +11,7 @@ extern uintptr_t free_ftol_10311c6c(double *, unsigned *, uint32_t, uintptr_t *)
 #endif
 void FontGlyphRenderer_begin_scene_forward(struct o_1025cd50_0 *self, uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    XI_ENTER
     struct o_1025cd50_v1 *t1;
     uintptr_t t2;
     uintptr_t t3;
@@ -20,7 +21,7 @@ void FontGlyphRenderer_begin_scene_forward(struct o_1025cd50_0 *self, uint32_t i
     *out_edx = in_edx;
     t1 = *self->f_4;
     t2 = (uintptr_t)self->f_4;
-    t3 = XI_CALL((uintptr_t)t1->f_4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t2);
+    t3 = XI_CALL_AT(0, (uintptr_t)t1->f_4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t2);
     t4 = (uint32_t)(*out_ecx);
     t5 = (uint32_t)(*out_edx);
     *out_edx = t5;
@@ -29,5 +30,7 @@ void FontGlyphRenderer_begin_scene_forward(struct o_1025cd50_0 *self, uint32_t i
     return;
 }
 
+#undef free_ftol_10311c6c
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FontGlyphRenderer_begin_scene_forward(a0, a1, a2, a3, a4, a5, a6, a7, a8) FontGlyphRenderer_begin_scene_forward((struct o_1025cd50_0 *)(uintptr_t)(a0), (a1), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))
+#define FontGlyphRenderer_begin_scene_forward(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a2) FontGlyphRenderer_begin_scene_forward((struct o_1025cd50_0 *)(uintptr_t)(a0), (a1), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

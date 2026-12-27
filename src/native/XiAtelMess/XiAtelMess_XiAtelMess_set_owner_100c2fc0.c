@@ -2,8 +2,11 @@
 #define XI_TYPED
 #include "XiAtelMess_XiAtelMess_set_owner_100c2fc0.h"
 
-void XiAtelMess_XiAtelMess_set_owner(uint32_t *param_1, uint32_t param_2)
+void XiAtelMess_XiAtelMess_set_owner(uintptr_t *param_1, uintptr_t param_2)
 {
     *param_1 = param_2;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiAtelMess_XiAtelMess_set_owner(a0, a1) XiAtelMess_XiAtelMess_set_owner((uintptr_t *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1))

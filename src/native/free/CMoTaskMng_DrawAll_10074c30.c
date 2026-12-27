@@ -4,7 +4,12 @@
 
 uint32_t CMoTaskMng_DrawAll(uint32_t pnx_entry, struct o_10074c30_1 *self, struct o_10074c30_2 *in_eax, uint32_t in_edx, uint32_t in_esi, struct o_10074c30_1 *machine_esi, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
+    XI_ENTER
+#ifdef XI_STACK
+#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#else
     uint32_t l_4;
+#endif
     uintptr_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -91,7 +96,7 @@ E_10074c4d:;
         if (((uint16_t)t4) == 0u)
         {
         E_10074c6a:;
-            XI_CALL((uintptr_t)ecx, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)eax);
+            XI_CALL_AT(-4, (uintptr_t)ecx, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)eax);
         E_10074c6d:;
         }
     }
@@ -114,5 +119,7 @@ E_10074c8d:;
     return (uint32_t)eax;
 }
 
+#undef l_4
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CMoTaskMng_DrawAll(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) CMoTaskMng_DrawAll(((a0) == 0x10074c4du ? 1u : (a0) == 0x10074c63u ? 2u : (a0) == 0x10074c6au ? 3u : (a0) == 0x10074c6du ? 4u : (a0) == 0x10074c70u ? 5u : (a0) == 0x10074c8du ? 6u : 0u), (struct o_10074c30_1 *)(uintptr_t)(a1), (struct o_10074c30_2 *)(uintptr_t)(a2), (a3), (a4), (struct o_10074c30_1 *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))
+#define CMoTaskMng_DrawAll(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a6) CMoTaskMng_DrawAll(((a0) == 0x10074c4du ? 1u : (a0) == 0x10074c63u ? 2u : (a0) == 0x10074c6au ? 3u : (a0) == 0x10074c6du ? 4u : (a0) == 0x10074c70u ? 5u : (a0) == 0x10074c8du ? 6u : 0u), (struct o_10074c30_1 *)(uintptr_t)(a1), (struct o_10074c30_2 *)(uintptr_t)(a2), (a3), (a4), (struct o_10074c30_1 *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))

@@ -13,6 +13,7 @@ extern void forward_to_text_reset_member_indirect_stub(uintptr_t, uintptr_t, uin
 #endif
 void TargetMenuSubD_wraps_FreeBuffer(struct o_10155320_0 *self, uint32_t in_edx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     uint32_t t1;
     uint32_t t2;
@@ -20,7 +21,7 @@ void TargetMenuSubD_wraps_FreeBuffer(struct o_10155320_0 *self, uint32_t in_edx,
     uint32_t t4;
     self->f_0 = (uintptr_t)c_10335168;
     *out_edx = in_edx;
-    t1 = (uint32_t)((uint32_t)(TargetMenu_FreeBuffer((uintptr_t)self, 0u, out_edx), 0u));
+    t1 = (uint32_t)((uint32_t)((XI_AT(-4) TargetMenu_FreeBuffer((uintptr_t)self, 0u, out_edx)), 0u));
     t2 = (uint32_t)(*out_edx);
     *out_edx = t2;
     t3 = (uint32_t)((uint32_t)(forward_to_text_reset_member_indirect_stub((uintptr_t)(&self->f_c), 0u, &pnx_callee_ecx, out_edx), 0u));
@@ -30,5 +31,7 @@ void TargetMenuSubD_wraps_FreeBuffer(struct o_10155320_0 *self, uint32_t in_edx,
     return;
 }
 
+#undef forward_to_text_reset_member_indirect_stub
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define TargetMenuSubD_wraps_FreeBuffer(a0, a1, a2, a3) TargetMenuSubD_wraps_FreeBuffer((struct o_10155320_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3))
+#define TargetMenuSubD_wraps_FreeBuffer(a0, a1, a2, a3) (XI_SP(a2) TargetMenuSubD_wraps_FreeBuffer((struct o_10155320_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3)))

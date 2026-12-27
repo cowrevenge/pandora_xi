@@ -5,7 +5,7 @@
 void ntGameInit_global_state_small(uintptr_t *out_eax)
 {
     uintptr_t iVar1;
-    if ((g_104e0af4 == 0) || (iVar1 = g_104e0af4 + 0x34, ((struct o_10103440_v4 *)g_104e0af4)->f_34 == '\0'))
+    if ((g_104e0af4 == 0) || (iVar1 = g_104e0af4 + 0x34, ((struct o_10103440_v5 *)g_104e0af4)->f_34 == '\0'))
     {
         iVar1 = (uintptr_t)(&g_10364568);
     }

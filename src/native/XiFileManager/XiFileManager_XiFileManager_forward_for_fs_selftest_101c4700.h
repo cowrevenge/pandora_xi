@@ -4,5 +4,5 @@
 #include "objects64.h"
 uint32_t XiFileManager_XiFileManager_forward_for_fs_selftest(struct o_101c4700_0 *self, uint32_t a1, uint32_t a2, uint32_t a3, uint32_t a4);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define XiFileManager_XiFileManager_forward_for_fs_selftest(a0, a1, a2, a3, a4, a5) XiFileManager_XiFileManager_forward_for_fs_selftest((struct o_101c4700_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4))
+#define XiFileManager_XiFileManager_forward_for_fs_selftest(a0, a1, a2, a3, a4, a5) (XI_SP(a5) XiFileManager_XiFileManager_forward_for_fs_selftest((struct o_101c4700_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4)))
 #endif

@@ -4,5 +4,5 @@
 #include "objects64.h"
 void CIwHnCancelSubA_OnInitialUpdatePrimitive(struct o_10150e30_0 *self, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define CIwHnCancelSubA_OnInitialUpdatePrimitive(a0, a1, a2, a3, a4) CIwHnCancelSubA_OnInitialUpdatePrimitive((struct o_10150e30_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4))
+#define CIwHnCancelSubA_OnInitialUpdatePrimitive(a0, a1, a2, a3, a4) (XI_SP(a3) CIwHnCancelSubA_OnInitialUpdatePrimitive((struct o_10150e30_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4)))
 #endif

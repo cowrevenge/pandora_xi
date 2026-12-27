@@ -1,24 +1,27 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10098f90.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10098f90 */
+#define XI_TYPED
 #include "MenuPanels_DrawTargetEntryIcons_inner_step_a_10098f90.h"
 
-void MenuPanels_DrawTargetEntryIcons_inner_step_a(uint32_t param_1, uint32_t param_2, uint32_t *out_eax)
+void MenuPanels_DrawTargetEntryIcons_inner_step_a(struct o_10098f90_0 *param_1, uint32_t param_2, uintptr_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
     char cVar1;
     uint8_t bVar2;
     uint32_t uVar3;
     uVar3 = param_2 & 0x80000003;
-      if ((int)uVar3 < 0) {
-        uVar3 = (uVar3 - 1 | 0xfffffffc) + 1;
-      }
-      cVar1 = xi_ld8(XI_PTR(unsigned char *, param_1 + 0x10 + param_2));
-      bVar2 = xi_ld8(XI_PTR(unsigned char *, ((int)param_2 >> 2) + 8 + param_1)) >> ((char)uVar3 * '\x02' & 0x1fU);
-      if ((cVar1 == -1) && ((bVar2 & 3) == 0)) {
-        *out_eax = (uint32_t)(0xffff); return;
-      }
-      *out_eax = (uint32_t)((((uint32_t)(bVar2) & 0xffu) << 8 | ((uint32_t)(cVar1) & 0xffu)) & 0x3ff); return;
-/* COW_LIFTED END */
+    if (((int)uVar3) < 0)
+    {
+        uVar3 = ((uVar3 - 1) | 0xfffffffc) + 1;
+    }
+    cVar1 = param_1->a_10[(int32_t)param_2];
+    bVar2 = param_1->a_0[(int32_t)((((int)param_2) >> 2) + 8)] >> ((((char)uVar3) * '\x02') & 0x1fU);
+    if ((cVar1 == (-1)) && ((bVar2 & 3) == 0))
+    {
+        *out_eax = 0xffff;
+        return;
+    }
+    *out_eax = (uint32_t)((((((uint32_t)bVar2) & 0xffu) << 8) | (((uint32_t)cVar1) & 0xffu)) & 0x3ff);
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define MenuPanels_DrawTargetEntryIcons_inner_step_a(a0, a1, a2) MenuPanels_DrawTargetEntryIcons_inner_step_a((struct o_10098f90_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2))

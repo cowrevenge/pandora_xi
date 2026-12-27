@@ -3,8 +3,9 @@
 #include "SqmdModel_in_file_sqmdModel_a_wrapper_1027a1b0.h"
 #include "SqmdModel_in_file_sqmdModel_a_1027a0b0.h"
 
-void SqmdModel_in_file_sqmdModel_a_wrapper(uint32_t arg4, struct o_10144c80_v3 *arg1, uint32_t arg2, uint32_t arg3, uintptr_t *out_edx)
+void SqmdModel_in_file_sqmdModel_a_wrapper(uint32_t arg4, struct o_1016f0e0_8 *arg1, uint32_t arg2, uint32_t arg3, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t eax;
@@ -13,7 +14,7 @@ void SqmdModel_in_file_sqmdModel_a_wrapper(uint32_t arg4, struct o_10144c80_v3 *
     uintptr_t t2;
     uint32_t t3;
     *out_edx = (uintptr_t)arg1;
-    t1 = (SqmdModel_in_file_sqmdModel_a((struct o_1027a0b0_0 *)arg1, arg3, arg4, &pnx_callee_eax, &pnx_callee_ecx, out_edx), ((uint32_t *)pnx_callee_eax));
+    t1 = ((XI_AT(-16) SqmdModel_in_file_sqmdModel_a((struct o_1027a0b0_0 *)arg1, arg3, arg4, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), ((uint32_t *)pnx_callee_eax));
     t2 = (*out_edx);
     if (t1 == 0)
     {
@@ -32,4 +33,4 @@ void SqmdModel_in_file_sqmdModel_a_wrapper(uint32_t arg4, struct o_10144c80_v3 *
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqmdModel_in_file_sqmdModel_a_wrapper(a0, a1, a2, a3, a4, a5) SqmdModel_in_file_sqmdModel_a_wrapper((a0), (struct o_10144c80_v3 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5))
+#define SqmdModel_in_file_sqmdModel_a_wrapper(a0, a1, a2, a3, a4, a5) (XI_SP(a4) SqmdModel_in_file_sqmdModel_a_wrapper((a0), (struct o_1016f0e0_8 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5)))

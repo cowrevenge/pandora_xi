@@ -1,24 +1,28 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1002f160.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1002f160 */
+#define XI_TYPED
 #include "KzOSM_GetAsignElemTab_1002f160.h"
 
-uint32_t KzOSM_GetAsignElemTab(uint32_t arg1, uint32_t pnx_sp0_src, uint32_t *out_eax)
+uintptr_t KzOSM_GetAsignElemTab(uint32_t arg1, uintptr_t *out_eax)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t edx;
+    XI_ENTER
+    uint32_t edx;
     uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    if (xi_ld32(XI_PTR(unsigned char *, 0x1045b690u + arg1 * 4u)) == 0u) goto L_1002f18f;
-    edx = xi_ld32(XI_PTR(unsigned char *, 0x1045b690u + arg1 * 4u));
-    t1 = xi_ld32(XI_PTR(unsigned char *, 0x10457554u + arg1 * 4u));
-    t2 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045666cu))) + (12));
+    uintptr_t t2;
+    uintptr_t t3;
+    if (g_1045b690[(int32_t)arg1] == 0u)
+    {
+        goto L_1002f18f;
+    }
+    edx = g_1045b690[(int32_t)arg1];
+    t1 = g_10457554[(int32_t)arg1];
+    t2 = ((struct o_10002be0_v0 *)g_1045666c)->f_c;
     *out_eax = t2;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t3 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045666cu))) + (12))) + (0))) + (332))), 0x10u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(t2), (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(edx), (uint32_t)(uintptr_t)(t1));
+    t3 = XI_CALL_AT(0, (uintptr_t)((struct o_10017810_v6 *)(*((uintptr_t *)((struct o_10002be0_v0 *)g_1045666c)->f_c)))->f_14c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 5u, (uintptr_t)arg1, (uintptr_t)t2, (uintptr_t)arg1, (uintptr_t)edx, (uintptr_t)t1);
     return t3;
-L_1002f18f: ;
+L_1002f18f:;
     return 0u;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define KzOSM_GetAsignElemTab(a0, a1, a2) ((uint32_t)(uintptr_t)(XI_SP(a1) KzOSM_GetAsignElemTab((a0), (uintptr_t *)(uintptr_t)(a2))))

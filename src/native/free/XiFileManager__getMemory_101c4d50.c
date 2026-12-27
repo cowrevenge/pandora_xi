@@ -6,6 +6,7 @@
 
 uint32_t XiFileManager__getMemory(uint32_t arg1, uintptr_t arg2, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     uint32_t t1;
     uint32_t t2;
@@ -18,12 +19,12 @@ uint32_t XiFileManager__getMemory(uint32_t arg1, uintptr_t arg2, uint32_t in_edx
     {
         goto L_101c4d6c;
     }
-    *out_eax = operator_delete(arg2, out_eax, &pnx_callee_ecx);
+    *out_eax = (XI_AT(-8) operator_delete(arg2, out_eax, &pnx_callee_ecx));
     t1 = (uint32_t)(*out_edx);
     *out_edx = t1;
     return 0u;
 L_101c4d6c:;
-    t2 = (uint32_t)Allocator_Generic(XI_ROOM(arg1 + 0x300u), out_eax, &pnx_callee_ecx, out_edx);
+    t2 = (uint32_t)(XI_AT(-8) Allocator_Generic(XI_ROOM(arg1 + 0x300u), out_eax, &pnx_callee_ecx, out_edx));
     t3 = (uint32_t)(*out_edx);
     *out_edx = t3;
     return t2;
@@ -31,4 +32,4 @@ L_101c4d6c:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiFileManager__getMemory(a0, a1, a2, a3, a4, a5) XiFileManager__getMemory((a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))
+#define XiFileManager__getMemory(a0, a1, a2, a3, a4, a5) (XI_SP(a3) XiFileManager__getMemory((a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

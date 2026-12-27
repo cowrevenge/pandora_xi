@@ -2,19 +2,19 @@
 #define XI_TYPED
 #include "D3DX_png_sig_cmp_102f2029.h"
 
-uint32_t D3DX_png_sig_cmp(uintptr_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uintptr_t *out_edx)
+uint32_t D3DX_png_sig_cmp(uintptr_t arg1, uint32_t arg2, uintptr_t arg3, uint32_t in_df, uintptr_t *out_edx)
 {
     uint32_t af;
     uint32_t cf;
     uint32_t eax;
-    uint32_t ecx;
+    uintptr_t ecx;
     uintptr_t edi;
     uintptr_t esi;
     uint32_t of;
     uint32_t pf;
     uint32_t sf;
     uint32_t zf;
-    if (arg3 <= 8u)
+    if ((uint32_t)arg3 <= 8u)
     {
         goto L_102f2038;
     }
@@ -28,14 +28,14 @@ L_102f2046:;
     *out_edx = 8u;
     return 0u;
 L_102f2038:;
-    if (arg3 < 1u)
+    if ((uint32_t)arg3 < 1u)
     {
         goto L_102f2046;
     }
     ecx = arg3;
     goto L_102f203d;
 L_102f2049:;
-    if ((arg2 + ecx) > 8u)
+    if ((arg2 + (uint32_t)ecx) > 8u)
     {
         ecx = 8u - arg2;
     }
@@ -82,4 +82,4 @@ L_102f2049:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DX_png_sig_cmp(a0, a1, a2, a3, a4) D3DX_png_sig_cmp((uintptr_t)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a4))
+#define D3DX_png_sig_cmp(a0, a1, a2, a3, a4) D3DX_png_sig_cmp((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a4))

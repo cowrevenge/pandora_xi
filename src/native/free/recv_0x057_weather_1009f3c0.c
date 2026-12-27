@@ -10,7 +10,7 @@ void recv_0x057_weather(struct o_1009f3c0_0 *arg3, uint32_t in_edx, uintptr_t *o
     t1 = arg3->f_4;
     *((uint32_t *)((unsigned char *)&g_104807f5.f_0_4 + 3)) = t1;
     t2 = arg3->f_8;
-    g_104807f0 = (uint16_t)((uint16_t)t2);
+    g_104807f0.f_0_2 = (uint16_t)((uint16_t)t2);
     t3 = arg3->f_a;
     g_1047faac = (uint16_t)((uint16_t)t3);
     *((uint8_t *)((unsigned char *)&g_104807f5.f_0_4 + 1)) = (uint8_t)1u;

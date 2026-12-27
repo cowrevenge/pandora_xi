@@ -48,5 +48,7 @@ struct x_YkAlbum *send_0x04E_auc(uint32_t arg1, uint32_t in_df, uintptr_t *out_e
     return ((struct x_YkAlbum *)eax);
 }
 
+#undef gcZoneSendQueSearch
+
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define send_0x04E_auc(a0, a1, a2) ((uint32_t)(uintptr_t)send_0x04E_auc((a0), (a1), (uintptr_t *)(uintptr_t)(a2)))

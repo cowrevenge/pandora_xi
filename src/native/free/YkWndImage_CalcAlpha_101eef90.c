@@ -1,14 +1,8 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101eef90 */
 #define XI_TYPED
 #include "YkWndImage_CalcAlpha_101eef90.h"
-
-/* not converted yet: CTkInputCtrl_fn_10014cf0 */
-#ifdef XI_JUDGE32
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
-#define CTkInputCtrl_fn_10014cf0(a0, a1, a2, a3, a4) ((uintptr_t)(uint32_t)(CTkInputCtrl_fn_10014cf0)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (a2), (a3), (a4)))
-#else
-extern uintptr_t CTkInputCtrl_fn_10014cf0(uintptr_t, uintptr_t, double *, unsigned *, uint32_t);
-#endif
+
 /* not converted yet: free_ftol_10311c6c */
 #ifdef XI_JUDGE32
 #include "free_ftol_10311c6c_10311c6c.h"
@@ -29,19 +23,19 @@ void YkWndImage_CalcAlpha(void *self, uint32_t in_edx, uintptr_t arg_0x4, double
     struct o_101eef90_3 *esi;
     uintptr_t loc_4;
     uint32_t t1;
-    uint32_t t10;
+    uintptr_t t10;
     uint32_t t11;
     uint32_t t12;
     uint32_t t15;
     uint32_t t16;
     uint32_t t17;
-    uint32_t t18;
+    uintptr_t t18;
     uintptr_t t19;
     uint32_t t2;
     uint32_t t20;
     uint32_t t23;
     uintptr_t t3;
-    uint32_t t4;
+    uintptr_t t4;
     uint32_t t5;
     uint32_t t6;
     uint32_t t9;
@@ -70,7 +64,7 @@ void YkWndImage_CalcAlpha(void *self, uint32_t in_edx, uintptr_t arg_0x4, double
     t3 = (((-(((uint32_t)eax & 0x2000u) != 0u)) & 0xffffff00u) | ((-(((uint32_t)eax & 0x2000u) != 0u)) & 0xf7u)) + 0xcu;
     *out_ecx = ecx;
     *out_edx = in_edx;
-    t4 = ((uint32_t)CTkInputCtrl_fn_10014cf0(t3, 0u, pnx_st, pnx_top, 0u));
+    t4 = CTkInputCtrl_fn_10014cf0(t3, 0u, pnx_st, pnx_top, 0u);
     t5 = (uint32_t)(*out_ecx);
     t6 = (uint32_t)(*out_edx);
     d7 = xi_fpop(pnx_st, pnx_top);
@@ -90,7 +84,7 @@ void YkWndImage_CalcAlpha(void *self, uint32_t in_edx, uintptr_t arg_0x4, double
 L_101ef008:;
     *out_ecx = ecx;
     *out_edx = in_edx;
-    t10 = ((uint32_t)CTkInputCtrl_fn_10014cf0(eax, 0u, pnx_st, pnx_top, 0u));
+    t10 = CTkInputCtrl_fn_10014cf0(eax, 0u, pnx_st, pnx_top, 0u);
     t11 = (uint32_t)(*out_ecx);
     t12 = (uint32_t)(*out_edx);
     d13 = xi_fpop(pnx_st, pnx_top);
@@ -130,7 +124,7 @@ L_101ef05f:;
     arg_0x4 = (float)((float)((double)((int32_t)t17)));
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t18 = ((uint32_t)CTkInputCtrl_fn_10014cf0(eax, 0u, pnx_st, pnx_top, 0u));
+    t18 = CTkInputCtrl_fn_10014cf0(eax, 0u, pnx_st, pnx_top, 0u);
     t19 = (*out_ecx);
     t20 = (uint32_t)(*out_edx);
     d21 = xi_fpop(pnx_st, pnx_top);
@@ -153,6 +147,8 @@ L_101ef08b:;
 L_101ef08e:;
     return;
 }
+
+#undef free_ftol_10311c6c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define YkWndImage_CalcAlpha(a0, a1, a2, a3, a4, a5, a6, a7, a8) YkWndImage_CalcAlpha((void *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))

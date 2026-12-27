@@ -2,14 +2,8 @@
 #define XI_TYPED
 #include "item_info_format_imbue_puzzle_line_shared_step_inner_step_100feec0.h"
 #include "item_info_format_imbue_puzzle_line_shared_step_a_inner_step_shared_step_100fedc0.h"
-
-/* not converted yet: item_info_format_imbue_puzzle_line_shared_step_inner_step_inner_step */
-#ifdef XI_JUDGE32
 #include "item_info_format_imbue_puzzle_line_shared_step_inner_step_inner_step_100feea0.h"
-#define item_info_format_imbue_puzzle_line_shared_step_inner_step_inner_step(a0, a1, a2, a3) ((uintptr_t)(uint32_t)(item_info_format_imbue_puzzle_line_shared_step_inner_step_inner_step)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3)))
-#else
-extern uintptr_t item_info_format_imbue_puzzle_line_shared_step_inner_step_inner_step(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#endif
+
 void item_info_format_imbue_puzzle_line_shared_step_inner_step(uintptr_t param_1, uintptr_t param_2, struct x_menu_conf1 *param_3, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_ecx = 0u;
@@ -23,7 +17,7 @@ void item_info_format_imbue_puzzle_line_shared_step_inner_step(uintptr_t param_1
         *out_eax = 0;
         return;
     }
-    uVar2 = item_info_format_imbue_puzzle_line_shared_step_inner_step_inner_step((*out_ecx), (uintptr_t)param_3, param_2, &pnx_callee_ecx);
+    uVar2 = item_info_format_imbue_puzzle_line_shared_step_inner_step_inner_step((*out_ecx), (uint8_t *)param_3, param_2, &pnx_callee_ecx);
     *out_eax = uVar2;
     return;
 }

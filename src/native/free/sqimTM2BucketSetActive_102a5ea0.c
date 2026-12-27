@@ -6,27 +6,38 @@
 /* not converted yet: sqMemFree */
 #ifdef XI_JUDGE32
 #include "sqMemFree_10276110.h"
-#define sqMemFree(a0, a1, a2, a3, a5, a6, a7) ((uintptr_t)(uint32_t)(sqMemFree)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
+#ifdef XI_STACK
+#define sqMemFree(sp, a0, a1, a2, a3, a5, a6, a7) ((uintptr_t)(uint32_t)(sqMemFree)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
+#else
+#define sqMemFree(sp, a0, a1, a2, a3, a5, a6, a7) ((uintptr_t)(uint32_t)(sqMemFree)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
+#endif
 #else
 extern uintptr_t sqMemFree(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#define sqMemFree(sp, ...) (sqMemFree)(__VA_ARGS__)
 #endif
 /* not converted yet: sq_debug_printf */
 #ifdef XI_JUDGE32
 #include "sq_debug_printf_102858b0.h"
-#define sq_debug_printf(a0, a2, a3, a4, ...) ((uintptr_t)(uint32_t)(sq_debug_printf)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
+#ifdef XI_STACK
+#define sq_debug_printf(sp, a0, a2, a3, a4, ...) ((uintptr_t)(uint32_t)(sq_debug_printf)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)xi_up(xi_my + (sp), (uint32_t[]){__VA_ARGS__}, sizeof((uint32_t[]){__VA_ARGS__}) / 4), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
+#else
+#define sq_debug_printf(sp, a0, a2, a3, a4, ...) ((uintptr_t)(uint32_t)(sq_debug_printf)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
+#endif
 #else
 extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
+#define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
 #endif
 void sqimTM2BucketSetActive(void *self, uint32_t in_edx, uintptr_t arg_0x4, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
     uintptr_t ebx;
     uintptr_t ecx;
-    uintptr_t edx;
-    struct o_102a5ea0_v9 *t1;
+    uint32_t edx;
+    struct o_102a5e20_v144 *t1;
     uint32_t t2;
-    struct o_102a5ea0_t3 *t3;
+    struct o_102a5e20_10 *t3;
     uint32_t t4;
     uint32_t t5;
     if (((uint32_t)arg_0x4) != 0xffffffffu)
@@ -40,9 +51,9 @@ void sqimTM2BucketSetActive(void *self, uint32_t in_edx, uintptr_t arg_0x4, uint
     }
 L_102a5eb2:;
     *out_edx = in_edx;
-    t1 = ((struct o_102a5ea0_v9 *)sqimTM2BucketNew_in_file_sqimImageTM2(((void *)(*out_ecx)), 0u, 0u, ebx, 0u, ((struct o_1024d5e0_t3 *)edx), out_ecx, out_edx));
+    t1 = ((struct o_102a5e20_v144 *)(XI_AT(-4) sqimTM2BucketNew_in_file_sqimImageTM2(((void *)(*out_ecx)), 0u, 0u, ebx, 0u, edx, out_ecx, out_edx)));
     t2 = (uint32_t)(*out_edx);
-    g_109a2864 = (struct o_102a5f00_v17 *)t1;
+    g_109a2864 = (struct o_102a5e20_10 *)t1;
     *out_edx = t2;
     return;
 L_102a5ebd:;
@@ -57,7 +68,7 @@ L_102a5ebd:;
         goto L_102a5eb2;
     }
     arg_0x4 = (uintptr_t)(&g_103bdec0);
-    sq_debug_printf((uintptr_t)self, &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)self);
+    sq_debug_printf(0, (uintptr_t)self, &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)self);
     return;
 L_102a5ed7:;
     if (eax != 0)
@@ -65,28 +76,28 @@ L_102a5ed7:;
         goto L_102a5ee8;
     }
     arg_0x4 = (uintptr_t)(&g_103bde78);
-    sq_debug_printf((uintptr_t)self, &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)self);
+    sq_debug_printf(0, (uintptr_t)self, &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)self);
     return;
 L_102a5ee8:;
     arg_0x4 = (uintptr_t)(&g_109a2864);
-    if ((*((struct o_102a5f00_v17 **)arg_0x4)) == 0)
+    if ((*((struct o_102a5e20_10 **)arg_0x4)) == 0)
     {
-        eax = (uintptr_t)(*((struct o_102a5f00_v17 **)arg_0x4));
+        eax = (uintptr_t)(*((struct o_102a5e20_10 **)arg_0x4));
         edx = in_edx;
-        ebx = (uintptr_t)((struct o_102a5f00_v17 **)arg_0x4);
+        ebx = (uintptr_t)((struct o_102a5e20_10 **)arg_0x4);
     }
     else
     {
-        eax = (uintptr_t)(*((struct o_102a5f00_v17 **)arg_0x4));
-        ebx = (uintptr_t)((struct o_102a5f00_v17 **)arg_0x4);
+        eax = (uintptr_t)(*((struct o_102a5e20_10 **)arg_0x4));
+        ebx = (uintptr_t)((struct o_102a5e20_10 **)arg_0x4);
         ecx = (uintptr_t)self;
         edx = in_edx;
     L_102a5f5c:;
-        t3 = ((struct o_102a5ea0_v27 *)eax)->f_104;
-        ((struct o_102a5ea0_v27 *)eax)->f_104 = 0;
+        t3 = ((struct o_102a5e20_v144 *)eax)->f_104;
+        ((struct o_102a5e20_v144 *)eax)->f_104 = 0;
         *out_ecx = ecx;
-        *out_edx = (uint32_t)edx;
-        ((uint32_t)sqMemFree((uintptr_t)((struct o_102a5ea0_v27 *)eax), (uintptr_t)(&g_103bde10), 0x57u, 0u, &pnx_callee_eax, out_ecx, out_edx));
+        *out_edx = edx;
+        ((uint32_t)sqMemFree(-16, (uintptr_t)((struct o_102a5e20_v144 *)eax), (uintptr_t)(&g_103bde10), 0x57u, 0u, &pnx_callee_eax, out_ecx, out_edx));
         t4 = (uint32_t)(*out_ecx);
         t5 = (uint32_t)(*out_edx);
         if (t3 != 0)
@@ -100,9 +111,12 @@ L_102a5ee8:;
         edx = t5;
     }
     *((uintptr_t *)ebx) = 0u;
-    *out_edx = (uint32_t)edx;
+    *out_edx = edx;
     return;
 }
 
+#undef sqMemFree
+#undef sq_debug_printf
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqimTM2BucketSetActive(a0, a1, a2, a3, a4, a5) sqimTM2BucketSetActive((void *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))
+#define sqimTM2BucketSetActive(a0, a1, a2, a3, a4, a5) (XI_SP(a2) sqimTM2BucketSetActive((void *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

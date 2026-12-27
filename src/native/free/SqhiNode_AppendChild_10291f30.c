@@ -1,34 +1,39 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10291f30.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10291f30 */
+#define XI_TYPED
 #include "SqhiNode_AppendChild_10291f30.h"
 
-void SqhiNode_AppendChild(uint32_t arg1, uint32_t arg2)
+void SqhiNode_AppendChild(struct o_10291f30_0 *arg1, struct o_10291f30_1 *arg2)
 {
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t t1;
-
-    t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (108));
-    if (xi_ld32(XI_PTR(unsigned char *, arg1) + (108)) == 0u)
+    struct o_10291f30_v2 *eax;
+    uintptr_t ecx;
+    struct o_10291f30_v2 *t1;
+    t1 = arg1->f_6c;
+    if (arg1->f_6c == 0)
     {
-        ecx = t1;
+        ecx = (uintptr_t)t1;
         goto L_10291f46;
     }
     eax = t1;
-L_10291f3d: ;
-    if (xi_ld32(XI_PTR(unsigned char *, eax) + (112)) != 0u)
+L_10291f3d:;
+    if (eax->f_70 != 0)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, eax) + (112));
+        eax = eax->f_70;
         goto L_10291f3d;
     }
-    ecx = eax;
-L_10291f46: ;
-    if (ecx != 0u) goto L_10291f55;
-    xi_st32(XI_PTR(unsigned char *, arg1) + (108), (uint32_t)(arg2));
-    xi_st32(XI_PTR(unsigned char *, arg2) + (104), (uint32_t)(arg1));
+    ecx = (uintptr_t)eax;
+L_10291f46:;
+    if (((struct o_10291f30_v7 *)ecx) != 0)
+    {
+        goto L_10291f55;
+    }
+    arg1->f_6c = (struct o_10291f30_v2 *)arg2;
+    arg2->f_68 = (uintptr_t)arg1;
     return;
-L_10291f55: ;
-    xi_st32(XI_PTR(unsigned char *, ecx) + (112), (uint32_t)(arg2));
-    xi_st32(XI_PTR(unsigned char *, arg2) + (104), (uint32_t)(arg1));
+L_10291f55:;
+    ((struct o_10291f30_v7 *)ecx)->f_70 = (uintptr_t)arg2;
+    arg2->f_68 = (uintptr_t)arg1;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define SqhiNode_AppendChild(a0, a1) SqhiNode_AppendChild((struct o_10291f30_0 *)(uintptr_t)(a0), (struct o_10291f30_1 *)(uintptr_t)(a1))

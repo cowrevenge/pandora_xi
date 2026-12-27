@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CMediaType_SetType_1026a320.h"
 
-uint32_t CMediaType_SetType(struct o_10026de0_0 *self, struct o_10026de0_0 *src, uintptr_t *out_eax, uintptr_t *out_edx)
+uint32_t CMediaType_SetType(struct o_1000f790_1 *self, struct o_1000f790_1 *src, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     uint32_t edx;
     uint32_t eax;
@@ -21,4 +21,4 @@ uint32_t CMediaType_SetType(struct o_10026de0_0 *self, struct o_10026de0_0 *src,
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CMediaType_SetType(a0, a1, a2, a3) CMediaType_SetType((struct o_10026de0_0 *)(uintptr_t)(a0), (struct o_10026de0_0 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))
+#define CMediaType_SetType(a0, a1, a2, a3) CMediaType_SetType((struct o_1000f790_1 *)(uintptr_t)(a0), (struct o_1000f790_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

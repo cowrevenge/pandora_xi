@@ -4,5 +4,5 @@
 #include "objects64.h"
 void CYyIcon_ctor_alt(struct o_10026970_0 *self);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define CYyIcon_ctor_alt(a0, a1) CYyIcon_ctor_alt((struct o_10026970_0 *)(uintptr_t)(a0))
+#define CYyIcon_ctor_alt(a0, a1) (XI_SP(a1) CYyIcon_ctor_alt((struct o_10026970_0 *)(uintptr_t)(a0)))
 #endif

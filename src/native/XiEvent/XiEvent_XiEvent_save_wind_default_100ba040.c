@@ -1,21 +1,14 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100ba040.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100ba040 */
+#define XI_TYPED
 #include "XiEvent_XiEvent_save_wind_default_100ba040.h"
 
-void XiEvent_XiEvent_save_wind_default()
+void XiEvent_XiEvent_save_wind_default(void)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    if ((XI_GLOBAL(uint32_t, 0x10488978u)) == 0) {
-        XI_GLOBAL(uint32_t, 0x104882b0u) = (uint32_t)(xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1065cb04u))) + (312)));
-;
-        XI_GLOBAL(uint32_t, 0x104897ecu) = (uint32_t)(xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1065cb04u))) + (316)));
-;
-      }
-      XI_GLOBAL(uint32_t, 0x10488978u) = (uint32_t)(1);
-;
-      return;
-/* COW_LIFTED END */
+    if (g_10488978 == 0)
+    {
+        g_104882b0 = ((struct o_1017a3d0_v1 *)g_1065cb04)->f_138;
+        g_104897ec = ((struct o_1017a3d0_v1 *)g_1065cb04)->f_13c;
+    }
+    g_10488978 = 1;
+    return;
 }

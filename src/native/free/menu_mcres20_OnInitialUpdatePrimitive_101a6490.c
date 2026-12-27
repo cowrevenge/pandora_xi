@@ -1,27 +1,31 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101a6490.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101a6490 */
+#define XI_TYPED
 #include "menu_mcres20_OnInitialUpdatePrimitive_101a6490.h"
 #include "CTkMenuCtrlData_SetButtonStatus_10118b60.h"
-#include "player_can_use_item_gate_10097d50.h"
 
-void menu_mcres20_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+/* not converted yet: player_can_use_item_gate */
+#ifdef XI_JUDGE32
+#include "player_can_use_item_gate_10097d50.h"
+#define player_can_use_item_gate() ((uintptr_t)(uint32_t)(player_can_use_item_gate)())
+#else
+extern uintptr_t player_can_use_item_gate(void);
+#endif
+void menu_mcres20_OnInitialUpdatePrimitive(struct o_10145810_0 *self, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
+    XI_ENTER
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t eax;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t1 = player_can_use_item_gate();
     t2 = (*out_edx);
-    if ((uint8_t)t1 == 0u)
+    if (((uint8_t)t1) == 0u)
     {
         eax = t1;
         edx = t2;
@@ -32,8 +36,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         edx = t2;
         *out_eax = eax;
         *out_edx = edx;
-        pnx_esp = pnx_sp0_src - 0x4u;
-        t3 = (CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, xi_ld32(self + (8))), 5u, 2u, 0u, edx, 0u, (pnx_esp - 0xcu), out_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+        t3 = ((XI_AT(-16) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)self->a_0[2].f_0, 5u, 2u, 0u, edx, 0u, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), (*out_eax));
         t4 = (*out_edx);
         eax = t3;
         edx = t4;
@@ -41,3 +44,8 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_edx = edx;
     return;
 }
+
+#undef player_can_use_item_gate
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define menu_mcres20_OnInitialUpdatePrimitive(a0, a1, a2, a3, a4) (XI_SP(a2) menu_mcres20_OnInitialUpdatePrimitive((struct o_10145810_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

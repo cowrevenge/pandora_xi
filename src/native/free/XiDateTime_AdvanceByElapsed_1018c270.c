@@ -1,14 +1,8 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1018c270 */
 #define XI_TYPED
 #include "XiDateTime_AdvanceByElapsed_1018c270.h"
-
-/* not converted yet: CTkInputCtrl_fn_10014cf0 */
-#ifdef XI_JUDGE32
 #include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
-#define CTkInputCtrl_fn_10014cf0(a0, a1, a2, a3, a4) ((uintptr_t)(uint32_t)(CTkInputCtrl_fn_10014cf0)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (a2), (a3), (a4)))
-#else
-extern uintptr_t CTkInputCtrl_fn_10014cf0(uintptr_t, uintptr_t, double *, unsigned *, uint32_t);
-#endif
+
 /* not converted yet: free_ftol_10311c6c */
 #ifdef XI_JUDGE32
 #include "free_ftol_10311c6c_10311c6c.h"
@@ -20,14 +14,14 @@ void XiDateTime_AdvanceByElapsed(uint32_t *self, uintptr_t in_eax, uint32_t in_e
 {
     double d4;
     double d5;
-    uint32_t t1;
+    uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
     uint32_t t6;
     uint32_t t7;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = ((uint32_t)CTkInputCtrl_fn_10014cf0(in_eax, 0u, pnx_st, pnx_top, 0u));
+    t1 = CTkInputCtrl_fn_10014cf0(in_eax, 0u, pnx_st, pnx_top, 0u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     d4 = xi_fpop(pnx_st, pnx_top);
@@ -38,6 +32,8 @@ void XiDateTime_AdvanceByElapsed(uint32_t *self, uintptr_t in_eax, uint32_t in_e
     *self = t7;
     return;
 }
+
+#undef free_ftol_10311c6c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define XiDateTime_AdvanceByElapsed(a0, a1, a2, a3, a4, a5, a6, a7, a8) XiDateTime_AdvanceByElapsed((uint32_t *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))

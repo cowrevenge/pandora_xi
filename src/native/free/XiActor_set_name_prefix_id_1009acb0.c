@@ -4,13 +4,13 @@
 
 void XiActor_set_name_prefix_id(struct o_1009acb0_0 *self, uint32_t arg1)
 {
-    uint32_t t1;
-    uint32_t t2;
+    uintptr_t t1;
+    uintptr_t t2;
     if (self->f_210 != ((uint16_t)arg1))
     {
         t1 = self->f_12c;
         self->f_210 = (uint16_t)((uint16_t)arg1);
-        t2 = (t1 & 0xffffff00u) | ((uint8_t)(t1 | 0x80u));
+        t2 = ((uint32_t)t1 & 0xffffff00u) | ((uint8_t)((uint32_t)t1 | 0x80u));
         self->f_12c = t2;
     }
     return;

@@ -1,26 +1,20 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10221c90 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10221c90.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "KaListBox_DisableDrawButton_10221c90.h"
+#include "CTkMenuCtrlData_DisableDrawButtonALL_1011a3d0.h"
 #include "KaListBox_DisableDrawCursor_10221cd0.h"
 
-/* not converted yet: CTkMenuCtrlData_DisableDrawButtonALL */
-#ifdef XI_JUDGE32
-#include "CTkMenuCtrlData_DisableDrawButtonALL_1011a3d0.h"
-#define CTkMenuCtrlData_DisableDrawButtonALL(a0, a1, a2, a3, a5, a6) (CTkMenuCtrlData_DisableDrawButtonALL)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
-#else
-extern void CTkMenuCtrlData_DisableDrawButtonALL(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#endif
-void KaListBox_DisableDrawButton(struct o_10221c90_0 *self)
+void KaListBox_DisableDrawButton(unsigned char *self, uint32_t pnx_sp0_src)
 {
-    uintptr_t pnx_callee_edi = 0u;
-    uintptr_t pnx_callee_edx = 0u;
-    uintptr_t member = (uintptr_t)self->f_8;
-    if (member != 0)
-    {
-        (CTkMenuCtrlData_DisableDrawButtonALL(member, 0u, 0u, 0u, &pnx_callee_edi, &pnx_callee_edx), 0u);
-    }
-    (KaListBox_DisableDrawCursor((struct o_10221cd0_0 *)self), 0u);
-}
+    uint32_t pnx_esp = pnx_sp0_src;
+    uint32_t pnx_callee_edi = 0u;
+    uint32_t pnx_callee_edx = 0u;
+uint32_t member = xi_ld32(self + (8));
 
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define KaListBox_DisableDrawButton(a0, a1) KaListBox_DisableDrawButton((struct o_10221c90_0 *)(uintptr_t)(a0))
+    if (member != 0u)
+    {
+        (CTkMenuCtrlData_DisableDrawButtonALL(XI_CAST(unsigned char *, member), 0u, 0u, 0u, (pnx_esp - 0x4u), &pnx_callee_edi, &pnx_callee_edx), 0u);
+    }
+
+    (KaListBox_DisableDrawCursor((uint32_t)(uintptr_t)(self)), 0u);
+}

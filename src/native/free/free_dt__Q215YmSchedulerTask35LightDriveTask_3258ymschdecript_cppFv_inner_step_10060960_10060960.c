@@ -1,36 +1,38 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10060960.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10060960 */
+#define XI_TYPED
 #include "free_dt__Q215YmSchedulerTask35LightDriveTask_3258ymschdecript_cppFv_inner_step_10060960_10060960.h"
 #include "CMoTask_Destructor_100747c0.h"
 
-void free_dt__Q215YmSchedulerTask35LightDriveTask_3258ymschdecript_cppFv_inner_step_10060960(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+void free_dt__Q215YmSchedulerTask35LightDriveTask_3258ymschdecript_cppFv_inner_step_10060960(struct o_10060960_0 *self, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    XI_ENTER
+    uintptr_t eax;
     uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
+    struct o_10060960_t3 *t2;
+    struct o_10060960_t3 *t3;
     double x0;
-    t1 = xi_ld8(self + (72));
-    xi_st32(self + (0), (uint32_t)(0x1032bb80u));
-    if ((uint8_t)t1 == 0u)
+    t1 = self->f_48;
+    self->f_0 = (struct o_10001cc0_1 *)c_1032bb80;
+    if (((uint8_t)t1) == 0u)
     {
         eax = (in_eax & 0xffffff00u) | t1;
-        x0 = (double)xi_ldf32(self + (64));
+        x0 = (double)self->f_40;
         goto L_1006097e;
     }
-    x0 = (double)xi_ldf32(self + (64));
-    t2 = xi_ld32(self + (68));
-    xi_stf32(XI_PTR(unsigned char *, t2) + (420), (float)((float)x0));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    CMoTask_Destructor((uint32_t)(uintptr_t)(self), t2, pnx_esp, (uint32_t *)(uintptr_t)(out_edx)); return;
+    x0 = (double)self->f_40;
+    t2 = self->f_44;
+    t2->f_1a4 = (float)((float)x0);
+    (XI_AT(0) CMoTask_Destructor((uintptr_t)self, (uintptr_t)t2, out_edx));
     return;
-L_1006097e: ;
-    t3 = xi_ld32(self + (68));
-    xi_stf32(XI_PTR(unsigned char *, t3) + (424), (float)((float)x0));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    *out_edx = t3;
-    CMoTask_Destructor((uint32_t)(uintptr_t)(self), eax, pnx_esp, (uint32_t *)(uintptr_t)(out_edx)); return;
+    return;
+L_1006097e:;
+    t3 = self->f_44;
+    t3->f_1a8 = (float)((float)x0);
+    *out_edx = (uintptr_t)t3;
+    (XI_AT(0) CMoTask_Destructor((uintptr_t)self, eax, out_edx));
+    return;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define free_dt__Q215YmSchedulerTask35LightDriveTask_3258ymschdecript_cppFv_inner_step_10060960(a0, a1, a2, a3, a4) (XI_SP(a3) free_dt__Q215YmSchedulerTask35LightDriveTask_3258ymschdecript_cppFv_inner_step_10060960((struct o_10060960_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4)))

@@ -1,16 +1,17 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10273db0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10273db0 */
+#define XI_TYPED
 #include "Chasm_in_file_chasm_c_shared_step_10273db0.h"
 
-uint32_t Chasm_in_file_chasm_c_shared_step(uint32_t param, uint32_t *out_ecx)
+uintptr_t Chasm_in_file_chasm_c_shared_step(struct o_1000d950_0 *param, uintptr_t *out_ecx)
 {
-const uint32_t ecx = 0xFFFFFFFFu;
+    uint32_t ecx = 0xFFFFFFFFu;
     *out_ecx = ecx;
-
-    xi_st32(XI_PTR(unsigned char *, param) + (0), (uint32_t)(1u));
-    xi_st32(XI_PTR(unsigned char *, param) + (4), (uint32_t)(ecx));
-    xi_st32(XI_PTR(unsigned char *, param) + (8), (uint32_t)(ecx));
-
-    return param;
+    param->f_0 = 1u;
+    param->f_4 = ecx;
+    param->f_8 = ecx;
+    return (uintptr_t)param;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define Chasm_in_file_chasm_c_shared_step(a0, a1) ((uint32_t)(uintptr_t)Chasm_in_file_chasm_c_shared_step((struct o_1000d950_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1)))

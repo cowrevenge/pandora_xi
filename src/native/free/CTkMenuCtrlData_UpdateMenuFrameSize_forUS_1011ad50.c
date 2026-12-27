@@ -1,36 +1,48 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1011ad50.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1011ad50 */
+#define XI_TYPED
 #include "CTkMenuCtrlData_UpdateMenuFrameSize_forUS_1011ad50.h"
+
+/* not converted yet: CTkMenuCtrlData_GetDrawCtrlFrame */
+#ifdef XI_JUDGE32
 #include "CTkMenuCtrlData_GetDrawCtrlFrame_10118220.h"
-
-void CTkMenuCtrlData_UpdateMenuFrameSize_forUS(uint32_t param_1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
+#ifdef XI_STACK
+#define CTkMenuCtrlData_GetDrawCtrlFrame(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, a11) ((uintptr_t)(uint32_t)(CTkMenuCtrlData_GetDrawCtrlFrame)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11)))
+#else
+#define CTkMenuCtrlData_GetDrawCtrlFrame(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, a11) ((uintptr_t)(uint32_t)(CTkMenuCtrlData_GetDrawCtrlFrame)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11)))
+#endif
+#else
+extern uintptr_t CTkMenuCtrlData_GetDrawCtrlFrame(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#define CTkMenuCtrlData_GetDrawCtrlFrame(sp, ...) (CTkMenuCtrlData_GetDrawCtrlFrame)(__VA_ARGS__)
+#endif
+void CTkMenuCtrlData_UpdateMenuFrameSize_forUS(struct o_10118c50_0 *param_1, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ebp = 0u;
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-*out_edi = (*out_ecx);
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    int iVar2;
+    XI_ENTER
+    uintptr_t pnx_callee_ebp = 0u;
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    *out_edi = (*out_ecx);
+    struct o_1011ad50_v10 *iVar1;
+    struct o_1011ad50_v8 *iVar2;
     short sVar3;
     short sVar4;
-    iVar2 = CTkMenuCtrlData_GetDrawCtrlFrame(XI_CAST(unsigned char *, param_1), in_eax, (*out_ecx), 0u, 0u, 0u, 0u, (pnx_esp - 0x4u), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
-      if (iVar2 != 0) {
-        iVar1 = (int32_t)xi_ld32(XI_PTR(unsigned char *, iVar2) + (8));
-        sVar3 = (int16_t)xi_ld16(XI_PTR(unsigned char *, iVar1) + (38)) - (int16_t)xi_ld16(XI_PTR(unsigned char *, iVar1) + (36));
-        sVar4 = (int16_t)xi_ld16(XI_PTR(unsigned char *, iVar1) + (34)) - (int16_t)xi_ld16(XI_PTR(unsigned char *, iVar1) + (32));
-        xi_st16(XI_PTR(unsigned char *, iVar2) + (36), (uint16_t)(sVar3));
-        xi_st16(XI_PTR(unsigned char *, iVar2) + (34), (uint16_t)(sVar4));
-        xi_st16(XI_PTR(unsigned char *, param_1) + (58), (uint16_t)(xi_ld16(XI_PTR(unsigned char *, iVar2) + (26))));
-        xi_st16(XI_PTR(unsigned char *, param_1) + (62), (uint16_t)((int16_t)xi_ld16(XI_PTR(unsigned char *, iVar2) + (26)) + sVar4));
-        xi_st16(XI_PTR(unsigned char *, param_1) + (60), (uint16_t)(xi_ld16(XI_PTR(unsigned char *, iVar2) + (28))));
-        xi_st16(XI_PTR(unsigned char *, param_1) + (64), (uint16_t)((int16_t)xi_ld16(XI_PTR(unsigned char *, iVar2) + (28)) + sVar3));
-      }
-      return;
-/* COW_LIFTED END */
+    iVar2 = ((struct o_1011ad50_v8 *)CTkMenuCtrlData_GetDrawCtrlFrame(-4, (uintptr_t)param_1, in_eax, (*out_ecx), 0u, 0u, 0u, 0u, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi));
+    if (iVar2 != 0)
+    {
+        iVar1 = iVar2->f_8;
+        sVar3 = ((int16_t)iVar1->f_26) - ((int16_t)iVar1->f_24);
+        sVar4 = ((int16_t)iVar1->f_22) - ((int16_t)iVar1->f_20);
+        iVar2->f_24 = (uint16_t)sVar3;
+        iVar2->f_22 = (uint16_t)sVar4;
+        param_1->f_3a = (uint16_t)iVar2->f_1a;
+        param_1->f_3e = (uint16_t)(((int16_t)iVar2->f_1a) + sVar4);
+        param_1->f_3c = (uint16_t)iVar2->f_1c;
+        param_1->f_40 = (uint16_t)(((int16_t)iVar2->f_1c) + sVar3);
+    }
+    return;
 }
+
+#undef CTkMenuCtrlData_GetDrawCtrlFrame
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkMenuCtrlData_UpdateMenuFrameSize_forUS(a0, a1, a2, a3, a4, a5) (XI_SP(a2) CTkMenuCtrlData_UpdateMenuFrameSize_forUS((struct o_10118c50_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

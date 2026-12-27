@@ -10,9 +10,9 @@ void OnKeyDown_wraps_GetBitIndexForId_shared_step_wrapper(uint32_t arg1, uintptr
     uint32_t of;
     uint32_t pf;
     uint32_t sf;
-    uint32_t t1;
+    uintptr_t t1;
     uint32_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     uint32_t zf;
     if (((int32_t)(arg1 & 0x8000001fu)) >= 0)
     {
@@ -33,7 +33,7 @@ void OnKeyDown_wraps_GetBitIndexForId_shared_step_wrapper(uint32_t arg1, uintptr
     t1 = 1u << (ecx & 0x1fu);
     *out_edx = t1;
     t2 = (OnKeyDown_wraps_GetBitIndexForId_shared_step((uint32_t)(((int32_t)arg1) >> 5u), t1, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
-    t3 = (uint32_t)(*out_edx);
+    t3 = (*out_edx);
     *out_edx = t3;
     return;
 }

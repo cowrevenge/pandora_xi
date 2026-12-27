@@ -17,5 +17,7 @@ void YkMyroom_YkMyroom_has_no_located_furniture(uintptr_t *out_eax, uintptr_t *o
     return;
 }
 
+#undef YkMyroom_fn_100f1080
+
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define YkMyroom_YkMyroom_has_no_located_furniture(a0, a1, a2) YkMyroom_YkMyroom_has_no_located_furniture((uintptr_t *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

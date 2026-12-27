@@ -1,67 +1,86 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10077b40.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10077b40 */
+#define XI_TYPED
 #include "chat_is_ver_command_10077b40.h"
 #include "Arg_FindInSortedTable_10077ad0.h"
 
-uint32_t chat_is_ver_command(uint32_t arg2, uint32_t in_eax, uint32_t machine_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx)
+uintptr_t chat_is_ver_command(struct o_10067de0_1 *arg2, uint32_t in_eax, uint32_t machine_eax, uintptr_t *out_ecx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x28u;
-uint32_t eax;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_28 (*(uintptr_t *)(uintptr_t)(xi_my + (-40)))
+#define l_24 (*(uintptr_t *)(uintptr_t)(xi_my + (-36)))
+#define l_20 (*(struct o_n8430 *)(uintptr_t)(xi_my + (-32)))
+#else
+    uintptr_t l_28;
+    uintptr_t l_24;
+    struct o_n8430 l_20;
+#endif
+    uint32_t eax;
     uint32_t ecx;
-    uint32_t edx;
-    uint32_t t1;
-;
-    if (xi_ld8(XI_PTR(unsigned char *, arg2) + (0)) != 0x20u)
+    uintptr_t edx;
+    uintptr_t t1;
+    if (arg2->f_0 != 0x20u)
     {
         eax = in_eax;
-        edx = arg2;
+        edx = (uintptr_t)arg2;
         goto L_10077b54;
     }
     eax = in_eax;
-    edx = arg2;
-L_10077b4c: ;
-    if (xi_ld8(XI_PTR(unsigned char *, edx) + (1)) == 0x20u)
+    edx = (uintptr_t)arg2;
+L_10077b4c:;
+    if (((struct o_10067de0_v9 *)edx)[1].f_0 == 0x20u)
     {
-        eax = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, edx) + (1));
-        edx = edx + 1u;
+        eax = (eax & 0xffffff00u) | ((struct o_10067de0_v9 *)edx)[1].f_0;
+        edx = (uintptr_t)((((struct o_10067de0_v9 *)edx) + (1)));
         goto L_10077b4c;
     }
-    eax = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, edx) + (1));
-    edx = edx + 1u;
-L_10077b54: ;
-    if (xi_ld8(XI_PTR(unsigned char *, edx) + (0)) != 0u)
+    eax = (eax & 0xffffff00u) | ((struct o_10067de0_v9 *)edx)[1].f_0;
+    edx = (uintptr_t)((((struct o_10067de0_v9 *)edx) + (1)));
+L_10077b54:;
+    if ((*((uint8_t *)edx)) != 0u)
     {
-        eax = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, edx) + (0));
+        eax = (eax & 0xffffff00u) | (*((uint8_t *)edx));
         goto L_10077b60;
     }
     return 0u;
-L_10077b60: ;
-    if ((uint8_t)eax == 0x20u)
+L_10077b60:;
+    if (((uint8_t)eax) == 0x20u)
     {
         ecx = 0u;
         goto L_10077b7c;
     }
     ecx = 0u;
-L_10077b66: ;
-    if ((uint8_t)eax == 0u) goto L_10077b7c;
-    if ((int32_t)ecx >= 31) goto L_10077b7c;
-    xi_st8(XI_PTR(unsigned char *, ecx + (uint32_t)(pnx_sp0_src + (uint32_t)(-32))), (uint8_t)((uint8_t)eax));
-    if (xi_ld8(XI_PTR(unsigned char *, edx) + (1)) != 0x20u)
+L_10077b66:;
+    if (((uint8_t)eax) == 0u)
     {
-        eax = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, edx) + (1));
+        goto L_10077b7c;
+    }
+    if (((int32_t)ecx) >= 31)
+    {
+        goto L_10077b7c;
+    }
+    l_20.a_0[(int32_t)ecx] = (uint8_t)((uint8_t)eax);
+    if (((struct o_10067de0_v9 *)edx)[1].f_0 != 0x20u)
+    {
+        eax = (eax & 0xffffff00u) | ((struct o_10067de0_v9 *)edx)[1].f_0;
         ecx = ecx + 1u;
-        edx = edx + 1u;
+        edx = (uintptr_t)((((struct o_10067de0_v9 *)edx) + (1)));
         goto L_10077b66;
     }
     ecx = ecx + 1u;
-    edx = edx + 1u;
-L_10077b7c: ;
-    xi_st8(XI_PTR(unsigned char *, ecx + (uint32_t)(pnx_sp0_src + (uint32_t)(-32))), (uint8_t)(0u));
-    xi_st32(pnx_sp0 + (-36), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-32))));
-    xi_st32(pnx_sp0 + (-40), (uint32_t)(0x10355408u));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x2cu);
-    t1 = Arg_FindInSortedTable(0x10355408u, (uint32_t)(pnx_sp0_src + (uint32_t)(-32)), 0u, edx);
+    edx = (uintptr_t)((((struct o_10067de0_v9 *)edx) + (1)));
+L_10077b7c:;
+    l_20.a_0[(int32_t)ecx] = (uint8_t)0u;
+    l_24 = (uintptr_t)(&l_20);
+    l_28 = (uintptr_t)(&g_10355408);
+    t1 = Arg_FindInSortedTable((struct o_10077ad0_0 *)(&g_10355408), (struct o_10065250_v108 *)(&l_20), 0u, edx);
     return t1;
     return eax;
 }
+
+#undef l_20
+#undef l_24
+#undef l_28
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define chat_is_ver_command(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a3) chat_is_ver_command((struct o_10067de0_1 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4))))

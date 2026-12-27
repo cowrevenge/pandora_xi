@@ -14,24 +14,25 @@
 #else
 extern void XiAtelMess_XiAtelMess_set_line(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
 #endif
-void XiAtelMess_fn_100c3300(struct o_100c3300_0 *self, uintptr_t arg4, uintptr_t arg5, uintptr_t arg6, struct o_10003710_v50 *arg1, struct o_100964a0_v10 *arg3, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t arg_0x8, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+void XiAtelMess_fn_100c3300(struct o_100c3300_0 *self, uintptr_t arg4, uintptr_t arg5, uintptr_t arg6, struct o_10003710_v50 *arg1, uintptr_t *arg3, uint32_t in_eax, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t arg_0x8, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
+    XI_ENTER
     uintptr_t eax;
     uint32_t ebx;
     uintptr_t ecx;
     uint32_t edi;
-    uint32_t edx;
+    uintptr_t edx;
     struct o_100ad5e0_v27 *esi;
     struct o_100ad5e0_v27 *t1;
     uint32_t t10;
     uintptr_t t11;
-    uint32_t t12;
+    uintptr_t t12;
     uint32_t t13;
     uintptr_t t14;
-    uint32_t t15;
+    uintptr_t t15;
     uint32_t t16;
-    uint32_t t17;
-    uint32_t t18;
+    uintptr_t t17;
+    uintptr_t t18;
     uint32_t t19;
     uint32_t t2;
     struct o_100c3300_v57 *t20;
@@ -43,20 +44,20 @@ void XiAtelMess_fn_100c3300(struct o_100c3300_0 *self, uintptr_t arg4, uintptr_t
     uint32_t t26;
     uintptr_t t27;
     uintptr_t t3;
-    uint32_t t4;
+    uintptr_t t4;
     uint32_t t5;
-    uint32_t t6;
+    uintptr_t t6;
     uint32_t t7;
-    uint32_t t8;
+    uintptr_t t8;
     uint32_t t9;
     t1 = ((struct o_100ad5e0_v27 *)arg_0x8);
     *out_edx = in_edx;
     t2 = (XiAtelMess_fn_100c3020((struct o_100c3020_0 *)t1, out_eax), 0u);
     t3 = (*out_ecx);
-    t4 = (uint32_t)(*out_edx);
+    t4 = (*out_edx);
     *out_edx = t4;
     t5 = (spell_id_is_valid((uint16_t)t2, out_eax), 0u);
-    t6 = (uint32_t)(*out_edx);
+    t6 = (*out_edx);
     if (((uint8_t)t5) != 1u)
     {
         eax = t5;
@@ -74,7 +75,7 @@ void XiAtelMess_fn_100c3300(struct o_100c3300_0 *self, uintptr_t arg4, uintptr_t
         esi = t1;
         *out_edx = edx;
         t7 = (XiAtelMess_fn_100c3020((struct o_100c3020_0 *)esi, out_eax), 0u);
-        t8 = (uint32_t)(*out_edx);
+        t8 = (*out_edx);
         eax = t7;
         edx = t8;
         ebx = t7;
@@ -82,12 +83,12 @@ void XiAtelMess_fn_100c3300(struct o_100c3300_0 *self, uintptr_t arg4, uintptr_t
     *out_edx = edx;
     t10 = (XiAtelMess_fn_100c3030((struct o_100c3030_0 *)esi, out_eax), 0u);
     t11 = (*out_ecx);
-    t12 = (uint32_t)(*out_edx);
+    t12 = (*out_edx);
     *out_ecx = t11;
     *out_edx = t12;
     t13 = (spell_id_is_valid((uint16_t)t10, out_eax), 0u);
     t14 = (*out_ecx);
-    t15 = (uint32_t)(*out_edx);
+    t15 = (*out_edx);
     if (((uint8_t)t13) != 1u)
     {
         ecx = t14;
@@ -103,13 +104,13 @@ void XiAtelMess_fn_100c3300(struct o_100c3300_0 *self, uintptr_t arg4, uintptr_t
         edx = t15;
         *out_edx = edx;
         t16 = (XiAtelMess_fn_100c3030((struct o_100c3030_0 *)esi, out_eax), 0u);
-        t17 = (uint32_t)(*out_ecx);
-        t18 = (uint32_t)(*out_edx);
+        t17 = (*out_ecx);
+        t18 = (*out_edx);
         ecx = t17;
         edx = t18;
         edi = t16;
     }
-    t20 = ((struct o_100c3300_v57 *)Allocator_Generic(XI_ROOM(0x64u), out_eax, out_ecx, out_edx));
+    t20 = ((struct o_100c3300_v57 *)(XI_AT(-32) Allocator_Generic(XI_ROOM(0x64u), out_eax, out_ecx, out_edx)));
     t21 = (uint32_t)(*out_edx);
     if (t20 == 0)
     {
@@ -129,7 +130,7 @@ void XiAtelMess_fn_100c3300(struct o_100c3300_0 *self, uintptr_t arg4, uintptr_t
     return;
 L_100c33b1:;
     *out_eax = 0u;
-    *out_edx = edx;
+    *out_edx = (uint32_t)edx;
     t26 = (XiAtelMess_list_append((struct o_100c3260_0 *)self, 0, out_edx), 0u);
     t27 = (*out_edx);
     *out_esi = in_esi;
@@ -137,5 +138,7 @@ L_100c33b1:;
     return;
 }
 
+#undef XiAtelMess_XiAtelMess_set_line
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiAtelMess_fn_100c3300(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) XiAtelMess_fn_100c3300((struct o_100c3300_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (struct o_10003710_v50 *)(uintptr_t)(a4), (struct o_100964a0_v10 *)(uintptr_t)(a5), (a6), (a7), (a8), (a9), (uintptr_t)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15))
+#define XiAtelMess_fn_100c3300(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) (XI_SP(a10) XiAtelMess_fn_100c3300((struct o_100c3300_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (struct o_10003710_v50 *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (a6), (a7), (uintptr_t)(uintptr_t)(a8), (a9), (uintptr_t)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15)))

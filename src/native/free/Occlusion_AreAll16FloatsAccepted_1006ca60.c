@@ -4,6 +4,7 @@
 
 uint32_t Occlusion_AreAll16FloatsAccepted(void *self, struct o_10003710_v50 *arg1, uint32_t in_edi, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edi;
@@ -21,7 +22,7 @@ L_1006ca68:;
     *out_ecx = ecx;
     *out_edx = edx;
     t1 = *((uint32_t *)edi);
-    t2 = XI_CALL((uintptr_t)c_1006ca20, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t1, (uintptr_t)in_edi);
+    t2 = XI_CALL_AT(0, (uintptr_t)c_1006ca20, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t1, (uintptr_t)in_edi);
     t3 = (*out_ecx);
     t4 = (uint32_t)(*out_edx);
     if (((uint8_t)t2) == 0u)
@@ -45,4 +46,4 @@ L_1006ca85:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Occlusion_AreAll16FloatsAccepted(a0, a1, a2, a3, a4, a5, a6) Occlusion_AreAll16FloatsAccepted((void *)(uintptr_t)(a0), (struct o_10003710_v50 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))
+#define Occlusion_AreAll16FloatsAccepted(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a4) Occlusion_AreAll16FloatsAccepted((void *)(uintptr_t)(a0), (struct o_10003710_v50 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

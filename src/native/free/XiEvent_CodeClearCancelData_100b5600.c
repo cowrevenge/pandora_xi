@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "XiEvent_CodeClearCancelData_100b5600.h"
 
-void XiEvent_CodeClearCancelData(struct o_100afcf0_0 *param_1)
+void XiEvent_CodeClearCancelData(struct o_100afec0_0 *param_1)
 {
     g_104886b8.f_0_4 = 0;
     if (g_10488b00.f_0_4 != '\0')
@@ -14,4 +14,4 @@ void XiEvent_CodeClearCancelData(struct o_100afcf0_0 *param_1)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiEvent_CodeClearCancelData(a0) XiEvent_CodeClearCancelData((struct o_100afcf0_0 *)(uintptr_t)(a0))
+#define XiEvent_CodeClearCancelData(a0) XiEvent_CodeClearCancelData((struct o_100afec0_0 *)(uintptr_t)(a0))

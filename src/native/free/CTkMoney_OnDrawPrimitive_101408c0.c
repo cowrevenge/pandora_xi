@@ -1,49 +1,47 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101408c0 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101408c0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkMoney_OnDrawPrimitive_101408c0.h"
+#include "CTkInspect_fn_100eb490_100eb490.h"
 #include "CTkMoney_DrawMoneyStringRA_10140910.h"
 
-/* not converted yet: CTkInspect_fn_100eb490 */
-#ifdef XI_JUDGE32
-#include "CTkInspect_fn_100eb490_100eb490.h"
-#define CTkInspect_fn_100eb490(a0, a1, a2) ((uintptr_t)(uint32_t)(CTkInspect_fn_100eb490)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2)))
-#else
-extern uintptr_t CTkInspect_fn_100eb490(uintptr_t, uintptr_t, uintptr_t *);
-#endif
-void CTkMoney_OnDrawPrimitive(uintptr_t self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void CTkMoney_OnDrawPrimitive(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uintptr_t eax;
-    uintptr_t ecx;
-    uintptr_t edx;
-    struct o_101408c0_v4 *t1;
-    uintptr_t t2;
-    uintptr_t t3;
-    uintptr_t t4;
-    uintptr_t t5;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
+uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
+    uint32_t t4;
+    uint32_t t5;
     uint32_t t6;
-    uintptr_t t7;
-    uintptr_t t8;
-    *out_ecx = self;
+    uint32_t t7;
+    uint32_t t8;
+    *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
-    t1 = ((struct o_101408c0_v4 *)CTkInspect_fn_100eb490(0u, 0u, out_edx));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t1 = CTkInspect_fn_100eb490(0u, 0u, (uint32_t *)(uintptr_t)(out_edx));
     t2 = (*out_ecx);
     t3 = (*out_edx);
-    if (t1 == 0)
+    if (t1 == 0u)
     {
-        eax = (uintptr_t)t1;
+        eax = t1;
         edx = t3;
     }
     else
     {
-        eax = (uintptr_t)t1;
+        eax = t1;
         ecx = t2;
         edx = t3;
-        t4 = ((uint32_t)ecx & 0xffff0000u) | ((uint16_t)(((struct o_10100120_0 *)self)->f_16 + 0x1fu));
-        t5 = ((uint32_t)edx & 0xffff0000u) | ((uint16_t)(((struct o_10100120_0 *)self)->f_14 + 0x67u));
-        t6 = ((struct o_101408c0_v4 *)eax)->f_4;
+        t4 = (ecx & 0xffff0000u) | (uint16_t)(xi_ld16(self + (22)) + 0x1fu);
+        t5 = (edx & 0xffff0000u) | (uint16_t)(xi_ld16(self + (20)) + 0x67u);
+        t6 = xi_ld32(XI_PTR(unsigned char *, eax) + (4));
         *out_eax = t6;
         *out_edx = t5;
-        t7 = CTkMoney_DrawMoneyStringRA(t6, t5, t4, 1u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, out_eax, out_ecx, out_edx);
+        pnx_esp = pnx_sp0_src - 0x4u;
+        t7 = CTkMoney_DrawMoneyStringRA(t6, t5, t4, 1u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x14u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
         t8 = (*out_edx);
         eax = t7;
         edx = t8;
@@ -51,6 +49,3 @@ void CTkMoney_OnDrawPrimitive(uintptr_t self, uint32_t in_edx, uintptr_t *out_ea
     *out_edx = edx;
     return;
 }
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkMoney_OnDrawPrimitive(a0, a1, a2, a3, a4, a5) CTkMoney_OnDrawPrimitive((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

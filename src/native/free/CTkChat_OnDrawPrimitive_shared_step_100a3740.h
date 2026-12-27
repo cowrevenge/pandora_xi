@@ -4,5 +4,5 @@
 #include "objects64.h"
 uint32_t CTkChat_OnDrawPrimitive_shared_step(void *self, uint32_t arg1, uint32_t *arg2, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define CTkChat_OnDrawPrimitive_shared_step(a0, a1, a2, a3, a4, a5, a6, a7) CTkChat_OnDrawPrimitive_shared_step((void *)(uintptr_t)(a0), (a1), (uint32_t *)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))
+#define CTkChat_OnDrawPrimitive_shared_step(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a4) CTkChat_OnDrawPrimitive_shared_step((void *)(uintptr_t)(a0), (a1), (uint32_t *)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))
 #endif

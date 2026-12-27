@@ -4,8 +4,9 @@
 
 void CBaseList_Next(uint32_t pnx_entry, uint32_t in_edx, uintptr_t arg_0x4, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t t1;
-    struct o_10019030_0 **t2;
+    struct o_1000f790_v127 **t2;
     switch (pnx_entry)
     {
         case 1:
@@ -20,9 +21,9 @@ E_10269a60:;
 E_10267aa0:;
     t2 = ((struct o_10269a60_3 *)arg_0x4)->f_c;
     arg_0x4 = (uintptr_t)t2;
-    (void)XI_CALL((uintptr_t)(*t2)->f_4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)t2, (uintptr_t)(*t2), (uintptr_t)in_edx);
+    (void)XI_CALL_AT(0, (uintptr_t)(*t2)->f_4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)t2, (uintptr_t)(*t2), (uintptr_t)in_edx);
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CBaseList_Next(a0, a1, a2, a3, a4) CBaseList_Next(((a0) == 0x10267aa0u ? 1u : 0u), (a1), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))
+#define CBaseList_Next(a0, a1, a2, a3, a4) (XI_SP(a2) CBaseList_Next(((a0) == 0x10267aa0u ? 1u : 0u), (a1), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

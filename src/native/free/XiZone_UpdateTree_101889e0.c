@@ -1,50 +1,52 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101889e0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101889e0 */
+#define XI_TYPED
 #include "XiZone_UpdateTree_101889e0.h"
 #include "Env_UpdateTimeKeys_1018a320.h"
-#include "XiZone_UpdateTree_101889e0.h"
 
-void XiZone_UpdateTree(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+void XiZone_UpdateTree(struct o_101889e0_0 *self, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
-    uint32_t esi;
-    uint32_t t1;
-    uint32_t t2;
+    XI_ENTER
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    struct o_101889e0_v13 *esi;
+    uintptr_t t1;
+    uintptr_t t2;
     uint32_t t3;
-    uint32_t t4;
-    if (xi_ld32(self + (4)) == 0u)
+    uintptr_t t4;
+    if (self->f_4 == 0u)
     {
         eax = in_eax;
         edx = in_edx;
     }
     else
     {
-        ecx = xi_ld32(self + (4));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t1 = (XiZone_UpdateTree(XI_CAST(unsigned char *, ecx), in_eax, in_edx, (pnx_esp - 0x4u), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+        ecx = self->f_4;
+        t1 = ((XI_AT(-4) XiZone_UpdateTree((struct o_101889e0_0 *)ecx, in_eax, in_edx, out_eax, out_edx)), (*out_eax));
         t2 = (*out_edx);
         eax = t1;
         edx = t2;
     }
-    if (xi_ld32(self + (16)) == 0u) goto L_10188a04;
-    esi = xi_ld32(self + (16));
-L_101889f6: ;
+    if (self->f_10 == 0)
+    {
+        goto L_10188a04;
+    }
+    esi = self->f_10;
+L_101889f6:;
     *out_eax = eax;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    t3 = (Env_UpdateTimeKeys(XI_CAST(unsigned char *, esi), eax, edx, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t3 = ((XI_AT(-8) Env_UpdateTimeKeys((struct x_YmCombineWeather *)esi, eax, edx, (uintptr_t)esi, out_edx)), 0u);
     t4 = (*out_edx);
-    if (xi_ld32(XI_PTR(unsigned char *, esi) + (8)) != 0u)
+    if (esi->f_8 != 0)
     {
         eax = t3;
         edx = t4;
-        esi = xi_ld32(XI_PTR(unsigned char *, esi) + (8));
+        esi = esi->f_8;
         goto L_101889f6;
     }
-L_10188a04: ;
+L_10188a04:;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiZone_UpdateTree(a0, a1, a2, a3, a4, a5) (XI_SP(a3) XiZone_UpdateTree((struct o_101889e0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

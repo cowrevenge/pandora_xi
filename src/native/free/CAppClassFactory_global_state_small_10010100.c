@@ -4,12 +4,13 @@
 
 uintptr_t CAppClassFactory_global_state_small(struct o_10010100_0 *self, uint32_t eax, uint32_t esi, uint32_t saved_esi, uintptr_t *out_esi)
 {
+    XI_ENTER
     self->f_0 = 0u;
-    XI_CALL((uintptr_t)g_10329184, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(&self->p_4));
+    XI_CALL_AT(-4, (uintptr_t)g_10329184, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(&self->p_4));
     *out_esi = saved_esi;
     return (uintptr_t)self;
     return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CAppClassFactory_global_state_small(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)CAppClassFactory_global_state_small((struct o_10010100_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5)))
+#define CAppClassFactory_global_state_small(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a4) CAppClassFactory_global_state_small((struct o_10010100_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5))))

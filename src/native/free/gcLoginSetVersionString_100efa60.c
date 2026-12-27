@@ -1,25 +1,18 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100efa60.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100efa60 */
+#define XI_TYPED
 #include "gcLoginSetVersionString_100efa60.h"
 
-void gcLoginSetVersionString(uint32_t *param_1, uint32_t *out_eax)
+void gcLoginSetVersionString(struct o_100efa60_0 *param_1, uintptr_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    XI_GLOBAL(uint32_t, 0x104ca638u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 0u)));
-;
-      XI_GLOBAL(uint32_t, 0x104ca63cu) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 4u)));
-;
-      XI_GLOBAL(uint32_t, 0x104ca640u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 8u)));
-;
-      XI_GLOBAL(uint32_t, 0x104ca644u) = (uint32_t)(uintptr_t)((*(uint16_t *)((char *)(param_1) + 12u)));
-;
-      XI_GLOBAL(uint32_t, 0x104ca647u) = (uint32_t)(0);
-;
-      XI_GLOBAL(uint32_t, 0x104ca646u) = (uint32_t)(uintptr_t)((*(uint8_t *)((char *)(param_1) + 14u)));
-;
-      *out_eax = (uint32_t)(1); return;
-/* COW_LIFTED END */
+    g_104ca638 = param_1->f_0;
+    g_104ca63c = param_1->f_4;
+    g_104ca640 = param_1->f_8;
+    g_104ca644.f_0 = (uint32_t)((uintptr_t)param_1->f_c);
+    *((uint32_t *)((unsigned char *)&g_104ca644.f_0 + 3)) = 0;
+    *((uint32_t *)((unsigned char *)&g_104ca644.f_0 + 2)) = (uint32_t)((uintptr_t)param_1->f_e);
+    *out_eax = 1;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define gcLoginSetVersionString(a0, a1) gcLoginSetVersionString((struct o_100efa60_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

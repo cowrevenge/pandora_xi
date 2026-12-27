@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void CYySoundElem_AppendToQueue(struct o_1005e640_0 **param_1);
+void CYySoundElem_AppendToQueue(struct o_10036870_0 *param_1);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define CYySoundElem_AppendToQueue(a0) CYySoundElem_AppendToQueue((struct o_1005e640_0 **)(uintptr_t)(a0))
+#define CYySoundElem_AppendToQueue(a0) CYySoundElem_AppendToQueue((struct o_10036870_0 *)(uintptr_t)(a0))
 #endif

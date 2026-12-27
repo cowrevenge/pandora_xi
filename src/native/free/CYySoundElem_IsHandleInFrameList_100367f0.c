@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "CYySoundElem_IsHandleInFrameList_100367f0.h"
 
-uint32_t CYySoundElem_IsHandleInFrameList(uint32_t arg1, uint32_t in_eax)
+uint32_t CYySoundElem_IsHandleInFrameList(uintptr_t arg1, uintptr_t in_eax)
 {
-    uint32_t eax;
-    uint32_t ecx;
-    if (arg1 == 0u)
+    uintptr_t eax;
+    uintptr_t ecx;
+    if (arg1 == 0)
     {
         eax = in_eax;
         goto L_10036812;
@@ -19,19 +19,22 @@ uint32_t CYySoundElem_IsHandleInFrameList(uint32_t arg1, uint32_t in_eax)
     eax = 0u;
     ecx = g_104638fc;
 L_10036804:;
-    if (g_10462590[(int32_t)eax] == arg1)
+    if (g_10462590[(int32_t)((uint32_t)eax)] == arg1)
     {
         goto L_10036815;
     }
-    if (((int32_t)(eax + 1u)) < ((int32_t)ecx))
+    if (((int32_t)(((uint32_t)eax) + 1u)) < ((int32_t)ecx))
     {
-        eax = eax + 1u;
+        eax = ((uint32_t)eax) + 1u;
         goto L_10036804;
     }
-    eax = eax + 1u;
+    eax = ((uint32_t)eax) + 1u;
 L_10036812:;
-    return eax & 0xffffff00u;
+    return (uint32_t)eax & 0xffffff00u;
 L_10036815:;
-    return (eax & 0xffffff00u) | 1u;
-    return eax;
+    return (((uint32_t)eax) & 0xffffff00u) | 1u;
+    return (uint32_t)eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CYySoundElem_IsHandleInFrameList(a0, a1) CYySoundElem_IsHandleInFrameList((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1))

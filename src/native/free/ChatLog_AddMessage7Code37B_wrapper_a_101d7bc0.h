@@ -4,5 +4,5 @@
 #include "objects64.h"
 void ChatLog_AddMessage7Code37B_wrapper_a(uintptr_t arg1, uint32_t in_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define ChatLog_AddMessage7Code37B_wrapper_a(a0, a1, a2) ChatLog_AddMessage7Code37B_wrapper_a((uintptr_t)(uintptr_t)(a0), (a1))
+#define ChatLog_AddMessage7Code37B_wrapper_a(a0, a1, a2) (XI_SP(a2) ChatLog_AddMessage7Code37B_wrapper_a((uintptr_t)(uintptr_t)(a0), (a1)))
 #endif

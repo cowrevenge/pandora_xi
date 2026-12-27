@@ -4,16 +4,17 @@
 #include "XiEvent_setwork_100af310.h"
 #include "config_get_value_10193850.h"
 
-void XiEvent_CodeDA(struct o_100afcf0_0 *param_1, uint32_t in_eax, uintptr_t *out_edx)
+void XiEvent_CodeDA(struct o_100afec0_0 *param_1, uint32_t in_eax, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t uVar1;
     uVar1 = (config_get_value(0x43, &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
-    (XiEvent_setwork(1, uVar1, 0, &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
+    ((XI_AT(-12) XiEvent_setwork(1, uVar1, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), pnx_callee_eax);
     param_1->f_256 = (uint16_t)(param_1->f_256 + 3);
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiEvent_CodeDA(a0, a1, a2, a3) XiEvent_CodeDA((struct o_100afcf0_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3))
+#define XiEvent_CodeDA(a0, a1, a2, a3) (XI_SP(a2) XiEvent_CodeDA((struct o_100afec0_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3)))

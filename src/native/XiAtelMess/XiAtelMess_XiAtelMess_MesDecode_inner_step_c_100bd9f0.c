@@ -1,24 +1,23 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100bd9f0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100bd9f0 */
+#define XI_TYPED
 #include "XiAtelMess_XiAtelMess_MesDecode_inner_step_c_100bd9f0.h"
 #include "YkWndListItem_do_reset_thunk_a_10161070.h"
 
-uint32_t XiAtelMess_XiAtelMess_MesDecode_inner_step_c(uint32_t pnx_sp0_src, uint32_t arg_0x4)
+uintptr_t XiAtelMess_XiAtelMess_MesDecode_inner_step_c(uintptr_t arg_0x4)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-const uint32_t self = (XI_GLOBAL(uint32_t, 0x106218FCu));
-
-    if (self == 0u)
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_edx = 0u;
+    struct o_100bd9f0_v0 *self = g_106218fc;
+    if (self == 0)
     {
         return 0u;
     }
-    const uint32_t arg = (uint32_t)(int32_t)(int16_t)arg_0x4;
-
-    arg_0x4 = (uint32_t)(arg);
-
-    return YkWndListItem_do_reset_thunk_a(XI_CAST(unsigned char *, self), arg, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_edx);
+    uintptr_t arg = (uint32_t)((int32_t)((int16_t)((uint32_t)arg_0x4)));
+    arg_0x4 = arg;
+    return (XI_AT(-8) YkWndListItem_do_reset_thunk_a((struct o_10160e40_0 *)self, arg, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx));
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiAtelMess_XiAtelMess_MesDecode_inner_step_c(a0, a1) ((uint32_t)(uintptr_t)(XI_SP(a0) XiAtelMess_XiAtelMess_MesDecode_inner_step_c((uintptr_t)(uintptr_t)(a1))))

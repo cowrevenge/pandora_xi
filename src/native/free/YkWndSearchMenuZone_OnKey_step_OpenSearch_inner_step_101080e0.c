@@ -5,7 +5,7 @@
 void YkWndSearchMenuZone_OnKey_step_OpenSearch_inner_step(struct o_101080a0_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     *out_ecx = (uintptr_t)param_1;
-    *out_edx = (uint32_t)(*out_eax);
+    *out_edx = (*out_eax);
     if ((param_1->f_0 & 0x40) == 0)
     {
         param_1->f_64 = 0;

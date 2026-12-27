@@ -61,5 +61,7 @@ uint32_t Color_float_math_routine(struct o_1003df90_0 *self, struct o_10026ef0_0
     return 0u;
 }
 
+#undef free_ftol_10311c6c
+
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define Color_float_math_routine(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) Color_float_math_routine((struct o_1003df90_0 *)(uintptr_t)(a0), (struct o_10026ef0_0 *)(uintptr_t)(a1), (a2), (a3), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))

@@ -10,15 +10,16 @@
 #else
 extern void TexBase_CopyName16(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
 #endif
-uint32_t font_high_shape_create(uintptr_t *arg0, uint32_t arg1, uint32_t arg2, uint32_t ebp0, uint32_t ebx0, uint32_t edi0, uint32_t esi0, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t font_high_shape_create(uintptr_t *arg0, uintptr_t arg1, uintptr_t arg2, uintptr_t ebp0, uintptr_t ebx0, uint32_t edi0, uint32_t esi0, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
+    XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     uint32_t product = (uint32_t)(((int32_t)arg1) * ((int32_t)arg2));
     uintptr_t size = (uint32_t)((product * 4u) + 0x3du);
     *out_eax = product;
     *out_ebp = arg1;
     *out_edi = size;
-    struct o_1011c5d0_v11 *ptr = ((struct o_1011c5d0_v11 *)Allocator_Generic(XI_ROOM(size), out_eax, &pnx_callee_ecx, out_edx));
+    struct o_1011c5d0_v11 *ptr = ((struct o_1011c5d0_v11 *)(XI_AT(-8) Allocator_Generic(XI_ROOM(size), out_eax, &pnx_callee_ecx, out_edx)));
     *out_ebx = ebx0;
     *out_ebp = ebp0;
     *out_esi = esi0;
@@ -71,5 +72,7 @@ uint32_t font_high_shape_create(uintptr_t *arg0, uint32_t arg1, uint32_t arg2, u
     return 0u;
 }
 
+#undef TexBase_CopyName16
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define font_high_shape_create(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) font_high_shape_create((uintptr_t *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14))
+#define font_high_shape_create(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) (XI_SP(a7) font_high_shape_create((uintptr_t *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14)))

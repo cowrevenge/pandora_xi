@@ -5,12 +5,18 @@
 /* not converted yet: send_0x0DB_config_language */
 #ifdef XI_JUDGE32
 #include "send_0x0DB_config_language_100e4630.h"
-#define send_0x0DB_config_language(a0, a1, a3, a4) ((uintptr_t)(uint32_t)(send_0x0DB_config_language)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
+#ifdef XI_STACK
+#define send_0x0DB_config_language(sp, a0, a1, a3, a4) ((uintptr_t)(uint32_t)(send_0x0DB_config_language)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
+#else
+#define send_0x0DB_config_language(sp, a0, a1, a3, a4) ((uintptr_t)(uint32_t)(send_0x0DB_config_language)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
+#endif
 #else
 extern uintptr_t send_0x0DB_config_language(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+#define send_0x0DB_config_language(sp, ...) (send_0x0DB_config_language)(__VA_ARGS__)
 #endif
 void send_0x0DB_config_language_wrapper_a(uint32_t arg1, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t eax;
     uint32_t edx;
@@ -33,7 +39,7 @@ void send_0x0DB_config_language_wrapper_a(uint32_t arg1, uint32_t in_edx, uintpt
         t1 = 1u << (arg1 & 0x1fu);
         *out_eax = t1;
         *out_edx = in_edx;
-        t2 = ((uint32_t)send_0x0DB_config_language(2u, t1, out_eax, &pnx_callee_ecx));
+        t2 = ((uint32_t)send_0x0DB_config_language(-12, 2u, t1, out_eax, &pnx_callee_ecx));
         t3 = (uint32_t)(*out_edx);
         eax = t2;
         edx = t3;
@@ -42,5 +48,7 @@ void send_0x0DB_config_language_wrapper_a(uint32_t arg1, uint32_t in_edx, uintpt
     return;
 }
 
+#undef send_0x0DB_config_language
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define send_0x0DB_config_language_wrapper_a(a0, a1, a2, a3, a4) send_0x0DB_config_language_wrapper_a((a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))
+#define send_0x0DB_config_language_wrapper_a(a0, a1, a2, a3, a4) (XI_SP(a2) send_0x0DB_config_language_wrapper_a((a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

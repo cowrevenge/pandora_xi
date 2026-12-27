@@ -4,5 +4,5 @@
 #include "objects64.h"
 void CEnumMediaTypes_AddRef(void *self, uint32_t in_edx, uint32_t arg_0x4);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define CEnumMediaTypes_AddRef(a0, a1, a2, a3) CEnumMediaTypes_AddRef((void *)(uintptr_t)(a0), (a1), (a3))
+#define CEnumMediaTypes_AddRef(a0, a1, a2, a3) (XI_SP(a2) CEnumMediaTypes_AddRef((void *)(uintptr_t)(a0), (a1), (a3)))
 #endif

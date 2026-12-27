@@ -1,94 +1,97 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10291800.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10291800 */
+#define XI_TYPED
 #include "sqskBone_do_SetIdentity_a_10291800.h"
 #include "SqMatrixConnect_SetIdentity_1027ebf0.h"
 
-void sqskBone_do_SetIdentity_a(uint32_t arg1, uint32_t arg2, uint32_t pnx_sp0_src)
+void sqskBone_do_SetIdentity_a(struct o_10291800_0 *arg1, uint32_t **arg2)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edx = 0u;
+    uint32_t eax;
     uint32_t esi;
-    uint32_t t1;
-    uint32_t t10;
-    uint32_t t11;
-    uint32_t t12;
-    uint32_t t13;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
-    uint32_t t9;
-    if (xi_ld32(XI_PTR(unsigned char *, arg1) + (144)) != 0u)
+    uint32_t *t1;
+    uint32_t *t10;
+    uint32_t *t11;
+    uint32_t *t12;
+    uint32_t *t13;
+    uint32_t *t2;
+    uint32_t *t3;
+    uint32_t *t4;
+    uint32_t *t5;
+    uint32_t *t6;
+    uint32_t *t7;
+    uint32_t *t8;
+    uint32_t *t9;
+    if (arg1->f_90 != 0u)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (144));
+        eax = arg1->f_90;
         goto L_1029185a;
     }
-    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, arg1) + (132)) > 0)
+    if (((int32_t)arg1->f_84) > 0)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (132));
-        t1 = eax * 4u + xi_ld32(XI_PTR(unsigned char *, arg2) + (0));
-        xi_st32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)(t1));
+        eax = arg1->f_84;
+        t1 = &(*arg2)[(int32_t)eax];
+        *arg2 = t1;
     }
-    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, arg1) + (136)) > 0)
+    if (((int32_t)arg1->f_88) > 0)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (136));
-        t2 = eax * 4u + xi_ld32(XI_PTR(unsigned char *, arg2) + (0));
-        xi_st32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)(t2));
+        eax = arg1->f_88;
+        t2 = &(*arg2)[(int32_t)eax];
+        *arg2 = t2;
     }
-    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, arg1) + (140)) <= 0) goto L_10291911;
-    esi = xi_ld32(XI_PTR(unsigned char *, arg1) + (140));
-    t3 = esi * 4u + xi_ld32(XI_PTR(unsigned char *, arg2) + (0));
-    xi_st32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)(t3));
+    if (((int32_t)arg1->f_8c) <= 0)
+    {
+        goto L_10291911;
+    }
+    esi = arg1->f_8c;
+    t3 = &(*arg2)[(int32_t)esi];
+    *arg2 = t3;
     return;
-L_1029185a: ;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (SqMatrixConnect_SetIdentity(arg1 + 0x1cu, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
-    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, arg1) + (132)) > 0)
+L_1029185a:;
+    (SqMatrixConnect_SetIdentity((struct o_1027ebf0_0 *)(&arg1->p_1c), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), (uint32_t)pnx_callee_eax);
+    if (((int32_t)arg1->f_84) > 0)
     {
-        xi_st32(XI_PTR(unsigned char *, arg1) + (92), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg2) + (0))) + (0))));
-        t4 = xi_ld32(XI_PTR(unsigned char *, arg2) + (0)) + 4u;
-        xi_st32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)(t4));
-        xi_st32(XI_PTR(unsigned char *, arg1) + (96), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, t4) + (0))));
-        t5 = xi_ld32(XI_PTR(unsigned char *, arg2) + (0)) + 4u;
-        xi_st32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)(t5));
-        xi_st32(XI_PTR(unsigned char *, arg1) + (100), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, t5) + (0))));
-        t6 = xi_ld32(XI_PTR(unsigned char *, arg2) + (0)) + 4u;
-        xi_st32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)(t6));
+        arg1->f_5c = *(*arg2);
+        t4 = (*arg2) + (1);
+        *arg2 = t4;
+        arg1->f_60 = *t4;
+        t5 = (*arg2) + (1);
+        *arg2 = t5;
+        arg1->f_64 = *t5;
+        t6 = (*arg2) + (1);
+        *arg2 = t6;
     }
-    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, arg1) + (136)) > 0)
+    if (((int32_t)arg1->f_88) > 0)
     {
-        xi_st32(XI_PTR(unsigned char *, arg1) + (104), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg2) + (0))) + (0))));
-        t7 = xi_ld32(XI_PTR(unsigned char *, arg2) + (0)) + 4u;
-        xi_st32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)(t7));
-        xi_st32(XI_PTR(unsigned char *, arg1) + (108), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, t7) + (0))));
-        t8 = xi_ld32(XI_PTR(unsigned char *, arg2) + (0)) + 4u;
-        xi_st32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)(t8));
-        xi_st32(XI_PTR(unsigned char *, arg1) + (112), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, t8) + (0))));
-        t9 = xi_ld32(XI_PTR(unsigned char *, arg2) + (0)) + 4u;
-        xi_st32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)(t9));
-        xi_st32(XI_PTR(unsigned char *, arg1) + (116), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, t9) + (0))));
-        t10 = xi_ld32(XI_PTR(unsigned char *, arg2) + (0)) + 4u;
-        xi_st32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)(t10));
+        arg1->f_68 = *(*arg2);
+        t7 = (*arg2) + (1);
+        *arg2 = t7;
+        arg1->f_6c = *t7;
+        t8 = (*arg2) + (1);
+        *arg2 = t8;
+        arg1->f_70 = *t8;
+        t9 = (*arg2) + (1);
+        *arg2 = t9;
+        arg1->f_74 = *t9;
+        t10 = (*arg2) + (1);
+        *arg2 = t10;
     }
-    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, arg1) + (140)) > 0)
+    if (((int32_t)arg1->f_8c) > 0)
     {
-        xi_st32(XI_PTR(unsigned char *, arg1) + (120), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg2) + (0))) + (0))));
-        t11 = xi_ld32(XI_PTR(unsigned char *, arg2) + (0)) + 4u;
-        xi_st32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)(t11));
-        xi_st32(XI_PTR(unsigned char *, arg1) + (124), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, t11) + (0))));
-        t12 = xi_ld32(XI_PTR(unsigned char *, arg2) + (0)) + 4u;
-        xi_st32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)(t12));
-        xi_st32(XI_PTR(unsigned char *, arg1) + (128), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, t12) + (0))));
-        t13 = xi_ld32(XI_PTR(unsigned char *, arg2) + (0)) + 4u;
-        xi_st32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)(t13));
+        arg1->f_78 = *(*arg2);
+        t11 = (*arg2) + (1);
+        *arg2 = t11;
+        arg1->f_7c = *t11;
+        t12 = (*arg2) + (1);
+        *arg2 = t12;
+        arg1->f_80 = *t12;
+        t13 = (*arg2) + (1);
+        *arg2 = t13;
     }
-L_10291911: ;
+L_10291911:;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define sqskBone_do_SetIdentity_a(a0, a1, a2) sqskBone_do_SetIdentity_a((struct o_10291800_0 *)(uintptr_t)(a0), (uint32_t **)(uintptr_t)(a1))

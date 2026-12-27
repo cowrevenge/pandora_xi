@@ -11,6 +11,7 @@ extern void FsPhraseConstructor_resolveHistory(uintptr_t, uintptr_t, uintptr_t, 
 #endif
 void FsTextInput_onFinish(struct o_101b6e40_0 *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t eax;
     uint32_t edx;
     uint32_t t1;
@@ -41,13 +42,15 @@ void FsTextInput_onFinish(struct o_101b6e40_0 *self, uint32_t arg1, uint32_t arg
         {
             t3 = self->f_8c7c;
             *out_eax = t3;
-            t4 = XI_CALL((uintptr_t)self->f_8c78, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)0u, (uintptr_t)arg1, (uintptr_t)t3);
+            t4 = XI_CALL_AT(-4, (uintptr_t)self->f_8c78, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)0u, (uintptr_t)arg1, (uintptr_t)t3);
             eax = t4;
         }
-        XI_CALL((uintptr_t)self->f_0->f_54, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)self);
+        XI_CALL_AT(-4, (uintptr_t)self->f_0->f_54, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)self);
     }
     return;
 }
 
+#undef FsPhraseConstructor_resolveHistory
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsTextInput_onFinish(a0, a1, a2, a3, a4, a5, a6, a7, a8) FsTextInput_onFinish((struct o_101b6e40_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))
+#define FsTextInput_onFinish(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a6) FsTextInput_onFinish((struct o_101b6e40_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

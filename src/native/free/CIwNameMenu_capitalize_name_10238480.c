@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CIwNameMenu_capitalize_name_10238480.h"
 
-void CIwNameMenu_capitalize_name(uint8_t *arg1, uintptr_t in_df, uint32_t in_eax)
+void CIwNameMenu_capitalize_name(uint8_t *arg1, uintptr_t in_df, uintptr_t in_eax)
 {
     uint32_t af;
     uint32_t cf;
@@ -16,7 +16,7 @@ void CIwNameMenu_capitalize_name(uint8_t *arg1, uintptr_t in_df, uint32_t in_eax
     uint32_t zf;
     if (((int8_t)arg1[0]) >= 97)
     {
-        eax = (in_eax & 0xffffff00u) | arg1[0];
+        eax = ((uint32_t)in_eax & 0xffffff00u) | arg1[0];
         if (((int8_t)eax) <= 122)
         {
             arg1[0] = (uint8_t)((uint8_t)(((uint8_t)eax) - 0x20u));
@@ -81,4 +81,4 @@ L_102384bf:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CIwNameMenu_capitalize_name(a0, a1, a2) CIwNameMenu_capitalize_name((uint8_t *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2))
+#define CIwNameMenu_capitalize_name(a0, a1, a2) CIwNameMenu_capitalize_name((uint8_t *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2))

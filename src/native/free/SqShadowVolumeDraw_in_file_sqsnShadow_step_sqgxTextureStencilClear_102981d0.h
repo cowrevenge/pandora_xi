@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void SqShadowVolumeDraw_in_file_sqsnShadow_step_sqgxTextureStencilClear(uint32_t param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx);
+void SqShadowVolumeDraw_in_file_sqsnShadow_step_sqgxTextureStencilClear(uintptr_t param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define SqShadowVolumeDraw_in_file_sqsnShadow_step_sqgxTextureStencilClear(a0, a1, a2, a3) SqShadowVolumeDraw_in_file_sqsnShadow_step_sqgxTextureStencilClear((a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))
+#define SqShadowVolumeDraw_in_file_sqsnShadow_step_sqgxTextureStencilClear(a0, a1, a2, a3) SqShadowVolumeDraw_in_file_sqsnShadow_step_sqgxTextureStencilClear((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))
 #endif

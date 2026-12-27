@@ -1,44 +1,44 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102053f0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102053f0 */
+#define XI_TYPED
 #include "YkWndPartyLeader1_YkWndPartyLeader1_wraps_GetTargetCharID_102053f0.h"
 #include "CKaTarget_GetTargetCharID_101597f0.h"
 
-uint32_t YkWndPartyLeader1_YkWndPartyLeader1_wraps_GetTargetCharID(uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src)
+uint32_t YkWndPartyLeader1_YkWndPartyLeader1_wraps_GetTargetCharID(uintptr_t in_eax, uintptr_t in_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t t1;
-    if ((XI_GLOBAL(uint32_t, 0x1057876cu)) == 0u)
+    uintptr_t pnx_callee_edx = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t t1;
+    if (g_1057876c == 0)
     {
         eax = in_eax;
         goto L_10205419;
     }
-    ecx = (XI_GLOBAL(uint32_t, 0x1057876cu));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = CKaTarget_GetTargetCharID(XI_CAST(unsigned char *, ecx), &pnx_callee_edx);
-    if (t1 == 0u)
+    ecx = g_1057876c;
+    t1 = CKaTarget_GetTargetCharID(ecx, &pnx_callee_edx);
+    if (t1 == 0)
     {
         eax = t1;
         goto L_10205419;
     }
     eax = t1;
-    if (xi_ld32(XI_PTR(unsigned char *, eax) + (4)) == 0u)
+    if (((struct o_100255c0_1 *)eax)->f_4 == 0)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, eax) + (4));
+        eax = ((struct o_100255c0_1 *)eax)->f_4;
         goto L_10205419;
     }
-    eax = xi_ld32(XI_PTR(unsigned char *, eax) + (4));
-    if ((eax & 0xff000000u) == 0x1000000u)
+    eax = ((struct o_100255c0_1 *)eax)->f_4;
+    if (((uint32_t)eax & 0xff000000u) == 0x1000000u)
     {
-        eax = eax & 0xff000000u;
+        eax = (uint32_t)eax & 0xff000000u;
         goto L_10205419;
     }
-    eax = eax & 0xff000000u;
-    return (eax & 0xffffff00u) | 1u;
-L_10205419: ;
-    return eax & 0xffffff00u;
-    return eax;
+    eax = (uint32_t)eax & 0xff000000u;
+    return (((uint32_t)eax) & 0xffffff00u) | 1u;
+L_10205419:;
+    return (uint32_t)eax & 0xffffff00u;
+    return (uint32_t)eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndPartyLeader1_YkWndPartyLeader1_wraps_GetTargetCharID(a0, a1, a2) YkWndPartyLeader1_YkWndPartyLeader1_wraps_GetTargetCharID((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1))

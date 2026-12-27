@@ -4,8 +4,8 @@
 
 void script_do_script_stack_push_value_inner_step(struct o_10068300_0 *param_1, uintptr_t param_2)
 {
-    param_1->f_0 = param_2;
-    param_1->f_4 = 3;
+    param_1->a_0[0].f_0 = param_2;
+    param_1->a_0[0].f_4 = 3;
     return;
 }
 

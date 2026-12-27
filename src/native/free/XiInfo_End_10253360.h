@@ -4,5 +4,5 @@
 #include "objects64.h"
 void XiInfo_End(void *self, void *in_edi, uint32_t in_esi, uint32_t saved_edi, uint32_t saved_esi, uintptr_t *out_edi, uintptr_t *out_esi);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define XiInfo_End(a0, a1, a2, a3, a4, a5, a6, a7) XiInfo_End((void *)(uintptr_t)(a0), (void *)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))
+#define XiInfo_End(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a5) XiInfo_End((void *)(uintptr_t)(a0), (void *)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))
 #endif

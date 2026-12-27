@@ -7,7 +7,7 @@ void POL_STATUS_OnlineMessageModeGet(uint32_t param_1, uint32_t param_2, void *i
 {
     *out_eax = param_2;
     *out_eax = param_1;
-    (sqPlayOnlineSearchPolIdCheck(in_ecx, (uint32_t)(*out_edx)), 0u);
+    (sqPlayOnlineSearchPolIdCheck(in_ecx, (*out_edx)), 0u);
     return;
 }
 

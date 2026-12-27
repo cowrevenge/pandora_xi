@@ -2,12 +2,12 @@
 #define XI_TYPED
 #include "CKaTarget_GetTargetActor_101598a0.h"
 
-struct o_101598a0_v1 *CKaTarget_GetTargetActor(struct o_101598a0_0 *self, uintptr_t saved_edx, uintptr_t *out_edx)
+uintptr_t CKaTarget_GetTargetActor(struct o_101581e0_v147 *self, uintptr_t saved_edx, uintptr_t *out_edx)
 {
-    struct o_101598a0_v1 *result;
+    uintptr_t result;
     if (self->f_20 == 0u)
     {
-        result = 0;
+        result = 0u;
     }
     else
     {
@@ -15,8 +15,8 @@ struct o_101598a0_v1 *CKaTarget_GetTargetActor(struct o_101598a0_0 *self, uintpt
     }
     *out_edx = saved_edx;
     return result;
-    return 0;
+    return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CKaTarget_GetTargetActor(a0, a1, a2) ((uint32_t)(uintptr_t)CKaTarget_GetTargetActor((struct o_101598a0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2)))
+#define CKaTarget_GetTargetActor(a0, a1, a2) ((uint32_t)(uintptr_t)CKaTarget_GetTargetActor((struct o_101581e0_v147 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2)))

@@ -1,20 +1,17 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10154030.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10154030 */
+#define XI_TYPED
 #include "TargetMenu_forward_indirect_10154030.h"
 #include "TargetMenu_wraps_file_buffer_release_data_10154040.h"
 
-void TargetMenu_forward_indirect(uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+void TargetMenu_forward_indirect(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
-*out_ecx = 0x105786d8u;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    (TargetMenu_wraps_file_buffer_release_data(XI_CAST(unsigned char *, 0x105786d8u), (*out_edx), pnx_esp, &pnx_callee_eax, out_edx), pnx_callee_eax);
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    *out_ecx = (uintptr_t)(&g_105786d8);
+    ((XI_AT(0) TargetMenu_wraps_file_buffer_release_data((struct o_10154040_0 *)(&g_105786d8), (uint32_t)(*out_edx), &pnx_callee_eax, out_edx)), (uint32_t)pnx_callee_eax);
     return;
-      return;
-/* COW_LIFTED END */
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define TargetMenu_forward_indirect(a0, a1, a2, a3) (XI_SP(a1) TargetMenu_forward_indirect((a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))

@@ -4,5 +4,5 @@
 #include "objects64.h"
 void YkWndSearchMain_fn_1020c980(void *param_1, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define YkWndSearchMain_fn_1020c980(a0, a1, a2, a3, a4, a5) YkWndSearchMain_fn_1020c980((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))
+#define YkWndSearchMain_fn_1020c980(a0, a1, a2, a3, a4, a5) (XI_SP(a2) YkWndSearchMain_fn_1020c980((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
 #endif

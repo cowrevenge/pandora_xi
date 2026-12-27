@@ -41,5 +41,9 @@ void getKeyboardDirHMap_do_getKeyboardDirHMap_shared_step_c(uint32_t param_1, ui
     return;
 }
 
+#undef getKeyboardDirHMap_shared_step_c
+#undef getKeyboardDirHMap_shared_step_b
+#undef getKeyboardDirHMap_do_getKeyboardDirHMap_shared_step_c_shared_step
+
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define getKeyboardDirHMap_do_getKeyboardDirHMap_shared_step_c(a0, a1, a2, a3) getKeyboardDirHMap_do_getKeyboardDirHMap_shared_step_c((a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

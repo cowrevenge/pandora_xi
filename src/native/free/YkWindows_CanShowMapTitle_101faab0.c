@@ -1,18 +1,17 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101faab0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101faab0 */
+#define XI_TYPED
 #include "YkWindows_CanShowMapTitle_101faab0.h"
 
-void YkWindows_CanShowMapTitle(uint32_t *param_1, uint32_t *out_eax)
+void YkWindows_CanShowMapTitle(struct o_101faab0_0 *param_1, uintptr_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    if ((((((int32_t)((*(uint32_t *)((char *)(param_1) + 252u))) < (int32_t)(0))) || ((*(uint16_t *)((char *)(param_1) + 256u)) != 0x11e)) ||
-          ((XI_GLOBAL(uint32_t, 0x1057847cu)) == 0)) || ((xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1057847cu))) + (8)) == 0 || ((*(uint32_t *)((char *)(param_1) + 152u)) == 0)))
-         ) {
-        *out_eax = (uint32_t)(0); return;
-      }
-      *out_eax = (uint32_t)(1); return;
-/* COW_LIFTED END */
+    if ((((((int32_t)param_1->a_0[63].f_0) < ((int32_t)0)) || (param_1->f_100 != 0x11e)) || (g_1057847c == 0)) || ((((struct o_1013a9b0_2 *)g_1057847c)->f_8 == 0) || (param_1->a_0[38].f_0 == 0)))
+    {
+        *out_eax = 0;
+        return;
+    }
+    *out_eax = 1;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWindows_CanShowMapTitle(a0, a1) YkWindows_CanShowMapTitle((struct o_101faab0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

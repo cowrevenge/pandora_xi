@@ -1,12 +1,15 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10152450.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10152450 */
+#define XI_TYPED
 #include "CTkTrade_TkRecvItemTradeList_10152450.h"
 
-void CTkTrade_TkRecvItemTradeList(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3)
+void CTkTrade_TkRecvItemTradeList(struct o_10152450_0 *self, uint32_t arg1, uint32_t arg2, uint32_t arg3)
 {
-xi_st16(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + (uint8_t)arg1 * 8u + 0xc8u), (uint16_t)((uint16_t)arg2));
-    xi_st32(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + (uint8_t)arg1 * 8u + 0xccu), (uint32_t)(arg3));
-    xi_st32(self + (196), (uint32_t)(3u));
-    xi_st32(self + (192), (uint32_t)(3u));
+    self->a_c8[(uint8_t)arg1].f_0 = (uint16_t)((uint16_t)arg2);
+    self->a_c8[(uint8_t)arg1].f_4 = arg3;
+    self->a_0[49].f_0 = 3u;
+    self->a_0[48].f_0 = 3u;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkTrade_TkRecvItemTradeList(a0, a1, a2, a3) CTkTrade_TkRecvItemTradeList((struct o_10152450_0 *)(uintptr_t)(a0), (a1), (a2), (a3))

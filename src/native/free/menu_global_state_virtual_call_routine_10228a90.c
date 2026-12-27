@@ -5,6 +5,7 @@
 
 void menu_global_state_virtual_call_routine(uint32_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
@@ -25,10 +26,10 @@ void menu_global_state_virtual_call_routine(uint32_t in_eax, uint32_t in_edx, ui
     else
     {
         ecx = (uintptr_t)g_106671c0;
-        *out_eax = (uintptr_t)((struct o_10228a90_v2 *)ecx)->f_0;
+        *out_eax = (uintptr_t)(*((struct o_10228a90_v5 **)ecx));
         *out_edx = in_edx;
-        t1 = ((struct o_10228a90_v2 *)ecx)->f_0;
-        t2 = XI_CALL((uintptr_t)t1->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10228a90_v2 *)ecx), (uintptr_t)1u);
+        t1 = *((struct o_10228a90_v5 **)ecx);
+        t2 = XI_CALL_AT(0, (uintptr_t)t1->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10228a90_v5 **)ecx), (uintptr_t)1u);
         t3 = (uint32_t)(*out_edx);
         g_106671c0 = 0;
         eax = t2;
@@ -37,9 +38,9 @@ void menu_global_state_virtual_call_routine(uint32_t in_eax, uint32_t in_edx, ui
     if (g_106671c4 != 0)
     {
         ecx = (uintptr_t)g_106671c4;
-        *out_edx = (uintptr_t)((struct o_101e7840_v22 *)ecx)->f_0;
-        t4 = ((struct o_101e7840_v22 *)ecx)->f_0;
-        *out_eax = XI_CALL((uintptr_t)(*t4), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_101e7840_v22 *)ecx), (uintptr_t)1u);
+        *out_edx = (uintptr_t)((struct o_101450c0_v17 *)ecx)->f_0;
+        t4 = ((struct o_101450c0_v17 *)ecx)->f_0;
+        *out_eax = XI_CALL_AT(-4, (uintptr_t)(*t4), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_101450c0_v17 *)ecx), (uintptr_t)1u);
         t5 = (*out_edx);
         g_106671c4 = 0;
         edx = t5;
@@ -52,7 +53,7 @@ void menu_global_state_virtual_call_routine(uint32_t in_eax, uint32_t in_edx, ui
     {
         ecx = (uintptr_t)g_106671c8;
         *out_edx = edx;
-        *out_eax = XI_CALL((uintptr_t)(*((struct o_101e7840_v22 *)ecx)->f_0), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_101e7840_v22 *)ecx), (uintptr_t)1u);
+        *out_eax = XI_CALL_AT(-4, (uintptr_t)(*((struct o_101450c0_v17 *)ecx)->f_0), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_101450c0_v17 *)ecx), (uintptr_t)1u);
         t6 = (uint32_t)(*out_ecx);
         t7 = (*out_edx);
         g_106671c8 = 0;
@@ -67,7 +68,7 @@ void menu_global_state_virtual_call_routine(uint32_t in_eax, uint32_t in_edx, ui
     {
         eax = (uintptr_t)g_106671cc;
         *out_eax = eax;
-        t8 = (uint32_t)operator_delete(eax, out_eax, out_ecx);
+        t8 = (uint32_t)(XI_AT(-12) operator_delete(eax, out_eax, out_ecx));
         t9 = (*out_edx);
         g_106671cc = 0;
         eax = t8;
@@ -78,4 +79,4 @@ void menu_global_state_virtual_call_routine(uint32_t in_eax, uint32_t in_edx, ui
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define menu_global_state_virtual_call_routine(a0, a1, a2, a3, a4, a5) menu_global_state_virtual_call_routine((a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))
+#define menu_global_state_virtual_call_routine(a0, a1, a2, a3, a4, a5) (XI_SP(a2) menu_global_state_virtual_call_routine((a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

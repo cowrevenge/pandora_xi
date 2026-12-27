@@ -7,6 +7,7 @@
 
 void CYyTexBase_fn_10039970(struct x_CYyTexBase *self, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
     uintptr_t ecx;
@@ -22,7 +23,7 @@ void CYyTexBase_fn_10039970(struct x_CYyTexBase *self, uint32_t in_edx, uintptr_
     uintptr_t t7;
     struct o_100030c0_v5 *t8;
     uintptr_t t9;
-    self->f_0 = (void *)c_1032aa68;
+    self->f_0 = (struct o_n7135 *)c_1032aa68;
     *out_edx = in_edx;
     t1 = (TexObj_wraps_GetField8(g_1047b970, &pnx_callee_eax, out_ecx, out_edx), ((struct o_10039970_t3 **)pnx_callee_eax));
     t2 = (uint32_t)(*out_edx);
@@ -47,8 +48,8 @@ void CYyTexBase_fn_10039970(struct x_CYyTexBase *self, uint32_t in_edx, uintptr_
             edx = (uintptr_t)t3;
             *out_edx = edx;
             t5 = *((struct o_100030c0_v5 **)eax);
-            XI_CALL((uintptr_t)t5->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t5, (uintptr_t)((struct o_100030c0_v5 **)eax));
-            t6 = (uintptr_t)((struct o_10039950_4 *)(*out_ecx));
+            XI_CALL_AT(-4, (uintptr_t)t5->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t5, (uintptr_t)((struct o_100030c0_v5 **)eax));
+            t6 = (*out_ecx);
             t7 = (*out_edx);
             self->f_40 = 0;
             ecx = t6;
@@ -59,7 +60,7 @@ void CYyTexBase_fn_10039970(struct x_CYyTexBase *self, uint32_t in_edx, uintptr_
             eax = (uintptr_t)self->f_44;
             *out_edx = (uintptr_t)(*((struct o_100030c0_v5 **)eax));
             t8 = *((struct o_100030c0_v5 **)eax);
-            XI_CALL((uintptr_t)t8->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)((struct o_100030c0_v5 **)eax));
+            XI_CALL_AT(-4, (uintptr_t)t8->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)((struct o_100030c0_v5 **)eax));
             t9 = (*out_edx);
             self->f_44 = 0;
             edx = t9;
@@ -75,4 +76,4 @@ void CYyTexBase_fn_10039970(struct x_CYyTexBase *self, uint32_t in_edx, uintptr_
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CYyTexBase_fn_10039970(a0, a1, a2, a3, a4) CYyTexBase_fn_10039970((struct x_CYyTexBase *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))
+#define CYyTexBase_fn_10039970(a0, a1, a2, a3, a4) (XI_SP(a2) CYyTexBase_fn_10039970((struct x_CYyTexBase *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

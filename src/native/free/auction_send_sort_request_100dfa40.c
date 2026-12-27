@@ -11,8 +11,9 @@
 #else
 extern void auction_send_and_close_shared_step(uintptr_t);
 #endif
-uint32_t auction_send_sort_request(void *self, uint32_t arg1, uintptr_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t auction_send_sort_request(void *self, uintptr_t arg1, uintptr_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t eax;
     uintptr_t ecx;
     uint32_t edx;
@@ -56,12 +57,14 @@ uint32_t auction_send_sort_request(void *self, uint32_t arg1, uintptr_t in_eax, 
     t5 = (*out_ecx);
     t6 = (uint32_t)(*out_edx);
     ((struct o_100dfa40_v9 *)esi)->f_5 = (uint8_t)((uint8_t)arg1);
-    t7 = (RecvClose(esi, 0u, out_ecx, out_edx), 0u);
+    t7 = ((XI_AT(-20) RecvClose(esi, 0u, out_ecx, out_edx)), 0u);
     return (t7 & 0xffffff00u) | 1u;
 L_100dfa79:;
     return (uint32_t)eax & 0xffffff00u;
     return (uint32_t)eax;
 }
 
+#undef auction_send_and_close_shared_step
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define auction_send_sort_request(a0, a1, a2, a3, a4, a5, a6, a7) auction_send_sort_request((void *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))
+#define auction_send_sort_request(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a4) auction_send_sort_request((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

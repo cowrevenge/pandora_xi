@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uintptr_t YkFurniture_get_member_indirect(struct o_100f8930_v14 *self);
+uintptr_t YkFurniture_get_member_indirect(struct o_101ceab0_0 *self);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define YkFurniture_get_member_indirect(a0) ((uint32_t)(uintptr_t)YkFurniture_get_member_indirect((struct o_100f8930_v14 *)(uintptr_t)(a0)))
+#define YkFurniture_get_member_indirect(a0) ((uint32_t)(uintptr_t)YkFurniture_get_member_indirect((struct o_101ceab0_0 *)(uintptr_t)(a0)))
 #endif

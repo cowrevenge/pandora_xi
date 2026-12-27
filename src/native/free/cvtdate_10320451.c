@@ -1,124 +1,119 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10320451.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10320451 */
+#define XI_TYPED
 #include "cvtdate_10320451.h"
 
-void cvtdate(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg8, uint32_t arg9, uint32_t arg10, uint32_t arg11, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0xc, uint32_t *out_edx)
+void cvtdate(uint32_t arg4, uintptr_t arg5, uintptr_t arg6, uintptr_t arg7, uintptr_t arg8, uintptr_t arg9, uintptr_t arg10, uintptr_t arg11, uintptr_t arg1, uintptr_t arg2, uintptr_t in_edx, uintptr_t arg_0xc, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-uint32_t eax;
-    uint32_t ebx;
-    uint32_t ecx;
-    uint32_t edx;
+    uintptr_t a_c;
+    a_c = arg_0xc;
+    uint32_t eax;
+    uintptr_t ebx;
+    uintptr_t ecx;
+    uintptr_t edx;
     uint32_t esi;
     uint32_t t1;
-    uint32_t t2;
+    uintptr_t t2;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
     if (arg2 != 1u)
     {
         ebx = arg_0xc;
-        if ((ebx & 3u) != 0u)
+        if (((uint32_t)ebx & 3u) != 0u)
         {
-            ecx = xi_ld32(XI_PTR(unsigned char *, 0x103d37d8u + arg4 * 4u));
+            ecx = g_103d37d8[(int32_t)arg4];
         }
         else
         {
-            ecx = xi_ld32(XI_PTR(unsigned char *, 0x103d37a4u + arg4 * 4u));
+            ecx = g_103d37a4[(int32_t)arg4];
         }
-        ecx = arg7 + ecx;
+        ecx = (uint32_t)arg7 + ((uint32_t)ecx);
         edx = in_edx;
     }
     else
     {
         ebx = arg_0xc;
-        xi_st32(XI_PTR(unsigned char *, pnx_sp0_src + 0xcu), (uint32_t)(ebx));
-        arg_0xc = (uint32_t)(ebx);
-        xi_st32(XI_PTR(unsigned char *, pnx_sp0_src + 0xcu), (uint32_t)(arg_0xc & 3u));
-        arg_0xc = (uint32_t)(arg_0xc & 3u);
-        if ((arg_0xc & 3u) != 0u)
+        a_c = ebx;
+        arg_0xc = ebx;
+        a_c = (uint32_t)((uint32_t)arg_0xc & 3u);
+        arg_0xc = (uint32_t)((uint32_t)arg_0xc & 3u);
+        if ((((uint32_t)arg_0xc) & 3u) != 0u)
         {
-            eax = xi_ld32(XI_PTR(unsigned char *, 0x103d37d8u + arg4 * 4u));
+            eax = g_103d37d8[(int32_t)arg4];
         }
         else
         {
-            eax = xi_ld32(XI_PTR(unsigned char *, 0x103d37a4u + arg4 * 4u));
+            eax = g_103d37a4[(int32_t)arg4];
         }
-        t1 = xi_divs(eax + ebx * 0x16du + (uint32_t)((int32_t)(ebx - 1u) >> 2u) - 0x63dau, 7u);
-        t2 = xi_mods(eax + ebx * 0x16du + (uint32_t)((int32_t)(ebx - 1u) >> 2u) - 0x63dau, 7u);
-        if ((int32_t)t2 > (int32_t)arg6)
+        t1 = xi_divs(((eax + ((uint32_t)ebx * 0x16du)) + ((uint32_t)(((int32_t)((uint32_t)ebx - 1u)) >> 2u))) - 0x63dau, 7u);
+        t2 = xi_mods(((eax + ((uint32_t)ebx * 0x16du)) + ((uint32_t)(((int32_t)((uint32_t)ebx - 1u)) >> 2u))) - 0x63dau, 7u);
+        if (((int32_t)t2) > ((int32_t)arg6))
         {
             ecx = eax + 1u;
             edx = t2;
-            ecx = arg5 * 7u + arg6 + ecx - edx;
+            ecx = ((((uint32_t)arg5 * 7u) + (uint32_t)arg6) + ((uint32_t)ecx)) - (uint32_t)edx;
         }
         else
         {
             ecx = eax + 1u;
             edx = t2;
-            ecx = arg5 * 7u + arg6 + ecx - edx - 7u;
+            ecx = (((((uint32_t)arg5 * 7u) + (uint32_t)arg6) + ((uint32_t)ecx)) - (uint32_t)edx) - 7u;
         }
         if (arg5 == 5u)
         {
-            if (arg_0xc != 0u)
+            if (((uint32_t)arg_0xc) != 0u)
             {
-                esi = xi_ld32(XI_PTR(unsigned char *, 0x103d37dcu + arg4 * 4u));
+                esi = g_103d37dc.a_0[(int32_t)arg4];
             }
             else
             {
-                esi = xi_ld32(XI_PTR(unsigned char *, 0x103d37a8u + arg4 * 4u));
+                esi = g_103d37a8.a_0[(int32_t)arg4];
             }
-            if ((int32_t)ecx > (int32_t)esi)
+            if (((int32_t)ecx) > ((int32_t)esi))
             {
-                ecx = ecx - 7u;
+                ecx = (uint32_t)ecx - 7u;
             }
         }
     }
     if (arg1 != 1u)
     {
-        XI_GLOBAL(uint32_t, 0x103d2dfcu) = (uint32_t)(ecx);
-;
-        t4 = arg8 * 0x36ee80u + arg9 * 0xea60u + arg10 * 0x3e8u + (XI_GLOBAL(uint32_t, 0x103d2d58u)) * 0x3e8u + arg11;
-        t5 = (XI_GLOBAL(uint32_t, 0x103d2d58u));
-        XI_GLOBAL(uint32_t, 0x103d2e00u) = (uint32_t)(t4);
-;
-        if ((int32_t)(arg8 * 0x36ee80u + arg9 * 0xea60u + arg10 * 0x3e8u + t5 * 0x3e8u + arg11) >= 0)
+        g_103d2dfc = ecx;
+        t4 = (((((uint32_t)arg8 * 0x36ee80u) + ((uint32_t)arg9 * 0xea60u)) + ((uint32_t)arg10 * 0x3e8u)) + (g_103d2d58 * 0x3e8u)) + (uint32_t)arg11;
+        t5 = g_103d2d58;
+        g_103d2e00 = t4;
+        if (((int32_t)((((((uint32_t)arg8 * 0x36ee80u) + ((uint32_t)arg9 * 0xea60u)) + ((uint32_t)arg10 * 0x3e8u)) + (t5 * 0x3e8u)) + (uint32_t)arg11)) >= 0)
         {
             eax = t4;
             goto L_10320570;
         }
         eax = t4;
-        XI_GLOBAL(uint32_t, 0x103d2e00u) = (uint32_t)(eax + 0x5265c00u);
-;
-        ecx = ecx - 1u;
-L_10320581: ;
-        XI_GLOBAL(uint32_t, 0x103d2dfcu) = (uint32_t)(ecx);
-;
-L_10320587: ;
-        XI_GLOBAL(uint32_t, 0x103d2df8u) = (uint32_t)(ebx);
-;
+        g_103d2e00 = (uint32_t)(eax + 0x5265c00u);
+        ecx = (uint32_t)ecx - 1u;
+    L_10320581:;
+        g_103d2dfc = ecx;
+    L_10320587:;
+        g_103d2df8 = ebx;
     }
     else
     {
-        XI_GLOBAL(uint32_t, 0x103d2decu) = (uint32_t)(ecx);
-;
-        XI_GLOBAL(uint32_t, 0x103d2de8u) = (uint32_t)(ebx);
-;
-        t3 = arg8 * 0x36ee80u + arg9 * 0xea60u + arg10 * 0x3e8u + arg11;
-        XI_GLOBAL(uint32_t, 0x103d2df0u) = (uint32_t)(t3);
-;
+        g_103d2dec = ecx;
+        g_103d2de8 = ebx;
+        t3 = ((((uint32_t)arg8 * 0x36ee80u) + ((uint32_t)arg9 * 0xea60u)) + ((uint32_t)arg10 * 0x3e8u)) + (uint32_t)arg11;
+        g_103d2df0 = t3;
     }
     *out_edx = edx;
     return;
-L_10320570: ;
-    if ((int32_t)eax < 86400000)
+L_10320570:;
+    if (((int32_t)eax) < 86400000)
     {
         edx = 0x5265c00u;
         goto L_10320587;
     }
-    XI_GLOBAL(uint32_t, 0x103d2e00u) = (uint32_t)(eax - 0x5265c00u);
-;
-    ecx = ecx + 1u;
+    g_103d2e00 = (uint32_t)(eax - 0x5265c00u);
+    ecx = (uint32_t)ecx + 1u;
     edx = 0x5265c00u;
     goto L_10320581;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define cvtdate(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) cvtdate((a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13))

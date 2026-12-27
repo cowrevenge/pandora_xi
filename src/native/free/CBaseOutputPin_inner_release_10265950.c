@@ -1,25 +1,29 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10265950.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10265950 */
+#define XI_TYPED
 #include "CBaseOutputPin_inner_release_10265950.h"
 
-void CBaseOutputPin_inner_release(uint32_t pnx_entry, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_edx)
+void CBaseOutputPin_inner_release(uint32_t pnx_entry, uint32_t in_edx, uintptr_t arg_0x4, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t t1;
-    uint32_t t2;
-    ;
+    XI_ENTER
+    uintptr_t t1;
+    struct o_100030c0_v5 **t2;
     switch (pnx_entry)
     {
-    case 0x102641e0u: in_edx = (*out_edx); goto E_102641e0;
-    default: break;
+        case 1:
+            in_edx = (uint32_t)(*out_edx);
+            goto E_102641e0;
+        default:
+            break;
     }
-E_10265950:
+E_10265950:;
     t1 = arg_0x4;
-    arg_0x4 = (uint32_t)(t1 - 0x94u);
-E_102641e0:
-    t2 = xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (-8));
-    arg_0x4 = (uint32_t)(t2);
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    ((void)pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t2) + (0))) + (8))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t2), (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (0))), (uint32_t)(uintptr_t)(in_edx))); return;
+    arg_0x4 = (uint32_t)((uint32_t)t1 - 0x94u);
+E_102641e0:;
+    t2 = ((struct o_100030c0_v5 ***)arg_0x4)[-2];
+    arg_0x4 = (uintptr_t)t2;
+    (void)XI_CALL_AT(0, (uintptr_t)(*t2)->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)t2, (uintptr_t)(*t2), (uintptr_t)in_edx);
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CBaseOutputPin_inner_release(a0, a1, a2, a3, a4) (XI_SP(a2) CBaseOutputPin_inner_release(((a0) == 0x102641e0u ? 1u : 0u), (a1), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

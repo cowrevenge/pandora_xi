@@ -1,75 +1,54 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102079d0 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102079d0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndItemCtrlPlntSubC_make_list_step_GetItemDataMenber_inner_step_102079d0.h"
+#include "CheckUse_i_shared_step_a_100fcbc0.h"
 #include "menu_statpup_OnDrawCalc_shared_step_10207960.h"
 
-/* not converted yet: CheckUse_i_shared_step_a */
-#ifdef XI_JUDGE32
-#include "CheckUse_i_shared_step_a_100fcbc0.h"
-#define CheckUse_i_shared_step_a(a0, a1, a2, a3) ((uintptr_t)(uint32_t)(CheckUse_i_shared_step_a)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3)))
-#else
-extern uintptr_t CheckUse_i_shared_step_a(uintptr_t, uintptr_t, uintptr_t, uintptr_t);
-#endif
-uint32_t YkWndItemCtrlPlntSubC_make_list_step_GetItemDataMenber_inner_step(uintptr_t self, uint32_t arg1, uint32_t in_edi, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx)
+uint32_t YkWndItemCtrlPlntSubC_make_list_step_GetItemDataMenber_inner_step(unsigned char *self, uint32_t arg1, uint32_t in_edi, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
 {
-    uintptr_t eax;
-    uintptr_t ecx;
-    uintptr_t edi;
-    uintptr_t t1;
-    uintptr_t t2;
-    uintptr_t t3;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
+uint32_t eax;
+    uint32_t ecx;
+    uint32_t edi;
+    uint32_t t1;
+    uint32_t t2;
+    uint32_t t3;
     uint32_t t4;
-    uintptr_t t5;
+    uint32_t t5;
     uint32_t t6;
-    uintptr_t t7;
-    if (((struct o_102079d0_0 *)self)->f_8 == 0)
-    {
-        goto L_10207a2c;
-    }
-    eax = (uintptr_t)((struct o_102079d0_0 *)self)->f_8;
-    t1 = (uint32_t)((int16_t)((struct o_100c3160_0 *)eax)->f_4c);
-    *out_ecx = self;
+    uint32_t t7;
+    if (xi_ld32(self + (8)) == 0u) goto L_10207a2c;
+    eax = xi_ld32(self + (8));
+    t1 = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, eax) + (76));
+    *out_ecx = (uint32_t)(uintptr_t)(self);
     *out_edx = in_edx;
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t2 = menu_statpup_OnDrawCalc_shared_step(t1);
     t3 = (*out_ecx);
-    t4 = (uint32_t)(*out_edx);
-    t5 = ((uint32_t)t3 & 0xffffff00u) | ((struct o_102079d0_0 *)self)->f_1c;
+    t4 = (*out_edx);
+    t5 = (t3 & 0xffffff00u) | xi_ld8(self + (28));
     *out_edi = t2;
     *out_ecx = t5;
-    t6 = ((uint32_t)CheckUse_i_shared_step_a(t5, 0x1200u, t2, (uintptr_t)((struct o_100c3160_0 *)eax)));
+    t6 = CheckUse_i_shared_step_a(t5, 0x1200u, t2, eax);
     t7 = (*out_ecx);
-    if (((uint8_t)t6) == 0u)
-    {
-        goto L_10207a25;
-    }
+    if ((uint8_t)t6 == 0u) goto L_10207a25;
     eax = (uint8_t)t6;
     ecx = t7;
     edi = t2;
-    if (edi == 0)
-    {
-        goto L_10207a13;
-    }
-    if (edi == 1u)
-    {
-        goto L_10207a13;
-    }
+    if (edi == 0u) goto L_10207a13;
+    if (edi == 1u) goto L_10207a13;
     *out_edi = in_edi;
-    return ((uint32_t)eax) + 0x2100u;
-L_10207a13:;
-    if (((uint8_t)arg1) != 0u)
-    {
-        goto L_10207a25;
-    }
+    return eax + 0x2100u;
+L_10207a13: ;
+    if ((uint8_t)arg1 != 0u) goto L_10207a25;
     *out_edi = in_edi;
-    return ((uint32_t)eax) + 0x2000u;
-L_10207a25:;
+    return eax + 0x2000u;
+L_10207a25: ;
     *out_edi = in_edi;
     return 0u;
-L_10207a2c:;
+L_10207a2c: ;
     *out_edi = in_edi;
     return 0u;
-    return (uint32_t)eax;
+    return eax;
 }
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndItemCtrlPlntSubC_make_list_step_GetItemDataMenber_inner_step(a0, a1, a2, a3, a4, a5, a6, a7) YkWndItemCtrlPlntSubC_make_list_step_GetItemDataMenber_inner_step((uintptr_t)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))

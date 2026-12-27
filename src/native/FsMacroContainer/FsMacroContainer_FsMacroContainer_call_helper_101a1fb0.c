@@ -5,12 +5,18 @@
 /* not converted yet: TextInputFiles_ValidateRecord6x3D */
 #ifdef XI_JUDGE32
 #include "TextInputFiles_ValidateRecord6x3D_101a1840.h"
-#define TextInputFiles_ValidateRecord6x3D(a0, a1, a3) ((uintptr_t)(uint32_t)(TextInputFiles_ValidateRecord6x3D)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3)))
+#ifdef XI_STACK
+#define TextInputFiles_ValidateRecord6x3D(sp, a0, a1, a3) ((uintptr_t)(uint32_t)(TextInputFiles_ValidateRecord6x3D)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a3)))
+#else
+#define TextInputFiles_ValidateRecord6x3D(sp, a0, a1, a3) ((uintptr_t)(uint32_t)(TextInputFiles_ValidateRecord6x3D)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3)))
+#endif
 #else
 extern uintptr_t TextInputFiles_ValidateRecord6x3D(uintptr_t, uintptr_t, uintptr_t *);
+#define TextInputFiles_ValidateRecord6x3D(sp, ...) (TextInputFiles_ValidateRecord6x3D)(__VA_ARGS__)
 #endif
 void FsMacroContainer_FsMacroContainer_call_helper(uint32_t param_1, uint32_t param_2, uintptr_t *out_eax, uintptr_t *out_edi, uintptr_t *out_edx)
 {
+    XI_ENTER
     *out_eax = param_2;
     *out_edi = 20u;
     uintptr_t this;
@@ -19,7 +25,7 @@ void FsMacroContainer_FsMacroContainer_call_helper(uint32_t param_1, uint32_t pa
     this = (uint32_t)(param_2 + 4);
     do
     {
-        ((uint32_t)TextInputFiles_ValidateRecord6x3D((uintptr_t)((struct o_101a1fb0_v3 *)this), (uint32_t)(*out_edx), out_eax));
+        ((uint32_t)TextInputFiles_ValidateRecord6x3D(-4, (uintptr_t)((struct o_101a1fb0_v3 *)this), (*out_edx), out_eax));
         this = (uintptr_t)((((struct o_101a1fb0_v3 *)this) + (1)));
         iVar1 = iVar1 + (-1);
     }
@@ -27,5 +33,7 @@ void FsMacroContainer_FsMacroContainer_call_helper(uint32_t param_1, uint32_t pa
     return;
 }
 
+#undef TextInputFiles_ValidateRecord6x3D
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsMacroContainer_FsMacroContainer_call_helper(a0, a1, a2, a3, a4, a5) FsMacroContainer_FsMacroContainer_call_helper((a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))
+#define FsMacroContainer_FsMacroContainer_call_helper(a0, a1, a2, a3, a4, a5) (XI_SP(a2) FsMacroContainer_FsMacroContainer_call_helper((a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

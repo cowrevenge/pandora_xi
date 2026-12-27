@@ -4,9 +4,10 @@
 
 void YkWndGuildSellListCtrl_get_empty_list_string(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    XI_CALL((uintptr_t)c_10152ef0, 0x7u, (uintptr_t)in_eax, (uintptr_t)((uint32_t)(*out_ecx)), (uintptr_t)((uint32_t)(*out_edx)), 2u, (uintptr_t)13u, (uintptr_t)13u);
+    XI_ENTER
+    XI_CALL_AT(0, (uintptr_t)c_10152ef0, 0x7u, (uintptr_t)in_eax, (uintptr_t)((uint32_t)(*out_ecx)), (uintptr_t)((uint32_t)(*out_edx)), 2u, (uintptr_t)13u, (uintptr_t)13u);
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndGuildSellListCtrl_get_empty_list_string(a0, a1, a2, a3) YkWndGuildSellListCtrl_get_empty_list_string((a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))
+#define YkWndGuildSellListCtrl_get_empty_list_string(a0, a1, a2, a3) (XI_SP(a1) YkWndGuildSellListCtrl_get_empty_list_string((a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))

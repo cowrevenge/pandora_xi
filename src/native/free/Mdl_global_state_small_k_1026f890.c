@@ -24,14 +24,14 @@ void Mdl_global_state_small_k(uint32_t *arg1, uint32_t in_eax, uint32_t in_edx, 
     eax = 0u;
     ecx = g_1099aedc;
 L_1026f8b1:;
-    if ((((struct o_1026f860_v0 *)ecx)->f_0 & 0x20u) != 0u)
+    if ((((struct o_1026f550_v0 *)ecx)->f_0 & 0x20u) != 0u)
     {
         goto L_1026f8c3;
     }
     if (((int32_t)(eax + 1u)) < ((int32_t)edx))
     {
         eax = eax + 1u;
-        ecx = (uintptr_t)((((struct o_1026f860_v0 *)ecx) + (1)));
+        ecx = (uintptr_t)((((struct o_1026f550_v0 *)ecx) + (1)));
         goto L_1026f8b1;
     }
     eax = eax + 1u;

@@ -4,7 +4,7 @@
 
 void CXiActor_IsChocobo(struct o_100827a0_0 *param_1, uintptr_t *out_eax)
 {
-    if ((((int32_t)param_1->f_a4) < ((int32_t)1)) || (((int32_t)4) < ((int32_t)param_1->f_a4)))
+    if ((((int32_t)param_1->a_34[28].f_0) < ((int32_t)1)) || (((int32_t)4) < ((int32_t)param_1->a_34[28].f_0)))
     {
         *out_eax = 0;
         return;

@@ -1,22 +1,21 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1018d3d0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1018d3d0 */
+#define XI_TYPED
 #include "XiString_XiString_clear_1018d3d0.h"
 
-uint32_t XiString_XiString_clear(struct XiString *self, uint32_t eax, uint32_t edx, uint32_t *out_ecx, uint32_t *out_edx)
+uintptr_t XiString_XiString_clear(struct o_1018d3d0_0 *self, uintptr_t eax, uintptr_t edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t p = 0u;
-self->field_0x4 = (void *)(uintptr_t)(0u);
-;
-
-    p = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(uintptr_t)(self->field_0x0))));
-    *out_ecx = p;
+    uintptr_t p = 0u;
+    self->f_4 = 0;
+    p = (uintptr_t)self->f_0;
+    *out_ecx = (uintptr_t)((uint8_t *)p);
     *out_edx = edx;
-
-    if (p != 0u)
+    if (((uint8_t *)p) != 0)
     {
-        xi_st8(XI_PTR(unsigned char *, p) + (0), (uint8_t)(0u));
+        *((uint8_t *)p) = (uint8_t)0u;
     }
-
     return eax;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiString_XiString_clear(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)XiString_XiString_clear((struct o_1018d3d0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

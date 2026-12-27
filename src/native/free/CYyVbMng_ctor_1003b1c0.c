@@ -1,47 +1,46 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1003b1c0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1003b1c0 */
+#define XI_TYPED
 #include "CYyVbMng_ctor_1003b1c0.h"
 
-void CYyVbMng_ctor(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+void CYyVbMng_ctor(uintptr_t *self, uint32_t in_edx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    xi_st32(self + (0), (uint32_t)(0x1032aac4u));
-    if (xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047b978u))) + (8)) == 0u)
+    XI_ENTER
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    struct o_10001cc0_1 *t1;
+    struct o_1003b1c0_v7 *t2;
+    uintptr_t t3;
+    *self = (uintptr_t)c_1032aac4;
+    if (g_1047b978->f_8 == 0)
     {
-        ecx = (XI_GLOBAL(uint32_t, 0x1047b978u));
+        ecx = (uintptr_t)g_1047b978;
         edx = in_edx;
     }
     else
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047b978u))) + (8));
-L_1003b1d4: ;
-        *out_edx = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
-        t1 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
-        t2 = xi_ld32(XI_PTR(unsigned char *, eax) + (8));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (24))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(eax), 1u);
+        eax = (uintptr_t)g_1047b978->f_8;
+    L_1003b1d4:;
+        *out_edx = (uintptr_t)((struct o_1003b1c0_v1 *)eax)->f_0;
+        t1 = ((struct o_1003b1c0_v1 *)eax)->f_0;
+        t2 = ((struct o_1003b1c0_v1 *)eax)->f_8;
+        XI_CALL_AT(0, (uintptr_t)t1->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_1003b1c0_v1 *)eax), (uintptr_t)1u);
         t3 = (*out_edx);
-        if (t2 != 0u)
+        if (t2 != 0)
         {
-            eax = t2;
+            eax = (uintptr_t)t2;
             goto L_1003b1d4;
         }
         edx = t3;
-        ecx = (XI_GLOBAL(uint32_t, 0x1047b978u));
+        ecx = (uintptr_t)g_1047b978;
     }
-    if (ecx != 0u)
+    if (((struct x_YmMusicLoadTask *)ecx) != 0)
     {
-        pnx_esp = pnx_sp0_src - 0x4u;
-        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ecx) + (0))) + (24))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 1u);
-        XI_GLOBAL(uint32_t, 0x1047b978u) = (uint32_t)(0u);
-;
+        XI_CALL_AT(-4, (uintptr_t)((struct x_YmMusicLoadTask *)ecx)->f_0->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct x_YmMusicLoadTask *)ecx), (uintptr_t)1u);
+        g_1047b978 = 0;
     }
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CYyVbMng_ctor(a0, a1, a2, a3) (XI_SP(a2) CYyVbMng_ctor((uintptr_t *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3)))

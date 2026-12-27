@@ -1,19 +1,19 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102957d0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102957d0 */
+#define XI_TYPED
 #include "SqmoKeyChannel_Create_102957d0.h"
 #include "SqMem_AllocZeroed_10275d60.h"
 #include "SqmoKeyChannel_Init_102957f0.h"
 
-void SqmoKeyChannel_Create(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void SqmoKeyChannel_Create(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t uVar1;
-    uVar1 = (SqMem_AllocZeroed(1u, 56u, 272349540u, 27u, 0u, 0u, 0u, 0u, (pnx_esp - 0x14u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
-      (SqmoKeyChannel_Init(XI_CAST(uint32_t *, uVar1)), 0u);
-      *out_eax = (uint32_t)(uVar1); return;
-/* COW_LIFTED END */
+    XI_ENTER
+    uintptr_t pnx_callee_ecx = 0u;
+    struct o_102957d0_v3 *uVar1;
+    uVar1 = ((XI_AT(-20) SqMem_AllocZeroed(1u, 56u, (uintptr_t)(&g_103bb964), 27u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ecx, out_edx)), ((struct o_102957d0_v3 *)(*out_eax)));
+    (SqmoKeyChannel_Init((struct o_102957f0_0 *)uVar1), 0u);
+    *out_eax = (uintptr_t)uVar1;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define SqmoKeyChannel_Create(a0, a1, a2, a3) (XI_SP(a0) SqmoKeyChannel_Create((uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))

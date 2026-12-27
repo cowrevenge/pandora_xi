@@ -1,14 +1,8 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10134d70 */
 #define XI_TYPED
 #include "EquipSourceSelectMenu_global_state_small_10134d70.h"
-
-/* not converted yet: FFwFontSubA_logic_small */
-#ifdef XI_JUDGE32
 #include "FFwFontSubA_logic_small_10135e50.h"
-#define FFwFontSubA_logic_small(a0, a1, a2, a3, a4) (FFwFontSubA_logic_small)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4))
-#else
-extern void FFwFontSubA_logic_small(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#endif
+
 uintptr_t EquipSourceSelectMenu_global_state_small(struct o_10003710_v50 *param, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     *out_eax = (uintptr_t)param;

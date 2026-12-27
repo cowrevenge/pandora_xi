@@ -1,39 +1,41 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10029e80.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10029e80 */
+#define XI_TYPED
 #include "KzOSM_KzOSM_read_members_a_10029e80.h"
 
-uint32_t KzOSM_KzOSM_read_members_a(struct KzOSM *self, uint32_t in_edx, uint32_t *out_edx)
+uintptr_t KzOSM_KzOSM_read_members_a(struct o_10029e80_0 *self, uint32_t in_edx, uintptr_t *out_edx)
 {
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
-
-    if ((self->field_0x20) == 0u)
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    if (self->f_20 == 0)
     {
-        eax = (uint32_t)(uintptr_t)(self) + 0x20u;
+        eax = (uintptr_t)(&self->f_20);
         edx = in_edx;
     }
     else
     {
-        ecx = (self->field_0x20);
-        if (xi_ld32(XI_PTR(unsigned char *, ecx) + (4)) == 0u)
+        ecx = (uintptr_t)self->f_20;
+        if (((struct o_10029e80_v1 *)ecx)->f_4 == 0)
         {
-            eax = (uint32_t)(uintptr_t)(self) + 0x20u;
-            edx = xi_ld32(XI_PTR(unsigned char *, ecx) + (4));
+            eax = (uintptr_t)(&self->f_20);
+            edx = (uintptr_t)((struct o_10029e80_v1 *)ecx)->f_4;
             goto L_10029ea0;
         }
-        edx = xi_ld32(XI_PTR(unsigned char *, ecx) + (4));
-        ecx = ecx + 4u;
-L_10029e94: ;
-        if (xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ecx) + (0))) + (4)) != 0u)
+        edx = (uintptr_t)((struct o_10029e80_v1 *)ecx)->f_4;
+        ecx = (uintptr_t)(&((struct o_10029e80_v1 *)ecx)->f_4);
+    L_10029e94:;
+        if ((*((struct o_1002b5b0_v1 **)ecx))->f_4 != 0)
         {
-            ecx = xi_ld32(XI_PTR(unsigned char *, ecx) + (0)) + 4u;
+            ecx = (uintptr_t)(&(*((struct o_1002b5b0_v1 **)ecx))->f_4);
             goto L_10029e94;
         }
-        eax = ecx;
+        eax = (uintptr_t)((struct o_1002b5b0_v1 **)ecx);
     }
-L_10029ea0: ;
+L_10029ea0:;
     *out_edx = edx;
     return eax;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define KzOSM_KzOSM_read_members_a(a0, a1, a2) ((uint32_t)(uintptr_t)KzOSM_KzOSM_read_members_a((struct o_10029e80_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2)))

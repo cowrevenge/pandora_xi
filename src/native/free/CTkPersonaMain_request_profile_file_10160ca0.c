@@ -1,31 +1,44 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10160ca0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10160ca0 */
+#define XI_TYPED
 #include "CTkPersonaMain_request_profile_file_10160ca0.h"
+
+/* not converted yet: TextInputFiles_ForwardOrExit */
+#ifdef XI_JUDGE32
 #include "TextInputFiles_ForwardOrExit_101c4740.h"
-
-void CTkPersonaMain_request_profile_file(uint32_t param_1, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+#ifdef XI_STACK
+#define TextInputFiles_ForwardOrExit(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, a11) ((uintptr_t)(uint32_t)(TextInputFiles_ForwardOrExit)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11)))
+#else
+#define TextInputFiles_ForwardOrExit(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, a11) ((uintptr_t)(uint32_t)(TextInputFiles_ForwardOrExit)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11)))
+#endif
+#else
+extern uintptr_t TextInputFiles_ForwardOrExit(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#define TextInputFiles_ForwardOrExit(sp, ...) (TextInputFiles_ForwardOrExit)(__VA_ARGS__)
+#endif
+void CTkPersonaMain_request_profile_file(struct o_10160ca0_0 *param_1, uintptr_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_esi = 0u;
-*out_esi = (*out_ecx);
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    uint32_t puVar2;
-    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (24)) == 0) {
-        TextInputFiles_ForwardOrExit(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), 0x59, (int)param_1 + 0x19c, 0x480, 0, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi);
-        xi_st32(XI_PTR(unsigned char *, param_1) + (24), (uint32_t)(0x58));
-        puVar2 = (uint32_t)((int)param_1 + 0x1c);
-        for (iVar1 = 0x60; iVar1 != 0; iVar1 = iVar1 + -1) {
-          xi_st32(XI_PTR(unsigned char *, puVar2) + (0), (uint32_t)(0));
-          puVar2 = puVar2 + 4u * (uint32_t)(1);
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    *out_esi = (*out_ecx);
+    uint32_t iVar1;
+    uintptr_t puVar2;
+    if (((int32_t)param_1->f_18) == 0)
+    {
+        TextInputFiles_ForwardOrExit(-20, 0x0u, 0u, (*out_ecx), 0x59, (uintptr_t)(&param_1->p_19c), 0x480, 0, &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi);
+        param_1->f_18 = 0x58;
+        puVar2 = (uintptr_t)(&param_1->p_1c);
+        for (iVar1 = 0x60; iVar1 != 0; iVar1 = iVar1 + (-1))
+        {
+            *((uint32_t *)puVar2) = 0;
+            puVar2 = (uintptr_t)(((uint32_t *)puVar2) + (1));
         }
-        xi_st32(XI_PTR(unsigned char *, param_1) + (1564), (uint32_t)(0));
-      }
-      return;
-/* COW_LIFTED END */
+        param_1->f_61c = 0;
+    }
+    return;
 }
+
+#undef TextInputFiles_ForwardOrExit
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkPersonaMain_request_profile_file(a0, a1, a2, a3, a4, a5) (XI_SP(a2) CTkPersonaMain_request_profile_file((struct o_10160ca0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

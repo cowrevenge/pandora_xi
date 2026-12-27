@@ -10,7 +10,7 @@ void sqskBone_set_rotation(uintptr_t arg_0x4, uint32_t arg_0x8, uintptr_t *out_e
     arg1 = (uint32_t)arg1 + (0x68u);
     arg_0x4 = arg1;
     *out_ecx = arg1;
-    (vec4_copy((struct o_10026de0_0 *)arg1, (struct o_10026de0_0 *)arg2), 0u);
+    (vec4_copy((struct o_1000f790_1 *)arg1, (struct o_1000f790_1 *)arg2), 0u);
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

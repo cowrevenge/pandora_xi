@@ -1,26 +1,27 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10081b60.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10081b60 */
+#define XI_TYPED
 #include "XiActor_Unlink_10081b60.h"
 
-void XiActor_Unlink(uint32_t param_1)
+void XiActor_Unlink(struct o_10081b60_0 *param_1)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    if ((xi_ld8(XI_PTR(unsigned char *, param_1) + (136)) & 2) != 0) {
-        if (xi_ld32(XI_PTR(unsigned char *, param_1) + (88)) == 0) {
-          XI_GLOBAL(uint32_t, 0x1047d578u) = (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (84)));
-;
+    if ((param_1->f_88_1 & 2) != 0)
+    {
+        if (param_1->f_58 == 0)
+        {
+            g_1047d578 = param_1->f_54;
         }
-        else {
-          xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (88))) + (84), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (84))));
+        else
+        {
+            param_1->f_58->a_34[8].f_0 = (uintptr_t)param_1->f_54;
         }
-        if (xi_ld32(XI_PTR(unsigned char *, param_1) + (84)) != 0) {
-          xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (84))) + (88), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (88))));
+        if (param_1->f_54 != 0)
+        {
+            param_1->f_54->f_58 = (struct o_n7173 *)param_1->f_58;
         }
-        xi_st32(XI_PTR(unsigned char *, param_1) + (136), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (136)) & 0xfffffffd));
-      }
-      return;
-/* COW_LIFTED END */
+        param_1->f_88_4 = (uint32_t)(param_1->f_88_4 & 0xfffffffd);
+    }
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiActor_Unlink(a0) XiActor_Unlink((struct o_10081b60_0 *)(uintptr_t)(a0))

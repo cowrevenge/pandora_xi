@@ -1,33 +1,46 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10146310.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10146310 */
+#define XI_TYPED
 #include "CTkPersonaBattle_wraps_player_can_use_item_gate_10146310.h"
+
+/* not converted yet: player_can_use_item_gate */
+#ifdef XI_JUDGE32
 #include "player_can_use_item_gate_10097d50.h"
-
-uint32_t CTkPersonaBattle_wraps_player_can_use_item_gate()
+#define player_can_use_item_gate() ((uintptr_t)(uint32_t)(player_can_use_item_gate)())
+#else
+extern uintptr_t player_can_use_item_gate(void);
+#endif
+uintptr_t CTkPersonaBattle_wraps_player_can_use_item_gate(void)
 {
-uint32_t eax;
-    uint32_t t1;
-
+    uintptr_t eax;
+    uintptr_t t1;
     t1 = player_can_use_item_gate();
-    if ((uint8_t)t1 == 0u) goto L_10146329;
-    if ((XI_GLOBAL(uint32_t, 0x105782b0u)) != 0u)
+    if (((uint8_t)t1) == 0u)
     {
-        eax = (XI_GLOBAL(uint32_t, 0x105782b0u));
+        goto L_10146329;
+    }
+    if (g_105782b0 != 0)
+    {
+        eax = g_105782b0;
         goto L_10146325;
     }
-    eax = (XI_GLOBAL(uint32_t, 0x105782b0u));
-    return eax & 0xffffff00u;
-L_10146325: ;
-    return (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, eax) + (33));
-L_10146329: ;
-    if ((XI_GLOBAL(uint32_t, 0x105783e4u)) != 0u)
+    eax = g_105782b0;
+    return (uint32_t)eax & 0xffffff00u;
+L_10146325:;
+    return ((uint32_t)eax & 0xffffff00u) | ((struct o_10049560_v1 *)eax)->f_21;
+L_10146329:;
+    if (g_105783e4 != 0)
     {
-        eax = (XI_GLOBAL(uint32_t, 0x105783e4u));
+        eax = g_105783e4;
         goto L_10146335;
     }
-    eax = (XI_GLOBAL(uint32_t, 0x105783e4u));
-    return eax & 0xffffff00u;
-L_10146335: ;
-    return (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, eax) + (31));
+    eax = g_105783e4;
+    return (uint32_t)eax & 0xffffff00u;
+L_10146335:;
+    return ((uint32_t)eax & 0xffffff00u) | ((struct o_10146310_v4 *)eax)->f_1f;
     return eax;
 }
+
+#undef player_can_use_item_gate
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkPersonaBattle_wraps_player_can_use_item_gate() ((uint32_t)(uintptr_t)CTkPersonaBattle_wraps_player_can_use_item_gate())

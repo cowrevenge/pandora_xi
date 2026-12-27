@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CSourceSeeking_GetTimeFormatA_10267fb0.h"
 
-uint32_t CSourceSeeking_GetTimeFormatA(struct o_10026de0_0 *arg2, uintptr_t *out_edx)
+uint32_t CSourceSeeking_GetTimeFormatA(struct o_1000f790_1 *arg2, uintptr_t *out_edx)
 {
     uint32_t t1;
     if (arg2 != 0)
@@ -22,4 +22,4 @@ L_10267fc0:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CSourceSeeking_GetTimeFormatA(a0, a1) CSourceSeeking_GetTimeFormatA((struct o_10026de0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
+#define CSourceSeeking_GetTimeFormatA(a0, a1) CSourceSeeking_GetTimeFormatA((struct o_1000f790_1 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

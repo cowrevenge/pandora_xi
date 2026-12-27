@@ -4,10 +4,11 @@
 
 void chat_parse_command_line_wrapper(uint32_t param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    XI_CALL((uintptr_t)c_10080dc0, 0x7u, (uintptr_t)param_1, (uintptr_t)((uint32_t)(*out_ecx)), (uintptr_t)((uint32_t)(*out_edx)), 2u, (uintptr_t)((uint32_t)(*out_eax)), (uintptr_t)0u);
+    XI_ENTER
+    XI_CALL_AT(0, (uintptr_t)c_10080dc0, 0x7u, (uintptr_t)param_1, (uintptr_t)((uint32_t)(*out_ecx)), (uintptr_t)((uint32_t)(*out_edx)), 2u, (uintptr_t)((uint32_t)(*out_eax)), (uintptr_t)0u);
     *out_eax = 1;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define chat_parse_command_line_wrapper(a0, a1, a2, a3, a4) chat_parse_command_line_wrapper((a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))
+#define chat_parse_command_line_wrapper(a0, a1, a2, a3, a4) (XI_SP(a1) chat_parse_command_line_wrapper((a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

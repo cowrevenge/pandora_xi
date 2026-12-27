@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "c_D3DXPlaneFromPointNormal_102d94b7.h"
 
-void c_D3DXPlaneFromPointNormal(struct o_1027abc0_0 *arg1, struct o_1001e6d0_1 *arg2, struct o_1001e6d0_1 *arg3, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
+void c_D3DXPlaneFromPointNormal(struct o_1006eb70_2 *arg1, struct o_1001e7d0_1 *arg2, struct o_1001e7d0_1 *arg3, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
 {
     double d1;
     double d4;
@@ -21,4 +21,4 @@ void c_D3DXPlaneFromPointNormal(struct o_1027abc0_0 *arg1, struct o_1001e6d0_1 *
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define c_D3DXPlaneFromPointNormal(a0, a1, a2, a3, a4, a5, a6) c_D3DXPlaneFromPointNormal((struct o_1027abc0_0 *)(uintptr_t)(a0), (struct o_1001e6d0_1 *)(uintptr_t)(a1), (struct o_1001e6d0_1 *)(uintptr_t)(a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a6))
+#define c_D3DXPlaneFromPointNormal(a0, a1, a2, a3, a4, a5, a6) c_D3DXPlaneFromPointNormal((struct o_1006eb70_2 *)(uintptr_t)(a0), (struct o_1001e7d0_1 *)(uintptr_t)(a1), (struct o_1001e7d0_1 *)(uintptr_t)(a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a6))

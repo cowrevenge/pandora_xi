@@ -4,7 +4,7 @@
 
 void KO_MapLocation_fn_10009750(uint32_t param)
 {
-    if (g_10456bf8 != 0u)
+    if (g_10456bf8 != 0)
     {
         uint32_t target = g_10329380;
         XI_CALL((uintptr_t)target, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)param);

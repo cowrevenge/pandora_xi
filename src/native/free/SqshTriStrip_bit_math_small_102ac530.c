@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "SqshTriStrip_bit_math_small_102ac530.h"
 
-void SqshTriStrip_bit_math_small(struct o_10268580_v11 *arg1, uint32_t arg2, uintptr_t *out_edx)
+void SqshTriStrip_bit_math_small(struct o_10267640_5 *arg1, uint32_t arg2, uintptr_t *out_edx)
 {
     uint32_t t1;
     if (((int32_t)arg2) >= 9)
@@ -19,4 +19,4 @@ L_102ac54b:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqshTriStrip_bit_math_small(a0, a1, a2) SqshTriStrip_bit_math_small((struct o_10268580_v11 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2))
+#define SqshTriStrip_bit_math_small(a0, a1, a2) SqshTriStrip_bit_math_small((struct o_10267640_5 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2))

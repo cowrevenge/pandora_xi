@@ -13,7 +13,7 @@ void SqshTriStrip_Init(struct o_102aa310_0 *param_1, uintptr_t *out_eax, uintptr
     param_1->f_10 = (uintptr_t)c_102aa440;
     param_1->f_2c = (uintptr_t)c_10291280;
     param_1->f_30 = (uintptr_t)c_102b30b0;
-    (SqBounds_Reset((struct o_1010a6e0_0 *)(&param_1->p_14), out_eax, &pnx_callee_ecx), (*out_eax));
+    (SqBounds_Reset((struct o_10022fd0_0 *)(&param_1->p_14), out_eax, &pnx_callee_ecx), (*out_eax));
     param_1->f_34 = 0;
     param_1->f_38 = (uintptr_t)c_102aa5a0;
     param_1->f_3c = (uintptr_t)c_102aaa80;

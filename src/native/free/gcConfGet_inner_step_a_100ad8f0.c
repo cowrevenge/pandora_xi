@@ -3,7 +3,7 @@
 #include "gcConfGet_inner_step_a_100ad8f0.h"
 #include "config_get_value_10193850.h"
 
-uint32_t gcConfGet_inner_step_a(uint32_t arg1, uint32_t arg2, uint8_t *arg3, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t gcConfGet_inner_step_a(uintptr_t arg1, uintptr_t arg2, uint8_t *arg3, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
@@ -19,7 +19,7 @@ uint32_t gcConfGet_inner_step_a(uint32_t arg1, uint32_t arg2, uint8_t *arg3, uin
         goto L_100ad933;
     }
     eax = t1;
-    ecx = (arg1 & 0xff00u) | t2;
+    ecx = ((uint32_t)arg1 & 0xff00u) | t2;
     if (((uint8_t)arg2) != 1u)
     {
         ecx = (ecx & 0xffffff00u) | ((uint8_t)arg2);
@@ -53,4 +53,4 @@ L_100ad933:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define gcConfGet_inner_step_a(a0, a1, a2, a3, a4, a5) gcConfGet_inner_step_a((a0), (a1), (uint8_t *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))
+#define gcConfGet_inner_step_a(a0, a1, a2, a3, a4, a5) gcConfGet_inner_step_a((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uint8_t *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

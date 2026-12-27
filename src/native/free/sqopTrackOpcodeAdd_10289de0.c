@@ -1,55 +1,69 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10289de0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10289de0 */
+#define XI_TYPED
 #include "sqopTrackOpcodeAdd_10289de0.h"
-#include "sq_debug_printf_102858b0.h"
 
-uint32_t sqopTrackOpcodeAdd(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+/* not converted yet: sq_debug_printf */
+#ifdef XI_JUDGE32
+#include "sq_debug_printf_102858b0.h"
+#ifdef XI_STACK
+#define sq_debug_printf(sp, a0, a2, a3, a4, ...) ((uintptr_t)(uint32_t)(sq_debug_printf)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)xi_up(xi_my + (sp), (uint32_t[]){__VA_ARGS__}, sizeof((uint32_t[]){__VA_ARGS__}) / 4), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
+#else
+#define sq_debug_printf(sp, a0, a2, a3, a4, ...) ((uintptr_t)(uint32_t)(sq_debug_printf)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
+#endif
+#else
+extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
+#define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
+#endif
+uint32_t sqopTrackOpcodeAdd(struct o_10289de0_0 *arg1, uint32_t arg2, uint32_t *arg3, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
+    XI_ENTER
+    uintptr_t pnx_callee_ecx = 0u;
+    uint32_t eax;
+    uintptr_t ecx;
+    uintptr_t t1;
+    uintptr_t t2;
+    struct o_10289de0_t3 *t3;
     uint32_t t4;
     uint32_t t5;
-    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, arg1) + (4)) < (int32_t)xi_ld32(XI_PTR(unsigned char *, arg1) + (8)))
+    if (((int32_t)arg1->f_4) < ((int32_t)arg1->f_8))
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (4));
+        eax = arg1->f_4;
         goto L_10289e02;
     }
-    eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (4));
-    ecx = xi_ld32(XI_PTR(unsigned char *, arg1) + (8));
+    eax = arg1->f_4;
+    ecx = arg1->f_8;
     *out_eax = eax;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = sq_debug_printf(0x103b96fcu, (pnx_esp - 0xcu), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+    t1 = sq_debug_printf(-12, (uintptr_t)(&g_103b96fc), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103b96fc));
     t2 = (*out_edx);
     *out_edx = t2;
     return 0xffffffffu;
-L_10289e02: ;
-    t3 = xi_ld32(XI_PTR(unsigned char *, arg1) + (12));
-    xi_st32(XI_PTR(unsigned char *, eax * 0xcu + t3), (uint32_t)(arg2));
-    if (arg3 != 0u)
+L_10289e02:;
+    t3 = arg1->f_c;
+    t3->a_0[(int32_t)eax].f_0 = arg2;
+    if (arg3 != 0)
     {
-        ecx = eax * 0xcu + t3;
+        ecx = (uintptr_t)(&t3->a_0[(int32_t)eax]);
         eax = 0u;
-        ecx = ecx + 4u;
-L_10289e1f: ;
-        t4 = xi_ld32(XI_PTR(unsigned char *, arg3 + eax * 4u));
-        xi_st32(XI_PTR(unsigned char *, ecx) + (0), (uint32_t)(t4));
-        if ((int32_t)(eax + 1u) < 2)
+        ecx = (uint32_t)ecx + 4u;
+    L_10289e1f:;
+        t4 = arg3[(int32_t)eax];
+        *((uint32_t *)ecx) = t4;
+        if (((int32_t)(eax + 1u)) < 2)
         {
             eax = eax + 1u;
-            ecx = ecx + 4u;
+            ecx = (uintptr_t)(((uint32_t *)ecx) + (1));
             goto L_10289e1f;
         }
     }
-    t5 = xi_ld32(XI_PTR(unsigned char *, arg1) + (4)) + 1u;
-    xi_st32(XI_PTR(unsigned char *, arg1) + (4), (uint32_t)(t5));
-    *out_edx = arg3;
+    t5 = arg1->f_4 + 1u;
+    arg1->f_4 = t5;
+    *out_edx = (uintptr_t)arg3;
     return t5 - 1u;
     return eax;
 }
+
+#undef sq_debug_printf
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define sqopTrackOpcodeAdd(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a4) sqopTrackOpcodeAdd((struct o_10289de0_0 *)(uintptr_t)(a0), (a1), (uint32_t *)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

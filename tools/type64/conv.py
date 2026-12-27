@@ -45,8 +45,8 @@ def f(t):
     return t
 class Obj:
     """what is known of the bytes behind one pointer. subs: the objects that start inside it (they share its bytes)"""
-    __slots__=('p','cells','idx','names','imgs','bad','subs','step','siz','al','dep','wm')
-    def __init__(s): s.p=None; s.cells={}; s.idx={}; s.names=set(); s.imgs=set(); s.bad=None; s.subs={}; s.step=0; s.siz=0; s.al=0; s.dep=0; s.wm=0
+    __slots__=('p','cells','idx','names','imgs','bad','subs','step','siz','al','dep','wm','neg','oi')
+    def __init__(s): s.p=None; s.cells={}; s.idx={}; s.names=set(); s.imgs=set(); s.bad=None; s.subs={}; s.step=0; s.siz=0; s.al=0; s.dep=0; s.wm=0; s.neg=None; s.oi=None
 def fo(o):
     while o.p is not None:
         if o.p.p is not None: o.p=o.p.p
@@ -83,7 +83,13 @@ def drain():
                 if k in a.cells: W.append((a.cells[k],v))
                 else: a.cells[k]=v
             for (o_,st_),v in b.idx.items(): ixput(a,o_,st_,v)
-            a.siz=max(a.siz,b.siz); a.al|=b.al; a.wm|=b.wm; a.dep=max(a.dep,b.dep)
+            a.siz=max(a.siz,b.siz); a.al|=b.al; a.wm|=b.wm
+            if b.oi: a.oi=(a.oi or set())|b.oi
+            for k_,q_ in (b.neg or {}).items():
+                if a.neg is None: a.neg={}
+                if k_ in a.neg: W.append((a.neg[k_],q_))
+                else: a.neg[k_]=q_
+            a.dep=max(a.dep,b.dep)
             a.step=gcd(a.step,b.step)
             for k,v in b.subs.items():
                 if k in a.subs: W.append((a.subs[k],v))
@@ -97,9 +103,19 @@ def ixo(o,off,st,new=None):
     if e is not None: return fo(e),0
     for (b,s_),e in o.idx.items():
         if s_==st and b<=off<b+st: return fo(e),off-b
+    if new is not None:                                          # another part of an array that is known
+        for (b,s_),e in o.idx.items():
+            if s_==st and (off-b)%st==0 and abs(off-b)<=64*st: return fo(e),0
+        for (b,s_),e in o.idx.items():
+            if s_!=st and b<=off<b+s_ and haswide(e):
+                x_=fo(e).idx.get((off-b,st))
+                if x_ is not None: return fo(x_),0
+                return fo(new),0                                  # two arrays in one place: not passed on, the check at the end sees it
+            if s_!=st and off<b<off+st and haswide(e) and st%s_: return fo(new),0
     if new is None:
         n=Obj(); n.siz=st; n.dep=o.dep+1
         if n.dep>6: raise No('arrays in arrays without end')
+        o.oi=(o.oi or set())|{(off,st)}
     else: n=fo(new)
     CH[0]+=1; ixput(o,off,st,n); drain(); return ixo(o,off,st)
 def ixput(o,off,st,n):
@@ -127,16 +143,16 @@ def classes(root):
         if m: cur=m.group(1);off=0;out[cur]={};continue
         if cur and ln.startswith('}'): cur=None;continue
         if cur:
-            m=re.match(r'^\s+(.+?)\s*\b(\w+)(?:\[(\d+)\])?;',ln)
-            if not m: continue
-            ty=m.group(1).strip(); n=int(m.group(3) or 1)
-            w=4 if '*' in ty else SZ.get(ty.replace('volatile ','').strip())
-            if w is None:
-                base=ty.replace('struct ','')
-                w=max([a+b*c for a,b,c,_ in out.get(base,{}).values()] or [0]); 
-                if not w: cur=None; continue
-            if not m.group(2).startswith('pad_'): out[cur][m.group(2)]=(off,w,n,ty)
-            off+=w*n
+            for m in re.finditer(r'((?:struct |const |volatile |unsigned |signed )*\w+(?: ?\*+)?)\s*\b(\w+)(?:\[(\d+)\])?;',ln):
+                ty=m.group(1).strip(); n=int(m.group(3) or 1); nm=m.group(2)
+                w=4 if '*' in ty else SZ.get(ty.replace('volatile ','').strip())
+                if w is None:
+                    base=ty.replace('struct ',''); w=max([a+b*c for a,b,c,_ in out.get(base,{}).values()] or [0])
+                    if not w: cur=None; break
+                h=re.match(r'^(?:field_0x|pad_)([0-9a-f]+)',nm)
+                if h: off=int(h.group(1),16)                     # the name says where it is, also inside a union
+                if not nm.startswith(('pad_','tail_')): out[cur][nm]=(off,w,n,ty)
+                off+=w*n
     return out
 
 class Unit: pass
@@ -209,8 +225,29 @@ def load(entries,paths,root):
         UN[e]=u; NAMES.setdefault(u.name,[]).append(e)
     return bad
 class V:
-    __slots__=('tv','c','lin','w','k','k2')   # k: 'u32','f','d','n'(narrow),'v','x'(opaque)
-    def __init__(s,tv=None,c=None,lin=None,k='u32',w=4): s.tv=tv; s.c=c; s.lin=lin; s.k=k; s.w=w; s.k2=None
+    __slots__=('tv','c','lin','w','k','k2','n')   # k: 'u32','f','d','n'(narrow),'v','x'(opaque)
+    def __init__(s,tv=None,c=None,lin=None,k='u32',w=4): s.tv=tv; s.c=c; s.lin=lin; s.k=k; s.w=w; s.k2=None; s.n=None
+def ptrw(u,n):
+    """bytes one step of this pointer expression is, 1 for a number"""
+    if isinstance(n,c_ast.ID):
+        ty=u.vars[n.name][0] if n.name in u.vars else ''
+    elif isinstance(n,c_ast.Cast): ty=re.sub(r'\s+',' ',tystr(n.to_type)).replace('const ','').replace('volatile ','').strip()
+    elif isinstance(n,c_ast.BinaryOp) and n.op in('+','-'): return ptrw(u,n.left)
+    else: return 1
+    if not ty.endswith('*'): return 1
+    ty=ty[:-1].strip()
+    if ty in('void','char'): return 1
+    if ty.endswith('*'): return 4
+    w=SZ.get(ty) or {'int':4,'unsigned int':4,'short':2,'unsigned short':2,'long':4,'unsigned long':4,'unsigned char':1,'signed char':1}.get(ty)
+    if w is None: raise No('steps of '+ty)
+    return w
+def tconst(n):
+    """a constant that lies between the functions but starts none: a table"""
+    while isinstance(n,c_ast.Cast) or isinstance(n,c_ast.FuncCall) and isinstance(n.name,c_ast.ID) and n.name.name=='__p': n=n.expr if isinstance(n,c_ast.Cast) else n.args.exprs[0]
+    if isinstance(n,c_ast.Constant) and re.match(r'^0[xX][0-9a-fA-F]+[uU]?$',n.value):
+        c=int(n.value.rstrip('uU'),16)
+        if IMG_LO<=c<TEXT_HI and c not in ENTRY: return c
+    return None
 def isimg(c): return c is not None and TEXT_HI<=c<IMG_HI
 def num(v):
     if v.tv is not None:
@@ -218,8 +255,25 @@ def num(v):
         if not t.num: t.num=1
 LD={'xi_ld8':(1,'n'),'xi_ld16':(2,'n'),'xi_ld32':(4,'u32'),'xi_ld64':(8,'q'),'xi_ldf32':(4,'f'),'xi_ldf64':(8,'d')}
 ST={'xi_st8':(1,'n'),'xi_st16':(2,'n'),'xi_st32':(4,'u32'),'xi_st64':(8,'q'),'xi_stf32':(4,'f'),'xi_stf64':(8,'d')}
+def negof(o,k):
+    """the object that starts k bytes before o: o is a part of it"""
+    if o.neg is None: o.neg={}
+    if k not in o.neg: o.neg[k]=Obj(); CH[0]+=1; REL.append((o.neg[k],k,o,'inside'))
+    return fo(o.neg[k])
+def back_(o,off,w=0):
+    """a negative offset of o as (object, offset)"""
+    if not o.step and w and id(o) not in NOSTEP and off%w==0 and not o.idx and not o.subs and o.siz<=w and set(o.cells)<={(0,w)}: o.step=w; CH[0]+=1
+    if o.step: return o,off%o.step
+    return negof(o,-off),0
+def argpos(pn):
+    m=re.match(r'^(?:arg|param_)(\d+)$',pn); return int(m.group(1)) if m else int(pn[6:],16)//4 if pn.startswith('arg_0x') else None
 def frame(u,off):
-    if off>=0: raise No('stack argument read by address')
+    if off>=0:                                                    # an argument, where the caller had put it: a local that starts with its value
+        a=off&~3; p=next((pn for pn,ty in u.params if argpos(pn)==a//4 and width_of(ty)[1]=='u32'),None) if 0<a<0x80 else None
+        if p is None: raise No('stack argument read by address')
+        if a not in u.fro: u.fro[a]=Obj(); CH[0]+=1
+        x=fo(u.fro[a]); x.siz=max(x.siz,4)
+        u.home[a]=p
     if off not in u.fro: u.fro[off]=Obj(); CH[0]+=1
     return fo(u.fro[off])
 def fixed(b): return not isinstance(b,TV)
@@ -228,19 +282,40 @@ def base_obj(lin,u=None):
     b,off,idx=lin
     if b is None: raise No('address with no base')
     if isinstance(b,int): 
-        if b+off<TEXT_HI: raise No('code read as data')
+        if b+off<TEXT_HI and not idx: raise No('code read as data')
         return img(b+off),0,idx
     if b=='F': return frame(u,off),0,idx
     return pobj(b),off,idx
+RAWT={}
+def steps(idx):
+    """the indexes of an address, the widest stride first; two of one stride are one"""
+    r=[]
+    for ix,st in idx:
+        for x in r:
+            if x[1]==st: x[0].append(ix); break
+        else: r.append(([ix],st))
+    return sorted(r,key=lambda x:-x[1])
+def chain(o,off,idx):
+    """(object, offset, stride) of the last index: the others lead to an element of an array"""
+    q=steps(idx)
+    if any(st<=0 for _i,st in q): raise No('stride')
+    for _i,st in q[:-1]: 
+        o,off=ixo(o,off,st)
+    return fo(o),off,q[-1][1]
 def cell(lin,w,k,u):
-    if not fixed(lin[0]) and (lin[1]>0x100000 or lin[1]<-0x10000 or lin[1]<0 and not lin[2]): raise No('negative offset' if -0x10000<=lin[1]<0 else 'absurd offset')
+    if not fixed(lin[0]) and (lin[1]>0x100000 or lin[1]<-0x10000 or False): raise No('absurd offset')
     o,off,idx=base_obj(lin,u)
     kk='f' if k in('f','d') else 'i'
     if idx:
-        if len(idx)>1: raise No('two indexes')
-        st=idx[0][1]
-        if w>st: raise No('stride smaller than what is read')
+        o,off,st=chain(o,off,idx)
         o,off=ixo(o,off,st)
+        if w>st:                                                 # a word out of an array of bytes: never a pointer
+            if st>2 or off: raise No('stride smaller than what is read')
+            if (0,st) not in o.cells: o.cells[(0,st)]=TV(); CH[0]+=1
+            f(o.cells[(0,st)]).num=1; u.last=(o,off); t=RAWT.get((id(o),w))
+            if t is None: t=RAWT[(id(o),w)]=TV()
+            f(t).num=1; return t
+    elif off<0: o,off=back_(o,off,w)
     elif o.step and off>=o.step: off%=o.step
     u.last=(o,off)
     t=o.cells.get((off,w))
@@ -256,10 +331,18 @@ def width_of(ty):
     w=SZ.get(ty)
     if w is None: raise No('type '+ty)
     return w,('f' if ty=='float' else 'd' if ty=='double' else 'u32' if w==4 else 'q' if w==8 else 'n')
+def pnxp(u,n):
+    """kind of what a pointer of the machine model points at, None when it is no such pointer"""
+    n=strip(n)
+    if not(isinstance(n,c_ast.ID) and n.name.startswith('pnx_') and n.name in u.vars and u.vars[n.name][0].endswith('*')): return None
+    ty=u.vars[n.name][0][:-1].strip(); return {'double':'d','float':'f'}.get(ty) or ('u32' if ty in('int','unsigned','unsigned int','uint32_t','int32_t') else 'n')
 class An:
     """one pass over one unit"""
     def __init__(s,u): s.u=u
     def run(s):
+        for a,p in s.u.home.items(): 
+            c_=fo(s.u.fro[a]).cells.get((0,4))
+            if c_ is not None and not LOCAL[0]: VED[('h',s.u.e,a)]=(ptv(s.u,p),c_)
         for d in s.u.fn.body.block_items or []: s.st(d)
     def decl(s,n):
         ty=re.sub(r'\b%s\b.*$'%n.name,'',tystr(c_ast.Decl(n.name,n.quals,n.align,n.storage,n.funcspec,n.type,None,None))).strip()
@@ -313,9 +396,9 @@ class An:
             if fixed(b) or f(b).obj is not None and (off or idx):
                 o,off,idx=base_obj(v.lin,s.u)
                 if idx:
-                    if len(idx)>1: raise No('two indexes')
-                    if not idx[0][1]: raise No('stride')
-                    e,d=ixo(o,off,idx[0][1]); return tvo(sub(e,d) if d else e)
+                    o,off,st=chain(o,off,idx); e,d=ixo(o,off,st); return tvo(sub(e,d) if d else e)
+                if off<0 and not fixed(b):
+                    o,off=back_(o,off); return tvo(sub(o,off) if off else o)
                 return tvo(sub(o,off))
             if off==0 and not idx: return b
         return v.tv
@@ -391,12 +474,12 @@ class An:
         if v.k=='s': return v
         if '*' in ty:
             if v.k=='x': return v
-            v2=V(v.tv,v.c,v.lin,'u32'); v2.k2=v.k2; return v2
+            v2=V(v.tv,v.c,v.lin,'u32'); v2.n=v.n; v2.k2=v.k2; return v2
         if ty=='void': return V(k='v')
         w,k=width_of(ty)
         if k=='u32':
             if v.k in('f','d','n','q','x','v'): return V()
-            v2=V(v.tv,v.c,v.lin,'u32'); v2.k2=v.k2; return v2
+            v2=V(v.tv,v.c,v.lin,'u32'); v2.n=v.n; v2.k2=v.k2; return v2
         if v.k=='u32': num(v)
         return V(k=k,w=w,c=v.c if k in('n','q') else None)
     def addr(s,v):
@@ -404,6 +487,9 @@ class An:
         if v.lin is None:
             if v.c is not None: raise No('constant address')
             if v.tv is not None: return (v.tv,0,[])
+            if v.n is not None and s.pick(v.n):
+                v=s.ev(v.n)
+                if v.lin is not None: return v.lin
             raise No('computed address')
         return v.lin
     def outcell(s,a):
@@ -475,6 +561,11 @@ class An:
                     d=dtv(s.u,('c',id(n),i_))
                     if not back(s,c,'*'+pn,args,vs,d,('o',id(n),i_)): VED[('o',id(n),i_)]=(otv(c,'*'+pn),d)
                     continue
+                if isout(c,i_):                                     # the callee does not say what it leaves there
+                    if s.outcell(args[i_]) is None:
+                        if v.c==0 and not v.lin: continue
+                        raise No('out cell of another kind')
+                    d=dtv(s.u,('c',id(n),i_)); f(d).cp=1; CVED[('i',id(n),i_)]=(utv(s.u,args[i_]),d); continue
                 if pn in c.track:
                     s.flow(dtv(c,('p',pn)),v,('a',id(n),i_),VED); continue
                 if v.k=='u32' and width_of(pt)[1]=='u32':
@@ -482,6 +573,7 @@ class An:
                     if '*' in pt:
                         if v.c is not None and not v.lin and v.k2!='code': continue
                         tv=s.tvof(v)
+                        if tv is None and v.n is not None and s.pick(v.n): v=s.ev(v.n); tv=s.tvof(v)
                         if tv is None: raise No('computed address passed')
                         pobj(p[1]); VED[('a',id(n),i_)]=(tv,p[1])
                     else: s.flow(p[1],v,('a',id(n),i_),VED)
@@ -508,6 +600,7 @@ class An:
         raise No('call '+nm+' (not in this set)')
     def e_UnaryOp(s,n):
         if n.op=='*' and s.u.flow.cell(n): t=utv(s.u,n); return V(t,lin=(t,0,[]))
+        if n.op=='*' and pnxp(s.u,n.expr): return V(k=pnxp(s.u,n.expr))
         if n.op=='*':
             l=s.addr(s.ev(n.expr)); ty=s.ptype(n.expr); w,k=width_of(ty); t=cell(l,w,k,s.u)
             return V(t,lin=(t,0,[])) if k=='u32' else V(k=k,w=w)
@@ -553,7 +646,10 @@ class An:
         l=s.addr(v); t=cell((l[0],l[1]+off,l[2]),w,k,s.u)
         if '*' in ft: pobj(t)
         return V(t,lin=(t,0,[])) if k=='u32' else V(k=k,w=w)
-    def e_ArrayRef(s,n): raise No('array ref')
+    def e_ArrayRef(s,n):
+        k=pnxp(s.u,n.name); s.ev(n.subscript)
+        if k is None: raise No('array ref')
+        return V(k=k)
     def e_TernaryOp(s,n):
         s.ev(n.cond); a=s.ev(n.iftrue); b=s.ev(n.iffalse)
         if a.k=='u32' and b.k=='u32':
@@ -573,6 +669,25 @@ class An:
         if n.op=='=': s.asg(l,r,('s',id(n)) if mem else None)
         else: num(l); num(r)
         return V(l.tv,lin=l.lin,k=l.k,w=l.w)
+    def terms(s,n):
+        while isinstance(n,c_ast.Cast) and (tystr(n.to_type).strip() in('uint32_t','int32_t','uintptr_t','int','unsigned int') or '*' in tystr(n.to_type)) or isinstance(n,c_ast.FuncCall) and n.name.name=='__p':
+            n=n.expr if isinstance(n,c_ast.Cast) else n.args.exprs[0]
+        if isinstance(n,c_ast.BinaryOp) and n.op=='+': return s.terms(n.left)+s.terms(n.right)
+        if isinstance(n,c_ast.BinaryOp) and n.op=='-' and s.ev(n.right).c is not None: return s.terms(n.left)
+        return [n]
+    def pick(s,n):
+        """an address that is a sum: the one term that can be the object. True when it was found"""
+        c=[]
+        for t in s.terms(n):
+            if s.scale(t) is not None or isinstance(t,c_ast.Cast): continue
+            v=s.ev(t)
+            if v.k!='u32' or v.k2 or v.c is not None or v.tv is None: continue
+            if any(f(v.tv) is f(x) for x in c): return False
+            c.append(v.tv)
+        c=[x for x in c if not f(x).num]
+        if len(c)!=1: return False
+        if f(c[0]).obj is None: pobj(c[0]); return True
+        return False
     def scale(s,n):
         """(index node, scale) of `k * x`, `x * k`, `x << k`"""
         while isinstance(n,c_ast.Cast) and tystr(n.to_type).strip() in('uint32_t','int32_t'): n=n.expr
@@ -584,6 +699,9 @@ class An:
         return None
     def e_BinaryOp(s,n):
         op=n.op; a=s.ev(n.left); b=s.ev(n.right)
+        if op=='+':                                              # a table the compiler put between the functions
+            for x,y,m in((a,b,n.left),(b,a,n.right)):
+                if tconst(m) is not None and y.c is None and y.k=='u32': x.lin=(x.c,0,[]); x.k2=None
         if a.k=='e' or b.k=='e':
             if op in('==','!=') and (a.c is not None or b.c is not None): return V()
             raise No('entry label used as a value')
@@ -615,12 +733,14 @@ class An:
             except Exception: c=None
             return V(c=c)
         if op=='+' or (op=='-' and b.c is not None):
+            pw=ptrw(s.u,n.left)
             for x,y,yn in((a,b,n.right),(b,a,n.left)):
                 if x.lin is None or x.k!='u32': continue
                 if op=='-' and x is b: break
                 if y.c is not None and not y.lin:
                     c=y.c if op=='+' else -y.c
                     if c>=0x80000000: c-=0x100000000
+                    if x is a: c*=pw
                     return V(None,lin=(x.lin[0],x.lin[1]+c,x.lin[2]))
             cand=[]
             for x,y,yn in((a,b,n.right),(b,a,n.left)):
@@ -629,18 +749,18 @@ class An:
                 if isp: cand.append((x,y,yn))
             if len(cand)==1:
                 x,y,yn=cand[0]; sc=s.scale(yn) or (yn,1)
-                num(s.ev(sc[0])); return V(None,lin=(x.lin[0],x.lin[1],x.lin[2]+[(sc[0],sc[1])]))
+                num(s.ev(sc[0])); return V(None,lin=(x.lin[0],x.lin[1],x.lin[2]+[(sc[0],sc[1]*(pw if x is a else 1))]))
             if len(cand)==2: raise No('sum of two pointers')
-            return V(None,lin=None) if (num(a),num(b)) else None
+            r=V(None,lin=None); r.n=n; return r
         if op=='-':
-            if a.tv is not None and b.tv is not None and (f(a.tv).obj or f(b.tv).obj): raise No('pointer difference')
+            if a.tv is not None and b.tv is not None and (f(a.tv).obj or f(b.tv).obj): return V()
         num(a); num(b); return V()
 def reset():
     del MLOG[:]
-    del ALLO[:]; IMGO.clear(); CLSO.clear(); KEEP.clear(); OWN.clear(); EDGE.clear(); VED.clear(); LASTO.clear(); VTS.clear(); LINK.clear(); SIG.clear(); KV.clear(); SHR.clear(); NOSTEP.clear(); CVED.clear(); NW[0]=0; ELM.clear()
+    del ALLO[:]; IMGO.clear(); CLSO.clear(); KEEP.clear(); OWN.clear(); EDGE.clear(); VED.clear(); LASTO.clear(); VTS.clear(); LINK.clear(); SIG.clear(); KV.clear(); SHR.clear(); TU.clear(); RAWT.clear(); NOSTEP.clear(); CVED.clear(); NW[0]=0; ELM.clear()
     for u in UN.values():
         u.dt={}; u.ut={}; u.ph={}
-        u.fro={}; u.fown={}
+        u.fro={}; u.fown={}; u.home={}
         for v in u.vars.values(): v[1]=TV(); del v[3:]
         for k in [k for k,v in u.vars.items() if v[2]=='local']: del u.vars[k]
         u.rtv=TV()
@@ -690,7 +810,7 @@ def extent(o):
                 CH[0]+=1
         k=id(o)
     m=max([a+w for a,w in o.cells]+[a+st for a,st in o.idx if st<=0x4000]+[0])
-    if any(a<0 for a in o.subs) or any(a<0 for a,_ in o.cells) or any(a<0 for a,_ in o.idx): o.bad='negative offset'; raise No(o.bad)
+    # what lies before the start belongs to another object: no view passes it on
     if o.step and m>o.step: NOSTEP.add(id(o)); o.step=0; CH[0]+=1        # larger than the way from one to the next: no array
     if o.step: m=o.step
     else: m=max(m,o.siz)
@@ -701,7 +821,7 @@ def ext0(o):
 def wide(t): t=f(t); return t.obj is not None or t.cp
 def wides(o):
     """[(offset, value)] of the fields that hold a pointer the game follows, [(offset, stride, element)] of the arrays that hold any"""
-    o=fo(o); return [(a,t) for (a,w),t in o.cells.items() if w==4 and f(t).obj is not None],[(a,st,x) for (a,st),x in o.idx.items() if haswide(x)]
+    o=fo(o); return [(a,t) for (a,w),t in o.cells.items() if w==4 and a>=0 and f(t).obj is not None],[(a,st,x) for (a,st),x in o.idx.items() if a>=0 and haswide(x)]
 HW={}
 def haswide(o,_a=()):
     o=fo(o)
@@ -783,6 +903,20 @@ def spreadout(m,k,e):
     r=0
     for i in range(0,min(e,64*k),k): r|=m<<i
     return r&((1<<e)-1)
+def arrbits(o):
+    """the pointers in arrays of a known length, one by one: another view may know the same bytes as single fields"""
+    m=0
+    for (b,st),e in o.idx.items():
+        if b<0 or st&3 or b&3 or not haswide(e): continue
+        e=fo(e); q=e.wm
+        for (x,w),t in e.cells.items():
+            if w==4 and not x&3 and x>=0 and wide(t): q|=1<<x
+        if not q: continue
+        nx=[x for (x,w) in o.cells if x>=b+st and ((x-b)%st,w) not in e.cells]+[x for (x,s_) in o.idx if x>=b+st and (s_!=st or (x-b)%st)]
+        n=min((min(nx)-b)//st,256) if nx else 1
+        q&=(1<<st)-1
+        for i in range(max(n,1)): m|=q<<(b+i*st)
+    return m
 MSN=[0]
 def masks():
     """where the pointers are: one bit per byte offset, brought to every object that shares the bytes"""
@@ -797,9 +931,9 @@ def masks():
             if id(o) not in O:
                 m=0
                 for (a,w),t in o.cells.items():
-                    if w==4 and not a&3 and wide(t): m|=1<<a
-                O[id(o)]=[o,o.wm|m,ext0(o),o.al]
-        if v.step and v.step!=s_.step: continue                     # its elements are an array inside s_
+                    if w==4 and a>=0 and not a&3 and wide(t): m|=1<<a
+                O[id(o)]=[o,o.wm|m|arrbits(o),ext0(o),o.al]
+        if v.step and v.step!=s_.step and (v.step&3 or v.step<8): continue      # plain bytes or words
         R.append((O[id(s_)],d,O[id(v)],s_.step))
     from collections import deque
     adj={}; q=deque(range(len(R))); inq=[True]*len(R); grow={}; n=0
@@ -842,7 +976,7 @@ def masks():
         if not o.step and e>ext0(o): o.siz=e; CH[0]+=1
         if m:
             for (a,w),t in o.cells.items():
-                if w==4 and m>>a&1 and not wide(t): f(t).cp=1; CH[0]+=1
+                if w==4 and a>=0 and m>>a&1 and not wide(t): f(t).cp=1; CH[0]+=1
 def nest(space):
     """variables of one address space, by address: one that starts inside another is a part of it"""
     own={}; run=None
@@ -921,7 +1055,7 @@ def solve(live,most=40):
         for tg,(s_,v) in list(VED.items()):
             a,b=f(s_),f(v)
             if a is b: continue
-            if CUTS and cutkey(tg) in CUTS:                          # known to join what does not belong together: checked at the end instead
+            if junk(tg) or cutkey(tg) in CUTS:                          # known to join what does not belong together: checked at the end instead
                 if a.obj is not None and b.obj is not None: CUTREL.append((a.obj,0,b.obj,tg)); continue
                 if b.obj is not None:
                     if not a.cp: a.cp=1; CH[0]+=1; NW[0]+=1
@@ -953,7 +1087,7 @@ def solve(live,most=40):
         OWN.clear(); OWN.update(nest(IMGO))
         for e in live: UN[e].fown=nest(UN[e].fro)
         for x,y in ELM.values(): REL.append((x,0,y,'element')); REL.append((y,0,x,'element'))
-        for (o,d),c in VTS.values(): REL.append((o,d,KV.setdefault(c,Obj()),('table',c)))
+        for site,((o,d),c) in VTS.items(): REL.append((o,d,KV.setdefault(c,Obj()),('table',c,site[1])))
         for c,k in KV.items():
             for e in VT[c]:
                 if e in UN and UN[e].params and ('method',c,e) not in CUTS and ('method',e) not in CUTS:
@@ -968,7 +1102,14 @@ def solve(live,most=40):
             o=fo(o)
             if id(o) in seen or not o.subs: continue
             seen.add(id(o)); ext0(o); o=fo(o)
-            for d,x in list(o.subs.items()): REL.append((o,d,x,'inside'))
+            for d,x in list(o.subs.items()):
+                if d>0: REL.append((o,d,x,'inside'))
+        seen=set()
+        for o in ALLO:
+            o=fo(o)
+            if o.neg and id(o) not in seen:
+                seen.add(id(o))
+                for d,x in o.neg.items(): REL.append((x,d,o,'inside'))
         TM.append(time.time()-T0); loops(); TM.append(time.time()-T0); done=set()
         for s_,d,v,_tg in REL:                                    # grows while it is walked
             s_,v=fo(s_),fo(v); k=(id(s_),d,id(v))
@@ -982,6 +1123,29 @@ def solve(live,most=40):
         if len(LINK)>STOPL[0]: raise SystemExit('too many links')
         if CH[0]==c0: break
     return n_
+NU={}; TU={}; LASTN=[45]
+def places():
+    for u in UN.values():
+        for n,_up in walk(u.fn.body):
+            if isinstance(n,(c_ast.Assignment,c_ast.Return)) or isinstance(n,c_ast.FuncCall) and isinstance(n.name,c_ast.ID) and (n.name.name in NAMES or n.name.name in ST): NU[id(n)]=u.e
+def whose(tg):
+    """the unit in whose text two views of one object meet, None when they meet in the data"""
+    if isinstance(tg,str): return None
+    k=tg[0]
+    if k in('s','r','w','v','o','a','i'): return NU.get(tg[1])
+    if k in('u','x'): return TU.get(tg[1])
+    if k=='h': return tg[1]
+    if k=='table': return NU.get(tg[2]) if len(tg)>2 else None
+    if k in('method','class'): return tg[2]
+    return None
+JUNK=re.compile(r'^(out_e[bcds][xip]|in_|machine_)')
+def junk(tg):
+    """what happens to lie in a register that is no argument says nothing about types: looked at only at the end"""
+    if tg[0] not in('a','i','o') or tg[1] not in SITE: return False
+    k=(SITE[tg[1]][0],tg[2]); r=JNK.get(k)
+    if r is None: r=JNK[k]=bool(JUNK.match(UN[k[0]].params[k[1]][0]))
+    return r
+JNK={}
 def cutkey(tg):
     """the function and the parameter or result a relation goes through, whatever the caller"""
     if isinstance(tg,str): return None
@@ -989,7 +1153,8 @@ def cutkey(tg):
     if k in('a','i','o','v'): return (k,SITE[tg[1]][0],tg[2] if len(tg)>2 else 'r') if tg[1] in SITE else None
     if k=='method': return ('method',tg[2])
     if k=='class': return tg
-    return None
+    e=whose(tg)
+    return ('w',k,e) if e and k!='table' else None
 def conflicts():
     """fields that are a pointer as one user sees the object and part of a smaller number as another does. Each has a way
     by which the two views were joined; what most of these ways go through is a function that serves unrelated objects"""
@@ -1003,7 +1168,7 @@ def conflicts():
             if id(o) not in O:
                 m=0
                 for (x,w),t in o.cells.items():
-                    if w==4 and not x&3 and f(t).obj is not None and (id(o),x) not in SHR: m|=1<<x
+                    if w==4 and x>=0 and not x&3 and f(t).obj is not None and (id(o),x) not in SHR: m|=1<<x
                 O[id(o)]=o; W[id(o)]=[m,[(m,None)]]
         i=len(R); R.append((a,d,b,tg)); adj.setdefault(id(a),[]).append(i); adj.setdefault(id(b),[]).append(i)
     q=deque(range(len(R))); inq=[True]*len(R)
@@ -1019,7 +1184,7 @@ def conflicts():
                     if not inq[k]: inq[k]=True; q.append(k)
     ways=[]
     for k,o in O.items():
-        nar=[(x,w) for (x,w),t in o.cells.items() if w!=4 or f(t).flt and not f(t).num and f(t).obj is None]+[(x,st) for (x,st),y in o.idx.items() if st<4]
+        nar=[(x,w) for (x,w),t in o.cells.items() if x>=0 and (w!=4 or f(t).flt and not f(t).num and f(t).obj is None)]+[(x,st) for (x,st),y in o.idx.items() if x>=0 and st<4]
         if not nar or not W[k][0]: continue
         for x,w in nar:
             hit=False
@@ -1034,6 +1199,41 @@ def conflicts():
                         cur=h[0]; bit+=h[2]
                     ways.append(way); hit=True; break
             if hit: break
+    # arrays: two of different strides over the same bytes, or one that starts where an object has its table of functions
+    F={k:{x:None for x in (o.oi or ()) if x in o.idx and x[0]>=0 and haswide(o.idx[x])} for k,o in O.items()}
+    q=deque(i for i,(a,d,b,tg) in enumerate(R) if F[id(a)] or F[id(b)]); inq=set(q)
+    while q:
+        i=q.popleft(); inq.discard(i); a,d,b,tg=R[i]; e=ext0(b); fa,fb=F[id(a)],F[id(b)]
+        ca=[((x+d,st),(b,i,(x,st))) for x,st in fb if (x+d,st) not in fa]; cb=[((x-d,st),(a,i,(x,st))) for x,st in fa if d<=x<d+e and (x-d,st) not in fb]
+        for new_,o in((ca,a),(cb,b)):
+            z=F[id(o)]
+            if new_ and len(z)<48:
+                z.update(new_)
+                for k in adj[id(o)]:
+                    if k not in inq: inq.add(k); q.append(k)
+    def way_(o,x):
+        w=set(); cur=o
+        for _i in range(400):
+            h=F[id(cur)][x]
+            if h is None: break
+            c=cutkey(R[h[1]][3])
+            if c: w.add(c)
+            cur,x=h[0],h[2]
+        return w
+    heads=set(id(fo(k)) for k in KV.values())|set(id(fo(k)) for k in CLSO.values()); na=0
+    for k,o in O.items():
+        z=sorted(F[k])
+        if not z: continue
+        w=None
+        if k in heads and z[0][0]==0: w=way_(o,z[0])
+        else:
+            for i,(x,st) in enumerate(z):
+                for x2,s2 in z[i+1:]:
+                    if x2>=x+st: break
+                    if st!=s2 and not(st%s2==0 and x2-x+s2<=st or s2%st==0 and x==x2): w=way_(o,(x,st))|way_(o,(x2,s2)); break
+                if w is not None: break
+        if w is not None: ways.append(w); na+=1
+    if VERB: print('    %d of the objects in conflict have arrays that do not fit'%na,flush=True)
     new=[]; left=[w for w in ways if w]
     while left:
         c,n=collections.Counter(x for w in left for x in w).most_common(1)[0]
@@ -1053,7 +1253,7 @@ def same_types():
     os_={id(fo(o)):fo(o) for o in os_.values() if not fo(o).bad}
     fl=lambda t:(t.num,bool(t.flt),t.cp,t.obj is not None)
     imgs=set(id(fo(o)) for o in IMGO.values())
-    cl={k:hash((tuple(sorted((a,)+fl(f(t)) for a,t in o.cells.items())),tuple(sorted(o.idx)),o.step,o.siz,o.al,o.wm,tuple(sorted(o.subs)),k if k in imgs else 0)) for k,o in os_.items()}
+    cl={k:hash((tuple(sorted((a,)+fl(f(t)) for a,t in o.cells.items())),tuple(sorted(o.idx)),o.step,o.siz,o.al,o.wm,tuple(sorted(o.subs)),k if k in imgs or o.neg else 0)) for k,o in os_.items()}
     n=0
     for _r in range(30):
         q=lambda x: cl.get(id(fo(x)),id(fo(x)))
@@ -1247,6 +1447,7 @@ EDGE={}          # place in the text -> (value, value it is copied to)
 def walk(n,up=None):
     yield n,up
     for _k,x in n.children(): yield from walk(x,n)
+def isout(u,i): return i<len(u.params) and u.params[i][0].startswith('out_') and bool(re.match(r'^uint32_t ?\*$',u.params[i][1]))
 def outname(u,i): return u.params[i][0] if i<len(u.params) else ''
 def tracks():
     """what is followed in each unit: numbers in variables and parameters, and the cells out_* point at"""
@@ -1284,10 +1485,10 @@ def tracks():
             for v,cn,i in u.pas:
                 if v not in u.track: continue
                 es=NAMES.get(cn) or []
-                if len(es)!=1 or '*'+outname(UN[es[0]],i) not in UN[es[0]].track: u.track.discard(v); moved=True
+                if len(es)!=1 or '*'+outname(UN[es[0]],i) not in UN[es[0]].track and not isout(UN[es[0]],i): u.track.discard(v); moved=True
     def callee(nm):
         es=NAMES.get(nm) or []
-        return [p if '*'+p in UN[es[0]].track else '' for p,_t in UN[es[0]].params] if len(es)==1 else None
+        return [p if '*'+p in UN[es[0]].track or isout(UN[es[0]],i) else '' for i,(p,_t) in enumerate(UN[es[0]].params)] if len(es)==1 else None
     for u in UN.values():
         u.flow=Flow(u,callee,u.track); u.rd={}; u.st={}
         for i,c in u.flow.uname.items(): u.rd.setdefault(c,[]).append(i)
@@ -1299,7 +1500,7 @@ def utv(u,n):
     if id(n) not in u.ut:
         ds=u.flow.uses.get(id(n),frozenset()); t=u.ph.get(ds)              # places the same writes reach read the same value
         if t is None:
-            t=u.ph[ds]=TV()
+            t=u.ph[ds]=TV(); TU[id(t)]=u.e
             for d in ds: (EDGE if len(ds)==1 or LOCAL[0] else VED)[('u',id(t),d)]=(dtv(u,d),t)
         u.ut[id(n)]=t
     return u.ut[id(n)]
@@ -1307,7 +1508,7 @@ def otv(u,v):
     """what the caller finds in an out cell"""
     k=('x',v)
     if k not in u.dt:
-        t=u.dt[k]=TV()
+        t=u.dt[k]=TV(); TU[id(t)]=u.e
         for d in u.flow.exit.get(v,()):
             if d!=('p',v) and (LOCAL[0] or d not in SKIP.get((u.e,v),())): VED[('x',id(t),d)]=(dtv(u,d),t)
     return u.dt[k]
@@ -1377,13 +1578,13 @@ def analyse(entries):
         n,k,new=conflicts()
         if VERB: print('    %d fields in conflict, %d of them for no function; cut: %s'%(n,k,[(c,x[0],UN[x[1]].name if x[1] in UN else x[1])+x[2:] for c,x in new][:40]),flush=True)
         if DIAG: DIAG[0](('round',q))
-        last_=q==CUTR[0]-1; CUTS.update(x for c,x in new if c>1)
+        last_=q==CUTR[0]-1; CUTS.update(x for c,x in new if c>1 or x[0]=='w')
         if CUTF: open(CUTF,'w').write(json.dumps(sorted(map(list,CUTS),key=str)))
         if not new or last_: break
         reset()
         for e in [e for e in no if e in UN]: del no[e]
         live=[e for e in entries if e in UN]
-    carry(); m=solve(live,16)
+    carry(); m=solve(live,LASTN[0])
     if VERB: print('    last: %d rounds of solving, %.0f s'%(m,time.time()-T0),flush=True)
     same_types()
     return live,no,r+1

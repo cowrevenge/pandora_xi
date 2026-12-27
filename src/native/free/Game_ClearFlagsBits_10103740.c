@@ -7,9 +7,9 @@ void Game_ClearFlagsBits(uintptr_t *out_eax)
     *out_eax = g_104e0af4;
     if (g_104e0af4 != 0)
     {
-        ((struct o_10103440_v4 *)g_104e0af4)->f_46c = (uint32_t)(((struct o_10103440_v4 *)g_104e0af4)->f_46c & 0xfffffff7);
-        ((struct o_10103440_v4 *)g_104e0af4)->f_46c = (uint32_t)(((struct o_10103440_v4 *)g_104e0af4)->f_46c & 0xfffffffb);
-        ((struct o_10103440_v4 *)g_104e0af4)->f_46c = (uint32_t)(((struct o_10103440_v4 *)g_104e0af4)->f_46c & 0xfffffffd);
+        ((struct o_10103440_v5 *)g_104e0af4)->a_44c[8] = (uint32_t)(((struct o_10103440_v5 *)g_104e0af4)->a_44c[8] & 0xfffffff7);
+        ((struct o_10103440_v5 *)g_104e0af4)->a_44c[8] = (uint32_t)(((struct o_10103440_v5 *)g_104e0af4)->a_44c[8] & 0xfffffffb);
+        ((struct o_10103440_v5 *)g_104e0af4)->a_44c[8] = (uint32_t)(((struct o_10103440_v5 *)g_104e0af4)->a_44c[8] & 0xfffffffd);
     }
     return;
 }

@@ -1,28 +1,41 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10210b30.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10210b30 */
+#define XI_TYPED
 #include "recv_0x040_shop_appraise_result_10210b30.h"
-#include "YkWndShop_Close_10210840.h"
 #include "gcShopCloseSet_100f8ac0.h"
 #include "operator_delete_10311bf0.h"
 
-void recv_0x040_shop_appraise_result(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: YkWndShop_Close */
+#ifdef XI_JUDGE32
+#include "YkWndShop_Close_10210840.h"
+#ifdef XI_STACK
+#define YkWndShop_Close(sp, a0, a2, a3, a4, a5) (YkWndShop_Close)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5))
+#else
+#define YkWndShop_Close(sp, a0, a2, a3, a4, a5) (YkWndShop_Close)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5))
+#endif
+#else
+extern void YkWndShop_Close(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#define YkWndShop_Close(sp, ...) (YkWndShop_Close)(__VA_ARGS__)
+#endif
+void recv_0x040_shop_appraise_result(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_esi = 0u;
-*out_ecx = (XI_GLOBAL(uint32_t, 0x10664508u));
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t puVar1;
-    *out_eax = (YkWndShop_Close((*out_ecx), (pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
-      puVar1 = (uint32_t)((XI_GLOBAL(uint32_t, 0x1066451cu)) + 0x14);
-      if ((int32_t)xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1066451cu))) + (20)) != 0) {
-        *out_eax = operator_delete((int32_t)xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1066451cu))) + (20)), (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx);
-        xi_st32(XI_PTR(unsigned char *, puVar1) + (0), (uint32_t)(0));
-      }
-      *out_eax = (gcShopCloseSet(out_eax), (*out_eax));
-      *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;
-/* COW_LIFTED END */
+    XI_ENTER
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    *out_ecx = g_10664508;
+    uintptr_t *puVar1;
+    *out_eax = (YkWndShop_Close(-4, (*out_ecx), out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
+    puVar1 = (uintptr_t *)(&g_1066451c->f_14);
+    if (g_1066451c->f_14 != 0)
+    {
+        *out_eax = (XI_AT(-8) operator_delete((uintptr_t)g_1066451c->f_14, out_eax, &pnx_callee_ecx));
+        *puVar1 = 0;
+    }
+    *out_eax = (gcShopCloseSet(out_eax), (uint32_t)(*out_eax));
+    *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (1 & 0xffu));
+    return;
 }
+
+#undef YkWndShop_Close
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define recv_0x040_shop_appraise_result(a0, a1, a2, a3) (XI_SP(a0) recv_0x040_shop_appraise_result((uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))

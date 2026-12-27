@@ -5,10 +5,10 @@
 void CreateSharedVertexBuffers_inner_step(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     g_10456e6c = 0;
-    g_10456e70 = g_10456d58;
-    if (g_10456d58 != 0)
+    g_10456e70 = g_10456d58.f_0;
+    if (g_10456d58.f_0 != 0)
     {
-        XI_CALL((uintptr_t)(*g_10456d58)->f_4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)in_eax);
+        XI_CALL((uintptr_t)(*g_10456d58.f_0)->f_4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)in_eax);
     }
     return;
 }

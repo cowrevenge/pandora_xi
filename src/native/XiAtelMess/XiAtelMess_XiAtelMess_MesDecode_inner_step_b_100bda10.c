@@ -1,40 +1,23 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100bda10.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100bda10 */
+#define XI_TYPED
 #include "XiAtelMess_XiAtelMess_MesDecode_inner_step_b_100bda10.h"
 #include "MeritConfirmMenuSubA_OnKey_step_reset_thunk_b_shared_step_10161250.h"
 
-uint32_t XiAtelMess_XiAtelMess_MesDecode_inner_step_b(uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx)
+uintptr_t XiAtelMess_XiAtelMess_MesDecode_inner_step_b(uintptr_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-const uint32_t obj = (XI_GLOBAL(uint32_t, 0x10578428u));
-
-    if (obj == 0u)
+    XI_ENTER
+    uintptr_t obj = g_10578428;
+    if (obj == 0)
     {
         return 0u;
     }
-
-    /*
-     * The original tail-jump preserves the stack exactly as it was on entry:
-     *   [esp]     = this function's caller's return address
-     *   [esp + 4] = the one stack argument
-     *
-     * It also sets EAX to that stack argument before jumping.  The callee may
-     * use EAX and/or the stack argument, so reproduce both.
-     */
-    const uint32_t arg = arg_0x4;
-
+    uintptr_t arg = (uint32_t)arg_0x4;
     *out_ecx = obj;
     *out_eax = arg;
-
-    arg_0x4 = (uint32_t)(arg);
-
-    /*
-     * The original does not push a new return address; it tail-jumps.  The
-     * helper call models the callee's use of its stack argument.  The early
-     * path uses ret 4, and the tail callee is treated as popping its own
-     * stack argument.
-     */
-    return MeritConfirmMenuSubA_OnKey_step_reset_thunk_b_shared_step(XI_CAST(unsigned char *, (*out_ecx)), arg, 0u, 0u, 0u, (pnx_esp - 0x8u), arg);
+    arg_0x4 = arg;
+    return (XI_AT(-8) MeritConfirmMenuSubA_OnKey_step_reset_thunk_b_shared_step((struct o_10161250_0 *)(*out_ecx), arg, 0u, 0u, 0u, arg));
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiAtelMess_XiAtelMess_MesDecode_inner_step_b(a0, a1, a2, a3) ((uint32_t)(uintptr_t)(XI_SP(a0) XiAtelMess_XiAtelMess_MesDecode_inner_step_b((uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))))

@@ -6,6 +6,7 @@
 
 uint32_t huffman_do_send_0x04E_auc(uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t eax;
     uint32_t edx;
@@ -32,7 +33,7 @@ uint32_t huffman_do_send_0x04E_auc(uint32_t in_edx, uintptr_t *out_eax, uintptr_
     ((struct o_100df8a0_v3 *)eax)->f_12 = (uint16_t)1u;
     *out_eax = eax;
     *out_edx = edx;
-    t3 = (RecvClose(eax, 0u, &pnx_callee_ecx, out_edx), 0u);
+    t3 = ((XI_AT(-12) RecvClose(eax, 0u, &pnx_callee_ecx, out_edx)), 0u);
     t4 = (uint32_t)(*out_edx);
     *out_edx = t4;
     return (t3 & 0xffffff00u) | 1u;
@@ -43,4 +44,4 @@ L_100df8db:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define huffman_do_send_0x04E_auc(a0, a1, a2, a3) huffman_do_send_0x04E_auc((a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))
+#define huffman_do_send_0x04E_auc(a0, a1, a2, a3) (XI_SP(a1) huffman_do_send_0x04E_auc((a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))

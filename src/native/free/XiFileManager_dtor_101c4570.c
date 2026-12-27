@@ -4,18 +4,19 @@
 
 void XiFileManager_dtor(struct o_101c4570_0 *self)
 {
-    struct o_101c4570_v0 *ecx;
-    struct o_101c4570_v0 *t1;
+    XI_ENTER
+    struct o_1006bba0_0 **ecx;
+    struct o_1006bba0_0 **t1;
     t1 = self->f_4;
     self->f_0 = (uintptr_t)c_10337c88;
     if (t1 != 0)
     {
         ecx = t1;
-        XI_CALL((uintptr_t)ecx->a_0[0].f_0->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
+        XI_CALL_AT(0, (uintptr_t)(*ecx)->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
         self->f_4 = 0;
     }
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiFileManager_dtor(a0, a1) XiFileManager_dtor((struct o_101c4570_0 *)(uintptr_t)(a0))
+#define XiFileManager_dtor(a0, a1) (XI_SP(a1) XiFileManager_dtor((struct o_101c4570_0 *)(uintptr_t)(a0)))

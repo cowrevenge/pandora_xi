@@ -9,7 +9,7 @@ void XiString_get_text_for_language(struct o_101567e0_0 *param_1, uintptr_t *out
         *out_eax = 0;
         return;
     }
-    *out_eax = param_1->f_18;
+    *out_eax = param_1->a_8[4];
     return;
 }
 

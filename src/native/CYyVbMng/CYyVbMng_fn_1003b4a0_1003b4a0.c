@@ -1,42 +1,44 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1003b4a0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1003b4a0 */
+#define XI_TYPED
 #include "CYyVbMng_fn_1003b4a0_1003b4a0.h"
 #include "CYyVbMng_fn_1003b4e0_1003b4e0.h"
 
-void CYyVbMng_fn_1003b4a0(struct CYyVbMng *self, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+void CYyVbMng_fn_1003b4a0(struct o_1003b430_0 *self, uint32_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t edx;
-    uint32_t t1;
+    XI_ENTER
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t eax;
+    uintptr_t edx;
+    uintptr_t t1;
     uint32_t t2;
-    self->field_0x0 = (void *)(uintptr_t)(0x1032aae0u);
-;
-    if (self == (XI_GLOBAL(uint32_t, 0x1047b978u))) goto L_1003b4ce;
-    if ((self->field_0x1c) == 0u)
+    self->f_0 = (void *)c_1032aae0;
+    if ((uintptr_t)self == (uintptr_t)g_1047b978)
     {
-        eax = (self->field_0x1c);
+        goto L_1003b4ce;
+    }
+    if (self->f_1c == 0)
+    {
+        eax = (uintptr_t)self->f_1c;
         edx = in_edx;
     }
     else
     {
-        eax = (self->field_0x1c);
-        *out_eax = eax;
+        eax = (uintptr_t)self->f_1c;
+        *out_eax = (uintptr_t)((struct o_100030c0_v5 **)eax);
         *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t1 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax) + (0))) + (8))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, eax) + (0))), (uint32_t)(uintptr_t)(eax));
-        t2 = (*out_edx);
-        self->field_0x1c = (uint32_t)(0u);
-;
+        t1 = XI_CALL_AT(0, (uintptr_t)(*((struct o_100030c0_v5 **)eax))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*((struct o_100030c0_v5 **)eax)), (uintptr_t)((struct o_100030c0_v5 **)eax));
+        t2 = (uint32_t)(*out_edx);
+        self->f_1c = 0;
         eax = t1;
         edx = t2;
     }
-    pnx_esp = pnx_sp0_src - 0x4u;
     *out_edx = edx;
-    CYyVbMng_fn_1003b4e0(0u, XI_PTRP(struct CYyVbMng *, self), eax, (uint32_t)(uintptr_t)(self), edx, in_esi, pnx_esp, &pnx_callee_esi); return;
+    CYyVbMng_fn_1003b4e0(0u, (struct o_1003b4e0_1 *)self, (struct o_1003b4d0_0 *)eax, (struct o_1003b4e0_1 *)self, (struct o_1003b4d0_0 *)edx, (struct x_CTkMyRoom2 *)in_esi, &pnx_callee_esi);
     return;
-L_1003b4ce: ;
+    return;
+L_1003b4ce:;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CYyVbMng_fn_1003b4a0(a0, a1, a2, a3, a4, a5) (XI_SP(a3) CYyVbMng_fn_1003b4a0((struct o_1003b430_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

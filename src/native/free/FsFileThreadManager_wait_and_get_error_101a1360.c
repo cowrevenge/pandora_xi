@@ -30,5 +30,8 @@ uint32_t FsFileThreadManager_wait_and_get_error(struct o_101a1360_0 *self, uintp
     return 0u;
 }
 
+#undef TextInputFiles_ReleaseSemaphoreAt4
+#undef Event_Wait
+
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define FsFileThreadManager_wait_and_get_error(a0, a1, a2, a3) FsFileThreadManager_wait_and_get_error((struct o_101a1360_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3))

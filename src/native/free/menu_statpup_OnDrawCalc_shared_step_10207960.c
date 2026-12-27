@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "menu_statpup_OnDrawCalc_shared_step_10207960.h"
 
-uintptr_t menu_statpup_OnDrawCalc_shared_step(uintptr_t arg1)
+uintptr_t menu_statpup_OnDrawCalc_shared_step(uint32_t arg1)
 {
     uint32_t eax;
     eax = 0u;
@@ -24,4 +24,4 @@ L_1020797b:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define menu_statpup_OnDrawCalc_shared_step(a0) ((uint32_t)(uintptr_t)menu_statpup_OnDrawCalc_shared_step((uintptr_t)(uintptr_t)(a0)))
+#define menu_statpup_OnDrawCalc_shared_step(a0) ((uint32_t)(uintptr_t)menu_statpup_OnDrawCalc_shared_step((a0)))

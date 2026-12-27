@@ -1,59 +1,101 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1026a3b0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1026a3b0 */
+#define XI_TYPED
 #include "CMediaType_SetFormat_1026a3b0.h"
 #include "CMediaType_AllocFormatBuffer_1026a430.h"
 
-uint32_t CMediaType_SetFormat(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_edi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uintptr_t CMediaType_SetFormat(uint32_t pnx_entry, struct o_10263de0_v3 *self, struct o_10003710_v50 *arg1, uint32_t arg2, uint32_t in_df, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, struct o_10263de0_v3 *machine_edi, uint32_t machine_esi, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x8u;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edi;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#else
+    uint32_t l_8;
+    uint32_t l_4;
+#endif
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edi;
     uint32_t edx;
-    uint32_t esi;
-    uint32_t t1;
+    uintptr_t esi;
+    uintptr_t t1;
     uint32_t t2;
-    uint32_t t3;
-    ;
+    struct o_10003710_v50 *t3;
     switch (pnx_entry)
     {
-    case 0x1026a3c2u: eax = in_eax; ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; edi = machine_edi; in_edi = xi_ld32(pnx_sp0 + (-8)); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1026a3c2;
-    case 0x1026a3c7u: eax = in_eax; ecx = (*out_ecx); edx = (*out_edx); self = XI_CAST(unsigned char *, machine_edi); in_edi = xi_ld32(pnx_sp0 + (-8)); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1026a3c7;
-    default: break;
+        case 1:
+            eax = in_eax;
+            ecx = (*out_ecx);
+            edx = (uint32_t)(*out_edx);
+            esi = machine_esi;
+            edi = (uintptr_t)machine_edi;
+            in_edi = l_8;
+            in_esi = l_4;
+            *out_edi = l_8;
+            *out_esi = l_4;
+            goto E_1026a3c2;
+        case 2:
+            eax = in_eax;
+            ecx = (*out_ecx);
+            edx = (uint32_t)(*out_edx);
+            self = machine_edi;
+            in_edi = l_8;
+            in_esi = l_4;
+            *out_edi = l_8;
+            *out_esi = l_4;
+            goto E_1026a3c7;
+        default:
+            break;
     }
-E_1026a3b0:
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t1 = (uint32_t)(uintptr_t)(CMediaType_AllocFormatBuffer(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg2, eax, in_ebx, edi, in_edx, esi, edi, esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
-    t2 = (*out_edx);
-    if (t1 != 0u)
+E_1026a3b0:;
+    t1 = (XI_AT(-16) CMediaType_AllocFormatBuffer(0u, (struct o_1026a430_1 *)self, arg2, (uint32_t)eax, in_ebx, (uint32_t)edi, in_edx, esi, (uint32_t)edi, (struct o_1026a430_1 *)esi, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t2 = (uint32_t)(*out_edx);
+    if (t1 != 0)
     {
         edx = t2;
         goto L_1026a3c7;
     }
     eax = t1;
     edx = t2;
-E_1026a3c2:
+E_1026a3c2:;
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = edx;
     return eax;
-L_1026a3c7: ;
-E_1026a3c7:
-    t3 = xi_ld32(self + (68));
-    esi = arg1;
-    edi = t3;
+L_1026a3c7:;
+E_1026a3c7:;
+    t3 = self->f_44;
+    esi = (uintptr_t)arg1;
+    edi = (uintptr_t)t3;
     ecx = arg2 >> 2u;
-    while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
+    while ((uint32_t)ecx)
+    {
+        *((uint32_t *)edi) = *((uint32_t *)esi);
+        esi = (uint32_t)esi + (in_df ? (-4) : 4u);
+        edi = (uint32_t)edi + (in_df ? (-4) : 4u);
+        ecx--;
+    }
     ecx = arg2 & 3u;
-    while (ecx) { xi_st8(XI_PTR(unsigned char *, edi) + (0), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-1 : 1u); edi += (in_df ? (uint32_t)-1 : 1u); ecx--; }
+    while ((uint32_t)ecx)
+    {
+        *((uint8_t *)edi) = (uint8_t)(*((uint8_t *)esi));
+        esi = (uint32_t)esi + (in_df ? (-1) : 1u);
+        edi = (uint32_t)edi + (in_df ? (-1) : 1u);
+        ecx--;
+    }
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = edx;
     return 1u;
     return eax;
 }
+
+#undef l_4
+#undef l_8
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CMediaType_SetFormat(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16) ((uint32_t)(uintptr_t)(XI_SP(a12) CMediaType_SetFormat(((a0) == 0x1026a3c2u ? 1u : (a0) == 0x1026a3c7u ? 2u : 0u), (struct o_10263de0_v3 *)(uintptr_t)(a1), (struct o_10003710_v50 *)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a7), (a8), (a9), (struct o_10263de0_v3 *)(uintptr_t)(a10), (a11), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16))))

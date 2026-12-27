@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "D3DXCOLOR_ctor_QAEMMMMZ_102de060.h"
 
-void D3DXCOLOR_ctor_QAEMMMMZ(struct o_10026de0_0 *param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5, uintptr_t *out_eax, uintptr_t *out_ecx)
+void D3DXCOLOR_ctor_QAEMMMMZ(struct o_1000f790_1 *param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
     *out_eax = (uintptr_t)param_1;
     *out_ecx = param_2;
@@ -14,4 +14,4 @@ void D3DXCOLOR_ctor_QAEMMMMZ(struct o_10026de0_0 *param_1, uint32_t param_2, uin
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DXCOLOR_ctor_QAEMMMMZ(a0, a1, a2, a3, a4, a5, a6) D3DXCOLOR_ctor_QAEMMMMZ((struct o_10026de0_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))
+#define D3DXCOLOR_ctor_QAEMMMMZ(a0, a1, a2, a3, a4, a5, a6) D3DXCOLOR_ctor_QAEMMMMZ((struct o_1000f790_1 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))

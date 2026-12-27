@@ -3,15 +3,9 @@
 #include "RecvAucCommon_inner_step_a_shared_step_100dfe10.h"
 #include "RecvAucCommon_inner_step_a_shared_step_a_100dfda0.h"
 #include "RecvAucCommon_inner_step_a_shared_step_inner_step_100dfef0.h"
-
-/* not converted yet: RecvAucCommon_inner_step_a_shared_step_inner_step_a */
-#ifdef XI_JUDGE32
 #include "RecvAucCommon_inner_step_a_shared_step_inner_step_a_100dfe60.h"
-#define RecvAucCommon_inner_step_a_shared_step_inner_step_a(a0, a1, a2) (RecvAucCommon_inner_step_a_shared_step_inner_step_a)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2))
-#else
-extern void RecvAucCommon_inner_step_a_shared_step_inner_step_a(uintptr_t, uintptr_t, uintptr_t);
-#endif
-void RecvAucCommon_inner_step_a_shared_step(void *self, uint32_t arg1, struct o_100dfe10_2 *arg2, uint32_t in_edi, uint32_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+
+void RecvAucCommon_inner_step_a_shared_step(struct o_1001e410_v3 *self, uint32_t arg1, struct o_100dfe10_2 *arg2, uint32_t in_edi, uint32_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t eax;
     uintptr_t ecx;
@@ -44,7 +38,7 @@ void RecvAucCommon_inner_step_a_shared_step(void *self, uint32_t arg1, struct o_
                 {
                     *out_eax = eax;
                     *out_edx = in_edx;
-                    t1 = (uint32_t)((uint32_t)(RecvAucCommon_inner_step_a_shared_step_inner_step_a((uintptr_t)self, arg1 + 0x2cc64u, eax), 0u));
+                    t1 = (uint32_t)((uint32_t)(RecvAucCommon_inner_step_a_shared_step_inner_step_a((struct o_100dfe60_0 *)self, arg1 + 0x2cc64u, (struct o_100dfe60_2 *)eax), 0u));
                     t2 = (uint32_t)(*out_ecx);
                     t3 = (uint32_t)(*out_edx);
                     *out_ecx = t2;
@@ -64,4 +58,4 @@ void RecvAucCommon_inner_step_a_shared_step(void *self, uint32_t arg1, struct o_
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define RecvAucCommon_inner_step_a_shared_step(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) RecvAucCommon_inner_step_a_shared_step((void *)(uintptr_t)(a0), (a1), (struct o_100dfe10_2 *)(uintptr_t)(a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))
+#define RecvAucCommon_inner_step_a_shared_step(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) RecvAucCommon_inner_step_a_shared_step((struct o_1001e410_v3 *)(uintptr_t)(a0), (a1), (struct o_100dfe10_2 *)(uintptr_t)(a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))

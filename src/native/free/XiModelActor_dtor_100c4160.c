@@ -1,42 +1,36 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100c4160 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100c4160.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiModelActor_dtor_100c4160.h"
 #include "CYyModel_Destructor_shared_step_b_1001d1f0.h"
 #include "XiControlActor_dtor_100a8ca0.h"
-
-/* not converted yet: XiModelActor_XiModelActor_release_resources */
-#ifdef XI_JUDGE32
 #include "XiModelActor_XiModelActor_release_resources_100c42f0.h"
-#define XiModelActor_XiModelActor_release_resources(a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19) (XiModelActor_XiModelActor_release_resources)((a0), (struct XiModelActor *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19))
-#else
-extern void XiModelActor_XiModelActor_release_resources(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#endif
-void XiModelActor_dtor(struct o_100c4160_0 *self, uintptr_t in_edi, uintptr_t in_edx, struct o_100c4160_3 *in_esi, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_edx)
+
+void XiModelActor_dtor(unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
-    uintptr_t pnx_callee_af = 0u;
-    uintptr_t pnx_callee_cf = 0u;
-    uintptr_t pnx_callee_eax = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
-    uintptr_t pnx_callee_esi = 0u;
-    uintptr_t pnx_callee_of = 0u;
-    uintptr_t pnx_callee_pf = 0u;
-    uintptr_t pnx_callee_sf = 0u;
-    uintptr_t pnx_callee_zf = 0u;
-    uintptr_t t1;
-    uintptr_t t2;
+    uint32_t pnx_callee_af = 0u;
+    uint32_t pnx_callee_cf = 0u;
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+    uint32_t pnx_callee_esi = 0u;
+    uint32_t pnx_callee_of = 0u;
+    uint32_t pnx_callee_pf = 0u;
+    uint32_t pnx_callee_sf = 0u;
+    uint32_t pnx_callee_zf = 0u;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
+uint32_t t1;
+    uint32_t t2;
     uint32_t t3;
-    uintptr_t t4;
-    self->f_0 = (struct o_n4951 *)c_10330aa0;
+    uint32_t t4;
+    xi_st32(self + (0), (uint32_t)(0x10330aa0u));
     *out_edx = in_edx;
-    t1 = (XiModelActor_XiModelActor_release_resources(0x0u, (uintptr_t)self, in_edi, (*out_edx), (uintptr_t)in_esi, in_pf, in_sf, in_zf, (uintptr_t)in_esi, &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), pnx_callee_eax);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t1 = (uint32_t)(uintptr_t)((XiModelActor_XiModelActor_release_resources(0u, (struct XiModelActor *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_edi, (*out_edx), in_esi, in_pf, in_sf, in_zf, in_esi, (pnx_esp - 0x4u), &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), pnx_callee_eax));
     t2 = (*out_edx);
-    t3 = (uint32_t)((uint32_t)(CYyModel_Destructor_shared_step_b((struct o_1001d1f0_0 *)(&self->f_77c), t2, &pnx_callee_ecx, out_edx), 0u));
+    t3 = (uint32_t)(uintptr_t)((CYyModel_Destructor_shared_step_b((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x77cu), t2, (pnx_esp - 0x4u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
     t4 = (*out_edx);
+    pnx_esp = pnx_sp0_src - 0x4u;
     *out_edx = t4;
-    XiControlActor_dtor((struct o_100a8ca0_0 *)self);
-    return;
+    XiControlActor_dtor((unsigned char *)(uintptr_t)(uintptr_t)(self), pnx_esp); return;
     return;
 }
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define XiModelActor_dtor(a0, a1, a2, a3, a4, a5, a6, a7, a8) XiModelActor_dtor((struct o_100c4160_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (struct o_100c4160_3 *)(uintptr_t)(a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a8))

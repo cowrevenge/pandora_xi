@@ -6,6 +6,7 @@
 
 uint32_t gcCacheSubmitQueryByString2_do_game_touch_globals_indirect_a(uintptr_t self, uint32_t arg2, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
     uintptr_t ebp;
@@ -40,7 +41,7 @@ uint32_t gcCacheSubmitQueryByString2_do_game_touch_globals_indirect_a(uintptr_t 
     L_100e3147:;
         *out_ecx = ecx;
         *out_edx = edx;
-        t4 = (FsReadingPages_close_wrapper(edi, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
+        t4 = ((XI_AT(-20) FsReadingPages_close_wrapper(edi, &pnx_callee_eax, out_ecx, out_edx)), pnx_callee_eax);
         t5 = (*out_ecx);
         t6 = (*out_edx);
         if (t4 == 0)
@@ -81,4 +82,4 @@ uint32_t gcCacheSubmitQueryByString2_do_game_touch_globals_indirect_a(uintptr_t 
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define gcCacheSubmitQueryByString2_do_game_touch_globals_indirect_a(a0, a1, a2, a3, a4, a5) gcCacheSubmitQueryByString2_do_game_touch_globals_indirect_a((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))
+#define gcCacheSubmitQueryByString2_do_game_touch_globals_indirect_a(a0, a1, a2, a3, a4, a5) (XI_SP(a3) gcCacheSubmitQueryByString2_do_game_touch_globals_indirect_a((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

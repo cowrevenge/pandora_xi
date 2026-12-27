@@ -5,15 +5,16 @@
 
 void main_inner_step_g(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
-    *out_eax = (uintptr_t)g_103d3c88;
+    *out_eax = g_103d3c88;
     if (g_103d3c88 != 0)
     {
-        operator_delete((*out_eax), out_eax, &pnx_callee_ecx);
+        (XI_AT(-8) operator_delete((*out_eax), out_eax, &pnx_callee_ecx));
         g_103d3c88 = 0;
     }
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define main_inner_step_g(a0, a1, a2, a3) main_inner_step_g((uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))
+#define main_inner_step_g(a0, a1, a2, a3) (XI_SP(a0) main_inner_step_g((uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))

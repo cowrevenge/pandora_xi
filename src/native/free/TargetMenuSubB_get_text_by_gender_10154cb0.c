@@ -3,9 +3,10 @@
 #include "TargetMenuSubB_get_text_by_gender_10154cb0.h"
 #include "TargetMenuSubB_wraps_Assign_cstr_102586d0.h"
 
-void TargetMenuSubB_get_text_by_gender(struct o_10154cb0_0 *self, struct x_menu_lnowin *arg1, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+void TargetMenuSubB_get_text_by_gender(struct o_10154cb0_0 *self, struct o_1011ae50_5 *arg1, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t eax;
+    XI_ENTER
+    uintptr_t eax;
     uintptr_t t1;
     uintptr_t t2;
     uintptr_t t3;
@@ -14,7 +15,7 @@ void TargetMenuSubB_get_text_by_gender(struct o_10154cb0_0 *self, struct x_menu_
     uintptr_t t6;
     uintptr_t t7;
     uintptr_t t8;
-    if (self->f_4 != 0u)
+    if (self->f_4 != 0)
     {
         eax = self->f_4;
         goto L_10154ccd;
@@ -23,7 +24,7 @@ void TargetMenuSubB_get_text_by_gender(struct o_10154cb0_0 *self, struct x_menu_
     t2 = self->f_8;
     *out_eax = t1;
     *out_edx = in_edx;
-    t3 = (TargetMenuSubB_wraps_Assign_cstr((struct o_102586d0_0 *)arg1, 0u, t2, t1, out_eax, out_edx), (*out_eax));
+    t3 = ((XI_AT(-16) TargetMenuSubB_wraps_Assign_cstr((struct o_10119d80_0 *)arg1, 0u, t2, t1, out_eax, out_edx)), (*out_eax));
     t4 = (*out_edx);
     *out_edx = t4;
     return;
@@ -32,11 +33,11 @@ L_10154ccd:;
     t6 = self->f_c;
     *out_eax = eax;
     *out_edx = t5;
-    t7 = (TargetMenuSubB_wraps_Assign_cstr((struct o_102586d0_0 *)arg1, eax, t6, t5, out_eax, out_edx), (*out_eax));
+    t7 = ((XI_AT(-16) TargetMenuSubB_wraps_Assign_cstr((struct o_10119d80_0 *)arg1, eax, t6, t5, out_eax, out_edx)), (*out_eax));
     t8 = (*out_edx);
     *out_edx = t8;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define TargetMenuSubB_get_text_by_gender(a0, a1, a2, a3, a4, a5) TargetMenuSubB_get_text_by_gender((struct o_10154cb0_0 *)(uintptr_t)(a0), (struct x_menu_lnowin *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))
+#define TargetMenuSubB_get_text_by_gender(a0, a1, a2, a3, a4, a5) (XI_SP(a3) TargetMenuSubB_get_text_by_gender((struct o_10154cb0_0 *)(uintptr_t)(a0), (struct o_1011ae50_5 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

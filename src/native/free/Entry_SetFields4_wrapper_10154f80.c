@@ -9,8 +9,8 @@ void Entry_SetFields4_wrapper(struct o_10154f60_0 *param_1, uintptr_t param_2, u
     *out_esi = (uint32_t)(*out_ecx);
     *out_eax = (uintptr_t)(&g_103d3c84);
     *out_ecx = 0u;
-    param_1->f_8 = (struct o_n4921 *)(&g_103d3c84);
-    param_1->f_c = (struct o_n4921 *)(&g_103d3c84);
+    param_1->f_8 = (struct o_n7946 *)(&g_103d3c84);
+    param_1->f_c = (struct o_n7946 *)(&g_103d3c84);
     param_1->f_4 = 0;
     param_1->f_10 = 0;
     param_1->f_0 = (uintptr_t)c_10335138;

@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "SqBounds_logic_small_1028da10.h"
 
-uint32_t SqBounds_logic_small(struct o_1010a6e0_0 *arg1, struct o_1010a6e0_0 *arg2, uintptr_t *out_edx)
+uint32_t SqBounds_logic_small(struct o_10022fd0_0 *arg1, struct o_10022fd0_0 *arg2, uintptr_t *out_edx)
 {
     uint32_t t1;
     uint32_t t2;
@@ -26,4 +26,4 @@ uint32_t SqBounds_logic_small(struct o_1010a6e0_0 *arg1, struct o_1010a6e0_0 *ar
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqBounds_logic_small(a0, a1, a2) SqBounds_logic_small((struct o_1010a6e0_0 *)(uintptr_t)(a0), (struct o_1010a6e0_0 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))
+#define SqBounds_logic_small(a0, a1, a2) SqBounds_logic_small((struct o_10022fd0_0 *)(uintptr_t)(a0), (struct o_10022fd0_0 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

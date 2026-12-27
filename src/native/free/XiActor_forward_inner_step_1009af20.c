@@ -7,8 +7,8 @@ uint32_t XiActor_forward_inner_step(struct o_1009af20_0 *self, double *pnx_st, u
     uint32_t eax;
     uint32_t loc_4;
     uint32_t t1;
-    t1 = g_10364488[(int32_t)((self->f_138 >> 0x1bu) & 0xfu)];
-    if (((int32_t)g_10364488[(int32_t)((self->f_138 >> 0x1bu) & 0xfu)]) <= 0)
+    t1 = g_10364488[(int32_t)(((uint32_t)self->f_138 >> 0x1bu) & 0xfu)];
+    if (((int32_t)g_10364488[(int32_t)(((uint32_t)self->f_138 >> 0x1bu) & 0xfu)]) <= 0)
     {
         goto L_1009af52;
     }

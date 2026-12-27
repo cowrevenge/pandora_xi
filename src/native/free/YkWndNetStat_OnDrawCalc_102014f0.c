@@ -1,27 +1,15 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102014f0 */
 #define XI_TYPED
 #include "YkWndNetStat_OnDrawCalc_102014f0.h"
+#include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
 #include "FDtXiGetGmNoticeCount_10115250.h"
+#include "YkWndNetStat_YkWndNetStat_OnDrawCalc_inner_step_102014c0.h"
 #include "YkWndNetStat_wraps_YmSePlayGetMessage_102010e0.h"
 #include "YkWndNetStat_wraps_YmSePlayGetMessage_a_102010a0.h"
 #include "gcPMsgNumberOfReceivedMail_100f6f00.h"
 #include "gcPMsgNumberOfSystemMessage_100f6f90.h"
 #include "gcPMsgNumberOfUnreadMessage_100f6f30.h"
 
-/* not converted yet: CTkInputCtrl_fn_10014cf0 */
-#ifdef XI_JUDGE32
-#include "CTkInputCtrl_fn_10014cf0_10014cf0.h"
-#define CTkInputCtrl_fn_10014cf0(a0, a1, a2, a3, a4) ((uintptr_t)(uint32_t)(CTkInputCtrl_fn_10014cf0)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (a2), (a3), (a4)))
-#else
-extern uintptr_t CTkInputCtrl_fn_10014cf0(uintptr_t, uintptr_t, double *, unsigned *, uint32_t);
-#endif
-/* not converted yet: YkWndNetStat_YkWndNetStat_OnDrawCalc_inner_step */
-#ifdef XI_JUDGE32
-#include "YkWndNetStat_YkWndNetStat_OnDrawCalc_inner_step_102014c0.h"
-#define YkWndNetStat_YkWndNetStat_OnDrawCalc_inner_step(a0, a1, a2) (YkWndNetStat_YkWndNetStat_OnDrawCalc_inner_step)((uint32_t *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2))
-#else
-extern void YkWndNetStat_YkWndNetStat_OnDrawCalc_inner_step(uintptr_t, uintptr_t, uintptr_t *);
-#endif
 /* not converted yet: free_ftol_10311c6c */
 #ifdef XI_JUDGE32
 #include "free_ftol_10311c6c_10311c6c.h"
@@ -31,6 +19,7 @@ extern uintptr_t free_ftol_10311c6c(double *, unsigned *, uint32_t, uintptr_t *)
 #endif
 void YkWndNetStat_OnDrawCalc(struct o_102014f0_0 *self, uintptr_t in_eax, uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_esi = 0u;
     double d4;
@@ -39,7 +28,7 @@ void YkWndNetStat_OnDrawCalc(struct o_102014f0_0 *self, uintptr_t in_eax, uint32
     uint32_t edi;
     uintptr_t edx;
     uint32_t loc_c;
-    uint32_t t1;
+    uintptr_t t1;
     uint32_t t10;
     uint32_t t11;
     uint32_t t12;
@@ -63,7 +52,7 @@ void YkWndNetStat_OnDrawCalc(struct o_102014f0_0 *self, uintptr_t in_eax, uint32
     uintptr_t t9;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = ((uint32_t)CTkInputCtrl_fn_10014cf0(in_eax, 0u, pnx_st, pnx_top, 0u));
+    t1 = CTkInputCtrl_fn_10014cf0(in_eax, 0u, pnx_st, pnx_top, 0u);
     t2 = (*out_ecx);
     t3 = (uint32_t)(*out_edx);
     d4 = xi_fpop(pnx_st, pnx_top);
@@ -108,7 +97,7 @@ L_10201549:;
     loc_c = 0u;
 L_1020155f:;
     *out_edx = (uint32_t)edx;
-    (YkWndNetStat_YkWndNetStat_OnDrawCalc_inner_step((uintptr_t)self, loc_c, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+    (YkWndNetStat_YkWndNetStat_OnDrawCalc_inner_step((struct o_10022270_0 *)self, loc_c, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
     t9 = (*out_ecx);
     t10 = (uint32_t)(*out_edx);
     ecx = t9;
@@ -118,14 +107,14 @@ L_10201566:;
     t11 = (gcPMsgNumberOfUnreadMessage(&pnx_callee_eax), (uint32_t)pnx_callee_eax);
     t12 = (uint32_t)(*out_edx);
     *out_edx = t12;
-    (YkWndNetStat_wraps_YmSePlayGetMessage_a((struct o_102010a0_0 *)(&self->f_1c), (uint16_t)t11, (uint32_t)edx, out_ecx, out_edx), 0u);
-    t13 = (uintptr_t)((struct o_102010a0_t3 *)(*out_ecx));
+    ((XI_AT(-16) YkWndNetStat_wraps_YmSePlayGetMessage_a((struct o_102010a0_0 *)(&self->f_1c), (uint16_t)t11, (uint32_t)edx, out_ecx, out_edx)), 0u);
+    t13 = (*out_ecx);
     t14 = (*out_edx);
     *out_edx = t14;
     t15 = (gcPMsgNumberOfReceivedMail(&pnx_callee_eax), (uint32_t)pnx_callee_eax);
     t16 = (*out_edx);
     *out_edx = t16;
-    (YkWndNetStat_wraps_YmSePlayGetMessage((struct o_102010e0_0 *)(&self->f_1c), (uint16_t)t15, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi), pnx_callee_eax);
+    ((XI_AT(-16) YkWndNetStat_wraps_YmSePlayGetMessage((struct o_102010e0_0 *)(&self->f_1c), (uint16_t)t15, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi)), pnx_callee_eax);
     t17 = (*out_ecx);
     t18 = (*out_edx);
     *out_ecx = t17;
@@ -192,5 +181,7 @@ L_102015be:;
     return;
 }
 
+#undef free_ftol_10311c6c
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndNetStat_OnDrawCalc(a0, a1, a2, a3, a4, a5, a6, a7, a8) YkWndNetStat_OnDrawCalc((struct o_102014f0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))
+#define YkWndNetStat_OnDrawCalc(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a3) YkWndNetStat_OnDrawCalc((struct o_102014f0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

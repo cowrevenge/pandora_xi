@@ -6,10 +6,10 @@ uint32_t FsBufferedLog_pager_enter(struct o_1018e760_0 *self, uintptr_t *out_ecx
 {
     uintptr_t addr = 0u;
     *out_edx = (uintptr_t)self;
-    addr = (uintptr_t)(&self->p_4);
+    addr = (uintptr_t)(&self->a_4[0]);
     for (uint32_t i = 0u; i < 0x14u; ++i)
     {
-        *((uint32_t *)addr) = 0u;
+        ((struct o_1018e760_v0 *)addr)->f_0 = 0u;
         addr = (uint32_t)addr + (4u);
     }
     *out_ecx = 0u;

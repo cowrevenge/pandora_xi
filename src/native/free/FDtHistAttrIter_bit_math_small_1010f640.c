@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "FDtHistAttrIter_bit_math_small_1010f640.h"
 
-void FDtHistAttrIter_bit_math_small(struct o_1010f640_0 *param_1, struct o_1010f600_1 *param_2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void FDtHistAttrIter_bit_math_small(struct o_1010f640_0 *param_1, struct o_1010f640_1 *param_2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     *out_eax = (uint32_t)(*out_ecx);
     *out_ecx = (uintptr_t)param_2;
@@ -21,4 +21,4 @@ void FDtHistAttrIter_bit_math_small(struct o_1010f640_0 *param_1, struct o_1010f
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FDtHistAttrIter_bit_math_small(a0, a1, a2, a3, a4) FDtHistAttrIter_bit_math_small((struct o_1010f640_0 *)(uintptr_t)(a0), (struct o_1010f600_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))
+#define FDtHistAttrIter_bit_math_small(a0, a1, a2, a3, a4) FDtHistAttrIter_bit_math_small((struct o_1010f640_0 *)(uintptr_t)(a0), (struct o_1010f640_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

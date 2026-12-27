@@ -1,14 +1,8 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101a1c60 */
 #define XI_TYPED
 #include "FsMacroContainer_fn_101a1c60_101a1c60.h"
-
-/* not converted yet: TextInputFiles_CopyMcrEntry */
-#ifdef XI_JUDGE32
 #include "TextInputFiles_CopyMcrEntry_101a1740.h"
-#define TextInputFiles_CopyMcrEntry(a0, a1, a2, a3) (TextInputFiles_CopyMcrEntry)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
-#else
-extern void TextInputFiles_CopyMcrEntry(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#endif
+
 void FsMacroContainer_fn_101a1c60(struct o_101a1c60_0 *param_1, uint32_t param_2, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     *out_eax = param_2;

@@ -17,5 +17,7 @@ void gcLogin_set_character_name(struct o_100fa150_0 *arg1, uintptr_t arg2, uintp
     return;
 }
 
+#undef fn_10312090
+
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define gcLogin_set_character_name(a0, a1, a2, a3, a4) gcLogin_set_character_name((struct o_100fa150_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

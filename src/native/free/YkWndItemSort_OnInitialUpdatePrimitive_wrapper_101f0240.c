@@ -5,7 +5,7 @@
 
 void YkWndItemSort_OnInitialUpdatePrimitive_wrapper(uint32_t param_1, uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    (YkWndItemSort_OnInitialUpdatePrimitive((struct o_101eff10_0 *)((struct o_101eff80_0 *)(*out_ecx)), (uint32_t)((uint8_t)in_eax)), 0u);
+    (YkWndItemSort_OnInitialUpdatePrimitive((struct o_101eff10_0 *)((struct x_StDancer *)(*out_ecx)), (uint32_t)((uint8_t)in_eax)), 0u);
     return;
 }
 

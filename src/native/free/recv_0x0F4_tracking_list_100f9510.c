@@ -1,33 +1,41 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100f9510.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100f9510 */
+#define XI_TYPED
 #include "recv_0x0F4_tracking_list_100f9510.h"
 
-uint32_t recv_0x0F4_tracking_list(uint32_t arg1, uint32_t arg3, uint32_t in_df, uint32_t *out_edx)
+uint32_t recv_0x0F4_tracking_list(struct o_100f9510_0 *arg1, struct o_100f9510_1 *arg3, uint32_t in_df, uintptr_t *out_edx)
 {
-uint32_t eax;
+    uint32_t eax;
     uint32_t ecx;
-    uint32_t edi;
-    uint32_t esi;
+    uintptr_t edi;
+    uintptr_t esi;
     uint32_t t1;
-
-    if ((uint16_t)xi_ld32(XI_PTR(unsigned char *, arg3) + (4)) < 0x900u)
+    if (((uint16_t)arg3->f_4) < 0x900u)
     {
-        eax = (uint16_t)xi_ld32(XI_PTR(unsigned char *, arg3) + (4));
+        eax = (uint16_t)arg3->f_4;
         goto L_100f952b;
     }
-    eax = (uint16_t)xi_ld32(XI_PTR(unsigned char *, arg3) + (4));
+    eax = (uint16_t)arg3->f_4;
     return eax & 0xffffff00u;
-L_100f952b: ;
-    if (xi_ld32(XI_PTR(unsigned char *, arg1) + (241300)) < eax)
+L_100f952b:;
+    if (arg1->f_3ae94 < eax)
     {
-        xi_st32(XI_PTR(unsigned char *, arg1) + (241300), (uint32_t)(eax + 1u));
+        arg1->f_3ae94 = (uint32_t)(eax + 1u);
     }
-    t1 = xi_ld32(XI_PTR(unsigned char *, arg3) + (4));
-    esi = arg3 + 4u;
-    edi = arg1 + (uint16_t)xi_ld32(XI_PTR(unsigned char *, arg3) + (4)) * 0x18u + 0x2d694u;
+    t1 = arg3->f_4;
+    esi = (uintptr_t)(&arg3->f_4);
+    edi = (uintptr_t)(&arg1->a_2d694[(uint16_t)arg3->f_4]);
     ecx = 6u;
-    while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
-    *out_edx = (uint16_t)t1 * 3u;
+    while (ecx)
+    {
+        *((uint32_t *)edi) = *((uint32_t *)esi);
+        esi = (uint32_t)esi + (in_df ? (-4) : 4u);
+        edi = (uint32_t)edi + (in_df ? (-4) : 4u);
+        ecx--;
+    }
+    *out_edx = ((uint16_t)t1) * 3u;
     return (t1 & 0xff00u) | 1u;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define recv_0x0F4_tracking_list(a0, a1, a2, a3) recv_0x0F4_tracking_list((struct o_100f9510_0 *)(uintptr_t)(a0), (struct o_100f9510_1 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a3))

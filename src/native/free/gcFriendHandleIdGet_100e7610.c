@@ -4,7 +4,7 @@
 
 void gcFriendHandleIdGet(struct o_100e7610_0 *param_1, uintptr_t *out_eax)
 {
-    *out_eax = (uint32_t)((uint32_t)((uint32_t)((((((uint64_t)(param_1->f_9c >> 1)) & 0xffffffffu) << 32) | (((uint64_t)((param_1->f_98 >> 1) | (param_1->f_9c << 0x1f))) & 0xffffffffu)) & 0xfffffffffff)));
+    *out_eax = (uint32_t)((uint32_t)((uint32_t)((((((uint64_t)((uint32_t)param_1->f_9c >> 1)) & 0xffffffffu) << 32) | (((uint64_t)(((uint32_t)param_1->f_98 >> 1) | ((uint32_t)param_1->f_9c << 0x1f))) & 0xffffffffu)) & 0xfffffffffff)));
     return;
 }
 

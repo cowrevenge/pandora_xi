@@ -5,13 +5,14 @@
 
 uint32_t CBaseRenderer_GetPin_eh_unwind_1(struct o_1005e140_0 *ebp, uint32_t eax, uint32_t ecx, uintptr_t *out_eax)
 {
+    XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t param = 0u;
     param = ebp->f_10;
-    *out_eax = operator_delete(param, out_eax, &pnx_callee_ecx);
+    *out_eax = (XI_AT(-8) operator_delete(param, out_eax, &pnx_callee_ecx));
     return (uint32_t)(*out_eax);
     return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CBaseRenderer_GetPin_eh_unwind_1(a0, a1, a2, a3, a4) CBaseRenderer_GetPin_eh_unwind_1((struct o_1005e140_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4))
+#define CBaseRenderer_GetPin_eh_unwind_1(a0, a1, a2, a3, a4) (XI_SP(a3) CBaseRenderer_GetPin_eh_unwind_1((struct o_1005e140_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4)))

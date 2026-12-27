@@ -1,53 +1,69 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101189e0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101189e0 */
+#define XI_TYPED
 #include "KaListBox_free_buffers_wrapper_a_step_GetDrawCtrlButton_101189e0.h"
-#include "CTkDrawCtrlButton_LocateCalc_10119ad0.h"
 #include "CTkMenuCtrlData_CTkMenuCtrlData_GetDrawCtrlButton_101181d0.h"
 
-void KaListBox_free_buffers_wrapper_a_step_GetDrawCtrlButton(unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edi)
+/* not converted yet: CTkDrawCtrlButton_LocateCalc */
+#ifdef XI_JUDGE32
+#include "CTkDrawCtrlButton_LocateCalc_10119ad0.h"
+#ifdef XI_STACK
+#define CTkDrawCtrlButton_LocateCalc(sp, a0, a1, a2, a3, a5, a6, a7, a8, a9, a10, a11, a12, ...) (CTkDrawCtrlButton_LocateCalc)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)xi_up(xi_my + (sp), (uint32_t[]){__VA_ARGS__}, sizeof((uint32_t[]){__VA_ARGS__}) / 4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (a7), (a8), (a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12))
+#else
+#define CTkDrawCtrlButton_LocateCalc(sp, a0, a1, a2, a3, a5, a6, a7, a8, a9, a10, a11, a12, ...) (CTkDrawCtrlButton_LocateCalc)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (a7), (a8), (a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12))
+#endif
+#else
+extern void CTkDrawCtrlButton_LocateCalc(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
+#define CTkDrawCtrlButton_LocateCalc(sp, ...) (CTkDrawCtrlButton_LocateCalc)(__VA_ARGS__)
+#endif
+void KaListBox_free_buffers_wrapper_a_step_GetDrawCtrlButton(struct o_101189e0_0 *self, uint32_t in_edi, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edi)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    uint32_t pnx_callee_esi = 0u;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_edx = 0u;
+    uintptr_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    if ((int16_t)xi_ld16(self + (88)) <= 0) goto L_10118a19;
+    uint32_t pnx_callee_top = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edi;
+    uintptr_t edx;
+    struct o_101189e0_v11 *t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    if (((int16_t)self->f_58) <= 0)
+    {
+        goto L_10118a19;
+    }
     edx = in_edx;
     edi = 0u;
-L_101189ec: ;
+L_101189ec:;
     *out_edi = edi;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (uint32_t)(uintptr_t)(CTkMenuCtrlData_CTkMenuCtrlData_GetDrawCtrlButton((struct CTkMenuCtrlData *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edi, eax, edi, edx, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
+    t1 = ((struct o_101189e0_v11 *)(XI_AT(-8) CTkMenuCtrlData_CTkMenuCtrlData_GetDrawCtrlButton((struct o_101181d0_0 *)self, edi, eax, edi, edx, 0u, out_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi)));
     t2 = (*out_ecx);
-    if (t1 != 0u)
+    if (t1 != 0)
     {
-        eax = t1;
+        eax = (uintptr_t)t1;
         ecx = t2;
-        t3 = (ecx & 0xffffff00u) | xi_ld8(self + (153));
-        t4 = (uint32_t)(int16_t)xi_ld16(self + (84));
-        t5 = (uint32_t)(int16_t)xi_ld16(self + (82));
-        pnx_esp = pnx_sp0_src - 0x8u;
-        (CTkDrawCtrlButton_LocateCalc(XI_CAST(unsigned char *, eax), t5, t4, t3, (pnx_esp - 0x10u), t5, t3, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx), pnx_callee_eax);
+        t3 = ((uint32_t)ecx & 0xffffff00u) | self->f_99;
+        t4 = (uint32_t)((int16_t)self->f_54);
+        t5 = (uint32_t)((int16_t)self->f_52);
+        (CTkDrawCtrlButton_LocateCalc(-24, (uintptr_t)((struct o_101189e0_v11 *)eax), t5, t4, t3, t5, t3, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, out_ecx, &pnx_callee_edx, t5, t5, t3), pnx_callee_eax);
     }
-    if ((int32_t)(edi + 1u) < (int16_t)xi_ld16(self + (88)))
+    if (((int32_t)((uint32_t)edi + 1u)) < ((int16_t)self->f_58))
     {
-        edx = (uint32_t)(int16_t)xi_ld16(self + (88));
-        edi = edi + 1u;
+        edx = (uint32_t)((int16_t)self->f_58);
+        edi = (uint32_t)edi + 1u;
         goto L_101189ec;
     }
-L_10118a19: ;
+L_10118a19:;
     *out_edi = in_edi;
     return;
 }
+
+#undef CTkDrawCtrlButton_LocateCalc
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define KaListBox_free_buffers_wrapper_a_step_GetDrawCtrlButton(a0, a1, a2, a3, a4, a5) (XI_SP(a3) KaListBox_free_buffers_wrapper_a_step_GetDrawCtrlButton((struct o_101189e0_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

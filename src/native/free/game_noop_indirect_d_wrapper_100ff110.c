@@ -1,22 +1,23 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100ff110.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100ff110 */
+#define XI_TYPED
 #include "game_noop_indirect_d_wrapper_100ff110.h"
 #include "game_noop_indirect_d_100ff100.h"
 
-void game_noop_indirect_d_wrapper(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void game_noop_indirect_d_wrapper(uint32_t param_1, uint32_t param_2, struct o_100ff110_2 *param_3, uint32_t param_4, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-*out_ecx = param_3;
-*out_eax = param_2;
-*out_edx = param_1;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
+    *out_ecx = (uintptr_t)param_3;
+    *out_eax = param_2;
+    *out_edx = param_1;
     char cVar1;
     cVar1 = (game_noop_indirect_d(), 0u);
-      if ((cVar1 == '\0') || (1 < param_4)) {
-        *out_eax = (uint32_t)(0); return;
-      }
-      *out_eax = (uint32_t)(xi_ld32(XI_PTR(unsigned char *, (*out_ecx) + 4 + param_4 * 4))); return;
-/* COW_LIFTED END */
+    if ((cVar1 == '\0') || (1 < param_4))
+    {
+        *out_eax = 0;
+        return;
+    }
+    *out_eax = ((struct o_100ff110_2 *)(*out_ecx))->a_4[(int32_t)param_4];
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define game_noop_indirect_d_wrapper(a0, a1, a2, a3, a4, a5, a6) game_noop_indirect_d_wrapper((a0), (a1), (struct o_100ff110_2 *)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))

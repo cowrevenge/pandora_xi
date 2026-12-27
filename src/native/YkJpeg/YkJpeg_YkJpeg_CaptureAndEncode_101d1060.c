@@ -8,14 +8,15 @@
 
 uint32_t YkJpeg_YkJpeg_CaptureAndEncode(void *self, struct x_YkJpeg *arg1, uint32_t arg2, uintptr_t arg3, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uintptr_t eax;
+    XI_ENTER
+    uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
     uint32_t edx;
     uintptr_t esi;
     uintptr_t t1;
-    uintptr_t t10;
-    uintptr_t t2;
+    uint32_t t10;
+    uint32_t t2;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
@@ -25,10 +26,10 @@ uint32_t YkJpeg_YkJpeg_CaptureAndEncode(void *self, struct x_YkJpeg *arg1, uint3
     uintptr_t t9;
     t1 = (arg2 * (uint32_t)arg3) * 4u;
     *out_eax = t1;
-    t2 = Allocator_Generic(XI_ROOM(t1), out_eax, out_ecx, out_edx);
+    t2 = (uint32_t)(XI_AT(-16) Allocator_Generic(XI_ROOM(t1), out_eax, out_ecx, out_edx));
     t3 = (uint32_t)(*out_ecx);
     t4 = (uint32_t)(*out_edx);
-    if (t2 == 0)
+    if (t2 == 0u)
     {
         eax = t2;
         ebx = in_ebx & 0xffffff00u;
@@ -41,21 +42,21 @@ uint32_t YkJpeg_YkJpeg_CaptureAndEncode(void *self, struct x_YkJpeg *arg1, uint3
         esi = t2;
         *out_eax = eax;
         *out_edx = edx;
-        t5 = YkCommon_BeginCapture(0u, esi, arg2, arg3, in_edi, (struct o_101cb770_5 *)esi, out_eax);
+        t5 = (XI_AT(-24) YkCommon_BeginCapture(0u, esi, arg2, arg3, in_edi, esi, out_eax));
         t6 = (uint32_t)(*out_edx);
         *out_ebx = in_ebx & 0xffffff00u;
         *out_edx = t6;
-        t7 = YkJpeg_YkJpeg_EncodeChecked(arg1, arg2, arg3, esi, 0x5au, 0u, 0u, 0u, 0u, ebx, in_edi, 0u, 0u, 0u, 0u, out_eax, out_edx);
+        t7 = (XI_AT(-40) YkJpeg_YkJpeg_EncodeChecked(arg1, arg2, arg3, esi, 0x5au, 0u, 0u, 0u, 0u, ebx, in_edi, 0u, 0u, 0u, 0u, out_eax, out_edx));
         t8 = (uint32_t)(*out_ecx);
         t9 = (*out_edx);
-        t10 = operator_delete(esi, out_eax, out_ecx);
+        t10 = (uint32_t)(XI_AT(-28) operator_delete(esi, out_eax, out_ecx));
         eax = t10;
         ebx = (in_ebx & 0xffffff00u) | (t7 == 0u);
     }
     *out_ebx = in_ebx;
-    return ((uint32_t)eax & 0xffffff00u) | ((uint8_t)ebx);
-    return (uint32_t)eax;
+    return (eax & 0xffffff00u) | ((uint8_t)ebx);
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkJpeg_YkJpeg_CaptureAndEncode(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) YkJpeg_YkJpeg_CaptureAndEncode((void *)(uintptr_t)(a0), (struct x_YkJpeg *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12))
+#define YkJpeg_YkJpeg_CaptureAndEncode(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) (XI_SP(a8) YkJpeg_YkJpeg_CaptureAndEncode((void *)(uintptr_t)(a0), (struct x_YkJpeg *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12)))

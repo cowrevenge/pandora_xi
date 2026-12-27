@@ -2,16 +2,11 @@
 #define XI_TYPED
 #include "perror_fragment_wrapper_g_1026d751.h"
 #include "perror_fragment_10316dab.h"
-
-/* not converted yet: perror_fragment_wrapper_l */
-#ifdef XI_JUDGE32
 #include "perror_fragment_wrapper_l_1026d62d.h"
-#define perror_fragment_wrapper_l(a0, a1, a2, a3, a4, a5, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) (perror_fragment_wrapper_l)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17))
-#else
-extern void perror_fragment_wrapper_l(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#endif
+
 void perror_fragment_wrapper_g(uint32_t param_1, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t pnx_callee_af = 0u;
     uintptr_t pnx_callee_cf = 0u;
     uintptr_t pnx_callee_ebp = 0u;
@@ -22,10 +17,10 @@ void perror_fragment_wrapper_g(uint32_t param_1, uint32_t in_esi, uintptr_t *out
     uintptr_t pnx_callee_sf = 0u;
     uintptr_t pnx_callee_zf = 0u;
     *out_eax = param_1;
-    *out_eax = (perror_fragment_wrapper_l(0x0u, 0u, param_1 + 0x20, (*out_edx), in_esi, in_esi, &pnx_callee_af, &pnx_callee_cf, out_eax, &pnx_callee_ebp, &pnx_callee_ecx, out_edx, &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), (*out_eax));
+    *out_eax = ((XI_AT(-8) perror_fragment_wrapper_l(0u, 0, param_1 + 0x20, (*out_edx), in_esi, in_esi, &pnx_callee_af, &pnx_callee_cf, out_eax, &pnx_callee_ebp, &pnx_callee_ecx, out_edx, &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf)), (*out_eax));
     *out_eax = (perror_fragment(0u), 0u);
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define perror_fragment_wrapper_g(a0, a1, a2, a3, a4, a5) perror_fragment_wrapper_g((a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))
+#define perror_fragment_wrapper_g(a0, a1, a2, a3, a4, a5) (XI_SP(a2) perror_fragment_wrapper_g((a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

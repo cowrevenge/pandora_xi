@@ -1,82 +1,90 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102ed7fc.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102ed7fc */
+#define XI_TYPED
 #include "D3DX_jpeg_finish_output_102ed7fc.h"
 
-uint32_t D3DX_jpeg_finish_output(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t D3DX_jpeg_finish_output(void *self, struct o_102ed7fc_1 *arg1, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
+    XI_ENTER
+    uintptr_t eax;
+    uintptr_t ecx;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-    uint32_t t4;
+    uintptr_t t4;
     uint32_t t5;
-    if (xi_ld32(XI_PTR(unsigned char *, arg1) + (16)) == 0xcdu)
+    if (arg1->f_10 == 0xcdu)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (16));
+        eax = arg1->f_10;
         goto L_102ed812;
     }
-    eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (16));
-    if (eax != 0xceu) goto L_102ed82b;
-L_102ed812: ;
-    if (xi_ld8(XI_PTR(unsigned char *, arg1) + (64)) == 0u) goto L_102ed82b;
-    *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (380))) + (4))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)));
-    t1 = (*out_edx);
-    xi_st32(XI_PTR(unsigned char *, arg1) + (16), (uint32_t)(0xd0u));
-    edx = t1;
-L_102ed848: ;
-    ecx = arg1;
-L_102ed85f: ;
-    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, arg1) + (124)) <= (int32_t)xi_ld32(XI_PTR(unsigned char *, arg1) + (132))) goto L_102ed84b;
-    eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (124));
-L_102ed86a: ;
-    xi_st32(XI_PTR(unsigned char *, arg1) + (16), (uint32_t)(0xcfu));
-    *out_edx = edx;
-    return (eax & 0xffffff00u) | 1u;
-L_102ed82b: ;
-    if (eax == 0xd0u)
+    eax = arg1->f_10;
+    if (((uint32_t)eax) != 0xceu)
     {
-    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
+        goto L_102ed82b;
+    }
+L_102ed812:;
+    if (arg1->f_40 == 0u)
+    {
+        goto L_102ed82b;
+    }
+    *out_edx = in_edx;
+    XI_CALL_AT(0, (uintptr_t)arg1->f_17c->f_4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)self);
+    t1 = (uint32_t)(*out_edx);
+    arg1->f_10 = 0xd0u;
+    edx = t1;
+L_102ed848:;
+    ecx = (uintptr_t)arg1;
+L_102ed85f:;
+    if (((int32_t)arg1->f_7c) <= ((int32_t)arg1->f_84))
+    {
+        goto L_102ed84b;
+    }
+    eax = arg1->f_7c;
+L_102ed86a:;
+    arg1->f_10 = 0xcfu;
+    *out_edx = edx;
+    return ((uint32_t)eax & 0xffffff00u) | 1u;
+L_102ed82b:;
+    if (((uint32_t)eax) == 0xd0u)
+    {
+        ecx = (uintptr_t)self;
         edx = in_edx;
         goto L_102ed85f;
     }
-    xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (0))) + (20), (uint32_t)(0x12u));
-    t2 = xi_ld32(XI_PTR(unsigned char *, arg1) + (16));
-    xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (0))) + (24), (uint32_t)(t2));
+    arg1->f_0->f_14 = 0x12u;
+    t2 = arg1->f_10;
+    arg1->f_0->f_18 = t2;
     *out_edx = in_edx;
-    pnx_esp = pnx_sp0_src - 0x8u;
-    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (0))) + (0))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t2));
-    t3 = (*out_edx);
+    XI_CALL_AT(-8, (uintptr_t)arg1->f_0->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t2);
+    t3 = (uint32_t)(*out_edx);
     edx = t3;
     goto L_102ed848;
-L_102ed84b: ;
-    if (xi_ld8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (396))) + (17)) != 0u)
+L_102ed84b:;
+    if (((struct o_102ed4ce_v55 *)arg1->f_18c)->f_11 != 0u)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (396));
+        eax = arg1->f_18c;
         goto L_102ed86a;
     }
-    eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (396));
+    eax = arg1->f_18c;
     *out_eax = eax;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x8u;
-    t4 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, eax) + (0))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(ecx));
-    t5 = (*out_edx);
-    if (t4 == 0u)
+    t4 = XI_CALL_AT(-8, (uintptr_t)((struct o_102ed4ce_v55 *)eax)->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)ecx);
+    t5 = (uint32_t)(*out_edx);
+    if (t4 == 0)
     {
         eax = t4;
         edx = t5;
         goto L_102ed875;
     }
-    ecx = arg1;
+    ecx = (uintptr_t)arg1;
     edx = t5;
     goto L_102ed85f;
-L_102ed875: ;
+L_102ed875:;
     *out_edx = edx;
-    return eax & 0xffffff00u;
-    return eax;
+    return (uint32_t)eax & 0xffffff00u;
+    return (uint32_t)eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define D3DX_jpeg_finish_output(a0, a1, a2, a3, a4, a5) (XI_SP(a3) D3DX_jpeg_finish_output((void *)(uintptr_t)(a0), (struct o_102ed7fc_1 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

@@ -4,5 +4,5 @@
 #include "objects64.h"
 void fn_103128b2(uintptr_t param_1, uintptr_t *out_ecx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define fn_103128b2(a0, a1, a2) fn_103128b2((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2))
+#define fn_103128b2(a0, a1, a2) (XI_SP(a1) fn_103128b2((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2)))
 #endif

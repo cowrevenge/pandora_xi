@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void recv_0x067_pet_sync_inner_step_c(struct o_100f96e0_v2 *target, uint32_t value);
+void recv_0x067_pet_sync_inner_step_c(struct o_100f9740_0 *target, uint32_t value);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define recv_0x067_pet_sync_inner_step_c(a0, a1) recv_0x067_pet_sync_inner_step_c((struct o_100f96e0_v2 *)(uintptr_t)(a0), (a1))
+#define recv_0x067_pet_sync_inner_step_c(a0, a1) recv_0x067_pet_sync_inner_step_c((struct o_100f9740_0 *)(uintptr_t)(a0), (a1))
 #endif

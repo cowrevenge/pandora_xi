@@ -4,6 +4,7 @@
 
 uint32_t recv_0x08E_trust_ascension_points(struct o_100e5140_0 *arg1, uint32_t arg3, uint32_t in_df, uintptr_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t eax;
     uint32_t ecx;
     uintptr_t edi;
@@ -50,7 +51,7 @@ uint32_t recv_0x08E_trust_ascension_points(struct o_100e5140_0 *arg1, uint32_t a
             eax = t1;
             *out_eax = eax;
             *out_edx = in_edx;
-            t2 = XI_CALL((uintptr_t)eax, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)ecx);
+            t2 = XI_CALL_AT(0, (uintptr_t)eax, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)ecx);
             t3 = (uint32_t)(*out_edx);
             eax = t2;
             edx = t3;
@@ -63,4 +64,4 @@ uint32_t recv_0x08E_trust_ascension_points(struct o_100e5140_0 *arg1, uint32_t a
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define recv_0x08E_trust_ascension_points(a0, a1, a2, a3, a4, a5, a6, a7) recv_0x08E_trust_ascension_points((struct o_100e5140_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))
+#define recv_0x08E_trust_ascension_points(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a5) recv_0x08E_trust_ascension_points((struct o_100e5140_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

@@ -4,6 +4,7 @@
 
 uint32_t game_do_OnDrawPrimitive_shared_step_c_shared_step_inner_step_b(uint32_t arg4, uintptr_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uintptr_t *out_eax)
 {
+    XI_ENTER
     uintptr_t eax;
     uintptr_t t1;
     uintptr_t t2;
@@ -12,7 +13,7 @@ uint32_t game_do_OnDrawPrimitive_shared_step_c_shared_step_inner_step_b(uint32_t
         goto L_100eab4f;
     }
     *out_eax = in_eax;
-    t1 = XI_CALL((uintptr_t)g_104ca3f8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 6u, (uintptr_t)arg1, (uintptr_t)7u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u);
+    t1 = XI_CALL_AT(0, (uintptr_t)g_104ca3f8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 6u, (uintptr_t)arg1, (uintptr_t)7u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u);
     return ((uint32_t)t1 & 0xffffff00u) | 1u;
 L_100eab4f:;
     if (arg5 == 0)
@@ -28,7 +29,7 @@ L_100eab4f:;
         else
         {
             *out_eax = arg2;
-            t2 = XI_CALL((uintptr_t)g_104ca3f8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 6u, (uintptr_t)arg1, (uintptr_t)arg1, (uintptr_t)arg2, (uintptr_t)arg3, (uintptr_t)arg4, (uintptr_t)arg5);
+            t2 = XI_CALL_AT(0, (uintptr_t)g_104ca3f8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 6u, (uintptr_t)arg1, (uintptr_t)arg1, (uintptr_t)arg2, (uintptr_t)arg3, (uintptr_t)arg4, (uintptr_t)arg5);
             eax = t2;
         }
     }
@@ -37,4 +38,4 @@ L_100eab4f:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define game_do_OnDrawPrimitive_shared_step_c_shared_step_inner_step_b(a0, a1, a2, a3, a4, a5, a6, a7) game_do_OnDrawPrimitive_shared_step_c_shared_step_inner_step_b((a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7))
+#define game_do_OnDrawPrimitive_shared_step_c_shared_step_inner_step_b(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a6) game_do_OnDrawPrimitive_shared_step_c_shared_step_inner_step_b((a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7)))

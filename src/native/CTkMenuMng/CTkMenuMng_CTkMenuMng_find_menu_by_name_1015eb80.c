@@ -1,36 +1,77 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1015eb80.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1015eb80 */
+#define XI_TYPED
 #include "CTkMenuMng_CTkMenuMng_find_menu_by_name_1015eb80.h"
-#include "CTkMenuCtrlData_GetDrawCtrlFrame_10118220.h"
-#include "CTkMenuMng_GetMenuCtrlData_1015dc10.h"
-#include "CTkMenuMng_make_menu_key_10160760.h"
 
-void CTkMenuMng_CTkMenuMng_find_menu_by_name(struct CTkMenuMng *self, uint32_t arg1, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edx)
+/* not converted yet: CTkMenuCtrlData_GetDrawCtrlFrame */
+#ifdef XI_JUDGE32
+#include "CTkMenuCtrlData_GetDrawCtrlFrame_10118220.h"
+#ifdef XI_STACK
+#define CTkMenuCtrlData_GetDrawCtrlFrame(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, a11) ((uintptr_t)(uint32_t)(CTkMenuCtrlData_GetDrawCtrlFrame)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11)))
+#else
+#define CTkMenuCtrlData_GetDrawCtrlFrame(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, a11) ((uintptr_t)(uint32_t)(CTkMenuCtrlData_GetDrawCtrlFrame)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11)))
+#endif
+#else
+extern uintptr_t CTkMenuCtrlData_GetDrawCtrlFrame(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#define CTkMenuCtrlData_GetDrawCtrlFrame(sp, ...) (CTkMenuCtrlData_GetDrawCtrlFrame)(__VA_ARGS__)
+#endif
+/* not converted yet: CTkMenuMng_GetMenuCtrlData */
+#ifdef XI_JUDGE32
+#include "CTkMenuMng_GetMenuCtrlData_1015dc10.h"
+#ifdef XI_STACK
+#define CTkMenuMng_GetMenuCtrlData(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, a11, a12) ((uintptr_t)(uint32_t)(CTkMenuMng_GetMenuCtrlData)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12)))
+#else
+#define CTkMenuMng_GetMenuCtrlData(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, a11, a12) ((uintptr_t)(uint32_t)(CTkMenuMng_GetMenuCtrlData)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12)))
+#endif
+#else
+extern uintptr_t CTkMenuMng_GetMenuCtrlData(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#define CTkMenuMng_GetMenuCtrlData(sp, ...) (CTkMenuMng_GetMenuCtrlData)(__VA_ARGS__)
+#endif
+/* not converted yet: CTkMenuMng_make_menu_key */
+#ifdef XI_JUDGE32
+#include "CTkMenuMng_make_menu_key_10160760.h"
+#ifdef XI_STACK
+#define CTkMenuMng_make_menu_key(sp, a0, a1, a2, a3, a4, a6, a7) (CTkMenuMng_make_menu_key)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7))
+#else
+#define CTkMenuMng_make_menu_key(sp, a0, a1, a2, a3, a4, a6, a7) (CTkMenuMng_make_menu_key)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7))
+#endif
+#else
+extern void CTkMenuMng_make_menu_key(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+#define CTkMenuMng_make_menu_key(sp, ...) (CTkMenuMng_make_menu_key)(__VA_ARGS__)
+#endif
+void CTkMenuMng_CTkMenuMng_find_menu_by_name(struct o_1015e910_0 *self, uintptr_t *arg1, uintptr_t in_esi, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ebp = 0u;
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x2cu;
-uint32_t eax;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-;
-    xi_st32(pnx_sp0 + (-36), (uint32_t)(in_esi));
-    xi_st32(pnx_sp0 + (-40), (uint32_t)(arg1));
-    xi_st32(pnx_sp0 + (-44), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-32))));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x30u);
-    (CTkMenuMng_make_menu_key(XI_PTRP(unsigned char *, self), (uint32_t)(pnx_sp0_src + (uint32_t)(-32)), arg1, 0u, arg1, (pnx_esp - 0xcu), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
-    xi_st32(pnx_sp0 + (-40), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-32))));
-    *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-32));
-    t1 = CTkMenuMng_GetMenuCtrlData(XI_PTRP(unsigned char *, self), (uint32_t)(pnx_sp0_src + (uint32_t)(-32)), eax, 0u, 0u, edx, in_esi, (pnx_esp - 0x8u), &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    XI_ENTER
+#ifdef XI_STACK
+#define l_2c (*(uintptr_t *)(uintptr_t)(xi_my + (-44)))
+#define l_28 (*(uintptr_t *)(uintptr_t)(xi_my + (-40)))
+#define l_24 (*(uintptr_t *)(uintptr_t)(xi_my + (-36)))
+#define l_20 (*(struct o_100631b0_v20 *)(uintptr_t)(xi_my + (-32)))
+#else
+    uintptr_t l_2c;
+    uintptr_t l_28;
+    uintptr_t l_24;
+    struct o_100631b0_v20 l_20;
+#endif
+    uintptr_t pnx_callee_ebp = 0u;
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t eax;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t2;
+    struct o_1015eb80_t3 *t3;
+    uintptr_t t4;
+    l_24 = in_esi;
+    l_28 = (uintptr_t)arg1;
+    l_2c = (uintptr_t)(&l_20);
+    (CTkMenuMng_make_menu_key(36, (uintptr_t)self, (uintptr_t)(&l_20), (uintptr_t)arg1, 0u, (uintptr_t)arg1, &pnx_callee_ecx, out_edx), 0u);
+    l_28 = (uintptr_t)(&l_20);
+    *out_edx = (uintptr_t)(&l_20);
+    t1 = CTkMenuMng_GetMenuCtrlData(40, (uintptr_t)self, (uintptr_t)(&l_20), eax, 0u, 0u, edx, in_esi, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     t2 = (*out_edx);
-    if (t1 == 0u)
+    if (t1 == 0)
     {
         eax = t1;
         edx = t2;
@@ -40,22 +81,32 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x30u);
         eax = t1;
         edx = t2;
         *out_edx = edx;
-        pnx_esp = pnx_sp0_src - 0x24u;
-        t3 = CTkMenuCtrlData_GetDrawCtrlFrame(XI_CAST(unsigned char *, eax), eax, eax, 0u, 0u, 0u, in_esi, (pnx_esp - 0x4u), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
+        t3 = ((struct o_1015eb80_t3 *)CTkMenuCtrlData_GetDrawCtrlFrame(-40, eax, eax, eax, 0u, 0u, 0u, in_esi, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi));
         t4 = (*out_edx);
-        if (t3 == 0u)
+        if (t3 == 0)
         {
-            eax = t3;
+            eax = (uintptr_t)t3;
             edx = t4;
         }
         else
         {
-            eax = t3;
+            eax = (uintptr_t)t3;
             edx = t4;
-            xi_st8(XI_PTR(unsigned char *, eax) + (68), (uint8_t)(3u));
-            xi_st32(XI_PTR(unsigned char *, eax) + (72), (uint32_t)(0x14u));
+            ((struct o_1015eb80_t3 *)eax)->f_44 = (uint8_t)3u;
+            ((struct o_1015eb80_t3 *)eax)->f_48 = 0x14u;
         }
     }
     *out_edx = edx;
     return;
 }
+
+#undef CTkMenuCtrlData_GetDrawCtrlFrame
+#undef CTkMenuMng_GetMenuCtrlData
+#undef CTkMenuMng_make_menu_key
+#undef l_20
+#undef l_24
+#undef l_28
+#undef l_2c
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkMenuMng_CTkMenuMng_find_menu_by_name(a0, a1, a2, a3, a4) (XI_SP(a3) CTkMenuMng_CTkMenuMng_find_menu_by_name((struct o_1015e910_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4)))

@@ -10,7 +10,7 @@
 #else
 extern void YkMyroom_fn_100f1080(uintptr_t *);
 #endif
-uint32_t MogLayout1Menu_item_is_placeable_furniture(struct o_101f2da0_2 *arg1, struct o_101e2a40_1 *arg2, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t MogLayout1Menu_item_is_placeable_furniture(struct o_101dcc50_2 *arg1, struct o_101e2a40_1 *arg2, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uint32_t eax;
     uintptr_t ecx;
@@ -73,5 +73,7 @@ L_101f42cf:;
     return eax;
 }
 
+#undef YkMyroom_fn_100f1080
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define MogLayout1Menu_item_is_placeable_furniture(a0, a1, a2, a3, a4, a5, a6) MogLayout1Menu_item_is_placeable_furniture((struct o_101f2da0_2 *)(uintptr_t)(a0), (struct o_101e2a40_1 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))
+#define MogLayout1Menu_item_is_placeable_furniture(a0, a1, a2, a3, a4, a5, a6) MogLayout1Menu_item_is_placeable_furniture((struct o_101dcc50_2 *)(uintptr_t)(a0), (struct o_101e2a40_1 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))

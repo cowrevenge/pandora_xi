@@ -8,12 +8,18 @@
 /* not converted yet: fn_10313cef */
 #ifdef XI_JUDGE32
 #include "fn_10313cef_10313cef.h"
-#define fn_10313cef(a0, a1, a2, a3, a4, a5, a7, a8, a9, ...) ((uintptr_t)(uint32_t)(fn_10313cef)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
+#ifdef XI_STACK
+#define fn_10313cef(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9, ...) ((uintptr_t)(uint32_t)(fn_10313cef)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)xi_up(xi_my + (sp), (uint32_t[]){__VA_ARGS__}, sizeof((uint32_t[]){__VA_ARGS__}) / 4), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
+#else
+#define fn_10313cef(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9, ...) ((uintptr_t)(uint32_t)(fn_10313cef)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
+#endif
 #else
 extern uintptr_t fn_10313cef(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
+#define fn_10313cef(sp, ...) (fn_10313cef)(__VA_ARGS__)
 #endif
 uint32_t script_open_source_file(struct o_10065e00_0 *self, uintptr_t arg1, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t ebp;
     uintptr_t ebx;
@@ -32,7 +38,7 @@ uint32_t script_open_source_file(struct o_10065e00_0 *self, uintptr_t arg1, uint
     uint32_t t9;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = (fn_1031201e(arg1, (uintptr_t)(&g_1034f7fc), out_eax, out_ecx, out_edx), 0u);
+    t1 = ((XI_AT(-24) fn_1031201e(arg1, (uintptr_t)(&g_1034f7fc), out_eax, out_ecx, out_edx)), 0u);
     t2 = (uint32_t)(*out_ecx);
     t3 = (*out_edx);
     if (t1 != 0u)
@@ -44,7 +50,7 @@ uint32_t script_open_source_file(struct o_10065e00_0 *self, uintptr_t arg1, uint
     }
     ecx = t2;
     edx = t3;
-    t4 = ((uint32_t)fn_10313cef(ecx, (uintptr_t)(&g_10353bfc), ebx, edi, edx, esi, out_eax, out_ecx, out_edx, (uintptr_t)(&g_10353bfc)));
+    t4 = ((uint32_t)fn_10313cef(-12, ecx, (uintptr_t)(&g_10353bfc), ebx, edi, edx, esi, out_eax, out_ecx, out_edx, (uintptr_t)(&g_10353bfc)));
     t5 = (uint32_t)(*out_edx);
     *out_edx = t5;
     return t4 & 0xffffff00u;
@@ -61,7 +67,7 @@ L_10065e3a:;
         esi = 0x8000u;
     }
     *out_ecx = ecx;
-    *out_eax = (fn_103122d6((uintptr_t)(&((struct o_10065e00_v22 *)edi)->p_c), esi, 1u, ebp, ebx, (uintptr_t)((struct o_10065e00_v22 *)edi), esi, out_eax, out_ecx, out_edx), 0u);
+    *out_eax = ((XI_AT(-40) fn_103122d6((uintptr_t)(&((struct o_10065e00_v22 *)edi)->p_c), esi, 1u, ebp, ebx, (uintptr_t)((struct o_10065e00_v22 *)edi), esi, out_eax, out_ecx, out_edx)), 0u);
     t6 = (*out_ecx);
     t7 = (uint32_t)(*out_edx);
     if (ebx != esi)
@@ -76,7 +82,7 @@ L_10065e3a:;
     edx = t7;
     edi = (uintptr_t)((struct o_10065e00_v22 *)edi)->f_8;
     *out_edi = edi;
-    t8 = (uint32_t)fn_10311f70((void *)(*out_ecx), (struct o_10311f70_1 *)ebp, edi, edx, out_eax, out_ecx, &pnx_callee_edi, out_edx);
+    t8 = (uint32_t)(XI_AT(-24) fn_10311f70((void *)(*out_ecx), (struct o_10311f70_1 *)ebp, edi, edx, out_eax, out_ecx, &pnx_callee_edi, out_edx));
     t9 = (uint32_t)(*out_edx);
     *out_edi = in_edi;
     *out_edx = t9;
@@ -84,5 +90,7 @@ L_10065e3a:;
     return 0u;
 }
 
+#undef fn_10313cef
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define script_open_source_file(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) script_open_source_file((struct o_10065e00_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11))
+#define script_open_source_file(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a7) script_open_source_file((struct o_10065e00_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))

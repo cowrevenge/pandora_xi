@@ -1,105 +1,123 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10294420.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10294420 */
+#define XI_TYPED
 #include "sqmoFrameChannel_in_file_sqmoFrameChannel_10294420.h"
-#include "sq_debug_printf_102858b0.h"
 #include "sqmoFrameChannel_GetFramePtr_102943d0.h"
 
-uint32_t sqmoFrameChannel_in_file_sqmoFrameChannel(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: sq_debug_printf */
+#ifdef XI_JUDGE32
+#include "sq_debug_printf_102858b0.h"
+#ifdef XI_STACK
+#define sq_debug_printf(sp, a0, a2, a3, a4, ...) ((uintptr_t)(uint32_t)(sq_debug_printf)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)xi_up(xi_my + (sp), (uint32_t[]){__VA_ARGS__}, sizeof((uint32_t[]){__VA_ARGS__}) / 4), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
+#else
+#define sq_debug_printf(sp, a0, a2, a3, a4, ...) ((uintptr_t)(uint32_t)(sq_debug_printf)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
+#endif
+#else
+extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
+#define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
+#endif
+uintptr_t sqmoFrameChannel_in_file_sqmoFrameChannel(void *self, struct o_10294420_1 *arg1, uintptr_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t t1;
-    uint32_t t10;
-    uint32_t t11;
-    uint32_t t12;
-    uint32_t t13;
-    uint32_t t14;
-    uint32_t t15;
-    uint32_t t16;
-    uint32_t t17;
-    uint32_t t18;
-    uint32_t t19;
-    uint32_t t2;
-    uint32_t t20;
-    uint32_t t21;
-    uint32_t t22;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
-    uint32_t t9;
-    if ((int32_t)arg3 >= 0) goto L_10294452;
+    XI_ENTER
+    uintptr_t t1;
+    uintptr_t t10;
+    float *t11;
+    uintptr_t t12;
+    uintptr_t t13;
+    uintptr_t t14;
+    uintptr_t t15;
+    uintptr_t t16;
+    uintptr_t t17;
+    uintptr_t t18;
+    uintptr_t t19;
+    uintptr_t t2;
+    uintptr_t t20;
+    uintptr_t t21;
+    uintptr_t t22;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    uintptr_t t6;
+    uintptr_t t7;
+    uintptr_t t8;
+    uintptr_t t9;
+    if (((int32_t)arg3) >= 0)
+    {
+        goto L_10294452;
+    }
     *out_eax = in_eax;
-    *out_ecx = (uint32_t)(uintptr_t)(self);
+    *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = sq_debug_printf(0x103b379cu, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t1 = sq_debug_printf(-12, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     *out_edx = t3;
-    pnx_esp = pnx_sp0_src - 0x8u;
-    t4 = sq_debug_printf(0x103bb604u, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t4 = sq_debug_printf(-20, (uintptr_t)(&g_103bb604), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103bb604));
     t5 = (*out_edx);
     *out_edx = t5;
-    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(float, 0x103295d8u)));
+    xi_fpush(pnx_st, pnx_top, (double)g_103295d8);
     return t4;
-L_10294452: ;
-    if ((int32_t)arg2 >= 0) goto L_10294483;
+L_10294452:;
+    if (((int32_t)arg2) >= 0)
+    {
+        goto L_10294483;
+    }
     *out_eax = in_eax;
     *out_ecx = arg2;
     *out_edx = in_edx;
-    pnx_esp = pnx_sp0_src - 0xcu;
-    t6 = sq_debug_printf(0x103b379cu, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t6 = sq_debug_printf(-24, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
     t7 = (*out_ecx);
     t8 = (*out_edx);
     *out_edx = t8;
-    pnx_esp = pnx_sp0_src - 0x8u;
-    t9 = sq_debug_printf(0x103bb5f4u, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t9 = sq_debug_printf(-20, (uintptr_t)(&g_103bb5f4), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103bb5f4));
     t10 = (*out_edx);
     *out_edx = t10;
-    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(float, 0x103295d8u)));
+    xi_fpush(pnx_st, pnx_top, (double)g_103295d8);
     return t9;
-L_10294483: ;
-    if ((int32_t)arg2 >= (int32_t)xi_ld32(XI_PTR(unsigned char *, arg1) + (36))) goto L_102944c9;
-    if ((int32_t)arg3 >= (int32_t)xi_ld32(XI_PTR(unsigned char *, arg1) + (28))) goto L_102944a0;
+L_10294483:;
+    if (((int32_t)arg2) >= ((int32_t)arg1->f_24))
+    {
+        goto L_102944c9;
+    }
+    if (((int32_t)arg3) >= ((int32_t)arg1->f_1c))
+    {
+        goto L_102944a0;
+    }
     *out_edx = in_edx;
-    pnx_esp = pnx_sp0_src - 0xcu;
-    t11 = (sqmoFrameChannel_GetFramePtr(XI_CAST(uint32_t *, arg1), arg2, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t11 = ((XI_AT(-24) sqmoFrameChannel_GetFramePtr((struct o_102943d0_0 *)arg1, arg2, out_eax, out_ecx, out_edx)), ((float *)(*out_eax)));
     t12 = (*out_edx);
     *out_edx = t12;
-    xi_fpush(pnx_st, pnx_top, (double)xi_ldf32(XI_PTR(unsigned char *, arg3 * 4u + t11)));
-    return t11;
-L_102944a0: ;
-    *out_eax = arg1;
+    xi_fpush(pnx_st, pnx_top, (double)t11[(int32_t)arg3]);
+    return (uintptr_t)t11;
+L_102944a0:;
+    *out_eax = (uintptr_t)arg1;
     *out_ecx = arg2;
     *out_edx = in_edx;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    t13 = sq_debug_printf(0x103b379cu, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t13 = sq_debug_printf(-16, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
     t14 = (*out_ecx);
     t15 = (*out_edx);
     *out_edx = t15;
-    pnx_esp = pnx_sp0_src - 0x8u;
-    t16 = sq_debug_printf(0x103bb444u, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t16 = sq_debug_printf(-20, (uintptr_t)(&g_103bb444), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103bb444));
     t17 = (*out_edx);
     *out_edx = t17;
-    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(float, 0x103295d8u)));
+    xi_fpush(pnx_st, pnx_top, (double)g_103295d8);
     return t16;
-L_102944c9: ;
-    *out_eax = arg1;
+L_102944c9:;
+    *out_eax = (uintptr_t)arg1;
     *out_ecx = arg2;
     *out_edx = in_edx;
-    pnx_esp = pnx_sp0_src - 0xcu;
-    t18 = sq_debug_printf(0x103b379cu, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t18 = sq_debug_printf(-24, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
     t19 = (*out_ecx);
     t20 = (*out_edx);
     *out_edx = t20;
-    pnx_esp = pnx_sp0_src - 0x8u;
-    t21 = sq_debug_printf(0x103bb430u, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t21 = sq_debug_printf(-20, (uintptr_t)(&g_103bb430), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103bb430));
     t22 = (*out_edx);
     *out_edx = t22;
-    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(float, 0x103295d8u)));
+    xi_fpush(pnx_st, pnx_top, (double)g_103295d8);
     return t21;
     return 0u;
 }
+
+#undef sq_debug_printf
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define sqmoFrameChannel_in_file_sqmoFrameChannel(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) ((uint32_t)(uintptr_t)(XI_SP(a6) sqmoFrameChannel_in_file_sqmoFrameChannel((void *)(uintptr_t)(a0), (struct o_10294420_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (a5), (a7), (a8), (a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12))))

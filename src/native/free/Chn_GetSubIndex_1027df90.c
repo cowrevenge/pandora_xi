@@ -5,9 +5,9 @@
 void Chn_GetSubIndex(struct o_1027df90_0 *param_1, uintptr_t *out_eax)
 {
     struct o_1027df90_v0 *piVar1;
-    uint32_t iVar2;
+    uintptr_t iVar2;
     iVar2 = -1;
-    piVar1 = param_1->f_b4;
+    piVar1 = param_1->a_0[0].f_b4;
     if (piVar1 != 0)
     {
         if ((piVar1->f_0 != 0x50001) && (piVar1->f_0 != 0x50003))

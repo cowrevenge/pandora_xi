@@ -1,25 +1,27 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10161540.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10161540 */
+#define XI_TYPED
 #include "CTkMenuMng_ActiveDrawMenu_P15CTkMenuCtrlDatac_10161540.h"
 
-uint32_t CTkMenuMng_ActiveDrawMenu_P15CTkMenuCtrlDatac(unsigned char *self, uint32_t arg1, uint32_t in_eax)
+uintptr_t CTkMenuMng_ActiveDrawMenu_P15CTkMenuCtrlDatac(struct o_10161540_0 *self, uintptr_t arg1, uintptr_t in_eax)
 {
-uint32_t eax;
-    uint32_t ecx;
-
-    if (xi_ld32(self + (32)) == 0u)
+    uintptr_t eax;
+    uint16_t *ecx;
+    if (self->f_20 == 0)
     {
         eax = in_eax;
         goto L_1016155d;
     }
-    ecx = xi_ld32(self + (32));
-    if ((uint16_t)arg1 >= 0x100u)
+    ecx = self->f_20;
+    if (((uint16_t)arg1) >= 0x100u)
     {
         eax = arg1;
         goto L_1016155d;
     }
-    return xi_ld16(XI_PTR(unsigned char *, ecx + (uint16_t)arg1 * 2u));
-L_1016155d: ;
-    return eax & 0xffff0000u;
+    return ecx[(uint16_t)arg1];
+L_1016155d:;
+    return (uint32_t)eax & 0xffff0000u;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkMenuMng_ActiveDrawMenu_P15CTkMenuCtrlDatac(a0, a1, a2) ((uint32_t)(uintptr_t)CTkMenuMng_ActiveDrawMenu_P15CTkMenuCtrlDatac((struct o_10161540_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2)))

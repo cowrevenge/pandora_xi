@@ -1,6 +1,7 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1011b910 */
 #define XI_TYPED
 #include "CTkMenuData_menu_frames_1011b910.h"
+#include "fn_10312980_10312980.h"
 
 /* not converted yet: YkMyroom_SetJobChange */
 #ifdef XI_JUDGE32
@@ -8,13 +9,6 @@
 #define YkMyroom_SetJobChange(a0) ((uintptr_t)(uint32_t)(YkMyroom_SetJobChange)((uint32_t)(uintptr_t)(a0)))
 #else
 extern uintptr_t YkMyroom_SetJobChange(uintptr_t);
-#endif
-/* not converted yet: fn_10312980 */
-#ifdef XI_JUDGE32
-#include "fn_10312980_10312980.h"
-#define fn_10312980(a0, a1, a2, a3) ((uintptr_t)(uint32_t)(fn_10312980)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3)))
-#else
-extern uintptr_t fn_10312980(uintptr_t, uintptr_t, uintptr_t, uintptr_t);
 #endif
 void CTkMenuData_menu_frames(struct o_1011b910_0 *self, struct o_1011b910_1 *arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edi, uint32_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
@@ -61,7 +55,7 @@ void CTkMenuData_menu_frames(struct o_1011b910_0 *self, struct o_1011b910_1 *arg
     self->f_c = t4;
     *out_ecx = (uintptr_t)self;
     *out_edx = t3;
-    t5 = ((uint32_t)fn_10312980((uintptr_t)self, (uintptr_t)(&g_1036c1e4), 0xeu, 0u));
+    t5 = (uint32_t)fn_10312980((struct x_menu_conf1 *)self, (void *)(&g_1036c1e4), 0xeu, 0u);
     t6 = (*out_ecx);
     t7 = (uint32_t)(*out_edx);
     if (t5 != 0u)
@@ -87,7 +81,7 @@ void CTkMenuData_menu_frames(struct o_1011b910_0 *self, struct o_1011b910_1 *arg
     }
     *out_ecx = ecx;
     *out_edx = edx;
-    t12 = ((uint32_t)fn_10312980((uintptr_t)self, (uintptr_t)(&g_1036c1d4), 0xeu, 0u));
+    t12 = (uint32_t)fn_10312980((struct x_menu_conf1 *)self, (void *)(&g_1036c1d4), 0xeu, 0u);
     t13 = (*out_ecx);
     t14 = (uint32_t)(*out_edx);
     if (t12 != 0u)
@@ -112,7 +106,7 @@ void CTkMenuData_menu_frames(struct o_1011b910_0 *self, struct o_1011b910_1 *arg
     }
     *out_ecx = ecx;
     *out_edx = edx;
-    t19 = ((uint32_t)fn_10312980((uintptr_t)self, (uintptr_t)(&g_1036c1c4), 0xfu, 0u));
+    t19 = (uint32_t)fn_10312980((struct x_menu_conf1 *)self, (void *)(&g_1036c1c4), 0xfu, 0u);
     t20 = (*out_ecx);
     t21 = (uint32_t)(*out_edx);
     if (t19 != 0u)
@@ -137,7 +131,7 @@ void CTkMenuData_menu_frames(struct o_1011b910_0 *self, struct o_1011b910_1 *arg
     }
     *out_ecx = ecx;
     *out_edx = edx;
-    t26 = ((uint32_t)fn_10312980((uintptr_t)self, (uintptr_t)(&g_1036c1b0), 0x10u, 0u));
+    t26 = (uint32_t)fn_10312980((struct x_menu_conf1 *)self, (void *)(&g_1036c1b0), 0x10u, 0u);
     t27 = (*out_ecx);
     t28 = (uint32_t)(*out_edx);
     if (t26 != 0u)
@@ -164,6 +158,8 @@ void CTkMenuData_menu_frames(struct o_1011b910_0 *self, struct o_1011b910_1 *arg
     self->f_22 = (uint16_t)((uint16_t)arg3);
     return;
 }
+
+#undef YkMyroom_SetJobChange
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define CTkMenuData_menu_frames(a0, a1, a2, a3, a4, a5, a6, a7, a8) CTkMenuData_menu_frames((struct o_1011b910_0 *)(uintptr_t)(a0), (struct o_1011b910_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))

@@ -1,42 +1,61 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10019550.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10019550 */
+#define XI_TYPED
 #include "CXiTimerLow_CXiTimerLow_GetFrameRate_10019550.h"
 
-void CXiTimerLow_CXiTimerLow_GetFrameRate(uint32_t pnx_entry, struct CXiTimerLow *self, uint32_t in_eax, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx, uint32_t *out_esi)
+void CXiTimerLow_CXiTimerLow_GetFrameRate(uint32_t pnx_entry, struct o_10019550_1 *self, uint32_t in_eax, uint32_t in_esi, struct o_10019550_1 *machine_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0xcu;
-double d2;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
+#else
+    uint32_t l_c;
+#endif
+    double d2;
     uint32_t eax;
     uint32_t edx;
-    uint32_t t1;
-    ;
+    uintptr_t t1;
     switch (pnx_entry)
     {
-    case 0x10019568u: eax = in_eax; edx = (*out_edx); self = XI_CAST(struct CXiTimerLow *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-12)); *out_esi = xi_ld32(pnx_sp0 + (-12)); goto E_10019568;
-    case 0x1001956du: eax = in_eax; edx = (*out_edx); self = XI_CAST(struct CXiTimerLow *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-12)); *out_esi = xi_ld32(pnx_sp0 + (-12)); goto E_1001956d;
-    default: break;
+        case 1:
+            eax = in_eax;
+            edx = (uint32_t)(*out_edx);
+            self = machine_esi;
+            in_esi = l_c;
+            *out_esi = l_c;
+            goto E_10019568;
+        case 2:
+            eax = in_eax;
+            edx = (uint32_t)(*out_edx);
+            self = machine_esi;
+            in_esi = l_c;
+            *out_esi = l_c;
+            goto E_1001956d;
+        default:
+            break;
     }
-E_10019550:
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0xcu);
-    t1 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329400u)), 0x10u, 0u, 0u, 0u, 0u);   /* winmm.dll!timeGetTime */
-    if (t1 - (self->field_0x1c) != (self->field_0xc))
+E_10019550:;
+    t1 = XI_CALL_AT(-12, (uintptr_t)g_10329400, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
+    if ((uint32_t)t1 - self->f_1c != self->f_c)
     {
-        eax = t1 - (self->field_0x1c) - (self->field_0xc);
-        edx = (self->field_0x1c);
+        eax = ((uint32_t)t1 - self->f_1c) - (uint32_t)self->f_c;
+        edx = self->f_1c;
     }
     else
     {
-        edx = (self->field_0x1c);
-E_10019568:
+        edx = self->f_1c;
+    E_10019568:;
         eax = 1u;
     }
-E_1001956d:
-    d2 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x10329cd8u)) / (double)(int64_t)cow_i64(eax, 0u));
-    self->field_0x4 = (float)((float)d2);
-;
+E_1001956d:;
+    d2 = xi_fr(pnx_fcw, ((double)g_10329cd8) / ((double)((int64_t)cow_i64(eax, 0u))));
+    self->f_4 = (float)((float)d2);
     *out_esi = in_esi;
     *out_edx = edx;
     xi_fpush(pnx_st, pnx_top, d2);
     return;
 }
+
+#undef l_c
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CXiTimerLow_CXiTimerLow_GetFrameRate(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a5) CXiTimerLow_CXiTimerLow_GetFrameRate(((a0) == 0x10019568u ? 1u : (a0) == 0x1001956du ? 2u : 0u), (struct o_10019550_1 *)(uintptr_t)(a1), (a2), (a3), (struct o_10019550_1 *)(uintptr_t)(a4), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))

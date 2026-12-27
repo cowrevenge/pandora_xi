@@ -1,20 +1,19 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1026d159.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1026d159 */
+#define XI_TYPED
 #include "ntTcpClient_shared_step_c_1026d159.h"
 
-uint32_t ntTcpClient_shared_step_c(uint32_t arg1, uint32_t arg2)
+uint32_t ntTcpClient_shared_step_c(struct o_1026d159_0 *arg1, uintptr_t *arg2)
 {
-uint32_t eax;
+    uint32_t eax;
     uint32_t loc_8;
     uint32_t t1;
-    uint32_t t2;
-
-    t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (16388));
-    if (t1 != xi_ld32(XI_PTR(unsigned char *, arg1) + (16384)))
+    uintptr_t t2;
+    t1 = arg1->f_4004;
+    if (t1 != arg1->f_4000)
     {
         loc_8 = t1;
-        t2 = arg1 + loc_8 * 0x10u;
-        xi_st32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)(t2));
+        t2 = (uintptr_t)(&arg1->a_0[(int32_t)loc_8]);
+        *arg2 = t2;
         eax = 0u;
     }
     else
@@ -25,3 +24,6 @@ uint32_t eax;
     return eax;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define ntTcpClient_shared_step_c(a0, a1) ntTcpClient_shared_step_c((struct o_1026d159_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

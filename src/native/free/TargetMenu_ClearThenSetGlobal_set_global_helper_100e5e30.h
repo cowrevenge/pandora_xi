@@ -2,4 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void TargetMenu_ClearThenSetGlobal_set_global_helper(uint32_t param_1);
+void TargetMenu_ClearThenSetGlobal_set_global_helper(uintptr_t param_1);
+#ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
+#define TargetMenu_ClearThenSetGlobal_set_global_helper(a0) TargetMenu_ClearThenSetGlobal_set_global_helper((uintptr_t)(uintptr_t)(a0))
+#endif

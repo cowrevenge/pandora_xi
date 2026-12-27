@@ -8,7 +8,7 @@ void FDtSendReportX_step_reset_member_for_FDtHistPathIter_dtor_inner_step(struct
     *out_ecx = (uintptr_t)param_2;
     uintptr_t uVar1;
     param_1->f_0 = (uintptr_t)c_10332e94;
-    param_1->f_4 = (uintptr_t)(&param_2->p_24);
+    param_1->f_4 = (uintptr_t)(&param_2->f_24);
     uVar1 = param_2->f_34;
     param_1->f_0 = (uintptr_t)c_10332e98;
     param_1->f_8 = uVar1;

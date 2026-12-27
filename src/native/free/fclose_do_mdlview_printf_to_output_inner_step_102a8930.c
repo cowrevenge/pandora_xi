@@ -1,37 +1,39 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102a8930.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102a8930 */
+#define XI_TYPED
 #include "fclose_do_mdlview_printf_to_output_inner_step_102a8930.h"
 
-void fclose_do_mdlview_printf_to_output_inner_step(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edi)
+void fclose_do_mdlview_printf_to_output_inner_step(uintptr_t self, struct o_10065250_v108 *arg1, uint32_t arg2, uint32_t in_edi)
 {
-uint32_t eax;
+    uintptr_t eax;
     uint32_t ebp;
-    uint32_t ecx;
+    uintptr_t ecx;
     uint32_t edi;
-    uint32_t esi;
+    uintptr_t esi;
     uint32_t t1;
     uint32_t t2;
-
     if (arg2 != 0u)
     {
-        eax = arg1;
-    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
+        eax = (uintptr_t)arg1;
+        ecx = self;
         ebp = arg2;
-        esi = arg1;
+        esi = (uintptr_t)arg1;
         edi = in_edi;
-L_102a8941: ;
-        t1 = xi_ld8(XI_PTR(unsigned char *, eax) + (0));
-        t2 = xi_ld8(XI_PTR(unsigned char *, eax) + (1));
-        xi_st16(XI_PTR(unsigned char *, esi) + (0), (uint16_t)((uint16_t)(t1 << 8u | t2)));
+    L_102a8941:;
+        t1 = ((struct o_10065910_v9 *)eax)->f_0;
+        t2 = ((struct o_10065910_v9 *)eax)->f_1;
+        *((uint16_t *)esi) = (uint16_t)((uint16_t)((t1 << 8u) | t2));
         if (ebp != 1u)
         {
-            eax = eax + 2u;
-            ecx = (ecx & 0xffff0000u) | t1;
+            eax = (uintptr_t)((((struct o_10065910_v9 *)eax) + (1)));
+            ecx = ((uint32_t)ecx & 0xffff0000u) | t1;
             ebp = ebp - 1u;
-            esi = esi + 2u;
+            esi = (uintptr_t)(((uint16_t *)esi) + (1));
             edi = (edi & 0xffff0000u) | t2;
             goto L_102a8941;
         }
     }
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define fclose_do_mdlview_printf_to_output_inner_step(a0, a1, a2, a3) fclose_do_mdlview_printf_to_output_inner_step((uintptr_t)(uintptr_t)(a0), (struct o_10065250_v108 *)(uintptr_t)(a1), (a2), (a3))

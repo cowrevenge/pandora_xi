@@ -4,5 +4,5 @@
 #include "objects64.h"
 void D3DX_jpeg_free_small(uintptr_t param1, uintptr_t param2, uintptr_t *out_ecx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define D3DX_jpeg_free_small(a0, a1, a2, a3) D3DX_jpeg_free_small((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3))
+#define D3DX_jpeg_free_small(a0, a1, a2, a3) (XI_SP(a2) D3DX_jpeg_free_small((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3)))
 #endif

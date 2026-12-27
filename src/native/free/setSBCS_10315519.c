@@ -1,34 +1,27 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10315519.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10315519 */
+#define XI_TYPED
 #include "setSBCS_10315519.h"
 
-void setSBCS(uint32_t *out_eax)
+void setSBCS(uintptr_t *out_eax)
 {
-*out_eax = (uint32_t)(0u);
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    uint32_t puVar2;
-    puVar2 = 0x109f9560u;
-      for (iVar1 = 0x40; iVar1 != 0; iVar1 = iVar1 + -1) {
-        xi_st32(XI_PTR(unsigned char *, puVar2) + (0), (uint32_t)(0));
-        puVar2 = puVar2 + 4u * (uint32_t)(1);
-      }
-      xi_st8(XI_PTR(unsigned char *, puVar2) + (0), (uint8_t)(0));
-      XI_GLOBAL(uint32_t, 0x109f9440u) = (uint32_t)(0);
-;
-      XI_GLOBAL(uint32_t, 0x109f945cu) = (uint32_t)(0);
-;
-      XI_GLOBAL(uint32_t, 0x109f9664u) = (uint32_t)(0);
-;
-      XI_GLOBAL(uint32_t, 0x109f9450u) = (uint32_t)(0);
-;
-      XI_GLOBAL(uint32_t, 0x109f9454u) = (uint32_t)(0);
-;
-      XI_GLOBAL(uint32_t, 0x109f9458u) = (uint32_t)(0);
-;
-      return;
-/* COW_LIFTED END */
+    *out_eax = 0u;
+    uint32_t iVar1;
+    uintptr_t puVar2;
+    puVar2 = (uintptr_t)(&g_109f9560);
+    for (iVar1 = 0x40; iVar1 != 0; iVar1 = iVar1 + (-1))
+    {
+        ((struct o_10315519_v2 *)puVar2)->f_0_4 = 0;
+        puVar2 = (uintptr_t)((((struct o_10315519_v2 *)puVar2) + (1)));
+    }
+    ((struct o_10315519_v2 *)puVar2)->f_0_1 = (uint8_t)0;
+    g_109f9440 = 0;
+    g_109f945c = 0;
+    g_109f9664 = 0;
+    g_109f9450 = 0;
+    g_109f9454 = 0;
+    g_109f9458 = 0;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define setSBCS(a0) setSBCS((uintptr_t *)(uintptr_t)(a0))

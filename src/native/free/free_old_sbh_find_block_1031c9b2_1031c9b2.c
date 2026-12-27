@@ -1,51 +1,43 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1031c9b2 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1031c9b2.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "free_old_sbh_find_block_1031c9b2_1031c9b2.h"
 
-uint32_t free_old_sbh_find_block_1031c9b2(uintptr_t arg1, uintptr_t *arg2, uint32_t *arg3, uintptr_t *out_edx)
+uint32_t free_old_sbh_find_block_1031c9b2(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t *out_edx)
 {
-    uintptr_t ecx;
-    uintptr_t edx;
+uint32_t ecx;
+    uint32_t edx;
     uint32_t t1;
-    ecx = (uintptr_t)(&g_103d09b8);
-L_1031c9be:;
-    if ((uint32_t)arg1 <= (uint32_t)((struct o_1031c9b2_v1 *)ecx)->f_10)
+
+    ecx = 0x103d09b8u;
+L_1031c9be: ;
+    if (arg1 <= xi_ld32(XI_PTR(unsigned char *, ecx) + (16))) goto L_1031c9c8;
+    if (arg1 < xi_ld32(XI_PTR(unsigned char *, ecx) + (20))) goto L_1031c9d0;
+L_1031c9c8: ;
+    if (xi_ld32(XI_PTR(unsigned char *, ecx) + (0)) == 0x103d09b8u)
     {
-        goto L_1031c9c8;
-    }
-    if ((uint32_t)arg1 < ((struct o_1031c9b2_v1 *)ecx)->f_14)
-    {
-        goto L_1031c9d0;
-    }
-L_1031c9c8:;
-    if ((uintptr_t)((struct o_1031c9b2_v1 *)ecx)->f_0 == (uintptr_t)(&g_103d09b8))
-    {
-        edx = (uintptr_t)(&g_103d09b8);
+        edx = 0x103d09b8u;
         goto L_1031ca05;
     }
-    ecx = (uintptr_t)((struct o_1031c9b2_v1 *)ecx)->f_0;
+    ecx = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
     goto L_1031c9be;
-L_1031c9d0:;
-    if (((uint32_t)arg1 & 0xfu) != 0u)
+L_1031c9d0: ;
+    if ((arg1 & 0xfu) != 0u)
     {
-        edx = (uintptr_t)(&g_103d09b8);
+        edx = 0x103d09b8u;
         goto L_1031ca05;
     }
-    if (((uint32_t)arg1 & 0xfffu) < 0x100u)
+    if ((arg1 & 0xfffu) < 0x100u)
     {
         edx = 0x100u;
         goto L_1031ca05;
     }
-    *arg2 = (uintptr_t)((struct o_1031c9b2_v1 *)ecx);
-    t1 = ((uint32_t)arg1 & 0xffff0000u) | ((uint32_t)arg1 & 0xf000u);
-    *arg3 = t1;
+    xi_st32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)(ecx));
+    t1 = (arg1 & 0xffff0000u) | (arg1 & 0xf000u);
+    xi_st32(XI_PTR(unsigned char *, arg3) + (0), (uint32_t)(t1));
     *out_edx = 0x100u;
-    return (t1 + ((uint32_t)(((int32_t)(((uint32_t)arg1 - (((uint32_t)arg1 & 0xffff0000u) | ((uint32_t)arg1 & 0xf000u))) - 0x100u)) >> 4u))) + 8u;
-L_1031ca05:;
+    return t1 + (uint32_t)((int32_t)(arg1 - ((arg1 & 0xffff0000u) | (arg1 & 0xf000u)) - 0x100u) >> 4u) + 8u;
+L_1031ca05: ;
     *out_edx = edx;
     return 0u;
     return 0u;
 }
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define free_old_sbh_find_block_1031c9b2(a0, a1, a2, a3) free_old_sbh_find_block_1031c9b2((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

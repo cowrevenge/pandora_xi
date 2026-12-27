@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t XiEvent_read_password_digits_shared_step(struct o_10003710_v50 *arg1, uint32_t arg2, uint32_t in_df, uint32_t in_eax);
+uint32_t XiEvent_read_password_digits_shared_step(struct o_10003710_v50 *arg1, uintptr_t arg2, uint32_t in_df, uintptr_t in_eax);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define XiEvent_read_password_digits_shared_step(a0, a1, a2, a3) XiEvent_read_password_digits_shared_step((struct o_10003710_v50 *)(uintptr_t)(a0), (a1), (a2), (a3))
+#define XiEvent_read_password_digits_shared_step(a0, a1, a2, a3) XiEvent_read_password_digits_shared_step((struct o_10003710_v50 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3))
 #endif

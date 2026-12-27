@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CD3DXRenderToSurface_AddRef_102e8471.h"
 
-uint32_t CD3DXRenderToSurface_AddRef(struct o_1003c740_0 *arg1)
+uint32_t CD3DXRenderToSurface_AddRef(struct o_100493f0_v7 *arg1)
 {
     arg1->f_4 = (uint32_t)(arg1->f_4 + 1u);
     return arg1->f_4;
@@ -10,4 +10,4 @@ uint32_t CD3DXRenderToSurface_AddRef(struct o_1003c740_0 *arg1)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CD3DXRenderToSurface_AddRef(a0) CD3DXRenderToSurface_AddRef((struct o_1003c740_0 *)(uintptr_t)(a0))
+#define CD3DXRenderToSurface_AddRef(a0) CD3DXRenderToSurface_AddRef((struct o_100493f0_v7 *)(uintptr_t)(a0))

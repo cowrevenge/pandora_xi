@@ -1,14 +1,8 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10124290 */
 #define XI_TYPED
 #include "Cursor_GetFlagBit4_wrapper_10124290.h"
-
-/* not converted yet: Cursor_GetFlagBit4 */
-#ifdef XI_JUDGE32
 #include "Cursor_GetFlagBit4_10124110.h"
-#define Cursor_GetFlagBit4(a0, a1, a2) (Cursor_GetFlagBit4)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2))
-#else
-extern void Cursor_GetFlagBit4(uintptr_t, uintptr_t, uintptr_t *);
-#endif
+
 void Cursor_GetFlagBit4_wrapper(uint32_t param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
@@ -34,7 +28,7 @@ void Cursor_GetFlagBit4_wrapper(uint32_t param_1, uintptr_t *out_eax, uintptr_t 
         case 0x51:
             ;
         case 0x52:
-            cVar1 = (Cursor_GetFlagBit4((*out_ecx), 69u, &pnx_callee_eax), 0u);
+            cVar1 = (Cursor_GetFlagBit4((uint8_t *)((struct x_menu_conf1 *)(*out_ecx)), 69u, &pnx_callee_eax), 0u);
             *out_eax = (uint32_t)(cVar1 == '\0');
             return;
         default:

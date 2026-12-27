@@ -10,7 +10,7 @@ void cmd_parse_on_off(uintptr_t param_1, uintptr_t *out_eax)
     uintptr_t pbVar4;
     _Bool bVar5;
     _Bool bVar6;
-    if (((uintptr_t *)param_1) == 0)
+    if (((struct x_menu_conf1 *)param_1) == 0)
     {
         *out_eax = 0;
         return;
@@ -19,7 +19,7 @@ void cmd_parse_on_off(uintptr_t param_1, uintptr_t *out_eax)
     bVar5 = 0;
     iVar1 = 0;
     bVar6 = 1;
-    pbVar3 = (uintptr_t)((uintptr_t *)param_1);
+    pbVar3 = (uintptr_t)((struct x_menu_conf1 *)param_1);
     pbVar4 = (uintptr_t)(&g_10357d7c);
     do
     {

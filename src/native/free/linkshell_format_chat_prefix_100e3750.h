@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void linkshell_format_chat_prefix(uint8_t *arg1, uint32_t arg2, uint32_t arg3, uintptr_t in_ebp, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_ecx);
+void linkshell_format_chat_prefix(uint8_t *arg1, uint32_t arg2, uintptr_t arg3, uintptr_t in_ebp, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_ecx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define linkshell_format_chat_prefix(a0, a1, a2, a3, a4, a5, a6, a7) linkshell_format_chat_prefix((uint8_t *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7))
+#define linkshell_format_chat_prefix(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a6) linkshell_format_chat_prefix((uint8_t *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7)))
 #endif

@@ -3,7 +3,7 @@
 #include "DmsgText_SwapEndianPair_102573e0.h"
 #include "ByteSwap_ByteSwap32_1000d150.h"
 
-uintptr_t DmsgText_SwapEndianPair(struct o_102573e0_0 *arg1, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+uintptr_t DmsgText_SwapEndianPair(struct o_1007a150_v29 *arg1, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     uintptr_t t1;
     uintptr_t t2;
@@ -24,4 +24,4 @@ uintptr_t DmsgText_SwapEndianPair(struct o_102573e0_0 *arg1, uint32_t in_edx, ui
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define DmsgText_SwapEndianPair(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)DmsgText_SwapEndianPair((struct o_102573e0_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))
+#define DmsgText_SwapEndianPair(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)DmsgText_SwapEndianPair((struct o_1007a150_v29 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

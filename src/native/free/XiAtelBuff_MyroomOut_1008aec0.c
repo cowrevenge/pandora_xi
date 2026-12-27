@@ -1,45 +1,48 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1008aec0 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1008aec0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiAtelBuff_MyroomOut_1008aec0.h"
 
-uint32_t XiAtelBuff_MyroomOut(struct o_1008aec0_0 *self, uint32_t arg1)
+uint32_t XiAtelBuff_MyroomOut(unsigned char *self, uint32_t arg1)
 {
-    uintptr_t eax;
-    uintptr_t t1;
-    if ((((uint32_t)self->f_120 >> 8u) & 2u) != 0u)
+uint32_t eax;
+    uint32_t t1;
+
+    if ((xi_ld32(self + (288)) >> 8u & 2u) != 0u)
     {
-        eax = self->f_120;
+        eax = xi_ld32(self + (288));
         goto L_1008aed0;
     }
-    eax = self->f_120;
-    return (uint32_t)eax & 0xffffff00u;
-L_1008aed0:;
-    if (g_10487e48 == 0u)
+    eax = xi_ld32(self + (288));
+    return eax & 0xffffff00u;
+L_1008aed0: ;
+    if ((XI_GLOBAL(uint8_t, 0x10487e48u)) == 0u)
     {
-        eax = ((uint32_t)eax & 0xffffff00u) | g_10487e48;
+        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10487e48u));
         goto L_1008aede;
     }
-    eax = ((uint32_t)eax & 0xffffff00u) | g_10487e48;
-    return ((uint32_t)eax) & 0xffffff00u;
-L_1008aede:;
-    if ((*((uint8_t *)((unsigned char *)&g_1048098d.f_0_4 + 1))) == 0u)
+    eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10487e48u));
+    return eax & 0xffffff00u;
+L_1008aede: ;
+    if ((XI_GLOBAL(uint8_t, 0x1048098eu)) == 0u)
     {
-        eax = (((uint32_t)eax) & 0xffffff00u) | (*((uint8_t *)((unsigned char *)&g_1048098d.f_0_4 + 1)));
+        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1048098eu));
         goto L_1008aeec;
     }
-    eax = (((uint32_t)eax) & 0xffffff00u) | (*((uint8_t *)((unsigned char *)&g_1048098d.f_0_4 + 1)));
-    return ((uint32_t)eax) & 0xffffff00u;
-L_1008aeec:;
-    t1 = g_10456a28;
-    g_104807f2 = (uint8_t)((uint8_t)arg1);
-    g_10482f1e = (uint8_t)1u;
-    g_10482f18.f_0_1 = (uint8_t)1u;
-    *((uint8_t *)((unsigned char *)&g_1048098d.f_0_4 + 1)) = (uint8_t)1u;
-    g_10485f98 = 0x71726d7au;
-    ((struct o_1008aec0_v8 *)t1)->f_0 = 0x70u;
-    return (((uint32_t)eax) & 0xffffff00u) | 1u;
-    return (uint32_t)eax;
+    eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1048098eu));
+    return eax & 0xffffff00u;
+L_1008aeec: ;
+    t1 = (XI_GLOBAL(uint32_t, 0x10456a28u));
+    XI_GLOBAL(uint8_t, 0x104807f2u) = (uint8_t)((uint8_t)arg1);
+;
+    XI_GLOBAL(uint8_t, 0x10482f1eu) = (uint8_t)(1u);
+;
+    XI_GLOBAL(uint8_t, 0x10482f18u) = (uint8_t)(1u);
+;
+    XI_GLOBAL(uint8_t, 0x1048098eu) = (uint8_t)(1u);
+;
+    XI_GLOBAL(uint32_t, 0x10485f98u) = (uint32_t)(0x71726d7au);
+;
+    xi_st32(XI_PTR(unsigned char *, t1) + (0), (uint32_t)(0x70u));
+    return (eax & 0xffffff00u) | 1u;
+    return eax;
 }
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define XiAtelBuff_MyroomOut(a0, a1) XiAtelBuff_MyroomOut((struct o_1008aec0_0 *)(uintptr_t)(a0), (a1))

@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "FDtXiGetGmNoticeFile_10115220.h"
 
-uintptr_t FDtXiGetGmNoticeFile(void)
+struct x_menu_conf1 *FDtXiGetGmNoticeFile(void)
 {
-    if (g_104e1710 == 0u)
+    if (g_104e1710 == 0)
     {
         goto L_1011524c;
     }
@@ -12,7 +12,7 @@ uintptr_t FDtXiGetGmNoticeFile(void)
     {
         goto L_1011524c;
     }
-    if (g_104e1718 != 0u)
+    if (g_104e1718 != 0)
     {
         goto L_1011524c;
     }
@@ -20,10 +20,10 @@ uintptr_t FDtXiGetGmNoticeFile(void)
     {
         goto L_1011524c;
     }
-    return (uintptr_t)(&g_1036c168);
+    return (struct x_menu_conf1 *)(&g_1036c168);
 L_1011524c:;
-    return 0u;
-    return 0u;
+    return 0;
+    return 0;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

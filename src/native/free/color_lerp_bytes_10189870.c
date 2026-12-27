@@ -23,5 +23,7 @@ void color_lerp_bytes(uint8_t *arg1, uint32_t arg3, uint32_t arg_0x8, float arg_
     return;
 }
 
+#undef free_ftol_10311c6c
+
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define color_lerp_bytes(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) color_lerp_bytes((uint8_t *)(uintptr_t)(a0), (a1), (a3), (a4), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))

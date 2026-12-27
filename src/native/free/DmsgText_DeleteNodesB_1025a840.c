@@ -2,9 +2,14 @@
 #define XI_TYPED
 #include "DmsgText_DeleteNodesB_1025a840.h"
 
-void DmsgText_DeleteNodesB(uint32_t pnx_entry, struct o_10259e00_1 *self, uint32_t in_eax, uint32_t in_edx, uintptr_t in_esi, struct o_10259e00_1 *machine_esi, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+void DmsgText_DeleteNodesB(uint32_t pnx_entry, struct o_10259e00_1 *self, uint32_t in_eax, uintptr_t in_edx, uintptr_t in_esi, struct o_10259e00_1 *machine_esi, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
+    XI_ENTER
+#ifdef XI_STACK
+#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#else
     uint32_t l_4;
+#endif
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
@@ -16,7 +21,7 @@ void DmsgText_DeleteNodesB(uint32_t pnx_entry, struct o_10259e00_1 *self, uint32
         case 1:
             eax = in_eax;
             ecx = (uintptr_t)((struct o_10259e00_7 *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             self = machine_esi;
             in_esi = l_4;
             *out_esi = l_4;
@@ -24,7 +29,7 @@ void DmsgText_DeleteNodesB(uint32_t pnx_entry, struct o_10259e00_1 *self, uint32
         case 2:
             eax = in_eax;
             ecx = (uintptr_t)((struct o_10259e00_7 *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             self = machine_esi;
             in_esi = l_4;
             *out_esi = l_4;
@@ -32,7 +37,7 @@ void DmsgText_DeleteNodesB(uint32_t pnx_entry, struct o_10259e00_1 *self, uint32
         case 3:
             eax = in_eax;
             ecx = (uintptr_t)((struct o_10259e00_7 *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             self = machine_esi;
             in_esi = l_4;
             *out_esi = l_4;
@@ -40,7 +45,7 @@ void DmsgText_DeleteNodesB(uint32_t pnx_entry, struct o_10259e00_1 *self, uint32
         case 4:
             eax = in_eax;
             ecx = (uintptr_t)((struct o_10259e00_7 *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             self = machine_esi;
             in_esi = l_4;
             *out_esi = l_4;
@@ -66,7 +71,7 @@ E_1025a84a:;
     E_1025a854:;
         *out_edx = (uintptr_t)(*((uint32_t **)ecx));
         t2 = *((uint32_t **)ecx);
-        XI_CALL((uintptr_t)(*t2), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((uint32_t **)ecx), (uintptr_t)1u);
+        XI_CALL_AT(-4, (uintptr_t)(*t2), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((uint32_t **)ecx), (uintptr_t)1u);
         t3 = (*out_edx);
         edx = t3;
     }
@@ -85,5 +90,7 @@ E_1025a861:;
     return;
 }
 
+#undef l_4
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define DmsgText_DeleteNodesB(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) DmsgText_DeleteNodesB(((a0) == 0x1025a84au ? 1u : (a0) == 0x1025a854u ? 2u : (a0) == 0x1025a85au ? 3u : (a0) == 0x1025a861u ? 4u : 0u), (struct o_10259e00_1 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (struct o_10259e00_1 *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))
+#define DmsgText_DeleteNodesB(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a6) DmsgText_DeleteNodesB(((a0) == 0x1025a84au ? 1u : (a0) == 0x1025a854u ? 2u : (a0) == 0x1025a85au ? 3u : (a0) == 0x1025a861u ? 4u : 0u), (struct o_10259e00_1 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (struct o_10259e00_1 *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))

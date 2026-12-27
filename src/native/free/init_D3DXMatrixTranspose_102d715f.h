@@ -4,5 +4,5 @@
 #include "objects64.h"
 void init_D3DXMatrixTranspose(void);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define init_D3DXMatrixTranspose(a0) init_D3DXMatrixTranspose()
+#define init_D3DXMatrixTranspose(a0) (XI_SP(a0) init_D3DXMatrixTranspose())
 #endif

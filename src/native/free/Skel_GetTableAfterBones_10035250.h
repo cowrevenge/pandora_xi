@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uintptr_t Skel_GetTableAfterBones(struct o_1002a9b0_v1 *self);
+uintptr_t Skel_GetTableAfterBones(struct o_100351f0_3 *self);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define Skel_GetTableAfterBones(a0, a1) ((uint32_t)(uintptr_t)Skel_GetTableAfterBones((struct o_1002a9b0_v1 *)(uintptr_t)(a0)))
+#define Skel_GetTableAfterBones(a0, a1) ((uint32_t)(uintptr_t)(XI_SP(a1) Skel_GetTableAfterBones((struct o_100351f0_3 *)(uintptr_t)(a0))))
 #endif

@@ -1,18 +1,26 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10160290.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10160290 */
+#define XI_TYPED
 #include "CTkMenuMng_fn_10160290_10160290.h"
 
-uint32_t CTkMenuMng_fn_10160290(struct CTkMenuMng *self, uint32_t arg1, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uintptr_t CTkMenuMng_fn_10160290(struct o_10160290_0 *self, uint32_t arg1, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-uint32_t eax;
-
-    if (xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x10456a28u)) + (0)) != 0x40u) goto L_101602ab;
-    eax = (XI_GLOBAL(uint32_t, 0x10456a28u));
-    if ((uint8_t)arg1 != 0u) goto L_101602ab;
-    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(float, 0x103295d8u)));
+    uintptr_t eax;
+    if (((struct o_1022dad0_v1 *)g_10456a28)->f_0 != 0x40u)
+    {
+        goto L_101602ab;
+    }
+    eax = g_10456a28;
+    if (((uint8_t)arg1) != 0u)
+    {
+        goto L_101602ab;
+    }
+    xi_fpush(pnx_st, pnx_top, (double)g_103295d8);
     return eax;
-L_101602ab: ;
-    xi_fpush(pnx_st, pnx_top, (double)(self->field_0x84));
+L_101602ab:;
+    xi_fpush(pnx_st, pnx_top, (double)self->f_84);
     return eax;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkMenuMng_fn_10160290(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)CTkMenuMng_fn_10160290((struct o_10160290_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4)))

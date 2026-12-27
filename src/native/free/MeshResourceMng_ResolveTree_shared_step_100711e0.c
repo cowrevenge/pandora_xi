@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "MeshResourceMng_ResolveTree_shared_step_100711e0.h"
 
-uintptr_t MeshResourceMng_ResolveTree_shared_step(struct o_10019030_0 *self, struct o_10049520_v4 *arg, uint32_t edx, uintptr_t *out_edx)
+uintptr_t MeshResourceMng_ResolveTree_shared_step(struct o_1000f790_v127 *self, struct o_10049520_v4 *arg, uint32_t edx, uintptr_t *out_edx)
 {
     uintptr_t eax = (uintptr_t)arg;
     if (((struct o_10049520_v4 *)eax) != 0)
@@ -16,4 +16,4 @@ uintptr_t MeshResourceMng_ResolveTree_shared_step(struct o_10019030_0 *self, str
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define MeshResourceMng_ResolveTree_shared_step(a0, a1, a2, a3) ((uint32_t)(uintptr_t)MeshResourceMng_ResolveTree_shared_step((struct o_10019030_0 *)(uintptr_t)(a0), (struct o_10049520_v4 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a3)))
+#define MeshResourceMng_ResolveTree_shared_step(a0, a1, a2, a3) ((uint32_t)(uintptr_t)MeshResourceMng_ResolveTree_shared_step((struct o_1000f790_v127 *)(uintptr_t)(a0), (struct o_10049520_v4 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a3)))

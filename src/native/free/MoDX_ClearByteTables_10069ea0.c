@@ -1,25 +1,27 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10069ea0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10069ea0 */
+#define XI_TYPED
 #include "MoDX_ClearByteTables_10069ea0.h"
 
-void MoDX_ClearByteTables(unsigned char *self)
+void MoDX_ClearByteTables(struct o_10069ea0_0 *self)
 {
-uint32_t eax;
-    uint32_t edx;
-
-    eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x110u);
-    edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x310u);
-L_10069eb7: ;
-    xi_st8(XI_PTR(unsigned char *, eax) + (256), (uint8_t)(0u));
-    xi_st8(XI_PTR(unsigned char *, eax) + (0), (uint8_t)(0u));
-    xi_st8(XI_PTR(unsigned char *, eax) + (-256), (uint8_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, edx) + (0), (uint32_t)(0u));
-    if ((int32_t)(uintptr_t)(eax - (uint32_t)(uintptr_t)(self) - 0x10fu) < 256)
+    uintptr_t eax;
+    uintptr_t edx;
+    eax = (uintptr_t)(&self->p_110);
+    edx = (uintptr_t)(&self->p_310);
+L_10069eb7:;
+    ((struct o_10069ea0_v0 *)eax)[256].f_0 = (uint8_t)0u;
+    ((struct o_10069ea0_v0 *)eax)->f_0 = (uint8_t)0u;
+    ((struct o_10069ea0_v0 *)eax)[-256].f_0 = (uint8_t)0u;
+    *((uint32_t *)edx) = 0u;
+    if (((int32_t)((uint32_t)(((uint32_t)((uintptr_t)((struct o_10069ea0_v0 *)eax) - (uintptr_t)self)) - 0x10fu))) < 256)
     {
-        eax = eax + 1u;
-        edx = edx + 4u;
+        eax = (uintptr_t)((((struct o_10069ea0_v0 *)eax) + (1)));
+        edx = (uintptr_t)(((uint32_t *)edx) + (1));
         goto L_10069eb7;
     }
-    eax = eax + 1u;
+    eax = (uintptr_t)((((struct o_10069ea0_v0 *)eax) + (1)));
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define MoDX_ClearByteTables(a0) MoDX_ClearByteTables((struct o_10069ea0_0 *)(uintptr_t)(a0))

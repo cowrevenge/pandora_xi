@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "wide_string_compare_102660f0.h"
 
-uint32_t wide_string_compare(uintptr_t self, struct o_1002d980_2 *arg1, struct o_1002d980_2 *arg2, uintptr_t in_eax)
+uint32_t wide_string_compare(uintptr_t self, struct o_10065250_v108 *arg1, struct o_10065250_v108 *arg2, uintptr_t in_eax)
 {
     uintptr_t eax;
     uintptr_t ecx;
@@ -39,4 +39,4 @@ L_1026611a:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define wide_string_compare(a0, a1, a2, a3) wide_string_compare((uintptr_t)(uintptr_t)(a0), (struct o_1002d980_2 *)(uintptr_t)(a1), (struct o_1002d980_2 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3))
+#define wide_string_compare(a0, a1, a2, a3) wide_string_compare((uintptr_t)(uintptr_t)(a0), (struct o_10065250_v108 *)(uintptr_t)(a1), (struct o_10065250_v108 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3))

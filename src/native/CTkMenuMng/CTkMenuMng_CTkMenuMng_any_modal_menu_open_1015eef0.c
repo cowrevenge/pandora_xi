@@ -1,43 +1,44 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1015eef0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1015eef0 */
+#define XI_TYPED
 #include "CTkMenuMng_CTkMenuMng_any_modal_menu_open_1015eef0.h"
 
-void CTkMenuMng_CTkMenuMng_any_modal_menu_open(uint32_t pnx_sp0_src, uint32_t *out_eax)
+void CTkMenuMng_CTkMenuMng_any_modal_menu_open(uintptr_t *out_eax)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t esi;
-    uint32_t t1;
-    if ((XI_GLOBAL(uint8_t, 0x103722d8u)) != 0u)
+    XI_ENTER
+    uintptr_t eax;
+    uintptr_t esi;
+    uintptr_t t1;
+    if (g_103722d8.a_0[0].f_0 != 0u)
     {
-        esi = 0x103722f8u;
-L_1015eeff: ;
-        if (xi_ld32(XI_PTR(unsigned char *, esi) + (0)) == 0u)
+        esi = (uintptr_t)(((struct o_103722f8 *)&g_103722d8.a_0[0].f_20));
+    L_1015eeff:;
+        if (((struct o_1015eea0_v1 *)esi)->f_0 == 0)
         {
-            eax = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
+            eax = (uintptr_t)((struct o_1015eea0_v1 *)esi)->f_0;
         }
         else
         {
-            eax = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
-            if (xi_ld32(XI_PTR(unsigned char *, eax) + (0)) == 0u)
+            eax = (uintptr_t)((struct o_1015eea0_v1 *)esi)->f_0;
+            if ((*((uintptr_t **)eax)) == 0)
             {
-                eax = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
+                eax = (uintptr_t)(*((uintptr_t **)eax));
             }
             else
             {
-                eax = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
-                *out_eax = eax;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-                t1 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax) + (0))) + (48))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(eax));
+                eax = (uintptr_t)(*((uintptr_t **)eax));
+                *out_eax = (uintptr_t)((uintptr_t *)eax);
+                t1 = XI_CALL_AT(0, (uintptr_t)((struct o_1015eea0_v10 *)(*((uintptr_t *)eax)))->f_30, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)((uintptr_t *)eax));
                 eax = t1;
             }
         }
-        if (xi_ld8(XI_PTR(unsigned char *, esi) + (12)) != 0u)
+        if (((struct o_1015eea0_v1 *)esi)->f_c != 0u)
         {
-            esi = esi + 0x2cu;
+            esi = (uintptr_t)((((struct o_1015eea0_v1 *)esi) + (1)));
             goto L_1015eeff;
         }
     }
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkMenuMng_CTkMenuMng_any_modal_menu_open(a0, a1) (XI_SP(a0) CTkMenuMng_CTkMenuMng_any_modal_menu_open((uintptr_t *)(uintptr_t)(a1)))

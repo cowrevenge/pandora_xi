@@ -7,7 +7,7 @@ void YkFurniture_ctor_inner_step(uint32_t param_1, uint32_t param_2, struct o_10
 {
     uintptr_t pnx_callee_eax = 0u;
     char cVar1;
-    cVar1 = (item_can_be_placed_check_test_member_helper((uint32_t)(*out_ecx), (uint32_t)(*out_eax), &pnx_callee_eax), 0u);
+    cVar1 = (item_can_be_placed_check_test_member_helper((*out_ecx), (uint32_t)(*out_eax), &pnx_callee_eax), 0u);
     if (cVar1 == '\0')
     {
         *out_eax = 0;

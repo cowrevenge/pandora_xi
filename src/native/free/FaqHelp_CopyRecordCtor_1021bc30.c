@@ -1,62 +1,51 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1021bc30 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1021bc30.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "FaqHelp_CopyRecordCtor_1021bc30.h"
 #include "FaqRecord_ctor_1021bc20.h"
 
-uintptr_t FaqHelp_CopyRecordCtor(struct o_10004e90_0 *self, struct o_10067bf0_v13 *arg1, uint32_t in_df, uintptr_t *out_edx)
+uint32_t FaqHelp_CopyRecordCtor(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t pnx_sp0_src, uint32_t *out_edx)
 {
-    uintptr_t eax;
-    struct o_10003710_v50 *ebx;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
+uint32_t eax;
+    uint32_t ebx;
     uint32_t ecx;
-    uintptr_t edi;
-    uintptr_t edx;
-    uintptr_t esi;
-    struct o_10004e90_0 *t1;
-    *out_edx = (uintptr_t)self;
-    (FaqRecord_ctor((uintptr_t *)self), 0u);
-    t1 = ((struct o_10004e90_0 *)(*out_edx));
-    t1->f_0 = (uintptr_t)c_1033bda4;
-    edi = (uintptr_t)(&t1->p_4);
+    uint32_t edi;
+    uint32_t edx;
+    uint32_t esi;
+    uint32_t t1;
+    *out_edx = (uint32_t)(uintptr_t)(self);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    (FaqRecord_ctor((uint32_t *)(uintptr_t)(uintptr_t)(self)), 0u);
+    t1 = (*out_edx);
+    xi_st32(XI_PTR(unsigned char *, t1) + (0), (uint32_t)(0x1033bda4u));
+    edi = t1 + 4u;
     eax = 0u;
     ecx = 6u;
-    while (ecx)
+    while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)((uint32_t)eax)); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
+    if (arg1 == 0u)
     {
-        *((uint32_t *)edi) = (uint32_t)eax;
-        edi = (uint32_t)edi + (in_df ? (-4) : 4u);
-        ecx--;
-    }
-    if (arg1 == 0)
-    {
-        edx = (uintptr_t)t1;
+        edx = t1;
         goto L_1021bc6d;
     }
-    edx = (uintptr_t)t1;
-    ebx = (struct o_10003710_v50 *)(&t1->p_4);
-    if (arg1->f_0 != 1u)
+    edx = t1;
+    ebx = t1 + 4u;
+    if (xi_ld8(XI_PTR(unsigned char *, arg1) + (0)) != 1u)
     {
         eax = edx;
         goto L_1021bc6f;
     }
     eax = edx;
-    esi = (uintptr_t)arg1;
-    edi = (uintptr_t)ebx;
+    esi = arg1;
+    edi = ebx;
     ecx = 6u;
-    while (ecx)
-    {
-        *((uint32_t *)edi) = *((uint32_t *)esi);
-        esi = (uint32_t)esi + (in_df ? (-4) : 4u);
-        edi = (uint32_t)edi + (in_df ? (-4) : 4u);
-        ecx--;
-    }
+    while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
     *out_edx = edx;
     return eax;
-L_1021bc6d:;
+L_1021bc6d: ;
     eax = edx;
-L_1021bc6f:;
+L_1021bc6f: ;
     *out_edx = edx;
     return eax;
     return eax;
 }
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define FaqHelp_CopyRecordCtor(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)FaqHelp_CopyRecordCtor((struct o_10004e90_0 *)(uintptr_t)(a0), (struct o_10067bf0_v13 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4)))

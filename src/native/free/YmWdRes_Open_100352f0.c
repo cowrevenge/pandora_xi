@@ -1,30 +1,43 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100352f0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100352f0 */
+#define XI_TYPED
 #include "YmWdRes_Open_100352f0.h"
-#include "Skel_MarkChain_10035330.h"
 #include "YmResourceFile_fn_10072fb0_10072fb0.h"
 
-void YmWdRes_Open(uint32_t param_1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: Skel_MarkChain */
+#ifdef XI_JUDGE32
+#include "Skel_MarkChain_10035330.h"
+#ifdef XI_STACK
+#define Skel_MarkChain(sp, a0, a1, a2, a3) (Skel_MarkChain)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)))
+#else
+#define Skel_MarkChain(sp, a0, a1, a2, a3) (Skel_MarkChain)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00))
+#endif
+#else
+extern void Skel_MarkChain(uintptr_t, uintptr_t, uintptr_t, uintptr_t);
+#define Skel_MarkChain(sp, ...) (Skel_MarkChain)(__VA_ARGS__)
+#endif
+void YmWdRes_Open(struct o_100352f0_0 *param_1, uint32_t *in_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
-*out_ebx = (*out_ecx);
-*out_ecx = (XI_GLOBAL(uint32_t, 0x1047d128u));
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    *out_ebx = (uint32_t)(*out_ecx);
+    *out_ecx = g_1047d128;
     uint16_t uVar1;
     uint32_t uVar2;
-    int iVar3;
-    iVar3 = (YmResourceFile_fn_10072fb0(in_eax, &pnx_callee_eax), pnx_callee_eax);
-      uVar1 = xi_ld16(XI_PTR(unsigned char *, iVar3) + (50));
-      uVar2 = (uint32_t)uVar1;
-      while (uVar2 = uVar2 - 1, -1 < (int)uVar2) {
-        if ((int8_t)xi_ld8(XI_PTR(unsigned char *, uVar2 + (int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (20)))) != '\0') {
-          (Skel_MarkChain(XI_CAST(unsigned char *, param_1), iVar3, (uint32_t)uVar1, uVar2, (pnx_esp - 0x10u)), 0u);
+    struct o_100352f0_v2 *iVar3;
+    iVar3 = (YmResourceFile_fn_10072fb0(in_eax, &pnx_callee_eax), ((struct o_100352f0_v2 *)pnx_callee_eax));
+    uVar1 = iVar3->f_32;
+    uVar2 = (uint32_t)uVar1;
+    while ((uVar2 = uVar2 - 1, (-1) < ((int)uVar2)))
+    {
+        if (((int8_t)param_1->f_14[(int32_t)uVar2]) != '\0')
+        {
+            (Skel_MarkChain(-16, (uintptr_t)param_1, (uintptr_t)iVar3, (uint32_t)uVar1, uVar2), 0u);
         }
-      }
-      return;
-/* COW_LIFTED END */
+    }
+    return;
 }
+
+#undef Skel_MarkChain
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YmWdRes_Open(a0, a1, a2, a3, a4, a5) (XI_SP(a2) YmWdRes_Open((struct o_100352f0_0 *)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

@@ -10,11 +10,13 @@
 #else
 extern void sqshQuadMeshCalcVertexIndices_logic_small_a(uintptr_t);
 #endif
-void sqshQuadMeshCalcVertexIndices_logic_small_m(struct o_101eff80_0 *param)
+void sqshQuadMeshCalcVertexIndices_logic_small_m(struct x_StDancer *param)
 {
     (sqshQuadMeshCalcVertexIndices_logic_small_c((struct o_1005e2b0_0 *)param), 0u);
     (sqshQuadMeshCalcVertexIndices_logic_small_a((uintptr_t)param), 0u);
 }
 
+#undef sqshQuadMeshCalcVertexIndices_logic_small_a
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqshQuadMeshCalcVertexIndices_logic_small_m(a0) sqshQuadMeshCalcVertexIndices_logic_small_m((struct o_101eff80_0 *)(uintptr_t)(a0))
+#define sqshQuadMeshCalcVertexIndices_logic_small_m(a0) sqshQuadMeshCalcVertexIndices_logic_small_m((struct x_StDancer *)(uintptr_t)(a0))

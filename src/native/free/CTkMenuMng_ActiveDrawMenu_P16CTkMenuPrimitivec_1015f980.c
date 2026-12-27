@@ -1,24 +1,29 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1015f980.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1015f980 */
+#define XI_TYPED
 #include "CTkMenuMng_ActiveDrawMenu_P16CTkMenuPrimitivec_1015f980.h"
 #include "config_get_value_10193850.h"
 
-void CTkMenuMng_ActiveDrawMenu_P16CTkMenuPrimitivec(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void CTkMenuMng_ActiveDrawMenu_P16CTkMenuPrimitivec(uint32_t param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    if (param_1 == 0) {
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t iVar1;
+    if (param_1 == 0)
+    {
         iVar1 = (config_get_value(180u, out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
-        if (iVar1 == 2) {
-          *out_eax = (uint32_t)(0); return;
+        if (iVar1 == 2)
+        {
+            *out_eax = 0;
+            return;
         }
-        if (((XI_GLOBAL(uint32_t, 0x10621940u)) != 0) && ((int32_t)xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10621940u))) + (8)) != 0)) {
-          *out_eax = (uint32_t)(4); return;
+        if ((g_10621940 != 0) && (((struct o_10129b40_v3 *)g_10621940)->f_8 != 0))
+        {
+            *out_eax = 4;
+            return;
         }
-      }
-      *out_eax = (uint32_t)(param_1); return;
-/* COW_LIFTED END */
+    }
+    *out_eax = param_1;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkMenuMng_ActiveDrawMenu_P16CTkMenuPrimitivec(a0, a1, a2, a3) CTkMenuMng_ActiveDrawMenu_P16CTkMenuPrimitivec((a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

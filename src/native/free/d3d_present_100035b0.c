@@ -5,8 +5,14 @@
 
 void d3d_present(uint32_t pnx_entry, struct o_100035b0_1 *self, uintptr_t in_edi, uint32_t in_edx, uint32_t in_esi, struct o_100035b0_1 *machine_edi, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
+    XI_ENTER
+#ifdef XI_STACK
+#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#else
     uint32_t l_8;
     uint32_t l_4;
+#endif
     uintptr_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -85,7 +91,7 @@ E_100035b9:;
     *out_eax = t1;
     *out_edx = edx;
     t2 = *self->f_8;
-    t3 = XI_CALL((uintptr_t)t2->f_3c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 6u, (uintptr_t)t2, (uintptr_t)t1, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u);
+    t3 = XI_CALL_AT(-8, (uintptr_t)t2->f_3c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 6u, (uintptr_t)t2, (uintptr_t)t1, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u);
     t4 = (uint32_t)(*out_ecx);
     t5 = (uint32_t)(*out_edx);
     if (t3 == 0)
@@ -117,5 +123,8 @@ E_100035e7:;
     return;
 }
 
+#undef l_4
+#undef l_8
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define d3d_present(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) d3d_present(((a0) == 0x100035b9u ? 1u : (a0) == 0x100035cfu ? 2u : (a0) == 0x100035d6u ? 3u : (a0) == 0x100035e3u ? 4u : (a0) == 0x100035e7u ? 5u : 0u), (struct o_100035b0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (struct o_100035b0_1 *)(uintptr_t)(a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12))
+#define d3d_present(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) (XI_SP(a7) d3d_present(((a0) == 0x100035b9u ? 1u : (a0) == 0x100035cfu ? 2u : (a0) == 0x100035d6u ? 3u : (a0) == 0x100035e3u ? 4u : (a0) == 0x100035e7u ? 5u : 0u), (struct o_100035b0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (struct o_100035b0_1 *)(uintptr_t)(a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12)))

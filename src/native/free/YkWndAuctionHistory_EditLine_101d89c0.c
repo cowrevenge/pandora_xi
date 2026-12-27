@@ -1,46 +1,53 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101d89c0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101d89c0 */
+#define XI_TYPED
 #include "YkWndAuctionHistory_EditLine_101d89c0.h"
-#include "YkWndListItem_Set_101f4b20.h"
 
-uint32_t YkWndAuctionHistory_EditLine(uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: YkWndListItem_Set */
+#ifdef XI_JUDGE32
+#include "YkWndListItem_Set_101f4b20.h"
+#define YkWndListItem_Set(a0, a1, a2, a3, a4, a5, a6) (YkWndListItem_Set)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
+#else
+extern void YkWndListItem_Set(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+#endif
+uint32_t YkWndAuctionHistory_EditLine(struct o_101d89c0_0 *arg1, struct o_101d89c0_1 *arg2, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t t1;
-    uint32_t t10;
-    uint32_t t11;
+    XI_ENTER
+    uintptr_t t1;
+    uintptr_t t10;
+    uintptr_t t11;
     uint32_t t12;
-    uint32_t t13;
+    uintptr_t t13;
     uint32_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     uint32_t t4;
     uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
+    uintptr_t t6;
+    uintptr_t t7;
+    uintptr_t t8;
     uint32_t t9;
-    t1 = xi_ld32(XI_PTR(unsigned char *, arg2) + (8));
+    t1 = arg2->f_8;
     *out_eax = t1;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (YkWndListItem_Set(XI_CAST(unsigned char *, arg1), 0u, 4u, t1, 0x80808080u, in_edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t2 = (YkWndListItem_Set((uintptr_t)arg1, 0u, 4u, t1, 0x80808080u, in_edx, out_edx), 0u);
     t3 = (*out_edx);
-    t4 = (YkWndListItem_Set(XI_CAST(unsigned char *, arg1), 1u, 0x22u, arg2 + 0xcu, 0x80808080u, t3, (uint32_t *)(uintptr_t)(out_edx)), 0u);
-    t5 = (*out_ecx);
+    t4 = (YkWndListItem_Set((uintptr_t)arg1, 1u, 0x22u, (uintptr_t)(&arg2->p_c), 0x80808080u, t3, out_edx), 0u);
+    t5 = (uint32_t)(*out_ecx);
     t6 = (*out_edx);
     *out_edx = t6;
-    pnx_esp = pnx_sp0_src - 0x8u;
-    t7 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 9u, 0x3bu);
+    t7 = XI_CALL_AT(-8, (uintptr_t)c_10152ef0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)9u, (uintptr_t)0x3bu);
     t8 = (*out_edx);
-    pnx_esp = pnx_sp0_src - 0xcu;
-    t9 = (YkWndListItem_Set(XI_CAST(unsigned char *, arg1), 2u, 3u, t7, 0x80808080u, t8, (uint32_t *)(uintptr_t)(out_edx)), 0u);
-    (YkWndListItem_Set(XI_CAST(unsigned char *, arg1), 3u, 0x22u, arg2 + 0x1cu, 0x80808080u, arg2 + 0x1cu, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t9 = (YkWndListItem_Set((uintptr_t)arg1, 2u, 3u, t7, 0x80808080u, t8, out_edx), 0u);
+    (YkWndListItem_Set((uintptr_t)arg1, 3u, 0x22u, (uintptr_t)(&arg2->p_1c), 0x80808080u, (uintptr_t)(&arg2->p_1c), out_edx), 0u);
     t10 = (*out_edx);
-    t11 = xi_ld32(XI_PTR(unsigned char *, arg2) + (4)) + 1u;
+    t11 = arg2->f_4 + 1u;
     *out_eax = t11;
-    t12 = (YkWndListItem_Set(XI_CAST(unsigned char *, arg1), 4u, 0xau, t11, 0x80808080u, t10, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t12 = (YkWndListItem_Set((uintptr_t)arg1, 4u, 0xau, t11, 0x80808080u, t10, out_edx), 0u);
     t13 = (*out_edx);
     *out_edx = t13;
     return (t12 & 0xffffff00u) | 1u;
     return 0u;
 }
+
+#undef YkWndListItem_Set
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndAuctionHistory_EditLine(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a3) YkWndAuctionHistory_EditLine((struct o_101d89c0_0 *)(uintptr_t)(a0), (struct o_101d89c0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

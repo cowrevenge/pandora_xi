@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "AddShadowCache_1000c030.h"
 
-void AddShadowCache(uint32_t pnx_entry, struct o_1000c030_1 *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uintptr_t *out_eax, uintptr_t *out_edx)
+void AddShadowCache(uint32_t pnx_entry, struct o_1000bb30_1 *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     uintptr_t eax;
     uint32_t edx;
@@ -32,4 +32,4 @@ E_1000c04b:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define AddShadowCache(a0, a1, a2, a3, a4, a5, a6) AddShadowCache(((a0) == 0x1000c04bu ? 1u : 0u), (struct o_1000c030_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))
+#define AddShadowCache(a0, a1, a2, a3, a4, a5, a6) AddShadowCache(((a0) == 0x1000c04bu ? 1u : 0u), (struct o_1000bb30_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))

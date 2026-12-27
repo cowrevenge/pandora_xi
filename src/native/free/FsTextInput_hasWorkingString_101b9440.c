@@ -1,39 +1,56 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101b9440.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101b9440 */
+#define XI_TYPED
 #include "FsTextInput_hasWorkingString_101b9440.h"
 
-uint32_t FsTextInput_hasWorkingString(uint32_t pnx_entry, unsigned char *self, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t FsTextInput_hasWorkingString(uint32_t pnx_entry, struct o_101b9440_1 *self, uint32_t in_esi, struct o_101b9440_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
-uint32_t eax;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#else
+    uint32_t l_4;
+#endif
+    uintptr_t eax;
     uint32_t ecx;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
-    ;
     switch (pnx_entry)
     {
-    case 0x101b9462u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); self = XI_CAST(unsigned char *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_101b9462;
-    case 0x101b9474u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); self = XI_CAST(unsigned char *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_101b9474;
-    default: break;
+        case 1:
+            eax = (uint32_t)(*out_eax);
+            ecx = (uint32_t)(*out_ecx);
+            edx = (uint32_t)(*out_edx);
+            self = machine_esi;
+            in_esi = l_4;
+            *out_esi = l_4;
+            goto E_101b9462;
+        case 2:
+            eax = (uint32_t)(*out_eax);
+            ecx = (uint32_t)(*out_ecx);
+            edx = (uint32_t)(*out_edx);
+            self = machine_esi;
+            in_esi = l_4;
+            *out_esi = l_4;
+            goto E_101b9474;
+        default:
+            break;
     }
-E_101b9440:
-    t1 = xi_ld32(self + (16));
-    t2 = xi_ld32(self + (12));
-    *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 8u);
+E_101b9440:;
+    t1 = (uint32_t)self->f_10;
+    t2 = (uint32_t)self->f_c;
+    *out_eax = (uintptr_t)(&self->p_8);
     *out_ecx = t1;
     *out_edx = t2;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t3 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329100u)), 0x10u, 0u, 0u, 0u, 6u, 0u, 0u, (uint32_t)(uintptr_t)(t2), (uint32_t)(uintptr_t)(t1), 4u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 8u)));   /* kernel32.dll!CreateThread */
-    t4 = (*out_ecx);
-    t5 = (*out_edx);
-    xi_st32(self + (4), (uint32_t)(t3));
-    if (t3 == 0u)
+    t3 = XI_CALL_AT(-4, (uintptr_t)g_10329100, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 6u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)t2, (uintptr_t)t1, (uintptr_t)4u, (uintptr_t)(&self->p_8));
+    t4 = (uint32_t)(*out_ecx);
+    t5 = (uint32_t)(*out_edx);
+    self->f_4 = t3;
+    if (t3 == 0)
     {
         eax = t3;
         edx = t5;
@@ -42,20 +59,24 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     eax = t3;
     ecx = t4;
     edx = t5;
-E_101b9462:
+E_101b9462:;
     *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103290fcu)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(eax));   /* kernel32.dll!ResumeThread */
-    t6 = (*out_edx);
-    xi_st8(self + (20), (uint8_t)(0u));
+    XI_CALL_AT(-4, (uintptr_t)g_103290fc, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)eax);
+    t6 = (uint32_t)(*out_edx);
+    self->f_14 = (uint8_t)0u;
     *out_esi = in_esi;
     *out_edx = t6;
     return 1u;
-L_101b9474: ;
-E_101b9474:
-    xi_st8(self + (20), (uint8_t)(1u));
+L_101b9474:;
+E_101b9474:;
+    self->f_14 = (uint8_t)1u;
     *out_esi = in_esi;
     *out_edx = edx;
     return 0xffffffffu;
-    return eax;
+    return (uint32_t)eax;
 }
+
+#undef l_4
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsTextInput_hasWorkingString(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a4) FsTextInput_hasWorkingString(((a0) == 0x101b9462u ? 1u : (a0) == 0x101b9474u ? 2u : 0u), (struct o_101b9440_1 *)(uintptr_t)(a1), (a2), (struct o_101b9440_1 *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

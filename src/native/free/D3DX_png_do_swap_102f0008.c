@@ -1,48 +1,50 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102f0008.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102f0008 */
+#define XI_TYPED
 #include "D3DX_png_do_swap_102f0008.h"
 
-void D3DX_png_do_swap(uint32_t arg1, uint32_t arg2, uint32_t *out_edx)
+void D3DX_png_do_swap(uintptr_t arg1, struct o_10065250_v108 *arg2, uintptr_t *out_edx)
 {
-uint32_t eax;
+    uintptr_t eax;
     uint32_t ecx;
-    uint32_t edx;
+    uintptr_t edx;
     uint32_t esi;
     uint32_t t1;
     uint32_t t2;
-
-    if (xi_ld8(XI_PTR(unsigned char *, arg1) + (9)) != 0x10u)
+    if (((struct o_102c3239_0 *)arg1)->f_9 != 0x10u)
     {
         edx = arg1;
     }
     else
     {
-        if (xi_ld8(XI_PTR(unsigned char *, arg1) + (10)) * xi_ld32(XI_PTR(unsigned char *, arg1) + (0)) == 0u)
+        if ((((struct o_102c3239_0 *)arg1)->f_a * ((struct o_102c3239_0 *)arg1)->f_0) == 0u)
         {
             edx = arg1;
         }
         else
         {
-            ecx = xi_ld8(XI_PTR(unsigned char *, arg1) + (10)) * xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
-            eax = arg2;
+            ecx = ((struct o_102c3239_0 *)arg1)->f_a * ((struct o_102c3239_0 *)arg1)->f_0;
+            eax = (uintptr_t)arg2;
             edx = arg1;
             esi = ecx;
-L_102f0024: ;
-            t1 = xi_ld8(XI_PTR(unsigned char *, eax) + (1));
-            t2 = xi_ld8(XI_PTR(unsigned char *, eax) + (0));
-            xi_st8(XI_PTR(unsigned char *, eax) + (0), (uint8_t)((uint8_t)t1));
-            xi_st8(XI_PTR(unsigned char *, eax) + (1), (uint8_t)((uint8_t)t2));
+        L_102f0024:;
+            t1 = ((struct o_10065910_v9 *)eax)->f_1;
+            t2 = ((struct o_10065910_v9 *)eax)->f_0;
+            ((struct o_10065910_v9 *)eax)->f_0 = (uint8_t)((uint8_t)t1);
+            ((struct o_10065910_v9 *)eax)->f_1 = (uint8_t)((uint8_t)t2);
             if (esi != 1u)
             {
-                eax = eax + 2u;
+                eax = (uintptr_t)((((struct o_10065910_v9 *)eax) + (1)));
                 ecx = (ecx & 0xffffff00u) | t1;
-                edx = (edx & 0xffffff00u) | t2;
+                edx = ((uint32_t)edx & 0xffffff00u) | t2;
                 esi = esi - 1u;
                 goto L_102f0024;
             }
-            edx = (edx & 0xffffff00u) | t2;
+            edx = ((uint32_t)edx & 0xffffff00u) | t2;
         }
     }
     *out_edx = edx;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define D3DX_png_do_swap(a0, a1, a2) D3DX_png_do_swap((uintptr_t)(uintptr_t)(a0), (struct o_10065250_v108 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

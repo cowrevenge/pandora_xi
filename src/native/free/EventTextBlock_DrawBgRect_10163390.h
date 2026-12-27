@@ -4,5 +4,5 @@
 #include "objects64.h"
 void EventTextBlock_DrawBgRect(struct o_100030c0_v5 *param_1, uintptr_t in_eax, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define EventTextBlock_DrawBgRect(a0, a1, a2, a3) EventTextBlock_DrawBgRect((struct o_100030c0_v5 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3))
+#define EventTextBlock_DrawBgRect(a0, a1, a2, a3) (XI_SP(a2) EventTextBlock_DrawBgRect((struct o_100030c0_v5 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3)))
 #endif

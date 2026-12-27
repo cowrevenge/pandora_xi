@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "FsTextInput_read_members_indirect_101b5c50.h"
 
-void FsTextInput_read_members_indirect(struct o_101b5300_0 *param_1, uintptr_t *out_eax)
+void FsTextInput_read_members_indirect(struct o_101ae3e0_3 *param_1, uintptr_t *out_eax)
 {
     *out_eax = (uint32_t)((uint32_t)((uint32_t)(param_1->f_f108 != 1)));
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsTextInput_read_members_indirect(a0, a1) FsTextInput_read_members_indirect((struct o_101b5300_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
+#define FsTextInput_read_members_indirect(a0, a1) FsTextInput_read_members_indirect((struct o_101ae3e0_3 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

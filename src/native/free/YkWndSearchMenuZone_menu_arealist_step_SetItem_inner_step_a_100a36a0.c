@@ -21,5 +21,7 @@ void YkWndSearchMenuZone_menu_arealist_step_SetItem_inner_step_a(uint32_t arg_0x
     (YkWndSearchMenuZone_menu_arealist_step_SetItem_inner_step_a_inner_step(arg, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
 }
 
+#undef YkWndSearchMenuZone_menu_arealist_step_SetItem_inner_step_a_inner_step
+
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define YkWndSearchMenuZone_menu_arealist_step_SetItem_inner_step_a(a0, a1) YkWndSearchMenuZone_menu_arealist_step_SetItem_inner_step_a((a1))

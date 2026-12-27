@@ -1,31 +1,46 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10205d40.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10205d40 */
+#define XI_TYPED
 #include "YkWndPartyLeader1_fn_10205d40_10205d40.h"
 #include "CTkMenuCtrlData_set_button_state_1011ae50.h"
-#include "gcConfFlagGet_100e47c0.h"
-#include "get_font_by_index_101c8c30.h"
 
-void YkWndPartyLeader1_fn_10205d40(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: gcConfFlagGet */
+#ifdef XI_JUDGE32
+#include "gcConfFlagGet_100e47c0.h"
+#define gcConfFlagGet(a0) ((uintptr_t)(uint32_t)(gcConfFlagGet)((uint32_t)(uintptr_t)(a0)))
+#else
+extern uintptr_t gcConfFlagGet(uintptr_t);
+#endif
+/* not converted yet: get_font_by_index */
+#ifdef XI_JUDGE32
+#include "get_font_by_index_101c8c30.h"
+#define get_font_by_index(a0, a1) (get_font_by_index)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1))
+#else
+extern void get_font_by_index(uintptr_t, uintptr_t *);
+#endif
+void YkWndPartyLeader1_fn_10205d40(struct o_10205d40_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t uVar1;
+    XI_ENTER
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t uVar1;
     char cVar2;
-    uint32_t piVar3;
-    piVar3 = (uint32_t)(get_font_by_index(1u, out_eax), (*out_eax));
-      cVar2 = gcConfFlagGet(11u);
-      if (cVar2 == '\0') {
-        uVar1 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, piVar3) + (0))) + (3112));
-        xi_st8(XI_PTR(unsigned char *, param_1) + (44), (uint8_t)(0));
-        *out_eax = (CTkMenuCtrlData_set_button_state(xi_ld32(XI_PTR(unsigned char *, param_1) + (8)), 6, uVar1, (pnx_esp - 0xcu), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+    struct o_n8934 **piVar3;
+    piVar3 = (get_font_by_index(1u, out_eax), ((struct o_n8934 **)(*out_eax)));
+    cVar2 = gcConfFlagGet(11u);
+    if (cVar2 == '\0')
+    {
+        uVar1 = (*piVar3)->f_c28;
+        param_1->f_2c = (uint8_t)0;
+        *out_eax = ((XI_AT(-12) CTkMenuCtrlData_set_button_state((struct o_1011a400_0 *)param_1->f_8, 6, uVar1, out_eax, &pnx_callee_ecx, out_edx)), (uint32_t)(*out_eax));
         return;
-      }
-      uVar1 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, piVar3) + (0))) + (3120));
-      xi_st8(XI_PTR(unsigned char *, param_1) + (44), (uint8_t)(1));
-      *out_eax = (CTkMenuCtrlData_set_button_state(xi_ld32(XI_PTR(unsigned char *, param_1) + (8)), 6, uVar1, (pnx_esp - 0xcu), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
-      return;
-/* COW_LIFTED END */
+    }
+    uVar1 = (*piVar3)->f_c30;
+    param_1->f_2c = (uint8_t)1;
+    *out_eax = ((XI_AT(-12) CTkMenuCtrlData_set_button_state((struct o_1011a400_0 *)param_1->f_8, 6, uVar1, out_eax, &pnx_callee_ecx, out_edx)), (uint32_t)(*out_eax));
+    return;
 }
+
+#undef gcConfFlagGet
+#undef get_font_by_index
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndPartyLeader1_fn_10205d40(a0, a1, a2, a3, a4) (XI_SP(a1) YkWndPartyLeader1_fn_10205d40((struct o_10205d40_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

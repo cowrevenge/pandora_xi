@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "Vec3_SubInPlace_100270a0.h"
 
-void Vec3_SubInPlace(struct o_1001e6d0_1 *param_1, struct o_1001e6d0_1 *param_2)
+void Vec3_SubInPlace(struct o_1001e7d0_1 *param_1, struct o_1001e7d0_1 *param_2)
 {
     param_1->f_0 = param_1->f_0 - param_2->f_0;
     param_1->f_4 = param_1->f_4 - param_2->f_4;
@@ -11,4 +11,4 @@ void Vec3_SubInPlace(struct o_1001e6d0_1 *param_1, struct o_1001e6d0_1 *param_2)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Vec3_SubInPlace(a0, a1) Vec3_SubInPlace((struct o_1001e6d0_1 *)(uintptr_t)(a0), (struct o_1001e6d0_1 *)(uintptr_t)(a1))
+#define Vec3_SubInPlace(a0, a1) Vec3_SubInPlace((struct o_1001e7d0_1 *)(uintptr_t)(a0), (struct o_1001e7d0_1 *)(uintptr_t)(a1))

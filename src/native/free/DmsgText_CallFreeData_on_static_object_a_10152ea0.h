@@ -4,5 +4,5 @@
 #include "objects64.h"
 uint32_t DmsgText_CallFreeData_on_static_object_a(uint32_t eax, uint32_t ecx, uint32_t edx, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define DmsgText_CallFreeData_on_static_object_a(a0, a1, a2, a3, a4) DmsgText_CallFreeData_on_static_object_a((a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4))
+#define DmsgText_CallFreeData_on_static_object_a(a0, a1, a2, a3, a4) (XI_SP(a3) DmsgText_CallFreeData_on_static_object_a((a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4)))
 #endif

@@ -10,11 +10,11 @@ void CTkLoot_CTkLoot_OpenLoot_inner_step(struct x_CTkLoot *self, uintptr_t *out_
     {
         return;
     }
-    if (((struct o_1013f0d0_v0 *)inner)->f_8 != 0u)
+    if (((struct o_1013f0d0_v0 *)inner)->f_8 != 0)
     {
         return;
     }
-    struct o_1013f0d0_v3 *vtable = ((struct o_1013f0d0_v0 *)inner)->f_0;
+    struct o_100cd3d0_v24 *vtable = ((struct o_1013f0d0_v0 *)inner)->f_0;
     uint32_t target = vtable->f_44;
     *out_ecx = (uintptr_t)((struct o_1013f0d0_v0 *)inner);
     *out_eax = (uintptr_t)vtable;

@@ -5,7 +5,12 @@
 
 uintptr_t CTkMenuMng_empty_d_wrapper(struct o_10056270_0 *self, uint32_t eax, uint32_t ecx, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
+    XI_ENTER
+#ifdef XI_STACK
+#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
+#else
     uintptr_t l_4;
+#endif
     uintptr_t *buf = &l_4;
     l_4 = (uintptr_t)(&self->p_30);
     *out_eax = (uintptr_t)buf;
@@ -16,5 +21,7 @@ uintptr_t CTkMenuMng_empty_d_wrapper(struct o_10056270_0 *self, uint32_t eax, ui
     return 0u;
 }
 
+#undef l_4
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkMenuMng_empty_d_wrapper(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)CTkMenuMng_empty_d_wrapper((struct o_10056270_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define CTkMenuMng_empty_d_wrapper(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a3) CTkMenuMng_empty_d_wrapper((struct o_10056270_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))

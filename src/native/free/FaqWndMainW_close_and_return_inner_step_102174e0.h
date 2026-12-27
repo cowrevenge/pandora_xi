@@ -4,5 +4,5 @@
 #include "objects64.h"
 uint32_t FaqWndMainW_close_and_return_inner_step(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define FaqWndMainW_close_and_return_inner_step(a0, a1, a2, a3) FaqWndMainW_close_and_return_inner_step((a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))
+#define FaqWndMainW_close_and_return_inner_step(a0, a1, a2, a3) (XI_SP(a1) FaqWndMainW_close_and_return_inner_step((a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))
 #endif

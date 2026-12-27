@@ -4,6 +4,6 @@
 
 void YmSchedulerTask_YmSchedulerTask_clear_global(void)
 {
-    g_1047befc.f_0 = 0;
+    g_1047befc.a_0[0].f_0 = 0;
     return;
 }

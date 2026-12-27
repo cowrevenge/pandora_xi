@@ -1,25 +1,32 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1015e830.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1015e830 */
+#define XI_TYPED
 #include "CTkMenuMng_CTkMenuMng_ResetCurMCD_1015e830.h"
-#include "CTkMenuMng_SearchCurMCD_1015e7e0.h"
 #include "CTkMenuMng_fn_1015db80_1015db80.h"
 
-uint32_t CTkMenuMng_CTkMenuMng_ResetCurMCD(struct CTkMenuMng *self, uint32_t eax, uint32_t ecx, uint32_t pnx_sp0_src, uint32_t *out_eax)
+/* not converted yet: CTkMenuMng_SearchCurMCD */
+#ifdef XI_JUDGE32
+#include "CTkMenuMng_SearchCurMCD_1015e7e0.h"
+#ifdef XI_STACK
+#define CTkMenuMng_SearchCurMCD(sp, a0) ((uintptr_t)(uint32_t)(CTkMenuMng_SearchCurMCD)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(xi_my + (sp))))
+#else
+#define CTkMenuMng_SearchCurMCD(sp, a0) ((uintptr_t)(uint32_t)(CTkMenuMng_SearchCurMCD)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00)))
+#endif
+#else
+extern uintptr_t CTkMenuMng_SearchCurMCD(uintptr_t);
+#define CTkMenuMng_SearchCurMCD(sp, ...) (CTkMenuMng_SearchCurMCD)(__VA_ARGS__)
+#endif
+uint32_t CTkMenuMng_CTkMenuMng_ResetCurMCD(struct o_1015dbb0_0 *self, uintptr_t eax, uintptr_t ecx, uintptr_t *out_eax)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_edx = 0u;
-uint32_t r;
-
-    /* 1015e835: call 0x1015e7e0
-       ecx is still self from entry; one stack argument 0; callee returns bare ret. */
-    r = CTkMenuMng_SearchCurMCD(XI_PTRP(unsigned char *, self), (pnx_esp - 0x8u));
-
-    /* 1015e83d: call 0x1015db80
-       ecx = (uint32_t)(uintptr_t)(self); stack arguments are eax from the first call and 0.
-       Callee pops 8 bytes (two stack words). */
-    *out_eax = (CTkMenuMng_fn_1015db80(XI_PTRP(struct CTkMenuMng *, self), r, 0u, 0u, &pnx_callee_edx), 0u);
-
-    /* Original returns whatever eax is after FUN_1015db80. */
-    return (*out_eax);
+    XI_ENTER
+    uintptr_t pnx_callee_edx = 0u;
+    uintptr_t r;
+    r = CTkMenuMng_SearchCurMCD(-8, (uintptr_t)self);
+    *out_eax = (CTkMenuMng_fn_1015db80((struct o_1015db80_0 *)self, r, 0u, 0u, &pnx_callee_edx), 0u);
+    return (uint32_t)(*out_eax);
     return 0u;
 }
+
+#undef CTkMenuMng_SearchCurMCD
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkMenuMng_CTkMenuMng_ResetCurMCD(a0, a1, a2, a3, a4) (XI_SP(a3) CTkMenuMng_CTkMenuMng_ResetCurMCD((struct o_1015dbb0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4)))

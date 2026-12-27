@@ -6,6 +6,7 @@
 
 void static_init_register_exit_handlers(void *self, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t eax;
     uintptr_t ecx;
     uint32_t edx;
@@ -19,7 +20,7 @@ void static_init_register_exit_handlers(void *self, uint32_t in_eax, uint32_t in
     *out_eax = in_eax;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = (static_init_register_dmsg_cleanup(ecx, eax, out_edx), 0u);
+    t1 = ((XI_AT(-4) static_init_register_dmsg_cleanup(ecx, eax, out_edx)), 0u);
     t2 = (*out_ecx);
     t3 = (uint32_t)(*out_edx);
     if (g_109f9668 & 1u)
@@ -36,9 +37,9 @@ void static_init_register_exit_handlers(void *self, uint32_t in_eax, uint32_t in
         g_109f9668 = (uint8_t)(g_109f9668 | 1u);
     }
     *out_edx = edx;
-    static_init_register_string_cleanup(ecx, eax, out_edx);
+    (XI_AT(0) static_init_register_string_cleanup(ecx, eax, out_edx));
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define static_init_register_exit_handlers(a0, a1, a2, a3, a4, a5, a6) static_init_register_exit_handlers((void *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))
+#define static_init_register_exit_handlers(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a3) static_init_register_exit_handlers((void *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

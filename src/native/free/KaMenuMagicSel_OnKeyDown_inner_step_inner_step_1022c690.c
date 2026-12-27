@@ -1,47 +1,55 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1022c690.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1022c690 */
+#define XI_TYPED
 #include "KaMenuMagicSel_OnKeyDown_inner_step_inner_step_1022c690.h"
 
-void KaMenuMagicSel_OnKeyDown_inner_step_inner_step(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3)
+void KaMenuMagicSel_OnKeyDown_inner_step_inner_step(struct o_10222490_0 *self, uint32_t arg1, uint32_t arg2, uintptr_t arg3)
 {
-uint32_t eax;
+    uintptr_t eax;
     uint32_t edi;
-    uint32_t edx;
+    uintptr_t edx;
     uint32_t esi;
     uint32_t loc_8;
-
-    if ((int32_t)arg3 > 0)
+    if (((int32_t)arg3) > 0)
     {
-        edx = (XI_GLOBAL(uint32_t, 0x10667a74u));
+        edx = g_10667a74;
         esi = 0u;
         edi = 0u;
         loc_8 = 0x80u;
-L_1022c6b9: ;
+    L_1022c6b9:;
         if (arg2 == 0u)
         {
-            eax = xi_ld16(XI_PTR(unsigned char *, loc_8 + (XI_GLOBAL(uint32_t, 0x10667a7cu))));
+            eax = *(uint16_t *)&g_10667a7c->a_0[(int32_t)loc_8];
             goto L_1022c6e0;
         }
-        eax = xi_ld16(XI_PTR(unsigned char *, loc_8 + (XI_GLOBAL(uint32_t, 0x10667a7cu))));
-        if (arg2 >> (xi_ld8(XI_PTR(unsigned char *, eax * 0x64u + edx + 2u)) & 0x1fu) & 1u) goto L_1022c711;
-L_1022c6e0: ;
-        if (arg1 == 0u) goto L_1022c6f7;
-        if ((uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, eax * 0x64u + edx + 2u)) != arg1) goto L_1022c711;
-L_1022c6f7: ;
-        if ((int32_t)esi >= 0)
+        eax = *(uint16_t *)&g_10667a7c->a_0[(int32_t)loc_8];
+        if ((arg2 >> (((struct o_1022b330_v11 *)edx)->a_2[(int32_t)((uint32_t)eax)].f_0_1 & 0x1fu)) & 1u)
         {
-            if ((int32_t)esi < (int32_t)xi_ld32(self + (68)))
+            goto L_1022c711;
+        }
+    L_1022c6e0:;
+        if (arg1 == 0u)
+        {
+            goto L_1022c6f7;
+        }
+        if (((uint32_t)((int16_t)((struct o_1022b330_v11 *)edx)->a_2[(int32_t)((uint32_t)eax)].f_0_2)) != arg1)
+        {
+            goto L_1022c711;
+        }
+    L_1022c6f7:;
+        if (((int32_t)esi) >= 0)
+        {
+            if (((int32_t)esi) < ((int32_t)self->f_44))
             {
-                if (esi * 8u + xi_ld32(self + (32)) != 0u)
+                if (((esi * 8u) + self->f_20) != 0u)
                 {
-                    eax = esi * 8u + xi_ld32(self + (32));
-                    xi_st32(XI_PTR(unsigned char *, eax) + (0), (uint32_t)(edi));
+                    eax = (esi * 8u) + self->f_20;
+                    *((uint32_t *)eax) = edi;
                     esi = esi + 1u;
                 }
             }
         }
-L_1022c711: ;
-        if ((int32_t)(edi + 1u) < (int32_t)arg3)
+    L_1022c711:;
+        if (((int32_t)(edi + 1u)) < ((int32_t)arg3))
         {
             edi = edi + 1u;
             loc_8 = loc_8 + 2u;
@@ -50,3 +58,6 @@ L_1022c711: ;
     }
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define KaMenuMagicSel_OnKeyDown_inner_step_inner_step(a0, a1, a2, a3) KaMenuMagicSel_OnKeyDown_inner_step_inner_step((struct o_10222490_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3))

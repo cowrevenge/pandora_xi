@@ -1,38 +1,37 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10260ca0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10260ca0 */
+#define XI_TYPED
 #include "CBaseInputPin_QueryInterface_W3AGJABU_GUIDPAPAX_10260ca0.h"
 #include "CRendererInputPin_inner_add_ref_1025fcb0.h"
 
-void CBaseInputPin_QueryInterface_W3AGJABU_GUIDPAPAX(uint32_t eax, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
+void CBaseInputPin_QueryInterface_W3AGJABU_GUIDPAPAX(uint32_t eax, uint32_t in_eax, struct o_1000f790_v127 ***arg_0x4, uintptr_t *out_af, uintptr_t *out_cf, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_of, uintptr_t *out_pf, uintptr_t *out_sf, uintptr_t *out_zf)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    /* 0x10260ca0: sub dword ptr [esp + 4], 0x8c
-       This entry is an ADJUSTOR thunk - the second base of a multiply-inherited object - so the
-       `this` our caller left in its own argument word has to walk 8c bytes back before the tail
-       sees it.  The tail reads that same slot straight back out (0x1025fcb0: `mov eax,[esp+4]`), so
-       the store is part of the calling convention and not a scratch value: leave it out and the
-       callee works on an object 8c bytes off, which is the `store=missing` this row used to
-       fail on.  The flags are set because the original sets them; nothing downstream reads them. */
+    XI_ENTER
+#ifdef XI_STACK
+#define a_4 (*(uintptr_t *)(uintptr_t)(xi_my + (4)))
+#else
+    uintptr_t a_4;
+    a_4 = (uintptr_t)arg_0x4;
+#endif
     {
-        uint32_t A = (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4)));
-        uint32_t a = xi_ld32(XI_PTR(unsigned char *, A) + (0)), b = (uint32_t)0x8Cu, r = (uint32_t)(a - b);
-        *out_cf = (uint32_t)a < (uint32_t)b;
-        *out_of = ((((a) ^ (b)) & ((a) ^ (r))) >> 31) & 1u;
-        *out_af = (((a) ^ (b) ^ (r)) >> 4) & 1u;
-        *out_zf = (uint32_t)r == 0;
-        *out_sf = ((r) >> 31) & 1u;
-        *out_pf = PARITY(r);
-        xi_st32(XI_PTR(unsigned char *, A) + (0), (uint32_t)(r));
+        uintptr_t *A = &a_4;
+        uintptr_t a = *A;
+        uint32_t b = 0x8Cu;
+        uintptr_t r = (uint32_t)((uint32_t)a - b);
+        *out_cf = (uint32_t)a < b;
+        *out_of = ((((uint32_t)a ^ b) & ((uint32_t)a ^ (uint32_t)r)) >> 31) & 1u;
+        *out_af = ((((uint32_t)a ^ b) ^ (uint32_t)r) >> 4) & 1u;
+        *out_zf = r == 0;
+        *out_sf = ((uint32_t)r >> 31) & 1u;
+        *out_pf = PARITY((uint32_t)r);
+        *A = r;
     }
-    /* 0x10260ca8: jmp 0x1025fcb0 - a tail jump: no address pushed, no epilogue.  The target's own
-       `ret` pops OUR CALLER's slot out, and our unit is entered the same way the original is. */
-    (CRendererInputPin_inner_add_ref((*out_ecx), pnx_esp, arg_0x4), 0u); return;
+    ((XI_AT(0) CRendererInputPin_inner_add_ref((*out_ecx), (uintptr_t)arg_0x4)), 0u);
     return;
-      return;
-/* COW_LIFTED END */
+    return;
+    return;
 }
+
+#undef a_4
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CBaseInputPin_QueryInterface_W3AGJABU_GUIDPAPAX(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a2) CBaseInputPin_QueryInterface_W3AGJABU_GUIDPAPAX((a0), (a1), (struct o_1000f790_v127 ***)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))

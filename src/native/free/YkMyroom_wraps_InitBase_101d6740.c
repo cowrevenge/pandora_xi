@@ -7,7 +7,7 @@ void YkMyroom_wraps_InitBase(struct o_101d6740_0 *param_1, uintptr_t *out_eax, u
 {
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edx = 0u;
-    Yk_InitBase((struct o_101f67c0_0 *)param_1, 0, (uint32_t)(*out_edx), &pnx_callee_ecx, &pnx_callee_edx);
+    Yk_InitBase((struct o_101f67c0_0 *)param_1, 0, (*out_edx), &pnx_callee_ecx, &pnx_callee_edx);
     param_1->f_0 = (uintptr_t)c_103384c8;
     param_1->f_54 = 0xffffffff;
     param_1->f_5c = 0;

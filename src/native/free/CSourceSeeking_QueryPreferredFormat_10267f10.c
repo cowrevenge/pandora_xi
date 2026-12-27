@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CSourceSeeking_QueryPreferredFormat_10267f10.h"
 
-uint32_t CSourceSeeking_QueryPreferredFormat(struct o_10026de0_0 *arg2, uintptr_t *out_edx)
+uint32_t CSourceSeeking_QueryPreferredFormat(struct o_1000f790_1 *arg2, uintptr_t *out_edx)
 {
     uint32_t t1;
     if (arg2 != 0)
@@ -22,4 +22,4 @@ L_10267f20:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CSourceSeeking_QueryPreferredFormat(a0, a1) CSourceSeeking_QueryPreferredFormat((struct o_10026de0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
+#define CSourceSeeking_QueryPreferredFormat(a0, a1) CSourceSeeking_QueryPreferredFormat((struct o_1000f790_1 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

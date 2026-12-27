@@ -4,12 +4,12 @@
 
 uintptr_t merit_get_record(struct o_100e4c00_0 *arg1, uint32_t arg2)
 {
-    uint32_t ecx;
+    uintptr_t ecx;
     if (arg1 == 0)
     {
         goto L_100e4c28;
     }
-    if (arg1->f_2d000 == 0u)
+    if (arg1->f_2d000 == 0)
     {
         goto L_100e4c28;
     }
@@ -18,7 +18,7 @@ uintptr_t merit_get_record(struct o_100e4c00_0 *arg1, uint32_t arg2)
     {
         goto L_100e4c28;
     }
-    return ecx + (((uint16_t)arg2) * 4u);
+    return (uint32_t)ecx + (((uint16_t)arg2) * 4u);
 L_100e4c28:;
     return 0u;
     return 0u;

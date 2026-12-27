@@ -1,42 +1,40 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10055690.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10055690 */
+#define XI_TYPED
 #include "YmSchedulerTask_string_scan_routine_10055690.h"
 #include "Allocator_Generic_10311bfb.h"
 #include "operator_delete_10311bf0.h"
 
-void YmSchedulerTask_string_scan_routine(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void YmSchedulerTask_string_scan_routine(struct o_100030c0_v5 *self, uintptr_t arg1, uint32_t in_df, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-unsigned af;
-    unsigned cf;
-    uint32_t eax;
-    uint32_t ecx;
-    uint32_t edi;
+    XI_ENTER
+    uint32_t af;
+    uint32_t cf;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edi;
     uint32_t edx;
-    unsigned of;
-    unsigned pf;
-    unsigned sf;
+    uint32_t of;
+    uint32_t pf;
+    uint32_t sf;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
-    unsigned zf;
-    if (xi_ld32(self + (8)) == 0u)
+    uint32_t zf;
+    if (self->f_8 == 0u)
     {
-    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
+        ecx = (uintptr_t)self;
         edx = in_edx;
     }
     else
     {
-        eax = xi_ld32(self + (8));
-        *out_ecx = (uint32_t)(uintptr_t)(self);
+        eax = self->f_8;
+        *out_ecx = (uintptr_t)self;
         *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        *out_eax = operator_delete(eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
-        t1 = (*out_ecx);
-        t2 = (*out_edx);
+        *out_eax = (XI_AT(-8) operator_delete(eax, out_eax, out_ecx));
+        t1 = (uint32_t)(*out_ecx);
+        t2 = (uint32_t)(*out_edx);
         ecx = t1;
         edx = t2;
     }
@@ -49,11 +47,29 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     zf = 1u;
     sf = 0u;
     of = 0u;
-    while (ecx) { { uint8_t a = (uint8_t)eax, b = xi_ld8(XI_PTR(unsigned char *, edi) + (0)), r = (uint8_t)(a - b); cf = a < b; of = ((a ^ b) & (a ^ r)) >> 7 & 1u; af = ((a ^ b ^ r) >> 4) & 1u; zf = r == 0; sf = (r >> 7) & 1u; pf = PARITY(r); } edi += (in_df ? (uint32_t)-1 : 1u); ecx--; if (zf) break; }
-    pnx_esp = pnx_sp0_src - 0xcu;
-    t3 = Allocator_Generic(~ecx, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
-    t4 = (*out_edx);
-    xi_st32(self + (8), (uint32_t)(t3));
+    while ((uint32_t)ecx)
+    {
+        {
+            uint8_t a = (uint8_t)((uint32_t)eax);
+            uint8_t b = *((uint8_t *)edi);
+            uint8_t r = (uint8_t)(a - b);
+            cf = a < b;
+            of = (((a ^ b) & (a ^ r)) >> 7) & 1u;
+            af = (((a ^ b) ^ r) >> 4) & 1u;
+            zf = r == 0;
+            sf = (r >> 7) & 1u;
+            pf = PARITY(r);
+        }
+        edi = (uint32_t)edi + (in_df ? (-1) : 1u);
+        ecx--;
+        if (zf)
+        {
+            break;
+        }
+    }
+    t3 = (uint32_t)(XI_AT(-28) Allocator_Generic(XI_ROOM(~((uint32_t)ecx)), out_eax, out_ecx, out_edx));
+    t4 = (uint32_t)(*out_edx);
+    self->f_8 = t3;
     if (t3 == 0u)
     {
         eax = t3;
@@ -63,18 +79,21 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     {
         eax = t3;
         ecx = arg1;
-        edx = eax - arg1;
-L_100556ca: ;
-        t5 = xi_ld8(XI_PTR(unsigned char *, ecx) + (0));
-        xi_st8(XI_PTR(unsigned char *, ecx + edx), (uint8_t)((uint8_t)t5));
-        if ((uint8_t)t5 != 0u)
+        edx = ((uint32_t)eax) - (uint32_t)arg1;
+    L_100556ca:;
+        t5 = *((uint8_t *)ecx);
+        ((uint8_t *)ecx)[(int32_t)edx] = (uint8_t)((uint8_t)t5);
+        if (((uint8_t)t5) != 0u)
         {
-            eax = (eax & 0xffffff00u) | t5;
-            ecx = ecx + 1u;
+            eax = (((uint32_t)eax) & 0xffffff00u) | t5;
+            ecx = (uintptr_t)(((uint8_t *)ecx) + (1));
             goto L_100556ca;
         }
-        eax = (eax & 0xffffff00u) | t5;
+        eax = (((uint32_t)eax) & 0xffffff00u) | t5;
     }
     *out_edx = edx;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YmSchedulerTask_string_scan_routine(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a6) YmSchedulerTask_string_scan_routine((struct o_100030c0_v5 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))

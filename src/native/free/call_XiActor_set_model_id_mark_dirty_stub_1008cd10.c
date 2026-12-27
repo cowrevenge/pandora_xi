@@ -1,13 +1,15 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1008cd10 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1008cd10.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "call_XiActor_set_model_id_mark_dirty_stub_1008cd10.h"
 #include "XiActor_set_model_id_mark_dirty_1008cce0.h"
 
-void call_XiActor_set_model_id_mark_dirty_stub(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void call_XiActor_set_model_id_mark_dirty_stub(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    (XiActor_set_model_id_mark_dirty((struct o_1008cce0_0 *)((struct o_1008cd10_1 *)(*out_ecx)), 0u), 0u);
-    return;
-}
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
 
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define call_XiActor_set_model_id_mark_dirty_stub(a0, a1, a2) call_XiActor_set_model_id_mark_dirty_stub((a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))
+    (XiActor_set_model_id_mark_dirty(XI_CAST(unsigned char *, (*out_ecx)), 0u), 0u);
+      return;
+/* COW_LIFTED END */
+}

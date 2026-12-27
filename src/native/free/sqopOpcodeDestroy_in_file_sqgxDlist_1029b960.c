@@ -5,12 +5,18 @@
 /* not converted yet: sqMemFree */
 #ifdef XI_JUDGE32
 #include "sqMemFree_10276110.h"
-#define sqMemFree(a0, a1, a2, a3, a5, a6, a7) ((uintptr_t)(uint32_t)(sqMemFree)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
+#ifdef XI_STACK
+#define sqMemFree(sp, a0, a1, a2, a3, a5, a6, a7) ((uintptr_t)(uint32_t)(sqMemFree)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
+#else
+#define sqMemFree(sp, a0, a1, a2, a3, a5, a6, a7) ((uintptr_t)(uint32_t)(sqMemFree)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
+#endif
 #else
 extern uintptr_t sqMemFree(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#define sqMemFree(sp, ...) (sqMemFree)(__VA_ARGS__)
 #endif
 void sqopOpcodeDestroy_in_file_sqgxDlist(void *self, struct o_1029b960_1 *arg1, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     struct o_100030c0_v5 **eax;
     uint32_t ebx;
@@ -48,7 +54,7 @@ void sqopOpcodeDestroy_in_file_sqgxDlist(void *self, struct o_1029b960_1 *arg1, 
         eax = arg1->f_0;
         *out_edx = in_edx;
         t1 = *eax;
-        XI_CALL((uintptr_t)t1->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t1, (uintptr_t)eax);
+        XI_CALL_AT(0, (uintptr_t)t1->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t1, (uintptr_t)eax);
         t2 = (uint32_t)(*out_ecx);
         t3 = (uint32_t)(*out_edx);
         ecx = t2;
@@ -59,7 +65,7 @@ void sqopOpcodeDestroy_in_file_sqgxDlist(void *self, struct o_1029b960_1 *arg1, 
         eax = arg1->f_4;
         *out_edx = (uintptr_t)(*eax);
         t4 = *eax;
-        XI_CALL((uintptr_t)t4->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)eax);
+        XI_CALL_AT(-4, (uintptr_t)t4->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)eax);
         t5 = (uint32_t)(*out_ecx);
         t6 = (*out_edx);
         ecx = t5;
@@ -73,7 +79,7 @@ L_1029b988:;
         eax = *esi;
         *out_edx = edx;
         t7 = *eax;
-        XI_CALL((uintptr_t)t7->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t7, (uintptr_t)eax);
+        XI_CALL_AT(-4, (uintptr_t)t7->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t7, (uintptr_t)eax);
         t8 = (uint32_t)(*out_ecx);
         t9 = (*out_edx);
         ecx = t8;
@@ -90,7 +96,7 @@ L_1029b988:;
         eax = arg1->a_8[2];
         *out_edx = (uintptr_t)(*eax);
         t10 = *eax;
-        XI_CALL((uintptr_t)t10->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)eax);
+        XI_CALL_AT(-12, (uintptr_t)t10->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)eax);
         t11 = (uint32_t)(*out_ecx);
         t12 = (*out_edx);
         ecx = t11;
@@ -101,7 +107,7 @@ L_1029b988:;
         eax = arg1->a_8[3];
         *out_edx = edx;
         t13 = *eax;
-        XI_CALL((uintptr_t)t13->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t13, (uintptr_t)eax);
+        XI_CALL_AT(-4, (uintptr_t)t13->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t13, (uintptr_t)eax);
         t14 = (uint32_t)(*out_ecx);
         t15 = (*out_edx);
         ecx = t14;
@@ -112,7 +118,7 @@ L_1029b988:;
         eax = arg1->a_8[5];
         *out_edx = (uintptr_t)(*eax);
         t16 = *eax;
-        XI_CALL((uintptr_t)t16->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)eax);
+        XI_CALL_AT(-4, (uintptr_t)t16->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)eax);
         t17 = (uint32_t)(*out_ecx);
         t18 = (*out_edx);
         ecx = t17;
@@ -123,15 +129,17 @@ L_1029b988:;
         eax = arg1->a_8[7];
         *out_edx = edx;
         t19 = *eax;
-        XI_CALL((uintptr_t)t19->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t19, (uintptr_t)eax);
+        XI_CALL_AT(-4, (uintptr_t)t19->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t19, (uintptr_t)eax);
         t20 = (uint32_t)(*out_ecx);
         t21 = (*out_edx);
         ecx = t20;
         edx = t21;
     }
-    ((uint32_t)sqMemFree((uintptr_t)arg1, (uintptr_t)(&g_103bc70c), 0x91u, 0u, &pnx_callee_eax, out_ecx, out_edx));
+    ((uint32_t)sqMemFree(-20, (uintptr_t)arg1, (uintptr_t)(&g_103bc70c), 0x91u, 0u, &pnx_callee_eax, out_ecx, out_edx));
     return;
 }
 
+#undef sqMemFree
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqopOpcodeDestroy_in_file_sqgxDlist(a0, a1, a2, a3, a4, a5) sqopOpcodeDestroy_in_file_sqgxDlist((void *)(uintptr_t)(a0), (struct o_1029b960_1 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))
+#define sqopOpcodeDestroy_in_file_sqgxDlist(a0, a1, a2, a3, a4, a5) (XI_SP(a3) sqopOpcodeDestroy_in_file_sqgxDlist((void *)(uintptr_t)(a0), (struct o_1029b960_1 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

@@ -1,54 +1,87 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1029cfe0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1029cfe0 */
+#define XI_TYPED
 #include "R3MA_in_file_sqmdScript_a_1029cfe0.h"
-#include "sqScript_TokenEquals_1028a170.h"
-#include "sq_debug_printf_102858b0.h"
 
-uint32_t R3MA_in_file_sqmdScript_a(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: sq_debug_printf */
+#ifdef XI_JUDGE32
+#include "sq_debug_printf_102858b0.h"
+#ifdef XI_STACK
+#define sq_debug_printf(sp, a0, a2, a3, a4, ...) ((uintptr_t)(uint32_t)(sq_debug_printf)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)xi_up(xi_my + (sp), (uint32_t[]){__VA_ARGS__}, sizeof((uint32_t[]){__VA_ARGS__}) / 4), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
+#else
+#define sq_debug_printf(sp, a0, a2, a3, a4, ...) ((uintptr_t)(uint32_t)(sq_debug_printf)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
+#endif
+#else
+extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
+#define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
+#endif
+/* not converted yet: sqScript_TokenEquals */
+#ifdef XI_JUDGE32
+#include "sqScript_TokenEquals_1028a170.h"
+#ifdef XI_STACK
+#define sqScript_TokenEquals(sp, a0, a1, a2, a3, a4, a6, a7, a8) ((uintptr_t)(uint32_t)(sqScript_TokenEquals)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
+#else
+#define sqScript_TokenEquals(sp, a0, a1, a2, a3, a4, a6, a7, a8) ((uintptr_t)(uint32_t)(sqScript_TokenEquals)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
+#endif
+#else
+extern uintptr_t sqScript_TokenEquals(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+#define sqScript_TokenEquals(sp, ...) (sqScript_TokenEquals)(__VA_ARGS__)
+#endif
+uintptr_t R3MA_in_file_sqmdScript_a(void *self, struct o_10279910_3 *arg1, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t edx;
+    XI_ENTER
+    uintptr_t edx;
     uint32_t esi;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-    if (arg1 != 0u) goto L_1029d010;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    void *t4;
+    uintptr_t t5;
+    uintptr_t t6;
+    uintptr_t t7;
+    if (arg1 != 0)
+    {
+        goto L_1029d010;
+    }
     *out_eax = in_eax;
-    *out_ecx = (uint32_t)(uintptr_t)(self);
+    *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = sq_debug_printf(0x103b379cu, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t1 = sq_debug_printf(-12, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
     t2 = (*out_ecx);
     t3 = (*out_edx);
-    pnx_esp = pnx_sp0_src - 0xcu;
-    *out_eax = sq_debug_printf(0x103bc9a4u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
-L_1029d00b: ;
+    *out_eax = sq_debug_printf(-24, (uintptr_t)(&g_103bc9a4), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103bc9a4));
+L_1029d00b:;
     return 0u;
-L_1029d010: ;
-    if ((int32_t)(XI_GLOBAL(uint32_t, 0x109a2854u)) <= 0) goto L_1029d00b;
+L_1029d010:;
+    if (((int32_t)g_109a2854) <= 0)
+    {
+        goto L_1029d00b;
+    }
     edx = in_edx;
     esi = 0u;
-L_1029d01b: ;
-    t4 = xi_ld32(XI_PTR(unsigned char *, esi * 4u + (XI_GLOBAL(uint32_t, 0x109a284cu))));
-    *out_eax = (XI_GLOBAL(uint32_t, 0x109a284cu));
-    t5 = (XI_GLOBAL(uint32_t, 0x109a284cu));
-    pnx_esp = pnx_sp0_src - 0x10u;
-    t6 = sqScript_TokenEquals(XI_CAST(unsigned char *, t4), arg1, t4, 0u, edx, (pnx_esp - 0xcu), arg1, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+L_1029d01b:;
+    t4 = g_109a284c[(int32_t)esi];
+    *out_eax = (uintptr_t)g_109a284c;
+    t5 = (uintptr_t)g_109a284c;
+    t6 = sqScript_TokenEquals(-28, (uintptr_t)t4, (uintptr_t)arg1, (uintptr_t)t4, 0u, edx, (uintptr_t)arg1, out_ecx, out_edx);
     t7 = (*out_edx);
-    if (t6 == 0u) goto L_1029d040;
+    if (t6 == 0)
+    {
+        goto L_1029d040;
+    }
     edx = t7;
-    if ((int32_t)(esi + 1u) < (int32_t)(XI_GLOBAL(uint32_t, 0x109a2854u)))
+    if (((int32_t)(esi + 1u)) < ((int32_t)g_109a2854))
     {
         esi = esi + 1u;
         goto L_1029d01b;
     }
     return 0u;
-L_1029d040: ;
-    return xi_ld32(XI_PTR(unsigned char *, esi * 4u + (XI_GLOBAL(uint32_t, 0x109a2850u))));
+L_1029d040:;
+    return (uintptr_t)g_109a2850[(int32_t)esi];
     return 0u;
 }
+
+#undef sq_debug_printf
+#undef sqScript_TokenEquals
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define R3MA_in_file_sqmdScript_a(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a4) R3MA_in_file_sqmdScript_a((void *)(uintptr_t)(a0), (struct o_10279910_3 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))))

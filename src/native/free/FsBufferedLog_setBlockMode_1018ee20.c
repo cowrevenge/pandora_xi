@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "FsBufferedLog_setBlockMode_1018ee20.h"
 
-void FsBufferedLog_setBlockMode(struct o_1018ee20_0 *param_1, uint32_t param_2)
+void FsBufferedLog_setBlockMode(struct o_100800a0_v5 *param_1, uint32_t param_2)
 {
     if (param_1->f_4 != 0)
     {
@@ -12,4 +12,4 @@ void FsBufferedLog_setBlockMode(struct o_1018ee20_0 *param_1, uint32_t param_2)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsBufferedLog_setBlockMode(a0, a1) FsBufferedLog_setBlockMode((struct o_1018ee20_0 *)(uintptr_t)(a0), (a1))
+#define FsBufferedLog_setBlockMode(a0, a1) FsBufferedLog_setBlockMode((struct o_100800a0_v5 *)(uintptr_t)(a0), (a1))

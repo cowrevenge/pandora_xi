@@ -9,7 +9,7 @@ void XiActor_GetMoveMode(struct o_100844e0_0 *param_1, uintptr_t *out_eax)
         *out_eax = 0;
         return;
     }
-    *out_eax = (uint32_t)((param_1->f_70->f_124 >> 0x11) & 1);
+    *out_eax = (uint32_t)(((uint32_t)param_1->f_70->f_124 >> 0x11) & 1);
     return;
 }
 

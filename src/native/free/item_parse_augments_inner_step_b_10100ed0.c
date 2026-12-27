@@ -1,12 +1,12 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10100ed0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10100ed0 */
+#define XI_TYPED
 #include "item_parse_augments_inner_step_b_10100ed0.h"
 
-void item_parse_augments_inner_step_b(uint32_t arg1, uint32_t arg2)
+void item_parse_augments_inner_step_b(struct o_10100ed0_0 *arg1, uint32_t arg2)
 {
-uint32_t eax;
+    uint32_t eax;
     uint32_t ebx;
-    uint32_t edx;
+    uintptr_t edx;
     uint32_t esi;
     uint32_t t1;
     uint32_t t2;
@@ -14,48 +14,50 @@ uint32_t eax;
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
-
-    xi_st32(XI_PTR(unsigned char *, arg1) + (256), (uint32_t)(0u));
+    arg1->f_100 = 0u;
     eax = 0u;
     edx = arg2 + 8u;
     ebx = 3u;
-L_10100eee: ;
-    if (xi_ld32(XI_PTR(unsigned char *, edx) + (0)) != 0u)
+L_10100eee:;
+    if ((*((uint32_t *)edx)) != 0u)
     {
-        if (xi_ld32(XI_PTR(unsigned char *, edx) + (-8)) == 0u)
+        if (((uint32_t *)edx)[-2] == 0u)
         {
-            xi_st32(XI_PTR(unsigned char *, arg1 + eax * 8u), (uint32_t)(0x3ffu));
-            xi_st32(XI_PTR(unsigned char *, arg1 + eax * 8u + 4u), (uint32_t)(0u));
-            xi_st32(XI_PTR(unsigned char *, arg1 + eax * 8u + 8u), (uint32_t)(0x3feu));
-            xi_st32(XI_PTR(unsigned char *, arg1 + eax * 8u + 0xcu), (uint32_t)(0u));
+            arg1->a_0[(int32_t)eax].f_0 = 0x3ffu;
+            arg1->a_0[(int32_t)eax].f_4 = 0u;
+            arg1->a_8[(int32_t)eax].f_0 = 0x3feu;
+            arg1->a_8[(int32_t)eax].f_4 = 0u;
             eax = eax + 1u;
         }
         else
         {
-            esi = xi_ld32(XI_PTR(unsigned char *, edx) + (-8));
-            t1 = xi_ld16(XI_PTR(unsigned char *, 0x10362af8u + esi * 0x14u));
-            xi_st32(XI_PTR(unsigned char *, arg1 + eax * 8u + 4u), (uint32_t)(0u));
-            xi_st32(XI_PTR(unsigned char *, arg1 + eax * 8u), (uint32_t)(t1));
-            t2 = xi_ld16(XI_PTR(unsigned char *, 0x10362afau + xi_ld32(XI_PTR(unsigned char *, edx) + (-8)) * 0x14u));
-            xi_st32(XI_PTR(unsigned char *, arg1 + eax * 8u + 8u), (uint32_t)(t2));
-            t3 = (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, 0x10362afcu + xi_ld32(XI_PTR(unsigned char *, edx) + (-4)) + xi_ld32(XI_PTR(unsigned char *, edx) + (-8)) * 0x14u));
-            xi_st32(XI_PTR(unsigned char *, arg1 + eax * 8u + 0xcu), (uint32_t)(t3));
+            esi = ((uint32_t *)edx)[-2];
+            t1 = g_10362af8.a_0[(int32_t)esi].f_0;
+            arg1->a_0[(int32_t)eax].f_4 = 0u;
+            arg1->a_0[(int32_t)eax].f_0 = t1;
+            t2 = ((struct o_10362afa *)&g_10362af8.a_0[0].p_2)->a_0[(int32_t)(((uint32_t *)edx)[-2])].f_0;
+            arg1->a_8[(int32_t)eax].f_0 = t2;
+            t3 = (uint32_t)((int8_t)((struct o_n8559 *)&((struct o_10362afc *)&g_10362af8.a_0[0].p_4)->a_0[(int32_t)(((uint32_t *)edx)[-2])])->a_0[(int32_t)(((uint32_t *)edx)[-1])]);
+            arg1->a_8[(int32_t)eax].f_4 = t3;
             eax = eax + 1u;
         }
-        xi_st32(XI_PTR(unsigned char *, arg1 + xi_ld32(XI_PTR(unsigned char *, arg1) + (256)) * 4u + 0x104u), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, edx) + (0))));
-        t4 = xi_ld32(XI_PTR(unsigned char *, edx) + (8));
-        xi_st32(XI_PTR(unsigned char *, arg1 + xi_ld32(XI_PTR(unsigned char *, arg1) + (256)) * 4u + 0x110u), (uint32_t)(t4));
-        t5 = xi_ld32(XI_PTR(unsigned char *, edx) + (4));
-        xi_st32(XI_PTR(unsigned char *, arg1 + xi_ld32(XI_PTR(unsigned char *, arg1) + (256)) * 4u + 0x11cu), (uint32_t)(t5));
-        t6 = xi_ld32(XI_PTR(unsigned char *, arg1) + (256)) + 1u;
-        xi_st32(XI_PTR(unsigned char *, arg1) + (256), (uint32_t)(t6));
+        arg1->a_104[(int32_t)(arg1->f_100)] = *((uint32_t *)edx);
+        t4 = ((uint32_t *)edx)[2];
+        arg1->a_110[(int32_t)(arg1->f_100)] = t4;
+        t5 = ((uint32_t *)edx)[1];
+        arg1->a_11c[(int32_t)(arg1->f_100)] = t5;
+        t6 = arg1->f_100 + 1u;
+        arg1->f_100 = t6;
         eax = eax + 1u;
     }
     if (ebx != 1u)
     {
-        edx = edx + 0x14u;
+        edx = (uintptr_t)(((uint32_t *)edx) + (5));
         ebx = ebx - 1u;
         goto L_10100eee;
     }
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define item_parse_augments_inner_step_b(a0, a1) item_parse_augments_inner_step_b((struct o_10100ed0_0 *)(uintptr_t)(a0), (a1))

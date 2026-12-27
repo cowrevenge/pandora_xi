@@ -1,22 +1,17 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102e6859 */
 #define XI_TYPED
 #include "CD3DXCodec_DXT5_ctor_102e6859.h"
-
-/* not converted yet: CD3DXCodecDXT_ctor */
-#ifdef XI_JUDGE32
 #include "CD3DXCodecDXT_ctor_102e5db0.h"
-#define CD3DXCodecDXT_ctor(a0, a1, a2, a4) ((uintptr_t)(uint32_t)(CD3DXCodecDXT_ctor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4)))
-#else
-extern uintptr_t CD3DXCodecDXT_ctor(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#endif
+
 void CD3DXCodec_DXT5_ctor(struct o_102e6775_0 *param_1, struct o_102e53e6_1 *param_2, uintptr_t *out_eax, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t pnx_callee_edx = 0u;
-    CD3DXCodecDXT_ctor((uintptr_t)param_1, (uintptr_t)param_2, (uint32_t)(*out_edx), &pnx_callee_edx);
-    param_1->f_0 = (struct o_100252f0_v3 *)c_103463f0;
+    (XI_AT(-8) CD3DXCodecDXT_ctor((struct o_102e5db0_0 *)param_1, (struct o_102e5db0_1 *)param_2, (*out_edx), &pnx_callee_edx));
+    param_1->f_0 = (struct o_10025260_v32 *)c_103463f0;
     *out_eax = (uintptr_t)param_1;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CD3DXCodec_DXT5_ctor(a0, a1, a2, a3, a4) CD3DXCodec_DXT5_ctor((struct o_102e6775_0 *)(uintptr_t)(a0), (struct o_102e53e6_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))
+#define CD3DXCodec_DXT5_ctor(a0, a1, a2, a3, a4) (XI_SP(a2) CD3DXCodec_DXT5_ctor((struct o_102e6775_0 *)(uintptr_t)(a0), (struct o_102e53e6_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

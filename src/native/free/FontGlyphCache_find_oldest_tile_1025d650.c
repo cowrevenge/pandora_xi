@@ -19,7 +19,7 @@ uint32_t FontGlyphCache_find_oldest_tile(struct o_1025d650_0 *self)
         edx = self->f_38 * self->f_38;
         ebx = self->f_4c;
         eax = 0xffffffffu;
-        ecx = self->f_44 + 0x1cu;
+        ecx = (uint32_t)self->f_44 + 0x1cu;
         esi = 0u;
     L_1025d66b:;
         if (((int32_t)((struct o_1025d650_v0 *)ecx)->f_0) < ((int32_t)ebx))

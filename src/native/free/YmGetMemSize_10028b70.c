@@ -10,17 +10,19 @@
 #else
 extern void MemBlock_GetSize(uintptr_t, uintptr_t *);
 #endif
-uintptr_t YmGetMemSize(uint32_t param_1, uint32_t ecx, uint32_t edx, uintptr_t *out_edx)
+uint32_t YmGetMemSize(uint32_t param_1, uint32_t ecx, uint32_t edx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
     Mem_GetPtrMinus0x20(param_1, &pnx_callee_eax);
     eax = (uintptr_t)((struct x_menu_lnowin *)pnx_callee_eax);
     MemBlock_GetSize((uintptr_t)((struct x_menu_lnowin *)eax), &pnx_callee_eax);
-    eax = pnx_callee_eax;
-    *out_edx = pnx_callee_eax;
-    return eax;
+    eax = (uint32_t)pnx_callee_eax;
+    *out_edx = (uint32_t)pnx_callee_eax;
+    return (uint32_t)eax;
 }
 
+#undef MemBlock_GetSize
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmGetMemSize(a0, a1, a2, a3) ((uint32_t)(uintptr_t)YmGetMemSize((a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a3)))
+#define YmGetMemSize(a0, a1, a2, a3) YmGetMemSize((a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a3))

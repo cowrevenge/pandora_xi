@@ -1,13 +1,17 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10293860.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10293860 */
+#define XI_TYPED
 #include "SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_d_inner_step_b_10293860.h"
-#include "free_ftol_10311c6c_10311c6c.h"
 
-void SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_d_inner_step_b(uint32_t arg4, uint32_t arg1, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t arg_0x8, float arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: free_ftol_10311c6c */
+#ifdef XI_JUDGE32
+#include "free_ftol_10311c6c_10311c6c.h"
+#define free_ftol_10311c6c(a0, a1, a2, a3) ((uintptr_t)(uint32_t)(free_ftol_10311c6c)((a0), (a1), (a2), (uint32_t *)(uintptr_t)(a3)))
+#else
+extern uintptr_t free_ftol_10311c6c(double *, unsigned *, uint32_t, uintptr_t *);
+#endif
+void SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_d_inner_step_b(uint32_t *arg4, float *arg1, uint32_t in_fswx, uint32_t arg_0x8, float arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-double d1;
+    double d1;
     double d2;
     uint32_t eax;
     uint32_t ecx;
@@ -15,21 +19,21 @@ double d1;
     uint32_t t3;
     uint32_t t4;
     double x0;
-    if ((int32_t)(arg_0x8 - 1u) <= 0)
+    if (((int32_t)(arg_0x8 - 1u)) <= 0)
     {
         eax = arg_0x8;
         ecx = 0u;
         edx = arg_0x8 - 1u;
-        x0 = (double)(XI_GLOBAL(float, 0x103295d8u));
+        x0 = (double)g_103295d8;
     }
     else
     {
         eax = arg_0x8;
         edx = arg_0x8 - 1u;
-        x0 = (double)(XI_GLOBAL(float, 0x103295d8u));
+        x0 = (double)g_103295d8;
         ecx = 0u;
-L_10293878: ;
-        d1 = (double)xi_ldf32(XI_PTR(unsigned char *, arg1 + ecx * 4u));
+    L_10293878:;
+        d1 = (double)arg1[(int32_t)ecx];
         arg_0x8 = (float)((float)fabs(d1));
         if ((xi_fsw(fabs(d1), x0, (*pnx_top), 1u, in_fswx) & 0x4100u) != 0u)
         {
@@ -40,39 +44,52 @@ L_10293878: ;
             eax = xi_fsw(fabs(d1), x0, (*pnx_top), 1u, in_fswx) & 0x4100u;
             x0 = (double)arg_0x8;
         }
-        if ((int32_t)(ecx + 1u) < (int32_t)edx)
+        if (((int32_t)(ecx + 1u)) < ((int32_t)edx))
         {
             ecx = ecx + 1u;
             goto L_10293878;
         }
         ecx = ecx + 1u;
     }
-    d2 = xi_fr(pnx_fcw, x0 / (double)arg_0xc);
+    d2 = xi_fr(pnx_fcw, x0 / ((double)arg_0xc));
     xi_fpush(pnx_st, pnx_top, d2);
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t3 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
+    t3 = ((uint32_t)free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx));
     if (t3 != 0u)
     {
         eax = t3;
         goto L_102938ac;
     }
     eax = t3;
-    xi_st32(XI_PTR(unsigned char *, arg4) + (0), (uint32_t)(eax));
+    *arg4 = eax;
     return;
-L_102938ac: ;
-    if ((int32_t)eax >= 2) goto L_102938bd;
-    xi_st32(XI_PTR(unsigned char *, arg4) + (0), (uint32_t)(2u));
+L_102938ac:;
+    if (((int32_t)eax) >= 2)
+    {
+        goto L_102938bd;
+    }
+    *arg4 = 2u;
     return;
-L_102938bd: ;
-    if ((int32_t)eax >= 8) goto L_102938ce;
-    xi_st32(XI_PTR(unsigned char *, arg4) + (0), (uint32_t)(4u));
+L_102938bd:;
+    if (((int32_t)eax) >= 8)
+    {
+        goto L_102938ce;
+    }
+    *arg4 = 4u;
     return;
-L_102938ce: ;
-    if ((int32_t)eax >= 128) goto L_102938e1;
-    xi_st32(XI_PTR(unsigned char *, arg4) + (0), (uint32_t)(8u));
+L_102938ce:;
+    if (((int32_t)eax) >= 128)
+    {
+        goto L_102938e1;
+    }
+    *arg4 = 8u;
     return;
-L_102938e1: ;
-    t4 = (((int32_t)eax >= 32768) - 1u & 0xfffffff0u) + 0x20u;
-    xi_st32(XI_PTR(unsigned char *, arg4) + (0), (uint32_t)(t4));
+L_102938e1:;
+    t4 = (((((int32_t)eax) >= 32768) - 1u) & 0xfffffff0u) + 0x20u;
+    *arg4 = t4;
     return;
 }
+
+#undef free_ftol_10311c6c
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_d_inner_step_b(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) SqmoPlaybackChannel_in_file_sqmoPlaybackChannel_d_inner_step_b((uint32_t *)(uintptr_t)(a0), (float *)(uintptr_t)(a1), (a2), (a4), (a5), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))

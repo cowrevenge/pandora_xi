@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "GetChatFilterValue_10193b00.h"
 
-void GetChatFilterValue(struct o_10193b00_0 *param_1, uint32_t param_2, uintptr_t param_3)
+void GetChatFilterValue(struct o_10193b00_0 *param_1, uintptr_t param_2, uintptr_t param_3)
 {
     param_1->f_0 = (uintptr_t)c_10336a00;
     param_1->f_4 = 0;
@@ -12,4 +12,4 @@ void GetChatFilterValue(struct o_10193b00_0 *param_1, uint32_t param_2, uintptr_
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define GetChatFilterValue(a0, a1, a2) GetChatFilterValue((struct o_10193b00_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2))
+#define GetChatFilterValue(a0, a1, a2) GetChatFilterValue((struct o_10193b00_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2))

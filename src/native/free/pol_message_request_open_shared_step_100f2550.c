@@ -1,31 +1,32 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100f2550.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100f2550 */
+#define XI_TYPED
 #include "pol_message_request_open_shared_step_100f2550.h"
 #include "FFMsg_do_StartCallbacks_b_100f3430.h"
 
-uint32_t pol_message_request_open_shared_step(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t pnx_sp0_src, uint32_t *out_eax)
+uintptr_t pol_message_request_open_shared_step(struct o_100f2500_0 *self, uint32_t arg4, struct o_10003710_t3 *arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uintptr_t *out_eax)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t ecx;
+    XI_ENTER
+    struct x_FFMsg *ecx;
     uint32_t t1;
-    uint32_t t2;
-    if (xi_ld32(self + (32)) != 0u)
+    uintptr_t t2;
+    if (self->f_20 != 0)
     {
-        ecx = xi_ld32(self + (32));
+        ecx = self->f_20;
         goto L_100f2561;
     }
     return 0x10u;
-L_100f2561: ;
-    xi_st16(self + (8), (uint16_t)((uint16_t)(xi_ld16(self + (8)) + 1u)));
-    if (xi_ld16(self + (8)) == 0u)
+L_100f2561:;
+    self->f_8 = (uint16_t)((uint16_t)(self->f_8 + 1u));
+    if (self->f_8 == 0u)
     {
-        xi_st16(self + (8), (uint16_t)(1u));
+        self->f_8 = (uint16_t)1u;
     }
-    t1 = (arg1 & 0xffff0000u) | xi_ld16(self + (8));
-    *out_eax = (uint32_t)(uintptr_t)(self);
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (uint32_t)(uintptr_t)(FFMsg_do_StartCallbacks_b(XI_CAST(unsigned char *, ecx), (uint32_t)(uintptr_t)(self), t1, arg1, arg2, arg3, arg4, arg5, 0u, 0u, (pnx_esp - 0x20u)));
+    t1 = (arg1 & 0xffff0000u) | self->f_8;
+    *out_eax = (uintptr_t)self;
+    t2 = (XI_AT(-32) FFMsg_do_StartCallbacks_b((struct o_100f3430_0 *)ecx, (uintptr_t)self, t1, arg1, arg2, arg3, arg4, (struct o_1000da80_t3 *)arg5, 0u, 0u));
     return t2;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define pol_message_request_open_shared_step(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a6) pol_message_request_open_shared_step((struct o_100f2500_0 *)(uintptr_t)(a0), (a1), (struct o_10003710_t3 *)(uintptr_t)(a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7))))

@@ -1,33 +1,53 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1025fd40.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1025fd40 */
+#define XI_TYPED
 #include "CRendererInputPin_SetMediaType_1025fd40.h"
 #include "CBasePin_SetMediaType_10262a10.h"
 
-void CRendererInputPin_SetMediaType(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+void CRendererInputPin_SetMediaType(uint32_t pnx_entry, struct o_1025fd40_1 *self, uint32_t arg1, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, struct o_1025fd40_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_callee_ecx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x8u;
-uint32_t eax;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#else
+    uint32_t l_8;
+    uint32_t l_4;
+#endif
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t eax;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
+    struct o_10005600_0 *t3;
+    uintptr_t t4;
     uint32_t t5;
-    ;
     switch (pnx_entry)
     {
-    case 0x1025fd52u: eax = (*out_eax); edx = (*out_edx); self = XI_CAST(unsigned char *, machine_esi); in_edi = xi_ld32(pnx_sp0 + (-8)); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1025fd52;
-    case 0x1025fd61u: eax = (*out_eax); edx = (*out_edx); in_edi = xi_ld32(pnx_sp0 + (-8)); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1025fd61;
-    default: break;
+        case 1:
+            eax = (uint32_t)(*out_eax);
+            edx = (uint32_t)(*out_edx);
+            self = machine_esi;
+            in_edi = l_8;
+            in_esi = l_4;
+            *out_edi = l_8;
+            *out_esi = l_4;
+            goto E_1025fd52;
+        case 2:
+            eax = (uint32_t)(*out_eax);
+            edx = (uint32_t)(*out_edx);
+            in_edi = l_8;
+            in_esi = l_4;
+            *out_edi = l_8;
+            *out_esi = l_4;
+            goto E_1025fd61;
+        default:
+            break;
     }
-E_1025fd40:
+E_1025fd40:;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t1 = (uint32_t)(uintptr_t)((CBasePin_SetMediaType((uint32_t)(uintptr_t)(self), arg1, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
-    t2 = (*out_edx);
-    if ((int32_t)t1 < 0)
+    t1 = (uint32_t)((uint32_t)((XI_AT(-16) CBasePin_SetMediaType((uintptr_t)self, arg1, out_eax, &pnx_callee_ecx, out_edx)), 0u));
+    t2 = (uint32_t)(*out_edx);
+    if (((int32_t)t1) < 0)
     {
         eax = t1;
         edx = t2;
@@ -35,19 +55,24 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     else
     {
         edx = t2;
-E_1025fd52:
-        *out_eax = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (216))) + (0));
+    E_1025fd52:;
+        *out_eax = (uintptr_t)(*self->f_d8);
         *out_edx = edx;
-        t3 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (216))) + (0));
-    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-        t4 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t3) + (144))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(xi_ld32(self + (216)))), (uint32_t)(uintptr_t)(arg1));
-        t5 = (*out_edx);
+        t3 = *self->f_d8;
+        t4 = XI_CALL_AT(-8, (uintptr_t)t3->f_90, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self->f_d8, (uintptr_t)arg1);
+        t5 = (uint32_t)(*out_edx);
         eax = t4;
         edx = t5;
     }
-E_1025fd61:
+E_1025fd61:;
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = edx;
     return;
 }
+
+#undef l_4
+#undef l_8
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CRendererInputPin_SetMediaType(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a7) CRendererInputPin_SetMediaType(((a0) == 0x1025fd52u ? 1u : (a0) == 0x1025fd61u ? 2u : 0u), (struct o_1025fd40_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (struct o_1025fd40_1 *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))

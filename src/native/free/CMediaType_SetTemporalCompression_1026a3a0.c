@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CMediaType_SetTemporalCompression_1026a3a0.h"
 
-void CMediaType_SetTemporalCompression(struct o_10156470_0 *param_1, uint32_t param_2, uintptr_t *out_eax)
+void CMediaType_SetTemporalCompression(struct o_1006d9c0_v114 *param_1, uint32_t param_2, uintptr_t *out_eax)
 {
     *out_eax = param_2;
     param_1->f_24 = param_2;
@@ -10,4 +10,4 @@ void CMediaType_SetTemporalCompression(struct o_10156470_0 *param_1, uint32_t pa
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CMediaType_SetTemporalCompression(a0, a1, a2) CMediaType_SetTemporalCompression((struct o_10156470_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2))
+#define CMediaType_SetTemporalCompression(a0, a1, a2) CMediaType_SetTemporalCompression((struct o_1006d9c0_v114 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2))

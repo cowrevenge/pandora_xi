@@ -1,29 +1,34 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102b7470.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102b7470 */
+#define XI_TYPED
 #include "game_in_file_sqshSuQuadMesh_a_inner_step_a_inner_step_b_102b7470.h"
 
-uint32_t game_in_file_sqshSuQuadMesh_a_inner_step_a_inner_step_b(uint32_t arg1, uint32_t arg2, uint32_t arg3)
+uint32_t game_in_file_sqshSuQuadMesh_a_inner_step_a_inner_step_b(uintptr_t *arg1, uint32_t *arg2, uintptr_t *arg3)
 {
-uint32_t eax;
-    uint32_t ecx;
-
+    uintptr_t eax;
+    uintptr_t ecx;
     ecx = 0u;
-L_102b747b: ;
-    if (xi_ld32(XI_PTR(unsigned char *, arg1 + xi_ld32(XI_PTR(unsigned char *, arg2 + ecx * 4u)) * 4u)) == 4u)
+L_102b747b:;
+    if (arg1[(int32_t)(arg2[(int32_t)((uint32_t)ecx)])] == 4u)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, arg1 + xi_ld32(XI_PTR(unsigned char *, arg2 + ecx * 4u)) * 4u));
+        eax = arg1[(int32_t)(arg2[(int32_t)((uint32_t)ecx)])];
         goto L_102b7495;
     }
-    eax = xi_ld32(XI_PTR(unsigned char *, arg1 + xi_ld32(XI_PTR(unsigned char *, arg2 + ecx * 4u)) * 4u));
-    if (eax == 5u) goto L_102b7495;
-    if ((int32_t)(ecx + 1u) < 4)
+    eax = arg1[(int32_t)(arg2[(int32_t)((uint32_t)ecx)])];
+    if (eax == 5u)
     {
-        ecx = ecx + 1u;
+        goto L_102b7495;
+    }
+    if (((int32_t)((uint32_t)ecx + 1u)) < 4)
+    {
+        ecx = (uint32_t)ecx + 1u;
         goto L_102b747b;
     }
-    return eax & 0xffffff00u;
-L_102b7495: ;
-    xi_st32(XI_PTR(unsigned char *, arg3) + (0), (uint32_t)(ecx));
-    return (eax & 0xffffff00u) | (uint8_t)(eax | 0xffu);
-    return eax;
+    return (uint32_t)eax & 0xffffff00u;
+L_102b7495:;
+    *arg3 = ecx;
+    return ((uint32_t)eax & 0xffffff00u) | ((uint8_t)((uint32_t)eax | 0xffu));
+    return (uint32_t)eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define game_in_file_sqshSuQuadMesh_a_inner_step_a_inner_step_b(a0, a1, a2) game_in_file_sqshSuQuadMesh_a_inner_step_a_inner_step_b((uintptr_t *)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

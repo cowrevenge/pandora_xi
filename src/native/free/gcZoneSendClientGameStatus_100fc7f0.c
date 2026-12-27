@@ -11,7 +11,7 @@
 #else
 extern uintptr_t gcZoneSendQueSearch(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #endif
-uint32_t gcZoneSendClientGameStatus(void *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t gcZoneSendClientGameStatus(void *self, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t eax;
     uintptr_t ecx;
@@ -53,8 +53,10 @@ L_100fc812:;
     t6 = (*out_edx);
     t7 = (enQueSet((struct o_100ddd20_0 *)esi, 0x24u, 0u, out_edx), 0u);
     return (t7 & 0xffffff00u) | 1u;
-    return (uint32_t)eax;
+    return eax;
 }
 
+#undef gcZoneSendQueSearch
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define gcZoneSendClientGameStatus(a0, a1, a2, a3, a4, a5) gcZoneSendClientGameStatus((void *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))
+#define gcZoneSendClientGameStatus(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)gcZoneSendClientGameStatus((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

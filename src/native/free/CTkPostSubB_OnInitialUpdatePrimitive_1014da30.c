@@ -5,9 +5,14 @@
 /* not converted yet: CTkMenuCtrlData_GetWindowLocate */
 #ifdef XI_JUDGE32
 #include "CTkMenuCtrlData_GetWindowLocate_10118f70.h"
-#define CTkMenuCtrlData_GetWindowLocate(a0, a1, a2, a4, a5, a6, a7, a8, a9, a10) (CTkMenuCtrlData_GetWindowLocate)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a4), (a5), (a6), (a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10))
+#ifdef XI_STACK
+#define CTkMenuCtrlData_GetWindowLocate(sp, a0, a1, a2, a4, a5, a6, a7, a8, a9, a10) (CTkMenuCtrlData_GetWindowLocate)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a4), (a5), (a6), (a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10))
+#else
+#define CTkMenuCtrlData_GetWindowLocate(sp, a0, a1, a2, a4, a5, a6, a7, a8, a9, a10) (CTkMenuCtrlData_GetWindowLocate)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a4), (a5), (a6), (a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10))
+#endif
 #else
 extern void CTkMenuCtrlData_GetWindowLocate(uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#define CTkMenuCtrlData_GetWindowLocate(sp, ...) (CTkMenuCtrlData_GetWindowLocate)(__VA_ARGS__)
 #endif
 /* not converted yet: fn_10312090 */
 #ifdef XI_JUDGE32
@@ -18,6 +23,7 @@ extern uintptr_t fn_10312090(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr
 #endif
 void CTkPostSubB_OnInitialUpdatePrimitive(struct o_1014da30_0 *self, uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     double pnx_callee_st = 0.0;
     uint32_t pnx_callee_top = 0u;
@@ -33,7 +39,7 @@ void CTkPostSubB_OnInitialUpdatePrimitive(struct o_1014da30_0 *self, uint32_t in
     uint32_t t8;
     uint32_t t9;
     t1 = self->f_8;
-    t2 = (CTkMenuCtrlData_GetWindowLocate((uintptr_t)t1, (uintptr_t)(&self->f_54), 0u, (uintptr_t)(&self->f_54), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
+    t2 = (CTkMenuCtrlData_GetWindowLocate(-8, (uintptr_t)t1, (uintptr_t)(&self->f_54), 0u, (uintptr_t)(&self->f_54), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
     t3 = (*out_ecx);
     t4 = self->f_54;
     t5 = self->f_56;
@@ -57,5 +63,8 @@ void CTkPostSubB_OnInitialUpdatePrimitive(struct o_1014da30_0 *self, uint32_t in
     return;
 }
 
+#undef CTkMenuCtrlData_GetWindowLocate
+#undef fn_10312090
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkPostSubB_OnInitialUpdatePrimitive(a0, a1, a2, a3, a4) CTkPostSubB_OnInitialUpdatePrimitive((struct o_1014da30_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))
+#define CTkPostSubB_OnInitialUpdatePrimitive(a0, a1, a2, a3, a4) (XI_SP(a2) CTkPostSubB_OnInitialUpdatePrimitive((struct o_1014da30_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

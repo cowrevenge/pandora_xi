@@ -9,7 +9,7 @@
 #else
 extern uintptr_t gcZonePOLProc(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #endif
-uint32_t gcZoneBackUpPos(void)
+uintptr_t gcZoneBackUpPos(void)
 {
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
@@ -30,8 +30,10 @@ L_100f9d7c:;
     t2 = g_104dfd94;
     ((struct o_100f9d70_v0 *)t2)->f_44bb0 = t1;
     return ((uint32_t)t2 & 0xffffff00u) | 1u;
-    return (uint32_t)eax;
+    return eax;
 }
 
+#undef gcZonePOLProc
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define gcZoneBackUpPos(a0) gcZoneBackUpPos()
+#define gcZoneBackUpPos(a0) ((uint32_t)(uintptr_t)gcZoneBackUpPos())

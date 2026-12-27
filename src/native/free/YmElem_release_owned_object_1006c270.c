@@ -1,20 +1,22 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1006c270 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1006c270.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YmElem_release_owned_object_1006c270.h"
 
-void YmElem_release_owned_object(struct o_1006c270_0 *self, uintptr_t eax, uintptr_t ecx, uintptr_t *out_eax, uintptr_t *out_ecx)
+void YmElem_release_owned_object(unsigned char *self, uint32_t eax, uint32_t ecx, uint32_t *out_eax, uint32_t *out_ecx)
 {
-    struct o_100030c0_v5 **obj = self->f_4;
-    if (obj == 0)
+const uint32_t obj = xi_ld32(self + (4));
+    if (obj == 0u)
     {
         return;
     }
-    struct o_100030c0_v5 *vtbl = *obj;
-    uint32_t target = vtbl->f_8;
-    *out_eax = (uintptr_t)obj;
-    *out_ecx = (uintptr_t)vtbl;
-    XI_CALL((uintptr_t)target, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)obj);
-}
 
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define YmElem_release_owned_object(a0, a1, a2, a3, a4) YmElem_release_owned_object((struct o_1006c270_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))
+    const uint32_t vtbl = xi_ld32(XI_PTR(unsigned char *, obj) + (0));
+    const uint32_t target = xi_ld32(XI_PTR(unsigned char *, vtbl) + (8));
+
+    /* Match the register state at the original call: eax = obj, ecx = vtbl. */
+    *out_eax = obj;
+    *out_ecx = vtbl;
+
+    /* COM/stdcall-style virtual call: callee pops the pushed object pointer. */
+    pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(obj));
+}

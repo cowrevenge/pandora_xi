@@ -1,137 +1,142 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1006b3b0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1006b3b0 */
+#define XI_TYPED
 #include "YmTask_YmTask_ctor_step_release_owned_object_1006b3b0.h"
-#include "YmElem_release_owned_object_1006c270.h"
-#include "YmTask_ctor_step_release_owned_object_inner_step_10075490.h"
 #include "YmTask_ctor_step_release_owned_object_inner_step_a_1006b0e0.h"
 #include "YmTask_ctor_step_release_owned_object_step_thunk_1002c8b0_10044490.h"
 #include "operator_delete_10311bf0.h"
 
-void YmTask_YmTask_ctor_step_release_owned_object(uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: YmElem_release_owned_object */
+#ifdef XI_JUDGE32
+#include "YmElem_release_owned_object_1006c270.h"
+#define YmElem_release_owned_object(a0, a1, a2, a3, a4) (YmElem_release_owned_object)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4))
+#else
+extern void YmElem_release_owned_object(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+#endif
+/* not converted yet: YmTask_ctor_step_release_owned_object_inner_step */
+#ifdef XI_JUDGE32
+#include "YmTask_ctor_step_release_owned_object_inner_step_10075490.h"
+#ifdef XI_STACK
+#define YmTask_ctor_step_release_owned_object_inner_step(sp, a0, a2, a3) (YmTask_ctor_step_release_owned_object_inner_step)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
+#else
+#define YmTask_ctor_step_release_owned_object_inner_step(sp, a0, a2, a3) (YmTask_ctor_step_release_owned_object_inner_step)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
+#endif
+#else
+extern void YmTask_ctor_step_release_owned_object_inner_step(uintptr_t, uintptr_t *, uintptr_t *);
+#define YmTask_ctor_step_release_owned_object_inner_step(sp, ...) (YmTask_ctor_step_release_owned_object_inner_step)(__VA_ARGS__)
+#endif
+void YmTask_YmTask_ctor_step_release_owned_object(uint32_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
-    uint32_t esi;
+    XI_ENTER
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uintptr_t esi;
     uint32_t t1;
-    uint32_t t10;
-    uint32_t t11;
-    uint32_t t12;
-    uint32_t t13;
-    uint32_t t14;
-    uint32_t t15;
-    uint32_t t16;
+    uintptr_t t10;
+    uintptr_t t11;
+    struct o_10001cc0_1 *t12;
+    uintptr_t t13;
+    uintptr_t t14;
+    struct o_10001cc0_1 *t15;
+    uintptr_t t16;
     uint32_t t17;
-    uint32_t t18;
-    uint32_t t19;
-    uint32_t t2;
-    uint32_t t20;
+    uintptr_t t18;
+    uintptr_t t19;
+    uintptr_t t2;
+    uintptr_t t20;
     uint32_t t21;
     uint32_t t22;
-    uint32_t t23;
-    uint32_t t24;
-    uint32_t t25;
-    uint32_t t26;
-    uint32_t t27;
+    uintptr_t t23;
+    uintptr_t t24;
+    uintptr_t t25;
+    struct o_10001cc0_1 *t26;
+    uintptr_t t27;
     uint32_t t28;
-    uint32_t t29;
+    uintptr_t t29;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
+    struct o_10001cc0_1 *t6;
+    uintptr_t t7;
     uint32_t t8;
-    uint32_t t9;
-    if ((XI_GLOBAL(uint32_t, 0x1047c008u)) == 0u)
+    struct o_10001cc0_1 *t9;
+    if (g_1047c008 == 0)
     {
         eax = in_eax;
         edx = in_edx;
     }
     else
     {
-        esi = (XI_GLOBAL(uint32_t, 0x1047c008u));
+        esi = (uintptr_t)g_1047c008;
         *out_eax = in_eax;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t1 = (YmElem_release_owned_object(XI_CAST(unsigned char *, esi), eax, esi, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
+        t1 = (YmElem_release_owned_object((uintptr_t)((struct o_1006b3b0_v3 *)esi), eax, (uintptr_t)((struct o_1006b3b0_v3 *)esi), out_eax, out_ecx), 0u);
         t2 = (*out_ecx);
-        t3 = (*out_edx);
+        t3 = (uint32_t)(*out_edx);
         *out_edx = t3;
-        t4 = operator_delete(esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
-        t5 = (*out_edx);
-        XI_GLOBAL(uint32_t, 0x1047c008u) = (uint32_t)(0u);
-;
+        t4 = (uint32_t)(XI_AT(-8) operator_delete((uintptr_t)((struct o_1006b3b0_v3 *)esi), out_eax, out_ecx));
+        t5 = (uint32_t)(*out_edx);
+        g_1047c008 = 0;
         eax = t4;
         edx = t5;
     }
-    if ((XI_GLOBAL(uint32_t, 0x1047bc94u)) != 0u)
+    if ((*(&g_1047bc0c.f_88)) != 0)
     {
-        ecx = (XI_GLOBAL(uint32_t, 0x1047bc94u));
-        *out_eax = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
-        *out_edx = edx;
-        t6 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
-        pnx_esp = pnx_sp0_src - 0x8u;
-        t7 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t6) + (24))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 1u);
-        t8 = (*out_edx);
-        XI_GLOBAL(uint32_t, 0x1047bc94u) = (uint32_t)(0u);
-;
+        ecx = (uintptr_t)(*(&g_1047bc0c.f_88));
+        *out_eax = (uintptr_t)((struct o_10055620_v2 *)ecx)->f_0;
+        *out_edx = (uint32_t)edx;
+        t6 = ((struct o_10055620_v2 *)ecx)->f_0;
+        t7 = XI_CALL_AT(-8, (uintptr_t)t6->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10055620_v2 *)ecx), (uintptr_t)1u);
+        t8 = (uint32_t)(*out_edx);
+        *(&g_1047bc0c.f_88) = 0;
         eax = t7;
         edx = t8;
     }
-    if ((XI_GLOBAL(uint32_t, 0x1047c000u)) != 0u)
+    if (g_1047c000 != 0)
     {
-        ecx = (XI_GLOBAL(uint32_t, 0x1047c000u));
+        ecx = (uintptr_t)g_1047c000;
         *out_eax = eax;
-        *out_edx = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
-        t9 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
-        pnx_esp = pnx_sp0_src - 0x8u;
-        t10 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t9) + (24))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 1u);
+        *out_edx = (uintptr_t)(*((struct o_10001cc0_1 **)ecx));
+        t9 = *((struct o_10001cc0_1 **)ecx);
+        t10 = XI_CALL_AT(-8, (uintptr_t)t9->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10001cc0_1 **)ecx), (uintptr_t)1u);
         t11 = (*out_edx);
-        XI_GLOBAL(uint32_t, 0x1047c000u) = (uint32_t)(0u);
-;
+        g_1047c000 = 0;
         eax = t10;
         edx = t11;
     }
-    if ((XI_GLOBAL(uint32_t, 0x1047c004u)) != 0u)
+    if (g_1047c004 != 0)
     {
-        ecx = (XI_GLOBAL(uint32_t, 0x1047c004u));
-        *out_eax = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
+        ecx = (uintptr_t)g_1047c004;
+        *out_eax = (uintptr_t)((struct o_1006b3b0_v30 *)ecx)->f_0;
         *out_edx = edx;
-        t12 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
-        pnx_esp = pnx_sp0_src - 0x8u;
-        t13 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t12) + (24))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 1u);
+        t12 = ((struct o_1006b3b0_v30 *)ecx)->f_0;
+        t13 = XI_CALL_AT(-8, (uintptr_t)t12->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_1006b3b0_v30 *)ecx), (uintptr_t)1u);
         t14 = (*out_edx);
-        XI_GLOBAL(uint32_t, 0x1047c004u) = (uint32_t)(0u);
-;
+        g_1047c004 = 0;
         eax = t13;
         edx = t14;
     }
-    if ((XI_GLOBAL(uint32_t, 0x1047bff4u)) == 0u)
+    if (g_1047bff4 == 0)
     {
-        ecx = (XI_GLOBAL(uint32_t, 0x1047bff4u));
+        ecx = (uintptr_t)g_1047bff4;
     }
     else
     {
-        ecx = (XI_GLOBAL(uint32_t, 0x1047bff4u));
+        ecx = (uintptr_t)g_1047bff4;
         *out_eax = eax;
-        *out_edx = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
-        t15 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
-        pnx_esp = pnx_sp0_src - 0x8u;
-        t16 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t15) + (24))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 1u);
-        t17 = (*out_ecx);
+        *out_edx = (uintptr_t)((struct o_1006b3b0_v39 *)ecx)->f_0;
+        t15 = ((struct o_1006b3b0_v39 *)ecx)->f_0;
+        t16 = XI_CALL_AT(-8, (uintptr_t)t15->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_1006b3b0_v39 *)ecx), (uintptr_t)1u);
+        t17 = (uint32_t)(*out_ecx);
         t18 = (*out_edx);
-        XI_GLOBAL(uint32_t, 0x1047bff4u) = (uint32_t)(0u);
-;
+        g_1047bff4 = 0;
         eax = t16;
         ecx = t17;
         edx = t18;
     }
     *out_eax = eax;
-    pnx_esp = pnx_sp0_src - 0x8u;
-    t19 = (YmTask_ctor_step_release_owned_object_step_thunk_1002c8b0((*out_eax), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t19 = ((XI_AT(-12) YmTask_ctor_step_release_owned_object_step_thunk_1002c8b0((*out_eax), edx, out_eax, out_ecx, out_edx)), 0u);
     t20 = (*out_edx);
-    if ((XI_GLOBAL(uint32_t, 0x1047bff8u)) == 0u)
+    if (g_1047bff8 == 0)
     {
         eax = t19;
         edx = t20;
@@ -140,41 +145,43 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     {
         eax = t19;
         edx = t20;
-        esi = (XI_GLOBAL(uint32_t, 0x1047bff8u));
-        pnx_esp = pnx_sp0_src - 0x8u;
-        t21 = (YmTask_ctor_step_release_owned_object_inner_step_a(XI_CAST(unsigned char *, esi), eax, edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
-        t22 = (*out_ecx);
+        esi = (uintptr_t)g_1047bff8;
+        t21 = ((XI_AT(-12) YmTask_ctor_step_release_owned_object_inner_step_a((struct o_1006b0e0_0 *)((struct o_1006b3b0_v59 *)esi), eax, edx, out_eax, out_edx)), 0u);
+        t22 = (uint32_t)(*out_ecx);
         t23 = (*out_edx);
         *out_edx = t23;
-        t24 = pnx_gcall_at(pnx_esp, 0x1002c8b0u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
+        t24 = XI_CALL_AT(-8, (uintptr_t)c_1002c8b0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)((struct o_1006b3b0_v59 *)esi));
         t25 = (*out_edx);
-        XI_GLOBAL(uint32_t, 0x1047bff8u) = (uint32_t)(0u);
-;
+        g_1047bff8 = 0;
         eax = t24;
         edx = t25;
     }
-    if ((XI_GLOBAL(uint32_t, 0x1047bfa8u)) == 0u)
+    if (g_1047bfa8 == 0)
     {
-        ecx = (XI_GLOBAL(uint32_t, 0x1047bfa8u));
+        ecx = g_1047bfa8;
     }
     else
     {
-        ecx = (XI_GLOBAL(uint32_t, 0x1047bfa8u));
-        *out_eax = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
+        ecx = g_1047bfa8;
+        *out_eax = (uintptr_t)((struct o_10056850_v42 *)ecx)->f_0;
         *out_edx = edx;
-        t26 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
-        pnx_esp = pnx_sp0_src - 0x8u;
-        t27 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t26) + (24))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 1u);
-        t28 = (*out_ecx);
+        t26 = ((struct o_10056850_v42 *)ecx)->f_0;
+        t27 = XI_CALL_AT(-8, (uintptr_t)t26->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
+        t28 = (uint32_t)(*out_ecx);
         t29 = (*out_edx);
-        XI_GLOBAL(uint32_t, 0x1047bfa8u) = (uint32_t)(0u);
-;
+        g_1047bfa8 = 0u;
         eax = t27;
         ecx = t28;
         edx = t29;
     }
-    pnx_esp = pnx_sp0_src - 0x8u;
     *out_edx = edx;
-    YmTask_ctor_step_release_owned_object_inner_step(edx, pnx_esp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)); return;
+    YmTask_ctor_step_release_owned_object_inner_step(-8, edx, out_ecx, out_edx);
+    return;
     return;
 }
+
+#undef YmElem_release_owned_object
+#undef YmTask_ctor_step_release_owned_object_inner_step
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YmTask_YmTask_ctor_step_release_owned_object(a0, a1, a2, a3, a4, a5) (XI_SP(a2) YmTask_YmTask_ctor_step_release_owned_object((a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

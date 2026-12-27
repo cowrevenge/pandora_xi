@@ -5,7 +5,7 @@
 void MogLayout4Menu_OnActive(uintptr_t *out_eax)
 {
     *out_eax = g_106631d4;
-    ((struct o_101d3200_v3 *)g_106631d4)->f_7e4 = (uint8_t)1;
+    ((struct o_n8860 *)g_106631d4)->f_7e4 = (uint8_t)1;
     return;
 }
 

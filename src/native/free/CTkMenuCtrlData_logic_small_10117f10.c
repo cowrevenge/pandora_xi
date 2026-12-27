@@ -4,6 +4,7 @@
 
 void CTkMenuCtrlData_logic_small(struct o_10117f10_0 *self, uint32_t in_eax, uint32_t arg_0x4, uint32_t arg_0x8, uintptr_t *out_edx)
 {
+    XI_ENTER
     struct o_1005e0e0_0 **ecx;
     uint32_t t1;
     struct o_1005e0e0_0 *t2;
@@ -19,11 +20,11 @@ void CTkMenuCtrlData_logic_small(struct o_10117f10_0 *self, uint32_t in_eax, uin
     t3 = arg_0x4;
     arg_0x4 = t3;
     *out_edx = t3;
-    (void)XI_CALL((uintptr_t)t2->f_2c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)t2, (uintptr_t)ecx, (uintptr_t)t3);
+    (void)XI_CALL_AT(0, (uintptr_t)t2->f_2c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)t2, (uintptr_t)ecx, (uintptr_t)t3);
     return;
 L_10117f2c:;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkMenuCtrlData_logic_small(a0, a1, a2, a3, a4, a5) CTkMenuCtrlData_logic_small((struct o_10117f10_0 *)(uintptr_t)(a0), (a1), (a3), (a4), (uintptr_t *)(uintptr_t)(a5))
+#define CTkMenuCtrlData_logic_small(a0, a1, a2, a3, a4, a5) (XI_SP(a2) CTkMenuCtrlData_logic_small((struct o_10117f10_0 *)(uintptr_t)(a0), (a1), (a3), (a4), (uintptr_t *)(uintptr_t)(a5)))

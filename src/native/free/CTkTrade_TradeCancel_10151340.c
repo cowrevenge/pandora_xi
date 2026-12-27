@@ -1,40 +1,57 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10151340.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10151340 */
+#define XI_TYPED
 #include "CTkTrade_TradeCancel_10151340.h"
-#include "gcItemTradeCancellSet_100eba10.h"
 
-uint32_t CTkTrade_TradeCancel(unsigned char *self, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_eax)
+/* not converted yet: gcItemTradeCancellSet */
+#ifdef XI_JUDGE32
+#include "gcItemTradeCancellSet_100eba10.h"
+#ifdef XI_STACK
+#define gcItemTradeCancellSet(sp, a0, a2, a3, a4) ((uintptr_t)(uint32_t)(gcItemTradeCancellSet)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
+#else
+#define gcItemTradeCancellSet(sp, a0, a2, a3, a4) ((uintptr_t)(uint32_t)(gcItemTradeCancellSet)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
+#endif
+#else
+extern uintptr_t gcItemTradeCancellSet(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#define gcItemTradeCancellSet(sp, ...) (gcItemTradeCancellSet)(__VA_ARGS__)
+#endif
+uint32_t CTkTrade_TradeCancel(struct o_10151340_0 *self, uintptr_t in_eax, uintptr_t *out_eax)
 {
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t t1;
-    if (xi_ld32(self + (112)) != 0u) goto L_10151350;
-    if (xi_ld32(self + (120)) == 0u)
+    XI_ENTER
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edx = 0u;
+    uintptr_t eax;
+    uintptr_t t1;
+    if (self->a_0[28].f_0 != 0)
+    {
+        goto L_10151350;
+    }
+    if (self->a_0[30].f_0 == 0)
     {
         eax = in_eax;
         goto L_10151375;
     }
-L_10151350: ;
+L_10151350:;
     *out_eax = in_eax;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = gcItemTradeCancellSet(0u, (pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, &pnx_callee_edx);
-    if ((uint8_t)t1 == 0u)
+    t1 = gcItemTradeCancellSet(-4, 0u, out_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    if (((uint8_t)t1) == 0u)
     {
         eax = t1;
         goto L_10151375;
     }
     eax = t1;
-    xi_st32(self + (108), (uint32_t)(0u));
-    xi_st32(self + (112), (uint32_t)(0u));
-    xi_st8(self + (124), (uint8_t)(0u));
-    xi_st32(self + (192), (uint32_t)(0u));
-    xi_st32(self + (32), (uint32_t)(0u));
-    xi_st32(self + (36), (uint32_t)(0u));
-    return (eax & 0xffffff00u) | 1u;
-L_10151375: ;
-    return eax & 0xffffff00u;
-    return eax;
+    self->a_0[27].f_0 = 0u;
+    self->a_0[28].f_0 = 0u;
+    self->f_7c = (uint8_t)0u;
+    self->f_c0 = 0u;
+    self->a_0[8].f_0 = 0u;
+    self->a_0[9].f_0 = 0u;
+    return ((uint32_t)eax & 0xffffff00u) | 1u;
+L_10151375:;
+    return (uint32_t)eax & 0xffffff00u;
+    return (uint32_t)eax;
 }
+
+#undef gcItemTradeCancellSet
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkTrade_TradeCancel(a0, a1, a2, a3) (XI_SP(a2) CTkTrade_TradeCancel((struct o_10151340_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3)))

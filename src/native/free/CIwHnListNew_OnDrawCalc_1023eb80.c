@@ -5,8 +5,8 @@
 void CIwHnListNew_OnDrawCalc(struct o_1023eb80_0 *self, uintptr_t *out_edx)
 {
     uint32_t edx;
-    struct o_1023eb80_v0 *t1;
-    struct o_1023eb80_v0 *t2;
+    struct o_1023ea00_v0 *t1;
+    struct o_1023ea00_v0 *t2;
     if (self->f_18 == 0u)
     {
         goto L_1023eb93;

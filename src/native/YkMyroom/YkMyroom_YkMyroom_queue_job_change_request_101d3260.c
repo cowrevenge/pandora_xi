@@ -1,24 +1,26 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101d3260 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101d3260.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkMyroom_YkMyroom_queue_job_change_request_101d3260.h"
 #include "gcZoneSendQue_SetIfNotQueued_10097fd0.h"
 
-void YkMyroom_YkMyroom_queue_job_change_request(struct o_101d3260_0 *self, uint32_t in_eax, uintptr_t *out_eax, uintptr_t *out_ecx)
+void YkMyroom_YkMyroom_queue_job_change_request(struct YkMyroom *self, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx)
 {
-    uintptr_t pnx_callee_edx = 0u;
-    uintptr_t t1;
-    if (self->f_811 != 1u)
+    uint32_t pnx_callee_edx = 0u;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
+uint32_t t1;
+    if ((self->field_0x811) != 1u)
     {
-        self->f_810 = (uint8_t)0u;
+        self->field_0x810 = (uint8_t)(0u);
+;
         *out_eax = in_eax;
-        t1 = gcZoneSendQue_SetIfNotQueued(((void *)(*out_ecx)), (uintptr_t)c_101d3200, 0u, 0u, out_eax, out_ecx, &pnx_callee_edx);
-        if (((uint8_t)t1) != 0u)
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+        t1 = gcZoneSendQue_SetIfNotQueued(XI_CAST(unsigned char *, (*out_ecx)), 0x101d3200u, 0u, 0u, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx);
+        if ((uint8_t)t1 != 0u)
         {
-            self->f_811 = (uint8_t)1u;
+            self->field_0x811 = (uint8_t)(1u);
+;
         }
     }
     return;
 }
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define YkMyroom_YkMyroom_queue_job_change_request(a0, a1, a2, a3, a4) YkMyroom_YkMyroom_queue_job_change_request((struct o_101d3260_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

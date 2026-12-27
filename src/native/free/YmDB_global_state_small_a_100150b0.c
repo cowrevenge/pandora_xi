@@ -8,7 +8,7 @@ uintptr_t YmDB_global_state_small_a(float arg_0x4)
     uintptr_t t1;
     t1 = g_104568fc;
     d2 = (double)arg_0x4;
-    ((struct o_10014d20_v0 *)t1)->f_330 = (float)((float)d2);
+    ((struct o_10014cf0_v5 *)t1)->f_330 = (float)((float)d2);
     return t1;
     return 0u;
 }

@@ -6,7 +6,7 @@ void Gfx_copy_block_small(struct o_10254090_0 *param_1, uintptr_t param_2, uint3
 {
     uint32_t uVar1;
     uintptr_t puVar2;
-    puVar2 = param_1->f_54;
+    puVar2 = (uintptr_t)param_1->f_54;
     for (uVar1 = param_3 >> 2; uVar1 != 0; uVar1 = uVar1 - 1)
     {
         *((uint32_t *)param_2) = *((uint32_t *)puVar2);
@@ -19,7 +19,7 @@ void Gfx_copy_block_small(struct o_10254090_0 *param_1, uintptr_t param_2, uint3
         puVar2 = (uintptr_t)(((uint8_t *)puVar2) + (1));
         param_2 = (uintptr_t)(((uint8_t *)param_2) + (1));
     }
-    param_1->f_54 = (uint32_t)((uint32_t)(((int32_t)param_1->f_54) + param_3));
+    param_1->f_54 = (struct o_10065bd0_v146 *)(&param_1->f_54->a_0[(int32_t)param_3]);
     return;
 }
 

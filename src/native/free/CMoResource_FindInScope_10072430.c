@@ -1,46 +1,60 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10072430.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10072430 */
+#define XI_TYPED
 #include "CMoResource_FindInScope_10072430.h"
 
-void CMoResource_FindInScope(uint32_t *param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4)
+void CMoResource_FindInScope(struct o_1002d680_1 *param_1, uintptr_t param_2, uint32_t param_3, uintptr_t param_4)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
+    uint32_t iVar1;
     uint32_t uVar2;
-    iVar1 = ((xi_ld8(XI_PTR(unsigned char *, param_2) + (36)) & 0x7f) != 1) - 1;
-      do {
-        uVar2 = xi_ld32(XI_PTR(unsigned char *, param_2) + (36)) & 0x7f;
-        if (uVar2 == 1) {
-          iVar1 = iVar1 + 1;
+    iVar1 = ((((struct o_10072430_1 *)param_2)->f_24 & 0x7f) != 1) - 1;
+    do
+    {
+        uVar2 = ((struct o_10072430_v2 *)param_2)->f_24 & 0x7f;
+        if (uVar2 == 1)
+        {
+            iVar1 = iVar1 + 1;
         }
-        if ((uVar2 == 0) && (iVar1 = iVar1 + -1, iVar1 < 0)) break;
-        if (param_3 == 0) {
-          if ((int32_t)xi_ld32(XI_PTR(unsigned char *, param_2) + (32)) == param_4) {
-    L_1007246a:
-            *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_2) + (20)));
-;
-            return;
-          }
+        if ((uVar2 == 0) && (iVar1 = iVar1 + (-1), iVar1 < 0))
+        {
+            break;
         }
-        else if (uVar2 == param_3) {
-          if (param_4 == 0) goto L_1007246a;
-          if ((int32_t)xi_ld32(XI_PTR(unsigned char *, param_2) + (32)) == param_4) {
-            *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_2) + (20)));
-;
-            return;
-          }
+        if (param_3 == 0)
+        {
+            if ((int32_t)((struct o_10072430_v2 *)param_2)->f_20 == param_4)
+            {
+            L_1007246a:;
+                param_1->a_0[0].f_0 = ((struct o_10072430_v2 *)param_2)->f_14;
+                return;
+            }
         }
-        if (xi_ld32(XI_PTR(unsigned char *, param_2) + (8)) == (uint32_t)0x0) {
-          param_2 = 0;
+        else
+        {
+            if (uVar2 == param_3)
+            {
+                if (param_4 == 0)
+                {
+                    goto L_1007246a;
+                }
+                if ((int32_t)((struct o_10072430_v2 *)param_2)->f_20 == param_4)
+                {
+                    param_1->a_0[0].f_0 = ((struct o_10072430_v2 *)param_2)->f_14;
+                    return;
+                }
+            }
         }
-        else {
-          param_2 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_2) + (8))) + (0));
+        if (((struct o_10072430_v2 *)param_2)->f_8 == 0)
+        {
+            param_2 = 0;
         }
-      } while (param_2 != 0);
-      *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0);
-;
-      return;
-/* COW_LIFTED END */
+        else
+        {
+            param_2 = (uintptr_t)(*((struct o_10072430_v2 *)param_2)->f_8);
+        }
+    }
+    while (param_2 != 0);
+    param_1->a_0[0].f_0 = 0;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CMoResource_FindInScope(a0, a1, a2, a3) CMoResource_FindInScope((struct o_1002d680_1 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3))

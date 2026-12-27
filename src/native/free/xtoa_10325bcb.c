@@ -1,45 +1,51 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10325bcb.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10325bcb */
+#define XI_TYPED
 #include "xtoa_10325bcb.h"
 
-void xtoa(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4)
+void xtoa(uintptr_t param_1, uintptr_t param_2, uintptr_t param_3, uintptr_t param_4)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t pcVar1;
-    uint32_t pcVar2;
+    uintptr_t pcVar1;
+    uintptr_t pcVar2;
     uint32_t uVar3;
     char cVar4;
-    pcVar1 = param_2;
-      if (param_4 != 0) {
-        xi_st8(XI_PTR(unsigned char *, param_2) + (0), (uint8_t)('-'));
-        param_2 = param_2 + 1;
-        param_1 = -param_1;
-        pcVar1 = param_2;
-      }
-      do {
-        pcVar2 = pcVar1;
-        uVar3 = param_1 % param_3;
-        param_1 = param_1 / param_3;
+    pcVar1 = (uintptr_t)((struct o_100a3fe0_3 *)param_2);
+    if (param_4 != 0)
+    {
+        ((struct o_100a3fe0_3 *)param_2)->f_0 = (uint8_t)'-';
+        param_2 = (uintptr_t)(&((struct o_100a3fe0_3 *)param_2)->p_1);
+        param_1 = -(uint32_t)param_1;
+        pcVar1 = (uintptr_t)((struct o_10065250_v108 *)param_2);
+    }
+    do
+    {
+        pcVar2 = (uintptr_t)((struct o_10067de0_v9 *)pcVar1);
+        uVar3 = (uint32_t)param_1 % (uint32_t)param_3;
+        param_1 = (uint32_t)param_1 / (uint32_t)param_3;
         cVar4 = (char)uVar3;
-        if (uVar3 < 10) {
-          cVar4 = cVar4 + '0';
+        if (uVar3 < 10)
+        {
+            cVar4 = cVar4 + '0';
         }
-        else {
-          cVar4 = cVar4 + 'W';
+        else
+        {
+            cVar4 = cVar4 + 'W';
         }
-        xi_st8(XI_PTR(unsigned char *, pcVar2) + (0), (uint8_t)(cVar4));
-        pcVar1 = pcVar2 + 1;
-      } while (param_1 != 0);
-      xi_st8(XI_PTR(unsigned char *, pcVar2) + (1), (uint8_t)('\0'));
-      do {
-        cVar4 = xi_ld8(XI_PTR(unsigned char *, pcVar2) + (0));
-        xi_st8(XI_PTR(unsigned char *, pcVar2) + (0), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, param_2) + (0))));
-        xi_st8(XI_PTR(unsigned char *, param_2) + (0), (uint8_t)(cVar4));
-        pcVar2 = pcVar2 + -1;
-        param_2 = param_2 + 1;
-      } while (param_2 < pcVar2);
-      return;
-/* COW_LIFTED END */
+        ((struct o_10067de0_v9 *)pcVar2)->f_0 = (uint8_t)cVar4;
+        pcVar1 = (uintptr_t)((((struct o_10067de0_v9 *)pcVar2) + (1)));
+    }
+    while (((uint32_t)param_1) != 0);
+    ((struct o_10067de0_v9 *)pcVar2)[1].f_0 = (uint8_t)'\0';
+    do
+    {
+        cVar4 = *((uint8_t *)pcVar2);
+        *((uint8_t *)pcVar2) = (uint8_t)(*((uint8_t *)param_2));
+        *((uint8_t *)param_2) = (uint8_t)cVar4;
+        pcVar2 = (uintptr_t)(((struct x_menu_conf1 *)((unsigned char *)((uint8_t *)pcVar2) - 1)));
+        param_2 = (uintptr_t)(((uint8_t *)param_2) + (1));
+    }
+    while ((uint32_t)param_2 < (uint32_t)pcVar2);
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define xtoa(a0, a1, a2, a3) xtoa((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3))

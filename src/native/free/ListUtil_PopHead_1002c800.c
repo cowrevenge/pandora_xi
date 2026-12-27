@@ -1,49 +1,54 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1002c800.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1002c800 */
+#define XI_TYPED
 #include "ListUtil_PopHead_1002c800.h"
 
-void ListUtil_PopHead(unsigned char *self, uint32_t arg1, uint32_t *out_edx)
+void ListUtil_PopHead(struct o_1002c800_0 *self, uintptr_t *arg1, uintptr_t *out_edx)
 {
-uint32_t eax;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
-
-    if (xi_ld32(self + (8)) != 0u)
+    uintptr_t eax;
+    uintptr_t edx;
+    struct o_1002c800_v5 *t1;
+    uintptr_t t2;
+    if (self->f_8 != 0)
     {
-        edx = xi_ld32(self + (8));
+        edx = self->f_8;
         goto L_1002c82e;
     }
-    edx = xi_ld32(self + (8));
-    if (xi_ld32(self + (4)) != 0u)
+    edx = self->f_8;
+    if (self->f_4 != 0)
     {
-        eax = xi_ld32(self + (4));
+        eax = (uintptr_t)self->f_4;
         goto L_1002c817;
     }
-    xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(edx));
+    *arg1 = edx;
     *out_edx = edx;
     return;
-L_1002c817: ;
-    if (edx != 0u) goto L_1002c82e;
-    t1 = xi_ld32(self + (4));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(t1));
-    xi_st32(XI_PTR(unsigned char *, t1) + (8), (uint32_t)(0u));
-    *out_edx = arg1;
-    return;
-L_1002c82e: ;
-    if (xi_ld32(self + (4)) != 0u)
+L_1002c817:;
+    if (edx != 0)
     {
-        eax = xi_ld32(self + (4));
+        goto L_1002c82e;
+    }
+    t1 = self->f_4;
+    *arg1 = (uintptr_t)t1;
+    t1->f_8 = 0u;
+    *out_edx = (uintptr_t)arg1;
+    return;
+L_1002c82e:;
+    if (self->f_4 != 0)
+    {
+        eax = (uintptr_t)self->f_4;
         goto L_1002c83b;
     }
-    eax = xi_ld32(self + (4));
-    xi_st32(XI_PTR(unsigned char *, edx) + (4), (uint32_t)(eax));
+    eax = (uintptr_t)self->f_4;
+    ((struct o_1002c800_v8 *)edx)->f_4 = eax;
     *out_edx = edx;
     return;
-L_1002c83b: ;
-    xi_st32(XI_PTR(unsigned char *, edx) + (4), (uint32_t)(eax));
-    t2 = xi_ld32(self + (8));
-    xi_st32(XI_PTR(unsigned char *, eax) + (8), (uint32_t)(t2));
+L_1002c83b:;
+    ((struct o_1002c800_v8 *)edx)->f_4 = (uintptr_t)((struct o_1002c800_v5 *)eax);
+    t2 = self->f_8;
+    ((struct o_1002c800_v5 *)eax)->f_8 = t2;
     *out_edx = edx;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define ListUtil_PopHead(a0, a1, a2) ListUtil_PopHead((struct o_1002c800_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

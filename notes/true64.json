@@ -1,36 +1,36 @@
 {
- "at": "2026-12-28T08:28:59",
- "boxed": 12361,
- "gold_boxed": 1806,
- "gold_true64": 4295,
+ "at": "2026-12-28T08:39:43",
+ "boxed": 10058,
+ "gold_boxed": 1422,
+ "gold_true64": 607,
  "judged": 21011,
  "must_become_pointers": {
-  "field": 276,
-  "global": 409,
-  "parameter": 26868
+  "field": 355,
+  "global": 393,
+  "parameter": 27355
  },
  "only_this_reason": {
-  "address_as_number": 19,
-  "fixed_global": 20,
-  "guest_stack": 212,
-  "image_address": 198,
-  "number_as_address": 17,
-  "pointer_in_u32": 22,
-  "raw_offset": 131
+  "address_as_number": 17,
+  "fixed_global": 19,
+  "guest_stack": 13,
+  "image_address": 201,
+  "number_as_address": 12,
+  "pointer_in_u32": 313,
+  "raw_offset": 181
  },
  "reasons": {
-  "address_as_number": 8852,
-  "fixed_global": 5030,
-  "guest_call": 3392,
-  "guest_stack": 9906,
-  "image_address": 7229,
-  "number_as_address": 11366,
-  "pointer_in_u32": 8599,
-  "raw_offset": 10699
+  "address_as_number": 7340,
+  "fixed_global": 4297,
+  "guest_call": 2769,
+  "guest_stack": 7783,
+  "image_address": 5910,
+  "number_as_address": 8961,
+  "pointer_in_u32": 7193,
+  "raw_offset": 8410
  },
  "total": 21505,
- "true64": 8925,
- "trusted_true64": 4289,
+ "true64": 11228,
+ "trusted_true64": 603,
  "units": 21286,
- "waiting_for_judge": 666
+ "waiting_for_judge": 10530
 }

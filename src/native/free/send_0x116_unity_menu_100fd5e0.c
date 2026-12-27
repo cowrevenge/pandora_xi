@@ -26,5 +26,7 @@ void send_0x116_unity_menu(uint32_t param_1, uintptr_t *out_eax, uintptr_t *out_
     return;
 }
 
+#undef gcZoneSendQueSearch
+
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define send_0x116_unity_menu(a0, a1, a2, a3) send_0x116_unity_menu((a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

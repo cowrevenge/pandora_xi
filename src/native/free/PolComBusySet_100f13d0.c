@@ -4,6 +4,6 @@
 
 void PolComBusySet(uint32_t param_1)
 {
-    *((uint32_t *)g_104df774) = (uint32_t)((*((uint32_t *)g_104df774)) | (1 << (param_1 & 0x1f)));
+    g_104df774->f_0 = (uint32_t)(g_104df774->f_0 | (1 << (param_1 & 0x1f)));
     return;
 }

@@ -22,7 +22,7 @@ void zone_map_find_object_by_id(uintptr_t param_1, uintptr_t *out_eax, uintptr_t
         {
             do
             {
-                if (((struct o_101747f0_v5 *)iVar2)->f_40 == param_1)
+                if (((struct o_101747f0_v5 *)iVar2)->f_40_4 == param_1)
                 {
                     *out_eax = (uintptr_t)((struct o_101747f0_v5 *)iVar2);
                     return;

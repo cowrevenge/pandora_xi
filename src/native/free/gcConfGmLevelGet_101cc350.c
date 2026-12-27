@@ -3,7 +3,7 @@
 #include "gcConfGmLevelGet_101cc350.h"
 #include "menu_fulllog_fn_101cc4f0_101cc4f0.h"
 
-uint32_t gcConfGmLevelGet(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t gcConfGmLevelGet(uint32_t arg1, uint32_t arg2, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t eax;
     uint32_t ecx;
@@ -55,8 +55,8 @@ L_101cc392:;
     return ((uint32_t)eax & 0xffffff00u) | 1u;
 L_101cc395:;
     return (uint32_t)eax & 0xffffff00u;
-    return (uint32_t)eax;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define gcConfGmLevelGet(a0, a1, a2, a3, a4) gcConfGmLevelGet((a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))
+#define gcConfGmLevelGet(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)gcConfGmLevelGet((a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

@@ -1,10 +1,10 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10101950.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10101950 */
+#define XI_TYPED
 #include "item_get_resource_entry_shared_step_inner_step_10101950.h"
 
-void item_get_resource_entry_shared_step_inner_step(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx)
+void item_get_resource_entry_shared_step_inner_step(uint32_t arg4, uintptr_t arg5, uint32_t arg6, uint32_t arg7, struct o_100ff920_3 *arg1, struct o_10101950_5 *arg2, uint32_t arg3, uint32_t in_ebx)
 {
-uint32_t cf;
+    uint32_t cf;
     uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
@@ -15,47 +15,49 @@ uint32_t cf;
     uint32_t t1;
     uint32_t t2;
     uint32_t zf;
-
-    if ((int16_t)arg4 > 0)
+    if (((int16_t)arg4) > 0)
     {
         eax = arg6;
         ebx = in_ebx & 0xffffff00u;
         esi = 0u;
         cf = 0u;
         pf = PARITY((uint8_t)arg4);
-        zf = (uint32_t)(int16_t)arg4 == 0u;
-        sf = (int16_t)arg4 < 0;
+        zf = ((uint32_t)((int16_t)arg4)) == 0u;
+        sf = ((int16_t)arg4) < 0;
         of = 0u;
-L_1010196d: ;
-        if (((uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, arg2) + (10)) & 1u << (esi & 0x1fu)) != 0u)
+    L_1010196d:;
+        if ((((uint32_t)((int16_t)arg2->f_a)) & (1u << (esi & 0x1fu))) != 0u)
         {
-            ecx = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, arg2) + (10));
-            if ((uint8_t)arg7 != 0u)
+            ecx = (uint32_t)((int16_t)arg2->f_a);
+            if (((uint8_t)arg7) != 0u)
             {
-                if ((uint8_t)ebx != 0u)
+                if (((uint8_t)ebx) != 0u)
                 {
-                    xi_st32(XI_PTR(unsigned char *, arg1 + eax * 8u), (uint32_t)(0x7cfu));
-                    xi_st32(XI_PTR(unsigned char *, arg1 + eax * 8u + 4u), (uint32_t)(1u));
+                    arg1->a_0[(int32_t)eax].f_0 = 0x7cfu;
+                    arg1->a_0[(int32_t)eax].f_4 = 1u;
                     eax = eax + 1u;
                 }
             }
-            t1 = xi_ld16(XI_PTR(unsigned char *, arg5 + esi * 2u));
-            xi_st32(XI_PTR(unsigned char *, arg1 + eax * 8u), (uint32_t)(t1));
-            t2 = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, arg2 + arg3 * 2u + 0xcu));
-            xi_st32(XI_PTR(unsigned char *, arg1 + eax * 8u + 4u), (uint32_t)(t2));
+            t1 = ((uint16_t *)arg5)[(int32_t)esi];
+            arg1->a_0[(int32_t)eax].f_0 = t1;
+            t2 = (uint32_t)((int16_t)arg2->a_c[(int32_t)arg3]);
+            arg1->a_0[(int32_t)eax].f_4 = t2;
             eax = eax + 1u;
-            ebx = (arg5 & 0xffffff00u) | 1u;
+            ebx = ((uint32_t)arg5 & 0xffffff00u) | 1u;
         }
-        if ((int32_t)(esi + 1u) < (int16_t)arg4)
+        if (((int32_t)(esi + 1u)) < ((int16_t)arg4))
         {
-            cf = esi + 1u < (uint32_t)(int16_t)arg4;
-            pf = PARITY((uint8_t)(esi + 1u - (uint32_t)(int16_t)arg4));
-            zf = esi + 1u == (uint32_t)(int16_t)arg4;
-            sf = (int32_t)(esi + 1u - (uint32_t)(int16_t)arg4) < 0;
-            of = ((esi + 1u ^ (uint32_t)(int16_t)arg4) & (esi + 1u ^ esi + 1u - (uint32_t)(int16_t)arg4)) >> 0x1fu;
+            cf = (esi + 1u) < ((uint32_t)((int16_t)arg4));
+            pf = PARITY((uint8_t)((esi + 1u) - ((uint32_t)((int16_t)arg4))));
+            zf = (esi + 1u) == ((uint32_t)((int16_t)arg4));
+            sf = ((int32_t)((esi + 1u) - ((uint32_t)((int16_t)arg4)))) < 0;
+            of = (((esi + 1u) ^ ((uint32_t)((int16_t)arg4))) & ((esi + 1u) ^ ((esi + 1u) - ((uint32_t)((int16_t)arg4))))) >> 0x1fu;
             esi = esi + 1u;
             goto L_1010196d;
         }
     }
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define item_get_resource_entry_shared_step_inner_step(a0, a1, a2, a3, a4, a5, a6, a7) item_get_resource_entry_shared_step_inner_step((a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (struct o_100ff920_3 *)(uintptr_t)(a4), (struct o_10101950_5 *)(uintptr_t)(a5), (a6), (a7))

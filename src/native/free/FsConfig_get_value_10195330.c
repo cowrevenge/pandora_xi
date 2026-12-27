@@ -23,5 +23,7 @@ void FsConfig_get_value(uintptr_t param_1, uintptr_t *out_eax, uintptr_t *out_ec
     return;
 }
 
+#undef FsConfig_getConfigEntry
+
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define FsConfig_get_value(a0, a1, a2, a3) FsConfig_get_value((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

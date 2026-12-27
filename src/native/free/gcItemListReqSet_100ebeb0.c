@@ -11,6 +11,7 @@ extern uintptr_t gcZoneSendQueSearch(uintptr_t, uintptr_t, uintptr_t, uintptr_t,
 #endif
 uint32_t gcItemListReqSet(uint32_t pnx_entry, void *self, uint32_t in_df, uint32_t in_edi, uint32_t in_edx, uint32_t machine_edi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edi;
@@ -73,7 +74,7 @@ E_100ebecb:;
     return (uint32_t)eax & 0xffffff00u;
 L_100ebece:;
 E_100ebece:;
-    XI_CALL((uintptr_t)c_100fc4d0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)eax, (uintptr_t)4u, (uintptr_t)0u);
+    XI_CALL_AT(-4, (uintptr_t)c_100fc4d0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)eax, (uintptr_t)4u, (uintptr_t)0u);
     t4 = g_104dfd98;
     edi = g_104dfd98 + 0x9868u;
     eax = 0u;
@@ -90,5 +91,7 @@ E_100ebece:;
     return (uint32_t)eax;
 }
 
+#undef gcZoneSendQueSearch
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define gcItemListReqSet(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) gcItemListReqSet(((a0) == 0x100ebeb9u ? 1u : (a0) == 0x100ebecbu ? 2u : (a0) == 0x100ebeceu ? 3u : 0u), (void *)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))
+#define gcItemListReqSet(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a6) gcItemListReqSet(((a0) == 0x100ebeb9u ? 1u : (a0) == 0x100ebecbu ? 2u : (a0) == 0x100ebeceu ? 3u : 0u), (void *)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))

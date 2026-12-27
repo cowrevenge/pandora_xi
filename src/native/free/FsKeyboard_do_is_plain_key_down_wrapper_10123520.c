@@ -20,6 +20,7 @@ extern void getKeyboardDirHMap_shared_step_b(uintptr_t, uintptr_t *);
 #endif
 void FsKeyboard_do_is_plain_key_down_wrapper(uint32_t param_1, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     char cVar1;
     cVar1 = (getKeyboardDirHMap_shared_step_c(param_1, out_eax), (uint32_t)(*out_eax));
@@ -28,10 +29,10 @@ void FsKeyboard_do_is_plain_key_down_wrapper(uint32_t param_1, uint32_t in_esi, 
         cVar1 = (getKeyboardDirHMap_shared_step_b(in_esi, out_eax), (uint32_t)(*out_eax));
         if (cVar1 == '\0')
         {
-            cVar1 = (FsKeyboard_is_plain_key_down_wrapper(4u, in_esi, out_eax, &pnx_callee_ecx, out_edx), (uint32_t)(*out_eax));
+            cVar1 = ((XI_AT(-8) FsKeyboard_is_plain_key_down_wrapper(4u, in_esi, out_eax, &pnx_callee_ecx, out_edx)), (uint32_t)(*out_eax));
             if (cVar1 == '\0')
             {
-                cVar1 = (FsKeyboard_is_plain_key_down_wrapper_a(4u, in_esi, out_eax, &pnx_callee_ecx, out_edx), (uint32_t)(*out_eax));
+                cVar1 = ((XI_AT(-8) FsKeyboard_is_plain_key_down_wrapper_a(4u, in_esi, out_eax, &pnx_callee_ecx, out_edx)), (uint32_t)(*out_eax));
                 if (cVar1 == '\0')
                 {
                     *out_eax = 0;
@@ -44,5 +45,8 @@ void FsKeyboard_do_is_plain_key_down_wrapper(uint32_t param_1, uint32_t in_esi, 
     return;
 }
 
+#undef getKeyboardDirHMap_shared_step_c
+#undef getKeyboardDirHMap_shared_step_b
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsKeyboard_do_is_plain_key_down_wrapper(a0, a1, a2, a3, a4, a5) FsKeyboard_do_is_plain_key_down_wrapper((a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))
+#define FsKeyboard_do_is_plain_key_down_wrapper(a0, a1, a2, a3, a4, a5) (XI_SP(a2) FsKeyboard_do_is_plain_key_down_wrapper((a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

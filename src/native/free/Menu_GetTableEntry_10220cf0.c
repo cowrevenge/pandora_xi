@@ -1,9 +1,12 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10220cf0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10220cf0 */
+#define XI_TYPED
 #include "Menu_GetTableEntry_10220cf0.h"
 
-uint32_t Menu_GetTableEntry(uint32_t arg1, uint32_t arg2)
+struct o_10220cf0_r *Menu_GetTableEntry(uint32_t arg1, uintptr_t arg2)
 {
-return xi_ld32(XI_PTR(unsigned char *, arg2 * 4u + xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10666e88u + arg1 * 4u))) + (0))));
-    return 0u;
+    return (struct o_10220cf0_r *)(*g_10666e88.a_0[(int32_t)arg1])[(int32_t)((uint32_t)arg2)];
+    return 0;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define Menu_GetTableEntry(a0, a1) ((uint32_t)(uintptr_t)Menu_GetTableEntry((a0), (uintptr_t)(uintptr_t)(a1)))

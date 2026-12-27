@@ -3,8 +3,9 @@
 #include "nt_game_shutdown_if_running_100d9a40.h"
 #include "ntGameEnd_101034e0.h"
 
-uint32_t nt_game_shutdown_if_running(uint8_t *self, uint32_t in_eax, uintptr_t *out_eax, uintptr_t *out_ecx)
+uint32_t nt_game_shutdown_if_running(uint8_t *self, uintptr_t in_eax, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
+    XI_ENTER
     uintptr_t pnx_callee_edx = 0u;
     uint32_t eax;
     uint32_t t1;
@@ -13,11 +14,11 @@ uint32_t nt_game_shutdown_if_running(uint8_t *self, uint32_t in_eax, uintptr_t *
     {
         goto L_100d9a48;
     }
-    return in_eax & 0xffffff00u;
+    return (uint32_t)in_eax & 0xffffff00u;
 L_100d9a48:;
     *self = (uint8_t)0u;
     *out_eax = in_eax;
-    t1 = ntGameEnd(((void *)(*out_ecx)), 0u, out_eax, out_ecx, &pnx_callee_edx);
+    t1 = (XI_AT(-4) ntGameEnd(((void *)(*out_ecx)), 0u, out_eax, out_ecx, &pnx_callee_edx));
     if (((uint8_t)t1) == 1u)
     {
         goto L_100d9a57;
@@ -32,4 +33,4 @@ L_100d9a57:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define nt_game_shutdown_if_running(a0, a1, a2, a3, a4) nt_game_shutdown_if_running((uint8_t *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))
+#define nt_game_shutdown_if_running(a0, a1, a2, a3, a4) (XI_SP(a2) nt_game_shutdown_if_running((uint8_t *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

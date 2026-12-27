@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void CMoTask_Clone_shared_step(struct o_10074850_0 *param_1, struct o_10074850_1 *param_2);
+void CMoTask_Clone_shared_step(struct o_10074850_0 *param_1, struct o_100747f0_v27 *param_2);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define CMoTask_Clone_shared_step(a0, a1) CMoTask_Clone_shared_step((struct o_10074850_0 *)(uintptr_t)(a0), (struct o_10074850_1 *)(uintptr_t)(a1))
+#define CMoTask_Clone_shared_step(a0, a1) CMoTask_Clone_shared_step((struct o_10074850_0 *)(uintptr_t)(a0), (struct o_100747f0_v27 *)(uintptr_t)(a1))
 #endif

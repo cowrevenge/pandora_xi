@@ -9,7 +9,7 @@
 #else
 extern uintptr_t JobPointCategoryMenuSubA_OnCreate_shared_step(void);
 #endif
-void JobPointCategoryMenuSubA_OnCreate_shared_step_wrapper(uint32_t param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void JobPointCategoryMenuSubA_OnCreate_shared_step_wrapper(uintptr_t param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     char cVar1;
     if (param_1 == 0)
@@ -22,5 +22,7 @@ void JobPointCategoryMenuSubA_OnCreate_shared_step_wrapper(uint32_t param_1, uin
     return;
 }
 
+#undef JobPointCategoryMenuSubA_OnCreate_shared_step
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define JobPointCategoryMenuSubA_OnCreate_shared_step_wrapper(a0, a1, a2, a3) JobPointCategoryMenuSubA_OnCreate_shared_step_wrapper((a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))
+#define JobPointCategoryMenuSubA_OnCreate_shared_step_wrapper(a0, a1, a2, a3) JobPointCategoryMenuSubA_OnCreate_shared_step_wrapper((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

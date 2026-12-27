@@ -6,10 +6,10 @@ void TargetMenuSubG_get_first_text_by_language(struct o_10156af0_0 *param_1, uin
 {
     if (param_1->f_4 == 3)
     {
-        *out_eax = param_1->f_8;
+        *out_eax = param_1->a_8[0];
         return;
     }
-    *out_eax = param_1->f_18;
+    *out_eax = param_1->a_8[4];
     return;
 }
 

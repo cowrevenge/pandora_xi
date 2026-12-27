@@ -4,5 +4,5 @@
 #include "objects64.h"
 uint32_t CEnumPins_Clone_eh_unwind(struct o_100030c0_v5 *ebp);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define CEnumPins_Clone_eh_unwind(a0, a1) CEnumPins_Clone_eh_unwind((struct o_100030c0_v5 *)(uintptr_t)(a0))
+#define CEnumPins_Clone_eh_unwind(a0, a1) (XI_SP(a1) CEnumPins_Clone_eh_unwind((struct o_100030c0_v5 *)(uintptr_t)(a0)))
 #endif

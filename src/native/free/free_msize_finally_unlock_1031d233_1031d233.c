@@ -3,7 +3,7 @@
 #include "free_msize_finally_unlock_1031d233_1031d233.h"
 #include "free_unlock_1031d077_1031d077.h"
 
-void free_msize_finally_unlock_1031d233(uintptr_t param_1, uint32_t in_eax, uintptr_t *out_edx)
+void free_msize_finally_unlock_1031d233(uintptr_t param_1, uintptr_t in_eax, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_edx = 0u;
@@ -12,4 +12,4 @@ void free_msize_finally_unlock_1031d233(uintptr_t param_1, uint32_t in_eax, uint
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define free_msize_finally_unlock_1031d233(a0, a1, a2) free_msize_finally_unlock_1031d233((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2))
+#define free_msize_finally_unlock_1031d233(a0, a1, a2) free_msize_finally_unlock_1031d233((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

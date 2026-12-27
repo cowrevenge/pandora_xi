@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "XiEvent_CodeSetCancelData_100b55d0.h"
 
-void XiEvent_CodeSetCancelData(struct o_100afcf0_0 *self, uint32_t in_eax)
+void XiEvent_CodeSetCancelData(struct o_100afec0_0 *self, uint32_t in_eax)
 {
     uint32_t eax;
     if (g_10488b00.f_0_1 != 0u)
@@ -21,4 +21,4 @@ L_100b55e8:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiEvent_CodeSetCancelData(a0, a1) XiEvent_CodeSetCancelData((struct o_100afcf0_0 *)(uintptr_t)(a0), (a1))
+#define XiEvent_CodeSetCancelData(a0, a1) XiEvent_CodeSetCancelData((struct o_100afec0_0 *)(uintptr_t)(a0), (a1))

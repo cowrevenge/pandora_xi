@@ -5,12 +5,18 @@
 /* not converted yet: free_NMSG_WRITE_10321d5c */
 #ifdef XI_JUDGE32
 #include "free_NMSG_WRITE_10321d5c_10321d5c.h"
-#define free_NMSG_WRITE_10321d5c(a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11, a12, a13, a14, ...) (free_NMSG_WRITE_10321d5c)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14))
+#ifdef XI_STACK
+#define free_NMSG_WRITE_10321d5c(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11, a12, a13, a14, ...) (free_NMSG_WRITE_10321d5c)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)xi_up(xi_my + (sp), (uint32_t[]){__VA_ARGS__}, sizeof((uint32_t[]){__VA_ARGS__}) / 4), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14))
+#else
+#define free_NMSG_WRITE_10321d5c(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11, a12, a13, a14, ...) (free_NMSG_WRITE_10321d5c)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14))
+#endif
 #else
 extern void free_NMSG_WRITE_10321d5c(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
+#define free_NMSG_WRITE_10321d5c(sp, ...) (free_NMSG_WRITE_10321d5c)(__VA_ARGS__)
 #endif
 void free_FF_MSGBANNER_10321d23(uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
@@ -37,7 +43,7 @@ void free_FF_MSGBANNER_10321d23(uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in
     }
 L_10321d3a:;
     *out_edx = in_edx;
-    (free_NMSG_WRITE_10321d5c(0x0u, 0xfcu, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, out_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, 0xfcu), (*out_eax));
+    (free_NMSG_WRITE_10321d5c(-8, 0x0u, 0xfcu, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, out_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, 0xfcu), (*out_eax));
     t1 = (uint32_t)(*out_edx);
     if (g_109b29d8 == 0)
     {
@@ -49,19 +55,21 @@ L_10321d3a:;
     {
         eax = (uintptr_t)g_109b29d8;
         edx = t1;
-        *out_eax = (uintptr_t)((struct o_101bcb60_v9 *)eax);
+        *out_eax = (uintptr_t)((struct o_10316696_v154 *)eax);
         *out_edx = edx;
-        t2 = XI_CALL((uintptr_t)((struct o_101bcb60_v9 *)eax), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)0xfcu);
+        t2 = XI_CALL_AT(0, (uintptr_t)((struct o_10316696_v154 *)eax), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)0xfcu);
         t3 = (*out_ecx);
         t4 = (uint32_t)(*out_edx);
         eax = t2;
         ecx = t3;
         edx = t4;
     }
-    (free_NMSG_WRITE_10321d5c(0x0u, 0xffu, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, out_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, 0xffu), (uint32_t)(*out_eax));
+    (free_NMSG_WRITE_10321d5c(-8, 0x0u, 0xffu, in_ebp, in_ebx, in_edi, in_esi, in_edi, in_esi, out_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, 0xffu), (uint32_t)(*out_eax));
 L_10321d5b:;
     return;
 }
 
+#undef free_NMSG_WRITE_10321d5c
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define free_FF_MSGBANNER_10321d23(a0, a1, a2, a3, a4, a5, a6, a7, a8) free_FF_MSGBANNER_10321d23((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))
+#define free_FF_MSGBANNER_10321d23(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a5) free_FF_MSGBANNER_10321d23((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

@@ -1,76 +1,112 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101116b0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101116b0 */
+#define XI_TYPED
 #include "FDtNode_GetLinkedNodeID_101116b0.h"
 
-void FDtNode_GetLinkedNodeID(uint32_t *param_1, uint32_t param_2, uint32_t param_3, uint32_t *out_eax)
+void FDtNode_GetLinkedNodeID(struct o_101116b0_0 *param_1, uintptr_t param_2, struct o_10003710_v50 *param_3, uintptr_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
+    uintptr_t iVar1;
     uint32_t uVar2;
-    uint32_t puVar3;
-    int iVar4;
+    uintptr_t puVar3;
+    uint32_t iVar4;
     uint8_t local_d;
-    uint32_t local_4;
+    uintptr_t local_4;
     local_d = 0;
-    local_4 = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 84u)));
-      do {
-        if ((xi_ld32(XI_PTR(unsigned char *, local_4) + (4)) == 0) || ((uint32_t)xi_ld32(XI_PTR(unsigned char *, local_4) + (8)) == (uint32_t)0x0)) {
-          *out_eax = (uint32_t)(local_d); return;
+    local_4 = (uintptr_t)param_1->f_54;
+    do
+    {
+        if ((((struct o_101116b0_v0 *)local_4)->f_4 == 0) || (((struct o_101116b0_v0 *)local_4)->f_8 == 0))
+        {
+            *out_eax = (uint32_t)local_d;
+            return;
         }
-        iVar1 = xi_ld32(XI_PTR(unsigned char *, local_4) + (0));
+        iVar1 = ((struct o_101116b0_v0 *)local_4)->f_0;
         iVar4 = 0;
         puVar3 = param_2;
-        do {
-          uVar2 = xi_ld32(XI_PTR(unsigned char *, (iVar1 - (int)param_2) + (int)puVar3));
-          if (xi_ld32(XI_PTR(unsigned char *, puVar3) + (0)) < uVar2) {
-            *out_eax = (uint32_t)(local_d); return;
-          }
-          if (uVar2 < xi_ld32(XI_PTR(unsigned char *, puVar3) + (0))) break;
-          iVar4 = iVar4 + 1;
-          puVar3 = puVar3 + 4u * (uint32_t)(1);
-        } while (iVar4 < 3);
+        do
+        {
+            uVar2 = *(uint32_t *)&((struct o_101116b0_v7 *)puVar3)->a_0_1[(int32_t)((uint32_t)iVar1 - ((int)param_2))];
+            if (((struct o_101116b0_v7 *)puVar3)->f_0_4 < uVar2)
+            {
+                *out_eax = (uint32_t)local_d;
+                return;
+            }
+            if (uVar2 < ((struct o_101116b0_v7 *)puVar3)->f_0_4)
+            {
+                break;
+            }
+            iVar4 = iVar4 + 1;
+            puVar3 = (uintptr_t)((((struct o_101116b0_v7 *)puVar3) + (1)));
+        }
+        while (iVar4 < 3);
         iVar4 = 0;
         puVar3 = param_2;
-        do {
-          uVar2 = xi_ld32(XI_PTR(unsigned char *, (iVar1 - (int)param_2) + (int)puVar3));
-          if (xi_ld32(XI_PTR(unsigned char *, puVar3) + (0)) < uVar2) break;
-          if (uVar2 < xi_ld32(XI_PTR(unsigned char *, puVar3) + (0))) goto L_1011172d;
-          iVar4 = iVar4 + 1;
-          puVar3 = puVar3 + 4u * (uint32_t)(1);
-        } while (iVar4 < 3);
-        if ((int32_t)xi_ld32(XI_PTR(unsigned char *, iVar1) + (12)) == 0) {
-          local_d = xi_ld8(XI_PTR(unsigned char *, iVar1) + (24));
-        }
-        else {
-          iVar4 = 0;
-          puVar3 = param_3;
-          do {
-            uVar2 = xi_ld32(XI_PTR(unsigned char *, (iVar1 - (int)param_3) + (int)puVar3));
-            if (xi_ld32(XI_PTR(unsigned char *, puVar3) + (0)) < uVar2) {
-              *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(local_d) & 0xffu)); return;
+        do
+        {
+            uVar2 = *(uint32_t *)&((struct o_101116b0_v7 *)puVar3)->a_0_1[(int32_t)((uint32_t)iVar1 - ((int)param_2))];
+            if (((struct o_101116b0_v7 *)puVar3)->f_0_4 < uVar2)
+            {
+                break;
             }
-            if (uVar2 < xi_ld32(XI_PTR(unsigned char *, puVar3) + (0))) break;
-            iVar4 = iVar4 + 1;
-            puVar3 = puVar3 + 4u * (uint32_t)(1);
-          } while (iVar4 < 3);
-          iVar4 = 0;
-          puVar3 = param_3;
-          while( 1 ) {
-            uVar2 = xi_ld32(XI_PTR(unsigned char *, (iVar1 - (int)param_3) + (int)puVar3));
-            if (xi_ld32(XI_PTR(unsigned char *, puVar3) + (0)) < uVar2) goto L_10111775;
-            if (uVar2 < xi_ld32(XI_PTR(unsigned char *, puVar3) + (0))) break;
-            iVar4 = iVar4 + 1;
-            puVar3 = puVar3 + 4u * (uint32_t)(1);
-            if (2 < iVar4) {
-    L_10111775:
-              *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(xi_ld8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, local_4) + (0))) + (24))) & 0xffu)); return;
+            if (uVar2 < ((struct o_101116b0_v7 *)puVar3)->f_0_4)
+            {
+                goto L_1011172d;
             }
-          }
+            iVar4 = iVar4 + 1;
+            puVar3 = (uintptr_t)((((struct o_101116b0_v7 *)puVar3) + (1)));
         }
-    L_1011172d:
-        local_4 = (uint32_t)xi_ld32(XI_PTR(unsigned char *, local_4) + (8));
-      } while( 1 );
-/* COW_LIFTED END */
+        while (iVar4 < 3);
+        if (((int32_t)((struct o_101116b0_v5 *)iVar1)->f_c) == 0)
+        {
+            local_d = ((struct o_101116b0_v5 *)iVar1)->f_18;
+        }
+        else
+        {
+            iVar4 = 0;
+            puVar3 = (uintptr_t)param_3;
+            do
+            {
+                uVar2 = *(uint32_t *)&((struct o_101116b0_v7 *)puVar3)->a_0_1[(int32_t)((uint32_t)(iVar1 - (uintptr_t)param_3))];
+                if (((struct o_101116b0_v7 *)puVar3)->f_0_4 < uVar2)
+                {
+                    *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (((uint32_t)local_d) & 0xffu));
+                    return;
+                }
+                if (uVar2 < ((struct o_101116b0_v7 *)puVar3)->f_0_4)
+                {
+                    break;
+                }
+                iVar4 = iVar4 + 1;
+                puVar3 = (uintptr_t)((((struct o_101116b0_v7 *)puVar3) + (1)));
+            }
+            while (iVar4 < 3);
+            iVar4 = 0;
+            puVar3 = (uintptr_t)param_3;
+            while (1)
+            {
+                uVar2 = *(uint32_t *)&((struct o_101116b0_v7 *)puVar3)->a_0_1[(int32_t)((uint32_t)(iVar1 - (uintptr_t)param_3))];
+                if (((struct o_101116b0_v7 *)puVar3)->f_0_4 < uVar2)
+                {
+                    goto L_10111775;
+                }
+                if (uVar2 < ((struct o_101116b0_v7 *)puVar3)->f_0_4)
+                {
+                    break;
+                }
+                iVar4 = iVar4 + 1;
+                puVar3 = (uintptr_t)((((struct o_101116b0_v7 *)puVar3) + (1)));
+                if (2 < iVar4)
+                {
+                L_10111775:;
+                    *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (((uint32_t)((struct o_101116b0_v5 *)((struct o_101116b0_v0 *)local_4)->f_0)->f_18) & 0xffu));
+                    return;
+                }
+            }
+        }
+    L_1011172d:;
+        local_4 = (uintptr_t)((struct o_101116b0_v0 *)local_4)->f_8;
+    }
+    while (1);
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FDtNode_GetLinkedNodeID(a0, a1, a2, a3) FDtNode_GetLinkedNodeID((struct o_101116b0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (struct o_10003710_v50 *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

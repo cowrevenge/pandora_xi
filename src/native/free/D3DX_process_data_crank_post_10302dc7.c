@@ -6,7 +6,7 @@ void D3DX_process_data_crank_post(uint32_t pnx_entry, uint32_t arg4, struct o_10
 {
     uintptr_t eax;
     uintptr_t edx;
-    struct o_10019030_0 *t1;
+    struct o_1000f790_v127 *t1;
     uintptr_t t2;
     uintptr_t t3;
     switch (pnx_entry)

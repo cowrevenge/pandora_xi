@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "item_name_cache_expire_101eff80.h"
 
-void item_name_cache_expire(uintptr_t param_1, uint32_t in_eax, uintptr_t in_ecx, uint32_t in_edx)
+void item_name_cache_expire(uintptr_t param_1, uintptr_t in_eax, uintptr_t in_ecx, uint32_t in_edx)
 {
     uintptr_t iVar1;
     uint32_t iVar2;
@@ -22,4 +22,4 @@ void item_name_cache_expire(uintptr_t param_1, uint32_t in_eax, uintptr_t in_ecx
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define item_name_cache_expire(a0, a1, a2, a3) item_name_cache_expire((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (a3))
+#define item_name_cache_expire(a0, a1, a2, a3) item_name_cache_expire((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3))

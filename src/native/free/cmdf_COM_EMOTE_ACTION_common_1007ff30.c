@@ -1,25 +1,29 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1007ff30.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1007ff30 */
+#define XI_TYPED
 #include "cmdf_COM_EMOTE_ACTION_common_1007ff30.h"
 
-uint32_t cmdf_COM_EMOTE_ACTION_common(uint32_t in_df, uint32_t pnx_sp0_src, uint32_t arg_0x4)
+uint32_t cmdf_COM_EMOTE_ACTION_common(uintptr_t in_df, struct x_menu_conf1 *arg_0x4)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-unsigned af;
-    unsigned cf;
-    uint32_t eax;
+    uintptr_t a_4;
+    a_4 = (uintptr_t)arg_0x4;
+    uint32_t af;
+    uint32_t cf;
+    uintptr_t eax;
     uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
-    uint32_t esi;
-    unsigned of;
-    unsigned pf;
-    unsigned sf;
-    unsigned zf;
-    if (arg_0x4 == 0u) goto L_1007ff9b;
+    uintptr_t edi;
+    struct x_menu_conf1 *edx;
+    uintptr_t esi;
+    uint32_t of;
+    uint32_t pf;
+    uint32_t sf;
+    uint32_t zf;
+    if (arg_0x4 == 0)
+    {
+        goto L_1007ff9b;
+    }
     edx = arg_0x4;
-    esi = edx;
-    edi = 0x10358128u;
+    esi = (uintptr_t)edx;
+    edi = (uintptr_t)(&g_10358128);
     ecx = 5u;
     cf = 0u;
     pf = PARITY(0u);
@@ -27,20 +31,43 @@ unsigned af;
     zf = 1u;
     sf = 0u;
     of = 0u;
-    while (ecx) { { uint8_t a = xi_ld8(XI_PTR(unsigned char *, esi) + (0)), b = xi_ld8(XI_PTR(unsigned char *, edi) + (0)), r = (uint8_t)(a - b); cf = a < b; of = ((a ^ b) & (a ^ r)) >> 7 & 1u; af = ((a ^ b ^ r) >> 4) & 1u; zf = r == 0; sf = (r >> 7) & 1u; pf = PARITY(r); } esi += (in_df ? (uint32_t)-1 : 1u); edi += (in_df ? (uint32_t)-1 : 1u); ecx--; if (!zf) break; }
+    while (ecx)
+    {
+        {
+            uint8_t a = *((uint8_t *)esi);
+            uint8_t b = *((uint8_t *)edi);
+            uint8_t r = (uint8_t)(a - b);
+            cf = a < b;
+            of = (((a ^ b) & (a ^ r)) >> 7) & 1u;
+            af = (((a ^ b) ^ r) >> 4) & 1u;
+            zf = r == 0;
+            sf = (r >> 7) & 1u;
+            pf = PARITY(r);
+        }
+        esi = (uint32_t)esi + (in_df ? (-1) : 1u);
+        edi = (uint32_t)edi + (in_df ? (-1) : 1u);
+        ecx--;
+        if (!zf)
+        {
+            break;
+        }
+    }
     if (zf)
     {
         eax = 0u;
     }
     else
     {
-        eax = -cf + 1u - cf;
+        eax = ((-cf) + 1u) - cf;
     }
-    if (eax != 0u) goto L_1007ff5d;
+    if (((uint32_t)eax) != 0u)
+    {
+        goto L_1007ff5d;
+    }
     return 1u;
-L_1007ff5d: ;
-    esi = edx;
-    edi = 0x10358120u;
+L_1007ff5d:;
+    esi = (uintptr_t)edx;
+    edi = (uintptr_t)(&g_10358120);
     ecx = 7u;
     cf = 0u;
     pf = PARITY(0u);
@@ -48,20 +75,43 @@ L_1007ff5d: ;
     zf = 1u;
     sf = 0u;
     of = 0u;
-    while (ecx) { { uint8_t a = xi_ld8(XI_PTR(unsigned char *, esi) + (0)), b = xi_ld8(XI_PTR(unsigned char *, edi) + (0)), r = (uint8_t)(a - b); cf = a < b; of = ((a ^ b) & (a ^ r)) >> 7 & 1u; af = ((a ^ b ^ r) >> 4) & 1u; zf = r == 0; sf = (r >> 7) & 1u; pf = PARITY(r); } esi += (in_df ? (uint32_t)-1 : 1u); edi += (in_df ? (uint32_t)-1 : 1u); ecx--; if (!zf) break; }
+    while (ecx)
+    {
+        {
+            uint8_t a = *((uint8_t *)esi);
+            uint8_t b = *((uint8_t *)edi);
+            uint8_t r = (uint8_t)(a - b);
+            cf = a < b;
+            of = (((a ^ b) & (a ^ r)) >> 7) & 1u;
+            af = (((a ^ b) ^ r) >> 4) & 1u;
+            zf = r == 0;
+            sf = (r >> 7) & 1u;
+            pf = PARITY(r);
+        }
+        esi = (uint32_t)esi + (in_df ? (-1) : 1u);
+        edi = (uint32_t)edi + (in_df ? (-1) : 1u);
+        ecx--;
+        if (!zf)
+        {
+            break;
+        }
+    }
     if (zf)
     {
         eax = 0u;
     }
     else
     {
-        eax = -cf + 1u - cf;
+        eax = ((-cf) + 1u) - cf;
     }
-    if (eax != 0u) goto L_1007ff80;
+    if (((uint32_t)eax) != 0u)
+    {
+        goto L_1007ff80;
+    }
     return 2u;
-L_1007ff80: ;
-    esi = edx;
-    edi = 0x10358118u;
+L_1007ff80:;
+    esi = (uintptr_t)edx;
+    edi = (uintptr_t)(&g_10358118);
     ecx = 5u;
     cf = 0u;
     pf = PARITY(0u);
@@ -69,17 +119,40 @@ L_1007ff80: ;
     zf = 1u;
     sf = 0u;
     of = 0u;
-    while (ecx) { { uint8_t a = xi_ld8(XI_PTR(unsigned char *, esi) + (0)), b = xi_ld8(XI_PTR(unsigned char *, edi) + (0)), r = (uint8_t)(a - b); cf = a < b; of = ((a ^ b) & (a ^ r)) >> 7 & 1u; af = ((a ^ b ^ r) >> 4) & 1u; zf = r == 0; sf = (r >> 7) & 1u; pf = PARITY(r); } esi += (in_df ? (uint32_t)-1 : 1u); edi += (in_df ? (uint32_t)-1 : 1u); ecx--; if (!zf) break; }
+    while (ecx)
+    {
+        {
+            uint8_t a = *((uint8_t *)esi);
+            uint8_t b = *((uint8_t *)edi);
+            uint8_t r = (uint8_t)(a - b);
+            cf = a < b;
+            of = (((a ^ b) & (a ^ r)) >> 7) & 1u;
+            af = (((a ^ b) ^ r) >> 4) & 1u;
+            zf = r == 0;
+            sf = (r >> 7) & 1u;
+            pf = PARITY(r);
+        }
+        esi = (uint32_t)esi + (in_df ? (-1) : 1u);
+        edi = (uint32_t)edi + (in_df ? (-1) : 1u);
+        ecx--;
+        if (!zf)
+        {
+            break;
+        }
+    }
     if (zf)
     {
         eax = 0u;
     }
     else
     {
-        eax = -cf + 1u - cf;
+        eax = ((-cf) + 1u) - cf;
     }
-    xi_st32(pnx_sp0 + 4u, eax);
-L_1007ff9b: ;
+    a_4 = eax;
+L_1007ff9b:;
     return 0u;
-    return eax;
+    return (uint32_t)eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define cmdf_COM_EMOTE_ACTION_common(a0, a1, a2) cmdf_COM_EMOTE_ACTION_common((uintptr_t)(uintptr_t)(a0), (struct x_menu_conf1 *)(uintptr_t)(a2))

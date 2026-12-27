@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void KzObject_fn_10027340(struct o_1001e6d0_1 *param_1, struct o_1001e6d0_1 *param_2, struct o_1001e6d0_1 *param_3);
+void KzObject_fn_10027340(struct o_1001e7d0_1 *param_1, struct o_1001e7d0_1 *param_2, struct o_1001e7d0_1 *param_3);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define KzObject_fn_10027340(a0, a1, a2) KzObject_fn_10027340((struct o_1001e6d0_1 *)(uintptr_t)(a0), (struct o_1001e6d0_1 *)(uintptr_t)(a1), (struct o_1001e6d0_1 *)(uintptr_t)(a2))
+#define KzObject_fn_10027340(a0, a1, a2) KzObject_fn_10027340((struct o_1001e7d0_1 *)(uintptr_t)(a0), (struct o_1001e7d0_1 *)(uintptr_t)(a1), (struct o_1001e7d0_1 *)(uintptr_t)(a2))
 #endif

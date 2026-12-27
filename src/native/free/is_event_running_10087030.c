@@ -2,12 +2,12 @@
 #define XI_TYPED
 #include "is_event_running_10087030.h"
 
-uint32_t is_event_running(uint32_t in_eax)
+uintptr_t is_event_running(uintptr_t in_eax)
 {
     uint32_t eax;
     if (g_10487e48 == 0u)
     {
-        eax = (in_eax & 0xffffff00u) | g_10487e48;
+        eax = ((uint32_t)in_eax & 0xffffff00u) | g_10487e48;
         goto L_10087053;
     }
     if (g_10482f20 == 0u)
@@ -21,3 +21,6 @@ L_10087053:;
     return eax & 0xffffff00u;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define is_event_running(a0) ((uint32_t)(uintptr_t)is_event_running((uintptr_t)(uintptr_t)(a0)))

@@ -20,5 +20,7 @@ void TargetMenu_CtorZeroed(struct o_10163090_0 *param_1, uintptr_t *out_eax, uin
     return;
 }
 
+#undef TargetMenu_ZeroWordsAndDwords
+
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define TargetMenu_CtorZeroed(a0, a1, a2) TargetMenu_CtorZeroed((struct o_10163090_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

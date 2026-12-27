@@ -5,9 +5,10 @@
 
 void CTkDelivery_PhaseCheckPostReceipt(struct o_1012f410_0 *param_1, uint32_t in_eax, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     char cVar1;
-    cVar1 = SendReqPost_check(2, &pnx_callee_ecx);
+    cVar1 = (XI_AT(-8) SendReqPost_check(2, &pnx_callee_ecx));
     if (cVar1 == '\0')
     {
         param_1->f_1b4 = (uint16_t)0x1a;
@@ -19,4 +20,4 @@ void CTkDelivery_PhaseCheckPostReceipt(struct o_1012f410_0 *param_1, uint32_t in
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkDelivery_PhaseCheckPostReceipt(a0, a1, a2, a3) CTkDelivery_PhaseCheckPostReceipt((struct o_1012f410_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3))
+#define CTkDelivery_PhaseCheckPostReceipt(a0, a1, a2, a3) (XI_SP(a2) CTkDelivery_PhaseCheckPostReceipt((struct o_1012f410_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3)))

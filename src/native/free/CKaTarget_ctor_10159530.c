@@ -16,5 +16,7 @@ void CKaTarget_ctor(uintptr_t param_1, uintptr_t *out_eax, uintptr_t *out_edx)
     return;
 }
 
+#undef CKaTarget_ClearTarget
+
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define CKaTarget_ctor(a0, a1, a2) CKaTarget_ctor((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

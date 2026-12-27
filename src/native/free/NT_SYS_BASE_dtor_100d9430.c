@@ -25,5 +25,7 @@ void NT_SYS_BASE_dtor(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx
     return;
 }
 
+#undef NT_SYS_BASE_End
+
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define NT_SYS_BASE_dtor(a0, a1, a2) NT_SYS_BASE_dtor((uintptr_t *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

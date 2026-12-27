@@ -1,36 +1,37 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1005f3c0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1005f3c0 */
+#define XI_TYPED
 #include "LockColorDriveTask_OnMove_1005f3c0.h"
 
-uint32_t LockColorDriveTask_OnMove(unsigned char *self, uint32_t in_fswx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t LockColorDriveTask_OnMove(struct o_1005f3c0_0 *self, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-double d2;
+    XI_ENTER
+    double d2;
     uint32_t eax;
-    uint32_t t1;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    t1 = (XI_GLOBAL(uint32_t, 0x1047bfa8u));
-    d2 = xi_fr(pnx_fcw, (double)xi_ldf32(self + (116)) - (double)xi_ldf32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bfa8u))) + (3760)));
-    xi_stf32(self + (116), (float)((float)d2));
-    if (!(d2 < (double)(XI_GLOBAL(float, 0x103295d8u))))
+    uintptr_t t1;
+    struct o_10001cc0_1 *t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    t1 = g_1047bfa8;
+    d2 = xi_fr(pnx_fcw, ((double)self->f_74) - ((double)((struct o_10056850_v42 *)g_1047bfa8)->f_eb0));
+    self->f_74 = (float)((float)d2);
+    if (!(d2 < ((double)g_103295d8)))
     {
-        eax = (t1 & 0xffff0000u) | (uint16_t)xi_fsw(d2, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
+        eax = ((uint32_t)t1 & 0xffff0000u) | ((uint16_t)xi_fsw(d2, (double)g_103295d8, (*pnx_top), 0u, in_fswx));
         goto L_1005f3ec;
     }
-    eax = (t1 & 0xffff0000u) | (uint16_t)xi_fsw(d2, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
-    xi_st8(self + (120), (uint8_t)(0u));
+    eax = ((uint32_t)t1 & 0xffff0000u) | ((uint16_t)xi_fsw(d2, (double)g_103295d8, (*pnx_top), 0u, in_fswx));
+    self->f_78 = (uint8_t)0u;
     *out_eax = eax;
-    *out_edx = xi_ld32(self + (0));
-    t3 = xi_ld32(self + (0));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t4 = (uint32_t)(uintptr_t)(pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t3) + (24))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 1u));
+    *out_edx = (uintptr_t)self->f_0;
+    t3 = self->f_0;
+    t4 = XI_CALL_AT(0, (uintptr_t)t3->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)1u);
     t5 = (*out_edx);
     *out_edx = t5;
-    return (t4 & 0xffffff00u) | 1u;
-L_1005f3ec: ;
+    return ((uint32_t)t4 & 0xffffff00u) | 1u;
+L_1005f3ec:;
     return eax & 0xffffff00u;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define LockColorDriveTask_OnMove(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a2) LockColorDriveTask_OnMove((struct o_1005f3c0_0 *)(uintptr_t)(a0), (a1), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

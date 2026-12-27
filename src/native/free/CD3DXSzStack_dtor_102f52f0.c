@@ -1,58 +1,58 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102f52f0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102f52f0 */
+#define XI_TYPED
 #include "CD3DXSzStack_dtor_102f52f0.h"
 #include "operator_delete_10311bf0.h"
 
-void CD3DXSzStack_dtor(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+void CD3DXSzStack_dtor(struct o_102f52f0_0 *self, uint32_t in_eax, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
+    XI_ENTER
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
     uint32_t edi;
-    uint32_t edx;
+    uintptr_t edx;
     uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    if (xi_ld32(self + (0)) != 0u)
+    uintptr_t t2;
+    uint32_t *t3;
+    if (self->f_0 != 0)
     {
-        if (xi_ld32(self + (4)) == 0u)
+        if (self->f_4 == 0u)
         {
             eax = in_eax;
-    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
+            ecx = (uintptr_t)self;
             edx = in_edx;
             goto L_102f5316;
         }
-    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
+        ecx = (uintptr_t)self;
         edx = in_edx;
         edi = 0u;
-L_102f5300: ;
-        if (xi_ld32(XI_PTR(unsigned char *, edi * 4u + xi_ld32(self + (0)))) == 0u)
+    L_102f5300:;
+        if (self->f_0[(int32_t)edi] == 0u)
         {
-            eax = xi_ld32(XI_PTR(unsigned char *, edi * 4u + xi_ld32(self + (0))));
+            eax = self->f_0[(int32_t)edi];
         }
         else
         {
-            eax = xi_ld32(XI_PTR(unsigned char *, edi * 4u + xi_ld32(self + (0))));
+            eax = self->f_0[(int32_t)edi];
             *out_eax = eax;
             *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-            t1 = operator_delete(eax, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx);
+            t1 = (uint32_t)(XI_AT(-8) operator_delete(eax, out_eax, &pnx_callee_ecx));
             t2 = (*out_edx);
             ecx = eax;
             eax = t1;
             edx = t2;
         }
-        if (edi + 1u < xi_ld32(self + (4)))
+        if ((edi + 1u) < self->f_4)
         {
             edi = edi + 1u;
             goto L_102f5300;
         }
-L_102f5316: ;
-        t3 = xi_ld32(self + (0));
-        pnx_esp = pnx_sp0_src - 0x8u;
-        operator_delete(t3, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx);
+    L_102f5316:;
+        t3 = self->f_0;
+        (XI_AT(-16) operator_delete((uintptr_t)t3, out_eax, &pnx_callee_ecx));
     }
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CD3DXSzStack_dtor(a0, a1, a2, a3, a4, a5) (XI_SP(a3) CD3DXSzStack_dtor((struct o_102f52f0_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

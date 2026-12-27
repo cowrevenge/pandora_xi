@@ -5,6 +5,7 @@
 
 void CCmdQueue_SetTimeAdvise(struct o_10269570_0 *self, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uint32_t eax;
     uint32_t ebx;
@@ -20,11 +21,11 @@ void CCmdQueue_SetTimeAdvise(struct o_10269570_0 *self, uintptr_t in_edx, uintpt
     uint32_t t13;
     uintptr_t t14;
     uintptr_t t2;
-    struct o_10269570_t3 *t3;
+    struct o_10269410_v53 *t3;
     struct o_10269570_v7 *t4;
     uintptr_t t5;
-    struct o_10269570_t3 *t6;
-    struct o_10269570_v7 *t7;
+    struct o_10269410_v53 *t6;
+    struct o_10269570_v14 *t7;
     struct o_10269570_v50 **t8;
     struct o_10269570_v50 *t9;
     uint32_t zf;
@@ -32,7 +33,7 @@ void CCmdQueue_SetTimeAdvise(struct o_10269570_0 *self, uintptr_t in_edx, uintpt
     {
         t1 = self->f_50;
         *out_edx = in_edx;
-        XI_CALL((uintptr_t)g_103291fc, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)t1);
+        XI_CALL_AT(0, (uintptr_t)g_103291fc, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)t1);
         t2 = (*out_edx);
         if (((int32_t)self->f_28) <= 0)
         {
@@ -56,7 +57,7 @@ void CCmdQueue_SetTimeAdvise(struct o_10269570_0 *self, uintptr_t in_edx, uintpt
             if (((int32_t)self->f_40) > 0)
             {
                 t6 = self->f_38;
-                t7 = (CBaseList_GetI((struct o_10269bb0_0 *)t6, &pnx_callee_eax), ((struct o_10269570_v7 *)pnx_callee_eax));
+                t7 = (CBaseList_GetI((struct o_10269bb0_0 *)t6, &pnx_callee_eax), ((struct o_10269570_v14 *)pnx_callee_eax));
                 if ((edi | ebx) == 0u)
                 {
                     eax = (self->f_6c + t7->f_1c) + ((self->f_68 + t7->f_18) < t7->f_18);
@@ -113,15 +114,15 @@ void CCmdQueue_SetTimeAdvise(struct o_10269570_0 *self, uintptr_t in_edx, uintpt
                 t8 = self->f_60;
                 *out_edx = (uintptr_t)(*t8);
                 t9 = *t8;
-                XI_CALL((uintptr_t)t9->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)ecx, (uintptr_t)t8, (uintptr_t)ecx);
+                XI_CALL_AT(-12, (uintptr_t)t9->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)ecx, (uintptr_t)t8, (uintptr_t)ecx);
                 t10 = (*out_ecx);
                 t11 = (*out_edx);
                 t12 = self->f_50;
-                XI_CALL((uintptr_t)g_103291fc, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t10, (uintptr_t)t12);
+                XI_CALL_AT(-12, (uintptr_t)g_103291fc, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t10, (uintptr_t)t12);
             }
             t13 = self->f_50;
             t14 = (uintptr_t)self->f_60;
-            XI_CALL((uintptr_t)(*self->f_60)->f_10, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 8u, (uintptr_t)t13, (uintptr_t)t14, (uintptr_t)edi, (uintptr_t)ebx, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)t13, (uintptr_t)(&self->f_54));
+            XI_CALL_AT(-12, (uintptr_t)(*self->f_60)->f_10, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 8u, (uintptr_t)t13, (uintptr_t)t14, (uintptr_t)edi, (uintptr_t)ebx, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)t13, (uintptr_t)(&self->f_54));
             self->f_58 = edi;
             self->f_5c = ebx;
         }
@@ -131,4 +132,4 @@ L_10269631:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CCmdQueue_SetTimeAdvise(a0, a1, a2, a3, a4) CCmdQueue_SetTimeAdvise((struct o_10269570_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))
+#define CCmdQueue_SetTimeAdvise(a0, a1, a2, a3, a4) (XI_SP(a2) CCmdQueue_SetTimeAdvise((struct o_10269570_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

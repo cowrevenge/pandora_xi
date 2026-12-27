@@ -18,7 +18,7 @@ L_100f04df:;
     ecx = 0x5448u;
     while (ecx)
     {
-        ((struct o_100f04d0_v3 *)edi)->a_0[0].f_0 = *((uintptr_t *)esi);
+        *((uintptr_t *)edi) = *((uintptr_t *)esi);
         esi = (uint32_t)esi + (in_df ? (-4) : 4u);
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;

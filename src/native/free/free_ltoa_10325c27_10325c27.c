@@ -1,14 +1,8 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10325c27 */
 #define XI_TYPED
 #include "free_ltoa_10325c27_10325c27.h"
-
-/* not converted yet: xtoa */
-#ifdef XI_JUDGE32
 #include "xtoa_10325bcb.h"
-#define xtoa(a0, a1, a2, a3) (xtoa)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3))
-#else
-extern void xtoa(uintptr_t, uintptr_t, uintptr_t, uintptr_t);
-#endif
+
 uintptr_t free_ltoa_10325c27(uintptr_t arg1, uintptr_t arg2, uintptr_t arg3, uint32_t in_edx, uintptr_t *out_edx)
 {
     uintptr_t eax;

@@ -1,25 +1,33 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10188910.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10188910 */
+#define XI_TYPED
 #include "ZoneMap_AppendToList_10188910.h"
 #include "ZoneMap_GetCurrent_10188900.h"
+
+/* not converted yet: ZoneMap_GetTail */
+#ifdef XI_JUDGE32
 #include "ZoneMap_GetTail_101889a0.h"
-
-void ZoneMap_AppendToList(uint32_t param_1, uint32_t *out_eax, uint32_t *out_edx)
+#define ZoneMap_GetTail(a0) ((uintptr_t)(uint32_t)(ZoneMap_GetTail)((uint32_t *)(uintptr_t)(a0)))
+#else
+extern uintptr_t ZoneMap_GetTail(uintptr_t *);
+#endif
+void ZoneMap_AppendToList(struct o_1000f790_v127 *param_1, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-*out_eax = (XI_GLOBAL(uint32_t, 0x1065cb04u));
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    if ((XI_GLOBAL(uint32_t, 0x1065cb04u)) != 0) {
+    *out_eax = g_1065cb04;
+    uintptr_t iVar1;
+    if (g_1065cb04 != 0)
+    {
         iVar1 = (ZoneMap_GetCurrent(out_eax), (*out_eax));
-        if (iVar1 != param_1) {
-          iVar1 = ZoneMap_GetTail(out_edx);
-          xi_st32(XI_PTR(unsigned char *, iVar1) + (4), (uint32_t)(param_1));
-          xi_st32(XI_PTR(unsigned char *, param_1) + (4), (uint32_t)(0));
+        if (iVar1 != (uintptr_t)param_1)
+        {
+            iVar1 = (uintptr_t)((struct o_1002c800_v8 *)ZoneMap_GetTail(out_edx));
+            ((struct o_1002c800_v8 *)iVar1)->f_4 = (uintptr_t)param_1;
+            param_1->f_4 = 0;
         }
-      }
-      return;
-/* COW_LIFTED END */
+    }
+    return;
 }
+
+#undef ZoneMap_GetTail
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define ZoneMap_AppendToList(a0, a1, a2) ZoneMap_AppendToList((struct o_1000f790_v127 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

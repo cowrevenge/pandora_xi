@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "YkWndMacroButtonEdit_wraps_CopyMcrEntry_inner_step_101a1810.h"
 
-uint32_t YkWndMacroButtonEdit_wraps_CopyMcrEntry_inner_step(struct o_101a1810_0 *self, uint32_t in_eax)
+uintptr_t YkWndMacroButtonEdit_wraps_CopyMcrEntry_inner_step(struct o_101a1810_0 *self, uintptr_t in_eax)
 {
     uint32_t eax;
     uintptr_t ecx;
@@ -10,7 +10,7 @@ uint32_t YkWndMacroButtonEdit_wraps_CopyMcrEntry_inner_step(struct o_101a1810_0 
     {
         goto L_101a181d;
     }
-    eax = (in_eax & 0xffffff00u) | self->f_172;
+    eax = ((uint32_t)in_eax & 0xffffff00u) | self->f_172;
 L_101a181a:;
     return eax & 0xffffff00u;
 L_101a181d:;
@@ -33,4 +33,4 @@ L_101a1822:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndMacroButtonEdit_wraps_CopyMcrEntry_inner_step(a0, a1) YkWndMacroButtonEdit_wraps_CopyMcrEntry_inner_step((struct o_101a1810_0 *)(uintptr_t)(a0), (a1))
+#define YkWndMacroButtonEdit_wraps_CopyMcrEntry_inner_step(a0, a1) ((uint32_t)(uintptr_t)YkWndMacroButtonEdit_wraps_CopyMcrEntry_inner_step((struct o_101a1810_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1)))

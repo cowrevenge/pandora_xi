@@ -1,16 +1,22 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102c4582 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102c4582.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "png_get_uint_16_102c4582.h"
 
-uintptr_t png_get_uint_16(uintptr_t ecx, uintptr_t edx, uintptr_t in_eax)
+uint32_t png_get_uint_16(uint32_t ecx, uint32_t edx, uint32_t in_eax)
 {
-    uint32_t eax = ((uint32_t)in_eax & 0xFFFF0000u) | ((uint32_t)((struct o_100eb1b0_v3 *)ecx)->f_0);
-    ecx = ((uint32_t)ecx & 0xFFFF0000u) | ((uint32_t)((struct o_100eb1b0_v3 *)ecx)->f_1);
+/* movzx ax, byte ptr [ecx] */
+    uint32_t eax = (in_eax & 0xFFFF0000u) | (uint32_t)xi_ld8(XI_PTR(unsigned char *, ecx) + (0));
+
+    /* movzx cx, byte ptr [ecx + 1] */
+    ecx = (ecx & 0xFFFF0000u) | (uint32_t)xi_ld8(XI_PTR(unsigned char *, ecx) + (1));
+
+    /* shl eax, 8 */
     eax = (uint32_t)(eax << 8);
-    eax = (uint32_t)(eax + ((uint32_t)ecx));
+
+    /* add eax, ecx */
+    eax = (uint32_t)(eax + ecx);
+
+    /* edx is never written by the original. */
     return eax;
     return eax;
 }
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define png_get_uint_16(a0, a1, a2) ((uint32_t)(uintptr_t)png_get_uint_16((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2)))

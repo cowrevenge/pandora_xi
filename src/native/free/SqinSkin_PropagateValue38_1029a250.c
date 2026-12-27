@@ -1,30 +1,33 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1029a250.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1029a250 */
+#define XI_TYPED
 #include "SqinSkin_PropagateValue38_1029a250.h"
 
-void SqinSkin_PropagateValue38(uint32_t param_1, uint32_t param_2, uint32_t *out_ecx)
+void SqinSkin_PropagateValue38(struct o_1029a250_0 *param_1, uint32_t param_2, uintptr_t *out_ecx)
 {
-*out_ecx = param_1;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t piVar1;
-    int iVar2;
-    int iVar3;
-    if ((param_1 != 0) && (xi_ld32(XI_PTR(unsigned char *, param_1) + (36)) != 0)) {
+    *out_ecx = (uintptr_t)param_1;
+    struct o_1029a250_v10 *piVar1;
+    uintptr_t iVar2;
+    uint32_t iVar3;
+    if ((param_1 != 0) && (param_1->f_24 != 0))
+    {
         iVar3 = 0;
-        xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (36))) + (56), (uint32_t)(param_2));
-        if (((int32_t)(0) < (int32_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (60))))) {
-          do {
-            piVar1 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (56)) + iVar3 * 4));
-            if ((xi_ld32(XI_PTR(unsigned char *, piVar1) + (0)) == 0x150002) && (iVar2 = xi_ld32(XI_PTR(unsigned char *, piVar1) + (84)), iVar2 != 0)) {
-              xi_st32(XI_PTR(unsigned char *, iVar2) + (56), (uint32_t)(param_2));
+        param_1->f_24->f_38 = param_2;
+        if (((int32_t)0) < ((int32_t)param_1->f_3c))
+        {
+            do
+            {
+                piVar1 = param_1->f_38[(int32_t)iVar3];
+                if ((piVar1->f_0 == 0x150002) && (iVar2 = (uintptr_t)piVar1->f_54, iVar2 != 0))
+                {
+                    ((struct o_1001b230_v8 *)iVar2)->f_38 = param_2;
+                }
+                iVar3 = iVar3 + 1;
             }
-            iVar3 = iVar3 + 1;
-          } while (((int32_t)(iVar3) < (int32_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (60)))));
+            while (((int32_t)iVar3) < ((int32_t)param_1->f_3c));
         }
-      }
-      return;
-/* COW_LIFTED END */
+    }
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define SqinSkin_PropagateValue38(a0, a1, a2) SqinSkin_PropagateValue38((struct o_1029a250_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2))

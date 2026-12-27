@@ -1,20 +1,14 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101bc6f0 */
 #define XI_TYPED
 #include "FsWordCompletion__prepareDefault_101bc6f0.h"
-
-/* not converted yet: FsWordCompletion_find_category */
-#ifdef XI_JUDGE32
 #include "FsWordCompletion_find_category_101bb070.h"
-#define FsWordCompletion_find_category(a0, a1, a2) ((uintptr_t)(uint32_t)(FsWordCompletion_find_category)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2)))
-#else
-extern uintptr_t FsWordCompletion_find_category(uintptr_t, uintptr_t, uintptr_t *);
-#endif
+
 uint32_t FsWordCompletion__prepareDefault(struct o_101bc6f0_0 *self, uintptr_t saved_ecx, uint32_t saved_esi, uintptr_t *out_ecx, uintptr_t *out_esi)
 {
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t callee_result = 0u;
     uintptr_t arg = 0x00010203u;
-    callee_result = FsWordCompletion_find_category((uintptr_t)self, arg, &pnx_callee_edx);
+    callee_result = FsWordCompletion_find_category((struct o_101bb070_0 *)self, arg, &pnx_callee_edx);
     self->f_8 = callee_result;
     *out_esi = saved_esi;
     *out_ecx = saved_ecx;

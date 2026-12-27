@@ -24,5 +24,7 @@ void Env_logic_small(uint32_t *arg1, uint32_t arg2, uint32_t arg3, uint32_t in_e
     return;
 }
 
+#undef free_ftol_10311c6c
+
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define Env_logic_small(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) Env_logic_small((uint32_t *)(uintptr_t)(a0), (a1), (a2), (a3), (a5), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))

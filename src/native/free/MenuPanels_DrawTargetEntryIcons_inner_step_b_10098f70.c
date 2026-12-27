@@ -1,20 +1,24 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10098f70.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10098f70 */
+#define XI_TYPED
 #include "MenuPanels_DrawTargetEntryIcons_inner_step_b_10098f70.h"
 
-void MenuPanels_DrawTargetEntryIcons_inner_step_b(uint32_t param_1, uint32_t *out_eax)
+void MenuPanels_DrawTargetEntryIcons_inner_step_b(uintptr_t param_1, uintptr_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t piVar1;
-    piVar1 = 0x104809a0u;
-      do {
-        if (xi_ld32(XI_PTR(unsigned char *, piVar1) + (0)) == param_1) {
-          *out_eax = (uint32_t)(piVar1); return;
+    uintptr_t piVar1;
+    piVar1 = (uintptr_t)(&g_104809a0);
+    do
+    {
+        if (((struct o_10098f70_v0 *)piVar1)->f_0 == param_1)
+        {
+            *out_eax = piVar1;
+            return;
         }
         piVar1 = piVar1 + 0xc;
-      } while ((int)piVar1 < 0x10480a90);
-      *out_eax = (uint32_t)((uint32_t)0x0); return;
-/* COW_LIFTED END */
+    }
+    while (piVar1 < (uintptr_t)(&g_10480a90));
+    *out_eax = 0x0;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define MenuPanels_DrawTargetEntryIcons_inner_step_b(a0, a1) MenuPanels_DrawTargetEntryIcons_inner_step_b((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

@@ -1,23 +1,24 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1014e020.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1014e020 */
+#define XI_TYPED
 #include "menu_query_fn_1014e020_1014e020.h"
 #include "menu_query_fn_1014e050_1014e050.h"
 
-void menu_query_fn_1014e020(uint32_t param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void menu_query_fn_1014e020(struct o_1014e020_0 *param_1, uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    int iVar2;
+    uint32_t iVar1;
+    uintptr_t iVar2;
     iVar1 = 0x20;
-      iVar2 = (int)param_1 + 0x13c;
-      do {
-        (menu_query_fn_1014e050(iVar2, 0u), 0u);
-        iVar2 = iVar2 + 0x20;
-        iVar1 = iVar1 + -1;
-      } while (iVar1 != 0);
-      xi_st32(XI_PTR(unsigned char *, param_1) + (1340), (uint32_t)(0));
-      return;
-/* COW_LIFTED END */
+    iVar2 = (uintptr_t)(&param_1->a_13c[0]);
+    do
+    {
+        (menu_query_fn_1014e050((uintptr_t *)((struct o_1014e020_v2 *)iVar2), 0u), 0u);
+        iVar2 = (uintptr_t)((((struct o_1014e020_v2 *)iVar2) + (1)));
+        iVar1 = iVar1 + (-1);
+    }
+    while (iVar1 != 0);
+    param_1->f_53c = 0;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define menu_query_fn_1014e020(a0, a1, a2, a3) menu_query_fn_1014e020((struct o_1014e020_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

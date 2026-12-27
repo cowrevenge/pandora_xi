@@ -1,32 +1,37 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10104e50.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10104e50 */
+#define XI_TYPED
 #include "FFWCaBuildQueryExInfo2_do_FFWCaInitQueryInfo_shared_step_10104e50.h"
 
-void FFWCaBuildQueryExInfo2_do_FFWCaInitQueryInfo_shared_step(uint32_t arg1, uint32_t arg2, uint32_t in_ebx)
+void FFWCaBuildQueryExInfo2_do_FFWCaInitQueryInfo_shared_step(struct o_10104e50_0 *arg1, uint32_t arg2, uint32_t in_ebx)
 {
-uint32_t eax;
+    uint32_t eax;
     uint32_t ebx;
     uint32_t ecx;
-
-    if ((int32_t)xi_ld16(XI_PTR(unsigned char *, arg1) + (32)) <= 0)
+    if (((int32_t)arg1->f_20) <= 0)
     {
-        eax = xi_ld16(XI_PTR(unsigned char *, arg1) + (32));
+        eax = arg1->f_20;
         goto L_10104e7c;
     }
-    eax = xi_ld16(XI_PTR(unsigned char *, arg1) + (32));
+    eax = arg1->f_20;
     ecx = 0u;
     ebx = in_ebx;
-L_10104e6c: ;
-    if ((arg2 & 0x1fu) == (xi_ld8(XI_PTR(unsigned char *, arg1 + ecx + 4u)) & 0x1fu)) goto L_10104e84;
-    ebx = xi_ld8(XI_PTR(unsigned char *, arg1 + ecx + 4u)) & 0x1fu;
-    if ((int32_t)(ecx + 1u) < (int32_t)eax)
+L_10104e6c:;
+    if ((arg2 & 0x1fu) == (arg1->a_4[(int32_t)ecx] & 0x1fu))
+    {
+        goto L_10104e84;
+    }
+    ebx = arg1->a_4[(int32_t)ecx] & 0x1fu;
+    if (((int32_t)(ecx + 1u)) < ((int32_t)eax))
     {
         ecx = ecx + 1u;
         goto L_10104e6c;
     }
-L_10104e7c: ;
-    xi_st8(XI_PTR(unsigned char *, arg1 + eax + 4u), (uint8_t)((uint8_t)arg2));
-    xi_st16(XI_PTR(unsigned char *, arg1) + (32), (uint16_t)((uint16_t)(xi_ld16(XI_PTR(unsigned char *, arg1) + (32)) + 1u)));
-L_10104e84: ;
+L_10104e7c:;
+    arg1->a_4[(int32_t)eax] = (uint8_t)((uint8_t)arg2);
+    arg1->f_20 = (uint16_t)((uint16_t)(arg1->f_20 + 1u));
+L_10104e84:;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FFWCaBuildQueryExInfo2_do_FFWCaInitQueryInfo_shared_step(a0, a1, a2) FFWCaBuildQueryExInfo2_do_FFWCaInitQueryInfo_shared_step((struct o_10104e50_0 *)(uintptr_t)(a0), (a1), (a2))

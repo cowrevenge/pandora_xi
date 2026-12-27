@@ -1,24 +1,26 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101a4480.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101a4480 */
+#define XI_TYPED
 #include "FsMacroEditOne_set_active_modifier_key_101a4480.h"
 
-uint32_t FsMacroEditOne_set_active_modifier_key(unsigned char *self, uint32_t arg1, uint32_t in_eax)
+uint32_t FsMacroEditOne_set_active_modifier_key(struct o_101a4480_0 *self, uintptr_t arg1, uintptr_t in_eax)
 {
-uint32_t eax;
-
-    if (xi_ld8(self + (12)) != 1u)
+    uint32_t eax;
+    if (self->f_c != 1u)
     {
-        eax = (in_eax & 0xffffff00u) | xi_ld8(self + (12));
+        eax = ((uint32_t)in_eax & 0xffffff00u) | self->f_c;
         goto L_101a4496;
     }
-    eax = (in_eax & 0xffffff00u) | xi_ld8(self + (12));
-    xi_st8(self + (13), (uint8_t)((uint8_t)arg1));
+    eax = ((uint32_t)in_eax & 0xffffff00u) | self->f_c;
+    self->f_d = (uint8_t)((uint8_t)arg1);
     return 1u;
-L_101a4496: ;
-    if ((uint8_t)eax == 2u)
+L_101a4496:;
+    if (((uint8_t)eax) == 2u)
     {
-        xi_st8(self + (14), (uint8_t)((uint8_t)arg1));
+        self->f_e = (uint8_t)((uint8_t)arg1);
     }
     return 1u;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsMacroEditOne_set_active_modifier_key(a0, a1, a2) FsMacroEditOne_set_active_modifier_key((struct o_101a4480_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2))

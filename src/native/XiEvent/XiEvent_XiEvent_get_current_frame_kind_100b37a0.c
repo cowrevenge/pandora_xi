@@ -1,17 +1,19 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100b37a0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100b37a0 */
+#define XI_TYPED
 #include "XiEvent_XiEvent_get_current_frame_kind_100b37a0.h"
 
-void XiEvent_XiEvent_get_current_frame_kind(uint32_t param_1, uint32_t *out_eax)
+void XiEvent_XiEvent_get_current_frame_kind(struct o_100b37a0_0 *param_1, uintptr_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    iVar1 = (uint32_t)xi_ld16(XI_PTR(unsigned char *, param_1) + (600)) * 0x20 + param_1;
-      if ((int16_t)xi_ld16(XI_PTR(unsigned char *, iVar1) + (36)) == 0xff) {
-        *out_eax = (uint32_t)(-1); return;
-      }
-      *out_eax = (uint32_t)(-(uint32_t)((int8_t)xi_ld8(XI_PTR(unsigned char *, iVar1) + (58)) != (int8_t)xi_ld8(XI_PTR(unsigned char *, param_1) + (570)))); return;
-/* COW_LIFTED END */
+    struct o_100b37a0_v2 *iVar1;
+    iVar1 = &param_1->a_0[(int32_t)((uint32_t)param_1->f_258)];
+    if (((int16_t)iVar1->f_24) == 0xff)
+    {
+        *out_eax = -1;
+        return;
+    }
+    *out_eax = (uint32_t)(-((uint32_t)(((int8_t)iVar1->f_3a) != ((int8_t)param_1->f_23a))));
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiEvent_XiEvent_get_current_frame_kind(a0, a1) XiEvent_XiEvent_get_current_frame_kind((struct o_100b37a0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

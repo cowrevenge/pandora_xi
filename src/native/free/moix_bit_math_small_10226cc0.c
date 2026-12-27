@@ -1,23 +1,23 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10226cc0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10226cc0 */
+#define XI_TYPED
 #include "moix_bit_math_small_10226cc0.h"
 
-uint32_t moix_bit_math_small(uint32_t param1, uint32_t param2, uint32_t *out_ecx)
+uint32_t moix_bit_math_small(uint32_t param1, uint16_t *param2, uintptr_t *out_ecx)
 {
-if (param1 == 0u)
+    if (param1 == 0u)
     {
         return 0u;
     }
-
-    *out_ecx = param2;
-
+    *out_ecx = (uintptr_t)param2;
     uint32_t i = 0u;
     while (i < 0x40u)
     {
-        xi_st16(XI_PTR(unsigned char *, param2 + i * 2u), (uint16_t)((uint16_t)i));
+        param2[(int32_t)i] = (uint16_t)((uint16_t)i);
         ++i;
     }
-
     return 0x40u;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define moix_bit_math_small(a0, a1, a2) moix_bit_math_small((a0), (uint16_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

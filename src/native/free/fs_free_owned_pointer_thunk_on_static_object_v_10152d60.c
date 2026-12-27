@@ -5,10 +5,11 @@
 
 uint32_t fs_free_owned_pointer_thunk_on_static_object_v(uint32_t edx, uintptr_t *out_edx)
 {
-    struct o_105785f8 *ecx_val = ((struct o_105785f8 *)&g_105785e8.a_0[0].a_10[0]);
-    return (fs_free_owned_pointer((struct o_10257870_0 *)ecx_val, 0u, out_edx), 0u);
+    XI_ENTER
+    uintptr_t *ecx_val = &g_105785f8;
+    return ((XI_AT(-4) fs_free_owned_pointer(ecx_val, 0u, out_edx)), 0u);
     return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define fs_free_owned_pointer_thunk_on_static_object_v(a0, a1, a2) fs_free_owned_pointer_thunk_on_static_object_v((a0), (uintptr_t *)(uintptr_t)(a2))
+#define fs_free_owned_pointer_thunk_on_static_object_v(a0, a1, a2) (XI_SP(a1) fs_free_owned_pointer_thunk_on_static_object_v((a0), (uintptr_t *)(uintptr_t)(a2)))

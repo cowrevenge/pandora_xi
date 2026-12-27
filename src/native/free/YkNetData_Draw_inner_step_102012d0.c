@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "YkNetData_Draw_inner_step_102012d0.h"
 
-uint32_t YkNetData_Draw_inner_step(struct o_102012d0_0 *self, uint32_t arg1, uint32_t arg2)
+uint32_t YkNetData_Draw_inner_step(struct o_1004e3a0_0 *self, uint32_t arg1, uint32_t arg2)
 {
     int64_t q1;
     uint32_t t2;
@@ -36,4 +36,4 @@ L_102012df:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkNetData_Draw_inner_step(a0, a1, a2) YkNetData_Draw_inner_step((struct o_102012d0_0 *)(uintptr_t)(a0), (a1), (a2))
+#define YkNetData_Draw_inner_step(a0, a1, a2) YkNetData_Draw_inner_step((struct o_1004e3a0_0 *)(uintptr_t)(a0), (a1), (a2))

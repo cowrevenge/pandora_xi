@@ -6,10 +6,18 @@
 
 uintptr_t POL_HANDLE_OpenLevelGet(uint32_t pnx_entry, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    XI_ENTER
+#ifdef XI_STACK
+#define l_30 (*(uintptr_t *)(uintptr_t)(xi_my + (-48)))
+#define l_2c (*(uintptr_t *)(uintptr_t)(xi_my + (-44)))
+#define l_28 (*(uint32_t *)(uintptr_t)(xi_my + (-40)))
+#define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
+#else
     uintptr_t l_30;
     uintptr_t l_2c;
     uint32_t l_28;
     uint32_t l_10;
+#endif
     uintptr_t eax;
     uintptr_t edx;
     uintptr_t t1;
@@ -78,5 +86,10 @@ E_100f16a9:;
     return eax;
 }
 
+#undef l_10
+#undef l_28
+#undef l_2c
+#undef l_30
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define POL_HANDLE_OpenLevelGet(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)POL_HANDLE_OpenLevelGet(((a0) == 0x100f167cu ? 1u : (a0) == 0x100f168eu ? 2u : (a0) == 0x100f169bu ? 3u : (a0) == 0x100f16a2u ? 4u : (a0) == 0x100f16a9u ? 5u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define POL_HANDLE_OpenLevelGet(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a2) POL_HANDLE_OpenLevelGet(((a0) == 0x100f167cu ? 1u : (a0) == 0x100f168eu ? 2u : (a0) == 0x100f169bu ? 3u : (a0) == 0x100f16a2u ? 4u : (a0) == 0x100f16a9u ? 5u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))

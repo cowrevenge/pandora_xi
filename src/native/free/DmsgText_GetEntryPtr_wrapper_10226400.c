@@ -1,27 +1,34 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10226400.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10226400 */
+#define XI_TYPED
 #include "DmsgText_GetEntryPtr_wrapper_10226400.h"
-#include "DmsgText_GetEntryPtr_10257510.h"
 #include "DmsgText_do_GetRowInfo_101c8150.h"
 
-void DmsgText_GetEntryPtr_wrapper(uint32_t param_1, uint32_t param_2, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: DmsgText_GetEntryPtr */
+#ifdef XI_JUDGE32
+#include "DmsgText_GetEntryPtr_10257510.h"
+#define DmsgText_GetEntryPtr(a0, a1, a2, a3, a4) ((uintptr_t)(uint32_t)(DmsgText_GetEntryPtr)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
+#else
+extern uintptr_t DmsgText_GetEntryPtr(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+#endif
+void DmsgText_GetEntryPtr_wrapper(uintptr_t param_1, uintptr_t param_2, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ebp = 0u;
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-*out_eax = param_2;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    iVar1 = DmsgText_do_GetRowInfo(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), (*out_eax), in_edi, (*out_edx), in_esi, in_ebx, in_esi, (pnx_esp - 0x8u), (*out_eax), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
-      if (iVar1 == 0) {
+    XI_ENTER
+    uintptr_t pnx_callee_ebp = 0u;
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    *out_eax = param_2;
+    uintptr_t iVar1;
+    iVar1 = (XI_AT(-8) DmsgText_do_GetRowInfo(0u, 0, (*out_ecx), (*out_eax), in_edi, (*out_edx), in_esi, in_ebx, (struct o_101c8150_1 *)in_esi, (*out_eax), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    if (iVar1 == 0)
+    {
         return;
-      }
-      DmsgText_GetEntryPtr(0u, 0u, iVar1, 0, out_edx);
-      return;
-/* COW_LIFTED END */
+    }
+    DmsgText_GetEntryPtr(0x0u, 0u, iVar1, 0, out_edx);
+    return;
 }
+
+#undef DmsgText_GetEntryPtr
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define DmsgText_GetEntryPtr_wrapper(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a5) DmsgText_GetEntryPtr_wrapper((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

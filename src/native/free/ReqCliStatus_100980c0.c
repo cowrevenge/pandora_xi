@@ -11,6 +11,7 @@ extern uintptr_t gcZoneSendQueSearch(uintptr_t, uintptr_t, uintptr_t, uintptr_t,
 #endif
 void ReqCliStatus(uintptr_t param_1, uint32_t eax, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     *out_eax = g_10487e9c;
     uintptr_t cow_eax_base = param_1;
@@ -21,7 +22,7 @@ void ReqCliStatus(uintptr_t param_1, uint32_t eax, uintptr_t *out_eax, uintptr_t
         if (iVar1 != 0)
         {
             iVar1->f_4 = (uint8_t)1;
-            *out_eax = XI_CALL((uintptr_t)c_100fc4d0, 0x7u, (uintptr_t)g_10487e9c, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)(*out_edx), 3u, (uintptr_t)iVar1, (uintptr_t)6u, (uintptr_t)0u);
+            *out_eax = XI_CALL_AT(0, (uintptr_t)c_100fc4d0, 0x7u, (uintptr_t)g_10487e9c, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)(*out_edx), 3u, (uintptr_t)iVar1, (uintptr_t)6u, (uintptr_t)0u);
             g_10487e9c = param_1;
             *out_eax = (uint32_t)(((uint32_t)cow_eax_base & 0xffffff00u) | (1 & 0xffu));
             return;
@@ -31,5 +32,7 @@ void ReqCliStatus(uintptr_t param_1, uint32_t eax, uintptr_t *out_eax, uintptr_t
     return;
 }
 
+#undef gcZoneSendQueSearch
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define ReqCliStatus(a0, a1, a2, a3, a4, a5) ReqCliStatus((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))
+#define ReqCliStatus(a0, a1, a2, a3, a4, a5) (XI_SP(a2) ReqCliStatus((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

@@ -1,19 +1,19 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101618b0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101618b0 */
+#define XI_TYPED
 #include "CTkDrawMessageWindow_CTkDrawMessageWindow_OnCalc_101618b0.h"
 
-uint32_t CTkDrawMessageWindow_CTkDrawMessageWindow_OnCalc(uint32_t *out_ecx)
+uint32_t CTkDrawMessageWindow_CTkDrawMessageWindow_OnCalc(uintptr_t *out_ecx)
 {
-const uint32_t ptr = (XI_GLOBAL(uint32_t, 0x1062193Cu));
-
-    if (ptr == 0u)
+    uintptr_t ptr = g_1062193c;
+    if (ptr == 0)
     {
         return 0u;
     }
-
-    const uint32_t val = xi_ld32(XI_PTR(unsigned char *, ptr) + (8));
+    uintptr_t val = (uintptr_t)((struct o_101618b0_v0 *)ptr)->f_8;
     *out_ecx = val;
-
-    return (ptr & 0xFFFFFF00u) | (val != 0u ? 1u : 0u);
+    return ((uint32_t)ptr & 0xFFFFFF00u) | ((val != 0) ? 1u : 0u);
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkDrawMessageWindow_CTkDrawMessageWindow_OnCalc(a0) CTkDrawMessageWindow_CTkDrawMessageWindow_OnCalc((uintptr_t *)(uintptr_t)(a0))

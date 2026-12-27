@@ -8,12 +8,29 @@
 /* not converted yet: chat_do_ClassifyChar */
 #ifdef XI_JUDGE32
 #include "chat_do_ClassifyChar_1018fd30.h"
-#define chat_do_ClassifyChar(a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(chat_do_ClassifyChar)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
+#ifdef XI_STACK
+#define chat_do_ClassifyChar(sp, a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(chat_do_ClassifyChar)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
+#else
+#define chat_do_ClassifyChar(sp, a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(chat_do_ClassifyChar)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
+#endif
 #else
 extern uintptr_t chat_do_ClassifyChar(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+#define chat_do_ClassifyChar(sp, ...) (chat_do_ClassifyChar)(__VA_ARGS__)
 #endif
 uint32_t RecvStdChat_inner_step(void *self, struct x_menu_conf1 *arg1, struct x_menu_conf1 *arg2, uintptr_t in_df, uint32_t in_eax, uint32_t in_edi, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
+    XI_ENTER
+#ifdef XI_STACK
+#define l_b8 (*(uintptr_t *)(uintptr_t)(xi_my + (-184)))
+#define l_b4 (*(uint32_t *)(uintptr_t)(xi_my + (-180)))
+#define l_b0 (*(uintptr_t *)(uintptr_t)(xi_my + (-176)))
+#define l_ac (*(uintptr_t *)(uintptr_t)(xi_my + (-172)))
+#define l_a8 (*(uintptr_t *)(uintptr_t)(xi_my + (-168)))
+#define l_a4 (*(uintptr_t *)(uintptr_t)(xi_my + (-164)))
+#define l_a0 (*(uint32_t *)(uintptr_t)(xi_my + (-160)))
+#define l_9c (*(uint32_t *)(uintptr_t)(xi_my + (-156)))
+#define l_98 (*(struct x_menu_conf1 *)(uintptr_t)(xi_my + (-152)))
+#else
     uintptr_t l_b8;
     uint32_t l_b4;
     uintptr_t l_b0;
@@ -23,6 +40,7 @@ uint32_t RecvStdChat_inner_step(void *self, struct x_menu_conf1 *arg1, struct x_
     uint32_t l_a0;
     uint32_t l_9c;
     struct x_menu_conf1 l_98;
+#endif
     uint32_t af;
     uint32_t cf;
     uintptr_t eax;
@@ -94,11 +112,11 @@ uint32_t RecvStdChat_inner_step(void *self, struct x_menu_conf1 *arg1, struct x_
     t4 = FsTextInput_fn_101b7260((struct o_101b7260_0 *)g_10662d40, (uintptr_t)(&l_98), 0x97u, (uintptr_t)arg2, (uint32_t)t3, 1u, 0u, (uint32_t)eax, (*out_edx), out_eax, out_edx);
     t5 = (uint32_t)(*out_edx);
     l_a4 = (uintptr_t)(&l_98);
-    ((uint32_t)chat_do_ClassifyChar((uintptr_t)(&l_98), in_df, (uint32_t)(*out_edx), out_ecx, out_edx));
+    ((uint32_t)chat_do_ClassifyChar(-176, (uintptr_t)(&l_98), in_df, (uint32_t)(*out_edx), out_ecx, out_edx));
     t6 = (uint32_t)(*out_ecx);
     l_a8 = (uintptr_t)(&l_98);
     l_ac = (uintptr_t)arg1;
-    t7 = (RecvStdChat_wraps_do_iswspace(arg1, &l_98, out_eax, out_ecx, out_edx), (*out_eax));
+    t7 = ((XI_AT(-164) RecvStdChat_wraps_do_iswspace(arg1, &l_98, out_eax, out_ecx, out_edx)), (*out_eax));
     if (t7 != 1u)
     {
         eax = t7;
@@ -123,5 +141,16 @@ L_100da66b:;
     return (uint32_t)eax;
 }
 
+#undef chat_do_ClassifyChar
+#undef l_98
+#undef l_9c
+#undef l_a0
+#undef l_a4
+#undef l_a8
+#undef l_ac
+#undef l_b0
+#undef l_b4
+#undef l_b8
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define RecvStdChat_inner_step(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) RecvStdChat_inner_step((void *)(uintptr_t)(a0), (struct x_menu_conf1 *)(uintptr_t)(a1), (struct x_menu_conf1 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11))
+#define RecvStdChat_inner_step(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a7) RecvStdChat_inner_step((void *)(uintptr_t)(a0), (struct x_menu_conf1 *)(uintptr_t)(a1), (struct x_menu_conf1 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))

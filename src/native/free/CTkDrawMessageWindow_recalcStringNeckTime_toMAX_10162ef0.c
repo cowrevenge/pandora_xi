@@ -6,7 +6,7 @@ void CTkDrawMessageWindow_recalcStringNeckTime_toMAX(struct o_10162ef0_0 *self)
 {
     uint32_t a = (uint32_t)((int32_t)((int16_t)self->f_54));
     uint32_t b = (uint32_t)((int32_t)((int16_t)self->f_4e));
-    uint32_t product = (uint32_t)(a * b);
+    uintptr_t product = (uint32_t)(a * b);
     self->f_34 = product;
 }
 

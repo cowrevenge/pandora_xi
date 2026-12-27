@@ -6,7 +6,7 @@ void D3DX_d3dx_jpeg_skip_input_data(struct o_102dbb8e_0 *param_1, uint32_t param
 {
     *out_eax = (uintptr_t)param_1;
     *out_ecx = param_2;
-    struct o_10065dc0_0 *piVar1;
+    struct o_100f9220_1 *piVar1;
     piVar1 = param_1->f_14;
     piVar1->f_0 = (uint32_t)(piVar1->f_0 + param_2);
     piVar1->f_4 = (uint32_t)(piVar1->f_4 - param_2);

@@ -5,11 +5,20 @@
 
 uint32_t vec3_float_math_small_n(uintptr_t arg1, uintptr_t arg2, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
+    XI_ENTER
+#ifdef XI_STACK
+#define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(float *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(float *)(uintptr_t)(xi_my + (-4)))
+#else
     uintptr_t l_14;
     uintptr_t l_10;
     uintptr_t l_c;
     float l_8;
     float l_4;
+#endif
     double d1;
     double d2;
     l_c = arg2;
@@ -23,5 +32,11 @@ uint32_t vec3_float_math_small_n(uintptr_t arg1, uintptr_t arg2, double *pnx_st,
     return 0u;
 }
 
+#undef l_10
+#undef l_14
+#undef l_4
+#undef l_8
+#undef l_c
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define vec3_float_math_small_n(a0, a1, a2, a3, a4, a5) vec3_float_math_small_n((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a3), (a4), (a5))
+#define vec3_float_math_small_n(a0, a1, a2, a3, a4, a5) (XI_SP(a2) vec3_float_math_small_n((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a3), (a4), (a5)))

@@ -1,30 +1,62 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10231300.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10231300 */
+#define XI_TYPED
 #include "get_do_menu_button_draw_shape_10231300.h"
-#include "get_font_by_index_101c8c30.h"
-#include "menu_button_draw_shape_101170f0.h"
-#include "menu_do_menu_button_rect_get_a_10117150.h"
 
-void get_do_menu_button_draw_shape(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t pnx_sp0_src, uint32_t *out_eax)
+/* not converted yet: menu_button_draw_shape */
+#ifdef XI_JUDGE32
+#include "menu_button_draw_shape_101170f0.h"
+#ifdef XI_STACK
+#define menu_button_draw_shape(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11) ((uintptr_t)(uint32_t)(menu_button_draw_shape)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a11)))
+#else
+#define menu_button_draw_shape(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11) ((uintptr_t)(uint32_t)(menu_button_draw_shape)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a11)))
+#endif
+#else
+extern uintptr_t menu_button_draw_shape(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+#define menu_button_draw_shape(sp, ...) (menu_button_draw_shape)(__VA_ARGS__)
+#endif
+/* not converted yet: menu_do_menu_button_rect_get_a */
+#ifdef XI_JUDGE32
+#include "menu_do_menu_button_rect_get_a_10117150.h"
+#ifdef XI_STACK
+#define menu_do_menu_button_rect_get_a(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) ((uintptr_t)(uint32_t)(menu_do_menu_button_rect_get_a)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(xi_my + (sp))))
+#else
+#define menu_do_menu_button_rect_get_a(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) ((uintptr_t)(uint32_t)(menu_do_menu_button_rect_get_a)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00)))
+#endif
+#else
+extern uintptr_t menu_do_menu_button_rect_get_a(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t);
+#define menu_do_menu_button_rect_get_a(sp, ...) (menu_do_menu_button_rect_get_a)(__VA_ARGS__)
+#endif
+/* not converted yet: get_font_by_index */
+#ifdef XI_JUDGE32
+#include "get_font_by_index_101c8c30.h"
+#define get_font_by_index(a0, a1) (get_font_by_index)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1))
+#else
+extern void get_font_by_index(uintptr_t, uintptr_t *);
+#endif
+void get_do_menu_button_draw_shape(struct o_1022f5c0_1 *arg4, uint32_t arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t *out_eax)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t esi;
-    uint32_t t1;
-    uint32_t t2;
+    XI_ENTER
+    struct o_n8267 **esi;
+    struct o_n8267 **t1;
+    uintptr_t t2;
     uint32_t t3;
-    uint32_t t4;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (get_font_by_index(1u, out_eax), (*out_eax));
-    if (t1 != 0u)
+    uintptr_t t4;
+    t1 = (get_font_by_index(1u, out_eax), ((struct o_n8267 **)(*out_eax)));
+    if (t1 != 0)
     {
         esi = t1;
-        t2 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (0))) + (388));
+        t2 = (*esi)->f_184;
         *out_eax = arg1 + 4u;
-        pnx_esp = pnx_sp0_src - 0x4u;
-        t3 = menu_do_menu_button_rect_get_a(XI_CAST(unsigned char *, arg4), arg1 + 4u, arg2, arg3, 0x3f800000u, t2, 0u, 0u, 0u, 0u, esi, 0u, (pnx_esp - 0x18u));
-        t4 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (0))) + (152));
-        menu_button_draw_shape(XI_CAST(unsigned char *, arg4), arg1, arg2, t4, 0u, 0u, 0u, 0u, esi, 0u, (pnx_esp - 0x10u), out_eax);
+        t3 = ((uint32_t)menu_do_menu_button_rect_get_a(-28, (uintptr_t)arg4, arg1 + 4u, arg2, arg3, 0x3f800000u, t2, 0u, 0u, 0u, 0u, (uintptr_t)esi, 0u));
+        t4 = (*esi)->f_98;
+        ((uint32_t)menu_button_draw_shape(-20, (uintptr_t)arg4, arg1, arg2, t4, 0u, 0u, 0u, 0u, (uintptr_t)esi, 0u, out_eax));
     }
     return;
 }
+
+#undef menu_button_draw_shape
+#undef menu_do_menu_button_rect_get_a
+#undef get_font_by_index
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define get_do_menu_button_draw_shape(a0, a1, a2, a3, a4, a5) (XI_SP(a4) get_do_menu_button_draw_shape((struct o_1022f5c0_1 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5)))

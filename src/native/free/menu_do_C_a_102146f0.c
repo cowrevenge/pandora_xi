@@ -5,12 +5,18 @@
 /* not converted yet: CTkMouse_fn_10037b30 */
 #ifdef XI_JUDGE32
 #include "CTkMouse_fn_10037b30_10037b30.h"
-#define CTkMouse_fn_10037b30(a0, a1, a2, a4, a5, a6, a7, a8) (CTkMouse_fn_10037b30)((struct CTkMouse *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a4), (a5), (a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
+#ifdef XI_STACK
+#define CTkMouse_fn_10037b30(sp, a0, a1, a2, a4, a5, a6, a7, a8) (CTkMouse_fn_10037b30)((struct CTkMouse *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (a4), (a5), (a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
+#else
+#define CTkMouse_fn_10037b30(sp, a0, a1, a2, a4, a5, a6, a7, a8) (CTkMouse_fn_10037b30)((struct CTkMouse *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a4), (a5), (a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
+#endif
 #else
 extern void CTkMouse_fn_10037b30(uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *);
+#define CTkMouse_fn_10037b30(sp, ...) (CTkMouse_fn_10037b30)(__VA_ARGS__)
 #endif
 void menu_do_C_a(struct o_102146f0_0 *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx)
 {
+    XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
@@ -41,7 +47,7 @@ L_10214742:;
     if (edi != ((uint32_t)((int16_t)self->f_17a)))
     {
         eax = (uint32_t)((int16_t)self->f_17a);
-        (CTkMouse_fn_10037b30((uintptr_t)self, edx, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        (CTkMouse_fn_10037b30(-4, (uintptr_t)self, edx, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     }
     return;
 L_10214734:;
@@ -54,5 +60,7 @@ L_10214739:;
     goto L_10214742;
 }
 
+#undef CTkMouse_fn_10037b30
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define menu_do_C_a(a0, a1, a2, a3, a4) menu_do_C_a((struct o_102146f0_0 *)(uintptr_t)(a0), (a1), (a2), (a3))
+#define menu_do_C_a(a0, a1, a2, a3, a4) (XI_SP(a4) menu_do_C_a((struct o_102146f0_0 *)(uintptr_t)(a0), (a1), (a2), (a3)))

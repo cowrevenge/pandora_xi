@@ -1,19 +1,21 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100875f0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100875f0 */
+#define XI_TYPED
 #include "known_spells_bits_get_100875f0.h"
 #include "Acter_IsIdMatchGlobal_100875d0.h"
 
-void known_spells_bits_get(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void known_spells_bits_get(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
+    uintptr_t pnx_callee_ecx = 0u;
     char cVar1;
-    cVar1 = (Acter_IsIdMatchGlobal(out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
-      if (cVar1 == '\0') {
-        *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(0) & 0xffu)); return;
-      }
-      *out_eax = (uint32_t)((XI_GLOBAL(uint32_t, 0x10482f33u))); return;
-/* COW_LIFTED END */
+    cVar1 = (Acter_IsIdMatchGlobal(out_eax, &pnx_callee_ecx, out_edx), (uint32_t)(*out_eax));
+    if (cVar1 == '\0')
+    {
+        *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (0 & 0xffu));
+        return;
+    }
+    *out_eax = *((uint32_t *)((unsigned char *)&g_10482f30.f_0 + 3));
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define known_spells_bits_get(a0, a1, a2) known_spells_bits_get((uintptr_t *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

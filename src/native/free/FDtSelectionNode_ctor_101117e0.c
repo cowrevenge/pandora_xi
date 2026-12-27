@@ -29,5 +29,8 @@ void FDtSelectionNode_ctor(struct o_101117c0_0 *param_1, uint32_t param_2, uint3
     return;
 }
 
+#undef FDtCondition_ctor
+#undef FDtSlot_ctor
+
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define FDtSelectionNode_ctor(a0, a1, a2, a3, a4, a5, a6) FDtSelectionNode_ctor((struct o_101117c0_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))

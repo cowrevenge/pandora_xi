@@ -5,6 +5,7 @@
 
 void Gfx_virtual_call_routine(struct o_100030c0_0 *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
@@ -29,7 +30,7 @@ void Gfx_virtual_call_routine(struct o_100030c0_0 *self, uint32_t in_edx, uintpt
         eax = (uintptr_t)t1;
         *out_edx = in_edx;
         t2 = *((struct o_100030c0_v5 **)eax);
-        *out_eax = XI_CALL((uintptr_t)t2->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t2, (uintptr_t)((struct o_100030c0_v5 **)eax));
+        *out_eax = XI_CALL_AT(0, (uintptr_t)t2->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t2, (uintptr_t)((struct o_100030c0_v5 **)eax));
         t3 = (uint32_t)(*out_ecx);
         t4 = (uint32_t)(*out_edx);
         self->f_8 = 0;
@@ -46,7 +47,7 @@ void Gfx_virtual_call_routine(struct o_100030c0_0 *self, uint32_t in_edx, uintpt
         *out_eax = (uintptr_t)((struct o_100030c0_v5 **)eax);
         *out_edx = (uintptr_t)(*((struct o_100030c0_v5 **)eax));
         t5 = *((struct o_100030c0_v5 **)eax);
-        t6 = XI_CALL((uintptr_t)t5->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)((struct o_100030c0_v5 **)eax));
+        t6 = XI_CALL_AT(-4, (uintptr_t)t5->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)((struct o_100030c0_v5 **)eax));
         t7 = (uint32_t)(*out_ecx);
         t8 = (*out_edx);
         self->f_4 = 0;
@@ -57,10 +58,10 @@ void Gfx_virtual_call_routine(struct o_100030c0_0 *self, uint32_t in_edx, uintpt
     if (self->f_44 != 0u)
     {
         esi = self->f_44;
-        *out_eax = operator_delete(esi, out_eax, out_ecx);
+        *out_eax = (XI_AT(-12) operator_delete(esi, out_eax, out_ecx));
     }
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Gfx_virtual_call_routine(a0, a1, a2, a3, a4, a5) Gfx_virtual_call_routine((struct o_100030c0_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))
+#define Gfx_virtual_call_routine(a0, a1, a2, a3, a4, a5) (XI_SP(a2) Gfx_virtual_call_routine((struct o_100030c0_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

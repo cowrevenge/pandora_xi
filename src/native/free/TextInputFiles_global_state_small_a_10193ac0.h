@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t TextInputFiles_global_state_small_a(uint32_t ecx, uint32_t edx, uint32_t in_edi, struct o_10193ac0_3 *in_esi, uint32_t in_sf, uintptr_t *out_edx);
+uint32_t TextInputFiles_global_state_small_a(uint32_t ecx, uint32_t edx, uint32_t in_edi, uintptr_t in_esi, uint32_t in_sf, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define TextInputFiles_global_state_small_a(a0, a1, a2, a3, a4, a5, a6) TextInputFiles_global_state_small_a((a0), (a1), (a2), (struct o_10193ac0_3 *)(uintptr_t)(a3), (a4), (uintptr_t *)(uintptr_t)(a6))
+#define TextInputFiles_global_state_small_a(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a5) TextInputFiles_global_state_small_a((a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t *)(uintptr_t)(a6)))
 #endif

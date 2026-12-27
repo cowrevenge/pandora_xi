@@ -1,21 +1,30 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100d1f30.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100d1f30 */
+#define XI_TYPED
 #include "XiSkeletonActor_XiSkeletonActor_slot_uses_race_model_100d1f30.h"
-#include "CXiActor_GetModelByteEE_10084400.h"
 
-void XiSkeletonActor_XiSkeletonActor_slot_uses_race_model(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t *out_edx)
+/* not converted yet: CXiActor_GetModelByteEE */
+#ifdef XI_JUDGE32
+#include "CXiActor_GetModelByteEE_10084400.h"
+#define CXiActor_GetModelByteEE(a0) ((uintptr_t)(uint32_t)(CXiActor_GetModelByteEE)((unsigned char *)(uintptr_t)(a0)))
+#else
+extern uintptr_t CXiActor_GetModelByteEE(uintptr_t);
+#endif
+void XiSkeletonActor_XiSkeletonActor_slot_uses_race_model(struct o_100d1c30_0 *param_1, uint32_t param_2, uint32_t in_eax, uintptr_t *out_edx)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    if ((int32_t)param_2 < 0x20) {
-        iVar1 = CXiActor_GetModelByteEE(XI_CAST(unsigned char *, param_1));
-        if ((-1 < iVar1) && ((iVar1 < 2 || (iVar1 == 6)))) {
-          xi_st32(XI_PTR(unsigned char *, param_1) + (2208), (uint32_t)(param_2));
-          xi_st8(XI_PTR(unsigned char *, param_1) + (2212), (uint8_t)(5));
+    uintptr_t iVar1;
+    if (((int32_t)param_2) < 0x20)
+    {
+        iVar1 = CXiActor_GetModelByteEE((uintptr_t)param_1);
+        if (((-1) < (uint32_t)iVar1) && (((uint32_t)iVar1 < 2) || (iVar1 == 6)))
+        {
+            param_1->f_8a0 = param_2;
+            param_1->f_8a4 = (uint8_t)5;
         }
-      }
-      return;
-/* COW_LIFTED END */
+    }
+    return;
 }
+
+#undef CXiActor_GetModelByteEE
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiSkeletonActor_XiSkeletonActor_slot_uses_race_model(a0, a1, a2, a3) XiSkeletonActor_XiSkeletonActor_slot_uses_race_model((struct o_100d1c30_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a3))

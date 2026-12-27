@@ -4,5 +4,5 @@
 #include "objects64.h"
 void sqopOpcodeDestroy_in_file_sqgxDlist(void *self, struct o_1029b960_1 *arg1, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define sqopOpcodeDestroy_in_file_sqgxDlist(a0, a1, a2, a3, a4, a5) sqopOpcodeDestroy_in_file_sqgxDlist((void *)(uintptr_t)(a0), (struct o_1029b960_1 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))
+#define sqopOpcodeDestroy_in_file_sqgxDlist(a0, a1, a2, a3, a4, a5) (XI_SP(a3) sqopOpcodeDestroy_in_file_sqgxDlist((void *)(uintptr_t)(a0), (struct o_1029b960_1 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
 #endif

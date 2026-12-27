@@ -4,6 +4,7 @@
 
 void SqDebug_logic_small(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_edx, uintptr_t arg_0x4, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uint32_t eax;
     uintptr_t ecx;
     switch (pnx_entry)
@@ -31,7 +32,7 @@ E_10285890:;
     ecx = (uintptr_t)((struct o_1005e0e0_0 *)arg_0x4);
 E_1028589b:;
     arg_0x4 = ecx;
-    (void)XI_CALL((uintptr_t)eax, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)eax, (uintptr_t)ecx, (uintptr_t)in_edx);
+    (void)XI_CALL_AT(0, (uintptr_t)eax, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)eax, (uintptr_t)ecx, (uintptr_t)in_edx);
     return;
 L_102858a1:;
 E_102858a1:;
@@ -39,4 +40,4 @@ E_102858a1:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqDebug_logic_small(a0, a1, a2, a3, a4, a5, a6) SqDebug_logic_small(((a0) == 0x1028589bu ? 1u : (a0) == 0x102858a1u ? 2u : 0u), (a1), (a2), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))
+#define SqDebug_logic_small(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a3) SqDebug_logic_small(((a0) == 0x1028589bu ? 1u : (a0) == 0x102858a1u ? 2u : 0u), (a1), (a2), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

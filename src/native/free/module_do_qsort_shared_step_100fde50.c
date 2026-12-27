@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "module_do_qsort_shared_step_100fde50.h"
 
-uint32_t module_do_qsort_shared_step(uintptr_t arg1, uintptr_t in_eax)
+uintptr_t module_do_qsort_shared_step(uintptr_t arg1, uintptr_t in_eax)
 {
     uintptr_t eax;
     uintptr_t ecx;
@@ -33,8 +33,8 @@ L_100fde6e:;
         goto L_100fde6b;
     }
     return (uint32_t)eax & 0xffffff00u;
-    return (uint32_t)eax;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define module_do_qsort_shared_step(a0, a1) module_do_qsort_shared_step((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1))
+#define module_do_qsort_shared_step(a0, a1) ((uint32_t)(uintptr_t)module_do_qsort_shared_step((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1)))

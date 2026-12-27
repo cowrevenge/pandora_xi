@@ -1,122 +1,116 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10174a60.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10174a60 */
+#define XI_TYPED
 #include "ZoneMap_FreeDbgBoxList_10174a60.h"
 #include "YmFreeMem_prefixed_10028700.h"
 #include "ZoneMap_ResetDbgBoxList_10174770.h"
 
-void ZoneMap_FreeDbgBoxList(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void ZoneMap_FreeDbgBoxList(struct o_10174770_0 *self, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ebp;
-    uint32_t ebx;
-    uint32_t ecx;
+    uintptr_t eax;
+    struct o_10174a60_v44 *ebp;
+    uintptr_t ebx;
+    uintptr_t ecx;
     uint32_t edi;
-    uint32_t edx;
-    uint32_t esi;
-    uint32_t t1;
+    uintptr_t edx;
+    uintptr_t esi;
+    void *t1;
     uint32_t t10;
     uint32_t t11;
-    uint32_t t12;
-    uint32_t t2;
+    uintptr_t t12;
+    uintptr_t t2;
     uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
-    uint32_t t9;
-    if ((XI_GLOBAL(uint32_t, 0x10621a08u)) == 0u)
+    void *t4;
+    uintptr_t t5;
+    void *t6;
+    uintptr_t t7;
+    uintptr_t t8;
+    uintptr_t t9;
+    if (g_10621a08 == 0)
     {
-    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
+        ecx = (uintptr_t)self;
         edx = in_edx;
     }
     else
     {
-        esi = (XI_GLOBAL(uint32_t, 0x10621a08u));
+        esi = g_10621a08;
         edx = in_edx;
-L_10174a77: ;
-        if ((int32_t)xi_ld32(XI_PTR(unsigned char *, esi) + (16)) <= 0)
+    L_10174a77:;
+        if (((int32_t)((struct o_10174a60_v2 *)esi)->f_10) <= 0)
         {
-            ecx = xi_ld32(XI_PTR(unsigned char *, esi) + (16));
-            ebp = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
+            ecx = ((struct o_10174a60_v2 *)esi)->f_10;
+            ebp = ((struct o_10174a60_v2 *)esi)->f_0;
         }
         else
         {
-            eax = xi_ld32(XI_PTR(unsigned char *, esi) + (12));
-            ecx = xi_ld32(XI_PTR(unsigned char *, esi) + (16));
-            ebp = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
-            ebx = eax + 0xd8u;
+            eax = ((struct o_10174a60_v2 *)esi)->f_c;
+            ecx = ((struct o_10174a60_v2 *)esi)->f_10;
+            ebp = ((struct o_10174a60_v2 *)esi)->f_0;
+            ebx = (uint32_t)eax + 0xd8u;
             edi = 0u;
-L_10174a89: ;
-            if (xi_ld32(XI_PTR(unsigned char *, ebx) + (0)) != 0u)
+        L_10174a89:;
+            if (((struct o_10174a60_v9 *)ebx)->f_0 != 0u)
             {
-                eax = xi_ld32(XI_PTR(unsigned char *, ebx) + (0));
-                *out_ecx = ecx;
+                eax = ((struct o_10174a60_v9 *)ebx)->f_0;
+                *out_ecx = (uintptr_t)((void *)ecx);
                 *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-                (YmFreeMem_prefixed(XI_CAST(unsigned char *, (*out_ecx)), eax, (pnx_esp - 0x8u), eax), 0u);
-                t1 = (*out_ecx);
+                (YmFreeMem_prefixed(((void *)(*out_ecx)), eax, eax), 0u);
+                t1 = ((void *)(*out_ecx));
                 t2 = (*out_edx);
-                ecx = t1;
+                ecx = (uintptr_t)t1;
                 edx = t2;
             }
-            if ((int32_t)(edi + 1u) < (int32_t)xi_ld32(XI_PTR(unsigned char *, esi) + (16)))
+            if (((int32_t)(edi + 1u)) < ((int32_t)((struct o_10174a60_v2 *)esi)->f_10))
             {
-                ebx = ebx + 0xf4u;
+                ebx = (uintptr_t)((((struct o_10174a60_v9 *)ebx) + (1)));
                 edi = edi + 1u;
                 goto L_10174a89;
             }
         }
-        if (xi_ld32(XI_PTR(unsigned char *, esi) + (12)) == 0u)
+        if (((struct o_10174a60_v2 *)esi)->f_c == 0)
         {
-            eax = xi_ld32(XI_PTR(unsigned char *, esi) + (12));
+            eax = ((struct o_10174a60_v2 *)esi)->f_c;
         }
         else
         {
-            eax = xi_ld32(XI_PTR(unsigned char *, esi) + (12));
+            eax = ((struct o_10174a60_v2 *)esi)->f_c;
             *out_eax = eax;
-            *out_ecx = ecx;
+            *out_ecx = (uintptr_t)((void *)ecx);
             *out_edx = edx;
-            pnx_esp = pnx_sp0_src - 0x14u;
-            t3 = (YmFreeMem_prefixed(XI_CAST(unsigned char *, (*out_ecx)), eax, (pnx_esp - 0x8u), eax), 0u);
-            t4 = (*out_ecx);
+            t3 = (YmFreeMem_prefixed(((void *)(*out_ecx)), eax, eax), 0u);
+            t4 = ((void *)(*out_ecx));
             t5 = (*out_edx);
             eax = t3;
-            ecx = t4;
+            ecx = (uintptr_t)t4;
             edx = t5;
         }
-        *out_ecx = ecx;
+        *out_ecx = (uintptr_t)((void *)ecx);
         *out_edx = edx;
-        pnx_esp = pnx_sp0_src - 0x14u;
-        (YmFreeMem_prefixed(XI_CAST(unsigned char *, (*out_ecx)), esi, (pnx_esp - 0x8u), esi), 0u);
-        t6 = (*out_ecx);
+        (YmFreeMem_prefixed(((void *)(*out_ecx)), (uintptr_t)((struct o_10174a60_v2 *)esi), (uintptr_t)((struct o_10174a60_v2 *)esi)), 0u);
+        t6 = ((void *)(*out_ecx));
         t7 = (*out_edx);
-        if (ebp != 0u)
+        if (ebp != 0)
         {
             edx = t7;
-            esi = ebp;
+            esi = (uintptr_t)ebp;
             goto L_10174a77;
         }
-        ecx = t6;
+        ecx = (uintptr_t)t6;
         edx = t7;
     }
-    if (xi_ld32(self + (12)) != 0u)
+    if (self->f_c != 0)
     {
-        eax = xi_ld32(self + (12));
-        *out_ecx = ecx;
+        eax = self->f_c;
+        *out_ecx = (uintptr_t)((void *)ecx);
         *out_edx = edx;
-        pnx_esp = pnx_sp0_src - 0x14u;
-        (YmFreeMem_prefixed(XI_CAST(unsigned char *, (*out_ecx)), eax, (pnx_esp - 0x8u), eax), 0u);
-        t8 = (*out_ecx);
+        (YmFreeMem_prefixed(((void *)(*out_ecx)), eax, eax), 0u);
+        t8 = (uintptr_t)((void *)(*out_ecx));
         t9 = (*out_edx);
         ecx = t8;
         edx = t9;
     }
-    t10 = xi_ld32(self + (4));
-    xi_st32(self + (12), (uint32_t)(0u));
-    xi_st32(self + (16), (uint32_t)(0u));
+    t10 = (uint32_t)self->f_4;
+    self->f_c = 0u;
+    self->f_10 = 0u;
     if (t10 == 0u)
     {
         eax = t10;
@@ -126,15 +120,17 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         eax = t10;
         *out_eax = eax;
         *out_edx = edx;
-        pnx_esp = pnx_sp0_src - 0x10u;
-        t11 = (YmFreeMem_prefixed(XI_CAST(unsigned char *, (*out_ecx)), eax, (pnx_esp - 0x8u), eax), 0u);
+        t11 = (YmFreeMem_prefixed(((void *)(*out_ecx)), eax, eax), 0u);
         t12 = (*out_edx);
         eax = t11;
         edx = t12;
     }
-    xi_st32(self + (4), (uint32_t)(0u));
-    xi_st32(self + (8), (uint32_t)(0u));
-    pnx_esp = pnx_sp0_src - 0x10u;
+    self->f_4 = 0u;
+    self->f_8 = 0u;
     *out_edx = edx;
-    ZoneMap_ResetDbgBoxList((uint32_t *)(uintptr_t)(uintptr_t)(self), (uint32_t *)(uintptr_t)(out_eax)); return;
+    ZoneMap_ResetDbgBoxList(self, out_eax);
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define ZoneMap_FreeDbgBoxList(a0, a1, a2, a3, a4, a5) ZoneMap_FreeDbgBoxList((struct o_10174770_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

@@ -1,19 +1,27 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102a2020.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102a2020 */
+#define XI_TYPED
 #include "SqshDispList_Create_102a2020.h"
 #include "SqMem_AllocZeroed_10275d60.h"
-#include "SqshDispList_Init_102a2040.h"
 
-void SqshDispList_Create(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: SqshDispList_Init */
+#ifdef XI_JUDGE32
+#include "SqshDispList_Init_102a2040.h"
+#define SqshDispList_Init(a0, a1, a2, a3) (SqshDispList_Init)((uint32_t *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
+#else
+extern void SqshDispList_Init(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+#endif
+void SqshDispList_Create(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t uVar1;
-    uVar1 = (SqMem_AllocZeroed(1u, 72u, 272356504u, 32u, 0u, 0u, 0u, 0u, (pnx_esp - 0x14u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
-      (SqshDispList_Init(XI_CAST(uint32_t *, uVar1), (*out_eax), &pnx_callee_ecx, out_edx), 0u);
-      *out_eax = (uint32_t)(uVar1); return;
-/* COW_LIFTED END */
+    XI_ENTER
+    uintptr_t pnx_callee_ecx = 0u;
+    struct o_102a2020_v3 *uVar1;
+    uVar1 = ((XI_AT(-20) SqMem_AllocZeroed(1u, 72u, (uintptr_t)(&g_103bd498), 32u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ecx, out_edx)), ((struct o_102a2020_v3 *)(*out_eax)));
+    (SqshDispList_Init((uintptr_t)uVar1, (uintptr_t)((struct o_102a2020_v3 *)(*out_eax)), &pnx_callee_ecx, out_edx), 0u);
+    *out_eax = (uintptr_t)uVar1;
+    return;
 }
+
+#undef SqshDispList_Init
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define SqshDispList_Create(a0, a1, a2, a3) (XI_SP(a0) SqshDispList_Create((uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))

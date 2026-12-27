@@ -5,12 +5,18 @@
 /* not converted yet: sq_debug_printf */
 #ifdef XI_JUDGE32
 #include "sq_debug_printf_102858b0.h"
-#define sq_debug_printf(a0, a2, a3, a4, ...) ((uintptr_t)(uint32_t)(sq_debug_printf)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
+#ifdef XI_STACK
+#define sq_debug_printf(sp, a0, a2, a3, a4, ...) ((uintptr_t)(uint32_t)(sq_debug_printf)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)xi_up(xi_my + (sp), (uint32_t[]){__VA_ARGS__}, sizeof((uint32_t[]){__VA_ARGS__}) / 4), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
+#else
+#define sq_debug_printf(sp, a0, a2, a3, a4, ...) ((uintptr_t)(uint32_t)(sq_debug_printf)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
+#endif
 #else
 extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
+#define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
 #endif
 void sqVtxCheckFieldSize(void *self, uintptr_t arg4, struct o_102a9910_2 *arg1, uintptr_t arg2, struct o_10003710_v50 *arg3, uintptr_t in_df, uintptr_t in_ebp, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uint32_t eax;
     uint32_t ecx;
@@ -35,7 +41,7 @@ void sqVtxCheckFieldSize(void *self, uintptr_t arg4, struct o_102a9910_2 *arg1, 
         goto L_102a996b;
     }
     eax = arg1->a_18[(int32_t)((uint32_t)arg2)];
-    XI_CALL((uintptr_t)c_102a99a0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 6u, (uintptr_t)arg1, (uintptr_t)arg2, (uintptr_t)arg4, (uintptr_t)in_edi, (uintptr_t)in_esi, (uintptr_t)in_ebp);
+    XI_CALL_AT(0, (uintptr_t)c_102a99a0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 6u, (uintptr_t)arg1, (uintptr_t)arg2, (uintptr_t)arg4, (uintptr_t)in_edi, (uintptr_t)in_esi, (uintptr_t)in_ebp);
 L_102a9942:;
     t4 = (arg1->f_14 * (uint32_t)arg4) * 4u;
     t5 = arg1->a_54[(int32_t)((uint32_t)arg2)];
@@ -67,13 +73,15 @@ L_102a996b:;
     }
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    sq_debug_printf((uintptr_t)(&g_103b379c), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
+    sq_debug_printf(-16, (uintptr_t)(&g_103b379c), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
     t1 = (*out_ecx);
     t2 = (*out_edx);
     t3 = arg1->a_18[(int32_t)((uint32_t)arg2)];
-    sq_debug_printf((uintptr_t)(&g_103be8c0), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103be8c0));
+    sq_debug_printf(-32, (uintptr_t)(&g_103be8c0), &pnx_callee_eax, out_ecx, out_edx, (uintptr_t)(&g_103be8c0));
     return;
 }
 
+#undef sq_debug_printf
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqVtxCheckFieldSize(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) sqVtxCheckFieldSize((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (struct o_102a9910_2 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (struct o_10003710_v50 *)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12))
+#define sqVtxCheckFieldSize(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) (XI_SP(a10) sqVtxCheckFieldSize((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (struct o_102a9910_2 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (struct o_10003710_v50 *)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12)))

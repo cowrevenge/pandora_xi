@@ -5,6 +5,7 @@
 
 void D3DX_png_set_IHDR(uintptr_t self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg8, uint32_t arg9, struct o_102efdea_6 *arg1, struct o_102f1e1c_8 *arg2, uint32_t arg3, uintptr_t in_eax, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uint32_t cf;
     uint32_t eax;
     uint32_t ecx;
@@ -79,7 +80,7 @@ void D3DX_png_set_IHDR(uintptr_t self, uint32_t arg4, uint32_t arg5, uint32_t ar
                 ecx = (uint8_t)eax;
                 eax = t2;
                 edx = t3;
-                (D3DX_png_warning(0u, (struct o_102ef252_1 *)arg1, (uintptr_t)(&g_10348134), in_eax, edx, out_edx), 0u);
+                ((XI_AT(-12) D3DX_png_warning(0u, (struct o_102ef252_1 *)arg1, (uintptr_t)(&g_10348134), in_eax, edx, out_edx)), 0u);
                 t4 = (uint32_t)(*out_edx);
                 arg2->f_c = 0u;
                 edx = t4;
@@ -94,4 +95,4 @@ L_102f1e6d:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DX_png_set_IHDR(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) D3DX_png_set_IHDR((uintptr_t)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (a5), (a6), (struct o_102efdea_6 *)(uintptr_t)(a7), (struct o_102f1e1c_8 *)(uintptr_t)(a8), (a9), (uintptr_t)(uintptr_t)(a10), (a11), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14))
+#define D3DX_png_set_IHDR(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) (XI_SP(a12) D3DX_png_set_IHDR((uintptr_t)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (a5), (a6), (struct o_102efdea_6 *)(uintptr_t)(a7), (struct o_102f1e1c_8 *)(uintptr_t)(a8), (a9), (uintptr_t)(uintptr_t)(a10), (a11), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14)))

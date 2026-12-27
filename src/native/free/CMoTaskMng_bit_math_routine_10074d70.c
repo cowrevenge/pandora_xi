@@ -6,7 +6,7 @@ uintptr_t CMoTaskMng_bit_math_routine(struct o_10074d70_0 *self, uint32_t arg1, 
 {
     uintptr_t eax;
     uintptr_t edx;
-    struct o_10074d70_v1 *t1;
+    struct o_10074d30_10 *t1;
     struct o_10074d70_v2 *t2;
     if (self->f_d60 == 0)
     {

@@ -4,5 +4,5 @@
 #include "objects64.h"
 void DmsgText_DeleteNodesA(uint32_t pnx_entry, struct o_10259e00_1 *self, uint32_t in_eax, uintptr_t in_edx, uintptr_t in_esi, struct o_10259e00_1 *machine_esi, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define DmsgText_DeleteNodesA(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) DmsgText_DeleteNodesA(((a0) == 0x10259e0au ? 1u : (a0) == 0x10259e14u ? 2u : (a0) == 0x10259e1au ? 3u : (a0) == 0x10259e21u ? 4u : 0u), (struct o_10259e00_1 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (struct o_10259e00_1 *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))
+#define DmsgText_DeleteNodesA(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a6) DmsgText_DeleteNodesA(((a0) == 0x10259e0au ? 1u : (a0) == 0x10259e14u ? 2u : (a0) == 0x10259e1au ? 3u : (a0) == 0x10259e21u ? 4u : 0u), (struct o_10259e00_1 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (struct o_10259e00_1 *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))
 #endif

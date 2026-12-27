@@ -1,13 +1,15 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10123fc0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10123fc0 */
+#define XI_TYPED
 #include "Cell_SetFlagBit4Dirty_10123fc0.h"
 
-void Cell_SetFlagBit4Dirty(unsigned char *self, uint32_t value)
+void Cell_SetFlagBit4Dirty(struct o_10123fc0_0 *self, uint32_t value)
 {
-    uint32_t addr = 0u;
-addr = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + (value & 0xFFu)));
-    const uint8_t b = xi_ld8(XI_PTR(unsigned char *, addr) + (0));
-
-    xi_st8(XI_PTR(unsigned char *, addr) + (0), (uint8_t)((uint8_t)(b | 4u)));
-    xi_st8(self + (256), (uint8_t)(1u));
+    uintptr_t addr = 0u;
+    addr = (uintptr_t)(&self->a_0[(int32_t)(value & 0xFFu)]);
+    uint8_t b = *((uint8_t *)addr);
+    *((uint8_t *)addr) = (uint8_t)((uint8_t)(b | 4u));
+    self->f_100 = (uint8_t)1u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define Cell_SetFlagBit4Dirty(a0, a1) Cell_SetFlagBit4Dirty((struct o_10123fc0_0 *)(uintptr_t)(a0), (a1))

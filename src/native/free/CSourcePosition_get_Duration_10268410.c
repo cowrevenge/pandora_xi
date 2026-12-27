@@ -4,6 +4,7 @@
 
 uint32_t CSourcePosition_get_Duration(void *self, struct o_10268410_1 *arg1, double *arg2, uint32_t in_eax, uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    XI_ENTER
     double d5;
     uint32_t t1;
     uintptr_t t2;
@@ -20,13 +21,13 @@ L_10268422:;
     *out_eax = in_eax;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t2 = XI_CALL((uintptr_t)g_1032918c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t1);
+    t2 = XI_CALL_AT(0, (uintptr_t)g_1032918c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t1);
     t3 = (*out_ecx);
     t4 = (uint32_t)(*out_edx);
     d5 = xi_fr(pnx_fcw, ((double)((int64_t)((int64_t)arg1->f_18))) * g_10340ac8);
     *arg2 = (double)d5;
     *out_edx = t4;
-    XI_CALL((uintptr_t)g_10329188, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t1);
+    XI_CALL_AT(0, (uintptr_t)g_10329188, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t1);
     t6 = (uint32_t)(*out_edx);
     *out_edx = t6;
     return 0u;
@@ -34,4 +35,4 @@ L_10268422:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CSourcePosition_get_Duration(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) CSourcePosition_get_Duration((void *)(uintptr_t)(a0), (struct o_10268410_1 *)(uintptr_t)(a1), (double *)(uintptr_t)(a2), (a3), (a4), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11))
+#define CSourcePosition_get_Duration(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a5) CSourcePosition_get_Duration((void *)(uintptr_t)(a0), (struct o_10268410_1 *)(uintptr_t)(a1), (double *)(uintptr_t)(a2), (a3), (a4), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))

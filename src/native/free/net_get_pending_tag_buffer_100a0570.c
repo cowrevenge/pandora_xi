@@ -4,7 +4,7 @@
 
 void net_get_pending_tag_buffer(uintptr_t *out_eax)
 {
-    *out_eax = g_104887fc;
+    *out_eax = g_104887fc[0];
     return;
 }
 

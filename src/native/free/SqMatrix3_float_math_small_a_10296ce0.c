@@ -1,27 +1,29 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10296ce0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10296ce0 */
+#define XI_TYPED
 #include "SqMatrix3_float_math_small_a_10296ce0.h"
 
-void SqMatrix3_float_math_small_a(uint32_t arg1, uint32_t pnx_sp0_src, float arg_0x8, float arg_0xc, float arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+void SqMatrix3_float_math_small_a(uint32_t arg1, float arg_0x8, float arg_0xc, float arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-double d1;
+    double d1;
     double d2;
-    uint32_t eax;
+    uintptr_t eax;
     uint32_t ecx;
     eax = arg1 + 0xcu;
     ecx = 2u;
-L_10296cec: ;
-    d1 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)arg_0x8 * (double)xi_ldf32(XI_PTR(unsigned char *, eax) + (0))) + xi_fr(pnx_fcw, (double)arg_0xc * (double)xi_ldf32(XI_PTR(unsigned char *, eax) + (12)))) + (double)xi_ldf32(XI_PTR(unsigned char *, eax) + (-12)));
-    xi_stf32(XI_PTR(unsigned char *, eax) + (-12), (float)((float)d1));
-    d2 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)arg_0x10 * (double)xi_ldf32(XI_PTR(unsigned char *, eax) + (12))) + (double)xi_ldf32(XI_PTR(unsigned char *, eax) + (0)));
-    xi_stf32(XI_PTR(unsigned char *, eax) + (0), (float)((float)d2));
+L_10296cec:;
+    d1 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg_0x8) * ((double)((struct o_10296ce0_v1 *)eax)->f_0)) + xi_fr(pnx_fcw, ((double)arg_0xc) * ((double)((struct o_10296ce0_v1 *)eax)[3].f_0))) + ((double)((struct o_10296ce0_v1 *)eax)[-3].f_0));
+    ((struct o_10296ce0_v1 *)eax)[-3].f_0 = (float)((float)d1);
+    d2 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg_0x10) * ((double)((struct o_10296ce0_v1 *)eax)[3].f_0)) + ((double)((struct o_10296ce0_v1 *)eax)->f_0));
+    ((struct o_10296ce0_v1 *)eax)->f_0 = (float)((float)d2);
     if (ecx != 1u)
     {
-        eax = eax + 4u;
+        eax = (uintptr_t)((((struct o_10296ce0_v1 *)eax) + (1)));
         ecx = ecx - 1u;
         goto L_10296cec;
     }
-    eax = eax + 4u;
+    eax = (uintptr_t)((((struct o_10296ce0_v1 *)eax) + (1)));
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define SqMatrix3_float_math_small_a(a0, a1, a2, a3, a4, a5, a6, a7) SqMatrix3_float_math_small_a((a0), (a2), (a3), (a4), (a5), (a6), (a7))

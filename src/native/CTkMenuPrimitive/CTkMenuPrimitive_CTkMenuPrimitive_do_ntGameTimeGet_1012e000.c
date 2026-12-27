@@ -4,32 +4,33 @@
 #include "gcConfGmLevelGet_101cc350.h"
 #include "ntGameTimeGet_101039e0.h"
 
-uint32_t CTkMenuPrimitive_CTkMenuPrimitive_do_ntGameTimeGet(struct o_1012e000_0 *self, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t CTkMenuPrimitive_CTkMenuPrimitive_do_ntGameTimeGet(struct o_1012e000_0 *self, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
-    uint32_t eax;
-    uint32_t ecx;
+    uintptr_t eax;
+    uintptr_t ecx;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     *out_edx = in_edx;
-    t1 = (ntGameTimeGet(&pnx_callee_eax, out_ecx, out_edx), (uint32_t)pnx_callee_eax);
+    t1 = ((XI_AT(-4) ntGameTimeGet(&pnx_callee_eax, out_ecx, out_edx)), (uint32_t)pnx_callee_eax);
     t2 = (uint32_t)(*out_edx);
-    if (self->f_1c <= t1)
+    if ((uint32_t)self->a_0[7].f_0 <= t1)
     {
         eax = t1;
-        ecx = self->f_1c;
+        ecx = self->a_0[7].f_0;
         edx = t2;
         goto L_1012e013;
     }
     eax = t1;
-    return eax & 0xffffff00u;
+    return ((uint32_t)eax) & 0xffffff00u;
 L_1012e013:;
     t3 = gcConfGmLevelGet(1u, 0u, eax, out_ecx, out_edx);
-    return (t3 & 0xffffff00u) | (((uint8_t)t3) == 0u);
+    return ((uint32_t)t3 & 0xffffff00u) | (((uint8_t)t3) == 0u);
     return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkMenuPrimitive_CTkMenuPrimitive_do_ntGameTimeGet(a0, a1, a2, a3, a4) CTkMenuPrimitive_CTkMenuPrimitive_do_ntGameTimeGet((struct o_1012e000_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))
+#define CTkMenuPrimitive_CTkMenuPrimitive_do_ntGameTimeGet(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a2) CTkMenuPrimitive_CTkMenuPrimitive_do_ntGameTimeGet((struct o_1012e000_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))))

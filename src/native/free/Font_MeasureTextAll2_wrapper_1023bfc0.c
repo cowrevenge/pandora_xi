@@ -1,39 +1,37 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1023bfc0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1023bfc0 */
+#define XI_TYPED
 #include "Font_MeasureTextAll2_wrapper_1023bfc0.h"
 
-uint32_t Font_MeasureTextAll2_wrapper(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uintptr_t Font_MeasureTextAll2_wrapper(void *self, struct o_1006bba0_0 *arg1, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edi;
+    XI_ENTER
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edi;
     uint32_t edx;
-    uint32_t esi;
+    uintptr_t esi;
     uint32_t t1;
-    uint32_t t2;
+    uintptr_t t2;
     uint32_t t3;
-    if (xi_ld32(XI_PTR(unsigned char *, arg1) + (0)) == 0u)
+    if (arg1->f_0 == 0u)
     {
         edx = in_edx;
         edi = 0u;
     }
     else
     {
-        eax = arg1;
-    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
+        eax = (uintptr_t)arg1;
+        ecx = (uintptr_t)self;
         edx = in_edx;
-        esi = arg1;
+        esi = (uintptr_t)arg1;
         edi = 0u;
-L_1023bfcf: ;
-        *out_eax = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
+    L_1023bfcf:;
+        *out_eax = *((uint32_t *)eax);
         *out_edx = edx;
-        t1 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t2 = pnx_gcall_at(pnx_esp, 0x1011d010u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t1));
-        t3 = (*out_edx);
-        if ((int32_t)t2 <= (int32_t)edi)
+        t1 = *((uint32_t *)eax);
+        t2 = XI_CALL_AT(0, (uintptr_t)c_1011d010, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t1);
+        t3 = (uint32_t)(*out_edx);
+        if (((int32_t)t2) <= ((int32_t)edi))
         {
             edx = t3;
         }
@@ -43,11 +41,11 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             edx = t3;
             edi = eax;
         }
-        if (xi_ld32(XI_PTR(unsigned char *, esi) + (4)) != 0u)
+        if (((struct o_10153a40_v56 *)esi)[1].f_0 != 0u)
         {
-            eax = esi + 4u;
-            ecx = xi_ld32(XI_PTR(unsigned char *, esi) + (4));
-            esi = esi + 4u;
+            eax = (uintptr_t)((((struct o_10153a40_v56 *)esi) + (1)));
+            ecx = ((struct o_10153a40_v56 *)esi)[1].f_0;
+            esi = (uintptr_t)((((struct o_10153a40_v56 *)esi) + (1)));
             goto L_1023bfcf;
         }
     }
@@ -55,3 +53,6 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     return edi;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define Font_MeasureTextAll2_wrapper(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a3) Font_MeasureTextAll2_wrapper((void *)(uintptr_t)(a0), (struct o_1006bba0_0 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))

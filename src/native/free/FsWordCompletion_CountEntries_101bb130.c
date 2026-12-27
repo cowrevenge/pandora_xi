@@ -1,63 +1,60 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101bb130.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101bb130 */
+#define XI_TYPED
 #include "FsWordCompletion_CountEntries_101bb130.h"
 #include "FsWordCompletion_IsEntryValid_101bb100.h"
 
-void FsWordCompletion_CountEntries(uint32_t arg1, uint32_t in_df, uint32_t in_ebx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void FsWordCompletion_CountEntries(struct o_101bb130_0 *arg1, uint32_t in_df, uint32_t in_ebx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-unsigned af;
-    unsigned cf;
-    uint32_t eax;
+    uint32_t af;
+    uint32_t cf;
+    uintptr_t eax;
     uint32_t ebp;
     uint32_t ebx;
     uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
+    uintptr_t edi;
+    uintptr_t edx;
     uint32_t esi;
-    unsigned of;
-    unsigned pf;
-    unsigned sf;
+    uint32_t of;
+    uint32_t pf;
+    uint32_t sf;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
-    uint32_t t5;
-    unsigned zf;
-    edx = 0x1060161bu;
+    struct o_101bb130_v1 *t5;
+    uint32_t zf;
+    edx = (uintptr_t)(((struct o_1060161b *)&g_10601468.a_0[0].a_0[0].p_1b3));
     ebx = in_ebx;
     ebp = 0u;
     esi = 0u;
-L_101bb13d: ;
-    t1 = xi_ld32(XI_PTR(unsigned char *, edx) + (-435));
-    t2 = xi_ld8(XI_PTR(unsigned char *, edx) + (0));
-    xi_st8(XI_PTR(unsigned char *, edx) + (0), (uint8_t)((uint8_t)(t2 + 1u)));
+L_101bb13d:;
+    t1 = ((struct o_101bb130_v1 *)edx)[-1].f_e1;
+    t2 = ((struct o_101bb130_v1 *)edx)->f_0;
+    ((struct o_101bb130_v1 *)edx)->f_0 = (uint8_t)((uint8_t)(t2 + 1u));
     if (t1 == 0u)
     {
-        ebx = (ebx & 0xffffff00u) | (uint8_t)(t2 + 1u);
+        ebx = (ebx & 0xffffff00u) | ((uint8_t)(t2 + 1u));
     }
     else
     {
-        eax = edx - 0x1b3u;
+        eax = (uintptr_t)(&(((struct o_101bb130_v1 *)edx) + (-1))->f_e1);
         ecx = t1;
-        ebx = (ebx & 0xffffff00u) | (uint8_t)(t2 + 1u);
+        ebx = (ebx & 0xffffff00u) | ((uint8_t)(t2 + 1u));
         *out_eax = eax;
         *out_ecx = ecx;
-        *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+        *out_edx = (uintptr_t)((struct o_101bb130_v1 *)edx);
         t3 = FsWordCompletion_IsEntryValid(eax);
-        t4 = (*out_ecx);
-        t5 = (*out_edx);
-        if ((uint8_t)t3 == 0u)
+        t4 = (uint32_t)(*out_ecx);
+        t5 = ((struct o_101bb130_v1 *)(*out_edx));
+        if (((uint8_t)t3) == 0u)
         {
-            edx = t5;
+            edx = (uintptr_t)t5;
         }
         else
         {
             ecx = t4;
-            edx = t5;
-            edi = edx + 1u;
+            edx = (uintptr_t)t5;
+            edi = (uint32_t)edx + 1u;
             eax = 0u;
             ecx = 0xffffffffu;
             cf = 0u;
@@ -66,19 +63,41 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             zf = 1u;
             sf = 0u;
             of = 0u;
-            while (ecx) { { uint8_t a = (uint8_t)eax, b = xi_ld8(XI_PTR(unsigned char *, edi) + (0)), r = (uint8_t)(a - b); cf = a < b; of = ((a ^ b) & (a ^ r)) >> 7 & 1u; af = ((a ^ b ^ r) >> 4) & 1u; zf = r == 0; sf = (r >> 7) & 1u; pf = PARITY(r); } edi += (in_df ? (uint32_t)-1 : 1u); ecx--; if (zf) break; }
+            while (ecx)
+            {
+                {
+                    uint8_t a = (uint8_t)((uint32_t)eax);
+                    uint8_t b = *((uint8_t *)edi);
+                    uint8_t r = (uint8_t)(a - b);
+                    cf = a < b;
+                    of = (((a ^ b) & (a ^ r)) >> 7) & 1u;
+                    af = (((a ^ b) ^ r) >> 4) & 1u;
+                    zf = r == 0;
+                    sf = (r >> 7) & 1u;
+                    pf = PARITY(r);
+                }
+                edi = (uint32_t)edi + (in_df ? (-1) : 1u);
+                ecx--;
+                if (zf)
+                {
+                    break;
+                }
+            }
             ebp = ebp + 1u;
-            esi = esi + ~ecx + 8u;
+            esi = (esi + (~ecx)) + 8u;
         }
     }
-    xi_st8(XI_PTR(unsigned char *, edx) + (0), (uint8_t)((uint8_t)((uint8_t)ebx - 1u)));
-    if ((int32_t)(edx + 0x294u) < (int32_t)0x106219bbu)
+    ((struct o_101bb130_v1 *)edx)->f_0 = (uint8_t)((uint8_t)(((uint8_t)ebx) - 1u));
+    if ((uintptr_t)((((struct o_101bb130_v1 *)edx) + (1))) < (uintptr_t)(&g_106219bb))
     {
-        edx = edx + 0x294u;
-        ebx = (ebx & 0xffffff00u) | (uint8_t)((uint8_t)ebx - 1u);
+        edx = (uintptr_t)((((struct o_101bb130_v1 *)edx) + (1)));
+        ebx = (ebx & 0xffffff00u) | ((uint8_t)(((uint8_t)ebx) - 1u));
         goto L_101bb13d;
     }
-    xi_st32(XI_PTR(unsigned char *, arg1) + (72), (uint32_t)(esi));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (68), (uint32_t)(ebp));
+    arg1->f_48 = esi;
+    arg1->f_44 = ebp;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsWordCompletion_CountEntries(a0, a1, a2, a3, a4, a5, a6) FsWordCompletion_CountEntries((struct o_101bb130_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))

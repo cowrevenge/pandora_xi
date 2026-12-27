@@ -1,32 +1,40 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100a9d30.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100a9d30 */
+#define XI_TYPED
 #include "XiControlActor_fn_100a9d30_100a9d30.h"
 #include "CMoTask_Destructor_100747c0.h"
-#include "CXiSchStatus_Destructor_1018c620.h"
 #include "YmResource_dtor_1003b5c0.h"
 #include "operator_delete_10311bf0.h"
 
-void XiControlActor_fn_100a9d30(struct XiControlActor *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: CXiSchStatus_Destructor */
+#ifdef XI_JUDGE32
+#include "CXiSchStatus_Destructor_1018c620.h"
+#ifdef XI_STACK
+#define CXiSchStatus_Destructor(sp, a0, a1, a2, a4, a5, a6) (CXiSchStatus_Destructor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
+#else
+#define CXiSchStatus_Destructor(sp, a0, a1, a2, a4, a5, a6) (CXiSchStatus_Destructor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
+#endif
+#else
+extern void CXiSchStatus_Destructor(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#define CXiSchStatus_Destructor(sp, ...) (CXiSchStatus_Destructor)(__VA_ARGS__)
+#endif
+void XiControlActor_fn_100a9d30(struct o_100a9d30_0 *self, uintptr_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t edi;
-    uint32_t edx;
-    uint32_t t1;
+    XI_ENTER
+    uintptr_t eax;
+    uintptr_t edi;
+    uintptr_t edx;
+    uintptr_t t1;
     uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
+    uintptr_t t3;
+    uintptr_t t4;
     uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
-    t1 = (self->field_0x7c);
-    self->timer = (void *)(uintptr_t)(0x1032e808u);
-;
-    self->field_0x34 = (uint32_t)(0x1032e7ecu);
-;
-    if (t1 == 0u)
+    uintptr_t t6;
+    uintptr_t t7;
+    uintptr_t t8;
+    t1 = self->a_34[18].f_0;
+    self->f_0 = (struct o_1000b3f0_v38 *)c_1032e808;
+    self->a_34[0].f_0 = (uintptr_t)c_1032e7ec;
+    if (t1 == 0)
     {
         eax = in_eax;
         edx = in_edx;
@@ -35,22 +43,25 @@ uint32_t eax;
     {
         edi = t1;
         *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t2 = (CXiSchStatus_Destructor(XI_CAST(unsigned char *, edi), in_eax, (*out_edx), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t2 = (CXiSchStatus_Destructor(-4, edi, in_eax, (*out_edx), out_eax, out_ecx, out_edx), 0u);
         t3 = (*out_ecx);
         t4 = (*out_edx);
-        t5 = operator_delete(edi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
+        t5 = (uint32_t)(XI_AT(-8) operator_delete(edi, out_eax, out_ecx));
         t6 = (*out_edx);
         eax = t5;
         edx = t6;
     }
     *out_eax = eax;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0xcu;
-    t7 = (YmResource_dtor(XI_CAST(unsigned char *, (uint32_t)(uintptr_t)(self) + 0x34u), edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t7 = ((XI_AT(-16) YmResource_dtor((struct o_1003b5c0_0 *)(&self->a_34[0]), edx, out_edx)), 0u);
     t8 = (*out_edx);
-    pnx_esp = pnx_sp0_src - 0xcu;
     *out_edx = t8;
-    CMoTask_Destructor((uint32_t)(uintptr_t)(self), t7, pnx_esp, (uint32_t *)(uintptr_t)(out_edx)); return;
+    (XI_AT(-12) CMoTask_Destructor((uintptr_t)self, t7, out_edx));
+    return;
     return;
 }
+
+#undef CXiSchStatus_Destructor
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiControlActor_fn_100a9d30(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a3) XiControlActor_fn_100a9d30((struct o_100a9d30_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

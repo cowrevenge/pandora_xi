@@ -1,18 +1,19 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10029eb0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10029eb0 */
+#define XI_TYPED
 #include "KzOSM_fn_10029eb0_10029eb0.h"
 
-void KzOSM_fn_10029eb0(uint32_t param_1, uint32_t *out_eax)
+void KzOSM_fn_10029eb0(struct o_10029eb0_0 *param_1, uintptr_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    int iVar2;
-    iVar1 = param_1 + 0x20;
-      for (iVar2 = xi_ld32(XI_PTR(unsigned char *, param_1) + (32)); iVar2 != 0; iVar2 = xi_ld32(XI_PTR(unsigned char *, iVar2) + (4))) {
-        iVar1 = iVar2 + 4;
-      }
-      *out_eax = (uint32_t)(iVar1); return;
-/* COW_LIFTED END */
+    uintptr_t iVar1;
+    uintptr_t iVar2;
+    iVar1 = (uintptr_t)(&param_1->f_20);
+    for (iVar2 = (uintptr_t)param_1->f_20; ((struct o_10029eb0_v2 *)iVar2) != 0; iVar2 = (uintptr_t)((struct o_10029eb0_v2 *)iVar2)->f_4)
+    {
+        iVar1 = (uintptr_t)(&((struct o_10029eb0_v2 *)iVar2)->f_4);
+    }
+    *out_eax = (uintptr_t)((uintptr_t *)iVar1);
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define KzOSM_fn_10029eb0(a0, a1) KzOSM_fn_10029eb0((struct o_10029eb0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

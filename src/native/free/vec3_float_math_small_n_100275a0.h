@@ -4,5 +4,5 @@
 #include "objects64.h"
 uint32_t vec3_float_math_small_n(uintptr_t arg1, uintptr_t arg2, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define vec3_float_math_small_n(a0, a1, a2, a3, a4, a5) vec3_float_math_small_n((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a3), (a4), (a5))
+#define vec3_float_math_small_n(a0, a1, a2, a3, a4, a5) (XI_SP(a2) vec3_float_math_small_n((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a3), (a4), (a5)))
 #endif

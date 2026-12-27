@@ -1,28 +1,29 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10028bf0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10028bf0 */
+#define XI_TYPED
 #include "MemBlock_CallEnabledEntries_10028bf0.h"
 
-void MemBlock_CallEnabledEntries(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t pnx_sp0_src)
+void MemBlock_CallEnabledEntries(uintptr_t arg1, struct o_10028bf0_1 *arg2, uintptr_t arg3)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t esi;
-    esi = arg2;
-L_10028bff: ;
-    if (xi_ld32(XI_PTR(unsigned char *, esi) + (4)) == 1u)
+    XI_ENTER
+    uint32_t eax;
+    uintptr_t esi;
+    esi = (uintptr_t)arg2;
+L_10028bff:;
+    if (((struct o_10028bf0_v1 *)esi)->f_4 == 1u)
     {
-        if (!(xi_ld32(XI_PTR(unsigned char *, esi) + (24)) >> 1u & 1u))
+        if (!((((struct o_10028bf0_v1 *)esi)->f_18 >> 1u) & 1u))
         {
-            eax = xi_ld32(XI_PTR(unsigned char *, esi) + (24)) >> 1u;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-            pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (32))) + (4))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(esi + 0x20u), (uint32_t)(uintptr_t)(arg1));
+            eax = ((struct o_10028bf0_v1 *)esi)->f_18 >> 1u;
+            XI_CALL_AT(0, (uintptr_t)((struct o_10028bf0_v1 *)esi)->f_20->f_4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(&((struct o_10028bf0_v1 *)esi)->f_20), (uintptr_t)arg1);
         }
     }
-    if (xi_ld32(XI_PTR(unsigned char *, esi) + (8)) != arg3)
+    if ((uintptr_t)((struct o_10028bf0_v1 *)esi)->f_8 != arg3)
     {
-        esi = xi_ld32(XI_PTR(unsigned char *, esi) + (8));
+        esi = (uintptr_t)((struct o_10028bf0_v1 *)esi)->f_8;
         goto L_10028bff;
     }
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define MemBlock_CallEnabledEntries(a0, a1, a2, a3) (XI_SP(a3) MemBlock_CallEnabledEntries((uintptr_t)(uintptr_t)(a0), (struct o_10028bf0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2)))

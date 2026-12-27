@@ -1,23 +1,24 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101b4bb0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101b4bb0 */
+#define XI_TYPED
 #include "TextInputFiles_Reset_101b4bb0.h"
 
-void TextInputFiles_Reset(uint32_t param_1, uint32_t *out_eax)
+void TextInputFiles_Reset(struct o_101b4bb0_0 *param_1, uintptr_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    uint32_t puVar2;
-    puVar2 = param_1;
-      for (iVar1 = 0x70; iVar1 != 0; iVar1 = iVar1 + -1) {
-        xi_st32(XI_PTR(unsigned char *, puVar2) + (0), (uint32_t)(0));
-        puVar2 = puVar2 + 4u * (uint32_t)(1);
-      }
-      xi_st16(XI_PTR(unsigned char *, puVar2) + (0), (uint16_t)(0));
-      xi_st8(XI_PTR(unsigned char *, puVar2) + (2), (uint8_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (452), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (456), (uint32_t)(0));
-      *out_eax = (uint32_t)(param_1); return;
-/* COW_LIFTED END */
+    uint32_t iVar1;
+    uintptr_t puVar2;
+    puVar2 = (uintptr_t)param_1;
+    for (iVar1 = 0x70; iVar1 != 0; iVar1 = iVar1 + (-1))
+    {
+        ((struct o_101abb40_v6 *)puVar2)->f_0_4 = 0;
+        puVar2 = (uintptr_t)((((struct o_101abb40_v6 *)puVar2) + (1)));
+    }
+    ((struct o_101abb40_v6 *)puVar2)->f_0_2 = (uint16_t)0;
+    ((struct o_101abb40_v6 *)puVar2)->f_2_1 = (uint8_t)0;
+    param_1->f_1c4 = 0;
+    param_1->f_1c8 = 0;
+    *out_eax = (uintptr_t)param_1;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define TextInputFiles_Reset(a0, a1) TextInputFiles_Reset((struct o_101b4bb0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

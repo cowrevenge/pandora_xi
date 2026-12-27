@@ -6,12 +6,12 @@ void CTkMouse_dtor(void)
 {
     uintptr_t eax;
     uintptr_t ecx;
-    if (g_1036e4ec.a_0[0].f_0 != 0)
+    if (g_1036e4ec.f_0 != 0)
     {
         eax = (uintptr_t)(&g_1036e4ec);
         ecx = (uintptr_t)(&g_1036e4ec);
     L_101245a0:;
-        ((struct o_10124590_v0 *)ecx)->a_0[0].f_0 = 0u;
+        ((struct o_10124590_v0 *)ecx)->f_0 = 0u;
         if (((struct o_10124590_v1 *)eax)[1].f_0 != 0)
         {
             ecx = (uintptr_t)((((struct o_10124590_v1 *)eax) + (1)));

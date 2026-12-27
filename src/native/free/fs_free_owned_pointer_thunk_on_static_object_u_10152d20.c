@@ -5,11 +5,12 @@
 
 uintptr_t fs_free_owned_pointer_thunk_on_static_object_u(uint32_t eax, uint32_t ecx, uint32_t edx, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    struct o_105785e8 *ecx_val = &g_105785e8;
-    uint32_t result = (fs_free_owned_pointer((struct o_10257870_0 *)ecx_val, in_eax, out_edx), 0u);
+    XI_ENTER
+    uintptr_t *ecx_val = &g_105785e8;
+    uint32_t result = ((XI_AT(-4) fs_free_owned_pointer(ecx_val, in_eax, out_edx)), 0u);
     return in_eax;
     return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define fs_free_owned_pointer_thunk_on_static_object_u(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)fs_free_owned_pointer_thunk_on_static_object_u((a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))
+#define fs_free_owned_pointer_thunk_on_static_object_u(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a4) fs_free_owned_pointer_thunk_on_static_object_u((a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))

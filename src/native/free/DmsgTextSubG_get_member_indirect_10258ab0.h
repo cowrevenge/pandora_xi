@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void DmsgTextSubG_get_member_indirect(struct o_10019030_0 *param_1, uintptr_t *out_eax);
+void DmsgTextSubG_get_member_indirect(struct o_1000f790_v127 *param_1, uintptr_t *out_eax);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define DmsgTextSubG_get_member_indirect(a0, a1) DmsgTextSubG_get_member_indirect((struct o_10019030_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
+#define DmsgTextSubG_get_member_indirect(a0, a1) DmsgTextSubG_get_member_indirect((struct o_1000f790_v127 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
 #endif

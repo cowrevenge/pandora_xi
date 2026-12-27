@@ -6,6 +6,7 @@
 
 uint32_t POLSTAT_Reset(uint32_t pnx_entry, uintptr_t *out_eax)
 {
+    XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t eax;
@@ -56,61 +57,61 @@ uint32_t POLSTAT_Reset(uint32_t pnx_entry, uintptr_t *out_eax)
             break;
     }
 E_100f78c0:;
-    t1 = XI_CALL((uintptr_t)c_100f1920, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
+    t1 = XI_CALL_AT(0, (uintptr_t)c_100f1920, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
     eax = t1;
 E_100f78c5:;
     t2 = g_104df90c;
-    ((struct o_100f78c0_v7 *)t2)->f_18 = eax;
-    t3 = ((struct o_100f78c0_v7 *)g_104df90c)->f_18;
+    ((struct o_100f7790_v61 *)t2)->f_18 = eax;
+    t3 = ((struct o_100f7790_v61 *)g_104df90c)->f_18;
     t4 = g_104df90c;
-    ((struct o_100f78c0_v7 *)t4)->f_0 = t3;
+    ((struct o_100f7790_v61 *)t4)->f_0 = t3;
     *out_eax = t4;
-    t5 = XI_CALL((uintptr_t)c_100f1910, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
+    t5 = XI_CALL_AT(0, (uintptr_t)c_100f1910, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
     eax = t5;
 E_100f78dd:;
     t6 = g_104df90c;
-    ((struct o_100f78c0_v7 *)t6)->f_1c = eax;
-    t7 = ((struct o_100f78c0_v7 *)g_104df90c)->f_1c;
+    ((struct o_100f7790_v61 *)t6)->f_1c = eax;
+    t7 = ((struct o_100f7790_v61 *)g_104df90c)->f_1c;
     t8 = g_104df90c;
-    ((struct o_100f78c0_v7 *)t8)->f_4 = t7;
+    ((struct o_100f7790_v61 *)t8)->f_4 = t7;
     *out_eax = t8;
-    t9 = XI_CALL((uintptr_t)c_100f1940, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
+    t9 = XI_CALL_AT(0, (uintptr_t)c_100f1940, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
     eax = t9;
 E_100f78f6:;
     t10 = g_104df90c;
-    ((struct o_100f78c0_v7 *)t10)->f_20 = eax;
-    t11 = ((struct o_100f78c0_v7 *)g_104df90c)->f_20;
+    ((struct o_100f7790_v61 *)t10)->f_20 = eax;
+    t11 = ((struct o_100f7790_v61 *)g_104df90c)->f_20;
     t12 = g_104df90c;
-    ((struct o_100f78c0_v7 *)t12)->f_8 = t11;
+    ((struct o_100f7790_v61 *)t12)->f_8 = t11;
     *out_eax = t12;
-    t13 = XI_CALL((uintptr_t)c_100f1930, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
+    t13 = XI_CALL_AT(0, (uintptr_t)c_100f1930, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
     eax = t13;
 E_100f790f:;
     t14 = g_104df90c;
-    ((struct o_100f78c0_v7 *)t14)->f_24 = eax;
-    t15 = ((struct o_100f78c0_v7 *)g_104df90c)->f_24;
+    ((struct o_100f7790_v61 *)t14)->f_24 = eax;
+    t15 = ((struct o_100f7790_v61 *)g_104df90c)->f_24;
     t16 = g_104df90c;
-    ((struct o_100f78c0_v7 *)t16)->f_c = t15;
+    ((struct o_100f7790_v61 *)t16)->f_c = t15;
     *out_eax = t16;
     t17 = (POL_STATUS_ActiveContentsGet(out_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
     eax = t17;
 E_100f7928:;
     t18 = g_104df90c;
-    ((struct o_100f78c0_v7 *)t18)->f_2c = eax;
-    t19 = ((struct o_100f78c0_v7 *)g_104df90c)->f_2c;
+    ((struct o_100f7790_v61 *)t18)->f_2c = eax;
+    t19 = ((struct o_100f7790_v61 *)g_104df90c)->f_2c;
     t20 = g_104df90c;
-    ((struct o_100f78c0_v7 *)t20)->f_14 = t19;
+    ((struct o_100f7790_v61 *)t20)->f_14 = t19;
     *out_eax = t20;
-    t21 = POL_HANDLE_OpenLevelGet(0u, 0u, out_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    t21 = (XI_AT(-4) POL_HANDLE_OpenLevelGet(0u, 0u, out_eax, &pnx_callee_ecx, &pnx_callee_edx));
     eax = t21;
 E_100f7941:;
-    ((struct o_100f78c0_v7 *)g_104df90c)->f_3c = eax;
-    t22 = ((struct o_100f78c0_v7 *)g_104df90c)->f_3c;
+    ((struct o_100f7790_v61 *)g_104df90c)->f_3c = eax;
+    t22 = ((struct o_100f7790_v61 *)g_104df90c)->f_3c;
     t23 = g_104df90c;
-    ((struct o_100f78c0_v7 *)t23)->f_38 = t22;
+    ((struct o_100f7790_v61 *)t23)->f_38 = t22;
     return ((uint32_t)t23 & 0xffffff00u) | 1u;
     return (uint32_t)eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define POLSTAT_Reset(a0, a1, a2) POLSTAT_Reset(((a0) == 0x100f78c5u ? 1u : (a0) == 0x100f78ddu ? 2u : (a0) == 0x100f78f6u ? 3u : (a0) == 0x100f790fu ? 4u : (a0) == 0x100f7928u ? 5u : (a0) == 0x100f7941u ? 6u : 0u), (uintptr_t *)(uintptr_t)(a2))
+#define POLSTAT_Reset(a0, a1, a2) (XI_SP(a1) POLSTAT_Reset(((a0) == 0x100f78c5u ? 1u : (a0) == 0x100f78ddu ? 2u : (a0) == 0x100f78f6u ? 3u : (a0) == 0x100f790fu ? 4u : (a0) == 0x100f7928u ? 5u : (a0) == 0x100f7941u ? 6u : 0u), (uintptr_t *)(uintptr_t)(a2)))

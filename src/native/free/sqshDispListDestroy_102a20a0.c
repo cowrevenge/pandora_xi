@@ -1,49 +1,76 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102a20a0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102a20a0 */
+#define XI_TYPED
 #include "sqshDispListDestroy_102a20a0.h"
-#include "sqMemFree_10276110.h"
 #include "sqshDispListDestroy_inner_step_102a20d0.h"
 
-void sqshDispListDestroy(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+/* not converted yet: sqMemFree */
+#ifdef XI_JUDGE32
+#include "sqMemFree_10276110.h"
+#ifdef XI_STACK
+#define sqMemFree(sp, a0, a1, a2, a3, a5, a6, a7) ((uintptr_t)(uint32_t)(sqMemFree)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
+#else
+#define sqMemFree(sp, a0, a1, a2, a3, a5, a6, a7) ((uintptr_t)(uint32_t)(sqMemFree)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
+#endif
+#else
+extern uintptr_t sqMemFree(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#define sqMemFree(sp, ...) (sqMemFree)(__VA_ARGS__)
+#endif
+void sqshDispListDestroy(uint32_t pnx_entry, void *self, struct o_100255c0_10 **arg1, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_callee_ecx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
-uint32_t eax;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#else
+    uint32_t l_4;
+#endif
+    uintptr_t pnx_callee_ecx = 0u;
+    uint32_t eax;
     uint32_t edx;
-    uint32_t t1;
+    struct o_100255c0_10 *t1;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
-    ;
     switch (pnx_entry)
     {
-    case 0x102a20adu: eax = (*out_eax); edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_102a20ad;
-    case 0x102a20bcu: eax = (*out_eax); edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_102a20bc;
-    default: break;
+        case 1:
+            eax = (uint32_t)(*out_eax);
+            edx = (uint32_t)(*out_edx);
+            in_esi = l_4;
+            *out_esi = l_4;
+            goto E_102a20ad;
+        case 2:
+            eax = (uint32_t)(*out_eax);
+            edx = (uint32_t)(*out_edx);
+            in_esi = l_4;
+            *out_esi = l_4;
+            goto E_102a20bc;
+        default:
+            break;
     }
-E_102a20a0:
-    *out_eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
-    t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-
-    t2 = (sqshDispListDestroy_inner_step(XI_CAST(uint32_t *, t1), (*out_eax), (pnx_esp - 0x8u), &pnx_callee_ecx), 0u);
-    t3 = (*out_edx);
+E_102a20a0:;
+    *out_eax = (uintptr_t)(*arg1);
+    t1 = *arg1;
+    t2 = (sqshDispListDestroy_inner_step((struct o_100cd3d0_v24 *)t1, (*out_eax), &pnx_callee_ecx), 0u);
+    t3 = (uint32_t)(*out_edx);
     eax = t2;
     edx = t3;
-E_102a20ad:
+E_102a20ad:;
     *out_eax = eax;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x8u;
-
-    t4 = sqMemFree(xi_ld32(XI_PTR(unsigned char *, arg1) + (0)), 0x103bd498u, 0x57u, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
-    t5 = (*out_edx);
+    t4 = ((uint32_t)sqMemFree(-24, (uintptr_t)(*arg1), (uintptr_t)(&g_103bd498), 0x57u, 0u, out_eax, &pnx_callee_ecx, out_edx));
+    t5 = (uint32_t)(*out_edx);
     eax = t4;
     edx = t5;
-E_102a20bc:
-    xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(0u));
+E_102a20bc:;
+    *arg1 = 0;
     *out_esi = in_esi;
     *out_edx = edx;
     return;
 }
+
+#undef sqMemFree
+#undef l_4
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define sqshDispListDestroy(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a5) sqshDispListDestroy(((a0) == 0x102a20adu ? 1u : (a0) == 0x102a20bcu ? 2u : 0u), (void *)(uintptr_t)(a1), (struct o_100255c0_10 **)(uintptr_t)(a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

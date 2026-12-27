@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void CTkEquip_CTkEquip_call_YkGetItemNo(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx);
+void CTkEquip_CTkEquip_call_YkGetItemNo(uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define CTkEquip_CTkEquip_call_YkGetItemNo(a0, a1, a2) CTkEquip_CTkEquip_call_YkGetItemNo((a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))
+#define CTkEquip_CTkEquip_call_YkGetItemNo(a0, a1, a2) CTkEquip_CTkEquip_call_YkGetItemNo((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))
 #endif

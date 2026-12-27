@@ -2,38 +2,43 @@
 #define XI_TYPED
 #include "DmsgCodeNode_forward_indirect_shared_step_10259ea0.h"
 
-void DmsgCodeNode_forward_indirect_shared_step(uint32_t pnx_entry, struct o_10259e00_1 *self, uint32_t in_eax, uintptr_t in_esi, struct o_10259e00_1 *machine_esi, uintptr_t *out_ecx, uintptr_t *out_esi)
+void DmsgCodeNode_forward_indirect_shared_step(uint32_t pnx_entry, struct o_10259ea0_1 *self, uintptr_t in_eax, uintptr_t in_esi, struct o_10259ea0_1 *machine_esi, uintptr_t *out_ecx, uintptr_t *out_esi)
 {
+    XI_ENTER
+#ifdef XI_STACK
+#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#else
     uint32_t l_4;
+#endif
     uintptr_t eax;
     uintptr_t ecx;
-    struct o_10259e00_7 *t1;
+    struct o_10259ea0_v13 *t1;
     switch (pnx_entry)
     {
         case 1:
             eax = in_eax;
-            ecx = (uintptr_t)((struct o_10259e00_7 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10259ea0_6 *)(*out_ecx));
             self = machine_esi;
             in_esi = l_4;
             *out_esi = l_4;
             goto E_10259eaa;
         case 2:
             eax = in_eax;
-            ecx = (uintptr_t)((struct o_10259e00_7 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10259ea0_6 *)(*out_ecx));
             self = machine_esi;
             in_esi = l_4;
             *out_esi = l_4;
             goto E_10259eb4;
         case 3:
             eax = in_eax;
-            ecx = (uintptr_t)((struct o_10259e00_7 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10259ea0_6 *)(*out_ecx));
             self = machine_esi;
             in_esi = l_4;
             *out_esi = l_4;
             goto E_10259eba;
         case 4:
             eax = in_eax;
-            ecx = (uintptr_t)((struct o_10259e00_7 *)(*out_ecx));
+            ecx = (uintptr_t)((struct o_10259ea0_6 *)(*out_ecx));
             self = machine_esi;
             in_esi = l_4;
             *out_esi = l_4;
@@ -49,13 +54,13 @@ E_10259ea0:;
     ecx = (uintptr_t)self->f_4;
 L_10259eaa:;
 E_10259eaa:;
-    t1 = ((struct o_10259e00_v18 *)ecx)->f_4;
+    t1 = ((struct o_10259ea0_v12 *)ecx)->f_4;
     self->f_4 = t1;
-    if (((struct o_10259e00_v18 *)ecx) != 0)
+    if (((struct o_10259ea0_v12 *)ecx) != 0)
     {
         eax = (uintptr_t)t1;
     E_10259eb4:;
-        XI_CALL((uintptr_t)(*(*((uint32_t **)ecx))), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((uint32_t **)ecx), (uintptr_t)1u);
+        XI_CALL_AT(-4, (uintptr_t)(*(*((uint32_t **)ecx))), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((uint32_t **)ecx), (uintptr_t)1u);
     }
 E_10259eba:;
     if (self->f_4 != 0)
@@ -71,5 +76,7 @@ E_10259ec1:;
     return;
 }
 
+#undef l_4
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define DmsgCodeNode_forward_indirect_shared_step(a0, a1, a2, a3, a4, a5, a6, a7) DmsgCodeNode_forward_indirect_shared_step(((a0) == 0x10259eaau ? 1u : (a0) == 0x10259eb4u ? 2u : (a0) == 0x10259ebau ? 3u : (a0) == 0x10259ec1u ? 4u : 0u), (struct o_10259e00_1 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (struct o_10259e00_1 *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))
+#define DmsgCodeNode_forward_indirect_shared_step(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a5) DmsgCodeNode_forward_indirect_shared_step(((a0) == 0x10259eaau ? 1u : (a0) == 0x10259eb4u ? 2u : (a0) == 0x10259ebau ? 3u : (a0) == 0x10259ec1u ? 4u : 0u), (struct o_10259ea0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (struct o_10259ea0_1 *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

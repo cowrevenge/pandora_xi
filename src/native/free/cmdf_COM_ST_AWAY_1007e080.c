@@ -5,16 +5,26 @@
 /* not converted yet: system_message_show_formatted */
 #ifdef XI_JUDGE32
 #include "system_message_show_formatted_100a1ab0.h"
-#define system_message_show_formatted(a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13, a14, a15) ((uintptr_t)(uint32_t)(system_message_show_formatted)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15)))
+#ifdef XI_STACK
+#define system_message_show_formatted(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13, a14, a15) ((uintptr_t)(uint32_t)(system_message_show_formatted)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15)))
+#else
+#define system_message_show_formatted(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13, a14, a15) ((uintptr_t)(uint32_t)(system_message_show_formatted)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15)))
+#endif
 #else
 extern uintptr_t system_message_show_formatted(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#define system_message_show_formatted(sp, ...) (system_message_show_formatted)(__VA_ARGS__)
 #endif
 /* not converted yet: gcConfSet2 */
 #ifdef XI_JUDGE32
 #include "gcConfSet2_100e46a0.h"
-#define gcConfSet2(a0, a1, a3, a4) ((uintptr_t)(uint32_t)(gcConfSet2)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
+#ifdef XI_STACK
+#define gcConfSet2(sp, a0, a1, a3, a4) ((uintptr_t)(uint32_t)(gcConfSet2)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
+#else
+#define gcConfSet2(sp, a0, a1, a3, a4) ((uintptr_t)(uint32_t)(gcConfSet2)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
+#endif
 #else
 extern uintptr_t gcConfSet2(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+#define gcConfSet2(sp, ...) (gcConfSet2)(__VA_ARGS__)
 #endif
 /* not converted yet: POLSTAT_OnlineStatSet */
 #ifdef XI_JUDGE32
@@ -25,10 +35,18 @@ extern uintptr_t POLSTAT_OnlineStatSet(uintptr_t, uintptr_t, uintptr_t *, uintpt
 #endif
 uint32_t cmdf_COM_ST_AWAY(void *self, uint32_t arg3, uintptr_t in_df, uintptr_t in_ebp, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    XI_ENTER
+#ifdef XI_STACK
+#define l_60 (*(uintptr_t *)(uintptr_t)(xi_my + (-96)))
+#define l_5c (*(uint32_t *)(uintptr_t)(xi_my + (-92)))
+#define l_58 (*(uint32_t *)(uintptr_t)(xi_my + (-88)))
+#define l_54 (*(struct o_10077ed0_v111 *)(uintptr_t)(xi_my + (-84)))
+#else
     uintptr_t l_60;
     uint32_t l_5c;
     uint32_t l_58;
-    struct o_101a8150_v19 l_54;
+    struct o_10077ed0_v111 l_54;
+#endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_edi = 0u;
@@ -46,8 +64,8 @@ uint32_t cmdf_COM_ST_AWAY(void *self, uint32_t arg3, uintptr_t in_df, uintptr_t 
     l_5c = 1u;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = gcConfSet2(1u, 1u, &pnx_callee_eax, out_ecx);
-    t2 = (uintptr_t)((void *)(*out_ecx));
+    t1 = gcConfSet2(88, 1u, 1u, &pnx_callee_eax, out_ecx);
+    t2 = (*out_ecx);
     t3 = (*out_edx);
     if (((uint8_t)t1) == 0u)
     {
@@ -60,7 +78,7 @@ uint32_t cmdf_COM_ST_AWAY(void *self, uint32_t arg3, uintptr_t in_df, uintptr_t 
     l_58 = in_edi;
     l_5c = 1u;
     *out_edx = edx;
-    ((uint32_t)POLSTAT_OnlineStatSet(1u, (uint32_t)eax, out_ecx, out_edx));
+    ((uint32_t)POLSTAT_OnlineStatSet(1u, eax, out_ecx, out_edx));
     t4 = (*out_edx);
     edi = (uintptr_t)(&l_54);
     eax = 0u;
@@ -74,7 +92,7 @@ uint32_t cmdf_COM_ST_AWAY(void *self, uint32_t arg3, uintptr_t in_df, uintptr_t 
     *((uint16_t *)&l_54.p_8) = (uint16_t)0x77u;
     l_60 = (uintptr_t)(&l_54);
     *out_edx = t4;
-    system_message_show_formatted(0x0u, (uintptr_t)(&l_54), in_df, in_ebp, edi, edx, in_esi, edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    system_message_show_formatted(-96, 0x0u, (uintptr_t)(&l_54), in_df, in_ebp, edi, edx, in_esi, edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     t5 = (*out_edx);
     *out_edx = t5;
     return arg3;
@@ -84,5 +102,13 @@ L_1007e0c5:;
     return (uint32_t)eax;
 }
 
+#undef system_message_show_formatted
+#undef gcConfSet2
+#undef POLSTAT_OnlineStatSet
+#undef l_54
+#undef l_58
+#undef l_5c
+#undef l_60
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define cmdf_COM_ST_AWAY(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) cmdf_COM_ST_AWAY((void *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))
+#define cmdf_COM_ST_AWAY(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a7) cmdf_COM_ST_AWAY((void *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))

@@ -4,5 +4,5 @@
 #include "objects64.h"
 uintptr_t D3DX_png_create_info_struct(uint32_t arg1, uint32_t in_df, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define D3DX_png_create_info_struct(a0, a1, a2, a3) ((uint32_t)(uintptr_t)D3DX_png_create_info_struct((a0), (a1), (uintptr_t *)(uintptr_t)(a3)))
+#define D3DX_png_create_info_struct(a0, a1, a2, a3) ((uint32_t)(uintptr_t)(XI_SP(a2) D3DX_png_create_info_struct((a0), (a1), (uintptr_t *)(uintptr_t)(a3))))
 #endif

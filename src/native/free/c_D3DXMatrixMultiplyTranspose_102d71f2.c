@@ -2,12 +2,12 @@
 #define XI_TYPED
 #include "c_D3DXMatrixMultiplyTranspose_102d71f2.h"
 
-void c_D3DXMatrixMultiplyTranspose(struct x_YmDistVumElem *arg1, struct o_10028170_0 *arg2, struct o_10028170_0 *arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_edi, uint32_t in_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
+void c_D3DXMatrixMultiplyTranspose(struct x_YmKeyFrame *arg1, struct o_10028170_0 *arg2, struct o_10028170_0 *arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_edi, uint32_t in_esi, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
 {
     uint32_t l_50;
     uint32_t l_4c;
     uint32_t l_48;
-    struct x_YmDistVumElem l_44;
+    struct x_YmKeyFrame l_44;
     uint32_t l_4;
     double d1;
     double d10;
@@ -93,4 +93,4 @@ L_102d720f:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define c_D3DXMatrixMultiplyTranspose(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) c_D3DXMatrixMultiplyTranspose((struct x_YmDistVumElem *)(uintptr_t)(a0), (struct o_10028170_0 *)(uintptr_t)(a1), (struct o_10028170_0 *)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a8), (a9), (a10), (uintptr_t *)(uintptr_t)(a11))
+#define c_D3DXMatrixMultiplyTranspose(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) c_D3DXMatrixMultiplyTranspose((struct x_YmKeyFrame *)(uintptr_t)(a0), (struct o_10028170_0 *)(uintptr_t)(a1), (struct o_10028170_0 *)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a8), (a9), (a10), (uintptr_t *)(uintptr_t)(a11))

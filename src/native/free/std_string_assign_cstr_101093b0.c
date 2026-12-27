@@ -5,12 +5,18 @@
 /* not converted yet: GNString_assign_substring */
 #ifdef XI_JUDGE32
 #include "GNString_assign_substring_10109340.h"
-#define GNString_assign_substring(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a14) ((uintptr_t)(uint32_t)(GNString_assign_substring)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a14)))
+#ifdef XI_STACK
+#define GNString_assign_substring(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a14) ((uintptr_t)(uint32_t)(GNString_assign_substring)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a14)))
+#else
+#define GNString_assign_substring(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a14) ((uintptr_t)(uint32_t)(GNString_assign_substring)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a14)))
+#endif
 #else
 extern uintptr_t GNString_assign_substring(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+#define GNString_assign_substring(sp, ...) (GNString_assign_substring)(__VA_ARGS__)
 #endif
 void std_string_assign_cstr(struct o_101093b0_0 *self, uintptr_t arg1, uintptr_t in_df, uintptr_t in_eax, uintptr_t *out_eax, uintptr_t *out_edx)
 {
+    XI_ENTER
     uint32_t af;
     uint32_t cf;
     uint32_t eax;
@@ -61,18 +67,20 @@ void std_string_assign_cstr(struct o_101093b0_0 *self, uintptr_t arg1, uintptr_t
     t1 = (~ecx) - 1u;
     *out_eax = eax;
     *out_edx = arg1;
-    t2 = GNString_assign_substring((uintptr_t)self, arg1, t1, af, cf, in_df, 0u, 0u, (*out_edx), of, pf, sf, zf, out_edx);
+    t2 = GNString_assign_substring(-12, (uintptr_t)self, arg1, t1, af, cf, in_df, 0u, 0u, (*out_edx), of, pf, sf, zf, out_edx);
     t3 = (*out_edx);
     *out_edx = t3;
     return;
 L_101093d6:;
     *out_eax = in_eax;
     *out_edx = arg1;
-    t4 = GNString_assign_substring((uintptr_t)self, arg1, 0u, af, cf, in_df, 0u, 0u, (*out_edx), of, pf, sf, zf, out_edx);
+    t4 = GNString_assign_substring(-16, (uintptr_t)self, arg1, 0u, af, cf, in_df, 0u, 0u, (*out_edx), of, pf, sf, zf, out_edx);
     t5 = (*out_edx);
     *out_edx = t5;
     return;
 }
 
+#undef GNString_assign_substring
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define std_string_assign_cstr(a0, a1, a2, a3, a4, a5, a6) std_string_assign_cstr((struct o_101093b0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))
+#define std_string_assign_cstr(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a4) std_string_assign_cstr((struct o_101093b0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

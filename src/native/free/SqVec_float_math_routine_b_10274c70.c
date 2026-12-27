@@ -2,21 +2,21 @@
 #define XI_TYPED
 #include "SqVec_float_math_routine_b_10274c70.h"
 
-uint32_t SqVec_float_math_routine_b(struct o_1001e6d0_1 *arg1, uintptr_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
+uint32_t SqVec_float_math_routine_b(struct o_1001e7d0_1 *arg1, uintptr_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
 {
     double d5;
     double d7;
     double d9;
     uint32_t t1;
-    struct o_10274c70_2 *t2;
+    struct o_10274bc0_1 *t2;
     uint32_t t3;
     uint32_t t4;
     uint32_t t6;
     uint32_t t8;
-    t1 = ((uint32_t)((int16_t)((struct o_10274c70_2 *)arg_0x8)->f_0)) + ((uint32_t)((int16_t)(((((int16_t)((struct o_10274c70_2 *)arg_0x8)->f_0) <= 0) * 2u) - 1u)));
-    t2 = ((struct o_10274c70_2 *)arg_0x8);
-    t3 = ((struct o_10274c70_2 *)arg_0x8)->f_4;
-    t4 = ((struct o_10274c70_2 *)arg_0x8)->f_2;
+    t1 = ((uint32_t)((int16_t)((struct o_10274bc0_1 *)arg_0x8)->f_0)) + ((uint32_t)((int16_t)(((((int16_t)((struct o_10274bc0_1 *)arg_0x8)->f_0) <= 0) * 2u) - 1u)));
+    t2 = ((struct o_10274bc0_1 *)arg_0x8);
+    t3 = ((struct o_10274bc0_1 *)arg_0x8)->f_4;
+    t4 = ((struct o_10274bc0_1 *)arg_0x8)->f_2;
     arg_0x8 = t1;
     d5 = xi_fr(pnx_fcw, ((double)((int32_t)((uint32_t)arg_0x8))) * ((double)g_103b27b0));
     arg1->f_0 = (float)((float)d5);
@@ -34,4 +34,4 @@ uint32_t SqVec_float_math_routine_b(struct o_1001e6d0_1 *arg1, uintptr_t arg_0x8
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqVec_float_math_routine_b(a0, a1, a2, a3, a4, a5, a6) SqVec_float_math_routine_b((struct o_1001e6d0_1 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a6))
+#define SqVec_float_math_routine_b(a0, a1, a2, a3, a4, a5, a6) SqVec_float_math_routine_b((struct o_1001e7d0_1 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a6))

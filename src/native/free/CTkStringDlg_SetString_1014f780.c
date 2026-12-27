@@ -22,5 +22,7 @@ void CTkStringDlg_SetString(struct o_1014f780_0 *self, uintptr_t src, uintptr_t 
     }
 }
 
+#undef fn_10312090
+
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define CTkStringDlg_SetString(a0, a1, a2) CTkStringDlg_SetString((struct o_1014f780_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

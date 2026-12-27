@@ -9,7 +9,7 @@
 #else
 extern uintptr_t FsMacro_setName(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
 #endif
-uintptr_t FsMacroContainer_FsMacroContainer_setName(struct o_101a1b90_0 *self, uintptr_t arg1, struct x_menu_conf1 *arg2, uintptr_t *out_edx)
+uintptr_t FsMacroContainer_FsMacroContainer_setName(struct o_101a1b90_0 *self, uintptr_t arg1, struct o_101a1b90_3 *arg2, uintptr_t *out_edx)
 {
     uintptr_t t1;
     uintptr_t t2;
@@ -31,5 +31,7 @@ L_101a1c26:;
     return 0u;
 }
 
+#undef FsMacro_setName
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsMacroContainer_FsMacroContainer_setName(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)FsMacroContainer_FsMacroContainer_setName((struct o_101a1b90_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (struct x_menu_conf1 *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4)))
+#define FsMacroContainer_FsMacroContainer_setName(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)FsMacroContainer_FsMacroContainer_setName((struct o_101a1b90_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (struct o_101a1b90_3 *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4)))

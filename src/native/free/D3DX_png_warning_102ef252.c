@@ -4,6 +4,7 @@
 
 void D3DX_png_warning(uint32_t pnx_entry, struct o_102ef252_1 *arg1, uintptr_t arg2, uintptr_t in_eax, uint32_t in_edx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t eax;
     uint32_t edx;
     uint32_t t1;
@@ -30,7 +31,7 @@ E_102ef252:;
         eax = arg1->f_44;
     E_102ef25d:;
         *out_edx = in_edx;
-        XI_CALL((uintptr_t)eax, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)arg1, (uintptr_t)arg1, (uintptr_t)arg2);
+        XI_CALL_AT(0, (uintptr_t)eax, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)arg1, (uintptr_t)arg1, (uintptr_t)arg2);
         t1 = (uint32_t)(*out_edx);
         edx = t1;
     }
@@ -40,4 +41,4 @@ E_102ef266:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DX_png_warning(a0, a1, a2, a3, a4, a5, a6) D3DX_png_warning(((a0) == 0x102ef25du ? 1u : (a0) == 0x102ef266u ? 2u : 0u), (struct o_102ef252_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t *)(uintptr_t)(a6))
+#define D3DX_png_warning(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a5) D3DX_png_warning(((a0) == 0x102ef25du ? 1u : (a0) == 0x102ef266u ? 2u : 0u), (struct o_102ef252_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t *)(uintptr_t)(a6)))

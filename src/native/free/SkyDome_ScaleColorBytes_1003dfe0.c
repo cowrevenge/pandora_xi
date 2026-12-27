@@ -1,13 +1,23 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1003dfe0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1003dfe0 */
+#define XI_TYPED
 #include "SkyDome_ScaleColorBytes_1003dfe0.h"
-#include "free_ftol_10311c6c_10311c6c.h"
 
-void SkyDome_ScaleColorBytes(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t in_fswx, uint32_t pnx_sp0_src, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: free_ftol_10311c6c */
+#ifdef XI_JUDGE32
+#include "free_ftol_10311c6c_10311c6c.h"
+#define free_ftol_10311c6c(a0, a1, a2, a3) ((uintptr_t)(uint32_t)(free_ftol_10311c6c)((a0), (a1), (a2), (uint32_t *)(uintptr_t)(a3)))
+#else
+extern uintptr_t free_ftol_10311c6c(double *, unsigned *, uint32_t, uintptr_t *);
+#endif
+void SkyDome_ScaleColorBytes(struct o_1003df90_0 *self, uint32_t *arg1, uint32_t in_edx, uint32_t in_fswx, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x8u;
-double d14;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
+#else
+    uint32_t l_8;
+#endif
+    double d14;
     double d2;
     double d6;
     double d9;
@@ -28,17 +38,16 @@ double d14;
     uint32_t t7;
     uint32_t t8;
     double x0;
-    t1 = xi_ld8(self + (2));
-    d2 = xi_fr(pnx_fcw, (double)(int32_t)t1 * (double)arg_0x8);
-    if (!(d2 < (double)(XI_GLOBAL(float, 0x103295d8u))))
+    t1 = self->f_2;
+    d2 = xi_fr(pnx_fcw, ((double)((int32_t)t1)) * ((double)arg_0x8));
+    if (!(d2 < ((double)g_103295d8)))
     {
-        eax = (t1 & 0xffff0000u) | (uint16_t)xi_fsw(d2, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 1u, in_fswx);
+        eax = (t1 & 0xffff0000u) | ((uint16_t)xi_fsw(d2, (double)g_103295d8, (*pnx_top), 1u, in_fswx));
         x0 = d2;
         *out_edx = in_edx;
         xi_fpush(pnx_st, pnx_top, x0);
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t3 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
-        t4 = (*out_edx);
+        t3 = ((uint32_t)free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx));
+        t4 = (uint32_t)(*out_edx);
         eax = (uint8_t)t3;
         edx = t4;
     }
@@ -48,72 +57,75 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         eax = 0u;
         edx = in_edx;
     }
-    t5 = xi_ld8(self + (1));
-    d6 = xi_fr(pnx_fcw, (double)(int32_t)t5 * (double)arg_0x8);
-    if (!(d6 < (double)(XI_GLOBAL(float, 0x103295d8u))))
+    t5 = self->f_1;
+    d6 = xi_fr(pnx_fcw, ((double)((int32_t)t5)) * ((double)arg_0x8));
+    if (!(d6 < ((double)g_103295d8)))
     {
         ecx = t5;
-        loc_8 = (xi_ld32(pnx_sp0 + (-8)) & 0xff00ffffu) | (uint8_t)eax << 0x10u;
-        eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d6, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 1u, in_fswx);
+        loc_8 = (l_8 & 0xff00ffffu) | (((uint8_t)eax) << 0x10u);
+        eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw(d6, (double)g_103295d8, (*pnx_top), 1u, in_fswx));
         x0 = d6;
         *out_ecx = ecx;
         xi_fpush(pnx_st, pnx_top, x0);
-        pnx_esp = pnx_sp0_src - 0x10u;
-        t7 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
-        t8 = (*out_ecx);
+        t7 = ((uint32_t)free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx));
+        t8 = (uint32_t)(*out_ecx);
         eax = (uint8_t)t7;
         ecx = t8;
     }
     else
     {
         ecx = t5;
-        loc_8 = (xi_ld32(pnx_sp0 + (-8)) & 0xff00ffffu) | (uint8_t)eax << 0x10u;
+        loc_8 = (l_8 & 0xff00ffffu) | (((uint8_t)eax) << 0x10u);
         x0 = d6;
         eax = 0u;
     }
-    d9 = xi_fr(pnx_fcw, (double)(int32_t)xi_ld8(self + (0)) * (double)arg_0x8);
-    if (!(d9 < (double)(XI_GLOBAL(float, 0x103295d8u))))
+    d9 = xi_fr(pnx_fcw, ((double)((int32_t)self->f_0)) * ((double)arg_0x8));
+    if (!(d9 < ((double)g_103295d8)))
     {
-        edx = xi_ld8(self + (0));
-        loc_8 = (loc_8 & 0xffff00ffu) | (uint8_t)eax << 8u;
-        eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d9, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 1u, in_fswx);
+        edx = self->f_0;
+        loc_8 = (loc_8 & 0xffff00ffu) | (((uint8_t)eax) << 8u);
+        eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw(d9, (double)g_103295d8, (*pnx_top), 1u, in_fswx));
         x0 = d9;
         *out_ecx = ecx;
         *out_edx = edx;
         xi_fpush(pnx_st, pnx_top, x0);
-        pnx_esp = pnx_sp0_src - 0x10u;
-        t10 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
-        t11 = (*out_ecx);
-        t12 = (*out_edx);
+        t10 = ((uint32_t)free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx));
+        t11 = (uint32_t)(*out_ecx);
+        t12 = (uint32_t)(*out_edx);
         eax = (uint8_t)t10;
         ecx = t11;
         edx = t12;
     }
     else
     {
-        edx = xi_ld8(self + (0));
-        loc_8 = (loc_8 & 0xffff00ffu) | (uint8_t)eax << 8u;
+        edx = self->f_0;
+        loc_8 = (loc_8 & 0xffff00ffu) | (((uint8_t)eax) << 8u);
         x0 = d9;
         eax = 0u;
     }
-    t13 = xi_ld8(self + (3));
-    d14 = xi_fr(pnx_fcw, (double)(int32_t)t13 * (double)arg_0x8);
-    if (!(d14 < (double)(XI_GLOBAL(float, 0x103295d8u))))
+    t13 = self->f_3;
+    d14 = xi_fr(pnx_fcw, ((double)((int32_t)t13)) * ((double)arg_0x8));
+    if (!(d14 < ((double)g_103295d8)))
     {
-        loc_8 = (loc_8 & 0xffffff00u) | (uint8_t)eax;
-        eax = (t13 & 0xffff0000u) | (uint16_t)xi_fsw(d14, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 1u, in_fswx);
+        loc_8 = (loc_8 & 0xffffff00u) | ((uint8_t)eax);
+        eax = (t13 & 0xffff0000u) | ((uint16_t)xi_fsw(d14, (double)g_103295d8, (*pnx_top), 1u, in_fswx));
         x0 = d14;
         goto L_1003e0b2;
     }
-    loc_8 = (loc_8 & 0xffffff00u) | (uint8_t)eax;
+    loc_8 = (loc_8 & 0xffffff00u) | ((uint8_t)eax);
     x0 = d14;
-    xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(loc_8 & 0xffffffu));
+    *arg1 = (uint32_t)(loc_8 & 0xffffffu);
     return;
-L_1003e0b2: ;
+L_1003e0b2:;
     xi_fpush(pnx_st, pnx_top, x0);
-    pnx_esp = pnx_sp0_src - 0x10u;
-    t15 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
-    t16 = (loc_8 & 0xffffffu) | (uint8_t)t15 << 0x18u;
-    xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(t16));
+    t15 = ((uint32_t)free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx));
+    t16 = (loc_8 & 0xffffffu) | (((uint8_t)t15) << 0x18u);
+    *arg1 = t16;
     return;
 }
+
+#undef free_ftol_10311c6c
+#undef l_8
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define SkyDome_ScaleColorBytes(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a4) SkyDome_ScaleColorBytes((struct o_1003df90_0 *)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (a2), (a3), (a5), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))

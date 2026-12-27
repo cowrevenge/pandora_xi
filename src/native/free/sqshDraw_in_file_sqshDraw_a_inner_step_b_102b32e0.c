@@ -47,20 +47,20 @@ extern void sqshDraw_Submit_shared_step(uintptr_t, uintptr_t);
 void sqshDraw_in_file_sqshDraw_a_inner_step_b(struct o_102b32e0_0 *arg1, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t10;
-    uint32_t t11;
+    uintptr_t ecx;
+    uintptr_t edx;
+    struct o_102b32e0_v5 *t1;
+    uintptr_t t10;
+    uintptr_t t11;
     uint32_t t12;
     uint32_t t13;
-    uint32_t t14;
+    struct o_102b32e0_v5 *t14;
     uintptr_t t15;
     uint32_t t16;
-    uint32_t t17;
-    uintptr_t t2;
-    uint32_t t3;
-    uint32_t t4;
+    uintptr_t t17;
+    struct o_102b32e0_v2 *t2;
+    uintptr_t t3;
+    uintptr_t t4;
     uint32_t t5;
     uint32_t t6;
     uint32_t t7;
@@ -68,11 +68,11 @@ void sqshDraw_in_file_sqshDraw_a_inner_step_b(struct o_102b32e0_0 *arg1, uint32_
     uint32_t t9;
     t1 = arg1->f_14;
     t2 = arg1->f_54;
-    *out_ecx = t2;
+    *out_ecx = (uintptr_t)t2;
     *out_edx = in_edx;
-    (game_in_file_sqshDraw_shared_step_a(t2, t1, out_eax, out_ecx, out_edx), (*out_eax));
-    t3 = (uint32_t)(*out_ecx);
-    t4 = (uint32_t)(*out_edx);
+    (game_in_file_sqshDraw_shared_step_a((uintptr_t)t2, (uintptr_t)t1, out_eax, out_ecx, out_edx), (*out_eax));
+    t3 = (*out_ecx);
+    t4 = (*out_edx);
     if (arg1->f_24 != 1u)
     {
         ecx = t3;
@@ -81,7 +81,7 @@ void sqshDraw_in_file_sqshDraw_a_inner_step_b(struct o_102b32e0_0 *arg1, uint32_
         *out_eax = t8;
         *out_edx = edx;
         t9 = (game_in_file_sqshDraw_a_shared_step_a(t8), 0u);
-        t10 = (uint32_t)(*out_edx);
+        t10 = (*out_edx);
         eax = t9;
         edx = t10;
     }
@@ -103,14 +103,21 @@ void sqshDraw_in_file_sqshDraw_a_inner_step_b(struct o_102b32e0_0 *arg1, uint32_
     t12 = (game_in_file_sqshDraw_a_shared_step_c(t11), 0u);
     t13 = (uint32_t)(*out_ecx);
     t14 = arg1->f_5c;
-    *out_edx = t14;
-    (game_in_file_sqshDraw_a_shared_step_b(t14, 0u, out_eax, out_ecx, out_edx), (uint32_t)(*out_eax));
+    *out_edx = (uintptr_t)t14;
+    (game_in_file_sqshDraw_a_shared_step_b((uintptr_t)t14, 0u, out_eax, out_ecx, out_edx), (uint32_t)(*out_eax));
     t15 = (*out_edx);
     t16 = arg1->f_68;
     t17 = arg1->f_64;
     (sqshDraw_Submit_shared_step(t17, t16), 0u);
     return;
 }
+
+#undef game_in_file_sqshDraw_shared_step_a
+#undef game_in_file_sqshDraw_a_shared_step_c
+#undef game_in_file_sqshDraw_a_shared_step_b
+#undef game_in_file_sqshDraw_a_shared_step_a
+#undef game_in_file_sqshDraw_a_shared_step
+#undef sqshDraw_Submit_shared_step
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define sqshDraw_in_file_sqshDraw_a_inner_step_b(a0, a1, a2, a3, a4, a5) sqshDraw_in_file_sqshDraw_a_inner_step_b((struct o_102b32e0_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

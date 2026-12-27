@@ -3,16 +3,16 @@
 #include "CTkDrawMessageWindow_SetDrawMinLine_10162e60.h"
 #include "CTkDrawMessageWindow_recalcStringNeckTime_toMAX_10162ef0.h"
 
-void CTkDrawMessageWindow_SetDrawMinLine(struct o_10162e00_0 *self, uint32_t arg1, uint32_t in_eax)
+void CTkDrawMessageWindow_SetDrawMinLine(struct o_10162e00_0 *self, uintptr_t arg1, uintptr_t in_eax)
 {
     uint32_t eax;
     uint32_t t1;
     if (self->f_58 == 0u)
     {
-        eax = (in_eax & 0xffffff00u) | self->f_58;
+        eax = ((uint32_t)in_eax & 0xffffff00u) | self->f_58;
         goto L_10162e78;
     }
-    eax = (in_eax & 0xffffff00u) | self->f_58;
+    eax = ((uint32_t)in_eax & 0xffffff00u) | self->f_58;
     self->f_50 = (uint16_t)((uint16_t)arg1);
     (CTkDrawMessageWindow_recalcStringNeckTime_toMAX((struct o_10162ef0_0 *)self), 0u);
     return;
@@ -24,4 +24,4 @@ L_10162e78:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkDrawMessageWindow_SetDrawMinLine(a0, a1, a2, a3) CTkDrawMessageWindow_SetDrawMinLine((struct o_10162e00_0 *)(uintptr_t)(a0), (a1), (a2))
+#define CTkDrawMessageWindow_SetDrawMinLine(a0, a1, a2, a3) CTkDrawMessageWindow_SetDrawMinLine((struct o_10162e00_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2))

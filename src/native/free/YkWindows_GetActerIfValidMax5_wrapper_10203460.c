@@ -5,11 +5,11 @@
 uint32_t YkWindows_GetActerIfValidMax5_wrapper(uint32_t param, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     uint32_t eax = param;
-    uint32_t edx = g_106643dc;
+    uintptr_t edx = g_106643dc;
     *out_eax = eax;
     *out_edx = edx;
     (void)XI_CALL((uintptr_t)c_10203480, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)edx, (uintptr_t)eax);
-    *out_edx = (uint32_t)(*out_edx);
+    *out_edx = (*out_edx);
     return (uint32_t)(*out_eax);
     return eax;
 }

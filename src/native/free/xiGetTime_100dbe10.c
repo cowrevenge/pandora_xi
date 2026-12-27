@@ -1,31 +1,44 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100dbe10.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100dbe10 */
+#define XI_TYPED
 #include "xiGetTime_100dbe10.h"
 #include "sqGetCalendarTime_10310b18.h"
 
-uint32_t xiGetTime(uint32_t pnx_entry, unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uintptr_t xiGetTime(uint32_t pnx_entry, void *self, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x8u;
-uint32_t edx;
-    uint32_t t1;
-    ;
-;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(void **)(uintptr_t)(xi_my + (-4)))
+#else
+    uintptr_t l_8;
+    void *l_4;
+#endif
+    uintptr_t edx;
+    uintptr_t t1;
     switch (pnx_entry)
     {
-    case 0x100dbe1bu: edx = (*out_edx); self = XI_CAST(unsigned char *, xi_ld32(pnx_sp0 + (-4))); goto E_100dbe1b;
-    default: break;
+        case 1:
+            edx = (uint32_t)(*out_edx);
+            self = l_4;
+            goto E_100dbe1b;
+        default:
+            break;
     }
-E_100dbe10:
-    xi_st32(pnx_sp0 + (-4), (uint32_t)(uintptr_t)(self));
-    xi_st32(pnx_sp0 + (-8), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-4))));
+E_100dbe10:;
+    l_4 = self;
+    l_8 = (uintptr_t)(&l_4);
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (sqGetCalendarTime(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
+    (sqGetCalendarTime(((void *)(*out_ecx)), (uint32_t)edx), 0u);
     t1 = (*out_edx);
     edx = t1;
-E_100dbe1b:
+E_100dbe1b:;
     *out_edx = edx;
-    return (uint32_t)(uintptr_t)(self);
+    return (uintptr_t)self;
     return 0u;
 }
+
+#undef l_4
+#undef l_8
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define xiGetTime(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a3) xiGetTime(((a0) == 0x100dbe1bu ? 1u : 0u), (void *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))

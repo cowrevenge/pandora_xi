@@ -9,7 +9,7 @@ uint32_t YkWndFriendMain_YkWndFriendMain_wraps__aullshr(struct o_100e7740_0 *ptr
     uint32_t low = 0u;
     uint32_t high = 0u;
     low = ptr->f_8;
-    high = ptr->f_c;
+    high = (uint32_t)ptr->f_c;
     uint32_t ecx = ((uint32_t)arg_0x4 & 0xFFFFFF00u) | 0x21u;
     *out_eax = low;
     *out_edx = high;

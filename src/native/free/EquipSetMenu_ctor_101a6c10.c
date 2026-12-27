@@ -1,33 +1,33 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101a6c10.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101a6c10 */
+#define XI_TYPED
 #include "EquipSetMenu_ctor_101a6c10.h"
 #include "NetCellFont_ClearWords_10126320.h"
 
-void EquipSetMenu_ctor(uint32_t param_1, uint32_t param_2, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void EquipSetMenu_ctor(struct o_101a6c10_0 *param_1, struct o_10018310_3 *param_2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-*out_esi = (*out_ecx);
-*out_ecx = (uint32_t)(8u);
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    uint32_t puVar2;
-    (NetCellFont_ClearWords(XI_CAST(uint32_t *, (*out_ecx))), 0u);
-      xi_st32(XI_PTR(unsigned char *, param_1) + (20), (uint32_t)(param_2));
-      xi_st16(XI_PTR(unsigned char *, param_1) + (14), (uint16_t)(0xffff));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (8), (uint32_t)(0));
-      xi_st8(XI_PTR(unsigned char *, param_1) + (12), (uint8_t)(1));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (24), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (28), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (32), (uint32_t)(0));
-      xi_st8(XI_PTR(unsigned char *, param_1) + (36), (uint8_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x103374f0u));
-      puVar2 = (uint32_t)((int)param_1 + 0x25);
-      for (iVar1 = 8; iVar1 != 0; iVar1 = iVar1 + -1) {
-        xi_st32(XI_PTR(unsigned char *, puVar2) + (0), (uint32_t)(0));
-        puVar2 = puVar2 + 4u * (uint32_t)(1);
-      }
-      *out_eax = (uint32_t)(param_1); return;
-/* COW_LIFTED END */
+    *out_esi = (*out_ecx);
+    *out_ecx = 8u;
+    uint32_t iVar1;
+    uintptr_t puVar2;
+    (NetCellFont_ClearWords(((struct o_10024900_v209 *)(*out_ecx))), 0u);
+    param_1->f_14 = param_2;
+    param_1->f_e = (uint16_t)0xffff;
+    param_1->f_8 = 0;
+    param_1->f_c = (uint8_t)1;
+    param_1->f_18 = 0;
+    param_1->f_1c = 0;
+    param_1->f_20 = 0;
+    param_1->f_24 = (uint8_t)0;
+    param_1->a_0[0].f_0 = (uintptr_t)c_103374f0;
+    puVar2 = (uintptr_t)(&param_1->p_25);
+    for (iVar1 = 8; iVar1 != 0; iVar1 = iVar1 + (-1))
+    {
+        *((uint32_t *)puVar2) = 0;
+        puVar2 = (uintptr_t)(((uint32_t *)puVar2) + (1));
+    }
+    *out_eax = (uintptr_t)param_1;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define EquipSetMenu_ctor(a0, a1, a2, a3, a4, a5) EquipSetMenu_ctor((struct o_101a6c10_0 *)(uintptr_t)(a0), (struct o_10018310_3 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

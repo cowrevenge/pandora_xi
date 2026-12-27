@@ -1,33 +1,32 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10222c10.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10222c10 */
+#define XI_TYPED
 #include "MenuPanels_ResolveAlias_10222c10.h"
 
-uint32_t MenuPanels_ResolveAlias(unsigned char *self, uint32_t arg1)
+uintptr_t MenuPanels_ResolveAlias(void *self, uintptr_t arg1)
 {
-uint32_t eax;
-    uint32_t ebp;
-    uint32_t ecx;
-    uint32_t edi;
+    uintptr_t eax;
+    uintptr_t ebp;
+    uintptr_t ecx;
+    uintptr_t edi;
     uint32_t esi;
-    uint32_t loc_4;
+    uintptr_t loc_4;
     uint32_t t1;
-
-    if (!((XI_GLOBAL(uint8_t, 0x10485824u)) & 1u))
+    if (!(g_10485824.f_0_1 & 1u))
     {
         eax = arg1;
-    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
+        loc_4 = (uintptr_t)self;
     }
     else
     {
-        if ((XI_GLOBAL(uint32_t, 0x1066714cu)) == 0u)
+        if (g_1066714c == 0)
         {
             eax = arg1;
-    loc_4 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
+            loc_4 = (uintptr_t)self;
         }
         else
         {
-            ebp = (XI_GLOBAL(uint32_t, 0x1066714cu));
-            t1 = xi_ld8(XI_PTR(unsigned char *, arg1 * 0x30u + ebp + 0xeu));
+            ebp = g_1066714c;
+            t1 = ((struct o_10222c10_v3 *)ebp)->a_0[(int32_t)((uint32_t)arg1)].f_e;
             if (t1 == 0x12u)
             {
                 loc_4 = t1;
@@ -35,32 +34,35 @@ uint32_t eax;
             }
             ecx = t1;
             loc_4 = t1;
-            if (ecx == 9u) goto L_10222c4d;
-            if (ecx != 0xfu)
+            if (((uint32_t)ecx) == 9u)
+            {
+                goto L_10222c4d;
+            }
+            if (((uint32_t)ecx) != 0xfu)
             {
                 eax = arg1;
                 goto L_10222c8a;
             }
-L_10222c4d: ;
-            if ((int32_t)xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10667150u))) + (5984)) <= 0)
+        L_10222c4d:;
+            if (((int32_t)g_10667150->f_1760) <= 0)
             {
                 eax = arg1;
             }
             else
             {
-                ecx = (XI_GLOBAL(uint32_t, 0x10667150u));
-                edi = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10667150u))) + (5984));
-                ecx = ecx + 0x160u;
+                ecx = (uintptr_t)g_10667150;
+                edi = g_10667150->f_1760;
+                ecx = (uint32_t)ecx + 0x160u;
                 esi = 0u;
-L_10222c65: ;
-                if (loc_4 == xi_ld8(XI_PTR(unsigned char *, ebp + xi_ld16(XI_PTR(unsigned char *, ecx) + (0)) * 0x30u + 2u)))
+            L_10222c65:;
+                if (((uint32_t)loc_4) == ((struct o_10222c10_v3 *)ebp)->a_0[*((uint16_t *)ecx)].f_2)
                 {
-                    eax = xi_ld16(XI_PTR(unsigned char *, ecx) + (0));
+                    eax = *((uint16_t *)ecx);
                     goto L_10222c8a;
                 }
-                if ((int32_t)(esi + 1u) < (int32_t)edi)
+                if (((int32_t)(esi + 1u)) < ((int32_t)edi))
                 {
-                    ecx = ecx + 2u;
+                    ecx = (uintptr_t)(((uint16_t *)ecx) + (1));
                     esi = esi + 1u;
                     goto L_10222c65;
                 }
@@ -68,7 +70,10 @@ L_10222c65: ;
             }
         }
     }
-L_10222c8a: ;
+L_10222c8a:;
     return eax;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define MenuPanels_ResolveAlias(a0, a1) ((uint32_t)(uintptr_t)MenuPanels_ResolveAlias((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1)))

@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "D3DX_png_get_channels_102efd6a.h"
 
-void D3DX_png_get_channels(uint32_t param_1, struct o_102efd6a_1 *param_2, uintptr_t *out_eax)
+void D3DX_png_get_channels(uint32_t param_1, struct o_10272a90_v67 *param_2, uintptr_t *out_eax)
 {
     if ((param_1 == 0) || (param_2 == 0))
     {
@@ -14,4 +14,4 @@ void D3DX_png_get_channels(uint32_t param_1, struct o_102efd6a_1 *param_2, uintp
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DX_png_get_channels(a0, a1, a2) D3DX_png_get_channels((a0), (struct o_102efd6a_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))
+#define D3DX_png_get_channels(a0, a1, a2) D3DX_png_get_channels((a0), (struct o_10272a90_v67 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

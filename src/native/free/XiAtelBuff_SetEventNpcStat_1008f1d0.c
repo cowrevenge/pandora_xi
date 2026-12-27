@@ -4,10 +4,10 @@
 
 void XiAtelBuff_SetEventNpcStat(struct o_1008f1d0_0 *param_1)
 {
-    uint32_t uVar1;
+    uintptr_t uVar1;
     uint32_t uVar2;
     uVar1 = param_1->f_124;
-    uVar2 = (((uVar1 << 4) ^ uVar1) & 0xf00) ^ uVar1;
+    uVar2 = ((((uint32_t)uVar1 << 4) ^ (uint32_t)uVar1) & 0xf00) ^ (uint32_t)uVar1;
     param_1->f_124 = (uint32_t)(((uVar2 & 0xe) << 3) | ((((((uint32_t)(uVar2 >> 8)) & 0xffffffu) << 8) | (((uint32_t)((char)uVar1)) & 0xffu)) & 0xffffff0f));
     return;
 }

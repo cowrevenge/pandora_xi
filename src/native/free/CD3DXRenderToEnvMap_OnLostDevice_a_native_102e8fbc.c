@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CD3DXRenderToEnvMap_OnLostDevice_a_native_102e8fbc.h"
 
-uintptr_t CD3DXRenderToEnvMap_OnLostDevice_a_native(struct o_1001e6d0_1 *self, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uintptr_t CD3DXRenderToEnvMap_OnLostDevice_a_native(struct o_1001e7d0_1 *self, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     double d1;
     double d2;
@@ -18,4 +18,4 @@ uintptr_t CD3DXRenderToEnvMap_OnLostDevice_a_native(struct o_1001e6d0_1 *self, f
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CD3DXRenderToEnvMap_OnLostDevice_a_native(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)CD3DXRenderToEnvMap_OnLostDevice_a_native((struct o_1001e6d0_1 *)(uintptr_t)(a0), (a2), (a3), (a4), (a5)))
+#define CD3DXRenderToEnvMap_OnLostDevice_a_native(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)CD3DXRenderToEnvMap_OnLostDevice_a_native((struct o_1001e7d0_1 *)(uintptr_t)(a0), (a2), (a3), (a4), (a5)))

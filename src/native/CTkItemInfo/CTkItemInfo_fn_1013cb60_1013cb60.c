@@ -1,33 +1,32 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1013cb60.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1013cb60 */
+#define XI_TYPED
 #include "CTkItemInfo_fn_1013cb60_1013cb60.h"
 
-uint32_t CTkItemInfo_fn_1013cb60(struct CTkItemInfo *self, uint32_t *out_ecx)
+uintptr_t CTkItemInfo_fn_1013cb60(struct o_1013cb60_0 *self, uintptr_t *out_ecx)
 {
-uint32_t p = (uint32_t)(uintptr_t)(self) + 0x39Bu;
-
+    uintptr_t p = (uintptr_t)(&self->p_39b);
     *out_ecx = p;
-    if (xi_ld8(XI_PTR(unsigned char *, p) + (0)) != 0xFFu)
+    if ((*((uint8_t *)p)) != 0xFFu)
     {
         return 3u;
     }
-
-    p -= 0xCu;
+    p = (uint32_t)p - (0xCu);
     *out_ecx = p;
-    if (xi_ld8(XI_PTR(unsigned char *, p) + (0)) != 0xFFu)
+    if ((*((uint8_t *)p)) != 0xFFu)
     {
         return 2u;
     }
-
-    p -= 0xCu;
+    p = (uint32_t)p - (0xCu);
     *out_ecx = p;
-    if (xi_ld8(XI_PTR(unsigned char *, p) + (0)) != 0xFFu)
+    if ((*((uint8_t *)p)) != 0xFFu)
     {
         return 1u;
     }
-
-    p -= 0xCu;
+    p = (uint32_t)p - (0xCu);
     *out_ecx = p;
     return 0u;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkItemInfo_fn_1013cb60(a0, a1) ((uint32_t)(uintptr_t)CTkItemInfo_fn_1013cb60((struct o_1013cb60_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1)))

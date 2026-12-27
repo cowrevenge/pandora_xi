@@ -58,5 +58,7 @@ L_10234a76:;
     return eax;
 }
 
+#undef free_ftol_10311c6c
+
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define MenuPanels_ComputeClampedIndex(a0, a1, a2, a3, a4, a5, a6, a7, a8) MenuPanels_ComputeClampedIndex((struct o_10234a20_0 *)(uintptr_t)(a0), (a1), (a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))

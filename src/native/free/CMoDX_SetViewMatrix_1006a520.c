@@ -1,19 +1,13 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1006a520 */
 #define XI_TYPED
 #include "CMoDX_SetViewMatrix_1006a520.h"
-
-/* not converted yet: KO_MapLocation_fn_1000bd50 */
-#ifdef XI_JUDGE32
 #include "KO_MapLocation_fn_1000bd50_1000bd50.h"
-#define KO_MapLocation_fn_1000bd50(a0, a1, a2, a3, a4) (KO_MapLocation_fn_1000bd50)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4))
-#else
-extern void KO_MapLocation_fn_1000bd50(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
-#endif
+
 void CMoDX_SetViewMatrix(uintptr_t param_1, uintptr_t param_2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_ecx = 0u;
     *out_eax = param_2;
-    (KO_MapLocation_fn_1000bd50((*out_ecx), 2u, (*out_eax), &pnx_callee_ecx, out_edx), 0u);
+    (KO_MapLocation_fn_1000bd50((struct o_1000bd50_0 *)(*out_ecx), 2u, (*out_eax), &pnx_callee_ecx, out_edx), 0u);
     return;
 }
 

@@ -27,5 +27,7 @@ void item_info_format_imbue_puzzle_line_shared_step_a_inner_step(uintptr_t param
     return;
 }
 
+#undef item_info_format_imbue_puzzle_line_shared_step_a_inner_step_inner_step
+
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define item_info_format_imbue_puzzle_line_shared_step_a_inner_step(a0, a1, a2, a3, a4, a5) item_info_format_imbue_puzzle_line_shared_step_a_inner_step((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (struct x_menu_conf1 *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

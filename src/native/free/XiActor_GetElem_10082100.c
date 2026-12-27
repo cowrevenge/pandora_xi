@@ -5,16 +5,16 @@
 uint32_t XiActor_GetElem(struct o_10082100_0 *self, uintptr_t arg2, uintptr_t *out_edx)
 {
     uintptr_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    t1 = self->f_34;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    t1 = self->a_34[0].f_0;
     ((struct o_10082100_1 *)arg2)->f_0 = t1;
-    t2 = self->f_38;
+    t2 = self->a_34[1].f_0;
     ((struct o_10082100_1 *)arg2)->f_4 = t2;
-    t3 = self->f_3c;
+    t3 = self->a_34[2].f_0;
     ((struct o_10082100_1 *)arg2)->f_8 = t3;
-    t4 = self->f_40;
+    t4 = self->a_34[3].f_0;
     ((struct o_10082100_1 *)arg2)->f_c = t4;
     *out_edx = t3;
     return ((uint32_t)arg2 & 0xffffff00u) | 1u;

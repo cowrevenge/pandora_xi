@@ -1,14 +1,18 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10044590.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10044590 */
+#define XI_TYPED
 #include "DynVB_do_SignedUniformTimes_10044590.h"
 #include "Rand_SignedUniformTimes_1006bfd0.h"
 #include "Rand_UniformTimes_1006bf80.h"
 
-uint32_t DynVB_do_SignedUniformTimes(uint32_t pnx_entry, unsigned char *self, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, float arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uintptr_t DynVB_do_SignedUniformTimes(uint32_t pnx_entry, void *self, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, struct o_10024410_9 *machine_esi, uintptr_t arg_0x4, float arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
-double d11;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#else
+    uint32_t l_4;
+#endif
+    double d11;
     double d15;
     double d17;
     double d20;
@@ -21,88 +25,100 @@ double d11;
     double d9;
     uint32_t eax;
     uint32_t edx;
-    uint32_t esi;
-    uint32_t t1;
+    uintptr_t esi;
+    uintptr_t t1;
     uint32_t t10;
-    uint32_t t12;
-    uint32_t t13;
+    uintptr_t t12;
+    uintptr_t t13;
     uint32_t t14;
     uint32_t t16;
-    uint32_t t18;
-    uint32_t t19;
-    uint32_t t2;
+    uintptr_t t18;
+    uintptr_t t19;
+    uintptr_t t2;
     uint32_t t3;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
+    struct o_10024410_12 *t5;
+    uintptr_t t6;
+    uintptr_t t7;
     uint32_t t8;
-    ;
     switch (pnx_entry)
     {
-    case 0x100445dcu: eax = (*out_eax); edx = (*out_edx); esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100445dc;
-    case 0x10044618u: eax = (*out_eax); edx = (*out_edx); esi = machine_esi; in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10044618;
-    default: break;
+        case 1:
+            eax = (uint32_t)(*out_eax);
+            edx = (uint32_t)(*out_edx);
+            esi = (uintptr_t)machine_esi;
+            in_esi = l_4;
+            *out_esi = l_4;
+            goto E_100445dc;
+        case 2:
+            eax = (uint32_t)(*out_eax);
+            edx = (uint32_t)(*out_edx);
+            esi = (uintptr_t)machine_esi;
+            in_esi = l_4;
+            *out_esi = l_4;
+            goto E_10044618;
+        default:
+            break;
     }
-E_10044590:
-    *out_ecx = (uint32_t)(uintptr_t)(self);
+E_10044590:;
+    *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t1 = Rand_SignedUniformTimes(0x3f800000u, 0u, (pnx_esp - 0x8u), 0x3f800000u, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx));
+    t1 = Rand_SignedUniformTimes(0x3f800000u, 0u, 0x3f800000u, pnx_st, pnx_top, 0u, out_edx);
     t2 = (*out_ecx);
-    t3 = (*out_edx);
+    t3 = (uint32_t)(*out_edx);
     d4 = xi_fpop(pnx_st, pnx_top);
-    t5 = arg_0x4;
-    xi_stf32(XI_PTR(unsigned char *, t5) + (0), (float)((float)d4));
+    t5 = ((struct o_10024410_12 *)arg_0x4);
+    t5->f_0 = (float)((float)d4);
     *out_ecx = t2;
     *out_edx = t3;
-    pnx_esp = pnx_sp0_src - 0x8u;
-    t6 = Rand_SignedUniformTimes(0x3f800000u, 0u, (pnx_esp - 0x8u), 0x3f800000u, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx));
+    t6 = Rand_SignedUniformTimes(0x3f800000u, 0u, 0x3f800000u, pnx_st, pnx_top, 0u, out_edx);
     t7 = (*out_ecx);
-    t8 = (*out_edx);
+    t8 = (uint32_t)(*out_edx);
     d9 = xi_fpop(pnx_st, pnx_top);
-    xi_stf32(XI_PTR(unsigned char *, t5) + (4), (float)((float)d9));
+    t5->f_4 = (float)((float)d9);
     *out_edx = t8;
-    pnx_esp = pnx_sp0_src - 0xcu;
-    Rand_SignedUniformTimes(0x3f800000u, 0u, (pnx_esp - 0x8u), 0x3f800000u, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx));
-    t10 = (*out_edx);
+    Rand_SignedUniformTimes(0x3f800000u, 0u, 0x3f800000u, pnx_st, pnx_top, 0u, out_edx);
+    t10 = (uint32_t)(*out_edx);
     d11 = xi_fpop(pnx_st, pnx_top);
-    xi_stf32(XI_PTR(unsigned char *, t5) + (8), (float)((float)d11));
-    *out_eax = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x1047cf7cu)) + (0));
+    t5->f_8 = (float)((float)d11);
+    *out_eax = ((struct o_n8348 *)g_1047cf7c)->a_0[0].f_0;
     *out_edx = t10;
-    t12 = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x1047cf7cu)) + (0));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t13 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t12) + (148))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x1047cf7cu))), (uint32_t)(uintptr_t)(t5));
-    t14 = (*out_edx);
+    t12 = ((struct o_n8348 *)g_1047cf7c)->a_0[0].f_0;
+    t13 = XI_CALL_AT(-4, (uintptr_t)((struct o_1003b980_v6 *)t12)->f_94, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)g_1047cf7c, (uintptr_t)t5);
+    t14 = (uint32_t)(*out_edx);
     d15 = xi_fpop(pnx_st, pnx_top);
-    if ((xi_fsw(d15, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx) & 0x4100u) != 0u)
+    if ((xi_fsw(d15, (double)g_103295d8, (*pnx_top), 0u, in_fswx) & 0x4100u) != 0u)
     {
-        esi = t5;
+        esi = (uintptr_t)t5;
     }
     else
     {
-        eax = xi_fsw(d15, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx) & 0x4100u;
+        eax = xi_fsw(d15, (double)g_103295d8, (*pnx_top), 0u, in_fswx) & 0x4100u;
         edx = t14;
-        esi = t5;
-E_100445dc:
-    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-        t16 = Rand_UniformTimes(arg2, 0u, (pnx_esp - 0x8u), arg2, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx));
+        esi = (uintptr_t)t5;
+    E_100445dc:;
+        t16 = Rand_UniformTimes(arg2, 0u, arg2, pnx_st, pnx_top, 0u, out_edx);
         d17 = xi_fpop(pnx_st, pnx_top);
-        t18 = (XI_GLOBAL(uint32_t, 0x1047cf7cu));
-        t19 = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x1047cf7cu)) + (0));
-        d20 = xi_fr(pnx_fcw, d17 + (double)arg_0xc);
+        t18 = g_1047cf7c;
+        t19 = ((struct o_n8348 *)g_1047cf7c)->a_0[0].f_0;
+        d20 = xi_fr(pnx_fcw, d17 + ((double)arg_0xc));
         arg_0x4 = (float)((float)d20);
-        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t19) + (148))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t18), (uint32_t)(uintptr_t)(esi));
+        XI_CALL_AT(-4, (uintptr_t)((struct o_1003b980_v6 *)t19)->f_94, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t18, (uintptr_t)((struct o_1001e7d0_1 *)esi));
         d21 = xi_fpop(pnx_st, pnx_top);
-        d22 = xi_fr(pnx_fcw, (double)arg_0x4 / d21);
-        d23 = xi_fr(pnx_fcw, d22 * (double)xi_ldf32(XI_PTR(unsigned char *, esi) + (0)));
-        xi_stf32(XI_PTR(unsigned char *, esi) + (0), (float)((float)d23));
-        d24 = xi_fr(pnx_fcw, d22 * (double)xi_ldf32(XI_PTR(unsigned char *, esi) + (4)));
-        xi_stf32(XI_PTR(unsigned char *, esi) + (4), (float)((float)d24));
-        d25 = xi_fr(pnx_fcw, d22 * (double)xi_ldf32(XI_PTR(unsigned char *, esi) + (8)));
-        xi_stf32(XI_PTR(unsigned char *, esi) + (8), (float)((float)d25));
+        d22 = xi_fr(pnx_fcw, ((double)((uint32_t)arg_0x4)) / d21);
+        d23 = xi_fr(pnx_fcw, d22 * ((double)((struct o_1001e7d0_1 *)esi)->f_0));
+        ((struct o_1001e7d0_1 *)esi)->f_0 = (float)((float)d23);
+        d24 = xi_fr(pnx_fcw, d22 * ((double)((struct o_1001e7d0_1 *)esi)->f_4));
+        ((struct o_1001e7d0_1 *)esi)->f_4 = (float)((float)d24);
+        d25 = xi_fr(pnx_fcw, d22 * ((double)((struct o_1001e7d0_1 *)esi)->f_8));
+        ((struct o_1001e7d0_1 *)esi)->f_8 = (float)((float)d25);
     }
-E_10044618:
+E_10044618:;
     *out_esi = in_esi;
     return esi;
     return eax;
 }
+
+#undef l_4
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define DynVB_do_SignedUniformTimes(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) ((uint32_t)(uintptr_t)(XI_SP(a8) DynVB_do_SignedUniformTimes(((a0) == 0x100445dcu ? 1u : (a0) == 0x10044618u ? 2u : 0u), (void *)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (a6), (struct o_10024410_9 *)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a9), (a10), (a11), (a12), (a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17))))

@@ -1,63 +1,104 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10074380.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10074380 */
+#define XI_TYPED
 #include "XiSkeletonActor_fn_10074380_10074380.h"
 
-uint32_t XiSkeletonActor_fn_10074380(uint32_t pnx_entry, struct XiSkeletonActor *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t XiSkeletonActor_fn_10074380(uint32_t pnx_entry, struct o_10074380_1 *self, uintptr_t in_eax, struct o_10074380_1 *in_ecx, uintptr_t in_edx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-uint32_t eax;
-    uint32_t edx;
-    ;
+    uint32_t l_4;
+    uintptr_t eax;
+    uintptr_t edx;
     switch (pnx_entry)
     {
-    case 0x10074388u: eax = in_eax; self = XI_CAST(struct XiSkeletonActor *, in_ecx); edx = (*out_edx); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10074388;
-    case 0x1007438fu: eax = in_eax; self = XI_CAST(struct XiSkeletonActor *, in_ecx); edx = (*out_edx); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1007438f;
-    case 0x1007439eu: eax = in_eax; self = XI_CAST(struct XiSkeletonActor *, in_ecx); edx = (*out_edx); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_1007439e;
-    case 0x100743aau: eax = in_eax; edx = (*out_edx); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100743aa;
-    case 0x100743aeu: eax = in_eax; self = XI_CAST(struct XiSkeletonActor *, in_ecx); edx = (*out_edx); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100743ae;
-    case 0x100743bbu: eax = in_eax; edx = (*out_edx); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100743bb;
-    case 0x100743bfu: eax = in_eax; edx = (*out_edx); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100743bf;
-    default: break;
+        case 1:
+            eax = in_eax;
+            self = in_ecx;
+            edx = (*out_edx);
+            *out_esi = l_4;
+            goto E_10074388;
+        case 2:
+            eax = in_eax;
+            self = in_ecx;
+            edx = (*out_edx);
+            *out_esi = l_4;
+            goto E_1007438f;
+        case 3:
+            eax = in_eax;
+            self = in_ecx;
+            edx = (*out_edx);
+            *out_esi = l_4;
+            goto E_1007439e;
+        case 4:
+            eax = in_eax;
+            edx = (*out_edx);
+            *out_esi = l_4;
+            goto E_100743aa;
+        case 5:
+            eax = in_eax;
+            self = in_ecx;
+            edx = (*out_edx);
+            *out_esi = l_4;
+            goto E_100743ae;
+        case 6:
+            eax = in_eax;
+            edx = (*out_edx);
+            *out_esi = l_4;
+            goto E_100743bb;
+        case 7:
+            eax = in_eax;
+            edx = (*out_edx);
+            *out_esi = l_4;
+            goto E_100743bf;
+        default:
+            break;
     }
-E_10074380:
-    if ((self->field_0x14) == 0u)
+E_10074380:;
+    if (self->f_14 == 0u)
     {
-        eax = (self->field_0x14);
+        eax = self->f_14;
         edx = in_edx;
         goto L_100743bf;
     }
-    eax = (self->field_0x14);
-E_10074388:
-    if ((self->field_0xc) == 0u) goto L_100743ae;
-    edx = (self->field_0xc);
-E_1007438f:
-    if ((xi_ld32(XI_PTR(unsigned char *, eax) + (36)) & 0x7fu) != (cow_f2bits(self->field_0x8))) goto L_100743bf;
-E_1007439e:
-    if ((xi_ld32(XI_PTR(unsigned char *, eax) + (32)) & (cow_f2bits(self->field_0x10))) != edx)
+    eax = self->f_14;
+E_10074388:;
+    if (self->f_c == 0u)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, eax) + (32)) & (cow_f2bits(self->field_0x10));
+        goto L_100743ae;
+    }
+    edx = self->f_c;
+E_1007438f:;
+    if ((((struct o_100722c0_v229 *)eax)->f_24 & 0x7fu) != cow_f2bits(self->f_8))
+    {
         goto L_100743bf;
     }
-    eax = xi_ld32(XI_PTR(unsigned char *, eax) + (32)) & (cow_f2bits(self->field_0x10));
-E_100743aa:
-    *out_edx = edx;
-    return (eax & 0xffffff00u) | 1u;
-L_100743ae: ;
-E_100743ae:
-    if ((xi_ld32(XI_PTR(unsigned char *, eax) + (36)) & 0x7fu) != (cow_f2bits(self->field_0x8)))
+E_1007439e:;
+    if (((struct o_10074380_v20 *)eax)->f_20 & cow_f2bits(self->f_10) != edx)
     {
-        edx = xi_ld32(XI_PTR(unsigned char *, eax) + (36)) & 0x7fu;
-        eax = (self->field_0x8);
+        eax = ((struct o_10074380_v20 *)eax)->f_20 & cow_f2bits(self->f_10);
         goto L_100743bf;
     }
-    edx = xi_ld32(XI_PTR(unsigned char *, eax) + (36)) & 0x7fu;
-    eax = (self->field_0x8);
-E_100743bb:
+    eax = ((struct o_10074380_v20 *)eax)->f_20 & cow_f2bits(self->f_10);
+E_100743aa:;
     *out_edx = edx;
-    return (eax & 0xffffff00u) | 1u;
-L_100743bf: ;
-E_100743bf:
+    return ((uint32_t)eax & 0xffffff00u) | 1u;
+L_100743ae:;
+E_100743ae:;
+    if ((((struct o_100722c0_v229 *)eax)->f_24 & 0x7fu) != cow_f2bits(self->f_8))
+    {
+        edx = ((struct o_100722c0_v229 *)eax)->f_24 & 0x7fu;
+        eax = self->f_8;
+        goto L_100743bf;
+    }
+    edx = ((struct o_100722c0_v229 *)eax)->f_24 & 0x7fu;
+    eax = self->f_8;
+E_100743bb:;
     *out_edx = edx;
-    return eax & 0xffffff00u;
-    return eax;
+    return ((uint32_t)eax & 0xffffff00u) | 1u;
+L_100743bf:;
+E_100743bf:;
+    *out_edx = edx;
+    return (uint32_t)eax & 0xffffff00u;
+    return (uint32_t)eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiSkeletonActor_fn_10074380(a0, a1, a2, a3, a4, a5, a6, a7) XiSkeletonActor_fn_10074380(((a0) == 0x10074388u ? 1u : (a0) == 0x1007438fu ? 2u : (a0) == 0x1007439eu ? 3u : (a0) == 0x100743aau ? 4u : (a0) == 0x100743aeu ? 5u : (a0) == 0x100743bbu ? 6u : (a0) == 0x100743bfu ? 7u : 0u), (struct o_10074380_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (struct o_10074380_1 *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))

@@ -1,69 +1,97 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10118a20.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10118a20 */
+#define XI_TYPED
 #include "CTkMenuCtrlData_GetCursolLocate_10118a20.h"
 #include "CTkObList_GetHeadPosition_10126500.h"
-#include "CTkObList_GetNext_10126520.h"
 
-void CTkMenuCtrlData_GetCursolLocate(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+/* not converted yet: CTkObList_GetNext */
+#ifdef XI_JUDGE32
+#include "CTkObList_GetNext_10126520.h"
+#define CTkObList_GetNext(a0, a1, a2) ((uintptr_t)(uint32_t)(CTkObList_GetNext)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2)))
+#else
+extern uintptr_t CTkObList_GetNext(uintptr_t, uintptr_t, uintptr_t *);
+#endif
+void CTkMenuCtrlData_GetCursolLocate(struct o_101181d0_0 *self, uint32_t *arg1, uint32_t *arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x10u;
-uint32_t eax;
-    uint32_t edx;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
+#else
+    uintptr_t l_10;
+    uint32_t l_c;
+    uint32_t l_8;
+    uintptr_t l_4;
+#endif
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t eax;
+    uintptr_t edx;
     uint32_t loc_4;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
+    uintptr_t t1;
+    uintptr_t t2;
+    struct o_10118a20_t3 *t3;
+    uintptr_t t4;
     uint32_t t5;
     uint32_t t6;
-;
-    xi_st32(pnx_sp0 + (-4), (uint32_t)(uintptr_t)(self));
-    xi_st32(pnx_sp0 + (-8), (uint32_t)(in_esi));
-    xi_st32(pnx_sp0 + (-12), (uint32_t)(in_edi));
+    l_4 = (uintptr_t)self;
+    l_8 = in_esi;
+    l_c = in_edi;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x14u);
-    t1 = (uint32_t)(uintptr_t)((CTkObList_GetHeadPosition((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u), &pnx_callee_eax), pnx_callee_eax));
+    t1 = (CTkObList_GetHeadPosition((uint32_t *)(&self->p_14), &pnx_callee_eax), (uint32_t)pnx_callee_eax);
     t2 = (*out_edx);
-    xi_st32(pnx_sp0 + (-4), (uint32_t)(t1));
-    if (t1 == 0u)
+    l_4 = t1;
+    if (t1 == 0)
     {
         eax = t1;
         edx = t2;
-        loc_4 = t1;
+        loc_4 = (uint32_t)t1;
         goto L_10118a73;
     }
     edx = t2;
-    loc_4 = t1;
-L_10118a39: ;
-    xi_st32(pnx_sp0 + (-16), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-4))));
-    pnx_esp = pnx_sp0_src - 0xcu;
-    t3 = CTkObList_GetNext((uint32_t)(pnx_sp0_src + (uint32_t)(-4)), edx, (uint32_t *)(uintptr_t)(out_edx));
+    loc_4 = (uint32_t)t1;
+L_10118a39:;
+    l_10 = (uintptr_t)(&l_4);
+    t3 = ((struct o_10118a20_t3 *)CTkObList_GetNext((uintptr_t)(&l_4), edx, out_edx));
     t4 = (*out_edx);
-    if (xi_ld16(XI_PTR(unsigned char *, t3) + (0)) != 1u)
+    if (t3->f_0 != 1u)
     {
         edx = t4;
         goto L_10118a53;
     }
-    eax = t3;
+    eax = (uintptr_t)t3;
     edx = t4;
-    if ((uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, eax) + (58)) == arg3) goto L_10118a61;
-L_10118a53: ;
-    if (xi_ld32(pnx_sp0 + (-4)) != 0u) goto L_10118a39;
-    eax = xi_ld32(pnx_sp0 + (-4));
-    *out_esi = xi_ld32(pnx_sp0 + (-8));
-    *out_edi = xi_ld32(pnx_sp0 + (-12));
+    if (((uint32_t)((int16_t)((struct o_10118a20_t3 *)eax)->f_3a)) == arg3)
+    {
+        goto L_10118a61;
+    }
+L_10118a53:;
+    if (l_4 != 0)
+    {
+        goto L_10118a39;
+    }
+    eax = l_4;
+    *out_esi = l_8;
+    *out_edi = l_c;
     *out_edx = edx;
     return;
-L_10118a61: ;
-    t5 = xi_ld32(XI_PTR(unsigned char *, eax) + (28));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(t5));
-    t6 = xi_ld32(XI_PTR(unsigned char *, eax) + (32));
-    xi_st32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)(t6));
-    eax = arg2;
+L_10118a61:;
+    t5 = ((struct o_10118a20_t3 *)eax)->f_1c;
+    *arg1 = t5;
+    t6 = ((struct o_10118a20_t3 *)eax)->f_20;
+    *arg2 = t6;
+    eax = (uintptr_t)arg2;
     edx = t6;
-L_10118a73: ;
+L_10118a73:;
     *out_edx = edx;
     return;
 }
+
+#undef CTkObList_GetNext
+#undef l_10
+#undef l_4
+#undef l_8
+#undef l_c
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkMenuCtrlData_GetCursolLocate(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) (XI_SP(a8) CTkMenuCtrlData_GetCursolLocate((struct o_101181d0_0 *)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12)))

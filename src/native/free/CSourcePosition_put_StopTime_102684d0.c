@@ -11,9 +11,10 @@ extern uintptr_t free_ftol_10311c6c(double *, unsigned *, uint32_t, uintptr_t *)
 #endif
 uintptr_t CSourcePosition_put_StopTime(void *self, struct o_102684d0_1 *arg1, uint32_t in_edx, uint32_t in_esi, double arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
+    XI_ENTER
     double d5;
     uint32_t t1;
-    struct o_10061240_v22 *t10;
+    struct o_102684d0_v17 *t10;
     uintptr_t t11;
     uintptr_t t12;
     uintptr_t t2;
@@ -27,7 +28,7 @@ uintptr_t CSourcePosition_put_StopTime(void *self, struct o_102684d0_1 *arg1, ui
     *out_eax = t1;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t2 = XI_CALL((uintptr_t)g_1032918c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t1);
+    t2 = XI_CALL_AT(-4, (uintptr_t)g_1032918c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t1);
     t3 = (*out_ecx);
     t4 = (uint32_t)(*out_edx);
     *out_edx = t4;
@@ -38,10 +39,10 @@ uintptr_t CSourcePosition_put_StopTime(void *self, struct o_102684d0_1 *arg1, ui
     arg1->f_28 = t6;
     arg1->f_2c = t7;
     t8 = arg1->f_38;
-    t9 = XI_CALL((uintptr_t)g_10329188, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t8);
+    t9 = XI_CALL_AT(-4, (uintptr_t)g_10329188, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t8);
     *out_edx = (uintptr_t)arg1->f_0;
     t10 = arg1->f_0;
-    t11 = XI_CALL((uintptr_t)t10->f_4c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)arg1);
+    t11 = XI_CALL_AT(-4, (uintptr_t)t10->f_4c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)arg1);
     t12 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t12;
@@ -49,5 +50,7 @@ uintptr_t CSourcePosition_put_StopTime(void *self, struct o_102684d0_1 *arg1, ui
     return 0u;
 }
 
+#undef free_ftol_10311c6c
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CSourcePosition_put_StopTime(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) ((uint32_t)(uintptr_t)CSourcePosition_put_StopTime((void *)(uintptr_t)(a0), (struct o_102684d0_1 *)(uintptr_t)(a1), (a2), (a3), (a5), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12)))
+#define CSourcePosition_put_StopTime(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) ((uint32_t)(uintptr_t)(XI_SP(a4) CSourcePosition_put_StopTime((void *)(uintptr_t)(a0), (struct o_102684d0_1 *)(uintptr_t)(a1), (a2), (a3), (a5), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12))))

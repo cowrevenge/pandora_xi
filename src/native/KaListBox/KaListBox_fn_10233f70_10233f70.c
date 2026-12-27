@@ -1,14 +1,17 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10233f70.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10233f70 */
+#define XI_TYPED
 #include "KaListBox_fn_10233f70_10233f70.h"
 
-uint32_t KaListBox_fn_10233f70(struct KaListBox *self, uint32_t arg)
+uintptr_t KaListBox_fn_10233f70(struct o_10233f70_0 *self, uintptr_t arg)
 {
-uint32_t index = arg & 0xffu;
+    uint32_t index = (uint32_t)arg & 0xffu;
     if (index >= 8u)
     {
         return 0u;
     }
-    return xi_ld32(XI_PTR(unsigned char *, (uint32_t)(uintptr_t)(self) + index * 4u + 0x68u));
+    return self->a_68[(int32_t)index].a_0[0].f_0;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define KaListBox_fn_10233f70(a0, a1) ((uint32_t)(uintptr_t)KaListBox_fn_10233f70((struct o_10233f70_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1)))

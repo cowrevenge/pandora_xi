@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CMoProcessor_fn_1006e8f0_1006e8f0.h"
 
-void CMoProcessor_fn_1006e8f0(struct o_100235c0_2 *arg4, struct o_10063b50_r *arg1, struct o_10063b50_r *arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
+void CMoProcessor_fn_1006e8f0(struct o_100235c0_2 *arg4, struct o_10024410_9 *arg1, struct o_10024410_9 *arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
 {
     double d1;
     double d2;
@@ -22,25 +22,25 @@ void CMoProcessor_fn_1006e8f0(struct o_100235c0_2 *arg4, struct o_10063b50_r *ar
         edx = (uintptr_t)arg2;
         esi = arg3;
     L_1006e905:;
-        d1 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg4->f_10) * ((double)((struct o_1006e8f0_v7 *)ecx)->f_4)) + xi_fr(pnx_fcw, ((double)((struct o_1006e8f0_v7 *)ecx)->f_0) * ((double)arg4->f_0))) + xi_fr(pnx_fcw, ((double)arg4->f_20) * ((double)((struct o_1006e8f0_v7 *)ecx)->f_8))) + ((double)arg4->f_30));
-        ((struct o_1006e8f0_v7 *)edx)->f_0 = (float)((float)d1);
-        d2 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg4->f_14) * ((double)((struct o_1006e8f0_v7 *)ecx)->f_4)) + xi_fr(pnx_fcw, ((double)((struct o_1006e8f0_v7 *)ecx)->f_0) * ((double)arg4->f_4))) + xi_fr(pnx_fcw, ((double)arg4->f_24) * ((double)((struct o_1006e8f0_v7 *)ecx)->f_8))) + ((double)arg4->f_34));
-        ((struct o_1006e8f0_v7 *)edx)->f_4 = (float)((float)d2);
-        d3 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg4->f_18) * ((double)((struct o_1006e8f0_v7 *)ecx)->f_4)) + xi_fr(pnx_fcw, ((double)((struct o_1006e8f0_v7 *)ecx)->f_0) * ((double)arg4->f_8))) + xi_fr(pnx_fcw, ((double)arg4->f_28) * ((double)((struct o_1006e8f0_v7 *)ecx)->f_8))) + ((double)arg4->f_38));
-        ((struct o_1006e8f0_v7 *)edx)->f_8 = (float)((float)d3);
+        d1 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg4->f_10) * ((double)((struct o_1006e7d0_v6 *)ecx)->f_4)) + xi_fr(pnx_fcw, ((double)((struct o_1006e7d0_v6 *)ecx)->f_0) * ((double)arg4->f_0))) + xi_fr(pnx_fcw, ((double)arg4->f_20) * ((double)((struct o_1006e7d0_v6 *)ecx)->f_8))) + ((double)arg4->f_30));
+        ((struct o_1006e7d0_v6 *)edx)->f_0 = (float)((float)d1);
+        d2 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg4->f_14) * ((double)((struct o_1006e7d0_v6 *)ecx)->f_4)) + xi_fr(pnx_fcw, ((double)((struct o_1006e7d0_v6 *)ecx)->f_0) * ((double)arg4->f_4))) + xi_fr(pnx_fcw, ((double)arg4->f_24) * ((double)((struct o_1006e7d0_v6 *)ecx)->f_8))) + ((double)arg4->f_34));
+        ((struct o_1006e7d0_v6 *)edx)->f_4 = (float)((float)d2);
+        d3 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg4->f_18) * ((double)((struct o_1006e7d0_v6 *)ecx)->f_4)) + xi_fr(pnx_fcw, ((double)((struct o_1006e7d0_v6 *)ecx)->f_0) * ((double)arg4->f_8))) + xi_fr(pnx_fcw, ((double)arg4->f_28) * ((double)((struct o_1006e7d0_v6 *)ecx)->f_8))) + ((double)arg4->f_38));
+        ((struct o_1006e7d0_v6 *)edx)->f_8 = (float)((float)d3);
         if (esi != 1u)
         {
-            ecx = (uintptr_t)((((struct o_1006e8f0_v7 *)ecx) + (1)));
-            edx = (uintptr_t)((((struct o_1006e8f0_v7 *)edx) + (1)));
+            ecx = (uintptr_t)((((struct o_1006e7d0_v6 *)ecx) + (1)));
+            edx = (uintptr_t)((((struct o_1006e7d0_v6 *)edx) + (1)));
             esi = esi - 1u;
             goto L_1006e905;
         }
         eax = (uintptr_t)arg4;
-        edx = (uintptr_t)((((struct o_1006e8f0_v7 *)edx) + (1)));
+        edx = (uintptr_t)((((struct o_1006e7d0_v6 *)edx) + (1)));
     }
     *out_edx = edx;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CMoProcessor_fn_1006e8f0(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) CMoProcessor_fn_1006e8f0((struct o_100235c0_2 *)(uintptr_t)(a0), (struct o_10063b50_r *)(uintptr_t)(a1), (struct o_10063b50_r *)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a9))
+#define CMoProcessor_fn_1006e8f0(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) CMoProcessor_fn_1006e8f0((struct o_100235c0_2 *)(uintptr_t)(a0), (struct o_10024410_9 *)(uintptr_t)(a1), (struct o_10024410_9 *)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a9))

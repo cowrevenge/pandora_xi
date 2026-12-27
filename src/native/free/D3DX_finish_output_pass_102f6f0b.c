@@ -4,6 +4,7 @@
 
 void D3DX_finish_output_pass(struct o_102f6f0b_0 *arg1, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t eax;
     uint32_t edx;
     uintptr_t esi;
@@ -20,15 +21,15 @@ void D3DX_finish_output_pass(struct o_102f6f0b_0 *arg1, uint32_t in_edx, uintptr
         esi = (uintptr_t)arg1->f_17c;
         *out_eax = (uintptr_t)arg1;
         *out_edx = in_edx;
-        t1 = XI_CALL((uintptr_t)arg1->f_1a4->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)arg1->f_1a4, (uintptr_t)arg1);
+        t1 = XI_CALL_AT(0, (uintptr_t)arg1->f_1a4->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)arg1->f_1a4, (uintptr_t)arg1);
         t2 = (uint32_t)(*out_edx);
         eax = t1;
         edx = t2;
     }
-    ((struct o_100fcad0_0 *)esi)->f_c = (uint32_t)(((struct o_100fcad0_0 *)esi)->f_c + 1u);
+    ((struct o_100c4b00_v29 *)esi)->f_c = (uint32_t)(((struct o_100c4b00_v29 *)esi)->f_c + 1u);
     *out_edx = edx;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DX_finish_output_pass(a0, a1, a2, a3, a4) D3DX_finish_output_pass((struct o_102f6f0b_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))
+#define D3DX_finish_output_pass(a0, a1, a2, a3, a4) (XI_SP(a2) D3DX_finish_output_pass((struct o_102f6f0b_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

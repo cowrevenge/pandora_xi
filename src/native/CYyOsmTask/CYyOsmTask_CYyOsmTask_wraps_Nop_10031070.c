@@ -6,6 +6,7 @@
 
 void CYyOsmTask_CYyOsmTask_wraps_Nop(struct o_10031070_0 *self, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     uint32_t eax;
     uint32_t edi;
@@ -34,10 +35,10 @@ L_10031086:;
     eax = t1;
     edx = t2;
     *out_edx = edx;
-    CYyOsmTask_CYyOsmTask_ctor_alt((struct o_10030c60_0 *)self, eax, &pnx_callee_ecx, out_edx);
+    (XI_AT(-12) CYyOsmTask_CYyOsmTask_ctor_alt((struct o_10030c60_0 *)self, eax, &pnx_callee_ecx, out_edx));
     return;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CYyOsmTask_CYyOsmTask_wraps_Nop(a0, a1, a2, a3, a4, a5) CYyOsmTask_CYyOsmTask_wraps_Nop((struct o_10031070_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))
+#define CYyOsmTask_CYyOsmTask_wraps_Nop(a0, a1, a2, a3, a4, a5) (XI_SP(a3) CYyOsmTask_CYyOsmTask_wraps_Nop((struct o_10031070_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

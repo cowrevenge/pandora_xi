@@ -4,5 +4,5 @@
 #include "objects64.h"
 void SqIOHooks_CallHook40(uintptr_t in_edx, uintptr_t arg_0x4);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define SqIOHooks_CallHook40(a0, a1, a2) SqIOHooks_CallHook40((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a2))
+#define SqIOHooks_CallHook40(a0, a1, a2) (XI_SP(a1) SqIOHooks_CallHook40((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a2)))
 #endif

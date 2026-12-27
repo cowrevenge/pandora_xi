@@ -1,13 +1,11 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10028370.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10028370 */
+#define XI_TYPED
 #include "CXiSkeletonActor_do_GetTargetableElemPos_10028370.h"
 #include "KzObject_GetTargetableElemPos_10028170.h"
 
-void CXiSkeletonActor_do_GetTargetableElemPos(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_fswx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax)
+void CXiSkeletonActor_do_GetTargetableElemPos(void *self, struct o_10026ef0_0 *arg1, uintptr_t arg2, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-double d2;
+    double d2;
     double d3;
     double d4;
     double d5;
@@ -15,24 +13,26 @@ double d2;
     uint32_t t1;
     double x0;
     *out_eax = arg2;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (uint32_t)(uintptr_t)((KzObject_GetTargetableElemPos((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, arg2, pnx_st, pnx_top, 0u), 0u));
-    d2 = (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (12));
-    if (d2 == (double)(XI_GLOBAL(float, 0x103295d8u)))
+    t1 = (uint32_t)((uint32_t)(KzObject_GetTargetableElemPos((struct o_10028170_0 *)self, arg1, (struct o_10026ef0_0 *)arg2, pnx_st, pnx_top, 0u), 0u));
+    d2 = (double)arg1->f_c;
+    if (d2 == ((double)g_103295d8))
     {
-        eax = (t1 & 0xffff0000u) | (uint16_t)xi_fsw(d2, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
-        x0 = (double)(XI_GLOBAL(float, 0x103295d8u));
+        eax = (t1 & 0xffff0000u) | ((uint16_t)xi_fsw(d2, (double)g_103295d8, (*pnx_top), 0u, in_fswx));
+        x0 = (double)g_103295d8;
     }
     else
     {
-        eax = (t1 & 0xffff0000u) | (uint16_t)xi_fsw(d2, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
-        x0 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) / (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (12)));
+        eax = (t1 & 0xffff0000u) | ((uint16_t)xi_fsw(d2, (double)g_103295d8, (*pnx_top), 0u, in_fswx));
+        x0 = xi_fr(pnx_fcw, ((double)g_1032961c) / ((double)arg1->f_c));
     }
-    d3 = xi_fr(pnx_fcw, x0 * (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (0)));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (0), (float)((float)d3));
-    d4 = xi_fr(pnx_fcw, x0 * (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (4)));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (4), (float)((float)d4));
-    d5 = xi_fr(pnx_fcw, x0 * (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (8)));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (8), (float)((float)d5));
+    d3 = xi_fr(pnx_fcw, x0 * ((double)arg1->f_0));
+    arg1->f_0 = (float)((float)d3);
+    d4 = xi_fr(pnx_fcw, x0 * ((double)arg1->f_4));
+    arg1->f_4 = (float)((float)d4);
+    d5 = xi_fr(pnx_fcw, x0 * ((double)arg1->f_8));
+    arg1->f_8 = (float)((float)d5);
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CXiSkeletonActor_do_GetTargetableElemPos(a0, a1, a2, a3, a4, a5, a6, a7, a8) CXiSkeletonActor_do_GetTargetableElemPos((void *)(uintptr_t)(a0), (struct o_10026ef0_0 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a8))

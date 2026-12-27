@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "XiSkeletonActor_fn_10026e30_10026e30.h"
 
-void XiSkeletonActor_fn_10026e30(struct o_10026de0_0 *param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5)
+void XiSkeletonActor_fn_10026e30(struct o_1000f790_1 *param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5)
 {
     param_1->f_4 = param_3;
     param_1->f_8 = param_4;
@@ -12,4 +12,4 @@ void XiSkeletonActor_fn_10026e30(struct o_10026de0_0 *param_1, uint32_t param_2,
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiSkeletonActor_fn_10026e30(a0, a1, a2, a3, a4) XiSkeletonActor_fn_10026e30((struct o_10026de0_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4))
+#define XiSkeletonActor_fn_10026e30(a0, a1, a2, a3, a4) XiSkeletonActor_fn_10026e30((struct o_1000f790_1 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4))

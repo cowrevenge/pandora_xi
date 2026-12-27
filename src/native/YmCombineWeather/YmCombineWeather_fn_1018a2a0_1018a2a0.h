@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void YmCombineWeather_fn_1018a2a0(uintptr_t param_1, uintptr_t in_eax, struct o_1018a2a0_2 *in_ecx, struct o_1018a2a0_3 *in_esi, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi);
+void YmCombineWeather_fn_1018a2a0(uintptr_t param_1, uintptr_t in_eax, struct x_KzFQuat *in_ecx, struct o_10060990_3 *in_esi, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define YmCombineWeather_fn_1018a2a0(a0, a1, a2, a3, a4, a5, a6, a7) YmCombineWeather_fn_1018a2a0((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (struct o_1018a2a0_2 *)(uintptr_t)(a2), (struct o_1018a2a0_3 *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))
+#define YmCombineWeather_fn_1018a2a0(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a4) YmCombineWeather_fn_1018a2a0((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (struct x_KzFQuat *)(uintptr_t)(a2), (struct o_10060990_3 *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))
 #endif

@@ -5,7 +5,7 @@
 uint32_t XiActor_XiActor_get_speed_base_byte(struct o_10084b00_0 *self, uint32_t eax)
 {
     uintptr_t ptr = 0u;
-    ptr = self->f_70;
+    ptr = self->a_34[15].f_0;
     if (ptr == 0)
     {
         return 0u;

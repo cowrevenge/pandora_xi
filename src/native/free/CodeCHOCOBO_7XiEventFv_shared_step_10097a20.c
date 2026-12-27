@@ -4,7 +4,7 @@
 
 void CodeCHOCOBO_7XiEventFv_shared_step(struct o_1008e4b0_0 *param_1, uint32_t param_2)
 {
-    param_1->f_120 = (uint32_t)((uint32_t)(((param_2 & 7) << 0x18) ^ (param_1->f_120 & 0xf8ffffff)));
+    param_1->f_120 = (uint32_t)((uint32_t)(((param_2 & 7) << 0x18) ^ ((uint32_t)param_1->f_120 & 0xf8ffffff)));
     return;
 }
 

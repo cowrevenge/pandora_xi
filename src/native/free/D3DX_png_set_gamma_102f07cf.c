@@ -1,17 +1,16 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102f07cf.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102f07cf */
+#define XI_TYPED
 #include "D3DX_png_set_gamma_102f07cf.h"
 
-void D3DX_png_set_gamma(uint32_t arg1, uint32_t in_fswx, uint32_t pnx_sp0_src, double arg_0x8, double arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+void D3DX_png_set_gamma(struct o_102f07cf_0 *arg1, uint32_t in_fswx, double arg_0x8, double arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-double d1;
+    double d1;
     double d2;
     double x0;
     double x1;
     d1 = arg_0x8;
-    d2 = fabs(xi_fr(pnx_fcw, xi_fr(pnx_fcw, d1 * arg_0x10) - (XI_GLOBAL(double, 0x1032a100u))));
-    if ((xi_fsw(d2, (XI_GLOBAL(double, 0x1033cd90u)), (*pnx_top), 2u, in_fswx) >> 8u & 0x41u) != 0u)
+    d2 = fabs(xi_fr(pnx_fcw, xi_fr(pnx_fcw, d1 * arg_0x10) - g_1032a100));
+    if (((xi_fsw(d2, g_1033cd90, (*pnx_top), 2u, in_fswx) >> 8u) & 0x41u) != 0u)
     {
         x1 = arg_0x10;
         x0 = d1;
@@ -20,9 +19,12 @@ double d1;
     {
         x1 = arg_0x10;
         x0 = d1;
-        xi_st8(XI_PTR(unsigned char *, arg1) + (97), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, arg1) + (97)) | 0x20u));
+        arg1->f_61 = (uint8_t)(arg1->f_61 | 0x20u);
     }
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (304), (float)((float)x1));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (308), (float)((float)x0));
+    arg1->f_130 = (float)((float)x1);
+    arg1->f_134 = (float)((float)x0);
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define D3DX_png_set_gamma(a0, a1, a2, a3, a4, a5, a6, a7) D3DX_png_set_gamma((struct o_102f07cf_0 *)(uintptr_t)(a0), (a1), (a3), (a4), (a5), (a6), (a7))

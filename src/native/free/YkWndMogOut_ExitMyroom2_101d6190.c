@@ -1,31 +1,34 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101d6190 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101d6190.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndMogOut_ExitMyroom2_101d6190.h"
 #include "XiAtelBuff_MyroomOut_1008aec0.h"
 
-void YkWndMogOut_ExitMyroom2(uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+void YkWndMogOut_ExitMyroom2(uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
 {
-    uint32_t eax;
-    uintptr_t ecx;
-    uintptr_t edx;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
+uint32_t eax;
+    uint32_t ecx;
+    uint32_t edx;
     uint32_t t1;
-    uintptr_t t2;
+    uint32_t t2;
     uint32_t t3;
-    uintptr_t t4;
-    if (g_10480af0[(int32_t)((uint32_t)((int16_t)g_10485f7a.f_0_2))] == 0)
+    uint32_t t4;
+    if (xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + (uint32_t)(int16_t)(XI_GLOBAL(uint16_t, 0x10485f7au)) * 4u)) == 0u)
     {
-        eax = (uint32_t)((int16_t)g_10485f7a.f_0_2);
+        eax = (uint32_t)(int16_t)(XI_GLOBAL(uint16_t, 0x10485f7au));
         edx = in_edx;
     }
     else
     {
-        eax = (uint32_t)((int16_t)g_10485f7a.f_0_2);
-        ecx = g_10480af0[(int32_t)((uint32_t)((int16_t)g_10485f7a.f_0_2))];
-        t1 = (eax & 0xffffff00u) | g_106631dc->f_15;
+        eax = (uint32_t)(int16_t)(XI_GLOBAL(uint16_t, 0x10485f7au));
+        ecx = xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + (uint32_t)(int16_t)(XI_GLOBAL(uint16_t, 0x10485f7au)) * 4u));
+        t1 = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x106631dcu))) + (21));
         *out_eax = t1;
-        *out_edx = (uintptr_t)g_106631dc;
-        t2 = (uintptr_t)g_106631dc;
-        t3 = XiAtelBuff_MyroomOut((struct o_1008aec0_0 *)ecx, t1);
+        *out_edx = (XI_GLOBAL(uint32_t, 0x106631dcu));
+        t2 = (XI_GLOBAL(uint32_t, 0x106631dcu));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+        t3 = XiAtelBuff_MyroomOut(XI_CAST(unsigned char *, ecx), t1);
         t4 = (*out_edx);
         eax = t3;
         edx = t4;
@@ -33,6 +36,3 @@ void YkWndMogOut_ExitMyroom2(uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out
     *out_edx = edx;
     return;
 }
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndMogOut_ExitMyroom2(a0, a1, a2, a3) YkWndMogOut_ExitMyroom2((a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

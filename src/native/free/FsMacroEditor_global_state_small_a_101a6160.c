@@ -19,11 +19,13 @@ uint32_t FsMacroEditor_global_state_small_a(uint32_t arg0, uint32_t arg1, uint32
         return eax;
     }
     *out_ecx = (uintptr_t)g_10662794;
-    *out_eax = (TextInputFiles_ClearRecord6x3D_wrapper((uintptr_t)((struct o_101a6160_v6 *)(*out_ecx))), 0u);
+    *out_eax = (TextInputFiles_ClearRecord6x3D_wrapper((uintptr_t)((struct o_10077a00_v1 *)(*out_ecx))), 0u);
     *out_edx = (uint32_t)(*out_edx);
     return (uint32_t)(*out_eax);
     return eax;
 }
+
+#undef TextInputFiles_ClearRecord6x3D_wrapper
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define FsMacroEditor_global_state_small_a(a0, a1, a2, a3, a4, a5, a6, a7) FsMacroEditor_global_state_small_a((a0), (a1), (a2), (a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))

@@ -16,9 +16,9 @@ uint32_t ntGameInit_global_state_small_d(uint32_t arg1, uint32_t in_edx, uintptr
         goto L_101035e5;
     }
     eax = g_104e0af4;
-    if (((struct o_10103440_v4 *)eax)->f_438 != 0)
+    if (((struct o_10103440_v5 *)eax)->f_438 != 0)
     {
-        ecx = ((struct o_10103440_v4 *)eax)->f_438;
+        ecx = ((struct o_10103440_v5 *)eax)->f_438;
         goto L_101035c6;
     }
     return ((uint32_t)eax & 0xffffff00u) | 1u;

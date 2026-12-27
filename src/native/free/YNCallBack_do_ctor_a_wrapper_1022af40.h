@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t YNCallBack_do_ctor_a_wrapper(struct o_1019b7e0_0 *arg0, uintptr_t arg1, uint32_t arg2, struct o_1022af40_3 *arg3, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t in_edi, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx);
+uint32_t YNCallBack_do_ctor_a_wrapper(struct o_100255c0_10 *arg0, uintptr_t arg1, uint32_t arg2, struct o_1022af40_3 *arg3, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t in_edi, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define YNCallBack_do_ctor_a_wrapper(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) YNCallBack_do_ctor_a_wrapper((struct o_1019b7e0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (struct o_1022af40_3 *)(uintptr_t)(a3), (a4), (a5), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11))
+#define YNCallBack_do_ctor_a_wrapper(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a9) YNCallBack_do_ctor_a_wrapper((struct o_100255c0_10 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (struct o_1022af40_3 *)(uintptr_t)(a3), (a4), (a5), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))
 #endif

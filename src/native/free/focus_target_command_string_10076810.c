@@ -1,16 +1,16 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10076810.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10076810 */
+#define XI_TYPED
 #include "focus_target_command_string_10076810.h"
 
-void focus_target_command_string(uint32_t param_1, uint32_t *out_eax)
+void focus_target_command_string(uintptr_t param_1, uintptr_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    if (5 < param_1) {
+    if (5 < (uint32_t)param_1)
+    {
         param_1 = 0;
-      }
-      *out_eax = (uint32_t)(xi_ld32(XI_PTR(unsigned char *, 0x103579d0u + 4u * (uint32_t)(param_1)))); return;
-/* COW_LIFTED END */
+    }
+    *out_eax = g_103579d0[(int32_t)((uint32_t)param_1)];
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define focus_target_command_string(a0, a1) focus_target_command_string((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

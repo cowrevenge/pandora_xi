@@ -1,30 +1,43 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1031a01c.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1031a01c */
+#define XI_TYPED
 #include "free_mtterm_1031a01c_1031a01c.h"
-#include "free_mtdeletelocks_1031cfaa_1031cfaa.h"
 
-void free_mtterm_1031a01c(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: free_mtdeletelocks_1031cfaa */
+#ifdef XI_JUDGE32
+#include "free_mtdeletelocks_1031cfaa_1031cfaa.h"
+#ifdef XI_STACK
+#define free_mtdeletelocks_1031cfaa(sp, a0, a1, a2, a3, a5, a6, a7) (free_mtdeletelocks_1031cfaa)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7))
+#else
+#define free_mtdeletelocks_1031cfaa(sp, a0, a1, a2, a3, a5, a6, a7) (free_mtdeletelocks_1031cfaa)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7))
+#endif
+#else
+extern void free_mtdeletelocks_1031cfaa(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#define free_mtdeletelocks_1031cfaa(sp, ...) (free_mtdeletelocks_1031cfaa)(__VA_ARGS__)
+#endif
+void free_mtterm_1031a01c(void *self, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t eax;
     uint32_t ecx;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
-    (free_mtdeletelocks_1031cfaa((unsigned char *)(uintptr_t)(uintptr_t)(self), 0u, in_edx, 0u, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
-    t1 = (*out_ecx);
-    t2 = (*out_edx);
-    if ((XI_GLOBAL(uint32_t, 0x103d0900u)) != 0xffffffffu)
+    (free_mtdeletelocks_1031cfaa(-4, (uintptr_t)self, 0u, in_edx, 0u, &pnx_callee_eax, out_ecx, out_edx), (uint32_t)pnx_callee_eax);
+    t1 = (uint32_t)(*out_ecx);
+    t2 = (uint32_t)(*out_edx);
+    if (g_103d0900 != 0xffffffffu)
     {
-        eax = (XI_GLOBAL(uint32_t, 0x103d0900u));
+        eax = g_103d0900;
         ecx = t1;
         edx = t2;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x103290c8u))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(eax));
-        XI_GLOBAL(uint32_t, 0x103d0900u) = (uint32_t)(0xffffffffu);
-;
+        XI_CALL_AT(0, (uintptr_t)g_103290c8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)eax);
+        g_103d0900 = 0xffffffffu;
     }
     return;
 }
+
+#undef free_mtdeletelocks_1031cfaa
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define free_mtterm_1031a01c(a0, a1, a2, a3, a4) (XI_SP(a2) free_mtterm_1031a01c((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

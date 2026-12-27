@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "Acter_IsBytes1FFBothIn89NotEqual_1008e8d0.h"
 
-uint32_t Acter_IsBytes1FFBothIn89NotEqual(uintptr_t self, struct o_1008e8d0_1 *arg1, uintptr_t in_eax)
+uint32_t Acter_IsBytes1FFBothIn89NotEqual(uintptr_t self, struct o_1008e8d0_0 *arg1, uintptr_t in_eax)
 {
     uint32_t eax;
     uint32_t ecx;
@@ -57,4 +57,4 @@ L_1008e913:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Acter_IsBytes1FFBothIn89NotEqual(a0, a1, a2) Acter_IsBytes1FFBothIn89NotEqual((uintptr_t)(uintptr_t)(a0), (struct o_1008e8d0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2))
+#define Acter_IsBytes1FFBothIn89NotEqual(a0, a1, a2) Acter_IsBytes1FFBothIn89NotEqual((uintptr_t)(uintptr_t)(a0), (struct o_1008e8d0_0 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2))

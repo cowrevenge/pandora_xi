@@ -2,10 +2,10 @@
 #define XI_TYPED
 #include "SqmdModel_ItemKindName_1027a1e0.h"
 
-void SqmdModel_ItemKindName(uint32_t param_1, uintptr_t *out_eax)
+void SqmdModel_ItemKindName(uintptr_t param_1, uintptr_t *out_eax)
 {
     *out_eax = param_1;
-    switch (param_1)
+    switch ((uint32_t)param_1)
     {
         case 0:
             *out_eax = (uintptr_t)(&g_103b3ee4);
@@ -32,4 +32,4 @@ void SqmdModel_ItemKindName(uint32_t param_1, uintptr_t *out_eax)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqmdModel_ItemKindName(a0, a1) SqmdModel_ItemKindName((a0), (uintptr_t *)(uintptr_t)(a1))
+#define SqmdModel_ItemKindName(a0, a1) SqmdModel_ItemKindName((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

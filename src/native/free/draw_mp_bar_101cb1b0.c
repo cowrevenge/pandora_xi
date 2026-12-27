@@ -1,20 +1,27 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101cb1b0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101cb1b0 */
+#define XI_TYPED
 #include "draw_mp_bar_101cb1b0.h"
 #include "YkCommon_draw_gauge_101cb000.h"
-#include "get_font_by_index_101c8c30.h"
 
-void draw_mp_bar(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: get_font_by_index */
+#ifdef XI_JUDGE32
+#include "get_font_by_index_101c8c30.h"
+#define get_font_by_index(a0, a1) (get_font_by_index)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1))
+#else
+extern void get_font_by_index(uintptr_t, uintptr_t *);
+#endif
+void draw_mp_bar(uintptr_t param_1, uintptr_t param_2, uintptr_t param_3, uintptr_t param_4, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t piVar1;
-    piVar1 = (uint32_t)(get_font_by_index(1u, &pnx_callee_eax), pnx_callee_eax);
-      (YkCommon_draw_gauge(param_1, param_2, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, piVar1) + (0))) + (392)), xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, piVar1) + (0))) + (156)), param_3, param_4, (pnx_esp - 0x1cu), &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
-      return;
-/* COW_LIFTED END */
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    struct o_n8854 **piVar1;
+    piVar1 = (get_font_by_index(1u, &pnx_callee_eax), ((struct o_n8854 **)pnx_callee_eax));
+    ((XI_AT(-28) YkCommon_draw_gauge(param_1, param_2, (*piVar1)->f_188, (*piVar1)->f_9c, param_3, (struct x_menu_conf1 *)param_4, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), pnx_callee_eax);
+    return;
 }
+
+#undef get_font_by_index
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define draw_mp_bar(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a5) draw_mp_bar((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

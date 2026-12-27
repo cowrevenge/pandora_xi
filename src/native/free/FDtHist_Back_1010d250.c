@@ -35,9 +35,9 @@ void FDtHist_Back(struct o_1010d250_0 *param_1, uintptr_t *out_eax)
     L_1010d295:;
         param_1->f_48 = (uint16_t)0;
         param_1->f_46 = (uint16_t)0;
-        if (((struct o_10019030_0 *)pcVar4) != 0)
+        if (((struct o_1000f790_v127 *)pcVar4) != 0)
         {
-            *out_eax = ((struct o_10019030_0 *)pcVar4)->f_4;
+            *out_eax = ((struct o_1000f790_v127 *)pcVar4)->f_4;
             return;
         }
     }

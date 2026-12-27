@@ -5,6 +5,7 @@
 
 uint32_t SendReq_Post_Delivery_Control(uint32_t arg1, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
+    XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_edx = 0u;
     uint32_t eax;
@@ -25,7 +26,7 @@ uint32_t SendReq_Post_Delivery_Control(uint32_t arg1, uintptr_t *out_eax, uintpt
     }
 L_100f7fbc:;
     *out_eax = arg1;
-    t1 = wng_print(((void *)(*out_ecx)), arg1, 0xffffffffu, 0xffffffffu, 0xffffffffu, 0u, &pnx_callee_eax, out_ecx, &pnx_callee_edx);
+    t1 = (XI_AT(-20) wng_print(((void *)(*out_ecx)), arg1, 0xffffffffu, 0xffffffffu, 0xffffffffu, 0u, &pnx_callee_eax, out_ecx, &pnx_callee_edx));
     if (t1 != 0)
     {
         eax = ((uint32_t)t1 & 0xffffff00u) | 1u;
@@ -47,4 +48,4 @@ L_100f7fb8:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SendReq_Post_Delivery_Control(a0, a1, a2, a3) SendReq_Post_Delivery_Control((a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))
+#define SendReq_Post_Delivery_Control(a0, a1, a2, a3) (XI_SP(a1) SendReq_Post_Delivery_Control((a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))

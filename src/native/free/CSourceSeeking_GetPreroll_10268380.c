@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CSourceSeeking_GetPreroll_10268380.h"
 
-void CSourceSeeking_GetPreroll(uint32_t param_1, struct o_10022270_1 *param_2, uintptr_t *out_eax)
+void CSourceSeeking_GetPreroll(uint32_t param_1, struct o_1000da80_t3 *param_2, uintptr_t *out_eax)
 {
     if (param_2 == 0)
     {
@@ -16,4 +16,4 @@ void CSourceSeeking_GetPreroll(uint32_t param_1, struct o_10022270_1 *param_2, u
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CSourceSeeking_GetPreroll(a0, a1, a2) CSourceSeeking_GetPreroll((a0), (struct o_10022270_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))
+#define CSourceSeeking_GetPreroll(a0, a1, a2) CSourceSeeking_GetPreroll((a0), (struct o_1000da80_t3 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

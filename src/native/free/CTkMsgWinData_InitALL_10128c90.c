@@ -1,14 +1,13 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10128c90.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10128c90 */
+#define XI_TYPED
 #include "CTkMsgWinData_InitALL_10128c90.h"
 
-uint32_t CTkMsgWinData_InitALL(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t *out_edx)
+uint32_t CTkMsgWinData_InitALL(uint32_t arg4, struct o_10128c90_1 *arg1, uint32_t arg2, uint32_t arg3, uintptr_t *out_edx)
 {
-uint32_t eax;
+    uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
     uint32_t loc_4;
-
     if (arg2 == 0u)
     {
         eax = 0u;
@@ -19,16 +18,16 @@ uint32_t eax;
     {
         edx = 0u;
         loc_4 = 0u;
-L_10128cb1: ;
-        if (xi_ld32(XI_PTR(unsigned char *, arg1 + edx * 8u)) >= arg3)
+    L_10128cb1:;
+        if (arg1->a_0[(int32_t)edx].f_0 >= arg3)
         {
-            ecx = xi_ld32(XI_PTR(unsigned char *, arg1 + edx * 8u));
-            if (ecx <= arg4 + arg3)
+            ecx = arg1->a_0[(int32_t)edx].f_0;
+            if (ecx <= (arg4 + arg3))
             {
                 loc_4 = loc_4 + 1u;
             }
         }
-        if (edx + 1u < arg2)
+        if ((edx + 1u) < arg2)
         {
             edx = edx + 1u;
             goto L_10128cb1;
@@ -40,3 +39,6 @@ L_10128cb1: ;
     return eax;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkMsgWinData_InitALL(a0, a1, a2, a3, a4) CTkMsgWinData_InitALL((a0), (struct o_10128c90_1 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a4))

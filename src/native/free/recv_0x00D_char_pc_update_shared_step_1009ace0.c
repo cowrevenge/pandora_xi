@@ -4,10 +4,10 @@
 
 void recv_0x00D_char_pc_update_shared_step(struct o_1009ace0_0 *self, uint32_t arg1, uint32_t arg2)
 {
-    uint32_t t1;
+    uintptr_t t1;
     if (self->a_212[(uint16_t)arg1] != ((uint8_t)arg2))
     {
-        t1 = (self->f_12c & 0xffffff00u) | ((uint8_t)(self->f_12c | 0x80u));
+        t1 = ((uint32_t)self->f_12c & 0xffffff00u) | ((uint8_t)((uint32_t)self->f_12c | 0x80u));
         self->f_12c = t1;
         self->a_212[(uint16_t)arg1] = (uint8_t)((uint8_t)arg2);
     }

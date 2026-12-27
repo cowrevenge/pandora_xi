@@ -1,49 +1,72 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102675d0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102675d0 */
+#define XI_TYPED
 #include "CPosPassThru_GetPositions_102675d0.h"
-#include "CPosPassThru_GetPeerSeeking_10267300.h"
 
-uint32_t CPosPassThru_GetPositions(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+/* not converted yet: CPosPassThru_GetPeerSeeking */
+#ifdef XI_JUDGE32
+#include "CPosPassThru_GetPeerSeeking_10267300.h"
+#ifdef XI_STACK
+#define CPosPassThru_GetPeerSeeking(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9, a10, a11, ...) ((uintptr_t)(uint32_t)(CPosPassThru_GetPeerSeeking)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)xi_up(xi_my + (sp), (uint32_t[]){__VA_ARGS__}, sizeof((uint32_t[]){__VA_ARGS__}) / 4), (uint32_t)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11)))
+#else
+#define CPosPassThru_GetPeerSeeking(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9, a10, a11, ...) ((uintptr_t)(uint32_t)(CPosPassThru_GetPeerSeeking)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11)))
+#endif
+#else
+extern uintptr_t CPosPassThru_GetPeerSeeking(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
+#define CPosPassThru_GetPeerSeeking(sp, ...) (CPosPassThru_GetPeerSeeking)(__VA_ARGS__)
+#endif
+uintptr_t CPosPassThru_GetPositions(struct o_102675d0_0 *arg1, uint32_t arg2, uintptr_t arg3, uint32_t in_edi, uint32_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x14u;
-uint32_t eax;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
+#define a_4 (*(uintptr_t *)(uintptr_t)(xi_my + (4)))
+#else
+    uintptr_t l_14;
+    uint32_t l_10;
+    uintptr_t l_c;
+    uint32_t l_8;
+    uintptr_t l_4;
+    uintptr_t a_4;
+    a_4 = (uintptr_t)arg1;
+#endif
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t eax;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     uint32_t t4;
     uint32_t t5;
-;
-    xi_st32(pnx_sp0 + (-4), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(4))));
-    *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(4));
+    l_4 = (uintptr_t)(&a_4);
+    *out_eax = (uintptr_t)(&a_4);
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x18u);
-    t1 = CPosPassThru_GetPeerSeeking(0u, XI_CAST(unsigned char *, arg1), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), in_esi, in_edi, in_esi, (pnx_esp - 0x8u), (uint32_t)(pnx_sp0_src + (uint32_t)(4)), out_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
-    t2 = (*out_edx);
-    if ((int32_t)t1 < 0)
+    t1 = ((uint32_t)CPosPassThru_GetPeerSeeking(16, 0x0u, (uintptr_t)arg1, (uintptr_t)(&a_4), in_esi, in_edi, in_esi, (uintptr_t)(&a_4), out_eax, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)(&a_4)));
+    t2 = (uint32_t)(*out_edx);
+    if (((int32_t)t1) < 0)
     {
         eax = t1;
         edx = t2;
     }
     else
     {
-        xi_st32(pnx_sp0 + (-4), (uint32_t)(in_esi));
-        xi_st32(pnx_sp0 + (-8), (uint32_t)(in_edi));
-        xi_st32(pnx_sp0 + (-12), (uint32_t)(arg3));
-        xi_st32(pnx_sp0 + (-16), (uint32_t)(arg2));
-        xi_st32(pnx_sp0 + (-20), (uint32_t)(arg1));
+        l_4 = in_esi;
+        l_8 = in_edi;
+        l_c = arg3;
+        l_10 = arg2;
+        l_14 = (uintptr_t)arg1;
         *out_eax = arg2;
         *out_edx = arg3;
-        pnx_esp = pnx_sp0_src - 0x0u;
-        t3 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (0))) + (60))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, arg1) + (0))), (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(arg3));
-        t4 = (*out_edx);
-        xi_st32(pnx_sp0 + (-12), (uint32_t)(arg1));
+        t3 = XI_CALL_AT(0, (uintptr_t)arg1->f_0->f_3c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)arg1->f_0, (uintptr_t)arg1, (uintptr_t)arg2, (uintptr_t)arg3);
+        t4 = (uint32_t)(*out_edx);
+        l_c = (uintptr_t)arg1;
         *out_edx = t4;
-        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (0))) + (8))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, arg1) + (0))), (uint32_t)(uintptr_t)(arg1));
-        t5 = (*out_edx);
+        XI_CALL_AT(0, (uintptr_t)arg1->f_0->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)arg1->f_0, (uintptr_t)arg1);
+        t5 = (uint32_t)(*out_edx);
         eax = t3;
         edx = t5;
     }
@@ -51,3 +74,14 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x18u);
     return eax;
     return eax;
 }
+
+#undef CPosPassThru_GetPeerSeeking
+#undef a_4
+#undef l_10
+#undef l_14
+#undef l_4
+#undef l_8
+#undef l_c
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CPosPassThru_GetPositions(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)(XI_SP(a6) CPosPassThru_GetPositions((struct o_102675d0_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))))

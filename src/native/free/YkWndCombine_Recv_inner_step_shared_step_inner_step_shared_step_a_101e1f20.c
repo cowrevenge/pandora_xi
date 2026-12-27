@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "YkWndCombine_Recv_inner_step_shared_step_inner_step_shared_step_a_101e1f20.h"
 
-void YkWndCombine_Recv_inner_step_shared_step_inner_step_shared_step_a(struct o_101e1f20_v2 **param_1)
+void YkWndCombine_Recv_inner_step_shared_step_inner_step_shared_step_a(struct o_n8898 **param_1)
 {
     uintptr_t iVar1;
     if ((*param_1) != 0)
@@ -15,4 +15,4 @@ void YkWndCombine_Recv_inner_step_shared_step_inner_step_shared_step_a(struct o_
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndCombine_Recv_inner_step_shared_step_inner_step_shared_step_a(a0) YkWndCombine_Recv_inner_step_shared_step_inner_step_shared_step_a((struct o_101e1f20_v2 **)(uintptr_t)(a0))
+#define YkWndCombine_Recv_inner_step_shared_step_inner_step_shared_step_a(a0) YkWndCombine_Recv_inner_step_shared_step_inner_step_shared_step_a((struct o_n8898 **)(uintptr_t)(a0))

@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "YkWndItemCtrlPlnt_DispFilter_102074e0.h"
 
-uint32_t YkWndItemCtrlPlnt_DispFilter(struct o_101f2da0_2 *arg1, struct o_101e2a40_1 *arg2, uint32_t in_edx, uintptr_t *out_edx)
+uint32_t YkWndItemCtrlPlnt_DispFilter(struct o_101dcc50_2 *arg1, struct o_101e2a40_1 *arg2, uint32_t in_edx, uintptr_t *out_edx)
 {
     uintptr_t edx;
     if ((*arg2->f_14b4) != 0xcu)
@@ -24,4 +24,4 @@ L_10207502:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndItemCtrlPlnt_DispFilter(a0, a1, a2, a3) YkWndItemCtrlPlnt_DispFilter((struct o_101f2da0_2 *)(uintptr_t)(a0), (struct o_101e2a40_1 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a3))
+#define YkWndItemCtrlPlnt_DispFilter(a0, a1, a2, a3) YkWndItemCtrlPlnt_DispFilter((struct o_101dcc50_2 *)(uintptr_t)(a0), (struct o_101e2a40_1 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a3))

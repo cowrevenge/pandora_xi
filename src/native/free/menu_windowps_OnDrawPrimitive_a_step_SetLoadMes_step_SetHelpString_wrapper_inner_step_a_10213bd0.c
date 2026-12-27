@@ -1,35 +1,34 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10213bd0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10213bd0 */
+#define XI_TYPED
 #include "menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_SetHelpString_wrapper_inner_step_a_10213bd0.h"
 
-void menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_SetHelpString_wrapper_inner_step_a(uint32_t param_1)
+void menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_SetHelpString_wrapper_inner_step_a(struct o_10213bd0_0 *param_1)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
     short sVar1;
     short sVar2;
-    int iVar3;
-    if (xi_ld8(XI_PTR(unsigned char *, param_1) + (300)) != '\0') {
-        iVar3 = xi_ld32(XI_PTR(unsigned char *, param_1 + 0x10 + xi_ld32(XI_PTR(unsigned char *, param_1) + (296)) * 4));
-        if (xi_ld32(XI_PTR(unsigned char *, param_1) + (296)) == 0) {
-          xi_st16(XI_PTR(unsigned char *, param_1) + (378), (uint16_t)(0));
-          return;
+    struct o_10213bd0_v5 *iVar3;
+    if (param_1->f_12c != '\0')
+    {
+        iVar3 = param_1->a_10[(int32_t)(param_1->f_128)];
+        if (param_1->f_128 == 0)
+        {
+            param_1->f_17a = (uint16_t)0;
+            return;
         }
-        sVar1 = xi_ld16(XI_PTR(unsigned char *, iVar3) + (26));
-        sVar2 = xi_ld16(XI_PTR(unsigned char *, iVar3) + (18));
-        if ((int)(short)(xi_ld16(XI_PTR(unsigned char *, param_1) + (390)) + xi_ld16(XI_PTR(unsigned char *, param_1) + (382))) <=
-            (int)((int)(short)(sVar2 + sVar1) + (uint32_t)xi_ld16(XI_PTR(unsigned char *, param_1) + (364)))) {
-          xi_st16(XI_PTR(unsigned char *, param_1) + (378), (uint16_t)(xi_ld16(XI_PTR(unsigned char *, param_1) + (378)) +
-               ((((xi_ld16(XI_PTR(unsigned char *, param_1) + (390)) + xi_ld16(XI_PTR(unsigned char *, param_1) + (382))) -
-                 xi_ld16(XI_PTR(unsigned char *, param_1) + (364))) - sVar2) - sVar1)));
-          return;
+        sVar1 = iVar3->f_1a;
+        sVar2 = iVar3->f_12;
+        if (((int)((short)(param_1->f_186 + param_1->f_17e))) <= ((int)(((int)((short)(sVar2 + sVar1))) + ((uint32_t)param_1->f_16c))))
+        {
+            param_1->f_17a = (uint16_t)(param_1->f_17a + ((((param_1->f_186 + param_1->f_17e) - param_1->f_16c) - sVar2) - sVar1));
+            return;
         }
-        if ((int)sVar2 < (int)((uint32_t)xi_ld16(XI_PTR(unsigned char *, param_1) + (346)) + (int)xi_ld16(XI_PTR(unsigned char *, param_1) + (382)))) {
-          xi_st16(XI_PTR(unsigned char *, param_1) + (378), (uint16_t)(xi_ld16(XI_PTR(unsigned char *, param_1) + (378)) +
-               (xi_ld16(XI_PTR(unsigned char *, param_1) + (346)) - sVar2) + xi_ld16(XI_PTR(unsigned char *, param_1) + (382))));
+        if (((int)sVar2) < ((int)(((uint32_t)param_1->f_15a) + ((int)param_1->f_17e))))
+        {
+            param_1->f_17a = (uint16_t)((param_1->f_17a + (param_1->f_15a - sVar2)) + param_1->f_17e);
         }
-      }
-      return;
-/* COW_LIFTED END */
+    }
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_SetHelpString_wrapper_inner_step_a(a0) menu_windowps_OnDrawPrimitive_a_step_SetLoadMes_step_SetHelpString_wrapper_inner_step_a((struct o_10213bd0_0 *)(uintptr_t)(a0))

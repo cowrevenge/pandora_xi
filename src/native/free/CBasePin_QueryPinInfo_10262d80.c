@@ -1,66 +1,72 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10262d80.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10262d80 */
+#define XI_TYPED
 #include "CBasePin_QueryPinInfo_10262d80.h"
 #include "wide_string_copy_bounded_102660b0.h"
 
-uint32_t CBasePin_QueryPinInfo(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t CBasePin_QueryPinInfo(void *self, struct o_10262d80_1 *arg1, struct o_10262d80_2 *arg2, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
+    XI_ENTER
+    uintptr_t eax;
+    void *ecx;
     uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
+    struct o_1000f790_v127 *t1;
+    void *t2;
     uint32_t t3;
-    uint32_t t4;
+    uintptr_t t4;
     uint32_t t5;
     uint32_t t6;
-    if (arg2 != 0u) goto L_10262d92;
+    if (arg2 != 0)
+    {
+        goto L_10262d92;
+    }
     return 0x80004003u;
-L_10262d92: ;
-    if (xi_ld32(XI_PTR(unsigned char *, arg1) + (28)) == 0u)
+L_10262d92:;
+    if (arg1->f_1c == 0)
     {
         eax = 0u;
     }
     else
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (28));
-        eax = eax + 0xcu;
+        eax = (uintptr_t)arg1->f_1c;
+        eax = (uint32_t)eax + 0xcu;
     }
-    xi_st32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)(eax));
-    if (xi_ld32(XI_PTR(unsigned char *, arg1) + (28)) == 0u)
+    arg2->f_0 = (uint32_t)eax;
+    if (arg1->f_1c == 0)
     {
-    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
+        ecx = self;
         edx = in_edx;
     }
     else
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (28));
+        eax = (uintptr_t)arg1->f_1c;
         *out_edx = in_edx;
-        t1 = xi_ld32(XI_PTR(unsigned char *, eax) + (12));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (4))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t1), (uint32_t)(uintptr_t)(eax + 0xcu));
-        t2 = (*out_ecx);
-        t3 = (*out_edx);
+        t1 = ((struct o_10261800_v116 *)eax)->f_c;
+        XI_CALL_AT(0, (uintptr_t)t1->f_4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t1, (uintptr_t)(&((struct o_10261800_v116 *)eax)->f_c));
+        t2 = ((void *)(*out_ecx));
+        t3 = (uint32_t)(*out_edx);
         ecx = t2;
         edx = t3;
     }
-    if (xi_ld32(XI_PTR(unsigned char *, arg1) + (8)) == 0u) goto L_10262ddb;
-    eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (8));
-    *out_edx = arg2 + 8u;
-    pnx_esp = pnx_sp0_src - 0x8u;
-    wide_string_copy_bounded(XI_CAST(unsigned char *, ecx), arg2 + 8u, eax, 0x80u);
+    if (arg1->f_8 == 0)
+    {
+        goto L_10262ddb;
+    }
+    eax = (uintptr_t)arg1->f_8;
+    *out_edx = (uintptr_t)(&arg2->f_8);
+    wide_string_copy_bounded((uintptr_t)ecx, (struct o_10065250_v108 *)(&arg2->f_8), ((struct o_10065250_v108 *)eax), 0x80u);
     t4 = (*out_edx);
-    t5 = xi_ld32(XI_PTR(unsigned char *, arg1) + (16));
-    xi_st32(XI_PTR(unsigned char *, arg2) + (4), (uint32_t)(t5));
+    t5 = arg1->f_10;
+    arg2->f_4 = t5;
     *out_edx = t4;
     return 0u;
-L_10262ddb: ;
-    xi_st16(XI_PTR(unsigned char *, arg2) + (8), (uint16_t)(0u));
-    t6 = xi_ld32(XI_PTR(unsigned char *, arg1) + (16));
-    xi_st32(XI_PTR(unsigned char *, arg2) + (4), (uint32_t)(t6));
+L_10262ddb:;
+    arg2->f_8 = (uint16_t)0u;
+    t6 = arg1->f_10;
+    arg2->f_4 = t6;
     *out_edx = edx;
     return 0u;
-    return eax;
+    return (uint32_t)eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CBasePin_QueryPinInfo(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a4) CBasePin_QueryPinInfo((void *)(uintptr_t)(a0), (struct o_10262d80_1 *)(uintptr_t)(a1), (struct o_10262d80_2 *)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

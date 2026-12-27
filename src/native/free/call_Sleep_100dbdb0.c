@@ -4,6 +4,7 @@
 
 uint32_t call_Sleep(void *self, uint32_t arg1, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t eax;
     uintptr_t t1;
     uint32_t t2;
@@ -16,7 +17,7 @@ uint32_t call_Sleep(void *self, uint32_t arg1, uint32_t in_edx, uintptr_t *out_e
 L_100dbdbc:;
     *out_eax = arg1;
     *out_edx = in_edx;
-    t1 = XI_CALL((uintptr_t)g_103290f8, 0x10u, (uintptr_t)arg1, (uintptr_t)self, (uintptr_t)in_edx, 1u, (uintptr_t)arg1);
+    t1 = XI_CALL_AT(0, (uintptr_t)g_103290f8, 0x10u, (uintptr_t)arg1, (uintptr_t)self, (uintptr_t)in_edx, 1u, (uintptr_t)arg1);
     t2 = (uint32_t)(*out_edx);
     *out_edx = t2;
     return ((uint32_t)t1 & 0xffffff00u) | ((struct o_100dbc70_v6 *)g_10492db4)->f_2ee1;
@@ -24,4 +25,4 @@ L_100dbdbc:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define call_Sleep(a0, a1, a2, a3, a4, a5) call_Sleep((void *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))
+#define call_Sleep(a0, a1, a2, a3, a4, a5) (XI_SP(a3) call_Sleep((void *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

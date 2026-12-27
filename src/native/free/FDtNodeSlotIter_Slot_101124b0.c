@@ -5,7 +5,7 @@
 void FDtNodeSlotIter_Slot(struct o_101124b0_0 *param_1, uintptr_t *out_eax)
 {
     uintptr_t puVar1;
-    if (((((int8_t)param_1->f_5) == '\0') || (puVar1 = (uintptr_t)param_1->f_10, ((struct o_10112420_v1 *)puVar1)->f_4 == 0)) || (((struct o_101124b0_v1 *)puVar1)->f_8 == 0))
+    if (((((int8_t)param_1->f_5) == '\0') || (puVar1 = (uintptr_t)param_1->f_10, ((struct o_101124b0_v0 *)puVar1)->f_4 == 0)) || (((struct o_101124b0_v1 *)puVar1)->f_8 == 0))
     {
         *out_eax = 0;
         return;

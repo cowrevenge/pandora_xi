@@ -1,101 +1,130 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101a75c0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101a75c0 */
+#define XI_TYPED
 #include "macro_do_gcEquipLookStart_101a75c0.h"
-#include "CTkInspect_fn_100eb490_100eb490.h"
-#include "gcEquipLookNext_100e52c0.h"
-#include "gcEquipLookStart_100e5290.h"
 #include "macro_set_default_name_shared_step_101a74f0.h"
 
-void macro_do_gcEquipLookStart(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: gcEquipLookStart */
+#ifdef XI_JUDGE32
+#include "gcEquipLookStart_100e5290.h"
+#ifdef XI_STACK
+#define gcEquipLookStart(sp, a0, a2) ((uintptr_t)(uint32_t)(gcEquipLookStart)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a2)))
+#else
+#define gcEquipLookStart(sp, a0, a2) ((uintptr_t)(uint32_t)(gcEquipLookStart)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a2)))
+#endif
+#else
+extern uintptr_t gcEquipLookStart(uintptr_t, uintptr_t *);
+#define gcEquipLookStart(sp, ...) (gcEquipLookStart)(__VA_ARGS__)
+#endif
+/* not converted yet: gcEquipLookNext */
+#ifdef XI_JUDGE32
+#include "gcEquipLookNext_100e52c0.h"
+#define gcEquipLookNext(a0) (gcEquipLookNext)((uint32_t *)(uintptr_t)(a0))
+#else
+extern void gcEquipLookNext(uintptr_t *);
+#endif
+/* not converted yet: CTkInspect_fn_100eb490 */
+#ifdef XI_JUDGE32
+#include "CTkInspect_fn_100eb490_100eb490.h"
+#define CTkInspect_fn_100eb490(a0, a1, a2) ((uintptr_t)(uint32_t)(CTkInspect_fn_100eb490)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2)))
+#else
+extern uintptr_t CTkInspect_fn_100eb490(uintptr_t, uintptr_t, uintptr_t *);
+#endif
+void macro_do_gcEquipLookStart(void *self, struct o_101a75c0_1 *arg1, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    XI_ENTER
+    uintptr_t eax;
     uint32_t ebp;
     uint32_t ecx;
-    uint32_t edx;
-    uint32_t esi;
+    uintptr_t edx;
+    uintptr_t esi;
     uint32_t t1;
     uint32_t t10;
-    uint32_t t11;
-    uint32_t t12;
-    uint32_t t13;
+    uintptr_t t11;
+    uintptr_t t12;
+    uint16_t *t13;
     uint32_t t14;
-    uint32_t t15;
+    uintptr_t t15;
     uint32_t t16;
     uint32_t t17;
-    uint32_t t18;
-    uint32_t t19;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
+    struct o_10067160_1 *t18;
+    uintptr_t t19;
+    uintptr_t t2;
+    uintptr_t t3;
+    struct o_10067160_1 *t4;
+    uintptr_t t5;
     uint32_t t6;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    if (arg1 != 0u)
+    if (arg1 != 0)
     {
-        *out_eax = arg1 + 0x10u;
-        *out_ecx = (uint32_t)(uintptr_t)(self);
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t1 = (macro_set_default_name_shared_step(arg1 + 0x10u, 2u, in_edx, (pnx_esp - 0xcu), 2u), 0u);
+        *out_eax = (uintptr_t)(&arg1->a_10[0]);
+        *out_ecx = (uintptr_t)self;
+        t1 = (macro_set_default_name_shared_step((uintptr_t)(&arg1->a_10[0]), 2u, in_edx, 2u), 0u);
         t2 = (*out_ecx);
         t3 = (*out_edx);
         *out_edx = t3;
-        t4 = gcEquipLookStart(edx, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax));
+        t4 = ((struct o_10067160_1 *)gcEquipLookStart(-4, edx, out_eax));
         t5 = (*out_edx);
         edx = t5;
         ebp = 0u;
-        esi = t4;
-L_101a75e2: ;
-        if (esi == 0u) goto L_101a7647;
-        t6 = xi_ld8(XI_PTR(unsigned char *, arg1 + xi_ld32(XI_PTR(unsigned char *, esi) + (0)) * 4u + 0x10u));
-        xi_st8(XI_PTR(unsigned char *, arg1 + xi_ld32(XI_PTR(unsigned char *, esi) + (0)) * 4u + 0x10u), (uint8_t)((t6 & 0xfdu) | 1u));
-        t7 = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
-        t8 = xi_ld8(XI_PTR(unsigned char *, arg1 + xi_ld32(XI_PTR(unsigned char *, esi) + (0)) * 4u + 0x10u));
-        t9 = xi_ld8(XI_PTR(unsigned char *, esi) + (5));
-        xi_st8(XI_PTR(unsigned char *, arg1 + t7 * 4u + 0x10u), (uint8_t)((uint8_t)((t8 & 3u) ^ t9 << 2u)));
-        t10 = xi_ld8(XI_PTR(unsigned char *, esi) + (4));
-        xi_st8(XI_PTR(unsigned char *, arg1 + xi_ld32(XI_PTR(unsigned char *, esi) + (0)) * 4u + 0x11u), (uint8_t)((uint8_t)t10));
-        t11 = (edx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, esi) + (4));
-        t12 = xi_ld8(XI_PTR(unsigned char *, esi) + (5));
-        *out_eax = t12;
-        *out_ecx = (arg1 + t7 * 4u + 0x10u & 0xffffff00u) | t10;
-        *out_edx = t11;
-        pnx_esp = pnx_sp0_src - 0xcu;
-        t13 = CTkInspect_fn_100eb490(t12, t11, (uint32_t *)(uintptr_t)(out_edx));
-        t14 = (*out_ecx);
-        t15 = (*out_edx);
-        if (t13 == 0u)
+        esi = (uintptr_t)t4;
+    L_101a75e2:;
+        if (((struct o_101303e0_v4 *)esi) == 0)
         {
-            eax = t13;
+            goto L_101a7647;
+        }
+        t6 = arg1->a_10[(int32_t)(((struct o_101303e0_v4 *)esi)->f_0)].f_0;
+        arg1->a_10[(int32_t)(((struct o_101303e0_v4 *)esi)->f_0)].f_0 = (uint8_t)((t6 & 0xfdu) | 1u);
+        t7 = ((struct o_101303e0_v4 *)esi)->f_0;
+        t8 = arg1->a_10[(int32_t)(((struct o_101303e0_v4 *)esi)->f_0)].f_0;
+        t9 = ((struct o_101303e0_v4 *)esi)->f_5;
+        arg1->a_10[(int32_t)t7].f_0 = (uint8_t)((uint8_t)((t8 & 3u) ^ (t9 << 2u)));
+        t10 = ((struct o_101303e0_v4 *)esi)->f_4;
+        arg1->a_10[(int32_t)(((struct o_101303e0_v4 *)esi)->f_0)].f_1 = (uint8_t)((uint8_t)t10);
+        t11 = ((uint32_t)edx & 0xffffff00u) | ((struct o_101303e0_v4 *)esi)->f_4;
+        t12 = ((struct o_101303e0_v4 *)esi)->f_5;
+        *out_eax = t12;
+        *out_ecx = ((uint32_t)((uintptr_t)(&arg1->a_10[(int32_t)t7]) & 0xffffff00u)) | t10;
+        *out_edx = t11;
+        t13 = ((uint16_t *)CTkInspect_fn_100eb490(t12, t11, out_edx));
+        t14 = (uint32_t)(*out_ecx);
+        t15 = (*out_edx);
+        if (t13 == 0)
+        {
+            eax = (uintptr_t)t13;
             ecx = t14;
             edx = t15;
         }
         else
         {
-            eax = t13;
+            eax = (uintptr_t)t13;
             edx = t15;
-            t16 = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
-            t17 = xi_ld16(XI_PTR(unsigned char *, eax) + (0));
-            xi_st16(XI_PTR(unsigned char *, arg1 + t16 * 4u + 0x12u), (uint16_t)((uint16_t)t17));
+            t16 = ((struct o_101303e0_v4 *)esi)->f_0;
+            t17 = *((uint16_t *)eax);
+            arg1->a_10[(int32_t)t16].f_2 = (uint16_t)((uint16_t)t17);
             ecx = t16;
-            edx = (edx & 0xffff0000u) | t17;
+            edx = ((uint32_t)edx & 0xffff0000u) | t17;
         }
         *out_eax = eax;
         *out_edx = edx;
-        pnx_esp = pnx_sp0_src - 0xcu;
-        t18 = (gcEquipLookNext((uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t18 = (gcEquipLookNext(out_eax), (struct o_10067160_1 *)0);
         t19 = (*out_edx);
-        if ((int32_t)(ebp + 1u) < 16)
+        if (((int32_t)(ebp + 1u)) < 16)
         {
             edx = t19;
             ebp = ebp + 1u;
-            esi = t18;
+            esi = (uintptr_t)t18;
             goto L_101a75e2;
         }
     }
-L_101a7647: ;
+L_101a7647:;
     return;
 }
+
+#undef gcEquipLookStart
+#undef gcEquipLookNext
+#undef CTkInspect_fn_100eb490
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define macro_do_gcEquipLookStart(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a3) macro_do_gcEquipLookStart((void *)(uintptr_t)(a0), (struct o_101a75c0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

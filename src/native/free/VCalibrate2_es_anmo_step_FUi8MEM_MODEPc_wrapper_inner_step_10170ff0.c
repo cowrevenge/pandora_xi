@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "VCalibrate2_es_anmo_step_FUi8MEM_MODEPc_wrapper_inner_step_10170ff0.h"
 
-void VCalibrate2_es_anmo_step_FUi8MEM_MODEPc_wrapper_inner_step(struct o_10170ff0_0 *param_1, uint32_t in_ecx, uintptr_t *out_eax)
+void VCalibrate2_es_anmo_step_FUi8MEM_MODEPc_wrapper_inner_step(struct o_10170ff0_0 *param_1, uintptr_t in_ecx, uintptr_t *out_eax)
 {
     *out_eax = in_ecx;
     param_1->f_0 = (uintptr_t)c_1033666c;
@@ -11,4 +11,4 @@ void VCalibrate2_es_anmo_step_FUi8MEM_MODEPc_wrapper_inner_step(struct o_10170ff
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define VCalibrate2_es_anmo_step_FUi8MEM_MODEPc_wrapper_inner_step(a0, a1, a2) VCalibrate2_es_anmo_step_FUi8MEM_MODEPc_wrapper_inner_step((struct o_10170ff0_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2))
+#define VCalibrate2_es_anmo_step_FUi8MEM_MODEPc_wrapper_inner_step(a0, a1, a2) VCalibrate2_es_anmo_step_FUi8MEM_MODEPc_wrapper_inner_step((struct o_10170ff0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

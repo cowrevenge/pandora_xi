@@ -40,5 +40,7 @@ L_100fd645:;
     return (uint32_t)eax;
 }
 
+#undef gcZoneSendQueSearch
+
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define send_0x11A(a0, a1, a2, a3, a4, a5) send_0x11A((void *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

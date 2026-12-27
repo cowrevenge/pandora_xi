@@ -29,12 +29,14 @@ for e in es:                                                     # a method's ob
         for pn,ty in UN[e].params:
             m=re.match(r'^struct (\w+) ?\*$',ty)
             if m and not pn.startswith(('pnx_','out_')): C.CLSP.append((m.group(1),e,pn))
-BAN={}
+BAN={}; WHY={}                                           # WHY: the reasons of every round, a later round only sees what is left
 def write_all():
     global live,no,out,why,GE
-    Gn.HINT.clear(); Gn.LAY.clear(); C.EXT.clear(); Gn.SIM.clear(); Gn.CYC.clear(); Gn.ALI.clear(); Gn.MARK.clear(); Gn.SAME.clear(); Gn.PT.clear(); Gn.CONF.clear(); Gn.hints(live); why={}; live=set(live)-set(BAN)
+    Gn.HINT.clear(); Gn.LAY.clear(); C.EXT.clear(); Gn.SIM.clear(); Gn.CYC.clear(); Gn.ALI.clear(); Gn.MARK.clear(); Gn.SAME.clear(); Gn.PT.clear(); Gn.PTS.clear(); Gn.GRC.clear(); Gn.INNER.clear(); Gn.CONF.clear(); Gn.hints(live); why={}; live=set(live)-set(BAN)
     n=Gn.taint(); print('  %d views left out'%n,flush=True)
     def one(e):
+        if e in Gn.BLAME: raise No('seen in two ways that do not agree')
+        if any(C.isout(UN[e],i) and '*'+pn not in UN[e].track for i,(pn,_t) in enumerate(UN[e].params)): raise No('an out cell it hands on')
         g=Gn.Gen(UN[e]); b=g.body(); sg=Gn.sig(UN[e]); return sg[0],b,Gn.door(UN[e]),sorted(g.calls),g
     t=time.time(); out={}
     for e in sorted(live):                                   # what one unit becomes does not depend on the others
@@ -44,15 +46,21 @@ def write_all():
             why[e]='bug %s %s'%(type(x).__name__,str(x)[:60])
             if 'TB' in globals() and why[e] not in TB: import traceback; TB[why[e]]=e+' '+traceback.format_exc()[-900:]
     print('  could be written: %d of %d (%.0f s)'%(len(out),len(live),time.time()-t),flush=True)
-    for _r in range(30):                                     # a call goes to the converted callee or to the unit as it is now
-        Gn.TYPED=set(out); n=len(out); Gn.STR.clear(); Gn.GL.clear(); Gn.CODE.clear(); Gn.OPQ.clear(); Gn.MARK.clear(); GE={}
-        for e in sorted(out):
-            try: r_=one(e); out[e]=r_[:4]; GE[e]=r_[4]
-            except No as x: why[e]=str(x); del out[e]
+    while 1:                                                 # a call goes to the converted callee or to the unit as it is now
+        Gn.STR.clear(); Gn.GL.clear(); Gn.CODE.clear(); Gn.OPQ.clear(); Gn.MARK.clear(); GE={}; todo=sorted(out); n=len(out)
+        while todo:
+            Gn.TYPED=set(out); gone=set()
+            for e in todo:
+                if e not in out: continue
+                try: r_=one(e); out[e]=r_[:4]; GE[e]=r_[4]
+                except No as x: why[e]=str(x); del out[e]; GE.pop(e,None); gone.add(e)
+            todo=sorted(e for e in out if e not in GE or gone & set(GE[e].calls)) if gone else []
         if len(out)==n: break
     Gn.TYPED=None
     live=set(out)
+    WHY.update(why)
     print('written',len(out),collections.Counter(re.sub(r'(?<=converted):.*','',v) for v in why.values()).most_common(30),flush=True)
+C.places()
 live,no,n=analyse([e for e in es if e in UN])
 print('read',len(live),'of',len(es),'passes',n,collections.Counter(re.sub(r'^call .*','call out of set',v) for v in no.values()).most_common(40),flush=True)
 gold=lambda e:(st.get(e)or{}).get('tier')=='gold'
@@ -73,6 +81,11 @@ def objects_h():
 #define XI_JUDGE32 1
 #endif
 #define XI_PAD(at, n) unsigned char pad_##at[n];
+#ifdef XI_JUDGE32
+#define XI_BY(n32, n64) (n32)
+#else
+#define XI_BY(n32, n64) (n64)
+#endif
 /* Byte for byte in both builds, so that every struct that is another way of seeing the same object moves the same way
    when its pointers grow. */
 #pragma pack(push, 1)
@@ -86,7 +99,33 @@ typedef void xi_code(void);          /* a function whose address is kept */
 #pragma pack(pop)
 #ifdef XI_JUDGE32
 #define XI_CALL pnx_gcall              /* a call through a stored function address */
-'''+'\n'.join(d+['#define c_%x ((xi_code *)(uintptr_t)0x%xu)'%(c,c) for c in sorted(Gn.CODE)])+'\n#else\nuintptr_t xi_call64(uintptr_t fn, uint32_t mask, uintptr_t eax, uintptr_t ecx, uintptr_t edx, unsigned n, ...);\n#define XI_CALL xi_call64\n'+'\n'.join(v+['extern xi_code *const c_%x;'%c for c in sorted(Gn.CODE)])+'\n#endif\n#endif\n'
+#ifndef XI_PROOF
+/* In the judge what is called, and what is handed on by address, lies on the game's own stack, where the original has it:
+   xi_sp is the stack pointer a function is entered with, xi_my keeps it. None of this is in the 64-bit build. */
+#define XI_STACK 1
+__declspec(selectany) uint32_t xi_sp;
+__declspec(selectany) unsigned char xi_own[0x20000];
+#define XI_ENTER uint32_t xi_my = xi_sp ? xi_sp : (uint32_t)(uintptr_t)(xi_own + 0x1f000);
+#define XI_AT(sp) xi_sp = xi_my + (sp),
+#define XI_SP(sp) xi_sp = (uint32_t)(uintptr_t)(sp),
+#define XI_CALL_AT(sp, ...) pnx_gcall_at(xi_my + (sp), __VA_ARGS__)
+static __inline uint32_t xi_up(uint32_t sp, const uint32_t *w, unsigned n)
+{
+    unsigned i;
+    for (i = 0; i < n; i++) ((uint32_t *)(uintptr_t)sp)[i + 1] = w[i];
+    return sp;
+}
+#else
+#define XI_CALL_AT(sp, ...) pnx_gcall(__VA_ARGS__)
+#endif
+#endif
+#ifndef XI_STACK
+#define XI_ENTER
+#define XI_AT(sp)
+#define XI_SP(sp)
+#endif
+#ifdef XI_JUDGE32
+'''+'\n'.join(d+['#define c_%x ((xi_code *)(uintptr_t)0x%xu)'%(c,c) for c in sorted(Gn.CODE)])+'\n#else\nuintptr_t xi_call64(uintptr_t fn, uint32_t mask, uintptr_t eax, uintptr_t ecx, uintptr_t edx, unsigned n, ...);\n#define XI_CALL xi_call64\n#define XI_CALL_AT(sp, ...) xi_call64(__VA_ARGS__)\n'+'\n'.join(v+['extern xi_code *const c_%x;'%c for c in sorted(Gn.CODE)])+'\n#endif\n#endif\n'
 def globals_c():
     v=['/* types/globals64.c - generated by tools/type64/run.py. The variables of the 64-bit build. They start at zero: the',
        '   start values that are in the image are not copied yet. In the 32-bit judge a variable is the original\'s memory. */',
@@ -108,7 +147,26 @@ def globals_c():
 def keep_old(e):
     """a unit that had nothing 32-bit in it and whose prototype does not change stays as it is"""
     return not r['units'][e] and not out[e][2] and '*' not in out[e][0].split('(',1)[1].replace('uint32_t *','').replace('double *','').replace('unsigned *','')
+def needs():
+    """units that run something on the game's stack in the judge, themselves or further down"""
+    N=set(e for e in out if GE[e].need); up={}
+    for e in out:
+        for c in GE[e].calls: up.setdefault(c,[]).append(e)
+    q=list(N)
+    while q:
+        for e in up.get(q.pop(),()):
+            if e not in N: N.add(e); q.append(e)
+    return N
+def settext(x,e,N):
+    x=x.replace('\4\n','    XI_ENTER\n' if e in N else '')
+    while 1:
+        y=re.sub(r'\x01(\w+),(-?\d+)\x02([^\x01\x02\x03]*)\x03',lambda m:'(XI_AT(%s) %s)'%(m.group(2),m.group(3)) if m.group(1) in N else m.group(3),x)
+        y=re.sub(r'\x05(a\d+)\x02([^\x01\x02\x03]*)\x03',lambda m:'(XI_SP(%s) %s)'%(m.group(1),m.group(2)) if e in N else m.group(2),y)
+        if y==x: return x
+        x=y
 def emit(root):
+    N=needs()
+    for e,(sg,b,dr,calls) in out.items(): out[e]=(sg,settext(b,e,N),settext(dr,e,N),calls)
     shutil.rmtree(D,ignore_errors=True); os.makedirs(D+'/types'); open(D+'/types/globals64.c','w').write(globals_c())
     open(D+'/types/objects64.h','w').write(objects_h())
     for e,(sg,b,dr,calls) in out.items():
@@ -119,6 +177,8 @@ def emit(root):
         inc=[os.path.basename(UN[c].path)[:-2]+'.h' for c in calls]
         c='/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_%s */\n#define XI_TYPED\n#include "%s.h"\n'%(e,stem)
         c+=''.join('#include "%s"\n'%i for i in sorted(set(inc)-{stem+'.h'}))+'\n'+''.join(Gn.pending(UN[p]) for p in sorted(GE[e].pend))+sg+'\n'+b+'\n'
+        ud=''.join('#undef %s\n'%x for x in [UN[p].name for p in sorted(GE[e].pend)]+(sorted(v[0] for v in GE[e].locs.values()) if '#ifdef XI_STACK\n#define' in b else []))
+        if ud: c+='\n'+ud
         if dr: c+='\n/* the judge\'s shim includes this file and calls it with 32-bit words */\n%s\n'%dr
         open(D+'/n/'+rel[:-2]+'.h','w').write(h); open(D+'/n/'+rel,'w').write(c)
 ND=[x[0] for x in os.walk(ROOT+'/src/native')]
@@ -159,6 +219,9 @@ def prove(e):
         b,x=cc(d+'/n/new_w.c',NN+[d+'/p']+INC64,M32+lv)
         if b is None: return e,'new x86: '+next((l for l in x.split('\n') if 'error:' in l),x[:150])[-200:]
         if norm(a)==norm(b): ok=True; break
+    if 'XI_ENTER' in out[e][1]:                                  # the judge's own way through the text
+        c,x=cc(D+'/n/'+rel,NN+[d+'/p']+INC64,[a for a in M32 if a!='-DXI_PROOF']+['-fsyntax-only'])
+        if c is None: return e,'judge: '+next((l for l in x.split('\n') if 'error:' in l),x[:150])[-200:]
     c,x=cc(D+'/n/'+rel,NN+INC64[:2],M64)
     if c is None: return e,'new x64: '+next((l for l in x.split('\n') if 'error:' in l),x[:150])[-200:]
     if ok: shutil.rmtree(d)
@@ -182,21 +245,25 @@ def keys():
             if y not in seen: seen.add(y); st_+=use[y]
         r[e]=hashlib.sha1((base+tx+OLD[e]+repr(sorted(GE[e].pend))+''.join(de[y] for y in sorted(seen))).encode()).hexdigest()
     return r
+DIFF=set()
 def close():
     """prove what is written; what fails is called as it was from now on; again until all that is left is proved"""
     global OLD,NN
+    for z in(C.EDGE,C.VED,C.CVED,C.SIG,C.LINK): z.clear()      # not needed from here on
+    import gc; gc.collect()
     cf=os.environ.get('TYPE64_PROVED') or OUT+'/proved.txt'; pr=dict(l.split() for l in open(cf)) if os.path.exists(cf) else {}
     for rnd in range(20):
         write_all()
         if len(sys.argv)>2 and __name__=='__main__': raise SystemExit
         OLD={e:Gn.oldtext(UN[e],GE[e]) for e in out}; emit(ROOT); NN=[x[0] for x in os.walk(D+'/n')]
         shutil.rmtree(TMP,ignore_errors=True); os.makedirs(TMP); t=time.time(); key=keys(); todo=[e for e in sorted(out) if key[e] not in pr]
-        bad_={e:'known' for e in out if pr.get(key[e])=='no'}; n=0
+        bad_={e:'known' for e in out if pr.get(key[e])=='no'}; n=0; DIFF.clear(); DIFF.update(e for e in out if pr.get(key[e])=='diff')
         with ThreadPoolExecutor(max(2,os.cpu_count() or 2)) as ex, open(cf,'a') as fh:
             for e,v in ex.map(prove,todo):
-                n+=1; pr[key[e]]='same' if v=='same' else 'no'; fh.write('%s %s\n'%(key[e],pr[key[e]])); fh.flush()
-                if v!='same': bad_[e]=v
-                if n%500==0: print('    %d of %d, %d not proved (%.0f s)'%(n,len(todo),len(bad_),time.time()-t),flush=True)
+                n+=1; pr[key[e]]={'same':'same','DIFFERENT CODE':'diff'}.get(v,'no'); fh.write('%s %s\n'%(key[e],pr[key[e]])); fh.flush()
+                if v=='DIFFERENT CODE': DIFF.add(e)                # it compiles, but no level gives the same bytes: the judge decides
+                elif v!='same': bad_[e]=v
+                if n%500==0: print('    %d of %d, %d left out, %d for the judge (%.0f s)'%(n,len(todo),len(bad_),len(DIFF),time.time()-t),flush=True)
         print('round %d: %d written, %d tried, %d left out (%.0f s)'%(rnd,len(out),len(todo),len(bad_),time.time()-t),flush=True)
         for v,k in collections.Counter(re.sub(r"'[^']*'|\d+",'_',re.sub(r'.*error: ','',v))[:90] for v in bad_.values()).most_common(8): print('    ',k,v)
         BAN.update(bad_)
@@ -217,7 +284,7 @@ for x in('objects64.h','globals64.c'): shutil.copy(D+'/types/'+x,OUT+'/drop/type
 json.dump({'installed':'','units':led},open(OUT+'/drop/notes/typed64.json','w'),indent=0,sort_keys=True)
 left={}
 for e in r['units']:
-    if e not in out: left[e]=BAN.get(e) and 'not proved the same: '+BAN[e][:60] or why.get(e) or no.get(e) or bad.get(e) or 'not read yet: '+' '.join(sorted(r['units'][e]))
+    if e not in out: left[e]=BAN.get(e) and 'not proved the same: '+BAN[e][:60] or WHY.get(e) or no.get(e) or bad.get(e) or 'not read yet: '+' '.join(sorted(r['units'][e]))
 open(OUT+'/drop/notes/type64_left.tsv','w').write('entry\ttier\twhy it is not converted yet\n'+''.join('%s\t%s\t%s\n'%(e,(st.get(e)or{}).get('tier') or '-',re.sub(r'\s+',' ',w)) for e,w in sorted(left.items(),key=lambda x:(x[1],x[0]))))
 print('converted %d (gold in 32-bit before: %d), kept as they were %d, left %d'%(len(ship),sum(map(gold,ship)),len(keep),len(left)))
 print(collections.Counter(re.sub(r"[:(].*|call .*",'',w).strip() for w in left.values()).most_common(25))

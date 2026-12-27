@@ -5,7 +5,7 @@
 
 void TexMgr_call_helper_indirect(uint32_t param_1, uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    (game_reset_member_indirect((struct o_100035b0_v27 *)((struct x_YmDistVumElem *)(*out_ecx))), 0u);
+    (game_reset_member_indirect((struct o_100035b0_v27 *)((struct x_YmKeyFrame *)(*out_ecx))), 0u);
     return;
 }
 

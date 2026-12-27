@@ -4,10 +4,11 @@
 
 void CBaseVideoRenderer_CBaseVideoRenderer_query_interface_adjustor_inner(void *self, uint32_t in_eax, uint32_t in_edx, uint32_t arg_0x4)
 {
+    XI_ENTER
     arg_0x4 = (uint32_t)(arg_0x4 - 4u);
-    (void)XI_CALL((uintptr_t)c_1021df40, 0xfu, (uintptr_t)in_eax, (uintptr_t)self, (uintptr_t)in_edx, 0u);
+    (void)XI_CALL_AT(0, (uintptr_t)c_1021df40, 0xfu, (uintptr_t)in_eax, (uintptr_t)self, (uintptr_t)in_edx, 0u);
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CBaseVideoRenderer_CBaseVideoRenderer_query_interface_adjustor_inner(a0, a1, a2, a3, a4) CBaseVideoRenderer_CBaseVideoRenderer_query_interface_adjustor_inner((void *)(uintptr_t)(a0), (a1), (a2), (a4))
+#define CBaseVideoRenderer_CBaseVideoRenderer_query_interface_adjustor_inner(a0, a1, a2, a3, a4) (XI_SP(a3) CBaseVideoRenderer_CBaseVideoRenderer_query_interface_adjustor_inner((void *)(uintptr_t)(a0), (a1), (a2), (a4)))

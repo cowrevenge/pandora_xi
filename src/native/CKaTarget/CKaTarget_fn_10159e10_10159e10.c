@@ -1,33 +1,25 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10159e10 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10159e10.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CKaTarget_fn_10159e10_10159e10.h"
 
-uint32_t CKaTarget_fn_10159e10(struct o_10159e10_0 *arg1, uint32_t in_eax)
+uint32_t CKaTarget_fn_10159e10(uint32_t arg1, uint32_t in_eax)
 {
-    uintptr_t eax;
-    if (arg1 != 0)
-    {
-        goto L_10159e1b;
-    }
+uint32_t eax;
+
+    if (arg1 != 0u) goto L_10159e1b;
     return in_eax & 0xffffff00u;
-L_10159e1b:;
-    if (g_10480af0[(int32_t)(arg1->f_0)] != 0)
+L_10159e1b: ;
+    if (xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + xi_ld32(XI_PTR(unsigned char *, arg1) + (0)) * 4u)) != 0u)
     {
-        eax = g_10480af0[(int32_t)(arg1->f_0)];
+        eax = xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + xi_ld32(XI_PTR(unsigned char *, arg1) + (0)) * 4u));
         goto L_10159e2b;
     }
-    eax = g_10480af0[(int32_t)(arg1->f_0)];
-    return (uint32_t)eax & 0xffffff00u;
-L_10159e2b:;
-    if (((uint32_t)((struct o_1007a440_v17 *)eax)->f_120 >> 9u) & 1u)
-    {
-        goto L_10159e3c;
-    }
-    return (uint32_t)eax & 0xffffff00u;
-L_10159e3c:;
-    return ((uint32_t)((struct o_1007a440_v17 *)eax)->f_78 & 0xffffff00u) | (((struct o_1007a440_v17 *)eax)->f_78 == arg1->f_4);
-    return (uint32_t)eax;
+    eax = xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + xi_ld32(XI_PTR(unsigned char *, arg1) + (0)) * 4u));
+    return eax & 0xffffff00u;
+L_10159e2b: ;
+    if (xi_ld32(XI_PTR(unsigned char *, eax) + (288)) >> 9u & 1u) goto L_10159e3c;
+    return eax & 0xffffff00u;
+L_10159e3c: ;
+    return (xi_ld32(XI_PTR(unsigned char *, eax) + (120)) & 0xffffff00u) | xi_ld32(XI_PTR(unsigned char *, eax) + (120)) == xi_ld32(XI_PTR(unsigned char *, arg1) + (4));
+    return eax;
 }
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define CKaTarget_fn_10159e10(a0, a1) CKaTarget_fn_10159e10((struct o_10159e10_0 *)(uintptr_t)(a0), (a1))

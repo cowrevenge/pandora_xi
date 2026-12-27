@@ -4,7 +4,7 @@
 
 void XiModelActor_XiModelActor_is_model_loaded(struct o_100c4400_0 *param_1, uintptr_t *out_eax)
 {
-    *out_eax = (uint32_t)((uint32_t)((uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (((uint32_t)(param_1->f_778 != '\0')) & 0xffu))));
+    *out_eax = (uint32_t)((uint32_t)((uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (((uint32_t)(param_1->f_778 != '\0')) & 0xffu))));
     return;
 }
 

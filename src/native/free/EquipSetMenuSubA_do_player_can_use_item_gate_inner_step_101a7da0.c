@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "EquipSetMenuSubA_do_player_can_use_item_gate_inner_step_101a7da0.h"
 
-uint32_t EquipSetMenuSubA_do_player_can_use_item_gate_inner_step(uint32_t arg1)
+uintptr_t EquipSetMenuSubA_do_player_can_use_item_gate_inner_step(uintptr_t arg1)
 {
     uint8_t l_c[9];
     uint32_t eax;
@@ -34,4 +34,4 @@ L_101a7de7:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define EquipSetMenuSubA_do_player_can_use_item_gate_inner_step(a0, a1) EquipSetMenuSubA_do_player_can_use_item_gate_inner_step((a0))
+#define EquipSetMenuSubA_do_player_can_use_item_gate_inner_step(a0, a1) ((uint32_t)(uintptr_t)EquipSetMenuSubA_do_player_can_use_item_gate_inner_step((uintptr_t)(uintptr_t)(a0)))

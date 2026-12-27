@@ -5,7 +5,7 @@
 
 void CTkDrawCtrlFrame_ctor(struct o_10119300_0 *param_1, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    (NetCellFont_ClearWords((struct o_10126320_0 *)param_1), 0u);
+    (NetCellFont_ClearWords((struct o_10024900_v209 *)param_1), 0u);
     param_1->f_0 = (uint16_t)0;
     param_1->f_1c = (uint16_t)0;
     param_1->f_1a = (uint16_t)0;

@@ -4,7 +4,7 @@
 
 void EquipSetMenu_return_true(uintptr_t *out_eax)
 {
-    *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (1 & 0xffu));
+    *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (1 & 0xffu));
     return;
 }
 

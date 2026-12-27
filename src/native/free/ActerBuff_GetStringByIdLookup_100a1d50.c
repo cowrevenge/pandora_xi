@@ -1,44 +1,33 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100a1d50 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100a1d50.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "ActerBuff_GetStringByIdLookup_100a1d50.h"
-
-/* not converted yet: MesConv */
-#ifdef XI_JUDGE32
 #include "MesConv_1008a930.h"
-#define MesConv(a0, a1) (MesConv)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1))
-#else
-extern void MesConv(uintptr_t, uintptr_t *);
-#endif
-void ActerBuff_GetStringByIdLookup(uintptr_t param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
-{
-    *out_edx = param_1;
-    *out_ecx = 0u;
-    uintptr_t puVar1;
-    uintptr_t iVar2;
-    iVar2 = 0;
-    while ((g_10480af0[(int32_t)((uint32_t)iVar2)] == 0) || (((struct o_1007a440_v17 *)g_10480af0[(int32_t)((uint32_t)iVar2)])->f_78 != param_1))
-    {
-        iVar2 = ((uint32_t)iVar2) + 1;
-        if (0x8ff < ((uint32_t)iVar2))
-        {
-            puVar1 = (MesConv(param_1, out_eax), (uint32_t)(*out_eax));
-            if (((uint32_t)puVar1) == 0x0)
-            {
-                puVar1 = (uintptr_t)(&g_103d3c84);
-            }
-            *out_eax = puVar1;
-            return;
-        }
-    }
-    iVar2 = g_10480af0[(int32_t)((uint32_t)iVar2)];
-    if (((struct o_1007a440_v17 *)iVar2)->f_210 == 0)
-    {
-        *out_eax = iVar2 + 0x7c;
-        return;
-    }
-    *out_eax = iVar2 + 0x214;
-    return;
-}
 
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define ActerBuff_GetStringByIdLookup(a0, a1, a2, a3) ActerBuff_GetStringByIdLookup((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))
+void ActerBuff_GetStringByIdLookup(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+{
+*out_edx = param_1;
+*out_ecx = 0u;
+
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+    uint32_t puVar1;
+    int iVar2;
+    iVar2 = 0;
+      while ((xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + 4u * (uint32_t)(iVar2))) == 0 || (xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + 4u * (uint32_t)(iVar2)))) + (120)) != param_1))) {
+        iVar2 = iVar2 + 1;
+        if (0x8ff < iVar2) {
+          puVar1 = (uint32_t)(MesConv(param_1, out_eax), (*out_eax));
+          if (puVar1 == (uint32_t)0x0) {
+            puVar1 = 0x103d3c84u;
+          }
+          *out_eax = (uint32_t)(puVar1); return;
+        }
+      }
+      iVar2 = xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + 4u * (uint32_t)(iVar2)));
+      if (xi_ld16(XI_PTR(unsigned char *, iVar2) + (528)) == 0) {
+        *out_eax = (uint32_t)((uint32_t)(iVar2 + 0x7c)); return;
+      }
+      *out_eax = (uint32_t)((uint32_t)(iVar2 + 0x214)); return;
+/* COW_LIFTED END */
+}

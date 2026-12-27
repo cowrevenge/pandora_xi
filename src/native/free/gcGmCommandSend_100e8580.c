@@ -18,6 +18,7 @@ extern uintptr_t fn_10312090(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr
 #endif
 uint32_t gcGmCommandSend(void *self, uintptr_t arg1, uint32_t in_df, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uint32_t af;
     uint32_t cf;
     uintptr_t eax;
@@ -88,10 +89,13 @@ L_100e8599:;
     }
     t6 = (~((uint32_t)ecx)) - 1u;
     *out_eax = (uint32_t)eax;
-    t7 = XI_CALL((uintptr_t)c_100fc4d0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)esi, (uintptr_t)6u, (uintptr_t)t6);
+    t7 = XI_CALL_AT(-8, (uintptr_t)c_100fc4d0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)esi, (uintptr_t)6u, (uintptr_t)t6);
     return ((uint32_t)t7 & 0xffffff00u) | 1u;
     return (uint32_t)eax;
 }
 
+#undef gcZoneSendQueSearch
+#undef fn_10312090
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define gcGmCommandSend(a0, a1, a2, a3, a4, a5, a6, a7) gcGmCommandSend((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))
+#define gcGmCommandSend(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a4) gcGmCommandSend((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

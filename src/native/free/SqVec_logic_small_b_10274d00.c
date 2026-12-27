@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "SqVec_logic_small_b_10274d00.h"
 
-void SqVec_logic_small_b(struct o_10274c70_2 *arg1, struct o_10274c70_2 *arg2, uint32_t in_edx, uintptr_t *out_edx)
+void SqVec_logic_small_b(struct o_10274bc0_1 *arg1, struct o_10274bc0_1 *arg2, uint32_t in_edx, uintptr_t *out_edx)
 {
     uint32_t t1;
     uint32_t t2;
@@ -18,4 +18,4 @@ void SqVec_logic_small_b(struct o_10274c70_2 *arg1, struct o_10274c70_2 *arg2, u
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqVec_logic_small_b(a0, a1, a2, a3) SqVec_logic_small_b((struct o_10274c70_2 *)(uintptr_t)(a0), (struct o_10274c70_2 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a3))
+#define SqVec_logic_small_b(a0, a1, a2, a3) SqVec_logic_small_b((struct o_10274bc0_1 *)(uintptr_t)(a0), (struct o_10274bc0_1 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a3))

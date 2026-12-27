@@ -41,5 +41,7 @@ void ConquestPointsMenuSubE_OnDrawPrimitive_shared_step(struct o_101efc00_0 *sel
     return;
 }
 
+#undef free_ftol_10311c6c
+
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define ConquestPointsMenuSubE_OnDrawPrimitive_shared_step(a0, a1, a2, a3, a4, a5, a6, a7, a8) ConquestPointsMenuSubE_OnDrawPrimitive_shared_step((struct o_101efc00_0 *)(uintptr_t)(a0), (uint16_t *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))

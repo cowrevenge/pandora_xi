@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void CIwServMenu_virtual_call_small(uint32_t pnx_entry, uint32_t arg1, struct o_10019520_0 **arg3, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx);
+void CIwServMenu_virtual_call_small(uint32_t pnx_entry, uint32_t arg1, struct o_10001cc0_1 **arg3, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define CIwServMenu_virtual_call_small(a0, a1, a2, a3, a4, a5, a6) CIwServMenu_virtual_call_small(((a0) == 0x10238be8u ? 1u : (a0) == 0x10238beau ? 2u : (a0) == 0x10238befu ? 3u : (a0) == 0x10238bfdu ? 4u : (a0) == 0x10238c0au ? 5u : 0u), (a1), (struct o_10019520_0 **)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))
+#define CIwServMenu_virtual_call_small(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a4) CIwServMenu_virtual_call_small(((a0) == 0x10238be8u ? 1u : (a0) == 0x10238beau ? 2u : (a0) == 0x10238befu ? 3u : (a0) == 0x10238bfdu ? 4u : (a0) == 0x10238c0au ? 5u : 0u), (a1), (struct o_10001cc0_1 **)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))
 #endif

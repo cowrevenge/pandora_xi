@@ -4,7 +4,7 @@
 
 void game_test_global_indirect_b(uintptr_t *out_eax)
 {
-    *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (((uint32_t)(g_1047feac == -0x7c000001)) & 0xffu));
+    *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (((uint32_t)(g_1047feac == -0x7c000001)) & 0xffu));
     return;
 }
 

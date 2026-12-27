@@ -5,7 +5,7 @@
 uintptr_t fn_10026e90(struct o_10026e90_0 *arg1, struct o_10026e90_1 *arg2, uintptr_t *out_edx)
 {
     uint32_t t1;
-    uint32_t t2;
+    uintptr_t t2;
     uintptr_t t3;
     arg1->f_0 = arg2->f_0;
     t1 = arg2->f_4;

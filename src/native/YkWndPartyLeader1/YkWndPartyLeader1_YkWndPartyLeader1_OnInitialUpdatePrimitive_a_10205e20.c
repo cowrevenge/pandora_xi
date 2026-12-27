@@ -1,57 +1,90 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10205e20.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10205e20 */
+#define XI_TYPED
 #include "YkWndPartyLeader1_YkWndPartyLeader1_OnInitialUpdatePrimitive_a_10205e20.h"
 #include "CTkMenuCtrlData_SetButtonHelpString_1011adb0.h"
 #include "CTkMenuCtrlData_set_button_state_1011ae50.h"
 #include "YkWndPartyLeader1_fn_101cc330_101cc330.h"
-#include "YkWndPartySubA_OnInitialUpdatePrimitive_10205570.h"
-#include "get_font_by_index_101c8c30.h"
 
-void YkWndPartyLeader1_YkWndPartyLeader1_OnInitialUpdatePrimitive_a(uint32_t pnx_entry, struct YkWndPartyLeader1 *self, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+/* not converted yet: get_font_by_index */
+#ifdef XI_JUDGE32
+#include "get_font_by_index_101c8c30.h"
+#define get_font_by_index(a0, a1) (get_font_by_index)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1))
+#else
+extern void get_font_by_index(uintptr_t, uintptr_t *);
+#endif
+/* not converted yet: YkWndPartySubA_OnInitialUpdatePrimitive */
+#ifdef XI_JUDGE32
+#include "YkWndPartySubA_OnInitialUpdatePrimitive_10205570.h"
+#ifdef XI_STACK
+#define YkWndPartySubA_OnInitialUpdatePrimitive(sp, a0, a1, a2, a3, a5, a6, a7, a8) (YkWndPartySubA_OnInitialUpdatePrimitive)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
+#else
+#define YkWndPartySubA_OnInitialUpdatePrimitive(sp, a0, a1, a2, a3, a5, a6, a7, a8) (YkWndPartySubA_OnInitialUpdatePrimitive)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
+#endif
+#else
+extern void YkWndPartySubA_OnInitialUpdatePrimitive(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#define YkWndPartySubA_OnInitialUpdatePrimitive(sp, ...) (YkWndPartySubA_OnInitialUpdatePrimitive)(__VA_ARGS__)
+#endif
+void YkWndPartyLeader1_YkWndPartyLeader1_OnInitialUpdatePrimitive_a(uint32_t pnx_entry, struct o_10205e20_1 *self, uintptr_t in_edx, uintptr_t in_esi, struct o_10205e20_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#else
+    uint32_t l_4;
+#endif
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
     uint32_t t1;
-    uint32_t t10;
-    uint32_t t11;
+    uintptr_t t10;
+    struct o_10205e20_v36 *t11;
     uint32_t t12;
-    uint32_t t13;
-    uint32_t t14;
-    uint32_t t15;
-    uint32_t t16;
+    uintptr_t t13;
+    uintptr_t t14;
+    uintptr_t t15;
+    uintptr_t t16;
     uint32_t t17;
-    uint32_t t18;
-    uint32_t t2;
-    uint32_t t3;
+    uintptr_t t18;
+    uintptr_t t2;
+    uintptr_t t3;
     uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
-    uint32_t t9;
-    ;
+    uintptr_t t5;
+    uintptr_t t6;
+    struct o_n8935 **t7;
+    uintptr_t t8;
+    uintptr_t t9;
     switch (pnx_entry)
     {
-    case 0x10205e31u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); self = XI_CAST(struct YkWndPartyLeader1 *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10205e31;
-    case 0x10205e68u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10205e68;
-    default: break;
+        case 1:
+            eax = (*out_eax);
+            ecx = (*out_ecx);
+            edx = (*out_edx);
+            self = machine_esi;
+            in_esi = l_4;
+            *out_esi = l_4;
+            goto E_10205e31;
+        case 2:
+            eax = (*out_eax);
+            ecx = (*out_ecx);
+            edx = (*out_edx);
+            in_esi = l_4;
+            *out_esi = l_4;
+            goto E_10205e68;
+        default:
+            break;
     }
-E_10205e20:
+E_10205e20:;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t1 = (YkWndPartySubA_OnInitialUpdatePrimitive(0u, XI_PTRP(unsigned char *, self), in_esi, in_esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t1 = (YkWndPartySubA_OnInitialUpdatePrimitive(-8, 0x0u, (uintptr_t)self, in_esi, in_esi, out_eax, out_ecx, out_edx, &pnx_callee_esi), 0u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     *out_ecx = t2;
     *out_edx = t3;
-    t4 = (YkWndPartyLeader1_fn_101cc330((uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t4 = (YkWndPartyLeader1_fn_101cc330(out_eax, out_ecx, out_edx), 0u);
     t5 = (*out_ecx);
     t6 = (*out_edx);
-    if ((uint8_t)t4 == 0u)
+    if (((uint8_t)t4) == 0u)
     {
         eax = t4;
         edx = t6;
@@ -61,31 +94,37 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
         eax = t4;
         ecx = t5;
         edx = t6;
-E_10205e31:
+    E_10205e31:;
         *out_eax = eax;
         *out_edx = edx;
-    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-        t7 = (get_font_by_index(1u, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+        t7 = (get_font_by_index(1u, out_eax), (struct o_n8935 **)0);
         t8 = (*out_edx);
-        t9 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t7) + (0))) + (1032));
-        *out_eax = xi_ld32(XI_PTR(unsigned char *, t7) + (0));
+        t9 = (*t7)->f_408;
+        *out_eax = (uintptr_t)(*t7);
         *out_edx = t8;
-        t10 = xi_ld32(XI_PTR(unsigned char *, t7) + (0));
-        t11 = ((uint32_t)(uintptr_t)self->field_0x8);
-        t12 = (CTkMenuCtrlData_set_button_state(t11, 3u, t9, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t10 = (uintptr_t)(*t7);
+        t11 = self->f_8;
+        t12 = ((XI_AT(-16) CTkMenuCtrlData_set_button_state((struct o_1011a400_0 *)t11, 3u, t9, out_eax, out_ecx, out_edx)), 0u);
         t13 = (*out_ecx);
         t14 = (*out_edx);
         *out_edx = t14;
-        t15 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 9u, 0xc2u);
+        t15 = XI_CALL_AT(-4, (uintptr_t)c_10152ef0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)9u, (uintptr_t)0xc2u);
         t16 = (*out_edx);
         *out_edx = t16;
-        t17 = (CTkMenuCtrlData_SetButtonHelpString((uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)self->field_0x8)), 3u, t15, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t17 = ((XI_AT(-16) CTkMenuCtrlData_SetButtonHelpString((struct o_1011a400_0 *)self->f_8, 3u, t15, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, out_eax, out_edx)), 0u);
         t18 = (*out_edx);
         eax = t17;
         edx = t18;
     }
-E_10205e68:
-    *out_esi = in_esi;
+E_10205e68:;
+    *out_esi = (uint32_t)in_esi;
     *out_edx = edx;
     return;
 }
+
+#undef get_font_by_index
+#undef YkWndPartySubA_OnInitialUpdatePrimitive
+#undef l_4
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndPartyLeader1_YkWndPartyLeader1_OnInitialUpdatePrimitive_a(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a5) YkWndPartyLeader1_YkWndPartyLeader1_OnInitialUpdatePrimitive_a(((a0) == 0x10205e31u ? 1u : (a0) == 0x10205e68u ? 2u : 0u), (struct o_10205e20_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (struct o_10205e20_1 *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))

@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "menu_query_fn_1014e050_1014e050.h"
 
-void menu_query_fn_1014e050(struct o_10003710_v50 *arg1, uint32_t in_df)
+void menu_query_fn_1014e050(uintptr_t *arg1, uint32_t in_df)
 {
-    uint32_t eax;
+    uintptr_t eax;
     uint32_t ecx;
     uintptr_t edi;
     edi = (uintptr_t)arg1;
@@ -12,7 +12,7 @@ void menu_query_fn_1014e050(struct o_10003710_v50 *arg1, uint32_t in_df)
     ecx = 8u;
     while (ecx)
     {
-        *((uint32_t *)edi) = eax;
+        *((uintptr_t *)edi) = eax;
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
     }
@@ -20,4 +20,4 @@ void menu_query_fn_1014e050(struct o_10003710_v50 *arg1, uint32_t in_df)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define menu_query_fn_1014e050(a0, a1) menu_query_fn_1014e050((struct o_10003710_v50 *)(uintptr_t)(a0), (a1))
+#define menu_query_fn_1014e050(a0, a1) menu_query_fn_1014e050((uintptr_t *)(uintptr_t)(a0), (a1))

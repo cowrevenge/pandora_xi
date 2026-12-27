@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "D3DXMatrixOrthoOffCenterRH_a_native_102d8765.h"
 
-uintptr_t D3DXMatrixOrthoOffCenterRH_a_native(struct o_102d8765_0 *arg1, struct o_102d8765_0 *arg2)
+uintptr_t D3DXMatrixOrthoOffCenterRH_a_native(struct o_1001d000_1 *arg1, struct o_1001d000_1 *arg2)
 {
     double d1;
     double d2;
@@ -21,4 +21,4 @@ uintptr_t D3DXMatrixOrthoOffCenterRH_a_native(struct o_102d8765_0 *arg1, struct 
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DXMatrixOrthoOffCenterRH_a_native(a0, a1) ((uint32_t)(uintptr_t)D3DXMatrixOrthoOffCenterRH_a_native((struct o_102d8765_0 *)(uintptr_t)(a0), (struct o_102d8765_0 *)(uintptr_t)(a1)))
+#define D3DXMatrixOrthoOffCenterRH_a_native(a0, a1) ((uint32_t)(uintptr_t)D3DXMatrixOrthoOffCenterRH_a_native((struct o_1001d000_1 *)(uintptr_t)(a0), (struct o_1001d000_1 *)(uintptr_t)(a1)))

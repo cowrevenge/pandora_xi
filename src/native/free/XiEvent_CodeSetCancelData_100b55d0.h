@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void XiEvent_CodeSetCancelData(struct o_100afcf0_0 *self, uint32_t in_eax);
+void XiEvent_CodeSetCancelData(struct o_100afec0_0 *self, uint32_t in_eax);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define XiEvent_CodeSetCancelData(a0, a1) XiEvent_CodeSetCancelData((struct o_100afcf0_0 *)(uintptr_t)(a0), (a1))
+#define XiEvent_CodeSetCancelData(a0, a1) XiEvent_CodeSetCancelData((struct o_100afec0_0 *)(uintptr_t)(a0), (a1))
 #endif

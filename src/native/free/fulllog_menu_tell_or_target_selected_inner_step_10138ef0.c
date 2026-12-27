@@ -1,62 +1,67 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10138ef0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10138ef0 */
+#define XI_TYPED
 #include "fulllog_menu_tell_or_target_selected_inner_step_10138ef0.h"
 
-uint32_t fulllog_menu_tell_or_target_selected_inner_step(unsigned char *self, uint32_t in_ebx)
+uint32_t fulllog_menu_tell_or_target_selected_inner_step(uintptr_t self, uintptr_t in_ebx)
 {
-uint32_t cf;
-    uint32_t eax;
-    uint32_t ebx;
-    uint32_t ecx;
+    uint32_t cf;
+    uintptr_t eax;
+    uintptr_t ebx;
+    uintptr_t ecx;
     uint32_t edx;
-    uint32_t esi;
-
-    if (xi_ld32(self + (28)) == xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (80))) + (8)))
+    uintptr_t esi;
+    if (((struct o_10138ef0_0 *)self)->f_1c == ((struct o_100057d0_v233 *)((struct o_10138ef0_0 *)self)->f_50)->f_8)
     {
-        eax = xi_ld32(self + (80));
+        eax = ((struct o_10138ef0_0 *)self)->f_50;
         goto L_10138f00;
     }
-    eax = xi_ld32(self + (80));
-    return eax & 0xffffff00u;
-L_10138f00: ;
-    if (xi_ld32(self + (32)) == xi_ld32(XI_PTR(unsigned char *, eax) + (12)))
+    eax = ((struct o_10138ef0_0 *)self)->f_50;
+    return (uint32_t)eax & 0xffffff00u;
+L_10138f00:;
+    if (((struct o_10138ef0_0 *)self)->f_20 == ((struct o_100057d0_v233 *)eax)->f_c)
     {
-        edx = xi_ld32(self + (32));
+        edx = ((struct o_10138ef0_0 *)self)->f_20;
         goto L_10138f0e;
     }
-    return eax & 0xffffff00u;
-L_10138f0e: ;
-    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
+    return (uint32_t)eax & 0xffffff00u;
+L_10138f0e:;
+    ecx = self;
     ebx = in_ebx;
     esi = eax + 0x18u;
-    eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x2cu);
-L_10138f15: ;
-    if (xi_ld8(XI_PTR(unsigned char *, eax) + (0)) != xi_ld8(XI_PTR(unsigned char *, esi) + (0)))
+    eax = self + 0x2cu;
+L_10138f15:;
+    if (((struct o_10065910_v9 *)eax)->f_0 != ((struct o_10065910_v9 *)esi)->f_0)
     {
-        cf = xi_ld8(XI_PTR(unsigned char *, eax) + (0)) < xi_ld8(XI_PTR(unsigned char *, esi) + (0));
+        cf = ((struct o_10065910_v9 *)eax)->f_0 < ((struct o_10065910_v9 *)esi)->f_0;
         goto L_10138f43;
     }
-    ecx = (ecx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, eax) + (0));
-    edx = (edx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, eax) + (0));
-    ebx = (ebx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, esi) + (0));
-    if ((uint8_t)ecx == 0u) goto L_10138f39;
-    if (xi_ld8(XI_PTR(unsigned char *, eax) + (1)) != xi_ld8(XI_PTR(unsigned char *, esi) + (1)))
+    ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_10065910_v9 *)eax)->f_0;
+    edx = (edx & 0xffffff00u) | ((struct o_10065910_v9 *)eax)->f_0;
+    ebx = ((uint32_t)ebx & 0xffffff00u) | ((struct o_10065910_v9 *)esi)->f_0;
+    if (((uint8_t)((uint32_t)ecx)) == 0u)
     {
-        cf = xi_ld8(XI_PTR(unsigned char *, eax) + (1)) < xi_ld8(XI_PTR(unsigned char *, esi) + (1));
+        goto L_10138f39;
+    }
+    if (((struct o_10065910_v9 *)eax)->f_1 != ((struct o_10065910_v9 *)esi)->f_1)
+    {
+        cf = ((struct o_10065910_v9 *)eax)->f_1 < ((struct o_10065910_v9 *)esi)->f_1;
         goto L_10138f43;
     }
-    ecx = (ecx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, eax) + (1));
-    edx = (edx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, eax) + (1));
-    ebx = (ebx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, esi) + (1));
-    if ((uint8_t)ecx != 0u)
+    ecx = (((uint32_t)ecx) & 0xffffff00u) | ((struct o_10065910_v9 *)eax)->f_1;
+    edx = (edx & 0xffffff00u) | ((struct o_10065910_v9 *)eax)->f_1;
+    ebx = (((uint32_t)ebx) & 0xffffff00u) | ((struct o_10065910_v9 *)esi)->f_1;
+    if (((uint8_t)ecx) != 0u)
     {
-        eax = eax + 2u;
-        esi = esi + 2u;
+        eax = (uintptr_t)((((struct o_10065910_v9 *)eax) + (1)));
+        esi = (uintptr_t)((((struct o_10065910_v9 *)esi) + (1)));
         goto L_10138f15;
     }
-L_10138f39: ;
+L_10138f39:;
     return 1u;
-L_10138f43: ;
-    return (-cf + 1u - cf & 0xffffff00u) | -cf + 1u == cf;
-    return eax;
+L_10138f43:;
+    return ((((-cf) + 1u) - cf) & 0xffffff00u) | (((-cf) + 1u) == cf);
+    return (uint32_t)eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define fulllog_menu_tell_or_target_selected_inner_step(a0, a1) fulllog_menu_tell_or_target_selected_inner_step((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1))

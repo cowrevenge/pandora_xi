@@ -17,13 +17,13 @@ void Mdl_global_state_small_j(uint32_t *arg1, uintptr_t *out_edx)
         eax = g_1099aedc;
         edx = 0u;
     L_1026f871:;
-        if ((((struct o_1026f860_v0 *)eax)->f_0 & 0x20u) != 0u)
+        if ((((struct o_1026f550_v0 *)eax)->f_0 & 0x20u) != 0u)
         {
             edx = edx + 1u;
         }
         if (ecx != 1u)
         {
-            eax = (uintptr_t)((((struct o_1026f860_v0 *)eax) + (1)));
+            eax = (uintptr_t)((((struct o_1026f550_v0 *)eax) + (1)));
             ecx = ecx - 1u;
             goto L_1026f871;
         }

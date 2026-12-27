@@ -14,7 +14,7 @@ void d3d_state_cache_get_transform_wrapper_wrapper(struct o_1006a420_0 *self)
         eax = self->f_ea0;
         t1 = (uintptr_t)(&self->a_710[(int32_t)((uint32_t)eax)]);
         (d3d_state_cache_get_transform_wrapper((uintptr_t)self, t1, eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
-        self->f_ea0 = self->f_ea0 + 1u;
+        self->f_ea0 = (uint32_t)((uint32_t)self->f_ea0 + 1u);
     }
     return;
 }

@@ -1,29 +1,29 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102148e0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102148e0 */
+#define XI_TYPED
 #include "game_call_helper_indirect_h_shared_step_inner_step_shared_step_102148e0.h"
 
-void game_call_helper_indirect_h_shared_step_inner_step_shared_step(uint32_t param_1, uint32_t param_2, uint32_t *out_esi)
+void game_call_helper_indirect_h_shared_step_inner_step_shared_step(struct o_102148e0_0 *param_1, uint32_t param_2, uintptr_t *out_esi)
 {
-*out_esi = 0u;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    int iVar2;
+    *out_esi = 0u;
+    struct o_10139f90_0 *iVar1;
+    uint32_t iVar2;
     uint32_t uVar3;
-    iVar1 = (int32_t)xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (8))) + (136));
-      uVar3 = (uint32_t)xi_ld16(XI_PTR(unsigned char *, param_1) + (390));
-      if (((iVar1 != 0) && (uVar3 != 0)) && (0 < param_2)) {
-        iVar2 = uVar3 - (int)(int16_t)xi_ld16(XI_PTR(unsigned char *, param_1) + (378));
-        if (param_2 <= iVar2) {
-          xi_st32(XI_PTR(unsigned char *, iVar1) + (12), (uint32_t)((int)(uVar3 * 100) / iVar2));
-          xi_st32(XI_PTR(unsigned char *, iVar1) + (20), (uint32_t)(((int16_t)xi_ld16(XI_PTR(unsigned char *, param_1) + (378)) * -100) / (int)(uVar3 - (int)(int16_t)xi_ld16(XI_PTR(unsigned char *, param_1) + (378)))));
-          return;
+    iVar1 = param_1->f_8->f_88;
+    uVar3 = (uint32_t)param_1->f_186;
+    if (((iVar1 != 0) && (uVar3 != 0)) && (0 < param_2))
+    {
+        iVar2 = uVar3 - ((int)((int16_t)param_1->f_17a));
+        if (param_2 <= iVar2)
+        {
+            iVar1->f_c = (uint32_t)(((int)(uVar3 * 100)) / iVar2);
+            iVar1->f_14 = (uint32_t)((((int16_t)param_1->f_17a) * (-100)) / ((int)(uVar3 - ((int)((int16_t)param_1->f_17a)))));
+            return;
         }
-        xi_st32(XI_PTR(unsigned char *, iVar1) + (12), (uint32_t)((int)(uVar3 * 100) / param_2));
-        xi_st32(XI_PTR(unsigned char *, iVar1) + (20), (uint32_t)(((int16_t)xi_ld16(XI_PTR(unsigned char *, param_1) + (378)) * -100) / param_2));
-      }
-      return;
-/* COW_LIFTED END */
+        iVar1->f_c = (uint32_t)(((int)(uVar3 * 100)) / param_2);
+        iVar1->f_14 = (uint32_t)((((int16_t)param_1->f_17a) * (-100)) / param_2);
+    }
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define game_call_helper_indirect_h_shared_step_inner_step_shared_step(a0, a1, a2) game_call_helper_indirect_h_shared_step_inner_step_shared_step((struct o_102148e0_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2))

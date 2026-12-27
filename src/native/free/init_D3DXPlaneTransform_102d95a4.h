@@ -4,5 +4,5 @@
 #include "objects64.h"
 uintptr_t init_D3DXPlaneTransform(uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define init_D3DXPlaneTransform(a0, a1, a2, a3) ((uint32_t)(uintptr_t)init_D3DXPlaneTransform((a1), (a2), (a3)))
+#define init_D3DXPlaneTransform(a0, a1, a2, a3) ((uint32_t)(uintptr_t)(XI_SP(a0) init_D3DXPlaneTransform((a1), (a2), (a3))))
 #endif

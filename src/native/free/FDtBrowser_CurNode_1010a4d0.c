@@ -6,7 +6,7 @@
 struct o_1010a4d0_v3 *FDtBrowser_CurNode(struct o_1010a4d0_0 *self)
 {
     uintptr_t pnx_callee_eax = 0u;
-    struct o_1010a470_3 *p = self->f_8f0;
+    uintptr_t p = self->f_8f0;
     if (p == 0)
     {
         return 0;

@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "KzObject_SetPos_10028230.h"
 
-void KzObject_SetPos(struct o_100235c0_2 *self, struct o_1001e6d0_1 *arg1, struct o_1001e6d0_1 *arg2, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
+void KzObject_SetPos(struct o_100235c0_2 *self, struct o_1001e7d0_1 *arg1, struct o_1001e7d0_1 *arg2, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
 {
     double d1;
     double d2;
@@ -18,4 +18,4 @@ void KzObject_SetPos(struct o_100235c0_2 *self, struct o_1001e6d0_1 *arg1, struc
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define KzObject_SetPos(a0, a1, a2, a3, a4, a5, a6) KzObject_SetPos((struct o_100235c0_2 *)(uintptr_t)(a0), (struct o_1001e6d0_1 *)(uintptr_t)(a1), (struct o_1001e6d0_1 *)(uintptr_t)(a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a6))
+#define KzObject_SetPos(a0, a1, a2, a3, a4, a5, a6) KzObject_SetPos((struct o_100235c0_2 *)(uintptr_t)(a0), (struct o_1001e7d0_1 *)(uintptr_t)(a1), (struct o_1001e7d0_1 *)(uintptr_t)(a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a6))

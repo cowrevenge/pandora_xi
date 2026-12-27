@@ -1,23 +1,28 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101188c0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101188c0 */
+#define XI_TYPED
 #include "CTkMenuCtrlData_CTkMenuCtrlData_forward_a_101188c0.h"
 
-void CTkMenuCtrlData_CTkMenuCtrlData_forward_a(struct CTkMenuCtrlData *self, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_edx)
+void CTkMenuCtrlData_CTkMenuCtrlData_forward_a(struct o_101188c0_0 *self, uint32_t arg_0x4, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t ecx;
+    XI_ENTER
+    struct o_1000fe50_1 **ecx;
     uint32_t t1;
-    uint32_t t2;
-    if ((self->m_pMP) == 0u) goto L_101188d4;
-    ecx = (self->m_pMP);
+    struct o_1000fe50_1 *t2;
+    if (self->f_c == 0)
+    {
+        goto L_101188d4;
+    }
+    ecx = self->f_c;
     t1 = arg_0x4;
-    t2 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
-    arg_0x4 = (uint32_t)(t1);
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    t2 = *ecx;
+    arg_0x4 = t1;
     *out_edx = t1;
-    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (32))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t2), (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(t1)); return;
+    XI_CALL_AT(0, (uintptr_t)t2->f_20, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)t2, (uintptr_t)ecx, (uintptr_t)t1);
     return;
-L_101188d4: ;
+    return;
+L_101188d4:;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkMenuCtrlData_CTkMenuCtrlData_forward_a(a0, a1, a2, a3) (XI_SP(a1) CTkMenuCtrlData_CTkMenuCtrlData_forward_a((struct o_101188c0_0 *)(uintptr_t)(a0), (a2), (uintptr_t *)(uintptr_t)(a3)))

@@ -7,7 +7,7 @@
 uint32_t DmsgText_do_IsTypeOne(void *self, struct x_menu_conf1 *arg1, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
-    uint32_t eax;
+    uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
     uint32_t t1;
@@ -38,11 +38,11 @@ uint32_t DmsgText_do_IsTypeOne(void *self, struct x_menu_conf1 *arg1, uintptr_t 
     eax = t4;
     edx = t5;
     *out_edx = edx;
-    return eax;
+    return (uint32_t)eax;
 L_1025804f:;
     *out_edx = edx;
     return 1u;
-    return eax;
+    return (uint32_t)eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

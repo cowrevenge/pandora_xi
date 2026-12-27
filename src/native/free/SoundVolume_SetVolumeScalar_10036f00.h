@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uintptr_t SoundVolume_SetVolumeScalar(struct o_10036f00_0 *self, uint32_t arg2, uint32_t arg_0x4, uintptr_t *out_edx);
+uintptr_t SoundVolume_SetVolumeScalar(struct o_10035fb0_v0 *self, uintptr_t arg2, uint32_t arg_0x4, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define SoundVolume_SetVolumeScalar(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)SoundVolume_SetVolumeScalar((struct o_10036f00_0 *)(uintptr_t)(a0), (a1), (a3), (uintptr_t *)(uintptr_t)(a4)))
+#define SoundVolume_SetVolumeScalar(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a2) SoundVolume_SetVolumeScalar((struct o_10035fb0_v0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a3), (uintptr_t *)(uintptr_t)(a4))))
 #endif

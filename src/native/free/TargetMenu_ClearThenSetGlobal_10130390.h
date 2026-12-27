@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void TargetMenu_ClearThenSetGlobal(struct o_10126320_0 *param_1, uintptr_t *out_eax, uintptr_t *out_edx);
+void TargetMenu_ClearThenSetGlobal(struct o_10024900_v209 *param_1, uintptr_t *out_eax, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define TargetMenu_ClearThenSetGlobal(a0, a1, a2) TargetMenu_ClearThenSetGlobal((struct o_10126320_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))
+#define TargetMenu_ClearThenSetGlobal(a0, a1, a2) TargetMenu_ClearThenSetGlobal((struct o_10024900_v209 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))
 #endif

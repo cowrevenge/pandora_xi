@@ -1,18 +1,20 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100ff980.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100ff980 */
+#define XI_TYPED
 #include "item_parse_augments_inner_step_d_shared_step_100ff980.h"
 
-void item_parse_augments_inner_step_d_shared_step(uint32_t arg1, uint32_t arg2, uint32_t arg3)
+void item_parse_augments_inner_step_d_shared_step(struct o_100ff920_3 *arg1, uint32_t *arg2, uint32_t *arg3)
 {
-uint32_t t1;
-
-    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, arg3) + (0)) < 5)
+    uint32_t t1;
+    if (((int32_t)(*arg3)) < 5)
     {
-        xi_st32(XI_PTR(unsigned char *, arg1 + xi_ld32(XI_PTR(unsigned char *, arg2) + (0)) * 8u), (uint32_t)(0u));
-        xi_st32(XI_PTR(unsigned char *, arg1 + xi_ld32(XI_PTR(unsigned char *, arg2) + (0)) * 8u + 4u), (uint32_t)(0u));
-        xi_st32(XI_PTR(unsigned char *, arg3) + (0), (uint32_t)(5u));
-        t1 = xi_ld32(XI_PTR(unsigned char *, arg2) + (0)) + 1u;
-        xi_st32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)(t1));
+        arg1->a_0[(int32_t)(*arg2)].f_0 = 0u;
+        arg1->a_0[(int32_t)(*arg2)].f_4 = 0u;
+        *arg3 = 5u;
+        t1 = (*arg2) + 1u;
+        *arg2 = t1;
     }
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define item_parse_augments_inner_step_d_shared_step(a0, a1, a2) item_parse_augments_inner_step_d_shared_step((struct o_100ff920_3 *)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2))

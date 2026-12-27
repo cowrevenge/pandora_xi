@@ -5,9 +5,10 @@
 
 void FDtQuestionNode_wraps_free_a(struct o_10112150_0 *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t eax;
     uint32_t edx;
-    struct o_10110e10_4 *esi;
+    struct o_1010a640_6 *esi;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
@@ -22,7 +23,7 @@ void FDtQuestionNode_wraps_free_a(struct o_10112150_0 *self, uint32_t in_edx, ui
     {
         eax = self->f_0;
         *out_eax = eax;
-        t1 = (uint32_t)operator_delete(eax, out_eax, out_ecx);
+        t1 = (uint32_t)(XI_AT(-8) operator_delete(eax, out_eax, out_ecx));
         t2 = (uint32_t)(*out_edx);
         eax = t1;
         edx = t2;
@@ -32,13 +33,13 @@ void FDtQuestionNode_wraps_free_a(struct o_10112150_0 *self, uint32_t in_edx, ui
     {
         esi = self->f_8;
         *out_eax = eax;
-        t3 = (FDtQuestionNode_wraps_free_a((struct o_10112150_0 *)esi, edx, out_eax, out_ecx, out_edx), 0u);
+        t3 = ((XI_AT(-8) FDtQuestionNode_wraps_free_a((struct o_10112150_0 *)esi, edx, out_eax, out_ecx, out_edx)), 0u);
         t4 = (*out_ecx);
         t5 = (uint32_t)(*out_edx);
-        XI_CALL((uintptr_t)c_101086b0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)esi);
+        XI_CALL_AT(-4, (uintptr_t)c_101086b0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)esi);
     }
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FDtQuestionNode_wraps_free_a(a0, a1, a2, a3, a4, a5) FDtQuestionNode_wraps_free_a((struct o_10112150_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))
+#define FDtQuestionNode_wraps_free_a(a0, a1, a2, a3, a4, a5) (XI_SP(a2) FDtQuestionNode_wraps_free_a((struct o_10112150_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

@@ -1,20 +1,24 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10057120.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10057120 */
+#define XI_TYPED
 #include "YmSchedulerTask_YmSchedulerTask_forward_to_script_value_free_owned_string_10057120.h"
 #include "script_value_free_owned_string_100683d0.h"
 
-void YmSchedulerTask_YmSchedulerTask_forward_to_script_value_free_owned_string(struct YmSchedulerTask *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src)
+void YmSchedulerTask_YmSchedulerTask_forward_to_script_value_free_owned_string(uintptr_t self, uint32_t in_eax, uint32_t in_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t ecx;
-    if (((XI_GLOBAL(uint8_t, 0x1047bcb8u)) & 2u) != 0u) goto L_1005713e;
-    ecx = ((uint32_t)(uintptr_t)(self) & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1047bcb8u));
-    XI_GLOBAL(uint8_t, 0x1047bcb8u) = (uint8_t)((uint8_t)(ecx | 2u));
-;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    script_value_free_owned_string(0x1047befcu, (in_eax & 0xffffff00u) | 2u, pnx_esp, &pnx_callee_edx); return;
-L_1005713e: ;
+    XI_ENTER
+    uintptr_t pnx_callee_edx = 0u;
+    uint32_t ecx;
+    if (((*((uint8_t *)&g_1047bc0c.p_ac)) & 2u) != 0u)
+    {
+        goto L_1005713e;
+    }
+    ecx = ((uint32_t)self & 0xffffff00u) | (*((uint8_t *)&g_1047bc0c.p_ac));
+    *((uint8_t *)&g_1047bc0c.p_ac) = (uint8_t)((uint8_t)(ecx | 2u));
+    (XI_AT(0) script_value_free_owned_string((uintptr_t)(&g_1047befc), (in_eax & 0xffffff00u) | 2u, &pnx_callee_edx));
+    return;
+L_1005713e:;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YmSchedulerTask_YmSchedulerTask_forward_to_script_value_free_owned_string(a0, a1, a2, a3) (XI_SP(a3) YmSchedulerTask_YmSchedulerTask_forward_to_script_value_free_owned_string((uintptr_t)(uintptr_t)(a0), (a1), (a2)))

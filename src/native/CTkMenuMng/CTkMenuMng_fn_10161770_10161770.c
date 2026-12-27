@@ -1,16 +1,24 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10161770.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10161770 */
+#define XI_TYPED
 #include "CTkMenuMng_fn_10161770_10161770.h"
 
-uint32_t CTkMenuMng_fn_10161770(struct CTkMenuMng *self, uint32_t arg1)
+uintptr_t CTkMenuMng_fn_10161770(struct o_10161770_0 *self, uintptr_t arg1)
 {
-uint32_t ecx;
-
-    if ((self->m_ResourceDatas) == 0u) goto L_1016178d;
-    ecx = (self->m_ResourceDatas);
-    if ((uint8_t)arg1 >= 8u) goto L_1016178d;
-    return ecx + (uint8_t)arg1 * 0x24u;
-L_1016178d: ;
+    uintptr_t ecx;
+    if (self->f_1c == 0)
+    {
+        goto L_1016178d;
+    }
+    ecx = self->f_1c;
+    if (((uint8_t)arg1) >= 8u)
+    {
+        goto L_1016178d;
+    }
+    return (uint32_t)ecx + (((uint8_t)arg1) * 0x24u);
+L_1016178d:;
     return 0u;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkMenuMng_fn_10161770(a0, a1) ((uint32_t)(uintptr_t)CTkMenuMng_fn_10161770((struct o_10161770_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1)))

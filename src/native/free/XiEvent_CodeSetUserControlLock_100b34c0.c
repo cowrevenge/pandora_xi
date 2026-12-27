@@ -1,16 +1,13 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100b34c0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100b34c0 */
+#define XI_TYPED
 #include "XiEvent_CodeSetUserControlLock_100b34c0.h"
 
-void XiEvent_CodeSetUserControlLock(uint32_t param_1)
+void XiEvent_CodeSetUserControlLock(struct o_100b34c0_0 *param_1)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    XI_GLOBAL(uint32_t, 0x10482f18u) = (uint32_t)(xi_ld8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (32)) + 1 + (uint32_t)xi_ld16(XI_PTR(unsigned char *, param_1) + (598)))));
-;
-      xi_st16(XI_PTR(unsigned char *, param_1) + (598), (uint16_t)(xi_ld16(XI_PTR(unsigned char *, param_1) + (598)) + 2));
-      return;
-/* COW_LIFTED END */
+    g_10482f18.f_0_4 = (uint32_t)param_1->f_20->a_1[(int32_t)((uint32_t)param_1->f_256)];
+    param_1->f_256 = (uint16_t)(param_1->f_256 + 2);
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiEvent_CodeSetUserControlLock(a0) XiEvent_CodeSetUserControlLock((struct o_100b34c0_0 *)(uintptr_t)(a0))

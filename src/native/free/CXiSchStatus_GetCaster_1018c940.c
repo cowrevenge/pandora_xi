@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CXiSchStatus_GetCaster_1018c940.h"
 
-struct o_1018c940_v34 *CXiSchStatus_GetCaster(uint32_t pnx_entry, struct o_1018c940_1 *self, struct o_1018c940_2 *in_eax, struct o_1018c940_3 *in_ecx, uintptr_t in_edx, uintptr_t *out_edx)
+struct o_1018c940_r *CXiSchStatus_GetCaster(uint32_t pnx_entry, struct o_1018c940_1 *self, struct o_1018c940_2 *in_eax, struct o_1018c940_3 *in_ecx, uintptr_t in_edx, uintptr_t *out_edx)
 {
     uintptr_t eax;
     uintptr_t ecx;
@@ -57,12 +57,12 @@ E_1018c947:;
     }
     eax = (uintptr_t)((struct o_1018c940_v19 *)ecx)->f_4;
 E_1018c94e:;
-    if ((*((struct o_n4689 **)eax)) == 0)
+    if ((*((struct o_n7650 **)eax)) == 0)
     {
         edx = in_edx;
         goto L_1018c975;
     }
-    eax = (uintptr_t)(*((struct o_n4689 **)eax));
+    eax = (uintptr_t)(*((struct o_n7650 **)eax));
 E_1018c954:;
     if (!((((struct o_1018c940_v25 *)eax)->f_120 >> 9u) & 1u))
     {
@@ -70,7 +70,7 @@ E_1018c954:;
         goto L_1018c975;
     }
 E_1018c962:;
-    if (((struct o_1018c940_v27 *)eax)->f_78 != ((struct o_100c3210_0 *)ecx)->f_8)
+    if (((struct o_1018c940_v27 *)eax)->f_78 != ((struct o_10063b80_v91 *)ecx)->f_8)
     {
         edx = ((struct o_1018c940_v27 *)eax)->f_78;
         goto L_1018c975;
@@ -78,12 +78,12 @@ E_1018c962:;
     edx = ((struct o_1018c940_v27 *)eax)->f_78;
 E_1018c96e:;
     *out_edx = edx;
-    return ((struct o_1018c940_v32 *)eax)->f_a0;
+    return (struct o_1018c940_r *)((struct o_1018c940_v32 *)eax)->f_a0;
 L_1018c975:;
 E_1018c975:;
     *out_edx = edx;
     return 0;
-    return ((struct o_1018c940_v34 *)eax);
+    return (struct o_1018c940_r *)eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

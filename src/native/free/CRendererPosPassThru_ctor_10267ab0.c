@@ -3,8 +3,9 @@
 #include "CRendererPosPassThru_ctor_10267ab0.h"
 #include "CPosPassThru_ctor_inner_10267150.h"
 
-uintptr_t CRendererPosPassThru_ctor(struct o_10267ab0_0 *self, uint32_t arg4, uint32_t arg1, uintptr_t arg2, struct o_10003710_v50 *arg3, uintptr_t *out_edx)
+uintptr_t CRendererPosPassThru_ctor(struct o_10267ab0_0 *self, uint32_t arg4, uintptr_t arg1, uintptr_t arg2, struct o_10003710_v50 *arg3, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_esi = 0u;
@@ -13,7 +14,7 @@ uintptr_t CRendererPosPassThru_ctor(struct o_10267ab0_0 *self, uint32_t arg4, ui
     *out_edx = arg2;
     t1 = (CPosPassThru_ctor_inner((struct o_10267150_0 *)self, arg1, arg2, (uint32_t *)arg3, arg4, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), pnx_callee_eax);
     t2 = (*out_edx);
-    XI_CALL((uintptr_t)g_10329184, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(&self->p_1c), (uintptr_t)(&self->p_1c));
+    XI_CALL_AT(0, (uintptr_t)g_10329184, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(&self->p_1c), (uintptr_t)(&self->p_1c));
     self->f_48 = 1u;
     self->f_38 = 0u;
     self->f_3c = 0u;
@@ -27,4 +28,4 @@ uintptr_t CRendererPosPassThru_ctor(struct o_10267ab0_0 *self, uint32_t arg4, ui
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CRendererPosPassThru_ctor(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)CRendererPosPassThru_ctor((struct o_10267ab0_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (struct o_10003710_v50 *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6)))
+#define CRendererPosPassThru_ctor(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a5) CRendererPosPassThru_ctor((struct o_10267ab0_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (struct o_10003710_v50 *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6))))

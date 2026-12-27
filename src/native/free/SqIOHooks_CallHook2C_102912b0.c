@@ -2,20 +2,21 @@
 #define XI_TYPED
 #include "SqIOHooks_CallHook2C_102912b0.h"
 
-void SqIOHooks_CallHook2C(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_edx, uintptr_t arg_0x4, uintptr_t *out_ecx, uintptr_t *out_edx)
+void SqIOHooks_CallHook2C(uint32_t pnx_entry, uintptr_t in_eax, uintptr_t in_edx, uintptr_t arg_0x4, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t eax;
+    XI_ENTER
+    uintptr_t eax;
     uintptr_t ecx;
     switch (pnx_entry)
     {
         case 1:
             eax = in_eax;
-            ecx = (uint32_t)(*out_ecx);
-            in_edx = (uint32_t)(*out_edx);
+            ecx = (*out_ecx);
+            in_edx = (*out_edx);
             goto E_102912bb;
         case 2:
             eax = in_eax;
-            ecx = (uint32_t)(*out_ecx);
+            ecx = (*out_ecx);
             goto E_102912c1;
         default:
             break;
@@ -29,7 +30,7 @@ E_102912b0:;
     ecx = (uintptr_t)((struct o_1005e0e0_0 *)arg_0x4);
 E_102912bb:;
     arg_0x4 = ecx;
-    XI_CALL((uintptr_t)eax, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)eax, (uintptr_t)ecx, (uintptr_t)in_edx);
+    XI_CALL_AT(0, (uintptr_t)eax, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)eax, (uintptr_t)ecx, (uintptr_t)in_edx);
     return;
     return;
 L_102912c1:;
@@ -38,4 +39,4 @@ E_102912c1:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqIOHooks_CallHook2C(a0, a1, a2, a3, a4, a5, a6) SqIOHooks_CallHook2C(((a0) == 0x102912bbu ? 1u : (a0) == 0x102912c1u ? 2u : 0u), (a1), (a2), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))
+#define SqIOHooks_CallHook2C(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a3) SqIOHooks_CallHook2C(((a0) == 0x102912bbu ? 1u : (a0) == 0x102912c1u ? 2u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

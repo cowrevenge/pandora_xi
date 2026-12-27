@@ -4,7 +4,7 @@
 
 void PolComBusyCheck(uint32_t param_1, uintptr_t *out_eax)
 {
-    *out_eax = (uint32_t)((1 << (param_1 & 0x1f)) & (*((uint32_t *)g_104df774)));
+    *out_eax = (uint32_t)((1 << (param_1 & 0x1f)) & g_104df774->f_0);
     return;
 }
 

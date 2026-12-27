@@ -1,48 +1,65 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100c9310.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100c9310 */
+#define XI_TYPED
 #include "XiSkeletonActor_GetMinElemPos_100c9310.h"
 #include "XiSkeletonActor_XiSkeletonActor_elem_slot_table_100c9300.h"
 
-void XiSkeletonActor_GetMinElemPos(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void XiSkeletonActor_GetMinElemPos(uint32_t pnx_entry, struct o_100c9310_t3 **self, uint32_t arg1, uint32_t arg2, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#else
+    uint32_t l_4;
+#endif
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
     uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    ;
+    struct o_100c9310_t3 **t2;
+    struct o_100c9310_t3 *t3;
+    uintptr_t t4;
+    uintptr_t t5;
     switch (pnx_entry)
     {
-    case 0x100c931bu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100c931b;
-    case 0x100c932cu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100c932c;
-    default: break;
+        case 1:
+            eax = (uint32_t)(*out_eax);
+            ecx = (uintptr_t)((struct o_100c9310_t3 **)(*out_ecx));
+            edx = (uint32_t)(*out_edx);
+            in_esi = l_4;
+            *out_esi = l_4;
+            goto E_100c931b;
+        case 2:
+            eax = (uint32_t)(*out_eax);
+            ecx = (uintptr_t)((struct o_100c9310_t3 **)(*out_ecx));
+            edx = (uint32_t)(*out_edx);
+            in_esi = l_4;
+            *out_esi = l_4;
+            goto E_100c932c;
+        default:
+            break;
     }
-E_100c9310:
+E_100c9310:;
     *out_eax = arg1;
-    *out_ecx = (uint32_t)(uintptr_t)(self);
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-
-    t1 = (XiSkeletonActor_XiSkeletonActor_elem_slot_table(arg1, (uint32_t *)(uintptr_t)(out_eax)), 0u);
-    t2 = (*out_ecx);
+    *out_ecx = (uintptr_t)self;
+    t1 = (XiSkeletonActor_XiSkeletonActor_elem_slot_table(arg1, out_eax), 0u);
+    t2 = ((struct o_100c9310_t3 **)(*out_ecx));
     eax = t1;
-    ecx = t2;
-E_100c931b:
-    *out_eax = eax;
-    *out_edx = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
-    t3 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-
-    t4 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t3) + (456))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(arg2));
+    ecx = (uintptr_t)t2;
+E_100c931b:;
+    *out_eax = (uint32_t)eax;
+    *out_edx = (uintptr_t)(*((struct o_100c9310_t3 **)ecx));
+    t3 = *((struct o_100c9310_t3 **)ecx);
+    t4 = XI_CALL_AT(-4, (uintptr_t)t3->f_1c8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)((struct o_100c9310_t3 **)ecx), (uintptr_t)((uint32_t)eax), (uintptr_t)arg2);
     t5 = (*out_edx);
     eax = t4;
     edx = t5;
-E_100c932c:
+E_100c932c:;
     *out_esi = in_esi;
     *out_edx = edx;
     return;
 }
+
+#undef l_4
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiSkeletonActor_GetMinElemPos(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a5) XiSkeletonActor_GetMinElemPos(((a0) == 0x100c931bu ? 1u : (a0) == 0x100c932cu ? 2u : 0u), (struct o_100c9310_t3 **)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))

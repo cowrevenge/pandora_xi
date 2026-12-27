@@ -4,22 +4,22 @@
 
 uint32_t FFWCaSetQueryJob(struct o_10107c90_0 *arg1, uint32_t arg2)
 {
-    uint32_t eax;
+    uintptr_t eax;
     uint32_t edx;
-    uint32_t t1;
-    if ((arg1->f_0 & 8u) != 0u)
+    uintptr_t t1;
+    if (((uint32_t)arg1->f_0 & 8u) != 0u)
     {
         goto L_10107cb2;
     }
     eax = arg1->f_0;
-    edx = arg1->f_0 & 8u;
-    t1 = (eax & 0xffffff00u) | ((uint8_t)(eax | 8u));
+    edx = (uint32_t)arg1->f_0 & 8u;
+    t1 = ((uint32_t)eax & 0xffffff00u) | ((uint8_t)((uint32_t)eax | 8u));
     arg1->f_0 = t1;
     arg1->f_46 = (uint16_t)((uint16_t)arg2);
     return 1u;
 L_10107cb2:;
     return 0u;
-    return eax;
+    return (uint32_t)eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

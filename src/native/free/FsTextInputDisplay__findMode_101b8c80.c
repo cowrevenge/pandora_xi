@@ -17,7 +17,7 @@ void FsTextInputDisplay__findMode(struct x_menu_conf1 *arg1, uint32_t in_edx, ui
     if (t1 == 0u)
     {
         edx = t2;
-        (FsPreParser_get_currentIndex((struct o_100847c0_2 *)g_10662da4, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+        (FsPreParser_get_currentIndex((struct o_101ad830_0 *)g_10662da4, &pnx_callee_eax), pnx_callee_eax);
     }
     return;
 }

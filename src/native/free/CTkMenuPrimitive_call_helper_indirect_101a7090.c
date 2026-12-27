@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "CTkMenuPrimitive_call_helper_indirect_101a7090.h"
 
-void CTkMenuPrimitive_call_helper_indirect(uint32_t pnx_entry, struct o_10019520_0 **arg3, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+void CTkMenuPrimitive_call_helper_indirect(uint32_t pnx_entry, struct o_10001cc0_1 **arg3, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     uintptr_t eax;
     uint32_t edx;
-    struct o_10019520_0 *t1;
+    struct o_10001cc0_1 *t1;
     uintptr_t t2;
     uint32_t t3;
     switch (pnx_entry)
@@ -32,4 +32,4 @@ E_101a709d:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkMenuPrimitive_call_helper_indirect(a0, a1, a2, a3, a4) CTkMenuPrimitive_call_helper_indirect(((a0) == 0x101a709du ? 1u : 0u), (struct o_10019520_0 **)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))
+#define CTkMenuPrimitive_call_helper_indirect(a0, a1, a2, a3, a4) CTkMenuPrimitive_call_helper_indirect(((a0) == 0x101a709du ? 1u : 0u), (struct o_10001cc0_1 **)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

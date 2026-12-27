@@ -1,34 +1,32 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10043f00.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10043f00 */
+#define XI_TYPED
 #include "YmTask_fn_10043f00_10043f00.h"
 #include "VBPool_Insert_1006b120.h"
 
-void YmTask_fn_10043f00(struct YmTask *self, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+void YmTask_fn_10043f00(struct o_10043f00_0 *self, uint32_t in_eax, uint32_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    XI_ENTER
+    uintptr_t eax;
     uint32_t edi;
     uint32_t edx;
-    uint32_t esi;
+    uintptr_t esi;
     uint32_t t1;
     uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
+    struct o_100030c0_v5 **t3;
+    uintptr_t t4;
     uint32_t t5;
     eax = in_eax;
     edx = in_edx;
-    esi = (uint32_t)(uintptr_t)(self) + 4u;
+    esi = (uintptr_t)(&self->a_4[0]);
     edi = 2u;
-L_10043f0a: ;
-    if (xi_ld32(XI_PTR(unsigned char *, esi) + (0)) != 0u)
+L_10043f0a:;
+    if (((struct o_10043f00_v2 *)esi)->f_0 != 0)
     {
-        *out_esi = esi;
+        *out_esi = (uintptr_t)((struct o_10043f00_v2 *)esi);
         *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t1 = VBPool_Insert(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047bff8u))), esi, 0u, (pnx_esp - 0x8u));
-        t2 = (*out_edx);
-        if ((uint8_t)t1 != 0u)
+        t1 = (XI_AT(-8) VBPool_Insert((uintptr_t)g_1047bff8, (uintptr_t *)((struct o_10043f00_v2 *)esi), 0u));
+        t2 = (uint32_t)(*out_edx);
+        if (((uint8_t)t1) != 0u)
         {
             eax = t1;
             edx = t2;
@@ -36,23 +34,25 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         else
         {
             edx = t2;
-            *out_eax = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
+            *out_eax = (uintptr_t)((struct o_10043f00_v2 *)esi)->f_0;
             *out_edx = edx;
-            t3 = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
-            pnx_esp = pnx_sp0_src - 0x8u;
-            t4 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t3) + (0))) + (8))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t3) + (0))), (uint32_t)(uintptr_t)(t3));
-            t5 = (*out_edx);
+            t3 = ((struct o_10043f00_v2 *)esi)->f_0;
+            t4 = XI_CALL_AT(-8, (uintptr_t)(*t3)->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*t3), (uintptr_t)t3);
+            t5 = (uint32_t)(*out_edx);
             eax = t4;
             edx = t5;
         }
-        xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(0u));
+        ((struct o_10043f00_v2 *)esi)->f_0 = 0;
     }
     if (edi != 1u)
     {
-        esi = esi + 0x20u;
+        esi = (uintptr_t)((((struct o_10043f00_v2 *)esi) + (1)));
         edi = edi - 1u;
         goto L_10043f0a;
     }
     *out_esi = in_esi;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YmTask_fn_10043f00(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a4) YmTask_fn_10043f00((struct o_10043f00_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

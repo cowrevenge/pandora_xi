@@ -1,17 +1,12 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101444b0 */
 #define XI_TYPED
 #include "YkWndListItem_DrawColor_inner_step_a_shared_step_101444b0.h"
+#include "YkWndListItem_do_GetItemDataMenber_10141ed0.h"
 #include "menu_mp_fn_10141c20_10141c20.h"
 
-/* not converted yet: YkWndListItem_do_GetItemDataMenber */
-#ifdef XI_JUDGE32
-#include "YkWndListItem_do_GetItemDataMenber_10141ed0.h"
-#define YkWndListItem_do_GetItemDataMenber(a0, a1, a2, a3, a4, a5, a7) ((uintptr_t)(uint32_t)(YkWndListItem_do_GetItemDataMenber)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7)))
-#else
-extern uintptr_t YkWndListItem_do_GetItemDataMenber(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t);
-#endif
 void YkWndListItem_DrawColor_inner_step_a_shared_step(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
+    XI_ENTER
     *out_edi = 0u;
     *out_esi = 0u;
     uint16_t uVar1;
@@ -29,7 +24,7 @@ void YkWndListItem_DrawColor_inner_step_a_shared_step(uintptr_t *out_eax, uintpt
         }
         else
         {
-            iVar2 = ((uint32_t)YkWndListItem_do_GetItemDataMenber(uVar1 + 0x7400, (*out_eax), 0u, 0u, 0u, *out_edx, (uintptr_t)out_edx));
+            iVar2 = (uint32_t)(XI_AT(-8) YkWndListItem_do_GetItemDataMenber(uVar1 + 0x7400, (*out_eax), 0u, 0u, 0u, (*out_edx), out_edx));
         }
         iVar4 = iVar4 + iVar2;
         iVar3 = (uint32_t)iVar3 + 1;
@@ -40,4 +35,4 @@ void YkWndListItem_DrawColor_inner_step_a_shared_step(uintptr_t *out_eax, uintpt
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndListItem_DrawColor_inner_step_a_shared_step(a0, a1, a2, a3, a4, a5) YkWndListItem_DrawColor_inner_step_a_shared_step((uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))
+#define YkWndListItem_DrawColor_inner_step_a_shared_step(a0, a1, a2, a3, a4, a5) (XI_SP(a0) YkWndListItem_DrawColor_inner_step_a_shared_step((uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

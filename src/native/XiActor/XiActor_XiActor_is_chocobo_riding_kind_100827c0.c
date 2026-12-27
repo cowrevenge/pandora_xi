@@ -4,7 +4,7 @@
 
 void XiActor_XiActor_is_chocobo_riding_kind(struct o_100827a0_0 *param_1, uintptr_t *out_eax)
 {
-    if ((param_1->f_a4 == 3) || (param_1->f_a4 == 4))
+    if ((param_1->a_34[28].f_0 == 3) || (param_1->a_34[28].f_0 == 4))
     {
         *out_eax = 1;
         return;

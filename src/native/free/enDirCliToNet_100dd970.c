@@ -1,14 +1,8 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100dd970 */
 #define XI_TYPED
 #include "enDirCliToNet_100dd970.h"
-
-/* not converted yet: enDirCli */
-#ifdef XI_JUDGE32
 #include "enDirCli_100dd9d0.h"
-#define enDirCli(a0, a1, a3, a4, a5, a6) (enDirCli)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a3), (a4), (a5), (a6))
-#else
-extern void enDirCli(uintptr_t, uintptr_t, float, double *, unsigned *, uint32_t);
-#endif
+
 /* not converted yet: free_ftol_10311c6c */
 #ifdef XI_JUDGE32
 #include "free_ftol_10311c6c_10311c6c.h"
@@ -34,6 +28,8 @@ void enDirCliToNet(void *self, uintptr_t arg1, uintptr_t in_edx, double *pnx_st,
     return;
     return;
 }
+
+#undef free_ftol_10311c6c
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define enDirCliToNet(a0, a1, a2, a3, a4, a5, a6, a7, a8) enDirCliToNet((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))

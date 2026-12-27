@@ -31,5 +31,7 @@ L_101a1bbb:;
     return 0u;
 }
 
+#undef FsMacro_setLine
+
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define FsMacroContainer_FsMacroContainer_setLine(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)FsMacroContainer_FsMacroContainer_setLine((struct o_101a1b90_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5)))

@@ -1,28 +1,32 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10085310.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10085310 */
+#define XI_TYPED
 #include "XiActor_fn_10085310_10085310.h"
 
-void XiActor_fn_10085310(uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+void XiActor_fn_10085310(uint32_t in_edx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t edx;
-    uint32_t esi;
+    XI_ENTER
+    uint32_t edx;
+    uintptr_t esi;
     uint32_t t1;
-    if ((XI_GLOBAL(uint32_t, 0x1047d578u)) == 0u) goto L_1008532c;
+    if (g_1047d578 == 0)
+    {
+        goto L_1008532c;
+    }
     edx = in_edx;
-    esi = (XI_GLOBAL(uint32_t, 0x1047d578u));
-L_1008531b: ;
+    esi = (uintptr_t)g_1047d578;
+L_1008531b:;
     *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (0))) + (400))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
-    t1 = (*out_edx);
-    if (xi_ld32(XI_PTR(unsigned char *, esi) + (84)) != 0u)
+    XI_CALL_AT(0, (uintptr_t)((struct o_100852d0_v11 *)((struct o_100852d0_v8 *)esi)->f_0)->f_190, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)((struct o_100852d0_v8 *)esi));
+    t1 = (uint32_t)(*out_edx);
+    if (((struct o_100852d0_v8 *)esi)->f_54 != 0)
     {
         edx = t1;
-        esi = xi_ld32(XI_PTR(unsigned char *, esi) + (84));
+        esi = (uintptr_t)((struct o_100852d0_v8 *)esi)->f_54;
         goto L_1008531b;
     }
-L_1008532c: ;
+L_1008532c:;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiActor_fn_10085310(a0, a1, a2) (XI_SP(a1) XiActor_fn_10085310((a0), (uintptr_t *)(uintptr_t)(a2)))

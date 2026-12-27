@@ -5,13 +5,14 @@
 
 void CD3DXFile_dtor(struct o_101f7300_v2 *self, uint32_t in_eax, uint32_t in_edx)
 {
+    XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edx = 0u;
     if (self->f_0 == 0xffffffffu)
     {
         goto L_102e72fc;
     }
-    CD3DXFile_Close((struct o_10026de0_0 *)self, in_edx, &pnx_callee_ecx, &pnx_callee_edx);
+    (XI_AT(0) CD3DXFile_Close((struct o_1000f790_1 *)self, in_edx, &pnx_callee_ecx, &pnx_callee_edx));
     return;
     return;
 L_102e72fc:;
@@ -19,4 +20,4 @@ L_102e72fc:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CD3DXFile_dtor(a0, a1, a2, a3) CD3DXFile_dtor((struct o_101f7300_v2 *)(uintptr_t)(a0), (a1), (a2))
+#define CD3DXFile_dtor(a0, a1, a2, a3) (XI_SP(a3) CD3DXFile_dtor((struct o_101f7300_v2 *)(uintptr_t)(a0), (a1), (a2)))

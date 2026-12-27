@@ -1,37 +1,29 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1027e430 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1027e430.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "chnBlendBuild_inner_step_a_1027e430.h"
 
-uint32_t chnBlendBuild_inner_step_a(struct o_1027e430_0 *arg1)
+uint32_t chnBlendBuild_inner_step_a(uint32_t arg1)
 {
-    double d1;
+double d1;
     uint32_t eax;
-    uintptr_t ecx;
+    uint32_t ecx;
+
     eax = 0u;
-    ecx = (uintptr_t)(&arg1->p_14);
-L_1027e439:;
-    if ((*((uint32_t *)ecx)) == 0u)
-    {
-        goto L_1027e457;
-    }
-    if (((int32_t)(eax + 1u)) < 2)
+    ecx = arg1 + 0x14u;
+L_1027e439: ;
+    if (xi_ld32(XI_PTR(unsigned char *, ecx) + (0)) == 0u) goto L_1027e457;
+    if ((int32_t)(eax + 1u) < 2)
     {
         eax = eax + 1u;
-        ecx = (uintptr_t)(((uint32_t *)ecx) + (1));
+        ecx = ecx + 4u;
         goto L_1027e439;
     }
     eax = eax + 1u;
-    d1 = (double)arg1->f_c;
-    if (!(d1 < ((double)g_103295d8)))
-    {
-        goto L_1027e45a;
-    }
-L_1027e457:;
+    d1 = (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (12));
+    if (!(d1 < (double)(XI_GLOBAL(float, 0x103295d8u)))) goto L_1027e45a;
+L_1027e457: ;
     return 0u;
-L_1027e45a:;
+L_1027e45a: ;
     return 1u;
     return eax;
 }
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define chnBlendBuild_inner_step_a(a0) chnBlendBuild_inner_step_a((struct o_1027e430_0 *)(uintptr_t)(a0))

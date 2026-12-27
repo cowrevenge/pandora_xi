@@ -9,7 +9,7 @@ void ntGameGetCliMode(uintptr_t *out_eax)
         *out_eax = 0;
         return;
     }
-    *out_eax = ((struct o_10103440_v4 *)g_104e0af4)->f_4;
+    *out_eax = ((struct o_10103440_v5 *)g_104e0af4)->f_4;
     return;
 }
 

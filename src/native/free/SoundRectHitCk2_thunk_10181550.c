@@ -1,22 +1,17 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10181550 */
 #define XI_TYPED
 #include "SoundRectHitCk2_thunk_10181550.h"
-
-/* not converted yet: SoundRectHitCk2 */
-#ifdef XI_JUDGE32
 #include "SoundRectHitCk2_10176390.h"
-#define SoundRectHitCk2(a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13) ((uintptr_t)(uint32_t)(SoundRectHitCk2)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a10), (a11), (a12), (uint32_t *)(uintptr_t)(a13)))
-#else
-extern uintptr_t SoundRectHitCk2(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *);
-#endif
-uint32_t SoundRectHitCk2_thunk(struct o_10181530_0 *self, uint32_t in_eax, uint32_t in_edx, struct o_10063b50_r *arg_0x4, struct o_10063b50_r *arg_0x8)
+
+uint32_t SoundRectHitCk2_thunk(struct o_10181530_0 *self, uint32_t in_eax, uint32_t in_edx, struct o_10024410_9 *arg_0x4, struct o_10024410_9 *arg_0x8)
 {
+    XI_ENTER
     uintptr_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
     uint32_t pnx_callee_top = 0u;
-    return ((uint32_t)SoundRectHitCk2((uintptr_t)(&self->p_34330), (uintptr_t)arg_0x4, (uintptr_t)arg_0x8, 0u, 0u, 0u, in_edx, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx));
+    return (XI_AT(0) SoundRectHitCk2((void *)(&self->p_34330), (struct o_10175910_1 *)arg_0x4, (struct o_10175910_1 *)arg_0x8, 0u, 0u, 0u, in_edx, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_edx));
     return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SoundRectHitCk2_thunk(a0, a1, a2, a3, a4, a5) SoundRectHitCk2_thunk((struct o_10181530_0 *)(uintptr_t)(a0), (a1), (a2), (struct o_10063b50_r *)(uintptr_t)(a4), (struct o_10063b50_r *)(uintptr_t)(a5))
+#define SoundRectHitCk2_thunk(a0, a1, a2, a3, a4, a5) (XI_SP(a3) SoundRectHitCk2_thunk((struct o_10181530_0 *)(uintptr_t)(a0), (a1), (a2), (struct o_10024410_9 *)(uintptr_t)(a4), (struct o_10024410_9 *)(uintptr_t)(a5)))

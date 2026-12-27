@@ -10,7 +10,7 @@ uintptr_t CTkSpoolMsgData_ctor(struct o_10137580_0 *self, struct o_10137580_1 *a
     uintptr_t edi;
     struct o_10137580_v13 *t1;
     uint32_t t2;
-    (NetCellFont_ClearWords((struct o_10126320_0 *)self), 0u);
+    (NetCellFont_ClearWords((struct o_10024900_v209 *)self), 0u);
     self->f_14c = (struct o_10137580_v13 *)arg1;
     edi = (uintptr_t)(&self->p_104);
     eax = 0u;

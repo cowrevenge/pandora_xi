@@ -1,31 +1,45 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10210d60.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10210d60 */
+#define XI_TYPED
 #include "YkWindows_ResetState_10210d60.h"
-#include "TargetMenu_SetText_10150ce0.h"
 
-void YkWindows_ResetState(unsigned char *self, uint32_t pnx_sp0_src)
+/* not converted yet: TargetMenu_SetText */
+#ifdef XI_JUDGE32
+#include "TargetMenu_SetText_10150ce0.h"
+#ifdef XI_STACK
+#define TargetMenu_SetText(sp, a0, a1, a2, a3, a4, a5, a7) (TargetMenu_SetText)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a7))
+#else
+#define TargetMenu_SetText(sp, a0, a1, a2, a3, a4, a5, a7) (TargetMenu_SetText)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7))
+#endif
+#else
+extern void TargetMenu_SetText(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+#define TargetMenu_SetText(sp, ...) (TargetMenu_SetText)(__VA_ARGS__)
+#endif
+void YkWindows_ResetState(struct o_10210d60_0 *self)
 {
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
-    if (xi_ld32(self + (52)) != 0u)
+    XI_ENTER
+    uintptr_t pnx_callee_edx = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
+    if (self->f_34 != 0u)
     {
-        if (xi_ld8(XI_PTR(unsigned char *, xi_ld32(self + (28))) + (1)) != 0u)
+        if (self->f_1c->f_1 != 0u)
         {
-            eax = xi_ld32(self + (28));
-            if ((XI_GLOBAL(uint32_t, 0x1057847cu)) != 0u)
+            eax = (uintptr_t)self->f_1c;
+            if (g_1057847c != 0)
             {
-                ecx = (XI_GLOBAL(uint32_t, 0x1057847cu));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-                (TargetMenu_SetText(XI_CAST(unsigned char *, ecx), 0u, 2u, eax, 0u, 0u, (pnx_esp - 0xcu), &pnx_callee_edx), 0u);
+                ecx = g_1057847c;
+                (TargetMenu_SetText(-12, ecx, 0u, 2u, eax, 0u, 0u, &pnx_callee_edx), 0u);
             }
         }
     }
-    xi_st32(self + (28), (uint32_t)(0u));
-    xi_st32(self + (20), (uint32_t)(0u));
-    xi_st32(self + (24), (uint32_t)(0u));
-    xi_st32(self + (64), (uint32_t)(0u));
+    self->f_1c = 0;
+    self->f_14 = 0u;
+    self->f_18 = 0u;
+    self->f_40 = 0u;
     return;
 }
+
+#undef TargetMenu_SetText
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWindows_ResetState(a0, a1) (XI_SP(a1) YkWindows_ResetState((struct o_10210d60_0 *)(uintptr_t)(a0)))

@@ -1,14 +1,8 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10100590 */
 #define XI_TYPED
 #include "item_bit_math_small_r_10100590.h"
-
-/* not converted yet: item_bit_math_routine_a */
-#ifdef XI_JUDGE32
 #include "item_bit_math_routine_a_101003e0.h"
-#define item_bit_math_routine_a(a0, a1, a2) (item_bit_math_routine_a)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2))
-#else
-extern void item_bit_math_routine_a(uintptr_t, uintptr_t, uintptr_t);
-#endif
+
 uint32_t item_bit_math_small_r(uint32_t eax, uint32_t edx, uintptr_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uintptr_t *out_edx)
 {
     struct o_1006b270_1 *arg1;
@@ -19,7 +13,7 @@ uint32_t item_bit_math_small_r(uint32_t eax, uint32_t edx, uintptr_t arg_0x4, ui
     arg3 &= 0xFFFFu;
     arg_0xc = arg3;
     arg1 = ((struct o_1006b270_1 *)arg_0x4);
-    result = (item_bit_math_routine_a((uintptr_t)arg1, 0x21u, arg3), 0u);
+    result = (item_bit_math_routine_a((struct o_101003e0_0 *)arg1, 0x21u, arg3), 0u);
     arg_0x4 = (uintptr_t)((struct o_1006b270_1 *)arg_0x4);
     arg_0x8 = arg_0x8;
     arg_0xc = arg_0xc;

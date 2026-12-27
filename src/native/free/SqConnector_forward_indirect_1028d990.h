@@ -4,5 +4,5 @@
 #include "objects64.h"
 void SqConnector_forward_indirect(void *self, uintptr_t in_edx, uintptr_t arg_0x4);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define SqConnector_forward_indirect(a0, a1, a2, a3) SqConnector_forward_indirect((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a3))
+#define SqConnector_forward_indirect(a0, a1, a2, a3) (XI_SP(a2) SqConnector_forward_indirect((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a3)))
 #endif

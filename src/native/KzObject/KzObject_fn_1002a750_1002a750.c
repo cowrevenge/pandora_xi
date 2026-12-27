@@ -6,21 +6,29 @@
 /* not converted yet: KzObject_fn_1002a780 */
 #ifdef XI_JUDGE32
 #include "KzObject_fn_1002a780_1002a780.h"
-#define KzObject_fn_1002a780(a0, a1, a2, a3, a4, a5, a7, a8) (KzObject_fn_1002a780)((struct KzObject *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
+#ifdef XI_STACK
+#define KzObject_fn_1002a780(sp, a0, a1, a2, a3, a4, a5, a7, a8) (KzObject_fn_1002a780)((struct KzObject *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
+#else
+#define KzObject_fn_1002a780(sp, a0, a1, a2, a3, a4, a5, a7, a8) (KzObject_fn_1002a780)((struct KzObject *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
+#endif
 #else
 extern void KzObject_fn_1002a780(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+#define KzObject_fn_1002a780(sp, ...) (KzObject_fn_1002a780)(__VA_ARGS__)
 #endif
-void KzObject_fn_1002a750(void *self, uint32_t arg1, uintptr_t arg2, uint32_t in_edx, uintptr_t *out_edx)
+void KzObject_fn_1002a750(void *self, uint32_t arg1, uintptr_t arg2, uintptr_t in_edx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
-    uint32_t t1;
+    uintptr_t t1;
     *out_edx = in_edx;
-    (KzObject_fn_10026e10((struct o_10026de0_0 *)arg2, &pnx_callee_eax, &pnx_callee_ecx), pnx_callee_eax);
-    t1 = (uint32_t)(*out_edx);
-    (KzObject_fn_1002a780((uintptr_t)self, arg1, arg2, 0u, (uint32_t)(*out_edx), 0u, &pnx_callee_eax, out_edx), pnx_callee_eax);
+    (KzObject_fn_10026e10((struct o_1000f790_1 *)arg2, &pnx_callee_eax, &pnx_callee_ecx), pnx_callee_eax);
+    t1 = (*out_edx);
+    (KzObject_fn_1002a780(-12, (uintptr_t)self, arg1, arg2, 0u, (*out_edx), 0u, &pnx_callee_eax, out_edx), pnx_callee_eax);
     return;
 }
 
+#undef KzObject_fn_1002a780
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define KzObject_fn_1002a750(a0, a1, a2, a3, a4, a5) KzObject_fn_1002a750((void *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a5))
+#define KzObject_fn_1002a750(a0, a1, a2, a3, a4, a5) (XI_SP(a4) KzObject_fn_1002a750((void *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5)))

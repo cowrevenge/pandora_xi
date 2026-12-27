@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "menu_call_helper_indirect_1020e210.h"
 
-uintptr_t menu_call_helper_indirect(struct o_10019520_0 **arg3, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
+uintptr_t menu_call_helper_indirect(struct o_10001cc0_1 **arg3, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    struct o_10019520_0 *t1;
+    struct o_10001cc0_1 *t1;
     uintptr_t t2;
     uint32_t t3;
     *out_eax = (uintptr_t)(*arg3);
@@ -18,4 +18,4 @@ uintptr_t menu_call_helper_indirect(struct o_10019520_0 **arg3, uint32_t in_edx,
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define menu_call_helper_indirect(a0, a1, a2, a3) ((uint32_t)(uintptr_t)menu_call_helper_indirect((struct o_10019520_0 **)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))
+#define menu_call_helper_indirect(a0, a1, a2, a3) ((uint32_t)(uintptr_t)menu_call_helper_indirect((struct o_10001cc0_1 **)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))

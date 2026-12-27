@@ -1,27 +1,24 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102f55c9.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102f55c9 */
+#define XI_TYPED
 #include "CD3DXBufferA16_dtor_102f55c9.h"
 #include "CD3DXBuffer_dtor_102f54f8.h"
 
-void CD3DXBufferA16_dtor(unsigned char *self, uint32_t ecx, uint32_t edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+void CD3DXBufferA16_dtor(struct o_102f55c9_0 *self, uintptr_t ecx, uint32_t edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-uint32_t eax = xi_ld32(self + (12));
-
-    xi_st32(self + (0), (uint32_t)(0x103485fcu));
-
-    if (eax != 0u)
+    XI_ENTER
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t eax = self->f_c;
+    self->f_0 = (struct o_10049520_v4 *)c_103485fc;
+    if (eax != 0)
     {
-        uint32_t edx = (uint32_t)xi_ld8(XI_PTR(unsigned char *, eax) + (-1));
-        eax -= edx;
-        xi_st32(self + (12), (uint32_t)(eax));
+        uint32_t edx = (uint32_t)((uint8_t *)eax)[-1];
+        eax = (uint32_t)eax - (edx);
+        self->f_c = eax;
     }
-
-    /* Preserve the register state that the original tail jmp would leave for the callee. */
     *out_eax = eax;
-    *out_edx = (eax == xi_ld32(self + (12))) ? (*out_edx) : (*out_edx); /* no-op if not needed; keep incoming edx when je path taken */
-
-    /* The original tail-jumps with ecx still pointing at self.  The target has no stack arguments and returns with a bare ret. */
-    (CD3DXBuffer_dtor((uint32_t *)(uintptr_t)(uintptr_t)(self), eax, (pnx_esp - 0x4u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_edx = (eax == self->f_c) ? ((uint32_t)(*out_edx)) : ((uint32_t)(*out_edx));
+    ((XI_AT(-4) CD3DXBuffer_dtor((struct o_102f54f8_0 *)self, eax, &pnx_callee_ecx, out_edx)), 0u);
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CD3DXBufferA16_dtor(a0, a1, a2, a3, a4, a5) (XI_SP(a3) CD3DXBufferA16_dtor((struct o_102f55c9_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

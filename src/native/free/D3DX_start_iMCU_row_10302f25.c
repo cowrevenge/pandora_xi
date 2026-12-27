@@ -19,15 +19,15 @@ void D3DX_start_iMCU_row(struct o_10302f25_0 *self)
             ecx = (uintptr_t)self->f_124;
             ecx = ((struct o_10302f25_v0 *)ecx)->f_c;
         }
-        ((struct o_10049520_v14 *)eax)->f_1c = (uint32_t)ecx;
+        ((struct o_10302f25_v2 *)eax)->f_1c = (uint32_t)ecx;
     }
     else
     {
         eax = (uintptr_t)self->f_184;
-        ((struct o_10049520_v14 *)eax)->f_1c = 1u;
+        ((struct o_10302f25_v2 *)eax)->f_1c = 1u;
     }
-    ((struct o_10022270_0 *)eax)->f_14 = 0u;
-    ((struct o_10022270_0 *)eax)->f_18 = 0u;
+    ((struct o_1026be32_1 *)eax)->f_14 = 0u;
+    ((struct o_1026be32_1 *)eax)->f_18 = 0u;
     return;
 }
 

@@ -13,13 +13,14 @@ extern void forward_to_DmsgText_reset_member_indirect_stub(uintptr_t, uintptr_t,
 #endif
 void Entry_ReleaseField4_wrapper(struct o_10154d70_0 *self, uint32_t in_edx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
     self->f_0 = (uintptr_t)c_1033512c;
-    t1 = (uint32_t)((uint32_t)(Entry_ReleaseField4((uintptr_t)self, 0u, out_edx), 0u));
+    t1 = (uint32_t)((uint32_t)((XI_AT(-4) Entry_ReleaseField4((uintptr_t)self, 0u, out_edx)), 0u));
     t2 = (uint32_t)(*out_edx);
     *out_edx = t2;
     t3 = (uint32_t)((uint32_t)(forward_to_DmsgText_reset_member_indirect_stub((uintptr_t)(&self->f_10), 0u, &pnx_callee_ecx, out_edx), 0u));
@@ -29,5 +30,7 @@ void Entry_ReleaseField4_wrapper(struct o_10154d70_0 *self, uint32_t in_edx, uin
     return;
 }
 
+#undef forward_to_DmsgText_reset_member_indirect_stub
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Entry_ReleaseField4_wrapper(a0, a1, a2, a3) Entry_ReleaseField4_wrapper((struct o_10154d70_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3))
+#define Entry_ReleaseField4_wrapper(a0, a1, a2, a3) (XI_SP(a2) Entry_ReleaseField4_wrapper((struct o_10154d70_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3)))

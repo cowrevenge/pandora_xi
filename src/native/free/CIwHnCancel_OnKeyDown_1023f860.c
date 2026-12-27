@@ -1,63 +1,94 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1023f860.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1023f860 */
+#define XI_TYPED
 #include "CIwHnCancel_OnKeyDown_1023f860.h"
-#include "CTkMoneyCtrl_fn_10037b90_10037b90.h"
-#include "CTkMouse_fn_10037b30_10037b30.h"
 
-void CIwHnCancel_OnKeyDown(unsigned char *self, uint32_t arg1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+/* not converted yet: CTkMouse_fn_10037b30 */
+#ifdef XI_JUDGE32
+#include "CTkMouse_fn_10037b30_10037b30.h"
+#ifdef XI_STACK
+#define CTkMouse_fn_10037b30(sp, a0, a1, a2, a4, a5, a6, a7, a8) (CTkMouse_fn_10037b30)((struct CTkMouse *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (a4), (a5), (a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
+#else
+#define CTkMouse_fn_10037b30(sp, a0, a1, a2, a4, a5, a6, a7, a8) (CTkMouse_fn_10037b30)((struct CTkMouse *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a4), (a5), (a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
+#endif
+#else
+extern void CTkMouse_fn_10037b30(uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *);
+#define CTkMouse_fn_10037b30(sp, ...) (CTkMouse_fn_10037b30)(__VA_ARGS__)
+#endif
+/* not converted yet: CTkMoneyCtrl_fn_10037b90 */
+#ifdef XI_JUDGE32
+#include "CTkMoneyCtrl_fn_10037b90_10037b90.h"
+#ifdef XI_STACK
+#define CTkMoneyCtrl_fn_10037b90(sp, a0, a1, a2, a4, a5, a6, a7, a8) (CTkMoneyCtrl_fn_10037b90)((struct CTkMoneyCtrl *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (a4), (a5), (a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
+#else
+#define CTkMoneyCtrl_fn_10037b90(sp, a0, a1, a2, a4, a5, a6, a7, a8) (CTkMoneyCtrl_fn_10037b90)((struct CTkMoneyCtrl *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a4), (a5), (a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
+#endif
+#else
+extern void CTkMoneyCtrl_fn_10037b90(uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *);
+#define CTkMoneyCtrl_fn_10037b90(sp, ...) (CTkMoneyCtrl_fn_10037b90)(__VA_ARGS__)
+#endif
+void CIwHnCancel_OnKeyDown(struct o_1023f860_0 *self, uint32_t arg1, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
+    XI_ENTER
+    uintptr_t pnx_callee_ecx = 0u;
     double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t edx;
-    uint32_t t1;
+    uint32_t pnx_callee_top = 0u;
+    uint32_t eax;
+    uintptr_t edx;
+    struct o_1012fa10_t3 *t1;
     uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
+    uintptr_t t3;
+    struct o_1012fa10_t3 *t4;
     uint32_t t5;
-    uint32_t t6;
-    if (xi_ld32(self + (20)) == 1u)
+    uintptr_t t6;
+    if (self->f_14 == 1u)
     {
-        eax = xi_ld32(self + (20));
+        eax = self->f_14;
         edx = 1u;
         goto L_1023f893;
     }
-    if ((uint32_t)(int16_t)arg1 == 2u) goto L_1023f87e;
-    if ((uint32_t)(int16_t)arg1 - 2u == 3u) goto L_1023f896;
-    if ((uint32_t)(int16_t)arg1 != 6u)
+    if (((uint32_t)((int16_t)arg1)) == 2u)
     {
-        eax = (uint32_t)(int16_t)arg1 - 6u;
+        goto L_1023f87e;
+    }
+    if ((((uint32_t)((int16_t)arg1)) - 2u) == 3u)
+    {
+        goto L_1023f896;
+    }
+    if (((uint32_t)((int16_t)arg1)) != 6u)
+    {
+        eax = ((uint32_t)((int16_t)arg1)) - 6u;
         edx = 1u;
         goto L_1023f893;
     }
-L_1023f87e: ;
-    t4 = xi_ld32(self + (8));
-    xi_st8(XI_PTR(unsigned char *, t4) + (93), (uint8_t)(1u));
-    xi_st32(self + (20), (uint32_t)(1u));
-    xi_st32(self + (24), (uint32_t)(0u));
-    *out_eax = t4;
+L_1023f87e:;
+    t4 = self->f_8;
+    t4->f_5d = (uint8_t)1u;
+    self->f_14 = 1u;
+    self->f_18 = 0u;
+    *out_eax = (uintptr_t)t4;
     *out_edx = 1u;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t5 = (uint32_t)(uintptr_t)((CTkMouse_fn_10037b30((struct CTkMouse *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edx, 0u, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t5 = (uint32_t)((uint32_t)(CTkMouse_fn_10037b30(-4, (uintptr_t)self, edx, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, out_edx), 0u));
     t6 = (*out_edx);
     eax = t5;
     edx = t6;
-L_1023f893: ;
+L_1023f893:;
     *out_edx = edx;
     return;
-L_1023f896: ;
-    t1 = xi_ld32(self + (8));
-    xi_st8(XI_PTR(unsigned char *, t1) + (93), (uint8_t)(1u));
-    xi_st32(self + (20), (uint32_t)(1u));
-    xi_st32(self + (24), (uint32_t)(1u));
-    *out_eax = t1;
+L_1023f896:;
+    t1 = self->f_8;
+    t1->f_5d = (uint8_t)1u;
+    self->f_14 = 1u;
+    self->f_18 = 1u;
+    *out_eax = (uintptr_t)t1;
     *out_edx = 1u;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (uint32_t)(uintptr_t)((CTkMoneyCtrl_fn_10037b90((struct CTkMoneyCtrl *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), edx, 0u, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t2 = (uint32_t)((uint32_t)(CTkMoneyCtrl_fn_10037b90(-4, (uintptr_t)self, edx, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, out_edx), 0u));
     t3 = (*out_edx);
     *out_edx = t3;
     return;
 }
+
+#undef CTkMouse_fn_10037b30
+#undef CTkMoneyCtrl_fn_10037b90
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CIwHnCancel_OnKeyDown(a0, a1, a2, a3, a4) (XI_SP(a2) CIwHnCancel_OnKeyDown((struct o_1023f860_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

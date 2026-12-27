@@ -11,6 +11,7 @@ extern uintptr_t gcZoneSendQueSearch(uintptr_t, uintptr_t, uintptr_t, uintptr_t,
 #endif
 void gcBazaarOpenSet(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     *out_eax = g_104dfd98;
     uint32_t iVar1;
@@ -19,7 +20,7 @@ void gcBazaarOpenSet(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
         iVar1 = ((uint32_t)gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 265u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, (*out_edx), (*out_edx), 265u, out_eax, &pnx_callee_ecx, out_edx, 265u, 265u, 0u));
         if (iVar1 != 0)
         {
-            *out_eax = XI_CALL((uintptr_t)c_100fc4d0, 0x7u, (uintptr_t)g_104dfd98, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)(*out_edx), 3u, (uintptr_t)iVar1, (uintptr_t)4u, (uintptr_t)0u);
+            *out_eax = XI_CALL_AT(0, (uintptr_t)c_100fc4d0, 0x7u, (uintptr_t)g_104dfd98, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)(*out_edx), 3u, (uintptr_t)iVar1, (uintptr_t)4u, (uintptr_t)0u);
             *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (1 & 0xffu));
             return;
         }
@@ -28,5 +29,7 @@ void gcBazaarOpenSet(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
     return;
 }
 
+#undef gcZoneSendQueSearch
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define gcBazaarOpenSet(a0, a1, a2, a3) gcBazaarOpenSet((uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))
+#define gcBazaarOpenSet(a0, a1, a2, a3) (XI_SP(a0) gcBazaarOpenSet((uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))

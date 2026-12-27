@@ -21,6 +21,6 @@ L_1001e309:;
     g_10456db1 = (uint8_t)0u;
 L_1001e310:;
     g_10456db0 = (uint8_t)((uint8_t)arg1);
-    g_10456db4 = arg3;
+    *(uint32_t *)&g_10456db4 = arg3;
     return;
 }

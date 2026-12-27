@@ -4,6 +4,6 @@
 
 void MainFlow_store_members_indirect(uint32_t param_1)
 {
-    ((struct o_10014d20_v0 *)g_104568fc)->f_b = (uint8_t)param_1;
+    ((struct o_10014cf0_v5 *)g_104568fc)->f_b = (uint8_t)param_1;
     return;
 }

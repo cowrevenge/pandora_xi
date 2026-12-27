@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void sqmoChannel_copy_block_small(struct o_102098d0_0 *arg1, uint32_t arg2, struct o_10003710_v50 *arg3, uint32_t in_df);
+void sqmoChannel_copy_block_small(struct o_102b3be0_0 *arg1, uint32_t arg2, struct o_10003710_v50 *arg3, uint32_t in_df);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define sqmoChannel_copy_block_small(a0, a1, a2, a3) sqmoChannel_copy_block_small((struct o_102098d0_0 *)(uintptr_t)(a0), (a1), (struct o_10003710_v50 *)(uintptr_t)(a2), (a3))
+#define sqmoChannel_copy_block_small(a0, a1, a2, a3) sqmoChannel_copy_block_small((struct o_102b3be0_0 *)(uintptr_t)(a0), (a1), (struct o_10003710_v50 *)(uintptr_t)(a2), (a3))
 #endif

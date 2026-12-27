@@ -1,30 +1,30 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100177a0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100177a0 */
+#define XI_TYPED
 #include "YmFntFlush_100177a0.h"
 
-void YmFntFlush(unsigned char *self, uint32_t pnx_sp0_src)
+void YmFntFlush(struct o_100177a0_0 *self)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    XI_ENTER
+    struct o_100030c0_v5 **eax;
     uint32_t esi;
-    uint32_t t1;
-    uint32_t t2;
-    t1 = xi_ld32(self + (8));
-    xi_st32(self + (0), (uint32_t)(0x10329ed0u));
-    if (t1 != 0u)
+    struct o_100030c0_v5 **t1;
+    uintptr_t t2;
+    t1 = self->f_8;
+    self->f_0 = (uintptr_t)c_10329ed0;
+    if (t1 != 0)
     {
         eax = t1;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax) + (0))) + (8))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, eax) + (0))), (uint32_t)(uintptr_t)(eax));
-        xi_st32(self + (8), (uint32_t)(0u));
+        XI_CALL_AT(0, (uintptr_t)(*eax)->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*eax), (uintptr_t)eax);
+        self->f_8 = 0;
     }
-    if (xi_ld32(self + (16)) != 0u)
+    if (self->f_10 != 0u)
     {
-        esi = xi_ld32(self + (16));
-        t2 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1045666cu))) + (12));
-        pnx_esp = pnx_sp0_src - 0x4u;
-        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t2) + (0))) + (312))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (0))), (uint32_t)(uintptr_t)(t2), (uint32_t)(uintptr_t)(esi));
+        esi = self->f_10;
+        t2 = ((struct o_10002be0_v0 *)g_1045666c)->f_c;
+        XI_CALL_AT(-4, (uintptr_t)((struct o_10017810_v6 *)(*((uintptr_t *)t2)))->f_138, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)(*((uintptr_t *)t2)), (uintptr_t)t2, (uintptr_t)esi);
     }
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YmFntFlush(a0, a1) (XI_SP(a1) YmFntFlush((struct o_100177a0_0 *)(uintptr_t)(a0)))

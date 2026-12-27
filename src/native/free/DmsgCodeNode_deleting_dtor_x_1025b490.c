@@ -1,26 +1,38 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1025b490.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1025b490 */
+#define XI_TYPED
 #include "DmsgCodeNode_deleting_dtor_x_1025b490.h"
-#include "XiString_dtor_1018d250.h"
 #include "operator_delete_10311bf0.h"
 
-void DmsgCodeNode_deleting_dtor_x(uint32_t param_1, uint32_t param_2, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+/* not converted yet: XiString_dtor */
+#ifdef XI_JUDGE32
+#include "XiString_dtor_1018d250.h"
+#ifdef XI_STACK
+#define XiString_dtor(sp, a0, a1, a3, a4, a5) (XiString_dtor)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5))
+#else
+#define XiString_dtor(sp, a0, a1, a3, a4, a5) (XiString_dtor)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5))
+#endif
+#else
+extern void XiString_dtor(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#define XiString_dtor(sp, ...) (XiString_dtor)(__VA_ARGS__)
+#endif
+void DmsgCodeNode_deleting_dtor_x(uintptr_t *param_1, uint32_t param_2, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_esi = 0u;
-*out_esi = (*out_ecx);
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x1033cefcu));
-      *out_eax = (XiString_dtor((*out_ecx), (*out_eax), (pnx_esp - 0x4u), &pnx_callee_ecx, out_edx, &pnx_callee_esi), 0u);
-      xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x1033cee0u));
-      if ((param_2 & 1) != 0) {
-        *out_eax = operator_delete(in_esi, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx);
-      }
-      *out_eax = (uint32_t)(param_1); return;
-/* COW_LIFTED END */
+    XI_ENTER
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    *out_esi = (uintptr_t)((struct o_10166330_5 *)(*out_ecx));
+    *param_1 = (uintptr_t)c_1033cefc;
+    *out_eax = (XiString_dtor(-4, (uintptr_t)((struct o_10166330_5 *)(*out_ecx)), (*out_eax), &pnx_callee_ecx, out_edx, &pnx_callee_esi), 0u);
+    *param_1 = (uintptr_t)c_1033cee0;
+    if ((param_2 & 1) != 0)
+    {
+        *out_eax = (XI_AT(-8) operator_delete(in_esi, out_eax, &pnx_callee_ecx));
+    }
+    *out_eax = (uintptr_t)param_1;
+    return;
 }
+
+#undef XiString_dtor
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define DmsgCodeNode_deleting_dtor_x(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a3) DmsgCodeNode_deleting_dtor_x((uintptr_t *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

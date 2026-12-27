@@ -1,37 +1,52 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101952c0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101952c0 */
+#define XI_TYPED
 #include "FsConfig_set_value_101952c0.h"
 #include "FsConfig_fn_10196040_10196040.h"
+
+/* not converted yet: FsConfig_getConfigEntry */
+#ifdef XI_JUDGE32
 #include "FsConfig_getConfigEntry_101954d0.h"
-
-void FsConfig_set_value(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_ebx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
+#define FsConfig_getConfigEntry(a0, a1, a2) ((uintptr_t)(uint32_t)(FsConfig_getConfigEntry)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2)))
+#else
+extern uintptr_t FsConfig_getConfigEntry(uintptr_t, uintptr_t, uintptr_t *);
+#endif
+void FsConfig_set_value(struct o_101952c0_0 *param_1, uint32_t param_2, uintptr_t param_3, uintptr_t in_ebx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-*out_edi = (*out_ecx);
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    int iVar2;
-    iVar1 = FsConfig_getConfigEntry(param_1, in_ebx, out_edx);
-      if (iVar1 == 0) {
-        *out_eax = (uint32_t)(0xffffffff); return;
-      }
-      if ((param_2 != 0xce) && ((int32_t)xi_ld32(XI_PTR(unsigned char *, iVar1) + (8)) == param_3)) {
-        *out_eax = (uint32_t)(0xffffffff); return;
-      }
-      iVar2 = (FsConfig_fn_10196040(iVar1, param_3, 0u, 0u, (pnx_esp - 0xcu), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
-      if (iVar2 < 0) {
-        *out_eax = (uint32_t)(0xffffffff); return;
-      }
-      if ((int32_t)xi_ld32(XI_PTR(unsigned char *, iVar1) + (12)) == 1) {
-        xi_st8(XI_PTR(unsigned char *, param_1) + (8), (uint8_t)(1));
-      }
-      if ((int32_t)xi_ld32(XI_PTR(unsigned char *, iVar1) + (12)) == 2) {
-        xi_st8(XI_PTR(unsigned char *, param_1) + (8), (uint8_t)(1));
-      }
-      *out_eax = (uint32_t)(1); return;
-/* COW_LIFTED END */
+    XI_ENTER
+    uintptr_t pnx_callee_ecx = 0u;
+    *out_edi = (uint32_t)(*out_ecx);
+    struct o_101952c0_v4 *iVar1;
+    uint32_t iVar2;
+    iVar1 = ((struct o_101952c0_v4 *)FsConfig_getConfigEntry((uintptr_t)param_1, in_ebx, out_edx));
+    if (iVar1 == 0)
+    {
+        *out_eax = 0xffffffff;
+        return;
+    }
+    if ((param_2 != 0xce) && ((int32_t)iVar1->f_8 == param_3))
+    {
+        *out_eax = 0xffffffff;
+        return;
+    }
+    iVar2 = ((XI_AT(-12) FsConfig_fn_10196040((struct o_10196040_0 *)iVar1, param_3, 0u, 0u, out_eax, &pnx_callee_ecx, out_edx)), (uint32_t)(*out_eax));
+    if (iVar2 < 0)
+    {
+        *out_eax = 0xffffffff;
+        return;
+    }
+    if (((int32_t)iVar1->f_c) == 1)
+    {
+        param_1->f_8 = (uint8_t)1;
+    }
+    if (((int32_t)iVar1->f_c) == 2)
+    {
+        param_1->f_8 = (uint8_t)1;
+    }
+    *out_eax = 1;
+    return;
 }
+
+#undef FsConfig_getConfigEntry
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsConfig_set_value(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a4) FsConfig_set_value((struct o_101952c0_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

@@ -9,11 +9,11 @@ uintptr_t CTkMenuMng_HaveActiveWindow(uintptr_t self, uintptr_t *out_ecx)
     {
         return (uint32_t)eax & 0xFFFFFF00u;
     }
-    if (((struct o_1015edb0_v0 *)eax)->f_10 == 0xEu)
+    if (((struct o_1015ed80_1 *)eax)->f_10 == 0xEu)
     {
         return (uint32_t)eax & 0xFFFFFF00u;
     }
-    uint32_t b = ((struct o_1015edb0_v0 *)eax)->f_70;
+    uint32_t b = ((struct o_1015ed80_1 *)eax)->f_70;
     *out_ecx = (uint32_t)((uint32_t)(((uint32_t)self & 0xFFFFFF00u) | b));
     if (b != 0u)
     {

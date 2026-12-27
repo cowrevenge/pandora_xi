@@ -6,7 +6,7 @@ void XiActor_XiActor_clear_debug_counters(void)
 {
     g_1047d614 = 0;
     g_1047d618 = 0;
-    g_1047d61c = 0;
+    g_1047d61c.f_0_4 = 0;
     g_1047d620 = 0;
     g_1047d624 = 0;
     g_1047d628 = 0;

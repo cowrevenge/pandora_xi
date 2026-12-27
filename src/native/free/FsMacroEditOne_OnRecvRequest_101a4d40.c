@@ -5,12 +5,18 @@
 /* not converted yet: TargetMenu_SetText */
 #ifdef XI_JUDGE32
 #include "TargetMenu_SetText_10150ce0.h"
-#define TargetMenu_SetText(a0, a1, a2, a3, a4, a5, a7) (TargetMenu_SetText)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7))
+#ifdef XI_STACK
+#define TargetMenu_SetText(sp, a0, a1, a2, a3, a4, a5, a7) (TargetMenu_SetText)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a7))
+#else
+#define TargetMenu_SetText(sp, a0, a1, a2, a3, a4, a5, a7) (TargetMenu_SetText)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7))
+#endif
 #else
 extern void TargetMenu_SetText(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+#define TargetMenu_SetText(sp, ...) (TargetMenu_SetText)(__VA_ARGS__)
 #endif
 void FsMacroEditOne_OnRecvRequest(uint32_t arg1, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t eax;
     uintptr_t edx;
     uint32_t t1;
@@ -32,7 +38,7 @@ void FsMacroEditOne_OnRecvRequest(uint32_t arg1, uint32_t in_edx, uintptr_t *out
 L_101a4d55:;
     *out_eax = arg1;
     *out_edx = in_edx;
-    t1 = (TargetMenu_SetText(g_1057847c, 0u, 2u, eax, edx, 0u, out_edx), 0u);
+    t1 = (TargetMenu_SetText(-12, g_1057847c, 0u, 2u, eax, edx, 0u, out_edx), 0u);
     t2 = (*out_edx);
     eax = t1;
     edx = t2;
@@ -41,5 +47,7 @@ L_101a4d64:;
     return;
 }
 
+#undef TargetMenu_SetText
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsMacroEditOne_OnRecvRequest(a0, a1, a2, a3, a4) FsMacroEditOne_OnRecvRequest((a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))
+#define FsMacroEditOne_OnRecvRequest(a0, a1, a2, a3, a4) (XI_SP(a2) FsMacroEditOne_OnRecvRequest((a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

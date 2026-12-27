@@ -6,14 +6,14 @@
 uint32_t FsBufferedLog_open(struct o_1018ebc0_0 *self, uintptr_t in_edx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_ecx = 0u;
-    struct o_1018ebc0_v4 *ecx;
+    uintptr_t ecx;
     uint32_t edx;
-    if (self->f_c->f_60 == 0u)
+    if (((struct o_1018ebc0_v4 *)self->f_c)->f_60 == 0u)
     {
         ecx = self->f_c;
         goto L_1018ebd2;
     }
-    edx = ((uint32_t)in_edx & 0xffffff00u) | self->f_c->f_60;
+    edx = ((uint32_t)in_edx & 0xffffff00u) | ((struct o_1018ebc0_v4 *)self->f_c)->f_60;
     *out_edx = edx;
     return 1u;
 L_1018ebd2:;

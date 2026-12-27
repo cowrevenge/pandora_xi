@@ -4,6 +4,7 @@
 
 void CTkMsgWinData_compare_routine(uintptr_t self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -47,7 +48,7 @@ void CTkMsgWinData_compare_routine(uintptr_t self, uint32_t arg1, uint32_t arg2,
             ecx = (uint32_t)((uint32_t)(((uint32_t)self & 0xffff0000u) | ((struct o_1012aa50_1 *)self)->f_1c));
             *out_eax = (uint32_t)eax;
             *out_edx = in_edx;
-            t1 = XI_CALL((uintptr_t)((uint32_t)eax), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)ecx);
+            t1 = XI_CALL_AT(0, (uintptr_t)((uint32_t)eax), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)ecx);
             t2 = (uint32_t)(*out_edx);
             eax = t1;
             edx = t2;
@@ -58,4 +59,4 @@ void CTkMsgWinData_compare_routine(uintptr_t self, uint32_t arg1, uint32_t arg2,
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkMsgWinData_compare_routine(a0, a1, a2, a3, a4, a5, a6) CTkMsgWinData_compare_routine((uintptr_t)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))
+#define CTkMsgWinData_compare_routine(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a4) CTkMsgWinData_compare_routine((uintptr_t)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

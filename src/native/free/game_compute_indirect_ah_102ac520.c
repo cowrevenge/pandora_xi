@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "game_compute_indirect_ah_102ac520.h"
 
-uint32_t game_compute_indirect_ah(struct o_10268580_v11 *arg1)
+uint32_t game_compute_indirect_ah(struct o_10267640_5 *arg1)
 {
     return arg1->f_50;
     return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define game_compute_indirect_ah(a0) game_compute_indirect_ah((struct o_10268580_v11 *)(uintptr_t)(a0))
+#define game_compute_indirect_ah(a0) game_compute_indirect_ah((struct o_10267640_5 *)(uintptr_t)(a0))

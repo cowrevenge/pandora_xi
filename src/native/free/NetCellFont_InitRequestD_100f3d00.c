@@ -1,33 +1,37 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100f3d00.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100f3d00 */
+#define XI_TYPED
 #include "NetCellFont_InitRequestD_100f3d00.h"
 #include "FFMsg_fn_100f32b0_100f32b0.h"
 
-uint32_t NetCellFont_InitRequestD(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uintptr_t NetCellFont_InitRequestD(struct o_100f3d00_0 *self, uintptr_t arg4, uintptr_t arg5, uintptr_t arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t in_edi, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t t1;
-    uint32_t t2;
-    if (xi_ld16(self + (4184)) == 0u) goto L_100f3d13;
+    XI_ENTER
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t t1;
+    uintptr_t t2;
+    if (self->f_1058 == 0u)
+    {
+        goto L_100f3d13;
+    }
     return 3u;
-L_100f3d13: ;
-    xi_st32(self + (0), (uint32_t)(arg1));
-    xi_st16(self + (4184), (uint16_t)((uint16_t)arg2));
-    xi_st32(self + (4172), (uint32_t)(arg4));
-    xi_st32(self + (4168), (uint32_t)(arg5));
-    xi_st32(self + (4176), (uint32_t)(0u));
-    xi_st32(self + (4180), (uint32_t)(0u));
-    xi_st32(self + (208), (uint32_t)(arg3));
-    xi_st8(self + (520), (uint8_t)(0u));
+L_100f3d13:;
+    self->f_0 = arg1;
+    self->f_1058 = (uint16_t)((uint16_t)arg2);
+    self->f_104c = arg4;
+    self->f_1048 = arg5;
+    self->f_1050 = 0u;
+    self->f_1054 = 0u;
+    self->f_d0 = arg3;
+    self->f_208 = (uint8_t)0u;
     *out_eax = 0u;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (uint32_t)(uintptr_t)(FFMsg_fn_100f32b0(0u, (struct FFMsg *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0x103622c8u, in_edi, arg3, in_esi, in_esi, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
+    t1 = (XI_AT(-8) FFMsg_fn_100f32b0(0u, (struct o_100f32b0_1 *)self, (uint32_t *)(&g_103622c8), in_edi, arg3, in_esi, (struct o_100f32b0_1 *)in_esi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t2 = (*out_edx);
     *out_edx = t2;
     return t1;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define NetCellFont_InitRequestD(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)(XI_SP(a8) NetCellFont_InitRequestD((struct o_100f3d00_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))))

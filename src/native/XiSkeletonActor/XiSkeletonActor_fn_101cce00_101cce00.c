@@ -2,18 +2,18 @@
 #define XI_TYPED
 #include "XiSkeletonActor_fn_101cce00_101cce00.h"
 
-void XiSkeletonActor_fn_101cce00(uint32_t param_1, uintptr_t *out_eax)
+void XiSkeletonActor_fn_101cce00(uintptr_t param_1, uintptr_t *out_eax)
 {
     uint32_t iVar1;
     iVar1 = 0x809f;
     if (((int32_t)param_1) < 0x100)
     {
-        *out_eax = (uint32_t)(param_1 + 0x809f);
+        *out_eax = (uint32_t)((uint32_t)param_1 + 0x809f);
         return;
     }
     if (((int32_t)param_1) < 0x200)
     {
-        *out_eax = (uint32_t)(param_1 + 0xc7ef);
+        *out_eax = (uint32_t)((uint32_t)param_1 + 0xc7ef);
         return;
     }
     if (((int32_t)param_1) < 0xe00)
@@ -23,11 +23,11 @@ void XiSkeletonActor_fn_101cce00(uint32_t param_1, uintptr_t *out_eax)
     }
     if ((((int32_t)param_1) < 0xf00) || (((int32_t)param_1) < 0x1000))
     {
-        iVar1 = param_1 + 0xe75b;
+        iVar1 = (uint32_t)param_1 + 0xe75b;
     }
     *out_eax = iVar1;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiSkeletonActor_fn_101cce00(a0, a1) XiSkeletonActor_fn_101cce00((a0), (uintptr_t *)(uintptr_t)(a1))
+#define XiSkeletonActor_fn_101cce00(a0, a1) XiSkeletonActor_fn_101cce00((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

@@ -3,18 +3,19 @@
 #include "FsMPaletteOneMenu_fn_101a3780_101a3780.h"
 #include "operator_delete_10311bf0.h"
 
-void FsMPaletteOneMenu_fn_101a3780(struct o_101a3780_0 *param_1, uint32_t param_2, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+void FsMPaletteOneMenu_fn_101a3780(uintptr_t *param_1, uint32_t param_2, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
+    XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     *out_esi = (uint32_t)(*out_ecx);
-    param_1->a_0[0].a_0[0].f_0 = (uintptr_t)c_10337364;
+    *param_1 = (uintptr_t)c_10337364;
     if ((param_2 & 1) != 0)
     {
-        operator_delete(in_esi, out_eax, &pnx_callee_ecx);
+        (XI_AT(-8) operator_delete(in_esi, out_eax, &pnx_callee_ecx));
     }
     *out_eax = (uintptr_t)param_1;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsMPaletteOneMenu_fn_101a3780(a0, a1, a2, a3, a4, a5, a6, a7) FsMPaletteOneMenu_fn_101a3780((struct o_101a3780_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))
+#define FsMPaletteOneMenu_fn_101a3780(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a3) FsMPaletteOneMenu_fn_101a3780((uintptr_t *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

@@ -9,7 +9,7 @@ uint32_t FsMainConfigMenu_OnDrawCalc_shared_step(void)
     {
         return 0u;
     }
-    uint32_t flag = (((struct o_101bcb60_v0 *)ptr)->f_4 == 1u) ? 1u : 0u;
+    uint32_t flag = (((struct o_101a8c80_v44 *)ptr)->f_4 == 1u) ? 1u : 0u;
     return ((uint32_t)ptr & 0xFFFFFF00u) | flag;
     return 0u;
 }

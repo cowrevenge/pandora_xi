@@ -1,44 +1,52 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1015b190.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1015b190 */
+#define XI_TYPED
 #include "TargetMenu_IsCachedPtrMatch_1015b190.h"
 
-uint32_t TargetMenu_IsCachedPtrMatch(unsigned char *self)
+uintptr_t TargetMenu_IsCachedPtrMatch(struct o_1015b190_0 *self)
 {
-uint32_t eax;
-
-    if (xi_ld32(self + (5360)) == 0u)
+    uintptr_t eax;
+    if (self->f_14f0 == 0)
     {
-        eax = xi_ld32(self + (5360));
+        eax = self->f_14f0;
         goto L_1015b1ce;
     }
-    eax = xi_ld32(self + (5360));
-    if (xi_ld8(XI_PTR(unsigned char *, eax) + (0)) != 0xffu) goto L_1015b1ce;
-    if (xi_ld8(self + (5544)) == 0u)
+    eax = self->f_14f0;
+    if ((*((uint8_t *)eax)) != 0xffu)
     {
-        eax = (eax & 0xffffff00u) | xi_ld8(self + (5544));
         goto L_1015b1ce;
     }
-    eax = (eax & 0xffffff00u) | xi_ld8(self + (5544));
-    if (xi_ld8(self + (5545)) == 0u)
+    if (self->f_15a8 == 0u)
     {
-        eax = (eax & 0xffffff00u) | xi_ld8(self + (5545));
+        eax = ((uint32_t)eax & 0xffffff00u) | self->f_15a8;
         goto L_1015b1ce;
     }
-    if (xi_ld32(self + (5304)) == 0u)
+    eax = ((uint32_t)eax & 0xffffff00u) | self->f_15a8;
+    if (self->f_15a9 == 0u)
     {
-        eax = xi_ld32(self + (5304));
+        eax = (((uint32_t)eax) & 0xffffff00u) | self->f_15a9;
         goto L_1015b1ce;
     }
-    eax = xi_ld32(self + (5304));
-    if (xi_ld32(XI_PTR(unsigned char *, eax) + (0)) == 0u)
+    if (self->f_14b8 == 0)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
+        eax = self->f_14b8;
         goto L_1015b1ce;
     }
-    eax = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
-    if (xi_ld32(self + (5296)) != eax) goto L_1015b1ce;
-    return (eax & 0xffffff00u) | 1u;
-L_1015b1ce: ;
-    return eax & 0xffffff00u;
+    eax = self->f_14b8;
+    if ((*((uintptr_t *)eax)) == 0)
+    {
+        eax = *((uintptr_t *)eax);
+        goto L_1015b1ce;
+    }
+    eax = *((uintptr_t *)eax);
+    if (self->f_14b0 != eax)
+    {
+        goto L_1015b1ce;
+    }
+    return ((uint32_t)eax & 0xffffff00u) | 1u;
+L_1015b1ce:;
+    return (uint32_t)eax & 0xffffff00u;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define TargetMenu_IsCachedPtrMatch(a0) ((uint32_t)(uintptr_t)TargetMenu_IsCachedPtrMatch((struct o_1015b190_0 *)(uintptr_t)(a0)))

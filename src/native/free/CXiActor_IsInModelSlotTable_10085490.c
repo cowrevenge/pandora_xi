@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CXiActor_IsInModelSlotTable_10085490.h"
 
-uint32_t CXiActor_IsInModelSlotTable(struct o_10085490_0 *self)
+uintptr_t CXiActor_IsInModelSlotTable(struct o_10085490_0 *self)
 {
     uintptr_t eax;
     if (self->f_70 == 0)
@@ -63,8 +63,8 @@ L_100854f7:;
     return ((uint32_t)eax & 0xffffff00u) | 1u;
 L_100854fa:;
     return (uint32_t)eax & 0xffffff00u;
-    return (uint32_t)eax;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CXiActor_IsInModelSlotTable(a0) CXiActor_IsInModelSlotTable((struct o_10085490_0 *)(uintptr_t)(a0))
+#define CXiActor_IsInModelSlotTable(a0) ((uint32_t)(uintptr_t)CXiActor_IsInModelSlotTable((struct o_10085490_0 *)(uintptr_t)(a0)))

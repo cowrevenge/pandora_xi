@@ -13,7 +13,7 @@ void script_eval_logical_expression_shared_step_c(uintptr_t param_1, uintptr_t *
         {
             if (cVar2 == '.')
             {
-                *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (1 & 0xffu));
+                *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (1 & 0xffu));
                 return;
             }
             pcVar1 = (uint32_t)param_1 + 1;
@@ -21,7 +21,7 @@ void script_eval_logical_expression_shared_step_c(uintptr_t param_1, uintptr_t *
             cVar2 = *((uint8_t *)pcVar1);
         }
     }
-    *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (0 & 0xffu));
+    *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (0 & 0xffu));
     return;
 }
 

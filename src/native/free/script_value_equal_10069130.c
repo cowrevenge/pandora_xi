@@ -5,16 +5,26 @@
 /* not converted yet: script_value_to_int */
 #ifdef XI_JUDGE32
 #include "script_value_to_int_10069970.h"
-#define script_value_to_int(a0, a1, a3, a4, a5) ((uintptr_t)(uint32_t)(script_value_to_int)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a3), (a4), (a5)))
+#ifdef XI_STACK
+#define script_value_to_int(sp, a0, a1, a3, a4, a5) ((uintptr_t)(uint32_t)(script_value_to_int)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (a3), (a4), (a5)))
+#else
+#define script_value_to_int(sp, a0, a1, a3, a4, a5) ((uintptr_t)(uint32_t)(script_value_to_int)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a3), (a4), (a5)))
+#endif
 #else
 extern uintptr_t script_value_to_int(uintptr_t, uintptr_t, double *, unsigned *, uint32_t);
+#define script_value_to_int(sp, ...) (script_value_to_int)(__VA_ARGS__)
 #endif
 /* not converted yet: CMoSchedularTask_Interpret_forward_helper_shared_step */
 #ifdef XI_JUDGE32
 #include "CMoSchedularTask_Interpret_forward_helper_shared_step_100699a0.h"
-#define CMoSchedularTask_Interpret_forward_helper_shared_step(a0, a1, a3, a4, a5) ((uintptr_t)(uint32_t)(CMoSchedularTask_Interpret_forward_helper_shared_step)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a3), (a4), (a5)))
+#ifdef XI_STACK
+#define CMoSchedularTask_Interpret_forward_helper_shared_step(sp, a0, a1, a3, a4, a5) ((uintptr_t)(uint32_t)(CMoSchedularTask_Interpret_forward_helper_shared_step)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(xi_my + (sp)), (a3), (a4), (a5)))
+#else
+#define CMoSchedularTask_Interpret_forward_helper_shared_step(sp, a0, a1, a3, a4, a5) ((uintptr_t)(uint32_t)(CMoSchedularTask_Interpret_forward_helper_shared_step)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a3), (a4), (a5)))
+#endif
 #else
 extern uintptr_t CMoSchedularTask_Interpret_forward_helper_shared_step(uintptr_t, uintptr_t, double *, unsigned *, uint32_t);
+#define CMoSchedularTask_Interpret_forward_helper_shared_step(sp, ...) (CMoSchedularTask_Interpret_forward_helper_shared_step)(__VA_ARGS__)
 #endif
 /* not converted yet: script_value_to_float */
 #ifdef XI_JUDGE32
@@ -23,42 +33,43 @@ extern uintptr_t CMoSchedularTask_Interpret_forward_helper_shared_step(uintptr_t
 #else
 extern uintptr_t script_value_to_float(uintptr_t, double *, unsigned *, uint32_t);
 #endif
-uint32_t script_value_equal(struct o_1003c740_0 *self, struct o_100141c0_0 *arg1, uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
+uint32_t script_value_equal(struct o_10068f80_0 *self, struct o_10068380_v23 *arg1, uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
 {
+    XI_ENTER
     double d2;
     double d4;
-    uint32_t eax;
+    uintptr_t eax;
     double loc_4_f;
     uint32_t t1;
-    uint32_t t10;
-    uint32_t t3;
-    uint32_t t5;
+    uintptr_t t10;
+    uintptr_t t3;
+    uintptr_t t5;
     uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
+    uintptr_t t7;
+    uintptr_t t8;
     uint32_t t9;
-    if (self->f_4 == 0u)
+    if (self->a_0[0].f_4 == 0)
     {
         goto L_1006919b;
     }
-    eax = self->f_4;
+    eax = self->a_0[0].f_4;
     if (eax == 1u)
     {
         goto L_1006917d;
     }
-    eax = eax - 1u;
-    if (eax == 1u)
+    eax = (uint32_t)eax - 1u;
+    if (((uint32_t)eax) == 1u)
     {
         goto L_1006914b;
     }
-    eax = eax - 1u;
-    return eax & 0xffffff00u;
+    eax = ((uint32_t)eax) - 1u;
+    return ((uint32_t)eax) & 0xffffff00u;
 L_1006914b:;
     *out_edx = in_edx;
-    ((uint32_t)script_value_to_float((uintptr_t)self, pnx_st, pnx_top, 0u));
+    script_value_to_float((uintptr_t)self, pnx_st, pnx_top, 0u);
     t1 = (uint32_t)(*out_edx);
     d2 = xi_fpop(pnx_st, pnx_top);
-    t3 = ((uint32_t)script_value_to_float((uintptr_t)arg1, pnx_st, pnx_top, 0u));
+    t3 = script_value_to_float((uintptr_t)arg1, pnx_st, pnx_top, 0u);
     d4 = xi_fpop(pnx_st, pnx_top);
     if (!(d4 < ((double)((float)d2))))
     {
@@ -71,18 +82,22 @@ L_10069175:;
     return 0u;
 L_1006917d:;
     *out_edx = in_edx;
-    t5 = ((uint32_t)CMoSchedularTask_Interpret_forward_helper_shared_step((uintptr_t)arg1, (uint32_t)(*out_edx), pnx_st, pnx_top, 0u));
+    t5 = CMoSchedularTask_Interpret_forward_helper_shared_step(-16, (uintptr_t)arg1, (*out_edx), pnx_st, pnx_top, 0u);
     t6 = (uint32_t)(*out_edx);
-    t7 = ((uint32_t)CMoSchedularTask_Interpret_forward_helper_shared_step((uintptr_t)self, (uint32_t)(*out_edx), pnx_st, pnx_top, 0u));
-    return t5 < t7;
+    t7 = CMoSchedularTask_Interpret_forward_helper_shared_step(-16, (uintptr_t)self, (*out_edx), pnx_st, pnx_top, 0u);
+    return (uint32_t)t5 < (uint32_t)t7;
 L_1006919b:;
     *out_edx = in_edx;
-    t8 = ((uint32_t)script_value_to_int((uintptr_t)arg1, (uint32_t)(*out_edx), pnx_st, pnx_top, 0u));
+    t8 = script_value_to_int(-16, (uintptr_t)arg1, (*out_edx), pnx_st, pnx_top, 0u);
     t9 = (uint32_t)(*out_edx);
-    t10 = ((uint32_t)script_value_to_int((uintptr_t)self, (uint32_t)(*out_edx), pnx_st, pnx_top, 0u));
-    return (t10 & 0xffffff00u) | (((int32_t)t10) > ((int32_t)t8));
-    return eax;
+    t10 = script_value_to_int(-16, (uintptr_t)self, (*out_edx), pnx_st, pnx_top, 0u);
+    return ((uint32_t)t10 & 0xffffff00u) | (((int32_t)t10) > ((int32_t)t8));
+    return (uint32_t)eax;
 }
 
+#undef script_value_to_int
+#undef CMoSchedularTask_Interpret_forward_helper_shared_step
+#undef script_value_to_float
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define script_value_equal(a0, a1, a2, a3, a4, a5, a6, a7) script_value_equal((struct o_1003c740_0 *)(uintptr_t)(a0), (struct o_100141c0_0 *)(uintptr_t)(a1), (a2), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a7))
+#define script_value_equal(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a3) script_value_equal((struct o_10068f80_0 *)(uintptr_t)(a0), (struct o_10068380_v23 *)(uintptr_t)(a1), (a2), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a7)))

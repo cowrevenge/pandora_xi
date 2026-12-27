@@ -3,10 +3,10 @@
 #include "XiActor_XiActor_get_indexed_sub_entity_10084aa0.h"
 #include "Entity_GetIndexedPtr_10097a40.h"
 
-void XiActor_XiActor_get_indexed_sub_entity(struct o_100833b0_0 *param_1, struct o_10084aa0_1 *in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
+void XiActor_XiActor_get_indexed_sub_entity(struct o_1003b740_v3 *param_1, struct o_10084aa0_1 *in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     uintptr_t iVar1;
-    if (param_1->f_70 != 0)
+    if (param_1->a_34[15].f_0 != 0)
     {
         iVar1 = (uintptr_t)Entity_GetIndexedPtr((struct o_10097a40_0 *)in_esi);
         if (iVar1 != 0)
@@ -21,4 +21,4 @@ void XiActor_XiActor_get_indexed_sub_entity(struct o_100833b0_0 *param_1, struct
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiActor_XiActor_get_indexed_sub_entity(a0, a1, a2, a3) XiActor_XiActor_get_indexed_sub_entity((struct o_100833b0_0 *)(uintptr_t)(a0), (struct o_10084aa0_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))
+#define XiActor_XiActor_get_indexed_sub_entity(a0, a1, a2, a3) XiActor_XiActor_get_indexed_sub_entity((struct o_1003b740_v3 *)(uintptr_t)(a0), (struct o_10084aa0_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

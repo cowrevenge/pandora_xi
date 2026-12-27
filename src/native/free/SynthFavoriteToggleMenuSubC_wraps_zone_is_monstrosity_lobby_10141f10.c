@@ -10,15 +10,15 @@
 #else
 extern uintptr_t zone_is_monstrosity_lobby(void);
 #endif
-uint32_t SynthFavoriteToggleMenuSubC_wraps_zone_is_monstrosity_lobby(void *self, uint32_t arg1, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t SynthFavoriteToggleMenuSubC_wraps_zone_is_monstrosity_lobby(void *self, uintptr_t arg1, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t ecx;
-    uint32_t edx;
+    uintptr_t edx;
     uintptr_t esi;
     uintptr_t t1;
     uintptr_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     uint32_t t4;
     ecx = (uintptr_t)self;
     edx = in_edx;
@@ -28,8 +28,8 @@ L_10141f18:;
     *out_edx = edx;
     t1 = menu_mp_fn_10141c20(esi, 0u, &pnx_callee_eax);
     t2 = (*out_ecx);
-    t3 = (uint32_t)(*out_edx);
-    if (((uint16_t)t1) == arg1)
+    t3 = (*out_edx);
+    if ((uint16_t)t1 == arg1)
     {
         goto L_10141f46;
     }
@@ -47,5 +47,7 @@ L_10141f46:;
     return 0u;
 }
 
+#undef zone_is_monstrosity_lobby
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SynthFavoriteToggleMenuSubC_wraps_zone_is_monstrosity_lobby(a0, a1, a2, a3, a4, a5) SynthFavoriteToggleMenuSubC_wraps_zone_is_monstrosity_lobby((void *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))
+#define SynthFavoriteToggleMenuSubC_wraps_zone_is_monstrosity_lobby(a0, a1, a2, a3, a4, a5) SynthFavoriteToggleMenuSubC_wraps_zone_is_monstrosity_lobby((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

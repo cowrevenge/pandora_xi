@@ -4,14 +4,14 @@
 
 void YkWndMessageList_GetData(struct o_10200650_0 *param_1, uintptr_t *param_2, uintptr_t *param_3)
 {
-    if (((((int32_t)param_1->f_68) == 0) || (((int32_t)param_1->f_6c) == 0)) || (((int32_t)param_1->f_50) <= ((int32_t)param_1->f_54)))
+    if (((((int32_t)param_1->a_0[26].f_0) == 0) || (((int32_t)param_1->a_0[27].f_0) == 0)) || (((int32_t)param_1->a_0[20].f_0) <= ((int32_t)param_1->a_0[21].f_0)))
     {
         *param_2 = 0;
         *param_3 = 0;
         return;
     }
-    *param_2 = (uint32_t)((uint32_t)(((int32_t)param_1->f_68) + (((int32_t)param_1->f_54) * 0x54)));
-    *param_3 = (uint32_t)((uint32_t)((((int32_t)param_1->f_54) * 0x50) + ((int32_t)param_1->f_6c)));
+    *param_2 = (uint32_t)((uint32_t)(((int32_t)param_1->a_0[26].f_0) + (((int32_t)param_1->a_0[21].f_0) * 0x54)));
+    *param_3 = (uint32_t)((uint32_t)((((int32_t)param_1->a_0[21].f_0) * 0x50) + ((int32_t)param_1->a_0[27].f_0)));
     return;
 }
 

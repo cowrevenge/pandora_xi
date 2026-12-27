@@ -1,25 +1,28 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100367c0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100367c0 */
+#define XI_TYPED
 #include "CYySoundElem_IsTimerPositive_100367c0.h"
 #include "CYySoundElem_IsHandleInFrameList_100367f0.h"
 
-uint32_t CYySoundElem_IsTimerPositive(unsigned char *self, uint32_t in_fswx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax)
+uint32_t CYySoundElem_IsTimerPositive(struct o_100367c0_0 *self, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-double d1;
-    uint32_t eax;
-    uint32_t t2;
+    double d1;
+    uintptr_t eax;
+    struct x_XiDateTime *t2;
     uint32_t t3;
-    d1 = (double)xi_ldf32(self + (484));
-    if ((xi_fsw(d1, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx) & 0x4100u) != 0u) goto L_100367d8;
-    eax = xi_fsw(d1, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx) & 0x4100u;
-    return (eax & 0xffffff00u) | 1u;
-L_100367d8: ;
-    t2 = xi_ld32(self + (480));
-    *out_eax = t2;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t3 = CYySoundElem_IsHandleInFrameList(t2, eax);
+    d1 = (double)self->f_1e4;
+    if ((xi_fsw(d1, (double)g_103295d8, (*pnx_top), 0u, in_fswx) & 0x4100u) != 0u)
+    {
+        goto L_100367d8;
+    }
+    eax = xi_fsw(d1, (double)g_103295d8, (*pnx_top), 0u, in_fswx) & 0x4100u;
+    return (((uint32_t)eax) & 0xffffff00u) | 1u;
+L_100367d8:;
+    t2 = self->f_1e0;
+    *out_eax = (uintptr_t)t2;
+    t3 = CYySoundElem_IsHandleInFrameList((uintptr_t)t2, eax);
     return t3;
-    return eax;
+    return (uint32_t)eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CYySoundElem_IsTimerPositive(a0, a1, a2, a3, a4, a5, a6) CYySoundElem_IsTimerPositive((struct o_100367c0_0 *)(uintptr_t)(a0), (a1), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a6))

@@ -1,29 +1,31 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10249cb0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10249cb0 */
+#define XI_TYPED
 #include "sound_cache_evict_shared_step_shared_step_10249cb0.h"
 
-void sound_cache_evict_shared_step_shared_step(uint32_t arg1)
+void sound_cache_evict_shared_step_shared_step(uintptr_t arg1)
 {
-uint32_t eax;
+    uintptr_t eax;
     uint32_t ecx;
-
-    if (arg1 != 0u)
+    if (arg1 != 0)
     {
-        eax = (XI_GLOBAL(uint32_t, 0x106690fcu));
-L_10249cbd: ;
-        if (xi_ld32(XI_PTR(unsigned char *, eax) + (0)) != 0u)
+        eax = g_106690fc;
+    L_10249cbd:;
+        if (((struct o_10249c80_v0 *)eax)->f_0 != 0)
         {
-            if ((int32_t)xi_ld32(XI_PTR(unsigned char *, eax) + (8)) > (int32_t)arg1)
+            if (((int32_t)((struct o_10249c80_v0 *)eax)->f_8) > ((int32_t)arg1))
             {
-                ecx = xi_ld32(XI_PTR(unsigned char *, eax) + (8));
-                xi_st32(XI_PTR(unsigned char *, eax) + (8), (uint32_t)(ecx - 1u));
+                ecx = (uint32_t)((struct o_10249c80_v0 *)eax)->f_8;
+                ((struct o_10249c80_v0 *)eax)->f_8 = (uint32_t)(ecx - 1u);
             }
         }
-        if (eax + 0xcu < (XI_GLOBAL(uint32_t, 0x106690fcu)) + 0x108u)
+        if ((uintptr_t)((((struct o_10249c80_v0 *)eax) + (1))) < (g_106690fc + 0x108u))
         {
-            eax = eax + 0xcu;
+            eax = (uintptr_t)((((struct o_10249c80_v0 *)eax) + (1)));
             goto L_10249cbd;
         }
     }
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define sound_cache_evict_shared_step_shared_step(a0) sound_cache_evict_shared_step_shared_step((uintptr_t)(uintptr_t)(a0))

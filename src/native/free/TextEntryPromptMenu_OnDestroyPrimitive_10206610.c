@@ -1,53 +1,76 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10206610.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10206610 */
+#define XI_TYPED
 #include "TextEntryPromptMenu_OnDestroyPrimitive_10206610.h"
 #include "YkWndPasswd_Clear_10206420.h"
-#include "YkWndPasswd_OnDestroyPrimitive_102064f0.h"
 
-void TextEntryPromptMenu_OnDestroyPrimitive(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: YkWndPasswd_OnDestroyPrimitive */
+#ifdef XI_JUDGE32
+#include "YkWndPasswd_OnDestroyPrimitive_102064f0.h"
+#ifdef XI_STACK
+#define YkWndPasswd_OnDestroyPrimitive(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9, a10, a11) (YkWndPasswd_OnDestroyPrimitive)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11))
+#else
+#define YkWndPasswd_OnDestroyPrimitive(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9, a10, a11) (YkWndPasswd_OnDestroyPrimitive)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11))
+#endif
+#else
+extern void YkWndPasswd_OnDestroyPrimitive(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#define YkWndPasswd_OnDestroyPrimitive(sp, ...) (YkWndPasswd_OnDestroyPrimitive)(__VA_ARGS__)
+#endif
+void TextEntryPromptMenu_OnDestroyPrimitive(uint32_t pnx_entry, struct o_10206610_1 *self, uint32_t in_eax, uint32_t in_edx, uintptr_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_esi = 0u;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    ;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    struct o_10206610_6 *t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
     switch (pnx_entry)
     {
-    case 0x1020661cu: eax = in_eax; ecx = (*out_ecx); edx = (*out_edx); goto E_1020661c;
-    case 0x1020662du: eax = in_eax; ecx = (*out_ecx); edx = (*out_edx); goto E_1020662d;
-    default: break;
+        case 1:
+            eax = in_eax;
+            ecx = (uintptr_t)((struct o_10206610_6 *)(*out_ecx));
+            edx = (*out_edx);
+            goto E_1020661c;
+        case 2:
+            eax = in_eax;
+            ecx = (uintptr_t)((struct o_10206610_6 *)(*out_ecx));
+            edx = (*out_edx);
+            goto E_1020662d;
+        default:
+            break;
     }
-E_10206610:
+E_10206610:;
     *out_edx = in_edx;
-    (YkWndPasswd_Clear((uint32_t *)(uintptr_t)(uintptr_t)(self)), 0u);
-    t1 = (*out_ecx);
+    (YkWndPasswd_Clear((struct o_10206420_0 *)self), 0u);
+    t1 = ((struct o_10206610_6 *)(*out_ecx));
     t2 = (*out_edx);
-    if (xi_ld32(XI_PTR(unsigned char *, t1) + (56)) == 0u)
+    if (t1->f_38 == 0)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, t1) + (56));
+        eax = (uintptr_t)t1->f_38;
         edx = t2;
         goto L_1020662d;
     }
-    eax = xi_ld32(XI_PTR(unsigned char *, t1) + (56));
-    ecx = t1;
+    eax = (uintptr_t)t1->f_38;
+    ecx = (uintptr_t)t1;
     edx = t2;
-E_1020661c:
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (YkWndPasswd_OnDestroyPrimitive(0u, XI_CAST(unsigned char *, ecx), 0u, edx, in_esi, in_esi, (pnx_esp - 0x8u), 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
+E_1020661c:;
+    (YkWndPasswd_OnDestroyPrimitive(-8, 0x0u, (uintptr_t)((struct o_10206610_v15 *)ecx), 0u, edx, in_esi, in_esi, 0u, &pnx_callee_eax, out_ecx, out_edx, &pnx_callee_esi), (uint32_t)pnx_callee_eax);
     t3 = (*out_edx);
-    t4 = (XI_GLOBAL(uint32_t, 0x1062193cu));
-    xi_st8(XI_PTR(unsigned char *, t4) + (76), (uint8_t)(0u));
+    t4 = g_1062193c;
+    ((struct o_101618b0_v0 *)t4)->f_4c = (uint8_t)0u;
     *out_edx = t3;
     return;
-L_1020662d: ;
-E_1020662d:
-    xi_st8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1062193cu))) + (76), (uint8_t)(0u));
+L_1020662d:;
+E_1020662d:;
+    ((struct o_101618b0_v0 *)g_1062193c)->f_4c = (uint8_t)0u;
     *out_edx = edx;
     return;
 }
+
+#undef YkWndPasswd_OnDestroyPrimitive
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define TextEntryPromptMenu_OnDestroyPrimitive(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a5) TextEntryPromptMenu_OnDestroyPrimitive(((a0) == 0x1020661cu ? 1u : (a0) == 0x1020662du ? 2u : 0u), (struct o_10206610_1 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

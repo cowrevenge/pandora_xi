@@ -5,6 +5,7 @@
 
 uint32_t CD3DXRenderToEnvMap_Release(struct o_102ea096_0 *arg1, uint32_t in_edx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uint32_t eax;
     uint32_t edx;
     uint32_t esi;
@@ -23,7 +24,7 @@ uint32_t CD3DXRenderToEnvMap_Release(struct o_102ea096_0 *arg1, uint32_t in_edx,
     {
         eax = t2;
         esi = t1;
-        CD3DXRenderToEnvMap_scalar_deleting_dtor((struct o_102da79f_0 *)arg1, eax, (uintptr_t)arg1, esi, eax);
+        (XI_AT(-8) CD3DXRenderToEnvMap_scalar_deleting_dtor((struct o_102da79f_0 *)arg1, eax, (uintptr_t)arg1, esi, eax));
         t3 = (uint32_t)(*out_edx);
         edx = t3;
     }
@@ -33,4 +34,4 @@ uint32_t CD3DXRenderToEnvMap_Release(struct o_102ea096_0 *arg1, uint32_t in_edx,
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CD3DXRenderToEnvMap_Release(a0, a1, a2, a3) CD3DXRenderToEnvMap_Release((struct o_102ea096_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3))
+#define CD3DXRenderToEnvMap_Release(a0, a1, a2, a3) (XI_SP(a2) CD3DXRenderToEnvMap_Release((struct o_102ea096_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3)))

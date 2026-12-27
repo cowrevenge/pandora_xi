@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "SqBounds_Reset_1028d9c0.h"
 
-void SqBounds_Reset(struct o_1010a6e0_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx)
+void SqBounds_Reset(struct o_10022fd0_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
     *out_eax = (uintptr_t)param_1;
     *out_ecx = 2139095039u;
@@ -17,4 +17,4 @@ void SqBounds_Reset(struct o_1010a6e0_0 *param_1, uintptr_t *out_eax, uintptr_t 
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqBounds_Reset(a0, a1, a2) SqBounds_Reset((struct o_1010a6e0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))
+#define SqBounds_Reset(a0, a1, a2) SqBounds_Reset((struct o_10022fd0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

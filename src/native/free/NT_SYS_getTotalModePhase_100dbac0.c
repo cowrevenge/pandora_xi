@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "NT_SYS_getTotalModePhase_100dbac0.h"
 
-void NT_SYS_getTotalModePhase(uint32_t param_1, uintptr_t *out_eax)
+void NT_SYS_getTotalModePhase(uintptr_t param_1, uintptr_t *out_eax)
 {
-    switch (param_1)
+    switch ((uint32_t)param_1)
     {
         case 1:
             *out_eax = 0x15;
@@ -40,4 +40,4 @@ void NT_SYS_getTotalModePhase(uint32_t param_1, uintptr_t *out_eax)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define NT_SYS_getTotalModePhase(a0, a1) NT_SYS_getTotalModePhase((a0), (uintptr_t *)(uintptr_t)(a1))
+#define NT_SYS_getTotalModePhase(a0, a1) NT_SYS_getTotalModePhase((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

@@ -10,7 +10,7 @@ uint32_t menu_level_fn_10144c80(uintptr_t *out_eax, uintptr_t *out_edx)
     if (eax != 0)
     {
         uintptr_t self = eax + 0x20u;
-        *out_eax = (KaHelpMes_ResetLoadMes((struct o_10221300_0 *)self, 0x40u), 0u);
+        *out_eax = (KaHelpMes_ResetLoadMes((struct o_10221270_0 *)self, 0x40u), 0u);
     }
     *out_eax = ((uint32_t)(*out_eax) & 0xFFFFFF00u) | 1u;
     *out_edx = (uint32_t)(*out_edx);

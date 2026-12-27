@@ -5,8 +5,8 @@
 
 void CTkPersona_wraps_ClearWords_a(struct o_101475b0_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    *out_esi = (uintptr_t)((struct o_10126320_0 *)(*out_ecx));
-    (NetCellFont_ClearWords(((struct o_10126320_0 *)(*out_ecx))), 0u);
+    *out_esi = (uintptr_t)((struct o_10024900_v209 *)(*out_ecx));
+    (NetCellFont_ClearWords(((struct o_10024900_v209 *)(*out_ecx))), 0u);
     param_1->f_e = (uint16_t)0xffff;
     param_1->f_8 = 0;
     param_1->f_c = (uint8_t)1;

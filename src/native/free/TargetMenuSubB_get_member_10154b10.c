@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "TargetMenuSubB_get_member_10154b10.h"
 
-void TargetMenuSubB_get_member(struct o_1006baf0_0 *param_1, uintptr_t *out_eax)
+void TargetMenuSubB_get_member(struct o_10154b10_0 *param_1, uintptr_t *out_eax)
 {
     *out_eax = param_1->f_8;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define TargetMenuSubB_get_member(a0, a1) TargetMenuSubB_get_member((struct o_1006baf0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
+#define TargetMenuSubB_get_member(a0, a1) TargetMenuSubB_get_member((struct o_10154b10_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

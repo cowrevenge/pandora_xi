@@ -1,34 +1,39 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10196f30.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10196f30 */
+#define XI_TYPED
 #include "free_IsDefaultAssinCallback_10196f30_10196f30.h"
 
-void free_IsDefaultAssinCallback_10196f30(uint32_t arg2, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+void free_IsDefaultAssinCallback_10196f30(uint32_t arg2, uint32_t in_eax, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t t1;
-    uint32_t t2;
-    if ((uint8_t)arg2 == 0u)
+    XI_ENTER
+    uintptr_t eax;
+    struct o_10196f30_v3 *ecx;
+    struct o_10196f30_v5 *t1;
+    uintptr_t t2;
+    if (((uint8_t)arg2) == 0u)
     {
-        eax = (in_eax & 0xffffff00u) | (uint8_t)arg2;
+        eax = (in_eax & 0xffffff00u) | ((uint8_t)arg2);
         goto L_10196f5b;
     }
-    if ((XI_GLOBAL(uint32_t, 0x10662770u)) == 0u)
+    if (g_10662770 == 0)
     {
-        eax = (XI_GLOBAL(uint32_t, 0x10662770u));
+        eax = (uintptr_t)g_10662770;
         goto L_10196f5b;
     }
-    eax = (XI_GLOBAL(uint32_t, 0x10662770u));
-    if ((XI_GLOBAL(uint32_t, 0x10662774u)) == 0u) goto L_10196f5b;
-    ecx = (XI_GLOBAL(uint32_t, 0x10662774u));
-    *out_eax = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
-    t1 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (72))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(ecx));
-    *out_edx = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x10662770u)) + (0));
-    ((void)pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x10662770u)) + (0))) + (72))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t2), (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x10662770u))), (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x10662770u)) + (0))))); return;
-L_10196f5b: ;
+    eax = (uintptr_t)g_10662770;
+    if (g_10662774 == 0)
+    {
+        goto L_10196f5b;
+    }
+    ecx = g_10662774;
+    *out_eax = (uintptr_t)ecx->f_0;
+    t1 = ecx->f_0;
+    t2 = XI_CALL_AT(0, (uintptr_t)t1->f_48, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)ecx);
+    *out_edx = (uintptr_t)g_10662770->f_0;
+    (void)XI_CALL_AT(0, (uintptr_t)g_10662770->f_0->f_48, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)t2, (uintptr_t)g_10662770, (uintptr_t)g_10662770->f_0);
+    return;
+L_10196f5b:;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define free_IsDefaultAssinCallback_10196f30(a0, a1, a2, a3, a4) (XI_SP(a2) free_IsDefaultAssinCallback_10196f30((a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

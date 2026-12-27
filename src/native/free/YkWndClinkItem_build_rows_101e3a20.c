@@ -1,103 +1,75 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101e3a20 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101e3a20.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "YkWndClinkItem_build_rows_101e3a20.h"
-
-/* not converted yet: gcGroupComlinkActiveGet */
-#ifdef XI_JUDGE32
 #include "gcGroupComlinkActiveGet_100e9730.h"
-#define gcGroupComlinkActiveGet(a0, a1, a2, a3, a4, a5, a6) ((uintptr_t)(uint32_t)(gcGroupComlinkActiveGet)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
-#else
-extern uintptr_t gcGroupComlinkActiveGet(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
-#endif
-uint32_t YkWndClinkItem_build_rows(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+
+uint32_t YkWndClinkItem_build_rows(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
 {
-    uintptr_t l_20;
-    uintptr_t l_1c;
-    uintptr_t l_18;
-    uint32_t l_14;
-    uint32_t l_10;
-    uint32_t l_c;
-    uint8_t l_6;
-    uint8_t l_5;
-    uintptr_t l_4;
-    uintptr_t eax;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src - 0x20u;
+uint32_t eax;
     uint32_t ecx;
-    uintptr_t edx;
-    uintptr_t t1;
+    uint32_t edx;
+    uint32_t t1;
     uint32_t t2;
-    uintptr_t t3;
-    uintptr_t t4;
-    l_c = in_ebx;
-    l_10 = in_esi;
-    l_14 = 1u;
-    l_18 = (uintptr_t)(&l_5);
-    l_1c = (uintptr_t)(&l_6);
-    l_20 = (uintptr_t)(&l_4);
-    *out_eax = (uintptr_t)(&l_5);
-    t1 = gcGroupComlinkActiveGet((uintptr_t)(&l_6), (uintptr_t)(&l_4), (uintptr_t)(&l_6), (uintptr_t)(&l_5), 1u, eax, out_edx);
-    t2 = (uint32_t)(*out_ecx);
-    if (((uint8_t)t1) == 0u)
-    {
-        goto L_101e3a6c;
-    }
+    uint32_t t3;
+    uint32_t t4;
+;
+    xi_st32(pnx_sp0 + (-12), (uint32_t)(in_ebx));
+    xi_st32(pnx_sp0 + (-16), (uint32_t)(in_esi));
+    xi_st32(pnx_sp0 + (-20), (uint32_t)(1u));
+    xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-5))));
+    xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-6))));
+    xi_st32(pnx_sp0 + (-32), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-4))));
+    *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-5));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x24u);
+    t1 = gcGroupComlinkActiveGet(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-6))), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), (uint32_t)(pnx_sp0_src + (uint32_t)(-6)), (uint32_t)(pnx_sp0_src + (uint32_t)(-5)), 1u, eax, (uint32_t *)(uintptr_t)(out_edx));
+    t2 = (*out_ecx);
+    if ((uint8_t)t1 == 0u) goto L_101e3a6c;
     eax = t1;
     ecx = t2;
-    if (((uint8_t)arg1) != l_6)
-    {
-        goto L_101e3a5c;
-    }
-    if (((uint8_t)arg2) == l_5)
-    {
-        goto L_101e3a6c;
-    }
-    eax = ((uint32_t)eax & 0xffffff00u) | ((uint8_t)arg2);
-L_101e3a5c:;
-    if (arg3 != (*((uint32_t *)l_4)))
-    {
-        goto L_101e3a6c;
-    }
-    return ((uint32_t)eax & 0xffffff00u) | 1u;
-L_101e3a6c:;
-    l_14 = 2u;
-    l_18 = (uintptr_t)(&l_5);
-    l_1c = (uintptr_t)(&l_6);
-    l_20 = (uintptr_t)(&l_4);
-    *out_eax = (uintptr_t)(&l_6);
-    *out_edx = (uintptr_t)(&l_5);
-    t3 = gcGroupComlinkActiveGet((uintptr_t)(&l_4), (uintptr_t)(&l_4), (uintptr_t)(&l_6), (uintptr_t)(&l_5), 2u, eax, out_edx);
+    if ((uint8_t)arg1 != xi_ld8(pnx_sp0 + (-6))) goto L_101e3a5c;
+    if ((uint8_t)arg2 == xi_ld8(pnx_sp0 + (-5))) goto L_101e3a6c;
+    eax = (eax & 0xffffff00u) | (uint8_t)arg2;
+L_101e3a5c: ;
+    if (arg3 != xi_ld32(XI_PTR(unsigned char *, xi_ld32(pnx_sp0 + (-4))) + (0))) goto L_101e3a6c;
+    return (eax & 0xffffff00u) | 1u;
+L_101e3a6c: ;
+    xi_st32(pnx_sp0 + (-20), (uint32_t)(2u));
+    xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-5))));
+    xi_st32(pnx_sp0 + (-28), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-6))));
+    xi_st32(pnx_sp0 + (-32), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-4))));
+    *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-6));
+    *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-5));
+    pnx_esp = pnx_sp0_src - 0x10u;
+    t3 = gcGroupComlinkActiveGet(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-4))), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), (uint32_t)(pnx_sp0_src + (uint32_t)(-6)), (uint32_t)(pnx_sp0_src + (uint32_t)(-5)), 2u, eax, (uint32_t *)(uintptr_t)(out_edx));
     t4 = (*out_edx);
-    if (((uint8_t)t3) == 0u)
+    if ((uint8_t)t3 == 0u)
     {
         eax = t3;
         goto L_101e3aab;
     }
     eax = t3;
     edx = t4;
-    if (((uint8_t)arg1) != l_6)
+    if ((uint8_t)arg1 != xi_ld8(pnx_sp0 + (-6))) goto L_101e3a9b;
+    if ((uint8_t)arg2 == xi_ld8(pnx_sp0 + (-5)))
     {
-        goto L_101e3a9b;
-    }
-    if (((uint8_t)arg2) == l_5)
-    {
-        eax = ((uint32_t)eax & 0xffffff00u) | l_5;
+        eax = (eax & 0xffffff00u) | xi_ld8(pnx_sp0 + (-5));
         goto L_101e3aab;
     }
-L_101e3a9b:;
-    if (arg3 != (*((uint32_t *)l_4)))
+L_101e3a9b: ;
+    if (arg3 != xi_ld32(XI_PTR(unsigned char *, xi_ld32(pnx_sp0 + (-4))) + (0)))
     {
-        eax = l_4;
+        eax = xi_ld32(pnx_sp0 + (-4));
         goto L_101e3aab;
     }
-    eax = l_4;
-    *out_ebx = l_c;
-    *out_esi = l_10;
-    return ((uint32_t)eax & 0xffffff00u) | 1u;
-L_101e3aab:;
-    *out_ebx = l_c;
-    *out_esi = l_10;
-    return (uint32_t)eax & 0xffffff00u;
-    return (uint32_t)eax;
+    eax = xi_ld32(pnx_sp0 + (-4));
+    *out_ebx = xi_ld32(pnx_sp0 + (-12));
+    *out_esi = xi_ld32(pnx_sp0 + (-16));
+    return (eax & 0xffffff00u) | 1u;
+L_101e3aab: ;
+    *out_ebx = xi_ld32(pnx_sp0 + (-12));
+    *out_esi = xi_ld32(pnx_sp0 + (-16));
+    return eax & 0xffffff00u;
+    return eax;
 }
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndClinkItem_build_rows(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) YkWndClinkItem_build_rows((a0), (a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))

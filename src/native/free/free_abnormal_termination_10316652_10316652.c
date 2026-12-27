@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "free_abnormal_termination_10316652_10316652.h"
 
-uint32_t free_abnormal_termination_10316652(uint32_t in_edx, struct o_10316652_v3 **in_fs_base, uintptr_t *out_edx)
+uint32_t free_abnormal_termination_10316652(uintptr_t in_edx, struct o_10316652_v3 **in_fs_base, uintptr_t *out_edx)
 {
     uint32_t eax;
     struct o_10316652_v3 *ecx;
-    uint32_t edx;
+    uintptr_t edx;
     if ((*in_fs_base)->f_4 != (uintptr_t)c_103165c8)
     {
         eax = 0u;
@@ -32,4 +32,4 @@ uint32_t free_abnormal_termination_10316652(uint32_t in_edx, struct o_10316652_v
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define free_abnormal_termination_10316652(a0, a1, a2) free_abnormal_termination_10316652((a0), (struct o_10316652_v3 **)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))
+#define free_abnormal_termination_10316652(a0, a1, a2) free_abnormal_termination_10316652((uintptr_t)(uintptr_t)(a0), (struct o_10316652_v3 **)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

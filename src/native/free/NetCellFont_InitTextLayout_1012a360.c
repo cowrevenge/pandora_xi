@@ -1,42 +1,55 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1012a360.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1012a360 */
+#define XI_TYPED
 #include "NetCellFont_InitTextLayout_1012a360.h"
-#include "CTkMsgWinData_MallocLine_10128680.h"
 #include "Font_GetCharWidthAt_1011d990.h"
 
-uint32_t NetCellFont_InitTextLayout(unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: CTkMsgWinData_MallocLine */
+#ifdef XI_JUDGE32
+#include "CTkMsgWinData_MallocLine_10128680.h"
+#ifdef XI_STACK
+#define CTkMsgWinData_MallocLine(sp, a0, a1, a2, a3, a5, a6) ((uintptr_t)(uint32_t)(CTkMsgWinData_MallocLine)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
+#else
+#define CTkMsgWinData_MallocLine(sp, a0, a1, a2, a3, a5, a6) ((uintptr_t)(uint32_t)(CTkMsgWinData_MallocLine)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
+#endif
+#else
+extern uintptr_t CTkMsgWinData_MallocLine(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+#define CTkMsgWinData_MallocLine(sp, ...) (CTkMsgWinData_MallocLine)(__VA_ARGS__)
+#endif
+uintptr_t NetCellFont_InitTextLayout(struct o_1012a360_0 *self, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
+    XI_ENTER
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
     uint32_t t4;
-    uint32_t t5;
-    xi_st32(self + (0), (uint32_t)(0u));
-    xi_st32(self + (12), (uint32_t)(0u));
-    xi_st32(self + (16), (uint32_t)(0u));
-    xi_st32(self + (20), (uint32_t)(0u));
-    xi_st16(self + (24), (uint16_t)(0u));
-    xi_st16(self + (26), (uint16_t)(0u));
-    xi_st32(self + (28), (uint32_t)(0u));
-    xi_st32(self + (32), (uint32_t)(0u));
+    uintptr_t t5;
+    self->f_0 = 0u;
+    self->f_c = 0u;
+    self->f_10 = 0u;
+    self->f_14 = 0u;
+    self->f_18 = (uint16_t)0u;
+    self->f_1a = (uint16_t)0u;
+    self->f_1c = 0u;
+    self->f_20 = 0u;
     *out_eax = 0u;
-    *out_ecx = (uint32_t)(uintptr_t)(self);
+    *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (Font_GetCharWidthAt(XI_CAST(unsigned char *, (*out_ecx)), 0x1036f120u, (pnx_esp - 0x8u), 0x1036f120u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
-    t2 = (*out_ecx);
+    t1 = ((XI_AT(-8) Font_GetCharWidthAt((uintptr_t)((struct o_1012a360_0 *)(*out_ecx)), (uintptr_t)(&g_1036f120), (uintptr_t)(&g_1036f120), out_ecx, out_edx)), 0u);
+    t2 = (uintptr_t)((struct o_1012a360_0 *)(*out_ecx));
     t3 = (*out_edx);
-    xi_st16(self + (4), (uint16_t)((uint16_t)t1));
+    self->f_4 = (uint16_t)((uint16_t)t1);
     *out_edx = t3;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    t4 = CTkMsgWinData_MallocLine(XI_CAST(unsigned char *, (*out_ecx)), 0x1036f120u, t1, (*out_edx), (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t4 = ((uint32_t)CTkMsgWinData_MallocLine(-20, (uintptr_t)((struct o_1012a360_0 *)(*out_ecx)), (uintptr_t)(&g_1036f120), t1, (*out_edx), out_ecx, out_edx));
     t5 = (*out_edx);
-    xi_st16(self + (6), (uint16_t)((uint16_t)t4));
-    xi_st8(self + (8), (uint8_t)(0x1eu));
-    xi_st8(self + (9), (uint8_t)(1u));
+    self->f_6 = (uint16_t)((uint16_t)t4);
+    self->f_8 = (uint8_t)0x1eu;
+    self->f_9 = (uint8_t)1u;
     *out_edx = t5;
-    return (uint32_t)(uintptr_t)(self);
+    return (uintptr_t)self;
     return 0u;
 }
+
+#undef CTkMsgWinData_MallocLine
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define NetCellFont_InitTextLayout(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a3) NetCellFont_InitTextLayout((struct o_1012a360_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))

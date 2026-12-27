@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void IMediaSeeking_call_GetCurrentPosition(void *self, struct o_10156480_0 **arg1, uint32_t in_edx);
+void IMediaSeeking_call_GetCurrentPosition(void *self, struct o_100722c0_v179 **arg1, uint32_t in_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define IMediaSeeking_call_GetCurrentPosition(a0, a1, a2) IMediaSeeking_call_GetCurrentPosition((void *)(uintptr_t)(a0), (struct o_10156480_0 **)(uintptr_t)(a1), (a2))
+#define IMediaSeeking_call_GetCurrentPosition(a0, a1, a2) IMediaSeeking_call_GetCurrentPosition((void *)(uintptr_t)(a0), (struct o_100722c0_v179 **)(uintptr_t)(a1), (a2))
 #endif

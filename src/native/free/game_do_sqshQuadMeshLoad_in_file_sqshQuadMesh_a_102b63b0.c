@@ -5,29 +5,43 @@
 /* not converted yet: sqshQuadMeshLoad_in_file_sqshQuadMesh_a */
 #ifdef XI_JUDGE32
 #include "sqshQuadMeshLoad_in_file_sqshQuadMesh_a_102b5ca0.h"
-#define sqshQuadMeshLoad_in_file_sqshQuadMesh_a(a1, a2, a3) (sqshQuadMeshLoad_in_file_sqshQuadMesh_a)((uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
+#ifdef XI_STACK
+#define sqshQuadMeshLoad_in_file_sqshQuadMesh_a(sp, a1, a2, a3) (sqshQuadMeshLoad_in_file_sqshQuadMesh_a)((uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
+#else
+#define sqshQuadMeshLoad_in_file_sqshQuadMesh_a(sp, a1, a2, a3) (sqshQuadMeshLoad_in_file_sqshQuadMesh_a)((uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
+#endif
 #else
 extern void sqshQuadMeshLoad_in_file_sqshQuadMesh_a(uintptr_t *, uintptr_t *, uintptr_t *);
+#define sqshQuadMeshLoad_in_file_sqshQuadMesh_a(sp, ...) (sqshQuadMeshLoad_in_file_sqshQuadMesh_a)(__VA_ARGS__)
 #endif
 /* not converted yet: game_in_file_sqshQuadMesh */
 #ifdef XI_JUDGE32
 #include "game_in_file_sqshQuadMesh_102b63f0.h"
-#define game_in_file_sqshQuadMesh(a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12) (game_in_file_sqshQuadMesh)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12))
+#ifdef XI_STACK
+#define game_in_file_sqshQuadMesh(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12) (game_in_file_sqshQuadMesh)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12))
+#else
+#define game_in_file_sqshQuadMesh(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12) (game_in_file_sqshQuadMesh)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12))
+#endif
 #else
 extern void game_in_file_sqshQuadMesh(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#define game_in_file_sqshQuadMesh(sp, ...) (game_in_file_sqshQuadMesh)(__VA_ARGS__)
 #endif
-void game_do_sqshQuadMeshLoad_in_file_sqshQuadMesh_a(void *param_1, struct o_102b63b0_1 *param_2, struct o_102b63b0_2 *param_3, uintptr_t param_4, void *param_5, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void game_do_sqshQuadMeshLoad_in_file_sqshQuadMesh_a(void *param_1, struct o_10003710_v50 *param_2, struct o_102b63b0_2 *param_3, uintptr_t param_4, void *param_5, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t iVar1;
-    iVar1 = (sqshQuadMeshLoad_in_file_sqshQuadMesh_a(out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+    iVar1 = (sqshQuadMeshLoad_in_file_sqshQuadMesh_a(-4, out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
     if (iVar1 != 0)
     {
-        (game_in_file_sqshQuadMesh(iVar1, (uintptr_t)param_1, (uintptr_t)param_2, (uintptr_t)param_3, param_4, (uintptr_t)param_5, 0u, 0u, 0u, out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+        (game_in_file_sqshQuadMesh(-28, iVar1, (uintptr_t)param_1, (uintptr_t)param_2, (uintptr_t)param_3, param_4, (uintptr_t)param_5, 0u, 0u, 0u, out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
     }
     *out_eax = iVar1;
     return;
 }
 
+#undef sqshQuadMeshLoad_in_file_sqshQuadMesh_a
+#undef game_in_file_sqshQuadMesh
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define game_do_sqshQuadMeshLoad_in_file_sqshQuadMesh_a(a0, a1, a2, a3, a4, a5, a6, a7, a8) game_do_sqshQuadMeshLoad_in_file_sqshQuadMesh_a((void *)(uintptr_t)(a0), (struct o_102b63b0_1 *)(uintptr_t)(a1), (struct o_102b63b0_2 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (void *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))
+#define game_do_sqshQuadMeshLoad_in_file_sqshQuadMesh_a(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a5) game_do_sqshQuadMeshLoad_in_file_sqshQuadMesh_a((void *)(uintptr_t)(a0), (struct o_10003710_v50 *)(uintptr_t)(a1), (struct o_102b63b0_2 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (void *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

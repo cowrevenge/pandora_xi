@@ -4,5 +4,5 @@
 #include "objects64.h"
 void FsMacroEditMenu_macroCallback(uint32_t arg1, struct o_101a5450_1 *arg3, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define FsMacroEditMenu_macroCallback(a0, a1, a2, a3, a4, a5) FsMacroEditMenu_macroCallback((a0), (struct o_101a5450_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))
+#define FsMacroEditMenu_macroCallback(a0, a1, a2, a3, a4, a5) (XI_SP(a2) FsMacroEditMenu_macroCallback((a0), (struct o_101a5450_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
 #endif

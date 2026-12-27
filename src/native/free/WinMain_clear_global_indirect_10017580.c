@@ -4,6 +4,6 @@
 
 void WinMain_clear_global_indirect(void)
 {
-    g_10456a4c = 0;
+    g_10456a4c.f_0_4 = 0;
     return;
 }

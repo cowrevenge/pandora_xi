@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CMoSchedularTask_Interpret_inner_step_p_1003de40.h"
 
-void CMoSchedularTask_Interpret_inner_step_p(uint32_t pnx_entry, struct o_1003de40_1 *self, uintptr_t in_eax, uintptr_t in_ecx, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_edi, uintptr_t *out_esi)
+void CMoSchedularTask_Interpret_inner_step_p(uint32_t pnx_entry, struct o_1003de40_1 *self, uintptr_t in_eax, struct o_1003de40_1 *in_ecx, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_edi, uintptr_t *out_esi)
 {
     uint32_t l_8;
     uint32_t l_4;
@@ -14,7 +14,7 @@ void CMoSchedularTask_Interpret_inner_step_p(uint32_t pnx_entry, struct o_1003de
     {
         case 1:
             eax = in_eax;
-            ecx = in_ecx;
+            ecx = (uintptr_t)in_ecx;
             edx = in_edx;
             esi = in_esi;
             *out_edi = l_8;
@@ -22,7 +22,7 @@ void CMoSchedularTask_Interpret_inner_step_p(uint32_t pnx_entry, struct o_1003de
             goto E_1003de46;
         case 2:
             eax = in_eax;
-            ecx = in_ecx;
+            ecx = (uintptr_t)in_ecx;
             edx = in_edx;
             esi = in_esi;
             *out_edi = l_8;
@@ -30,7 +30,7 @@ void CMoSchedularTask_Interpret_inner_step_p(uint32_t pnx_entry, struct o_1003de
             goto E_1003de52;
         case 3:
             eax = in_eax;
-            ecx = in_ecx;
+            ecx = (uintptr_t)in_ecx;
             edx = in_edx;
             esi = in_esi;
             *out_edi = l_8;
@@ -38,7 +38,7 @@ void CMoSchedularTask_Interpret_inner_step_p(uint32_t pnx_entry, struct o_1003de
             goto E_1003de5d;
         case 4:
             eax = in_eax;
-            ecx = in_ecx;
+            ecx = (uintptr_t)in_ecx;
             edx = in_edx;
             esi = in_esi;
             *out_edi = l_8;
@@ -46,7 +46,7 @@ void CMoSchedularTask_Interpret_inner_step_p(uint32_t pnx_entry, struct o_1003de
             goto E_1003de5f;
         case 5:
             eax = in_eax;
-            ecx = in_ecx;
+            ecx = (uintptr_t)in_ecx;
             edx = in_edx;
             esi = in_esi;
             *out_edi = l_8;
@@ -54,7 +54,7 @@ void CMoSchedularTask_Interpret_inner_step_p(uint32_t pnx_entry, struct o_1003de
             goto E_1003de64;
         case 6:
             eax = in_eax;
-            ecx = in_ecx;
+            ecx = (uintptr_t)in_ecx;
             edx = in_edx;
             esi = in_esi;
             *out_edi = l_8;
@@ -62,7 +62,7 @@ void CMoSchedularTask_Interpret_inner_step_p(uint32_t pnx_entry, struct o_1003de
             goto E_1003de6d;
         case 7:
             eax = in_eax;
-            ecx = in_ecx;
+            ecx = (uintptr_t)in_ecx;
             edx = in_edx;
             esi = in_esi;
             *out_edi = l_8;
@@ -70,7 +70,7 @@ void CMoSchedularTask_Interpret_inner_step_p(uint32_t pnx_entry, struct o_1003de
             goto E_1003de72;
         case 8:
             eax = in_eax;
-            ecx = in_ecx;
+            ecx = (uintptr_t)in_ecx;
             edx = in_edx;
             esi = in_esi;
             *out_edi = l_8;
@@ -78,7 +78,7 @@ void CMoSchedularTask_Interpret_inner_step_p(uint32_t pnx_entry, struct o_1003de
             goto E_1003de79;
         case 9:
             eax = in_eax;
-            ecx = in_ecx;
+            ecx = (uintptr_t)in_ecx;
             edx = in_edx;
             esi = in_esi;
             *out_edi = l_8;
@@ -138,4 +138,4 @@ E_1003de7d:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CMoSchedularTask_Interpret_inner_step_p(a0, a1, a2, a3, a4, a5, a6, a7, a8) CMoSchedularTask_Interpret_inner_step_p(((a0) == 0x1003de46u ? 1u : (a0) == 0x1003de52u ? 2u : (a0) == 0x1003de5du ? 3u : (a0) == 0x1003de5fu ? 4u : (a0) == 0x1003de64u ? 5u : (a0) == 0x1003de6du ? 6u : (a0) == 0x1003de72u ? 7u : (a0) == 0x1003de79u ? 8u : (a0) == 0x1003de7du ? 9u : 0u), (struct o_1003de40_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))
+#define CMoSchedularTask_Interpret_inner_step_p(a0, a1, a2, a3, a4, a5, a6, a7, a8) CMoSchedularTask_Interpret_inner_step_p(((a0) == 0x1003de46u ? 1u : (a0) == 0x1003de52u ? 2u : (a0) == 0x1003de5du ? 3u : (a0) == 0x1003de5fu ? 4u : (a0) == 0x1003de64u ? 5u : (a0) == 0x1003de6du ? 6u : (a0) == 0x1003de72u ? 7u : (a0) == 0x1003de79u ? 8u : (a0) == 0x1003de7du ? 9u : 0u), (struct o_1003de40_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (struct o_1003de40_1 *)(uintptr_t)(a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))

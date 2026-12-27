@@ -1,58 +1,85 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10054860.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10054860 */
+#define XI_TYPED
 #include "ElemCurve_float_math_small_10054860.h"
 
-void ElemCurve_float_math_small(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx, uint32_t in_fswx, uint32_t machine_eax, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
+void ElemCurve_float_math_small(uint32_t pnx_entry, struct o_10054860_1 *self, uint32_t in_eax, struct o_10003710_v50 *in_ecx, uint32_t in_edx, uint32_t in_fswx, uint32_t machine_eax, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
 {
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
-    ;
+    uint32_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
     switch (pnx_entry)
     {
-    case 0x10054863u: eax = machine_eax; ecx = in_ecx; edx = (*out_edx); goto E_10054863;
-    case 0x10054872u: eax = machine_eax; ecx = in_ecx; edx = (*out_edx); goto E_10054872;
-    case 0x10054879u: eax = machine_eax; ecx = in_ecx; edx = (*out_edx); goto E_10054879;
-    case 0x10054888u: eax = machine_eax; ecx = in_ecx; edx = (*out_edx); goto E_10054888;
-    case 0x1005488cu: eax = machine_eax; ecx = in_ecx; edx = (*out_edx); goto E_1005488c;
-    case 0x10054890u: eax = machine_eax; ecx = in_ecx; edx = (*out_edx); goto E_10054890;
-    default: break;
+        case 1:
+            eax = machine_eax;
+            ecx = (uintptr_t)in_ecx;
+            edx = (uintptr_t)((struct o_10003710_v50 *)(*out_edx));
+            goto E_10054863;
+        case 2:
+            eax = machine_eax;
+            ecx = (uintptr_t)in_ecx;
+            edx = (uintptr_t)((struct o_10003710_v50 *)(*out_edx));
+            goto E_10054872;
+        case 3:
+            eax = machine_eax;
+            ecx = (uintptr_t)in_ecx;
+            edx = (uintptr_t)((struct o_10003710_v50 *)(*out_edx));
+            goto E_10054879;
+        case 4:
+            eax = machine_eax;
+            ecx = (uintptr_t)in_ecx;
+            edx = (uintptr_t)((struct o_10003710_v50 *)(*out_edx));
+            goto E_10054888;
+        case 5:
+            eax = machine_eax;
+            ecx = (uintptr_t)in_ecx;
+            edx = (uintptr_t)((struct o_10003710_v50 *)(*out_edx));
+            goto E_1005488c;
+        case 6:
+            eax = machine_eax;
+            ecx = (uintptr_t)in_ecx;
+            edx = (uintptr_t)((struct o_10003710_v50 *)(*out_edx));
+            goto E_10054890;
+        default:
+            break;
     }
-E_10054860:
+E_10054860:;
     eax = in_eax;
-    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x30u);
+    ecx = (uintptr_t)(&self->p_30);
     edx = in_edx;
-L_10054863: ;
-E_10054863:
-    if (!((double)xi_ldf32(XI_PTR(unsigned char *, ecx) + (0)) < (double)(XI_GLOBAL(float, 0x1032961cu))))
+L_10054863:;
+E_10054863:;
+    if (!(((double)(*((float *)ecx))) < ((double)g_1032961c)))
     {
-        eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw((double)xi_ldf32(XI_PTR(unsigned char *, ecx) + (0)), (double)(XI_GLOBAL(float, 0x1032961cu)), (*pnx_top), 0u, in_fswx);
+        eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw((double)(*((float *)ecx)), (double)g_1032961c, (*pnx_top), 0u, in_fswx));
         goto L_10054890;
     }
-    eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw((double)xi_ldf32(XI_PTR(unsigned char *, ecx) + (0)), (double)(XI_GLOBAL(float, 0x1032961cu)), (*pnx_top), 0u, in_fswx);
-E_10054872:
-    if (ecx + 8u == 0u)
+    eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw((double)(*((float *)ecx)), (double)g_1032961c, (*pnx_top), 0u, in_fswx));
+E_10054872:;
+    if (((uint32_t)ecx + 8u) == 0u)
     {
-        edx = ecx + 8u;
+        edx = (uint32_t)ecx + 8u;
         goto L_10054890;
     }
-    edx = ecx + 8u;
-E_10054879:
-    if (!((double)xi_ldf32(XI_PTR(unsigned char *, ecx) + (0)) < (double)(XI_GLOBAL(float, 0x1032961cu))))
+    edx = (uint32_t)ecx + 8u;
+E_10054879:;
+    if (!(((double)(*((float *)ecx))) < ((double)g_1032961c)))
     {
-        eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw((double)xi_ldf32(XI_PTR(unsigned char *, ecx) + (0)), (double)(XI_GLOBAL(float, 0x1032961cu)), (*pnx_top), 0u, in_fswx);
-E_1005488c:
+        eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw((double)(*((float *)ecx)), (double)g_1032961c, (*pnx_top), 0u, in_fswx));
+    E_1005488c:;
         ecx = 0u;
     }
     else
     {
-        eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw((double)xi_ldf32(XI_PTR(unsigned char *, ecx) + (0)), (double)(XI_GLOBAL(float, 0x1032961cu)), (*pnx_top), 0u, in_fswx);
-E_10054888:
-        ecx = edx;
+        eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw((double)(*((float *)ecx)), (double)g_1032961c, (*pnx_top), 0u, in_fswx));
+    E_10054888:;
+        ecx = (uintptr_t)((struct o_10003710_v50 *)edx);
     }
     goto L_10054863;
-L_10054890: ;
-E_10054890:
+L_10054890:;
+E_10054890:;
     *out_edx = edx;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define ElemCurve_float_math_small(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ElemCurve_float_math_small(((a0) == 0x10054863u ? 1u : (a0) == 0x10054872u ? 2u : (a0) == 0x10054879u ? 3u : (a0) == 0x10054888u ? 4u : (a0) == 0x1005488cu ? 5u : (a0) == 0x10054890u ? 6u : 0u), (struct o_10054860_1 *)(uintptr_t)(a1), (a2), (struct o_10003710_v50 *)(uintptr_t)(a3), (a4), (a5), (a6), (a7), (a8), (a9), (uintptr_t *)(uintptr_t)(a10))

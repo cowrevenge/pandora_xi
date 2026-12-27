@@ -1,47 +1,68 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1026cca8.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1026cca8 */
+#define XI_TYPED
 #include "perror_fragment_wrapper_d_1026cca8.h"
 #include "perror_fragment_10316dab.h"
 
-void perror_fragment_wrapper_d(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebp, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
+void perror_fragment_wrapper_d(uint32_t pnx_entry, void *self, uint32_t in_ebp, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uintptr_t *out_af, uintptr_t *out_cf, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi, uintptr_t *out_of, uintptr_t *out_pf, uintptr_t *out_sf, uintptr_t *out_zf)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x8u;
-uint32_t eax;
-    uint32_t ecx;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#else
+    uint32_t l_8;
+    uint32_t l_4;
+#endif
+    uintptr_t eax;
+    uintptr_t ecx;
     uint32_t edx;
     uint32_t esi;
-    uint32_t t1;
-    uint32_t t2;
+    uintptr_t t1;
+    uintptr_t t2;
     uint32_t t3;
     uint32_t t4;
-    uint32_t t5;
+    uintptr_t t5;
     uint32_t t6;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    ;
-;
     switch (pnx_entry)
     {
-    case 0x1026ccb4u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-8)); in_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebp = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-8)); goto E_1026ccb4;
-    case 0x1026ccbbu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_1026ccbb;
-    case 0x1026ccc3u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); esi = machine_esi; goto E_1026ccc3;
-    default: break;
+        case 1:
+            eax = (uint32_t)(*out_eax);
+            ecx = (uint32_t)(*out_ecx);
+            edx = (uint32_t)(*out_edx);
+            in_esi = l_8;
+            in_ebp = l_4;
+            *out_ebp = l_4;
+            *out_esi = l_8;
+            goto E_1026ccb4;
+        case 2:
+            eax = (uint32_t)(*out_eax);
+            ecx = (uint32_t)(*out_ecx);
+            edx = (uint32_t)(*out_edx);
+            goto E_1026ccbb;
+        case 3:
+            eax = (uint32_t)(*out_eax);
+            ecx = (uint32_t)(*out_ecx);
+            edx = (uint32_t)(*out_edx);
+            esi = machine_esi;
+            goto E_1026ccc3;
+        default:
+            break;
     }
-E_1026cca8:
-    xi_st32(pnx_sp0 + (-4), (uint32_t)(in_ebp));
-    xi_st32(pnx_sp0 + (-8), (uint32_t)(in_esi));
-    *out_ecx = (uint32_t)(uintptr_t)(self);
+E_1026cca8:;
+    l_4 = in_ebp;
+    l_8 = in_esi;
+    *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-    t1 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032947cu)), 0x10u, 0u, 0u, 0u, 0u);   /* ws2_32.dll!WSACleanup */
+    t1 = XI_CALL_AT(-8, (uintptr_t)g_1032947c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
     t2 = (*out_ecx);
-    t3 = (*out_edx);
+    t3 = (uint32_t)(*out_edx);
     eax = t1;
     ecx = t2;
     edx = t3;
-E_1026ccb4:
+E_1026ccb4:;
     *out_cf = 0u;
     *out_pf = PARITY(0u);
     *out_af = 0u;
@@ -51,32 +72,36 @@ E_1026ccb4:
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
     t4 = (perror_fragment(0u), 0u);
     t5 = (*out_ecx);
-    t6 = (*out_edx);
+    t6 = (uint32_t)(*out_edx);
     eax = t4;
     ecx = t5;
     edx = t6;
-E_1026ccbb:
+E_1026ccbb:;
     *out_cf = 0u;
     *out_pf = PARITY(0u);
     *out_af = 0u;
     *out_zf = 1u;
     *out_sf = 0u;
     *out_of = 0u;
-    *out_eax = eax;
+    *out_eax = (uint32_t)eax;
     *out_edx = edx;
-    t7 = xi_ld32(pnx_sp0 + (-8));
-    pnx_esp = pnx_sp0_src - 0x4u;
+    t7 = l_8;
     t8 = (perror_fragment(0u), 0u);
-    t9 = (*out_edx);
+    t9 = (uint32_t)(*out_edx);
     eax = t8;
     edx = t9;
     esi = t7;
-E_1026ccc3:
+E_1026ccc3:;
     *out_esi = esi;
-    *out_ebp = xi_ld32(pnx_sp0 + (-4));
+    *out_ebp = l_4;
     *out_edx = edx;
     return;
 }
+
+#undef l_4
+#undef l_8
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define perror_fragment_wrapper_d(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) (XI_SP(a6) perror_fragment_wrapper_d(((a0) == 0x1026ccb4u ? 1u : (a0) == 0x1026ccbbu ? 2u : (a0) == 0x1026ccc3u ? 3u : 0u), (void *)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16), (uintptr_t *)(uintptr_t)(a17)))

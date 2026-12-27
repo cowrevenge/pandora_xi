@@ -8,11 +8,20 @@
 
 void XiLiftActor_SetLiftHeight(struct o_100c3920_0 *self, uintptr_t arg1, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
 {
+    XI_ENTER
+#ifdef XI_STACK
+#define l_50 (*(uintptr_t *)(uintptr_t)(xi_my + (-80)))
+#define l_4c (*(uintptr_t *)(uintptr_t)(xi_my + (-76)))
+#define l_48 (*(uint32_t *)(uintptr_t)(xi_my + (-72)))
+#define l_44 (*(uint32_t *)(uintptr_t)(xi_my + (-68)))
+#define l_40 (*(struct x_YmKeyFrame *)(uintptr_t)(xi_my + (-64)))
+#else
     uintptr_t l_50;
     uintptr_t l_4c;
     uint32_t l_48;
     uint32_t l_44;
-    struct o_100c3920_v16 l_40;
+    struct x_YmKeyFrame l_40;
+#endif
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t edx;
     uintptr_t esi;
@@ -45,7 +54,7 @@ L_100c3932:;
     l_4c = (uintptr_t)(&l_40);
     l_50 = esi;
     *out_edx = (uintptr_t)(&l_40);
-    t4 = (uint32_t)((uint32_t)(XiLiftActor_SetLiftMatrix((struct o_100c3c00_0 *)self, esi, &l_40, 0u, &pnx_callee_ecx, out_edx), 0u));
+    t4 = (uint32_t)((uint32_t)((XI_AT(-84) XiLiftActor_SetLiftMatrix((struct o_100c3c00_0 *)self, esi, &l_40, 0u, &pnx_callee_ecx, out_edx)), 0u));
     t5 = (*out_edx);
     *out_edx = t5;
     t6 = (XiLiftActor_GetModelNum((struct o_100c3be0_0 *)self, out_eax), (uint32_t)(*out_eax));
@@ -66,5 +75,11 @@ L_100c3960:;
     return;
 }
 
+#undef l_40
+#undef l_44
+#undef l_48
+#undef l_4c
+#undef l_50
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiLiftActor_SetLiftHeight(a0, a1, a2, a3, a4, a5, a6, a7) XiLiftActor_SetLiftHeight((struct o_100c3920_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))
+#define XiLiftActor_SetLiftHeight(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a5) XiLiftActor_SetLiftHeight((struct o_100c3920_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

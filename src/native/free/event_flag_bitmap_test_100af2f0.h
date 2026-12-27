@@ -2,4 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t event_flag_bitmap_test(uint32_t param, uint32_t eax);
+uintptr_t event_flag_bitmap_test(uint32_t param, uintptr_t eax);
+#ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
+#define event_flag_bitmap_test(a0, a1) ((uint32_t)(uintptr_t)event_flag_bitmap_test((a0), (uintptr_t)(uintptr_t)(a1)))
+#endif

@@ -11,6 +11,7 @@ extern uintptr_t gcZoneSendQueSearch(uintptr_t, uintptr_t, uintptr_t, uintptr_t,
 #endif
 uint32_t gcGroupListReqSet(void *self, uint32_t arg1, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
@@ -46,12 +47,14 @@ L_100e956e:;
     ((struct o_1005e2b0_0 *)eax)->f_4 = (uint8_t)((uint8_t)arg1);
     *out_eax = eax;
     *out_edx = edx;
-    t4 = XI_CALL((uintptr_t)c_100fc4d0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)eax, (uintptr_t)6u, (uintptr_t)0u);
+    t4 = XI_CALL_AT(0, (uintptr_t)c_100fc4d0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)eax, (uintptr_t)6u, (uintptr_t)0u);
     t5 = (*out_edx);
     *out_edx = t5;
     return ((uint32_t)t4 & 0xffffff00u) | 1u;
     return (uint32_t)eax;
 }
 
+#undef gcZoneSendQueSearch
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define gcGroupListReqSet(a0, a1, a2, a3, a4, a5, a6) gcGroupListReqSet((void *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))
+#define gcGroupListReqSet(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a3) gcGroupListReqSet((void *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

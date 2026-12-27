@@ -9,7 +9,7 @@
 #else
 extern void GNString_fn_10109110(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
 #endif
-void text_ctor_wrapper(struct o_1010a6e0_0 *param_1, uint32_t in_esi, uintptr_t *out_eax)
+void text_ctor_wrapper(struct o_10022fd0_0 *param_1, uint32_t in_esi, uintptr_t *out_eax)
 {
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
@@ -25,5 +25,7 @@ void text_ctor_wrapper(struct o_1010a6e0_0 *param_1, uint32_t in_esi, uintptr_t 
     return;
 }
 
+#undef GNString_fn_10109110
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define text_ctor_wrapper(a0, a1, a2) text_ctor_wrapper((struct o_1010a6e0_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2))
+#define text_ctor_wrapper(a0, a1, a2) text_ctor_wrapper((struct o_10022fd0_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2))

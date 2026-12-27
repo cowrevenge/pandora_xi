@@ -1,14 +1,17 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1025e0b0 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1025e0b0.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "control_stick_vector_set_1025e0b0.h"
 #include "VCalibrate2_fn_10026eb0_10026eb0.h"
 
-void control_stick_vector_set(uint32_t param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void control_stick_vector_set(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    *out_eax = param_1;
-    VCalibrate2_fn_10026eb0((struct o_1000d950_0 *)(*out_eax), (struct o_1000d950_0 *)(&g_1067a288), out_eax, out_edx);
-    return;
-}
+*out_eax = param_1;
 
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define control_stick_vector_set(a0, a1, a2, a3) control_stick_vector_set((a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+
+    VCalibrate2_fn_10026eb0(XI_CAST(uint32_t *, (*out_eax)), 275227272u, out_eax, out_edx);
+      return;
+/* COW_LIFTED END */
+}

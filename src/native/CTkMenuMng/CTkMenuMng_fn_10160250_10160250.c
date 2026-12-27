@@ -1,20 +1,22 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10160250.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10160250 */
+#define XI_TYPED
 #include "CTkMenuMng_fn_10160250_10160250.h"
 
-void CTkMenuMng_fn_10160250(struct CTkMenuMng *self, uint32_t arg2, uint32_t pnx_sp0_src, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+void CTkMenuMng_fn_10160250(struct o_101601d0_0 *self, float *arg2, uintptr_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-double d2;
+    double d2;
     double d4;
     uint32_t t1;
     uint32_t t3;
-    t1 = (uint32_t)(int16_t)(uintptr_t)(self->field_0x80);
-    d2 = xi_fr(pnx_fcw, (double)(int32_t)t1 * (double)(XI_GLOBAL(float, 0x1032ac88u)));
-    xi_stf32(XI_PTR(unsigned char *, arg_0x4) + (0), (float)((float)d2));
-    t3 = (uint32_t)(int16_t)(uintptr_t)(self->field_0x82);
-    arg_0x4 = (uint32_t)(t3);
-    d4 = xi_fr(pnx_fcw, (double)(int32_t)arg_0x4 * (double)(XI_GLOBAL(float, 0x10335310u)));
-    xi_stf32(XI_PTR(unsigned char *, arg2) + (0), (float)((float)d4));
+    t1 = (uint32_t)((int16_t)((uintptr_t)self->f_80_4));
+    d2 = xi_fr(pnx_fcw, ((double)((int32_t)t1)) * ((double)g_1032ac88));
+    *((float *)arg_0x4) = (float)((float)d2);
+    t3 = (uint32_t)((int16_t)((uintptr_t)self->f_82_2));
+    arg_0x4 = t3;
+    d4 = xi_fr(pnx_fcw, ((double)((int32_t)((uint32_t)arg_0x4))) * ((double)g_10335310));
+    *arg2 = (float)((float)d4);
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkMenuMng_fn_10160250(a0, a1, a2, a3, a4, a5, a6) CTkMenuMng_fn_10160250((struct o_101601d0_0 *)(uintptr_t)(a0), (float *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (a6))

@@ -1,29 +1,19 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101425d0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101425d0 */
+#define XI_TYPED
 #include "menu_mp_mnnm_OnInitialUpdatePrimitive_inner_step_b_101425d0.h"
 
-void menu_mp_mnnm_OnInitialUpdatePrimitive_inner_step_b(uint32_t *param_1)
+void menu_mp_mnnm_OnInitialUpdatePrimitive_inner_step_b(struct o_101425d0_0 *param_1)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *(uint32_t *)((char *)(param_1) + 8u) = (uint32_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 4u) = (uint32_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 12u) = (uint32_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 16u) = (uint32_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 20u) = (uint32_t)(0xffffffff);
-;
-      *(uint32_t *)((char *)(param_1) + 28u) = (uint32_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 32u) = (uint32_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0x1033414cu);
-;
-      return;
-/* COW_LIFTED END */
+    param_1->f_8 = 0;
+    param_1->f_4 = 0;
+    param_1->f_c = 0;
+    param_1->f_10 = 0;
+    param_1->f_14 = 0xffffffff;
+    param_1->f_1c = 0;
+    param_1->f_20 = 0;
+    param_1->f_0 = (uintptr_t)c_1033414c;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define menu_mp_mnnm_OnInitialUpdatePrimitive_inner_step_b(a0) menu_mp_mnnm_OnInitialUpdatePrimitive_inner_step_b((struct o_101425d0_0 *)(uintptr_t)(a0))

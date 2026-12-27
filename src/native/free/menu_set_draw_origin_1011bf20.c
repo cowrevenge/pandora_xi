@@ -1,15 +1,14 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1011bf20 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1011bf20.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "menu_set_draw_origin_1011bf20.h"
 
-uintptr_t menu_set_draw_origin(uintptr_t arg0, uintptr_t arg1, uintptr_t *out_ecx)
+uint32_t menu_set_draw_origin(uint32_t arg0, uint32_t arg1, uint32_t *out_ecx)
 {
-    g_104e1b88 = arg0;
-    g_104e1b8c = arg1;
+XI_GLOBAL(uint32_t, 0x104e1b88u) = (uint32_t)(arg0);
+;
+    XI_GLOBAL(uint32_t, 0x104e1b8cu) = (uint32_t)(arg1);
+;
     *out_ecx = arg1;
     return arg0;
     return 0u;
 }
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define menu_set_draw_origin(a0, a1, a2) ((uint32_t)(uintptr_t)menu_set_draw_origin((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2)))

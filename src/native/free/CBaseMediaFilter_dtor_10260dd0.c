@@ -1,71 +1,106 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10260dd0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10260dd0 */
+#define XI_TYPED
 #include "CBaseMediaFilter_dtor_10260dd0.h"
 #include "CBaseObject_dtor_10265980.h"
 
-void CBaseMediaFilter_dtor(uint32_t pnx_entry, unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+void CBaseMediaFilter_dtor(uint32_t pnx_entry, struct o_10260dd0_1 *self, uint32_t in_edx, uint32_t in_esi, uintptr_t *in_fs_base, struct o_10260dd0_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_callee_ecx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x18u;
-uint32_t eax;
-    uint32_t edx;
-    uint32_t loc_c;
-    uint32_t t1;
-    uint32_t t2;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_18 (*(uintptr_t *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(uint32_t *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#else
+    uintptr_t l_18;
+    uint32_t l_14;
+    uintptr_t l_10;
+    uintptr_t l_c;
+    uintptr_t l_8;
+    uint32_t l_4;
+#endif
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t eax;
+    uintptr_t edx;
+    uintptr_t loc_c;
+    uintptr_t t1;
+    uintptr_t t2;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
-    uint32_t t6;
-    ;
-;
+    uintptr_t t6;
     switch (pnx_entry)
     {
-    case 0x10260dfcu: eax = (*out_eax); in_edx = (*out_edx); self = XI_CAST(unsigned char *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-20)); loc_c = xi_ld32(pnx_sp0 + (-12)); *out_esi = xi_ld32(pnx_sp0 + (-20)); goto E_10260dfc;
-    case 0x10260e09u: eax = (*out_eax); edx = (*out_edx); self = XI_CAST(unsigned char *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-20)); loc_c = xi_ld32(pnx_sp0 + (-12)); *out_esi = xi_ld32(pnx_sp0 + (-20)); goto E_10260e09;
-    default: break;
+        case 1:
+            eax = (uintptr_t)((struct o_100030c0_v5 **)(*out_eax));
+            in_edx = (uint32_t)(*out_edx);
+            self = machine_esi;
+            in_esi = l_14;
+            loc_c = l_c;
+            *out_esi = l_14;
+            goto E_10260dfc;
+        case 2:
+            eax = (uintptr_t)((struct o_100030c0_v5 **)(*out_eax));
+            edx = (uint32_t)(*out_edx);
+            self = machine_esi;
+            in_esi = l_14;
+            loc_c = l_c;
+            *out_esi = l_14;
+            goto E_10260e09;
+        default:
+            break;
     }
-E_10260dd0:
-    xi_st32(pnx_sp0 + (-4), (uint32_t)(0xffffffffu));
-    xi_st32(pnx_sp0 + (-8), (uint32_t)(0x10327898u));
-    xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-12), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, in_fs_base) + (0))));
-    t1 = xi_ld32(XI_PTR(unsigned char *, in_fs_base) + (0));
-    xi_st32(XI_PTR(unsigned char *, in_fs_base) + (0), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-12))));
-    xi_st32(pnx_sp0 + (-16), (uint32_t)(uintptr_t)(self));
-    xi_st32(pnx_sp0 + (-20), (uint32_t)(in_esi));
-    xi_st32(pnx_sp0 + (-16), (uint32_t)(uintptr_t)(self));
-    xi_st32(pnx_sp0 + (-4), (uint32_t)(0u));
-    if (xi_ld32(self + (20)) == 0u)
+E_10260dd0:;
+    l_4 = 0xffffffffu;
+    l_8 = (uintptr_t)c_10327898;
+    l_c = *in_fs_base;
+    t1 = *in_fs_base;
+    *in_fs_base = (uintptr_t)(&l_c);
+    l_10 = (uintptr_t)self;
+    l_14 = in_esi;
+    l_10 = (uintptr_t)self;
+    l_4 = 0u;
+    if (self->f_14 == 0)
     {
-        eax = xi_ld32(self + (20));
+        eax = (uintptr_t)self->f_14;
         edx = in_edx;
         loc_c = t1;
     }
     else
     {
-        eax = xi_ld32(self + (20));
+        eax = (uintptr_t)self->f_14;
         loc_c = t1;
-E_10260dfc:
-        xi_st32(pnx_sp0 + (-24), (uint32_t)(eax));
-        *out_eax = eax;
+    E_10260dfc:;
+        l_18 = (uintptr_t)((struct o_100030c0_v5 **)eax);
+        *out_eax = (uintptr_t)((struct o_100030c0_v5 **)eax);
         *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x14u);
-        t2 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax) + (0))) + (8))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, eax) + (0))), (uint32_t)(uintptr_t)(eax));
-        t3 = (*out_edx);
-        xi_st32(self + (20), (uint32_t)(0u));
+        t2 = XI_CALL_AT(-20, (uintptr_t)(*((struct o_100030c0_v5 **)eax))->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*((struct o_100030c0_v5 **)eax)), (uintptr_t)((struct o_100030c0_v5 **)eax));
+        t3 = (uint32_t)(*out_edx);
+        self->f_14 = 0;
         eax = t2;
         edx = t3;
-        loc_c = xi_ld32(pnx_sp0 + (-12));
+        loc_c = l_c;
     }
-E_10260e09:
-    xi_st32(pnx_sp0 + (-4), (uint32_t)(0xffffffffu));
+E_10260e09:;
+    l_4 = 0xffffffffu;
     *out_eax = eax;
-    pnx_esp = pnx_sp0_src - 0x14u;
-    t4 = (uint32_t)(uintptr_t)((CBaseObject_dtor((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u), edx, (pnx_esp - 0x4u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
-    t5 = (*out_edx);
-    t6 = xi_ld32(pnx_sp0 + (-12));
-    xi_st32(XI_PTR(unsigned char *, in_fs_base) + (0), (uint32_t)(t6));
+    t4 = (uint32_t)((uint32_t)((XI_AT(-24) CBaseObject_dtor((void *)(&self->p_4), edx, &pnx_callee_ecx, out_edx)), 0u));
+    t5 = (uint32_t)(*out_edx);
+    t6 = l_c;
+    *in_fs_base = t6;
     *out_esi = in_esi;
     *out_edx = t5;
     return;
 }
+
+#undef l_10
+#undef l_14
+#undef l_18
+#undef l_4
+#undef l_8
+#undef l_c
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CBaseMediaFilter_dtor(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a6) CBaseMediaFilter_dtor(((a0) == 0x10260dfcu ? 1u : (a0) == 0x10260e09u ? 2u : 0u), (struct o_10260dd0_1 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a4), (struct o_10260dd0_1 *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))

@@ -4,5 +4,5 @@
 #include "objects64.h"
 uint32_t inflateReset(struct o_102c3d20_0 *arg1, uint32_t in_eax);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define inflateReset(a0, a1, a2) inflateReset((struct o_102c3d20_0 *)(uintptr_t)(a0), (a1))
+#define inflateReset(a0, a1, a2) (XI_SP(a2) inflateReset((struct o_102c3d20_0 *)(uintptr_t)(a0), (a1)))
 #endif

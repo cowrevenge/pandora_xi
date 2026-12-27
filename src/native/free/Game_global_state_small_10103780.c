@@ -6,7 +6,7 @@ void Game_global_state_small(void)
 {
     if (g_104e0af4 != 0)
     {
-        ((struct o_10103440_v4 *)g_104e0af4)->f_46c = (uint32_t)(((struct o_10103440_v4 *)g_104e0af4)->f_46c | 4);
+        ((struct o_10103440_v5 *)g_104e0af4)->a_44c[8] = (uint32_t)(((struct o_10103440_v5 *)g_104e0af4)->a_44c[8] | 4);
     }
     return;
 }

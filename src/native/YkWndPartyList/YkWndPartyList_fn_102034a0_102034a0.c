@@ -23,5 +23,7 @@ void YkWndPartyList_fn_102034a0(uintptr_t param_1, uintptr_t *out_eax, uintptr_t
     return;
 }
 
+#undef YkWndPartyList_fn_102033c0
+
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define YkWndPartyList_fn_102034a0(a0, a1, a2, a3) YkWndPartyList_fn_102034a0((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

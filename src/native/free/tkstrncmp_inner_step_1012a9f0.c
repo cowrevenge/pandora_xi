@@ -1,26 +1,40 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1012a9f0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1012a9f0 */
+#define XI_TYPED
 #include "tkstrncmp_inner_step_1012a9f0.h"
 
-void tkstrncmp_inner_step(unsigned char *self, uint32_t arg1)
+void tkstrncmp_inner_step(uintptr_t self, struct o_10067de0_1 *arg1)
 {
-uint32_t eax;
+    uintptr_t eax;
     uint32_t ecx;
-
-    if (xi_ld8(XI_PTR(unsigned char *, arg1) + (0)) == 0u) goto L_1012aa11;
-    eax = arg1;
-    ecx = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg1) + (0)));
-L_1012a9fa: ;
-    if ((uint8_t)ecx == 9u) goto L_1012aa09;
-    if ((uint8_t)ecx == 0x20u) goto L_1012aa09;
-    if ((uint8_t)ecx != 0x2cu) goto L_1012aa11;
-L_1012aa09: ;
-    if (xi_ld8(XI_PTR(unsigned char *, eax) + (1)) != 0u)
+    if (arg1->f_0 == 0u)
     {
-        ecx = (ecx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, eax) + (1));
-        eax = eax + 1u;
+        goto L_1012aa11;
+    }
+    eax = (uintptr_t)arg1;
+    ecx = (uint32_t)((uint32_t)(((uint32_t)self & 0xffffff00u) | arg1->f_0));
+L_1012a9fa:;
+    if (((uint8_t)ecx) == 9u)
+    {
+        goto L_1012aa09;
+    }
+    if (((uint8_t)ecx) == 0x20u)
+    {
+        goto L_1012aa09;
+    }
+    if (((uint8_t)ecx) != 0x2cu)
+    {
+        goto L_1012aa11;
+    }
+L_1012aa09:;
+    if (((struct o_10067de0_v9 *)eax)[1].f_0 != 0u)
+    {
+        ecx = (ecx & 0xffffff00u) | ((struct o_10067de0_v9 *)eax)[1].f_0;
+        eax = (uintptr_t)((((struct o_10067de0_v9 *)eax) + (1)));
         goto L_1012a9fa;
     }
-L_1012aa11: ;
+L_1012aa11:;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define tkstrncmp_inner_step(a0, a1) tkstrncmp_inner_step((uintptr_t)(uintptr_t)(a0), (struct o_10067de0_1 *)(uintptr_t)(a1))

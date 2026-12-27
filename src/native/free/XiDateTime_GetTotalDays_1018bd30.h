@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uintptr_t XiDateTime_GetTotalDays(uintptr_t *self);
+uintptr_t XiDateTime_GetTotalDays(struct o_100741e0_1 *self);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define XiDateTime_GetTotalDays(a0) ((uint32_t)(uintptr_t)XiDateTime_GetTotalDays((uintptr_t *)(uintptr_t)(a0)))
+#define XiDateTime_GetTotalDays(a0) ((uint32_t)(uintptr_t)XiDateTime_GetTotalDays((struct o_100741e0_1 *)(uintptr_t)(a0)))
 #endif

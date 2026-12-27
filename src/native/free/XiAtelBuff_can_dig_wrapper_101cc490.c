@@ -39,5 +39,7 @@ L_101cc4b4:;
     return eax;
 }
 
+#undef XiAtelBuff_XiAtelBuff_can_dig
+
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define XiAtelBuff_can_dig_wrapper(a0, a1, a2, a3) XiAtelBuff_can_dig_wrapper((a0), (a1), (uintptr_t *)(uintptr_t)(a3))

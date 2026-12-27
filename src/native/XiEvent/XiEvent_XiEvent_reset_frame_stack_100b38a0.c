@@ -1,37 +1,39 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100b38a0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100b38a0 */
+#define XI_TYPED
 #include "XiEvent_XiEvent_reset_frame_stack_100b38a0.h"
 
-void XiEvent_XiEvent_reset_frame_stack(uint32_t param_1, uint32_t *out_eax)
+void XiEvent_XiEvent_reset_frame_stack(struct o_100b38a0_0 *param_1, uintptr_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t puVar1;
-    int iVar2;
-    xi_st16(XI_PTR(unsigned char *, param_1) + (598), (uint16_t)(0));
-      xi_st16(XI_PTR(unsigned char *, param_1) + (600), (uint16_t)(0));
-      xi_st16(XI_PTR(unsigned char *, param_1) + (580), (uint16_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (582), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (586), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (590), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (594), (uint32_t)(0));
-      puVar1 = (uint32_t)(param_1 + 0x24);
-      iVar2 = 0x10;
-      do {
-        xi_st16(XI_PTR(unsigned char *, puVar1) + (2), (uint16_t)(0));
-        xi_st16(XI_PTR(unsigned char *, puVar1) + (0), (uint16_t)(0xff));
-        xi_st32(XI_PTR(unsigned char *, puVar1) + (24), (uint32_t)(0xbf800000));
-        xi_st32(XI_PTR(unsigned char *, puVar1) + (28), (uint32_t)(0));
-        xi_st8(XI_PTR(unsigned char *, puVar1) + (22), (uint8_t)(0));
-        xi_st8(XI_PTR(unsigned char *, puVar1) + (23), (uint8_t)(0));
-        xi_st32(XI_PTR(unsigned char *, puVar1) + (4), (uint32_t)((XI_GLOBAL(uint32_t, 0x1035cfe0u))));
-        xi_st32(XI_PTR(unsigned char *, puVar1) + (8), (uint32_t)((XI_GLOBAL(uint32_t, 0x1035cfe4u))));
-        xi_st32(XI_PTR(unsigned char *, puVar1) + (12), (uint32_t)((XI_GLOBAL(uint32_t, 0x1035cfe8u))));
-        xi_st32(XI_PTR(unsigned char *, puVar1) + (16), (uint32_t)((XI_GLOBAL(uint32_t, 0x1035cfecu))));
-        puVar1 = puVar1 + 2u * (uint32_t)(0x10);
-        iVar2 = iVar2 + -1;
-      } while (iVar2 != 0);
-      *out_eax = (uint32_t)(0); return;
-/* COW_LIFTED END */
+    uintptr_t puVar1;
+    uint32_t iVar2;
+    param_1->f_256 = (uint16_t)0;
+    param_1->f_258 = (uint16_t)0;
+    param_1->f_244 = (uint16_t)0;
+    param_1->f_246 = 0;
+    param_1->f_24a = 0;
+    param_1->f_24e = 0;
+    param_1->f_252 = 0;
+    puVar1 = (uintptr_t)(&param_1->p_24);
+    iVar2 = 0x10;
+    do
+    {
+        ((struct o_100b38a0_v9 *)puVar1)->f_2 = (uint16_t)0;
+        ((struct o_100b38a0_v9 *)puVar1)->f_0 = (uint16_t)0xff;
+        ((struct o_100b38a0_v9 *)puVar1)->f_18 = 0xbf800000;
+        ((struct o_100b38a0_v9 *)puVar1)->f_1c = 0;
+        ((struct o_100b38a0_v9 *)puVar1)->f_16 = (uint8_t)0;
+        ((struct o_100b38a0_v9 *)puVar1)->f_17 = (uint8_t)0;
+        ((struct o_100b38a0_v9 *)puVar1)->f_4 = g_1035cfe0;
+        ((struct o_100b38a0_v9 *)puVar1)->f_8 = g_1035cfe4;
+        ((struct o_100b38a0_v9 *)puVar1)->f_c = g_1035cfe8;
+        ((struct o_100b38a0_v9 *)puVar1)->f_10 = g_1035cfec;
+        puVar1 = (uintptr_t)((((struct o_100b38a0_v9 *)puVar1) + (1)));
+        iVar2 = iVar2 + (-1);
+    }
+    while (iVar2 != 0);
+    *out_eax = 0;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiEvent_XiEvent_reset_frame_stack(a0, a1) XiEvent_XiEvent_reset_frame_stack((struct o_100b38a0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

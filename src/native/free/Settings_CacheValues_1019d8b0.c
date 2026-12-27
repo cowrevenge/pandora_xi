@@ -1,34 +1,46 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1019d8b0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1019d8b0 */
+#define XI_TYPED
 #include "Settings_CacheValues_1019d8b0.h"
 #include "config_get_value_10193850.h"
-#include "menu_conf3win_fn_101addc0_101addc0.h"
 
-void Settings_CacheValues(uint32_t param_1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: menu_conf3win_fn_101addc0 */
+#ifdef XI_JUDGE32
+#include "menu_conf3win_fn_101addc0_101addc0.h"
+#ifdef XI_STACK
+#define menu_conf3win_fn_101addc0(sp, a0, a1, a2, a3, a5, a6, ...) ((uintptr_t)(uint32_t)(menu_conf3win_fn_101addc0)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)xi_up(xi_my + (sp), (uint32_t[]){__VA_ARGS__}, sizeof((uint32_t[]){__VA_ARGS__}) / 4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
+#else
+#define menu_conf3win_fn_101addc0(sp, a0, a1, a2, a3, a5, a6, ...) ((uintptr_t)(uint32_t)(menu_conf3win_fn_101addc0)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6)))
+#endif
+#else
+extern uintptr_t menu_conf3win_fn_101addc0(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, ...);
+#define menu_conf3win_fn_101addc0(sp, ...) (menu_conf3win_fn_101addc0)(__VA_ARGS__)
+#endif
+void Settings_CacheValues(struct o_1019d8b0_0 *param_1, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t uVar1;
-    uVar1 = menu_conf3win_fn_101addc0(0x646e6977, 0x19b, param_1, (*out_edx), (pnx_esp - 0xcu), &pnx_callee_eax, out_edx);
-      xi_st32(XI_PTR(unsigned char *, param_1) + (72), (uint32_t)(uVar1));
-      xi_st8(XI_PTR(unsigned char *, param_1) + (36), (uint8_t)(0));
-      uVar1 = (config_get_value(168u, &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
-      xi_st32(XI_PTR(unsigned char *, param_1) + (40), (uint32_t)(uVar1));
-      xi_st8(XI_PTR(unsigned char *, param_1) + (44), (uint8_t)(0));
-      uVar1 = (config_get_value(171u, &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
-      xi_st32(XI_PTR(unsigned char *, param_1) + (48), (uint32_t)(uVar1));
-      uVar1 = (config_get_value(172u, &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
-      xi_st32(XI_PTR(unsigned char *, param_1) + (52), (uint32_t)(uVar1));
-      uVar1 = (config_get_value(173u, &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
-      xi_st32(XI_PTR(unsigned char *, param_1) + (56), (uint32_t)(uVar1));
-      uVar1 = (config_get_value(175u, &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
-      xi_st32(XI_PTR(unsigned char *, param_1) + (60), (uint32_t)(uVar1));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (32), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (64), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (40))));
-      return;
-/* COW_LIFTED END */
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t uVar1;
+    uVar1 = menu_conf3win_fn_101addc0(-12, 0x646e6977, 0x19b, (uintptr_t)param_1, (*out_edx), &pnx_callee_eax, out_edx, 0x646e6977, 0x19b);
+    param_1->f_48 = uVar1;
+    param_1->f_24 = (uint8_t)0;
+    uVar1 = (config_get_value(168u, &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
+    param_1->f_28 = uVar1;
+    param_1->f_2c = (uint8_t)0;
+    uVar1 = (config_get_value(171u, &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
+    param_1->f_30 = uVar1;
+    uVar1 = (config_get_value(172u, &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
+    param_1->f_34 = uVar1;
+    uVar1 = (config_get_value(173u, &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
+    param_1->f_38 = uVar1;
+    uVar1 = (config_get_value(175u, &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
+    param_1->f_3c = uVar1;
+    param_1->a_0[8].f_0 = 0;
+    param_1->f_40 = param_1->f_28;
+    return;
 }
+
+#undef menu_conf3win_fn_101addc0
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define Settings_CacheValues(a0, a1, a2, a3, a4) (XI_SP(a2) Settings_CacheValues((struct o_1019d8b0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "RecvMessage_inner_step_100fc8e0.h"
 
-void RecvMessage_inner_step(uintptr_t self, struct x_menu_conf1 *arg1, uintptr_t *arg2, uint32_t arg3)
+void RecvMessage_inner_step(uintptr_t self, uintptr_t *arg1, struct x_menu_conf1 *arg2, uint32_t arg3)
 {
     uint32_t eax;
     uintptr_t ecx;
@@ -42,4 +42,4 @@ L_100fc90d:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define RecvMessage_inner_step(a0, a1, a2, a3) RecvMessage_inner_step((uintptr_t)(uintptr_t)(a0), (struct x_menu_conf1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (a3))
+#define RecvMessage_inner_step(a0, a1, a2, a3) RecvMessage_inner_step((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (struct x_menu_conf1 *)(uintptr_t)(a2), (a3))

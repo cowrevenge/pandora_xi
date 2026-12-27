@@ -1,47 +1,47 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1017a6d0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1017a6d0 */
+#define XI_TYPED
 #include "VCalibrate2_es_anmo_inner_step_c_1017a6d0.h"
 #include "VCalibrate2_es_anmo_inner_step_c_inner_step_10178720.h"
 
-void VCalibrate2_es_anmo_inner_step_c(uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+void VCalibrate2_es_anmo_inner_step_c(struct o_1017a6d0_0 *arg1, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uintptr_t eax;
     uint32_t edi;
     uint32_t edx;
-    uint32_t esi;
-    uint32_t t1;
+    uintptr_t esi;
+    struct o_100f8930_v14 *t1;
     uint32_t t2;
     edx = in_edx;
-    esi = arg1;
+    esi = (uintptr_t)arg1;
     edi = 0u;
-L_1017a6db: ;
-    if (xi_ld32(XI_PTR(unsigned char *, esi) + (0)) != 0u)
+L_1017a6db:;
+    if (((struct o_1017a6d0_v2 *)esi)->f_0 != 0u)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
-        *out_eax = eax;
+        eax = ((struct o_1017a6d0_v2 *)esi)->f_0;
+        *out_eax = (uint32_t)eax;
         *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t1 = (VCalibrate2_es_anmo_inner_step_c_inner_step(eax, out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
-        t2 = (*out_edx);
-        xi_st32(XI_PTR(unsigned char *, esi) + (4), (uint32_t)(t1));
-        if (t1 == 0u)
+        t1 = (VCalibrate2_es_anmo_inner_step_c_inner_step((uint32_t)eax, out_eax, out_edx), ((struct o_100f8930_v14 *)(*out_eax)));
+        t2 = (uint32_t)(*out_edx);
+        ((struct o_1017a6d0_v2 *)esi)->f_4 = (uintptr_t)t1;
+        if (t1 == 0)
         {
             edx = t2;
         }
         else
         {
-            eax = t1;
+            eax = (uintptr_t)t1;
             edx = t2;
-            xi_st8(XI_PTR(unsigned char *, 0x1065c4d8u + edi), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, eax) + (6))));
+            g_1065c4d8.a_0[(int32_t)edi] = (uint8_t)((struct o_100f8930_v14 *)eax)->f_6;
         }
     }
-    if ((int32_t)(edi + 1u) < 256)
+    if (((int32_t)(edi + 1u)) < 256)
     {
-        esi = esi + 0x4cu;
+        esi = (uintptr_t)((((struct o_1017a6d0_v2 *)esi) + (1)));
         edi = edi + 1u;
         goto L_1017a6db;
     }
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define VCalibrate2_es_anmo_inner_step_c(a0, a1, a2, a3, a4) VCalibrate2_es_anmo_inner_step_c((struct o_1017a6d0_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

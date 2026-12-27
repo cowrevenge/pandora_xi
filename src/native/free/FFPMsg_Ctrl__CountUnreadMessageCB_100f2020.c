@@ -1,73 +1,86 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100f2020.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100f2020 */
+#define XI_TYPED
 #include "FFPMsg_Ctrl__CountUnreadMessageCB_100f2020.h"
 #include "Allocator_Generic_10311bfb.h"
 #include "FFMsg_MsgOperation_InitCheckMessageOperation_100f3380.h"
 #include "FFMsg_MsgOperation_ctor_100f29e0.h"
-#include "gcFriendRefGet_100e6c40.h"
 #include "gcFriendSttsFlgMsgSet_100e63b0.h"
-#include "gcFrinedNumGet_100e6b10.h"
 
-uint32_t FFPMsg_Ctrl__CountUnreadMessageCB(uint32_t arg5, uint32_t arg1, uint32_t arg3, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: gcFrinedNumGet */
+#ifdef XI_JUDGE32
+#include "gcFrinedNumGet_100e6b10.h"
+#define gcFrinedNumGet(a0) (gcFrinedNumGet)((uint32_t *)(uintptr_t)(a0))
+#else
+extern void gcFrinedNumGet(uintptr_t *);
+#endif
+/* not converted yet: gcFriendRefGet */
+#ifdef XI_JUDGE32
+#include "gcFriendRefGet_100e6c40.h"
+#define gcFriendRefGet(a0) ((uintptr_t)(uint32_t)(gcFriendRefGet)((uint32_t)(uintptr_t)(a0)))
+#else
+extern uintptr_t gcFriendRefGet(uintptr_t);
+#endif
+uint32_t FFPMsg_Ctrl__CountUnreadMessageCB(uintptr_t arg5, uintptr_t arg1, uintptr_t arg3, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ebp;
-    uint32_t ebx;
-    uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
-    uint32_t esi;
-    uint32_t t1;
+    XI_ENTER
+    uintptr_t eax;
+    uintptr_t ebp;
+    uintptr_t ebx;
+    uintptr_t ecx;
+    uintptr_t edi;
+    uintptr_t edx;
+    uintptr_t esi;
+    uintptr_t t1;
     uint32_t t10;
-    uint32_t t11;
+    uintptr_t t11;
     uint32_t t12;
-    uint32_t t13;
+    uintptr_t t13;
     uint32_t t14;
-    uint32_t t15;
+    uintptr_t t15;
     uint32_t t16;
     uint32_t t17;
     uint32_t t18;
-    uint32_t t19;
+    uintptr_t t19;
     uint32_t t2;
-    uint32_t t20;
+    struct o_100f2020_v129 *t20;
     uint32_t t3;
-    uint32_t t4;
+    uintptr_t t4;
     uint32_t t5;
     uint32_t t6;
-    uint32_t t7;
+    uintptr_t t7;
     uint32_t t8;
     uint32_t t9;
-    if (arg3 != 0u) goto L_100f20d3;
-    if (arg1 == 0u)
+    if (arg3 != 0)
+    {
+        goto L_100f20d3;
+    }
+    if (arg1 == 0)
     {
         eax = arg1;
         edx = in_edx;
         goto L_100f2159;
     }
-    if (arg5 == 0u)
+    if (arg5 == 0)
     {
         eax = arg1;
         edx = in_edx;
         goto L_100f2159;
     }
-    if (xi_ld8(XI_PTR(unsigned char *, arg1) + (6)) == 0u)
+    if (((struct o_100f2020_1 *)arg1)->f_6 == 0u)
     {
-        ecx = (arg5 & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg1) + (6));
+        ecx = ((uint32_t)arg5 & 0xffffff00u) | ((struct o_100f2020_1 *)arg1)->f_6;
         goto L_100f2056;
     }
-    return arg1 & 0xffffff00u;
-L_100f2056: ;
-    xi_st16(XI_PTR(unsigned char *, arg1) + (10), (uint16_t)((uint16_t)(xi_ld16(XI_PTR(unsigned char *, arg1) + (10)) + 1u)));
+    return (uint32_t)arg1 & 0xffffff00u;
+L_100f2056:;
+    ((struct o_100f2020_1 *)arg1)->f_a = (uint16_t)((uint16_t)(((struct o_100f2020_1 *)arg1)->f_a + 1u));
     *out_eax = arg1;
-    *out_ecx = ecx;
+    *out_ecx = (uint32_t)ecx;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (gcFrinedNumGet((uint32_t *)(uintptr_t)(out_eax)), 0u);
-    t2 = (*out_ecx);
-    t3 = (*out_edx);
-    if ((int16_t)t1 <= 0)
+    t1 = (gcFrinedNumGet(out_eax), 0u);
+    t2 = (uint32_t)(*out_ecx);
+    t3 = (uint32_t)(*out_edx);
+    if (((int16_t)t1) <= 0)
     {
         eax = t1;
         edx = t3;
@@ -78,14 +91,13 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     edx = t3;
     ebx = t1;
     ebp = 0u;
-L_100f206c: ;
+L_100f206c:;
     *out_eax = eax;
-    *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x10u;
+    *out_edx = (uint32_t)edx;
     t4 = gcFriendRefGet(ebp);
-    t5 = (*out_ecx);
-    t6 = (*out_edx);
-    if (t4 == 0u)
+    t5 = (uint32_t)(*out_ecx);
+    t6 = (uint32_t)(*out_edx);
+    if (t4 == 0)
     {
         eax = t4;
         ecx = t5;
@@ -95,51 +107,50 @@ L_100f206c: ;
     {
         edx = t6;
         esi = t4;
-        if (xi_ld32(XI_PTR(unsigned char *, esi) + (0)) != xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg5) + (24))) + (0)))
+        if (((struct o_100f2020_v29 *)esi)->f_0 != ((struct o_100f2020_0 *)arg5)->f_18->f_0)
         {
             eax = arg5;
-            ecx = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
+            ecx = ((struct o_100f2020_v29 *)esi)->f_0;
         }
         else
         {
-            ecx = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
-            edi = xi_ld32(XI_PTR(unsigned char *, arg5) + (24));
-            if (xi_ld32(XI_PTR(unsigned char *, esi) + (4)) != xi_ld32(XI_PTR(unsigned char *, edi) + (4)))
+            ecx = ((struct o_100f2020_v29 *)esi)->f_0;
+            edi = (uintptr_t)((struct o_100f2020_0 *)arg5)->f_18;
+            if (((struct o_100f2020_v29 *)esi)->f_4 != ((struct o_100f2020_v42 *)edi)->f_4)
             {
-                eax = xi_ld32(XI_PTR(unsigned char *, edi) + (4));
-                edx = xi_ld32(XI_PTR(unsigned char *, esi) + (4));
+                eax = ((struct o_100f2020_v42 *)edi)->f_4;
+                edx = ((struct o_100f2020_v29 *)esi)->f_4;
             }
             else
             {
-                if (!(xi_ld32(XI_PTR(unsigned char *, esi) + (152)) & 1u))
+                if (!(((struct o_100f2020_v29 *)esi)->f_98 & 1u))
                 {
-                    eax = xi_ld32(XI_PTR(unsigned char *, esi) + (152)) & 1u;
-                    ecx = xi_ld32(XI_PTR(unsigned char *, esi) + (156));
+                    eax = ((struct o_100f2020_v29 *)esi)->f_98 & 1u;
+                    ecx = ((struct o_100f2020_v29 *)esi)->f_9c;
                     edx = 0u;
                 }
                 else
                 {
-                    ecx = xi_ld32(XI_PTR(unsigned char *, esi) + (156));
-                    if ((ecx >> 0xdu & 0x3fu) != xi_ld8(XI_PTR(unsigned char *, edi) + (60)))
+                    ecx = ((struct o_100f2020_v29 *)esi)->f_9c;
+                    if ((((uint32_t)ecx >> 0xdu) & 0x3fu) != ((struct o_100f2020_v42 *)edi)->f_3c)
                     {
-                        eax = xi_ld8(XI_PTR(unsigned char *, edi) + (60));
-                        ecx = ecx >> 0xdu & 0x3fu;
-                        edx = (uint32_t)((int32_t)xi_ld8(XI_PTR(unsigned char *, edi) + (60)) >> 0x1fu);
+                        eax = ((struct o_100f2020_v42 *)edi)->f_3c;
+                        ecx = ((uint32_t)ecx >> 0xdu) & 0x3fu;
+                        edx = (uint32_t)(((int32_t)((struct o_100f2020_v42 *)edi)->f_3c) >> 0x1fu);
                     }
                     else
                     {
-                        eax = xi_ld8(XI_PTR(unsigned char *, edi) + (60));
-                        ecx = ecx >> 0xdu & 0x3fu;
-                        edx = (uint32_t)((int32_t)xi_ld8(XI_PTR(unsigned char *, edi) + (60)) >> 0x1fu);
-                        if (0u == edx)
+                        eax = ((struct o_100f2020_v42 *)edi)->f_3c;
+                        ecx = ((uint32_t)ecx >> 0xdu) & 0x3fu;
+                        edx = (uint32_t)(((int32_t)((struct o_100f2020_v42 *)edi)->f_3c) >> 0x1fu);
+                        if (0u == ((uint32_t)edx))
                         {
                             *out_eax = eax;
-                            *out_ecx = ecx;
-                            *out_edx = edx;
-                            pnx_esp = pnx_sp0_src - 0x10u;
-                            t7 = (gcFriendSttsFlgMsgSet(XI_CAST(uint32_t *, esi)), 0u);
-                            t8 = (*out_ecx);
-                            t9 = (*out_edx);
+                            *out_ecx = (uint32_t)ecx;
+                            *out_edx = (uint32_t)edx;
+                            t7 = (gcFriendSttsFlgMsgSet((struct o_100e63b0_0 *)esi), 0u);
+                            t8 = (uint32_t)(*out_ecx);
+                            t9 = (uint32_t)(*out_edx);
                             eax = t7;
                             ecx = t8;
                             edx = t9;
@@ -149,60 +160,62 @@ L_100f206c: ;
             }
         }
     }
-    if ((int16_t)(ebp + 1u) < (int16_t)ebx)
+    if (((int16_t)((uint32_t)ebp + 1u)) < ((int16_t)ebx))
     {
-        ebp = ebp + 1u;
+        ebp = (uint32_t)ebp + 1u;
         goto L_100f206c;
     }
-    *out_edx = edx;
-    return (eax & 0xffffff00u) | 1u;
-L_100f20d3: ;
+    *out_edx = (uint32_t)edx;
+    return ((uint32_t)eax & 0xffffff00u) | 1u;
+L_100f20d3:;
     if (arg3 != 1u)
     {
         eax = arg3;
         edx = in_edx;
         goto L_100f2159;
     }
-    if (arg1 == 0u)
+    if (arg1 == 0)
     {
         eax = arg3;
         edx = in_edx;
         goto L_100f2159;
     }
-    if (xi_ld32(XI_PTR(unsigned char *, arg1) + (32)) == 0u)
+    if (((struct o_100f2020_1 *)arg1)->f_20 == 0)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (32));
+        eax = ((struct o_100f2020_1 *)arg1)->f_20;
         edx = in_edx;
         goto L_100f2159;
     }
-    eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (32));
-    xi_st8(XI_PTR(unsigned char *, arg1) + (6), (uint8_t)((uint8_t)(xi_ld8(XI_PTR(unsigned char *, arg1) + (6)) + 1u)));
-    if (xi_ld32(XI_PTR(unsigned char *, arg1) + (28)) == 0u)
+    eax = ((struct o_100f2020_1 *)arg1)->f_20;
+    ((struct o_100f2020_1 *)arg1)->f_6 = (uint8_t)((uint8_t)(((struct o_100f2020_1 *)arg1)->f_6 + 1u));
+    if (((struct o_100f2020_1 *)arg1)->f_1c == 0)
     {
-        ecx = xi_ld32(XI_PTR(unsigned char *, arg1) + (28));
+        ecx = (uintptr_t)((struct o_100f2020_1 *)arg1)->f_1c;
         goto L_100f210b;
     }
-    ecx = xi_ld32(XI_PTR(unsigned char *, arg1) + (28));
-L_100f20fa: ;
-    if (xi_ld16(XI_PTR(unsigned char *, ecx) + (4184)) == 0u) goto L_100f2160;
-    if (xi_ld32(XI_PTR(unsigned char *, ecx) + (4)) != 0u)
+    ecx = (uintptr_t)((struct o_100f2020_1 *)arg1)->f_1c;
+L_100f20fa:;
+    if (((struct o_100f2020_v87 *)ecx)->f_1058 == 0u)
     {
-        ecx = xi_ld32(XI_PTR(unsigned char *, ecx) + (4));
+        goto L_100f2160;
+    }
+    if (((struct o_100f2020_v87 *)ecx)->f_4 != 0)
+    {
+        ecx = (uintptr_t)((struct o_100f2020_v87 *)ecx)->f_4;
         goto L_100f20fa;
     }
-    ecx = xi_ld32(XI_PTR(unsigned char *, ecx) + (4));
-L_100f210b: ;
-    if (xi_ld16(XI_PTR(unsigned char *, arg1) + (24)) >= 0x1eu)
+    ecx = (uintptr_t)((struct o_100f2020_v87 *)ecx)->f_4;
+L_100f210b:;
+    if (((struct o_100f2020_1 *)arg1)->f_18 >= 0x1eu)
     {
         edx = in_edx;
     }
     else
     {
         *out_eax = eax;
-        pnx_esp = pnx_sp0_src - 0x10u;
-        t13 = Allocator_Generic(0x1060u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
-        t14 = (*out_edx);
-        if (t13 == 0u)
+        t13 = (XI_AT(-32) Allocator_Generic(XI_ROOM(0x1060u), out_eax, out_ecx, out_edx));
+        t14 = (uint32_t)(*out_edx);
+        if (t13 == 0)
         {
             eax = t13;
             edx = t14;
@@ -212,12 +225,11 @@ L_100f210b: ;
             eax = t13;
             edx = t14;
             *out_eax = eax;
-            *out_edx = edx;
-            pnx_esp = pnx_sp0_src - 0x8u;
-            t15 = (FFMsg_MsgOperation_ctor(XI_CAST(uint32_t *, eax)), 0u);
-            t16 = (*out_ecx);
-            t17 = (*out_edx);
-            if (t15 == 0u)
+            *out_edx = (uint32_t)edx;
+            t15 = (FFMsg_MsgOperation_ctor((struct o_100f29e0_0 *)eax), 0u);
+            t16 = (uint32_t)(*out_ecx);
+            t17 = (uint32_t)(*out_edx);
+            if (t15 == 0)
             {
                 eax = t15;
                 edx = t17;
@@ -228,40 +240,44 @@ L_100f210b: ;
                 ecx = t16;
                 edx = t17;
                 edi = t15;
-                xi_st16(XI_PTR(unsigned char *, arg1) + (8), (uint16_t)((uint16_t)(xi_ld16(XI_PTR(unsigned char *, arg1) + (8)) + 1u)));
-                if (xi_ld16(XI_PTR(unsigned char *, arg1) + (8)) == 0u)
+                ((struct o_100f2020_1 *)arg1)->f_8 = (uint16_t)((uint16_t)(((struct o_100f2020_1 *)arg1)->f_8 + 1u));
+                if (((struct o_100f2020_1 *)arg1)->f_8 == 0u)
                 {
-                    xi_st16(XI_PTR(unsigned char *, arg1) + (8), (uint16_t)(1u));
+                    ((struct o_100f2020_1 *)arg1)->f_8 = (uint16_t)1u;
                 }
-                t18 = (ecx & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, arg1) + (8));
+                t18 = (((uint32_t)ecx) & 0xffff0000u) | ((struct o_100f2020_1 *)arg1)->f_8;
                 *out_eax = eax;
-                pnx_esp = pnx_sp0_src - 0x10u;
-                t19 = FFMsg_MsgOperation_InitCheckMessageOperation(XI_CAST(unsigned char *, edi), arg1, t18, edi, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax));
-                t20 = xi_ld32(XI_PTR(unsigned char *, arg1) + (28));
-                xi_st16(XI_PTR(unsigned char *, arg1) + (24), (uint16_t)((uint16_t)(xi_ld16(XI_PTR(unsigned char *, arg1) + (24)) + 1u)));
-                xi_st32(XI_PTR(unsigned char *, edi) + (4), (uint32_t)(t20));
-                xi_st32(XI_PTR(unsigned char *, arg1) + (28), (uint32_t)(edi));
+                t19 = (XI_AT(-28) FFMsg_MsgOperation_InitCheckMessageOperation((struct o_100f3380_0 *)edi, arg1, t18, edi, esi, out_eax));
+                t20 = ((struct o_100f2020_1 *)arg1)->f_1c;
+                ((struct o_100f2020_1 *)arg1)->f_18 = (uint16_t)((uint16_t)(((struct o_100f2020_1 *)arg1)->f_18 + 1u));
+                ((struct o_100f2020_v105 *)edi)->f_4 = t20;
+                ((struct o_100f2020_1 *)arg1)->f_1c = (struct o_100f2020_v129 *)edi;
                 eax = t19;
-                edx = t20;
+                edx = (uintptr_t)t20;
             }
         }
     }
-L_100f2159: ;
+L_100f2159:;
     *out_edx = edx;
-    return (eax & 0xffffff00u) | 1u;
-L_100f2160: ;
-    xi_st16(XI_PTR(unsigned char *, arg1) + (8), (uint16_t)((uint16_t)(xi_ld16(XI_PTR(unsigned char *, arg1) + (8)) + 1u)));
-    if (xi_ld16(XI_PTR(unsigned char *, arg1) + (8)) == 0u)
+    return ((uint32_t)eax & 0xffffff00u) | 1u;
+L_100f2160:;
+    ((struct o_100f2020_1 *)arg1)->f_8 = (uint16_t)((uint16_t)(((struct o_100f2020_1 *)arg1)->f_8 + 1u));
+    if (((struct o_100f2020_1 *)arg1)->f_8 == 0u)
     {
-        xi_st16(XI_PTR(unsigned char *, arg1) + (8), (uint16_t)(1u));
+        ((struct o_100f2020_1 *)arg1)->f_8 = (uint16_t)1u;
     }
-    t10 = (eax & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, arg1) + (8));
+    t10 = ((uint32_t)eax & 0xffff0000u) | ((struct o_100f2020_1 *)arg1)->f_8;
     *out_eax = t10;
     *out_edx = in_edx;
-    pnx_esp = pnx_sp0_src - 0x10u;
-    t11 = FFMsg_MsgOperation_InitCheckMessageOperation(XI_CAST(unsigned char *, ecx), arg1, t10, edi, esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax));
-    t12 = (*out_edx);
+    t11 = (XI_AT(-28) FFMsg_MsgOperation_InitCheckMessageOperation((struct o_100f3380_0 *)((struct o_100f2020_v87 *)ecx), arg1, t10, edi, esi, out_eax));
+    t12 = (uint32_t)(*out_edx);
     *out_edx = t12;
-    return (t11 & 0xffffff00u) | 1u;
-    return eax;
+    return ((uint32_t)t11 & 0xffffff00u) | 1u;
+    return (uint32_t)eax;
 }
+
+#undef gcFrinedNumGet
+#undef gcFriendRefGet
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FFPMsg_Ctrl__CountUnreadMessageCB(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a6) FFPMsg_Ctrl__CountUnreadMessageCB((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))

@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void sqshDispListDestroy_inner_step(struct o_1013f0d0_v3 *param, uintptr_t eax, uintptr_t *out_ecx);
+void sqshDispListDestroy_inner_step(struct o_100cd3d0_v24 *param, uintptr_t eax, uintptr_t *out_ecx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define sqshDispListDestroy_inner_step(a0, a1, a2, a3) sqshDispListDestroy_inner_step((struct o_1013f0d0_v3 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3))
+#define sqshDispListDestroy_inner_step(a0, a1, a2, a3) sqshDispListDestroy_inner_step((struct o_100cd3d0_v24 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3))
 #endif

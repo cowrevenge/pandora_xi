@@ -4,7 +4,7 @@
 
 void VBPool_Constructor(struct o_1006b0c0_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    *out_edx = (uint32_t)(*out_ecx);
+    *out_edx = (*out_ecx);
     *out_ecx = 8u;
     *out_eax = 0u;
     *out_edx = (uintptr_t)param_1;

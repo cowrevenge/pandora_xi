@@ -4,7 +4,7 @@
 
 void frame_get_delta_time(uintptr_t *param_1)
 {
-    *param_1 = g_1065cb18;
+    *param_1 = *(uint32_t *)&g_1065cb18;
     return;
 }
 

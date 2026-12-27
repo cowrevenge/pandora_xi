@@ -9,7 +9,7 @@
 #else
 extern uintptr_t CMoGeneratorClone_FindCmdByType(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
 #endif
-uint32_t YmGenerater_YmGenerater_GetCode_8InitCode_wrapper(struct o_100493f0_0 *self)
+uint32_t YmGenerater_YmGenerater_GetCode_8InitCode_wrapper(struct o_100493c0_0 *self)
 {
     uintptr_t pnx_callee_edx = 0u;
     struct o_10049560_v1 *t1;
@@ -18,5 +18,7 @@ uint32_t YmGenerater_YmGenerater_GetCode_8InitCode_wrapper(struct o_100493f0_0 *
     return 0u;
 }
 
+#undef CMoGeneratorClone_FindCmdByType
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmGenerater_YmGenerater_GetCode_8InitCode_wrapper(a0) YmGenerater_YmGenerater_GetCode_8InitCode_wrapper((struct o_100493f0_0 *)(uintptr_t)(a0))
+#define YmGenerater_YmGenerater_GetCode_8InitCode_wrapper(a0) YmGenerater_YmGenerater_GetCode_8InitCode_wrapper((struct o_100493c0_0 *)(uintptr_t)(a0))

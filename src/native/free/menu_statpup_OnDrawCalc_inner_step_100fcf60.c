@@ -22,5 +22,7 @@ void menu_statpup_OnDrawCalc_inner_step(uintptr_t *out_eax, uintptr_t *out_ecx, 
     return;
 }
 
+#undef YkWndItemCtrlPlntSubB_OnDrawPrimitive_inner_step_shared_step
+
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define menu_statpup_OnDrawCalc_inner_step(a0, a1, a2) menu_statpup_OnDrawCalc_inner_step((uintptr_t *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

@@ -4,5 +4,5 @@
 #include "objects64.h"
 void StepoutCallBack(void *self, uint32_t in_eax, uint32_t in_edx, uintptr_t arg_0x4, uint32_t arg_0x8);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define StepoutCallBack(a0, a1, a2, a3, a4, a5) StepoutCallBack((void *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a4), (a5))
+#define StepoutCallBack(a0, a1, a2, a3, a4, a5) (XI_SP(a3) StepoutCallBack((void *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a4), (a5)))
 #endif

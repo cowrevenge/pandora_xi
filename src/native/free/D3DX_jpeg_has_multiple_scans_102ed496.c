@@ -4,6 +4,7 @@
 
 uint32_t D3DX_jpeg_has_multiple_scans(struct o_102ed496_0 *arg1, uint32_t in_edx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uint32_t eax;
     uint32_t edx;
     uint32_t t1;
@@ -23,7 +24,7 @@ L_102ed4ac:;
     t1 = arg1->f_10;
     arg1->f_0->f_18 = t1;
     *out_edx = in_edx;
-    XI_CALL((uintptr_t)arg1->f_0->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t1, (uintptr_t)arg1);
+    XI_CALL_AT(0, (uintptr_t)arg1->f_0->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t1, (uintptr_t)arg1);
     t2 = (uint32_t)(*out_edx);
     edx = t2;
 L_102ed4c3:;
@@ -33,4 +34,4 @@ L_102ed4c3:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DX_jpeg_has_multiple_scans(a0, a1, a2, a3) D3DX_jpeg_has_multiple_scans((struct o_102ed496_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3))
+#define D3DX_jpeg_has_multiple_scans(a0, a1, a2, a3) (XI_SP(a2) D3DX_jpeg_has_multiple_scans((struct o_102ed496_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3)))

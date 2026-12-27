@@ -4,5 +4,5 @@
 #include "objects64.h"
 uint32_t CTkInputCtrl_fn_101576f0(void);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define CTkInputCtrl_fn_101576f0(a0) CTkInputCtrl_fn_101576f0()
+#define CTkInputCtrl_fn_101576f0(a0) (XI_SP(a0) CTkInputCtrl_fn_101576f0())
 #endif

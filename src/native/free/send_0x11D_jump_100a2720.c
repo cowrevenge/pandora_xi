@@ -10,8 +10,9 @@
 #else
 extern uintptr_t gcZoneSendQueSearch(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #endif
-uint32_t send_0x11D_jump(void *self, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t send_0x11D_jump(void *self, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
     uintptr_t ecx;
@@ -46,12 +47,14 @@ uint32_t send_0x11D_jump(void *self, uint32_t in_edx, uintptr_t *out_ecx, uintpt
     ((struct o_100a2720_v10 *)esi)->f_4 = t6;
     t7 = t4->f_74;
     ((struct o_100a2720_v10 *)esi)->f_8 = (uint16_t)((uint16_t)t7);
-    t8 = XI_CALL((uintptr_t)c_100fc4d0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)esi, (uintptr_t)0xcu, (uintptr_t)0u);
+    t8 = XI_CALL_AT(-4, (uintptr_t)c_100fc4d0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)esi, (uintptr_t)0xcu, (uintptr_t)0u);
     return ((uint32_t)t8 & 0xffffff00u) | 1u;
 L_100a275c:;
     return (uint32_t)eax & 0xffffff00u;
-    return (uint32_t)eax;
+    return eax;
 }
 
+#undef gcZoneSendQueSearch
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define send_0x11D_jump(a0, a1, a2, a3, a4) send_0x11D_jump((void *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))
+#define send_0x11D_jump(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a2) send_0x11D_jump((void *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))))

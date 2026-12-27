@@ -4,5 +4,5 @@
 #include "objects64.h"
 uint32_t format_date_yyyymmdd_digit(uintptr_t arg1, uintptr_t *out_ecx, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define format_date_yyyymmdd_digit(a0, a1, a2, a3) format_date_yyyymmdd_digit((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))
+#define format_date_yyyymmdd_digit(a0, a1, a2, a3) (XI_SP(a1) format_date_yyyymmdd_digit((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))
 #endif

@@ -7,6 +7,7 @@
 
 void MeritConfirmMenuSubA_OnDestroy_step_free_buffers(struct o_10161470_0 *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
@@ -28,14 +29,14 @@ void MeritConfirmMenuSubA_OnDestroy_step_free_buffers(struct o_10161470_0 *self,
     {
         eax = self->f_20;
         *out_eax = eax;
-        t1 = (uint32_t)operator_delete(eax, out_eax, out_ecx);
+        t1 = (uint32_t)(XI_AT(-8) operator_delete(eax, out_eax, out_ecx));
         t2 = (uint32_t)(*out_edx);
         self->f_20 = 0u;
         eax = t1;
         edx = t2;
     }
     *out_eax = (uint32_t)eax;
-    t3 = (uint32_t)((uint32_t)(CTkMenuResource_free_buffers((void *)self, (uint32_t)edi, 0u, (uint32_t)edi, 0, out_eax, &pnx_callee_edi, &pnx_callee_esi), 0u));
+    t3 = (uint32_t)((uint32_t)((XI_AT(-16) CTkMenuResource_free_buffers((void *)self, (uint32_t)edi, 0u, (uint32_t)edi, 0, out_eax, &pnx_callee_edi, &pnx_callee_esi)), 0u));
     t4 = (uint32_t)(*out_edx);
     if (self->f_18 != 0u)
     {
@@ -44,10 +45,10 @@ void MeritConfirmMenuSubA_OnDestroy_step_free_buffers(struct o_10161470_0 *self,
         edi = self->f_18;
         *out_eax = (uint32_t)eax;
         *out_edx = edx;
-        t5 = (file_buffer_free((struct o_101c8230_0 *)edi, edx, out_eax, out_ecx, out_edx), 0u);
+        t5 = ((XI_AT(-16) file_buffer_free((struct o_101c8230_0 *)edi, edx, out_eax, out_ecx, out_edx)), 0u);
         t6 = (uint32_t)(*out_ecx);
         t7 = (uint32_t)(*out_edx);
-        operator_delete(edi, out_eax, out_ecx);
+        (XI_AT(-20) operator_delete(edi, out_eax, out_ecx));
         self->f_18 = 0u;
     }
     self->f_1c = (uint8_t)0u;
@@ -56,4 +57,4 @@ void MeritConfirmMenuSubA_OnDestroy_step_free_buffers(struct o_10161470_0 *self,
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define MeritConfirmMenuSubA_OnDestroy_step_free_buffers(a0, a1, a2, a3, a4, a5) MeritConfirmMenuSubA_OnDestroy_step_free_buffers((struct o_10161470_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))
+#define MeritConfirmMenuSubA_OnDestroy_step_free_buffers(a0, a1, a2, a3, a4, a5) (XI_SP(a2) MeritConfirmMenuSubA_OnDestroy_step_free_buffers((struct o_10161470_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

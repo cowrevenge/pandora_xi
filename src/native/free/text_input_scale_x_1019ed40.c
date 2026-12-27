@@ -9,7 +9,7 @@
 #else
 extern uintptr_t free_ftol_10311c6c(double *, unsigned *, uint32_t, uintptr_t *);
 #endif
-void text_input_scale_x(struct o_1019ed40_0 *self, uint32_t arg1, uint32_t in_eax, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
+void text_input_scale_x(struct o_100bb9c0_v93 *self, uint32_t arg1, uint32_t in_eax, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     double d1;
     d1 = xi_fr(pnx_fcw, ((double)((int32_t)arg1)) * ((double)self->f_4c));
@@ -18,5 +18,7 @@ void text_input_scale_x(struct o_1019ed40_0 *self, uint32_t arg1, uint32_t in_ea
     return;
 }
 
+#undef free_ftol_10311c6c
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define text_input_scale_x(a0, a1, a2, a3, a4, a5, a6, a7) text_input_scale_x((struct o_1019ed40_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))
+#define text_input_scale_x(a0, a1, a2, a3, a4, a5, a6, a7) text_input_scale_x((struct o_100bb9c0_v93 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))

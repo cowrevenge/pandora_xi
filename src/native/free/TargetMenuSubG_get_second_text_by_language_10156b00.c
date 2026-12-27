@@ -6,10 +6,10 @@ void TargetMenuSubG_get_second_text_by_language(struct o_10156b00_0 *param_1, ui
 {
     if (param_1->f_4 == 3)
     {
-        *out_eax = param_1->f_c;
+        *out_eax = param_1->a_8[1];
         return;
     }
-    *out_eax = param_1->f_1c;
+    *out_eax = param_1->a_8[5];
     return;
 }
 

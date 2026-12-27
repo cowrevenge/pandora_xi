@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void SqinSkin_in_file_sqinSkin_a_shared_step(uint32_t param, uint32_t eax, uint32_t arg_0x4);
+void SqinSkin_in_file_sqinSkin_a_shared_step(uintptr_t param, uint32_t eax, uintptr_t arg_0x4);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define SqinSkin_in_file_sqinSkin_a_shared_step(a0, a1, a2, a3) SqinSkin_in_file_sqinSkin_a_shared_step((a0), (a1), (a3))
+#define SqinSkin_in_file_sqinSkin_a_shared_step(a0, a1, a2, a3) SqinSkin_in_file_sqinSkin_a_shared_step((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a3))
 #endif

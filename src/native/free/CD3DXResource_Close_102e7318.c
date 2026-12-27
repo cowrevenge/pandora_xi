@@ -1,32 +1,50 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102e7318.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102e7318 */
+#define XI_TYPED
 #include "CD3DXResource_Close_102e7318.h"
 
-uint32_t CD3DXResource_Close(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_esi)
+uint32_t CD3DXResource_Close(uint32_t pnx_entry, struct o_102e72fd_0 *self, uint32_t in_eax, uintptr_t in_esi, struct o_102e72fd_0 *machine_esi, uintptr_t *out_ecx, uintptr_t *out_esi)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
-uint32_t eax;
-    ;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#else
+    uint32_t l_4;
+#endif
+    uint32_t eax;
     switch (pnx_entry)
     {
-    case 0x102e7321u: eax = in_eax; self = XI_CAST(unsigned char *, (*out_ecx)); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_102e7321;
-    case 0x102e7328u: eax = in_eax; self = XI_CAST(unsigned char *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_102e7328;
-    default: break;
+        case 1:
+            eax = in_eax;
+            self = ((struct o_102e72fd_0 *)(*out_ecx));
+            in_esi = l_4;
+            *out_esi = l_4;
+            goto E_102e7321;
+        case 2:
+            eax = in_eax;
+            self = machine_esi;
+            in_esi = l_4;
+            *out_esi = l_4;
+            goto E_102e7328;
+        default:
+            break;
     }
-E_102e7318:
-    if (xi_ld32(self + (0)) != 0u)
+E_102e7318:;
+    if (self->f_0 != 0)
     {
-        eax = xi_ld32(self + (0));
-E_102e7321:
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032905cu)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(eax));   /* gdi32.dll!DeleteObject */
+        eax = (uint32_t)self->f_0;
+    E_102e7321:;
+        XI_CALL_AT(-4, (uintptr_t)g_1032905c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)eax);
     }
-E_102e7328:
-    xi_st32(self + (0), (uint32_t)(0u));
-    xi_st32(self + (4), (uint32_t)(0u));
-    xi_st32(self + (8), (uint32_t)(0u));
+E_102e7328:;
+    self->f_0 = 0u;
+    self->f_4 = 0u;
+    self->f_8 = 0u;
     *out_esi = in_esi;
     return 0u;
     return eax;
 }
+
+#undef l_4
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CD3DXResource_Close(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a5) CD3DXResource_Close(((a0) == 0x102e7321u ? 1u : (a0) == 0x102e7328u ? 2u : 0u), (struct o_102e72fd_0 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (struct o_102e72fd_0 *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

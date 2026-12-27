@@ -4,5 +4,5 @@
 #include "objects64.h"
 void CD3DXFile_dtor(struct o_101f7300_v2 *self, uint32_t in_eax, uint32_t in_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define CD3DXFile_dtor(a0, a1, a2, a3) CD3DXFile_dtor((struct o_101f7300_v2 *)(uintptr_t)(a0), (a1), (a2))
+#define CD3DXFile_dtor(a0, a1, a2, a3) (XI_SP(a3) CD3DXFile_dtor((struct o_101f7300_v2 *)(uintptr_t)(a0), (a1), (a2)))
 #endif

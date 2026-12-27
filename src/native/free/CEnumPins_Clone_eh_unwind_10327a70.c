@@ -5,13 +5,14 @@
 
 uint32_t CEnumPins_Clone_eh_unwind(struct o_100030c0_v5 *ebp)
 {
+    XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t arg = 0u;
     arg = ebp->f_8;
-    return (uint32_t)operator_delete(arg, &pnx_callee_eax, &pnx_callee_ecx);
+    return (uint32_t)(XI_AT(-8) operator_delete(arg, &pnx_callee_eax, &pnx_callee_ecx));
     return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CEnumPins_Clone_eh_unwind(a0, a1) CEnumPins_Clone_eh_unwind((struct o_100030c0_v5 *)(uintptr_t)(a0))
+#define CEnumPins_Clone_eh_unwind(a0, a1) (XI_SP(a1) CEnumPins_Clone_eh_unwind((struct o_100030c0_v5 *)(uintptr_t)(a0)))

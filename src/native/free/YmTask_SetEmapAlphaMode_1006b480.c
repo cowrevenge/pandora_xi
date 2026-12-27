@@ -33,5 +33,7 @@ void YmTask_SetEmapAlphaMode(struct o_1006b480_0 *param_1, uint32_t in_eax, stru
     return;
 }
 
+#undef CameraCache_CacheViewProjection
+
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define YmTask_SetEmapAlphaMode(a0, a1, a2, a3, a4) YmTask_SetEmapAlphaMode((struct o_1006b480_0 *)(uintptr_t)(a0), (a1), (struct o_1006b270_1 *)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a4))

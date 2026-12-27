@@ -5,11 +5,12 @@
 
 uint32_t script_value_free_owned_string_on_static_object(uint32_t ecx)
 {
+    XI_ENTER
     uintptr_t pnx_callee_edx = 0u;
     struct o_1047bf38 *target = &g_1047bf38;
-    return (script_value_free_owned_string((uintptr_t)target, 0u, &pnx_callee_edx), 0u);
+    return ((XI_AT(-4) script_value_free_owned_string((uintptr_t)target, 0u, &pnx_callee_edx)), 0u);
     return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define script_value_free_owned_string_on_static_object(a0, a1) script_value_free_owned_string_on_static_object((a0))
+#define script_value_free_owned_string_on_static_object(a0, a1) (XI_SP(a1) script_value_free_owned_string_on_static_object((a0)))

@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t gcZoneBackUpPos(void);
+uintptr_t gcZoneBackUpPos(void);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define gcZoneBackUpPos(a0) gcZoneBackUpPos()
+#define gcZoneBackUpPos(a0) ((uint32_t)(uintptr_t)gcZoneBackUpPos())
 #endif

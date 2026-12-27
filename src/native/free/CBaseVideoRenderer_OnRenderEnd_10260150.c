@@ -5,6 +5,7 @@
 
 void CBaseVideoRenderer_OnRenderEnd(struct o_10260150_0 *self, uintptr_t *out_eax, uintptr_t *out_edx)
 {
+    XI_ENTER
     uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
@@ -12,7 +13,7 @@ void CBaseVideoRenderer_OnRenderEnd(struct o_10260150_0 *self, uintptr_t *out_ea
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
-    t1 = XI_CALL((uintptr_t)g_10329400, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)self);
+    t1 = XI_CALL_AT(0, (uintptr_t)g_10329400, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)self);
     if (((int32_t)(((uint32_t)t1 * 0x2710u) - ((uint32_t)self->f_fc * 0x2710u))) < ((int32_t)(self->f_f4 * 2u)))
     {
         eax = self->f_f4;
@@ -34,11 +35,11 @@ L_10260187:;
 L_1026019b:;
     self->f_f8 = ecx;
     *out_eax = eax;
-    t3 = (uint32_t)((uint32_t)(CBaseVideoRenderer_ThrottleWait((struct o_102600b0_0 *)self), 0u));
+    t3 = (uint32_t)((uint32_t)((XI_AT(-8) CBaseVideoRenderer_ThrottleWait((struct o_102600b0_0 *)self)), 0u));
     t4 = (uint32_t)(*out_edx);
     *out_edx = t4;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CBaseVideoRenderer_OnRenderEnd(a0, a1, a2, a3) CBaseVideoRenderer_OnRenderEnd((struct o_10260150_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))
+#define CBaseVideoRenderer_OnRenderEnd(a0, a1, a2, a3) (XI_SP(a1) CBaseVideoRenderer_OnRenderEnd((struct o_10260150_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))

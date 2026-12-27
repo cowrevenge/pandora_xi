@@ -1,67 +1,123 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100f5200.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100f5200 */
+#define XI_TYPED
 #include "FFMsg_MsgOperation__PMsg_RemoveSendMessageFile_100f5200.h"
-#include "FFMsg_MsgOperation__PMsg_CheckLimOnReadFolder_shared_step_100f4250.h"
 #include "sqPlayOnlineGetDirectoryName_1030ff10.h"
 #include "sqPlayOnlineGetMessageFileNameBeforeSend_10310438.h"
 
-void FFMsg_MsgOperation__PMsg_RemoveSendMessageFile(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+/* not converted yet: FFMsg_MsgOperation__PMsg_CheckLimOnReadFolder_shared_step */
+#ifdef XI_JUDGE32
+#include "FFMsg_MsgOperation__PMsg_CheckLimOnReadFolder_shared_step_100f4250.h"
+#ifdef XI_STACK
+#define FFMsg_MsgOperation__PMsg_CheckLimOnReadFolder_shared_step(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9, a10) ((uintptr_t)(uint32_t)(FFMsg_MsgOperation__PMsg_CheckLimOnReadFolder_shared_step)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10)))
+#else
+#define FFMsg_MsgOperation__PMsg_CheckLimOnReadFolder_shared_step(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9, a10) ((uintptr_t)(uint32_t)(FFMsg_MsgOperation__PMsg_CheckLimOnReadFolder_shared_step)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10)))
+#endif
+#else
+extern uintptr_t FFMsg_MsgOperation__PMsg_CheckLimOnReadFolder_shared_step(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#define FFMsg_MsgOperation__PMsg_CheckLimOnReadFolder_shared_step(sp, ...) (FFMsg_MsgOperation__PMsg_CheckLimOnReadFolder_shared_step)(__VA_ARGS__)
+#endif
+void FFMsg_MsgOperation__PMsg_RemoveSendMessageFile(uint32_t pnx_entry, struct o_100f5200_1 *arg1, uintptr_t arg2, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x8u;
-uint32_t eax;
-    uint32_t edx;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#else
+    uint32_t l_8;
+    uint32_t l_4;
+#endif
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t eax;
+    uintptr_t edx;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
-    uint32_t t5;
+    uintptr_t t5;
     uint32_t t6;
-    ;
     switch (pnx_entry)
     {
-    case 0x100f520eu: eax = (*out_eax); in_edx = (*out_edx); in_edi = xi_ld32(pnx_sp0 + (-8)); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100f520e;
-    case 0x100f5223u: eax = (*out_eax); edx = (*out_edx); in_edi = xi_ld32(pnx_sp0 + (-8)); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100f5223;
-    case 0x100f5236u: eax = (*out_eax); edx = (*out_edx); in_edi = xi_ld32(pnx_sp0 + (-8)); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100f5236;
-    case 0x100f523fu: eax = (*out_eax); edx = (*out_edx); in_edi = xi_ld32(pnx_sp0 + (-8)); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100f523f;
-    case 0x100f524du: eax = (*out_eax); edx = (*out_edx); in_edi = xi_ld32(pnx_sp0 + (-8)); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_edi = xi_ld32(pnx_sp0 + (-8)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100f524d;
-    default: break;
+        case 1:
+            eax = (uint32_t)(*out_eax);
+            in_edx = (uint32_t)(*out_edx);
+            in_edi = l_8;
+            in_esi = l_4;
+            *out_edi = l_8;
+            *out_esi = l_4;
+            goto E_100f520e;
+        case 2:
+            eax = (uint32_t)(*out_eax);
+            edx = (uint32_t)(*out_edx);
+            in_edi = l_8;
+            in_esi = l_4;
+            *out_edi = l_8;
+            *out_esi = l_4;
+            goto E_100f5223;
+        case 3:
+            eax = (uint32_t)(*out_eax);
+            edx = (uint32_t)(*out_edx);
+            in_edi = l_8;
+            in_esi = l_4;
+            *out_edi = l_8;
+            *out_esi = l_4;
+            goto E_100f5236;
+        case 4:
+            eax = (uint32_t)(*out_eax);
+            edx = (uint32_t)(*out_edx);
+            in_edi = l_8;
+            in_esi = l_4;
+            *out_edi = l_8;
+            *out_esi = l_4;
+            goto E_100f523f;
+        case 5:
+            eax = (uint32_t)(*out_eax);
+            edx = (uint32_t)(*out_edx);
+            in_edi = l_8;
+            in_esi = l_4;
+            *out_edi = l_8;
+            *out_esi = l_4;
+            goto E_100f524d;
+        default:
+            break;
     }
-E_100f5200:
-    if (arg2 != 0u)
+E_100f5200:;
+    if (arg2 != 0)
     {
         edx = in_edx;
     }
     else
     {
-E_100f520e:
-        *out_eax = arg1 + 0xc48u;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-        t1 = (sqPlayOnlineGetDirectoryName(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
+    E_100f520e:;
+        *out_eax = (uintptr_t)(&arg1->p_c48);
+        t1 = (sqPlayOnlineGetDirectoryName(((void *)(*out_ecx)), edx), 0u);
         eax = t1;
-E_100f5223:
-        t2 = xi_ld32(XI_PTR(unsigned char *, arg1) + (160));
+    E_100f5223:;
+        t2 = arg1->f_a0;
         *out_edx = t2;
-        pnx_esp = pnx_sp0_src - 0x18u;
-        (sqPlayOnlineGetMessageFileNameBeforeSend(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
-        t3 = (*out_edx);
+        (sqPlayOnlineGetMessageFileNameBeforeSend(((void *)(*out_ecx)), (uint32_t)edx), 0u);
+        t3 = (uint32_t)(*out_edx);
         edx = t3;
-E_100f5236:
-        t4 = xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (0))) + (22));
-        xi_st16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (0))) + (22), (uint16_t)((uint16_t)(t4 + 1u)));
+    E_100f5236:;
+        t4 = arg1->f_0->f_16;
+        arg1->f_0->f_16 = (uint16_t)((uint16_t)(t4 + 1u));
     }
-E_100f523f:
-    *out_eax = arg1 + 8u;
+E_100f523f:;
+    *out_eax = (uintptr_t)(&arg1->p_8);
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x8u;
-    t5 = FFMsg_MsgOperation__PMsg_CheckLimOnReadFolder_shared_step(0u, XI_CAST(unsigned char *, (*out_ecx)), arg2, edx, in_esi, in_esi, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
-    t6 = (*out_edx);
+    t5 = FFMsg_MsgOperation__PMsg_CheckLimOnReadFolder_shared_step(-24, 0x0u, (uintptr_t)((void *)(*out_ecx)), arg2, edx, in_esi, in_esi, out_eax, out_ecx, out_edx, &pnx_callee_esi);
+    t6 = (uint32_t)(*out_edx);
     eax = t5;
     edx = t6;
-E_100f524d:
+E_100f524d:;
     *out_esi = in_esi;
     *out_edi = in_edi;
-    *out_edx = edx;
+    *out_edx = (uint32_t)edx;
     return;
 }
+
+#undef FFMsg_MsgOperation__PMsg_CheckLimOnReadFolder_shared_step
+#undef l_4
+#undef l_8
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FFMsg_MsgOperation__PMsg_RemoveSendMessageFile(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a6) FFMsg_MsgOperation__PMsg_RemoveSendMessageFile(((a0) == 0x100f520eu ? 1u : (a0) == 0x100f5223u ? 2u : (a0) == 0x100f5236u ? 3u : (a0) == 0x100f523fu ? 4u : (a0) == 0x100f524du ? 5u : 0u), (struct o_100f5200_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))

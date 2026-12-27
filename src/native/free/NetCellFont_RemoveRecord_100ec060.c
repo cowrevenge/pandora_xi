@@ -9,13 +9,15 @@
 #else
 extern uintptr_t NetCellFont_FindOrRemove(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
 #endif
-void NetCellFont_RemoveRecord(uint32_t param_1, uint32_t param_2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void NetCellFont_RemoveRecord(uintptr_t param_1, uintptr_t param_2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     *out_eax = param_2;
     *out_ecx = param_1;
-    *out_eax = NetCellFont_FindOrRemove((uint32_t)(*out_ecx), (uint32_t)(*out_eax), 1u, 0u, 0u, (uint32_t)(*out_edx), out_edx);
+    *out_eax = NetCellFont_FindOrRemove((*out_ecx), (*out_eax), 1u, 0u, 0u, (*out_edx), out_edx);
     return;
 }
 
+#undef NetCellFont_FindOrRemove
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define NetCellFont_RemoveRecord(a0, a1, a2, a3, a4) NetCellFont_RemoveRecord((a0), (a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))
+#define NetCellFont_RemoveRecord(a0, a1, a2, a3, a4) NetCellFont_RemoveRecord((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

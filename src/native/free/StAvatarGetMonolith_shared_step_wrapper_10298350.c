@@ -18,5 +18,7 @@ void StAvatarGetMonolith_shared_step_wrapper(struct o_10298350_0 *param_1, uintp
     return;
 }
 
+#undef StAvatarGetMonolith_shared_step
+
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define StAvatarGetMonolith_shared_step_wrapper(a0, a1, a2, a3) StAvatarGetMonolith_shared_step_wrapper((struct o_10298350_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

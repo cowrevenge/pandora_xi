@@ -19,5 +19,7 @@ void FsTextInput_clearDecidedString(uint32_t in_eax, uintptr_t *out_ecx, uintptr
     return;
 }
 
+#undef FsPhraseConstructor_clear
+
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define FsTextInput_clearDecidedString(a0, a1, a2) FsTextInput_clearDecidedString((a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

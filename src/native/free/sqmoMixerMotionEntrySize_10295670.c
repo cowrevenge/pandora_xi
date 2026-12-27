@@ -1,40 +1,52 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10295670.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10295670 */
+#define XI_TYPED
 #include "sqmoMixerMotionEntrySize_10295670.h"
 #include "chnBlendBuild_forward_helper_1028d9a0.h"
-#include "sq_debug_printf_102858b0.h"
 
-uint32_t sqmoMixerMotionEntrySize(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: sq_debug_printf */
+#ifdef XI_JUDGE32
+#include "sq_debug_printf_102858b0.h"
+#ifdef XI_STACK
+#define sq_debug_printf(sp, a0, a2, a3, a4, ...) ((uintptr_t)(uint32_t)(sq_debug_printf)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)xi_up(xi_my + (sp), (uint32_t[]){__VA_ARGS__}, sizeof((uint32_t[]){__VA_ARGS__}) / 4), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
+#else
+#define sq_debug_printf(sp, a0, a2, a3, a4, ...) ((uintptr_t)(uint32_t)(sq_debug_printf)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
+#endif
+#else
+extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
+#define sq_debug_printf(sp, ...) (sq_debug_printf)(__VA_ARGS__)
+#endif
+uintptr_t sqmoMixerMotionEntrySize(void *self, void *in_edx, uintptr_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (44))) + (28)) >= 1)
+    XI_ENTER
+    uintptr_t eax;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    struct o_1000b3f0_v38 *t4;
+    uintptr_t t5;
+    if (((int32_t)((struct o_10295670_3 *)arg_0x4)->f_2c->f_1c) >= 1)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (44));
+        eax = (uintptr_t)((struct o_10295670_3 *)arg_0x4)->f_2c;
         goto L_102956a1;
     }
-    eax = xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (44));
+    eax = (uintptr_t)((struct o_10295670_3 *)arg_0x4)->f_2c;
     *out_eax = eax;
-    *out_ecx = (uint32_t)(uintptr_t)(self);
-    *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = sq_debug_printf(0x103b379cu, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    *out_ecx = (uintptr_t)self;
+    *out_edx = (uintptr_t)in_edx;
+    t1 = sq_debug_printf(-12, (uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
     t2 = (*out_ecx);
     t3 = (*out_edx);
-    pnx_esp = pnx_sp0_src - 0x4u;
-    sq_debug_printf(0x103bb854u, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    sq_debug_printf(-16, (uintptr_t)(&g_103bb854), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103bb854));
     return 0u;
-L_102956a1: ;
-    t4 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax) + (32))) + (0));
-    t5 = xi_ld32(XI_PTR(unsigned char *, eax) + (32));
-    arg_0x4 = (uint32_t)(t4);
-    pnx_esp = pnx_sp0_src - 0x8u;
-    return (chnBlendBuild_forward_helper(XI_CAST(unsigned char *, in_edx), t5, pnx_esp, arg_0x4), *out_eax);
+L_102956a1:;
+    t4 = *((struct o_10295670_v13 *)eax)->f_20;
+    t5 = (uintptr_t)((struct o_10295670_v13 *)eax)->f_20;
+    arg_0x4 = (uintptr_t)t4;
+    return ((XI_AT(-8) chnBlendBuild_forward_helper(in_edx, t5, (uintptr_t)((struct o_1000b3f0_v38 *)arg_0x4))), (*out_eax));
     return eax;
 }
+
+#undef sq_debug_printf
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define sqmoMixerMotionEntrySize(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a2) sqmoMixerMotionEntrySize((void *)(uintptr_t)(a0), (void *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))

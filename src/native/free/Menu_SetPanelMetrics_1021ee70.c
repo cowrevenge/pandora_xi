@@ -6,7 +6,7 @@ void Menu_SetPanelMetrics(uint32_t arg1, uint32_t arg3, float arg_0x4, float arg
 {
     double d1;
     double d2;
-    struct o_1021ed90_v0 *eax;
+    struct o_1021ee70_v0 *eax;
     if (g_10666e84 != 0)
     {
         eax = g_10666e84;

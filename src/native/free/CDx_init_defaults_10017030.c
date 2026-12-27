@@ -5,6 +5,7 @@
 
 void CDx_init_defaults(struct o_10017030_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
+    XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_esi = 0u;
     *out_esi = (uint32_t)(*out_ecx);
@@ -16,10 +17,10 @@ void CDx_init_defaults(struct o_10017030_0 *param_1, uintptr_t *out_eax, uintptr
     param_1->f_610 = 0x3f800000;
     param_1->f_614 = 0x3f800000;
     param_1->f_618 = 0x3f800000;
-    (GammaRamp_BuildRamps((struct o_10017160_0 *)param_1, 0u, 0u, 0u, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (uint32_t)(*out_eax));
+    ((XI_AT(-4) GammaRamp_BuildRamps((struct o_10017160_0 *)param_1, 0u, 0, 0u, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi)), (uint32_t)(*out_eax));
     *out_eax = (uintptr_t)param_1;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CDx_init_defaults(a0, a1, a2, a3, a4, a5) CDx_init_defaults((struct o_10017030_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))
+#define CDx_init_defaults(a0, a1, a2, a3, a4, a5) (XI_SP(a1) CDx_init_defaults((struct o_10017030_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

@@ -4,13 +4,13 @@
 
 void YkWndSearchMenuMain_OnKeyDown_shared_step_d(struct o_10107e70_0 *param_1, uintptr_t *out_eax)
 {
-    if ((param_1->f_0 & 0x40) == 0)
+    if (((uint32_t)param_1->f_0 & 0x40) == 0)
     {
         *out_eax = 0;
         return;
     }
     param_1->f_60 = 0;
-    param_1->f_0 = (uint32_t)((uint32_t)(param_1->f_0 & 0xffffffbf));
+    param_1->f_0 = (uint32_t)((uint32_t)((uint32_t)param_1->f_0 & 0xffffffbf));
     *out_eax = 1;
     return;
 }

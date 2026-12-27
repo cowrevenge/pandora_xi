@@ -6,6 +6,7 @@
 
 void CTkPost_draw_title(struct o_1014dc80_0 *self, uintptr_t arg1, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t t1;
     uint32_t t2;
@@ -19,7 +20,7 @@ void CTkPost_draw_title(struct o_1014dc80_0 *self, uintptr_t arg1, uint32_t in_e
     }
     *out_eax = in_eax;
     *out_edx = in_edx;
-    t1 = XI_CALL((uintptr_t)c_10152ef0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)9u, (uintptr_t)0x33u);
+    t1 = XI_CALL_AT(0, (uintptr_t)c_10152ef0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)9u, (uintptr_t)0x33u);
     t2 = (uint32_t)(*out_edx);
     *out_edx = t2;
     t3 = (uint32_t)((uint32_t)(CTkPost_draw_title_inner_step_a((struct o_1014dcd0_0 *)self, t1, &pnx_callee_ecx, out_edx), 0u));
@@ -36,4 +37,4 @@ L_1014dcad:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkPost_draw_title(a0, a1, a2, a3, a4, a5, a6) CTkPost_draw_title((struct o_1014dc80_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))
+#define CTkPost_draw_title(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a4) CTkPost_draw_title((struct o_1014dc80_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

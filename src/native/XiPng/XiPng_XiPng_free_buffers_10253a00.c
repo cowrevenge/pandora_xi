@@ -5,8 +5,9 @@
 
 void XiPng_XiPng_free_buffers(struct o_10253a00_0 *self, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t eax;
-    struct o_10019520_0 **ecx;
+    struct x_YmMusicLoadTask *ecx;
     uint32_t edx;
     uintptr_t t1;
     uint32_t t2;
@@ -27,11 +28,11 @@ void XiPng_XiPng_free_buffers(struct o_10253a00_0 *self, uint32_t in_edx, uintpt
     if (self->f_208 != 0)
     {
         ecx = self->f_208;
-        XI_CALL((uintptr_t)(*ecx)->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
+        XI_CALL_AT(-4, (uintptr_t)ecx->f_0->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
         self->f_208 = 0;
     }
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiPng_XiPng_free_buffers(a0, a1, a2, a3, a4) XiPng_XiPng_free_buffers((struct o_10253a00_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))
+#define XiPng_XiPng_free_buffers(a0, a1, a2, a3, a4) (XI_SP(a2) XiPng_XiPng_free_buffers((struct o_10253a00_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

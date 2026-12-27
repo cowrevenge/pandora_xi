@@ -12,8 +12,14 @@ extern uintptr_t fn_10317480(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
 #endif
 void GetLcidFromLangCountry(uint32_t pnx_entry, void *self, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    XI_ENTER
+#ifdef XI_STACK
+#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#else
     uint32_t l_8;
     uint32_t l_4;
+#endif
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
@@ -28,11 +34,11 @@ void GetLcidFromLangCountry(uint32_t pnx_entry, void *self, uintptr_t in_eax, ui
     uint32_t t15;
     uintptr_t t2;
     uintptr_t t3;
-    uint32_t t4;
+    uintptr_t t4;
     uintptr_t t5;
     uintptr_t t6;
     uintptr_t t7;
-    uint32_t t8;
+    uintptr_t t8;
     uintptr_t t9;
     switch (pnx_entry)
     {
@@ -121,7 +127,7 @@ E_10322dff:;
     t1 = (uintptr_t)g_109b2a2c;
     t2 = fn_10317480(t1, in_eax, (*out_edx), out_edx);
     t3 = (*out_ecx);
-    t4 = (uint32_t)(*out_edx);
+    t4 = (*out_edx);
     eax = t2;
     ecx = t3;
     edx = t4;
@@ -132,7 +138,7 @@ E_10322e0a:;
     g_109b2a28 = t5;
     *out_edx = edx;
     t7 = fn_10317480(t6, t5, (*out_edx), out_edx);
-    t8 = (uint32_t)(*out_edx);
+    t8 = (*out_edx);
     eax = t7;
     edx = t8;
     loc_8 = t6;
@@ -167,7 +173,7 @@ E_10322e22:;
         g_109b2a24 = 2u;
     }
 E_10322e5e:;
-    XI_CALL((uintptr_t)g_103290f4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)c_10322e86, (uintptr_t)1u);
+    XI_CALL_AT(0, (uintptr_t)g_103290f4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)c_10322e86, (uintptr_t)1u);
 E_10322e6b:;
     if (!(((uint32_t)g_109b2a34.f_0 >> 8u) & 1u))
     {
@@ -193,5 +199,9 @@ E_10322e85:;
     return;
 }
 
+#undef fn_10317480
+#undef l_4
+#undef l_8
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define GetLcidFromLangCountry(a0, a1, a2, a3, a4, a5, a6, a7) GetLcidFromLangCountry(((a0) == 0x10322e0au ? 1u : (a0) == 0x10322e22u ? 2u : (a0) == 0x10322e41u ? 3u : (a0) == 0x10322e4du ? 4u : (a0) == 0x10322e58u ? 5u : (a0) == 0x10322e5eu ? 6u : (a0) == 0x10322e6bu ? 7u : (a0) == 0x10322e75u ? 8u : (a0) == 0x10322e7au ? 9u : (a0) == 0x10322e7eu ? 10u : (a0) == 0x10322e85u ? 11u : 0u), (void *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))
+#define GetLcidFromLangCountry(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a4) GetLcidFromLangCountry(((a0) == 0x10322e0au ? 1u : (a0) == 0x10322e22u ? 2u : (a0) == 0x10322e41u ? 3u : (a0) == 0x10322e4du ? 4u : (a0) == 0x10322e58u ? 5u : (a0) == 0x10322e5eu ? 6u : (a0) == 0x10322e6bu ? 7u : (a0) == 0x10322e75u ? 8u : (a0) == 0x10322e7au ? 9u : (a0) == 0x10322e7eu ? 10u : (a0) == 0x10322e85u ? 11u : 0u), (void *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

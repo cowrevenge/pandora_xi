@@ -4,6 +4,7 @@
 
 void SceneRecord_do_IsConnected_wrapper(struct o_10273bc0_0 *arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t eax;
     uint32_t edx;
     uint32_t t1;
@@ -33,12 +34,12 @@ void SceneRecord_do_IsConnected_wrapper(struct o_10273bc0_0 *arg1, uint32_t arg2
             *out_ecx = arg1->f_20;
             *out_edx = t1;
             t2 = arg1->f_20;
-            t3 = XI_CALL((uintptr_t)c_10273c00, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)t1, (uintptr_t)arg2, (uintptr_t)in_edi);
+            t3 = XI_CALL_AT(0, (uintptr_t)c_10273c00, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)t1, (uintptr_t)arg2, (uintptr_t)in_edi);
             t4 = (uint32_t)(*out_ecx);
             t5 = (uint32_t)(*out_edx);
             t6 = ((((uint32_t)eax) * 0xd8u) + t2) + 0x70u;
             *out_edx = t5;
-            t7 = XI_CALL((uintptr_t)c_10273c00, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)t6, (uintptr_t)arg2, (uintptr_t)t1);
+            t7 = XI_CALL_AT(-4, (uintptr_t)c_10273c00, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)t6, (uintptr_t)arg2, (uintptr_t)t1);
             t8 = (uint32_t)(*out_edx);
             eax = t7;
             edx = t8;
@@ -49,4 +50,4 @@ void SceneRecord_do_IsConnected_wrapper(struct o_10273bc0_0 *arg1, uint32_t arg2
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SceneRecord_do_IsConnected_wrapper(a0, a1, a2, a3, a4, a5, a6, a7) SceneRecord_do_IsConnected_wrapper((struct o_10273bc0_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))
+#define SceneRecord_do_IsConnected_wrapper(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a4) SceneRecord_do_IsConnected_wrapper((struct o_10273bc0_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

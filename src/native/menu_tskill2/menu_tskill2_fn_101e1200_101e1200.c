@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "menu_tskill2_fn_101e1200_101e1200.h"
 
-uint32_t menu_tskill2_fn_101e1200(struct o_101e1200_0 *arg1, uint32_t in_eax)
+uintptr_t menu_tskill2_fn_101e1200(struct o_101e1200_0 *arg1, uintptr_t in_eax)
 {
-    uint32_t eax;
+    uintptr_t eax;
     uintptr_t ecx;
     if (arg1->f_6 == 0u)
     {
@@ -13,7 +13,7 @@ uint32_t menu_tskill2_fn_101e1200(struct o_101e1200_0 *arg1, uint32_t in_eax)
     }
     if (arg1->f_a == 0u)
     {
-        eax = (in_eax & 0xffffff00u) | arg1->f_a;
+        eax = ((uint32_t)in_eax & 0xffffff00u) | arg1->f_a;
         goto L_101e122c;
     }
     eax = 2u;
@@ -23,18 +23,18 @@ L_101e121a:;
     {
         goto L_101e122c;
     }
-    if (((int32_t)(eax + 1u)) < 10)
+    if (((int32_t)((uint32_t)eax + 1u)) < 10)
     {
-        eax = eax + 1u;
+        eax = (uint32_t)eax + 1u;
         ecx = (uintptr_t)((((struct o_101e1200_v6 *)ecx) + (1)));
         goto L_101e121a;
     }
-    eax = eax + 1u;
-    return (eax & 0xffffff00u) | 1u;
+    eax = (uint32_t)eax + 1u;
+    return (((uint32_t)eax) & 0xffffff00u) | 1u;
 L_101e122c:;
-    return eax & 0xffffff00u;
+    return (uint32_t)eax & 0xffffff00u;
     return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define menu_tskill2_fn_101e1200(a0, a1) menu_tskill2_fn_101e1200((struct o_101e1200_0 *)(uintptr_t)(a0), (a1))
+#define menu_tskill2_fn_101e1200(a0, a1) ((uint32_t)(uintptr_t)menu_tskill2_fn_101e1200((struct o_101e1200_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1)))

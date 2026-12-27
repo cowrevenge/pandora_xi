@@ -5,7 +5,7 @@
 
 void NetCellFont_ClearWords_wrapper_a(struct o_1013f530_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    (NetCellFont_ClearWords(((struct o_10126320_0 *)(*out_ecx))), 0u);
+    (NetCellFont_ClearWords(((struct o_10024900_v209 *)(*out_ecx))), 0u);
     param_1->f_e = (uint16_t)0xffff;
     param_1->f_8 = 0;
     param_1->f_c = (uint8_t)1;

@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "MeritConfirmMenuSubA_do_reset_thunk_b_shared_step_1014a260.h"
 
-uint32_t MeritConfirmMenuSubA_do_reset_thunk_b_shared_step(uintptr_t arg1)
+uintptr_t MeritConfirmMenuSubA_do_reset_thunk_b_shared_step(uintptr_t arg1)
 {
     uint32_t eax;
     if (arg1 != 0)
@@ -28,4 +28,4 @@ L_1014a27c:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define MeritConfirmMenuSubA_do_reset_thunk_b_shared_step(a0) MeritConfirmMenuSubA_do_reset_thunk_b_shared_step((uintptr_t)(uintptr_t)(a0))
+#define MeritConfirmMenuSubA_do_reset_thunk_b_shared_step(a0) ((uint32_t)(uintptr_t)MeritConfirmMenuSubA_do_reset_thunk_b_shared_step((uintptr_t)(uintptr_t)(a0)))

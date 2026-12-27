@@ -4,5 +4,5 @@
 #include "objects64.h"
 void NpcChoiceListMenu_close(uintptr_t arg_0x4, uintptr_t *out_ecx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define NpcChoiceListMenu_close(a0, a1, a2) NpcChoiceListMenu_close((uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))
+#define NpcChoiceListMenu_close(a0, a1, a2) (XI_SP(a0) NpcChoiceListMenu_close((uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2)))
 #endif

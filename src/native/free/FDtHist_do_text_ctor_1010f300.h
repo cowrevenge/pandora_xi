@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uintptr_t FDtHist_do_text_ctor(struct o_1010f300_0 *self, struct x_XiDateTime *arg1, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_edx);
+uintptr_t FDtHist_do_text_ctor(struct o_1010f300_0 *self, struct o_n7254 **arg1, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define FDtHist_do_text_ctor(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)FDtHist_do_text_ctor((struct o_1010f300_0 *)(uintptr_t)(a0), (struct x_XiDateTime *)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5)))
+#define FDtHist_do_text_ctor(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a4) FDtHist_do_text_ctor((struct o_1010f300_0 *)(uintptr_t)(a0), (struct o_n7254 **)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5))))
 #endif

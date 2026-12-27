@@ -5,14 +5,15 @@
 
 uint32_t script_open_source_file_thunk(struct o_100673b0_0 *self, uintptr_t arg0, uint32_t eax, uint32_t ecx, uint32_t edx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uint32_t result = 0u;
-    result = script_open_source_file((struct o_10065e00_0 *)(&self->p_20), arg0, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx);
+    result = (XI_AT(0) script_open_source_file((struct o_10065e00_0 *)(&self->p_20), arg0, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx));
     return result;
     return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define script_open_source_file_thunk(a0, a1, a2, a3, a4, a5, a6) script_open_source_file_thunk((struct o_100673b0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6))
+#define script_open_source_file_thunk(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a5) script_open_source_file_thunk((struct o_100673b0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6)))

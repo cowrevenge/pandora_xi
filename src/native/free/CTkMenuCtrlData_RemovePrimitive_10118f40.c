@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CTkMenuCtrlData_RemovePrimitive_10118f40.h"
 
-void CTkMenuCtrlData_RemovePrimitive(struct o_10118f40_0 *param_1, uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void CTkMenuCtrlData_RemovePrimitive(struct o_10118f40_0 *param_1, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     if (param_1->f_c != 0)
     {
@@ -14,4 +14,4 @@ void CTkMenuCtrlData_RemovePrimitive(struct o_10118f40_0 *param_1, uint32_t in_e
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkMenuCtrlData_RemovePrimitive(a0, a1, a2, a3) CTkMenuCtrlData_RemovePrimitive((struct o_10118f40_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))
+#define CTkMenuCtrlData_RemovePrimitive(a0, a1, a2, a3) CTkMenuCtrlData_RemovePrimitive((struct o_10118f40_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

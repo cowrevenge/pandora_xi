@@ -4,6 +4,7 @@
 
 void FsPs2TextInput_process_key_input_inner_step(uint32_t in_edx, uint32_t arg_0x8)
 {
+    XI_ENTER
     uint32_t eax;
     uint32_t t1;
     if (g_10456a48 == 0u)
@@ -13,7 +14,7 @@ void FsPs2TextInput_process_key_input_inner_step(uint32_t in_edx, uint32_t arg_0
     eax = g_10456a48;
     t1 = arg_0x8;
     arg_0x8 = t1;
-    XI_CALL((uintptr_t)eax, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)eax, (uintptr_t)t1, (uintptr_t)in_edx);
+    XI_CALL_AT(0, (uintptr_t)eax, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)eax, (uintptr_t)t1, (uintptr_t)in_edx);
     return;
     return;
 L_10017023:;
@@ -21,4 +22,4 @@ L_10017023:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsPs2TextInput_process_key_input_inner_step(a0, a1, a2) FsPs2TextInput_process_key_input_inner_step((a0), (a2))
+#define FsPs2TextInput_process_key_input_inner_step(a0, a1, a2) (XI_SP(a1) FsPs2TextInput_process_key_input_inner_step((a0), (a2)))

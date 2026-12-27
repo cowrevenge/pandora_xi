@@ -4,8 +4,8 @@
 
 uint32_t FDtXiGetGmNoticeCount(void)
 {
-    uint32_t eax;
-    if (g_104e1710 == 0u)
+    uintptr_t eax;
+    if (g_104e1710 == 0)
     {
         eax = g_104e1710;
         goto L_1011527b;
@@ -15,7 +15,7 @@ uint32_t FDtXiGetGmNoticeCount(void)
     {
         goto L_1011527b;
     }
-    if (g_104e1718 != 0u)
+    if (g_104e1718 != 0)
     {
         eax = g_104e1718;
         goto L_1011527b;
@@ -25,8 +25,8 @@ uint32_t FDtXiGetGmNoticeCount(void)
     {
         goto L_1011527b;
     }
-    return (eax & 0xffff0000u) | 1u;
+    return ((uint32_t)eax & 0xffff0000u) | 1u;
 L_1011527b:;
-    return eax & 0xffff0000u;
-    return eax;
+    return (uint32_t)eax & 0xffff0000u;
+    return (uint32_t)eax;
 }

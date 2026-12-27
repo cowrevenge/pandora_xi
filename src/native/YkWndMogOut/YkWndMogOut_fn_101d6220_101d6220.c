@@ -4,8 +4,14 @@
 #include "YkMyroom_Clone_step_marker_display_enabled_10097e20.h"
 #include "gcConfInvisGet_101cc0a0.h"
 #include "gm_debug_prefix_wrapper_10097b40.h"
-#include "menu_roomlist_fn_100f9760_100f9760.h"
 
+/* not converted yet: menu_roomlist_fn_100f9760 */
+#ifdef XI_JUDGE32
+#include "menu_roomlist_fn_100f9760_100f9760.h"
+#define menu_roomlist_fn_100f9760(a0, a1) (menu_roomlist_fn_100f9760)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1))
+#else
+extern void menu_roomlist_fn_100f9760(uintptr_t, uintptr_t *);
+#endif
 void YkWndMogOut_fn_101d6220(uintptr_t self, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
@@ -48,7 +54,7 @@ void YkWndMogOut_fn_101d6220(uintptr_t self, uint32_t in_edx, uintptr_t *out_ecx
     {
         goto L_101d6241;
     }
-    if (g_1048567a >= 3u)
+    if ((*((uint16_t *)((unsigned char *)&g_10485678.f_0_4 + 2))) >= 3u)
     {
         goto L_101d6252;
     }
@@ -119,6 +125,8 @@ L_101d62a4:;
     *out_edx = edx;
     return;
 }
+
+#undef menu_roomlist_fn_100f9760
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define YkWndMogOut_fn_101d6220(a0, a1, a2, a3, a4) YkWndMogOut_fn_101d6220((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

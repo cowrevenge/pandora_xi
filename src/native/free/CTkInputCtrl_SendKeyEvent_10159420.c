@@ -4,6 +4,7 @@
 
 uint32_t CTkInputCtrl_SendKeyEvent(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uintptr_t *out_eax)
 {
+    XI_ENTER
     uintptr_t eax;
     uintptr_t t1;
     switch (pnx_entry)
@@ -29,10 +30,10 @@ E_1015942f:;
 L_10159432:;
 E_10159432:;
     *out_eax = eax;
-    t1 = XI_CALL((uintptr_t)eax, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)arg1, (uintptr_t)arg1, (uintptr_t)arg2);
+    t1 = XI_CALL_AT(0, (uintptr_t)eax, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)arg1, (uintptr_t)arg1, (uintptr_t)arg2);
     return ((uint32_t)t1 & 0xffffff00u) | 1u;
     return (uint32_t)eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkInputCtrl_SendKeyEvent(a0, a1, a2, a3, a4) CTkInputCtrl_SendKeyEvent(((a0) == 0x1015942fu ? 1u : (a0) == 0x10159432u ? 2u : 0u), (a1), (a2), (uintptr_t *)(uintptr_t)(a4))
+#define CTkInputCtrl_SendKeyEvent(a0, a1, a2, a3, a4) (XI_SP(a3) CTkInputCtrl_SendKeyEvent(((a0) == 0x1015942fu ? 1u : (a0) == 0x10159432u ? 2u : 0u), (a1), (a2), (uintptr_t *)(uintptr_t)(a4)))

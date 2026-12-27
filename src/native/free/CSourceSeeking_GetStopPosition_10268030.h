@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t CSourceSeeking_GetStopPosition(struct o_10268030_0 *arg1, struct o_10022270_1 *arg2, uint32_t in_edx, uintptr_t *out_edx);
+uint32_t CSourceSeeking_GetStopPosition(struct o_10268030_0 *arg1, struct o_1000da80_t3 *arg2, uint32_t in_edx, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define CSourceSeeking_GetStopPosition(a0, a1, a2, a3, a4) CSourceSeeking_GetStopPosition((struct o_10268030_0 *)(uintptr_t)(a0), (struct o_10022270_1 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4))
+#define CSourceSeeking_GetStopPosition(a0, a1, a2, a3, a4) (XI_SP(a3) CSourceSeeking_GetStopPosition((struct o_10268030_0 *)(uintptr_t)(a0), (struct o_1000da80_t3 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4)))
 #endif

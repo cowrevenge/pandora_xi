@@ -4,6 +4,7 @@
 
 void CApp_start_worker_thread(uint32_t pnx_entry, struct o_10001c40_1 *self, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uintptr_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
+    XI_ENTER
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
@@ -36,7 +37,7 @@ E_10001c40:;
     *out_eax = t1;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t2 = XI_CALL((uintptr_t)g_10329100, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 6u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)c_10001c00, (uintptr_t)(&self->f_38), (uintptr_t)4u, (uintptr_t)0u);
+    t2 = XI_CALL_AT(-4, (uintptr_t)g_10329100, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 6u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)c_10001c00, (uintptr_t)(&self->f_38), (uintptr_t)4u, (uintptr_t)0u);
     t3 = (*out_ecx);
     t4 = (uint32_t)(*out_edx);
     self->f_38 = t2;
@@ -51,7 +52,7 @@ E_10001c6e:;
     arg_0x4 = eax;
     *out_esi = in_esi;
     *out_edx = edx;
-    XI_CALL((uintptr_t)g_103290fc, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)eax, (uintptr_t)ecx, (uintptr_t)edx);
+    XI_CALL_AT(0, (uintptr_t)g_103290fc, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)eax, (uintptr_t)ecx, (uintptr_t)edx);
     return;
     return;
 L_10001c78:;
@@ -61,4 +62,4 @@ E_10001c78:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CApp_start_worker_thread(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) CApp_start_worker_thread(((a0) == 0x10001c6eu ? 1u : (a0) == 0x10001c78u ? 2u : 0u), (struct o_10001c40_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))
+#define CApp_start_worker_thread(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a5) CApp_start_worker_thread(((a0) == 0x10001c6eu ? 1u : (a0) == 0x10001c78u ? 2u : 0u), (struct o_10001c40_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))

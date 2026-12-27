@@ -1,33 +1,37 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1013a330.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1013a330 */
+#define XI_TYPED
 #include "CTkHelp_OnDrawCalc_1013a330.h"
-#include "KaHelpMes_Exec_102213e0.h"
 #include "TargetMenu_TickHelp_1013a010.h"
 
-uint32_t CTkHelp_OnDrawCalc(unsigned char *ecx0, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+/* not converted yet: KaHelpMes_Exec */
+#ifdef XI_JUDGE32
+#include "KaHelpMes_Exec_102213e0.h"
+#ifdef XI_STACK
+#define KaHelpMes_Exec(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, a11, a12) (KaHelpMes_Exec)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(xi_my + (sp)), (a8), (a9), (a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12))
+#else
+#define KaHelpMes_Exec(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, a11, a12) (KaHelpMes_Exec)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a8), (a9), (a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12))
+#endif
+#else
+extern void KaHelpMes_Exec(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *);
+#define KaHelpMes_Exec(sp, ...) (KaHelpMes_Exec)(__VA_ARGS__)
+#endif
+uint32_t CTkHelp_OnDrawCalc(struct o_1013a330_0 *ecx0, uint32_t eax, uint32_t ecx, uint32_t edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
+    XI_ENTER
+    uintptr_t pnx_callee_ecx = 0u;
     double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
-    uint32_t ecx1 = 0u;
-/* 1013a330: add ecx, 0x20 */
-    ecx1 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(ecx0) + 0x20u));
-    /* 1013a333: call 0x102213e0
-       __fastcall with first argument in ecx; callee has bare ret, so caller pops.
-       No stack arguments are passed. */
-    *out_eax = (KaHelpMes_Exec(XI_CAST(unsigned char *, ecx1), 0u, 0u, 0u, 0u, (*out_edx), 0u, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
-
-    /* 1013a338: mov ecx, dword ptr [0x105781fc] */
-    const uint32_t ecx2 = (XI_GLOBAL(uint32_t, 0x105781fcu));
-
-    /* 1013a33e: call 0x1013a010
-       ecx is set from the global before the call; no stack arguments are passed. */
-    *out_eax = (TargetMenu_TickHelp(XI_CAST(unsigned char *, ecx2), (*out_eax), 0u, (*out_edx), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax)), 0u);
-
-    /* 1013a343: ret 4
-       eax and edx are whatever the last call left in them. */
+    uint32_t pnx_callee_top = 0u;
+    uintptr_t ecx1 = 0u;
+    ecx1 = (uintptr_t)(&ecx0->p_20);
+    *out_eax = (KaHelpMes_Exec(-4, (uintptr_t)((struct o_1013a330_v0 *)ecx1), 0u, 0u, 0u, 0u, (*out_edx), 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, out_edx), 0u);
+    struct o_1013a330_v4 *ecx2 = g_105781fc;
+    *out_eax = ((XI_AT(-4) TargetMenu_TickHelp((struct o_10139f90_3 *)ecx2, (uint32_t)(*out_eax), 0u, (*out_edx), out_eax)), 0u);
     *out_edx = (*out_edx);
-    return (*out_eax);
+    return (uint32_t)(*out_eax);
     return 0u;
 }
+
+#undef KaHelpMes_Exec
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkHelp_OnDrawCalc(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a4) CTkHelp_OnDrawCalc((struct o_1013a330_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

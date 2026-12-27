@@ -1,57 +1,71 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10228300.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10228300 */
+#define XI_TYPED
 #include "MenuPanels_buff_list_dtor_10228300.h"
-#include "KaListBox_dtor_102270b0.h"
-#include "KaMenuBuff_LBoxOnDestroyPrimitive_read_members_helper_102270e0.h"
 
-void MenuPanels_buff_list_dtor(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: KaListBox_dtor */
+#ifdef XI_JUDGE32
+#include "KaListBox_dtor_102270b0.h"
+#define KaListBox_dtor(a0, a1, a2, a3, a4) (KaListBox_dtor)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4))
+#else
+extern void KaListBox_dtor(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+/* not converted yet: KaMenuBuff_LBoxOnDestroyPrimitive_read_members_helper */
+#ifdef XI_JUDGE32
+#include "KaMenuBuff_LBoxOnDestroyPrimitive_read_members_helper_102270e0.h"
+#define KaMenuBuff_LBoxOnDestroyPrimitive_read_members_helper(a0, a1) (KaMenuBuff_LBoxOnDestroyPrimitive_read_members_helper)((uint32_t *)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1))
+#else
+extern void KaMenuBuff_LBoxOnDestroyPrimitive_read_members_helper(uintptr_t, uintptr_t *);
+#endif
+void MenuPanels_buff_list_dtor(struct o_10228300_0 *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t eax;
+    struct o_10227a20_4 *ecx;
     uint32_t edi;
     uint32_t edx;
-    uint32_t esi;
+    uintptr_t esi;
     uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
+    struct o_10227a20_4 *t2;
+    uintptr_t t3;
     uint32_t t4;
     uint32_t t5;
     edx = in_edx;
-    esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 8u);
+    esi = (uintptr_t)(&self->a_8[0]);
     edi = 0x20u;
-L_1022830d: ;
+L_1022830d:;
     *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (KaMenuBuff_LBoxOnDestroyPrimitive_read_members_helper(XI_CAST(uint32_t *, esi), out_eax), (*out_eax));
-    t2 = (*out_ecx);
+    t1 = (KaMenuBuff_LBoxOnDestroyPrimitive_read_members_helper((uintptr_t)((struct o_10227a20_v6 *)esi), out_eax), (uint32_t)(*out_eax));
+    t2 = ((struct o_10227a20_4 *)(*out_ecx));
     t3 = (*out_edx);
     if (t1 == 0u)
     {
         eax = t1;
-        edx = t3;
+        edx = (uint32_t)t3;
     }
     else
     {
         eax = t1;
         ecx = t2;
-        edx = t3;
+        edx = (uint32_t)t3;
         *out_eax = eax;
-        pnx_esp = pnx_sp0_src - 0xcu;
-        t4 = (KaListBox_dtor(ecx, eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
-        t5 = (*out_edx);
+        t4 = (KaListBox_dtor((uintptr_t)ecx, eax, out_ecx, out_edx, &pnx_callee_esi), 0u);
+        t5 = (uint32_t)(*out_edx);
         eax = t4;
         edx = t5;
     }
     if (edi != 1u)
     {
-        esi = esi + 0x10u;
+        esi = (uintptr_t)((((struct o_10227a20_v6 *)esi) + (1)));
         edi = edi - 1u;
         goto L_1022830d;
     }
-    xi_st8(self + (4), (uint8_t)(0u));
+    self->f_4 = (uint8_t)0u;
     *out_edx = edx;
     return;
 }
+
+#undef KaListBox_dtor
+#undef KaMenuBuff_LBoxOnDestroyPrimitive_read_members_helper
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define MenuPanels_buff_list_dtor(a0, a1, a2, a3, a4, a5) MenuPanels_buff_list_dtor((struct o_10228300_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

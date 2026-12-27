@@ -1,97 +1,114 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101fdb40.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101fdb40 */
+#define XI_TYPED
 #include "BlueMagicSetListMenu_do_C_101fdb40.h"
-#include "CTkMouse_fn_10037b30_10037b30.h"
 
-void BlueMagicSetListMenu_do_C(unsigned char *self, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8)
+/* not converted yet: CTkMouse_fn_10037b30 */
+#ifdef XI_JUDGE32
+#include "CTkMouse_fn_10037b30_10037b30.h"
+#ifdef XI_STACK
+#define CTkMouse_fn_10037b30(sp, a0, a1, a2, a4, a5, a6, a7, a8) (CTkMouse_fn_10037b30)((struct CTkMouse *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (a4), (a5), (a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
+#else
+#define CTkMouse_fn_10037b30(sp, a0, a1, a2, a4, a5, a6, a7, a8) (CTkMouse_fn_10037b30)((struct CTkMouse *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a4), (a5), (a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
+#endif
+#else
+extern void CTkMouse_fn_10037b30(uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *);
+#define CTkMouse_fn_10037b30(sp, ...) (CTkMouse_fn_10037b30)(__VA_ARGS__)
+#endif
+void BlueMagicSetListMenu_do_C(struct o_101fdb40_0 *self, uint32_t arg_0x4, uint32_t arg_0x8)
 {
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
+    XI_ENTER
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edx = 0u;
     double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uint32_t pnx_callee_top = 0u;
+    uint32_t eax;
     uint32_t ebp;
     uint32_t ebx;
     uint32_t edi;
-    uint32_t edx;
-    uint32_t esi;
+    uintptr_t edx;
+    uintptr_t esi;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
-    t1 = xi_ld8(XI_PTR(unsigned char *, xi_ld32(self + (56))) + (0));
-    t2 = arg_0x4 + (uint32_t)(int8_t)xi_ld8(self + (52));
+    t1 = *self->f_38;
+    t2 = arg_0x4 + ((uint32_t)((int8_t)self->f_34));
     t3 = arg_0x8;
-    t4 = xi_ld8(self + (53));
-    t5 = xi_ld8(self + (52));
-    arg_0x4 = (uint32_t)(t2);
-    t6 = t3 + (uint32_t)(int8_t)t4;
-    arg_0x8 = (uint32_t)(t6);
-    if (!(xi_ld8(self + (54)) & 1u))
+    t4 = self->f_35;
+    t5 = self->f_34;
+    arg_0x4 = t2;
+    t6 = t3 + ((uint32_t)((int8_t)t4));
+    arg_0x8 = t6;
+    if (!(self->f_36 & 1u))
     {
-        edx = 0x103850a8u + (t1 >> 4u) * 0xau;
+        edx = (uintptr_t)(&g_103850a8.a_0[(int32_t)(t1 >> 4u)]);
         ebx = t2;
-        esi = (uint32_t)(int8_t)t5;
-        edi = (uint32_t)(int8_t)t4;
-        eax = 5u - (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, edx) + (0));
-        ebp = (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, edx) + (1));
+        esi = (uint32_t)((int8_t)t5);
+        edi = (uint32_t)((int8_t)t4);
+        eax = 5u - ((uint32_t)((int8_t)((struct o_101fdb40_v9 *)edx)->f_0));
+        ebp = (uint32_t)((int8_t)((struct o_101fdb40_v9 *)edx)->f_1);
     }
     else
     {
-        edx = 0x103850a8u + (t1 >> 4u) * 0xau;
+        edx = (uintptr_t)(&g_103850a8.a_0[(int32_t)(t1 >> 4u)]);
         ebx = t2;
-        esi = (uint32_t)(int8_t)t5;
-        edi = (uint32_t)(int8_t)t4;
-        eax = 5u - (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, edx) + (1));
-        ebp = (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, edx) + (0));
+        esi = (uint32_t)((int8_t)t5);
+        edi = (uint32_t)((int8_t)t4);
+        eax = 5u - ((uint32_t)((int8_t)((struct o_101fdb40_v9 *)edx)->f_1));
+        ebp = (uint32_t)((int8_t)((struct o_101fdb40_v9 *)edx)->f_0);
     }
-    if ((int32_t)ebx >= 0)
+    if (((int32_t)ebx) >= 0)
     {
         edx = 5u - ebp;
-        if ((int32_t)arg_0x4 <= (int32_t)eax)
+        if (((int32_t)arg_0x4) <= ((int32_t)eax))
         {
             ebx = arg_0x4;
-            eax = (eax & 0xffffff00u) | (uint8_t)ebx;
+            eax = (eax & 0xffffff00u) | ((uint8_t)ebx);
         }
-        xi_st8(self + (52), (uint8_t)((uint8_t)eax));
+        self->f_34 = (uint8_t)((uint8_t)eax);
     }
     else
     {
         edx = 5u - ebp;
-        xi_st8(self + (52), (uint8_t)(0u));
+        self->f_34 = (uint8_t)0u;
     }
-    if ((int32_t)arg_0x8 >= 0)
+    if (((int32_t)arg_0x8) >= 0)
     {
         eax = arg_0x8;
-        if ((int32_t)eax <= (int32_t)edx)
+        if (((int32_t)eax) <= ((int32_t)((uint32_t)edx)))
         {
-            xi_st8(self + (53), (uint8_t)((uint8_t)eax));
+            self->f_35 = (uint8_t)((uint8_t)eax);
         }
         else
         {
-            xi_st8(self + (53), (uint8_t)((uint8_t)edx));
+            self->f_35 = (uint8_t)((uint8_t)((uint32_t)edx));
         }
     }
     else
     {
         eax = arg_0x8;
-        xi_st8(self + (53), (uint8_t)(0u));
+        self->f_35 = (uint8_t)0u;
     }
-    if (esi != (uint32_t)(int8_t)xi_ld8(self + (52)))
+    if (esi != (uint32_t)((int8_t)self->f_34))
     {
-        edx = (uint32_t)(int8_t)xi_ld8(self + (52));
+        edx = (uint32_t)((int8_t)self->f_34);
         goto L_101fdbdf;
     }
-    edx = (uint32_t)(int8_t)xi_ld8(self + (52));
-    if (edi == (uint32_t)(int8_t)xi_ld8(self + (53))) goto L_101fdbe4;
-    eax = (uint32_t)(int8_t)xi_ld8(self + (53));
-L_101fdbdf: ;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (CTkMouse_fn_10037b30((struct CTkMouse *)(uintptr_t)(uintptr_t)(self), edx, esi, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
-L_101fdbe4: ;
+    edx = (uint32_t)((int8_t)self->f_34);
+    if (edi == ((uint32_t)((int8_t)self->f_35)))
+    {
+        goto L_101fdbe4;
+    }
+    eax = (uint32_t)((int8_t)self->f_35);
+L_101fdbdf:;
+    (CTkMouse_fn_10037b30(-4, (uintptr_t)self, edx, esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+L_101fdbe4:;
     return;
 }
+
+#undef CTkMouse_fn_10037b30
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define BlueMagicSetListMenu_do_C(a0, a1, a2, a3) (XI_SP(a1) BlueMagicSetListMenu_do_C((struct o_101fdb40_0 *)(uintptr_t)(a0), (a2), (a3)))

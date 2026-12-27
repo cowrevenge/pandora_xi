@@ -9,7 +9,7 @@
 #else
 extern uintptr_t CTkMsgWinData_fn_10129d00(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
 #endif
-uint32_t chat_color_by_kind(void *self, uintptr_t arg_0x4, uintptr_t *out_edx)
+uintptr_t chat_color_by_kind(void *self, uintptr_t arg_0x4, uintptr_t *out_edx)
 {
     uintptr_t eax;
     uintptr_t edx;
@@ -24,9 +24,11 @@ uint32_t chat_color_by_kind(void *self, uintptr_t arg_0x4, uintptr_t *out_edx)
 L_10161fe7:;
     arg_0x4 = eax;
     *out_edx = edx;
-    return ((uint32_t)CTkMsgWinData_fn_10129d00((uintptr_t)self, eax, edx, out_edx));
-    return (uint32_t)eax;
+    return CTkMsgWinData_fn_10129d00((uintptr_t)self, eax, edx, out_edx);
+    return eax;
 }
 
+#undef CTkMsgWinData_fn_10129d00
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define chat_color_by_kind(a0, a1, a2, a3) chat_color_by_kind((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))
+#define chat_color_by_kind(a0, a1, a2, a3) ((uint32_t)(uintptr_t)chat_color_by_kind((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))

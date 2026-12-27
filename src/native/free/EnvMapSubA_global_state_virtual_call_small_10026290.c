@@ -4,6 +4,7 @@
 
 void EnvMapSubA_global_state_virtual_call_small(uint32_t *arg1, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t eax;
     uint32_t **ecx;
     uintptr_t edx;
@@ -34,7 +35,7 @@ L_100262a0:;
         *out_eax = (uint32_t)eax;
         *out_edx = (uintptr_t)(*ecx);
         t1 = *ecx;
-        t2 = XI_CALL((uintptr_t)(*t1), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
+        t2 = XI_CALL_AT(0, (uintptr_t)(*t1), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
         t3 = (*out_edx);
         g_10456e90 = 0;
         eax = t2;
@@ -46,4 +47,4 @@ L_100262ba:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define EnvMapSubA_global_state_virtual_call_small(a0, a1, a2, a3, a4) EnvMapSubA_global_state_virtual_call_small((uint32_t *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))
+#define EnvMapSubA_global_state_virtual_call_small(a0, a1, a2, a3, a4) (XI_SP(a2) EnvMapSubA_global_state_virtual_call_small((uint32_t *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

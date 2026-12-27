@@ -7,7 +7,7 @@ void YmDB_global_state_small(uint32_t param_1, uintptr_t *out_eax, uintptr_t *ou
     *out_ecx = g_104568fc;
     *out_eax = param_1;
     *out_eax = param_1;
-    ((struct o_10014d20_v0 *)g_104568fc)->f_32c = param_1;
+    ((struct o_10014cf0_v5 *)g_104568fc)->f_32c_4 = param_1;
     return;
 }
 

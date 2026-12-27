@@ -4,7 +4,7 @@
 
 void FDtDataSet_CallbackList(uintptr_t *out_eax)
 {
-    *out_eax = (uintptr_t)g_104e1708;
+    *out_eax = g_104e1708;
     return;
 }
 

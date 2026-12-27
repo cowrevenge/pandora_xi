@@ -1,10 +1,10 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1027b4e0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1027b4e0 */
+#define XI_TYPED
 #include "Sq_float_math_routine_1027b4e0.h"
 
-void Sq_float_math_routine(uint32_t arg1, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+void Sq_float_math_routine(struct o_10026ef0_0 *arg1, uint32_t in_fswx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-double d1;
+    double d1;
     double d2;
     double d3;
     double d4;
@@ -12,27 +12,29 @@ double d1;
     double d6;
     uint32_t eax;
     double x0;
-
-    d1 = (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (4));
-    d2 = (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (8));
-    d3 = xi_fr(pnx_fcw, sqrt(xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (0)) * (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (0))) + xi_fr(pnx_fcw, d1 * d1)) + xi_fr(pnx_fcw, d2 * d2))));
-    if ((xi_fsw(d3, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 1u, in_fswx) & 0x4100u) != 0u)
+    d1 = (double)arg1->f_4;
+    d2 = (double)arg1->f_8;
+    d3 = xi_fr(pnx_fcw, sqrt(xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg1->f_0) * ((double)arg1->f_0)) + xi_fr(pnx_fcw, d1 * d1)) + xi_fr(pnx_fcw, d2 * d2))));
+    if ((xi_fsw(d3, (double)g_103295d8, (*pnx_top), 1u, in_fswx) & 0x4100u) != 0u)
     {
-        eax = xi_fsw(d3, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 1u, in_fswx) & 0x4100u;
+        eax = xi_fsw(d3, (double)g_103295d8, (*pnx_top), 1u, in_fswx) & 0x4100u;
         x0 = d3;
     }
     else
     {
-        eax = xi_fsw(d3, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 1u, in_fswx) & 0x4100u;
+        eax = xi_fsw(d3, (double)g_103295d8, (*pnx_top), 1u, in_fswx) & 0x4100u;
         x0 = d3;
-        x0 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, atan2(x0, (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (12)))) / x0);
+        x0 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, atan2(x0, (double)arg1->f_c)) / x0);
     }
-    d4 = xi_fr(pnx_fcw, x0 * (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (0)));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (12), (uint32_t)(0u));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (0), (float)((float)d4));
-    d5 = xi_fr(pnx_fcw, x0 * (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (4)));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (4), (float)((float)d5));
-    d6 = xi_fr(pnx_fcw, x0 * (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (8)));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (8), (float)((float)d6));
+    d4 = xi_fr(pnx_fcw, x0 * ((double)arg1->f_0));
+    *(uint32_t *)&arg1->f_c = 0u;
+    arg1->f_0 = (float)((float)d4);
+    d5 = xi_fr(pnx_fcw, x0 * ((double)arg1->f_4));
+    arg1->f_4 = (float)((float)d5);
+    d6 = xi_fr(pnx_fcw, x0 * ((double)arg1->f_8));
+    arg1->f_8 = (float)((float)d6);
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define Sq_float_math_routine(a0, a1, a2, a3, a4) Sq_float_math_routine((struct o_10026ef0_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4))

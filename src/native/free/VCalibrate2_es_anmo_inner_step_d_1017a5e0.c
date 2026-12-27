@@ -10,8 +10,8 @@ uintptr_t VCalibrate2_es_anmo_inner_step_d(struct o_1017a5e0_0 *self, uint32_t a
     uint32_t edi;
     uint32_t edx;
     uintptr_t esi;
-    ebx = (uintptr_t)(&self->p_60);
-    esi = (uintptr_t)(&self->a_84[0]);
+    ebx = (uintptr_t)(&self->a_60[0]);
+    esi = (uintptr_t)(&self->a_60[0].p_24);
     edi = 0u;
 L_1017a5f2:;
     if (((struct o_1017a5e0_v0 *)ebx)->f_0 == 0u)

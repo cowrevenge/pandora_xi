@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CTkMenuCtrlData_IsOnWindow_10118c10.h"
 
-uint32_t CTkMenuCtrlData_IsOnWindow(struct o_10118c10_0 *self, struct o_10118c10_1 *arg1)
+uintptr_t CTkMenuCtrlData_IsOnWindow(struct o_10118c10_0 *self, struct o_10118c10_1 *arg1)
 {
     uintptr_t eax;
     if (((int16_t)self->f_3c) > ((int32_t)arg1->f_4))
@@ -28,8 +28,8 @@ uint32_t CTkMenuCtrlData_IsOnWindow(struct o_10118c10_0 *self, struct o_10118c10
     return ((uint32_t)eax & 0xffffff00u) | 1u;
 L_10118c40:;
     return (uint32_t)eax & 0xffffff00u;
-    return (uint32_t)eax;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkMenuCtrlData_IsOnWindow(a0, a1) CTkMenuCtrlData_IsOnWindow((struct o_10118c10_0 *)(uintptr_t)(a0), (struct o_10118c10_1 *)(uintptr_t)(a1))
+#define CTkMenuCtrlData_IsOnWindow(a0, a1) ((uint32_t)(uintptr_t)CTkMenuCtrlData_IsOnWindow((struct o_10118c10_0 *)(uintptr_t)(a0), (struct o_10118c10_1 *)(uintptr_t)(a1)))

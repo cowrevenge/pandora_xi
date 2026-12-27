@@ -36,7 +36,7 @@ void InitApplicationDefaults(void)
     g_10456ad8 = 0;
     g_10456ac4 = 0;
     g_10456be8 = 0;
-    g_10456a9c = 0;
+    *(uint32_t *)&g_10456a9c = 0;
     g_10456a94 = 0xc;
     g_10456abc = 0;
     g_10456ad4 = 0x3bc49ba6;
@@ -46,7 +46,7 @@ void InitApplicationDefaults(void)
     g_10456bf4 = 1;
     g_10456a74 = 0;
     g_10456a8c = 0;
-    g_10456ae0 = 0;
+    g_10456ae0.f_0_4 = 0;
     g_10456a84 = 0;
     return;
 }

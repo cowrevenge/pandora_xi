@@ -1,64 +1,63 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102b3d20.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102b3d20 */
+#define XI_TYPED
 #include "fn_102b3d20_102b3d20.h"
 #include "game_in_file_sqStructArray_e_102b3b20.h"
 #include "game_in_file_sqStructArray_e_wrapper_a_shared_step_102b3c30.h"
 
-void fn_102b3d20(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+void fn_102b3d20(uintptr_t arg1, uint32_t arg2, struct o_10003710_v50 *arg3, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uint32_t eax;
+    uintptr_t ecx;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
+    uintptr_t t6;
+    uintptr_t t7;
     uint32_t t8;
     uint32_t t9;
-    if (xi_ld32(XI_PTR(unsigned char *, arg1) + (20)) != xi_ld32(XI_PTR(unsigned char *, arg1) + (24)))
+    if (((struct o_102b3d20_0 *)arg1)->f_14 != ((struct o_102b3d20_0 *)arg1)->f_18)
     {
-        ecx = xi_ld32(XI_PTR(unsigned char *, arg1) + (24));
+        ecx = ((struct o_102b3d20_0 *)arg1)->f_18;
     }
     else
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (20));
-        t1 = eax + xi_ld32(XI_PTR(unsigned char *, arg1) + (28));
+        eax = ((struct o_102b3d20_0 *)arg1)->f_14;
+        t1 = eax + ((struct o_102b3d20_0 *)arg1)->f_1c;
         *out_ecx = t1;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        game_in_file_sqStructArray_e(arg1, t1, 0u, 0u, in_ebx, in_edi, edx, 0u, (pnx_esp - 0xcu));
-        t2 = (*out_ecx);
+        (XI_AT(-12) game_in_file_sqStructArray_e(arg1, t1, 0u, 0u, in_ebx, in_edi, edx, 0u));
+        t2 = (uint32_t)(*out_ecx);
         ecx = t2;
     }
-    if (xi_ld32(XI_PTR(unsigned char *, arg1) + (20)) == arg2)
+    if (((struct o_102b3d20_0 *)arg1)->f_14 == arg2)
     {
-        edx = xi_ld32(XI_PTR(unsigned char *, arg1) + (20)) - arg2;
+        edx = ((struct o_102b3d20_0 *)arg1)->f_14 - arg2;
     }
     else
     {
-        edx = xi_ld32(XI_PTR(unsigned char *, arg1) + (20)) - arg2;
-        t3 = xi_ld32(XI_PTR(unsigned char *, arg1) + (32));
-        t4 = t3 * arg2 + xi_ld32(XI_PTR(unsigned char *, arg1) + (36));
-        t5 = xi_ld32(XI_PTR(unsigned char *, arg1) + (36)) + (arg2 + 1u) * t3;
-        *out_ecx = xi_ld32(XI_PTR(unsigned char *, arg1) + (36));
+        edx = ((struct o_102b3d20_0 *)arg1)->f_14 - arg2;
+        t3 = ((struct o_102b3d20_0 *)arg1)->f_20;
+        t4 = (t3 * arg2) + (uint32_t)((struct o_102b3d20_0 *)arg1)->f_24;
+        t5 = (uint32_t)((struct o_102b3d20_0 *)arg1)->f_24 + ((arg2 + 1u) * t3);
+        *out_ecx = ((struct o_102b3d20_0 *)arg1)->f_24;
         *out_edx = t5;
-        t6 = xi_ld32(XI_PTR(unsigned char *, arg1) + (36));
-        pnx_esp = pnx_sp0_src - 0x8u;
-        pnx_gcall_at(pnx_esp, 0x10314a10u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(t5), (uint32_t)(uintptr_t)(t4), (uint32_t)(uintptr_t)(t3 * edx), (uint32_t)(uintptr_t)(in_ebx), (uint32_t)(uintptr_t)(in_edi));
+        t6 = ((struct o_102b3d20_0 *)arg1)->f_24;
+        XI_CALL_AT(-8, (uintptr_t)c_10314a10, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 5u, (uintptr_t)t5, (uintptr_t)t4, (uintptr_t)((uint32_t)((uint32_t)(t3 * edx))), (uintptr_t)in_ebx, (uintptr_t)in_edi);
         t7 = (*out_ecx);
-        t8 = (*out_edx);
+        t8 = (uint32_t)(*out_edx);
         ecx = t7;
         edx = t8;
     }
-    pnx_esp = pnx_sp0_src - 0x4u;
-    (game_in_file_sqStructArray_e_wrapper_a_shared_step(arg1, arg2, arg3, ecx, &pnx_callee_eax, &pnx_callee_edi), pnx_callee_eax);
-    t9 = xi_ld32(XI_PTR(unsigned char *, arg1) + (20)) + 1u;
-    xi_st32(XI_PTR(unsigned char *, arg1) + (20), (uint32_t)(t9));
+    (game_in_file_sqStructArray_e_wrapper_a_shared_step((struct o_102b3c30_0 *)arg1, arg2, (uintptr_t)arg3, ecx, &pnx_callee_eax, &pnx_callee_edi), pnx_callee_eax);
+    t9 = ((struct o_102b3d20_0 *)arg1)->f_14 + 1u;
+    ((struct o_102b3d20_0 *)arg1)->f_14 = t9;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define fn_102b3d20(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a5) fn_102b3d20((uintptr_t)(uintptr_t)(a0), (a1), (struct o_10003710_v50 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

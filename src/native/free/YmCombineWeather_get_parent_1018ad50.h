@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void YmCombineWeather_get_parent(struct o_10156190_0 *param_1, uintptr_t *out_eax);
+void YmCombineWeather_get_parent(struct o_1001b0f0_v29 *param_1, uintptr_t *out_eax);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define YmCombineWeather_get_parent(a0, a1) YmCombineWeather_get_parent((struct o_10156190_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
+#define YmCombineWeather_get_parent(a0, a1) YmCombineWeather_get_parent((struct o_1001b0f0_v29 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
 #endif

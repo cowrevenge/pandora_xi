@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void CRendererInputPin_dtor_adjustor_4(void *self, uint32_t in_eax, uint32_t in_edx, uint32_t arg_0x4);
+void CRendererInputPin_dtor_adjustor_4(void *self, uint32_t in_eax, uint32_t in_edx, uintptr_t arg_0x4);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define CRendererInputPin_dtor_adjustor_4(a0, a1, a2, a3, a4) CRendererInputPin_dtor_adjustor_4((void *)(uintptr_t)(a0), (a1), (a2), (a4))
+#define CRendererInputPin_dtor_adjustor_4(a0, a1, a2, a3, a4) (XI_SP(a3) CRendererInputPin_dtor_adjustor_4((void *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a4)))
 #endif

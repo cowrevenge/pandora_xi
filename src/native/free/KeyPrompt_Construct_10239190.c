@@ -1,23 +1,21 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10239190.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10239190 */
+#define XI_TYPED
 #include "KeyPrompt_Construct_10239190.h"
 #include "NetCellFont_ClearWords_10126320.h"
 #include "menu_keytops3_fn_10239480_10239480.h"
 
-void KeyPrompt_Construct(uint32_t param_1, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void KeyPrompt_Construct(struct o_10239190_0 *param_1, struct o_10239190_1 *in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-*out_esi = (*out_ecx);
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *out_eax = (NetCellFont_ClearWords(XI_CAST(uint32_t *, (*out_ecx))), 0u);
-      xi_st16(XI_PTR(unsigned char *, param_1) + (14), (uint16_t)(0xffff));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (8), (uint32_t)(0));
-      xi_st8(XI_PTR(unsigned char *, param_1) + (12), (uint8_t)(1));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x1033c8f0u));
-      *out_eax = (menu_keytops3_fn_10239480(XI_CAST(uint32_t *, in_esi), 0u), 0u);
-      *out_eax = (uint32_t)(param_1); return;
-/* COW_LIFTED END */
+    *out_esi = (uintptr_t)((struct o_10024900_v209 *)(*out_ecx));
+    *out_eax = (NetCellFont_ClearWords(((struct o_10024900_v209 *)(*out_ecx))), 0u);
+    param_1->f_e = (uint16_t)0xffff;
+    param_1->f_8 = 0;
+    param_1->f_c = (uint8_t)1;
+    param_1->f_0 = (uintptr_t)c_1033c8f0;
+    *out_eax = (menu_keytops3_fn_10239480((struct o_10239480_0 *)in_esi, 0u), 0u);
+    *out_eax = (uintptr_t)param_1;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define KeyPrompt_Construct(a0, a1, a2, a3, a4, a5) KeyPrompt_Construct((struct o_10239190_0 *)(uintptr_t)(a0), (struct o_10239190_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

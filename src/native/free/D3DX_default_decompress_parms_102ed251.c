@@ -4,6 +4,7 @@
 
 void D3DX_default_decompress_parms(uint32_t in_edx, struct o_102ed251_1 *in_esi, uintptr_t *out_edx)
 {
+    XI_ENTER
     uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
@@ -52,7 +53,7 @@ void D3DX_default_decompress_parms(uint32_t in_edx, struct o_102ed251_1 *in_esi,
                 t5 = in_esi->f_0;
                 t5->f_18 = t4;
                 *out_edx = 2u;
-                XI_CALL((uintptr_t)in_esi->f_0->f_4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t5);
+                XI_CALL_AT(0, (uintptr_t)in_esi->f_0->f_4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t5);
                 t6 = (uint32_t)(*out_edx);
                 edx = t6;
             }
@@ -86,7 +87,7 @@ void D3DX_default_decompress_parms(uint32_t in_edx, struct o_102ed251_1 *in_esi,
                     t2 = in_esi->f_0;
                     t2->f_18 = t1;
                     *out_edx = 2u;
-                    XI_CALL((uintptr_t)in_esi->f_0->f_4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t2);
+                    XI_CALL_AT(-12, (uintptr_t)in_esi->f_0->f_4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t2);
                     t3 = (uint32_t)(*out_edx);
                     edx = t3;
                 }
@@ -154,7 +155,7 @@ L_102ed32f:;
     t7->f_20 = edi;
     in_esi->f_0->f_14 = 0x6bu;
     *out_edx = edx;
-    XI_CALL((uintptr_t)in_esi->f_0->f_4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)ecx);
+    XI_CALL_AT(-12, (uintptr_t)in_esi->f_0->f_4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)ecx);
     t8 = (uint32_t)(*out_edx);
     edx = t8;
 L_102ed34f:;
@@ -179,4 +180,4 @@ L_102ed35c:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DX_default_decompress_parms(a0, a1, a2, a3) D3DX_default_decompress_parms((a0), (struct o_102ed251_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3))
+#define D3DX_default_decompress_parms(a0, a1, a2, a3) (XI_SP(a2) D3DX_default_decompress_parms((a0), (struct o_102ed251_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3)))

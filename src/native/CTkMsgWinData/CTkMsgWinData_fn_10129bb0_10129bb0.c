@@ -20,6 +20,16 @@ extern uintptr_t menu_windowps_fn_10193a10(uintptr_t, uintptr_t, uintptr_t *);
 #endif
 uint32_t CTkMsgWinData_fn_10129bb0(uintptr_t arg4, uintptr_t arg1, uint32_t arg2, uintptr_t arg3, uint32_t in_eax, uintptr_t in_edx, uint32_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
+    XI_ENTER
+#ifdef XI_STACK
+#define l_1c (*(uintptr_t *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(uintptr_t *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
+#else
     uintptr_t l_1c;
     uintptr_t l_18;
     uintptr_t l_14;
@@ -27,6 +37,7 @@ uint32_t CTkMsgWinData_fn_10129bb0(uintptr_t arg4, uintptr_t arg1, uint32_t arg2
     uint32_t l_c;
     uintptr_t l_8;
     uintptr_t l_4;
+#endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
     uint32_t ecx;
@@ -100,5 +111,15 @@ L_10129be9:;
     return (uint32_t)eax;
 }
 
+#undef CTkMsgWinData_fn_10129cd0
+#undef menu_windowps_fn_10193a10
+#undef l_10
+#undef l_14
+#undef l_18
+#undef l_1c
+#undef l_4
+#undef l_8
+#undef l_c
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkMsgWinData_fn_10129bb0(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) CTkMsgWinData_fn_10129bb0((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))
+#define CTkMsgWinData_fn_10129bb0(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a7) CTkMsgWinData_fn_10129bb0((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))

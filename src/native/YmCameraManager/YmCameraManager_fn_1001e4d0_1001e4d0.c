@@ -9,13 +9,13 @@ uintptr_t YmCameraManager_fn_1001e4d0(void *self, uint32_t in_edx, double *pnx_s
     struct o_1001e4d0_v2 *t1;
     uintptr_t t2;
     uint32_t t3;
-    struct o_100196b0_0 *t4;
+    struct o_1001e4d0_v6 *t4;
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
     t1 = (camera_manager_get_current_camera(&pnx_callee_eax), ((struct o_1001e4d0_v2 *)pnx_callee_eax));
     t2 = (*out_ecx);
     t3 = (uint32_t)(*out_edx);
-    t4 = (camera_manager_get_current_camera(&pnx_callee_eax), ((struct o_100196b0_0 *)pnx_callee_eax));
+    t4 = (camera_manager_get_current_camera(&pnx_callee_eax), ((struct o_1001e4d0_v6 *)pnx_callee_eax));
     xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, atan2(-((double)t4->f_2c), (double)t1->f_24)));
     return (uintptr_t)t4;
     return 0u;

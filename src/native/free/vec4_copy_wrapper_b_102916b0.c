@@ -7,7 +7,7 @@ void vec4_copy_wrapper_b(uint32_t param_1, uint32_t param_2, uintptr_t *out_eax,
 {
     *out_eax = param_1;
     *out_ecx = param_2;
-    (vec4_copy((struct o_10026de0_0 *)(*out_ecx), (struct o_10026de0_0 *)(*out_eax)), 0u);
+    (vec4_copy((struct o_1000f790_1 *)(*out_ecx), (struct o_1000f790_1 *)(*out_eax)), 0u);
     return;
 }
 

@@ -3,8 +3,9 @@
 #include "auction_do_send_0x04E_auc_a_wrapper_101d91d0.h"
 #include "auction_do_send_0x04E_auc_a_100dfb60.h"
 
-void auction_do_send_0x04E_auc_a_wrapper(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void auction_do_send_0x04E_auc_a_wrapper(uintptr_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t eax;
     uint32_t edx;
     uint32_t t1;
@@ -18,9 +19,9 @@ void auction_do_send_0x04E_auc_a_wrapper(uint32_t arg1, uint32_t arg2, uint32_t 
     {
         *out_eax = arg1;
         *out_edx = in_edx;
-        t1 = auction_do_send_0x04E_auc_a(((void *)(*out_ecx)), arg1, eax, edx, out_eax, out_ecx, out_edx);
+        t1 = (XI_AT(-8) auction_do_send_0x04E_auc_a(((void *)(*out_ecx)), arg1, eax, edx, out_eax, out_ecx, out_edx));
         t2 = (uint32_t)(*out_edx);
-        ((struct o_101da710_v2 *)g_10663428)->f_899 = (uint8_t)1u;
+        ((struct o_101da160_v74 *)g_10663428)->f_899 = (uint8_t)1u;
         eax = t1;
         edx = t2;
     }
@@ -29,4 +30,4 @@ void auction_do_send_0x04E_auc_a_wrapper(uint32_t arg1, uint32_t arg2, uint32_t 
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define auction_do_send_0x04E_auc_a_wrapper(a0, a1, a2, a3, a4, a5, a6, a7) auction_do_send_0x04E_auc_a_wrapper((a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))
+#define auction_do_send_0x04E_auc_a_wrapper(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a4) auction_do_send_0x04E_auc_a_wrapper((uintptr_t)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

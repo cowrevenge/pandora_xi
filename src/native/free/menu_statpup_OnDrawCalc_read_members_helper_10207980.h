@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t menu_statpup_OnDrawCalc_read_members_helper(uintptr_t index);
+uintptr_t menu_statpup_OnDrawCalc_read_members_helper(uintptr_t index);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define menu_statpup_OnDrawCalc_read_members_helper(a0) menu_statpup_OnDrawCalc_read_members_helper((uintptr_t)(uintptr_t)(a0))
+#define menu_statpup_OnDrawCalc_read_members_helper(a0) ((uint32_t)(uintptr_t)menu_statpup_OnDrawCalc_read_members_helper((uintptr_t)(uintptr_t)(a0)))
 #endif

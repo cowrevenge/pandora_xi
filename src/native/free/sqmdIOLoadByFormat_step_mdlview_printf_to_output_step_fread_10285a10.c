@@ -7,12 +7,18 @@
 /* not converted yet: sqIOSwapBytes */
 #ifdef XI_JUDGE32
 #include "sqIOSwapBytes_10292150.h"
-#define sqIOSwapBytes(a0, a1, a2, a3, a5, a6, a7, a8, a9) (sqIOSwapBytes)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9))
+#ifdef XI_STACK
+#define sqIOSwapBytes(sp, a0, a1, a2, a3, a5, a6, a7, a8, a9) (sqIOSwapBytes)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9))
+#else
+#define sqIOSwapBytes(sp, a0, a1, a2, a3, a5, a6, a7, a8, a9) (sqIOSwapBytes)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9))
+#endif
 #else
 extern void sqIOSwapBytes(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#define sqIOSwapBytes(sp, ...) (sqIOSwapBytes)(__VA_ARGS__)
 #endif
 uint32_t sqmdIOLoadByFormat_step_mdlview_printf_to_output_step_fread(void *self, struct o_10285a10_1 *arg1, uintptr_t arg2, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uint32_t eax;
     uintptr_t ecx;
     uint32_t edx;
@@ -23,7 +29,7 @@ uint32_t sqmdIOLoadByFormat_step_mdlview_printf_to_output_step_fread(void *self,
     uint32_t t5;
     uint32_t t6;
     *out_ecx = (uintptr_t)self;
-    t1 = (fn_103121bf((uintptr_t)arg1, 1u, 0x10u, arg2, 0u, 0u, 0u, out_eax, out_ecx, out_edx), 0u);
+    t1 = ((XI_AT(-20) fn_103121bf((uintptr_t)arg1, 1u, 0x10u, arg2, 0u, 0u, 0u, out_eax, out_ecx, out_edx)), 0u);
     t2 = (uintptr_t)((void *)(*out_ecx));
     t3 = (uint32_t)(*out_edx);
     if (t1 != 0x10u)
@@ -45,7 +51,7 @@ uint32_t sqmdIOLoadByFormat_step_mdlview_printf_to_output_step_fread(void *self,
         eax = t4;
         edx = t5;
         *out_eax = eax;
-        t6 = (sqIOSwapBytes((uintptr_t)((void *)(*out_ecx)), (uintptr_t)(&arg1->f_4), 4u, 1u, (uintptr_t)(&arg1->f_4), 1u, out_eax, out_ecx, out_edx), 0u);
+        t6 = (sqIOSwapBytes(-20, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)(&arg1->f_4), 4u, 1u, (uintptr_t)(&arg1->f_4), 1u, out_eax, out_ecx, out_edx), 0u);
         eax = t6;
     }
     if (arg1->f_0 != 0x44u)
@@ -72,5 +78,7 @@ L_10285a61:;
     return eax;
 }
 
+#undef sqIOSwapBytes
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqmdIOLoadByFormat_step_mdlview_printf_to_output_step_fread(a0, a1, a2, a3, a4, a5, a6, a7) sqmdIOLoadByFormat_step_mdlview_printf_to_output_step_fread((void *)(uintptr_t)(a0), (struct o_10285a10_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))
+#define sqmdIOLoadByFormat_step_mdlview_printf_to_output_step_fread(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a4) sqmdIOLoadByFormat_step_mdlview_printf_to_output_step_fread((void *)(uintptr_t)(a0), (struct o_10285a10_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

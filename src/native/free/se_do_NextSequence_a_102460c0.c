@@ -1,21 +1,20 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102460c0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102460c0 */
+#define XI_TYPED
 #include "se_do_NextSequence_a_102460c0.h"
 #include "LobbyThread_NextSequence_10245f50.h"
 #include "SqsIopCommandEntry_1024c080.h"
 
-void se_do_NextSequence_a(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void se_do_NextSequence_a(uintptr_t param_1, uint32_t param_2, uint32_t param_3, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t uVar1;
-    uVar1 = (LobbyThread_NextSequence(XI_CAST(uint32_t *, (*out_ecx)), out_eax), (*out_eax));
-      SqsIopCommandEntry(0u, 0u, 2, param_1, uVar1, param_2 & 0x7f, param_3 & 0x7f, 0, 0, 0, (*out_eax), in_ebx, (*out_ecx), in_edi, in_esi, (pnx_esp - 0x24u), &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
-      *out_eax = (uint32_t)(uVar1); return;
-/* COW_LIFTED END */
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t uVar1;
+    uVar1 = (LobbyThread_NextSequence((struct o_10073b20_v90 *)(*out_ecx), out_eax), (*out_eax));
+    SqsIopCommandEntry(0u, 0u, 2, param_1, uVar1, param_2 & 0x7f, param_3 & 0x7f, 0, 0, 0, (*out_eax), in_ebx, (*out_ecx), in_edi, in_esi, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
+    *out_eax = uVar1;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define se_do_NextSequence_a(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) se_do_NextSequence_a((uintptr_t)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))

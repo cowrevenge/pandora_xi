@@ -9,7 +9,7 @@
 #else
 extern void CameraCache_CacheViewProjection(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
 #endif
-void MainFlow_update_camera_and_view_transform_step_Update(uint32_t in_eax, struct o_1006b270_1 *in_ecx, uint32_t in_edx)
+void MainFlow_update_camera_and_view_transform_step_Update(uintptr_t in_eax, struct o_1006b270_1 *in_ecx, uintptr_t in_edx)
 {
     if ((g_1047bfa8 != 0) && (g_1047bbb4 != 0))
     {
@@ -21,5 +21,7 @@ void MainFlow_update_camera_and_view_transform_step_Update(uint32_t in_eax, stru
     return;
 }
 
+#undef CameraCache_CacheViewProjection
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define MainFlow_update_camera_and_view_transform_step_Update(a0, a1, a2) MainFlow_update_camera_and_view_transform_step_Update((a0), (struct o_1006b270_1 *)(uintptr_t)(a1), (a2))
+#define MainFlow_update_camera_and_view_transform_step_Update(a0, a1, a2) MainFlow_update_camera_and_view_transform_step_Update((uintptr_t)(uintptr_t)(a0), (struct o_1006b270_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2))

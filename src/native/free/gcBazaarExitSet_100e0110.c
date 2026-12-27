@@ -11,6 +11,7 @@ extern uintptr_t gcZoneSendQueSearch(uintptr_t, uintptr_t, uintptr_t, uintptr_t,
 #endif
 uint32_t gcBazaarExitSet(uint32_t in_df, uint32_t in_eax, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uint32_t eax;
     uintptr_t ecx;
     uintptr_t edi;
@@ -51,10 +52,12 @@ L_100e013e:;
     return eax & 0xffffff00u;
 L_100e0141:;
     *out_eax = eax;
-    t4 = XI_CALL((uintptr_t)c_100fc4d0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)eax, (uintptr_t)4u, (uintptr_t)0u);
+    t4 = XI_CALL_AT(-4, (uintptr_t)c_100fc4d0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)eax, (uintptr_t)4u, (uintptr_t)0u);
     return ((uint32_t)t4 & 0xffffff00u) | 1u;
     return eax;
 }
 
+#undef gcZoneSendQueSearch
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define gcBazaarExitSet(a0, a1, a2, a3, a4, a5) gcBazaarExitSet((a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))
+#define gcBazaarExitSet(a0, a1, a2, a3, a4, a5) (XI_SP(a2) gcBazaarExitSet((a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

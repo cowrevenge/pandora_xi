@@ -4,7 +4,7 @@
 
 void camera_manager_get_current_camera(uintptr_t *out_eax)
 {
-    *out_eax = (uintptr_t)((struct o_10014d20_v0 *)g_104568fc)->f_50;
+    *out_eax = (uintptr_t)((struct o_10014cf0_v5 *)g_104568fc)->f_50;
     return;
 }
 

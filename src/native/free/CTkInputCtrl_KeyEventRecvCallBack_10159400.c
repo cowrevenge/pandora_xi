@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CTkInputCtrl_KeyEventRecvCallBack_10159400.h"
 
-uint32_t CTkInputCtrl_KeyEventRecvCallBack(uint32_t index, uintptr_t eax, uint32_t ecx, uintptr_t arg_0x8, uintptr_t *out_ecx)
+uint32_t CTkInputCtrl_KeyEventRecvCallBack(uint32_t index, uintptr_t eax, uintptr_t ecx, uintptr_t arg_0x8, uintptr_t *out_ecx)
 {
     if (index >= 5u)
     {
@@ -16,4 +16,4 @@ uint32_t CTkInputCtrl_KeyEventRecvCallBack(uint32_t index, uintptr_t eax, uint32
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkInputCtrl_KeyEventRecvCallBack(a0, a1, a2, a3, a4, a5) CTkInputCtrl_KeyEventRecvCallBack((a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))
+#define CTkInputCtrl_KeyEventRecvCallBack(a0, a1, a2, a3, a4, a5) CTkInputCtrl_KeyEventRecvCallBack((a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CTkItemInfo_count_page_rows_1013cb30.h"
 
-uint32_t CTkItemInfo_count_page_rows(struct o_1013cb30_0 *self)
+uintptr_t CTkItemInfo_count_page_rows(struct o_1013cb30_0 *self)
 {
     uint32_t eax;
     uintptr_t ecx;
@@ -26,4 +26,4 @@ L_1013cb55:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkItemInfo_count_page_rows(a0) CTkItemInfo_count_page_rows((struct o_1013cb30_0 *)(uintptr_t)(a0))
+#define CTkItemInfo_count_page_rows(a0) ((uint32_t)(uintptr_t)CTkItemInfo_count_page_rows((struct o_1013cb30_0 *)(uintptr_t)(a0)))

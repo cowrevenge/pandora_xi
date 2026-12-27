@@ -5,18 +5,26 @@
 /* not converted yet: XiFileImpl_XiFileImpl_request_temp_file_copy */
 #ifdef XI_JUDGE32
 #include "XiFileImpl_XiFileImpl_request_temp_file_copy_101beed0.h"
-#define XiFileImpl_XiFileImpl_request_temp_file_copy(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a17) ((uintptr_t)(uint32_t)(XiFileImpl_XiFileImpl_request_temp_file_copy)((struct XiFileImpl *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a17)))
+#ifdef XI_STACK
+#define XiFileImpl_XiFileImpl_request_temp_file_copy(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a17) ((uintptr_t)(uint32_t)(XiFileImpl_XiFileImpl_request_temp_file_copy)((struct XiFileImpl *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a17)))
+#else
+#define XiFileImpl_XiFileImpl_request_temp_file_copy(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a17) ((uintptr_t)(uint32_t)(XiFileImpl_XiFileImpl_request_temp_file_copy)((struct XiFileImpl *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a17)))
+#endif
 #else
 extern uintptr_t XiFileImpl_XiFileImpl_request_temp_file_copy(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+#define XiFileImpl_XiFileImpl_request_temp_file_copy(sp, ...) (XiFileImpl_XiFileImpl_request_temp_file_copy)(__VA_ARGS__)
 #endif
 uint32_t XiFileManager_XiFileManager_forward_for_fs_selftest(struct o_101c4700_0 *self, uint32_t a1, uint32_t a2, uint32_t a3, uint32_t a4)
 {
+    XI_ENTER
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t new_self = 0u;
     new_self = (uintptr_t)self->f_4;
-    return ((uint32_t)XiFileImpl_XiFileImpl_request_temp_file_copy((uintptr_t)((struct o_101bf0d0_0 *)new_self), a1, a2, a3, a4, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_edx));
+    return ((uint32_t)XiFileImpl_XiFileImpl_request_temp_file_copy(-20, (uintptr_t)((struct o_101c4700_v0 *)new_self), a1, a2, a3, a4, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_edx));
     return 0u;
 }
 
+#undef XiFileImpl_XiFileImpl_request_temp_file_copy
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiFileManager_XiFileManager_forward_for_fs_selftest(a0, a1, a2, a3, a4, a5) XiFileManager_XiFileManager_forward_for_fs_selftest((struct o_101c4700_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4))
+#define XiFileManager_XiFileManager_forward_for_fs_selftest(a0, a1, a2, a3, a4, a5) (XI_SP(a5) XiFileManager_XiFileManager_forward_for_fs_selftest((struct o_101c4700_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4)))

@@ -6,8 +6,8 @@ void sqshQuadMeshCalcVertexIndices_logic_small_e(struct o_1005e2b0_0 *p)
 {
     uint32_t ecx = 0u;
     ecx = (uint32_t)((uint32_t)((uint32_t)((uint32_t)((uint32_t)((int32_t)((int8_t)p->f_4))))));
-    struct o_10067bf0_v13 *src = &g_103c7b80.a_0[(int32_t)ecx];
-    uint8_t dl = src->f_0;
+    struct o_1008ab90_v1 *src = &g_103c7b80.a_0[(int32_t)ecx];
+    uint8_t dl = src->f_0_1;
     p->f_4 = (uint8_t)dl;
 }
 

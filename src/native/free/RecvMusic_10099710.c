@@ -4,6 +4,7 @@
 
 uint32_t RecvMusic(uint32_t pnx_entry, uint32_t arg3, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t eax;
     uint32_t edx;
     uintptr_t t1;
@@ -33,7 +34,7 @@ E_10099710:;
     E_10099719:;
         *out_eax = eax;
         *out_edx = in_edx;
-        t1 = XI_CALL((uintptr_t)eax, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)arg3, (uintptr_t)arg3);
+        t1 = XI_CALL_AT(0, (uintptr_t)eax, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)arg3, (uintptr_t)arg3);
         t2 = (uint32_t)(*out_edx);
         eax = t1;
         edx = t2;
@@ -46,4 +47,4 @@ E_10099723:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define RecvMusic(a0, a1, a2, a3, a4, a5) RecvMusic(((a0) == 0x10099719u ? 1u : (a0) == 0x10099723u ? 2u : 0u), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))
+#define RecvMusic(a0, a1, a2, a3, a4, a5) (XI_SP(a3) RecvMusic(((a0) == 0x10099719u ? 1u : (a0) == 0x10099723u ? 2u : 0u), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

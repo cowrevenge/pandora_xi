@@ -1,33 +1,35 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10288de0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10288de0 */
+#define XI_TYPED
 #include "SqmdDMB_ClearTables_10288de0.h"
 
-void SqmdDMB_ClearTables(uint32_t arg1)
+void SqmdDMB_ClearTables(struct o_10288de0_0 *arg1)
 {
-uint32_t eax;
+    uint32_t eax;
     uint32_t edx;
-
-    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, arg1) + (108)) <= (int32_t)xi_ld32(XI_PTR(unsigned char *, arg1) + (104)))
+    if (((int32_t)arg1->f_6c) <= ((int32_t)arg1->f_68))
     {
-        edx = xi_ld32(XI_PTR(unsigned char *, arg1) + (104));
+        edx = arg1->f_68;
     }
     else
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (108));
+        eax = arg1->f_6c;
         edx = eax;
     }
-    if ((int32_t)edx > 0)
+    if (((int32_t)edx) > 0)
     {
         eax = 0u;
-L_10288df7: ;
-        xi_st32(XI_PTR(unsigned char *, eax * 4u + xi_ld32(XI_PTR(unsigned char *, arg1) + (100))), (uint32_t)(0u));
-        xi_st32(XI_PTR(unsigned char *, eax * 4u + xi_ld32(XI_PTR(unsigned char *, arg1) + (96))), (uint32_t)(0u));
-        if ((int32_t)(eax + 1u) < (int32_t)edx)
+    L_10288df7:;
+        arg1->f_64[(int32_t)eax] = 0u;
+        arg1->f_60[(int32_t)eax] = 0u;
+        if (((int32_t)(eax + 1u)) < ((int32_t)edx))
         {
             eax = eax + 1u;
             goto L_10288df7;
         }
     }
-    xi_st32(XI_PTR(unsigned char *, arg1) + (104), (uint32_t)(0u));
+    arg1->f_68 = 0u;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define SqmdDMB_ClearTables(a0) SqmdDMB_ClearTables((struct o_10288de0_0 *)(uintptr_t)(a0))

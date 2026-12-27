@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void DmsgCodeNode_compute_indirect(struct o_1000d950_0 *param_1);
+void DmsgCodeNode_compute_indirect(struct o_10259e90_0 *param_1);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define DmsgCodeNode_compute_indirect(a0) DmsgCodeNode_compute_indirect((struct o_1000d950_0 *)(uintptr_t)(a0))
+#define DmsgCodeNode_compute_indirect(a0) DmsgCodeNode_compute_indirect((struct o_10259e90_0 *)(uintptr_t)(a0))
 #endif

@@ -5,12 +5,18 @@
 /* not converted yet: CTkItemData_LoadItemDataNow_NOICON */
 #ifdef XI_JUDGE32
 #include "CTkItemData_LoadItemDataNow_NOICON_1015bc40.h"
-#define CTkItemData_LoadItemDataNow_NOICON(a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, a11, a12) ((uintptr_t)(uint32_t)(CTkItemData_LoadItemDataNow_NOICON)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12)))
+#ifdef XI_STACK
+#define CTkItemData_LoadItemDataNow_NOICON(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, a11, a12) ((uintptr_t)(uint32_t)(CTkItemData_LoadItemDataNow_NOICON)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12)))
 #else
-extern uintptr_t CTkItemData_LoadItemDataNow_NOICON(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t, uintptr_t *);
+#define CTkItemData_LoadItemDataNow_NOICON(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, a11, a12) ((uintptr_t)(uint32_t)(CTkItemData_LoadItemDataNow_NOICON)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12)))
 #endif
-uint32_t CTkEquip_fn_101317b0(uint16_t *arg1, uint32_t arg2, void *in_edi, uintptr_t in_esi)
+#else
+extern uintptr_t CTkItemData_LoadItemDataNow_NOICON(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#define CTkItemData_LoadItemDataNow_NOICON(sp, ...) (CTkItemData_LoadItemDataNow_NOICON)(__VA_ARGS__)
+#endif
+uintptr_t CTkEquip_fn_101317b0(uint16_t *arg1, uint32_t arg2, uintptr_t in_edi, uintptr_t in_esi)
 {
+    XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
@@ -23,14 +29,14 @@ uint32_t CTkEquip_fn_101317b0(uint16_t *arg1, uint32_t arg2, void *in_edi, uintp
     uint32_t of;
     uint32_t pf;
     uint32_t sf;
-    struct o_101000a0_0 *t1;
+    struct o_10080d20_1 *t1;
     uint32_t zf;
     if (arg1 == 0)
     {
         eax = (uintptr_t)arg1;
         goto L_101317f0;
     }
-    t1 = ((struct o_101000a0_0 *)CTkItemData_LoadItemDataNow_NOICON(0x0u, g_10621808, *arg1, (uintptr_t)in_edi, edx, in_esi, (uintptr_t)in_edi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, (uintptr_t)&pnx_callee_edx, &pnx_callee_esi));
+    t1 = ((struct o_10080d20_1 *)CTkItemData_LoadItemDataNow_NOICON(-8, 0x0u, g_10621808, *arg1, in_edi, edx, in_esi, in_edi, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     if (t1 == 0)
     {
         eax = (uintptr_t)t1;
@@ -38,7 +44,7 @@ uint32_t CTkEquip_fn_101317b0(uint16_t *arg1, uint32_t arg2, void *in_edi, uintp
     }
     eax = (uintptr_t)t1;
     ecx = 0u;
-    edx = ((struct o_101000a0_0 *)eax)->f_14;
+    edx = ((struct o_10080d20_1 *)eax)->f_14;
     eax = arg2;
     cf = 0u;
     pf = PARITY(0u);
@@ -70,8 +76,10 @@ L_101317f0:;
     return 0xffffffffu;
 L_101317f7:;
     return g_1036f734[(int32_t)ecx];
-    return (uint32_t)eax;
+    return eax;
 }
 
+#undef CTkItemData_LoadItemDataNow_NOICON
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkEquip_fn_101317b0(a0, a1, a2, a3, a4) CTkEquip_fn_101317b0((uint16_t *)(uintptr_t)(a0), (a1), (void *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3))
+#define CTkEquip_fn_101317b0(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a4) CTkEquip_fn_101317b0((uint16_t *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3))))

@@ -4,7 +4,7 @@
 
 void YmCombineWeather_GetHead(struct o_1018ad70_0 *param_1, uintptr_t *out_eax)
 {
-    *out_eax = param_1->f_4->f_10;
+    *out_eax = param_1->f_4->a_0[4].f_0;
     return;
 }
 

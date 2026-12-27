@@ -4,9 +4,9 @@
 
 void FFWCaSetQueryStatus(struct o_10107e70_0 *param_1, uint32_t param_2, uintptr_t *out_eax)
 {
-    if ((param_1->f_0 & 0x40) == 0)
+    if (((uint32_t)param_1->f_0 & 0x40) == 0)
     {
-        param_1->f_0 = (uint32_t)((uint32_t)(param_1->f_0 | 0x40));
+        param_1->f_0 = (uint32_t)((uint32_t)((uint32_t)param_1->f_0 | 0x40));
         param_1->f_60 = param_2;
         *out_eax = 1;
         return;

@@ -1,15 +1,17 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1028f220.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1028f220 */
+#define XI_TYPED
 #include "SqsnScene_bit_math_small_a_1028f220.h"
 
-void SqsnScene_bit_math_small_a(uint32_t arg1, uint32_t arg2, uint32_t pnx_sp0_src, float arg_0xc, uint32_t *out_edx)
+void SqsnScene_bit_math_small_a(struct o_1028f220_0 *arg1, uint32_t arg2, float arg_0xc, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-double d2;
-    uint32_t t1;
-    t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (64));
+    double d2;
+    struct o_1028f220_v2 *t1;
+    t1 = arg1->f_40;
     d2 = (double)arg_0xc;
-    xi_stf32(XI_PTR(unsigned char *, arg2 * 0x30u + t1 + 0x18u), (float)((float)d2));
-    *out_edx = t1;
+    t1->a_18[(int32_t)arg2].f_0 = (float)((float)d2);
+    *out_edx = (uintptr_t)t1;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define SqsnScene_bit_math_small_a(a0, a1, a2, a3, a4) SqsnScene_bit_math_small_a((struct o_1028f220_0 *)(uintptr_t)(a0), (a1), (a3), (uintptr_t *)(uintptr_t)(a4))

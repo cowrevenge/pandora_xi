@@ -15,5 +15,7 @@ void Dx_GetCachedTransform2(uintptr_t param_1, uintptr_t param_2, uintptr_t in_e
     return;
 }
 
+#undef KO_MapLocation_fn_1000bdb0
+
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define Dx_GetCachedTransform2(a0, a1, a2, a3, a4) Dx_GetCachedTransform2((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

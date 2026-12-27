@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "free_DestructExceptionObject_fragment_10321796_10321796.h"
 
-uint32_t free_DestructExceptionObject_fragment_10321796(struct o_100fe4c0_0 *in_ebp)
+uint32_t free_DestructExceptionObject_fragment_10321796(struct o_100de9a0_0 *in_ebp)
 {
     uint8_t val = in_ebp->f_c;
     return (val != 0) ? 1u : 0u;
@@ -10,4 +10,4 @@ uint32_t free_DestructExceptionObject_fragment_10321796(struct o_100fe4c0_0 *in_
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define free_DestructExceptionObject_fragment_10321796(a0) free_DestructExceptionObject_fragment_10321796((struct o_100fe4c0_0 *)(uintptr_t)(a0))
+#define free_DestructExceptionObject_fragment_10321796(a0) free_DestructExceptionObject_fragment_10321796((struct o_100de9a0_0 *)(uintptr_t)(a0))

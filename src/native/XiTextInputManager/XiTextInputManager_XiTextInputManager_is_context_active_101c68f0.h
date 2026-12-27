@@ -4,5 +4,5 @@
 #include "objects64.h"
 void XiTextInputManager_XiTextInputManager_is_context_active(struct o_101c68f0_0 *self, uint32_t arg1);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define XiTextInputManager_XiTextInputManager_is_context_active(a0, a1, a2) XiTextInputManager_XiTextInputManager_is_context_active((struct o_101c68f0_0 *)(uintptr_t)(a0), (a1))
+#define XiTextInputManager_XiTextInputManager_is_context_active(a0, a1, a2) (XI_SP(a2) XiTextInputManager_XiTextInputManager_is_context_active((struct o_101c68f0_0 *)(uintptr_t)(a0), (a1)))
 #endif

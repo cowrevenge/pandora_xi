@@ -4,6 +4,7 @@
 
 uintptr_t DirectInput_ApplyRumble_inner_step(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uintptr_t *out_eax)
 {
+    XI_ENTER
     uintptr_t eax;
     uintptr_t t1;
     switch (pnx_entry)
@@ -33,7 +34,7 @@ E_10008ed9:;
     eax = g_10456554;
 E_10008ee2:;
     *out_eax = eax;
-    t1 = XI_CALL((uintptr_t)eax, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)arg2, (uintptr_t)arg1, (uintptr_t)arg2);
+    t1 = XI_CALL_AT(0, (uintptr_t)eax, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)arg2, (uintptr_t)arg1, (uintptr_t)arg2);
     return t1;
 L_10008ef4:;
 E_10008ef4:;
@@ -42,4 +43,4 @@ E_10008ef4:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define DirectInput_ApplyRumble_inner_step(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)DirectInput_ApplyRumble_inner_step(((a0) == 0x10008ed9u ? 1u : (a0) == 0x10008ee2u ? 2u : (a0) == 0x10008ef4u ? 3u : 0u), (a1), (a2), (uintptr_t *)(uintptr_t)(a4)))
+#define DirectInput_ApplyRumble_inner_step(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a3) DirectInput_ApplyRumble_inner_step(((a0) == 0x10008ed9u ? 1u : (a0) == 0x10008ee2u ? 2u : (a0) == 0x10008ef4u ? 3u : 0u), (a1), (a2), (uintptr_t *)(uintptr_t)(a4))))

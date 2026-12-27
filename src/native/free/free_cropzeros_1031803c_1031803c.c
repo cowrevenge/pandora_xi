@@ -1,75 +1,89 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1031803c.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1031803c */
+#define XI_TYPED
 #include "free_cropzeros_1031803c_1031803c.h"
 
-void free_cropzeros_1031803c(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t *out_edx)
+void free_cropzeros_1031803c(uintptr_t self, struct o_10067de0_1 *arg1, uint32_t in_edx, uintptr_t *out_edx)
 {
-uint32_t eax;
-    uint32_t ecx;
+    uintptr_t eax;
+    uintptr_t ecx;
     uint32_t edx;
     uint32_t t1;
-
-    if (xi_ld8(XI_PTR(unsigned char *, arg1) + (0)) == 0u)
+    if (arg1->f_0 == 0u)
     {
-        eax = arg1;
-    ecx = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg1) + (0)));
-        edx = (in_edx & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x103d0240u));
+        eax = (uintptr_t)arg1;
+        ecx = (uint32_t)((uint32_t)(((uint32_t)self & 0xffffff00u) | arg1->f_0));
+        edx = (in_edx & 0xffffff00u) | g_103d0240;
         goto L_10318058;
     }
-    eax = arg1;
-    ecx = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg1) + (0)));
-    edx = (in_edx & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x103d0240u));
-L_1031804c: ;
-    if ((uint8_t)ecx == (uint8_t)edx) goto L_10318058;
-    if (xi_ld8(XI_PTR(unsigned char *, eax) + (1)) != 0u)
+    eax = (uintptr_t)arg1;
+    ecx = (uint32_t)((uint32_t)(((uint32_t)self & 0xffffff00u) | arg1->f_0));
+    edx = (in_edx & 0xffffff00u) | g_103d0240;
+L_1031804c:;
+    if (((uint8_t)((uint32_t)ecx)) == ((uint8_t)edx))
     {
-        ecx = (ecx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, eax) + (1));
-        eax = eax + 1u;
+        goto L_10318058;
+    }
+    if (((struct o_10067de0_v9 *)eax)[1].f_0 != 0u)
+    {
+        ecx = (((uint32_t)ecx) & 0xffffff00u) | ((struct o_10067de0_v9 *)eax)[1].f_0;
+        eax = (uintptr_t)((((struct o_10067de0_v9 *)eax) + (1)));
         goto L_1031804c;
     }
-    ecx = (ecx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, eax) + (1));
-    eax = eax + 1u;
-L_10318058: ;
-    if (xi_ld8(XI_PTR(unsigned char *, eax) + (0)) == 0u)
+    ecx = (((uint32_t)ecx) & 0xffffff00u) | ((struct o_10067de0_v9 *)eax)[1].f_0;
+    eax = (uintptr_t)((((struct o_10067de0_v9 *)eax) + (1)));
+L_10318058:;
+    if (((struct o_102ee93f_v101 *)eax)->f_0 == 0u)
     {
-        eax = eax + 1u;
+        eax = (uintptr_t)(&((struct o_102ee93f_v101 *)eax)->p_1);
         goto L_10318089;
     }
-    ecx = (ecx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, eax) + (0));
-    eax = eax + 1u;
-L_1031805f: ;
-    if (xi_ld8(XI_PTR(unsigned char *, eax) + (0)) == 0u) goto L_10318072;
-    ecx = (ecx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, eax) + (0));
-    if ((uint8_t)ecx == 0x65u) goto L_10318072;
-    if ((uint8_t)ecx == 0x45u) goto L_10318072;
-    eax = eax + 1u;
-    goto L_1031805f;
-L_10318072: ;
-    ecx = eax;
-L_10318074: ;
-    if (xi_ld8(XI_PTR(unsigned char *, eax) + (-1)) == 0x30u)
+    ecx = (((uint32_t)ecx) & 0xffffff00u) | ((struct o_102ee93f_v101 *)eax)->f_0;
+    eax = (uintptr_t)(&((struct o_102ee93f_v101 *)eax)->p_1);
+L_1031805f:;
+    if (((struct o_1031803c_v21 *)eax)->f_0 == 0u)
     {
-        eax = eax - 1u;
+        goto L_10318072;
+    }
+    ecx = (((uint32_t)ecx) & 0xffffff00u) | ((struct o_1031803c_v21 *)eax)->f_0;
+    if (((uint8_t)((uint32_t)ecx)) == 0x65u)
+    {
+        goto L_10318072;
+    }
+    if (((uint8_t)((uint32_t)ecx)) == 0x45u)
+    {
+        goto L_10318072;
+    }
+    eax = (uintptr_t)((((struct o_1031803c_v21 *)eax) + (1)));
+    goto L_1031805f;
+L_10318072:;
+    ecx = (uintptr_t)((struct o_1031803c_v21 *)eax);
+L_10318074:;
+    if (((struct o_1031803c_v21 *)eax)[-1].f_0 == 0x30u)
+    {
+        eax = (uintptr_t)((((struct o_1031803c_v21 *)eax) + (-1)));
         goto L_10318074;
     }
-    eax = eax - 1u;
-    if (xi_ld8(XI_PTR(unsigned char *, eax) + (0)) == (uint8_t)edx)
+    eax = (uintptr_t)((((struct o_1031803c_v21 *)eax) + (-1)));
+    if (((struct o_1031803c_v21 *)eax)->f_0 == ((uint8_t)edx))
     {
-        eax = eax - 1u;
+        eax = (uintptr_t)((((struct o_1031803c_v21 *)eax) + (-1)));
     }
-L_1031807f: ;
-    t1 = xi_ld8(XI_PTR(unsigned char *, ecx) + (0));
-    xi_st8(XI_PTR(unsigned char *, eax) + (1), (uint8_t)((uint8_t)t1));
-    if ((uint8_t)t1 != 0u)
+L_1031807f:;
+    t1 = ((struct o_1031803c_v21 *)ecx)->f_0;
+    ((struct o_1031803c_v21 *)eax)[1].f_0 = (uint8_t)((uint8_t)t1);
+    if (((uint8_t)t1) != 0u)
     {
-        eax = eax + 1u;
-        ecx = ecx + 1u;
+        eax = (uintptr_t)((((struct o_1031803c_v21 *)eax) + (1)));
+        ecx = (uintptr_t)((((struct o_1031803c_v21 *)ecx) + (1)));
         edx = (edx & 0xffffff00u) | t1;
         goto L_1031807f;
     }
-    eax = eax + 1u;
+    eax = (uintptr_t)((((struct o_1031803c_v21 *)eax) + (1)));
     edx = (edx & 0xffffff00u) | t1;
-L_10318089: ;
+L_10318089:;
     *out_edx = edx;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define free_cropzeros_1031803c(a0, a1, a2, a3) free_cropzeros_1031803c((uintptr_t)(uintptr_t)(a0), (struct o_10067de0_1 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a3))

@@ -5,13 +5,14 @@
 
 uint32_t CEnumMediaTypes_Clone_eh_unwind(struct o_100030c0_v5 *ebp, uintptr_t *out_eax)
 {
+    XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t arg = 0u;
     arg = ebp->f_8;
-    *out_eax = operator_delete(arg, out_eax, &pnx_callee_ecx);
+    *out_eax = (XI_AT(-8) operator_delete(arg, out_eax, &pnx_callee_ecx));
     return (uint32_t)(*out_eax);
     return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CEnumMediaTypes_Clone_eh_unwind(a0, a1, a2) CEnumMediaTypes_Clone_eh_unwind((struct o_100030c0_v5 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2))
+#define CEnumMediaTypes_Clone_eh_unwind(a0, a1, a2) (XI_SP(a1) CEnumMediaTypes_Clone_eh_unwind((struct o_100030c0_v5 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2)))

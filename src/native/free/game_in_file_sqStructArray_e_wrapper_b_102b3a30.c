@@ -5,11 +5,12 @@
 
 void game_in_file_sqStructArray_e_wrapper_b(struct o_102b3a30_0 *param_1, struct o_102b3a30_1 *param_2, uint32_t in_eax, struct o_102b3a30_3 *in_edi, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uint32_t uVar1;
     uint32_t uVar2;
     uintptr_t puVar3;
     uintptr_t puVar4;
-    game_in_file_sqStructArray_e((uintptr_t)in_edi, in_eax, 0u, 0u, 0u, (uintptr_t)in_edi, (uint32_t)(*out_edx), 0u);
+    (XI_AT(-12) game_in_file_sqStructArray_e((uintptr_t)in_edi, in_eax, 0u, 0u, 0u, (uintptr_t)in_edi, (uint32_t)(*out_edx), 0u));
     uVar1 = (uint32_t)((uint32_t)(((int32_t)param_2->f_20) * ((int32_t)param_2->f_14)));
     puVar3 = (uintptr_t)param_2->f_24;
     puVar4 = (uintptr_t)param_1->f_24;
@@ -29,4 +30,4 @@ void game_in_file_sqStructArray_e_wrapper_b(struct o_102b3a30_0 *param_1, struct
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define game_in_file_sqStructArray_e_wrapper_b(a0, a1, a2, a3, a4, a5, a6) game_in_file_sqStructArray_e_wrapper_b((struct o_102b3a30_0 *)(uintptr_t)(a0), (struct o_102b3a30_1 *)(uintptr_t)(a1), (a2), (struct o_102b3a30_3 *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))
+#define game_in_file_sqStructArray_e_wrapper_b(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a4) game_in_file_sqStructArray_e_wrapper_b((struct o_102b3a30_0 *)(uintptr_t)(a0), (struct o_102b3a30_1 *)(uintptr_t)(a1), (a2), (struct o_102b3a30_3 *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

@@ -1,61 +1,69 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100de9a0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100de9a0 */
+#define XI_TYPED
 #include "enQueSearch2_clear_block_routine_100de9a0.h"
 #include "fn_10313f9d_10313f9d.h"
 
-uint32_t enQueSearch2_clear_block_routine(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t enQueSearch2_clear_block_routine(struct o_100de9a0_0 *arg1, struct o_100de9a0_1 *arg2, uint32_t arg3, uint32_t in_df, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    XI_ENTER
+    uint32_t eax;
     uint32_t ecx;
-    uint32_t edi;
+    uintptr_t edi;
     uint32_t edx;
     uint32_t t1;
-    uint32_t t2;
+    uintptr_t t2;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
-    uint32_t t6;
+    uintptr_t t6;
     uint32_t t7;
-    if (arg3 >= 0x400u) goto L_100de9ae;
+    if (arg3 >= 0x400u)
+    {
+        goto L_100de9ae;
+    }
     return 0xffffffffu;
-L_100de9ae: ;
-    edi = arg2;
+L_100de9ae:;
+    edi = (uintptr_t)arg2;
     eax = 0u;
     ecx = 0x100u;
-    while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)((uint32_t)eax)); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
+    while (ecx)
+    {
+        *((uint32_t *)edi) = eax;
+        edi = (uint32_t)edi + (in_df ? (-4) : 4u);
+        ecx--;
+    }
     *out_eax = eax;
     *out_ecx = ecx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (fn_10313f9d(arg1, (*out_ecx), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
+    t1 = ((XI_AT(-8) fn_10313f9d((uintptr_t)arg1, (*out_ecx), out_ecx)), 0u);
     t2 = (*out_ecx);
-    t3 = (*out_edx);
-    if ((xi_ld8(XI_PTR(unsigned char *, arg1) + (12)) & 0x10u) != 0u)
+    t3 = (uint32_t)(*out_edx);
+    if ((arg1->f_c & 0x10u) != 0u)
     {
         edx = t3;
         goto L_100de9fa;
     }
     eax = t1;
     edx = t3;
-L_100de9d5: ;
-    t4 = xi_ld32(XI_PTR(unsigned char *, arg2 + (uint32_t)(int8_t)eax * 4u + 0x200u)) + 1u;
-    xi_st32(XI_PTR(unsigned char *, arg2 + (uint32_t)(int8_t)eax * 4u + 0x200u), (uint32_t)(t4));
-    *out_eax = arg2 + (uint32_t)(int8_t)eax * 4u + 0x200u;
+L_100de9d5:;
+    t4 = arg2->a_200[(int32_t)((uint32_t)((int8_t)eax))] + 1u;
+    arg2->a_200[(int32_t)((uint32_t)((int8_t)eax))] = t4;
+    *out_eax = (uintptr_t)(&arg2->a_200[(int32_t)((uint32_t)((int8_t)eax))]);
     *out_ecx = t4;
-    pnx_esp = pnx_sp0_src - 0xcu;
-    t5 = (fn_10313f9d(arg1, (*out_ecx), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
+    t5 = ((XI_AT(-20) fn_10313f9d((uintptr_t)arg1, (*out_ecx), out_ecx)), 0u);
     t6 = (*out_ecx);
-    t7 = (*out_edx);
-    if ((xi_ld8(XI_PTR(unsigned char *, arg1) + (12)) & 0x10u) == 0u)
+    t7 = (uint32_t)(*out_edx);
+    if ((arg1->f_c & 0x10u) == 0u)
     {
         eax = t5;
         edx = t7;
         goto L_100de9d5;
     }
     edx = t7;
-L_100de9fa: ;
+L_100de9fa:;
     *out_edx = edx;
     return 1u;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define enQueSearch2_clear_block_routine(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a5) enQueSearch2_clear_block_routine((struct o_100de9a0_0 *)(uintptr_t)(a0), (struct o_100de9a0_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "equip_slot_index_from_id_10131680.h"
 
-uint32_t equip_slot_index_from_id(uint32_t arg1, uintptr_t *out_edx)
+uintptr_t equip_slot_index_from_id(uintptr_t arg1, uintptr_t *out_edx)
 {
     uint32_t eax;
     uint32_t edx;
@@ -28,4 +28,4 @@ L_1013169d:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define equip_slot_index_from_id(a0, a1) equip_slot_index_from_id((a0), (uintptr_t *)(uintptr_t)(a1))
+#define equip_slot_index_from_id(a0, a1) ((uint32_t)(uintptr_t)equip_slot_index_from_id((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1)))

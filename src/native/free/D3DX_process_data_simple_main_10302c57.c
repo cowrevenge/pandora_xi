@@ -4,6 +4,7 @@
 
 void D3DX_process_data_simple_main(uint32_t in_edx, uintptr_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t eax;
     uint32_t *ebx;
     uintptr_t edi;
@@ -13,7 +14,7 @@ void D3DX_process_data_simple_main(uint32_t in_edx, uintptr_t arg_0x4, uintptr_t
     uintptr_t t2;
     uint32_t t3;
     uint32_t t4;
-    struct o_10019030_0 *t5;
+    struct o_1000f790_v127 *t5;
     uint32_t t6;
     if (((struct o_10302c57_2 *)arg_0x4)->f_180->f_30 != 0u)
     {
@@ -27,7 +28,7 @@ void D3DX_process_data_simple_main(uint32_t in_edx, uintptr_t arg_0x4, uintptr_t
     *out_eax = (uintptr_t)((struct o_10302c57_2 *)edi)->f_184;
     *out_edx = in_edx;
     t1 = ((struct o_10302c57_2 *)edi)->f_184;
-    t2 = XI_CALL((uintptr_t)t1->f_c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(&((struct o_10302c57_v10 *)esi)->p_8));
+    t2 = XI_CALL_AT(0, (uintptr_t)t1->f_c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(&((struct o_10302c57_v10 *)esi)->p_8));
     t3 = (uint32_t)(*out_edx);
     if (t2 == 0)
     {
@@ -42,7 +43,7 @@ L_10302c83:;
     t5 = ((struct o_10302c57_v15 *)edi)->f_188;
     arg_0x4 = t4;
     *out_edx = edx;
-    XI_CALL((uintptr_t)t5->f_4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t5);
+    XI_CALL_AT(-20, (uintptr_t)t5->f_4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t5);
     t6 = (uint32_t)(*out_edx);
     if (((struct o_10302c57_v22 *)esi)->f_34 < ((uint32_t)arg_0x4))
     {
@@ -63,4 +64,4 @@ L_10302cbb:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DX_process_data_simple_main(a0, a1, a2, a3, a4) D3DX_process_data_simple_main((a0), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))
+#define D3DX_process_data_simple_main(a0, a1, a2, a3, a4) (XI_SP(a1) D3DX_process_data_simple_main((a0), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

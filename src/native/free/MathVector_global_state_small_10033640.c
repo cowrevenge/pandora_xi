@@ -5,9 +5,9 @@
 
 uint32_t MathVector_global_state_small(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    if ((g_1045b778 & 1) == 0)
+    if ((g_1045b778.f_0 & 1) == 0)
     {
-        g_1045b778 = (uint32_t)(g_1045b778 | 1);
+        g_1045b778.f_0 = (uint32_t)(g_1045b778.f_0 | 1);
         return (MathVector_Nop(), 0u);
         return 1;
     }

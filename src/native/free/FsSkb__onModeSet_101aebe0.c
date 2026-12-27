@@ -4,10 +4,10 @@
 
 uint32_t FsSkb__onModeSet(struct o_101aebe0_0 *self)
 {
-    uint32_t v = self->f_2c;
-    int32_t s = (int32_t)v;
-    uint32_t low = (((s >= 0) && (s <= 2)) || (s == 4)) ? 1u : 0u;
-    return (v & 0xFFFFFF00u) | low;
+    uintptr_t v = self->a_0[11].f_0;
+    uintptr_t s = (int32_t)v;
+    uint32_t low = ((((uint32_t)s >= 0) && ((uint32_t)s <= 2)) || (s == 4)) ? 1u : 0u;
+    return ((uint32_t)v & 0xFFFFFF00u) | low;
     return 0u;
 }
 

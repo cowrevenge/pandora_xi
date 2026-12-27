@@ -6,6 +6,7 @@
 
 void YmCameraManager_YmCameraManager_empty_vslot1(uint32_t *arg1, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t eax;
     uintptr_t ecx;
@@ -56,7 +57,7 @@ L_1001e5c0:;
         *out_eax = eax;
         *out_edx = (uintptr_t)(*((struct o_1001e5b0_v25 **)ecx));
         t5 = *((struct o_1001e5b0_v25 **)ecx);
-        t6 = XI_CALL((uintptr_t)t5->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_1001e5b0_v25 **)ecx), (uintptr_t)1u);
+        t6 = XI_CALL_AT(0, (uintptr_t)t5->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_1001e5b0_v25 **)ecx), (uintptr_t)1u);
         t7 = (*out_edx);
         g_10456d6c = 0u;
         eax = t6;
@@ -68,4 +69,4 @@ L_1001e5f4:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmCameraManager_YmCameraManager_empty_vslot1(a0, a1, a2, a3, a4) YmCameraManager_YmCameraManager_empty_vslot1((uint32_t *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))
+#define YmCameraManager_YmCameraManager_empty_vslot1(a0, a1, a2, a3, a4) (XI_SP(a2) YmCameraManager_YmCameraManager_empty_vslot1((uint32_t *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

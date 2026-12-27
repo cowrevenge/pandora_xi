@@ -4,6 +4,7 @@
 
 uint32_t CD3DXSprite_GetDevice(uint32_t pnx_entry, struct o_102e7a1a_1 *arg1, uintptr_t *arg2, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uint32_t eax;
     uintptr_t edx;
     uintptr_t t1;
@@ -34,7 +35,7 @@ E_102e7a1a:;
         *arg2 = t1;
         t2 = (uintptr_t)arg1->f_8;
         *out_edx = t1;
-        XI_CALL((uintptr_t)(*arg1->f_8)->f_4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*arg1->f_8), (uintptr_t)t2);
+        XI_CALL_AT(0, (uintptr_t)(*arg1->f_8)->f_4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*arg1->f_8), (uintptr_t)t2);
         t3 = (*out_edx);
         eax = 0u;
         edx = t3;
@@ -52,4 +53,4 @@ E_102e7a3d:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CD3DXSprite_GetDevice(a0, a1, a2, a3, a4, a5, a6) CD3DXSprite_GetDevice(((a0) == 0x102e7a22u ? 1u : (a0) == 0x102e7a29u ? 2u : (a0) == 0x102e7a3du ? 3u : 0u), (struct o_102e7a1a_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6))
+#define CD3DXSprite_GetDevice(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a5) CD3DXSprite_GetDevice(((a0) == 0x102e7a22u ? 1u : (a0) == 0x102e7a29u ? 2u : (a0) == 0x102e7a3du ? 3u : 0u), (struct o_102e7a1a_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6)))

@@ -1,56 +1,70 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10173ae0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10173ae0 */
+#define XI_TYPED
 #include "ZoneMap_FindDbgBoxMPosById_10173ae0.h"
 
-uint32_t ZoneMap_FindDbgBoxMPosById(unsigned char *self, uint32_t arg1, uint32_t arg2)
+uint32_t ZoneMap_FindDbgBoxMPosById(uintptr_t self, struct o_1000d950_0 *arg1, uint32_t arg2)
 {
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edi;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edi;
     uint32_t edx;
-    uint32_t esi;
+    uintptr_t esi;
     uint32_t t1;
     uint32_t t2;
-
-    if ((XI_GLOBAL(uint32_t, 0x10621a08u)) == 0u) goto L_10173b20;
-    edi = (XI_GLOBAL(uint32_t, 0x10621a08u));
-    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
-L_10173af1: ;
-    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, edi) + (8)) <= 0) goto L_10173b1a;
-    eax = xi_ld32(XI_PTR(unsigned char *, edi) + (4)) + 0x40u;
-    edx = 0u;
-    esi = xi_ld32(XI_PTR(unsigned char *, edi) + (8));
-L_10173b00: ;
-    if (xi_ld8(XI_PTR(unsigned char *, eax) + (36)) == 0x4du)
+    if (g_10621a08 == 0)
     {
-        ecx = (ecx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, eax) + (36));
+        goto L_10173b20;
+    }
+    edi = g_10621a08;
+    ecx = self;
+L_10173af1:;
+    if (((int32_t)((struct o_10173ae0_v0 *)edi)->f_8) <= 0)
+    {
+        goto L_10173b1a;
+    }
+    eax = (uint32_t)((struct o_10173ae0_v0 *)edi)->f_4 + 0x40u;
+    edx = 0u;
+    esi = ((struct o_10173ae0_v0 *)edi)->f_8;
+L_10173b00:;
+    if (((struct o_10173ae0_v3 *)eax)->f_24 == 0x4du)
+    {
+        ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_10173ae0_v3 *)eax)->f_24;
         goto L_10173b0d;
     }
-    ecx = (ecx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, eax) + (36));
-    if ((uint8_t)ecx != 0x6du) goto L_10173b12;
-L_10173b0d: ;
-    if (xi_ld32(XI_PTR(unsigned char *, eax) + (44)) == arg2) goto L_10173b28;
-L_10173b12: ;
-    if ((int32_t)(edx + 1u) < (int32_t)esi)
+    ecx = ((uint32_t)ecx & 0xffffff00u) | ((struct o_10173ae0_v3 *)eax)->f_24;
+    if (((uint8_t)ecx) != 0x6du)
     {
-        eax = eax + 0x40u;
+        goto L_10173b12;
+    }
+L_10173b0d:;
+    if (((struct o_10173ae0_v3 *)eax)->f_2c == arg2)
+    {
+        goto L_10173b28;
+    }
+L_10173b12:;
+    if (((int32_t)(edx + 1u)) < ((int32_t)esi))
+    {
+        eax = (uintptr_t)((((struct o_10173ae0_v3 *)eax) + (1)));
         edx = edx + 1u;
         goto L_10173b00;
     }
-L_10173b1a: ;
-    if (xi_ld32(XI_PTR(unsigned char *, edi) + (0)) != 0u)
+L_10173b1a:;
+    if (((struct o_10173ae0_v0 *)edi)->f_0 != 0)
     {
-        edi = xi_ld32(XI_PTR(unsigned char *, edi) + (0));
+        edi = (uintptr_t)((struct o_10173ae0_v0 *)edi)->f_0;
         goto L_10173af1;
     }
-L_10173b20: ;
+L_10173b20:;
     return 0u;
-L_10173b28: ;
-    xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, eax) + (0))));
-    t1 = xi_ld32(XI_PTR(unsigned char *, eax) + (4));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (4), (uint32_t)(t1));
-    t2 = xi_ld32(XI_PTR(unsigned char *, eax) + (8));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (8), (uint32_t)(t2));
+L_10173b28:;
+    arg1->f_0 = ((struct o_10173ae0_v3 *)eax)->f_0;
+    t1 = ((struct o_10173ae0_v3 *)eax)->f_4;
+    arg1->f_4 = t1;
+    t2 = ((struct o_10173ae0_v3 *)eax)->f_8;
+    arg1->f_8 = t2;
     return 1u;
-    return eax;
+    return (uint32_t)eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define ZoneMap_FindDbgBoxMPosById(a0, a1, a2) ZoneMap_FindDbgBoxMPosById((uintptr_t)(uintptr_t)(a0), (struct o_1000d950_0 *)(uintptr_t)(a1), (a2))

@@ -5,8 +5,8 @@
 uint32_t DmsgText_Align4(uint32_t param, uintptr_t *out_edx)
 {
     uint32_t eax = param + 3u;
-    uint32_t edx = (eax & 0x80000000u) ? 3u : 0u;
-    eax += edx;
+    uintptr_t edx = (eax & 0x80000000u) ? 3u : 0u;
+    eax += (uint32_t)edx;
     if (eax & 0x80000000u)
     {
         uint32_t mag = (uint32_t)(0u - eax);

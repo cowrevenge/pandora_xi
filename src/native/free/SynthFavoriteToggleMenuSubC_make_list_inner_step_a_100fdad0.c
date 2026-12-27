@@ -1,82 +1,130 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100fdad0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100fdad0 */
+#define XI_TYPED
 #include "SynthFavoriteToggleMenuSubC_make_list_inner_step_a_100fdad0.h"
 #include "SynthFavoriteToggleMenuSubC_make_list_inner_step_a_inner_step_100fda90.h"
 
-uint32_t SynthFavoriteToggleMenuSubC_make_list_inner_step_a(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_esi)
+uint32_t SynthFavoriteToggleMenuSubC_make_list_inner_step_a(uint32_t pnx_entry, struct o_10003710_v50 *arg1, uint32_t *arg2, uintptr_t arg3, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_esi)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
-uint32_t eax;
-    uint32_t ecx;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#else
+    uint32_t l_4;
+#endif
+    uintptr_t eax;
+    uintptr_t ecx;
     uint32_t t1;
     uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    ;
+    uintptr_t t3;
+    uintptr_t t4;
     switch (pnx_entry)
     {
-    case 0x100fdae1u: ecx = (*out_ecx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100fdae1;
-    case 0x100fdafdu: eax = (*out_eax); ecx = (*out_ecx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100fdafd;
-    case 0x100fdb01u: ecx = (*out_ecx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100fdb01;
-    case 0x100fdb08u: ecx = (*out_ecx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100fdb08;
-    case 0x100fdb17u: eax = (*out_eax); ecx = (*out_ecx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100fdb17;
-    case 0x100fdb1cu: eax = (*out_eax); ecx = (*out_ecx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100fdb1c;
-    case 0x100fdb35u: eax = (*out_eax); ecx = (*out_ecx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100fdb35;
-    case 0x100fdb39u: eax = (*out_eax); ecx = (*out_ecx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_100fdb39;
-    default: break;
+        case 1:
+            ecx = (*out_ecx);
+            in_esi = l_4;
+            *out_esi = l_4;
+            goto E_100fdae1;
+        case 2:
+            eax = (*out_eax);
+            ecx = (*out_ecx);
+            in_esi = l_4;
+            *out_esi = l_4;
+            goto E_100fdafd;
+        case 3:
+            ecx = (*out_ecx);
+            in_esi = l_4;
+            *out_esi = l_4;
+            goto E_100fdb01;
+        case 4:
+            ecx = (*out_ecx);
+            in_esi = l_4;
+            *out_esi = l_4;
+            goto E_100fdb08;
+        case 5:
+            eax = (*out_eax);
+            ecx = (*out_ecx);
+            in_esi = l_4;
+            *out_esi = l_4;
+            goto E_100fdb17;
+        case 6:
+            eax = (*out_eax);
+            ecx = (*out_ecx);
+            in_esi = l_4;
+            *out_esi = l_4;
+            goto E_100fdb1c;
+        case 7:
+            eax = (*out_eax);
+            ecx = (*out_ecx);
+            in_esi = l_4;
+            *out_esi = l_4;
+            goto E_100fdb35;
+        case 8:
+            eax = (*out_eax);
+            ecx = (*out_ecx);
+            in_esi = l_4;
+            *out_esi = l_4;
+            goto E_100fdb39;
+        default:
+            break;
     }
-E_100fdad0:
-    if ((int32_t)(uint16_t)arg3 >= 768) goto L_100fdb01;
-E_100fdae1:
+E_100fdad0:;
+    if (((int32_t)((uint16_t)arg3)) >= 768)
+    {
+        goto L_100fdb01;
+    }
+E_100fdae1:;
     t1 = xi_divs((uint16_t)arg3, 3u);
     t2 = xi_mods((uint16_t)arg3, 3u);
     *out_eax = t1;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t3 = SynthFavoriteToggleMenuSubC_make_list_inner_step_a_inner_step(0u, arg1, t1, ecx);
-    if ((int32_t)t3 <= (int32_t)t2)
+    t3 = SynthFavoriteToggleMenuSubC_make_list_inner_step_a_inner_step(0u, (uint32_t *)arg1, t1, ecx);
+    if (((int32_t)t3) <= ((int32_t)t2))
     {
         eax = t3;
         goto L_100fdb39;
     }
     eax = t3;
-E_100fdafd:
+E_100fdafd:;
     *out_esi = in_esi;
-    return (eax & 0xffffff00u) | 1u;
-L_100fdb01: ;
-E_100fdb01:
-    if ((int32_t)(uint16_t)arg3 >= 864)
+    return ((uint32_t)eax & 0xffffff00u) | 1u;
+L_100fdb01:;
+E_100fdb01:;
+    if (((int32_t)((uint16_t)arg3)) >= 864)
     {
         eax = (uint16_t)arg3;
         goto L_100fdb39;
     }
-E_100fdb08:
-    t4 = (uint16_t)arg3 - 0x300u;
-    if ((int32_t)(t4 & 0x8000001fu) >= 0)
+E_100fdb08:;
+    t4 = ((uint16_t)arg3) - 0x300u;
+    if (((int32_t)((uint32_t)t4 & 0x8000001fu)) >= 0)
     {
         eax = t4;
-        ecx = t4 & 0x8000001fu;
+        ecx = (uint32_t)t4 & 0x8000001fu;
     }
     else
     {
         eax = t4;
-        ecx = t4 & 0x8000001fu;
-E_100fdb17:
-        ecx = (ecx - 1u | 0xffffffe0u) + 1u;
+        ecx = (uint32_t)t4 & 0x8000001fu;
+    E_100fdb17:;
+        ecx = (((uint32_t)ecx - 1u) | 0xffffffe0u) + 1u;
     }
-E_100fdb1c:
-    if ((xi_ld32(XI_PTR(unsigned char *, arg2 + (uint32_t)((int32_t)(eax + ((uint32_t)((int32_t)eax >> 0x1fu) & 0x1fu)) >> 5u) * 4u)) & 1u << (ecx & 0x1fu)) == 0u)
+E_100fdb1c:;
+    if ((arg2[(int32_t)((uint32_t)(((int32_t)((uint32_t)eax + (((uint32_t)(((int32_t)eax) >> 0x1fu)) & 0x1fu))) >> 5u))] & (1u << ((uint32_t)ecx & 0x1fu))) == 0u)
     {
-        eax = (uint32_t)((int32_t)(eax + ((uint32_t)((int32_t)eax >> 0x1fu) & 0x1fu)) >> 5u);
+        eax = (uint32_t)(((int32_t)((uint32_t)eax + (((uint32_t)(((int32_t)eax) >> 0x1fu)) & 0x1fu))) >> 5u);
         goto L_100fdb39;
     }
-    eax = (uint32_t)((int32_t)(eax + ((uint32_t)((int32_t)eax >> 0x1fu) & 0x1fu)) >> 5u);
-E_100fdb35:
+    eax = (uint32_t)(((int32_t)((uint32_t)eax + (((uint32_t)(((int32_t)eax) >> 0x1fu)) & 0x1fu))) >> 5u);
+E_100fdb35:;
     *out_esi = in_esi;
-    return (eax & 0xffffff00u) | 1u;
-L_100fdb39: ;
-E_100fdb39:
+    return ((uint32_t)eax & 0xffffff00u) | 1u;
+L_100fdb39:;
+E_100fdb39:;
     *out_esi = in_esi;
-    return eax & 0xffffff00u;
-    return eax;
+    return (uint32_t)eax & 0xffffff00u;
+    return (uint32_t)eax;
 }
+
+#undef l_4
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define SynthFavoriteToggleMenuSubC_make_list_inner_step_a(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a5) SynthFavoriteToggleMenuSubC_make_list_inner_step_a(((a0) == 0x100fdae1u ? 1u : (a0) == 0x100fdafdu ? 2u : (a0) == 0x100fdb01u ? 3u : (a0) == 0x100fdb08u ? 4u : (a0) == 0x100fdb17u ? 5u : (a0) == 0x100fdb1cu ? 6u : (a0) == 0x100fdb35u ? 7u : (a0) == 0x100fdb39u ? 8u : 0u), (struct o_10003710_v50 *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

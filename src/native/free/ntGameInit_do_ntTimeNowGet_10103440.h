@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t ntGameInit_do_ntTimeNowGet(void *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uint32_t *out_edx);
+uint32_t ntGameInit_do_ntTimeNowGet(void *self, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define ntGameInit_do_ntTimeNowGet(a0, a1, a2, a3, a4, a5) ntGameInit_do_ntTimeNowGet((void *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (a5))
+#define ntGameInit_do_ntTimeNowGet(a0, a1, a2, a3, a4, a5) (XI_SP(a2) ntGameInit_do_ntTimeNowGet((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
 #endif

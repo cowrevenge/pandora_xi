@@ -1,31 +1,33 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102bfd29.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102bfd29 */
+#define XI_TYPED
 #include "png_do_chop_102bfd29.h"
 
-void png_do_chop(uint32_t param_1, uint32_t param_2, uint32_t *out_eax)
+void png_do_chop(struct o_102bfd29_0 *param_1, uintptr_t param_2, uintptr_t *out_eax)
 {
-*out_eax = param_1;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    uint32_t puVar2;
-    if (xi_ld8(XI_PTR(unsigned char *, param_1) + (9)) == '\x10') {
-        iVar1 = (uint32_t)xi_ld8(XI_PTR(unsigned char *, param_1) + (10)) * xi_ld32(XI_PTR(unsigned char *, param_1) + (0));
-        if (iVar1 != 0) {
-          puVar2 = param_2;
-          do {
-            xi_st8(XI_PTR(unsigned char *, puVar2) + (0), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, param_2) + (0))));
-            param_2 = param_2 + 2;
-            puVar2 = puVar2 + 1;
-            iVar1 = iVar1 + -1;
-          } while (iVar1 != 0);
+    *out_eax = (uintptr_t)param_1;
+    uint32_t iVar1;
+    uintptr_t puVar2;
+    if (param_1->f_9 == '\x10')
+    {
+        iVar1 = ((uint32_t)param_1->f_a) * param_1->f_0;
+        if (iVar1 != 0)
+        {
+            puVar2 = (uintptr_t)((struct x_menu_conf1 *)param_2);
+            do
+            {
+                *((uint8_t *)puVar2) = (uint8_t)((struct o_10138910_v1 *)param_2)->f_0;
+                param_2 = (uintptr_t)((((struct o_10138910_v1 *)param_2) + (1)));
+                puVar2 = (uintptr_t)(((uint8_t *)puVar2) + (1));
+                iVar1 = iVar1 + (-1);
+            }
+            while (iVar1 != 0);
         }
-        xi_st8(XI_PTR(unsigned char *, param_1) + (9), (uint8_t)(8));
-        xi_st8(XI_PTR(unsigned char *, param_1) + (11), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, param_1) + (10)) << 3));
-        xi_st32(XI_PTR(unsigned char *, param_1) + (4), (uint32_t)((uint32_t)xi_ld8(XI_PTR(unsigned char *, param_1) + (10)) * xi_ld32(XI_PTR(unsigned char *, param_1) + (0))));
-      }
-      return;
-/* COW_LIFTED END */
+        param_1->f_9 = (uint8_t)8;
+        param_1->f_b = (uint8_t)(param_1->f_a << 3);
+        param_1->f_4 = (uint32_t)(((uint32_t)param_1->f_a) * param_1->f_0);
+    }
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define png_do_chop(a0, a1, a2) png_do_chop((struct o_102bfd29_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

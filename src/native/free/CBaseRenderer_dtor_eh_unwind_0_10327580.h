@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void CBaseRenderer_dtor_eh_unwind_0(uint32_t in_eax, struct o_10327550_1 *in_esi, uintptr_t *in_fs_base, uintptr_t *out_ecx, uintptr_t *out_edx);
+void CBaseRenderer_dtor_eh_unwind_0(uint32_t in_eax, uintptr_t in_esi, uintptr_t in_fs_base, uintptr_t *out_ecx, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define CBaseRenderer_dtor_eh_unwind_0(a0, a1, a2, a3, a4, a5) CBaseRenderer_dtor_eh_unwind_0((a0), (struct o_10327550_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))
+#define CBaseRenderer_dtor_eh_unwind_0(a0, a1, a2, a3, a4, a5) (XI_SP(a3) CBaseRenderer_dtor_eh_unwind_0((a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
 #endif

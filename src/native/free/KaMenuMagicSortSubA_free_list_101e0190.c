@@ -1,34 +1,35 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101e0190.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101e0190 */
+#define XI_TYPED
 #include "KaMenuMagicSortSubA_free_list_101e0190.h"
 #include "operator_delete_10311bf0.h"
 
-void KaMenuMagicSortSubA_free_list(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+void KaMenuMagicSortSubA_free_list(struct o_10107670_0 *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    XI_ENTER
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t eax;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
-    if (xi_ld32(self + (12)) == 0u)
+    if (self->f_c == 0)
     {
-        eax = xi_ld32(self + (12));
+        eax = self->f_c;
         edx = in_edx;
     }
     else
     {
-        eax = xi_ld32(self + (12));
+        eax = self->f_c;
         *out_eax = eax;
         *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t1 = operator_delete(eax, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx);
-        t2 = (*out_edx);
-        xi_st32(self + (12), (uint32_t)(0u));
+        t1 = (uint32_t)(XI_AT(-8) operator_delete(eax, out_eax, &pnx_callee_ecx));
+        t2 = (uint32_t)(*out_edx);
+        self->f_c = 0u;
         eax = t1;
         edx = t2;
     }
     *out_edx = edx;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define KaMenuMagicSortSubA_free_list(a0, a1, a2, a3, a4) (XI_SP(a2) KaMenuMagicSortSubA_free_list((struct o_10107670_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

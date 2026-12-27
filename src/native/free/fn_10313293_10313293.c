@@ -3,7 +3,7 @@
 #include "fn_10313293_10313293.h"
 #include "free_unlock_1031d077_1031d077.h"
 
-uint32_t fn_10313293(struct o_100e7740_0 *ebp, uint32_t ebx, uint32_t edi, uint32_t esi, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_esi)
+uint32_t fn_10313293(struct o_100057d0_v233 *ebp, uint32_t ebx, uint32_t edi, uint32_t esi, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_esi)
 {
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_edx = 0u;
@@ -16,4 +16,4 @@ uint32_t fn_10313293(struct o_100e7740_0 *ebp, uint32_t ebx, uint32_t edi, uint3
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define fn_10313293(a0, a1, a2, a3, a4, a5, a6) fn_10313293((struct o_100e7740_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))
+#define fn_10313293(a0, a1, a2, a3, a4, a5, a6) fn_10313293((struct o_100057d0_v233 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))

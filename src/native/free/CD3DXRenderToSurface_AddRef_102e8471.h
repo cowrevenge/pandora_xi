@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t CD3DXRenderToSurface_AddRef(struct o_1003c740_0 *arg1);
+uint32_t CD3DXRenderToSurface_AddRef(struct o_100493f0_v7 *arg1);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define CD3DXRenderToSurface_AddRef(a0) CD3DXRenderToSurface_AddRef((struct o_1003c740_0 *)(uintptr_t)(a0))
+#define CD3DXRenderToSurface_AddRef(a0) CD3DXRenderToSurface_AddRef((struct o_100493f0_v7 *)(uintptr_t)(a0))
 #endif

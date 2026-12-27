@@ -9,8 +9,9 @@
 #else
 extern uintptr_t gcZoneSendQueSearch(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #endif
-uint32_t send_0x03D_black_edit(struct o_10003710_v50 *arg1, uint32_t arg2, uint32_t in_df, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uint32_t send_0x03D_black_edit(uintptr_t *arg1, uint32_t arg2, uint32_t in_df, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t eax;
     uint32_t ecx;
     uintptr_t edi;
@@ -36,17 +37,19 @@ L_100e0c45:;
     ecx = 5u;
     while (ecx)
     {
-        *((uint32_t *)edi) = *((uint32_t *)esi);
+        *((uintptr_t *)edi) = *((uintptr_t *)esi);
         esi = (uint32_t)esi + (in_df ? (-4) : 4u);
         edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
     }
     ((struct o_100e0c30_v10 *)eax)->f_18 = (uint8_t)((uint8_t)arg2);
     *out_eax = eax;
-    t3 = XI_CALL((uintptr_t)c_100fc4d0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)eax, (uintptr_t)0x1cu, (uintptr_t)0u);
+    t3 = XI_CALL_AT(0, (uintptr_t)c_100fc4d0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)eax, (uintptr_t)0x1cu, (uintptr_t)0u);
     return ((uint32_t)t3 & 0xffffff00u) | 1u;
     return (uint32_t)eax;
 }
 
+#undef gcZoneSendQueSearch
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define send_0x03D_black_edit(a0, a1, a2, a3, a4, a5, a6, a7) send_0x03D_black_edit((struct o_10003710_v50 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))
+#define send_0x03D_black_edit(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a4) send_0x03D_black_edit((uintptr_t *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

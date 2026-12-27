@@ -1,35 +1,22 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101b45e0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101b45e0 */
+#define XI_TYPED
 #include "FsCandidateItem_ctor_101b45e0.h"
 
-void FsCandidateItem_ctor(uint32_t *param_1)
+void FsCandidateItem_ctor(struct o_101b45e0_0 *param_1)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *(uint8_t *)((char *)(param_1) + 12u) = (uint8_t)(0);
-;
-      *(uint8_t *)((char *)(param_1) + 13u) = (uint8_t)(0);
-;
-      *(uint8_t *)((char *)(param_1) + 14u) = (uint8_t)(0);
-;
-      *(uint8_t *)((char *)(param_1) + 15u) = (uint8_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0x103379c0u);
-;
-      *(uint32_t *)((char *)(param_1) + 4u) = (uint32_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 8u) = (uint32_t)(0);
-;
-      *(uint8_t *)((char *)(param_1) + 12u) = (uint8_t)(0);
-;
-      *(uint8_t *)((char *)(param_1) + 13u) = (uint8_t)(0);
-;
-      *(uint8_t *)((char *)(param_1) + 14u) = (uint8_t)(0);
-;
-      *(uint8_t *)((char *)(param_1) + 15u) = (uint8_t)(0);
-;
-      return;
-/* COW_LIFTED END */
+    param_1->f_c = (uint8_t)0;
+    param_1->f_d = (uint8_t)0;
+    param_1->f_e = (uint8_t)0;
+    param_1->f_f = (uint8_t)0;
+    param_1->f_0 = (uintptr_t)c_103379c0;
+    param_1->f_4 = 0;
+    param_1->f_8 = 0;
+    param_1->f_c = (uint8_t)0;
+    param_1->f_d = (uint8_t)0;
+    param_1->f_e = (uint8_t)0;
+    param_1->f_f = (uint8_t)0;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsCandidateItem_ctor(a0) FsCandidateItem_ctor((struct o_101b45e0_0 *)(uintptr_t)(a0))

@@ -13,7 +13,7 @@ void diary_get_entry_wrapper(uintptr_t param_1, uintptr_t *out_eax, uintptr_t *o
 {
     *out_eax = param_1;
     struct o_101ccd90_v4 *iVar1;
-    iVar1 = (diary_get_entry((*out_ecx), (*out_eax), out_eax), ((struct o_101ccd90_v4 *)(*out_eax)));
+    iVar1 = (diary_get_entry((uintptr_t)((struct o_101cccf0_0 *)(*out_ecx)), (*out_eax), out_eax), ((struct o_101ccd90_v4 *)(*out_eax)));
     if (iVar1 == 0)
     {
         *out_eax = 1;
@@ -23,6 +23,8 @@ void diary_get_entry_wrapper(uintptr_t param_1, uintptr_t *out_eax, uintptr_t *o
     *out_eax = 0;
     return;
 }
+
+#undef diary_get_entry
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define diary_get_entry_wrapper(a0, a1, a2, a3) diary_get_entry_wrapper((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

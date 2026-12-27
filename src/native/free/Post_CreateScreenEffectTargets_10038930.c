@@ -1,80 +1,100 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10038930.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10038930 */
+#define XI_TYPED
 #include "Post_CreateScreenEffectTargets_10038930.h"
-#include "KO_MapLocation_fn_1000a6e0_1000a6e0.h"
 
-void Post_CreateScreenEffectTargets(uint32_t pnx_entry, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+/* not converted yet: KO_MapLocation_fn_1000a6e0 */
+#ifdef XI_JUDGE32
+#include "KO_MapLocation_fn_1000a6e0_1000a6e0.h"
+#ifdef XI_STACK
+#define KO_MapLocation_fn_1000a6e0(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11, a12, a13, a14, a15, a16, ...) ((uintptr_t)(uint32_t)(KO_MapLocation_fn_1000a6e0)((struct KO_MapLocation *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)xi_up(xi_my + (sp), (uint32_t[]){__VA_ARGS__}, sizeof((uint32_t[]){__VA_ARGS__}) / 4), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16)))
+#else
+#define KO_MapLocation_fn_1000a6e0(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11, a12, a13, a14, a15, a16, ...) ((uintptr_t)(uint32_t)(KO_MapLocation_fn_1000a6e0)((struct KO_MapLocation *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16)))
+#endif
+#else
+extern uintptr_t KO_MapLocation_fn_1000a6e0(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
+#define KO_MapLocation_fn_1000a6e0(sp, ...) (KO_MapLocation_fn_1000a6e0)(__VA_ARGS__)
+#endif
+void Post_CreateScreenEffectTargets(uint32_t pnx_entry, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ebp = 0u;
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-uint32_t eax;
+    XI_ENTER
+    uintptr_t pnx_callee_ebp = 0u;
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t eax;
     uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
+    uintptr_t t1;
+    struct o_100030c0_v5 **t2;
     uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
+    struct o_10025260_v32 **t4;
+    uintptr_t t5;
     uint32_t t6;
-    uint32_t t7;
-    ;
+    struct o_100030c0_v5 **t7;
     switch (pnx_entry)
     {
-    case 0x10038969u: eax = (*out_eax); edx = (*out_edx); goto E_10038969;
-    case 0x10038977u: eax = (*out_eax); edx = (*out_edx); goto E_10038977;
-    case 0x1003897du: eax = (*out_eax); edx = (*out_edx); goto E_1003897d;
-    case 0x100389a1u: eax = (*out_eax); edx = (*out_edx); goto E_100389a1;
-    default: break;
+        case 1:
+            eax = (uintptr_t)((struct o_10025260_v32 **)(*out_eax));
+            edx = (uint32_t)(*out_edx);
+            goto E_10038969;
+        case 2:
+            eax = (uintptr_t)((struct o_10025260_v32 **)(*out_eax));
+            edx = (uint32_t)(*out_edx);
+            goto E_10038977;
+        case 3:
+            eax = (uintptr_t)((struct o_10025260_v32 **)(*out_eax));
+            edx = (uint32_t)(*out_edx);
+            goto E_1003897d;
+        case 4:
+            eax = (uintptr_t)((struct o_10025260_v32 **)(*out_eax));
+            edx = (uint32_t)(*out_edx);
+            goto E_100389a1;
+        default:
+            break;
     }
-E_10038930:
-    t1 = (XI_GLOBAL(uint32_t, 0x1045666cu));
-    XI_GLOBAL(uint32_t, 0x1047b960u) = (uint32_t)(0u);
-;
+E_10038930:;
+    t1 = g_1045666c;
+    g_1047b960 = 0;
     *out_edx = in_edx;
-    t2 = KO_MapLocation_fn_1000a6e0(XI_CAST(struct KO_MapLocation *, t1), 0x100u, 0x100u, 0x1047b960u, 1u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
-    t3 = (*out_edx);
-    XI_GLOBAL(uint32_t, 0x1047b958u) = (uint32_t)(t2);
-;
-    if (xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104566e8u))) + (24)) == 0u)
+    t2 = ((struct o_100030c0_v5 **)KO_MapLocation_fn_1000a6e0(-24, t1, 0x100u, 0x100u, (uintptr_t)(&g_1047b960), 1u, 0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)(&g_1047b960), 1u, 0u, 0x100u, 0x100u));
+    t3 = (uint32_t)(*out_edx);
+    g_1047b958 = (uintptr_t)t2;
+    if (((struct o_1000d670_v0 *)g_104566e8)->f_18 == 0)
     {
-        eax = (XI_GLOBAL(uint32_t, 0x104566e8u));
+        eax = g_104566e8;
         goto L_100389a1;
     }
     edx = t3;
-E_10038969:
-    t4 = (XI_GLOBAL(uint32_t, 0x10456d5cu));
-    XI_GLOBAL(uint32_t, 0x1047b964u) = (uint32_t)(t4);
-;
-    if (t4 == 0u)
+E_10038969:;
+    t4 = g_10456d5c;
+    g_1047b964 = t4;
+    if (t4 == 0)
     {
-        eax = t4;
+        eax = (uintptr_t)t4;
     }
     else
     {
-        eax = t4;
-E_10038977:
-        *out_eax = eax;
+        eax = (uintptr_t)t4;
+    E_10038977:;
+        *out_eax = (uintptr_t)((struct o_10025260_v32 **)eax);
         *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t5 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax) + (0))) + (4))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, eax) + (0))), (uint32_t)(uintptr_t)(eax));
-        t6 = (*out_edx);
+        t5 = XI_CALL_AT(0, (uintptr_t)(*((struct o_10025260_v32 **)eax))->f_4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*((struct o_10025260_v32 **)eax)), (uintptr_t)((struct o_10025260_v32 **)eax));
+        t6 = (uint32_t)(*out_edx);
         eax = t5;
         edx = t6;
     }
-E_1003897d:
+E_1003897d:;
     *out_eax = eax;
-    pnx_esp = pnx_sp0_src - 0x0u;
-    t7 = KO_MapLocation_fn_1000a6e0(XI_CAST(struct KO_MapLocation *, (XI_GLOBAL(uint32_t, 0x1045666cu))), 0x100u, 0x100u, 0x1047b964u, 1u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
-    XI_GLOBAL(uint32_t, 0x1047b95cu) = (uint32_t)(t7);
-;
+    t7 = ((struct o_100030c0_v5 **)KO_MapLocation_fn_1000a6e0(-24, g_1045666c, 0x100u, 0x100u, (uintptr_t)(&g_1047b964), 1u, 0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)(&g_1047b964), 1u, 0u, 0x100u, 0x100u));
+    g_1047b95c = t7;
     return;
-L_100389a1: ;
-E_100389a1:
-    XI_GLOBAL(uint32_t, 0x1047b95cu) = (uint32_t)(0u);
-;
-    XI_GLOBAL(uint32_t, 0x1047b964u) = (uint32_t)(0u);
-;
+L_100389a1:;
+E_100389a1:;
+    g_1047b95c = 0;
+    g_1047b964 = 0;
     return;
 }
+
+#undef KO_MapLocation_fn_1000a6e0
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define Post_CreateScreenEffectTargets(a0, a1, a2, a3, a4) (XI_SP(a2) Post_CreateScreenEffectTargets(((a0) == 0x10038969u ? 1u : (a0) == 0x10038977u ? 2u : (a0) == 0x1003897du ? 3u : (a0) == 0x100389a1u ? 4u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

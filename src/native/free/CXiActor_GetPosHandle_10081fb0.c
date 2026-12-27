@@ -4,13 +4,13 @@
 
 uint32_t CXiActor_GetPosHandle(struct o_10081fb0_0 *self, uint32_t eax, uint32_t ecx)
 {
-    uint32_t v = self->f_88;
-    if ((v & 1u) == 0u)
+    uintptr_t v = self->a_34[21].f_0;
+    if (((uint32_t)v & 1u) == 0u)
     {
-        self->f_88 = (uint32_t)((v & 0xFFFFFF00u) | ((v & 0xFFu) | 1u));
-        return (v & 0xFFFFFF00u) | 1u;
+        self->a_34[21].f_0 = (uint32_t)(((uint32_t)v & 0xFFFFFF00u) | (((uint32_t)v & 0xFFu) | 1u));
+        return ((uint32_t)v & 0xFFFFFF00u) | 1u;
     }
-    return v & 0xFFFFFF00u;
+    return (uint32_t)v & 0xFFFFFF00u;
     return 0u;
 }
 

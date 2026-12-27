@@ -2,18 +2,19 @@
 #define XI_TYPED
 #include "CBaseRenderer_SetRepaintStatus_1025f6d0.h"
 
-void CBaseRenderer_SetRepaintStatus(struct o_1025f6d0_0 *self, uint32_t arg1, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+void CBaseRenderer_SetRepaintStatus(struct o_1025f6d0_0 *self, uintptr_t arg1, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t t1;
     uintptr_t t2;
     *out_edx = in_edx;
-    XI_CALL((uintptr_t)g_1032918c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)(&self->p_94));
+    XI_CALL_AT(0, (uintptr_t)g_1032918c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)(&self->f_94));
     t1 = (*out_ecx);
     t2 = (*out_edx);
     self->f_b0 = arg1;
-    XI_CALL((uintptr_t)g_10329188, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t1, (uintptr_t)(&self->p_94));
+    XI_CALL_AT(0, (uintptr_t)g_10329188, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t1, (uintptr_t)(&self->f_94));
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CBaseRenderer_SetRepaintStatus(a0, a1, a2, a3, a4, a5) CBaseRenderer_SetRepaintStatus((struct o_1025f6d0_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))
+#define CBaseRenderer_SetRepaintStatus(a0, a1, a2, a3, a4, a5) (XI_SP(a3) CBaseRenderer_SetRepaintStatus((struct o_1025f6d0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

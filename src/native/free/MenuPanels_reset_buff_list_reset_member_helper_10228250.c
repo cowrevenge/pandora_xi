@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "MenuPanels_reset_buff_list_reset_member_helper_10228250.h"
 
-void MenuPanels_reset_buff_list_reset_member_helper(struct o_1021bc80_0 *param_1)
+void MenuPanels_reset_buff_list_reset_member_helper(struct o_101e0c10_0 *param_1)
 {
     param_1->f_4 = (uint8_t)1;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define MenuPanels_reset_buff_list_reset_member_helper(a0) MenuPanels_reset_buff_list_reset_member_helper((struct o_1021bc80_0 *)(uintptr_t)(a0))
+#define MenuPanels_reset_buff_list_reset_member_helper(a0) MenuPanels_reset_buff_list_reset_member_helper((struct o_101e0c10_0 *)(uintptr_t)(a0))

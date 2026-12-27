@@ -1,42 +1,51 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10061bf0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10061bf0 */
+#define XI_TYPED
 #include "LockColorDriveTaskSubB_kill_self_on_attachment_delete_10061bf0.h"
 
-uint32_t LockColorDriveTaskSubB_kill_self_on_attachment_delete(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t LockColorDriveTaskSubB_kill_self_on_attachment_delete(uint32_t pnx_entry, uintptr_t self, uintptr_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    XI_ENTER
+    uintptr_t eax;
     uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
+    struct o_10001cc0_1 *t1;
+    uintptr_t t2;
     uint32_t t3;
-    ;
     switch (pnx_entry)
     {
-    case 0x10061bf7u: eax = (*out_eax); in_edx = (*out_edx); self = XI_CAST(unsigned char *, (*out_ecx) - 0xffffffccu); goto E_10061bf7;
-    case 0x10061bfeu: eax = (*out_eax); edx = (*out_edx); goto E_10061bfe;
-    default: break;
+        case 1:
+            eax = (*out_eax);
+            in_edx = (uint32_t)(*out_edx);
+            self = ((uint32_t)(*out_ecx)) - 0xffffffccu;
+            goto E_10061bf7;
+        case 2:
+            eax = (*out_eax);
+            edx = (uint32_t)(*out_edx);
+            goto E_10061bfe;
+        default:
+            break;
     }
-E_10061bf0:
-    if ((uint32_t)(uintptr_t)(self) == 0x34u)
+E_10061bf0:;
+    if (self == 0x34u)
     {
         eax = in_eax;
         edx = in_edx;
     }
     else
     {
-E_10061bf7:
-        *out_eax = xi_ld32(self + (-52));
+    E_10061bf7:;
+        *out_eax = (uintptr_t)((struct o_10001cc0_1 **)self)[-13];
         *out_edx = in_edx;
-        t1 = xi_ld32(self + (-52));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (uint32_t)(uintptr_t)(pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (24))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) - 0x34u)), 1u));
-        t3 = (*out_edx);
+        t1 = ((struct o_10001cc0_1 **)self)[-13];
+        t2 = XI_CALL_AT(0, (uintptr_t)t1->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(self - 0x34u), (uintptr_t)1u);
+        t3 = (uint32_t)(*out_edx);
         eax = t2;
         edx = t3;
     }
-E_10061bfe:
+E_10061bfe:;
     *out_edx = edx;
-    return (eax & 0xffffff00u) | 1u;
-    return eax;
+    return ((uint32_t)eax & 0xffffff00u) | 1u;
+    return (uint32_t)eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define LockColorDriveTaskSubB_kill_self_on_attachment_delete(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a4) LockColorDriveTaskSubB_kill_self_on_attachment_delete(((a0) == 0x10061bf7u ? 1u : (a0) == 0x10061bfeu ? 2u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void YmCombineWeather_FindKind5B(uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, struct o_1018aac0_3 *in_esi, uintptr_t *out_ecx, uintptr_t *out_edx);
+void YmCombineWeather_FindKind5B(uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define YmCombineWeather_FindKind5B(a0, a1, a2, a3, a4, a5, a6) YmCombineWeather_FindKind5B((a0), (a1), (a2), (struct o_1018aac0_3 *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))
+#define YmCombineWeather_FindKind5B(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a4) YmCombineWeather_FindKind5B((a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))
 #endif

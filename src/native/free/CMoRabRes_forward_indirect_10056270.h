@@ -4,5 +4,5 @@
 #include "objects64.h"
 uintptr_t CMoRabRes_forward_indirect(struct o_10056270_0 *self);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define CMoRabRes_forward_indirect(a0, a1) ((uint32_t)(uintptr_t)CMoRabRes_forward_indirect((struct o_10056270_0 *)(uintptr_t)(a0)))
+#define CMoRabRes_forward_indirect(a0, a1) ((uint32_t)(uintptr_t)(XI_SP(a1) CMoRabRes_forward_indirect((struct o_10056270_0 *)(uintptr_t)(a0))))
 #endif

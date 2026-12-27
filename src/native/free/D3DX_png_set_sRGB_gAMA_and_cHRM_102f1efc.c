@@ -1,67 +1,102 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102f1efc.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102f1efc */
+#define XI_TYPED
 #include "D3DX_png_set_sRGB_gAMA_and_cHRM_102f1efc.h"
 #include "D3DX_png_set_gAMA_102f1e01.h"
 #include "D3DX_png_set_sRGB_102f1ee1.h"
 
-void D3DX_png_set_sRGB_gAMA_and_cHRM(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edx)
+void D3DX_png_set_sRGB_gAMA_and_cHRM(uint32_t pnx_entry, void *self, uint32_t arg1, struct o_102f1efc_3 *arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ebp, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
-uint32_t eax;
-    uint32_t ecx;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#else
+    uint32_t l_4;
+#endif
+    uintptr_t eax;
+    uintptr_t ecx;
     uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
+    uintptr_t t1;
+    uintptr_t t2;
     uint32_t t3;
     uint32_t t4;
-    ;
     switch (pnx_entry)
     {
-    case 0x102f1f05u: in_eax = (*out_eax); self = XI_CAST(unsigned char *, (*out_ecx)); in_edx = (*out_edx); in_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebp = xi_ld32(pnx_sp0 + (-4)); goto E_102f1f05;
-    case 0x102f1f0bu: in_eax = (*out_eax); self = XI_CAST(unsigned char *, (*out_ecx)); in_edx = (*out_edx); in_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebp = xi_ld32(pnx_sp0 + (-4)); goto E_102f1f0b;
-    case 0x102f1f19u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebp = xi_ld32(pnx_sp0 + (-4)); goto E_102f1f19;
-    case 0x102f1f30u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebp = xi_ld32(pnx_sp0 + (-4)); goto E_102f1f30;
-    case 0x102f1f33u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_ebp = xi_ld32(pnx_sp0 + (-4)); *out_ebp = xi_ld32(pnx_sp0 + (-4)); goto E_102f1f33;
-    default: break;
+        case 1:
+            in_eax = (uint32_t)(*out_eax);
+            self = ((void *)(*out_ecx));
+            in_edx = (uint32_t)(*out_edx);
+            in_ebp = l_4;
+            *out_ebp = l_4;
+            goto E_102f1f05;
+        case 2:
+            in_eax = (uint32_t)(*out_eax);
+            self = ((void *)(*out_ecx));
+            in_edx = (uint32_t)(*out_edx);
+            in_ebp = l_4;
+            *out_ebp = l_4;
+            goto E_102f1f0b;
+        case 3:
+            eax = (uint32_t)(*out_eax);
+            ecx = (uintptr_t)((void *)(*out_ecx));
+            edx = (uint32_t)(*out_edx);
+            in_ebp = l_4;
+            *out_ebp = l_4;
+            goto E_102f1f19;
+        case 4:
+            eax = (uint32_t)(*out_eax);
+            ecx = (uintptr_t)((void *)(*out_ecx));
+            edx = (uint32_t)(*out_edx);
+            in_ebp = l_4;
+            *out_ebp = l_4;
+            goto E_102f1f30;
+        case 5:
+            eax = (uint32_t)(*out_eax);
+            ecx = (uintptr_t)((void *)(*out_ecx));
+            edx = (uint32_t)(*out_edx);
+            in_ebp = l_4;
+            *out_ebp = l_4;
+            goto E_102f1f33;
+        default:
+            break;
     }
-E_102f1efc:
+E_102f1efc:;
     if (arg1 == 0u)
     {
         edx = in_edx;
     }
     else
     {
-E_102f1f05:
-        if (arg2 == 0u)
+    E_102f1f05:;
+        if (arg2 == 0)
         {
             edx = in_edx;
         }
         else
         {
-E_102f1f0b:
+        E_102f1f0b:;
             *out_eax = in_eax;
             *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-
-    t1 = (uint32_t)(uintptr_t)(D3DX_png_set_sRGB((uint32_t)(uintptr_t)(self), arg1, arg2, arg3, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)));
+            t1 = D3DX_png_set_sRGB((uintptr_t)self, arg1, (struct o_102c8507_1 *)arg2, arg3, out_ecx, out_edx);
             t2 = (*out_ecx);
-            t3 = (*out_edx);
+            t3 = (uint32_t)(*out_edx);
             eax = t1;
             ecx = t2;
             edx = t3;
-E_102f1f19:
+        E_102f1f19:;
             *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-
-            (D3DX_png_set_gAMA(arg1, arg2, cow_dlo((XI_GLOBAL(double, 0x10343428u)))), 0u);
-            t4 = (*out_edx);
+            (D3DX_png_set_gAMA(arg1, (struct o_102f1e01_1 *)arg2, cow_dlo(g_10343428)), 0u);
+            t4 = (uint32_t)(*out_edx);
             edx = t4;
-E_102f1f30: ;
+        E_102f1f30:;
         }
     }
-E_102f1f33:
+E_102f1f33:;
     *out_ebp = in_ebp;
     *out_edx = edx;
     return;
 }
+
+#undef l_4
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define D3DX_png_set_sRGB_gAMA_and_cHRM(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) (XI_SP(a8) D3DX_png_set_sRGB_gAMA_and_cHRM(((a0) == 0x102f1f05u ? 1u : (a0) == 0x102f1f0bu ? 2u : (a0) == 0x102f1f19u ? 3u : (a0) == 0x102f1f30u ? 4u : (a0) == 0x102f1f33u ? 5u : 0u), (void *)(uintptr_t)(a1), (a2), (struct o_102f1efc_3 *)(uintptr_t)(a3), (a4), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12)))

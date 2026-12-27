@@ -4,5 +4,5 @@
 #include "objects64.h"
 void StAvatarScene_do_sqxfXformTD_Update_wrapper(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define StAvatarScene_do_sqxfXformTD_Update_wrapper(a0, a1, a2, a3, a4) StAvatarScene_do_sqxfXformTD_Update_wrapper((a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))
+#define StAvatarScene_do_sqxfXformTD_Update_wrapper(a0, a1, a2, a3, a4) (XI_SP(a1) StAvatarScene_do_sqxfXformTD_Update_wrapper((a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))
 #endif

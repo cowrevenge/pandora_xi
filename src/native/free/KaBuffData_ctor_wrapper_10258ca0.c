@@ -5,13 +5,14 @@
 
 void KaBuffData_ctor_wrapper(uintptr_t *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    *out_esi = (uintptr_t)((struct o_10233250_5 *)(*out_ecx));
+    XI_ENTER
+    *out_esi = (*out_ecx);
     *param_1 = (uintptr_t)c_1033ce88;
-    (KaBuffData_ctor((uintptr_t)((struct o_10233250_5 *)(*out_ecx)), out_eax, out_edx), (*out_eax));
+    ((XI_AT(-4) KaBuffData_ctor((*out_ecx), out_eax, out_edx)), (*out_eax));
     *param_1 = (uintptr_t)c_1033cea4;
     *out_eax = (uintptr_t)param_1;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define KaBuffData_ctor_wrapper(a0, a1, a2, a3, a4, a5) KaBuffData_ctor_wrapper((uintptr_t *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))
+#define KaBuffData_ctor_wrapper(a0, a1, a2, a3, a4, a5) (XI_SP(a1) KaBuffData_ctor_wrapper((uintptr_t *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

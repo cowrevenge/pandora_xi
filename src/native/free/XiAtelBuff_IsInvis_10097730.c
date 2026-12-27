@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "XiAtelBuff_IsInvis_10097730.h"
 
-uint32_t XiAtelBuff_IsInvis(struct o_10097730_0 *self, uintptr_t arg1)
+uintptr_t XiAtelBuff_IsInvis(struct o_10097730_0 *self, uintptr_t arg1)
 {
     uintptr_t eax;
     if (arg1 != 0)
@@ -56,15 +56,15 @@ L_10097778:;
     }
     return ((uint32_t)eax & 0xffffff00u) | 0x91u;
 L_10097784:;
-    if ((self->f_130 & 0x800000u) == 0u)
+    if (((uint32_t)self->f_130 & 0x800000u) == 0u)
     {
         goto L_10097795;
     }
     return ((uint32_t)eax & 0xffffff00u) | 0xa8u;
 L_10097795:;
     return (uint32_t)eax & 0xffffff00u;
-    return (uint32_t)eax;
+    return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiAtelBuff_IsInvis(a0, a1) XiAtelBuff_IsInvis((struct o_10097730_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1))
+#define XiAtelBuff_IsInvis(a0, a1) ((uint32_t)(uintptr_t)XiAtelBuff_IsInvis((struct o_10097730_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1)))

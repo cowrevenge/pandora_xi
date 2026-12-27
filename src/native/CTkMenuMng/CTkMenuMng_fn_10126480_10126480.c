@@ -1,41 +1,39 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10126480.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10126480 */
+#define XI_TYPED
 #include "CTkMenuMng_fn_10126480_10126480.h"
 #include "CTkMenuMng_fn_101263b0_101263b0.h"
 
-void CTkMenuMng_fn_10126480(struct CTkMenuMng *self, uint32_t arg1, uint32_t pnx_sp0_src, uint32_t *out_edx)
+void CTkMenuMng_fn_10126480(struct o_10126480_0 *self, uintptr_t arg1, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t t1;
-    uint32_t t2;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = CTkMenuMng_fn_101263b0(XI_PTRP(struct CTkMenuMng *, self), 0u, 0u, 0u, (pnx_esp - 0x4u), &pnx_callee_eax, out_edx);
-    if (((uint32_t)(uintptr_t)self->field_0x0) != 0u)
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
+    struct o_10126480_v2 *t1;
+    uintptr_t t2;
+    t1 = ((struct o_10126480_v2 *)(XI_AT(-4) CTkMenuMng_fn_101263b0((struct o_101263b0_0 *)self, 0u, 0u, 0u, &pnx_callee_eax, out_edx)));
+    if (self->f_0 != 0)
     {
-        eax = t1;
+        eax = (uintptr_t)t1;
     }
     else
     {
-        eax = t1;
-        self->field_0x0 = (void *)(uintptr_t)(eax);
-;
+        eax = (uintptr_t)t1;
+        self->f_0 = (void *)((struct o_10126480_v2 *)eax);
     }
-    if ((self->field_0x4) != 0u)
+    if (self->f_4 != 0)
     {
-        ecx = (self->field_0x4);
-        xi_st32(XI_PTR(unsigned char *, eax) + (4), (uint32_t)(ecx));
-        xi_st32(XI_PTR(unsigned char *, self->field_0x4), (uint32_t)(eax));
+        ecx = (uintptr_t)self->f_4;
+        ((struct o_10126480_v5 *)eax)->f_4 = ecx;
+        *self->f_4 = (uintptr_t)((struct o_10126480_v5 *)eax);
     }
-    self->field_0x4 = (uint32_t)(eax);
-;
-    xi_st32(XI_PTR(unsigned char *, eax) + (16), (uint32_t)(arg1));
-    t2 = (self->field_0x10) + 1u;
-    self->field_0x10 = (uint32_t)(t2);
-;
+    self->f_4 = (uintptr_t *)((struct o_10126480_v5 *)eax);
+    ((struct o_10126480_v5 *)eax)->f_10 = arg1;
+    t2 = (uint32_t)self->f_10 + 1u;
+    self->f_10 = t2;
     *out_edx = arg1;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkMenuMng_fn_10126480(a0, a1, a2, a3) (XI_SP(a2) CTkMenuMng_fn_10126480((struct o_10126480_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3)))

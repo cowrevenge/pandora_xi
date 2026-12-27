@@ -1,75 +1,91 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1029b330.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1029b330 */
+#define XI_TYPED
 #include "SqmdSort_AllocLists_1029b330.h"
-#include "sqMemPoolAlloc_10275da0.h"
 
-void SqmdSort_AllocLists(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: sqMemPoolAlloc */
+#ifdef XI_JUDGE32
+#include "sqMemPoolAlloc_10275da0.h"
+#ifdef XI_STACK
+#define sqMemPoolAlloc(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a13, a14, a15, a16, a17, a18, a19) ((uintptr_t)(uint32_t)(sqMemPoolAlloc)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19)))
+#else
+#define sqMemPoolAlloc(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a13, a14, a15, a16, a17, a18, a19) ((uintptr_t)(uint32_t)(sqMemPoolAlloc)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19)))
+#endif
+#else
+extern uintptr_t sqMemPoolAlloc(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#define sqMemPoolAlloc(sp, ...) (sqMemPoolAlloc)(__VA_ARGS__)
+#endif
+void SqmdSort_AllocLists(uint32_t *arg1, uint32_t **arg2, struct o_1029b330_2 *arg3, uintptr_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ebp = 0u;
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
-    uint32_t esi;
+    XI_ENTER
+    uintptr_t pnx_callee_ebp = 0u;
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uint32_t eax;
+    uintptr_t ecx;
+    uintptr_t edi;
+    uintptr_t edx;
+    uintptr_t esi;
     uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
+    uintptr_t t2;
+    struct o_10003710_v50 *t3;
+    uintptr_t t4;
     uint32_t t5;
     uint32_t t6;
     uint32_t t7;
-    uint32_t t8;
-    uint32_t t9;
-    t1 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg3) + (72))) + (0));
-    t2 = xi_ld32(XI_PTR(unsigned char *, arg3) + (72));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(t1));
-    *out_eax = arg3;
-    *out_ecx = arg1;
+    uint32_t *t8;
+    uint32_t *t9;
+    t1 = *arg3->f_48;
+    t2 = (uintptr_t)arg3->f_48;
+    *arg1 = t1;
+    *out_eax = (uintptr_t)arg3;
+    *out_ecx = (uintptr_t)arg1;
     *out_edx = t1 * 4u;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t3 = sqMemPoolAlloc(0u, 1u, t1 * 4u, 0x103bc66cu, 0xb3u, in_df, in_ebp, in_ebx, edi, esi, edi, esi, (pnx_esp - 0x14u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t3 = ((struct o_10003710_v50 *)sqMemPoolAlloc(-20, 0x0u, 1u, t1 * 4u, (uintptr_t)(&g_103bc66c), 0xb3u, in_df, in_ebp, in_ebx, edi, esi, edi, esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t4 = (*out_ecx);
-    t5 = (*out_edx);
-    xi_st32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)(t3));
+    t5 = (uint32_t)(*out_edx);
+    *arg2 = (uint32_t *)t3;
     if (t1 != 0u)
     {
         ecx = t4;
         edx = t5;
-        esi = t2 + 4u;
+        esi = (uint32_t)t2 + 4u;
         edi = t1;
-L_1029b36d: ;
-        if ((int32_t)xi_ld32(XI_PTR(unsigned char *, esi) + (0)) <= 0)
+    L_1029b36d:;
+        if (((int32_t)((struct o_1014ca20_0 *)esi)->f_0) <= 0)
         {
-            eax = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
-            esi = esi + 4u;
-            edi = edi - 1u;
-            t9 = xi_ld32(XI_PTR(unsigned char *, arg2) + (0));
-            xi_st32(XI_PTR(unsigned char *, edi * 4u + t9), (uint32_t)(0u));
-            edx = t9;
-            esi = esi - eax * 4u;
+            eax = ((struct o_1014ca20_0 *)esi)->f_0;
+            esi = (uintptr_t)(&((struct o_1014ca20_0 *)esi)->p_4);
+            edi = (uint32_t)edi - 1u;
+            t9 = *arg2;
+            t9[(int32_t)((uint32_t)edi)] = 0u;
+            edx = (uintptr_t)t9;
+            esi = (uint32_t)esi - (eax * 4u);
         }
         else
         {
-            eax = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
-            esi = esi + 4u;
-            edi = edi - 1u;
+            eax = ((struct o_1014ca20_0 *)esi)->f_0;
+            esi = (uintptr_t)(&((struct o_1014ca20_0 *)esi)->p_4);
+            edi = (uint32_t)edi - 1u;
             *out_eax = eax;
             *out_edx = edx;
-            pnx_esp = pnx_sp0_src - 0xcu;
-            t6 = sqMemPoolAlloc(0u, 1u, eax * 4u, 0x103bc66cu, 0xb7u, in_df, in_ebp, in_ebx, edi, esi, edi, esi, (pnx_esp - 0x14u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
-            t7 = (*out_edx);
-            t8 = xi_ld32(XI_PTR(unsigned char *, arg2) + (0));
-            xi_st32(XI_PTR(unsigned char *, edi * 4u + t8), (uint32_t)(t6));
-            ecx = t8;
+            t6 = ((uint32_t)sqMemPoolAlloc(-32, 0x0u, 1u, eax * 4u, (uintptr_t)(&g_103bc66c), 0xb7u, in_df, in_ebp, in_ebx, edi, esi, edi, esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+            t7 = (uint32_t)(*out_edx);
+            t8 = *arg2;
+            t8[(int32_t)((uint32_t)edi)] = t6;
+            ecx = (uintptr_t)t8;
             edx = t7;
-            esi = eax * 4u + esi;
+            esi = (eax * 4u) + (uint32_t)esi;
         }
-        if (edi != 0u) goto L_1029b36d;
+        if (edi != 0)
+        {
+            goto L_1029b36d;
+        }
     }
     return;
 }
+
+#undef sqMemPoolAlloc
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define SqmdSort_AllocLists(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a6) SqmdSort_AllocLists((uint32_t *)(uintptr_t)(a0), (uint32_t **)(uintptr_t)(a1), (struct o_1029b330_2 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))

@@ -7,12 +7,18 @@
 /* not converted yet: TextInputFiles_ForwardOrExit */
 #ifdef XI_JUDGE32
 #include "TextInputFiles_ForwardOrExit_101c4740.h"
-#define TextInputFiles_ForwardOrExit(a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, a11) ((uintptr_t)(uint32_t)(TextInputFiles_ForwardOrExit)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11)))
+#ifdef XI_STACK
+#define TextInputFiles_ForwardOrExit(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, a11) ((uintptr_t)(uint32_t)(TextInputFiles_ForwardOrExit)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11)))
 #else
-extern uintptr_t TextInputFiles_ForwardOrExit(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t, uintptr_t *);
+#define TextInputFiles_ForwardOrExit(sp, a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, a11) ((uintptr_t)(uint32_t)(TextInputFiles_ForwardOrExit)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11)))
 #endif
-void TextInputFiles_ForwardOrExit_wrapper(struct o_10049520_v14 *self, uint32_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+#else
+extern uintptr_t TextInputFiles_ForwardOrExit(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#define TextInputFiles_ForwardOrExit(sp, ...) (TextInputFiles_ForwardOrExit)(__VA_ARGS__)
+#endif
+void TextInputFiles_ForwardOrExit_wrapper(struct o_10161630_0 *self, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax;
     uintptr_t ecx;
@@ -21,8 +27,8 @@ void TextInputFiles_ForwardOrExit_wrapper(struct o_10049520_v14 *self, uint32_t 
     uint32_t t2;
     uintptr_t t3;
     uintptr_t t4;
-    uintptr_t t5;
-    if (self->f_1c == 0u)
+    uint32_t t5;
+    if (self->f_1c == 0)
     {
         eax = self->f_1c;
         ecx = (uintptr_t)self;
@@ -32,20 +38,22 @@ void TextInputFiles_ForwardOrExit_wrapper(struct o_10049520_v14 *self, uint32_t 
     {
         eax = self->f_1c;
         *out_eax = eax;
-        t1 = (uint32_t)operator_delete(eax, out_eax, out_ecx);
+        t1 = (uint32_t)(XI_AT(-8) operator_delete(eax, out_eax, out_ecx));
         t2 = (uint32_t)(*out_ecx);
-        t3 = *out_edx;
+        t3 = (*out_edx);
         eax = t1;
         ecx = t2;
         edx = t3;
     }
-    *out_eax = (uint32_t)eax;
-    t4 = Allocator_Generic(XI_ROOM(0x120u), out_eax, out_ecx, out_edx);
-    t5 = *out_edx;
-    self->f_1c = (uint32_t)t4;
-    TextInputFiles_ForwardOrExit(0x0u, (uintptr_t)g_10662dcc, 0x62u, t4, 0x120u, 0u, in_esi, out_eax, out_ecx, (uintptr_t)out_edx, &pnx_callee_esi);
+    *out_eax = eax;
+    t4 = (XI_AT(-12) Allocator_Generic(XI_ROOM(0x120u), out_eax, out_ecx, out_edx));
+    t5 = (uint32_t)(*out_edx);
+    self->f_1c = t4;
+    TextInputFiles_ForwardOrExit(-24, 0x0u, g_10662dcc, 0x62u, t4, 0x120u, 0u, in_esi, out_eax, out_ecx, out_edx, &pnx_callee_esi);
     return;
 }
 
+#undef TextInputFiles_ForwardOrExit
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define TextInputFiles_ForwardOrExit_wrapper(a0, a1, a2, a3, a4, a5, a6) TextInputFiles_ForwardOrExit_wrapper((struct o_10049520_v14 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))
+#define TextInputFiles_ForwardOrExit_wrapper(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a3) TextInputFiles_ForwardOrExit_wrapper((struct o_10161630_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

@@ -1,33 +1,41 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101cb110.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101cb110 */
+#define XI_TYPED
 #include "YkWindows_DrawLabelIfStateGroup06Or38_inner_step_step_YkDrawBar2_101cb110.h"
 #include "YkDrawBar2_101caf00.h"
-#include "get_font_by_index_101c8c30.h"
 
-void YkWindows_DrawLabelIfStateGroup06Or38_inner_step_step_YkDrawBar2(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg8, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: get_font_by_index */
+#ifdef XI_JUDGE32
+#include "get_font_by_index_101c8c30.h"
+#define get_font_by_index(a0, a1) (get_font_by_index)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1))
+#else
+extern void get_font_by_index(uintptr_t, uintptr_t *);
+#endif
+void YkWindows_DrawLabelIfStateGroup06Or38_inner_step_step_YkDrawBar2(struct x_menu_conf1 *arg4, uintptr_t arg5, uintptr_t arg6, uintptr_t arg7, uint32_t arg8, uintptr_t arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edi = 0u;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_edi = 0u;
     double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
+    uint32_t pnx_callee_top = 0u;
+    struct o_n8853 **t1;
+    uintptr_t t2;
+    struct o_n8642 **t3;
+    struct o_n8853 **t4;
+    uintptr_t t5;
+    uintptr_t t6;
     *out_edx = in_edx;
-    t1 = (get_font_by_index(4u, &pnx_callee_eax), pnx_callee_eax);
+    t1 = (get_font_by_index(4u, &pnx_callee_eax), ((struct o_n8853 **)pnx_callee_eax));
     t2 = (*out_edx);
-    *out_ecx = t1;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t3 = (get_font_by_index(1u, &pnx_callee_eax), pnx_callee_eax);
-    t4 = (*out_ecx);
-    t5 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t4) + (0))) + (392));
-    t6 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t3) + (0))) + (388));
-    pnx_esp = pnx_sp0_src - 0x4u;
-    (YkDrawBar2(arg1, arg2, t6, t5, arg3, arg4, arg5, arg6, arg7, arg8, 0u, 0u, (pnx_esp - 0x2cu), arg4, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
+    *out_ecx = (uintptr_t)t1;
+    t3 = (get_font_by_index(1u, &pnx_callee_eax), ((struct o_n8642 **)pnx_callee_eax));
+    t4 = ((struct o_n8853 **)(*out_ecx));
+    t5 = (*t4)->f_188;
+    t6 = (*t3)->f_184;
+    ((XI_AT(-48) YkDrawBar2(arg1, arg2, t6, t5, arg3, (uintptr_t)arg4, arg5, arg6, arg7, arg8, 0u, 0u, (uintptr_t)arg4, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, out_ecx, &pnx_callee_edi, out_edx)), pnx_callee_eax);
     return;
 }
+
+#undef get_font_by_index
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWindows_DrawLabelIfStateGroup06Or38_inner_step_step_YkDrawBar2(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) (XI_SP(a9) YkWindows_DrawLabelIfStateGroup06Or38_inner_step_step_YkDrawBar2((struct x_menu_conf1 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))

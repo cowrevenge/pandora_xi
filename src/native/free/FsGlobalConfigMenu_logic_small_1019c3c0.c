@@ -5,7 +5,7 @@
 
 void FsGlobalConfigMenu_logic_small(uint32_t param_1, uint32_t param_2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    (FsGlobalConfigMenu_compare_small((struct o_10049520_v14 *)((struct o_1019c3c0_3 *)(*out_ecx)), param_1, param_2), 0u);
+    (FsGlobalConfigMenu_compare_small((struct o_10049520_v14 *)((struct o_100631b0_v20 *)(*out_ecx)), param_1, param_2), 0u);
     *out_eax = 1;
     return;
 }

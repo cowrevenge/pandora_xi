@@ -1,32 +1,37 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100541f0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100541f0 */
+#define XI_TYPED
 #include "YmElem_SetEmapColor_100541f0.h"
 
-void YmElem_SetEmapColor(unsigned char *self, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_edx)
+void YmElem_SetEmapColor(struct x_YmMusicLoadTask *self, uintptr_t arg_0x4, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t t1;
-    if (xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (0)) == 1u)
+    XI_ENTER
+    uint32_t eax;
+    struct o_10001cc0_1 *t1;
+    if ((*((uint32_t *)arg_0x4)) == 1u)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (0)) - 1u;
+        eax = (*((uint32_t *)arg_0x4)) - 1u;
         goto L_100541fe;
     }
-    eax = xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (0)) - 1u;
+    eax = (*((uint32_t *)arg_0x4)) - 1u;
     if (eax != 3u)
     {
         eax = eax - 3u;
         goto L_1005420f;
     }
     eax = eax - 3u;
-L_100541fe: ;
-    if ((uint32_t)(uintptr_t)(self) == 0u) goto L_1005420f;
-    t1 = xi_ld32(self + (0));
-    arg_0x4 = (uint32_t)(1u);
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    *out_edx = t1;
-    ((void)pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (24))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(t1))); return;
-L_1005420f: ;
+L_100541fe:;
+    if (self == 0)
+    {
+        goto L_1005420f;
+    }
+    t1 = self->f_0;
+    arg_0x4 = 1u;
+    *out_edx = (uintptr_t)t1;
+    (void)XI_CALL_AT(0, (uintptr_t)t1->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)eax, (uintptr_t)self, (uintptr_t)t1);
+    return;
+L_1005420f:;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YmElem_SetEmapColor(a0, a1, a2, a3) (XI_SP(a1) YmElem_SetEmapColor((struct x_YmMusicLoadTask *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))

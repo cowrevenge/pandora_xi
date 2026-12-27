@@ -12,6 +12,7 @@ extern uintptr_t gcZoneSendQueSearch(uintptr_t, uintptr_t, uintptr_t, uintptr_t,
 #endif
 uintptr_t gcZoneLogOut(uintptr_t eax, uintptr_t edx, uintptr_t esi, uint32_t arg_0x4, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
+    XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uint32_t saved_esi = (uint32_t)esi;
     eax = g_104dfd98;
@@ -34,7 +35,7 @@ uintptr_t gcZoneLogOut(uintptr_t eax, uintptr_t edx, uintptr_t esi, uint32_t arg
     }
     ((struct o_100fc540_v14 *)esi)->f_18 = (uint16_t)((uint16_t)1u);
     arg_0x4 = 2u;
-    (void)XI_CALL((uintptr_t)c_100fc180, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
+    (void)XI_CALL_AT(-4, (uintptr_t)c_100fc180, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
     edx = (*out_edx);
     eax = (enQueSet((struct o_100ddd20_0 *)esi, 0x1Cu, 0u, out_edx), 0u);
     edx = (uint32_t)(*out_edx);
@@ -45,5 +46,7 @@ uintptr_t gcZoneLogOut(uintptr_t eax, uintptr_t edx, uintptr_t esi, uint32_t arg
     return eax;
 }
 
+#undef gcZoneSendQueSearch
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define gcZoneLogOut(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)gcZoneLogOut((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))
+#define gcZoneLogOut(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)(XI_SP(a3) gcZoneLogOut((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))))

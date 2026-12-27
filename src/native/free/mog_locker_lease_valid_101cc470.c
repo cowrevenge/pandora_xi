@@ -17,5 +17,7 @@ void mog_locker_lease_valid(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *o
     return;
 }
 
+#undef mog_locker_get_lease_word
+
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define mog_locker_lease_valid(a0, a1, a2) mog_locker_lease_valid((uintptr_t *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

@@ -11,12 +11,12 @@ uint32_t ntGameInit_global_state_small_c(uint32_t arg1)
         goto L_1010359f;
     }
     eax = g_104e0af4;
-    if (((struct o_10103440_v4 *)eax)->f_438 != 0)
+    if (((struct o_10103440_v5 *)eax)->f_438 != 0)
     {
-        eax = ((struct o_10103440_v4 *)eax)->f_438;
+        eax = ((struct o_10103440_v5 *)eax)->f_438;
         goto L_10103596;
     }
-    eax = ((struct o_10103440_v4 *)eax)->f_438;
+    eax = ((struct o_10103440_v5 *)eax)->f_438;
     return ((uint32_t)eax & 0xffffff00u) | 1u;
 L_10103596:;
     if (eax != arg1)

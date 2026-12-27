@@ -4,5 +4,5 @@
 #include "objects64.h"
 uint32_t CBaseFilter_QueryFilterInfo(void *self, struct o_102618c0_1 *arg1, struct o_102618c0_2 *arg2, uint32_t in_edx, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define CBaseFilter_QueryFilterInfo(a0, a1, a2, a3, a4, a5) CBaseFilter_QueryFilterInfo((void *)(uintptr_t)(a0), (struct o_102618c0_1 *)(uintptr_t)(a1), (struct o_102618c0_2 *)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a5))
+#define CBaseFilter_QueryFilterInfo(a0, a1, a2, a3, a4, a5) (XI_SP(a4) CBaseFilter_QueryFilterInfo((void *)(uintptr_t)(a0), (struct o_102618c0_1 *)(uintptr_t)(a1), (struct o_102618c0_2 *)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a5)))
 #endif

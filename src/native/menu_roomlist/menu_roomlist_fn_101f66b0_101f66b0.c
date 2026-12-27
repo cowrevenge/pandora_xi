@@ -1,53 +1,49 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101f66b0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101f66b0 */
+#define XI_TYPED
 #include "menu_roomlist_fn_101f66b0_101f66b0.h"
 
-void menu_roomlist_fn_101f66b0(struct menu_roomlist *self, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t *out_edx)
+void menu_roomlist_fn_101f66b0(struct o_101f66b0_0 *self, uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_edx, uintptr_t *out_edx)
 {
-uint32_t eax;
+    uint32_t eax;
     uint32_t edi;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-
-    t1 = (self->field_0x1e);
-    t2 = (self->field_0x18);
-    t3 = (self->field_0x20);
-    self->field_0x1c = (uint16_t)((uint16_t)(((in_eax & 0xffff0000u) | t1) + ((in_edx & 0xffff0000u) | t2)));
-;
-    if ((int16_t)(((in_eax & 0xffff0000u) | t1) + ((in_edx & 0xffff0000u) | t2)) <= (int16_t)t3)
+    t1 = self->f_1e;
+    t2 = self->f_18;
+    t3 = self->f_20;
+    self->f_1c = (uint16_t)((uint16_t)((((uint32_t)in_eax & 0xffff0000u) | t1) + (((uint32_t)in_edx & 0xffff0000u) | t2)));
+    if (((int16_t)((((uint32_t)in_eax & 0xffff0000u) | t1) + (((uint32_t)in_edx & 0xffff0000u) | t2))) <= ((int16_t)t3))
     {
-        eax = (in_eax & 0xffff0000u) | t1;
-        edx = (in_edx & 0xffff0000u) | t2;
-        self->field_0x1a = (uint16_t)((uint16_t)eax);
-;
+        eax = ((uint32_t)in_eax & 0xffff0000u) | t1;
+        edx = ((uint32_t)in_edx & 0xffff0000u) | t2;
+        self->f_1a = (uint16_t)((uint16_t)eax);
     }
     else
     {
-        eax = (in_eax & 0xffff0000u) | t1;
-        edx = (in_edx & 0xffff0000u) | t2;
-        edi = (in_edi & 0xffff0000u) | t3;
-        self->field_0x1c = (uint16_t)((uint16_t)edi);
-;
-        self->field_0x1a = (uint16_t)((uint16_t)(eax - edx));
-;
-        if ((int16_t)(eax - edx) >= 0)
+        eax = ((uint32_t)in_eax & 0xffff0000u) | t1;
+        edx = ((uint32_t)in_edx & 0xffff0000u) | t2;
+        edi = ((uint32_t)in_edi & 0xffff0000u) | t3;
+        self->f_1c = (uint16_t)((uint16_t)edi);
+        self->f_1a = (uint16_t)((uint16_t)(eax - edx));
+        if (((int16_t)(eax - edx)) >= 0)
         {
             eax = eax - edx;
         }
         else
         {
             eax = eax - edx;
-            self->field_0x1a = (uint16_t)(0u);
-;
+            self->f_1a = (uint16_t)0u;
         }
     }
-    if ((int16_t)(uintptr_t)(self->field_0x22) < 0)
+    if (((int16_t)((uintptr_t)self->f_22)) < 0)
     {
-        self->field_0x22 = (uint16_t)(0u);
-;
+        self->f_22 = (uint16_t)0u;
     }
     *out_edx = edx;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define menu_roomlist_fn_101f66b0(a0, a1, a2, a3, a4) menu_roomlist_fn_101f66b0((struct o_101f66b0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

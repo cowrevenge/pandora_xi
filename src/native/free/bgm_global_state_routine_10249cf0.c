@@ -1,39 +1,41 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10249cf0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10249cf0 */
+#define XI_TYPED
 #include "bgm_global_state_routine_10249cf0.h"
 
-void bgm_global_state_routine(uint32_t arg1, uint32_t *out_edx)
+void bgm_global_state_routine(struct o_100e70b0_0 *arg1, uintptr_t *out_edx)
 {
-uint32_t eax;
-    uint32_t ecx;
-
-    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, arg1) + (8)) <= 0)
+    uintptr_t eax;
+    uintptr_t ecx;
+    if (((int32_t)arg1->f_8) <= 0)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (8));
+        eax = arg1->f_8;
     }
     else
     {
-        eax = (XI_GLOBAL(uint32_t, 0x106690fcu));
-L_10249d00: ;
-        if (xi_ld32(XI_PTR(unsigned char *, eax) + (0)) != 0u)
+        eax = g_106690fc;
+    L_10249d00:;
+        if (((struct o_10249c80_v0 *)eax)->f_0 != 0)
         {
-            if ((int32_t)xi_ld32(XI_PTR(unsigned char *, eax) + (8)) > 0)
+            if (((int32_t)((struct o_10249c80_v0 *)eax)->f_8) > 0)
             {
-                ecx = xi_ld32(XI_PTR(unsigned char *, eax) + (8));
-                if ((int32_t)ecx < (int32_t)xi_ld32(XI_PTR(unsigned char *, arg1) + (8)))
+                ecx = ((struct o_10249c80_v0 *)eax)->f_8;
+                if (((int32_t)ecx) < ((int32_t)arg1->f_8))
                 {
-                    xi_st32(XI_PTR(unsigned char *, eax) + (8), (uint32_t)(ecx + 1u));
+                    ((struct o_10249c80_v0 *)eax)->f_8 = (uint32_t)((uint32_t)ecx + 1u);
                 }
             }
         }
-        if (eax + 0xcu < (XI_GLOBAL(uint32_t, 0x106690fcu)) + 0x108u)
+        if ((uintptr_t)((((struct o_10249c80_v0 *)eax) + (1))) < (g_106690fc + 0x108u))
         {
-            eax = eax + 0xcu;
+            eax = (uintptr_t)((((struct o_10249c80_v0 *)eax) + (1)));
             goto L_10249d00;
         }
-        eax = eax + 0xcu;
-        xi_st32(XI_PTR(unsigned char *, arg1) + (8), (uint32_t)(1u));
+        eax = (uintptr_t)((((struct o_10249c80_v0 *)eax) + (1)));
+        arg1->f_8 = 1u;
     }
-    *out_edx = arg1;
+    *out_edx = (uintptr_t)arg1;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define bgm_global_state_routine(a0, a1) bgm_global_state_routine((struct o_100e70b0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

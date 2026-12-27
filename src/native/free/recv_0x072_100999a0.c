@@ -4,6 +4,7 @@
 
 uint32_t recv_0x072(uint32_t pnx_entry, struct o_100999a0_1 *arg3, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t eax;
     uint32_t edx;
     uintptr_t t1;
@@ -56,7 +57,7 @@ E_100999ab:;
 E_100999b4:;
     *out_eax = eax;
     *out_edx = in_edx;
-    t1 = XI_CALL((uintptr_t)eax, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(&arg3->p_8), (uintptr_t)(&arg3->p_8));
+    t1 = XI_CALL_AT(0, (uintptr_t)eax, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(&arg3->p_8), (uintptr_t)(&arg3->p_8));
     t2 = (uint32_t)(*out_edx);
     g_10487e9c = 0u;
     *out_edx = t2;
@@ -81,7 +82,7 @@ E_100999ca:;
         E_100999d7:;
             *out_eax = eax;
             *out_edx = in_edx;
-            t3 = XI_CALL((uintptr_t)eax, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(&arg3->p_8), (uintptr_t)(&arg3->p_8));
+            t3 = XI_CALL_AT(0, (uintptr_t)eax, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(&arg3->p_8), (uintptr_t)(&arg3->p_8));
             t4 = (uint32_t)(*out_edx);
             g_10487ea0 = 0u;
             eax = t3;
@@ -96,4 +97,4 @@ E_100999ea:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define recv_0x072(a0, a1, a2, a3, a4, a5, a6) recv_0x072(((a0) == 0x100999abu ? 1u : (a0) == 0x100999b4u ? 2u : (a0) == 0x100999cau ? 3u : (a0) == 0x100999ceu ? 4u : (a0) == 0x100999d7u ? 5u : (a0) == 0x100999eau ? 6u : 0u), (struct o_100999a0_1 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))
+#define recv_0x072(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a4) recv_0x072(((a0) == 0x100999abu ? 1u : (a0) == 0x100999b4u ? 2u : (a0) == 0x100999cau ? 3u : (a0) == 0x100999ceu ? 4u : (a0) == 0x100999d7u ? 5u : (a0) == 0x100999eau ? 6u : 0u), (struct o_100999a0_1 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

@@ -1,104 +1,130 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1017c8b0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1017c8b0 */
+#define XI_TYPED
 #include "KO_MapLocation_VisibleCheck_Block_1017c8b0.h"
-#include "KO_MapLocation_VisibleCheck_Block_1017c8b0.h"
-#include "KO_do_D3DXMatrixMultiply_1017de20.h"
 #include "VisibleCheck_10181bb0.h"
-#include "XiZone_DrawElement_1017c9c0.h"
 
-void KO_MapLocation_VisibleCheck_Block(unsigned char *self, uint32_t arg1, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: XiZone_DrawElement */
+#ifdef XI_JUDGE32
+#include "XiZone_DrawElement_1017c9c0.h"
+#ifdef XI_STACK
+#define XiZone_DrawElement(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a17, a18, a19, a20, a21, a22, a23, a24, a25, a26) (XiZone_DrawElement)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(xi_my + (sp)), (a17), (a18), (a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22), (uint32_t *)(uintptr_t)(a23), (uint32_t *)(uintptr_t)(a24), (uint32_t *)(uintptr_t)(a25), (uint32_t *)(uintptr_t)(a26))
+#else
+#define XiZone_DrawElement(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a17, a18, a19, a20, a21, a22, a23, a24, a25, a26) (XiZone_DrawElement)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a17), (a18), (a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22), (uint32_t *)(uintptr_t)(a23), (uint32_t *)(uintptr_t)(a24), (uint32_t *)(uintptr_t)(a25), (uint32_t *)(uintptr_t)(a26))
+#endif
+#else
+extern void XiZone_DrawElement(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#define XiZone_DrawElement(sp, ...) (XiZone_DrawElement)(__VA_ARGS__)
+#endif
+/* not converted yet: KO_do_D3DXMatrixMultiply */
+#ifdef XI_JUDGE32
+#include "KO_do_D3DXMatrixMultiply_1017de20.h"
+#ifdef XI_STACK
+#define KO_do_D3DXMatrixMultiply(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21) (KO_do_D3DXMatrixMultiply)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (a13), (a14), (a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21))
+#else
+#define KO_do_D3DXMatrixMultiply(sp, a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21) (KO_do_D3DXMatrixMultiply)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (a13), (a14), (a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21))
+#endif
+#else
+extern void KO_do_D3DXMatrixMultiply(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#define KO_do_D3DXMatrixMultiply(sp, ...) (KO_do_D3DXMatrixMultiply)(__VA_ARGS__)
+#endif
+void KO_MapLocation_VisibleCheck_Block(struct o_1017c8b0_0 *self, uint32_t arg1, uintptr_t arg3, uintptr_t in_df, uintptr_t in_eax, uintptr_t in_ebp, uint32_t in_ebx, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_fswx, uintptr_t arg_0x8, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ebp = 0u;
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ebp = 0u;
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ebx;
+    uint32_t pnx_callee_top = 0u;
+    uintptr_t eax;
+    uintptr_t ebx;
     uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
-    uint32_t loc_14;
-    uint32_t loc_18;
-    uint32_t t1;
+    uintptr_t edi;
+    uintptr_t edx;
+    uintptr_t loc_14;
+    uintptr_t loc_18;
+    uintptr_t t1;
     uint32_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
     uint32_t t7;
     uint32_t t8;
-    uint32_t t9;
+    uintptr_t t9;
     t1 = arg_0x8;
-    if (arg3 == 0u)
+    if (arg3 == 0)
     {
         ebx = t1;
         loc_14 = t1;
         eax = in_eax;
-    loc_18 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x38fdcu);
+        loc_18 = (uintptr_t)(&self->p_38fdc);
     }
     else
     {
         ebx = t1;
         loc_14 = t1;
-    eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x38edcu);
-    loc_18 = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x38edcu);
+        eax = (uintptr_t)(&self->p_38edc);
+        loc_18 = (uintptr_t)(&self->p_38edc);
     }
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = VisibleCheck(loc_18, loc_14, ebx, edi, in_esi, 0u, (pnx_esp - 0xcu), loc_18, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t2 = (XI_AT(-12) VisibleCheck((struct o_10181bb0_0 *)((struct o_100aaf50_2 *)loc_18), loc_14, (uintptr_t)((struct o_1017c8b0_v10 *)ebx), edi, in_esi, 0u, (uintptr_t)((struct o_100aaf50_2 *)loc_18), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t3 = (*out_edx);
-    if (t2 != 0u) goto L_1017c9b6;
+    if (t2 != 0u)
+    {
+        goto L_1017c9b6;
+    }
     edx = t3;
-    if (xi_ld32(XI_PTR(unsigned char *, ebx) + (96)) == 0u) goto L_1017c994;
-    t4 = xi_ld32(XI_PTR(unsigned char *, ebx) + (100));
-    arg_0x8 = (uint32_t)(0u);
-    if ((int32_t)t4 <= 0) goto L_1017c9b6;
+    if (((struct o_1017c8b0_v10 *)ebx)->f_60 == 0)
+    {
+        goto L_1017c994;
+    }
+    t4 = ((struct o_1017c8b0_v10 *)ebx)->f_64;
+    arg_0x8 = 0u;
+    if (((int32_t)t4) <= 0)
+    {
+        goto L_1017c9b6;
+    }
     ecx = t4;
     eax = 0u;
-L_1017c902: ;
-    if (xi_ld8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax * 4u + xi_ld32(XI_PTR(unsigned char *, ebx) + (96))))) + (8)) > 1u)
+L_1017c902:;
+    if (((struct o_1017c8b0_v10 *)ebx)->f_60[(int32_t)((uint32_t)eax)]->f_8 > 1u)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, eax * 4u + xi_ld32(XI_PTR(unsigned char *, ebx) + (96))));
-        edx = xi_ld32(XI_PTR(unsigned char *, ebx) + (96));
-        if (xi_ld8(XI_PTR(unsigned char *, eax) + (15)) == 0u)
+        eax = (uintptr_t)((struct o_1017c8b0_v10 *)ebx)->f_60[(int32_t)((uint32_t)eax)];
+        edx = (uintptr_t)((struct o_1017c8b0_v10 *)ebx)->f_60;
+        if (((struct o_1017c8b0_v30 *)eax)->f_f == 0u)
         {
-            if (xi_ld32(self + (234652)) != 2u)
+            if (self->f_3949c != 2u)
             {
-                loc_18 = eax;
-                pnx_esp = pnx_sp0_src - 0x10u;
-                (XiZone_DrawElement(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), arg1, loc_18, arg3, in_df, in_ebp, ebx, edi, edx, in_esi, in_fswx, in_ebp, ebx, edi, in_esi, (pnx_esp - 0x10u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
+                loc_18 = (uintptr_t)((struct o_1017c8b0_v30 *)eax);
+                (XiZone_DrawElement(-32, 0x0u, (uintptr_t)self, arg1, loc_18, arg3, in_df, in_ebp, (uintptr_t)((struct o_1017c8b0_v10 *)ebx), edi, edx, in_esi, in_fswx, in_ebp, (uintptr_t)((struct o_1017c8b0_v10 *)ebx), edi, in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)pnx_callee_eax);
             }
             else
             {
-                loc_18 = eax;
-                *out_ebx = ebx;
-                pnx_esp = pnx_sp0_src - 0x10u;
-                (KO_do_D3DXMatrixMultiply(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), arg1, loc_18, arg3, in_esi, in_fswx, edi, in_esi, (pnx_esp - 0x10u), arg1, loc_18, arg3, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), pnx_callee_eax);
+                loc_18 = (uintptr_t)((struct o_1017c8b0_v30 *)eax);
+                *out_ebx = (uintptr_t)((struct o_1017c8b0_v10 *)ebx);
+                (KO_do_D3DXMatrixMultiply(-32, 0x0u, (uintptr_t)self, arg1, loc_18, arg3, in_esi, in_fswx, edi, in_esi, arg1, loc_18, arg3, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)pnx_callee_eax);
             }
         }
         else
         {
-            if ((int32_t)xi_ld32(self + (232768)) < 512)
+            if (((int32_t)self->f_38d40) < 512)
             {
-                ecx = xi_ld32(self + (232768));
-                xi_st32(XI_PTRP(unsigned char *, ecx * 0xcu + (uint32_t)(uintptr_t)(self) + 0x37540u), (uint32_t)(eax));
-                xi_st32(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + xi_ld32(self + (232768)) * 0xcu + 0x37544u), (uint32_t)(arg1));
-                xi_st32(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + xi_ld32(self + (232768)) * 0xcu + 0x37548u), (uint32_t)(arg3));
-                t5 = xi_ld32(self + (232768)) + 1u;
-                xi_st32(self + (232768), (uint32_t)(t5));
+                ecx = self->f_38d40;
+                self->a_37540[(int32_t)ecx].f_0 = (uintptr_t)((struct o_1017c8b0_v30 *)eax);
+                self->a_37540[(int32_t)(self->f_38d40)].f_4 = arg1;
+                self->a_37540[(int32_t)(self->f_38d40)].f_8 = arg3;
+                t5 = self->f_38d40 + 1u;
+                self->f_38d40 = t5;
             }
         }
     }
-    t6 = arg_0x8 + 1u;
-    t7 = xi_ld32(XI_PTR(unsigned char *, ebx) + (100));
-    t8 = arg_0x8;
-    arg_0x8 = (uint32_t)(t6);
-    if ((int32_t)(t8 + 1u) < (int32_t)t7)
+    t6 = ((uint32_t)arg_0x8) + 1u;
+    t7 = ((struct o_1017c8b0_v10 *)ebx)->f_64;
+    t8 = (uint32_t)arg_0x8;
+    arg_0x8 = t6;
+    if (((int32_t)(t8 + 1u)) < ((int32_t)t7))
     {
         eax = t6;
         ecx = t7;
@@ -106,26 +132,31 @@ L_1017c902: ;
     }
     *out_ebx = in_ebx;
     return;
-L_1017c994: ;
-    edi = ebx + 0x68u;
+L_1017c994:;
+    edi = (uintptr_t)(&((struct o_1017c8b0_v10 *)ebx)->a_68[0]);
     ebx = 4u;
-L_1017c99c: ;
-    if (xi_ld32(XI_PTR(unsigned char *, edi) + (0)) != 0u)
+L_1017c99c:;
+    if ((*((struct o_1017c8b0_11 **)edi)) != 0)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, edi) + (0));
+        eax = (uintptr_t)(*((struct o_1017c8b0_11 **)edi));
         *out_edx = edx;
-        pnx_esp = pnx_sp0_src - 0x10u;
-        (KO_MapLocation_VisibleCheck_Block((unsigned char *)(uintptr_t)(uintptr_t)(self), arg1, eax, arg3, eax, 0u, ebx, (*out_edx), 0u, 0u, (pnx_esp - 0x10u), eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        ((XI_AT(-32) KO_MapLocation_VisibleCheck_Block(self, arg1, (uintptr_t)((struct o_1017c8b0_11 *)eax), arg3, (uintptr_t)((struct o_1017c8b0_11 *)eax), 0u, (uint32_t)ebx, (*out_edx), 0u, 0u, (uintptr_t)((struct o_1017c8b0_11 *)eax), &pnx_callee_ebx, out_ecx, out_edx)), 0u);
         t9 = (*out_edx);
         edx = t9;
     }
-    if (ebx != 1u)
+    if (((uint32_t)ebx) != 1u)
     {
-        ebx = ebx - 1u;
-        edi = edi + 4u;
+        ebx = ((uint32_t)ebx) - 1u;
+        edi = (uintptr_t)(((struct o_1017c8b0_11 **)edi) + (1));
         goto L_1017c99c;
     }
-L_1017c9b6: ;
+L_1017c9b6:;
     *out_ebx = in_ebx;
     return;
 }
+
+#undef XiZone_DrawElement
+#undef KO_do_D3DXMatrixMultiply
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define KO_MapLocation_VisibleCheck_Block(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) (XI_SP(a10) KO_MapLocation_VisibleCheck_Block((struct o_1017c8b0_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (a9), (uintptr_t)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14)))

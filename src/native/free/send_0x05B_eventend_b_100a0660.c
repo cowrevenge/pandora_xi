@@ -11,8 +11,9 @@
 #else
 extern uintptr_t gcZoneSendQueSearch(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
 #endif
-uint32_t send_0x05B_eventend_b(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t send_0x05B_eventend_b(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
@@ -20,7 +21,7 @@ uint32_t send_0x05B_eventend_b(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t
     uintptr_t t10;
     uintptr_t t11;
     uint32_t t2;
-    void *t3;
+    uintptr_t t3;
     uint32_t t4;
     uint32_t t5;
     uintptr_t t6;
@@ -38,10 +39,10 @@ uint32_t send_0x05B_eventend_b(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t
     t2 = *((uint16_t *)((unsigned char *)&g_10482f18.f_0_4 + 2));
     ((struct o_100a0510_v9 *)ecx)->f_c = (uint16_t)((uint16_t)t2);
     t3 = g_10480aa4;
-    ((struct o_100a0510_v9 *)ecx)->f_4 = (uintptr_t)t3;
+    ((struct o_100a0510_v9 *)ecx)->f_4 = t3;
     ((struct o_100a0510_v9 *)ecx)->f_10 = (uint16_t)(*((uint16_t *)((unsigned char *)&g_10485f7a.f_0_4 + 2)));
     *out_ecx = ecx;
-    *out_edx = (uintptr_t)t3;
+    *out_edx = t3;
     t4 = *((uint16_t *)((unsigned char *)&g_10485f7a.f_0_4 + 2));
     t5 = (net_get_pending_tag_count(out_eax), (uint32_t)(*out_eax));
     t6 = (*out_ecx);
@@ -70,13 +71,15 @@ uint32_t send_0x05B_eventend_b(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t
         ((struct o_100a0510_v9 *)ecx)->f_8 = 0x40000000u;
     }
     *out_eax = (uint32_t)eax;
-    t11 = XI_CALL((uintptr_t)c_100fc4d0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)ecx, (uintptr_t)0x14u, (uintptr_t)0u);
+    t11 = XI_CALL_AT(0, (uintptr_t)c_100fc4d0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)ecx, (uintptr_t)0x14u, (uintptr_t)0u);
     g_1047fb3a.f_0_2 = (uint16_t)0xffffu;
     return ((uint32_t)t11 & 0xffffff00u) | 1u;
 L_100a06d3:;
     return (uint32_t)eax & 0xffffff00u;
-    return (uint32_t)eax;
+    return eax;
 }
 
+#undef gcZoneSendQueSearch
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define send_0x05B_eventend_b(a0, a1, a2, a3) send_0x05B_eventend_b((uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))
+#define send_0x05B_eventend_b(a0, a1, a2, a3) ((uint32_t)(uintptr_t)(XI_SP(a0) send_0x05B_eventend_b((uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))))

@@ -1,54 +1,34 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1018d410.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1018d410 */
+#define XI_TYPED
 #include "XiString_do_c_str_1018d410.h"
 #include "XiString_Assign_n_1018d4a0.h"
+
+/* not converted yet: XiString_c_str */
+#ifdef XI_JUDGE32
 #include "XiString_c_str_1018d470.h"
-
-uint32_t XiString_do_c_str(unsigned char *self, uint32_t stack_arg, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t esi, uint32_t in_af, uint32_t in_cf, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx)
+#define XiString_c_str(a0, a1) (XiString_c_str)((uint32_t *)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1))
+#else
+extern void XiString_c_str(uintptr_t, uintptr_t *);
+#endif
+uintptr_t XiString_do_c_str(struct o_10155e00_t3 *self, struct o_1018d410_1 *stack_arg, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t esi, uintptr_t in_af, uint32_t in_cf, uintptr_t in_df, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ebp = 0u;
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    uint32_t pnx_callee_esi = 0u;
-uint32_t r1;
-
-    /* 1018d411: mov esi, ecx */
-    /* esi is the original this pointer. */
-
-    /* 1018d413: mov ecx, dword ptr [esp + 8] */
-    /* ecx becomes the incoming stack argument for the first call. */
-
-    /* 1018d417: push -1 */
-    /* 1018d419: call 0x1018d470 */
-    /*
-     * The callee ends in a bare ret, so the caller pops its stack arguments.
-     * It is called with ecx = stack_arg and one stack argument, -1.
-     */
-    *out_ecx = stack_arg;
-    r1 = (XiString_c_str(XI_CAST(uint32_t *, stack_arg), out_eax), 0u);
-
-    /* Preserve the first call's eax for the push below and for the second call. */
-    *out_eax = r1;
-
-    /* 1018d41e: push eax */
-    /* 1018d41f: mov ecx, esi */
-    /* 1018d421: call 0x1018d4a0 */
-    /*
-     * The callee ends in ret 8, so it pops two stack arguments.
-     * Those two stack arguments are eax from the first call and the -1
-     * left on the stack by the first call.
-     */
-    *out_eax = (uint32_t)(uintptr_t)(XiString_Assign_n(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), r1, 0xFFFFFFFFu, in_af, in_cf, in_df, (*out_eax), in_ebp, in_ebx, in_edi, in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_edi, in_esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
-
-    /*
-     * 1018d426: pop esi
-     * 1018d427: ret 4
-     *
-     * eax and edx are whatever the second call left in them.
-     */
+    XI_ENTER
+    uintptr_t pnx_callee_ebp = 0u;
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_edx = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    struct x_menu_conf1 *r1;
+    *out_ecx = (uintptr_t)stack_arg;
+    r1 = (XiString_c_str((uintptr_t)stack_arg, out_eax), (struct x_menu_conf1 *)0);
+    *out_eax = (uintptr_t)r1;
+    *out_eax = (XI_AT(-12) XiString_Assign_n(0u, (uintptr_t)self, (uintptr_t)r1, 0xFFFFFFFFu, in_af, in_cf, in_df, (*out_eax), in_ebp, in_ebx, in_edi, in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
     return (*out_eax);
     return 0u;
 }
+
+#undef XiString_c_str
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiString_do_c_str(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19) ((uint32_t)(uintptr_t)(XI_SP(a17) XiString_do_c_str((struct o_10155e00_t3 *)(uintptr_t)(a0), (struct o_1018d410_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (uintptr_t)(uintptr_t)(a6), (a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t)(uintptr_t)(a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a11), (uintptr_t)(uintptr_t)(a12), (a13), (a14), (a15), (a16), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19))))

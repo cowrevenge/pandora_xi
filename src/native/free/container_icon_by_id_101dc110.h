@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void container_icon_by_id(struct o_100fcad0_0 *param_1, uintptr_t *out_eax);
+void container_icon_by_id(struct o_100c4b00_v29 *param_1, uintptr_t *out_eax);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define container_icon_by_id(a0, a1) container_icon_by_id((struct o_100fcad0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
+#define container_icon_by_id(a0, a1) container_icon_by_id((struct o_100c4b00_v29 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
 #endif

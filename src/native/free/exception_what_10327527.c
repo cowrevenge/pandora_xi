@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "exception_what_10327527.h"
 
-uintptr_t exception_what(struct o_10156190_0 *self)
+uintptr_t exception_what(struct o_1001b0f0_v29 *self)
 {
     uintptr_t p = self->f_4;
     if (p != 0)
@@ -14,4 +14,4 @@ uintptr_t exception_what(struct o_10156190_0 *self)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define exception_what(a0) ((uint32_t)(uintptr_t)exception_what((struct o_10156190_0 *)(uintptr_t)(a0)))
+#define exception_what(a0) ((uint32_t)(uintptr_t)exception_what((struct o_1001b0f0_v29 *)(uintptr_t)(a0)))

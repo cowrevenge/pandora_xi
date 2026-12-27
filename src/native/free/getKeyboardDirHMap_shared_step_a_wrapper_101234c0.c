@@ -36,5 +36,8 @@ void getKeyboardDirHMap_shared_step_a_wrapper(uint32_t param_1, uint32_t in_esi,
     return;
 }
 
+#undef getKeyboardDirHMap_shared_step_a_wrapper_shared_step
+#undef getKeyboardDirHMap_shared_step_a
+
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define getKeyboardDirHMap_shared_step_a_wrapper(a0, a1, a2, a3, a4) getKeyboardDirHMap_shared_step_a_wrapper((a0), (a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

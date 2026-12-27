@@ -1,46 +1,79 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101de0c0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101de0c0 */
+#define XI_TYPED
 #include "YkWndBazarBuyCtrl_GetHelp_101de0c0.h"
-#include "fn_10312031_10312031.h"
-#include "menu_itemctrl_fn_100e0350_100e0350.h"
 
-uint32_t YkWndBazarBuyCtrl_GetHelp(uint32_t pnx_entry, unsigned char *self, uint32_t in_ebp, uint32_t in_edx, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+/* not converted yet: menu_itemctrl_fn_100e0350 */
+#ifdef XI_JUDGE32
+#include "menu_itemctrl_fn_100e0350_100e0350.h"
+#define menu_itemctrl_fn_100e0350(a0) (menu_itemctrl_fn_100e0350)((uint32_t *)(uintptr_t)(a0))
+#else
+extern void menu_itemctrl_fn_100e0350(uintptr_t *);
+#endif
+/* not converted yet: fn_10312031 */
+#ifdef XI_JUDGE32
+#include "fn_10312031_10312031.h"
+#ifdef XI_STACK
+#define fn_10312031(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11, a12, a13, ...) ((uintptr_t)(uint32_t)(fn_10312031)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)xi_up(xi_my + (sp), (uint32_t[]){__VA_ARGS__}, sizeof((uint32_t[]){__VA_ARGS__}) / 4), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13)))
+#else
+#define fn_10312031(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11, a12, a13, ...) ((uintptr_t)(uint32_t)(fn_10312031)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13)))
+#endif
+#else
+extern uintptr_t fn_10312031(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
+#define fn_10312031(sp, ...) (fn_10312031)(__VA_ARGS__)
+#endif
+uintptr_t YkWndBazarBuyCtrl_GetHelp(uint32_t pnx_entry, struct o_101de0c0_1 *self, uintptr_t in_ebp, uint32_t in_edx, uintptr_t in_esi, struct o_101de0c0_1 *machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_callee_ebp = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
-uint32_t eax;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#else
+    uint32_t l_4;
+#endif
+    uintptr_t pnx_callee_ebp = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uint32_t eax;
     uint32_t ecx;
-    uint32_t edx;
+    uintptr_t edx;
     int64_t q4;
     uint32_t t1;
-    uint32_t t10;
-    uint32_t t11;
-    uint32_t t2;
+    uintptr_t t10;
+    uintptr_t t11;
+    uintptr_t t2;
     uint32_t t3;
     uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
+    uintptr_t t6;
+    uintptr_t t7;
     uint32_t t8;
     uint32_t t9;
-    ;
     switch (pnx_entry)
     {
-    case 0x101de0e7u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); self = XI_CAST(unsigned char *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_101de0e7;
-    case 0x101de10bu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_101de10b;
-    default: break;
+        case 1:
+            eax = (uint32_t)(*out_eax);
+            ecx = (uint32_t)(*out_ecx);
+            edx = (*out_edx);
+            self = machine_esi;
+            in_esi = l_4;
+            *out_esi = l_4;
+            goto E_101de0e7;
+        case 2:
+            eax = (uint32_t)(*out_eax);
+            ecx = (uint32_t)(*out_ecx);
+            edx = (*out_edx);
+            in_esi = l_4;
+            *out_esi = l_4;
+            goto E_101de10b;
+        default:
+            break;
     }
-E_101de0c0:
-    *out_ecx = (uint32_t)(uintptr_t)(self);
+E_101de0c0:;
+    *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t1 = (menu_itemctrl_fn_100e0350((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t1 = (menu_itemctrl_fn_100e0350(out_eax), 0u);
     t2 = (*out_ecx);
-    t3 = (*out_edx);
+    t3 = (uint32_t)(*out_edx);
     q4 = (int64_t)cow_muls(0x51eb851fu, (uint16_t)t1);
-    t5 = (uint32_t)((int32_t)cow_qhi(q4) >> 5u);
-    if ((uint16_t)(t5 + (t5 >> 0x1fu)) == 0u)
+    t5 = (uint32_t)(((int32_t)cow_qhi(q4)) >> 5u);
+    if (((uint16_t)(t5 + (t5 >> 0x1fu))) == 0u)
     {
         eax = t5 >> 0x1fu;
         ecx = (uint16_t)t1;
@@ -50,29 +83,34 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
     eax = t5 >> 0x1fu;
     ecx = (uint16_t)t1;
     edx = t5 + (t5 >> 0x1fu);
-E_101de0e7:
+E_101de0e7:;
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = (uint16_t)edx;
-    pnx_esp = pnx_sp0_src - 0x8u;
-    t6 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xau, 0x13u);
+    t6 = XI_CALL_AT(-8, (uintptr_t)c_10152ef0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)0xau, (uintptr_t)0x13u);
     t7 = (*out_ecx);
-    t8 = (*out_edx);
+    t8 = (uint32_t)(*out_edx);
     *out_edx = t8;
-    fn_10312031(0u, XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(uintptr_t)(self + 0x16u), t6, in_ebp, edx, in_esi, in_esi, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
-    t9 = (*out_edx);
+    ((uint32_t)fn_10312031(-20, 0x0u, (*out_ecx), (uintptr_t)(&self->p_16), t6, in_ebp, edx, in_esi, in_esi, out_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&self->p_16), t6));
+    t9 = (uint32_t)(*out_edx);
     *out_esi = in_esi;
     *out_edx = t9;
-    return (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x16u);
-L_101de10b: ;
-E_101de10b:
+    return (uintptr_t)(&self->p_16);
+L_101de10b:;
+E_101de10b:;
     *out_eax = eax;
     *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t10 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 0xeu, 0x2fu);
+    t10 = XI_CALL_AT(-4, (uintptr_t)c_10152ef0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)0xeu, (uintptr_t)0x2fu);
     t11 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t11;
     return t10;
     return eax;
 }
+
+#undef menu_itemctrl_fn_100e0350
+#undef fn_10312031
+#undef l_4
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndBazarBuyCtrl_GetHelp(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)(XI_SP(a6) YkWndBazarBuyCtrl_GetHelp(((a0) == 0x101de0e7u ? 1u : (a0) == 0x101de10bu ? 2u : 0u), (struct o_101de0c0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (struct o_101de0c0_1 *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))))

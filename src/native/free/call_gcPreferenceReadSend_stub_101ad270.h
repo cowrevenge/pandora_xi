@@ -4,5 +4,5 @@
 #include "objects64.h"
 uint32_t call_gcPreferenceReadSend_stub(void *arg, uintptr_t *out_eax);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define call_gcPreferenceReadSend_stub(a0, a1, a2) call_gcPreferenceReadSend_stub((void *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2))
+#define call_gcPreferenceReadSend_stub(a0, a1, a2) (XI_SP(a1) call_gcPreferenceReadSend_stub((void *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2)))
 #endif

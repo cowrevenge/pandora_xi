@@ -1,15 +1,19 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100dd990.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100dd990 */
+#define XI_TYPED
 #include "packet_byte_to_radians_100dd990.h"
 
-uint32_t packet_byte_to_radians(uint32_t pnx_sp0_src, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uint32_t packet_byte_to_radians(uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-uint32_t t1;
+    uint32_t a_4;
+    a_4 = arg_0x4;
+    uint32_t t1;
     t1 = (uint8_t)arg_0x4;
-    arg_0x4 = (uint32_t)(t1);
-    xi_st32(pnx_sp0 + 4u, t1);
-    xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)arg_0x4 * (double)(XI_GLOBAL(float, 0x10331818u))) * (double)(XI_GLOBAL(float, 0x1032ae50u))));
+    arg_0x4 = t1;
+    a_4 = t1;
+    xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((int32_t)arg_0x4)) * ((double)g_10331818)) * ((double)g_1032ae50)));
     return 0u;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define packet_byte_to_radians(a0, a1, a2, a3, a4) packet_byte_to_radians((a1), (a2), (a3), (a4))

@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "CBaseList_GetTailPositionI_10269b70.h"
 
-void CBaseList_GetTailPositionI(struct o_10109e50_v18 *param_1, uintptr_t *out_eax)
+void CBaseList_GetTailPositionI(struct o_1002c800_v8 *param_1, uintptr_t *out_eax)
 {
     *out_eax = param_1->f_4;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CBaseList_GetTailPositionI(a0, a1) CBaseList_GetTailPositionI((struct o_10109e50_v18 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
+#define CBaseList_GetTailPositionI(a0, a1) CBaseList_GetTailPositionI((struct o_1002c800_v8 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

@@ -1,23 +1,24 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101c7c50.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101c7c50 */
+#define XI_TYPED
 #include "YkCommon_InitFourSlots_101c7c50.h"
 
-void YkCommon_InitFourSlots(uint32_t param_1)
+void YkCommon_InitFourSlots(struct o_101c7c50_0 *param_1)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t puVar1;
-    int iVar2;
+    uintptr_t puVar1;
+    uint32_t iVar2;
     iVar2 = 0;
-      puVar1 = (uint32_t)(param_1 + 0x10);
-      do {
-        xi_st32(XI_PTR(unsigned char *, param_1 + iVar2 * 4), (uint32_t)(0));
-        xi_st32(XI_PTR(unsigned char *, param_1 + 0x18 + iVar2 * 4), (uint32_t)(0));
-        xi_st16(XI_PTR(unsigned char *, puVar1) + (0), (uint16_t)(0xffff));
+    puVar1 = (uintptr_t)(&param_1->a_0[4]);
+    do
+    {
+        param_1->a_0[(int32_t)iVar2].f_0 = 0;
+        param_1->a_18[(int32_t)iVar2] = 0;
+        *((uint16_t *)puVar1) = (uint16_t)0xffff;
         iVar2 = iVar2 + 1;
-        puVar1 = puVar1 + 2u * (uint32_t)(1);
-      } while (iVar2 < 4);
-      return;
-/* COW_LIFTED END */
+        puVar1 = (uintptr_t)(((uint16_t *)puVar1) + (1));
+    }
+    while (iVar2 < 4);
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkCommon_InitFourSlots(a0) YkCommon_InitFourSlots((struct o_101c7c50_0 *)(uintptr_t)(a0))

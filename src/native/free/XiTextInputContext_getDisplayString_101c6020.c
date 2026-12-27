@@ -1,35 +1,56 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101c6020.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101c6020 */
+#define XI_TYPED
 #include "XiTextInputContext_getDisplayString_101c6020.h"
 #include "XiTextInputManager_copyDisplayString_101c69b0.h"
 
-uint32_t XiTextInputContext_getDisplayString(uint32_t pnx_entry, unsigned char *self, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_esi)
+uintptr_t XiTextInputContext_getDisplayString(uint32_t pnx_entry, uintptr_t self, uintptr_t in_esi, uintptr_t machine_esi, uintptr_t *out_eax, uintptr_t *out_esi)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
-uint32_t eax;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#else
+    uint32_t l_4;
+#endif
+    uintptr_t eax;
     uint32_t t1;
-    ;
     switch (pnx_entry)
     {
-    case 0x101c6033u: self = XI_CAST(unsigned char *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_101c6033;
-    case 0x101c6044u: eax = (*out_eax); self = XI_CAST(unsigned char *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_101c6044;
-    case 0x101c6050u: in_esi = xi_ld32(pnx_sp0 + (-4)); self = XI_CAST(unsigned char *, (*out_eax) - 0x3a0u); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_101c6050;
-    default: break;
+        case 1:
+            self = machine_esi;
+            in_esi = l_4;
+            *out_esi = l_4;
+            goto E_101c6033;
+        case 2:
+            eax = (*out_eax);
+            self = machine_esi;
+            in_esi = l_4;
+            *out_esi = l_4;
+            goto E_101c6044;
+        case 3:
+            in_esi = l_4;
+            self = (uint32_t)(*out_eax) - 0x3a0u;
+            *out_esi = l_4;
+            goto E_101c6050;
+        default:
+            break;
     }
-E_101c6020:
-    if (xi_ld8(self + (1684)) != 0u)
+E_101c6020:;
+    if (((struct o_101c6020_1 *)self)->f_694 != 0u)
     {
-E_101c6033:
-        *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x3a0u);
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-        t1 = (XiTextInputManager_copyDisplayString(XI_CAST(unsigned char *, xi_ld32(self + (1696))), 0u), 0u);
+    E_101c6033:;
+        *out_eax = self + 0x3a0u;
+        t1 = (XiTextInputManager_copyDisplayString(((struct o_101c6020_1 *)self)->f_6a0, 0u), 0u);
         eax = t1;
-E_101c6044:
-        xi_st32(self + (1680), (uint32_t)(eax));
+    E_101c6044:;
+        ((struct o_101c6020_1 *)self)->f_690 = eax;
     }
-E_101c6050:
+E_101c6050:;
     *out_esi = in_esi;
-    return (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x3a0u);
+    return self + 0x3a0u;
     return eax;
 }
+
+#undef l_4
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiTextInputContext_getDisplayString(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a4) XiTextInputContext_getDisplayString(((a0) == 0x101c6033u ? 1u : (a0) == 0x101c6044u ? 2u : (a0) == 0x101c6050u ? 3u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))

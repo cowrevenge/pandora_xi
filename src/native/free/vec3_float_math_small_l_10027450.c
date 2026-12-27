@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "vec3_float_math_small_l_10027450.h"
 
-void vec3_float_math_small_l(struct o_1001e6d0_1 *arg1, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+void vec3_float_math_small_l(struct o_1001e7d0_1 *arg1, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     double d1;
     double d2;
@@ -19,4 +19,4 @@ void vec3_float_math_small_l(struct o_1001e6d0_1 *arg1, float arg_0x8, double *p
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define vec3_float_math_small_l(a0, a1, a2, a3, a4, a5) vec3_float_math_small_l((struct o_1001e6d0_1 *)(uintptr_t)(a0), (a2), (a3), (a4), (a5))
+#define vec3_float_math_small_l(a0, a1, a2, a3, a4, a5) vec3_float_math_small_l((struct o_1001e7d0_1 *)(uintptr_t)(a0), (a2), (a3), (a4), (a5))

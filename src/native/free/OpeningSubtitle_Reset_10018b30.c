@@ -4,7 +4,7 @@
 
 void OpeningSubtitle_Reset(struct o_10018b30_0 *param_1)
 {
-    if ((param_1->f_4 != 0) && ((*param_1->f_4) != 0))
+    if ((param_1->f_4 != 0) && (param_1->f_4->a_0[0].f_0 != 0))
     {
         param_1->f_c = 0;
         param_1->f_10 = 0;

@@ -1,44 +1,49 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102a5080.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102a5080 */
+#define XI_TYPED
 #include "fn_102a5080_102a5080.h"
 
-uint32_t fn_102a5080(uint32_t arg1, uint32_t in_fswx, uint32_t pnx_sp0_src, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uint32_t fn_102a5080(struct o_102a5080_0 *arg1, uint32_t in_fswx, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-double d1;
-    uint32_t eax;
+    double d1;
+    uintptr_t eax;
     uint32_t ecx;
     uint32_t edx;
-    uint32_t esi;
-    if (xi_ld32(XI_PTR(unsigned char *, arg1) + (84)) != 0u)
+    uintptr_t esi;
+    if (arg1->f_54 != 0u)
     {
-        edx = xi_ld32(XI_PTR(unsigned char *, arg1) + (84));
+        edx = arg1->f_54;
         goto L_102a5090;
     }
     return 0u;
-L_102a5090: ;
-    if ((int32_t)edx <= 0)
+L_102a5090:;
+    if (((int32_t)edx) <= 0)
     {
         ecx = 0u;
     }
     else
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (100));
+        eax = arg1->f_64;
         ecx = 0u;
         esi = eax;
-L_102a509b: ;
+    L_102a509b:;
         d1 = (double)arg_0x8;
-        if (d1 < (double)xi_ldf32(XI_PTR(unsigned char *, esi) + (0))) goto L_102a50b0;
-        eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d1, (double)xi_ldf32(XI_PTR(unsigned char *, esi) + (0)), (*pnx_top), 0u, in_fswx);
-        if ((int32_t)(ecx + 1u) < (int32_t)edx)
+        if (d1 < ((double)((struct o_102a5080_v5 *)esi)->f_0))
+        {
+            goto L_102a50b0;
+        }
+        eax = ((uint32_t)eax & 0xffff0000u) | ((uint16_t)xi_fsw(d1, (double)((struct o_102a5080_v5 *)esi)->f_0, (*pnx_top), 0u, in_fswx));
+        if (((int32_t)(ecx + 1u)) < ((int32_t)edx))
         {
             ecx = ecx + 1u;
-            esi = esi + 0x30u;
+            esi = (uintptr_t)((((struct o_102a5080_v5 *)esi) + (1)));
             goto L_102a509b;
         }
         ecx = ecx + 1u;
     }
-L_102a50b0: ;
+L_102a50b0:;
     return ecx;
-    return eax;
+    return (uint32_t)eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define fn_102a5080(a0, a1, a2, a3, a4, a5, a6) fn_102a5080((struct o_102a5080_0 *)(uintptr_t)(a0), (a1), (a3), (a4), (a5), (a6))

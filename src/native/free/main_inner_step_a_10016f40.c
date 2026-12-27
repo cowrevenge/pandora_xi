@@ -4,6 +4,7 @@
 
 void main_inner_step_a(uint32_t pnx_entry, void *self, uint32_t in_eax, uintptr_t *out_ecx)
 {
+    XI_ENTER
     uint32_t eax;
     switch (pnx_entry)
     {
@@ -29,7 +30,7 @@ E_10016f40:;
         {
             eax = g_10456a40;
         E_10016f52:;
-            XI_CALL((uintptr_t)eax, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)1u);
+            XI_CALL_AT(0, (uintptr_t)eax, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)1u);
         }
     }
 E_10016f57:;
@@ -37,4 +38,4 @@ E_10016f57:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define main_inner_step_a(a0, a1, a2, a3, a4) main_inner_step_a(((a0) == 0x10016f49u ? 1u : (a0) == 0x10016f52u ? 2u : (a0) == 0x10016f57u ? 3u : 0u), (void *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4))
+#define main_inner_step_a(a0, a1, a2, a3, a4) (XI_SP(a3) main_inner_step_a(((a0) == 0x10016f49u ? 1u : (a0) == 0x10016f52u ? 2u : (a0) == 0x10016f57u ? 3u : 0u), (void *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4)))

@@ -13,9 +13,11 @@ void DmsgText_GetEntryPtr_method(uintptr_t param_1, uint32_t param_2, uintptr_t 
 {
     *out_eax = param_2;
     *out_ecx = param_1;
-    *out_eax = DmsgText_GetEntryPtr(0x0u, 0u, (*out_ecx), (*out_eax), out_edx);
+    *out_eax = (uintptr_t)((struct o_10156630_2 *)DmsgText_GetEntryPtr(0x0u, 0u, (*out_ecx), (*out_eax), out_edx));
     return;
 }
+
+#undef DmsgText_GetEntryPtr
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define DmsgText_GetEntryPtr_method(a0, a1, a2, a3, a4) DmsgText_GetEntryPtr_method((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

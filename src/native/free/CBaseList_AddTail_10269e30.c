@@ -1,68 +1,76 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10269e30.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10269e30 */
+#define XI_TYPED
 #include "CBaseList_AddTail_10269e30.h"
 #include "Allocator_Generic_10311bfb.h"
 #include "CBaseList_AddHeadI_10269d20.h"
 #include "CBaseList_AddTailI_10269cb0.h"
 
-void CBaseList_AddTail(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax)
+void CBaseList_AddTail(struct o_10269e30_0 *self, struct o_10269e30_1 *arg1, uintptr_t arg2, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax)
 {
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
-    uint32_t t1;
+    XI_ENTER
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edx = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    struct o_10269ac0_v15 *t1;
     uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
+    struct o_101c5930_1 *t3;
+    uintptr_t *t4;
     uint32_t t5;
-    if (arg1 != 0u) goto L_10269e4b;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    *out_eax = (uint32_t)(uintptr_t)((CBaseList_AddHeadI((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg2, eax, edx, (pnx_esp - 0x8u)), 0u));
-    return;
-L_10269e4b: ;
-    if (arg1 != xi_ld32(self + (4))) goto L_10269e61;
-    pnx_esp = pnx_sp0_src - 0x8u;
-    *out_eax = (uint32_t)(uintptr_t)((CBaseList_AddTailI(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg2, edx, in_esi, in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi), 0u));
-    return;
-L_10269e61: ;
-    if (xi_ld32(self + (20)) == 0u)
+    if (arg1 != 0)
     {
-        eax = xi_ld32(self + (20));
-    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
+        goto L_10269e4b;
+    }
+    *out_eax = (uint32_t)((uint32_t)((XI_AT(-8) CBaseList_AddHeadI((struct o_10269d20_0 *)self, arg2, eax, (uint32_t)edx)), 0u));
+    return;
+L_10269e4b:;
+    if ((uintptr_t)arg1 != (uintptr_t)self->f_4)
+    {
+        goto L_10269e61;
+    }
+    *out_eax = (uint32_t)((uint32_t)((XI_AT(-16) CBaseList_AddTailI(0u, (struct o_10269cb0_1 *)self, arg2, edx, in_esi, (struct o_10269cb0_1 *)in_esi, out_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi)), 0u));
+    return;
+L_10269e61:;
+    if (self->f_14 == 0)
+    {
+        eax = (uintptr_t)self->f_14;
+        ecx = (uintptr_t)self;
         edx = in_edx;
         goto L_10269e79;
     }
-    eax = xi_ld32(self + (20));
-    t1 = xi_ld32(XI_PTR(unsigned char *, eax) + (4));
-    t2 = xi_ld32(self + (16));
-    xi_st32(self + (20), (uint32_t)(t1));
-    xi_st32(self + (16), (uint32_t)(t2 - 1u));
-    if (eax != 0u) goto L_10269e8c;
-    ecx = t2 - 1u;
-    edx = t1;
-L_10269e79: ;
-    *out_eax = eax;
-    pnx_esp = pnx_sp0_src - 0x8u;
-    t3 = Allocator_Generic(0xcu, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, &pnx_callee_edx);
-    if (t3 != 0u)
+    eax = (uintptr_t)self->f_14;
+    t1 = ((struct o_10269ac0_v15 *)eax)->f_4;
+    t2 = self->f_10;
+    self->f_14 = t1;
+    self->f_10 = (uint32_t)(t2 - 1u);
+    if (((struct o_10269ac0_v15 *)eax) != 0)
     {
-        eax = t3;
+        goto L_10269e8c;
+    }
+    ecx = t2 - 1u;
+    edx = (uintptr_t)t1;
+L_10269e79:;
+    *out_eax = eax;
+    t3 = ((struct o_101c5930_1 *)(XI_AT(-24) Allocator_Generic(XI_ROOM(0xcu), out_eax, &pnx_callee_ecx, &pnx_callee_edx)));
+    if (t3 != 0)
+    {
+        eax = (uintptr_t)t3;
         goto L_10269e8c;
     }
     return;
-L_10269e8c: ;
-    xi_st32(XI_PTR(unsigned char *, eax) + (8), (uint32_t)(arg2));
-    t4 = xi_ld32(XI_PTR(unsigned char *, arg1) + (4));
-    xi_st32(XI_PTR(unsigned char *, eax) + (0), (uint32_t)(arg1));
-    xi_st32(XI_PTR(unsigned char *, eax) + (4), (uint32_t)(t4));
-    xi_st32(XI_PTR(unsigned char *, t4) + (0), (uint32_t)(eax));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (4), (uint32_t)(eax));
-    t5 = xi_ld32(self + (8)) + 1u;
-    xi_st32(self + (8), (uint32_t)(t5));
+L_10269e8c:;
+    ((struct o_10055640_0 *)eax)->f_8 = arg2;
+    t4 = arg1->f_4;
+    ((struct o_10055640_0 *)eax)->f_0 = (uintptr_t)arg1;
+    ((struct o_10055640_0 *)eax)->f_4 = (uintptr_t)t4;
+    *t4 = (uintptr_t)((struct o_10055640_0 *)eax);
+    arg1->f_4 = (uintptr_t *)((struct o_10055640_0 *)eax);
+    t5 = self->f_8 + 1u;
+    self->f_8 = t5;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CBaseList_AddTail(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a6) CBaseList_AddTail((struct o_10269e30_0 *)(uintptr_t)(a0), (struct o_10269e30_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7)))

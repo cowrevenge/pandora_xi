@@ -4,7 +4,7 @@
 
 void XiString_get_member_a(struct o_10156810_0 *param_1, uintptr_t *out_eax)
 {
-    *out_eax = param_1->f_18;
+    *out_eax = param_1->a_8[4];
     return;
 }
 

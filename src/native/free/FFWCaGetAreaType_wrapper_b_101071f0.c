@@ -17,5 +17,7 @@ void FFWCaGetAreaType_wrapper_b(uint32_t param_1, uint32_t param_2, uint32_t par
     return;
 }
 
+#undef FFWCaGetAreaType
+
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define FFWCaGetAreaType_wrapper_b(a0, a1, a2, a3, a4, a5) FFWCaGetAreaType_wrapper_b((a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

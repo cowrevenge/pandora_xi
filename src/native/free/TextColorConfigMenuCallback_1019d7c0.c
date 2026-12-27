@@ -5,7 +5,7 @@
 void TextColorConfigMenuCallback(uint32_t param_1, uintptr_t *out_edx)
 {
     *out_edx = (uintptr_t)g_10669078;
-    uintptr_t uVar1;
+    uint32_t uVar1;
     if (g_10669078 != 0)
     {
         uVar1 = 0x24;

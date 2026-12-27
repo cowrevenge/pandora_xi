@@ -15,5 +15,7 @@ void YmSoundElem_YmSoundElem_EntryExist_wrapper(uintptr_t *out_eax, uintptr_t *o
     return;
 }
 
+#undef CYySoundElem_FindInQueue
+
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define YmSoundElem_YmSoundElem_EntryExist_wrapper(a0, a1, a2) YmSoundElem_YmSoundElem_EntryExist_wrapper((uintptr_t *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

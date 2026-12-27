@@ -21,5 +21,7 @@ uint32_t gcGuildGetList_do_gcGuildGetList_shared_step(uint32_t arg1, uint32_t ar
     return 0u;
 }
 
+#undef game_do_ntTimeGetSec
+
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define gcGuildGetList_do_gcGuildGetList_shared_step(a0, a1, a2, a3, a4, a5, a6) gcGuildGetList_do_gcGuildGetList_shared_step((a0), (a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))

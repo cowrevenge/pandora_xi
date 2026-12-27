@@ -1,18 +1,18 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e6370.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100e6370 */
+#define XI_TYPED
 #include "NetCellFont_ClearBit0Slot_100e6370.h"
 
-uint32_t NetCellFont_ClearBit0Slot(uint32_t param)
+uintptr_t NetCellFont_ClearBit0Slot(uint32_t param)
 {
-uint32_t eax = (uint32_t)(int32_t)(int16_t)param;
-    uint32_t ecx = (XI_GLOBAL(uint32_t, 0x104df770u));
-
-    eax = (uint32_t)(eax << 8);
-    eax = (uint32_t)(eax + ecx + 0xb8cu);
-
-    uint32_t value = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
-    xi_st32(XI_PTR(unsigned char *, eax) + (0), (uint32_t)((uint32_t)(value & 0xfffffffeu)));
-
-    return eax;
+    uintptr_t eax = (uint32_t)((int32_t)((int16_t)param));
+    uintptr_t ecx = g_104df770;
+    eax = (uint32_t)(((uint32_t)eax) << 8);
+    eax = (uint32_t)((((uint32_t)eax) + (uint32_t)ecx) + 0xb8cu);
+    uint32_t value = *((uint32_t *)eax);
+    *((uint32_t *)eax) = (uint32_t)((uint32_t)(value & 0xfffffffeu));
+    return (uintptr_t)((uint32_t *)eax);
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define NetCellFont_ClearBit0Slot(a0) ((uint32_t)(uintptr_t)NetCellFont_ClearBit0Slot((a0)))

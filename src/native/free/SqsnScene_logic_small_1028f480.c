@@ -1,13 +1,15 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1028f480.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1028f480 */
+#define XI_TYPED
 #include "SqsnScene_logic_small_1028f480.h"
 
-void SqsnScene_logic_small(uint32_t arg1, uint32_t arg2, uint32_t pnx_sp0_src, float arg_0xc, uint32_t *out_edx)
+void SqsnScene_logic_small(struct o_1028f480_0 *arg1, uint32_t arg2, float arg_0xc, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-double d1;
+    double d1;
     d1 = (double)arg_0xc;
-    xi_stf32(XI_PTR(unsigned char *, arg2 * 0x2cu + xi_ld32(XI_PTR(unsigned char *, arg1) + (72))), (float)((float)d1));
+    arg1->f_48->a_0[(int32_t)arg2].f_0 = (float)((float)d1);
     *out_edx = arg2 * 0xbu;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define SqsnScene_logic_small(a0, a1, a2, a3, a4) SqsnScene_logic_small((struct o_1028f480_0 *)(uintptr_t)(a0), (a1), (a3), (uintptr_t *)(uintptr_t)(a4))

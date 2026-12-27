@@ -8,13 +8,24 @@
 
 uintptr_t pol_do_STATUS_ActiveCharIndexGet(uint32_t pnx_entry, void *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    XI_ENTER
+#ifdef XI_STACK
+#define l_80 (*(uintptr_t *)(uintptr_t)(xi_my + (-128)))
+#define l_7c (*(uint32_t *)(uintptr_t)(xi_my + (-124)))
+#define l_78 (*(uint32_t *)(uintptr_t)(xi_my + (-120)))
+#define l_74 (*(uint32_t *)(uintptr_t)(xi_my + (-116)))
+#define l_70 (*(uintptr_t *)(uintptr_t)(xi_my + (-112)))
+#define l_6c (*(uintptr_t *)(uintptr_t)(xi_my + (-108)))
+#define l_68 (*(struct x_FsWordEntry *)(uintptr_t)(xi_my + (-104)))
+#else
     uintptr_t l_80;
     uint32_t l_7c;
     uint32_t l_78;
     uint32_t l_74;
     uintptr_t l_70;
     uintptr_t l_6c;
-    struct x_CTkPost l_68;
+    struct x_FsWordEntry l_68;
+#endif
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
@@ -104,7 +115,7 @@ E_100f17f0:;
     *out_eax = (uintptr_t)(&l_68);
     *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = XI_CALL((uintptr_t)c_100f1910, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
+    t1 = XI_CALL_AT(-108, (uintptr_t)c_100f1910, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
     t2 = (*out_ecx);
     t3 = (uint32_t)(*out_edx);
     eax = t1;
@@ -114,7 +125,7 @@ E_100f17fd:;
     l_70 = eax;
     *out_eax = eax;
     *out_edx = (uint32_t)edx;
-    t4 = XI_CALL((uintptr_t)c_100f1580, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
+    t4 = XI_CALL_AT(-112, (uintptr_t)c_100f1580, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
     t5 = (uint32_t)(*out_edx);
     eax = t4;
     edx = t5;
@@ -193,5 +204,13 @@ E_100f1862:;
     return eax;
 }
 
+#undef l_68
+#undef l_6c
+#undef l_70
+#undef l_74
+#undef l_78
+#undef l_7c
+#undef l_80
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define pol_do_STATUS_ActiveCharIndexGet(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)pol_do_STATUS_ActiveCharIndexGet(((a0) == 0x100f17fdu ? 1u : (a0) == 0x100f1803u ? 2u : (a0) == 0x100f180au ? 3u : (a0) == 0x100f1814u ? 4u : (a0) == 0x100f181bu ? 5u : (a0) == 0x100f1822u ? 6u : (a0) == 0x100f182cu ? 7u : (a0) == 0x100f1833u ? 8u : (a0) == 0x100f183au ? 9u : (a0) == 0x100f1856u ? 10u : (a0) == 0x100f185fu ? 11u : (a0) == 0x100f1862u ? 12u : 0u), (void *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))
+#define pol_do_STATUS_ActiveCharIndexGet(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)(XI_SP(a3) pol_do_STATUS_ActiveCharIndexGet(((a0) == 0x100f17fdu ? 1u : (a0) == 0x100f1803u ? 2u : (a0) == 0x100f180au ? 3u : (a0) == 0x100f1814u ? 4u : (a0) == 0x100f181bu ? 5u : (a0) == 0x100f1822u ? 6u : (a0) == 0x100f182cu ? 7u : (a0) == 0x100f1833u ? 8u : (a0) == 0x100f183au ? 9u : (a0) == 0x100f1856u ? 10u : (a0) == 0x100f185fu ? 11u : (a0) == 0x100f1862u ? 12u : 0u), (void *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))))

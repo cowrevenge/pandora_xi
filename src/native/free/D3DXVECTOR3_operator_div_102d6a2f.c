@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "D3DXVECTOR3_operator_div_102d6a2f.h"
 
-void D3DXVECTOR3_operator_div(struct o_1001e6d0_1 *self, struct o_1001e6d0_1 *arg1, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+void D3DXVECTOR3_operator_div(struct o_1001e7d0_1 *self, struct o_1001e7d0_1 *arg1, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     double d1;
     double d2;
@@ -20,4 +20,4 @@ void D3DXVECTOR3_operator_div(struct o_1001e6d0_1 *self, struct o_1001e6d0_1 *ar
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DXVECTOR3_operator_div(a0, a1, a2, a3, a4, a5, a6) D3DXVECTOR3_operator_div((struct o_1001e6d0_1 *)(uintptr_t)(a0), (struct o_1001e6d0_1 *)(uintptr_t)(a1), (a3), (a4), (a5), (a6))
+#define D3DXVECTOR3_operator_div(a0, a1, a2, a3, a4, a5, a6) D3DXVECTOR3_operator_div((struct o_1001e7d0_1 *)(uintptr_t)(a0), (struct o_1001e7d0_1 *)(uintptr_t)(a1), (a3), (a4), (a5), (a6))

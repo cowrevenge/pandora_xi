@@ -4,7 +4,7 @@
 
 void XiAtelMess_XiAtelMess_get_member_for_XiEvent_StepTimedMessage_c(struct o_100c3150_0 *param_1, uintptr_t *out_eax)
 {
-    *out_eax = (uint32_t)((uint32_t)((uint32_t)((((uint32_t)(*out_eax)) & 0xffff0000u) | (((uint32_t)param_1->f_4a) & 0xffffu))));
+    *out_eax = (uint32_t)((uint32_t)((uint32_t)(((uint32_t)(*out_eax) & 0xffff0000u) | (((uint32_t)param_1->f_4a) & 0xffffu))));
     return;
 }
 

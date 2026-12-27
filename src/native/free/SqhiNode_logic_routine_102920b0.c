@@ -1,77 +1,91 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102920b0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102920b0 */
+#define XI_TYPED
 #include "SqhiNode_logic_routine_102920b0.h"
 #include "Mat4x4_float_math_routine_1027fee0.h"
 #include "SqMat44_float_math_routine_102805c0.h"
-#include "SqhiNode_logic_routine_102920b0.h"
 
-void SqhiNode_logic_routine(uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void SqhiNode_logic_routine(struct o_102920b0_0 *arg1, uintptr_t arg2, uint32_t in_edi, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    XI_ENTER
+#ifdef XI_STACK
+#define l_60 (*(uintptr_t *)(uintptr_t)(xi_my + (-96)))
+#define l_5c (*(uintptr_t *)(uintptr_t)(xi_my + (-92)))
+#define l_58 (*(uintptr_t *)(uintptr_t)(xi_my + (-88)))
+#define l_54 (*(uintptr_t *)(uintptr_t)(xi_my + (-84)))
+#define l_50 (*(uintptr_t *)(uintptr_t)(xi_my + (-80)))
+#define l_4c (*(uintptr_t *)(uintptr_t)(xi_my + (-76)))
+#define l_48 (*(uint32_t *)(uintptr_t)(xi_my + (-72)))
+#define l_44 (*(uintptr_t *)(uintptr_t)(xi_my + (-68)))
+#define l_40 (*(struct x_YmKeyFrame *)(uintptr_t)(xi_my + (-64)))
+#else
+    uintptr_t l_60;
+    uintptr_t l_5c;
+    uintptr_t l_58;
+    uintptr_t l_54;
+    uintptr_t l_50;
+    uintptr_t l_4c;
+    uint32_t l_48;
+    uintptr_t l_44;
+    struct x_YmKeyFrame l_40;
+#endif
     double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x60u;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
-    uint32_t esi;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
+    uint32_t pnx_callee_top = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uintptr_t esi;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
     uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-;
-    xi_st32(pnx_sp0 + (-68), (uint32_t)(in_esi));
-    xi_st32(pnx_sp0 + (-72), (uint32_t)(in_edi));
-    xi_st32(pnx_sp0 + (-76), (uint32_t)(arg2));
-    xi_st32(pnx_sp0 + (-80), (uint32_t)(arg1 + 0x78u));
-    xi_st32(pnx_sp0 + (-84), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-64))));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x64u);
-    (SqMat44_float_math_routine((uint32_t)(pnx_sp0_src + (uint32_t)(-64)), arg1 + 0x78u, arg2, out_eax, (uint32_t *)(uintptr_t)(out_ecx)), (*out_eax));
-    xi_st32(pnx_sp0 + (-88), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-64))));
-    xi_st32(pnx_sp0 + (-92), (uint32_t)(arg1 + 0xb8u));
-    xi_st32(pnx_sp0 + (-96), (uint32_t)(arg1 + 0x24u));
-    *out_ecx = arg1 + 0x24u;
-    *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-64));
-    pnx_esp = pnx_sp0_src - 0x48u;
-    (Mat4x4_float_math_routine(arg1 + 0x24u, arg1 + 0xb8u, (uint32_t)(pnx_sp0_src + (uint32_t)(-64)), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+    uintptr_t t5;
+    uintptr_t t6;
+    uintptr_t t7;
+    l_44 = in_esi;
+    l_48 = in_edi;
+    l_4c = arg2;
+    l_50 = (uintptr_t)(&arg1->p_78);
+    l_54 = (uintptr_t)(&l_40);
+    (SqMat44_float_math_routine((struct o_10028170_0 *)(&l_40), (struct o_10028170_0 *)(&arg1->p_78), arg2, out_eax, out_ecx), (*out_eax));
+    l_58 = (uintptr_t)(&l_40);
+    l_5c = (uintptr_t)(&arg1->p_b8);
+    l_60 = (uintptr_t)(&arg1->p_24);
+    *out_ecx = (uintptr_t)(&arg1->p_24);
+    *out_edx = (uintptr_t)(&l_40);
+    (Mat4x4_float_math_routine((uintptr_t)(&arg1->p_24), (uintptr_t)(&arg1->p_b8), (struct o_10028170_0 *)(&l_40), &pnx_callee_st, &pnx_callee_top, 0u), 0u);
     t1 = (*out_ecx);
     t2 = (*out_edx);
-    if (xi_ld32(XI_PTR(unsigned char *, arg1) + (108)) == 0u)
+    if (arg1->f_6c == 0)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (108));
+        eax = arg1->f_6c;
         ecx = t1;
         edx = t2;
     }
     else
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (108));
+        eax = arg1->f_6c;
         ecx = t1;
         edx = t2;
-        xi_st32(pnx_sp0 + (-76), (uint32_t)(arg2));
-        xi_st32(pnx_sp0 + (-80), (uint32_t)(eax));
+        l_4c = arg2;
+        l_50 = eax;
         *out_eax = eax;
         *out_ecx = ecx;
         *out_edx = edx;
-        pnx_esp = pnx_sp0_src - 0x54u;
-        t3 = (SqhiNode_logic_routine(eax, arg2, in_edi, esi, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
-        t4 = (*out_ecx);
+        t3 = ((XI_AT(-96) SqhiNode_logic_routine((struct o_102920b0_0 *)eax, arg2, in_edi, esi, out_eax, out_ecx, out_edx)), (*out_eax));
+        t4 = (uint32_t)(*out_ecx);
         t5 = (*out_edx);
         eax = t3;
         ecx = t4;
         edx = t5;
     }
-    if (xi_ld32(XI_PTR(unsigned char *, arg1) + (112)) != 0u)
+    if (arg1->f_70 != 0)
     {
-        esi = xi_ld32(XI_PTR(unsigned char *, arg1) + (112));
-        xi_st32(pnx_sp0 + (-76), (uint32_t)(arg2));
-        xi_st32(pnx_sp0 + (-80), (uint32_t)(esi));
+        esi = arg1->f_70;
+        l_4c = arg2;
+        l_50 = esi;
         *out_eax = eax;
         *out_edx = edx;
-        pnx_esp = pnx_sp0_src - 0x48u;
-        t6 = (SqhiNode_logic_routine(esi, arg2, in_edi, esi, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+        t6 = ((XI_AT(-84) SqhiNode_logic_routine((struct o_102920b0_0 *)esi, arg2, in_edi, esi, out_eax, out_ecx, out_edx)), (*out_eax));
         t7 = (*out_edx);
         eax = t6;
         edx = t7;
@@ -79,3 +93,16 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x64u);
     *out_edx = edx;
     return;
 }
+
+#undef l_40
+#undef l_44
+#undef l_48
+#undef l_4c
+#undef l_50
+#undef l_54
+#undef l_58
+#undef l_5c
+#undef l_60
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define SqhiNode_logic_routine(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a4) SqhiNode_logic_routine((struct o_102920b0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

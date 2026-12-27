@@ -4,12 +4,13 @@
 
 void BlueMagicSetListMenu_virtual_call_routine(struct o_101ec360_0 *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t eax;
     uint32_t edx;
     uintptr_t t1;
     uint32_t t2;
     uint32_t t3;
-    struct o_10156480_0 *t4;
+    struct o_100722c0_v179 *t4;
     uintptr_t t5;
     uint32_t t6;
     if (((uint32_t)((int16_t)self->f_1c)) != arg1)
@@ -31,7 +32,7 @@ L_101ec37b:;
     {
         *out_eax = arg1;
         *out_edx = (uint32_t)((int16_t)arg1);
-        t1 = XI_CALL((uintptr_t)c_10152ef0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((uint32_t)((uint32_t)((uint32_t)((int16_t)arg1)))), (uintptr_t)((uint32_t)((uint32_t)((uint32_t)((int16_t)arg2)))));
+        t1 = XI_CALL_AT(0, (uintptr_t)c_10152ef0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((uint32_t)((uint32_t)((uint32_t)((int16_t)arg1)))), (uintptr_t)((uint32_t)((uint32_t)((uint32_t)((int16_t)arg2)))));
         t2 = (uint32_t)(*out_edx);
         self->f_20 = t1;
         edx = t2;
@@ -51,7 +52,7 @@ L_101ec37b:;
         *out_eax = (uintptr_t)self->f_0;
         *out_edx = edx;
         t4 = self->f_0;
-        t5 = XI_CALL((uintptr_t)t4->f_28, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)0u);
+        t5 = XI_CALL_AT(-4, (uintptr_t)t4->f_28, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)0u);
         t6 = (uint32_t)(*out_edx);
         eax = t5;
         edx = t6;
@@ -62,4 +63,4 @@ L_101ec3bb:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define BlueMagicSetListMenu_virtual_call_routine(a0, a1, a2, a3, a4, a5, a6) BlueMagicSetListMenu_virtual_call_routine((struct o_101ec360_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))
+#define BlueMagicSetListMenu_virtual_call_routine(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a4) BlueMagicSetListMenu_virtual_call_routine((struct o_101ec360_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

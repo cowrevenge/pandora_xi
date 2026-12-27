@@ -1,67 +1,90 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102690c0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102690c0 */
+#define XI_TYPED
 #include "CCmdQueue_ctor_102690c0.h"
 #include "CBaseList_ctor_QAEPBDZ_10269aa0.h"
 #include "FitFont_CreateEvent_10265b90.h"
 
-uint32_t CCmdQueue_ctor(unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fs_base, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uintptr_t CCmdQueue_ctor(struct o_102690c0_0 *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *in_fs_base, uintptr_t *out_eax, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x1cu;
-uint32_t t1;
-    uint32_t t2;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_1c (*(uintptr_t *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(uint32_t *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(uint32_t *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(struct o_101a1790_v4 *)(uintptr_t)(xi_my + (-4)))
+#else
+    uintptr_t l_1c;
+    uint32_t l_18;
+    uint32_t l_14;
+    uintptr_t l_10;
+    uintptr_t l_c;
+    uintptr_t l_8;
+    struct o_101a1790_v4 l_4;
+#endif
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t t1;
+    uintptr_t t2;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
     uint32_t t7;
     uint32_t t8;
-    uint32_t t9;
-    ;
-;
-
-    xi_st32(pnx_sp0 + (-4), (uint32_t)(0xffffffffu));
-    xi_st32(pnx_sp0 + (-8), (uint32_t)(0x10327f81u));
-    xi_st32(XI_PTR(unsigned char *, pnx_sp0_src) + (-12), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, in_fs_base) + (0))));
-    t1 = xi_ld32(XI_PTR(unsigned char *, in_fs_base) + (0));
-    xi_st32(XI_PTR(unsigned char *, in_fs_base) + (0), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-12))));
-    xi_st32(pnx_sp0 + (-16), (uint32_t)(uintptr_t)(self));
-    xi_st32(pnx_sp0 + (-20), (uint32_t)(in_esi));
-    xi_st32(pnx_sp0 + (-24), (uint32_t)(in_edi));
-    xi_st32(pnx_sp0 + (-16), (uint32_t)(uintptr_t)(self));
-    xi_st32(pnx_sp0 + (-28), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 8u));
-    *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 8u);
+    uintptr_t t9;
+    l_4.f_0_4 = 0xffffffffu;
+    l_8 = (uintptr_t)c_10327f81;
+    l_c = *in_fs_base;
+    t1 = *in_fs_base;
+    *in_fs_base = (uintptr_t)(&l_c);
+    l_10 = (uintptr_t)self;
+    l_14 = in_esi;
+    l_18 = in_edi;
+    l_10 = (uintptr_t)self;
+    l_1c = (uintptr_t)(&self->p_8);
+    *out_eax = (uintptr_t)(&self->p_8);
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x20u);
-    t2 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329184u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 8u)));   /* kernel32.dll!InitializeCriticalSection */
-    t3 = (*out_edx);
-    xi_st32(pnx_sp0 + (-28), (uint32_t)(0u));
-    xi_st32(pnx_sp0 + (-4), (uint32_t)(0u));
+    t2 = XI_CALL_AT(32, (uintptr_t)g_10329184, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(&self->p_8));
+    t3 = (uint32_t)(*out_edx);
+    l_1c = 0u;
+    l_4.f_0_4 = 0u;
     *out_edx = t3;
-    t4 = (uint32_t)(uintptr_t)((CBaseList_ctor_QAEPBDZ((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x20u)), 0u));
-    t5 = (*out_edx);
-    xi_st32(pnx_sp0 + (-28), (uint32_t)(0u));
-    xi_st8(pnx_sp0 + (-4), (uint8_t)(1u));
+    t4 = (uint32_t)((uint32_t)(CBaseList_ctor_QAEPBDZ((struct o_10269aa0_0 *)(&self->f_20)), 0u));
+    t5 = (uint32_t)(*out_edx);
+    l_1c = 0u;
+    l_4.f_0_1 = (uint8_t)1u;
     *out_edx = t5;
-    t6 = (uint32_t)(uintptr_t)((CBaseList_ctor_QAEPBDZ((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x38u)), 0u));
-    t7 = (*out_edx);
-    xi_st32(pnx_sp0 + (-28), (uint32_t)(1u));
-    xi_st8(pnx_sp0 + (-4), (uint8_t)(2u));
-    FitFont_CreateEvent((unsigned char *)(uintptr_t)(uintptr_t)(self + 0x50u), 1u, 0u, (pnx_esp - 0x8u), out_eax, &pnx_callee_esi);
-    t8 = (*out_edx);
-    t9 = xi_ld32(pnx_sp0 + (-12));
-    xi_st32(self + (84), (uint32_t)(0u));
-    xi_st32(self + (88), (uint32_t)(0u));
-    xi_st32(self + (92), (uint32_t)(0u));
-    xi_st32(self + (96), (uint32_t)(0u));
-    xi_st32(self + (100), (uint32_t)(0u));
-    xi_st32(self + (104), (uint32_t)(0u));
-    xi_st32(self + (108), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, in_fs_base) + (0), (uint32_t)(t9));
+    t6 = (uint32_t)((uint32_t)(CBaseList_ctor_QAEPBDZ((struct o_10269aa0_0 *)(&self->f_38)), 0u));
+    t7 = (uint32_t)(*out_edx);
+    l_1c = 1u;
+    l_4.f_0_1 = (uint8_t)2u;
+    (XI_AT(24) FitFont_CreateEvent(&self->f_50, 1u, 0u, out_eax, &pnx_callee_esi));
+    t8 = (uint32_t)(*out_edx);
+    t9 = l_c;
+    self->f_54 = 0u;
+    self->f_58 = 0u;
+    self->f_5c = 0u;
+    self->f_60 = 0u;
+    self->f_64 = 0u;
+    self->f_68 = 0u;
+    self->f_6c = 0u;
+    *in_fs_base = t9;
     *out_esi = in_esi;
     *out_edi = in_edi;
     *out_edx = t8;
-    return (uint32_t)(uintptr_t)(self);
+    return (uintptr_t)self;
     return 0u;
 }
+
+#undef l_10
+#undef l_14
+#undef l_18
+#undef l_1c
+#undef l_4
+#undef l_8
+#undef l_c
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CCmdQueue_ctor(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) ((uint32_t)(uintptr_t)(XI_SP(a5) CCmdQueue_ctor((struct o_102690c0_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))))

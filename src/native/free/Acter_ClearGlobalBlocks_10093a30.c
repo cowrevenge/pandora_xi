@@ -41,9 +41,9 @@ void Acter_ClearGlobalBlocks(uint32_t in_df)
         ecx--;
     }
     g_1047fe88 = eax;
-    g_1047fe8c = (uint16_t)((uint16_t)eax);
-    g_1047fe8e = (uint8_t)((uint8_t)eax);
-    g_1047fe8f = (uint8_t)((uint8_t)eax);
+    g_1047fe8c.f_0_2 = (uint16_t)((uint16_t)eax);
+    *((uint8_t *)((unsigned char *)&g_1047fe8c.f_0_4 + 2)) = (uint8_t)((uint8_t)eax);
+    *((uint8_t *)((unsigned char *)&g_1047fe8c.f_0_4 + 3)) = (uint8_t)((uint8_t)eax);
     g_1047feb0 = eax;
     g_1047feac = eax;
     return;

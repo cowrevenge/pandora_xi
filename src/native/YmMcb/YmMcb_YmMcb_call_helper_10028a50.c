@@ -5,13 +5,14 @@
 
 void YmMcb_YmMcb_call_helper(void *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t eax;
     uint32_t edx;
     struct o_10028a50_v1 *t1;
     uint32_t t2;
-    t1 = ((struct o_10028a50_v1 *)Allocator_Generic(XI_ROOM(0xcu), &pnx_callee_eax, &pnx_callee_ecx, out_edx));
+    t1 = ((struct o_10028a50_v1 *)(XI_AT(-8) Allocator_Generic(XI_ROOM(0xcu), &pnx_callee_eax, &pnx_callee_ecx, out_edx)));
     t2 = (uint32_t)(*out_edx);
     if (t1 == 0)
     {
@@ -31,4 +32,4 @@ void YmMcb_YmMcb_call_helper(void *self, uint32_t arg1, uint32_t in_eax, uint32_
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmMcb_YmMcb_call_helper(a0, a1, a2, a3, a4, a5) YmMcb_YmMcb_call_helper((void *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5))
+#define YmMcb_YmMcb_call_helper(a0, a1, a2, a3, a4, a5) (XI_SP(a4) YmMcb_YmMcb_call_helper((void *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5)))

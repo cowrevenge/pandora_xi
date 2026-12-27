@@ -1,14 +1,8 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1026e420 */
 #define XI_TYPED
 #include "StAvatarInit_step_InitDefaults_1026e420.h"
-
-/* not converted yet: Chn_InitDefaults */
-#ifdef XI_JUDGE32
 #include "Chn_InitDefaults_1027e080.h"
-#define Chn_InitDefaults(a0, a2) (Chn_InitDefaults)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a2))
-#else
-extern void Chn_InitDefaults(uintptr_t, uintptr_t);
-#endif
+
 void StAvatarInit_step_InitDefaults(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     g_1099aeb8 = 1;

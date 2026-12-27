@@ -4,7 +4,7 @@
 
 void app_get_frame_count(uintptr_t *out_eax)
 {
-    *out_eax = ((struct o_10014d20_v0 *)g_104568fc)->f_34;
+    *out_eax = ((struct o_10014cf0_v5 *)g_104568fc)->f_34;
     return;
 }
 

@@ -1,80 +1,87 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10164580.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10164580 */
+#define XI_TYPED
 #include "CIwYesNoMenu_OnInitialUpdatePrimitive_10164580.h"
-#include "CTkMenuCtrlData_CenteringWindow_1011acc0.h"
 #include "CTkMenuCtrlData_DisableDrawButton_101192b0.h"
 #include "CTkMenuCtrlData_SetButtonStatus_10118b60.h"
 
-void CIwYesNoMenu_OnInitialUpdatePrimitive(unsigned char *self, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+/* not converted yet: CTkMenuCtrlData_CenteringWindow */
+#ifdef XI_JUDGE32
+#include "CTkMenuCtrlData_CenteringWindow_1011acc0.h"
+#ifdef XI_STACK
+#define CTkMenuCtrlData_CenteringWindow(sp, a0, a1, a2) (CTkMenuCtrlData_CenteringWindow)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)))
+#else
+#define CTkMenuCtrlData_CenteringWindow(sp, a0, a1, a2) (CTkMenuCtrlData_CenteringWindow)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00))
+#endif
+#else
+extern void CTkMenuCtrlData_CenteringWindow(uintptr_t, uintptr_t, uintptr_t);
+#define CTkMenuCtrlData_CenteringWindow(sp, ...) (CTkMenuCtrlData_CenteringWindow)(__VA_ARGS__)
+#endif
+void CIwYesNoMenu_OnInitialUpdatePrimitive(struct o_10164580_0 *self, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t edx;
-    uint32_t t1;
+    XI_ENTER
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uint32_t eax;
+    uintptr_t edx;
+    struct o_10164580_v0 *t1;
     uint32_t t10;
-    uint32_t t11;
+    uintptr_t t11;
     uint32_t t12;
-    uint32_t t13;
+    uintptr_t t13;
     uint32_t t14;
-    uint32_t t15;
-    uint32_t t2;
+    uintptr_t t15;
+    struct o_10164580_v0 *t2;
     uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
+    uintptr_t t4;
+    uintptr_t t5;
+    uintptr_t t6;
     uint32_t t7;
     uint32_t t8;
-    uint32_t t9;
-    xi_st8(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (93), (uint8_t)(0u));
-    xi_st8(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (133), (uint8_t)(0u));
-    t1 = xi_ld32(self + (8));
-    xi_st8(XI_PTR(unsigned char *, t1) + (134), (uint8_t)(0u));
-    t2 = xi_ld32(self + (8));
-    xi_st8(XI_PTR(unsigned char *, t2) + (132), (uint8_t)(0u));
-    *out_eax = t2;
-    *out_edx = t1;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t3 = (CTkMenuCtrlData_CenteringWindow(XI_CAST(unsigned char *, xi_ld32(self + (8))), 0u, 0u, (pnx_esp - 0x4u)), 0u);
+    uintptr_t t9;
+    self->f_8->f_5d = (uint8_t)0u;
+    self->f_8->f_85 = (uint8_t)0u;
+    t1 = self->f_8;
+    t1->f_86 = (uint8_t)0u;
+    t2 = self->f_8;
+    t2->f_84 = (uint8_t)0u;
+    *out_eax = (uintptr_t)t2;
+    *out_edx = (uintptr_t)t1;
+    t3 = (CTkMenuCtrlData_CenteringWindow(-4, (uintptr_t)self->f_8, 0u, 0u), 0u);
     t4 = (*out_edx);
     *out_edx = t4;
-    t5 = (CTkMenuCtrlData_SetButtonStatus(XI_CAST(unsigned char *, xi_ld32(self + (8))), 0x10u, 3u, 0u, edx, 0u, (pnx_esp - 0xcu), out_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
+    t5 = ((XI_AT(-12) CTkMenuCtrlData_SetButtonStatus((struct o_101181d0_0 *)self->f_8, 0x10u, 3u, 0u, edx, 0u, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), (*out_eax));
     t6 = (*out_edx);
-    t7 = xi_ld8(self + (42464));
-    xi_st8(self + (42465), (uint8_t)(0u));
-    if ((uint8_t)t7 != 1u)
+    t7 = self->f_a5e0;
+    self->f_a5e1 = (uint8_t)0u;
+    if (((uint8_t)t7) != 1u)
     {
-        eax = (t5 & 0xffffff00u) | t7;
+        eax = ((uint32_t)t5 & 0xffffff00u) | t7;
         edx = t6;
     }
     else
     {
-        eax = (t5 & 0xffffff00u) | t7;
+        eax = ((uint32_t)t5 & 0xffffff00u) | t7;
         edx = t6;
         *out_eax = eax;
         *out_edx = edx;
-        pnx_esp = pnx_sp0_src - 0x8u;
-        t8 = (CTkMenuCtrlData_DisableDrawButton(XI_CAST(unsigned char *, xi_ld32(self + (8))), 3u, 0u, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t8 = ((XI_AT(-20) CTkMenuCtrlData_DisableDrawButton((void *)self->f_8, 3u, 0u, edx, out_edx)), 0u);
         t9 = (*out_edx);
-        xi_st8(self + (42465), (uint8_t)(1u));
+        self->f_a5e1 = (uint8_t)1u;
         eax = t8;
         edx = t9;
     }
-    if (xi_ld8(self + (42464)) == 3u)
+    if (self->f_a5e0 == 3u)
     {
         *out_eax = eax;
         *out_edx = edx;
-        pnx_esp = pnx_sp0_src - 0x8u;
-        t10 = (CTkMenuCtrlData_DisableDrawButton(XI_CAST(unsigned char *, xi_ld32(self + (8))), 1u, 0u, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t10 = ((XI_AT(-20) CTkMenuCtrlData_DisableDrawButton((void *)self->f_8, 1u, 0u, edx, out_edx)), 0u);
         t11 = (*out_edx);
         *out_edx = t11;
-        t12 = (CTkMenuCtrlData_DisableDrawButton(XI_CAST(unsigned char *, xi_ld32(self + (8))), 2u, 0u, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t12 = ((XI_AT(-20) CTkMenuCtrlData_DisableDrawButton((void *)self->f_8, 2u, 0u, edx, out_edx)), 0u);
         t13 = (*out_edx);
         *out_edx = t13;
-        t14 = (CTkMenuCtrlData_DisableDrawButton(XI_CAST(unsigned char *, xi_ld32(self + (8))), 3u, 0u, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t14 = ((XI_AT(-20) CTkMenuCtrlData_DisableDrawButton((void *)self->f_8, 3u, 0u, edx, out_edx)), 0u);
         t15 = (*out_edx);
         eax = t14;
         edx = t15;
@@ -82,3 +89,8 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_edx = edx;
     return;
 }
+
+#undef CTkMenuCtrlData_CenteringWindow
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CIwYesNoMenu_OnInitialUpdatePrimitive(a0, a1, a2, a3) (XI_SP(a1) CIwYesNoMenu_OnInitialUpdatePrimitive((struct o_10164580_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))

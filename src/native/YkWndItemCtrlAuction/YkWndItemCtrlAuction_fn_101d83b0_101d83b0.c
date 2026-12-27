@@ -1,71 +1,74 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101d83b0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101d83b0 */
+#define XI_TYPED
 #include "YkWndItemCtrlAuction_fn_101d83b0_101d83b0.h"
-#include "YkWndListItem_Set_101f4b20.h"
 
-uint32_t YkWndItemCtrlAuction_fn_101d83b0(uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+/* not converted yet: YkWndListItem_Set */
+#ifdef XI_JUDGE32
+#include "YkWndListItem_Set_101f4b20.h"
+#define YkWndListItem_Set(a0, a1, a2, a3, a4, a5, a6) (YkWndListItem_Set)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
+#else
+extern void YkWndListItem_Set(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+#endif
+uint32_t YkWndItemCtrlAuction_fn_101d83b0(struct o_101d83b0_0 *arg1, struct o_101d83b0_1 *arg2, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t edx;
-    uint32_t loc_10;
+    uint32_t eax;
+    uintptr_t edx;
+    uintptr_t loc_10;
     uint32_t loc_14;
-    uint32_t loc_c;
-    uint32_t t1;
-    uint32_t t10;
+    uintptr_t loc_c;
+    uintptr_t t1;
+    uintptr_t t10;
     uint32_t t11;
-    uint32_t t12;
+    uintptr_t t12;
     uint32_t t13;
-    uint32_t t14;
+    uintptr_t t14;
     uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    uintptr_t t6;
+    uintptr_t t7;
     uint32_t t8;
-    uint32_t t9;
-    if (xi_ld32(XI_PTR(unsigned char *, arg2) + (0)) != 3u)
+    uintptr_t t9;
+    if (arg2->f_0 != 3u)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, arg2) + (0));
+        eax = arg2->f_0;
         goto L_101d83e5;
     }
-    t1 = xi_ld32(XI_PTR(unsigned char *, arg2) + (8));
+    t1 = arg2->f_8;
     *out_eax = t1;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (YkWndListItem_Set(XI_CAST(unsigned char *, arg1), 3u, 9u, t1, 0x80808080u, in_edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t2 = (YkWndListItem_Set((uintptr_t)arg1, 3u, 9u, t1, 0x80808080u, in_edx, out_edx), 0u);
     t3 = (*out_edx);
-    t4 = xi_ld16(XI_PTR(unsigned char *, arg2) + (4));
+    t4 = arg2->f_4;
     eax = t2;
     edx = t3;
     loc_c = 0x80808080u;
     loc_10 = t4;
     loc_14 = 0x1au;
-L_101d8423: ;
+L_101d8423:;
     *out_eax = eax;
-    pnx_esp = pnx_sp0_src - 0x8u;
-    t11 = (YkWndListItem_Set(XI_CAST(unsigned char *, arg1), 1u, loc_14, loc_10, loc_c, edx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t11 = (YkWndListItem_Set((uintptr_t)arg1, 1u, loc_14, loc_10, loc_c, edx, out_edx), 0u);
     eax = t11;
-L_101d842c: ;
-    t12 = xi_ld16(XI_PTR(unsigned char *, arg2) + (4));
+L_101d842c:;
+    t12 = arg2->f_4;
     *out_eax = eax;
-    pnx_esp = pnx_sp0_src - 0x8u;
-    t13 = (YkWndListItem_Set(XI_CAST(unsigned char *, arg1), 0u, 0x15u, t12, 0x80808080u, t12, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t13 = (YkWndListItem_Set((uintptr_t)arg1, 0u, 0x15u, t12, 0x80808080u, t12, out_edx), 0u);
     t14 = (*out_edx);
     *out_edx = t14;
     return (t13 & 0xffffff00u) | 1u;
-L_101d83e5: ;
-    if (eax != 4u) goto L_101d842c;
-    t5 = xi_ld32(XI_PTR(unsigned char *, arg2) + (12));
-    pnx_esp = pnx_sp0_src - 0x8u;
-    (YkWndListItem_Set(XI_CAST(unsigned char *, arg1), 3u, 9u, t5, 0x80808080u, t5, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+L_101d83e5:;
+    if (eax != 4u)
+    {
+        goto L_101d842c;
+    }
+    t5 = arg2->f_c;
+    (YkWndListItem_Set((uintptr_t)arg1, 3u, 9u, t5, 0x80808080u, t5, out_edx), 0u);
     t6 = (*out_edx);
-    t7 = xi_ld16(XI_PTR(unsigned char *, arg2) + (4));
+    t7 = arg2->f_4;
     *out_eax = t7;
-    t8 = (YkWndListItem_Set(XI_CAST(unsigned char *, arg1), 2u, 0x1bu, t7, 0x80808080u, t6, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t8 = (YkWndListItem_Set((uintptr_t)arg1, 2u, 0x1bu, t7, 0x80808080u, t6, out_edx), 0u);
     t9 = (*out_edx);
-    t10 = xi_ld16(XI_PTR(unsigned char *, arg2) + (4));
+    t10 = arg2->f_4;
     eax = t8;
     edx = t9;
     loc_c = 0x80905050u;
@@ -74,3 +77,8 @@ L_101d83e5: ;
     goto L_101d8423;
     return eax;
 }
+
+#undef YkWndListItem_Set
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndItemCtrlAuction_fn_101d83b0(a0, a1, a2, a3, a4, a5) YkWndItemCtrlAuction_fn_101d83b0((struct o_101d83b0_0 *)(uintptr_t)(a0), (struct o_101d83b0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

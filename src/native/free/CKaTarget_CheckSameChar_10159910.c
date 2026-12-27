@@ -3,7 +3,7 @@
 #include "CKaTarget_CheckSameChar_10159910.h"
 #include "CKaTarget_GetTargetCharID_101597f0.h"
 
-uint32_t CKaTarget_CheckSameChar(void *self, struct o_10022270_1 *arg1, uint32_t in_eax, uint32_t in_edx)
+uint32_t CKaTarget_CheckSameChar(void *self, struct o_1000da80_t3 *arg1, uint32_t in_eax, uint32_t in_edx)
 {
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t eax;
@@ -32,4 +32,4 @@ L_10159936:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CKaTarget_CheckSameChar(a0, a1, a2, a3) CKaTarget_CheckSameChar((void *)(uintptr_t)(a0), (struct o_10022270_1 *)(uintptr_t)(a1), (a2), (a3))
+#define CKaTarget_CheckSameChar(a0, a1, a2, a3) CKaTarget_CheckSameChar((void *)(uintptr_t)(a0), (struct o_1000da80_t3 *)(uintptr_t)(a1), (a2), (a3))

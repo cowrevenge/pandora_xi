@@ -42,9 +42,11 @@ void CMoResource_CopyHeaderAndBodyThenReset(struct o_1003cb30_0 *param_1, struct
         puVar2 = (uintptr_t)(((uint8_t *)puVar2) + (1));
         puVar3 = (uintptr_t)(((uint8_t *)puVar3) + (1));
     }
-    (YmAttachments_fn_1003b640(((uint32_t)(*out_eax)) + 48u, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)(*out_eax));
+    (YmAttachments_fn_1003b640((uint32_t)(*out_eax) + 48u, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)(*out_eax));
     return;
 }
+
+#undef YmAttachments_fn_1003b640
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define CMoResource_CopyHeaderAndBodyThenReset(a0, a1, a2, a3, a4, a5) CMoResource_CopyHeaderAndBodyThenReset((struct o_1003cb30_0 *)(uintptr_t)(a0), (struct o_1003cb30_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

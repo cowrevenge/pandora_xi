@@ -5,12 +5,12 @@
 uint32_t menu_miss00_fn_1022dad0(uint32_t arg1)
 {
     uintptr_t ecx;
-    if (((uint32_t)((struct o_1008aec0_v8 *)g_10456a28)->f_14 & (1u << (arg1 & 0x1fu))) == 0u)
+    if (((uint32_t)((struct o_1022dad0_v1 *)g_10456a28)->f_14 & (1u << (arg1 & 0x1fu))) == 0u)
     {
         goto L_1022daee;
     }
     ecx = g_10456a28;
-    if (((uint32_t)((struct o_1008aec0_v8 *)ecx)->f_10 & (1u << (arg1 & 0x1fu))) == 0u)
+    if (((uint32_t)((struct o_1022dad0_v1 *)ecx)->f_10 & (1u << (arg1 & 0x1fu))) == 0u)
     {
         goto L_1022daee;
     }

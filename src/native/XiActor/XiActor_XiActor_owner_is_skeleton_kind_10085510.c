@@ -1,69 +1,72 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10085510.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10085510 */
+#define XI_TYPED
 #include "XiActor_XiActor_owner_is_skeleton_kind_10085510.h"
 #include "CYyObject_IsKindOf_1002c8f0.h"
 
-uint32_t XiActor_XiActor_owner_is_skeleton_kind(struct XiActor *self, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uintptr_t XiActor_XiActor_owner_is_skeleton_kind(struct o_10085510_0 *self, struct o_10049520_v4 *arg1, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t edx;
-    uint32_t esi;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
-    if ((self->attached_caster) == 0u)
+    XI_ENTER
+    uintptr_t eax;
+    uintptr_t edx;
+    uintptr_t esi;
+    struct o_10001cc0_1 *t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    struct o_10001cc0_1 *t4;
+    uintptr_t t5;
+    uintptr_t t6;
+    uintptr_t t7;
+    uintptr_t t8;
+    if (self->a_34[13].f_0 == 0)
     {
         edx = in_edx;
         goto L_10085553;
     }
-    esi = (self->attached_caster);
+    esi = self->a_34[13].f_0;
     edx = in_edx;
-L_1008551d: ;
-    *out_eax = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
+L_1008551d:;
+    *out_eax = (uintptr_t)((struct o_10085510_v2 *)esi)->f_0;
     *out_edx = edx;
-    t1 = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (24))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
+    t1 = ((struct o_10085510_v2 *)esi)->f_0;
+    t2 = XI_CALL_AT(0, (uintptr_t)t1->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)((struct o_10085510_v2 *)esi));
     t3 = (*out_edx);
-    if (t2 == 0u)
+    if (t2 == 0)
     {
         edx = t3;
         goto L_1008554c;
     }
     eax = t2;
     *out_eax = eax;
-    *out_edx = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
-    t4 = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
-    pnx_esp = pnx_sp0_src - 0x8u;
-    t5 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t4) + (24))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(esi), 0x1032b108u);
+    *out_edx = (uintptr_t)((struct o_10085510_v2 *)esi)->f_0;
+    t4 = ((struct o_10085510_v2 *)esi)->f_0;
+    t5 = XI_CALL_AT(-8, (uintptr_t)t4->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10085510_v2 *)esi), (uintptr_t)(&g_1032b108));
     t6 = (*out_edx);
-    t7 = CYyObject_IsKindOf(XI_CAST(unsigned char *, t5), 0x1032b108u, t6, out_eax, (uint32_t *)(uintptr_t)(out_edx));
+    t7 = CYyObject_IsKindOf((uintptr_t *)t5, (uintptr_t)(&g_1032b108), t6, out_eax, out_edx);
     t8 = (*out_edx);
-    if ((uint8_t)t7 == 0u)
+    if (((uint8_t)t7) == 0u)
     {
         edx = t8;
         goto L_1008554c;
     }
     edx = t8;
-    if (xi_ld32(XI_PTR(unsigned char *, esi) + (196)) == xi_ld32(XI_PTR(unsigned char *, arg1) + (20))) goto L_1008555a;
-L_1008554c: ;
-    if (xi_ld32(XI_PTR(unsigned char *, esi) + (44)) != 0u)
+    if (((struct o_10085510_v2 *)esi)->f_c4 == arg1->f_14)
     {
-        esi = xi_ld32(XI_PTR(unsigned char *, esi) + (44));
+        goto L_1008555a;
+    }
+L_1008554c:;
+    if (((struct o_10085510_v2 *)esi)->f_2c != 0u)
+    {
+        esi = ((struct o_10085510_v2 *)esi)->f_2c;
         goto L_1008551d;
     }
-L_10085553: ;
+L_10085553:;
     *out_edx = edx;
     return 0u;
-L_1008555a: ;
+L_1008555a:;
     *out_edx = edx;
-    return esi - 0x30u;
+    return (uintptr_t)(((struct o_n8452 *)((unsigned char *)((struct o_10085510_v2 *)esi) - 48)));
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiActor_XiActor_owner_is_skeleton_kind(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)(XI_SP(a3) XiActor_XiActor_owner_is_skeleton_kind((struct o_10085510_0 *)(uintptr_t)(a0), (struct o_10049520_v4 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))))

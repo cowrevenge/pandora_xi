@@ -2,8 +2,11 @@
 #define XI_TYPED
 #include "CreateMemoryAllocator_10260cc0.h"
 
-void CreateMemoryAllocator(uint32_t ppv)
+void CreateMemoryAllocator(uintptr_t ppv)
 {
     uint32_t target = g_103294a4;
     XI_CALL((uintptr_t)target, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 5u, (uintptr_t)(&g_1033f938), (uintptr_t)0u, (uintptr_t)1u, (uintptr_t)(&g_1033e8c8), (uintptr_t)ppv);
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CreateMemoryAllocator(a0) CreateMemoryAllocator((uintptr_t)(uintptr_t)(a0))

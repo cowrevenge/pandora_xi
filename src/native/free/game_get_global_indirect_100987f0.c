@@ -4,7 +4,7 @@
 
 void game_get_global_indirect(uintptr_t *out_eax)
 {
-    *out_eax = g_1047fe94;
+    *out_eax = g_1047fe94.f_0;
     return;
 }
 

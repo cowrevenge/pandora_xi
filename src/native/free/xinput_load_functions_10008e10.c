@@ -4,6 +4,7 @@
 
 uint32_t xinput_load_functions(uint32_t pnx_entry, uintptr_t self, uintptr_t in_eax, uintptr_t in_edx, uint32_t in_esi, uint32_t machine_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
+    XI_ENTER
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
@@ -53,7 +54,7 @@ E_10008e19:;
     *out_eax = eax;
     *out_ecx = self + 0xca0u;
     *out_edx = in_edx;
-    t1 = XI_CALL((uintptr_t)g_10329134, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(self + 0xca0u));
+    t1 = XI_CALL_AT(0, (uintptr_t)g_10329134, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(self + 0xca0u));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     g_1045654c = t1;
@@ -70,18 +71,18 @@ E_10008e2f:;
     *out_ecx = ecx;
     *out_edx = edx;
     t4 = g_10329138;
-    t5 = XI_CALL((uintptr_t)t4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)eax, (uintptr_t)(&g_1034fb98));
+    t5 = XI_CALL_AT(-4, (uintptr_t)t4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)eax, (uintptr_t)(&g_1034fb98));
     t6 = (*out_ecx);
     t7 = (*out_edx);
     g_10456550 = t5;
     *out_eax = g_1045654c;
     *out_edx = t7;
     t8 = g_1045654c;
-    t9 = XI_CALL((uintptr_t)t4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)t6, (uintptr_t)t8, (uintptr_t)(&g_1034fb88));
+    t9 = XI_CALL_AT(-4, (uintptr_t)t4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)t6, (uintptr_t)t8, (uintptr_t)(&g_1034fb88));
     t10 = (*out_edx);
     t11 = g_1045654c;
     g_10456554 = t9;
-    t12 = XI_CALL((uintptr_t)t4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)t11, (uintptr_t)t11, (uintptr_t)(&g_1034fb78));
+    t12 = XI_CALL_AT(-4, (uintptr_t)t4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)t11, (uintptr_t)t11, (uintptr_t)(&g_1034fb78));
     g_10456558 = t12;
     *out_esi = in_esi;
     return ((uint32_t)t12 & 0xffffff00u) | 1u;
@@ -93,4 +94,4 @@ E_10008e6c:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define xinput_load_functions(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) xinput_load_functions(((a0) == 0x10008e19u ? 1u : (a0) == 0x10008e2fu ? 2u : (a0) == 0x10008e6cu ? 3u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))
+#define xinput_load_functions(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a6) xinput_load_functions(((a0) == 0x10008e19u ? 1u : (a0) == 0x10008e2fu ? 2u : (a0) == 0x10008e6cu ? 3u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))

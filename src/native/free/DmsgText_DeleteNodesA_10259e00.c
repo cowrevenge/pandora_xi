@@ -4,7 +4,12 @@
 
 void DmsgText_DeleteNodesA(uint32_t pnx_entry, struct o_10259e00_1 *self, uint32_t in_eax, uintptr_t in_edx, uintptr_t in_esi, struct o_10259e00_1 *machine_esi, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
+    XI_ENTER
+#ifdef XI_STACK
+#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#else
     uint32_t l_4;
+#endif
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
@@ -66,7 +71,7 @@ E_10259e0a:;
     E_10259e14:;
         *out_edx = (uintptr_t)(*((uint32_t **)ecx));
         t2 = *((uint32_t **)ecx);
-        XI_CALL((uintptr_t)(*t2), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((uint32_t **)ecx), (uintptr_t)1u);
+        XI_CALL_AT(-4, (uintptr_t)(*t2), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((uint32_t **)ecx), (uintptr_t)1u);
         t3 = (*out_edx);
         edx = t3;
     }
@@ -85,5 +90,7 @@ E_10259e21:;
     return;
 }
 
+#undef l_4
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define DmsgText_DeleteNodesA(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) DmsgText_DeleteNodesA(((a0) == 0x10259e0au ? 1u : (a0) == 0x10259e14u ? 2u : (a0) == 0x10259e1au ? 3u : (a0) == 0x10259e21u ? 4u : 0u), (struct o_10259e00_1 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (struct o_10259e00_1 *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))
+#define DmsgText_DeleteNodesA(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a6) DmsgText_DeleteNodesA(((a0) == 0x10259e0au ? 1u : (a0) == 0x10259e14u ? 2u : (a0) == 0x10259e1au ? 3u : (a0) == 0x10259e21u ? 4u : 0u), (struct o_10259e00_1 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (struct o_10259e00_1 *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))

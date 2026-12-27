@@ -1,27 +1,27 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10061d90.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10061d90 */
+#define XI_TYPED
 #include "LockConstrainDriveTaskSubA_kill_self_on_attachment_delete_a_10061d90.h"
 
-uint32_t LockConstrainDriveTaskSubA_kill_self_on_attachment_delete_a(unsigned char *self, uint32_t *out_eax, uint32_t *out_ecx)
+uint32_t LockConstrainDriveTaskSubA_kill_self_on_attachment_delete_a(void *self, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
-    uint32_t ecx = 0u;
-ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) - 0x34u));
-    if (ecx != 0u)
+    uintptr_t ecx = 0u;
+    ecx = (uintptr_t)(((struct x_YmMusicLoadTask *)((unsigned char *)self - XI_BY(52, 56))));
+    if (((struct x_YmMusicLoadTask *)ecx) != 0)
     {
-        uint32_t vtable = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
-        uint32_t target = xi_ld32(XI_PTR(unsigned char *, vtable) + (24));
-
-        *out_ecx = ecx;
-        *out_eax = vtable;
-
-        *out_eax = pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 1u);
+        struct o_10001cc0_1 *vtable = ((struct x_YmMusicLoadTask *)ecx)->f_0;
+        uint32_t target = vtable->f_18;
+        *out_ecx = (uintptr_t)((struct x_YmMusicLoadTask *)ecx);
+        *out_eax = (uintptr_t)vtable;
+        *out_eax = XI_CALL((uintptr_t)target, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct x_YmMusicLoadTask *)ecx), (uintptr_t)1u);
     }
     else
     {
-        *out_ecx = ecx;
+        *out_ecx = (uintptr_t)((struct x_YmMusicLoadTask *)ecx);
     }
-
-    *out_eax = ((*out_eax) & 0xFFFFFF00u) | 1u;
-    return (*out_eax);
+    *out_eax = ((uint32_t)(*out_eax) & 0xFFFFFF00u) | 1u;
+    return (uint32_t)(*out_eax);
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define LockConstrainDriveTaskSubA_kill_self_on_attachment_delete_a(a0, a1, a2) LockConstrainDriveTaskSubA_kill_self_on_attachment_delete_a((void *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

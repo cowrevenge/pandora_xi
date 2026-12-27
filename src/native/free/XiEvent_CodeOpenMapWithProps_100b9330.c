@@ -1,23 +1,35 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100b9330.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100b9330 */
+#define XI_TYPED
 #include "XiEvent_CodeOpenMapWithProps_100b9330.h"
 #include "XiEvent_getwork_100af4b0.h"
-#include "XiEvent_open_mapframe_menu_100b2570.h"
 
-void XiEvent_CodeOpenMapWithProps(uint32_t param_1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: XiEvent_open_mapframe_menu */
+#ifdef XI_JUDGE32
+#include "XiEvent_open_mapframe_menu_100b2570.h"
+#ifdef XI_STACK
+#define XiEvent_open_mapframe_menu(sp, a0, a1, a2, a3, a4, a5, a7, a8) (XiEvent_open_mapframe_menu)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
+#else
+#define XiEvent_open_mapframe_menu(sp, a0, a1, a2, a3, a4, a5, a7, a8) (XiEvent_open_mapframe_menu)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
+#endif
+#else
+extern void XiEvent_open_mapframe_menu(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+#define XiEvent_open_mapframe_menu(sp, ...) (XiEvent_open_mapframe_menu)(__VA_ARGS__)
+#endif
+void XiEvent_CodeOpenMapWithProps(struct o_100afec0_0 *param_1, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
     short sVar1;
     short sVar2;
-    sVar1 = (XiEvent_getwork(1u, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
-      sVar2 = (XiEvent_getwork(3u, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
-      (XiEvent_open_mapframe_menu(1, (int)sVar1, (int)sVar2, 0, 0, (*out_edx), (pnx_esp - 0x18u), &pnx_callee_ecx, out_edx), 0u);
-      xi_st16(XI_PTR(unsigned char *, param_1) + (598), (uint16_t)((int16_t)xi_ld16(XI_PTR(unsigned char *, param_1) + (598)) + 5));
-      return;
-/* COW_LIFTED END */
+    sVar1 = ((XI_AT(-8) XiEvent_getwork(1u, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), pnx_callee_eax);
+    sVar2 = ((XI_AT(-8) XiEvent_getwork(3u, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx)), pnx_callee_eax);
+    (XiEvent_open_mapframe_menu(-24, 1, (int)sVar1, (int)sVar2, 0, 0, (*out_edx), &pnx_callee_ecx, out_edx), 0u);
+    param_1->f_256 = (uint16_t)(((int16_t)param_1->f_256) + 5);
+    return;
 }
+
+#undef XiEvent_open_mapframe_menu
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiEvent_CodeOpenMapWithProps(a0, a1, a2, a3, a4) (XI_SP(a2) XiEvent_CodeOpenMapWithProps((struct o_100afec0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

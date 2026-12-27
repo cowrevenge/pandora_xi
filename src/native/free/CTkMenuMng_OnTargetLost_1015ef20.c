@@ -1,55 +1,76 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1015ef20.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1015ef20 */
+#define XI_TYPED
 #include "CTkMenuMng_OnTargetLost_1015ef20.h"
 #include "CTkMenuCtrlData_OnTargetLost_10117f30.h"
 #include "CTkObList_GetHeadPosition_10126500.h"
-#include "CTkObList_GetNext_10126520.h"
 
-void CTkMenuMng_OnTargetLost(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: CTkObList_GetNext */
+#ifdef XI_JUDGE32
+#include "CTkObList_GetNext_10126520.h"
+#define CTkObList_GetNext(a0, a1, a2) ((uintptr_t)(uint32_t)(CTkObList_GetNext)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2)))
+#else
+extern uintptr_t CTkObList_GetNext(uintptr_t, uintptr_t, uintptr_t *);
+#endif
+void CTkMenuMng_OnTargetLost(uint32_t *self, uint32_t in_eax, uintptr_t in_edx, uint32_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0xcu;
-uint32_t eax;
-    uint32_t edx;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
+#else
+    uintptr_t l_c;
+    uint32_t l_8;
+    uintptr_t l_4;
+#endif
+    uintptr_t pnx_callee_eax = 0u;
+    struct o_10117f30_0 *eax;
+    uintptr_t edx;
     uint32_t loc_4;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-;
-    xi_st32(pnx_sp0 + (-4), (uint32_t)(uintptr_t)(self));
-    xi_st32(pnx_sp0 + (-8), (uint32_t)(in_esi));
+    uintptr_t t1;
+    uintptr_t t2;
+    struct o_10117f30_0 *t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    l_4 = (uintptr_t)self;
+    l_8 = in_esi;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x10u);
-    t1 = (uint32_t)(uintptr_t)((CTkObList_GetHeadPosition((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), &pnx_callee_eax), pnx_callee_eax));
+    t1 = (CTkObList_GetHeadPosition(self, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
     t2 = (*out_edx);
-    xi_st32(pnx_sp0 + (-4), (uint32_t)(t1));
-    if (t1 == 0u)
+    l_4 = t1;
+    if (t1 == 0)
     {
-        loc_4 = t1;
+        loc_4 = (uint32_t)t1;
         goto L_1015ef50;
     }
     edx = t2;
-    loc_4 = t1;
-L_1015ef31: ;
-    xi_st32(pnx_sp0 + (-12), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-4))));
-    pnx_esp = pnx_sp0_src - 0x8u;
-    t3 = CTkObList_GetNext((uint32_t)(pnx_sp0_src + (uint32_t)(-4)), edx, (uint32_t *)(uintptr_t)(out_edx));
+    loc_4 = (uint32_t)t1;
+L_1015ef31:;
+    l_c = (uintptr_t)(&l_4);
+    t3 = ((struct o_10117f30_0 *)CTkObList_GetNext((uintptr_t)(&l_4), edx, out_edx));
     t4 = (*out_edx);
-    if (t3 == 0u) goto L_1015ef50;
+    if (t3 == 0)
+    {
+        goto L_1015ef50;
+    }
     eax = t3;
     edx = t4;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x8u;
-    (CTkMenuCtrlData_OnTargetLost(XI_CAST(unsigned char *, eax), (uint32_t *)(uintptr_t)(out_ecx)), 0u);
+    (CTkMenuCtrlData_OnTargetLost(eax, out_ecx), 0u);
     t5 = (*out_edx);
-    if (xi_ld32(pnx_sp0 + (-4)) != 0u)
+    if (l_4 != 0)
     {
         edx = t5;
         goto L_1015ef31;
     }
-L_1015ef50: ;
+L_1015ef50:;
     return;
 }
+
+#undef CTkObList_GetNext
+#undef l_4
+#undef l_8
+#undef l_c
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkMenuMng_OnTargetLost(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a4) CTkMenuMng_OnTargetLost((uint32_t *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

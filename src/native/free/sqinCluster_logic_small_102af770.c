@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "sqinCluster_logic_small_102af770.h"
 
-void sqinCluster_logic_small(struct o_10268300_v12 *param_1, uint32_t param_2, uintptr_t *out_eax)
+void sqinCluster_logic_small(struct o_10134d90_t3 *param_1, uint32_t param_2, uintptr_t *out_eax)
 {
     *out_eax = (uintptr_t)param_1;
     if (param_1 != 0)
@@ -13,4 +13,4 @@ void sqinCluster_logic_small(struct o_10268300_v12 *param_1, uint32_t param_2, u
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqinCluster_logic_small(a0, a1, a2) sqinCluster_logic_small((struct o_10268300_v12 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2))
+#define sqinCluster_logic_small(a0, a1, a2) sqinCluster_logic_small((struct o_10134d90_t3 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2))

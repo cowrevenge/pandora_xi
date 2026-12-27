@@ -4,11 +4,11 @@
 
 uintptr_t CEnv_CEnv_IsStereoMode(struct o_1000d660_0 *self)
 {
-    uint32_t eax = 0u;
+    uintptr_t eax = 0u;
     eax = self->f_18;
-    uint32_t zf = (eax == 0u) ? 1u : 0u;
-    eax = (eax & 0xFFFFFF00u) | ((uint8_t)(!zf ? 1u : 0u));
-    return eax;
+    uint32_t zf = (eax == 0) ? 1u : 0u;
+    eax = ((uint32_t)eax & 0xFFFFFF00u) | ((uint8_t)(!zf ? 1u : 0u));
+    return (uint32_t)eax;
     return eax;
 }
 

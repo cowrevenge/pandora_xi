@@ -5,13 +5,14 @@
 
 void CBaseInputPin_ctor(struct o_10263330_0 *param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uintptr_t param_5, struct o_10003710_v50 *param_6, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
+    XI_ENTER
     *out_eax = (uintptr_t)param_6;
     *out_edx = param_4;
     *out_esi = (uint32_t)(*out_ecx);
     *out_ecx = 12u;
     uint32_t iVar1;
     uintptr_t puVar2;
-    CBasePin_ctor((struct o_10262470_0 *)param_1, param_2, param_3, param_4, param_5, (uintptr_t)param_6, 0);
+    (XI_AT(-28) CBasePin_ctor((struct o_10262470_0 *)param_1, param_2, param_3, param_4, param_5, param_6, 0));
     param_1->f_9c = 0;
     param_1->f_a0 = (uint8_t)0;
     param_1->f_a1 = (uint8_t)0;
@@ -26,4 +27,4 @@ void CBaseInputPin_ctor(struct o_10263330_0 *param_1, uint32_t param_2, uint32_t
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CBaseInputPin_ctor(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) CBaseInputPin_ctor((struct o_10263330_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (struct o_10003710_v50 *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))
+#define CBaseInputPin_ctor(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a6) CBaseInputPin_ctor((struct o_10263330_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (struct o_10003710_v50 *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))

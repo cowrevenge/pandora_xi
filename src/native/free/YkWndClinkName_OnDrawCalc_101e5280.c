@@ -5,12 +5,18 @@
 /* not converted yet: CTkInputCtrl_fn_10123a70 */
 #ifdef XI_JUDGE32
 #include "CTkInputCtrl_fn_10123a70_10123a70.h"
-#define CTkInputCtrl_fn_10123a70(a0, a1, a2, a3, a5, a6, a7, a8, a9) ((uintptr_t)(uint32_t)(CTkInputCtrl_fn_10123a70)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
+#ifdef XI_STACK
+#define CTkInputCtrl_fn_10123a70(sp, a0, a1, a2, a3, a5, a6, a7, a8, a9) ((uintptr_t)(uint32_t)(CTkInputCtrl_fn_10123a70)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
+#else
+#define CTkInputCtrl_fn_10123a70(sp, a0, a1, a2, a3, a5, a6, a7, a8, a9) ((uintptr_t)(uint32_t)(CTkInputCtrl_fn_10123a70)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
+#endif
 #else
 extern uintptr_t CTkInputCtrl_fn_10123a70(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#define CTkInputCtrl_fn_10123a70(sp, ...) (CTkInputCtrl_fn_10123a70)(__VA_ARGS__)
 #endif
 void YkWndClinkName_OnDrawCalc(struct o_101e5280_0 *self, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
     uintptr_t ecx;
@@ -37,7 +43,7 @@ void YkWndClinkName_OnDrawCalc(struct o_101e5280_0 *self, uint32_t in_edx, uintp
         goto L_101e52ff;
     }
     *out_edx = in_edx;
-    t1 = CTkInputCtrl_fn_10123a70(0x3eu, 3u, 0u, (*out_edx), 3u, 0xffffffffu, &pnx_callee_eax, out_ecx, out_edx);
+    t1 = CTkInputCtrl_fn_10123a70(-20, 0x3eu, 3u, 0u, (*out_edx), 3u, 0xffffffffu, &pnx_callee_eax, out_ecx, out_edx);
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (((uint8_t)t1) == 0u)
@@ -63,7 +69,7 @@ void YkWndClinkName_OnDrawCalc(struct o_101e5280_0 *self, uint32_t in_edx, uintp
     return;
 L_101e52c9:;
     *out_edx = edx;
-    t5 = CTkInputCtrl_fn_10123a70(0x3eu, 2u, 0u, (*out_edx), 2u, 0xffffffffu, &pnx_callee_eax, out_ecx, out_edx);
+    t5 = CTkInputCtrl_fn_10123a70(-24, 0x3eu, 2u, 0u, (*out_edx), 2u, 0xffffffffu, &pnx_callee_eax, out_ecx, out_edx);
     t6 = (*out_ecx);
     t7 = (*out_edx);
     if (((uint8_t)t5) == 0u)
@@ -94,5 +100,7 @@ L_101e52ff:;
     return;
 }
 
+#undef CTkInputCtrl_fn_10123a70
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndClinkName_OnDrawCalc(a0, a1, a2, a3, a4) YkWndClinkName_OnDrawCalc((struct o_101e5280_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))
+#define YkWndClinkName_OnDrawCalc(a0, a1, a2, a3, a4) (XI_SP(a2) YkWndClinkName_OnDrawCalc((struct o_101e5280_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

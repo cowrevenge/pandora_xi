@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uintptr_t FDtXiGetGmNoticeFile(void);
+struct x_menu_conf1 *FDtXiGetGmNoticeFile(void);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
 #define FDtXiGetGmNoticeFile() ((uint32_t)(uintptr_t)FDtXiGetGmNoticeFile())
 #endif

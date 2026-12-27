@@ -5,19 +5,30 @@
 /* not converted yet: GNString__copyData */
 #ifdef XI_JUDGE32
 #include "GNString__copyData_101092c0.h"
-#define GNString__copyData(a0, a1, a2, a3, a4, a5, a7, a8, a9) ((uintptr_t)(uint32_t)(GNString__copyData)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
+#ifdef XI_STACK
+#define GNString__copyData(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9) ((uintptr_t)(uint32_t)(GNString__copyData)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
+#else
+#define GNString__copyData(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9) ((uintptr_t)(uint32_t)(GNString__copyData)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
+#endif
 #else
 extern uintptr_t GNString__copyData(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#define GNString__copyData(sp, ...) (GNString__copyData)(__VA_ARGS__)
 #endif
 /* not converted yet: GNString_Decorder */
 #ifdef XI_JUDGE32
 #include "GNString_Decorder_10109ca0.h"
-#define GNString_Decorder(a0, a1, a2, a3, a4, a6, a7) (GNString_Decorder)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7))
+#ifdef XI_STACK
+#define GNString_Decorder(sp, a0, a1, a2, a3, a4, a6, a7) (GNString_Decorder)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7))
+#else
+#define GNString_Decorder(sp, a0, a1, a2, a3, a4, a6, a7) (GNString_Decorder)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7))
+#endif
 #else
 extern void GNString_Decorder(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+#define GNString_Decorder(sp, ...) (GNString_Decorder)(__VA_ARGS__)
 #endif
 uintptr_t GNString_decode_copy(struct o_10109e50_0 *self, void *arg1, uintptr_t in_edx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t eax;
@@ -50,7 +61,7 @@ uintptr_t GNString_decode_copy(struct o_10109e50_0 *self, void *arg1, uintptr_t 
         else
         {
             *out_edx = in_edx;
-            GNString__copyData((uintptr_t)self, ecx, 0u, ecx, 0u, (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, out_edx);
+            GNString__copyData(-8, (uintptr_t)self, ecx, 0u, ecx, 0u, (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, out_edx);
             t1 = (*out_edx);
             edx = t1;
         }
@@ -71,30 +82,33 @@ L_10109e84:;
     {
         goto L_10109ead;
     }
-    if (((struct o_10109e50_v18 *)eax) == 0)
+    if (((struct o_1002c800_v8 *)eax) == 0)
     {
         goto L_10109e9f;
     }
-    t2 = ((struct o_10109e50_v18 *)eax)->f_4;
-    XI_CALL((uintptr_t)arg1, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t2);
+    t2 = ((struct o_1002c800_v8 *)eax)->f_4;
+    XI_CALL_AT(-4, (uintptr_t)arg1, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t2);
     return (uintptr_t)self;
 L_10109e9f:;
-    XI_CALL((uintptr_t)arg1, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)0u);
+    XI_CALL_AT(-4, (uintptr_t)arg1, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)0u);
     return (uintptr_t)self;
 L_10109ead:;
-    if (((struct o_10109e50_v18 *)eax) == 0)
+    if (((struct o_1002c800_v8 *)eax) == 0)
     {
         goto L_10109ec3;
     }
-    t3 = ((struct o_10109e50_v18 *)eax)->f_4;
-    (GNString_Decorder((uintptr_t)arg1, t3, t3, 0u, edx, &pnx_callee_ecx, out_edx), 0u);
+    t3 = ((struct o_1002c800_v8 *)eax)->f_4;
+    (GNString_Decorder(-12, (uintptr_t)arg1, t3, t3, 0u, edx, &pnx_callee_ecx, out_edx), 0u);
     return (uintptr_t)self;
 L_10109ec3:;
-    (GNString_Decorder((uintptr_t)arg1, 0u, 0u, 0u, edx, &pnx_callee_ecx, out_edx), 0u);
+    (GNString_Decorder(-12, (uintptr_t)arg1, 0u, 0u, 0u, edx, &pnx_callee_ecx, out_edx), 0u);
 L_10109ece:;
     return (uintptr_t)self;
     return eax;
 }
 
+#undef GNString__copyData
+#undef GNString_Decorder
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define GNString_decode_copy(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)GNString_decode_copy((struct o_10109e50_0 *)(uintptr_t)(a0), (void *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4)))
+#define GNString_decode_copy(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a3) GNString_decode_copy((struct o_10109e50_0 *)(uintptr_t)(a0), (void *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4))))

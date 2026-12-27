@@ -4,7 +4,7 @@
 
 void CTkPost_commonTimeOutCheck(struct o_1014d910_0 *self)
 {
-    if (self->f_1c == 0u)
+    if (self->f_1c == 0)
     {
         self->f_1c = 0xffffffffu;
         self->f_14 = 0x13u;

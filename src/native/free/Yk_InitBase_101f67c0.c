@@ -3,14 +3,14 @@
 #include "Yk_InitBase_101f67c0.h"
 #include "NetCellFont_ClearWords_10126320.h"
 
-uintptr_t Yk_InitBase(struct o_101f67c0_0 *self, uint32_t arg1, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+uintptr_t Yk_InitBase(struct o_101f67c0_0 *self, uint32_t arg1, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t t1;
-    uint32_t t2;
+    uintptr_t t2;
     *out_edx = in_edx;
-    (NetCellFont_ClearWords((struct o_10126320_0 *)(&self->p_4)), 0u);
+    (NetCellFont_ClearWords((struct o_10024900_v209 *)(&self->p_4)), 0u);
     t1 = (*out_ecx);
-    t2 = (uint32_t)(*out_edx);
+    t2 = (*out_edx);
     self->f_c = (uint8_t)1u;
     self->f_47 = (uint8_t)1u;
     self->f_8 = 0u;
@@ -42,4 +42,4 @@ uintptr_t Yk_InitBase(struct o_101f67c0_0 *self, uint32_t arg1, uint32_t in_edx,
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Yk_InitBase(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)Yk_InitBase((struct o_101f67c0_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))
+#define Yk_InitBase(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)Yk_InitBase((struct o_101f67c0_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

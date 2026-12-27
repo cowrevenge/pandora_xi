@@ -6,12 +6,28 @@
 /* not converted yet: fn_10312031 */
 #ifdef XI_JUDGE32
 #include "fn_10312031_10312031.h"
-#define fn_10312031(a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11, a12, a13, ...) ((uintptr_t)(uint32_t)(fn_10312031)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13)))
+#ifdef XI_STACK
+#define fn_10312031(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11, a12, a13, ...) ((uintptr_t)(uint32_t)(fn_10312031)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)xi_up(xi_my + (sp), (uint32_t[]){__VA_ARGS__}, sizeof((uint32_t[]){__VA_ARGS__}) / 4), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13)))
+#else
+#define fn_10312031(sp, a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11, a12, a13, ...) ((uintptr_t)(uint32_t)(fn_10312031)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13)))
+#endif
 #else
 extern uintptr_t fn_10312031(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
+#define fn_10312031(sp, ...) (fn_10312031)(__VA_ARGS__)
 #endif
 uint32_t FDtObject_writeLine_DtObjectCFR13FDtFileWrit_10112810(uintptr_t arg4, uintptr_t arg5, void *arg1, uintptr_t arg2, uint32_t arg3, uintptr_t in_ebp, uintptr_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    XI_ENTER
+#ifdef XI_STACK
+#define l_101c (*(uintptr_t *)(uintptr_t)(xi_my + (-4124)))
+#define l_1018 (*(uintptr_t *)(uintptr_t)(xi_my + (-4120)))
+#define l_1014 (*(uint32_t *)(uintptr_t)(xi_my + (-4116)))
+#define l_1010 (*(uintptr_t *)(uintptr_t)(xi_my + (-4112)))
+#define l_100c (*(uintptr_t *)(uintptr_t)(xi_my + (-4108)))
+#define l_1008 (*(uint32_t *)(uintptr_t)(xi_my + (-4104)))
+#define l_1004 (*(uint32_t *)(uintptr_t)(xi_my + (-4100)))
+#define l_1000 (*(struct x_menu_conf1 *)(uintptr_t)(xi_my + (-4096)))
+#else
     uintptr_t l_101c;
     uintptr_t l_1018;
     uint32_t l_1014;
@@ -20,6 +36,7 @@ uint32_t FDtObject_writeLine_DtObjectCFR13FDtFileWrit_10112810(uintptr_t arg4, u
     uint32_t l_1008;
     uint32_t l_1004;
     struct x_menu_conf1 l_1000;
+#endif
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
@@ -44,7 +61,7 @@ L_1011282e:;
     l_100c = (uintptr_t)(&g_1036bfe4);
     *out_eax = eax;
     *out_edx = edx;
-    t1 = (FDtFileWriter_PutData(arg1, (uintptr_t)(&g_1036bfe4), (struct x_menu_conf1 *)(&g_1036bfe4), in_edi, &pnx_callee_edi), 0u);
+    t1 = ((XI_AT(4120) FDtFileWriter_PutData(arg1, (uintptr_t)(&g_1036bfe4), (struct x_menu_conf1 *)(&g_1036bfe4), in_edi, &pnx_callee_edi)), 0u);
     t2 = (*out_edx);
     if (esi != 1u)
     {
@@ -61,13 +78,23 @@ L_1011283d:;
     l_101c = (uintptr_t)(&l_1000);
     *out_eax = (uintptr_t)(&l_1000);
     *out_edx = arg3;
-    t3 = ((uint32_t)fn_10312031(0x0u, (*out_ecx), (uintptr_t)(&l_1000), (uintptr_t)(&g_1036bfe8), in_ebp, edx, esi, esi, out_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&l_1000), (uintptr_t)(&g_1036bfe8)));
+    t3 = ((uint32_t)fn_10312031(-4128, 0x0u, (*out_ecx), (uintptr_t)(&l_1000), (uintptr_t)(&g_1036bfe8), in_ebp, edx, esi, esi, out_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&l_1000), (uintptr_t)(&g_1036bfe8)));
     t4 = (uint32_t)(*out_edx);
     l_100c = (uintptr_t)(&l_1000);
-    t5 = (FDtFileWriter_PutData(arg1, (uintptr_t)(&l_1000), &l_1000, in_edi, &pnx_callee_edi), 0u);
+    t5 = ((XI_AT(-4112) FDtFileWriter_PutData(arg1, (uintptr_t)(&l_1000), &l_1000, in_edi, &pnx_callee_edi)), 0u);
     return (t5 & 0xffffff00u) | 1u;
     return eax;
 }
 
+#undef fn_10312031
+#undef l_1000
+#undef l_1004
+#undef l_1008
+#undef l_100c
+#undef l_1010
+#undef l_1014
+#undef l_1018
+#undef l_101c
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FDtObject_writeLine_DtObjectCFR13FDtFileWrit_10112810(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) FDtObject_writeLine_DtObjectCFR13FDtFileWrit_10112810((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (void *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12))
+#define FDtObject_writeLine_DtObjectCFR13FDtFileWrit_10112810(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) (XI_SP(a9) FDtObject_writeLine_DtObjectCFR13FDtFileWrit_10112810((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (void *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12)))

@@ -5,20 +5,28 @@
 /* not converted yet: sqmdModelGetObjectByIndex */
 #ifdef XI_JUDGE32
 #include "sqmdModelGetObjectByIndex_10279730.h"
-#define sqmdModelGetObjectByIndex(a0, a1, a2, a3, a4, a5, a7, a8, a9) ((uintptr_t)(uint32_t)(sqmdModelGetObjectByIndex)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
+#ifdef XI_STACK
+#define sqmdModelGetObjectByIndex(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9) ((uintptr_t)(uint32_t)(sqmdModelGetObjectByIndex)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
+#else
+#define sqmdModelGetObjectByIndex(sp, a0, a1, a2, a3, a4, a5, a7, a8, a9) ((uintptr_t)(uint32_t)(sqmdModelGetObjectByIndex)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
+#endif
 #else
 extern uintptr_t sqmdModelGetObjectByIndex(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#define sqmdModelGetObjectByIndex(sp, ...) (sqmdModelGetObjectByIndex)(__VA_ARGS__)
 #endif
-void SqmdModel_GetItemKind0(void *param_1, uintptr_t param_2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void SqmdModel_GetItemKind0(struct o_1026f180_v4 *param_1, uintptr_t param_2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edx = 0u;
     *out_eax = param_2;
     *out_ecx = (uintptr_t)param_1;
-    *out_eax = sqmdModelGetObjectByIndex((uintptr_t)((void *)(*out_ecx)), (uintptr_t)((void *)(*out_ecx)), 0u, (*out_eax), param_2, (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    *out_eax = sqmdModelGetObjectByIndex(-16, (uintptr_t)((struct o_1026f180_v4 *)(*out_ecx)), (uintptr_t)((struct o_1026f180_v4 *)(*out_ecx)), 0u, (*out_eax), param_2, (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
     return;
 }
 
+#undef sqmdModelGetObjectByIndex
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqmdModel_GetItemKind0(a0, a1, a2, a3, a4, a5) SqmdModel_GetItemKind0((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))
+#define SqmdModel_GetItemKind0(a0, a1, a2, a3, a4, a5) (XI_SP(a2) SqmdModel_GetItemKind0((struct o_1026f180_v4 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

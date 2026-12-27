@@ -1,57 +1,64 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100360f0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100360f0 */
+#define XI_TYPED
 #include "YmSoundElem_fn_100360f0_100360f0.h"
 #include "SqsSeStop_10246020.h"
 #include "SqsSeVolumeDirect_10038470.h"
-#include "free_ftol_10311c6c_10311c6c.h"
 
-void YmSoundElem_fn_100360f0(struct YmSoundElem *self, uint32_t in_eax, uint32_t in_edx, uint32_t in_fswx, uint32_t pnx_sp0_src, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: free_ftol_10311c6c */
+#ifdef XI_JUDGE32
+#include "free_ftol_10311c6c_10311c6c.h"
+#define free_ftol_10311c6c(a0, a1, a2, a3) ((uintptr_t)(uint32_t)(free_ftol_10311c6c)((a0), (a1), (a2), (uint32_t *)(uintptr_t)(a3)))
+#else
+extern uintptr_t free_ftol_10311c6c(double *, unsigned *, uint32_t, uintptr_t *);
+#endif
+void YmSoundElem_fn_100360f0(void *self, uintptr_t in_eax, uintptr_t in_edx, uint32_t in_fswx, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-double d1;
+    uintptr_t pnx_callee_eax = 0u;
+    double d1;
     double d2;
     uint32_t eax;
-    uint32_t ecx;
+    uintptr_t ecx;
     double loc_4_f;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    d1 = (double)(float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x103516fcu)) * (double)(XI_GLOBAL(float, 0x103516f8u))) * (double)arg_0x4) * (double)(XI_GLOBAL(float, 0x1032a34cu)));
-    if ((XI_GLOBAL(uint8_t, 0x104638f5u)) == 0u)
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    d1 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)g_103516fc) * ((double)g_103516f8)) * ((double)arg_0x4)) * ((double)g_1032a34c)));
+    if (g_104638f5.f_0 == 0u)
     {
         loc_4_f = d1;
         goto L_1003616b;
     }
-    eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x104638f5u));
+    eax = ((uint32_t)in_eax & 0xffffff00u) | g_104638f5.f_0;
     loc_4_f = d1;
     d2 = (double)arg_0x4;
-    if (!(d2 <= (double)(XI_GLOBAL(float, 0x103295d8u))))
+    if (!(d2 <= ((double)g_103295d8)))
     {
-        eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d2, (double)(XI_GLOBAL(float, 0x103295d8u)), (*pnx_top), 0u, in_fswx);
+        eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw(d2, (double)g_103295d8, (*pnx_top), 0u, in_fswx));
         goto L_1003614a;
     }
-    if ((XI_GLOBAL(uint32_t, 0x1046393cu)) == 0u) goto L_10036164;
-    ecx = (XI_GLOBAL(uint32_t, 0x1046393cu));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (SqsSeStop((XI_GLOBAL(uint32_t, 0x10463920u)), (XI_GLOBAL(uint32_t, 0x1046391cu)), 0u, 0u, 0u, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
-    XI_GLOBAL(uint8_t, 0x10463909u) = (uint8_t)(1u);
-;
+    if (g_1046393c == 0)
+    {
+        goto L_10036164;
+    }
+    ecx = (uintptr_t)g_1046393c;
+    (SqsSeStop(g_10463920, g_1046391c, 0u, 0u, 0u, &pnx_callee_eax, out_ecx, out_edx), (uint32_t)pnx_callee_eax);
+    ((struct o_10463909 *)((unsigned char *)&g_10463908.f_0_4 + 1))->f_0_1 = (uint8_t)1u;
     return;
-L_1003614a: ;
-    *out_ecx = (uint32_t)(uintptr_t)(self);
+L_1003614a:;
+    *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
     xi_fpush(pnx_st, pnx_top, loc_4_f);
-    pnx_esp = pnx_sp0_src - 0x4u;
-    t3 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
+    t3 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx);
     t4 = (*out_ecx);
     t5 = (*out_edx);
-    pnx_esp = pnx_sp0_src - 0x8u;
-    (SqsSeVolumeDirect((XI_GLOBAL(uint32_t, 0x10463920u)), t3, 0u, eax, (pnx_esp - 0x10u), &pnx_callee_eax), pnx_callee_eax);
-L_10036164: ;
-    XI_GLOBAL(uint8_t, 0x10463909u) = (uint8_t)(1u);
-;
-L_1003616b: ;
+    (SqsSeVolumeDirect(g_10463920, t3, 0u, eax, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+L_10036164:;
+    ((struct o_10463909 *)((unsigned char *)&g_10463908.f_0_4 + 1))->f_0_1 = (uint8_t)1u;
+L_1003616b:;
     return;
 }
+
+#undef free_ftol_10311c6c
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YmSoundElem_fn_100360f0(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) YmSoundElem_fn_100360f0((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a5), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))

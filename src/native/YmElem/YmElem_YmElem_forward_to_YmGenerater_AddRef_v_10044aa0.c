@@ -1,25 +1,28 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10044aa0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10044aa0 */
+#define XI_TYPED
 #include "YmElem_YmElem_forward_to_YmGenerater_AddRef_v_10044aa0.h"
 #include "YmGenerater_AddRef_v_10048100.h"
 
-void YmElem_YmElem_forward_to_YmGenerater_AddRef_v(struct YmElem *self, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_edx)
+void YmElem_YmElem_forward_to_YmGenerater_AddRef_v(struct o_10044aa0_0 *self, uintptr_t arg_0x4, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t ecx;
-    uint32_t t1;
-    if (arg_0x4 == 0u) goto L_10044abc;
-    ecx = arg_0x4;
-    t1 = xi_ld32(XI_PTR(unsigned char *, ecx) + (20));
-    arg_0x4 = (uint32_t)(uintptr_t)(self);
-    self->field_0xfc = (uint32_t)(t1);
-;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    *out_edx = t1;
-    YmGenerater_AddRef_v(ecx, t1, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)); return;
-L_10044abc: ;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    struct o_10044aa0_2 *ecx;
+    struct o_10044aa0_v3 *t1;
+    if (((struct o_10044aa0_2 *)arg_0x4) == 0)
+    {
+        goto L_10044abc;
+    }
+    ecx = ((struct o_10044aa0_2 *)arg_0x4);
+    t1 = ecx->f_14;
+    arg_0x4 = (uintptr_t)self;
+    self->a_0[63].f_0 = (uintptr_t)t1;
+    *out_edx = (uintptr_t)t1;
+    YmGenerater_AddRef_v((struct o_10048100_0 *)ecx, (struct o_10048100_1 *)t1, &pnx_callee_eax, &pnx_callee_ecx, out_edx);
+    return;
+L_10044abc:;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YmElem_YmElem_forward_to_YmGenerater_AddRef_v(a0, a1, a2, a3) YmElem_YmElem_forward_to_YmGenerater_AddRef_v((struct o_10044aa0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

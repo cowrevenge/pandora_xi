@@ -2,15 +2,20 @@
 #define XI_TYPED
 #include "CMemAllocator_ReallyFree_10265660.h"
 
-void CMemAllocator_ReallyFree(uint32_t pnx_entry, struct o_10265660_1 *self, uintptr_t in_eax, uint32_t in_edx, uintptr_t in_esi, struct o_10265660_1 *machine_esi, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+void CMemAllocator_ReallyFree(uint32_t pnx_entry, struct o_10265660_1 *self, uintptr_t in_eax, uintptr_t in_edx, uintptr_t in_esi, struct o_10265660_1 *machine_esi, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
+    XI_ENTER
+#ifdef XI_STACK
+#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#else
     uint32_t l_4;
+#endif
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
     struct o_10265660_7 *t1;
     uint32_t t2;
-    struct o_101deca0_0 *t3;
+    struct o_101db9e0_v12 *t3;
     uintptr_t t4;
     uint32_t t5;
     switch (pnx_entry)
@@ -18,7 +23,7 @@ void CMemAllocator_ReallyFree(uint32_t pnx_entry, struct o_10265660_1 *self, uin
         case 1:
             eax = in_eax;
             ecx = (uintptr_t)((struct o_10265660_7 *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             self = machine_esi;
             in_esi = l_4;
             *out_esi = l_4;
@@ -26,7 +31,7 @@ void CMemAllocator_ReallyFree(uint32_t pnx_entry, struct o_10265660_1 *self, uin
         case 2:
             eax = in_eax;
             ecx = (uintptr_t)((struct o_10265660_7 *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             self = machine_esi;
             in_esi = l_4;
             *out_esi = l_4;
@@ -34,7 +39,7 @@ void CMemAllocator_ReallyFree(uint32_t pnx_entry, struct o_10265660_1 *self, uin
         case 3:
             eax = in_eax;
             ecx = (uintptr_t)((struct o_10265660_7 *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             self = machine_esi;
             in_esi = l_4;
             *out_esi = l_4;
@@ -42,7 +47,7 @@ void CMemAllocator_ReallyFree(uint32_t pnx_entry, struct o_10265660_1 *self, uin
         case 4:
             eax = in_eax;
             ecx = (uintptr_t)((struct o_10265660_7 *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             self = machine_esi;
             in_esi = l_4;
             *out_esi = l_4;
@@ -50,7 +55,7 @@ void CMemAllocator_ReallyFree(uint32_t pnx_entry, struct o_10265660_1 *self, uin
         case 5:
             eax = in_eax;
             ecx = (uintptr_t)((struct o_10265660_7 *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             in_esi = l_4;
             *out_esi = l_4;
             goto E_102656a3;
@@ -74,7 +79,7 @@ E_1026566a:;
     self->f_2c = (uint32_t)(t2 - 1u);
     *out_edx = (uintptr_t)((struct o_10265660_v20 *)ecx)->f_0;
     t3 = ((struct o_10265660_v20 *)ecx)->f_0;
-    XI_CALL((uintptr_t)t3->f_54, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10265660_v20 *)ecx), (uintptr_t)1u);
+    XI_CALL_AT(-4, (uintptr_t)t3->f_54, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10265660_v20 *)ecx), (uintptr_t)1u);
     t4 = (*out_edx);
     edx = t4;
     goto L_10265663;
@@ -86,7 +91,7 @@ E_10265680:;
     {
         eax = t5;
     E_1026568e:;
-        XI_CALL((uintptr_t)g_1032922c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)eax, (uintptr_t)0u, (uintptr_t)0x8000u);
+        XI_CALL_AT(-4, (uintptr_t)g_1032922c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)eax, (uintptr_t)0u, (uintptr_t)0x8000u);
         self->f_60 = 0u;
     }
 E_102656a3:;
@@ -94,5 +99,7 @@ E_102656a3:;
     return;
 }
 
+#undef l_4
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CMemAllocator_ReallyFree(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) CMemAllocator_ReallyFree(((a0) == 0x10265663u ? 1u : (a0) == 0x1026566au ? 2u : (a0) == 0x10265680u ? 3u : (a0) == 0x1026568eu ? 4u : (a0) == 0x102656a3u ? 5u : 0u), (struct o_10265660_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (struct o_10265660_1 *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))
+#define CMemAllocator_ReallyFree(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XI_SP(a6) CMemAllocator_ReallyFree(((a0) == 0x10265663u ? 1u : (a0) == 0x1026566au ? 2u : (a0) == 0x10265680u ? 3u : (a0) == 0x1026568eu ? 4u : (a0) == 0x102656a3u ? 5u : 0u), (struct o_10265660_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (struct o_10265660_1 *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))

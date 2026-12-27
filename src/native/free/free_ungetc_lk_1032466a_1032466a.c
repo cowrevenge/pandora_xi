@@ -5,6 +5,7 @@
 
 uint32_t free_ungetc_lk_1032466a(uintptr_t arg1, struct o_1032466a_1 *arg2, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t eax;
     uintptr_t edx;
     uintptr_t t1;
@@ -40,7 +41,7 @@ L_10324688:;
     else
     {
         *out_edx = in_edx;
-        (free_getbuf_10323b8a((struct o_10323b8a_0 *)arg2, edx, out_edx), 0u);
+        ((XI_AT(-8) free_getbuf_10323b8a((struct o_10323b8a_0 *)arg2, edx, out_edx)), 0u);
         t1 = (*out_edx);
         edx = t1;
     }
@@ -86,4 +87,4 @@ L_103246c2:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define free_ungetc_lk_1032466a(a0, a1, a2, a3, a4, a5) free_ungetc_lk_1032466a((uintptr_t)(uintptr_t)(a0), (struct o_1032466a_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5))
+#define free_ungetc_lk_1032466a(a0, a1, a2, a3, a4, a5) (XI_SP(a4) free_ungetc_lk_1032466a((uintptr_t)(uintptr_t)(a0), (struct o_1032466a_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5)))

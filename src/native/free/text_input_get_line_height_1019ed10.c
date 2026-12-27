@@ -18,5 +18,7 @@ void text_input_get_line_height(struct o_1019ed10_0 *self, uint32_t in_eax, uint
     return;
 }
 
+#undef free_ftol_10311c6c
+
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define text_input_get_line_height(a0, a1, a2, a3, a4, a5) text_input_get_line_height((struct o_1019ed10_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (a5))

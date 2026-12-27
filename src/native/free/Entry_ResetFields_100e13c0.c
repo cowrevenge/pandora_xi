@@ -4,13 +4,14 @@
 
 void Entry_ResetFields(struct o_100e13c0_0 *self)
 {
+    XI_ENTER
     uint32_t eax;
     uint32_t t1;
     if (self->f_14 != 0u)
     {
         eax = self->f_14;
         t1 = self->f_18;
-        XI_CALL((uintptr_t)eax, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)t1, (uintptr_t)t1, (uintptr_t)0u);
+        XI_CALL_AT(0, (uintptr_t)eax, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)t1, (uintptr_t)t1, (uintptr_t)0u);
     }
     self->f_4 = (uint8_t)0u;
     self->f_0 = 0u;
@@ -26,4 +27,4 @@ void Entry_ResetFields(struct o_100e13c0_0 *self)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Entry_ResetFields(a0, a1) Entry_ResetFields((struct o_100e13c0_0 *)(uintptr_t)(a0))
+#define Entry_ResetFields(a0, a1) (XI_SP(a1) Entry_ResetFields((struct o_100e13c0_0 *)(uintptr_t)(a0)))

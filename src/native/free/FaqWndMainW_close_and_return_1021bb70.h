@@ -4,5 +4,5 @@
 #include "objects64.h"
 void FaqWndMainW_close_and_return(void);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define FaqWndMainW_close_and_return(a0) FaqWndMainW_close_and_return()
+#define FaqWndMainW_close_and_return(a0) (XI_SP(a0) FaqWndMainW_close_and_return())
 #endif

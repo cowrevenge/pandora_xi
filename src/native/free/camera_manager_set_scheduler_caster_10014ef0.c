@@ -7,7 +7,7 @@ void camera_manager_set_scheduler_caster(uint32_t param_1, uintptr_t *out_eax, u
     *out_ecx = g_104568fc;
     *out_eax = param_1;
     *out_eax = param_1;
-    ((struct o_10014d20_v0 *)g_104568fc)->f_334 = param_1;
+    ((struct o_10014cf0_v5 *)g_104568fc)->f_334 = param_1;
     return;
 }
 

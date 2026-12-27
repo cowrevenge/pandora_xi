@@ -1,33 +1,68 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10245bd0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10245bd0 */
+#define XI_TYPED
 #include "LobbyThread_ResetZone_10245bd0.h"
 #include "Actor_ResetDrawLists_10081a50.h"
-#include "CAtelIdleTask_class_name_10014cb0.h"
 #include "CYyCamMng2_CreateGlobal_1001e470.h"
+
+/* not converted yet: CAtelIdleTask_class_name */
+#ifdef XI_JUDGE32
+#include "CAtelIdleTask_class_name_10014cb0.h"
+#ifdef XI_STACK
+#define CAtelIdleTask_class_name(sp, a0, a2, a3) (CAtelIdleTask_class_name)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
+#else
+#define CAtelIdleTask_class_name(sp, a0, a2, a3) (CAtelIdleTask_class_name)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
+#endif
+#else
+extern void CAtelIdleTask_class_name(uintptr_t, uintptr_t *, uintptr_t *);
+#define CAtelIdleTask_class_name(sp, ...) (CAtelIdleTask_class_name)(__VA_ARGS__)
+#endif
+/* not converted yet: XiZone_GetInstance */
+#ifdef XI_JUDGE32
 #include "XiZone_GetInstance_1018b130.h"
+#ifdef XI_STACK
+#define XiZone_GetInstance(sp, a1, a2, a3) (XiZone_GetInstance)((uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
+#else
+#define XiZone_GetInstance(sp, a1, a2, a3) (XiZone_GetInstance)((uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
+#endif
+#else
+extern void XiZone_GetInstance(uintptr_t *, uintptr_t *, uintptr_t *);
+#define XiZone_GetInstance(sp, ...) (XiZone_GetInstance)(__VA_ARGS__)
+#endif
+/* not converted yet: XiZone_ResetState */
+#ifdef XI_JUDGE32
 #include "XiZone_ResetState_1018b620.h"
-
-uint32_t LobbyThread_ResetZone(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+#ifdef XI_STACK
+#define XiZone_ResetState(sp, a0, a1, a2, a4, a5, a6) (XiZone_ResetState)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
+#else
+#define XiZone_ResetState(sp, a0, a1, a2, a4, a5, a6) (XiZone_ResetState)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
+#endif
+#else
+extern void XiZone_ResetState(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#define XiZone_ResetState(sp, ...) (XiZone_ResetState)(__VA_ARGS__)
+#endif
+uint32_t LobbyThread_ResetZone(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_esi = 0u;
-*out_ecx = (XI_GLOBAL(uint32_t, 0x1065cb04u));
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    if ((XI_GLOBAL(uint32_t, 0x1065cb04u)) == 0) {
+    XI_ENTER
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    *out_ecx = g_1065cb04;
+    if (g_1065cb04 == 0)
+    {
         return 0;
-      }
-      *out_eax = (XiZone_ResetState(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx), 0u, (pnx_esp - 0x4u), &pnx_callee_ecx, out_edx, &pnx_callee_esi), 0u);
-      *out_eax = (CAtelIdleTask_class_name((*out_edx), (pnx_esp - 0x4u), out_eax, out_edx), (*out_eax));
-      *out_eax = (XiZone_GetInstance((pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
-      *out_eax = (CYyCamMng2_CreateGlobal((*out_edx), (pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
-      return (Actor_ResetDrawLists(out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
-      return 1;
-    return 0;   /* fell through: no tail call taken, run the epilogue */
-/* COW_LIFTED END */
+    }
+    *out_eax = (XiZone_ResetState(-4, (*out_ecx), (*out_edx), 0u, &pnx_callee_ecx, out_edx, &pnx_callee_esi), 0u);
+    *out_eax = (CAtelIdleTask_class_name(-4, (*out_edx), out_eax, out_edx), (uint32_t)(*out_eax));
+    *out_eax = (XiZone_GetInstance(-4, out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+    *out_eax = ((XI_AT(-4) CYyCamMng2_CreateGlobal((*out_edx), out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
+    return (Actor_ResetDrawLists(out_eax, &pnx_callee_ecx, out_edx), (uint32_t)(*out_eax));
+    return 1;
+    return 0;
     return 0u;
 }
+
+#undef CAtelIdleTask_class_name
+#undef XiZone_GetInstance
+#undef XiZone_ResetState
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define LobbyThread_ResetZone(a0, a1, a2, a3) (XI_SP(a0) LobbyThread_ResetZone((uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))

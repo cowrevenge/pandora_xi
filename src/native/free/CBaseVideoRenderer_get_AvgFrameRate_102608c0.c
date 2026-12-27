@@ -1,78 +1,82 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102608c0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102608c0 */
+#define XI_TYPED
 #include "CBaseVideoRenderer_get_AvgFrameRate_102608c0.h"
 
-uint32_t CBaseVideoRenderer_get_AvgFrameRate(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t CBaseVideoRenderer_get_AvgFrameRate(void *self, uint32_t *arg1, uintptr_t *arg2, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
+    XI_ENTER
+    uint32_t eax;
+    uintptr_t ecx;
     uint32_t edx;
-    uint32_t t1;
+    uintptr_t t1;
     uint32_t t10;
     uint32_t t11;
     uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
+    uintptr_t t3;
+    uintptr_t t4;
     uint32_t t5;
     uint32_t t6;
     uint32_t t7;
-    uint32_t t8;
-    uint32_t t9;
-    if (arg2 != 0u) goto L_102608d2;
+    uintptr_t t8;
+    uintptr_t t9;
+    if (arg2 != 0)
+    {
+        goto L_102608d2;
+    }
     return 0x80004003u;
-L_102608d2: ;
-    *out_ecx = (uint32_t)(uintptr_t)(self);
+L_102608d2:;
+    *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032918cu)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg1 - 0x64u));   /* kernel32.dll!EnterCriticalSection */
+    XI_CALL_AT(0, (uintptr_t)g_1032918c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(arg1 + (-25)));
     t1 = (*out_ecx);
-    t2 = (*out_edx);
-    if (xi_ld32(XI_PTR(unsigned char *, arg1) + (-124)) == 0u)
+    t2 = (uint32_t)(*out_edx);
+    if (arg1[-31] == 0u)
     {
         ecx = t1;
         edx = t2;
-        eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (120));
+        eax = arg1[30];
     }
     else
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (-124));
+        eax = arg1[-31];
         ecx = t1;
         edx = t2;
         *out_eax = eax;
         *out_ecx = ecx;
         *out_edx = edx;
-        pnx_esp = pnx_sp0_src - 0xcu;
-        t3 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329400u)), 0x10u, 0u, 0u, 0u, 0u);   /* winmm.dll!timeGetTime */
+        t3 = XI_CALL_AT(-12, (uintptr_t)g_10329400, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
         t4 = (*out_ecx);
-        t5 = (*out_edx);
-        eax = t3 - xi_ld32(XI_PTR(unsigned char *, arg1) + (120));
+        t5 = (uint32_t)(*out_edx);
+        eax = (uint32_t)t3 - arg1[30];
         ecx = t4;
         edx = t5;
     }
-    if ((int32_t)eax > 0) goto L_10260910;
-    xi_st32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)(0u));
+    if (((int32_t)eax) > 0)
+    {
+        goto L_10260910;
+    }
+    *arg2 = 0u;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0xcu;
-    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329188u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg1 - 0x64u));   /* kernel32.dll!LeaveCriticalSection */
-    t6 = (*out_edx);
+    XI_CALL_AT(-12, (uintptr_t)g_10329188, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(arg1 + (-25)));
+    t6 = (uint32_t)(*out_edx);
     *out_edx = t6;
     return 0u;
-L_10260910: ;
-    t7 = xi_ld32(XI_PTR(unsigned char *, arg1) + (68));
+L_10260910:;
+    t7 = arg1[17];
     *out_eax = t7;
     *out_ecx = ecx;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0xcu;
-    t8 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032921cu)), 0x10u, 0u, 0u, 0u, 3u, 0x186a0u, (uint32_t)(uintptr_t)(t7), (uint32_t)(uintptr_t)(eax));   /* kernel32.dll!MulDiv */
+    t8 = XI_CALL_AT(-12, (uintptr_t)g_1032921c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)0x186a0u, (uintptr_t)t7, (uintptr_t)eax);
     t9 = (*out_ecx);
-    t10 = (*out_edx);
-    xi_st32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)(t8));
+    t10 = (uint32_t)(*out_edx);
+    *arg2 = t8;
     *out_edx = t10;
-    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329188u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg1 - 0x64u));   /* kernel32.dll!LeaveCriticalSection */
-    t11 = (*out_edx);
+    XI_CALL_AT(-12, (uintptr_t)g_10329188, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(arg1 + (-25)));
+    t11 = (uint32_t)(*out_edx);
     *out_edx = t11;
     return 0u;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CBaseVideoRenderer_get_AvgFrameRate(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a4) CBaseVideoRenderer_get_AvgFrameRate((void *)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

@@ -1,24 +1,38 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101be690.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101be690 */
+#define XI_TYPED
 #include "XiFileBase_exists_101be690.h"
-#include "free_close_10315ddf_10315ddf.h"
 #include "free_open_10315ebf_10315ebf.h"
 
-void XiFileBase_exists(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: free_close_10315ddf */
+#ifdef XI_JUDGE32
+#include "free_close_10315ddf_10315ddf.h"
+#ifdef XI_STACK
+#define free_close_10315ddf(sp, a0, a1, a2, a3, a4, a6, a7, a8) ((uintptr_t)(uint32_t)(free_close_10315ddf)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
+#else
+#define free_close_10315ddf(sp, a0, a1, a2, a3, a4, a6, a7, a8) ((uintptr_t)(uint32_t)(free_close_10315ddf)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
+#endif
+#else
+extern uintptr_t free_close_10315ddf(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#define free_close_10315ddf(sp, ...) (free_close_10315ddf)(__VA_ARGS__)
+#endif
+void XiFileBase_exists(uint32_t param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-*out_eax = param_1;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    iVar1 = (free_open_10315ebf((*out_ecx), (*out_eax), 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
-      if (iVar1 < 0) {
-        *out_eax = (uint32_t)(0xffffffff); return;
-      }
-      free_close_10315ddf(XI_CAST(unsigned char *, (*out_ecx)), iVar1, 0u, (*out_edx), 0u, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx, out_edx);
-      *out_eax = (uint32_t)(1); return;
-/* COW_LIFTED END */
+    XI_ENTER
+    uintptr_t pnx_callee_ecx = 0u;
+    *out_eax = param_1;
+    uintptr_t iVar1;
+    iVar1 = ((XI_AT(-12) free_open_10315ebf((*out_ecx), (*out_eax), 0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ecx, out_edx)), (*out_eax));
+    if ((uint32_t)iVar1 < 0)
+    {
+        *out_eax = 0xffffffff;
+        return;
+    }
+    ((uint32_t)free_close_10315ddf(-8, (*out_ecx), iVar1, 0u, (*out_edx), 0u, out_eax, &pnx_callee_ecx, out_edx));
+    *out_eax = 1;
+    return;
 }
+
+#undef free_close_10315ddf
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiFileBase_exists(a0, a1, a2, a3, a4) (XI_SP(a1) XiFileBase_exists((a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

@@ -4,6 +4,7 @@
 
 void TargetMenu_ResetState(struct o_1015afa0_0 *self, uint32_t in_df, uintptr_t *out_edx)
 {
+    XI_ENTER
     uint32_t eax;
     uintptr_t ebp;
     uintptr_t ecx;
@@ -13,7 +14,7 @@ void TargetMenu_ResetState(struct o_1015afa0_0 *self, uint32_t in_df, uintptr_t 
     if (self->f_14cc != 0)
     {
         ecx = (uintptr_t)self->f_14cc;
-        XI_CALL((uintptr_t)(*(*((uint32_t **)ecx))), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((uint32_t **)ecx), (uintptr_t)1u);
+        XI_CALL_AT(0, (uintptr_t)(*(*((uint32_t **)ecx))), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((uint32_t **)ecx), (uintptr_t)1u);
     }
     edi = (uintptr_t)(&self->a_4[172]);
     eax = 0u;
@@ -117,4 +118,4 @@ L_1015b13c:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define TargetMenu_ResetState(a0, a1, a2, a3) TargetMenu_ResetState((struct o_1015afa0_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3))
+#define TargetMenu_ResetState(a0, a1, a2, a3) (XI_SP(a2) TargetMenu_ResetState((struct o_1015afa0_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3)))

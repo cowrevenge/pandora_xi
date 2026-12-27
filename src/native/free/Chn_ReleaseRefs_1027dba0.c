@@ -5,14 +5,20 @@
 /* not converted yet: SqObject_Release */
 #ifdef XI_JUDGE32
 #include "SqObject_Release_10285760.h"
-#define SqObject_Release(a0, a2, a3, a4) (SqObject_Release)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4))
+#ifdef XI_STACK
+#define SqObject_Release(sp, a0, a2, a3, a4) (SqObject_Release)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4))
+#else
+#define SqObject_Release(sp, a0, a2, a3, a4) (SqObject_Release)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4))
+#endif
 #else
 extern void SqObject_Release(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+#define SqObject_Release(sp, ...) (SqObject_Release)(__VA_ARGS__)
 #endif
 void Chn_ReleaseRefs(uintptr_t in_edx, uintptr_t arg_0x4, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
-    struct o_n4317 **eax;
+    struct o_n7393 **eax;
     uintptr_t ecx;
     uintptr_t edx;
     uintptr_t esi;
@@ -29,7 +35,7 @@ void Chn_ReleaseRefs(uintptr_t in_edx, uintptr_t arg_0x4, uintptr_t *out_edx)
         ecx = (uintptr_t)((struct o_1027dba0_2 *)arg_0x4)->f_bc;
         esi = (uintptr_t)((struct o_1027dba0_2 *)arg_0x4);
         *out_edx = in_edx;
-        (SqObject_Release((uintptr_t)eax, (uintptr_t)eax, &pnx_callee_ecx, out_edx), 0u);
+        (SqObject_Release(-8, (uintptr_t)eax, (uintptr_t)eax, &pnx_callee_ecx, out_edx), 0u);
         t1 = (*out_edx);
         edx = t1;
     }
@@ -38,7 +44,7 @@ void Chn_ReleaseRefs(uintptr_t in_edx, uintptr_t arg_0x4, uintptr_t *out_edx)
         eax = &((struct o_1027dba0_v13 *)esi)->f_b8;
         ecx = (uintptr_t)((struct o_1027dba0_v13 *)esi)->f_b8;
         *out_edx = edx;
-        (SqObject_Release((uintptr_t)eax, (uintptr_t)eax, &pnx_callee_ecx, out_edx), 0u);
+        (SqObject_Release(-12, (uintptr_t)eax, (uintptr_t)eax, &pnx_callee_ecx, out_edx), 0u);
         t2 = (*out_edx);
         edx = t2;
     }
@@ -58,10 +64,12 @@ L_1027dbf4:;
 L_1027dbf6:;
     arg_0x4 = (uintptr_t)eax;
     *out_edx = edx;
-    SqObject_Release(ecx, (uintptr_t)((struct o_n4317 **)arg_0x4), &pnx_callee_ecx, out_edx);
+    SqObject_Release(-4, ecx, (uintptr_t)((struct o_n7393 **)arg_0x4), &pnx_callee_ecx, out_edx);
     return;
     return;
 }
 
+#undef SqObject_Release
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Chn_ReleaseRefs(a0, a1, a2, a3) Chn_ReleaseRefs((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))
+#define Chn_ReleaseRefs(a0, a1, a2, a3) (XI_SP(a1) Chn_ReleaseRefs((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))

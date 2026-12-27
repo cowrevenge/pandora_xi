@@ -1,50 +1,52 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101a43b0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101a43b0 */
+#define XI_TYPED
 #include "FsMPaletteTwoMenu_SetHelp_101a43b0.h"
 #include "NetCellFont_AddEntry_1011ae10.h"
 #include "TextInputFiles_GetEntryPtr_101a29f0.h"
 
-void FsMPaletteTwoMenu_SetHelp(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
+void FsMPaletteTwoMenu_SetHelp(struct o_101a43b0_0 *self, uint32_t arg1, uintptr_t in_eax, uintptr_t in_ebx, uint32_t in_edi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
+    XI_ENTER
+    uintptr_t eax;
+    struct o_101a43b0_v4 *t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
     uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
+    uintptr_t t6;
+    uintptr_t t7;
     uint32_t t8;
-    if ((uint8_t)arg1 != 0u)
+    if (((uint8_t)arg1) != 0u)
     {
-        eax = (in_eax & 0xffffff00u) | (uint8_t)arg1;
+        eax = ((uint32_t)in_eax & 0xffffff00u) | ((uint8_t)arg1);
         goto L_101a43c9;
     }
-    if (xi_ld32(self + (76)) == xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (32))) + (7612))) goto L_101a4407;
-    eax = xi_ld32(self + (32));
-L_101a43c9: ;
+    if (self->f_4c == self->f_20->f_1dbc)
+    {
+        goto L_101a4407;
+    }
+    eax = (uintptr_t)self->f_20;
+L_101a43c9:;
     *out_eax = eax;
-    t1 = xi_ld32(self + (32));
-    t2 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (32))) + (7608));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t3 = (TextInputFiles_GetEntryPtr(t1, 0xffffffffu, out_eax), (*out_eax));
+    t1 = self->f_20;
+    t2 = self->f_20->f_1db8;
+    t3 = (TextInputFiles_GetEntryPtr((struct o_101a29f0_0 *)t1, 0xffffffffu, out_eax), (*out_eax));
     t4 = (*out_ecx);
-    t5 = (uint32_t)((int32_t)(t2 - (uint32_t)((int32_t)t2 >> 0x1fu)) >> 1u);
+    t5 = (uint32_t)(((int32_t)((uint32_t)t2 - ((uint32_t)(((int32_t)t2) >> 0x1fu)))) >> 1u);
     *out_ebx = t2;
     *out_eax = t5;
-    *out_edx = (uint32_t)((int32_t)t2 >> 0x1fu);
-    pnx_esp = pnx_sp0_src - 0xcu;
-    t6 = (uint32_t)(uintptr_t)(pnx_gcall_at(pnx_esp, 0x101a3d60u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x2au)), (uint32_t)(uintptr_t)(t5), (uint32_t)(uintptr_t)(t3), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_ebx)));
+    *out_edx = (uint32_t)(((int32_t)t2) >> 0x1fu);
+    t6 = XI_CALL_AT(-12, (uintptr_t)c_101a3d60, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 5u, (uintptr_t)(&self->p_2a), (uintptr_t)t5, (uintptr_t)t3, (uintptr_t)in_edi, (uintptr_t)in_ebx);
     t7 = (*out_edx);
-    *out_edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x2au);
-    pnx_esp = pnx_sp0_src - 0x4u;
-    (NetCellFont_AddEntry(XI_CAST(unsigned char *, xi_ld32(self + (8))), (uint32_t)(uintptr_t)(self + 0x2au), 0u, 0u, 0u, 0u, 0u, 0u, (*out_edx), 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
-    t8 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (32))) + (7612));
-    xi_st32(self + (76), (uint32_t)(t8));
-L_101a4407: ;
+    *out_edi = (uintptr_t)(&self->p_2a);
+    ((XI_AT(-12) NetCellFont_AddEntry(self->f_8, (uintptr_t)(&self->p_2a), 0u, 0u, 0u, 0u, 0u, 0u, (*out_edx), 0u, 0u, 0u, 0u, 0u, out_edx)), 0u);
+    t8 = self->f_20->f_1dbc;
+    self->f_4c = t8;
+L_101a4407:;
     *out_ebx = in_ebx;
     *out_edi = in_edi;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsMPaletteTwoMenu_SetHelp(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a5) FsMPaletteTwoMenu_SetHelp((struct o_101a43b0_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))

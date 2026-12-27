@@ -6,8 +6,8 @@
 void Acter_call_helper_indirect_c(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
-    *out_eax = g_10487e64;
-    (Acter_OffsetTableLastIndex((struct o_10019030_0 *)(*out_eax), &pnx_callee_eax), 0u);
+    *out_eax = (uintptr_t)g_10487e64;
+    (Acter_OffsetTableLastIndex((struct o_1000f790_v127 *)((struct o_10003710_t3 *)(*out_eax)), &pnx_callee_eax), 0u);
     *out_eax = (uint32_t)pnx_callee_eax;
     return;
 }

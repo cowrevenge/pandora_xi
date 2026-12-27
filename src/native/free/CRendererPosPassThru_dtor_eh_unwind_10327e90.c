@@ -1,26 +1,27 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10327e90.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10327e90 */
+#define XI_TYPED
 #include "CRendererPosPassThru_dtor_eh_unwind_10327e90.h"
 #include "CBaseObject_dtor_from_outer_ptr_102614c0.h"
 
-uint32_t CRendererPosPassThru_dtor_eh_unwind(uint32_t in_ebp, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax)
+uint32_t CRendererPosPassThru_dtor_eh_unwind(uintptr_t *in_ebp, uint32_t in_edx, uintptr_t *out_eax)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t t1;
-    if (xi_ld32(XI_PTR(unsigned char *, in_ebp) + (-16)) == 4u)
+    XI_ENTER
+    uint32_t eax;
+    uintptr_t t1;
+    if (in_ebp[-4] == 4u)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, in_ebp) + (-16)) - 4u;
-        xi_st32(XI_PTR(unsigned char *, in_ebp) + (-4), (uint32_t)(0u));
+        eax = (uint32_t)(in_ebp[-4] - 4u);
+        in_ebp[-1] = 0u;
     }
     else
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, in_ebp) + (-16)) - 4u;
-        t1 = xi_ld32(XI_PTR(unsigned char *, in_ebp) + (-16));
-        xi_st32(XI_PTR(unsigned char *, in_ebp) + (-4), (uint32_t)(t1));
+        eax = (uint32_t)(in_ebp[-4] - 4u);
+        t1 = in_ebp[-4];
+        in_ebp[-1] = t1;
     }
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    return (CBaseObject_dtor_from_outer_ptr(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, in_ebp) + (-4))), pnx_esp), *out_eax);
+    return ((XI_AT(0) CBaseObject_dtor_from_outer_ptr(in_ebp[-1])), (uint32_t)(*out_eax));
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CRendererPosPassThru_dtor_eh_unwind(a0, a1, a2, a3) (XI_SP(a2) CRendererPosPassThru_dtor_eh_unwind((uintptr_t *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3)))

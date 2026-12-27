@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void RecvProc_logic_small(struct o_10022270_1 *param_1, struct o_10022270_1 *param_2);
+void RecvProc_logic_small(struct o_1000da80_t3 *param_1, struct o_1000da80_t3 *param_2);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define RecvProc_logic_small(a0, a1) RecvProc_logic_small((struct o_10022270_1 *)(uintptr_t)(a0), (struct o_10022270_1 *)(uintptr_t)(a1))
+#define RecvProc_logic_small(a0, a1) RecvProc_logic_small((struct o_1000da80_t3 *)(uintptr_t)(a0), (struct o_1000da80_t3 *)(uintptr_t)(a1))
 #endif

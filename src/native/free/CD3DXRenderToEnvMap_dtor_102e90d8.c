@@ -1,31 +1,26 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102e90d8 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102e90d8.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CD3DXRenderToEnvMap_dtor_102e90d8.h"
-
-/* not converted yet: CD3DXRenderToEnvMap_OnLostDevice */
-#ifdef XI_JUDGE32
 #include "CD3DXRenderToEnvMap_OnLostDevice_102e8e95.h"
-#define CD3DXRenderToEnvMap_OnLostDevice(a0, a1, a3) ((uintptr_t)(uint32_t)(CD3DXRenderToEnvMap_OnLostDevice)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3)))
-#else
-extern uintptr_t CD3DXRenderToEnvMap_OnLostDevice(uintptr_t, uintptr_t, uintptr_t *);
-#endif
-void CD3DXRenderToEnvMap_dtor(struct o_102e90d8_0 *self, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
+
+void CD3DXRenderToEnvMap_dtor(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    struct o_n4798 **eax;
-    uintptr_t edx;
-    uintptr_t t1;
-    self->f_0 = (uintptr_t)c_103464e0;
-    ((uint32_t)CD3DXRenderToEnvMap_OnLostDevice((uintptr_t)self, in_edx, out_edx));
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
+uint32_t eax;
+    uint32_t edx;
+    uint32_t t1;
+    xi_st32(self + (0), (uint32_t)(0x103464e0u));
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    CD3DXRenderToEnvMap_OnLostDevice((uint32_t)(uintptr_t)(self), in_edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
     t1 = (*out_edx);
-    if (self->f_8 != 0)
+    if (xi_ld32(self + (8)) != 0u)
     {
-        eax = self->f_8;
+        eax = xi_ld32(self + (8));
         edx = t1;
-        XI_CALL((uintptr_t)(*eax)->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*eax), (uintptr_t)eax);
-        self->f_8 = 0;
+        pnx_esp = pnx_sp0_src - 0x4u;
+        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax) + (0))) + (8))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, eax) + (0))), (uint32_t)(uintptr_t)(eax));
+        xi_st32(self + (8), (uint32_t)(0u));
     }
     return;
 }
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define CD3DXRenderToEnvMap_dtor(a0, a1, a2, a3, a4, a5) CD3DXRenderToEnvMap_dtor((struct o_102e90d8_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

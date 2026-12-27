@@ -1,67 +1,122 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101a78a0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101a78a0 */
+#define XI_TYPED
 #include "macro_do_system_message_show_formatted_step_macro_do_gcItemMaxSpaceGet_b_101a78a0.h"
 
-uint32_t macro_do_system_message_show_formatted_step_macro_do_gcItemMaxSpaceGet_b(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t macro_do_system_message_show_formatted_step_macro_do_gcItemMaxSpaceGet_b(uint32_t arg4, uint32_t arg1, uintptr_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x40u;
-uint32_t eax;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_40 (*(uint32_t *)(uintptr_t)(xi_my + (-64)))
+#define l_3c (*(uint32_t *)(uintptr_t)(xi_my + (-60)))
+#define l_38 (*(uint32_t *)(uintptr_t)(xi_my + (-56)))
+#define l_34 (*(uint32_t *)(uintptr_t)(xi_my + (-52)))
+#define l_30 (*(uint32_t *)(uintptr_t)(xi_my + (-48)))
+#define l_2c (*(uint32_t *)(uintptr_t)(xi_my + (-44)))
+#define l_28 (*(uint32_t *)(uintptr_t)(xi_my + (-40)))
+#define l_24 ((uint32_t *)(uintptr_t)(xi_my + (-36)))
+#define l_20 (*(uint32_t *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(uint32_t *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(uint32_t *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(uint32_t *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
+#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#else
+    uint32_t l_40;
+    uint32_t l_3c;
+    uint32_t l_38;
+    uint32_t l_34;
+    uint32_t l_30;
+    uint32_t l_2c;
+    uint32_t l_28;
+    uint32_t l_24[1];
+    uint32_t l_20;
+    uint32_t l_1c;
+    uint32_t l_18;
+    uint32_t l_14;
+    uint32_t l_10;
+    uint32_t l_c;
+    uint32_t l_8;
+    uint32_t l_4;
+#endif
+    uintptr_t eax;
     uint32_t edx;
     uint32_t esi;
     uint32_t t1;
-    uint32_t t2;
+    uintptr_t t2;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
-;
-    xi_st32(pnx_sp0 + (-40), (uint32_t)(in_ebx));
-    xi_st32(pnx_sp0 + (-44), (uint32_t)(in_esi));
-    xi_st32(pnx_sp0 + (-48), (uint32_t)(in_edi));
-    xi_st32(pnx_sp0 + (-36), (uint32_t)(0u));
-    xi_st32(pnx_sp0 + (-32), (uint32_t)(8u));
-    xi_st32(pnx_sp0 + (-28), (uint32_t)(0xau));
-    xi_st32(pnx_sp0 + (-24), (uint32_t)(0xbu));
-    xi_st32(pnx_sp0 + (-20), (uint32_t)(0xcu));
-    xi_st32(pnx_sp0 + (-16), (uint32_t)(0xdu));
-    xi_st32(pnx_sp0 + (-12), (uint32_t)(0xeu));
-    xi_st32(pnx_sp0 + (-8), (uint32_t)(0xfu));
-    xi_st32(pnx_sp0 + (-4), (uint32_t)(0x10u));
+    l_28 = in_ebx;
+    l_2c = in_esi;
+    l_30 = in_edi;
+    l_24[0] = 0u;
+    l_20 = 8u;
+    l_1c = 0xau;
+    l_18 = 0xbu;
+    l_14 = 0xcu;
+    l_10 = 0xdu;
+    l_c = 0xeu;
+    l_8 = 0xfu;
+    l_4 = 0x10u;
     edx = in_edx;
     esi = 0u;
-L_101a78f4: ;
-    xi_st32(pnx_sp0 + (-52), (uint32_t)(arg4));
-    xi_st32(pnx_sp0 + (-56), (uint32_t)(arg3));
-    t1 = xi_ld32(XI_PTR(unsigned char *, esi * 4u + (uint32_t)(pnx_sp0_src + (uint32_t)(-36))));
-    xi_st32(pnx_sp0 + (-60), (uint32_t)(t1));
-    xi_st32(pnx_sp0 + (-64), (uint32_t)(arg1));
+L_101a78f4:;
+    l_34 = arg4;
+    l_38 = arg3;
+    t1 = l_24[(int32_t)esi];
+    l_3c = t1;
+    l_40 = arg1;
     *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x20u);
-    t2 = pnx_gcall_at(pnx_esp, 0x101a7810u, 0x0u, 0u, 0u, 0u, 8u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(t1), (uint32_t)(uintptr_t)(arg3), (uint32_t)(uintptr_t)(arg4), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)(in_ebx), 0u);
-    t3 = (*out_edx);
-    if ((uint8_t)t2 == 1u) goto L_101a791b;
+    t2 = XI_CALL_AT(-32, (uintptr_t)c_101a7810, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 8u, (uintptr_t)arg1, (uintptr_t)t1, (uintptr_t)arg3, (uintptr_t)arg4, (uintptr_t)in_edi, (uintptr_t)in_esi, (uintptr_t)in_ebx, (uintptr_t)0u);
+    t3 = (uint32_t)(*out_edx);
+    if (((uint8_t)t2) == 1u)
+    {
+        goto L_101a791b;
+    }
     eax = t2;
     edx = t3;
-    if (esi + 1u < 9u)
+    if ((esi + 1u) < 9u)
     {
         esi = esi + 1u;
         goto L_101a78f4;
     }
-    *out_ebx = xi_ld32(pnx_sp0 + (-40));
-    *out_esi = xi_ld32(pnx_sp0 + (-44));
-    *out_edi = xi_ld32(pnx_sp0 + (-48));
+    *out_ebx = l_28;
+    *out_esi = l_2c;
+    *out_edi = l_30;
     *out_edx = edx;
-    return eax & 0xffffff00u;
-L_101a791b: ;
-    t4 = xi_ld32(XI_PTR(unsigned char *, esi * 4u + (uint32_t)(pnx_sp0_src + (uint32_t)(-36))));
-    t5 = xi_ld32(pnx_sp0 + (-44));
-    t6 = xi_ld32(pnx_sp0 + (-48));
-    xi_st32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)(t4));
-    *out_ebx = xi_ld32(pnx_sp0 + (-40));
+    return (uint32_t)eax & 0xffffff00u;
+L_101a791b:;
+    t4 = l_24[(int32_t)esi];
+    t5 = l_2c;
+    t6 = l_30;
+    *((uint32_t *)arg2) = t4;
+    *out_ebx = l_28;
     *out_esi = t5;
     *out_edi = t6;
     *out_edx = t4;
-    return (arg2 & 0xffffff00u) | 1u;
-    return eax;
+    return ((uint32_t)arg2 & 0xffffff00u) | 1u;
+    return (uint32_t)eax;
 }
+
+#undef l_10
+#undef l_14
+#undef l_18
+#undef l_1c
+#undef l_20
+#undef l_24
+#undef l_28
+#undef l_2c
+#undef l_30
+#undef l_34
+#undef l_38
+#undef l_3c
+#undef l_4
+#undef l_40
+#undef l_8
+#undef l_c
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define macro_do_system_message_show_formatted_step_macro_do_gcItemMaxSpaceGet_b(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) (XI_SP(a8) macro_do_system_message_show_formatted_step_macro_do_gcItemMaxSpaceGet_b((a0), (a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12)))

@@ -6,9 +6,9 @@
 void Blend_FreeResult(struct o_1018ada0_0 *param_1, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     *out_esi = (uintptr_t)((void *)(*out_ecx));
-    uint32_t *puVar1;
+    struct o_1018ada0_v1 *puVar1;
     puVar1 = param_1->f_20;
-    if ((puVar1 != 0) && ((((*puVar1) >> 2) & 1) != 0))
+    if ((puVar1 != 0) && (((puVar1->f_0 >> 2) & 1) != 0))
     {
         (YmFreeMem_prefixed(((void *)(*out_ecx)), in_eax, in_eax), 0u);
     }

@@ -4,6 +4,7 @@
 
 void SqIOHooks_logic_small(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_edx, uintptr_t arg_0x4, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uint32_t eax;
     uintptr_t ecx;
     switch (pnx_entry)
@@ -22,16 +23,16 @@ void SqIOHooks_logic_small(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_edx,
             break;
     }
 E_102912d0:;
-    if (((struct o_1005e640_0 *)arg_0x4)->f_38 == 0u)
+    if (((struct o_1001b230_v8 *)arg_0x4)->f_38 == 0u)
     {
-        eax = ((struct o_1005e640_0 *)arg_0x4)->f_38;
+        eax = ((struct o_1001b230_v8 *)arg_0x4)->f_38;
         goto L_102912e1;
     }
-    eax = ((struct o_1005e640_0 *)arg_0x4)->f_38;
-    ecx = (uintptr_t)((struct o_1005e640_0 *)arg_0x4);
+    eax = ((struct o_1001b230_v8 *)arg_0x4)->f_38;
+    ecx = (uintptr_t)((struct o_1001b230_v8 *)arg_0x4);
 E_102912db:;
     arg_0x4 = ecx;
-    (void)XI_CALL((uintptr_t)eax, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)eax, (uintptr_t)ecx, (uintptr_t)in_edx);
+    (void)XI_CALL_AT(0, (uintptr_t)eax, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)eax, (uintptr_t)ecx, (uintptr_t)in_edx);
     return;
 L_102912e1:;
 E_102912e1:;
@@ -39,4 +40,4 @@ E_102912e1:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqIOHooks_logic_small(a0, a1, a2, a3, a4, a5, a6) SqIOHooks_logic_small(((a0) == 0x102912dbu ? 1u : (a0) == 0x102912e1u ? 2u : 0u), (a1), (a2), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))
+#define SqIOHooks_logic_small(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a3) SqIOHooks_logic_small(((a0) == 0x102912dbu ? 1u : (a0) == 0x102912e1u ? 2u : 0u), (a1), (a2), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

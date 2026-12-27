@@ -5,16 +5,17 @@
 
 void FaqWndMainW_wraps_SetText_wrapper(void)
 {
+    XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edx = 0u;
-    struct o_10216630_v0 *ecx;
+    struct o_10213c90_v32 *ecx;
     if (g_10664530 != 0)
     {
         ecx = g_10664530;
-        (TargetMenu_SetText_wrapper((struct o_102169e0_0 *)ecx, 0x19u, 0u, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        ((XI_AT(-8) TargetMenu_SetText_wrapper((struct o_102169e0_0 *)ecx, 0x19u, 0u, &pnx_callee_ecx, &pnx_callee_edx)), 0u);
     }
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FaqWndMainW_wraps_SetText_wrapper(a0) FaqWndMainW_wraps_SetText_wrapper()
+#define FaqWndMainW_wraps_SetText_wrapper(a0) (XI_SP(a0) FaqWndMainW_wraps_SetText_wrapper())

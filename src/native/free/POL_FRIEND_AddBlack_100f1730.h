@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void POL_FRIEND_AddBlack(uint32_t param_1, uintptr_t param_2, uint32_t param_3, uintptr_t param_4, uint32_t param_5, uint32_t param_6, void *in_ecx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx);
+void POL_FRIEND_AddBlack(uint32_t param_1, uintptr_t param_2, uint32_t param_3, uintptr_t param_4, uint32_t param_5, uintptr_t param_6, void *in_ecx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define POL_FRIEND_AddBlack(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) POL_FRIEND_AddBlack((a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (void *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))
+#define POL_FRIEND_AddBlack(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a7) POL_FRIEND_AddBlack((a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (void *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))
 #endif

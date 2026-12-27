@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "c_D3DXVec3Hermite_102d64f1.h"
 
-void c_D3DXVec3Hermite(struct o_1001e6d0_1 *arg4, struct o_1001e6d0_1 *arg5, struct o_1001e6d0_1 *arg1, struct o_1001e6d0_1 *arg2, struct o_1001e6d0_1 *arg3, float arg_0x18, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
+void c_D3DXVec3Hermite(struct o_1001e7d0_1 *arg4, struct o_1001e7d0_1 *arg5, struct o_1001e7d0_1 *arg1, struct o_1001e7d0_1 *arg2, struct o_1001e7d0_1 *arg3, float arg_0x18, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
 {
     double d1;
     double d10;
@@ -35,4 +35,4 @@ void c_D3DXVec3Hermite(struct o_1001e6d0_1 *arg4, struct o_1001e6d0_1 *arg5, str
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define c_D3DXVec3Hermite(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) c_D3DXVec3Hermite((struct o_1001e6d0_1 *)(uintptr_t)(a0), (struct o_1001e6d0_1 *)(uintptr_t)(a1), (struct o_1001e6d0_1 *)(uintptr_t)(a2), (struct o_1001e6d0_1 *)(uintptr_t)(a3), (struct o_1001e6d0_1 *)(uintptr_t)(a4), (a6), (a7), (a8), (a9), (uintptr_t *)(uintptr_t)(a10))
+#define c_D3DXVec3Hermite(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) c_D3DXVec3Hermite((struct o_1001e7d0_1 *)(uintptr_t)(a0), (struct o_1001e7d0_1 *)(uintptr_t)(a1), (struct o_1001e7d0_1 *)(uintptr_t)(a2), (struct o_1001e7d0_1 *)(uintptr_t)(a3), (struct o_1001e7d0_1 *)(uintptr_t)(a4), (a6), (a7), (a8), (a9), (uintptr_t *)(uintptr_t)(a10))

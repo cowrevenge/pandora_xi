@@ -4,6 +4,7 @@
 
 void ModelMinMax_in_file_mdl_inner_step(struct o_1028d840_0 *arg1, uint32_t in_df)
 {
+    XI_ENTER
     uint32_t ecx;
     uintptr_t edi;
     uintptr_t esi;
@@ -23,7 +24,7 @@ void ModelMinMax_in_file_mdl_inner_step(struct o_1028d840_0 *arg1, uint32_t in_d
     t1 = arg1->f_2c;
     t2 = (uintptr_t)arg1->f_1c;
     t3 = arg1->f_20;
-    XI_CALL((uintptr_t)ecx, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)ecx, (uintptr_t)t3, (uintptr_t)t2, (uintptr_t)t1);
+    XI_CALL_AT(0, (uintptr_t)ecx, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)ecx, (uintptr_t)t3, (uintptr_t)t2, (uintptr_t)t1);
     return;
 L_1028d868:;
     if (arg1->f_20 != 0)
@@ -56,4 +57,4 @@ L_1028d887:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define ModelMinMax_in_file_mdl_inner_step(a0, a1, a2) ModelMinMax_in_file_mdl_inner_step((struct o_1028d840_0 *)(uintptr_t)(a0), (a1))
+#define ModelMinMax_in_file_mdl_inner_step(a0, a1, a2) (XI_SP(a2) ModelMinMax_in_file_mdl_inner_step((struct o_1028d840_0 *)(uintptr_t)(a0), (a1)))

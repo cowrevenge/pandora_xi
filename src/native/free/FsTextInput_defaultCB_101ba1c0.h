@@ -4,5 +4,5 @@
 #include "objects64.h"
 void FsTextInput_defaultCB(struct o_101ba1c0_0 *self, uintptr_t *out_eax);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define FsTextInput_defaultCB(a0, a1, a2) FsTextInput_defaultCB((struct o_101ba1c0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2))
+#define FsTextInput_defaultCB(a0, a1, a2) (XI_SP(a1) FsTextInput_defaultCB((struct o_101ba1c0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2)))
 #endif

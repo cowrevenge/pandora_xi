@@ -14,7 +14,7 @@ void CMoDX_PushViewMatrix(struct o_1006a4c0_0 *self)
         eax = self->f_ea4;
         t1 = (uintptr_t)(&self->a_910[(int32_t)((uint32_t)eax)]);
         (Dx_GetCachedTransform2((uintptr_t)self, t1, eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
-        self->f_ea4 = self->f_ea4 + 1u;
+        self->f_ea4 = (uint32_t)((uint32_t)self->f_ea4 + 1u);
     }
     return;
 }

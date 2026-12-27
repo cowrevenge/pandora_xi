@@ -1,32 +1,35 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1025ed00.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1025ed00 */
+#define XI_TYPED
 #include "CBaseRenderer_CompleteConnect_1025ed00.h"
 #include "CBaseRenderer_GetRealState_1025e710.h"
 #include "CBaseRenderer_SetRepaintStatus_1025f6d0.h"
 
-void CBaseRenderer_CompleteConnect(uint32_t param_1, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void CBaseRenderer_CompleteConnect(struct o_1025ed00_0 *param_1, struct o_1025ed00_1 *in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-*out_esi = (*out_ecx);
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    xi_st32(XI_PTR(unsigned char *, param_1) + (96), (uint32_t)(0));
-      iVar1 = (CBaseRenderer_GetRealState(XI_CAST(uint32_t *, param_1), out_eax), (*out_eax));
-      if (iVar1 == 2) {
-        iVar1 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (0))) + (124))), 0x10u, 0u, 0u, 0u, 0u);
-        if (-1 < iVar1) {
-          *out_eax = (CBaseRenderer_SetRepaintStatus(XI_CAST(unsigned char *, in_esi), 0u, (*out_edx), (pnx_esp - 0x8u), &pnx_callee_ecx, out_edx), 0u);
-          *out_eax = (uint32_t)(0); return;
+    XI_ENTER
+    uintptr_t pnx_callee_ecx = 0u;
+    *out_esi = (uintptr_t)((struct o_1025ed00_1 *)(*out_ecx));
+    uintptr_t iVar1;
+    param_1->f_60 = 0;
+    iVar1 = (CBaseRenderer_GetRealState((struct o_1025e710_0 *)param_1, out_eax), (*out_eax));
+    if (iVar1 == 2)
+    {
+        iVar1 = XI_CALL_AT(0, (uintptr_t)param_1->f_0->f_7c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
+        if ((-1) < (uint32_t)iVar1)
+        {
+            *out_eax = ((XI_AT(-8) CBaseRenderer_SetRepaintStatus((struct o_1025f6d0_0 *)in_esi, 0u, (*out_edx), &pnx_callee_ecx, out_edx)), 0u);
+            *out_eax = 0;
+            return;
         }
-      }
-      else {
-        *out_eax = (CBaseRenderer_SetRepaintStatus(XI_CAST(unsigned char *, (*out_ecx)), 1u, (*out_edx), (pnx_esp - 0x8u), &pnx_callee_ecx, out_edx), 0u);
+    }
+    else
+    {
+        *out_eax = ((XI_AT(-8) CBaseRenderer_SetRepaintStatus((struct o_1025f6d0_0 *)((struct o_1025ed00_1 *)(*out_ecx)), 1u, (*out_edx), &pnx_callee_ecx, out_edx)), 0u);
         iVar1 = 0;
-      }
-      *out_eax = (uint32_t)(iVar1); return;
-/* COW_LIFTED END */
+    }
+    *out_eax = iVar1;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CBaseRenderer_CompleteConnect(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a2) CBaseRenderer_CompleteConnect((struct o_1025ed00_0 *)(uintptr_t)(a0), (struct o_1025ed00_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

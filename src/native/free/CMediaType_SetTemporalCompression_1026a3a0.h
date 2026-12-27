@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void CMediaType_SetTemporalCompression(struct o_10156470_0 *param_1, uint32_t param_2, uintptr_t *out_eax);
+void CMediaType_SetTemporalCompression(struct o_1006d9c0_v114 *param_1, uint32_t param_2, uintptr_t *out_eax);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define CMediaType_SetTemporalCompression(a0, a1, a2) CMediaType_SetTemporalCompression((struct o_10156470_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2))
+#define CMediaType_SetTemporalCompression(a0, a1, a2) CMediaType_SetTemporalCompression((struct o_1006d9c0_v114 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2))
 #endif

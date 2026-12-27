@@ -4,6 +4,7 @@
 
 void CBaseObject_dtor(void *self, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx;
@@ -11,7 +12,7 @@ void CBaseObject_dtor(void *self, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_
     uintptr_t t2;
     uintptr_t t3;
     *out_edx = in_edx;
-    t1 = XI_CALL((uintptr_t)g_10329194, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)(&g_1067a2a0));
+    t1 = XI_CALL_AT(0, (uintptr_t)g_10329194, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)(&g_1067a2a0));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     if (t1 == 0)
@@ -21,7 +22,7 @@ void CBaseObject_dtor(void *self, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_
         if (g_1067a29c != 0)
         {
             eax = g_1067a29c;
-            XI_CALL((uintptr_t)g_10329130, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)eax);
+            XI_CALL_AT(0, (uintptr_t)g_10329130, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)eax);
             g_1067a29c = 0u;
         }
     }
@@ -29,4 +30,4 @@ void CBaseObject_dtor(void *self, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CBaseObject_dtor(a0, a1, a2, a3, a4) CBaseObject_dtor((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))
+#define CBaseObject_dtor(a0, a1, a2, a3, a4) (XI_SP(a2) CBaseObject_dtor((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

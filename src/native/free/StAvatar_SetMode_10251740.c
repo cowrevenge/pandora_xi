@@ -1,28 +1,28 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10251740 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10251740.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "StAvatar_SetMode_10251740.h"
 #include "StAvatar_StoreMode_102507e0.h"
 
-void StAvatar_SetMode(struct o_10251740_0 *self, uint32_t arg1, uint32_t in_edx)
+void StAvatar_SetMode(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src)
 {
-    uintptr_t pnx_callee_eax = 0u;
-    uint32_t edx;
+    uint32_t pnx_callee_eax = 0u;
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+    uint32_t pnx_esp = pnx_sp0_src;
+uint32_t edx;
     uint32_t t1;
-    if (((int32_t)arg1) >= 0)
+    if ((int32_t)arg1 >= 0)
     {
-        if (((int32_t)arg1) < 3)
+        if ((int32_t)arg1 < 3)
         {
-            t1 = self->f_4;
-            self->f_14 = arg1;
+            t1 = xi_ld8(self + (4));
+            xi_st32(self + (20), (uint32_t)(arg1));
             if ((t1 & 4u) != 0u)
             {
                 edx = (in_edx & 0xffffff00u) | t1;
-                (StAvatar_StoreMode((struct o_102507e0_0 *)(&g_10669158), arg1, &pnx_callee_eax), 0u);
+pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+                (StAvatar_StoreMode(0x10669158u, arg1, &pnx_callee_eax), 0u);
             }
         }
     }
     return;
 }
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define StAvatar_SetMode(a0, a1, a2, a3) StAvatar_SetMode((struct o_10251740_0 *)(uintptr_t)(a0), (a1), (a2))

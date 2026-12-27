@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "StAvatar_IsFlag20_10251980.h"
 
-void StAvatar_IsFlag20(struct o_1003c740_0 *param_1, uintptr_t *out_eax)
+void StAvatar_IsFlag20(struct o_100493f0_v7 *param_1, uintptr_t *out_eax)
 {
     *out_eax = (uint32_t)((uint32_t)((uint32_t)(param_1->f_4 & 0x20)));
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define StAvatar_IsFlag20(a0, a1) StAvatar_IsFlag20((struct o_1003c740_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
+#define StAvatar_IsFlag20(a0, a1) StAvatar_IsFlag20((struct o_100493f0_v7 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

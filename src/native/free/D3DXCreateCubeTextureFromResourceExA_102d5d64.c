@@ -1,46 +1,80 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102d5d64.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102d5d64 */
+#define XI_TYPED
 #include "D3DXCreateCubeTextureFromResourceExA_102d5d64.h"
 #include "CD3DXResource_Open_102e7337.h"
 #include "CD3DXResource_ctor_102e72fd.h"
 #include "CD3DXResource_dtor_102e730a.h"
 #include "D3DXCreateCubeTextureFromFileInMemoryEx_102d5a5d.h"
 
-uint32_t D3DXCreateCubeTextureFromResourceExA(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg8, uint32_t arg9, uint32_t arg10, uint32_t arg11, uint32_t arg12, uint32_t arg13, uint32_t arg14, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uintptr_t D3DXCreateCubeTextureFromResourceExA(uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg8, uint32_t arg9, uint32_t arg10, uint32_t arg11, uint32_t arg12, uint32_t arg13, uint32_t arg14, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ebp = 0u;
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x4cu;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_4c (*(uint32_t *)(uintptr_t)(xi_my + (-76)))
+#define l_48 (*(uintptr_t *)(uintptr_t)(xi_my + (-72)))
+#define l_44 (*(uintptr_t *)(uintptr_t)(xi_my + (-68)))
+#define l_40 (*(uint32_t *)(uintptr_t)(xi_my + (-64)))
+#define l_3c (*(uint32_t *)(uintptr_t)(xi_my + (-60)))
+#define l_38 (*(uint32_t *)(uintptr_t)(xi_my + (-56)))
+#define l_34 (*(uint32_t *)(uintptr_t)(xi_my + (-52)))
+#define l_30 (*(uint32_t *)(uintptr_t)(xi_my + (-48)))
+#define l_2c (*(uint32_t *)(uintptr_t)(xi_my + (-44)))
+#define l_28 (*(uint32_t *)(uintptr_t)(xi_my + (-40)))
+#define l_24 (*(uint32_t *)(uintptr_t)(xi_my + (-36)))
+#define l_20 (*(uint32_t *)(uintptr_t)(xi_my + (-32)))
+#define l_1c (*(uint32_t *)(uintptr_t)(xi_my + (-28)))
+#define l_18 (*(uint32_t *)(uintptr_t)(xi_my + (-24)))
+#define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
+#define l_10 (*(struct o_n9194 *)(uintptr_t)(xi_my + (-16)))
+#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#else
+    uint32_t l_4c;
+    uintptr_t l_48;
+    uintptr_t l_44;
+    uint32_t l_40;
+    uint32_t l_3c;
+    uint32_t l_38;
+    uint32_t l_34;
+    uint32_t l_30;
+    uint32_t l_2c;
+    uint32_t l_28;
+    uint32_t l_24;
+    uint32_t l_20;
+    uint32_t l_1c;
+    uint32_t l_18;
+    uintptr_t l_14;
+    struct o_n9194 l_10;
+    uint32_t l_4;
+#endif
+    uintptr_t pnx_callee_ebp = 0u;
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    uintptr_t t6;
     uint32_t t7;
-    uint32_t t8;
-    uint32_t t9;
-;
-    xi_st32(pnx_sp0 + (-4), (uint32_t)(in_ebp));
-    xi_st32(pnx_sp0 + (-20), (uint32_t)(in_esi));
+    uintptr_t t8;
+    uintptr_t t9;
+    l_4 = in_ebp;
+    l_14 = in_esi;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x50u);
-    (CD3DXResource_ctor(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)))), 0u);
+    (CD3DXResource_ctor((struct o_102e72fd_0 *)(&l_10)), 0u);
     t1 = (*out_edx);
-    xi_st32(pnx_sp0 + (-24), (uint32_t)(0u));
-    xi_st32(pnx_sp0 + (-28), (uint32_t)(1u));
-    xi_st32(pnx_sp0 + (-32), (uint32_t)(arg3));
-    xi_st32(pnx_sp0 + (-36), (uint32_t)(arg2));
-    t2 = CD3DXResource_Open(0u, XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-16))), arg2, arg3, 1u, 0u, eax, in_ebp, in_ebx, in_edi, t1, in_esi, in_ebx, in_edi, in_esi, (pnx_esp - 0x14u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    l_18 = 0u;
+    l_1c = 1u;
+    l_20 = arg3;
+    l_24 = arg2;
+    t2 = (XI_AT(60) CD3DXResource_Open(0u, (struct o_102e72fd_0 *)(&l_10), arg2, arg3, 1u, 0u, eax, in_ebp, in_ebx, in_edi, t1, in_esi, (struct o_102e72fd_0 *)in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t3 = (*out_ecx);
     t4 = (*out_edx);
-    if ((int32_t)t2 < 0)
+    if (((int32_t)t2) < 0)
     {
         eax = t2;
         edx = t4;
@@ -50,34 +84,53 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x50u);
         eax = t2;
         ecx = t3;
         edx = t4;
-        xi_st32(pnx_sp0 + (-24), (uint32_t)(arg14));
-        xi_st32(pnx_sp0 + (-28), (uint32_t)(arg13));
-        xi_st32(pnx_sp0 + (-32), (uint32_t)(arg12));
-        xi_st32(pnx_sp0 + (-36), (uint32_t)(arg11));
-        xi_st32(pnx_sp0 + (-40), (uint32_t)(arg10));
-        xi_st32(pnx_sp0 + (-44), (uint32_t)(arg9));
-        xi_st32(pnx_sp0 + (-48), (uint32_t)(arg8));
-        xi_st32(pnx_sp0 + (-52), (uint32_t)(arg7));
-        xi_st32(pnx_sp0 + (-56), (uint32_t)(arg6));
-        xi_st32(pnx_sp0 + (-60), (uint32_t)(arg5));
-        xi_st32(pnx_sp0 + (-64), (uint32_t)(arg4));
-        t5 = xi_ld32(pnx_sp0 + (-8));
-        xi_st32(pnx_sp0 + (-68), (uint32_t)(t5));
-        t6 = xi_ld32(pnx_sp0 + (-12));
-        xi_st32(pnx_sp0 + (-72), (uint32_t)(t6));
-        xi_st32(pnx_sp0 + (-76), (uint32_t)(arg1));
+        l_18 = arg14;
+        l_1c = arg13;
+        l_20 = arg12;
+        l_24 = arg11;
+        l_28 = arg10;
+        l_2c = arg9;
+        l_30 = arg8;
+        l_34 = arg7;
+        l_38 = arg6;
+        l_3c = arg5;
+        l_40 = arg4;
+        t5 = *(&l_10.f_8);
+        l_44 = t5;
+        t6 = *(&l_10.f_4);
+        l_48 = t6;
+        l_4c = arg1;
         *out_eax = eax;
         *out_edx = edx;
-        pnx_esp = pnx_sp0_src - 0x14u;
         t7 = (D3DXCreateCubeTextureFromFileInMemoryEx(arg1, t6, t5, arg4, arg5, arg6, arg7, arg8, arg9, arg10, arg11, arg12, arg13, arg14, eax, ecx, edx), 0u);
         t8 = (*out_edx);
         eax = t7;
         edx = t8;
     }
-    pnx_esp = pnx_sp0_src - 0x14u;
-    (CD3DXResource_dtor(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-16)))), 0u);
+    (CD3DXResource_dtor((uintptr_t *)(&l_10)), 0u);
     t9 = (*out_edx);
     *out_edx = t9;
     return eax;
     return eax;
 }
+
+#undef l_10
+#undef l_14
+#undef l_18
+#undef l_1c
+#undef l_20
+#undef l_24
+#undef l_28
+#undef l_2c
+#undef l_30
+#undef l_34
+#undef l_38
+#undef l_3c
+#undef l_4
+#undef l_40
+#undef l_44
+#undef l_48
+#undef l_4c
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define D3DXCreateCubeTextureFromResourceExA(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22) ((uint32_t)(uintptr_t)(XI_SP(a19) D3DXCreateCubeTextureFromResourceExA((a0), (a1), (a2), (a3), (a4), (a5), (a6), (a7), (a8), (a9), (a10), (a11), (a12), (a13), (a14), (uintptr_t)(uintptr_t)(a15), (uintptr_t)(uintptr_t)(a16), (uintptr_t)(uintptr_t)(a17), (uintptr_t)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22))))

@@ -44,5 +44,8 @@ void FsErrorQueue_addError(struct o_101a1300_0 *self, uint32_t arg1, uint32_t in
     return;
 }
 
+#undef TextInputFiles_ReleaseSemaphoreAt4
+#undef Event_Wait
+
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define FsErrorQueue_addError(a0, a1, a2, a3, a4) FsErrorQueue_addError((struct o_101a1300_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4))

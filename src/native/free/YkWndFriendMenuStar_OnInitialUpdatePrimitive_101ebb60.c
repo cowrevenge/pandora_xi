@@ -1,25 +1,33 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101ebb60.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101ebb60 */
+#define XI_TYPED
 #include "YkWndFriendMenuStar_OnInitialUpdatePrimitive_101ebb60.h"
-#include "get_font_by_index_101c8c30.h"
 
-uint32_t YkWndFriendMenuStar_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+/* not converted yet: get_font_by_index */
+#ifdef XI_JUDGE32
+#include "get_font_by_index_101c8c30.h"
+#define get_font_by_index(a0, a1) (get_font_by_index)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1))
+#else
+extern void get_font_by_index(uintptr_t, uintptr_t *);
+#endif
+uintptr_t YkWndFriendMenuStar_OnInitialUpdatePrimitive(struct o_101ebb60_0 *self, uint32_t in_edx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t t1;
+    uintptr_t pnx_callee_eax = 0u;
+    struct o_n8911 **t1;
     uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
+    uintptr_t t3;
+    uintptr_t t4;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (get_font_by_index(2u, &pnx_callee_eax), pnx_callee_eax);
-    t2 = (*out_edx);
-    t3 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t1) + (0))) + (404));
-    t4 = xi_ld32(XI_PTR(unsigned char *, t1) + (0));
-    xi_st32(self + (24), (uint32_t)(t3));
+    t1 = (get_font_by_index(2u, &pnx_callee_eax), ((struct o_n8911 **)pnx_callee_eax));
+    t2 = (uint32_t)(*out_edx);
+    t3 = (*t1)->f_194;
+    t4 = (uintptr_t)(*t1);
+    self->a_0[6].f_0 = t3;
     *out_edx = t2;
     return t4;
     return 0u;
 }
+
+#undef get_font_by_index
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndFriendMenuStar_OnInitialUpdatePrimitive(a0, a1, a2, a3) ((uint32_t)(uintptr_t)YkWndFriendMenuStar_OnInitialUpdatePrimitive((struct o_101ebb60_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3)))

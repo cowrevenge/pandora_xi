@@ -11,7 +11,7 @@ void KaMenuAbilitySelSubA_OnKeyDown_shared_step_b(uint16_t *param_1, uintptr_t *
     uVar1 = KaMenuAbilitySelSubA_OnKeyDown_shared_step_b_inner_step((uintptr_t)((uint16_t *)(*out_ecx)));
     if (((char)uVar1) == '\0')
     {
-        *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (uVar1 & 0xffu));
+        *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (uVar1 & 0xffu));
         return;
     }
     uVar2 = 1 << ((((char)(*((uint16_t *)(*out_ecx)))) + 0xb4U) & 0x1f);

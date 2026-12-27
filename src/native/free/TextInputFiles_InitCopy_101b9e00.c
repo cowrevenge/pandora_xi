@@ -18,5 +18,7 @@ void TextInputFiles_InitCopy(struct o_101b9e00_0 *param_1, struct o_101b9e00_1 *
     return;
 }
 
+#undef TextInputFiles_CopyFrom
+
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define TextInputFiles_InitCopy(a0, a1, a2, a3) TextInputFiles_InitCopy((struct o_101b9e00_0 *)(uintptr_t)(a0), (struct o_101b9e00_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

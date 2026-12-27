@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "menu_statpup_OnDrawCalc_read_members_helper_10207980.h"
 
-uint32_t menu_statpup_OnDrawCalc_read_members_helper(uintptr_t index)
+uintptr_t menu_statpup_OnDrawCalc_read_members_helper(uintptr_t index)
 {
     return (uint32_t)((uint32_t)((uint32_t)g_10385530[(int32_t)((uint32_t)index)]));
     return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define menu_statpup_OnDrawCalc_read_members_helper(a0) menu_statpup_OnDrawCalc_read_members_helper((uintptr_t)(uintptr_t)(a0))
+#define menu_statpup_OnDrawCalc_read_members_helper(a0) ((uint32_t)(uintptr_t)menu_statpup_OnDrawCalc_read_members_helper((uintptr_t)(uintptr_t)(a0)))

@@ -1,26 +1,26 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102806d0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102806d0 */
+#define XI_TYPED
 #include "SqMatrix4_ScaleAxes_102806d0.h"
 
-void SqMatrix4_ScaleAxes(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t *out_eax, uint32_t *out_ecx)
+void SqMatrix4_ScaleAxes(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
-*out_eax = param_1;
-*out_ecx = 3u;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t pfVar1;
-    int iVar2;
+    *out_eax = param_1;
+    *out_ecx = 3u;
+    uintptr_t pfVar1;
+    uint32_t iVar2;
     iVar2 = 3;
-      pfVar1 = (uint32_t)(param_1 + 8);
-      do {
-        iVar2 = iVar2 + -1;
-        xi_stf32(XI_PTR(unsigned char *, pfVar1) + (-8), (float)(param_2 * xi_ldf32(XI_PTR(unsigned char *, pfVar1) + (-8))));
-        xi_stf32(XI_PTR(unsigned char *, pfVar1) + (-4), (float)(param_3 * xi_ldf32(XI_PTR(unsigned char *, pfVar1) + (-4))));
-        xi_stf32(XI_PTR(unsigned char *, pfVar1) + (0), (float)(param_4 * xi_ldf32(XI_PTR(unsigned char *, pfVar1) + (0))));
-        pfVar1 = pfVar1 + 4u * (uint32_t)(4);
-      } while (iVar2 != 0);
-      return;
-/* COW_LIFTED END */
+    pfVar1 = (uint32_t)(param_1 + 8);
+    do
+    {
+        iVar2 = iVar2 + (-1);
+        ((float *)pfVar1)[-2] = (float)(param_2 * ((float *)pfVar1)[-2]);
+        ((float *)pfVar1)[-1] = (float)(param_3 * ((float *)pfVar1)[-1]);
+        *((float *)pfVar1) = (float)(param_4 * (*((float *)pfVar1)));
+        pfVar1 = (uintptr_t)(((float *)pfVar1) + (4));
+    }
+    while (iVar2 != 0);
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define SqMatrix4_ScaleAxes(a0, a1, a2, a3, a4, a5) SqMatrix4_ScaleAxes((a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

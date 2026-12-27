@@ -1,109 +1,186 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10073ba0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10073ba0 */
+#define XI_TYPED
 #include "YmResourceFile_YmResourceFile_AddTexture_10073ba0.h"
 
-void YmResourceFile_YmResourceFile_AddTexture(uint32_t pnx_entry, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_ecx)
+void YmResourceFile_YmResourceFile_AddTexture(uint32_t pnx_entry, uintptr_t *arg1, uintptr_t arg2, uintptr_t arg3, uint32_t in_eax, uintptr_t in_ecx)
 {
-uint32_t eax;
-    uint32_t ecx;
+    uintptr_t eax;
+    uintptr_t ecx;
     uint32_t t1;
     uint32_t t2;
-    uint32_t t3;
-    ;
+    uintptr_t t3;
     switch (pnx_entry)
     {
-    case 0x10073ba8u: eax = in_eax; ecx = in_ecx; goto E_10073ba8;
-    case 0x10073bb6u: eax = in_eax; ecx = in_ecx; goto E_10073bb6;
-    case 0x10073bbau: eax = in_eax; ecx = in_ecx; goto E_10073bba;
-    case 0x10073bc1u: eax = in_eax; ecx = in_ecx; goto E_10073bc1;
-    case 0x10073bc8u: eax = in_eax; ecx = in_ecx; goto E_10073bc8;
-    case 0x10073bd5u: ecx = in_ecx; goto E_10073bd5;
-    case 0x10073be0u: eax = in_eax; ecx = in_ecx; goto E_10073be0;
-    case 0x10073be4u: eax = in_eax; ecx = in_ecx; goto E_10073be4;
-    case 0x10073be6u: eax = in_eax; ecx = in_ecx; goto E_10073be6;
-    case 0x10073beau: eax = in_eax; ecx = in_ecx; goto E_10073bea;
-    case 0x10073beeu: eax = in_eax; goto E_10073bee;
-    case 0x10073bf2u: eax = in_eax; goto E_10073bf2;
-    case 0x10073bf7u: eax = in_eax; goto E_10073bf7;
-    case 0x10073bfeu: eax = in_eax; goto E_10073bfe;
-    case 0x10073c02u: eax = in_eax; goto E_10073c02;
-    case 0x10073c04u: eax = in_eax; goto E_10073c04;
-    case 0x10073c08u: eax = in_eax; ecx = in_ecx; goto E_10073c08;
-    case 0x10073c15u: eax = in_eax; ecx = in_ecx; goto E_10073c15;
-    case 0x10073c18u: eax = in_eax; ecx = in_ecx; goto E_10073c18;
-    case 0x10073c21u: eax = in_eax; ecx = in_ecx; goto E_10073c21;
-    default: break;
+        case 1:
+            eax = in_eax;
+            ecx = in_ecx;
+            goto E_10073ba8;
+        case 2:
+            eax = in_eax;
+            ecx = in_ecx;
+            goto E_10073bb6;
+        case 3:
+            eax = in_eax;
+            ecx = in_ecx;
+            goto E_10073bba;
+        case 4:
+            eax = in_eax;
+            ecx = in_ecx;
+            goto E_10073bc1;
+        case 5:
+            eax = in_eax;
+            ecx = in_ecx;
+            goto E_10073bc8;
+        case 6:
+            ecx = in_ecx;
+            goto E_10073bd5;
+        case 7:
+            eax = in_eax;
+            ecx = in_ecx;
+            goto E_10073be0;
+        case 8:
+            eax = in_eax;
+            ecx = in_ecx;
+            goto E_10073be4;
+        case 9:
+            eax = in_eax;
+            ecx = in_ecx;
+            goto E_10073be6;
+        case 10:
+            eax = in_eax;
+            ecx = in_ecx;
+            goto E_10073bea;
+        case 11:
+            eax = in_eax;
+            goto E_10073bee;
+        case 12:
+            eax = in_eax;
+            goto E_10073bf2;
+        case 13:
+            eax = in_eax;
+            goto E_10073bf7;
+        case 14:
+            eax = in_eax;
+            goto E_10073bfe;
+        case 15:
+            eax = in_eax;
+            goto E_10073c02;
+        case 16:
+            eax = in_eax;
+            goto E_10073c04;
+        case 17:
+            eax = in_eax;
+            ecx = in_ecx;
+            goto E_10073c08;
+        case 18:
+            eax = in_eax;
+            ecx = in_ecx;
+            goto E_10073c15;
+        case 19:
+            eax = in_eax;
+            ecx = in_ecx;
+            goto E_10073c18;
+        case 20:
+            eax = in_eax;
+            ecx = in_ecx;
+            goto E_10073c21;
+        default:
+            break;
     }
-E_10073ba0:
-    if (arg2 != 0u) goto L_10073bd5;
-E_10073ba8:
-    if (xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x1047d124u)) + (0))) + (20)) == 0u) goto L_10073bc8;
-    ecx = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x1047d124u)) + (0))) + (20));
-E_10073bb6:
-L_10073bba: ;
-E_10073bba:
-    t1 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ecx) + (0))) + (32));
-    if (t1 == arg3) goto L_10073c18;
-    eax = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
-E_10073bc1:
-    if (xi_ld32(XI_PTR(unsigned char *, eax) + (44)) != 0u)
+E_10073ba0:;
+    if (arg2 != 0)
     {
-        ecx = xi_ld32(XI_PTR(unsigned char *, eax) + (44));
+        goto L_10073bd5;
+    }
+E_10073ba8:;
+    if ((*g_1047d124)->f_14 == 0)
+    {
+        goto L_10073bc8;
+    }
+    ecx = (*g_1047d124)->f_14;
+E_10073bb6:;
+L_10073bba:;
+E_10073bba:;
+    t1 = (*((struct o_1000fe50_1 **)ecx))->f_20;
+    if (t1 == arg3)
+    {
+        goto L_10073c18;
+    }
+    eax = (uintptr_t)(*((struct o_1000fe50_1 **)ecx));
+E_10073bc1:;
+    if (((struct o_1005e0e0_0 *)eax)->f_2c != 0u)
+    {
+        ecx = ((struct o_1005e0e0_0 *)eax)->f_2c;
         goto L_10073bba;
     }
-L_10073bc8: ;
-E_10073bc8:
-    xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(0u));
+L_10073bc8:;
+E_10073bc8:;
+    *arg1 = 0u;
     return;
-L_10073bd5: ;
-E_10073bd5:
-    if (xi_ld32(XI_PTR(unsigned char *, 0x1047cf80u + arg2 * 4u)) == 0u)
+L_10073bd5:;
+E_10073bd5:;
+    if (g_1047cf80[(int32_t)((uint32_t)arg2)] == 0)
     {
-E_10073be4:
+    E_10073be4:;
         eax = 0u;
     }
     else
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, 0x1047cf80u + arg2 * 4u));
-E_10073be0:
-        eax = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
+        eax = (uintptr_t)g_1047cf80[(int32_t)((uint32_t)arg2)];
+    E_10073be0:;
+        eax = *((uint32_t *)eax);
     }
-E_10073be6:
-    if (eax == 0u) goto L_10073bc8;
-E_10073bea:
-L_10073bee: ;
-E_10073bee:
-    if (arg3 == 0u) goto L_10073c21;
-E_10073bf2:
-    t2 = xi_ld32(XI_PTR(unsigned char *, eax) + (32));
-    if (t2 == arg3) goto L_10073c15;
-E_10073bf7:
-    if (xi_ld32(XI_PTR(unsigned char *, eax) + (16)) == 0u)
+E_10073be6:;
+    if (eax == 0)
     {
-E_10073c02:
+        goto L_10073bc8;
+    }
+E_10073bea:;
+L_10073bee:;
+E_10073bee:;
+    if (arg3 == 0)
+    {
+        goto L_10073c21;
+    }
+E_10073bf2:;
+    t2 = ((struct o_1000fe50_1 *)eax)->f_20;
+    if (t2 == arg3)
+    {
+        goto L_10073c15;
+    }
+E_10073bf7:;
+    if (((struct o_1005e140_0 *)eax)->f_10 == 0u)
+    {
+    E_10073c02:;
         eax = 0u;
     }
     else
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, eax) + (16));
-E_10073bfe:
-        eax = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
+        eax = ((struct o_1005e140_0 *)eax)->f_10;
+    E_10073bfe:;
+        eax = *((uint32_t *)eax);
     }
-E_10073c04:
-    if (eax != 0u) goto L_10073bee;
-E_10073c08:
-    xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(0u));
+E_10073c04:;
+    if (eax != 0)
+    {
+        goto L_10073bee;
+    }
+E_10073c08:;
+    *arg1 = 0u;
     return;
-L_10073c15: ;
-E_10073c15:
-    ecx = xi_ld32(XI_PTR(unsigned char *, eax) + (20));
-L_10073c18: ;
-E_10073c18:
-    xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(ecx));
+L_10073c15:;
+E_10073c15:;
+    ecx = ((struct o_10049520_v4 *)eax)->f_14;
+L_10073c18:;
+E_10073c18:;
+    *arg1 = ecx;
     return;
-L_10073c21: ;
-E_10073c21:
-    t3 = xi_ld32(XI_PTR(unsigned char *, eax) + (20));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(t3));
+L_10073c21:;
+E_10073c21:;
+    t3 = ((struct o_10073ba0_v57 *)eax)->f_14;
+    *arg1 = t3;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YmResourceFile_YmResourceFile_AddTexture(a0, a1, a2, a3, a4, a5) YmResourceFile_YmResourceFile_AddTexture(((a0) == 0x10073ba8u ? 1u : (a0) == 0x10073bb6u ? 2u : (a0) == 0x10073bbau ? 3u : (a0) == 0x10073bc1u ? 4u : (a0) == 0x10073bc8u ? 5u : (a0) == 0x10073bd5u ? 6u : (a0) == 0x10073be0u ? 7u : (a0) == 0x10073be4u ? 8u : (a0) == 0x10073be6u ? 9u : (a0) == 0x10073beau ? 10u : (a0) == 0x10073beeu ? 11u : (a0) == 0x10073bf2u ? 12u : (a0) == 0x10073bf7u ? 13u : (a0) == 0x10073bfeu ? 14u : (a0) == 0x10073c02u ? 15u : (a0) == 0x10073c04u ? 16u : (a0) == 0x10073c08u ? 17u : (a0) == 0x10073c15u ? 18u : (a0) == 0x10073c18u ? 19u : (a0) == 0x10073c21u ? 20u : 0u), (uintptr_t *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5))

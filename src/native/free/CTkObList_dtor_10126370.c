@@ -1,33 +1,33 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10126370.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10126370 */
+#define XI_TYPED
 #include "CTkObList_dtor_10126370.h"
 #include "operator_delete_10311bf0.h"
 
-void CTkObList_dtor(uint32_t *param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
+void CTkObList_dtor(struct o_10126370_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-*out_edi = (*out_ecx);
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t puVar1;
-    int iVar2;
-    uint32_t puVar3;
-    int iVar4;
-    puVar3 = (uint32_t)(uintptr_t)((uint32_t)(*(uint32_t *)((char *)(param_1) + 0u)));
-      while (puVar3 != (uint32_t)0x0) {
-        puVar1 = (uint32_t)xi_ld32(XI_PTR(unsigned char *, puVar3) + (0));
-        *out_eax = operator_delete(puVar3, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx);
-        puVar3 = puVar1;
-      }
-    iVar4 = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 8u)));
-      while (iVar4 != 0) {
-        iVar2 = xi_ld32(XI_PTR(unsigned char *, iVar4) + (8));
-        *out_eax = operator_delete(iVar4, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx);
-        iVar4 = iVar2;
-      }
-      return;
-/* COW_LIFTED END */
+    XI_ENTER
+    uintptr_t pnx_callee_ecx = 0u;
+    *out_edi = (*out_ecx);
+    struct o_10126370_v4 *puVar1;
+    struct o_1010d350_v33 *iVar2;
+    uintptr_t puVar3;
+    uintptr_t iVar4;
+    puVar3 = (uintptr_t)param_1->f_0;
+    while (((struct o_10126370_v4 **)puVar3) != 0)
+    {
+        puVar1 = *((struct o_10126370_v4 **)puVar3);
+        *out_eax = (XI_AT(-8) operator_delete((uintptr_t)((struct o_10126370_v4 **)puVar3), out_eax, &pnx_callee_ecx));
+        puVar3 = (uintptr_t)puVar1;
+    }
+    iVar4 = (uintptr_t)param_1->f_8;
+    while (((struct o_10126370_v5 *)iVar4) != 0)
+    {
+        iVar2 = ((struct o_10126370_v5 *)iVar4)->f_8;
+        *out_eax = (XI_AT(-8) operator_delete((uintptr_t)((struct o_10126370_v5 *)iVar4), out_eax, &pnx_callee_ecx));
+        iVar4 = (uintptr_t)iVar2;
+    }
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkObList_dtor(a0, a1, a2, a3, a4, a5) (XI_SP(a1) CTkObList_dtor((struct o_10126370_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

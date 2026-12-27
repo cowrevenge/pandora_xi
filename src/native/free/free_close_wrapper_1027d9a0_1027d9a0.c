@@ -1,35 +1,37 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1027d9a0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1027d9a0 */
+#define XI_TYPED
 #include "free_close_wrapper_1027d9a0_1027d9a0.h"
+
+/* not converted yet: free_close_10315ddf */
+#ifdef XI_JUDGE32
 #include "free_close_10315ddf_10315ddf.h"
-
-void free_close_wrapper_1027d9a0(uint32_t param, uint32_t eax, uint32_t entry_esi, uint32_t esi, uint32_t esi_after_call, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_esi)
+#ifdef XI_STACK
+#define free_close_10315ddf(sp, a0, a1, a2, a3, a4, a6, a7, a8) ((uintptr_t)(uint32_t)(free_close_10315ddf)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
+#else
+#define free_close_10315ddf(sp, a0, a1, a2, a3, a4, a6, a7, a8) ((uintptr_t)(uint32_t)(free_close_10315ddf)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
+#endif
+#else
+extern uintptr_t free_close_10315ddf(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#define free_close_10315ddf(sp, ...) (free_close_10315ddf)(__VA_ARGS__)
+#endif
+void free_close_wrapper_1027d9a0(uintptr_t *param, uintptr_t eax, uintptr_t entry_esi, uintptr_t esi, struct o_1027d9a0_4 *esi_after_call, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_esi)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_edx = 0u;
-/* 1027d9a5: mov eax, dword ptr [esi] */
-    const uint32_t val = xi_ld32(XI_PTR(unsigned char *, param) + (0));
-
-    /* 1027d9a7: push eax; 1027d9a8: call 0x10315ddf */
+    XI_ENTER
+    uintptr_t pnx_callee_edx = 0u;
+    uintptr_t val = *param;
     *out_eax = val;
-    *out_esi = param;
-    free_close_10315ddf(XI_CAST(unsigned char *, (*out_ecx)), val, 0u, 0u, 0u, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx);
-
-    /* 1027d9ad: mov dword ptr [esi], 0xffffffff */
-    /* Use the current esi after the call, matching the original register state. */
-    xi_st32(XI_PTR(unsigned char *, esi_after_call) + (0), (uint32_t)(0xFFFFFFFFu));
-
-    /* 1027d9b3: mov ecx, dword ptr [0x1099d210] */
-    const uint32_t ecx = (XI_GLOBAL(uint32_t, 0x1099d210u));
-
-    /* 1027d9bc: cmp ecx, esi; 1027d9bf: jne ... */
-    if (ecx == esi_after_call)
+    *out_esi = (uintptr_t)param;
+    ((uint32_t)free_close_10315ddf(-8, (*out_ecx), val, 0u, 0u, 0u, out_eax, out_ecx, &pnx_callee_edx));
+    esi_after_call->a_0[0].f_0 = 0xFFFFFFFFu;
+    uintptr_t ecx = (uintptr_t)g_1099d210;
+    if (ecx == (uintptr_t)esi_after_call)
     {
-        /* 1027d9c1: mov dword ptr [0x1099d210], 0 */
-        XI_GLOBAL(uint32_t, 0x1099d210u) = (uint32_t)(0u);
-;
+        g_1099d210 = 0;
     }
-
-    /* 1027d9be: pop esi */
     *out_esi = entry_esi;
 }
+
+#undef free_close_10315ddf
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define free_close_wrapper_1027d9a0(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a5) free_close_wrapper_1027d9a0((uintptr_t *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (struct o_1027d9a0_4 *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

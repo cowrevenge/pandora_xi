@@ -4,17 +4,18 @@
 
 void CBaseAllocator_NotifySample(struct o_102650d0_0 *self)
 {
+    XI_ENTER
     uint32_t eax;
     uint32_t t1;
     if (self->f_34 != 0u)
     {
         eax = self->f_34;
         t1 = self->f_30;
-        XI_CALL((uintptr_t)g_103291d8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)self, (uintptr_t)t1, (uintptr_t)eax, (uintptr_t)0u);
+        XI_CALL_AT(0, (uintptr_t)g_103291d8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)self, (uintptr_t)t1, (uintptr_t)eax, (uintptr_t)0u);
         self->f_34 = 0u;
     }
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CBaseAllocator_NotifySample(a0, a1) CBaseAllocator_NotifySample((struct o_102650d0_0 *)(uintptr_t)(a0))
+#define CBaseAllocator_NotifySample(a0, a1) (XI_SP(a1) CBaseAllocator_NotifySample((struct o_102650d0_0 *)(uintptr_t)(a0)))

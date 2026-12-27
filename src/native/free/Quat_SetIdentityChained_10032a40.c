@@ -5,7 +5,7 @@
 
 void Quat_SetIdentityChained(struct x_KzFQuat *param_1, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    (Quat_SetIdentityB((struct o_10026de0_0 *)param_1), 0u);
+    (Quat_SetIdentityB((struct o_1000f790_1 *)param_1), 0u);
     *out_eax = (uintptr_t)param_1;
     return;
 }

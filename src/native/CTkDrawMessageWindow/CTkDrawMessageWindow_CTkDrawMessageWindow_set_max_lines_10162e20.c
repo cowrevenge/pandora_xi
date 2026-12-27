@@ -1,41 +1,44 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10162e20.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10162e20 */
+#define XI_TYPED
 #include "CTkDrawMessageWindow_CTkDrawMessageWindow_set_max_lines_10162e20.h"
 #include "CTkDrawMessageWindow_recalcStringNeckTime_toMAX_10162ef0.h"
 
-void CTkDrawMessageWindow_CTkDrawMessageWindow_set_max_lines(struct CTkDrawMessageWindow *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src)
+void CTkDrawMessageWindow_CTkDrawMessageWindow_set_max_lines(struct o_10162e00_0 *self, uintptr_t arg1, uintptr_t in_eax, uintptr_t in_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t edx;
-    if ((int16_t)arg1 > 24) goto L_10162e37;
-    if ((int16_t)arg1 < 4) goto L_10162e37;
-    self->m_cfgDspLineMAX = (uint16_t)((uint16_t)arg1);
-;
-L_10162e3d: ;
-    if ((int16_t)(uintptr_t)(self->m_cfgDspLineMAX) < (int16_t)(uintptr_t)(self->field_0x50))
+    uint32_t eax;
+    uintptr_t edx;
+    if (((int16_t)arg1) > 24)
     {
-        eax = (in_eax & 0xffff0000u) | (self->m_cfgDspLineMAX);
+        goto L_10162e37;
+    }
+    if (((int16_t)arg1) < 4)
+    {
+        goto L_10162e37;
+    }
+    self->f_4e = (uint16_t)((uint16_t)arg1);
+L_10162e3d:;
+    if (((int16_t)((uintptr_t)self->f_4e)) < ((int16_t)((uintptr_t)self->f_50)))
+    {
+        eax = ((uint32_t)in_eax & 0xffff0000u) | self->f_4e;
         edx = in_edx;
         goto L_10162e4e;
     }
-    eax = (in_eax & 0xffff0000u) | (self->m_cfgDspLineMAX);
-    if ((self->field_0x58) != 0u)
+    eax = ((uint32_t)in_eax & 0xffff0000u) | self->f_4e;
+    if (self->f_58 != 0u)
     {
-        edx = (in_edx & 0xffffff00u) | (self->field_0x58);
+        edx = ((uint32_t)in_edx & 0xffffff00u) | self->f_58;
         goto L_10162e52;
     }
-    edx = (in_edx & 0xffffff00u) | (self->field_0x58);
-L_10162e4e: ;
-    self->field_0x50 = (uint16_t)((uint16_t)eax);
-;
-L_10162e52: ;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (CTkDrawMessageWindow_recalcStringNeckTime_toMAX(XI_PTRP(unsigned char *, self)), 0u);
+    edx = ((uint32_t)in_edx & 0xffffff00u) | self->f_58;
+L_10162e4e:;
+    self->f_50 = (uint16_t)((uint16_t)eax);
+L_10162e52:;
+    (CTkDrawMessageWindow_recalcStringNeckTime_toMAX((struct o_10162ef0_0 *)self), 0u);
     return;
-L_10162e37: ;
-    self->m_cfgDspLineMAX = (uint16_t)(0x18u);
-;
+L_10162e37:;
+    self->f_4e = (uint16_t)0x18u;
     goto L_10162e3d;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkDrawMessageWindow_CTkDrawMessageWindow_set_max_lines(a0, a1, a2, a3, a4) CTkDrawMessageWindow_CTkDrawMessageWindow_set_max_lines((struct o_10162e00_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3))

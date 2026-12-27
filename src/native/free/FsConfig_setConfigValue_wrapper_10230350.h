@@ -4,5 +4,5 @@
 #include "objects64.h"
 void FsConfig_setConfigValue_wrapper(uintptr_t param_1, uintptr_t *out_eax, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define FsConfig_setConfigValue_wrapper(a0, a1, a2, a3) FsConfig_setConfigValue_wrapper((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))
+#define FsConfig_setConfigValue_wrapper(a0, a1, a2, a3) (XI_SP(a1) FsConfig_setConfigValue_wrapper((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))
 #endif

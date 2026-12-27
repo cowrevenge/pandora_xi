@@ -34,5 +34,7 @@ void CTkDrawMessageWindow_OnRecvRequest(struct o_10162540_0 *self, uint32_t arg1
     return;
 }
 
+#undef CTkMsgWinData_CTkMsgWinData_Init
+
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define CTkDrawMessageWindow_OnRecvRequest(a0, a1, a2, a3, a4, a5, a6) CTkDrawMessageWindow_OnRecvRequest((struct o_10162540_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))

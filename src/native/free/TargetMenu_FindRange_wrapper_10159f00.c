@@ -18,5 +18,7 @@ uint32_t TargetMenu_FindRange_wrapper(uintptr_t param, uint32_t eax, uint32_t ed
     return eax;
 }
 
+#undef TargetMenu_FindRange
+
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define TargetMenu_FindRange_wrapper(a0, a1, a2, a3, a4) TargetMenu_FindRange_wrapper((uintptr_t)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

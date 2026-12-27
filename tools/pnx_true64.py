@@ -66,6 +66,8 @@ def code(text):
 def local_reasons(text):
     """{reason: places} of one unit, from its own text."""
     c = code(text)
+    if re.search(r'(?m)^#define XI_TYPED\b', text):              # a converted unit: pnx_entry is a small number that says
+        c = re.sub(r'\bpnx_entry\b', 'resume_at', c)             # where to go on (1, 2, 3), not an address on the old stack
     out = {}
     for name, rx in LOCAL:
         n = len(rx.findall(c))
@@ -462,6 +464,8 @@ def selftest():
         ('byte offset', 'uint32_t f(unsigned char *self)\n{\n    return xi_ld32(self + (44));\n}\n', {'raw_offset'}),
         ('byte offset by hand', 'void f(uint32_t *a)\n{\n    *(uint32_t *)((char *)(a) + 28u) = 1u;\n}\n', {'raw_offset'}),
         ('old stack', 'void f(uint32_t pnx_sp0_src)\n{\n    g(pnx_sp0_src - 4u);\n}\n', {'guest_stack'}),
+        ('resume number, converted', '#define XI_TYPED\nvoid f(uint32_t pnx_entry)\n{\n    switch (pnx_entry) { case 1: return; }\n}\n', set()),
+        ('resume address, boxed', 'void f(uint32_t pnx_entry)\n{\n    g(pnx_entry);\n}\n', {'guest_stack'}),
         ('old call', 'void f(void)\n{\n    pnx_gcall(1u, 0u, 0u, 0u, 0u, 0u);\n}\n', {'guest_call'}),
     ]
     ok = True

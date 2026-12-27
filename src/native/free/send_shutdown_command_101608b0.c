@@ -4,6 +4,7 @@
 
 void send_shutdown_command(void *self, uint32_t in_eax, uint32_t in_edx, uintptr_t arg_0x4, uint32_t arg_0x8)
 {
+    XI_ENTER
     uint32_t eax;
     if (arg_0x8 == 0u)
     {
@@ -13,11 +14,11 @@ void send_shutdown_command(void *self, uint32_t in_eax, uint32_t in_edx, uintptr
     eax = (in_eax & 0xffffff00u) | arg_0x8;
     arg_0x8 = 0u;
     arg_0x4 = (uintptr_t)(&g_1037638c);
-    (void)XI_CALL((uintptr_t)c_10080dc0, 0xfu, (uintptr_t)eax, (uintptr_t)self, (uintptr_t)in_edx, 0u);
+    (void)XI_CALL_AT(0, (uintptr_t)c_10080dc0, 0xfu, (uintptr_t)eax, (uintptr_t)self, (uintptr_t)in_edx, 0u);
     return;
 L_101608cd:;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define send_shutdown_command(a0, a1, a2, a3, a4, a5) send_shutdown_command((void *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a4), (a5))
+#define send_shutdown_command(a0, a1, a2, a3, a4, a5) (XI_SP(a3) send_shutdown_command((void *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a4), (a5)))

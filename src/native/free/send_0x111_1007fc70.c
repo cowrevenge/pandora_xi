@@ -11,20 +11,23 @@ extern uintptr_t gcZoneSendQueSearch(uintptr_t, uintptr_t, uintptr_t, uintptr_t,
 #endif
 void send_0x111(uint32_t param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
+    XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     *out_esi = 0u;
-    struct o_10019030_0 *iVar1;
-    iVar1 = ((struct o_10019030_0 *)gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0x111, 0, 0, (uintptr_t)((void *)(*out_ecx)), 0u, (*out_edx), (*out_edx), 0x111, out_eax, &pnx_callee_ecx, out_edx, 0x111, 0x111, 0));
+    struct o_1000f790_v127 *iVar1;
+    iVar1 = ((struct o_1000f790_v127 *)gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0x111, 0, 0, (uintptr_t)((void *)(*out_ecx)), 0u, (*out_edx), (*out_edx), 0x111, out_eax, &pnx_callee_ecx, out_edx, 0x111, 0x111, 0));
     if (iVar1 == 0)
     {
         *out_eax = 0xffffffff;
         return;
     }
     iVar1->f_4 = param_1;
-    XI_CALL((uintptr_t)c_100fc4d0, 0x7u, (uintptr_t)((uint32_t)(*out_eax)), (uintptr_t)((void *)(*out_ecx)), (uintptr_t)(*out_edx), 3u, (uintptr_t)iVar1, (uintptr_t)8u, (uintptr_t)0u);
+    XI_CALL_AT(0, (uintptr_t)c_100fc4d0, 0x7u, (uintptr_t)((uint32_t)(*out_eax)), (uintptr_t)((void *)(*out_ecx)), (uintptr_t)(*out_edx), 3u, (uintptr_t)iVar1, (uintptr_t)8u, (uintptr_t)0u);
     *out_eax = 0;
     return;
 }
 
+#undef gcZoneSendQueSearch
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define send_0x111(a0, a1, a2, a3, a4, a5) send_0x111((a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))
+#define send_0x111(a0, a1, a2, a3, a4, a5) (XI_SP(a1) send_0x111((a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

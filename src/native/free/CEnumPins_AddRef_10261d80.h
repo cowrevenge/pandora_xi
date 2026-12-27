@@ -4,5 +4,5 @@
 #include "objects64.h"
 void CEnumPins_AddRef(void *self, uint32_t in_edx, uint32_t arg_0x4);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define CEnumPins_AddRef(a0, a1, a2, a3) CEnumPins_AddRef((void *)(uintptr_t)(a0), (a1), (a3))
+#define CEnumPins_AddRef(a0, a1, a2, a3) (XI_SP(a2) CEnumPins_AddRef((void *)(uintptr_t)(a0), (a1), (a3)))
 #endif

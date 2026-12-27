@@ -1,41 +1,43 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10311e80.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10311e80 */
+#define XI_TYPED
 #include "fn_10311e80_10311e80.h"
 
-void fn_10311e80(uint32_t arg1, uint32_t arg2, uint32_t in_esi, uint32_t *out_edx)
+void fn_10311e80(struct o_1002d9a0_2 *arg1, struct o_10065250_v108 *arg2, uint32_t in_esi, uintptr_t *out_edx)
 {
-uint32_t ecx;
-    uint32_t edx;
+    uintptr_t ecx;
+    uintptr_t edx;
     uint32_t esi;
     uint32_t t1;
-
-    if (xi_ld16(XI_PTR(unsigned char *, arg1) + (0)) == 0u)
+    if (arg1->f_0 == 0u)
     {
-        ecx = arg1;
+        ecx = (uintptr_t)arg1;
         goto L_10311e94;
     }
-    ecx = arg1;
-L_10311e8c: ;
-    if (xi_ld16(XI_PTR(unsigned char *, ecx) + (2)) != 0u)
+    ecx = (uintptr_t)arg1;
+L_10311e8c:;
+    if (((struct o_10080d20_v71 *)ecx)[1].f_0 != 0u)
     {
-        ecx = ecx + 2u;
+        ecx = (uintptr_t)((((struct o_10080d20_v71 *)ecx) + (1)));
         goto L_10311e8c;
     }
-    ecx = ecx + 2u;
-L_10311e94: ;
-    edx = arg2;
+    ecx = (uintptr_t)((((struct o_10080d20_v71 *)ecx) + (1)));
+L_10311e94:;
+    edx = (uintptr_t)arg2;
     esi = in_esi;
-L_10311e99: ;
-    t1 = xi_ld16(XI_PTR(unsigned char *, edx) + (0));
-    xi_st16(XI_PTR(unsigned char *, ecx) + (0), (uint16_t)((uint16_t)t1));
-    if ((uint16_t)t1 != 0u)
+L_10311e99:;
+    t1 = *((uint16_t *)edx);
+    ((struct o_10080d20_v71 *)ecx)->f_0 = (uint16_t)((uint16_t)t1);
+    if (((uint16_t)t1) != 0u)
     {
-        ecx = ecx + 2u;
-        edx = edx + 2u;
+        ecx = (uintptr_t)((((struct o_10080d20_v71 *)ecx) + (1)));
+        edx = (uintptr_t)(((uint16_t *)edx) + (1));
         esi = (esi & 0xffff0000u) | t1;
         goto L_10311e99;
     }
-    edx = edx + 2u;
+    edx = (uintptr_t)(((uint16_t *)edx) + (1));
     *out_edx = edx;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define fn_10311e80(a0, a1, a2, a3) fn_10311e80((struct o_1002d9a0_2 *)(uintptr_t)(a0), (struct o_10065250_v108 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a3))

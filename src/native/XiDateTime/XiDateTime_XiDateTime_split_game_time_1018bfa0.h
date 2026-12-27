@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void XiDateTime_XiDateTime_split_game_time(uintptr_t *self, uintptr_t arg1);
+void XiDateTime_XiDateTime_split_game_time(struct o_100741e0_1 *self, uintptr_t arg1);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define XiDateTime_XiDateTime_split_game_time(a0, a1, a2) XiDateTime_XiDateTime_split_game_time((uintptr_t *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1))
+#define XiDateTime_XiDateTime_split_game_time(a0, a1, a2) XiDateTime_XiDateTime_split_game_time((struct o_100741e0_1 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1))
 #endif

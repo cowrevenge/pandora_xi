@@ -1,51 +1,53 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10005660.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10005660 */
+#define XI_TYPED
 #include "Input_InitState_10005660.h"
 
-void Input_InitState(uint32_t param_1, uint32_t *out_eax)
+void Input_InitState(struct o_10005660_0 *param_1, uintptr_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    uint32_t puVar2;
-    xi_st32(XI_PTR(unsigned char *, param_1) + (144), (uint32_t)(0));
-      xi_st8(XI_PTR(unsigned char *, param_1) + (3225), (uint8_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (140), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (136), (uint32_t)(0));
-      puVar2 = (uint32_t)(param_1 + 0x398);
-      for (iVar1 = 0x100; iVar1 != 0; iVar1 = iVar1 + -1) {
-        xi_st32(XI_PTR(unsigned char *, puVar2) + (0), (uint32_t)(0));
-        puVar2 = puVar2 + 4u * (uint32_t)(1);
-      }
-      xi_st32(XI_PTR(unsigned char *, param_1) + (148), (uint32_t)(0x10));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (2268), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (3220), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (2608), (uint32_t)(0));
-      puVar2 = (uint32_t)(param_1 + 0x98);
-      for (iVar1 = 0x40; iVar1 != 0; iVar1 = iVar1 + -1) {
-        xi_st32(XI_PTR(unsigned char *, puVar2) + (0), (uint32_t)(0));
-        puVar2 = puVar2 + 4u * (uint32_t)(1);
-      }
-      puVar2 = (uint32_t)(param_1 + 0x198);
-      for (iVar1 = 0x40; iVar1 != 0; iVar1 = iVar1 + -1) {
-        xi_st32(XI_PTR(unsigned char *, puVar2) + (0), (uint32_t)(0));
-        puVar2 = puVar2 + 4u * (uint32_t)(1);
-      }
-      xi_st32(XI_PTR(unsigned char *, param_1) + (3504), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (3508), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (3512), (uint32_t)(0));
-      xi_st8(XI_PTR(unsigned char *, param_1) + (3224), (uint8_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (3492), (uint32_t)(0));
-      xi_st8(XI_PTR(unsigned char *, param_1) + (3226), (uint8_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (3520), (uint32_t)(0));
-      XI_GLOBAL(uint32_t, 0x10455c3eu) = (uint32_t)(0);
-;
-      xi_st32(XI_PTR(unsigned char *, param_1) + (2612), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (2616), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (2620), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (2624), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (3228), (uint32_t)(0xffffffff));
-      *out_eax = (uint32_t)(param_1); return;
-/* COW_LIFTED END */
+    uint32_t iVar1;
+    uintptr_t puVar2;
+    param_1->f_90 = 0;
+    param_1->f_c99 = (uint8_t)0;
+    param_1->f_8c = 0;
+    param_1->f_88 = 0;
+    puVar2 = (uintptr_t)(&param_1->p_398);
+    for (iVar1 = 0x100; iVar1 != 0; iVar1 = iVar1 + (-1))
+    {
+        *((uint32_t *)puVar2) = 0;
+        puVar2 = (uintptr_t)(((uint32_t *)puVar2) + (1));
+    }
+    param_1->f_94 = 0x10;
+    param_1->f_8dc = 0;
+    param_1->f_c94 = 0;
+    param_1->f_a30 = 0;
+    puVar2 = (uintptr_t)(&param_1->p_98);
+    for (iVar1 = 0x40; iVar1 != 0; iVar1 = iVar1 + (-1))
+    {
+        *((uint32_t *)puVar2) = 0;
+        puVar2 = (uintptr_t)(((uint32_t *)puVar2) + (1));
+    }
+    puVar2 = (uintptr_t)(&param_1->p_198);
+    for (iVar1 = 0x40; iVar1 != 0; iVar1 = iVar1 + (-1))
+    {
+        *((uint32_t *)puVar2) = 0;
+        puVar2 = (uintptr_t)(((uint32_t *)puVar2) + (1));
+    }
+    param_1->f_db0 = 0;
+    param_1->f_db4 = 0;
+    param_1->f_db8 = 0;
+    param_1->f_c98 = (uint8_t)0;
+    param_1->f_da4 = 0;
+    param_1->f_c9a = (uint8_t)0;
+    param_1->f_dc0 = 0;
+    g_10455c3e.f_0_4 = 0;
+    param_1->f_a34 = 0;
+    param_1->f_a38 = 0;
+    param_1->f_a3c = 0;
+    param_1->f_a40 = 0;
+    param_1->f_c9c = 0xffffffff;
+    *out_eax = (uintptr_t)param_1;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define Input_InitState(a0, a1) Input_InitState((struct o_10005660_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

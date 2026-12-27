@@ -1,18 +1,20 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10251610 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10251610.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "Dancer_WorldEnd_10251610.h"
 #include "StAvatar_RenderIfEnabled_102501b0.h"
 
-void Dancer_WorldEnd(struct o_1005e2b0_0 *param_1, uint32_t param_2, uint32_t in_eax, uintptr_t *out_edx)
+void Dancer_WorldEnd(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t *out_edx)
 {
-    uintptr_t pnx_callee_eax = 0u;
-    if ((param_1->f_4 & 4) != 0)
-    {
-        g_10669420 = 1;
-        (StAvatar_RenderIfEnabled((struct o_102501b0_0 *)(&g_10669158), param_2, in_eax, (uintptr_t)param_1, (uint32_t)(*out_edx), &pnx_callee_eax), 0u);
-    }
-    return;
-}
+    uint32_t pnx_callee_eax = 0u;
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
 
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define Dancer_WorldEnd(a0, a1, a2, a3) Dancer_WorldEnd((struct o_1005e2b0_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a3))
+    if ((xi_ld8(XI_PTR(unsigned char *, param_1) + (4)) & 4) != 0) {
+        XI_GLOBAL(uint32_t, 0x10669420u) = (uint32_t)(1);
+;
+        (StAvatar_RenderIfEnabled(0x10669158u, param_2, in_eax, param_1, (*out_edx), &pnx_callee_eax), 0u);
+      }
+      return;
+/* COW_LIFTED END */
+}

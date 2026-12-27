@@ -8,7 +8,7 @@ uint32_t sqxfXformTD_logic_small_a(uint32_t arg0, uintptr_t arg1, uint32_t ecx, 
     uintptr_t adjusted = arg0 + 0x68u;
     *out_ecx = adjusted;
     arg_0x4 = adjusted;
-    uint32_t result = (vec4_copy((struct o_10026de0_0 *)adjusted, (struct o_10026de0_0 *)arg1), 0u);
+    uint32_t result = (vec4_copy((struct o_1000f790_1 *)adjusted, (struct o_1000f790_1 *)arg1), 0u);
     *out_edx = (uint32_t)(*out_edx);
     return result;
     return 0u;

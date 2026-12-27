@@ -2,8 +2,9 @@
 #define XI_TYPED
 #include "CSourceSeeking_GetRate_10268340.h"
 
-uint32_t CSourceSeeking_GetRate(struct o_10268340_0 *arg1, struct o_10022270_1 *arg2, uint32_t in_edx, uintptr_t *out_edx)
+uint32_t CSourceSeeking_GetRate(struct o_10268340_0 *arg1, struct o_1000da80_t3 *arg2, uint32_t in_edx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
@@ -17,14 +18,14 @@ uint32_t CSourceSeeking_GetRate(struct o_10268340_0 *arg1, struct o_10022270_1 *
 L_10268352:;
     t1 = arg1->f_34;
     *out_edx = in_edx;
-    XI_CALL((uintptr_t)g_1032918c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t1);
+    XI_CALL_AT(0, (uintptr_t)g_1032918c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t1);
     t2 = (uint32_t)(*out_edx);
     t3 = arg1->f_28;
     arg2->f_0 = t3;
     t4 = arg1->f_2c;
     arg2->f_4 = t4;
     *out_edx = t2;
-    XI_CALL((uintptr_t)g_10329188, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t1);
+    XI_CALL_AT(0, (uintptr_t)g_10329188, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t1);
     t5 = (uint32_t)(*out_edx);
     *out_edx = t5;
     return 0u;
@@ -32,4 +33,4 @@ L_10268352:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CSourceSeeking_GetRate(a0, a1, a2, a3, a4) CSourceSeeking_GetRate((struct o_10268340_0 *)(uintptr_t)(a0), (struct o_10022270_1 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4))
+#define CSourceSeeking_GetRate(a0, a1, a2, a3, a4) (XI_SP(a3) CSourceSeeking_GetRate((struct o_10268340_0 *)(uintptr_t)(a0), (struct o_1000da80_t3 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4)))

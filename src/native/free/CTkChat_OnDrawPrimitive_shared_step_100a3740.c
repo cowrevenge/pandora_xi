@@ -7,10 +7,11 @@
 
 uint32_t CTkChat_OnDrawPrimitive_shared_step(void *self, uint32_t arg1, uint32_t *arg2, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
-    uint32_t esi;
+    uintptr_t esi;
     uintptr_t t1;
     uint32_t t2;
     uint32_t t3;
@@ -24,7 +25,7 @@ uint32_t CTkChat_OnDrawPrimitive_shared_step(void *self, uint32_t arg1, uint32_t
     t3 = (uint32_t)(*out_edx);
     *out_eax = arg1;
     *out_edx = t3;
-    t4 = (XiAtelMess_format_braced_shared_step(t1, arg1, arg2), 0u);
+    t4 = ((XI_AT(-16) XiAtelMess_format_braced_shared_step(t1, arg1, arg2)), 0u);
     t5 = (uint32_t)(*out_edx);
     if (arg2 == 0)
     {
@@ -33,7 +34,7 @@ uint32_t CTkChat_OnDrawPrimitive_shared_step(void *self, uint32_t arg1, uint32_t
     }
     ecx = t4;
     edx = t5;
-    esi = (uint32_t)t1;
+    esi = t1;
     *out_ecx = ecx;
     t6 = CTkChat_OnDrawPrimitive_shared_step_inner_step(0u);
     t7 = (uint32_t)(*out_ecx);
@@ -43,7 +44,7 @@ uint32_t CTkChat_OnDrawPrimitive_shared_step(void *self, uint32_t arg1, uint32_t
         goto L_100a377c;
     }
     eax = t7;
-    if (esi == 0u)
+    if (esi == 0)
     {
         goto L_100a377c;
     }
@@ -57,4 +58,4 @@ L_100a377c:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkChat_OnDrawPrimitive_shared_step(a0, a1, a2, a3, a4, a5, a6, a7) CTkChat_OnDrawPrimitive_shared_step((void *)(uintptr_t)(a0), (a1), (uint32_t *)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))
+#define CTkChat_OnDrawPrimitive_shared_step(a0, a1, a2, a3, a4, a5, a6, a7) (XI_SP(a4) CTkChat_OnDrawPrimitive_shared_step((void *)(uintptr_t)(a0), (a1), (uint32_t *)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

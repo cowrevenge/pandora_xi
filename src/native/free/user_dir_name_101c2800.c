@@ -1,23 +1,37 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101c2800.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101c2800 */
+#define XI_TYPED
 #include "user_dir_name_101c2800.h"
-#include "fn_10313560_10313560.h"
 
-uint32_t user_dir_name(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t pnx_sp0_src, uint32_t *out_ecx)
+/* not converted yet: fn_10313560 */
+#ifdef XI_JUDGE32
+#include "fn_10313560_10313560.h"
+#define fn_10313560(a0, a1, a2, a3, a4, a5) ((uintptr_t)(uint32_t)(fn_10313560)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
+#else
+extern uintptr_t fn_10313560(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+#endif
+uint32_t user_dir_name(struct o_101c2800_0 *self, struct o_10003710_v50 *arg1, uint32_t in_df, uintptr_t *out_ecx)
 {
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t ecx;
-    uint32_t edi;
-    uint32_t esi;
-    esi = arg1;
-    edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x4f4u);
+    uintptr_t pnx_callee_edx = 0u;
+    uint32_t ecx;
+    uintptr_t edi;
+    uintptr_t esi;
+    esi = (uintptr_t)arg1;
+    edi = (uintptr_t)(&self->p_4f4);
     ecx = 0x40u;
-    while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
-    xi_st8(self + (1523), (uint8_t)(0u));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    fn_10313560((uint32_t)(uintptr_t)(self + 0x4f4u), 0x1037cba8u, 0x100u, (uint32_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(self + 0x4f4u), &pnx_callee_edx);
+    while (ecx)
+    {
+        *((uint32_t *)edi) = *((uint32_t *)esi);
+        esi = (uint32_t)esi + (in_df ? (-4) : 4u);
+        edi = (uint32_t)edi + (in_df ? (-4) : 4u);
+        ecx--;
+    }
+    self->f_5f3 = (uint8_t)0u;
+    ((uint32_t)fn_10313560((uintptr_t)(&self->p_4f4), (uintptr_t)(&g_1037cba8), 0x100u, (uintptr_t)self, (uintptr_t)(&self->p_4f4), &pnx_callee_edx));
     return 1u;
     return 0u;
 }
+
+#undef fn_10313560
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define user_dir_name(a0, a1, a2, a3, a4) user_dir_name((struct o_101c2800_0 *)(uintptr_t)(a0), (struct o_10003710_v50 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4))

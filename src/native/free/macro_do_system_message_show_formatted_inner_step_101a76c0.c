@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "macro_do_system_message_show_formatted_inner_step_101a76c0.h"
 
-void macro_do_system_message_show_formatted_inner_step(uint32_t param_1, uintptr_t *out_eax)
+void macro_do_system_message_show_formatted_inner_step(uintptr_t param_1, uintptr_t *out_eax)
 {
     if (param_1 == 0)
     {
@@ -49,4 +49,4 @@ void macro_do_system_message_show_formatted_inner_step(uint32_t param_1, uintptr
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define macro_do_system_message_show_formatted_inner_step(a0, a1) macro_do_system_message_show_formatted_inner_step((a0), (uintptr_t *)(uintptr_t)(a1))
+#define macro_do_system_message_show_formatted_inner_step(a0, a1) macro_do_system_message_show_formatted_inner_step((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

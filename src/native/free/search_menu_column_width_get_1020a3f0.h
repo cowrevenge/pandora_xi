@@ -2,4 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t search_menu_column_width_get(uint32_t param_1);
+uint32_t search_menu_column_width_get(uintptr_t param_1);
+#ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
+#define search_menu_column_width_get(a0) search_menu_column_width_get((uintptr_t)(uintptr_t)(a0))
+#endif

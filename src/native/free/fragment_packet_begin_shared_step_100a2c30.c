@@ -6,7 +6,7 @@ uintptr_t fragment_packet_begin_shared_step(struct o_100a2c30_0 *self, uintptr_t
 {
     uintptr_t eax;
     uint32_t ebx;
-    uintptr_t edx;
+    uint32_t edx;
     if (((int32_t)((struct o_100a2c30_1 *)arg1)->f_8) <= 0)
     {
         eax = arg1;
@@ -23,14 +23,14 @@ uintptr_t fragment_packet_begin_shared_step(struct o_100a2c30_0 *self, uintptr_t
         eax = arg1;
         goto L_100a2c67;
     }
-    edx = ((uint32_t)edx & 0xffffff00u) | ((struct o_100a2c30_1 *)arg1)->f_4;
+    edx = (edx & 0xffffff00u) | ((struct o_100a2c30_1 *)arg1)->f_4;
     ebx = (in_ebx & 0xffffff00u) | self->f_58;
     if (((struct o_100a2c30_1 *)arg1)->f_6 != self->f_5a)
     {
         eax = arg1;
         goto L_100a2c67;
     }
-    edx = (((uint32_t)edx) & 0xffffff00u) | ((struct o_100a2c30_1 *)arg1)->f_6;
+    edx = (edx & 0xffffff00u) | ((struct o_100a2c30_1 *)arg1)->f_6;
     if (((struct o_100a2c30_1 *)arg1)->f_7 != self->f_5b)
     {
         eax = ((uint32_t)arg1 & 0xffffff00u) | ((struct o_100a2c30_1 *)arg1)->f_7;

@@ -3,8 +3,9 @@
 #include "fn_102a5180_102a5180.h"
 #include "fn_102a5150_102a5150.h"
 
-void fn_102a5180(void *self, struct o_102a5180_1 *arg1, uint32_t arg2, struct o_10003710_v50 *arg3, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void fn_102a5180(void *self, struct o_102a5180_1 *arg1, uint32_t arg2, struct o_102a4010_v3 *arg3, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uint32_t eax;
     void *ecx;
     uint32_t edi;
@@ -29,7 +30,7 @@ void fn_102a5180(void *self, struct o_102a5180_1 *arg1, uint32_t arg2, struct o_
         *out_eax = eax;
         *out_ecx = (uintptr_t)ecx;
         *out_edx = edx;
-        t1 = (fn_102a5150(((void *)(*out_ecx)), (struct o_102a5150_1 *)arg1, (uint32_t *)((struct o_102a5180_v12 *)esi), edx, out_ecx, out_edx), 0u);
+        t1 = ((XI_AT(-16) fn_102a5150(((void *)(*out_ecx)), (struct o_102a5150_1 *)arg1, (uint32_t *)((struct o_102a5180_v12 *)esi), edx, out_ecx, out_edx)), 0u);
         t2 = ((void *)(*out_ecx));
         t3 = (uint32_t)(*out_edx);
         if (edi != 1u)
@@ -49,4 +50,4 @@ void fn_102a5180(void *self, struct o_102a5180_1 *arg1, uint32_t arg2, struct o_
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define fn_102a5180(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) fn_102a5180((void *)(uintptr_t)(a0), (struct o_102a5180_1 *)(uintptr_t)(a1), (a2), (struct o_10003710_v50 *)(uintptr_t)(a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))
+#define fn_102a5180(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a7) fn_102a5180((void *)(uintptr_t)(a0), (struct o_102a5180_1 *)(uintptr_t)(a1), (a2), (struct o_102a4010_v3 *)(uintptr_t)(a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))

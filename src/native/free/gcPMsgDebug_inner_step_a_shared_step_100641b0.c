@@ -6,6 +6,7 @@
 
 void gcPMsgDebug_inner_step_a_shared_step(struct o_100641b0_0 *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t eax;
     uintptr_t ecx;
     uint32_t edx;
@@ -32,7 +33,7 @@ void gcPMsgDebug_inner_step_a_shared_step(struct o_100641b0_0 *self, uint32_t in
         {
             eax = self->f_c;
             *out_eax = eax;
-            t1 = (uint32_t)operator_delete(eax, out_eax, out_ecx);
+            t1 = (uint32_t)(XI_AT(-8) operator_delete(eax, out_eax, out_ecx));
             t2 = (*out_ecx);
             t3 = (uint32_t)(*out_edx);
             eax = t1;
@@ -50,17 +51,17 @@ void gcPMsgDebug_inner_step_a_shared_step(struct o_100641b0_0 *self, uint32_t in
         {
             eax = self->f_18;
             *out_eax = eax;
-            t4 = (uint32_t)operator_delete(eax, out_eax, out_ecx);
+            t4 = (uint32_t)(XI_AT(-12) operator_delete(eax, out_eax, out_ecx));
             t5 = (uint32_t)(*out_edx);
             eax = t4;
             edx = t5;
         }
     }
     *out_edx = edx;
-    gcPMsgDbg_forward_indirect_call_helper_helper(out_eax, out_ecx, out_edx);
+    (XI_AT(-4) gcPMsgDbg_forward_indirect_call_helper_helper(out_eax, out_ecx, out_edx));
     return;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define gcPMsgDebug_inner_step_a_shared_step(a0, a1, a2, a3, a4, a5) gcPMsgDebug_inner_step_a_shared_step((struct o_100641b0_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))
+#define gcPMsgDebug_inner_step_a_shared_step(a0, a1, a2, a3, a4, a5) (XI_SP(a2) gcPMsgDebug_inner_step_a_shared_step((struct o_100641b0_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

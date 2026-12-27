@@ -5,6 +5,7 @@
 
 void LobbyThread_forward_indirect_a_shared_step(struct o_1011b380_0 *self, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t eax;
     uintptr_t ecx;
@@ -23,7 +24,7 @@ void LobbyThread_forward_indirect_a_shared_step(struct o_1011b380_0 *self, uint3
         eax = self->f_4;
         *out_ecx = (uintptr_t)self;
         *out_edx = in_edx;
-        operator_delete(eax, &pnx_callee_eax, out_ecx);
+        (XI_AT(-8) operator_delete(eax, &pnx_callee_eax, out_ecx));
         t1 = (uint32_t)(*out_ecx);
         t2 = (uint32_t)(*out_edx);
         self->f_4 = 0u;
@@ -35,7 +36,7 @@ void LobbyThread_forward_indirect_a_shared_step(struct o_1011b380_0 *self, uint3
         eax = self->f_8;
         *out_ecx = ecx;
         *out_edx = edx;
-        operator_delete(eax, &pnx_callee_eax, out_ecx);
+        (XI_AT(-12) operator_delete(eax, &pnx_callee_eax, out_ecx));
         t3 = (uint32_t)(*out_ecx);
         t4 = (uint32_t)(*out_edx);
         self->f_8 = 0u;
@@ -45,11 +46,11 @@ void LobbyThread_forward_indirect_a_shared_step(struct o_1011b380_0 *self, uint3
     if (self->f_c != 0u)
     {
         eax = self->f_c;
-        operator_delete(eax, &pnx_callee_eax, out_ecx);
+        (XI_AT(-12) operator_delete(eax, &pnx_callee_eax, out_ecx));
         self->f_c = 0u;
     }
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define LobbyThread_forward_indirect_a_shared_step(a0, a1, a2, a3, a4) LobbyThread_forward_indirect_a_shared_step((struct o_1011b380_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))
+#define LobbyThread_forward_indirect_a_shared_step(a0, a1, a2, a3, a4) (XI_SP(a2) LobbyThread_forward_indirect_a_shared_step((struct o_1011b380_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

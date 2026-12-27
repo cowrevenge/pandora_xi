@@ -1,31 +1,30 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10048140.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10048140 */
+#define XI_TYPED
 #include "YmGenerater_YmGenerater_SubElem_10048140.h"
 #include "CMoResource_ReleaseChain_10071ec0.h"
 
-void YmGenerater_YmGenerater_SubElem(uint32_t *param_1, uint32_t param_2, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void YmGenerater_YmGenerater_SubElem(struct o_10048140_0 *param_1, struct o_10048140_1 *param_2, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-*out_eax = param_2;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    if (xi_ld32(XI_PTR(unsigned char *, param_2) + (332)) == 0) {
-        *(uint32_t *)((char *)(param_1) + 176u) = (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_2) + (336)));
-;
-      }
-      else {
-        xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_2) + (332))) + (336), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_2) + (336))));
-      }
-      if (xi_ld32(XI_PTR(unsigned char *, param_2) + (336)) != 0) {
-        xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_2) + (336))) + (332), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_2) + (332))));
-      }
-      (CMoResource_ReleaseChain(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), (*out_edx), in_esi, in_esi, (pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
-      return;
-/* COW_LIFTED END */
+    XI_ENTER
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    *out_eax = (uintptr_t)param_2;
+    if (param_2->f_14c == 0)
+    {
+        param_1->f_b0 = (uintptr_t)param_2->f_150;
+    }
+    else
+    {
+        param_2->f_14c->f_150 = (uintptr_t)param_2->f_150;
+    }
+    if (param_2->f_150 != 0)
+    {
+        param_2->f_150->f_14c = (uintptr_t)param_2->f_14c;
+    }
+    ((XI_AT(-4) CMoResource_ReleaseChain(0u, 0, (*out_ecx), (*out_edx), in_esi, (struct o_10071ec0_1 *)in_esi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi)), (*out_eax));
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YmGenerater_YmGenerater_SubElem(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a3) YmGenerater_YmGenerater_SubElem((struct o_10048140_0 *)(uintptr_t)(a0), (struct o_10048140_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

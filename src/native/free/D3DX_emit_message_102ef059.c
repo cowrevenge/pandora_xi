@@ -4,6 +4,7 @@
 
 void D3DX_emit_message(struct o_102ef059_v3 **arg1, uint32_t arg2, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t eax;
     uint32_t edx;
     struct o_102ef059_v3 *esi;
@@ -30,7 +31,7 @@ void D3DX_emit_message(struct o_102ef059_v3 **arg1, uint32_t arg2, uint32_t in_e
 L_102ef074:;
     *out_eax = (uintptr_t)arg1;
     *out_edx = in_edx;
-    t1 = XI_CALL((uintptr_t)esi->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)arg2, (uintptr_t)arg1);
+    t1 = XI_CALL_AT(0, (uintptr_t)esi->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)arg2, (uintptr_t)arg1);
     t2 = (uint32_t)(*out_edx);
     eax = t1;
     edx = t2;
@@ -48,7 +49,7 @@ L_102ef07e:;
     {
         *out_eax = (uintptr_t)arg1;
         *out_edx = in_edx;
-        t3 = XI_CALL((uintptr_t)esi->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)arg2, (uintptr_t)arg1);
+        t3 = XI_CALL_AT(-4, (uintptr_t)esi->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)arg2, (uintptr_t)arg1);
         t4 = (uint32_t)(*out_edx);
         eax = t3;
         edx = t4;
@@ -58,4 +59,4 @@ L_102ef07e:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DX_emit_message(a0, a1, a2, a3, a4, a5) D3DX_emit_message((struct o_102ef059_v3 **)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))
+#define D3DX_emit_message(a0, a1, a2, a3, a4, a5) (XI_SP(a3) D3DX_emit_message((struct o_102ef059_v3 **)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

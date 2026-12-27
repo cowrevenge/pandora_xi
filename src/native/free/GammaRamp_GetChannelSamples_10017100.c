@@ -2,14 +2,14 @@
 #define XI_TYPED
 #include "GammaRamp_GetChannelSamples_10017100.h"
 
-uint32_t GammaRamp_GetChannelSamples(struct o_10017100_0 *self, float *arg2, float *arg3, uintptr_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uintptr_t GammaRamp_GetChannelSamples(struct o_10017100_0 *self, float *arg2, float *arg3, uintptr_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     double d2;
     double d4;
     double d6;
     uint32_t t1;
     uint32_t t3;
-    uint32_t t5;
+    uintptr_t t5;
     t1 = self->f_f4;
     d2 = xi_fr(pnx_fcw, ((double)((int32_t)t1)) * ((double)g_10329e8c));
     *((float *)arg_0x4) = (float)((float)d2);
@@ -19,11 +19,11 @@ uint32_t GammaRamp_GetChannelSamples(struct o_10017100_0 *self, float *arg2, flo
     *arg2 = (float)((float)d4);
     t5 = self->f_504;
     arg_0x4 = t5;
-    d6 = xi_fr(pnx_fcw, ((double)((int32_t)((uint32_t)arg_0x4))) * ((double)g_10329e8c));
+    d6 = xi_fr(pnx_fcw, ((double)((int32_t)arg_0x4)) * ((double)g_10329e8c));
     *arg3 = (float)((float)d6);
     return t5;
     return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define GammaRamp_GetChannelSamples(a0, a1, a2, a3, a4, a5, a6, a7) GammaRamp_GetChannelSamples((struct o_10017100_0 *)(uintptr_t)(a0), (float *)(uintptr_t)(a1), (float *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a4), (a5), (a6), (a7))
+#define GammaRamp_GetChannelSamples(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)GammaRamp_GetChannelSamples((struct o_10017100_0 *)(uintptr_t)(a0), (float *)(uintptr_t)(a1), (float *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a4), (a5), (a6), (a7)))

@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "RecvProc_bit_math_routine_100f9220.h"
 
-uint32_t RecvProc_bit_math_routine(uint32_t *arg1, struct o_10069a20_0 *arg2, struct o_10069a20_0 *arg3, uintptr_t *out_edx)
+uint32_t RecvProc_bit_math_routine(uint32_t *arg1, struct o_100f9220_1 *arg2, struct o_100f9220_1 *arg3, uintptr_t *out_edx)
 {
     uint32_t eax;
     uintptr_t edx;
@@ -54,4 +54,4 @@ L_100f927b:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define RecvProc_bit_math_routine(a0, a1, a2, a3) RecvProc_bit_math_routine((uint32_t *)(uintptr_t)(a0), (struct o_10069a20_0 *)(uintptr_t)(a1), (struct o_10069a20_0 *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))
+#define RecvProc_bit_math_routine(a0, a1, a2, a3) RecvProc_bit_math_routine((uint32_t *)(uintptr_t)(a0), (struct o_100f9220_1 *)(uintptr_t)(a1), (struct o_100f9220_1 *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void CMediaSample_release_allocator(uint32_t pnx_entry, struct o_102620a0_1 *self);
+void CMediaSample_release_allocator(uint32_t pnx_entry, struct o_10245db0_2 *self);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define CMediaSample_release_allocator(a0, a1) CMediaSample_release_allocator(((a0) == 0x102620b2u ? 1u : 0u), (struct o_102620a0_1 *)(uintptr_t)(a1))
+#define CMediaSample_release_allocator(a0, a1) CMediaSample_release_allocator(((a0) == 0x102620b2u ? 1u : 0u), (struct o_10245db0_2 *)(uintptr_t)(a1))
 #endif

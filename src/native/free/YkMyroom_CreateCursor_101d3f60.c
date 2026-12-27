@@ -1,43 +1,51 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101d3f60.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101d3f60 */
+#define XI_TYPED
 #include "YkMyroom_CreateCursor_101d3f60.h"
-#include "get_font_by_index_101c8c30.h"
 
-void YkMyroom_CreateCursor(unsigned char *self, uint32_t pnx_sp0_src)
+/* not converted yet: get_font_by_index */
+#ifdef XI_JUDGE32
+#include "get_font_by_index_101c8c30.h"
+#define get_font_by_index(a0, a1) (get_font_by_index)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1))
+#else
+extern void get_font_by_index(uintptr_t, uintptr_t *);
+#endif
+void YkMyroom_CreateCursor(struct o_101d3f60_0 *self)
 {
-    uint32_t pnx_callee_eax = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uintptr_t pnx_callee_eax = 0u;
+    struct o_n8872 **eax;
     uint32_t ecx;
     uint32_t edx;
-    uint32_t esi;
-    uint32_t t1;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (get_font_by_index(6u, &pnx_callee_eax), pnx_callee_eax);
-    if (xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t1) + (0))) + (0)) == 0u)
+    uintptr_t esi;
+    struct o_n8872 **t1;
+    t1 = (get_font_by_index(6u, &pnx_callee_eax), ((struct o_n8872 **)pnx_callee_eax));
+    if ((*t1)->f_0 == 0u)
     {
         edx = 0u;
     }
     else
     {
         eax = t1;
-        ecx = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t1) + (0))) + (0));
+        ecx = (*t1)->f_0;
         edx = 0u;
-    esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x818u);
-L_101d3f7e: ;
-        xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(ecx));
-        if (xi_ld32(XI_PTR(unsigned char *, edx * 4u + xi_ld32(XI_PTR(unsigned char *, eax) + (0)) + 4u)) != 0u)
+        esi = (uintptr_t)(&self->a_818[0]);
+    L_101d3f7e:;
+        *((uint32_t *)esi) = ecx;
+        if ((*eax)->a_4[(int32_t)edx] != 0u)
         {
-            ecx = xi_ld32(XI_PTR(unsigned char *, edx * 4u + xi_ld32(XI_PTR(unsigned char *, eax) + (0)) + 4u));
+            ecx = (*eax)->a_4[(int32_t)edx];
             edx = edx + 1u;
-            esi = esi + 4u;
+            esi = (uintptr_t)(((uint32_t *)esi) + (1));
             goto L_101d3f7e;
         }
         edx = edx + 1u;
     }
-    xi_st32(XI_PTRP(unsigned char *, edx * 4u + (uint32_t)(uintptr_t)(self) + 0x818u), (uint32_t)(0u));
-    xi_st8(self + (2138), (uint8_t)((uint8_t)edx));
-    xi_st8(self + (2137), (uint8_t)(0u));
+    self->a_818[(int32_t)edx] = 0u;
+    self->f_85a = (uint8_t)((uint8_t)edx);
+    self->f_859 = (uint8_t)0u;
     return;
 }
+
+#undef get_font_by_index
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkMyroom_CreateCursor(a0, a1) YkMyroom_CreateCursor((struct o_101d3f60_0 *)(uintptr_t)(a0))

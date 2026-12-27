@@ -5,12 +5,13 @@
 
 void SendReqPost_confirm(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t iVar1;
-    iVar1 = wng_print(((void *)(*out_ecx)), 7, 0xffffffff, 0xffffffff, 0xffffffff, (*out_edx), out_eax, &pnx_callee_ecx, out_edx);
+    iVar1 = (XI_AT(-20) wng_print(((void *)(*out_ecx)), 7, 0xffffffff, 0xffffffff, 0xffffffff, (*out_edx), out_eax, &pnx_callee_ecx, out_edx));
     *out_eax = (uint32_t)(iVar1 != 0);
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SendReqPost_confirm(a0, a1, a2, a3) SendReqPost_confirm((uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))
+#define SendReqPost_confirm(a0, a1, a2, a3) (XI_SP(a0) SendReqPost_confirm((uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))

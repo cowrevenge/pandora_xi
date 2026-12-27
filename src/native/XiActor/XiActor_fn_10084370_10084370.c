@@ -1,18 +1,25 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10084370 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10084370.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiActor_fn_10084370_10084370.h"
 #include "CalcMove_fn_100956a0_100956a0.h"
 
-uint32_t XiActor_fn_10084370(struct o_10084370_0 *self, uintptr_t eax_in, uintptr_t eax, uintptr_t ecx, uintptr_t arg_0x4)
+uint32_t XiActor_fn_10084370(struct XiActor *self, uint32_t eax_in, uint32_t eax, uint32_t ecx, uint32_t pnx_sp0_src, uint32_t arg_0x4)
 {
-    struct o_10084370_v0 *target_self = self->f_70;
-    if (target_self == 0)
+    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
+const uint32_t target_self = (self->atel_work);
+
+    if (target_self == 0u)
     {
-        return (uint32_t)eax_in & 0xFFFFFF00u;
+        /* xor al, al: only the low byte of eax is cleared. */
+        return eax_in & 0xFFFFFF00u;
     }
-    return (uint32_t)CalcMove_fn_100956a0(target_self, arg_0x4);
+
+    /*
+     * Tail jmp to 0x100956a0.
+     * At the jump, ecx has been overwritten with [self + 0x70].
+     * The original stack still contains the caller's return address at (uint32_t)(pnx_sp0_src + (uint32_t)(0))
+     * and one argument word at (uint32_t)(pnx_sp0_src + (uint32_t)(4)), which the target's `ret 4` pops.
+     */
+    return CalcMove_fn_100956a0(XI_CAST(struct CalcMove *, target_self), arg_0x4);
     return 0u;
 }
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define XiActor_fn_10084370(a0, a1, a2, a3, a4, a5) XiActor_fn_10084370((struct o_10084370_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a5))

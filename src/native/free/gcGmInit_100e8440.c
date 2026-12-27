@@ -1,14 +1,8 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100e8440 */
 #define XI_TYPED
 #include "gcGmInit_100e8440.h"
-
-/* not converted yet: RecvPacketControl */
-#ifdef XI_JUDGE32
 #include "RecvPacketControl_100fc370.h"
-#define RecvPacketControl(a0, a1, a2) ((uintptr_t)(uint32_t)(RecvPacketControl)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2)))
-#else
-extern uintptr_t RecvPacketControl(uintptr_t, uintptr_t, uintptr_t);
-#endif
+
 uint32_t gcGmInit(uint32_t in_df, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uint32_t eax;
@@ -35,7 +29,7 @@ uint32_t gcGmInit(uint32_t in_df, uintptr_t in_edx, uintptr_t *out_eax, uintptr_
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = in_edx;
-    t1 = ((uint32_t)RecvPacketControl(0x12u, (uintptr_t)c_100e8760, eax));
+    t1 = RecvPacketControl(0x12u, (uintptr_t)c_100e8760, eax);
     t2 = (uint32_t)(*out_ecx);
     t3 = (*out_edx);
     if (((uint8_t)t1) != 1u)
@@ -49,7 +43,7 @@ uint32_t gcGmInit(uint32_t in_df, uintptr_t in_edx, uintptr_t *out_eax, uintptr_
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    t4 = ((uint32_t)RecvPacketControl(0x13u, (uintptr_t)c_100e87c0, eax));
+    t4 = RecvPacketControl(0x13u, (uintptr_t)c_100e87c0, eax);
     t5 = (uint32_t)(*out_ecx);
     t6 = (*out_edx);
     if (((uint8_t)t4) != 1u)
@@ -61,7 +55,7 @@ uint32_t gcGmInit(uint32_t in_df, uintptr_t in_edx, uintptr_t *out_eax, uintptr_
     ecx = t5;
     edx = t6;
     *out_eax = eax;
-    t7 = ((uint32_t)RecvPacketControl(6u, (uintptr_t)c_100e8900, eax));
+    t7 = RecvPacketControl(6u, (uintptr_t)c_100e8900, eax);
     if (((uint8_t)t7) == 1u)
     {
         eax = t7;

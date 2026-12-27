@@ -1,19 +1,13 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1002b630 */
 #define XI_TYPED
 #include "CYyModel_AppendBase_1002b630.h"
-
-/* not converted yet: KzElemRef_fn_1002b5e0 */
-#ifdef XI_JUDGE32
 #include "KzElemRef_fn_1002b5e0_1002b5e0.h"
-#define KzElemRef_fn_1002b5e0(a0, a1) (KzElemRef_fn_1002b5e0)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1))
-#else
-extern void KzElemRef_fn_1002b5e0(uintptr_t, uintptr_t *);
-#endif
+
 void CYyModel_AppendBase(uintptr_t param_1, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t *puVar1;
-    puVar1 = (KzElemRef_fn_1002b5e0((uintptr_t)((struct o_1002b630_2 *)(*out_ecx)), &pnx_callee_eax), ((uintptr_t *)pnx_callee_eax));
+    puVar1 = (KzElemRef_fn_1002b5e0((struct o_1002b5e0_0 *)((struct o_1002b630_2 *)(*out_ecx)), &pnx_callee_eax), ((uintptr_t *)pnx_callee_eax));
     *puVar1 = param_1;
     return;
 }

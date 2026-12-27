@@ -1,18 +1,22 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10225120.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10225120 */
+#define XI_TYPED
 #include "MenuPanels_ComputeCount_10225120.h"
 #include "MenuPanels_FindByteIndex_10225090.h"
-#include "free_ftol_10311c6c_10311c6c.h"
 
-uint32_t MenuPanels_ComputeCount(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t pnx_sp0_src, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: free_ftol_10311c6c */
+#ifdef XI_JUDGE32
+#include "free_ftol_10311c6c_10311c6c.h"
+#define free_ftol_10311c6c(a0, a1, a2, a3) ((uintptr_t)(uint32_t)(free_ftol_10311c6c)((a0), (a1), (a2), (uint32_t *)(uintptr_t)(a3)))
+#else
+extern uintptr_t free_ftol_10311c6c(double *, unsigned *, uint32_t, uintptr_t *);
+#endif
+uint32_t MenuPanels_ComputeCount(struct o_10225120_0 *self, uintptr_t arg1, uint32_t arg2, uint32_t arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-double d10;
+    uintptr_t pnx_callee_eax = 0u;
+    double d10;
     uint32_t eax;
     uint32_t ebx;
-    uint32_t ecx;
+    uintptr_t ecx;
     uint32_t edx;
     uint32_t esi;
     int64_t q13;
@@ -30,44 +34,57 @@ double d10;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    if ((int32_t)arg1 < 0) goto L_1022520e;
-    if ((int32_t)arg1 >= 2816) goto L_1022520e;
-    if ((XI_GLOBAL(uint32_t, 0x1066714cu)) == 0u) goto L_1022520e;
-    ecx = (XI_GLOBAL(uint32_t, 0x1066714cu));
-    t1 = xi_ld16(XI_PTR(unsigned char *, arg1 * 0x30u + ecx + 8u));
+    if (((int32_t)arg1) < 0)
+    {
+        goto L_1022520e;
+    }
+    if (((int32_t)arg1) >= 2816)
+    {
+        goto L_1022520e;
+    }
+    if (g_1066714c == 0)
+    {
+        goto L_1022520e;
+    }
+    ecx = g_1066714c;
+    t1 = ((struct o_10222c10_v3 *)ecx)->a_0[(int32_t)((uint32_t)arg1)].f_8;
     *out_edx = t1;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (uint32_t)(uintptr_t)((MenuPanels_FindByteIndex((uint32_t)(uintptr_t)(self), t1, &pnx_callee_eax), pnx_callee_eax));
-    t3 = (*out_ecx);
-    t4 = (*out_edx);
-    if (t2 == 0xffu) goto L_1022520e;
+    t2 = (MenuPanels_FindByteIndex((uintptr_t)self, t1, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+    t3 = (uint32_t)(*out_ecx);
+    t4 = (uint32_t)(*out_edx);
+    if (t2 == 0xffu)
+    {
+        goto L_1022520e;
+    }
     eax = t2;
     ecx = t3;
     edx = t4;
     esi = t2;
-    if (xi_ld16(XI_PTRP(unsigned char *, esi * 8u + (uint32_t)(uintptr_t)(self) + 4u)) != 0u)
+    if (self->a_2[(int32_t)esi].f_2 != 0u)
     {
-        eax = (eax & 0xffff0000u) | xi_ld16(XI_PTRP(unsigned char *, esi * 8u + (uint32_t)(uintptr_t)(self) + 4u));
-        t5 = (uint32_t)(int16_t)eax + arg_0xc;
-        arg_0xc = (uint32_t)(t5);
+        eax = (eax & 0xffff0000u) | self->a_2[(int32_t)esi].f_2;
+        t5 = ((uint32_t)((int16_t)eax)) + arg_0xc;
+        arg_0xc = t5;
         ecx = t5;
     }
-    if (arg2 != 0u) goto L_102251af;
-    q6 = (int64_t)cow_muls(0x88888889u, xi_ld32(XI_PTRP(unsigned char *, esi * 4u + (uint32_t)(uintptr_t)(self) + 0xf8u)) + 0x3bu);
-    t7 = (uint32_t)((int32_t)(cow_qhi(q6) + xi_ld32(XI_PTRP(unsigned char *, esi * 4u + (uint32_t)(uintptr_t)(self) + 0xf8u)) + 0x3bu) >> 5u);
+    if (arg2 != 0u)
+    {
+        goto L_102251af;
+    }
+    q6 = (int64_t)cow_muls(0x88888889u, self->a_f8[(int32_t)esi] + 0x3bu);
+    t7 = (uint32_t)(((int32_t)((cow_qhi(q6) + self->a_f8[(int32_t)esi]) + 0x3bu)) >> 5u);
     return t7 + (t7 >> 0x1fu);
-L_102251af: ;
-    t8 = xi_ld8(XI_PTRP(unsigned char *, esi * 8u + (uint32_t)(uintptr_t)(self) + 2u)) & 0x3fu;
+L_102251af:;
+    t8 = self->a_2[(int32_t)esi].f_0 & 0x3fu;
     t9 = arg_0xc;
-    arg_0xc = (uint32_t)(t8);
+    arg_0xc = t8;
     *out_edx = t8;
-    d10 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)t9 - xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)arg_0xc * (double)(XI_GLOBAL(float, 0x1032b160u))) * (double)(int32_t)t9)) / (double)(int32_t)arg2);
+    d10 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((int32_t)t9)) - xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((int32_t)arg_0xc)) * ((double)g_1032b160)) * ((double)((int32_t)t9)))) / ((double)((int32_t)arg2)));
     xi_fpush(pnx_st, pnx_top, d10);
-    pnx_esp = pnx_sp0_src - 0x8u;
-    t11 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
-    t12 = (*out_edx);
-    q13 = (int64_t)cow_muls(0x88888889u, xi_ld32(XI_PTRP(unsigned char *, esi * 4u + (uint32_t)(uintptr_t)(self) + 0xf8u)) + 0x3bu);
-    t14 = (uint32_t)((int32_t)(cow_qhi(q13) + xi_ld32(XI_PTRP(unsigned char *, esi * 4u + (uint32_t)(uintptr_t)(self) + 0xf8u)) + 0x3bu) >> 5u);
+    t11 = ((uint32_t)free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx));
+    t12 = (uint32_t)(*out_edx);
+    q13 = (int64_t)cow_muls(0x88888889u, self->a_f8[(int32_t)esi] + 0x3bu);
+    t14 = (uint32_t)(((int32_t)((cow_qhi(q13) + self->a_f8[(int32_t)esi]) + 0x3bu)) >> 5u);
     t15 = xi_divs(t14 + (t14 >> 0x1fu), t11);
     t16 = xi_mods(t14 + (t14 >> 0x1fu), t11);
     if (t16 != 0u)
@@ -78,14 +95,19 @@ L_102251af: ;
     {
         eax = t16;
         ebx = t11;
-        esi = xi_ld32(XI_PTRP(unsigned char *, esi * 4u + (uint32_t)(uintptr_t)(self) + 0xf8u));
+        esi = self->a_f8[(int32_t)esi];
         if (esi != 0u)
         {
             eax = ebx;
         }
     }
     return eax;
-L_1022520e: ;
+L_1022520e:;
     return 0u;
     return eax;
 }
+
+#undef free_ftol_10311c6c
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define MenuPanels_ComputeCount(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) MenuPanels_ComputeCount((struct o_10225120_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a4), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))

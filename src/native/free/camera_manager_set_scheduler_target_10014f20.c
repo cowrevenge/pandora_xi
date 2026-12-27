@@ -4,6 +4,6 @@
 
 void camera_manager_set_scheduler_target(uint32_t param_1)
 {
-    ((struct o_10014d20_v0 *)g_104568fc)->f_338 = param_1;
+    ((struct o_10014cf0_v5 *)g_104568fc)->f_338 = param_1;
     return;
 }

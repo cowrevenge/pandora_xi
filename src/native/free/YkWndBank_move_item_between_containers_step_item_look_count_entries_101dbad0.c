@@ -3,25 +3,32 @@
 #include "YkWndBank_move_item_between_containers_step_item_look_count_entries_101dbad0.h"
 #include "item_look_count_entries_101cba50.h"
 
-uint32_t YkWndBank_move_item_between_containers_step_item_look_count_entries(uint32_t pnx_entry, uintptr_t self, uintptr_t arg1, uintptr_t in_eax, uintptr_t in_ebx, uint32_t in_edx, uintptr_t in_esi, uintptr_t machine_ebx, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
+uint32_t YkWndBank_move_item_between_containers_step_item_look_count_entries(uint32_t pnx_entry, uintptr_t self, uintptr_t arg1, uintptr_t in_eax, uintptr_t in_ebx, uintptr_t in_edx, uintptr_t in_esi, uintptr_t machine_ebx, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
+    XI_ENTER
+#ifdef XI_STACK
+#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
+#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#else
     uint32_t l_c;
     uint32_t l_8;
     uint32_t l_4;
+#endif
     uintptr_t eax;
     uintptr_t ebx;
     uintptr_t ecx;
-    uint32_t edx;
+    uintptr_t edx;
     uint32_t loc_4;
     uintptr_t t1;
     void *t2;
-    uint32_t t3;
+    uintptr_t t3;
     switch (pnx_entry)
     {
         case 1:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             ebx = machine_ebx;
             in_esi = l_c;
             in_ebx = l_8;
@@ -32,7 +39,7 @@ uint32_t YkWndBank_move_item_between_containers_step_item_look_count_entries(uin
         case 2:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             ebx = machine_ebx;
             in_esi = l_c;
             in_ebx = l_8;
@@ -43,7 +50,7 @@ uint32_t YkWndBank_move_item_between_containers_step_item_look_count_entries(uin
         case 3:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             ebx = machine_ebx;
             in_esi = l_c;
             in_ebx = l_8;
@@ -54,7 +61,7 @@ uint32_t YkWndBank_move_item_between_containers_step_item_look_count_entries(uin
         case 4:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             ebx = machine_ebx;
             in_esi = l_c;
             in_ebx = l_8;
@@ -65,7 +72,7 @@ uint32_t YkWndBank_move_item_between_containers_step_item_look_count_entries(uin
         case 5:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             ebx = machine_ebx;
             in_esi = l_c;
             in_ebx = l_8;
@@ -76,7 +83,7 @@ uint32_t YkWndBank_move_item_between_containers_step_item_look_count_entries(uin
         case 6:
             eax = (*out_eax);
             ecx = (uintptr_t)((void *)(*out_ecx));
-            edx = (uint32_t)(*out_edx);
+            edx = (*out_edx);
             ebx = machine_ebx;
             in_esi = l_c;
             in_ebx = l_8;
@@ -111,7 +118,7 @@ E_101dbae7:;
     *out_edx = edx;
     t1 = item_look_count_entries(((void *)(*out_ecx)), (uint8_t)loc_4, arg1, edx, out_eax, out_ecx, out_edx);
     t2 = ((void *)(*out_ecx));
-    t3 = (uint32_t)(*out_edx);
+    t3 = (*out_edx);
     if (((uint8_t)t1) != 0u)
     {
         eax = t1;
@@ -141,5 +148,9 @@ E_101dbb11:;
     return (uint32_t)eax;
 }
 
+#undef l_4
+#undef l_8
+#undef l_c
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndBank_move_item_between_containers_step_item_look_count_entries(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) YkWndBank_move_item_between_containers_step_item_look_count_entries(((a0) == 0x101dbaddu ? 1u : (a0) == 0x101dbae2u ? 2u : (a0) == 0x101dbae7u ? 3u : (a0) == 0x101dbafeu ? 4u : (a0) == 0x101dbb09u ? 5u : (a0) == 0x101dbb11u ? 6u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13))
+#define YkWndBank_move_item_between_containers_step_item_look_count_entries(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) (XI_SP(a8) YkWndBank_move_item_between_containers_step_item_look_count_entries(((a0) == 0x101dbaddu ? 1u : (a0) == 0x101dbae2u ? 2u : (a0) == 0x101dbae7u ? 3u : (a0) == 0x101dbafeu ? 4u : (a0) == 0x101dbb09u ? 5u : (a0) == 0x101dbb11u ? 6u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13)))

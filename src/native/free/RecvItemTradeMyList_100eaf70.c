@@ -1,37 +1,42 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100eaf70.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100eaf70 */
+#define XI_TYPED
 #include "RecvItemTradeMyList_100eaf70.h"
 
-void RecvItemTradeMyList(uint32_t arg1, uint32_t arg2, uint32_t in_edi)
+void RecvItemTradeMyList(struct o_100eaf70_0 *arg1, struct o_100eaf70_1 *arg2, uint32_t in_edi)
 {
-uint32_t eax;
+    uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
-    uint32_t edx;
+    uintptr_t edx;
     uint32_t t1;
-
-    if ((int32_t)xi_ld8(XI_PTR(unsigned char *, arg1) + (1)) <= 0)
+    if (((int32_t)arg1->f_1) <= 0)
     {
-        eax = xi_ld8(XI_PTR(unsigned char *, arg1) + (1));
+        eax = arg1->f_1;
         goto L_100eaf99;
     }
-    eax = xi_ld8(XI_PTR(unsigned char *, arg1) + (1));
+    eax = arg1->f_1;
     ecx = 0u;
-    edx = arg1 + 4u;
-    edi = (in_edi & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, arg2) + (0));
-L_100eaf8c: ;
-    if (xi_ld16(XI_PTR(unsigned char *, edx) + (0)) == (uint16_t)edi) goto L_100eafae;
-    if ((int32_t)(ecx + 1u) < (int32_t)eax)
+    edx = (uintptr_t)(&arg1->a_4[0]);
+    edi = (in_edi & 0xffff0000u) | arg2->f_0_2;
+L_100eaf8c:;
+    if (((struct o_100eaf70_v6 *)edx)->f_0 == ((uint16_t)edi))
+    {
+        goto L_100eafae;
+    }
+    if (((int32_t)(ecx + 1u)) < ((int32_t)eax))
     {
         ecx = ecx + 1u;
-        edx = edx + 8u;
+        edx = (uintptr_t)((((struct o_100eaf70_v6 *)edx) + (1)));
         goto L_100eaf8c;
     }
-L_100eaf99: ;
-    xi_st32(XI_PTR(unsigned char *, arg1 + eax * 8u + 4u), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, arg2) + (0))));
-    t1 = xi_ld32(XI_PTR(unsigned char *, arg2) + (4));
-    xi_st32(XI_PTR(unsigned char *, arg1 + eax * 8u + 8u), (uint32_t)(t1));
-    xi_st8(XI_PTR(unsigned char *, arg1) + (1), (uint8_t)((uint8_t)(xi_ld8(XI_PTR(unsigned char *, arg1) + (1)) + 1u)));
-L_100eafae: ;
+L_100eaf99:;
+    arg1->a_4[(int32_t)eax].f_0 = arg2->f_0_4;
+    t1 = arg2->f_4;
+    arg1->a_4[(int32_t)eax].f_4 = t1;
+    arg1->f_1 = (uint8_t)((uint8_t)(arg1->f_1 + 1u));
+L_100eafae:;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define RecvItemTradeMyList(a0, a1, a2) RecvItemTradeMyList((struct o_100eaf70_0 *)(uintptr_t)(a0), (struct o_100eaf70_1 *)(uintptr_t)(a1), (a2))

@@ -6,18 +6,19 @@
 
 uint32_t recv_0x081(void *self, struct o_1009fbf0_1 *arg3, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t eax;
     uint32_t ecx;
     uintptr_t edx;
     struct o_10003710_v50 *t1;
-    uint32_t t10;
+    uintptr_t t10;
     uint32_t t11;
     uint32_t t12;
     uint32_t t13;
     uint32_t t14;
     uint32_t t15;
-    uint32_t t16;
-    uint32_t t17;
+    uintptr_t t16;
+    uintptr_t t17;
     uintptr_t t18;
     uint32_t t19;
     uint32_t t2;
@@ -30,7 +31,7 @@ uint32_t recv_0x081(void *self, struct o_1009fbf0_1 *arg3, uint32_t in_edx, uint
     uint32_t t5;
     uintptr_t t6;
     uint32_t t7;
-    uint32_t t8;
+    uintptr_t t8;
     uint32_t t9;
     if (g_10487edc != 0)
     {
@@ -38,11 +39,11 @@ uint32_t recv_0x081(void *self, struct o_1009fbf0_1 *arg3, uint32_t in_edx, uint
         edx = in_edx;
         goto L_1009fd1f;
     }
-    t1 = ((struct o_10003710_v50 *)Allocator_Generic(XI_ROOM(4u), out_eax, out_ecx, out_edx));
+    t1 = ((struct o_10003710_v50 *)(XI_AT(-8) Allocator_Generic(XI_ROOM(4u), out_eax, out_ecx, out_edx)));
     t2 = (uint32_t)(*out_ecx);
     t3 = (uint32_t)(*out_edx);
     g_10487edc = (uintptr_t)t1;
-    t4 = ((struct o_1009fbf0_v5 *)Allocator_Generic(XI_ROOM(0x30u), out_eax, out_ecx, out_edx));
+    t4 = ((struct o_1009fbf0_v5 *)(XI_AT(-8) Allocator_Generic(XI_ROOM(0x30u), out_eax, out_ecx, out_edx)));
     t5 = (uint32_t)(*out_ecx);
     t6 = g_10487edc;
     g_10487ee0 = (uintptr_t)t4;
@@ -90,7 +91,7 @@ uint32_t recv_0x081(void *self, struct o_1009fbf0_1 *arg3, uint32_t in_edx, uint
     *out_edx = t17;
     return ((uint32_t)t18 & 0xffffff00u) | 1u;
 L_1009fcf0:;
-    *out_eax = operator_delete(edx, out_eax, out_ecx);
+    *out_eax = (XI_AT(-12) operator_delete(edx, out_eax, out_ecx));
     t19 = (uint32_t)(*out_ecx);
     t20 = (uint32_t)(*out_edx);
     t21 = g_10487ee0;
@@ -102,7 +103,7 @@ L_1009fd08:;
     if (eax != 0)
     {
         *out_eax = eax;
-        t22 = operator_delete(eax, out_eax, out_ecx);
+        t22 = (XI_AT(-8) operator_delete(eax, out_eax, out_ecx));
         t23 = (uint32_t)(*out_edx);
         g_10487ee0 = 0u;
         eax = t22;
@@ -115,4 +116,4 @@ L_1009fd1f:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define recv_0x081(a0, a1, a2, a3, a4, a5, a6) recv_0x081((void *)(uintptr_t)(a0), (struct o_1009fbf0_1 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))
+#define recv_0x081(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a3) recv_0x081((void *)(uintptr_t)(a0), (struct o_1009fbf0_1 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

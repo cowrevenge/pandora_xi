@@ -2,4 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t EventStartWait_get_global_helper(void);
+uintptr_t EventStartWait_get_global_helper(void);
+#ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
+#define EventStartWait_get_global_helper() ((uint32_t)(uintptr_t)EventStartWait_get_global_helper())
+#endif

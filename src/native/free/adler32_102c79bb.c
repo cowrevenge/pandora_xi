@@ -1,12 +1,11 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102c79bb.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102c79bb */
+#define XI_TYPED
 #include "adler32_102c79bb.h"
 
-uint32_t adler32(uint32_t arg1, uint32_t arg2, uint32_t pnx_sp0_src, uint32_t arg_0xc)
+uint32_t adler32(uint32_t arg1, struct x_KzFQuat *arg2, uint32_t arg_0xc)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-uint32_t eax;
-    uint32_t ecx;
+    uint32_t eax;
+    uintptr_t ecx;
     uint32_t edi;
     uint32_t edx;
     uint32_t esi;
@@ -21,7 +20,7 @@ uint32_t eax;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    if (arg2 != 0u)
+    if (arg2 != 0)
     {
         if (arg_0xc == 0u)
         {
@@ -30,10 +29,10 @@ uint32_t eax;
         }
         else
         {
-            ecx = arg2;
+            ecx = (uintptr_t)arg2;
             esi = (uint16_t)arg1;
             edi = arg1 >> 0x10u;
-L_102c79e8: ;
+        L_102c79e8:;
             if (arg_0xc >= 0x15b0u)
             {
                 edx = 0x15b0u;
@@ -43,44 +42,47 @@ L_102c79e8: ;
                 edx = arg_0xc;
             }
             arg_0xc = (uint32_t)(arg_0xc - edx);
-            if ((int32_t)edx >= 16)
+            if (((int32_t)edx) >= 16)
             {
                 eax = edx >> 4u;
-                edx = edx - (edx >> 4u) * 0x10u;
-L_102c7a0f: ;
-                t1 = edi + esi * 2u + xi_ld8(XI_PTR(unsigned char *, ecx) + (0)) * 2u + xi_ld8(XI_PTR(unsigned char *, ecx) + (1)) + esi + xi_ld8(XI_PTR(unsigned char *, ecx) + (0)) + xi_ld8(XI_PTR(unsigned char *, ecx) + (1)) + xi_ld8(XI_PTR(unsigned char *, ecx) + (2)) + esi + xi_ld8(XI_PTR(unsigned char *, ecx) + (0)) + xi_ld8(XI_PTR(unsigned char *, ecx) + (1)) + xi_ld8(XI_PTR(unsigned char *, ecx) + (2)) + xi_ld8(XI_PTR(unsigned char *, ecx) + (3));
-                t2 = t1 + esi + xi_ld8(XI_PTR(unsigned char *, ecx) + (0)) + xi_ld8(XI_PTR(unsigned char *, ecx) + (1)) + xi_ld8(XI_PTR(unsigned char *, ecx) + (2)) + xi_ld8(XI_PTR(unsigned char *, ecx) + (3)) + xi_ld8(XI_PTR(unsigned char *, ecx) + (4)) + esi + xi_ld8(XI_PTR(unsigned char *, ecx) + (0)) + xi_ld8(XI_PTR(unsigned char *, ecx) + (1)) + xi_ld8(XI_PTR(unsigned char *, ecx) + (2)) + xi_ld8(XI_PTR(unsigned char *, ecx) + (3)) + xi_ld8(XI_PTR(unsigned char *, ecx) + (4)) + xi_ld8(XI_PTR(unsigned char *, ecx) + (5));
-                t3 = t2 + esi + xi_ld8(XI_PTR(unsigned char *, ecx) + (0)) + xi_ld8(XI_PTR(unsigned char *, ecx) + (1)) + xi_ld8(XI_PTR(unsigned char *, ecx) + (2)) + xi_ld8(XI_PTR(unsigned char *, ecx) + (3)) + xi_ld8(XI_PTR(unsigned char *, ecx) + (4)) + xi_ld8(XI_PTR(unsigned char *, ecx) + (5)) + xi_ld8(XI_PTR(unsigned char *, ecx) + (6)) + esi + xi_ld8(XI_PTR(unsigned char *, ecx) + (0)) + xi_ld8(XI_PTR(unsigned char *, ecx) + (1)) + xi_ld8(XI_PTR(unsigned char *, ecx) + (2)) + xi_ld8(XI_PTR(unsigned char *, ecx) + (3)) + xi_ld8(XI_PTR(unsigned char *, ecx) + (4)) + xi_ld8(XI_PTR(unsigned char *, ecx) + (5)) + xi_ld8(XI_PTR(unsigned char *, ecx) + (6)) + xi_ld8(XI_PTR(unsigned char *, ecx) + (7));
-                t4 = esi + xi_ld8(XI_PTR(unsigned char *, ecx) + (0)) + xi_ld8(XI_PTR(unsigned char *, ecx) + (1)) + xi_ld8(XI_PTR(unsigned char *, ecx) + (2)) + xi_ld8(XI_PTR(unsigned char *, ecx) + (3)) + xi_ld8(XI_PTR(unsigned char *, ecx) + (4)) + xi_ld8(XI_PTR(unsigned char *, ecx) + (5)) + xi_ld8(XI_PTR(unsigned char *, ecx) + (6)) + xi_ld8(XI_PTR(unsigned char *, ecx) + (7)) + xi_ld8(XI_PTR(unsigned char *, ecx) + (8)) + xi_ld8(XI_PTR(unsigned char *, ecx) + (9));
-                t5 = t3 + esi + xi_ld8(XI_PTR(unsigned char *, ecx) + (0)) + xi_ld8(XI_PTR(unsigned char *, ecx) + (1)) + xi_ld8(XI_PTR(unsigned char *, ecx) + (2)) + xi_ld8(XI_PTR(unsigned char *, ecx) + (3)) + xi_ld8(XI_PTR(unsigned char *, ecx) + (4)) + xi_ld8(XI_PTR(unsigned char *, ecx) + (5)) + xi_ld8(XI_PTR(unsigned char *, ecx) + (6)) + xi_ld8(XI_PTR(unsigned char *, ecx) + (7)) + xi_ld8(XI_PTR(unsigned char *, ecx) + (8)) + t4 + t4 + xi_ld8(XI_PTR(unsigned char *, ecx) + (10));
-                t6 = t4 + t5 + xi_ld8(XI_PTR(unsigned char *, ecx) + (10)) + xi_ld8(XI_PTR(unsigned char *, ecx) + (11)) + t4 + xi_ld8(XI_PTR(unsigned char *, ecx) + (10)) + xi_ld8(XI_PTR(unsigned char *, ecx) + (11)) + xi_ld8(XI_PTR(unsigned char *, ecx) + (12)) + t4 + xi_ld8(XI_PTR(unsigned char *, ecx) + (10)) + xi_ld8(XI_PTR(unsigned char *, ecx) + (11)) + xi_ld8(XI_PTR(unsigned char *, ecx) + (12)) + xi_ld8(XI_PTR(unsigned char *, ecx) + (13));
-                t7 = t6 + t4 + xi_ld8(XI_PTR(unsigned char *, ecx) + (10)) + xi_ld8(XI_PTR(unsigned char *, ecx) + (11)) + xi_ld8(XI_PTR(unsigned char *, ecx) + (12)) + xi_ld8(XI_PTR(unsigned char *, ecx) + (13)) + xi_ld8(XI_PTR(unsigned char *, ecx) + (14)) + t4 + xi_ld8(XI_PTR(unsigned char *, ecx) + (10)) + xi_ld8(XI_PTR(unsigned char *, ecx) + (11)) + xi_ld8(XI_PTR(unsigned char *, ecx) + (12)) + xi_ld8(XI_PTR(unsigned char *, ecx) + (13)) + xi_ld8(XI_PTR(unsigned char *, ecx) + (14)) + xi_ld8(XI_PTR(unsigned char *, ecx) + (15));
+                edx = edx - ((edx >> 4u) * 0x10u);
+            L_102c7a0f:;
+                t1 = (((((((((((edi + (esi * 2u)) + (((struct o_102c79bb_v17 *)ecx)->f_0 * 2u)) + ((struct o_102c79bb_v17 *)ecx)[1].f_0) + esi) + ((struct o_102c79bb_v17 *)ecx)->f_0) + ((struct o_102c79bb_v17 *)ecx)[1].f_0) + ((struct o_102c79bb_v17 *)ecx)[2].f_0) + esi) + ((struct o_102c79bb_v17 *)ecx)->f_0) + ((struct o_102c79bb_v17 *)ecx)[1].f_0) + ((struct o_102c79bb_v17 *)ecx)[2].f_0) + ((struct o_102c79bb_v17 *)ecx)[3].f_0;
+                t2 = ((((((((((((t1 + esi) + ((struct o_102c79bb_v17 *)ecx)->f_0) + ((struct o_102c79bb_v17 *)ecx)[1].f_0) + ((struct o_102c79bb_v17 *)ecx)[2].f_0) + ((struct o_102c79bb_v17 *)ecx)[3].f_0) + ((struct o_102c79bb_v17 *)ecx)[4].f_0) + esi) + ((struct o_102c79bb_v17 *)ecx)->f_0) + ((struct o_102c79bb_v17 *)ecx)[1].f_0) + ((struct o_102c79bb_v17 *)ecx)[2].f_0) + ((struct o_102c79bb_v17 *)ecx)[3].f_0) + ((struct o_102c79bb_v17 *)ecx)[4].f_0) + ((struct o_102c79bb_v17 *)ecx)[5].f_0;
+                t3 = ((((((((((((((((t2 + esi) + ((struct o_102c79bb_v17 *)ecx)->f_0) + ((struct o_102c79bb_v17 *)ecx)[1].f_0) + ((struct o_102c79bb_v17 *)ecx)[2].f_0) + ((struct o_102c79bb_v17 *)ecx)[3].f_0) + ((struct o_102c79bb_v17 *)ecx)[4].f_0) + ((struct o_102c79bb_v17 *)ecx)[5].f_0) + ((struct o_102c79bb_v17 *)ecx)[6].f_0) + esi) + ((struct o_102c79bb_v17 *)ecx)->f_0) + ((struct o_102c79bb_v17 *)ecx)[1].f_0) + ((struct o_102c79bb_v17 *)ecx)[2].f_0) + ((struct o_102c79bb_v17 *)ecx)[3].f_0) + ((struct o_102c79bb_v17 *)ecx)[4].f_0) + ((struct o_102c79bb_v17 *)ecx)[5].f_0) + ((struct o_102c79bb_v17 *)ecx)[6].f_0) + ((struct o_102c79bb_v17 *)ecx)[7].f_0;
+                t4 = (((((((((esi + ((struct o_102c79bb_v17 *)ecx)->f_0) + ((struct o_102c79bb_v17 *)ecx)[1].f_0) + ((struct o_102c79bb_v17 *)ecx)[2].f_0) + ((struct o_102c79bb_v17 *)ecx)[3].f_0) + ((struct o_102c79bb_v17 *)ecx)[4].f_0) + ((struct o_102c79bb_v17 *)ecx)[5].f_0) + ((struct o_102c79bb_v17 *)ecx)[6].f_0) + ((struct o_102c79bb_v17 *)ecx)[7].f_0) + ((struct o_102c79bb_v17 *)ecx)[8].f_0) + ((struct o_102c79bb_v17 *)ecx)[9].f_0;
+                t5 = ((((((((((((t3 + esi) + ((struct o_102c79bb_v17 *)ecx)->f_0) + ((struct o_102c79bb_v17 *)ecx)[1].f_0) + ((struct o_102c79bb_v17 *)ecx)[2].f_0) + ((struct o_102c79bb_v17 *)ecx)[3].f_0) + ((struct o_102c79bb_v17 *)ecx)[4].f_0) + ((struct o_102c79bb_v17 *)ecx)[5].f_0) + ((struct o_102c79bb_v17 *)ecx)[6].f_0) + ((struct o_102c79bb_v17 *)ecx)[7].f_0) + ((struct o_102c79bb_v17 *)ecx)[8].f_0) + t4) + t4) + ((struct o_102c79bb_v17 *)ecx)[10].f_0;
+                t6 = (((((((((((t4 + t5) + ((struct o_102c79bb_v17 *)ecx)[10].f_0) + ((struct o_102c79bb_v17 *)ecx)[11].f_0) + t4) + ((struct o_102c79bb_v17 *)ecx)[10].f_0) + ((struct o_102c79bb_v17 *)ecx)[11].f_0) + ((struct o_102c79bb_v17 *)ecx)[12].f_0) + t4) + ((struct o_102c79bb_v17 *)ecx)[10].f_0) + ((struct o_102c79bb_v17 *)ecx)[11].f_0) + ((struct o_102c79bb_v17 *)ecx)[12].f_0) + ((struct o_102c79bb_v17 *)ecx)[13].f_0;
+                t7 = ((((((((((((t6 + t4) + ((struct o_102c79bb_v17 *)ecx)[10].f_0) + ((struct o_102c79bb_v17 *)ecx)[11].f_0) + ((struct o_102c79bb_v17 *)ecx)[12].f_0) + ((struct o_102c79bb_v17 *)ecx)[13].f_0) + ((struct o_102c79bb_v17 *)ecx)[14].f_0) + t4) + ((struct o_102c79bb_v17 *)ecx)[10].f_0) + ((struct o_102c79bb_v17 *)ecx)[11].f_0) + ((struct o_102c79bb_v17 *)ecx)[12].f_0) + ((struct o_102c79bb_v17 *)ecx)[13].f_0) + ((struct o_102c79bb_v17 *)ecx)[14].f_0) + ((struct o_102c79bb_v17 *)ecx)[15].f_0;
                 if (eax != 1u)
                 {
                     eax = eax - 1u;
-                    esi = t4 + xi_ld8(XI_PTR(unsigned char *, ecx) + (10)) + xi_ld8(XI_PTR(unsigned char *, ecx) + (11)) + xi_ld8(XI_PTR(unsigned char *, ecx) + (12)) + xi_ld8(XI_PTR(unsigned char *, ecx) + (13)) + xi_ld8(XI_PTR(unsigned char *, ecx) + (14)) + xi_ld8(XI_PTR(unsigned char *, ecx) + (15));
-                    ecx = ecx + 0x10u;
+                    esi = (((((t4 + ((struct o_102c79bb_v17 *)ecx)[10].f_0) + ((struct o_102c79bb_v17 *)ecx)[11].f_0) + ((struct o_102c79bb_v17 *)ecx)[12].f_0) + ((struct o_102c79bb_v17 *)ecx)[13].f_0) + ((struct o_102c79bb_v17 *)ecx)[14].f_0) + ((struct o_102c79bb_v17 *)ecx)[15].f_0;
+                    ecx = (uintptr_t)((((struct o_102c79bb_v17 *)ecx) + (16)));
                     edi = t7;
                     goto L_102c7a0f;
                 }
-                esi = t4 + xi_ld8(XI_PTR(unsigned char *, ecx) + (10)) + xi_ld8(XI_PTR(unsigned char *, ecx) + (11)) + xi_ld8(XI_PTR(unsigned char *, ecx) + (12)) + xi_ld8(XI_PTR(unsigned char *, ecx) + (13)) + xi_ld8(XI_PTR(unsigned char *, ecx) + (14)) + xi_ld8(XI_PTR(unsigned char *, ecx) + (15));
-                ecx = ecx + 0x10u;
+                esi = (((((t4 + ((struct o_102c79bb_v17 *)ecx)[10].f_0) + ((struct o_102c79bb_v17 *)ecx)[11].f_0) + ((struct o_102c79bb_v17 *)ecx)[12].f_0) + ((struct o_102c79bb_v17 *)ecx)[13].f_0) + ((struct o_102c79bb_v17 *)ecx)[14].f_0) + ((struct o_102c79bb_v17 *)ecx)[15].f_0;
+                ecx = (uintptr_t)((((struct o_102c79bb_v17 *)ecx) + (16)));
                 edi = t7;
             }
-            if (edx == 0u) goto L_102c7aa7;
-L_102c7a9c: ;
+            if (edx == 0u)
+            {
+                goto L_102c7aa7;
+            }
+        L_102c7a9c:;
             if (edx != 1u)
             {
                 edx = edx - 1u;
-                edi = edi + esi + xi_ld8(XI_PTR(unsigned char *, ecx) + (0));
-                esi = esi + xi_ld8(XI_PTR(unsigned char *, ecx) + (0));
-                ecx = ecx + 1u;
+                edi = (edi + esi) + ((struct o_102c79bb_v17 *)ecx)->f_0;
+                esi = esi + ((struct o_102c79bb_v17 *)ecx)->f_0;
+                ecx = (uintptr_t)((((struct o_102c79bb_v17 *)ecx) + (1)));
                 goto L_102c7a9c;
             }
-            edi = edi + esi + xi_ld8(XI_PTR(unsigned char *, ecx) + (0));
-            esi = esi + xi_ld8(XI_PTR(unsigned char *, ecx) + (0));
-            ecx = ecx + 1u;
-L_102c7aa7: ;
+            edi = (edi + esi) + ((struct o_102c79bb_v17 *)ecx)->f_0;
+            esi = esi + ((struct o_102c79bb_v17 *)ecx)->f_0;
+            ecx = (uintptr_t)((((struct o_102c79bb_v17 *)ecx) + (1)));
+        L_102c7aa7:;
             t8 = xi_divu(esi, 0xfff1u);
             t9 = xi_modu(esi, 0xfff1u);
             t10 = xi_divu(edi, 0xfff1u);
@@ -94,7 +96,7 @@ L_102c7aa7: ;
             esi = t9;
             edi = t11;
         }
-        eax = edi << 0x10u | esi;
+        eax = (edi << 0x10u) | esi;
     }
     else
     {
@@ -103,3 +105,6 @@ L_102c7aa7: ;
     return eax;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define adler32(a0, a1, a2, a3) adler32((a0), (struct x_KzFQuat *)(uintptr_t)(a1), (a3))

@@ -1,18 +1,18 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100b9100 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100b9100.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "XiEvent_CodeSetOwnRenderFlags3_100b9100.h"
 
-void XiEvent_CodeSetOwnRenderFlags3(struct o_100b9100_0 *param_1)
+void XiEvent_CodeSetOwnRenderFlags3(uint32_t param_1)
 {
-    uintptr_t puVar1;
-    if (g_10480af0[(int32_t)((uint32_t)param_1->f_2)] != 0)
-    {
-        puVar1 = g_10480af0[(int32_t)((uint32_t)param_1->f_2)] + 300;
-        *((uintptr_t *)puVar1) = (uint32_t)((uint32_t)(*((uintptr_t *)puVar1)) | 1);
-    }
-    param_1->f_256 = (uint16_t)(((int16_t)param_1->f_256) + 1);
-    return;
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
+    uint32_t puVar1;
+    if (xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + 4u * (uint32_t)(xi_ld16(XI_PTR(unsigned char *, param_1) + (2))))) != 0) {
+        puVar1 = (uint32_t)(xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + 4u * (uint32_t)(xi_ld16(XI_PTR(unsigned char *, param_1) + (2))))) + 300);
+        xi_st32(XI_PTR(unsigned char *, puVar1) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, puVar1) + (0)) | 1));
+      }
+      xi_st16(XI_PTR(unsigned char *, param_1) + (598), (uint16_t)((int16_t)xi_ld16(XI_PTR(unsigned char *, param_1) + (598)) + 1));
+      return;
+/* COW_LIFTED END */
 }
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define XiEvent_CodeSetOwnRenderFlags3(a0) XiEvent_CodeSetOwnRenderFlags3((struct o_100b9100_0 *)(uintptr_t)(a0))

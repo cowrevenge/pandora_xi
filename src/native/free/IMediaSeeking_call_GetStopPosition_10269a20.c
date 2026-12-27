@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "IMediaSeeking_call_GetStopPosition_10269a20.h"
 
-void IMediaSeeking_call_GetStopPosition(void *self, struct o_10061240_v22 **arg1, uint32_t in_edx)
+void IMediaSeeking_call_GetStopPosition(void *self, struct o_102684d0_v17 **arg1, uint32_t in_edx)
 {
     XI_CALL((uintptr_t)(*arg1)->f_4c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)(*arg1), (uintptr_t)self, (uintptr_t)in_edx);
     return;
@@ -10,4 +10,4 @@ void IMediaSeeking_call_GetStopPosition(void *self, struct o_10061240_v22 **arg1
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define IMediaSeeking_call_GetStopPosition(a0, a1, a2) IMediaSeeking_call_GetStopPosition((void *)(uintptr_t)(a0), (struct o_10061240_v22 **)(uintptr_t)(a1), (a2))
+#define IMediaSeeking_call_GetStopPosition(a0, a1, a2) IMediaSeeking_call_GetStopPosition((void *)(uintptr_t)(a0), (struct o_102684d0_v17 **)(uintptr_t)(a1), (a2))

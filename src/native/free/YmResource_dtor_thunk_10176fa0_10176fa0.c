@@ -1,13 +1,17 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10176fa0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10176fa0 */
+#define XI_TYPED
 #include "YmResource_dtor_thunk_10176fa0_10176fa0.h"
 #include "YmScheduler_dtor_10071de0.h"
 
-void YmResource_dtor_thunk_10176fa0(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src)
+void YmResource_dtor_thunk_10176fa0(struct o_10071a40_0 *self, uintptr_t in_eax, uintptr_t in_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_edx = 0u;
-xi_st32(self + (0), (uint32_t)(0x103366c4u));
-    YmScheduler_dtor((unsigned char *)(uintptr_t)(uintptr_t)(self), in_eax, in_edx, pnx_esp, &pnx_callee_edx); return;
+    XI_ENTER
+    uintptr_t pnx_callee_edx = 0u;
+    self->f_0 = (struct o_n7079 *)c_103366c4;
+    (XI_AT(0) YmScheduler_dtor(self, in_eax, in_edx, &pnx_callee_edx));
+    return;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YmResource_dtor_thunk_10176fa0(a0, a1, a2, a3) (XI_SP(a3) YmResource_dtor_thunk_10176fa0((struct o_10071a40_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2)))

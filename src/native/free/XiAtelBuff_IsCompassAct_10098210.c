@@ -1,107 +1,155 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10098210.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10098210 */
+#define XI_TYPED
 #include "XiAtelBuff_IsCompassAct_10098210.h"
 #include "XiAtelBuff_fn_10098180_10098180.h"
 
-uint32_t XiAtelBuff_IsCompassAct(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t XiAtelBuff_IsCompassAct(struct o_10098210_0 *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uintptr_t pnx_callee_eax = 0u;
+    uint32_t eax;
     uint32_t ebx;
-    uint32_t ecx;
+    uintptr_t ecx;
     uint32_t edx;
     uint32_t esi;
     uint32_t t1;
-    uint32_t t2;
-    if (xi_ld8(self + (238)) == 0u)
+    struct o_10098210_5 *t2;
+    if (self->f_ee == 0u)
     {
-        eax = (in_eax & 0xffffff00u) | xi_ld8(self + (238));
+        eax = (in_eax & 0xffffff00u) | self->f_ee;
         goto L_10098237;
     }
-    eax = (in_eax & 0xffffff00u) | xi_ld8(self + (238));
-    if ((uint8_t)eax == 1u) goto L_10098237;
-    if ((uint8_t)eax == 2u) goto L_10098237;
-    if ((uint8_t)eax == 6u) goto L_10098237;
-    if ((uint8_t)eax == 7u) goto L_10098237;
-    if ((uint8_t)eax == 8u) goto L_10098237;
-    return eax & 0xffffff00u;
-L_10098237: ;
-    if ((xi_ld32(self + (288)) & 0x4000u) == 0u)
+    eax = (in_eax & 0xffffff00u) | self->f_ee;
+    if (((uint8_t)eax) == 1u)
     {
-        esi = xi_ld32(self + (288));
+        goto L_10098237;
+    }
+    if (((uint8_t)eax) == 2u)
+    {
+        goto L_10098237;
+    }
+    if (((uint8_t)eax) == 6u)
+    {
+        goto L_10098237;
+    }
+    if (((uint8_t)eax) == 7u)
+    {
+        goto L_10098237;
+    }
+    if (((uint8_t)eax) == 8u)
+    {
+        goto L_10098237;
+    }
+    return eax & 0xffffff00u;
+L_10098237:;
+    if ((self->f_120 & 0x4000u) == 0u)
+    {
+        esi = self->f_120;
         goto L_1009824c;
     }
-L_10098245: ;
+L_10098245:;
     return eax & 0xffffff00u;
-L_1009824c: ;
-    if ((esi & 0x8000u) == 0u) goto L_1009825b;
+L_1009824c:;
+    if ((esi & 0x8000u) == 0u)
+    {
+        goto L_1009825b;
+    }
     return eax & 0xffffff00u;
-L_1009825b: ;
-    if ((esi & 0x40000u) == 0u) goto L_1009826a;
+L_1009825b:;
+    if ((esi & 0x40000u) == 0u)
+    {
+        goto L_1009826a;
+    }
     return eax & 0xffffff00u;
-L_1009826a: ;
-    if ((xi_ld8(self + (296)) & 0x40u) == 0u)
+L_1009826a:;
+    if ((self->f_128 & 0x40u) == 0u)
     {
         edx = in_edx;
         goto L_10098292;
     }
-    if ((uint8_t)arg1 == 0u) goto L_10098245;
-    if (xi_ld8(self + (511)) < 2u)
+    if (((uint8_t)arg1) == 0u)
     {
-        edx = (in_edx & 0xffffff00u) | xi_ld8(self + (511));
+        goto L_10098245;
+    }
+    if (self->f_1ff < 2u)
+    {
+        edx = (in_edx & 0xffffff00u) | self->f_1ff;
         goto L_10098292;
     }
-    edx = (in_edx & 0xffffff00u) | xi_ld8(self + (511));
-    if ((uint8_t)edx > 0x63u) goto L_10098292;
+    edx = (in_edx & 0xffffff00u) | self->f_1ff;
+    if (((uint8_t)edx) > 0x63u)
+    {
+        goto L_10098292;
+    }
     return eax & 0xffffff00u;
-L_10098292: ;
-    if (!(esi >> 7u & 1u))
+L_10098292:;
+    if (!((esi >> 7u) & 1u))
     {
         ebx = esi >> 7u;
         goto L_100982b5;
     }
     ebx = esi >> 7u;
-    if ((XI_GLOBAL(uint8_t, 0x104807f5u)) == 0u) goto L_100982b5;
-    edx = (edx & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x104807f5u));
-    if ((esi & 0x20000u) == 0u) goto L_100982d1;
-    return eax & 0xffffff00u;
-L_100982b5: ;
-    if ((int8_t)xi_ld32(self + (304)) >= 0)
+    if (g_104807f5.f_0_1 == 0u)
     {
-        edx = xi_ld32(self + (304));
+        goto L_100982b5;
+    }
+    edx = (edx & 0xffffff00u) | g_104807f5.f_0_1;
+    if ((esi & 0x20000u) == 0u)
+    {
+        goto L_100982d1;
+    }
+    return eax & 0xffffff00u;
+L_100982b5:;
+    if (((int8_t)self->f_130) >= 0)
+    {
+        edx = self->f_130;
         goto L_100982c6;
     }
     return eax & 0xffffff00u;
-L_100982c6: ;
-    if ((int8_t)(edx >> 8u) >= 0) goto L_100982d1;
-    return eax & 0xffffff00u;
-L_100982d1: ;
-    if ((uint8_t)eax == 2u) goto L_100982d9;
-    if ((uint8_t)eax != 7u)
+L_100982c6:;
+    if (((int8_t)(edx >> 8u)) >= 0)
     {
-    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
+        goto L_100982d1;
+    }
+    return eax & 0xffffff00u;
+L_100982d1:;
+    if (((uint8_t)eax) == 2u)
+    {
+        goto L_100982d9;
+    }
+    if (((uint8_t)eax) != 7u)
+    {
+        ecx = (uintptr_t)self;
         goto L_100982e9;
     }
-L_100982d9: ;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (uint32_t)(uintptr_t)((XiAtelBuff_fn_10098180((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), &pnx_callee_eax), pnx_callee_eax));
-    t2 = (*out_ecx);
-    if ((uint8_t)t1 == 0u)
+L_100982d9:;
+    t1 = (XiAtelBuff_fn_10098180((struct o_10098180_0 *)self, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+    t2 = ((struct o_10098210_5 *)(*out_ecx));
+    if (((uint8_t)t1) == 0u)
     {
-        ecx = t2;
+        ecx = (uintptr_t)t2;
         goto L_100982e9;
     }
     eax = t1;
     return eax & 0xffffff00u;
-L_100982e9: ;
-    if (!(xi_ld32(XI_PTR(unsigned char *, ecx) + (292)) >> 0xcu & 1u)) goto L_1009830c;
-    eax = xi_ld32(XI_PTR(unsigned char *, ecx) + (292)) >> 0xcu;
-    if (ebx & 1u) goto L_1009830c;
-    if (esi >> 8u & 1u) goto L_1009830c;
+L_100982e9:;
+    if (!((((struct o_10098210_v37 *)ecx)->f_124 >> 0xcu) & 1u))
+    {
+        goto L_1009830c;
+    }
+    eax = ((struct o_10098210_v37 *)ecx)->f_124 >> 0xcu;
+    if (ebx & 1u)
+    {
+        goto L_1009830c;
+    }
+    if ((esi >> 8u) & 1u)
+    {
+        goto L_1009830c;
+    }
     return eax & 0xffffff00u;
-L_1009830c: ;
-    return (xi_ld32(XI_PTR(unsigned char *, ecx) + (304)) >> 0x15u & 0xffffff00u) | (~(uint8_t)(xi_ld32(XI_PTR(unsigned char *, ecx) + (304)) >> 0x15u) & 1u);
+L_1009830c:;
+    return ((((struct o_10098210_v37 *)ecx)->f_130 >> 0x15u) & 0xffffff00u) | ((~((uint8_t)(((struct o_10098210_v37 *)ecx)->f_130 >> 0x15u))) & 1u);
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiAtelBuff_IsCompassAct(a0, a1, a2, a3, a4, a5, a6) XiAtelBuff_IsCompassAct((struct o_10098210_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))

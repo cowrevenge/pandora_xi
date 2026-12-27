@@ -1,76 +1,84 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1012c5c0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1012c5c0 */
+#define XI_TYPED
 #include "EventTimerMenuSubA_OnInitialUpdatePrimitive_1012c5c0.h"
 #include "CTkMenuCtrlData_DisableDrawButton_101192b0.h"
-#include "get_font_by_index_101c8c30.h"
 
-void EventTimerMenuSubA_OnInitialUpdatePrimitive(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: get_font_by_index */
+#ifdef XI_JUDGE32
+#include "get_font_by_index_101c8c30.h"
+#define get_font_by_index(a0, a1) (get_font_by_index)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1))
+#else
+extern void get_font_by_index(uintptr_t, uintptr_t *);
+#endif
+void EventTimerMenuSubA_OnInitialUpdatePrimitive(struct o_1012c5c0_0 *self, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t eax;
     uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
-    uint32_t esi;
-    uint32_t t1;
+    uintptr_t edi;
+    uintptr_t edx;
+    uintptr_t esi;
+    void *t1;
     uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
+    uintptr_t t3;
+    uint32_t **t4;
     uint32_t t5;
-    uint32_t t6;
+    uintptr_t t6;
     uint32_t t7;
     uint32_t t8;
-    uint32_t t9;
+    uintptr_t t9;
     *out_edx = in_edx;
-    t1 = xi_ld32(self + (8));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (CTkMenuCtrlData_DisableDrawButton(XI_CAST(unsigned char *, t1), 1u, 0u, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx)), 0u);
-    t2 = (*out_ecx);
+    t1 = self->f_8;
+    ((XI_AT(-12) CTkMenuCtrlData_DisableDrawButton(t1, 1u, 0u, edx, out_edx)), 0u);
+    t2 = (uint32_t)(*out_ecx);
     t3 = (*out_edx);
-    if (xi_ld32(self + (36)) != 0u)
+    if (self->f_24 != 0u)
     {
-        eax = xi_ld32(self + (36));
+        eax = self->f_24;
         edx = t3;
     }
     else
     {
         ecx = t2;
         edx = t3;
-        esi = 0x103333c0u;
-    edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x24u);
-L_1012c5df: ;
+        esi = (uintptr_t)(&g_103333c0);
+        edi = (uintptr_t)(&self->f_24);
+    L_1012c5df:;
         *out_ecx = ecx;
         *out_edx = edx;
-        pnx_esp = pnx_sp0_src - 0x8u;
-        t4 = (get_font_by_index(4u, &pnx_callee_eax), pnx_callee_eax);
-        t5 = (*out_ecx);
+        t4 = (get_font_by_index(4u, &pnx_callee_eax), ((uint32_t **)pnx_callee_eax));
+        t5 = (uint32_t)(*out_ecx);
         t6 = (*out_edx);
-        if (t4 == 0u)
+        if (t4 == 0)
         {
-            eax = t4;
+            eax = (uintptr_t)t4;
             ecx = t5;
             edx = t6;
         }
         else
         {
-            eax = t4;
-            t7 = xi_ld32(XI_PTR(unsigned char *, xi_ld16(XI_PTR(unsigned char *, esi) + (0)) * 4u + xi_ld32(XI_PTR(unsigned char *, eax) + (0))));
-            t8 = xi_ld16(XI_PTR(unsigned char *, esi) + (0));
-            t9 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
-            xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(t7));
+            eax = (uintptr_t)t4;
+            t7 = (*((uint32_t **)eax))[*((uint16_t *)esi)];
+            t8 = *((uint16_t *)esi);
+            t9 = (uintptr_t)(*((uint32_t **)eax));
+            *((uint32_t *)edi) = t7;
             eax = t7;
             ecx = t8;
             edx = t9;
         }
-        if ((int32_t)(esi + 2u) < (int32_t)0x103333c4u)
+        if ((uintptr_t)(((uint16_t *)esi) + (1)) < (uintptr_t)(&g_103333c4))
         {
-            esi = esi + 2u;
-            edi = edi + 4u;
+            esi = (uintptr_t)(((uint16_t *)esi) + (1));
+            edi = (uintptr_t)(((uint32_t *)edi) + (1));
             goto L_1012c5df;
         }
     }
     *out_edx = edx;
     return;
 }
+
+#undef get_font_by_index
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define EventTimerMenuSubA_OnInitialUpdatePrimitive(a0, a1, a2, a3, a4) (XI_SP(a2) EventTimerMenuSubA_OnInitialUpdatePrimitive((struct o_1012c5c0_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

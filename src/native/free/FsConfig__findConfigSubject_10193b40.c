@@ -1,32 +1,49 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10193b40.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10193b40 */
+#define XI_TYPED
 #include "FsConfig__findConfigSubject_10193b40.h"
 
-void FsConfig__findConfigSubject(uint32_t pnx_entry, unsigned char *self, uint32_t in_esi, uint32_t machine_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_esi)
+void FsConfig__findConfigSubject(uint32_t pnx_entry, struct o_10193b40_1 *self, uint32_t in_esi, struct o_10193b40_1 *machine_esi, uintptr_t *out_ecx, uintptr_t *out_esi)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
-uint32_t ecx;
-    uint32_t t1;
-    ;
+    XI_ENTER
+#ifdef XI_STACK
+#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#else
+    uint32_t l_4;
+#endif
+    uintptr_t ecx;
+    uint32_t **t1;
     switch (pnx_entry)
     {
-    case 0x10193b50u: ecx = (*out_ecx); self = XI_CAST(unsigned char *, machine_esi); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10193b50;
-    case 0x10193b5du: ecx = (*out_ecx); in_esi = xi_ld32(pnx_sp0 + (-4)); *out_esi = xi_ld32(pnx_sp0 + (-4)); goto E_10193b5d;
-    default: break;
+        case 1:
+            ecx = (uintptr_t)((uint32_t **)(*out_ecx));
+            self = machine_esi;
+            in_esi = l_4;
+            *out_esi = l_4;
+            goto E_10193b50;
+        case 2:
+            ecx = (uintptr_t)((uint32_t **)(*out_ecx));
+            in_esi = l_4;
+            *out_esi = l_4;
+            goto E_10193b5d;
+        default:
+            break;
     }
-E_10193b40:
-    t1 = xi_ld32(self + (4));
-    xi_st32(self + (0), (uint32_t)(0x10336a00u));
-    if (t1 != 0u)
+E_10193b40:;
+    t1 = self->f_4;
+    self->f_0 = (uintptr_t)c_10336a00;
+    if (t1 != 0)
     {
-        ecx = t1;
-E_10193b50:
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ecx) + (0))) + (0))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 1u);
-        xi_st32(self + (4), (uint32_t)(0u));
+        ecx = (uintptr_t)t1;
+    E_10193b50:;
+        XI_CALL_AT(-4, (uintptr_t)(*(*((uint32_t **)ecx))), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((uint32_t **)ecx), (uintptr_t)1u);
+        self->f_4 = 0;
     }
-E_10193b5d:
+E_10193b5d:;
     *out_esi = in_esi;
     return;
 }
+
+#undef l_4
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsConfig__findConfigSubject(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a4) FsConfig__findConfigSubject(((a0) == 0x10193b50u ? 1u : (a0) == 0x10193b5du ? 2u : 0u), (struct o_10193b40_1 *)(uintptr_t)(a1), (a2), (struct o_10193b40_1 *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

@@ -19,10 +19,10 @@ extern uintptr_t Event_Wait(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
 uint32_t FsFileQueue_cancelNextEvent(struct o_101a1210_0 *self, uint32_t in_edx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
-    uint32_t eax;
+    uintptr_t eax;
     uintptr_t edx;
     uintptr_t t1;
-    struct o_101a0f30_v5 *t2;
+    struct o_101a0950_1 *t2;
     uint32_t t3;
     Event_Wait((uintptr_t)self->f_1c, 0xffffffffu, &pnx_callee_eax, out_edx);
     t1 = (*out_edx);
@@ -44,8 +44,11 @@ uint32_t FsFileQueue_cancelNextEvent(struct o_101a1210_0 *self, uint32_t in_edx,
 L_101a123e:;
     t3 = ((uint32_t)TextInputFiles_ReleaseSemaphoreAt4((uintptr_t)self->f_1c, eax));
     return 0xffffffffu;
-    return eax;
+    return (uint32_t)eax;
 }
+
+#undef TextInputFiles_ReleaseSemaphoreAt4
+#undef Event_Wait
 
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define FsFileQueue_cancelNextEvent(a0, a1, a2, a3) FsFileQueue_cancelNextEvent((struct o_101a1210_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3))

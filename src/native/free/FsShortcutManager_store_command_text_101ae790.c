@@ -16,5 +16,7 @@ void FsShortcutManager_store_command_text(uintptr_t arg1, uintptr_t *out_ecx, ui
     return;
 }
 
+#undef fn_10312090
+
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define FsShortcutManager_store_command_text(a0, a1, a2) FsShortcutManager_store_command_text((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

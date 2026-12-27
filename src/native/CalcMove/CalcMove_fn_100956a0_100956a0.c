@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CalcMove_fn_100956a0_100956a0.h"
 
-uintptr_t CalcMove_fn_100956a0(struct o_10084370_v0 *self, uintptr_t arg)
+uintptr_t CalcMove_fn_100956a0(struct o_10095680_0 *self, uintptr_t arg)
 {
     uintptr_t value = arg;
     if (value == 0xFFu)
@@ -14,4 +14,4 @@ uintptr_t CalcMove_fn_100956a0(struct o_10084370_v0 *self, uintptr_t arg)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CalcMove_fn_100956a0(a0, a1) ((uint32_t)(uintptr_t)CalcMove_fn_100956a0((struct o_10084370_v0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1)))
+#define CalcMove_fn_100956a0(a0, a1) ((uint32_t)(uintptr_t)CalcMove_fn_100956a0((struct o_10095680_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1)))

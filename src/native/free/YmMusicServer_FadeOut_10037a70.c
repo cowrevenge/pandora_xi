@@ -3,7 +3,7 @@
 #include "YmMusicServer_FadeOut_10037a70.h"
 #include "SqsMusicVolumeFadeOut_102467c0.h"
 
-void YmMusicServer_FadeOut(struct o_10036c10_1 *arg1)
+void YmMusicServer_FadeOut(uint32_t arg1)
 {
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
@@ -21,4 +21,4 @@ void YmMusicServer_FadeOut(struct o_10036c10_1 *arg1)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmMusicServer_FadeOut(a0, a1) YmMusicServer_FadeOut((struct o_10036c10_1 *)(uintptr_t)(a0))
+#define YmMusicServer_FadeOut(a0, a1) YmMusicServer_FadeOut((a0))

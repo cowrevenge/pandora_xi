@@ -15,17 +15,17 @@ uint32_t EncodePremult(struct x_KzFQuat *self, struct x_KzFQuat *in_eax, double 
     ecx = (uintptr_t)self;
     edx = 0x10u;
 L_102f227d:;
-    d1 = xi_fr(pnx_fcw, ((double)((struct o_102f2279_v1 *)eax)->f_c) * ((double)((struct o_102f2279_v1 *)eax)->f_0));
+    d1 = xi_fr(pnx_fcw, ((double)((struct o_10056850_v7 *)eax)->f_c) * ((double)((struct o_10056850_v7 *)eax)->f_0));
     ((struct o_102f2279_v3 *)ecx)->f_0 = (float)((float)d1);
-    d2 = xi_fr(pnx_fcw, ((double)((struct o_102f2279_v1 *)eax)->f_4) * ((double)((struct o_102f2279_v1 *)eax)->f_c));
+    d2 = xi_fr(pnx_fcw, ((double)((struct o_10056850_v7 *)eax)->f_4) * ((double)((struct o_10056850_v7 *)eax)->f_c));
     ((struct o_102f2279_v3 *)ecx)->f_4 = (float)((float)d2);
-    d3 = xi_fr(pnx_fcw, ((double)((struct o_102f2279_v1 *)eax)->f_8) * ((double)((struct o_102f2279_v1 *)eax)->f_c));
+    d3 = xi_fr(pnx_fcw, ((double)((struct o_10056850_v7 *)eax)->f_8) * ((double)((struct o_10056850_v7 *)eax)->f_c));
     ((struct o_102f2279_v3 *)ecx)->f_8 = (float)((float)d3);
-    t4 = *(uint32_t *)&((struct o_102f2279_v1 *)eax)->f_c;
+    t4 = *(uint32_t *)&((struct o_10056850_v7 *)eax)->f_c;
     ((struct o_102f2279_v3 *)ecx)->f_c = t4;
     if (edx != 1u)
     {
-        eax = (uintptr_t)((((struct o_102f2279_v1 *)eax) + (1)));
+        eax = (uintptr_t)((((struct o_10056850_v7 *)eax) + (1)));
         ecx = (uintptr_t)((((struct o_102f2279_v3 *)ecx) + (1)));
         edx = edx - 1u;
         goto L_102f227d;

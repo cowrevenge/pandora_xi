@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "perror_fragment_wrapper_b_shared_step_1026db61.h"
 
-uint32_t perror_fragment_wrapper_b_shared_step(struct o_10065dc0_0 *arg1, uint32_t arg2)
+uint32_t perror_fragment_wrapper_b_shared_step(struct o_100f9220_1 *arg1, uint32_t arg2)
 {
     uint32_t eax;
     if (arg1 != 0)
@@ -25,4 +25,4 @@ uint32_t perror_fragment_wrapper_b_shared_step(struct o_10065dc0_0 *arg1, uint32
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define perror_fragment_wrapper_b_shared_step(a0, a1) perror_fragment_wrapper_b_shared_step((struct o_10065dc0_0 *)(uintptr_t)(a0), (a1))
+#define perror_fragment_wrapper_b_shared_step(a0, a1) perror_fragment_wrapper_b_shared_step((struct o_100f9220_1 *)(uintptr_t)(a0), (a1))

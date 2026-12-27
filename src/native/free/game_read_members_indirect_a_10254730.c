@@ -1,13 +1,12 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10254730.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10254730 */
+#define XI_TYPED
 #include "game_read_members_indirect_a_10254730.h"
 
-void game_read_members_indirect_a(uint32_t param_1, uint32_t param_2, uint32_t *out_eax)
+void game_read_members_indirect_a(struct o_10254730_0 *param_1, uint32_t param_2, uintptr_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *out_eax = (uint32_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (36)) + param_2 * 8))); return;
-/* COW_LIFTED END */
+    *out_eax = param_1->f_24->a_0[(int32_t)param_2].f_0;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define game_read_members_indirect_a(a0, a1, a2) game_read_members_indirect_a((struct o_10254730_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2))

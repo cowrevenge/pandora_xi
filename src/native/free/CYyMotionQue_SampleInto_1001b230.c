@@ -1,39 +1,37 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1001b230.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1001b230 */
+#define XI_TYPED
 #include "CYyMotionQue_SampleInto_1001b230.h"
 
-void CYyMotionQue_SampleInto(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
+void CYyMotionQue_SampleInto(struct o_1001b230_0 *self, uint32_t arg1, uintptr_t arg2, uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-double d3;
+    XI_ENTER
+    double d3;
     double d6;
-    uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
-    uint32_t esi;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t4;
-    uint32_t t5;
-    t1 = xi_ld32(self + (4));
-    xi_st32(self + (12), (uint32_t)(0u));
-    if (t1 != 0u)
+    struct o_1001b230_v5 *eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uintptr_t esi;
+    struct o_1001b230_v0 *t1;
+    uintptr_t t2;
+    struct o_1001b230_v8 *t4;
+    uintptr_t t5;
+    t1 = self->f_4;
+    *(uint32_t *)&self->f_c = 0u;
+    if (t1 != 0)
     {
-        esi = t1;
+        esi = (uintptr_t)t1;
         ecx = 0u;
         edx = in_edx;
-L_1001b24a: ;
-        if (xi_ld32(XI_PTR(unsigned char *, esi) + (4)) != 0u)
+    L_1001b24a:;
+        if (((struct o_1001b230_v3 *)esi)->f_4 != 0)
         {
-            eax = xi_ld32(XI_PTR(unsigned char *, esi) + (4));
-            d3 = (double)xi_ldf32(XI_PTR(unsigned char *, eax) + (16));
-            if (d3 != (double)(XI_GLOBAL(float, 0x1032961cu)))
+            eax = ((struct o_1001b230_v3 *)esi)->f_4;
+            d3 = (double)eax->f_10;
+            if (d3 != ((double)g_1032961c))
             {
-                *out_edx = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
-                t4 = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-                pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t4) + (56))), 0x10u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self + 0x10u)), (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(ecx));
+                *out_edx = (uintptr_t)((struct o_1001b230_v3 *)esi)->f_0;
+                t4 = ((struct o_1001b230_v3 *)esi)->f_0;
+                XI_CALL_AT(0, (uintptr_t)t4->f_38, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 5u, (uintptr_t)((struct o_1001b230_v3 *)esi), (uintptr_t)arg1, (uintptr_t)(&self->p_10), (uintptr_t)arg2, (uintptr_t)ecx);
                 t5 = (*out_edx);
                 edx = t5;
             }
@@ -41,22 +39,24 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         else
         {
             *out_edx = edx;
-            pnx_esp = pnx_sp0_src - 0x10u;
-            pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, esi) + (0))) + (56))), 0x10u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(esi), (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self + 0x10u)), (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(ecx));
+            XI_CALL_AT(-16, (uintptr_t)((struct o_1001b230_v3 *)esi)->f_0->f_38, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 5u, (uintptr_t)((struct o_1001b230_v3 *)esi), (uintptr_t)arg1, (uintptr_t)(&self->p_10), (uintptr_t)arg2, (uintptr_t)ecx);
             t2 = (*out_edx);
             edx = t2;
         }
         if (arg1 != 0u)
         {
-            d6 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) - (double)xi_ldf32(XI_PTR(unsigned char *, esi) + (16))) * (double)xi_ldf32(self + (12))) + xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, esi) + (28)) * (double)xi_ldf32(XI_PTR(unsigned char *, esi) + (16))));
-            xi_stf32(self + (12), (float)((float)d6));
+            d6 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)g_1032961c) - ((double)((struct o_1001b230_v3 *)esi)->f_10)) * ((double)self->f_c)) + xi_fr(pnx_fcw, ((double)((struct o_1001b230_v3 *)esi)->f_1c) * ((double)((struct o_1001b230_v3 *)esi)->f_10)));
+            self->f_c = (float)((float)d6);
         }
-        if (xi_ld32(XI_PTR(unsigned char *, esi) + (4)) != 0u)
+        if (((struct o_1001b230_v3 *)esi)->f_4 != 0)
         {
-            ecx = esi;
-            esi = xi_ld32(XI_PTR(unsigned char *, esi) + (4));
+            ecx = (uintptr_t)((struct o_1001b230_v3 *)esi);
+            esi = (uintptr_t)((struct o_1001b230_v3 *)esi)->f_4;
             goto L_1001b24a;
         }
     }
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CYyMotionQue_SampleInto(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a4) CYyMotionQue_SampleInto((struct o_1001b230_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (a3), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a8)))

@@ -7,7 +7,7 @@ void camera_manager_set_current_camera(struct o_100150c0_0 *param_1, uintptr_t *
     *out_ecx = g_104568fc;
     *out_eax = (uintptr_t)param_1;
     *out_eax = (uintptr_t)param_1;
-    ((struct o_10014d20_v0 *)g_104568fc)->f_50 = (struct o_n4665 *)param_1;
+    ((struct o_10014cf0_v5 *)g_104568fc)->f_50 = (struct o_n7622 *)param_1;
     return;
 }
 

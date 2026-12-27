@@ -51,5 +51,7 @@ L_10203496:;
     return eax;
 }
 
+#undef YkWndPartyList_fn_102033c0
+
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define YkWindows_GetSelectedActer(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)YkWindows_GetSelectedActer((uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

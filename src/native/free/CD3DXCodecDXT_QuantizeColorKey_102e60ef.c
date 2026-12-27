@@ -13,7 +13,7 @@ void CD3DXCodecDXT_QuantizeColorKey(struct o_102e60ef_0 *self, double *pnx_st, u
     double d7;
     double d8;
     double d9;
-    uint32_t eax;
+    uintptr_t eax;
     double x0;
     if (self->f_4 == 0x32545844u)
     {

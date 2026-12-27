@@ -1,22 +1,17 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100182e0 */
 #define XI_TYPED
 #include "XiErrDispose_100182e0.h"
-
-/* not converted yet: ErrorReport_ReportAndHandleError */
-#ifdef XI_JUDGE32
 #include "ErrorReport_ReportAndHandleError_10018310.h"
-#define ErrorReport_ReportAndHandleError(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11, a12, a13, a14) (ErrorReport_ReportAndHandleError)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14))
-#else
-extern void ErrorReport_ReportAndHandleError(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
-#endif
-void XiErrDispose(uintptr_t param_1, uintptr_t in_ebp, struct o_100182e0_2 *in_ebx, struct o_100182e0_3 *in_edi, struct o_100182e0_4 *in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+
+void XiErrDispose(uintptr_t param_1, uintptr_t in_ebp, uint32_t in_ebx, uintptr_t in_edi, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_esi = 0u;
     *out_eax = param_1;
-    (ErrorReport_ReportAndHandleError(0x0u, 0u, (*out_eax), 0u, 0u, in_ebp, (uintptr_t)in_ebx, (uintptr_t)in_edi, (*out_edx), (uintptr_t)in_esi, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
+    ((XI_AT(-16) ErrorReport_ReportAndHandleError(0u, 0u, (uintptr_t *)(*out_eax), 0u, 0u, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi)), (*out_eax));
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiErrDispose(a0, a1, a2, a3, a4, a5, a6, a7, a8) XiErrDispose((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (struct o_100182e0_2 *)(uintptr_t)(a2), (struct o_100182e0_3 *)(uintptr_t)(a3), (struct o_100182e0_4 *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))
+#define XiErrDispose(a0, a1, a2, a3, a4, a5, a6, a7, a8) (XI_SP(a5) XiErrDispose((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

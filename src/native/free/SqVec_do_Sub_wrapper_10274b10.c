@@ -1,13 +1,12 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10274b10.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10274b10 */
+#define XI_TYPED
 #include "SqVec_do_Sub_wrapper_10274b10.h"
 #include "SqVec_Sub_wrapper_10274b80.h"
 
-uint32_t SqVec_do_Sub_wrapper(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t in_fswx, uint32_t pnx_sp0_src, float arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
+uint32_t SqVec_do_Sub_wrapper(struct o_1001e7d0_1 *arg1, struct o_1001e7d0_1 *arg2, uint32_t in_eax, uint32_t in_edx, uint32_t in_fswx, float arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-double d1;
+    XI_ENTER
+    double d1;
     double d2;
     double d3;
     double d4;
@@ -19,46 +18,48 @@ double d1;
     uint32_t t6;
     uint32_t t7;
     d1 = (double)arg_0xc;
-    if (!(d1 < (XI_GLOBAL(double, 0x10340b18u)))) goto L_10274b5a;
-    eax = (in_eax & 0xffff0000u) | (uint16_t)xi_fsw(d1, (XI_GLOBAL(double, 0x10340b18u)), (*pnx_top), 0u, in_fswx);
-    if ((double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (0)) == (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (0)))
+    if (!(d1 < g_10340b18))
     {
-        eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw((double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (0)), (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (0)), (*pnx_top), 0u, in_fswx);
+        goto L_10274b5a;
+    }
+    eax = (in_eax & 0xffff0000u) | ((uint16_t)xi_fsw(d1, g_10340b18, (*pnx_top), 0u, in_fswx));
+    if (((double)arg1->f_0) == ((double)arg2->f_0))
+    {
+        eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw((double)arg1->f_0, (double)arg2->f_0, (*pnx_top), 0u, in_fswx));
         goto L_10274b37;
     }
-    eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw((double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (0)), (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (0)), (*pnx_top), 0u, in_fswx);
-    *out_edx = arg2;
+    eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw((double)arg1->f_0, (double)arg2->f_0, (*pnx_top), 0u, in_fswx));
+    *out_edx = (uintptr_t)arg2;
     return eax & 0xffffff00u;
-L_10274b37: ;
-    d2 = (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (4));
-    d3 = (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (4));
+L_10274b37:;
+    d2 = (double)arg1->f_4;
+    d3 = (double)arg2->f_4;
     if (d2 == d3)
     {
-        eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d2, d3, (*pnx_top), 0u, in_fswx);
+        eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw(d2, d3, (*pnx_top), 0u, in_fswx));
         goto L_10274b47;
     }
-    eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d2, d3, (*pnx_top), 0u, in_fswx);
-    *out_edx = arg2;
+    eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw(d2, d3, (*pnx_top), 0u, in_fswx));
+    *out_edx = (uintptr_t)arg2;
     return eax & 0xffffff00u;
-L_10274b47: ;
-    d4 = (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (8));
-    d5 = (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (8));
+L_10274b47:;
+    d4 = (double)arg1->f_8;
+    d5 = (double)arg2->f_8;
     if (d4 == d5)
     {
-        eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d4, d5, (*pnx_top), 0u, in_fswx);
+        eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw(d4, d5, (*pnx_top), 0u, in_fswx));
         goto L_10274b57;
     }
-    eax = (eax & 0xffff0000u) | (uint16_t)xi_fsw(d4, d5, (*pnx_top), 0u, in_fswx);
-    *out_edx = arg2;
+    eax = (eax & 0xffff0000u) | ((uint16_t)xi_fsw(d4, d5, (*pnx_top), 0u, in_fswx));
+    *out_edx = (uintptr_t)arg2;
     return eax & 0xffffff00u;
-L_10274b57: ;
-    *out_edx = arg2;
-    return (eax & 0xffffff00u) | (uint8_t)(eax | 0xffu);
-L_10274b5a: ;
+L_10274b57:;
+    *out_edx = (uintptr_t)arg2;
+    return (eax & 0xffffff00u) | ((uint8_t)(eax | 0xffu));
+L_10274b5a:;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t6 = SqVec_Sub_wrapper(arg1, arg2, (pnx_esp - 0xcu), pnx_st, pnx_top, 0u);
-    t7 = (*out_edx);
+    t6 = (XI_AT(-12) SqVec_Sub_wrapper((uintptr_t)arg1, (uintptr_t)arg2, pnx_st, pnx_top, 0u));
+    t7 = (uint32_t)(*out_edx);
     d8 = xi_fpop(pnx_st, pnx_top);
     d9 = (double)arg_0xc;
     if (!(d8 < d9))
@@ -69,8 +70,11 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     edx = t7;
     *out_edx = edx;
     return 1u;
-L_10274b79: ;
+L_10274b79:;
     *out_edx = edx;
     return 0u;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define SqVec_do_Sub_wrapper(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) (XI_SP(a5) SqVec_do_Sub_wrapper((struct o_1001e7d0_1 *)(uintptr_t)(a0), (struct o_1001e7d0_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (a6), (a7), (a8), (a9), (uintptr_t *)(uintptr_t)(a10)))

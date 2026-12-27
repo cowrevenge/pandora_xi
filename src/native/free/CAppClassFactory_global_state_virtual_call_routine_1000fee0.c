@@ -6,6 +6,7 @@
 
 uintptr_t CAppClassFactory_global_state_virtual_call_routine(void *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t eax;
     uint32_t ecx;
     uintptr_t edi;
@@ -27,7 +28,7 @@ uintptr_t CAppClassFactory_global_state_virtual_call_routine(void *self, uint32_
     {
         goto L_1000ff61;
     }
-    t1 = ((struct o_1000fee0_v3 *)Allocator_Generic(XI_ROOM(8u), out_eax, out_ecx, out_edx));
+    t1 = ((struct o_1000fee0_v3 *)(XI_AT(-16) Allocator_Generic(XI_ROOM(8u), out_eax, out_ecx, out_edx)));
     t2 = (uint32_t)(*out_ecx);
     t3 = (uint32_t)(*out_edx);
     if (t1 == 0)
@@ -43,14 +44,14 @@ uintptr_t CAppClassFactory_global_state_virtual_call_routine(void *self, uint32_
         esi = t1;
         esi->f_4 = 0u;
         esi->f_0 = (uint32_t *)c_10329ba0;
-        *out_eax = XI_CALL((uintptr_t)g_10329198, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)(&g_10456704));
+        *out_eax = XI_CALL_AT(0, (uintptr_t)g_10329198, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)(&g_10456704));
         t4 = esi->f_4 + 1u;
         esi->f_4 = t4;
         esi->f_4 = (uint32_t)(t4 - 1u);
         *out_eax = (uintptr_t)esi->f_0;
         *out_edx = arg2;
         t5 = esi->f_0;
-        t6 = XI_CALL((uintptr_t)(*t5), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)arg3, (uintptr_t)esi, (uintptr_t)arg2, (uintptr_t)arg3);
+        t6 = XI_CALL_AT(0, (uintptr_t)(*t5), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)arg3, (uintptr_t)esi, (uintptr_t)arg2, (uintptr_t)arg3);
         t7 = (uint32_t)(*out_ecx);
         t8 = (uint32_t)(*out_edx);
         if (t6 == 0)
@@ -68,10 +69,10 @@ uintptr_t CAppClassFactory_global_state_virtual_call_routine(void *self, uint32_
             esi->f_4 = 1u;
             *out_eax = eax;
             *out_edx = edx;
-            t9 = XI_CALL((uintptr_t)g_10329194, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)(&g_10456704));
+            t9 = XI_CALL_AT(-8, (uintptr_t)g_10329194, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)(&g_10456704));
             t10 = (uint32_t)(*out_ecx);
             t11 = (uint32_t)(*out_edx);
-            *out_eax = operator_delete((uintptr_t)esi, out_eax, out_ecx);
+            *out_eax = (XI_AT(-16) operator_delete((uintptr_t)esi, out_eax, out_ecx));
             t12 = (uint32_t)(*out_edx);
             edx = t12;
         }
@@ -84,4 +85,4 @@ L_1000ff61:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CAppClassFactory_global_state_virtual_call_routine(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)CAppClassFactory_global_state_virtual_call_routine((void *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10)))
+#define CAppClassFactory_global_state_virtual_call_routine(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ((uint32_t)(uintptr_t)(XI_SP(a7) CAppClassFactory_global_state_virtual_call_routine((void *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))))

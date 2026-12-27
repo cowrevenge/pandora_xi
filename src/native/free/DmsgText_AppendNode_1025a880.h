@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void DmsgText_AppendNode(struct o_10259120_0 *self, struct o_1001b140_v7 *arg1, uintptr_t *out_edx);
+void DmsgText_AppendNode(struct o_10259120_0 *self, struct o_10018310_3 *arg1, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define DmsgText_AppendNode(a0, a1, a2) DmsgText_AppendNode((struct o_10259120_0 *)(uintptr_t)(a0), (struct o_1001b140_v7 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))
+#define DmsgText_AppendNode(a0, a1, a2) DmsgText_AppendNode((struct o_10259120_0 *)(uintptr_t)(a0), (struct o_10018310_3 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))
 #endif

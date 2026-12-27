@@ -4,7 +4,7 @@
 
 void furniture_kind_table_get(uintptr_t param_1, uintptr_t *out_eax)
 {
-    *out_eax = g_10337dec[(int32_t)((uint32_t)param_1)];
+    *out_eax = (uintptr_t)g_10337dec[(int32_t)((uint32_t)param_1)];
     return;
 }
 

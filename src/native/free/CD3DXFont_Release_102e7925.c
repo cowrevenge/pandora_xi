@@ -5,6 +5,7 @@
 
 uint32_t CD3DXFont_Release(struct o_102e7925_0 *self, uint32_t eax, uint32_t ecx, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
+    XI_ENTER
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t addr = 0u;
@@ -18,10 +19,10 @@ uint32_t CD3DXFont_Release(struct o_102e7925_0 *self, uint32_t eax, uint32_t ecx
     }
     *out_ecx = (uintptr_t)self;
     *out_eax = 0u;
-    CD3DXFont_scalar_deleting_dtor((struct o_102da74b_0 *)self, 1u, 0u, 0, 0u, 1u, &pnx_callee_ecx, &pnx_callee_esi);
+    (XI_AT(-8) CD3DXFont_scalar_deleting_dtor((struct o_102da74b_0 *)self, 1u, 0u, 0u, 0u, 1u, &pnx_callee_ecx, &pnx_callee_esi));
     return 0u;
     return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CD3DXFont_Release(a0, a1, a2, a3, a4, a5) CD3DXFont_Release((struct o_102e7925_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))
+#define CD3DXFont_Release(a0, a1, a2, a3, a4, a5) (XI_SP(a3) CD3DXFont_Release((struct o_102e7925_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

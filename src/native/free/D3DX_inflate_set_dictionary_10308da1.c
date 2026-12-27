@@ -1,24 +1,38 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10308da1.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10308da1 */
+#define XI_TYPED
 #include "D3DX_inflate_set_dictionary_10308da1.h"
 
-void D3DX_inflate_set_dictionary(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df)
+void D3DX_inflate_set_dictionary(struct o_10308da1_0 *arg1, struct o_10003710_v50 *arg2, uint32_t arg3, uint32_t in_df)
 {
-uint32_t ecx;
-    uint32_t edi;
-    uint32_t esi;
-    uint32_t t1;
-    uint32_t t2;
-
-    t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (40));
-    esi = arg2;
-    edi = t1;
+    uint32_t ecx;
+    uintptr_t edi;
+    uintptr_t esi;
+    struct o_10308da1_v2 *t1;
+    uintptr_t t2;
+    t1 = arg1->f_28;
+    esi = (uintptr_t)arg2;
+    edi = (uintptr_t)t1;
     ecx = arg3 >> 2u;
-    while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
+    while (ecx)
+    {
+        *((uint32_t *)edi) = *((uint32_t *)esi);
+        esi = (uint32_t)esi + (in_df ? (-4) : 4u);
+        edi = (uint32_t)edi + (in_df ? (-4) : 4u);
+        ecx--;
+    }
     ecx = arg3 & 3u;
-    while (ecx) { xi_st8(XI_PTR(unsigned char *, edi) + (0), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-1 : 1u); edi += (in_df ? (uint32_t)-1 : 1u); ecx--; }
-    t2 = arg3 + xi_ld32(XI_PTR(unsigned char *, arg1) + (40));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (52), (uint32_t)(t2));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (48), (uint32_t)(t2));
+    while (ecx)
+    {
+        *((uint8_t *)edi) = (uint8_t)(*((uint8_t *)esi));
+        esi = (uint32_t)esi + (in_df ? (-1) : 1u);
+        edi = (uint32_t)edi + (in_df ? (-1) : 1u);
+        ecx--;
+    }
+    t2 = (uintptr_t)(&arg1->f_28->a_0[(int32_t)arg3]);
+    arg1->f_34 = t2;
+    arg1->f_30 = t2;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define D3DX_inflate_set_dictionary(a0, a1, a2, a3) D3DX_inflate_set_dictionary((struct o_10308da1_0 *)(uintptr_t)(a0), (struct o_10003710_v50 *)(uintptr_t)(a1), (a2), (a3))

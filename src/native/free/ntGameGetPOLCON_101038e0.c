@@ -9,7 +9,7 @@ void ntGameGetPOLCON(uintptr_t *out_eax)
         *out_eax = 0;
         return;
     }
-    *out_eax = (uint32_t)(((((uint32_t)((short)((uint32_t)g_104e0af4 >> 0x10))) & 0xffffu) << 16) | (((uint32_t)((struct o_10103440_v4 *)g_104e0af4)->f_8) & 0xffffu));
+    *out_eax = (uint32_t)(((((uint32_t)((short)((uint32_t)g_104e0af4 >> 0x10))) & 0xffffu) << 16) | (((uint32_t)((struct o_10103440_v5 *)g_104e0af4)->f_8) & 0xffffu));
     return;
 }
 

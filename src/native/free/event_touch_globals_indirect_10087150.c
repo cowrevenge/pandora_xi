@@ -4,7 +4,7 @@
 
 void event_touch_globals_indirect(uintptr_t *out_eax)
 {
-    *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (((uint32_t)(((uint8_t)g_104807ec.f_0_4) & 1)) & 0xffu));
+    *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (((uint32_t)(((uint8_t)g_104807ec.f_0_4) & 1)) & 0xffu));
     return;
 }
 

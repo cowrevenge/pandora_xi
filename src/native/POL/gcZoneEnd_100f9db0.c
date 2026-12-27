@@ -1,59 +1,59 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100f9db0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100f9db0 */
+#define XI_TYPED
 #include "gcZoneEnd_100f9db0.h"
 #include "gcZoneDelete_100f9df0.h"
 #include "gcZoneEnd_touch_globals_helper_100f9da0.h"
 
-uint32_t gcZoneEnd(uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uintptr_t gcZoneEnd(uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
+    XI_ENTER
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
     uint32_t esi;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
     uint32_t t4;
-    if ((XI_GLOBAL(uint32_t, 0x104dfd94u)) != 0u)
+    if (g_104dfd94 != 0)
     {
-        eax = (XI_GLOBAL(uint32_t, 0x104dfd94u));
+        eax = g_104dfd94;
         goto L_100f9dbc;
     }
-    eax = (XI_GLOBAL(uint32_t, 0x104dfd94u));
-    return eax & 0xffffff00u;
-L_100f9dbc: ;
-    if (xi_ld32(XI_PTR(unsigned char *, eax) + (265792)) == 0u)
+    eax = g_104dfd94;
+    return (uint32_t)eax & 0xffffff00u;
+L_100f9dbc:;
+    if (((struct o_100f9d70_v0 *)eax)->f_40e40 == 0u)
     {
-        ecx = xi_ld32(XI_PTR(unsigned char *, eax) + (265792));
+        ecx = ((struct o_100f9d70_v0 *)eax)->f_40e40;
         edx = in_edx;
         goto L_100f9de3;
     }
-    ecx = xi_ld32(XI_PTR(unsigned char *, eax) + (265792));
+    ecx = ((struct o_100f9d70_v0 *)eax)->f_40e40;
     edx = in_edx;
     esi = 0u;
-L_100f9dc9: ;
-    t1 = xi_ld32(XI_PTR(unsigned char *, eax + esi * 4u));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    gcZoneDelete(t1, (*out_eax), ecx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
+L_100f9dc9:;
+    t1 = (uintptr_t)((struct o_100f9db0_v6 *)eax)->a_0[(int32_t)esi].f_0;
+    (XI_AT(-8) gcZoneDelete(t1, (*out_eax), ecx, out_eax, out_ecx));
     t2 = (*out_ecx);
     t3 = (*out_edx);
-    if (esi + 1u < xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd94u))) + (265792)))
+    if ((esi + 1u) < ((struct o_100f9d70_v0 *)g_104dfd94)->f_40e40)
     {
-        eax = (XI_GLOBAL(uint32_t, 0x104dfd94u));
+        eax = g_104dfd94;
         ecx = t2;
         edx = t3;
         esi = esi + 1u;
         goto L_100f9dc9;
     }
-    eax = (XI_GLOBAL(uint32_t, 0x104dfd94u));
+    eax = g_104dfd94;
     ecx = t2;
     edx = t3;
-L_100f9de3: ;
+L_100f9de3:;
     *out_eax = eax;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    t4 = (gcZoneEnd_touch_globals_helper((uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t4 = (gcZoneEnd_touch_globals_helper(out_eax), 0u);
     return (t4 & 0xffffff00u) | 1u;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define gcZoneEnd(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)(XI_SP(a1) gcZoneEnd((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))))

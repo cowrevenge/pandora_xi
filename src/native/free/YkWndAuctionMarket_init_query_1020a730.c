@@ -1,17 +1,11 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1020a730 */
 #define XI_TYPED
 #include "YkWndAuctionMarket_init_query_1020a730.h"
-
-/* not converted yet: FFWCaInitItemQuery */
-#ifdef XI_JUDGE32
 #include "FFWCaInitItemQuery_10103f80.h"
-#define FFWCaInitItemQuery(a0) (FFWCaInitItemQuery)((uint32_t)(uintptr_t)(a0))
-#else
-extern void FFWCaInitItemQuery(uintptr_t);
-#endif
+
 void YkWndAuctionMarket_init_query(uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    (FFWCaInitItemQuery((uint32_t)(*out_ecx)), 0u);
+    (FFWCaInitItemQuery((uint32_t *)((struct o_10003710_v50 *)(*out_ecx))), 0u);
     return;
 }
 

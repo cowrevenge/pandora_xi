@@ -1,18 +1,17 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1011a400.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1011a400 */
+#define XI_TYPED
 #include "CTkMenuCtrlData_EnableDrawButtonALL_1011a400.h"
 #include "CTkMenuCtrlData_EnableDrawButton_101192e0.h"
 
-void CTkMenuCtrlData_EnableDrawButtonALL(unsigned char *self, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edi, uint32_t *out_edx)
+void CTkMenuCtrlData_EnableDrawButtonALL(struct o_1011a400_0 *self, uintptr_t in_eax, uintptr_t in_edi, uintptr_t in_edx, uintptr_t *out_edi, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t edx;
-    uint32_t esi;
-    uint32_t t1;
-    if ((int16_t)xi_ld16(self + (88)) < 1)
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t eax;
+    uintptr_t edx;
+    uintptr_t esi;
+    uintptr_t t1;
+    if (((int16_t)self->f_58) < 1)
     {
         edx = in_edx;
         goto L_1011a420;
@@ -20,22 +19,24 @@ uint32_t eax;
     eax = in_eax;
     edx = in_edx;
     esi = 1u;
-L_1011a40f: ;
-    *out_edi = (uint32_t)(uintptr_t)(self);
+L_1011a40f:;
+    *out_edi = (uintptr_t)self;
     *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (CTkMenuCtrlData_EnableDrawButton((uint32_t)(uintptr_t)(self), esi, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
+    ((XI_AT(-8) CTkMenuCtrlData_EnableDrawButton((uintptr_t)self, esi, &pnx_callee_eax, out_edx)), pnx_callee_eax);
     t1 = (*out_edx);
-    if ((int32_t)(esi + 1u) <= (int16_t)xi_ld16(self + (88)))
+    if (((int32_t)((uint32_t)esi + 1u)) <= ((int16_t)self->f_58))
     {
-        eax = (uint32_t)(int16_t)xi_ld16(self + (88));
+        eax = (uint32_t)((int16_t)self->f_58);
         edx = t1;
-        esi = esi + 1u;
+        esi = (uint32_t)esi + 1u;
         goto L_1011a40f;
     }
     edx = t1;
-L_1011a420: ;
+L_1011a420:;
     *out_edi = in_edi;
     *out_edx = edx;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkMenuCtrlData_EnableDrawButtonALL(a0, a1, a2, a3, a4, a5, a6) (XI_SP(a4) CTkMenuCtrlData_EnableDrawButtonALL((struct o_1011a400_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

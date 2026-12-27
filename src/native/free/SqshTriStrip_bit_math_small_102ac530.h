@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void SqshTriStrip_bit_math_small(struct o_10268580_v11 *arg1, uint32_t arg2, uintptr_t *out_edx);
+void SqshTriStrip_bit_math_small(struct o_10267640_5 *arg1, uint32_t arg2, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define SqshTriStrip_bit_math_small(a0, a1, a2) SqshTriStrip_bit_math_small((struct o_10268580_v11 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2))
+#define SqshTriStrip_bit_math_small(a0, a1, a2) SqshTriStrip_bit_math_small((struct o_10267640_5 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2))
 #endif

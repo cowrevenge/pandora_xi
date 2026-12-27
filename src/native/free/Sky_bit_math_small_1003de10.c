@@ -2,34 +2,34 @@
 #define XI_TYPED
 #include "Sky_bit_math_small_1003de10.h"
 
-uintptr_t Sky_bit_math_small(uint32_t pnx_entry, struct o_10003710_v50 *self, uint32_t arg1, uintptr_t in_eax, uintptr_t *out_edx)
+uintptr_t Sky_bit_math_small(uint32_t pnx_entry, struct o_10003710_v50 *self, uint32_t arg1, struct o_10003710_v50 *in_eax, uintptr_t *out_edx)
 {
     uintptr_t eax;
     uint32_t edx;
     switch (pnx_entry)
     {
         case 1:
-            eax = in_eax;
+            eax = (uintptr_t)in_eax;
             edx = (uint32_t)(*out_edx);
             goto E_1003de16;
         case 2:
-            eax = in_eax;
+            eax = (uintptr_t)in_eax;
             edx = (uint32_t)(*out_edx);
             goto E_1003de1c;
         case 3:
-            eax = in_eax;
+            eax = (uintptr_t)in_eax;
             edx = (uint32_t)(*out_edx);
             goto E_1003de29;
         case 4:
-            eax = in_eax;
+            eax = (uintptr_t)in_eax;
             edx = (uint32_t)(*out_edx);
             goto E_1003de35;
         case 5:
-            eax = in_eax;
+            eax = (uintptr_t)in_eax;
             edx = (uint32_t)(*out_edx);
             goto E_1003de38;
         case 6:
-            eax = in_eax;
+            eax = (uintptr_t)in_eax;
             edx = (uint32_t)(*out_edx);
             goto E_1003de3a;
         default:
@@ -73,4 +73,4 @@ E_1003de3a:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Sky_bit_math_small(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)Sky_bit_math_small(((a0) == 0x1003de16u ? 1u : (a0) == 0x1003de1cu ? 2u : (a0) == 0x1003de29u ? 3u : (a0) == 0x1003de35u ? 4u : (a0) == 0x1003de38u ? 5u : (a0) == 0x1003de3au ? 6u : 0u), (struct o_10003710_v50 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))
+#define Sky_bit_math_small(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)Sky_bit_math_small(((a0) == 0x1003de16u ? 1u : (a0) == 0x1003de1cu ? 2u : (a0) == 0x1003de29u ? 3u : (a0) == 0x1003de35u ? 4u : (a0) == 0x1003de38u ? 5u : (a0) == 0x1003de3au ? 6u : 0u), (struct o_10003710_v50 *)(uintptr_t)(a1), (a2), (struct o_10003710_v50 *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

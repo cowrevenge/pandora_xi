@@ -1,15 +1,12 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10136500.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10136500 */
+#define XI_TYPED
 #include "CTkEventMsg_CTkEventMsg_OnDestroyPrimitive_a_10136500.h"
 
-void CTkEventMsg_CTkEventMsg_OnDestroyPrimitive_a(uint32_t *param_1)
+void CTkEventMsg_CTkEventMsg_OnDestroyPrimitive_a(struct o_10136500_0 *param_1)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *(uint16_t *)((char *)(param_1) + 96u) = (uint16_t)(0);
-;
-      return;
-/* COW_LIFTED END */
+    param_1->f_60 = (uint16_t)0;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkEventMsg_CTkEventMsg_OnDestroyPrimitive_a(a0) CTkEventMsg_CTkEventMsg_OnDestroyPrimitive_a((struct o_10136500_0 *)(uintptr_t)(a0))

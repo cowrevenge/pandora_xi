@@ -4,6 +4,7 @@
 
 void YmTask_ctor_step_release_owned_object_inner_step_a(struct o_1006b0e0_0 *self, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t eax;
     uintptr_t edi;
     uintptr_t edx;
@@ -26,7 +27,7 @@ L_1006b0f0:;
         *out_eax = (uintptr_t)((struct o_1006b0e0_v5 *)edi)->f_0;
         *out_edx = edx;
         t1 = ((struct o_1006b0e0_v5 *)edi)->f_0;
-        t2 = XI_CALL((uintptr_t)(*t1)->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*t1), (uintptr_t)t1);
+        t2 = XI_CALL_AT(0, (uintptr_t)(*t1)->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*t1), (uintptr_t)t1);
         t3 = (*out_edx);
         ((struct o_1006b0e0_v5 *)edi)->f_0 = 0;
         eax = t2;
@@ -42,4 +43,4 @@ L_1006b0f0:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmTask_ctor_step_release_owned_object_inner_step_a(a0, a1, a2, a3, a4, a5) YmTask_ctor_step_release_owned_object_inner_step_a((struct o_1006b0e0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))
+#define YmTask_ctor_step_release_owned_object_inner_step_a(a0, a1, a2, a3, a4, a5) (XI_SP(a3) YmTask_ctor_step_release_owned_object_inner_step_a((struct o_1006b0e0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

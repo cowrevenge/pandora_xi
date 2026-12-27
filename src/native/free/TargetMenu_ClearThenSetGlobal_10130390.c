@@ -4,7 +4,7 @@
 #include "NetCellFont_ClearWords_10126320.h"
 #include "TargetMenu_ClearThenSetGlobal_set_global_helper_100e5e30.h"
 
-void TargetMenu_ClearThenSetGlobal(struct o_10126320_0 *param_1, uintptr_t *out_eax, uintptr_t *out_edx)
+void TargetMenu_ClearThenSetGlobal(struct o_10024900_v209 *param_1, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     uint32_t iVar1;
     uintptr_t puVar2;
@@ -20,4 +20,4 @@ void TargetMenu_ClearThenSetGlobal(struct o_10126320_0 *param_1, uintptr_t *out_
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define TargetMenu_ClearThenSetGlobal(a0, a1, a2) TargetMenu_ClearThenSetGlobal((struct o_10126320_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))
+#define TargetMenu_ClearThenSetGlobal(a0, a1, a2) TargetMenu_ClearThenSetGlobal((struct o_10024900_v209 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

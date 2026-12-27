@@ -5,11 +5,12 @@
 
 void Entry_ReleaseField4(uintptr_t param_1, uintptr_t in_eax, uintptr_t *out_edx)
 {
+    XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
-    operator_delete(in_eax, &pnx_callee_eax, &pnx_callee_ecx);
+    (XI_AT(-8) operator_delete(in_eax, &pnx_callee_eax, &pnx_callee_ecx));
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Entry_ReleaseField4(a0, a1, a2, a3) Entry_ReleaseField4((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3))
+#define Entry_ReleaseField4(a0, a1, a2, a3) (XI_SP(a2) Entry_ReleaseField4((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3)))

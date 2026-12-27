@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "NetCellFont_ClearWords_10126320.h"
 
-void NetCellFont_ClearWords(struct o_10126320_0 *param_1)
+void NetCellFont_ClearWords(struct o_10024900_v209 *param_1)
 {
     param_1->f_2 = (uint16_t)0;
     param_1->f_0 = (uint16_t)0;
@@ -10,4 +10,4 @@ void NetCellFont_ClearWords(struct o_10126320_0 *param_1)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define NetCellFont_ClearWords(a0) NetCellFont_ClearWords((struct o_10126320_0 *)(uintptr_t)(a0))
+#define NetCellFont_ClearWords(a0) NetCellFont_ClearWords((struct o_10024900_v209 *)(uintptr_t)(a0))

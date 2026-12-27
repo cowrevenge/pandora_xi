@@ -4,7 +4,7 @@
 #include "advance_touch_globals_indirect_100dc250.h"
 #include "advance_touch_globals_indirect_a_100dc260.h"
 
-void advance_touch_globals_indirect_a_wrapper(struct o_10022270_1 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void advance_touch_globals_indirect_a_wrapper(struct o_1000da80_t3 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uint32_t uVar1;
     if (param_1 != 0)
@@ -19,4 +19,4 @@ void advance_touch_globals_indirect_a_wrapper(struct o_10022270_1 *param_1, uint
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define advance_touch_globals_indirect_a_wrapper(a0, a1, a2, a3) advance_touch_globals_indirect_a_wrapper((struct o_10022270_1 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))
+#define advance_touch_globals_indirect_a_wrapper(a0, a1, a2, a3) advance_touch_globals_indirect_a_wrapper((struct o_1000da80_t3 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

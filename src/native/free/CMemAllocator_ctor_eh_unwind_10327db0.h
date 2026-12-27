@@ -4,5 +4,5 @@
 #include "objects64.h"
 uint32_t CMemAllocator_ctor_eh_unwind(struct o_1005e140_0 *ebp, uint32_t edx, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define CMemAllocator_ctor_eh_unwind(a0, a1, a2, a3) CMemAllocator_ctor_eh_unwind((struct o_1005e140_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3))
+#define CMemAllocator_ctor_eh_unwind(a0, a1, a2, a3) (XI_SP(a2) CMemAllocator_ctor_eh_unwind((struct o_1005e140_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3)))
 #endif

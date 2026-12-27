@@ -7,11 +7,11 @@ uint32_t XiActor_GetMinElemPos(uintptr_t arg2, uintptr_t *out_edx)
     double d1;
     uint32_t t2;
     d1 = (double)g_1035824c;
-    ((struct o_10082120_0 *)arg2)->f_0 = (float)((float)d1);
-    ((struct o_10082120_0 *)arg2)->f_4 = g_10358250;
+    ((struct o_10033490_1 *)arg2)->f_0 = (float)((float)d1);
+    ((struct o_10033490_1 *)arg2)->f_4 = g_10358250;
     t2 = g_10358254;
-    ((struct o_10082120_0 *)arg2)->f_8 = t2;
-    ((struct o_10082120_0 *)arg2)->f_c = g_10358258;
+    ((struct o_10033490_1 *)arg2)->f_8 = t2;
+    ((struct o_10033490_1 *)arg2)->f_c = g_10358258;
     *out_edx = t2;
     return ((uint32_t)arg2 & 0xffffff00u) | 1u;
     return 0u;

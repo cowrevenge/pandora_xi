@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "FFWCaBuildQueryExInfo2_do_FFWCaInitQueryInfo_inner_step_a_10105fa0.h"
 
-uint32_t FFWCaBuildQueryExInfo2_do_FFWCaInitQueryInfo_inner_step_a(struct o_10105fa0_0 *arg1, uint32_t arg2, uint32_t in_edx)
+uint32_t FFWCaBuildQueryExInfo2_do_FFWCaInitQueryInfo_inner_step_a(struct o_10104e50_0 *arg1, uint32_t arg2, uint32_t in_edx)
 {
     uint32_t eax;
     uint32_t ecx;
@@ -33,4 +33,4 @@ L_10105fce:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FFWCaBuildQueryExInfo2_do_FFWCaInitQueryInfo_inner_step_a(a0, a1, a2) FFWCaBuildQueryExInfo2_do_FFWCaInitQueryInfo_inner_step_a((struct o_10105fa0_0 *)(uintptr_t)(a0), (a1), (a2))
+#define FFWCaBuildQueryExInfo2_do_FFWCaInitQueryInfo_inner_step_a(a0, a1, a2) FFWCaBuildQueryExInfo2_do_FFWCaInitQueryInfo_inner_step_a((struct o_10104e50_0 *)(uintptr_t)(a0), (a1), (a2))

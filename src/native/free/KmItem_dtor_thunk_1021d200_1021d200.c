@@ -1,15 +1,30 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1021d200.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1021d200 */
+#define XI_TYPED
 #include "KmItem_dtor_thunk_1021d200_1021d200.h"
-#include "KmItem_dtor_1021c040.h"
 
-uint32_t KmItem_dtor_thunk_1021d200(uint32_t ecx, uint32_t pnx_sp0_src, uint32_t *out_eax)
+/* not converted yet: KmItem_dtor */
+#ifdef XI_JUDGE32
+#include "KmItem_dtor_1021c040.h"
+#ifdef XI_STACK
+#define KmItem_dtor(sp, a0, a1, a2, a4, a5) (KmItem_dtor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(xi_my + (sp)), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5))
+#else
+#define KmItem_dtor(sp, a0, a1, a2, a4, a5) (KmItem_dtor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5))
+#endif
+#else
+extern void KmItem_dtor(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+#define KmItem_dtor(sp, ...) (KmItem_dtor)(__VA_ARGS__)
+#endif
+uint32_t KmItem_dtor_thunk_1021d200(uint32_t ecx, uintptr_t *out_eax)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_edx = 0u;
-const uint32_t self = 0x106646A8u;
-    /* Tail call: jmp 0x1021c040. The callee is cdecl (bare ret), takes no stack args, and ecx is `this`. */
-    *out_eax = (KmItem_dtor(XI_CAST(unsigned char *, self), (*out_eax), 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_edx), 0u);
-    return (*out_eax);
+    XI_ENTER
+    uintptr_t pnx_callee_edx = 0u;
+    struct o_106646a8 *self = &g_106646a8;
+    *out_eax = (KmItem_dtor(-4, (uintptr_t)self, (*out_eax), 0u, out_eax, &pnx_callee_edx), 0u);
+    return (uint32_t)(*out_eax);
     return 0u;
 }
+
+#undef KmItem_dtor
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define KmItem_dtor_thunk_1021d200(a0, a1, a2) (XI_SP(a1) KmItem_dtor_thunk_1021d200((a0), (uintptr_t *)(uintptr_t)(a2)))

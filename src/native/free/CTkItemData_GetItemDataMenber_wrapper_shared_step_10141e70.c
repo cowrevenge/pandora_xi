@@ -22,5 +22,7 @@ void CTkItemData_GetItemDataMenber_wrapper_shared_step(uintptr_t *out_eax, uintp
     return;
 }
 
+#undef CTkMenuWind_OpenMpStatusMenu_inner_step_shared_step_a
+
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define CTkItemData_GetItemDataMenber_wrapper_shared_step(a0, a1, a2) CTkItemData_GetItemDataMenber_wrapper_shared_step((uintptr_t *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

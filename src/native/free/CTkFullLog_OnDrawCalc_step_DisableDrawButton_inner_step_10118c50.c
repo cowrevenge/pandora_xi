@@ -1,37 +1,39 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10118c50.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10118c50 */
+#define XI_TYPED
 #include "CTkFullLog_OnDrawCalc_step_DisableDrawButton_inner_step_10118c50.h"
 
-uint32_t CTkFullLog_OnDrawCalc_step_DisableDrawButton_inner_step(unsigned char *self, uint32_t arg1, uint32_t arg2)
+uintptr_t CTkFullLog_OnDrawCalc_step_DisableDrawButton_inner_step(struct o_10118c50_0 *self, struct o_10118c50_1 *arg1, uintptr_t arg2)
 {
-uint32_t eax;
-    uint32_t edx;
-
-    if ((int32_t)((uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, arg2) + (2)) + (uint32_t)(int16_t)xi_ld16(self + (60))) > (int32_t)xi_ld32(XI_PTR(unsigned char *, arg1) + (4)))
+    uintptr_t eax;
+    uintptr_t edx;
+    if (((int32_t)(((uint32_t)((int16_t)((struct o_1003e450_2 *)arg2)->f_2)) + ((uint32_t)((int16_t)self->f_3c)))) > ((int32_t)arg1->f_4))
     {
         eax = arg2;
         goto L_10118c9f;
     }
-    edx = xi_ld32(XI_PTR(unsigned char *, arg1) + (4));
-    if ((int32_t)((uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, arg2) + (6)) + (uint32_t)(int16_t)xi_ld16(self + (64))) < (int32_t)edx)
+    edx = arg1->f_4;
+    if (((int32_t)(((uint32_t)((int16_t)((struct o_1003e450_2 *)arg2)->f_6)) + ((uint32_t)((int16_t)self->f_40)))) < ((int32_t)((uint32_t)edx)))
     {
         eax = arg2;
         goto L_10118c9f;
     }
-    if ((int32_t)((uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, arg2) + (0)) + (uint32_t)(int16_t)xi_ld16(self + (58))) > (int32_t)xi_ld32(XI_PTR(unsigned char *, arg1) + (0)))
+    if (((int32_t)(((uint32_t)((int16_t)((struct o_1003e450_2 *)arg2)->f_0)) + ((uint32_t)((int16_t)self->f_3a)))) > ((int32_t)arg1->f_0))
     {
         eax = arg2;
         goto L_10118c9f;
     }
-    edx = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
-    if ((int32_t)((uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, arg2) + (4)) + (uint32_t)(int16_t)xi_ld16(self + (62))) < (int32_t)edx)
+    edx = arg1->f_0;
+    if (((int32_t)(((uint32_t)((int16_t)((struct o_1003e450_2 *)arg2)->f_4)) + ((uint32_t)((int16_t)self->f_3e)))) < ((int32_t)edx))
     {
-        eax = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, arg2) + (4));
+        eax = (uint32_t)((int16_t)((struct o_1003e450_2 *)arg2)->f_4);
         goto L_10118c9f;
     }
-    eax = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, arg2) + (4));
-    return (eax & 0xffffff00u) | 1u;
-L_10118c9f: ;
-    return eax & 0xffffff00u;
+    eax = (uint32_t)((int16_t)((struct o_1003e450_2 *)arg2)->f_4);
+    return (((uint32_t)eax) & 0xffffff00u) | 1u;
+L_10118c9f:;
+    return (uint32_t)eax & 0xffffff00u;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkFullLog_OnDrawCalc_step_DisableDrawButton_inner_step(a0, a1, a2) ((uint32_t)(uintptr_t)CTkFullLog_OnDrawCalc_step_DisableDrawButton_inner_step((struct o_10118c50_0 *)(uintptr_t)(a0), (struct o_10118c50_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2)))

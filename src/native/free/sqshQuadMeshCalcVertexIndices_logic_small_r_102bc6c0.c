@@ -10,7 +10,7 @@
 #else
 extern void sqshQuadMeshCalcVertexIndices_logic_small_b(uintptr_t, uintptr_t);
 #endif
-void sqshQuadMeshCalcVertexIndices_logic_small_r(struct o_101eff80_0 *param1, struct o_101eff80_0 *param2, uint32_t eax, uint32_t esi, uint32_t saved_esi, uintptr_t *out_eax, uintptr_t *out_esi)
+void sqshQuadMeshCalcVertexIndices_logic_small_r(struct x_StDancer *param1, struct x_StDancer *param2, uint32_t eax, uint32_t esi, uint32_t saved_esi, uintptr_t *out_eax, uintptr_t *out_esi)
 {
     *out_eax = (uintptr_t)param1;
     *out_esi = (uintptr_t)param2;
@@ -20,5 +20,7 @@ void sqshQuadMeshCalcVertexIndices_logic_small_r(struct o_101eff80_0 *param1, st
     *out_esi = saved_esi;
 }
 
+#undef sqshQuadMeshCalcVertexIndices_logic_small_b
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqshQuadMeshCalcVertexIndices_logic_small_r(a0, a1, a2, a3, a4, a5, a6) sqshQuadMeshCalcVertexIndices_logic_small_r((struct o_101eff80_0 *)(uintptr_t)(a0), (struct o_101eff80_0 *)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))
+#define sqshQuadMeshCalcVertexIndices_logic_small_r(a0, a1, a2, a3, a4, a5, a6) sqshQuadMeshCalcVertexIndices_logic_small_r((struct x_StDancer *)(uintptr_t)(a0), (struct x_StDancer *)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))

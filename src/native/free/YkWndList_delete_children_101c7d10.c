@@ -2,9 +2,10 @@
 #define XI_TYPED
 #include "YkWndList_delete_children_101c7d10.h"
 
-void YkWndList_delete_children(struct o_10019520_0 ***self, uintptr_t in_edx, uintptr_t *out_edx)
+void YkWndList_delete_children(struct o_10001cc0_1 ***self, uintptr_t in_edx, uintptr_t *out_edx)
 {
-    struct o_10019520_0 **ecx;
+    XI_ENTER
+    struct o_10001cc0_1 **ecx;
     uintptr_t edx;
     uint32_t esi;
     uintptr_t t1;
@@ -15,7 +16,7 @@ L_101c7d16:;
     {
         ecx = self[(int32_t)esi];
         *out_edx = edx;
-        XI_CALL((uintptr_t)(*ecx)->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
+        XI_CALL_AT(0, (uintptr_t)(*ecx)->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
         t1 = (*out_edx);
         self[(int32_t)esi] = 0;
         edx = t1;
@@ -29,4 +30,4 @@ L_101c7d16:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndList_delete_children(a0, a1, a2, a3) YkWndList_delete_children((struct o_10019520_0 ***)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3))
+#define YkWndList_delete_children(a0, a1, a2, a3) (XI_SP(a2) YkWndList_delete_children((struct o_10001cc0_1 ***)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3)))

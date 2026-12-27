@@ -4,5 +4,5 @@
 #include "objects64.h"
 void init_D3DXPlaneNormalize(uint32_t arg_0x4, uint32_t arg_0x8);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define init_D3DXPlaneNormalize(a0, a1, a2) init_D3DXPlaneNormalize((a1), (a2))
+#define init_D3DXPlaneNormalize(a0, a1, a2) (XI_SP(a0) init_D3DXPlaneNormalize((a1), (a2)))
 #endif

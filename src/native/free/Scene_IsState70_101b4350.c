@@ -4,7 +4,7 @@
 
 void Scene_IsState70(uintptr_t *out_eax)
 {
-    *out_eax = (uint32_t)((0x0u & 0xffffff00u) | (((uint32_t)(((struct o_1008aec0_v8 *)g_10456a28)->f_0 == 0x70)) & 0xffu));
+    *out_eax = (uint32_t)((0x0u & 0xffffff00u) | (((uint32_t)(((struct o_1022dad0_v1 *)g_10456a28)->f_0 == 0x70)) & 0xffu));
     return;
 }
 

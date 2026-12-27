@@ -4,5 +4,5 @@
 #include "objects64.h"
 uint32_t XiFileManager_fileSystemUninit(struct o_101c4680_0 *self);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define XiFileManager_fileSystemUninit(a0, a1) XiFileManager_fileSystemUninit((struct o_101c4680_0 *)(uintptr_t)(a0))
+#define XiFileManager_fileSystemUninit(a0, a1) (XI_SP(a1) XiFileManager_fileSystemUninit((struct o_101c4680_0 *)(uintptr_t)(a0)))
 #endif

@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uintptr_t CTkPersonaMain_OnInitialUpdatePrimitive_a_shared_step(void);
+struct o_10017c20_13 *CTkPersonaMain_OnInitialUpdatePrimitive_a_shared_step(void);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
 #define CTkPersonaMain_OnInitialUpdatePrimitive_a_shared_step() ((uint32_t)(uintptr_t)CTkPersonaMain_OnInitialUpdatePrimitive_a_shared_step())
 #endif

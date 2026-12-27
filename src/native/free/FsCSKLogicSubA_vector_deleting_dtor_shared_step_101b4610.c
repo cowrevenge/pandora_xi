@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "FsCSKLogicSubA_vector_deleting_dtor_shared_step_101b4610.h"
 
-void FsCSKLogicSubA_vector_deleting_dtor_shared_step(struct o_101b4610_0 *param_1)
+void FsCSKLogicSubA_vector_deleting_dtor_shared_step(struct o_101b45e0_0 *param_1)
 {
     param_1->f_0 = (uintptr_t)c_103379c0;
     param_1->f_4 = 0;
@@ -15,4 +15,4 @@ void FsCSKLogicSubA_vector_deleting_dtor_shared_step(struct o_101b4610_0 *param_
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsCSKLogicSubA_vector_deleting_dtor_shared_step(a0) FsCSKLogicSubA_vector_deleting_dtor_shared_step((struct o_101b4610_0 *)(uintptr_t)(a0))
+#define FsCSKLogicSubA_vector_deleting_dtor_shared_step(a0) FsCSKLogicSubA_vector_deleting_dtor_shared_step((struct o_101b45e0_0 *)(uintptr_t)(a0))

@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void App_AdvanceSeqStep(struct o_10010ce0_0 *param_1);
+void App_AdvanceSeqStep(struct o_10010d00_0 *param_1);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define App_AdvanceSeqStep(a0) App_AdvanceSeqStep((struct o_10010ce0_0 *)(uintptr_t)(a0))
+#define App_AdvanceSeqStep(a0) App_AdvanceSeqStep((struct o_10010d00_0 *)(uintptr_t)(a0))
 #endif

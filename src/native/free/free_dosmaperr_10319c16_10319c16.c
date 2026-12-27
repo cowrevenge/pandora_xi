@@ -1,45 +1,49 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10319c16.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10319c16 */
+#define XI_TYPED
 #include "free_dosmaperr_10319c16_10319c16.h"
 #include "free_doserrno_10319c92_10319c92.h"
 #include "free_errno_10319c89_10319c89.h"
 
-void free_dosmaperr_10319c16(uint32_t param_1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+void free_dosmaperr_10319c16(uintptr_t param_1, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t puVar1;
-    uint32_t puVar2;
-    int iVar3;
-    puVar1 = (uint32_t)(free_doserrno_10319c92((pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
-      iVar3 = 0;
-      xi_st32(XI_PTR(unsigned char *, puVar1) + (0), (uint32_t)(param_1));
-      puVar1 = 0x103d0798u;
-      do {
-        if (param_1 == xi_ld32(XI_PTR(unsigned char *, puVar1) + (0))) {
-          puVar2 = (uint32_t)(free_errno_10319c89((pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
-          xi_st32(XI_PTR(unsigned char *, puVar2) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, iVar3 * 8) + (272435100))));
-          return;
+    XI_ENTER
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t puVar1;
+    uint32_t *puVar2;
+    uint32_t iVar3;
+    puVar1 = (uintptr_t)((XI_AT(-4) free_doserrno_10319c92(&pnx_callee_eax, &pnx_callee_ecx, out_edx)), ((uintptr_t *)pnx_callee_eax));
+    iVar3 = 0;
+    *((uintptr_t *)puVar1) = param_1;
+    puVar1 = (uintptr_t)(&g_103d0798);
+    do
+    {
+        if (param_1 == ((struct o_10319c16_v6 *)puVar1)->f_0)
+        {
+            puVar2 = ((XI_AT(-4) free_errno_10319c89(&pnx_callee_eax, &pnx_callee_ecx, out_edx)), ((uint32_t *)pnx_callee_eax));
+            *puVar2 = *(uint32_t *)&((uint8_t *)&g_103d0798.p_4)[(int32_t)(iVar3 * 8)];
+            return;
         }
-        puVar1 = puVar1 + 4u * (uint32_t)(2);
+        puVar1 = (uintptr_t)((((struct o_10319c16_v6 *)puVar1) + (1)));
         iVar3 = iVar3 + 1;
-      } while (puVar1 < 0x103d0900u);
-      if ((0x12 < param_1) && (param_1 < 0x25)) {
-        puVar2 = (uint32_t)(free_errno_10319c89((pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
-        xi_st32(XI_PTR(unsigned char *, puVar2) + (0), (uint32_t)(0xd));
+    }
+    while (puVar1 < (uintptr_t)(&g_103d0900));
+    if ((0x12 < (uint32_t)param_1) && ((uint32_t)param_1 < 0x25))
+    {
+        puVar2 = ((XI_AT(-4) free_errno_10319c89(&pnx_callee_eax, &pnx_callee_ecx, out_edx)), ((uint32_t *)pnx_callee_eax));
+        *puVar2 = 0xd;
         return;
-      }
-      if ((param_1 < 0xbc) || (0xca < param_1)) {
-        puVar2 = (uint32_t)(free_errno_10319c89((pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
-        xi_st32(XI_PTR(unsigned char *, puVar2) + (0), (uint32_t)(0x16));
+    }
+    if (((uint32_t)param_1 < 0xbc) || (0xca < (uint32_t)param_1))
+    {
+        puVar2 = ((XI_AT(-4) free_errno_10319c89(&pnx_callee_eax, &pnx_callee_ecx, out_edx)), ((uint32_t *)pnx_callee_eax));
+        *puVar2 = 0x16;
         return;
-      }
-      puVar2 = (uint32_t)(free_errno_10319c89((pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
-      xi_st32(XI_PTR(unsigned char *, puVar2) + (0), (uint32_t)(8));
-      return;
-/* COW_LIFTED END */
+    }
+    puVar2 = ((XI_AT(-4) free_errno_10319c89(&pnx_callee_eax, &pnx_callee_ecx, out_edx)), ((uint32_t *)pnx_callee_eax));
+    *puVar2 = 8;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define free_dosmaperr_10319c16(a0, a1, a2, a3, a4) (XI_SP(a2) free_dosmaperr_10319c16((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

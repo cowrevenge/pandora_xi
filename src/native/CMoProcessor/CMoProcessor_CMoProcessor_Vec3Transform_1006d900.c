@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CMoProcessor_CMoProcessor_Vec3Transform_1006d900.h"
 
-void CMoProcessor_CMoProcessor_Vec3Transform(struct o_10026ef0_0 *arg1, struct o_10028170_0 *arg2, struct o_1001e6d0_1 *arg3, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+void CMoProcessor_CMoProcessor_Vec3Transform(struct o_10026ef0_0 *arg1, struct o_10028170_0 *arg2, struct o_1001e7d0_1 *arg3, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     double d1;
     double d2;
@@ -26,4 +26,4 @@ void CMoProcessor_CMoProcessor_Vec3Transform(struct o_10026ef0_0 *arg1, struct o
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CMoProcessor_CMoProcessor_Vec3Transform(a0, a1, a2, a3, a4, a5) CMoProcessor_CMoProcessor_Vec3Transform((struct o_10026ef0_0 *)(uintptr_t)(a0), (struct o_10028170_0 *)(uintptr_t)(a1), (struct o_1001e6d0_1 *)(uintptr_t)(a2), (a3), (a4), (a5))
+#define CMoProcessor_CMoProcessor_Vec3Transform(a0, a1, a2, a3, a4, a5) CMoProcessor_CMoProcessor_Vec3Transform((struct o_10026ef0_0 *)(uintptr_t)(a0), (struct o_10028170_0 *)(uintptr_t)(a1), (struct o_1001e7d0_1 *)(uintptr_t)(a2), (a3), (a4), (a5))

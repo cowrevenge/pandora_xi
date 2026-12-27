@@ -4,5 +4,5 @@
 #include "objects64.h"
 void game_forward_indirect_s(uintptr_t in_eax, uint32_t in_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define game_forward_indirect_s(a0, a1, a2) game_forward_indirect_s((uintptr_t)(uintptr_t)(a0), (a1))
+#define game_forward_indirect_s(a0, a1, a2) (XI_SP(a2) game_forward_indirect_s((uintptr_t)(uintptr_t)(a0), (a1)))
 #endif

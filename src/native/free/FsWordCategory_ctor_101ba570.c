@@ -1,31 +1,31 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101ba570.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101ba570 */
+#define XI_TYPED
 #include "FsWordCategory_ctor_101ba570.h"
 #include "FsWordEntry_ctor_101bc740.h"
 
-void FsWordCategory_ctor(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void FsWordCategory_ctor(struct o_101ba570_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-*out_esi = (*out_ecx);
-*out_ecx = (uint32_t)(112u);
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    uint32_t puVar2;
-    (FsWordEntry_ctor(XI_CAST(uint32_t *, param_1)), 0u);
-      xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x10337b4cu));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (24), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (28), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (32), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (36), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (40), (uint32_t)(0));
-      puVar2 = (uint32_t)((int)param_1 + 0x2c);
-      for (iVar1 = 0x70; iVar1 != 0; iVar1 = iVar1 + -1) {
-        xi_st32(XI_PTR(unsigned char *, puVar2) + (0), (uint32_t)(0));
-        puVar2 = puVar2 + 4u * (uint32_t)(1);
-      }
-      xi_st16(XI_PTR(unsigned char *, puVar2) + (0), (uint16_t)(0));
-      *out_eax = (uint32_t)(param_1); return;
-/* COW_LIFTED END */
+    *out_esi = (uint32_t)(*out_ecx);
+    *out_ecx = 112u;
+    uint32_t iVar1;
+    uintptr_t puVar2;
+    (FsWordEntry_ctor((struct o_101bc740_0 *)param_1), 0u);
+    param_1->f_0 = (struct o_101bc8e0_v3 *)c_10337b4c;
+    param_1->f_18 = 0;
+    param_1->f_1c = 0;
+    param_1->f_20 = 0;
+    param_1->f_24 = 0;
+    param_1->f_28 = 0;
+    puVar2 = (uintptr_t)(&param_1->p_2c);
+    for (iVar1 = 0x70; iVar1 != 0; iVar1 = iVar1 + (-1))
+    {
+        ((struct o_10103e10_v6 *)puVar2)->f_0_4 = 0;
+        puVar2 = (uintptr_t)((((struct o_10103e10_v6 *)puVar2) + (1)));
+    }
+    ((struct o_10103e10_v6 *)puVar2)->f_0_2 = (uint16_t)0;
+    *out_eax = (uintptr_t)param_1;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsWordCategory_ctor(a0, a1, a2, a3, a4) FsWordCategory_ctor((struct o_101ba570_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

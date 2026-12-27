@@ -4,7 +4,7 @@
 
 void menu_sortyn_fn_102225f0(uint32_t param_1, uintptr_t *out_eax)
 {
-    *out_eax = (uintptr_t)g_103860fc[(int32_t)param_1];
+    *out_eax = g_103860fc[(int32_t)param_1];
     return;
 }
 

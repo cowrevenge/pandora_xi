@@ -1,16 +1,19 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_103280ff */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_103280ff.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "SaveVolumeToFile_eh_unwind_0_103280ff.h"
 #include "CD3DXImage_dtor_102db00c.h"
 
-void SaveVolumeToFile_eh_unwind_0(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
+void SaveVolumeToFile_eh_unwind_0(uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
 {
-    uintptr_t pnx_callee_eax = 0u;
-    uintptr_t pnx_callee_ecx = 0u;
-    (CD3DXImage_dtor((struct o_102db00c_0 *)((struct o_102db00c_v14 *)(*out_ecx)), (uint32_t)(*out_edx), &pnx_callee_eax, &pnx_callee_ecx, out_edx), (uint32_t)pnx_callee_eax);
-    return;
-    return;
-}
+    uint32_t pnx_esp = pnx_sp0_src;
+    uint32_t pnx_callee_eax = 0u;
+    uint32_t pnx_callee_ecx = 0u;
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
 
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define SaveVolumeToFile_eh_unwind_0(a0, a1, a2, a3) SaveVolumeToFile_eh_unwind_0((a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))
+    (CD3DXImage_dtor(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx), pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
+    return;
+      return;
+/* COW_LIFTED END */
+}

@@ -73,5 +73,7 @@ uint32_t RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag(uintptr_
     return eax;
 }
 
+#undef RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_step_a
+
 /* the judge's shim includes this file and calls it with 32-bit words */
 #define RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag(a0, a1, a2, a3, a4, a5, a6, a7, a8) RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (struct o_100f8660_2 *)(uintptr_t)(a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))

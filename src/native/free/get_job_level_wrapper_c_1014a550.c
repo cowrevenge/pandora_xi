@@ -9,7 +9,7 @@
 #else
 extern uintptr_t get_job_level(uintptr_t, uintptr_t);
 #endif
-uint32_t get_job_level_wrapper_c(uintptr_t arg1, uintptr_t *out_eax)
+uintptr_t get_job_level_wrapper_c(uintptr_t arg1, uintptr_t *out_eax)
 {
     uintptr_t t1;
     if (((uint8_t)arg1) < 1u)
@@ -28,5 +28,7 @@ L_1014a56d:;
     return 0u;
 }
 
+#undef get_job_level
+
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define get_job_level_wrapper_c(a0, a1, a2) get_job_level_wrapper_c((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2))
+#define get_job_level_wrapper_c(a0, a1, a2) ((uint32_t)(uintptr_t)get_job_level_wrapper_c((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2)))
