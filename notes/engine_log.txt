@@ -1,10 +1,4 @@
 == conductor (last 150 lines) ==
-12-26 19:24:07 everything finished its job: last commit and push
-12-26 19:24:07 checkpoint: 8090 rows carry a FAIL line; committing and pushing
-12-26 19:24:07   git: recounting the README board (tools/status.py --no-build)
-12-26 19:25:21   git: adding changes
-12-26 19:25:21   git: committed "checkpoint 19:25: gold 6247 (trusted 6216) judged 21011"
-12-26 19:25:22   git: pushing 1 commit(s) to origin main
 12-26 19:25:24   git: committed, pushed
 12-26 19:25:24 conductor ends
 12-26 19:25:38 conductor up (pid 6584). farm {"workers": 20, "chunk": 4, "budget_secs": 1200, "prover_timeout_secs": 600, "cl_mp": 2, "pools": "calls,stale,judge/pool_boot_unjudged256.json"}, lane 6, push every 60 min
@@ -149,54 +143,14 @@
 12-27 21:57:30   git: committed "checkpoint 21:57: true 64-bit gold 4290, boxed 1806 (not counted), judged 21011"
 12-27 21:57:30   git: pushing 1 commit(s) to origin main
 12-27 21:57:33   git: committed, pushed
+12-27 22:56:04 checkpoint: 12245 rows carry a FAIL line; committing and pushing
+12-27 22:56:04   git: recounting the README board (tools/status.py --no-build)
+12-27 22:57:44   git: adding changes
+12-27 22:57:46   git: committed "checkpoint 22:57: true 64-bit gold 4290, boxed 1806 (not counted), judged 21011"
+12-27 22:57:46   git: pushing 1 commit(s) to origin main
+12-27 22:57:49   git: committed, pushed
 
 == farm supervisor (last 120 lines) ==
-  relaunched worker 19 on 6 rows of the shared plan (pid 29920)
-  merge +0 new / 315 updated / 39 machinery answers kept out | gold 6458 (trusted 6442) judged 21011 | last hour: 1817 rows booked, 303 of them gold | 309 rows left in the plan | 26 of 20 workers alive
-  relaunched worker 3 on 97 rows (pid 9888)
-  relaunched worker 10 on 6 rows (pid 2760)
-  relaunched worker 0 on 6 rows of the shared plan (pid 11256)
-  relaunched worker 2 on 46 rows of the shared plan (pid 29908)
-  relaunched worker 4 on 23 rows of the shared plan (pid 19216)
-  relaunched worker 5 on 2 rows of the shared plan (pid 4036)
-  merge +0 new / 343 updated / 38 machinery answers kept out | gold 6511 (trusted 6495) judged 21011 | last hour: 1174 rows booked, 144 of them gold | 23 rows left in the plan | 13 of 20 workers alive
-  relaunched worker 2 on 10 rows (pid 21480)
-  calls: 11850 calling units hold a verdict older than their code; 1174 can pass now and go first, 10676 wait on a callee that is not gold yet
-  true 64-bit only: 3151 of 11850 rows may be judged, 8699 still hold 32-bit addresses (notes/true64.tsv)
-  pool calls worker 0: 451 rows
-  pool calls worker 1: 450 rows
-  pool calls worker 2: 450 rows
-  pool calls worker 3: 450 rows
-  pool calls worker 4: 450 rows
-  pool calls worker 5: 450 rows
-  pool calls worker 6: 450 rows
-  stale: 385 rows had a callee proven to move, 1441 gold, 12046 other to re-ask (callee stamp on)
-  true 64-bit only: 3817 of 13872 rows may be judged, 10055 still hold 32-bit addresses (notes/true64.tsv)
-  pool stale worker 7: 96 rows
-  pool stale worker 8: 95 rows
-  pool stale worker 9: 95 rows
-  pool stale worker 10: 95 rows
-  pool stale worker 11: 95 rows
-  pool stale worker 12: 95 rows
-  pool stale worker 13: 95 rows
-  true 64-bit only: 343 of 649 rows may be judged, 306 still hold 32-bit addresses (notes/true64.tsv)
-  pool pool_boot_unjudged256 worker 14: 2 rows
-  pool pool_boot_unjudged256 worker 15: 2 rows
-  pool pool_boot_unjudged256 worker 16: 2 rows
-  pool pool_boot_unjudged256 worker 17: 2 rows
-  pool pool_boot_unjudged256 worker 18: 2 rows
-  pool pool_boot_unjudged256 worker 19: 1 rows
-  reservoir holds 3828 rows
-drain230: pool 3828 rows across 20 workers
-   worker 0: 451 rows -> pool_w0.json
-   worker 1: 450 rows -> pool_w1.json
-   worker 2: 450 rows -> pool_w2.json
-   worker 3: 450 rows -> pool_w3.json
-   worker 4: 450 rows -> pool_w4.json
-   worker 5: 450 rows -> pool_w5.json
-   worker 6: 450 rows -> pool_w6.json
-   worker 7: 96 rows -> pool_w7.json
-   worker 8: 95 rows -> pool_w8.json
    worker 9: 95 rows -> pool_w9.json
    worker 10: 95 rows -> pool_w10.json
    worker 11: 95 rows -> pool_w11.json
@@ -271,6 +225,52 @@ drain230: pool 3828 rows across 20 workers
   relaunched worker 2 on 8 rows (pid 23876)
   relaunched worker 5 on 3 rows (pid 6604)
   merge +0 new / 36 updated / 43 machinery answers kept out | gold 6515 (trusted 6499) judged 21011 | last hour: 270 rows booked, 1 of them gold | 0 rows left in the plan | 4 of 20 workers alive
+  calls: 11849 calling units hold a verdict older than their code; 1172 can pass now and go first, 10677 wait on a callee that is not gold yet
+  true 64-bit only: 3150 of 11849 rows may be judged, 8699 still hold 32-bit addresses (notes/true64.tsv)
+  pool calls: empty
+  stale: 385 rows had a callee proven to move, 1441 gold, 12045 other to re-ask (callee stamp on)
+  true 64-bit only: 3816 of 13871 rows may be judged, 10055 still hold 32-bit addresses (notes/true64.tsv)
+  pool stale: empty
+  true 64-bit only: 343 of 649 rows may be judged, 306 still hold 32-bit addresses (notes/true64.tsv)
+  pool judge/pool_boot_unjudged256.json: empty
+  7072 rows still carry an old stamp but nothing changed since they were asked: not asked again
+  plan finished, new plan: 0 rows
+  merge +0 new / 0 updated / 43 machinery answers kept out | gold 6515 (trusted 6499) judged 21011 | last hour: 0 rows booked, 0 of them gold | 0 rows left in the plan | 0 of 20 workers alive
+  calls: 11849 calling units hold a verdict older than their code; 1172 can pass now and go first, 10677 wait on a callee that is not gold yet
+  true 64-bit only: 3150 of 11849 rows may be judged, 8699 still hold 32-bit addresses (notes/true64.tsv)
+  pool calls worker 0: 450 rows
+  pool calls worker 1: 450 rows
+  pool calls worker 2: 450 rows
+  pool calls worker 3: 450 rows
+  pool calls worker 4: 450 rows
+  pool calls worker 5: 450 rows
+  pool calls worker 6: 450 rows
+  stale: 385 rows had a callee proven to move, 1441 gold, 12045 other to re-ask (callee stamp on)
+  true 64-bit only: 3816 of 13871 rows may be judged, 10055 still hold 32-bit addresses (notes/true64.tsv)
+  pool stale worker 7: 96 rows
+  pool stale worker 8: 95 rows
+  pool stale worker 9: 95 rows
+  pool stale worker 10: 95 rows
+  pool stale worker 11: 95 rows
+  pool stale worker 12: 95 rows
+  pool stale worker 13: 95 rows
+  true 64-bit only: 343 of 649 rows may be judged, 306 still hold 32-bit addresses (notes/true64.tsv)
+  pool pool_boot_unjudged256 worker 14: 2 rows
+  pool pool_boot_unjudged256 worker 15: 2 rows
+  pool pool_boot_unjudged256 worker 16: 2 rows
+  pool pool_boot_unjudged256 worker 17: 2 rows
+  pool pool_boot_unjudged256 worker 18: 2 rows
+  pool pool_boot_unjudged256 worker 19: 1 rows
+  plan finished, new plan: 3827 rows
+  merge +0 new / 0 updated / 43 machinery answers kept out | gold 6515 (trusted 6499) judged 21011 | last hour: 31 rows booked, 19 of them gold | 3796 rows left in the plan | 0 of 20 workers alive
+  relaunched worker 14 on 219 rows of the shared plan (pid 30584)
+  relaunched worker 15 on 215 rows of the shared plan (pid 29764)
+  relaunched worker 16 on 215 rows of the shared plan (pid 16264)
+  relaunched worker 17 on 213 rows of the shared plan (pid 9236)
+  relaunched worker 18 on 213 rows of the shared plan (pid 14464)
+  relaunched worker 19 on 211 rows of the shared plan (pid 28200)
+  merge +0 new / 671 updated / 43 machinery answers kept out | gold 6514 (trusted 6498) judged 21011 | last hour: 699 rows booked, 430 of them gold | 3128 rows left in the plan | 20 of 20 workers alive
+  merge +0 new / 176 updated / 43 machinery answers kept out | gold 6515 (trusted 6499) judged 21011 | last hour: 899 rows booked, 519 of them gold | 2928 rows left in the plan | 20 of 20 workers alive
 
 == repair lane (last 80 lines) ==
 16:05:23 repair lane: 1 server(s), 6 CPU trial judge(s), key set
