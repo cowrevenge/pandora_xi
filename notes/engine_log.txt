@@ -1,10 +1,4 @@
 == conductor (last 150 lines) ==
-12-26 18:32:22   git: committed, pushed
-12-26 18:32:22 conductor ends
-12-26 18:32:37 conductor up (pid 28812). farm {"workers": 20, "chunk": 4, "budget_secs": 1200, "prover_timeout_secs": 600, "cl_mp": 2, "pools": "calls,stale,judge/pool_boot_unjudged256.json"}, lane 6, push every 60 min
-12-26 18:32:38 starting the farm: 20 workers, chunk 4, pools calls,stale,judge/pool_boot_unjudged256.json, shared cache on
-12-26 18:32:43 started the repair lane (pid 28728)
-12-26 19:06:03 finish asked of the farm and of the repair lane
 12-26 19:24:07 everything finished its job: last commit and push
 12-26 19:24:07 checkpoint: 8090 rows carry a FAIL line; committing and pushing
 12-26 19:24:07   git: recounting the README board (tools/status.py --no-build)
@@ -149,9 +143,14 @@
 12-27 20:59:01   git: committed "checkpoint 20:59: true 64-bit gold 4287, boxed 1806 (not counted), judged 21011"
 12-27 20:59:01   git: pushing 1 commit(s) to origin main
 12-27 20:59:05   git: committed, pushed
+12-27 21:55:55 checkpoint: 12245 rows carry a FAIL line; committing and pushing
+12-27 21:55:55   git: recounting the README board (tools/status.py --no-build)
+12-27 21:57:27   git: adding changes
+12-27 21:57:30   git: committed "checkpoint 21:57: true 64-bit gold 4290, boxed 1806 (not counted), judged 21011"
+12-27 21:57:30   git: pushing 1 commit(s) to origin main
+12-27 21:57:33   git: committed, pushed
 
 == farm supervisor (last 120 lines) ==
-  relaunched worker 17 on 24 rows of the shared plan (pid 612)
   relaunched worker 19 on 6 rows of the shared plan (pid 29920)
   merge +0 new / 315 updated / 39 machinery answers kept out | gold 6458 (trusted 6442) judged 21011 | last hour: 1817 rows booked, 303 of them gold | 309 rows left in the plan | 26 of 20 workers alive
   relaunched worker 3 on 97 rows (pid 9888)
@@ -271,12 +270,9 @@ drain230: pool 3828 rows across 20 workers
   merge +0 new / 339 updated / 43 machinery answers kept out | gold 6515 (trusted 6499) judged 21011 | last hour: 1617 rows booked, 3 of them gold | 23 rows left in the plan | 10 of 20 workers alive
   relaunched worker 2 on 8 rows (pid 23876)
   relaunched worker 5 on 3 rows (pid 6604)
+  merge +0 new / 36 updated / 43 machinery answers kept out | gold 6515 (trusted 6499) judged 21011 | last hour: 270 rows booked, 1 of them gold | 0 rows left in the plan | 4 of 20 workers alive
 
 == repair lane (last 80 lines) ==
-15:42:10 basalt1 starts with 2 request(s) at once, moves between 2 and 16 to what is fastest
-15:42:10 basalt2 starts with 2 request(s) at once, moves between 2 and 16 to what is fastest
-15:42:10 basalt1 is up at http://127.0.0.1:8092, model flash
-15:42:10 basalt2 is up at http://127.0.0.1:8091, model qwen4
 16:05:23 repair lane: 1 server(s), 6 CPU trial judge(s), key set
 16:05:23 basalt1 starts with 2 request(s) at once, moves between 2 and 16 to what is fastest
 16:05:23 basalt1 is up at http://127.0.0.1:8092, model flash
@@ -353,3 +349,7 @@ drain230: pool 3828 rows across 20 workers
 21:25:23 basalt2: trying 16 at once. tok/s so far: 2: 537, 4: 519, 8: 498
 21:28:30 GOLD 100494f0 (edx -> gold, flash, attempt 1) installed
 21:33:32 basalt2: runs 2 at once. tok/s measured: 2: 537, 4: 519, 8: 498, 16: 510
+22:20:22 basalt2: trying 4 at once. tok/s so far: 2: 577
+22:23:58 basalt2: trying 8 at once. tok/s so far: 2: 577, 4: 568
+22:27:32 basalt2: trying 16 at once. tok/s so far: 2: 577, 4: 568, 8: 585
+22:34:33 basalt2: runs 16 at once. tok/s measured: 2: 577, 4: 568, 8: 585, 16: 596
