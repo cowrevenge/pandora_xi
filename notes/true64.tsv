@@ -891,7 +891,7 @@ entry	state	tier	needs	file
 1003b590	true64	gold	-	free/YmResource_IsDistortion_1003b590.c
 1003b5a0	true64	fail	-	YmResource/YmResource_YmResource_deleting_dtor_1003b5a0.c
 1003b5c0	true64	gold	-	free/YmResource_dtor_1003b5c0.c
-1003b690	true64	fail	-	YmAttachments/YmAttachments_YmAttachments_are_both_valid_1003b690.c
+1003b690	true64	noisy	-	YmAttachments/YmAttachments_YmAttachments_are_both_valid_1003b690.c
 1003b6d0	true64	fail	-	YmAttachments/YmAttachments_YmAttachments_GetCaster_1003b6d0.c
 1003b700	true64	fail	-	YmAttachments/YmAttachments_YmAttachments_GetTarget_1003b700.c
 1003b730	true64	silver	-	YmAttachments/YmAttachments_YmAttachments_GetCasterYmObject_1003b730.c
@@ -1396,7 +1396,7 @@ entry	state	tier	needs	file
 10069c10	true64	noisy	-	free/script_do_script_value_init_int_a_10069c10.c
 10069c40	true64	noisy	-	free/script_do_script_value_init_int_10069c40.c
 10069c70	true64	noisy	-	free/script_eval_logical_expression_step_script_stack_push_value_a_10069c70.c
-10069ca0	true64	noisy	-	free/script_do_script_stack_push_value_10069ca0.c
+10069ca0	true64	fail	-	free/script_do_script_stack_push_value_10069ca0.c
 10069cd0	true64	noisy	-	free/script_eval_logical_expression_step_script_stack_push_value_10069cd0.c
 10069d00	true64	noisy	-	free/script_stack_push_value_10069d00.c
 10069d30	true64	gold	-	free/script_stack_pop_value_10069d30.c
@@ -3294,7 +3294,7 @@ entry	state	tier	needs	file
 100f98e0	true64	gold	-	free/recv_0x067_pet_sync_inner_step_100f98e0.c
 100f9900	true64	gold	-	free/YkWndSearchMenuZone_OnKey_step_OpenSearch_shared_step_100f9900.c
 100f9920	true64	gold	-	free/recv_0x061_clistatus_inner_step_100f9920.c
-100f9b20	true64	fail	-	free/gcLoginCliinitProc_begin_zone_step_log_return_true_indirect_a_step_gcZoneRecvCallBack2_100f9b20.c
+100f9b20	true64	gold	-	free/gcLoginCliinitProc_begin_zone_step_log_return_true_indirect_a_step_gcZoneRecvCallBack2_100f9b20.c
 100f9d70	true64	fail	-	free/gcZoneBackUpPos_100f9d70.c
 100f9da0	true64	gold	-	free/gcZoneEnd_touch_globals_helper_100f9da0.c
 100f9df0	true64	fail	-	free/gcZoneDelete_100f9df0.c
@@ -3346,7 +3346,7 @@ entry	state	tier	needs	file
 100fd5e0	true64	fail	-	free/send_0x116_unity_menu_100fd5e0.c
 100fd620	true64	noisy	-	free/send_0x11A_100fd620.c
 100fd650	true64	fail	-	free/send_0x117_unity_quest_100fd650.c
-100fd680	true64	noisy	-	free/send_0x118_unity_toggle_100fd680.c
+100fd680	true64	fail	-	free/send_0x118_unity_toggle_100fd680.c
 100fd6b0	true64	fail	-	free/send_0x11B_mastery_display_100fd6b0.c
 100fd820	true64	fail	-	free/gpBazaarGetPriceIncludingTax_100fd820.c
 100fd850	true64	gold	-	free/player_call_helper_indirect_100fd850.c
@@ -5266,7 +5266,7 @@ entry	state	tier	needs	file
 101a2bc0	true64	fail	-	free/YkWndMacroButtonEdit_wraps_incrementPage_101a2bc0.c
 101a32b0	true64	gold	-	free/FsMacroController_compare_small_101a32b0.c
 101a3350	true64	fail	-	free/FsMPaletteOneMenu_menu_mcr_pall_101a3350.c
-101a3390	true64	fail	-	free/FsMPalette_close_palette_menu_101a3390.c
+101a3390	true64	gold	-	free/FsMPalette_close_palette_menu_101a3390.c
 101a3780	true64	fail	-	FsMPaletteOneMenu/FsMPaletteOneMenu_fn_101a3780_101a3780.c
 101a3cf0	true64	gold	-	free/FsMPaletteOneMenu_SetAnime_101a3cf0.c
 101a3d60	true64	fail	-	free/FsMPaletteOneMenu_SetHelp_101a3d60.c
@@ -6842,7 +6842,7 @@ entry	state	tier	needs	file
 10255420	true64	error	-	free/std_noop_indirect_10255420.c
 10255430	true64	gold	-	free/std_noop_indirect_a_10255430.c
 10255440	true64	gold	-	free/game_do_std_noop_indirect_a_shared_step_a_10255440.c
-10255470	true64	weak	-	free/game_do_std_do_std_do_std_Xran_c_inner_step_10255470.c
+10255470	true64	gold	-	free/game_do_std_do_std_do_std_Xran_c_inner_step_10255470.c
 102554a0	true64	gold	-	free/std_return_constant_indirect_102554a0.c
 102555c0	true64	gold	-	free/std_compute_indirect_102555c0.c
 102555d0	true64	fail	-	free/call_operator_delete_stub_102555d0.c
@@ -7463,7 +7463,7 @@ entry	state	tier	needs	file
 10275ce0	true64	fail	-	free/sqMemPoolPrint_10275ce0.c
 10276280	true64	nocompile	-	free/sqgxContext_Create_10276280.c
 10276790	true64	fail	-	free/sqgxContextDestroy_10276790.c
-102767c0	true64	silver	-	free/sqgxContext_in_file_sqgxContext_102767c0.c
+102767c0	true64	fail	-	free/sqgxContext_in_file_sqgxContext_102767c0.c
 102778c0	true64	fail	-	free/sqgxContextValidate_102778c0.c
 102778d0	true64	-	-	free/sqmdIOWriteShaders_compute_helper_102778d0.c
 102778e0	true64	gold	-	free/Shader_SetFlagBit0_102778e0.c
@@ -8728,7 +8728,7 @@ entry	state	tier	needs	file
 10317712	true64	gold	-	free/fn_10317712_10317712.c
 10317730	true64	fail	-	machine/_EH_prolog_10317730.c
 1031780b	true64	fail	-	free/free_EH_prolog_fragment_b_1031780b_1031780b.c
-103178ad	true64	error	-	free/free_EH_prolog_fragment_d_103178ad_103178ad.c
+103178ad	true64	fail	-	free/free_EH_prolog_fragment_d_103178ad_103178ad.c
 103178c5	true64	fail	-	free/free_strdup_103178c5_103178c5.c
 10317e22	true64	gold	-	free/free_init_dummy_10317e22_10317e22.c
 10317f69	true64	fail	-	free/free_setdefaultprecision_10317f69_10317f69.c
