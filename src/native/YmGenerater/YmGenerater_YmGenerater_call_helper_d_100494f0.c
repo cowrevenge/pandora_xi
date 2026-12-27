@@ -18,7 +18,7 @@ uintptr_t YmGenerater_YmGenerater_call_helper_d(struct o_100493f0_0 *self, uint3
     struct o_100277c0_0 *t3;
     uint32_t t4;
     *out_edx = in_edx;
-    t1 = CMoGeneratorClone_FindCmdByType((uintptr_t)self, 8u, edx, out_edx);
+    t1 = CMoGeneratorClone_FindCmdByType((uintptr_t)self, 8u, in_edx, out_edx);
     t2 = (uint32_t)(*out_edx);
     if (t1 == 0)
     {

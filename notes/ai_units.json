@@ -71,6 +71,18 @@
   "ts": "2026-12-27T17:52:54",
   "was": "eax"
  },
+ "1000d380": {
+  "attempt": 1,
+  "file": "src/native/CEnv/CEnv_ctor_1000d380.c",
+  "hsha": "bc3eac832623e2cfe121b11e9ebb7dc69922b193",
+  "inc": {
+   "CEnv_CEnv_wraps_cpu_detect_vendor_1000d3e0.h": "10021abeb9a5e56afd871b85aab7df1086c87ce6"
+  },
+  "model": "flash",
+  "sha": "5614c2188f9050e4bd9a7a7419e2a3e4d1ec3ba8",
+  "ts": "2026-12-27T21:07:20",
+  "was": "fault"
+ },
  "1000d600": {
   "attempt": 2,
   "file": "src/native/CEnv/CEnv_CEnv_UpdateStereoMode_wrapper_1000d600.c",
@@ -273,6 +285,18 @@
   "model": "qwen4",
   "sha": "978f7bd52728a798017fb444bd22e48a98d1def0",
   "ts": "2026-12-26T14:04:59",
+  "was": "edx"
+ },
+ "100494f0": {
+  "attempt": 1,
+  "file": "src/native/YmGenerater/YmGenerater_YmGenerater_call_helper_d_100494f0.c",
+  "hsha": "369e5e5675b2566fd49e98acd13082a8c93b5d8e",
+  "inc": {
+   "CMoGeneratorClone_FindCmdByType_100492f0.h": "ee52a179131e1541efa47d120adb72c486941865"
+  },
+  "model": "flash",
+  "sha": "2a2c3c42d0673dcaad80ed0ba5e2fe6aa70e2a23",
+  "ts": "2026-12-27T21:28:27",
   "was": "edx"
  },
  "100539e0": {
