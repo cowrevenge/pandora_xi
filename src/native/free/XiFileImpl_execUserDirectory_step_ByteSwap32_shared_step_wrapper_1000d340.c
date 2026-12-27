@@ -7,7 +7,7 @@ void XiFileImpl_execUserDirectory_step_ByteSwap32_shared_step_wrapper(uintptr_t 
 {
     *out_eax = param_2;
     *out_ecx = param_1;
-    XiFileImpl_execUserDirectory_step_ByteSwap32_shared_step((*out_ecx), (*out_eax), 0u, 0u, 0u, 0u, 0u, out_edx);
+    *out_eax = XiFileImpl_execUserDirectory_step_ByteSwap32_shared_step((*out_ecx), (*out_eax), 0u, 0u, 0u, 0u, 0u, out_edx);
     return;
 }
 

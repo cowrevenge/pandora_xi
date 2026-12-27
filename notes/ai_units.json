@@ -59,6 +59,18 @@
   "ts": "2026-12-26T21:13:41",
   "was": "eax"
  },
+ "1000d340": {
+  "attempt": 3,
+  "file": "src/native/free/XiFileImpl_execUserDirectory_step_ByteSwap32_shared_step_wrapper_1000d340.c",
+  "hsha": "5bd1a7023daa654c8b069719ad4b12385f18a2d2",
+  "inc": {
+   "XiFileImpl_execUserDirectory_step_ByteSwap32_shared_step_1000d230.h": "24d63a6a12cba6e9ffe1684d7a0bc18c869976ae"
+  },
+  "model": "flash",
+  "sha": "0591a71fd3ae382d7ff5eefa56cad281cecd4a45",
+  "ts": "2026-12-27T17:52:54",
+  "was": "eax"
+ },
  "100196c0": {
   "attempt": 1,
   "file": "src/native/free/CYyBlendQue_dtor_100196c0.c",
@@ -1012,13 +1024,13 @@
   "was": "memory"
  },
  "1011b900": {
-  "attempt": 1,
+  "attempt": 3,
   "file": "src/native/free/CTkMenuData_Store_compute_helper_1011b900.c",
-  "hsha": "0d5dfce6b2b87ae8ecf12dc83d14176e70abb7cd",
+  "hsha": "675385ebcadbf65ac1bf5470c467d98155fad259",
   "inc": {},
-  "model": "qwen4",
-  "sha": "54ed4c2a4df0b03d98538d17bc20b0da78983b96",
-  "ts": "2026-12-26T23:49:37",
+  "model": "flash",
+  "sha": "5a1f52e4da869c36baabdecc7202c03cfb1da36d",
+  "ts": "2026-12-27T18:17:35",
   "was": "eax"
  },
  "1011c900": {
@@ -1574,6 +1586,16 @@
   "sha": "5c8c3f931b99d01af20704ecf090e23c1a40b268",
   "ts": "2026-12-26T18:41:11",
   "was": "fault"
+ },
+ "101d31e0": {
+  "attempt": 2,
+  "file": "src/native/free/YkMyroom_GetFurnitureProperty_101d31e0.c",
+  "hsha": "c4b7c23c1d2e94158bd0e8c0ba988cedd9ae3b13",
+  "inc": {},
+  "model": "flash",
+  "sha": "240b1c63e42322aec9b7209f791aff80dd9ff302",
+  "ts": "2026-12-27T18:45:50",
+  "was": "eax"
  },
  "101d3290": {
   "attempt": 1,
