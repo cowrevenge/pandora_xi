@@ -6202,7 +6202,7 @@ entry	state	tier	needs	file
 10205c40	true64	gold	-	YkWndPartyLeader1/YkWndPartyLeader1_YkWndPartyLeader1_empty_vslot102_10205c40.c
 10206280	true64	fail	-	YkWndPartyLeader1/YkWndPartyLeader1_fn_10206280_10206280.c
 10206330	true64	fail	-	YkWndPartyLeader1/YkWndPartyLeader1_fn_10206330_10206330.c
-102065a0	true64	fail	-	free/TextEntryPromptMenu_wraps_DestroyDrawMenu_P15CTkMenuCtrlDatac_102065a0.c
+102065a0	true64	noisy	-	free/TextEntryPromptMenu_wraps_DestroyDrawMenu_P15CTkMenuCtrlDatac_102065a0.c
 10206b10	true64	fail	-	menu_plnt1/Plant1Menu_OnActive_10206b10.c
 10206b20	true64	noisy	-	free/plant_menu_set_active_flag_10206b20.c
 10206b40	true64	fail	-	menu_plnt2/Plant2Menu_OnActive_10206b40.c
