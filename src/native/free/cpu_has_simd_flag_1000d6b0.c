@@ -5,6 +5,6 @@
 uint32_t cpu_has_simd_flag(void)
 {
     uintptr_t p = g_104566e8;
-    return ((uint32_t)p & 0xFFFFFF00u) | ((uint32_t)((uint8_t)((struct o_1000d670_eax *)p)->f_c));
+    return ((uint32_t)p & 0xFFFFFF00u) | ((uint32_t)((uint8_t)((struct o_1000d670_v0 *)p)->f_c));
     return 0u;
 }

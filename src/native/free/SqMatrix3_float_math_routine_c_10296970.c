@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "SqMatrix3_float_math_routine_c_10296970.h"
 
-void SqMatrix3_float_math_routine_c(struct o_10296970_0 *param_1, struct o_10296970_1 *param_2)
+void SqMatrix3_float_math_routine_c(struct o_1027a9f0_0 *param_1, struct o_1027a9f0_0 *param_2)
 {
     param_1->f_0 = param_1->f_0 - param_2->f_0;
     param_1->f_4 = param_1->f_4 - param_2->f_4;
@@ -17,4 +17,4 @@ void SqMatrix3_float_math_routine_c(struct o_10296970_0 *param_1, struct o_10296
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqMatrix3_float_math_routine_c(a0, a1) SqMatrix3_float_math_routine_c((struct o_10296970_0 *)(uintptr_t)(a0), (struct o_10296970_1 *)(uintptr_t)(a1))
+#define SqMatrix3_float_math_routine_c(a0, a1) SqMatrix3_float_math_routine_c((struct o_1027a9f0_0 *)(uintptr_t)(a0), (struct o_1027a9f0_0 *)(uintptr_t)(a1))

@@ -1,22 +1,20 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10089e80.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10089e80 */
+#define XI_TYPED
 #include "XiAtelBuff_ctor_v_step_input_action_value_get_10089e80.h"
 
-uint32_t XiAtelBuff_ctor_v_step_input_action_value_get(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx)
+uint32_t XiAtelBuff_ctor_v_step_input_action_value_get(uint32_t arg1, uint32_t arg2, uint8_t *arg3, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-double d2;
+    double d2;
     uint32_t eax;
     uint32_t ecx;
     uint32_t t1;
     uint32_t t3;
     double x0;
-
-    pnx_gcall_at(pnx_esp, 0x10123970u, 0x2u, 0u, (uint32_t)(uintptr_t)(arg1), 0u, 2u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg2));
-    t1 = (*out_ecx);
+    XI_CALL((uintptr_t)c_10123970, 0x2u, (uintptr_t)0u, (uintptr_t)arg1, (uintptr_t)0u, 2u, (uintptr_t)arg1, (uintptr_t)arg2);
+    t1 = (uint32_t)(*out_ecx);
     d2 = xi_fpop(pnx_st, pnx_top);
-    t3 = (t1 & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg3) + (0));
-    if ((uint8_t)t3 == 0u)
+    t3 = (t1 & 0xffffff00u) | (*arg3);
+    if (((uint8_t)t3) == 0u)
     {
         eax = (uint8_t)t3;
         ecx = t3;
@@ -25,22 +23,31 @@ double d2;
     }
     eax = (uint8_t)t3;
     x0 = d2;
-    if (eax != 1u) goto L_10089ed2;
+    if (eax != 1u)
+    {
+        goto L_10089ed2;
+    }
     eax = eax - 1u;
-    if (x0 == (double)(XI_GLOBAL(float, 0x103295d8u))) goto L_10089ebd;
-    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(float, 0x103295d8u)));
+    if (x0 == ((double)g_103295d8))
+    {
+        goto L_10089ebd;
+    }
+    xi_fpush(pnx_st, pnx_top, (double)g_103295d8);
     return eax;
-L_10089ebd: ;
-    xi_st8(XI_PTR(unsigned char *, arg3) + (0), (uint8_t)(0u));
+L_10089ebd:;
+    *arg3 = (uint8_t)0u;
     xi_fpush(pnx_st, pnx_top, x0);
     return eax;
-L_10089ec1: ;
-    if (x0 != (double)(XI_GLOBAL(float, 0x103295d8u)))
+L_10089ec1:;
+    if (x0 != ((double)g_103295d8))
     {
-        xi_st8(XI_PTR(unsigned char *, arg3) + (0), (uint8_t)((uint8_t)((uint8_t)ecx + 1u)));
+        *arg3 = (uint8_t)((uint8_t)(((uint8_t)ecx) + 1u));
     }
-L_10089ed2: ;
+L_10089ed2:;
     xi_fpush(pnx_st, pnx_top, x0);
     return eax;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiAtelBuff_ctor_v_step_input_action_value_get(a0, a1, a2, a3, a4, a5, a6, a7) XiAtelBuff_ctor_v_step_input_action_value_get((a0), (a1), (uint8_t *)(uintptr_t)(a2), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a7))

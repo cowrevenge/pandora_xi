@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "merit_get_record_100e4c00.h"
 
-uint32_t merit_get_record(struct o_100e4c00_0 *arg1, uint32_t arg2)
+uintptr_t merit_get_record(struct o_100e4c00_0 *arg1, uint32_t arg2)
 {
     uint32_t ecx;
     if (arg1 == 0)
@@ -25,4 +25,4 @@ L_100e4c28:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define merit_get_record(a0, a1) merit_get_record((struct o_100e4c00_0 *)(uintptr_t)(a0), (a1))
+#define merit_get_record(a0, a1) ((uint32_t)(uintptr_t)merit_get_record((struct o_100e4c00_0 *)(uintptr_t)(a0), (a1)))

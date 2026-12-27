@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "FsWordEntry_logic_small_101bc760.h"
 
-void FsWordEntry_logic_small(struct o_101bc760_0 *self, struct o_101bc760_1 *arg1, uint32_t *out_edx)
+void FsWordEntry_logic_small(struct o_101bc760_0 *self, struct o_101bc760_1 *arg1, uintptr_t *out_edx)
 {
     uint32_t t1;
     uint32_t t2;
@@ -33,4 +33,4 @@ void FsWordEntry_logic_small(struct o_101bc760_0 *self, struct o_101bc760_1 *arg
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsWordEntry_logic_small(a0, a1, a2) FsWordEntry_logic_small((struct o_101bc760_0 *)(uintptr_t)(a0), (struct o_101bc760_1 *)(uintptr_t)(a1), (a2))
+#define FsWordEntry_logic_small(a0, a1, a2) FsWordEntry_logic_small((struct o_101bc760_0 *)(uintptr_t)(a0), (struct o_101bc760_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

@@ -1,22 +1,25 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10158ae0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10158ae0 */
+#define XI_TYPED
 #include "TargetMenu_MoveByDirectionIf58_10158ae0.h"
+
+/* not converted yet: BINDATAtoMenber */
+#ifdef XI_JUDGE32
 #include "BINDATAtoMenber_10159970.h"
-
-uint32_t TargetMenu_MoveByDirectionIf58(uint32_t *param_1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+#define BINDATAtoMenber(a0, a1, a3) (BINDATAtoMenber)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3))
+#else
+extern void BINDATAtoMenber(uintptr_t, uintptr_t, uintptr_t *);
+#endif
+uint32_t TargetMenu_MoveByDirectionIf58(struct o_10158ae0_0 *param_1, uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    if ((((int8_t)(*(uint8_t *)((char *)(param_1) + 89u)) == '\0') && ((int32_t)(*(uint32_t *)((char *)(param_1) + 196u)) == 0)) ||
-         ((int8_t)(*(uint8_t *)((char *)(param_1) + 88u)) == '\0')) {
+    if (((((int8_t)param_1->f_59) == '\0') && (((int32_t)param_1->f_c4) == 0)) || (((int8_t)param_1->f_58) == '\0'))
+    {
         return 0;
-      }
-      return (BINDATAtoMenber(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx), pnx_esp, out_edx), 0u);
-      return 1;
-    return 0;   /* fell through: no tail call taken, run the epilogue */
-/* COW_LIFTED END */
+    }
+    return (BINDATAtoMenber((uintptr_t)((void *)(*out_ecx)), (uint32_t)(*out_edx), out_edx), 0u);
+    return 1;
+    return 0;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define TargetMenu_MoveByDirectionIf58(a0, a1, a2, a3, a4) TargetMenu_MoveByDirectionIf58((struct o_10158ae0_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

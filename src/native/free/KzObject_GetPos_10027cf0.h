@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t KzObject_GetPos(struct o_10027cf0_0 *self, struct o_10027cf0_1 *src);
+uint32_t KzObject_GetPos(struct o_10027cf0_0 *self, struct o_1000d950_0 *src);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define KzObject_GetPos(a0, a1) KzObject_GetPos((struct o_10027cf0_0 *)(uintptr_t)(a0), (struct o_10027cf0_1 *)(uintptr_t)(a1))
+#define KzObject_GetPos(a0, a1) KzObject_GetPos((struct o_10027cf0_0 *)(uintptr_t)(a0), (struct o_1000d950_0 *)(uintptr_t)(a1))
 #endif

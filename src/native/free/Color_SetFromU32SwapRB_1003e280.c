@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "Color_SetFromU32SwapRB_1003e280.h"
 
-void Color_SetFromU32SwapRB(struct o_1003e280_0 *self, uint32_t arg1, uint32_t *out_edx)
+void Color_SetFromU32SwapRB(struct o_1003df90_0 *self, uint32_t arg1, uintptr_t *out_edx)
 {
     self->f_2 = (uint8_t)((uint8_t)arg1);
     self->f_1 = (uint8_t)((uint8_t)(arg1 >> 8u));
@@ -13,4 +13,4 @@ void Color_SetFromU32SwapRB(struct o_1003e280_0 *self, uint32_t arg1, uint32_t *
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Color_SetFromU32SwapRB(a0, a1, a2) Color_SetFromU32SwapRB((struct o_1003e280_0 *)(uintptr_t)(a0), (a1), (a2))
+#define Color_SetFromU32SwapRB(a0, a1, a2) Color_SetFromU32SwapRB((struct o_1003df90_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2))

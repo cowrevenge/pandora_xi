@@ -1,28 +1,32 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100d1c30.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100d1c30 */
+#define XI_TYPED
 #include "XiSkeletonActor_ReadEMotionRes_i_100d1c30.h"
 #include "CXiActor_GetModelByteEE_10084400.h"
 
-void XiSkeletonActor_ReadEMotionRes_i(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void XiSkeletonActor_ReadEMotionRes_i(struct o_100d1c30_0 *param_1, uint32_t param_2, uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-*out_esi = (*out_ecx);
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t uVar1;
-    if (param_2 < 0x40) {
-        uVar1 = CXiActor_GetModelByteEE(XI_CAST(unsigned char *, param_1));
-        switch(uVar1) {
-        case 0:
-        case 1:
-        case 2:
-        case 6:
-        case 7:
-          xi_st32(XI_PTR(unsigned char *, param_1) + (2208), (uint32_t)(param_2));
-          xi_st8(XI_PTR(unsigned char *, param_1) + (2212), (uint8_t)(3));
+    *out_esi = (uint32_t)(*out_ecx);
+    uintptr_t uVar1;
+    if (param_2 < 0x40)
+    {
+        uVar1 = CXiActor_GetModelByteEE((struct o_10084400_0 *)param_1);
+        switch ((uint32_t)uVar1)
+        {
+            case 0:
+                ;
+            case 1:
+                ;
+            case 2:
+                ;
+            case 6:
+                ;
+            case 7:
+                param_1->f_8a0 = param_2;
+                param_1->f_8a4 = (uint8_t)3;
         }
-      }
-      return;
-/* COW_LIFTED END */
+    }
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiSkeletonActor_ReadEMotionRes_i(a0, a1, a2, a3, a4, a5) XiSkeletonActor_ReadEMotionRes_i((struct o_100d1c30_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

@@ -1,27 +1,30 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10155f00.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10155f00 */
+#define XI_TYPED
 #include "TargetMenuSubF_do_InitTextRecordB_10155f00.h"
+
+/* not converted yet: TargetMenu_InitTextRecordB */
+#ifdef XI_JUDGE32
 #include "TargetMenu_InitTextRecordB_10156080.h"
-
-void TargetMenuSubF_do_InitTextRecordB(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5, uint32_t param_6, uint32_t param_7, uint32_t param_8, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+#define TargetMenu_InitTextRecordB(a0, a1, a2, a3, a4, a5, a6, a7, a9, a10) (TargetMenu_InitTextRecordB)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10))
+#else
+extern void TargetMenu_InitTextRecordB(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+#endif
+void TargetMenuSubF_do_InitTextRecordB(struct o_10155ea0_0 *param_1, struct x_menu_conf1 *param_2, uintptr_t param_3, uintptr_t param_4, uintptr_t param_5, uintptr_t param_6, uintptr_t param_7, uintptr_t param_8, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-*out_esi = (*out_ecx);
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    xi_st32(XI_PTR(unsigned char *, param_1) + (36), (uint32_t)(param_7));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (40), (uint32_t)(param_8));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (8), (uint32_t)(param_3));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (4), (uint32_t)(param_2));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (12), (uint32_t)(param_4));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (16), (uint32_t)(param_5));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (32), (uint32_t)(param_6));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x10335180u));
-      (TargetMenu_InitTextRecordB(XI_CAST(unsigned char *, param_1), param_2, param_3, param_4, param_5, param_6, param_7, param_8, (pnx_esp - 0x20u), &pnx_callee_ecx, out_edx), 0u);
-      *out_eax = (uint32_t)(param_1); return;
-/* COW_LIFTED END */
+    uintptr_t pnx_callee_ecx = 0u;
+    *out_esi = (uint32_t)(*out_ecx);
+    param_1->f_24 = param_7;
+    param_1->f_28 = param_8;
+    param_1->f_8 = param_3;
+    param_1->f_4 = (uintptr_t)param_2;
+    param_1->f_c = param_4;
+    param_1->f_10 = (struct o_100684f0_2 *)param_5;
+    param_1->f_20 = param_6;
+    param_1->f_0 = (struct o_n4879 *)c_10335180;
+    (TargetMenu_InitTextRecordB((uintptr_t)param_1, (uintptr_t)param_2, param_3, param_4, param_5, param_6, param_7, param_8, &pnx_callee_ecx, out_edx), 0u);
+    *out_eax = (uintptr_t)param_1;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define TargetMenuSubF_do_InitTextRecordB(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) TargetMenuSubF_do_InitTextRecordB((struct o_10155ea0_0 *)(uintptr_t)(a0), (struct x_menu_conf1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12))

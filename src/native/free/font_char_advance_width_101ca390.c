@@ -1,19 +1,26 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101ca390.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101ca390 */
+#define XI_TYPED
 #include "font_char_advance_width_101ca390.h"
+
+/* not converted yet: font_char_advance */
+#ifdef XI_JUDGE32
 #include "font_char_advance_1011d840.h"
-
-uint32_t font_char_advance_width(uint32_t arg, uint32_t pnx_sp0_src)
+#define font_char_advance(a0, a1, a2, a3) ((uintptr_t)(uint32_t)(font_char_advance)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3)))
+#else
+extern uintptr_t font_char_advance(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+#endif
+uintptr_t font_char_advance_width(uintptr_t arg)
 {
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x8u;
-const unsigned char *buf = pnx_sp0 - (8);
-    xi_st32(pnx_sp0 + (-8), (uint32_t)(0u));
-    xi_st32(pnx_sp0 + (-4), (uint32_t)(0u));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x8u);
-    font_char_advance(arg, (uint32_t)(uintptr_t)(buf), 0u, &pnx_callee_edx);
-
-    return xi_ld32(pnx_sp0 + (-8));
+    uintptr_t l_8;
+    uint32_t l_4;
+    uintptr_t pnx_callee_edx = 0u;
+    uintptr_t *buf = &l_8;
+    l_8 = 0u;
+    l_4 = 0u;
+    ((uint32_t)font_char_advance(arg, (uintptr_t)buf, 0u, &pnx_callee_edx));
+    return l_8;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define font_char_advance_width(a0, a1) ((uint32_t)(uintptr_t)font_char_advance_width((uintptr_t)(uintptr_t)(a0)))

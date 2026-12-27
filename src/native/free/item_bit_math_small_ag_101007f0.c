@@ -1,33 +1,27 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101007f0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101007f0 */
+#define XI_TYPED
 #include "item_bit_math_small_ag_101007f0.h"
+
+/* not converted yet: item_bit_math_routine_a */
+#ifdef XI_JUDGE32
 #include "item_bit_math_routine_a_101003e0.h"
-
-uint32_t item_bit_math_small_ag(uint32_t arg0, uint32_t arg1, uint32_t edx, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_edx)
+#define item_bit_math_routine_a(a0, a1, a2) (item_bit_math_routine_a)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2))
+#else
+extern void item_bit_math_routine_a(uintptr_t, uintptr_t, uintptr_t);
+#endif
+uint32_t item_bit_math_small_ag(struct o_1006b270_1 *arg0, uint32_t arg1, uint32_t edx, uint32_t arg_0x8, uint32_t arg_0xc, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-uint32_t eax = arg_0xc;
-
-    arg_0x8 = (uint32_t)(0x62u);
-
+    uint32_t eax = arg_0xc;
+    arg_0x8 = 0x62u;
     eax &= 0xFFFFu;
     *out_eax = eax;
-
-    arg_0xc = (uint32_t)(eax);
-
-    /*
-     * The original tail-jumps to 0x101003e0 with the same stack arguments.
-     * The target is cdecl with three stack arguments and a bare ret, so the
-     * caller pops 12 bytes.  For this unit, rt_return is given the bytes the
-     * target pops itself, which is 0.
-     */
+    arg_0xc = eax;
     uint32_t arg2 = arg_0xc;
-
-    uint32_t result = (item_bit_math_routine_a(arg0, arg1, arg2), 0u);
-
-    /* Preserve edx exactly as the target leaves it. */
-    *out_edx = (*out_edx);
-
+    uint32_t result = (item_bit_math_routine_a((uintptr_t)arg0, arg1, arg2), 0u);
+    *out_edx = (uint32_t)(*out_edx);
     return result;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define item_bit_math_small_ag(a0, a1, a2, a3, a4, a5, a6, a7) item_bit_math_small_ag((struct o_1006b270_1 *)(uintptr_t)(a0), (a1), (a2), (a4), (a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))

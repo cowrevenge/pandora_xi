@@ -1,50 +1,72 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10226d80.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10226d80 */
+#define XI_TYPED
 #include "KaListBox_do_player_is_on_chocobo_10226d80.h"
-#include "KmItem_fn_100fc160_100fc160.h"
 #include "YkMyroom_fn_101cbe90_101cbe90.h"
 #include "call_player_actor_status_is_stub_101cbe70.h"
-#include "menu_abisortw_DrawStr_shared_step_10226e50.h"
 #include "player_is_on_chocobo_101cbe50.h"
 #include "player_is_on_mount_101cbe60.h"
 #include "player_status_blocks_action_101cbec0.h"
 
-void KaListBox_do_player_is_on_chocobo(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: KmItem_fn_100fc160 */
+#ifdef XI_JUDGE32
+#include "KmItem_fn_100fc160_100fc160.h"
+#define KmItem_fn_100fc160() ((uintptr_t)(uint32_t)(KmItem_fn_100fc160)())
+#else
+extern uintptr_t KmItem_fn_100fc160(void);
+#endif
+/* not converted yet: menu_abisortw_DrawStr_shared_step */
+#ifdef XI_JUDGE32
+#include "menu_abisortw_DrawStr_shared_step_10226e50.h"
+#define menu_abisortw_DrawStr_shared_step(a0, a1, a2, a3, a5, a6, a7, a8, a9, a10) ((uintptr_t)(uint32_t)(menu_abisortw_DrawStr_shared_step)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a5), (a6), (a7), (a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10)))
+#else
+extern uintptr_t menu_abisortw_DrawStr_shared_step(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *);
+#endif
+void KaListBox_do_player_is_on_chocobo(uintptr_t param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
     double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
+    uint32_t pnx_callee_top = 0u;
     char cVar1;
-    uint32_t uVar2;
-    int iVar3;
+    uintptr_t uVar2;
+    uint32_t iVar3;
     cVar1 = (call_player_actor_status_is_stub((*out_eax), &pnx_callee_ecx, out_edx), 0u);
-      if (cVar1 != '\0') {
-        *out_eax = (uint32_t)(4); return;
-      }
-      cVar1 = (player_is_on_chocobo((*out_eax), &pnx_callee_ecx, out_edx), 0u);
-      if (cVar1 == '\0') {
+    if (cVar1 != '\0')
+    {
+        *out_eax = 4;
+        return;
+    }
+    cVar1 = (player_is_on_chocobo((*out_eax), &pnx_callee_ecx, out_edx), 0u);
+    if (cVar1 == '\0')
+    {
         cVar1 = (player_is_on_mount((*out_eax), &pnx_callee_ecx, out_edx), 0u);
-        if (cVar1 == '\0') {
-          cVar1 = (YkMyroom_fn_101cbe90(out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
-          if (cVar1 != '\0') {
-            *out_eax = (uint32_t)(5); return;
-          }
-          cVar1 = (player_status_blocks_action(out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
-          if (cVar1 != '\0') {
-            *out_eax = (uint32_t)(6); return;
-          }
-          uVar2 = KmItem_fn_100fc160();
-          if ((uVar2 & 0x100) == 0) {
-            iVar3 = menu_abisortw_DrawStr_shared_step(XI_CAST(unsigned char *, 275148868u), param_1, 0, 0, (pnx_esp - 0x10u), 0, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, out_edx);
-            *out_eax = (uint32_t)(iVar3 != 0); return;
-          }
-          *out_eax = (uint32_t)(2); return;
+        if (cVar1 == '\0')
+        {
+            cVar1 = (YkMyroom_fn_101cbe90(out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+            if (cVar1 != '\0')
+            {
+                *out_eax = 5;
+                return;
+            }
+            cVar1 = (player_status_blocks_action(out_eax, &pnx_callee_ecx, out_edx), (uint32_t)(*out_eax));
+            if (cVar1 != '\0')
+            {
+                *out_eax = 6;
+                return;
+            }
+            uVar2 = KmItem_fn_100fc160();
+            if (((uint32_t)uVar2 & 0x100) == 0)
+            {
+                iVar3 = ((uint32_t)menu_abisortw_DrawStr_shared_step((uintptr_t)(&g_10667044), param_1, 0, 0, 0, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, out_edx));
+                *out_eax = (uint32_t)(iVar3 != 0);
+                return;
+            }
+            *out_eax = 2;
+            return;
         }
-      }
-      *out_eax = (uint32_t)(3); return;
-/* COW_LIFTED END */
+    }
+    *out_eax = 3;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define KaListBox_do_player_is_on_chocobo(a0, a1, a2, a3, a4) KaListBox_do_player_is_on_chocobo((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

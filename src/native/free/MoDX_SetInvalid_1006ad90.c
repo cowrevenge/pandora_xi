@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "MoDX_SetInvalid_1006ad90.h"
 
-void MoDX_SetInvalid(struct o_1006ad90_0 *param_1)
+void MoDX_SetInvalid(struct o_1000d950_0 *param_1)
 {
     param_1->f_0 = 0xffffffff;
     param_1->f_4 = 0;
@@ -11,4 +11,4 @@ void MoDX_SetInvalid(struct o_1006ad90_0 *param_1)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define MoDX_SetInvalid(a0) MoDX_SetInvalid((struct o_1006ad90_0 *)(uintptr_t)(a0))
+#define MoDX_SetInvalid(a0) MoDX_SetInvalid((struct o_1000d950_0 *)(uintptr_t)(a0))

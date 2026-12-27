@@ -1,24 +1,22 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101d6740.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101d6740 */
+#define XI_TYPED
 #include "YkMyroom_wraps_InitBase_101d6740.h"
 #include "Yk_InitBase_101f67c0.h"
 
-void YkMyroom_wraps_InitBase(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+void YkMyroom_wraps_InitBase(struct o_101d6740_0 *param_1, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    Yk_InitBase(XI_CAST(unsigned char *, param_1), 0, (*out_edx), (pnx_esp - 0x8u), &pnx_callee_ecx, &pnx_callee_edx);
-      xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x103384c8u));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (84), (uint32_t)(0xffffffff));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (92), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (96), (uint32_t)(0));
-      xi_st8(XI_PTR(unsigned char *, param_1) + (80), (uint8_t)(1));
-      xi_st8(XI_PTR(unsigned char *, param_1) + (81), (uint8_t)(0));
-      *out_eax = (uint32_t)(param_1); return;
-/* COW_LIFTED END */
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edx = 0u;
+    Yk_InitBase((struct o_101f67c0_0 *)param_1, 0, (uint32_t)(*out_edx), &pnx_callee_ecx, &pnx_callee_edx);
+    param_1->f_0 = (uintptr_t)c_103384c8;
+    param_1->f_54 = 0xffffffff;
+    param_1->f_5c = 0;
+    param_1->f_60 = 0;
+    param_1->f_50 = (uint8_t)1;
+    param_1->f_51 = (uint8_t)0;
+    *out_eax = (uintptr_t)param_1;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkMyroom_wraps_InitBase(a0, a1, a2, a3) YkMyroom_wraps_InitBase((struct o_101d6740_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

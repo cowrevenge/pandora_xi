@@ -1,23 +1,23 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10227080.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10227080 */
+#define XI_TYPED
 #include "MenuPanels_ConstructBuffersAt8_shared_step_10227080.h"
 #include "Allocator_Generic_10311bfb.h"
 
-uint32_t MenuPanels_ConstructBuffersAt8_shared_step(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src)
+uintptr_t MenuPanels_ConstructBuffersAt8_shared_step(struct o_10227080_0 *self, uintptr_t in_eax, uintptr_t in_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t t1;
-    xi_st32(self + (12), (uint32_t)(0xffffffffu));
-    xi_st32(self + (8), (uint32_t)(0u));
-    xi_st32(self + (4), (uint32_t)(0u));
-    xi_st32(self + (0), (uint32_t)(0u));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = Allocator_Generic(0x1800u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-    xi_st32(self + (0), (uint32_t)(t1));
-    return (uint32_t)(uintptr_t)(self);
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edx = 0u;
+    uint32_t t1;
+    self->f_c = 0xffffffffu;
+    self->f_8 = 0u;
+    self->f_4 = 0u;
+    self->f_0 = 0u;
+    t1 = (uint32_t)Allocator_Generic(XI_ROOM(0x1800u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    self->f_0 = t1;
+    return (uintptr_t)self;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define MenuPanels_ConstructBuffersAt8_shared_step(a0, a1, a2, a3) ((uint32_t)(uintptr_t)MenuPanels_ConstructBuffersAt8_shared_step((struct o_10227080_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2)))

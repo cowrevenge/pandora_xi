@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-struct o_10074f60_eax *TaskAndTextArgs_logic_small(struct o_10074f60_0 *self, uint32_t edx, uint32_t in_edx);
+uintptr_t TaskAndTextArgs_logic_small(struct o_10074f60_0 *self, uint32_t edx, uint32_t in_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
 #define TaskAndTextArgs_logic_small(a0, a1, a2) ((uint32_t)(uintptr_t)TaskAndTextArgs_logic_small((struct o_10074f60_0 *)(uintptr_t)(a0), (a1), (a2)))
 #endif

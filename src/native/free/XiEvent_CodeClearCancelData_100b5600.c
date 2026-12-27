@@ -1,21 +1,17 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100b5600.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100b5600 */
+#define XI_TYPED
 #include "XiEvent_CodeClearCancelData_100b5600.h"
 
-void XiEvent_CodeClearCancelData(uint32_t *param_1)
+void XiEvent_CodeClearCancelData(struct o_100afcf0_0 *param_1)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    XI_GLOBAL(uint32_t, 0x104886b8u) = (uint32_t)(0);
-;
-      if ((XI_GLOBAL(uint32_t, 0x10488b00u)) != '\0') {
-        XI_GLOBAL(uint32_t, 0x10485a70u) = (uint32_t)(0);
-;
-      }
-      *(uint16_t *)((char *)(param_1) + 598u) = (uint16_t)(uintptr_t)((*(uint16_t *)((char *)(param_1) + 598u)) + 1);
-;
-      return;
-/* COW_LIFTED END */
+    g_104886b8.f_0_4 = 0;
+    if (g_10488b00.f_0_4 != '\0')
+    {
+        g_10485a70.f_0_4 = 0;
+    }
+    param_1->f_256 = (uint16_t)((uint32_t)(param_1->f_256 + 1));
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiEvent_CodeClearCancelData(a0) XiEvent_CodeClearCancelData((struct o_100afcf0_0 *)(uintptr_t)(a0))

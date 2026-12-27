@@ -1,26 +1,30 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1022f510.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1022f510 */
+#define XI_TYPED
 #include "MenuPanelsSubD_deleting_dtor_1022f510.h"
-#include "KaMenuMagicSel_dtor_102218c0.h"
 #include "MenuPanelsSubD_deleting_dtor_reset_member_helper_10230400.h"
 #include "operator_delete_10311bf0.h"
 
-void MenuPanelsSubD_deleting_dtor(uint32_t param_1, uint32_t param_2, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+/* not converted yet: KaMenuMagicSel_dtor */
+#ifdef XI_JUDGE32
+#include "KaMenuMagicSel_dtor_102218c0.h"
+#define KaMenuMagicSel_dtor(a0, a1, a3, a4) (KaMenuMagicSel_dtor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4))
+#else
+extern void KaMenuMagicSel_dtor(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+#endif
+void MenuPanelsSubD_deleting_dtor(uint32_t param_1, uint32_t param_2, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_esi = 0u;
-*out_esi = (*out_ecx);
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *out_eax = (MenuPanelsSubD_deleting_dtor_reset_member_helper(XI_CAST(uint32_t *, (*out_ecx))), 0u);
-      *out_eax = (KaMenuMagicSel_dtor(XI_CAST(unsigned char *, in_esi), 0u, (pnx_esp - 0x4u), &pnx_callee_ecx, &pnx_callee_esi), 0u);
-      if ((param_2 & 1) != 0) {
-        *out_eax = operator_delete(in_esi, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx);
-      }
-      *out_eax = (uint32_t)(param_1); return;
-/* COW_LIFTED END */
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    *out_esi = (uintptr_t)((uintptr_t *)(*out_ecx));
+    *out_eax = (MenuPanelsSubD_deleting_dtor_reset_member_helper(((uintptr_t *)(*out_ecx))), 0u);
+    *out_eax = (KaMenuMagicSel_dtor(in_esi, 0u, &pnx_callee_ecx, &pnx_callee_esi), 0u);
+    if ((param_2 & 1) != 0)
+    {
+        *out_eax = operator_delete(in_esi, out_eax, &pnx_callee_ecx);
+    }
+    *out_eax = param_1;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define MenuPanelsSubD_deleting_dtor(a0, a1, a2, a3, a4, a5, a6, a7) MenuPanelsSubD_deleting_dtor((a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))

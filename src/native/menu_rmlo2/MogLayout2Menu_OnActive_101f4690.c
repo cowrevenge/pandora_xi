@@ -4,6 +4,6 @@
 
 void MogLayout2Menu_OnActive(void)
 {
-    g_10662f78.f_25c->f_7e4 = (uint8_t)1;
+    ((struct o_101d3200_v3 *)g_106631d4)->f_7e4 = (uint8_t)1;
     return;
 }

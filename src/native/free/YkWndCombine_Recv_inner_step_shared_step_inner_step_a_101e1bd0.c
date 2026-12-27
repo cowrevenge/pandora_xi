@@ -1,28 +1,56 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101e1bd0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101e1bd0 */
+#define XI_TYPED
 #include "YkWndCombine_Recv_inner_step_shared_step_inner_step_a_101e1bd0.h"
-#include "YkWndCombine_Recv_inner_step_shared_step_inner_step_a_inner_step_101e2660.h"
-#include "YkWndCombine_Recv_inner_step_shared_step_inner_step_a_inner_step_a_101e2600.h"
-#include "YkWndCombine_Recv_inner_step_shared_step_inner_step_a_inner_step_b_101e25b0.h"
-#include "YkWndCombine_Recv_inner_step_shared_step_inner_step_a_inner_step_c_101e2550.h"
-#include "YkWndCombine_do_game_get_member_indirect_b_shared_step_101e1eb0.h"
 
-uint32_t YkWndCombine_Recv_inner_step_shared_step_inner_step_a(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+/* not converted yet: YkWndCombine_do_game_get_member_indirect_b_shared_step */
+#ifdef XI_JUDGE32
+#include "YkWndCombine_do_game_get_member_indirect_b_shared_step_101e1eb0.h"
+#define YkWndCombine_do_game_get_member_indirect_b_shared_step(a0, a1, a2, a3, a4, a5, a7, a8, a9) (YkWndCombine_do_game_get_member_indirect_b_shared_step)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9))
+#else
+extern void YkWndCombine_do_game_get_member_indirect_b_shared_step(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+/* not converted yet: YkWndCombine_Recv_inner_step_shared_step_inner_step_a_inner_step_c */
+#ifdef XI_JUDGE32
+#include "YkWndCombine_Recv_inner_step_shared_step_inner_step_a_inner_step_c_101e2550.h"
+#define YkWndCombine_Recv_inner_step_shared_step_inner_step_a_inner_step_c(a0, a1) ((uintptr_t)(uint32_t)(YkWndCombine_Recv_inner_step_shared_step_inner_step_a_inner_step_c)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1)))
+#else
+extern uintptr_t YkWndCombine_Recv_inner_step_shared_step_inner_step_a_inner_step_c(uintptr_t, uintptr_t);
+#endif
+/* not converted yet: YkWndCombine_Recv_inner_step_shared_step_inner_step_a_inner_step_b */
+#ifdef XI_JUDGE32
+#include "YkWndCombine_Recv_inner_step_shared_step_inner_step_a_inner_step_b_101e25b0.h"
+#define YkWndCombine_Recv_inner_step_shared_step_inner_step_a_inner_step_b(a0, a1) ((uintptr_t)(uint32_t)(YkWndCombine_Recv_inner_step_shared_step_inner_step_a_inner_step_b)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1)))
+#else
+extern uintptr_t YkWndCombine_Recv_inner_step_shared_step_inner_step_a_inner_step_b(uintptr_t, uintptr_t);
+#endif
+/* not converted yet: YkWndCombine_Recv_inner_step_shared_step_inner_step_a_inner_step_a */
+#ifdef XI_JUDGE32
+#include "YkWndCombine_Recv_inner_step_shared_step_inner_step_a_inner_step_a_101e2600.h"
+#define YkWndCombine_Recv_inner_step_shared_step_inner_step_a_inner_step_a(a0, a1, a2) ((uintptr_t)(uint32_t)(YkWndCombine_Recv_inner_step_shared_step_inner_step_a_inner_step_a)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2)))
+#else
+extern uintptr_t YkWndCombine_Recv_inner_step_shared_step_inner_step_a_inner_step_a(uintptr_t, uintptr_t, uintptr_t);
+#endif
+/* not converted yet: YkWndCombine_Recv_inner_step_shared_step_inner_step_a_inner_step */
+#ifdef XI_JUDGE32
+#include "YkWndCombine_Recv_inner_step_shared_step_inner_step_a_inner_step_101e2660.h"
+#define YkWndCombine_Recv_inner_step_shared_step_inner_step_a_inner_step(a0, a1, a2) (YkWndCombine_Recv_inner_step_shared_step_inner_step_a_inner_step)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2))
+#else
+extern void YkWndCombine_Recv_inner_step_shared_step_inner_step_a_inner_step(uintptr_t, uintptr_t, uintptr_t);
+#endif
+uint32_t YkWndCombine_Recv_inner_step_shared_step_inner_step_a(struct o_101e1bd0_0 *self, struct o_101e1bd0_1 *arg1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t eax;
     uint32_t ebx;
-    uint32_t ecx;
+    uintptr_t ecx;
     uint32_t edx;
-    uint32_t esi;
+    uintptr_t esi;
     uint32_t t1;
-    uint32_t t10;
-    uint32_t t11;
+    struct o_101e1bd0_v62 *t10;
+    uintptr_t t11;
     uint32_t t12;
     uint32_t t13;
-    uint32_t t14;
+    uintptr_t t14;
     uint32_t t15;
     uint32_t t16;
     uint32_t t17;
@@ -32,23 +60,25 @@ uint32_t eax;
     uint32_t t5;
     uint32_t t6;
     uint32_t t7;
-    uint32_t t8;
+    uintptr_t t8;
     uint32_t t9;
-    if (xi_ld32(self + (0)) == 0u)
+    if (self->f_0 == 0)
     {
         eax = in_eax;
         goto L_101e1c2c;
     }
-    esi = xi_ld32(self + (0));
+    esi = (uintptr_t)self->f_0;
     eax = in_eax;
     edx = in_edx;
     ebx = in_ebx;
-L_101e1be2: ;
-    if (xi_ld32(XI_PTR(unsigned char *, esi) + (0)) == 0u) goto L_101e1c25;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = YkWndCombine_Recv_inner_step_shared_step_inner_step_a_inner_step_b(XI_CAST(unsigned char *, esi), arg1);
-    t2 = (*out_edx);
-    if ((uint8_t)t1 == 0u)
+L_101e1be2:;
+    if (((struct o_101e1bd0_v4 *)esi)->f_0 == 0)
+    {
+        goto L_101e1c25;
+    }
+    t1 = ((uint32_t)YkWndCombine_Recv_inner_step_shared_step_inner_step_a_inner_step_b((uintptr_t)((struct o_101e1bd0_v4 *)esi), (uintptr_t)arg1));
+    t2 = (uint32_t)(*out_edx);
+    if (((uint8_t)t1) == 0u)
     {
         edx = t2;
         ebx = ebx & 0xffffff00u;
@@ -58,19 +88,17 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         eax = t1;
         edx = t2;
         ebx = ebx & 0xffffff00u;
-        *out_esi = esi;
-        pnx_esp = pnx_sp0_src - 0x10u;
-        (YkWndCombine_Recv_inner_step_shared_step_inner_step_a_inner_step(XI_CAST(unsigned char *, esi), arg1, edx), 0u);
-        t3 = (*out_edx);
+        *out_esi = (uintptr_t)((struct o_101e1bd0_v4 *)esi);
+        (YkWndCombine_Recv_inner_step_shared_step_inner_step_a_inner_step((uintptr_t)((struct o_101e1bd0_v4 *)esi), (uintptr_t)arg1, edx), 0u);
+        t3 = (uint32_t)(*out_edx);
         edx = t3;
         ebx = (ebx & 0xffffff00u) | 1u;
     }
     *out_ebx = ebx;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x10u;
-    t4 = YkWndCombine_Recv_inner_step_shared_step_inner_step_a_inner_step_a(XI_CAST(unsigned char *, esi), arg1, ebx);
-    t5 = (*out_edx);
-    if ((uint8_t)t4 == 0u)
+    t4 = ((uint32_t)YkWndCombine_Recv_inner_step_shared_step_inner_step_a_inner_step_a((uintptr_t)((struct o_101e1bd0_v4 *)esi), (uintptr_t)arg1, ebx));
+    t5 = (uint32_t)(*out_edx);
+    if (((uint8_t)t4) == 0u)
     {
         edx = t5;
     }
@@ -78,18 +106,16 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     {
         eax = t4;
         edx = t5;
-        *out_esi = esi;
-        pnx_esp = pnx_sp0_src - 0x10u;
-        (YkWndCombine_Recv_inner_step_shared_step_inner_step_a_inner_step(XI_CAST(unsigned char *, esi), arg1, edx), 0u);
-        t6 = (*out_edx);
+        *out_esi = (uintptr_t)((struct o_101e1bd0_v4 *)esi);
+        (YkWndCombine_Recv_inner_step_shared_step_inner_step_a_inner_step((uintptr_t)((struct o_101e1bd0_v4 *)esi), (uintptr_t)arg1, edx), 0u);
+        t6 = (uint32_t)(*out_edx);
         edx = t6;
         ebx = (ebx & 0xffffff00u) | 1u;
     }
-    pnx_esp = pnx_sp0_src - 0x10u;
-    t7 = YkWndCombine_Recv_inner_step_shared_step_inner_step_a_inner_step_c(XI_CAST(unsigned char *, esi), arg1);
+    t7 = ((uint32_t)YkWndCombine_Recv_inner_step_shared_step_inner_step_a_inner_step_c((uintptr_t)((struct o_101e1bd0_v4 *)esi), (uintptr_t)arg1));
     t8 = (*out_ecx);
-    t9 = (*out_edx);
-    if ((uint8_t)t7 != 0u)
+    t9 = (uint32_t)(*out_edx);
+    if (((uint8_t)t7) != 0u)
     {
         eax = t7;
         ecx = t8;
@@ -98,38 +124,40 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     }
     eax = t7;
     edx = t9;
-    if ((uint8_t)ebx != 0u) goto L_101e1c82;
-L_101e1c25: ;
-    if (xi_ld32(XI_PTR(unsigned char *, esi) + (32)) != 0u)
+    if (((uint8_t)ebx) != 0u)
     {
-        esi = xi_ld32(XI_PTR(unsigned char *, esi) + (32));
+        goto L_101e1c82;
+    }
+L_101e1c25:;
+    if (((struct o_101e1bd0_v4 *)esi)->f_20 != 0)
+    {
+        esi = (uintptr_t)((struct o_101e1bd0_v4 *)esi)->f_20;
         goto L_101e1be2;
     }
-L_101e1c2c: ;
+L_101e1c2c:;
     *out_ebx = in_ebx;
     *out_esi = in_esi;
-    return eax & 0xffffff00u;
-L_101e1c35: ;
-    if ((int8_t)xi_ld8(XI_PTR(unsigned char *, arg1) + (5)) >= 0)
+    return ((uint32_t)eax) & 0xffffff00u;
+L_101e1c35:;
+    if (((int8_t)arg1->f_5) >= 0)
     {
-        ecx = (ecx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg1) + (5));
-        if ((int8_t)xi_ld8(XI_PTR(unsigned char *, esi) + (5)) < 0)
+        ecx = ((uint32_t)ecx & 0xffffff00u) | arg1->f_5;
+        if (((int8_t)((struct o_101e1bd0_v4 *)esi)->f_5) < 0)
         {
-            eax = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, esi) + (5));
+            eax = (((uint32_t)eax) & 0xffffff00u) | ((struct o_101e1bd0_v4 *)esi)->f_5;
         }
         else
         {
-            eax = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, esi) + (5));
-            if ((int8_t)ecx > (int8_t)eax)
+            eax = (((uint32_t)eax) & 0xffffff00u) | ((struct o_101e1bd0_v4 *)esi)->f_5;
+            if (((int8_t)((uint32_t)ecx)) > ((int8_t)eax))
             {
-                *out_esi = esi;
+                *out_esi = (uintptr_t)((struct o_101e1bd0_v4 *)esi);
                 *out_eax = eax;
-                pnx_esp = pnx_sp0_src - 0x10u;
-                t13 = (YkWndCombine_Recv_inner_step_shared_step_inner_step_a_inner_step(XI_CAST(unsigned char *, arg1), esi, edx), 0u);
+                t13 = (YkWndCombine_Recv_inner_step_shared_step_inner_step_a_inner_step((uintptr_t)arg1, (uintptr_t)((struct o_101e1bd0_v4 *)esi), edx), 0u);
                 t14 = (*out_ecx);
-                t15 = (*out_edx);
-                t16 = xi_ld8(XI_PTR(unsigned char *, esi) + (5));
-                xi_st8(XI_PTR(unsigned char *, arg1) + (5), (uint8_t)((uint8_t)t16));
+                t15 = (uint32_t)(*out_edx);
+                t16 = ((struct o_101e1bd0_v4 *)esi)->f_5;
+                arg1->f_5 = (uint8_t)((uint8_t)t16);
                 eax = (t13 & 0xffffff00u) | t16;
                 ecx = t14;
                 edx = t15;
@@ -138,29 +166,30 @@ L_101e1c35: ;
     }
     else
     {
-        *out_esi = esi;
-        *out_eax = eax;
-        pnx_esp = pnx_sp0_src - 0x10u;
-        t10 = (YkWndCombine_Recv_inner_step_shared_step_inner_step_a_inner_step(XI_CAST(unsigned char *, arg1), esi, edx), 0u);
+        *out_esi = (uintptr_t)((struct o_101e1bd0_v4 *)esi);
+        *out_eax = (uint32_t)eax;
+        t10 = (YkWndCombine_Recv_inner_step_shared_step_inner_step_a_inner_step((uintptr_t)arg1, (uintptr_t)((struct o_101e1bd0_v4 *)esi), edx), (struct o_101e1bd0_v62 *)0);
         t11 = (*out_ecx);
-        t12 = (*out_edx);
-        eax = t10;
+        t12 = (uint32_t)(*out_edx);
+        eax = (uintptr_t)t10;
         ecx = t11;
         edx = t12;
     }
-    if (xi_ld16(XI_PTR(unsigned char *, esi) + (8)) >> 0xfu != 0u)
+    if ((((struct o_101e1bd0_v4 *)esi)->f_8 >> 0xfu) != 0u)
     {
-        xi_st8(XI_PTR(unsigned char *, arg1) + (9), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, arg1) + (9)) | 0x80u));
+        arg1->f_9 = (uint8_t)(arg1->f_9 | 0x80u);
     }
-    *out_eax = eax;
-    pnx_esp = pnx_sp0_src - 0x10u;
-    t17 = (uint32_t)(uintptr_t)((YkWndCombine_do_game_get_member_indirect_b_shared_step(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), esi, eax, edx, esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
+    *out_eax = (uintptr_t)((struct o_101e1bd0_v62 *)eax);
+    t17 = (uint32_t)((uint32_t)(YkWndCombine_do_game_get_member_indirect_b_shared_step(0x0u, (uintptr_t)self, (uintptr_t)((struct o_101e1bd0_v4 *)esi), (uintptr_t)((struct o_101e1bd0_v62 *)eax), edx, (uintptr_t)((struct o_101e1bd0_v4 *)esi), out_ecx, out_edx, &pnx_callee_esi), 0u));
     *out_ebx = in_ebx;
     *out_esi = in_esi;
     return t17 & 0xffffff00u;
-L_101e1c82: ;
+L_101e1c82:;
     *out_ebx = in_ebx;
     *out_esi = in_esi;
-    return (eax & 0xffffff00u) | 1u;
-    return eax;
+    return (((uint32_t)eax) & 0xffffff00u) | 1u;
+    return (uint32_t)eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndCombine_Recv_inner_step_shared_step_inner_step_a(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) YkWndCombine_Recv_inner_step_shared_step_inner_step_a((struct o_101e1bd0_0 *)(uintptr_t)(a0), (struct o_101e1bd0_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11))

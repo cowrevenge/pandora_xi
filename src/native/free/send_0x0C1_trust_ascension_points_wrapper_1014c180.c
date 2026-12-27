@@ -1,25 +1,21 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1014c180.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1014c180 */
+#define XI_TYPED
 #include "send_0x0C1_trust_ascension_points_wrapper_1014c180.h"
 #include "send_0x0C1_trust_ascension_points_100e50d0.h"
 
-uint32_t send_0x0C1_trust_ascension_points_wrapper(uint32_t param1, uint32_t param2, uint32_t eax, uint32_t ecx, uint32_t entry_eax, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx)
+uint32_t send_0x0C1_trust_ascension_points_wrapper(uint32_t param1, uint32_t param2, uint32_t eax, uint32_t ecx, uint32_t entry_eax, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_edx = 0u;
-if ((param2 & 0xFFu) == 0u)
+    uintptr_t pnx_callee_edx = 0u;
+    if ((param2 & 0xFFu) == 0u)
     {
-        /* mov al, byte ptr [esp + 8]; test al, al; je ret */
         return (entry_eax & 0xFFFFFF00u) | (param2 & 0xFFu);
     }
-
-    /* mov eax, dword ptr [esp + 4] */
     *out_eax = param1;
-
-    /* push eax; call 0x100e50d0; pop ecx */
-    *out_eax = send_0x0C1_trust_ascension_points(XI_CAST(unsigned char *, (*out_ecx)), param1, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx);
+    *out_eax = send_0x0C1_trust_ascension_points(((void *)(*out_ecx)), param1, 0u, out_eax, out_ecx, &pnx_callee_edx);
     *out_ecx = param1;
-
-    return (*out_eax);
+    return (uint32_t)(*out_eax);
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define send_0x0C1_trust_ascension_points_wrapper(a0, a1, a2, a3, a4, a5, a6, a7) send_0x0C1_trust_ascension_points_wrapper((a0), (a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))

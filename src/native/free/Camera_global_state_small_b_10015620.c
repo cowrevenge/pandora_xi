@@ -4,6 +4,6 @@
 
 void Camera_global_state_small_b(uint32_t param_1)
 {
-    ((struct o_10014d20_ecx *)g_104568fc)->f_14_2 = (uint16_t)param_1;
+    ((struct o_10014d20_v0 *)g_104568fc)->f_14 = (uint16_t)param_1;
     return;
 }

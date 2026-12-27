@@ -1,14 +1,12 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1018b8e0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1018b8e0 */
+#define XI_TYPED
 #include "XiZone_XiZone_call_helper_for_forward_for_OpenByDvdPos_6XiZoneFi_1018b8e0.h"
 
-void XiZone_XiZone_call_helper_for_forward_for_OpenByDvdPos_6XiZoneFi(uint32_t param_1, uint32_t in_eax, uint32_t *out_edx)
+void XiZone_XiZone_call_helper_for_forward_for_OpenByDvdPos_6XiZoneFi(uint32_t param_1, struct o_10019520_0 *in_eax, uintptr_t *out_edx)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, in_eax) + (24))), 0x10u, 0u, 0u, 0u, 3u, 1768843584u, 0u, 0u);
-      return;
-/* COW_LIFTED END */
+    XI_CALL((uintptr_t)in_eax->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)1768843584u, (uintptr_t)0u, (uintptr_t)0u);
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiZone_XiZone_call_helper_for_forward_for_OpenByDvdPos_6XiZoneFi(a0, a1, a2) XiZone_XiZone_call_helper_for_forward_for_OpenByDvdPos_6XiZoneFi((a0), (struct o_10019520_0 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

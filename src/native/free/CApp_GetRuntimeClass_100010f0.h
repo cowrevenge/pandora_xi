@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void CApp_GetRuntimeClass(struct o_10329518 **out_eax);
+void CApp_GetRuntimeClass(uintptr_t *out_eax);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define CApp_GetRuntimeClass(a0) CApp_GetRuntimeClass((struct o_10329518 **)(uintptr_t)(a0))
+#define CApp_GetRuntimeClass(a0) CApp_GetRuntimeClass((uintptr_t *)(uintptr_t)(a0))
 #endif

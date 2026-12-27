@@ -1,14 +1,17 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100178a0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100178a0 */
+#define XI_TYPED
 #include "Shader_forward_indirect_100178a0.h"
 #include "Shader_forward_indirect_shared_step_10018e90.h"
 
-void Shader_forward_indirect(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src)
+void Shader_forward_indirect(struct o_10017570_0 *self, uint32_t in_eax, uintptr_t in_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
-xi_st32(self + (0), (uint32_t)(0x10329f24u));
-    Shader_forward_indirect_shared_step((unsigned char *)(uintptr_t)(uintptr_t)(self + 0xcu), in_edx, pnx_esp, &pnx_callee_ecx, &pnx_callee_edx); return;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edx = 0u;
+    self->f_0 = (uintptr_t)c_10329f24;
+    Shader_forward_indirect_shared_step((struct o_10018e90_0 *)(&self->f_c), in_edx, &pnx_callee_ecx, &pnx_callee_edx);
+    return;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define Shader_forward_indirect(a0, a1, a2, a3) Shader_forward_indirect((struct o_10017570_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2))

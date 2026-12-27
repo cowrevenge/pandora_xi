@@ -2,4 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void frame_get_global_indirect_a(uint32_t *out_eax);
+void frame_get_global_indirect_a(uintptr_t *out_eax);
+#ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
+#define frame_get_global_indirect_a(a0) frame_get_global_indirect_a((uintptr_t *)(uintptr_t)(a0))
+#endif

@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "color_modulate_argb_101200b0.h"
 
-uint32_t color_modulate_argb(uint32_t arg1, uintptr_t arg2, uint32_t *out_edx)
+uint32_t color_modulate_argb(uintptr_t arg1, uintptr_t arg2, uintptr_t *out_edx)
 {
     uint32_t ecx;
     uint32_t edi;
@@ -10,15 +10,15 @@ uint32_t color_modulate_argb(uint32_t arg1, uintptr_t arg2, uint32_t *out_edx)
     uint32_t esi;
     uint32_t t1;
     uint32_t t2;
-    if ((((arg1 >> 0x18u) * ((uint32_t)arg2 >> 0x18u)) >> 7u) <= 0xffu)
+    if (((((uint32_t)arg1 >> 0x18u) * ((uint32_t)arg2 >> 0x18u)) >> 7u) <= 0xffu)
     {
-        esi = ((arg1 >> 0x18u) * ((uint32_t)arg2 >> 0x18u)) >> 7u;
+        esi = (((uint32_t)arg1 >> 0x18u) * ((uint32_t)arg2 >> 0x18u)) >> 7u;
     }
     else
     {
         esi = 0xffu;
     }
-    t1 = (((uint8_t)(arg1 >> 0x10u)) * ((uint8_t)((uint32_t)arg2 >> 0x10u))) >> 7u;
+    t1 = (((uint8_t)((uint32_t)arg1 >> 0x10u)) * ((uint8_t)((uint32_t)arg2 >> 0x10u))) >> 7u;
     if (t1 <= 0xffu)
     {
         edi = t1;
@@ -27,9 +27,9 @@ uint32_t color_modulate_argb(uint32_t arg1, uintptr_t arg2, uint32_t *out_edx)
     {
         edi = 0xffu;
     }
-    if (((((uint8_t)(arg1 >> 8u)) * ((uint8_t)((uint32_t)arg2 >> 8u))) >> 7u) <= 0xffu)
+    if (((((uint8_t)((uint32_t)arg1 >> 8u)) * ((uint8_t)((uint32_t)arg2 >> 8u))) >> 7u) <= 0xffu)
     {
-        edx = (((uint8_t)(arg1 >> 8u)) * ((uint8_t)((uint32_t)arg2 >> 8u))) >> 7u;
+        edx = (((uint8_t)((uint32_t)arg1 >> 8u)) * ((uint8_t)((uint32_t)arg2 >> 8u))) >> 7u;
     }
     else
     {
@@ -50,4 +50,4 @@ uint32_t color_modulate_argb(uint32_t arg1, uintptr_t arg2, uint32_t *out_edx)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define color_modulate_argb(a0, a1, a2) color_modulate_argb((a0), (uintptr_t)(uintptr_t)(a1), (a2))
+#define color_modulate_argb(a0, a1, a2) color_modulate_argb((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

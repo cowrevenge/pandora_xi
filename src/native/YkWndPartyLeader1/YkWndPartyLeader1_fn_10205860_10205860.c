@@ -1,16 +1,15 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10205860.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10205860 */
+#define XI_TYPED
 #include "YkWndPartyLeader1_fn_10205860_10205860.h"
 
-void YkWndPartyLeader1_fn_10205860(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_eax, uint32_t *out_edx)
+void YkWndPartyLeader1_fn_10205860(struct o_101da730_0 *param_1, uint32_t param_2, uint32_t param_3, uint32_t in_eax, uintptr_t *out_edx)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    if (param_2 == 5) {
-        pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (0))) + (68))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(param_3));
-      }
-      return;
-/* COW_LIFTED END */
+    if (param_2 == 5)
+    {
+        XI_CALL((uintptr_t)param_1->f_0->f_44, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)param_3);
+    }
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndPartyLeader1_fn_10205860(a0, a1, a2, a3, a4) YkWndPartyLeader1_fn_10205860((struct o_101da730_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a4))

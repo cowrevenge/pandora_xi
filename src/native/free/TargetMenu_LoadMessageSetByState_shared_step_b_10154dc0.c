@@ -1,18 +1,16 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10154dc0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10154dc0 */
+#define XI_TYPED
 #include "TargetMenu_LoadMessageSetByState_shared_step_b_10154dc0.h"
 #include "Entry_do_SetEntryWithStrings_shared_step_10154ab0.h"
 
-void TargetMenu_LoadMessageSetByState_shared_step_b(uint32_t *param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void TargetMenu_LoadMessageSetByState_shared_step_b(struct o_10019030_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *(uint32_t *)((char *)(param_1) + 4u) = (uint32_t)(0);
-;
-      (Entry_do_SetEntryWithStrings_shared_step(XI_CAST(uint32_t *, (*out_ecx))), 0u);
-      xi_st32(XI_PTR(unsigned char *, *out_edx) + (0), (uint32_t)(0x1033512cu));
-      *out_eax = (uint32_t)((*out_edx)); return;
-/* COW_LIFTED END */
+    param_1->f_4 = 0;
+    (Entry_do_SetEntryWithStrings_shared_step((struct o_10154ab0_0 *)((struct o_10154dc0_2 *)(*out_ecx))), 0u);
+    ((struct o_10154dc0_3 *)(*out_edx))->f_0 = (uintptr_t)c_1033512c;
+    *out_eax = (uintptr_t)((struct o_10154dc0_3 *)(*out_edx));
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define TargetMenu_LoadMessageSetByState_shared_step_b(a0, a1, a2, a3) TargetMenu_LoadMessageSetByState_shared_step_b((struct o_10019030_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

@@ -1,11 +1,11 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101f71a0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101f71a0 */
+#define XI_TYPED
 #include "YkWindows_GetValueIfLoaded_101f71a0.h"
 
-uint32_t YkWindows_GetValueIfLoaded()
+uint32_t YkWindows_GetValueIfLoaded(void)
 {
-const uint8_t byte = (uint8_t)(XI_GLOBAL(uint8_t, 0x106637A8u));
-    const uint32_t value = (XI_GLOBAL(uint32_t, 0x106637E0u));
+    uint8_t byte = (uint8_t)g_106637a8.f_0_1;
+    uint32_t value = g_106637e0;
     return (byte != 0u) ? value : 0u;
     return 0u;
 }

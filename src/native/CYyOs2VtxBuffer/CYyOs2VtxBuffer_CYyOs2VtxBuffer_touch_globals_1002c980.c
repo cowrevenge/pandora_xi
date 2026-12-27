@@ -4,6 +4,6 @@
 
 void CYyOs2VtxBuffer_CYyOs2VtxBuffer_touch_globals(void)
 {
-    g_104575d0 = &g_104575e0;
+    g_104575d0 = (uintptr_t)(&g_104575e0);
     return;
 }

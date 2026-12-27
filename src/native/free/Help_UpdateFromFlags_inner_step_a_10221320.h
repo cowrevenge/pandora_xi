@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t Help_UpdateFromFlags_inner_step_a(struct o_10221320_0 *self, uint32_t arg);
+uint32_t Help_UpdateFromFlags_inner_step_a(struct o_102212c0_0 *self, uint32_t arg);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define Help_UpdateFromFlags_inner_step_a(a0, a1) Help_UpdateFromFlags_inner_step_a((struct o_10221320_0 *)(uintptr_t)(a0), (a1))
+#define Help_UpdateFromFlags_inner_step_a(a0, a1) Help_UpdateFromFlags_inner_step_a((struct o_102212c0_0 *)(uintptr_t)(a0), (a1))
 #endif

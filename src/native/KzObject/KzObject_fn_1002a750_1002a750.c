@@ -1,20 +1,26 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1002a750.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1002a750 */
+#define XI_TYPED
 #include "KzObject_fn_1002a750_1002a750.h"
 #include "KzObject_fn_10026e10_10026e10.h"
-#include "KzObject_fn_1002a780_1002a780.h"
 
-void KzObject_fn_1002a750(struct KzObject *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+/* not converted yet: KzObject_fn_1002a780 */
+#ifdef XI_JUDGE32
+#include "KzObject_fn_1002a780_1002a780.h"
+#define KzObject_fn_1002a780(a0, a1, a2, a3, a4, a5, a7, a8) (KzObject_fn_1002a780)((struct KzObject *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
+#else
+extern void KzObject_fn_1002a780(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+#endif
+void KzObject_fn_1002a750(void *self, uint32_t arg1, uintptr_t arg2, uint32_t in_edx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t t1;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uint32_t t1;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (KzObject_fn_10026e10(arg2, &pnx_callee_eax, &pnx_callee_ecx), pnx_callee_eax);
-    t1 = (*out_edx);
-    (KzObject_fn_1002a780(XI_PTRP(struct KzObject *, self), arg1, arg2, 0u, (*out_edx), 0u, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
+    (KzObject_fn_10026e10((struct o_10026de0_0 *)arg2, &pnx_callee_eax, &pnx_callee_ecx), pnx_callee_eax);
+    t1 = (uint32_t)(*out_edx);
+    (KzObject_fn_1002a780((uintptr_t)self, arg1, arg2, 0u, (uint32_t)(*out_edx), 0u, &pnx_callee_eax, out_edx), pnx_callee_eax);
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define KzObject_fn_1002a750(a0, a1, a2, a3, a4, a5) KzObject_fn_1002a750((void *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a5))

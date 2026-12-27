@@ -1,19 +1,23 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101aaa50.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101aaa50 */
+#define XI_TYPED
 #include "FsChatFilterServerCallback_101aaa50.h"
+
+/* not converted yet: FsConfig_setConfigValue */
+#ifdef XI_JUDGE32
 #include "FsConfig_setConfigValue_10193830.h"
-
-void FsChatFilterServerCallback(uint32_t param_1, uint32_t param_2, uint32_t *param_3, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+#define FsConfig_setConfigValue(a0, a1, a3, a4, a5) (FsConfig_setConfigValue)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5))
+#else
+extern void FsConfig_setConfigValue(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+void FsChatFilterServerCallback(uint32_t param_1, uint32_t param_2, struct o_101aaa50_2 *param_3, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *out_eax = (FsConfig_setConfigValue(50u, (*out_eax), (pnx_esp - 0xcu), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
-      *out_eax = (uint32_t)(uintptr_t)((FsConfig_setConfigValue(0x33, (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_3) + 12u))), (pnx_esp - 0xcu), out_eax, &pnx_callee_ecx, out_edx), (*out_eax)));
-      *out_eax = (uint32_t)(uintptr_t)((FsConfig_setConfigValue(0x35, (uint32_t)(uintptr_t)(((*(uint8_t *)((char *)(param_3) + 5u)) & 0x18) >> 3), (pnx_esp - 0xcu), out_eax, &pnx_callee_ecx, out_edx), (*out_eax)));
-      *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;
-/* COW_LIFTED END */
+    uintptr_t pnx_callee_ecx = 0u;
+    *out_eax = (FsConfig_setConfigValue(50u, (*out_eax), out_eax, &pnx_callee_ecx, out_edx), (uint32_t)(*out_eax));
+    *out_eax = (FsConfig_setConfigValue(0x33, param_3->f_c, out_eax, &pnx_callee_ecx, out_edx), (uint32_t)(*out_eax));
+    *out_eax = (FsConfig_setConfigValue(0x35, (uint32_t)((uint32_t)((param_3->f_5 & 0x18) >> 3)), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+    *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (1 & 0xffu));
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsChatFilterServerCallback(a0, a1, a2, a3, a4, a5, a6) FsChatFilterServerCallback((a0), (a1), (struct o_101aaa50_2 *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))

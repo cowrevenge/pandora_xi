@@ -1,21 +1,23 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100153a0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100153a0 */
+#define XI_TYPED
 #include "camera_manager_set_aspect_scaled_100153a0.h"
 
-void camera_manager_set_aspect_scaled(uint32_t pnx_sp0_src, float arg_0x4, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+void camera_manager_set_aspect_scaled(float arg_0x4, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-double d1;
-    uint32_t eax;
-    if ((XI_GLOBAL(uint32_t, 0x104568fcu)) == 0u)
+    double d1;
+    uintptr_t eax;
+    if (g_104568fc == 0)
     {
-        eax = (XI_GLOBAL(uint32_t, 0x104568fcu));
+        eax = g_104568fc;
     }
     else
     {
-        eax = (XI_GLOBAL(uint32_t, 0x104568fcu));
-        d1 = xi_fr(pnx_fcw, (double)arg_0x8 / xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)arg_0x4 * (double)(XI_GLOBAL(float, 0x10329ce4u))) * (double)(XI_GLOBAL(float, 0x10329d38u))));
-        xi_stf32(XI_PTR(unsigned char *, eax) + (752), (float)((float)d1));
+        eax = g_104568fc;
+        d1 = xi_fr(pnx_fcw, ((double)arg_0x8) / xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg_0x4) * ((double)g_10329ce4)) * ((double)g_10329d38)));
+        ((struct o_10014d20_v0 *)eax)->f_2f0 = (float)((float)d1);
     }
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define camera_manager_set_aspect_scaled(a0, a1, a2, a3, a4, a5) camera_manager_set_aspect_scaled((a1), (a2), (a3), (a4), (a5))

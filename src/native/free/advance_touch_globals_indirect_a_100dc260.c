@@ -1,13 +1,12 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100dc260.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100dc260 */
+#define XI_TYPED
 #include "advance_touch_globals_indirect_a_100dc260.h"
 
-void advance_touch_globals_indirect_a(uint32_t *out_eax)
+void advance_touch_globals_indirect_a(uintptr_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *out_eax = (uint32_t)(xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10492e10u))) + (80))); return;
-/* COW_LIFTED END */
+    *out_eax = g_10492e10->f_50;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define advance_touch_globals_indirect_a(a0) advance_touch_globals_indirect_a((uintptr_t *)(uintptr_t)(a0))

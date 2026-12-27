@@ -1,16 +1,21 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10325d23.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10325d23 */
+#define XI_TYPED
 #include "free_ui64toa_10325d23_10325d23.h"
+
+/* not converted yet: x64toa */
+#ifdef XI_JUDGE32
 #include "x64toa_10325c9d.h"
-
-void free_ui64toa_10325d23(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+#define x64toa(a0, a1, a2, a3, a4, a6, a7, a8, a9, a10) (x64toa)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10))
+#else
+extern void x64toa(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+void free_ui64toa_10325d23(uintptr_t param_1, uintptr_t param_2, uintptr_t param_3, uintptr_t param_4, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    (x64toa(XI_CAST(unsigned char *, (*out_ecx)), param_1, param_2, param_3, param_4, 0, param_3, 0, out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
-      *out_eax = (uint32_t)(param_3); return;
-/* COW_LIFTED END */
+    uintptr_t pnx_callee_ecx = 0u;
+    (x64toa((*out_ecx), param_1, param_2, param_3, param_4, param_3, 0, out_eax, &pnx_callee_ecx, out_edx), (uint32_t)(*out_eax));
+    *out_eax = param_3;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define free_ui64toa_10325d23(a0, a1, a2, a3, a4, a5, a6) free_ui64toa_10325d23((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))

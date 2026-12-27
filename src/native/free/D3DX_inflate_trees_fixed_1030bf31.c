@@ -2,17 +2,17 @@
 #define XI_TYPED
 #include "D3DX_inflate_trees_fixed_1030bf31.h"
 
-void D3DX_inflate_trees_fixed(uint32_t *param_1, uint32_t *param_2, struct o_103cee60 **param_3, struct o_103cfe60 **param_4, uint32_t **out_eax, uint32_t *out_ecx)
+void D3DX_inflate_trees_fixed(uint32_t *param_1, uint32_t *param_2, uintptr_t *param_3, uintptr_t *param_4, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
-    *out_eax = param_1;
+    *out_eax = (uintptr_t)param_1;
     *out_ecx = g_103cee58;
     *param_1 = g_103cee58;
     *param_2 = g_103cee5c;
-    *param_3 = &g_103cee60;
-    *param_4 = &g_103cfe60;
+    *param_3 = (uintptr_t)(&g_103cee60);
+    *param_4 = (uintptr_t)(&g_103cfe60);
     *out_eax = 0;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DX_inflate_trees_fixed(a0, a1, a2, a3, a4, a5) D3DX_inflate_trees_fixed((uint32_t *)(uintptr_t)(a0), (a1), (struct o_103cee60 **)(uintptr_t)(a2), (struct o_103cfe60 **)(uintptr_t)(a3), (uint32_t **)(uintptr_t)(a4), (a5))
+#define D3DX_inflate_trees_fixed(a0, a1, a2, a3, a4, a5) D3DX_inflate_trees_fixed((uint32_t *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

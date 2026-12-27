@@ -1,22 +1,22 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101c68f0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101c68f0 */
+#define XI_TYPED
 #include "XiTextInputManager_XiTextInputManager_is_context_active_101c68f0.h"
 
-void XiTextInputManager_XiTextInputManager_is_context_active(struct XiTextInputManager *self, uint32_t arg1, uint32_t pnx_sp0_src)
+void XiTextInputManager_XiTextInputManager_is_context_active(struct o_101c68f0_0 *self, uint32_t arg1)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    struct o_101c68f0_v0 *eax;
     uint32_t t1;
-    if ((self->m_inputOn) != 0u)
+    if (self->f_8 != 0u)
     {
-        if (((uint32_t)(uintptr_t)self->m_currentContext) != 0u)
+        if (self->f_4 != 0)
         {
-            eax = ((uint32_t)(uintptr_t)self->m_currentContext);
-            t1 = xi_ld32(XI_PTR(unsigned char *, eax) + (1688));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-            pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, eax) + (1692))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(t1), 0u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(t1));
+            eax = self->f_4;
+            t1 = eax->f_698;
+            XI_CALL((uintptr_t)eax->f_69c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)t1, (uintptr_t)0u, (uintptr_t)arg1, (uintptr_t)t1);
         }
     }
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiTextInputManager_XiTextInputManager_is_context_active(a0, a1, a2) XiTextInputManager_XiTextInputManager_is_context_active((struct o_101c68f0_0 *)(uintptr_t)(a0), (a1))

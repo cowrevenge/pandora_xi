@@ -1,23 +1,23 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101b9500.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101b9500 */
+#define XI_TYPED
 #include "FsSemaphoreSubA_deleting_dtor_inner_step_101b9500.h"
 
-void FsSemaphoreSubA_deleting_dtor_inner_step(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+void FsSemaphoreSubA_deleting_dtor_inner_step(struct o_101b9500_0 *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t t1;
-    uint32_t t2;
+    uintptr_t t1;
+    uintptr_t t2;
     uint32_t t3;
-    uint32_t t4;
-    t1 = xi_ld32(self + (4));
-    xi_st32(self + (0), (uint32_t)(0x10337b14u));
+    uintptr_t t4;
+    t1 = self->f_4;
+    self->f_0 = (uintptr_t)c_10337b14;
     *out_eax = t1;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (uint32_t)(uintptr_t)(pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x103291d8u))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(t1), 1u, 0u));
-    t3 = (*out_edx);
-    t4 = xi_ld32(self + (4));
-    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x10329104u))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t4), (uint32_t)(uintptr_t)(t4));
+    t2 = XI_CALL((uintptr_t)g_103291d8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)self, (uintptr_t)t1, (uintptr_t)1u, (uintptr_t)0u);
+    t3 = (uint32_t)(*out_edx);
+    t4 = self->f_4;
+    XI_CALL((uintptr_t)g_10329104, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t4, (uintptr_t)t4);
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsSemaphoreSubA_deleting_dtor_inner_step(a0, a1, a2, a3, a4) FsSemaphoreSubA_deleting_dtor_inner_step((struct o_101b9500_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

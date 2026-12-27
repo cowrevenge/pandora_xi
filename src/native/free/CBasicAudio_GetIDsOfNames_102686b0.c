@@ -1,27 +1,17 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102686b0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102686b0 */
+#define XI_TYPED
 #include "CBasicAudio_GetIDsOfNames_102686b0.h"
 
-uint32_t CBasicAudio_GetIDsOfNames(uint32_t arg0, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t arg4, uint32_t arg5, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uintptr_t CBasicAudio_GetIDsOfNames(uint32_t arg0, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t arg4, uint32_t arg5, uint32_t eax, uint32_t ecx, uint32_t edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-const uint32_t adj0 = arg0 + 0x10u;
-    const uint32_t adj1 = 0x1033EEA8u;
-
-    /* The original leaves ecx = [esp+4] + 0x10 before jumping to the target. */
+    uint32_t adj0 = arg0 + 0x10u;
+    uintptr_t adj1 = (uintptr_t)(&g_1033eea8);
     *out_ecx = adj0;
-
-    /*
-     * Tail call to 0x10266cd0.
-     * The target ends with ret 24, i.e. it pops six stack words.
-     * Pass the modified first two arguments and the remaining original arguments.
-     */
-    *out_eax = pnx_gcall(0x10266CD0u, 0x0u, 0u, 0u, 0u, 6u, (uint32_t)(uintptr_t)(adj0), (uint32_t)(uintptr_t)(adj1), (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(arg3), (uint32_t)(uintptr_t)(arg4), (uint32_t)(uintptr_t)(arg5));
-
-    /*
-     * The tail-called target's final eax and edx are what the caller observes.
-     * cow_stdcall updates (*out_eax) and (*out_edx) from the callee.
-     */
-    *out_edx = (*out_edx);
+    *out_eax = XI_CALL((uintptr_t)c_10266cd0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 6u, (uintptr_t)adj0, (uintptr_t)adj1, (uintptr_t)arg2, (uintptr_t)arg3, (uintptr_t)arg4, (uintptr_t)arg5);
+    *out_edx = (uint32_t)(*out_edx);
     return (*out_eax);
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CBasicAudio_GetIDsOfNames(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) ((uint32_t)(uintptr_t)CBasicAudio_GetIDsOfNames((a0), (a1), (a2), (a3), (a4), (a5), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))

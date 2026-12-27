@@ -1,15 +1,25 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102050c0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102050c0 */
+#define XI_TYPED
 #include "XiEvent_do_shared_step_a_wrapper_102050c0.h"
-#include "XiEvent_do_shared_step_a_100e99b0.h"
-#include "XiEvent_do_shared_step_a_wrapper_inner_step_100e8eb0.h"
 
-void XiEvent_do_shared_step_a_wrapper(uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: XiEvent_do_shared_step_a_wrapper_inner_step */
+#ifdef XI_JUDGE32
+#include "XiEvent_do_shared_step_a_wrapper_inner_step_100e8eb0.h"
+#define XiEvent_do_shared_step_a_wrapper_inner_step(a0, a1) (XiEvent_do_shared_step_a_wrapper_inner_step)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1))
+#else
+extern void XiEvent_do_shared_step_a_wrapper_inner_step(uintptr_t, uintptr_t *);
+#endif
+/* not converted yet: XiEvent_do_shared_step_a */
+#ifdef XI_JUDGE32
+#include "XiEvent_do_shared_step_a_100e99b0.h"
+#define XiEvent_do_shared_step_a(a0, a1, a2, a4) ((uintptr_t)(uint32_t)(XiEvent_do_shared_step_a)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4)))
+#else
+extern uintptr_t XiEvent_do_shared_step_a(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+#endif
+void XiEvent_do_shared_step_a_wrapper(struct o_10019030_0 *arg1, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uintptr_t pnx_callee_eax = 0u;
+    uint32_t eax;
     uint32_t ecx;
     uint32_t edx;
     uint32_t t1;
@@ -21,38 +31,35 @@ uint32_t eax;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    if ((XI_GLOBAL(uint32_t, 0x106643fcu)) == 0u)
+    if (g_106643fc == 0u)
     {
-        eax = (XI_GLOBAL(uint32_t, 0x106643fcu));
+        eax = g_106643fc;
         edx = in_edx;
     }
     else
     {
-        eax = (XI_GLOBAL(uint32_t, 0x106643fcu));
-        if (xi_ld32(XI_PTR(unsigned char *, arg1) + (4)) == 0u)
+        eax = g_106643fc;
+        if (arg1->f_4 == 0u)
         {
             edx = in_edx;
         }
         else
         {
-            ecx = xi_ld32(XI_PTR(unsigned char *, arg1) + (4));
+            ecx = arg1->f_4;
             *out_ecx = ecx;
             *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-            t1 = (XiEvent_do_shared_step_a_wrapper_inner_step(eax, &pnx_callee_eax), pnx_callee_eax);
-            t2 = (*out_ecx);
-            t3 = (*out_edx);
-            t4 = xi_ld32(XI_PTR(unsigned char *, arg1) + (4));
+            t1 = (XiEvent_do_shared_step_a_wrapper_inner_step(eax, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+            t2 = (uint32_t)(*out_ecx);
+            t3 = (uint32_t)(*out_edx);
+            t4 = arg1->f_4;
             *out_ecx = t2;
             *out_edx = t3;
-            pnx_esp = pnx_sp0_src - 0x8u;
-            t5 = (XiEvent_do_shared_step_a_wrapper_inner_step(t4, &pnx_callee_eax), pnx_callee_eax);
-            t6 = (*out_ecx);
-            t7 = (*out_edx);
+            t5 = (XiEvent_do_shared_step_a_wrapper_inner_step(t4, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+            t6 = (uint32_t)(*out_ecx);
+            t7 = (uint32_t)(*out_edx);
             *out_edx = t7;
-            pnx_esp = pnx_sp0_src - 0xcu;
-            t8 = XiEvent_do_shared_step_a(t1, t5, 0u, (pnx_esp - 0xcu), &pnx_callee_eax);
-            t9 = (*out_edx);
+            t8 = ((uint32_t)XiEvent_do_shared_step_a(t1, t5, 0u, &pnx_callee_eax));
+            t9 = (uint32_t)(*out_edx);
             eax = t8;
             edx = t9;
         }
@@ -60,3 +67,6 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_edx = edx;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiEvent_do_shared_step_a_wrapper(a0, a1, a2, a3, a4) XiEvent_do_shared_step_a_wrapper((struct o_10019030_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

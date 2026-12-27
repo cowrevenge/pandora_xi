@@ -1,16 +1,15 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1006b050.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1006b050 */
+#define XI_TYPED
 #include "CMoDxStatusMng_CMoDxStatusMng_ctor_1006b050.h"
 #include "MoDX_SetInvalid_1006ad90.h"
 
-void CMoDxStatusMng_CMoDxStatusMng_ctor(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void CMoDxStatusMng_CMoDxStatusMng_ctor(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    (MoDX_SetInvalid(XI_CAST(uint32_t *, (*out_ecx))), 0u);
-      xi_st32(XI_PTR(unsigned char *, *out_edx) + (0), (uint32_t)(0x1032c10cu));
-      *out_eax = (uint32_t)((*out_edx)); return;
-/* COW_LIFTED END */
+    (MoDX_SetInvalid(((struct o_1000d950_0 *)(*out_ecx))), 0u);
+    ((struct o_1006b050_2 *)(*out_edx))->f_0 = (uintptr_t)c_1032c10c;
+    *out_eax = (uintptr_t)((struct o_1006b050_2 *)(*out_edx));
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CMoDxStatusMng_CMoDxStatusMng_ctor(a0, a1, a2) CMoDxStatusMng_CMoDxStatusMng_ctor((uintptr_t *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

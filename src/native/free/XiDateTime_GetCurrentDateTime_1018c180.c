@@ -1,22 +1,22 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1018c180.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1018c180 */
+#define XI_TYPED
 #include "XiDateTime_GetCurrentDateTime_1018c180.h"
 #include "Time_Normalize_1018bc40.h"
 #include "XiDateTime_ctor_v_1018bbb0.h"
 
-void XiDateTime_GetCurrentDateTime(unsigned char *self, uint32_t pnx_sp0_src, uint32_t arg_0x4)
+void XiDateTime_GetCurrentDateTime(void *self, uintptr_t *arg_0x4)
 {
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-const unsigned char *buf = pnx_sp0 - (4);
-    xi_st32(pnx_sp0 + (-4), (uint32_t)(uintptr_t)(self));
-
-    (XiDateTime_ctor_v(XI_PTRP(uint32_t *, buf)), 0u);
-
-    const uint32_t eax = (XI_GLOBAL(uint32_t, 0x1065cb1cu));
-    (Time_Normalize(XI_PTRP(unsigned char *, buf), eax, eax, 0u, &pnx_callee_edx), 0u);
-
-    const uint32_t dst = arg_0x4;
-    const uint32_t val = xi_ld32(pnx_sp0 + (-4));
-    xi_st32(XI_PTR(unsigned char *, dst) + (0), (uint32_t)(val));
+    uintptr_t l_4;
+    uintptr_t pnx_callee_edx = 0u;
+    uintptr_t *buf = &l_4;
+    l_4 = (uintptr_t)self;
+    (XiDateTime_ctor_v(buf), 0u);
+    uintptr_t eax = g_1065cb1c;
+    (Time_Normalize(buf, eax, eax, 0u, &pnx_callee_edx), 0u);
+    uintptr_t *dst = arg_0x4;
+    uintptr_t val = l_4;
+    *dst = val;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiDateTime_GetCurrentDateTime(a0, a1, a2) XiDateTime_GetCurrentDateTime((void *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2))

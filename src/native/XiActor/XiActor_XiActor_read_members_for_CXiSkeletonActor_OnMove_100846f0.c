@@ -1,17 +1,19 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100846f0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100846f0 */
+#define XI_TYPED
 #include "XiActor_XiActor_read_members_for_CXiSkeletonActor_OnMove_100846f0.h"
 
-void XiActor_XiActor_read_members_for_CXiSkeletonActor_OnMove(struct XiActor *self, uint32_t arg1)
+void XiActor_XiActor_read_members_for_CXiSkeletonActor_OnMove(struct o_10083260_0 *self, uint32_t arg1)
 {
-uint32_t ecx;
+    struct o_10083260_v3 *ecx;
     uint32_t t1;
-
-    if ((self->atel_work) != 0u)
+    if (self->f_70 != 0)
     {
-        ecx = (self->atel_work);
-        t1 = (arg1 & 1u) << 0x15u ^ (xi_ld32(XI_PTR(unsigned char *, ecx) + (316)) & 0xffdfffffu);
-        xi_st32(XI_PTR(unsigned char *, ecx) + (316), (uint32_t)(t1));
+        ecx = self->f_70;
+        t1 = ((arg1 & 1u) << 0x15u) ^ (ecx->f_13c & 0xffdfffffu);
+        ecx->f_13c = t1;
     }
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiActor_XiActor_read_members_for_CXiSkeletonActor_OnMove(a0, a1) XiActor_XiActor_read_members_for_CXiSkeletonActor_OnMove((struct o_10083260_0 *)(uintptr_t)(a0), (a1))

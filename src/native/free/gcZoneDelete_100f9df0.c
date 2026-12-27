@@ -1,35 +1,32 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100f9df0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100f9df0 */
+#define XI_TYPED
 #include "gcZoneDelete_100f9df0.h"
-#include "ntUdpClose_100f9e10.h"
 
-uint32_t gcZoneDelete(uint32_t param, uint32_t eax, uint32_t ecx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx)
+/* not converted yet: ntUdpClose */
+#ifdef XI_JUDGE32
+#include "ntUdpClose_100f9e10.h"
+#define ntUdpClose(a0, a2, a3, a4) (ntUdpClose)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4))
+#else
+extern void ntUdpClose(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+uint32_t gcZoneDelete(uintptr_t param, uint32_t eax, uint32_t ecx, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_edx = 0u;
-if (param == 0u)
+    uintptr_t pnx_callee_edx = 0u;
+    if (param == 0)
     {
         return 1u;
     }
-
-    const uint8_t b = (uint8_t)xi_ld8(XI_PTR(unsigned char *, param) + (12));
-
-    /* Original: mov cl, byte ptr [eax + 0xc] */
-    *out_ecx = ((*out_ecx) & 0xFFFFFF00u) | (uint32_t)b;
-
+    uint8_t b = (uint8_t)((struct o_100f9df0_0 *)param)->f_c;
+    *out_ecx = (((uint32_t)(*out_ecx)) & 0xFFFFFF00u) | ((uint32_t)b);
     if (b == 0u)
     {
-        /* Original: mov al, 1 preserves the upper 24 bits of eax, which is still param. */
-        return (param & 0xFFFFFF00u) | 1u;
+        return ((uint32_t)param & 0xFFFFFF00u) | 1u;
     }
-
-    /* Original has eax = param and ecx low byte = b before the call. */
     *out_eax = param;
-
-    /* Original: push eax; call 0x100f9e10; add esp, 4 */
-    *out_eax = (ntUdpClose(param, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx), 0u);
-
-    /* Original: mov al, 1 preserves the upper 24 bits of eax returned by the callee. */
-    return ((*out_eax) & 0xFFFFFF00u) | 1u;
+    *out_eax = (ntUdpClose(param, out_eax, out_ecx, &pnx_callee_edx), 0u);
+    return (((uint32_t)(*out_eax)) & 0xFFFFFF00u) | 1u;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define gcZoneDelete(a0, a1, a2, a3, a4, a5) gcZoneDelete((uintptr_t)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "FsCandidateItem_logic_small_101b4630.h"
 
-void FsCandidateItem_logic_small(struct o_101b4630_0 *self, struct o_101b4630_1 *arg1, uint32_t *out_edx)
+void FsCandidateItem_logic_small(struct o_101b4630_0 *self, struct o_101b4630_1 *arg1, uintptr_t *out_edx)
 {
     uint32_t t1;
     uint32_t t2;
@@ -25,4 +25,4 @@ void FsCandidateItem_logic_small(struct o_101b4630_0 *self, struct o_101b4630_1 
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsCandidateItem_logic_small(a0, a1, a2) FsCandidateItem_logic_small((struct o_101b4630_0 *)(uintptr_t)(a0), (struct o_101b4630_1 *)(uintptr_t)(a1), (a2))
+#define FsCandidateItem_logic_small(a0, a1, a2) FsCandidateItem_logic_small((struct o_101b4630_0 *)(uintptr_t)(a0), (struct o_101b4630_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

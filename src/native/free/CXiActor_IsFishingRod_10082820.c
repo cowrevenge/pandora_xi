@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CXiActor_IsFishingRod_10082820.h"
 
-void CXiActor_IsFishingRod(struct o_10082820_0 *param_1, uint32_t *out_eax)
+void CXiActor_IsFishingRod(struct o_100827a0_0 *param_1, uintptr_t *out_eax)
 {
     if ((((int32_t)param_1->f_a4) < ((int32_t)5)) || (((int32_t)0x24) < ((int32_t)param_1->f_a4)))
     {
@@ -14,4 +14,4 @@ void CXiActor_IsFishingRod(struct o_10082820_0 *param_1, uint32_t *out_eax)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CXiActor_IsFishingRod(a0, a1) CXiActor_IsFishingRod((struct o_10082820_0 *)(uintptr_t)(a0), (a1))
+#define CXiActor_IsFishingRod(a0, a1) CXiActor_IsFishingRod((struct o_100827a0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

@@ -1,30 +1,34 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10116d80.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10116d80 */
+#define XI_TYPED
 #include "ntTcpDLLRequestMakeMD5_shared_step_10116d80.h"
-#include "NetCellFont_do_md5_init_second_copy_100d7ed0.h"
 #include "NetCellFont_do_md5_init_second_copy_wrapper_100d7ea0.h"
 
-void ntTcpDLLRequestMakeMD5_shared_step(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: NetCellFont_do_md5_init_second_copy */
+#ifdef XI_JUDGE32
+#include "NetCellFont_do_md5_init_second_copy_100d7ed0.h"
+#define NetCellFont_do_md5_init_second_copy(a0, a1, a2, a3, a4, a5, a6, a7, a9, a10) (NetCellFont_do_md5_init_second_copy)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10))
+#else
+extern void NetCellFont_do_md5_init_second_copy(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+#endif
+void ntTcpDLLRequestMakeMD5_shared_step(struct o_10116d80_0 *param_1, uint32_t param_2, struct o_10026de0_0 *param_3, struct o_10026de0_0 *param_4, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-*out_eax = param_1;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    if ((xi_ld8(XI_PTR(unsigned char *, param_1) + (308)) & 1) == 0) {
-        xi_st32(XI_PTR(unsigned char *, param_4) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_3) + (0))));
-        xi_st32(XI_PTR(unsigned char *, param_4) + (4), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_3) + (4))));
-        xi_st32(XI_PTR(unsigned char *, param_4) + (8), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_3) + (8))));
-        xi_st32(XI_PTR(unsigned char *, param_4) + (12), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_3) + (12))));
+    *out_eax = (uintptr_t)param_1;
+    if ((param_1->f_134 & 1) == 0)
+    {
+        param_4->f_0 = param_3->f_0;
+        param_4->f_4 = param_3->f_4;
+        param_4->f_8 = param_3->f_8;
+        param_4->f_c = param_3->f_c;
         return;
-      }
-      if (xi_ld32(XI_PTR(unsigned char *, param_1) + (2592)) == 0) {
-        (NetCellFont_do_md5_init_second_copy_wrapper(param_2, param_3, param_4, 0u, (pnx_esp - 0x10u)), 0u);
+    }
+    if (param_1->f_a20 == 0)
+    {
+        (NetCellFont_do_md5_init_second_copy_wrapper(param_2, (uintptr_t)param_3, (struct o_10003710_v50 *)param_4, 0u), 0u);
         return;
-      }
-      (NetCellFont_do_md5_init_second_copy(param_2, param_3, param_4, 0x10, 0u, 0u, 0u, 0u, (pnx_esp - 0x14u), out_eax, out_edx), (*out_eax));
-      return;
-/* COW_LIFTED END */
+    }
+    (NetCellFont_do_md5_init_second_copy(param_2, (uintptr_t)param_3, (uintptr_t)param_4, 0x10, 0u, 0u, 0u, 0u, out_eax, out_edx), (*out_eax));
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define ntTcpDLLRequestMakeMD5_shared_step(a0, a1, a2, a3, a4, a5, a6, a7) ntTcpDLLRequestMakeMD5_shared_step((struct o_10116d80_0 *)(uintptr_t)(a0), (a1), (struct o_10026de0_0 *)(uintptr_t)(a2), (struct o_10026de0_0 *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))

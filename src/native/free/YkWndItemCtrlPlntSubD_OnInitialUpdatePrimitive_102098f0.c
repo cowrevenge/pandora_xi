@@ -1,26 +1,34 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102098f0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102098f0 */
+#define XI_TYPED
 #include "YkWndItemCtrlPlntSubD_OnInitialUpdatePrimitive_102098f0.h"
-#include "CTkMenuCtrlData_GetWindowLocate_10118f70.h"
+
+/* not converted yet: send_0x09B_chocobo_race_req_b */
+#ifdef XI_JUDGE32
 #include "send_0x09B_chocobo_race_req_b_100ec0e0.h"
-
-void YkWndItemCtrlPlntSubD_OnInitialUpdatePrimitive(uint32_t param_1, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+#define send_0x09B_chocobo_race_req_b(a0, a1, a2, a3, a5, a6, a7) ((uintptr_t)(uint32_t)(send_0x09B_chocobo_race_req_b)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
+#else
+extern uintptr_t send_0x09B_chocobo_race_req_b(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+/* not converted yet: CTkMenuCtrlData_GetWindowLocate */
+#ifdef XI_JUDGE32
+#include "CTkMenuCtrlData_GetWindowLocate_10118f70.h"
+#define CTkMenuCtrlData_GetWindowLocate(a0, a1, a2, a4, a5, a6, a7, a8, a9, a10) (CTkMenuCtrlData_GetWindowLocate)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a4), (a5), (a6), (a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10))
+#else
+extern void CTkMenuCtrlData_GetWindowLocate(uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+void YkWndItemCtrlPlntSubD_OnInitialUpdatePrimitive(struct o_102098f0_0 *param_1, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
     double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
-*out_esi = (*out_ecx);
-*out_eax = 0u;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    xi_st32(XI_PTR(unsigned char *, param_1) + (36), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (32), (uint32_t)(0));
-      (CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, (*out_ecx)), (in_esi + 20u), 0u, (pnx_esp - 0x8u), (in_esi + 20u), &pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
-      send_0x09B_chocobo_race_req_b((int)(int8_t)xi_ld8(XI_PTR(unsigned char *, param_1) + (28)), 0x102098d0u, param_1, (*out_edx), (pnx_esp - 0x10u), out_eax, &pnx_callee_ecx, out_edx);
-      return;
-/* COW_LIFTED END */
+    uint32_t pnx_callee_top = 0u;
+    *out_esi = (uintptr_t)((struct o_1012aa30_3 *)(*out_ecx));
+    *out_eax = 0u;
+    param_1->f_24 = 0;
+    param_1->f_20 = 0;
+    (CTkMenuCtrlData_GetWindowLocate((uintptr_t)((struct o_1012aa30_3 *)(*out_ecx)), in_esi + 20u, 0u, in_esi + 20u, &pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+    ((uint32_t)send_0x09B_chocobo_race_req_b((int)((int8_t)param_1->f_1c), (uintptr_t)c_102098d0, (uintptr_t)param_1, (*out_edx), out_eax, &pnx_callee_ecx, out_edx));
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndItemCtrlPlntSubD_OnInitialUpdatePrimitive(a0, a1, a2, a3, a4, a5, a6) YkWndItemCtrlPlntSubD_OnInitialUpdatePrimitive((struct o_102098f0_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))

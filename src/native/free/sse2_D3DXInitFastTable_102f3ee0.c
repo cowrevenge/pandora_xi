@@ -1,49 +1,46 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102f3ee0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102f3ee0 */
+#define XI_TYPED
 #include "sse2_D3DXInitFastTable_102f3ee0.h"
 
-void sse2_D3DXInitFastTable(uint32_t param_1, uint32_t *out_eax)
+void sse2_D3DXInitFastTable(struct o_102f3ee0_0 *param_1, uintptr_t *out_eax)
 {
-*out_eax = param_1;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    xi_st32(XI_PTR(unsigned char *, param_1) + (112), (uint32_t)(0x102fb770u));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x102f8b10u));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (52), (uint32_t)(0x102fb4f0u));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (108), (uint32_t)(0x102fb5e0u));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (44), (uint32_t)(0x102fb420u));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (192), (uint32_t)(0x102f9df0u));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (188), (uint32_t)(0x102f9a10u));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (68), (uint32_t)(0x102f9cb0u));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (216), (uint32_t)(0x102f9da0u));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (212), (uint32_t)(0x102f9aa0u));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (208), (uint32_t)(0x102f9c10u));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (204), (uint32_t)(0x102f9d40u));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (200), (uint32_t)(0x102f9950u));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (196), (uint32_t)(0x102f9b50u));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (72), (uint32_t)(0x102fae40u));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (88), (uint32_t)(0x102f9e50u));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (100), (uint32_t)(0x102fbb30u));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (96), (uint32_t)(0x102fba10u));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (124), (uint32_t)(0x102fb390u));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (120), (uint32_t)(0x102fb310u));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (76), (uint32_t)(0x102fa3d0u));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (80), (uint32_t)(0x102fa460u));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (64), (uint32_t)(0x102fb260u));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (84), (uint32_t)(0x102facc0u));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (32), (uint32_t)(0x102f97a0u));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (28), (uint32_t)(0x102fabf0u));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (40), (uint32_t)(0x102fa8e0u));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (36), (uint32_t)(0x102f8b50u));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (24), (uint32_t)(0x102fa760u));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (20), (uint32_t)(0x102f8bb0u));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (16), (uint32_t)(0x102fb100u));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (12), (uint32_t)(0x102faaa0u));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (8), (uint32_t)(0x102fa9e0u));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (4), (uint32_t)(0x102fa820u));
-      return;
-/* COW_LIFTED END */
+    *out_eax = (uintptr_t)param_1;
+    param_1->f_70 = (uintptr_t)c_102fb770;
+    param_1->f_0 = (uintptr_t)c_102f8b10;
+    param_1->f_34 = (uintptr_t)c_102fb4f0;
+    param_1->f_6c = (uintptr_t)c_102fb5e0;
+    param_1->f_2c = (uintptr_t)c_102fb420;
+    param_1->f_c0 = (uintptr_t)c_102f9df0;
+    param_1->f_bc = (uintptr_t)c_102f9a10;
+    param_1->f_44 = (uintptr_t)c_102f9cb0;
+    param_1->f_d8 = (uintptr_t)c_102f9da0;
+    param_1->f_d4 = (uintptr_t)c_102f9aa0;
+    param_1->f_d0 = (uintptr_t)c_102f9c10;
+    param_1->f_cc = (uintptr_t)c_102f9d40;
+    param_1->f_c8 = (uintptr_t)c_102f9950;
+    param_1->f_c4 = (uintptr_t)c_102f9b50;
+    param_1->f_48 = (uintptr_t)c_102fae40;
+    param_1->f_58 = (uintptr_t)c_102f9e50;
+    param_1->f_64 = (uintptr_t)c_102fbb30;
+    param_1->f_60 = (uintptr_t)c_102fba10;
+    param_1->f_7c = (uintptr_t)c_102fb390;
+    param_1->f_78 = (uintptr_t)c_102fb310;
+    param_1->f_4c = (uintptr_t)c_102fa3d0;
+    param_1->f_50 = (uintptr_t)c_102fa460;
+    param_1->f_40 = (uintptr_t)c_102fb260;
+    param_1->f_54 = (uintptr_t)c_102facc0;
+    param_1->f_20 = (uintptr_t)c_102f97a0;
+    param_1->f_1c = (uintptr_t)c_102fabf0;
+    param_1->f_28 = (uintptr_t)c_102fa8e0;
+    param_1->f_24 = (uintptr_t)c_102f8b50;
+    param_1->f_18 = (uintptr_t)c_102fa760;
+    param_1->f_14 = (uintptr_t)c_102f8bb0;
+    param_1->f_10 = (uintptr_t)c_102fb100;
+    param_1->f_c = (uintptr_t)c_102faaa0;
+    param_1->f_8 = (uintptr_t)c_102fa9e0;
+    param_1->f_4 = (uintptr_t)c_102fa820;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define sse2_D3DXInitFastTable(a0, a1) sse2_D3DXInitFastTable((struct o_102f3ee0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

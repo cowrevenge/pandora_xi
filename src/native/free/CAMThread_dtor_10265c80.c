@@ -1,38 +1,35 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10265c80.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10265c80 */
+#define XI_TYPED
 #include "CAMThread_dtor_10265c80.h"
 #include "CAMEvent_dtor_10265bb0.h"
 
-void CAMThread_dtor(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void CAMThread_dtor(struct o_10265c80_0 *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uintptr_t eax;
     uint32_t ecx;
-    uint32_t edi;
+    uintptr_t edi;
     uint32_t edx;
-    uint32_t t1;
-    uint32_t t10;
+    uintptr_t t1;
+    uintptr_t t10;
     uint32_t t11;
-    uint32_t t12;
-    uint32_t t13;
+    uintptr_t t12;
+    uintptr_t t13;
     uint32_t t14;
-    uint32_t t15;
+    uintptr_t t15;
     uint32_t t2;
     uint32_t t3;
-    uint32_t t4;
+    uintptr_t t4;
     uint32_t t5;
     uint32_t t6;
-    uint32_t t7;
+    uintptr_t t7;
     uint32_t t8;
     uint32_t t9;
-    *out_eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u);
+    *out_eax = (uintptr_t)(&self->p_14);
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (uint32_t)(uintptr_t)(pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x10329230u))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x14u)), 0u));
-    t2 = (*out_ecx);
-    t3 = (*out_edx);
-    if (t1 == 0u)
+    t1 = XI_CALL((uintptr_t)g_10329230, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)self, (uintptr_t)(&self->p_14), (uintptr_t)0u);
+    t2 = (uint32_t)(*out_ecx);
+    t3 = (uint32_t)(*out_edx);
+    if (t1 == 0)
     {
         eax = t1;
         edx = t3;
@@ -45,27 +42,28 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         edi = t1;
         *out_eax = eax;
         *out_edx = edx;
-        pnx_esp = pnx_sp0_src - 0x8u;
-        t4 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x103291c8u))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(edi), 0xffffffffu);
-        t5 = (*out_ecx);
-        t6 = (*out_edx);
+        t4 = XI_CALL((uintptr_t)g_103291c8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)ecx, (uintptr_t)edi, (uintptr_t)0xffffffffu);
+        t5 = (uint32_t)(*out_ecx);
+        t6 = (uint32_t)(*out_edx);
         *out_edx = t6;
-        t7 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x10329104u))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t5), (uint32_t)(uintptr_t)(edi));
-        t8 = (*out_edx);
+        t7 = XI_CALL((uintptr_t)g_10329104, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t5, (uintptr_t)edi);
+        t8 = (uint32_t)(*out_edx);
         eax = t7;
         edx = t8;
     }
     *out_eax = eax;
-    t9 = (XI_GLOBAL(uint32_t, 0x103292f4u));
-    pnx_esp = pnx_sp0_src - 0x8u;
-    t10 = (uint32_t)(uintptr_t)(pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(t9), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x30u)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x30u))));
-    t11 = (*out_ecx);
-    *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x18u);
-    t12 = (uint32_t)(uintptr_t)(pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(t9), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t11), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x18u))));
+    t9 = g_103292f4;
+    t10 = XI_CALL((uintptr_t)t9, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(&self->p_30), (uintptr_t)(&self->p_30));
+    t11 = (uint32_t)(*out_ecx);
+    *out_edx = (uintptr_t)(&self->p_18);
+    t12 = XI_CALL((uintptr_t)t9, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t11, (uintptr_t)(&self->p_18));
     t13 = (*out_edx);
-    t14 = (uint32_t)(uintptr_t)((CAMEvent_dtor((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 8u)), 0u));
+    t14 = (uint32_t)((uint32_t)(CAMEvent_dtor(&self->f_8), 0u));
     t15 = (*out_edx);
-    pnx_esp = pnx_sp0_src - 0x8u;
     *out_edx = t15;
-    CAMEvent_dtor((unsigned char *)(uintptr_t)(uintptr_t)(self + 4u)); return;
+    CAMEvent_dtor(&self->f_4);
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CAMThread_dtor(a0, a1, a2, a3, a4, a5) CAMThread_dtor((struct o_10265c80_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

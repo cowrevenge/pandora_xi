@@ -1,29 +1,39 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102f3d1a.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102f3d1a */
+#define XI_TYPED
 #include "D3DXDecodeDXT2_102f3d1a.h"
-#include "D3DXDecodeDXT3_102f35dd.h"
-#include "DecodePremult_102f21fb.h"
 
-uint32_t D3DXDecodeDXT2(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: DecodePremult */
+#ifdef XI_JUDGE32
+#include "DecodePremult_102f21fb.h"
+#define DecodePremult(a0, a1, a2, a3, a4, a5) ((uintptr_t)(uint32_t)(DecodePremult)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (a3), (a4), (a5)))
+#else
+extern uintptr_t DecodePremult(uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t);
+#endif
+/* not converted yet: D3DXDecodeDXT3 */
+#ifdef XI_JUDGE32
+#include "D3DXDecodeDXT3_102f35dd.h"
+#define D3DXDecodeDXT3(a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20) ((uintptr_t)(uint32_t)(D3DXDecodeDXT3)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a10), (a11), (a12), (a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20)))
+#else
+extern uintptr_t D3DXDecodeDXT3(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+uint32_t D3DXDecodeDXT2(struct x_KzFQuat *arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ebp = 0u;
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ebp = 0u;
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uint32_t pnx_callee_top = 0u;
+    uint32_t eax;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
-    t1 = D3DXDecodeDXT3(0u, arg1, arg2, in_ebx, in_edi, in_edx, in_esi, in_ebx, in_esi, (pnx_esp - 0xcu), arg2, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
-    t2 = (*out_edx);
-    if ((int32_t)t1 < 0)
+    t1 = ((uint32_t)D3DXDecodeDXT3(0x0u, (uintptr_t)arg1, arg2, in_ebx, in_edi, in_edx, in_esi, in_ebx, in_esi, arg2, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t2 = (uint32_t)(*out_edx);
+    if (((int32_t)t1) < 0)
     {
         eax = t1;
         edx = t2;
@@ -33,10 +43,9 @@ uint32_t eax;
         eax = t1;
         edx = t2;
         *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t3 = DecodePremult(XI_CAST(unsigned char *, arg1), eax, 0u, &pnx_callee_st, &pnx_callee_top, 0u);
-        t4 = (*out_edx);
-        if ((int32_t)t3 < 0)
+        t3 = ((uint32_t)DecodePremult((uintptr_t)arg1, eax, 0u, &pnx_callee_st, &pnx_callee_top, 0u));
+        t4 = (uint32_t)(*out_edx);
+        if (((int32_t)t3) < 0)
         {
             eax = t3;
             edx = t4;
@@ -51,3 +60,6 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     return eax;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define D3DXDecodeDXT2(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) D3DXDecodeDXT2((struct x_KzFQuat *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))

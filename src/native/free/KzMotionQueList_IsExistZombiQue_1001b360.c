@@ -1,46 +1,46 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1001b360.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1001b360 */
+#define XI_TYPED
 #include "KzMotionQueList_IsExistZombiQue_1001b360.h"
 
-uint32_t KzMotionQueList_IsExistZombiQue(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uintptr_t KzMotionQueList_IsExistZombiQue(struct o_1001b360_0 *self, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t edx;
-    uint32_t esi;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    if (xi_ld32(self + (4)) == 0u)
+    uintptr_t eax;
+    uintptr_t edx;
+    uintptr_t esi;
+    struct o_100035b0_v27 *t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    if (self->f_4 == 0)
     {
         eax = in_eax;
         goto L_1001b37a;
     }
     edx = in_edx;
-    esi = xi_ld32(self + (4));
-L_1001b368: ;
-    *out_eax = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
+    esi = (uintptr_t)self->f_4;
+L_1001b368:;
+    *out_eax = (uintptr_t)((struct o_1001b360_v2 *)esi)->f_0;
     *out_edx = edx;
-    t1 = xi_ld32(XI_PTR(unsigned char *, esi) + (0));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (60))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi));
+    t1 = ((struct o_1001b360_v2 *)esi)->f_0;
+    t2 = XI_CALL((uintptr_t)t1->f_3c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)((struct o_1001b360_v2 *)esi));
     t3 = (*out_edx);
-    if ((uint8_t)t2 != 0u)
+    if (((uint8_t)t2) != 0u)
     {
         eax = t2;
         goto L_1001b37e;
     }
     eax = t2;
     edx = t3;
-    if (xi_ld32(XI_PTR(unsigned char *, esi) + (4)) != 0u)
+    if (((struct o_1001b360_v2 *)esi)->f_4 != 0)
     {
-        esi = xi_ld32(XI_PTR(unsigned char *, esi) + (4));
+        esi = (uintptr_t)((struct o_1001b360_v2 *)esi)->f_4;
         goto L_1001b368;
     }
-L_1001b37a: ;
-    return eax & 0xffffff00u;
-L_1001b37e: ;
-    return (eax & 0xffffff00u) | 1u;
+L_1001b37a:;
+    return (uint32_t)eax & 0xffffff00u;
+L_1001b37e:;
+    return ((uint32_t)eax & 0xffffff00u) | 1u;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define KzMotionQueList_IsExistZombiQue(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)KzMotionQueList_IsExistZombiQue((struct o_1001b360_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

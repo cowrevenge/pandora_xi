@@ -1,28 +1,25 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102bc6a0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102bc6a0 */
+#define XI_TYPED
 #include "sqshQuadMeshCalcVertexIndices_logic_small_q_102bc6a0.h"
-#include "sqshQuadMeshCalcVertexIndices_logic_small_a_102bc480.h"
 #include "sqshQuadMeshCalcVertexIndices_logic_small_e_102bc500.h"
 
-uint32_t sqshQuadMeshCalcVertexIndices_logic_small_q(uint32_t param, uint32_t eax, uint32_t edx, uint32_t esi, uint32_t in_esi, uint32_t old_esi, uint32_t *out_eax, uint32_t *out_esi)
+/* not converted yet: sqshQuadMeshCalcVertexIndices_logic_small_a */
+#ifdef XI_JUDGE32
+#include "sqshQuadMeshCalcVertexIndices_logic_small_a_102bc480.h"
+#define sqshQuadMeshCalcVertexIndices_logic_small_a(a0) (sqshQuadMeshCalcVertexIndices_logic_small_a)((uint32_t *)(uintptr_t)(a0))
+#else
+extern void sqshQuadMeshCalcVertexIndices_logic_small_a(uintptr_t);
+#endif
+uint32_t sqshQuadMeshCalcVertexIndices_logic_small_q(uint32_t param, uint32_t eax, uint32_t edx, uint32_t esi, struct o_101eff80_0 *in_esi, uint32_t old_esi, uintptr_t *out_eax, uintptr_t *out_esi)
 {
-/* mov esi, dword ptr [esp + 8] */
     *out_esi = param;
-
-    /* push esi / call 0x102bc480 */
-    *out_eax = (sqshQuadMeshCalcVertexIndices_logic_small_a(XI_CAST(uint32_t *, in_esi)), 0u);
-
-    /* push esi / call 0x102bc500 */
-    *out_eax = (sqshQuadMeshCalcVertexIndices_logic_small_e(XI_CAST(uint32_t *, in_esi)), 0u);
-
-    /* push esi / call 0x102bc480 */
-    *out_eax = (sqshQuadMeshCalcVertexIndices_logic_small_a(XI_CAST(uint32_t *, in_esi)), 0u);
-
-    /* add esp, 0xc */
-    /* pop esi */
+    *out_eax = (sqshQuadMeshCalcVertexIndices_logic_small_a((uintptr_t)in_esi), 0u);
+    *out_eax = (sqshQuadMeshCalcVertexIndices_logic_small_e((struct o_1005e2b0_0 *)in_esi), 0u);
+    *out_eax = (sqshQuadMeshCalcVertexIndices_logic_small_a((uintptr_t)in_esi), 0u);
     *out_esi = old_esi;
-
-    /* eax and edx are whatever the last callee left in g. */
-    return (*out_eax);
+    return (uint32_t)(*out_eax);
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define sqshQuadMeshCalcVertexIndices_logic_small_q(a0, a1, a2, a3, a4, a5, a6, a7) sqshQuadMeshCalcVertexIndices_logic_small_q((a0), (a1), (a2), (a3), (struct o_101eff80_0 *)(uintptr_t)(a4), (a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))

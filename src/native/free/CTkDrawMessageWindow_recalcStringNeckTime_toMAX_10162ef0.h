@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void CTkDrawMessageWindow_recalcStringNeckTime_toMAX(struct o_10162e00_0 *self);
+void CTkDrawMessageWindow_recalcStringNeckTime_toMAX(struct o_10162ef0_0 *self);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define CTkDrawMessageWindow_recalcStringNeckTime_toMAX(a0) CTkDrawMessageWindow_recalcStringNeckTime_toMAX((struct o_10162e00_0 *)(uintptr_t)(a0))
+#define CTkDrawMessageWindow_recalcStringNeckTime_toMAX(a0) CTkDrawMessageWindow_recalcStringNeckTime_toMAX((struct o_10162ef0_0 *)(uintptr_t)(a0))
 #endif

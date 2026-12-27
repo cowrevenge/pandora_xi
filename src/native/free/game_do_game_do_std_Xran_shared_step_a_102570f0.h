@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t game_do_game_do_std_Xran_shared_step_a(struct o_102570f0_0 *self);
+uint32_t game_do_game_do_std_Xran_shared_step_a(struct o_102010e0_0 *self);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define game_do_game_do_std_Xran_shared_step_a(a0) game_do_game_do_std_Xran_shared_step_a((struct o_102570f0_0 *)(uintptr_t)(a0))
+#define game_do_game_do_std_Xran_shared_step_a(a0) game_do_game_do_std_Xran_shared_step_a((struct o_102010e0_0 *)(uintptr_t)(a0))
 #endif

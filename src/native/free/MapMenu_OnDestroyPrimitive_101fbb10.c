@@ -1,40 +1,47 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101fbb10.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101fbb10 */
+#define XI_TYPED
 #include "MapMenu_OnDestroyPrimitive_101fbb10.h"
+
+/* not converted yet: YkWndTrack_YkWndTrack_GetCurEntry */
+#ifdef XI_JUDGE32
 #include "YkWndTrack_YkWndTrack_GetCurEntry_101fb400.h"
-
-void MapMenu_OnDestroyPrimitive(uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+#define YkWndTrack_YkWndTrack_GetCurEntry(a0, a2) ((uintptr_t)(uint32_t)(YkWndTrack_YkWndTrack_GetCurEntry)((struct YkWndTrack *)(uintptr_t)(a0), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a2)))
+#else
+extern uintptr_t YkWndTrack_YkWndTrack_GetCurEntry(uintptr_t, uintptr_t *);
+#endif
+void MapMenu_OnDestroyPrimitive(uint32_t in_edx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-uint32_t eax;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t eax;
     uint32_t edx;
-    uint32_t t1;
+    struct o_101fbb10_v11 **t1;
     uint32_t t2;
-
     *out_edx = in_edx;
-    t1 = YkWndTrack_YkWndTrack_GetCurEntry(XI_CAST(struct YkWndTrack *, (XI_GLOBAL(uint32_t, 0x10663894u))), (pnx_esp - 0x4u), &pnx_callee_ecx);
-    t2 = (*out_edx);
-    if (t1 == 0u)
+    t1 = ((struct o_101fbb10_v11 **)YkWndTrack_YkWndTrack_GetCurEntry(g_10663894, &pnx_callee_ecx));
+    t2 = (uint32_t)(*out_edx);
+    if (t1 == 0)
     {
-        eax = t1;
+        eax = (uintptr_t)t1;
         edx = t2;
     }
     else
     {
-        eax = t1;
+        eax = (uintptr_t)t1;
         edx = t2;
-        if (xi_ld32(XI_PTR(unsigned char *, eax) + (0)) == 0u)
+        if ((*((struct o_101fbb10_v11 **)eax)) == 0)
         {
-            eax = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
+            eax = (uintptr_t)(*((struct o_101fbb10_v11 **)eax));
         }
         else
         {
-            eax = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
-            xi_st8(XI_PTR(unsigned char *, eax) + (0), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, eax) + (0)) & 0xfbu));
-            xi_st8(XI_PTR(unsigned char *, eax) + (5), (uint8_t)(0x80u));
+            eax = (uintptr_t)(*((struct o_101fbb10_v11 **)eax));
+            ((struct o_101fbb10_v11 *)eax)->f_0 = (uint8_t)(((struct o_101fbb10_v11 *)eax)->f_0 & 0xfbu);
+            ((struct o_101fbb10_v11 *)eax)->f_5 = (uint8_t)0x80u;
         }
     }
     *out_edx = edx;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define MapMenu_OnDestroyPrimitive(a0, a1, a2) MapMenu_OnDestroyPrimitive((a0), (uintptr_t *)(uintptr_t)(a2))

@@ -1,31 +1,42 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10036f00.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10036f00 */
+#define XI_TYPED
 #include "SoundVolume_SetVolumeScalar_10036f00.h"
-#include "SoundVolume_SetVolumeVector_10036f50.h"
 
-uint32_t SoundVolume_SetVolumeScalar(unsigned char *self, uint32_t arg2, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_edx)
+/* not converted yet: SoundVolume_SetVolumeVector */
+#ifdef XI_JUDGE32
+#include "SoundVolume_SetVolumeVector_10036f50.h"
+#define SoundVolume_SetVolumeVector(a0, a1, a2, a3, a5) ((uintptr_t)(uint32_t)(SoundVolume_SetVolumeVector)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a5)))
+#else
+extern uintptr_t SoundVolume_SetVolumeVector(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+#endif
+uintptr_t SoundVolume_SetVolumeScalar(struct o_10036f00_0 *self, uint32_t arg2, uint32_t arg_0x4, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x18u;
-double d2;
+    uintptr_t l_18;
+    uint32_t l_14;
+    float l_10;
+    uint32_t l_c;
+    uint32_t l_8;
+    uint32_t l_4;
+    double d2;
     uint32_t t1;
-    uint32_t t3;
-    uint32_t t4;
-;
-    t1 = (uint32_t)(int16_t)arg_0x4;
-    arg_0x4 = (uint32_t)(t1);
-    xi_st32(pnx_sp0 + (-20), (uint32_t)(arg2));
-    xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-16))));
-    xi_st32(pnx_sp0 + (-8), (uint32_t)(0u));
-    d2 = (double)(float)(double)(int32_t)arg_0x4;
-    xi_stf32(pnx_sp0 + (-16), (float)((float)d2));
-    xi_st32(pnx_sp0 + (-12), (uint32_t)(0u));
-    xi_st32(pnx_sp0 + (-4), (uint32_t)(0u));
+    uintptr_t t3;
+    uintptr_t t4;
+    t1 = (uint32_t)((int16_t)arg_0x4);
+    arg_0x4 = t1;
+    l_14 = arg2;
+    l_18 = (uintptr_t)(&l_10);
+    l_8 = 0u;
+    d2 = (double)((float)((double)((int32_t)arg_0x4)));
+    l_10 = (float)((float)d2);
+    l_c = 0u;
+    l_4 = 0u;
     *out_edx = arg2;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x1cu);
-    t3 = (uint32_t)(uintptr_t)(SoundVolume_SetVolumeVector((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(pnx_sp0_src + (uint32_t)(-16)), arg2, (*out_edx), (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx)));
+    t3 = SoundVolume_SetVolumeVector((uintptr_t)self, (uintptr_t)(&l_10), arg2, (uint32_t)(*out_edx), out_edx);
     t4 = (*out_edx);
     *out_edx = t4;
     return t3;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define SoundVolume_SetVolumeScalar(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)SoundVolume_SetVolumeScalar((struct o_10036f00_0 *)(uintptr_t)(a0), (a1), (a3), (uintptr_t *)(uintptr_t)(a4)))

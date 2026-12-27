@@ -1,16 +1,18 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10003630.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10003630 */
+#define XI_TYPED
 #include "GfxSubA_deleting_dtor_forward_helper_10003630.h"
 #include "DebugSubA_deleting_dtor_shared_step_100036a0.h"
 
-void GfxSubA_deleting_dtor_forward_helper(unsigned char *self, uint32_t pnx_sp0_src)
+void GfxSubA_deleting_dtor_forward_helper(struct o_10003630_0 *self)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    uint32_t pnx_callee_esi = 0u;
-xi_st32(self + (0), (uint32_t)(0x1032965Cu));
-    (DebugSubA_deleting_dtor_shared_step((uint32_t)(uintptr_t)(self + 4u), (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), pnx_callee_eax);
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_edx = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    self->f_0 = (uintptr_t)c_1032965c;
+    (DebugSubA_deleting_dtor_shared_step((struct o_10003660_0 *)(&self->f_4), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), (uint32_t)pnx_callee_eax);
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define GfxSubA_deleting_dtor_forward_helper(a0, a1) GfxSubA_deleting_dtor_forward_helper((struct o_10003630_0 *)(uintptr_t)(a0))

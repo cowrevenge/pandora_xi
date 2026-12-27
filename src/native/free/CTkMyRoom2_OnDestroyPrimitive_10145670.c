@@ -1,18 +1,21 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10145670.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10145670 */
+#define XI_TYPED
 #include "CTkMyRoom2_OnDestroyPrimitive_10145670.h"
+
+/* not converted yet: CTkHelp_SetHelpString */
+#ifdef XI_JUDGE32
 #include "CTkHelp_SetHelpString_1013a320.h"
-
-void CTkMyRoom2_OnDestroyPrimitive(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
+#define CTkHelp_SetHelpString(a0, a2, a3, a4, a5, ...) (CTkHelp_SetHelpString)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5))
+#else
+extern void CTkHelp_SetHelpString(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t, ...);
+#endif
+void CTkMyRoom2_OnDestroyPrimitive(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-*out_ecx = (XI_GLOBAL(uint32_t, 0x105781f8u));
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    (CTkHelp_SetHelpString(0u, 2u, 0u, 2u, &pnx_callee_ecx, out_edx), 0u);
-      return;
-/* COW_LIFTED END */
+    uintptr_t pnx_callee_ecx = 0u;
+    *out_ecx = g_105781f8;
+    (CTkHelp_SetHelpString(0u, 0u, 2u, &pnx_callee_ecx, (uintptr_t)out_edx, 0u, 2u), 0u);
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkMyRoom2_OnDestroyPrimitive(a0, a1, a2) CTkMyRoom2_OnDestroyPrimitive((a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

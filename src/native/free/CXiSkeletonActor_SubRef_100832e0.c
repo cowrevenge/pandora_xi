@@ -1,20 +1,21 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100832e0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100832e0 */
+#define XI_TYPED
 #include "CXiSkeletonActor_SubRef_100832e0.h"
 
-uint32_t CXiSkeletonActor_SubRef(unsigned char *self, uint32_t edx, uint32_t *out_edx)
+uint32_t CXiSkeletonActor_SubRef(struct o_100832e0_0 *self, uint32_t edx, uintptr_t *out_edx)
 {
-    uint32_t addr = 0u;
-addr = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x80u));
-    uint32_t v = xi_ld32(XI_PTR(unsigned char *, addr) + (0));
-
+    uintptr_t addr = 0u;
+    addr = (uintptr_t)(&self->p_80);
+    uint32_t v = *((uint32_t *)addr);
     if (v != 0u)
     {
         v -= 1u;
-        xi_st32(XI_PTR(unsigned char *, addr) + (0), (uint32_t)(v));
+        *((uint32_t *)addr) = v;
     }
-
-    *out_edx = (*out_edx);   /* original never writes edx */
+    *out_edx = (uint32_t)(*out_edx);
     return v;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CXiSkeletonActor_SubRef(a0, a1, a2) CXiSkeletonActor_SubRef((struct o_100832e0_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2))

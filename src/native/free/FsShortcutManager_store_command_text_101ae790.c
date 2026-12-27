@@ -1,12 +1,20 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101ae790.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101ae790 */
+#define XI_TYPED
 #include "FsShortcutManager_store_command_text_101ae790.h"
-#include "fn_10312090_10312090.h"
 
-void FsShortcutManager_store_command_text(uint32_t arg1, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: fn_10312090 */
+#ifdef XI_JUDGE32
+#include "fn_10312090_10312090.h"
+#define fn_10312090(a0, a1, a2, a3, a4, a5) ((uintptr_t)(uint32_t)(fn_10312090)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
+#else
+extern uintptr_t fn_10312090(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+#endif
+void FsShortcutManager_store_command_text(uintptr_t arg1, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-fn_10312090(0x10662838u, arg1, 0x400u, arg1, (*out_edx), (uint32_t *)(uintptr_t)(out_edx));
-    XI_GLOBAL(uint8_t, 0x10662c37u) = (uint8_t)(0u);
-;
+    ((uint32_t)fn_10312090((uintptr_t)(&g_10662838), arg1, 0x400u, arg1, (*out_edx), out_edx));
+    g_10662c37 = (uint8_t)0u;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsShortcutManager_store_command_text(a0, a1, a2) FsShortcutManager_store_command_text((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

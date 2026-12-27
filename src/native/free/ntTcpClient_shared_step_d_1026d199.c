@@ -2,16 +2,16 @@
 #define XI_TYPED
 #include "ntTcpClient_shared_step_d_1026d199.h"
 
-uint32_t ntTcpClient_shared_step_d(struct o_1026d199_0 *arg1)
+uint32_t ntTcpClient_shared_step_d(uintptr_t arg1)
 {
     uint32_t eax;
     uint32_t loc_8;
     uint32_t t1;
-    t1 = arg1->f_4004;
-    if (t1 != arg1->f_4000)
+    t1 = ((struct o_1026d199_0 *)arg1)->f_4004;
+    if (t1 != ((struct o_1026d199_0 *)arg1)->f_4000)
     {
         loc_8 = t1;
-        eax = arg1->a_8[(int32_t)loc_8].m_0;
+        eax = ((struct o_1026d199_0 *)arg1)->a_8[(int32_t)loc_8].f_0;
     }
     else
     {
@@ -23,4 +23,4 @@ uint32_t ntTcpClient_shared_step_d(struct o_1026d199_0 *arg1)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define ntTcpClient_shared_step_d(a0) ntTcpClient_shared_step_d((struct o_1026d199_0 *)(uintptr_t)(a0))
+#define ntTcpClient_shared_step_d(a0) ntTcpClient_shared_step_d((uintptr_t)(uintptr_t)(a0))

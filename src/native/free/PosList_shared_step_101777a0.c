@@ -1,44 +1,44 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101777a0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101777a0 */
+#define XI_TYPED
 #include "PosList_shared_step_101777a0.h"
 
-void PosList_shared_step(unsigned char *self, uint32_t in_df, uint32_t pnx_sp0_src, uint32_t *out_eax)
+void PosList_shared_step(void *self, uint32_t in_df, uintptr_t *out_eax)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uint32_t eax;
     uint32_t ecx;
-    uint32_t edi;
+    uintptr_t edi;
     uint32_t t1;
     uint32_t t2;
-    uint32_t t3;
-    t1 = (XI_GLOBAL(uint32_t, 0x1065c4d4u));
-    XI_GLOBAL(uint32_t, 0x1065c4ccu) = (uint32_t)(1u);
-;
-    XI_GLOBAL(uint32_t, 0x10621c80u) = (uint32_t)(t1);
-;
-    if ((int32_t)t1 >= 1800)
+    uintptr_t t3;
+    t1 = g_1065c4d4;
+    g_1065c4cc = 1u;
+    g_10621c80 = t1;
+    if (((int32_t)t1) >= 1800)
     {
         eax = t1;
-        t2 = eax - 0x708u & 0xfffu;
-        XI_GLOBAL(uint32_t, 0x10621c7cu) = (uint32_t)(t2);
-;
+        t2 = (eax - 0x708u) & 0xfffu;
+        g_10621c7c = t2;
         eax = t2;
     }
     else
     {
         eax = t1;
-        XI_GLOBAL(uint32_t, 0x10621c7cu) = (uint32_t)(0u);
-;
+        g_10621c7c = 0u;
     }
     *out_eax = eax;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t3 = (uint32_t)(uintptr_t)(pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x10329400u))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self))));
-    XI_GLOBAL(uint32_t, 0x10631f1cu) = (uint32_t)(t3);
-;
-    edi = 0x10631f38u;
+    t3 = XI_CALL((uintptr_t)g_10329400, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)self);
+    g_10631f1c = t3;
+    edi = (uintptr_t)(&g_10631f38);
     eax = 0u;
     ecx = 0x40u;
-    while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)((uint32_t)eax)); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
+    while (ecx)
+    {
+        *((uint32_t *)edi) = eax;
+        edi = (uint32_t)edi + (in_df ? (-4) : 4u);
+        ecx--;
+    }
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define PosList_shared_step(a0, a1, a2, a3) PosList_shared_step((void *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3))

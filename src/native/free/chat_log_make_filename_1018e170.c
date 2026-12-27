@@ -1,32 +1,38 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1018e170.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1018e170 */
+#define XI_TYPED
 #include "chat_log_make_filename_1018e170.h"
-#include "fn_10312031_10312031.h"
 
-void chat_log_make_filename(unsigned char *self, uint32_t arg1, uint32_t arg3, uint32_t in_ebp, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: fn_10312031 */
+#ifdef XI_JUDGE32
+#include "fn_10312031_10312031.h"
+#define fn_10312031(a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11, a12, a13, ...) ((uintptr_t)(uint32_t)(fn_10312031)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13)))
+#else
+extern uintptr_t fn_10312031(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
+#endif
+void chat_log_make_filename(void *self, uintptr_t arg1, uintptr_t arg3, uintptr_t in_ebp, uintptr_t in_edx, uintptr_t in_esi, uintptr_t arg_0x4, uintptr_t arg_0x8, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ebp = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ebp = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t eax;
     uint32_t t1;
-    if (arg_0x8 != 0u)
+    if (arg_0x8 != 0)
     {
         eax = arg_0x8;
         goto L_1018e185;
     }
     eax = arg_0x8;
-    arg_0x8 = (uint32_t)(0x10377c98u);
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    fn_10312031(0u, (unsigned char *)(uintptr_t)(uintptr_t)(self), arg_0x4, arg_0x8, in_ebp, in_edx, in_esi, in_esi, pnx_esp, &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi); return;
+    arg_0x8 = (uintptr_t)(&g_10377c98);
+    ((uint32_t)fn_10312031(0x0u, (uintptr_t)self, arg_0x4, arg_0x8, in_ebp, in_edx, in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, arg_0x4, arg_0x8));
     return;
-L_1018e185: ;
+    return;
+L_1018e185:;
     *out_edx = arg3;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    fn_10312031(0u, XI_CAST(unsigned char *, (*out_ecx)), arg1, 0x10377c8cu, in_ebp, (*out_edx), in_esi, in_esi, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
-    t1 = (*out_edx);
+    ((uint32_t)fn_10312031(0x0u, (*out_ecx), arg1, (uintptr_t)(&g_10377c8c), in_ebp, (*out_edx), in_esi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, out_edx, &pnx_callee_esi, arg1, (uintptr_t)(&g_10377c8c)));
+    t1 = (uint32_t)(*out_edx);
     *out_edx = t1;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define chat_log_make_filename(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) chat_log_make_filename((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a7), (uintptr_t)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))

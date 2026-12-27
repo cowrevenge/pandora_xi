@@ -1,21 +1,27 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101e1d20.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101e1d20 */
+#define XI_TYPED
 #include "synth_bit_math_small_101e1d20.h"
 
-void synth_bit_math_small(uint32_t *param_1, uint32_t *out_eax)
+void synth_bit_math_small(struct o_n4594 **param_1, uintptr_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    iVar1 = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 0u)));
-      while( 1 ) {
-        if (iVar1 == 0) {
-          *out_eax = (uint32_t)(0); return;
+    uintptr_t iVar1;
+    iVar1 = (uintptr_t)(*param_1);
+    while (1)
+    {
+        if (((struct o_101e1d20_v0 *)iVar1) == 0)
+        {
+            *out_eax = 0;
+            return;
         }
-        if ((xi_ld16(XI_PTR(unsigned char *, iVar1) + (8)) & 0x8000) == 0) break;
-        iVar1 = xi_ld32(XI_PTR(unsigned char *, iVar1) + (32));
-      }
-      *out_eax = (uint32_t)(iVar1); return;
-/* COW_LIFTED END */
+        if ((((struct o_101e1d20_v0 *)iVar1)->f_8 & 0x8000) == 0)
+        {
+            break;
+        }
+        iVar1 = (uintptr_t)((struct o_101e1d20_v0 *)iVar1)->f_20;
+    }
+    *out_eax = (uintptr_t)((struct o_101e1d20_v0 *)iVar1);
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define synth_bit_math_small(a0, a1) synth_bit_math_small((struct o_n4594 **)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

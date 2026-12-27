@@ -1,29 +1,26 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101d3bd0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101d3bd0 */
+#define XI_TYPED
 #include "YkMyroom_PlantCancelAllYesnoCB_101d3bd0.h"
-#include "YkMyroom_ClearFurniture_101d3cc0.h"
 
-uint32_t YkMyroom_PlantCancelAllYesnoCB(uint32_t byte_arg, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t YkMyroom_PlantCancelAllYesnoCB(uint32_t byte_arg, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_ebp = 0u;
     uint32_t pnx_callee_ebx = 0u;
     uint32_t pnx_callee_ecx = 0u;
-uint32_t eax = ((*out_eax) & 0xFFFFFF00u) | (uint8_t)byte_arg;
+    uint32_t eax = (((uint32_t)(*out_eax)) & 0xFFFFFF00u) | ((uint8_t)byte_arg);
     *out_eax = eax;
-
-    if ((uint8_t)byte_arg == 0u)
+    if (((uint8_t)byte_arg) == 0u)
     {
-        *out_edx = (*out_edx);
+        *out_edx = (uint32_t)(*out_edx);
         return eax;
     }
-
-    const uint32_t self = (XI_GLOBAL(uint32_t, 0x106631d4u));
+    uintptr_t self = g_106631d4;
     *out_ecx = self;
-
-    *out_eax = (pnx_gcall(0x101d3cc0u, 0x7u, 0u, (uint32_t)(uintptr_t)(XI_CAST(unsigned char *, self)), (uint32_t)(uintptr_t)((*out_edx)), 3u, 1u, 1u, 0u), 0u);
-
-    *out_edx = (*out_edx);
-    return (*out_eax);
+    *out_eax = (XI_CALL((uintptr_t)c_101d3cc0, 0x7u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)((uint32_t)(*out_edx)), 3u, (uintptr_t)1u, (uintptr_t)1u, (uintptr_t)0u), 0u);
+    *out_edx = (uint32_t)(*out_edx);
+    return (uint32_t)(*out_eax);
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkMyroom_PlantCancelAllYesnoCB(a0, a1, a2, a3, a4) YkMyroom_PlantCancelAllYesnoCB((a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

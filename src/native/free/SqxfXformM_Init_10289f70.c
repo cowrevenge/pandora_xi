@@ -1,23 +1,26 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10289f70.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10289f70 */
+#define XI_TYPED
 #include "SqxfXformM_Init_10289f70.h"
 #include "SqMatrixConnect_SetIdentity_1027ebf0.h"
 
-void SqxfXformM_Init(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4)
+void SqxfXformM_Init(void *self, uintptr_t in_edx, uintptr_t arg_0x4)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-uint32_t t1;
-    t1 = arg_0x4;
-    xi_st32(XI_PTR(unsigned char *, t1) + (0), (uint32_t)(0xc0001u));
-    xi_st32(XI_PTR(unsigned char *, t1) + (8), (uint32_t)(0x10289fc0u));
-    xi_st32(XI_PTR(unsigned char *, t1) + (12), (uint32_t)(0x10289fd0u));
-    xi_st32(XI_PTR(unsigned char *, t1) + (16), (uint32_t)(0x1028a060u));
-    xi_st8(XI_PTR(unsigned char *, t1) + (20), (uint8_t)(0xffu));
-    xi_st32(XI_PTR(unsigned char *, t1) + (24), (uint32_t)(0x1028a0c0u));
-    arg_0x4 = (uint32_t)(t1 + 0x1cu);
-    SqMatrixConnect_SetIdentity((uint32_t)(uintptr_t)(self), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx); return;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edx = 0u;
+    struct o_10289f70_3 *t1;
+    t1 = ((struct o_10289f70_3 *)arg_0x4);
+    t1->f_0 = 0xc0001u;
+    t1->f_8 = (uintptr_t)c_10289fc0;
+    t1->f_c = (uintptr_t)c_10289fd0;
+    t1->f_10 = (uintptr_t)c_1028a060;
+    t1->f_14 = (uint8_t)0xffu;
+    t1->f_18 = (uintptr_t)c_1028a0c0;
+    arg_0x4 = (uintptr_t)(&t1->p_1c);
+    SqMatrixConnect_SetIdentity((struct o_1027ebf0_0 *)self, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    return;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define SqxfXformM_Init(a0, a1, a2, a3) SqxfXformM_Init((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a3))

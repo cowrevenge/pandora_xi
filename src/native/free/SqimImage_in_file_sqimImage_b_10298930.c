@@ -1,118 +1,172 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10298930.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10298930 */
+#define XI_TYPED
 #include "SqimImage_in_file_sqimImage_b_10298930.h"
-#include "sqMemFree_10276110.h"
-#include "sqMemPoolAlloc_10275da0.h"
-#include "sq_debug_printf_102858b0.h"
 
-void SqimImage_in_file_sqimImage_b(unsigned char *self, uint32_t arg1, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: sqMemPoolAlloc */
+#ifdef XI_JUDGE32
+#include "sqMemPoolAlloc_10275da0.h"
+#define sqMemPoolAlloc(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a13, a14, a15, a16, a17, a18, a19) ((uintptr_t)(uint32_t)(sqMemPoolAlloc)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19)))
+#else
+extern uintptr_t sqMemPoolAlloc(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+/* not converted yet: sqMemFree */
+#ifdef XI_JUDGE32
+#include "sqMemFree_10276110.h"
+#define sqMemFree(a0, a1, a2, a3, a5, a6, a7) ((uintptr_t)(uint32_t)(sqMemFree)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
+#else
+extern uintptr_t sqMemFree(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+/* not converted yet: sq_debug_printf */
+#ifdef XI_JUDGE32
+#include "sq_debug_printf_102858b0.h"
+#define sq_debug_printf(a0, a2, a3, a4, ...) ((uintptr_t)(uint32_t)(sq_debug_printf)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
+#else
+extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
+#endif
+void SqimImage_in_file_sqimImage_b(void *self, struct o_10298930_1 *arg1, uintptr_t in_df, uintptr_t in_ebp, uint32_t in_ebx, uint32_t in_edi, struct o_1026dff0_8 *in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ebp = 0u;
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0xcu;
-uint32_t eax;
-    uint32_t ebx;
+    uintptr_t pnx_callee_ebp = 0u;
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t eax;
+    uintptr_t ebx;
     uint32_t ecx;
-    uint32_t edi;
+    uintptr_t edi;
     uint32_t edx;
-    uint32_t esi;
+    uintptr_t esi;
     uint32_t loc_4;
     uint32_t loc_8;
-    uint32_t loc_c;
-    uint32_t t1;
+    struct o_10003710_v50 *loc_c;
+    struct o_10003710_v50 *t1;
     uint32_t t10;
     uint32_t t11;
     uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    uintptr_t t6;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    if ((int32_t)(xi_ld32(XI_PTR(unsigned char *, arg1) + (36)) * xi_ld32(XI_PTR(unsigned char *, arg1) + (28))) <= 0) goto L_10298a31;
-    ebx = xi_ld32(XI_PTR(unsigned char *, arg1) + (36)) * xi_ld32(XI_PTR(unsigned char *, arg1) + (28));
-    *out_ecx = (uint32_t)(uintptr_t)(self);
-    *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = sqMemPoolAlloc(0u, 1u, (uint32_t)(uintptr_t)(ebx), 0x103bbc70u, 0x12du, in_df, in_ebp, (uint32_t)(uintptr_t)(ebx), edi, esi, edi, esi, (pnx_esp - 0x28u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
-    t2 = (*out_ecx);
-    t3 = (*out_edx);
-    if (t1 != 0u)
+    if (((int32_t)(arg1->f_24 * arg1->f_1c)) <= 0)
     {
-        edi = t1;
+        goto L_10298a31;
+    }
+    ebx = arg1->f_24 * arg1->f_1c;
+    *out_ecx = (uintptr_t)self;
+    *out_edx = (uintptr_t)in_edx;
+    t1 = ((struct o_10003710_v50 *)sqMemPoolAlloc(0x0u, 1u, ebx, (uintptr_t)(&g_103bbc70), 0x12du, in_df, in_ebp, ebx, edi, esi, edi, esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t2 = (uint32_t)(*out_ecx);
+    t3 = (*out_edx);
+    if (t1 != 0)
+    {
+        edi = (uintptr_t)t1;
         loc_c = t1;
         goto L_10298991;
     }
-    eax = t1;
+    eax = (uintptr_t)t1;
     ecx = t2;
-    edx = t3;
+    edx = (uint32_t)t3;
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    t4 = sq_debug_printf(0x103b379cu, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t4 = sq_debug_printf((uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
     t5 = (*out_ecx);
     t6 = (*out_edx);
-    pnx_esp = pnx_sp0_src - 0x1cu;
-    sq_debug_printf(0x103bbdb8u, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    sq_debug_printf((uintptr_t)(&g_103bbdb8), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103bbdb8));
     return;
-L_10298991: ;
-    t7 = xi_ld32(XI_PTR(unsigned char *, arg1) + (32));
-    t8 = t7 - (uint32_t)((int32_t)t7 >> 0x1fu);
-    if ((int32_t)(uint32_t)((int32_t)t8 >> 1u) <= 0)
+L_10298991:;
+    t7 = arg1->f_20;
+    t8 = t7 - ((uint32_t)(((int32_t)t7) >> 0x1fu));
+    if (((int32_t)((uint32_t)(((int32_t)t8) >> 1u))) <= 0)
     {
-        ecx = (uint32_t)((int32_t)t8 >> 1u);
+        ecx = (uint32_t)(((int32_t)t8) >> 1u);
         edx = t7 - 1u;
     }
     else
     {
-        ecx = (uint32_t)((int32_t)t8 >> 1u);
+        ecx = (uint32_t)(((int32_t)t8) >> 1u);
         edx = t7 - 1u;
         eax = 0u;
-        edx = edx * (uint32_t)(uintptr_t)(ebx);
+        edx = edx * (uint32_t)ebx;
         loc_8 = ecx;
-        loc_4 = -(uint32_t)(uintptr_t)(ebx);
-L_102989bc: ;
-        t9 = xi_ld32(XI_PTR(unsigned char *, arg1) + (40));
-        esi = eax + t9;
-        ecx = (uint32_t)(uintptr_t)(ebx) >> 2u;
-        while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
-        ecx = (uint32_t)(uintptr_t)(ebx) & 3u;
-        while (ecx) { xi_st8(XI_PTR(unsigned char *, edi) + (0), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-1 : 1u); edi += (in_df ? (uint32_t)-1 : 1u); ecx--; }
-        t10 = xi_ld32(XI_PTR(unsigned char *, arg1) + (40));
+        loc_4 = -(uint32_t)ebx;
+    L_102989bc:;
+        t9 = arg1->f_28;
+        esi = ((uint32_t)eax) + t9;
+        ecx = (uint32_t)ebx >> 2u;
+        while (ecx)
+        {
+            *((uint32_t *)edi) = *((uint32_t *)esi);
+            esi = (uint32_t)esi + (in_df ? (-4) : 4u);
+            edi = (uint32_t)edi + (in_df ? (-4) : 4u);
+            ecx--;
+        }
+        ecx = (uint32_t)ebx & 3u;
+        while (ecx)
+        {
+            *((uint8_t *)edi) = (uint8_t)(*((uint8_t *)esi));
+            esi = (uint32_t)esi + (in_df ? (-1) : 1u);
+            edi = (uint32_t)edi + (in_df ? (-1) : 1u);
+            ecx--;
+        }
+        t10 = arg1->f_28;
         esi = edx + t10;
-        edi = eax + t10;
-        ecx = (uint32_t)(uintptr_t)(ebx) >> 2u;
-        while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
-        ecx = (uint32_t)(uintptr_t)(ebx) & 3u;
-        while (ecx) { xi_st8(XI_PTR(unsigned char *, edi) + (0), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-1 : 1u); edi += (in_df ? (uint32_t)-1 : 1u); ecx--; }
-        t11 = xi_ld32(XI_PTR(unsigned char *, arg1) + (40));
-        esi = loc_c;
+        edi = ((uint32_t)eax) + t10;
+        ecx = (uint32_t)ebx >> 2u;
+        while (ecx)
+        {
+            *((uint32_t *)edi) = *((uint32_t *)esi);
+            esi = (uint32_t)esi + (in_df ? (-4) : 4u);
+            edi = (uint32_t)edi + (in_df ? (-4) : 4u);
+            ecx--;
+        }
+        ecx = (uint32_t)ebx & 3u;
+        while (ecx)
+        {
+            *((uint8_t *)edi) = (uint8_t)(*((uint8_t *)esi));
+            esi = (uint32_t)esi + (in_df ? (-1) : 1u);
+            edi = (uint32_t)edi + (in_df ? (-1) : 1u);
+            ecx--;
+        }
+        t11 = arg1->f_28;
+        esi = (uintptr_t)loc_c;
         edi = edx + t11;
-        ecx = (uint32_t)(uintptr_t)(ebx) >> 2u;
-        while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
-        ecx = (uint32_t)(uintptr_t)(ebx) & 3u;
-        while (ecx) { xi_st8(XI_PTR(unsigned char *, edi) + (0), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-1 : 1u); edi += (in_df ? (uint32_t)-1 : 1u); ecx--; }
+        ecx = (uint32_t)ebx >> 2u;
+        while (ecx)
+        {
+            *((uint32_t *)edi) = *((uint32_t *)esi);
+            esi = (uint32_t)esi + (in_df ? (-4) : 4u);
+            edi = (uint32_t)edi + (in_df ? (-4) : 4u);
+            ecx--;
+        }
+        ecx = (uint32_t)ebx & 3u;
+        while (ecx)
+        {
+            *((uint8_t *)edi) = (uint8_t)(*((uint8_t *)esi));
+            esi = (uint32_t)esi + (in_df ? (-1) : 1u);
+            edi = (uint32_t)edi + (in_df ? (-1) : 1u);
+            ecx--;
+        }
         if (loc_8 != 1u)
         {
-            eax = eax + (uint32_t)(uintptr_t)(ebx);
+            eax = ((uint32_t)eax) + (uint32_t)ebx;
             edx = edx + loc_4;
-            edi = loc_c;
+            edi = (uintptr_t)loc_c;
             loc_8 = loc_8 - 1u;
             goto L_102989b8;
         }
         ecx = loc_8 - 1u;
         edx = edx + loc_4;
-        edi = loc_c;
+        edi = (uintptr_t)loc_c;
     }
-    pnx_esp = pnx_sp0_src - 0x24u;
-    sqMemFree(edi, 0x103bbc70u, 0x13eu, in_df, (pnx_esp - 0x10u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
-L_10298a31: ;
+    ((uint32_t)sqMemFree(edi, (uintptr_t)(&g_103bbc70), 0x13eu, in_df, out_eax, out_ecx, out_edx));
+L_10298a31:;
     return;
-L_102989b8: ;
+L_102989b8:;
     goto L_102989bc;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define SqimImage_in_file_sqimImage_b(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) SqimImage_in_file_sqimImage_b((void *)(uintptr_t)(a0), (struct o_10298930_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (struct o_1026dff0_8 *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))

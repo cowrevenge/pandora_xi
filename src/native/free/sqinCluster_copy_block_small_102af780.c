@@ -1,33 +1,41 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102af780.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102af780 */
+#define XI_TYPED
 #include "sqinCluster_copy_block_small_102af780.h"
 
-void sqinCluster_copy_block_small(uint32_t arg1, uint32_t arg2, uint32_t in_df)
+void sqinCluster_copy_block_small(struct o_102af780_0 *arg1, uint32_t arg2, uint32_t in_df)
 {
-uint32_t eax;
+    uintptr_t eax;
     uint32_t ecx;
-    uint32_t edi;
-    uint32_t esi;
-
-    if (arg1 == 0u)
+    uintptr_t edi;
+    uintptr_t esi;
+    if (arg1 == 0)
     {
-        eax = arg1;
+        eax = (uintptr_t)arg1;
     }
     else
     {
-        if ((int32_t)xi_ld32(XI_PTR(unsigned char *, arg1) + (80)) <= 0)
+        if (((int32_t)arg1->f_50) <= 0)
         {
-            eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (80));
+            eax = arg1->f_50;
         }
         else
         {
-            eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (80));
-            esi = xi_ld32(XI_PTR(unsigned char *, arg1) + (56));
-            xi_st32(XI_PTR(unsigned char *, esi) + (0), (uint32_t)(arg2));
-            edi = esi + 4u;
-            ecx = (eax * 4u - 1u) >> 2u;
-            while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
+            eax = arg1->f_50;
+            esi = (uintptr_t)arg1->f_38;
+            ((struct o_101e28b0_0 *)esi)->f_0 = arg2;
+            edi = (uintptr_t)(&((struct o_101e28b0_0 *)esi)->p_4);
+            ecx = ((((uint32_t)eax) * 4u) - 1u) >> 2u;
+            while (ecx)
+            {
+                *((uint32_t *)edi) = *((uint32_t *)esi);
+                esi = (uint32_t)esi + (in_df ? (-4) : 4u);
+                edi = (uint32_t)edi + (in_df ? (-4) : 4u);
+                ecx--;
+            }
         }
     }
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define sqinCluster_copy_block_small(a0, a1, a2) sqinCluster_copy_block_small((struct o_102af780_0 *)(uintptr_t)(a0), (a1), (a2))

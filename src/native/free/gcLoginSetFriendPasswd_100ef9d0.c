@@ -1,27 +1,29 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100ef9d0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100ef9d0 */
+#define XI_TYPED
 #include "gcLoginSetFriendPasswd_100ef9d0.h"
 
-uint32_t gcLoginSetFriendPasswd(uint32_t arg2)
+uint32_t gcLoginSetFriendPasswd(struct x_menu_conf1 *arg2)
 {
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
     uint32_t t1;
-
-    eax = (XI_GLOBAL(uint32_t, 0x104df770u));
-    ecx = arg2;
-    edx = (XI_GLOBAL(uint32_t, 0x104df770u)) + 0x140e4u;
-L_100ef9df: ;
-    t1 = xi_ld8(XI_PTR(unsigned char *, ecx) + (0));
-    xi_st8(XI_PTR(unsigned char *, edx) + (0), (uint8_t)((uint8_t)t1));
-    if ((uint8_t)t1 != 0u)
+    eax = g_104df770;
+    ecx = (uintptr_t)arg2;
+    edx = g_104df770 + 0x140e4u;
+L_100ef9df:;
+    t1 = *((uint8_t *)ecx);
+    *((uint8_t *)edx) = (uint8_t)((uint8_t)t1);
+    if (((uint8_t)t1) != 0u)
     {
-        eax = (eax & 0xffffff00u) | t1;
-        ecx = ecx + 1u;
-        edx = edx + 1u;
+        eax = ((uint32_t)eax & 0xffffff00u) | t1;
+        ecx = (uintptr_t)(((uint8_t *)ecx) + (1));
+        edx = (uintptr_t)(((uint8_t *)edx) + (1));
         goto L_100ef9df;
     }
     return 1u;
-    return eax;
+    return (uint32_t)eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define gcLoginSetFriendPasswd(a0) gcLoginSetFriendPasswd((struct x_menu_conf1 *)(uintptr_t)(a0))

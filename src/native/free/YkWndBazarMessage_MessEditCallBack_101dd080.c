@@ -1,65 +1,80 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101dd080.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101dd080 */
+#define XI_TYPED
 #include "YkWndBazarMessage_MessEditCallBack_101dd080.h"
 
-void YkWndBazarMessage_MessEditCallBack(uint32_t pnx_entry, uint32_t arg1, uint32_t arg3, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+void YkWndBazarMessage_MessEditCallBack(uint32_t pnx_entry, uint32_t arg1, struct o_10019520_0 **arg3, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
+    uintptr_t eax;
+    uintptr_t edx;
+    struct o_10019520_0 *t1;
+    uintptr_t t2;
     uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    ;
+    struct o_10019520_0 *t4;
+    uintptr_t t5;
+    uintptr_t t6;
     switch (pnx_entry)
     {
-    case 0x101dd088u: in_edx = (*out_edx); goto E_101dd088;
-    case 0x101dd08au: in_edx = (*out_edx); goto E_101dd08a;
-    case 0x101dd08fu: eax = (*out_eax); in_edx = (*out_edx); goto E_101dd08f;
-    case 0x101dd09du: edx = (*out_edx); goto E_101dd09d;
-    case 0x101dd0aau: eax = (*out_eax); edx = (*out_edx); goto E_101dd0aa;
-    default: break;
+        case 1:
+            in_edx = (uint32_t)(*out_edx);
+            goto E_101dd088;
+        case 2:
+            in_edx = (uint32_t)(*out_edx);
+            goto E_101dd08a;
+        case 3:
+            eax = (uint32_t)(*out_eax);
+            in_edx = (uint32_t)(*out_edx);
+            goto E_101dd08f;
+        case 4:
+            edx = (uint32_t)(*out_edx);
+            goto E_101dd09d;
+        case 5:
+            eax = (uint32_t)(*out_eax);
+            edx = (uint32_t)(*out_edx);
+            goto E_101dd0aa;
+        default:
+            break;
     }
-E_101dd080:
-    if (arg1 == 0u) goto L_101dd09d;
-E_101dd088:
-    if (arg1 == 0u || (int32_t)arg1 < 0)
+E_101dd080:;
+    if (arg1 == 0u)
+    {
+        goto L_101dd09d;
+    }
+E_101dd088:;
+    if ((arg1 == 0u) || (((int32_t)arg1) < 0))
     {
         eax = arg1;
         edx = in_edx;
         goto L_101dd0aa;
     }
-E_101dd08a:
-    if ((int32_t)arg1 > 2)
+E_101dd08a:;
+    if (((int32_t)arg1) > 2)
     {
         eax = arg1;
         edx = in_edx;
         goto L_101dd0aa;
     }
-E_101dd08f:
-    *out_eax = xi_ld32(XI_PTR(unsigned char *, arg3) + (0));
+E_101dd08f:;
+    *out_eax = (uintptr_t)(*arg3);
     *out_edx = in_edx;
-    t1 = xi_ld32(XI_PTR(unsigned char *, arg3) + (0));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (24))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg3), 6u, 0u);
-    t3 = (*out_edx);
+    t1 = *arg3;
+    t2 = XI_CALL((uintptr_t)t1->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)arg3, (uintptr_t)6u, (uintptr_t)0u);
+    t3 = (uint32_t)(*out_edx);
     *out_edx = t3;
     return;
-L_101dd09d: ;
-E_101dd09d:
+L_101dd09d:;
+E_101dd09d:;
     *out_eax = arg1;
-    *out_edx = xi_ld32(XI_PTR(unsigned char *, arg3) + (0));
-    t4 = xi_ld32(XI_PTR(unsigned char *, arg3) + (0));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t5 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t4) + (24))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg3), 0x11u, 0u);
+    *out_edx = (uintptr_t)(*arg3);
+    t4 = *arg3;
+    t5 = XI_CALL((uintptr_t)t4->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)arg3, (uintptr_t)0x11u, (uintptr_t)0u);
     t6 = (*out_edx);
     eax = t5;
     edx = t6;
-L_101dd0aa: ;
-E_101dd0aa:
+L_101dd0aa:;
+E_101dd0aa:;
     *out_edx = edx;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndBazarMessage_MessEditCallBack(a0, a1, a2, a3, a4, a5, a6) YkWndBazarMessage_MessEditCallBack(((a0) == 0x101dd088u ? 1u : (a0) == 0x101dd08au ? 2u : (a0) == 0x101dd08fu ? 3u : (a0) == 0x101dd09du ? 4u : (a0) == 0x101dd0aau ? 5u : 0u), (a1), (struct o_10019520_0 **)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))

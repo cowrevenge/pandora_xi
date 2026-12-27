@@ -1,18 +1,22 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1011b1e0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1011b1e0 */
+#define XI_TYPED
 #include "CTkHelpData_Store_1011b1e0.h"
+
+/* not converted yet: CTkMenuData_fn_1011b1b0 */
+#ifdef XI_JUDGE32
 #include "CTkMenuData_fn_1011b1b0_1011b1b0.h"
-
-void CTkHelpData_Store(uint32_t param_1, uint32_t param_2, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+#define CTkMenuData_fn_1011b1b0(a0, a1, a2) (CTkMenuData_fn_1011b1b0)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2))
+#else
+extern void CTkMenuData_fn_1011b1b0(uintptr_t, uintptr_t, uintptr_t);
+#endif
+void CTkHelpData_Store(struct o_1011b1e0_0 *param_1, struct o_10003710_v50 **param_2, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-*out_esi = (*out_ecx);
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *out_eax = (CTkMenuData_fn_1011b1b0((int)param_1 + 4, XI_CAST(uint32_t *, param_2), 0x10), 0u);
-      xi_st32(XI_PTR(unsigned char *, param_1) + (36), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_2) + (0))));
-      *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;
-/* COW_LIFTED END */
+    *out_esi = (uint32_t)(*out_ecx);
+    *out_eax = (CTkMenuData_fn_1011b1b0((uintptr_t)(&param_1->p_4), (uintptr_t)param_2, 0x10), 0u);
+    param_1->f_24 = (uintptr_t)(*param_2);
+    *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (1 & 0xffu));
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkHelpData_Store(a0, a1, a2, a3, a4, a5, a6) CTkHelpData_Store((struct o_1011b1e0_0 *)(uintptr_t)(a0), (struct o_10003710_v50 **)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))

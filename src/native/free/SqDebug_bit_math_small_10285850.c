@@ -1,30 +1,41 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10285850.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10285850 */
+#define XI_TYPED
 #include "SqDebug_bit_math_small_10285850.h"
 
-uint32_t SqDebug_bit_math_small(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_ecx, uint32_t *out_edx)
+uintptr_t SqDebug_bit_math_small(uint32_t pnx_entry, uint32_t in_eax, uint32_t in_edx, uintptr_t arg_0x4, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
-    ;
+    uint32_t eax;
+    uintptr_t ecx;
     switch (pnx_entry)
     {
-    case 0x1028585bu: eax = in_eax; ecx = (*out_ecx); in_edx = (*out_edx); goto E_1028585b;
-    case 0x10285861u: eax = in_eax; ecx = (*out_ecx); in_edx = (*out_edx); goto E_10285861;
-    default: break;
+        case 1:
+            eax = in_eax;
+            ecx = (uint32_t)(*out_ecx);
+            in_edx = (uint32_t)(*out_edx);
+            goto E_1028585b;
+        case 2:
+            eax = in_eax;
+            ecx = (uint32_t)(*out_ecx);
+            in_edx = (uint32_t)(*out_edx);
+            goto E_10285861;
+        default:
+            break;
     }
-E_10285850:
-    if (xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (24)) == 0u) goto L_10285861;
-    eax = xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (24));
-    ecx = arg_0x4;
-E_1028585b:
-    arg_0x4 = (uint32_t)(ecx);
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    return pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(eax), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(in_edx));
-L_10285861: ;
-E_10285861:
+E_10285850:;
+    if (((struct o_10019520_0 *)arg_0x4)->f_18 == 0u)
+    {
+        goto L_10285861;
+    }
+    eax = ((struct o_10019520_0 *)arg_0x4)->f_18;
+    ecx = (uintptr_t)((struct o_10019520_0 *)arg_0x4);
+E_1028585b:;
+    arg_0x4 = ecx;
+    return XI_CALL((uintptr_t)eax, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)eax, (uintptr_t)ecx, (uintptr_t)in_edx);
+L_10285861:;
+E_10285861:;
     return 0u;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define SqDebug_bit_math_small(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)SqDebug_bit_math_small(((a0) == 0x1028585bu ? 1u : (a0) == 0x10285861u ? 2u : 0u), (a1), (a2), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

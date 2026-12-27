@@ -1,35 +1,42 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10027c20.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10027c20 */
+#define XI_TYPED
 #include "matrix44_rotate_z_10027c20.h"
-#include "KzObject_fn_10027d10_10027d10.h"
 #include "matrix44_set_identity_100279b0.h"
 
-uint32_t matrix44_rotate_z(unsigned char *self, uint32_t pnx_sp0_src, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_edx)
+/* not converted yet: KzObject_fn_10027d10 */
+#ifdef XI_JUDGE32
+#include "KzObject_fn_10027d10_10027d10.h"
+#define KzObject_fn_10027d10(a0, a1, a2, a3, a4, a6, a7, a8, a9, a10, ...) (KzObject_fn_10027d10)((struct KzObject *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (a6), (a7), (a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10))
+#else
+extern void KzObject_fn_10027d10(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, ...);
+#endif
+uint32_t matrix44_rotate_z(void *self, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x44u;
-double d1;
+    uintptr_t l_44;
+    struct o_n5115 l_40;
+    double d1;
     double d2;
-    uint32_t t3;
+    uintptr_t t3;
     uint32_t t4;
     uint32_t t5;
-;
-    *out_edx = (uint32_t)(uintptr_t)(self);
+    *out_edx = (uintptr_t)self;
     d1 = xi_fr(pnx_fcw, cos((double)arg_0x4));
     d2 = xi_fr(pnx_fcw, sin((double)arg_0x4));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x48u);
-    (matrix44_set_identity(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-64)))), 0u);
+    (matrix44_set_identity((struct o_100279b0_0 *)(&l_40)), 0u);
     t3 = (*out_edx);
-    xi_stf32(pnx_sp0 + (-64), (float)((float)(double)(float)d1));
-    xi_stf32(pnx_sp0 + (-60), (float)((float)(double)(float)d2));
-    xi_stf32(pnx_sp0 + (-48), (float)((float)(double)(float)-d2));
-    xi_st32(pnx_sp0 + (-68), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-64))));
-    xi_stf32(pnx_sp0 + (-44), (float)((float)(double)(float)d1));
-    *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-64));
+    l_40.f_0 = (float)((float)((double)((float)d1)));
+    *((float *)&l_40.f_4) = (float)((float)((double)((float)d2)));
+    *((float *)&l_40.f_10) = (float)((float)((double)((float)(-d2))));
+    l_44 = (uintptr_t)(&l_40);
+    *((float *)&l_40.f_14) = (float)((float)((double)((float)d1)));
+    *out_eax = (uintptr_t)(&l_40);
     *out_edx = t3;
-    t4 = (KzObject_fn_10027d10(XI_CAST(struct KzObject *, t3), (uint32_t)(pnx_sp0_src + (uint32_t)(-64)), 0u, 0u, 0u, (pnx_esp - 0x8u), pnx_st, pnx_top, 0u, out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
-    t5 = (*out_edx);
+    t4 = (KzObject_fn_10027d10(t3, (uintptr_t)(&l_40), 0u, 0u, 0u, pnx_st, pnx_top, 0u, out_eax, out_edx, (uintptr_t)(&l_40)), (uint32_t)(*out_eax));
+    t5 = (uint32_t)(*out_edx);
     *out_edx = t5;
     return t4;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define matrix44_rotate_z(a0, a1, a2, a3, a4, a5, a6, a7) matrix44_rotate_z((void *)(uintptr_t)(a0), (a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))

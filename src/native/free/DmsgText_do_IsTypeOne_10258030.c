@@ -1,37 +1,34 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10258030.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10258030 */
+#define XI_TYPED
 #include "DmsgText_do_IsTypeOne_10258030.h"
 #include "DmsgText_IsTypeOne_10258000.h"
 #include "DmsgText_IsTypeRange_10258010.h"
 
-uint32_t DmsgText_do_IsTypeOne(unsigned char *self, uint32_t arg1, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t DmsgText_do_IsTypeOne(void *self, struct x_menu_conf1 *arg1, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
+    uintptr_t pnx_callee_eax = 0u;
+    uint32_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
     uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
+    uintptr_t t2;
+    struct x_menu_conf1 *t3;
     uint32_t t4;
-    uint32_t t5;
-    *out_ecx = (uint32_t)(uintptr_t)(self);
-    *out_edx = arg1;
-    t1 = (DmsgText_IsTypeOne(XI_CAST(uint32_t *, arg1), &pnx_callee_eax), 0u);
+    uintptr_t t5;
+    *out_ecx = (uintptr_t)self;
+    *out_edx = (uintptr_t)arg1;
+    t1 = (DmsgText_IsTypeOne((uint8_t *)arg1, &pnx_callee_eax), 0u);
     t2 = (*out_ecx);
-    t3 = (*out_edx);
+    t3 = ((struct x_menu_conf1 *)(*out_edx));
     if (t1 != 0u)
     {
-        edx = t3;
+        edx = (uintptr_t)t3;
         goto L_1025804f;
     }
     ecx = t2;
-    edx = t3;
-    *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t4 = DmsgText_IsTypeRange(XI_CAST(uint32_t *, edx), eax, edx, (uint32_t *)(uintptr_t)(out_edx));
+    edx = (uintptr_t)t3;
+    *out_edx = (uintptr_t)((struct x_menu_conf1 *)edx);
+    t4 = DmsgText_IsTypeRange((uint8_t *)((struct x_menu_conf1 *)edx), eax, (uintptr_t)((struct x_menu_conf1 *)edx), out_edx);
     t5 = (*out_edx);
     if (t4 != 0u)
     {
@@ -42,8 +39,11 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     edx = t5;
     *out_edx = edx;
     return eax;
-L_1025804f: ;
+L_1025804f:;
     *out_edx = edx;
     return 1u;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define DmsgText_do_IsTypeOne(a0, a1, a2, a3, a4) DmsgText_do_IsTypeOne((void *)(uintptr_t)(a0), (struct x_menu_conf1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

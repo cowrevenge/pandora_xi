@@ -1,24 +1,24 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101e1d00.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101e1d00 */
+#define XI_TYPED
 #include "YkWndCombine_do_game_get_member_indirect_b_shared_step_a_101e1d00.h"
 
-uint32_t YkWndCombine_do_game_get_member_indirect_b_shared_step_a(unsigned char *self)
+uintptr_t YkWndCombine_do_game_get_member_indirect_b_shared_step_a(struct o_101e1d00_0 *self)
 {
-    uint32_t addr = 0u;
-addr = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u));
+    uintptr_t addr = 0u;
+    addr = (uintptr_t)(&self->p_4);
     uint32_t count = 0u;
-
     while (count < 10u)
     {
-        if (xi_ld32(XI_PTR(unsigned char *, addr) + (0)) == 0u)
+        if ((*((uint32_t *)addr)) == 0u)
         {
             return addr;
         }
-
         ++count;
-        addr += 0x24u;
+        addr = (uint32_t)addr + (0x24u);
     }
-
     return 0u;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndCombine_do_game_get_member_indirect_b_shared_step_a(a0) ((uint32_t)(uintptr_t)YkWndCombine_do_game_get_member_indirect_b_shared_step_a((struct o_101e1d00_0 *)(uintptr_t)(a0)))

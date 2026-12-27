@@ -1,33 +1,29 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10044ac0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10044ac0 */
+#define XI_TYPED
 #include "YmElem_IsNever_10044ac0.h"
 #include "YmGenerater_IsNever_100539e0.h"
 
-uint32_t YmElem_IsNever(unsigned char *self, uint32_t eax, uint32_t ecx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uintptr_t YmElem_IsNever(struct o_10044ac0_0 *self, uint32_t eax, uint32_t ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t p = xi_ld32(self + (252));
-    if (p != 0u)
+    uintptr_t p = (uintptr_t)self->f_fc;
+    if (((uintptr_t *)p) != 0)
     {
-        p = xi_ld32(XI_PTR(unsigned char *, p) + (0));
+        p = *((uintptr_t *)p);
     }
     else
     {
         p = 0u;
     }
-
-    if (p == 0u)
+    if (p == 0)
     {
-        /* xor al, al: clears the low byte, preserving the upper bits.
-           Here eax is already zero on this path, but keep the exact effect. */
         *out_edx = (*out_edx);
-        return p & 0xFFFFFF00u;
+        return (uint32_t)p & 0xFFFFFF00u;
     }
-
-    /* mov ecx, eax; jmp 0x100539e0 */
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    uint32_t result = YmGenerater_IsNever(XI_CAST(unsigned char *, p), (*out_edx), (uint32_t *)(uintptr_t)(out_edx));
-    *out_edx = (*out_edx);
+    uintptr_t result = YmGenerater_IsNever((struct o_100539e0_0 *)p, (*out_edx), out_edx);
+    *out_edx = (uint32_t)(*out_edx);
     return result;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YmElem_IsNever(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)YmElem_IsNever((struct o_10044ac0_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4)))

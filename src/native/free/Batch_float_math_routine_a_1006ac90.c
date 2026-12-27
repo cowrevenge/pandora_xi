@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "Batch_float_math_routine_a_1006ac90.h"
 
-void Batch_float_math_routine_a(struct o_1006ac90_0 *arg1, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
+void Batch_float_math_routine_a(struct o_1006ac90_0 *arg1, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
 {
     double d1;
     double d2;
@@ -29,4 +29,4 @@ void Batch_float_math_routine_a(struct o_1006ac90_0 *arg1, float arg_0x8, double
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Batch_float_math_routine_a(a0, a1, a2, a3, a4, a5, a6) Batch_float_math_routine_a((struct o_1006ac90_0 *)(uintptr_t)(a0), (a2), (a3), (a4), (a5), (a6))
+#define Batch_float_math_routine_a(a0, a1, a2, a3, a4, a5, a6) Batch_float_math_routine_a((struct o_1006ac90_0 *)(uintptr_t)(a0), (a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a6))

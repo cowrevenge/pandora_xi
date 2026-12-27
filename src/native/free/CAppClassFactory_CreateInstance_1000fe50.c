@@ -1,40 +1,55 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1000fe50.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1000fe50 */
+#define XI_TYPED
 #include "CAppClassFactory_CreateInstance_1000fe50.h"
 
-uint32_t CAppClassFactory_CreateInstance(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uintptr_t CAppClassFactory_CreateInstance(uint32_t *arg4, struct o_1000fe50_1 *arg1, uint32_t arg2, struct o_1000fe50_3 *arg3, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uintptr_t eax;
     uint32_t edx;
-    uint32_t t1;
+    uintptr_t t1;
     uint32_t t2;
-    if (arg4 == 0u)
+    if (arg4 == 0)
     {
         eax = 0x80004003u;
         edx = in_edx;
         goto L_1000fea1;
     }
-    xi_st32(XI_PTR(unsigned char *, arg4) + (0), (uint32_t)(0u));
-    if (arg2 == 0u) goto L_1000fe97;
-    if (xi_ld32(XI_PTR(unsigned char *, arg3) + (0)) != 0u) goto L_1000fe8e;
-    if (xi_ld32(XI_PTR(unsigned char *, arg3) + (4)) != 0u) goto L_1000fe8e;
-    if (xi_ld32(XI_PTR(unsigned char *, arg3) + (8)) != 0xc0u) goto L_1000fe8e;
-    if (xi_ld32(XI_PTR(unsigned char *, arg3) + (12)) == 0x46000000u) goto L_1000fe97;
-L_1000fe8e: ;
+    *arg4 = 0u;
+    if (arg2 == 0u)
+    {
+        goto L_1000fe97;
+    }
+    if (arg3->f_0 != 0u)
+    {
+        goto L_1000fe8e;
+    }
+    if (arg3->f_4 != 0u)
+    {
+        goto L_1000fe8e;
+    }
+    if (arg3->f_8 != 0xc0u)
+    {
+        goto L_1000fe8e;
+    }
+    if (arg3->f_c == 0x46000000u)
+    {
+        goto L_1000fe97;
+    }
+L_1000fe8e:;
     *out_edx = arg2;
     return 0x80040110u;
-L_1000fe97: ;
-    *out_eax = arg1;
+L_1000fe97:;
+    *out_eax = (uintptr_t)arg1;
     *out_edx = arg2;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, arg1) + (32))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(arg4), (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(arg3), (uint32_t)(uintptr_t)(arg4));
-    t2 = (*out_edx);
+    t1 = XI_CALL((uintptr_t)arg1->f_20, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)arg4, (uintptr_t)arg2, (uintptr_t)arg3, (uintptr_t)arg4);
+    t2 = (uint32_t)(*out_edx);
     eax = t1;
     edx = t2;
-L_1000fea1: ;
+L_1000fea1:;
     *out_edx = edx;
     return eax;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CAppClassFactory_CreateInstance(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)CAppClassFactory_CreateInstance((uint32_t *)(uintptr_t)(a0), (struct o_1000fe50_1 *)(uintptr_t)(a1), (a2), (struct o_1000fe50_3 *)(uintptr_t)(a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

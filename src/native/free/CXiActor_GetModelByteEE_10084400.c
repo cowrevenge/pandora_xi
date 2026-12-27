@@ -1,14 +1,17 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10084400.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10084400 */
+#define XI_TYPED
 #include "CXiActor_GetModelByteEE_10084400.h"
 
-uint32_t CXiActor_GetModelByteEE(unsigned char *self)
+uintptr_t CXiActor_GetModelByteEE(struct o_10084400_0 *self)
 {
-const uint32_t p = xi_ld32(self + (112));
-    if (p == 0u)
+    struct o_10084400_v0 *p = self->f_70;
+    if (p == 0)
     {
-return (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x1047d610u)));
+        return g_1047d610;
     }
-return (uint32_t)(uintptr_t)((uint32_t)(int32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, p) + (238)));
+    return (uint32_t)((uint32_t)((uint32_t)((int32_t)((int8_t)p->f_ee))));
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CXiActor_GetModelByteEE(a0) ((uint32_t)(uintptr_t)CXiActor_GetModelByteEE((struct o_10084400_0 *)(uintptr_t)(a0)))

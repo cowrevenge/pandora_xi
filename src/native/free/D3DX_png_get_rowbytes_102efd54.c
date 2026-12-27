@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "D3DX_png_get_rowbytes_102efd54.h"
 
-void D3DX_png_get_rowbytes(uint32_t param_1, struct o_102efd54_1 *param_2, uint32_t *out_eax)
+void D3DX_png_get_rowbytes(uint32_t param_1, struct o_10009710_1 *param_2, uintptr_t *out_eax)
 {
     if ((param_1 == 0) || (param_2 == 0))
     {
@@ -14,4 +14,4 @@ void D3DX_png_get_rowbytes(uint32_t param_1, struct o_102efd54_1 *param_2, uint3
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DX_png_get_rowbytes(a0, a1, a2) D3DX_png_get_rowbytes((a0), (struct o_102efd54_1 *)(uintptr_t)(a1), (a2))
+#define D3DX_png_get_rowbytes(a0, a1, a2) D3DX_png_get_rowbytes((a0), (struct o_10009710_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

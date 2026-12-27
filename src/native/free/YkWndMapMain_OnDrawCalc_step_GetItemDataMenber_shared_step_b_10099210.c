@@ -1,16 +1,17 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10099210.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10099210 */
+#define XI_TYPED
 #include "YkWndMapMain_OnDrawCalc_step_GetItemDataMenber_shared_step_b_10099210.h"
 
-uint32_t YkWndMapMain_OnDrawCalc_step_GetItemDataMenber_shared_step_b()
+uintptr_t YkWndMapMain_OnDrawCalc_step_GetItemDataMenber_shared_step_b(void)
 {
-const uint32_t flag_byte = (XI_GLOBAL(uint8_t, 0x10485824u));
-
+    uint32_t flag_byte = g_10485824.f_0_1;
     if ((flag_byte & 0x08u) != 0u)
     {
-        return 0x104858c4u;
+        return (uintptr_t)(&g_104858c4);
     }
-
     return 0u;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndMapMain_OnDrawCalc_step_GetItemDataMenber_shared_step_b() ((uint32_t)(uintptr_t)YkWndMapMain_OnDrawCalc_step_GetItemDataMenber_shared_step_b())

@@ -1,25 +1,40 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101234f0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101234f0 */
+#define XI_TYPED
 #include "getKeyboardDirHMap_shared_step_wrapper_101234f0.h"
-#include "getKeyboardDirHMap_shared_step_10121640.h"
-#include "getKeyboardDirHMap_shared_step_wrapper_shared_step_10121420.h"
 
-void getKeyboardDirHMap_shared_step_wrapper(uint32_t param_1, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: getKeyboardDirHMap_shared_step_wrapper_shared_step */
+#ifdef XI_JUDGE32
+#include "getKeyboardDirHMap_shared_step_wrapper_shared_step_10121420.h"
+#define getKeyboardDirHMap_shared_step_wrapper_shared_step(a0, a1) (getKeyboardDirHMap_shared_step_wrapper_shared_step)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1))
+#else
+extern void getKeyboardDirHMap_shared_step_wrapper_shared_step(uintptr_t, uintptr_t *);
+#endif
+/* not converted yet: getKeyboardDirHMap_shared_step */
+#ifdef XI_JUDGE32
+#include "getKeyboardDirHMap_shared_step_10121640.h"
+#define getKeyboardDirHMap_shared_step(a0, a1) (getKeyboardDirHMap_shared_step)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1))
+#else
+extern void getKeyboardDirHMap_shared_step(uintptr_t, uintptr_t *);
+#endif
+void getKeyboardDirHMap_shared_step_wrapper(uint32_t param_1, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
+    uintptr_t pnx_callee_eax = 0u;
     char cVar1;
     getKeyboardDirHMap_shared_step_wrapper_shared_step(param_1, &pnx_callee_eax);
-    cVar1 = (char)pnx_callee_eax;
-      if (cVar1 != '\0') {
+    cVar1 = (char)((uint32_t)pnx_callee_eax);
+    if (cVar1 != '\0')
+    {
         getKeyboardDirHMap_shared_step(in_esi, &pnx_callee_eax);
-        cVar1 = (char)pnx_callee_eax;
-        if (cVar1 != '\0') {
-          *out_eax = (uint32_t)(1); return;
+        cVar1 = (char)((uint32_t)pnx_callee_eax);
+        if (cVar1 != '\0')
+        {
+            *out_eax = 1;
+            return;
         }
-      }
-      *out_eax = (uint32_t)(0); return;
-/* COW_LIFTED END */
+    }
+    *out_eax = 0;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define getKeyboardDirHMap_shared_step_wrapper(a0, a1, a2, a3, a4) getKeyboardDirHMap_shared_step_wrapper((a0), (a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

@@ -1,26 +1,24 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1026d6bc.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1026d6bc */
+#define XI_TYPED
 #include "perror_fragment_wrapper_h_1026d6bc.h"
 #include "perror_fragment_10316dab.h"
 
-void perror_fragment_wrapper_h(unsigned char *self, uint32_t in_ebp, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
+void perror_fragment_wrapper_h(void *self, uint32_t in_ebp, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_af, uintptr_t *out_cf, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_of, uintptr_t *out_pf, uintptr_t *out_sf, uintptr_t *out_zf)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x8u;
-uint32_t t1;
+    uint32_t l_8;
+    uint32_t l_4;
+    uintptr_t t1;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
-;
-    xi_st32(pnx_sp0 + (-4), (uint32_t)(in_ebp));
-    xi_st32(pnx_sp0 + (-8), (uint32_t)(in_esi));
+    l_4 = in_ebp;
+    l_8 = in_esi;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0xcu);
-    t1 = (uint32_t)(uintptr_t)(pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x1032923cu))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self))));
-    t2 = (*out_ecx);
-    t3 = (*out_edx);
+    t1 = XI_CALL((uintptr_t)g_1032923c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)self);
+    t2 = (uint32_t)(*out_ecx);
+    t3 = (uint32_t)(*out_edx);
     *out_cf = 0u;
     *out_pf = PARITY(0u);
     *out_af = 0u;
@@ -36,7 +34,9 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0xcu);
     *out_zf = 1u;
     *out_sf = 0u;
     *out_of = 0u;
-    pnx_esp = pnx_sp0_src - 0x8u;
     (perror_fragment(0u), 0u);
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define perror_fragment_wrapper_h(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12) perror_fragment_wrapper_h((void *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12))

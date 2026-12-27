@@ -1,19 +1,21 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1020e210.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1020e210 */
+#define XI_TYPED
 #include "menu_call_helper_indirect_1020e210.h"
 
-uint32_t menu_call_helper_indirect(uint32_t arg3, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+uintptr_t menu_call_helper_indirect(struct o_10019520_0 **arg3, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-uint32_t t1;
-    uint32_t t2;
+    struct o_10019520_0 *t1;
+    uintptr_t t2;
     uint32_t t3;
-
-    *out_eax = xi_ld32(XI_PTR(unsigned char *, arg3) + (0));
+    *out_eax = (uintptr_t)(*arg3);
     *out_edx = in_edx;
-    t1 = xi_ld32(XI_PTR(unsigned char *, arg3) + (0));
-    t2 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (24))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg3), 0x11u, 1u);
-    t3 = (*out_edx);
+    t1 = *arg3;
+    t2 = XI_CALL((uintptr_t)t1->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)arg3, (uintptr_t)0x11u, (uintptr_t)1u);
+    t3 = (uint32_t)(*out_edx);
     *out_edx = t3;
     return t2;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define menu_call_helper_indirect(a0, a1, a2, a3) ((uint32_t)(uintptr_t)menu_call_helper_indirect((struct o_10019520_0 **)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))

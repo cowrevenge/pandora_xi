@@ -1,32 +1,28 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1032727f.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1032727f */
+#define XI_TYPED
 #include "static_init_register_exit_handlers_1032727f.h"
 #include "static_init_register_dmsg_cleanup_103272a9.h"
 #include "static_init_register_string_cleanup_103272b5.h"
 
-void static_init_register_exit_handlers(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void static_init_register_exit_handlers(void *self, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
+    uintptr_t eax;
+    uintptr_t ecx;
     uint32_t edx;
     uint32_t t1;
-    uint32_t t2;
+    uintptr_t t2;
     uint32_t t3;
-    if (!((XI_GLOBAL(uint8_t, 0x109b2a6cu)) & 1u))
+    if (!(g_109b2a6c.f_0_1 & 1u))
     {
-        XI_GLOBAL(uint8_t, 0x109b2a6cu) = (uint8_t)((XI_GLOBAL(uint8_t, 0x109b2a6cu)) | 1u);
-;
+        g_109b2a6c.f_0_1 = (uint8_t)(g_109b2a6c.f_0_1 | 1u);
     }
     *out_eax = in_eax;
-    *out_ecx = (uint32_t)(uintptr_t)(self);
+    *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (static_init_register_dmsg_cleanup(ecx, eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = (static_init_register_dmsg_cleanup(ecx, eax, out_edx), 0u);
     t2 = (*out_ecx);
-    t3 = (*out_edx);
-    if ((XI_GLOBAL(uint8_t, 0x109f9668u)) & 1u)
+    t3 = (uint32_t)(*out_edx);
+    if (g_109f9668 & 1u)
     {
         eax = t1;
         ecx = t2;
@@ -37,10 +33,12 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         eax = t1;
         ecx = t2;
         edx = t3;
-        XI_GLOBAL(uint8_t, 0x109f9668u) = (uint8_t)((XI_GLOBAL(uint8_t, 0x109f9668u)) | 1u);
-;
+        g_109f9668 = (uint8_t)(g_109f9668 | 1u);
     }
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_edx = edx;
-    static_init_register_string_cleanup(ecx, eax, pnx_esp, (uint32_t *)(uintptr_t)(out_edx)); return;
+    static_init_register_string_cleanup(ecx, eax, out_edx);
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define static_init_register_exit_handlers(a0, a1, a2, a3, a4, a5, a6) static_init_register_exit_handlers((void *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))

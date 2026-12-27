@@ -1,24 +1,25 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100eaee0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100eaee0 */
+#define XI_TYPED
 #include "gcGuildGetList_do_gcGuildGetList_shared_step_100eaee0.h"
+
+/* not converted yet: game_do_ntTimeGetSec */
+#ifdef XI_JUDGE32
 #include "game_do_ntTimeGetSec_100eaf00.h"
-
-uint32_t gcGuildGetList_do_gcGuildGetList_shared_step(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t eax, uint32_t edx, uint32_t *out_ecx, uint32_t *out_edx)
+#define game_do_ntTimeGetSec(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, ...) (game_do_ntTimeGetSec)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12))
+#else
+extern void game_do_ntTimeGetSec(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
+#endif
+uint32_t gcGuildGetList_do_gcGuildGetList_shared_step(uint32_t arg1, uint32_t arg2, uintptr_t arg3, uint32_t eax, uint32_t edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_edi = 0u;
-(void)arg1;
+    uintptr_t pnx_callee_edi = 0u;
+    (void)arg1;
     (void)arg2;
-
-    uint32_t r1 = pnx_gcall(0x100eaeb0u, 0x0u, 0u, 0u, 0u, 2u, 0u, (uint32_t)(uintptr_t)(arg3));
-    uint32_t r2 = (game_do_ntTimeGetSec(XI_CAST(unsigned char *, (*out_ecx)), r1, arg3, 0u, 0u, (*out_ecx), 0u, (*out_edx), 0u, (*out_edx), (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), 0u);
-
-    /*
-     * The original never writes edx directly.  Its final value is whatever
-     * the callees leave there; the call helpers update (*out_edx) accordingly.
-     */
-    *out_edx = (*out_edx);
-
-    /* mov al, 1: low byte becomes 1, upper 24 bits remain from eax after second call. */
+    uintptr_t r1 = XI_CALL((uintptr_t)c_100eaeb0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)0u, (uintptr_t)arg3);
+    uint32_t r2 = (game_do_ntTimeGetSec((uintptr_t)((void *)(*out_ecx)), r1, arg3, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, (uint32_t)(*out_edx), 0u, (uint32_t)(*out_edx), out_ecx, &pnx_callee_edi, out_edx, r1, arg3), 0u);
+    *out_edx = (uint32_t)(*out_edx);
     return (r2 & 0xFFFFFF00u) | 1u;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define gcGuildGetList_do_gcGuildGetList_shared_step(a0, a1, a2, a3, a4, a5, a6) gcGuildGetList_do_gcGuildGetList_shared_step((a0), (a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))

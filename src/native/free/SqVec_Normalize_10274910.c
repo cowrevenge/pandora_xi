@@ -1,29 +1,28 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10274910.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10274910 */
+#define XI_TYPED
 #include "SqVec_Normalize_10274910.h"
 #include "SqVec_Length_102746e0.h"
 
-void SqVec_Normalize(uint32_t arg1, uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+void SqVec_Normalize(struct o_1001e6d0_1 *arg1, uintptr_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-double d4;
+    double d4;
     double d5;
     double d6;
     double d7;
     double d8;
-    uint32_t ecx;
-    uint32_t edx;
+    struct o_1001e6d0_1 *ecx;
+    uintptr_t edx;
     uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
+    struct o_1001e6d0_1 *t2;
+    uintptr_t t3;
     double x0;
-
-    *out_ecx = arg1;
+    *out_ecx = (uintptr_t)arg1;
     *out_edx = in_edx;
-    t1 = SqVec_Length(arg1, edx, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx));
-    t2 = (*out_ecx);
+    t1 = SqVec_Length((struct o_10063b50_r *)arg1, edx, pnx_st, pnx_top, 0u, out_edx);
+    t2 = ((struct o_1001e6d0_1 *)(*out_ecx));
     t3 = (*out_edx);
     d4 = xi_fpop(pnx_st, pnx_top);
-    if (d4 == (double)(XI_GLOBAL(float, 0x103295d8u)))
+    if (d4 == ((double)g_103295d8))
     {
         edx = t3;
         x0 = d4;
@@ -33,15 +32,18 @@ double d4;
         ecx = t2;
         edx = t3;
         x0 = d4;
-        d5 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) / x0);
-        d6 = xi_fr(pnx_fcw, d5 * (double)xi_ldf32(XI_PTR(unsigned char *, ecx) + (0)));
-        xi_stf32(XI_PTR(unsigned char *, ecx) + (0), (float)((float)d6));
-        d7 = xi_fr(pnx_fcw, d5 * (double)xi_ldf32(XI_PTR(unsigned char *, ecx) + (4)));
-        xi_stf32(XI_PTR(unsigned char *, ecx) + (4), (float)((float)d7));
-        d8 = xi_fr(pnx_fcw, d5 * (double)xi_ldf32(XI_PTR(unsigned char *, ecx) + (8)));
-        xi_stf32(XI_PTR(unsigned char *, ecx) + (8), (float)((float)d8));
+        d5 = xi_fr(pnx_fcw, ((double)g_1032961c) / x0);
+        d6 = xi_fr(pnx_fcw, d5 * ((double)ecx->f_0));
+        ecx->f_0 = (float)((float)d6);
+        d7 = xi_fr(pnx_fcw, d5 * ((double)ecx->f_4));
+        ecx->f_4 = (float)((float)d7);
+        d8 = xi_fr(pnx_fcw, d5 * ((double)ecx->f_8));
+        ecx->f_8 = (float)((float)d8);
     }
     *out_edx = edx;
     xi_fpush(pnx_st, pnx_top, x0);
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define SqVec_Normalize(a0, a1, a2, a3, a4, a5, a6) SqVec_Normalize((struct o_1001e6d0_1 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))

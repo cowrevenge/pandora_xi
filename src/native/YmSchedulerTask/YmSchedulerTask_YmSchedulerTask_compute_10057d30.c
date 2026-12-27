@@ -1,32 +1,36 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10057d30.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10057d30 */
+#define XI_TYPED
 #include "YmSchedulerTask_YmSchedulerTask_compute_10057d30.h"
 
-void YmSchedulerTask_YmSchedulerTask_compute(struct YmSchedulerTask *self, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_edx)
+void YmSchedulerTask_YmSchedulerTask_compute(struct o_10057d30_0 *self, uintptr_t arg_0x4, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t t1;
-    if (xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (0)) == 1u)
+    uint32_t eax;
+    struct o_10019520_0 *t1;
+    if ((*((uint32_t *)arg_0x4)) == 1u)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (0)) - 1u;
+        eax = (*((uint32_t *)arg_0x4)) - 1u;
         goto L_10057d3e;
     }
-    eax = xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (0)) - 1u;
+    eax = (*((uint32_t *)arg_0x4)) - 1u;
     if (eax != 3u)
     {
         eax = eax - 3u;
         goto L_10057d4f;
     }
     eax = eax - 3u;
-L_10057d3e: ;
-    if (self == 0u) goto L_10057d4f;
-    t1 = ((uint32_t)(uintptr_t)self->field_0x0);
-    arg_0x4 = (uint32_t)(1u);
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    *out_edx = t1;
-    ((void)pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (24))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(t1))); return;
-L_10057d4f: ;
+L_10057d3e:;
+    if (self == 0)
+    {
+        goto L_10057d4f;
+    }
+    t1 = self->f_0;
+    arg_0x4 = 1u;
+    *out_edx = (uintptr_t)t1;
+    (void)XI_CALL((uintptr_t)t1->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)eax, (uintptr_t)self, (uintptr_t)t1);
+    return;
+L_10057d4f:;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YmSchedulerTask_YmSchedulerTask_compute(a0, a1, a2, a3) YmSchedulerTask_YmSchedulerTask_compute((struct o_10057d30_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

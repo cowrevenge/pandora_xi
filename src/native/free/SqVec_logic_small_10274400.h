@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void SqVec_logic_small(struct o_10274400_0 *param_1);
+void SqVec_logic_small(struct o_10022270_1 *param_1);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define SqVec_logic_small(a0) SqVec_logic_small((struct o_10274400_0 *)(uintptr_t)(a0))
+#define SqVec_logic_small(a0) SqVec_logic_small((struct o_10022270_1 *)(uintptr_t)(a0))
 #endif

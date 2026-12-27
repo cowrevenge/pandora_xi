@@ -1,10 +1,10 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102d7172.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102d7172 */
+#define XI_TYPED
 #include "c_D3DXMatrixTranspose_102d7172.h"
 
-void c_D3DXMatrixTranspose(uint32_t arg1, uint32_t arg2, uint32_t *out_edx)
+void c_D3DXMatrixTranspose(struct o_102d7172_0 *arg1, struct o_102d7172_1 *arg2, uintptr_t *out_edx)
 {
-double d1;
+    double d1;
     double d10;
     double d12;
     double d2;
@@ -20,46 +20,48 @@ double d1;
     uint32_t t5;
     uint32_t t7;
     uint32_t t9;
-
-    d1 = (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (16));
-    d2 = (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (4));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (4), (float)((float)d1));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (16), (float)((float)d2));
-    t3 = xi_ld32(XI_PTR(unsigned char *, arg2) + (32));
-    d4 = (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (8));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (8), (uint32_t)(t3));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (32), (float)((float)d4));
-    t5 = xi_ld32(XI_PTR(unsigned char *, arg2) + (48));
-    d6 = (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (12));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (12), (uint32_t)(t5));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (48), (float)((float)d6));
-    t7 = xi_ld32(XI_PTR(unsigned char *, arg2) + (36));
-    d8 = (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (24));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (24), (uint32_t)(t7));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (36), (float)((float)d8));
-    t9 = xi_ld32(XI_PTR(unsigned char *, arg2) + (52));
-    d10 = (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (28));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (28), (uint32_t)(t9));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (52), (float)((float)d10));
-    t11 = xi_ld32(XI_PTR(unsigned char *, arg2) + (56));
-    d12 = (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (44));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (44), (uint32_t)(t11));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (56), (float)((float)d12));
-    if (arg1 == arg2)
+    d1 = (double)arg2->f_10;
+    d2 = (double)arg2->f_4;
+    arg1->f_4 = (float)((float)d1);
+    arg1->f_10 = (float)((float)d2);
+    t3 = arg2->f_20;
+    d4 = (double)arg2->f_8;
+    arg1->f_8 = t3;
+    arg1->f_20 = (float)((float)d4);
+    t5 = arg2->f_30;
+    d6 = (double)arg2->f_c;
+    arg1->f_c = t5;
+    arg1->f_30 = (float)((float)d6);
+    t7 = arg2->f_24;
+    d8 = (double)arg2->f_18;
+    arg1->f_18 = t7;
+    arg1->f_24 = (float)((float)d8);
+    t9 = arg2->f_34;
+    d10 = (double)arg2->f_1c;
+    arg1->f_1c = t9;
+    arg1->f_34 = (float)((float)d10);
+    t11 = arg2->f_38;
+    d12 = (double)arg2->f_2c;
+    arg1->f_2c = t11;
+    arg1->f_38 = (float)((float)d12);
+    if ((uintptr_t)arg1 == (uintptr_t)arg2)
     {
         edx = t11;
     }
     else
     {
-        xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, arg2) + (0))));
-        t13 = xi_ld32(XI_PTR(unsigned char *, arg2) + (20));
-        xi_st32(XI_PTR(unsigned char *, arg1) + (20), (uint32_t)(t13));
-        t14 = xi_ld32(XI_PTR(unsigned char *, arg2) + (40));
-        xi_st32(XI_PTR(unsigned char *, arg1) + (40), (uint32_t)(t14));
-        t15 = xi_ld32(XI_PTR(unsigned char *, arg2) + (60));
-        xi_st32(XI_PTR(unsigned char *, arg1) + (60), (uint32_t)(t15));
+        arg1->f_0 = arg2->f_0;
+        t13 = arg2->f_14;
+        arg1->f_14 = t13;
+        t14 = arg2->f_28;
+        arg1->f_28 = t14;
+        t15 = arg2->f_3c;
+        arg1->f_3c = t15;
         edx = t14;
     }
     *out_edx = edx;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define c_D3DXMatrixTranspose(a0, a1, a2) c_D3DXMatrixTranspose((struct o_102d7172_0 *)(uintptr_t)(a0), (struct o_102d7172_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

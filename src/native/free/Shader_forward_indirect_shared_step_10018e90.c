@@ -1,25 +1,23 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10018e90.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10018e90 */
+#define XI_TYPED
 #include "Shader_forward_indirect_shared_step_10018e90.h"
 
-void Shader_forward_indirect_shared_step(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+void Shader_forward_indirect_shared_step(struct o_10018e90_0 *self, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
+    uintptr_t eax;
+    uintptr_t ecx;
     uint32_t edi;
-    uint32_t edx;
+    uintptr_t edx;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-    uint32_t t4;
-    t1 = xi_ld32(self + (8));
-    t2 = (XI_GLOBAL(uint32_t, 0x10329024u));
-    xi_st32(self + (0), (uint32_t)(0x1032a064u));
-    if ((int32_t)t1 <= 0)
+    uintptr_t t4;
+    t1 = self->f_8;
+    t2 = g_10329024;
+    self->f_0 = (uintptr_t)c_1032a064;
+    if (((int32_t)t1) <= 0)
     {
-    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
+        ecx = (uintptr_t)self;
         edx = in_edx;
         edi = t2;
     }
@@ -27,38 +25,39 @@ uint32_t eax;
     {
         eax = t1;
         edi = t2;
-        if ((int32_t)eax > 2)
+        if (((int32_t)((uint32_t)eax)) > 2)
         {
-    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
+            ecx = (uintptr_t)self;
             edx = in_edx;
         }
         else
         {
-            if (xi_ld32(self + (4)) == 0u)
+            if (self->f_4 == 0)
             {
-    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
+                ecx = (uintptr_t)self;
                 edx = in_edx;
             }
             else
             {
-                eax = xi_ld32(self + (4));
+                eax = self->f_4;
                 *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-                pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(edi), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(eax));
-                t3 = (*out_ecx);
+                XI_CALL((uintptr_t)edi, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)eax);
+                t3 = (uint32_t)(*out_ecx);
                 t4 = (*out_edx);
-                xi_st32(self + (4), (uint32_t)(0u));
+                self->f_4 = 0u;
                 ecx = t3;
                 edx = t4;
             }
         }
     }
-    if (xi_ld32(self + (4)) != 0u)
+    if (self->f_4 != 0)
     {
-        eax = xi_ld32(self + (4));
-        pnx_esp = pnx_sp0_src - 0x8u;
-        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(edi), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(eax));
-        xi_st32(self + (4), (uint32_t)(0u));
+        eax = self->f_4;
+        XI_CALL((uintptr_t)edi, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)eax);
+        self->f_4 = 0u;
     }
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define Shader_forward_indirect_shared_step(a0, a1, a2, a3, a4) Shader_forward_indirect_shared_step((struct o_10018e90_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

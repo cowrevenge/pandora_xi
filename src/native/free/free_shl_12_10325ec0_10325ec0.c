@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "free_shl_12_10325ec0_10325ec0.h"
 
-void free_shl_12_10325ec0(struct o_10325ec0_0 *param_1, uint32_t in_esi, struct o_10325ec0_0 **out_eax, uint32_t *out_ecx)
+void free_shl_12_10325ec0(struct o_101bcac0_0 *param_1, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
-    *out_eax = param_1;
+    *out_eax = (uintptr_t)param_1;
     *out_ecx = in_esi;
-    *out_eax = param_1;
+    *out_eax = (uintptr_t)param_1;
     uint32_t uVar1;
     uint32_t uVar2;
     uVar1 = param_1->f_0;
@@ -18,4 +18,4 @@ void free_shl_12_10325ec0(struct o_10325ec0_0 *param_1, uint32_t in_esi, struct 
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define free_shl_12_10325ec0(a0, a1, a2, a3) free_shl_12_10325ec0((struct o_10325ec0_0 *)(uintptr_t)(a0), (a1), (struct o_10325ec0_0 **)(uintptr_t)(a2), (a3))
+#define free_shl_12_10325ec0(a0, a1, a2, a3) free_shl_12_10325ec0((struct o_101bcac0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

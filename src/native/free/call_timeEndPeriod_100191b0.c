@@ -1,13 +1,12 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100191b0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100191b0 */
+#define XI_TYPED
 #include "call_timeEndPeriod_100191b0.h"
 
-void call_timeEndPeriod()
+void call_timeEndPeriod(void)
 {
-const uint32_t value = (XI_GLOBAL(uint32_t, 0x10456d24u));
-
+    uint32_t value = g_10456d24;
     if (value != 0u)
     {
-        pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103293fcu)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(value));
+        XI_CALL((uintptr_t)g_103293fc, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)value);
     }
 }

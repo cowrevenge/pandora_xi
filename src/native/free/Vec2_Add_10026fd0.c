@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "Vec2_Add_10026fd0.h"
 
-void Vec2_Add(struct o_10026fd0_0 *param_1, struct o_10026fd0_1 *param_2, struct o_10026fd0_2 *param_3)
+void Vec2_Add(struct o_10026f50_0 *param_1, struct o_10026f50_0 *param_2, struct o_10026f50_0 *param_3)
 {
     param_1->f_0 = param_2->f_0 + param_3->f_0;
     param_1->f_4 = param_2->f_4 + param_3->f_4;
@@ -10,4 +10,4 @@ void Vec2_Add(struct o_10026fd0_0 *param_1, struct o_10026fd0_1 *param_2, struct
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Vec2_Add(a0, a1, a2) Vec2_Add((struct o_10026fd0_0 *)(uintptr_t)(a0), (struct o_10026fd0_1 *)(uintptr_t)(a1), (struct o_10026fd0_2 *)(uintptr_t)(a2))
+#define Vec2_Add(a0, a1, a2) Vec2_Add((struct o_10026f50_0 *)(uintptr_t)(a0), (struct o_10026f50_0 *)(uintptr_t)(a1), (struct o_10026f50_0 *)(uintptr_t)(a2))

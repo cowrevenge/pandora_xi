@@ -1,21 +1,22 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1020cda0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1020cda0 */
+#define XI_TYPED
 #include "YkWndSearchList_OpenSearch_inner_step_1020cda0.h"
 
-uint32_t YkWndSearchList_OpenSearch_inner_step(uint32_t param)
+uintptr_t YkWndSearchList_OpenSearch_inner_step(struct o_1020cda0_0 *param)
 {
-const uint32_t global = 0x106644d8u;
-    uint32_t result = param;
-
-    if (param != 0u)
+    uintptr_t *global = &g_106644d8;
+    uintptr_t result = (uintptr_t)param;
+    if (param != 0)
     {
-        if (xi_ld32(XI_PTR(unsigned char *, global) + (0)) == 0u)
+        if ((*global) == 0)
         {
-            result = xi_ld32(XI_PTR(unsigned char *, param) + (96));
-            xi_st32(XI_PTR(unsigned char *, global) + (0), (uint32_t)(result));
+            result = param->f_60;
+            *global = result;
         }
     }
-
     return result;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndSearchList_OpenSearch_inner_step(a0) ((uint32_t)(uintptr_t)YkWndSearchList_OpenSearch_inner_step((struct o_1020cda0_0 *)(uintptr_t)(a0)))

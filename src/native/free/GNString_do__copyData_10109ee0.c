@@ -1,34 +1,40 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10109ee0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10109ee0 */
+#define XI_TYPED
 #include "GNString_do__copyData_10109ee0.h"
-#include "GNString__copyData_101092c0.h"
 #include "GNString_decode_copy_10109e50.h"
 
-void GNString_do__copyData(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+/* not converted yet: GNString__copyData */
+#ifdef XI_JUDGE32
+#include "GNString__copyData_101092c0.h"
+#define GNString__copyData(a0, a1, a2, a3, a4, a5, a7, a8, a9) ((uintptr_t)(uint32_t)(GNString__copyData)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
+#else
+extern uintptr_t GNString__copyData(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+void GNString_do__copyData(struct o_10109700_7 *self, struct o_10109e50_0 *arg1, void *arg2, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    if (xi_ld32(self + (4)) == 0u)
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t eax;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    if (self->f_4 == 0)
     {
         eax = 0u;
     }
     else
     {
-        eax = xi_ld32(self + (4));
-        eax = xi_ld32(XI_PTR(unsigned char *, eax) + (4));
+        eax = (uintptr_t)self->f_4;
+        eax = ((struct o_10019030_0 *)eax)->f_4;
     }
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    GNString__copyData(XI_CAST(unsigned char *, arg1), eax, 0u, eax, 0u, (*out_edx), (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+    GNString__copyData((uintptr_t)arg1, eax, 0u, eax, 0u, (*out_edx), out_eax, &pnx_callee_ecx, out_edx);
     t1 = (*out_edx);
-    *out_eax = arg2;
-    t2 = GNString_decode_copy(XI_CAST(unsigned char *, arg1), arg2, t1, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
+    *out_eax = (uintptr_t)arg2;
+    t2 = GNString_decode_copy(arg1, arg2, t1, out_edx);
     t3 = (*out_edx);
     *out_edx = t3;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define GNString_do__copyData(a0, a1, a2, a3, a4, a5, a6) GNString_do__copyData((struct o_10109700_7 *)(uintptr_t)(a0), (struct o_10109e50_0 *)(uintptr_t)(a1), (void *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))

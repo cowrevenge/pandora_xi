@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "XiString_get_member_indirect_b_10156860.h"
 
-void XiString_get_member_indirect_b(struct o_10156860_0 *param_1, uint32_t *out_eax)
+void XiString_get_member_indirect_b(struct o_1005e140_0 *param_1, uintptr_t *out_eax)
 {
     *out_eax = param_1->f_10;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiString_get_member_indirect_b(a0, a1) XiString_get_member_indirect_b((struct o_10156860_0 *)(uintptr_t)(a0), (a1))
+#define XiString_get_member_indirect_b(a0, a1) XiString_get_member_indirect_b((struct o_1005e140_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

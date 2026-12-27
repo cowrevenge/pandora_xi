@@ -1,25 +1,32 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e0210.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100e0210 */
+#define XI_TYPED
 #include "gcBazaarOpenSet_100e0210.h"
+
+/* not converted yet: gcZoneSendQueSearch */
+#ifdef XI_JUDGE32
 #include "gcZoneSendQueSearch_100fc3c0.h"
-
-void gcBazaarOpenSet(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+#define gcZoneSendQueSearch(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, ...) ((uintptr_t)(uint32_t)(gcZoneSendQueSearch)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11)))
+#else
+extern uintptr_t gcZoneSendQueSearch(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
+#endif
+void gcBazaarOpenSet(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-*out_eax = (XI_GLOBAL(uint32_t, 0x104dfd98u));
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    if ((XI_GLOBAL(uint32_t, 0x104dfd98u)) != 0) {
-        iVar1 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 265u, 0u, 0u, (*out_ecx), 0u, (*out_edx), (*out_edx), 265u, out_eax, &pnx_callee_ecx, out_edx);
-        if (iVar1 != 0) {
-          *out_eax = pnx_gcall_at(pnx_esp, 0x100fc4d0u, 0x7u, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x104dfd98u))), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 3u, (uint32_t)(uintptr_t)(iVar1), 4u, 0u);
-          *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;
+    uintptr_t pnx_callee_ecx = 0u;
+    *out_eax = g_104dfd98;
+    uint32_t iVar1;
+    if (g_104dfd98 != 0)
+    {
+        iVar1 = ((uint32_t)gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 265u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, (*out_edx), (*out_edx), 265u, out_eax, &pnx_callee_ecx, out_edx, 265u, 265u, 0u));
+        if (iVar1 != 0)
+        {
+            *out_eax = XI_CALL((uintptr_t)c_100fc4d0, 0x7u, (uintptr_t)g_104dfd98, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)(*out_edx), 3u, (uintptr_t)iVar1, (uintptr_t)4u, (uintptr_t)0u);
+            *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (1 & 0xffu));
+            return;
         }
-      }
-      *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(0) & 0xffu)); return;
-/* COW_LIFTED END */
+    }
+    *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (0 & 0xffu));
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define gcBazaarOpenSet(a0, a1, a2, a3) gcBazaarOpenSet((uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

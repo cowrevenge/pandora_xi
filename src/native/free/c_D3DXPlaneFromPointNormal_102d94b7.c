@@ -1,23 +1,24 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102d94b7.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102d94b7 */
+#define XI_TYPED
 #include "c_D3DXPlaneFromPointNormal_102d94b7.h"
 
-void c_D3DXPlaneFromPointNormal(uint32_t arg1, uint32_t arg2, uint32_t arg3, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
+void c_D3DXPlaneFromPointNormal(struct o_1027abc0_0 *arg1, struct o_1001e6d0_1 *arg2, struct o_1001e6d0_1 *arg3, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
 {
-double d1;
+    double d1;
     double d4;
     uint32_t t2;
     uint32_t t3;
-    ;
-
-    d1 = (double)xi_ldf32(XI_PTR(unsigned char *, arg3) + (0));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (0), (float)((float)d1));
-    t2 = xi_ld32(XI_PTR(unsigned char *, arg3) + (4));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (4), (uint32_t)(t2));
-    t3 = xi_ld32(XI_PTR(unsigned char *, arg3) + (8));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (8), (uint32_t)(t3));
-    d4 = xi_fr(pnx_fcw, xi_faddp(xi_fr(pnx_fcw, xi_faddp(xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (4)) * (double)xi_ldf32(XI_PTR(unsigned char *, arg3) + (4))), xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (8)) * (double)xi_ldf32(XI_PTR(unsigned char *, arg3) + (8))))), xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (0)) * (double)xi_ldf32(XI_PTR(unsigned char *, arg3) + (0)))));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (12), (float)((float)-d4));
-    *out_edx = arg2;
+    d1 = (double)arg3->f_0;
+    arg1->f_0 = (float)((float)d1);
+    t2 = *(uint32_t *)&arg3->f_4;
+    arg1->f_4 = t2;
+    t3 = *(uint32_t *)&arg3->f_8;
+    arg1->f_8 = t3;
+    d4 = xi_fr(pnx_fcw, xi_faddp(xi_fr(pnx_fcw, xi_faddp(xi_fr(pnx_fcw, ((double)arg2->f_4) * ((double)arg3->f_4)), xi_fr(pnx_fcw, ((double)arg2->f_8) * ((double)arg3->f_8)))), xi_fr(pnx_fcw, ((double)arg2->f_0) * ((double)arg3->f_0))));
+    arg1->f_c = (float)((float)(-d4));
+    *out_edx = (uintptr_t)arg2;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define c_D3DXPlaneFromPointNormal(a0, a1, a2, a3, a4, a5, a6) c_D3DXPlaneFromPointNormal((struct o_1027abc0_0 *)(uintptr_t)(a0), (struct o_1001e6d0_1 *)(uintptr_t)(a1), (struct o_1001e6d0_1 *)(uintptr_t)(a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a6))

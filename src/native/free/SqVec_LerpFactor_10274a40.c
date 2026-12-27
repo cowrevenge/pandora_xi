@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "SqVec_LerpFactor_10274a40.h"
 
-void SqVec_LerpFactor(struct o_10274a40_0 *arg1, struct o_10274a40_1 *arg2, struct o_10274a40_2 *arg3, float arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+void SqVec_LerpFactor(struct o_1001e6d0_1 *arg1, struct o_1001e6d0_1 *arg2, struct o_1001e6d0_1 *arg3, float arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     double d1;
     double d2;
@@ -17,4 +17,4 @@ void SqVec_LerpFactor(struct o_10274a40_0 *arg1, struct o_10274a40_1 *arg2, stru
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqVec_LerpFactor(a0, a1, a2, a3, a4, a5, a6, a7) SqVec_LerpFactor((struct o_10274a40_0 *)(uintptr_t)(a0), (struct o_10274a40_1 *)(uintptr_t)(a1), (struct o_10274a40_2 *)(uintptr_t)(a2), (a4), (a5), (a6), (a7))
+#define SqVec_LerpFactor(a0, a1, a2, a3, a4, a5, a6, a7) SqVec_LerpFactor((struct o_1001e6d0_1 *)(uintptr_t)(a0), (struct o_1001e6d0_1 *)(uintptr_t)(a1), (struct o_1001e6d0_1 *)(uintptr_t)(a2), (a4), (a5), (a6), (a7))

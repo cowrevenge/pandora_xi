@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CMoD3aRes_create_buffers_inner_step_a_10075fb0.h"
 
-void CMoD3aRes_create_buffers_inner_step_a(struct o_n9607 **param_1, uint32_t *out_eax)
+void CMoD3aRes_create_buffers_inner_step_a(struct o_n5205 **param_1, uintptr_t *out_eax)
 {
     if ((*param_1) == 0)
     {
@@ -14,4 +14,4 @@ void CMoD3aRes_create_buffers_inner_step_a(struct o_n9607 **param_1, uint32_t *o
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CMoD3aRes_create_buffers_inner_step_a(a0, a1) CMoD3aRes_create_buffers_inner_step_a((struct o_n9607 **)(uintptr_t)(a0), (a1))
+#define CMoD3aRes_create_buffers_inner_step_a(a0, a1) CMoD3aRes_create_buffers_inner_step_a((struct o_n5205 **)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

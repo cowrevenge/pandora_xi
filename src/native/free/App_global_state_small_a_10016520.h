@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t App_global_state_small_a(uint32_t *dst1, uint32_t *dst2, uint32_t **out_edx);
+uint32_t App_global_state_small_a(uint32_t *dst1, uint32_t *dst2, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define App_global_state_small_a(a0, a1, a2) App_global_state_small_a((a0), (uint32_t *)(uintptr_t)(a1), (uint32_t **)(uintptr_t)(a2))
+#define App_global_state_small_a(a0, a1, a2) App_global_state_small_a((a0), (uint32_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))
 #endif

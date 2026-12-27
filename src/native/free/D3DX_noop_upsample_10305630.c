@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "D3DX_noop_upsample_10305630.h"
 
-uint32_t *D3DX_noop_upsample(uint32_t *ptr, uint32_t eax)
+uintptr_t D3DX_noop_upsample(uint32_t *ptr, uint32_t eax)
 {
     *ptr = 0u;
-    return ptr;
-    return 0;
+    return (uintptr_t)ptr;
+    return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

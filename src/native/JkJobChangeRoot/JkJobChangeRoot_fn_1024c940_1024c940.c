@@ -1,12 +1,13 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1024c940 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1024c940.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "JkJobChangeRoot_fn_1024c940_1024c940.h"
 
-void JkJobChangeRoot_fn_1024c940(struct o_1024c940_0 *param_1, uint32_t *out_eax)
+void JkJobChangeRoot_fn_1024c940(uint32_t *param_1, uint32_t *out_eax)
 {
-    *out_eax = param_1->f_18;
-    return;
-}
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
 
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define JkJobChangeRoot_fn_1024c940(a0, a1) JkJobChangeRoot_fn_1024c940((struct o_1024c940_0 *)(uintptr_t)(a0), (a1))
+    *out_eax = (uint32_t)(uintptr_t)((uint32_t)((*(uint32_t *)((char *)(param_1) + 24u)))); return;
+/* COW_LIFTED END */
+}

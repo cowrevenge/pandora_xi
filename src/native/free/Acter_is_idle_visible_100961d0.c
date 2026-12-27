@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "Acter_is_idle_visible_100961d0.h"
 
-uintptr_t Acter_is_idle_visible(uintptr_t arg1)
+uint32_t Acter_is_idle_visible(uintptr_t arg1)
 {
     uintptr_t eax;
     uintptr_t t1;
@@ -24,11 +24,11 @@ uintptr_t Acter_is_idle_visible(uintptr_t arg1)
         goto L_100961f8;
     }
     eax = (uint32_t)eax >> 8u;
-    return ((uint32_t)eax & 0xffffff00u) | 1u;
+    return (((uint32_t)eax) & 0xffffff00u) | 1u;
 L_100961f8:;
     return (uint32_t)eax & 0xffffff00u;
-    return eax;
+    return (uint32_t)eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Acter_is_idle_visible(a0) ((uint32_t)(uintptr_t)Acter_is_idle_visible((uintptr_t)(uintptr_t)(a0)))
+#define Acter_is_idle_visible(a0) Acter_is_idle_visible((uintptr_t)(uintptr_t)(a0))

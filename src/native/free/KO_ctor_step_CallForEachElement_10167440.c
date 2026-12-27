@@ -1,52 +1,63 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10167440.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10167440 */
+#define XI_TYPED
 #include "KO_ctor_step_CallForEachElement_10167440.h"
-#include "VectorCtorIterator_CallForEachElement_10001070.h"
 
-uint32_t KO_ctor_step_CallForEachElement(unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: VectorCtorIterator_CallForEachElement */
+#ifdef XI_JUDGE32
+#include "VectorCtorIterator_CallForEachElement_10001070.h"
+#define VectorCtorIterator_CallForEachElement(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a15, a16, a17, a18, a19, a20) (VectorCtorIterator_CallForEachElement)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20))
+#else
+extern void VectorCtorIterator_CallForEachElement(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+uintptr_t KO_ctor_step_CallForEachElement(struct o_10167440_0 *self, uintptr_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ebp = 0u;
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uintptr_t pnx_callee_ebp = 0u;
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uint32_t eax;
     uint32_t ebx;
-    uint32_t ecx;
-    uint32_t edi;
+    uintptr_t ecx;
+    uintptr_t edi;
     uint32_t edx;
-    uint32_t esi;
+    uintptr_t esi;
     uint32_t t1;
-    uint32_t t2;
+    uintptr_t t2;
     uint32_t t3;
     eax = in_eax;
-    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
+    ecx = (uintptr_t)self;
     edx = in_edx;
     ebx = 0x20u;
-    esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x10u);
-L_10167451: ;
+    esi = (uintptr_t)(&self->p_10);
+L_10167451:;
     *out_eax = eax;
     *out_ecx = ecx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (VectorCtorIterator_CallForEachElement(0u, esi, 4u, 0x20u, 0x1005e100u, in_ebp, ebx, edi, edx, esi, in_ebp, ebx, edi, esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    t1 = (VectorCtorIterator_CallForEachElement(0x0u, esi, 4u, 0x20u, (uintptr_t)c_1005e100, in_ebp, ebx, edi, edx, esi, in_ebp, ebx, edi, esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u);
     t2 = (*out_ecx);
-    t3 = (*out_edx);
+    t3 = (uint32_t)(*out_edx);
     if (ebx != 1u)
     {
         eax = t1;
         ecx = t2;
         edx = t3;
         ebx = ebx - 1u;
-        esi = esi + 0x8cu;
+        esi = (uint32_t)esi + 0x8cu;
         goto L_10167451;
     }
-    xi_st32(self + (0), (uint32_t)(0x10336614u));
-    xi_st32(self + (4), (uint32_t)(0u));
-    edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 8u);
+    self->f_0 = (uintptr_t)c_10336614;
+    self->f_4 = 0u;
+    edi = (uintptr_t)(&self->p_8);
     eax = 0u;
     ecx = 0x460u;
-    while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)((uint32_t)eax)); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
-    return (uint32_t)(uintptr_t)(self);
+    while ((uint32_t)ecx)
+    {
+        *((uint32_t *)edi) = eax;
+        edi = (uint32_t)edi + (in_df ? (-4) : 4u);
+        ecx--;
+    }
+    return (uintptr_t)self;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define KO_ctor_step_CallForEachElement(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)KO_ctor_step_CallForEachElement((struct o_10167440_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

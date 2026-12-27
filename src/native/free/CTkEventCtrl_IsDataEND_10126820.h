@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uintptr_t CTkEventCtrl_IsDataEND(struct o_10126820_0 *self);
+uint32_t CTkEventCtrl_IsDataEND(struct o_10126820_0 *self);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define CTkEventCtrl_IsDataEND(a0) ((uint32_t)(uintptr_t)CTkEventCtrl_IsDataEND((struct o_10126820_0 *)(uintptr_t)(a0)))
+#define CTkEventCtrl_IsDataEND(a0) CTkEventCtrl_IsDataEND((struct o_10126820_0 *)(uintptr_t)(a0))
 #endif

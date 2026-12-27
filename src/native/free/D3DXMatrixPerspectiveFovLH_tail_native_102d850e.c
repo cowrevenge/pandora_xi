@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "D3DXMatrixPerspectiveFovLH_tail_native_102d850e.h"
 
-struct o_102d850e_0 *D3DXMatrixPerspectiveFovLH_tail_native(struct o_102d850e_0 *arg1)
+uintptr_t D3DXMatrixPerspectiveFovLH_tail_native(struct o_10028170_0 *arg1)
 {
     arg1->f_38 = (float)((float)0.0);
     arg1->f_34 = (float)((float)0.0);
@@ -20,9 +20,9 @@ struct o_102d850e_0 *D3DXMatrixPerspectiveFovLH_tail_native(struct o_102d850e_0 
     arg1->f_28 = (float)((float)1.0);
     arg1->f_14 = (float)((float)1.0);
     arg1->f_0 = (float)((float)1.0);
-    return arg1;
-    return 0;
+    return (uintptr_t)arg1;
+    return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DXMatrixPerspectiveFovLH_tail_native(a0) ((uint32_t)(uintptr_t)D3DXMatrixPerspectiveFovLH_tail_native((struct o_102d850e_0 *)(uintptr_t)(a0)))
+#define D3DXMatrixPerspectiveFovLH_tail_native(a0) ((uint32_t)(uintptr_t)D3DXMatrixPerspectiveFovLH_tail_native((struct o_10028170_0 *)(uintptr_t)(a0)))

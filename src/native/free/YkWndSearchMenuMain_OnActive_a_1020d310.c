@@ -1,23 +1,36 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1020d310.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1020d310 */
+#define XI_TYPED
 #include "YkWndSearchMenuMain_OnActive_a_1020d310.h"
-#include "YkWndSearchList_InitInfo_1020a600.h"
 
-void YkWndSearchMenuMain_OnActive_a(uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4)
+/* not converted yet: YkWndSearchList_InitInfo */
+#ifdef XI_JUDGE32
+#include "YkWndSearchList_InitInfo_1020a600.h"
+#define YkWndSearchList_InitInfo(a0, a1, a2, a3, a4, a6, a7, a8, a9) (YkWndSearchList_InitInfo)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9))
+#else
+extern void YkWndSearchList_InitInfo(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+void YkWndSearchMenuMain_OnActive_a(uint32_t in_eax, struct x_YkWndSearchList *in_edx, uint32_t arg_0x4)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t ecx;
-    if ((XI_GLOBAL(uint32_t, 0x10664494u)) == 0u) goto L_1020d32e;
-    ecx = (XI_GLOBAL(uint32_t, 0x10664494u));
-    if (arg_0x4 != 1u) goto L_1020d32e;
-    arg_0x4 = (uint32_t)(0u);
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    YkWndSearchList_InitInfo(XI_CAST(unsigned char *, in_edx), ecx, 0u, in_edx, 0u, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx); return;
-L_1020d32e: ;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_edx = 0u;
+    uintptr_t ecx;
+    if (g_10664494 == 0)
+    {
+        goto L_1020d32e;
+    }
+    ecx = g_10664494;
+    if (arg_0x4 != 1u)
+    {
+        goto L_1020d32e;
+    }
+    arg_0x4 = 0u;
+    YkWndSearchList_InitInfo((uintptr_t)in_edx, ecx, 0u, (uintptr_t)in_edx, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx);
+    return;
+L_1020d32e:;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndSearchMenuMain_OnActive_a(a0, a1, a2, a3) YkWndSearchMenuMain_OnActive_a((a0), (struct x_YkWndSearchList *)(uintptr_t)(a1), (a3))

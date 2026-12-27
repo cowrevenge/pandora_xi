@@ -1,16 +1,23 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102d2bf6.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102d2bf6 */
+#define XI_TYPED
 #include "D3DXSaveVolumeToFileA_102d2bf6.h"
-#include "SaveVolumeToFile_102d2b46.h"
 
-void D3DXSaveVolumeToFileA(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: SaveVolumeToFile */
+#ifdef XI_JUDGE32
+#include "SaveVolumeToFile_102d2b46.h"
+#define SaveVolumeToFile(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a14, a15, a16, a17, a18, a19) ((uintptr_t)(uint32_t)(SaveVolumeToFile)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19)))
+#else
+extern uintptr_t SaveVolumeToFile(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+void D3DXSaveVolumeToFileA(uintptr_t param_1, struct o_1000fe50_1 **param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ebp = 0u;
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_esi = 0u;
-*out_eax = SaveVolumeToFile(param_1, param_2, param_3, param_4, param_5, 0, 0u, 0u, 0u, 0u, (*out_edx), 0u, 0u, (pnx_esp - 0x1cu), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, out_edx, &pnx_callee_esi);
-return;
-/* COW_LIFTED END */
+    uintptr_t pnx_callee_ebp = 0u;
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    *out_eax = SaveVolumeToFile(param_1, (uintptr_t)param_2, param_3, param_4, param_5, 0, 0u, 0u, 0u, 0u, (uint32_t)(*out_edx), 0u, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, out_edx, &pnx_callee_esi);
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define D3DXSaveVolumeToFileA(a0, a1, a2, a3, a4, a5, a6, a7, a8) D3DXSaveVolumeToFileA((uintptr_t)(uintptr_t)(a0), (struct o_1000fe50_1 **)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))

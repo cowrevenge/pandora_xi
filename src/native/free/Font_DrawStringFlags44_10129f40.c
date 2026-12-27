@@ -1,19 +1,15 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10129f40.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10129f40 */
+#define XI_TYPED
 #include "Font_DrawStringFlags44_10129f40.h"
 
-void Font_DrawStringFlags44(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5, uint32_t param_6, uint32_t param_7, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void Font_DrawStringFlags44(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5, uint32_t param_6, uint32_t param_7, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-*out_eax = param_7;
-*out_ecx = param_6;
-*out_edx = param_5;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    pnx_gcall_at(pnx_esp, 0x1011c080u, 0x7u, (uint32_t)(uintptr_t)(param_7), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 8u, (uint32_t)(uintptr_t)(param_1), (uint32_t)(uintptr_t)(param_2), (uint32_t)(uintptr_t)(param_3), (uint32_t)(uintptr_t)(param_4), (uint32_t)(uintptr_t)(param_5), 0x44u, (uint32_t)(uintptr_t)(param_6), (uint32_t)(uintptr_t)(param_7));
-      return;
-/* COW_LIFTED END */
+    *out_eax = param_7;
+    *out_ecx = param_6;
+    *out_edx = param_5;
+    XI_CALL((uintptr_t)c_1011c080, 0x7u, (uintptr_t)param_7, (uintptr_t)((uint32_t)(*out_ecx)), (uintptr_t)((uint32_t)(*out_edx)), 8u, (uintptr_t)param_1, (uintptr_t)param_2, (uintptr_t)param_3, (uintptr_t)param_4, (uintptr_t)param_5, (uintptr_t)0x44u, (uintptr_t)param_6, (uintptr_t)param_7);
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define Font_DrawStringFlags44(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) Font_DrawStringFlags44((a0), (a1), (a2), (a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))

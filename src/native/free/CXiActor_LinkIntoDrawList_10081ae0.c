@@ -1,33 +1,33 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10081ae0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10081ae0 */
+#define XI_TYPED
 #include "CXiActor_LinkIntoDrawList_10081ae0.h"
+
+/* not converted yet: Actor_CountAll */
+#ifdef XI_JUDGE32
 #include "Actor_CountAll_10082bf0.h"
-
-void CXiActor_LinkIntoDrawList(uint32_t *param_1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+#define Actor_CountAll(a0, a2) ((uintptr_t)(uint32_t)(Actor_CountAll)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a2)))
+#else
+extern uintptr_t Actor_CountAll(uintptr_t, uintptr_t *);
+#endif
+void CXiActor_LinkIntoDrawList(struct o_10081ae0_0 *param_1, uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-*out_esi = (*out_ecx);
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
+    *out_esi = (uint32_t)(*out_ecx);
     uint32_t uVar1;
-    if (((*(uint8_t *)((char *)(param_1) + 136u)) & 2) == 0) {
-        if ((XI_GLOBAL(uint32_t, 0x1047d578u)) != 0) {
-          xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047d578u))) + (88), (uint32_t)(uintptr_t)(param_1));
+    if ((param_1->f_88_1 & 2) == 0)
+    {
+        if (g_1047d578 != 0)
+        {
+            g_1047d578->f_58 = (uintptr_t)param_1;
         }
-        *(uint32_t *)((char *)(param_1) + 84u) = (uint32_t)((XI_GLOBAL(uint32_t, 0x1047d578u)));
-;
-        *(uint32_t *)((char *)(param_1) + 88u) = (uint32_t)(0);
-;
-        XI_GLOBAL(uint32_t, 0x1047d578u) = (uint32_t)(uintptr_t)(param_1);
-;
-        uVar1 = Actor_CountAll((*out_edx), (pnx_esp - 0x4u), out_edx);
-        *(uint32_t *)((char *)(param_1) + 116u) = (uint32_t)(uVar1);
-;
-        *(uint32_t *)((char *)(param_1) + 136u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 136u)) | 2);
-;
-      }
-      return;
-/* COW_LIFTED END */
+        param_1->f_54 = (struct o_n4249 *)g_1047d578;
+        param_1->f_58 = 0;
+        g_1047d578 = (struct o_100852f0_v0 *)param_1;
+        uVar1 = ((uint32_t)Actor_CountAll((uint32_t)(*out_edx), out_edx));
+        param_1->f_74 = uVar1;
+        param_1->f_88_4 = (uint32_t)((uint32_t)(param_1->f_88_4 | 2));
+    }
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CXiActor_LinkIntoDrawList(a0, a1, a2, a3, a4, a5) CXiActor_LinkIntoDrawList((struct o_10081ae0_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

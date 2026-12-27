@@ -1,20 +1,14 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10311c21.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10311c21 */
+#define XI_TYPED
 #include "free_cfltcvt_init_10311c21_10311c21.h"
 
-void free_cfltcvt_init_10311c21()
+void free_cfltcvt_init_10311c21(void)
 {
-XI_GLOBAL(uint32_t, 0x103d077cu) = (uint32_t)(0x1031803cu);
-;
-    XI_GLOBAL(uint32_t, 0x103d0778u) = (uint32_t)(0x10318392u);
-;
-    XI_GLOBAL(uint32_t, 0x103d0780u) = (uint32_t)(0x103180a2u);
-;
-    XI_GLOBAL(uint32_t, 0x103d0784u) = (uint32_t)(0x10317fe2u);
-;
-    XI_GLOBAL(uint32_t, 0x103d0788u) = (uint32_t)(0x1031808au);
-;
-    XI_GLOBAL(uint32_t, 0x103d078cu) = (uint32_t)(0x10318392u);
-;
+    g_103d077c = (uintptr_t)c_1031803c;
+    g_103d0778 = (uintptr_t)c_10318392;
+    g_103d0780 = (uintptr_t)c_103180a2;
+    g_103d0784 = (uintptr_t)c_10317fe2;
+    g_103d0788 = (uintptr_t)c_1031808a;
+    g_103d078c = (uintptr_t)c_10318392;
     return;
 }

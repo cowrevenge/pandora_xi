@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "GeneratorClone_SetPtrAndGetDword_100528c0.h"
 
-void GeneratorClone_SetPtrAndGetDword(uint32_t **param_1, uint32_t *param_2, uint32_t *out_eax)
+void GeneratorClone_SetPtrAndGetDword(uintptr_t *param_1, uint32_t *param_2, uintptr_t *out_eax)
 {
-    *param_1 = param_2;
+    *param_1 = (uintptr_t)param_2;
     if (param_2 == 0)
     {
         *out_eax = 0;
@@ -15,4 +15,4 @@ void GeneratorClone_SetPtrAndGetDword(uint32_t **param_1, uint32_t *param_2, uin
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define GeneratorClone_SetPtrAndGetDword(a0, a1, a2) GeneratorClone_SetPtrAndGetDword((uint32_t **)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (a2))
+#define GeneratorClone_SetPtrAndGetDword(a0, a1, a2) GeneratorClone_SetPtrAndGetDword((uintptr_t *)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

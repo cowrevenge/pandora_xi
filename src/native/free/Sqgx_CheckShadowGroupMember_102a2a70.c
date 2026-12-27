@@ -1,32 +1,39 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102a2a70.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102a2a70 */
+#define XI_TYPED
 #include "Sqgx_CheckShadowGroupMember_102a2a70.h"
+
+/* not converted yet: sq_debug_printf */
+#ifdef XI_JUDGE32
 #include "sq_debug_printf_102858b0.h"
-
-void Sqgx_CheckShadowGroupMember(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+#define sq_debug_printf(a0, a2, a3, a4, ...) ((uintptr_t)(uint32_t)(sq_debug_printf)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
+#else
+extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
+#endif
+void Sqgx_CheckShadowGroupMember(uintptr_t param_1, uint32_t param_2, struct o_102a2180_0 *param_3, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-*out_ecx = param_3;
-*out_eax = 0u;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    uint32_t piVar2;
+    uintptr_t pnx_callee_ecx = 0u;
+    *out_ecx = (uintptr_t)param_3;
+    *out_eax = 0u;
+    uint32_t iVar1;
+    uintptr_t piVar2;
     iVar1 = 0;
-      if (((int32_t)(0) < (int32_t)((int32_t)xi_ld32(XI_PTR(unsigned char *, param_3) + (68))))) {
-        piVar2 = (uint32_t)(param_3 + 0x48);
-        do {
-          if (xi_ld32(XI_PTR(unsigned char *, piVar2) + (0)) == param_2) {
-            return;
-          }
-          iVar1 = iVar1 + 1;
-          piVar2 = piVar2 + 4u * (uint32_t)(1);
-        } while (((int32_t)(iVar1) < (int32_t)((int32_t)xi_ld32(XI_PTR(unsigned char *, param_3) + (68)))));
-      }
-      sq_debug_printf(272356868u, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx, out_edx);
-      return;
-/* COW_LIFTED END */
+    if (((int32_t)0) < ((int32_t)((int32_t)param_3->f_44)))
+    {
+        piVar2 = (uintptr_t)(&param_3->p_48);
+        do
+        {
+            if ((*((uint32_t *)piVar2)) == param_2)
+            {
+                return;
+            }
+            iVar1 = iVar1 + 1;
+            piVar2 = (uintptr_t)(((uint32_t *)piVar2) + (1));
+        }
+        while (((int32_t)iVar1) < ((int32_t)((int32_t)param_3->f_44)));
+    }
+    sq_debug_printf((uintptr_t)(&g_103bd604), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103bd604));
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define Sqgx_CheckShadowGroupMember(a0, a1, a2, a3, a4, a5, a6) Sqgx_CheckShadowGroupMember((uintptr_t)(uintptr_t)(a0), (a1), (struct o_102a2180_0 *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))

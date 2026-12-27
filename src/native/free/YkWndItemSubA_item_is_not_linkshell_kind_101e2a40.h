@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void YkWndItemSubA_item_is_not_linkshell_kind(uint32_t param_1, struct o_101e2a40_1 *param_2, uint32_t *out_eax);
+void YkWndItemSubA_item_is_not_linkshell_kind(uint32_t param_1, struct o_101e2a40_1 *param_2, uintptr_t *out_eax);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define YkWndItemSubA_item_is_not_linkshell_kind(a0, a1, a2) YkWndItemSubA_item_is_not_linkshell_kind((a0), (struct o_101e2a40_1 *)(uintptr_t)(a1), (a2))
+#define YkWndItemSubA_item_is_not_linkshell_kind(a0, a1, a2) YkWndItemSubA_item_is_not_linkshell_kind((a0), (struct o_101e2a40_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))
 #endif

@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void YkMyroom_GetFurnitureProperty(struct o_101d31e0_0 *param_1, uint32_t param_2, uint32_t *out_eax, uint32_t *out_ecx);
+void YkMyroom_GetFurnitureProperty(struct o_10009710_1 *param_1, uint32_t param_2, uintptr_t *out_eax, uintptr_t *out_ecx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define YkMyroom_GetFurnitureProperty(a0, a1, a2, a3) YkMyroom_GetFurnitureProperty((struct o_101d31e0_0 *)(uintptr_t)(a0), (a1), (a2), (a3))
+#define YkMyroom_GetFurnitureProperty(a0, a1, a2, a3) YkMyroom_GetFurnitureProperty((struct o_10009710_1 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))
 #endif

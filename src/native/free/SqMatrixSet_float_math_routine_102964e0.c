@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "SqMatrixSet_float_math_routine_102964e0.h"
 
-void SqMatrixSet_float_math_routine(struct o_102964e0_0 *arg1, float arg_0x8, float arg_0xc, float arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+void SqMatrixSet_float_math_routine(struct o_1027a9f0_0 *arg1, float arg_0x8, float arg_0xc, float arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     double d1;
     double d10;
@@ -48,4 +48,4 @@ void SqMatrixSet_float_math_routine(struct o_102964e0_0 *arg1, float arg_0x8, fl
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqMatrixSet_float_math_routine(a0, a1, a2, a3, a4, a5, a6, a7) SqMatrixSet_float_math_routine((struct o_102964e0_0 *)(uintptr_t)(a0), (a2), (a3), (a4), (a5), (a6), (a7))
+#define SqMatrixSet_float_math_routine(a0, a1, a2, a3, a4, a5, a6, a7) SqMatrixSet_float_math_routine((struct o_1027a9f0_0 *)(uintptr_t)(a0), (a2), (a3), (a4), (a5), (a6), (a7))

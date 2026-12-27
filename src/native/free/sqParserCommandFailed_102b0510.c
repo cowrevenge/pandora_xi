@@ -1,61 +1,60 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102b0510.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102b0510 */
+#define XI_TYPED
 #include "sqParserCommandFailed_102b0510.h"
-#include "sq_debug_printf_102858b0.h"
 
-uint32_t sqParserCommandFailed(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: sq_debug_printf */
+#ifdef XI_JUDGE32
+#include "sq_debug_printf_102858b0.h"
+#define sq_debug_printf(a0, a2, a3, a4, ...) ((uintptr_t)(uint32_t)(sq_debug_printf)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
+#else
+extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
+#endif
+uint32_t sqParserCommandFailed(struct o_10022270_1 *arg1, uint32_t arg2, uint32_t arg3, uint32_t in_ebx, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uintptr_t eax;
     uint32_t ebx;
     uint32_t ecx;
     uint32_t edx;
-    uint32_t t1;
+    uintptr_t t1;
     uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
+    uintptr_t t3;
+    uintptr_t t4;
     uint32_t t5;
-    uint32_t t6;
-    XI_GLOBAL(uint8_t, 0x109aebd9u) = (uint8_t)(0u);
-;
-    XI_GLOBAL(uint8_t, 0x109aebd8u) = (uint8_t)(0u);
-;
-    XI_GLOBAL(uint32_t, 0x103bf638u) = (uint32_t)(arg2);
-;
+    uintptr_t t6;
+    ((struct o_109aebd9 *)((unsigned char *)&g_109aebd8.f_0_4 + 1))->f_0_1 = (uint8_t)0u;
+    g_109aebd8.f_0_1 = (uint8_t)0u;
+    g_103bf638 = arg2;
     *out_eax = arg2;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, arg1) + (4))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(arg3), (uint32_t)(uintptr_t)(arg3));
-    t2 = (*out_ecx);
+    t1 = XI_CALL((uintptr_t)arg1->f_4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)arg3, (uintptr_t)arg3);
+    t2 = (uint32_t)(*out_ecx);
     t3 = (*out_edx);
-    XI_GLOBAL(uint32_t, 0x109aebd0u) = (uint32_t)(0u);
-;
-    XI_GLOBAL(uint32_t, 0x109aebccu) = (uint32_t)(0u);
-;
-    if ((uint8_t)t1 != 0u)
+    g_109aebd0 = 0u;
+    g_109aebcc = 0u;
+    if (((uint8_t)t1) != 0u)
     {
         eax = 0u;
-        ebx = (in_ebx & 0xffffff00u) | (uint8_t)t1;
+        ebx = (in_ebx & 0xffffff00u) | ((uint8_t)t1);
     }
     else
     {
         ecx = t2;
-        edx = t3;
-        ebx = (in_ebx & 0xffffff00u) | (uint8_t)t1;
+        edx = (uint32_t)t3;
+        ebx = (in_ebx & 0xffffff00u) | ((uint8_t)t1);
         *out_ebx = ebx;
         *out_ecx = ecx;
-        pnx_esp = pnx_sp0_src - 0x8u;
-        sq_debug_printf(0x103b379cu, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        sq_debug_printf((uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
         t4 = (*out_ecx);
         *out_ebx = ebx;
-        *out_eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
-        t5 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
-        pnx_esp = pnx_sp0_src - 0xcu;
-        t6 = sq_debug_printf(0x103bf780u, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        *out_eax = arg1->f_0;
+        t5 = arg1->f_0;
+        t6 = sq_debug_printf((uintptr_t)(&g_103bf780), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103bf780));
         eax = t6;
     }
     *out_ebx = in_ebx;
-    return (eax & 0xffffff00u) | (uint8_t)ebx;
-    return eax;
+    return ((uint32_t)eax & 0xffffff00u) | ((uint8_t)ebx);
+    return (uint32_t)eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define sqParserCommandFailed(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) sqParserCommandFailed((struct o_10022270_1 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))

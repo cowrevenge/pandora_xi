@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "FFWCaClrQueryRace_10107de0.h"
 
-void FFWCaClrQueryRace(struct o_10107de0_0 *param_1, uint32_t *out_eax)
+void FFWCaClrQueryRace(struct o_10107de0_0 *param_1, uintptr_t *out_eax)
 {
     if ((param_1->f_0 & 0x20) == 0)
     {
@@ -16,4 +16,4 @@ void FFWCaClrQueryRace(struct o_10107de0_0 *param_1, uint32_t *out_eax)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FFWCaClrQueryRace(a0, a1) FFWCaClrQueryRace((struct o_10107de0_0 *)(uintptr_t)(a0), (a1))
+#define FFWCaClrQueryRace(a0, a1) FFWCaClrQueryRace((struct o_10107de0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

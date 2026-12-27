@@ -1,31 +1,38 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102aeca0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102aeca0 */
+#define XI_TYPED
 #include "sqinShape_Clear_102aeca0.h"
 #include "SqdfShape_in_file_sqdfShape_d_102af000.h"
+
+/* not converted yet: sqMemFree */
+#ifdef XI_JUDGE32
 #include "sqMemFree_10276110.h"
-
-void sqinShape_Clear(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+#define sqMemFree(a0, a1, a2, a3, a5, a6, a7) ((uintptr_t)(uint32_t)(sqMemFree)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
+#else
+extern uintptr_t sqMemFree(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+void sqinShape_Clear(uintptr_t param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    if ((param_1 != (uint32_t)0x0) && (xi_ld32(XI_PTR(unsigned char *, param_1) + (0)) != 0)) {
-        if ((xi_ld8(XI_PTR(unsigned char *, param_1) + (12)) & 1) != 0) {
-          if (xi_ld32(XI_PTR(unsigned char *, param_1) + (4)) != 0) {
-            *out_eax = sqMemFree(xi_ld32(XI_PTR(unsigned char *, param_1) + (4)), 0x103bf234u, 0x48, 0u, (pnx_esp - 0x10u), out_eax, &pnx_callee_ecx, out_edx);
-            xi_st32(XI_PTR(unsigned char *, param_1) + (4), (uint32_t)(0));
-          }
-          if (xi_ld32(XI_PTR(unsigned char *, param_1) + (8)) != 0) {
-            *out_eax = sqMemFree(xi_ld32(XI_PTR(unsigned char *, param_1) + (8)), 0x103bf234u, 0x49, 0u, (pnx_esp - 0x10u), out_eax, &pnx_callee_ecx, out_edx);
-            xi_st32(XI_PTR(unsigned char *, param_1) + (8), (uint32_t)(0));
-          }
+    uintptr_t pnx_callee_ecx = 0u;
+    if ((param_1 != 0) && (((struct o_102aeca0_0 *)param_1)->f_0 != 0))
+    {
+        if ((((struct o_102aeca0_0 *)param_1)->f_c_1 & 1) != 0)
+        {
+            if (((struct o_102aeca0_0 *)param_1)->f_4 != 0)
+            {
+                *out_eax = ((uint32_t)sqMemFree(((struct o_102aeca0_0 *)param_1)->f_4, (uintptr_t)(&g_103bf234), 0x48, 0u, out_eax, &pnx_callee_ecx, out_edx));
+                ((struct o_102aeca0_0 *)param_1)->f_4 = 0;
+            }
+            if (((struct o_102aeca0_0 *)param_1)->f_8 != 0)
+            {
+                *out_eax = ((uint32_t)sqMemFree(((struct o_102aeca0_0 *)param_1)->f_8, (uintptr_t)(&g_103bf234), 0x49, 0u, out_eax, &pnx_callee_ecx, out_edx));
+                ((struct o_102aeca0_0 *)param_1)->f_8 = 0;
+            }
         }
-        xi_st32(XI_PTR(unsigned char *, param_1) + (12), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (12)) & 0xfffffffe));
-        *out_eax = (SqdfShape_in_file_sqdfShape_d(XI_CAST(unsigned char *, (*out_ecx)), param_1, (*out_edx), (pnx_esp - 0x8u), &pnx_callee_ecx, out_edx), 0u);
-      }
-      return;
-/* COW_LIFTED END */
+        ((struct o_102aeca0_0 *)param_1)->f_c_4 = (uint32_t)(((struct o_102aeca0_0 *)param_1)->f_c_4 & 0xfffffffe);
+        *out_eax = (SqdfShape_in_file_sqdfShape_d(((void *)(*out_ecx)), param_1, (uint32_t)(*out_edx), &pnx_callee_ecx, out_edx), 0u);
+    }
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define sqinShape_Clear(a0, a1, a2, a3, a4) sqinShape_Clear((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

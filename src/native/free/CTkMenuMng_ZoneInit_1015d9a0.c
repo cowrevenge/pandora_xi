@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CTkMenuMng_ZoneInit_1015d9a0.h"
 
-void CTkMenuMng_ZoneInit(struct o_1015d9a0_0 *param_1, uint32_t *out_eax)
+void CTkMenuMng_ZoneInit(struct o_1015d9a0_0 *param_1, uintptr_t *out_eax)
 {
     *out_eax = 0u;
     param_1->f_a0 = 0;
@@ -14,4 +14,4 @@ void CTkMenuMng_ZoneInit(struct o_1015d9a0_0 *param_1, uint32_t *out_eax)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkMenuMng_ZoneInit(a0, a1) CTkMenuMng_ZoneInit((struct o_1015d9a0_0 *)(uintptr_t)(a0), (a1))
+#define CTkMenuMng_ZoneInit(a0, a1) CTkMenuMng_ZoneInit((struct o_1015d9a0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

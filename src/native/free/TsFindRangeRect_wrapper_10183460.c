@@ -1,45 +1,48 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10183460.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10183460 */
+#define XI_TYPED
 #include "TsFindRangeRect_wrapper_10183460.h"
 #include "TsFindRangeRect_10170f10.h"
 
-uint32_t TsFindRangeRect_wrapper(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uintptr_t TsFindRangeRect_wrapper(struct o_10183460_0 *self, uint32_t arg1, uint32_t in_edx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t eax;
     uint32_t edi;
     uint32_t edx;
-    uint32_t esi;
-    uint32_t t1;
+    uintptr_t esi;
+    uintptr_t t1;
     uint32_t t2;
     edx = in_edx;
-    esi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x60u);
+    esi = (uintptr_t)(&self->a_60[0]);
     edi = 0u;
-L_1018346c: ;
-    if (xi_ld32(XI_PTR(unsigned char *, esi) + (0)) == 0u) goto L_1018347e;
+L_1018346c:;
+    if (((struct o_10183460_v1 *)esi)->f_0 == 0u)
+    {
+        goto L_1018347e;
+    }
     *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (TsFindRangeRect(XI_CAST(uint32_t *, esi + 0x44u), arg1, &pnx_callee_eax), pnx_callee_eax);
-    t2 = (*out_edx);
-    if (t1 != 0u)
+    t1 = (TsFindRangeRect((struct o_10170f10_0 *)(&((struct o_10183460_v1 *)esi)->p_44), arg1, &pnx_callee_eax), pnx_callee_eax);
+    t2 = (uint32_t)(*out_edx);
+    if (t1 != 0)
     {
         eax = t1;
         edx = t2;
         goto L_10183489;
     }
     edx = t2;
-L_1018347e: ;
-    if ((int32_t)(edi + 1u) < 2)
+L_1018347e:;
+    if (((int32_t)(edi + 1u)) < 2)
     {
-        esi = esi + 0x78u;
+        esi = (uintptr_t)((((struct o_10183460_v1 *)esi) + (1)));
         edi = edi + 1u;
         goto L_1018346c;
     }
     eax = 0u;
-L_10183489: ;
+L_10183489:;
     *out_edx = edx;
     return eax;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define TsFindRangeRect_wrapper(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)TsFindRangeRect_wrapper((struct o_10183460_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4)))

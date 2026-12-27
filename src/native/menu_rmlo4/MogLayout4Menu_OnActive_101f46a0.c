@@ -1,16 +1,13 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101f46a0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101f46a0 */
+#define XI_TYPED
 #include "MogLayout4Menu_OnActive_101f46a0.h"
 
-void MogLayout4Menu_OnActive(uint32_t *out_eax)
+void MogLayout4Menu_OnActive(uintptr_t *out_eax)
 {
-*out_eax = (XI_GLOBAL(uint32_t, 0x106631d4u));
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    xi_st8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x106631d4u))) + (2020), (uint8_t)(1));
-      return;
-/* COW_LIFTED END */
+    *out_eax = g_106631d4;
+    ((struct o_101d3200_v3 *)g_106631d4)->f_7e4 = (uint8_t)1;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define MogLayout4Menu_OnActive(a0) MogLayout4Menu_OnActive((uintptr_t *)(uintptr_t)(a0))

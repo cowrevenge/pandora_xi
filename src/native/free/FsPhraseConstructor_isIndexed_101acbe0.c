@@ -1,27 +1,31 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101acbe0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101acbe0 */
+#define XI_TYPED
 #include "FsPhraseConstructor_isIndexed_101acbe0.h"
-#include "FsTextInput_IsMarkerAt_101ad1b0.h"
 
-uint32_t FsPhraseConstructor_isIndexed(uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+/* not converted yet: FsTextInput_IsMarkerAt */
+#ifdef XI_JUDGE32
+#include "FsTextInput_IsMarkerAt_101ad1b0.h"
+#define FsTextInput_IsMarkerAt(a0, a1) ((uintptr_t)(uint32_t)(FsTextInput_IsMarkerAt)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1)))
+#else
+extern uintptr_t FsTextInput_IsMarkerAt(uintptr_t, uintptr_t);
+#endif
+uint32_t FsPhraseConstructor_isIndexed(uintptr_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-unsigned af;
-    unsigned cf;
+    uint32_t af;
+    uint32_t cf;
     uint32_t eax;
     uint32_t ecx;
-    uint32_t edi;
+    uintptr_t edi;
     uint32_t edx;
-    uint32_t esi;
-    unsigned of;
-    unsigned pf;
-    unsigned sf;
+    uintptr_t esi;
+    uint32_t of;
+    uint32_t pf;
+    uint32_t sf;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-    unsigned zf;
-    if (arg1 == 0u)
+    uint32_t zf;
+    if (arg1 == 0)
     {
         eax = in_eax;
         goto L_101acc19;
@@ -35,32 +39,56 @@ unsigned af;
     zf = 1u;
     sf = 0u;
     of = 0u;
-    while (ecx) { { uint8_t a = (uint8_t)eax, b = xi_ld8(XI_PTR(unsigned char *, edi) + (0)), r = (uint8_t)(a - b); cf = a < b; of = ((a ^ b) & (a ^ r)) >> 7 & 1u; af = ((a ^ b ^ r) >> 4) & 1u; zf = r == 0; sf = (r >> 7) & 1u; pf = PARITY(r); } edi += (in_df ? (uint32_t)-1 : 1u); ecx--; if (zf) break; }
-    t1 = ~ecx - 1u;
-    if ((int32_t)(t1 - 1u) <= 0) goto L_101acc19;
+    while (ecx)
+    {
+        {
+            uint8_t a = (uint8_t)eax;
+            uint8_t b = *((uint8_t *)edi);
+            uint8_t r = (uint8_t)(a - b);
+            cf = a < b;
+            of = (((a ^ b) & (a ^ r)) >> 7) & 1u;
+            af = (((a ^ b) ^ r) >> 4) & 1u;
+            zf = r == 0;
+            sf = (r >> 7) & 1u;
+            pf = PARITY(r);
+        }
+        edi = (uint32_t)edi + (in_df ? (-1) : 1u);
+        ecx--;
+        if (zf)
+        {
+            break;
+        }
+    }
+    t1 = (~ecx) - 1u;
+    if (((int32_t)(t1 - 1u)) <= 0)
+    {
+        goto L_101acc19;
+    }
     edx = in_edx;
     esi = 0u;
     edi = t1 - 1u;
-L_101acc05: ;
+L_101acc05:;
     *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = FsTextInput_IsMarkerAt(arg1, esi);
-    t3 = (*out_edx);
-    if ((uint8_t)t2 != 0u)
+    t2 = ((uint32_t)FsTextInput_IsMarkerAt(arg1, esi));
+    t3 = (uint32_t)(*out_edx);
+    if (((uint8_t)t2) != 0u)
     {
         eax = t2;
         goto L_101acc22;
     }
     eax = t2;
     edx = t3;
-    if ((int32_t)(esi + 1u) < (int32_t)edi)
+    if (((int32_t)((uint32_t)esi + 1u)) < ((int32_t)((uint32_t)edi)))
     {
-        esi = esi + 1u;
+        esi = (uint32_t)esi + 1u;
         goto L_101acc05;
     }
-L_101acc19: ;
+L_101acc19:;
     return eax & 0xffffff00u;
-L_101acc22: ;
+L_101acc22:;
     return (eax & 0xffffff00u) | 1u;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsPhraseConstructor_isIndexed(a0, a1, a2, a3, a4, a5) FsPhraseConstructor_isIndexed((uintptr_t)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5))

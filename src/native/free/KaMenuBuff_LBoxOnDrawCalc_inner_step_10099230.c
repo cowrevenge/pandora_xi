@@ -1,9 +1,12 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10099230.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10099230 */
+#define XI_TYPED
 #include "KaMenuBuff_LBoxOnDrawCalc_inner_step_10099230.h"
 
-uint32_t KaMenuBuff_LBoxOnDrawCalc_inner_step()
+uintptr_t KaMenuBuff_LBoxOnDrawCalc_inner_step(void)
 {
-return ((XI_GLOBAL(uint8_t, 0x10485824u)) & 0x10u) ? 0x10485904u : 0u;
+    return ((g_10485824.f_0_1 & 0x10u) ? (uintptr_t)(&g_10485904) : 0u);
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define KaMenuBuff_LBoxOnDrawCalc_inner_step() ((uint32_t)(uintptr_t)KaMenuBuff_LBoxOnDrawCalc_inner_step())

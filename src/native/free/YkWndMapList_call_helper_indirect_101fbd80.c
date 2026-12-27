@@ -1,29 +1,35 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101fbd80.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101fbd80 */
+#define XI_TYPED
 #include "YkWndMapList_call_helper_indirect_101fbd80.h"
 
-void YkWndMapList_call_helper_indirect(uint32_t pnx_entry, uint32_t arg3, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+void YkWndMapList_call_helper_indirect(uint32_t pnx_entry, struct o_10019520_0 **arg3, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-uint32_t eax;
+    uintptr_t eax;
     uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
+    struct o_10019520_0 *t1;
+    uintptr_t t2;
     uint32_t t3;
-    ;
     switch (pnx_entry)
     {
-    case 0x101fbd8du: eax = (*out_eax); edx = (*out_edx); goto E_101fbd8d;
-    default: break;
+        case 1:
+            eax = (uint32_t)(*out_eax);
+            edx = (uint32_t)(*out_edx);
+            goto E_101fbd8d;
+        default:
+            break;
     }
-E_101fbd80:
-    *out_eax = xi_ld32(XI_PTR(unsigned char *, arg3) + (0));
+E_101fbd80:;
+    *out_eax = (uintptr_t)(*arg3);
     *out_edx = in_edx;
-    t1 = xi_ld32(XI_PTR(unsigned char *, arg3) + (0));
-    t2 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (24))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg3), 0x11u, 0u);
-    t3 = (*out_edx);
+    t1 = *arg3;
+    t2 = XI_CALL((uintptr_t)t1->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)arg3, (uintptr_t)0x11u, (uintptr_t)0u);
+    t3 = (uint32_t)(*out_edx);
     eax = t2;
     edx = t3;
-E_101fbd8d:
+E_101fbd8d:;
     *out_edx = edx;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndMapList_call_helper_indirect(a0, a1, a2, a3, a4) YkWndMapList_call_helper_indirect(((a0) == 0x101fbd8du ? 1u : 0u), (struct o_10019520_0 **)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

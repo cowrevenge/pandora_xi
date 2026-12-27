@@ -1,21 +1,32 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102f7710.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102f7710 */
+#define XI_TYPED
 #include "D3DX_png_crc_read_102f7710.h"
-#include "D3DX_png_calculate_crc_102f20f9.h"
+
+/* not converted yet: D3DX_png_read_data */
+#ifdef XI_JUDGE32
 #include "D3DX_png_read_data_102f1f8f.h"
-
-void D3DX_png_crc_read(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t ebp, uint32_t pnx_sp0_src, uint32_t arg_0x0, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edx)
+#define D3DX_png_read_data(a0, a1, a2, a3, a4, a5, a7) (D3DX_png_read_data)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7))
+#else
+extern void D3DX_png_read_data(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+#endif
+/* not converted yet: D3DX_png_calculate_crc */
+#ifdef XI_JUDGE32
+#include "D3DX_png_calculate_crc_102f20f9.h"
+#define D3DX_png_calculate_crc(a0, a1, a2, a3, a4, a5, a7) (D3DX_png_calculate_crc)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7))
+#else
+extern void D3DX_png_calculate_crc(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+#endif
+void D3DX_png_crc_read(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t ebp, uint32_t arg_0x0, uint32_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *out_eax = (D3DX_png_read_data(0u, 0u, param_1, param_2, param_3, (*out_edx), (pnx_esp - 0x10u), out_edx), 0u);
-      { uint32_t v = arg_0x0; pnx_esp = pnx_sp0_src - 0x0u; *out_ebp = v; } /* pop ebp */
-      (D3DX_png_calculate_crc(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx), (*out_eax), arg_0x4, (*out_edx), 0u, pnx_esp, out_edx), 0u);
+    *out_eax = (D3DX_png_read_data(0x0u, 0u, param_1, param_2, param_3, (uintptr_t)((struct o_102f7710_10 *)(*out_edx)), out_edx), 0u);
+    {
+        uint32_t v = arg_0x0;
+        *out_ebp = v;
+    }
+    (D3DX_png_calculate_crc((uintptr_t)((void *)(*out_ecx)), (uintptr_t)((struct o_102f7710_10 *)(*out_edx)), (uint32_t)(*out_eax), arg_0x4, (uintptr_t)((struct o_102f7710_10 *)(*out_edx)), 0u, out_edx), 0u);
     return;
-      return;
-/* COW_LIFTED END */
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define D3DX_png_crc_read(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) D3DX_png_crc_read((a0), (a1), (a2), (a3), (a5), (a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))

@@ -2,7 +2,4 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uintptr_t Camera_GetByte0B(void);
-#ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define Camera_GetByte0B() ((uint32_t)(uintptr_t)Camera_GetByte0B())
-#endif
+uint32_t Camera_GetByte0B(void);

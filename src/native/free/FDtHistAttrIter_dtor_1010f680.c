@@ -10,12 +10,12 @@ uint32_t FDtHistAttrIter_dtor(struct o_1010f680_0 *self)
     uint32_t second;
     obj = self->f_8;
     upper = (uint32_t)obj & 0xFFFFFF00u;
-    first = ((struct o_1010f680_obj *)obj)->f_4;
+    first = ((struct o_100252f0_v3 *)obj)->f_4;
     if (first == 0u)
     {
         return upper | 1u;
     }
-    second = ((struct o_1010f680_obj *)obj)->f_8;
+    second = ((struct o_100252f0_v3 *)obj)->f_8;
     if (second == 0u)
     {
         return upper | 1u;

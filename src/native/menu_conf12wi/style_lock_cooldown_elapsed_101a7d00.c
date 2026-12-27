@@ -1,13 +1,14 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101a7d00.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101a7d00 */
+#define XI_TYPED
 #include "style_lock_cooldown_elapsed_101a7d00.h"
 
-uint32_t style_lock_cooldown_elapsed()
+uintptr_t style_lock_cooldown_elapsed(void)
 {
-uint32_t eax = pnx_gcall(0x100dc120u, 0x0u, 0u, 0u, 0u, 0u);
-    uint32_t v = (uint32_t)(eax - (XI_GLOBAL(uint32_t, 0x106627e4u)));
-
-    /* cmp eax, 0x2328 / seta al: unsigned above, preserving upper bits of eax */
-    return (v & 0xFFFFFF00u) | (v > 0x2328u ? 1u : 0u);
+    uintptr_t eax = XI_CALL((uintptr_t)c_100dc120, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
+    uint32_t v = (uint32_t)((uint32_t)eax - (uint32_t)g_106627e4);
+    return (v & 0xFFFFFF00u) | ((v > 0x2328u) ? 1u : 0u);
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define style_lock_cooldown_elapsed() ((uint32_t)(uintptr_t)style_lock_cooldown_elapsed())

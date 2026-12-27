@@ -1,64 +1,64 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1018bd90.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1018bd90 */
+#define XI_TYPED
 #include "XiDateTime_GetDayOfWeek_1018bd90.h"
 #include "XiDateTime_GetCurrentDateTime_1018c180.h"
 #include "XiDateTime_GetTotalDays_1018bd30.h"
 #include "ntGameDayWeekGet_10103ae0.h"
 #include "ntGameTimeGet_101039e0.h"
 
-uint32_t XiDateTime_GetDayOfWeek(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t XiDateTime_GetDayOfWeek(uintptr_t self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x8u;
-uint32_t eax;
+    uintptr_t l_8;
+    uintptr_t l_4;
+    uintptr_t eax;
     uint32_t ecx;
-    uint32_t t1;
+    uintptr_t t1;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
-    uint32_t t5;
+    struct x_XiDateTime *t5;
     uint32_t t6;
-    uint32_t t7;
-;
-    xi_st32(pnx_sp0 + (-4), (uint32_t)(uintptr_t)(self));
-    if (xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104568fcu))) + (9)) == 0u)
+    uintptr_t t7;
+    l_4 = self;
+    if (((struct o_10014d20_v0 *)g_104568fc)->f_9 == 0u)
     {
-        eax = (XI_GLOBAL(uint32_t, 0x104568fcu));
+        eax = g_104568fc;
         goto L_1018bdb6;
     }
-    eax = (XI_GLOBAL(uint32_t, 0x104568fcu));
-    ecx = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104568fcu))) + (9)));
-    if ((XI_GLOBAL(uint8_t, 0x1065cb20u)) != 0u)
+    eax = g_104568fc;
+    ecx = (uint32_t)((uint32_t)(((uint32_t)self & 0xffffff00u) | ((struct o_10014d20_v0 *)g_104568fc)->f_9));
+    if (g_1065cb20 != 0u)
     {
-        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1065cb20u));
+        eax = ((uint32_t)eax & 0xffffff00u) | g_1065cb20;
         goto L_1018bdb6;
     }
     *out_ecx = ecx;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0xcu);
-    t1 = (ntGameTimeGet((pnx_esp - 0x4u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
-    t2 = (*out_ecx);
-    t3 = (*out_edx);
-    xi_st32(pnx_sp0 + (-8), (uint32_t)(t1));
-    t4 = (ntGameDayWeekGet(t1, out_eax), (*out_eax));
+    t1 = (ntGameTimeGet(out_eax, out_ecx, out_edx), (*out_eax));
+    t2 = (uint32_t)(*out_ecx);
+    t3 = (uint32_t)(*out_edx);
+    l_8 = t1;
+    t4 = (ntGameDayWeekGet(t1, out_eax), (uint32_t)(*out_eax));
     return t4;
-L_1018bdb6: ;
-    xi_st32(pnx_sp0 + (-8), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-4))));
+L_1018bdb6:;
+    l_8 = (uintptr_t)(&l_4);
     *out_eax = eax;
     *out_edx = in_edx;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    t5 = (XiDateTime_GetCurrentDateTime(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-4))), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), (uint32_t)(pnx_sp0_src + (uint32_t)(-4))), 0u);
-    t6 = (*out_edx);
-    t7 = XiDateTime_GetTotalDays(XI_CAST(unsigned char *, t5));
-    if ((int32_t)(t7 & 0x80000007u) >= 0)
+    t5 = (XiDateTime_GetCurrentDateTime((void *)(&l_4), &l_4), (struct x_XiDateTime *)0);
+    t6 = (uint32_t)(*out_edx);
+    t7 = XiDateTime_GetTotalDays((uintptr_t *)t5);
+    if (((int32_t)((uint32_t)t7 & 0x80000007u)) >= 0)
     {
-        eax = t7 & 0x80000007u;
+        eax = (uint32_t)t7 & 0x80000007u;
     }
     else
     {
-        eax = t7 & 0x80000007u;
-        eax = (eax - 1u | 0xfffffff8u) + 1u;
+        eax = (uint32_t)t7 & 0x80000007u;
+        eax = ((((uint32_t)eax) - 1u) | 0xfffffff8u) + 1u;
     }
-    return eax;
-    return eax;
+    return (uint32_t)eax;
+    return (uint32_t)eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiDateTime_GetDayOfWeek(a0, a1, a2, a3, a4, a5) XiDateTime_GetDayOfWeek((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

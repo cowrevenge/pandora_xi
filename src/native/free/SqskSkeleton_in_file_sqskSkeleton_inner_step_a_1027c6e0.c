@@ -1,40 +1,37 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1027c6e0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1027c6e0 */
+#define XI_TYPED
 #include "SqskSkeleton_in_file_sqskSkeleton_inner_step_a_1027c6e0.h"
 #include "SqskSkeleton_in_file_sqskSkeleton_shared_step_a_1027c6c0.h"
 
-uint32_t SqskSkeleton_in_file_sqskSkeleton_inner_step_a(uint32_t arg1, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t SqskSkeleton_in_file_sqskSkeleton_inner_step_a(struct o_1027c6e0_0 *arg1, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
+    uintptr_t pnx_callee_eax = 0u;
+    uint32_t eax;
+    uintptr_t ecx;
     uint32_t edi;
-    uint32_t edx;
+    uintptr_t edx;
     uint32_t esi;
     uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, arg1) + (40)) <= 0)
+    uintptr_t t2;
+    uintptr_t t3;
+    if (((int32_t)arg1->f_28) <= 0)
     {
         esi = 0u;
     }
     else
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (40));
-        ecx = arg1;
-        edx = xi_ld32(XI_PTR(unsigned char *, arg1) + (32));
+        eax = arg1->f_28;
+        ecx = (uintptr_t)arg1;
+        edx = (uintptr_t)arg1->f_20;
         esi = 0u;
         edi = eax;
-L_1027c6f4: ;
+    L_1027c6f4:;
         *out_ecx = ecx;
-        *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t1 = (SqskSkeleton_in_file_sqskSkeleton_shared_step_a(edx, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx)), pnx_callee_eax);
+        *out_edx = (uintptr_t)((struct o_1027c6e0_v6 *)edx);
+        t1 = (SqskSkeleton_in_file_sqskSkeleton_shared_step_a((struct o_1027c6c0_0 *)((struct o_1027c6e0_v6 *)edx), &pnx_callee_eax, out_ecx), (uint32_t)pnx_callee_eax);
         t2 = (*out_ecx);
         t3 = (*out_edx);
-        if ((int32_t)t1 <= (int32_t)esi)
+        if (((int32_t)t1) <= ((int32_t)esi))
         {
             ecx = t2;
             edx = t3;
@@ -48,7 +45,7 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         }
         if (edi != 1u)
         {
-            edx = edx + 0xf8u;
+            edx = (uint32_t)edx + 0xf8u;
             edi = edi - 1u;
             goto L_1027c6f4;
         }
@@ -56,3 +53,6 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     return esi;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define SqskSkeleton_in_file_sqskSkeleton_inner_step_a(a0, a1, a2, a3) SqskSkeleton_in_file_sqskSkeleton_inner_step_a((struct o_1027c6e0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

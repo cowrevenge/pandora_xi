@@ -1,11 +1,12 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10141660.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10141660 */
+#define XI_TYPED
 #include "send_attackoff_command_10141660.h"
 
-void send_attackoff_command(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void send_attackoff_command(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-*out_eax = pnx_gcall_at(pnx_esp, 0x10080dc0u, 0x7u, (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 2u, 272037332u, 0u);
-return;
-/* COW_LIFTED END */
+    *out_eax = XI_CALL((uintptr_t)c_10080dc0, 0x7u, (uintptr_t)((uint32_t)(*out_eax)), (uintptr_t)((uint32_t)(*out_ecx)), (uintptr_t)((uint32_t)(*out_edx)), 2u, (uintptr_t)(&g_1036f5d4), (uintptr_t)0u);
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define send_attackoff_command(a0, a1, a2, a3) send_attackoff_command((uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

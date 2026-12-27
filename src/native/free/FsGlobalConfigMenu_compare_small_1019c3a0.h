@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void FsGlobalConfigMenu_compare_small(struct o_1019c3a0_0 *param_1, uint32_t param_2, uint32_t param_3);
+void FsGlobalConfigMenu_compare_small(struct o_10049520_v14 *param_1, uint32_t param_2, uint32_t param_3);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define FsGlobalConfigMenu_compare_small(a0, a1, a2) FsGlobalConfigMenu_compare_small((struct o_1019c3a0_0 *)(uintptr_t)(a0), (a1), (a2))
+#define FsGlobalConfigMenu_compare_small(a0, a1, a2) FsGlobalConfigMenu_compare_small((struct o_10049520_v14 *)(uintptr_t)(a0), (a1), (a2))
 #endif

@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "fn_10026e90_10026e90.h"
 
-uint32_t fn_10026e90(struct o_10026e90_0 *arg1, struct o_10026e90_1 *arg2, struct o_10026e90_0 **out_edx)
+uintptr_t fn_10026e90(struct o_10026e90_0 *arg1, struct o_10026e90_1 *arg2, uintptr_t *out_edx)
 {
     uint32_t t1;
-    struct o_10026e90_0 *t2;
-    uint32_t t3;
+    uint32_t t2;
+    uintptr_t t3;
     arg1->f_0 = arg2->f_0;
     t1 = arg2->f_4;
     arg1->f_4 = t1;
@@ -20,4 +20,4 @@ uint32_t fn_10026e90(struct o_10026e90_0 *arg1, struct o_10026e90_1 *arg2, struc
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define fn_10026e90(a0, a1, a2) fn_10026e90((struct o_10026e90_0 *)(uintptr_t)(a0), (struct o_10026e90_1 *)(uintptr_t)(a1), (struct o_10026e90_0 **)(uintptr_t)(a2))
+#define fn_10026e90(a0, a1, a2) ((uint32_t)(uintptr_t)fn_10026e90((struct o_10026e90_0 *)(uintptr_t)(a0), (struct o_10026e90_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2)))

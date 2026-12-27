@@ -2,14 +2,14 @@
 #define XI_TYPED
 #include "StDancer_StDancer_compute_for_StAvatar_Start_102736f0.h"
 
-void StDancer_StDancer_compute_for_StAvatar_Start(float **param_1)
+void StDancer_StDancer_compute_for_StAvatar_Start(uintptr_t *param_1)
 {
     if (param_1 != 0)
     {
-        *param_1 = &g_1099b138;
+        *param_1 = (uintptr_t)(&g_1099b138);
     }
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define StDancer_StDancer_compute_for_StAvatar_Start(a0) StDancer_StDancer_compute_for_StAvatar_Start((float **)(uintptr_t)(a0))
+#define StDancer_StDancer_compute_for_StAvatar_Start(a0) StDancer_StDancer_compute_for_StAvatar_Start((uintptr_t *)(uintptr_t)(a0))

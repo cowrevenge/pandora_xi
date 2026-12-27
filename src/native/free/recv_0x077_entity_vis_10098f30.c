@@ -1,32 +1,25 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10098f30.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10098f30 */
+#define XI_TYPED
 #include "recv_0x077_entity_vis_10098f30.h"
 #include "recv_0x077_entity_vis_inner_step_10087ae0.h"
 
-uint32_t recv_0x077_entity_vis(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t recv_0x077_entity_vis(uint32_t arg1, uint32_t arg2, uintptr_t arg3, uint32_t edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-(void)arg1;
+    (void)arg1;
     (void)arg2;
-
-    uint32_t eax = arg3;
-
-    if ((xi_ld8(XI_PTR(unsigned char *, eax) + (4)) & 1u) != 0u)
+    uintptr_t eax = arg3;
+    if ((((struct o_10098f30_2 *)eax)->f_4 & 1u) != 0u)
     {
-        eax += 8u;
-
-        /* Original state at the call: eax = param3 + 8, esp = (uint32_t)(pnx_sp0_src + (uint32_t)(0)), other regs unchanged. */
+        eax = (uint32_t)eax + (8u);
         *out_eax = eax;
-        *out_eax = (recv_0x077_entity_vis_inner_step(eax, 0u), 0u);
-
+        *out_eax = (recv_0x077_entity_vis_inner_step((struct o_10003710_v50 *)eax, 0u), 0u);
         eax = (*out_eax);
     }
-
-    /* mov al, 1: write only the low byte of eax. */
-    eax = (eax & 0xFFFFFF00u) | 1u;
-
-    *out_eax = eax;
-    /* (*out_edx) is already whatever the original leaves: entry edx if no call, callee edx if called. */
-    return eax;
-    return eax;
+    eax = ((uint32_t)eax & 0xFFFFFF00u) | 1u;
+    *out_eax = (uint32_t)eax;
+    return (uint32_t)eax;
+    return (uint32_t)eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define recv_0x077_entity_vis(a0, a1, a2, a3, a4, a5, a6) recv_0x077_entity_vis((a0), (a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))

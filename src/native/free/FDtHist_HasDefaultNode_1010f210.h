@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uintptr_t FDtHist_HasDefaultNode(struct o_1010a4d0_p *self);
+uint32_t FDtHist_HasDefaultNode(struct o_1010a470_3 *self);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define FDtHist_HasDefaultNode(a0) ((uint32_t)(uintptr_t)FDtHist_HasDefaultNode((struct o_1010a4d0_p *)(uintptr_t)(a0)))
+#define FDtHist_HasDefaultNode(a0) FDtHist_HasDefaultNode((struct o_1010a470_3 *)(uintptr_t)(a0))
 #endif

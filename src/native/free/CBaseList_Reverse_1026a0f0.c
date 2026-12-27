@@ -2,32 +2,32 @@
 #define XI_TYPED
 #include "CBaseList_Reverse_1026a0f0.h"
 
-void CBaseList_Reverse(struct o_1026a0f0_0 *self, struct o_1026a0f0_eax **out_edx)
+void CBaseList_Reverse(struct o_1026a0f0_0 *self, uintptr_t *out_edx)
 {
-    struct o_1026a0f0_eax *eax;
-    struct o_1026a0f0_eax *t1;
-    struct o_1026a0f0_eax *t2;
-    struct o_1026a0f0_eax *t3;
+    uintptr_t eax;
+    struct o_1026a0f0_t3 *t1;
+    struct o_1026a0f0_v0 *t2;
+    struct o_1026a0f0_t3 *t3;
     if (self->f_0 != 0)
     {
-        eax = self->f_0;
+        eax = (uintptr_t)self->f_0;
     L_1026a0f7:;
-        t1 = eax->f_4;
-        eax->f_4 = eax->f_0;
-        eax->f_0 = t1;
+        t1 = ((struct o_1026a0f0_v0 *)eax)->f_4;
+        ((struct o_1026a0f0_v0 *)eax)->f_4 = (struct o_1026a0f0_t3 *)((struct o_1026a0f0_v0 *)eax)->f_0;
+        ((struct o_1026a0f0_v0 *)eax)->f_0 = (struct o_1026a0f0_v0 *)t1;
         if (t1 != 0)
         {
-            eax = t1;
+            eax = (uintptr_t)t1;
             goto L_1026a0f7;
         }
     }
     t2 = self->f_4;
     t3 = self->f_0;
-    self->f_0 = t2;
-    self->f_4 = t3;
-    *out_edx = t2;
+    self->f_0 = (struct o_1026a0f0_t3 *)t2;
+    self->f_4 = (struct o_1026a0f0_v0 *)t3;
+    *out_edx = (uintptr_t)t2;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CBaseList_Reverse(a0, a1) CBaseList_Reverse((struct o_1026a0f0_0 *)(uintptr_t)(a0), (struct o_1026a0f0_eax **)(uintptr_t)(a1))
+#define CBaseList_Reverse(a0, a1) CBaseList_Reverse((struct o_1026a0f0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

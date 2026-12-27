@@ -1,40 +1,40 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1025fe60.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1025fe60 */
+#define XI_TYPED
 #include "CBaseVideoRenderer_ResetStreamingTimes_1025fe60.h"
 
-void CBaseVideoRenderer_ResetStreamingTimes(unsigned char *self, uint32_t pnx_sp0_src)
+void CBaseVideoRenderer_ResetStreamingTimes(struct o_1025fe60_0 *self)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t t1;
-    xi_st32(self + (312), (uint32_t)(0xfffffc18u));
-    xi_st32(self + (316), (uint32_t)(0xffffffffu));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (uint32_t)(uintptr_t)(pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x10329400u))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self))));
-    xi_st32(self + (344), (uint32_t)(t1));
-    xi_st32(self + (244), (uint32_t)(0u));
-    xi_st32(self + (268), (uint32_t)(0xffffffffu));
-    xi_st32(self + (272), (uint32_t)(0u));
-    xi_st32(self + (248), (uint32_t)(0u));
-    xi_st32(self + (264), (uint32_t)(0u));
-    xi_st32(self + (252), (uint32_t)(0u));
-    xi_st32(self + (292), (uint32_t)(0u));
-    xi_st32(self + (288), (uint32_t)(0u));
-    xi_st32(self + (296), (uint32_t)(0u));
-    xi_st32(self + (300), (uint32_t)(0u));
-    xi_st32(self + (304), (uint32_t)(0u));
-    xi_st32(self + (308), (uint32_t)(0u));
-    xi_st32(self + (320), (uint32_t)(0u));
-    xi_st32(self + (324), (uint32_t)(0u));
-    xi_st32(self + (340), (uint32_t)(0u));
-    xi_st32(self + (336), (uint32_t)(0u));
-    xi_st32(self + (328), (uint32_t)(0u));
-    xi_st32(self + (332), (uint32_t)(0u));
-    xi_st32(self + (232), (uint32_t)(0u));
-    xi_st32(self + (256), (uint32_t)(0u));
-    xi_st32(self + (260), (uint32_t)(0xfffb6c20u));
-    xi_st32(self + (240), (uint32_t)(0u));
-    xi_st32(self + (280), (uint32_t)(0u));
-    xi_st32(self + (284), (uint32_t)(0u));
+    uintptr_t t1;
+    self->f_138 = 0xfffffc18u;
+    self->f_13c = 0xffffffffu;
+    t1 = XI_CALL((uintptr_t)g_10329400, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)self);
+    self->f_158 = t1;
+    self->f_f4 = 0u;
+    self->f_10c = 0xffffffffu;
+    self->f_110 = 0u;
+    self->f_f8 = 0u;
+    self->f_108 = 0u;
+    self->f_fc = 0u;
+    self->f_124 = 0u;
+    self->f_120 = 0u;
+    self->f_128 = 0u;
+    self->f_12c = 0u;
+    self->f_130 = 0u;
+    self->f_134 = 0u;
+    self->f_140 = 0u;
+    self->f_144 = 0u;
+    self->f_154 = 0u;
+    self->f_150 = 0u;
+    self->f_148 = 0u;
+    self->f_14c = 0u;
+    self->f_e8 = 0u;
+    self->f_100 = 0u;
+    self->f_104 = 0xfffb6c20u;
+    self->f_f0 = 0u;
+    self->f_118 = 0u;
+    self->f_11c = 0u;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CBaseVideoRenderer_ResetStreamingTimes(a0, a1) CBaseVideoRenderer_ResetStreamingTimes((struct o_1025fe60_0 *)(uintptr_t)(a0))

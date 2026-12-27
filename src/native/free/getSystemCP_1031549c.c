@@ -1,38 +1,39 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1031549c.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1031549c */
+#define XI_TYPED
 #include "getSystemCP_1031549c.h"
 
-uint32_t getSystemCP(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src)
+uintptr_t getSystemCP(void *self, uintptr_t arg1, uintptr_t in_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uintptr_t eax;
     uint32_t t1;
-    XI_GLOBAL(uint32_t, 0x109b26c0u) = (uint32_t)(0u);
-;
-    if (arg1 != 0xfffffffeu) goto L_103154bc;
-    XI_GLOBAL(uint32_t, 0x109b26c0u) = (uint32_t)(1u);
-;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    return (uint32_t)(uintptr_t)(pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x10329270u))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(in_edx)));
-L_103154bc: ;
-    if (arg1 != 0xfffffffdu) goto L_103154d1;
-    XI_GLOBAL(uint32_t, 0x109b26c0u) = (uint32_t)(1u);
-;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    return (uint32_t)(uintptr_t)(pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x10329234u))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(in_edx)));
-L_103154d1: ;
+    g_109b26c0 = 0u;
+    if (arg1 != 0xfffffffeu)
+    {
+        goto L_103154bc;
+    }
+    g_109b26c0 = 1u;
+    return XI_CALL((uintptr_t)g_10329270, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)arg1, (uintptr_t)self, (uintptr_t)in_edx);
+L_103154bc:;
+    if (arg1 != 0xfffffffdu)
+    {
+        goto L_103154d1;
+    }
+    g_109b26c0 = 1u;
+    return XI_CALL((uintptr_t)g_10329234, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)arg1, (uintptr_t)self, (uintptr_t)in_edx);
+L_103154d1:;
     if (arg1 != 0xfffffffcu)
     {
         eax = arg1;
     }
     else
     {
-        t1 = (XI_GLOBAL(uint32_t, 0x109b27c8u));
-        XI_GLOBAL(uint32_t, 0x109b26c0u) = (uint32_t)(1u);
-;
+        t1 = g_109b27c8;
+        g_109b26c0 = 1u;
         eax = t1;
     }
     return eax;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define getSystemCP(a0, a1, a2, a3) ((uint32_t)(uintptr_t)getSystemCP((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2)))

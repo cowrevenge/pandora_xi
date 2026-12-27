@@ -1,13 +1,16 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102c8507.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102c8507 */
+#define XI_TYPED
 #include "png_set_sRGB_102c8507.h"
 
-void png_set_sRGB(uint32_t param1, uint32_t param2, uint32_t param3)
+void png_set_sRGB(uint32_t param1, struct o_102c8507_1 *param2, uint32_t param3)
 {
-if (param1 != 0u && param2 != 0u)
+    if ((param1 != 0u) && (param2 != 0))
     {
-        const uint32_t addr9 = param2 + 9u;
-        xi_st8(XI_PTR(unsigned char *, addr9) + (0), (uint8_t)((uint8_t)(xi_ld8(XI_PTR(unsigned char *, addr9) + (0)) | 8u)));
-        xi_st8(XI_PTR(unsigned char *, param2) + (44), (uint8_t)((uint8_t)param3));
+        uintptr_t addr9 = (uintptr_t)(&param2->p_9);
+        *((uint8_t *)addr9) = (uint8_t)((uint8_t)((*((uint8_t *)addr9)) | 8u));
+        param2->f_2c = (uint8_t)((uint8_t)param3);
     }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define png_set_sRGB(a0, a1, a2) png_set_sRGB((a0), (struct o_102c8507_1 *)(uintptr_t)(a1), (a2))

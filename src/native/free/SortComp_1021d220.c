@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "SortComp_1021d220.h"
 
-void SortComp(struct o_1021d220_0 *param_1, struct o_1021d220_1 *param_2, uint32_t *out_eax)
+void SortComp(struct o_10065dc0_0 *param_1, struct o_10065dc0_0 *param_2, uintptr_t *out_eax)
 {
     uint32_t uVar1;
     uint32_t uVar2;
@@ -18,4 +18,4 @@ void SortComp(struct o_1021d220_0 *param_1, struct o_1021d220_1 *param_2, uint32
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SortComp(a0, a1, a2) SortComp((struct o_1021d220_0 *)(uintptr_t)(a0), (struct o_1021d220_1 *)(uintptr_t)(a1), (a2))
+#define SortComp(a0, a1, a2) SortComp((struct o_10065dc0_0 *)(uintptr_t)(a0), (struct o_10065dc0_0 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

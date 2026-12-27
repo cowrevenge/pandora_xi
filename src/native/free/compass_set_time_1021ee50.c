@@ -1,17 +1,16 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1021ee50.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1021ee50 */
+#define XI_TYPED
 #include "compass_set_time_1021ee50.h"
 #include "KaCompass_KaCompass_SetTime_1021ef50.h"
 
-void compass_set_time(uint32_t param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void compass_set_time(uint32_t param_1, uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    if ((XI_GLOBAL(uint32_t, 0x10666e84u)) != 0) {
-        (KaCompass_KaCompass_SetTime(XI_CAST(uint32_t *, (*out_ecx)), param_1), 0u);
-      }
-      return;
-/* COW_LIFTED END */
+    if (g_10666e84 != 0)
+    {
+        (KaCompass_KaCompass_SetTime((struct o_1021ef50_0 *)((struct o_1021ee50_2 *)(*out_ecx)), param_1), 0u);
+    }
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define compass_set_time(a0, a1, a2, a3) compass_set_time((a0), (a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

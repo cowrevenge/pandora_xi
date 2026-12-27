@@ -1,22 +1,29 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10141860.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10141860 */
+#define XI_TYPED
 #include "FsLanguageConfigEngMenu_do_GetHeadPosition_wrapper_10141860.h"
-#include "FsLanguageConfigEngMenu_do_GetHeadPosition_10118ad0.h"
 
-void FsLanguageConfigEngMenu_do_GetHeadPosition_wrapper(uint32_t *param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: FsLanguageConfigEngMenu_do_GetHeadPosition */
+#ifdef XI_JUDGE32
+#include "FsLanguageConfigEngMenu_do_GetHeadPosition_10118ad0.h"
+#define FsLanguageConfigEngMenu_do_GetHeadPosition(a0, a1, a2, a3, a4, a6, a7, a8, a9, a10) ((uintptr_t)(uint32_t)(FsLanguageConfigEngMenu_do_GetHeadPosition)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10)))
+#else
+extern uintptr_t FsLanguageConfigEngMenu_do_GetHeadPosition(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+void FsLanguageConfigEngMenu_do_GetHeadPosition_wrapper(struct o_100030c0_v5 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
     uint32_t uVar1;
-    if ((*(uint32_t *)((char *)(param_1) + 8u)) == 0) {
-        *out_eax = (uint32_t)(0); return;
-      }
-      uVar1 = FsLanguageConfigEngMenu_do_GetHeadPosition(XI_CAST(unsigned char *, (*out_ecx)), 5u, 0u, (*out_edx), 0u, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
-      *out_eax = (uint32_t)(uVar1); return;
-/* COW_LIFTED END */
+    if (param_1->f_8 == 0)
+    {
+        *out_eax = 0;
+        return;
+    }
+    uVar1 = ((uint32_t)FsLanguageConfigEngMenu_do_GetHeadPosition((uintptr_t)((struct o_10141860_3 *)(*out_ecx)), 5u, 0u, (*out_edx), 0u, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    *out_eax = uVar1;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsLanguageConfigEngMenu_do_GetHeadPosition_wrapper(a0, a1, a2, a3, a4) FsLanguageConfigEngMenu_do_GetHeadPosition_wrapper((struct o_100030c0_v5 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

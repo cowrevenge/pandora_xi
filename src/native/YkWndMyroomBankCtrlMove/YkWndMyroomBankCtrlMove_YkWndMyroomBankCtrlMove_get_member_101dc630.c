@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "YkWndMyroomBankCtrlMove_YkWndMyroomBankCtrlMove_get_member_101dc630.h"
 
-void YkWndMyroomBankCtrlMove_YkWndMyroomBankCtrlMove_get_member(struct o_101dc630_0 *param_1, uint32_t *out_eax)
+void YkWndMyroomBankCtrlMove_YkWndMyroomBankCtrlMove_get_member(struct o_1003ac40_0 *param_1, uintptr_t *out_eax)
 {
     *out_eax = param_1->f_c;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndMyroomBankCtrlMove_YkWndMyroomBankCtrlMove_get_member(a0, a1) YkWndMyroomBankCtrlMove_YkWndMyroomBankCtrlMove_get_member((struct o_101dc630_0 *)(uintptr_t)(a0), (a1))
+#define YkWndMyroomBankCtrlMove_YkWndMyroomBankCtrlMove_get_member(a0, a1) YkWndMyroomBankCtrlMove_YkWndMyroomBankCtrlMove_get_member((struct o_1003ac40_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

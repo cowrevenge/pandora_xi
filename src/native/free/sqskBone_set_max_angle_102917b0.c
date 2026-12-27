@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "sqskBone_set_max_angle_102917b0.h"
 
-void sqskBone_set_max_angle(struct o_102917b0_0 *param_1, uint32_t param_2)
+void sqskBone_set_max_angle(struct o_100db100_0 *param_1, uint32_t param_2)
 {
     param_1->f_98 = param_2;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define sqskBone_set_max_angle(a0, a1) sqskBone_set_max_angle((struct o_102917b0_0 *)(uintptr_t)(a0), (a1))
+#define sqskBone_set_max_angle(a0, a1) sqskBone_set_max_angle((struct o_100db100_0 *)(uintptr_t)(a0), (a1))

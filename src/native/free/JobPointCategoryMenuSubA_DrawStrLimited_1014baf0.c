@@ -1,32 +1,37 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1014baf0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1014baf0 */
+#define XI_TYPED
 #include "JobPointCategoryMenuSubA_DrawStrLimited_1014baf0.h"
 #include "mojishadow_10129f00.h"
 
-void JobPointCategoryMenuSubA_DrawStrLimited(uint32_t pnx_entry, uint32_t arg4, uint32_t arg5, uint32_t arg2, uint32_t arg3, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+void JobPointCategoryMenuSubA_DrawStrLimited(uint32_t pnx_entry, uintptr_t arg4, uintptr_t arg5, uint32_t arg2, uint32_t arg3, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-uint32_t eax;
+    uintptr_t pnx_callee_ecx = 0u;
+    uint32_t eax;
     uint32_t edx;
-    uint32_t t1;
+    uintptr_t t1;
     uint32_t t2;
     uint32_t t3;
-    ;
     switch (pnx_entry)
     {
-    case 0x1014bb10u: eax = (*out_eax); edx = (*out_edx); goto E_1014bb10;
-    default: break;
+        case 1:
+            eax = (uint32_t)(*out_eax);
+            edx = (uint32_t)(*out_edx);
+            goto E_1014bb10;
+        default:
+            break;
     }
-E_1014baf0:
-    t1 = (uint32_t)(int16_t)arg3 + 2u;
-    *out_eax = (uint32_t)(int16_t)arg2;
+E_1014baf0:;
+    t1 = ((uint32_t)((int16_t)arg3)) + 2u;
+    *out_eax = (uint32_t)((int16_t)arg2);
     *out_edx = t1;
-    t2 = (mojishadow((uint32_t)(int16_t)arg2, t1, arg4, 0u, arg5, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
-    t3 = (*out_edx);
+    t2 = (mojishadow((uint32_t)((int16_t)arg2), t1, arg4, 0u, arg5, out_eax, &pnx_callee_ecx, out_edx), 0u);
+    t3 = (uint32_t)(*out_edx);
     eax = t2;
     edx = t3;
-E_1014bb10:
+E_1014bb10:;
     *out_edx = edx;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define JobPointCategoryMenuSubA_DrawStrLimited(a0, a1, a2, a3, a4, a5, a6, a7) JobPointCategoryMenuSubA_DrawStrLimited(((a0) == 0x1014bb10u ? 1u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))

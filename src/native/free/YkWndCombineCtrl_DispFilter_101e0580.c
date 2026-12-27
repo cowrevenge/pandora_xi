@@ -1,40 +1,52 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101e0580.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101e0580 */
+#define XI_TYPED
 #include "YkWndCombineCtrl_DispFilter_101e0580.h"
-#include "CTkEquip_IsEquipment_10131f10.h"
-#include "menu_tskill2_fn_101e0df0_101e0df0.h"
 
-uint32_t YkWndCombineCtrl_DispFilter(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: CTkEquip_IsEquipment */
+#ifdef XI_JUDGE32
+#include "CTkEquip_IsEquipment_10131f10.h"
+#define CTkEquip_IsEquipment(a0, a1, a2, a3, a4, a6, a7, a8) ((uintptr_t)(uint32_t)(CTkEquip_IsEquipment)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
+#else
+extern uintptr_t CTkEquip_IsEquipment(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+/* not converted yet: menu_tskill2_fn_101e0df0 */
+#ifdef XI_JUDGE32
+#include "menu_tskill2_fn_101e0df0_101e0df0.h"
+#define menu_tskill2_fn_101e0df0(a0, a1) ((uintptr_t)(uint32_t)(menu_tskill2_fn_101e0df0)((struct menu_tskill2 *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1)))
+#else
+extern uintptr_t menu_tskill2_fn_101e0df0(uintptr_t, uintptr_t);
+#endif
+uint32_t YkWndCombineCtrl_DispFilter(struct o_1005e2b0_0 *self, struct o_100eafc0_v8 *arg1, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ebx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
     uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
     uint32_t t5;
     uint32_t t6;
     uint32_t t7;
-    if ((int32_t)xi_ld16(XI_PTR(unsigned char *, arg1) + (0)) < 513)
+    if (((int32_t)arg1->f_0) < 513)
     {
-        eax = xi_ld16(XI_PTR(unsigned char *, arg1) + (0));
+        eax = arg1->f_0;
         goto L_101e05a5;
     }
-    eax = xi_ld16(XI_PTR(unsigned char *, arg1) + (0));
-    if ((int32_t)eax > 515) goto L_101e05a5;
+    eax = arg1->f_0;
+    if (((int32_t)((uint32_t)eax)) > 515)
+    {
+        goto L_101e05a5;
+    }
     return 0x80404040u;
-L_101e05a5: ;
-    t1 = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg1) + (2));
-    t2 = (XI_GLOBAL(uint32_t, 0x105781a8u));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t3 = CTkEquip_IsEquipment(XI_CAST(unsigned char *, t2), t1, 0u, 0u, in_edx, (pnx_esp - 0xcu), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+L_101e05a5:;
+    t1 = (((uint32_t)eax) & 0xffffff00u) | arg1->f_2;
+    t2 = g_105781a8;
+    t3 = CTkEquip_IsEquipment(t2, t1, 0u, 0u, in_edx, &pnx_callee_ebx, out_ecx, out_edx);
     t4 = (*out_ecx);
-    t5 = (*out_edx);
-    if ((uint8_t)t3 == 0u)
+    t5 = (uint32_t)(*out_edx);
+    if (((uint8_t)t3) == 0u)
     {
         eax = t3;
         ecx = t4;
@@ -44,19 +56,21 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     edx = t5;
     *out_edx = edx;
     return 0x80404040u;
-L_101e05c4: ;
-    if (xi_ld8(XI_PTR(unsigned char *, arg1) + (2)) != xi_ld8(self + (4)))
+L_101e05c4:;
+    if (arg1->f_2 != self->f_4)
     {
-        eax = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg1) + (2));
+        eax = ((uint32_t)eax & 0xffffff00u) | arg1->f_2;
         goto L_101e05d8;
     }
     *out_edx = edx;
     return 0x80404040u;
-L_101e05d8: ;
-    pnx_esp = pnx_sp0_src - 0x8u;
-    t6 = menu_tskill2_fn_101e0df0(XI_CAST(struct menu_tskill2 *, (XI_GLOBAL(uint32_t, 0x106634acu))), (uint32_t)(uint8_t)(eax));
-    t7 = (*out_edx);
+L_101e05d8:;
+    t6 = ((uint32_t)menu_tskill2_fn_101e0df0((uintptr_t)g_106634ac, (uint32_t)((uint8_t)((uint32_t)eax))));
+    t7 = (uint32_t)(*out_edx);
     *out_edx = t7;
-    return (-((uint8_t)t6 != 0u) & 0xffffbfa0u) - 0x7f7f7f80u;
-    return eax;
+    return ((-(((uint8_t)t6) != 0u)) & 0xffffbfa0u) - 0x7f7f7f80u;
+    return (uint32_t)eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndCombineCtrl_DispFilter(a0, a1, a2, a3, a4, a5) YkWndCombineCtrl_DispFilter((struct o_1005e2b0_0 *)(uintptr_t)(a0), (struct o_100eafc0_v8 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

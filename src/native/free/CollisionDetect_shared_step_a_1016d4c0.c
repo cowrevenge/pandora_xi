@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CollisionDetect_shared_step_a_1016d4c0.h"
 
-void CollisionDetect_shared_step_a(struct o_1016d4c0_0 *arg1, struct o_1016d4c0_1 *arg2, struct o_1016d4c0_2 *arg3, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+void CollisionDetect_shared_step_a(struct o_1001e6d0_1 *arg1, struct o_100282c0_0 *arg2, struct o_1001e6d0_1 *arg3, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     double d1;
     double d2;
@@ -17,4 +17,4 @@ void CollisionDetect_shared_step_a(struct o_1016d4c0_0 *arg1, struct o_1016d4c0_
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CollisionDetect_shared_step_a(a0, a1, a2, a3, a4, a5) CollisionDetect_shared_step_a((struct o_1016d4c0_0 *)(uintptr_t)(a0), (struct o_1016d4c0_1 *)(uintptr_t)(a1), (struct o_1016d4c0_2 *)(uintptr_t)(a2), (a3), (a4), (a5))
+#define CollisionDetect_shared_step_a(a0, a1, a2, a3, a4, a5) CollisionDetect_shared_step_a((struct o_1001e6d0_1 *)(uintptr_t)(a0), (struct o_100282c0_0 *)(uintptr_t)(a1), (struct o_1001e6d0_1 *)(uintptr_t)(a2), (a3), (a4), (a5))

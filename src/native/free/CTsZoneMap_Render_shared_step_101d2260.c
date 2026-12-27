@@ -12,25 +12,25 @@ void CTsZoneMap_Render_shared_step(uint32_t arg1, uint32_t arg2)
     {
         goto L_101d227d;
     }
-    g_10662f78.f_210 = 0u;
-    g_10662f78.f_214 = 0u;
+    g_10663188 = 0u;
+    g_1066318c = 0u;
     return;
 L_101d227d:;
-    if (((g_10662f78.f_210 & arg1) | (g_10662f78.f_214 & arg2)) == 0u)
+    if (((g_10663188 & arg1) | (g_1066318c & arg2)) == 0u)
     {
-        eax = g_10662f78.f_214;
-        ecx = g_10662f78.f_210;
+        eax = g_1066318c;
+        ecx = g_10663188;
         goto L_101d22b0;
     }
-    eax = g_10662f78.f_214;
-    ecx = g_10662f78.f_210;
+    eax = g_1066318c;
+    ecx = g_10663188;
     t1 = ecx & (~arg1);
-    g_10662f78.f_210 = t1;
+    g_10663188 = t1;
     t2 = eax & (~arg2);
-    g_10662f78.f_214 = t2;
+    g_1066318c = t2;
     return;
 L_101d22b0:;
-    g_10662f78.f_210 = (uint32_t)(ecx | arg1);
-    g_10662f78.f_214 = (uint32_t)(eax | arg2);
+    g_10663188 = (uint32_t)(ecx | arg1);
+    g_1066318c = (uint32_t)(eax | arg2);
     return;
 }

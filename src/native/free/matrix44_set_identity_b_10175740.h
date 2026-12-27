@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void matrix44_set_identity_b(struct o_10175740_0 *param_1, struct o_10175740_0 **out_eax, uint32_t *out_ecx, uint32_t *out_edx);
+void matrix44_set_identity_b(struct o_100279b0_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define matrix44_set_identity_b(a0, a1, a2, a3) matrix44_set_identity_b((struct o_10175740_0 *)(uintptr_t)(a0), (struct o_10175740_0 **)(uintptr_t)(a1), (a2), (a3))
+#define matrix44_set_identity_b(a0, a1, a2, a3) matrix44_set_identity_b((struct o_100279b0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))
 #endif

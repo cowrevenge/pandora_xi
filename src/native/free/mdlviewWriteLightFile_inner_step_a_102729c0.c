@@ -2,8 +2,11 @@
 #define XI_TYPED
 #include "mdlviewWriteLightFile_inner_step_a_102729c0.h"
 
-void mdlviewWriteLightFile_inner_step_a(uint32_t param_1, uint32_t *out_eax)
+void mdlviewWriteLightFile_inner_step_a(uint32_t param_1, uintptr_t *out_eax)
 {
-    *out_eax = (uint32_t)(g_1099c604.a_0[(int32_t)param_1].m_0 != 0);
+    *out_eax = (uint32_t)(g_1099c604.a_0[(int32_t)param_1].f_0 != 0);
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define mdlviewWriteLightFile_inner_step_a(a0, a1) mdlviewWriteLightFile_inner_step_a((a0), (uintptr_t *)(uintptr_t)(a1))

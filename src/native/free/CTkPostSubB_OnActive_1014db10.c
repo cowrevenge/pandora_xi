@@ -1,38 +1,43 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1014db10.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1014db10 */
+#define XI_TYPED
 #include "CTkPostSubB_OnActive_1014db10.h"
 
-void CTkPostSubB_OnActive(unsigned char *self, uint32_t arg1)
+void CTkPostSubB_OnActive(struct o_1014db10_0 *self, uint32_t arg1)
 {
-uint32_t eax;
-    uint32_t ecx;
-
-    if ((uint8_t)arg1 == 0u) goto L_1014db35;
-    if ((uint8_t)arg1 != 1u)
+    uintptr_t eax;
+    struct o_10143cb0_0 *ecx;
+    if (((uint8_t)arg1) == 0u)
     {
-        eax = (uint8_t)arg1 - 1u;
+        goto L_1014db35;
+    }
+    if (((uint8_t)arg1) != 1u)
+    {
+        eax = ((uint8_t)arg1) - 1u;
         goto L_1014db40;
     }
-    if (xi_ld32(self + (8)) == 0u)
+    if (self->f_8 == 0)
     {
-        eax = xi_ld32(self + (8));
+        eax = (uintptr_t)self->f_8;
         goto L_1014db40;
     }
-    eax = xi_ld32(self + (8));
-    xi_st8(XI_PTR(unsigned char *, eax) + (99), (uint8_t)(1u));
-    xi_st16(self + (92), (uint16_t)(5u));
+    eax = (uintptr_t)self->f_8;
+    ((struct o_10143cb0_0 *)eax)->f_63 = (uint8_t)1u;
+    self->f_5c = (uint16_t)5u;
     return;
-L_1014db35: ;
-    if (xi_ld32(self + (8)) == 0u)
+L_1014db35:;
+    if (self->f_8 == 0)
     {
         eax = (uint8_t)arg1;
     }
     else
     {
-        ecx = xi_ld32(self + (8));
-        xi_st8(XI_PTR(unsigned char *, ecx) + (99), (uint8_t)(0u));
+        ecx = self->f_8;
+        ecx->f_63 = (uint8_t)0u;
         eax = (uint8_t)arg1;
     }
-L_1014db40: ;
+L_1014db40:;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkPostSubB_OnActive(a0, a1) CTkPostSubB_OnActive((struct o_1014db10_0 *)(uintptr_t)(a0), (a1))

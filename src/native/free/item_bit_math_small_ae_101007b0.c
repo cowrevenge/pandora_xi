@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "item_bit_math_small_ae_101007b0.h"
 
-void item_bit_math_small_ae(struct o_101007b0_0 *arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t *out_edx)
+void item_bit_math_small_ae(struct o_101007b0_0 *arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uintptr_t *out_edx)
 {
     uint32_t t1;
     t1 = arg1->f_36;
@@ -12,4 +12,4 @@ void item_bit_math_small_ae(struct o_101007b0_0 *arg1, uint32_t arg2, uint32_t a
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define item_bit_math_small_ae(a0, a1, a2, a3, a4) item_bit_math_small_ae((struct o_101007b0_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4))
+#define item_bit_math_small_ae(a0, a1, a2, a3, a4) item_bit_math_small_ae((struct o_101007b0_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a4))

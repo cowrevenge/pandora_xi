@@ -2,8 +2,11 @@
 #define XI_TYPED
 #include "app_get_frame_count_10014d50.h"
 
-void app_get_frame_count(uint32_t *out_eax)
+void app_get_frame_count(uintptr_t *out_eax)
 {
-    *out_eax = ((struct o_10014d20_ecx *)g_104568fc)->f_34;
+    *out_eax = ((struct o_10014d20_v0 *)g_104568fc)->f_34;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define app_get_frame_count(a0) app_get_frame_count((uintptr_t *)(uintptr_t)(a0))

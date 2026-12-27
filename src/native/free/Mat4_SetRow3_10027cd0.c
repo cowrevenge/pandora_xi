@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "Mat4_SetRow3_10027cd0.h"
 
-uint32_t Mat4_SetRow3(struct o_10027cd0_0 *self, struct o_10027cd0_1 *src)
+uint32_t Mat4_SetRow3(struct o_10027cd0_0 *self, struct o_10026de0_0 *src)
 {
     uint32_t v;
     v = src->f_0;
@@ -18,4 +18,4 @@ uint32_t Mat4_SetRow3(struct o_10027cd0_0 *self, struct o_10027cd0_1 *src)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Mat4_SetRow3(a0, a1) Mat4_SetRow3((struct o_10027cd0_0 *)(uintptr_t)(a0), (struct o_10027cd0_1 *)(uintptr_t)(a1))
+#define Mat4_SetRow3(a0, a1) Mat4_SetRow3((struct o_10027cd0_0 *)(uintptr_t)(a0), (struct o_10026de0_0 *)(uintptr_t)(a1))

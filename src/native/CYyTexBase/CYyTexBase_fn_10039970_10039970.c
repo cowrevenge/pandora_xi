@@ -1,84 +1,78 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10039970.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10039970 */
+#define XI_TYPED
 #include "CYyTexBase_fn_10039970_10039970.h"
 #include "CYyTexBase_ctor_100398d0.h"
 #include "TexMgr_GetField8_wrapper_b_1003ac40.h"
 #include "TexObj_wraps_GetField8_1003ab10.h"
 
-void CYyTexBase_fn_10039970(struct CYyTexBase *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+void CYyTexBase_fn_10039970(struct x_CYyTexBase *self, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
-    uint32_t t1;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    struct o_10039970_t3 **t1;
     uint32_t t10;
-    uint32_t t11;
+    uintptr_t t11;
     uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
-    uint32_t t9;
-    self->field_0x0 = (void *)(uintptr_t)(0x1032aa68u);
-;
+    struct o_10039970_t3 *t3;
+    uintptr_t t4;
+    struct o_100030c0_v5 *t5;
+    uintptr_t t6;
+    uintptr_t t7;
+    struct o_100030c0_v5 *t8;
+    uintptr_t t9;
+    self->f_0 = (void *)c_1032aa68;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (TexObj_wraps_GetField8((XI_GLOBAL(uint32_t, 0x1047b970u)), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
-    t2 = (*out_edx);
-    if (t1 == 0u)
+    t1 = (TexObj_wraps_GetField8(g_1047b970, &pnx_callee_eax, out_ecx, out_edx), ((struct o_10039970_t3 **)pnx_callee_eax));
+    t2 = (uint32_t)(*out_edx);
+    if (t1 == 0)
     {
         edx = t2;
     }
     else
     {
-        eax = t1;
-        t3 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax) + (0))) + (56));
-        t4 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
-        xi_st32(XI_PTR(unsigned char *, eax) + (0), (uint32_t)(t3));
-        if ((self->field_0x40) == 0u)
+        eax = (uintptr_t)t1;
+        t3 = (*((struct o_10039970_t3 **)eax))->f_38;
+        t4 = (uintptr_t)(*((struct o_10039970_t3 **)eax));
+        *((struct o_10039970_t3 **)eax) = t3;
+        if (self->f_40 == 0)
         {
             ecx = t4;
-            edx = t3;
+            edx = (uintptr_t)t3;
         }
         else
         {
-            eax = (self->field_0x40);
-            edx = t3;
+            eax = (uintptr_t)self->f_40;
+            edx = (uintptr_t)t3;
             *out_edx = edx;
-            t5 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
-            pnx_esp = pnx_sp0_src - 0x4u;
-            pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t5) + (8))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t5), (uint32_t)(uintptr_t)(eax));
-            t6 = (*out_ecx);
+            t5 = *((struct o_100030c0_v5 **)eax);
+            XI_CALL((uintptr_t)t5->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t5, (uintptr_t)((struct o_100030c0_v5 **)eax));
+            t6 = (uintptr_t)((struct o_10039950_4 *)(*out_ecx));
             t7 = (*out_edx);
-            self->field_0x40 = (uint32_t)(0u);
-;
+            self->f_40 = 0;
             ecx = t6;
             edx = t7;
         }
-        if (((uint32_t)(uintptr_t)self->field_0x44) != 0u)
+        if (self->f_44 != 0)
         {
-            eax = ((uint32_t)(uintptr_t)self->field_0x44);
-            *out_edx = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
-            t8 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
-            pnx_esp = pnx_sp0_src - 0x4u;
-            pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t8) + (8))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(eax));
+            eax = (uintptr_t)self->f_44;
+            *out_edx = (uintptr_t)(*((struct o_100030c0_v5 **)eax));
+            t8 = *((struct o_100030c0_v5 **)eax);
+            XI_CALL((uintptr_t)t8->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)((struct o_100030c0_v5 **)eax));
             t9 = (*out_edx);
-            self->field_0x44 = (void *)(uintptr_t)(0u);
-;
+            self->f_44 = 0;
             edx = t9;
         }
     }
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    t10 = TexMgr_GetField8_wrapper_b(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x1047b970u))), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx));
+    t10 = TexMgr_GetField8_wrapper_b((struct o_1003ac40_0 *)g_1047b970, out_ecx);
     t11 = (*out_edx);
-    pnx_esp = pnx_sp0_src - 0x4u;
     *out_edx = t11;
-    CYyTexBase_ctor(XI_PTRP(uint32_t *, self)); return;
+    CYyTexBase_ctor((uintptr_t *)self);
+    return;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CYyTexBase_fn_10039970(a0, a1, a2, a3, a4) CYyTexBase_fn_10039970((struct x_CYyTexBase *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

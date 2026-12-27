@@ -2,8 +2,11 @@
 #define XI_TYPED
 #include "CBaseList_GetHeadPositionI_10269b60.h"
 
-void CBaseList_GetHeadPositionI(uint32_t *param_1, uint32_t *out_eax)
+void CBaseList_GetHeadPositionI(struct o_n4371 **param_1, uintptr_t *out_eax)
 {
-    *out_eax = *param_1;
+    *out_eax = (uintptr_t)(*param_1);
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CBaseList_GetHeadPositionI(a0, a1) CBaseList_GetHeadPositionI((struct o_n4371 **)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

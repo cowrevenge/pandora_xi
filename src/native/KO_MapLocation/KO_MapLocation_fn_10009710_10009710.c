@@ -1,14 +1,14 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10009710.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10009710 */
+#define XI_TYPED
 #include "KO_MapLocation_fn_10009710_10009710.h"
 
-void KO_MapLocation_fn_10009710(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void KO_MapLocation_fn_10009710(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    iVar1 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, (*out_ecx)) + (12))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((*out_eax)));
-      *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(iVar1 == 0) & 0xffu)); return;
-/* COW_LIFTED END */
+    uintptr_t iVar1;
+    iVar1 = XI_CALL((uintptr_t)((struct o_10009710_1 *)(*out_ecx))->f_c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)((uint32_t)(*out_eax)));
+    *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (((uint32_t)(iVar1 == 0)) & 0xffu));
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define KO_MapLocation_fn_10009710(a0, a1, a2) KO_MapLocation_fn_10009710((uintptr_t *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

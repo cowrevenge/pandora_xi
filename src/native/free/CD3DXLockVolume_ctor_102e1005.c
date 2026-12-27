@@ -2,8 +2,11 @@
 #define XI_TYPED
 #include "CD3DXLockVolume_ctor_102e1005.h"
 
-void CD3DXLockVolume_ctor(uint32_t *param_1)
+void CD3DXLockVolume_ctor(uintptr_t *param_1)
 {
     *param_1 = 0;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CD3DXLockVolume_ctor(a0) CD3DXLockVolume_ctor((uintptr_t *)(uintptr_t)(a0))

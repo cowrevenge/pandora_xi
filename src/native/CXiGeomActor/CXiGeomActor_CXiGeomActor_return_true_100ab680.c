@@ -1,13 +1,12 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100ab680.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100ab680 */
+#define XI_TYPED
 #include "CXiGeomActor_CXiGeomActor_return_true_100ab680.h"
 
-void CXiGeomActor_CXiGeomActor_return_true(uint32_t *out_eax)
+void CXiGeomActor_CXiGeomActor_return_true(uintptr_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;
-/* COW_LIFTED END */
+    *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (1 & 0xffu));
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CXiGeomActor_CXiGeomActor_return_true(a0) CXiGeomActor_CXiGeomActor_return_true((uintptr_t *)(uintptr_t)(a0))

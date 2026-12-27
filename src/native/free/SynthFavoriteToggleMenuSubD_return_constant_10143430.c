@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "SynthFavoriteToggleMenuSubD_return_constant_10143430.h"
 
-void SynthFavoriteToggleMenuSubD_return_constant(struct o_10371490 **out_eax)
+void SynthFavoriteToggleMenuSubD_return_constant(uintptr_t *out_eax)
 {
-    *out_eax = &g_10371490;
+    *out_eax = (uintptr_t)(&g_10371490);
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SynthFavoriteToggleMenuSubD_return_constant(a0) SynthFavoriteToggleMenuSubD_return_constant((struct o_10371490 **)(uintptr_t)(a0))
+#define SynthFavoriteToggleMenuSubD_return_constant(a0) SynthFavoriteToggleMenuSubD_return_constant((uintptr_t *)(uintptr_t)(a0))

@@ -3,7 +3,7 @@
 #include "XiSkeletonActor_GetEmotionSchResId_100d2f10.h"
 #include "ErrorReport_NoOpVarargsB_10017d30.h"
 
-void XiSkeletonActor_GetEmotionSchResId(uint32_t param_1, uint32_t *out_eax, void *out_ecx, void *out_edx)
+void XiSkeletonActor_GetEmotionSchResId(uint32_t param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     if ((param_1 < 0) || (7 < param_1))
     {
@@ -15,4 +15,4 @@ void XiSkeletonActor_GetEmotionSchResId(uint32_t param_1, uint32_t *out_eax, voi
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiSkeletonActor_GetEmotionSchResId(a0, a1, a2, a3) XiSkeletonActor_GetEmotionSchResId((a0), (a1), (void *)(uintptr_t)(a2), (void *)(uintptr_t)(a3))
+#define XiSkeletonActor_GetEmotionSchResId(a0, a1, a2, a3) XiSkeletonActor_GetEmotionSchResId((a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

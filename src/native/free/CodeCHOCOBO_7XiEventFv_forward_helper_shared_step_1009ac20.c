@@ -2,17 +2,17 @@
 #define XI_TYPED
 #include "CodeCHOCOBO_7XiEventFv_forward_helper_shared_step_1009ac20.h"
 
-void CodeCHOCOBO_7XiEventFv_forward_helper_shared_step(struct o_1009ac20_0 *self, uintptr_t arg1, uint32_t in_eax)
+void CodeCHOCOBO_7XiEventFv_forward_helper_shared_step(struct o_1009ac20_0 *self, uintptr_t arg1, uintptr_t in_eax)
 {
     uint32_t eax;
     uint32_t esi;
     if (self->f_0 == ((uint32_t)((int8_t)((struct o_1009ac20_1 *)arg1)->f_0)))
     {
-        eax = (in_eax & 0xffffff00u) | ((struct o_1009ac20_1 *)arg1)->f_0;
+        eax = ((uint32_t)in_eax & 0xffffff00u) | ((struct o_1009ac20_1 *)arg1)->f_0;
     }
     else
     {
-        eax = (in_eax & 0xffffff00u) | ((struct o_1009ac20_1 *)arg1)->f_0;
+        eax = ((uint32_t)in_eax & 0xffffff00u) | ((struct o_1009ac20_1 *)arg1)->f_0;
         self->f_24 = (uint8_t)(self->f_24 | 1u);
         self->f_0 = (uint8_t)((uint8_t)eax);
     }
@@ -66,4 +66,4 @@ void CodeCHOCOBO_7XiEventFv_forward_helper_shared_step(struct o_1009ac20_0 *self
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CodeCHOCOBO_7XiEventFv_forward_helper_shared_step(a0, a1, a2) CodeCHOCOBO_7XiEventFv_forward_helper_shared_step((struct o_1009ac20_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2))
+#define CodeCHOCOBO_7XiEventFv_forward_helper_shared_step(a0, a1, a2) CodeCHOCOBO_7XiEventFv_forward_helper_shared_step((struct o_1009ac20_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2))

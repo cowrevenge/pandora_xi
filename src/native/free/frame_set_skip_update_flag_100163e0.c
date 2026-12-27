@@ -4,5 +4,5 @@
 
 void frame_set_skip_update_flag(uint32_t param)
 {
-    g_104569c4.f_2_1 = (uint8_t)param;
+    ((struct o_104569c6 *)((unsigned char *)&g_104569c4.f_0_4 + 2))->f_0_1 = (uint8_t)param;
 }

@@ -1,24 +1,28 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10001bb0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10001bb0 */
+#define XI_TYPED
 #include "App_CreateInputSystem_10001bb0.h"
 #include "Allocator_Generic_10311bfb.h"
-#include "Input_InitState_10005660.h"
 
-uint32_t App_CreateInputSystem(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+/* not converted yet: Input_InitState */
+#ifdef XI_JUDGE32
+#include "Input_InitState_10005660.h"
+#define Input_InitState(a0, a1) (Input_InitState)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1))
+#else
+extern void Input_InitState(uintptr_t, uintptr_t *);
+#endif
+uint32_t App_CreateInputSystem(void *self, uint32_t arg1, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t eax;
     uint32_t edx;
-    uint32_t t1;
+    uintptr_t t1;
     uint32_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     uint32_t t4;
-    uint32_t t5;
-    t1 = Allocator_Generic(0xdc4u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
-    t2 = (*out_edx);
-    if (t1 == 0u)
+    uintptr_t t5;
+    t1 = Allocator_Generic(XI_ROOM(0xdc4u), out_eax, &pnx_callee_ecx, out_edx);
+    t2 = (uint32_t)(*out_edx);
+    if (t1 == 0)
     {
         eax = t1;
         goto L_10001be6;
@@ -27,12 +31,10 @@ uint32_t eax;
     edx = t2;
     *out_eax = eax;
     *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t3 = (Input_InitState(eax, (uint32_t *)(uintptr_t)(out_eax)), 0u);
-    t4 = (*out_edx);
-    XI_GLOBAL(uint32_t, 0x10455c20u) = (uint32_t)(t3);
-;
-    if (t3 == 0u)
+    t3 = (Input_InitState(eax, out_eax), 0u);
+    t4 = (uint32_t)(*out_edx);
+    g_10455c20 = t3;
+    if (t3 == 0)
     {
         eax = t3;
         goto L_10001bf0;
@@ -40,19 +42,20 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     eax = t3;
     edx = t4;
     *out_eax = eax;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t5 = pnx_gcall_at(pnx_esp, 0x100058f0u, 0x2u, 0u, (uint32_t)(uintptr_t)(eax), 0u, 1u, (uint32_t)(uintptr_t)(arg1));
-    if ((uint8_t)t5 == 0u)
+    t5 = XI_CALL((uintptr_t)c_100058f0, 0x2u, (uintptr_t)0u, (uintptr_t)eax, (uintptr_t)0u, 1u, (uintptr_t)arg1);
+    if (((uint8_t)t5) == 0u)
     {
         eax = t5;
         goto L_10001bf0;
     }
     eax = t5;
-    return (eax & 0xffffff00u) | 1u;
-L_10001be6: ;
-    XI_GLOBAL(uint32_t, 0x10455c20u) = (uint32_t)(0u);
-;
-L_10001bf0: ;
-    return eax & 0xffffff00u;
-    return eax;
+    return ((uint32_t)eax & 0xffffff00u) | 1u;
+L_10001be6:;
+    g_10455c20 = 0u;
+L_10001bf0:;
+    return (uint32_t)eax & 0xffffff00u;
+    return (uint32_t)eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define App_CreateInputSystem(a0, a1, a2, a3, a4, a5) App_CreateInputSystem((void *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

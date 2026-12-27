@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CTsZoneMap_SetLayerOrder_10177fa0.h"
 
-void CTsZoneMap_SetLayerOrder(struct o_10177fa0_0 *param_1, uint32_t *out_eax, uint32_t *out_edx)
+void CTsZoneMap_SetLayerOrder(struct o_10177fa0_0 *param_1, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     *out_eax = 0u;
     *out_edx = 4u;
@@ -25,4 +25,4 @@ void CTsZoneMap_SetLayerOrder(struct o_10177fa0_0 *param_1, uint32_t *out_eax, u
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTsZoneMap_SetLayerOrder(a0, a1, a2) CTsZoneMap_SetLayerOrder((struct o_10177fa0_0 *)(uintptr_t)(a0), (a1), (a2))
+#define CTsZoneMap_SetLayerOrder(a0, a1, a2) CTsZoneMap_SetLayerOrder((struct o_10177fa0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

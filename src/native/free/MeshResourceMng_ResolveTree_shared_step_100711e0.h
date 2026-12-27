@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-struct o_100711e0_1 *MeshResourceMng_ResolveTree_shared_step(struct o_100711e0_0 *self, struct o_100711e0_1 *arg, uint32_t edx, uint32_t *out_edx);
+uintptr_t MeshResourceMng_ResolveTree_shared_step(struct o_10019030_0 *self, struct o_10049520_v4 *arg, uint32_t edx, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define MeshResourceMng_ResolveTree_shared_step(a0, a1, a2, a3) ((uint32_t)(uintptr_t)MeshResourceMng_ResolveTree_shared_step((struct o_100711e0_0 *)(uintptr_t)(a0), (struct o_100711e0_1 *)(uintptr_t)(a1), (a2), (a3)))
+#define MeshResourceMng_ResolveTree_shared_step(a0, a1, a2, a3) ((uint32_t)(uintptr_t)MeshResourceMng_ResolveTree_shared_step((struct o_10019030_0 *)(uintptr_t)(a0), (struct o_10049520_v4 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a3)))
 #endif

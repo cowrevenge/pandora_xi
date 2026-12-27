@@ -1,10 +1,13 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_103028fc.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_103028fc */
+#define XI_TYPED
 #include "D3DX_jpeg_open_backing_store_103028fc.h"
 
-void D3DX_jpeg_open_backing_store(uint32_t arg1)
+void D3DX_jpeg_open_backing_store(struct o_102f5da8_v52 **arg1)
 {
-xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (0))) + (20), (uint32_t)(0x30u));
-    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (0))) + (0))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, arg1) + (0))), (uint32_t)(uintptr_t)(arg1));
+    (*arg1)->f_14 = 0x30u;
+    XI_CALL((uintptr_t)(*arg1)->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*arg1), (uintptr_t)arg1);
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define D3DX_jpeg_open_backing_store(a0) D3DX_jpeg_open_backing_store((struct o_102f5da8_v52 **)(uintptr_t)(a0))

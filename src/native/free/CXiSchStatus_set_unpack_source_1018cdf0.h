@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void CXiSchStatus_set_unpack_source(uintptr_t param_1);
+void CXiSchStatus_set_unpack_source(struct x_menu_conf1 *param_1);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define CXiSchStatus_set_unpack_source(a0) CXiSchStatus_set_unpack_source((uintptr_t)(uintptr_t)(a0))
+#define CXiSchStatus_set_unpack_source(a0) CXiSchStatus_set_unpack_source((struct x_menu_conf1 *)(uintptr_t)(a0))
 #endif

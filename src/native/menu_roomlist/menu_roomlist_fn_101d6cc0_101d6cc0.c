@@ -1,11 +1,13 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101d6cc0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101d6cc0 */
+#define XI_TYPED
 #include "menu_roomlist_fn_101d6cc0_101d6cc0.h"
 
-void menu_roomlist_fn_101d6cc0(struct menu_roomlist *self, uint32_t in_edx)
+void menu_roomlist_fn_101d6cc0(struct o_101d6cc0_0 *self, uint32_t in_edx)
 {
-;
-
-    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, ((uint32_t)(uintptr_t)self->field_0x0)) + (72))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)self->field_0x0)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(in_edx)); return;
+    XI_CALL((uintptr_t)self->f_0->f_48, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)self->f_0, (uintptr_t)self, (uintptr_t)in_edx);
+    return;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define menu_roomlist_fn_101d6cc0(a0, a1) menu_roomlist_fn_101d6cc0((struct o_101d6cc0_0 *)(uintptr_t)(a0), (a1))

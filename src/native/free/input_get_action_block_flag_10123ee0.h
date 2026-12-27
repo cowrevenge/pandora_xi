@@ -2,4 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void input_get_action_block_flag(uint32_t *out_eax);
+void input_get_action_block_flag(uintptr_t *out_eax);
+#ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
+#define input_get_action_block_flag(a0) input_get_action_block_flag((uintptr_t *)(uintptr_t)(a0))
+#endif

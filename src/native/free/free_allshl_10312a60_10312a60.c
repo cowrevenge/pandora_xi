@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "free_allshl_10312a60_10312a60.h"
 
-uint32_t free_allshl_10312a60(uintptr_t self, uint32_t in_eax, uint32_t in_edx, uint32_t *out_edx)
+uint32_t free_allshl_10312a60(uintptr_t self, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_edx)
 {
     uint32_t cf;
     uint32_t eax;
@@ -58,4 +58,4 @@ L_10312a7a:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define free_allshl_10312a60(a0, a1, a2, a3) free_allshl_10312a60((uintptr_t)(uintptr_t)(a0), (a1), (a2), (a3))
+#define free_allshl_10312a60(a0, a1, a2, a3) free_allshl_10312a60((uintptr_t)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a3))

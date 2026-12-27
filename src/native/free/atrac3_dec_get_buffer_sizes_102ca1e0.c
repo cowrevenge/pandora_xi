@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "atrac3_dec_get_buffer_sizes_102ca1e0.h"
 
-void atrac3_dec_get_buffer_sizes(struct o_102ca1e0_0 *param_1, struct o_102ca1e0_1 *param_2, uint32_t *out_eax)
+void atrac3_dec_get_buffer_sizes(struct o_102c9e00_0 *param_1, struct o_10026de0_0 *param_2, uintptr_t *out_eax)
 {
     param_2->f_0 = param_1->f_10;
     param_2->f_4 = param_1->f_14;
@@ -13,4 +13,4 @@ void atrac3_dec_get_buffer_sizes(struct o_102ca1e0_0 *param_1, struct o_102ca1e0
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define atrac3_dec_get_buffer_sizes(a0, a1, a2) atrac3_dec_get_buffer_sizes((struct o_102ca1e0_0 *)(uintptr_t)(a0), (struct o_102ca1e0_1 *)(uintptr_t)(a1), (a2))
+#define atrac3_dec_get_buffer_sizes(a0, a1, a2) atrac3_dec_get_buffer_sizes((struct o_102c9e00_0 *)(uintptr_t)(a0), (struct o_10026de0_0 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

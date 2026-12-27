@@ -2,9 +2,12 @@
 #define XI_TYPED
 #include "DmsgText_store_members_indirect_a_1025a870.h"
 
-void DmsgText_store_members_indirect_a(uint32_t *param_1, uint32_t *out_eax)
+void DmsgText_store_members_indirect_a(uint32_t *param_1, uintptr_t *out_eax)
 {
     *param_1 = 0;
     *out_eax = 0;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define DmsgText_store_members_indirect_a(a0, a1) DmsgText_store_members_indirect_a((a0), (uintptr_t *)(uintptr_t)(a1))

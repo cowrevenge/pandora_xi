@@ -1,17 +1,18 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10097e50.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10097e50 */
+#define XI_TYPED
 #include "Acter_TestFlagTable_10097e50.h"
 
-void Acter_TestFlagTable(uint32_t param_1, uint32_t param_2, uint32_t eax, uint32_t *out_eax)
+void Acter_TestFlagTable(uintptr_t param_1, uint32_t param_2, uintptr_t eax, uintptr_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    const uint32_t cow_eax_base = (uint32_t)(param_1);   /* what the guest left in the rest of eax when it wrote only the low part */
-
-    if ((param_1 < 0) || (0x7f < param_1)) {
-        *out_eax = (uint32_t)((cow_eax_base & 0xffffff00u) | ((uint32_t)(0) & 0xffu)); return;
-      }
-      *out_eax = (uint32_t)((cow_eax_base & 0xffffff00u) | ((uint32_t)((param_2 & xi_ld32(XI_PTR(unsigned char *, 0x1047feb8u + 4u * (uint32_t)(param_1)))) != 0) & 0xffu)); return;
-/* COW_LIFTED END */
+    uintptr_t cow_eax_base = param_1;
+    if (((uint32_t)param_1 < 0) || (0x7f < (uint32_t)param_1))
+    {
+        *out_eax = (uint32_t)(((uint32_t)cow_eax_base & 0xffffff00u) | (0 & 0xffu));
+        return;
+    }
+    *out_eax = (uint32_t)(((uint32_t)cow_eax_base & 0xffffff00u) | (((uint32_t)((param_2 & g_1047feb8[(int32_t)((uint32_t)param_1)]) != 0)) & 0xffu));
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define Acter_TestFlagTable(a0, a1, a2, a3) Acter_TestFlagTable((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

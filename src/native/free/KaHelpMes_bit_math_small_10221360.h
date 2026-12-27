@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t KaHelpMes_bit_math_small(struct o_10221360_0 *self, uint32_t arg);
+uint32_t KaHelpMes_bit_math_small(struct o_10221300_0 *self, uint32_t arg);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define KaHelpMes_bit_math_small(a0, a1) KaHelpMes_bit_math_small((struct o_10221360_0 *)(uintptr_t)(a0), (a1))
+#define KaHelpMes_bit_math_small(a0, a1) KaHelpMes_bit_math_small((struct o_10221300_0 *)(uintptr_t)(a0), (a1))
 #endif

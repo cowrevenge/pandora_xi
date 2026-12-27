@@ -1,25 +1,30 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10274b80.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10274b80 */
+#define XI_TYPED
 #include "SqVec_Sub_wrapper_10274b80.h"
 #include "SqVec_Sub_102749e0.h"
 
-uint32_t SqVec_Sub_wrapper(uint32_t arg1, uint32_t arg2, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uint32_t SqVec_Sub_wrapper(uintptr_t arg1, uintptr_t arg2, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x18u;
-double d1;
+    uintptr_t l_18;
+    uintptr_t l_14;
+    uintptr_t l_10;
+    float l_c;
+    float l_8;
+    float l_4;
+    double d1;
     double d2;
     double d3;
-;
-    xi_st32(pnx_sp0 + (-16), (uint32_t)(arg2));
-    xi_st32(pnx_sp0 + (-20), (uint32_t)(arg1));
-    xi_st32(pnx_sp0 + (-24), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-12))));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x1cu);
-    (SqVec_Sub(XI_CAST(uint32_t *, (uint32_t)(pnx_sp0_src + (uint32_t)(-12))), XI_CAST(uint32_t *, arg1), XI_CAST(uint32_t *, arg2)), 0u);
-    d1 = (double)xi_ldf32(pnx_sp0 + (-4));
-    d2 = (double)xi_ldf32(pnx_sp0 + (-8));
-    d3 = (double)xi_ldf32(pnx_sp0 + (-12));
+    l_10 = arg2;
+    l_14 = arg1;
+    l_18 = (uintptr_t)(&l_c);
+    (SqVec_Sub((struct o_1001e6d0_1 *)(&l_c), (struct o_1001e6d0_1 *)arg1, (struct o_1001e6d0_1 *)arg2), 0u);
+    d1 = (double)l_4;
+    d2 = (double)l_8;
+    d3 = (double)l_c;
     xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d1 * d1) + xi_fr(pnx_fcw, d2 * d2)) + xi_fr(pnx_fcw, d3 * d3)));
     return 0u;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define SqVec_Sub_wrapper(a0, a1, a2, a3, a4, a5) SqVec_Sub_wrapper((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a3), (a4), (a5))

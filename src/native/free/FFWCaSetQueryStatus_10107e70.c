@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "FFWCaSetQueryStatus_10107e70.h"
 
-void FFWCaSetQueryStatus(struct o_10107e70_0 *param_1, uint32_t param_2, uint32_t *out_eax)
+void FFWCaSetQueryStatus(struct o_10107e70_0 *param_1, uint32_t param_2, uintptr_t *out_eax)
 {
     if ((param_1->f_0 & 0x40) == 0)
     {
@@ -16,4 +16,4 @@ void FFWCaSetQueryStatus(struct o_10107e70_0 *param_1, uint32_t param_2, uint32_
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FFWCaSetQueryStatus(a0, a1, a2) FFWCaSetQueryStatus((struct o_10107e70_0 *)(uintptr_t)(a0), (a1), (a2))
+#define FFWCaSetQueryStatus(a0, a1, a2) FFWCaSetQueryStatus((struct o_10107e70_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2))

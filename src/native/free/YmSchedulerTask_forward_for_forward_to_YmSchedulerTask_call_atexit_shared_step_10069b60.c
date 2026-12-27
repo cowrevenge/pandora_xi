@@ -1,26 +1,26 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10069b60.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10069b60 */
+#define XI_TYPED
 #include "YmSchedulerTask_forward_for_forward_to_YmSchedulerTask_call_atexit_shared_step_10069b60.h"
 
-void YmSchedulerTask_forward_for_forward_to_YmSchedulerTask_call_atexit_shared_step(uint32_t param_1, uint32_t in_ecx, uint32_t *out_eax, uint32_t *out_edx)
+void YmSchedulerTask_forward_for_forward_to_YmSchedulerTask_call_atexit_shared_step(struct o_10069b60_0 *param_1, uint32_t in_ecx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-*out_eax = in_ecx;
-*out_edx = (*out_eax);
-*out_eax = (uint32_t)(param_1);
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t puVar1;
-    int iVar2;
+    *out_eax = in_ecx;
+    *out_edx = (uint32_t)(*out_eax);
+    *out_eax = (uintptr_t)param_1;
+    uintptr_t puVar1;
+    uint32_t iVar2;
     iVar2 = 0x40;
-      puVar1 = param_1;
-      do {
-        xi_st32(XI_PTR(unsigned char *, puVar1) + (0), (uint32_t)(0));
-        puVar1 = puVar1 + 4u * (uint32_t)(2);
-        iVar2 = iVar2 + -1;
-      } while (iVar2 != 0);
-      xi_st32(XI_PTR(unsigned char *, param_1) + (512), (uint32_t)(0));
-      return;
-/* COW_LIFTED END */
+    puVar1 = (uintptr_t)param_1;
+    do
+    {
+        ((struct o_10069b60_v5 *)puVar1)->f_0 = 0;
+        puVar1 = (uintptr_t)((((struct o_10069b60_v5 *)puVar1) + (1)));
+        iVar2 = iVar2 + (-1);
+    }
+    while (iVar2 != 0);
+    param_1->f_200 = 0;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YmSchedulerTask_forward_for_forward_to_YmSchedulerTask_call_atexit_shared_step(a0, a1, a2, a3) YmSchedulerTask_forward_for_forward_to_YmSchedulerTask_call_atexit_shared_step((struct o_10069b60_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

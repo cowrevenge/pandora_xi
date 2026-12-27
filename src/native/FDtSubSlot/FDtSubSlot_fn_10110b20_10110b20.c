@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "FDtSubSlot_fn_10110b20_10110b20.h"
 
-uint32_t FDtSubSlot_fn_10110b20(struct x_FDtSubSlot *self)
+uint32_t FDtSubSlot_fn_10110b20(struct o_10110b20_0 *self)
 {
     uint32_t v = 0u;
     v = self->f_50;
@@ -11,4 +11,4 @@ uint32_t FDtSubSlot_fn_10110b20(struct x_FDtSubSlot *self)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FDtSubSlot_fn_10110b20(a0) FDtSubSlot_fn_10110b20((struct x_FDtSubSlot *)(uintptr_t)(a0))
+#define FDtSubSlot_fn_10110b20(a0) FDtSubSlot_fn_10110b20((struct o_10110b20_0 *)(uintptr_t)(a0))

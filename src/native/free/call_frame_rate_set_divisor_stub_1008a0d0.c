@@ -1,17 +1,20 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1008a0d0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1008a0d0 */
+#define XI_TYPED
 #include "call_frame_rate_set_divisor_stub_1008a0d0.h"
+
+/* not converted yet: frame_rate_set_divisor */
+#ifdef XI_JUDGE32
 #include "frame_rate_set_divisor_1008a0e0.h"
-
-void call_frame_rate_set_divisor_stub(uint32_t param_1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_edx)
+#define frame_rate_set_divisor(a0, a1, a2, a3, a5) (frame_rate_set_divisor)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a5))
+#else
+extern void frame_rate_set_divisor(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+#endif
+void call_frame_rate_set_divisor_stub(uint32_t param_1, uint32_t in_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    (frame_rate_set_divisor(2u, 0u, (*out_edx), 0u, (pnx_esp - 0x8u), &pnx_callee_ecx), 0u);
-      return;
-/* COW_LIFTED END */
+    uintptr_t pnx_callee_ecx = 0u;
+    (frame_rate_set_divisor(2u, 0u, (*out_edx), 0u, &pnx_callee_ecx), 0u);
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define call_frame_rate_set_divisor_stub(a0, a1, a2, a3) call_frame_rate_set_divisor_stub((a0), (a1), (uintptr_t *)(uintptr_t)(a3))

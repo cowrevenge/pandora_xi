@@ -2,27 +2,27 @@
 #define XI_TYPED
 #include "FDtHist_CurNode_1010d220.h"
 
-void FDtHist_CurNode(struct o_1010a4d0_p *param_1, uintptr_t *out_eax)
+void FDtHist_CurNode(struct o_1010d220_0 *param_1, uintptr_t *out_eax)
 {
-    struct o_1010d220_piVar1 *piVar1;
+    uintptr_t piVar1;
     uint32_t uVar2;
     uVar2 = (uint32_t)((uint32_t)((uint32_t)param_1->f_44));
     if (uVar2 < param_1->f_2a)
     {
-        piVar1 = param_1->f_34;
+        piVar1 = (uintptr_t)param_1->f_34;
         for (; uVar2 != 0; uVar2 = uVar2 - 1)
         {
-            piVar1 = piVar1->f_8;
+            piVar1 = (uintptr_t)((struct o_1010d220_v3 *)piVar1)->f_8;
         }
-        if (piVar1->f_0 != 0)
+        if (((struct o_1010d220_v3 *)piVar1)->f_0 != 0)
         {
-            *out_eax = piVar1->f_0->f_4;
+            *out_eax = (uintptr_t)((struct o_1010d220_v3 *)piVar1)->f_0->f_4;
             return;
         }
     }
-    *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffff0000u) | (0 & 0xffffu));
+    *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffff0000u) | (0 & 0xffffu));
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FDtHist_CurNode(a0, a1) FDtHist_CurNode((struct o_1010a4d0_p *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
+#define FDtHist_CurNode(a0, a1) FDtHist_CurNode((struct o_1010d220_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

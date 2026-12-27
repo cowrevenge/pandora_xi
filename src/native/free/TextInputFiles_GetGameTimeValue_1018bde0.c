@@ -1,5 +1,5 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1018bde0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1018bde0 */
+#define XI_TYPED
 #include "TextInputFiles_GetGameTimeValue_1018bde0.h"
 #include "Time_Normalize_1018bc40.h"
 #include "Time_SetNormalized_1018bbc0.h"
@@ -8,16 +8,17 @@
 #include "ntGameMoonGet_10103b60.h"
 #include "ntGameTimeGet_101039e0.h"
 
-uint32_t TextInputFiles_GetGameTimeValue(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t TextInputFiles_GetGameTimeValue(uintptr_t self, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0xcu;
-uint32_t eax;
+    uintptr_t l_c;
+    uintptr_t l_8;
+    uintptr_t l_4;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t eax;
     uint32_t ecx;
     int64_t q11;
-    uint32_t t1;
-    uint32_t t10;
+    uintptr_t t1;
+    uintptr_t t10;
     uint32_t t12;
     uint32_t t13;
     uint32_t t14;
@@ -25,53 +26,53 @@ uint32_t eax;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
-    uint32_t t9;
-;
-    if (xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104568fcu))) + (9)) == 0u)
+    uintptr_t t6;
+    uintptr_t t7;
+    uintptr_t t8;
+    uintptr_t t9;
+    if (((struct o_10014d20_v0 *)g_104568fc)->f_9 == 0u)
     {
-        eax = (XI_GLOBAL(uint32_t, 0x104568fcu));
+        eax = g_104568fc;
         goto L_1018be0a;
     }
-    eax = (XI_GLOBAL(uint32_t, 0x104568fcu));
-    ecx = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104568fcu))) + (9)));
-    if ((XI_GLOBAL(uint8_t, 0x1065cb20u)) != 0u)
+    eax = g_104568fc;
+    ecx = (uint32_t)((uint32_t)(((uint32_t)self & 0xffffff00u) | ((struct o_10014d20_v0 *)g_104568fc)->f_9));
+    if (g_1065cb20 != 0u)
     {
-        eax = (eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x1065cb20u));
+        eax = ((uint32_t)eax & 0xffffff00u) | g_1065cb20;
         goto L_1018be0a;
     }
     *out_ecx = ecx;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x10u);
-    t1 = (ntGameTimeGet((pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
-    t2 = (*out_ecx);
-    t3 = (*out_edx);
-    xi_st32(pnx_sp0 + (-12), (uint32_t)(t1));
-    t4 = ntGameMoonGet(t1);
+    t1 = (ntGameTimeGet(&pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
+    t2 = (uint32_t)(*out_ecx);
+    t3 = (uint32_t)(*out_edx);
+    l_c = t1;
+    t4 = (uint32_t)ntGameMoonGet(t1);
     return t4;
-L_1018be0a: ;
-    xi_st32(pnx_sp0 + (-12), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))));
+L_1018be0a:;
+    l_c = (uintptr_t)(&l_8);
     *out_edx = in_edx;
-    pnx_esp = pnx_sp0_src - 0x8u;
-    (XiDateTime_GetCurrentDateTime(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-8))), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), (uint32_t)(pnx_sp0_src + (uint32_t)(-8))), 0u);
-    t5 = (*out_edx);
-    xi_st32(pnx_sp0 + (-12), (uint32_t)(0x278d00u));
-    (Time_SetNormalized((uint32_t)(pnx_sp0_src + (uint32_t)(-4)), 0x278d00u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
-    t6 = xi_ld32(pnx_sp0 + (-4)) + xi_ld32(pnx_sp0 + (-8));
-    xi_st32(pnx_sp0 + (-12), (uint32_t)(t6));
-    *out_edx = xi_ld32(pnx_sp0 + (-8));
-    t7 = xi_ld32(pnx_sp0 + (-8));
-    (Time_Normalize(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-8))), t6, eax, (*out_edx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    (XiDateTime_GetCurrentDateTime((void *)(&l_8), &l_8), 0u);
+    t5 = (uint32_t)(*out_edx);
+    l_c = 0x278d00u;
+    (Time_SetNormalized((struct x_XiDateTime *)(&l_4), 0x278d00u, &pnx_callee_eax, out_edx), pnx_callee_eax);
+    t6 = (uint32_t)l_4 + (uint32_t)l_8;
+    l_c = t6;
+    *out_edx = l_8;
+    t7 = l_8;
+    (Time_Normalize(&l_8, t6, eax, (*out_edx), out_edx), 0u);
     t8 = (*out_edx);
     *out_edx = t8;
-    t9 = XiDateTime_GetTotalDays(XI_CAST(unsigned char *, (uint32_t)(pnx_sp0_src + (uint32_t)(-8))));
+    t9 = XiDateTime_GetTotalDays(&l_8);
     t10 = (*out_edx);
-    q11 = (int64_t)cow_muls(0x92492493u, t9);
-    t12 = (uint32_t)((int32_t)(t9 + cow_qhi(q11)) >> 2u);
+    q11 = (int64_t)cow_muls(0x92492493u, (uint32_t)t9);
+    t12 = (uint32_t)(((int32_t)((uint32_t)t9 + cow_qhi(q11))) >> 2u);
     t13 = xi_divs(t12 + (t12 >> 0x1fu), 0xcu);
     t14 = xi_mods(t12 + (t12 >> 0x1fu), 0xcu);
     return t14;
-    return eax;
+    return (uint32_t)eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define TextInputFiles_GetGameTimeValue(a0, a1, a2, a3, a4) TextInputFiles_GetGameTimeValue((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

@@ -2,12 +2,12 @@
 #define XI_TYPED
 #include "free_aullshr_103152d0_103152d0.h"
 
-uint32_t free_aullshr_103152d0(uintptr_t self, uint32_t in_eax, uint32_t in_edx, uint32_t *out_edx)
+uintptr_t free_aullshr_103152d0(uintptr_t self, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_edx)
 {
     uint32_t cf;
-    uint32_t eax;
+    uintptr_t eax;
     uintptr_t ecx;
-    uint32_t edx;
+    uintptr_t edx;
     uint32_t of;
     uint32_t pf;
     uint32_t sf;
@@ -33,12 +33,12 @@ uint32_t free_aullshr_103152d0(uintptr_t self, uint32_t in_eax, uint32_t in_edx,
             uint32_t c = ((unsigned)((uint8_t)ecx)) & 31u;
             if (c)
             {
-                uint32_t a = eax;
-                uint32_t b = edx;
+                uintptr_t a = eax;
+                uintptr_t b = edx;
                 uint32_t r;
-                r = (a >> c) | (b << (32 - c));
-                cf = (a >> (c - 1)) & 1u;
-                of = ((r ^ a) >> 31) & 1u;
+                r = ((uint32_t)a >> c) | ((uint32_t)b << (32 - c));
+                cf = ((uint32_t)a >> (c - 1)) & 1u;
+                of = ((r ^ (uint32_t)a) >> 31) & 1u;
                 zf = r == 0;
                 sf = (r >> 31) & 1u;
                 pf = PARITY(r);
@@ -46,11 +46,11 @@ uint32_t free_aullshr_103152d0(uintptr_t self, uint32_t in_eax, uint32_t in_edx,
             }
         }
     }
-    *out_edx = edx >> ((uint32_t)ecx & 0x1fu);
+    *out_edx = (uint32_t)edx >> ((uint32_t)ecx & 0x1fu);
     return eax;
 L_103152e0:;
     *out_edx = 0u;
-    return (uint32_t)((uint32_t)(in_edx >> ((uint32_t)self & 0x1fu)));
+    return (uint32_t)((uint32_t)((uint32_t)in_edx >> ((uint32_t)self & 0x1fu)));
 L_103152ea:;
     *out_edx = 0u;
     return 0u;
@@ -58,4 +58,4 @@ L_103152ea:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define free_aullshr_103152d0(a0, a1, a2, a3) free_aullshr_103152d0((uintptr_t)(uintptr_t)(a0), (a1), (a2), (a3))
+#define free_aullshr_103152d0(a0, a1, a2, a3) ((uint32_t)(uintptr_t)free_aullshr_103152d0((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))

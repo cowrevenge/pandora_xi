@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "Sky_DrawDome_inner_step_1003e2a0.h"
 
-void Sky_DrawDome_inner_step(struct o_1003e2a0_0 *self, struct o_1003e2a0_1 *src)
+void Sky_DrawDome_inner_step(struct o_1003df90_0 *self, struct o_1003df90_0 *src)
 {
     uint8_t b0 = src->f_0;
     self->f_2 = (uint8_t)b0;
@@ -15,4 +15,4 @@ void Sky_DrawDome_inner_step(struct o_1003e2a0_0 *self, struct o_1003e2a0_1 *src
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Sky_DrawDome_inner_step(a0, a1) Sky_DrawDome_inner_step((struct o_1003e2a0_0 *)(uintptr_t)(a0), (struct o_1003e2a0_1 *)(uintptr_t)(a1))
+#define Sky_DrawDome_inner_step(a0, a1) Sky_DrawDome_inner_step((struct o_1003df90_0 *)(uintptr_t)(a0), (struct o_1003df90_0 *)(uintptr_t)(a1))

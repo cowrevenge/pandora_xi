@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void XiActor_XiActor_set_flag(struct o_10085ac0_0 *param_1);
+void XiActor_XiActor_set_flag(struct o_1005e2f0_0 *param_1);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define XiActor_XiActor_set_flag(a0) XiActor_XiActor_set_flag((struct o_10085ac0_0 *)(uintptr_t)(a0))
+#define XiActor_XiActor_set_flag(a0) XiActor_XiActor_set_flag((struct o_1005e2f0_0 *)(uintptr_t)(a0))
 #endif

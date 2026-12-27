@@ -1,52 +1,39 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10251d60.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10251d60 */
+#define XI_TYPED
 #include "StMemWindowInit_10251d60.h"
+
+/* not converted yet: StMemWindowDraw_do_FindArena */
+#ifdef XI_JUDGE32
 #include "StMemWindowDraw_do_FindArena_10275630.h"
-
-void StMemWindowInit(uint32_t *param_1, uint32_t in_edi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
+#define StMemWindowDraw_do_FindArena(a0, a1, a3, a4) ((uintptr_t)(uint32_t)(StMemWindowDraw_do_FindArena)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
+#else
+extern uintptr_t StMemWindowDraw_do_FindArena(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+#endif
+void StMemWindowInit(struct o_10251d60_0 *param_1, uintptr_t in_edi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-*out_edi = 0u;
-*out_eax = (uint32_t)(31u);
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t uVar1;
-    *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(1);
-;
-      *(uint32_t *)((char *)(param_1) + 4u) = (uint32_t)(1);
-;
-      uVar1 = StMemWindowDraw_do_FindArena(XI_CAST(unsigned char *, (*out_ecx)), in_edi, (pnx_esp - 0x8u), &pnx_callee_ecx, out_edx);
-      *(uint32_t *)((char *)(param_1) + 8u) = (uint32_t)(uVar1);
-;
-      *(uint32_t *)((char *)(param_1) + 28u) = (uint32_t)(10);
-;
-      *(uint32_t *)((char *)(param_1) + 32u) = (uint32_t)(10);
-;
-      *(uint32_t *)((char *)(param_1) + 12u) = (uint32_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 16u) = (uint32_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 20u) = (uint32_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 24u) = (uint32_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 36u) = (uint32_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 44u) = (uint32_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 52u) = (uint32_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 60u) = (uint32_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 40u) = (uint32_t)(0x1f);
-;
-      *(uint32_t *)((char *)(param_1) + 48u) = (uint32_t)(0x1f);
-;
-      *(uint32_t *)((char *)(param_1) + 56u) = (uint32_t)(0xf);
-;
-      return;
-/* COW_LIFTED END */
+    uintptr_t pnx_callee_ecx = 0u;
+    *out_edi = 0u;
+    *out_eax = 31u;
+    uintptr_t uVar1;
+    param_1->f_0 = 1;
+    param_1->f_4 = 1;
+    uVar1 = StMemWindowDraw_do_FindArena((uintptr_t)((void *)(*out_ecx)), in_edi, &pnx_callee_ecx, out_edx);
+    param_1->f_8 = uVar1;
+    param_1->f_1c = 10;
+    param_1->f_20 = 10;
+    param_1->f_c = 0;
+    param_1->f_10 = 0;
+    param_1->f_14 = 0;
+    param_1->f_18 = 0;
+    param_1->f_24 = 0;
+    param_1->f_2c = 0;
+    param_1->f_34 = 0;
+    param_1->f_3c = 0;
+    param_1->f_28 = 0x1f;
+    param_1->f_30 = 0x1f;
+    param_1->f_38 = 0xf;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define StMemWindowInit(a0, a1, a2, a3, a4, a5, a6) StMemWindowInit((struct o_10251d60_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))

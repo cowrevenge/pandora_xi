@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "checkPostBoxCli_dirty_outgo_100f7fe0.h"
 
-void checkPostBoxCli_dirty_outgo(struct o_100f7fe0_0 *param_1, uint32_t in_edi, uint32_t *out_eax, uint32_t *out_esi)
+void checkPostBoxCli_dirty_outgo(struct o_100f7fe0_0 *param_1, uint32_t in_edi, uintptr_t *out_eax, uintptr_t *out_esi)
 {
     *out_esi = in_edi;
     uint32_t uVar1;
@@ -20,7 +20,7 @@ void checkPostBoxCli_dirty_outgo(struct o_100f7fe0_0 *param_1, uint32_t in_edi, 
             iVar2 = iVar2 + 1;
             if (7 < iVar2)
             {
-                *out_eax = (uint32_t)(-1);
+                *out_eax = -1;
                 return;
             }
         }
@@ -31,4 +31,4 @@ void checkPostBoxCli_dirty_outgo(struct o_100f7fe0_0 *param_1, uint32_t in_edi, 
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define checkPostBoxCli_dirty_outgo(a0, a1, a2, a3) checkPostBoxCli_dirty_outgo((struct o_100f7fe0_0 *)(uintptr_t)(a0), (a1), (a2), (a3))
+#define checkPostBoxCli_dirty_outgo(a0, a1, a2, a3) checkPostBoxCli_dirty_outgo((struct o_100f7fe0_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

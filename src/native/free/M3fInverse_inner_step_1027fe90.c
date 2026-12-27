@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "M3fInverse_inner_step_1027fe90.h"
 
-uint32_t M3fInverse_inner_step(struct o_1027fe90_0 *arg1, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uint32_t M3fInverse_inner_step(struct o_100282c0_0 *arg1, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     double d1;
     double d2;
@@ -14,4 +14,4 @@ uint32_t M3fInverse_inner_step(struct o_1027fe90_0 *arg1, double *pnx_st, unsign
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define M3fInverse_inner_step(a0, a1, a2, a3) M3fInverse_inner_step((struct o_1027fe90_0 *)(uintptr_t)(a0), (a1), (a2), (a3))
+#define M3fInverse_inner_step(a0, a1, a2, a3) M3fInverse_inner_step((struct o_100282c0_0 *)(uintptr_t)(a0), (a1), (a2), (a3))

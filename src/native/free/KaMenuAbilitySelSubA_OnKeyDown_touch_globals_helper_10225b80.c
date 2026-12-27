@@ -1,10 +1,10 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10225b80.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10225b80 */
+#define XI_TYPED
 #include "KaMenuAbilitySelSubA_OnKeyDown_touch_globals_helper_10225b80.h"
 
-uint32_t KaMenuAbilitySelSubA_OnKeyDown_touch_globals_helper()
+uint32_t KaMenuAbilitySelSubA_OnKeyDown_touch_globals_helper(void)
 {
-uint8_t val = (XI_GLOBAL(uint8_t, 0x1066716Eu));
+    uint8_t val = *((uint8_t *)((unsigned char *)&g_1066716c.f_0_4 + 2));
     return (val == 0) ? 1u : 0u;
     return 0u;
 }

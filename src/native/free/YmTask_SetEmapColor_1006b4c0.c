@@ -3,9 +3,9 @@
 #include "YmTask_SetEmapColor_1006b4c0.h"
 #include "MoDX_Nop_10069e90.h"
 
-void YmTask_SetEmapColor(uint32_t *param_1, void *out_ecx, void *out_edx)
+void YmTask_SetEmapColor(uintptr_t *param_1, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    if ((*param_1) == 6)
+    if (*param_1 == 6)
     {
         (MoDX_Nop(), 0u);
     }
@@ -13,4 +13,4 @@ void YmTask_SetEmapColor(uint32_t *param_1, void *out_ecx, void *out_edx)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmTask_SetEmapColor(a0, a1, a2) YmTask_SetEmapColor((uint32_t *)(uintptr_t)(a0), (void *)(uintptr_t)(a1), (void *)(uintptr_t)(a2))
+#define YmTask_SetEmapColor(a0, a1, a2) YmTask_SetEmapColor((uintptr_t *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

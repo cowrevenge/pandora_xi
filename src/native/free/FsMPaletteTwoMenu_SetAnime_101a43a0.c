@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "FsMPaletteTwoMenu_SetAnime_101a43a0.h"
 
-void FsMPaletteTwoMenu_SetAnime(struct o_101a43a0_0 *param_1)
+void FsMPaletteTwoMenu_SetAnime(struct o_101a3cf0_0 *param_1)
 {
     param_1->f_29 = (uint8_t)1;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsMPaletteTwoMenu_SetAnime(a0) FsMPaletteTwoMenu_SetAnime((struct o_101a43a0_0 *)(uintptr_t)(a0))
+#define FsMPaletteTwoMenu_SetAnime(a0) FsMPaletteTwoMenu_SetAnime((struct o_101a3cf0_0 *)(uintptr_t)(a0))

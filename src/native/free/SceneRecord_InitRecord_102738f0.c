@@ -1,17 +1,20 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102738f0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102738f0 */
+#define XI_TYPED
 #include "SceneRecord_InitRecord_102738f0.h"
 
-void SceneRecord_InitRecord(uint32_t arg1)
+void SceneRecord_InitRecord(struct o_102514e0_0 *arg1)
 {
-xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(1u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (4), (uint32_t)(0xffffffffu));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (8), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (12), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (16), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (20), (uint32_t)(0xffffffffu));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (24), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (28), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (32), (uint32_t)(0u));
+    arg1->f_0 = 1u;
+    arg1->f_4 = 0xffffffffu;
+    arg1->f_8 = 0u;
+    arg1->f_c = 0u;
+    arg1->f_10 = 0u;
+    arg1->f_14 = 0xffffffffu;
+    arg1->f_18 = 0u;
+    arg1->f_1c = 0u;
+    arg1->f_20 = 0u;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define SceneRecord_InitRecord(a0) SceneRecord_InitRecord((struct o_102514e0_0 *)(uintptr_t)(a0))

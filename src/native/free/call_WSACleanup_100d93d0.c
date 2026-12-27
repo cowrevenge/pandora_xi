@@ -1,18 +1,22 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100d93d0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100d93d0 */
+#define XI_TYPED
 #include "call_WSACleanup_100d93d0.h"
 
-uint32_t call_WSACleanup(uint32_t pnx_entry)
+uintptr_t call_WSACleanup(uint32_t pnx_entry)
 {
-;
     switch (pnx_entry)
     {
-    case 0x100d93d6u:  goto E_100d93d6;
-    default: break;
+        case 1:
+            goto E_100d93d6;
+        default:
+            break;
     }
-E_100d93d0:
-    pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032947cu)), 0x10u, 0u, 0u, 0u, 0u);   /* ws2_32.dll!WSACleanup */
-E_100d93d6:
+E_100d93d0:;
+    XI_CALL((uintptr_t)g_1032947c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
+E_100d93d6:;
     return 0u;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define call_WSACleanup(a0) ((uint32_t)(uintptr_t)call_WSACleanup(((a0) == 0x100d93d6u ? 1u : 0u)))

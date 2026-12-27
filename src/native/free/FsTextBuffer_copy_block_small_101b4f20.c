@@ -1,54 +1,46 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101b4f20.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101b4f20 */
+#define XI_TYPED
 #include "FsTextBuffer_copy_block_small_101b4f20.h"
 
-uint32_t FsTextBuffer_copy_block_small(unsigned char *self, uint32_t dest, uint32_t count_arg, uint32_t edi, uint32_t esi, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+uint32_t FsTextBuffer_copy_block_small(struct o_101b4f20_0 *self, struct o_10003710_v50 *dest, uint32_t count_arg, uint32_t edi, uint32_t esi, uint32_t in_edi, uint32_t in_esi, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t src = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-const uint32_t count = xi_ld32(self + (452));
-
-    if ((int32_t)count_arg < (int32_t)count)
+    uint32_t l_8;
+    uint32_t l_4;
+    uintptr_t src = 0u;
+    uint32_t count = self->f_1c4;
+    if (((int32_t)count_arg) < ((int32_t)count))
     {
         *out_edx = count_arg;
         return 0u;
     }
-
-    /* Preserve the original's observable stack effects for the saved esi/edi slots.
-       These are below the returned esp, but the original may read them if the
-       copy aliases this stack area. */
-    const unsigned char *saved_edi_addr = pnx_sp0 + (-8);
-    const unsigned char *saved_esi_addr = pnx_sp0 + (-4);
-    xi_st32(pnx_sp0 + (-4), (uint32_t)(in_esi));
-    xi_st32(pnx_sp0 + (-8), (uint32_t)(in_edi));
-
-    src = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)));
-    uint32_t dst = dest;
-
+    uint32_t *saved_edi_addr = &l_8;
+    uint32_t *saved_esi_addr = &l_4;
+    l_4 = in_esi;
+    l_8 = in_edi;
+    src = (uintptr_t)self;
+    uintptr_t dst = (uintptr_t)dest;
     uint32_t n = count >> 2;
     while (n != 0u)
     {
-        xi_st32(XI_PTR(unsigned char *, dst) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, src) + (0))));
-        src += 4u;
-        dst += 4u;
+        *((uint32_t *)dst) = *((uint32_t *)src);
+        src = (uint32_t)src + (4u);
+        dst = (uint32_t)dst + (4u);
         --n;
     }
-
     n = count & 3u;
     while (n != 0u)
     {
-        xi_st8(XI_PTR(unsigned char *, dst) + (0), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, src) + (0))));
-        src += 1u;
-        dst += 1u;
+        *((uint8_t *)dst) = (uint8_t)(*((uint8_t *)src));
+        src = (uint32_t)src + (1u);
+        dst = (uint32_t)dst + (1u);
         --n;
     }
-
-    /* The original pops edi/esi from the stack slots it pushed.  If the copy
-       modified those slots, the popped values are observable in edi/esi. */
-    *out_edi = xi_ld32(pnx_sp0 + (-8));
-    *out_esi = xi_ld32(pnx_sp0 + (-4));
-
+    *out_edi = l_8;
+    *out_esi = l_4;
     *out_edx = count;
-    return xi_ld32(self + (452));
+    return self->f_1c4;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsTextBuffer_copy_block_small(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) FsTextBuffer_copy_block_small((struct o_101b4f20_0 *)(uintptr_t)(a0), (struct o_10003710_v50 *)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))

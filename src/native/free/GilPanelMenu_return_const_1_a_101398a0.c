@@ -1,15 +1,13 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101398a0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101398a0 */
+#define XI_TYPED
 #include "GilPanelMenu_return_const_1_a_101398a0.h"
 
-void GilPanelMenu_return_const_1_a(uint32_t *out_eax)
+void GilPanelMenu_return_const_1_a(uintptr_t *out_eax)
 {
-*out_eax = 1u;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *out_eax = (uint32_t)(1); return;
-/* COW_LIFTED END */
+    *out_eax = 1u;
+    *out_eax = 1;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define GilPanelMenu_return_const_1_a(a0) GilPanelMenu_return_const_1_a((uintptr_t *)(uintptr_t)(a0))

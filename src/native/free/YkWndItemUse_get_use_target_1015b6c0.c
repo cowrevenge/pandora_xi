@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "YkWndItemUse_get_use_target_1015b6c0.h"
 
-uintptr_t YkWndItemUse_get_use_target(struct o_1015b6c0_0 *self)
+uint32_t YkWndItemUse_get_use_target(struct o_1015b6c0_0 *self)
 {
     uintptr_t eax;
     uint32_t *ecx;
@@ -30,8 +30,8 @@ uintptr_t YkWndItemUse_get_use_target(struct o_1015b6c0_0 *self)
     return ((*ecx) >> 0xau) & 1u;
 L_1015b6ec:;
     return (uint32_t)eax & 0xffffff00u;
-    return eax;
+    return (uint32_t)eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndItemUse_get_use_target(a0) ((uint32_t)(uintptr_t)YkWndItemUse_get_use_target((struct o_1015b6c0_0 *)(uintptr_t)(a0)))
+#define YkWndItemUse_get_use_target(a0) YkWndItemUse_get_use_target((struct o_1015b6c0_0 *)(uintptr_t)(a0))

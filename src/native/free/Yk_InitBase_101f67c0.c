@@ -1,45 +1,45 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101f67c0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101f67c0 */
+#define XI_TYPED
 #include "Yk_InitBase_101f67c0.h"
 #include "NetCellFont_ClearWords_10126320.h"
 
-uint32_t Yk_InitBase(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uintptr_t Yk_InitBase(struct o_101f67c0_0 *self, uint32_t arg1, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t t1;
+    uintptr_t t1;
     uint32_t t2;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (NetCellFont_ClearWords((uint32_t *)(uintptr_t)(uintptr_t)(self + 4u)), 0u);
+    (NetCellFont_ClearWords((struct o_10126320_0 *)(&self->p_4)), 0u);
     t1 = (*out_ecx);
-    t2 = (*out_edx);
-    xi_st8(self + (12), (uint8_t)(1u));
-    xi_st8(self + (71), (uint8_t)(1u));
-    xi_st32(self + (8), (uint32_t)(0u));
-    xi_st16(self + (20), (uint16_t)(0u));
-    xi_st32(self + (52), (uint32_t)(0u));
-    xi_st16(self + (24), (uint16_t)((uint16_t)(uint32_t)(int8_t)arg1));
-    xi_st16(self + (30), (uint16_t)(0u));
-    xi_st16(self + (32), (uint16_t)(0u));
-    xi_st32(self + (56), (uint32_t)(0u));
-    xi_st32(self + (60), (uint32_t)(0u));
-    xi_st32(self + (64), (uint32_t)(0u));
-    xi_st16(self + (22), (uint16_t)(0u));
-    xi_st32(self + (48), (uint32_t)(0u));
-    xi_st32(self + (76), (uint32_t)(0u));
-    xi_st8(self + (70), (uint8_t)(0u));
-    xi_st16(self + (26), (uint16_t)(0u));
-    xi_st16(self + (28), (uint16_t)(0u));
-    xi_st8(self + (46), (uint8_t)(0u));
-    xi_st16(self + (14), (uint16_t)(0xffffu));
-    xi_st32(self + (0), (uint32_t)(0x1033a730u));
-    xi_st16(self + (38), (uint16_t)(0x12u));
-    xi_st8(self + (72), (uint8_t)(0xffu));
-    xi_st8(self + (44), (uint8_t)(3u));
-    xi_st8(self + (45), (uint8_t)(4u));
-    xi_st8(self + (47), (uint8_t)(4u));
+    t2 = (uint32_t)(*out_edx);
+    self->f_c = (uint8_t)1u;
+    self->f_47 = (uint8_t)1u;
+    self->f_8 = 0u;
+    self->f_14 = (uint16_t)0u;
+    self->f_34 = 0u;
+    self->f_18 = (uint16_t)((uint16_t)((uint32_t)((int8_t)arg1)));
+    self->f_1e = (uint16_t)0u;
+    self->f_20 = (uint16_t)0u;
+    self->f_38 = 0u;
+    self->f_3c = 0u;
+    self->f_40 = 0u;
+    self->f_16 = (uint16_t)0u;
+    self->f_30 = 0u;
+    self->f_4c = 0u;
+    self->f_46 = (uint8_t)0u;
+    self->f_1a = (uint16_t)0u;
+    self->f_1c = (uint16_t)0u;
+    self->f_2e = (uint8_t)0u;
+    self->f_e = (uint16_t)0xffffu;
+    self->f_0 = (uintptr_t)c_1033a730;
+    self->f_26 = (uint16_t)0x12u;
+    self->f_48 = (uint8_t)0xffu;
+    self->f_2c = (uint8_t)3u;
+    self->f_2d = (uint8_t)4u;
+    self->f_2f = (uint8_t)4u;
     *out_edx = 0xffffffffu;
-    return (uint32_t)(uintptr_t)(self);
+    return (uintptr_t)self;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define Yk_InitBase(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)Yk_InitBase((struct o_101f67c0_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

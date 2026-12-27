@@ -1,21 +1,16 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102600e0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102600e0 */
+#define XI_TYPED
 #include "CBaseVideoRenderer_OnDirectRender_102600e0.h"
 #include "CBaseVideoRenderer_ThrottleWait_102600b0.h"
 
-void CBaseVideoRenderer_OnDirectRender(uint32_t *param_1, uint32_t in_eax, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+void CBaseVideoRenderer_OnDirectRender(struct o_102600e0_0 *param_1, struct o_102600e0_1 *in_eax, struct o_102600e0_2 *in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *(uint32_t *)((char *)(param_1) + 244u) = (uint32_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 248u) = (uint32_t)(5000000);
-;
-      pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, in_eax) + (180))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 336u)))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 340u)))));
-      (CBaseVideoRenderer_ThrottleWait(XI_CAST(unsigned char *, in_esi), (pnx_esp - 0x4u)), 0u);
-      return;
-/* COW_LIFTED END */
+    param_1->f_f4 = 0;
+    param_1->f_f8 = 5000000;
+    XI_CALL((uintptr_t)in_eax->f_b4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)param_1->f_150, (uintptr_t)param_1->f_154);
+    (CBaseVideoRenderer_ThrottleWait((struct o_102600b0_0 *)in_esi), 0u);
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CBaseVideoRenderer_OnDirectRender(a0, a1, a2, a3, a4, a5) CBaseVideoRenderer_OnDirectRender((struct o_102600e0_0 *)(uintptr_t)(a0), (struct o_102600e0_1 *)(uintptr_t)(a1), (struct o_102600e0_2 *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

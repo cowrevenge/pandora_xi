@@ -2,20 +2,20 @@
 #define XI_TYPED
 #include "DmsgText_FindNextTyped9_1025a8b0.h"
 
-void DmsgText_FindNextTyped9(struct o_1025a8b0_0 *param_1, struct o_1025a8b0_0 **out_eax)
+void DmsgText_FindNextTyped9(uintptr_t param_1, uintptr_t *out_eax)
 {
     if (param_1 != 0)
     {
         while (1)
         {
-            param_1 = param_1->f_4;
-            if (param_1 == 0)
+            param_1 = (uintptr_t)((struct o_10259170_0 *)param_1)->f_4;
+            if (((struct o_10259170_v2 *)param_1) == 0)
             {
                 break;
             }
-            if ((param_1->f_8 != 0) && (param_1->f_8 != 9))
+            if ((((struct o_10259170_v2 *)param_1)->f_8 != 0) && (((struct o_10259170_v2 *)param_1)->f_8 != 9))
             {
-                *out_eax = param_1;
+                *out_eax = (uintptr_t)((struct o_10259170_v2 *)param_1);
                 return;
             }
         }
@@ -25,4 +25,4 @@ void DmsgText_FindNextTyped9(struct o_1025a8b0_0 *param_1, struct o_1025a8b0_0 *
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define DmsgText_FindNextTyped9(a0, a1) DmsgText_FindNextTyped9((struct o_1025a8b0_0 *)(uintptr_t)(a0), (struct o_1025a8b0_0 **)(uintptr_t)(a1))
+#define DmsgText_FindNextTyped9(a0, a1) DmsgText_FindNextTyped9((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

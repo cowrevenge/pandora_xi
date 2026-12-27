@@ -1,52 +1,76 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1003de10.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1003de10 */
+#define XI_TYPED
 #include "Sky_bit_math_small_1003de10.h"
 
-uint32_t Sky_bit_math_small(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t *out_edx)
+uintptr_t Sky_bit_math_small(uint32_t pnx_entry, struct o_10003710_v50 *self, uint32_t arg1, uintptr_t in_eax, uintptr_t *out_edx)
 {
-uint32_t eax;
+    uintptr_t eax;
     uint32_t edx;
-    ;
     switch (pnx_entry)
     {
-    case 0x1003de16u: eax = in_eax; edx = (*out_edx); goto E_1003de16;
-    case 0x1003de1cu: eax = in_eax; edx = (*out_edx); goto E_1003de1c;
-    case 0x1003de29u: eax = in_eax; edx = (*out_edx); goto E_1003de29;
-    case 0x1003de35u: eax = in_eax; edx = (*out_edx); goto E_1003de35;
-    case 0x1003de38u: eax = in_eax; edx = (*out_edx); goto E_1003de38;
-    case 0x1003de3au: eax = in_eax; edx = (*out_edx); goto E_1003de3a;
-    default: break;
+        case 1:
+            eax = in_eax;
+            edx = (uint32_t)(*out_edx);
+            goto E_1003de16;
+        case 2:
+            eax = in_eax;
+            edx = (uint32_t)(*out_edx);
+            goto E_1003de1c;
+        case 3:
+            eax = in_eax;
+            edx = (uint32_t)(*out_edx);
+            goto E_1003de29;
+        case 4:
+            eax = in_eax;
+            edx = (uint32_t)(*out_edx);
+            goto E_1003de35;
+        case 5:
+            eax = in_eax;
+            edx = (uint32_t)(*out_edx);
+            goto E_1003de38;
+        case 6:
+            eax = in_eax;
+            edx = (uint32_t)(*out_edx);
+            goto E_1003de3a;
+        default:
+            break;
     }
-E_1003de10:
-    eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
-L_1003de16: ;
-E_1003de16:
-    if ((uint8_t)xi_ld32(XI_PTR(unsigned char *, eax) + (0)) == 0u)
+E_1003de10:;
+    eax = (uintptr_t)self;
+L_1003de16:;
+E_1003de16:;
+    if (((uint8_t)(*((uint32_t *)eax))) == 0u)
     {
-        edx = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
+        edx = *((uint32_t *)eax);
         goto L_1003de38;
     }
-    edx = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
-E_1003de1c:
-    if (eax + (edx >> 8u & 0x1fu) * 4u == 0u)
+    edx = *((uint32_t *)eax);
+E_1003de1c:;
+    if (((uint32_t)eax + (((edx >> 8u) & 0x1fu) * 4u)) == 0u)
     {
-        eax = eax + (edx >> 8u & 0x1fu) * 4u;
-        edx = edx >> 8u & 0x1fu;
+        eax = (uint32_t)eax + (((edx >> 8u) & 0x1fu) * 4u);
+        edx = (edx >> 8u) & 0x1fu;
         goto L_1003de3a;
     }
-    eax = eax + (edx >> 8u & 0x1fu) * 4u;
-E_1003de29:
-    if ((uint8_t)xi_ld32(XI_PTR(unsigned char *, eax) + (0)) != arg1) goto L_1003de16;
-    edx = (uint8_t)xi_ld32(XI_PTR(unsigned char *, eax) + (0));
-E_1003de35:
+    eax = (uint32_t)eax + (((edx >> 8u) & 0x1fu) * 4u);
+E_1003de29:;
+    if (((uint8_t)(*((uint32_t *)eax))) != arg1)
+    {
+        goto L_1003de16;
+    }
+    edx = (uint8_t)(*((uint32_t *)eax));
+E_1003de35:;
     *out_edx = edx;
     return eax;
-L_1003de38: ;
-E_1003de38:
+L_1003de38:;
+E_1003de38:;
     eax = 0u;
-L_1003de3a: ;
-E_1003de3a:
+L_1003de3a:;
+E_1003de3a:;
     *out_edx = edx;
     return eax;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define Sky_bit_math_small(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)Sky_bit_math_small(((a0) == 0x1003de16u ? 1u : (a0) == 0x1003de1cu ? 2u : (a0) == 0x1003de29u ? 3u : (a0) == 0x1003de35u ? 4u : (a0) == 0x1003de38u ? 5u : (a0) == 0x1003de3au ? 6u : 0u), (struct o_10003710_v50 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

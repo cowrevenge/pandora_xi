@@ -1,24 +1,28 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100d7ea0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100d7ea0 */
+#define XI_TYPED
 #include "NetCellFont_do_md5_init_second_copy_wrapper_100d7ea0.h"
-#include "NetCellFont_do_md5_init_second_copy_100d7ed0.h"
 
-void NetCellFont_do_md5_init_second_copy_wrapper(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df, uint32_t pnx_sp0_src)
+/* not converted yet: NetCellFont_do_md5_init_second_copy */
+#ifdef XI_JUDGE32
+#include "NetCellFont_do_md5_init_second_copy_100d7ed0.h"
+#define NetCellFont_do_md5_init_second_copy(a0, a1, a2, a3, a4, a5, a6, a7, a9, a10) (NetCellFont_do_md5_init_second_copy)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10))
+#else
+extern void NetCellFont_do_md5_init_second_copy(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+#endif
+void NetCellFont_do_md5_init_second_copy_wrapper(uint32_t arg1, uintptr_t arg2, struct o_10003710_v50 *arg3, uint32_t in_df)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-unsigned af;
-    unsigned cf;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_edx = 0u;
+    uint32_t af;
+    uint32_t cf;
     uint32_t eax;
     uint32_t ecx;
-    uint32_t edi;
-    unsigned of;
-    unsigned pf;
-    unsigned sf;
+    uintptr_t edi;
+    uint32_t of;
+    uint32_t pf;
+    uint32_t sf;
     uint32_t t1;
-    unsigned zf;
+    uint32_t zf;
     edi = arg2;
     eax = 0u;
     ecx = 0xffffffffu;
@@ -28,9 +32,30 @@ unsigned af;
     zf = 1u;
     sf = 0u;
     of = 0u;
-    while (ecx) { { uint8_t a = (uint8_t)eax, b = xi_ld8(XI_PTR(unsigned char *, edi) + (0)), r = (uint8_t)(a - b); cf = a < b; of = ((a ^ b) & (a ^ r)) >> 7 & 1u; af = ((a ^ b ^ r) >> 4) & 1u; zf = r == 0; sf = (r >> 7) & 1u; pf = PARITY(r); } edi += (in_df ? (uint32_t)-1 : 1u); ecx--; if (zf) break; }
-    t1 = ~ecx - 1u;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (NetCellFont_do_md5_init_second_copy(arg1, arg2, arg3, t1, in_df, 0u, edi, 0u, (pnx_esp - 0x14u), &pnx_callee_eax, &pnx_callee_edx), pnx_callee_eax);
+    while (ecx)
+    {
+        {
+            uint8_t a = (uint8_t)eax;
+            uint8_t b = *((uint8_t *)edi);
+            uint8_t r = (uint8_t)(a - b);
+            cf = a < b;
+            of = (((a ^ b) & (a ^ r)) >> 7) & 1u;
+            af = (((a ^ b) ^ r) >> 4) & 1u;
+            zf = r == 0;
+            sf = (r >> 7) & 1u;
+            pf = PARITY(r);
+        }
+        edi = (uint32_t)edi + (in_df ? (-1) : 1u);
+        ecx--;
+        if (zf)
+        {
+            break;
+        }
+    }
+    t1 = (~ecx) - 1u;
+    (NetCellFont_do_md5_init_second_copy(arg1, arg2, (uintptr_t)arg3, t1, in_df, 0u, edi, 0u, &pnx_callee_eax, &pnx_callee_edx), pnx_callee_eax);
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define NetCellFont_do_md5_init_second_copy_wrapper(a0, a1, a2, a3, a4) NetCellFont_do_md5_init_second_copy_wrapper((a0), (uintptr_t)(uintptr_t)(a1), (struct o_10003710_v50 *)(uintptr_t)(a2), (a3))

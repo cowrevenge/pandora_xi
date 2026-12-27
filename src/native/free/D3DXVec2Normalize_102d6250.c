@@ -1,8 +1,13 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102d6250.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102d6250 */
+#define XI_TYPED
 #include "D3DXVec2Normalize_102d6250.h"
 
-void D3DXVec2Normalize(unsigned char *self, uint32_t in_eax, uint32_t in_edx)
+void D3DXVec2Normalize(void *self, uint32_t in_eax, uint32_t in_edx)
 {
-pnx_gcall((uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x103cc4c8u))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(in_eax), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(in_edx)); return; return;
+    XI_CALL((uintptr_t)g_103cc4c8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)in_eax, (uintptr_t)self, (uintptr_t)in_edx);
+    return;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define D3DXVec2Normalize(a0, a1, a2) D3DXVec2Normalize((void *)(uintptr_t)(a0), (a1), (a2))

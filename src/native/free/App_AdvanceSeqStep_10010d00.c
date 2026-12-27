@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "App_AdvanceSeqStep_10010d00.h"
 
-void App_AdvanceSeqStep(struct o_10010d00_0 *param_1)
+void App_AdvanceSeqStep(struct o_10010ce0_0 *param_1)
 {
     param_1->f_4 = (uint16_t)((uint32_t)(param_1->f_4 + 1));
     param_1->f_6 = (uint16_t)0;
@@ -10,4 +10,4 @@ void App_AdvanceSeqStep(struct o_10010d00_0 *param_1)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define App_AdvanceSeqStep(a0) App_AdvanceSeqStep((struct o_10010d00_0 *)(uintptr_t)(a0))
+#define App_AdvanceSeqStep(a0) App_AdvanceSeqStep((struct o_10010ce0_0 *)(uintptr_t)(a0))

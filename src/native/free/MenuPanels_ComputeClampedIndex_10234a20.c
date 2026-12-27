@@ -1,13 +1,17 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10234a20.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10234a20 */
+#define XI_TYPED
 #include "MenuPanels_ComputeClampedIndex_10234a20.h"
-#include "free_ftol_10311c6c_10311c6c.h"
 
-uint32_t MenuPanels_ComputeClampedIndex(unsigned char *self, uint32_t arg1, uint32_t pnx_sp0_src, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: free_ftol_10311c6c */
+#ifdef XI_JUDGE32
+#include "free_ftol_10311c6c_10311c6c.h"
+#define free_ftol_10311c6c(a0, a1, a2, a3) ((uintptr_t)(uint32_t)(free_ftol_10311c6c)((a0), (a1), (a2), (uint32_t *)(uintptr_t)(a3)))
+#else
+extern uintptr_t free_ftol_10311c6c(double *, unsigned *, uint32_t, uintptr_t *);
+#endif
+uint32_t MenuPanels_ComputeClampedIndex(struct o_10234a20_0 *self, uint32_t arg1, uint32_t arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-double d5;
+    double d5;
     uint32_t eax;
     uint32_t ecx;
     uint32_t edi;
@@ -17,17 +21,16 @@ double d5;
     uint32_t t3;
     uint32_t t4;
     uint32_t t6;
-    t1 = (uint32_t)(int16_t)arg_0x8;
-    arg_0x8 = (uint32_t)(t1);
-    t2 = xi_ld32(self + (16));
-    t3 = xi_ld32(self + (8)) - 8u;
+    t1 = (uint32_t)((int16_t)arg_0x8);
+    arg_0x8 = t1;
+    t2 = self->f_10;
+    t3 = self->f_8 - 8u;
     t4 = arg_0x8;
-    arg_0x8 = (uint32_t)(t3);
-    d5 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)t4 / xi_fr(pnx_fcw, (double)(int32_t)arg_0x8 / (double)(int32_t)t2)) + (double)(int32_t)arg1);
+    arg_0x8 = t3;
+    d5 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((int32_t)t4)) / xi_fr(pnx_fcw, ((double)((int32_t)arg_0x8)) / ((double)((int32_t)t2)))) + ((double)((int32_t)arg1)));
     xi_fpush(pnx_st, pnx_top, d5);
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t6 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
-    if ((int32_t)t6 >= 0)
+    t6 = ((uint32_t)free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx));
+    if (((int32_t)t6) >= 0)
     {
         eax = t6;
         edi = t2;
@@ -39,15 +42,21 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         loc_4 = t2;
         eax = 0u;
     }
-    if ((int32_t)eax > (int32_t)(edi - xi_ld32(self + (12))))
+    if (((int32_t)eax) > ((int32_t)(edi - self->f_c)))
     {
-        ecx = edi - xi_ld32(self + (12));
+        ecx = edi - self->f_c;
         eax = ecx;
     }
-    if (xi_ld32(self + (20)) != eax) goto L_10234a76;
+    if (self->f_14 != eax)
+    {
+        goto L_10234a76;
+    }
     return eax & 0xffffff00u;
-L_10234a76: ;
-    xi_st32(self + (20), (uint32_t)(eax));
+L_10234a76:;
+    self->f_14 = eax;
     return (eax & 0xffffff00u) | 1u;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define MenuPanels_ComputeClampedIndex(a0, a1, a2, a3, a4, a5, a6, a7, a8) MenuPanels_ComputeClampedIndex((struct o_10234a20_0 *)(uintptr_t)(a0), (a1), (a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))

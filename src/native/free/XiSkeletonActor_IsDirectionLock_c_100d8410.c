@@ -1,34 +1,34 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100d8410.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100d8410 */
+#define XI_TYPED
 #include "XiSkeletonActor_IsDirectionLock_c_100d8410.h"
 #include "XiSkeletonActor_IsDirectionLock_c_inner_step_100d8450.h"
 
-uint32_t XiSkeletonActor_IsDirectionLock_c(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uintptr_t XiSkeletonActor_IsDirectionLock_c(void *self, struct o_100d8410_1 *arg1, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t t1;
-    uint32_t t2;
+    uint32_t t1;
+    uintptr_t t2;
     uint32_t t3;
     uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
+    uintptr_t t5;
+    void *t6;
     uint32_t t7;
-    if (arg1 != 0u)
+    if (arg1 != 0)
     {
-        t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (1128));
+        t1 = arg1->f_468;
         *out_eax = t1;
         *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (uint32_t)(uintptr_t)(pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x103291ccu))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(t1)));
-        t3 = (*out_edx);
-        t4 = xi_ld32(XI_PTR(unsigned char *, arg1) + (1132));
+        t2 = XI_CALL((uintptr_t)g_103291cc, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)t1);
+        t3 = (uint32_t)(*out_edx);
+        t4 = arg1->f_46c;
         *out_edx = t3;
-        t5 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x103291c8u))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t4), (uint32_t)(uintptr_t)(t4), 0x32u);
-        t6 = (*out_ecx);
-        t7 = (*out_edx);
-        (XiSkeletonActor_IsDirectionLock_c_inner_step(XI_CAST(unsigned char *, t6), arg1, t7, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+        t5 = XI_CALL((uintptr_t)g_103291c8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)t4, (uintptr_t)t4, (uintptr_t)0x32u);
+        t6 = ((void *)(*out_ecx));
+        t7 = (uint32_t)(*out_edx);
+        (XiSkeletonActor_IsDirectionLock_c_inner_step(t6, (struct o_100d8450_1 *)arg1, t7, out_eax, out_ecx, out_edx), 0u);
     }
     return 0u;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiSkeletonActor_IsDirectionLock_c(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)XiSkeletonActor_IsDirectionLock_c((void *)(uintptr_t)(a0), (struct o_100d8410_1 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

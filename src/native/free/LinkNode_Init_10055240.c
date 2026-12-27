@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "LinkNode_Init_10055240.h"
 
-void LinkNode_Init(struct o_10055240_0 *param_1, uint32_t *out_eax, uint32_t *out_ecx)
+void LinkNode_Init(struct o_10055240_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
-    *out_eax = *out_ecx;
+    *out_eax = (uint32_t)(*out_ecx);
     *out_ecx = 0u;
     param_1->f_14 = 0;
     param_1->f_10 = 0;
@@ -13,4 +13,4 @@ void LinkNode_Init(struct o_10055240_0 *param_1, uint32_t *out_eax, uint32_t *ou
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define LinkNode_Init(a0, a1, a2) LinkNode_Init((struct o_10055240_0 *)(uintptr_t)(a0), (a1), (a2))
+#define LinkNode_Init(a0, a1, a2) LinkNode_Init((struct o_10055240_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "SkyDome_AddBytes_1003e1d0.h"
 
-void SkyDome_AddBytes(struct o_1003e1d0_0 *self, struct o_1003e1d0_1 *arg1)
+void SkyDome_AddBytes(struct o_1003df90_0 *self, struct o_1003df90_0 *arg1)
 {
     uint32_t t1;
     uint32_t t2;
@@ -22,4 +22,4 @@ void SkyDome_AddBytes(struct o_1003e1d0_0 *self, struct o_1003e1d0_1 *arg1)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SkyDome_AddBytes(a0, a1) SkyDome_AddBytes((struct o_1003e1d0_0 *)(uintptr_t)(a0), (struct o_1003e1d0_1 *)(uintptr_t)(a1))
+#define SkyDome_AddBytes(a0, a1) SkyDome_AddBytes((struct o_1003df90_0 *)(uintptr_t)(a0), (struct o_1003df90_0 *)(uintptr_t)(a1))

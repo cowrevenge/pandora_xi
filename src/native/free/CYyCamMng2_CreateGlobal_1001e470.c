@@ -1,53 +1,51 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1001e470.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1001e470 */
+#define XI_TYPED
 #include "CYyCamMng2_CreateGlobal_1001e470.h"
 #include "CYyCamMng2_SetDefaultDistances_1001e590.h"
 #include "Mem_AllocDefault_1002c890.h"
 #include "YmCameraManager_YmCameraManager_ctor_1001e600.h"
 #include "camera_manager_set_camera_10015100.h"
 
-void CYyCamMng2_CreateGlobal(uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void CYyCamMng2_CreateGlobal(uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t edx;
-    uint32_t t1;
+    uintptr_t pnx_callee_esi = 0u;
+    struct o_1001e470_t3 *eax;
+    uintptr_t edx;
+    struct o_1001e470_t3 *t1;
     uint32_t t2;
-    uint32_t t3;
+    struct o_1001e470_t3 *t3;
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
-    uint32_t t7;
+    uintptr_t t7;
     *out_edx = in_edx;
-    t1 = Mem_AllocDefault(0x118u, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
-    t2 = (*out_edx);
-    if (t1 == 0u)
+    t1 = ((struct o_1001e470_t3 *)Mem_AllocDefault(0x118u, edx, out_ecx, out_edx));
+    t2 = (uint32_t)(*out_edx);
+    if (t1 == 0)
     {
         edx = t2;
-        eax = 0u;
+        eax = 0;
     }
     else
     {
         eax = t1;
         edx = t2;
-        *out_eax = eax;
-        *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t3 = (YmCameraManager_YmCameraManager_ctor(eax, (pnx_esp - 0x4u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
-        t4 = (*out_edx);
+        *out_eax = (uintptr_t)eax;
+        *out_edx = (uint32_t)edx;
+        t3 = (YmCameraManager_YmCameraManager_ctor((struct o_1001e600_0 *)eax, out_eax, out_ecx, out_edx, &pnx_callee_esi), ((struct o_1001e470_t3 *)(*out_eax)));
+        t4 = (uint32_t)(*out_edx);
         eax = t3;
         edx = t4;
     }
-    XI_GLOBAL(uint32_t, 0x10456d6cu) = (uint32_t)(eax);
-;
-    *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x0u;
-    (CYyCamMng2_SetDefaultDistances(eax, eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
-    t5 = (*out_ecx);
-    t6 = (*out_edx);
-    t7 = (XI_GLOBAL(uint32_t, 0x10456d6cu));
-    (camera_manager_set_camera(t7, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    g_10456d6c = (uintptr_t)eax;
+    *out_edx = (uint32_t)edx;
+    (CYyCamMng2_SetDefaultDistances((struct o_1001e590_0 *)eax, (uintptr_t)eax, out_ecx, out_edx, &pnx_callee_esi), 0u);
+    t5 = (uint32_t)(*out_ecx);
+    t6 = (uint32_t)(*out_edx);
+    t7 = g_10456d6c;
+    (camera_manager_set_camera((struct x_YmCameraManager *)t7, out_eax, out_ecx, out_edx), (*out_eax));
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CYyCamMng2_CreateGlobal(a0, a1, a2, a3, a4) CYyCamMng2_CreateGlobal((a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

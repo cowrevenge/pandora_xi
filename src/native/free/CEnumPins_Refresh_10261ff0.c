@@ -1,18 +1,18 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10261ff0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10261ff0 */
+#define XI_TYPED
 #include "CEnumPins_Refresh_10261ff0.h"
 
-void CEnumPins_Refresh(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void CEnumPins_Refresh(struct o_10261ff0_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t uVar1;
-    uVar1 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, (*out_eax)) + (20))), 0x10u, 0u, 0u, 0u, 0u);
-      xi_st32(XI_PTR(unsigned char *, param_1) + (16), (uint32_t)(uVar1));
-      uVar1 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (12))) + (0))) + (24))), 0x10u, 0u, 0u, 0u, 0u);
-      xi_st32(XI_PTR(unsigned char *, param_1) + (8), (uint32_t)(uVar1));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (4), (uint32_t)(0));
-      *out_eax = (uint32_t)(0); return;
-/* COW_LIFTED END */
+    uintptr_t uVar1;
+    uVar1 = XI_CALL((uintptr_t)((struct o_10261ff0_1 *)(*out_eax))->f_14, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
+    param_1->f_10 = uVar1;
+    uVar1 = XI_CALL((uintptr_t)(*param_1->f_c)->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
+    param_1->f_8 = uVar1;
+    param_1->f_4 = 0;
+    *out_eax = 0;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CEnumPins_Refresh(a0, a1, a2, a3) CEnumPins_Refresh((struct o_10261ff0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

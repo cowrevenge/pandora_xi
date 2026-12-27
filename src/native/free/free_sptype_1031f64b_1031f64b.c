@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "free_sptype_1031f64b_1031f64b.h"
 
-uint32_t free_sptype_1031f64b(uint32_t arg1, uint32_t arg2, uint32_t arg_0xa, uint32_t *out_edx)
+uint32_t free_sptype_1031f64b(uint32_t arg1, uint32_t arg2, uint32_t arg_0xa, uintptr_t *out_edx)
 {
     uint32_t ecx;
     uint32_t loc_8;
@@ -60,4 +60,4 @@ L_1031f6a1:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define free_sptype_1031f64b(a0, a1, a2, a3, a4) free_sptype_1031f64b((a0), (a1), (a3), (a4))
+#define free_sptype_1031f64b(a0, a1, a2, a3, a4) free_sptype_1031f64b((a0), (a1), (a3), (uintptr_t *)(uintptr_t)(a4))

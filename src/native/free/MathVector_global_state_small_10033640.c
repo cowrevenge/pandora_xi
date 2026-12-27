@@ -3,11 +3,11 @@
 #include "MathVector_global_state_small_10033640.h"
 #include "MathVector_Nop_100279a0.h"
 
-uint32_t MathVector_global_state_small(uint32_t in_eax, void *out_ecx, void *out_edx)
+uint32_t MathVector_global_state_small(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    if ((g_1045b778.f_0_4 & 1) == 0)
+    if ((g_1045b778 & 1) == 0)
     {
-        g_1045b778.f_0_4 = (uint32_t)(g_1045b778.f_0_4 | 1);
+        g_1045b778 = (uint32_t)(g_1045b778 | 1);
         return (MathVector_Nop(), 0u);
         return 1;
     }
@@ -17,4 +17,4 @@ uint32_t MathVector_global_state_small(uint32_t in_eax, void *out_ecx, void *out
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define MathVector_global_state_small(a0, a1, a2) MathVector_global_state_small((a0), (void *)(uintptr_t)(a1), (void *)(uintptr_t)(a2))
+#define MathVector_global_state_small(a0, a1, a2) MathVector_global_state_small((a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

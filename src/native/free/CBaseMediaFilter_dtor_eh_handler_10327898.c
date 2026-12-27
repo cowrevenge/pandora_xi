@@ -1,12 +1,16 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10327898.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10327898 */
+#define XI_TYPED
 #include "CBaseMediaFilter_dtor_eh_handler_10327898.h"
 #include "free_CxxFrameHandler_10316337_10316337.h"
 
-void CBaseMediaFilter_dtor_eh_handler(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10)
+void CBaseMediaFilter_dtor_eh_handler(void *self, uintptr_t in_edx, uintptr_t arg_0x4, uintptr_t arg_0x8, uintptr_t arg_0xc, uintptr_t arg_0x10)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_df = 0u;
-    uint32_t pnx_callee_eax = 0u;
-free_CxxFrameHandler_10316337((unsigned char *)(uintptr_t)(uintptr_t)(self), arg_0x4, arg_0x8, arg_0xc, 0x1034bac8u, 0u, 0u, 0u, in_edx, 0u, 0u, pnx_esp, arg_0x10, &pnx_callee_df, &pnx_callee_eax); return; return;
+    uintptr_t pnx_callee_df = 0u;
+    uintptr_t pnx_callee_eax = 0u;
+    free_CxxFrameHandler_10316337(self, arg_0x4, arg_0x8, arg_0xc, (uintptr_t)(&g_1034bac8), 0u, 0u, 0u, in_edx, 0u, 0u, arg_0x10, &pnx_callee_df, &pnx_callee_eax);
+    return;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CBaseMediaFilter_dtor_eh_handler(a0, a1, a2, a3, a4, a5, a6) CBaseMediaFilter_dtor_eh_handler((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6))

@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "SqVec_float_math_small_l_10274d80.h"
 
-void SqVec_float_math_small_l(struct o_10274d80_0 *arg1, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+void SqVec_float_math_small_l(struct o_10026ef0_0 *arg1, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     double d1;
     double d2;
@@ -15,4 +15,4 @@ void SqVec_float_math_small_l(struct o_10274d80_0 *arg1, double *pnx_st, unsigne
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqVec_float_math_small_l(a0, a1, a2, a3) SqVec_float_math_small_l((struct o_10274d80_0 *)(uintptr_t)(a0), (a1), (a2), (a3))
+#define SqVec_float_math_small_l(a0, a1, a2, a3) SqVec_float_math_small_l((struct o_10026ef0_0 *)(uintptr_t)(a0), (a1), (a2), (a3))

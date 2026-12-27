@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t module_bit_math_small_c(uint32_t arg1, uint32_t arg2, struct o_100fe5c0_2 *arg3, struct o_100fe5c0_2 *in_edx, void *out_ecx, struct o_100fe5c0_2 **out_edx);
+uint32_t module_bit_math_small_c(uint32_t arg1, uint32_t arg2, struct o_100fe5c0_2 *arg3, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define module_bit_math_small_c(a0, a1, a2, a3, a4, a5) module_bit_math_small_c((a0), (a1), (struct o_100fe5c0_2 *)(uintptr_t)(a2), (struct o_100fe5c0_2 *)(uintptr_t)(a3), (void *)(uintptr_t)(a4), (struct o_100fe5c0_2 **)(uintptr_t)(a5))
+#define module_bit_math_small_c(a0, a1, a2, a3, a4, a5) module_bit_math_small_c((a0), (a1), (struct o_100fe5c0_2 *)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))
 #endif

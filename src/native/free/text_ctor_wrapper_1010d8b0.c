@@ -1,24 +1,29 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1010d8b0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1010d8b0 */
+#define XI_TYPED
 #include "text_ctor_wrapper_1010d8b0.h"
+
+/* not converted yet: GNString_fn_10109110 */
+#ifdef XI_JUDGE32
 #include "GNString_fn_10109110_10109110.h"
-
-void text_ctor_wrapper(uint32_t param_1, uint32_t in_esi, uint32_t *out_eax)
+#define GNString_fn_10109110(a0, a1, a2, a3) (GNString_fn_10109110)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
+#else
+extern void GNString_fn_10109110(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+void text_ctor_wrapper(struct o_1010a6e0_0 *param_1, uint32_t in_esi, uintptr_t *out_eax)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (4), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (8), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (12), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (16), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (20), (uint32_t)(0));
-      (GNString_fn_10109110((in_esi + 24u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
-      *out_eax = (uint32_t)(param_1); return;
-/* COW_LIFTED END */
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edx = 0u;
+    param_1->f_0 = 0;
+    param_1->f_4 = 0;
+    param_1->f_8 = 0;
+    param_1->f_c = 0;
+    param_1->f_10 = 0;
+    param_1->f_14 = 0;
+    (GNString_fn_10109110(in_esi + 24u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    *out_eax = (uintptr_t)param_1;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define text_ctor_wrapper(a0, a1, a2) text_ctor_wrapper((struct o_1010a6e0_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2))

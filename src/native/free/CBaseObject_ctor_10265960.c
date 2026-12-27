@@ -1,12 +1,14 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10265960.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10265960 */
+#define XI_TYPED
 #include "CBaseObject_ctor_10265960.h"
 
-uint32_t CBaseObject_ctor(unsigned char *self, uint32_t saved_esi, uint32_t *out_esi)
+uintptr_t CBaseObject_ctor(void *self, uint32_t saved_esi, uintptr_t *out_esi)
 {
-pnx_gcall((uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x10329198u))), 0x10u, 0u, 0u, 0u, 1u, 0x1067a2a0u);
-
+    XI_CALL((uintptr_t)g_10329198, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(&g_1067a2a0));
     *out_esi = saved_esi;
-    return (uint32_t)(uintptr_t)(self);
+    return (uintptr_t)self;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CBaseObject_ctor(a0, a1, a2) ((uint32_t)(uintptr_t)CBaseObject_ctor((void *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2)))

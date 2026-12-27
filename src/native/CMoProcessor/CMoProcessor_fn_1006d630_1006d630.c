@@ -1,24 +1,26 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1006d630.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1006d630 */
+#define XI_TYPED
 #include "CMoProcessor_fn_1006d630_1006d630.h"
 
-void CMoProcessor_fn_1006d630(uint32_t arg1, uint32_t arg2, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+void CMoProcessor_fn_1006d630(struct o_1001e6d0_1 *arg1, struct o_1001e6d0_1 *arg2, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-double d1;
+    double d1;
     double d2;
     double d3;
     double d4;
     double d5;
     double d6;
-
-    d1 = (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (4));
-    d2 = (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (8));
-    d3 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) / xi_fr(pnx_fcw, sqrt(xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (0)) * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (0))) + xi_fr(pnx_fcw, d1 * d1)) + xi_fr(pnx_fcw, d2 * d2)))));
-    d4 = xi_fr(pnx_fcw, d3 * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (0)));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (0), (float)((float)d4));
-    d5 = xi_fr(pnx_fcw, d3 * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (4)));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (4), (float)((float)d5));
-    d6 = xi_fr(pnx_fcw, d3 * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (8)));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (8), (float)((float)d6));
+    d1 = (double)arg2->f_4;
+    d2 = (double)arg2->f_8;
+    d3 = xi_fr(pnx_fcw, ((double)g_1032961c) / xi_fr(pnx_fcw, sqrt(xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg2->f_0) * ((double)arg2->f_0)) + xi_fr(pnx_fcw, d1 * d1)) + xi_fr(pnx_fcw, d2 * d2)))));
+    d4 = xi_fr(pnx_fcw, d3 * ((double)arg2->f_0));
+    arg1->f_0 = (float)((float)d4);
+    d5 = xi_fr(pnx_fcw, d3 * ((double)arg2->f_4));
+    arg1->f_4 = (float)((float)d5);
+    d6 = xi_fr(pnx_fcw, d3 * ((double)arg2->f_8));
+    arg1->f_8 = (float)((float)d6);
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CMoProcessor_fn_1006d630(a0, a1, a2, a3, a4) CMoProcessor_fn_1006d630((struct o_1001e6d0_1 *)(uintptr_t)(a0), (struct o_1001e6d0_1 *)(uintptr_t)(a1), (a2), (a3), (a4))

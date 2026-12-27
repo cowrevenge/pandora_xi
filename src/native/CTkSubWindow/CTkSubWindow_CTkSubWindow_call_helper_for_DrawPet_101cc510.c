@@ -1,18 +1,17 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101cc510.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101cc510 */
+#define XI_TYPED
 #include "CTkSubWindow_CTkSubWindow_call_helper_for_DrawPet_101cc510.h"
 #include "CTkSubWindow_call_helper_for_DrawPet_shared_step_101cc520.h"
 #include "menu_fulllog_fn_101cc4f0_101cc4f0.h"
 
-void CTkSubWindow_CTkSubWindow_call_helper_for_DrawPet(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void CTkSubWindow_CTkSubWindow_call_helper_for_DrawPet(uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t uVar1;
-    uVar1 = menu_fulllog_fn_101cc4f0();
-      (CTkSubWindow_call_helper_for_DrawPet_shared_step(uVar1, &pnx_callee_eax), 0u);
-      return;
-/* COW_LIFTED END */
+    uintptr_t pnx_callee_eax = 0u;
+    struct o_101505a0_v5 *uVar1;
+    uVar1 = ((struct o_101505a0_v5 *)menu_fulllog_fn_101cc4f0());
+    (CTkSubWindow_call_helper_for_DrawPet_shared_step((struct o_101cc520_0 *)uVar1, &pnx_callee_eax), 0u);
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkSubWindow_CTkSubWindow_call_helper_for_DrawPet(a0, a1, a2) CTkSubWindow_CTkSubWindow_call_helper_for_DrawPet((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

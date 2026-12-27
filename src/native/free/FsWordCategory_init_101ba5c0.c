@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "FsWordCategory_init_101ba5c0.h"
 
-void FsWordCategory_init(struct o_101ba5c0_0 *param_1, uint32_t *out_eax)
+void FsWordCategory_init(struct o_101ba5c0_0 *param_1, uintptr_t *out_eax)
 {
     param_1->f_18 = 0;
     param_1->f_20 = 0;
@@ -11,4 +11,4 @@ void FsWordCategory_init(struct o_101ba5c0_0 *param_1, uint32_t *out_eax)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsWordCategory_init(a0, a1) FsWordCategory_init((struct o_101ba5c0_0 *)(uintptr_t)(a0), (a1))
+#define FsWordCategory_init(a0, a1) FsWordCategory_init((struct o_101ba5c0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

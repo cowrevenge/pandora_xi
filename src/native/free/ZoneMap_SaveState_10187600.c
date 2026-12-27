@@ -1,51 +1,55 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10187600.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10187600 */
+#define XI_TYPED
 #include "ZoneMap_SaveState_10187600.h"
+
+/* not converted yet: ZoneMap_UpdateOrbit */
+#ifdef XI_JUDGE32
 #include "ZoneMap_UpdateOrbit_10187720.h"
-
-void ZoneMap_SaveState(uint32_t param_1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+#define ZoneMap_UpdateOrbit(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20) (ZoneMap_UpdateOrbit)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a11), (a12), (a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20))
+#else
+extern void ZoneMap_UpdateOrbit(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+void ZoneMap_SaveState(struct o_10187600_0 *param_1, uintptr_t in_eax, uint32_t in_ebx, uint32_t in_edi, void *in_esi, uint32_t in_fswx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ebp = 0u;
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ebp = 0u;
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    if (((int32_t)xi_ld32(XI_PTR(unsigned char *, param_1) + (16)) == 0) && ((xi_ld8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (24))) + (0)) & 1) == 0)) {
-        xi_st32(XI_PTR(unsigned char *, param_1) + (332), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (164))));
-        xi_st32(XI_PTR(unsigned char *, param_1) + (336), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (168))));
-        xi_st32(XI_PTR(unsigned char *, param_1) + (340), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (172))));
-        xi_st32(XI_PTR(unsigned char *, param_1) + (344), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (176))));
-        xi_st32(XI_PTR(unsigned char *, param_1) + (348), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (180))));
-        xi_st32(XI_PTR(unsigned char *, param_1) + (352), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (184))));
-        xi_st32(XI_PTR(unsigned char *, param_1) + (356), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (188))));
-        xi_st32(XI_PTR(unsigned char *, param_1) + (360), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (192))));
-        xi_st32(XI_PTR(unsigned char *, param_1) + (364), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (228))));
-        xi_st32(XI_PTR(unsigned char *, param_1) + (368), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (232))));
-        xi_st32(XI_PTR(unsigned char *, param_1) + (372), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (236))));
-        xi_st32(XI_PTR(unsigned char *, param_1) + (376), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (240))));
-        xi_st32(XI_PTR(unsigned char *, param_1) + (380), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (36))));
-        xi_st32(XI_PTR(unsigned char *, param_1) + (384), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (40))));
-        xi_st32(XI_PTR(unsigned char *, param_1) + (388), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (44))));
-        xi_st32(XI_PTR(unsigned char *, param_1) + (392), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (48))));
-        xi_st32(XI_PTR(unsigned char *, param_1) + (396), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (52))));
-        xi_st32(XI_PTR(unsigned char *, param_1) + (400), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (56))));
-        xi_st32(XI_PTR(unsigned char *, param_1) + (404), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (60))));
-        xi_st32(XI_PTR(unsigned char *, param_1) + (408), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (64))));
-        xi_st32(XI_PTR(unsigned char *, param_1) + (412), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (100))));
-        xi_st32(XI_PTR(unsigned char *, param_1) + (416), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (104))));
-        xi_st32(XI_PTR(unsigned char *, param_1) + (420), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (108))));
-        xi_st32(XI_PTR(unsigned char *, param_1) + (424), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (112))));
+    uint32_t pnx_callee_top = 0u;
+    if ((((int32_t)param_1->f_10) == 0) && ((param_1->f_18->f_0 & 1) == 0))
+    {
+        param_1->f_14c = param_1->f_a4;
+        param_1->f_150 = param_1->f_a8;
+        param_1->f_154 = param_1->f_ac;
+        param_1->f_158 = param_1->f_b0;
+        param_1->f_15c = param_1->f_b4;
+        param_1->f_160 = param_1->f_b8;
+        param_1->f_164 = param_1->f_bc;
+        param_1->f_168 = param_1->f_c0;
+        param_1->f_16c = param_1->f_e4;
+        param_1->f_170 = param_1->f_e8;
+        param_1->f_174 = param_1->f_ec;
+        param_1->f_178 = param_1->f_f0;
+        param_1->f_17c = param_1->f_24;
+        param_1->f_180 = param_1->f_28;
+        param_1->f_184 = param_1->f_2c;
+        param_1->f_188 = param_1->f_30;
+        param_1->f_18c = param_1->f_34;
+        param_1->f_190 = param_1->f_38;
+        param_1->f_194 = param_1->f_3c;
+        param_1->f_198 = param_1->f_40;
+        param_1->f_19c = param_1->f_64;
+        param_1->f_1a0 = param_1->f_68;
+        param_1->f_1a4 = param_1->f_6c;
+        param_1->f_1a8 = param_1->f_70;
         return;
-      }
-      (ZoneMap_UpdateOrbit(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), (XI_GLOBAL(uint32_t, 0x1065cb18u)), in_ebx, in_edi, in_esi, in_fswx, in_ebx, in_esi, (pnx_esp - 0x8u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
-      return;
-/* COW_LIFTED END */
+    }
+    (ZoneMap_UpdateOrbit(0x0u, 0u, (*out_ecx), g_1065cb18, in_ebx, in_edi, (uintptr_t)in_esi, in_fswx, in_ebx, (uintptr_t)in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)pnx_callee_eax);
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define ZoneMap_SaveState(a0, a1, a2, a3, a4, a5, a6, a7, a8) ZoneMap_SaveState((struct o_10187600_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (void *)(uintptr_t)(a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))

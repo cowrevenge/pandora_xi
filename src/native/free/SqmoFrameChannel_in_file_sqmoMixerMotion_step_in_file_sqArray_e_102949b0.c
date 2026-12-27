@@ -1,42 +1,34 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102949b0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102949b0 */
+#define XI_TYPED
 #include "SqmoFrameChannel_in_file_sqmoMixerMotion_step_in_file_sqArray_e_102949b0.h"
-#include "Sqgx_in_file_sqArray_e_102a3890.h"
 
-void SqmoFrameChannel_in_file_sqmoMixerMotion_step_in_file_sqArray_e(uint32_t *param_1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: Sqgx_in_file_sqArray_e */
+#ifdef XI_JUDGE32
+#include "Sqgx_in_file_sqArray_e_102a3890.h"
+#define Sqgx_in_file_sqArray_e(a0, a1, a2, a3, a4, a5, a7, a8, a9) (Sqgx_in_file_sqArray_e)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9))
+#else
+extern void Sqgx_in_file_sqArray_e(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+void SqmoFrameChannel_in_file_sqmoMixerMotion_step_in_file_sqArray_e(struct o_102949b0_0 *param_1, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
     uint32_t uVar1;
-    *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0x50007);
-;
-      *(uint32_t *)((char *)(param_1) + 8u) = (uint32_t)(0x10294a20u);
-;
-      *(uint32_t *)((char *)(param_1) + 12u) = (uint32_t)(0x10294a30u);
-;
-      *(uint32_t *)((char *)(param_1) + 16u) = (uint32_t)(0x10294aa0u);
-;
-      *(uint32_t *)((char *)(param_1) + 20u) = (uint32_t)(0x10294b80u);
-;
-      *(uint32_t *)((char *)(param_1) + 24u) = (uint32_t)(0x10295670u);
-;
-      *(uint32_t *)((char *)(param_1) + 28u) = (uint32_t)(0x10295630u);
-;
-      *(uint32_t *)((char *)(param_1) + 32u) = (uint32_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 36u) = (uint32_t)(0x3f800000);
-;
-      *(uint32_t *)((char *)(param_1) + 40u) = (uint32_t)(0);
-;
-      uVar1 = (Sqgx_in_file_sqArray_e(4, 4, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
-      *(uint32_t *)((char *)(param_1) + 44u) = (uint32_t)(uVar1);
-;
-      *(uint32_t *)((char *)(param_1) + 48u) = (uint32_t)(0);
-;
-      return;
-/* COW_LIFTED END */
+    param_1->f_0 = 0x50007;
+    param_1->f_8 = (uintptr_t)c_10294a20;
+    param_1->f_c = (uintptr_t)c_10294a30;
+    param_1->f_10 = (uintptr_t)c_10294aa0;
+    param_1->f_14 = (uintptr_t)c_10294b80;
+    param_1->f_18 = (uintptr_t)c_10295670;
+    param_1->f_1c = (uintptr_t)c_10295630;
+    param_1->f_20 = 0;
+    param_1->f_24 = 0x3f800000;
+    param_1->f_28 = 0;
+    uVar1 = (Sqgx_in_file_sqArray_e(4, 4, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx), (uint32_t)pnx_callee_eax);
+    param_1->f_2c = uVar1;
+    param_1->f_30 = 0;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define SqmoFrameChannel_in_file_sqmoMixerMotion_step_in_file_sqArray_e(a0, a1, a2, a3, a4) SqmoFrameChannel_in_file_sqmoMixerMotion_step_in_file_sqArray_e((struct o_102949b0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

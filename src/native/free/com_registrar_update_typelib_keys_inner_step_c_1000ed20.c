@@ -1,34 +1,30 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1000ed20.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1000ed20 */
+#define XI_TYPED
 #include "com_registrar_update_typelib_keys_inner_step_c_1000ed20.h"
 
-void com_registrar_update_typelib_keys_inner_step_c(unsigned char *self, uint32_t hKey, uint32_t lpSubKey, uint32_t samDesired, uint32_t ecx, uint32_t pnx_sp0_src, uint32_t *out_ecx)
+void com_registrar_update_typelib_keys_inner_step_c(uint32_t *self, uint32_t hKey, uint32_t lpSubKey, uint32_t samDesired, uint32_t ecx, uintptr_t *out_ecx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
-const unsigned char *phKey = pnx_sp0 - (4);
-    xi_st32(pnx_sp0 + (-4), (uint32_t)(0u));
-
-    const uint32_t status = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032901cu)), 0x10u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(hKey), (uint32_t)(uintptr_t)(lpSubKey), 0u, (uint32_t)(uintptr_t)(samDesired), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(phKey)));
-
-    if (status == 0u)
+    uint32_t l_4;
+    uint32_t *phKey = &l_4;
+    l_4 = 0u;
+    uintptr_t status = XI_CALL((uintptr_t)g_1032901c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 5u, (uintptr_t)hKey, (uintptr_t)lpSubKey, (uintptr_t)0u, (uintptr_t)samDesired, (uintptr_t)phKey);
+    if (status == 0)
     {
-        const uint32_t oldKey = xi_ld32(self + (0));
+        uint32_t oldKey = *self;
         if (oldKey != 0u)
         {
-            pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329024u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(oldKey));
-            xi_st32(self + (0), (uint32_t)(0u));
+            XI_CALL((uintptr_t)g_10329024, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)oldKey);
+            *self = 0u;
         }
-
-        const uint32_t newKey = xi_ld32(pnx_sp0 + (-4));
-        xi_st32(self + (0), (uint32_t)(newKey));
-
-        /* The original pops ecx from the same stack slot used for phKey. */
+        uint32_t newKey = l_4;
+        *self = newKey;
         *out_ecx = newKey;
     }
     else
     {
-        /* On failure the original still pops ecx from the phKey slot. */
-        *out_ecx = xi_ld32(pnx_sp0 + (-4));
+        *out_ecx = l_4;
     }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define com_registrar_update_typelib_keys_inner_step_c(a0, a1, a2, a3, a4, a5, a6) com_registrar_update_typelib_keys_inner_step_c((uint32_t *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6))

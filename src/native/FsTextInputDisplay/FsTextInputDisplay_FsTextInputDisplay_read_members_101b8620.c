@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "FsTextInputDisplay_FsTextInputDisplay_read_members_101b8620.h"
 
-uint32_t FsTextInputDisplay_FsTextInputDisplay_read_members(struct x_FsTextInputDisplay *self)
+uint32_t FsTextInputDisplay_FsTextInputDisplay_read_members(struct o_101b8620_0 *self)
 {
     uint32_t val = 0u;
     val = self->f_2c;
@@ -17,4 +17,4 @@ uint32_t FsTextInputDisplay_FsTextInputDisplay_read_members(struct x_FsTextInput
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsTextInputDisplay_FsTextInputDisplay_read_members(a0) FsTextInputDisplay_FsTextInputDisplay_read_members((struct x_FsTextInputDisplay *)(uintptr_t)(a0))
+#define FsTextInputDisplay_FsTextInputDisplay_read_members(a0) FsTextInputDisplay_FsTextInputDisplay_read_members((struct o_101b8620_0 *)(uintptr_t)(a0))

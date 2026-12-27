@@ -1,14 +1,22 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10257d40.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10257d40 */
+#define XI_TYPED
 #include "DmsgText_GetDwordEntry_wrapper_10257d40.h"
-#include "DmsgText_GetDwordEntry_10257820.h"
 
-void DmsgText_GetDwordEntry_wrapper(uint32_t param_1, uint32_t param_2, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: DmsgText_GetDwordEntry */
+#ifdef XI_JUDGE32
+#include "DmsgText_GetDwordEntry_10257820.h"
+#define DmsgText_GetDwordEntry(a0, a1, a2) ((uintptr_t)(uint32_t)(DmsgText_GetDwordEntry)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2)))
+#else
+extern uintptr_t DmsgText_GetDwordEntry(uintptr_t, uintptr_t, uintptr_t *);
+#endif
+void DmsgText_GetDwordEntry_wrapper(struct o_10155ea0_1 *param_1, uint32_t param_2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
-*out_eax = param_2;
-*out_ecx = param_1;
-*out_eax = DmsgText_GetDwordEntry((*out_ecx), (*out_eax), &pnx_callee_edx);
-return;
-/* COW_LIFTED END */
+    uintptr_t pnx_callee_edx = 0u;
+    *out_eax = param_2;
+    *out_ecx = (uintptr_t)param_1;
+    *out_eax = DmsgText_GetDwordEntry((uintptr_t)((struct o_10155ea0_1 *)(*out_ecx)), (uint32_t)(*out_eax), &pnx_callee_edx);
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define DmsgText_GetDwordEntry_wrapper(a0, a1, a2, a3, a4) DmsgText_GetDwordEntry_wrapper((struct o_10155ea0_1 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

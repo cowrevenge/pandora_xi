@@ -1,15 +1,21 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100ef4b0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100ef4b0 */
+#define XI_TYPED
 #include "gcLoginCliinitProcWaiting_100ef4b0.h"
-#include "KmItem_fn_100fc160_100fc160.h"
 
-void gcLoginCliinitProcWaiting(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: KmItem_fn_100fc160 */
+#ifdef XI_JUDGE32
+#include "KmItem_fn_100fc160_100fc160.h"
+#define KmItem_fn_100fc160() ((uintptr_t)(uint32_t)(KmItem_fn_100fc160)())
+#else
+extern uintptr_t KmItem_fn_100fc160(void);
+#endif
+void gcLoginCliinitProcWaiting(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t uVar1;
+    uintptr_t uVar1;
     uVar1 = KmItem_fn_100fc160();
-      *out_eax = (uint32_t)(uVar1 & 1); return;
-/* COW_LIFTED END */
+    *out_eax = (uint32_t)((uint32_t)uVar1 & 1);
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define gcLoginCliinitProcWaiting(a0, a1, a2) gcLoginCliinitProcWaiting((uintptr_t *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

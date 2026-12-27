@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "free_alldiv_10316840_10316840.h"
 
-uint32_t free_alldiv_10316840(uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uint32_t *out_edx)
+uint32_t free_alldiv_10316840(uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t arg_0x10, uintptr_t *out_edx)
 {
     uint32_t cf;
     uint32_t eax;
@@ -156,4 +156,4 @@ uint32_t free_alldiv_10316840(uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define free_alldiv_10316840(a0, a1, a2, a3, a4, a5) free_alldiv_10316840((a1), (a2), (a3), (a4), (a5))
+#define free_alldiv_10316840(a0, a1, a2, a3, a4, a5) free_alldiv_10316840((a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a5))

@@ -1,19 +1,18 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10153070.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10153070 */
+#define XI_TYPED
 #include "TargetMenu_bit_math_small_a_10153070.h"
 
 uint32_t TargetMenu_bit_math_small_a(uint32_t arg1, uint32_t arg2)
 {
-uint32_t eax;
-
-    if (xi_ld32(XI_PTR(unsigned char *, 0x10578548u + arg1 * 4u)) != 0u)
+    uintptr_t eax;
+    if (g_10578548[(int32_t)arg1] != 0)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, 0x10578548u + arg1 * 4u));
+        eax = g_10578548[(int32_t)arg1];
         goto L_10153082;
     }
-    eax = xi_ld32(XI_PTR(unsigned char *, 0x10578548u + arg1 * 4u));
-    return eax & 0xffffff00u;
-L_10153082: ;
-    return (arg2 & 0xffffff00u) | xi_ld32(XI_PTR(unsigned char *, eax) + (52)) == arg2;
-    return eax;
+    eax = g_10578548[(int32_t)arg1];
+    return (uint32_t)eax & 0xffffff00u;
+L_10153082:;
+    return (arg2 & 0xffffff00u) | (((struct o_10153070_v3 *)eax)->f_34 == arg2);
+    return (uint32_t)eax;
 }

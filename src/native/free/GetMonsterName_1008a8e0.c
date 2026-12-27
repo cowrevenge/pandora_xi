@@ -1,25 +1,30 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1008a8e0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1008a8e0 */
+#define XI_TYPED
 #include "GetMonsterName_1008a8e0.h"
 
-void GetMonsterName(uint32_t param_1, uint32_t *out_eax)
+void GetMonsterName(uint32_t param_1, uintptr_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    uint32_t puVar2;
+    uint32_t iVar1;
+    uintptr_t puVar2;
     iVar1 = 0;
-      if (0 < (XI_GLOBAL(uint32_t, 0x10480ae8u))) {
-        puVar2 = (uint32_t)((XI_GLOBAL(uint32_t, 0x10487e60u)) + 0x1c);
-        do {
-          if ((xi_ld32(XI_PTR(unsigned char *, puVar2) + (0)) & 0x3ff) == (param_1 & 0x3ff)) {
-            *out_eax = (uint32_t)(iVar1 * 0x20 + (XI_GLOBAL(uint32_t, 0x10487e60u))); return;
-          }
-          iVar1 = iVar1 + 1;
-          puVar2 = puVar2 + 4u * (uint32_t)(8);
-        } while (iVar1 < (XI_GLOBAL(uint32_t, 0x10480ae8u)));
-      }
-      *out_eax = (uint32_t)(0); return;
-/* COW_LIFTED END */
+    if (0 < g_10480ae8)
+    {
+        puVar2 = (uint32_t)((uint32_t)g_10487e60 + 0x1c);
+        do
+        {
+            if ((((struct o_1008a8e0_v1 *)puVar2)->f_0 & 0x3ff) == (param_1 & 0x3ff))
+            {
+                *out_eax = (uint32_t)((iVar1 * 0x20) + (uint32_t)g_10487e60);
+                return;
+            }
+            iVar1 = iVar1 + 1;
+            puVar2 = (uintptr_t)((((struct o_1008a8e0_v1 *)puVar2) + (1)));
+        }
+        while (iVar1 < g_10480ae8);
+    }
+    *out_eax = 0;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define GetMonsterName(a0, a1) GetMonsterName((a0), (uintptr_t *)(uintptr_t)(a1))

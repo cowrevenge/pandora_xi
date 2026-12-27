@@ -4,6 +4,6 @@
 
 void OnMove__Q215YmSchedulerTask41ScreenColorDriveTask_3026ymschdecript_cppFv_shared_step(uint32_t param_1)
 {
-    ((struct o_10014d20_ecx *)g_104568fc)->f_328 = param_1;
+    ((struct o_10014d20_v0 *)g_104568fc)->f_328 = param_1;
     return;
 }

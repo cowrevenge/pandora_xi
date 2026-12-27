@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void CBaseList_ctor(struct o_10269a80_0 *param_1, uint32_t param_2, uint32_t param_3);
+void CBaseList_ctor(struct o_1010a6e0_0 *param_1, uint32_t param_2, uint32_t param_3);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define CBaseList_ctor(a0, a1, a2) CBaseList_ctor((struct o_10269a80_0 *)(uintptr_t)(a0), (a1), (a2))
+#define CBaseList_ctor(a0, a1, a2) CBaseList_ctor((struct o_1010a6e0_0 *)(uintptr_t)(a0), (a1), (a2))
 #endif

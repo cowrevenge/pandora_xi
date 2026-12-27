@@ -1,47 +1,47 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1010e1d0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1010e1d0 */
+#define XI_TYPED
 #include "FDtHist_SetAttrValue_step_AllocFromPool0_1010e1d0.h"
 #include "FDtDataSet_fn_101085e0_101085e0.h"
 
-uint32_t FDtHist_SetAttrValue_step_AllocFromPool0(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx)
+uint32_t FDtHist_SetAttrValue_step_AllocFromPool0(struct o_1010e1d0_0 *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_ecx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (FDtDataSet_fn_101085e0(0xcu, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx), pnx_callee_eax);
-    if (t1 == 0u)
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_edx = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
+    struct o_1010e1d0_v3 *t1;
+    struct o_1010e1d0_v11 *t2;
+    struct o_1010ba90_v2 *t3;
+    t1 = (FDtDataSet_fn_101085e0(0xcu, 0u, 0u, 0u, 0u, &pnx_callee_eax, out_ecx, &pnx_callee_edx), ((struct o_1010e1d0_v3 *)pnx_callee_eax));
+    if (t1 == 0)
     {
         eax = 0u;
     }
     else
     {
-        eax = t1;
-        xi_st32(XI_PTR(unsigned char *, eax) + (8), (uint32_t)(0u));
-        xi_st32(XI_PTR(unsigned char *, eax) + (0), (uint32_t)(arg1));
-        xi_st32(XI_PTR(unsigned char *, eax) + (4), (uint32_t)(0u));
+        eax = (uintptr_t)t1;
+        ((struct o_1010e1d0_v3 *)eax)->f_8 = 0;
+        ((struct o_1010e1d0_v3 *)eax)->f_0 = arg1;
+        ((struct o_1010e1d0_v3 *)eax)->f_4 = 0u;
     }
-    t2 = xi_ld32(self + (8));
-    t3 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (4));
-    xi_st32(XI_PTR(unsigned char *, eax) + (8), (uint32_t)(t2));
-    xi_st32(XI_PTR(unsigned char *, eax) + (4), (uint32_t)(t3));
-    if (t3 != 0u)
+    t2 = self->f_8;
+    t3 = self->f_8->f_4;
+    ((struct o_1010e1d0_v3 *)eax)->f_8 = (struct o_10109e50_v18 *)t2;
+    ((struct o_1010e1d0_v3 *)eax)->f_4 = (uintptr_t)t3;
+    if (t3 != 0)
     {
-        ecx = t3;
-        xi_st32(XI_PTR(unsigned char *, ecx) + (8), (uint32_t)(eax));
+        ecx = (uintptr_t)t3;
+        ((struct o_1010ba90_v2 *)ecx)->f_8 = (uintptr_t)((struct o_1010e1d0_v3 *)eax);
     }
-    if (xi_ld32(XI_PTR(unsigned char *, eax) + (8)) != 0u)
+    if (((struct o_1010e1d0_v3 *)eax)->f_8 != 0)
     {
-        ecx = xi_ld32(XI_PTR(unsigned char *, eax) + (8));
-        xi_st32(XI_PTR(unsigned char *, ecx) + (4), (uint32_t)(eax));
+        ecx = (uintptr_t)((struct o_1010e1d0_v3 *)eax)->f_8;
+        ((struct o_10109e50_v18 *)ecx)->f_4 = (uintptr_t)((struct o_1010e1d0_v3 *)eax);
     }
-    xi_st16(XI_PTR(unsigned char *, xi_ld32(self + (4))) + (6), (uint16_t)((uint16_t)(xi_ld16(XI_PTR(unsigned char *, xi_ld32(self + (4))) + (6)) + 1u)));
-    return xi_ld32(XI_PTR(unsigned char *, eax) + (0));
-    return eax;
+    self->f_4->f_6 = (uint16_t)((uint16_t)(self->f_4->f_6 + 1u));
+    return ((struct o_1010e1d0_v3 *)eax)->f_0;
+    return (uint32_t)eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FDtHist_SetAttrValue_step_AllocFromPool0(a0, a1, a2, a3, a4, a5) FDtHist_SetAttrValue_step_AllocFromPool0((struct o_1010e1d0_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5))

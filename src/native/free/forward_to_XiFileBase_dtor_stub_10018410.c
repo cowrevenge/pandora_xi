@@ -1,10 +1,13 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10018410.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10018410 */
+#define XI_TYPED
 #include "forward_to_XiFileBase_dtor_stub_10018410.h"
 #include "XiFileBase_dtor_101be440.h"
 
-void forward_to_XiFileBase_dtor_stub(unsigned char *self)
+void forward_to_XiFileBase_dtor_stub(struct o_10018410_0 *self)
 {
-xi_st32(self + (0), (uint32_t)(0x10329F88u));
-    (XiFileBase_dtor((uint32_t *)(uintptr_t)(uintptr_t)(self + 4u)), 0u);
+    self->f_0 = (uintptr_t)c_10329f88;
+    (XiFileBase_dtor(&self->f_4), 0u);
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define forward_to_XiFileBase_dtor_stub(a0) forward_to_XiFileBase_dtor_stub((struct o_10018410_0 *)(uintptr_t)(a0))

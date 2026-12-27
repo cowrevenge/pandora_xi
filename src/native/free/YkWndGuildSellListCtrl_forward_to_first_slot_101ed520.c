@@ -1,10 +1,12 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101ed520.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101ed520 */
+#define XI_TYPED
 #include "YkWndGuildSellListCtrl_forward_to_first_slot_101ed520.h"
 
-void YkWndGuildSellListCtrl_forward_to_first_slot(unsigned char *self, uint32_t in_edx)
+void YkWndGuildSellListCtrl_forward_to_first_slot(uint32_t **self, uint32_t in_edx)
 {
-;
-
-    ((void)pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (0))) + (0))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(xi_ld32(self + (0)))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(in_edx))); return;
+    (void)XI_CALL((uintptr_t)(*(*self)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)(*self), (uintptr_t)self, (uintptr_t)in_edx);
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndGuildSellListCtrl_forward_to_first_slot(a0, a1) YkWndGuildSellListCtrl_forward_to_first_slot((uint32_t **)(uintptr_t)(a0), (a1))

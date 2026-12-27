@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "Vec3_SetZero_10026e00.h"
 
-void Vec3_SetZero(struct o_10026e00_0 *param_1)
+void Vec3_SetZero(struct o_1000d950_0 *param_1)
 {
     param_1->f_8 = 0;
     param_1->f_4 = 0;
@@ -11,4 +11,4 @@ void Vec3_SetZero(struct o_10026e00_0 *param_1)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Vec3_SetZero(a0) Vec3_SetZero((struct o_10026e00_0 *)(uintptr_t)(a0))
+#define Vec3_SetZero(a0) Vec3_SetZero((struct o_1000d950_0 *)(uintptr_t)(a0))

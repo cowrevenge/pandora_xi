@@ -1,35 +1,38 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10278e30.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10278e30 */
+#define XI_TYPED
 #include "sqmdModelSetLayerSort_10278e30.h"
-#include "sq_debug_printf_102858b0.h"
 #include "sqmdModelValidate_10277a70.h"
 
-void sqmdModelSetLayerSort(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: sq_debug_printf */
+#ifdef XI_JUDGE32
+#include "sq_debug_printf_102858b0.h"
+#define sq_debug_printf(a0, a2, a3, a4, ...) ((uintptr_t)(uint32_t)(sq_debug_printf)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
+#else
+extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
+#endif
+void sqmdModelSetLayerSort(void *self, uintptr_t in_edx, uintptr_t arg_0x4, uintptr_t arg_0x8, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
-    uint32_t esi;
-    uint32_t t1;
+    uint32_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    struct o_10277a70_0 *esi;
+    struct o_10277a70_0 *t1;
     uint32_t t10;
     uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    uintptr_t t6;
+    uintptr_t t7;
     uint32_t t8;
     uint32_t t9;
-    t1 = arg_0x4;
-    *out_ecx = (uint32_t)(uintptr_t)(self);
+    t1 = ((struct o_10277a70_0 *)arg_0x4);
+    *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (sqmdModelValidate(t1, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t2 = (sqmdModelValidate((uintptr_t)t1, out_eax, out_ecx, out_edx), (uint32_t)(*out_eax));
     t3 = (*out_ecx);
     t4 = (*out_edx);
-    if ((uint8_t)t2 != 0u)
+    if (((uint8_t)t2) != 0u)
     {
         esi = t1;
         goto L_10278e6f;
@@ -40,37 +43,39 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    t5 = sq_debug_printf(0x103b379cu, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t5 = sq_debug_printf((uintptr_t)(&g_103b379c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b379c));
     t6 = (*out_ecx);
     t7 = (*out_edx);
-    arg_0x8 = (uint32_t)(0x103b3c14u);
-    arg_0x4 = (uint32_t)(0x103b3ae4u);
-    pnx_esp = pnx_sp0_src - 0x8u;
+    arg_0x8 = (uintptr_t)(&g_103b3c14);
+    arg_0x4 = (uintptr_t)(&g_103b3ae4);
     *out_edx = t7;
-    sq_debug_printf(t6, pnx_esp, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)); return;
+    sq_debug_printf(t6, out_eax, out_ecx, out_edx, t6);
     return;
-L_10278e6f: ;
-    if (arg_0x8 != 0xffffffffu)
+    return;
+L_10278e6f:;
+    if (((uint32_t)arg_0x8) != 0xffffffffu)
     {
-        eax = arg_0x8;
+        eax = (uint32_t)arg_0x8;
         goto L_10278e8b;
     }
-    t8 = xi_ld32(XI_PTR(unsigned char *, esi) + (168)) ^ 0x8000u;
-    xi_st32(XI_PTR(unsigned char *, esi) + (168), (uint32_t)(t8));
+    t8 = esi->f_a8 ^ 0x8000u;
+    esi->f_a8 = t8;
     return;
-L_10278e8b: ;
+L_10278e8b:;
     if (eax == 0u)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, esi) + (168));
+        eax = esi->f_a8;
         goto L_10278ea0;
     }
-    eax = xi_ld32(XI_PTR(unsigned char *, esi) + (168));
-    t9 = (eax & 0xffff00ffu) | (uint8_t)(eax >> 8u | 0x80u) << 8u;
-    xi_st32(XI_PTR(unsigned char *, esi) + (168), (uint32_t)(t9));
+    eax = esi->f_a8;
+    t9 = (eax & 0xffff00ffu) | (((uint8_t)((eax >> 8u) | 0x80u)) << 8u);
+    esi->f_a8 = t9;
     return;
-L_10278ea0: ;
-    t10 = (eax & 0xffff00ffu) | (eax >> 8u & 0x7fu) << 8u;
-    xi_st32(XI_PTR(unsigned char *, esi) + (168), (uint32_t)(t10));
+L_10278ea0:;
+    t10 = (eax & 0xffff00ffu) | (((eax >> 8u) & 0x7fu) << 8u);
+    esi->f_a8 = t10;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define sqmdModelSetLayerSort(a0, a1, a2, a3, a4, a5, a6, a7) sqmdModelSetLayerSort((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))

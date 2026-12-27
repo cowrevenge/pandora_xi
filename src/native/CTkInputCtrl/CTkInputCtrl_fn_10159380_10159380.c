@@ -1,42 +1,58 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10159380.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10159380 */
+#define XI_TYPED
 #include "CTkInputCtrl_fn_10159380_10159380.h"
 #include "CTkInputCtrl_CTkInputCtrl_get_ptr_isJustMove_10159370.h"
-#include "YkPartyListBase_GetMemberName_10202c90.h"
-#include "YkPartyListBase_fn_10203540_10203540.h"
 
-uint32_t CTkInputCtrl_fn_10159380(struct CTkInputCtrl *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+/* not converted yet: YkPartyListBase_GetMemberName */
+#ifdef XI_JUDGE32
+#include "YkPartyListBase_GetMemberName_10202c90.h"
+#define YkPartyListBase_GetMemberName(a0) ((uintptr_t)(uint32_t)(YkPartyListBase_GetMemberName)((uint32_t)(uintptr_t)(a0)))
+#else
+extern uintptr_t YkPartyListBase_GetMemberName(uintptr_t);
+#endif
+/* not converted yet: YkPartyListBase_fn_10203540 */
+#ifdef XI_JUDGE32
+#include "YkPartyListBase_fn_10203540_10203540.h"
+#define YkPartyListBase_fn_10203540(a0, a1) (YkPartyListBase_fn_10203540)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1))
+#else
+extern void YkPartyListBase_fn_10203540(uintptr_t, uintptr_t *);
+#endif
+uintptr_t CTkInputCtrl_fn_10159380(void *self, uint32_t in_edx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
+    uintptr_t pnx_callee_eax = 0u;
+    uint32_t eax;
+    uintptr_t ecx;
     uint32_t edx;
-    uint32_t t1;
+    struct o_10019030_0 *t1;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
-    uint32_t t5;
+    uintptr_t t5;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (CTkInputCtrl_CTkInputCtrl_get_ptr_isJustMove((uint32_t)(uintptr_t)(self), &pnx_callee_eax), pnx_callee_eax);
-    t2 = (*out_edx);
-    if ((XI_GLOBAL(uint32_t, 0x106643a8u)) == 0u) goto L_101593b5;
-    eax = xi_ld32(XI_PTR(unsigned char *, t1) + (4));
-    ecx = (XI_GLOBAL(uint32_t, 0x106643a8u));
+    t1 = (CTkInputCtrl_CTkInputCtrl_get_ptr_isJustMove((uintptr_t)self, &pnx_callee_eax), ((struct o_10019030_0 *)pnx_callee_eax));
+    t2 = (uint32_t)(*out_edx);
+    if ((*(&g_10664390.f_18)) == 0)
+    {
+        goto L_101593b5;
+    }
+    eax = t1->f_4;
+    ecx = (uintptr_t)(*(&g_10664390.f_18));
     edx = t2;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x8u;
-    t3 = (YkPartyListBase_fn_10203540(eax, &pnx_callee_eax), pnx_callee_eax);
-    t4 = (*out_edx);
-    if ((int32_t)t3 < 0) goto L_101593b5;
+    t3 = (YkPartyListBase_fn_10203540(eax, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+    t4 = (uint32_t)(*out_edx);
+    if (((int32_t)t3) < 0)
+    {
+        goto L_101593b5;
+    }
     eax = t3;
     edx = t4;
-    pnx_esp = pnx_sp0_src - 0x8u;
     t5 = YkPartyListBase_GetMemberName(eax);
     return t5;
-L_101593b5: ;
+L_101593b5:;
     return 0u;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkInputCtrl_fn_10159380(a0, a1, a2, a3) ((uint32_t)(uintptr_t)CTkInputCtrl_fn_10159380((void *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3)))

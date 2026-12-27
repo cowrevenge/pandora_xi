@@ -1,17 +1,16 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100d9410.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100d9410 */
+#define XI_TYPED
 #include "ntGameInit_start_winsock_inner_step_100d9410.h"
 
-void ntGameInit_start_winsock_inner_step(uint32_t *out_eax)
+void ntGameInit_start_winsock_inner_step(uintptr_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    if ((XI_GLOBAL(uint32_t, 0x1048fdf4u)) == (uint32_t)0x0) {
-        XI_GLOBAL(uint32_t, 0x1048fdf4u) = (uint32_t)(0x1048f490u);
-;
-      }
-      *out_eax = (uint32_t)(0); return;
-/* COW_LIFTED END */
+    if (g_1048fdf4 == 0)
+    {
+        g_1048fdf4 = (uintptr_t)(&g_1048f490);
+    }
+    *out_eax = 0;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define ntGameInit_start_winsock_inner_step(a0) ntGameInit_start_winsock_inner_step((uintptr_t *)(uintptr_t)(a0))

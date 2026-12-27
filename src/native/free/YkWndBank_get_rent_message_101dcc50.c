@@ -1,48 +1,69 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101dcc50.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101dcc50 */
+#define XI_TYPED
 #include "YkWndBank_get_rent_message_101dcc50.h"
-#include "CTkMsgWinData_AddSystemString_10129e80.h"
-#include "YkMyroom_YkMyroom_IsRent_101d5fe0.h"
 
-void YkWndBank_get_rent_message(uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: CTkMsgWinData_AddSystemString */
+#ifdef XI_JUDGE32
+#include "CTkMsgWinData_AddSystemString_10129e80.h"
+#define CTkMsgWinData_AddSystemString(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a15) ((uintptr_t)(uint32_t)(CTkMsgWinData_AddSystemString)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a15)))
+#else
+extern uintptr_t CTkMsgWinData_AddSystemString(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+#endif
+/* not converted yet: YkMyroom_YkMyroom_IsRent */
+#ifdef XI_JUDGE32
+#include "YkMyroom_YkMyroom_IsRent_101d5fe0.h"
+#define YkMyroom_YkMyroom_IsRent(a0) (YkMyroom_YkMyroom_IsRent)((uint32_t *)(uintptr_t)(a0))
+#else
+extern void YkMyroom_YkMyroom_IsRent(uintptr_t *);
+#endif
+void YkWndBank_get_rent_message(struct x_CTkMsgWinData *in_edx, uintptr_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
-    uint32_t t1;
+    uintptr_t eax;
+    uintptr_t ecx;
+    struct x_CTkMsgWinData *edx;
+    uintptr_t t1;
     uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-    *out_ecx = (XI_GLOBAL(uint32_t, 0x106631d4u));
-    *out_edx = in_edx;
-    t1 = (XI_GLOBAL(uint32_t, 0x106631d4u));
-    t2 = (YkMyroom_YkMyroom_IsRent(out_eax), (*out_eax));
+    uintptr_t t3;
+    struct x_CTkMsgWinData *t4;
+    uintptr_t t5;
+    struct x_CTkMsgWinData *t6;
+    uintptr_t t7;
+    *out_ecx = g_106631d4;
+    *out_edx = (uintptr_t)in_edx;
+    t1 = g_106631d4;
+    t2 = (YkMyroom_YkMyroom_IsRent(out_eax), (uint32_t)(*out_eax));
     t3 = (*out_ecx);
-    t4 = (*out_edx);
-    if ((uint8_t)t2 != 0u) goto L_101dcc8b;
+    t4 = ((struct x_CTkMsgWinData *)(*out_edx));
+    if (((uint8_t)t2) != 0u)
+    {
+        goto L_101dcc8b;
+    }
     ecx = t3;
     edx = t4;
-    if ((xi_ld8(XI_PTR(unsigned char *, arg_0x4) + (17)) & 0x40u) == 0u) goto L_101dcc8b;
-    eax = arg_0x4;
+    if ((((struct o_101dcc50_2 *)arg_0x4)->f_11 & 0x40u) == 0u)
+    {
+        goto L_101dcc8b;
+    }
+    eax = (uintptr_t)((struct o_101dcc50_2 *)arg_0x4);
     *out_eax = eax;
-    *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t5 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, 9u, 0x128u);
-    t6 = (*out_edx);
-    if (t5 == 0u) goto L_101dcc8b;
+    *out_edx = (uintptr_t)edx;
+    t5 = XI_CALL((uintptr_t)c_10152ef0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)9u, (uintptr_t)0x128u);
+    t6 = ((struct x_CTkMsgWinData *)(*out_edx));
+    if (t5 == 0)
+    {
+        goto L_101dcc8b;
+    }
     eax = t5;
     edx = t6;
-    t7 = (XI_GLOBAL(uint32_t, 0x10578158u));
-    arg_0x4 = (uint32_t)(eax);
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    *out_edx = edx;
-    CTkMsgWinData_AddSystemString(XI_CAST(unsigned char *, edx), t7, 0u, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, pnx_esp, (uint32_t *)(uintptr_t)(out_eax)); return;
+    t7 = g_10578158;
+    arg_0x4 = eax;
+    *out_edx = (uintptr_t)edx;
+    ((uint32_t)CTkMsgWinData_AddSystemString((uintptr_t)edx, t7, 0u, 0u, 0u, 0u, 0u, 0u, (uintptr_t)edx, 0u, 0u, 0u, 0u, 0u, out_eax));
     return;
-L_101dcc8b: ;
+    return;
+L_101dcc8b:;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndBank_get_rent_message(a0, a1, a2, a3, a4, a5) YkWndBank_get_rent_message((struct x_CTkMsgWinData *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

@@ -1,33 +1,36 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101d0970.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101d0970 */
+#define XI_TYPED
 #include "YkJpeg_HuffBlock_101d0970.h"
-#include "YkJpgBit_WriteBits_101d0910.h"
 
-void YkJpeg_HuffBlock(unsigned char *self, uint32_t arg1, uint32_t in_ebx, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t *out_ebx, uint32_t *out_edx)
+/* not converted yet: YkJpgBit_WriteBits */
+#ifdef XI_JUDGE32
+#include "YkJpgBit_WriteBits_101d0910.h"
+#define YkJpgBit_WriteBits(a0, a1) (YkJpgBit_WriteBits)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1))
+#else
+extern void YkJpgBit_WriteBits(uintptr_t, uintptr_t);
+#endif
+void YkJpeg_HuffBlock(struct x_YkAlbum *self, uint32_t arg1, uint32_t in_ebx, uint32_t in_edx, uint32_t arg_0x8, uintptr_t *out_ebx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uint32_t eax;
     uint32_t edi;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
-    t1 = 1u << (arg_0x8 - 1u & 0x1fu);
+    t1 = 1u << ((arg_0x8 - 1u) & 0x1fu);
     t2 = arg_0x8;
-    arg_0x8 = (uint32_t)(t1);
-    if ((int32_t)t2 > 0)
+    arg_0x8 = t1;
+    if (((int32_t)t2) > 0)
     {
         eax = t1;
         edi = t2;
         edx = in_edx;
-L_101d099b: ;
-        t3 = (uint16_t)eax & (uint16_t)arg1;
-        *out_ebx = (uint32_t)(uintptr_t)(self);
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        (YkJpgBit_WriteBits((unsigned char *)(uintptr_t)(uintptr_t)(self), t3), 0u);
-        t4 = (*out_edx);
+    L_101d099b:;
+        t3 = ((uint16_t)eax) & ((uint16_t)arg1);
+        *out_ebx = (uintptr_t)self;
+        (YkJpgBit_WriteBits((uintptr_t)self, t3), 0u);
+        t4 = (uint32_t)(*out_edx);
         arg_0x8 = (uint32_t)(arg_0x8 >> 1u);
         if (edi != 1u)
         {
@@ -38,7 +41,10 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     }
     *out_ebx = in_ebx;
     return;
-L_101d0997: ;
+L_101d0997:;
     eax = arg_0x8;
     goto L_101d099b;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkJpeg_HuffBlock(a0, a1, a2, a3, a4, a5, a6, a7) YkJpeg_HuffBlock((struct x_YkAlbum *)(uintptr_t)(a0), (a1), (a2), (a3), (a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))

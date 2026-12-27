@@ -1,23 +1,23 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1014d8e0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1014d8e0 */
+#define XI_TYPED
 #include "CTkPost_syncFocusPostwork_1014d8e0.h"
 #include "SendReqPost_work_100f7b70.h"
 
-void CTkPost_syncFocusPostwork(unsigned char *self, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+void CTkPost_syncFocusPostwork(struct o_1014d8e0_0 *self, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    if ((int32_t)xi_ld32(self + (24)) >= 0)
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t eax;
+    if (((int32_t)self->f_18) >= 0)
     {
-        eax = xi_ld32(self + (24));
-        if ((int32_t)eax < 8)
+        eax = self->f_18;
+        if (((int32_t)eax) < 8)
         {
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-            (SendReqPost_work(1u, eax, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
+            (SendReqPost_work(1u, eax, &pnx_callee_eax, out_ecx, out_edx), (uint32_t)pnx_callee_eax);
         }
     }
-    xi_st32(self + (24), (uint32_t)(0xffffffffu));
+    self->f_18 = 0xffffffffu;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkPost_syncFocusPostwork(a0, a1, a2, a3) CTkPost_syncFocusPostwork((struct o_1014d8e0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

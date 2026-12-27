@@ -2,8 +2,11 @@
 #define XI_TYPED
 #include "XiAtelMess_idle_get_member_helper_100c1610.h"
 
-void XiAtelMess_idle_get_member_helper(uint32_t *param_1, uint32_t *out_eax)
+void XiAtelMess_idle_get_member_helper(uint32_t *param_1, uintptr_t *out_eax)
 {
     *out_eax = *param_1;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiAtelMess_idle_get_member_helper(a0, a1) XiAtelMess_idle_get_member_helper((a0), (uintptr_t *)(uintptr_t)(a1))

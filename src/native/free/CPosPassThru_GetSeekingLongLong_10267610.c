@@ -1,29 +1,36 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10267610.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10267610 */
+#define XI_TYPED
 #include "CPosPassThru_GetSeekingLongLong_10267610.h"
-#include "CPosPassThru_GetPeerSeeking_10267300.h"
 
-uint32_t CPosPassThru_GetSeekingLongLong(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: CPosPassThru_GetPeerSeeking */
+#ifdef XI_JUDGE32
+#include "CPosPassThru_GetPeerSeeking_10267300.h"
+#define CPosPassThru_GetPeerSeeking(a0, a1, a2, a3, a4, a5, a7, a8, a9, a10, a11, ...) ((uintptr_t)(uint32_t)(CPosPassThru_GetPeerSeeking)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11)))
+#else
+extern uintptr_t CPosPassThru_GetPeerSeeking(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
+#endif
+uintptr_t CPosPassThru_GetSeekingLongLong(struct o_100030c0_v5 **self, uintptr_t arg1, uintptr_t arg2, uint32_t in_edi, uint32_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x14u;
-uint32_t eax;
+    uintptr_t l_14;
+    uintptr_t l_10;
+    uint32_t l_c;
+    uintptr_t l_8;
+    uintptr_t l_4;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t eax;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     uint32_t t4;
-;
-    xi_st32(pnx_sp0 + (-4), (uint32_t)(uintptr_t)(self));
-    xi_st32(pnx_sp0 + (-8), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-4))));
-    *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-4));
+    l_4 = (uintptr_t)self;
+    l_8 = (uintptr_t)(&l_4);
+    *out_eax = (uintptr_t)(&l_4);
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x18u);
-    t1 = (uint32_t)(uintptr_t)(CPosPassThru_GetPeerSeeking(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), in_esi, in_edi, in_esi, (pnx_esp - 0x8u), (uint32_t)(pnx_sp0_src + (uint32_t)(-4)), out_eax, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi));
-    t2 = (*out_edx);
-    if ((int32_t)t1 < 0)
+    t1 = ((uint32_t)CPosPassThru_GetPeerSeeking(0x0u, (uintptr_t)self, (uintptr_t)(&l_4), in_esi, in_edi, in_esi, (uintptr_t)(&l_4), out_eax, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)(&l_4)));
+    t2 = (uint32_t)(*out_edx);
+    if (((int32_t)t1) < 0)
     {
         eax = t1;
     }
@@ -31,18 +38,20 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x18u);
     {
         eax = t1;
         edx = t2;
-        xi_st32(pnx_sp0 + (-8), (uint32_t)(in_esi));
-        xi_st32(pnx_sp0 + (-12), (uint32_t)(in_edi));
-        xi_st32(pnx_sp0 + (-16), (uint32_t)(arg2));
-        xi_st32(pnx_sp0 + (-20), (uint32_t)(uintptr_t)(self));
-        *out_eax = eax;
-        pnx_esp = pnx_sp0_src - 0x4u;
-    t3 = (uint32_t)(uintptr_t)(pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(arg1), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(arg2)));
-        t4 = (*out_ecx);
-        xi_st32(pnx_sp0 + (-16), (uint32_t)(uintptr_t)(self));
-        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (0))) + (8))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t4), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)));
+        l_8 = in_esi;
+        l_c = in_edi;
+        l_10 = arg2;
+        l_14 = (uintptr_t)self;
+        *out_eax = (uint32_t)eax;
+        t3 = XI_CALL((uintptr_t)arg1, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)arg2);
+        t4 = (uint32_t)(*out_ecx);
+        l_10 = (uintptr_t)self;
+        XI_CALL((uintptr_t)(*self)->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t4, (uintptr_t)self);
         eax = t3;
     }
     return eax;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CPosPassThru_GetSeekingLongLong(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) ((uint32_t)(uintptr_t)CPosPassThru_GetSeekingLongLong((struct o_100030c0_v5 **)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9)))

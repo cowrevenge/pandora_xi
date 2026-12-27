@@ -1,33 +1,37 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101b9e90.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101b9e90 */
+#define XI_TYPED
 #include "FsUserDataArchive_Destroy_101b9e90.h"
 
-void FsUserDataArchive_Destroy(uint32_t pnx_entry, uint32_t arg1, uint32_t pnx_sp0_src)
+void FsUserDataArchive_Destroy(uint32_t pnx_entry, uint32_t **arg1)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-;
     switch (pnx_entry)
     {
-    case 0x101b9e9du:  goto E_101b9e9d;
-    case 0x101b9ea1u:  goto E_101b9ea1;
-    case 0x101b9ea7u:  goto E_101b9ea7;
-    case 0x101b9eb1u:  goto E_101b9eb1;
-    default: break;
+        case 1:
+            goto E_101b9e9d;
+        case 2:
+            goto E_101b9ea1;
+        case 3:
+            goto E_101b9ea7;
+        case 4:
+            goto E_101b9eb1;
+        default:
+            break;
     }
-E_101b9e90:
-    if (arg1 == (XI_GLOBAL(uint32_t, 0x10662db4u)))
+E_101b9e90:;
+    if ((uintptr_t)arg1 == g_10662db4)
     {
-E_101b9e9d:
-        if (arg1 != 0u)
+    E_101b9e9d:;
+        if (arg1 != 0)
         {
-E_101b9ea1:
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-            pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (0))) + (0))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(arg1), 1u);
+        E_101b9ea1:;
+            XI_CALL((uintptr_t)(*(*arg1)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)arg1, (uintptr_t)1u);
         }
-E_101b9ea7:
-        XI_GLOBAL(uint32_t, 0x10662db4u) = (uint32_t)(0u);
-;
+    E_101b9ea7:;
+        g_10662db4 = 0u;
     }
-E_101b9eb1:
+E_101b9eb1:;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsUserDataArchive_Destroy(a0, a1, a2) FsUserDataArchive_Destroy(((a0) == 0x101b9e9du ? 1u : (a0) == 0x101b9ea1u ? 2u : (a0) == 0x101b9ea7u ? 3u : (a0) == 0x101b9eb1u ? 4u : 0u), (uint32_t **)(uintptr_t)(a1))

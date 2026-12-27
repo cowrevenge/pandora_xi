@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "XiActor_XiActor_GetCostumeId_10084690.h"
 
-void XiActor_XiActor_GetCostumeId(struct o_10084690_0 *param_1, uint32_t *out_eax)
+void XiActor_XiActor_GetCostumeId(struct o_10084690_0 *param_1, uintptr_t *out_eax)
 {
     uintptr_t iVar1;
     iVar1 = param_1->f_70;
@@ -11,9 +11,9 @@ void XiActor_XiActor_GetCostumeId(struct o_10084690_0 *param_1, uint32_t *out_ea
         *out_eax = 0;
         return;
     }
-    *out_eax = (uint32_t)(((((uint32_t)((short)((uint32_t)iVar1 >> 0x10))) & 0xffffu) << 16) | (((uint32_t)((struct o_10084690_iVar1 *)iVar1)->f_166) & 0xffffu));
+    *out_eax = (uint32_t)(((((uint32_t)((short)((uint32_t)iVar1 >> 0x10))) & 0xffffu) << 16) | (((uint32_t)((struct o_10084690_v0 *)iVar1)->f_166) & 0xffffu));
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiActor_XiActor_GetCostumeId(a0, a1) XiActor_XiActor_GetCostumeId((struct o_10084690_0 *)(uintptr_t)(a0), (a1))
+#define XiActor_XiActor_GetCostumeId(a0, a1) XiActor_XiActor_GetCostumeId((struct o_10084690_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

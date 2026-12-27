@@ -1,25 +1,29 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10322913.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10322913 */
+#define XI_TYPED
 #include "free_free_lc_lconv_10322913_10322913.h"
+
+/* not converted yet: fn_10312eed */
+#ifdef XI_JUDGE32
 #include "fn_10312eed_10312eed.h"
-
-void free_free_lc_lconv_10322913(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+#define fn_10312eed(a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11) (fn_10312eed)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11))
+#else
+extern void fn_10312eed(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+void free_free_lc_lconv_10322913(struct o_10322913_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    if ((param_1 != 0) && (xi_ld32(XI_PTR(unsigned char *, param_1) + (12)) != 0x109b2a5cu)) {
-        *out_eax = (fn_10312eed(XI_CAST(unsigned char *, (*out_ecx)), xi_ld32(XI_PTR(unsigned char *, param_1) + (12)), 0u, 0u, 0u, (*out_edx), 0u, 0u, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
-        *out_eax = (fn_10312eed(XI_CAST(unsigned char *, (*out_ecx)), xi_ld32(XI_PTR(unsigned char *, param_1) + (16)), 0u, 0u, 0u, (*out_edx), 0u, 0u, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
-        *out_eax = (fn_10312eed(XI_CAST(unsigned char *, (*out_ecx)), xi_ld32(XI_PTR(unsigned char *, param_1) + (20)), 0u, 0u, 0u, (*out_edx), 0u, 0u, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
-        *out_eax = (fn_10312eed(XI_CAST(unsigned char *, (*out_ecx)), xi_ld32(XI_PTR(unsigned char *, param_1) + (24)), 0u, 0u, 0u, (*out_edx), 0u, 0u, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
-        *out_eax = (fn_10312eed(XI_CAST(unsigned char *, (*out_ecx)), xi_ld32(XI_PTR(unsigned char *, param_1) + (28)), 0u, 0u, 0u, (*out_edx), 0u, 0u, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
-        *out_eax = (fn_10312eed(XI_CAST(unsigned char *, (*out_ecx)), xi_ld32(XI_PTR(unsigned char *, param_1) + (32)), 0u, 0u, 0u, (*out_edx), 0u, 0u, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
-        *out_eax = (fn_10312eed(XI_CAST(unsigned char *, (*out_ecx)), xi_ld32(XI_PTR(unsigned char *, param_1) + (36)), 0u, 0u, 0u, (*out_edx), 0u, 0u, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
-      }
-      return;
-/* COW_LIFTED END */
+    uintptr_t pnx_callee_ecx = 0u;
+    if ((param_1 != 0) && (param_1->f_c != (uintptr_t)(&g_109b2a5c)))
+    {
+        *out_eax = (fn_10312eed((*out_ecx), param_1->f_c, 0u, 0u, 0u, (*out_edx), 0u, 0u, out_eax, &pnx_callee_ecx, out_edx), (uint32_t)(*out_eax));
+        *out_eax = (fn_10312eed((*out_ecx), param_1->f_10, 0u, 0u, 0u, (*out_edx), 0u, 0u, out_eax, &pnx_callee_ecx, out_edx), (uint32_t)(*out_eax));
+        *out_eax = (fn_10312eed((*out_ecx), param_1->f_14, 0u, 0u, 0u, (*out_edx), 0u, 0u, out_eax, &pnx_callee_ecx, out_edx), (uint32_t)(*out_eax));
+        *out_eax = (fn_10312eed((*out_ecx), param_1->f_18, 0u, 0u, 0u, (*out_edx), 0u, 0u, out_eax, &pnx_callee_ecx, out_edx), (uint32_t)(*out_eax));
+        *out_eax = (fn_10312eed((*out_ecx), param_1->f_1c, 0u, 0u, 0u, (*out_edx), 0u, 0u, out_eax, &pnx_callee_ecx, out_edx), (uint32_t)(*out_eax));
+        *out_eax = (fn_10312eed((*out_ecx), param_1->f_20, 0u, 0u, 0u, (*out_edx), 0u, 0u, out_eax, &pnx_callee_ecx, out_edx), (uint32_t)(*out_eax));
+        *out_eax = (fn_10312eed((*out_ecx), param_1->f_24, 0u, 0u, 0u, (*out_edx), 0u, 0u, out_eax, &pnx_callee_ecx, out_edx), (uint32_t)(*out_eax));
+    }
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define free_free_lc_lconv_10322913(a0, a1, a2, a3, a4) free_free_lc_lconv_10322913((struct o_10322913_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

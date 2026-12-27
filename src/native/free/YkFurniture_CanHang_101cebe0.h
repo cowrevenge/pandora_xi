@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t YkFurniture_CanHang(struct o_101cebe0_0 *self);
+uint32_t YkFurniture_CanHang(struct x_YkFurniture *self);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define YkFurniture_CanHang(a0) YkFurniture_CanHang((struct o_101cebe0_0 *)(uintptr_t)(a0))
+#define YkFurniture_CanHang(a0) YkFurniture_CanHang((struct x_YkFurniture *)(uintptr_t)(a0))
 #endif

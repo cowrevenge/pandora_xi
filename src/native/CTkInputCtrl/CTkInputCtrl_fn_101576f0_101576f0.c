@@ -1,38 +1,48 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101576f0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101576f0 */
+#define XI_TYPED
 #include "CTkInputCtrl_fn_101576f0_101576f0.h"
+
+/* not converted yet: XiActorHandle_GetActor */
+#ifdef XI_JUDGE32
 #include "XiActorHandle_GetActor_10081550.h"
-
-uint32_t CTkInputCtrl_fn_101576f0(uint32_t pnx_sp0_src)
+#define XiActorHandle_GetActor(a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(XiActorHandle_GetActor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
+#else
+extern uintptr_t XiActorHandle_GetActor(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+#endif
+uint32_t CTkInputCtrl_fn_101576f0(void)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
-uint32_t eax;
-    uint32_t t1;
-
-    t1 = XiActorHandle_GetActor(XI_CAST(unsigned char *, 0x1047d600u), 0u, 0u, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_edx);
-    if (t1 == 0u)
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_edx = 0u;
+    uintptr_t eax;
+    uintptr_t t1;
+    t1 = XiActorHandle_GetActor((uintptr_t)(&g_1047d600), 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+    if (t1 == 0)
     {
         eax = t1;
         goto L_10157718;
     }
     eax = t1;
-    if (xi_ld32(XI_PTR(unsigned char *, eax) + (112)) == 0u)
+    if (((struct o_101576f0_v2 *)eax)->f_70 == 0)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, eax) + (112));
+        eax = ((struct o_101576f0_v2 *)eax)->f_70;
         goto L_10157718;
     }
-    eax = xi_ld32(XI_PTR(unsigned char *, eax) + (112));
-    if (xi_ld32(XI_PTR(unsigned char *, eax) + (368)) == 2u)
+    eax = ((struct o_101576f0_v2 *)eax)->f_70;
+    if (((struct o_101576f0_v8 *)eax)->f_170 == 2u)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, eax) + (368));
+        eax = ((struct o_101576f0_v8 *)eax)->f_170;
         goto L_10157718;
     }
-    eax = xi_ld32(XI_PTR(unsigned char *, eax) + (368));
-    if (eax == 3u) goto L_10157718;
-    return eax & 0xffffff00u;
-L_10157718: ;
-    return (eax & 0xffffff00u) | 1u;
-    return eax;
+    eax = ((struct o_101576f0_v8 *)eax)->f_170;
+    if (eax == 3u)
+    {
+        goto L_10157718;
+    }
+    return (uint32_t)eax & 0xffffff00u;
+L_10157718:;
+    return ((uint32_t)eax & 0xffffff00u) | 1u;
+    return (uint32_t)eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkInputCtrl_fn_101576f0(a0) CTkInputCtrl_fn_101576f0()

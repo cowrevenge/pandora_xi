@@ -2,10 +2,10 @@
 #define XI_TYPED
 #include "recv_0x04D_fragments_step_getMOTDSigForLang_inner_step_b_100a2c70.h"
 
-uint32_t recv_0x04D_fragments_step_getMOTDSigForLang_inner_step_b(struct o_100a2c70_0 *self, struct o_100a2c70_1 *arg1, uint32_t in_eax)
+uintptr_t recv_0x04D_fragments_step_getMOTDSigForLang_inner_step_b(struct o_100a2c70_0 *self, struct o_100a2c70_1 *arg1, uintptr_t in_eax)
 {
-    uint32_t eax;
-    struct o_100a2c70_ecx *ecx;
+    uintptr_t eax;
+    struct o_100a2c70_v11 *ecx;
     uint32_t edx;
     uint32_t esi;
     if (((int32_t)arg1->f_10) < 0)
@@ -63,11 +63,11 @@ uint32_t recv_0x04D_fragments_step_getMOTDSigForLang_inner_step_b(struct o_100a2
         goto L_100a2cbf;
     }
 L_100a2cb8:;
-    return (eax & 0xffffff00u) | 1u;
+    return ((uint32_t)eax & 0xffffff00u) | 1u;
 L_100a2cbf:;
-    return eax & 0xffffff00u;
+    return (uint32_t)eax & 0xffffff00u;
     return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define recv_0x04D_fragments_step_getMOTDSigForLang_inner_step_b(a0, a1, a2) recv_0x04D_fragments_step_getMOTDSigForLang_inner_step_b((struct o_100a2c70_0 *)(uintptr_t)(a0), (struct o_100a2c70_1 *)(uintptr_t)(a1), (a2))
+#define recv_0x04D_fragments_step_getMOTDSigForLang_inner_step_b(a0, a1, a2) ((uint32_t)(uintptr_t)recv_0x04D_fragments_step_getMOTDSigForLang_inner_step_b((struct o_100a2c70_0 *)(uintptr_t)(a0), (struct o_100a2c70_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2)))

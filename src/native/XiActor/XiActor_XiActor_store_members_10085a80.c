@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "XiActor_XiActor_store_members_10085a80.h"
 
-void XiActor_XiActor_store_members(struct x_XiActor *self, uint32_t arg1)
+void XiActor_XiActor_store_members(struct o_10085a80_0 *self, uint32_t arg1)
 {
     uint32_t eax;
     if (arg1 == 0u)
@@ -20,4 +20,4 @@ L_10085a99:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiActor_XiActor_store_members(a0, a1) XiActor_XiActor_store_members((struct x_XiActor *)(uintptr_t)(a0), (a1))
+#define XiActor_XiActor_store_members(a0, a1) XiActor_XiActor_store_members((struct o_10085a80_0 *)(uintptr_t)(a0), (a1))

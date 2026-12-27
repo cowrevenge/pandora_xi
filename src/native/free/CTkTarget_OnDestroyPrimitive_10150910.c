@@ -1,13 +1,15 @@
-/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10150910 */
-#define XI_TYPED
+/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10150910.c
+   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
 #include "CTkTarget_OnDestroyPrimitive_10150910.h"
 
-void CTkTarget_OnDestroyPrimitive(struct o_10150910_0 *param_1)
+void CTkTarget_OnDestroyPrimitive(uint32_t param_1)
 {
-    param_1->f_8->f_30 = (uint8_t)(param_1->f_8->f_30 | 4);
-    param_1->f_65 = (uint8_t)0;
-    return;
-}
+/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
+   flow. Readability rules do not apply here by design; the file's own header says it is not a
+   reading, and cowdiff against the generated original is what decides whether it is real. */
 
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkTarget_OnDestroyPrimitive(a0) CTkTarget_OnDestroyPrimitive((struct o_10150910_0 *)(uintptr_t)(a0))
+    xi_st8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (8))) + (48), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (8))) + (48)) | 4));
+      xi_st8(XI_PTR(unsigned char *, param_1) + (101), (uint8_t)(0));
+      return;
+/* COW_LIFTED END */
+}

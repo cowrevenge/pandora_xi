@@ -1,14 +1,21 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102b3a70.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102b3a70 */
+#define XI_TYPED
 #include "sqStructArrayPrint_102b3a70.h"
-#include "sq_debug_printf_102858b0.h"
 
-void sqStructArrayPrint(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: sq_debug_printf */
+#ifdef XI_JUDGE32
+#include "sq_debug_printf_102858b0.h"
+#define sq_debug_printf(a0, a2, a3, a4, ...) ((uintptr_t)(uint32_t)(sq_debug_printf)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
+#else
+extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
+#endif
+void sqStructArrayPrint(uint32_t param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-*out_eax = param_1;
-*out_eax = sq_debug_printf(0x103bfe78u, (pnx_esp - 0x18u), out_eax, &pnx_callee_ecx, out_edx);
-return;
-/* COW_LIFTED END */
+    uintptr_t pnx_callee_ecx = 0u;
+    *out_eax = param_1;
+    *out_eax = sq_debug_printf((uintptr_t)(&g_103bfe78), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103bfe78));
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define sqStructArrayPrint(a0, a1, a2, a3, a4) sqStructArrayPrint((a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

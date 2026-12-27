@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "XiActor_GetActorLockFlag_100833f0.h"
 
-void XiActor_GetActorLockFlag(struct o_100833f0_0 *param_1, uint32_t *out_eax)
+void XiActor_GetActorLockFlag(struct o_100833f0_0 *param_1, uintptr_t *out_eax)
 {
     uintptr_t iVar1;
     iVar1 = param_1->f_70;
@@ -11,9 +11,9 @@ void XiActor_GetActorLockFlag(struct o_100833f0_0 *param_1, uint32_t *out_eax)
         *out_eax = 0;
         return;
     }
-    *out_eax = (uint32_t)(((((uint32_t)((short)((uint32_t)iVar1 >> 0x10))) & 0xffffu) << 16) | (((uint32_t)((struct o_100833f0_iVar1 *)iVar1)->f_f2) & 0xffffu));
+    *out_eax = (uint32_t)(((((uint32_t)((short)((uint32_t)iVar1 >> 0x10))) & 0xffffu) << 16) | (((uint32_t)((struct o_100833c0_v12 *)iVar1)->f_f2) & 0xffffu));
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiActor_GetActorLockFlag(a0, a1) XiActor_GetActorLockFlag((struct o_100833f0_0 *)(uintptr_t)(a0), (a1))
+#define XiActor_GetActorLockFlag(a0, a1) XiActor_GetActorLockFlag((struct o_100833f0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

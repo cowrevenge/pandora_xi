@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "CYyMotionQue_SetResource_1001a880.h"
 
-void CYyMotionQue_SetResource(struct o_1001a880_0 *param_1, uint32_t param_2)
+void CYyMotionQue_SetResource(struct o_1001a850_0 *param_1, uintptr_t param_2)
 {
-    param_1->f_34 = param_2;
+    param_1->a_34[0].f_0 = param_2;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CYyMotionQue_SetResource(a0, a1) CYyMotionQue_SetResource((struct o_1001a880_0 *)(uintptr_t)(a0), (a1))
+#define CYyMotionQue_SetResource(a0, a1) CYyMotionQue_SetResource((struct o_1001a850_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1))

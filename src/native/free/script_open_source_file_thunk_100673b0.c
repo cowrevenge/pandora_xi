@@ -1,36 +1,18 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100673b0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100673b0 */
+#define XI_TYPED
 #include "script_open_source_file_thunk_100673b0.h"
 #include "script_open_source_file_10065e00.h"
 
-uint32_t script_open_source_file_thunk(unsigned char *self, uint32_t arg0, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uint32_t script_open_source_file_thunk(struct o_100673b0_0 *self, uintptr_t arg0, uint32_t eax, uint32_t ecx, uint32_t edx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
     uint32_t result = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-/*
-     * Original:
-     *   add ecx, 0x20
-     *   jmp 0x10065e00
-     *
-     * This is a tail call.  The target must see the caller's stack frame:
-     *   [esp]     = return address of our caller
-     *   [esp + 4] = arg0
-     *
-     * cow_thiscall() emulates a normal call, so it will push one stack
-     * argument and a return address.  Raise (uint32_t)(pnx_sp0_src + (uint32_t)(0)) by those 8 bytes before
-     * invoking it so the callee's effective esp is exactly (uint32_t)(pnx_sp0_src + (uint32_t)(0)).
-     */
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x8u);
-
-    result = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(script_open_source_file((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x20u), arg0, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx))));
-    /*
-     * The original leaves eax and edx exactly as the tail-called function
-     * left them.  cow_thiscall() returns eax and leaves edx in (*out_edx).
-     */
+    result = script_open_source_file((struct o_10065e00_0 *)(&self->p_20), arg0, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx);
     return result;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define script_open_source_file_thunk(a0, a1, a2, a3, a4, a5, a6) script_open_source_file_thunk((struct o_100673b0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6))

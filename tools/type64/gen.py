@@ -10,14 +10,18 @@ def kind(t):
 # ---------------------------------------------------------------- names and layouts
 HINT={}; LAY={}; GN={}; ALI={}
 def hints(live):
+    for u in UN.values(): u.st={}
     for e in sorted(live):
         u=UN[e]
         for i,(pn,ty) in enumerate(u.params):
-            t=f(u.vars[pn][1])
+            t=f(dtv(u,('p',pn)) if pn in u.track else dtv(u,('p','*'+pn)) if '*'+pn in u.track else u.vars[pn][1])
             if t.obj: HINT.setdefault(id(fo(t.obj)),'o_%s_%d'%(e,i))
         for n,v in sorted(u.vars.items()):
             t=f(v[1])
             if t.obj: HINT.setdefault(id(fo(t.obj)),'o_%s_%s'%(e,n))
+        for j,t in enumerate(u.ut.values()):                         # the places are met in the order of the text
+            t=f(t)
+            if t.obj: HINT.setdefault(id(fo(t.obj)),'o_%s_v%d'%(e,j))
         t=f(u.rtv)
         if t.obj: HINT.setdefault(id(fo(t.obj)),'o_%s_r'%e)
 def oname(o):
@@ -26,21 +30,32 @@ def oname(o):
     if o.imgs: return 'o_%x'%min(o.imgs)
     if id(o) not in HINT: HINT[id(o)]='o_n%d'%len(HINT)
     return HINT[id(o)]
+SIM={}; ACT=[]; CYC=set()
 def simple(o):
     """T when the object is only ever a T or an array of T"""
-    o=fo(o)
-    if o.names: return None
+    o=fo(o); k=id(o)
+    if k in SIM: return SIM[k]
+    if k in ACT: CYC.add(k); return None          # a pointer to itself needs a name
+    ACT.append(k)
+    try: r=simple_(o)
+    finally: ACT.pop()
+    SIM[k]=None if k in CYC else r
+    return SIM[k]
+def simple_(o):
+    if o.names or o.subs or o.step and o.step!=max([w for _z,w in o.cells]+[0]): return None
+    if o.wm&~1 or o.bad: return None
     ks=set(o.cells); ws=set(w for _o,w in ks)|set(st for _o,st in o.idx)
     if any(off for off,_ in ks) or any(off for off,_ in o.idx) or len(ws)!=1: return None
-    w=ws.pop(); ts=[o.cells[k] for k in ks]
+    w=ws.pop()
+    if o.siz>w or o.wm and w!=4: return None
+    ts=[o.cells[k] for k in ks]
     for eo in o.idx.values():
         eo=fo(eo)
-        if set(eo.cells)!={(0,w)}: return None
+        if set(eo.cells)!={(0,w)} or eo.names or eo.subs or eo.idx or eo.siz>w or eo.wm&~1: return None
         ts.append(eo.cells[(0,w)])
     r=[ctype(t,w) for t in ts]
     if len(set(r))!=1: return None
     return r[0]
-_depth=[0]
 def ctype(t,w=4):
     t=f(t)
     if w==1: return 'uint8_t'
@@ -54,76 +69,195 @@ def ctype(t,w=4):
     if k=='word': return 'uintptr_t'
     return ptype(t.obj)
 def ptype(o):
-    o=fo(o); _depth[0]+=1
-    if not o.cells and not o.idx and not o.names and not o.imgs: _depth[0]-=1; return 'void *'
-    try:
-        s=simple(o) if _depth[0]<5 else None
-    finally: _depth[0]-=1
+    o=fo(o)
+    if not o.cells and not o.idx and not o.subs and not o.imgs and not o.siz and not o.wm and not o.step: return 'void *'
+    s=simple(o)
     return (s+' *' if not s.endswith('*') else s+'*') if s else 'struct %s *'%oname(o)
+def scal(t,w):
+    c=ctype(t,w); return not c.endswith('*') and c!='uintptr_t'
+MARK={}
+def arrn(b,st,u=False): return 'a_%x%s'%(b,'_%d'%st if u else '')
 def layout(o):
-    """[(off, size, text32, name)] members in order; raises No when two views overlap"""
+    """[(off, size, kind, what)] in order. kinds: cell value | uni [cells and plain arrays] | arr (stride, count, element object, plain type)"""
     o=fo(o)
     if id(o) in LAY:
         if isinstance(LAY[id(o)],No): raise LAY[id(o)]
         return LAY[id(o)]
-    try:
-        it=[]
-        for (off,w),t in o.cells.items():
-            if off<0: raise No('negative offset')
-            it.append([off,w,'cell',t])
-        groups=[]
-        for off,st in sorted(o.idx):
-            if off<0: raise No('negative offset')
-            eo=fo(o.idx[(off,st)])
-            if set(x for x,_ in eo.cells)!={0} or len(eo.cells)!=1: raise No('two views of an array element')
-            (_z,w),t=list(eo.cells.items())[0]
-            if w>st: raise No('elements overlap')
-            for g in groups:
-                if g[1]==st and g[0]<=off and off+w<=g[0]+st: g[2].append((off-g[0],w,t)); break
-            else: groups.append([off,st,[(0,w,t)]])
-        it.sort(key=lambda x:(x[0],-x[1]))
-        starts=sorted([x[0] for x in it]+[g[0] for g in groups])
-        out=[]
-        for g in groups:
-            tp={(d_,w_):ctype(t_,w_) for d_,w_,t_ in g[2]}
-            same=lambda s_: any(x_[0]==s_ and tp.get(((s_-g[0])%g[1],x_[1]))==ctype(x_[3],x_[1]) for x_ in it)
-            nx=[s for s in starts if s>g[0] and s>=g[0]+g[1] and not same(s)]
-            # members of the first element read without an index sit inside the array
-            cnt=(nx[0]-g[0])//g[1] if nx else 0
-            ms=sorted(g[2])
-            for a,b in zip(ms,ms[1:]):
-                if a[0]==b[0] or a[0]+a[1]>b[0]: raise No('array element views overlap')
-            out.append((g[0],max(cnt,1)*g[1],'arr',(g[1],cnt,ms)))
-        ali={}
-        for x in it:
-            hit=[a for a in out if a[2]=='arr' and a[0]<=x[0] and (a[3][1]==0 or x[0]<a[0]+a[1])]
-            done=False
-            for a in hit:
-                st,cnt,ms=a[3]; q,d=divmod(x[0]-a[0],st)
-                m=[z for z in ms if z[0]==d and z[1]==x[1] and ctype(z[2],z[1])==ctype(x[3],x[1])]
-                if m and (cnt or q<64):
-                    ali[(x[0],x[1])]='a_%x[%d]%s'%(a[0],q,'' if len(ms)==1 and ms[0][1]==st else '.m_%x'%d); done=True; break
-            if done: continue
-            if hit and any(a[3][1] for a in hit): raise No('array and field overlap')
-            out.append(tuple(x))
-        ALI[id(o)]=ali
-        out.sort(key=lambda x:(x[0],-x[1]))
-        res=[]
-        for a in out:
-            if res and res[-1][0]+res[-1][1]>a[0]:
-                p=res[-1]
-                if p[2]=='arr' or a[2]=='arr': raise No('array and field overlap')
-                vs=p[3] if p[2]=='uni' else [p]
-                for v in vs+[a]:
-                    if '*' in ctype(v[3],v[1]) or ctype(v[3],v[1])=='uintptr_t': raise No('a pointer overlaps another field')
-                end=max(p[0]+p[1],a[0]+a[1]); res[-1]=(p[0],end-p[0],'uni',vs+[a])
-            else: res.append(a)
-        out=res
-        for i,a in enumerate(out):
-            if a[2]=='arr' and a[3][1]==0 and i!=len(out)-1: raise No('array of unknown length inside')
-        LAY[id(o)]=out
+    LAY[id(o)]=No('an object inside itself')
+    try: LAY[id(o)]=_layout(o)
     except No as x: LAY[id(o)]=x; raise
-    return out
+    return LAY[id(o)]
+def _layout(o):
+    size=C.extent(o); ali={}; ALI[id(o)]=ali; ar=[]; lost=[]
+    for (b,st),e in sorted(o.idx.items()):
+        e=fo(e); sm=simple(e) if set(e.cells)=={(0,st)} else None
+        if sm is None and not(e.cells or e.idx or e.wm or e.subs): e.cells[(0,1)]=TV(); f(e.cells[(0,1)]).num=1     # nothing read, only pointed at
+        if sm is None:
+            try: layout(e)
+            except No: lost.append((b,st)); continue
+        ar.append((b,st,e,sm))
+    def element(x,w,ct,a):
+        """cell (x, w) is a field of an element of array a"""
+        b,st,e,sm=a; q,d=divmod(x-b,st)
+        if x<b or q>=256: return None
+        if sm: return (q,None) if d==0 and w==st and sm==ct else None
+        if (d,w) in e.cells and ctype(e.cells[(d,w)],w)==ct: return q,look(e,d,w)
+        return None
+    have=set(o.cells)
+    for a in range(o.wm.bit_length()):
+        if o.wm>>a&1 and (a,4) not in have:
+            if any(b<=a and haswide(e) and (fo(e).wm>>((a-b)%st)&1 or ((a-b)%st,4) in e.cells) for b,st,e,_s in ar): continue
+            t=o.cells[(a,4)]=TV(); t.cp=1
+    it=[]; al={}
+    for (x,w),t in o.cells.items():
+        if x<0: raise No('negative offset')
+        ct=ctype(t,w); hit=None
+        for a in ar:
+            r=element(x,w,ct,a)
+            if r is not None: hit=(a,r); break
+        if hit: al[(x,w)]=hit
+        else: it.append((x,w,'cell',t))
+    out=list(it)
+    for a in ar:
+        b,st,e,sm=a
+        nx=[x for x,w,_k,_t in it if x>=b+st]+[c[0] for c in ar if c[0]>=b+st]
+        cnt=(min(nx)-b)//st if nx else max((size-b)//st,1)
+        out.append((b,cnt*st,'arr',(st,cnt,e,sm)))
+    end={(b,z[0]):z[1] for b,_n,k,z in out if k=='arr'}
+    for (x,w),(a,r) in al.items():
+        q,inner=r; b,st,e,sm=a
+        if q<end[(b,st)]: ali[(x,w)]=((b,st),'[%d]%s'%(q,'' if inner is None else inner[0]),e.cells[(0,st)] if inner is None else inner[1])
+        else: out.append((x,w,'cell',o.cells[(x,w)]))
+    num=lambda v: scal(v[3],v[1]) if v[2]=='cell' else v[3][3] is not None and not v[3][3].endswith('*') and v[3][3]!='uintptr_t'
+    big=[v for v in out if not num(v)]; cf=CONF[id(o)]=set((b,-st) for b,st in lost); keep=[]
+    big.sort(key=lambda x:(x[0],x[2]!='cell',-x[1])); at_=-1
+    for v in big:                                                 # pointers stay, what overlaps them cannot be read
+        if v[0]<at_:
+            cf.add((v[0],v[1] if v[2]=='cell' else -v[3][0])); continue
+        keep.append(v); at_=v[0]+v[1]
+    iv=[(v[0],v[0]+v[1]) for v in keep]
+    for v in out:
+        if num(v):
+            if any(a<v[0]+v[1] and v[0]<b for a,b in iv): cf.add((v[0],v[1]) if v[2]=='cell' else (v[0],-v[3][0]))
+            else: keep.append(v)
+    out=keep; out.sort(key=lambda x:(x[0],-x[1])); res=[]
+    for a in out:
+        if res and res[-1][0]+res[-1][1]>a[0]:
+            p=res[-1]; vs=p[3] if p[2]=='uni' else [p]
+            end_=max(p[0]+p[1],a[0]+a[1]); res[-1]=(p[0],end_-p[0],'uni',vs+[a])
+        else: res.append(a)
+    if res and res[-1][0]+res[-1][1]>size and o.step: raise No('elements overlap')
+    return res
+CONF={}
+def inuni(o,off,k,st=None):
+    for x in layout(o):
+        if x[2]=='uni' and any(v[0]==off and v[2]==k and (v[1]==st if k=='cell' else v[3][0]==st) for v in x[3]): return True
+    return False
+def look(o,off,w,fk=None):
+    """text after an lvalue of o for its w bytes at off, and their variable. Starts with '.'"""
+    layout(o); o=fo(o)
+    if (off,w) in ALI[id(o)]:
+        (b,st),tx,t=ALI[id(o)][(off,w)]; return '.%s%s'%(arrn(b,st,inuni(o,b,'arr',st)),tx),t
+    if (off,w) not in o.cells: raise No('no member')
+    if (off,w) in CONF.get(id(o),()): raise No('a pointer overlaps another field')
+    return ('.f_%x_%d'%(off,w) if inuni(o,off,'cell',w) else '.'+fname(o,off,w)),o.cells[(off,w)]
+def arrof(o,off,st):
+    """the array of stride st that covers off: (start, element object, offset in the element, plain type)"""
+    for x in layout(o):
+        for y in x[3] if x[2]=='uni' else [x]:
+            if y[2]=='arr' and y[3][0]==st and y[0]<=off<y[0]+st: return y[0],y[3][2],off-y[0],y[3][3]
+    raise No('an array over other fields' if any(z[1]<0 for z in CONF.get(id(fo(o)),())) else 'no array member')
+def looki(o,off,st,w,ix):
+    b,e,d,sm=arrof(o,off,st); n='.%s[%s]'%(arrn(b,st,inuni(o,b,'arr',st)),ix)
+    if sm:
+        if d or w!=st: raise No('part of a plain element')
+        return n,e.cells[(0,st)]
+    r,t=look(e,d,w); return n+r,t
+def star(ct): return ct+('*' if ct.endswith('*') else ' *')
+def at(o,off,ix=None,st=None):
+    """(text after an lvalue of o, type of a pointer to it) for the byte at off (ix: in element ix of the array there)"""
+    L=layout(o); o=fo(o)
+    if ix is not None:
+        b,e,d,sm=arrof(o,off,st); n='.%s[%s]'%(arrn(b,st,inuni(o,b,'arr',st)),ix)
+        if not d: return n,star(sm) if sm else 'struct %s *'%oname(e)
+        if sm: raise No('part of a plain element')
+        r,ty=at(e,d); return n+r,ty
+    for x in L:
+        for y in x[3] if x[2]=='uni' else [x]:
+            if y[2]=='cell' and y[0]==off: return look(o,off,y[1])[0],star(ctype(y[3],y[1]))
+        for y in x[3] if x[2]=='uni' else [x]:
+            if y[2]=='arr' and y[0]<=off<y[0]+y[1]:
+                q,d=divmod(off-y[0],y[3][0]); n='.%s[%d]'%(arrn(y[0],y[3][0],x[2]=='uni'),q)
+                if not d: return n,star(y[3][3]) if y[3][3] else 'struct %s *'%oname(y[3][2])
+                if y[3][3]: continue
+                r,ty=at(y[3][2],d); return n+r,ty
+        for y in x[3] if x[2]=='uni' else [x]:
+            if y[0]<=off<y[0]+y[1]:
+                if y[2]=='cell' and scal(y[3],y[1]): return look(o,y[0],y[1])[0],'+%d'%(off-y[0])
+                if y[2]=='arr' and y[3][3] and scal(next(iter(fo(y[3][2]).cells.values())),y[3][0]): return '.%s'%arrn(y[0],y[3][0],x[2]=='uni'),'+%d'%(off-y[0])
+    if o.step and off>=o.step: raise No('past the element')
+    MARK.setdefault(id(o),set()).add(off); need(o); return '.p_%x'%off,'unsigned char *'
+def grown(o,a):
+    """by how many bytes the 64-bit layout has moved byte a of o"""
+    n=0; o=fo(o); al=ALI
+    for x in layout(o):
+        if x[0]>=a: break
+        if x[2]=='cell' and x[1]==4 and wide(x[3]): n+=4
+        if x[2]=='arr':
+            st,cnt,e,sm=x[3]; g=grown(e,st) if not sm else 4 if st==4 and wide(e.cells[(0,4)]) else 0
+            if g: q,d=divmod(min(a-x[0],x[1]),st); n+=q*g+(grown(e,d) if d and not sm else 0)
+    return n
+SAME={}
+def same_bytes(s_,off,v):
+    """what is read through v must lie, in the 64-bit layout too, where s_ has it"""
+    s_,v=fo(s_),fo(v)
+    if s_ is v and not off: return
+    k=(id(s_),off,id(v))
+    if k not in SAME:
+        try: SAME[k]=same_(s_,off,v)
+        except No as x: SAME[k]=None if v.bad or s_.bad and not haswide(v) and not haswide(s_) else str(x)
+    if SAME[k]: raise No(SAME[k])
+def same_(s_,off,v):
+    if not haswide(s_) and not haswide(v): return None
+    if s_.step and off>=s_.step: off%=s_.step
+    if s_.step and not v.step and C.extent(v)>s_.step: return 'a view of several elements'
+    if v.step and v.step!=s_.step:
+        for x in layout(s_):
+            if x[2]=='arr' and x[0]<=off and x[3][0]==v.step: return same_(fo(x[3][2]),off-x[0],v) if off-x[0]<v.step and off==x[0] else None
+        return 'an array seen as something else' if haswide(v) or any(o_>=off for o_ in ptrs(s_)) else None
+    g0=grown(s_,off)
+    for x in layout(v):
+        for y in x[3] if x[2]=='uni' else [x]:
+            if grown(s_,off+y[0])-g0!=grown(v,y[0]): return 'two kinds of object in one place'
+            if y[2]=='cell' and y[1]==4 and wide(y[3])!=bool(any(p==off+y[0] for p in ptrs(s_))) and (off+y[0]<C.extent(s_) or wide(y[3])): return 'a pointer to one, a number to the other'
+            if y[2]=='arr' and not haswide(y[3][2]) and any(p>=off+y[0] for p in ptrs(s_)): return 'bytes of an object that holds pointers'
+    return None
+TAINT=set()
+def taint():
+    """a relation between two views that no single line of text shows (one field, one table of methods, one variable inside
+    another) is checked here. Where the layouts do not agree, nobody may look through the smaller view"""
+    TAINT.clear(); done=set()
+    for a,d,b,tg in C.REL:
+        a,b=fo(a),fo(b)
+        if a is b or tg[0] in('a','i') or (id(a),d,id(b)) in done: continue
+        done.add((id(a),d,id(b)))
+        try: same_bytes(a,d,b)
+        except No: TAINT.add(id(b))
+    return len(TAINT)
+PT={}
+def ptrs(o):
+    """offsets of all pointer-wide fields"""
+    o=fo(o)
+    if id(o) in PT: return PT[id(o)]
+    r=[]
+    for x in layout(o):
+        if x[2]=='cell' and x[1]==4 and wide(x[3]): r.append(x[0])
+        if x[2]=='arr':
+            st,cnt,e,sm=x[3]
+            if haswide(e):
+                q=[0] if sm else ptrs(e)
+                for i in range(min(cnt,256)): r+=[x[0]+i*st+z for z in q]
+    PT[id(o)]=r; return r
 FN={}
 def fname(o,off,w):
     o=fo(o)
@@ -131,63 +265,130 @@ def fname(o,off,w):
         for n,(fo_,fw,cnt,ty) in CL.get(c,{}).items():
             if fo_==off and fw==w and cnt==1 and not n.startswith('field_0x'): return n
     return 'f_%x'%off
-def member(o,off,w):
-    L=layout(o); o=fo(o)
-    if (off,w) in ALI[id(o)]: return ALI[id(o)][(off,w)]
-    for x in L:
-        if x[2]=='cell' and x[0]==off and x[1]==w: return fname(o,off,w)
-        if x[2]=='uni' and any(v[0]==off and v[1]==w for v in x[3]): return 'f_%x_%d'%(off,w)
-    raise No('no member')
-def member_idx(o,off,st,w):
-    for x in layout(o):
-        if x[2]=='arr' and x[3][0]==st:
-            for d,mw,t in x[3][2]:
-                if x[0]+d==off and mw==w:
-                    one=len(x[3][2])==1 and mw==st
-                    return 'a_%x'%x[0],('' if one else '.m_%x'%d)
-    raise No('no array member')
 STR=set(); GL={}
+OPQ={}
 def need(o):
+    """o is read here: its layout must be known. What it only points at may stay a name."""
     o=fo(o)
     if id(o) in STR: return
-    STR.add(id(o)); layout(o)
-    for t in list(o.cells.values())+[t for e in o.idx.values() for t in fo(e).cells.values()]:
-        t=f(t)
-        if t.obj and kind(t)=='ptr' and simple(t.obj) is None: need(t.obj)
+    if id(o) in TAINT: raise No('seen in two ways that do not agree')
+    L=layout(o); STR.add(id(o))
+    for t in list(o.cells.values()): point(t)
+    for x in L:
+        for y in x[3] if x[2]=='uni' else [x]:
+            if y[2]=='arr':
+                if y[3][3] is None: need(y[3][2])
+                else: point(next(iter(fo(y[3][2]).cells.values())))
+def point(t):
+    t=f(t)
+    while t.obj is not None and kind(t)=='ptr':
+        o=fo(t.obj)
+        if simple(o) is None:
+            try: need(o)
+            except No: OPQ[id(o)]=o
+            return
+        c=list(o.cells.values())+[x for e in o.idx.values() for x in fo(e).cells.values()]
+        t=f(c[0])
+CODE=set()
 def gvar(a):
     """(name, 'scalar'|'array'|'struct', Obj) of the variable at image address a"""
-    if a<TEXT_HI: raise No('code address')
-    o=img(a); s=simple(o)
-    if len(o.imgs)>1 and not o.names and s is None: pass
-    if s is None: need(o); GL[a]=('struct',o); return 'g_%x'%a,'struct',o
-    if o.idx: GL[a]=('array',o); return 'g_%x'%a,'array',o
-    if not o.cells: raise No('variable nobody reads')
-    GL[a]=('scalar',o); return 'g_%x'%a,'scalar',o
+    o=img(a); sm=simple(o)
+    if sm is None:
+        need(o); GL[a]=('struct',o); return 'g_%x'%a,'struct',o
+    GL[a]=('array' if o.idx else 'scalar',o); return 'g_%x'%a,GL[a][0],o
+def stor(u,v):
+    """(kind, value) a followed variable is kept as: what all its values are, or a pointer-wide word"""
+    if v in u.st: return u.st[v]
+    if v[0]=='*' or any(x[0]==v for x in u.pas): r=('word',None)
+    else:
+        ts=[u.dt[d] for d in u.flow.defs[v] if d in u.dt and not(d[0]=='p' and v not in [p for p,_t in u.params])]+[u.ut[i] for i in u.rd.get(v,()) if i in u.ut]
+        ks=set(kind(t) for t in ts)-({'u32'} if False else set())
+        if ks<={'u32'}: r=('u32',None)
+        elif ks=={'ptr'} and len(set(ptype(f(t).obj) for t in ts))==1: r=('ptr',ts[0])
+        else: r=('word',None)
+    u.st[v]=r; return r
+def pstor(c,pn):
+    """the same for a parameter as its callers see it"""
+    if pn in c.track: return stor(c,pn)
+    t=c.vars[pn][1]; return kind(t),t
 class G:
     __slots__=('s','k','t','c','lin','p')
     def __init__(x,s,k='u32',t=None,c=None,lin=None,p=0): x.s=s;x.k=k;x.t=t;x.c=c;x.lin=lin;x.p=p   # p: 1 = needs brackets
-def br(g): return '(%s)'%g.s if g.p else g.s
+def br(g): return '(%s)'%g.s if g.p and not isinstance(g.p,str) else g.s
+def lab(u,c):
+    if not c: return 0
+    if c not in u.entries: raise No('entry label not known')
+    return u.entries.index(c)+1
+def ent(c,g):
+    v=int(re.sub('[uU]','',g.s),0) if re.match(r'^\(*(0[xX][0-9a-fA-F]+|\d+)[uU]?\)*$',g.s) else None
+    if g.k=='code': v=int(g.s[2:],16)
+    if v is None: raise No('entry label not known')
+    return '%du'%lab(c,v)
 def ixs(x,g):
     if g.k=='n' or g.c is not None: return x
     return '(int32_t)(%s)'%x if not re.match(r'^\w+$',x) else '(int32_t)'+x
+def gfx(b): return b=='F' or isinstance(b,int)      # an address that is not held in a variable
+def sized(c,pn,x):
+    """a number of bytes asked from the allocator: pointers in it take twice the room in 64-bit"""
+    return 'XI_ROOM(%s)'%x if C.ALLOC.search(c.name) and re.search(r'size|len|bytes',pn) else x
+TYPED=None       # the units that are written; a call to any other goes to the unit as it is now
+UPS=re.compile(r'\bpnx_sp0(?:_src)?\)*\s*\+\s*\(*(?:uint32_t\)\s*\(*)?(?:0x[0-9a-fA-F]+|\d)')
+def reads_up(c):
+    """it takes arguments from the caller's stack by address: there is none any more"""
+    if not hasattr(c,'ups'): c.ups=bool(UPS.search(re.sub(r'pnx_esp\s*=[^;]*;','',T.code(open(c.path,encoding='utf-8',errors='replace').read()))))
+    return c.ups
+def ptypes(c):
+    """how a unit that is not converted yet is called from converted code"""
+    r=[]
+    for pn,ty in c.params:
+        if STK.match(pn): r.append(None)
+        elif pn=='pnx_entry' or pn.startswith('pnx_'): r.append(ty)
+        elif '*'+pn in c.track: r.append('uintptr_t *')
+        elif width_of(ty)[1]=='u32': r.append('uintptr_t')
+        else: r.append(ty)
+    return r
+def pending(c,old=False):
+    """the text that lets converted code call it: in the judge the unit itself, with a stack of its own; in the 64-bit
+    build a function that is still to be written"""
+    ts=ptypes(c); ps=[]; as_=[]; up=reads_up(c)               # up: the words that lay on the stack for it come last
+    for i,((pn,ty),t) in enumerate(zip(c.params,ts)):
+        if t is None:
+            if old: ps.append('a%d'%i)
+            as_.append(('(%s)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00)' if up else '(%s)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00)')%ty); continue
+        ps.append('a%d'%i)
+        as_.append('(%s)(uintptr_t)(a%d)'%(ty,i) if t in('uintptr_t','uintptr_t *') else '(a%d)'%i)
+    call='(%s)(%s)'%(c.name,', '.join(as_)); r=c.ret
+    if up: ps.append('...')
+    if r in('uint32_t','int32_t') and not old: call='((uintptr_t)(uint32_t)%s)'%call
+    m='#define %s(%s) %s'%(c.name,', '.join(ps),call)
+    if old: return m
+    stem=os.path.basename(c.path)[:-2]
+    return '/* not converted yet: '+c.name+' */\n#ifdef XI_JUDGE32\n#include "%s.h"\n%s\n#else\nextern %s %s(%s);\n#endif\n'%(stem,m,'uintptr_t' if r in('uint32_t','int32_t') else r,c.name,', '.join([t for t in ts if t]+['...']*up) or 'void')
 class Gen:
-    def __init__(s,u): s.u=u; s.calls=set()
-    def co(s,g,want,t=None):
+    def __init__(s,u): s.u=u; s.calls=set(); s.pend=set(); s.upx={}; s.esp=None; s.stk=set()
+    def co(s,g,want,t=None,poly=False):
         """text of g as `want`: 'u32','word','ptr' (of t)"""
         k=g.k
-        if k=='off': raise No('address inside an object kept as a value')
         if g.c is not None and not g.lin:
             if want=='ptr':
                 if g.c==0: return '0'
                 raise No('number as pointer')
             return g.s
+        if want=='ptr' and isinstance(g.p,str): return '%s(%s)0)'%(g.p,ptype(f(t).obj))
         if want=='ptr':
-            pt=ptype(f(t).obj)
-            if k=='addr': return s.addrof(g,t)
-            if k=='ptr': return g.s
+            pt=ptype(f(t).obj); v_=f(t).obj
+            if k=='code': return '(%s)%s'%(pt,g.s)
+            if k in('addr','off'):
+                x,ty,o_,d_=s.addrof(g); same_bytes(o_,d_,v_); return x if ty==pt else '(%s)(%s)'%(pt,x)
+            if g.t is not None and f(g.t).obj is not None: same_bytes(f(g.t).obj,0,v_)
+            if k=='ptr': return '(%s)%s'%(pt,br(g)) if g.t is None or f(g.t).obj is None or ptype(f(g.t).obj)!=pt else g.s
             if k=='word': return '(%s)%s'%(pt,br(g))
             raise No('32-bit number as pointer')
-        if k=='addr': g=G(s.addrof(g,None),'ptr',p=1); k='ptr'
+        if k=='code':
+            if want=='word': return '(uintptr_t)'+g.s
+            raise No('code address used as a number')
+        if k in('addr','off'):
+            g=G(s.addrof(g)[0],'ptr',p=1); k='ptr'
         if want=='word':
             if k=='ptr': return '(uintptr_t)%s'%br(g)
             return g.s
@@ -196,57 +397,106 @@ class Gen:
             if k=='word': return '(uint32_t)%s'%br(g)
             if k=='ptr': raise No('pointer used as a number')
         return g.s
-    def addrof(s,g,t):
-        b,off,idx=g.lin
-        if idx or not isinstance(b[0],int): raise No('address inside an object')
-        a=b[0]+off
-        if a in CANON: raise No('address inside an object')
-        n,kd,o=gvar(a)
-        if t is not None and fo(f(t).obj) is not o: raise No('two types')
-        return n if kd=='array' else '&'+n
+    def root(s,b,off):
+        """(name, kind, Obj, offset) of the variable the fixed address lies in"""
+        if b=='F':
+            r,d=s.u.fown.get(off,(off,0)); o=fo(C.frame(s.u,r)); n='l_%x'%-r; sm=simple(o)
+            if sm is None:
+                need(o); kd='struct'
+            else: kd='array' if o.idx else 'scalar'
+            s.locs[r]=(n,kd,o); return n,kd,o,d
+        a=b+off; r,d=OWN.get(a,(a,0)); n,kd,o=gvar(r); return n,kd,o,d
+    def inner(s,b,off):
+        """the same for a place inside a larger variable, or in an array of structs: a pointer to what is there"""
+        n,kd,o,d=s.root(b,off)
+        if kd!='struct' or not d and not o.step: return None
+        w=fo(s.u.fro[off] if b=='F' else img(b+off))
+        if not d: return '(&%s)'%n,w
+        r,ty=at(o,d); same_bytes(o,d,w); x='&%s%s'%(n,r) if ty[0]!='+' else '((unsigned char *)&%s%s + %s)'%(n,r,ty[1:])
+        return ('((%s)%s)'%(ptype(w),x) if ptype(w)!=ty else '(%s)'%x),w
+    def addrof(s,g):
+        """(the address g stands for, its type, object, offset)"""
+        b,off,idx=g.lin; ix=st=None; q=None
+        if idx: ix,st=idx[0]
+        if gfx(b[0]): q=s.inner(b[0],off)
+        if gfx(b[0]) and q is None:
+            n,kd,o,d=s.root(b[0],off)
+            if kd!='struct':
+                w=max([w for _z,w in o.cells]+[w for _z,w in o.idx])
+                if ix is None and not d: return (n if kd=='array' else '&'+n),star(simple(o)),o,0
+                if kd=='array' and not d and st==w: return '&%s[%s]'%(n,ix),star(simple(o)),o,0
+                if kd=='array' and ix is None and d%w==0: return '&%s[%d]'%(n,d//w),star(simple(o)),o,0
+                raise No('inside a plain value')
+            pre=n+'.'; base='&'+n
+        else:
+            if q is not None: e,o=q; d=0
+            else: o=fo(f(b[1]).obj); d=off; e=b[0] if kind(b[1])=='ptr' else '((%s)%s)'%(ptype(o),b[0])
+            if simple(o):
+                w=max([w for _z,w in o.cells]+[w for _z,w in o.idx])
+                if ix is not None and not d and st%w==0: return '&%s[%s%s]'%(e,ix if st==w else '(%s)'%ix,'' if st==w else ' * %d'%(st//w)),star(simple(o)),o,0
+                if ix is None and d%w==0: return ('%s + (%d)'%(e,d//w) if d else e),star(simple(o)),o,0
+                raise No('inside a plain value')
+            if o.step:
+                q,d=divmod(d,o.step)
+                if q: e='(%s + (%d))'%(e,q)
+                if ix is not None and not d and st%o.step==0: return '%s + (%s)%s'%(e,ix,'' if st==o.step else ' * %d'%(st//o.step)),ptype(o),o,0
+            pre=e+'->'; base=e; need(o)
+        if ix is None and not d: return base,ptype(o),o,0
+        r,ty=at(o,d,ix,st)
+        if ty[0]=='+': return '((unsigned char *)&%s + %s)'%(pre+r[1:],ty[1:]),'unsigned char *',o,d
+        if ix is not None:
+            b_,e_,d_,sm=arrof(o,d,st); return '&'+pre+r[1:],ty,e_,d_
+        return '&'+pre+r[1:],ty,o,d
     def place(s,lin,w,fk):
         """(lvalue text, kind, tv)"""
-        (b,bt),off,idx=lin
-        if isinstance(b,int):
-            a=b+off
-            if a in CANON: r,d=CANON[a]
-            else: r,d=a,0
-            n,kd,o=gvar(r)
-            if kd=='struct': pre=n+'.'
-            elif kd=='array': 
-                if d: raise No('inside array')
-                pre=None; base=n
-            else:
-                if d or idx: raise No('inside scalar')
-                pre=None; base=n
+        (b,bt),off,idx=lin; v_=s.inner(b,off) if gfx(b) else None
+        if gfx(b) and v_ is None: base,kd,o,d=s.root(b,off); pre=base+'.' if kd=='struct' else None
         else:
-            o=fo(f(bt).obj); d=off; sm=simple(o)
-            if kind(bt)=='ptr': base=b
-            else: base='((%s)%s)'%(ptype(o),b)
-            pre=None if sm else base+'->'
-            if not sm: need(o)
-            kd='ptr'
-        if idx:
-            ix,sc=idx[0]
-            t=fo(o.idx[(d,sc)]).cells[(0,w)]
-            if pre is None: 
+            if v_ is not None: base,o=v_; d=0; sm=simple(o)
+            else:
+                o=fo(f(bt).obj); d=off; sm=simple(o)
+                base=b if kind(bt)=='ptr' else '((%s)%s)'%(ptype(o),b)
+            pre=None if sm else base+'->'; kd='ptr'
+            if not sm:
+                need(o)
+                if o.step and d>=o.step: q,d=divmod(d,o.step); pre='%s[%d].'%(base,q)
+        if pre is None:
+            z=max([w_ for _z,w_ in o.cells]+[w_ for _z,w_ in o.idx])
+            if w!=z or d%z: raise No('inside a plain value')
+            if idx:
+                ix,sc=idx[0]
                 if sc!=w: raise No('stride')
-                r='%s[%s]'%(base,ix)
+                r='%s[%s%s]'%(base,ix,' + %d'%(d//z) if d else ''); t=fo(o.idx[(0,sc)]).cells[(0,w)] if (0,sc) in o.idx else o.cells[(0,w)]
+            elif d: r='%s[%d]'%(base,d//z); t=o.cells[(0,w)] if (0,w) in o.cells else fo(o.idx[(0,w)]).cells[(0,w)]
             else:
-                n1,n2=member_idx(o,d,sc,w); r='%s%s[%s]%s'%(pre,n1,ix,n2)
+                t=o.cells[(0,w)] if (0,w) in o.cells else fo(o.idx[(0,w)]).cells[(0,w)]; r=base if kd=='scalar' else base+'[0]' if o.idx else '*'+base
         else:
-            t=o.cells[(d,w)]
-            if pre is None: r=base if kd=='scalar' else (base+'[0]' if o.idx else '*'+base)
-            else: r=pre+member(o,d,w)
+            q,t=looki(o,d,idx[0][1],w,idx[0][0]) if idx else look(o,d,w,fk)
+            r=pre+q[1:]
         ct=ctype(t,w)
         if w==4:
-            if fk=='f' and ct!='float' or fk!='f' and ct=='float': raise No('float and number in one place')
-        if w==8 and ((fk=='d')!=(ct=='double')): raise No('double and number in one place')
+            if fk=='f' and ct!='float':
+                if ct.endswith('*'): raise No('float and pointer in one place')
+                return '*(float *)&%s'%(r if r[0]!='*' else '(%s)'%r),fk,t
+            if fk!='f' and ct=='float': return '*(uint32_t *)&%s'%(r if r[0]!='*' else '(%s)'%r),'u32',t
+        if w==8 and ((fk=='d')!=(ct=='double')): return '*(%s *)&%s'%('double' if fk=='d' else 'uint64_t',r if r[0]!='*' else '(%s)'%r),fk,t
         return r,(kind(t) if w==4 and fk!='f' else fk),t
     # expressions
     def ev(s,n): return getattr(s,'e_'+type(n).__name__)(n)
+    def rd(s,name,t):
+        """a followed variable read here"""
+        k,_t=stor(s.u,name); x=name if name[0]!='*' else '(%s)'%name; u=kind(t)
+        if k=='word' and u=='ptr': x='((%s)%s)'%(ptype(f(t).obj),x)
+        elif k=='word' and u=='u32': return G('(uint32_t)'+x,'u32',t,lin=(('(uint32_t)'+x,t),0,[]),p=1)
+        elif k=='u32': u='u32'
+        return G(x,u,t,lin=((x,t),0,[]))
+    def wr(s,n,name,r):
+        k,t=stor(s.u,name); return '%s = %s'%(name,s.co(r,k,t) if r.k in('u32','word','ptr','addr','off','code') else r.s)
     def e_ID(s,n):
         if n.name=='XI_RD': return G('0',c=0)
+        if n.name in C.FRM: return G('?','addr',lin=(('F',None),0,[]))
+        if n.name=='pnx_entry': return G('pnx_entry','e')
+        if n.name in s.u.track: return s.rd(n.name,utv(s.u,n))
         v=s.u.vars[n.name]; ty=v[0]
         if STK.match(n.name): return G('0','s')
         if v[2]=='param' and n.name.startswith('pnx_'): return G(n.name,'x')
@@ -257,17 +507,24 @@ class Gen:
     def e_Constant(s,n):
         x=n.value
         if 'float' in n.type or 'double' in n.type: return G(x,'f' if x[-1] in 'fF' else 'd')
+        if n.type=='string': return G(x,'x')
         if n.type=='char': return G(x,c=eval(x).encode('latin1')[0])
         c=int(re.sub('[uUlL]+$','',x),0)
-        if isimg(c) and re.match('0[xX]',x): return G(x,'addr',c=c,lin=((c,None),0,[]))
+        if IMG_LO<=c<TEXT_HI and re.match('0[xX]',x):
+            if c not in C.ENTRY: raise No('a number that looks like a code address')
+            CODE.add(c); return G('c_%x'%c,'code',c=None)
+        if c in C.VT and re.match('0[xX]',x): CODE.add(c); return G('c_%x'%c,'code',c=None)
+        if isimg(c): return G(x,'addr',c=c,lin=((c,None),0,[]))
         return G(x,c=c)
     def e_ExprList(s,n):
         r=[s.ev(x) for x in n.exprs]
         for x in r[:-1]:
             if x.k=='addr': raise No('address in a list')
         l=r[-1]; 
-        if l.k=='addr': l=G(s.addrof(l,None),'ptr')
-        return G('(%s)'%', '.join(x.s for x in r[:-1]+[l]),l.k,l.t,lin=None)
+        if l.k in('addr','off'): x,ty,o_,d_=s.addrof(l); l=G('(uintptr_t)'+x,'word',p=1)
+        q=G('(%s)'%', '.join(x.s for x in r[:-1]+[l]),l.k,l.t,lin=None)
+        if l.c==0: q.p='(%s, '%', '.join(x.s for x in r[:-1])
+        return q
     def e_Cast(s,n):
         ty=re.sub(r'\s+',' ',tystr(n.to_type)).replace('const ','').replace('volatile ','').strip()
         g=s.ev(n.expr)
@@ -278,11 +535,11 @@ class Gen:
         if k=='u32':
             sg='int' in ty and not ty.startswith('u')
             if g.k=='u32' and not sg: return G('(uint32_t)%s'%br(g),'u32',g.t,g.c,g.lin,1) if g.c is None and g.t is None and not g.lin else g
-            if g.k in('ptr','word','addr') and not sg: return g
-            if sg and g.k=='ptr': raise No('signed pointer')
+            if g.k in('ptr','word','addr','off','code','s','e') and not sg: return g
+            if sg and g.k in('ptr','addr','off','code'): return g
             if sg and g.k=='word': return G('(%s)%s'%(ty,br(g)),'u32',p=1)
             return G('(%s)%s'%(ty,br(g)),'u32',None,g.c,None,1)
-        if g.k in('ptr','addr'): raise No('pointer cut to a narrow number')
+        if g.k in('ptr','addr','off','code'): raise No('pointer cut to a narrow number')
         return G('(%s)%s'%(ty,br(g)),k,c=g.c,p=1)
     def lin(s,g):
         if g.lin: return g.lin
@@ -295,47 +552,115 @@ class Gen:
     def store(s,g,w,k,v):
         r,kk,t=s.place(s.lin(g),w,k)
         if w==4 and k!='f': return '%s = %s'%(r,s.co(v,kk,t))
-        if v.k in('ptr','addr','word','off'): raise No('pointer stored narrow')
+        if v.k in('ptr','addr','word','off','code'): raise No('pointer stored narrow')
         return '%s = %s'%(r,v.s if v.p==0 or w!=1 and w!=2 else v.s)
     def e_FuncCall(s,n):
         nm=n.name.name; args=n.args.exprs if n.args else []
         if nm in('__p','__g'): return s.ev(args[0])
         if nm in LD: w,k=LD[nm]; return s.load(s.ev(args[0]),w,k)
+        if nm=='xi_st32' and s.espval(args[0]) is not None: s.stk.add(s.espval(args[0]))
         if nm in ST: w,k=ST[nm]; return G(s.store(s.ev(args[0]),w,k,s.ev(args[1])),'v',p=1)
-        gs=[s.ev(a) for a in args]
+        oc=UN[NAMES[nm][0]] if nm in NAMES else None; an_=An(s.u)
+        gs=[]
+        for i,a in enumerate(args):
+            v=an_.outcell(a) if oc and '*'+C.outname(oc,i) in oc.track else None
+            gs.append(G(v[1:] if v[0]=='*' else '&'+v,'o') if v else s.ev(a))
+        if nm in('pnx_gcall','pnx_gcall_at'):
+            if nm=='pnx_gcall_at': gs=gs[1:]
+            a=[]
+            for i,g in enumerate(gs):
+                if i in(1,5): a.append(g.s); continue
+                x=s.co(g,'word') if g.k in('u32','word','ptr','addr','off','code') else g.s
+                a.append(x if x.startswith('(uintptr_t)') else '(uintptr_t)'+(br(g) if x==g.s else '(%s)'%x))
+            r='XI_CALL(%s)'%', '.join(a); t=KEEP[id(n)]
+            return G(r,kind(t),t,lin=((r,t),0,[]))
         es=NAMES.get(nm)
         if es:
-            c=UN[es[0]]; s.calls.add(es[0]); a=[]
+            c=UN[es[0]]; a=[]
+            if TYPED is not None and c.e not in TYPED and c.e!=s.u.e:
+                upw=s.words(n,c,args,gs) if reads_up(c) else []
+                s.pend.add(c.e)
+                for g,(pn,pt),ty in zip(gs,c.params,ptypes(c)):
+                    if ty is None: continue
+                    if pn=='pnx_entry':
+                        v=int(g.s[2:],16) if g.k=='code' else int(re.sub('[uU]','',g.s.strip('()')),0); a.append('0x%xu'%v); continue
+                    a.append(s.co(g,'word') if ty=='uintptr_t' and g.k in('u32','word','ptr','addr','off','code') else g.s)
+                r='%s(%s)'%(nm,', '.join(a+upw))
+                if c.ret in('uint32_t','int32_t'):
+                    t=KEEP[id(n)]; u=kind(t)
+                    if u=='ptr': r='((%s)%s)'%(ptype(f(t).obj),r)
+                    elif u=='u32': r='((uint32_t)%s)'%r
+                    return G(r,u,t,lin=((r,t),0,[]))
+                return G(r,'v' if c.ret=='void' else width_of(c.ret)[1])
+            s.calls.add(es[0])
             for g,(pn,pt) in zip(gs,c.params):
                 if STK.match(pn): continue
+                if pn=='pnx_entry': a.append(ent(c,g)); continue
                 if pn.startswith('pnx_'): a.append(g.s); continue
-                if width_of(pt)[1]=='u32' and g.k in('u32','word','ptr','addr'):
-                    t=c.vars[pn][1]; k=kind(t)
+                if '*'+pn in c.track: a.append(g.s); continue
+                if width_of(pt)[1]=='u32' and g.k in('u32','word','ptr','addr','off','code'):
+                    k,t=pstor(c,pn)
                     if '*' in pt and k=='u32': raise No('untyped pointer')
-                    a.append(s.co(g,k,t))
+                    a.append(sized(c,pn,s.co(g,k,t,(c.e,pn) in C.POLY)))
                 else: a.append(g.s)
             r='%s(%s)'%(nm,', '.join(a))
-            if c.ret in('uint32_t','int32_t'): return G(r,kind(c.rtv),c.rtv,lin=((r,c.rtv),0,[]))
+            if c.ret in('uint32_t','int32_t'):
+                t=KEEP[id(n)]; k=kind(c.rtv); u=kind(t)
+                if k in('word','ptr') and u=='ptr' and not(k=='ptr' and ptype(f(c.rtv).obj)==ptype(f(t).obj)):
+                    if k=='ptr': same_bytes(f(c.rtv).obj,0,f(t).obj)
+                    r='((%s)%s)'%(ptype(f(t).obj),r); k='ptr'
+                elif k=='ptr' and u!='ptr': t=c.rtv
+                return G(r,k,t,lin=((r,t),0,[]))
             return G(r,'v' if c.ret=='void' else width_of(c.ret)[1])
         r='%s(%s)'%(nm,', '.join(s.co(g,'u32') if g.k in('word','ptr','addr') else g.s for g in gs))
         if nm in('xi_fr','sqrt','fabs','sin','cos','floor','ceil','atan','atan2','xi_fpop','xi_frnd_cw'): return G(r,'d')
         if nm=='xi_as_f32': return G(r,'f')
         if nm in('cow_mulu','cow_muls','xi_fist64','xi_st80','xi_ld80'): return G(r,'q')
         return G(r,'u32')
+    def espval(s,n):
+        """a value of the old stack pointer as an offset from the frame"""
+        n=strip(n)
+        if isinstance(n,c_ast.ID): return 0 if n.name in C.FRM else s.esp if n.name=='pnx_esp' else None
+        if isinstance(n,c_ast.BinaryOp) and n.op in('+','-') and isinstance(strip(n.right),c_ast.Constant):
+            a=s.espval(n.left); k=int(re.sub('[uUlL]','',strip(n.right).value),0); k-=0x100000000 if k>=0x80000000 else 0
+            return None if a is None else a+k if n.op=='+' else a-k
+        return None
+    def words(s,n,c,args,gs):
+        """what was pushed for a function that reads its arguments off the stack: those words, in order"""
+        k=next((s.espval(a) for a,(pn,_t) in zip(args,c.params) if pn in('pnx_sp0_src','pnx_esp','in_esp')),None)
+        r=[]; w=[]; o=k+4 if k is not None else 0
+        while o<0 and o in s.stk and len(r)<24: r.append(o); w.append(s.co(s.load(G('?','addr',lin=(('F',None),o,[])),4,'u32'),'word')); o+=4
+        if not r:                                                 # nothing was written there: what is known are the arguments themselves
+            at_={}
+            for i,((pn,ty),g) in enumerate(zip(c.params,gs)):
+                m=re.match(r'^(?:arg|param_)(\d+)$',pn); j=int(m.group(1)) if m else int(pn[6:],16)//4 if pn.startswith('arg_0x') else None
+                if j and width_of(ty)[1]=='u32' and g.k in('u32','word','ptr','addr','off','code'):
+                    if any(isinstance(x,c_ast.Assignment) or isinstance(x,c_ast.FuncCall) and x.name.name not in LD and x.name.name[0]!='_' for x,_u in walk(args[i])): raise No('callee takes arguments from our stack')
+                    at_[j]=(i,s.co(g,'word'))
+            if not at_: raise No('callee takes arguments from our stack')
+            for j in range(1,max(at_)+1): r.append((at_[j][0],) if j in at_ else None); w.append(at_[j][1] if j in at_ else '0u')
+        s.upx[id(n)]=r; return w
     def ptype(s,x): return An(s.u).ptype(x)
     def e_UnaryOp(s,n):
+        if n.op=='*' and s.u.flow.cell(n): return s.rd(s.u.flow.cell(n),utv(s.u,n))
         if n.op=='*':
             w,k=width_of(s.ptype(n.expr)); return s.load(s.ev(n.expr),w,k)
         if n.op=='&':
-            v=s.u.vars[n.expr.name]; return G('&'+n.expr.name,'ptr',v[3],lin=(('(&%s)'%n.expr.name,v[3]),0,[]))
+            v=s.u.vars[n.expr.name]
+            if len(v)<4: return G('&'+n.expr.name,'x')
+            return G('&'+n.expr.name,'ptr',v[3],lin=(('(&%s)'%n.expr.name,v[3]),0,[]))
+        if n.op in('++','--','p++','p--') and s.u.flow.cell(n.expr):
+            v=s.u.flow.cell(n.expr); x=v if v[0]!='*' else '(%s)'%v; k=stor(s.u,v)[0]
+            if k=='ptr': raise No('arithmetic on a pointer')
+            return G(x+n.op[1:] if n.op[0]=='p' else n.op+x,k,utv(s.u,n.expr))
         g=s.ev(n.expr)
         if n.op=='!':
             if g.k=='addr': raise No('not of address')
             return G('!'+br(g),'u32')
         if n.op in('p++','p--'): return G(br(g)+n.op[1:],g.k,g.t)
         if n.op in('++','--'): return G(n.op+br(g),g.k,g.t)
-        x=s.co(g,'u32') if g.k in('word','ptr','addr') else br(g)
-        return G('%s%s'%(n.op,x if not x.startswith('(uint32_t)') else x),g.k if g.k in('f','d','q') else 'u32',p=1)
+        x=s.co(g,'u32') if g.k in('word','ptr','addr','off','code') else br(g)
+        return G('%s%s'%(n.op,x),g.k if g.k in('f','d','q') else 'u32',c=None if g.c is None or g.lin else -g.c if n.op=='-' else ~g.c&0xffffffff,p=1)
     def e_StructRef(s,n):
         g=s.ev(n.name); b=n.name
         ty=s.u.vars[b.name][0] if isinstance(b,c_ast.ID) else re.sub(r'\s+',' ',tystr(b.to_type))
@@ -350,16 +675,30 @@ class Gen:
             t=a.t or b.t; return G('(%s ? %s : %s)'%(br(c),br(a),br(b)),'ptr',t,lin=(('(%s ? %s : %s)'%(br(c),br(a),br(b)),t),0,[]))
         return G('(%s ? %s : %s)'%(br(c),s.co(a,'word'),s.co(b,'word')),'word',a.t or b.t)
     def e_Assignment(s,n):
+        if isinstance(n.lvalue,c_ast.ID) and STK.match(n.lvalue.name):
+            if n.lvalue.name=='pnx_esp': s.esp=s.espval(n.rvalue)
+            return G('','gone')
+        c=s.u.flow.cell(n.lvalue)
+        if c:
+            r=s.ev(n.rvalue); k,_t=stor(s.u,c)
+            if n.op=='=': return G(s.wr(n,c,r),k,dtv(s.u,('n',id(n))),p=1)
+            if k=='ptr': raise No('arithmetic on a pointer')
+            if k=='word': return G('%s = (uint32_t)%s %s %s'%(c,c if c[0]!='*' else '(%s)'%c,n.op[:-1],'(%s)'%(s.co(r,'u32') if r.k in('ptr','addr','word','off','code') else r.s)),k,dtv(s.u,('n',id(n))),p=1)
+            return G('%s %s %s'%(c,n.op,s.co(r,'u32') if r.k in('ptr','addr','word','off','code') else r.s),k,dtv(s.u,('n',id(n))),p=1)
         l=s.ev(n.lvalue); r=s.ev(n.rvalue)
         if l.k in('u32','word','ptr'):
-            if n.op=='=': return G('%s = %s'%(l.s,s.co(r,l.k,l.t) if r.k in('u32','word','ptr','addr','off') or l.k=='ptr' else r.s),l.k,l.t,p=1)
+            if n.op=='=': return G('%s = %s'%(l.s,s.co(r,l.k,l.t) if r.k in('u32','word','ptr','addr','off','code') or l.k=='ptr' else r.s),l.k,l.t,p=1)
             if l.k=='ptr': raise No('arithmetic on a pointer')
-            return G('%s %s %s'%(l.s,n.op,s.co(r,'u32') if r.k in('ptr','addr','word') else r.s),l.k,l.t,p=1)
-        return G('%s %s %s'%(l.s,n.op,r.s if r.k not in('ptr','addr','off') else s.co(r,'u32')),l.k,p=1)
+            return G('%s %s %s'%(l.s,n.op,s.co(r,'u32') if r.k in('ptr','addr','word','off','code') else r.s),l.k,l.t,p=1)
+        return G('%s %s %s'%(l.s,n.op,r.s if r.k not in('ptr','addr','off','code') else s.co(r,'u32')),l.k,p=1)
     def e_BinaryOp(s,n):
-        op=n.op; an=An(s.u); a=s.ev(n.left); b=s.ev(n.right)
+        op=n.op; an=An(s.u)
+        for x,y in((n.left,n.right),(n.right,n.left)):
+            while isinstance(x,c_ast.Cast): x=x.expr
+            if isinstance(x,c_ast.ID) and x.name=='pnx_entry': return G('pnx_entry %s %d'%(op,lab(s.u,int(re.sub('[uU]','',y.value),0))),'u32',p=1)
+        a=s.ev(n.left); b=s.ev(n.right)
         if a.k=='s' or b.k=='s': return G('0','s')
-        A=lambda g:g.k in('ptr','word','addr')
+        A=lambda g:g.k in('ptr','word','addr','off','code')
         if op in('&&','||'):
             return G('%s %s %s'%(br(a),op,br(b)),'u32',p=1)
         if op in('==','!='):
@@ -374,18 +713,22 @@ class Gen:
             for x,y,yn in((a,b,n.right),(b,a,n.left)):
                 if x.lin is None: continue
                 if op=='-' and x is b: break
-                isp=isinstance(x.lin[0][0],int) or f(x.lin[0][1]).obj is not None
+                isp=gfx(x.lin[0][0]) or f(x.lin[0][1]).obj is not None
                 if not isp: continue
                 if y.c is not None and not y.lin:
                     c=y.c if op=='+' else -y.c
                     if c>=0x80000000: c-=0x100000000
                     num=None
-                    if x.k=='word' or (x.k=='addr'): num='%s %s %s'%(s.co(x,'word') if x.k=='word' else '0',op,br(y))
-                    return G(num or '?', 'word' if x.k=='word' else 'off',x.t if x.k=='word' else None,lin=(x.lin[0],x.lin[1]+c,x.lin[2]),p=1)
-                if op=='+' and not(y.lin and (isinstance(y.lin[0][0],int) or f(y.lin[0][1]).obj is not None)):
+                    if x.k=='word': num='%s %s %s'%(br(x),op,br(y))
+                    return G(num or '?','word' if x.k=='word' else 'addr' if gfx(x.lin[0][0]) else 'off',x.t if x.k=='word' else None,lin=(x.lin[0],x.lin[1]+c,x.lin[2]),p=1)
+                if op=='+' and not(y.lin and (gfx(y.lin[0][0]) or f(y.lin[0][1]).obj is not None)):
                     sc=an.scale(yn) or (yn,1); ig=s.ev(sc[0])
                     return G('?','off',lin=(x.lin[0],x.lin[1],x.lin[2]+[(ixs(s.co(ig,'u32') if ig.k in('word','ptr') else ig.s,ig),sc[1])]))
-        if a.k in('off','addr') or b.k in('off','addr'): raise No('address used as a number')
+        if op in('<','>','<=','>=') and a.k in('off','addr','ptr') and b.k in('off','addr','ptr','word') or op in('<','>','<=','>=') and a.k=='word' and b.k in('off','addr','ptr'):
+            q=lambda g: s.co(g,'word') if g.k!='word' else br(g)
+            return G('%s %s %s'%(q(a),op,q(b)),'u32',p=1)
+        if op=='&' and (b.c or 0) in(0xffffff00,0xffff0000) and a.k in('off','addr','ptr'): return G('(uint32_t)(%s & 0x%xu)'%(s.co(a,'word'),b.c),'u32',p=1)      # what is left over in the rest of a register
+        if a.k in('off','addr','code','e') or b.k in('off','addr','code','e'): raise No('address used as a number')
         if a.k=='ptr' or b.k=='ptr': raise No('pointer used as a number')
         x=s.co(a,'u32') if a.k=='word' else br(a); y=s.co(b,'u32') if b.k=='word' else br(b)
         fl=[z.k for z in(a,b) if z.k in('f','d','q')]
@@ -397,12 +740,13 @@ class Gen:
     def out(s,x,d): s.o.append('    '*d+x)
     def es(s,n):
         g=s.ev(n)
-        if g.k in('off','addr'): raise No('address dropped')
+        if g.k in('off','addr'): return '(void)0'
         return g.s
     def st(s,n,d):
         t=type(n).__name__
         if n is None or t=='EmptyStatement': return
         if t=='Decl':
+            if n.name=='pnx_esp' and n.init is not None: s.esp=s.espval(n.init)
             if not STK.match(n.name): s.out(s.dc(n)+';',d)
         elif t=='DeclList':
             for x in n.decls: s.st(x,d)
@@ -419,10 +763,13 @@ class Gen:
             if isinstance(n.init,c_ast.DeclList) and len(n.init.decls)==1: i=s.dc(n.init.decls[0])
             else: i=s.es(n.init) if n.init is not None else ''
             s.out('for (%s; %s; %s)'%(i,s.es(n.cond) if n.cond is not None else '',s.es(n.next) if n.next is not None else ''),d); s.blk(n.stmt,d)
+        elif t=='Switch' and s.isent(n.cond):
+            s.out('switch (pnx_entry)',d); s.sw+=1; s.blk(n.stmt,d); s.sw-=1
         elif t=='Switch':
             g=s.ev(n.cond); s.out('switch (%s)'%(s.co(g,'u32') if g.k in('word','ptr') else g.s),d); s.blk(n.stmt,d)
         elif t=='Case':
-            s.out('case %s:'%s.ev(n.expr).s,d)
+            if s.sw and isinstance(n.expr,c_ast.Constant) and int(re.sub('[uU]','',n.expr.value),0) in s.u.entries: s.out('case %d:'%lab(s.u,int(re.sub('[uU]','',n.expr.value),0)),d)
+            else: s.out('case %s:'%s.ev(n.expr).s,d)
             for x in n.stmts or []: s.st(x,d+1)
             if not n.stmts: s.out(';',d+1)
         elif t=='Default':
@@ -437,14 +784,22 @@ class Gen:
         elif t=='Return':
             if n.expr is None: s.out('return;',d); return
             g=s.ev(n.expr)
-            if s.u.ret in('uint32_t','int32_t') and g.k in('u32','word','ptr','addr'): s.out('return %s;'%s.co(g,kind(s.u.rtv),s.u.rtv),d)
-            elif g.k in('ptr','addr','off'): raise No('pointer returned narrow')
+            if s.u.ret in('uint32_t','int32_t') and g.k in('u32','word','ptr','addr','off','code'): s.out('return %s;'%s.co(g,kind(s.u.rtv),s.u.rtv),d)
+            elif g.k in('ptr','addr','off','code'): raise No('pointer returned narrow')
             else: s.out('return %s;'%g.s,d)
-        else: s.out(s.es(n)+';',d)
+        else:
+            x=s.es(n)
+            if x: s.out(x+';',d)
     def blk(s,n,d):
         if type(n).__name__=='Compound': s.st(n,d)
         else: s.out('{',d); s.st(n,d+1); s.out('}',d)
     def dc(s,n):
+        if n.name in s.u.track:
+            k,t=stor(s.u,n.name); ct={'u32':'uint32_t','word':'uintptr_t'}.get(k) or ptype(f(t).obj)
+            if k=='ptr': point(t)
+            if k=='u32' and s.u.vars.get(n.name,[''])[0]=='int32_t': ct='int32_t'
+            if n.init is None: return ct+('' if ct.endswith('*') else ' ')+n.name
+            return ct+('' if ct.endswith('*') else ' ')+s.wr(n,n.name,s.ev(n.init))
         v=s.u.vars[n.name]; ty=v[0]
         w,k=(4,'u32') if '*' in ty else width_of(ty)
         ct=ctype_v(v[1]) if k=='u32' else ty
@@ -452,23 +807,51 @@ class Gen:
         sp='' if ct.endswith('*') else ' '
         if n.init is None: return '%s%s%s'%(ct,sp,n.name)
         g=s.ev(n.init)
-        return '%s%s%s = %s'%(ct,sp,n.name,s.co(g,kind(v[1]),v[1]) if k=='u32' and (g.k in('u32','word','ptr','addr','off') or kind(v[1])=='ptr') else g.s)
+        return '%s%s%s = %s'%(ct,sp,n.name,s.co(g,kind(v[1]),v[1]) if k=='u32' and (g.k in('u32','word','ptr','addr','off','code') or kind(v[1])=='ptr') else g.s)
     def body(s):
-        s.o=[]; s.st(s.u.fn.body,0); return '\n'.join(s.o)
+        s.u.st={}; s.o=[]; s.locs={}; s.upx={}; s.esp=None; s.stk=set(); s.sw=0; s.st(s.u.fn.body,0)
+        s.ldecl=s.locals(); return '\n'.join([s.o[0]]+['    '+x for x in s.ldecl]+s.o[1:])
+    def isent(s,n):
+        while isinstance(n,c_ast.Cast): n=n.expr
+        return isinstance(n,c_ast.ID) and n.name=='pnx_entry'
+    def locals(s):
+        """declarations of what lived on the old stack; no two may share a byte"""
+        r=[]; ks=sorted(s.locs); top=sorted(a for a in s.u.fro if a not in s.u.fown)
+        for a in ks:
+            n,kd,o=s.locs[a]; nx=min([k for k in top if k>a]+[0])
+            if kd=='struct':
+                if a+max(C.extent(o),1)>nx: raise No('locals overlap')
+                r.append('struct %s %s;'%(oname(o),n)); continue
+            ct=simple(o); sp='' if ct.endswith('*') else ' '
+            if kd=='array':
+                st=min(x for _z,x in o.idx); r.append('%s%s%s[%d];'%(ct,sp,n,(nx-a)//st))
+                if (nx-a)//st<1: raise No('locals overlap')
+            else:
+                if a+C.extent(o)>nx: raise No('locals overlap')
+                r.append('%s%s%s;'%(ct,sp,n))
+        return r
 def ctype_v(t):
     """a value in a variable, parameter or return: never float (it travels as a word)"""
     k=kind(t)
     if k!='ptr': return 'uint32_t' if k=='u32' else 'uintptr_t'
     r=ptype(f(t).obj)
-    if 'struct' in r and simple(f(t).obj) is None: need(f(t).obj)
+    if 'struct' in r: point(t)
     return r
+def ptext(u,pn,ty):
+    """the type of a parameter"""
+    if '*'+pn in u.track: return 'uintptr_t *'
+    if pn in u.track:
+        k,t=stor(u,pn)
+        if k!='ptr': return ('int32_t' if ty=='int32_t' else 'uint32_t') if k=='u32' else 'uintptr_t'
+        return ctype_v(t)
+    return ctype_v(u.vars[pn][1])
 def sig(u):
     a=[]
     for pn,ty in u.params:
         if STK.match(pn): continue
         if pn.startswith('pnx_') or width_of(ty)[1]!='u32': ct=ty
         else:
-            ct=ctype_v(u.vars[pn][1])
+            ct=ptext(u,pn,ty)
             if ty=='int32_t' and ct=='uint32_t': ct=ty
             if '*' in ty and '*' not in ct and ct!='uintptr_t': raise No('untyped pointer')
         a.append(ct+('' if ct.endswith('*') else ' ')+pn)
@@ -482,58 +865,104 @@ def door(u):
     for i,(pn,ty) in enumerate(u.params):
         ps.append('a%d'%i)
         if STK.match(pn): chg=True; continue
+        if pn=='pnx_entry':
+            if u.entries: as_.append('('+''.join('(a%d) == 0x%xu ? %du : '%(i,c,j+1) for j,c in enumerate(u.entries))+'0u)'); chg=True
+            else: as_.append('(a%d)'%i)
+            continue
         if pn.startswith('pnx_') or width_of(ty)[1]!='u32': as_.append('(a%d)'%i); continue
-        ct=ctype_v(u.vars[pn][1])
+        ct=ptext(u,pn,ty)
         if ct!=ty and ct not in('uint32_t',): as_.append('(%s)(uintptr_t)(a%d)'%(ct,i)); chg=True
         else: as_.append('(a%d)'%i)
     s,r=sig(u); c='%s(%s)'%(u.name,', '.join(as_))
     if r not in(u.ret,): c='((uint32_t)(uintptr_t)%s)'%c; chg=True
     return '#define %s(%s) %s'%(u.name,', '.join(ps),c) if chg and u.params else ('#define %s() %s'%(u.name,c) if chg else '')
+def decl(ct,n): return ct+('' if ct.endswith('*') else ' ')+n+';'
+def views(vs,base,ind):
+    """members that share bytes"""
+    L=[ind+'union {']
+    for v in vs:
+        x=member(v,True)
+        L.append(ind+'    '+(x if v[0]==base else 'struct { char over_%x_%d[%d]; %s };'%(v[0],v[1],v[0]-base,x)))
+    return L+[ind+'};']
+def member(v,u=False,o=None):
+    if v[2]=='cell': return decl(ctype(v[3],v[1]),'f_%x_%d'%(v[0],v[1]) if u else fname(o,v[0],v[1]))
+    st,cnt,e,sm=v[3]; n=arrn(v[0],st,u)+'[%d]'%cnt
+    return decl(sm,n) if sm else 'struct %s %s;'%(oname(e),n)
 def structs():
-    out=[]; seen={}
     objs={}
     for o in [fo(x) for x in list(OBJS)]:
         if id(o) in STR: objs[id(o)]=o
-    names=collections.Counter(oname(o) for o in objs.values())
-    dup=[n for n,c in names.items() if c>1]
+    dup=[n for n,c in collections.Counter(oname(o) for o in objs.values()).items() if c>1]
     if dup: raise SystemExit('names twice %s'%dup[:5])
-    for o in sorted(objs.values(),key=oname): out.append('struct %s;'%oname(o))
-    # by-value members do not occur, so any order works
-    for o in sorted(objs.values(),key=oname):
-        L=['struct %s {'%oname(o)]; at=0; end=False
-        for off,sz,kd,x in layout(o):
-            if off>at: L.append('    XI_PAD(%x, %d)'%(at,off-at))
-            if kd=='cell':
-                ct=ctype(x,sz); L.append('    %s%s%s;'%(ct,'' if ct.endswith('*') else ' ',fname(o,off,sz)))
-            elif kd=='uni':
-                L.append('    union {')
-                for vo,vw,_c,vt in x:
-                    ct=ctype(vt,vw)
-                    L.append('        %s f_%x_%d;'%(ct,vo,vw) if vo==off else '        struct { char over_%x_%d[%d]; %s f_%x_%d; };'%(vo,vw,vo-off,ct,vo,vw))
-                L.append('    };')
-            else:
-                st,cnt,ms=x
-                n='[%d]'%cnt if cnt else ('[]' if len(layout(o))>1 else '[1]')
-                if len(ms)==1 and ms[0][1]==st: ct=ctype(ms[0][2],st); L.append('    %s%sa_%x%s;'%(ct,'' if ct.endswith('*') else ' ',off,n))
-                else:
-                    L.append('    struct {'); q=0
-                    for d,w,t in ms:
-                        if d>q: L.append('        XI_PAD(%x, %d)'%(q,d-q))
-                        ct=ctype(t,w); L.append('        %s%sm_%x;'%(ct,'' if ct.endswith('*') else ' ',d)); q=d+w
-                    if st>q: L.append('        XI_PAD(%x, %d)'%(q,st-q))
-                    L.append('    } a_%x%s;'%(off,n))
-            at=off+sz
+    out=['struct %s;'%n for n in sorted(set(oname(o) for o in list(objs.values())+[fo(x) for x in OPQ.values()]))]; done=set()
+    def put(o):
+        o=fo(o)
+        if id(o) in done: return
+        done.add(id(o)); LY=layout(o)
+        for x in LY:                                              # what is inside must be complete first
+            if x[2]=='arr' and x[3][3] is None: put(x[3][2])
+        L=['struct %s {'%oname(o)]; at_=0; mk=sorted(MARK.get(id(o),()))
+        def gap(a,b):
+            c=[m for m in mk if a<=m<b]
+            for i,m in enumerate(c+[b]):
+                p=a if i==0 else c[i-1]
+                if m>p: L.append('    XI_PAD(%x, %d)'%(p,m-p) if i==0 else '    unsigned char p_%x[%d];'%(p,m-p))
+        for x in LY:
+            if x[0]>at_: gap(at_,x[0])
+            if x[2]=='uni': L.extend(views(x[3],x[0],'    '))
+            else: L.append('    '+member(x,False,o))
+            at_=x[0]+x[1]
+        size=max(C.extent(o),max(mk+[-1])+1 if not o.step else 0)
+        if size>at_: gap(at_,size)
         if len(L)==1: L.append('    unsigned char none;')
         L.append('};'); out.append('\n'.join(L))
+    for o in sorted(objs.values(),key=oname): put(o)
     return out
 OBJS=[]
 def globals_():
     d=[];v=[]
     for a,(kd,o) in sorted(GL.items()):
-        n='g_%x'%a
-        if kd=='struct': ct='struct %s '%oname(o); 
-        else:
-            ct=simple(o); ct=ct if ct.endswith('*') else ct+' '
-        if kd=='array': d.append('#define %s ((%s*)(uintptr_t)0x%xu)'%(n,ct,a)); v.append('extern %s%s[];'%(ct,n))
-        else: d.append('#define %s (*(%s*)(uintptr_t)0x%xu)'%(n,ct,a)); v.append('extern %s%s;'%(ct,n))
+        n='g_%x'%a; ct='struct %s '%oname(o) if kd=='struct' else simple(o); ct=ct if ct.endswith(('*',' ')) else ct+' '
+        d.append(('#define %s ((%s*)(uintptr_t)0x%xu)' if kd=='array' else '#define %s (*(%s*)(uintptr_t)0x%xu)')%(n,ct,a))
+        v.append(('extern unsigned char s_%x[];\n#define %s ((%s*)s_%x)' if kd=='array' else 'extern unsigned char s_%x[];\n#define %s (*(%s*)s_%x)')%(a,n,ct,a))
     return d,v
+class Old(cg.CGenerator):
+    """the OLD text again, for the proof: the bytes it kept on the old stack are the same locals the new text uses, so
+    that the two differ in nothing but how they are written"""
+    def __init__(s,u,locs,upx): super().__init__(); s.u=u; s.locs=locs; s.upx=upx
+    def visit_FuncCall(s,n):
+        r=super().visit_FuncCall(n)
+        if id(n) not in s.upx: return r
+        def w(o):
+            if o is None: return '0u'
+            if isinstance(o,tuple): return '(uint32_t)(uintptr_t)(%s)'%s.visit(n.args.exprs[o[0]])
+            a,d=s.u.fown.get(o,(o,0)); return '*(uint32_t *)((unsigned char *)&%s + %d)'%(s.locs[a][0],d)
+        return r[:-1]+', '+', '.join(w(o) for o in s.upx[id(n)])+')'
+    def off(s,n):
+        t=type(n).__name__
+        if t=='ID' and n.name in C.FRM: return 0
+        if t=='Cast' and tystr(n.to_type).replace('const','').split()[0] in('uint32_t','uintptr_t','unsigned'): return s.off(n.expr)
+        if t=='BinaryOp' and n.op in('+','-'):
+            a=s.off(n.left); k=s.num(n.right)
+            if a is not None and k is not None: return a+(k if n.op=='+' else -k)
+            a=s.off(n.right); k=s.num(n.left)
+            if n.op=='+' and a is not None and k is not None: return a+k
+        return None
+    def num(s,n):
+        if isinstance(n,c_ast.Cast): return s.num(n.expr)
+        if isinstance(n,c_ast.UnaryOp) and n.op=='-': k=s.num(n.expr); return None if k is None else -k
+        if isinstance(n,c_ast.Constant) and re.match(r'^(0[xX][0-9a-fA-F]+|\d+)[uU]?$',n.value):
+            k=int(re.sub('[uU]','',n.value),0); return k-0x100000000 if k>=0x80000000 else k
+        return None
+    def visit(s,n,*a,**k):
+        if type(n).__name__ in('ID','Cast','BinaryOp'):
+            o=s.off(n)
+            if o is not None:
+                r,d=s.u.fown.get(o,(o,0))
+                return '((unsigned char *)&%s + %d)'%(s.locs[r][0],d) if r in s.locs else '((unsigned char *)0)'
+        return super().visit(n,*a,**k)
+def oldtext(u,g):
+    c=Old(u,g.locs,g.upx); b=c.visit(u.fn.body)
+    ps=', '.join('%s%s%s'%(ty,'' if ty.endswith('*') else ' ',pn) for pn,ty in u.params) or 'void'
+    b=b.replace('{','{ '+' '.join(g.ldecl)+' ',1)
+    return 'static __attribute__((always_inline)) %s %s(%s)\n%s\n'%(u.ret,u.name,ps,b)

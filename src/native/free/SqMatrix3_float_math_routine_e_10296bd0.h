@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void SqMatrix3_float_math_routine_e(struct o_10296bd0_0 *arg1, struct o_10296bd0_1 *arg2, float arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw);
+void SqMatrix3_float_math_routine_e(struct o_1027a9f0_0 *arg1, struct o_1027a9f0_0 *arg2, float arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define SqMatrix3_float_math_routine_e(a0, a1, a2, a3, a4, a5, a6) SqMatrix3_float_math_routine_e((struct o_10296bd0_0 *)(uintptr_t)(a0), (struct o_10296bd0_1 *)(uintptr_t)(a1), (a3), (a4), (a5), (a6))
+#define SqMatrix3_float_math_routine_e(a0, a1, a2, a3, a4, a5, a6) SqMatrix3_float_math_routine_e((struct o_1027a9f0_0 *)(uintptr_t)(a0), (struct o_1027a9f0_0 *)(uintptr_t)(a1), (a3), (a4), (a5), (a6))
 #endif

@@ -1,12 +1,14 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10052b70.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10052b70 */
+#define XI_TYPED
 #include "GeneratorClone_SetFloat8FromRadians_10052b70.h"
 
-void GeneratorClone_SetFloat8FromRadians(unsigned char *self, uint32_t pnx_sp0_src, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+void GeneratorClone_SetFloat8FromRadians(struct o_10052b70_0 *self, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-double d1;
-    d1 = xi_fr(pnx_fcw, (double)arg_0x4 * (double)(XI_GLOBAL(float, 0x1032b170u)));
-    xi_stf32(self + (8), (float)((float)d1));
+    double d1;
+    d1 = xi_fr(pnx_fcw, ((double)arg_0x4) * ((double)g_1032b170));
+    self->f_8 = (float)((float)d1);
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define GeneratorClone_SetFloat8FromRadians(a0, a1, a2, a3, a4, a5) GeneratorClone_SetFloat8FromRadians((struct o_10052b70_0 *)(uintptr_t)(a0), (a2), (a3), (a4), (a5))

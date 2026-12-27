@@ -1,19 +1,17 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101a7ab0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101a7ab0 */
+#define XI_TYPED
 #include "ntTimeNowGet_wrapper_a_101a7ab0.h"
 
-uint32_t ntTimeNowGet_wrapper_a(uint32_t eax, uint32_t edx, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t ntTimeNowGet_wrapper_a(uint32_t eax, uint32_t edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-*out_eax = pnx_gcall(0x100dc120u, 0x0u, 0u, 0u, 0u, 0u);
-
-
-    eax -= (XI_GLOBAL(uint32_t, 0x106627E0u));
-
-    /* seta al: unsigned above (CF=0 and ZF=0), preserving the upper 31 bits of EAX */
+    *out_eax = XI_CALL((uintptr_t)c_100dc120, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
+    eax -= g_106627e0;
     eax = (eax & 0xFFFFFF00u) | ((eax > 0x384u) ? 1u : 0u);
-
     *out_eax = eax;
     *out_edx = edx;
     return eax;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define ntTimeNowGet_wrapper_a(a0, a1, a2, a3) ntTimeNowGet_wrapper_a((a0), (a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

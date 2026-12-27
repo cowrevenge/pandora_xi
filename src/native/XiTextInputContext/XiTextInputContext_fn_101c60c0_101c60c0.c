@@ -1,20 +1,24 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101c60c0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101c60c0 */
+#define XI_TYPED
 #include "XiTextInputContext_fn_101c60c0_101c60c0.h"
-#include "XiTextInputContext_fn_101c5ec0_101c5ec0.h"
 
-void XiTextInputContext_fn_101c60c0(uint32_t param_1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_edx)
+/* not converted yet: XiTextInputContext_fn_101c5ec0 */
+#ifdef XI_JUDGE32
+#include "XiTextInputContext_fn_101c5ec0_101c5ec0.h"
+#define XiTextInputContext_fn_101c5ec0(a0, a1, a3) ((uintptr_t)(uint32_t)(XiTextInputContext_fn_101c5ec0)((struct XiTextInputContext *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3)))
+#else
+extern uintptr_t XiTextInputContext_fn_101c5ec0(uintptr_t, uintptr_t, uintptr_t *);
+#endif
+void XiTextInputContext_fn_101c60c0(struct o_101c60c0_0 *param_1, uintptr_t in_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
+    uintptr_t pnx_callee_eax = 0u;
     uint32_t uVar1;
-    uVar1 = XiTextInputContext_fn_101c5ec0(XI_CAST(struct XiTextInputContext *, param_1), 0u, (pnx_esp - 0x4u), &pnx_callee_eax);
-      xi_st32(XI_PTR(unsigned char *, param_1) + (924), (uint32_t)(uVar1));
-      xi_st8(XI_PTR(unsigned char *, param_1) + (1684), (uint8_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (1696), (uint32_t)(0));
-      return;
-/* COW_LIFTED END */
+    uVar1 = ((uint32_t)XiTextInputContext_fn_101c5ec0((uintptr_t)param_1, 0u, &pnx_callee_eax));
+    param_1->f_39c = uVar1;
+    param_1->f_694 = (uint8_t)0;
+    param_1->f_6a0 = 0;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiTextInputContext_fn_101c60c0(a0, a1, a2, a3) XiTextInputContext_fn_101c60c0((struct o_101c60c0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3))

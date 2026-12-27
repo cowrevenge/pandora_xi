@@ -1,33 +1,38 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101a3350.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101a3350 */
+#define XI_TYPED
 #include "FsMPaletteOneMenu_menu_mcr_pall_101a3350.h"
+
+/* not converted yet: CTkMenuMng_destroy_menu_by_name */
+#ifdef XI_JUDGE32
 #include "CTkMenuMng_destroy_menu_by_name_1015e910.h"
-
-void FsMPaletteOneMenu_menu_mcr_pall(uint32_t *param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+#define CTkMenuMng_destroy_menu_by_name(a0, a1, a2, a4) (CTkMenuMng_destroy_menu_by_name)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4))
+#else
+extern void CTkMenuMng_destroy_menu_by_name(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+#endif
+void FsMPaletteOneMenu_menu_mcr_pall(struct o_101a3350_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-*out_esi = (*out_ecx);
-*out_eax = (uint32_t)(0x0u);
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t pcVar1;
-    if ((int8_t)(*(uint8_t *)((char *)(param_1) + 12u)) == '\x01') {
-        pcVar1 = 0x10376364u;
-      }
-      else {
-        if ((int8_t)(*(uint8_t *)((char *)(param_1) + 12u)) != '\x02') goto L_101a3374;
-        pcVar1 = 0x1037633cu;
-      }
-      (CTkMenuMng_destroy_menu_by_name(XI_CAST(unsigned char *, 274864184u), pcVar1, 0u, (pnx_esp - 0x8u), out_edx), 0u);
-    L_101a3374:
-      *(uint32_t *)((char *)(param_1) + 16u) = (uint32_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 20u) = (uint32_t)(0);
-;
-      *(uint8_t *)((char *)(param_1) + 12u) = (uint8_t)(0);
-;
-      return;
-/* COW_LIFTED END */
+    *out_esi = (*out_ecx);
+    *out_eax = 0x0u;
+    uintptr_t pcVar1;
+    if (((int8_t)param_1->f_c) == '\x01')
+    {
+        pcVar1 = (uintptr_t)(&g_10376364);
+    }
+    else
+    {
+        if (((int8_t)param_1->f_c) != '\x02')
+        {
+            goto L_101a3374;
+        }
+        pcVar1 = (uintptr_t)(&g_1037633c);
+    }
+    (CTkMenuMng_destroy_menu_by_name((uintptr_t)(&g_10621838), pcVar1, 0u, out_edx), 0u);
+L_101a3374:;
+    param_1->f_10 = 0;
+    param_1->f_14 = 0;
+    param_1->f_c = (uint8_t)0;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsMPaletteOneMenu_menu_mcr_pall(a0, a1, a2, a3, a4, a5) FsMPaletteOneMenu_menu_mcr_pall((struct o_101a3350_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

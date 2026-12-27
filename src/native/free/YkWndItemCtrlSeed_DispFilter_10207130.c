@@ -1,16 +1,14 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10207130.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10207130 */
+#define XI_TYPED
 #include "YkWndItemCtrlSeed_DispFilter_10207130.h"
 
-void YkWndItemCtrlSeed_DispFilter(uint32_t param_1, uint32_t param_2, uint32_t *out_eax)
+void YkWndItemCtrlSeed_DispFilter(uint32_t param_1, struct o_101e2a40_1 *param_2, uintptr_t *out_eax)
 {
-*out_eax = param_2;
-*out_eax = 0u;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *out_eax = (uint32_t)((xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_2) + (5300))) + (0)) != 0xb) - 1 & 0x80808080); return;
-/* COW_LIFTED END */
+    *out_eax = (uintptr_t)param_2;
+    *out_eax = 0u;
+    *out_eax = (uint32_t)((((*param_2->f_14b4) != 0xb) - 1) & 0x80808080);
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndItemCtrlSeed_DispFilter(a0, a1, a2) YkWndItemCtrlSeed_DispFilter((a0), (struct o_101e2a40_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

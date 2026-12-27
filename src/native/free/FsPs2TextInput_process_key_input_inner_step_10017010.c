@@ -1,20 +1,24 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10017010.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10017010 */
+#define XI_TYPED
 #include "FsPs2TextInput_process_key_input_inner_step_10017010.h"
 
-void FsPs2TextInput_process_key_input_inner_step(uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x8)
+void FsPs2TextInput_process_key_input_inner_step(uint32_t in_edx, uint32_t arg_0x8)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uint32_t eax;
     uint32_t t1;
-    if ((XI_GLOBAL(uint32_t, 0x10456a48u)) == 0u) goto L_10017023;
-    eax = (XI_GLOBAL(uint32_t, 0x10456a48u));
+    if (g_10456a48 == 0u)
+    {
+        goto L_10017023;
+    }
+    eax = g_10456a48;
     t1 = arg_0x8;
-    arg_0x8 = (uint32_t)(t1);
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(eax), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(eax), (uint32_t)(uintptr_t)(t1), (uint32_t)(uintptr_t)(in_edx)); return;
+    arg_0x8 = t1;
+    XI_CALL((uintptr_t)eax, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)eax, (uintptr_t)t1, (uintptr_t)in_edx);
     return;
-L_10017023: ;
+    return;
+L_10017023:;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsPs2TextInput_process_key_input_inner_step(a0, a1, a2) FsPs2TextInput_process_key_input_inner_step((a0), (a2))

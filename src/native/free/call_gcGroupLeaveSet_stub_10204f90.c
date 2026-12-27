@@ -1,15 +1,16 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10204f90.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10204f90 */
+#define XI_TYPED
 #include "call_gcGroupLeaveSet_stub_10204f90.h"
 #include "gcGroupLeaveSet_100e9050.h"
 
-void call_gcGroupLeaveSet_stub(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+void call_gcGroupLeaveSet_stub(void *param_1, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
-*out_eax = gcGroupLeaveSet(XI_CAST(unsigned char *, param_1), 0u, (*out_edx), (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-return;
-/* COW_LIFTED END */
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edx = 0u;
+    *out_eax = gcGroupLeaveSet(param_1, 0u, (uint32_t)(*out_edx), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define call_gcGroupLeaveSet_stub(a0, a1, a2, a3) call_gcGroupLeaveSet_stub((void *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

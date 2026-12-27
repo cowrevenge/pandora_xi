@@ -1,16 +1,16 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1028d990.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1028d990 */
+#define XI_TYPED
 #include "SqConnector_forward_indirect_1028d990.h"
 
-void SqConnector_forward_indirect(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4)
+void SqConnector_forward_indirect(void *self, uintptr_t in_edx, uintptr_t arg_0x4)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t t1;
-    ;
-
-    t1 = arg_0x4;
-    arg_0x4 = (uint32_t)(t1);
-    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (28))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t1), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(in_edx)); return;
+    struct o_10049520_v14 *t1;
+    t1 = ((struct o_10049520_v14 *)arg_0x4);
+    arg_0x4 = (uintptr_t)t1;
+    XI_CALL((uintptr_t)t1->f_1c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)t1, (uintptr_t)self, (uintptr_t)in_edx);
+    return;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define SqConnector_forward_indirect(a0, a1, a2, a3) SqConnector_forward_indirect((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a3))

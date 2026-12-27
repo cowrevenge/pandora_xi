@@ -1,15 +1,31 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10068f80.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10068f80 */
+#define XI_TYPED
 #include "script_value_greater_10068f80.h"
-#include "CMoSchedularTask_Interpret_forward_helper_shared_step_100699a0.h"
-#include "script_value_to_float_100699d0.h"
-#include "script_value_to_int_10069970.h"
 
-uint32_t script_value_greater(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
+/* not converted yet: script_value_to_int */
+#ifdef XI_JUDGE32
+#include "script_value_to_int_10069970.h"
+#define script_value_to_int(a0, a1, a3, a4, a5) ((uintptr_t)(uint32_t)(script_value_to_int)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a3), (a4), (a5)))
+#else
+extern uintptr_t script_value_to_int(uintptr_t, uintptr_t, double *, unsigned *, uint32_t);
+#endif
+/* not converted yet: CMoSchedularTask_Interpret_forward_helper_shared_step */
+#ifdef XI_JUDGE32
+#include "CMoSchedularTask_Interpret_forward_helper_shared_step_100699a0.h"
+#define CMoSchedularTask_Interpret_forward_helper_shared_step(a0, a1, a3, a4, a5) ((uintptr_t)(uint32_t)(CMoSchedularTask_Interpret_forward_helper_shared_step)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a3), (a4), (a5)))
+#else
+extern uintptr_t CMoSchedularTask_Interpret_forward_helper_shared_step(uintptr_t, uintptr_t, double *, unsigned *, uint32_t);
+#endif
+/* not converted yet: script_value_to_float */
+#ifdef XI_JUDGE32
+#include "script_value_to_float_100699d0.h"
+#define script_value_to_float(a0, a1, a2, a3) ((uintptr_t)(uint32_t)(script_value_to_float)((unsigned char *)(uintptr_t)(a0), (a1), (a2), (a3)))
+#else
+extern uintptr_t script_value_to_float(uintptr_t, double *, unsigned *, uint32_t);
+#endif
+uint32_t script_value_greater(struct o_1003c740_0 *self, struct o_100141c0_0 *arg1, uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-double d2;
+    double d2;
     double d4;
     uint32_t eax;
     double loc_4_f;
@@ -21,43 +37,52 @@ double d2;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    if (xi_ld32(self + (4)) == 0u) goto L_10068fee;
-    eax = xi_ld32(self + (4));
-    if (eax == 1u) goto L_10068fcd;
+    if (self->f_4 == 0u)
+    {
+        goto L_10068fee;
+    }
+    eax = self->f_4;
+    if (eax == 1u)
+    {
+        goto L_10068fcd;
+    }
     eax = eax - 1u;
-    if (eax == 1u) goto L_10068f9b;
+    if (eax == 1u)
+    {
+        goto L_10068f9b;
+    }
     eax = eax - 1u;
     return eax & 0xffffff00u;
-L_10068f9b: ;
+L_10068f9b:;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    script_value_to_float((unsigned char *)(uintptr_t)(uintptr_t)(self), pnx_st, pnx_top, 0u);
-    t1 = (*out_edx);
+    ((uint32_t)script_value_to_float((uintptr_t)self, pnx_st, pnx_top, 0u));
+    t1 = (uint32_t)(*out_edx);
     d2 = xi_fpop(pnx_st, pnx_top);
-    t3 = script_value_to_float(XI_CAST(unsigned char *, arg1), pnx_st, pnx_top, 0u);
+    t3 = ((uint32_t)script_value_to_float((uintptr_t)arg1, pnx_st, pnx_top, 0u));
     d4 = xi_fpop(pnx_st, pnx_top);
-    if (d4 == (double)(float)d2)
+    if (d4 == ((double)((float)d2)))
     {
-        loc_4_f = (double)(float)d2;
+        loc_4_f = (double)((float)d2);
         goto L_10068fc5;
     }
-    loc_4_f = (double)(float)d2;
+    loc_4_f = (double)((float)d2);
     return 1u;
-L_10068fc5: ;
+L_10068fc5:;
     return 0u;
-L_10068fcd: ;
+L_10068fcd:;
     *out_edx = in_edx;
-    pnx_esp = pnx_sp0_src - 0xcu;
-    t5 = CMoSchedularTask_Interpret_forward_helper_shared_step(XI_CAST(unsigned char *, arg1), (*out_edx), (pnx_esp - 0x4u), pnx_st, pnx_top, 0u);
-    t6 = (*out_edx);
-    t7 = (uint32_t)(uintptr_t)(CMoSchedularTask_Interpret_forward_helper_shared_step((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (*out_edx), (pnx_esp - 0x4u), pnx_st, pnx_top, 0u));
-    return (t7 & 0xffffff00u) | t7 != t5;
-L_10068fee: ;
+    t5 = ((uint32_t)CMoSchedularTask_Interpret_forward_helper_shared_step((uintptr_t)arg1, (uint32_t)(*out_edx), pnx_st, pnx_top, 0u));
+    t6 = (uint32_t)(*out_edx);
+    t7 = ((uint32_t)CMoSchedularTask_Interpret_forward_helper_shared_step((uintptr_t)self, (uint32_t)(*out_edx), pnx_st, pnx_top, 0u));
+    return (t7 & 0xffffff00u) | (t7 != t5);
+L_10068fee:;
     *out_edx = in_edx;
-    pnx_esp = pnx_sp0_src - 0xcu;
-    t8 = script_value_to_int(XI_CAST(unsigned char *, arg1), (*out_edx), (pnx_esp - 0x4u), pnx_st, pnx_top, 0u);
-    t9 = (*out_edx);
-    t10 = (uint32_t)(uintptr_t)(script_value_to_int((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (*out_edx), (pnx_esp - 0x4u), pnx_st, pnx_top, 0u));
-    return (t10 & 0xffffff00u) | t10 != t8;
+    t8 = ((uint32_t)script_value_to_int((uintptr_t)arg1, (uint32_t)(*out_edx), pnx_st, pnx_top, 0u));
+    t9 = (uint32_t)(*out_edx);
+    t10 = ((uint32_t)script_value_to_int((uintptr_t)self, (uint32_t)(*out_edx), pnx_st, pnx_top, 0u));
+    return (t10 & 0xffffff00u) | (t10 != t8);
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define script_value_greater(a0, a1, a2, a3, a4, a5, a6, a7) script_value_greater((struct o_1003c740_0 *)(uintptr_t)(a0), (struct o_100141c0_0 *)(uintptr_t)(a1), (a2), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a7))

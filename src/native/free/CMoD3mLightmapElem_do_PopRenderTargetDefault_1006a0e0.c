@@ -1,46 +1,52 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1006a0e0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1006a0e0 */
+#define XI_TYPED
 #include "CMoD3mLightmapElem_do_PopRenderTargetDefault_1006a0e0.h"
-#include "KO_MapLocation_fn_1000a290_1000a290.h"
 
-uint32_t CMoD3mLightmapElem_do_PopRenderTargetDefault(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: KO_MapLocation_fn_1000a290 */
+#ifdef XI_JUDGE32
+#include "KO_MapLocation_fn_1000a290_1000a290.h"
+#define KO_MapLocation_fn_1000a290(a0, a1, a2, a4, a5, a6) (KO_MapLocation_fn_1000a290)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
+#else
+extern void KO_MapLocation_fn_1000a290(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+uintptr_t CMoD3mLightmapElem_do_PopRenderTargetDefault(struct o_1006a0e0_0 *self, uint32_t arg1, uint32_t arg2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t t1;
-    uint32_t t10;
-    uint32_t t11;
-    uint32_t t12;
-    uint32_t t13;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
-    uint32_t t9;
-    t1 = xi_ld32(self + (3772));
-    t2 = xi_ld32(XI_PTR(unsigned char *, t1) + (0));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (244))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(t2), (uint32_t)(uintptr_t)(t1), 0u, 0u);
+    struct o_10052b30_0 **t1;
+    struct o_10052b30_0 **t10;
+    struct o_10052b30_0 *t11;
+    uintptr_t t12;
+    uintptr_t t13;
+    struct o_10052b30_0 *t2;
+    uintptr_t t3;
+    struct o_10052b30_0 **t4;
+    struct o_10052b30_0 *t5;
+    uintptr_t t6;
+    struct o_10052b30_0 **t7;
+    struct o_10052b30_0 *t8;
+    uintptr_t t9;
+    t1 = self->f_ebc;
+    t2 = *t1;
+    XI_CALL((uintptr_t)t2->f_f4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)t2, (uintptr_t)t1, (uintptr_t)0u, (uintptr_t)0u);
     t3 = (*out_ecx);
-    t4 = xi_ld32(self + (3772));
-    *out_edx = xi_ld32(XI_PTR(unsigned char *, t4) + (0));
-    t5 = xi_ld32(XI_PTR(unsigned char *, t4) + (0));
-    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t5) + (244))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(t3), (uint32_t)(uintptr_t)(t4), 1u, 0u);
+    t4 = self->f_ebc;
+    *out_edx = (uintptr_t)(*t4);
+    t5 = *t4;
+    XI_CALL((uintptr_t)t5->f_f4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)t3, (uintptr_t)t4, (uintptr_t)1u, (uintptr_t)0u);
     t6 = (*out_edx);
-    t7 = xi_ld32(self + (3772));
-    t8 = xi_ld32(XI_PTR(unsigned char *, t7) + (0));
-    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t8) + (244))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(t8), (uint32_t)(uintptr_t)(t7), 2u, 0u);
+    t7 = self->f_ebc;
+    t8 = *t7;
+    XI_CALL((uintptr_t)t8->f_f4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)t8, (uintptr_t)t7, (uintptr_t)2u, (uintptr_t)0u);
     t9 = (*out_ecx);
-    t10 = xi_ld32(self + (3772));
-    *out_edx = xi_ld32(XI_PTR(unsigned char *, t10) + (0));
-    t11 = xi_ld32(XI_PTR(unsigned char *, t10) + (0));
-    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t11) + (244))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)(t9), (uint32_t)(uintptr_t)(t10), 3u, 0u);
+    t10 = self->f_ebc;
+    *out_edx = (uintptr_t)(*t10);
+    t11 = *t10;
+    XI_CALL((uintptr_t)t11->f_f4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)t9, (uintptr_t)t10, (uintptr_t)3u, (uintptr_t)0u);
     t12 = (*out_edx);
     *out_eax = arg2;
-    t13 = (KO_MapLocation_fn_1000a290(arg1, arg2, (uint32_t)(uintptr_t)(xi_ld32(self + (3528))), (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t13 = (KO_MapLocation_fn_1000a290(arg1, arg2, self->f_dc8, out_eax, out_ecx, out_edx), (*out_eax));
     return t13;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CMoD3mLightmapElem_do_PopRenderTargetDefault(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)CMoD3mLightmapElem_do_PopRenderTargetDefault((struct o_1006a0e0_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

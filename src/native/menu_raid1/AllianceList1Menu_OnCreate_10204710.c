@@ -1,27 +1,24 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10204710.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10204710 */
+#define XI_TYPED
 #include "AllianceList1Menu_OnCreate_10204710.h"
 
-uint32_t AllianceList1Menu_OnCreate(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t ecx, uint32_t edx, uint32_t *out_edx)
+uint32_t AllianceList1Menu_OnCreate(uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t ecx, uint32_t edx, uintptr_t *out_edx)
 {
-uint32_t eax = arg1 + 5u;
-
-    /* cmp ecx, eax / jg: signed greater */
-    if ((int32_t)arg2 > (int32_t)eax)
+    uint32_t eax = arg1 + 5u;
+    if (((int32_t)arg2) > ((int32_t)eax))
     {
-        /* edx is untouched by the original */
-        *out_edx = (*out_edx);
+        *out_edx = (uint32_t)(*out_edx);
         return 0xFFFFFFFFu;
     }
-
-    /* cmp eax, [esp+0xc] / jl: signed less */
-    if ((int32_t)eax < (int32_t)arg3)
+    if (((int32_t)eax) < ((int32_t)arg3))
     {
-        *out_edx = (*out_edx);
+        *out_edx = (uint32_t)(*out_edx);
         return eax;
     }
-
-    *out_edx = (*out_edx);
+    *out_edx = (uint32_t)(*out_edx);
     return 0xFFFFFFFFu;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define AllianceList1Menu_OnCreate(a0, a1, a2, a3, a4, a5) AllianceList1Menu_OnCreate((a0), (a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a5))

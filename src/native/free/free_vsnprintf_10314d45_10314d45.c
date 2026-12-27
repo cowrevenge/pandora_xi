@@ -1,117 +1,56 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10314d45.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10314d45 */
+#define XI_TYPED
 #include "free_vsnprintf_10314d45_10314d45.h"
+
+/* not converted yet: free_flsbuf_10318b86 */
+#ifdef XI_JUDGE32
 #include "free_flsbuf_10318b86_10318b86.h"
+#define free_flsbuf_10318b86(a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, ...) ((uintptr_t)(uint32_t)(free_flsbuf_10318b86)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10)))
+#else
+extern uintptr_t free_flsbuf_10318b86(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, ...);
+#endif
+/* not converted yet: free_output_10318c9e */
+#ifdef XI_JUDGE32
 #include "free_output_10318c9e_10318c9e.h"
-
-uint32_t free_vsnprintf_10314d45(uint32_t arg0, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t eax, uint32_t ebp, uint32_t ecx, uint32_t edx, uint32_t edx_after_first_call, uint32_t esi, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_sf, uint32_t in_zf, uint32_t result, uint32_t saved_ebp, uint32_t saved_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebp, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+#define free_output_10318c9e(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a13, a14, a15, a16, a17, a18, a19, a20, a21, ...) ((uintptr_t)(uint32_t)(free_output_10318c9e)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21)))
+#else
+extern uintptr_t free_output_10318c9e(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
+#endif
+uint32_t free_vsnprintf_10314d45(struct x_menu_conf1 *arg0, uint32_t arg1, uintptr_t arg2, uintptr_t arg3, uint32_t eax, uint32_t ebp, uint32_t ecx, uint32_t edx, uint32_t edx_after_first_call, uint32_t esi, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t in_sf, uintptr_t in_zf, uint32_t result, uint32_t saved_ebp, uint32_t saved_esi, uintptr_t *out_eax, uintptr_t *out_ebp, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_callee_ebp = 0u;
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x28u;
-/*
-       Original frame:
-         push ebp                 esp = (uint32_t)(pnx_sp0_src + (uint32_t)(-4))
-         mov ebp, esp             ebp = (uint32_t)(pnx_sp0_src + (uint32_t)(-4))
-         sub esp, 0x20            esp = (uint32_t)(pnx_sp0_src + (uint32_t)(-36))
-         push esi                 esp = (uint32_t)(pnx_sp0_src + (uint32_t)(-40))
-
-       Therefore:
-         [ebp - 0x20] = (uint32_t)(pnx_sp0_src + (uint32_t)(-36))
-         [ebp - 0x1c] = (uint32_t)(pnx_sp0_src + (uint32_t)(-32))
-         [ebp - 0x18] = (uint32_t)(pnx_sp0_src + (uint32_t)(-28))
-         [ebp - 0x14] = (uint32_t)(pnx_sp0_src + (uint32_t)(-24))
-
-       Only [ebp - 0x20] escapes to callees, but reserve the whole original local area
-       to keep the callee-visible stack address exact.
-    */
-    const unsigned char *frame = pnx_sp0 + (-40);
-    const uint32_t local_20 = (uint32_t)(uintptr_t)(frame) + 0x04u;  /* [ebp - 0x20] = (uint32_t)(pnx_sp0_src + (uint32_t)(-36)) */
-    const uint32_t local_1c = (uint32_t)(uintptr_t)(frame) + 0x08u;  /* [ebp - 0x1c] = (uint32_t)(pnx_sp0_src + (uint32_t)(-32)) */
-    const uint32_t local_18 = (uint32_t)(uintptr_t)(frame) + 0x0cu;  /* [ebp - 0x18] = (uint32_t)(pnx_sp0_src + (uint32_t)(-28)) */
-    const uint32_t local_14 = (uint32_t)(uintptr_t)(frame) + 0x10u;  /* [ebp - 0x14] = (uint32_t)(pnx_sp0_src + (uint32_t)(-24)) */
-
-    /* 10314d4b: mov eax, [ebp + 8] */
-    /* 10314d52: mov [ebp - 0x18], eax */
-    /* 10314d55: mov [ebp - 0x20], eax */
-    xi_st32(XI_PTR(unsigned char *, local_18) + (0), (uint32_t)(arg0));
-    xi_st32(XI_PTR(unsigned char *, local_20) + (0), (uint32_t)(arg0));
-
-    /* 10314d58: mov eax, [ebp + 0xc] */
-    /* 10314d5e: mov [ebp - 0x1c], eax */
-    xi_st32(XI_PTR(unsigned char *, local_1c) + (0), (uint32_t)(arg1));
-
-    /* 10314d64: mov dword ptr [ebp - 0x14], 0x42 */
-    xi_st32(XI_PTR(unsigned char *, local_14) + (0), (uint32_t)(0x42u));
-
-    /*
-       10314d4f: push [ebp + 0x14]  -> arg3
-       10314d5b: push [ebp + 0x10]  -> arg2
-       10314d6b: push eax           -> &local_20
-       call 0x10318c9e
-       add esp, 0xc
-
-       Cdecl source order is last pushed first:
-         FUN_10318c9e(&local_20, arg2, arg3)
-    */
-    *out_eax = free_output_10318c9e(0u, local_20, arg2, arg3, in_edi, in_edx, in_esi, in_sf, in_zf, in_ebx, in_edi, in_esi, (pnx_esp - 0x10u), arg2, arg3, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, out_edx, &pnx_callee_esi);
-
-    /* 10314d77: mov esi, eax */
-
-    /* 10314d74: dec dword ptr [ebp - 0x1c] */
-    const uint32_t old_count = xi_ld32(XI_PTR(unsigned char *, local_1c) + (0));
-    const uint32_t new_count = old_count - 1u;
-    xi_st32(XI_PTR(unsigned char *, local_1c) + (0), (uint32_t)(new_count));
-
-    /*
-       10314d79: js 0x10314d83
-       js uses SF from dec, i.e. signed test on new_count.
-    */
-    if ((int32_t)new_count < 0)
+    struct o_10314d45_frame l_28;
+    uintptr_t pnx_callee_ebp = 0u;
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    struct o_10314d45_frame *frame = &l_28;
+    uint8_t **local_20 = &frame->f_4;
+    uint32_t *local_1c = (uint32_t *)(&frame->p_8);
+    uintptr_t *local_18 = &frame->f_c;
+    uint32_t *local_14 = (uint32_t *)(&frame->p_10);
+    *local_18 = (uintptr_t)arg0;
+    *local_20 = (uint8_t *)arg0;
+    *local_1c = arg1;
+    *local_14 = 0x42u;
+    *out_eax = ((uint32_t)free_output_10318c9e(0x0u, (uintptr_t)local_20, arg2, arg3, in_edi, in_edx, in_esi, in_sf, in_zf, in_ebx, in_edi, in_esi, arg2, arg3, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, (uintptr_t)local_20, arg2, arg3));
+    uint32_t old_count = *local_1c;
+    uint32_t new_count = old_count - 1u;
+    *local_1c = new_count;
+    if (((int32_t)new_count) < 0)
     {
-        /*
-           10314d83: lea eax, [ebp - 0x20]
-           10314d86: push eax
-           10314d87: push 0
-           10314d89: call 0x10318b86
-           10314d8e: pop ecx
-           10314d8f: pop ecx
-
-           Cdecl source order:
-             FUN_10318b86(0, &local_20)
-        */
-        *out_eax = free_flsbuf_10318b86(XI_CAST(unsigned char *, (*out_ecx)), 0u, local_20, in_ebx, in_edi, 0u, 0u, (pnx_esp - 0xcu), local_20, (uint32_t *)(uintptr_t)(out_ecx), out_edx);
-
-        /*
-           edx is whatever the second call left there.
-           ecx is not compared here; the original only pops it twice.
-        */
+        *out_eax = ((uint32_t)free_flsbuf_10318b86((*out_ecx), 0u, (uintptr_t)local_20, in_ebx, in_edi, 0u, 0u, (uintptr_t)local_20, out_ecx, out_edx, 0u, (uintptr_t)local_20));
     }
     else
     {
-        /*
-           10314d7b: mov eax, [ebp - 0x20]
-           10314d7e: and byte ptr [eax], 0
-
-           Read the pointer after FUN_10318c9e may have modified local_20.
-           and [eax], 0 is equivalent to storing zero into that byte.
-        */
-        const uint32_t ptr = xi_ld32(XI_PTR(unsigned char *, local_20) + (0));
-        xi_st8(XI_PTR(unsigned char *, ptr) + (0), (uint8_t)(0u));
-
-        /* No second call, so preserve edx from after the first call. */
+        uint8_t *ptr = *local_20;
+        *ptr = (uint8_t)0u;
         *out_edx = edx_after_first_call;
     }
-
-    /* 10314d90: mov eax, esi */
-    /* 10314d92: pop esi */
-    /* 10314d93: leave */
     *out_esi = saved_esi;
     *out_ebp = saved_ebp;
-
     return result;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define free_vsnprintf_10314d45(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24) free_vsnprintf_10314d45((struct x_menu_conf1 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (a6), (a7), (a8), (a9), (uintptr_t)(uintptr_t)(a10), (uintptr_t)(uintptr_t)(a11), (uintptr_t)(uintptr_t)(a12), (uintptr_t)(uintptr_t)(a13), (uintptr_t)(uintptr_t)(a14), (uintptr_t)(uintptr_t)(a15), (a16), (a17), (a18), (uintptr_t *)(uintptr_t)(a20), (uintptr_t *)(uintptr_t)(a21), (uintptr_t *)(uintptr_t)(a22), (uintptr_t *)(uintptr_t)(a23), (uintptr_t *)(uintptr_t)(a24))

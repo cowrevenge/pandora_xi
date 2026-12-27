@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t FsPhraseConstructor_FsPhraseConstructor_getCursorPos(struct x_FsPhraseConstructor *self);
+uint32_t FsPhraseConstructor_FsPhraseConstructor_getCursorPos(struct o_101ac560_0 *self);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define FsPhraseConstructor_FsPhraseConstructor_getCursorPos(a0) FsPhraseConstructor_FsPhraseConstructor_getCursorPos((struct x_FsPhraseConstructor *)(uintptr_t)(a0))
+#define FsPhraseConstructor_FsPhraseConstructor_getCursorPos(a0) FsPhraseConstructor_FsPhraseConstructor_getCursorPos((struct o_101ac560_0 *)(uintptr_t)(a0))
 #endif

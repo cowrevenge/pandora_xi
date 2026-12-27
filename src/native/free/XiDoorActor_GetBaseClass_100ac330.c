@@ -1,13 +1,12 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100ac330.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100ac330 */
+#define XI_TYPED
 #include "XiDoorActor_GetBaseClass_100ac330.h"
 
-void XiDoorActor_GetBaseClass(uint32_t *out_eax)
+void XiDoorActor_GetBaseClass(uintptr_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *out_eax = (uint32_t)(0x1032df68u); return;
-/* COW_LIFTED END */
+    *out_eax = (uintptr_t)(&g_1032df68);
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiDoorActor_GetBaseClass(a0) XiDoorActor_GetBaseClass((uintptr_t *)(uintptr_t)(a0))

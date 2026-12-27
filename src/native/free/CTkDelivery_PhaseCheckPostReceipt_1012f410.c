@@ -1,23 +1,22 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1012f410.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1012f410 */
+#define XI_TYPED
 #include "CTkDelivery_PhaseCheckPostReceipt_1012f410.h"
 #include "SendReqPost_check_100f7d70.h"
 
-void CTkDelivery_PhaseCheckPostReceipt(uint32_t param_1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_edx)
+void CTkDelivery_PhaseCheckPostReceipt(struct o_1012f410_0 *param_1, uint32_t in_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
+    uintptr_t pnx_callee_ecx = 0u;
     char cVar1;
-    cVar1 = SendReqPost_check(2, (pnx_esp - 0x8u), &pnx_callee_ecx);
-      if (cVar1 == '\0') {
-        xi_st16(XI_PTR(unsigned char *, param_1) + (436), (uint16_t)(0x1a));
+    cVar1 = SendReqPost_check(2, &pnx_callee_ecx);
+    if (cVar1 == '\0')
+    {
+        param_1->f_1b4 = (uint16_t)0x1a;
         return;
-      }
-      xi_st32(XI_PTR(unsigned char *, param_1) + (448), (uint32_t)(300));
-      xi_st16(XI_PTR(unsigned char *, param_1) + (436), (uint16_t)(2));
-      return;
-/* COW_LIFTED END */
+    }
+    param_1->f_1c0 = 300;
+    param_1->f_1b4 = (uint16_t)2;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkDelivery_PhaseCheckPostReceipt(a0, a1, a2, a3) CTkDelivery_PhaseCheckPostReceipt((struct o_1012f410_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3))

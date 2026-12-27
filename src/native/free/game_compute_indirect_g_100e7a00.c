@@ -4,7 +4,7 @@
 
 uint32_t game_compute_indirect_g(uintptr_t param, uint32_t eax)
 {
-    uint32_t val = ((struct o_100e7a00_0 *)param)->f_d2;
+    uint32_t val = ((struct o_100e7120_0 *)param)->f_d2;
     return ((uint32_t)param & 0xFFFF0000u) | ((uint16_t)val);
     return eax;
 }

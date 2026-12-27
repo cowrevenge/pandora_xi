@@ -8,7 +8,7 @@ uint32_t YkWndMapMain_draw_marks_inner_step_c(uint32_t enabled, uintptr_t index)
     {
         return 0u;
     }
-    return g_106637e4.a_0[(int32_t)((uint32_t)index)].m_0;
+    return g_106637e4.a_0[(int32_t)((uint32_t)index)].f_0;
     return 0u;
 }
 

@@ -1,26 +1,17 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10285870.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10285870 */
+#define XI_TYPED
 #include "sqDrawableDraw_10285870.h"
 
-void sqDrawableDraw(unsigned char *self, uint32_t eax, uint32_t ecx, uint32_t *out_eax, uint32_t *out_ecx)
+void sqDrawableDraw(struct o_1018a2f0_0 *self, uintptr_t eax, uintptr_t ecx, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
-const uint32_t target = xi_ld32(self + (48));
-
+    uint32_t target = self->f_30;
     if (target != 0u)
     {
-        /*
-         * Original:
-         *   ecx = (uint32_t)(uintptr_t)(self)
-         *   eax = target
-         *   [esp+4] = ecx
-         *   jmp eax
-         *
-         * The stack argument is already at [esp+4], and ecx is set for the
-         * callee.  Use the same low-level indirect-call helper used for the
-         * original tail jmp.
-         */
-        *out_ecx = (uint32_t)(uintptr_t)(self);
+        *out_ecx = (uintptr_t)self;
         *out_eax = target;
-        pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 0u);
+        XI_CALL((uintptr_t)target, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
     }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define sqDrawableDraw(a0, a1, a2, a3, a4) sqDrawableDraw((struct o_1018a2f0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

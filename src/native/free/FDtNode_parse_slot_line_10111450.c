@@ -1,71 +1,90 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10111450.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10111450 */
+#define XI_TYPED
 #include "FDtNode_parse_slot_line_10111450.h"
-#include "FDtCondition_ParseDeclaration_shared_step_101093f0.h"
 #include "FDtNode_addSlot_101114d0.h"
 #include "fn_103128b2_103128b2.h"
 
-uint32_t FDtNode_parse_slot_line(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+/* not converted yet: FDtCondition_ParseDeclaration_shared_step */
+#ifdef XI_JUDGE32
+#include "FDtCondition_ParseDeclaration_shared_step_101093f0.h"
+#define FDtCondition_ParseDeclaration_shared_step(a0, a1, a2, a3) ((uintptr_t)(uint32_t)(FDtCondition_ParseDeclaration_shared_step)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3)))
+#else
+extern uintptr_t FDtCondition_ParseDeclaration_shared_step(uintptr_t, uintptr_t, uintptr_t, uintptr_t);
+#endif
+uintptr_t FDtNode_parse_slot_line(struct o_10111450_0 *self, struct o_10111450_1 *arg1, uintptr_t arg2, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t10;
-    uint32_t t11;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
-    uint32_t t9;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t10;
+    uintptr_t t11;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    uintptr_t t6;
+    uintptr_t t7;
+    uintptr_t t8;
+    uintptr_t t9;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = FDtCondition_ParseDeclaration_shared_step(XI_CAST(unsigned char *, arg1), 0u, 0u, eax);
+    t1 = FDtCondition_ParseDeclaration_shared_step((uintptr_t)arg1, 0u, 0u, eax);
     t2 = (*out_edx);
-    if ((uint8_t)t1 != 0x53u) goto L_101114c1;
+    if (((uint8_t)t1) != 0x53u)
+    {
+        goto L_101114c1;
+    }
     edx = t2;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x8u;
-    t3 = FDtCondition_ParseDeclaration_shared_step(XI_CAST(unsigned char *, arg1), 1u, 0u, eax);
+    t3 = FDtCondition_ParseDeclaration_shared_step((uintptr_t)arg1, 1u, 0u, eax);
     t4 = (*out_edx);
-    if ((uint8_t)t3 != 0x4cu) goto L_101114c1;
+    if (((uint8_t)t3) != 0x4cu)
+    {
+        goto L_101114c1;
+    }
     edx = t4;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x8u;
-    t5 = FDtCondition_ParseDeclaration_shared_step(XI_CAST(unsigned char *, arg1), 2u, 0u, eax);
+    t5 = FDtCondition_ParseDeclaration_shared_step((uintptr_t)arg1, 2u, 0u, eax);
     t6 = (*out_edx);
-    if ((uint8_t)t5 != 0x4fu) goto L_101114c1;
+    if (((uint8_t)t5) != 0x4fu)
+    {
+        goto L_101114c1;
+    }
     edx = t6;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x8u;
-    t7 = FDtCondition_ParseDeclaration_shared_step(XI_CAST(unsigned char *, arg1), 3u, 0u, eax);
+    t7 = FDtCondition_ParseDeclaration_shared_step((uintptr_t)arg1, 3u, 0u, eax);
     t8 = (*out_edx);
-    if ((uint8_t)t7 != 0x54u) goto L_101114c1;
+    if (((uint8_t)t7) != 0x54u)
+    {
+        goto L_101114c1;
+    }
     edx = t8;
-    if (xi_ld32(XI_PTR(unsigned char *, arg1) + (4)) == 0u) goto L_1011149e;
-    eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (4));
-    if (xi_ld32(XI_PTR(unsigned char *, eax) + (4)) == 0u) goto L_1011149e;
-    ecx = xi_ld32(XI_PTR(unsigned char *, eax) + (4));
+    if (arg1->f_4 == 0)
+    {
+        goto L_1011149e;
+    }
+    eax = (uintptr_t)arg1->f_4;
+    if (((struct o_10111450_v25 *)eax)->f_4 == 0)
+    {
+        goto L_1011149e;
+    }
+    ecx = (uintptr_t)((struct o_10111450_v25 *)eax)->f_4;
     eax = ecx;
-L_101114a3: ;
-    *out_eax = eax + 4u;
+L_101114a3:;
+    *out_eax = (uint32_t)eax + 4u;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x8u;
-    t9 = (fn_103128b2(eax + 4u, (pnx_esp - 0x8u), &pnx_callee_ecx), 0u);
+    t9 = (fn_103128b2((uint32_t)eax + 4u, &pnx_callee_ecx), 0u);
     t10 = (*out_edx);
-    pnx_esp = pnx_sp0_src - 0xcu;
-    t11 = (uint32_t)(uintptr_t)(FDtNode_addSlot((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t9, arg2, eax, edx, (pnx_esp - 0xcu), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)));
+    t11 = FDtNode_addSlot((struct o_101114d0_0 *)self, t9, arg2, eax, edx, out_eax, &pnx_callee_ecx, out_edx);
     return t11;
-L_1011149e: ;
-    eax = 0x103d3c84u;
+L_1011149e:;
+    eax = (uintptr_t)(&g_103d3c84);
     goto L_101114a3;
-L_101114c1: ;
+L_101114c1:;
     return 0u;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FDtNode_parse_slot_line(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)FDtNode_parse_slot_line((struct o_10111450_0 *)(uintptr_t)(a0), (struct o_10111450_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

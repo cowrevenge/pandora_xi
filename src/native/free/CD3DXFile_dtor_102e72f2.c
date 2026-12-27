@@ -1,18 +1,22 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102e72f2.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102e72f2 */
+#define XI_TYPED
 #include "CD3DXFile_dtor_102e72f2.h"
 #include "CD3DXFile_Close_102e72b1.h"
 
-void CD3DXFile_dtor(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src)
+void CD3DXFile_dtor(struct o_101f7300_v2 *self, uint32_t in_eax, uint32_t in_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-if (xi_ld32(self + (0)) == 0xffffffffu) goto L_102e72fc;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    CD3DXFile_Close((unsigned char *)(uintptr_t)(uintptr_t)(self), in_edx, pnx_esp, &pnx_callee_ecx, &pnx_callee_edx); return;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edx = 0u;
+    if (self->f_0 == 0xffffffffu)
+    {
+        goto L_102e72fc;
+    }
+    CD3DXFile_Close((struct o_10026de0_0 *)self, in_edx, &pnx_callee_ecx, &pnx_callee_edx);
     return;
-L_102e72fc: ;
+    return;
+L_102e72fc:;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CD3DXFile_dtor(a0, a1, a2, a3) CD3DXFile_dtor((struct o_101f7300_v2 *)(uintptr_t)(a0), (a1), (a2))

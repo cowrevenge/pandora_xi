@@ -3,11 +3,11 @@
 #include "call_XiActor_set_model_id_mark_dirty_stub_1008cd10.h"
 #include "XiActor_set_model_id_mark_dirty_1008cce0.h"
 
-void call_XiActor_set_model_id_mark_dirty_stub(uint32_t in_eax, struct o_1008cce0_0 **out_ecx, void *out_edx)
+void call_XiActor_set_model_id_mark_dirty_stub(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    (XiActor_set_model_id_mark_dirty(*out_ecx, 0u), 0u);
+    (XiActor_set_model_id_mark_dirty((struct o_1008cce0_0 *)((struct o_1008cd10_1 *)(*out_ecx)), 0u), 0u);
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define call_XiActor_set_model_id_mark_dirty_stub(a0, a1, a2) call_XiActor_set_model_id_mark_dirty_stub((a0), (struct o_1008cce0_0 **)(uintptr_t)(a1), (void *)(uintptr_t)(a2))
+#define call_XiActor_set_model_id_mark_dirty_stub(a0, a1, a2) call_XiActor_set_model_id_mark_dirty_stub((a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

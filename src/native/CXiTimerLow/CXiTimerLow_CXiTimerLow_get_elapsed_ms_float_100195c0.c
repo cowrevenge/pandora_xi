@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CXiTimerLow_CXiTimerLow_get_elapsed_ms_float_100195c0.h"
 
-uint32_t CXiTimerLow_CXiTimerLow_get_elapsed_ms_float(struct x_CXiTimerLow *self, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uint32_t CXiTimerLow_CXiTimerLow_get_elapsed_ms_float(struct o_100195c0_0 *self, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     uint32_t t1;
     t1 = self->f_14;
@@ -12,4 +12,4 @@ uint32_t CXiTimerLow_CXiTimerLow_get_elapsed_ms_float(struct x_CXiTimerLow *self
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CXiTimerLow_CXiTimerLow_get_elapsed_ms_float(a0, a1, a2, a3) CXiTimerLow_CXiTimerLow_get_elapsed_ms_float((struct x_CXiTimerLow *)(uintptr_t)(a0), (a1), (a2), (a3))
+#define CXiTimerLow_CXiTimerLow_get_elapsed_ms_float(a0, a1, a2, a3) CXiTimerLow_CXiTimerLow_get_elapsed_ms_float((struct o_100195c0_0 *)(uintptr_t)(a0), (a1), (a2), (a3))

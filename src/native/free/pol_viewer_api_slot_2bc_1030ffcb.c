@@ -1,11 +1,13 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1030ffcb.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1030ffcb */
+#define XI_TYPED
 #include "pol_viewer_api_slot_2bc_1030ffcb.h"
 
-void pol_viewer_api_slot_2bc(unsigned char *self, uint32_t in_edx)
+void pol_viewer_api_slot_2bc(void *self, uint32_t in_edx)
 {
-;
-
-    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10456a2cu))) + (700))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x10456a2cu))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(in_edx)); return;
+    XI_CALL((uintptr_t)g_10456a2c->f_2bc, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)g_10456a2c, (uintptr_t)self, (uintptr_t)in_edx);
+    return;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define pol_viewer_api_slot_2bc(a0, a1) pol_viewer_api_slot_2bc((void *)(uintptr_t)(a0), (a1))

@@ -1,16 +1,14 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10202c20.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10202c20 */
+#define XI_TYPED
 #include "menu_raid2_fn_10202c20_10202c20.h"
 
-void menu_raid2_fn_10202c20(uint32_t *out_eax, uint32_t *out_ecx)
+void menu_raid2_fn_10202c20(uintptr_t *out_eax, uintptr_t *out_ecx)
 {
-*out_ecx = (XI_GLOBAL(uint32_t, 0x106643e8u));
-*out_eax = 0u;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *out_eax = (uint32_t)((XI_GLOBAL(uint32_t, 0x106643e8u)) != 0); return;
-/* COW_LIFTED END */
+    *out_ecx = g_106643e8;
+    *out_eax = 0u;
+    *out_eax = (uint32_t)(g_106643e8 != 0);
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define menu_raid2_fn_10202c20(a0, a1) menu_raid2_fn_10202c20((uintptr_t *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

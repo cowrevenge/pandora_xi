@@ -1,14 +1,16 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1009aad0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1009aad0 */
+#define XI_TYPED
 #include "actor_index_is_pc_range_1009aad0.h"
 
-uint32_t actor_index_is_pc_range(uint32_t value)
+uint32_t actor_index_is_pc_range(uintptr_t value)
 {
-if (value >= 0x400u && value < 0x700u)
+    if (((uint32_t)value >= 0x400u) && ((uint32_t)value < 0x700u))
     {
-        return (value & 0xFFFFFF00u) | 1u;
+        return ((uint32_t)value & 0xFFFFFF00u) | 1u;
     }
-
-    return value & 0xFFFFFF00u;
+    return (uint32_t)value & 0xFFFFFF00u;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define actor_index_is_pc_range(a0) actor_index_is_pc_range((uintptr_t)(uintptr_t)(a0))

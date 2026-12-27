@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "FsCandidate_bit_math_small_101b46f0.h"
 
-void FsCandidate_bit_math_small(struct o_101b46f0_0 *param_1)
+void FsCandidate_bit_math_small(struct o_101b4630_0 *param_1)
 {
     param_1->f_4 = 0;
     param_1->f_8 = 0;
@@ -14,4 +14,4 @@ void FsCandidate_bit_math_small(struct o_101b46f0_0 *param_1)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsCandidate_bit_math_small(a0) FsCandidate_bit_math_small((struct o_101b46f0_0 *)(uintptr_t)(a0))
+#define FsCandidate_bit_math_small(a0) FsCandidate_bit_math_small((struct o_101b4630_0 *)(uintptr_t)(a0))

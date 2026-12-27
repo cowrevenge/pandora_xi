@@ -1,45 +1,45 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100c3220.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100c3220 */
+#define XI_TYPED
 #include "XiAtelMess_list_free_all_100c3220.h"
 #include "XiAtelMess_fn_100c3050_100c3050.h"
 #include "operator_delete_10311bf0.h"
 
-void XiAtelMess_list_free_all(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void XiAtelMess_list_free_all(struct o_100c3220_0 *self, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uintptr_t eax;
     uint32_t edx;
-    uint32_t esi;
-    uint32_t t1;
+    uintptr_t esi;
+    struct o_100c3220_v11 *t1;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
-    if (xi_ld32(self + (0)) != 0u)
+    if (self->f_0 != 0)
     {
-        esi = xi_ld32(self + (0));
+        esi = (uintptr_t)self->f_0;
         eax = in_eax;
         edx = in_edx;
-L_100c322b: ;
+    L_100c322b:;
         *out_eax = eax;
-        t1 = xi_ld32(XI_PTR(unsigned char *, esi) + (92));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t2 = (XiAtelMess_fn_100c3050(esi, eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
-        t3 = (*out_ecx);
-        t4 = (*out_edx);
-        t5 = operator_delete(esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
-        t6 = (*out_edx);
-        if (t1 != 0u)
+        t1 = ((struct o_100c3220_v3 *)esi)->f_5c;
+        t2 = (XiAtelMess_fn_100c3050((struct o_10063c60_0 *)((struct o_100c3220_v3 *)esi), eax, out_edx), 0u);
+        t3 = (uint32_t)(*out_ecx);
+        t4 = (uint32_t)(*out_edx);
+        t5 = (uint32_t)operator_delete((uintptr_t)((struct o_100c3220_v3 *)esi), out_eax, out_ecx);
+        t6 = (uint32_t)(*out_edx);
+        if (t1 != 0)
         {
             eax = t5;
             edx = t6;
-            esi = t1;
+            esi = (uintptr_t)t1;
             goto L_100c322b;
         }
     }
-    xi_st32(self + (0), (uint32_t)(0u));
-    xi_st32(self + (4), (uint32_t)(0u));
+    self->f_0 = 0;
+    self->f_4 = 0u;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiAtelMess_list_free_all(a0, a1, a2, a3, a4, a5, a6) XiAtelMess_list_free_all((struct o_100c3220_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))

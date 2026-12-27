@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "FDtBrowser_CurDepth_1010a4f0.h"
 
-void FDtBrowser_CurDepth(struct o_1010a4f0_0 *param_1, uint32_t *out_eax)
+void FDtBrowser_CurDepth(struct o_1010a4f0_0 *param_1, uintptr_t *out_eax)
 {
     uint16_t uVar1;
     uVar1 = 0;
@@ -15,4 +15,4 @@ void FDtBrowser_CurDepth(struct o_1010a4f0_0 *param_1, uint32_t *out_eax)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FDtBrowser_CurDepth(a0, a1) FDtBrowser_CurDepth((struct o_1010a4f0_0 *)(uintptr_t)(a0), (a1))
+#define FDtBrowser_CurDepth(a0, a1) FDtBrowser_CurDepth((struct o_1010a4f0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

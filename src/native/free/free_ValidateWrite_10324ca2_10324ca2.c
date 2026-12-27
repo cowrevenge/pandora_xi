@@ -1,16 +1,13 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10324ca2.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10324ca2 */
+#define XI_TYPED
 #include "free_ValidateWrite_10324ca2_10324ca2.h"
 
-uint32_t free_ValidateWrite_10324ca2(uint32_t arg1, uint32_t arg2, uint32_t pnx_sp0_src)
+uint32_t free_ValidateWrite_10324ca2(uintptr_t arg1, uint32_t arg2)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t esi;
-    uint32_t t1;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103290b8u)), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg2));   /* kernel32.dll!IsBadWritePtr */
-    if (t1 == 0u)
+    uint32_t esi;
+    uintptr_t t1;
+    t1 = XI_CALL((uintptr_t)g_103290b8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)arg1, (uintptr_t)arg2);
+    if (t1 == 0)
     {
         esi = 1u;
     }
@@ -21,3 +18,6 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     return esi;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define free_ValidateWrite_10324ca2(a0, a1, a2) free_ValidateWrite_10324ca2((uintptr_t)(uintptr_t)(a0), (a1))

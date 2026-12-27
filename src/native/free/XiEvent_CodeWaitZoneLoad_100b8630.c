@@ -1,25 +1,28 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100b8630.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100b8630 */
+#define XI_TYPED
 #include "XiEvent_CodeWaitZoneLoad_100b8630.h"
+
+/* not converted yet: XiZone_IsReadingExtData */
+#ifdef XI_JUDGE32
 #include "XiZone_IsReadingExtData_1018ba60.h"
-
-void XiEvent_CodeWaitZoneLoad(uint32_t *param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+#define XiZone_IsReadingExtData(a0, a1) (XiZone_IsReadingExtData)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1))
+#else
+extern void XiZone_IsReadingExtData(uintptr_t, uintptr_t *);
+#endif
+void XiEvent_CodeWaitZoneLoad(struct o_100b0380_0 *param_1, uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-*out_esi = (*out_ecx);
-*out_ecx = (XI_GLOBAL(uint32_t, 0x1065cb04u));
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
+    *out_esi = (uint32_t)(*out_ecx);
+    *out_ecx = g_1065cb04;
     char cVar1;
     cVar1 = (XiZone_IsReadingExtData(in_eax, out_edx), 0u);
-      if (cVar1 == '\0') {
-        *(uint16_t *)((char *)(param_1) + 598u) = (uint16_t)(uintptr_t)((int16_t)(*(uint16_t *)((char *)(param_1) + 598u)) + 1);
-;
+    if (cVar1 == '\0')
+    {
+        param_1->f_256 = (uint16_t)((uint32_t)(((int16_t)param_1->f_256) + 1));
         return;
-      }
-      *(uint8_t *)((char *)(param_1) + 602u) = (uint8_t)(1);
-;
-      return;
-/* COW_LIFTED END */
+    }
+    param_1->f_25a = (uint8_t)1;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiEvent_CodeWaitZoneLoad(a0, a1, a2, a3, a4) XiEvent_CodeWaitZoneLoad((struct o_100b0380_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

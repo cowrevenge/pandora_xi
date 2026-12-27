@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "AbilitySortMenuSubF_OnKeyDown_read_members_helper_10144360.h"
 
-uint32_t AbilitySortMenuSubF_OnKeyDown_read_members_helper(struct o_10144360_0 *self)
+uint32_t AbilitySortMenuSubF_OnKeyDown_read_members_helper(struct o_1001b780_0 *self)
 {
     uint32_t val = self->f_18;
     return (val & 0xFFFFFF00u) | ((val != 0) ? 1u : 0u);
@@ -10,4 +10,4 @@ uint32_t AbilitySortMenuSubF_OnKeyDown_read_members_helper(struct o_10144360_0 *
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define AbilitySortMenuSubF_OnKeyDown_read_members_helper(a0) AbilitySortMenuSubF_OnKeyDown_read_members_helper((struct o_10144360_0 *)(uintptr_t)(a0))
+#define AbilitySortMenuSubF_OnKeyDown_read_members_helper(a0) AbilitySortMenuSubF_OnKeyDown_read_members_helper((struct o_1001b780_0 *)(uintptr_t)(a0))

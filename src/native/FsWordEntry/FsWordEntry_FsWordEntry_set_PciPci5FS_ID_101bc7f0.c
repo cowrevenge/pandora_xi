@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "FsWordEntry_FsWordEntry_set_PciPci5FS_ID_101bc7f0.h"
 
-uint32_t FsWordEntry_FsWordEntry_set_PciPci5FS_ID(struct x_FsWordEntry *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3)
+uint32_t FsWordEntry_FsWordEntry_set_PciPci5FS_ID(struct o_101bc760_0 *self, uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3)
 {
     if (((int32_t)arg2) >= 0)
     {
@@ -23,4 +23,4 @@ L_101bc7fd:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsWordEntry_FsWordEntry_set_PciPci5FS_ID(a0, a1, a2, a3, a4, a5) FsWordEntry_FsWordEntry_set_PciPci5FS_ID((struct x_FsWordEntry *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (a5))
+#define FsWordEntry_FsWordEntry_set_PciPci5FS_ID(a0, a1, a2, a3, a4, a5) FsWordEntry_FsWordEntry_set_PciPci5FS_ID((struct o_101bc760_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (a5))

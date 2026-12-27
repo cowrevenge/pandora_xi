@@ -1,61 +1,74 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10143fc0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10143fc0 */
+#define XI_TYPED
 #include "AbilitySortMenuSubG_OnKeyDown_10143fc0.h"
-#include "CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac_1015e790.h"
 
-void AbilitySortMenuSubG_OnKeyDown(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_edx)
+/* not converted yet: CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac */
+#ifdef XI_JUDGE32
+#include "CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac_1015e790.h"
+#define CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(a0, a1, a2, a3, a4, a6, a7) (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7))
+#else
+extern void CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+#endif
+void AbilitySortMenuSubG_OnKeyDown(struct o_10143fc0_0 *self, uint32_t in_edx, uintptr_t arg_0x4, uintptr_t arg_0x8, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t edx;
-    uint32_t t1;
-    if ((uint32_t)(int16_t)arg_0x4 == 5u) goto L_10143fd0;
-    eax = (uint32_t)(int16_t)arg_0x4 - 5u;
-    if (eax == 1u)
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t eax;
+    uintptr_t edx;
+    uintptr_t t1;
+    if (((uint32_t)((int16_t)((uint32_t)arg_0x4))) == 5u)
+    {
+        goto L_10143fd0;
+    }
+    eax = ((uint32_t)((int16_t)((uint32_t)arg_0x4))) - 5u;
+    if (((uint32_t)eax) == 1u)
     {
         edx = in_edx;
         goto L_10144010;
     }
-    eax = eax - 1u;
+    eax = ((uint32_t)eax) - 1u;
     return;
-L_10143fd0: ;
-    if (arg_0x8 != 0x14u)
+L_10143fd0:;
+    if (((uint32_t)arg_0x8) != 0x14u)
     {
-        eax = (XI_GLOBAL(uint32_t, 0x10578284u));
-        edx = (in_edx & 0xffff0000u) | arg_0x8;
+        eax = (uintptr_t)g_10578284;
+        edx = (in_edx & 0xffff0000u) | ((uint32_t)arg_0x8);
         goto L_10143ff5;
     }
-    eax = (XI_GLOBAL(uint32_t, 0x10578284u));
-    edx = (in_edx & 0xffff0000u) | arg_0x8;
-    if (eax != 0u)
+    eax = (uintptr_t)g_10578284;
+    edx = (in_edx & 0xffff0000u) | ((uint32_t)arg_0x8);
+    if (((struct o_10142310_v2 *)eax) != 0)
     {
-        xi_st32(XI_PTR(unsigned char *, eax) + (20), (uint32_t)(0xffffffffu));
+        ((struct o_10142310_v2 *)eax)->f_14 = 0xffffffffu;
     }
-    if ((XI_GLOBAL(uint32_t, 0x10578288u)) == 0u)
+    if (g_10578288 == 0)
     {
         edx = 0xffffffffu;
         goto L_10144010;
     }
-    eax = (XI_GLOBAL(uint32_t, 0x10578288u));
+    eax = (uintptr_t)g_10578288;
     edx = 0xffffffffu;
-L_1014400d: ;
-    xi_st32(XI_PTR(unsigned char *, eax) + (20), (uint32_t)(edx));
-L_10144010: ;
-    t1 = xi_ld32(self + (8));
-    arg_0x8 = (uint32_t)(1u);
-    arg_0x4 = (uint32_t)(t1);
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+L_1014400d:;
+    ((struct o_10143fc0_v12 *)eax)->f_14 = edx;
+L_10144010:;
+    t1 = self->f_8;
+    arg_0x8 = 1u;
+    arg_0x4 = t1;
     *out_edx = edx;
-    CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 0x10621838u), arg_0x4, arg_0x8, t1, edx, pnx_esp, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx)); return;
-L_10143ff5: ;
-    if (eax != 0u)
+    CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac((uintptr_t)(&g_10621838), arg_0x4, arg_0x8, t1, edx, &pnx_callee_eax, out_edx);
+    return;
+L_10143ff5:;
+    if (((struct o_10142310_v2 *)eax) != 0)
     {
-        xi_st32(XI_PTR(unsigned char *, eax) + (20), (uint32_t)((uint32_t)(int16_t)edx));
+        ((struct o_10142310_v2 *)eax)->f_14 = (uint32_t)((uint32_t)((int16_t)edx));
     }
-    if ((XI_GLOBAL(uint32_t, 0x10578288u)) == 0u) goto L_10144010;
-    eax = (XI_GLOBAL(uint32_t, 0x10578288u));
-    edx = (uint32_t)(int16_t)edx;
+    if (g_10578288 == 0)
+    {
+        goto L_10144010;
+    }
+    eax = (uintptr_t)g_10578288;
+    edx = (uint32_t)((int16_t)edx);
     goto L_1014400d;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define AbilitySortMenuSubG_OnKeyDown(a0, a1, a2, a3, a4, a5) AbilitySortMenuSubG_OnKeyDown((struct o_10143fc0_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

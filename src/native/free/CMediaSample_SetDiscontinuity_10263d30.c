@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CMediaSample_SetDiscontinuity_10263d30.h"
 
-void CMediaSample_SetDiscontinuity(struct o_10263d30_0 *param_1, uint32_t param_2, uint32_t *out_eax)
+void CMediaSample_SetDiscontinuity(struct o_101408c0_v4 *param_1, uint32_t param_2, uintptr_t *out_eax)
 {
     if (param_2 == 0)
     {
@@ -16,4 +16,4 @@ void CMediaSample_SetDiscontinuity(struct o_10263d30_0 *param_1, uint32_t param_
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CMediaSample_SetDiscontinuity(a0, a1, a2) CMediaSample_SetDiscontinuity((struct o_10263d30_0 *)(uintptr_t)(a0), (a1), (a2))
+#define CMediaSample_SetDiscontinuity(a0, a1, a2) CMediaSample_SetDiscontinuity((struct o_101408c0_v4 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2))

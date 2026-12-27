@@ -1,15 +1,19 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10117f30.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10117f30 */
+#define XI_TYPED
 #include "CTkMenuCtrlData_OnTargetLost_10117f30.h"
 
-void CTkMenuCtrlData_OnTargetLost(unsigned char *self, uint32_t *out_ecx)
+void CTkMenuCtrlData_OnTargetLost(struct o_10117f30_0 *self, uintptr_t *out_ecx)
 {
-const uint32_t obj = xi_ld32(self + (12));
-    if (obj == 0) {
+    struct o_1004e3a0_0 **obj = self->f_c;
+    if (obj == 0)
+    {
         return;
     }
-    const uint32_t vtable = xi_ld32(XI_PTR(unsigned char *, obj) + (0));
-    const uint32_t target = xi_ld32(XI_PTR(unsigned char *, vtable) + (52));
-    *out_ecx = obj;
-    pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 0u);
+    struct o_1004e3a0_0 *vtable = *obj;
+    uint32_t target = vtable->f_34;
+    *out_ecx = (uintptr_t)obj;
+    XI_CALL((uintptr_t)target, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkMenuCtrlData_OnTargetLost(a0, a1) CTkMenuCtrlData_OnTargetLost((struct o_10117f30_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

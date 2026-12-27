@@ -1,23 +1,21 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100b01d0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100b01d0 */
+#define XI_TYPED
 #include "XiEvent_CodeSetBit_100b01d0.h"
 #include "XiEvent_getwork_100af4b0.h"
 #include "XiEvent_setwork_100af310.h"
 
-void XiEvent_CodeSetBit(uint32_t param_1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_edx)
+void XiEvent_CodeSetBit(struct o_100afcf0_0 *param_1, uint32_t in_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
     uint8_t bVar1;
-    uint32_t uVar2;
-    uVar2 = (XiEvent_getwork(1u, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
-      bVar1 = (XiEvent_getwork(3u, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
-      (XiEvent_setwork(1, uVar2 | 1 << (bVar1 & 0x1f), 0u, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
-      xi_st16(XI_PTR(unsigned char *, param_1) + (598), (uint16_t)((int16_t)xi_ld16(XI_PTR(unsigned char *, param_1) + (598)) + 5));
-      return;
-/* COW_LIFTED END */
+    uintptr_t uVar2;
+    uVar2 = (XiEvent_getwork(1u, 0, &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
+    bVar1 = (XiEvent_getwork(3u, 0, &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
+    (XiEvent_setwork(1, (uint32_t)uVar2 | (1 << (bVar1 & 0x1f)), 0, &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
+    param_1->f_256 = (uint16_t)(((int16_t)param_1->f_256) + 5);
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiEvent_CodeSetBit(a0, a1, a2, a3) XiEvent_CodeSetBit((struct o_100afcf0_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3))

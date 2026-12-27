@@ -1,39 +1,44 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10253290.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10253290 */
+#define XI_TYPED
 #include "StAvatar_compare_small_10253290.h"
 
-uint32_t StAvatar_compare_small(uint32_t arg2, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t arg_0x4)
+uint32_t StAvatar_compare_small(uint32_t arg2, uint32_t in_eax, uintptr_t arg_0x4)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-uint32_t eax;
-    uint32_t ecx;
-    if (arg_0x4 == 0u)
+    uint32_t eax;
+    uintptr_t ecx;
+    if (((struct o_10253290_3 *)arg_0x4) == 0)
     {
         eax = in_eax;
         goto L_102532ae;
     }
-    ecx = arg_0x4;
-    if ((xi_ld32(XI_PTR(unsigned char *, ecx) + (0)) & 4u) == 0u)
+    ecx = (uintptr_t)((struct o_10253290_3 *)arg_0x4);
+    if ((((struct o_10253290_3 *)ecx)->f_0 & 4u) == 0u)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
+        eax = ((struct o_10253290_3 *)ecx)->f_0;
         goto L_102532ae;
     }
-    eax = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
-    if ((eax & 8u) == 0u) goto L_102532ae;
-    arg_0x4 = (uint32_t)(ecx + 0x18u);
+    eax = ((struct o_10253290_3 *)ecx)->f_0;
+    if ((eax & 8u) == 0u)
+    {
+        goto L_102532ae;
+    }
+    arg_0x4 = (uintptr_t)(&((struct o_10253290_3 *)ecx)->p_18);
     if (arg2 != 0xffffffffu)
     {
         eax = arg2;
-        ecx = arg_0x4;
+        ecx = (uintptr_t)((struct o_10253290_v10 *)arg_0x4);
     }
     else
     {
-        ecx = arg_0x4;
-        eax = xi_ld32(XI_PTR(unsigned char *, ecx) + (28)) - 1u;
+        ecx = (uintptr_t)((struct o_10253290_v10 *)arg_0x4);
+        eax = ((struct o_10253290_v10 *)ecx)->f_1c - 1u;
     }
-    xi_st32(XI_PTR(unsigned char *, ecx) + (24), (uint32_t)(eax));
+    ((struct o_10019520_0 *)ecx)->f_18 = eax;
     return eax;
-L_102532ae: ;
+L_102532ae:;
     return 0xffffffffu;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define StAvatar_compare_small(a0, a1, a2, a3) StAvatar_compare_small((a0), (a1), (uintptr_t)(uintptr_t)(a3))

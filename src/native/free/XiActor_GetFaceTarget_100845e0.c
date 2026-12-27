@@ -1,26 +1,21 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100845e0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100845e0 */
+#define XI_TYPED
 #include "XiActor_GetFaceTarget_100845e0.h"
 #include "XiAtelBuff_GetFaceTarget_10098360.h"
 
-uint32_t XiActor_GetFaceTarget(unsigned char *self, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t *out_edx)
+uint32_t XiActor_GetFaceTarget(struct o_100845e0_0 *self, uint32_t eax, uint32_t ecx, uint32_t edx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-const uint32_t obj = xi_ld32(self + (112));
-
-    if (obj == 0u)
+    uintptr_t pnx_callee_eax = 0u;
+    struct o_100845e0_v0 *obj = self->f_70;
+    if (obj == 0)
     {
-        /* xor eax, eax; ret  -- edx is left unchanged */
         return 0u;
     }
-
-    /* Tail jmp 0x10098360 with ecx = obj.  The target ends in a bare ret,
-       so use the caller-pops form and set ecx as the this/first register arg. */
-    const uint32_t result = (XiAtelBuff_GetFaceTarget(obj, &pnx_callee_eax), 0u);
-
-    /* Preserve the target's final edx for the caller-visible state. */
-    *out_edx = (*out_edx);
-
+    uint32_t result = (XiAtelBuff_GetFaceTarget((struct o_10098360_0 *)obj, &pnx_callee_eax), 0u);
+    *out_edx = (uint32_t)(*out_edx);
     return result;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiActor_GetFaceTarget(a0, a1, a2, a3, a4) XiActor_GetFaceTarget((struct o_100845e0_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a4))

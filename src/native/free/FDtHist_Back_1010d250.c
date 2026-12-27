@@ -2,12 +2,12 @@
 #define XI_TYPED
 #include "FDtHist_Back_1010d250.h"
 
-void FDtHist_Back(struct o_1010d250_0 *param_1, uint32_t *out_eax)
+void FDtHist_Back(struct o_1010d250_0 *param_1, uintptr_t *out_eax)
 {
-    struct o_1010d250_puVar1 *puVar1;
+    uintptr_t puVar1;
     uint16_t uVar2;
     uint32_t uVar3;
-    struct o_1010d250_pcVar4 *pcVar4;
+    uintptr_t pcVar4;
     uVar2 = (uint32_t)((uintptr_t)param_1->f_44);
     if (uVar2 != 0)
     {
@@ -20,24 +20,24 @@ void FDtHist_Back(struct o_1010d250_0 *param_1, uint32_t *out_eax)
             {
                 break;
             }
-            puVar1 = param_1->f_34;
+            puVar1 = (uintptr_t)param_1->f_34;
             for (; uVar3 != 0; uVar3 = uVar3 - 1)
             {
-                puVar1 = puVar1->f_8;
+                puVar1 = (uintptr_t)((struct o_1010d250_v3 *)puVar1)->f_8;
             }
-            pcVar4 = puVar1->f_0;
-            if (((pcVar4 == 0) || (pcVar4->f_0 == '\0')) || (uVar2 == 0))
+            pcVar4 = (uintptr_t)((struct o_1010d250_v3 *)puVar1)->f_0;
+            if (((((struct o_1010d250_v5 *)pcVar4) == 0) || (((struct o_1010d250_v5 *)pcVar4)->f_0 == '\0')) || (uVar2 == 0))
             {
                 goto L_1010d295;
             }
         }
-        pcVar4 = 0;
+        pcVar4 = 0x0;
     L_1010d295:;
         param_1->f_48 = (uint16_t)0;
         param_1->f_46 = (uint16_t)0;
-        if (pcVar4 != 0)
+        if (((struct o_10019030_0 *)pcVar4) != 0)
         {
-            *out_eax = pcVar4->f_4;
+            *out_eax = ((struct o_10019030_0 *)pcVar4)->f_4;
             return;
         }
     }
@@ -46,4 +46,4 @@ void FDtHist_Back(struct o_1010d250_0 *param_1, uint32_t *out_eax)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FDtHist_Back(a0, a1) FDtHist_Back((struct o_1010d250_0 *)(uintptr_t)(a0), (a1))
+#define FDtHist_Back(a0, a1) FDtHist_Back((struct o_1010d250_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

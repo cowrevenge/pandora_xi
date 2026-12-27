@@ -1,30 +1,42 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101d0740.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101d0740 */
+#define XI_TYPED
 #include "YkJpeg_do_YkChangeDebug_101d0740.h"
-#include "YkChangeDebug_101d0a60.h"
-#include "YkJpeg_YkJpeg_PutBytes_101d09e0.h"
 
-uint32_t YkJpeg_do_YkChangeDebug(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+/* not converted yet: YkJpeg_YkJpeg_PutBytes */
+#ifdef XI_JUDGE32
+#include "YkJpeg_YkJpeg_PutBytes_101d09e0.h"
+#define YkJpeg_YkJpeg_PutBytes(a0, a1, a2) (YkJpeg_YkJpeg_PutBytes)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2))
+#else
+extern void YkJpeg_YkJpeg_PutBytes(uintptr_t, uintptr_t, uintptr_t);
+#endif
+/* not converted yet: YkChangeDebug */
+#ifdef XI_JUDGE32
+#include "YkChangeDebug_101d0a60.h"
+#define YkChangeDebug(a0) (YkChangeDebug)((uint32_t)(uintptr_t)(a0))
+#else
+extern void YkChangeDebug(uintptr_t);
+#endif
+uint32_t YkJpeg_do_YkChangeDebug(struct o_101d0740_0 *self, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t ecx;
+    struct o_101d0740_v0 *ecx;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-    if (xi_ld32(self + (8)) != 0u)
+    if (self->f_8 != 0)
     {
-        ecx = xi_ld32(self + (8));
+        ecx = self->f_8;
         goto L_101d0751;
     }
     return 1u;
-L_101d0751: ;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (YkChangeDebug(ecx), 0u);
-    t2 = (*out_edx);
-    (YkJpeg_YkJpeg_PutBytes((uint32_t)(uintptr_t)(xi_ld32(self + (8))), 0x1037e32au, 2u), 0u);
-    t3 = (int32_t)xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (12)) >= (int32_t)xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (16));
-    *out_edx = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (8))) + (16));
+L_101d0751:;
+    t1 = (YkChangeDebug((uintptr_t)ecx), 0u);
+    t2 = (uint32_t)(*out_edx);
+    (YkJpeg_YkJpeg_PutBytes((uintptr_t)self->f_8, (uintptr_t)(&g_1037e32a), 2u), 0u);
+    t3 = ((int32_t)self->f_8->f_c) >= ((int32_t)self->f_8->f_10);
+    *out_edx = self->f_8->f_10;
     return t3;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkJpeg_do_YkChangeDebug(a0, a1, a2, a3, a4) YkJpeg_do_YkChangeDebug((struct o_101d0740_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4))

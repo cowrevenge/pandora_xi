@@ -1,32 +1,32 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102b3a30.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102b3a30 */
+#define XI_TYPED
 #include "game_in_file_sqStructArray_e_wrapper_b_102b3a30.h"
 #include "game_in_file_sqStructArray_e_102b3b20.h"
 
-void game_in_file_sqStructArray_e_wrapper_b(uint32_t *param_1, uint32_t *param_2, uint32_t in_eax, uint32_t in_edi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+void game_in_file_sqStructArray_e_wrapper_b(struct o_102b3a30_0 *param_1, struct o_102b3a30_1 *param_2, uint32_t in_eax, struct o_102b3a30_3 *in_edi, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
     uint32_t uVar1;
     uint32_t uVar2;
-    uint32_t puVar3;
-    uint32_t puVar4;
-    game_in_file_sqStructArray_e(in_edi, in_eax, 0u, 0u, 0u, in_edi, (*out_edx), 0u, (pnx_esp - 0xcu));
-    uVar1 = (uint32_t)(uintptr_t)((int32_t)(*(uint32_t *)((char *)(param_2) + 32u)) * (int32_t)(*(uint32_t *)((char *)(param_2) + 20u)));
-    puVar3 = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_2) + 36u)));
-    puVar4 = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 36u)));
-      for (uVar2 = uVar1 >> 2; uVar2 != 0; uVar2 = uVar2 - 1) {
-        xi_st32(XI_PTR(unsigned char *, puVar4) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, puVar3) + (0))));
-        puVar3 = puVar3 + 4u * (uint32_t)(1);
-        puVar4 = puVar4 + 4u * (uint32_t)(1);
-      }
-      for (uVar1 = uVar1 & 3; uVar1 != 0; uVar1 = uVar1 - 1) {
-        xi_st8(XI_PTR(unsigned char *, puVar4) + (0), (uint8_t)(xi_ld8(XI_PTR(unsigned char *, puVar3) + (0))));
-        puVar3 = (uint32_t)((int)puVar3 + 1);
-        puVar4 = (uint32_t)((int)puVar4 + 1);
-      }
-      return;
-/* COW_LIFTED END */
+    uintptr_t puVar3;
+    uintptr_t puVar4;
+    game_in_file_sqStructArray_e((uintptr_t)in_edi, in_eax, 0u, 0u, 0u, (uintptr_t)in_edi, (uint32_t)(*out_edx), 0u);
+    uVar1 = (uint32_t)((uint32_t)(((int32_t)param_2->f_20) * ((int32_t)param_2->f_14)));
+    puVar3 = (uintptr_t)param_2->f_24;
+    puVar4 = (uintptr_t)param_1->f_24;
+    for (uVar2 = uVar1 >> 2; uVar2 != 0; uVar2 = uVar2 - 1)
+    {
+        *((uint32_t *)puVar4) = *((uint32_t *)puVar3);
+        puVar3 = (uintptr_t)(((uint32_t *)puVar3) + (1));
+        puVar4 = (uintptr_t)(((uint32_t *)puVar4) + (1));
+    }
+    for (uVar1 = uVar1 & 3; uVar1 != 0; uVar1 = uVar1 - 1)
+    {
+        *((uint8_t *)puVar4) = (uint8_t)(*((uint8_t *)puVar3));
+        puVar3 = (uintptr_t)(((uint8_t *)puVar3) + (1));
+        puVar4 = (uintptr_t)(((uint8_t *)puVar4) + (1));
+    }
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define game_in_file_sqStructArray_e_wrapper_b(a0, a1, a2, a3, a4, a5, a6) game_in_file_sqStructArray_e_wrapper_b((struct o_102b3a30_0 *)(uintptr_t)(a0), (struct o_102b3a30_1 *)(uintptr_t)(a1), (a2), (struct o_102b3a30_3 *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))

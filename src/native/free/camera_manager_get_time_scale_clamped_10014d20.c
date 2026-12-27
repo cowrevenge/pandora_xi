@@ -1,22 +1,21 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10014d20.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10014d20 */
+#define XI_TYPED
 #include "camera_manager_get_time_scale_clamped_10014d20.h"
 
 uint32_t camera_manager_get_time_scale_clamped(double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-double d1;
-    uint32_t ecx;
-
-    d1 = (double)xi_ldf32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104568fcu))) + (40));
-    if (!(d1 < (double)(XI_GLOBAL(float, 0x1032961cu))))
+    double d1;
+    uintptr_t ecx;
+    d1 = (double)((struct o_10014d20_v0 *)g_104568fc)->f_28;
+    if (!(d1 < ((double)g_1032961c)))
     {
-        ecx = (XI_GLOBAL(uint32_t, 0x104568fcu));
+        ecx = g_104568fc;
         goto L_10014d3d;
     }
-    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(float, 0x1032961cu)));
+    xi_fpush(pnx_st, pnx_top, (double)g_1032961c);
     return 0u;
-L_10014d3d: ;
-    xi_fpush(pnx_st, pnx_top, (double)xi_ldf32(XI_PTR(unsigned char *, ecx) + (40)));
+L_10014d3d:;
+    xi_fpush(pnx_st, pnx_top, (double)((struct o_10014d20_v0 *)ecx)->f_28);
     return 0u;
     return 0u;
 }

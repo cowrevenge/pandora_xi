@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "CTkMenuData_GetFrame_1011b310.h"
 
-void CTkMenuData_GetFrame(struct o_1011b310_0 *param_1, uint32_t *out_eax)
+void CTkMenuData_GetFrame(struct o_1011b310_0 *param_1, uintptr_t *out_eax)
 {
     *out_eax = param_1->f_8;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkMenuData_GetFrame(a0, a1) CTkMenuData_GetFrame((struct o_1011b310_0 *)(uintptr_t)(a0), (a1))
+#define CTkMenuData_GetFrame(a0, a1) CTkMenuData_GetFrame((struct o_1011b310_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

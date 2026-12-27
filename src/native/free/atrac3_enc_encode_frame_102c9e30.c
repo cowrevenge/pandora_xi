@@ -1,49 +1,61 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102c9e30.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102c9e30 */
+#define XI_TYPED
 #include "atrac3_enc_encode_frame_102c9e30.h"
-#include "atrac3_enc_encode_frame_impl_102c9e90.h"
 
-uint32_t atrac3_enc_encode_frame(uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t pnx_sp0_src, uint32_t *out_edx)
+/* not converted yet: atrac3_enc_encode_frame_impl */
+#ifdef XI_JUDGE32
+#include "atrac3_enc_encode_frame_impl_102c9e90.h"
+#define atrac3_enc_encode_frame_impl(a0, a1, a2, a3, a4, a6, a7, a8, a9) ((uintptr_t)(uint32_t)(atrac3_enc_encode_frame_impl)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
+#else
+extern uintptr_t atrac3_enc_encode_frame_impl(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+uint32_t atrac3_enc_encode_frame(uint32_t *arg4, uint32_t *arg5, struct o_102c9e30_2 *arg1, struct o_1002d980_2 *arg2, uint32_t arg3, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ebp = 0u;
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t edx;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ebp = 0u;
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uint32_t eax;
+    uintptr_t edx;
     uint32_t t1;
     uint32_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     uint32_t t4;
-    xi_st32(XI_PTR(unsigned char *, arg1) + (28), (uint32_t)(arg2));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (32), (uint32_t)(arg3));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (40), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, arg4) + (0))));
-    *out_edx = arg4;
-    t1 = xi_ld32(XI_PTR(unsigned char *, arg4) + (0));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = atrac3_enc_encode_frame_impl(arg1, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi);
+    arg1->f_1c = arg2;
+    arg1->f_20 = arg3;
+    arg1->f_28 = *arg4;
+    *out_edx = (uintptr_t)arg4;
+    t1 = *arg4;
+    t2 = ((uint32_t)atrac3_enc_encode_frame_impl((uintptr_t)arg1, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi));
     t3 = (*out_edx);
-    if ((int32_t)t2 < 0)
+    if (((int32_t)t2) < 0)
     {
         edx = t3;
         goto L_102c9e7e;
     }
     eax = t2;
     edx = t3;
-    if (eax != 1u) goto L_102c9e6c;
-    xi_st32(XI_PTR(unsigned char *, arg5) + (0), (uint32_t)(0u));
+    if (eax != 1u)
+    {
+        goto L_102c9e6c;
+    }
+    *arg5 = 0u;
     *out_edx = edx;
     return 0u;
-L_102c9e6c: ;
-    if (eax != 2u) goto L_102c9e7e;
-    t4 = xi_ld32(XI_PTR(unsigned char *, arg1) + (44));
-    xi_st32(XI_PTR(unsigned char *, arg5) + (0), (uint32_t)(t4));
+L_102c9e6c:;
+    if (eax != 2u)
+    {
+        goto L_102c9e7e;
+    }
+    t4 = arg1->f_2c;
+    *arg5 = t4;
     *out_edx = t4;
     return 0u;
-L_102c9e7e: ;
+L_102c9e7e:;
     *out_edx = edx;
     return 0x80000005u;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define atrac3_enc_encode_frame(a0, a1, a2, a3, a4, a5, a6) atrac3_enc_encode_frame((uint32_t *)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (struct o_102c9e30_2 *)(uintptr_t)(a2), (struct o_1002d980_2 *)(uintptr_t)(a3), (a4), (uintptr_t *)(uintptr_t)(a6))

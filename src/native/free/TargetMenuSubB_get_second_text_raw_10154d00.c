@@ -1,41 +1,61 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10154d00.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10154d00 */
+#define XI_TYPED
 #include "TargetMenuSubB_get_second_text_raw_10154d00.h"
-#include "TargetMenuSubB_do_IsTypeOne_10258230.h"
 
-void TargetMenuSubB_get_second_text_raw(uint32_t pnx_entry, unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: TargetMenuSubB_do_IsTypeOne */
+#ifdef XI_JUDGE32
+#include "TargetMenuSubB_do_IsTypeOne_10258230.h"
+#define TargetMenuSubB_do_IsTypeOne(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11, a12) ((uintptr_t)(uint32_t)(TargetMenuSubB_do_IsTypeOne)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12)))
+#else
+extern uintptr_t TargetMenuSubB_do_IsTypeOne(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+#endif
+void TargetMenuSubB_get_second_text_raw(uint32_t pnx_entry, struct o_10154d00_1 *self, uintptr_t arg4, uintptr_t arg1, uintptr_t arg2, uintptr_t arg3, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uint32_t eax;
     uint32_t edx;
-    uint32_t t1;
+    uintptr_t t1;
     uint32_t t2;
     uint32_t t3;
-    ;
     switch (pnx_entry)
     {
-    case 0x10154d07u: eax = (*out_eax); self = XI_CAST(unsigned char *, (*out_ecx)); in_edx = (*out_edx); goto E_10154d07;
-    case 0x10154d0cu: eax = (*out_eax); self = XI_CAST(unsigned char *, (*out_ecx)); edx = (*out_edx); goto E_10154d0c;
-    case 0x10154d29u: eax = (*out_eax); edx = (*out_edx); goto E_10154d29;
-    default: break;
+        case 1:
+            eax = (uint32_t)(*out_eax);
+            self = ((struct o_10154d00_1 *)(*out_ecx));
+            in_edx = (uint32_t)(*out_edx);
+            goto E_10154d07;
+        case 2:
+            eax = (uint32_t)(*out_eax);
+            self = ((struct o_10154d00_1 *)(*out_ecx));
+            edx = (uint32_t)(*out_edx);
+            goto E_10154d0c;
+        case 3:
+            eax = (uint32_t)(*out_eax);
+            edx = (uint32_t)(*out_edx);
+            goto E_10154d29;
+        default:
+            break;
     }
-E_10154d00:
-    if (xi_ld32(self + (4)) != 0u) goto L_10154d0c;
-E_10154d07:
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    ((void)pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (0))) + (20))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(xi_ld32(self + (0)))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(in_edx))); return;
-L_10154d0c: ;
-E_10154d0c:
-    t1 = xi_ld32(self + (24));
+E_10154d00:;
+    if (self->f_4 != 0u)
+    {
+        goto L_10154d0c;
+    }
+E_10154d07:;
+    (void)XI_CALL((uintptr_t)self->f_0->f_14, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)self->f_0, (uintptr_t)self, (uintptr_t)in_edx);
+    return;
+L_10154d0c:;
+E_10154d0c:;
+    t1 = self->f_18;
     *out_eax = arg2;
     *out_edx = arg3;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-
-    t2 = TargetMenuSubB_do_IsTypeOne(arg1, arg1, arg2, arg3, arg4, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
-    t3 = (*out_edx);
+    t2 = ((uint32_t)TargetMenuSubB_do_IsTypeOne(arg1, arg1, arg2, arg3, arg4, 0u, 0u, 0u, 0u, 0u, out_ecx, out_edx));
+    t3 = (uint32_t)(*out_edx);
     eax = t2;
     edx = t3;
-E_10154d29:
+E_10154d29:;
     *out_edx = edx;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define TargetMenuSubB_get_second_text_raw(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) TargetMenuSubB_get_second_text_raw(((a0) == 0x10154d07u ? 1u : (a0) == 0x10154d0cu ? 2u : (a0) == 0x10154d29u ? 3u : 0u), (struct o_10154d00_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))

@@ -1,38 +1,44 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101ea030.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101ea030 */
+#define XI_TYPED
 #include "ConquestPointsMenuSubE_wraps_ExtraDraw_101ea030.h"
-#include "YmMenuShape_ExtraDraw_1011fc80.h"
 
-void ConquestPointsMenuSubE_wraps_ExtraDraw(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, float arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax)
+/* not converted yet: YmMenuShape_ExtraDraw */
+#ifdef XI_JUDGE32
+#include "YmMenuShape_ExtraDraw_1011fc80.h"
+#define YmMenuShape_ExtraDraw(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a20, a21, a22, a23, a24, a25, a26, a27, a28, a29, a30, a31, a32) (YmMenuShape_ExtraDraw)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(a16), (uint32_t)(uintptr_t)(a17), (uint32_t)(uintptr_t)(a18), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a20), (a21), (uint32_t)(uintptr_t)(a22), (a23), (a24), (a25), (uint32_t *)(uintptr_t)(a26), (uint32_t *)(uintptr_t)(a27), (uint32_t *)(uintptr_t)(a28), (uint32_t *)(uintptr_t)(a29), (uint32_t *)(uintptr_t)(a30), (uint32_t *)(uintptr_t)(a31), (uint32_t *)(uintptr_t)(a32))
+#else
+extern void YmMenuShape_ExtraDraw(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, float, float, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+void ConquestPointsMenuSubE_wraps_ExtraDraw(struct o_101ea030_0 *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, struct o_10117150_2 *in_esi, uint32_t in_fswx, float arg_0xc, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax)
 {
-    uint32_t pnx_callee_ebp = 0u;
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-double d1;
-    uint32_t eax;
-    uint32_t ecx;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    if (xi_ld32(self + (44)) == 0u)
+    uintptr_t pnx_callee_ebp = 0u;
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_edx = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    double d1;
+    uintptr_t eax;
+    struct o_10117150_2 *ecx;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    if (self->f_2c == 0)
     {
         eax = in_eax;
     }
     else
     {
-        ecx = xi_ld32(self + (44));
-        d1 = (double)(float)xi_fr(pnx_fcw, (double)arg_0xc * (double)(XI_GLOBAL(float, 0x10329a18u)));
-        t2 = (uint32_t)(int16_t)arg2 + 2u;
-        t3 = (uint32_t)(int16_t)arg1 + 1u;
+        ecx = self->f_2c;
+        d1 = (double)((float)xi_fr(pnx_fcw, ((double)arg_0xc) * ((double)g_10329a18)));
+        t2 = ((uint32_t)((int16_t)arg2)) + 2u;
+        t3 = ((uint32_t)((int16_t)arg1)) + 1u;
         *out_eax = t2;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t4 = (YmMenuShape_ExtraDraw(0u, XI_CAST(unsigned char *, ecx), t3, t2, cow_f2bits(d1), 0x3f800000u, 0x80808080u, 0u, 0u, 0u, in_ebx, in_edi, in_edx, in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x24u), cow_f2bits(d1), 0x3f800000u, 0u, pnx_st, pnx_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), (*out_eax));
+        t4 = (YmMenuShape_ExtraDraw(0x0u, (uintptr_t)ecx, t3, t2, cow_f2bits(d1), 0x3f800000u, 0x80808080u, 0u, 0u, 0u, in_ebx, in_edi, in_edx, (uintptr_t)in_esi, in_fswx, in_ebp, in_ebx, in_edi, (uintptr_t)in_esi, cow_f2bits(d1), 0x3f800000u, 0u, pnx_st, pnx_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), (*out_eax));
         eax = t4;
     }
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define ConquestPointsMenuSubE_wraps_ExtraDraw(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) ConquestPointsMenuSubE_wraps_ExtraDraw((struct o_101ea030_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (struct o_10117150_2 *)(uintptr_t)(a8), (a9), (a11), (a12), (a13), (a14), (uintptr_t *)(uintptr_t)(a15))

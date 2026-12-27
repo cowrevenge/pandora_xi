@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void D3DXVECTOR4_operator_mul_float(struct o_102d788c_0 *self, struct o_102d788c_1 *arg1, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw);
+void D3DXVECTOR4_operator_mul_float(struct o_10026ef0_0 *self, struct o_10026ef0_0 *arg1, float arg_0x8, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define D3DXVECTOR4_operator_mul_float(a0, a1, a2, a3, a4, a5, a6) D3DXVECTOR4_operator_mul_float((struct o_102d788c_0 *)(uintptr_t)(a0), (struct o_102d788c_1 *)(uintptr_t)(a1), (a3), (a4), (a5), (a6))
+#define D3DXVECTOR4_operator_mul_float(a0, a1, a2, a3, a4, a5, a6) D3DXVECTOR4_operator_mul_float((struct o_10026ef0_0 *)(uintptr_t)(a0), (struct o_10026ef0_0 *)(uintptr_t)(a1), (a3), (a4), (a5), (a6))
 #endif

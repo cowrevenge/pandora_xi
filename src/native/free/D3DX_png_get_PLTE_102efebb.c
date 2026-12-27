@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "D3DX_png_get_PLTE_102efebb.h"
 
-uint32_t D3DX_png_get_PLTE(uint32_t *arg4, uint32_t arg1, struct o_102efebb_2 *arg2, uint32_t *arg3, uint32_t *out_edx)
+uint32_t D3DX_png_get_PLTE(uint32_t *arg4, uint32_t arg1, struct o_102c2eff_1 *arg2, uint32_t *arg3, uintptr_t *out_edx)
 {
     uint32_t t1;
     uint32_t t2;
@@ -34,4 +34,4 @@ L_102efeeb:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DX_png_get_PLTE(a0, a1, a2, a3, a4) D3DX_png_get_PLTE((uint32_t *)(uintptr_t)(a0), (a1), (struct o_102efebb_2 *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (a4))
+#define D3DX_png_get_PLTE(a0, a1, a2, a3, a4) D3DX_png_get_PLTE((uint32_t *)(uintptr_t)(a0), (a1), (struct o_102c2eff_1 *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

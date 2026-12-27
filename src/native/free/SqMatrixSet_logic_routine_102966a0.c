@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "SqMatrixSet_logic_routine_102966a0.h"
 
-uint32_t SqMatrixSet_logic_routine(struct o_102966a0_0 *arg1, struct o_102966a0_1 *arg2, uint32_t *out_edx)
+uint32_t SqMatrixSet_logic_routine(struct o_102514e0_0 *arg1, struct o_102514e0_0 *arg2, uintptr_t *out_edx)
 {
     uint32_t t1;
     uint32_t t2;
@@ -35,4 +35,4 @@ uint32_t SqMatrixSet_logic_routine(struct o_102966a0_0 *arg1, struct o_102966a0_
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqMatrixSet_logic_routine(a0, a1, a2) SqMatrixSet_logic_routine((struct o_102966a0_0 *)(uintptr_t)(a0), (struct o_102966a0_1 *)(uintptr_t)(a1), (a2))
+#define SqMatrixSet_logic_routine(a0, a1, a2) SqMatrixSet_logic_routine((struct o_102514e0_0 *)(uintptr_t)(a0), (struct o_102514e0_0 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

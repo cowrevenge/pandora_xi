@@ -1,15 +1,15 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100f80f0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100f80f0 */
+#define XI_TYPED
 #include "RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_step_b_100f80f0.h"
 
-uint32_t RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_step_b(uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_df)
+uint32_t RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_step_b(struct o_100f80f0_0 *arg4, struct o_100f80f0_0 *arg5, uintptr_t arg1, uint32_t arg2, uintptr_t arg3, uint32_t in_df)
 {
-uint32_t eax;
+    uintptr_t eax;
     uint32_t ebp;
     uint32_t ecx;
-    uint32_t edi;
+    uintptr_t edi;
     uint32_t edx;
-    uint32_t esi;
+    uintptr_t esi;
     uint32_t of;
     uint32_t pf;
     uint32_t sf;
@@ -17,77 +17,101 @@ uint32_t eax;
     uint32_t t2;
     uint32_t t3;
     uint32_t zf;
-
-    if (arg1 == 0u)
+    if (arg1 == 0)
     {
         eax = arg1;
         goto L_100f81da;
     }
-    if (arg4 == 0u)
+    if (arg4 == 0)
     {
         eax = arg1;
         goto L_100f81da;
     }
-    if (arg5 == 0u)
+    if (arg5 == 0)
     {
         eax = arg1;
         goto L_100f81da;
     }
-    if ((int32_t)arg3 < 0)
+    if (((int32_t)arg3) < 0)
     {
         eax = arg3;
         goto L_100f81da;
     }
-    if ((int32_t)arg3 >= 8)
+    if (((int32_t)arg3) >= 8)
     {
         eax = arg3;
         goto L_100f81da;
     }
-    if (xi_ld32(XI_PTR(unsigned char *, arg4) + (0)) == xi_ld32(XI_PTR(unsigned char *, arg5) + (0)))
+    if (arg4->f_0 == arg5->f_0)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, arg5) + (0));
+        eax = arg5->f_0;
         ebp = 0u;
     }
     else
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, arg5) + (0));
+        eax = arg5->f_0;
         ebp = 1u;
     }
-    xi_st32(XI_PTR(unsigned char *, arg4) + (0), (uint32_t)(eax));
-    esi = arg5 + 4u;
-    edi = arg4 + 4u;
+    arg4->f_0 = (uint32_t)eax;
+    esi = (uintptr_t)(&arg5->p_4);
+    edi = (uintptr_t)(&arg4->p_4);
     ecx = 7u;
-    while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
-    if (xi_ld32(XI_PTR(unsigned char *, arg5) + (0)) != 0u)
+    while (ecx)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, arg5) + (0));
-        xi_st16(XI_PTR(unsigned char *, arg4) + (32), (uint16_t)(xi_ld16(XI_PTR(unsigned char *, arg5) + (32))));
-        t1 = xi_ld32(XI_PTR(unsigned char *, arg5) + (36));
-        xi_st32(XI_PTR(unsigned char *, arg4) + (36), (uint32_t)(t1));
-        t2 = xi_ld32(XI_PTR(unsigned char *, arg5) + (40));
-        xi_st32(XI_PTR(unsigned char *, arg4) + (40), (uint32_t)(t2));
-        edi = arg4 + 0x2cu;
+        *((uint32_t *)edi) = *((uint32_t *)esi);
+        esi = (uint32_t)esi + (in_df ? (-4) : 4u);
+        edi = (uint32_t)edi + (in_df ? (-4) : 4u);
+        ecx--;
+    }
+    if (arg5->f_0 != 0u)
+    {
+        eax = arg5->f_0;
+        arg4->f_20 = (uint16_t)arg5->f_20;
+        t1 = arg5->f_24;
+        arg4->f_24 = t1;
+        t2 = arg5->f_28;
+        arg4->f_28 = t2;
+        edi = (uintptr_t)(&arg4->f_2c);
         eax = 0u;
         ecx = 7u;
-        while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)((uint32_t)eax)); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
-        esi = arg5 + 0x2cu;
-        edi = arg4 + 0x2cu;
+        while (ecx)
+        {
+            *((uintptr_t *)edi) = eax;
+            edi = (uint32_t)edi + (in_df ? (-4) : 4u);
+            ecx--;
+        }
+        esi = (uintptr_t)(&arg5->f_2c);
+        edi = (uintptr_t)(&arg4->f_2c);
         ecx = 6u;
-        while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
+        while (ecx)
+        {
+            *((uintptr_t *)edi) = *((uintptr_t *)esi);
+            esi = (uint32_t)esi + (in_df ? (-4) : 4u);
+            edi = (uint32_t)edi + (in_df ? (-4) : 4u);
+            ecx--;
+        }
     }
     else
     {
-        xi_st16(XI_PTR(unsigned char *, arg4) + (32), (uint16_t)(0u));
-        xi_st32(XI_PTR(unsigned char *, arg4) + (36), (uint32_t)(0u));
-        xi_st32(XI_PTR(unsigned char *, arg4) + (40), (uint32_t)(0u));
-        edi = arg4 + 0x2cu;
+        arg4->f_20 = (uint16_t)0u;
+        arg4->f_24 = 0u;
+        arg4->f_28 = 0u;
+        edi = (uintptr_t)(&arg4->f_2c);
         eax = 0u;
         ecx = 7u;
-        while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)((uint32_t)eax)); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
+        while (ecx)
+        {
+            *((uintptr_t *)edi) = eax;
+            edi = (uint32_t)edi + (in_df ? (-4) : 4u);
+            ecx--;
+        }
     }
     if (ebp != 0u)
     {
-        if (arg2 == 1u) goto L_100f81b3;
+        if (arg2 == 1u)
+        {
+            goto L_100f81b3;
+        }
         if (arg2 != 2u)
         {
             eax = arg2 - 2u;
@@ -96,23 +120,26 @@ uint32_t eax;
         edx = 1u;
         pf = PARITY((uint8_t)(arg2 - 2u));
         zf = arg2 == 2u;
-        sf = (int32_t)(arg2 - 2u) < 0;
-        of = arg2 - 1u == 0x80000000u;
-L_100f81b8: ;
-        t3 = xi_ld32(XI_PTR(unsigned char *, arg1) + (182224)) | edx << (arg3 & 0x1fu) | 0x10000000u;
-        xi_st32(XI_PTR(unsigned char *, arg1) + (182224), (uint32_t)(t3));
+        sf = ((int32_t)(arg2 - 2u)) < 0;
+        of = (arg2 - 1u) == 0x80000000u;
+    L_100f81b8:;
+        t3 = (((struct o_100f7fe0_0 *)arg1)->f_2c7d0 | (edx << ((uint32_t)arg3 & 0x1fu))) | 0x10000000u;
+        ((struct o_100f7fe0_0 *)arg1)->f_2c7d0 = t3;
         eax = arg1;
     }
-L_100f81d6: ;
-    return (eax & 0xffffff00u) | 1u;
-L_100f81b3: ;
+L_100f81d6:;
+    return ((uint32_t)eax & 0xffffff00u) | 1u;
+L_100f81b3:;
     edx = 0x1000u;
     pf = PARITY((uint8_t)(arg2 - 1u));
     zf = arg2 == 1u;
-    sf = (int32_t)(arg2 - 1u) < 0;
+    sf = ((int32_t)(arg2 - 1u)) < 0;
     of = arg2 == 0x80000000u;
     goto L_100f81b8;
-L_100f81da: ;
-    return eax & 0xffffff00u;
-    return eax;
+L_100f81da:;
+    return (uint32_t)eax & 0xffffff00u;
+    return (uint32_t)eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_step_b(a0, a1, a2, a3, a4, a5) RecvReqPostReplyCommon_step_delivery_request_set_item_and_flag_shared_step_b((struct o_100f80f0_0 *)(uintptr_t)(a0), (struct o_100f80f0_0 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (a5))

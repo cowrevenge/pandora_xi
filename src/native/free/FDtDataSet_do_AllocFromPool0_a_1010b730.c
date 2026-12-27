@@ -1,22 +1,26 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1010b730.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1010b730 */
+#define XI_TYPED
 #include "FDtDataSet_do_AllocFromPool0_a_1010b730.h"
-#include "FDtDataSet_ctor_1010b150.h"
 #include "FDtDataSet_fn_101085e0_101085e0.h"
 
-uint32_t FDtDataSet_do_AllocFromPool0_a(uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: FDtDataSet_ctor */
+#ifdef XI_JUDGE32
+#include "FDtDataSet_ctor_1010b150.h"
+#define FDtDataSet_ctor(a0, a1, a2, a3, a4, a5) (FDtDataSet_ctor)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5))
+#else
+extern void FDtDataSet_ctor(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+uint32_t FDtDataSet_do_AllocFromPool0_a(uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t eax;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
-    t1 = (FDtDataSet_fn_101085e0(0x70u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
-    t2 = (*out_edx);
+    t1 = (FDtDataSet_fn_101085e0(0x70u, 0u, 0u, 0u, 0u, out_eax, out_ecx, out_edx), 0u);
+    t2 = (uint32_t)(*out_edx);
     if (t1 == 0u)
     {
         edx = t2;
@@ -26,13 +30,15 @@ uint32_t eax;
     edx = t2;
     *out_eax = eax;
     *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t3 = (FDtDataSet_ctor(eax, 0u, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
-    t4 = (*out_edx);
+    t3 = (FDtDataSet_ctor(eax, 0u, out_eax, out_ecx, out_edx, &pnx_callee_esi), 0u);
+    t4 = (uint32_t)(*out_edx);
     *out_edx = t4;
     return t3;
-L_1010b748: ;
+L_1010b748:;
     *out_edx = edx;
     return 0u;
-    return eax;
+    return (uint32_t)eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FDtDataSet_do_AllocFromPool0_a(a0, a1, a2, a3, a4) FDtDataSet_do_AllocFromPool0_a((a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

@@ -1,44 +1,30 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101005b0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101005b0 */
+#define XI_TYPED
 #include "item_bit_math_small_s_101005b0.h"
-#include "item_bit_math_routine_a_101003e0.h"
 
-uint32_t item_bit_math_small_s(uint32_t eax, uint32_t edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_eax, uint32_t *out_edx)
+/* not converted yet: item_bit_math_routine_a */
+#ifdef XI_JUDGE32
+#include "item_bit_math_routine_a_101003e0.h"
+#define item_bit_math_routine_a(a0, a1, a2) (item_bit_math_routine_a)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2))
+#else
+extern void item_bit_math_routine_a(uintptr_t, uintptr_t, uintptr_t);
+#endif
+uint32_t item_bit_math_small_s(uint32_t eax, uint32_t edx, struct o_1006b270_1 *arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-uint32_t arg1;
+    struct o_1006b270_1 *arg1;
     uint32_t arg2;
     uint32_t arg3;
-
-    /* 101005b0: mov eax, dword ptr [esp + 0xc] */
     arg3 = arg_0xc;
-
-    /* 101005b4: mov dword ptr [esp + 8], 0x22 */
-    arg_0x8 = (uint32_t)(0x22u);
+    arg_0x8 = 0x22u;
     arg2 = 0x22u;
-
-    /* 101005bc: and eax, 0xffff */
     arg3 &= 0xFFFFu;
-
-    /* 101005c1: mov dword ptr [esp + 0xc], eax */
-    arg_0xc = (uint32_t)(arg3);
-
-    /*
-     * 101005c5: jmp 0x101003e0
-     *
-     * Tail call to a cdecl callee with three stack arguments.
-     * The original passes the caller's stack arguments through unchanged
-     * except for the two slots modified above.
-     */
+    arg_0xc = arg3;
     arg1 = arg_0x4;
-
-    *out_eax = (item_bit_math_routine_a(arg1, arg2, arg3), 0u);
-
-    /*
-     * The judge compares eax and edx.  The tail-called function leaves
-     * both registers as it last wrote them; preserve that state.
-     */
-    *out_edx = (*out_edx);
-    return (*out_eax);
+    *out_eax = (item_bit_math_routine_a((uintptr_t)arg1, arg2, arg3), 0u);
+    *out_edx = (uint32_t)(*out_edx);
+    return (uint32_t)(*out_eax);
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define item_bit_math_small_s(a0, a1, a2, a3, a4, a5, a6, a7) item_bit_math_small_s((a0), (a1), (struct o_1006b270_1 *)(uintptr_t)(a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))

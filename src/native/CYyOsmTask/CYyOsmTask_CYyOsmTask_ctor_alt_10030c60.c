@@ -1,21 +1,23 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10030c60.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10030c60 */
+#define XI_TYPED
 #include "CYyOsmTask_CYyOsmTask_ctor_alt_10030c60.h"
+
+/* not converted yet: CYyOsmTask_CYyOsmTask_ctor_alt_inner_step */
+#ifdef XI_JUDGE32
 #include "CYyOsmTask_CYyOsmTask_ctor_alt_inner_step_10030da0.h"
-
-void CYyOsmTask_CYyOsmTask_ctor_alt(uint32_t *param_1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+#define CYyOsmTask_CYyOsmTask_ctor_alt_inner_step(a0, a1, a3, a4, a5) (CYyOsmTask_CYyOsmTask_ctor_alt_inner_step)((struct CYyOsmTask *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5))
+#else
+extern void CYyOsmTask_CYyOsmTask_ctor_alt_inner_step(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+void CYyOsmTask_CYyOsmTask_ctor_alt(struct o_10030c60_0 *param_1, uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0x1032a7f8u);
-;
-      (CYyOsmTask_CYyOsmTask_ctor_alt_inner_step(XI_CAST(struct CYyOsmTask *, (*out_ecx)), (*out_edx), pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    param_1->f_0 = (uintptr_t)c_1032a7f8;
+    (CYyOsmTask_CYyOsmTask_ctor_alt_inner_step((uintptr_t)((struct o_10030c40_v3 *)(*out_ecx)), (uint32_t)(*out_edx), &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
     return;
-      return;
-/* COW_LIFTED END */
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CYyOsmTask_CYyOsmTask_ctor_alt(a0, a1, a2, a3, a4) CYyOsmTask_CYyOsmTask_ctor_alt((struct o_10030c60_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

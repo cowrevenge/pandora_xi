@@ -1,15 +1,15 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101f7260.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101f7260 */
+#define XI_TYPED
 #include "YkWindows_GetEntryFieldBPercent_101f7260.h"
 #include "YkWindows_GetEntryFieldB_101f7240.h"
 
-void YkWindows_GetEntryFieldBPercent(uint32_t param_1, uint32_t param_2, uint32_t *out_eax, uint32_t *out_ecx)
+void YkWindows_GetEntryFieldBPercent(uint32_t param_1, uint32_t param_2, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    iVar1 = YkWindows_GetEntryFieldB(XI_CAST(unsigned char *, (*out_ecx)), (*out_eax));
-      *out_eax = (uint32_t)((uint32_t)(iVar1 * 100) / 15000); return;
-/* COW_LIFTED END */
+    uint32_t iVar1;
+    iVar1 = YkWindows_GetEntryFieldB(((void *)(*out_ecx)), (*out_eax));
+    *out_eax = (uint32_t)(((uint32_t)(iVar1 * 100)) / 15000);
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWindows_GetEntryFieldBPercent(a0, a1, a2, a3) YkWindows_GetEntryFieldBPercent((a0), (a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

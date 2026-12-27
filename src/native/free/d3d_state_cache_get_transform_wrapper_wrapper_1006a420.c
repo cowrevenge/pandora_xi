@@ -1,23 +1,23 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1006a420.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1006a420 */
+#define XI_TYPED
 #include "d3d_state_cache_get_transform_wrapper_wrapper_1006a420.h"
 #include "d3d_state_cache_get_transform_wrapper_1006a4a0.h"
 
-void d3d_state_cache_get_transform_wrapper_wrapper(unsigned char *self, uint32_t pnx_sp0_src)
+void d3d_state_cache_get_transform_wrapper_wrapper(struct o_1006a420_0 *self)
 {
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t t1;
-    if (xi_ld32(self + (3744)) != 8u)
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edx = 0u;
+    uintptr_t eax;
+    uintptr_t t1;
+    if (self->f_ea0 != 8u)
     {
-        eax = xi_ld32(self + (3744));
-    t1 = (uint32_t)(uintptr_t)(eax * 0x40u + (uint32_t)(uintptr_t)(self) + 0x710u);
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        (d3d_state_cache_get_transform_wrapper((uint32_t)(uintptr_t)(self), t1, eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
-        xi_st32(self + (3744), (uint32_t)(xi_ld32(self + (3744)) + 1u));
+        eax = self->f_ea0;
+        t1 = (uintptr_t)(&self->a_710[(int32_t)((uint32_t)eax)]);
+        (d3d_state_cache_get_transform_wrapper((uintptr_t)self, t1, eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+        self->f_ea0 = self->f_ea0 + 1u;
     }
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define d3d_state_cache_get_transform_wrapper_wrapper(a0, a1) d3d_state_cache_get_transform_wrapper_wrapper((struct o_1006a420_0 *)(uintptr_t)(a0))

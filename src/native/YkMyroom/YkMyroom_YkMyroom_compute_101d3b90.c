@@ -1,32 +1,27 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101d3b90.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101d3b90 */
+#define XI_TYPED
 #include "YkMyroom_YkMyroom_compute_101d3b90.h"
+
+/* not converted yet: YkFurniture_Close */
+#ifdef XI_JUDGE32
 #include "YkFurniture_Close_101ce0f0.h"
-
-uint32_t YkMyroom_YkMyroom_compute(uint32_t arg1, uint32_t flag, uint32_t eax, uint32_t eax_before, uint32_t ecx, uint32_t edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+#define YkFurniture_Close(a0, a1, a3) (YkFurniture_Close)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3))
+#else
+extern void YkFurniture_Close(uintptr_t, uintptr_t, uintptr_t *);
+#endif
+uint32_t YkMyroom_YkMyroom_compute(struct o_101d3b90_0 *arg1, uint32_t flag, uint32_t eax, uint32_t eax_before, uint32_t ecx, uint32_t edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-/* Original: mov al, byte ptr [esp + 8] */
-    const uint32_t eax_with_al = (eax_before & 0xFFFFFF00u) | (flag & 0xFFu);
-
-    /* Original: test al, al / je ret */
+    uint32_t eax_with_al = (eax_before & 0xFFFFFF00u) | (flag & 0xFFu);
     if ((flag & 0xFFu) == 0u)
     {
-        /* On the taken branch, al has been set to 0 and edx is untouched. */
-        *out_edx = (*out_edx);
-        return (eax_before & 0xFFFFFF00u);
+        *out_edx = (uint32_t)(*out_edx);
+        return eax_before & 0xFFFFFF00u;
     }
-
-    /* Original: mov ecx, dword ptr [esp + 4] */
-    /* Then tail-jumps to 0x101ce0f0 with ecx = arg1. */
-    /* Preserve the effect of the preceding mov al, byte ptr [esp + 8] before the tail call. */
     *out_eax = eax_with_al;
-
-    /* The target ends in a bare ret, so the caller pops its arguments.
-       It receives ecx as its first argument/self. */
-    const uint32_t result = (YkFurniture_Close(XI_CAST(unsigned char *, arg1), (*out_edx), (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
-
-    /* The tail call's final eax/edx are what the caller observes. */
+    uint32_t result = (YkFurniture_Close((uintptr_t)arg1, (uint32_t)(*out_edx), out_edx), 0u);
     return result;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkMyroom_YkMyroom_compute(a0, a1, a2, a3, a4, a5, a6, a7, a8) YkMyroom_YkMyroom_compute((struct o_101d3b90_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))

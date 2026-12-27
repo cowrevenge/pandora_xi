@@ -1,44 +1,43 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10031070.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10031070 */
+#define XI_TYPED
 #include "CYyOsmTask_CYyOsmTask_wraps_Nop_10031070.h"
 #include "CYyOsmTask_CYyOsmTask_ctor_alt_10030c60.h"
 #include "MathVector_Nop_100279a0.h"
 
-void CYyOsmTask_CYyOsmTask_wraps_Nop(struct CYyOsmTask *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+void CYyOsmTask_CYyOsmTask_wraps_Nop(struct o_10031070_0 *self, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uintptr_t pnx_callee_ecx = 0u;
+    uint32_t eax;
     uint32_t edi;
     uint32_t edx;
-    uint32_t esi;
+    uintptr_t esi;
     uint32_t t1;
     uint32_t t2;
-    self->field_0x0 = (uint32_t)(0x1032a81cu);
-;
+    self->f_0 = (uintptr_t)c_1032a81c;
     eax = in_eax;
     edx = in_edx;
-    esi = (uint32_t)(uintptr_t)(self) + 0x4058u;
+    esi = (uintptr_t)(&self->p_4058);
     edi = 0x101u;
-L_10031086: ;
+L_10031086:;
     *out_eax = eax;
     *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t1 = (MathVector_Nop(), 0u);
-    t2 = (*out_edx);
+    t2 = (uint32_t)(*out_edx);
     if (edi != 1u)
     {
         eax = t1;
         edx = t2;
-        esi = esi - 0x40u;
+        esi = (uint32_t)esi - 0x40u;
         edi = edi - 1u;
         goto L_10031086;
     }
     eax = t1;
     edx = t2;
-    pnx_esp = pnx_sp0_src - 0xcu;
     *out_edx = edx;
-    CYyOsmTask_CYyOsmTask_ctor_alt(XI_PTRP(uint32_t *, self), eax, pnx_esp, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)); return;
+    CYyOsmTask_CYyOsmTask_ctor_alt((struct o_10030c60_0 *)self, eax, &pnx_callee_ecx, out_edx);
+    return;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CYyOsmTask_CYyOsmTask_wraps_Nop(a0, a1, a2, a3, a4, a5) CYyOsmTask_CYyOsmTask_wraps_Nop((struct o_10031070_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

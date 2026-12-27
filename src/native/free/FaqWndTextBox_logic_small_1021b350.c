@@ -1,15 +1,20 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1021b350.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1021b350 */
+#define XI_TYPED
 #include "FaqWndTextBox_logic_small_1021b350.h"
+
+/* not converted yet: FaqWndTextBox_compare_small */
+#ifdef XI_JUDGE32
 #include "FaqWndTextBox_compare_small_1021b370.h"
-
-void FaqWndTextBox_logic_small(uint32_t param_1, uint32_t param_2, uint32_t *out_eax, uint32_t *out_edx)
+#define FaqWndTextBox_compare_small(a0, a1) (FaqWndTextBox_compare_small)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1))
+#else
+extern void FaqWndTextBox_compare_small(uintptr_t, uintptr_t);
+#endif
+void FaqWndTextBox_logic_small(struct o_10063b50_r *param_1, struct o_10063b50_r *param_2, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    (FaqWndTextBox_compare_small(XI_CAST(unsigned char *, param_1), param_2), 0u);
-      *out_eax = (uint32_t)(param_1); return;
-/* COW_LIFTED END */
+    (FaqWndTextBox_compare_small((uintptr_t)param_1, (uintptr_t)param_2), 0u);
+    *out_eax = (uintptr_t)param_1;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FaqWndTextBox_logic_small(a0, a1, a2, a3) FaqWndTextBox_logic_small((struct o_10063b50_r *)(uintptr_t)(a0), (struct o_10063b50_r *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

@@ -1,12 +1,13 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102bc4c0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102bc4c0 */
+#define XI_TYPED
 #include "sqshQuadMeshCalcVertexIndices_logic_small_c_102bc4c0.h"
 
-void sqshQuadMeshCalcVertexIndices_logic_small_c(unsigned char *self)
+void sqshQuadMeshCalcVertexIndices_logic_small_c(struct o_1005e2b0_0 *self)
 {
-uint32_t idx = (uint32_t)(int32_t)(int8_t)xi_ld8(self + (4));
-    uint32_t addr = 0x103c7b60u + (uint32_t)(idx * 4u);
-
-    *(uint8_t *)((char *)(self) + 4u) = (uint8_t)(xi_ld8(XI_PTR(unsigned char *, addr) + (0)));
-;
+    uint32_t idx = (uint32_t)((int32_t)((int8_t)self->f_4));
+    struct o_1008ab90_v1 *addr = &g_103c7b60.a_0[(int32_t)idx];
+    self->f_4 = (uint8_t)addr->f_0_1;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define sqshQuadMeshCalcVertexIndices_logic_small_c(a0) sqshQuadMeshCalcVertexIndices_logic_small_c((struct o_1005e2b0_0 *)(uintptr_t)(a0))

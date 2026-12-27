@@ -4,14 +4,14 @@
 
 void sq_matrix44_copy(uintptr_t dst, uintptr_t src, uint32_t in_df)
 {
-    uint32_t step = in_df ? ((uint32_t)(-4)) : 4u;
+    uint32_t step = in_df ? (-4) : 4u;
     uintptr_t s = src;
     uintptr_t d = dst;
     for (uint32_t n = 0x10u; n != 0u; --n)
     {
-        *((uint32_t *)d) = ((struct o_1027eb20_0 *)s)->f_0;
-        s += step;
-        d += step;
+        *((uint32_t *)d) = *((uint32_t *)s);
+        s = (uint32_t)s + (step);
+        d = (uint32_t)d + (step);
     }
 }
 

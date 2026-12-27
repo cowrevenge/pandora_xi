@@ -1,74 +1,89 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102bddd9.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102bddd9 */
+#define XI_TYPED
 #include "png_destroy_read_struct_102bddd9.h"
-#include "png_destroy_struct_2_102c43c9.h"
-#include "png_free_data_102c379b.h"
-#include "png_read_destroy_102bde94.h"
 
-void png_destroy_read_struct(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edi, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: png_read_destroy */
+#ifdef XI_JUDGE32
+#include "png_read_destroy_102bde94.h"
+#define png_read_destroy(a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17) (png_read_destroy)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17))
+#else
+extern void png_read_destroy(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+/* not converted yet: png_free_data */
+#ifdef XI_JUDGE32
+#include "png_free_data_102c379b.h"
+#define png_free_data(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a13, a14, a15, a16, a17, a18, a19, a20) (png_free_data)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20))
+#else
+extern void png_free_data(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+/* not converted yet: png_destroy_struct_2 */
+#ifdef XI_JUDGE32
+#include "png_destroy_struct_2_102c43c9.h"
+#define png_destroy_struct_2(a0, a1, a2, a3, a4, a5, a6) (png_destroy_struct_2)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00))
+#else
+extern void png_destroy_struct_2(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t);
+#endif
+void png_destroy_read_struct(void *self, struct o_n5735 **arg1, uintptr_t arg2, struct o_102bddd9_v11 **arg3, uintptr_t in_edi, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ebp = 0u;
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ebx;
-    uint32_t ecx;
-    uint32_t edx;
-    uint32_t esi;
-    uint32_t loc_10;
-    uint32_t loc_8;
-    uint32_t loc_c;
+    uintptr_t pnx_callee_ebp = 0u;
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t eax;
+    uintptr_t ebx;
+    void *ecx;
+    uintptr_t edx;
+    uintptr_t esi;
+    uintptr_t loc_10;
+    struct o_102bddd9_v11 *loc_8;
+    struct o_102bddd9_v11 *loc_c;
     uint32_t t1;
-    uint32_t t10;
+    uintptr_t t10;
     uint32_t t11;
-    uint32_t t12;
-    uint32_t t13;
-    uint32_t t14;
-    uint32_t t15;
+    void *t12;
+    uintptr_t t13;
+    void *t14;
+    uintptr_t t15;
     uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
+    uintptr_t t3;
+    void *t4;
     uint32_t t5;
     uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
-    uint32_t t9;
-    if (arg1 == 0u)
+    void *t7;
+    uintptr_t t8;
+    void *t9;
+    if (arg1 == 0)
     {
         esi = 0u;
     }
     else
     {
-        esi = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
+        esi = (uintptr_t)(*arg1);
     }
-    if (arg2 == 0u)
+    if (arg2 == 0)
     {
-        loc_8 = 0u;
+        loc_8 = 0;
     }
     else
     {
-        loc_8 = xi_ld32(XI_PTR(unsigned char *, arg2) + (0));
+        loc_8 = *((struct o_102bddd9_v11 **)arg2);
     }
-    if (arg3 == 0u)
+    if (arg3 == 0)
     {
-        loc_c = 0u;
+        loc_c = 0;
     }
     else
     {
-        loc_c = xi_ld32(XI_PTR(unsigned char *, arg3) + (0));
+        loc_c = *arg3;
     }
-    t1 = xi_ld32(XI_PTR(unsigned char *, esi) + (580));
+    t1 = ((struct o_102bddd9_v6 *)esi)->f_244;
     *out_eax = t1;
-    *out_ecx = (uint32_t)(uintptr_t)(self);
-    t2 = xi_ld32(XI_PTR(unsigned char *, esi) + (588));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t3 = (png_read_destroy(XI_CAST(unsigned char *, (*out_ecx)), esi, loc_8, loc_c, in_edi, in_edx, esi, (pnx_esp - 0x14u), esi, loc_8, loc_c, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
-    t4 = (*out_ecx);
-    t5 = (*out_edx);
-    if (loc_8 == 0u)
+    *out_ecx = (uintptr_t)self;
+    t2 = ((struct o_102bddd9_v6 *)esi)->f_24c;
+    t3 = (png_read_destroy((uintptr_t)((void *)(*out_ecx)), (uintptr_t)((struct o_102bddd9_v6 *)esi), (uintptr_t)loc_8, (uintptr_t)loc_c, in_edi, in_edx, (uintptr_t)((struct o_102bddd9_v6 *)esi), (uintptr_t)((struct o_102bddd9_v6 *)esi), (uintptr_t)loc_8, (uintptr_t)loc_c, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u);
+    t4 = ((void *)(*out_ecx));
+    t5 = (uint32_t)(*out_edx);
+    if (loc_8 == 0)
     {
         eax = t3;
         ecx = t4;
@@ -84,41 +99,39 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         ebx = t2;
         loc_10 = t1;
         *out_eax = eax;
-        *out_ecx = ecx;
+        *out_ecx = (uintptr_t)ecx;
         *out_edx = edx;
-        pnx_esp = pnx_sp0_src - 0x18u;
-        t6 = (png_free_data(0u, XI_CAST(unsigned char *, (*out_ecx)), esi, loc_8, 0x4000u, 0xffffffffu, ebx, in_edi, edx, esi, in_edi, esi, (pnx_esp - 0x14u), loc_8, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
-        t7 = (*out_ecx);
+        t6 = (png_free_data(0x0u, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)((struct o_102bddd9_v6 *)esi), (uintptr_t)loc_8, 0x4000u, 0xffffffffu, ebx, in_edi, edx, (uintptr_t)((struct o_102bddd9_v6 *)esi), in_edi, (uintptr_t)((struct o_102bddd9_v6 *)esi), (uintptr_t)loc_8, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u);
+        t7 = ((void *)(*out_ecx));
         t8 = (*out_edx);
-        pnx_esp = pnx_sp0_src - 0x1cu;
-        *out_eax = (png_destroy_struct_2(XI_CAST(unsigned char *, t7), loc_8, ebx, loc_10, (*out_eax), 0u, t8, (pnx_esp - 0x10u)), 0u);
-        t9 = (*out_ecx);
+        *out_eax = (png_destroy_struct_2((uintptr_t)t7, (uintptr_t)loc_8, ebx, loc_10, (*out_eax), 0u, t8), 0u);
+        t9 = ((void *)(*out_ecx));
         t10 = (*out_edx);
-        xi_st32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)(0u));
+        *((struct o_102bddd9_v11 **)arg2) = 0;
         eax = arg2;
         ecx = t9;
         edx = t10;
     }
-    if (loc_c != 0u)
+    if (loc_c != 0)
     {
         *out_eax = eax;
-        *out_ecx = ecx;
+        *out_ecx = (uintptr_t)ecx;
         *out_edx = edx;
-        pnx_esp = pnx_sp0_src - 0x2cu;
-        t11 = (png_free_data(0u, XI_CAST(unsigned char *, (*out_ecx)), esi, loc_c, 0x4000u, 0xffffffffu, ebx, in_edi, edx, esi, in_edi, esi, (pnx_esp - 0x14u), loc_c, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
-        t12 = (*out_ecx);
+        t11 = (png_free_data(0x0u, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)((struct o_102bddd9_v6 *)esi), (uintptr_t)loc_c, 0x4000u, 0xffffffffu, ebx, in_edi, edx, (uintptr_t)((struct o_102bddd9_v6 *)esi), in_edi, (uintptr_t)((struct o_102bddd9_v6 *)esi), (uintptr_t)loc_c, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u);
+        t12 = ((void *)(*out_ecx));
         t13 = (*out_edx);
-        pnx_esp = pnx_sp0_src - 0x1cu;
-        *out_eax = (png_destroy_struct_2(XI_CAST(unsigned char *, t12), loc_c, ebx, loc_10, (*out_eax), 0u, t13, (pnx_esp - 0x10u)), 0u);
-        t14 = (*out_ecx);
+        *out_eax = (png_destroy_struct_2((uintptr_t)t12, (uintptr_t)loc_c, ebx, loc_10, (*out_eax), 0u, t13), 0u);
+        t14 = ((void *)(*out_ecx));
         t15 = (*out_edx);
-        xi_st32(XI_PTR(unsigned char *, arg3) + (0), (uint32_t)(0u));
-        eax = arg3;
+        *arg3 = 0;
+        eax = (uintptr_t)arg3;
         ecx = t14;
         edx = t15;
     }
-    pnx_esp = pnx_sp0_src - 0x2cu;
-    *out_eax = (png_destroy_struct_2(XI_CAST(unsigned char *, ecx), esi, ebx, loc_10, (*out_eax), 0u, edx, (pnx_esp - 0x10u)), 0u);
-    xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(0u));
+    *out_eax = (png_destroy_struct_2((uintptr_t)ecx, (uintptr_t)((struct o_102bddd9_v6 *)esi), ebx, loc_10, (*out_eax), 0u, edx), 0u);
+    *arg1 = 0;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define png_destroy_read_struct(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) png_destroy_read_struct((void *)(uintptr_t)(a0), (struct o_n5735 **)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (struct o_102bddd9_v11 **)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))

@@ -1,27 +1,30 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102587d0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102587d0 */
+#define XI_TYPED
 #include "DmsgTextSubD_deleting_dtor_102587d0.h"
-#include "DmsgTextSubD_wraps_dtor_10258790.h"
 #include "operator_delete_10311bf0.h"
 
-uint32_t DmsgTextSubD_deleting_dtor(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: DmsgTextSubD_wraps_dtor */
+#ifdef XI_JUDGE32
+#include "DmsgTextSubD_wraps_dtor_10258790.h"
+#define DmsgTextSubD_wraps_dtor(a0, a1, a3, a4, a5) (DmsgTextSubD_wraps_dtor)((uint32_t *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5))
+#else
+extern void DmsgTextSubD_wraps_dtor(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+uintptr_t DmsgTextSubD_deleting_dtor(uintptr_t *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
     uint32_t edx;
     uint32_t t1;
-    uint32_t t2;
+    uintptr_t t2;
     uint32_t t3;
     uint32_t t4;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (uint32_t)(uintptr_t)((DmsgTextSubD_wraps_dtor((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
+    t1 = (uint32_t)((uint32_t)(DmsgTextSubD_wraps_dtor((uintptr_t)self, eax, out_ecx, out_edx, &pnx_callee_esi), 0u));
     t2 = (*out_ecx);
-    t3 = (*out_edx);
+    t3 = (uint32_t)(*out_edx);
     if (!(arg1 & 1u))
     {
         edx = t3;
@@ -31,12 +34,14 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         eax = t1;
         ecx = t2;
         edx = t3;
-        pnx_esp = pnx_sp0_src - 0x4u;
-        operator_delete((uint32_t)(uintptr_t)(self), (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx));
-        t4 = (*out_edx);
+        operator_delete((uintptr_t)self, &pnx_callee_eax, out_ecx);
+        t4 = (uint32_t)(*out_edx);
         edx = t4;
     }
     *out_edx = edx;
-    return (uint32_t)(uintptr_t)(self);
+    return (uintptr_t)self;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define DmsgTextSubD_deleting_dtor(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)DmsgTextSubD_deleting_dtor((uintptr_t *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

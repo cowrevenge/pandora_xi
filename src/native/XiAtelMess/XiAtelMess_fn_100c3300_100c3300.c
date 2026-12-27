@@ -1,68 +1,71 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100c3300.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100c3300 */
+#define XI_TYPED
 #include "XiAtelMess_fn_100c3300_100c3300.h"
 #include "Allocator_Generic_10311bfb.h"
-#include "XiAtelMess_XiAtelMess_set_line_100c3060.h"
 #include "XiAtelMess_fn_100c3020_100c3020.h"
 #include "XiAtelMess_fn_100c3030_100c3030.h"
 #include "XiAtelMess_list_append_100c3260.h"
 #include "spell_id_is_valid_10086fc0.h"
 
-void XiAtelMess_fn_100c3300(struct XiAtelMess *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg1, uint32_t arg3, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+/* not converted yet: XiAtelMess_XiAtelMess_set_line */
+#ifdef XI_JUDGE32
+#include "XiAtelMess_XiAtelMess_set_line_100c3060.h"
+#define XiAtelMess_XiAtelMess_set_line(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) (XiAtelMess_XiAtelMess_set_line)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9))
+#else
+extern void XiAtelMess_XiAtelMess_set_line(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+#endif
+void XiAtelMess_fn_100c3300(struct o_100c3300_0 *self, uintptr_t arg4, uintptr_t arg5, uintptr_t arg6, struct o_10003710_v50 *arg1, struct o_100964a0_v10 *arg3, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t arg_0x8, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uintptr_t eax;
     uint32_t ebx;
-    uint32_t ecx;
+    uintptr_t ecx;
     uint32_t edi;
     uint32_t edx;
-    uint32_t esi;
-    uint32_t t1;
+    struct o_100ad5e0_v27 *esi;
+    struct o_100ad5e0_v27 *t1;
     uint32_t t10;
-    uint32_t t11;
+    uintptr_t t11;
     uint32_t t12;
     uint32_t t13;
-    uint32_t t14;
+    uintptr_t t14;
     uint32_t t15;
     uint32_t t16;
     uint32_t t17;
     uint32_t t18;
     uint32_t t19;
     uint32_t t2;
-    uint32_t t20;
+    struct o_100c3300_v57 *t20;
     uint32_t t21;
-    uint32_t t22;
-    uint32_t t23;
+    struct o_100c3300_v74 *t22;
+    uintptr_t t23;
     uint32_t t24;
-    uint32_t t25;
+    uintptr_t t25;
     uint32_t t26;
-    uint32_t t27;
-    uint32_t t3;
+    uintptr_t t27;
+    uintptr_t t3;
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    t1 = arg_0x8;
+    t1 = ((struct o_100ad5e0_v27 *)arg_0x8);
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (XiAtelMess_fn_100c3020(XI_CAST(uint32_t *, t1), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t2 = (XiAtelMess_fn_100c3020((struct o_100c3020_0 *)t1, out_eax), 0u);
     t3 = (*out_ecx);
-    t4 = (*out_edx);
+    t4 = (uint32_t)(*out_edx);
     *out_edx = t4;
-    t5 = (spell_id_is_valid((uint16_t)t2, (uint32_t *)(uintptr_t)(out_eax)), 0u);
-    t6 = (*out_edx);
-    if ((uint8_t)t5 != 1u)
+    t5 = (spell_id_is_valid((uint16_t)t2, out_eax), 0u);
+    t6 = (uint32_t)(*out_edx);
+    if (((uint8_t)t5) != 1u)
     {
         eax = t5;
         edx = t6;
         esi = t1;
-        t9 = (XI_GLOBAL(uint16_t, 0x10485f7au));
+        t9 = g_10485f7a.f_0_2;
         arg_0x8 = (uint32_t)((uint16_t)t9);
-        eax = (eax & 0xffff0000u) | t9;
-        ebx = arg_0x8;
+        eax = (((uint32_t)eax) & 0xffff0000u) | t9;
+        ebx = (uint32_t)arg_0x8;
     }
     else
     {
@@ -70,72 +73,69 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         edx = t6;
         esi = t1;
         *out_edx = edx;
-        pnx_esp = pnx_sp0_src - 0x10u;
-        t7 = (XiAtelMess_fn_100c3020(XI_CAST(uint32_t *, esi), (uint32_t *)(uintptr_t)(out_eax)), 0u);
-        t8 = (*out_edx);
+        t7 = (XiAtelMess_fn_100c3020((struct o_100c3020_0 *)esi, out_eax), 0u);
+        t8 = (uint32_t)(*out_edx);
         eax = t7;
         edx = t8;
         ebx = t7;
     }
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x10u;
-    t10 = (XiAtelMess_fn_100c3030(XI_CAST(uint32_t *, esi), (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t10 = (XiAtelMess_fn_100c3030((struct o_100c3030_0 *)esi, out_eax), 0u);
     t11 = (*out_ecx);
-    t12 = (*out_edx);
+    t12 = (uint32_t)(*out_edx);
     *out_ecx = t11;
     *out_edx = t12;
-    t13 = (spell_id_is_valid((uint16_t)t10, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    t13 = (spell_id_is_valid((uint16_t)t10, out_eax), 0u);
     t14 = (*out_ecx);
-    t15 = (*out_edx);
-    if ((uint8_t)t13 != 1u)
+    t15 = (uint32_t)(*out_edx);
+    if (((uint8_t)t13) != 1u)
     {
         ecx = t14;
         edx = t15;
-        t19 = (XI_GLOBAL(uint16_t, 0x10485f7au));
+        t19 = g_10485f7a.f_0_2;
         arg_0x8 = (uint32_t)((uint16_t)t19);
-        ecx = (ecx & 0xffff0000u) | t19;
-        edi = arg_0x8;
+        ecx = ((uint32_t)ecx & 0xffff0000u) | t19;
+        edi = (uint32_t)arg_0x8;
     }
     else
     {
         eax = t13;
         edx = t15;
         *out_edx = edx;
-        pnx_esp = pnx_sp0_src - 0x10u;
-        t16 = (XiAtelMess_fn_100c3030(XI_CAST(uint32_t *, esi), (uint32_t *)(uintptr_t)(out_eax)), 0u);
-        t17 = (*out_ecx);
-        t18 = (*out_edx);
+        t16 = (XiAtelMess_fn_100c3030((struct o_100c3030_0 *)esi, out_eax), 0u);
+        t17 = (uint32_t)(*out_ecx);
+        t18 = (uint32_t)(*out_edx);
         ecx = t17;
         edx = t18;
         edi = t16;
     }
-    pnx_esp = pnx_sp0_src - 0x10u;
-    t20 = Allocator_Generic(0x64u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
-    t21 = (*out_edx);
-    if (t20 == 0u)
+    t20 = ((struct o_100c3300_v57 *)Allocator_Generic(XI_ROOM(0x64u), out_eax, out_ecx, out_edx));
+    t21 = (uint32_t)(*out_edx);
+    if (t20 == 0)
     {
         edx = t21;
         goto L_100c33b1;
     }
-    eax = t20;
-    *out_esi = esi;
-    *out_edx = arg1;
-    pnx_esp = pnx_sp0_src - 0x8u;
-    t22 = (XiAtelMess_XiAtelMess_set_line(eax, arg1, esi, XI_CAST(uint32_t *, arg3), arg4, arg5, edi, ebx, arg6, (uint32_t *)(uintptr_t)(out_eax)), 0u);
+    eax = (uintptr_t)t20;
+    *out_esi = (uintptr_t)esi;
+    *out_edx = (uintptr_t)arg1;
+    t22 = (XiAtelMess_XiAtelMess_set_line((uintptr_t)((struct o_100c3300_v57 *)eax), (uintptr_t)arg1, (uintptr_t)esi, (uintptr_t)arg3, arg4, arg5, edi, ebx, arg6, out_eax), (struct o_100c3300_v74 *)0);
     t23 = (*out_edx);
     *out_edx = t23;
-    t24 = (XiAtelMess_list_append(XI_PTRP(unsigned char *, self), t22, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t24 = (XiAtelMess_list_append((struct o_100c3260_0 *)self, (struct o_100c3260_1 *)t22, out_edx), 0u);
     t25 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t25;
     return;
-L_100c33b1: ;
+L_100c33b1:;
     *out_eax = 0u;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x10u;
-    t26 = (XiAtelMess_list_append(XI_PTRP(unsigned char *, self), 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t26 = (XiAtelMess_list_append((struct o_100c3260_0 *)self, 0, out_edx), 0u);
     t27 = (*out_edx);
     *out_esi = in_esi;
     *out_edx = t27;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiAtelMess_fn_100c3300(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15) XiAtelMess_fn_100c3300((struct o_100c3300_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (struct o_10003710_v50 *)(uintptr_t)(a4), (struct o_100964a0_v10 *)(uintptr_t)(a5), (a6), (a7), (a8), (a9), (uintptr_t)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14), (uintptr_t *)(uintptr_t)(a15))

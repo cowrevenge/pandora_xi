@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "menu_scmlev_OnKeyDown_inner_step_a_10107910.h"
 
-void menu_scmlev_OnKeyDown_inner_step_a(struct o_10107910_0 *param_1, uint32_t *out_eax)
+void menu_scmlev_OnKeyDown_inner_step_a(struct o_10107830_0 *param_1, uintptr_t *out_eax)
 {
     if ((param_1->f_0 & 0x80) == 0)
     {
@@ -17,4 +17,4 @@ void menu_scmlev_OnKeyDown_inner_step_a(struct o_10107910_0 *param_1, uint32_t *
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define menu_scmlev_OnKeyDown_inner_step_a(a0, a1) menu_scmlev_OnKeyDown_inner_step_a((struct o_10107910_0 *)(uintptr_t)(a0), (a1))
+#define menu_scmlev_OnKeyDown_inner_step_a(a0, a1) menu_scmlev_OnKeyDown_inner_step_a((struct o_10107830_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

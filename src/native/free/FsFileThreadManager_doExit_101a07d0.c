@@ -1,15 +1,20 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101a07d0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101a07d0 */
+#define XI_TYPED
 #include "FsFileThreadManager_doExit_101a07d0.h"
+
+/* not converted yet: FsThread_exitSelf */
+#ifdef XI_JUDGE32
 #include "FsThread_exitSelf_101b94a0.h"
-
-void FsFileThreadManager_doExit(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+#define FsThread_exitSelf() (FsThread_exitSelf)()
+#else
+extern void FsThread_exitSelf(void);
+#endif
+void FsFileThreadManager_doExit(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
     (FsThread_exitSelf(), 0u);
-      *out_eax = (uint32_t)(1); return;
-/* COW_LIFTED END */
+    *out_eax = 1;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsFileThreadManager_doExit(a0, a1, a2) FsFileThreadManager_doExit((uintptr_t *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

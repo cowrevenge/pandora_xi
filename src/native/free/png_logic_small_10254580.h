@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t png_logic_small(struct o_10254580_0 *self, uint16_t *dst1, uint32_t eax, uint16_t *arg_0x8, uint16_t **out_edx);
+uint32_t png_logic_small(struct o_10100120_0 *self, uint16_t *dst1, uint32_t eax, uint16_t *arg_0x8, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define png_logic_small(a0, a1, a2, a3, a4, a5) png_logic_small((struct o_10254580_0 *)(uintptr_t)(a0), (uint16_t *)(uintptr_t)(a1), (a2), (uint16_t *)(uintptr_t)(a4), (uint16_t **)(uintptr_t)(a5))
+#define png_logic_small(a0, a1, a2, a3, a4, a5) png_logic_small((struct o_10100120_0 *)(uintptr_t)(a0), (uint16_t *)(uintptr_t)(a1), (a2), (uint16_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))
 #endif

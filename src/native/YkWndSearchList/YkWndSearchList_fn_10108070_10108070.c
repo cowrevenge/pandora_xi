@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "YkWndSearchList_fn_10108070_10108070.h"
 
-void YkWndSearchList_fn_10108070(struct o_10108070_0 *param_1, uint32_t *out_eax)
+void YkWndSearchList_fn_10108070(struct o_10108040_0 *param_1, uintptr_t *out_eax)
 {
     if ((param_1->f_0 & 0x20000) == 0)
     {
@@ -16,4 +16,4 @@ void YkWndSearchList_fn_10108070(struct o_10108070_0 *param_1, uint32_t *out_eax
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndSearchList_fn_10108070(a0, a1) YkWndSearchList_fn_10108070((struct o_10108070_0 *)(uintptr_t)(a0), (a1))
+#define YkWndSearchList_fn_10108070(a0, a1) YkWndSearchList_fn_10108070((struct o_10108040_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

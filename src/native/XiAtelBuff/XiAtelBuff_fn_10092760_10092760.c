@@ -1,27 +1,32 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10092760.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10092760 */
+#define XI_TYPED
 #include "XiAtelBuff_fn_10092760_10092760.h"
+
+/* not converted yet: XiAtelBuff_fn_10092780 */
+#ifdef XI_JUDGE32
 #include "XiAtelBuff_fn_10092780_10092780.h"
-
-uint32_t XiAtelBuff_fn_10092760(struct XiAtelBuff *self, uint32_t in_edi, uint32_t in_esi, uint32_t saved_edi, uint32_t saved_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_esi)
+#define XiAtelBuff_fn_10092780(a0, a1) (XiAtelBuff_fn_10092780)((struct XiAtelBuff *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00))
+#else
+extern void XiAtelBuff_fn_10092780(uintptr_t, uintptr_t);
+#endif
+uint32_t XiAtelBuff_fn_10092760(void *self, void *in_edi, uintptr_t in_esi, uint32_t saved_edi, uintptr_t saved_esi, uintptr_t *out_eax, uintptr_t *out_edi, uintptr_t *out_esi)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-*out_edi = (uint32_t)(uintptr_t)(self);
+    *out_edi = (uintptr_t)self;
     *out_esi = 0u;
-
-    for (;;)
+    for (; ; )
     {
-        *out_eax = (XiAtelBuff_fn_10092780(XI_CAST(struct XiAtelBuff *, in_edi), in_esi, (pnx_esp - 0x8u)), 0u);
-
-        *out_esi = (uint32_t)(in_esi + 1u);
-
-        if ((int32_t)in_esi >= (int32_t)10)
+        *out_eax = (XiAtelBuff_fn_10092780((uintptr_t)in_edi, in_esi), 0u);
+        *out_esi = (uint32_t)((uint32_t)in_esi + 1u);
+        if (((int32_t)in_esi) >= ((int32_t)10))
+        {
             break;
+        }
     }
-
     *out_esi = saved_esi;
     *out_edi = saved_edi;
-
-    return (*out_eax);
+    return (uint32_t)(*out_eax);
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiAtelBuff_fn_10092760(a0, a1, a2, a3, a4, a5, a6, a7, a8) XiAtelBuff_fn_10092760((void *)(uintptr_t)(a0), (void *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))

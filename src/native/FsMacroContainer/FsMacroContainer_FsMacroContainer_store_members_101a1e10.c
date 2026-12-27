@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "FsMacroContainer_FsMacroContainer_store_members_101a1e10.h"
 
-void FsMacroContainer_FsMacroContainer_store_members(struct o_101a1e10_0 *param_1, uint32_t *out_eax)
+void FsMacroContainer_FsMacroContainer_store_members(struct o_101a1e10_0 *param_1, uintptr_t *out_eax)
 {
     param_1->f_21c4 = 0xffffffff;
     *out_eax = 1;
@@ -10,4 +10,4 @@ void FsMacroContainer_FsMacroContainer_store_members(struct o_101a1e10_0 *param_
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsMacroContainer_FsMacroContainer_store_members(a0, a1) FsMacroContainer_FsMacroContainer_store_members((struct o_101a1e10_0 *)(uintptr_t)(a0), (a1))
+#define FsMacroContainer_FsMacroContainer_store_members(a0, a1) FsMacroContainer_FsMacroContainer_store_members((struct o_101a1e10_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

@@ -8,7 +8,7 @@ uint32_t ntTcpClient_shared_step_a(struct o_1026d27f_0 *arg1, struct o_1026d27f_
     uint32_t t2;
     t1 = arg1->f_1004c;
     arg2->a_4[(int32_t)(arg2->f_0)] = t1;
-    arg2->a_4b4[(int32_t)(arg2->f_0)] = arg1;
+    arg2->a_4b4[(int32_t)(arg2->f_0)] = (struct o_n4858 *)arg1;
     t2 = arg2->f_0 + 1u;
     arg2->f_0 = t2;
     return 1u;

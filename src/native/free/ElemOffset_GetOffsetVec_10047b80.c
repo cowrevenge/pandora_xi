@@ -1,35 +1,53 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10047b80.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10047b80 */
+#define XI_TYPED
 #include "ElemOffset_GetOffsetVec_10047b80.h"
 #include "CMoSpline_GetData_10063b70.h"
 
-uint32_t ElemOffset_GetOffsetVec(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uintptr_t ElemOffset_GetOffsetVec(uint32_t pnx_entry, struct o_10047b80_1 *self, struct o_10003710_v50 *in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    ;
+    uintptr_t eax;
     switch (pnx_entry)
     {
-    case 0x10047b87u: eax = in_eax; in_edx = (*out_edx); goto E_10047b87;
-    case 0x10047b8bu: eax = in_eax; in_edx = (*out_edx); goto E_10047b8b;
-    case 0x10047b95u: eax = in_eax; in_edx = (*out_edx); goto E_10047b95;
-    case 0x10047b9fu: eax = in_eax; in_edx = (*out_edx); goto E_10047b9f;
-    default: break;
+        case 1:
+            eax = (uintptr_t)in_eax;
+            in_edx = (uint32_t)(*out_edx);
+            goto E_10047b87;
+        case 2:
+            eax = (uintptr_t)in_eax;
+            in_edx = (uint32_t)(*out_edx);
+            goto E_10047b8b;
+        case 3:
+            eax = (uintptr_t)in_eax;
+            in_edx = (uint32_t)(*out_edx);
+            goto E_10047b95;
+        case 4:
+            eax = (uintptr_t)in_eax;
+            in_edx = (uint32_t)(*out_edx);
+            goto E_10047b9f;
+        default:
+            break;
     }
-E_10047b80:
-    if (xi_ld32(self + (4)) == 0u) goto L_10047b9f;
-    eax = xi_ld32(self + (4));
-E_10047b87:
-    if (eax == 0u) goto L_10047b95;
-E_10047b8b:
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    return (CMoSpline_GetData(xi_ld32(XI_PTR(unsigned char *, eax) + (0)) + 0x30u, (uint32_t *)(uintptr_t)(out_eax)), *out_eax);
-L_10047b95: ;
-E_10047b95:
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    return (CMoSpline_GetData(0x30u, (uint32_t *)(uintptr_t)(out_eax)), *out_eax);
-L_10047b9f: ;
-E_10047b9f:
-    return 0x10353718u;
+E_10047b80:;
+    if (self->f_4 == 0)
+    {
+        goto L_10047b9f;
+    }
+    eax = (uintptr_t)self->f_4;
+E_10047b87:;
+    if (eax == 0)
+    {
+        goto L_10047b95;
+    }
+E_10047b8b:;
+    return (CMoSpline_GetData((*((uint32_t *)eax)) + 0x30u, out_eax), (uint32_t)(*out_eax));
+L_10047b95:;
+E_10047b95:;
+    return (CMoSpline_GetData(0x30u, out_eax), (uint32_t)(*out_eax));
+L_10047b9f:;
+E_10047b9f:;
+    return (uintptr_t)(&g_10353718);
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define ElemOffset_GetOffsetVec(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)ElemOffset_GetOffsetVec(((a0) == 0x10047b87u ? 1u : (a0) == 0x10047b8bu ? 2u : (a0) == 0x10047b95u ? 3u : (a0) == 0x10047b9fu ? 4u : 0u), (struct o_10047b80_1 *)(uintptr_t)(a1), (struct o_10003710_v50 *)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6)))

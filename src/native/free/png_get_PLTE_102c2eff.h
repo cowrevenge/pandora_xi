@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void png_get_PLTE(uint32_t param_1, struct o_102c2eff_1 *param_2, uint32_t *param_3, uint32_t *param_4, uint32_t *out_eax);
+void png_get_PLTE(uint32_t param_1, struct o_102c2eff_1 *param_2, uint32_t *param_3, uint32_t *param_4, uintptr_t *out_eax);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define png_get_PLTE(a0, a1, a2, a3, a4) png_get_PLTE((a0), (struct o_102c2eff_1 *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (a3), (a4))
+#define png_get_PLTE(a0, a1, a2, a3, a4) png_get_PLTE((a0), (struct o_102c2eff_1 *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a4))
 #endif

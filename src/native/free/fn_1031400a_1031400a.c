@@ -1,69 +1,94 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1031400a.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1031400a */
+#define XI_TYPED
 #include "fn_1031400a_1031400a.h"
-#include "fn_10317480_10317480.h"
-#include "free_ftbuf_1031f0c6_1031f0c6.h"
-#include "free_fwrite_lk_10312305_10312305.h"
-#include "free_lock_file_103171ad_103171ad.h"
-#include "free_unlock_file_103171ff_103171ff.h"
 
-uint32_t fn_1031400a(unsigned char *self, uint32_t arg2, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: free_fwrite_lk_10312305 */
+#ifdef XI_JUDGE32
+#include "free_fwrite_lk_10312305_10312305.h"
+#define free_fwrite_lk_10312305(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11, a12, a13, a14, a15, a16, a17, a18, a19) ((uintptr_t)(uint32_t)(free_fwrite_lk_10312305)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19)))
+#else
+extern uintptr_t free_fwrite_lk_10312305(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+/* not converted yet: free_lock_file_103171ad */
+#ifdef XI_JUDGE32
+#include "free_lock_file_103171ad_103171ad.h"
+#define free_lock_file_103171ad(a0, a1, a2, a3, a4, a5, a7, a8) (free_lock_file_103171ad)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
+#else
+extern void free_lock_file_103171ad(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+#endif
+/* not converted yet: free_unlock_file_103171ff */
+#ifdef XI_JUDGE32
+#include "free_unlock_file_103171ff_103171ff.h"
+#define free_unlock_file_103171ff(a0, a1, a2, a4, a5) (free_unlock_file_103171ff)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5))
+#else
+extern void free_unlock_file_103171ff(uint32_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+#endif
+/* not converted yet: fn_10317480 */
+#ifdef XI_JUDGE32
+#include "fn_10317480_10317480.h"
+#define fn_10317480(a0, a1, a2, a3) ((uintptr_t)(uint32_t)(fn_10317480)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3)))
+#else
+extern uintptr_t fn_10317480(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+#endif
+/* not converted yet: free_ftbuf_1031f0c6 */
+#ifdef XI_JUDGE32
+#include "free_ftbuf_1031f0c6_1031f0c6.h"
+#define free_ftbuf_1031f0c6(a0, a1, a2, a3, a4, a5, a7) (free_ftbuf_1031f0c6)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7))
+#else
+extern void free_ftbuf_1031f0c6(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+#endif
+uint32_t fn_1031400a(void *self, uintptr_t arg2, uintptr_t in_eax, uintptr_t in_ebx, uintptr_t in_edi, uint32_t in_edx, uintptr_t in_esi, uint32_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ebp = 0u;
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t t1;
-    uint32_t t10;
+    uintptr_t pnx_callee_ebp = 0u;
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t t1;
+    uintptr_t t10;
     uint32_t t11;
     uint32_t t12;
     uint32_t t13;
     uint32_t t14;
     uint32_t t15;
-    uint32_t t16;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
+    uintptr_t t16;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
     uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
+    uintptr_t t7;
+    uintptr_t t8;
     uint32_t t9;
     t1 = arg_0x4;
-    *out_ecx = (uint32_t)(uintptr_t)(self);
+    *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = fn_10317480(t1, in_eax, (*out_edx), (uint32_t *)(uintptr_t)(out_edx));
+    t2 = ((uint32_t)fn_10317480(t1, in_eax, (*out_edx), out_edx));
     t3 = (*out_ecx);
     t4 = (*out_edx);
     *out_ecx = t3;
-    pnx_esp = pnx_sp0_src - 0x10u;
-    *out_eax = (free_lock_file_103171ad(arg2, 0u, in_ebx, in_edi, t4, in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = (free_lock_file_103171ad(arg2, 0u, in_ebx, in_edi, t4, in_esi, out_eax, out_edx), 0u);
     t5 = (*out_ecx);
-    t6 = (*out_edx);
+    t6 = (uint32_t)(*out_edx);
     *out_ecx = t5;
     *out_edx = t6;
-    pnx_esp = pnx_sp0_src - 0x14u;
-    t7 = pnx_gcall_at(pnx_esp, 0x1031f039u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(t1));
+    t7 = XI_CALL((uintptr_t)c_1031f039, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)arg2, (uintptr_t)arg2, (uintptr_t)t1);
     t8 = (*out_ecx);
-    t9 = (*out_edx);
+    t9 = (uint32_t)(*out_edx);
     t10 = arg_0x4;
     *out_edx = t9;
-    pnx_esp = pnx_sp0_src - 0x10u;
-    t11 = free_fwrite_lk_10312305(0u, t8, t10, 1u, t2, (*out_edx), in_esi, in_ebx, in_edi, in_esi, (pnx_esp - 0x18u), t10, arg2, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
-    t12 = (*out_ecx);
-    t13 = (*out_edx);
-    arg_0x4 = (uint32_t)(t11);
+    t11 = ((uint32_t)free_fwrite_lk_10312305(0x0u, t8, t10, 1u, t2, (*out_edx), in_esi, in_ebx, in_edi, in_esi, t10, arg2, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t12 = (uint32_t)(*out_ecx);
+    t13 = (uint32_t)(*out_edx);
+    arg_0x4 = t11;
     *out_ecx = t12;
     *out_edx = t13;
-    pnx_esp = pnx_sp0_src - 0x18u;
-    t14 = (free_ftbuf_1031f0c6(t7, arg2, 0u, 0u, (*out_edx), 0u, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_edx)), 0u);
-    t15 = (*out_ecx);
+    t14 = (free_ftbuf_1031f0c6(t7, arg2, 0u, 0u, (*out_edx), 0u, out_edx), 0u);
+    t15 = (uint32_t)(*out_ecx);
     t16 = (*out_edx);
-    pnx_esp = pnx_sp0_src - 0x2cu;
-    *out_eax = (free_unlock_file_103171ff(0u, arg2, t16, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    *out_eax = (free_unlock_file_103171ff(0x0u, arg2, t16, out_eax, out_edx), 0u);
     return (arg_0x4 == t2) - 1u;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define fn_1031400a(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) fn_1031400a((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t)(uintptr_t)(a6), (a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11))

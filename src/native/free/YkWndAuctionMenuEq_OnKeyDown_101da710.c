@@ -1,20 +1,21 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101da710.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101da710 */
+#define XI_TYPED
 #include "YkWndAuctionMenuEq_OnKeyDown_101da710.h"
 
-uint32_t YkWndAuctionMenuEq_OnKeyDown(uint32_t param, uint32_t in_eax)
+uintptr_t YkWndAuctionMenuEq_OnKeyDown(uint32_t param, uint32_t in_eax)
 {
-if ((uint8_t)param == 0u)
+    if (((uint8_t)param) == 0u)
     {
         return in_eax & 0xFFFFFF00u;
     }
-
-    const uint32_t ptr = (XI_GLOBAL(uint32_t, 0x10663428u));
-    if (ptr != 0u)
+    uintptr_t ptr = g_10663428;
+    if (ptr != 0)
     {
-        xi_st16(XI_PTR(unsigned char *, ptr) + (2206), (uint16_t)((uint16_t)0u));
+        ((struct o_101da710_v2 *)ptr)->f_89e = (uint16_t)((uint16_t)0u);
     }
-
     return ptr;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndAuctionMenuEq_OnKeyDown(a0, a1) ((uint32_t)(uintptr_t)YkWndAuctionMenuEq_OnKeyDown((a0), (a1)))

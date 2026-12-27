@@ -1,43 +1,43 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1026dae6.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1026dae6 */
+#define XI_TYPED
 #include "nt_thread_close_1026dae6.h"
 #include "perror_fragment_10316dab.h"
 
-void nt_thread_close(unsigned char *self, uint32_t arg1, uint32_t in_ebp, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
+void nt_thread_close(void *self, struct o_1026dae6_1 *arg1, uint32_t in_ebp, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_af, uintptr_t *out_cf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_of, uintptr_t *out_pf, uintptr_t *out_sf, uintptr_t *out_zf)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x10u;
-uint32_t eax;
-    uint32_t ecx;
+    uint32_t l_10;
+    uintptr_t l_c;
+    uint32_t l_8;
+    uint32_t l_4;
+    uint32_t eax;
+    uintptr_t ecx;
     uint32_t edx;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;
     uint32_t t12;
-    uint32_t t2;
+    uintptr_t t2;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
     uint32_t t7;
-    uint32_t t8;
+    uintptr_t t8;
     uint32_t t9;
-;
-    xi_st32(pnx_sp0 + (-4), (uint32_t)(in_ebp));
-    xi_st32(pnx_sp0 + (-8), (uint32_t)(in_esi));
-    if (arg1 != 0u)
+    l_4 = in_ebp;
+    l_8 = in_esi;
+    if (arg1 != 0)
     {
-        if (xi_ld32(XI_PTR(unsigned char *, arg1) + (16)) == 0u)
+        if (arg1->f_10 == 0u)
         {
-            xi_st32(pnx_sp0 + (-12), (uint32_t)(0u));
-            t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (24));
-            xi_st32(pnx_sp0 + (-16), (uint32_t)(t1));
-            *out_eax = arg1;
+            l_c = 0u;
+            t1 = arg1->f_18;
+            l_10 = t1;
+            *out_eax = (uintptr_t)arg1;
             *out_edx = t1;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x14u);
-            t2 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x103291c8u))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(t1), 0u);
-            t3 = (*out_ecx);
-            t4 = (*out_edx);
+            t2 = XI_CALL((uintptr_t)g_103291c8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)arg1, (uintptr_t)t1, (uintptr_t)0u);
+            t3 = (uint32_t)(*out_ecx);
+            t4 = (uint32_t)(*out_edx);
             *out_cf = 0u;
             *out_pf = PARITY(0u);
             *out_af = 0u;
@@ -47,8 +47,8 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x14u);
             *out_ecx = t3;
             *out_edx = t4;
             t5 = (perror_fragment(0u), 0u);
-            t6 = (*out_ecx);
-            t7 = (*out_edx);
+            t6 = (uint32_t)(*out_ecx);
+            t7 = (uint32_t)(*out_edx);
             if (t5 != 0u)
             {
                 ecx = t6;
@@ -60,13 +60,12 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x14u);
                 eax = t5;
                 ecx = t6;
                 edx = t7;
-                xi_st32(pnx_sp0 + (-12), (uint32_t)(0x103b0ff8u));
+                l_c = (uintptr_t)(&g_103b0ff8);
                 *out_eax = eax;
                 *out_edx = edx;
-                pnx_esp = pnx_sp0_src - 0x8u;
-                t8 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x103291f0u))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 0x103b0ff8u);
-                t9 = (*out_ecx);
-                t10 = (*out_edx);
+                t8 = XI_CALL((uintptr_t)g_103291f0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((uint32_t)ecx), (uintptr_t)(&g_103b0ff8));
+                t9 = (uint32_t)(*out_ecx);
+                t10 = (uint32_t)(*out_edx);
                 *out_cf = 0u;
                 *out_pf = PARITY(0u);
                 *out_af = 0u;
@@ -76,8 +75,8 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x14u);
                 *out_ecx = t9;
                 *out_edx = t10;
                 (perror_fragment(0u), 0u);
-                t11 = (*out_ecx);
-                t12 = (*out_edx);
+                t11 = (uint32_t)(*out_ecx);
+                t12 = (uint32_t)(*out_edx);
                 eax = 0u;
                 ecx = t11;
                 edx = t12;
@@ -86,14 +85,14 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x14u);
         else
         {
             eax = 0u;
-    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
+            ecx = (uintptr_t)self;
             edx = in_edx;
         }
     }
     else
     {
         eax = 0u;
-    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
+        ecx = (uintptr_t)self;
         edx = in_edx;
     }
     *out_cf = 0u;
@@ -102,7 +101,9 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x14u);
     *out_zf = 1u;
     *out_sf = 0u;
     *out_of = 0u;
-    pnx_esp = pnx_sp0_src - 0x8u;
     (perror_fragment(0u), 0u);
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define nt_thread_close(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14) nt_thread_close((void *)(uintptr_t)(a0), (struct o_1026dae6_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13), (uintptr_t *)(uintptr_t)(a14))

@@ -1,25 +1,31 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100964a0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100964a0 */
+#define XI_TYPED
 #include "battle_message_dispatch_by_kind_100964a0.h"
 
-uint32_t battle_message_dispatch_by_kind(uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uintptr_t battle_message_dispatch_by_kind(uint32_t arg1, uintptr_t arg2, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t t1;
-    uint32_t t2;
-    if (xi_ld32(XI_PTR(unsigned char *, 0x1032d600u + arg1 * 4u)) == 0u) goto L_100964bf;
-    eax = xi_ld32(XI_PTR(unsigned char *, 0x1032d600u + arg1 * 4u));
-    if ((int32_t)arg1 >= 11) goto L_100964bf;
+    uint32_t eax;
+    uintptr_t t1;
+    uintptr_t t2;
+    if (g_1032d600[(int32_t)arg1] == 0u)
+    {
+        goto L_100964bf;
+    }
+    eax = g_1032d600[(int32_t)arg1];
+    if (((int32_t)arg1) >= 11)
+    {
+        goto L_100964bf;
+    }
     *out_eax = eax;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(eax), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(arg2));
+    t1 = XI_CALL((uintptr_t)eax, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)arg2, (uintptr_t)arg2);
     t2 = (*out_edx);
     *out_edx = t2;
     return t1;
-L_100964bf: ;
+L_100964bf:;
     return 0u;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define battle_message_dispatch_by_kind(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)battle_message_dispatch_by_kind((a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

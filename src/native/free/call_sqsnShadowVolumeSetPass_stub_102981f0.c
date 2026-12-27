@@ -1,18 +1,21 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102981f0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102981f0 */
+#define XI_TYPED
 #include "call_sqsnShadowVolumeSetPass_stub_102981f0.h"
+
+/* not converted yet: sqsnShadowVolumeSetPass */
+#ifdef XI_JUDGE32
 #include "sqsnShadowVolumeSetPass_10297ce0.h"
-
-void call_sqsnShadowVolumeSetPass_stub(uint32_t param_1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edx)
+#define sqsnShadowVolumeSetPass(a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11) (sqsnShadowVolumeSetPass)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11))
+#else
+extern void sqsnShadowVolumeSetPass(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+void call_sqsnShadowVolumeSetPass_stub(uintptr_t param_1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_esi, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    (sqsnShadowVolumeSetPass(0u, XI_CAST(unsigned char *, 0u), param_1, 2u, in_ebx, in_edi, (*out_edx), in_esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
-      return;
-/* COW_LIFTED END */
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    (sqsnShadowVolumeSetPass(0x0u, 0u, param_1, 2u, in_ebx, in_edi, (uint32_t)(*out_edx), in_esi, &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define call_sqsnShadowVolumeSetPass_stub(a0, a1, a2, a3, a4, a5, a6) call_sqsnShadowVolumeSetPass_stub((uintptr_t)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6))

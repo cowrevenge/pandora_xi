@@ -1,28 +1,28 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100882d0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100882d0 */
+#define XI_TYPED
 #include "AtelIdle_send_player_action_100882d0.h"
 #include "menu_fulllog_fn_101cc4f0_101cc4f0.h"
 #include "send_0x01A_action_wrapper_100780a0.h"
 
-void AtelIdle_send_player_action(uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+void AtelIdle_send_player_action(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    if ((XI_GLOBAL(uint32_t, 0x1047d6a0u)) == '\0') {
-        iVar1 = menu_fulllog_fn_101cc4f0();
-        if ((iVar1 != 0) && ((xi_ld32(XI_PTR(unsigned char *, iVar1) + (288)) >> 9 & 1) != 0)) {
-          iVar1 = (send_0x01A_action_wrapper(xi_ld32(XI_PTR(unsigned char *, iVar1) + (116)), xi_ld32(XI_PTR(unsigned char *, iVar1) + (120)), 0x14, 0, 0, (pnx_esp - 0x18u), &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
-          if (iVar1 == 0) {
-            XI_GLOBAL(uint32_t, 0x1047d6a0u) = (uint32_t)('\x01');
-;
-          }
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t iVar1;
+    if (g_1047d6a0.f_0_4 == '\0')
+    {
+        iVar1 = (uintptr_t)((struct o_100882d0_v0 *)menu_fulllog_fn_101cc4f0());
+        if ((((struct o_100882d0_v0 *)iVar1) != 0) && (((((struct o_100882d0_v0 *)iVar1)->f_120 >> 9) & 1) != 0))
+        {
+            iVar1 = (send_0x01A_action_wrapper(((struct o_100882d0_v0 *)iVar1)->f_74, ((struct o_100882d0_v0 *)iVar1)->f_78, 0x14, 0, 0, &pnx_callee_eax, &pnx_callee_ecx, out_edx), (uint32_t)pnx_callee_eax);
+            if (((uint32_t)iVar1) == 0)
+            {
+                g_1047d6a0.f_0_4 = '\x01';
+            }
         }
-      }
-      return;
-/* COW_LIFTED END */
+    }
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define AtelIdle_send_player_action(a0, a1, a2, a3) AtelIdle_send_player_action((a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

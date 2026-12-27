@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "KaMenuMagicSortSubA_return_constant_101dfe10.h"
 
-void KaMenuMagicSortSubA_return_constant(struct o_1037f1d4 **out_eax)
+void KaMenuMagicSortSubA_return_constant(uintptr_t *out_eax)
 {
-    *out_eax = &g_1037f1d4;
+    *out_eax = (uintptr_t)(&g_1037f1d4);
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define KaMenuMagicSortSubA_return_constant(a0) KaMenuMagicSortSubA_return_constant((struct o_1037f1d4 **)(uintptr_t)(a0))
+#define KaMenuMagicSortSubA_return_constant(a0) KaMenuMagicSortSubA_return_constant((uintptr_t *)(uintptr_t)(a0))

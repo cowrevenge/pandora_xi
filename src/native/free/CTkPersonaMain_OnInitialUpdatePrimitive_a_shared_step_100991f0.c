@@ -1,15 +1,17 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100991f0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100991f0 */
+#define XI_TYPED
 #include "CTkPersonaMain_OnInitialUpdatePrimitive_a_shared_step_100991f0.h"
 
-uint32_t CTkPersonaMain_OnInitialUpdatePrimitive_a_shared_step()
+uintptr_t CTkPersonaMain_OnInitialUpdatePrimitive_a_shared_step(void)
 {
-const uint32_t bit = (XI_GLOBAL(uint8_t, 0x10485824u)) & 4u;
+    uint32_t bit = g_10485824.f_0_1 & 4u;
     if (bit == 0u)
     {
         return 0u;
     }
-
-    return (uint32_t)0x10485830u;
+    return (uintptr_t)(&g_10485830);
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkPersonaMain_OnInitialUpdatePrimitive_a_shared_step() ((uint32_t)(uintptr_t)CTkPersonaMain_OnInitialUpdatePrimitive_a_shared_step())

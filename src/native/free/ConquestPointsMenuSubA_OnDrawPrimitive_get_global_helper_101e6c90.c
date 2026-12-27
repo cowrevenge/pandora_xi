@@ -2,8 +2,11 @@
 #define XI_TYPED
 #include "ConquestPointsMenuSubA_OnDrawPrimitive_get_global_helper_101e6c90.h"
 
-void ConquestPointsMenuSubA_OnDrawPrimitive_get_global_helper(uint32_t *out_eax)
+void ConquestPointsMenuSubA_OnDrawPrimitive_get_global_helper(uintptr_t *out_eax)
 {
     *out_eax = g_10663560;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define ConquestPointsMenuSubA_OnDrawPrimitive_get_global_helper(a0) ConquestPointsMenuSubA_OnDrawPrimitive_get_global_helper((uintptr_t *)(uintptr_t)(a0))

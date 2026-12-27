@@ -1,29 +1,33 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101f4270.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101f4270 */
+#define XI_TYPED
 #include "MogLayout1Menu_item_is_placeable_furniture_101f4270.h"
-#include "YkMyroom_fn_100f1080_100f1080.h"
 #include "myroom_has_no_located_furniture_101cc1c0.h"
 
-uint32_t MogLayout1Menu_item_is_placeable_furniture(uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: YkMyroom_fn_100f1080 */
+#ifdef XI_JUDGE32
+#include "YkMyroom_fn_100f1080_100f1080.h"
+#define YkMyroom_fn_100f1080(a0) (YkMyroom_fn_100f1080)((uint32_t *)(uintptr_t)(a0))
+#else
+extern void YkMyroom_fn_100f1080(uintptr_t *);
+#endif
+uint32_t MogLayout1Menu_item_is_placeable_furniture(struct o_101f2da0_2 *arg1, struct o_101e2a40_1 *arg2, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
+    uint32_t eax;
+    uintptr_t ecx;
     uint32_t edx;
     uint32_t t1;
-    uint32_t t2;
+    uintptr_t t2;
     uint32_t t3;
     uint32_t t4;
-    if (xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg2) + (5300))) + (0)) == 0xau)
+    if ((*arg2->f_14b4) == 0xau)
     {
-        eax = xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg2) + (5300))) + (0)) - 0xau;
-        ecx = xi_ld32(XI_PTR(unsigned char *, arg2) + (5300));
+        eax = (*arg2->f_14b4) - 0xau;
+        ecx = (uintptr_t)arg2->f_14b4;
         edx = in_edx;
         goto L_101f42a4;
     }
-    eax = xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg2) + (5300))) + (0)) - 0xau;
-    ecx = xi_ld32(XI_PTR(unsigned char *, arg2) + (5300));
+    eax = (*arg2->f_14b4) - 0xau;
+    ecx = (uintptr_t)arg2->f_14b4;
     if (eax == 2u)
     {
         eax = eax - 2u;
@@ -37,15 +41,14 @@ uint32_t eax;
         goto L_101f42a4;
     }
     return 0u;
-L_101f4295: ;
+L_101f4295:;
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (myroom_has_no_located_furniture(out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t1 = (myroom_has_no_located_furniture(out_eax, out_ecx, out_edx), (uint32_t)(*out_eax));
     t2 = (*out_ecx);
-    t3 = (*out_edx);
-    if ((uint8_t)t1 != 0u)
+    t3 = (uint32_t)(*out_edx);
+    if (((uint8_t)t1) != 0u)
     {
         eax = t1;
         ecx = t2;
@@ -55,15 +58,20 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     edx = t3;
     *out_edx = edx;
     return 0u;
-L_101f42a4: ;
-    if ((xi_ld8(XI_PTR(unsigned char *, arg1) + (17)) & 0x40u) == 0u) goto L_101f42cf;
+L_101f42a4:;
+    if ((arg1->f_11 & 0x40u) == 0u)
+    {
+        goto L_101f42cf;
+    }
     *out_eax = eax;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    t4 = (YkMyroom_fn_100f1080(out_eax), (*out_eax));
+    t4 = (YkMyroom_fn_100f1080(out_eax), (uint32_t)(*out_eax));
     *out_edx = t4;
-    return (-((xi_ld8(XI_PTR(unsigned char *, arg1) + (17)) & 3u) != t4) & 0x7faf6fb0u) - 0x7faf6fb0u;
-L_101f42cf: ;
+    return ((-((arg1->f_11 & 3u) != t4)) & 0x7faf6fb0u) - 0x7faf6fb0u;
+L_101f42cf:;
     *out_edx = edx;
     return 0x80808080u;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define MogLayout1Menu_item_is_placeable_furniture(a0, a1, a2, a3, a4, a5, a6) MogLayout1Menu_item_is_placeable_furniture((struct o_101f2da0_2 *)(uintptr_t)(a0), (struct o_101e2a40_1 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))

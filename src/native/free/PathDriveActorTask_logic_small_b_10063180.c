@@ -1,31 +1,30 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10063180.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10063180 */
+#define XI_TYPED
 #include "PathDriveActorTask_logic_small_b_10063180.h"
 #include "YmFreeMem_prefixed_10028700.h"
 
-void PathDriveActorTask_logic_small_b(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+void PathDriveActorTask_logic_small_b(struct o_10019210_0 *self, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uintptr_t eax;
     uint32_t t1;
-    uint32_t t2;
+    uintptr_t t2;
     uint32_t t3;
-    uint32_t t4;
-    t1 = xi_ld32(self + (4));
-    xi_st32(self + (0), (uint32_t)(0x1032c080u));
+    uintptr_t t4;
+    t1 = self->f_4;
+    self->f_0 = (uintptr_t)c_1032c080;
     if (t1 != 0u)
     {
         eax = t1;
-        *out_ecx = (uint32_t)(uintptr_t)(self);
+        *out_ecx = (uintptr_t)self;
         *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        (YmFreeMem_prefixed(XI_CAST(unsigned char *, (*out_ecx)), eax, (pnx_esp - 0x8u), eax), 0u);
-        t2 = (*out_ecx);
-        t3 = (*out_edx);
-        t4 = xi_ld32(self + (8));
-        pnx_esp = pnx_sp0_src - 0x4u;
-        (YmFreeMem_prefixed(XI_CAST(unsigned char *, (*out_ecx)), t4, (pnx_esp - 0x8u), t4), 0u);
+        (YmFreeMem_prefixed((void *)((struct o_10019210_0 *)(*out_ecx)), eax, eax), 0u);
+        t2 = (uintptr_t)((struct o_10019210_0 *)(*out_ecx));
+        t3 = (uint32_t)(*out_edx);
+        t4 = self->f_8;
+        (YmFreeMem_prefixed((void *)((struct o_10019210_0 *)(*out_ecx)), t4, t4), 0u);
     }
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define PathDriveActorTask_logic_small_b(a0, a1, a2, a3, a4) PathDriveActorTask_logic_small_b((struct o_10019210_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

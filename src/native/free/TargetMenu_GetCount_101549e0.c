@@ -2,8 +2,11 @@
 #define XI_TYPED
 #include "TargetMenu_GetCount_101549e0.h"
 
-void TargetMenu_GetCount(uint32_t *param_1, uint32_t *out_eax)
+void TargetMenu_GetCount(struct o_101549e0_0 *param_1, uintptr_t *out_eax)
 {
-    *out_eax = *param_1;
+    *out_eax = param_1->f_0;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define TargetMenu_GetCount(a0, a1) TargetMenu_GetCount((struct o_101549e0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

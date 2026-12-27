@@ -1,42 +1,52 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101a8150.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101a8150 */
+#define XI_TYPED
 #include "system_message_show_formatted_wrapper_101a8150.h"
-#include "system_message_show_formatted_100a1ab0.h"
 
-void system_message_show_formatted_wrapper(uint32_t arg1, uint32_t in_df, uint32_t in_eax, uint32_t in_ebp, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+/* not converted yet: system_message_show_formatted */
+#ifdef XI_JUDGE32
+#include "system_message_show_formatted_100a1ab0.h"
+#define system_message_show_formatted(a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13, a14, a15) ((uintptr_t)(uint32_t)(system_message_show_formatted)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15)))
+#else
+extern uintptr_t system_message_show_formatted(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+void system_message_show_formatted_wrapper(uint32_t arg1, uintptr_t in_df, uint32_t in_eax, uintptr_t in_ebp, uint32_t in_edi, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ebp = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x5cu;
-uint32_t eax;
+    uintptr_t l_5c;
+    uint32_t l_58;
+    struct o_101a8150_v19 l_54;
+    uintptr_t pnx_callee_ebp = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t eax;
     uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
-;
-    if ((uint16_t)arg1 == 0u)
+    uintptr_t edi;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t2;
+    if (((uint16_t)arg1) == 0u)
     {
         eax = in_eax;
         edx = arg1;
     }
     else
     {
-        xi_st32(pnx_sp0 + (-88), (uint32_t)(in_edi));
-        edi = (uint32_t)(pnx_sp0_src + (uint32_t)(-84));
+        l_58 = in_edi;
+        edi = (uintptr_t)(&l_54);
         eax = 0u;
         ecx = 0x15u;
-        while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)((uint32_t)eax)); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
-        xi_st32(pnx_sp0 + (-92), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-84))));
-        xi_st16(pnx_sp0 + (-76), (uint16_t)(0x126u));
-        xi_st32(pnx_sp0 + (-72), (uint32_t)((uint16_t)arg1));
-        *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-84));
+        while (ecx)
+        {
+            *((uintptr_t *)edi) = eax;
+            edi = (uint32_t)edi + (in_df ? (-4) : 4u);
+            ecx--;
+        }
+        l_5c = (uintptr_t)(&l_54);
+        *((uint16_t *)&l_54.p_8) = (uint16_t)0x126u;
+        *(&l_54.f_c) = (uint32_t)((uint16_t)arg1);
+        *out_eax = (uintptr_t)(&l_54);
         *out_edx = (uint16_t)arg1;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x60u);
-        t1 = system_message_show_formatted(0u, (uint32_t)(pnx_sp0_src + (uint32_t)(-84)), in_df, in_ebp, edi, edx, in_esi, edi, in_esi, (pnx_esp - 0x8u), out_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+        t1 = system_message_show_formatted(0x0u, (uintptr_t)(&l_54), in_df, in_ebp, edi, edx, in_esi, edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
         t2 = (*out_edx);
         eax = t1;
         edx = t2;
@@ -44,3 +54,6 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x60u);
     *out_edx = edx;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define system_message_show_formatted_wrapper(a0, a1, a2, a3, a4, a5, a6, a7, a8) system_message_show_formatted_wrapper((a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))

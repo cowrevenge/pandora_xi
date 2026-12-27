@@ -1,18 +1,18 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10084b00.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10084b00 */
+#define XI_TYPED
 #include "XiActor_XiActor_get_speed_base_byte_10084b00.h"
 
-uint32_t XiActor_XiActor_get_speed_base_byte(struct XiActor *self, uint32_t eax)
+uint32_t XiActor_XiActor_get_speed_base_byte(struct o_10084b00_0 *self, uint32_t eax)
 {
-    uint32_t ptr = 0u;
-ptr = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((self->atel_work)));
-    if (ptr == 0u)
+    uintptr_t ptr = 0u;
+    ptr = self->f_70;
+    if (ptr == 0)
     {
-        /* eax was loaded as 0, then xor al, al leaves eax == 0 */
         return 0u;
     }
-
-    /* mov al, byte ptr [eax + 0x1bd] preserves eax[31:8] */
-    return (ptr & 0xFFFFFF00u) | (uint32_t)xi_ld8(XI_PTR(unsigned char *, ptr) + (445));
+    return ((uint32_t)ptr & 0xFFFFFF00u) | ((uint32_t)((struct o_10084b00_v0 *)ptr)->f_1bd);
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiActor_XiActor_get_speed_base_byte(a0, a1) XiActor_XiActor_get_speed_base_byte((struct o_10084b00_0 *)(uintptr_t)(a0), (a1))

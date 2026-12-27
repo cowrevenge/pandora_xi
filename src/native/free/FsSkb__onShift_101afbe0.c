@@ -5,7 +5,7 @@
 uint32_t FsSkb__onShift(struct o_101afbe0_0 *self, uint32_t arg1, uint32_t in_eax)
 {
     uint32_t eax;
-    struct o_101afbe0_esi *esi;
+    struct o_101afbe0_v3 *esi;
     if (self->f_1c == 0)
     {
         eax = in_eax;

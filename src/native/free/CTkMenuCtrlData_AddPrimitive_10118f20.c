@@ -4,7 +4,7 @@
 
 void CTkMenuCtrlData_AddPrimitive(struct o_10118f20_0 *param_1)
 {
-    param_1->f_c->f_8 = param_1;
+    param_1->f_c->f_8 = (uintptr_t)param_1;
     return;
 }
 

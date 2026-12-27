@@ -1,17 +1,17 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10116d10.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10116d10 */
+#define XI_TYPED
 #include "rand_thunk_a_wrapper_10116d10.h"
 
-uint32_t rand_thunk_a_wrapper(uint32_t param, uint32_t eax, uint32_t edx, uint32_t in_eax)
+uint32_t rand_thunk_a_wrapper(struct o_10116d10_0 *param, uint32_t eax, uint32_t edx, uint32_t in_eax)
 {
-if (xi_ld8(XI_PTR(unsigned char *, param) + (308)) & 1u)
+    if (param->f_134 & 1u)
     {
-        /* Original: xor eax, eax; ret.  edx is untouched. */
         return 0u;
     }
-
-    /* Original: jmp 0x100d7e80 (tail call).  Preserve the target's eax/edx. */
-    (void)pnx_gcall(0x100d7e80u, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(param));
+    (void)XI_CALL((uintptr_t)c_100d7e80, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)param);
     return in_eax;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define rand_thunk_a_wrapper(a0, a1, a2, a3) rand_thunk_a_wrapper((struct o_10116d10_0 *)(uintptr_t)(a0), (a1), (a2), (a3))

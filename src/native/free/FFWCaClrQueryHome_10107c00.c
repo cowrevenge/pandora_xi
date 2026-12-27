@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "FFWCaClrQueryHome_10107c00.h"
 
-void FFWCaClrQueryHome(struct o_10107c00_0 *param_1, uint32_t *out_eax)
+void FFWCaClrQueryHome(struct o_10107c00_0 *param_1, uintptr_t *out_eax)
 {
     if ((param_1->f_0 & 4) == 0)
     {
@@ -16,4 +16,4 @@ void FFWCaClrQueryHome(struct o_10107c00_0 *param_1, uint32_t *out_eax)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FFWCaClrQueryHome(a0, a1) FFWCaClrQueryHome((struct o_10107c00_0 *)(uintptr_t)(a0), (a1))
+#define FFWCaClrQueryHome(a0, a1) FFWCaClrQueryHome((struct o_10107c00_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

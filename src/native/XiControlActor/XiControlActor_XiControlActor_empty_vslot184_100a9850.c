@@ -1,16 +1,24 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100a9850.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100a9850 */
+#define XI_TYPED
 #include "XiControlActor_XiControlActor_empty_vslot184_100a9850.h"
-#include "XiControlActor_XiControlActor_start_magic_resource_read_100a98d0.h"
 
-void XiControlActor_XiControlActor_empty_vslot184(struct XiControlActor *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc)
+/* not converted yet: XiControlActor_XiControlActor_start_magic_resource_read */
+#ifdef XI_JUDGE32
+#include "XiControlActor_XiControlActor_start_magic_resource_read_100a98d0.h"
+#define XiControlActor_XiControlActor_start_magic_resource_read(a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, ...) (XiControlActor_XiControlActor_start_magic_resource_read)((struct XiControlActor *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11))
+#else
+extern void XiControlActor_XiControlActor_start_magic_resource_read(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, ...);
+#endif
+void XiControlActor_XiControlActor_empty_vslot184(void *self, uint32_t in_edx, uintptr_t arg_0x4, uintptr_t arg_0x8, uint32_t arg_0xc)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t t1;
-    t1 = arg_0x4 + 0x1071bu;
-    arg_0x4 = (uint32_t)(t1);
-    XiControlActor_XiControlActor_start_magic_resource_read(XI_PTRP(struct XiControlActor *, self), arg_0x4, arg_0x8, arg_0xc, 0u, 0u, 0u, in_edx, 0u, pnx_esp, &pnx_callee_eax, &pnx_callee_edx); return;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_edx = 0u;
+    uint32_t t1;
+    t1 = ((uint32_t)arg_0x4) + 0x1071bu;
+    arg_0x4 = t1;
+    XiControlActor_XiControlActor_start_magic_resource_read((uintptr_t)self, arg_0x4, arg_0x8, arg_0xc, 0u, 0u, 0u, in_edx, 0u, &pnx_callee_eax, &pnx_callee_edx, arg_0x4, arg_0x8, arg_0xc);
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiControlActor_XiControlActor_empty_vslot184(a0, a1, a2, a3, a4, a5) XiControlActor_XiControlActor_empty_vslot184((void *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5))

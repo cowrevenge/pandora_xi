@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void FFwFont_bit_math_small(uintptr_t arg1, uintptr_t arg2);
+void FFwFont_bit_math_small(struct o_10134ec0_0 *arg1, struct o_10134ec0_0 *arg2);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define FFwFont_bit_math_small(a0, a1) FFwFont_bit_math_small((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1))
+#define FFwFont_bit_math_small(a0, a1) FFwFont_bit_math_small((struct o_10134ec0_0 *)(uintptr_t)(a0), (struct o_10134ec0_0 *)(uintptr_t)(a1))
 #endif

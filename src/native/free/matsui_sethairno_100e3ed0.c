@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "matsui_sethairno_100e3ed0.h"
 
-void matsui_sethairno(struct o_100db8f0_0 *param_1, uint32_t param_2)
+void matsui_sethairno(struct o_100e3ed0_0 *param_1, uintptr_t param_2)
 {
     param_1->f_8 = (uint8_t)param_2;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define matsui_sethairno(a0, a1) matsui_sethairno((struct o_100db8f0_0 *)(uintptr_t)(a0), (a1))
+#define matsui_sethairno(a0, a1) matsui_sethairno((struct o_100e3ed0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1))

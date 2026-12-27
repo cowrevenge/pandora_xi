@@ -1,15 +1,17 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1031770d.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1031770d */
+#define XI_TYPED
 #include "fn_1031770d_1031770d.h"
 #include "fn_10317712_10317712.h"
 
-uint32_t fn_1031770d(uint32_t in_ebp, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_esi)
+uint32_t fn_1031770d(struct o_10009710_1 *in_ebp, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_esi)
 {
-    uint32_t pnx_callee_edx = 0u;
-*out_ebx = 0;
-    *out_esi = xi_ld32(XI_PTR(unsigned char *, in_ebp) + (12));
-    /* Tail call to 0x10317712 */
+    uintptr_t pnx_callee_edx = 0u;
+    *out_ebx = 0;
+    *out_esi = in_ebp->f_c;
     *out_eax = (fn_10317712(0u, (*out_eax), &pnx_callee_edx), 0u);
-    return (*out_eax);
+    return (uint32_t)(*out_eax);
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define fn_1031770d(a0, a1, a2, a3) fn_1031770d((struct o_10009710_1 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

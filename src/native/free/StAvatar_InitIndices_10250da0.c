@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "StAvatar_InitIndices_10250da0.h"
 
-uint32_t StAvatar_InitIndices(struct o_10250da0_0 *arg1)
+uint32_t StAvatar_InitIndices(struct o_1022ed30_0 *arg1)
 {
     if (arg1 != 0)
     {
@@ -22,4 +22,4 @@ L_10250dae:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define StAvatar_InitIndices(a0) StAvatar_InitIndices((struct o_10250da0_0 *)(uintptr_t)(a0))
+#define StAvatar_InitIndices(a0) StAvatar_InitIndices((struct o_1022ed30_0 *)(uintptr_t)(a0))

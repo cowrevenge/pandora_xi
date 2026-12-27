@@ -1,13 +1,14 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1031201e.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1031201e */
+#define XI_TYPED
 #include "fn_1031201e_1031201e.h"
 #include "free_fsopen_10311fed_10311fed.h"
 
-void fn_1031201e(uint32_t param_1, uint32_t param_2, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void fn_1031201e(uintptr_t param_1, uintptr_t param_2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-*out_eax = free_fsopen_10311fed(XI_CAST(unsigned char *, (*out_ecx)), param_1, param_2, 0x40, (*out_eax), 0u, 0u, 0u, (*out_edx), 0u, 0u, (pnx_esp - 0x10u), &pnx_callee_ecx, out_edx);
-return;
-/* COW_LIFTED END */
+    uintptr_t pnx_callee_ecx = 0u;
+    *out_eax = free_fsopen_10311fed((void *)(*out_ecx), param_1, param_2, 0x40, (*out_eax), 0u, 0u, 0u, (*out_edx), 0u, 0u, &pnx_callee_ecx, out_edx);
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define fn_1031201e(a0, a1, a2, a3, a4, a5) fn_1031201e((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

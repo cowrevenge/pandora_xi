@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CTkMenuData_Store_inner_step_1011b670.h"
 
-void CTkMenuData_Store_inner_step(struct o_1011b670_0 *param_1)
+void CTkMenuData_Store_inner_step(struct o_100fca00_0 *param_1)
 {
     param_1->f_0 = 0;
     param_1->f_4 = 0;
@@ -13,4 +13,4 @@ void CTkMenuData_Store_inner_step(struct o_1011b670_0 *param_1)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkMenuData_Store_inner_step(a0) CTkMenuData_Store_inner_step((struct o_1011b670_0 *)(uintptr_t)(a0))
+#define CTkMenuData_Store_inner_step(a0) CTkMenuData_Store_inner_step((struct o_100fca00_0 *)(uintptr_t)(a0))

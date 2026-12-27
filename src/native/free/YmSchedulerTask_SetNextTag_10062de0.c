@@ -6,7 +6,7 @@ void YmSchedulerTask_SetNextTag(struct o_10062de0_0 *self, uint8_t *arg1, double
 {
     double d1;
     double d2;
-    self->f_88 = arg1;
+    self->f_88 = (uintptr_t)arg1;
     if (arg1 != 0)
     {
         if ((*arg1) == 0u)

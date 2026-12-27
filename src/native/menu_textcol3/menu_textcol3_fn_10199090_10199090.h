@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void menu_textcol3_fn_10199090(struct o_10199090_0 *param_1, uint32_t *out_eax);
+void menu_textcol3_fn_10199090(struct o_10199090_0 *param_1, uintptr_t *out_eax);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define menu_textcol3_fn_10199090(a0, a1) menu_textcol3_fn_10199090((struct o_10199090_0 *)(uintptr_t)(a0), (a1))
+#define menu_textcol3_fn_10199090(a0, a1) menu_textcol3_fn_10199090((struct o_10199090_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
 #endif

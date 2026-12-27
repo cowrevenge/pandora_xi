@@ -1,32 +1,70 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10085490.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10085490 */
+#define XI_TYPED
 #include "CXiActor_IsInModelSlotTable_10085490.h"
 
-uint32_t CXiActor_IsInModelSlotTable(unsigned char *self)
+uint32_t CXiActor_IsInModelSlotTable(struct o_10085490_0 *self)
 {
-uint32_t eax;
-
-    if (xi_ld32(self + (112)) == 0u)
+    uintptr_t eax;
+    if (self->f_70 == 0)
     {
-        eax = xi_ld32(self + (112));
+        eax = self->f_70;
         goto L_100854fa;
     }
-    eax = xi_ld32(self + (112));
-    if (xi_ld32(XI_PTR(unsigned char *, eax) + (164)) == (uint32_t)(uintptr_t)(self)) goto L_100854f7;
-    if (xi_ld32(XI_PTR(unsigned char *, eax) + (168)) == (uint32_t)(uintptr_t)(self)) goto L_100854f7;
-    if (xi_ld32(XI_PTR(unsigned char *, eax) + (172)) == (uint32_t)(uintptr_t)(self)) goto L_100854f7;
-    if (xi_ld32(XI_PTR(unsigned char *, eax) + (176)) == (uint32_t)(uintptr_t)(self)) goto L_100854f7;
-    if (xi_ld32(XI_PTR(unsigned char *, eax) + (180)) == (uint32_t)(uintptr_t)(self)) goto L_100854f7;
-    if (xi_ld32(XI_PTR(unsigned char *, eax) + (184)) == (uint32_t)(uintptr_t)(self)) goto L_100854f7;
-    if (xi_ld32(XI_PTR(unsigned char *, eax) + (188)) == (uint32_t)(uintptr_t)(self)) goto L_100854f7;
-    if (xi_ld32(XI_PTR(unsigned char *, eax) + (192)) == (uint32_t)(uintptr_t)(self)) goto L_100854f7;
-    if (xi_ld32(XI_PTR(unsigned char *, eax) + (196)) == (uint32_t)(uintptr_t)(self)) goto L_100854f7;
-    if (xi_ld32(XI_PTR(unsigned char *, eax) + (200)) == (uint32_t)(uintptr_t)(self)) goto L_100854f7;
-    if (xi_ld32(XI_PTR(unsigned char *, eax) + (204)) == (uint32_t)(uintptr_t)(self)) goto L_100854f7;
-    if (xi_ld32(XI_PTR(unsigned char *, eax) + (208)) != (uint32_t)(uintptr_t)(self)) goto L_100854fa;
-L_100854f7: ;
-    return (eax & 0xffffff00u) | 1u;
-L_100854fa: ;
-    return eax & 0xffffff00u;
-    return eax;
+    eax = self->f_70;
+    if (((struct o_10085490_v0 *)eax)->f_a4 == (uintptr_t)self)
+    {
+        goto L_100854f7;
+    }
+    if (((struct o_10085490_v0 *)eax)->f_a8 == (uintptr_t)self)
+    {
+        goto L_100854f7;
+    }
+    if (((struct o_10085490_v0 *)eax)->f_ac == (uintptr_t)self)
+    {
+        goto L_100854f7;
+    }
+    if (((struct o_10085490_v0 *)eax)->f_b0 == (uintptr_t)self)
+    {
+        goto L_100854f7;
+    }
+    if (((struct o_10085490_v0 *)eax)->f_b4 == (uintptr_t)self)
+    {
+        goto L_100854f7;
+    }
+    if (((struct o_10085490_v0 *)eax)->f_b8 == (uintptr_t)self)
+    {
+        goto L_100854f7;
+    }
+    if (((struct o_10085490_v0 *)eax)->f_bc == (uintptr_t)self)
+    {
+        goto L_100854f7;
+    }
+    if (((struct o_10085490_v0 *)eax)->f_c0 == (uintptr_t)self)
+    {
+        goto L_100854f7;
+    }
+    if (((struct o_10085490_v0 *)eax)->f_c4 == (uintptr_t)self)
+    {
+        goto L_100854f7;
+    }
+    if (((struct o_10085490_v0 *)eax)->f_c8 == (uintptr_t)self)
+    {
+        goto L_100854f7;
+    }
+    if (((struct o_10085490_v0 *)eax)->f_cc == (uintptr_t)self)
+    {
+        goto L_100854f7;
+    }
+    if (((struct o_10085490_v0 *)eax)->f_d0 != (uintptr_t)self)
+    {
+        goto L_100854fa;
+    }
+L_100854f7:;
+    return ((uint32_t)eax & 0xffffff00u) | 1u;
+L_100854fa:;
+    return (uint32_t)eax & 0xffffff00u;
+    return (uint32_t)eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CXiActor_IsInModelSlotTable(a0) CXiActor_IsInModelSlotTable((struct o_10085490_0 *)(uintptr_t)(a0))

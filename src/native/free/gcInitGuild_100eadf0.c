@@ -1,42 +1,50 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100eadf0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100eadf0 */
+#define XI_TYPED
 #include "gcInitGuild_100eadf0.h"
-#include "RecvPacketControl_100fc370.h"
 
-uint32_t gcInitGuild(uint32_t in_df, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: RecvPacketControl */
+#ifdef XI_JUDGE32
+#include "RecvPacketControl_100fc370.h"
+#define RecvPacketControl(a0, a1, a2) ((uintptr_t)(uint32_t)(RecvPacketControl)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2)))
+#else
+extern uintptr_t RecvPacketControl(uintptr_t, uintptr_t, uintptr_t);
+#endif
+uint32_t gcInitGuild(uint32_t in_df, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uint32_t eax;
     uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t10;
+    uintptr_t edi;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t10;
     uint32_t t11;
     uint32_t t12;
-    uint32_t t13;
+    uintptr_t t13;
     uint32_t t14;
     uint32_t t2;
     uint32_t t3;
-    uint32_t t4;
+    uintptr_t t4;
     uint32_t t5;
     uint32_t t6;
-    uint32_t t7;
+    uintptr_t t7;
     uint32_t t8;
     uint32_t t9;
-    t1 = (XI_GLOBAL(uint32_t, 0x104dfd98u));
-    edi = (XI_GLOBAL(uint32_t, 0x104dfd98u)) + 0x19de4u;
+    t1 = g_104dfd98;
+    edi = g_104dfd98 + 0x19de4u;
     eax = 0u;
     ecx = 0x204u;
-    while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)((uint32_t)eax)); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
+    while (ecx)
+    {
+        *((uint32_t *)edi) = eax;
+        edi = (uint32_t)edi + (in_df ? (-4) : 4u);
+        ecx--;
+    }
     *out_ecx = ecx;
     *out_edx = t1;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = RecvPacketControl(0x83u, 0x100eaee0u, eax);
-    t3 = (*out_ecx);
+    t2 = ((uint32_t)RecvPacketControl(0x83u, (uintptr_t)c_100eaee0, eax));
+    t3 = (uint32_t)(*out_ecx);
     t4 = (*out_edx);
-    if ((uint8_t)t2 != 0u)
+    if (((uint8_t)t2) != 0u)
     {
         ecx = t3;
         edx = t4;
@@ -44,14 +52,13 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     }
     eax = t2;
     return eax;
-L_100eae1e: ;
+L_100eae1e:;
     *out_ecx = ecx;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    t5 = RecvPacketControl(0x82u, 0x100eafc0u, eax);
-    t6 = (*out_ecx);
+    t5 = ((uint32_t)RecvPacketControl(0x82u, (uintptr_t)c_100eafc0, eax));
+    t6 = (uint32_t)(*out_ecx);
     t7 = (*out_edx);
-    if ((uint8_t)t5 != 0u)
+    if (((uint8_t)t5) != 0u)
     {
         ecx = t6;
         edx = t7;
@@ -59,14 +66,13 @@ L_100eae1e: ;
     }
     eax = t5;
     return eax;
-L_100eae35: ;
+L_100eae35:;
     *out_ecx = ecx;
     *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t8 = RecvPacketControl(0x85u, 0x100eb040u, eax);
-    t9 = (*out_ecx);
+    t8 = ((uint32_t)RecvPacketControl(0x85u, (uintptr_t)c_100eb040, eax));
+    t9 = (uint32_t)(*out_ecx);
     t10 = (*out_edx);
-    if ((uint8_t)t8 != 0u)
+    if (((uint8_t)t8) != 0u)
     {
         ecx = t9;
         edx = t10;
@@ -74,14 +80,13 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     }
     eax = t8;
     return eax;
-L_100eae4c: ;
+L_100eae4c:;
     *out_ecx = ecx;
     *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t11 = RecvPacketControl(0x84u, 0x100eb060u, eax);
-    t12 = (*out_ecx);
+    t11 = ((uint32_t)RecvPacketControl(0x84u, (uintptr_t)c_100eb060, eax));
+    t12 = (uint32_t)(*out_ecx);
     t13 = (*out_edx);
-    if ((uint8_t)t11 != 0u)
+    if (((uint8_t)t11) != 0u)
     {
         ecx = t12;
         edx = t13;
@@ -89,9 +94,11 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     }
     eax = t11;
     return eax;
-L_100eae63: ;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t14 = RecvPacketControl(0x86u, 0x100eae80u, eax);
-    return (t14 & 0xffffff00u) | (uint8_t)t14 != 0u;
+L_100eae63:;
+    t14 = ((uint32_t)RecvPacketControl(0x86u, (uintptr_t)c_100eae80, eax));
+    return (t14 & 0xffffff00u) | (((uint8_t)t14) != 0u);
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define gcInitGuild(a0, a1, a2, a3) gcInitGuild((a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

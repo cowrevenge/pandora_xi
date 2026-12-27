@@ -1,27 +1,23 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102309b0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102309b0 */
+#define XI_TYPED
 #include "MenuPanelsSubD_do_roe_get_timed_record_id_inner_step_102309b0.h"
 
-uint32_t MenuPanelsSubD_do_roe_get_timed_record_id_inner_step()
+uint32_t MenuPanelsSubD_do_roe_get_timed_record_id_inner_step(void)
 {
-const uint32_t limit = 0x10480558u;
-    uint32_t eax = 0x104804E0u;
-
-    for (;;)
+    uintptr_t limit = (uintptr_t)(&g_10480558);
+    uintptr_t eax = (uintptr_t)(&g_104804e0);
+    for (; ; )
     {
-        if ((xi_ld32(XI_PTR(unsigned char *, eax) + (0)) & 0xFFFu) == 0u)
+        if (((uint32_t)(*((uintptr_t *)eax)) & 0xFFFu) == 0u)
         {
-            return eax & 0xFFFFFF00u;
+            return (uint32_t)eax & 0xFFFFFF00u;
         }
-
-        eax += 4u;
-
-        if ((int32_t)eax >= (int32_t)limit)
+        eax = (uint32_t)eax + (4u);
+        if (((int32_t)eax) >= ((int32_t)limit))
         {
             break;
         }
     }
-
-    return (eax & 0xFFFFFF00u) | 1u;
-    return eax;
+    return ((uint32_t)eax & 0xFFFFFF00u) | 1u;
+    return (uint32_t)eax;
 }

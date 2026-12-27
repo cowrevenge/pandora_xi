@@ -1,13 +1,12 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100a3480.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100a3480 */
+#define XI_TYPED
 #include "XiEvent_CodeRankingBoard_get_global_helper_e_100a3480.h"
 
-void XiEvent_CodeRankingBoard_get_global_helper_e(uint32_t *out_eax)
+void XiEvent_CodeRankingBoard_get_global_helper_e(uintptr_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *out_eax = (uint32_t)((XI_GLOBAL(uint32_t, 0x10480ae0u))); return;
-/* COW_LIFTED END */
+    *out_eax = g_10480ae0;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiEvent_CodeRankingBoard_get_global_helper_e(a0) XiEvent_CodeRankingBoard_get_global_helper_e((uintptr_t *)(uintptr_t)(a0))

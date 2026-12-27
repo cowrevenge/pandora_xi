@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "TextInputFiles_Set_101bc7b0.h"
 
-uint32_t TextInputFiles_Set(struct o_101bc7b0_0 *self, uint32_t arg1, uint32_t arg2, uint32_t arg3)
+uint32_t TextInputFiles_Set(struct o_101bc7b0_0 *self, uintptr_t arg1, uint32_t arg2, uint32_t arg3)
 {
     if (((int32_t)arg2) >= 0)
     {
@@ -23,4 +23,4 @@ L_101bc7bd:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define TextInputFiles_Set(a0, a1, a2, a3) TextInputFiles_Set((struct o_101bc7b0_0 *)(uintptr_t)(a0), (a1), (a2), (a3))
+#define TextInputFiles_Set(a0, a1, a2, a3) TextInputFiles_Set((struct o_101bc7b0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3))

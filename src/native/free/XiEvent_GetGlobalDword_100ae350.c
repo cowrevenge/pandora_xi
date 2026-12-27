@@ -1,9 +1,9 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100ae350.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100ae350 */
+#define XI_TYPED
 #include "XiEvent_GetGlobalDword_100ae350.h"
 
-uint32_t XiEvent_GetGlobalDword()
+uint32_t XiEvent_GetGlobalDword(void)
 {
-return (uint32_t)(int8_t)(XI_GLOBAL(uint8_t, 0x104896e4u));
+    return (uint32_t)((int8_t)g_104896e4);
     return 0u;
 }

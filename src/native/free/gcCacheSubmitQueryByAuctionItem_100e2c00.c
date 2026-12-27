@@ -1,19 +1,26 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e2c00.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100e2c00 */
+#define XI_TYPED
 #include "gcCacheSubmitQueryByAuctionItem_100e2c00.h"
-#include "gcCacheSubmitQueryByAuctionItem2_100e2b60.h"
 
-void gcCacheSubmitQueryByAuctionItem(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: gcCacheSubmitQueryByAuctionItem2 */
+#ifdef XI_JUDGE32
+#include "gcCacheSubmitQueryByAuctionItem2_100e2b60.h"
+#define gcCacheSubmitQueryByAuctionItem2(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a12, a13, a14, a15) ((uintptr_t)(uint32_t)(gcCacheSubmitQueryByAuctionItem2)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15)))
+#else
+extern uintptr_t gcCacheSubmitQueryByAuctionItem2(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+void gcCacheSubmitQueryByAuctionItem(uintptr_t param_1, uintptr_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    uint32_t pnx_callee_esi = 0u;
-*out_eax = param_5;
-*out_ecx = param_4;
-*out_edx = param_3;
-*out_eax = gcCacheSubmitQueryByAuctionItem2(param_1, param_2, param_3, param_4, param_5, 0x14, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x1cu), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
-return;
-/* COW_LIFTED END */
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edx = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    *out_eax = param_5;
+    *out_ecx = param_4;
+    *out_edx = param_3;
+    *out_eax = ((uint32_t)gcCacheSubmitQueryByAuctionItem2(param_1, param_2, param_3, param_4, param_5, 0x14, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi));
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define gcCacheSubmitQueryByAuctionItem(a0, a1, a2, a3, a4, a5, a6, a7, a8) gcCacheSubmitQueryByAuctionItem((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))

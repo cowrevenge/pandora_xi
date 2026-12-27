@@ -1,11 +1,19 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10269c10.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10269c10 */
+#define XI_TYPED
 #include "CBaseList_RemoveHeadI_10269c10.h"
-#include "CBaseList_RemoveI_10269c30.h"
 
-void CBaseList_RemoveHeadI(unsigned char *self, uint32_t pnx_sp0_src)
+/* not converted yet: CBaseList_RemoveI */
+#ifdef XI_JUDGE32
+#include "CBaseList_RemoveI_10269c30.h"
+#define CBaseList_RemoveI(a0, a1) ((uintptr_t)(uint32_t)(CBaseList_RemoveI)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00)))
+#else
+extern uintptr_t CBaseList_RemoveI(uintptr_t, uintptr_t);
+#endif
+void CBaseList_RemoveHeadI(struct o_10269c10_0 *self)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-CBaseList_RemoveI((unsigned char *)(uintptr_t)(uintptr_t)(self), (uint32_t)(uintptr_t)(xi_ld32(self + (0))), (pnx_esp - 0x8u));
+    CBaseList_RemoveI((uintptr_t)self, (uintptr_t)self->f_0);
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CBaseList_RemoveHeadI(a0, a1) CBaseList_RemoveHeadI((struct o_10269c10_0 *)(uintptr_t)(a0))

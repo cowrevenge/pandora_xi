@@ -4,7 +4,7 @@
 
 void CTkMenuMng_CTkMenuMng_IsHideMode(struct o_10160700_0 *param_1, uintptr_t *out_eax)
 {
-    *out_eax = (uint32_t)((uint32_t)((uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (((uint32_t)(param_1->f_b4 == '\x01')) & 0xffu))));
+    *out_eax = (uint32_t)((uint32_t)((uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (((uint32_t)(param_1->f_b4 == '\x01')) & 0xffu))));
     return;
 }
 

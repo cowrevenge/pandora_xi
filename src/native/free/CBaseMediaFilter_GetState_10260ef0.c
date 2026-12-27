@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CBaseMediaFilter_GetState_10260ef0.h"
 
-uint32_t CBaseMediaFilter_GetState(struct o_10260ef0_0 *arg1, uint32_t *arg3, uint32_t *out_edx)
+uint32_t CBaseMediaFilter_GetState(struct o_10019030_0 *arg1, uint32_t *arg3, uintptr_t *out_edx)
 {
     uint32_t t1;
     if (arg3 != 0)
@@ -19,4 +19,4 @@ L_10260f00:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CBaseMediaFilter_GetState(a0, a1, a2) CBaseMediaFilter_GetState((struct o_10260ef0_0 *)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (a2))
+#define CBaseMediaFilter_GetState(a0, a1, a2) CBaseMediaFilter_GetState((struct o_10019030_0 *)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uintptr_t XiTextInputManager_XiTextInputManager_read_members(struct x_XiTextInputManager *self);
+uintptr_t XiTextInputManager_XiTextInputManager_read_members(struct o_101c68e0_0 *self);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define XiTextInputManager_XiTextInputManager_read_members(a0) ((uint32_t)(uintptr_t)XiTextInputManager_XiTextInputManager_read_members((struct x_XiTextInputManager *)(uintptr_t)(a0)))
+#define XiTextInputManager_XiTextInputManager_read_members(a0) ((uint32_t)(uintptr_t)XiTextInputManager_XiTextInputManager_read_members((struct o_101c68e0_0 *)(uintptr_t)(a0)))
 #endif

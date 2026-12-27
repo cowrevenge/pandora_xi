@@ -1,26 +1,24 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1008a890.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1008a890 */
+#define XI_TYPED
 #include "XiAtelBuff_empty_a_wrapper_1008a890.h"
 #include "XiAtelBuff_empty_a_1008a8d0.h"
 
-void XiAtelBuff_empty_a_wrapper(uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax)
+void XiAtelBuff_empty_a_wrapper(struct o_1008a890_0 *arg1, uintptr_t arg2, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_eax)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t edx;
+    uint32_t eax;
+    uintptr_t edx;
     uint32_t t1;
     uint32_t t2;
-    if (xi_ld8(XI_PTR(unsigned char *, arg1) + (3)) == 0u)
+    if (arg1->a_0[3] == 0u)
     {
-        eax = (in_eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg1) + (3));
+        eax = ((uint32_t)in_eax & 0xffffff00u) | arg1->a_0[3];
     }
     else
     {
-        eax = (in_eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg1) + (3));
-        if ((uint8_t)eax == 0x10u)
+        eax = ((uint32_t)in_eax & 0xffffff00u) | arg1->a_0[3];
+        if (((uint8_t)eax) == 0x10u)
         {
-            if (arg2 <= 4u)
+            if ((uint32_t)arg2 <= 4u)
             {
                 eax = 4u;
                 edx = in_edx;
@@ -28,24 +26,26 @@ uint32_t eax;
             }
             eax = 4u;
             edx = in_edx;
-L_1008a8ad: ;
-            t1 = xi_ld8(XI_PTR(unsigned char *, arg1 + eax));
-            xi_st8(XI_PTR(unsigned char *, arg1 + eax), (uint8_t)((uint8_t)(t1 ^ 0x80u)));
-            if (eax + 1u < arg2)
+        L_1008a8ad:;
+            t1 = arg1->a_0[(int32_t)eax];
+            arg1->a_0[(int32_t)eax] = (uint8_t)((uint8_t)(t1 ^ 0x80u));
+            if ((eax + 1u) < (uint32_t)arg2)
             {
                 eax = eax + 1u;
-                edx = (edx & 0xffffff00u) | (t1 ^ 0x80u);
+                edx = ((uint32_t)edx & 0xffffff00u) | (t1 ^ 0x80u);
                 goto L_1008a8ad;
             }
             eax = eax + 1u;
-            edx = (edx & 0xffffff00u) | (t1 ^ 0x80u);
-L_1008a8bb: ;
+            edx = ((uint32_t)edx & 0xffffff00u) | (t1 ^ 0x80u);
+        L_1008a8bb:;
             *out_eax = eax;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             t2 = (XiAtelBuff_empty_a(), 0u);
-            xi_st8(XI_PTR(unsigned char *, arg1) + (3), (uint8_t)(0u));
+            arg1->a_0[3] = (uint8_t)0u;
             eax = t2;
         }
     }
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiAtelBuff_empty_a_wrapper(a0, a1, a2, a3, a4, a5) XiAtelBuff_empty_a_wrapper((struct o_1008a890_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5))

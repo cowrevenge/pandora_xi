@@ -1,19 +1,19 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100b34e0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100b34e0 */
+#define XI_TYPED
 #include "XiEvent_CodeSetExecEnd_100b34e0.h"
 
-void XiEvent_CodeSetExecEnd(unsigned char *self)
+void XiEvent_CodeSetExecEnd(struct o_100afc70_0 *self)
 {
-uint32_t t1;
-
-    t1 = (XI_GLOBAL(uint8_t, 0x104808f0u));
-    XI_GLOBAL(uint8_t, 0x104804c2u) = (uint8_t)(1u);
-;
-    if ((uint8_t)t1 == 0u)
+    uint32_t t1;
+    t1 = g_104808f0;
+    g_104804c2 = (uint8_t)1u;
+    if (((uint8_t)t1) == 0u)
     {
-        XI_GLOBAL(uint8_t, 0x104808f0u) = (uint8_t)(1u);
-;
+        g_104808f0 = (uint8_t)1u;
     }
-    xi_st8(self + (602), (uint8_t)(1u));
+    self->f_25a = (uint8_t)1u;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiEvent_CodeSetExecEnd(a0) XiEvent_CodeSetExecEnd((struct o_100afc70_0 *)(uintptr_t)(a0))

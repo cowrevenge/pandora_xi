@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "FDtCondition_Empty_1010a7b0.h"
 
-void FDtCondition_Empty(struct o_1010a7b0_0 *param_1, uint32_t in_ecx, uint32_t *out_eax, uint32_t *out_edx)
+void FDtCondition_Empty(struct o_1010a7b0_0 *param_1, uint32_t in_ecx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     *out_edx = in_ecx;
     *out_eax = 0u;
@@ -18,4 +18,4 @@ void FDtCondition_Empty(struct o_1010a7b0_0 *param_1, uint32_t in_ecx, uint32_t 
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FDtCondition_Empty(a0, a1, a2, a3) FDtCondition_Empty((struct o_1010a7b0_0 *)(uintptr_t)(a0), (a1), (a2), (a3))
+#define FDtCondition_Empty(a0, a1, a2, a3) FDtCondition_Empty((struct o_1010a7b0_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

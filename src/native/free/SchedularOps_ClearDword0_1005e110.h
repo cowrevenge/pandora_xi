@@ -2,4 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void SchedularOps_ClearDword0(uint32_t *param_1);
+void SchedularOps_ClearDword0(uintptr_t *param_1);
+#ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
+#define SchedularOps_ClearDword0(a0) SchedularOps_ClearDword0((uintptr_t *)(uintptr_t)(a0))
+#endif

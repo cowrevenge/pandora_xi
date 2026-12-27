@@ -1,22 +1,24 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102ac480.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102ac480 */
+#define XI_TYPED
 #include "SqshTriStrip_logic_small_102ac480.h"
 
-void SqshTriStrip_logic_small(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t *out_edx)
+void SqshTriStrip_logic_small(uint32_t **arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uintptr_t *out_edx)
 {
-uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-
-    xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg4) + (0))) + (0), (uint32_t)(arg1));
-    t1 = xi_ld32(XI_PTR(unsigned char *, arg4) + (0)) + 4u;
-    xi_st32(XI_PTR(unsigned char *, arg4) + (0), (uint32_t)(t1));
-    xi_st32(XI_PTR(unsigned char *, t1) + (0), (uint32_t)(arg2));
-    t2 = xi_ld32(XI_PTR(unsigned char *, arg4) + (0)) + 4u;
-    xi_st32(XI_PTR(unsigned char *, arg4) + (0), (uint32_t)(t2));
-    xi_st32(XI_PTR(unsigned char *, t2) + (0), (uint32_t)(arg3));
-    t3 = xi_ld32(XI_PTR(unsigned char *, arg4) + (0)) + 4u;
-    xi_st32(XI_PTR(unsigned char *, arg4) + (0), (uint32_t)(t3));
+    uint32_t *t1;
+    uint32_t *t2;
+    uint32_t *t3;
+    *(*arg4) = arg1;
+    t1 = (*arg4) + (1);
+    *arg4 = t1;
+    *t1 = arg2;
+    t2 = (*arg4) + (1);
+    *arg4 = t2;
+    *t2 = arg3;
+    t3 = (*arg4) + (1);
+    *arg4 = t3;
     *out_edx = arg3;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define SqshTriStrip_logic_small(a0, a1, a2, a3, a4) SqshTriStrip_logic_small((uint32_t **)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a4))

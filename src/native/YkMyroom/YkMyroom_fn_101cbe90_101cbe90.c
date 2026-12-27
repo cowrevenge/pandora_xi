@@ -1,21 +1,24 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101cbe90.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101cbe90 */
+#define XI_TYPED
 #include "YkMyroom_fn_101cbe90_101cbe90.h"
 #include "YkMyroom_fn_101cbdf0_101cbdf0.h"
 
-void YkMyroom_fn_101cbe90(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void YkMyroom_fn_101cbe90(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
     char cVar1;
     cVar1 = YkMyroom_fn_101cbdf0(33u, (*out_eax));
-      if (cVar1 == '\0') {
+    if (cVar1 == '\0')
+    {
         cVar1 = YkMyroom_fn_101cbdf0(7u, (*out_eax));
-        if (cVar1 == '\0') {
-          *out_eax = (uint32_t)(0); return;
+        if (cVar1 == '\0')
+        {
+            *out_eax = 0;
+            return;
         }
-      }
-      *out_eax = (uint32_t)(1); return;
-/* COW_LIFTED END */
+    }
+    *out_eax = 1;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkMyroom_fn_101cbe90(a0, a1, a2) YkMyroom_fn_101cbe90((uintptr_t *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

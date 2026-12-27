@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CBaseInputPin_CheckStreaming_102638d0.h"
 
-void CBaseInputPin_CheckStreaming(struct o_102638d0_0 *param_1, uint32_t *out_eax)
+void CBaseInputPin_CheckStreaming(struct o_102638d0_0 *param_1, uintptr_t *out_eax)
 {
     if (((int32_t)param_1->f_28->f_14) == 0)
     {
@@ -19,4 +19,4 @@ void CBaseInputPin_CheckStreaming(struct o_102638d0_0 *param_1, uint32_t *out_ea
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CBaseInputPin_CheckStreaming(a0, a1) CBaseInputPin_CheckStreaming((struct o_102638d0_0 *)(uintptr_t)(a0), (a1))
+#define CBaseInputPin_CheckStreaming(a0, a1) CBaseInputPin_CheckStreaming((struct o_102638d0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

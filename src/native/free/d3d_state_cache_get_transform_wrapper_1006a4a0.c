@@ -1,15 +1,19 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1006a4a0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1006a4a0 */
+#define XI_TYPED
 #include "d3d_state_cache_get_transform_wrapper_1006a4a0.h"
+
+/* not converted yet: KO_MapLocation_fn_1000bdb0 */
+#ifdef XI_JUDGE32
 #include "KO_MapLocation_fn_1000bdb0_1000bdb0.h"
-
-void d3d_state_cache_get_transform_wrapper(uint32_t param_1, uint32_t param_2, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
+#define KO_MapLocation_fn_1000bdb0(a0, a1, a2, a3) (KO_MapLocation_fn_1000bdb0)((struct KO_MapLocation *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3))
+#else
+extern void KO_MapLocation_fn_1000bdb0(uintptr_t, uintptr_t, uintptr_t, uintptr_t);
+#endif
+void d3d_state_cache_get_transform_wrapper(uintptr_t param_1, uintptr_t param_2, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    (KO_MapLocation_fn_1000bdb0(XI_CAST(struct KO_MapLocation *, (*out_ecx)), 256u, in_eax, 0u), 0u);
-      return;
-/* COW_LIFTED END */
+    (KO_MapLocation_fn_1000bdb0((*out_ecx), 256u, in_eax, 0u), 0u);
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define d3d_state_cache_get_transform_wrapper(a0, a1, a2, a3, a4) d3d_state_cache_get_transform_wrapper((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

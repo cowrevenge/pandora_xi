@@ -1,17 +1,18 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10100690.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10100690 */
+#define XI_TYPED
 #include "game_compute_indirect_ac_10100690.h"
 
-uint32_t game_compute_indirect_ac(unsigned char *self, uint32_t arg2, uint32_t arg3, uint32_t eax)
+uintptr_t game_compute_indirect_ac(struct o_10100690_0 *self, uint32_t arg2, uint32_t arg3, uint32_t eax)
 {
-    uint32_t addr = 0u;
-(void)arg2;
-    addr = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x3Eu));
-    const uint8_t old_val = xi_ld8(XI_PTR(unsigned char *, addr) + (0));
-    const uint8_t new_val = (uint8_t)(old_val - arg3);
-    xi_st8(XI_PTR(unsigned char *, addr) + (0), (uint8_t)(new_val));
-    
-    /* eax holds the value of the first stack argument (self) after the mov */
-    return (uint32_t)(uintptr_t)(self);
+    uintptr_t addr = 0u;
+    (void)arg2;
+    addr = (uintptr_t)(&self->p_3e);
+    uint8_t old_val = *((uint8_t *)addr);
+    uint8_t new_val = (uint8_t)(old_val - arg3);
+    *((uint8_t *)addr) = (uint8_t)new_val;
+    return (uintptr_t)self;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define game_compute_indirect_ac(a0, a1, a2, a3) ((uint32_t)(uintptr_t)game_compute_indirect_ac((struct o_10100690_0 *)(uintptr_t)(a0), (a1), (a2), (a3)))

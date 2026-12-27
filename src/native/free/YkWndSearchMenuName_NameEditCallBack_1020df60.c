@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "YkWndSearchMenuName_NameEditCallBack_1020df60.h"
 
-void YkWndSearchMenuName_NameEditCallBack(struct o_1020df60_0 *param_1)
+void YkWndSearchMenuName_NameEditCallBack(struct o_1020dc20_0 *param_1)
 {
     param_1->f_14 = (uint8_t)0;
     if (param_1->f_8 != 0)
@@ -14,4 +14,4 @@ void YkWndSearchMenuName_NameEditCallBack(struct o_1020df60_0 *param_1)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndSearchMenuName_NameEditCallBack(a0) YkWndSearchMenuName_NameEditCallBack((struct o_1020df60_0 *)(uintptr_t)(a0))
+#define YkWndSearchMenuName_NameEditCallBack(a0) YkWndSearchMenuName_NameEditCallBack((struct o_1020dc20_0 *)(uintptr_t)(a0))

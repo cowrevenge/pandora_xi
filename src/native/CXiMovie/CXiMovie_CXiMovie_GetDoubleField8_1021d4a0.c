@@ -1,17 +1,22 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1021d4a0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1021d4a0 */
+#define XI_TYPED
 #include "CXiMovie_CXiMovie_GetDoubleField8_1021d4a0.h"
 
-uint32_t CXiMovie_CXiMovie_GetDoubleField8(double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uintptr_t CXiMovie_CXiMovie_GetDoubleField8(double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-uint32_t eax;
-
-    if ((XI_GLOBAL(uint32_t, 0x10666e7cu)) == 0u) goto L_1021d4ad;
-    eax = (XI_GLOBAL(uint32_t, 0x10666e7cu));
-    xi_fpush(pnx_st, pnx_top, xi_ldf64(XI_PTR(unsigned char *, eax) + (8)));
-    return eax;
-L_1021d4ad: ;
-    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(float, 0x103295d8u)));
+    uintptr_t eax;
+    if (g_10666e7c == 0)
+    {
+        goto L_1021d4ad;
+    }
+    eax = (uintptr_t)g_10666e7c;
+    xi_fpush(pnx_st, pnx_top, ((struct o_1021d440_v0 *)eax)->f_8);
+    return (uintptr_t)((struct o_1021d440_v0 *)eax);
+L_1021d4ad:;
+    xi_fpush(pnx_st, pnx_top, (double)g_103295d8);
     return eax;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CXiMovie_CXiMovie_GetDoubleField8(a0, a1, a2) ((uint32_t)(uintptr_t)CXiMovie_CXiMovie_GetDoubleField8((a0), (a1), (a2)))

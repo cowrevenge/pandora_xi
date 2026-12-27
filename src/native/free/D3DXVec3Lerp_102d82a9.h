@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void D3DXVec3Lerp(struct o_102d82a9_0 *arg1, struct o_102d82a9_1 *arg2, struct o_102d82a9_2 *arg3, float arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, struct o_102d82a9_2 **out_edx);
+void D3DXVec3Lerp(struct o_1001e6d0_1 *arg1, struct o_1001e6d0_1 *arg2, struct o_1001e6d0_1 *arg3, float arg_0x10, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define D3DXVec3Lerp(a0, a1, a2, a3, a4, a5, a6, a7, a8) D3DXVec3Lerp((struct o_102d82a9_0 *)(uintptr_t)(a0), (struct o_102d82a9_1 *)(uintptr_t)(a1), (struct o_102d82a9_2 *)(uintptr_t)(a2), (a4), (a5), (a6), (a7), (struct o_102d82a9_2 **)(uintptr_t)(a8))
+#define D3DXVec3Lerp(a0, a1, a2, a3, a4, a5, a6, a7, a8) D3DXVec3Lerp((struct o_1001e6d0_1 *)(uintptr_t)(a0), (struct o_1001e6d0_1 *)(uintptr_t)(a1), (struct o_1001e6d0_1 *)(uintptr_t)(a2), (a4), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a8))
 #endif

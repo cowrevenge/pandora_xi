@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "GNString_set__rec_const_10109100.h"
 
-void GNString_set__rec_const(struct o_10109100_0 *param_1)
+void GNString_set__rec_const(struct o_10019030_0 *param_1)
 {
     param_1->f_4 = 0;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define GNString_set__rec_const(a0) GNString_set__rec_const((struct o_10109100_0 *)(uintptr_t)(a0))
+#define GNString_set__rec_const(a0) GNString_set__rec_const((struct o_10019030_0 *)(uintptr_t)(a0))

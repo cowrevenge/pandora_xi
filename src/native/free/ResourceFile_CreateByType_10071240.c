@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "ResourceFile_CreateByType_10071240.h"
 
-uint8_t *ResourceFile_CreateByType(struct o_10071240_0 *self, uint32_t *out_edx)
+uintptr_t ResourceFile_CreateByType(struct o_10071240_0 *self, uintptr_t *out_edx)
 {
     uint32_t t1;
     uint32_t t2;
@@ -14,9 +14,9 @@ uint8_t *ResourceFile_CreateByType(struct o_10071240_0 *self, uint32_t *out_edx)
     g_1047d10f = (uint8_t)self->f_3_1;
     g_1047d110 = (uint8_t)0u;
     *out_edx = t2 >> 8u;
-    return &g_1047d10c;
-    return 0;
+    return (uintptr_t)(&g_1047d10c);
+    return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define ResourceFile_CreateByType(a0, a1) ((uint32_t)(uintptr_t)ResourceFile_CreateByType((struct o_10071240_0 *)(uintptr_t)(a0), (a1)))
+#define ResourceFile_CreateByType(a0, a1) ((uint32_t)(uintptr_t)ResourceFile_CreateByType((struct o_10071240_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1)))

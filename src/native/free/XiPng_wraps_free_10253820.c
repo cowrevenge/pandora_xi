@@ -1,42 +1,46 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10253820.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10253820 */
+#define XI_TYPED
 #include "XiPng_wraps_free_10253820.h"
-#include "fn_10312eed_10312eed.h"
 
-void XiPng_wraps_free(unsigned char *self, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: fn_10312eed */
+#ifdef XI_JUDGE32
+#include "fn_10312eed_10312eed.h"
+#define fn_10312eed(a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11) (fn_10312eed)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11))
+#else
+extern void fn_10312eed(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+void XiPng_wraps_free(void *self, uintptr_t in_edx, uintptr_t in_esi, uintptr_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t t1;
-    uint32_t t10;
+    uintptr_t t1;
+    uintptr_t t10;
     uint32_t t11;
-    uint32_t t2;
+    struct o_10253820_4 *t2;
     uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
+    uintptr_t t4;
+    uintptr_t t5;
     uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
-    uint32_t t9;
-    t1 = xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (28));
+    uintptr_t t7;
+    uintptr_t t8;
+    uintptr_t t9;
+    t1 = ((struct o_10253820_4 *)arg_0x4)->f_1c;
     *out_eax = t1;
-    t2 = arg_0x4;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t3 = (uint32_t)(uintptr_t)((fn_10312eed((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t1, 0u, 0u, 0u, in_edx, in_esi, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
+    t2 = ((struct o_10253820_4 *)arg_0x4);
+    t3 = (uint32_t)((uint32_t)(fn_10312eed((uintptr_t)self, t1, 0u, 0u, 0u, in_edx, in_esi, 0u, out_eax, out_ecx, out_edx), 0u));
     t4 = (*out_edx);
-    t5 = xi_ld32(XI_PTR(unsigned char *, t2) + (32));
-    pnx_esp = pnx_sp0_src - 0x4u;
-    t6 = (fn_10312eed(XI_CAST(unsigned char *, t5), t5, 0u, 0u, 0u, t4, in_esi, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
-    t7 = (*out_ecx);
-    t8 = xi_ld32(XI_PTR(unsigned char *, t2) + (36));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (fn_10312eed(XI_CAST(unsigned char *, t7), t8, 0u, 0u, 0u, t8, in_esi, 0u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
-    t9 = (*out_ecx);
-    t10 = (*out_edx);
-    t11 = xi_ld32(XI_PTR(unsigned char *, t2) + (40));
-    arg_0x4 = (uint32_t)(t11);
-    pnx_esp = pnx_sp0_src - 0x4u;
+    t5 = t2->f_20;
+    t6 = (fn_10312eed(t5, t5, 0u, 0u, 0u, t4, in_esi, 0u, out_eax, out_ecx, out_edx), 0u);
+    t7 = (uintptr_t)((void *)(*out_ecx));
+    t8 = t2->f_24;
+    (fn_10312eed(t7, t8, 0u, 0u, 0u, t8, in_esi, 0u, out_eax, out_ecx, out_edx), 0u);
+    t9 = (uintptr_t)((void *)(*out_ecx));
+    t10 = (uint32_t)(*out_edx);
+    t11 = t2->f_28;
+    arg_0x4 = t11;
     *out_edx = t10;
-    fn_10312eed(XI_CAST(unsigned char *, t10), t9, 0u, 0u, 0u, t10, in_esi, 0u, pnx_esp, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)); return;
+    fn_10312eed(t10, t9, 0u, 0u, 0u, t10, in_esi, 0u, out_eax, out_ecx, out_edx);
+    return;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiPng_wraps_free(a0, a1, a2, a3, a4, a5, a6, a7) XiPng_wraps_free((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))

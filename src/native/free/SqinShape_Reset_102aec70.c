@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "SqinShape_Reset_102aec70.h"
 
-void SqinShape_Reset(struct o_102aec70_0 *param_1, struct o_102aec70_0 **out_eax)
+void SqinShape_Reset(struct o_1021d290_1 *param_1, uintptr_t *out_eax)
 {
-    *out_eax = param_1;
+    *out_eax = (uintptr_t)param_1;
     if (param_1 != 0)
     {
         param_1->f_0 = 0;
@@ -17,4 +17,4 @@ void SqinShape_Reset(struct o_102aec70_0 *param_1, struct o_102aec70_0 **out_eax
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqinShape_Reset(a0, a1) SqinShape_Reset((struct o_102aec70_0 *)(uintptr_t)(a0), (struct o_102aec70_0 **)(uintptr_t)(a1))
+#define SqinShape_Reset(a0, a1) SqinShape_Reset((struct o_1021d290_1 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

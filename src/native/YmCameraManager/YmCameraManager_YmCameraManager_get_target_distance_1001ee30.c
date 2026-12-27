@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "YmCameraManager_YmCameraManager_get_target_distance_1001ee30.h"
 
-uint32_t YmCameraManager_YmCameraManager_get_target_distance(struct x_YmCameraManager *self, uint32_t in_eax, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uint32_t YmCameraManager_YmCameraManager_get_target_distance(struct o_1001ee30_0 *self, uint32_t in_eax, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     double d1;
     double d2;
@@ -16,4 +16,4 @@ uint32_t YmCameraManager_YmCameraManager_get_target_distance(struct x_YmCameraMa
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmCameraManager_YmCameraManager_get_target_distance(a0, a1, a2, a3, a4) YmCameraManager_YmCameraManager_get_target_distance((struct x_YmCameraManager *)(uintptr_t)(a0), (a1), (a2), (a3), (a4))
+#define YmCameraManager_YmCameraManager_get_target_distance(a0, a1, a2, a3, a4) YmCameraManager_YmCameraManager_get_target_distance((struct o_1001ee30_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4))

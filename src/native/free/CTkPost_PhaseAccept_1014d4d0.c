@@ -1,30 +1,28 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1014d4d0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1014d4d0 */
+#define XI_TYPED
 #include "CTkPost_PhaseAccept_1014d4d0.h"
 #include "SendReqPost_accept_100f7e10.h"
 
-void CTkPost_PhaseAccept(uint32_t param_1, uint32_t in_eax, uint32_t in_edi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void CTkPost_PhaseAccept(struct o_1014d4d0_0 *param_1, uint32_t in_eax, uintptr_t in_edi, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-*out_esi = (*out_ecx);
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    *out_esi = (uint32_t)(*out_ecx);
     char cVar1;
-    int iVar2;
-    iVar2 = (int16_t)xi_ld16(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (8))) + (76)) + -1;
-      cVar1 = (SendReqPost_accept(1u, in_edi, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
-      if (cVar1 == '\0') {
-        xi_st32(XI_PTR(unsigned char *, param_1) + (20), (uint32_t)(0x13));
+    uint32_t iVar2;
+    iVar2 = ((int16_t)param_1->f_8->f_4c) + (-1);
+    cVar1 = (SendReqPost_accept(1u, in_edi, &pnx_callee_eax, &pnx_callee_ecx, out_edx), (uint32_t)pnx_callee_eax);
+    if (cVar1 == '\0')
+    {
+        param_1->f_14 = 0x13;
         return;
-      }
-      xi_st8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (8))) + (93), (uint8_t)(1));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (24), (uint32_t)(iVar2));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (28), (uint32_t)(300));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (20), (uint32_t)(9));
-      return;
-/* COW_LIFTED END */
+    }
+    param_1->f_8->f_5d = (uint8_t)1;
+    param_1->f_18 = iVar2;
+    param_1->f_1c = 300;
+    param_1->f_14 = 9;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkPost_PhaseAccept(a0, a1, a2, a3, a4, a5, a6) CTkPost_PhaseAccept((struct o_1014d4d0_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))

@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "c_D3DXMatrixScaling_102d7919.h"
 
-void c_D3DXMatrixScaling(struct o_102d7919_0 *param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, struct o_102d7919_0 **out_eax)
+void c_D3DXMatrixScaling(struct o_100279b0_0 *param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uintptr_t *out_eax)
 {
-    *out_eax = param_1;
+    *out_eax = (uintptr_t)param_1;
     param_1->f_38 = 0;
     param_1->f_0 = param_2;
     param_1->f_34 = 0;
@@ -25,4 +25,4 @@ void c_D3DXMatrixScaling(struct o_102d7919_0 *param_1, uint32_t param_2, uint32_
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define c_D3DXMatrixScaling(a0, a1, a2, a3, a4) c_D3DXMatrixScaling((struct o_102d7919_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (struct o_102d7919_0 **)(uintptr_t)(a4))
+#define c_D3DXMatrixScaling(a0, a1, a2, a3, a4) c_D3DXMatrixScaling((struct o_100279b0_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a4))

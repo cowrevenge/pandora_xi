@@ -1,33 +1,35 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10302f25.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10302f25 */
+#define XI_TYPED
 #include "D3DX_start_iMCU_row_10302f25.h"
 
-void D3DX_start_iMCU_row(unsigned char *self)
+void D3DX_start_iMCU_row(struct o_10302f25_0 *self)
 {
-uint32_t eax;
-    uint32_t ecx;
-
-    if ((int32_t)xi_ld32(self + (288)) <= 1)
+    uintptr_t eax;
+    uintptr_t ecx;
+    if (((int32_t)self->f_120) <= 1)
     {
-        eax = xi_ld32(self + (388));
-        if (xi_ld32(self + (128)) >= xi_ld32(self + (280)) - 1u)
+        eax = (uintptr_t)self->f_184;
+        if (self->f_80 >= (self->f_118 - 1u))
         {
-            ecx = xi_ld32(self + (292));
-            ecx = xi_ld32(XI_PTR(unsigned char *, ecx) + (72));
+            ecx = (uintptr_t)self->f_124;
+            ecx = ((struct o_10302f25_v0 *)ecx)->f_48;
         }
         else
         {
-            ecx = xi_ld32(self + (292));
-            ecx = xi_ld32(XI_PTR(unsigned char *, ecx) + (12));
+            ecx = (uintptr_t)self->f_124;
+            ecx = ((struct o_10302f25_v0 *)ecx)->f_c;
         }
-        xi_st32(XI_PTR(unsigned char *, eax) + (28), (uint32_t)(ecx));
+        ((struct o_10049520_v14 *)eax)->f_1c = (uint32_t)ecx;
     }
     else
     {
-        eax = xi_ld32(self + (388));
-        xi_st32(XI_PTR(unsigned char *, eax) + (28), (uint32_t)(1u));
+        eax = (uintptr_t)self->f_184;
+        ((struct o_10049520_v14 *)eax)->f_1c = 1u;
     }
-    xi_st32(XI_PTR(unsigned char *, eax) + (20), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, eax) + (24), (uint32_t)(0u));
+    ((struct o_10022270_0 *)eax)->f_14 = 0u;
+    ((struct o_10022270_0 *)eax)->f_18 = 0u;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define D3DX_start_iMCU_row(a0) D3DX_start_iMCU_row((struct o_10302f25_0 *)(uintptr_t)(a0))

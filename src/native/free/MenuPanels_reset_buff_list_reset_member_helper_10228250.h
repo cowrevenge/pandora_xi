@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void MenuPanels_reset_buff_list_reset_member_helper(struct o_10228250_0 *param_1);
+void MenuPanels_reset_buff_list_reset_member_helper(struct o_1021bc80_0 *param_1);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define MenuPanels_reset_buff_list_reset_member_helper(a0) MenuPanels_reset_buff_list_reset_member_helper((struct o_10228250_0 *)(uintptr_t)(a0))
+#define MenuPanels_reset_buff_list_reset_member_helper(a0) MenuPanels_reset_buff_list_reset_member_helper((struct o_1021bc80_0 *)(uintptr_t)(a0))
 #endif

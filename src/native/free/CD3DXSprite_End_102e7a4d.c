@@ -1,25 +1,22 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102e7a4d.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102e7a4d */
+#define XI_TYPED
 #include "CD3DXSprite_End_102e7a4d.h"
 
-uint32_t CD3DXSprite_End(uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+uint32_t CD3DXSprite_End(struct o_102e7a4d_0 *arg1, uint32_t in_edx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uint32_t eax;
     uint32_t edx;
     uint32_t t1;
-    uint32_t t2;
+    uintptr_t t2;
     uint32_t t3;
-    if (xi_ld32(XI_PTR(unsigned char *, arg1) + (12)) != 0u)
+    if (arg1->f_c != 0u)
     {
-        t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (16));
-        t2 = xi_ld32(XI_PTR(unsigned char *, arg1) + (8));
+        t1 = arg1->f_10;
+        t2 = (uintptr_t)arg1->f_8;
         *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (8))) + (0))) + (216))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (8))) + (0))), (uint32_t)(uintptr_t)(t2), (uint32_t)(uintptr_t)(t1));
-        t3 = (*out_edx);
-        xi_st32(XI_PTR(unsigned char *, arg1) + (12), (uint32_t)(0u));
+        XI_CALL((uintptr_t)(*arg1->f_8)->f_d8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)(*arg1->f_8), (uintptr_t)t2, (uintptr_t)t1);
+        t3 = (uint32_t)(*out_edx);
+        arg1->f_c = 0u;
         eax = 0u;
         edx = t3;
     }
@@ -32,3 +29,6 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     return eax;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CD3DXSprite_End(a0, a1, a2, a3) CD3DXSprite_End((struct o_102e7a4d_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3))

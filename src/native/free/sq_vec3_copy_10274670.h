@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void sq_vec3_copy(uintptr_t param_1, struct o_1026e110_1 *param_2);
+void sq_vec3_copy(struct o_1000d950_0 *param_1, struct o_1000d950_0 *param_2);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define sq_vec3_copy(a0, a1) sq_vec3_copy((uintptr_t)(uintptr_t)(a0), (struct o_1026e110_1 *)(uintptr_t)(a1))
+#define sq_vec3_copy(a0, a1) sq_vec3_copy((struct o_1000d950_0 *)(uintptr_t)(a0), (struct o_1000d950_0 *)(uintptr_t)(a1))
 #endif

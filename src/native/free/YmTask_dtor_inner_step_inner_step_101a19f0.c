@@ -1,20 +1,19 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101a19f0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101a19f0 */
+#define XI_TYPED
 #include "YmTask_dtor_inner_step_inner_step_101a19f0.h"
 
-void YmTask_dtor_inner_step_inner_step(uint32_t arg1, uint32_t pnx_sp0_src)
+void YmTask_dtor_inner_step_inner_step(struct o_101a19f0_0 *arg1)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-if (arg1 != 0u)
+    if (arg1 != 0)
     {
-        if (arg1 == (XI_GLOBAL(uint32_t, 0x10662798u)))
+        if ((uintptr_t)arg1 == g_10662798)
         {
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-            pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (0))) + (0))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(arg1), 1u);
-            XI_GLOBAL(uint32_t, 0x10662798u) = (uint32_t)(0u);
-;
+            XI_CALL((uintptr_t)arg1->f_0->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)arg1, (uintptr_t)1u);
+            g_10662798 = 0u;
         }
     }
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YmTask_dtor_inner_step_inner_step(a0, a1) YmTask_dtor_inner_step_inner_step((struct o_101a19f0_0 *)(uintptr_t)(a0))

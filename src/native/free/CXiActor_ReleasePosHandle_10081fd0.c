@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CXiActor_ReleasePosHandle_10081fd0.h"
 
-void CXiActor_ReleasePosHandle(struct o_10081fd0_0 *param_1, uint32_t *out_eax)
+void CXiActor_ReleasePosHandle(struct o_10081fb0_0 *param_1, uintptr_t *out_eax)
 {
     uint32_t uVar1;
     uVar1 = param_1->f_88;
@@ -16,4 +16,4 @@ void CXiActor_ReleasePosHandle(struct o_10081fd0_0 *param_1, uint32_t *out_eax)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CXiActor_ReleasePosHandle(a0, a1) CXiActor_ReleasePosHandle((struct o_10081fd0_0 *)(uintptr_t)(a0), (a1))
+#define CXiActor_ReleasePosHandle(a0, a1) CXiActor_ReleasePosHandle((struct o_10081fb0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

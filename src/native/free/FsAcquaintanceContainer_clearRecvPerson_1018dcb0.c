@@ -1,22 +1,23 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1018dcb0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1018dcb0 */
+#define XI_TYPED
 #include "FsAcquaintanceContainer_clearRecvPerson_1018dcb0.h"
 
-void FsAcquaintanceContainer_clearRecvPerson(uint32_t param_1)
+void FsAcquaintanceContainer_clearRecvPerson(struct o_1018dcb0_0 *param_1)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t puVar1;
-    int iVar2;
-    puVar1 = (uint32_t)(param_1 + 0x11e);
-      iVar2 = 8;
-      do {
-        xi_st8(XI_PTR(unsigned char *, puVar1) + (0), (uint8_t)(0));
-        puVar1 = puVar1 + 0x10;
-        iVar2 = iVar2 + -1;
-      } while (iVar2 != 0);
-      xi_st8(XI_PTR(unsigned char *, param_1) + (414), (uint8_t)(0));
-      return;
-/* COW_LIFTED END */
+    uintptr_t puVar1;
+    uint32_t iVar2;
+    puVar1 = (uintptr_t)(&param_1->p_11e);
+    iVar2 = 8;
+    do
+    {
+        ((struct o_1018dcb0_v2 *)puVar1)->f_0 = (uint8_t)0;
+        puVar1 = (uintptr_t)((((struct o_1018dcb0_v2 *)puVar1) + (1)));
+        iVar2 = iVar2 + (-1);
+    }
+    while (iVar2 != 0);
+    param_1->f_19e = (uint8_t)0;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsAcquaintanceContainer_clearRecvPerson(a0) FsAcquaintanceContainer_clearRecvPerson((struct o_1018dcb0_0 *)(uintptr_t)(a0))

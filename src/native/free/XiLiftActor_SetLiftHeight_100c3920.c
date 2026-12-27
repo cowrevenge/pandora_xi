@@ -1,68 +1,70 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100c3920.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100c3920 */
+#define XI_TYPED
 #include "XiLiftActor_SetLiftHeight_100c3920.h"
 #include "VCalibrate2_fn_1017ad10_1017ad10.h"
 #include "XiLiftActor_GetLiftMatrix_100c3c00.h"
 #include "XiLiftActor_GetModelNum_100c3be0.h"
 #include "XiLiftActor_SetLiftMatrix_100c3c80.h"
 
-void XiLiftActor_SetLiftHeight(unsigned char *self, uint32_t arg1, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+void XiLiftActor_SetLiftHeight(struct o_100c3920_0 *self, uintptr_t arg1, uint32_t in_edi, uintptr_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x50u;
-uint32_t edx;
-    uint32_t esi;
+    uintptr_t l_50;
+    uintptr_t l_4c;
+    uint32_t l_48;
+    uint32_t l_44;
+    struct o_100c3920_v16 l_40;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t edx;
+    uintptr_t esi;
     uint32_t t1;
-    uint32_t t2;
+    uintptr_t t2;
     uint32_t t3;
     uint32_t t4;
-    uint32_t t5;
+    uintptr_t t5;
     uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
-;
-    xi_st32(pnx_sp0 + (-68), (uint32_t)(in_esi));
-    xi_st32(pnx_sp0 + (-72), (uint32_t)(in_edi));
+    uintptr_t t7;
+    uintptr_t t8;
+    l_44 = in_esi;
+    l_48 = in_edi;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x54u);
-    t1 = (uint32_t)(uintptr_t)((XiLiftActor_GetModelNum((uint32_t)(uintptr_t)(self), out_eax), (*out_eax)));
+    t1 = (XiLiftActor_GetModelNum((struct o_100c3be0_0 *)self, out_eax), (uint32_t)(*out_eax));
     t2 = (*out_edx);
-    if ((int32_t)t1 <= 0)
+    if (((int32_t)t1) <= 0)
     {
         edx = t2;
         goto L_100c3960;
     }
     edx = t2;
     esi = 0u;
-L_100c3932: ;
-    xi_st32(pnx_sp0 + (-76), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-64))));
-    xi_st32(pnx_sp0 + (-80), (uint32_t)(esi));
-    *out_eax = (uint32_t)(pnx_sp0_src + (uint32_t)(-64));
-    pnx_esp = pnx_sp0_src - 0x48u;
-    t3 = (uint32_t)(uintptr_t)(XiLiftActor_GetLiftMatrix((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)));
-    xi_st32(pnx_sp0 + (-12), (uint32_t)(arg1));
-    xi_st32(pnx_sp0 + (-76), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-64))));
-    xi_st32(pnx_sp0 + (-80), (uint32_t)(esi));
-    *out_edx = (uint32_t)(pnx_sp0_src + (uint32_t)(-64));
-    t4 = (uint32_t)(uintptr_t)((XiLiftActor_SetLiftMatrix((uint32_t *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), esi, (uint32_t)(pnx_sp0_src + (uint32_t)(-64)), 0u, (pnx_esp - 0xcu), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+L_100c3932:;
+    l_4c = (uintptr_t)(&l_40);
+    l_50 = esi;
+    *out_eax = (uintptr_t)(&l_40);
+    t3 = XiLiftActor_GetLiftMatrix((struct o_100c3c00_0 *)self, 0, &pnx_callee_ecx, out_edx);
+    *((uint32_t *)&l_40.p_34) = (uint32_t)arg1;
+    l_4c = (uintptr_t)(&l_40);
+    l_50 = esi;
+    *out_edx = (uintptr_t)(&l_40);
+    t4 = (uint32_t)((uint32_t)(XiLiftActor_SetLiftMatrix((struct o_100c3c00_0 *)self, esi, &l_40, 0u, &pnx_callee_ecx, out_edx), 0u));
     t5 = (*out_edx);
     *out_edx = t5;
-    t6 = (uint32_t)(uintptr_t)((XiLiftActor_GetModelNum((uint32_t)(uintptr_t)(self), out_eax), (*out_eax)));
+    t6 = (XiLiftActor_GetModelNum((struct o_100c3be0_0 *)self, out_eax), (uint32_t)(*out_eax));
     t7 = (*out_edx);
-    if ((int32_t)(esi + 1u) < (int32_t)t6)
+    if (((int32_t)((uint32_t)esi + 1u)) < ((int32_t)t6))
     {
         edx = t7;
-        esi = esi + 1u;
+        esi = (uint32_t)esi + 1u;
         goto L_100c3932;
     }
     edx = t7;
-L_100c3960: ;
-    xi_st32(pnx_sp0 + (-76), (uint32_t)(arg1));
-    t8 = xi_ld32(self + (1520));
-    xi_st32(pnx_sp0 + (-80), (uint32_t)(t8));
-    pnx_esp = pnx_sp0_src - 0x48u;
-    (VCalibrate2_fn_1017ad10(t8, arg1), 0u);
-    xi_st32(self + (1516), (uint32_t)(arg1));
+L_100c3960:;
+    l_4c = arg1;
+    t8 = self->f_5f0;
+    l_50 = t8;
+    (VCalibrate2_fn_1017ad10(t8, (uint32_t)arg1), 0u);
+    self->f_5ec = (uint32_t)arg1;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiLiftActor_SetLiftHeight(a0, a1, a2, a3, a4, a5, a6, a7) XiLiftActor_SetLiftHeight((struct o_100c3920_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))

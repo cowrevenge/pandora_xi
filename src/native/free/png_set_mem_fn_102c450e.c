@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "png_set_mem_fn_102c450e.h"
 
-void png_set_mem_fn(struct o_102c450e_0 *param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, struct o_102c450e_0 **out_eax, uint32_t *out_ecx)
+void png_set_mem_fn(struct o_102c450e_0 *param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
-    *out_eax = param_1;
+    *out_eax = (uintptr_t)param_1;
     *out_ecx = param_2;
     param_1->f_244 = param_2;
     param_1->f_248 = param_3;
@@ -13,4 +13,4 @@ void png_set_mem_fn(struct o_102c450e_0 *param_1, uint32_t param_2, uint32_t par
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define png_set_mem_fn(a0, a1, a2, a3, a4, a5) png_set_mem_fn((struct o_102c450e_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (struct o_102c450e_0 **)(uintptr_t)(a4), (a5))
+#define png_set_mem_fn(a0, a1, a2, a3, a4, a5) png_set_mem_fn((struct o_102c450e_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

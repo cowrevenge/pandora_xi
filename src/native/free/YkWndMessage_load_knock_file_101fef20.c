@@ -1,52 +1,61 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101fef20.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101fef20 */
+#define XI_TYPED
 #include "YkWndMessage_load_knock_file_101fef20.h"
 #include "Allocator_Generic_10311bfb.h"
-#include "FileMng_ResolveOrExit_101c4af0.h"
-#include "TextInputFiles_ForwardOrExit_101c4740.h"
 #include "operator_delete_10311bf0.h"
 
-uint32_t YkWndMessage_load_knock_file(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: TextInputFiles_ForwardOrExit */
+#ifdef XI_JUDGE32
+#include "TextInputFiles_ForwardOrExit_101c4740.h"
+#define TextInputFiles_ForwardOrExit(a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, a11) ((uintptr_t)(uint32_t)(TextInputFiles_ForwardOrExit)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11)))
+#else
+extern uintptr_t TextInputFiles_ForwardOrExit(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t, uintptr_t *);
+#endif
+/* not converted yet: FileMng_ResolveOrExit */
+#ifdef XI_JUDGE32
+#include "FileMng_ResolveOrExit_101c4af0.h"
+#define FileMng_ResolveOrExit(a0, a1, a2, a3, a4, a5, a7, a8, a9) ((uintptr_t)(uint32_t)(FileMng_ResolveOrExit)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
+#else
+extern uintptr_t FileMng_ResolveOrExit(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t, uintptr_t *);
+#endif
+uint32_t YkWndMessage_load_knock_file(struct o_101fef20_0 *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ebx;
-    uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t10;
-    uint32_t t11;
-    uint32_t t12;
-    uint32_t t13;
-    uint32_t t14;
-    uint32_t t15;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t eax;
+    uintptr_t ebx;
+    uintptr_t ecx;
+    uintptr_t edi;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t10;
+    uintptr_t t11;
+    struct o_10015f50_v0 *t12;
+    uintptr_t t13;
+    uintptr_t t14;
+    uintptr_t t15;
     uint32_t t16;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
+    struct o_10015f50_v0 *t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
     uint32_t t6;
-    uint32_t t7;
+    uintptr_t t7;
     uint32_t t8;
     uint32_t t9;
-    if (xi_ld32(self + (520)) == arg1 * 8u + arg2 + 0x159eu)
+    if (self->f_208 == ((arg1 * 8u) + arg2) + 0x159eu)
     {
-        eax = xi_ld32(self + (520));
+        eax = self->f_208;
         goto L_101feff5;
     }
-    eax = xi_ld32(self + (520));
-    t1 = arg1 * 8u + arg2 + 0x159eu;
+    eax = self->f_208;
+    t1 = ((arg1 * 8u) + arg2) + 0x159eu;
     *out_eax = eax;
     *out_edx = in_edx;
-    t2 = (XI_GLOBAL(uint32_t, 0x10662dccu));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t3 = FileMng_ResolveOrExit(0u, XI_CAST(unsigned char *, t2), t1, eax, edx, in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t2 = g_10662dcc;
+    t3 = FileMng_ResolveOrExit(0x0u, (uintptr_t)t2, t1, eax, edx, in_esi, out_ecx, (uintptr_t)out_edx, &pnx_callee_esi);
     t4 = (*out_ecx);
-    t5 = (*out_edx);
-    if (xi_ld32(self + (516)) == t3)
+    t5 = *out_edx;
+    if (self->f_204 == t3)
     {
         ecx = t4;
         edx = t5;
@@ -59,66 +68,65 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         edx = t5;
         ebx = t3;
         edi = t1;
-        if (xi_ld32(self + (512)) != 0u)
+        if (self->f_200 != 0u)
         {
-            eax = xi_ld32(self + (512));
-            pnx_esp = pnx_sp0_src - 0xcu;
-            *out_eax = operator_delete(eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
-            t6 = (*out_ecx);
-            t7 = (*out_edx);
-            xi_st32(self + (512), (uint32_t)(0u));
+            eax = self->f_200;
+            *out_eax = operator_delete(eax, out_eax, out_ecx);
+            t6 = (uint32_t)(*out_ecx);
+            t7 = *out_edx;
+            self->f_200 = 0u;
             ecx = t6;
             edx = t7;
         }
     }
-    t8 = xi_ld32(self + (512));
-    xi_st32(self + (516), (uint32_t)(ebx));
+    t8 = self->f_200;
+    self->f_204 = ebx;
     if (t8 == 0u)
     {
         eax = t8;
-        *out_eax = eax;
-        pnx_esp = pnx_sp0_src - 0xcu;
-        t9 = Allocator_Generic(ebx, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
-        xi_st32(self + (512), (uint32_t)(t9));
+        *out_eax = (uint32_t)eax;
+        t9 = (uint32_t)Allocator_Generic(XI_ROOM(ebx), out_eax, out_ecx, out_edx);
+        self->f_200 = t9;
     }
-    t10 = xi_ld32(self + (516));
-    t11 = xi_ld32(self + (512));
+    t10 = self->f_204;
+    t11 = self->f_200;
     *out_ebx = ebx;
     *out_eax = t11;
     *out_edx = t10;
-    t12 = (XI_GLOBAL(uint32_t, 0x10662dccu));
-    pnx_esp = pnx_sp0_src - 0x4u;
-    t13 = TextInputFiles_ForwardOrExit(0u, XI_CAST(unsigned char *, t12), edi, t11, t10, 0u, in_esi, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+    t12 = g_10662dcc;
+    t13 = TextInputFiles_ForwardOrExit(0x0u, (uintptr_t)t12, edi, t11, t10, 0u, in_esi, out_eax, out_ecx, (uintptr_t)out_edx, &pnx_callee_esi);
     t14 = (*out_ecx);
-    t15 = (*out_edx);
-    if ((int32_t)t13 >= 0)
+    t15 = *out_edx;
+    if (((int32_t)t13) >= 0)
     {
         eax = t13;
         goto L_101fefef;
     }
     ecx = t14;
     edx = t15;
-    if (xi_ld32(self + (512)) == 0u)
+    if (self->f_200 == 0u)
     {
-        eax = xi_ld32(self + (512));
+        eax = self->f_200;
     }
     else
     {
-        eax = xi_ld32(self + (512));
+        eax = self->f_200;
         *out_eax = eax;
-        pnx_esp = pnx_sp0_src - 0xcu;
-        t16 = operator_delete(eax, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
-        xi_st32(self + (512), (uint32_t)(0u));
+        t16 = (uint32_t)operator_delete(eax, out_eax, out_ecx);
+        self->f_200 = 0u;
         eax = t16;
     }
-    xi_st32(self + (516), (uint32_t)(0u));
-    xi_st32(self + (520), (uint32_t)(0xffffffffu));
+    self->f_204 = 0u;
+    self->f_208 = 0xffffffffu;
     *out_ebx = in_ebx;
-    return eax & 0xffffff00u;
-L_101fefef: ;
-    xi_st32(self + (520), (uint32_t)(edi));
-L_101feff5: ;
+    return ((uint32_t)eax) & 0xffffff00u;
+L_101fefef:;
+    self->f_208 = edi;
+L_101feff5:;
     *out_ebx = in_ebx;
-    return (eax & 0xffffff00u) | 1u;
-    return eax;
+    return ((uint32_t)eax & 0xffffff00u) | 1u;
+    return (uint32_t)eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndMessage_load_knock_file(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) YkWndMessage_load_knock_file((struct o_101fef20_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11))

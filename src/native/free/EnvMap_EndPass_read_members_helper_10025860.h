@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void EnvMap_EndPass_read_members_helper(struct o_10025860_0 *param_1, uint32_t *out_eax);
+void EnvMap_EndPass_read_members_helper(struct o_10025860_0 *param_1, uintptr_t *out_eax);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define EnvMap_EndPass_read_members_helper(a0, a1) EnvMap_EndPass_read_members_helper((struct o_10025860_0 *)(uintptr_t)(a0), (a1))
+#define EnvMap_EndPass_read_members_helper(a0, a1) EnvMap_EndPass_read_members_helper((struct o_10025860_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
 #endif

@@ -1,15 +1,30 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10115220.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10115220 */
+#define XI_TYPED
 #include "FDtXiGetGmNoticeFile_10115220.h"
 
-uint32_t FDtXiGetGmNoticeFile()
+uintptr_t FDtXiGetGmNoticeFile(void)
 {
-if ((XI_GLOBAL(uint32_t, 0x104e1710u)) == 0u) goto L_1011524c;
-    if ((XI_GLOBAL(uint16_t, 0x104e1716u)) != 0u) goto L_1011524c;
-    if ((XI_GLOBAL(uint32_t, 0x104e1718u)) != 0u) goto L_1011524c;
-    if ((XI_GLOBAL(uint16_t, 0x104e1720u)) == 0u) goto L_1011524c;
-    return 0x1036c168u;
-L_1011524c: ;
+    if (g_104e1710 == 0u)
+    {
+        goto L_1011524c;
+    }
+    if ((*((uint16_t *)((unsigned char *)&g_104e1714.f_0_4 + 2))) != 0u)
+    {
+        goto L_1011524c;
+    }
+    if (g_104e1718 != 0u)
+    {
+        goto L_1011524c;
+    }
+    if (g_104e1720 == 0u)
+    {
+        goto L_1011524c;
+    }
+    return (uintptr_t)(&g_1036c168);
+L_1011524c:;
     return 0u;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FDtXiGetGmNoticeFile() ((uint32_t)(uintptr_t)FDtXiGetGmNoticeFile())

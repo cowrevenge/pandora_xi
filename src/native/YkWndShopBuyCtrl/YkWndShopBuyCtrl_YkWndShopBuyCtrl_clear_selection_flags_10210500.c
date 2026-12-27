@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "YkWndShopBuyCtrl_YkWndShopBuyCtrl_clear_selection_flags_10210500.h"
 
-void YkWndShopBuyCtrl_YkWndShopBuyCtrl_clear_selection_flags(struct o_10210500_0 *param_1)
+void YkWndShopBuyCtrl_YkWndShopBuyCtrl_clear_selection_flags(struct o_101ed560_0 *param_1)
 {
     param_1->f_d = (uint8_t)0;
     param_1->f_c = (uint8_t)0;
@@ -11,4 +11,4 @@ void YkWndShopBuyCtrl_YkWndShopBuyCtrl_clear_selection_flags(struct o_10210500_0
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndShopBuyCtrl_YkWndShopBuyCtrl_clear_selection_flags(a0) YkWndShopBuyCtrl_YkWndShopBuyCtrl_clear_selection_flags((struct o_10210500_0 *)(uintptr_t)(a0))
+#define YkWndShopBuyCtrl_YkWndShopBuyCtrl_clear_selection_flags(a0) YkWndShopBuyCtrl_YkWndShopBuyCtrl_clear_selection_flags((struct o_101ed560_0 *)(uintptr_t)(a0))

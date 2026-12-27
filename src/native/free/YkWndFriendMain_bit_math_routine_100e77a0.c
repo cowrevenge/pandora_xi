@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "YkWndFriendMain_bit_math_routine_100e77a0.h"
 
-uint32_t YkWndFriendMain_bit_math_routine(struct o_100e77a0_0 *arg1, uint32_t *out_edx)
+uint32_t YkWndFriendMain_bit_math_routine(struct o_100e7760_0 *arg1, uintptr_t *out_edx)
 {
     uint32_t cf;
     uint32_t eax;
@@ -45,15 +45,15 @@ uint32_t YkWndFriendMain_bit_math_routine(struct o_100e77a0_0 *arg1, uint32_t *o
             }
         }
     }
-    if (((eax >> 1u) & 0x3ffu) != arg1->a_1a[(int32_t)(edx & 7u)].m_0)
+    if (((eax >> 1u) & 0x3ffu) != arg1->a_1a[(int32_t)(edx & 7u)].f_0)
     {
         ecx = eax >> 1u;
-        edx = (uint32_t)(((int32_t)arg1->a_1a[(int32_t)(edx & 7u)].m_0) >> 0x1fu);
+        edx = (uint32_t)(((int32_t)arg1->a_1a[(int32_t)(edx & 7u)].f_0) >> 0x1fu);
         goto L_100e77ee;
     }
     ecx = eax >> 1u;
-    eax = arg1->a_1a[(int32_t)(edx & 7u)].m_0;
-    edx = (uint32_t)(((int32_t)arg1->a_1a[(int32_t)(edx & 7u)].m_0) >> 0x1fu);
+    eax = arg1->a_1a[(int32_t)(edx & 7u)].f_0;
+    edx = (uint32_t)(((int32_t)arg1->a_1a[(int32_t)(edx & 7u)].f_0) >> 0x1fu);
     if (0u == edx)
     {
         goto L_100e77fd;
@@ -68,4 +68,4 @@ L_100e77fd:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndFriendMain_bit_math_routine(a0, a1) YkWndFriendMain_bit_math_routine((struct o_100e77a0_0 *)(uintptr_t)(a0), (a1))
+#define YkWndFriendMain_bit_math_routine(a0, a1) YkWndFriendMain_bit_math_routine((struct o_100e7760_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

@@ -1,19 +1,18 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101ab6a0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101ab6a0 */
+#define XI_TYPED
 #include "FsGameServerStart_101ab6a0.h"
 #include "ErrorReport_NoOpVarargsB_10017d30.h"
 
-void FsGameServerStart(uint32_t param_1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+void FsGameServerStart(uint32_t param_1, uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
     char cVar1;
-    cVar1 = pnx_gcall_at(pnx_esp, 0x100fc3a0u, 0x7u, (uint32_t)(uintptr_t)(in_eax), (uint32_t)(uintptr_t)(param_1), (uint32_t)(uintptr_t)((*out_edx)), 2u, 180u, 270182992u);
-      if (cVar1 == '\0') {
+    cVar1 = XI_CALL((uintptr_t)c_100fc3a0, 0x7u, (uintptr_t)in_eax, (uintptr_t)param_1, (uintptr_t)((uint32_t)(*out_edx)), 2u, (uintptr_t)180u, (uintptr_t)270182992u);
+    if (cVar1 == '\0')
+    {
         (ErrorReport_NoOpVarargsB(), 0u);
-      }
-      return;
-/* COW_LIFTED END */
+    }
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsGameServerStart(a0, a1, a2, a3, a4) FsGameServerStart((a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

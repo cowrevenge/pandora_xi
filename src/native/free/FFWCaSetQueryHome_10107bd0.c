@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "FFWCaSetQueryHome_10107bd0.h"
 
-uint32_t FFWCaSetQueryHome(struct o_10107760_0 *arg1, uint32_t arg2)
+uint32_t FFWCaSetQueryHome(struct o_10107bd0_0 *arg1, uint32_t arg2)
 {
     uint32_t eax;
     uint32_t edx;
@@ -23,4 +23,4 @@ L_10107bf3:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FFWCaSetQueryHome(a0, a1) FFWCaSetQueryHome((struct o_10107760_0 *)(uintptr_t)(a0), (a1))
+#define FFWCaSetQueryHome(a0, a1) FFWCaSetQueryHome((struct o_10107bd0_0 *)(uintptr_t)(a0), (a1))

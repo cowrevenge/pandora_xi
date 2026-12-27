@@ -1,33 +1,34 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10028a50.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10028a50 */
+#define XI_TYPED
 #include "YmMcb_YmMcb_call_helper_10028a50.h"
 #include "Allocator_Generic_10311bfb.h"
 
-void YmMcb_YmMcb_call_helper(struct YmMcb *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+void YmMcb_YmMcb_call_helper(void *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-uint32_t eax;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t eax;
     uint32_t edx;
-    uint32_t t1;
+    struct o_10028a50_v1 *t1;
     uint32_t t2;
-
-    t1 = Allocator_Generic(0xcu, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
-    t2 = (*out_edx);
-    if (t1 == 0u)
+    t1 = ((struct o_10028a50_v1 *)Allocator_Generic(XI_ROOM(0xcu), &pnx_callee_eax, &pnx_callee_ecx, out_edx));
+    t2 = (uint32_t)(*out_edx);
+    if (t1 == 0)
     {
-        eax = t1;
+        eax = (uintptr_t)t1;
         edx = t2;
     }
     else
     {
-        eax = t1;
+        eax = (uintptr_t)t1;
         edx = t2;
-        xi_st32(XI_PTR(unsigned char *, eax) + (0), (uint32_t)(0x1032a5e8u));
-        xi_st32(XI_PTR(unsigned char *, eax) + (4), (uint32_t)(arg1));
-        xi_st16(XI_PTR(unsigned char *, eax) + (8), (uint16_t)(1u));
+        ((struct o_10028a50_v1 *)eax)->f_0 = (uintptr_t)c_1032a5e8;
+        ((struct o_10028a50_v1 *)eax)->f_4 = arg1;
+        ((struct o_10028a50_v1 *)eax)->f_8 = (uint16_t)1u;
     }
     *out_edx = edx;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YmMcb_YmMcb_call_helper(a0, a1, a2, a3, a4, a5) YmMcb_YmMcb_call_helper((void *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5))

@@ -4,8 +4,8 @@
 
 uint32_t menu_phase_mode_test(uint32_t param)
 {
-    uint32_t mask = g_1036e3a0;
-    uint32_t low = ((mask & param) != 0u) ? 1u : 0u;
-    return (mask & 0xFFFFFF00u) | low;
+    uintptr_t mask = g_1036e3a0;
+    uint32_t low = (((uint32_t)mask & param) != 0u) ? 1u : 0u;
+    return ((uint32_t)mask & 0xFFFFFF00u) | low;
     return 0u;
 }

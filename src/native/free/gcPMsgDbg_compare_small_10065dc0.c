@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "gcPMsgDbg_compare_small_10065dc0.h"
 
-void gcPMsgDbg_compare_small(struct o_10065dc0_0 *self, uint32_t arg1, uint32_t arg2, uint32_t *out_edx)
+void gcPMsgDbg_compare_small(struct o_10065dc0_0 *self, uint32_t arg1, uint32_t arg2, uintptr_t *out_edx)
 {
     uint32_t eax;
     uint32_t edx;
@@ -44,4 +44,4 @@ L_10065de4:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define gcPMsgDbg_compare_small(a0, a1, a2, a3) gcPMsgDbg_compare_small((struct o_10065dc0_0 *)(uintptr_t)(a0), (a1), (a2), (a3))
+#define gcPMsgDbg_compare_small(a0, a1, a2, a3) gcPMsgDbg_compare_small((struct o_10065dc0_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a3))

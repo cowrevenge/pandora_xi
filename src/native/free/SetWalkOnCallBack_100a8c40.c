@@ -1,21 +1,26 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100a8c40.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100a8c40 */
+#define XI_TYPED
 #include "SetWalkOnCallBack_100a8c40.h"
+
+/* not converted yet: XiActorHandle_GetActor */
+#ifdef XI_JUDGE32
 #include "XiActorHandle_GetActor_10081550.h"
-
-uint32_t SetWalkOnCallBack(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+#define XiActorHandle_GetActor(a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(XiActorHandle_GetActor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
+#else
+extern uintptr_t XiActorHandle_GetActor(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+#endif
+uintptr_t SetWalkOnCallBack(uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-*out_eax = XiActorHandle_GetActor(XI_CAST(unsigned char *, 0x1047D600u), (*out_edx), 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
-
-    if ((*out_eax) == 0u)
+    *out_eax = (uintptr_t)((struct o_100a8c20_t3 **)XiActorHandle_GetActor((uintptr_t)(&g_1047d600), (*out_edx), 0u, out_eax, out_edx));
+    if (((struct o_100a8c20_t3 **)(*out_eax)) == 0)
     {
-        return (*out_eax);
+        return (uintptr_t)((struct o_100a8c20_t3 **)(*out_eax));
     }
-
-    *out_edx = xi_ld32(XI_PTR(unsigned char *, *out_eax) + (0));
-    *out_eax = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, (*out_edx)) + (828))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((*out_eax)), 1u);
-
+    *out_edx = (uintptr_t)(*((struct o_100a8c20_t3 **)(*out_eax)));
+    *out_eax = XI_CALL((uintptr_t)((struct o_100a8c20_t3 *)(*out_edx))->f_33c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_100a8c20_t3 **)(*out_eax)), (uintptr_t)1u);
     return (*out_eax);
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define SetWalkOnCallBack(a0, a1, a2) ((uint32_t)(uintptr_t)SetWalkOnCallBack((uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2)))

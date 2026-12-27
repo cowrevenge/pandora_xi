@@ -1,21 +1,21 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10211e30.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10211e30 */
+#define XI_TYPED
 #include "menu_windowps_OnInitialUpdatePrimitive_a_step_ctor_inner_step_10211e30.h"
 #include "Allocator_Generic_10311bfb.h"
 
-uint32_t menu_windowps_OnInitialUpdatePrimitive_a_step_ctor_inner_step(unsigned char *self, uint32_t arg1, uint32_t pnx_sp0_src)
+uintptr_t menu_windowps_OnInitialUpdatePrimitive_a_step_ctor_inner_step(struct o_10211e30_0 *self, uintptr_t arg1)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t t1;
-    xi_st32(self + (0), (uint32_t)(0x1033bcb8u));
-    xi_st32(self + (8), (uint32_t)(arg1));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = Allocator_Generic(arg1, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
-    xi_st32(self + (4), (uint32_t)(t1));
-    return (uint32_t)(uintptr_t)(self);
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edx = 0u;
+    uint32_t t1;
+    self->f_0 = (uintptr_t)c_1033bcb8;
+    self->f_8 = arg1;
+    t1 = (uint32_t)Allocator_Generic(XI_ROOM(arg1), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    self->f_4 = t1;
+    return (uintptr_t)self;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define menu_windowps_OnInitialUpdatePrimitive_a_step_ctor_inner_step(a0, a1, a2) ((uint32_t)(uintptr_t)menu_windowps_OnInitialUpdatePrimitive_a_step_ctor_inner_step((struct o_10211e30_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1)))

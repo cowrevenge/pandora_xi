@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "TargetMenu_IsField8Zero_10150d90.h"
 
-uint32_t TargetMenu_IsField8Zero(struct o_10150d90_0 *self)
+uint32_t TargetMenu_IsField8Zero(struct o_100e70b0_0 *self)
 {
     uint32_t val = self->f_8;
     uint32_t al = (val == 0u) ? 1u : 0u;
@@ -11,4 +11,4 @@ uint32_t TargetMenu_IsField8Zero(struct o_10150d90_0 *self)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define TargetMenu_IsField8Zero(a0) TargetMenu_IsField8Zero((struct o_10150d90_0 *)(uintptr_t)(a0))
+#define TargetMenu_IsField8Zero(a0) TargetMenu_IsField8Zero((struct o_100e70b0_0 *)(uintptr_t)(a0))

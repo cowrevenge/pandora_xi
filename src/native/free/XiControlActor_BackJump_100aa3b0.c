@@ -4,7 +4,7 @@
 
 void XiControlActor_BackJump(struct o_100aa3b0_0 *param_1, uint32_t param_2, uint32_t param_3)
 {
-    param_1->f_110 = param_1;
+    param_1->f_110 = (uintptr_t)param_1;
     param_1->f_108 = param_2;
     param_1->f_10c = param_3;
     param_1->f_103 = (uint8_t)0;

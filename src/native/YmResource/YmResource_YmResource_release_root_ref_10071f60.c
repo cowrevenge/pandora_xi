@@ -1,16 +1,22 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10071f60 */
 #define XI_TYPED
 #include "YmResource_YmResource_release_root_ref_10071f60.h"
-#include "YmResource_YmResource_GetRootParent_10072240.h"
 
-void YmResource_YmResource_release_root_ref(uint32_t in_eax, uintptr_t *out_ecx, void *out_edx)
+/* not converted yet: YmResource_YmResource_GetRootParent */
+#ifdef XI_JUDGE32
+#include "YmResource_YmResource_GetRootParent_10072240.h"
+#define YmResource_YmResource_GetRootParent(a0, a1) (YmResource_YmResource_GetRootParent)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1))
+#else
+extern void YmResource_YmResource_GetRootParent(uintptr_t, uintptr_t *);
+#endif
+void YmResource_YmResource_release_root_ref(uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uintptr_t pnx_callee_eax = 0u;
-    uintptr_t iVar1;
-    iVar1 = (YmResource_YmResource_GetRootParent(*out_ecx, &pnx_callee_eax), pnx_callee_eax);
-    ((struct x_KzObject *)iVar1)->f_1c = (uint32_t)(((int32_t)((struct x_KzObject *)iVar1)->f_1c) + (-1));
+    struct o_10071f50_v2 *iVar1;
+    iVar1 = (YmResource_YmResource_GetRootParent((uintptr_t)((struct o_10071060_v17 *)(*out_ecx)), &pnx_callee_eax), ((struct o_10071f50_v2 *)pnx_callee_eax));
+    iVar1->f_1c = (uint32_t)(((int32_t)iVar1->f_1c) + (-1));
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmResource_YmResource_release_root_ref(a0, a1, a2) YmResource_YmResource_release_root_ref((a0), (uintptr_t *)(uintptr_t)(a1), (void *)(uintptr_t)(a2))
+#define YmResource_YmResource_release_root_ref(a0, a1, a2) YmResource_YmResource_release_root_ref((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

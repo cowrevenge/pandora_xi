@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "AbilitySortMenuSubF_OnKeyDown_inner_step_10144420.h"
 
-void AbilitySortMenuSubF_OnKeyDown_inner_step(struct o_10144420_0 *self, uint32_t arg1)
+void AbilitySortMenuSubF_OnKeyDown_inner_step(struct o_101443c0_0 *self, uint32_t arg1)
 {
     uint32_t eax;
     uint32_t t1;
@@ -63,4 +63,4 @@ void AbilitySortMenuSubF_OnKeyDown_inner_step(struct o_10144420_0 *self, uint32_
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define AbilitySortMenuSubF_OnKeyDown_inner_step(a0, a1) AbilitySortMenuSubF_OnKeyDown_inner_step((struct o_10144420_0 *)(uintptr_t)(a0), (a1))
+#define AbilitySortMenuSubF_OnKeyDown_inner_step(a0, a1) AbilitySortMenuSubF_OnKeyDown_inner_step((struct o_101443c0_0 *)(uintptr_t)(a0), (a1))

@@ -1,15 +1,13 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102778d0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102778d0 */
+#define XI_TYPED
 #include "sqmdIOWriteShaders_compute_helper_102778d0.h"
 
-void sqmdIOWriteShaders_compute_helper(uint32_t param_1, uint32_t *out_eax)
+void sqmdIOWriteShaders_compute_helper(struct o_102212e0_0 *param_1, uintptr_t *out_eax)
 {
-*out_eax = param_1;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *out_eax = (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param_1) + (104)) & 1); return;
-/* COW_LIFTED END */
+    *out_eax = (uintptr_t)param_1;
+    *out_eax = (uint32_t)(param_1->f_68 & 1);
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define sqmdIOWriteShaders_compute_helper(a0, a1) sqmdIOWriteShaders_compute_helper((struct o_102212e0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

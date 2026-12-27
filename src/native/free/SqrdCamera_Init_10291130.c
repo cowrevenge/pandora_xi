@@ -1,37 +1,23 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10291130.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10291130 */
+#define XI_TYPED
 #include "SqrdCamera_Init_10291130.h"
 
-void SqrdCamera_Init(uint32_t *param_1)
+void SqrdCamera_Init(struct o_10291130_0 *param_1)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0x70001);
-;
-      *(uint32_t *)((char *)(param_1) + 8u) = (uint32_t)(0x102910f0u);
-;
-      *(uint32_t *)((char *)(param_1) + 12u) = (uint32_t)(0x10291100u);
-;
-      *(uint32_t *)((char *)(param_1) + 16u) = (uint32_t)(0x10291190u);
-;
-      *(uint32_t *)((char *)(param_1) + 20u) = (uint32_t)(0x42340000);
-;
-      *(uint32_t *)((char *)(param_1) + 24u) = (uint32_t)(0x3dcccccd);
-;
-      *(uint32_t *)((char *)(param_1) + 28u) = (uint32_t)(0x447a0000);
-;
-      *(uint32_t *)((char *)(param_1) + 32u) = (uint32_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 36u) = (uint32_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 40u) = (uint32_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 44u) = (uint32_t)(0x3dcccccd);
-;
-      *(uint32_t *)((char *)(param_1) + 48u) = (uint32_t)(0x3f800000);
-;
-      return;
-/* COW_LIFTED END */
+    param_1->f_0 = 0x70001;
+    param_1->f_8 = (uintptr_t)c_102910f0;
+    param_1->f_c = (uintptr_t)c_10291100;
+    param_1->f_10 = (uintptr_t)c_10291190;
+    param_1->f_14 = 0x42340000;
+    param_1->f_18 = 0x3dcccccd;
+    param_1->f_1c = 0x447a0000;
+    param_1->f_20 = 0;
+    param_1->f_24 = 0;
+    param_1->f_28 = 0;
+    param_1->f_2c = 0x3dcccccd;
+    param_1->f_30 = 0x3f800000;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define SqrdCamera_Init(a0) SqrdCamera_Init((struct o_10291130_0 *)(uintptr_t)(a0))

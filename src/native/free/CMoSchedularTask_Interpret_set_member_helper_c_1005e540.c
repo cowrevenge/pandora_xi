@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CMoSchedularTask_Interpret_set_member_helper_c_1005e540.h"
 
-void CMoSchedularTask_Interpret_set_member_helper_c(struct o_1005e540_0 *param_1, uint32_t param_2, uint32_t *out_eax)
+void CMoSchedularTask_Interpret_set_member_helper_c(struct o_1005e540_0 *param_1, uint32_t param_2, uintptr_t *out_eax)
 {
     *out_eax = param_2;
     param_1->f_a0 = param_2;
@@ -10,4 +10,4 @@ void CMoSchedularTask_Interpret_set_member_helper_c(struct o_1005e540_0 *param_1
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CMoSchedularTask_Interpret_set_member_helper_c(a0, a1, a2) CMoSchedularTask_Interpret_set_member_helper_c((struct o_1005e540_0 *)(uintptr_t)(a0), (a1), (a2))
+#define CMoSchedularTask_Interpret_set_member_helper_c(a0, a1, a2) CMoSchedularTask_Interpret_set_member_helper_c((struct o_1005e540_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2))

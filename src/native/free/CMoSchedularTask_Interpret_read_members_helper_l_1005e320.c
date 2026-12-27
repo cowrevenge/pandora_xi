@@ -4,7 +4,7 @@
 
 uint32_t CMoSchedularTask_Interpret_read_members_helper_l(struct o_1005e320_0 *self)
 {
-    struct o_1005e320_ptr *ptr = self->f_c;
+    struct o_1005e320_v0 *ptr = self->f_c;
     return (uint32_t)((uint32_t)((uint32_t)((int32_t)((int16_t)ptr->f_1e))));
     return 0u;
 }

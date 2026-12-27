@@ -6,11 +6,11 @@ void CMoDistModelElem_forward_indirect_forward_helper_shared_step_inner_step(str
 {
     if (param_1->f_4 != 0)
     {
-        param_1->f_4->f_8 = param_1->f_8;
+        param_1->f_4->f_8 = (uintptr_t)param_1->f_8;
     }
     if (param_1->f_8 != 0)
     {
-        param_1->f_8->f_4 = param_1->f_4;
+        param_1->f_8->f_4 = (uintptr_t)param_1->f_4;
     }
     return;
 }

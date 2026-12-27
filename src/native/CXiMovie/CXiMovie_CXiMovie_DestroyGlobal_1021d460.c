@@ -1,25 +1,23 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1021d460.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1021d460 */
+#define XI_TYPED
 #include "CXiMovie_CXiMovie_DestroyGlobal_1021d460.h"
 #include "MenuPanels_ReleaseReturnTrue_1021d9a0.h"
 
-void CXiMovie_CXiMovie_DestroyGlobal(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void CXiMovie_CXiMovie_DestroyGlobal(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-*out_ecx = (XI_GLOBAL(uint32_t, 0x10666e7cu));
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    if ((XI_GLOBAL(uint32_t, 0x10666e7cu)) != (uint32_t)0x0) {
-        *out_eax = (MenuPanels_ReleaseReturnTrue(out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
-        if ((XI_GLOBAL(uint32_t, 0x10666e7cu)) != (uint32_t)0x0) {
-          pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x10666e7cu)) + (0))) + (24))), 0x10u, 0u, 0u, 0u, 1u, 1u);
-          XI_GLOBAL(uint32_t, 0x10666e7cu) = (uint32_t)((uint32_t)0x0);
-;
+    uintptr_t pnx_callee_ecx = 0u;
+    *out_ecx = (uintptr_t)g_10666e7c;
+    if (g_10666e7c != 0)
+    {
+        *out_eax = (MenuPanels_ReleaseReturnTrue(out_eax, &pnx_callee_ecx, out_edx), (uint32_t)(*out_eax));
+        if (g_10666e7c != 0)
+        {
+            XI_CALL((uintptr_t)g_10666e7c->f_0->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)1u);
+            g_10666e7c = 0;
         }
-      }
-      return;
-/* COW_LIFTED END */
+    }
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CXiMovie_CXiMovie_DestroyGlobal(a0, a1, a2) CXiMovie_CXiMovie_DestroyGlobal((uintptr_t *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

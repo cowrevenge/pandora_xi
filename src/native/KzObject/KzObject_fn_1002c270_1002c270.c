@@ -1,32 +1,36 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1002c270.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1002c270 */
+#define XI_TYPED
 #include "KzObject_fn_1002c270_1002c270.h"
-#include "KzObject_KzObject_sum_part_vertex_counts_1002a700.h"
 #include "XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack_1002b5a0.h"
 
-void KzObject_fn_1002c270(uint32_t param_1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
+/* not converted yet: KzObject_KzObject_sum_part_vertex_counts */
+#ifdef XI_JUDGE32
+#include "KzObject_KzObject_sum_part_vertex_counts_1002a700.h"
+#define KzObject_KzObject_sum_part_vertex_counts(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a13, a14, a15, a16, a17, a18) (KzObject_KzObject_sum_part_vertex_counts)((a0), (struct KzObject *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18))
+#else
+extern void KzObject_KzObject_sum_part_vertex_counts(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+void KzObject_fn_1002c270(uintptr_t param_1, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, void *in_edi, uint32_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ebp = 0u;
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-*out_edi = (*out_ecx);
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ebp = 0u;
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    *out_edi = (uint32_t)(*out_ecx);
     uint32_t this;
-    uint32_t piVar1;
-    piVar1 = (uint32_t)(XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack(param_1, &pnx_callee_eax), pnx_callee_eax);
-      this = (uint32_t)xi_ld32(XI_PTR(unsigned char *, piVar1) + (0));
-      while (this != (uint32_t)0x0) {
-        (KzObject_KzObject_sum_part_vertex_counts(0u, XI_CAST(struct KzObject *, 0u), this, param_1, 0, in_ebx, in_edi, in_esi, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0xcu), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u);
-        piVar1 = (uint32_t)(xi_ld32(XI_PTR(unsigned char *, piVar1) + (0)) + 4);
-        this = (uint32_t)xi_ld32(XI_PTR(unsigned char *, piVar1) + (0));
-      }
-      return;
-/* COW_LIFTED END */
+    uintptr_t piVar1;
+    piVar1 = (uintptr_t)(XiSkeletonActor_XiSkeletonActor_get_member_ptr_for_SetAttack(param_1, &pnx_callee_eax), ((uint32_t *)pnx_callee_eax));
+    this = *((uint32_t *)piVar1);
+    while (this != 0x0)
+    {
+        (KzObject_KzObject_sum_part_vertex_counts(0x0u, 0u, this, param_1, 0, in_ebx, (uintptr_t)in_edi, in_esi, in_ebp, in_ebx, (uintptr_t)in_edi, in_esi, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u);
+        piVar1 = (uint32_t)((*((uint32_t *)piVar1)) + 4);
+        this = *((uint32_t *)piVar1);
+    }
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define KzObject_fn_1002c270(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) KzObject_fn_1002c270((uintptr_t)(uintptr_t)(a0), (a1), (a2), (a3), (void *)(uintptr_t)(a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))

@@ -1,37 +1,40 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100fc7f0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100fc7f0 */
+#define XI_TYPED
 #include "gcZoneSendClientGameStatus_100fc7f0.h"
 #include "enQueSet_100ddd20.h"
-#include "gcZoneSendQueSearch_100fc3c0.h"
 #include "ntGameGetStatus_10103820.h"
 
-uint32_t gcZoneSendClientGameStatus(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: gcZoneSendQueSearch */
+#ifdef XI_JUDGE32
+#include "gcZoneSendQueSearch_100fc3c0.h"
+#define gcZoneSendQueSearch(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, ...) ((uintptr_t)(uint32_t)(gcZoneSendQueSearch)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11)))
+#else
+extern uintptr_t gcZoneSendQueSearch(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
+#endif
+uint32_t gcZoneSendClientGameStatus(void *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
-    uint32_t esi;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uintptr_t esi;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
     uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
+    uintptr_t t5;
+    uintptr_t t6;
     uint32_t t7;
-    if ((XI_GLOBAL(uint32_t, 0x104dfd98u)) == 0u)
+    if (g_104dfd98 == 0)
     {
-        eax = (XI_GLOBAL(uint32_t, 0x104dfd98u));
+        eax = g_104dfd98;
         goto L_100fc80e;
     }
-    *out_ecx = (uint32_t)(uintptr_t)(self);
+    *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 0xfu, 0u, 0u, (*out_ecx), 0u, edx, edx, 0xfu, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t1 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0xfu, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, edx, edx, 0xfu, out_eax, out_ecx, out_edx, 0xfu, 0xfu, 0u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
-    if (t1 != 0u)
+    if (t1 != 0)
     {
         ecx = t2;
         edx = t3;
@@ -39,18 +42,19 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         goto L_100fc812;
     }
     eax = t1;
-L_100fc80e: ;
-    return eax & 0xffffff00u;
-L_100fc812: ;
+L_100fc80e:;
+    return (uint32_t)eax & 0xffffff00u;
+L_100fc812:;
     *out_eax = esi + 4u;
     *out_ecx = ecx;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x4u;
     t4 = (ntGameGetStatus(esi + 4u, 0x20u), 0u);
     t5 = (*out_ecx);
     t6 = (*out_edx);
-    pnx_esp = pnx_sp0_src - 0x4u;
-    t7 = (enQueSet(esi, 0x24u, 0u, (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t7 = (enQueSet((struct o_100ddd20_0 *)esi, 0x24u, 0u, out_edx), 0u);
     return (t7 & 0xffffff00u) | 1u;
-    return eax;
+    return (uint32_t)eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define gcZoneSendClientGameStatus(a0, a1, a2, a3, a4, a5) gcZoneSendClientGameStatus((void *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

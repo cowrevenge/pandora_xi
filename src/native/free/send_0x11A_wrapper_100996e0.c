@@ -1,22 +1,20 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100996e0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100996e0 */
+#define XI_TYPED
 #include "send_0x11A_wrapper_100996e0.h"
 #include "send_0x11A_100fd620.h"
 
-uint32_t send_0x11A_wrapper(uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t send_0x11A_wrapper(uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
-uint32_t eax;
-    uint32_t edx;
+    uintptr_t pnx_callee_eax = 0u;
+    uint32_t eax;
+    uintptr_t edx;
     uint32_t t1;
-    uint32_t t2;
+    uintptr_t t2;
     uint32_t t3;
-
     *out_edx = in_edx;
-    t1 = send_0x11A(XI_CAST(unsigned char *, (*out_ecx)), in_edx, (pnx_esp - 0x4u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t1 = send_0x11A(((void *)(*out_ecx)), in_edx, &pnx_callee_eax, out_ecx, out_edx);
     t2 = (*out_edx);
-    if ((uint8_t)t1 == 0u)
+    if (((uint8_t)t1) == 0u)
     {
         eax = t1;
         edx = t2;
@@ -24,13 +22,15 @@ uint32_t eax;
     }
     eax = t1;
     edx = t2;
-    t3 = (XI_GLOBAL(uint8_t, 0x10485824u));
-    XI_GLOBAL(uint8_t, 0x10485824u) = (uint8_t)(t3 & 0xdfu);
-;
+    t3 = g_10485824.f_0_1;
+    g_10485824.f_0_1 = (uint8_t)(t3 & 0xdfu);
     *out_edx = edx;
     return (eax & 0xffffff00u) | 1u;
-L_100996f8: ;
+L_100996f8:;
     *out_edx = edx;
     return eax & 0xffffff00u;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define send_0x11A_wrapper(a0, a1, a2, a3) send_0x11A_wrapper((a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

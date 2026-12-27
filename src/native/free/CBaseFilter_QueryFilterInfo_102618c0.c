@@ -1,46 +1,54 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102618c0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102618c0 */
+#define XI_TYPED
 #include "CBaseFilter_QueryFilterInfo_102618c0.h"
-#include "wide_string_copy_bounded_102660b0.h"
 
-uint32_t CBaseFilter_QueryFilterInfo(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+/* not converted yet: wide_string_copy_bounded */
+#ifdef XI_JUDGE32
+#include "wide_string_copy_bounded_102660b0.h"
+#define wide_string_copy_bounded(a0, a1, a2, a3) ((uintptr_t)(uint32_t)(wide_string_copy_bounded)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3)))
+#else
+extern uintptr_t wide_string_copy_bounded(uintptr_t, uintptr_t, uintptr_t, uintptr_t);
+#endif
+uint32_t CBaseFilter_QueryFilterInfo(void *self, struct o_102618c0_1 *arg1, struct o_102618c0_2 *arg2, uint32_t in_edx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uintptr_t eax;
     uint32_t edx;
     uint32_t t1;
-    uint32_t t2;
+    uintptr_t t2;
     uint32_t t3;
-    if (arg2 != 0u) goto L_102618d2;
-    return 0x80004003u;
-L_102618d2: ;
-    if (xi_ld32(XI_PTR(unsigned char *, arg1) + (48)) == 0u)
+    if (arg2 != 0)
     {
-        xi_st16(XI_PTR(unsigned char *, arg2) + (0), (uint16_t)(0u));
+        goto L_102618d2;
+    }
+    return 0x80004003u;
+L_102618d2:;
+    if (arg1->f_30 == 0)
+    {
+        arg2->f_0 = (uint16_t)0u;
         edx = in_edx;
     }
     else
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (48));
+        eax = (uintptr_t)arg1->f_30;
         *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        wide_string_copy_bounded((unsigned char *)(uintptr_t)(uintptr_t)(self), arg2, eax, 0x80u);
-        t1 = (*out_edx);
+        wide_string_copy_bounded((uintptr_t)self, (uintptr_t)arg2, (uintptr_t)((struct o_1002d980_2 *)eax), 0x80u);
+        t1 = (uint32_t)(*out_edx);
         edx = t1;
     }
-    t2 = xi_ld32(XI_PTR(unsigned char *, arg1) + (52));
-    xi_st32(XI_PTR(unsigned char *, arg2) + (256), (uint32_t)(t2));
-    if (xi_ld32(XI_PTR(unsigned char *, arg1) + (52)) != 0u)
+    t2 = (uintptr_t)arg1->f_34;
+    arg2->f_100 = t2;
+    if (arg1->f_34 != 0)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (52));
+        eax = (uintptr_t)arg1->f_34;
         *out_edx = edx;
-        pnx_esp = pnx_sp0_src - 0x8u;
-        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax) + (0))) + (4))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, eax) + (0))), (uint32_t)(uintptr_t)(eax));
-        t3 = (*out_edx);
+        XI_CALL((uintptr_t)(*((struct o_10019030_0 **)eax))->f_4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*((struct o_10019030_0 **)eax)), (uintptr_t)((struct o_10019030_0 **)eax));
+        t3 = (uint32_t)(*out_edx);
         edx = t3;
     }
     *out_edx = edx;
     return 0u;
-    return eax;
+    return (uint32_t)eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CBaseFilter_QueryFilterInfo(a0, a1, a2, a3, a4, a5) CBaseFilter_QueryFilterInfo((void *)(uintptr_t)(a0), (struct o_102618c0_1 *)(uintptr_t)(a1), (struct o_102618c0_2 *)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a5))

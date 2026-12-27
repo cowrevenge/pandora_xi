@@ -1,31 +1,31 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1000a360.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1000a360 */
+#define XI_TYPED
 #include "KO_virtual_call_small_1000a360.h"
 
-uint32_t KO_virtual_call_small(unsigned char *self, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uintptr_t KO_virtual_call_small(struct o_10009680_0 *self, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t t1;
+    uint32_t t1;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
-    t1 = xi_ld32(self + (368));
-    t2 = xi_ld32(self + (364));
-    t3 = xi_ld32(self + (360));
-    t4 = xi_ld32(self + (356));
-    t5 = xi_ld32(self + (12));
+    uintptr_t t5;
+    struct o_10005600_0 *t6;
+    uintptr_t t7;
+    uintptr_t t8;
+    t1 = self->f_170;
+    t2 = self->f_16c;
+    t3 = self->f_168;
+    t4 = self->f_164;
+    t5 = (uintptr_t)self->f_c;
     *out_eax = t5;
-    *out_edx = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (12))) + (0));
-    t6 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (12))) + (0));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t7 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t6) + (144))), 0x10u, 0u, 0u, 0u, 8u, (uint32_t)(uintptr_t)(t4), (uint32_t)(uintptr_t)(t5), 0u, 0u, (uint32_t)(uintptr_t)(t4), (uint32_t)(uintptr_t)(t3), (uint32_t)(uintptr_t)(t2), (uint32_t)(uintptr_t)(t1));
+    *out_edx = (uintptr_t)(*self->f_c);
+    t6 = *self->f_c;
+    t7 = XI_CALL((uintptr_t)t6->f_90, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 8u, (uintptr_t)t4, (uintptr_t)t5, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)t4, (uintptr_t)t3, (uintptr_t)t2, (uintptr_t)t1);
     t8 = (*out_edx);
     *out_edx = t8;
     return t7;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define KO_virtual_call_small(a0, a1, a2, a3) ((uint32_t)(uintptr_t)KO_virtual_call_small((struct o_10009680_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))

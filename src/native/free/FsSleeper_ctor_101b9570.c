@@ -1,18 +1,17 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101b9570.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101b9570 */
+#define XI_TYPED
 #include "FsSleeper_ctor_101b9570.h"
 
-uint32_t FsSleeper_ctor(unsigned char *self, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_esi)
+uintptr_t FsSleeper_ctor(struct o_101b9570_0 *self, uint32_t in_esi, uintptr_t *out_esi)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t t1;
-    ;
-
-    xi_st32(self + (0), (uint32_t)(0x10337b18u));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    t1 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x103291b8u)), 0x10u, 0u, 0u, 0u, 4u, 0u, 0u, 1u, 0u);   /* kernel32.dll!CreateEventA */
-    xi_st32(self + (4), (uint32_t)(t1));
+    uintptr_t t1;
+    self->f_0 = (uintptr_t)c_10337b18;
+    t1 = XI_CALL((uintptr_t)g_103291b8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)1u, (uintptr_t)0u);
+    self->f_4 = t1;
     *out_esi = in_esi;
-    return (uint32_t)(uintptr_t)(self);
+    return (uintptr_t)self;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsSleeper_ctor(a0, a1, a2, a3) ((uint32_t)(uintptr_t)FsSleeper_ctor((struct o_101b9570_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3)))

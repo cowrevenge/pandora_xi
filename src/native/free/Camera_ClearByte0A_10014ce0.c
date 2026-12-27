@@ -4,6 +4,6 @@
 
 void Camera_ClearByte0A(void)
 {
-    ((struct o_10014d20_ecx *)g_104568fc)->f_a_1 = (uint8_t)0;
+    ((struct o_10014d20_v0 *)g_104568fc)->f_a = (uint8_t)0;
     return;
 }

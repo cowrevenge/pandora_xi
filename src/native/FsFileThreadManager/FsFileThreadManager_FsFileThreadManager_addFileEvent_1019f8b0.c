@@ -1,21 +1,37 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1019f8b0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1019f8b0 */
+#define XI_TYPED
 #include "FsFileThreadManager_FsFileThreadManager_addFileEvent_1019f8b0.h"
-#include "FsFileQueue_addFileEvent_101a0be0.h"
-#include "FsFileThreadSync_fileAwake_101a0910.h"
-#include "FsFileThreadSync_mainSleep_101a0930.h"
 
-uint32_t FsFileThreadManager_FsFileThreadManager_addFileEvent(struct FsFileThreadManager *self, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+/* not converted yet: FsFileThreadSync_fileAwake */
+#ifdef XI_JUDGE32
+#include "FsFileThreadSync_fileAwake_101a0910.h"
+#define FsFileThreadSync_fileAwake(a0, a1, a2) (FsFileThreadSync_fileAwake)((uint32_t *)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2))
+#else
+extern void FsFileThreadSync_fileAwake(uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+/* not converted yet: FsFileThreadSync_mainSleep */
+#ifdef XI_JUDGE32
+#include "FsFileThreadSync_mainSleep_101a0930.h"
+#define FsFileThreadSync_mainSleep(a0, a1, a2, a4, a5, a6) (FsFileThreadSync_mainSleep)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
+#else
+extern void FsFileThreadSync_mainSleep(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+/* not converted yet: FsFileQueue_addFileEvent */
+#ifdef XI_JUDGE32
+#include "FsFileQueue_addFileEvent_101a0be0.h"
+#define FsFileQueue_addFileEvent(a0, a1, a2, a4) ((uintptr_t)(uint32_t)(FsFileQueue_addFileEvent)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4)))
+#else
+extern uintptr_t FsFileQueue_addFileEvent(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+#endif
+uint32_t FsFileThreadManager_FsFileThreadManager_addFileEvent(struct o_1019f8b0_0 *self, struct o_100684f0_2 *arg1, uintptr_t in_edx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uint32_t eax;
     uint32_t ebx;
-    uint32_t edx;
-    uint32_t esi;
-    uint32_t t1;
+    uintptr_t edx;
+    uintptr_t esi;
+    struct o_1019f8b0_v0 *t1;
     uint32_t t10;
     uint32_t t11;
     uint32_t t2;
@@ -23,14 +39,13 @@ uint32_t eax;
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
-    uint32_t t7;
+    uintptr_t t7;
     uint32_t t8;
     uint32_t t9;
-    t1 = ((uint32_t)(uintptr_t)self->m_threadSync);
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = FsFileQueue_addFileEvent(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, t1) + (4))), arg1, in_edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
-    t3 = (*out_edx);
-    if ((int32_t)t2 >= 0)
+    t1 = self->f_8;
+    t2 = ((uint32_t)FsFileQueue_addFileEvent((uintptr_t)t1->f_4, (uintptr_t)arg1, in_edx, out_edx));
+    t3 = (uint32_t)(*out_edx);
+    if (((int32_t)t2) >= 0)
     {
         edx = t3;
         esi = t2;
@@ -38,21 +53,19 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     }
     edx = t3;
     ebx = 0u;
-L_1019f8ce: ;
-    pnx_esp = pnx_sp0_src - 0x10u;
-    t4 = (FsFileThreadSync_fileAwake(&pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
-    t5 = (*out_edx);
-    if ((int32_t)t4 < 0)
+L_1019f8ce:;
+    t4 = (FsFileThreadSync_fileAwake(&pnx_callee_eax, &pnx_callee_ecx, out_edx), (uint32_t)pnx_callee_eax);
+    t5 = (uint32_t)(*out_edx);
+    if (((int32_t)t4) < 0)
     {
         eax = t4;
         edx = t5;
         goto L_1019f917;
     }
     edx = t5;
-    pnx_esp = pnx_sp0_src - 0x10u;
-    t6 = (FsFileThreadSync_mainSleep((uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)self->m_threadSync)), 0x3e8u, esi, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
+    t6 = (FsFileThreadSync_mainSleep((uintptr_t)self->f_8, 0x3e8u, (uintptr_t)((struct o_100141c0_0 *)esi), &pnx_callee_eax, &pnx_callee_ecx, out_edx), (uint32_t)pnx_callee_eax);
     t7 = (*out_edx);
-    if ((int32_t)t6 < 0)
+    if (((int32_t)t6) < 0)
     {
         eax = t6;
         edx = t7;
@@ -60,34 +73,38 @@ L_1019f8ce: ;
     }
     eax = t6;
     edx = t7;
-    if ((int32_t)(ebx + 0x3e8u) >= 100000) goto L_1019f917;
+    if (((int32_t)(ebx + 0x3e8u)) >= 100000)
+    {
+        goto L_1019f917;
+    }
     ebx = ebx + 0x3e8u;
-    pnx_esp = pnx_sp0_src - 0x10u;
-    t8 = FsFileQueue_addFileEvent(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ((uint32_t)(uintptr_t)self->m_threadSync)) + (4))), arg1, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_edx));
-    t9 = (*out_edx);
-    if ((int32_t)t8 < 0)
+    t8 = ((uint32_t)FsFileQueue_addFileEvent((uintptr_t)self->f_8->f_4, (uintptr_t)arg1, edx, out_edx));
+    t9 = (uint32_t)(*out_edx);
+    if (((int32_t)t8) < 0)
     {
         edx = t9;
         goto L_1019f8ce;
     }
     edx = t9;
     esi = t8;
-L_1019f90b: ;
-    pnx_esp = pnx_sp0_src - 0x10u;
-    t10 = (FsFileThreadSync_fileAwake(&pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
-    t11 = (*out_edx);
-    if ((int32_t)t10 >= 0)
+L_1019f90b:;
+    t10 = (FsFileThreadSync_fileAwake(&pnx_callee_eax, &pnx_callee_ecx, out_edx), (uint32_t)pnx_callee_eax);
+    t11 = (uint32_t)(*out_edx);
+    if (((int32_t)t10) >= 0)
     {
         edx = t11;
         goto L_1019f921;
     }
     eax = t10;
     edx = t11;
-L_1019f917: ;
+L_1019f917:;
     *out_edx = edx;
     return 0xffffffffu;
-L_1019f921: ;
-    *out_edx = edx;
-    return esi;
+L_1019f921:;
+    *out_edx = (uint32_t)edx;
+    return (uint32_t)esi;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsFileThreadManager_FsFileThreadManager_addFileEvent(a0, a1, a2, a3, a4) FsFileThreadManager_FsFileThreadManager_addFileEvent((struct o_1019f8b0_0 *)(uintptr_t)(a0), (struct o_100684f0_2 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4))

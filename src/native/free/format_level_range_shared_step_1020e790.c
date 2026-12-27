@@ -1,26 +1,30 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1020e790.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1020e790 */
+#define XI_TYPED
 #include "format_level_range_shared_step_1020e790.h"
 
-void format_level_range_shared_step(uint32_t param_1, uint32_t *out_eax)
+void format_level_range_shared_step(uintptr_t param_1, uintptr_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
     short sVar1;
-    uint32_t puVar2;
-    int iVar3;
+    uintptr_t puVar2;
+    uint32_t iVar3;
     iVar3 = 0;
-      sVar1 = 5;
-      puVar2 = 0x1033b430u;
-      do {
-        if ((int)sVar1 == (param_1 & 0xffff)) {
-          *out_eax = (uint32_t)(0x1033b430u + iVar3 * 6); return;
+    sVar1 = 5;
+    puVar2 = (uintptr_t)(&g_1033b430);
+    do
+    {
+        if (((int)sVar1) == ((uint32_t)param_1 & 0xffff))
+        {
+            *out_eax = (uintptr_t)(&g_1033b430.a_0[(int32_t)iVar3]);
+            return;
         }
-        sVar1 = xi_ld16(XI_PTR(unsigned char *, puVar2) + (6));
-        puVar2 = puVar2 + 6;
+        sVar1 = ((struct o_1020e790_v2 *)puVar2)[1].f_0;
+        puVar2 = (uintptr_t)((((struct o_1020e790_v2 *)puVar2) + (1)));
         iVar3 = iVar3 + 1;
-      } while (0 < sVar1);
-      *out_eax = (uint32_t)((uint32_t)0x0); return;
-/* COW_LIFTED END */
+    }
+    while (0 < sVar1);
+    *out_eax = 0x0;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define format_level_range_shared_step(a0, a1) format_level_range_shared_step((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

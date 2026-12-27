@@ -1,13 +1,12 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100a0580.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100a0580 */
+#define XI_TYPED
 #include "net_get_pending_tag_count_100a0580.h"
 
-void net_get_pending_tag_count(uint32_t *out_eax)
+void net_get_pending_tag_count(uintptr_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *out_eax = (uint32_t)((XI_GLOBAL(uint32_t, 0x1047fb3au))); return;
-/* COW_LIFTED END */
+    *out_eax = g_1047fb3a.f_0_4;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define net_get_pending_tag_count(a0) net_get_pending_tag_count((uintptr_t *)(uintptr_t)(a0))

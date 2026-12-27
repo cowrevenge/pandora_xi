@@ -1,10 +1,13 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101c4c10.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101c4c10 */
+#define XI_TYPED
 #include "XiFileManager_getAnyFileStat_101c4c10.h"
 
-uint32_t XiFileManager_getAnyFileStat(unsigned char *self)
+uintptr_t XiFileManager_getAnyFileStat(struct o_10019030_0 *self)
 {
-const uint32_t new_self = xi_ld32(self + (4));
-    return pnx_gcall(0x101c25d0u, 0x0u, 0u, 0u, 0u, 0u);
+    uint32_t new_self = self->f_4;
+    return XI_CALL((uintptr_t)c_101c25d0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiFileManager_getAnyFileStat(a0) ((uint32_t)(uintptr_t)XiFileManager_getAnyFileStat((struct o_10019030_0 *)(uintptr_t)(a0)))

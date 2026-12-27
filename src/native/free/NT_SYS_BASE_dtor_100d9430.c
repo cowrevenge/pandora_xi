@@ -1,22 +1,29 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100d9430.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100d9430 */
+#define XI_TYPED
 #include "NT_SYS_BASE_dtor_100d9430.h"
+
+/* not converted yet: NT_SYS_BASE_End */
+#ifdef XI_JUDGE32
 #include "NT_SYS_BASE_End_100d9830.h"
-
-void NT_SYS_BASE_dtor(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+#define NT_SYS_BASE_End(a0) (NT_SYS_BASE_End)((uint32_t)(uintptr_t)(a0))
+#else
+extern void NT_SYS_BASE_End(uintptr_t);
+#endif
+void NT_SYS_BASE_dtor(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    if ((XI_GLOBAL(uint32_t, 0x1048fdf8u)) == (uint32_t)0x0) {
+    if (g_1048fdf8 == 0)
+    {
         (NT_SYS_BASE_End(0u), 0u);
-        if ((XI_GLOBAL(uint32_t, 0x1048fdf4u)) == 0) {
-          *out_eax = (uint32_t)(0xffffffff); return;
+        if (g_1048fdf4 == 0)
+        {
+            *out_eax = 0xffffffff;
+            return;
         }
-        XI_GLOBAL(uint32_t, 0x1048fdf8u) = (uint32_t)(0x1048beb8u);
-;
-      }
-      *out_eax = (uint32_t)(0); return;
-/* COW_LIFTED END */
+        g_1048fdf8 = (uintptr_t)(&g_1048beb8);
+    }
+    *out_eax = 0;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define NT_SYS_BASE_dtor(a0, a1, a2) NT_SYS_BASE_dtor((uintptr_t *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

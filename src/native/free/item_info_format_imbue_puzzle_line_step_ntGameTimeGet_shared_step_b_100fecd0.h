@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void item_info_format_imbue_puzzle_line_step_ntGameTimeGet_shared_step_b(uint32_t param_1, struct o_100fecd0_1 *param_2, uint32_t *out_eax);
+void item_info_format_imbue_puzzle_line_step_ntGameTimeGet_shared_step_b(uintptr_t param_1, struct o_100fecd0_1 *param_2, uintptr_t *out_eax);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define item_info_format_imbue_puzzle_line_step_ntGameTimeGet_shared_step_b(a0, a1, a2) item_info_format_imbue_puzzle_line_step_ntGameTimeGet_shared_step_b((a0), (struct o_100fecd0_1 *)(uintptr_t)(a1), (a2))
+#define item_info_format_imbue_puzzle_line_step_ntGameTimeGet_shared_step_b(a0, a1, a2) item_info_format_imbue_puzzle_line_step_ntGameTimeGet_shared_step_b((uintptr_t)(uintptr_t)(a0), (struct o_100fecd0_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))
 #endif

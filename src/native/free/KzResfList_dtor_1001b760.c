@@ -1,19 +1,19 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1001b760.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1001b760 */
+#define XI_TYPED
 #include "KzResfList_dtor_1001b760.h"
 #include "KzNode_dtor_1002c790.h"
 #include "KzResfList_KzResfList_release_owned_1001b7d0.h"
 
-void KzResfList_dtor(unsigned char *self, uint32_t saved_esi, uint32_t pnx_sp0_src, uint32_t *out_esi)
+void KzResfList_dtor(struct o_1001b760_0 *self, uint32_t saved_esi, uintptr_t *out_esi)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
-xi_st32(self + (0), (uint32_t)(0x1032a2e0u));
-
-    *out_esi = (uint32_t)(uintptr_t)(self);
-    (KzResfList_KzResfList_release_owned((struct KzResfList *)(uintptr_t)(uintptr_t)(self), 0u, 0u, 0u, (pnx_esp - 0x4u), &pnx_callee_eax, &pnx_callee_edx), 0u);
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_edx = 0u;
+    self->f_0 = (uintptr_t)c_1032a2e0;
+    *out_esi = (uintptr_t)self;
+    (KzResfList_KzResfList_release_owned((struct o_1001b7d0_0 *)self, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx), 0u);
     *out_esi = saved_esi;
-
-    (KzNode_dtor((uint32_t *)(uintptr_t)(uintptr_t)(self)), 0u);
+    (KzNode_dtor((uintptr_t *)self), 0u);
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define KzResfList_dtor(a0, a1, a2, a3) KzResfList_dtor((struct o_1001b760_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3))

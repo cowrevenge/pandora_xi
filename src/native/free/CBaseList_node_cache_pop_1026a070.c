@@ -1,71 +1,73 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1026a070.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1026a070 */
+#define XI_TYPED
 #include "CBaseList_node_cache_pop_1026a070.h"
 
-uint32_t CBaseList_node_cache_pop(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t *out_edx)
+uint32_t CBaseList_node_cache_pop(struct o_1026a070_0 *self, struct o_1026a070_1 *arg1, struct o_10269ff0_0 *arg2, uint32_t in_edx, uintptr_t *out_edx)
 {
-uint32_t eax;
+    uintptr_t eax;
     uint32_t edi;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t2;
+    struct o_1007e220_1 *t3;
     uint32_t t4;
     uint32_t t5;
-
-    if (arg1 == 0u)
+    if (arg1 == 0)
     {
         edx = in_edx;
     }
     else
     {
-        eax = arg1;
+        eax = (uintptr_t)arg1;
         edi = 0u;
-L_1026a07e: ;
-        if (xi_ld32(XI_PTR(unsigned char *, eax) + (4)) != 0u)
+    L_1026a07e:;
+        if (((struct o_1026a070_v3 *)eax)->f_4 != 0)
         {
-            eax = xi_ld32(XI_PTR(unsigned char *, eax) + (4));
+            eax = (uintptr_t)((struct o_1026a070_v3 *)eax)->f_4;
             edi = edi + 1u;
             goto L_1026a07e;
         }
         edi = edi + 1u;
-        if (xi_ld32(XI_PTR(unsigned char *, arg2) + (0)) != 0u)
+        if (arg2->f_0 != 0)
         {
-            edx = xi_ld32(XI_PTR(unsigned char *, arg2) + (0));
-            t1 = xi_ld32(self + (4));
-            xi_st32(XI_PTR(unsigned char *, edx) + (0), (uint32_t)(t1));
+            edx = (uintptr_t)arg2->f_0;
+            t1 = (uintptr_t)self->f_4;
+            *((uintptr_t *)edx) = t1;
         }
-        if (xi_ld32(self + (4)) != 0u)
+        if (self->f_4 != 0)
         {
-            edx = xi_ld32(self + (4));
-            xi_st32(XI_PTR(unsigned char *, edx) + (4), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, arg2) + (0))));
+            edx = (uintptr_t)self->f_4;
+            ((struct o_10109e50_v18 *)edx)->f_4 = (uintptr_t)arg2->f_0;
         }
-        if (xi_ld32(XI_PTR(unsigned char *, arg2) + (4)) == 0u)
+        if (arg2->f_4 == 0)
         {
-            t2 = xi_ld32(self + (4));
-            xi_st32(XI_PTR(unsigned char *, arg2) + (4), (uint32_t)(t2));
+            t2 = (uintptr_t)self->f_4;
+            arg2->f_4 = t2;
         }
-        t3 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
-        xi_st32(self + (4), (uint32_t)(t3));
-        if (t3 == 0u)
+        t3 = arg1->f_0;
+        self->f_4 = (struct o_10109e50_v18 *)t3;
+        if (t3 == 0)
         {
-            edx = t3;
-            xi_st32(self + (0), (uint32_t)(edx));
+            edx = (uintptr_t)t3;
+            self->f_0 = edx;
         }
-        xi_st32(XI_PTR(unsigned char *, arg2) + (0), (uint32_t)(arg1));
-        if (xi_ld32(self + (4)) != 0u)
+        arg2->f_0 = (uintptr_t *)arg1;
+        if (self->f_4 != 0)
         {
-            edx = xi_ld32(self + (4));
-            xi_st32(XI_PTR(unsigned char *, edx) + (4), (uint32_t)(0u));
+            edx = (uintptr_t)self->f_4;
+            ((struct o_10109e50_v18 *)edx)->f_4 = 0u;
         }
-        xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(0u));
-        t4 = xi_ld32(self + (8)) - edi;
-        xi_st32(self + (8), (uint32_t)(t4));
-        t5 = edi + xi_ld32(XI_PTR(unsigned char *, arg2) + (8));
-        xi_st32(XI_PTR(unsigned char *, arg2) + (8), (uint32_t)(t5));
+        arg1->f_0 = 0;
+        t4 = self->f_8 - edi;
+        self->f_8 = t4;
+        t5 = edi + arg2->f_8;
+        arg2->f_8 = t5;
         edx = t4;
     }
-    *out_edx = edx;
+    *out_edx = (uint32_t)edx;
     return 1u;
-    return eax;
+    return (uint32_t)eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CBaseList_node_cache_pop(a0, a1, a2, a3, a4) CBaseList_node_cache_pop((struct o_1026a070_0 *)(uintptr_t)(a0), (struct o_1026a070_1 *)(uintptr_t)(a1), (struct o_10269ff0_0 *)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a4))

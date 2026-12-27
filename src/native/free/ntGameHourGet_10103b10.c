@@ -7,7 +7,7 @@ uintptr_t ntGameHourGet(uintptr_t param, uintptr_t *out_edx)
     uint32_t rem = (uint32_t)param % 0xd80u;
     uint64_t prod = ((uint64_t)0x38e38e39u) * ((uint64_t)rem);
     uintptr_t edx = (uint32_t)(prod >> 32);
-    edx >>= 5;
+    edx = (uint32_t)edx >> (5);
     *out_edx = edx;
     return edx;
     return 0u;

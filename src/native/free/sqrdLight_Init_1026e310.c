@@ -1,37 +1,23 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1026e310.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1026e310 */
+#define XI_TYPED
 #include "sqrdLight_Init_1026e310.h"
 
-void sqrdLight_Init(uint32_t *param_1)
+void sqrdLight_Init(struct o_1026e310_0 *param_1)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *(uint32_t *)((char *)(param_1) + 20u) = (uint32_t)(0x3f800000);
-;
-      *(uint32_t *)((char *)(param_1) + 24u) = (uint32_t)(0x3f800000);
-;
-      *(uint32_t *)((char *)(param_1) + 28u) = (uint32_t)(0x3f800000);
-;
-      *(uint32_t *)((char *)(param_1) + 32u) = (uint32_t)(0x3f800000);
-;
-      *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0x70002);
-;
-      *(uint32_t *)((char *)(param_1) + 36u) = (uint32_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 44u) = (uint32_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 8u) = (uint32_t)(0x1026e2d0u);
-;
-      *(uint32_t *)((char *)(param_1) + 12u) = (uint32_t)(0x1026e2e0u);
-;
-      *(uint32_t *)((char *)(param_1) + 16u) = (uint32_t)(0x1026e370u);
-;
-      *(uint32_t *)((char *)(param_1) + 48u) = (uint32_t)(1);
-;
-      *(uint32_t *)((char *)(param_1) + 52u) = (uint32_t)(1);
-;
-      return;
-/* COW_LIFTED END */
+    param_1->f_14 = 0x3f800000;
+    param_1->f_18 = 0x3f800000;
+    param_1->f_1c = 0x3f800000;
+    param_1->f_20 = 0x3f800000;
+    param_1->f_0 = 0x70002;
+    param_1->f_24 = 0;
+    param_1->f_2c = 0;
+    param_1->f_8 = (uintptr_t)c_1026e2d0;
+    param_1->f_c = (uintptr_t)c_1026e2e0;
+    param_1->f_10 = (uintptr_t)c_1026e370;
+    param_1->f_30 = 1;
+    param_1->f_34 = 1;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define sqrdLight_Init(a0) sqrdLight_Init((struct o_1026e310_0 *)(uintptr_t)(a0))

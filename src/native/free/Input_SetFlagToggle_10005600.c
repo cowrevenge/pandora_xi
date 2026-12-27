@@ -19,7 +19,7 @@ void Input_SetFlagToggle(struct o_10005600_0 *self, uint32_t arg1, uint32_t in_e
     }
     t1 = g_10455c37;
     g_10455c37 = (uint8_t)0u;
-    g_10455c41 = (uint8_t)((uint8_t)t1);
+    *((uint8_t *)((unsigned char *)&g_10455c3e.f_0_4 + 3)) = (uint8_t)((uint8_t)t1);
     g_10455c42 = (uint8_t)1u;
     eax = (eax & 0xffffff00u) | t1;
 L_10005640:;
@@ -27,7 +27,7 @@ L_10005640:;
     {
         if (((uint8_t)eax) == 1u)
         {
-            g_10455c40 = (uint8_t)((uint8_t)eax);
+            *((uint8_t *)((unsigned char *)&g_10455c3e.f_0_4 + 2)) = (uint8_t)((uint8_t)eax);
         }
     }
 L_10005651:;
@@ -37,7 +37,7 @@ L_1000562c:;
     {
         goto L_10005651;
     }
-    t2 = g_10455c41;
+    t2 = *((uint8_t *)((unsigned char *)&g_10455c3e.f_0_4 + 3));
     g_10455c42 = (uint8_t)0u;
     g_10455c37 = (uint8_t)((uint8_t)t2);
     eax = (eax & 0xffffff00u) | t2;

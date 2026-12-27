@@ -1,20 +1,19 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100ad300.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100ad300 */
+#define XI_TYPED
 #include "XiDoorActor_GetDoorMatrix_100ad300.h"
 #include "map_object_get_matrix_ptr_10171030.h"
 
-uint32_t XiDoorActor_GetDoorMatrix(uint32_t *param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uintptr_t XiDoorActor_GetDoorMatrix(struct o_100ad300_0 *param_1, struct o_100ad300_1 *in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    if ((*(uint32_t *)((char *)(param_1) + 1636u)) == 0) {
+    if (param_1->f_664 == 0)
+    {
         return 0;
-      }
-      return (map_object_get_matrix_ptr(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx), in_eax), 0u);
-      return 1;
-    return 0;   /* fell through: no tail call taken, run the epilogue */
-/* COW_LIFTED END */
+    }
+    return (map_object_get_matrix_ptr((struct o_10171030_0 *)((struct o_100ad300_2 *)(*out_ecx)), (*out_edx), (struct o_10171030_2 *)in_eax), 0u);
+    return 1;
+    return 0;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiDoorActor_GetDoorMatrix(a0, a1, a2, a3) ((uint32_t)(uintptr_t)XiDoorActor_GetDoorMatrix((struct o_100ad300_0 *)(uintptr_t)(a0), (struct o_100ad300_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3)))

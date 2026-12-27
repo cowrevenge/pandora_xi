@@ -1,21 +1,27 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100ef5b0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100ef5b0 */
+#define XI_TYPED
 #include "gcLoginZoneProc_100ef5b0.h"
+
+/* not converted yet: NetCellFont_UpdateSession */
+#ifdef XI_JUDGE32
 #include "NetCellFont_UpdateSession_100f9d50.h"
-
-void gcLoginZoneProc(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+#define NetCellFont_UpdateSession(a0, a1, a2, a3, a4, a5, a6) (NetCellFont_UpdateSession)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
+#else
+extern void NetCellFont_UpdateSession(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t);
+#endif
+void gcLoginZoneProc(uintptr_t *out_eax, uintptr_t *out_ecx, struct o_10003710_v50 *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-*out_eax = (XI_GLOBAL(uint32_t, 0x104df770u));
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    if ((XI_GLOBAL(uint32_t, 0x104df770u)) == 0) {
-        *out_eax = (uint32_t)(0xffffffff); return;
-      }
-      (NetCellFont_UpdateSession((XI_GLOBAL(uint32_t, 0x104df770u)), 0u, 0u, 0u, 0u, &pnx_callee_ecx, out_edx), 0u);
-      *out_eax = (uint32_t)(1); return;
-/* COW_LIFTED END */
+    uintptr_t pnx_callee_ecx = 0u;
+    *out_eax = g_104df770;
+    if (g_104df770 == 0)
+    {
+        *out_eax = 0xffffffff;
+        return;
+    }
+    (NetCellFont_UpdateSession(g_104df770, 0u, 0u, 0u, 0u, &pnx_callee_ecx, (uintptr_t)out_edx), 0u);
+    *out_eax = 1;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define gcLoginZoneProc(a0, a1, a2) gcLoginZoneProc((uintptr_t *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (struct o_10003710_v50 *)(uintptr_t)(a2))

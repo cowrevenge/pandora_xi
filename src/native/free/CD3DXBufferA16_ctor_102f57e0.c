@@ -1,16 +1,15 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102f57e0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102f57e0 */
+#define XI_TYPED
 #include "CD3DXBufferA16_ctor_102f57e0.h"
 #include "CD3DXBuffer_ctor_102f57c8.h"
 
-void CD3DXBufferA16_ctor(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void CD3DXBufferA16_ctor(struct o_102f55e4_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    (CD3DXBuffer_ctor(XI_CAST(uint32_t *, param_1)), 0u);
-      xi_st32(XI_PTR(unsigned char *, *out_ecx) + (0), (uint32_t)(0x103485fcu));
-      *out_eax = (uint32_t)((*out_ecx)); return;
-/* COW_LIFTED END */
+    (CD3DXBuffer_ctor((struct o_102f57c8_0 *)param_1), 0u);
+    ((struct o_102f55e4_0 *)(*out_ecx))->f_0 = (struct o_n4374 *)c_103485fc;
+    *out_eax = (uintptr_t)((struct o_102f55e4_0 *)(*out_ecx));
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CD3DXBufferA16_ctor(a0, a1, a2, a3) CD3DXBufferA16_ctor((struct o_102f55e4_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "YmScheduler_YmScheduler_set_owner_slot_value_10034170.h"
 
-void YmScheduler_YmScheduler_set_owner_slot_value(struct o_10034170_0 *param_1, uint32_t param_2, uint32_t *out_eax)
+void YmScheduler_YmScheduler_set_owner_slot_value(struct o_10019a30_0 *param_1, uint32_t param_2, uintptr_t *out_eax)
 {
     *out_eax = param_2;
     *param_1->f_14 = param_2;
@@ -10,4 +10,4 @@ void YmScheduler_YmScheduler_set_owner_slot_value(struct o_10034170_0 *param_1, 
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmScheduler_YmScheduler_set_owner_slot_value(a0, a1, a2) YmScheduler_YmScheduler_set_owner_slot_value((struct o_10034170_0 *)(uintptr_t)(a0), (a1), (a2))
+#define YmScheduler_YmScheduler_set_owner_slot_value(a0, a1, a2) YmScheduler_YmScheduler_set_owner_slot_value((struct o_10019a30_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2))

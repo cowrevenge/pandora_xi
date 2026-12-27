@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void Quat_SetIdentityChained_wrapper_a(uint32_t saved_edi, uintptr_t saved_esi, uint32_t *out_edi, uintptr_t *out_esi);
+void Quat_SetIdentityChained_wrapper_a(uint32_t saved_edi, uint32_t saved_esi, uintptr_t *out_edi, uintptr_t *out_esi);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define Quat_SetIdentityChained_wrapper_a(a0, a1, a2, a3) Quat_SetIdentityChained_wrapper_a((a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a3))
+#define Quat_SetIdentityChained_wrapper_a(a0, a1, a2, a3) Quat_SetIdentityChained_wrapper_a((a0), (a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))
 #endif

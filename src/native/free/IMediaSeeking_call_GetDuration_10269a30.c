@@ -1,10 +1,12 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10269a30.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10269a30 */
+#define XI_TYPED
 #include "IMediaSeeking_call_GetDuration_10269a30.h"
 
-void IMediaSeeking_call_GetDuration(unsigned char *self, uint32_t arg1, uint32_t in_edx)
+void IMediaSeeking_call_GetDuration(void *self, struct o_1005e0e0_0 **arg1, uint32_t in_edx)
 {
-;
-
-    ((void)pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (0))) + (44))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, arg1) + (0))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(in_edx))); return;
+    (void)XI_CALL((uintptr_t)(*arg1)->f_2c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)(*arg1), (uintptr_t)self, (uintptr_t)in_edx);
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define IMediaSeeking_call_GetDuration(a0, a1, a2) IMediaSeeking_call_GetDuration((void *)(uintptr_t)(a0), (struct o_1005e0e0_0 **)(uintptr_t)(a1), (a2))

@@ -1,19 +1,22 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1031d1ae.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1031d1ae */
+#define XI_TYPED
 #include "free_callnewh_1031d1ae_1031d1ae.h"
 
-void free_callnewh_1031d1ae(uint32_t param_1, uint32_t *out_eax, uint32_t *out_edx)
+void free_callnewh_1031d1ae(uintptr_t param_1, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    if ((XI_GLOBAL(uint32_t, 0x109b27acu)) != (uint32_t)0x0) {
-        iVar1 = pnx_gcall((uint32_t)(uintptr_t)((*out_eax)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(param_1));
-        if (iVar1 != 0) {
-          *out_eax = (uint32_t)(1); return;
+    uintptr_t iVar1;
+    if (g_109b27ac != 0x0)
+    {
+        iVar1 = XI_CALL((uintptr_t)((uint32_t)(*out_eax)), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)param_1);
+        if (iVar1 != 0)
+        {
+            *out_eax = 1;
+            return;
         }
-      }
-      *out_eax = (uint32_t)(0); return;
-/* COW_LIFTED END */
+    }
+    *out_eax = 0;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define free_callnewh_1031d1ae(a0, a1, a2) free_callnewh_1031d1ae((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

@@ -1,37 +1,50 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10093a30.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10093a30 */
+#define XI_TYPED
 #include "Acter_ClearGlobalBlocks_10093a30.h"
 
 void Acter_ClearGlobalBlocks(uint32_t in_df)
 {
-uint32_t eax;
+    uintptr_t eax;
     uint32_t ecx;
-    uint32_t edi;
-
-    edi = 0x1047fb48u;
+    uintptr_t edi;
+    edi = (uintptr_t)(&g_1047fb48);
     eax = 0u;
     ecx = 0xdbu;
-    while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)((uint32_t)eax)); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
-    edi = 0x1047fb48u;
+    while (ecx)
+    {
+        *((uintptr_t *)edi) = eax;
+        edi = (uint32_t)edi + (in_df ? (-4) : 4u);
+        ecx--;
+    }
+    edi = (uintptr_t)(&g_1047fb48);
     ecx = 0x58u;
-    while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)((uint32_t)eax)); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
-    edi = 0x1047fca8u;
+    while (ecx)
+    {
+        *((uintptr_t *)edi) = eax;
+        edi = (uint32_t)edi + (in_df ? (-4) : 4u);
+        ecx--;
+    }
+    edi = (uintptr_t)(&g_1047fca8);
     ecx = 0x58u;
-    while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)((uint32_t)eax)); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
-    edi = 0x1047fe08u;
+    while (ecx)
+    {
+        *((uintptr_t *)edi) = eax;
+        edi = (uint32_t)edi + (in_df ? (-4) : 4u);
+        ecx--;
+    }
+    edi = (uintptr_t)(&g_1047fe08);
     ecx = 0x20u;
-    while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)((uint32_t)eax)); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
-    XI_GLOBAL(uint32_t, 0x1047fe88u) = (uint32_t)(eax);
-;
-    XI_GLOBAL(uint16_t, 0x1047fe8cu) = (uint16_t)((uint16_t)eax);
-;
-    XI_GLOBAL(uint8_t, 0x1047fe8eu) = (uint8_t)((uint8_t)eax);
-;
-    XI_GLOBAL(uint8_t, 0x1047fe8fu) = (uint8_t)((uint8_t)eax);
-;
-    XI_GLOBAL(uint32_t, 0x1047feb0u) = (uint32_t)(eax);
-;
-    XI_GLOBAL(uint32_t, 0x1047feacu) = (uint32_t)(eax);
-;
+    while (ecx)
+    {
+        *((uintptr_t *)edi) = eax;
+        edi = (uint32_t)edi + (in_df ? (-4) : 4u);
+        ecx--;
+    }
+    g_1047fe88 = eax;
+    g_1047fe8c = (uint16_t)((uint16_t)eax);
+    g_1047fe8e = (uint8_t)((uint8_t)eax);
+    g_1047fe8f = (uint8_t)((uint8_t)eax);
+    g_1047feb0 = eax;
+    g_1047feac = eax;
     return;
 }

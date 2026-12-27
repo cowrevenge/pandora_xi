@@ -1,18 +1,21 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100b48e0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100b48e0 */
+#define XI_TYPED
 #include "XiEvent_CodeEndMainScheduler2_100b48e0.h"
+
+/* not converted yet: XiEvent_CodeENDLOADSCHEDULER_Main */
+#ifdef XI_JUDGE32
 #include "XiEvent_CodeENDLOADSCHEDULER_Main_100b49d0.h"
-
-void XiEvent_CodeEndMainScheduler2(uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+#define XiEvent_CodeENDLOADSCHEDULER_Main(a0, a1, a2, a3, a4, a5, a6, a8, a9, a10) (XiEvent_CodeENDLOADSCHEDULER_Main)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10))
+#else
+extern void XiEvent_CodeENDLOADSCHEDULER_Main(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+void XiEvent_CodeEndMainScheduler2(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ebp = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    (XiEvent_CodeENDLOADSCHEDULER_Main(XI_CAST(unsigned char *, (*out_ecx)), 5012u, 0u, 0u, 0u, (*out_edx), 0u, (pnx_esp - 0x8u), &pnx_callee_ebp, &pnx_callee_ecx, out_edx), 0u);
-      return;
-/* COW_LIFTED END */
+    uintptr_t pnx_callee_ebp = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    (XiEvent_CodeENDLOADSCHEDULER_Main((uintptr_t)((struct o_100b44c0_2 *)(*out_ecx)), 5012u, 0u, 0u, 0u, (uint32_t)(*out_edx), 0u, &pnx_callee_ebp, &pnx_callee_ecx, out_edx), 0u);
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiEvent_CodeEndMainScheduler2(a0, a1, a2, a3) XiEvent_CodeEndMainScheduler2((a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

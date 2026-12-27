@@ -1,27 +1,38 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1015df20.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1015df20 */
+#define XI_TYPED
 #include "CTkMenuMng_fn_1015df20_1015df20.h"
-#include "CTkMenuMng_OnKeyDown_1015dd00.h"
 #include "menu_phase_mode_test_10123e50.h"
+
+/* not converted yet: CTkMenuMng_OnKeyDown */
+#ifdef XI_JUDGE32
+#include "CTkMenuMng_OnKeyDown_1015dd00.h"
+#define CTkMenuMng_OnKeyDown(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a15) ((uintptr_t)(uint32_t)(CTkMenuMng_OnKeyDown)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a15)))
+#else
+extern uintptr_t CTkMenuMng_OnKeyDown(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t);
+#endif
+/* not converted yet: mouse_wheel_mode_is_camera */
+#ifdef XI_JUDGE32
 #include "mouse_wheel_mode_is_camera_1025e070.h"
-
-void CTkMenuMng_fn_1015df20(uint32_t param_1, uint32_t in_eax, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+#define mouse_wheel_mode_is_camera(a0) (mouse_wheel_mode_is_camera)((uint32_t *)(uintptr_t)(a0))
+#else
+extern void mouse_wheel_mode_is_camera(uintptr_t *);
+#endif
+void CTkMenuMng_fn_1015df20(uint32_t param_1, uint32_t in_eax, void *in_esi, uintptr_t *out_ecx, uint32_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
-*out_esi = (*out_ecx);
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
+    uintptr_t pnx_callee_eax = 0u;
+    *out_esi = (uint32_t)(*out_ecx);
     char cVar1;
-    cVar1 = (mouse_wheel_mode_is_camera(&pnx_callee_eax), pnx_callee_eax);
-      if (cVar1 == '\0') {
+    cVar1 = (mouse_wheel_mode_is_camera(&pnx_callee_eax), (uint32_t)pnx_callee_eax);
+    if (cVar1 == '\0')
+    {
         cVar1 = menu_phase_mode_test(4u);
-        if (cVar1 != '\0') {
-          CTkMenuMng_OnKeyDown(XI_CAST(unsigned char *, in_esi), 7u, 0u, 0u, 0u, 0u, 0u, 0u, (*out_edx), 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), out_edx);
+        if (cVar1 != '\0')
+        {
+            ((uint32_t)CTkMenuMng_OnKeyDown((uintptr_t)in_esi, 7u, 0u, 0u, 0u, 0u, 0u, 0u, *out_edx, 0u, 0u, 0u, 0u, 0u, (uintptr_t)out_edx));
         }
-      }
-      return;
-/* COW_LIFTED END */
+    }
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkMenuMng_fn_1015df20(a0, a1, a2, a3, a4, a5, a6) CTkMenuMng_fn_1015df20((a0), (a1), (void *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (a5), (uintptr_t *)(uintptr_t)(a6))

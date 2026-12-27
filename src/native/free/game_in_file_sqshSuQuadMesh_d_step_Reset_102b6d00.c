@@ -1,49 +1,60 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102b6d00.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102b6d00 */
+#define XI_TYPED
 #include "game_in_file_sqshSuQuadMesh_d_step_Reset_102b6d00.h"
 #include "SqBounds_Reset_1028d9c0.h"
-#include "game_in_file_sqshSuQuadMesh_d_step_Reset_inner_step_102bacf0.h"
 
-void game_in_file_sqshSuQuadMesh_d_step_Reset(uint32_t arg1, uint32_t in_df, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: game_in_file_sqshSuQuadMesh_d_step_Reset_inner_step */
+#ifdef XI_JUDGE32
+#include "game_in_file_sqshSuQuadMesh_d_step_Reset_inner_step_102bacf0.h"
+#define game_in_file_sqshSuQuadMesh_d_step_Reset_inner_step(a0, a1, a2, a4, a5) (game_in_file_sqshSuQuadMesh_d_step_Reset_inner_step)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5))
+#else
+extern void game_in_file_sqshSuQuadMesh_d_step_Reset_inner_step(uint32_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+#endif
+void game_in_file_sqshSuQuadMesh_d_step_Reset(struct o_102b6d00_0 *arg1, uint32_t in_df, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uint32_t eax;
     uint32_t ecx;
-    uint32_t edi;
+    uintptr_t edi;
     uint32_t t1;
-    uint32_t t2;
-    edi = arg1;
+    uintptr_t t2;
+    edi = (uintptr_t)arg1;
     eax = 0u;
     ecx = 0x63u;
-    while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)((uint32_t)eax)); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
-    xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(0xa000au));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (8), (uint32_t)(0x102b6dd0u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (12), (uint32_t)(0x102b6de0u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (16), (uint32_t)(0x102b6e10u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (44), (uint32_t)(0x10291280u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (48), (uint32_t)(0x102b38d0u));
+    while (ecx)
+    {
+        *((uint32_t *)edi) = eax;
+        edi = (uint32_t)edi + (in_df ? (-4) : 4u);
+        ecx--;
+    }
+    arg1->f_0 = 0xa000au;
+    arg1->f_8 = (uintptr_t)c_102b6dd0;
+    arg1->f_c = (uintptr_t)c_102b6de0;
+    arg1->f_10 = (uintptr_t)c_102b6e10;
+    arg1->f_2c = (uintptr_t)c_10291280;
+    arg1->f_30 = (uintptr_t)c_102b38d0;
     *out_ecx = ecx;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (SqBounds_Reset(arg1 + 0x14u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx)), pnx_callee_eax);
-    t1 = (*out_ecx);
+    (SqBounds_Reset((struct o_1010a6e0_0 *)(&arg1->f_14), &pnx_callee_eax, out_ecx), pnx_callee_eax);
+    t1 = (uint32_t)(*out_ecx);
     t2 = (*out_edx);
-    xi_st32(XI_PTR(unsigned char *, arg1) + (52), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (56), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (60), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (64), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (80), (uint32_t)(0x102b3840u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (304), (uint32_t)(1u));
-    (game_in_file_sqshSuQuadMesh_d_step_Reset_inner_step(0u, ecx, (*out_edx), (pnx_esp - 0x4u), &pnx_callee_ebx, &pnx_callee_esi), 0u);
-    xi_st32(XI_PTR(unsigned char *, arg1) + (20), (uint32_t)(0x7f7fffffu));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (24), (uint32_t)(0x7f7fffffu));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (28), (uint32_t)(0x7f7fffffu));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (32), (uint32_t)(0xff7fffffu));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (36), (uint32_t)(0xff7fffffu));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (40), (uint32_t)(0xff7fffffu));
+    arg1->f_34 = 0u;
+    arg1->f_38 = 0u;
+    arg1->f_3c = 0u;
+    arg1->f_40 = 0u;
+    arg1->f_50 = (uintptr_t)c_102b3840;
+    arg1->f_130 = 1u;
+    (game_in_file_sqshSuQuadMesh_d_step_Reset_inner_step(0x0u, ecx, (*out_edx), &pnx_callee_ebx, &pnx_callee_esi), 0u);
+    arg1->f_14 = 0x7f7fffffu;
+    arg1->f_18 = 0x7f7fffffu;
+    arg1->f_1c = 0x7f7fffffu;
+    arg1->f_20 = 0xff7fffffu;
+    arg1->f_24 = 0xff7fffffu;
+    arg1->f_28 = 0xff7fffffu;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define game_in_file_sqshSuQuadMesh_d_step_Reset(a0, a1, a2, a3, a4, a5) game_in_file_sqshSuQuadMesh_d_step_Reset((struct o_102b6d00_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

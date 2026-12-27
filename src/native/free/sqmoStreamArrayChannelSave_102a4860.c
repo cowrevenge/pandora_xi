@@ -1,53 +1,72 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102a4860.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102a4860 */
+#define XI_TYPED
 #include "sqmoStreamArrayChannelSave_102a4860.h"
-#include "sq_debug_printf_102858b0.h"
-#include "sqmoFrameChannelSave_10294890.h"
 
-void sqmoStreamArrayChannelSave(uint32_t pnx_entry, unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: sq_debug_printf */
+#ifdef XI_JUDGE32
+#include "sq_debug_printf_102858b0.h"
+#define sq_debug_printf(a0, a2, a3, a4, ...) ((uintptr_t)(uint32_t)(sq_debug_printf)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
+#else
+extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
+#endif
+/* not converted yet: sqmoFrameChannelSave */
+#ifdef XI_JUDGE32
+#include "sqmoFrameChannelSave_10294890.h"
+#define sqmoFrameChannelSave(a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13, ...) (sqmoFrameChannelSave)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13))
+#else
+extern void sqmoFrameChannelSave(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
+#endif
+void sqmoStreamArrayChannelSave(uint32_t pnx_entry, void *self, uintptr_t in_edx, uintptr_t arg_0x4, uint32_t arg_0x8, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    ;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    void *t5;
+    uintptr_t t6;
     switch (pnx_entry)
     {
-    case 0x102a4874u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_102a4874;
-    case 0x102a487eu: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_102a487e;
-    default: break;
+        case 1:
+            eax = (*out_eax);
+            ecx = (uintptr_t)((void *)(*out_ecx));
+            edx = (uint32_t)(*out_edx);
+            goto E_102a4874;
+        case 2:
+            eax = (*out_eax);
+            ecx = (uintptr_t)((void *)(*out_ecx));
+            edx = (uint32_t)(*out_edx);
+            goto E_102a487e;
+        default:
+            break;
     }
-E_102a4860:
-    *out_ecx = (uint32_t)(uintptr_t)(self);
+E_102a4860:;
+    *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-
-    t1 = sq_debug_printf(0x103b27fcu, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t1 = sq_debug_printf((uintptr_t)(&g_103b27fc), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b27fc));
     t2 = (*out_ecx);
     t3 = (*out_edx);
     eax = t1;
     ecx = t2;
     edx = t3;
-E_102a4874:
+E_102a4874:;
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x8u);
-
-    t4 = sq_debug_printf(0x103bdb9cu, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
-    t5 = (*out_ecx);
+    t4 = sq_debug_printf((uintptr_t)(&g_103bdb9c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103bdb9c));
+    t5 = ((void *)(*out_ecx));
     t6 = (*out_edx);
     eax = t4;
-    ecx = t5;
+    ecx = (uintptr_t)t5;
     edx = t6;
-E_102a487e:
-    pnx_esp = pnx_sp0_src - 0x0u;
+E_102a487e:;
     *out_edx = edx;
-    sqmoFrameChannelSave(XI_CAST(unsigned char *, ecx), arg_0x4, 0u, eax, 0u, 0u, 0u, edx, 0u, pnx_esp, arg_0x8, (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)); return;
+    sqmoFrameChannelSave((uintptr_t)((void *)ecx), arg_0x4, 0u, eax, 0u, 0u, 0u, edx, 0u, arg_0x8, out_eax, out_ecx, out_edx, arg_0x4, arg_0x8);
+    return;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define sqmoStreamArrayChannelSave(a0, a1, a2, a3, a4, a5, a6, a7, a8) sqmoStreamArrayChannelSave(((a0) == 0x102a4874u ? 1u : (a0) == 0x102a487eu ? 2u : 0u), (void *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))

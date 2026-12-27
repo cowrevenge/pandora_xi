@@ -4,15 +4,15 @@
 
 void recv_0x0AD_dungeon(uintptr_t param_1, uint32_t param_2, uintptr_t param_3, uint32_t eax, uintptr_t *out_eax)
 {
-    *out_eax = param_3;
+    *out_eax = (uint32_t)param_3;
     uintptr_t cow_eax_base = param_1;
     uint32_t iVar1;
     uintptr_t puVar2;
     puVar2 = param_1 + 0x3c2b8;
-    for (iVar1 = 0x20; (param_3 = param_3 + (4u * 1), iVar1 != 0); iVar1 = iVar1 + (-1))
+    for (iVar1 = 0x20; (param_3 = (uint32_t)param_3 + (4u * 1), iVar1 != 0); iVar1 = iVar1 + (-1))
     {
         *((uint32_t *)puVar2) = *((uint32_t *)param_3);
-        puVar2 = puVar2 + (4u * 1);
+        puVar2 = (uintptr_t)(((uint32_t *)puVar2) + (1));
     }
     ((struct o_100e6150_0 *)param_1)->f_3c2b4 = (uint32_t)(((struct o_100e6150_0 *)param_1)->f_3c2b4 | 1);
     *out_eax = (uint32_t)(((uint32_t)cow_eax_base & 0xffffff00u) | (1 & 0xffu));

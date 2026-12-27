@@ -1,22 +1,23 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102253e0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102253e0 */
+#define XI_TYPED
 #include "KaMenuAbilitySelSubA_OnKeyDown_shared_step_b_102253e0.h"
 #include "KaMenuAbilitySelSubA_OnKeyDown_shared_step_b_inner_step_102253c0.h"
 
-void KaMenuAbilitySelSubA_OnKeyDown_shared_step_b(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void KaMenuAbilitySelSubA_OnKeyDown_shared_step_b(uint16_t *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-*out_ecx = param_1;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
+    *out_ecx = (uintptr_t)param_1;
     uint32_t uVar1;
     uint32_t uVar2;
-    uVar1 = KaMenuAbilitySelSubA_OnKeyDown_shared_step_b_inner_step((*out_ecx));
-      if ((char)uVar1 == '\0') {
-        *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(uVar1) & 0xffu)); return;
-      }
-      uVar2 = 1 << ((char)xi_ld16(XI_PTR(unsigned char *, *out_ecx) + (0)) + 0xb4U & 0x1f);
-      *out_eax = (uint32_t)((((uint32_t)((uVar2 >> 8)) & 0xffffffu) << 8 | ((uint32_t)(((XI_GLOBAL(uint32_t, 0x10667168u)) & uVar2) == 0) & 0xffu))); return;
-/* COW_LIFTED END */
+    uVar1 = KaMenuAbilitySelSubA_OnKeyDown_shared_step_b_inner_step((uintptr_t)((uint16_t *)(*out_ecx)));
+    if (((char)uVar1) == '\0')
+    {
+        *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (uVar1 & 0xffu));
+        return;
+    }
+    uVar2 = 1 << ((((char)(*((uint16_t *)(*out_ecx)))) + 0xb4U) & 0x1f);
+    *out_eax = (uint32_t)(((((uint32_t)(uVar2 >> 8)) & 0xffffffu) << 8) | (((uint32_t)((g_10667168 & uVar2) == 0)) & 0xffu));
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define KaMenuAbilitySelSubA_OnKeyDown_shared_step_b(a0, a1, a2, a3) KaMenuAbilitySelSubA_OnKeyDown_shared_step_b((uint16_t *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

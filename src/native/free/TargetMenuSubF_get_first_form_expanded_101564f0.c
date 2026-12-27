@@ -1,43 +1,58 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101564f0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101564f0 */
+#define XI_TYPED
 #include "TargetMenuSubF_get_first_form_expanded_101564f0.h"
-#include "TargetMenuSubF_do_AppendN_101558a0.h"
 
-void TargetMenuSubF_get_first_form_expanded(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: TargetMenuSubF_do_AppendN */
+#ifdef XI_JUDGE32
+#include "TargetMenuSubF_do_AppendN_101558a0.h"
+#define TargetMenuSubF_do_AppendN(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a19, a20, a21, a22) (TargetMenuSubF_do_AppendN)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(a16), (uint32_t)(uintptr_t)(a17), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22))
+#else
+extern void TargetMenuSubF_do_AppendN(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+void TargetMenuSubF_get_first_form_expanded(uint32_t pnx_entry, struct o_101564f0_1 *self, uintptr_t arg1, uintptr_t arg2, uintptr_t arg3, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_edi = 0u;
-uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
+    uintptr_t pnx_callee_edi = 0u;
+    uint32_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
     uint32_t t6;
     uint32_t t7;
-    ;
     switch (pnx_entry)
     {
-    case 0x101564f7u: self = XI_CAST(unsigned char *, (*out_ecx)); in_edx = (*out_edx); goto E_101564f7;
-    case 0x101564fcu: self = XI_CAST(unsigned char *, (*out_ecx)); goto E_101564fc;
-    default: break;
+        case 1:
+            self = ((struct o_101564f0_1 *)(*out_ecx));
+            in_edx = (uint32_t)(*out_edx);
+            goto E_101564f7;
+        case 2:
+            self = ((struct o_101564f0_1 *)(*out_ecx));
+            goto E_101564fc;
+        default:
+            break;
     }
-E_101564f0:
-    if (xi_ld32(self + (4)) != 0u) goto L_101564fc;
-E_101564f7:
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    ((void)pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (0))) + (16))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(xi_ld32(self + (0)))), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(in_edx))); return;
-L_101564fc: ;
-E_101564fc:
-    t1 = xi_ld32(self + (32));
-    t2 = xi_ld32(self + (36));
-    t3 = xi_ld32(self + (48));
-    t4 = xi_ld32(self + (44));
-    t5 = xi_ld32(self + (40));
+E_101564f0:;
+    if (self->f_4 != 0)
+    {
+        goto L_101564fc;
+    }
+E_101564f7:;
+    (void)XI_CALL((uintptr_t)self->f_0->f_10, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)self->f_0, (uintptr_t)self, (uintptr_t)in_edx);
+    return;
+L_101564fc:;
+E_101564fc:;
+    t1 = (uint32_t)self->f_20;
+    t2 = self->f_24;
+    t3 = self->f_30;
+    t4 = self->f_2c;
+    t5 = self->f_28;
     *out_eax = t4;
     *out_edx = t3;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t6 = (TargetMenuSubF_do_AppendN(t5, t5, t4, t3, arg1, arg2, arg3, t2, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x24u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
-    t7 = (*out_edx);
+    t6 = (TargetMenuSubF_do_AppendN(t5, t5, t4, t3, arg1, arg2, arg3, t2, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, out_eax, out_ecx, &pnx_callee_edi, out_edx), (uint32_t)(*out_eax));
+    t7 = (uint32_t)(*out_edx);
     *out_edx = t7;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define TargetMenuSubF_get_first_form_expanded(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) TargetMenuSubF_get_first_form_expanded(((a0) == 0x101564f7u ? 1u : (a0) == 0x101564fcu ? 2u : 0u), (struct o_101564f0_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))

@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void game_reset_member_indirect(struct o_1003aa20_0 *param_1);
+void game_reset_member_indirect(struct o_100035b0_v27 *param_1);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define game_reset_member_indirect(a0) game_reset_member_indirect((struct o_1003aa20_0 *)(uintptr_t)(a0))
+#define game_reset_member_indirect(a0) game_reset_member_indirect((struct o_100035b0_v27 *)(uintptr_t)(a0))
 #endif

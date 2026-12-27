@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "png_get_pixel_aspect_ratio_102c28d0.h"
 
-uintptr_t png_get_pixel_aspect_ratio(uint32_t arg1, uintptr_t arg2, uintptr_t in_eax, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
+uintptr_t png_get_pixel_aspect_ratio(uint32_t arg1, struct o_102c28d0_1 *arg2, uint32_t in_eax, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
 {
     uintptr_t eax;
     uint32_t ecx;
@@ -14,21 +14,21 @@ uintptr_t png_get_pixel_aspect_ratio(uint32_t arg1, uintptr_t arg2, uintptr_t in
     }
     if (arg2 == 0)
     {
-        eax = arg2;
+        eax = (uintptr_t)arg2;
         goto L_102c2907;
     }
-    if ((((struct o_102c28d0_1 *)arg2)->f_8 & 0x80u) == 0u)
+    if ((arg2->f_8 & 0x80u) == 0u)
     {
-        eax = arg2;
+        eax = (uintptr_t)arg2;
         goto L_102c2907;
     }
-    if (((struct o_102c28d0_1 *)arg2)->f_70 == 0u)
+    if (arg2->f_70 == 0u)
     {
-        eax = arg2;
+        eax = (uintptr_t)arg2;
         goto L_102c2907;
     }
-    ecx = ((struct o_102c28d0_1 *)arg2)->f_70;
-    t1 = ((struct o_102c28d0_1 *)arg2)->f_74;
+    ecx = arg2->f_70;
+    t1 = arg2->f_74;
     *out_edx = 0u;
     xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, ((double)((int64_t)cow_i64((uint32_t)t1, 0u))) / ((double)((int32_t)ecx))));
     return t1;
@@ -40,4 +40,4 @@ L_102c2907:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define png_get_pixel_aspect_ratio(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)png_get_pixel_aspect_ratio((a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (a5), (a6)))
+#define png_get_pixel_aspect_ratio(a0, a1, a2, a3, a4, a5, a6) ((uint32_t)(uintptr_t)png_get_pixel_aspect_ratio((a0), (struct o_102c28d0_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a6)))

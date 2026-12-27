@@ -1,32 +1,39 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101ed390.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101ed390 */
+#define XI_TYPED
 #include "GSellCallBack_101ed390.h"
-#include "menu_holdtime_fn_10210e30_10210e30.h"
 
-void GSellCallBack(uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+/* not converted yet: menu_holdtime_fn_10210e30 */
+#ifdef XI_JUDGE32
+#include "menu_holdtime_fn_10210e30_10210e30.h"
+#define menu_holdtime_fn_10210e30(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a20, a21, a22) ((uintptr_t)(uint32_t)(menu_holdtime_fn_10210e30)((struct menu_holdtime *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(a16), (uint32_t)(uintptr_t)(a17), (uint32_t)(uintptr_t)(a18), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22)))
+#else
+extern uintptr_t menu_holdtime_fn_10210e30(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t);
+#endif
+void GSellCallBack(uint32_t arg1, uintptr_t arg2, uint32_t in_edx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ebx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t t1;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t t1;
     uint32_t t2;
     uint32_t t3;
-    uint32_t t4;
-    if ((int32_t)arg1 <= 0) goto L_101ed3bd;
-    t1 = (XI_GLOBAL(uint32_t, 0x10664514u));
-    XI_GLOBAL(uint32_t, 0x106636a8u) = (uint32_t)(arg1);
-;
+    struct o_101ed390_v6 *t4;
+    if (((int32_t)arg1) <= 0)
+    {
+        goto L_101ed3bd;
+    }
+    t1 = (uintptr_t)g_10664514;
+    g_106636a8 = arg1;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = menu_holdtime_fn_10210e30(XI_CAST(struct menu_holdtime *, t1), 0x101ed3e0u, arg2, 0u, 0u, 0u, 1u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x20u), &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_edx));
-    t3 = (*out_edx);
+    t2 = ((uint32_t)menu_holdtime_fn_10210e30(t1, (uintptr_t)c_101ed3e0, arg2, 0u, 0u, 0u, 1u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (uintptr_t)&pnx_callee_eax, &pnx_callee_ebx, (uintptr_t)out_edx));
+    t3 = *out_edx;
     *out_edx = t3;
     return;
-L_101ed3bd: ;
-    t4 = (XI_GLOBAL(uint32_t, 0x106636b8u));
-    XI_GLOBAL(uint32_t, 0x106636a8u) = (uint32_t)(0xffffffffu);
-;
-    xi_st8(XI_PTR(unsigned char *, t4) + (16), (uint8_t)(0u));
+L_101ed3bd:;
+    t4 = g_106636b8;
+    g_106636a8 = 0xffffffffu;
+    t4->f_10 = (uint8_t)0u;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define GSellCallBack(a0, a1, a2, a3, a4) GSellCallBack((a0), (uintptr_t)(uintptr_t)(a1), (a2), (a4))

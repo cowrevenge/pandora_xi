@@ -1,21 +1,24 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102b39e0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102b39e0 */
+#define XI_TYPED
 #include "game_in_file_sqStructArray_d_102b39e0.h"
+
+/* not converted yet: sqMemFree */
+#ifdef XI_JUDGE32
 #include "sqMemFree_10276110.h"
-
-void game_in_file_sqStructArray_d(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+#define sqMemFree(a0, a1, a2, a3, a5, a6, a7) ((uintptr_t)(uint32_t)(sqMemFree)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
+#else
+extern uintptr_t sqMemFree(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+void game_in_file_sqStructArray_d(struct o_10156470_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-*out_eax = param_1;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    if (xi_ld32(XI_PTR(unsigned char *, param_1) + (36)) != 0) {
-        sqMemFree((*out_eax), 272367168u, 99u, 0u, (pnx_esp - 0x10u), out_eax, &pnx_callee_ecx, out_edx);
-      }
-      return;
-/* COW_LIFTED END */
+    uintptr_t pnx_callee_ecx = 0u;
+    *out_eax = (uintptr_t)param_1;
+    if (param_1->f_24 != 0)
+    {
+        ((uint32_t)sqMemFree((*out_eax), (uintptr_t)(&g_103bfe40), 99u, 0u, out_eax, &pnx_callee_ecx, out_edx));
+    }
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define game_in_file_sqStructArray_d(a0, a1, a2, a3, a4) game_in_file_sqStructArray_d((struct o_10156470_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

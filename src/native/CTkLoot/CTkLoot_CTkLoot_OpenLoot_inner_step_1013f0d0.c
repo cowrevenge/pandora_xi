@@ -1,25 +1,25 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1013f0d0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1013f0d0 */
+#define XI_TYPED
 #include "CTkLoot_CTkLoot_OpenLoot_inner_step_1013f0d0.h"
 
-void CTkLoot_CTkLoot_OpenLoot_inner_step(struct CTkLoot *self, uint32_t *out_eax, uint32_t *out_ecx)
+void CTkLoot_CTkLoot_OpenLoot_inner_step(struct x_CTkLoot *self, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
-    uint32_t inner = 0u;
-inner = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((self->field_0x164)));
-    if (inner == 0u)
+    uintptr_t inner = 0u;
+    inner = (uintptr_t)self->f_164;
+    if (((struct o_1013f0d0_v0 *)inner) == 0)
     {
         return;
     }
-
-    if (xi_ld32(XI_PTR(unsigned char *, inner) + (8)) != 0u)
+    if (((struct o_1013f0d0_v0 *)inner)->f_8 != 0u)
     {
         return;
     }
-
-    uint32_t vtable = xi_ld32(XI_PTR(unsigned char *, inner) + (0));
-    uint32_t target = xi_ld32(XI_PTR(unsigned char *, vtable) + (68));
-
-    *out_ecx = inner;
-    *out_eax = vtable;
-    pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 0u);
+    struct o_1013f0d0_v3 *vtable = ((struct o_1013f0d0_v0 *)inner)->f_0;
+    uint32_t target = vtable->f_44;
+    *out_ecx = (uintptr_t)((struct o_1013f0d0_v0 *)inner);
+    *out_eax = (uintptr_t)vtable;
+    XI_CALL((uintptr_t)target, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkLoot_CTkLoot_OpenLoot_inner_step(a0, a1, a2) CTkLoot_CTkLoot_OpenLoot_inner_step((struct x_CTkLoot *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

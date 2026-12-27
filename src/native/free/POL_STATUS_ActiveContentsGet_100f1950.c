@@ -1,15 +1,15 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100f1950.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100f1950 */
+#define XI_TYPED
 #include "POL_STATUS_ActiveContentsGet_100f1950.h"
 #include "sqPlayOnlineGetCurrentContentsClass_1031012b.h"
 
-void POL_STATUS_ActiveContentsGet(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void POL_STATUS_ActiveContentsGet(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
     uint16_t uVar1;
-    uVar1 = (sqPlayOnlineGetCurrentContentsClass(XI_CAST(unsigned char *, (*out_ecx)), (*out_edx)), 0u);
-      *out_eax = (uint32_t)(uVar1); return;
-/* COW_LIFTED END */
+    uVar1 = (sqPlayOnlineGetCurrentContentsClass(((void *)(*out_ecx)), (*out_edx)), 0u);
+    *out_eax = (uint32_t)uVar1;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define POL_STATUS_ActiveContentsGet(a0, a1, a2) POL_STATUS_ActiveContentsGet((uintptr_t *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

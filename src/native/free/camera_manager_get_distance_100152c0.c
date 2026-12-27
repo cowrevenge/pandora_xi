@@ -4,7 +4,7 @@
 
 uintptr_t camera_manager_get_distance(double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-    xi_fpush(pnx_st, pnx_top, (double)((struct o_10014d20_ecx *)g_104568fc)->f_2f4);
+    xi_fpush(pnx_st, pnx_top, (double)((struct o_10014d20_v0 *)g_104568fc)->f_2f4);
     return g_104568fc;
     return 0u;
 }

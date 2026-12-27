@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "MenuPanels_FindByteIndex_10225090.h"
 
-void MenuPanels_FindByteIndex(uintptr_t param_1, uint32_t param_2, uint32_t *out_eax)
+void MenuPanels_FindByteIndex(uintptr_t param_1, uint32_t param_2, uintptr_t *out_eax)
 {
     uint32_t iVar1;
     uintptr_t pbVar2;
@@ -10,13 +10,13 @@ void MenuPanels_FindByteIndex(uintptr_t param_1, uint32_t param_2, uint32_t *out
     pbVar2 = (uint32_t)((uint32_t)param_1 + 3);
     do
     {
-        if ((*((uint8_t *)pbVar2)) == param_2)
+        if (((struct o_10225090_v2 *)pbVar2)->f_0 == param_2)
         {
             *out_eax = iVar1;
             return;
         }
         iVar1 = iVar1 + 1;
-        pbVar2 = pbVar2 + 8;
+        pbVar2 = (uintptr_t)((((struct o_10225090_v2 *)pbVar2) + (1)));
     }
     while (iVar1 < 0x1f);
     *out_eax = 0xff;
@@ -24,4 +24,4 @@ void MenuPanels_FindByteIndex(uintptr_t param_1, uint32_t param_2, uint32_t *out
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define MenuPanels_FindByteIndex(a0, a1, a2) MenuPanels_FindByteIndex((uintptr_t)(uintptr_t)(a0), (a1), (a2))
+#define MenuPanels_FindByteIndex(a0, a1, a2) MenuPanels_FindByteIndex((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2))

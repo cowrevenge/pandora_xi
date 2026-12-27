@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "XiActor_GetElem_10082100.h"
 
-uint32_t XiActor_GetElem(struct o_10082100_0 *self, uintptr_t arg2, uint32_t *out_edx)
+uint32_t XiActor_GetElem(struct o_10082100_0 *self, uintptr_t arg2, uintptr_t *out_edx)
 {
-    uint32_t t1;
+    uintptr_t t1;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
@@ -22,4 +22,4 @@ uint32_t XiActor_GetElem(struct o_10082100_0 *self, uintptr_t arg2, uint32_t *ou
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiActor_GetElem(a0, a1, a2) XiActor_GetElem((struct o_10082100_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2))
+#define XiActor_GetElem(a0, a1, a2) XiActor_GetElem((struct o_10082100_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

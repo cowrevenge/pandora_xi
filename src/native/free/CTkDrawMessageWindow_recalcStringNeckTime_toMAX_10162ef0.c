@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CTkDrawMessageWindow_recalcStringNeckTime_toMAX_10162ef0.h"
 
-void CTkDrawMessageWindow_recalcStringNeckTime_toMAX(struct o_10162e00_0 *self)
+void CTkDrawMessageWindow_recalcStringNeckTime_toMAX(struct o_10162ef0_0 *self)
 {
     uint32_t a = (uint32_t)((int32_t)((int16_t)self->f_54));
     uint32_t b = (uint32_t)((int32_t)((int16_t)self->f_4e));
@@ -11,4 +11,4 @@ void CTkDrawMessageWindow_recalcStringNeckTime_toMAX(struct o_10162e00_0 *self)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkDrawMessageWindow_recalcStringNeckTime_toMAX(a0) CTkDrawMessageWindow_recalcStringNeckTime_toMAX((struct o_10162e00_0 *)(uintptr_t)(a0))
+#define CTkDrawMessageWindow_recalcStringNeckTime_toMAX(a0) CTkDrawMessageWindow_recalcStringNeckTime_toMAX((struct o_10162ef0_0 *)(uintptr_t)(a0))

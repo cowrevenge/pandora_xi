@@ -1,30 +1,36 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101ab770.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101ab770 */
+#define XI_TYPED
 #include "FsGameProc_101ab770.h"
-#include "CTkInputCtrl_fn_10123a70_10123a70.h"
 #include "TextInputFiles_CommitPending8C_1018d980.h"
 
-void FsGameProc(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: CTkInputCtrl_fn_10123a70 */
+#ifdef XI_JUDGE32
+#include "CTkInputCtrl_fn_10123a70_10123a70.h"
+#define CTkInputCtrl_fn_10123a70(a0, a1, a2, a3, a5, a6, a7, a8, a9) ((uintptr_t)(uint32_t)(CTkInputCtrl_fn_10123a70)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
+#else
+extern uintptr_t CTkInputCtrl_fn_10123a70(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+void FsGameProc(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-*out_ecx = (XI_GLOBAL(uint32_t, 0x1066268cu));
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
+    uintptr_t pnx_callee_ecx = 0u;
+    *out_ecx = (uintptr_t)g_1066268c;
     char cVar1;
-    if ((XI_GLOBAL(uint32_t, 0x1066268cu)) != 0) {
-        *out_eax = (TextInputFiles_CommitPending8C((*out_ecx)), 0u);
-      }
-      cVar1 = CTkInputCtrl_fn_10123a70(0x3f, 0xb9, 1, (*out_edx), (pnx_esp - 0x14u), 0xb9, 0xffffffff, out_eax, &pnx_callee_ecx, out_edx);
-      if (cVar1 != '\0') {
-        *out_eax = pnx_gcall_at(pnx_esp, 0x10080dc0u, 0x7u, (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 2u, 272083836u, 1u);
-      }
-      cVar1 = CTkInputCtrl_fn_10123a70(0x3f, 0xba, 1, (*out_edx), (pnx_esp - 0x14u), 0xba, 0xffffffff, out_eax, &pnx_callee_ecx, out_edx);
-      if (cVar1 != '\0') {
-        *out_eax = pnx_gcall_at(pnx_esp, 0x10080dc0u, 0x7u, (uint32_t)(uintptr_t)((*out_eax)), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 2u, 272083828u, 1u);
-      }
-      return;
-/* COW_LIFTED END */
+    if (g_1066268c != 0)
+    {
+        *out_eax = (TextInputFiles_CommitPending8C((struct o_1018d980_0 *)((struct o_100d9ae0_v0 *)(*out_ecx))), 0u);
+    }
+    cVar1 = CTkInputCtrl_fn_10123a70(0x3f, 0xb9, 1, (*out_edx), 0xb9, 0xffffffff, out_eax, &pnx_callee_ecx, out_edx);
+    if (cVar1 != '\0')
+    {
+        *out_eax = XI_CALL((uintptr_t)c_10080dc0, 0x7u, (uintptr_t)(*out_eax), (uintptr_t)((struct o_100d9ae0_v0 *)(*out_ecx)), (uintptr_t)(*out_edx), 2u, (uintptr_t)(&g_1037ab7c), (uintptr_t)1u);
+    }
+    cVar1 = CTkInputCtrl_fn_10123a70(0x3f, 0xba, 1, (*out_edx), 0xba, 0xffffffff, out_eax, &pnx_callee_ecx, out_edx);
+    if (cVar1 != '\0')
+    {
+        *out_eax = XI_CALL((uintptr_t)c_10080dc0, 0x7u, (uintptr_t)(*out_eax), (uintptr_t)((struct o_100d9ae0_v0 *)(*out_ecx)), (uintptr_t)(*out_edx), 2u, (uintptr_t)(&g_1037ab74), (uintptr_t)1u);
+    }
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsGameProc(a0, a1, a2, a3) FsGameProc((uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

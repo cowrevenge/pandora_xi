@@ -1,16 +1,17 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101cd9d0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101cd9d0 */
+#define XI_TYPED
 #include "YkFurniture_YkFurniture_get_first_actor_model_101cd9d0.h"
 
-void YkFurniture_YkFurniture_get_first_actor_model(uint32_t param_1, uint32_t *out_eax)
+void YkFurniture_YkFurniture_get_first_actor_model(struct o_101cd9d0_0 *param_1, uintptr_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    if ((xi_ld16(XI_PTR(unsigned char *, param_1) + (84)) == 0) || (xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + 4u * (uint32_t)(xi_ld16(XI_PTR(unsigned char *, param_1) + (84))))) == 0)) {
-        *out_eax = (uint32_t)(0); return;
-      }
-      *out_eax = (uint32_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + 4u * (uint32_t)(xi_ld16(XI_PTR(unsigned char *, param_1) + (84)))))) + (160))); return;
-/* COW_LIFTED END */
+    if ((param_1->f_54 == 0) || (g_10480af0[(int32_t)((uint32_t)param_1->f_54)] == 0))
+    {
+        *out_eax = 0;
+        return;
+    }
+    *out_eax = ((struct o_1007a440_v17 *)g_10480af0[(int32_t)((uint32_t)param_1->f_54)])->f_a0;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkFurniture_YkFurniture_get_first_actor_model(a0, a1) YkFurniture_YkFurniture_get_first_actor_model((struct o_101cd9d0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

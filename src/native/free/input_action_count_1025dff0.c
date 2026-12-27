@@ -1,13 +1,12 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1025dff0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1025dff0 */
+#define XI_TYPED
 #include "input_action_count_1025dff0.h"
 
-void input_action_count(uint32_t *out_eax)
+void input_action_count(uintptr_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *out_eax = (uint32_t)(0x2e); return;
-/* COW_LIFTED END */
+    *out_eax = 0x2e;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define input_action_count(a0) input_action_count((uintptr_t *)(uintptr_t)(a0))

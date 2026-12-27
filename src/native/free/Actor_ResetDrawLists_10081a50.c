@@ -1,42 +1,33 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10081a50.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10081a50 */
+#define XI_TYPED
 #include "Actor_ResetDrawLists_10081a50.h"
+
+/* not converted yet: XiActorHandle_SetActor */
+#ifdef XI_JUDGE32
 #include "XiActorHandle_SetActor_100814f0.h"
-
-void Actor_ResetDrawLists(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+#define XiActorHandle_SetActor(a0, a1, a2, a3) (XiActorHandle_SetActor)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
+#else
+extern void XiActorHandle_SetActor(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+#endif
+void Actor_ResetDrawLists(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-*out_eax = (uint32_t)(0u);
-*out_ecx = (uint32_t)(0u);
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    XI_GLOBAL(uint32_t, 0x1047d578u) = (uint32_t)(0);
-;
-      (XiActorHandle_SetActor(XI_CAST(unsigned char *, 273143296u), 0u, (*out_edx), out_edx), 0u);
-      XI_GLOBAL(uint32_t, 0x1048a358u) = (uint32_t)(0);
-;
-      XI_GLOBAL(uint32_t, 0x1048a368u) = (uint32_t)(0);
-;
-      XI_GLOBAL(uint32_t, 0x1048a35cu) = (uint32_t)(0);
-;
-      XI_GLOBAL(uint32_t, 0x1048a36cu) = (uint32_t)(0);
-;
-      XI_GLOBAL(uint32_t, 0x1048a360u) = (uint32_t)(0);
-;
-      XI_GLOBAL(uint32_t, 0x1048a370u) = (uint32_t)(0);
-;
-      XI_GLOBAL(uint32_t, 0x1048a34cu) = (uint32_t)(0);
-;
-      XI_GLOBAL(uint32_t, 0x1048a350u) = (uint32_t)(0);
-;
-      XI_GLOBAL(uint32_t, 0x1048a354u) = (uint32_t)(0x32);
-;
-      XI_GLOBAL(uint32_t, 0x1048a364u) = (uint32_t)(0);
-;
-      XI_GLOBAL(uint32_t, 0x1048a374u) = (uint32_t)(0);
-;
-      return;
-/* COW_LIFTED END */
+    *out_eax = 0u;
+    *out_ecx = 0u;
+    g_1047d578 = 0;
+    (XiActorHandle_SetActor((uintptr_t)(&g_1047d600), 0u, (*out_edx), out_edx), 0u);
+    g_1048a358 = 0;
+    g_1048a368 = 0;
+    g_1048a35c = 0;
+    g_1048a36c = 0;
+    g_1048a360 = 0;
+    g_1048a370 = 0;
+    g_1048a34c = 0;
+    g_1048a350 = 0;
+    g_1048a354 = 0x32;
+    g_1048a364 = 0;
+    g_1048a374 = 0;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define Actor_ResetDrawLists(a0, a1, a2) Actor_ResetDrawLists((uintptr_t *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

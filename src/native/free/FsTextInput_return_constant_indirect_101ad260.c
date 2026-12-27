@@ -1,13 +1,12 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101ad260.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101ad260 */
+#define XI_TYPED
 #include "FsTextInput_return_constant_indirect_101ad260.h"
 
-void FsTextInput_return_constant_indirect(uint32_t param_1, uint32_t *out_eax)
+void FsTextInput_return_constant_indirect(uint32_t param_1, uintptr_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *out_eax = (uint32_t)(param_1); return;
-/* COW_LIFTED END */
+    *out_eax = param_1;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsTextInput_return_constant_indirect(a0, a1) FsTextInput_return_constant_indirect((a0), (uintptr_t *)(uintptr_t)(a1))

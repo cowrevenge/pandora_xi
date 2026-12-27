@@ -1,12 +1,22 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1019ed30.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1019ed30 */
+#define XI_TYPED
 #include "text_input_get_char_width_1019ed30.h"
-#include "free_ftol_10311c6c_10311c6c.h"
 
-void text_input_get_char_width(unsigned char *self, uint32_t in_eax, uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+/* not converted yet: free_ftol_10311c6c */
+#ifdef XI_JUDGE32
+#include "free_ftol_10311c6c_10311c6c.h"
+#define free_ftol_10311c6c(a0, a1, a2, a3) ((uintptr_t)(uint32_t)(free_ftol_10311c6c)((a0), (a1), (a2), (uint32_t *)(uintptr_t)(a3)))
+#else
+extern uintptr_t free_ftol_10311c6c(double *, unsigned *, uint32_t, uintptr_t *);
+#endif
+void text_input_get_char_width(struct o_1019ed10_0 *self, uint32_t in_eax, uintptr_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-    uint32_t pnx_callee_edx = 0u;
-xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, (double)xi_ldf32(self + (76)) * (double)(XI_GLOBAL(float, 0x1032dfb8u))));
-    free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx); return;
+    uintptr_t pnx_callee_edx = 0u;
+    xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, ((double)self->f_4c) * ((double)g_1032dfb8)));
+    ((uint32_t)free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, &pnx_callee_edx));
+    return;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define text_input_get_char_width(a0, a1, a2, a3, a4, a5) text_input_get_char_width((struct o_1019ed10_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (a5))

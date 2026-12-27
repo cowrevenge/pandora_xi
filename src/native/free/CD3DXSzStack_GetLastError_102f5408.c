@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CD3DXSzStack_GetLastError_102f5408.h"
 
-uint32_t CD3DXSzStack_GetLastError(struct o_102f5408_0 *self)
+uint32_t CD3DXSzStack_GetLastError(struct o_10009710_1 *self)
 {
     uint32_t t1;
     t1 = self->f_c;
@@ -12,4 +12,4 @@ uint32_t CD3DXSzStack_GetLastError(struct o_102f5408_0 *self)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CD3DXSzStack_GetLastError(a0) CD3DXSzStack_GetLastError((struct o_102f5408_0 *)(uintptr_t)(a0))
+#define CD3DXSzStack_GetLastError(a0) CD3DXSzStack_GetLastError((struct o_10009710_1 *)(uintptr_t)(a0))

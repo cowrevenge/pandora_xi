@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "YkWndFriendMain_bit_math_small_100e7760.h"
 
-uint32_t YkWndFriendMain_bit_math_small(struct o_100e7760_0 *arg1, uint32_t *out_edx)
+uint32_t YkWndFriendMain_bit_math_small(struct o_100e7760_0 *arg1, uintptr_t *out_edx)
 {
     uint32_t cf;
     uint32_t eax;
@@ -48,7 +48,7 @@ uint32_t YkWndFriendMain_bit_math_small(struct o_100e7760_0 *arg1, uint32_t *out
         }
     }
     *out_edx = (edx & 7u) << 4u;
-    return (eax & 0xffff0000u) | arg1->a_1a[(int32_t)(edx & 7u)].m_0;
+    return (eax & 0xffff0000u) | arg1->a_1a[(int32_t)(edx & 7u)].f_0;
 L_100e778e:;
     *out_edx = edx;
     return (ecx >> 1u) & 0x3ffu;
@@ -56,4 +56,4 @@ L_100e778e:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndFriendMain_bit_math_small(a0, a1) YkWndFriendMain_bit_math_small((struct o_100e7760_0 *)(uintptr_t)(a0), (a1))
+#define YkWndFriendMain_bit_math_small(a0, a1) YkWndFriendMain_bit_math_small((struct o_100e7760_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

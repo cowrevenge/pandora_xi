@@ -16,8 +16,8 @@ void CTkEquip_OnInitialUpdatePrimitive_shared_step(struct o_10131df0_0 *self, ui
         goto L_10131e25;
     }
     eax = t1;
-    self->f_4 = (uint16_t)((uint16_t)(((uint16_t)arg1) + ((struct o_10131df0_eax *)eax)->f_4));
-    t2 = ((struct o_10131df0_eax *)eax)->f_6;
+    self->f_4 = (uint16_t)((uint16_t)(((uint16_t)arg1) + ((struct o_10010ce0_0 *)eax)->f_4));
+    t2 = ((struct o_10010ce0_0 *)eax)->f_6;
     self->f_6 = (uint16_t)((uint16_t)(((uint16_t)arg2) + t2));
     ((uint32_t)eax & 0xffff0000u) | ((uint16_t)(((uint16_t)arg2) + t2));
     return;

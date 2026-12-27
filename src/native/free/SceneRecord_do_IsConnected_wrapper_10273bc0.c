@@ -1,49 +1,45 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10273bc0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10273bc0 */
+#define XI_TYPED
 #include "SceneRecord_do_IsConnected_wrapper_10273bc0.h"
 
-void SceneRecord_do_IsConnected_wrapper(uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void SceneRecord_do_IsConnected_wrapper(struct o_10273bc0_0 *arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uintptr_t eax;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
-    uint32_t t7;
+    uintptr_t t7;
     uint32_t t8;
-    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, arg1) + (20)) < 0)
+    if (((int32_t)arg1->f_14) < 0)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (20));
+        eax = arg1->f_14;
         edx = in_edx;
     }
     else
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (20));
-        if ((int32_t)eax >= (int32_t)xi_ld32(XI_PTR(unsigned char *, arg1) + (24)))
+        eax = arg1->f_14;
+        if (((int32_t)((uint32_t)eax)) >= ((int32_t)arg1->f_18))
         {
             edx = in_edx;
         }
         else
         {
-            t1 = eax * 0xd8u + xi_ld32(XI_PTR(unsigned char *, arg1) + (32)) + 8u;
-            *out_eax = eax * 0x1bu;
-            *out_ecx = xi_ld32(XI_PTR(unsigned char *, arg1) + (32));
+            t1 = ((((uint32_t)eax) * 0xd8u) + arg1->f_20) + 8u;
+            *out_eax = ((uint32_t)eax) * 0x1bu;
+            *out_ecx = arg1->f_20;
             *out_edx = t1;
-            t2 = xi_ld32(XI_PTR(unsigned char *, arg1) + (32));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-            t3 = pnx_gcall_at(pnx_esp, 0x10273c00u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t1), (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(in_edi));
-            t4 = (*out_ecx);
-            t5 = (*out_edx);
-            t6 = eax * 0xd8u + t2 + 0x70u;
+            t2 = arg1->f_20;
+            t3 = XI_CALL((uintptr_t)c_10273c00, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)t1, (uintptr_t)arg2, (uintptr_t)in_edi);
+            t4 = (uint32_t)(*out_ecx);
+            t5 = (uint32_t)(*out_edx);
+            t6 = ((((uint32_t)eax) * 0xd8u) + t2) + 0x70u;
             *out_edx = t5;
-            pnx_esp = pnx_sp0_src - 0x4u;
-            t7 = pnx_gcall_at(pnx_esp, 0x10273c00u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t6), (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(t1));
-            t8 = (*out_edx);
+            t7 = XI_CALL((uintptr_t)c_10273c00, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)t6, (uintptr_t)arg2, (uintptr_t)t1);
+            t8 = (uint32_t)(*out_edx);
             eax = t7;
             edx = t8;
         }
@@ -51,3 +47,6 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_edx = edx;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define SceneRecord_do_IsConnected_wrapper(a0, a1, a2, a3, a4, a5, a6, a7) SceneRecord_do_IsConnected_wrapper((struct o_10273bc0_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))

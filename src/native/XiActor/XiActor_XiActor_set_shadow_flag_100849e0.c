@@ -1,17 +1,19 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100849e0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100849e0 */
+#define XI_TYPED
 #include "XiActor_XiActor_set_shadow_flag_100849e0.h"
 
-void XiActor_XiActor_set_shadow_flag(struct XiActor *self, uint32_t arg1)
+void XiActor_XiActor_set_shadow_flag(struct o_10083360_0 *self, uint32_t arg1)
 {
-uint32_t ecx;
+    struct o_10083360_v2 *ecx;
     uint32_t t1;
-
-    if ((self->atel_work) != 0u)
+    if (self->f_70 != 0)
     {
-        ecx = (self->atel_work);
-        t1 = (arg1 & 1u) * 2u ^ ((xi_ld32(XI_PTR(unsigned char *, ecx) + (304)) & 0xffffff00u) | (xi_ld32(XI_PTR(unsigned char *, ecx) + (304)) & 0xfdu));
-        xi_st32(XI_PTR(unsigned char *, ecx) + (304), (uint32_t)(t1));
+        ecx = self->f_70;
+        t1 = ((arg1 & 1u) * 2u) ^ ((ecx->f_130 & 0xffffff00u) | (ecx->f_130 & 0xfdu));
+        ecx->f_130 = t1;
     }
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiActor_XiActor_set_shadow_flag(a0, a1) XiActor_XiActor_set_shadow_flag((struct o_10083360_0 *)(uintptr_t)(a0), (a1))

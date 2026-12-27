@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "XiAtelBuff_bit_math_small_i_100a4370.h"
 
-void XiAtelBuff_bit_math_small_i(struct o_100a4370_iVar1 **param_1, uint32_t *out_eax)
+void XiAtelBuff_bit_math_small_i(struct o_100a4370_v0 **param_1, uintptr_t *out_eax)
 {
-    struct o_100a4370_iVar1 *iVar1;
+    struct o_100a4370_v0 *iVar1;
     uint16_t uVar2;
     iVar1 = *param_1;
     uVar2 = 0;
@@ -17,4 +17,4 @@ void XiAtelBuff_bit_math_small_i(struct o_100a4370_iVar1 **param_1, uint32_t *ou
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiAtelBuff_bit_math_small_i(a0, a1) XiAtelBuff_bit_math_small_i((struct o_100a4370_iVar1 **)(uintptr_t)(a0), (a1))
+#define XiAtelBuff_bit_math_small_i(a0, a1) XiAtelBuff_bit_math_small_i((struct o_100a4370_v0 **)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

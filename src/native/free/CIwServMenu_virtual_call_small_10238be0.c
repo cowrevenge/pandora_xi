@@ -1,65 +1,80 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10238be0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10238be0 */
+#define XI_TYPED
 #include "CIwServMenu_virtual_call_small_10238be0.h"
 
-void CIwServMenu_virtual_call_small(uint32_t pnx_entry, uint32_t arg1, uint32_t arg3, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+void CIwServMenu_virtual_call_small(uint32_t pnx_entry, uint32_t arg1, struct o_10019520_0 **arg3, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
+    uintptr_t eax;
+    uintptr_t edx;
+    struct o_10019520_0 *t1;
+    uintptr_t t2;
     uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    ;
+    struct o_10019520_0 *t4;
+    uintptr_t t5;
+    uintptr_t t6;
     switch (pnx_entry)
     {
-    case 0x10238be8u: in_edx = (*out_edx); goto E_10238be8;
-    case 0x10238beau: in_edx = (*out_edx); goto E_10238bea;
-    case 0x10238befu: eax = (*out_eax); in_edx = (*out_edx); goto E_10238bef;
-    case 0x10238bfdu: edx = (*out_edx); goto E_10238bfd;
-    case 0x10238c0au: eax = (*out_eax); edx = (*out_edx); goto E_10238c0a;
-    default: break;
+        case 1:
+            in_edx = (uint32_t)(*out_edx);
+            goto E_10238be8;
+        case 2:
+            in_edx = (uint32_t)(*out_edx);
+            goto E_10238bea;
+        case 3:
+            eax = (uint32_t)(*out_eax);
+            in_edx = (uint32_t)(*out_edx);
+            goto E_10238bef;
+        case 4:
+            edx = (uint32_t)(*out_edx);
+            goto E_10238bfd;
+        case 5:
+            eax = (uint32_t)(*out_eax);
+            edx = (uint32_t)(*out_edx);
+            goto E_10238c0a;
+        default:
+            break;
     }
-E_10238be0:
-    if (arg1 == 0u) goto L_10238bfd;
-E_10238be8:
-    if (arg1 == 0u || (int32_t)arg1 < 0)
+E_10238be0:;
+    if (arg1 == 0u)
+    {
+        goto L_10238bfd;
+    }
+E_10238be8:;
+    if ((arg1 == 0u) || (((int32_t)arg1) < 0))
     {
         eax = arg1;
         edx = in_edx;
         goto L_10238c0a;
     }
-E_10238bea:
-    if ((int32_t)arg1 > 2)
+E_10238bea:;
+    if (((int32_t)arg1) > 2)
     {
         eax = arg1;
         edx = in_edx;
         goto L_10238c0a;
     }
-E_10238bef:
-    *out_eax = xi_ld32(XI_PTR(unsigned char *, arg3) + (0));
+E_10238bef:;
+    *out_eax = (uintptr_t)(*arg3);
     *out_edx = in_edx;
-    t1 = xi_ld32(XI_PTR(unsigned char *, arg3) + (0));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (24))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg3), 6u, 1u);
-    t3 = (*out_edx);
+    t1 = *arg3;
+    t2 = XI_CALL((uintptr_t)t1->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)arg3, (uintptr_t)6u, (uintptr_t)1u);
+    t3 = (uint32_t)(*out_edx);
     *out_edx = t3;
     return;
-L_10238bfd: ;
-E_10238bfd:
+L_10238bfd:;
+E_10238bfd:;
     *out_eax = arg1;
-    *out_edx = xi_ld32(XI_PTR(unsigned char *, arg3) + (0));
-    t4 = xi_ld32(XI_PTR(unsigned char *, arg3) + (0));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t5 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t4) + (24))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(arg3), 5u, 1u);
+    *out_edx = (uintptr_t)(*arg3);
+    t4 = *arg3;
+    t5 = XI_CALL((uintptr_t)t4->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)arg3, (uintptr_t)5u, (uintptr_t)1u);
     t6 = (*out_edx);
     eax = t5;
     edx = t6;
-L_10238c0a: ;
-E_10238c0a:
+L_10238c0a:;
+E_10238c0a:;
     *out_edx = edx;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CIwServMenu_virtual_call_small(a0, a1, a2, a3, a4, a5, a6) CIwServMenu_virtual_call_small(((a0) == 0x10238be8u ? 1u : (a0) == 0x10238beau ? 2u : (a0) == 0x10238befu ? 3u : (a0) == 0x10238bfdu ? 4u : (a0) == 0x10238c0au ? 5u : 0u), (a1), (struct o_10019520_0 **)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))

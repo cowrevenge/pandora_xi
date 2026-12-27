@@ -1,29 +1,28 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10112b90.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10112b90 */
+#define XI_TYPED
 #include "FDtDataSet_FDtDataSet_dtor_wrapper_10112b90.h"
 #include "FDtBrowser_dtor_1010a230.h"
 
-void FDtDataSet_FDtDataSet_dtor_wrapper(struct FDtDataSet *self, uint32_t in_edx, uint32_t pnx_sp0_src)
+void FDtDataSet_FDtDataSet_dtor_wrapper(struct o_10112b90_0 *self, uint32_t in_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    self->field_0x0 = (void *)(uintptr_t)(0x10332f50u);
-;
-    if (self != (XI_GLOBAL(uint32_t, 0x104e170cu)))
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edx = 0u;
+    uintptr_t eax;
+    self->f_0 = (void *)c_10332f50;
+    if ((uintptr_t)self != (uintptr_t)g_104e170c)
     {
-        eax = (XI_GLOBAL(uint32_t, 0x104e170cu));
+        eax = (uintptr_t)g_104e170c;
     }
     else
     {
-        eax = (XI_GLOBAL(uint32_t, 0x104e170cu));
-        XI_GLOBAL(uint32_t, 0x104e170cu) = (uint32_t)(0u);
-;
+        eax = (uintptr_t)g_104e170c;
+        g_104e170c = 0;
     }
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    FDtBrowser_dtor(XI_PTRP(unsigned char *, self), eax, 0u, 0u, in_edx, 0u, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx); return;
+    FDtBrowser_dtor((struct o_1010a230_0 *)self, ((struct o_1010a230_1 *)eax), 0, 0u, in_edx, 0, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx);
+    return;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FDtDataSet_FDtDataSet_dtor_wrapper(a0, a1, a2) FDtDataSet_FDtDataSet_dtor_wrapper((struct o_10112b90_0 *)(uintptr_t)(a0), (a1))

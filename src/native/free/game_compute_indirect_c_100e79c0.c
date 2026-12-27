@@ -2,13 +2,13 @@
 #define XI_TYPED
 #include "game_compute_indirect_c_100e79c0.h"
 
-uintptr_t game_compute_indirect_c(uintptr_t param)
+uint32_t game_compute_indirect_c(uintptr_t param)
 {
     uintptr_t eax = param;
-    eax = ((uint32_t)eax & 0xFFFF0000u) | ((uint32_t)((struct o_100e79c0_0 *)param)->f_cc);
-    return eax;
-    return eax;
+    eax = ((uint32_t)eax & 0xFFFF0000u) | ((uint32_t)((struct o_100e71b0_0 *)param)->f_cc);
+    return (uint32_t)eax;
+    return (uint32_t)eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define game_compute_indirect_c(a0) ((uint32_t)(uintptr_t)game_compute_indirect_c((uintptr_t)(uintptr_t)(a0)))
+#define game_compute_indirect_c(a0) game_compute_indirect_c((uintptr_t)(uintptr_t)(a0))

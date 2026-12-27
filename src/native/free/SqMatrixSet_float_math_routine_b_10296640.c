@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "SqMatrixSet_float_math_routine_b_10296640.h"
 
-void SqMatrixSet_float_math_routine_b(struct o_10296640_0 *arg1, struct o_10296640_1 *arg2, struct o_10296640_2 *arg3, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, struct o_10296640_0 **out_edx)
+void SqMatrixSet_float_math_routine_b(struct o_1001e6d0_1 *arg1, struct o_1027a9f0_0 *arg2, struct o_1001e6d0_1 *arg3, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
 {
     double d1;
     double d2;
@@ -13,9 +13,9 @@ void SqMatrixSet_float_math_routine_b(struct o_10296640_0 *arg1, struct o_102966
     arg1->f_4 = (float)((float)d2);
     d3 = xi_fr(pnx_fcw, xi_faddp(xi_fr(pnx_fcw, xi_faddp(xi_fr(pnx_fcw, ((double)arg2->f_20) * ((double)arg3->f_8)), xi_fr(pnx_fcw, ((double)arg2->f_18) * ((double)arg3->f_0)))), xi_fr(pnx_fcw, ((double)arg2->f_1c) * ((double)arg3->f_4))));
     arg1->f_8 = (float)((float)d3);
-    *out_edx = arg1;
+    *out_edx = (uintptr_t)arg1;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqMatrixSet_float_math_routine_b(a0, a1, a2, a3, a4, a5, a6) SqMatrixSet_float_math_routine_b((struct o_10296640_0 *)(uintptr_t)(a0), (struct o_10296640_1 *)(uintptr_t)(a1), (struct o_10296640_2 *)(uintptr_t)(a2), (a3), (a4), (a5), (struct o_10296640_0 **)(uintptr_t)(a6))
+#define SqMatrixSet_float_math_routine_b(a0, a1, a2, a3, a4, a5, a6) SqMatrixSet_float_math_routine_b((struct o_1001e6d0_1 *)(uintptr_t)(a0), (struct o_1027a9f0_0 *)(uintptr_t)(a1), (struct o_1001e6d0_1 *)(uintptr_t)(a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a6))

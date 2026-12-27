@@ -1,25 +1,29 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101a6160.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101a6160 */
+#define XI_TYPED
 #include "FsMacroEditor_global_state_small_a_101a6160.h"
+
+/* not converted yet: TextInputFiles_ClearRecord6x3D_wrapper */
+#ifdef XI_JUDGE32
 #include "TextInputFiles_ClearRecord6x3D_wrapper_101a2b40.h"
-
-uint32_t FsMacroEditor_global_state_small_a(uint32_t arg0, uint32_t arg1, uint32_t eax_in, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+#define TextInputFiles_ClearRecord6x3D_wrapper(a0) (TextInputFiles_ClearRecord6x3D_wrapper)((unsigned char *)(uintptr_t)(a0))
+#else
+extern void TextInputFiles_ClearRecord6x3D_wrapper(uintptr_t);
+#endif
+uint32_t FsMacroEditor_global_state_small_a(uint32_t arg0, uint32_t arg1, uint32_t eax_in, uint32_t arg_0x8, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-uint32_t al = (uint32_t)(uint8_t)arg_0x8;
+    uint32_t al = (uint32_t)((uint8_t)arg_0x8);
     uint32_t eax = (eax_in & 0xFFFFFF00u) | al;
-
     if (al == 0u)
     {
-        *out_edx = (*out_edx);
+        *out_edx = (uint32_t)(*out_edx);
         return eax;
     }
-
-    *out_ecx = (XI_GLOBAL(uint32_t, 0x10662794u));
-
-    *out_eax = (TextInputFiles_ClearRecord6x3D_wrapper(XI_CAST(unsigned char *, (*out_ecx))), 0u);
-
-    *out_edx = (*out_edx);
-    return (*out_eax);
+    *out_ecx = (uintptr_t)g_10662794;
+    *out_eax = (TextInputFiles_ClearRecord6x3D_wrapper((uintptr_t)((struct o_101a6160_v6 *)(*out_ecx))), 0u);
+    *out_edx = (uint32_t)(*out_edx);
+    return (uint32_t)(*out_eax);
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsMacroEditor_global_state_small_a(a0, a1, a2, a3, a4, a5, a6, a7) FsMacroEditor_global_state_small_a((a0), (a1), (a2), (a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))

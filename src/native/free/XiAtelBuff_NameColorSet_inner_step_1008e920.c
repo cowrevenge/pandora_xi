@@ -23,11 +23,11 @@ uint32_t XiAtelBuff_NameColorSet_inner_step(uintptr_t self, uintptr_t arg1, uint
     {
         goto L_1008e999;
     }
-    if (((struct o_1008e920_1 *)arg1)->f_1ff < 0x28u)
+    if (((struct o_1008e920_0 *)arg1)->f_1ff < 0x28u)
     {
         goto L_1008e999;
     }
-    edx = ((uint32_t)arg1 & 0xffffff00u) | ((struct o_1008e920_1 *)arg1)->f_1ff;
+    edx = ((uint32_t)arg1 & 0xffffff00u) | ((struct o_1008e920_0 *)arg1)->f_1ff;
     if (((uint8_t)edx) > 0x2bu)
     {
         goto L_1008e999;

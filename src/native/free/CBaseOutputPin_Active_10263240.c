@@ -1,32 +1,37 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10263240.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10263240 */
+#define XI_TYPED
 #include "CBaseOutputPin_Active_10263240.h"
 
-uint32_t CBaseOutputPin_Active(uint32_t pnx_entry, unsigned char *self, uint32_t pnx_sp0_src, uint32_t *out_eax)
+uintptr_t CBaseOutputPin_Active(uint32_t pnx_entry, struct o_10263240_1 *self, uintptr_t *out_eax)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t t1;
-    ;
+    uintptr_t eax;
+    uintptr_t t1;
     switch (pnx_entry)
     {
-    case 0x1026324au: eax = (*out_eax); goto E_1026324a;
-    case 0x10263250u: eax = (*out_eax); goto E_10263250;
-    default: break;
+        case 1:
+            eax = (uintptr_t)((struct o_10049520_v4 **)(*out_eax));
+            goto E_1026324a;
+        case 2:
+            eax = (uintptr_t)((struct o_10049520_v4 **)(*out_eax));
+            goto E_10263250;
+        default:
+            break;
     }
-E_10263240:
-    if (xi_ld32(self + (152)) != 0u)
+E_10263240:;
+    if (self->f_98 != 0)
     {
-        eax = xi_ld32(self + (152));
+        eax = (uintptr_t)self->f_98;
         goto L_10263250;
     }
-E_1026324a:
+E_1026324a:;
     return 0x8004020au;
-L_10263250: ;
-E_10263250:
-    *out_eax = eax;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax) + (0))) + (20))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, eax) + (0))), (uint32_t)(uintptr_t)(eax));
+L_10263250:;
+E_10263250:;
+    *out_eax = (uintptr_t)((struct o_10049520_v4 **)eax);
+    t1 = XI_CALL((uintptr_t)(*((struct o_10049520_v4 **)eax))->f_14, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)(*((struct o_10049520_v4 **)eax)), (uintptr_t)((struct o_10049520_v4 **)eax));
     return t1;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CBaseOutputPin_Active(a0, a1, a2, a3) ((uint32_t)(uintptr_t)CBaseOutputPin_Active(((a0) == 0x1026324au ? 1u : (a0) == 0x10263250u ? 2u : 0u), (struct o_10263240_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3)))

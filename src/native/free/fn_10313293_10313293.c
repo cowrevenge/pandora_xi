@@ -1,21 +1,19 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10313293.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10313293 */
+#define XI_TYPED
 #include "fn_10313293_10313293.h"
 #include "free_unlock_1031d077_1031d077.h"
 
-uint32_t fn_10313293(uint32_t ebp, uint32_t ebx, uint32_t edi, uint32_t esi, uint32_t *out_ebx, uint32_t *out_edi, uint32_t *out_esi)
+uint32_t fn_10313293(struct o_100e7740_0 *ebp, uint32_t ebx, uint32_t edi, uint32_t esi, uintptr_t *out_ebx, uintptr_t *out_edi, uintptr_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
-/* mov esi, dword ptr [ebp + 0xc] */
-    *out_esi = xi_ld32(XI_PTR(unsigned char *, ebp) + (12));
-    /* mov ebx, dword ptr [ebp + 8] */
-    *out_ebx = xi_ld32(XI_PTR(unsigned char *, ebp) + (8));
-    /* xor edi, edi */
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_edx = 0u;
+    *out_esi = ebp->f_c;
+    *out_ebx = ebp->f_8;
     *out_edi = 0;
-
-    /* Tail call to FUN_1031d077(9) */
-    uint32_t result = free_unlock_1031d077(9u, &pnx_callee_eax, &pnx_callee_edx);
+    uint32_t result = (uint32_t)free_unlock_1031d077(9u, &pnx_callee_eax, &pnx_callee_edx);
     return result;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define fn_10313293(a0, a1, a2, a3, a4, a5, a6) fn_10313293((struct o_100e7740_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))

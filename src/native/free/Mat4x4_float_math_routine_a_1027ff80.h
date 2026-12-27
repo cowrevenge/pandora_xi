@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void Mat4x4_float_math_routine_a(struct o_1027ff80_0 *arg1, struct o_1027ff80_1 *arg2, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw);
+void Mat4x4_float_math_routine_a(struct o_10028170_0 *arg1, struct o_10028170_0 *arg2, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define Mat4x4_float_math_routine_a(a0, a1, a2, a3, a4) Mat4x4_float_math_routine_a((struct o_1027ff80_0 *)(uintptr_t)(a0), (struct o_1027ff80_1 *)(uintptr_t)(a1), (a2), (a3), (a4))
+#define Mat4x4_float_math_routine_a(a0, a1, a2, a3, a4) Mat4x4_float_math_routine_a((struct o_10028170_0 *)(uintptr_t)(a0), (struct o_10028170_0 *)(uintptr_t)(a1), (a2), (a3), (a4))
 #endif

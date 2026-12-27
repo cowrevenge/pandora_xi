@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "D3DXQuaternionLengthSq_102d86a0.h"
 
-void D3DXQuaternionLengthSq(struct o_102d86a0_0 *arg1, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+void D3DXQuaternionLengthSq(struct o_10026ef0_0 *arg1, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     double d1;
     double d2;
@@ -15,4 +15,4 @@ void D3DXQuaternionLengthSq(struct o_102d86a0_0 *arg1, double *pnx_st, unsigned 
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DXQuaternionLengthSq(a0, a1, a2, a3) D3DXQuaternionLengthSq((struct o_102d86a0_0 *)(uintptr_t)(a0), (a1), (a2), (a3))
+#define D3DXQuaternionLengthSq(a0, a1, a2, a3) D3DXQuaternionLengthSq((struct o_10026ef0_0 *)(uintptr_t)(a0), (a1), (a2), (a3))

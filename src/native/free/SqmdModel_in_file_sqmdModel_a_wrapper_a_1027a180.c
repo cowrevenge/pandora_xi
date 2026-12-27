@@ -1,34 +1,35 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1027a180.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1027a180 */
+#define XI_TYPED
 #include "SqmdModel_in_file_sqmdModel_a_wrapper_a_1027a180.h"
 #include "SqmdModel_in_file_sqmdModel_a_1027a0b0.h"
 
-void SqmdModel_in_file_sqmdModel_a_wrapper_a(uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t pnx_sp0_src, uint32_t *out_edx)
+void SqmdModel_in_file_sqmdModel_a_wrapper_a(uint32_t arg4, struct o_10144c80_v3 *arg1, uint32_t arg2, uint32_t arg3, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-uint32_t eax;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t eax;
+    uintptr_t edx;
+    uint32_t *t1;
+    uintptr_t t2;
     uint32_t t3;
-
-    *out_edx = arg1;
-    t1 = (SqmdModel_in_file_sqmdModel_a(XI_CAST(uint32_t *, arg1), arg3, arg4, (pnx_esp - 0x10u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
+    *out_edx = (uintptr_t)arg1;
+    t1 = (SqmdModel_in_file_sqmdModel_a((struct o_1027a0b0_0 *)arg1, arg3, arg4, &pnx_callee_eax, &pnx_callee_ecx, out_edx), ((uint32_t *)pnx_callee_eax));
     t2 = (*out_edx);
-    if (t1 == 0u)
+    if (t1 == 0)
     {
-        eax = t1;
+        eax = (uintptr_t)t1;
         edx = t2;
     }
     else
     {
-        eax = t1;
-        t3 = xi_ld32(XI_PTR(unsigned char *, eax) + (0)) | arg2;
-        xi_st32(XI_PTR(unsigned char *, eax) + (0), (uint32_t)(t3));
+        eax = (uintptr_t)t1;
+        t3 = (*((uint32_t *)eax)) | arg2;
+        *((uint32_t *)eax) = t3;
         edx = t3;
     }
     *out_edx = edx;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define SqmdModel_in_file_sqmdModel_a_wrapper_a(a0, a1, a2, a3, a4, a5) SqmdModel_in_file_sqmdModel_a_wrapper_a((a0), (struct o_10144c80_v3 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5))

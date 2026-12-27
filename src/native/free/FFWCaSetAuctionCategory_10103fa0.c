@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "FFWCaSetAuctionCategory_10103fa0.h"
 
-void FFWCaSetAuctionCategory(struct o_10103fa0_0 *param_1, uint32_t param_2)
+void FFWCaSetAuctionCategory(struct o_10010d10_0 *param_1, uint32_t param_2)
 {
     param_1->f_6 = (uint16_t)param_2;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FFWCaSetAuctionCategory(a0, a1) FFWCaSetAuctionCategory((struct o_10103fa0_0 *)(uintptr_t)(a0), (a1))
+#define FFWCaSetAuctionCategory(a0, a1) FFWCaSetAuctionCategory((struct o_10010d10_0 *)(uintptr_t)(a0), (a1))

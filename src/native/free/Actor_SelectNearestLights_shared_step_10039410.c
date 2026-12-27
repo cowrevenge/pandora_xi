@@ -1,22 +1,25 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10039410.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10039410 */
+#define XI_TYPED
 #include "Actor_SelectNearestLights_shared_step_10039410.h"
 #include "config_get_value_10193850.h"
 
-void Actor_SelectNearestLights_shared_step(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+void Actor_SelectNearestLights_shared_step(struct o_10039410_0 *self, uintptr_t *arg1, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t t1;
-    uint32_t t2;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (config_get_value(0xc8u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
-    if (t1 != 0u) goto L_10039432;
-    xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(0u));
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t t1;
+    uintptr_t t2;
+    t1 = (config_get_value(0xc8u, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
+    if (t1 != 0)
+    {
+        goto L_10039432;
+    }
+    *arg1 = 0u;
     return;
-L_10039432: ;
-    t2 = xi_ld32(self + (4));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(t2));
+L_10039432:;
+    t2 = self->f_4;
+    *arg1 = t2;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define Actor_SelectNearestLights_shared_step(a0, a1, a2, a3, a4, a5) Actor_SelectNearestLights_shared_step((struct o_10039410_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

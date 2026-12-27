@@ -1,36 +1,34 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10074ca0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10074ca0 */
+#define XI_TYPED
 #include "CMoTaskMng_virtual_call_small_10074ca0.h"
 
-uint32_t CMoTaskMng_virtual_call_small(unsigned char *self, uint32_t entry_eax, uint32_t entry_edx, uint32_t entry_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+uintptr_t CMoTaskMng_virtual_call_small(struct o_10074ca0_0 *self, uint32_t entry_eax, uint32_t entry_edx, uint32_t entry_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-uint32_t node = xi_ld32(self + (3408));
-
-    if (node == 0u)
+    uintptr_t node = (uintptr_t)self->f_d50;
+    if (node == 0)
     {
         *out_edx = entry_edx;
         return entry_eax;
     }
-
-    for (;;)
+    for (; ; )
     {
-        uint32_t vtable = xi_ld32(XI_PTR(unsigned char *, node) + (0));
-        uint32_t next   = xi_ld32(XI_PTR(unsigned char *, node) + (12));
-        uint32_t target = xi_ld32(XI_PTR(unsigned char *, vtable) + (28));
-
-        *out_eax = vtable;
-        *out_ecx = node;
-        *out_esi = next;
-
-        pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(node));
-
-        if (next == 0u)
+        struct o_10049520_v14 *vtable = ((struct o_10074ca0_v3 *)node)->f_0;
+        struct o_10074ca0_v8 *next = ((struct o_10074ca0_v3 *)node)->f_c;
+        uint32_t target = vtable->f_1c;
+        *out_eax = (uintptr_t)vtable;
+        *out_ecx = (uintptr_t)((struct o_10074ca0_v3 *)node);
+        *out_esi = (uintptr_t)next;
+        XI_CALL((uintptr_t)target, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)((struct o_10074ca0_v3 *)node));
+        if (next == 0)
+        {
             break;
-
-        node = next;
+        }
+        node = (uintptr_t)next;
     }
-
     *out_esi = entry_esi;
     return (*out_eax);
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CMoTaskMng_virtual_call_small(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)CMoTaskMng_virtual_call_small((struct o_10074ca0_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

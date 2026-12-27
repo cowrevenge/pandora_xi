@@ -3,12 +3,12 @@
 #include "Quat_SetIdentityChained_10032a40.h"
 #include "Quat_SetIdentityB_10032a50.h"
 
-void Quat_SetIdentityChained(uintptr_t param_1, uintptr_t *out_eax, uint32_t *out_edx)
+void Quat_SetIdentityChained(struct x_KzFQuat *param_1, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    (Quat_SetIdentityB(param_1), 0u);
-    *out_eax = param_1;
+    (Quat_SetIdentityB((struct o_10026de0_0 *)param_1), 0u);
+    *out_eax = (uintptr_t)param_1;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Quat_SetIdentityChained(a0, a1, a2) Quat_SetIdentityChained((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (a2))
+#define Quat_SetIdentityChained(a0, a1, a2) Quat_SetIdentityChained((struct x_KzFQuat *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

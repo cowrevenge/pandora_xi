@@ -1,13 +1,14 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10036050.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10036050 */
+#define XI_TYPED
 #include "YmSoundElem__SetEffectVolume_10036050.h"
 
-void YmSoundElem__SetEffectVolume(uint32_t pnx_sp0_src, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+void YmSoundElem__SetEffectVolume(float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-double d1;
-    d1 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x103516fcu)) * (double)(XI_GLOBAL(float, 0x103516f8u))) * (double)arg_0x4);
-    XI_GLOBAL(float, 0x10351704u) = (float)d1;
-;
+    double d1;
+    d1 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)g_103516fc) * ((double)g_103516f8)) * ((double)arg_0x4));
+    g_10351704 = (float)d1;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YmSoundElem__SetEffectVolume(a0, a1, a2, a3, a4) YmSoundElem__SetEffectVolume((a1), (a2), (a3), (a4))

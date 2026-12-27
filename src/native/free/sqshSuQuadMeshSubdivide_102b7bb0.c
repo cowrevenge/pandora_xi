@@ -1,36 +1,52 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102b7bb0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102b7bb0 */
+#define XI_TYPED
 #include "sqshSuQuadMeshSubdivide_102b7bb0.h"
+
+/* not converted yet: sq_debug_printf */
+#ifdef XI_JUDGE32
 #include "sq_debug_printf_102858b0.h"
-#include "sqshSuQuadMeshSubdivide_step_sqshSuQuadMeshPrepareControlPoints_102b9520.h"
+#define sq_debug_printf(a0, a2, a3, a4, ...) ((uintptr_t)(uint32_t)(sq_debug_printf)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
+#else
+extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
+#endif
+/* not converted yet: sqshSuQuadMeshSubdivide_step_sqshSuQuadMeshPrepareControlPoints_a */
+#ifdef XI_JUDGE32
 #include "sqshSuQuadMeshSubdivide_step_sqshSuQuadMeshPrepareControlPoints_a_102b7c10.h"
-
-void sqshSuQuadMeshSubdivide(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+#define sqshSuQuadMeshSubdivide_step_sqshSuQuadMeshPrepareControlPoints_a(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11, a12, a13, a14, a15, a16, a17, a18, a19, a20, ...) (sqshSuQuadMeshSubdivide_step_sqshSuQuadMeshPrepareControlPoints_a)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (a11), (a12), (a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20))
+#else
+extern void sqshSuQuadMeshSubdivide_step_sqshSuQuadMeshPrepareControlPoints_a(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
+#endif
+/* not converted yet: sqshSuQuadMeshSubdivide_step_sqshSuQuadMeshPrepareControlPoints */
+#ifdef XI_JUDGE32
+#include "sqshSuQuadMeshSubdivide_step_sqshSuQuadMeshPrepareControlPoints_102b9520.h"
+#define sqshSuQuadMeshSubdivide_step_sqshSuQuadMeshPrepareControlPoints(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24, ...) (sqshSuQuadMeshSubdivide_step_sqshSuQuadMeshPrepareControlPoints)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (a15), (a16), (a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22), (uint32_t *)(uintptr_t)(a23), (uint32_t *)(uintptr_t)(a24))
+#else
+extern void sqshSuQuadMeshSubdivide_step_sqshSuQuadMeshPrepareControlPoints(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
+#endif
+void sqshSuQuadMeshSubdivide(uint32_t param_1, uint32_t param_2, uintptr_t param_3, uint32_t in_ebp, struct o_1009fbf0_v5 *in_ebx, struct o_102b7bb0_5 *in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ebp = 0u;
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
+    uintptr_t pnx_callee_ebp = 0u;
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
-*out_eax = param_3;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    if (param_3 == 1) {
-        *out_eax = (sqshSuQuadMeshSubdivide_step_sqshSuQuadMeshPrepareControlPoints_a(0u, 0u, param_1, param_2, in_ebx, in_edi, (*out_edx), in_esi, in_ebx, in_edi, (pnx_esp - 0xcu), &pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
+    uint32_t pnx_callee_top = 0u;
+    *out_eax = param_3;
+    if (param_3 == 1)
+    {
+        *out_eax = (sqshSuQuadMeshSubdivide_step_sqshSuQuadMeshPrepareControlPoints_a(0x0u, 0u, param_1, param_2, (uintptr_t)in_ebx, (uintptr_t)in_edi, (*out_edx), in_esi, (uintptr_t)in_ebx, (uintptr_t)in_edi, &pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, 0u, param_1), (uint32_t)(*out_eax));
         return;
-      }
-      if (param_3 == 2) {
-        *out_eax = (sqshSuQuadMeshSubdivide_step_sqshSuQuadMeshPrepareControlPoints(0u, 0u, param_1, param_2, in_ebx, in_edi, (*out_edx), in_esi, in_fswx, in_sf, in_zf, in_ebp, in_ebx, in_edi, (pnx_esp - 0xcu), &pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
+    }
+    if (param_3 == 2)
+    {
+        *out_eax = (sqshSuQuadMeshSubdivide_step_sqshSuQuadMeshPrepareControlPoints(0x0u, 0u, param_1, param_2, (uintptr_t)in_ebx, (uintptr_t)in_edi, (*out_edx), in_esi, in_fswx, in_sf, in_zf, in_ebp, (uintptr_t)in_ebx, (uintptr_t)in_edi, &pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, 0u, param_1), (uint32_t)(*out_eax));
         return;
-      }
-      *out_eax = sq_debug_printf(272316316u, (pnx_esp - 0x10u), out_eax, &pnx_callee_ecx, out_edx);
-      *out_eax = sq_debug_printf(272376936u, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx, out_edx);
-      return;
-/* COW_LIFTED END */
+    }
+    *out_eax = sq_debug_printf((uintptr_t)(&g_103b379c), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103b379c));
+    *out_eax = sq_debug_printf((uintptr_t)(&g_103c2468), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103c2468));
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define sqshSuQuadMeshSubdivide(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) sqshSuQuadMeshSubdivide((a0), (a1), (uintptr_t)(uintptr_t)(a2), (a3), (struct o_1009fbf0_v5 *)(uintptr_t)(a4), (struct o_102b7bb0_5 *)(uintptr_t)(a5), (a6), (a7), (a8), (a9), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13))

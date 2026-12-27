@@ -1,14 +1,16 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101f7200.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101f7200 */
+#define XI_TYPED
 #include "YkWindows_GetEntryFieldA_101f7200.h"
 
-uint32_t YkWindows_GetEntryFieldA(uint32_t param)
+uintptr_t YkWindows_GetEntryFieldA(uint32_t param)
 {
-if ((XI_GLOBAL(uint8_t, 0x106637a8u)) == 0u)
+    if (g_106637a8.f_0_1 == 0u)
     {
         return 0u;
     }
-
-    return xi_ld32(XI_PTR(unsigned char *, 0x106637acu + (uint32_t)(param << 4)));
+    return g_106637ac.a_0[(int32_t)param].f_0;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWindows_GetEntryFieldA(a0) ((uint32_t)(uintptr_t)YkWindows_GetEntryFieldA((a0)))

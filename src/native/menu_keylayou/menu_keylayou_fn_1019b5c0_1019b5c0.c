@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "menu_keylayou_fn_1019b5c0_1019b5c0.h"
 
-uint32_t menu_keylayou_fn_1019b5c0(struct x_menu_keylayou *self, uint32_t arg, uint32_t in_eax)
+uint32_t menu_keylayou_fn_1019b5c0(struct o_1019b5c0_0 *self, uint32_t arg, uint32_t in_eax)
 {
     if (arg == 8u)
     {
@@ -16,4 +16,4 @@ uint32_t menu_keylayou_fn_1019b5c0(struct x_menu_keylayou *self, uint32_t arg, u
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define menu_keylayou_fn_1019b5c0(a0, a1, a2) menu_keylayou_fn_1019b5c0((struct x_menu_keylayou *)(uintptr_t)(a0), (a1), (a2))
+#define menu_keylayou_fn_1019b5c0(a0, a1, a2) menu_keylayou_fn_1019b5c0((struct o_1019b5c0_0 *)(uintptr_t)(a0), (a1), (a2))

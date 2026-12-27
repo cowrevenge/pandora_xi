@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t XiActor_GetWaterHeight(struct o_10082340_0 *self, uint32_t in_eax, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw);
+uint32_t XiActor_GetWaterHeight(struct o_100822d0_0 *self, uint32_t in_eax, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define XiActor_GetWaterHeight(a0, a1, a2, a3, a4) XiActor_GetWaterHeight((struct o_10082340_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4))
+#define XiActor_GetWaterHeight(a0, a1, a2, a3, a4) XiActor_GetWaterHeight((struct o_100822d0_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4))
 #endif

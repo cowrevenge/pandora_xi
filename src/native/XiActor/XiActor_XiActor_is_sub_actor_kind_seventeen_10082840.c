@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "XiActor_XiActor_is_sub_actor_kind_seventeen_10082840.h"
 
-void XiActor_XiActor_is_sub_actor_kind_seventeen(struct o_10082840_0 *param_1, uint32_t *out_eax)
+void XiActor_XiActor_is_sub_actor_kind_seventeen(struct o_100827a0_0 *param_1, uintptr_t *out_eax)
 {
     *out_eax = (uint32_t)((uint32_t)((uint32_t)(param_1->f_a4 == 0x11)));
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiActor_XiActor_is_sub_actor_kind_seventeen(a0, a1) XiActor_XiActor_is_sub_actor_kind_seventeen((struct o_10082840_0 *)(uintptr_t)(a0), (a1))
+#define XiActor_XiActor_is_sub_actor_kind_seventeen(a0, a1) XiActor_XiActor_is_sub_actor_kind_seventeen((struct o_100827a0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

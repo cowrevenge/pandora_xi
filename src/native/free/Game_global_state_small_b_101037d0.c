@@ -1,18 +1,16 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101037d0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101037d0 */
+#define XI_TYPED
 #include "Game_global_state_small_b_101037d0.h"
 
-void Game_global_state_small_b(uint32_t *out_eax)
+void Game_global_state_small_b(uintptr_t *out_eax)
 {
-*out_eax = (XI_GLOBAL(uint32_t, 0x104e0af4u));
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    if ((XI_GLOBAL(uint32_t, 0x104e0af4u)) != 0) {
-        xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104e0af4u))) + (1132), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104e0af4u))) + (1132)) | 8));
-      }
-      return;
-/* COW_LIFTED END */
+    *out_eax = g_104e0af4;
+    if (g_104e0af4 != 0)
+    {
+        ((struct o_10103440_v4 *)g_104e0af4)->f_46c = (uint32_t)(((struct o_10103440_v4 *)g_104e0af4)->f_46c | 8);
+    }
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define Game_global_state_small_b(a0) Game_global_state_small_b((uintptr_t *)(uintptr_t)(a0))

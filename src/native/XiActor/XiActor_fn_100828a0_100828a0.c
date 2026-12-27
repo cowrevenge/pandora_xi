@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "XiActor_fn_100828a0_100828a0.h"
 
-void XiActor_fn_100828a0(struct o_100828a0_0 *param_1, uint32_t param_2)
+void XiActor_fn_100828a0(struct o_10082780_0 *param_1, uint32_t param_2)
 {
     param_1->f_a4 = param_2;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiActor_fn_100828a0(a0, a1) XiActor_fn_100828a0((struct o_100828a0_0 *)(uintptr_t)(a0), (a1))
+#define XiActor_fn_100828a0(a0, a1) XiActor_fn_100828a0((struct o_10082780_0 *)(uintptr_t)(a0), (a1))

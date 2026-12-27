@@ -1,47 +1,46 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10291fd0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
-#include "SqhiNode_logic_small_10291fd0.h"
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10291fd0 */
+#define XI_TYPED
 #include "SqhiNode_logic_small_10291fd0.h"
 
-void SqhiNode_logic_small(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void SqhiNode_logic_small(void *self, struct o_1027ca10_3 *arg1, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
+    uintptr_t eax;
+    void *ecx;
     uint32_t edx;
-    uint32_t esi;
-    uint32_t t1;
+    uintptr_t esi;
+    struct o_1027ca70_v17 *t1;
     uint32_t t2;
-    uint32_t t3;
+    void *t3;
     uint32_t t4;
-    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
+    ecx = self;
     edx = in_edx;
-    esi = arg1;
-L_10291fd5: ;
-    t1 = xi_ld32(XI_PTR(unsigned char *, esi) + (108));
-    xi_st32(XI_PTR(unsigned char *, esi) + (32), (uint32_t)(1u));
-    if (t1 == 0u)
+    esi = (uintptr_t)arg1;
+L_10291fd5:;
+    t1 = ((struct o_10291fd0_v2 *)esi)->f_6c;
+    ((struct o_10291fd0_v2 *)esi)->f_20 = 1u;
+    if (t1 == 0)
     {
-        eax = t1;
+        eax = (uintptr_t)t1;
     }
     else
     {
-        eax = t1;
-        *out_eax = eax;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t2 = (SqhiNode_logic_small(XI_CAST(unsigned char *, ecx), eax, edx, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
-        t3 = (*out_ecx);
-        t4 = (*out_edx);
+        eax = (uintptr_t)t1;
+        *out_eax = (uintptr_t)((struct o_1027ca70_v17 *)eax);
+        t2 = (SqhiNode_logic_small(ecx, (struct o_1027ca10_3 *)((struct o_1027ca70_v17 *)eax), edx, out_eax, out_ecx, out_edx), 0u);
+        t3 = ((void *)(*out_ecx));
+        t4 = (uint32_t)(*out_edx);
         eax = t2;
         ecx = t3;
         edx = t4;
     }
-    if (xi_ld32(XI_PTR(unsigned char *, esi) + (112)) != 0u)
+    if (((struct o_10291fd0_v2 *)esi)->f_70 != 0)
     {
-        esi = xi_ld32(XI_PTR(unsigned char *, esi) + (112));
+        esi = (uintptr_t)((struct o_10291fd0_v2 *)esi)->f_70;
         goto L_10291fd5;
     }
     *out_edx = edx;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define SqhiNode_logic_small(a0, a1, a2, a3, a4, a5, a6) SqhiNode_logic_small((void *)(uintptr_t)(a0), (struct o_1027ca10_3 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))

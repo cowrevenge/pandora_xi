@@ -5,6 +5,6 @@
 void nt_sys_clear_restart_flags(void)
 {
     g_10456a50.f_0_4 = 0;
-    g_10456a50.f_1_4 = 0;
+    ((struct o_10456a51 *)((unsigned char *)&g_10456a50.f_0_4 + 1))->f_0_4 = 0;
     return;
 }

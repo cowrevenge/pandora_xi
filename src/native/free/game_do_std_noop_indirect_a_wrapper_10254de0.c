@@ -1,35 +1,40 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10254de0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10254de0 */
+#define XI_TYPED
 #include "game_do_std_noop_indirect_a_wrapper_10254de0.h"
-#include "game_do_std_noop_indirect_a_10254bf0.h"
 #include "game_do_std_noop_indirect_a_wrapper_inner_step_10254bd0.h"
 
-uint32_t game_do_std_noop_indirect_a_wrapper(unsigned char *self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+/* not converted yet: game_do_std_noop_indirect_a */
+#ifdef XI_JUDGE32
+#include "game_do_std_noop_indirect_a_10254bf0.h"
+#define game_do_std_noop_indirect_a(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a12, a13, a14, a15, a16, a17, a18, ...) (game_do_std_noop_indirect_a)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18))
+#else
+extern void game_do_std_noop_indirect_a(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
+#endif
+uintptr_t game_do_std_noop_indirect_a_wrapper(uintptr_t self, uint32_t in_eax, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ebp = 0u;
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t t1;
-    uint32_t t2;
+    uintptr_t pnx_callee_ebp = 0u;
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t t1;
+    uintptr_t t2;
     uint32_t t3;
-    xi_st8(self + (0), (uint8_t)(uintptr_t)((uint32_t)(uintptr_t)(self) >> 0x18u));
-    xi_st32(self + (4), (uint32_t)(0u));
-    xi_st32(self + (8), (uint32_t)(0u));
-    xi_st32(self + (12), (uint32_t)(0u));
-    *out_eax = (uint32_t)(uintptr_t)((in_eax & 0xffffff00u) | (uint32_t)(uintptr_t)(self) >> 0x18u);
-    *out_edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x10u);
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (uint32_t)(uintptr_t)((game_do_std_noop_indirect_a_wrapper_inner_step((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x10u), in_esi, out_eax), (*out_eax)));
+    ((struct o_10254bd0_0 *)self)->f_0 = (uint8_t)((uint32_t)((uint32_t)self >> 0x18u));
+    ((struct o_10254bd0_0 *)self)->f_4 = 0u;
+    ((struct o_10254bd0_0 *)self)->f_8 = 0u;
+    ((struct o_10254bd0_0 *)self)->f_c = 0u;
+    *out_eax = (uint32_t)((uint32_t)((in_eax & 0xffffff00u) | ((uint32_t)self >> 0x18u)));
+    *out_edx = self + 0x10u;
+    t1 = (game_do_std_noop_indirect_a_wrapper_inner_step(self + 0x10u, in_esi, out_eax), (*out_eax));
     t2 = (*out_edx);
     *out_edx = t2;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    (game_do_std_noop_indirect_a(0u, XI_CAST(unsigned char *, t2), 0u, in_ebp, in_ebx, in_edi, in_esi, in_ebp, in_ebx, in_edi, in_esi, (pnx_esp - 0x8u), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax));
-    t3 = (*out_edx);
+    (game_do_std_noop_indirect_a(0x0u, t2, 0u, in_ebp, in_ebx, in_edi, in_esi, in_ebp, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, 0u), (uint32_t)(*out_eax));
+    t3 = (uint32_t)(*out_edx);
     *out_edx = t3;
-    return (uint32_t)(uintptr_t)(self);
+    return self;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define game_do_std_noop_indirect_a_wrapper(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)game_do_std_noop_indirect_a_wrapper((uintptr_t)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

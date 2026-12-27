@@ -5,7 +5,7 @@
 void plant_menu_set_active_flag(uint32_t param)
 {
     uintptr_t base = g_1057876c;
-    uintptr_t addr = base + 0x74u;
+    uintptr_t addr = (uint32_t)base + 0x74u;
     if ((param & 0xFFu) == 1u)
     {
         *((uint8_t *)addr) = (uint8_t)((uint8_t)((*((uint8_t *)addr)) | 1u));

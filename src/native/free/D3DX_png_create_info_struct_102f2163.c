@@ -1,36 +1,50 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102f2163.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102f2163 */
+#define XI_TYPED
 #include "D3DX_png_create_info_struct_102f2163.h"
-#include "D3DX_png_create_struct_102f75e8.h"
 
-uint32_t D3DX_png_create_info_struct(uint32_t arg1, uint32_t in_df, uint32_t pnx_sp0_src, uint32_t *out_edx)
+/* not converted yet: D3DX_png_create_struct */
+#ifdef XI_JUDGE32
+#include "D3DX_png_create_struct_102f75e8.h"
+#define D3DX_png_create_struct(a0, a1, a3) ((uintptr_t)(uint32_t)(D3DX_png_create_struct)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3)))
+#else
+extern uintptr_t D3DX_png_create_struct(uintptr_t, uintptr_t, uintptr_t *);
+#endif
+uintptr_t D3DX_png_create_info_struct(uint32_t arg1, uint32_t in_df, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uintptr_t pnx_callee_edx = 0u;
+    uint32_t eax;
     uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
-    uint32_t t1;
-    if (arg1 != 0u) goto L_102f216d;
-    return 0u;
-L_102f216d: ;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = D3DX_png_create_struct(2u, in_df, (pnx_esp - 0x8u), &pnx_callee_edx);
-    if (t1 == 0u)
+    uintptr_t edi;
+    uintptr_t edx;
+    struct o_10003710_v50 *t1;
+    if (arg1 != 0u)
     {
-        edx = t1;
+        goto L_102f216d;
+    }
+    return 0u;
+L_102f216d:;
+    t1 = ((struct o_10003710_v50 *)D3DX_png_create_struct(2u, in_df, &pnx_callee_edx));
+    if (t1 == 0)
+    {
+        edx = (uintptr_t)t1;
     }
     else
     {
-        edx = t1;
-        edi = edx;
+        edx = (uintptr_t)t1;
+        edi = (uintptr_t)((struct o_10003710_v50 *)edx);
         eax = 0u;
         ecx = 0x10u;
-        while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)((uint32_t)eax)); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
+        while (ecx)
+        {
+            *((uint32_t *)edi) = eax;
+            edi = (uint32_t)edi + (in_df ? (-4) : 4u);
+            ecx--;
+        }
     }
     *out_edx = edx;
     return edx;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define D3DX_png_create_info_struct(a0, a1, a2, a3) ((uint32_t)(uintptr_t)D3DX_png_create_info_struct((a0), (a1), (uintptr_t *)(uintptr_t)(a3)))

@@ -1,31 +1,37 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101bc8e0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101bc8e0 */
+#define XI_TYPED
 #include "FsWordCategory_fn_101bc8e0_101bc8e0.h"
 
-void FsWordCategory_fn_101bc8e0(uint32_t pnx_entry, struct FsWordCategory *self, uint32_t arg1, uint32_t *out_eax, uint32_t *out_edx)
+void FsWordCategory_fn_101bc8e0(uint32_t pnx_entry, struct o_101bc8e0_1 *self, uint32_t arg1, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-uint32_t eax;
+    uintptr_t eax;
     uint32_t edx;
     uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
+    struct o_101bc8e0_v3 *t2;
+    uintptr_t t3;
     uint32_t t4;
-    ;
     switch (pnx_entry)
     {
-    case 0x101bc8eeu: eax = (*out_eax); edx = (*out_edx); goto E_101bc8ee;
-    default: break;
+        case 1:
+            eax = (uint32_t)(*out_eax);
+            edx = (uint32_t)(*out_edx);
+            goto E_101bc8ee;
+        default:
+            break;
     }
-E_101bc8e0:
-    t1 = (self->field_0x10);
-    *out_eax = ((uint32_t)(uintptr_t)self->field_0x0);
+E_101bc8e0:;
+    t1 = self->f_10;
+    *out_eax = (uintptr_t)self->f_0;
     *out_edx = arg1;
-    t2 = ((uint32_t)(uintptr_t)self->field_0x0);
-    t3 = pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (4))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(t1));
-    t4 = (*out_edx);
+    t2 = self->f_0;
+    t3 = XI_CALL((uintptr_t)t2->f_4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)self, (uintptr_t)arg1, (uintptr_t)t1);
+    t4 = (uint32_t)(*out_edx);
     eax = t3;
     edx = t4;
-E_101bc8ee:
+E_101bc8ee:;
     *out_edx = edx;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsWordCategory_fn_101bc8e0(a0, a1, a2, a3, a4) FsWordCategory_fn_101bc8e0(((a0) == 0x101bc8eeu ? 1u : 0u), (struct o_101bc8e0_1 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

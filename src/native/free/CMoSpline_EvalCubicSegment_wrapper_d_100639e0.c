@@ -1,29 +1,35 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100639e0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100639e0 */
+#define XI_TYPED
 #include "CMoSpline_EvalCubicSegment_wrapper_d_100639e0.h"
-#include "CMoSpline_EvalCubicSegment_10063890.h"
 
-void CMoSpline_EvalCubicSegment_wrapper_d(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
+/* not converted yet: CMoSpline_EvalCubicSegment */
+#ifdef XI_JUDGE32
+#include "CMoSpline_EvalCubicSegment_10063890.h"
+#define CMoSpline_EvalCubicSegment(a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11, a12, a13) ((uintptr_t)(uint32_t)(CMoSpline_EvalCubicSegment)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a9), (a10), (a11), (a12), (uint32_t *)(uintptr_t)(a13)))
+#else
+extern uintptr_t CMoSpline_EvalCubicSegment(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, float, double *, unsigned *, uint32_t, uintptr_t *);
+#endif
+void CMoSpline_EvalCubicSegment_wrapper_d(struct o_100639e0_0 *self, uintptr_t arg1, float *arg2, float *arg3, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-double d3;
+    double d3;
     double d6;
     uint32_t t1;
     uint32_t t2;
     uint32_t t4;
     uint32_t t5;
-    t1 = xi_ld32(self + (12));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (uint32_t)(uintptr_t)(CMoSpline_EvalCubicSegment((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, t1, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), arg1, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx)));
+    t1 = self->f_c;
+    t2 = ((uint32_t)CMoSpline_EvalCubicSegment((uintptr_t)self, arg1, t1, 0u, 0u, 0u, 0u, 0u, arg1, pnx_st, pnx_top, 0u, out_edx));
     d3 = xi_fpop(pnx_st, pnx_top);
-    xi_stf32(XI_PTR(unsigned char *, arg2) + (0), (float)((float)d3));
-    t4 = xi_ld32(self + (20));
+    *arg2 = (float)((float)d3);
+    t4 = self->f_14;
     *out_edx = t4;
-    CMoSpline_EvalCubicSegment((unsigned char *)(uintptr_t)(uintptr_t)(self), arg1, t4, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), arg1, pnx_st, pnx_top, 0u, (uint32_t *)(uintptr_t)(out_edx));
-    t5 = (*out_edx);
+    ((uint32_t)CMoSpline_EvalCubicSegment((uintptr_t)self, arg1, t4, 0u, 0u, 0u, 0u, 0u, arg1, pnx_st, pnx_top, 0u, out_edx));
+    t5 = (uint32_t)(*out_edx);
     d6 = xi_fpop(pnx_st, pnx_top);
-    xi_stf32(XI_PTR(unsigned char *, arg3) + (0), (float)((float)d6));
+    *arg3 = (float)((float)d6);
     *out_edx = t5;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CMoSpline_EvalCubicSegment_wrapper_d(a0, a1, a2, a3, a4, a5, a6, a7, a8) CMoSpline_EvalCubicSegment_wrapper_d((struct o_100639e0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (float *)(uintptr_t)(a2), (float *)(uintptr_t)(a3), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a8))

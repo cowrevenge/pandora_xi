@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "YkWndSearchMenuZone_OnKey_step_OpenSearch_inner_step_a_101080a0.h"
 
-void YkWndSearchMenuZone_OnKey_step_OpenSearch_inner_step_a(struct o_101080a0_0 *param_1, uint32_t param_2, uint32_t param_3, uint32_t *out_eax)
+void YkWndSearchMenuZone_OnKey_step_OpenSearch_inner_step_a(struct o_101080a0_0 *param_1, uint32_t param_2, uint32_t param_3, uintptr_t *out_eax)
 {
     if ((param_1->f_0 & 0x40) == 0)
     {
@@ -18,4 +18,4 @@ void YkWndSearchMenuZone_OnKey_step_OpenSearch_inner_step_a(struct o_101080a0_0 
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndSearchMenuZone_OnKey_step_OpenSearch_inner_step_a(a0, a1, a2, a3) YkWndSearchMenuZone_OnKey_step_OpenSearch_inner_step_a((struct o_101080a0_0 *)(uintptr_t)(a0), (a1), (a2), (a3))
+#define YkWndSearchMenuZone_OnKey_step_OpenSearch_inner_step_a(a0, a1, a2, a3) YkWndSearchMenuZone_OnKey_step_OpenSearch_inner_step_a((struct o_101080a0_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a3))

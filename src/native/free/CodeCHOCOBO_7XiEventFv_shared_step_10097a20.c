@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "CodeCHOCOBO_7XiEventFv_shared_step_10097a20.h"
 
-void CodeCHOCOBO_7XiEventFv_shared_step(struct o_10097a20_0 *param_1, uint32_t param_2)
+void CodeCHOCOBO_7XiEventFv_shared_step(struct o_1008e4b0_0 *param_1, uint32_t param_2)
 {
     param_1->f_120 = (uint32_t)((uint32_t)(((param_2 & 7) << 0x18) ^ (param_1->f_120 & 0xf8ffffff)));
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CodeCHOCOBO_7XiEventFv_shared_step(a0, a1) CodeCHOCOBO_7XiEventFv_shared_step((struct o_10097a20_0 *)(uintptr_t)(a0), (a1))
+#define CodeCHOCOBO_7XiEventFv_shared_step(a0, a1) CodeCHOCOBO_7XiEventFv_shared_step((struct o_1008e4b0_0 *)(uintptr_t)(a0), (a1))

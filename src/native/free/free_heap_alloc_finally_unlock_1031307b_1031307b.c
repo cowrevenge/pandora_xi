@@ -1,17 +1,15 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1031307b.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1031307b */
+#define XI_TYPED
 #include "free_heap_alloc_finally_unlock_1031307b_1031307b.h"
 #include "free_unlock_1031d077_1031d077.h"
 
-void free_heap_alloc_finally_unlock_1031307b(uint32_t param_1, uint32_t in_eax, uint32_t *out_edx)
+void free_heap_alloc_finally_unlock_1031307b(uint32_t param_1, uint32_t in_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_edx = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_edx = 0u;
     free_unlock_1031d077(9u, &pnx_callee_eax, &pnx_callee_edx);
-      return;
-/* COW_LIFTED END */
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define free_heap_alloc_finally_unlock_1031307b(a0, a1, a2) free_heap_alloc_finally_unlock_1031307b((a0), (a1), (uintptr_t *)(uintptr_t)(a2))

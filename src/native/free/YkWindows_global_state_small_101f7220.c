@@ -8,6 +8,6 @@ uint32_t YkWindows_global_state_small(uint32_t flag, uint32_t param)
     {
         return 0u;
     }
-    return g_106637ac.a_4[(int32_t)param].m_0;
+    return ((struct o_106637b0 *)&g_106637ac.a_0[0].p_4)->a_0[(int32_t)param].f_0;
     return 0u;
 }

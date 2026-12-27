@@ -1,10 +1,10 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1008ab90.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1008ab90 */
+#define XI_TYPED
 #include "npc_compute_indirect_1008ab90.h"
 
 uint32_t npc_compute_indirect(uint32_t param)
 {
-const uint32_t addr = 0x1047d6a8u + (param * 4u);
-return (uint32_t)(uintptr_t)((uint32_t)(xi_ld8(XI_PTR(unsigned char *, addr) + (0)) & 1u));
+    struct o_1008ab90_v1 *addr = &g_1047d6a8.a_0[(int32_t)param];
+    return (uint32_t)((uint32_t)((uint32_t)(addr->f_0_1 & 1u)));
     return 0u;
 }

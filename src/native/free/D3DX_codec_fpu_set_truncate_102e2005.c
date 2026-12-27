@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "D3DX_codec_fpu_set_truncate_102e2005.h"
 
-void D3DX_codec_fpu_set_truncate(uintptr_t self, uint32_t in_fcw, uint32_t *out_fcw)
+void D3DX_codec_fpu_set_truncate(uintptr_t self, uint32_t in_fcw, uintptr_t *out_fcw)
 {
     uint32_t t1;
     uint32_t t2;
@@ -16,4 +16,4 @@ void D3DX_codec_fpu_set_truncate(uintptr_t self, uint32_t in_fcw, uint32_t *out_
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DX_codec_fpu_set_truncate(a0, a1, a2) D3DX_codec_fpu_set_truncate((uintptr_t)(uintptr_t)(a0), (a1), (a2))
+#define D3DX_codec_fpu_set_truncate(a0, a1, a2) D3DX_codec_fpu_set_truncate((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2))

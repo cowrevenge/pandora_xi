@@ -1,66 +1,64 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10118530.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10118530 */
+#define XI_TYPED
 #include "NetCellFont_PlaceCursorObject_10118530.h"
 #include "Allocator_Generic_10311bfb.h"
 #include "MenuPanels_InitDrawRect_10234630.h"
 
-void NetCellFont_PlaceCursorObject(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void NetCellFont_PlaceCursorObject(struct o_10118530_0 *self, uintptr_t arg1, uintptr_t arg2, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
-    uint32_t t1;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    struct o_10118530_v3 *t1;
     uint32_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
     uint32_t t7;
     uint32_t t8;
-    if (xi_ld32(self + (136)) != 0u)
+    if (self->f_88 != 0)
     {
-        eax = xi_ld32(self + (136));
-    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
+        eax = (uintptr_t)self->f_88;
+        ecx = (uintptr_t)self;
         edx = in_edx;
         goto L_10118551;
     }
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = Allocator_Generic(0x2cu, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
-    t2 = (*out_ecx);
+    t1 = ((struct o_10118530_v3 *)Allocator_Generic(XI_ROOM(0x2cu), out_eax, out_ecx, out_edx));
+    t2 = (uint32_t)(*out_ecx);
     t3 = (*out_edx);
-    xi_st32(self + (136), (uint32_t)(t1));
-    if (t1 == 0u)
+    self->f_88 = t1;
+    if (t1 == 0)
     {
-        eax = t1;
+        eax = (uintptr_t)t1;
         goto L_101185b1;
     }
-    eax = t1;
+    eax = (uintptr_t)t1;
     ecx = t2;
     edx = t3;
-L_10118551: ;
-    if ((uint16_t)arg2 != 0xffffu)
+L_10118551:;
+    if (((uint16_t)arg2) != 0xffffu)
     {
-        eax = (uint32_t)(int16_t)(xi_ld16(self + (62)) - 8u);
-        ecx = (uint32_t)(int16_t)xi_ld16(self + (60));
-        edx = (edx & 0xffff0000u) | (uint16_t)arg2;
+        eax = (uint32_t)((int16_t)(self->f_3e - 8u));
+        ecx = (uint32_t)((int16_t)self->f_3c);
+        edx = ((uint32_t)edx & 0xffff0000u) | ((uint16_t)arg2);
         goto L_10118591;
     }
-    eax = (uint32_t)(int16_t)(xi_ld16(self + (62)) - 8u);
-    ecx = (uint32_t)(int16_t)xi_ld16(self + (60));
-    t4 = (uint32_t)(int16_t)xi_ld16(self + (88));
-    t5 = (uint32_t)(int16_t)xi_ld16(self + (64)) - ecx;
-    *out_eax = eax;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    t6 = (MenuPanels_InitDrawRect(XI_CAST(uint32_t *, xi_ld32(self + (136))), eax, ecx, t5, t4, (uint32_t)(int16_t)arg1), 0u);
+    eax = (uint32_t)((int16_t)(self->f_3e - 8u));
+    ecx = (uint32_t)((int16_t)self->f_3c);
+    t4 = (uint32_t)((int16_t)self->f_58);
+    t5 = ((uint32_t)((int16_t)self->f_40)) - ((uint32_t)ecx);
+    *out_eax = (uint32_t)eax;
+    t6 = (MenuPanels_InitDrawRect((struct o_10234630_0 *)self->f_88, (uint32_t)eax, (uint32_t)ecx, t5, t4, (uint32_t)((int16_t)arg1)), 0u);
     return;
-L_10118591: ;
-    t7 = (uint32_t)(int16_t)xi_ld16(self + (64)) - ecx;
-    *out_eax = eax;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    t8 = (MenuPanels_InitDrawRect(XI_CAST(uint32_t *, xi_ld32(self + (136))), eax, ecx, t7, (uint32_t)(int16_t)edx, (uint32_t)(int16_t)arg1), 0u);
+L_10118591:;
+    t7 = ((uint32_t)((int16_t)self->f_40)) - ((uint32_t)ecx);
+    *out_eax = (uint32_t)eax;
+    t8 = (MenuPanels_InitDrawRect((struct o_10234630_0 *)self->f_88, (uint32_t)eax, (uint32_t)ecx, t7, (uint32_t)((int16_t)((uint32_t)edx)), (uint32_t)((int16_t)arg1)), 0u);
     eax = t8;
-L_101185b1: ;
+L_101185b1:;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define NetCellFont_PlaceCursorObject(a0, a1, a2, a3, a4, a5, a6, a7) NetCellFont_PlaceCursorObject((struct o_10118530_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))

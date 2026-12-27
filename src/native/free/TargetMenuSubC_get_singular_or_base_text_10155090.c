@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "TargetMenuSubC_get_singular_or_base_text_10155090.h"
 
-void TargetMenuSubC_get_singular_or_base_text(struct o_10155090_0 *param_1, uint32_t *out_eax)
+void TargetMenuSubC_get_singular_or_base_text(struct o_10155090_0 *param_1, uintptr_t *out_eax)
 {
-    uint32_t iVar1;
+    uintptr_t iVar1;
     iVar1 = param_1->f_10;
     if (iVar1 == 0)
     {
@@ -15,4 +15,4 @@ void TargetMenuSubC_get_singular_or_base_text(struct o_10155090_0 *param_1, uint
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define TargetMenuSubC_get_singular_or_base_text(a0, a1) TargetMenuSubC_get_singular_or_base_text((struct o_10155090_0 *)(uintptr_t)(a0), (a1))
+#define TargetMenuSubC_get_singular_or_base_text(a0, a1) TargetMenuSubC_get_singular_or_base_text((struct o_10155090_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

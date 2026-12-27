@@ -1,17 +1,18 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101f7300.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101f7300 */
+#define XI_TYPED
 #include "YkWndMapMain_draw_marks_inner_step_a_101f7300.h"
 
-uint32_t YkWndMapMain_draw_marks_inner_step_a(uint32_t pnx_sp0_src, uint32_t arg_0x4)
+uint32_t YkWndMapMain_draw_marks_inner_step_a(uintptr_t arg_0x4)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-if ((XI_GLOBAL(uint8_t, 0x106637A9u)) == 0u)
+    if (((struct o_106637a9 *)((unsigned char *)&g_106637a8.f_0_4 + 1))->f_0_1 == 0u)
     {
         return 0xFFFFFFFFu;
     }
-
-    const uint32_t index = arg_0x4;
-    const uint32_t addr = (uint32_t)((index << 4) + 0x106637ECu);
-    return xi_ld32(XI_PTR(unsigned char *, addr) + (0));
+    uintptr_t index = arg_0x4;
+    struct o_101f7300_v2 *addr = &((struct o_106637ec *)&g_106637e4.a_0[0].p_8)->a_0[(int32_t)((uint32_t)index)];
+    return addr->f_0;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndMapMain_draw_marks_inner_step_a(a0, a1) YkWndMapMain_draw_marks_inner_step_a((uintptr_t)(uintptr_t)(a1))

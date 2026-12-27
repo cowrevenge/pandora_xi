@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CMoResource_logic_small_10071220.h"
 
-uint32_t CMoResource_logic_small(struct o_10071220_0 *self, struct o_10071220_1 *arg)
+uint32_t CMoResource_logic_small(struct o_10009710_1 *self, struct o_10049520_v4 *arg)
 {
     if (arg == 0)
     {
@@ -15,4 +15,4 @@ uint32_t CMoResource_logic_small(struct o_10071220_0 *self, struct o_10071220_1 
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CMoResource_logic_small(a0, a1) CMoResource_logic_small((struct o_10071220_0 *)(uintptr_t)(a0), (struct o_10071220_1 *)(uintptr_t)(a1))
+#define CMoResource_logic_small(a0, a1) CMoResource_logic_small((struct o_10009710_1 *)(uintptr_t)(a0), (struct o_10049520_v4 *)(uintptr_t)(a1))

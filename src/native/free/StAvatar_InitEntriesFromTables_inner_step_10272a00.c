@@ -6,9 +6,9 @@ void StAvatar_InitEntriesFromTables_inner_step(uint32_t param_1)
 {
     if (param_1 == (-1))
     {
-        g_1099b13c.f_2c = (uint32_t)(g_1099b13c.f_2c ^ 1);
+        ((struct o_1099b168 *)&g_1099b13c.p_2c)->f_0_4 = (uint32_t)(((struct o_1099b168 *)&g_1099b13c.p_2c)->f_0_4 ^ 1);
         return;
     }
-    g_1099b13c.f_2c = (uint32_t)(param_1 != 0);
+    ((struct o_1099b168 *)&g_1099b13c.p_2c)->f_0_4 = (uint32_t)(param_1 != 0);
     return;
 }

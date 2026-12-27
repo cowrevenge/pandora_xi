@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "SqhiNode_do_sq_matrix44_copy_shared_step_10280020.h"
 
-void SqhiNode_do_sq_matrix44_copy_shared_step(struct o_10280020_0 *param_1, struct o_10280020_1 *param_2, struct o_10280020_2 *param_3)
+void SqhiNode_do_sq_matrix44_copy_shared_step(struct o_10028170_0 *param_1, struct o_10028170_0 *param_2, struct o_10028170_0 *param_3)
 {
     param_1->f_0 = param_2->f_0 - param_3->f_0;
     param_1->f_4 = param_2->f_4 - param_3->f_4;
@@ -24,4 +24,4 @@ void SqhiNode_do_sq_matrix44_copy_shared_step(struct o_10280020_0 *param_1, stru
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqhiNode_do_sq_matrix44_copy_shared_step(a0, a1, a2) SqhiNode_do_sq_matrix44_copy_shared_step((struct o_10280020_0 *)(uintptr_t)(a0), (struct o_10280020_1 *)(uintptr_t)(a1), (struct o_10280020_2 *)(uintptr_t)(a2))
+#define SqhiNode_do_sq_matrix44_copy_shared_step(a0, a1, a2) SqhiNode_do_sq_matrix44_copy_shared_step((struct o_10028170_0 *)(uintptr_t)(a0), (struct o_10028170_0 *)(uintptr_t)(a1), (struct o_10028170_0 *)(uintptr_t)(a2))

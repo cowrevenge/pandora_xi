@@ -1,34 +1,22 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102e88b8.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102e88b8 */
+#define XI_TYPED
 #include "CD3DXRenderToSurface_ctor_102e88b8.h"
 
-void CD3DXRenderToSurface_ctor(uint32_t *param_1, uint32_t *out_eax, uint32_t *out_ecx)
+void CD3DXRenderToSurface_ctor(struct o_102e88b8_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
-*out_eax = (*out_ecx);
-*out_ecx = 0u;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0x103464bcu);
-;
-      *(uint32_t *)((char *)(param_1) + 4u) = (uint32_t)(1);
-;
-      *(uint32_t *)((char *)(param_1) + 8u) = (uint32_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 32u) = (uint32_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 36u) = (uint32_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 40u) = (uint32_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 44u) = (uint32_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 48u) = (uint32_t)(0);
-;
-      *(uint32_t *)((char *)(param_1) + 56u) = (uint32_t)(0);
-;
-      return;
-/* COW_LIFTED END */
+    *out_eax = (uint32_t)(*out_ecx);
+    *out_ecx = 0u;
+    param_1->f_0 = (uintptr_t)c_103464bc;
+    param_1->f_4 = 1;
+    param_1->f_8 = 0;
+    param_1->f_20 = 0;
+    param_1->f_24 = 0;
+    param_1->f_28 = 0;
+    param_1->f_2c = 0;
+    param_1->f_30 = 0;
+    param_1->f_38 = 0;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CD3DXRenderToSurface_ctor(a0, a1, a2) CD3DXRenderToSurface_ctor((struct o_102e88b8_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

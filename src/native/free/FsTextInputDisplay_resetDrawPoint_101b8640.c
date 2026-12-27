@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "FsTextInputDisplay_resetDrawPoint_101b8640.h"
 
-uint32_t FsTextInputDisplay_resetDrawPoint(struct x_FsTextInputDisplay *self)
+uint32_t FsTextInputDisplay_resetDrawPoint(struct o_101b8620_0 *self)
 {
     uint32_t v = self->f_2c;
     int32_t sv = (int32_t)v;
@@ -15,4 +15,4 @@ uint32_t FsTextInputDisplay_resetDrawPoint(struct x_FsTextInputDisplay *self)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsTextInputDisplay_resetDrawPoint(a0) FsTextInputDisplay_resetDrawPoint((struct x_FsTextInputDisplay *)(uintptr_t)(a0))
+#define FsTextInputDisplay_resetDrawPoint(a0) FsTextInputDisplay_resetDrawPoint((struct o_101b8620_0 *)(uintptr_t)(a0))

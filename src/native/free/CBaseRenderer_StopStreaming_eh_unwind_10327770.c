@@ -1,13 +1,16 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10327770.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10327770 */
+#define XI_TYPED
 #include "CBaseRenderer_StopStreaming_eh_unwind_10327770.h"
 #include "CCritSec_Unlock_1025e8c0.h"
 
-uint32_t CBaseRenderer_StopStreaming_eh_unwind(uint32_t in_ebp, uint32_t *out_edx)
+uint32_t CBaseRenderer_StopStreaming_eh_unwind(uint32_t in_ebp, uintptr_t *out_edx)
 {
-const uint32_t self = in_ebp - 0x10u;
-    const uint32_t result = (CCritSec_Unlock(XI_CAST(unsigned char *, self)), 0u);
-    *out_edx = (*out_edx);
+    uintptr_t self = in_ebp - 0x10u;
+    uint32_t result = (CCritSec_Unlock((uint32_t *)self), 0u);
+    *out_edx = (uint32_t)(*out_edx);
     return result;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CBaseRenderer_StopStreaming_eh_unwind(a0, a1) CBaseRenderer_StopStreaming_eh_unwind((a0), (uintptr_t *)(uintptr_t)(a1))

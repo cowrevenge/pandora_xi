@@ -1,26 +1,31 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101a1fb0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101a1fb0 */
+#define XI_TYPED
 #include "FsMacroContainer_FsMacroContainer_call_helper_101a1fb0.h"
+
+/* not converted yet: TextInputFiles_ValidateRecord6x3D */
+#ifdef XI_JUDGE32
 #include "TextInputFiles_ValidateRecord6x3D_101a1840.h"
-
-void FsMacroContainer_FsMacroContainer_call_helper(uint32_t param_1, uint32_t param_2, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edi, uint32_t *out_edx)
+#define TextInputFiles_ValidateRecord6x3D(a0, a1, a3) ((uintptr_t)(uint32_t)(TextInputFiles_ValidateRecord6x3D)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3)))
+#else
+extern uintptr_t TextInputFiles_ValidateRecord6x3D(uintptr_t, uintptr_t, uintptr_t *);
+#endif
+void FsMacroContainer_FsMacroContainer_call_helper(uint32_t param_1, uint32_t param_2, uintptr_t *out_eax, uintptr_t *out_edi, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-*out_eax = param_2;
-*out_edi = 20u;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t this;
-    int iVar1;
+    *out_eax = param_2;
+    *out_edi = 20u;
+    uintptr_t this;
+    uint32_t iVar1;
     iVar1 = 0x14;
-      this = (uint32_t)(param_2 + 4);
-      do {
-        TextInputFiles_ValidateRecord6x3D(XI_CAST(unsigned char *, this), (*out_edx), (pnx_esp - 0x4u), out_eax);
-        this = (uint32_t)((int)this + 0x17c);
-        iVar1 = iVar1 + -1;
-      } while (iVar1 != 0);
-      return;
-/* COW_LIFTED END */
+    this = (uint32_t)(param_2 + 4);
+    do
+    {
+        ((uint32_t)TextInputFiles_ValidateRecord6x3D((uintptr_t)((struct o_101a1fb0_v3 *)this), (uint32_t)(*out_edx), out_eax));
+        this = (uintptr_t)((((struct o_101a1fb0_v3 *)this) + (1)));
+        iVar1 = iVar1 + (-1);
+    }
+    while (iVar1 != 0);
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsMacroContainer_FsMacroContainer_call_helper(a0, a1, a2, a3, a4, a5) FsMacroContainer_FsMacroContainer_call_helper((a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

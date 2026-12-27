@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "KaMenuAbility_set_list_count_and_cursor_inner_step_102256c0.h"
 
-void KaMenuAbility_set_list_count_and_cursor_inner_step(uintptr_t param_1, uintptr_t param_2, uint32_t *out_eax)
+void KaMenuAbility_set_list_count_and_cursor_inner_step(uintptr_t param_1, uint32_t param_2, uintptr_t *out_eax)
 {
     uint16_t uVar1;
     if ((param_1 != 0) && (((struct o_102256c0_0 *)param_1)->f_0 != 0))
@@ -20,4 +20,4 @@ void KaMenuAbility_set_list_count_and_cursor_inner_step(uintptr_t param_1, uintp
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define KaMenuAbility_set_list_count_and_cursor_inner_step(a0, a1, a2) KaMenuAbility_set_list_count_and_cursor_inner_step((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2))
+#define KaMenuAbility_set_list_count_and_cursor_inner_step(a0, a1, a2) KaMenuAbility_set_list_count_and_cursor_inner_step((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2))

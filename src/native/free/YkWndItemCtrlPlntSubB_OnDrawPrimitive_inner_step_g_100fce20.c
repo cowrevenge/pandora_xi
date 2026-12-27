@@ -1,20 +1,27 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100fce20.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100fce20 */
+#define XI_TYPED
 #include "YkWndItemCtrlPlntSubB_OnDrawPrimitive_inner_step_g_100fce20.h"
-#include "YkWndItemCtrlPlntSubB_OnDrawPrimitive_inner_step_shared_step_100fcdd0.h"
 
-void YkWndItemCtrlPlntSubB_OnDrawPrimitive_inner_step_g(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: YkWndItemCtrlPlntSubB_OnDrawPrimitive_inner_step_shared_step */
+#ifdef XI_JUDGE32
+#include "YkWndItemCtrlPlntSubB_OnDrawPrimitive_inner_step_shared_step_100fcdd0.h"
+#define YkWndItemCtrlPlntSubB_OnDrawPrimitive_inner_step_shared_step(a0) (YkWndItemCtrlPlntSubB_OnDrawPrimitive_inner_step_shared_step)((uint32_t *)(uintptr_t)(a0))
+#else
+extern void YkWndItemCtrlPlntSubB_OnDrawPrimitive_inner_step_shared_step(uintptr_t *);
+#endif
+void YkWndItemCtrlPlntSubB_OnDrawPrimitive_inner_step_g(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
     uint16_t uVar1;
-    int iVar2;
-    iVar2 = (YkWndItemCtrlPlntSubB_OnDrawPrimitive_inner_step_shared_step(out_eax), (*out_eax));
-      uVar1 = 0;
-      if (iVar2 != 0) {
-        uVar1 = xi_ld16(XI_PTR(unsigned char *, iVar2) + (100));
-      }
-      *out_eax = (uint32_t)(uVar1); return;
-/* COW_LIFTED END */
+    struct o_100fce20_v1 *iVar2;
+    iVar2 = (YkWndItemCtrlPlntSubB_OnDrawPrimitive_inner_step_shared_step(out_eax), ((struct o_100fce20_v1 *)(*out_eax)));
+    uVar1 = 0;
+    if (iVar2 != 0)
+    {
+        uVar1 = iVar2->f_64;
+    }
+    *out_eax = (uint32_t)uVar1;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndItemCtrlPlntSubB_OnDrawPrimitive_inner_step_g(a0, a1, a2) YkWndItemCtrlPlntSubB_OnDrawPrimitive_inner_step_g((uintptr_t *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

@@ -2,12 +2,12 @@
 #define XI_TYPED
 #include "YmResourceFile_YmResourceFile_read_members_for_CMoSchedularTask_Interpret_1005e150.h"
 
-void YmResourceFile_YmResourceFile_read_members_for_CMoSchedularTask_Interpret(struct o_1005e150_0 *param_1, uint32_t *param_2, uint32_t **out_eax)
+void YmResourceFile_YmResourceFile_read_members_for_CMoSchedularTask_Interpret(struct o_1005e150_0 *param_1, uint32_t *param_2, uintptr_t *out_eax)
 {
-    *out_eax = param_2;
+    *out_eax = (uintptr_t)param_2;
     *param_2 = param_1->f_40008;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmResourceFile_YmResourceFile_read_members_for_CMoSchedularTask_Interpret(a0, a1, a2) YmResourceFile_YmResourceFile_read_members_for_CMoSchedularTask_Interpret((struct o_1005e150_0 *)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uint32_t **)(uintptr_t)(a2))
+#define YmResourceFile_YmResourceFile_read_members_for_CMoSchedularTask_Interpret(a0, a1, a2) YmResourceFile_YmResourceFile_read_members_for_CMoSchedularTask_Interpret((struct o_1005e150_0 *)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

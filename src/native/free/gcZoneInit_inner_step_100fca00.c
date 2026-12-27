@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "gcZoneInit_inner_step_100fca00.h"
 
-void gcZoneInit_inner_step(struct o_100fca00_0 *param_1, struct o_100fca00_0 **out_eax, uint32_t *out_ecx, struct o_100fca00_0 **out_edx)
+void gcZoneInit_inner_step(struct o_100fca00_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    *out_eax = param_1;
+    *out_eax = (uintptr_t)param_1;
     *out_ecx = 0u;
-    *out_edx = *out_eax;
+    *out_edx = (*out_eax);
     param_1->f_0 = 0;
     param_1->f_4 = 0;
     param_1->f_8 = 0;
@@ -17,4 +17,4 @@ void gcZoneInit_inner_step(struct o_100fca00_0 *param_1, struct o_100fca00_0 **o
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define gcZoneInit_inner_step(a0, a1, a2, a3) gcZoneInit_inner_step((struct o_100fca00_0 *)(uintptr_t)(a0), (struct o_100fca00_0 **)(uintptr_t)(a1), (a2), (struct o_100fca00_0 **)(uintptr_t)(a3))
+#define gcZoneInit_inner_step(a0, a1, a2, a3) gcZoneInit_inner_step((struct o_100fca00_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

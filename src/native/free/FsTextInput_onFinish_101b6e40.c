@@ -1,19 +1,23 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101b6e40.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101b6e40 */
+#define XI_TYPED
 #include "FsTextInput_onFinish_101b6e40.h"
-#include "FsPhraseConstructor_resolveHistory_101ac580.h"
 
-void FsTextInput_onFinish(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+/* not converted yet: FsPhraseConstructor_resolveHistory */
+#ifdef XI_JUDGE32
+#include "FsPhraseConstructor_resolveHistory_101ac580.h"
+#define FsPhraseConstructor_resolveHistory(a0, a1, a2, a3) (FsPhraseConstructor_resolveHistory)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
+#else
+extern void FsPhraseConstructor_resolveHistory(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+#endif
+void FsTextInput_onFinish(struct o_101b6e40_0 *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uintptr_t eax;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-    uint32_t t4;
-    if (xi_ld32(self + (61704)) != 4u)
+    uintptr_t t4;
+    if (self->f_f108 != 4u)
     {
         eax = in_eax;
         edx = in_edx;
@@ -22,28 +26,28 @@ uint32_t eax;
     {
         *out_eax = in_eax;
         *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (uint32_t)(uintptr_t)((FsPhraseConstructor_resolveHistory((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x7e30u), eax, edx, out_eax), (*out_eax)));
-        t2 = (*out_edx);
+        t1 = (FsPhraseConstructor_resolveHistory((uintptr_t)(&self->p_7e30), (uint32_t)eax, edx, out_eax), (uint32_t)(*out_eax));
+        t2 = (uint32_t)(*out_edx);
         eax = t1;
         edx = t2;
     }
-    if ((int32_t)arg2 <= 450)
+    if (((int32_t)arg2) <= 450)
     {
-        if ((uint8_t)arg3 == 0u)
+        if (((uint8_t)arg3) == 0u)
         {
-            eax = (eax & 0xffffff00u) | (uint8_t)arg3;
+            eax = (((uint32_t)eax) & 0xffffff00u) | ((uint8_t)arg3);
         }
         else
         {
-            t3 = xi_ld32(self + (35964));
+            t3 = self->f_8c7c;
             *out_eax = t3;
-            pnx_esp = pnx_sp0_src - 0x4u;
-            t4 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(self + (35960))), 0x10u, 0u, 0u, 0u, 3u, 0u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(t3));
+            t4 = XI_CALL((uintptr_t)self->f_8c78, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)0u, (uintptr_t)arg1, (uintptr_t)t3);
             eax = t4;
         }
-        pnx_esp = pnx_sp0_src - 0x4u;
-        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (0))) + (84))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)));
+        XI_CALL((uintptr_t)self->f_0->f_54, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)self);
     }
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsTextInput_onFinish(a0, a1, a2, a3, a4, a5, a6, a7, a8) FsTextInput_onFinish((struct o_101b6e40_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))

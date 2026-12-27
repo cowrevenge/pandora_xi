@@ -1,36 +1,30 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10174790.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10174790 */
+#define XI_TYPED
 #include "VCalibrate2_forward_for_CMoRidRes_register_collision_resource_step_AllocObject_step_AllocObject_10174790.h"
 #include "Mem_AllocObject_10028640.h"
 
-void VCalibrate2_forward_for_CMoRidRes_register_collision_resource_step_AllocObject_step_AllocObject(uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+void VCalibrate2_forward_for_CMoRidRes_register_collision_resource_step_AllocObject_step_AllocObject(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t puVar1;
-    puVar1 = (uint32_t)Mem_AllocObject(XI_CAST(unsigned char *, (*out_ecx)), 20u, 4u, (*out_edx), (pnx_esp - 0xcu), &pnx_callee_ecx, out_edx);
-      xi_st32(XI_PTR(unsigned char *, puVar1) + (0), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, puVar1) + (4), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, puVar1) + (8), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, puVar1) + (12), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, puVar1) + (16), (uint32_t)(0));
-      if ((XI_GLOBAL(uint32_t, 0x10621a10u)) == 0) {
-        XI_GLOBAL(uint32_t, 0x10621a08u) = (uint32_t)(puVar1);
-;
-        XI_GLOBAL(uint32_t, 0x10621a0cu) = (uint32_t)(puVar1);
-;
-        XI_GLOBAL(uint32_t, 0x10621a10u) = (uint32_t)(1);
-;
+    uintptr_t pnx_callee_ecx = 0u;
+    struct o_10174790_v4 *puVar1;
+    puVar1 = ((struct o_10174790_v4 *)Mem_AllocObject((*out_ecx), 20u, 4u, (*out_edx), &pnx_callee_ecx, out_edx));
+    puVar1->f_0 = 0;
+    puVar1->f_4 = 0;
+    puVar1->f_8 = 0;
+    puVar1->f_c = 0;
+    puVar1->f_10 = 0;
+    if (g_10621a10 == 0)
+    {
+        g_10621a08 = (uintptr_t)puVar1;
+        g_10621a0c = (uintptr_t *)puVar1;
+        g_10621a10 = 1;
         return;
-      }
-      xi_st32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x10621a0cu)) + (0), (uint32_t)(puVar1));
-      XI_GLOBAL(uint32_t, 0x10621a0cu) = (uint32_t)(puVar1);
-;
-      XI_GLOBAL(uint32_t, 0x10621a10u) = (uint32_t)((XI_GLOBAL(uint32_t, 0x10621a10u)) + 1);
-;
-      return;
-/* COW_LIFTED END */
+    }
+    *g_10621a0c = (uintptr_t)puVar1;
+    g_10621a0c = (uintptr_t *)puVar1;
+    g_10621a10 = (uint32_t)(g_10621a10 + 1);
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define VCalibrate2_forward_for_CMoRidRes_register_collision_resource_step_AllocObject_step_AllocObject(a0, a1, a2, a3) VCalibrate2_forward_for_CMoRidRes_register_collision_resource_step_AllocObject_step_AllocObject((a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

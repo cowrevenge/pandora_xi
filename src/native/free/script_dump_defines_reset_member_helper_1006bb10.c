@@ -4,7 +4,7 @@
 
 void script_dump_defines_reset_member_helper(struct o_1006bb10_0 *param_1)
 {
-    param_1->f_4 = param_1;
+    param_1->f_4 = (uintptr_t)param_1;
     return;
 }
 

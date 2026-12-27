@@ -1,20 +1,22 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101de060.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101de060 */
+#define XI_TYPED
 #include "YkWndBazarBuyCtrl_SetBazarChar_101de060.h"
+
+/* not converted yet: menu_itemctrl_fn_100e0160 */
+#ifdef XI_JUDGE32
 #include "menu_itemctrl_fn_100e0160_100e0160.h"
-
-void YkWndBazarBuyCtrl_SetBazarChar(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+#define menu_itemctrl_fn_100e0160(a0, a1, a2, a3, a5, a6, a7) ((uintptr_t)(uint32_t)(menu_itemctrl_fn_100e0160)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
+#else
+extern uintptr_t menu_itemctrl_fn_100e0160(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+void YkWndBazarBuyCtrl_SetBazarChar(struct o_101000a0_0 *param_1, uint32_t param_2, uintptr_t param_3, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-*out_eax = param_3;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    xi_st16(XI_PTR(unsigned char *, param_1) + (20), (uint16_t)((short)param_3));
-      menu_itemctrl_fn_100e0160(param_2, param_3, 0u, param_3, (pnx_esp - 0xcu), out_eax, &pnx_callee_ecx, out_edx);
-      return;
-/* COW_LIFTED END */
+    uintptr_t pnx_callee_ecx = 0u;
+    *out_eax = param_3;
+    param_1->f_14 = (uint16_t)((short)param_3);
+    ((uint32_t)menu_itemctrl_fn_100e0160(param_2, param_3, 0u, param_3, out_eax, &pnx_callee_ecx, out_edx));
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndBazarBuyCtrl_SetBazarChar(a0, a1, a2, a3, a4, a5) YkWndBazarBuyCtrl_SetBazarChar((struct o_101000a0_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

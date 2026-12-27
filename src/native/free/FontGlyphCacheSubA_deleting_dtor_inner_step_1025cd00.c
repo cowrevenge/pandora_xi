@@ -1,43 +1,47 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1025cd00.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1025cd00 */
+#define XI_TYPED
 #include "FontGlyphCacheSubA_deleting_dtor_inner_step_1025cd00.h"
-#include "FontGlyphCacheSubA_deleting_dtor_inner_step_inner_step_1025cae0.h"
 
-void FontGlyphCacheSubA_deleting_dtor_inner_step(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+/* not converted yet: FontGlyphCacheSubA_deleting_dtor_inner_step_inner_step */
+#ifdef XI_JUDGE32
+#include "FontGlyphCacheSubA_deleting_dtor_inner_step_inner_step_1025cae0.h"
+#define FontGlyphCacheSubA_deleting_dtor_inner_step_inner_step() (FontGlyphCacheSubA_deleting_dtor_inner_step_inner_step)()
+#else
+extern void FontGlyphCacheSubA_deleting_dtor_inner_step_inner_step(void);
+#endif
+void FontGlyphCacheSubA_deleting_dtor_inner_step(struct o_1025cd00_0 *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
+    uintptr_t eax;
+    uintptr_t ecx;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    xi_st32(self + (0), (uint32_t)(0x1033cf58u));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+    struct o_101f7300_v2 *t3;
+    uintptr_t t4;
+    self->f_0 = (uintptr_t)c_1033cf58;
     t1 = (FontGlyphCacheSubA_deleting_dtor_inner_step_inner_step(), 0u);
-    t2 = (*out_edx);
-    if (xi_ld32(self + (8)) == 0u)
+    t2 = (uint32_t)(*out_edx);
+    if (self->f_8 == 0)
     {
         eax = t1;
     }
     else
     {
-        ecx = xi_ld32(self + (8));
+        ecx = (uintptr_t)self->f_8;
         edx = t2;
-        *out_eax = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
-        t3 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
-        pnx_esp = pnx_sp0_src - 0x4u;
-        t4 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t3) + (0))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 1u);
+        *out_eax = (uintptr_t)((struct o_1025cd00_v3 *)ecx)->f_0;
+        t3 = ((struct o_1025cd00_v3 *)ecx)->f_0;
+        t4 = XI_CALL((uintptr_t)t3->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_1025cd00_v3 *)ecx), (uintptr_t)1u);
         eax = t4;
     }
-    if (xi_ld32(self + (4)) != 0u)
+    if (self->f_4 != 0)
     {
-        ecx = xi_ld32(self + (4));
-        pnx_esp = pnx_sp0_src - 0x4u;
-        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ecx) + (0))) + (0))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 1u);
+        ecx = (uintptr_t)self->f_4;
+        XI_CALL((uintptr_t)(*((struct o_n4293 **)ecx))->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_n4293 **)ecx), (uintptr_t)1u);
     }
-    xi_st32(self + (0), (uint32_t)(0x1033cf88u));
+    self->f_0 = (uintptr_t)c_1033cf88;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FontGlyphCacheSubA_deleting_dtor_inner_step(a0, a1, a2, a3, a4) FontGlyphCacheSubA_deleting_dtor_inner_step((struct o_1025cd00_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

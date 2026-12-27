@@ -1,16 +1,17 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1021d490.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1021d490 */
+#define XI_TYPED
 #include "CXiMovie_CXiMovie_GetField4_1021d490.h"
 
-void CXiMovie_CXiMovie_GetField4(uint32_t *out_eax)
+void CXiMovie_CXiMovie_GetField4(uintptr_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    if ((XI_GLOBAL(uint32_t, 0x10666e7cu)) == 0) {
-        *out_eax = (uint32_t)(0); return;
-      }
-      *out_eax = (uint32_t)(xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x10666e7cu))) + (4))); return;
-/* COW_LIFTED END */
+    if (g_10666e7c == 0)
+    {
+        *out_eax = 0;
+        return;
+    }
+    *out_eax = g_10666e7c->f_4;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CXiMovie_CXiMovie_GetField4(a0) CXiMovie_CXiMovie_GetField4((uintptr_t *)(uintptr_t)(a0))

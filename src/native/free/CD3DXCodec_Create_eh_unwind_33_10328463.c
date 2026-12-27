@@ -1,14 +1,16 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10328463.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10328463 */
+#define XI_TYPED
 #include "CD3DXCodec_Create_eh_unwind_33_10328463.h"
 #include "operator_delete_10311bf0.h"
 
-uint32_t CD3DXCodec_Create_eh_unwind_33(uint32_t in_ebp, uint32_t pnx_sp0_src, uint32_t *out_eax)
+uint32_t CD3DXCodec_Create_eh_unwind_33(struct o_100030c0_v5 *in_ebp, uintptr_t *out_eax)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-uint32_t param = xi_ld32(XI_PTR(unsigned char *, in_ebp) + (8));
-    *out_eax = operator_delete(param, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx);
-    return (*out_eax);
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t param = in_ebp->f_8;
+    *out_eax = operator_delete(param, out_eax, &pnx_callee_ecx);
+    return (uint32_t)(*out_eax);
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CD3DXCodec_Create_eh_unwind_33(a0, a1, a2) CD3DXCodec_Create_eh_unwind_33((struct o_100030c0_v5 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2))

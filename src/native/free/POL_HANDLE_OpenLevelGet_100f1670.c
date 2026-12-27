@@ -1,62 +1,82 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100f1670.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100f1670 */
+#define XI_TYPED
 #include "POL_HANDLE_OpenLevelGet_100f1670.h"
 #include "sqPlayOnlineGetActiveHandleNameNumber_10310070.h"
 #include "sqPlayOnlineGetHandleNameInfo_1030ffb5.h"
 
-uint32_t POL_HANDLE_OpenLevelGet(uint32_t pnx_entry, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uintptr_t POL_HANDLE_OpenLevelGet(uint32_t pnx_entry, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x30u;
-uint32_t eax;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    ;
-;
+    uintptr_t l_30;
+    uintptr_t l_2c;
+    uint32_t l_28;
+    uint32_t l_10;
+    uintptr_t eax;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
     switch (pnx_entry)
     {
-    case 0x100f167cu: eax = (*out_eax); edx = (*out_edx); goto E_100f167c;
-    case 0x100f168eu: eax = (*out_eax); edx = (*out_edx); goto E_100f168e;
-    case 0x100f169bu: eax = (*out_eax); edx = (*out_edx); goto E_100f169b;
-    case 0x100f16a2u: eax = (*out_eax); edx = (*out_edx); goto E_100f16a2;
-    case 0x100f16a9u: eax = (*out_eax); edx = (*out_edx); goto E_100f16a9;
-    default: break;
+        case 1:
+            eax = (*out_eax);
+            edx = (*out_edx);
+            goto E_100f167c;
+        case 2:
+            eax = (*out_eax);
+            edx = (*out_edx);
+            goto E_100f168e;
+        case 3:
+            eax = (*out_eax);
+            edx = (*out_edx);
+            goto E_100f169b;
+        case 4:
+            eax = (*out_eax);
+            edx = (*out_edx);
+            goto E_100f16a2;
+        case 5:
+            eax = (*out_eax);
+            edx = (*out_edx);
+            goto E_100f16a9;
+        default:
+            break;
     }
-E_100f1670:
+E_100f1670:;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
-    t1 = (sqPlayOnlineGetActiveHandleNameNumber(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
+    t1 = (sqPlayOnlineGetActiveHandleNameNumber(((void *)(*out_ecx)), edx), 0u);
     t2 = (*out_edx);
-    if ((int32_t)t1 < 0)
+    if (((int32_t)t1) < 0)
     {
         eax = t1;
         goto L_100f16a9;
     }
     eax = t1;
     edx = t2;
-E_100f167c:
-    xi_st32(pnx_sp0 + (-44), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-40))));
-    xi_st32(pnx_sp0 + (-48), (uint32_t)(eax));
+E_100f167c:;
+    l_2c = (uintptr_t)(&l_28);
+    l_30 = eax;
     *out_eax = eax;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x28u);
-    t3 = (sqPlayOnlineGetHandleNameInfo(XI_CAST(unsigned char *, (*out_ecx)), edx), 0u);
-    if ((int32_t)t3 < 0)
+    t3 = (sqPlayOnlineGetHandleNameInfo(((void *)(*out_ecx)), edx), 0u);
+    if (((int32_t)t3) < 0)
     {
         eax = t3;
         goto L_100f16a9;
     }
-E_100f168e:
-    if (xi_ld32(pnx_sp0 + (-40)) & 1u) goto L_100f16a2;
-    eax = xi_ld32(pnx_sp0 + (-40)) & 1u;
-E_100f169b:
+E_100f168e:;
+    if (l_28 & 1u)
+    {
+        goto L_100f16a2;
+    }
+    eax = l_28 & 1u;
+E_100f169b:;
     return 0xffffffffu;
-L_100f16a2: ;
-E_100f16a2:
-    eax = xi_ld32(pnx_sp0 + (-16)) & 3u;
-L_100f16a9: ;
-E_100f16a9:
+L_100f16a2:;
+E_100f16a2:;
+    eax = l_10 & 3u;
+L_100f16a9:;
+E_100f16a9:;
     return eax;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define POL_HANDLE_OpenLevelGet(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)POL_HANDLE_OpenLevelGet(((a0) == 0x100f167cu ? 1u : (a0) == 0x100f168eu ? 2u : (a0) == 0x100f169bu ? 3u : (a0) == 0x100f16a2u ? 4u : (a0) == 0x100f16a9u ? 5u : 0u), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

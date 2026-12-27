@@ -1,27 +1,37 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1010a6e0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1010a6e0 */
+#define XI_TYPED
 #include "text_ctor_wrapper_a_1010a6e0.h"
+
+/* not converted yet: GNString_fn_10109110 */
+#ifdef XI_JUDGE32
 #include "GNString_fn_10109110_10109110.h"
+#define GNString_fn_10109110(a0, a1, a2, a3) (GNString_fn_10109110)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
+#else
+extern void GNString_fn_10109110(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+/* not converted yet: text_ctor_wrapper_a_step__shareData */
+#ifdef XI_JUDGE32
 #include "text_ctor_wrapper_a_step__shareData_1010a720.h"
-
-void text_ctor_wrapper_a(uint32_t param_1, uint32_t param_2, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+#define text_ctor_wrapper_a_step__shareData(a0, a1) ((uintptr_t)(uint32_t)(text_ctor_wrapper_a_step__shareData)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00)))
+#else
+extern uintptr_t text_ctor_wrapper_a_step__shareData(uintptr_t, uintptr_t);
+#endif
+void text_ctor_wrapper_a(struct o_1010a6e0_0 *param_1, uintptr_t param_2, struct o_1010a6e0_2 *in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (4), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (8), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (12), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (16), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (20), (uint32_t)(0));
-      (GNString_fn_10109110((in_esi + 32u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
-      text_ctor_wrapper_a_step__shareData(XI_CAST(unsigned char *, in_esi), param_2, (pnx_esp - 0x8u));
-      *out_eax = (uint32_t)(param_1); return;
-/* COW_LIFTED END */
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edx = 0u;
+    param_1->f_0 = 0;
+    param_1->f_4 = 0;
+    param_1->f_8 = 0;
+    param_1->f_c = 0;
+    param_1->f_10 = 0;
+    param_1->f_14 = 0;
+    (GNString_fn_10109110((uintptr_t)(&in_esi->f_20), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    ((uint32_t)text_ctor_wrapper_a_step__shareData((uintptr_t)in_esi, param_2));
+    *out_eax = (uintptr_t)param_1;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define text_ctor_wrapper_a(a0, a1, a2, a3, a4, a5) text_ctor_wrapper_a((struct o_1010a6e0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (struct o_1010a6e0_2 *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

@@ -1,16 +1,19 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10298bb0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10298bb0 */
+#define XI_TYPED
 #include "SqrdTexture_Init_10298bb0.h"
 
-void SqrdTexture_Init(uint32_t arg1)
+void SqrdTexture_Init(struct o_10298bb0_0 *arg1)
 {
-xi_st32(XI_PTR(unsigned char *, arg1) + (20), (uint32_t)(0xffffffffu));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (24), (uint32_t)(0xffffffffu));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (0), (uint32_t)(0x70004u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (8), (uint32_t)(0x10298b70u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (12), (uint32_t)(0x10298b80u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (16), (uint32_t)(0x10298c30u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (28), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (32), (uint32_t)(0u));
+    arg1->f_14 = 0xffffffffu;
+    arg1->f_18 = 0xffffffffu;
+    arg1->f_0 = 0x70004u;
+    arg1->f_8 = (uintptr_t)c_10298b70;
+    arg1->f_c = (uintptr_t)c_10298b80;
+    arg1->f_10 = (uintptr_t)c_10298c30;
+    arg1->f_1c = 0u;
+    arg1->f_20 = 0u;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define SqrdTexture_Init(a0) SqrdTexture_Init((struct o_10298bb0_0 *)(uintptr_t)(a0))

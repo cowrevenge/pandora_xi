@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t CMediaSample_GetTime(struct o_10263b50_0 *arg1, struct o_10263b50_1 *arg2, struct o_10263b50_2 *arg3, uint32_t *out_edx);
+uint32_t CMediaSample_GetTime(struct o_10263b50_0 *arg1, struct o_10022270_1 *arg2, struct o_10022270_1 *arg3, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define CMediaSample_GetTime(a0, a1, a2, a3) CMediaSample_GetTime((struct o_10263b50_0 *)(uintptr_t)(a0), (struct o_10263b50_1 *)(uintptr_t)(a1), (struct o_10263b50_2 *)(uintptr_t)(a2), (a3))
+#define CMediaSample_GetTime(a0, a1, a2, a3) CMediaSample_GetTime((struct o_10263b50_0 *)(uintptr_t)(a0), (struct o_10022270_1 *)(uintptr_t)(a1), (struct o_10022270_1 *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))
 #endif

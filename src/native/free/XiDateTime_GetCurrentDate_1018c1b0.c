@@ -1,23 +1,20 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1018c1b0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1018c1b0 */
+#define XI_TYPED
 #include "XiDateTime_GetCurrentDate_1018c1b0.h"
 #include "XiDateTime_GetTotalDays_1018bd30.h"
 #include "XiDateTime_XiDateTime_split_game_time_1018bfa0.h"
 #include "XiDateTime_ctor_v_1018bbb0.h"
 
-void XiDateTime_GetCurrentDate(unsigned char *self, uint32_t *out_ptr, uint32_t pnx_sp0_src)
+void XiDateTime_GetCurrentDate(void *self, uintptr_t *out_ptr)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x4u;
-const unsigned char *saved_ecx = pnx_sp0 + (-4);
-    xi_st32(pnx_sp0 + (-4), (uint32_t)(uintptr_t)(self));
-
-    (XiDateTime_ctor_v(XI_PTRP(uint32_t *, saved_ecx)), 0u);
-
-    const uint32_t eax = XiDateTime_GetTotalDays(XI_CAST(unsigned char *, 0x1065cb1cu));
-
-    (XiDateTime_XiDateTime_split_game_time(XI_PTRP(struct XiDateTime *, saved_ecx), eax, (pnx_esp - 0x8u)), 0u);
-
-    *(uint32_t *)((char *)(out_ptr) + 0u) = (uint32_t)(xi_ld32(pnx_sp0 + (-4)));
-;
+    uintptr_t l_4;
+    uintptr_t *saved_ecx = &l_4;
+    l_4 = (uintptr_t)self;
+    (XiDateTime_ctor_v(saved_ecx), 0u);
+    uintptr_t eax = XiDateTime_GetTotalDays(&g_1065cb1c);
+    (XiDateTime_XiDateTime_split_game_time(saved_ecx, eax), 0u);
+    *out_ptr = l_4;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiDateTime_GetCurrentDate(a0, a1, a2) XiDateTime_GetCurrentDate((void *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

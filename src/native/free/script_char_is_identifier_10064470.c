@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "script_char_is_identifier_10064470.h"
 
-void script_char_is_identifier(uintptr_t param_1, uint32_t eax, uint32_t *out_eax)
+void script_char_is_identifier(uintptr_t param_1, uint32_t eax, uintptr_t *out_eax)
 {
     uintptr_t cow_eax_base = param_1;
     char cVar1;
@@ -17,4 +17,4 @@ void script_char_is_identifier(uintptr_t param_1, uint32_t eax, uint32_t *out_ea
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define script_char_is_identifier(a0, a1, a2) script_char_is_identifier((uintptr_t)(uintptr_t)(a0), (a1), (a2))
+#define script_char_is_identifier(a0, a1, a2) script_char_is_identifier((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2))

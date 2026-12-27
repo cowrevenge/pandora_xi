@@ -1,26 +1,29 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101bc8b0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101bc8b0 */
+#define XI_TYPED
 #include "FsWordCategory_fn_101bc8b0_101bc8b0.h"
 
-uint32_t FsWordCategory_fn_101bc8b0(struct FsWordCategory *self, uint32_t arg1, uint32_t arg2, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uintptr_t FsWordCategory_fn_101bc8b0(struct o_100030c0_v5 **self, struct o_10009710_1 *arg1, uint32_t arg2, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    if (arg1 != 0u) goto L_101bc8c0;
+    uint32_t t1;
+    struct o_100030c0_v5 *t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    if (arg1 != 0)
+    {
+        goto L_101bc8c0;
+    }
     return 1u;
-L_101bc8c0: ;
-    t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (12));
+L_101bc8c0:;
+    t1 = arg1->f_c;
     *out_eax = t1;
-    *out_edx = ((uint32_t)(uintptr_t)self->field_0x0);
-    t2 = ((uint32_t)(uintptr_t)self->field_0x0);
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t3 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (8))), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(t1), (uint32_t)(uintptr_t)(arg2));
+    *out_edx = (uintptr_t)(*self);
+    t2 = *self;
+    t3 = XI_CALL((uintptr_t)t2->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)self, (uintptr_t)t1, (uintptr_t)arg2);
     t4 = (*out_edx);
     *out_edx = t4;
     return t3;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsWordCategory_fn_101bc8b0(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)FsWordCategory_fn_101bc8b0((struct o_100030c0_v5 **)(uintptr_t)(a0), (struct o_10009710_1 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

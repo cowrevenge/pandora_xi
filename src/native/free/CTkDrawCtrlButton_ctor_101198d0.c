@@ -1,50 +1,54 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101198d0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101198d0 */
+#define XI_TYPED
 #include "CTkDrawCtrlButton_ctor_101198d0.h"
-#include "CTkDrawCtrlButton_SetMenuCtrlID_10119970.h"
 #include "NetCellFont_ClearWords_10126320.h"
 #include "NetCellFont_SetPair_101170d0.h"
 
-void CTkDrawCtrlButton_ctor(uint32_t param_1, uint32_t param_2, uint32_t in_esi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+/* not converted yet: CTkDrawCtrlButton_SetMenuCtrlID */
+#ifdef XI_JUDGE32
+#include "CTkDrawCtrlButton_SetMenuCtrlID_10119970.h"
+#define CTkDrawCtrlButton_SetMenuCtrlID(a0, a1, a2, a3) (CTkDrawCtrlButton_SetMenuCtrlID)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
+#else
+extern void CTkDrawCtrlButton_SetMenuCtrlID(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+#endif
+void CTkDrawCtrlButton_ctor(struct o_101198d0_0 *param_1, uint32_t param_2, void *in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-*out_esi = (*out_ecx);
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *out_eax = (NetCellFont_ClearWords(XI_CAST(uint32_t *, param_1)), 0u);
-      xi_st16(XI_PTR(unsigned char *, param_1) + (50), (uint16_t)(0));
-      xi_st16(XI_PTR(unsigned char *, param_1) + (52), (uint16_t)(0));
-      xi_st16(XI_PTR(unsigned char *, param_1) + (54), (uint16_t)(0));
-      xi_st16(XI_PTR(unsigned char *, param_1) + (56), (uint16_t)(0));
-      *out_eax = (NetCellFont_SetPair(XI_CAST(uint32_t *, (uint32_t)((int)param_1 + 0x54)), 1u, in_esi), 0u);
-      xi_st32(XI_PTR(unsigned char *, param_1) + (92), (uint32_t)(param_2));
-      xi_st16(XI_PTR(unsigned char *, param_1) + (0), (uint16_t)(1));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (4), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (8), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (12), (uint32_t)(0));
-      xi_st8(XI_PTR(unsigned char *, param_1) + (36), (uint8_t)(0));
-      xi_st16(XI_PTR(unsigned char *, param_1) + (38), (uint16_t)(0));
-      xi_st16(XI_PTR(unsigned char *, param_1) + (46), (uint16_t)(0));
-      xi_st16(XI_PTR(unsigned char *, param_1) + (48), (uint16_t)(0));
-      xi_st16(XI_PTR(unsigned char *, param_1) + (58), (uint16_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (64), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (68), (uint32_t)(0));
-      *out_eax = (CTkDrawCtrlButton_SetMenuCtrlID(XI_CAST(unsigned char *, in_esi), 0u, (*out_edx), out_edx), 0u);
-      xi_st16(XI_PTR(unsigned char *, param_1) + (40), (uint16_t)(0xffff));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (32), (uint32_t)(0x3f800000));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (28), (uint32_t)(0x3f800000));
-      xi_st16(XI_PTR(unsigned char *, param_1) + (44), (uint16_t)(0));
-      xi_st16(XI_PTR(unsigned char *, param_1) + (42), (uint16_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (16), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (20), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (24), (uint32_t)(0));
-      xi_st8(XI_PTR(unsigned char *, param_1) + (60), (uint8_t)(1));
-      xi_st8(XI_PTR(unsigned char *, param_1) + (74), (uint8_t)(1));
-      xi_st8(XI_PTR(unsigned char *, param_1) + (73), (uint8_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (76), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (80), (uint32_t)(0));
-      *out_eax = (uint32_t)(param_1); return;
-/* COW_LIFTED END */
+    *out_esi = (uint32_t)(*out_ecx);
+    *out_eax = (NetCellFont_ClearWords((struct o_10126320_0 *)param_1), 0u);
+    param_1->f_32 = (uint16_t)0;
+    param_1->f_34 = (uint16_t)0;
+    param_1->f_36 = (uint16_t)0;
+    param_1->f_38 = (uint16_t)0;
+    *out_eax = (NetCellFont_SetPair((struct o_101170d0_0 *)(&param_1->p_54), 1u, (uintptr_t)in_esi), 0u);
+    param_1->f_5c = param_2;
+    param_1->f_0 = (uint16_t)1;
+    param_1->f_4 = 0;
+    param_1->f_8 = 0;
+    param_1->f_c = 0;
+    param_1->f_24 = (uint8_t)0;
+    param_1->f_26 = (uint16_t)0;
+    param_1->f_2e = (uint16_t)0;
+    param_1->f_30 = (uint16_t)0;
+    param_1->f_3a = (uint16_t)0;
+    param_1->f_40 = 0;
+    param_1->f_44 = 0;
+    *out_eax = (CTkDrawCtrlButton_SetMenuCtrlID((uintptr_t)in_esi, 0u, (*out_edx), out_edx), 0u);
+    param_1->f_28 = (uint16_t)0xffff;
+    param_1->f_20 = 0x3f800000;
+    param_1->f_1c = 0x3f800000;
+    param_1->f_2c = (uint16_t)0;
+    param_1->f_2a = (uint16_t)0;
+    param_1->f_10 = 0;
+    param_1->f_14 = 0;
+    param_1->f_18 = 0;
+    param_1->f_3c = (uint8_t)1;
+    param_1->f_4a = (uint8_t)1;
+    param_1->f_49 = (uint8_t)0;
+    param_1->f_4c = 0;
+    param_1->f_50 = 0;
+    *out_eax = (uintptr_t)param_1;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkDrawCtrlButton_ctor(a0, a1, a2, a3, a4, a5, a6) CTkDrawCtrlButton_ctor((struct o_101198d0_0 *)(uintptr_t)(a0), (a1), (void *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))

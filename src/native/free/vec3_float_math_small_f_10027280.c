@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "vec3_float_math_small_f_10027280.h"
 
-void vec3_float_math_small_f(struct o_10027280_0 *arg1, struct o_10027280_1 *arg2, struct o_10027280_2 *arg3, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, struct o_10027280_0 **out_edx)
+void vec3_float_math_small_f(struct o_10026ef0_0 *arg1, struct o_10026ef0_0 *arg2, struct o_10026ef0_0 *arg3, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
 {
     double d1;
     double d2;
@@ -16,9 +16,9 @@ void vec3_float_math_small_f(struct o_10027280_0 *arg1, struct o_10027280_1 *arg
     arg1->f_8 = (float)((float)d3);
     d4 = xi_fr(pnx_fcw, ((double)arg2->f_c) * ((double)arg3->f_c));
     arg1->f_c = (float)((float)d4);
-    *out_edx = arg1;
+    *out_edx = (uintptr_t)arg1;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define vec3_float_math_small_f(a0, a1, a2, a3, a4, a5, a6) vec3_float_math_small_f((struct o_10027280_0 *)(uintptr_t)(a0), (struct o_10027280_1 *)(uintptr_t)(a1), (struct o_10027280_2 *)(uintptr_t)(a2), (a3), (a4), (a5), (struct o_10027280_0 **)(uintptr_t)(a6))
+#define vec3_float_math_small_f(a0, a1, a2, a3, a4, a5, a6) vec3_float_math_small_f((struct o_10026ef0_0 *)(uintptr_t)(a0), (struct o_10026ef0_0 *)(uintptr_t)(a1), (struct o_10026ef0_0 *)(uintptr_t)(a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a6))

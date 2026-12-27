@@ -1,14 +1,12 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102d5a5d.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102d5a5d */
+#define XI_TYPED
 #include "D3DXCreateCubeTextureFromFileInMemoryEx_102d5a5d.h"
 
-void D3DXCreateCubeTextureFromFileInMemoryEx(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5, uint32_t param_6, uint32_t param_7, uint32_t param_8, uint32_t param_9, uint32_t param_10, uint32_t param_11, uint32_t param_12, uint32_t param_13, uint32_t param_14, uint32_t in_eax, uint32_t in_ecx, uint32_t in_edx)
+void D3DXCreateCubeTextureFromFileInMemoryEx(uint32_t param_1, uintptr_t param_2, uintptr_t param_3, uint32_t param_4, uint32_t param_5, uint32_t param_6, uint32_t param_7, uint32_t param_8, uint32_t param_9, uint32_t param_10, uint32_t param_11, uint32_t param_12, uint32_t param_13, uint32_t param_14, uintptr_t in_eax, uintptr_t in_ecx, uint32_t in_edx)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    pnx_gcall(0x102d53aau, 0x0u, 0u, 0u, 0u, 17u, (uint32_t)(uintptr_t)(param_1), (uint32_t)(uintptr_t)(param_2), (uint32_t)(uintptr_t)(param_3), (uint32_t)(uintptr_t)(param_4), (uint32_t)(uintptr_t)(param_4), 1u, (uint32_t)(uintptr_t)(param_5), (uint32_t)(uintptr_t)(param_6), (uint32_t)(uintptr_t)(param_7), (uint32_t)(uintptr_t)(param_8), (uint32_t)(uintptr_t)(param_9), (uint32_t)(uintptr_t)(param_10), (uint32_t)(uintptr_t)(param_11), (uint32_t)(uintptr_t)(param_12), (uint32_t)(uintptr_t)(param_13), 5u, (uint32_t)(uintptr_t)(param_14));
-      return;
-/* COW_LIFTED END */
+    XI_CALL((uintptr_t)c_102d53aa, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 17u, (uintptr_t)param_1, (uintptr_t)param_2, (uintptr_t)param_3, (uintptr_t)param_4, (uintptr_t)param_4, (uintptr_t)1u, (uintptr_t)param_5, (uintptr_t)param_6, (uintptr_t)param_7, (uintptr_t)param_8, (uintptr_t)param_9, (uintptr_t)param_10, (uintptr_t)param_11, (uintptr_t)param_12, (uintptr_t)param_13, (uintptr_t)5u, (uintptr_t)param_14);
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define D3DXCreateCubeTextureFromFileInMemoryEx(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16) D3DXCreateCubeTextureFromFileInMemoryEx((a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (a5), (a6), (a7), (a8), (a9), (a10), (a11), (a12), (a13), (uintptr_t)(uintptr_t)(a14), (uintptr_t)(uintptr_t)(a15), (a16))

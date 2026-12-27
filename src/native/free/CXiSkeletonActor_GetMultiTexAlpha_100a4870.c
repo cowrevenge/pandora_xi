@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "CXiSkeletonActor_GetMultiTexAlpha_100a4870.h"
 
-void CXiSkeletonActor_GetMultiTexAlpha(struct o_100a4870_0 *param_1, uint32_t *out_eax)
+void CXiSkeletonActor_GetMultiTexAlpha(struct o_100a4860_0 *param_1, uintptr_t *out_eax)
 {
     *out_eax = param_1->f_668;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CXiSkeletonActor_GetMultiTexAlpha(a0, a1) CXiSkeletonActor_GetMultiTexAlpha((struct o_100a4870_0 *)(uintptr_t)(a0), (a1))
+#define CXiSkeletonActor_GetMultiTexAlpha(a0, a1) CXiSkeletonActor_GetMultiTexAlpha((struct o_100a4860_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

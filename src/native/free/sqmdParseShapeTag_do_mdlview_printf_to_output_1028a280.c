@@ -1,25 +1,31 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1028a280.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1028a280 */
+#define XI_TYPED
 #include "sqmdParseShapeTag_do_mdlview_printf_to_output_1028a280.h"
 #include "fn_10311f70_10311f70.h"
+
+/* not converted yet: mdlview_printf_to_output */
+#ifdef XI_JUDGE32
 #include "mdlview_printf_to_output_10291220.h"
-
-void sqmdParseShapeTag_do_mdlview_printf_to_output(uint32_t param_1, uint32_t in_cf, uint32_t in_df, uint32_t in_edi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+#define mdlview_printf_to_output(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a15, a16, ...) (mdlview_printf_to_output)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16))
+#else
+extern void mdlview_printf_to_output(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, ...);
+#endif
+void sqmdParseShapeTag_do_mdlview_printf_to_output(uintptr_t param_1, uintptr_t in_cf, uintptr_t in_df, uintptr_t in_edi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uintptr_t in_zf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-*out_eax = param_1;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    iVar1 = (mdlview_printf_to_output(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), (*out_eax), 272023400u, in_cf, in_df, param_1, in_edi, in_of, in_pf, in_sf, in_zf, in_edi, (pnx_esp - 0xcu), &pnx_callee_ecx, &pnx_callee_edi), 0u);
-      if (iVar1 == 0) {
-        *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(0) & 0xffu)); return;
-      }
-      *out_eax = fn_10311f70(XI_CAST(unsigned char *, (*out_ecx)), iVar1, 0u, (*out_edx), (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx);
-      *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(0xff) & 0xffu)); return;
-/* COW_LIFTED END */
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    *out_eax = param_1;
+    uintptr_t iVar1;
+    iVar1 = (mdlview_printf_to_output(0x0u, 0u, (*out_ecx), (*out_eax), (uintptr_t)(&g_1036bf68), in_cf, in_df, param_1, in_edi, in_of, in_pf, in_sf, in_zf, in_edi, &pnx_callee_ecx, &pnx_callee_edi, (*out_ecx), (*out_eax)), 0u);
+    if (iVar1 == 0)
+    {
+        *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (0 & 0xffu));
+        return;
+    }
+    *out_eax = fn_10311f70((void *)(*out_ecx), (struct o_10311f70_1 *)iVar1, 0u, (*out_edx), out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx);
+    *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (0xff & 0xffu));
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define sqmdParseShapeTag_do_mdlview_printf_to_output(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) sqmdParseShapeTag_do_mdlview_printf_to_output((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (a6), (uintptr_t)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11))

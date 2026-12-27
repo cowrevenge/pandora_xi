@@ -1,15 +1,9 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100a15f0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100a15f0 */
+#define XI_TYPED
 #include "recv_0x02E_openmogmenu_100a15f0.h"
 
-void recv_0x02E_openmogmenu()
+void recv_0x02E_openmogmenu(void)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    XI_GLOBAL(uint32_t, 0x1047faaeu) = (uint32_t)(1);
-;
-      return;
-/* COW_LIFTED END */
+    g_1047faae.f_0_4 = 1;
+    return;
 }

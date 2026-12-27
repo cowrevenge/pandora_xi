@@ -1,52 +1,71 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10275040.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10275040 */
+#define XI_TYPED
 #include "V4fPrint_10275040.h"
-#include "sq_debug_print_indent_1028a0d0.h"
-#include "sq_debug_printf_102858b0.h"
 
-void V4fPrint(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg3, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: sq_debug_printf */
+#ifdef XI_JUDGE32
+#include "sq_debug_printf_102858b0.h"
+#define sq_debug_printf(a0, a2, a3, a4, ...) ((uintptr_t)(uint32_t)(sq_debug_printf)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
+#else
+extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
+#endif
+/* not converted yet: sq_debug_print_indent */
+#ifdef XI_JUDGE32
+#include "sq_debug_print_indent_1028a0d0.h"
+#define sq_debug_print_indent(a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, a11) (sq_debug_print_indent)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11))
+#else
+extern void sq_debug_print_indent(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+void V4fPrint(uint32_t pnx_entry, void *self, struct o_10275040_2 *arg1, uintptr_t arg3, uint32_t in_edx, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_esi = 0u;
-double d3;
+    uintptr_t pnx_callee_esi = 0u;
+    double d3;
     double d4;
     double d5;
-    uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t6;
-    uint32_t t7;
-    ;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t6;
+    uintptr_t t7;
     switch (pnx_entry)
     {
-    case 0x1027504au: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_1027504a;
-    case 0x10275075u: eax = (*out_eax); ecx = (*out_ecx); edx = (*out_edx); goto E_10275075;
-    default: break;
+        case 1:
+            eax = (*out_eax);
+            ecx = (uint32_t)(*out_ecx);
+            edx = (uint32_t)(*out_edx);
+            goto E_1027504a;
+        case 2:
+            eax = (*out_eax);
+            ecx = (uint32_t)(*out_ecx);
+            edx = (uint32_t)(*out_edx);
+            goto E_10275075;
+        default:
+            break;
     }
-E_10275040:
-    *out_ecx = (uint32_t)(uintptr_t)(self);
+E_10275040:;
+    *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-
-    (sq_debug_print_indent(0u, XI_CAST(unsigned char *, (*out_ecx)), arg3, eax, edx, in_esi, in_esi, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u);
+    (sq_debug_print_indent(0x0u, (uintptr_t)((void *)(*out_ecx)), arg3, eax, edx, in_esi, in_esi, out_eax, out_ecx, out_edx, &pnx_callee_esi), 0u);
     t1 = (*out_ecx);
     t2 = (*out_edx);
     ecx = t1;
     edx = t2;
-E_1027504a:
-    d3 = (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (12));
-    d4 = (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (8));
-    d5 = (double)xi_ldf32(XI_PTR(unsigned char *, arg1) + (4));
-    *out_eax = arg1;
+E_1027504a:;
+    d3 = (double)arg1->f_c;
+    d4 = (double)arg1->f_8;
+    d5 = (double)arg1->f_4;
+    *out_eax = (uintptr_t)arg1;
     *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-
-    t6 = sq_debug_printf(0x103b27c8u, (pnx_esp - 0x28u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t6 = sq_debug_printf((uintptr_t)(&g_103b27c8), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103b27c8));
     t7 = (*out_edx);
     eax = t6;
     edx = t7;
-E_10275075:
+E_10275075:;
     *out_edx = edx;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define V4fPrint(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) V4fPrint(((a0) == 0x1027504au ? 1u : (a0) == 0x10275075u ? 2u : 0u), (void *)(uintptr_t)(a1), (struct o_10275040_2 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))

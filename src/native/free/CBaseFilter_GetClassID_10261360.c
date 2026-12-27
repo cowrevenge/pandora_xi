@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CBaseFilter_GetClassID_10261360.h"
 
-uint32_t CBaseFilter_GetClassID(struct o_10261360_0 *arg1, struct o_10261360_1 *arg2, uint32_t *out_edx)
+uint32_t CBaseFilter_GetClassID(struct o_10253820_4 *arg1, struct o_10026de0_0 *arg2, uintptr_t *out_edx)
 {
     uint32_t t1;
     uint32_t t2;
@@ -28,4 +28,4 @@ L_10261370:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CBaseFilter_GetClassID(a0, a1, a2) CBaseFilter_GetClassID((struct o_10261360_0 *)(uintptr_t)(a0), (struct o_10261360_1 *)(uintptr_t)(a1), (a2))
+#define CBaseFilter_GetClassID(a0, a1, a2) CBaseFilter_GetClassID((struct o_10253820_4 *)(uintptr_t)(a0), (struct o_10026de0_0 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

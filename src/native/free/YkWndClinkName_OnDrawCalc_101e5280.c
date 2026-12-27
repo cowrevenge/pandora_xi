@@ -1,43 +1,46 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101e5280.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101e5280 */
+#define XI_TYPED
 #include "YkWndClinkName_OnDrawCalc_101e5280.h"
-#include "CTkInputCtrl_fn_10123a70_10123a70.h"
 
-void YkWndClinkName_OnDrawCalc(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: CTkInputCtrl_fn_10123a70 */
+#ifdef XI_JUDGE32
+#include "CTkInputCtrl_fn_10123a70_10123a70.h"
+#define CTkInputCtrl_fn_10123a70(a0, a1, a2, a3, a5, a6, a7, a8, a9) ((uintptr_t)(uint32_t)(CTkInputCtrl_fn_10123a70)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
+#else
+extern uintptr_t CTkInputCtrl_fn_10123a70(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+void YkWndClinkName_OnDrawCalc(struct o_101e5280_0 *self, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
     uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
+    uintptr_t t5;
+    uintptr_t t6;
+    uintptr_t t7;
     uint32_t t8;
     uint32_t t9;
-    if ((int32_t)xi_ld32(self + (20)) < 2)
+    if (((int32_t)self->f_14) < 2)
     {
-        eax = xi_ld32(self + (20));
+        eax = self->f_14;
         edx = in_edx;
         goto L_101e52ff;
     }
-    eax = xi_ld32(self + (20));
-    if ((int32_t)eax > 4)
+    eax = self->f_14;
+    if (((int32_t)((uint32_t)eax)) > 4)
     {
         edx = in_edx;
         goto L_101e52ff;
     }
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = CTkInputCtrl_fn_10123a70(0x3eu, 3u, 0u, (*out_edx), (pnx_esp - 0x14u), 3u, 0xffffffffu, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t1 = CTkInputCtrl_fn_10123a70(0x3eu, 3u, 0u, (*out_edx), 3u, 0xffffffffu, &pnx_callee_eax, out_ecx, out_edx);
     t2 = (*out_ecx);
     t3 = (*out_edx);
-    if ((uint8_t)t1 == 0u)
+    if (((uint8_t)t1) == 0u)
     {
         eax = t1;
         ecx = t2;
@@ -45,26 +48,25 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         goto L_101e52c9;
     }
     edx = t3;
-    t4 = xi_ld8(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + xi_ld32(self + (20)) + 0x2eu));
-    xi_st8(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + xi_ld32(self + (20)) + 0x2eu), (uint8_t)((uint8_t)(t4 - 1u)));
-    if ((int8_t)xi_ld8(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + xi_ld32(self + (20)) + 0x2eu)) >= 0)
+    t4 = self->a_2e[(int32_t)(self->f_14)];
+    self->a_2e[(int32_t)(self->f_14)] = (uint8_t)((uint8_t)(t4 - 1u));
+    if (((int8_t)self->a_2e[(int32_t)(self->f_14)]) >= 0)
     {
-    eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + xi_ld32(self + (20)) + 0x2eu);
-        edx = (edx & 0xffffff00u) | (uint8_t)(t4 - 1u);
+        eax = (uintptr_t)(&self->a_2e[(int32_t)(self->f_14)]);
+        edx = ((uint32_t)edx & 0xffffff00u) | ((uint8_t)(t4 - 1u));
         goto L_101e52ff;
     }
-    eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + xi_ld32(self + (20)) + 0x2eu);
-    edx = (edx & 0xffffff00u) | (uint8_t)(t4 - 1u);
-    xi_st8(XI_PTR(unsigned char *, eax) + (0), (uint8_t)(0u));
-    *out_edx = edx;
+    eax = (uintptr_t)(&self->a_2e[(int32_t)(self->f_14)]);
+    edx = ((uint32_t)edx & 0xffffff00u) | ((uint8_t)(t4 - 1u));
+    *((uint8_t *)eax) = (uint8_t)0u;
+    *out_edx = (uint32_t)edx;
     return;
-L_101e52c9: ;
+L_101e52c9:;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    t5 = CTkInputCtrl_fn_10123a70(0x3eu, 2u, 0u, (*out_edx), (pnx_esp - 0x14u), 2u, 0xffffffffu, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t5 = CTkInputCtrl_fn_10123a70(0x3eu, 2u, 0u, (*out_edx), 2u, 0xffffffffu, &pnx_callee_eax, out_ecx, out_edx);
     t6 = (*out_ecx);
     t7 = (*out_edx);
-    if ((uint8_t)t5 == 0u)
+    if (((uint8_t)t5) == 0u)
     {
         eax = t5;
         edx = t7;
@@ -72,22 +74,25 @@ L_101e52c9: ;
     else
     {
         ecx = t6;
-        t8 = xi_ld32(self + (20));
-        t9 = xi_ld8(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + xi_ld32(self + (20)) + 0x2eu));
-        xi_st8(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + t8 + 0x2eu), (uint8_t)((uint8_t)(t9 + 1u)));
-        if ((int8_t)xi_ld8(XI_PTRP(unsigned char *, (uint32_t)(uintptr_t)(self) + xi_ld32(self + (20)) + 0x2eu)) <= 15)
+        t8 = self->f_14;
+        t9 = self->a_2e[(int32_t)(self->f_14)];
+        self->a_2e[(int32_t)t8] = (uint8_t)((uint8_t)(t9 + 1u));
+        if (((int8_t)self->a_2e[(int32_t)(self->f_14)]) <= 15)
         {
-    eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + xi_ld32(self + (20)) + 0x2eu);
-            edx = (t8 & 0xffffff00u) | (uint8_t)(t9 + 1u);
+            eax = (uintptr_t)(&self->a_2e[(int32_t)(self->f_14)]);
+            edx = (t8 & 0xffffff00u) | ((uint8_t)(t9 + 1u));
         }
         else
         {
-    eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + xi_ld32(self + (20)) + 0x2eu);
-            edx = (t8 & 0xffffff00u) | (uint8_t)(t9 + 1u);
-            xi_st8(XI_PTR(unsigned char *, eax) + (0), (uint8_t)(0xfu));
+            eax = (uintptr_t)(&self->a_2e[(int32_t)(self->f_14)]);
+            edx = (t8 & 0xffffff00u) | ((uint8_t)(t9 + 1u));
+            *((uint8_t *)eax) = (uint8_t)0xfu;
         }
     }
-L_101e52ff: ;
+L_101e52ff:;
     *out_edx = edx;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndClinkName_OnDrawCalc(a0, a1, a2, a3, a4) YkWndClinkName_OnDrawCalc((struct o_101e5280_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

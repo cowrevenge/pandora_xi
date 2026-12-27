@@ -1,20 +1,22 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10022380.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10022380 */
+#define XI_TYPED
 #include "XiSkeletonActor_get_move_speed_scale_10022380.h"
 
-uint32_t XiSkeletonActor_get_move_speed_scale(unsigned char *self, uint32_t in_eax, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uint32_t XiSkeletonActor_get_move_speed_scale(struct o_10022380_0 *self, uint32_t in_eax, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-uint32_t eax;
-
-    if (xi_ld8(self + (36)) != 0xffu)
+    uint32_t eax;
+    if (self->f_24 != 0xffu)
     {
-        eax = (in_eax & 0xffffff00u) | xi_ld8(self + (36));
+        eax = (in_eax & 0xffffff00u) | self->f_24;
         goto L_10022390;
     }
-    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(float, 0x1032961cu)));
+    xi_fpush(pnx_st, pnx_top, (double)g_1032961c);
     return eax;
-L_10022390: ;
-    xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, (double)(int32_t)(uint8_t)eax * (double)(XI_GLOBAL(float, 0x10329a18u))));
+L_10022390:;
+    xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, ((double)((int32_t)((uint8_t)eax))) * ((double)g_10329a18)));
     return eax;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiSkeletonActor_get_move_speed_scale(a0, a1, a2, a3, a4) XiSkeletonActor_get_move_speed_scale((struct o_10022380_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4))

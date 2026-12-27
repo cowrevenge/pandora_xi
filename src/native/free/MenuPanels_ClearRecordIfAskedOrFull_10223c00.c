@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "MenuPanels_ClearRecordIfAskedOrFull_10223c00.h"
 
-void MenuPanels_ClearRecordIfAskedOrFull(uint32_t arg1, uintptr_t arg2, uint32_t in_df)
+void MenuPanels_ClearRecordIfAskedOrFull(uint32_t arg1, struct o_10223c00_1 *arg2, uint32_t in_df)
 {
     uint32_t eax;
     uint32_t ecx;
@@ -11,19 +11,19 @@ void MenuPanels_ClearRecordIfAskedOrFull(uint32_t arg1, uintptr_t arg2, uint32_t
     {
         goto L_10223c19;
     }
-    if (((struct o_10223c00_1 *)arg2)->f_1760 < 0x700u)
+    if (arg2->f_1760 < 0x700u)
     {
         eax = arg1;
         goto L_10223c22;
     }
 L_10223c19:;
-    edi = arg2;
+    edi = (uintptr_t)arg2;
     eax = 0u;
     ecx = 0x5d9u;
     while (ecx)
     {
-        ((struct o_10223c00_1 *)edi)->f_0 = eax;
-        edi += in_df ? ((uint32_t)(-4)) : 4u;
+        *((uint32_t *)edi) = eax;
+        edi = (uint32_t)edi + (in_df ? (-4) : 4u);
         ecx--;
     }
 L_10223c22:;
@@ -31,4 +31,4 @@ L_10223c22:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define MenuPanels_ClearRecordIfAskedOrFull(a0, a1, a2) MenuPanels_ClearRecordIfAskedOrFull((a0), (uintptr_t)(uintptr_t)(a1), (a2))
+#define MenuPanels_ClearRecordIfAskedOrFull(a0, a1, a2) MenuPanels_ClearRecordIfAskedOrFull((a0), (struct o_10223c00_1 *)(uintptr_t)(a1), (a2))

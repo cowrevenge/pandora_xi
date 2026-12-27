@@ -1,27 +1,37 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101f46b0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101f46b0 */
+#define XI_TYPED
 #include "MogLayout4Menu_OnDrawCalc_101f46b0.h"
-#include "CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac_1015e790.h"
 #include "YkMyroom_SetFurnitureInitedFlag_101d30f0.h"
+
+/* not converted yet: CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac */
+#ifdef XI_JUDGE32
+#include "CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac_1015e790.h"
+#define CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(a0, a1, a2, a3, a4, a6, a7) (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7))
+#else
+extern void CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+#endif
+/* not converted yet: YkMyroom_YkMyroom_find_furniture_by_actor */
+#ifdef XI_JUDGE32
 #include "YkMyroom_YkMyroom_find_furniture_by_actor_101d3ef0.h"
-
-void MogLayout4Menu_OnDrawCalc(uint32_t *param_1, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+#define YkMyroom_YkMyroom_find_furniture_by_actor(a0, a1, a2, a4) ((uintptr_t)(uint32_t)(YkMyroom_YkMyroom_find_furniture_by_actor)((struct YkMyroom *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4)))
+#else
+extern uintptr_t YkMyroom_YkMyroom_find_furniture_by_actor(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+#endif
+void MogLayout4Menu_OnDrawCalc(struct o_1010ba90_v2 *param_1, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
-*out_esi = (*out_ecx);
-*out_ecx = (XI_GLOBAL(uint32_t, 0x106631d4u));
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t uVar1;
-    int iVar2;
-    uVar1 = (YkMyroom_SetFurnitureInitedFlag((*out_ecx), &pnx_callee_eax), pnx_callee_eax);
-      iVar2 = YkMyroom_YkMyroom_find_furniture_by_actor(XI_CAST(struct YkMyroom *, (*out_ecx)), uVar1, (*out_edx), (pnx_esp - 0x8u), out_edx);
-      if ((iVar2 != 0) && ((int16_t)xi_ld16(XI_PTR(unsigned char *, iVar2) + (10)) != 0xe)) {
-        (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac(XI_CAST(unsigned char *, 274864184u), (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 8u))), 1, in_eax, (*out_edx), (pnx_esp - 0xcu), &pnx_callee_eax, out_edx), pnx_callee_eax);
-      }
-      return;
-/* COW_LIFTED END */
+    uintptr_t pnx_callee_eax = 0u;
+    *out_esi = (uint32_t)(*out_ecx);
+    *out_ecx = g_106631d4;
+    uintptr_t uVar1;
+    struct o_1005e360_v2 *iVar2;
+    uVar1 = (YkMyroom_SetFurnitureInitedFlag((struct o_101d30f0_0 *)(*out_ecx), &pnx_callee_eax), pnx_callee_eax);
+    iVar2 = ((struct o_1005e360_v2 *)YkMyroom_YkMyroom_find_furniture_by_actor((*out_ecx), uVar1, (*out_edx), out_edx));
+    if ((iVar2 != 0) && (((int16_t)iVar2->f_a) != 0xe))
+    {
+        (CTkMenuMng_DestroyDrawMenu_P15CTkMenuCtrlDatac((uintptr_t)(&g_10621838), param_1->f_8, 1, in_eax, (*out_edx), &pnx_callee_eax, out_edx), pnx_callee_eax);
+    }
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define MogLayout4Menu_OnDrawCalc(a0, a1, a2, a3, a4, a5) MogLayout4Menu_OnDrawCalc((struct o_1010ba90_v2 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

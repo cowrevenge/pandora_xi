@@ -1,15 +1,20 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10167330.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10167330 */
+#define XI_TYPED
 #include "TkInit_call_helper_helper_10167330.h"
+
+/* not converted yet: rect_clear */
+#ifdef XI_JUDGE32
 #include "rect_clear_10257880.h"
-
-void TkInit_call_helper_helper(uint32_t param_1, uint32_t *out_eax, uint32_t *out_edx)
+#define rect_clear(a0) (rect_clear)((uint32_t *)(uintptr_t)(a0))
+#else
+extern void rect_clear(uintptr_t);
+#endif
+void TkInit_call_helper_helper(struct o_10167330_0 *param_1, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    (rect_clear(XI_CAST(uint32_t *, param_1)), 0u);
-      *out_eax = (uint32_t)(param_1); return;
-/* COW_LIFTED END */
+    (rect_clear((uintptr_t)param_1), 0u);
+    *out_eax = (uintptr_t)param_1;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define TkInit_call_helper_helper(a0, a1, a2) TkInit_call_helper_helper((struct o_10167330_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

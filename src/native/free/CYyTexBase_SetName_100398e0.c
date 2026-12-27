@@ -2,16 +2,16 @@
 #define XI_TYPED
 #include "CYyTexBase_SetName_100398e0.h"
 
-void CYyTexBase_SetName(struct o_100398e0_0 *self, struct o_100398e0_1 *arg1, uint32_t *out_edx)
+void CYyTexBase_SetName(struct o_100398e0_0 *self, struct o_100398e0_1 *arg1, uintptr_t *out_edx)
 {
     uint32_t t1;
-    uint32_t t2;
+    uintptr_t t2;
     uint32_t t3;
     self->f_c = arg1->f_0;
     t1 = arg1->f_4;
     self->f_10 = t1;
     t2 = arg1->f_8;
-    self->f_14 = t2;
+    self->f_14 = (uint32_t)t2;
     t3 = arg1->f_c;
     self->f_18 = t3;
     *out_edx = t2;
@@ -19,4 +19,4 @@ void CYyTexBase_SetName(struct o_100398e0_0 *self, struct o_100398e0_1 *arg1, ui
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CYyTexBase_SetName(a0, a1, a2) CYyTexBase_SetName((struct o_100398e0_0 *)(uintptr_t)(a0), (struct o_100398e0_1 *)(uintptr_t)(a1), (a2))
+#define CYyTexBase_SetName(a0, a1, a2) CYyTexBase_SetName((struct o_100398e0_0 *)(uintptr_t)(a0), (struct o_100398e0_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

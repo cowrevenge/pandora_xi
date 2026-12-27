@@ -2,8 +2,11 @@
 #define XI_TYPED
 #include "CYyBlendQue_GetResFile_10019660.h"
 
-void CYyBlendQue_GetResFile(uint32_t *param_1)
+void CYyBlendQue_GetResFile(uintptr_t *param_1)
 {
     *param_1 = 0;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CYyBlendQue_GetResFile(a0) CYyBlendQue_GetResFile((uintptr_t *)(uintptr_t)(a0))

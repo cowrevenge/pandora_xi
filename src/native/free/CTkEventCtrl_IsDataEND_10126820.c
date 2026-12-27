@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CTkEventCtrl_IsDataEND_10126820.h"
 
-uintptr_t CTkEventCtrl_IsDataEND(struct o_10126820_0 *self)
+uint32_t CTkEventCtrl_IsDataEND(struct o_10126820_0 *self)
 {
     uintptr_t eax;
     if (self->f_1c != 0)
@@ -13,17 +13,17 @@ uintptr_t CTkEventCtrl_IsDataEND(struct o_10126820_0 *self)
     eax = self->f_1c;
     return ((uint32_t)eax & 0xffffff00u) | 1u;
 L_1012682a:;
-    if (((struct o_10126820_eax *)eax)->f_828 != 0)
+    if (((struct o_10126820_v0 *)eax)->f_828 != 0)
     {
-        eax = ((struct o_10126820_eax *)eax)->f_828;
+        eax = ((struct o_10126820_v0 *)eax)->f_828;
         goto L_10126837;
     }
-    eax = ((struct o_10126820_eax *)eax)->f_828;
+    eax = ((struct o_10126820_v0 *)eax)->f_828;
     return ((uint32_t)eax & 0xffffff00u) | 1u;
 L_10126837:;
-    return ((uint32_t)eax & 0xffffff00u) | (((struct o_10126820_eax *)eax)->f_0 == 0u);
-    return eax;
+    return ((uint32_t)eax & 0xffffff00u) | ((*((uint8_t *)eax)) == 0u);
+    return (uint32_t)eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkEventCtrl_IsDataEND(a0) ((uint32_t)(uintptr_t)CTkEventCtrl_IsDataEND((struct o_10126820_0 *)(uintptr_t)(a0)))
+#define CTkEventCtrl_IsDataEND(a0) CTkEventCtrl_IsDataEND((struct o_10126820_0 *)(uintptr_t)(a0))

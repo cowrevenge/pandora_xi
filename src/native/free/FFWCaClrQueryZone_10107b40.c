@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "FFWCaClrQueryZone_10107b40.h"
 
-void FFWCaClrQueryZone(struct o_10107b40_0 *param_1, uint32_t *out_eax)
+void FFWCaClrQueryZone(struct o_10107b40_0 *param_1, uintptr_t *out_eax)
 {
     if ((param_1->f_0 & 2) == 0)
     {
@@ -18,4 +18,4 @@ void FFWCaClrQueryZone(struct o_10107b40_0 *param_1, uint32_t *out_eax)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FFWCaClrQueryZone(a0, a1) FFWCaClrQueryZone((struct o_10107b40_0 *)(uintptr_t)(a0), (a1))
+#define FFWCaClrQueryZone(a0, a1) FFWCaClrQueryZone((struct o_10107b40_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

@@ -1,39 +1,49 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101c8c90.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101c8c90 */
+#define XI_TYPED
 #include "YkZip_pack_dos_time_101c8c90.h"
-#include "sqLocalTime_101c8d10.h"
 
-void YkZip_pack_dos_time(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: sqLocalTime */
+#ifdef XI_JUDGE32
+#include "sqLocalTime_101c8d10.h"
+#define sqLocalTime(a0, a1, a3, a4, a5, ...) (sqLocalTime)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5))
+#else
+extern void sqLocalTime(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, ...);
+#endif
+void YkZip_pack_dos_time(void *self, uintptr_t arg1, uint16_t *arg2, uint16_t *arg3, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
+    struct o_101c8c90_v8 *eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    struct o_101c8c90_v8 *t1;
+    uintptr_t t2;
+    uintptr_t t3;
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
-
     *out_eax = arg1;
-    *out_ecx = (uint32_t)(uintptr_t)(self);
+    *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = (sqLocalTime(arg1, 0u, (pnx_esp - 0x8u), arg1, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
+    t1 = (sqLocalTime(arg1, 0u, arg1, out_ecx, out_edx, arg1), (struct o_101c8c90_v8 *)0);
     t2 = (*out_ecx);
     t3 = (*out_edx);
-    if (t1 == 0u) goto L_101c8cf9;
+    if (t1 == 0)
+    {
+        goto L_101c8cf9;
+    }
     eax = t1;
     ecx = t2;
     edx = t3;
-    t4 = xi_ld16(XI_PTR(unsigned char *, eax) + (20));
-    t5 = xi_ld16(XI_PTR(unsigned char *, eax) + (16));
-    t6 = xi_ld8(XI_PTR(unsigned char *, eax) + (12));
-    xi_st16(XI_PTR(unsigned char *, arg2) + (0), (uint16_t)((uint16_t)((t4 + 0x30u) << 9u | (t5 * 0x20u + 0x20u & 0x1e0u) | (t6 & 0x1fu))));
-    xi_st16(XI_PTR(unsigned char *, arg3) + (0), (uint16_t)((uint16_t)(((xi_ld8(XI_PTR(unsigned char *, eax) + (4)) & 0x3fu) | xi_ld16(XI_PTR(unsigned char *, eax) + (8)) << 6u) << 5u | ((uint32_t)((int32_t)(xi_ld32(XI_PTR(unsigned char *, eax) + (0)) - (uint32_t)((int32_t)xi_ld32(XI_PTR(unsigned char *, eax) + (0)) >> 0x1fu)) >> 1u) & 0x1fu))));
+    t4 = eax->f_14;
+    t5 = eax->f_10;
+    t6 = eax->f_c;
+    *arg2 = (uint16_t)((uint16_t)((((t4 + 0x30u) << 9u) | (((t5 * 0x20u) + 0x20u) & 0x1e0u)) | (t6 & 0x1fu)));
+    *arg3 = (uint16_t)((uint16_t)((((eax->f_4 & 0x3fu) | (eax->f_8 << 6u)) << 5u) | (((uint32_t)(((int32_t)(eax->f_0 - ((uint32_t)(((int32_t)eax->f_0) >> 0x1fu)))) >> 1u)) & 0x1fu)));
     return;
-L_101c8cf9: ;
-    xi_st16(XI_PTR(unsigned char *, arg2) + (0), (uint16_t)(0x21u));
-    xi_st16(XI_PTR(unsigned char *, arg3) + (0), (uint16_t)(0u));
+L_101c8cf9:;
+    *arg2 = (uint16_t)0x21u;
+    *arg3 = (uint16_t)0u;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkZip_pack_dos_time(a0, a1, a2, a3, a4, a5, a6, a7, a8) YkZip_pack_dos_time((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uint16_t *)(uintptr_t)(a2), (uint16_t *)(uintptr_t)(a3), (a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))

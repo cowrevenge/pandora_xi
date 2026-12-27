@@ -2,21 +2,21 @@
 #define XI_TYPED
 #include "CMoTask_unlink_from_list_10055250.h"
 
-void CMoTask_unlink_from_list(struct o_10055250_0 *param_1)
+void CMoTask_unlink_from_list(uintptr_t param_1)
 {
-    if (param_1->f_14 != 0)
+    if (((struct o_10055250_0 *)param_1)->f_14 != 0)
     {
-        if (param_1->f_4 != 0)
+        if (((struct o_10055250_0 *)param_1)->f_4 != 0)
         {
-            param_1->f_4->f_10 = param_1->f_10;
+            ((struct o_10055250_0 *)param_1)->f_4->f_10 = (uintptr_t)((struct o_10055250_0 *)param_1)->f_10;
         }
-        if (param_1->f_10 != 0)
+        if (((struct o_10055250_0 *)param_1)->f_10 != 0)
         {
-            param_1->f_10->f_4 = param_1->f_4;
+            ((struct o_10055250_0 *)param_1)->f_10->f_4 = (uintptr_t)((struct o_10055250_0 *)param_1)->f_4;
         }
     }
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CMoTask_unlink_from_list(a0) CMoTask_unlink_from_list((struct o_10055250_0 *)(uintptr_t)(a0))
+#define CMoTask_unlink_from_list(a0) CMoTask_unlink_from_list((uintptr_t)(uintptr_t)(a0))

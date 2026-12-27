@@ -2,13 +2,13 @@
 #define XI_TYPED
 #include "SqgxTexture_touch_globals_indirect_10281b20.h"
 
-void SqgxTexture_touch_globals_indirect(uint32_t *param_1, uint32_t **out_eax, uint32_t *out_ecx)
+void SqgxTexture_touch_globals_indirect(uint32_t *param_1, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
-    *out_eax = param_1;
+    *out_eax = (uintptr_t)param_1;
     *out_ecx = g_109a261c;
-    *param_1 = g_109a261c;
+    *param_1 = (uint32_t)g_109a261c;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqgxTexture_touch_globals_indirect(a0, a1, a2) SqgxTexture_touch_globals_indirect((uint32_t *)(uintptr_t)(a0), (uint32_t **)(uintptr_t)(a1), (a2))
+#define SqgxTexture_touch_globals_indirect(a0, a1, a2) SqgxTexture_touch_globals_indirect((uint32_t *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

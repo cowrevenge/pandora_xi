@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "XiAtelMess_XiAtelMess_get_member_for_XiEvent_StepTimedMessage_d_100c3160.h"
 
-void XiAtelMess_XiAtelMess_get_member_for_XiEvent_StepTimedMessage_d(struct o_100c3160_0 *param_1, uint32_t *out_eax)
+void XiAtelMess_XiAtelMess_get_member_for_XiEvent_StepTimedMessage_d(struct o_100c3160_0 *param_1, uintptr_t *out_eax)
 {
-    *out_eax = (uint32_t)((uint32_t)((uint32_t)(((*out_eax) & 0xffff0000u) | (((uint32_t)param_1->f_4c) & 0xffffu))));
+    *out_eax = (uint32_t)((uint32_t)((uint32_t)((((uint32_t)(*out_eax)) & 0xffff0000u) | (((uint32_t)param_1->f_4c) & 0xffffu))));
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiAtelMess_XiAtelMess_get_member_for_XiEvent_StepTimedMessage_d(a0, a1) XiAtelMess_XiAtelMess_get_member_for_XiEvent_StepTimedMessage_d((struct o_100c3160_0 *)(uintptr_t)(a0), (a1))
+#define XiAtelMess_XiAtelMess_get_member_for_XiEvent_StepTimedMessage_d(a0, a1) XiAtelMess_XiAtelMess_get_member_for_XiEvent_StepTimedMessage_d((struct o_100c3160_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

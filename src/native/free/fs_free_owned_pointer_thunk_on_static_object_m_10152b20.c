@@ -1,16 +1,16 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10152b20.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10152b20 */
+#define XI_TYPED
 #include "fs_free_owned_pointer_thunk_on_static_object_m_10152b20.h"
 #include "fs_free_owned_pointer_10257870.h"
 
-uint32_t fs_free_owned_pointer_thunk_on_static_object_m(uint32_t edx_arg, uint32_t pnx_sp0_src, uint32_t *out_eax)
+uint32_t fs_free_owned_pointer_thunk_on_static_object_m(uint32_t edx_arg, uintptr_t *out_eax)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_edx = 0u;
-const uint32_t ecx_arg = 0x10578668u;
-
-    *out_eax = (fs_free_owned_pointer(ecx_arg, (*out_eax), (pnx_esp - 0x4u), &pnx_callee_edx), 0u);
-
-    return (*out_eax);
+    uintptr_t pnx_callee_edx = 0u;
+    struct o_10578668 *ecx_arg = ((struct o_10578668 *)&g_10578658.a_0[0].a_10[0]);
+    *out_eax = (fs_free_owned_pointer((struct o_10257870_0 *)ecx_arg, (*out_eax), &pnx_callee_edx), 0u);
+    return (uint32_t)(*out_eax);
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define fs_free_owned_pointer_thunk_on_static_object_m(a0, a1, a2) fs_free_owned_pointer_thunk_on_static_object_m((a0), (uintptr_t *)(uintptr_t)(a2))

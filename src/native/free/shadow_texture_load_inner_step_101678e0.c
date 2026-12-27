@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "shadow_texture_load_inner_step_101678e0.h"
 
-void shadow_texture_load_inner_step(struct o_101678e0_0 *param_1, uint32_t *out_eax)
+void shadow_texture_load_inner_step(struct o_101678e0_0 *param_1, uintptr_t *out_eax)
 {
     *out_eax = 0u;
     param_1->f_3413c = 0;
@@ -22,4 +22,4 @@ void shadow_texture_load_inner_step(struct o_101678e0_0 *param_1, uint32_t *out_
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define shadow_texture_load_inner_step(a0, a1) shadow_texture_load_inner_step((struct o_101678e0_0 *)(uintptr_t)(a0), (a1))
+#define shadow_texture_load_inner_step(a0, a1) shadow_texture_load_inner_step((struct o_101678e0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

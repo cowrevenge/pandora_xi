@@ -1,31 +1,29 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102b04b0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102b04b0 */
+#define XI_TYPED
 #include "sqParserError_102b04b0.h"
 #include "fn_10311f70_10311f70.h"
+
+/* not converted yet: sq_debug_printf */
+#ifdef XI_JUDGE32
 #include "sq_debug_printf_102858b0.h"
-
-void sqParserError(uint32_t param_1, uint32_t param_2, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+#define sq_debug_printf(a0, a2, a3, a4, ...) ((uintptr_t)(uint32_t)(sq_debug_printf)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
+#else
+extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
+#endif
+void sqParserError(uintptr_t param_1, uint32_t param_2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *out_eax = sq_debug_printf(272316316u, (pnx_esp - 0x10u), out_eax, &pnx_callee_ecx, out_edx);
-      *out_eax = sq_debug_printf(0x103bf768u, (pnx_esp - 0x14u), out_eax, &pnx_callee_ecx, out_edx);
-      XI_GLOBAL(uint32_t, 0x109aebd4u) = (uint32_t)(0);
-;
-      XI_GLOBAL(uint32_t, 0x109aebd0u) = (uint32_t)(0);
-;
-      XI_GLOBAL(uint32_t, 0x109aebccu) = (uint32_t)(0);
-;
-      XI_GLOBAL(uint32_t, 0x109aebd9u) = (uint32_t)(0);
-;
-      XI_GLOBAL(uint32_t, 0x109aebd8u) = (uint32_t)(0);
-;
-      *out_eax = fn_10311f70(XI_CAST(unsigned char *, (*out_ecx)), param_1, 0u, (*out_edx), (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx);
-      return;
-/* COW_LIFTED END */
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    *out_eax = sq_debug_printf((uintptr_t)(&g_103b379c), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103b379c));
+    *out_eax = sq_debug_printf((uintptr_t)(&g_103bf768), out_eax, &pnx_callee_ecx, out_edx, (uintptr_t)(&g_103bf768));
+    g_109aebd4 = 0;
+    g_109aebd0 = 0;
+    g_109aebcc = 0;
+    ((struct o_109aebd9 *)((unsigned char *)&g_109aebd8.f_0_4 + 1))->f_0_4 = 0;
+    g_109aebd8.f_0_4 = 0;
+    *out_eax = fn_10311f70((void *)(*out_ecx), (struct o_10311f70_1 *)param_1, 0u, (*out_edx), out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx);
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define sqParserError(a0, a1, a2, a3, a4, a5) sqParserError((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

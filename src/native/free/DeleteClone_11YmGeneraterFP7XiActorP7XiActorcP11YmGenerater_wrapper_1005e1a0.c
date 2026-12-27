@@ -1,33 +1,42 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1005e1a0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1005e1a0 */
+#define XI_TYPED
 #include "DeleteClone_11YmGeneraterFP7XiActorP7XiActorcP11YmGenerater_wrapper_1005e1a0.h"
-#include "Generator_StopGenerators_10053a00.h"
 
-void DeleteClone_11YmGeneraterFP7XiActorP7XiActorcP11YmGenerater_wrapper(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t pnx_sp0_src)
+/* not converted yet: Generator_StopGenerators */
+#ifdef XI_JUDGE32
+#include "Generator_StopGenerators_10053a00.h"
+#define Generator_StopGenerators(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a18, a19, a20, a21, a22, a23, a24, a25, a26, a27, a28, a29, a30, a31, a32) ((uintptr_t)(uint32_t)(Generator_StopGenerators)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(a16), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a18), (a19), (a20), (uint32_t *)(uintptr_t)(a21), (uint32_t *)(uintptr_t)(a22), (uint32_t *)(uintptr_t)(a23), (uint32_t *)(uintptr_t)(a24), (uint32_t *)(uintptr_t)(a25), (uint32_t *)(uintptr_t)(a26), (uint32_t *)(uintptr_t)(a27), (uint32_t *)(uintptr_t)(a28), (uint32_t *)(uintptr_t)(a29), (uint32_t *)(uintptr_t)(a30), (uint32_t *)(uintptr_t)(a31), (uint32_t *)(uintptr_t)(a32)))
+#else
+extern uintptr_t Generator_StopGenerators(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+void DeleteClone_11YmGeneraterFP7XiActorP7XiActorcP11YmGenerater_wrapper(uint32_t pnx_entry, void *self, uintptr_t arg1, uintptr_t arg2)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_af = 0u;
-    uint32_t pnx_callee_cf = 0u;
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ebp = 0u;
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_af = 0u;
+    uintptr_t pnx_callee_cf = 0u;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ebp = 0u;
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
     uint32_t pnx_callee_edx = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    uint32_t pnx_callee_of = 0u;
-    uint32_t pnx_callee_pf = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t pnx_callee_of = 0u;
+    uintptr_t pnx_callee_pf = 0u;
     double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
-    uint32_t pnx_callee_sf = 0u;
-    uint32_t pnx_callee_zf = 0u;
-;
+    uint32_t pnx_callee_top = 0u;
+    uintptr_t pnx_callee_sf = 0u;
+    uintptr_t pnx_callee_zf = 0u;
     switch (pnx_entry)
     {
-    case 0x1005e1bau:  goto E_1005e1ba;
-    default: break;
+        case 1:
+            goto E_1005e1ba;
+        default:
+            break;
     }
-E_1005e1a0:
-    Generator_StopGenerators((unsigned char *)(uintptr_t)(uintptr_t)(self), arg1, arg2, 1u, 0u, 0u, 0u, 0u, 0u, 0u, arg1, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x14u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf);
-E_1005e1ba:
+E_1005e1a0:;
+    ((uint32_t)Generator_StopGenerators((uintptr_t)self, arg1, arg2, 1u, 0u, 0u, 0u, 0u, 0u, 0u, arg1, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uintptr_t)&pnx_callee_edx, &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf));
+E_1005e1ba:;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define DeleteClone_11YmGeneraterFP7XiActorP7XiActorcP11YmGenerater_wrapper(a0, a1, a2, a3, a4) DeleteClone_11YmGeneraterFP7XiActorP7XiActorcP11YmGenerater_wrapper(((a0) == 0x1005e1bau ? 1u : 0u), (void *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3))

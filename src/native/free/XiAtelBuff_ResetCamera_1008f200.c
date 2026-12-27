@@ -1,31 +1,42 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1008f200.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1008f200 */
+#define XI_TYPED
 #include "XiAtelBuff_ResetCamera_1008f200.h"
-#include "Camera_PlaceRelativeToActor_10021680.h"
 #include "Camera_SetPosition_1001e760.h"
-#include "Camera_SetTargetIfMoved_1001e780.h"
 #include "menu_fulllog_fn_101cc4f0_101cc4f0.h"
 
-void XiAtelBuff_ResetCamera(uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t in_fswx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: Camera_SetTargetIfMoved */
+#ifdef XI_JUDGE32
+#include "Camera_SetTargetIfMoved_1001e780.h"
+#define Camera_SetTargetIfMoved(a0, a1, a2, a3, a4, a6, a7, a8, a9, a10, a11) (Camera_SetTargetIfMoved)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a6), (a7), (a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11))
+#else
+extern void Camera_SetTargetIfMoved(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+/* not converted yet: Camera_PlaceRelativeToActor */
+#ifdef XI_JUDGE32
+#include "Camera_PlaceRelativeToActor_10021680.h"
+#define Camera_PlaceRelativeToActor(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a12, a13, a14, a15, a16, a17, a18, a19, a20) (Camera_PlaceRelativeToActor)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a12), (a13), (a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18), (uint32_t *)(uintptr_t)(a19), (uint32_t *)(uintptr_t)(a20))
+#else
+extern void Camera_PlaceRelativeToActor(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+void XiAtelBuff_ResetCamera(uint32_t in_ebx, uintptr_t in_edi, void *in_esi, uint32_t in_fswx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    iVar1 = menu_fulllog_fn_101cc4f0();
-      *out_eax = (Camera_SetTargetIfMoved(XI_CAST(unsigned char *, xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104568fcu))) + (80))), iVar1 + 4, in_edi, in_esi, 0u, (pnx_esp - 0x8u), &pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
-      if ((int32_t)xi_ld32(XI_PTR(unsigned char *, iVar1) + (160)) == 0) {
-        *out_eax = (Camera_SetPosition(xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104568fcu))) + (80)), iVar1 + 4, out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+    uint32_t pnx_callee_top = 0u;
+    struct o_1008f200_v0 *iVar1;
+    iVar1 = ((struct o_1008f200_v0 *)menu_fulllog_fn_101cc4f0());
+    *out_eax = (Camera_SetTargetIfMoved((uintptr_t)((struct o_10014d20_v0 *)g_104568fc)->f_50, (uintptr_t)(&iVar1->p_4), in_edi, (uintptr_t)in_esi, 0u, &pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+    if (((int32_t)iVar1->f_a0) == 0)
+    {
+        *out_eax = (Camera_SetPosition((uintptr_t)((struct o_10014d20_v0 *)g_104568fc)->f_50, (uintptr_t)(&iVar1->p_4), out_eax, &pnx_callee_ecx, out_edx), (uint32_t)(*out_eax));
         return;
-      }
-      *out_eax = (Camera_PlaceRelativeToActor(0u, XI_CAST(unsigned char *, 0u), xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104568fcu))) + (80)), 0x1035af40u, (int32_t)xi_ld32(XI_PTR(unsigned char *, iVar1) + (160)), in_edi, (*out_edx), in_esi, in_fswx, in_ebx, in_esi, (pnx_esp - 0xcu), &pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
-      return;
-/* COW_LIFTED END */
+    }
+    *out_eax = (Camera_PlaceRelativeToActor(0x0u, 0u, (uintptr_t)((struct o_10014d20_v0 *)g_104568fc)->f_50, (uintptr_t)(&g_1035af40), (int32_t)iVar1->f_a0, in_edi, (*out_edx), (uintptr_t)in_esi, in_fswx, in_ebx, (uintptr_t)in_esi, &pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)(*out_eax));
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiAtelBuff_ResetCamera(a0, a1, a2, a3, a4, a5, a6, a7) XiAtelBuff_ResetCamera((a0), (uintptr_t)(uintptr_t)(a1), (void *)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))

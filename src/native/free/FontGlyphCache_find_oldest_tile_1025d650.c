@@ -22,15 +22,15 @@ uint32_t FontGlyphCache_find_oldest_tile(struct o_1025d650_0 *self)
         ecx = self->f_44 + 0x1cu;
         esi = 0u;
     L_1025d66b:;
-        if (((int32_t)(*((uint32_t *)ecx))) < ((int32_t)ebx))
+        if (((int32_t)((struct o_1025d650_v0 *)ecx)->f_0) < ((int32_t)ebx))
         {
-            edi = *((uint32_t *)ecx);
+            edi = ((struct o_1025d650_v0 *)ecx)->f_0;
             eax = esi;
             ebx = edi;
         }
         if (((int32_t)(esi + 1u)) < ((int32_t)edx))
         {
-            ecx = ecx + 0x24u;
+            ecx = (uintptr_t)((((struct o_1025d650_v0 *)ecx) + (1)));
             esi = esi + 1u;
             goto L_1025d66b;
         }

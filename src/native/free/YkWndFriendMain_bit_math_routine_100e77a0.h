@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t YkWndFriendMain_bit_math_routine(struct o_100e77a0_0 *arg1, uint32_t *out_edx);
+uint32_t YkWndFriendMain_bit_math_routine(struct o_100e7760_0 *arg1, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define YkWndFriendMain_bit_math_routine(a0, a1) YkWndFriendMain_bit_math_routine((struct o_100e77a0_0 *)(uintptr_t)(a0), (a1))
+#define YkWndFriendMain_bit_math_routine(a0, a1) YkWndFriendMain_bit_math_routine((struct o_100e7760_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
 #endif

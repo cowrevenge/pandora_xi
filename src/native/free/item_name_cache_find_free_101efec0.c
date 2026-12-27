@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "item_name_cache_find_free_101efec0.h"
 
-void item_name_cache_find_free(uintptr_t param_1, uint32_t *out_eax)
+void item_name_cache_find_free(uintptr_t param_1, uintptr_t *out_eax)
 {
     *out_eax = 0u;
     uint32_t iVar1;
@@ -11,18 +11,18 @@ void item_name_cache_find_free(uintptr_t param_1, uint32_t *out_eax)
     pcVar2 = (uint32_t)((uint32_t)param_1 + 4);
     do
     {
-        if ((*((uint8_t *)pcVar2)) == '\0')
+        if (((struct o_101efea0_v2 *)pcVar2)->f_0 == '\0')
         {
             *out_eax = iVar1;
             return;
         }
         iVar1 = iVar1 + 1;
-        pcVar2 = pcVar2 + 0xc;
+        pcVar2 = (uintptr_t)((((struct o_101efea0_v2 *)pcVar2) + (1)));
     }
     while (iVar1 < 6);
-    *out_eax = (uint32_t)(-1);
+    *out_eax = -1;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define item_name_cache_find_free(a0, a1) item_name_cache_find_free((uintptr_t)(uintptr_t)(a0), (a1))
+#define item_name_cache_find_free(a0, a1) item_name_cache_find_free((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

@@ -1,31 +1,23 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10084bc0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10084bc0 */
+#define XI_TYPED
 #include "XiActor_XiActor_has_name_prefix_10084bc0.h"
 
-uint32_t XiActor_XiActor_has_name_prefix(struct XiActor *self, uint32_t ecx, uint32_t *out_ecx)
+uint32_t XiActor_XiActor_has_name_prefix(struct o_10084bc0_0 *self, uint32_t ecx, uintptr_t *out_ecx)
 {
-    uint32_t eax = 0u;
-eax = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((self->atel_work)));
-    if (eax == 0u)
+    uintptr_t eax = 0u;
+    eax = self->f_70;
+    if (eax == 0)
     {
-        /* xor al, al with eax already zero */
         return 0u;
     }
-
-    /* xor ecx, ecx */
     *out_ecx = 0u;
-
-    uint16_t w = xi_ld16(XI_PTR(unsigned char *, eax) + (528));
-
-    /* setne cl: cx was zero, so cl is 1 iff the word is nonzero */
+    uint16_t w = ((struct o_10084bc0_v0 *)eax)->f_210;
     uint32_t cl = (w != 0u) ? 1u : 0u;
-
-    /* Preserve the exact final ecx state as well, in case it is observed. */
     *out_ecx = cl;
-
-    /* mov al, cl: preserve the high bytes of eax */
-    eax = (eax & 0xFFFFFF00u) | cl;
-
-    return eax;
-    return eax;
+    eax = ((uint32_t)eax & 0xFFFFFF00u) | cl;
+    return (uint32_t)eax;
+    return (uint32_t)eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiActor_XiActor_has_name_prefix(a0, a1, a2) XiActor_XiActor_has_name_prefix((struct o_10084bc0_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2))

@@ -1,33 +1,36 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100289f0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100289f0 */
+#define XI_TYPED
 #include "MemBlock_FindLargestFreeSize_100289f0.h"
-#include "MemBlock_GetSize_10028b90.h"
 
-uint32_t MemBlock_FindLargestFreeSize(uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+/* not converted yet: MemBlock_GetSize */
+#ifdef XI_JUDGE32
+#include "MemBlock_GetSize_10028b90.h"
+#define MemBlock_GetSize(a0, a1) (MemBlock_GetSize)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1))
+#else
+extern void MemBlock_GetSize(uintptr_t, uintptr_t *);
+#endif
+uintptr_t MemBlock_FindLargestFreeSize(struct o_100289f0_0 *arg1, uintptr_t arg2, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t edi;
+    uintptr_t eax;
+    uintptr_t edi;
     uint32_t edx;
-    uint32_t esi;
-    uint32_t t1;
+    uintptr_t esi;
+    uintptr_t t1;
     uint32_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     uint32_t t4;
     edx = in_edx;
-    esi = arg1;
+    esi = (uintptr_t)arg1;
     edi = 0u;
-L_100289fd: ;
-    if (xi_ld32(XI_PTR(unsigned char *, esi) + (4)) == 0u)
+L_100289fd:;
+    if (((struct o_100289f0_v2 *)esi)->f_4 == 0u)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, esi) + (4));
-        *out_eax = eax;
+        eax = ((struct o_100289f0_v2 *)esi)->f_4;
+        *out_eax = (uint32_t)eax;
         *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t1 = (MemBlock_GetSize(esi, out_eax), (*out_eax));
-        t2 = (*out_edx);
-        if ((int32_t)edi >= (int32_t)t1)
+        t1 = (MemBlock_GetSize((uintptr_t)((struct o_100289f0_v2 *)esi), out_eax), (*out_eax));
+        t2 = (uint32_t)(*out_edx);
+        if (((int32_t)edi) >= ((int32_t)t1))
         {
             edx = t2;
         }
@@ -37,19 +40,21 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
             edx = t2;
             *out_eax = eax;
             *out_edx = edx;
-            pnx_esp = pnx_sp0_src - 0xcu;
-            t3 = (MemBlock_GetSize(esi, out_eax), (*out_eax));
-            t4 = (*out_edx);
+            t3 = (MemBlock_GetSize((uintptr_t)((struct o_100289f0_v2 *)esi), out_eax), (*out_eax));
+            t4 = (uint32_t)(*out_edx);
             edx = t4;
             edi = t3;
         }
     }
-    if (xi_ld32(XI_PTR(unsigned char *, esi) + (16)) != arg2)
+    if ((uintptr_t)((struct o_100289f0_v2 *)esi)->f_10 != arg2)
     {
-        esi = xi_ld32(XI_PTR(unsigned char *, esi) + (16));
+        esi = (uintptr_t)((struct o_100289f0_v2 *)esi)->f_10;
         goto L_100289fd;
     }
     *out_edx = edx;
     return edi;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define MemBlock_FindLargestFreeSize(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)MemBlock_FindLargestFreeSize((struct o_100289f0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

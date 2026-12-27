@@ -1,53 +1,51 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10292110.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10292110 */
+#define XI_TYPED
 #include "sq_matrix44_copy_wrapper_10292110.h"
 #include "sq_matrix44_copy_1027eb30.h"
-#include "sq_matrix44_copy_wrapper_10292110.h"
 
-void sq_matrix44_copy_wrapper(uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void sq_matrix44_copy_wrapper(struct o_10292110_0 *arg1, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
+    uintptr_t eax;
+    uintptr_t ecx;
     uint32_t edx;
-    uint32_t esi;
-    uint32_t t1;
+    uintptr_t esi;
+    uintptr_t t1;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
     edx = in_edx;
-    esi = arg1;
-L_10292115: ;
-    *out_ecx = esi + 0x24u;
+    esi = (uintptr_t)arg1;
+L_10292115:;
+    *out_ecx = (uintptr_t)(&((struct o_10292110_v2 *)esi)->p_24);
     *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (sq_matrix44_copy(esi + 0x24u, esi + 0xb8u, 0u), 0u);
+    (sq_matrix44_copy((uintptr_t)(&((struct o_10292110_v2 *)esi)->p_24), (uintptr_t)(&((struct o_10292110_v2 *)esi)->p_b8), 0u), 0u);
     t1 = (*out_ecx);
-    t2 = (*out_edx);
-    if (xi_ld32(XI_PTR(unsigned char *, esi) + (108)) == 0u)
+    t2 = (uint32_t)(*out_edx);
+    if (((struct o_10292110_v2 *)esi)->f_6c == 0)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, esi) + (108));
+        eax = (uintptr_t)((struct o_10292110_v2 *)esi)->f_6c;
         edx = t2;
     }
     else
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, esi) + (108));
+        eax = (uintptr_t)((struct o_10292110_v2 *)esi)->f_6c;
         ecx = t1;
         edx = t2;
-        *out_eax = eax;
+        *out_eax = (uintptr_t)((struct o_10292110_0 *)eax);
         *out_edx = edx;
-        pnx_esp = pnx_sp0_src - 0x4u;
-        t3 = (sq_matrix44_copy_wrapper(eax, edx, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
-        t4 = (*out_edx);
+        t3 = (sq_matrix44_copy_wrapper(((struct o_10292110_0 *)eax), edx, out_eax, out_ecx, out_edx), (uint32_t)(*out_eax));
+        t4 = (uint32_t)(*out_edx);
         eax = t3;
         edx = t4;
     }
-    if (xi_ld32(XI_PTR(unsigned char *, esi) + (112)) != 0u)
+    if (((struct o_10292110_v2 *)esi)->f_70 != 0)
     {
-        esi = xi_ld32(XI_PTR(unsigned char *, esi) + (112));
+        esi = (uintptr_t)((struct o_10292110_v2 *)esi)->f_70;
         goto L_10292115;
     }
     *out_edx = edx;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define sq_matrix44_copy_wrapper(a0, a1, a2, a3, a4, a5) sq_matrix44_copy_wrapper((struct o_10292110_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

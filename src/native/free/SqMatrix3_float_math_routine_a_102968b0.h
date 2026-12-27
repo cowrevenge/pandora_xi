@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void SqMatrix3_float_math_routine_a(struct o_102968b0_0 *param_1, struct o_102968b0_1 *param_2);
+void SqMatrix3_float_math_routine_a(struct o_1027a9f0_0 *param_1, struct o_1027a9f0_0 *param_2);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define SqMatrix3_float_math_routine_a(a0, a1) SqMatrix3_float_math_routine_a((struct o_102968b0_0 *)(uintptr_t)(a0), (struct o_102968b0_1 *)(uintptr_t)(a1))
+#define SqMatrix3_float_math_routine_a(a0, a1) SqMatrix3_float_math_routine_a((struct o_1027a9f0_0 *)(uintptr_t)(a0), (struct o_1027a9f0_0 *)(uintptr_t)(a1))
 #endif

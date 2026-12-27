@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "NT_logic_small_b_100dba60.h"
 
-void NT_logic_small_b(struct o_100dba60_0 *param_1, uint32_t param_2, uint32_t *out_eax)
+void NT_logic_small_b(struct o_1005e540_0 *param_1, uint32_t param_2, uintptr_t *out_eax)
 {
     param_1->f_a0 = param_2;
     *out_eax = 1;
@@ -10,4 +10,4 @@ void NT_logic_small_b(struct o_100dba60_0 *param_1, uint32_t param_2, uint32_t *
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define NT_logic_small_b(a0, a1, a2) NT_logic_small_b((struct o_100dba60_0 *)(uintptr_t)(a0), (a1), (a2))
+#define NT_logic_small_b(a0, a1, a2) NT_logic_small_b((struct o_1005e540_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2))

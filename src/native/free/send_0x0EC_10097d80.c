@@ -1,55 +1,56 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10097d80.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10097d80 */
+#define XI_TYPED
 #include "send_0x0EC_10097d80.h"
-#include "gcZoneSendQueSearch_100fc3c0.h"
 #include "menu_fulllog_fn_101cc4f0_101cc4f0.h"
 
-uint32_t send_0x0EC(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: gcZoneSendQueSearch */
+#ifdef XI_JUDGE32
+#include "gcZoneSendQueSearch_100fc3c0.h"
+#define gcZoneSendQueSearch(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, ...) ((uintptr_t)(uint32_t)(gcZoneSendQueSearch)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11)))
+#else
+extern uintptr_t gcZoneSendQueSearch(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
+#endif
+uint32_t send_0x0EC(void *self, uintptr_t arg1, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uintptr_t t1;
+    void *t2;
     uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
-    if ((XI_GLOBAL(uint8_t, 0x10487ef4u)) != 0u)
+    uintptr_t t4;
+    uintptr_t t5;
+    uintptr_t t6;
+    uintptr_t t7;
+    uintptr_t t8;
+    if (g_10487ef4 != 0u)
     {
-        eax = (in_eax & 0xffffff00u) | (XI_GLOBAL(uint8_t, 0x10487ef4u));
+        eax = (in_eax & 0xffffff00u) | g_10487ef4;
         edx = in_edx;
         goto L_10097dc5;
     }
-    XI_GLOBAL(uint32_t, 0x10487ef0u) = (uint32_t)(arg1);
-;
-    *out_ecx = (uint32_t)(uintptr_t)(self);
+    g_10487ef0 = arg1;
+    *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t1 = menu_fulllog_fn_101cc4f0();
-    t2 = (*out_ecx);
-    t3 = (*out_edx);
-    if (t1 == 0u)
+    t2 = ((void *)(*out_ecx));
+    t3 = (uint32_t)(*out_edx);
+    if (t1 == 0)
     {
         eax = t1;
         edx = t3;
         goto L_10097dc5;
     }
     eax = t1;
-    ecx = t2;
+    ecx = (uintptr_t)t2;
     edx = t3;
     *out_eax = eax;
-    *out_ecx = ecx;
+    *out_ecx = (uintptr_t)((void *)ecx);
     *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t4 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 0xecu, 0u, 0u, (*out_ecx), 0u, edx, edx, 0xecu, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t4 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0xecu, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, edx, edx, 0xecu, out_eax, out_ecx, out_edx, 0xecu, 0xecu, 0u);
     t5 = (*out_ecx);
     t6 = (*out_edx);
-    if (t4 == 0u)
+    if (t4 == 0)
     {
         eax = t4;
         edx = t6;
@@ -60,15 +61,16 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     edx = t6;
     *out_eax = eax;
     *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t7 = pnx_gcall_at(pnx_esp, 0x100fc4d0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(eax), 4u, 0u);
+    t7 = XI_CALL((uintptr_t)c_100fc4d0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)eax, (uintptr_t)4u, (uintptr_t)0u);
     t8 = (*out_edx);
-    XI_GLOBAL(uint8_t, 0x10487ef4u) = (uint8_t)(1u);
-;
+    g_10487ef4 = (uint8_t)1u;
     *out_edx = t8;
-    return (t7 & 0xffffff00u) | 1u;
-L_10097dc5: ;
+    return ((uint32_t)t7 & 0xffffff00u) | 1u;
+L_10097dc5:;
     *out_edx = edx;
-    return eax & 0xffffff00u;
-    return eax;
+    return (uint32_t)eax & 0xffffff00u;
+    return (uint32_t)eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define send_0x0EC(a0, a1, a2, a3, a4, a5, a6, a7) send_0x0EC((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))

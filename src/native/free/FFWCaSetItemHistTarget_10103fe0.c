@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "FFWCaSetItemHistTarget_10103fe0.h"
 
-void FFWCaSetItemHistTarget(struct o_10103fe0_0 *obj, uint32_t value)
+void FFWCaSetItemHistTarget(struct o_10103fc0_0 *obj, uint32_t value)
 {
     uint32_t cl;
     obj->f_2 = (uint16_t)((uint16_t)value);
@@ -13,4 +13,4 @@ void FFWCaSetItemHistTarget(struct o_10103fe0_0 *obj, uint32_t value)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FFWCaSetItemHistTarget(a0, a1) FFWCaSetItemHistTarget((struct o_10103fe0_0 *)(uintptr_t)(a0), (a1))
+#define FFWCaSetItemHistTarget(a0, a1) FFWCaSetItemHistTarget((struct o_10103fc0_0 *)(uintptr_t)(a0), (a1))

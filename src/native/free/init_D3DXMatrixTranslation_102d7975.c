@@ -1,29 +1,36 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102d7975.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102d7975 */
+#define XI_TYPED
 #include "init_D3DXMatrixTranslation_102d7975.h"
-#include "D3DXCpuOptimizations_102e7670.h"
 
-void init_D3DXMatrixTranslation(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, float arg_0x8, float arg_0xc, float arg_0x10, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: D3DXCpuOptimizations */
+#ifdef XI_JUDGE32
+#include "D3DXCpuOptimizations_102e7670.h"
+#define D3DXCpuOptimizations(a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, a11, a12, a13, ...) ((uintptr_t)(uint32_t)(D3DXCpuOptimizations)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13)))
+#else
+extern uintptr_t D3DXCpuOptimizations(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
+#endif
+void init_D3DXMatrixTranslation(void *self, uint32_t arg1, uint32_t in_edx, float arg_0x8, float arg_0xc, float arg_0x10, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-double d4;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    double d4;
     double d5;
     double d6;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-    *out_ecx = (uint32_t)(uintptr_t)(self);
+    *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t1 = D3DXCpuOptimizations(1u, 0u, 0u, 0u, (*out_edx), 0u, 0u, (pnx_esp - 0x8u), 1u, &pnx_callee_eax, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
-    t2 = (*out_ecx);
-    t3 = (*out_edx);
-    d4 = (double)(float)(double)arg_0x10;
-    d5 = (double)(float)(double)arg_0xc;
-    d6 = (double)(float)(double)arg_0x8;
-    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x103cc478u))), 0x10u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(t2), (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(cow_f2bits(d6)), (uint32_t)(uintptr_t)(cow_f2bits(d5)), (uint32_t)(uintptr_t)(cow_f2bits(d4)));
+    t1 = ((uint32_t)D3DXCpuOptimizations(1u, 0u, 0u, 0u, (uint32_t)(*out_edx), 0u, 0u, 1u, &pnx_callee_eax, &pnx_callee_ebx, out_ecx, out_edx, &pnx_callee_esi, 1u));
+    t2 = (uint32_t)(*out_ecx);
+    t3 = (uint32_t)(*out_edx);
+    d4 = (double)((float)((double)arg_0x10));
+    d5 = (double)((float)((double)arg_0xc));
+    d6 = (double)((float)((double)arg_0x8));
+    XI_CALL((uintptr_t)g_103cc478, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 5u, (uintptr_t)t2, (uintptr_t)arg1, (uintptr_t)((uint32_t)((uint32_t)cow_f2bits(d6))), (uintptr_t)((uint32_t)((uint32_t)cow_f2bits(d5))), (uintptr_t)((uint32_t)((uint32_t)cow_f2bits(d4))));
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define init_D3DXMatrixTranslation(a0, a1, a2, a3, a4, a5, a6, a7, a8) init_D3DXMatrixTranslation((void *)(uintptr_t)(a0), (a1), (a2), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))

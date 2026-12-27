@@ -1,16 +1,20 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100db790.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100db790 */
+#define XI_TYPED
 #include "NetCellFont_GetRecordDwordFwd_100db790.h"
+
+/* not converted yet: NetCellFont_GetRecordDword */
+#ifdef XI_JUDGE32
 #include "NetCellFont_GetRecordDword_100efca0.h"
-
-void NetCellFont_GetRecordDwordFwd(uint32_t param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
+#define NetCellFont_GetRecordDword(a0, a1) (NetCellFont_GetRecordDword)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1))
+#else
+extern void NetCellFont_GetRecordDword(uintptr_t, uintptr_t *);
+#endif
+void NetCellFont_GetRecordDwordFwd(uintptr_t param_1, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
+    uintptr_t pnx_callee_eax = 0u;
     (NetCellFont_GetRecordDword(in_eax, &pnx_callee_eax), 0u);
-      return;
-/* COW_LIFTED END */
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define NetCellFont_GetRecordDwordFwd(a0, a1, a2, a3) NetCellFont_GetRecordDwordFwd((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

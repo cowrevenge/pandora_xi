@@ -1,36 +1,35 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101a0bb0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101a0bb0 */
+#define XI_TYPED
 #include "FsErrorQueueSubA_deleting_dtor_inner_step_101a0bb0.h"
 
-void FsErrorQueueSubA_deleting_dtor_inner_step(unsigned char *self, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_eax)
+void FsErrorQueueSubA_deleting_dtor_inner_step(struct o_101a0bb0_0 *self, uint32_t in_eax, uintptr_t *out_eax)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    t1 = xi_ld32(self + (4));
-    xi_st32(self + (0), (uint32_t)(0x10337208u));
-    if (t1 == 0u)
+    uintptr_t eax;
+    struct o_101a08c0_v0 *ecx;
+    struct o_101a08c0_v0 *t1;
+    struct o_101a08c0_v7 *t2;
+    uintptr_t t3;
+    t1 = self->f_4;
+    self->f_0 = (uintptr_t)c_10337208;
+    if (t1 == 0)
     {
         eax = in_eax;
     }
     else
     {
         ecx = t1;
-        *out_eax = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
-        t2 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t3 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (0))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 3u);
+        *out_eax = (uintptr_t)ecx->a_0[0].f_0;
+        t2 = ecx->a_0[0].f_0;
+        t3 = XI_CALL((uintptr_t)t2->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)3u);
         eax = t3;
     }
-    if (xi_ld32(self + (28)) != 0u)
+    if (self->f_1c != 0)
     {
-        ecx = xi_ld32(self + (28));
-        pnx_esp = pnx_sp0_src - 0x4u;
-        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ecx) + (0))) + (0))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 1u);
+        ecx = self->f_1c;
+        XI_CALL((uintptr_t)ecx->a_0[0].f_0->f_0, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
     }
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsErrorQueueSubA_deleting_dtor_inner_step(a0, a1, a2, a3) FsErrorQueueSubA_deleting_dtor_inner_step((struct o_101a0bb0_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3))

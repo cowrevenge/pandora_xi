@@ -1,22 +1,21 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100964d0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100964d0 */
+#define XI_TYPED
 #include "battle_bit_math_small_100964d0.h"
 
-uint32_t battle_bit_math_small(uint32_t index, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx)
+uint32_t battle_bit_math_small(uint32_t index, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-const uint32_t target = xi_ld32(XI_PTR(unsigned char *, 0x1032d62cu + index * 4u));
-
-    if (target != 0u && (int32_t)index < 11)
+    uint32_t target = g_1032d62c[(int32_t)index];
+    if ((target != 0u) && (((int32_t)index) < 11))
     {
         *out_eax = target;
         *out_ecx = index;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 0u);
-        return (*out_eax);
+        XI_CALL((uintptr_t)target, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
+        return (uint32_t)(*out_eax);
     }
-
     *out_eax = 0u;
     return 0u;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define battle_bit_math_small(a0, a1, a2, a3) battle_bit_math_small((a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

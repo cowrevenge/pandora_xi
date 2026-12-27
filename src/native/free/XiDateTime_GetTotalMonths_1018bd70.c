@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "XiDateTime_GetTotalMonths_1018bd70.h"
 
-uint32_t XiDateTime_GetTotalMonths(uint32_t *self, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t XiDateTime_GetTotalMonths(uint32_t *self, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     uint32_t v = *self;
     int64_t p = ((int64_t)((int32_t)0x1B9DE7AFu)) * ((int64_t)((int32_t)v));
@@ -26,4 +26,4 @@ uint32_t XiDateTime_GetTotalMonths(uint32_t *self, uint32_t *out_ecx, uint32_t *
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiDateTime_GetTotalMonths(a0, a1, a2) XiDateTime_GetTotalMonths((uint32_t *)(uintptr_t)(a0), (a1), (a2))
+#define XiDateTime_GetTotalMonths(a0, a1, a2) XiDateTime_GetTotalMonths((uint32_t *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

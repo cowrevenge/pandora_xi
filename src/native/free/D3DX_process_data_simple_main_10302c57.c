@@ -1,67 +1,66 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10302c57.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10302c57 */
+#define XI_TYPED
 #include "D3DX_process_data_simple_main_10302c57.h"
 
-void D3DX_process_data_simple_main(uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_edx)
+void D3DX_process_data_simple_main(uint32_t in_edx, uintptr_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ebx;
-    uint32_t edi;
+    uintptr_t eax;
+    uint32_t *ebx;
+    uintptr_t edi;
     uint32_t edx;
-    uint32_t esi;
-    uint32_t t1;
-    uint32_t t2;
+    uintptr_t esi;
+    struct o_10009710_1 *t1;
+    uintptr_t t2;
     uint32_t t3;
     uint32_t t4;
-    uint32_t t5;
+    struct o_10019030_0 *t5;
     uint32_t t6;
-    if (xi_ld8(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (384))) + (48)) != 0u)
+    if (((struct o_10302c57_2 *)arg_0x4)->f_180->f_30 != 0u)
     {
         edx = in_edx;
-        esi = xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (384));
-        edi = arg_0x4;
+        esi = (uintptr_t)((struct o_10302c57_2 *)arg_0x4)->f_180;
+        edi = (uintptr_t)((struct o_10302c57_2 *)arg_0x4);
         goto L_10302c83;
     }
-    esi = xi_ld32(XI_PTR(unsigned char *, arg_0x4) + (384));
-    edi = arg_0x4;
-    *out_eax = xi_ld32(XI_PTR(unsigned char *, edi) + (388));
+    esi = (uintptr_t)((struct o_10302c57_2 *)arg_0x4)->f_180;
+    edi = (uintptr_t)((struct o_10302c57_2 *)arg_0x4);
+    *out_eax = (uintptr_t)((struct o_10302c57_2 *)edi)->f_184;
     *out_edx = in_edx;
-    t1 = xi_ld32(XI_PTR(unsigned char *, edi) + (388));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (12))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(esi + 8u));
-    t3 = (*out_edx);
-    if (t2 == 0u)
+    t1 = ((struct o_10302c57_2 *)edi)->f_184;
+    t2 = XI_CALL((uintptr_t)t1->f_c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(&((struct o_10302c57_v10 *)esi)->p_8));
+    t3 = (uint32_t)(*out_edx);
+    if (t2 == 0)
     {
         eax = t2;
         edx = t3;
         goto L_10302cbb;
     }
     edx = t3;
-    xi_st8(XI_PTR(unsigned char *, esi) + (48), (uint8_t)(1u));
-L_10302c83: ;
-    t4 = xi_ld32(XI_PTR(unsigned char *, edi) + (276));
-    t5 = xi_ld32(XI_PTR(unsigned char *, edi) + (392));
-    arg_0x4 = (uint32_t)(t4);
+    ((struct o_10302c57_v10 *)esi)->f_30 = (uint8_t)1u;
+L_10302c83:;
+    t4 = ((struct o_10302c57_v15 *)edi)->f_114;
+    t5 = ((struct o_10302c57_v15 *)edi)->f_188;
+    arg_0x4 = t4;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x14u;
-    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t5) + (4))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t5));
-    t6 = (*out_edx);
-    if (xi_ld32(XI_PTR(unsigned char *, esi) + (52)) < arg_0x4)
+    XI_CALL((uintptr_t)t5->f_4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t5);
+    t6 = (uint32_t)(*out_edx);
+    if (((struct o_10302c57_v22 *)esi)->f_34 < ((uint32_t)arg_0x4))
     {
-        eax = arg_0x4;
+        eax = (uint32_t)arg_0x4;
         edx = t6;
     }
     else
     {
-        eax = arg_0x4;
+        eax = (uint32_t)arg_0x4;
         edx = t6;
-        ebx = esi + 0x34u;
-        xi_st8(XI_PTR(unsigned char *, esi) + (48), (uint8_t)(0u));
-        xi_st32(XI_PTR(unsigned char *, ebx) + (0), (uint32_t)(0u));
+        ebx = &((struct o_10302c57_v22 *)esi)->f_34;
+        ((struct o_10302c57_v22 *)esi)->f_30 = (uint8_t)0u;
+        *ebx = 0u;
     }
-L_10302cbb: ;
+L_10302cbb:;
     *out_edx = edx;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define D3DX_process_data_simple_main(a0, a1, a2, a3, a4) D3DX_process_data_simple_main((a0), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

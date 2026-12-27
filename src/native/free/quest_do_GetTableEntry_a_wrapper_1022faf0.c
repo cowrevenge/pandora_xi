@@ -1,20 +1,16 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1022faf0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1022faf0 */
+#define XI_TYPED
 #include "quest_do_GetTableEntry_a_wrapper_1022faf0.h"
 #include "quest_do_GetTableEntry_a_1022f850.h"
 
-void quest_do_GetTableEntry_a_wrapper(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void quest_do_GetTableEntry_a_wrapper(uint32_t param_1, struct o_101170f0_0 *param_2, uint32_t param_3, uintptr_t param_4, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-*out_eax = param_4;
-*out_ecx = param_3;
-*out_edx = param_2;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    (quest_do_GetTableEntry_a(param_2, param_3, param_4, (*out_edx), (pnx_esp - 0x10u), out_eax, out_edx), (*out_eax));
-      return;
-/* COW_LIFTED END */
+    *out_eax = param_4;
+    *out_ecx = param_3;
+    *out_edx = (uintptr_t)param_2;
+    (quest_do_GetTableEntry_a((struct o_1022f5c0_1 *)param_2, param_3, param_4, (*out_edx), out_eax, out_edx), (*out_eax));
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define quest_do_GetTableEntry_a_wrapper(a0, a1, a2, a3, a4, a5, a6, a7) quest_do_GetTableEntry_a_wrapper((a0), (struct o_101170f0_0 *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))

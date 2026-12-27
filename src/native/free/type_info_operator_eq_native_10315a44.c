@@ -1,35 +1,48 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10315a44.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10315a44 */
+#define XI_TYPED
 #include "type_info_operator_eq_native_10315a44.h"
-#include "fn_10320960_10320960.h"
 
-uint32_t type_info_operator_eq_native(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t in_cf, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
+/* not converted yet: fn_10320960 */
+#ifdef XI_JUDGE32
+#include "fn_10320960_10320960.h"
+#define fn_10320960(a0, a1, a2, a3, a4, a5, a6, a7) ((uintptr_t)(uint32_t)(fn_10320960)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
+#else
+extern uintptr_t fn_10320960(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+#endif
+uint32_t type_info_operator_eq_native(uint32_t pnx_entry, uintptr_t self, uint32_t arg1, uintptr_t in_cf, uint32_t in_eax, uint32_t in_edi, uintptr_t *in_edx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-uint32_t eax;
+    uint32_t l_4;
+    uint32_t eax;
     uint32_t edi;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-    ;
     switch (pnx_entry)
     {
-    case 0x10315a55u: eax = in_eax; edx = (*out_edx); edi = in_edi; self = XI_CAST(unsigned char *, xi_ld32(pnx_sp0 + (-4)) - 0x9u); goto E_10315a55;
-    default: break;
+        case 1:
+            eax = in_eax;
+            edx = (uint32_t)(*out_edx);
+            edi = in_edi;
+            self = l_4 - 0x9u;
+            goto E_10315a55;
+        default:
+            break;
     }
-E_10315a44:
-    *out_edx = in_edx;
-
-    t1 = (uint32_t)(uintptr_t)(fn_10320960(0u, arg1 + 9u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 9u), in_cf, arg1 + 9u, (*out_ecx), arg1 + 9u, (uint32_t *)(uintptr_t)(out_edx)));
-    t2 = (*out_edx);
+E_10315a44:;
+    *out_edx = (uintptr_t)in_edx;
+    t1 = ((uint32_t)fn_10320960(0x0u, arg1 + 9u, self + 9u, in_cf, arg1 + 9u, (*out_ecx), arg1 + 9u, out_edx));
+    t2 = (uint32_t)(*out_edx);
     t3 = in_edi;
     eax = t1;
     edx = t2;
     edi = t3;
-E_10315a55:
+E_10315a55:;
     *out_edi = edi;
     *out_edx = edx;
-    return -(eax != 0u) + 1u;
+    return (-(eax != 0u)) + 1u;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define type_info_operator_eq_native(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) type_info_operator_eq_native(((a0) == 0x10315a55u ? 1u : 0u), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))

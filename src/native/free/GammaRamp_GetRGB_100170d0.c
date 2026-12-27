@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "GammaRamp_GetRGB_100170d0.h"
 
-void GammaRamp_GetRGB(struct o_100170d0_0 *param_1, uint32_t *param_2, uint32_t *param_3, uint32_t *param_4)
+void GammaRamp_GetRGB(struct o_100170a0_0 *param_1, uint32_t *param_2, uint32_t *param_3, uint32_t *param_4)
 {
     *param_2 = param_1->f_604;
     *param_3 = param_1->f_608;
@@ -11,4 +11,4 @@ void GammaRamp_GetRGB(struct o_100170d0_0 *param_1, uint32_t *param_2, uint32_t 
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define GammaRamp_GetRGB(a0, a1, a2, a3) GammaRamp_GetRGB((struct o_100170d0_0 *)(uintptr_t)(a0), (a1), (a2), (a3))
+#define GammaRamp_GetRGB(a0, a1, a2, a3) GammaRamp_GetRGB((struct o_100170a0_0 *)(uintptr_t)(a0), (a1), (a2), (a3))

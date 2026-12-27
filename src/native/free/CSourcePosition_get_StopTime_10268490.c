@@ -1,34 +1,37 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10268490.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10268490 */
+#define XI_TYPED
 #include "CSourcePosition_get_StopTime_10268490.h"
 
-uint32_t CSourcePosition_get_StopTime(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t CSourcePosition_get_StopTime(void *self, struct o_10268490_1 *arg1, double *arg2, uint32_t in_eax, uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-double d5;
+    double d5;
     uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
+    uintptr_t t2;
+    uintptr_t t3;
     uint32_t t4;
     uint32_t t6;
-    if (arg2 != 0u) goto L_102684a2;
+    if (arg2 != 0)
+    {
+        goto L_102684a2;
+    }
     return 0x80004003u;
-L_102684a2: ;
-    t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (56));
+L_102684a2:;
+    t1 = arg1->f_38;
     *out_eax = in_eax;
-    *out_ecx = (uint32_t)(uintptr_t)(self);
+    *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x1032918cu)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t1));   /* kernel32.dll!EnterCriticalSection */
+    t2 = XI_CALL((uintptr_t)g_1032918c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t1);
     t3 = (*out_ecx);
-    t4 = (*out_edx);
-    d5 = xi_fr(pnx_fcw, (double)(int64_t)(int64_t)xi_ld64(XI_PTR(unsigned char *, arg1) + (40)) * (XI_GLOBAL(double, 0x10340ac8u)));
-    xi_stf64(XI_PTR(unsigned char *, arg2) + (0), (double)(d5));
+    t4 = (uint32_t)(*out_edx);
+    d5 = xi_fr(pnx_fcw, ((double)((int64_t)((int64_t)arg1->f_28))) * g_10340ac8);
+    *arg2 = (double)d5;
     *out_edx = t4;
-    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329188u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(t1));   /* kernel32.dll!LeaveCriticalSection */
-    t6 = (*out_edx);
+    XI_CALL((uintptr_t)g_10329188, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t1);
+    t6 = (uint32_t)(*out_edx);
     *out_edx = t6;
     return 0u;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CSourcePosition_get_StopTime(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) CSourcePosition_get_StopTime((void *)(uintptr_t)(a0), (struct o_10268490_1 *)(uintptr_t)(a1), (double *)(uintptr_t)(a2), (a3), (a4), (a6), (a7), (a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11))

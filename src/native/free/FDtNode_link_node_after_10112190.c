@@ -1,24 +1,24 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10112190.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10112190 */
+#define XI_TYPED
 #include "FDtNode_link_node_after_10112190.h"
 
-void FDtNode_link_node_after(uint32_t param_1, uint32_t param_2, uint32_t *out_eax)
+void FDtNode_link_node_after(struct o_1010ba90_0 *param_1, struct o_1010ba90_1 *param_2, uintptr_t *out_eax)
 {
-*out_eax = param_2;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    iVar1 = xi_ld32(XI_PTR(unsigned char *, param_2) + (4));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (8), (uint32_t)(param_2));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (4), (uint32_t)(iVar1));
-      if (iVar1 != 0) {
-        xi_st32(XI_PTR(unsigned char *, iVar1) + (8), (uint32_t)(param_1));
-      }
-      if (xi_ld32(XI_PTR(unsigned char *, param_1) + (8)) != 0) {
-        xi_st32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, param_1) + (8))) + (4), (uint32_t)(param_1));
-      }
-      return;
-/* COW_LIFTED END */
+    *out_eax = (uintptr_t)param_2;
+    struct o_1010ba90_v2 *iVar1;
+    iVar1 = param_2->f_4;
+    param_1->f_8 = (struct o_10109e50_v18 *)param_2;
+    param_1->f_4 = (uintptr_t)iVar1;
+    if (iVar1 != 0)
+    {
+        iVar1->f_8 = (uintptr_t)param_1;
+    }
+    if (param_1->f_8 != 0)
+    {
+        param_1->f_8->f_4 = (uintptr_t)param_1;
+    }
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FDtNode_link_node_after(a0, a1, a2) FDtNode_link_node_after((struct o_1010ba90_0 *)(uintptr_t)(a0), (struct o_1010ba90_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

@@ -1,35 +1,43 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101444b0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101444b0 */
+#define XI_TYPED
 #include "YkWndListItem_DrawColor_inner_step_a_shared_step_101444b0.h"
-#include "YkWndListItem_do_GetItemDataMenber_10141ed0.h"
 #include "menu_mp_fn_10141c20_10141c20.h"
 
-void YkWndListItem_DrawColor_inner_step_a_shared_step(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+/* not converted yet: YkWndListItem_do_GetItemDataMenber */
+#ifdef XI_JUDGE32
+#include "YkWndListItem_do_GetItemDataMenber_10141ed0.h"
+#define YkWndListItem_do_GetItemDataMenber(a0, a1, a2, a3, a4, a5, a7) ((uintptr_t)(uint32_t)(YkWndListItem_do_GetItemDataMenber)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7)))
+#else
+extern uintptr_t YkWndListItem_do_GetItemDataMenber(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t);
+#endif
+void YkWndListItem_DrawColor_inner_step_a_shared_step(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-*out_edi = 0u;
-*out_esi = 0u;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
+    *out_edi = 0u;
+    *out_esi = 0u;
     uint16_t uVar1;
-    int iVar2;
-    int iVar3;
-    int iVar4;
+    uint32_t iVar2;
+    uintptr_t iVar3;
+    uint32_t iVar4;
     iVar4 = 0;
-      iVar3 = 0;
-      do {
+    iVar3 = 0;
+    do
+    {
         uVar1 = menu_mp_fn_10141c20(iVar3, (*out_eax), out_eax);
-        if ((uVar1 == 0) || (uVar1 == 0xffff)) {
-          iVar2 = 0;
+        if ((uVar1 == 0) || (uVar1 == 0xffff))
+        {
+            iVar2 = 0;
         }
-        else {
-          iVar2 = YkWndListItem_do_GetItemDataMenber(uVar1 + 0x7400, (*out_eax), 0u, 0u, 0u, (*out_edx), (pnx_esp - 0x8u), out_edx);
+        else
+        {
+            iVar2 = ((uint32_t)YkWndListItem_do_GetItemDataMenber(uVar1 + 0x7400, (*out_eax), 0u, 0u, 0u, *out_edx, (uintptr_t)out_edx));
         }
         iVar4 = iVar4 + iVar2;
-        iVar3 = iVar3 + 1;
-      } while (iVar3 < 0xc);
-      *out_eax = (uint32_t)(iVar4); return;
-/* COW_LIFTED END */
+        iVar3 = (uint32_t)iVar3 + 1;
+    }
+    while ((uint32_t)iVar3 < 0xc);
+    *out_eax = iVar4;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndListItem_DrawColor_inner_step_a_shared_step(a0, a1, a2, a3, a4, a5) YkWndListItem_DrawColor_inner_step_a_shared_step((uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

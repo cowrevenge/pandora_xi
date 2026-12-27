@@ -1,11 +1,10 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102d8860.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102d8860 */
+#define XI_TYPED
 #include "D3DXMatrixOrthoOffCenterRH_102d8860.h"
 
-void D3DXMatrixOrthoOffCenterRH(uint32_t pnx_sp0_src, uint32_t arg_0x4, float arg_0x8, float arg_0xc, float arg_0x10, float arg_0x14, float arg_0x18, float arg_0x1c, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+void D3DXMatrixOrthoOffCenterRH(uintptr_t arg_0x4, float arg_0x8, float arg_0xc, float arg_0x10, float arg_0x14, float arg_0x18, float arg_0x1c, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-double d1;
+    double d1;
     double d10;
     double d2;
     double d4;
@@ -14,33 +13,36 @@ double d1;
     double d7;
     double d8;
     double d9;
-    uint32_t t3;
-    d1 = (double)(float)xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) / xi_fr(pnx_fcw, (double)arg_0x14 - (double)arg_0x10));
-    d2 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) / xi_fr(pnx_fcw, (double)arg_0xc - (double)arg_0x8));
-    t3 = arg_0x4;
-    d4 = xi_fr(pnx_fcw, d2 * (double)(XI_GLOBAL(float, 0x10329990u)));
-    d5 = (double)(XI_GLOBAL(float, 0x10329990u));
-    d6 = (double)(XI_GLOBAL(float, 0x1032961cu));
-    xi_stf32(XI_PTR(unsigned char *, t3) + (0), (float)((float)d4));
-    xi_stf32(XI_PTR(unsigned char *, t3) + (4), (float)((float)0.0));
-    xi_stf32(XI_PTR(unsigned char *, t3) + (8), (float)((float)0.0));
-    xi_stf32(XI_PTR(unsigned char *, t3) + (12), (float)((float)0.0));
-    xi_stf32(XI_PTR(unsigned char *, t3) + (16), (float)((float)0.0));
-    xi_stf32(XI_PTR(unsigned char *, t3) + (20), (float)((float)xi_fr(pnx_fcw, d1 * d5)));
-    xi_stf32(XI_PTR(unsigned char *, t3) + (24), (float)((float)0.0));
-    xi_stf32(XI_PTR(unsigned char *, t3) + (28), (float)((float)0.0));
-    xi_stf32(XI_PTR(unsigned char *, t3) + (32), (float)((float)0.0));
-    xi_stf32(XI_PTR(unsigned char *, t3) + (36), (float)((float)0.0));
-    d7 = xi_fr(pnx_fcw, d6 / xi_fr(pnx_fcw, (double)arg_0x18 - (double)arg_0x1c));
+    struct o_10028170_0 *t3;
+    d1 = (double)((float)xi_fr(pnx_fcw, ((double)g_1032961c) / xi_fr(pnx_fcw, ((double)arg_0x14) - ((double)arg_0x10))));
+    d2 = xi_fr(pnx_fcw, ((double)g_1032961c) / xi_fr(pnx_fcw, ((double)arg_0xc) - ((double)arg_0x8)));
+    t3 = ((struct o_10028170_0 *)arg_0x4);
+    d4 = xi_fr(pnx_fcw, d2 * ((double)g_10329990));
+    d5 = (double)g_10329990;
+    d6 = (double)g_1032961c;
+    t3->f_0 = (float)((float)d4);
+    t3->f_4 = (float)((float)0.0);
+    t3->f_8 = (float)((float)0.0);
+    t3->f_c = (float)((float)0.0);
+    t3->f_10 = (float)((float)0.0);
+    t3->f_14 = (float)((float)xi_fr(pnx_fcw, d1 * d5));
+    t3->f_18 = (float)((float)0.0);
+    t3->f_1c = (float)((float)0.0);
+    t3->f_20 = (float)((float)0.0);
+    t3->f_24 = (float)((float)0.0);
+    d7 = xi_fr(pnx_fcw, d6 / xi_fr(pnx_fcw, ((double)arg_0x18) - ((double)arg_0x1c)));
     arg_0x4 = (float)((float)d7);
-    xi_stf32(XI_PTR(unsigned char *, t3) + (40), (float)((float)d7));
-    xi_stf32(XI_PTR(unsigned char *, t3) + (44), (float)((float)0.0));
-    d8 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)arg_0x8 + (double)arg_0xc) * d2);
-    xi_stf32(XI_PTR(unsigned char *, t3) + (48), (float)((float)-d8));
-    d9 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)arg_0x10 + (double)arg_0x14) * d1);
-    xi_stf32(XI_PTR(unsigned char *, t3) + (52), (float)((float)-d9));
-    d10 = xi_fr(pnx_fcw, (double)arg_0x4 * (double)arg_0x18);
-    xi_stf32(XI_PTR(unsigned char *, t3) + (56), (float)((float)d10));
-    xi_stf32(XI_PTR(unsigned char *, t3) + (60), (float)((float)1.0));
+    t3->f_28 = (float)((float)d7);
+    t3->f_2c = (float)((float)0.0);
+    d8 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg_0x8) + ((double)arg_0xc)) * d2);
+    t3->f_30 = (float)((float)(-d8));
+    d9 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg_0x10) + ((double)arg_0x14)) * d1);
+    t3->f_34 = (float)((float)(-d9));
+    d10 = xi_fr(pnx_fcw, ((double)((uint32_t)arg_0x4)) * ((double)arg_0x18));
+    t3->f_38 = (float)((float)d10);
+    t3->f_3c = (float)((float)1.0);
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define D3DXMatrixOrthoOffCenterRH(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) D3DXMatrixOrthoOffCenterRH((uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (a6), (a7), (a8), (a9), (a10))

@@ -3,10 +3,10 @@
 #include "FsPhraseConstructor_do_clearCompletionBuffer_101abe90.h"
 #include "FsPhraseConstructor_clearCompletionBuffer_101acf90.h"
 
-void FsPhraseConstructor_do_clearCompletionBuffer(struct o_101abe90_0 *param_1, uint32_t in_eax, uint32_t *out_ebx, struct o_101acf90_0 **out_ecx, void *out_edx, struct o_101acf90_0 **out_esi)
+void FsPhraseConstructor_do_clearCompletionBuffer(struct o_101abe90_0 *param_1, uint32_t in_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_callee_eax = 0u;
-    *out_esi = *out_ecx;
+    uintptr_t pnx_callee_eax = 0u;
+    *out_esi = (uintptr_t)((struct o_101abe90_3 *)(*out_ecx));
     *out_ebx = 0u;
     uint32_t iVar1;
     iVar1 = param_1->f_a4;
@@ -25,7 +25,7 @@ void FsPhraseConstructor_do_clearCompletionBuffer(struct o_101abe90_0 *param_1, 
     {
         param_1->f_a4 = (uint32_t)(iVar1 + (-1));
     }
-    (FsPhraseConstructor_clearCompletionBuffer(*out_ecx, &pnx_callee_eax), pnx_callee_eax);
+    (FsPhraseConstructor_clearCompletionBuffer((struct o_101acf90_0 *)((struct o_101abe90_3 *)(*out_ecx)), &pnx_callee_eax), (uint32_t)pnx_callee_eax);
     param_1->f_0 = (uint8_t)0;
     param_1->f_1 = (uint8_t)0;
     param_1->f_2 = (uint8_t)0;
@@ -38,4 +38,4 @@ void FsPhraseConstructor_do_clearCompletionBuffer(struct o_101abe90_0 *param_1, 
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsPhraseConstructor_do_clearCompletionBuffer(a0, a1, a2, a3, a4, a5) FsPhraseConstructor_do_clearCompletionBuffer((struct o_101abe90_0 *)(uintptr_t)(a0), (a1), (a2), (struct o_101acf90_0 **)(uintptr_t)(a3), (void *)(uintptr_t)(a4), (struct o_101acf90_0 **)(uintptr_t)(a5))
+#define FsPhraseConstructor_do_clearCompletionBuffer(a0, a1, a2, a3, a4, a5) FsPhraseConstructor_do_clearCompletionBuffer((struct o_101abe90_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

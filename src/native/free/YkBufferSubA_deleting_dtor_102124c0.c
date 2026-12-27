@@ -1,52 +1,48 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102124c0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102124c0 */
+#define XI_TYPED
 #include "YkBufferSubA_deleting_dtor_102124c0.h"
 #include "YkBuffer_dtor_10211e80.h"
 #include "operator_delete_10311bf0.h"
 
-uint32_t YkBufferSubA_deleting_dtor(unsigned char *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uintptr_t YkBufferSubA_deleting_dtor(struct o_102124c0_0 *self, uint32_t arg1, uint32_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
     uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
+    struct o_10009710_1 **t1;
+    struct o_10009710_1 *t2;
+    uintptr_t t3;
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
     uint32_t t7;
     uint32_t t8;
-    t1 = xi_ld32(self + (36));
-    xi_st32(self + (0), (uint32_t)(0x1033bcbcu));
-    if (t1 == 0u)
+    t1 = self->f_24;
+    self->f_0 = (uintptr_t)c_1033bcbc;
+    if (t1 == 0)
     {
         eax = in_eax;
         edx = in_edx;
     }
     else
     {
-        ecx = t1;
-        *out_eax = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
+        ecx = (uintptr_t)t1;
+        *out_eax = (uintptr_t)(*((struct o_10009710_1 **)ecx));
         *out_edx = in_edx;
-        t2 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t3 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (12))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 1u);
-        t4 = (*out_edx);
-        xi_st32(self + (36), (uint32_t)(0u));
+        t2 = *((struct o_10009710_1 **)ecx);
+        t3 = XI_CALL((uintptr_t)t2->f_c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_10009710_1 **)ecx), (uintptr_t)1u);
+        t4 = (uint32_t)(*out_edx);
+        self->f_24 = 0;
         eax = t3;
         edx = t4;
     }
-    xi_st32(self + (0), (uint32_t)(0x1033bcc8u));
+    self->f_0 = (uintptr_t)c_1033bcc8;
     *out_eax = eax;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    t5 = (uint32_t)(uintptr_t)((YkBuffer_dtor((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u), eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
-    t6 = (*out_ecx);
-    t7 = (*out_edx);
+    t5 = (uint32_t)((uint32_t)(YkBuffer_dtor((struct o_10068300_0 *)(&self->f_4), eax, out_ecx, out_edx, &pnx_callee_esi), 0u));
+    t6 = (uint32_t)(*out_ecx);
+    t7 = (uint32_t)(*out_edx);
     if (!(arg1 & 1u))
     {
         edx = t7;
@@ -57,12 +53,14 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         ecx = t6;
         edx = t7;
         *out_edx = edx;
-        pnx_esp = pnx_sp0_src - 0x4u;
-        operator_delete((uint32_t)(uintptr_t)(self), (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_ecx));
-        t8 = (*out_edx);
+        operator_delete((uintptr_t)self, out_eax, out_ecx);
+        t8 = (uint32_t)(*out_edx);
         edx = t8;
     }
     *out_edx = edx;
-    return (uint32_t)(uintptr_t)(self);
+    return (uintptr_t)self;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkBufferSubA_deleting_dtor(a0, a1, a2, a3, a4, a5, a6, a7) ((uint32_t)(uintptr_t)YkBufferSubA_deleting_dtor((struct o_102124c0_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7)))

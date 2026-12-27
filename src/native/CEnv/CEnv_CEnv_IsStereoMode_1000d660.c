@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CEnv_CEnv_IsStereoMode_1000d660.h"
 
-uint32_t CEnv_CEnv_IsStereoMode(struct x_CEnv *self)
+uintptr_t CEnv_CEnv_IsStereoMode(struct o_1000d660_0 *self)
 {
     uint32_t eax = 0u;
     eax = self->f_18;
@@ -13,4 +13,4 @@ uint32_t CEnv_CEnv_IsStereoMode(struct x_CEnv *self)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CEnv_CEnv_IsStereoMode(a0) CEnv_CEnv_IsStereoMode((struct x_CEnv *)(uintptr_t)(a0))
+#define CEnv_CEnv_IsStereoMode(a0) ((uint32_t)(uintptr_t)CEnv_CEnv_IsStereoMode((struct o_1000d660_0 *)(uintptr_t)(a0)))

@@ -1,17 +1,20 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101eff10.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101eff10 */
+#define XI_TYPED
 #include "YkWndItemSort_OnInitialUpdatePrimitive_101eff10.h"
 
-void YkWndItemSort_OnInitialUpdatePrimitive(unsigned char *self, uint32_t ch)
+void YkWndItemSort_OnInitialUpdatePrimitive(struct o_101eff10_0 *self, uint32_t ch)
 {
-    uint32_t addr = 0u;
-addr = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u));
+    uintptr_t addr = 0u;
+    addr = (uintptr_t)(&self->p_4);
     for (uint32_t i = 0u; i < 6u; ++i)
     {
-        if ((uint8_t)xi_ld8(XI_PTR(unsigned char *, addr) + (0)) == (uint8_t)ch)
+        if (((uint8_t)(*((uint8_t *)addr))) == ((uint8_t)ch))
         {
-            xi_st8(XI_PTR(unsigned char *, addr) + (0), (uint8_t)(0u));
+            *((uint8_t *)addr) = (uint8_t)0u;
         }
-        addr += 0xcu;
+        addr = (uint32_t)addr + (0xcu);
     }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndItemSort_OnInitialUpdatePrimitive(a0, a1) YkWndItemSort_OnInitialUpdatePrimitive((struct o_101eff10_0 *)(uintptr_t)(a0), (a1))

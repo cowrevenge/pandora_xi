@@ -1,33 +1,41 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100ec4a0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100ec4a0 */
+#define XI_TYPED
 #include "item_copy_block_routine_100ec4a0.h"
 
-uint32_t item_copy_block_routine(uint32_t arg1, uint32_t arg3, uint32_t in_df, uint32_t *out_edx)
+uint32_t item_copy_block_routine(struct o_100ec4a0_0 *arg1, uintptr_t arg3, uint32_t in_df, uintptr_t *out_edx)
 {
-uint32_t ecx;
-    uint32_t edi;
-    uint32_t esi;
+    uint32_t ecx;
+    uintptr_t edi;
+    uintptr_t esi;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
-
-    t1 = xi_ld32(XI_PTR(unsigned char *, arg3) + (4));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (104593), (uint32_t)(t1));
-    t2 = xi_ld32(XI_PTR(unsigned char *, arg3) + (8));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (104597), (uint32_t)(t2));
-    t3 = xi_ld32(XI_PTR(unsigned char *, arg3) + (12));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (104601), (uint32_t)(t3));
-    t4 = xi_ld32(XI_PTR(unsigned char *, arg3) + (16));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (104605), (uint32_t)(t4));
-    t5 = xi_ld16(XI_PTR(unsigned char *, arg3) + (20));
-    xi_st16(XI_PTR(unsigned char *, arg1) + (104609), (uint16_t)((uint16_t)t5));
+    t1 = ((struct o_100ec4a0_1 *)arg3)->f_4;
+    arg1->f_19891 = t1;
+    t2 = ((struct o_100ec4a0_1 *)arg3)->f_8;
+    arg1->f_19895 = t2;
+    t3 = ((struct o_100ec4a0_1 *)arg3)->f_c;
+    arg1->f_19899 = t3;
+    t4 = ((struct o_100ec4a0_1 *)arg3)->f_10;
+    arg1->f_1989d = t4;
+    t5 = ((struct o_100ec4a0_1 *)arg3)->f_14;
+    arg1->f_198a1 = (uint16_t)((uint16_t)t5);
     esi = arg3 + 0x24u;
-    edi = arg1 + 0x198a4u;
+    edi = (uintptr_t)(&arg1->p_198a4);
     ecx = 9u;
-    while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, esi) + (0)))); esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
-    *out_edx = (arg3 + 4u & 0xffff0000u) | t5;
-    return (arg3 & 0xffffff00u) | 1u;
+    while (ecx)
+    {
+        *((uint32_t *)edi) = *((uint32_t *)esi);
+        esi = (uint32_t)esi + (in_df ? (-4) : 4u);
+        edi = (uint32_t)edi + (in_df ? (-4) : 4u);
+        ecx--;
+    }
+    *out_edx = ((uint32_t)(arg3 + 4u) & 0xffff0000u) | t5;
+    return ((uint32_t)arg3 & 0xffffff00u) | 1u;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define item_copy_block_routine(a0, a1, a2, a3) item_copy_block_routine((struct o_100ec4a0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a3))

@@ -1,20 +1,22 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10031180.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10031180 */
+#define XI_TYPED
 #include "CYyOsmTask_logic_small_10031180.h"
 
-uint32_t CYyOsmTask_logic_small()
+uintptr_t CYyOsmTask_logic_small(void)
 {
-uint32_t eax = 0x1045B770u;
+    uintptr_t eax = (uintptr_t)(&g_1045b770);
     uint32_t ecx = 0xAu;
-    const uint32_t value = 0x1032A7DCu;
-
+    uintptr_t value = (uintptr_t)c_1032a7dc;
     do
     {
-        eax -= 0x14u;
+        eax = (uint32_t)eax - (0x14u);
         ecx -= 1u;
-        xi_st32(XI_PTR(unsigned char *, eax) + (0), (uint32_t)(value));
-    } while (ecx != 0u);
-
+        *((uintptr_t *)eax) = value;
+    }
+    while (ecx != 0u);
     return eax;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CYyOsmTask_logic_small() ((uint32_t)(uintptr_t)CYyOsmTask_logic_small())

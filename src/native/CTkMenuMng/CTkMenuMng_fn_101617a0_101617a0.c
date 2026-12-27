@@ -1,16 +1,17 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101617a0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101617a0 */
+#define XI_TYPED
 #include "CTkMenuMng_fn_101617a0_101617a0.h"
 
-void CTkMenuMng_fn_101617a0(uint32_t *out_eax)
+void CTkMenuMng_fn_101617a0(uintptr_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    if ((XI_GLOBAL(uint32_t, 0x104dfd98u)) == 0) {
-        *out_eax = (uint32_t)(0); return;
-      }
-      *out_eax = (uint32_t)((XI_GLOBAL(uint32_t, 0x104dfd98u)) + 0x2d614); return;
-/* COW_LIFTED END */
+    if (g_104dfd98 == 0)
+    {
+        *out_eax = 0;
+        return;
+    }
+    *out_eax = g_104dfd98 + 0x2d614;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkMenuMng_fn_101617a0(a0) CTkMenuMng_fn_101617a0((uintptr_t *)(uintptr_t)(a0))

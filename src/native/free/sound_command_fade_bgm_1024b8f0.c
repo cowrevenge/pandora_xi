@@ -1,15 +1,19 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1024b8f0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1024b8f0 */
+#define XI_TYPED
 #include "sound_command_fade_bgm_1024b8f0.h"
+
+/* not converted yet: sound_command_fade_bgm_inner_step */
+#ifdef XI_JUDGE32
 #include "sound_command_fade_bgm_inner_step_1024b500.h"
-
-void sound_command_fade_bgm(uint32_t param_1, uint32_t *out_ecx, uint32_t *out_edx)
+#define sound_command_fade_bgm_inner_step(a0, a1) (sound_command_fade_bgm_inner_step)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1))
+#else
+extern void sound_command_fade_bgm_inner_step(uintptr_t, uintptr_t);
+#endif
+void sound_command_fade_bgm(uint32_t param_1, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    (sound_command_fade_bgm_inner_step((*out_edx), (*out_ecx)), 0u);
-      return;
-/* COW_LIFTED END */
+    (sound_command_fade_bgm_inner_step((uint32_t)(*out_edx), (uint32_t)(*out_ecx)), 0u);
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define sound_command_fade_bgm(a0, a1, a2) sound_command_fade_bgm((a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

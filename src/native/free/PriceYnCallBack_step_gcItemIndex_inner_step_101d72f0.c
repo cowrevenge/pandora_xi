@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "PriceYnCallBack_step_gcItemIndex_inner_step_101d72f0.h"
 
-void PriceYnCallBack_step_gcItemIndex_inner_step(uintptr_t param_1, uint32_t *out_eax)
+void PriceYnCallBack_step_gcItemIndex_inner_step(uintptr_t param_1, uintptr_t *out_eax)
 {
     uint32_t iVar1;
     uintptr_t piVar2;
@@ -10,13 +10,13 @@ void PriceYnCallBack_step_gcItemIndex_inner_step(uintptr_t param_1, uint32_t *ou
     piVar2 = (uint32_t)((uint32_t)param_1 + 4);
     do
     {
-        if ((*((uint32_t *)piVar2)) == (-1))
+        if (((struct o_101d72f0_v2 *)piVar2)->f_0 == (-1))
         {
             *out_eax = (uint32_t)((uint32_t)param_1 + (iVar1 * 0xc));
             return;
         }
         iVar1 = iVar1 + 1;
-        piVar2 = piVar2 + (4u * 3);
+        piVar2 = (uintptr_t)((((struct o_101d72f0_v2 *)piVar2) + (1)));
     }
     while (iVar1 < 7);
     *out_eax = 0;
@@ -24,4 +24,4 @@ void PriceYnCallBack_step_gcItemIndex_inner_step(uintptr_t param_1, uint32_t *ou
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define PriceYnCallBack_step_gcItemIndex_inner_step(a0, a1) PriceYnCallBack_step_gcItemIndex_inner_step((uintptr_t)(uintptr_t)(a0), (a1))
+#define PriceYnCallBack_step_gcItemIndex_inner_step(a0, a1) PriceYnCallBack_step_gcItemIndex_inner_step((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

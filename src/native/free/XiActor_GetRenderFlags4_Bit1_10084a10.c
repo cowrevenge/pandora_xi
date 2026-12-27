@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "XiActor_GetRenderFlags4_Bit1_10084a10.h"
 
-void XiActor_GetRenderFlags4_Bit1(struct o_10084a10_0 *param_1, uint32_t *out_eax)
+void XiActor_GetRenderFlags4_Bit1(struct o_10083360_0 *param_1, uintptr_t *out_eax)
 {
     if (param_1->f_70 == 0)
     {
@@ -14,4 +14,4 @@ void XiActor_GetRenderFlags4_Bit1(struct o_10084a10_0 *param_1, uint32_t *out_ea
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiActor_GetRenderFlags4_Bit1(a0, a1) XiActor_GetRenderFlags4_Bit1((struct o_10084a10_0 *)(uintptr_t)(a0), (a1))
+#define XiActor_GetRenderFlags4_Bit1(a0, a1) XiActor_GetRenderFlags4_Bit1((struct o_10083360_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

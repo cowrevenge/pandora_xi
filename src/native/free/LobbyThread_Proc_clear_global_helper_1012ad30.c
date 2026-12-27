@@ -4,6 +4,6 @@
 
 void LobbyThread_Proc_clear_global_helper(void)
 {
-    g_10578174.f_1_4 = 0;
+    ((struct o_10578175 *)((unsigned char *)&g_10578174.f_0_4 + 1))->f_0_4 = 0;
     return;
 }

@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "Menu_SetFlag76_1015db70.h"
 
-void Menu_SetFlag76(struct o_1015db70_0 *param_1)
+void Menu_SetFlag76(struct o_10157890_0 *param_1)
 {
     if (param_1 != 0)
     {
@@ -12,4 +12,4 @@ void Menu_SetFlag76(struct o_1015db70_0 *param_1)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Menu_SetFlag76(a0) Menu_SetFlag76((struct o_1015db70_0 *)(uintptr_t)(a0))
+#define Menu_SetFlag76(a0) Menu_SetFlag76((struct o_10157890_0 *)(uintptr_t)(a0))

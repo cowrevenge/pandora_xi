@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void SqmdSnap_bit_math_small(struct o_1028dc90_0 *param_1, uint32_t *out_eax);
+void SqmdSnap_bit_math_small(struct o_10262790_v1 *param_1, uintptr_t *out_eax);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define SqmdSnap_bit_math_small(a0, a1) SqmdSnap_bit_math_small((struct o_1028dc90_0 *)(uintptr_t)(a0), (a1))
+#define SqmdSnap_bit_math_small(a0, a1) SqmdSnap_bit_math_small((struct o_10262790_v1 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
 #endif

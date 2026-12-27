@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "png_get_text_102c2f5b.h"
 
-uint32_t png_get_text(uint32_t *arg4, uint32_t arg1, struct o_102c2f5b_2 *arg2, uint32_t *arg3, uint32_t *out_edx)
+uint32_t png_get_text(uint32_t *arg4, uint32_t arg1, struct o_102c2f5b_2 *arg2, uint32_t *arg3, uintptr_t *out_edx)
 {
     uint32_t edx;
     uint32_t t1;
@@ -47,4 +47,4 @@ L_102c2f90:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define png_get_text(a0, a1, a2, a3, a4) png_get_text((uint32_t *)(uintptr_t)(a0), (a1), (struct o_102c2f5b_2 *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (a4))
+#define png_get_text(a0, a1, a2, a3, a4) png_get_text((uint32_t *)(uintptr_t)(a0), (a1), (struct o_102c2f5b_2 *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

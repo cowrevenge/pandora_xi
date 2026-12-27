@@ -1,30 +1,20 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102174d0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102174d0 */
+#define XI_TYPED
 #include "FaqTopicMenu_close_wrapper_102174d0.h"
 #include "FaqTopicMenu_close_10216620.h"
 
-uint32_t FaqTopicMenu_close_wrapper(uint32_t eax, uint32_t edx, uint32_t pnx_sp0_src, uint32_t *out_eax)
+uint32_t FaqTopicMenu_close_wrapper(uint32_t eax, uint32_t edx, uintptr_t *out_eax)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_edx = 0u;
-const uint32_t ecx = (XI_GLOBAL(uint32_t, 0x10664530u));
-
-    if (ecx == 0u)
+    uintptr_t pnx_callee_edx = 0u;
+    uintptr_t ecx = (uintptr_t)g_10664530;
+    if (ecx == 0)
     {
-        /* Original path: test ecx, ecx; je ret; ret.
-           eax and edx are left exactly as they were on entry. */
-        return (*out_eax);
+        return (uint32_t)(*out_eax);
     }
-
-    /* Original path: mov ecx, [global]; test; jmp target.
-       This is a tail call: the target sees the same guest stack pointer as
-       this function had on entry.  cow_thiscall_cdecl emulates the guest
-       call by pushing a return address, so compensate for that one push. */
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x4u);
-    *out_eax = (FaqTopicMenu_close((*out_eax), (pnx_esp - 0x4u), &pnx_callee_edx), 0u);
-
-    /* The target's own ret returns to the caller of 0x102174d0.
-       Preserve both eax and edx for the judge. */
-    return (*out_eax);
+    *out_eax = (FaqTopicMenu_close((uint32_t)(*out_eax), &pnx_callee_edx), 0u);
+    return (uint32_t)(*out_eax);
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FaqTopicMenu_close_wrapper(a0, a1, a2, a3) FaqTopicMenu_close_wrapper((a0), (a1), (uintptr_t *)(uintptr_t)(a3))

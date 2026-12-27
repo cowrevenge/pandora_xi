@@ -1,13 +1,12 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1018a790.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1018a790 */
+#define XI_TYPED
 #include "YmCombineWeather_GetRuntimeClass_1018a790.h"
 
-void YmCombineWeather_GetRuntimeClass(uint32_t *out_eax)
+void YmCombineWeather_GetRuntimeClass(uintptr_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *out_eax = (uint32_t)(0x103367dcu); return;
-/* COW_LIFTED END */
+    *out_eax = (uintptr_t)(&g_103367dc);
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YmCombineWeather_GetRuntimeClass(a0) YmCombineWeather_GetRuntimeClass((uintptr_t *)(uintptr_t)(a0))

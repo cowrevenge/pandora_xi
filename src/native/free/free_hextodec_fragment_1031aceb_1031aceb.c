@@ -1,8 +1,11 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1031aceb.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1031aceb */
+#define XI_TYPED
 #include "free_hextodec_fragment_1031aceb_1031aceb.h"
 
-void free_hextodec_fragment_1031aceb(unsigned char *self, uint32_t arg)
+void free_hextodec_fragment_1031aceb(void *self, uintptr_t arg)
 {
-pnx_gcall(0x1032435eu, 0x0u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg));
+    XI_CALL((uintptr_t)c_1032435e, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)arg);
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define free_hextodec_fragment_1031aceb(a0, a1) free_hextodec_fragment_1031aceb((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1))

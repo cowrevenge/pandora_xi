@@ -1,49 +1,54 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1014d970.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1014d970 */
+#define XI_TYPED
 #include "TkInit_step_ClearWords_1014d970.h"
 #include "NetCellFont_ClearWords_10126320.h"
 
-uint32_t TkInit_step_ClearWords(unsigned char *self, uint32_t in_df, uint32_t pnx_sp0_src)
+uintptr_t TkInit_step_ClearWords(struct o_1014d970_0 *self, uint32_t in_df)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uint32_t eax;
     uint32_t ecx;
-    uint32_t edi;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (NetCellFont_ClearWords((uint32_t *)(uintptr_t)(uintptr_t)(self + 4u)), 0u);
-    xi_st16(self + (14), (uint16_t)(0xffffu));
-    xi_st32(self + (8), (uint32_t)(0u));
-    xi_st8(self + (12), (uint8_t)(1u));
-    xi_st16(self + (20), (uint16_t)(0u));
-    xi_st16(self + (22), (uint16_t)(0u));
-    xi_st16(self + (24), (uint16_t)(0u));
-    xi_st16(self + (26), (uint16_t)(0u));
-    xi_st16(self + (28), (uint16_t)(0u));
-    xi_st16(self + (30), (uint16_t)(0u));
-    xi_st16(self + (32), (uint16_t)(0u));
-    xi_st16(self + (34), (uint16_t)(0u));
-    xi_st16(self + (84), (uint16_t)(0u));
-    xi_st16(self + (86), (uint16_t)(0u));
-    xi_st16(self + (88), (uint16_t)(0u));
-    xi_st16(self + (90), (uint16_t)(0u));
-    xi_st32(self + (0), (uint32_t)(0x10334d60u));
-    xi_st32(self + (20), (uint32_t)(0u));
-    xi_st32(self + (24), (uint32_t)(0u));
-    edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x24u);
+    uintptr_t edi;
+    (NetCellFont_ClearWords((struct o_10126320_0 *)(&self->p_4)), 0u);
+    self->f_e = (uint16_t)0xffffu;
+    self->f_8 = 0;
+    self->f_c = (uint8_t)1u;
+    self->f_14_2 = (uint16_t)0u;
+    self->f_16_2 = (uint16_t)0u;
+    self->f_18_2 = (uint16_t)0u;
+    self->f_1a_2 = (uint16_t)0u;
+    self->f_1c_2 = (uint16_t)0u;
+    self->f_1e_2 = (uint16_t)0u;
+    self->f_20_2 = (uint16_t)0u;
+    self->f_22_2 = (uint16_t)0u;
+    self->f_54_2 = (uint16_t)0u;
+    self->f_56_2 = (uint16_t)0u;
+    self->f_58_2 = (uint16_t)0u;
+    self->f_5a_2 = (uint16_t)0u;
+    self->f_0 = (uintptr_t)c_10334d60;
+    self->f_14_4 = 0u;
+    self->f_18_4 = 0u;
+    edi = (uintptr_t)(&self->p_24);
     eax = 0u;
     ecx = 8u;
-    while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)((uint32_t)eax)); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
-    xi_st32(self + (28), (uint32_t)(0u));
-    xi_st32(self + (32), (uint32_t)(0u));
-    xi_st32(self + (68), (uint32_t)(eax));
-    xi_st32(self + (72), (uint32_t)(eax));
-    xi_st32(self + (76), (uint32_t)(eax));
-    xi_st32(self + (80), (uint32_t)(eax));
-    xi_st32(self + (84), (uint32_t)(eax));
-    xi_st32(self + (88), (uint32_t)(eax));
-    xi_st16(self + (92), (uint16_t)(5u));
-    xi_st32(self + (96), (uint32_t)(0u));
-    return (uint32_t)(uintptr_t)(self);
+    while (ecx)
+    {
+        *((uint32_t *)edi) = eax;
+        edi = (uint32_t)edi + (in_df ? (-4) : 4u);
+        ecx--;
+    }
+    self->f_1c_4 = 0u;
+    self->f_20_4 = 0u;
+    self->f_44 = eax;
+    self->f_48 = eax;
+    self->f_4c = eax;
+    self->f_50 = eax;
+    self->f_54_4 = eax;
+    self->f_58_4 = eax;
+    self->f_5c = (uint16_t)5u;
+    self->f_60 = 0u;
+    return (uintptr_t)self;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define TkInit_step_ClearWords(a0, a1, a2) ((uint32_t)(uintptr_t)TkInit_step_ClearWords((struct o_1014d970_0 *)(uintptr_t)(a0), (a1)))

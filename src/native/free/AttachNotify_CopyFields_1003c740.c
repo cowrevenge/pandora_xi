@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "AttachNotify_CopyFields_1003c740.h"
 
-void AttachNotify_CopyFields(struct o_1003c740_0 *self, struct o_1003c740_1 *arg1, uint32_t *out_edx)
+void AttachNotify_CopyFields(struct o_1003c740_0 *self, struct o_1003c740_1 *arg1, uintptr_t *out_edx)
 {
     uint32_t t1;
     uint32_t t2;
@@ -33,4 +33,4 @@ void AttachNotify_CopyFields(struct o_1003c740_0 *self, struct o_1003c740_1 *arg
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define AttachNotify_CopyFields(a0, a1, a2) AttachNotify_CopyFields((struct o_1003c740_0 *)(uintptr_t)(a0), (struct o_1003c740_1 *)(uintptr_t)(a1), (a2))
+#define AttachNotify_CopyFields(a0, a1, a2) AttachNotify_CopyFields((struct o_1003c740_0 *)(uintptr_t)(a0), (struct o_1003c740_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

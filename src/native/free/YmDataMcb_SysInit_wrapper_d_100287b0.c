@@ -1,18 +1,21 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100287b0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100287b0 */
+#define XI_TYPED
 #include "YmDataMcb_SysInit_wrapper_d_100287b0.h"
+
+/* not converted yet: YmDataMcb_SysInit */
+#ifdef XI_JUDGE32
 #include "YmDataMcb_SysInit_10028740.h"
-
-void YmDataMcb_SysInit_wrapper_d(uint32_t param_1, uint32_t param_2, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+#define YmDataMcb_SysInit(a0, a1, a2, a3) (YmDataMcb_SysInit)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
+#else
+extern void YmDataMcb_SysInit(uintptr_t, uintptr_t, uintptr_t, uintptr_t);
+#endif
+void YmDataMcb_SysInit_wrapper_d(uintptr_t param_1, uint32_t param_2, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-*out_eax = param_2;
-*out_ecx = param_1;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    (YmDataMcb_SysInit((*out_ecx), (*out_eax), XI_CAST(uint32_t *, 272986292u), XI_CAST(uint32_t *, 272986296u)), 0u);
-      return;
-/* COW_LIFTED END */
+    *out_eax = param_2;
+    *out_ecx = param_1;
+    (YmDataMcb_SysInit((*out_ecx), (uint32_t)(*out_eax), (uintptr_t)(&g_104570b4), (uintptr_t)(&g_104570b8)), 0u);
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YmDataMcb_SysInit_wrapper_d(a0, a1, a2, a3, a4) YmDataMcb_SysInit_wrapper_d((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

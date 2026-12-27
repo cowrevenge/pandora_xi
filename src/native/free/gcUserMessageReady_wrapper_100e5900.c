@@ -1,36 +1,44 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100e5900.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100e5900 */
+#define XI_TYPED
 #include "gcUserMessageReady_wrapper_100e5900.h"
+
+/* not converted yet: gcUserMessageReady */
+#ifdef XI_JUDGE32
 #include "gcUserMessageReady_100e57c0.h"
-
-void gcUserMessageReady_wrapper(uint32_t param_1, uint32_t eax, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+#define gcUserMessageReady(a0, a1, a3, a4, a5) ((uintptr_t)(uint32_t)(gcUserMessageReady)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
+#else
+extern uintptr_t gcUserMessageReady(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t);
+#endif
+void gcUserMessageReady_wrapper(uintptr_t param_1, uint32_t eax, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-*out_eax = (XI_GLOBAL(uint32_t, 0x104dfd98u));
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    const uint32_t cow_eax_base = (uint32_t)(param_1);   /* what the guest left in the rest of eax when it wrote only the low part */
+    uintptr_t pnx_callee_ecx = 0u;
+    *out_eax = g_104dfd98;
+    uintptr_t cow_eax_base = param_1;
     char cVar1;
-    int iVar2;
-    uint32_t puVar3;
-    uint32_t puVar4;
-    if ((XI_GLOBAL(uint32_t, 0x104dfd98u)) != 0) {
-        cVar1 = gcUserMessageReady(0u, (*out_edx), (pnx_esp - 0x4u), out_eax, &pnx_callee_ecx, out_edx);
-        if (cVar1 != '\0') {
-          puVar3 = (uint32_t)((XI_GLOBAL(uint32_t, 0x104dfd98u)) + 0x19d50);
-          puVar4 = param_1;
-          for (iVar2 = 0x20; iVar2 != 0; iVar2 = iVar2 + -1) {
-            xi_st32(XI_PTR(unsigned char *, puVar4) + (0), (uint32_t)(xi_ld32(XI_PTR(unsigned char *, puVar3) + (0))));
-            puVar3 = puVar3 + 4u * (uint32_t)(1);
-            puVar4 = puVar4 + 4u * (uint32_t)(1);
-          }
-          xi_st8(XI_PTR(unsigned char *, param_1) + (127), (uint8_t)(0));
-          *out_eax = (uint32_t)((cow_eax_base & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;
+    uint32_t iVar2;
+    uintptr_t puVar3;
+    uintptr_t puVar4;
+    if (g_104dfd98 != 0)
+    {
+        cVar1 = ((uint32_t)gcUserMessageReady(0u, *out_edx, out_eax, &pnx_callee_ecx, (uintptr_t)out_edx));
+        if (cVar1 != '\0')
+        {
+            puVar3 = g_104dfd98 + 0x19d50;
+            puVar4 = param_1;
+            for (iVar2 = 0x20; iVar2 != 0; iVar2 = iVar2 + (-1))
+            {
+                *((uint32_t *)puVar4) = *((uint32_t *)puVar3);
+                puVar3 = (uintptr_t)(((uint32_t *)puVar3) + (1));
+                puVar4 = (uintptr_t)(((uint32_t *)puVar4) + (1));
+            }
+            ((struct o_100e5900_0 *)param_1)->f_7f = (uint8_t)0;
+            *out_eax = (uint32_t)(((uint32_t)cow_eax_base & 0xffffff00u) | (1 & 0xffu));
+            return;
         }
-      }
-      *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(0) & 0xffu)); return;
-/* COW_LIFTED END */
+    }
+    *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (0 & 0xffu));
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define gcUserMessageReady_wrapper(a0, a1, a2, a3, a4, a5) gcUserMessageReady_wrapper((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

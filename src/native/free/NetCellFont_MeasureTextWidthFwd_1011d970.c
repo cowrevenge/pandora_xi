@@ -1,19 +1,22 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1011d970.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1011d970 */
+#define XI_TYPED
 #include "NetCellFont_MeasureTextWidthFwd_1011d970.h"
+
+/* not converted yet: NetCellFont_MeasureTextWidthAll */
+#ifdef XI_JUDGE32
 #include "NetCellFont_MeasureTextWidthAll_1011d440.h"
-
-void NetCellFont_MeasureTextWidthFwd(uint32_t param_1, uint32_t param_2, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+#define NetCellFont_MeasureTextWidthAll(a0, a1, a2, a3, a4) (NetCellFont_MeasureTextWidthAll)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4))
+#else
+extern void NetCellFont_MeasureTextWidthAll(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t);
+#endif
+void NetCellFont_MeasureTextWidthFwd(uint32_t param_1, uint32_t param_2, uintptr_t *out_eax, uintptr_t *out_ecx, uint32_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-*out_eax = param_2;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    (NetCellFont_MeasureTextWidthAll((*out_ecx), (*out_edx), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+    uintptr_t pnx_callee_ecx = 0u;
+    *out_eax = param_2;
+    (NetCellFont_MeasureTextWidthAll((uintptr_t)((void *)(*out_ecx)), *out_edx, out_eax, &pnx_callee_ecx, (uintptr_t)out_edx), (uint32_t)(*out_eax));
     return;
-      return;
-/* COW_LIFTED END */
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define NetCellFont_MeasureTextWidthFwd(a0, a1, a2, a3, a4) NetCellFont_MeasureTextWidthFwd((a0), (a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (a4))

@@ -1,53 +1,59 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1026f180.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1026f180 */
+#define XI_TYPED
 #include "Mdl_do_GetItemKind2_a_1026f180.h"
 #include "SqmdModel_GetItemKind2_10279890.h"
 
-uint32_t Mdl_do_GetItemKind2_a(uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uintptr_t Mdl_do_GetItemKind2_a(struct o_1026f180_0 *arg1, uint32_t arg2, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t eax;
     uint32_t ecx;
     uint32_t edi;
     uint32_t edx;
-    uint32_t esi;
-    uint32_t t1;
+    uintptr_t esi;
+    uint32_t *t1;
     uint32_t t2;
-    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (168))) + (68)) <= 0) goto L_1026f1c2;
-    eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (168));
-    ecx = xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (168))) + (68));
+    if (((int32_t)arg1->f_a8->f_44) <= 0)
+    {
+        goto L_1026f1c2;
+    }
+    eax = (uintptr_t)arg1->f_a8;
+    ecx = arg1->f_a8->f_44;
     edx = in_edx;
     esi = 0u;
     edi = 0u;
-L_1026f19d: ;
-    *out_eax = eax;
+L_1026f19d:;
+    *out_eax = (uintptr_t)((void *)eax);
     *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (SqmdModel_GetItemKind2(eax, esi, (pnx_esp - 0xcu), out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
-    t2 = (*out_edx);
-    if (xi_ld32(XI_PTR(unsigned char *, t1) + (0)) != 0xb0001u)
+    t1 = (SqmdModel_GetItemKind2(((void *)eax), esi, out_eax, &pnx_callee_ecx, out_edx), ((uint32_t *)(*out_eax)));
+    t2 = (uint32_t)(*out_edx);
+    if ((*t1) != 0xb0001u)
     {
-        ecx = xi_ld32(XI_PTR(unsigned char *, t1) + (0));
+        ecx = *t1;
         edx = t2;
         goto L_1026f1b6;
     }
-    eax = t1;
-    ecx = xi_ld32(XI_PTR(unsigned char *, t1) + (0));
+    eax = (uintptr_t)t1;
+    ecx = *t1;
     edx = t2;
-    if (edi == arg2) goto L_1026f1c4;
-    edi = edi + 1u;
-L_1026f1b6: ;
-    if ((int32_t)(esi + 1u) < (int32_t)xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (168))) + (68)))
+    if (edi == arg2)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (168));
-        esi = esi + 1u;
+        goto L_1026f1c4;
+    }
+    edi = edi + 1u;
+L_1026f1b6:;
+    if (((int32_t)((uint32_t)esi + 1u)) < ((int32_t)arg1->f_a8->f_44))
+    {
+        eax = (uintptr_t)arg1->f_a8;
+        esi = (uint32_t)esi + 1u;
         goto L_1026f19d;
     }
-L_1026f1c2: ;
+L_1026f1c2:;
     eax = 0u;
-L_1026f1c4: ;
+L_1026f1c4:;
     return eax;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define Mdl_do_GetItemKind2_a(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)Mdl_do_GetItemKind2_a((struct o_1026f180_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

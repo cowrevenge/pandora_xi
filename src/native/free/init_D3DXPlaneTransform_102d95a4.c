@@ -1,44 +1,29 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102d95a4.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102d95a4 */
+#define XI_TYPED
 #include "init_D3DXPlaneTransform_102d95a4.h"
+
+/* not converted yet: D3DXCpuOptimizations */
+#ifdef XI_JUDGE32
 #include "D3DXCpuOptimizations_102e7670.h"
-
-uint32_t init_D3DXPlaneTransform(uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc)
+#define D3DXCpuOptimizations(a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, a11, a12, a13, ...) ((uintptr_t)(uint32_t)(D3DXCpuOptimizations)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13)))
+#else
+extern uintptr_t D3DXCpuOptimizations(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
+#endif
+uintptr_t init_D3DXPlaneTransform(uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-/*
-     * Original:
-     *   push 1
-     *   call 0x102e7670        ; callee pops one stack argument (ret 4)
-     *   jmp dword ptr [0x103cc498]
-     *
-     * After FUN_102e7670 returns, esp is restored to (uint32_t)(pnx_sp0_src + (uint32_t)(0)) because it used
-     * "ret 4" for its single pushed argument.  The following jmp is a tail
-     * call, so the imported target sees the original caller's stack:
-     *
-     *   [(uint32_t)(pnx_sp0_src + (uint32_t)(0))]      return address to the caller of this thunk
-     *   [(uint32_t)(pnx_sp0_src + (uint32_t)(4))]    first tail-call argument
-     *   [(uint32_t)(pnx_sp0_src + (uint32_t)(8))]    second tail-call argument
-     *   [(uint32_t)(pnx_sp0_src + (uint32_t)(12))]   third tail-call argument
-     *
-     * The judge's observed original final esp is (uint32_t)(pnx_sp0_src + (uint32_t)(16)).  Since rt_return
-     * pops the return address plus N argument bytes, the target must pop
-     * N = 12 bytes, i.e. it is an stdcall callee with three stack arguments.
-     */
-    D3DXCpuOptimizations(1u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), 1u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
-
-    const uint32_t target = (XI_GLOBAL(uint32_t, 0x103cc498u));
-
-    const uint32_t a0 = arg_0x4;
-    const uint32_t a1 = arg_0x8;
-    const uint32_t a2 = arg_0xc;
-
-    return pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2));
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edx = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    ((uint32_t)D3DXCpuOptimizations(1u, 0u, 0u, 0u, 0u, 0u, 0u, 1u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi, 1u));
+    uint32_t target = g_103cc498;
+    uint32_t a0 = arg_0x4;
+    uint32_t a1 = arg_0x8;
+    uint32_t a2 = arg_0xc;
+    return XI_CALL((uintptr_t)target, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)a0, (uintptr_t)a1, (uintptr_t)a2);
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define init_D3DXPlaneTransform(a0, a1, a2, a3) ((uint32_t)(uintptr_t)init_D3DXPlaneTransform((a1), (a2), (a3)))

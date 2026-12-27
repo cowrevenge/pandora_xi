@@ -2,10 +2,10 @@
 #define XI_TYPED
 #include "D3DX_reset_error_mgr_102ef121.h"
 
-struct o_102ef121_p *D3DX_reset_error_mgr(struct o_102ef121_p **param_1)
+uintptr_t D3DX_reset_error_mgr(struct o_102ef121_v0 **param_1)
 {
-    struct o_102ef121_p *p;
-    struct o_102ef121_p *q;
+    struct o_102ef121_v0 *p;
+    struct o_102ef121_v0 *q;
     uint32_t a;
     uint32_t b;
     p = *param_1;
@@ -14,9 +14,9 @@ struct o_102ef121_p *D3DX_reset_error_mgr(struct o_102ef121_p **param_1)
     q = *param_1;
     b = q->f_14;
     q->f_14 = (uint32_t)(b & 0u);
-    return q;
-    return 0;
+    return (uintptr_t)q;
+    return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DX_reset_error_mgr(a0) ((uint32_t)(uintptr_t)D3DX_reset_error_mgr((struct o_102ef121_p **)(uintptr_t)(a0)))
+#define D3DX_reset_error_mgr(a0) ((uint32_t)(uintptr_t)D3DX_reset_error_mgr((struct o_102ef121_v0 **)(uintptr_t)(a0)))

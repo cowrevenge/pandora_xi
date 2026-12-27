@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "game_do_game_do_std_Xran_shared_step_f_10255220.h"
 
-uint32_t game_do_game_do_std_Xran_shared_step_f(struct o_10255220_0 *self)
+uint32_t game_do_game_do_std_Xran_shared_step_f(struct o_102551b0_0 *self)
 {
     uint32_t edx = self->f_4;
     if (edx == 0u)
@@ -23,4 +23,4 @@ uint32_t game_do_game_do_std_Xran_shared_step_f(struct o_10255220_0 *self)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define game_do_game_do_std_Xran_shared_step_f(a0) game_do_game_do_std_Xran_shared_step_f((struct o_10255220_0 *)(uintptr_t)(a0))
+#define game_do_game_do_std_Xran_shared_step_f(a0) game_do_game_do_std_Xran_shared_step_f((struct o_102551b0_0 *)(uintptr_t)(a0))

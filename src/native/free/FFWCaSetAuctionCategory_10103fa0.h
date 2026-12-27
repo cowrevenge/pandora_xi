@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void FFWCaSetAuctionCategory(struct o_10103fa0_0 *param_1, uint32_t param_2);
+void FFWCaSetAuctionCategory(struct o_10010d10_0 *param_1, uint32_t param_2);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define FFWCaSetAuctionCategory(a0, a1) FFWCaSetAuctionCategory((struct o_10103fa0_0 *)(uintptr_t)(a0), (a1))
+#define FFWCaSetAuctionCategory(a0, a1) FFWCaSetAuctionCategory((struct o_10010d10_0 *)(uintptr_t)(a0), (a1))
 #endif

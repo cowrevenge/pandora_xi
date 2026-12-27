@@ -1,17 +1,13 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100b5620.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100b5620 */
+#define XI_TYPED
 #include "XiEvent_CodeClearUcOffContinue_100b5620.h"
 
-void XiEvent_CodeClearUcOffContinue(uint32_t *param_1)
+void XiEvent_CodeClearUcOffContinue(struct o_100afcf0_0 *param_1)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    XI_GLOBAL(uint32_t, 0x10488100u) = (uint32_t)(0);
-;
-      *(uint16_t *)((char *)(param_1) + 598u) = (uint16_t)(uintptr_t)((*(uint16_t *)((char *)(param_1) + 598u)) + 1);
-;
-      return;
-/* COW_LIFTED END */
+    g_10488100.f_0_4 = 0;
+    param_1->f_256 = (uint16_t)((uint32_t)(param_1->f_256 + 1));
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiEvent_CodeClearUcOffContinue(a0) XiEvent_CodeClearUcOffContinue((struct o_100afcf0_0 *)(uintptr_t)(a0))

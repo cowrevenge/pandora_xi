@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void FsTextInput_read_members_indirect(struct o_101b5c50_0 *param_1, uint32_t *out_eax);
+void FsTextInput_read_members_indirect(struct o_101b5300_0 *param_1, uintptr_t *out_eax);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define FsTextInput_read_members_indirect(a0, a1) FsTextInput_read_members_indirect((struct o_101b5c50_0 *)(uintptr_t)(a0), (a1))
+#define FsTextInput_read_members_indirect(a0, a1) FsTextInput_read_members_indirect((struct o_101b5300_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
 #endif

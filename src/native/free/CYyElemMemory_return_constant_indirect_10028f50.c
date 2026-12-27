@@ -1,13 +1,12 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10028f50.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10028f50 */
+#define XI_TYPED
 #include "CYyElemMemory_return_constant_indirect_10028f50.h"
 
-void CYyElemMemory_return_constant_indirect(uint32_t *out_eax)
+void CYyElemMemory_return_constant_indirect(uintptr_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *out_eax = (uint32_t)(0x1032a558u); return;
-/* COW_LIFTED END */
+    *out_eax = (uintptr_t)(&g_1032a558);
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CYyElemMemory_return_constant_indirect(a0) CYyElemMemory_return_constant_indirect((uintptr_t *)(uintptr_t)(a0))

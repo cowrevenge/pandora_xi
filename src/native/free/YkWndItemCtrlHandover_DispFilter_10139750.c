@@ -1,41 +1,53 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10139750.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10139750 */
+#define XI_TYPED
 #include "YkWndItemCtrlHandover_DispFilter_10139750.h"
-#include "CTkEquip_IsEquipment_10131f10.h"
-#include "CTkHandOver_IsItemSelected_10139eb0.h"
 
-uint32_t YkWndItemCtrlHandover_DispFilter(uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: CTkEquip_IsEquipment */
+#ifdef XI_JUDGE32
+#include "CTkEquip_IsEquipment_10131f10.h"
+#define CTkEquip_IsEquipment(a0, a1, a2, a3, a4, a6, a7, a8) ((uintptr_t)(uint32_t)(CTkEquip_IsEquipment)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8)))
+#else
+extern uintptr_t CTkEquip_IsEquipment(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+/* not converted yet: CTkHandOver_IsItemSelected */
+#ifdef XI_JUDGE32
+#include "CTkHandOver_IsItemSelected_10139eb0.h"
+#define CTkHandOver_IsItemSelected(a0, a1) ((uintptr_t)(uint32_t)(CTkHandOver_IsItemSelected)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1)))
+#else
+extern uintptr_t CTkHandOver_IsItemSelected(uintptr_t, uintptr_t);
+#endif
+uint32_t YkWndItemCtrlHandover_DispFilter(struct o_100eafc0_v8 *arg1, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ebx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
+    uintptr_t pnx_callee_ebx = 0u;
+    uint32_t eax;
+    uintptr_t ecx;
     uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
     uint32_t t5;
     uint32_t t6;
     uint32_t t7;
     uint32_t t8;
-    if ((int32_t)xi_ld16(XI_PTR(unsigned char *, arg1) + (0)) < 513)
+    if (((int32_t)arg1->f_0) < 513)
     {
-        eax = xi_ld16(XI_PTR(unsigned char *, arg1) + (0));
+        eax = arg1->f_0;
         goto L_10139771;
     }
-    eax = xi_ld16(XI_PTR(unsigned char *, arg1) + (0));
-    if ((int32_t)eax > 515) goto L_10139771;
+    eax = arg1->f_0;
+    if (((int32_t)eax) > 515)
+    {
+        goto L_10139771;
+    }
     return 0x80404040u;
-L_10139771: ;
-    t1 = (eax & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg1) + (2));
-    t2 = (XI_GLOBAL(uint32_t, 0x105781a8u));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t3 = CTkEquip_IsEquipment(XI_CAST(unsigned char *, t2), t1, 0u, 0u, in_edx, (pnx_esp - 0xcu), &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+L_10139771:;
+    t1 = (eax & 0xffffff00u) | arg1->f_2;
+    t2 = g_105781a8;
+    t3 = CTkEquip_IsEquipment(t2, t1, 0u, 0u, in_edx, &pnx_callee_ebx, out_ecx, out_edx);
     t4 = (*out_ecx);
-    t5 = (*out_edx);
-    if ((uint8_t)t3 == 0u)
+    t5 = (uint32_t)(*out_edx);
+    if (((uint8_t)t3) == 0u)
     {
         ecx = t4;
         edx = t5;
@@ -44,13 +56,15 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     edx = t5;
     *out_edx = edx;
     return 0x80404040u;
-L_1013978f: ;
-    t6 = (ecx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg1) + (2));
+L_1013978f:;
+    t6 = ((uint32_t)ecx & 0xffffff00u) | arg1->f_2;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    t7 = CTkHandOver_IsItemSelected(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x105781f0u))), t6);
-    t8 = (*out_edx);
+    t7 = ((uint32_t)CTkHandOver_IsItemSelected((uintptr_t)g_105781f0, t6));
+    t8 = (uint32_t)(*out_edx);
     *out_edx = t8;
-    return (-(t7 != 0u) & 0xffffbfa0u) - 0x7f7f7f80u;
+    return ((-(t7 != 0u)) & 0xffffbfa0u) - 0x7f7f7f80u;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndItemCtrlHandover_DispFilter(a0, a1, a2, a3, a4) YkWndItemCtrlHandover_DispFilter((struct o_100eafc0_v8 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

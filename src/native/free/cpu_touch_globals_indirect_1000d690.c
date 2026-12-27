@@ -2,13 +2,10 @@
 #define XI_TYPED
 #include "cpu_touch_globals_indirect_1000d690.h"
 
-uintptr_t cpu_touch_globals_indirect(uint32_t edx)
+uint32_t cpu_touch_globals_indirect(uint32_t edx)
 {
     uintptr_t eax = g_104566e8;
-    eax = ((uint32_t)eax & 0xFFFFFF00u) | ((uint32_t)((struct o_1000d670_eax *)eax)->f_a);
-    return eax;
-    return eax;
+    eax = ((uint32_t)eax & 0xFFFFFF00u) | ((uint32_t)((struct o_1000d670_v0 *)eax)->f_a);
+    return (uint32_t)eax;
+    return (uint32_t)eax;
 }
-
-/* the judge's shim includes this file and calls it with 32-bit words */
-#define cpu_touch_globals_indirect(a0) ((uint32_t)(uintptr_t)cpu_touch_globals_indirect((a0)))

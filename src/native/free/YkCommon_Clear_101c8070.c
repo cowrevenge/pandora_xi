@@ -1,23 +1,20 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101c8070.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101c8070 */
+#define XI_TYPED
 #include "YkCommon_Clear_101c8070.h"
 #include "DmsgText_Clear_10257b80.h"
 #include "TextInputFiles_EntriesCtorEmpty_101c5920.h"
 
-void YkCommon_Clear(uint32_t param_1, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void YkCommon_Clear(uintptr_t param_1, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-*out_esi = (*out_ecx);
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    (DmsgText_Clear(XI_CAST(uint32_t *, param_1)), 0u);
-      xi_st32(XI_PTR(unsigned char *, param_1) + (80), (uint32_t)(0xffffffff));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (84), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (88), (uint32_t)(0));
-      (TextInputFiles_EntriesCtorEmpty((in_esi + 92u), 0u, (pnx_esp - 0x4u), out_eax, out_edx), (*out_eax));
-      *out_eax = (uint32_t)(param_1); return;
-/* COW_LIFTED END */
+    *out_esi = (uint32_t)(*out_ecx);
+    (DmsgText_Clear((struct o_10257b80_0 *)param_1), 0u);
+    ((struct o_101c8070_0 *)param_1)->f_50 = 0xffffffff;
+    ((struct o_101c8070_0 *)param_1)->f_54 = 0;
+    ((struct o_101c8070_0 *)param_1)->f_58 = 0;
+    (TextInputFiles_EntriesCtorEmpty(in_esi + 92u, 0, out_eax, out_edx), (uint32_t)(*out_eax));
+    *out_eax = param_1;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkCommon_Clear(a0, a1, a2, a3, a4, a5, a6) YkCommon_Clear((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))

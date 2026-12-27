@@ -1,49 +1,41 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1022d9f0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1022d9f0 */
+#define XI_TYPED
 #include "YmTask_dtor_forward_helper_inner_step_inner_step_a_1022d9f0.h"
 #include "MenuPanels_do_file_request_list_cancel_and_free_1022ee90.h"
 
-void YmTask_dtor_forward_helper_inner_step_inner_step_a(uint32_t saved_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx, uint32_t *out_esi)
+void YmTask_dtor_forward_helper_inner_step_inner_step_a(uint32_t saved_esi, uintptr_t *out_eax, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t self = (XI_GLOBAL(uint32_t, 0x10668378u));
-    if (self != 0u)
+    uintptr_t self = (uintptr_t)g_10668378;
+    if (((struct o_1022d9f0_v0 *)self) != 0)
     {
-        const uint32_t vtable = xi_ld32(XI_PTR(unsigned char *, self) + (0));
-        const uint32_t target = xi_ld32(XI_PTR(unsigned char *, vtable) + (0));
-
+        uint32_t *vtable = ((struct o_1022d9f0_v0 *)self)->f_0;
+        uint32_t target = *vtable;
         *out_esi = 0u;
-        *out_eax = vtable;
-        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(self), 1u);
-
-        XI_GLOBAL(uint32_t, 0x10668378u) = (uint32_t)(0u);
-;
+        *out_eax = (uintptr_t)vtable;
+        XI_CALL((uintptr_t)target, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct o_1022d9f0_v0 *)self), (uintptr_t)1u);
+        g_10668378 = 0;
     }
-
-    self = (XI_GLOBAL(uint32_t, 0x1066837cu));
-    if (self != 0u)
+    self = (uintptr_t)g_1066837c;
+    if (((uint32_t **)self) != 0)
     {
-        const uint32_t vtable = xi_ld32(XI_PTR(unsigned char *, self) + (0));
-        const uint32_t target = xi_ld32(XI_PTR(unsigned char *, vtable) + (0));
-
+        uint32_t *vtable = *((uint32_t **)self);
+        uint32_t target = *vtable;
         *out_esi = 0u;
-        *out_edx = vtable;
-        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(self), 1u);
-
-        XI_GLOBAL(uint32_t, 0x1066837cu) = (uint32_t)(0u);
-;
+        *out_edx = (uintptr_t)vtable;
+        XI_CALL((uintptr_t)target, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((uint32_t **)self), (uintptr_t)1u);
+        g_1066837c = 0;
     }
-
-    uint32_t esi = 0x10667a90u;
-    const uint32_t end = 0x1066833cu;
-
+    uintptr_t esi = (uintptr_t)(&g_10667a90);
+    uintptr_t end = (uintptr_t)(g_1066833c);
     do
     {
         *out_esi = esi;
-        (MenuPanels_do_file_request_list_cancel_and_free(XI_CAST(unsigned char *, esi), (pnx_esp - 0x4u)), 0u);
-
-        esi += 0x94u;
-    } while ((int32_t)esi < (int32_t)end);
-
+        (MenuPanels_do_file_request_list_cancel_and_free((struct o_1022ee90_0 *)esi), 0u);
+        esi = (uint32_t)esi + (0x94u);
+    }
+    while (((int32_t)esi) < ((int32_t)end));
     *out_esi = saved_esi;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YmTask_dtor_forward_helper_inner_step_inner_step_a(a0, a1, a2, a3, a4) YmTask_dtor_forward_helper_inner_step_inner_step_a((a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

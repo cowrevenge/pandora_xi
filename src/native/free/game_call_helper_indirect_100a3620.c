@@ -1,17 +1,17 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100a3620.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100a3620 */
+#define XI_TYPED
 #include "game_call_helper_indirect_100a3620.h"
 #include "CTkChat_OnDrawPrimitive_call_helper_helper_shared_step_100a35e0.h"
 
-void game_call_helper_indirect(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void game_call_helper_indirect(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
+    uintptr_t pnx_callee_eax = 0u;
     uint32_t uVar1;
     CTkChat_OnDrawPrimitive_call_helper_helper_shared_step(&pnx_callee_eax);
-    uVar1 = pnx_callee_eax;
-      *out_eax = (uint32_t)(uVar1 >> 5 & 0x1f); return;
-/* COW_LIFTED END */
+    uVar1 = (uint32_t)pnx_callee_eax;
+    *out_eax = (uint32_t)((uVar1 >> 5) & 0x1f);
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define game_call_helper_indirect(a0, a1, a2) game_call_helper_indirect((uintptr_t *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

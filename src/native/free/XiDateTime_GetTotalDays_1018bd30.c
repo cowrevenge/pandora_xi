@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "XiDateTime_GetTotalDays_1018bd30.h"
 
-uint32_t XiDateTime_GetTotalDays(uint32_t *self)
+uintptr_t XiDateTime_GetTotalDays(uintptr_t *self)
 {
-    uint32_t ecx = *self;
+    uintptr_t ecx = *self;
     int64_t p = ((int64_t)((int32_t)0x679024D1u)) * ((int64_t)((int32_t)ecx));
     uint32_t edx = (uint32_t)(((uint64_t)p) >> 32);
     uint32_t eax = edx;
@@ -29,4 +29,4 @@ uint32_t XiDateTime_GetTotalDays(uint32_t *self)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiDateTime_GetTotalDays(a0) XiDateTime_GetTotalDays((uint32_t *)(uintptr_t)(a0))
+#define XiDateTime_GetTotalDays(a0) ((uint32_t)(uintptr_t)XiDateTime_GetTotalDays((uintptr_t *)(uintptr_t)(a0)))

@@ -1,9 +1,9 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101cc610.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101cc610 */
+#define XI_TYPED
 #include "player_get_main_job_level_101cc610.h"
 
-uint32_t player_get_main_job_level()
+uint32_t player_get_main_job_level(void)
 {
-return (uint32_t)(uintptr_t)((XI_GLOBAL(uint8_t, 0x10485699u)));
+    return (uint32_t)((uintptr_t)g_10485699);
     return 0u;
 }

@@ -1,30 +1,35 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101e7550.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101e7550 */
+#define XI_TYPED
 #include "YkWndConquestMain_YkWndConquestMain_DrawStr_101e7550.h"
 #include "mojishadow_10129f00.h"
 
-void YkWndConquestMain_YkWndConquestMain_DrawStr(uint32_t pnx_entry, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+void YkWndConquestMain_YkWndConquestMain_DrawStr(uint32_t pnx_entry, uintptr_t arg4, uint32_t arg1, uintptr_t arg2, uintptr_t arg3, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-uint32_t eax;
+    uintptr_t pnx_callee_ecx = 0u;
+    uint32_t eax;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
-    ;
     switch (pnx_entry)
     {
-    case 0x101e756du: eax = (*out_eax); edx = (*out_edx); goto E_101e756d;
-    default: break;
+        case 1:
+            eax = (uint32_t)(*out_eax);
+            edx = (uint32_t)(*out_edx);
+            goto E_101e756d;
+        default:
+            break;
     }
-E_101e7550:
-    *out_eax = (uint32_t)(int16_t)arg1;
-    *out_edx = (uint32_t)(int16_t)arg2;
-    t1 = (mojishadow((uint32_t)(int16_t)arg1, (uint32_t)(int16_t)arg2, arg3, 0u, arg4, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
-    t2 = (*out_edx);
+E_101e7550:;
+    *out_eax = (uint32_t)((int16_t)arg1);
+    *out_edx = (uint32_t)((int16_t)arg2);
+    t1 = (mojishadow((uint32_t)((int16_t)arg1), (uint32_t)((int16_t)arg2), arg3, 0u, arg4, out_eax, &pnx_callee_ecx, out_edx), 0u);
+    t2 = (uint32_t)(*out_edx);
     eax = t1;
     edx = t2;
-E_101e756d:
+E_101e756d:;
     *out_edx = edx;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndConquestMain_YkWndConquestMain_DrawStr(a0, a1, a2, a3, a4, a5, a6, a7) YkWndConquestMain_YkWndConquestMain_DrawStr(((a0) == 0x101e756du ? 1u : 0u), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))

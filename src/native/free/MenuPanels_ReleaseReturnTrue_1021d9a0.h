@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void MenuPanels_ReleaseReturnTrue(uint32_t *out_eax, void *out_ecx, void *out_edx);
+void MenuPanels_ReleaseReturnTrue(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define MenuPanels_ReleaseReturnTrue(a0, a1, a2) MenuPanels_ReleaseReturnTrue((a0), (void *)(uintptr_t)(a1), (void *)(uintptr_t)(a2))
+#define MenuPanels_ReleaseReturnTrue(a0, a1, a2) MenuPanels_ReleaseReturnTrue((uintptr_t *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))
 #endif

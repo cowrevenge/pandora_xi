@@ -1,88 +1,87 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1025b120.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1025b120 */
+#define XI_TYPED
 #include "DmsgText_LinkNode_1025b120.h"
 #include "DmsgText_AppendNode_1025a880.h"
 #include "DmsgText_HasNoHead_1025aab0.h"
 
-void DmsgText_LinkNode(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+void DmsgText_LinkNode(struct o_102597e0_0 *self, struct o_1001b140_v7 *arg1, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
     uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
+    struct o_1025b120_4 *t2;
+    uintptr_t t3;
+    uintptr_t t4;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (uint32_t)(uintptr_t)((DmsgText_AppendNode((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), arg1, (uint32_t *)(uintptr_t)(out_edx)), 0u));
-    t2 = (*out_ecx);
+    t1 = (uint32_t)((uint32_t)(DmsgText_AppendNode((struct o_10259120_0 *)self, arg1, out_edx), 0u));
+    t2 = ((struct o_1025b120_4 *)(*out_ecx));
     t3 = (*out_edx);
-    if (xi_ld32(XI_PTR(unsigned char *, t2) + (0)) != 1u)
+    if (t2->f_0 != 1u)
     {
         eax = t1;
-        ecx = t2;
+        ecx = (uintptr_t)t2;
         edx = t3;
     }
     else
     {
-        ecx = t2;
+        ecx = (uintptr_t)t2;
         edx = t3;
-        if (xi_ld32(XI_PTR(unsigned char *, ecx) + (4)) == 0u)
+        if (((struct o_1025b120_4 *)ecx)->f_4 == 0)
         {
-            eax = xi_ld32(XI_PTR(unsigned char *, ecx) + (4));
+            eax = (uintptr_t)((struct o_1025b120_4 *)ecx)->f_4;
         }
         else
         {
-            eax = xi_ld32(XI_PTR(unsigned char *, ecx) + (4));
-L_1025b138: ;
-            if (xi_ld32(XI_PTR(unsigned char *, eax) + (8)) != 2u)
+            eax = (uintptr_t)((struct o_1025b120_4 *)ecx)->f_4;
+        L_1025b138:;
+            if (((struct o_1025b120_v12 *)eax)->f_8 != 2u)
             {
-                edx = xi_ld32(XI_PTR(unsigned char *, eax) + (8));
+                edx = ((struct o_1025b120_v12 *)eax)->f_8;
             }
             else
             {
-                edx = xi_ld32(XI_PTR(unsigned char *, eax) + (8));
-                if (xi_ld32(XI_PTR(unsigned char *, eax) + (16)) == 0u)
+                edx = ((struct o_1025b120_v12 *)eax)->f_8;
+                if (((struct o_1025b120_v12 *)eax)->f_10 == 0)
                 {
-                    xi_st32(XI_PTR(unsigned char *, eax) + (16), (uint32_t)(arg1));
+                    ((struct o_1025b120_v12 *)eax)->f_10 = (uintptr_t)arg1;
                 }
             }
             if (edx == 5u)
             {
-                if (xi_ld32(XI_PTR(unsigned char *, eax) + (12)) == 0u)
+                if (((struct o_1025b120_v12 *)eax)->f_c == 0)
                 {
-                    xi_st32(XI_PTR(unsigned char *, eax) + (12), (uint32_t)(arg1));
+                    ((struct o_1025b120_v12 *)eax)->f_c = (uintptr_t)arg1;
                 }
             }
             if (edx == 6u)
             {
-                if (xi_ld32(XI_PTR(unsigned char *, eax) + (12)) != 0u)
+                if (((struct o_1025b120_v12 *)eax)->f_c != 0)
                 {
-                    edx = xi_ld32(XI_PTR(unsigned char *, eax) + (12));
+                    edx = ((struct o_1025b120_v12 *)eax)->f_c;
                 }
                 else
                 {
-                    edx = xi_ld32(XI_PTR(unsigned char *, eax) + (12));
-                    xi_st32(XI_PTR(unsigned char *, eax) + (12), (uint32_t)(arg1));
+                    edx = ((struct o_1025b120_v12 *)eax)->f_c;
+                    ((struct o_1025b120_v12 *)eax)->f_c = (uintptr_t)arg1;
                 }
             }
-            if (xi_ld32(XI_PTR(unsigned char *, eax) + (4)) != 0u)
+            if (((struct o_1025b120_v12 *)eax)->f_4 != 0)
             {
-                eax = xi_ld32(XI_PTR(unsigned char *, eax) + (4));
+                eax = (uintptr_t)((struct o_1025b120_v12 *)eax)->f_4;
                 goto L_1025b138;
             }
-            eax = xi_ld32(XI_PTR(unsigned char *, eax) + (4));
+            eax = (uintptr_t)((struct o_1025b120_v12 *)eax)->f_4;
         }
-        xi_st32(XI_PTR(unsigned char *, ecx) + (0), (uint32_t)(0u));
+        ((struct o_1025b120_4 *)ecx)->f_0 = 0u;
     }
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    (DmsgText_HasNoHead(XI_CAST(uint32_t *, ecx), &pnx_callee_eax), pnx_callee_eax);
+    (DmsgText_HasNoHead((uint32_t *)((struct o_10003710_v50 *)ecx), &pnx_callee_eax), (uint32_t)pnx_callee_eax);
     t4 = (*out_edx);
     *out_edx = t4;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define DmsgText_LinkNode(a0, a1, a2, a3, a4, a5) DmsgText_LinkNode((struct o_102597e0_0 *)(uintptr_t)(a0), (struct o_1001b140_v7 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CKaTarget_bit_math_small_10159640.h"
 
-uintptr_t CKaTarget_bit_math_small(struct o_10159640_0 *self)
+uint32_t CKaTarget_bit_math_small(struct o_10159640_0 *self)
 {
     uintptr_t eax;
     if (self->f_8 != 0)
@@ -13,9 +13,9 @@ uintptr_t CKaTarget_bit_math_small(struct o_10159640_0 *self)
     eax = self->f_8;
     return (uint32_t)eax & 0xffffff00u;
 L_1015964a:;
-    return (((struct o_10159640_eax *)eax)->f_78 & 0xff000000u) | ((((struct o_10159640_eax *)eax)->f_78 & 0xff000000u) == 0x1000000u);
-    return eax;
+    return (((struct o_10159640_v0 *)eax)->f_78 & 0xff000000u) | ((((struct o_10159640_v0 *)eax)->f_78 & 0xff000000u) == 0x1000000u);
+    return (uint32_t)eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CKaTarget_bit_math_small(a0) ((uint32_t)(uintptr_t)CKaTarget_bit_math_small((struct o_10159640_0 *)(uintptr_t)(a0)))
+#define CKaTarget_bit_math_small(a0) CKaTarget_bit_math_small((struct o_10159640_0 *)(uintptr_t)(a0))

@@ -1,35 +1,47 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1018a320.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1018a320 */
+#define XI_TYPED
 #include "Env_UpdateTimeKeys_1018a320.h"
-#include "YmCombineWeather_fn_1018a220_1018a220.h"
-#include "YmCombineWeather_fn_1018a260_1018a260.h"
 #include "YmCombineWeather_fn_1018a2a0_1018a2a0.h"
 #include "YmCombineWeather_fn_1018a2c0_1018a2c0.h"
 
-void Env_UpdateTimeKeys(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edx)
+/* not converted yet: YmCombineWeather_fn_1018a220 */
+#ifdef XI_JUDGE32
+#include "YmCombineWeather_fn_1018a220_1018a220.h"
+#define YmCombineWeather_fn_1018a220(a0, a2) (YmCombineWeather_fn_1018a220)((struct YmCombineWeather *)(uintptr_t)(a0), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a2))
+#else
+extern void YmCombineWeather_fn_1018a220(uintptr_t, uintptr_t *);
+#endif
+/* not converted yet: YmCombineWeather_fn_1018a260 */
+#ifdef XI_JUDGE32
+#include "YmCombineWeather_fn_1018a260_1018a260.h"
+#define YmCombineWeather_fn_1018a260(a0, a1, a2, a3, a4, a5, a7, a8) (YmCombineWeather_fn_1018a260)((a0), (struct YmCombineWeather *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
+#else
+extern void YmCombineWeather_fn_1018a260(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+#endif
+void Env_UpdateTimeKeys(struct o_1018a320_0 *self, struct x_YmCombineWeather *in_eax, uintptr_t in_edx, struct x_YmCombineWeather *in_esi, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t t1;
-    uint32_t t2;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uint32_t t1;
+    uintptr_t t2;
     uint32_t t3;
     uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
+    uintptr_t t5;
+    uintptr_t t6;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (uint32_t)(uintptr_t)((YmCombineWeather_fn_1018a220((struct YmCombineWeather *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (pnx_esp - 0x4u), &pnx_callee_ecx), 0u));
+    t1 = (uint32_t)((uint32_t)(YmCombineWeather_fn_1018a220((uintptr_t)self, &pnx_callee_ecx), 0u));
     t2 = (*out_edx);
     *out_edx = t2;
-    t3 = (uint32_t)(uintptr_t)((YmCombineWeather_fn_1018a260(0u, (struct YmCombineWeather *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_eax, (*out_edx), in_esi, in_esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
-    t4 = (*out_edx);
+    t3 = (uint32_t)((uint32_t)(YmCombineWeather_fn_1018a260(0x0u, (uintptr_t)self, (uintptr_t)in_eax, (*out_edx), (uintptr_t)in_esi, (uintptr_t)in_esi, out_edx, &pnx_callee_esi), 0u));
+    t4 = (uint32_t)(*out_edx);
     *out_edx = t4;
-    t5 = (uint32_t)(uintptr_t)((YmCombineWeather_fn_1018a2a0((uint32_t)(uintptr_t)(self), 0u, (uint32_t)(uintptr_t)(self), 0u, (pnx_esp - 0x4u), &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
+    t5 = (uint32_t)((uint32_t)(YmCombineWeather_fn_1018a2a0((uintptr_t)self, 0u, (struct o_1018a2a0_2 *)self, 0, &pnx_callee_ecx, out_edx, &pnx_callee_esi), 0u));
     t6 = (*out_edx);
-    pnx_esp = pnx_sp0_src - 0x4u;
     *out_edx = t6;
-    YmCombineWeather_fn_1018a2c0((uint32_t)(uintptr_t)(self), t5, (uint32_t)(uintptr_t)(self), 0u, pnx_esp, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi); return;
+    YmCombineWeather_fn_1018a2c0((uintptr_t)self, t5, (struct o_1018a2a0_2 *)self, 0, &pnx_callee_ecx, out_edx, &pnx_callee_esi);
+    return;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define Env_UpdateTimeKeys(a0, a1, a2, a3, a4, a5) Env_UpdateTimeKeys((struct o_1018a320_0 *)(uintptr_t)(a0), (struct x_YmCombineWeather *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (struct x_YmCombineWeather *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5))

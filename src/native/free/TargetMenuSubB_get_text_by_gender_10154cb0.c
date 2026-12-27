@@ -1,43 +1,42 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10154cb0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10154cb0 */
+#define XI_TYPED
 #include "TargetMenuSubB_get_text_by_gender_10154cb0.h"
 #include "TargetMenuSubB_wraps_Assign_cstr_102586d0.h"
 
-void TargetMenuSubB_get_text_by_gender(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+void TargetMenuSubB_get_text_by_gender(struct o_10154cb0_0 *self, struct x_menu_lnowin *arg1, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
-    if (xi_ld32(self + (4)) != 0u)
+    uint32_t eax;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    uintptr_t t6;
+    uintptr_t t7;
+    uintptr_t t8;
+    if (self->f_4 != 0u)
     {
-        eax = xi_ld32(self + (4));
+        eax = self->f_4;
         goto L_10154ccd;
     }
-    t1 = xi_ld32(self + (16));
-    t2 = xi_ld32(self + (8));
+    t1 = self->f_10;
+    t2 = self->f_8;
     *out_eax = t1;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t3 = (TargetMenuSubB_wraps_Assign_cstr(arg1, 0u, t2, t1, (pnx_esp - 0x10u), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t3 = (TargetMenuSubB_wraps_Assign_cstr((struct o_102586d0_0 *)arg1, 0u, t2, t1, out_eax, out_edx), (*out_eax));
     t4 = (*out_edx);
     *out_edx = t4;
     return;
-L_10154ccd: ;
-    t5 = xi_ld32(self + (24));
-    t6 = xi_ld32(self + (12));
+L_10154ccd:;
+    t5 = self->f_18;
+    t6 = self->f_c;
     *out_eax = eax;
     *out_edx = t5;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t7 = (TargetMenuSubB_wraps_Assign_cstr(arg1, eax, t6, t5, (pnx_esp - 0x10u), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t7 = (TargetMenuSubB_wraps_Assign_cstr((struct o_102586d0_0 *)arg1, eax, t6, t5, out_eax, out_edx), (*out_eax));
     t8 = (*out_edx);
     *out_edx = t8;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define TargetMenuSubB_get_text_by_gender(a0, a1, a2, a3, a4, a5) TargetMenuSubB_get_text_by_gender((struct o_10154cb0_0 *)(uintptr_t)(a0), (struct x_menu_lnowin *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

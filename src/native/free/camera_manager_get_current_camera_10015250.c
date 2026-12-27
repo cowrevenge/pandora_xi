@@ -2,8 +2,11 @@
 #define XI_TYPED
 #include "camera_manager_get_current_camera_10015250.h"
 
-void camera_manager_get_current_camera(uint32_t *out_eax)
+void camera_manager_get_current_camera(uintptr_t *out_eax)
 {
-    *out_eax = ((struct o_10014d20_ecx *)g_104568fc)->f_50;
+    *out_eax = (uintptr_t)((struct o_10014d20_v0 *)g_104568fc)->f_50;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define camera_manager_get_current_camera(a0) camera_manager_get_current_camera((uintptr_t *)(uintptr_t)(a0))

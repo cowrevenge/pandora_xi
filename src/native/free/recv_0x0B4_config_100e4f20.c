@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "recv_0x0B4_config_100e4f20.h"
 
-uint32_t recv_0x0B4_config(struct o_100e4f20_0 *arg1, uintptr_t arg3, uint32_t *out_edx)
+uint32_t recv_0x0B4_config(struct o_100e4f20_0 *arg1, uintptr_t arg3, uintptr_t *out_edx)
 {
     uint32_t t1;
     uint32_t t2;
@@ -25,4 +25,4 @@ uint32_t recv_0x0B4_config(struct o_100e4f20_0 *arg1, uintptr_t arg3, uint32_t *
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define recv_0x0B4_config(a0, a1, a2) recv_0x0B4_config((struct o_100e4f20_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2))
+#define recv_0x0B4_config(a0, a1, a2) recv_0x0B4_config((struct o_100e4f20_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

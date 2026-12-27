@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uintptr_t XiActor_GetHPPercent(struct o_10083410_0 *self);
+uint32_t XiActor_GetHPPercent(struct o_10083410_0 *self);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define XiActor_GetHPPercent(a0) ((uint32_t)(uintptr_t)XiActor_GetHPPercent((struct o_10083410_0 *)(uintptr_t)(a0)))
+#define XiActor_GetHPPercent(a0) XiActor_GetHPPercent((struct o_10083410_0 *)(uintptr_t)(a0))
 #endif

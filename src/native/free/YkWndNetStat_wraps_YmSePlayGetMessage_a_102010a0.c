@@ -1,45 +1,56 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102010a0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102010a0 */
+#define XI_TYPED
 #include "YkWndNetStat_wraps_YmSePlayGetMessage_a_102010a0.h"
-#include "YmSePlayGetMessage_10038010.h"
 #include "config_get_value_10193850.h"
 
-void YkWndNetStat_wraps_YmSePlayGetMessage_a(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: YmSePlayGetMessage */
+#ifdef XI_JUDGE32
+#include "YmSePlayGetMessage_10038010.h"
+#define YmSePlayGetMessage(a0, a1, a2, a4, a5, a6, a7, a8, a9) (YmSePlayGetMessage)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a4), (a5), (a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9))
+#else
+extern void YmSePlayGetMessage(uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+void YkWndNetStat_wraps_YmSePlayGetMessage_a(struct o_102010a0_0 *self, uint32_t arg1, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_eax = 0u;
     double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
+    uint32_t pnx_callee_top = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
     uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
+    uintptr_t t2;
+    struct o_102010a0_t3 *t3;
     uint32_t t4;
-    t1 = xi_ld32(self + (8));
-    xi_st32(self + (0), (uint32_t)(arg1));
-    if ((int32_t)arg1 <= (int32_t)t1) goto L_102010d5;
+    t1 = self->f_8;
+    self->f_0 = arg1;
+    if (((int32_t)arg1) <= ((int32_t)t1))
+    {
+        goto L_102010d5;
+    }
     ecx = t1;
-    *out_ecx = ecx;
+    *out_ecx = (uint32_t)ecx;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (config_get_value(0x48u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
-    t3 = (*out_ecx);
-    t4 = (*out_edx);
-    if (t2 == 0u) goto L_102010cc;
+    t2 = (config_get_value(0x48u, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
+    t3 = ((struct o_102010a0_t3 *)(*out_ecx));
+    t4 = (uint32_t)(*out_edx);
+    if (t2 == 0)
+    {
+        goto L_102010cc;
+    }
     eax = t2;
-    ecx = t3;
+    ecx = (uintptr_t)t3;
     edx = t4;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    (YmSePlayGetMessage(XI_CAST(unsigned char *, ecx), edx, 0u, (pnx_esp - 0x4u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
-    xi_st32(self + (8), (uint32_t)(xi_ld32(self + (0))));
+    (YmSePlayGetMessage((uintptr_t)((struct o_102010a0_t3 *)ecx), edx, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
+    self->f_8 = self->f_0;
     return;
-L_102010cc: ;
-    xi_st32(self + (8), (uint32_t)(xi_ld32(self + (0))));
+L_102010cc:;
+    self->f_8 = self->f_0;
     return;
-L_102010d5: ;
-    xi_st32(self + (8), (uint32_t)(xi_ld32(self + (0))));
+L_102010d5:;
+    self->f_8 = self->f_0;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndNetStat_wraps_YmSePlayGetMessage_a(a0, a1, a2, a3, a4, a5) YkWndNetStat_wraps_YmSePlayGetMessage_a((struct o_102010a0_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

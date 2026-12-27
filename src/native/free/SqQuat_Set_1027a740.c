@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "SqQuat_Set_1027a740.h"
 
-void SqQuat_Set(struct o_1027a740_0 *param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5)
+void SqQuat_Set(struct o_10026de0_0 *param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5)
 {
     param_1->f_4 = param_3;
     param_1->f_8 = param_4;
@@ -12,4 +12,4 @@ void SqQuat_Set(struct o_1027a740_0 *param_1, uint32_t param_2, uint32_t param_3
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqQuat_Set(a0, a1, a2, a3, a4) SqQuat_Set((struct o_1027a740_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4))
+#define SqQuat_Set(a0, a1, a2, a3, a4) SqQuat_Set((struct o_10026de0_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4))

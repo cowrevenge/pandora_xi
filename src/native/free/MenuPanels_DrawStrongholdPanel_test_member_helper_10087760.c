@@ -1,20 +1,18 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10087760.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10087760 */
+#define XI_TYPED
 #include "MenuPanels_DrawStrongholdPanel_test_member_helper_10087760.h"
 #include "Acter_GetMaskedFlagByte_10087660.h"
 
-uint32_t MenuPanels_DrawStrongholdPanel_test_member_helper(uint32_t eax, uint32_t *out_eax)
+uintptr_t MenuPanels_DrawStrongholdPanel_test_member_helper(uint32_t eax, uintptr_t *out_eax)
 {
-Acter_GetMaskedFlagByte((uint32_t *)(uintptr_t)(out_eax));
-
-    /* neg al sets CF iff the original al was nonzero.
-       sbb eax, eax then makes eax either 0 or 0xFFFFFFFF.
-       and eax, 0x10480828 yields 0 or 0x10480828. */
-    if ((uint8_t)(*out_eax) != 0u)
+    Acter_GetMaskedFlagByte(out_eax);
+    if (((uint8_t)((uint32_t)(*out_eax))) != 0u)
     {
-        return 0x10480828u;
+        return (uintptr_t)(&g_10480828);
     }
-
     return 0u;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define MenuPanels_DrawStrongholdPanel_test_member_helper(a0, a1) ((uint32_t)(uintptr_t)MenuPanels_DrawStrongholdPanel_test_member_helper((a0), (uintptr_t *)(uintptr_t)(a1)))

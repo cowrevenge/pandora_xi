@@ -1,21 +1,27 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100d4540.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100d4540 */
+#define XI_TYPED
 #include "CXiSkeletonActor_FindListEntry_100d4540.h"
 
-void CXiSkeletonActor_FindListEntry(uint32_t *param_1, uint32_t param_2, uint32_t *out_eax)
+void CXiSkeletonActor_FindListEntry(struct o_100d4540_0 *param_1, uint32_t param_2, uintptr_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    iVar1 = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 2020u)));
-      while( 1 ) {
-        if (iVar1 == 0) {
-          *out_eax = (uint32_t)(0); return;
+    uintptr_t iVar1;
+    iVar1 = (uintptr_t)param_1->f_7e4;
+    while (1)
+    {
+        if (((struct o_100d4540_v0 *)iVar1) == 0)
+        {
+            *out_eax = 0;
+            return;
         }
-        if (xi_ld32(XI_PTR(unsigned char *, iVar1) + (12)) == param_2) break;
-        iVar1 = xi_ld32(XI_PTR(unsigned char *, iVar1) + (4));
-      }
-      *out_eax = (uint32_t)(iVar1); return;
-/* COW_LIFTED END */
+        if (((struct o_100d4540_v0 *)iVar1)->f_c == param_2)
+        {
+            break;
+        }
+        iVar1 = (uintptr_t)((struct o_100d4540_v0 *)iVar1)->f_4;
+    }
+    *out_eax = (uintptr_t)((struct o_100d4540_v0 *)iVar1);
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CXiSkeletonActor_FindListEntry(a0, a1, a2) CXiSkeletonActor_FindListEntry((struct o_100d4540_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2))

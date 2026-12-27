@@ -1,23 +1,22 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1026a640.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1026a640 */
+#define XI_TYPED
 #include "DeleteMediaType_1026a640.h"
 #include "FreeMediaType_1026a710.h"
 
-void DeleteMediaType(uint32_t param, uint32_t saved_ebp, uint32_t saved_ebx, uint32_t saved_edi, uint32_t saved_esi, uint32_t pnx_sp0_src, uint32_t *out_ebp, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_esi)
+void DeleteMediaType(struct o_10263de0_3 *param, uint32_t saved_ebp, uint32_t saved_ebx, uint32_t saved_edi, uintptr_t saved_esi, uintptr_t *out_ebp, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_esi)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_edx = 0u;
-if (param != 0u)
+    uintptr_t pnx_callee_edx = 0u;
+    if (param != 0)
     {
-
-        (FreeMediaType(XI_CAST(unsigned char *, (*out_ecx)), param, 0u, (pnx_esp - 0x8u), &pnx_callee_edx), 0u);
-
-        const uint32_t target = (XI_GLOBAL(uint32_t, 0x103294a8u));
-        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(param));
-
+        (FreeMediaType(((void *)(*out_ecx)), (struct o_1026a710_1 *)param, 0u, &pnx_callee_edx), 0u);
+        uint32_t target = g_103294a8;
+        XI_CALL((uintptr_t)target, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)param);
         *out_ebx = saved_ebx;
         *out_esi = saved_esi;
         *out_edi = saved_edi;
         *out_ebp = saved_ebp;
     }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define DeleteMediaType(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) DeleteMediaType((struct o_10263de0_3 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))

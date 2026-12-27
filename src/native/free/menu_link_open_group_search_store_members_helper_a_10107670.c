@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "menu_link_open_group_search_store_members_helper_a_10107670.h"
 
-void menu_link_open_group_search_store_members_helper_a(struct o_10107670_0 *param_1, uint32_t param_2)
+void menu_link_open_group_search_store_members_helper_a(struct o_10009710_1 *param_1, uint32_t param_2)
 {
     param_1->f_c = param_2;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define menu_link_open_group_search_store_members_helper_a(a0, a1) menu_link_open_group_search_store_members_helper_a((struct o_10107670_0 *)(uintptr_t)(a0), (a1))
+#define menu_link_open_group_search_store_members_helper_a(a0, a1) menu_link_open_group_search_store_members_helper_a((struct o_10009710_1 *)(uintptr_t)(a0), (a1))

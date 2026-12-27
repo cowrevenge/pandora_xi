@@ -1,24 +1,27 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100b9c70.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100b9c70 */
+#define XI_TYPED
 #include "XiEvent_CodeClearEventNpc_100b9c70.h"
 #include "XiActor_clear_event_npc_mode_10087db0.h"
+
+/* not converted yet: XiAtelBuff_fn_10092900 */
+#ifdef XI_JUDGE32
 #include "XiAtelBuff_fn_10092900_10092900.h"
-
-void XiEvent_CodeClearEventNpc(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+#define XiAtelBuff_fn_10092900(a0, a1, a2, a4) (XiAtelBuff_fn_10092900)((struct XiAtelBuff *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4))
+#else
+extern void XiAtelBuff_fn_10092900(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+#endif
+void XiEvent_CodeClearEventNpc(struct o_100b9100_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_edx = 0u;
-*out_esi = (*out_ecx);
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    if (xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + 4u * (uint32_t)(xi_ld16(XI_PTR(unsigned char *, param_1) + (2))))) != 0) {
-        *out_eax = (XiActor_clear_event_npc_mode(XI_CAST(uint32_t *, (*out_ecx))), 0u);
-        *out_eax = (XiAtelBuff_fn_10092900(XI_CAST(struct XiAtelBuff *, (*out_ecx)), (*out_edx), 0u, (pnx_esp - 0x4u), &pnx_callee_edx), 0u);
-      }
-      xi_st16(XI_PTR(unsigned char *, param_1) + (598), (uint16_t)((int16_t)xi_ld16(XI_PTR(unsigned char *, param_1) + (598)) + 1));
-      return;
-/* COW_LIFTED END */
+    uintptr_t pnx_callee_edx = 0u;
+    *out_esi = (uintptr_t)((struct o_100b9c70_3 *)(*out_ecx));
+    if (g_10480af0[(int32_t)((uint32_t)param_1->f_2)] != 0)
+    {
+        *out_eax = (XiActor_clear_event_npc_mode((struct o_10087db0_0 *)((struct o_100b9c70_3 *)(*out_ecx))), 0u);
+        *out_eax = (XiAtelBuff_fn_10092900((uintptr_t)((struct o_100b9c70_3 *)(*out_ecx)), (*out_edx), 0u, &pnx_callee_edx), 0u);
+    }
+    param_1->f_256 = (uint16_t)(((int16_t)param_1->f_256) + 1);
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiEvent_CodeClearEventNpc(a0, a1, a2, a3, a4, a5) XiEvent_CodeClearEventNpc((struct o_100b9100_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

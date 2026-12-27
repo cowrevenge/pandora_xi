@@ -2,9 +2,12 @@
 #define XI_TYPED
 #include "XiZone_Open_set_global_helper_a_101814b0.h"
 
-void XiZone_Open_set_global_helper_a(uint32_t param_1, uint32_t *out_eax)
+void XiZone_Open_set_global_helper_a(uint32_t param_1, uintptr_t *out_eax)
 {
     *out_eax = param_1;
     g_10377320 = param_1;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiZone_Open_set_global_helper_a(a0, a1) XiZone_Open_set_global_helper_a((a0), (uintptr_t *)(uintptr_t)(a1))

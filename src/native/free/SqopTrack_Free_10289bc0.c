@@ -1,21 +1,25 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10289bc0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10289bc0 */
+#define XI_TYPED
 #include "SqopTrack_Free_10289bc0.h"
 #include "SqopTrack_Reset_10289b60.h"
+
+/* not converted yet: sqMemFree */
+#ifdef XI_JUDGE32
 #include "sqMemFree_10276110.h"
-
-void SqopTrack_Free(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+#define sqMemFree(a0, a1, a2, a3, a5, a6, a7) ((uintptr_t)(uint32_t)(sqMemFree)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
+#else
+extern uintptr_t sqMemFree(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+void SqopTrack_Free(struct o_10009710_1 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    if (xi_ld32(XI_PTR(unsigned char *, param_1) + (12)) != 0) {
-        *out_eax = sqMemFree((*out_eax), 272340504u, 105u, 0u, (pnx_esp - 0x10u), out_eax, &pnx_callee_ecx, out_edx);
-      }
-      *out_eax = (SqopTrack_Reset(param_1, out_eax, &pnx_callee_ecx), (*out_eax));
-      return;
-/* COW_LIFTED END */
+    uintptr_t pnx_callee_ecx = 0u;
+    if (param_1->f_c != 0)
+    {
+        *out_eax = ((uint32_t)sqMemFree((*out_eax), (uintptr_t)(&g_103b9618), 105u, 0u, out_eax, &pnx_callee_ecx, out_edx));
+    }
+    *out_eax = (SqopTrack_Reset((struct o_10026de0_0 *)param_1, out_eax, &pnx_callee_ecx), (*out_eax));
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define SqopTrack_Free(a0, a1, a2, a3, a4) SqopTrack_Free((struct o_10009710_1 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

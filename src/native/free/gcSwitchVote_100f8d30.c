@@ -1,50 +1,65 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100f8d30.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100f8d30 */
+#define XI_TYPED
 #include "gcSwitchVote_100f8d30.h"
-#include "chat_sender_is_blacklisted_100e0a50.h"
-#include "gcSwitchVote_inner_step_100f8db0.h"
-#include "gcZoneSendQueSearch_100fc3c0.h"
 
-uint32_t gcSwitchVote(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_df, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: chat_sender_is_blacklisted */
+#ifdef XI_JUDGE32
+#include "chat_sender_is_blacklisted_100e0a50.h"
+#define chat_sender_is_blacklisted(a0, a1, a2, a3, a4, a6, a7, a8) (chat_sender_is_blacklisted)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8))
+#else
+extern void chat_sender_is_blacklisted(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+/* not converted yet: gcSwitchVote_inner_step */
+#ifdef XI_JUDGE32
+#include "gcSwitchVote_inner_step_100f8db0.h"
+#define gcSwitchVote_inner_step(a0, a1, a2, a3) (gcSwitchVote_inner_step)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3))
+#else
+extern void gcSwitchVote_inner_step(uintptr_t, uintptr_t, uintptr_t, uintptr_t);
+#endif
+/* not converted yet: gcZoneSendQueSearch */
+#ifdef XI_JUDGE32
+#include "gcZoneSendQueSearch_100fc3c0.h"
+#define gcZoneSendQueSearch(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, ...) ((uintptr_t)(uint32_t)(gcZoneSendQueSearch)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11)))
+#else
+extern uintptr_t gcZoneSendQueSearch(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
+#endif
+uint32_t gcSwitchVote(void *self, uintptr_t *arg1, uint32_t arg2, uint32_t in_df, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-unsigned af;
-    unsigned cf;
-    uint32_t eax;
-    uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
-    uint32_t esi;
-    unsigned of;
-    unsigned pf;
-    unsigned sf;
-    uint32_t t1;
-    uint32_t t10;
-    uint32_t t11;
+    uint32_t af;
+    uint32_t cf;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edi;
+    uintptr_t edx;
+    uintptr_t esi;
+    uint32_t of;
+    uint32_t pf;
+    uint32_t sf;
+    uintptr_t t1;
+    uintptr_t t10;
+    uintptr_t t11;
     uint32_t t12;
-    uint32_t t13;
-    uint32_t t2;
-    uint32_t t3;
+    uintptr_t t13;
+    uintptr_t t2;
+    uintptr_t t3;
     uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
-    uint32_t t9;
-    unsigned zf;
-    if ((XI_GLOBAL(uint32_t, 0x104dfd98u)) == 0u)
+    uintptr_t t5;
+    uintptr_t t6;
+    uintptr_t t7;
+    uintptr_t t8;
+    uintptr_t t9;
+    uint32_t zf;
+    if (g_104dfd98 == 0)
     {
-        eax = (XI_GLOBAL(uint32_t, 0x104dfd98u));
+        eax = g_104dfd98;
         goto L_100f8d88;
     }
-    *out_ecx = (uint32_t)(uintptr_t)(self);
+    *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 0xa1u, 0u, 0u, (*out_ecx), edi, edx, edx, 0xa1u, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t1 = gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 0xa1u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), edi, edx, edx, 0xa1u, out_eax, out_ecx, out_edx, 0xa1u, 0xa1u, 0u);
     t2 = (*out_ecx);
     t3 = (*out_edx);
-    if (t1 == 0u)
+    if (t1 == 0)
     {
         eax = t1;
         goto L_100f8d88;
@@ -54,11 +69,10 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     esi = t1;
     *out_ecx = ecx;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x8u;
-    t4 = (gcSwitchVote_inner_step(esi + 5u, arg1, 0xfu, arg1), 0u);
+    t4 = (gcSwitchVote_inner_step(esi + 5u, (uintptr_t)arg1, 0xfu, (uintptr_t)arg1), 0u);
     t5 = (*out_ecx);
     t6 = (*out_edx);
-    if (xi_ld8(XI_PTR(unsigned char *, esi) + (5)) != 0u)
+    if (((struct o_100f8d30_v11 *)esi)->f_5 != 0u)
     {
         ecx = t5;
         edx = t6;
@@ -66,14 +80,13 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     }
     else
     {
-        eax = (t4 & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, esi) + (5));
+        eax = (t4 & 0xffffff00u) | ((struct o_100f8d30_v11 *)esi)->f_5;
         ecx = t5;
         edx = t6;
         edi = esi + 5u;
         *out_ecx = ecx;
         *out_edx = edx;
-        pnx_esp = pnx_sp0_src - 0x8u;
-        (gcSwitchVote_inner_step(edi, 0x104df910u, 0xfu, eax), 0u);
+        (gcSwitchVote_inner_step(edi, (uintptr_t)(g_104df910), 0xfu, eax), 0u);
         t7 = (*out_ecx);
         t8 = (*out_edx);
         ecx = t7;
@@ -81,21 +94,20 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     }
     *out_ecx = ecx;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x8u;
-    t9 = (chat_sender_is_blacklisted(edi, 0u, 0u, edi, esi, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t9 = (chat_sender_is_blacklisted(edi, 0u, 0u, edi, esi, out_eax, out_ecx, out_edx), (*out_eax));
     t10 = (*out_ecx);
     t11 = (*out_edx);
-    if (t9 == 0u)
+    if (t9 == 0)
     {
         ecx = t10;
         edx = t11;
         goto L_100f8d8d;
     }
     eax = t9;
-L_100f8d88: ;
-    return eax & 0xffffff00u;
-L_100f8d8d: ;
-    xi_st8(XI_PTR(unsigned char *, esi) + (4), (uint8_t)((uint8_t)arg2));
+L_100f8d88:;
+    return (uint32_t)eax & 0xffffff00u;
+L_100f8d8d:;
+    ((struct o_100f8d30_v11 *)esi)->f_4 = (uint8_t)((uint8_t)arg2);
     eax = 0u;
     ecx = 0xffffffffu;
     cf = 0u;
@@ -104,11 +116,32 @@ L_100f8d8d: ;
     zf = 0u;
     sf = 1u;
     of = 0u;
-    while (ecx) { { uint8_t a = (uint8_t)eax, b = xi_ld8(XI_PTR(unsigned char *, edi) + (0)), r = (uint8_t)(a - b); cf = a < b; of = ((a ^ b) & (a ^ r)) >> 7 & 1u; af = ((a ^ b ^ r) >> 4) & 1u; zf = r == 0; sf = (r >> 7) & 1u; pf = PARITY(r); } edi += (in_df ? (uint32_t)-1 : 1u); ecx--; if (zf) break; }
-    t12 = ~ecx - 1u;
-    *out_eax = eax;
-    pnx_esp = pnx_sp0_src - 0x8u;
-    t13 = pnx_gcall_at(pnx_esp, 0x100fc4d0u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(esi), 6u, (uint32_t)(uintptr_t)(t12));
-    return (t13 & 0xffffff00u) | 1u;
-    return eax;
+    while ((uint32_t)ecx)
+    {
+        {
+            uint8_t a = (uint8_t)((uint32_t)eax);
+            uint8_t b = *((uint8_t *)edi);
+            uint8_t r = (uint8_t)(a - b);
+            cf = a < b;
+            of = (((a ^ b) & (a ^ r)) >> 7) & 1u;
+            af = (((a ^ b) ^ r) >> 4) & 1u;
+            zf = r == 0;
+            sf = (r >> 7) & 1u;
+            pf = PARITY(r);
+        }
+        edi = (uint32_t)edi + (in_df ? (-1) : 1u);
+        ecx--;
+        if (zf)
+        {
+            break;
+        }
+    }
+    t12 = (~((uint32_t)ecx)) - 1u;
+    *out_eax = (uint32_t)eax;
+    t13 = XI_CALL((uintptr_t)c_100fc4d0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)esi, (uintptr_t)6u, (uintptr_t)t12);
+    return ((uint32_t)t13 & 0xffffff00u) | 1u;
+    return (uint32_t)eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define gcSwitchVote(a0, a1, a2, a3, a4, a5, a6, a7, a8) gcSwitchVote((void *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))

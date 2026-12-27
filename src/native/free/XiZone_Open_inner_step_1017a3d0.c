@@ -1,20 +1,22 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1017a3d0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1017a3d0 */
+#define XI_TYPED
 #include "XiZone_Open_inner_step_1017a3d0.h"
+
+/* not converted yet: XiZone_Open_inner_step_inner_step */
+#ifdef XI_JUDGE32
 #include "XiZone_Open_inner_step_inner_step_10167520.h"
-
-void XiZone_Open_inner_step(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+#define XiZone_Open_inner_step_inner_step(a0, a1, a3, a4, a5, a6) (XiZone_Open_inner_step_inner_step)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
+#else
+extern void XiZone_Open_inner_step_inner_step(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+void XiZone_Open_inner_step(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_esi = 0u;
-*out_eax = (XI_GLOBAL(uint32_t, 0x1065cb04u));
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    (XiZone_Open_inner_step_inner_step((*out_ecx), (*out_eax), (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (*out_eax));
-      return;
-/* COW_LIFTED END */
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    *out_eax = g_1065cb04;
+    (XiZone_Open_inner_step_inner_step((uintptr_t)((struct o_1017a3d0_2 *)(*out_ecx)), (*out_eax), out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (uint32_t)(*out_eax));
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiZone_Open_inner_step(a0, a1, a2, a3) XiZone_Open_inner_step((uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

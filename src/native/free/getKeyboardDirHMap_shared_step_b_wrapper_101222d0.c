@@ -1,21 +1,26 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101222d0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101222d0 */
+#define XI_TYPED
 #include "getKeyboardDirHMap_shared_step_b_wrapper_101222d0.h"
-#include "getKeyboardDirHMap_shared_step_b_10121530.h"
 
-uint32_t getKeyboardDirHMap_shared_step_b_wrapper(uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
+/* not converted yet: getKeyboardDirHMap_shared_step_b */
+#ifdef XI_JUDGE32
+#include "getKeyboardDirHMap_shared_step_b_10121530.h"
+#define getKeyboardDirHMap_shared_step_b(a0, a1) (getKeyboardDirHMap_shared_step_b)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1))
+#else
+extern void getKeyboardDirHMap_shared_step_b(uintptr_t, uintptr_t *);
+#endif
+uint32_t getKeyboardDirHMap_shared_step_b_wrapper(uint32_t in_edx, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-uint32_t eax;
+    uintptr_t pnx_callee_eax = 0u;
+    uint32_t eax;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
-
     *out_edx = in_edx;
     getKeyboardDirHMap_shared_step_b(4u, &pnx_callee_eax);
-    t1 = pnx_callee_eax;
-    t2 = (*out_edx);
-    if ((uint8_t)t1 == 0u)
+    t1 = (uint32_t)pnx_callee_eax;
+    t2 = (uint32_t)(*out_edx);
+    if (((uint8_t)t1) == 0u)
     {
         eax = t1;
         edx = t2;
@@ -24,11 +29,14 @@ uint32_t eax;
     eax = t1;
     edx = t2;
     *out_edx = edx;
-    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(float, 0x1032961cu)));
+    xi_fpush(pnx_st, pnx_top, (double)g_1032961c);
     return eax;
-L_101222e5: ;
+L_101222e5:;
     *out_edx = edx;
-    xi_fpush(pnx_st, pnx_top, (double)(XI_GLOBAL(float, 0x103295d8u)));
+    xi_fpush(pnx_st, pnx_top, (double)g_103295d8);
     return eax;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define getKeyboardDirHMap_shared_step_b_wrapper(a0, a1, a2, a3, a4) getKeyboardDirHMap_shared_step_b_wrapper((a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a4))

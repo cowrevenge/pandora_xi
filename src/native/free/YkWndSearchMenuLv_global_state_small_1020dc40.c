@@ -1,16 +1,15 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1020dc40.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1020dc40 */
+#define XI_TYPED
 #include "YkWndSearchMenuLv_global_state_small_1020dc40.h"
 
 uint32_t YkWndSearchMenuLv_global_state_small(uint32_t in_eax)
 {
-uint32_t t1;
-    uint32_t t2;
-
-    t1 = (XI_GLOBAL(uint8_t, 0x10485641u));
-    t2 = (XI_GLOBAL(uint32_t, 0x106644acu));
-    xi_st16(XI_PTR(unsigned char *, t2) + (24), (uint16_t)((uint16_t)t1));
-    xi_st16(XI_PTR(unsigned char *, t2) + (26), (uint16_t)((uint16_t)t1));
+    uint32_t t1;
+    struct o_1020dc40_v0 *t2;
+    t1 = *((uint8_t *)((unsigned char *)&g_10485640.f_0_4 + 1));
+    t2 = g_106644ac;
+    t2->f_18 = (uint16_t)((uint16_t)t1);
+    t2->f_1a = (uint16_t)((uint16_t)t1);
     return (((in_eax & 0xffff0000u) | t1) & 0xffffff00u) | 1u;
     return 0u;
 }

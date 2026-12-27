@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "CMoSchedularTask_Interpret_get_member_helper_s_1005e880.h"
 
-void CMoSchedularTask_Interpret_get_member_helper_s(struct o_1005e880_0 *param_1, uint32_t *out_eax)
+void CMoSchedularTask_Interpret_get_member_helper_s(struct o_1005e880_0 *param_1, uintptr_t *out_eax)
 {
     *out_eax = (uint32_t)((uint32_t)((uint32_t)param_1->f_12));
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CMoSchedularTask_Interpret_get_member_helper_s(a0, a1) CMoSchedularTask_Interpret_get_member_helper_s((struct o_1005e880_0 *)(uintptr_t)(a0), (a1))
+#define CMoSchedularTask_Interpret_get_member_helper_s(a0, a1) CMoSchedularTask_Interpret_get_member_helper_s((struct o_1005e880_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

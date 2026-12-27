@@ -1,16 +1,14 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10049290.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10049290 */
+#define XI_TYPED
 #include "YmGenerater_OnDeleteCaster_10049290.h"
 #include "YmAttachments_YmAttachments_OnDeleteCaster_1003b750.h"
 
-void YmGenerater_OnDeleteCaster(uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void YmGenerater_OnDeleteCaster(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *out_eax = (YmAttachments_YmAttachments_OnDeleteCaster(XI_CAST(struct YmAttachments *, (*out_ecx)), 1u, (*out_edx), (pnx_esp - 0x8u), out_edx), 0u);
-      *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(0) & 0xffu)); return;
-/* COW_LIFTED END */
+    *out_eax = (YmAttachments_YmAttachments_OnDeleteCaster((struct o_1003b750_0 *)((struct o_10049290_2 *)(*out_ecx)), 1u, (*out_edx), out_edx), 0u);
+    *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (0 & 0xffu));
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YmGenerater_OnDeleteCaster(a0, a1, a2, a3) YmGenerater_OnDeleteCaster((uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

@@ -2,8 +2,11 @@
 #define XI_TYPED
 #include "XiEvent_CodeDeliveryBox_touch_globals_helper_10014d60.h"
 
-void XiEvent_CodeDeliveryBox_touch_globals_helper(uint32_t *out_eax)
+void XiEvent_CodeDeliveryBox_touch_globals_helper(uintptr_t *out_eax)
 {
-    *out_eax = ((struct o_10014d20_ecx *)g_104568fc)->f_38;
+    *out_eax = ((struct o_10014d20_v0 *)g_104568fc)->f_38;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiEvent_CodeDeliveryBox_touch_globals_helper(a0) XiEvent_CodeDeliveryBox_touch_globals_helper((uintptr_t *)(uintptr_t)(a0))

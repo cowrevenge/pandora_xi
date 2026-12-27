@@ -1,34 +1,26 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100562b0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100562b0 */
+#define XI_TYPED
 #include "YmResource_DisintegrateAll_100562b0.h"
 
-uint32_t YmResource_DisintegrateAll(unsigned char *self, uint32_t edx, uint32_t in_edx)
+uint32_t YmResource_DisintegrateAll(struct o_100562b0_0 *self, uint32_t edx, uint32_t in_edx)
 {
-    uint32_t ecx = 0u;
-ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x30u));
-    /* Process offset 0x10 relative to adjusted ecx (which is 0x40 relative to original self) */
-    uint32_t eax = xi_ld32(XI_PTR(unsigned char *, ecx) + (16));
-    eax += ecx;
-    xi_st32(XI_PTR(unsigned char *, ecx) + (16), (uint32_t)(eax));
-
-    /* Process offset 0x14 relative to adjusted ecx (which is 0x44 relative to original self) */
-    eax = xi_ld32(XI_PTR(unsigned char *, ecx) + (20));
-    eax += ecx;
-    xi_st32(XI_PTR(unsigned char *, ecx) + (20), (uint32_t)(eax));
-
-    /* Process offset 0x18 relative to adjusted ecx (which is 0x48 relative to original self) */
-    eax = xi_ld32(XI_PTR(unsigned char *, ecx) + (24));
-    eax += ecx;
-    xi_st32(XI_PTR(unsigned char *, ecx) + (24), (uint32_t)(eax));
-
-    /* Process offset 0x1c relative to adjusted ecx (which is 0x4C relative to original self) */
-    eax = xi_ld32(XI_PTR(unsigned char *, ecx) + (28));
-    eax += ecx;
-    xi_st32(XI_PTR(unsigned char *, ecx) + (28), (uint32_t)(eax));
-
-    /* edx is not modified by this function sequence, so we leave in_edx alone in the adapter. 
-       The judge compares all of eax and edx. Since edx isn't touched here, it retains its entry value.
-       We return eax which holds the result of the last addition. */
+    uintptr_t ecx = 0u;
+    ecx = (uintptr_t)(&self->p_30);
+    uint32_t eax = ((struct o_100562b0_v0 *)ecx)->f_10;
+    eax += (uint32_t)ecx;
+    ((struct o_100562b0_v0 *)ecx)->f_10 = eax;
+    eax = ((struct o_100562b0_v0 *)ecx)->f_14;
+    eax += (uint32_t)ecx;
+    ((struct o_100562b0_v0 *)ecx)->f_14 = eax;
+    eax = ((struct o_100562b0_v0 *)ecx)->f_18;
+    eax += (uint32_t)ecx;
+    ((struct o_100562b0_v0 *)ecx)->f_18 = eax;
+    eax = ((struct o_100562b0_v0 *)ecx)->f_1c;
+    eax += (uint32_t)ecx;
+    ((struct o_100562b0_v0 *)ecx)->f_1c = eax;
     return eax;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YmResource_DisintegrateAll(a0, a1, a2) YmResource_DisintegrateAll((struct o_100562b0_0 *)(uintptr_t)(a0), (a1), (a2))

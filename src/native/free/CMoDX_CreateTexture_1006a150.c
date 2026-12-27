@@ -1,28 +1,38 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1006a150.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1006a150 */
+#define XI_TYPED
 #include "CMoDX_CreateTexture_1006a150.h"
-#include "KO_MapLocation_fn_1000a6e0_1000a6e0.h"
 
-void CMoDX_CreateTexture(uint32_t pnx_entry, unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t pnx_sp0_src, uint32_t *out_eax)
+/* not converted yet: KO_MapLocation_fn_1000a6e0 */
+#ifdef XI_JUDGE32
+#include "KO_MapLocation_fn_1000a6e0_1000a6e0.h"
+#define KO_MapLocation_fn_1000a6e0(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11, a12, a13, a14, a15, a16, ...) ((uintptr_t)(uint32_t)(KO_MapLocation_fn_1000a6e0)((struct KO_MapLocation *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16)))
+#else
+extern uintptr_t KO_MapLocation_fn_1000a6e0(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
+#endif
+void CMoDX_CreateTexture(uint32_t pnx_entry, struct o_1006a150_1 *self, uint32_t arg1, uint32_t arg2, uintptr_t arg3, uintptr_t *out_eax)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ebp = 0u;
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    uint32_t pnx_callee_esi = 0u;
-uint32_t eax;
-    uint32_t t1;
-    ;
+    uintptr_t pnx_callee_ebp = 0u;
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_edx = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t eax;
+    uintptr_t t1;
     switch (pnx_entry)
     {
-    case 0x1006a16eu: eax = (*out_eax); goto E_1006a16e;
-    default: break;
+        case 1:
+            eax = (*out_eax);
+            goto E_1006a16e;
+        default:
+            break;
     }
-E_1006a150:
+E_1006a150:;
     *out_eax = arg1;
-    t1 = KO_MapLocation_fn_1000a6e0(XI_CAST(struct KO_MapLocation *, xi_ld32(self + (3528))), arg1, arg2, arg3, 1u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
+    t1 = KO_MapLocation_fn_1000a6e0(self->f_dc8, arg1, arg2, arg3, 1u, 0u, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi, arg3, 1u, 0u, arg1, arg2);
     eax = t1;
-E_1006a16e:
+E_1006a16e:;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CMoDX_CreateTexture(a0, a1, a2, a3, a4, a5, a6) CMoDX_CreateTexture(((a0) == 0x1006a16eu ? 1u : 0u), (struct o_1006a150_1 *)(uintptr_t)(a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6))

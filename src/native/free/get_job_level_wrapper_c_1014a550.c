@@ -1,20 +1,32 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1014a550.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1014a550 */
+#define XI_TYPED
 #include "get_job_level_wrapper_c_1014a550.h"
-#include "get_job_level_100f0fb0.h"
 
-uint32_t get_job_level_wrapper_c(uint32_t arg1, uint32_t pnx_sp0_src, uint32_t *out_eax)
+/* not converted yet: get_job_level */
+#ifdef XI_JUDGE32
+#include "get_job_level_100f0fb0.h"
+#define get_job_level(a0, a1) ((uintptr_t)(uint32_t)(get_job_level)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1)))
+#else
+extern uintptr_t get_job_level(uintptr_t, uintptr_t);
+#endif
+uint32_t get_job_level_wrapper_c(uintptr_t arg1, uintptr_t *out_eax)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t t1;
-    if ((uint8_t)arg1 < 1u) goto L_1014a56d;
-    if ((uint8_t)arg1 > 0x16u) goto L_1014a56d;
+    uintptr_t t1;
+    if (((uint8_t)arg1) < 1u)
+    {
+        goto L_1014a56d;
+    }
+    if (((uint8_t)arg1) > 0x16u)
+    {
+        goto L_1014a56d;
+    }
     *out_eax = arg1;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t1 = get_job_level(arg1, 0u);
-    return (t1 & 0xffffff00u) | (uint8_t)t1 >= 0x63u;
-L_1014a56d: ;
-    return arg1 & 0xffffff00u;
+    return ((uint32_t)t1 & 0xffffff00u) | (((uint8_t)t1) >= 0x63u);
+L_1014a56d:;
+    return (uint32_t)arg1 & 0xffffff00u;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define get_job_level_wrapper_c(a0, a1, a2) get_job_level_wrapper_c((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2))

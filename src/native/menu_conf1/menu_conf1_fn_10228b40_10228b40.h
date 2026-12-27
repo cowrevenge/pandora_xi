@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void menu_conf1_fn_10228b40(struct x_menu_conf1 *self);
+void menu_conf1_fn_10228b40(uint8_t *self);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define menu_conf1_fn_10228b40(a0) menu_conf1_fn_10228b40((struct x_menu_conf1 *)(uintptr_t)(a0))
+#define menu_conf1_fn_10228b40(a0) menu_conf1_fn_10228b40((uint8_t *)(uintptr_t)(a0))
 #endif

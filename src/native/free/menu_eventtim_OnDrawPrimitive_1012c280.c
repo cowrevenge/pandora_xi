@@ -1,40 +1,50 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1012c280.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1012c280 */
+#define XI_TYPED
 #include "menu_eventtim_OnDrawPrimitive_1012c280.h"
-#include "CTkMenuCtrlData_GetWindowLocate_10118f70.h"
 #include "menu_eventtim_OnDrawPrimitive_step_format_hours_minutes_seconds_1012c2d0.h"
 
-void menu_eventtim_OnDrawPrimitive(unsigned char *self, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_edx)
+/* not converted yet: CTkMenuCtrlData_GetWindowLocate */
+#ifdef XI_JUDGE32
+#include "CTkMenuCtrlData_GetWindowLocate_10118f70.h"
+#define CTkMenuCtrlData_GetWindowLocate(a0, a1, a2, a4, a5, a6, a7, a8, a9, a10) (CTkMenuCtrlData_GetWindowLocate)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a4), (a5), (a6), (a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10))
+#else
+extern void CTkMenuCtrlData_GetWindowLocate(uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+void menu_eventtim_OnDrawPrimitive(struct o_1012c280_0 *self, uint32_t in_edi, uint32_t in_edx, uintptr_t *in_esi, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
+    uint32_t l_1c;
+    uint32_t l_18;
+    uintptr_t l_14;
+    uint32_t l_10;
+    uintptr_t l_c;
+    struct o_n5366 l_8;
+    uint16_t l_4;
+    uint16_t l_2;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
     double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x1cu;
-uint32_t eax;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
+    uint32_t pnx_callee_top = 0u;
+    uintptr_t eax;
+    uintptr_t edx;
+    struct o_1012c280_v3 *t1;
+    uintptr_t t2;
+    uintptr_t t3;
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
-    uint32_t t7;
-;
-    xi_st32(pnx_sp0 + (-12), (uint32_t)(in_esi));
-    xi_st32(pnx_sp0 + (-16), (uint32_t)(in_edi));
-    xi_st32(pnx_sp0 + (-20), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))));
-    t1 = xi_ld32(self + (8));
-    xi_st16(pnx_sp0 + (-8), (uint16_t)(0u));
-    xi_st16(pnx_sp0 + (-6), (uint16_t)(0u));
-    xi_st16(pnx_sp0 + (-4), (uint16_t)(0u));
-    xi_st16(pnx_sp0 + (-2), (uint16_t)(0u));
+    uintptr_t t7;
+    l_c = (uintptr_t)in_esi;
+    l_10 = in_edi;
+    l_14 = (uintptr_t)(&l_8);
+    t1 = self->f_8;
+    l_8.f_0_2 = (uint16_t)0u;
+    ((struct o_10136900_v3 *)((unsigned char *)&l_8.f_0_4 + 2))->f_0_2 = (uint16_t)0u;
+    l_4 = (uint16_t)0u;
+    l_2 = (uint16_t)0u;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x20u);
-    t2 = (CTkMenuCtrlData_GetWindowLocate(XI_CAST(unsigned char *, t1), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), in_esi, (pnx_esp - 0x8u), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
+    t2 = (CTkMenuCtrlData_GetWindowLocate((uintptr_t)t1, (uintptr_t)(&l_8), (uintptr_t)in_esi, (uintptr_t)(&l_8), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
     t3 = (*out_edx);
-    if (xi_ld32(self + (32)) != 0u)
+    if (self->f_20 != 0u)
     {
         eax = t2;
         edx = t3;
@@ -42,14 +52,13 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x20u);
     else
     {
         eax = t2;
-        xi_st32(pnx_sp0 + (-20), (uint32_t)(1u));
-        t4 = xi_ld32(pnx_sp0 + (-6));
-        xi_st32(pnx_sp0 + (-24), (uint32_t)(t4));
-        t5 = xi_ld32(pnx_sp0 + (-8));
-        xi_st32(pnx_sp0 + (-28), (uint32_t)(t5));
+        l_14 = 1u;
+        t4 = ((struct o_10136900_v3 *)((unsigned char *)&l_8.f_0_4 + 2))->f_0_4;
+        l_18 = t4;
+        t5 = l_8.f_0_4;
+        l_1c = t5;
         *out_edx = t5;
-        pnx_esp = pnx_sp0_src - 0x10u;
-    t6 = (uint32_t)(uintptr_t)((menu_eventtim_OnDrawPrimitive_step_format_hours_minutes_seconds((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), t5, t4, 1u, eax, 0u, in_edi, (*out_edx), in_esi, (pnx_esp - 0x10u), &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u));
+        t6 = (uint32_t)((uint32_t)(menu_eventtim_OnDrawPrimitive_step_format_hours_minutes_seconds((struct o_1012c2d0_0 *)self, t5, t4, 1u, eax, 0u, in_edi, (uint32_t)(*out_edx), in_esi, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, out_edx), 0u));
         t7 = (*out_edx);
         eax = t6;
         edx = t7;
@@ -57,3 +66,6 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x20u);
     *out_edx = edx;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define menu_eventtim_OnDrawPrimitive(a0, a1, a2, a3, a4, a5) menu_eventtim_OnDrawPrimitive((struct o_1012c280_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5))

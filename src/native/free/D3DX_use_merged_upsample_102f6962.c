@@ -1,108 +1,110 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102f6962.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102f6962 */
+#define XI_TYPED
 #include "D3DX_use_merged_upsample_102f6962.h"
 
-uint32_t D3DX_use_merged_upsample(uint32_t in_eax, uint32_t in_edx, uint32_t *out_edx)
+uint32_t D3DX_use_merged_upsample(uint32_t in_eax, struct o_102f6962_1 *in_edx, uintptr_t *out_edx)
 {
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
-
-    if (xi_ld8(XI_PTR(unsigned char *, in_edx) + (72)) != 0u)
+    uint32_t eax;
+    struct o_102f6962_v22 *ecx;
+    uintptr_t edx;
+    if (in_edx->f_48 != 0u)
     {
         eax = in_eax;
-        edx = in_edx;
+        edx = (uintptr_t)in_edx;
         goto L_102f69d0;
     }
-    if (xi_ld8(XI_PTR(unsigned char *, in_edx) + (264)) != 0u)
+    if (in_edx->f_108 != 0u)
     {
         eax = in_eax;
-        edx = in_edx;
+        edx = (uintptr_t)in_edx;
         goto L_102f69d0;
     }
-    if (xi_ld32(XI_PTR(unsigned char *, in_edx) + (36)) != 3u)
+    if (in_edx->f_24 != 3u)
     {
         eax = in_eax;
-        edx = in_edx;
+        edx = (uintptr_t)in_edx;
         goto L_102f69d0;
     }
-    if (xi_ld32(XI_PTR(unsigned char *, in_edx) + (32)) != 3u)
+    if (in_edx->f_20 != 3u)
     {
         eax = in_eax;
-        edx = in_edx;
+        edx = (uintptr_t)in_edx;
         goto L_102f69d0;
     }
-    if (xi_ld32(XI_PTR(unsigned char *, in_edx) + (40)) != 2u)
+    if (in_edx->f_28 != 2u)
     {
         eax = in_eax;
-        edx = in_edx;
+        edx = (uintptr_t)in_edx;
         goto L_102f69d0;
     }
-    if (xi_ld32(XI_PTR(unsigned char *, in_edx) + (100)) != 3u)
+    if (in_edx->f_64 != 3u)
     {
         eax = in_eax;
-        edx = in_edx;
+        edx = (uintptr_t)in_edx;
         goto L_102f69d0;
     }
-    if (xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, in_edx) + (196))) + (8)) != 2u)
+    if (in_edx->f_c4->f_8 != 2u)
     {
         eax = in_eax;
-        edx = in_edx;
+        edx = (uintptr_t)in_edx;
         goto L_102f69d0;
     }
-    ecx = xi_ld32(XI_PTR(unsigned char *, in_edx) + (196));
-    if (xi_ld32(XI_PTR(unsigned char *, ecx) + (92)) != 1u)
+    ecx = in_edx->f_c4;
+    if (ecx->f_5c != 1u)
     {
         eax = 1u;
-        edx = in_edx;
+        edx = (uintptr_t)in_edx;
         goto L_102f69d0;
     }
-    if (xi_ld32(XI_PTR(unsigned char *, ecx) + (176)) != 1u)
+    if (ecx->f_b0 != 1u)
     {
         eax = 1u;
-        edx = in_edx;
+        edx = (uintptr_t)in_edx;
         goto L_102f69d0;
     }
-    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, ecx) + (12)) > 2)
+    if (((int32_t)ecx->f_c) > 2)
     {
         eax = 1u;
-        edx = in_edx;
+        edx = (uintptr_t)in_edx;
         goto L_102f69d0;
     }
-    if (xi_ld32(XI_PTR(unsigned char *, ecx) + (96)) != 1u)
+    if (ecx->f_60 != 1u)
     {
         eax = 1u;
-        edx = in_edx;
+        edx = (uintptr_t)in_edx;
         goto L_102f69d0;
     }
-    if (xi_ld32(XI_PTR(unsigned char *, ecx) + (180)) != 1u)
+    if (ecx->f_b4 != 1u)
     {
         eax = 1u;
-        edx = in_edx;
+        edx = (uintptr_t)in_edx;
         goto L_102f69d0;
     }
-    if (xi_ld32(XI_PTR(unsigned char *, ecx) + (36)) != xi_ld32(XI_PTR(unsigned char *, in_edx) + (276)))
+    if (ecx->f_24 != in_edx->f_114)
     {
         eax = 1u;
-        edx = xi_ld32(XI_PTR(unsigned char *, in_edx) + (276));
+        edx = in_edx->f_114;
         goto L_102f69d0;
     }
-    edx = xi_ld32(XI_PTR(unsigned char *, in_edx) + (276));
-    if (xi_ld32(XI_PTR(unsigned char *, ecx) + (120)) != edx)
+    edx = in_edx->f_114;
+    if (ecx->f_78 != ((uint32_t)edx))
     {
         eax = 1u;
         goto L_102f69d0;
     }
-    if (xi_ld32(XI_PTR(unsigned char *, ecx) + (204)) == edx)
+    if (ecx->f_cc == ((uint32_t)edx))
     {
         eax = 1u;
         goto L_102f69d2;
     }
     eax = 1u;
-L_102f69d0: ;
+L_102f69d0:;
     eax = eax & 0xffffff00u;
-L_102f69d2: ;
+L_102f69d2:;
     *out_edx = edx;
     return eax;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define D3DX_use_merged_upsample(a0, a1, a2) D3DX_use_merged_upsample((a0), (struct o_102f6962_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

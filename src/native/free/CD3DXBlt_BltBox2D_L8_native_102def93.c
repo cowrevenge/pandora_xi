@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CD3DXBlt_BltBox2D_L8_native_102def93.h"
 
-uint32_t CD3DXBlt_BltBox2D_L8_native(uintptr_t self, uint32_t in_fcw, uint32_t *out_fcw)
+uint32_t CD3DXBlt_BltBox2D_L8_native(uintptr_t self, uint32_t in_fcw, uintptr_t *out_fcw)
 {
     uint32_t t1;
     uint32_t t2;
@@ -17,4 +17,4 @@ uint32_t CD3DXBlt_BltBox2D_L8_native(uintptr_t self, uint32_t in_fcw, uint32_t *
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CD3DXBlt_BltBox2D_L8_native(a0, a1, a2) CD3DXBlt_BltBox2D_L8_native((uintptr_t)(uintptr_t)(a0), (a1), (a2))
+#define CD3DXBlt_BltBox2D_L8_native(a0, a1, a2) CD3DXBlt_BltBox2D_L8_native((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2))

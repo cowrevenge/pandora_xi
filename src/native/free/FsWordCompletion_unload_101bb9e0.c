@@ -1,101 +1,98 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101bb9e0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101bb9e0 */
+#define XI_TYPED
 #include "FsWordCompletion_unload_101bb9e0.h"
 #include "FsWordCompletion__clearAllData_101bc720.h"
 #include "FsWordCompletion_free_buffer_101bca30.h"
 #include "operator_delete_10311bf0.h"
 
-uint32_t FsWordCompletion_unload(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uint32_t FsWordCompletion_unload(struct o_101bb9e0_0 *self, uintptr_t in_eax, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t edi;
+    uintptr_t eax;
+    struct o_10003710_v50 *edi;
     uint32_t edx;
     uint32_t t1;
-    uint32_t t10;
+    uintptr_t t10;
     uint32_t t11;
     uint32_t t12;
     uint32_t t13;
     uint32_t t14;
-    uint32_t t15;
+    uintptr_t t15;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
-    uint32_t t5;
+    uintptr_t t5;
     uint32_t t6;
     uint32_t t7;
     uint32_t t8;
     uint32_t t9;
-    if (xi_ld8(self + (0)) == 0u)
+    if (self->f_0 == 0u)
     {
         eax = in_eax;
         edx = in_edx;
     }
     else
     {
-        if (xi_ld32(self + (520)) == 0u)
+        if (self->f_208 == 0)
         {
             edx = in_edx;
         }
         else
         {
-            edi = xi_ld32(self + (520));
+            edi = self->f_208;
             *out_eax = in_eax;
             *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-            t1 = (FsWordCompletion_free_buffer(edi, eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
-            t2 = (*out_ecx);
-            t3 = (*out_edx);
+            t1 = (FsWordCompletion_free_buffer((uint32_t *)edi, eax, out_edx), 0u);
+            t2 = (uint32_t)(*out_ecx);
+            t3 = (uint32_t)(*out_edx);
             *out_edx = t3;
-            operator_delete(edi, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_ecx));
-            t4 = (*out_edx);
+            operator_delete((uintptr_t)edi, out_eax, out_ecx);
+            t4 = (uint32_t)(*out_edx);
             edx = t4;
         }
-        xi_st32(self + (520), (uint32_t)(0u));
+        self->f_208 = 0;
         *out_edx = edx;
-        pnx_esp = pnx_sp0_src - 0x10u;
-    t5 = (uint32_t)(uintptr_t)((FsWordCompletion__clearAllData((uint32_t)(uintptr_t)(self), (pnx_esp - 0x4u), out_eax, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax)));
-        t6 = (*out_edx);
-        xi_st8(self + (0), (uint8_t)(0u));
-        xi_st32(self + (548), (uint32_t)(0u));
-        xi_st32(self + (552), (uint32_t)(0u));
+        t5 = (FsWordCompletion__clearAllData((struct o_10009710_1 *)self, out_eax, out_edx), (*out_eax));
+        t6 = (uint32_t)(*out_edx);
+        self->f_0 = (uint8_t)0u;
+        self->f_224 = 0u;
+        self->f_228 = 0u;
         eax = t5;
         edx = t6;
     }
-    if (xi_ld32(self + (528)) != 0u)
+    if (self->f_210 != 0)
     {
-        edi = xi_ld32(self + (528));
+        edi = self->f_210;
         *out_eax = eax;
         *out_edx = edx;
-        pnx_esp = pnx_sp0_src - 0x10u;
-        t7 = (FsWordCompletion_free_buffer(edi, eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
-        t8 = (*out_ecx);
-        t9 = (*out_edx);
+        t7 = (FsWordCompletion_free_buffer((uint32_t *)edi, eax, out_edx), 0u);
+        t8 = (uint32_t)(*out_ecx);
+        t9 = (uint32_t)(*out_edx);
         *out_edx = t9;
-        t10 = operator_delete(edi, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_ecx));
-        t11 = (*out_edx);
-        xi_st32(self + (528), (uint32_t)(0u));
-        xi_st32(self + (536), (uint32_t)(0xffffffffu));
-        xi_st32(self + (540), (uint32_t)(0xffffffffu));
-        xi_st32(self + (544), (uint32_t)(0xffffffffu));
+        t10 = operator_delete((uintptr_t)edi, out_eax, out_ecx);
+        t11 = (uint32_t)(*out_edx);
+        self->f_210 = 0;
+        self->f_218 = 0xffffffffu;
+        self->f_21c = 0xffffffffu;
+        self->f_220 = 0xffffffffu;
         eax = t10;
         edx = t11;
     }
-    if (xi_ld32(self + (524)) != 0u)
+    if (self->f_20c != 0)
     {
-        edi = xi_ld32(self + (524));
+        edi = self->f_20c;
         *out_eax = eax;
         *out_edx = edx;
-        pnx_esp = pnx_sp0_src - 0x10u;
-        t12 = (FsWordCompletion_free_buffer(edi, eax, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_edx)), 0u);
-        t13 = (*out_ecx);
-        t14 = (*out_edx);
-        t15 = operator_delete(edi, (pnx_esp - 0x8u), out_eax, (uint32_t *)(uintptr_t)(out_ecx));
-        xi_st32(self + (524), (uint32_t)(0u));
-        xi_st32(self + (532), (uint32_t)(0xffffffffu));
+        t12 = (FsWordCompletion_free_buffer((uint32_t *)edi, eax, out_edx), 0u);
+        t13 = (uint32_t)(*out_ecx);
+        t14 = (uint32_t)(*out_edx);
+        t15 = operator_delete((uintptr_t)edi, out_eax, out_ecx);
+        self->f_20c = 0;
+        self->f_214 = 0xffffffffu;
         eax = t15;
     }
-    return (eax & 0xffffff00u) | 1u;
-    return eax;
+    return ((uint32_t)eax & 0xffffff00u) | 1u;
+    return (uint32_t)eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsWordCompletion_unload(a0, a1, a2, a3, a4, a5, a6) FsWordCompletion_unload((struct o_101bb9e0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))

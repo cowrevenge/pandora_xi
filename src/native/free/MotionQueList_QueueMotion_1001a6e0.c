@@ -1,57 +1,66 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1001a6e0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1001a6e0 */
+#define XI_TYPED
 #include "MotionQueList_QueueMotion_1001a6e0.h"
-#include "KzMotionQueList_AppendSync_1001ad00.h"
 #include "XiActor_GetMotStop_10084620.h"
 
-void MotionQueList_QueueMotion(unsigned char *self, uint32_t arg4, uint32_t arg5, uint32_t arg6, uint32_t arg7, uint32_t arg8, uint32_t arg9, uint32_t arg10, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+/* not converted yet: KzMotionQueList_AppendSync */
+#ifdef XI_JUDGE32
+#include "KzMotionQueList_AppendSync_1001ad00.h"
+#define KzMotionQueList_AppendSync(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a13, a14, a15, a16, a17, a18, a19, a20, a21, a22, a23, a24, a25, a26, a27, a28, a29, a30, ...) (KzMotionQueList_AppendSync)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t)(uintptr_t)(a13), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(a16), (uint32_t)(uintptr_t)(a17), (a18), (uint32_t)(uintptr_t)(a19), (uint32_t)(uintptr_t)(a20), (a21), (a22), (a23), (uint32_t *)(uintptr_t)(a24), (uint32_t *)(uintptr_t)(a25), (uint32_t *)(uintptr_t)(a26), (uint32_t *)(uintptr_t)(a27), (uint32_t *)(uintptr_t)(a28), (uint32_t *)(uintptr_t)(a29), (uint32_t *)(uintptr_t)(a30))
+#else
+extern void KzMotionQueList_AppendSync(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, float, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
+#endif
+void MotionQueList_QueueMotion(struct o_1001a6e0_0 *self, uintptr_t arg4, uint32_t arg5, uintptr_t arg6, uintptr_t arg7, uint32_t arg8, void *arg9, uintptr_t arg10, struct o_1001a660_8 *arg1, uint32_t arg2, uintptr_t arg3, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ebp = 0u;
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
+    uintptr_t pnx_callee_ebp = 0u;
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uint32_t pnx_callee_top = 0u;
+    uint32_t eax;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
+    struct o_1001a660_t3 *t3;
+    uintptr_t t4;
     uint32_t t5;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (XiActor_GetMotStop(arg1, out_eax), (*out_eax));
-    t2 = (*out_edx);
-    if (t1 == 0u) goto L_1001a702;
-    edx = t2;
-    *out_eax = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
-    t3 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
-    pnx_esp = pnx_sp0_src - 0xcu;
-    t4 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t3) + (512))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(arg1));
-    if ((uint8_t)t4 == 0u) goto L_1001a755;
-L_1001a702: ;
-    if ((int32_t)arg8 >= 0)
+    t1 = (XiActor_GetMotStop((struct o_1001b1f0_1 *)arg1, out_eax), (uint32_t)(*out_eax));
+    t2 = (uint32_t)(*out_edx);
+    if (t1 == 0u)
     {
-        if ((int32_t)arg8 < 7)
+        goto L_1001a702;
+    }
+    edx = t2;
+    *out_eax = (uintptr_t)arg1->f_0;
+    t3 = arg1->f_0;
+    t4 = XI_CALL((uintptr_t)t3->f_200, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)arg1);
+    if (((uint8_t)t4) == 0u)
+    {
+        goto L_1001a755;
+    }
+L_1001a702:;
+    if (((int32_t)arg8) >= 0)
+    {
+        if (((int32_t)arg8) < 7)
         {
             *out_eax = arg8 * 5u;
-            pnx_esp = pnx_sp0_src - 0xcu;
-    t5 = (uint32_t)(uintptr_t)((KzMotionQueList_AppendSync(0u, (unsigned char *)(uintptr_t)(uintptr_t)(arg8 * 0x14u + (uint32_t)(uintptr_t)(self)), arg2, arg3, arg4, arg5, arg6, arg7, arg9, arg10, in_edi, in_esi, (pnx_esp - 0x24u), arg2, arg3, arg4, arg5, arg6, arg7, arg9, arg10, &pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), (*out_eax)));
+            t5 = (KzMotionQueList_AppendSync(0x0u, (uintptr_t)(&self->a_0[(int32_t)arg8]), arg2, arg3, arg4, arg5, arg6, arg7, (uintptr_t)arg9, arg10, in_edi, in_esi, arg2, arg3, arg4, arg5, arg6, arg7, (uintptr_t)arg9, arg10, &pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi, arg2, arg3, arg4, arg5, arg6, 0u, (uintptr_t)arg9, arg10), (uint32_t)(*out_eax));
             if (arg8 == 0u)
             {
                 eax = t5;
-                if (arg1 != 0u)
+                if (arg1 != 0)
                 {
-                    pnx_esp = pnx_sp0_src - 0xcu;
-                    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, arg1) + (0))) + (508))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(arg1), (uint32_t)(uintptr_t)(arg8));
+                    XI_CALL((uintptr_t)arg1->f_0->f_1fc, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)arg1, (uintptr_t)arg8);
                 }
             }
         }
     }
-L_1001a755: ;
+L_1001a755:;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define MotionQueList_QueueMotion(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16) MotionQueList_QueueMotion((struct o_1001a6e0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (a5), (void *)(uintptr_t)(a6), (uintptr_t)(uintptr_t)(a7), (struct o_1001a660_8 *)(uintptr_t)(a8), (a9), (uintptr_t)(uintptr_t)(a10), (a11), (a12), (a13), (uintptr_t *)(uintptr_t)(a15), (uintptr_t *)(uintptr_t)(a16))

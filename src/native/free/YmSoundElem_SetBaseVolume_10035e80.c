@@ -1,51 +1,61 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10035e80.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10035e80 */
+#define XI_TYPED
 #include "YmSoundElem_SetBaseVolume_10035e80.h"
 #include "YmSoundElem__SetEffectVolume_10036050.h"
 #include "YmSoundElem__SetSystemVolume_100360a0.h"
-#include "YmSoundElem__SetZoneVolume_10035fb0.h"
-#include "YmSoundElem_fn_100360f0_100360f0.h"
 
-void YmSoundElem_SetBaseVolume(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: YmSoundElem__SetZoneVolume */
+#ifdef XI_JUDGE32
+#include "YmSoundElem__SetZoneVolume_10035fb0.h"
+#define YmSoundElem__SetZoneVolume(a0, a1, a2, a4, a5, a6, a7, a8, a9, a10) (YmSoundElem__SetZoneVolume)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a4), (a5), (a6), (a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10))
+#else
+extern void YmSoundElem__SetZoneVolume(uintptr_t, uintptr_t, uintptr_t, float, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+/* not converted yet: YmSoundElem_fn_100360f0 */
+#ifdef XI_JUDGE32
+#include "YmSoundElem_fn_100360f0_100360f0.h"
+#define YmSoundElem_fn_100360f0(a0, a1, a2, a3, a5, a6, a7, a8, a9, a10) (YmSoundElem_fn_100360f0)((struct YmSoundElem *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a5), (a6), (a7), (a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10))
+#else
+extern void YmSoundElem_fn_100360f0(uintptr_t, uintptr_t, uintptr_t, uintptr_t, float, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *);
+#endif
+void YmSoundElem_SetBaseVolume(void *self, uint32_t in_edx, uint32_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t t1;
-    uint32_t t10;
+    uint32_t pnx_callee_top = 0u;
+    uint32_t t1;
+    void *t10;
     uint32_t t2;
     uint32_t t3;
-    uint32_t t4;
+    void *t4;
     uint32_t t5;
     uint32_t t6;
-    uint32_t t7;
+    void *t7;
     uint32_t t8;
     uint32_t t9;
     t1 = arg_0x4;
-    XI_GLOBAL(uint32_t, 0x103516f8u) = (uint32_t)(t1);
-;
+    *(uint32_t *)&g_103516f8 = t1;
     *out_eax = t1;
-    *out_ecx = (uint32_t)(uintptr_t)(self);
+    *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    t2 = (YmSoundElem__SetZoneVolume(XI_CAST(unsigned char *, (*out_ecx)), 0x3f800000u, 0u, (pnx_esp - 0x8u), 0x3f800000u, &pnx_callee_st, &pnx_callee_top, 0u, out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
-    t3 = (*out_ecx);
-    t4 = (*out_edx);
+    t2 = (YmSoundElem__SetZoneVolume((uintptr_t)((void *)(*out_ecx)), 0x3f800000u, 0u, 0x3f800000u, &pnx_callee_st, &pnx_callee_top, 0u, out_eax, out_ecx, out_edx), (uint32_t)(*out_eax));
+    t3 = (uint32_t)(*out_ecx);
+    t4 = ((void *)(*out_edx));
     *out_ecx = t3;
-    *out_edx = t4;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t5 = (YmSoundElem__SetEffectVolume(0x3f800000u, 0x3f800000u, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
-    t6 = (*out_ecx);
-    t7 = (*out_edx);
+    *out_edx = (uintptr_t)t4;
+    t5 = (YmSoundElem__SetEffectVolume(0x3f800000u, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+    t6 = (uint32_t)(*out_ecx);
+    t7 = ((void *)(*out_edx));
     *out_ecx = t6;
-    *out_edx = t7;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    t8 = (YmSoundElem__SetSystemVolume(0x3f800000u, 0x3f800000u, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
-    t9 = (*out_ecx);
-    t10 = (*out_edx);
-    arg_0x4 = (uint32_t)(0x3f800000u);
-    pnx_esp = pnx_sp0_src - 0x8u;
-    *out_edx = t10;
-    YmSoundElem_fn_100360f0(XI_CAST(struct YmSoundElem *, t10), t9, t10, 0u, pnx_esp, arg_0x4, &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)); return;
+    *out_edx = (uintptr_t)t7;
+    t8 = (YmSoundElem__SetSystemVolume(0x3f800000u, &pnx_callee_st, &pnx_callee_top, 0u), 0u);
+    t9 = (uint32_t)(*out_ecx);
+    t10 = ((void *)(*out_edx));
+    arg_0x4 = 0x3f800000u;
+    *out_edx = (uintptr_t)t10;
+    YmSoundElem_fn_100360f0((uintptr_t)t10, t9, (uintptr_t)t10, 0u, arg_0x4, &pnx_callee_st, &pnx_callee_top, 0u, out_ecx, out_edx);
+    return;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YmSoundElem_SetBaseVolume(a0, a1, a2, a3, a4, a5, a6) YmSoundElem_SetBaseVolume((void *)(uintptr_t)(a0), (a1), (a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))

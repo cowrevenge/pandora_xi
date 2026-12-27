@@ -1,49 +1,54 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1029a400.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1029a400 */
+#define XI_TYPED
 #include "sqinIOPrintClusters_shared_step_1029a400.h"
 
-uint32_t sqinIOPrintClusters_shared_step(uint32_t arg1, uint32_t arg2)
+uint32_t sqinIOPrintClusters_shared_step(struct o_1029a400_0 *arg1, uint32_t arg2)
 {
-uint32_t eax;
-    uint32_t ecx;
+    uintptr_t eax;
+    uintptr_t ecx;
     uint32_t edx;
-
-    if (arg1 == 0u)
+    if (arg1 == 0)
     {
-        eax = arg1;
+        eax = (uintptr_t)arg1;
         goto L_1029a433;
     }
-    if (xi_ld32(XI_PTR(unsigned char *, arg1) + (28)) == 0u)
+    if (arg1->f_1c == 0)
     {
-        eax = arg1;
+        eax = (uintptr_t)arg1;
         goto L_1029a433;
     }
-    ecx = xi_ld32(XI_PTR(unsigned char *, arg1) + (28));
+    ecx = (uintptr_t)arg1->f_1c;
     if (arg2 == 0u)
     {
-        eax = arg1;
+        eax = (uintptr_t)arg1;
         goto L_1029a433;
     }
-    if ((int32_t)xi_ld32(XI_PTR(unsigned char *, ecx) + (40)) <= 0)
+    if (((int32_t)((struct o_1027c920_0 *)ecx)->f_28) <= 0)
     {
         eax = 0u;
         goto L_1029a433;
     }
-    edx = xi_ld32(XI_PTR(unsigned char *, ecx) + (40));
+    edx = ((struct o_1027c920_0 *)ecx)->f_28;
     eax = 0u;
-    ecx = xi_ld32(XI_PTR(unsigned char *, ecx) + (32));
-L_1029a424: ;
-    if (ecx == arg2) goto L_1029a436;
-    if ((int32_t)(eax + 1u) < (int32_t)edx)
+    ecx = ((struct o_1027c920_0 *)ecx)->f_20;
+L_1029a424:;
+    if (((uint32_t)ecx) == arg2)
     {
-        eax = eax + 1u;
-        ecx = ecx + 0xf8u;
+        goto L_1029a436;
+    }
+    if (((int32_t)(((uint32_t)eax) + 1u)) < ((int32_t)edx))
+    {
+        eax = ((uint32_t)eax) + 1u;
+        ecx = ((uint32_t)ecx) + 0xf8u;
         goto L_1029a424;
     }
-    eax = eax + 1u;
-L_1029a433: ;
+    eax = ((uint32_t)eax) + 1u;
+L_1029a433:;
     eax = 0xffffffffu;
-L_1029a436: ;
-    return eax;
-    return eax;
+L_1029a436:;
+    return (uint32_t)eax;
+    return (uint32_t)eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define sqinIOPrintClusters_shared_step(a0, a1) sqinIOPrintClusters_shared_step((struct o_1029a400_0 *)(uintptr_t)(a0), (a1))

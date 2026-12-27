@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "menu_arealist_fn_1020f250_1020f250.h"
 
-void menu_arealist_fn_1020f250(struct o_1020f250_0 *param_1, uint32_t *out_eax)
+void menu_arealist_fn_1020f250(struct o_1020f230_0 *param_1, uintptr_t *out_eax)
 {
-    *out_eax = (uint32_t)((uint32_t)((uint32_t)(((*out_eax) & 0xffffff00u) | (((uint32_t)(param_1->f_6c == '\x03')) & 0xffu))));
+    *out_eax = (uint32_t)((uint32_t)((uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (((uint32_t)(param_1->f_6c == '\x03')) & 0xffu))));
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define menu_arealist_fn_1020f250(a0, a1) menu_arealist_fn_1020f250((struct o_1020f250_0 *)(uintptr_t)(a0), (a1))
+#define menu_arealist_fn_1020f250(a0, a1) menu_arealist_fn_1020f250((struct o_1020f230_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

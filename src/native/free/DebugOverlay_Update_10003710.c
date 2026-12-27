@@ -1,31 +1,59 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10003710.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10003710 */
+#define XI_TYPED
 #include "DebugOverlay_Update_10003710.h"
 #include "Allocator_Generic_10311bfb.h"
-#include "Debug_DrawTextTable_10003b60.h"
-#include "InputDevices_DrawActorAxes_10003890.h"
-#include "debug_report_error_100037d0.h"
 
-void DebugOverlay_Update(unsigned char *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ebx, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx, uint32_t *out_esi)
+/* not converted yet: debug_report_error */
+#ifdef XI_JUDGE32
+#include "debug_report_error_100037d0.h"
+#define debug_report_error(a0, a1, a2, a3, a5, a6, a7, a8, a9, a10) (debug_report_error)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (a5), (a6), (a7), (a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10))
+#else
+extern void debug_report_error(uintptr_t, uintptr_t, uintptr_t, uintptr_t, float, float, float, float, uintptr_t *, uintptr_t *);
+#endif
+/* not converted yet: InputDevices_DrawActorAxes */
+#ifdef XI_JUDGE32
+#include "InputDevices_DrawActorAxes_10003890.h"
+#define InputDevices_DrawActorAxes(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11, a12, a13, a14, a15, a16, a17) (InputDevices_DrawActorAxes)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15), (uint32_t *)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17))
+#else
+extern void InputDevices_DrawActorAxes(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+/* not converted yet: Debug_DrawTextTable */
+#ifdef XI_JUDGE32
+#include "Debug_DrawTextTable_10003b60.h"
+#define Debug_DrawTextTable(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a11, a12, a13, a14, a15) (Debug_DrawTextTable)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15))
+#else
+extern void Debug_DrawTextTable(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+void DebugOverlay_Update(struct o_10003710_0 *self, uint32_t in_df, uint32_t in_ebp, uint32_t in_ebx, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ebx, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_callee_ebp = 0u;
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x30u;
-uint32_t eax;
+    uintptr_t l_30;
+    uint32_t l_2c;
+    uint32_t l_28;
+    uint32_t l_24;
+    uint32_t l_20;
+    uintptr_t l_1c;
+    uint32_t l_18;
+    uint32_t l_14;
+    uint32_t l_10;
+    uint32_t l_c;
+    uint32_t l_8;
+    uint32_t l_4;
+    uintptr_t pnx_callee_ebp = 0u;
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uint32_t eax;
     uint32_t ecx;
-    uint32_t edi;
+    uintptr_t edi;
     uint32_t edx;
-    uint32_t esi;
+    uintptr_t esi;
     uint32_t loc_c;
     uint32_t t1;
     uint32_t t10;
     uint32_t t11;
     uint32_t t12;
     uint32_t t13;
-    uint32_t t14;
+    struct o_10003710_v50 *t14;
     uint32_t t15;
     uint32_t t16;
     uint32_t t17;
@@ -37,22 +65,21 @@ uint32_t eax;
     uint32_t t6;
     uint32_t t7;
     uint32_t t8;
-    uint32_t t9;
-;
-    xi_st32(pnx_sp0 + (-12), (uint32_t)(in_ebx));
-    if (xi_ld8(self + (4)) == 0u)
+    struct o_10003710_v50 *t9;
+    l_c = in_ebx;
+    if (self->f_4 == 0u)
     {
         esi = in_esi;
         edi = in_edi;
         loc_c = in_ebx;
         goto L_100037c3;
     }
-    if (xi_ld32(self + (8)) == 0u)
+    if (self->f_8 == 0u)
     {
-        eax = xi_ld32(self + (8));
+        eax = self->f_8;
         goto L_10003741;
     }
-    eax = xi_ld32(self + (8));
+    eax = self->f_8;
     if (eax != 1u)
     {
         esi = in_esi;
@@ -61,78 +88,80 @@ uint32_t eax;
         goto L_100037c3;
     }
     eax = eax - 1u;
-    *out_ebx = (uint32_t)(uintptr_t)(self);
+    *out_ebx = (uintptr_t)self;
     *out_eax = eax;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x34u);
-    t1 = (uint32_t)(uintptr_t)((InputDevices_DrawActorAxes(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_ebp, in_ebx, edi, esi, in_ebp, in_ebx, edi, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, &pnx_callee_ebx, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
-    t2 = (*out_edx);
-    *out_eax = (uint32_t)(uintptr_t)((Debug_DrawTextTable(0u, (unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), in_ebp, in_ebx, edi, esi, in_ebp, in_ebx, edi, esi, (pnx_esp - 0x4u), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
+    t1 = (uint32_t)((uint32_t)(InputDevices_DrawActorAxes(0x0u, (uintptr_t)self, in_ebp, in_ebx, (uintptr_t)((struct x_KzFQuat *)edi), (uintptr_t)((struct x_KzFQuat *)esi), in_ebp, in_ebx, (uintptr_t)((struct x_KzFQuat *)edi), (uintptr_t)((struct x_KzFQuat *)esi), out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u));
+    t2 = (uint32_t)(*out_edx);
+    *out_eax = (uint32_t)((uint32_t)(Debug_DrawTextTable(0x0u, (uintptr_t)self, in_ebp, in_ebx, (uintptr_t)((struct x_KzFQuat *)edi), (uintptr_t)((struct x_KzFQuat *)esi), in_ebp, in_ebx, (uintptr_t)((struct x_KzFQuat *)edi), (uintptr_t)((struct x_KzFQuat *)esi), &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, out_edx, &pnx_callee_esi), 0u));
     *out_ebx = in_ebx;
     return;
-L_10003741: ;
-    xi_st32(pnx_sp0 + (-16), (uint32_t)(in_esi));
-    xi_st32(pnx_sp0 + (-20), (uint32_t)(in_edi));
-    xi_st32(pnx_sp0 + (-24), (uint32_t)(0x4800u));
+L_10003741:;
+    l_10 = in_esi;
+    l_14 = in_edi;
+    l_18 = 0x4800u;
     *out_eax = eax;
-    pnx_esp = pnx_sp0_src - 0xcu;
-    t3 = Allocator_Generic(0x4800u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
-    t4 = (*out_ecx);
-    t5 = (*out_edx);
-    xi_st32(pnx_sp0 + (-28), (uint32_t)(0x9000u));
-    xi_st32(self + (12), (uint32_t)(t3));
-    pnx_esp = pnx_sp0_src - 0xcu;
-    t6 = Allocator_Generic(0x9000u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
-    t7 = (*out_ecx);
-    t8 = (*out_edx);
-    xi_st32(pnx_sp0 + (-32), (uint32_t)(0x240000u));
-    xi_st32(self + (16), (uint32_t)(t6));
-    pnx_esp = pnx_sp0_src - 0x10u;
-    t9 = Allocator_Generic(0x240000u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
-    t10 = (*out_ecx);
-    t11 = (*out_edx);
-    xi_st32(pnx_sp0 + (-36), (uint32_t)(0x2400u));
-    xi_st32(self + (20), (uint32_t)(t9));
-    pnx_esp = pnx_sp0_src - 0x14u;
-    t12 = Allocator_Generic(0x2400u, (pnx_esp - 0x10u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
-    t13 = (*out_edx);
-    t14 = xi_ld32(self + (20));
-    xi_st32(self + (24), (uint32_t)(t12));
-    edi = t14;
+    t3 = (uint32_t)Allocator_Generic(XI_ROOM(0x4800u), out_eax, out_ecx, out_edx);
+    t4 = (uint32_t)(*out_ecx);
+    t5 = (uint32_t)(*out_edx);
+    l_1c = 0x9000u;
+    self->f_c = t3;
+    t6 = (uint32_t)Allocator_Generic(XI_ROOM(0x9000u), out_eax, out_ecx, out_edx);
+    t7 = (uint32_t)(*out_ecx);
+    t8 = (uint32_t)(*out_edx);
+    l_20 = 0x240000u;
+    self->f_10 = t6;
+    t9 = ((struct o_10003710_v50 *)Allocator_Generic(XI_ROOM(0x240000u), out_eax, out_ecx, out_edx));
+    t10 = (uint32_t)(*out_ecx);
+    t11 = (uint32_t)(*out_edx);
+    l_24 = 0x2400u;
+    self->f_14 = t9;
+    t12 = (uint32_t)Allocator_Generic(XI_ROOM(0x2400u), out_eax, out_ecx, out_edx);
+    t13 = (uint32_t)(*out_edx);
+    t14 = self->f_14;
+    self->f_18 = t12;
+    edi = (uintptr_t)t14;
     eax = 0u;
     ecx = 0x90000u;
-    while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)((uint32_t)eax)); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
+    while (ecx)
+    {
+        *((uint32_t *)edi) = eax;
+        edi = (uint32_t)edi + (in_df ? (-4) : 4u);
+        ecx--;
+    }
     edx = t13;
     esi = 0u;
-L_1000378b: ;
-    xi_st32(pnx_sp0 + (-24), (uint32_t)(0x80808080u));
-    xi_st32(pnx_sp0 + (-28), (uint32_t)(0x1034f6bcu));
-    xi_st32(pnx_sp0 + (-32), (uint32_t)(0u));
-    xi_st32(pnx_sp0 + (-36), (uint32_t)(0u));
-    xi_st32(pnx_sp0 + (-40), (uint32_t)(0u));
-    xi_st32(pnx_sp0 + (-44), (uint32_t)(0u));
-    xi_st32(pnx_sp0 + (-48), (uint32_t)((uint32_t)(pnx_sp0_src + (uint32_t)(-8))));
-    xi_st32(pnx_sp0 + (-8), (uint32_t)(esi));
-    xi_st32(pnx_sp0 + (-4), (uint32_t)(0xffffffffu));
+L_1000378b:;
+    l_18 = 0x80808080u;
+    l_1c = (uintptr_t)(&g_1034f6bc);
+    l_20 = 0u;
+    l_24 = 0u;
+    l_28 = 0u;
+    l_2c = 0u;
+    l_30 = (uintptr_t)(&l_8);
+    l_8 = (uint32_t)esi;
+    l_4 = 0xffffffffu;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x18u;
-    *out_eax = (uint32_t)(uintptr_t)((debug_report_error((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(pnx_sp0_src + (uint32_t)(-8)), 0u, 0u, 0u, 0u, 0x1034f6bcu, 0x80808080u, 0u, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
-    t15 = (*out_edx);
-    if ((int32_t)(esi + 1u) < 2304)
+    *out_eax = (uint32_t)((uint32_t)(debug_report_error((uintptr_t)self, (uintptr_t)(&l_8), 0u, 0u, 0u, 0x1034f6bcu, 0x80808080u, 0u, out_ecx, out_edx), 0u));
+    t15 = (uint32_t)(*out_edx);
+    if (((int32_t)(((uint32_t)esi) + 1u)) < 2304)
     {
         edx = t15;
-        esi = esi + 1u;
+        esi = ((uint32_t)esi) + 1u;
         goto L_1000378b;
     }
-    t16 = xi_ld32(self + (8)) + 1u;
-    t17 = xi_ld32(pnx_sp0 + (-16));
-    t18 = xi_ld32(pnx_sp0 + (-20));
-    xi_st32(self + (8), (uint32_t)(t16));
+    t16 = self->f_8 + 1u;
+    t17 = l_10;
+    t18 = l_14;
+    self->f_8 = t16;
     esi = t17;
     edi = t18;
-    loc_c = xi_ld32(pnx_sp0 + (-12));
-L_100037c3: ;
+    loc_c = l_c;
+L_100037c3:;
     *out_ebx = loc_c;
-    *out_esi = esi;
-    *out_edi = edi;
+    *out_esi = (uint32_t)esi;
+    *out_edi = (uint32_t)edi;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define DebugOverlay_Update(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13) DebugOverlay_Update((struct o_10003710_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11), (uintptr_t *)(uintptr_t)(a12), (uintptr_t *)(uintptr_t)(a13))

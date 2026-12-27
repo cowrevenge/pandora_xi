@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void KaMenuMagicSortSubA_return_constant(struct o_1037f1d4 **out_eax);
+void KaMenuMagicSortSubA_return_constant(uintptr_t *out_eax);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define KaMenuMagicSortSubA_return_constant(a0) KaMenuMagicSortSubA_return_constant((struct o_1037f1d4 **)(uintptr_t)(a0))
+#define KaMenuMagicSortSubA_return_constant(a0) KaMenuMagicSortSubA_return_constant((uintptr_t *)(uintptr_t)(a0))
 #endif

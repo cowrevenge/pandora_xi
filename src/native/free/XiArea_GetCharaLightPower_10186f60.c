@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "XiArea_GetCharaLightPower_10186f60.h"
 
-struct o_10186f60_r *XiArea_GetCharaLightPower(struct o_10186f60_0 *self, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uintptr_t XiArea_GetCharaLightPower(struct o_10186f60_0 *self, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     xi_fpush(pnx_st, pnx_top, (double)self->f_18->f_24);
-    return self->f_18;
-    return 0;
+    return (uintptr_t)self->f_18;
+    return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

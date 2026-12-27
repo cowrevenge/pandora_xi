@@ -1,14 +1,12 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100746a0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100746a0 */
+#define XI_TYPED
 #include "BeginEffectOffscreenPass_shared_step_100746a0.h"
 
-void BeginEffectOffscreenPass_shared_step(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void BeginEffectOffscreenPass_shared_step(uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    pnx_gcall((uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, (*out_edx)) + (196))), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(in_eax));
-      return;
-/* COW_LIFTED END */
+    XI_CALL((uintptr_t)((struct o_10052ad0_0 *)(*out_edx))->f_c4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)in_eax);
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define BeginEffectOffscreenPass_shared_step(a0, a1, a2) BeginEffectOffscreenPass_shared_step((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

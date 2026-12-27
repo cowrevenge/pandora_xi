@@ -4,6 +4,6 @@
 
 void TkMyroomJobKind_apply_job_change_reset_global_helper(void)
 {
-    g_105782d4 = 1;
+    g_105782d4.f_0_4 = 1;
     return;
 }

@@ -1,19 +1,20 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10002f00.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10002f00 */
+#define XI_TYPED
 #include "aspect_ratio_label_4_3_10002f00.h"
 
-uint32_t aspect_ratio_label_4_3(uint32_t index)
+uintptr_t aspect_ratio_label_4_3(uintptr_t index)
 {
-if ((int32_t)index < 6)
+    if (((int32_t)index) < 6)
     {
-        /* keep index */
     }
     else
     {
         index = 5u;
     }
-
-    index <<= 6;
-    return index + 0x1034f4d0u;
+    index = (uint32_t)index << (6);
+    return (uintptr_t)(&g_1034f4d0.a_0[(int32_t)((uint32_t)index)]);
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define aspect_ratio_label_4_3(a0) ((uint32_t)(uintptr_t)aspect_ratio_label_4_3((uintptr_t)(uintptr_t)(a0)))

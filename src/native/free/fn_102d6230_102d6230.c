@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "fn_102d6230_102d6230.h"
 
-void fn_102d6230(float *arg2, float *arg3, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, float **out_edx)
+void fn_102d6230(float *arg2, float *arg3, float arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
 {
     double d1;
     double d2;
@@ -10,9 +10,9 @@ void fn_102d6230(float *arg2, float *arg3, float arg_0x4, double *pnx_st, unsign
     d2 = xi_fr(pnx_fcw, sin((double)arg_0x4));
     *arg3 = (float)((float)d1);
     *arg2 = (float)((float)d2);
-    *out_edx = arg3;
+    *out_edx = (uintptr_t)arg3;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define fn_102d6230(a0, a1, a2, a3, a4, a5, a6, a7) fn_102d6230((float *)(uintptr_t)(a0), (float *)(uintptr_t)(a1), (a3), (a4), (a5), (a6), (float **)(uintptr_t)(a7))
+#define fn_102d6230(a0, a1, a2, a3, a4, a5, a6, a7) fn_102d6230((float *)(uintptr_t)(a0), (float *)(uintptr_t)(a1), (a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a7))

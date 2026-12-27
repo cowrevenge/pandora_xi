@@ -1,40 +1,45 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102652a0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102652a0 */
+#define XI_TYPED
 #include "CBaseAllocator_CSampleList_Remove_102652a0.h"
 
-void CBaseAllocator_CSampleList_Remove(unsigned char *self, uint32_t arg1, uint32_t *out_edx)
+void CBaseAllocator_CSampleList_Remove(struct o_102652a0_0 *self, struct o_10049520_v14 *arg1, uintptr_t *out_edx)
 {
-uint32_t eax;
-    uint32_t edx;
-    uint32_t t1;
-
-    if (xi_ld32(self + (0)) == 0u)
+    uintptr_t eax;
+    uintptr_t edx;
+    uintptr_t t1;
+    if (self->f_0 == 0)
     {
-        eax = xi_ld32(self + (0));
-    edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
+        eax = (uintptr_t)self->f_0;
+        edx = (uintptr_t)self;
         goto L_102652ce;
     }
-    eax = xi_ld32(self + (0));
-    edx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
-L_102652ad: ;
-    if (eax == arg1) goto L_102652bf;
-    if (xi_ld32(XI_PTR(unsigned char *, eax) + (28)) != 0u)
+    eax = (uintptr_t)self->f_0;
+    edx = (uintptr_t)self;
+L_102652ad:;
+    if ((uintptr_t)((struct o_102652a0_v0 *)eax) == (uintptr_t)arg1)
     {
-        edx = eax + 0x1cu;
-        eax = xi_ld32(XI_PTR(unsigned char *, eax) + (28));
+        goto L_102652bf;
+    }
+    if (((struct o_102652a0_v0 *)eax)->f_1c != 0)
+    {
+        edx = (uintptr_t)(&((struct o_102652a0_v0 *)eax)->f_1c);
+        eax = (uintptr_t)((struct o_102652a0_v0 *)eax)->f_1c;
         goto L_102652ad;
     }
-    edx = eax + 0x1cu;
-    eax = xi_ld32(XI_PTR(unsigned char *, eax) + (28));
+    edx = (uintptr_t)(&((struct o_102652a0_v0 *)eax)->f_1c);
+    eax = (uintptr_t)((struct o_102652a0_v0 *)eax)->f_1c;
     *out_edx = edx;
     return;
-L_102652bf: ;
-    t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (28));
-    xi_st32(XI_PTR(unsigned char *, edx) + (0), (uint32_t)(t1));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (28), (uint32_t)(0u));
-    xi_st32(self + (4), (uint32_t)(xi_ld32(self + (4)) - 1u));
+L_102652bf:;
+    t1 = arg1->f_1c;
+    *((uintptr_t *)edx) = t1;
+    arg1->f_1c = 0u;
+    self->f_4 = (uint32_t)(self->f_4 - 1u);
     eax = t1;
-L_102652ce: ;
+L_102652ce:;
     *out_edx = edx;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CBaseAllocator_CSampleList_Remove(a0, a1, a2) CBaseAllocator_CSampleList_Remove((struct o_102652a0_0 *)(uintptr_t)(a0), (struct o_10049520_v14 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

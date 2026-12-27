@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "StAvatar_InitSlotRecord_102524d0.h"
 
-void StAvatar_InitSlotRecord(struct o_102524d0_0 *param_1, uint32_t *out_eax)
+void StAvatar_InitSlotRecord(struct o_102514e0_0 *param_1, uintptr_t *out_eax)
 {
     param_1->f_0 = 1;
     param_1->f_4 = 0;
@@ -18,4 +18,4 @@ void StAvatar_InitSlotRecord(struct o_102524d0_0 *param_1, uint32_t *out_eax)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define StAvatar_InitSlotRecord(a0, a1) StAvatar_InitSlotRecord((struct o_102524d0_0 *)(uintptr_t)(a0), (a1))
+#define StAvatar_InitSlotRecord(a0, a1) StAvatar_InitSlotRecord((struct o_102514e0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

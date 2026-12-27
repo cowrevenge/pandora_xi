@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "FsTextInput_isInputOn_101b5c90.h"
 
-void FsTextInput_isInputOn(struct o_101b5c90_0 *param_1, uintptr_t *out_eax)
+void FsTextInput_isInputOn(struct o_101b5300_0 *param_1, uintptr_t *out_eax)
 {
     if ((param_1->f_f108 == 4) || (param_1->f_f108 == 5))
     {
@@ -14,4 +14,4 @@ void FsTextInput_isInputOn(struct o_101b5c90_0 *param_1, uintptr_t *out_eax)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FsTextInput_isInputOn(a0, a1) FsTextInput_isInputOn((struct o_101b5c90_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
+#define FsTextInput_isInputOn(a0, a1) FsTextInput_isInputOn((struct o_101b5300_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

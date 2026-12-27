@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t ntTcpClient_shared_step_d(struct o_1026d199_0 *arg1);
+uint32_t ntTcpClient_shared_step_d(uintptr_t arg1);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define ntTcpClient_shared_step_d(a0) ntTcpClient_shared_step_d((struct o_1026d199_0 *)(uintptr_t)(a0))
+#define ntTcpClient_shared_step_d(a0) ntTcpClient_shared_step_d((uintptr_t)(uintptr_t)(a0))
 #endif

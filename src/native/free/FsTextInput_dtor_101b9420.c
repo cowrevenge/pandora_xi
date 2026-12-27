@@ -1,20 +1,19 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101b9420.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101b9420 */
+#define XI_TYPED
 #include "FsTextInput_dtor_101b9420.h"
 
-void FsTextInput_dtor(unsigned char *self)
+void FsTextInput_dtor(struct o_101b9420_0 *self)
 {
-uint32_t flag = xi_ld8(self + (20));
-
-    xi_st32(self + (0), (uint32_t)(0x10337b0cu));
-
+    uint32_t flag = self->f_14;
+    self->f_0 = (uintptr_t)c_10337b0c;
     if (flag != 0u)
     {
         return;
     }
-
-    uint32_t handle = xi_ld32(self + (4));
-    uint32_t target = (XI_GLOBAL(uint32_t, 0x10329104u));
-
-    pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(handle));
+    uint32_t handle = (uint32_t)self->f_4;
+    uint32_t target = g_10329104;
+    XI_CALL((uintptr_t)target, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)handle);
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsTextInput_dtor(a0) FsTextInput_dtor((struct o_101b9420_0 *)(uintptr_t)(a0))

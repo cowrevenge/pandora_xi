@@ -1,18 +1,16 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100f6f20.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100f6f20 */
+#define XI_TYPED
 #include "FFPMsg_global_state_small_100f6f20.h"
 
-void FFPMsg_global_state_small(uint32_t *out_eax)
+void FFPMsg_global_state_small(uintptr_t *out_eax)
 {
-*out_eax = (XI_GLOBAL(uint32_t, 0x104df908u));
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    if ((XI_GLOBAL(uint32_t, 0x104df908u)) != 0) {
-        xi_st16(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df908u))) + (14), (uint16_t)(0));
-      }
-      return;
-/* COW_LIFTED END */
+    *out_eax = g_104df908;
+    if (g_104df908 != 0)
+    {
+        ((struct o_100f7020_v1 *)g_104df908)->f_e = (uint16_t)0;
+    }
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FFPMsg_global_state_small(a0) FFPMsg_global_state_small((uintptr_t *)(uintptr_t)(a0))

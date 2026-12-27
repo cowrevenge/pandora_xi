@@ -4,13 +4,13 @@
 
 uint32_t YmMusicServer_IsReading(void)
 {
-    uint32_t v = g_10463944;
-    g_10463908.f_1_1 = (uint8_t)1u;
-    if (v == 0u)
+    uintptr_t v = g_10463944;
+    ((struct o_10463909 *)((unsigned char *)&g_10463908.f_0_4 + 1))->f_0_1 = (uint8_t)1u;
+    if (v == 0)
     {
         return 0u;
     }
-    uint32_t other = g_10463940;
-    return (v & 0xFFFFFF00u) | ((uint32_t)(v != other));
+    uintptr_t other = g_10463940;
+    return ((uint32_t)v & 0xFFFFFF00u) | ((uint32_t)(v != other));
     return 0u;
 }

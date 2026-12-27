@@ -1,35 +1,45 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102ca130.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102ca130 */
+#define XI_TYPED
 #include "atrac3_dec_reinit_102ca130.h"
-#include "atrac3_dec_select_format_102ca080.h"
 
-uint32_t atrac3_dec_reinit(uint32_t pnx_entry, uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+/* not converted yet: atrac3_dec_select_format */
+#ifdef XI_JUDGE32
+#include "atrac3_dec_select_format_102ca080.h"
+#define atrac3_dec_select_format(a0, a1, a2, a3, a4, a6, a7, a8, a9) (atrac3_dec_select_format)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9))
+#else
+extern void atrac3_dec_select_format(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+uint32_t atrac3_dec_reinit(uint32_t pnx_entry, struct o_102ca130_1 *arg1, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-uint32_t eax;
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uint32_t eax;
     uint32_t edx;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-    ;
     switch (pnx_entry)
     {
-    case 0x102ca13au: eax = (*out_eax); edx = (*out_edx); goto E_102ca13a;
-    default: break;
+        case 1:
+            eax = (uint32_t)(*out_eax);
+            edx = (uint32_t)(*out_edx);
+            goto E_102ca13a;
+        default:
+            break;
     }
-E_102ca130:
-    *out_eax = arg1;
+E_102ca130:;
+    *out_eax = (uintptr_t)arg1;
     *out_edx = in_edx;
-
-    t1 = (atrac3_dec_select_format(arg1, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), 0u);
-    t2 = (*out_edx);
+    t1 = (atrac3_dec_select_format((uintptr_t)arg1, 0u, 0u, 0u, 0u, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, out_edx), 0u);
+    t2 = (uint32_t)(*out_edx);
     eax = t1;
     edx = t2;
-E_102ca13a:
-    t3 = ((int32_t)eax >= 0) - 1u & 0x80000005u;
+E_102ca13a:;
+    t3 = ((((int32_t)eax) >= 0) - 1u) & 0x80000005u;
     *out_edx = edx;
     return t3;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define atrac3_dec_reinit(a0, a1, a2, a3, a4, a5) atrac3_dec_reinit(((a0) == 0x102ca13au ? 1u : 0u), (struct o_102ca130_1 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

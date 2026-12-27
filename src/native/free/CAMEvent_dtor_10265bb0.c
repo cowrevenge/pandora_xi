@@ -1,13 +1,15 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10265bb0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10265bb0 */
+#define XI_TYPED
 #include "CAMEvent_dtor_10265bb0.h"
 
-void CAMEvent_dtor(unsigned char *self)
+void CAMEvent_dtor(uintptr_t *self)
 {
-const uint32_t handle = xi_ld32(self + (0));
-
-    if (handle != 0u)
+    uintptr_t handle = *self;
+    if (handle != 0)
     {
-        pnx_gcall((uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329104u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(handle));
+        XI_CALL((uintptr_t)g_10329104, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)handle);
     }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CAMEvent_dtor(a0) CAMEvent_dtor((uintptr_t *)(uintptr_t)(a0))

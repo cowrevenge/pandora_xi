@@ -4,6 +4,6 @@
 
 void JpegScreenshot_clear_global_indirect(void)
 {
-    g_10662f78.f_202 = 0;
+    g_1066317a.f_0_4 = 0;
     return;
 }

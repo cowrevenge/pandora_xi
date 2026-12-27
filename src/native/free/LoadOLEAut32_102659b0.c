@@ -1,19 +1,20 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102659b0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102659b0 */
+#define XI_TYPED
 #include "LoadOLEAut32_102659b0.h"
 
-void LoadOLEAut32(uint32_t *out_eax)
+void LoadOLEAut32(uintptr_t *out_eax)
 {
-const uint32_t handle_global = 0x1067a29cu;
-    uint32_t handle = xi_ld32(XI_PTR(unsigned char *, handle_global) + (0));
-
-    if (handle == 0u)
+    uintptr_t *handle_global = &g_1067a29c;
+    uintptr_t handle = *handle_global;
+    if (handle == 0)
     {
-        const uint32_t target = (XI_GLOBAL(uint32_t, 0x10329134u));
-        (void)pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 1u, 0x10340914u);
+        uint32_t target = g_10329134;
+        (void)XI_CALL((uintptr_t)target, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(&g_10340914));
         handle = (*out_eax);
-        xi_st32(XI_PTR(unsigned char *, handle_global) + (0), (uint32_t)(handle));
+        *handle_global = handle;
     }
-
     *out_eax = handle;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define LoadOLEAut32(a0) LoadOLEAut32((uintptr_t *)(uintptr_t)(a0))

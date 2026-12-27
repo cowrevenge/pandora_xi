@@ -1,56 +1,59 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102a6200.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102a6200 */
+#define XI_TYPED
 #include "sqimTM2ExtHeaderDump_102a6200.h"
-#include "sq_debug_printf_102858b0.h"
 
-uint32_t sqimTM2ExtHeaderDump(uint32_t arg1, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: sq_debug_printf */
+#ifdef XI_JUDGE32
+#include "sq_debug_printf_102858b0.h"
+#define sq_debug_printf(a0, a2, a3, a4, ...) ((uintptr_t)(uint32_t)(sq_debug_printf)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
+#else
+extern uintptr_t sq_debug_printf(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
+#endif
+uintptr_t sqimTM2ExtHeaderDump(struct o_10285bf0_0 *arg1, uint32_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t t1;
+    uint32_t t1;
     uint32_t t10;
-    uint32_t t11;
-    uint32_t t12;
+    uintptr_t t11;
+    uintptr_t t12;
     uint32_t t13;
-    uint32_t t14;
-    uint32_t t15;
+    uintptr_t t14;
+    uintptr_t t15;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
+    uintptr_t t5;
+    uintptr_t t6;
     uint32_t t7;
-    uint32_t t8;
-    uint32_t t9;
-    sq_debug_printf(0x103be18cu, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
-    t1 = (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, arg1) + (3));
-    t2 = (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, arg1) + (2));
-    t3 = (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, arg1) + (1));
-    *out_eax = (uint32_t)(int8_t)xi_ld8(XI_PTR(unsigned char *, arg1) + (0));
+    uintptr_t t8;
+    uintptr_t t9;
+    sq_debug_printf((uintptr_t)(&g_103be18c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103be18c));
+    t1 = (uint32_t)((int8_t)arg1->f_3);
+    t2 = (uint32_t)((int8_t)arg1->f_2);
+    t3 = (uint32_t)((int8_t)arg1->f_1);
+    *out_eax = (uint32_t)((int8_t)arg1->f_0);
     *out_edx = t3;
-    t4 = xi_ld8(XI_PTR(unsigned char *, arg1) + (0));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t5 = sq_debug_printf(0x103be174u, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t4 = arg1->f_0;
+    t5 = sq_debug_printf((uintptr_t)(&g_103be174), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103be174));
     t6 = (*out_edx);
-    t7 = xi_ld32(XI_PTR(unsigned char *, arg1) + (4));
+    t7 = arg1->f_4;
     *out_ecx = t7;
-    pnx_esp = pnx_sp0_src - 0x14u;
-    t8 = sq_debug_printf(0x103be15cu, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t8 = sq_debug_printf((uintptr_t)(&g_103be15c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103be15c));
     t9 = (*out_ecx);
-    t10 = xi_ld32(XI_PTR(unsigned char *, arg1) + (8));
+    t10 = arg1->f_8;
     *out_ecx = t9;
     *out_edx = t10;
-    pnx_esp = pnx_sp0_src - 0x1cu;
-    sq_debug_printf(0x103be144u, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    sq_debug_printf((uintptr_t)(&g_103be144), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103be144));
     t11 = (*out_ecx);
     t12 = (*out_edx);
-    t13 = xi_ld32(XI_PTR(unsigned char *, arg1) + (12));
+    t13 = arg1->f_c;
     *out_eax = t13;
     *out_edx = t12;
-    pnx_esp = pnx_sp0_src - 0x24u;
-    t14 = sq_debug_printf(0x103be12cu, (pnx_esp - 0xcu), out_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t14 = sq_debug_printf((uintptr_t)(&g_103be12c), out_eax, out_ecx, out_edx, (uintptr_t)(&g_103be12c));
     t15 = (*out_edx);
     *out_edx = t15;
     return t14;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define sqimTM2ExtHeaderDump(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)sqimTM2ExtHeaderDump((struct o_10285bf0_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5)))

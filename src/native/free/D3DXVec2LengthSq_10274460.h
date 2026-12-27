@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uint32_t D3DXVec2LengthSq(struct o_10274460_0 *arg1, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw);
+uint32_t D3DXVec2LengthSq(struct o_10026f50_0 *arg1, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define D3DXVec2LengthSq(a0, a1, a2, a3) D3DXVec2LengthSq((struct o_10274460_0 *)(uintptr_t)(a0), (a1), (a2), (a3))
+#define D3DXVec2LengthSq(a0, a1, a2, a3) D3DXVec2LengthSq((struct o_10026f50_0 *)(uintptr_t)(a0), (a1), (a2), (a3))
 #endif

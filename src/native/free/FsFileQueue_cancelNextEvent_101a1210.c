@@ -1,38 +1,51 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101a1210.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101a1210 */
+#define XI_TYPED
 #include "FsFileQueue_cancelNextEvent_101a1210.h"
-#include "Event_Wait_101b9550.h"
-#include "TextInputFiles_ReleaseSemaphoreAt4_101b9530.h"
 
-uint32_t FsFileQueue_cancelNextEvent(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+/* not converted yet: TextInputFiles_ReleaseSemaphoreAt4 */
+#ifdef XI_JUDGE32
+#include "TextInputFiles_ReleaseSemaphoreAt4_101b9530.h"
+#define TextInputFiles_ReleaseSemaphoreAt4(a0, a1) ((uintptr_t)(uint32_t)(TextInputFiles_ReleaseSemaphoreAt4)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1)))
+#else
+extern uintptr_t TextInputFiles_ReleaseSemaphoreAt4(uintptr_t, uintptr_t);
+#endif
+/* not converted yet: Event_Wait */
+#ifdef XI_JUDGE32
+#include "Event_Wait_101b9550.h"
+#define Event_Wait(a0, a1, a2, a3) ((uintptr_t)(uint32_t)(Event_Wait)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3)))
+#else
+extern uintptr_t Event_Wait(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+#endif
+uint32_t FsFileQueue_cancelNextEvent(struct o_101a1210_0 *self, uint32_t in_edx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
+    uintptr_t pnx_callee_eax = 0u;
+    uint32_t eax;
+    uintptr_t edx;
+    uintptr_t t1;
+    struct o_101a0f30_v5 *t2;
     uint32_t t3;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    Event_Wait(XI_CAST(unsigned char *, xi_ld32(self + (28))), 0xffffffffu, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_edx));
+    Event_Wait((uintptr_t)self->f_1c, 0xffffffffu, &pnx_callee_eax, out_edx);
     t1 = (*out_edx);
-    if ((int32_t)xi_ld32(self + (12)) <= 0)
+    if (((int32_t)self->f_c) <= 0)
     {
         edx = t1;
         goto L_101a123e;
     }
-    eax = xi_ld32(self + (12));
+    eax = self->f_c;
     edx = t1;
-    if (xi_ld8(self + (24)) == 0u) goto L_101a123e;
-    t2 = xi_ld32(self + (28));
-    xi_st8(self + (24), (uint8_t)(0u));
-    pnx_esp = pnx_sp0_src - 0x4u;
-    TextInputFiles_ReleaseSemaphoreAt4(XI_CAST(unsigned char *, t2), eax);
+    if (self->f_18 == 0u)
+    {
+        goto L_101a123e;
+    }
+    t2 = self->f_1c;
+    self->f_18 = (uint8_t)0u;
+    ((uint32_t)TextInputFiles_ReleaseSemaphoreAt4((uintptr_t)t2, eax));
     return 1u;
-L_101a123e: ;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    t3 = TextInputFiles_ReleaseSemaphoreAt4(XI_CAST(unsigned char *, xi_ld32(self + (28))), eax);
+L_101a123e:;
+    t3 = ((uint32_t)TextInputFiles_ReleaseSemaphoreAt4((uintptr_t)self->f_1c, eax));
     return 0xffffffffu;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsFileQueue_cancelNextEvent(a0, a1, a2, a3) FsFileQueue_cancelNextEvent((struct o_101a1210_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3))

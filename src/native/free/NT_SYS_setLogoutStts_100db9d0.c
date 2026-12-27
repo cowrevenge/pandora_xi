@@ -1,16 +1,17 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100db9d0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100db9d0 */
+#define XI_TYPED
 #include "NT_SYS_setLogoutStts_100db9d0.h"
 
-void NT_SYS_setLogoutStts(uint32_t *out_eax)
+void NT_SYS_setLogoutStts(uintptr_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    if ((XI_GLOBAL(uint32_t, 0x104dfd98u)) == 0) {
-        *out_eax = (uint32_t)(0); return;
-      }
-      *out_eax = (uint32_t)((XI_GLOBAL(uint32_t, 0x104dfd98u)) + 0x40d96); return;
-/* COW_LIFTED END */
+    if (g_104dfd98 == 0)
+    {
+        *out_eax = 0;
+        return;
+    }
+    *out_eax = g_104dfd98 + 0x40d96;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define NT_SYS_setLogoutStts(a0) NT_SYS_setLogoutStts((uintptr_t *)(uintptr_t)(a0))

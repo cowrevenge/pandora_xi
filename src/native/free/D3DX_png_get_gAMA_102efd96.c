@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "D3DX_png_get_gAMA_102efd96.h"
 
-void D3DX_png_get_gAMA(uint32_t param_1, struct o_102efd96_1 *param_2, double *param_3, uint32_t *out_eax)
+void D3DX_png_get_gAMA(uint32_t param_1, struct o_102c2b2a_2 *param_2, double *param_3, uintptr_t *out_eax)
 {
     if ((((param_1 == 0) || (param_2 == 0)) || ((param_2->f_8 & 1) == 0)) || (param_3 == 0))
     {
@@ -15,4 +15,4 @@ void D3DX_png_get_gAMA(uint32_t param_1, struct o_102efd96_1 *param_2, double *p
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define D3DX_png_get_gAMA(a0, a1, a2, a3) D3DX_png_get_gAMA((a0), (struct o_102efd96_1 *)(uintptr_t)(a1), (double *)(uintptr_t)(a2), (a3))
+#define D3DX_png_get_gAMA(a0, a1, a2, a3) D3DX_png_get_gAMA((a0), (struct o_102c2b2a_2 *)(uintptr_t)(a1), (double *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

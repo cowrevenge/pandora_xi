@@ -1,17 +1,18 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10328409.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10328409 */
+#define XI_TYPED
 #include "CD3DXCodec_Create_eh_unwind_24_10328409.h"
 #include "operator_delete_10311bf0.h"
 
-uint32_t CD3DXCodec_Create_eh_unwind_24(uint32_t *ebp, uint32_t eax, uint32_t edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t CD3DXCodec_Create_eh_unwind_24(struct o_100030c0_v5 *ebp, uint32_t eax, uint32_t edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t param = 0u;
-param = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((*(uint32_t *)((char *)(ebp) + 8u))));
-    *out_eax = operator_delete(param, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx);
-    /* The original leaves eax and edx as modified by the callee (or unchanged if it didn't touch them). */
-    *out_edx = (*out_edx); /* preserve whatever the callee left in edx */
-    return (*out_eax);   /* preserve whatever the callee left in eax */
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t param = 0u;
+    param = ebp->f_8;
+    *out_eax = operator_delete(param, out_eax, &pnx_callee_ecx);
+    *out_edx = (uint32_t)(*out_edx);
+    return (uint32_t)(*out_eax);
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CD3DXCodec_Create_eh_unwind_24(a0, a1, a2, a3, a4, a5) CD3DXCodec_Create_eh_unwind_24((struct o_100030c0_v5 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

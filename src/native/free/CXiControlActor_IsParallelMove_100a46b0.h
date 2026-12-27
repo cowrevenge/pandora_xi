@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void CXiControlActor_IsParallelMove(struct o_100a46b0_0 *param_1, uint32_t *out_eax);
+void CXiControlActor_IsParallelMove(struct o_100a46a0_0 *param_1, uintptr_t *out_eax);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define CXiControlActor_IsParallelMove(a0, a1) CXiControlActor_IsParallelMove((struct o_100a46b0_0 *)(uintptr_t)(a0), (a1))
+#define CXiControlActor_IsParallelMove(a0, a1) CXiControlActor_IsParallelMove((struct o_100a46a0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
 #endif

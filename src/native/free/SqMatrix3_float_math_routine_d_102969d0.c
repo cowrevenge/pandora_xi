@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "SqMatrix3_float_math_routine_d_102969d0.h"
 
-void SqMatrix3_float_math_routine_d(struct o_102969d0_0 *arg1, struct o_102969d0_1 *arg2, struct o_102969d0_2 *arg3, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, struct o_102969d0_0 **out_edx)
+void SqMatrix3_float_math_routine_d(struct o_1027a9f0_0 *arg1, struct o_1027a9f0_0 *arg2, struct o_1027a9f0_0 *arg3, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
 {
     double d1;
     double d2;
@@ -31,9 +31,9 @@ void SqMatrix3_float_math_routine_d(struct o_102969d0_0 *arg1, struct o_102969d0
     arg1->f_1c = (float)((float)d8);
     d9 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg3->f_20) * ((double)arg2->f_20)) + xi_fr(pnx_fcw, ((double)arg3->f_14) * ((double)arg2->f_1c))) + xi_fr(pnx_fcw, ((double)arg3->f_8) * ((double)arg2->f_18)));
     arg1->f_20 = (float)((float)d9);
-    *out_edx = arg1;
+    *out_edx = (uintptr_t)arg1;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqMatrix3_float_math_routine_d(a0, a1, a2, a3, a4, a5, a6) SqMatrix3_float_math_routine_d((struct o_102969d0_0 *)(uintptr_t)(a0), (struct o_102969d0_1 *)(uintptr_t)(a1), (struct o_102969d0_2 *)(uintptr_t)(a2), (a3), (a4), (a5), (struct o_102969d0_0 **)(uintptr_t)(a6))
+#define SqMatrix3_float_math_routine_d(a0, a1, a2, a3, a4, a5, a6) SqMatrix3_float_math_routine_d((struct o_1027a9f0_0 *)(uintptr_t)(a0), (struct o_1027a9f0_0 *)(uintptr_t)(a1), (struct o_1027a9f0_0 *)(uintptr_t)(a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a6))

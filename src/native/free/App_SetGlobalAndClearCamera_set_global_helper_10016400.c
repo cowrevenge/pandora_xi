@@ -4,6 +4,6 @@
 
 void App_SetGlobalAndClearCamera_set_global_helper(uint32_t param_1)
 {
-    g_104569c4.f_4_4 = param_1;
+    g_104569c8 = param_1;
     return;
 }

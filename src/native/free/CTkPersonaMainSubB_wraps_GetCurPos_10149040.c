@@ -1,27 +1,30 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10149040.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10149040 */
+#define XI_TYPED
 #include "CTkPersonaMainSubB_wraps_GetCurPos_10149040.h"
-#include "YkWndList_GetCurPos_101f7100.h"
 
-void CTkPersonaMainSubB_wraps_GetCurPos(uint32_t *param_1, uint32_t param_2, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: YkWndList_GetCurPos */
+#ifdef XI_JUDGE32
+#include "YkWndList_GetCurPos_101f7100.h"
+#define YkWndList_GetCurPos(a0, a1, a2, a3, a4) ((uintptr_t)(uint32_t)(YkWndList_GetCurPos)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
+#else
+extern uintptr_t YkWndList_GetCurPos(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+#endif
+void CTkPersonaMainSubB_wraps_GetCurPos(struct o_10149040_0 *param_1, uintptr_t param_2, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
+    uintptr_t pnx_callee_ecx = 0u;
     uint8_t uVar1;
     char cVar2;
-    *(uint8_t *)((char *)(param_1) + 80u) = (uint8_t)((char)param_2);
-;
-      uVar1 = 1;
-      if (param_2 == 0) {
-    uVar1 = (uint32_t)(uintptr_t)((*(uint8_t *)((char *)(param_1) + 84u)));
-      }
-      *(uint8_t *)((char *)(param_1) + 83u) = (uint8_t)(uVar1);
-;
-      cVar2 = YkWndList_GetCurPos(XI_CAST(unsigned char *, (*out_ecx)), param_2, (*out_ecx), (*out_edx), &pnx_callee_ecx);
-      *(uint8_t *)((char *)(param_1) + 84u) = (uint8_t)(cVar2 + '\x01');
-;
-      return;
-/* COW_LIFTED END */
+    param_1->f_50 = (uint8_t)((char)param_2);
+    uVar1 = 1;
+    if (param_2 == 0)
+    {
+        uVar1 = (uint32_t)((uintptr_t)param_1->f_54);
+    }
+    param_1->f_53 = (uint8_t)uVar1;
+    cVar2 = ((uint32_t)YkWndList_GetCurPos((*out_ecx), param_2, (*out_ecx), (*out_edx), &pnx_callee_ecx));
+    param_1->f_54 = (uint8_t)(cVar2 + '\x01');
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkPersonaMainSubB_wraps_GetCurPos(a0, a1, a2, a3) CTkPersonaMainSubB_wraps_GetCurPos((struct o_10149040_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

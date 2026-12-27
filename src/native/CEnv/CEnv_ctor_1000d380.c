@@ -1,29 +1,27 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1000d380.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1000d380 */
+#define XI_TYPED
 #include "CEnv_ctor_1000d380.h"
 #include "CEnv_CEnv_wraps_cpu_detect_vendor_1000d3e0.h"
 
-void CEnv_ctor(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void CEnv_ctor(struct o_1000d380_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_esi = 0u;
-*out_esi = (*out_ecx);
-*out_eax = 0u;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x10329a9cu));
-      xi_st8(XI_PTR(unsigned char *, param_1) + (8), (uint8_t)(0));
-      xi_st8(XI_PTR(unsigned char *, param_1) + (9), (uint8_t)(0));
-      xi_st8(XI_PTR(unsigned char *, param_1) + (10), (uint8_t)(0));
-      xi_st8(XI_PTR(unsigned char *, param_1) + (11), (uint8_t)(0));
-      xi_st8(XI_PTR(unsigned char *, param_1) + (12), (uint8_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (16), (uint32_t)(1));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (24), (uint32_t)(0));
-      xi_st8(XI_PTR(unsigned char *, param_1) + (20), (uint8_t)(0));
-      (CEnv_CEnv_wraps_cpu_detect_vendor(XI_CAST(struct CEnv *, param_1), 0u, &pnx_callee_ecx, &pnx_callee_esi), 0u);
-      *out_eax = (uint32_t)(param_1); return;
-/* COW_LIFTED END */
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    *out_esi = (*out_ecx);
+    *out_eax = 0u;
+    param_1->f_0 = (uintptr_t)c_10329a9c;
+    param_1->f_8 = (uint8_t)0;
+    param_1->f_9 = (uint8_t)0;
+    param_1->f_a = (uint8_t)0;
+    param_1->f_b = (uint8_t)0;
+    param_1->f_c = (uint8_t)0;
+    param_1->f_10 = 1;
+    param_1->f_18 = 0;
+    param_1->f_14 = (uint8_t)0;
+    (CEnv_CEnv_wraps_cpu_detect_vendor((struct x_CEnv *)param_1, 0u, &pnx_callee_ecx, &pnx_callee_esi), 0u);
+    *out_eax = (uintptr_t)param_1;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CEnv_ctor(a0, a1, a2, a3, a4) CEnv_ctor((struct o_1000d380_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

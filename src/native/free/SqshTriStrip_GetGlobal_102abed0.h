@@ -2,4 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void SqshTriStrip_GetGlobal(uint32_t *out_eax);
+void SqshTriStrip_GetGlobal(uintptr_t *out_eax);
+#ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
+#define SqshTriStrip_GetGlobal(a0) SqshTriStrip_GetGlobal((uintptr_t *)(uintptr_t)(a0))
+#endif

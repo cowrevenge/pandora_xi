@@ -2,4 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void camera_manager_get_view_matrix(uint32_t *out_eax);
+void camera_manager_get_view_matrix(uintptr_t *out_eax);
+#ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
+#define camera_manager_get_view_matrix(a0) camera_manager_get_view_matrix((uintptr_t *)(uintptr_t)(a0))
+#endif

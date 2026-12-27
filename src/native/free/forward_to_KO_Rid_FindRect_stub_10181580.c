@@ -1,16 +1,23 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10181580.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10181580 */
+#define XI_TYPED
 #include "forward_to_KO_Rid_FindRect_stub_10181580.h"
-#include "KO_Rid_FindRect_101739d0.h"
 
-uint32_t forward_to_KO_Rid_FindRect_stub(unsigned char *self, uint32_t param_2, uint32_t eax, uint32_t edx, uint32_t *out_eax, uint32_t *out_edx)
+/* not converted yet: KO_Rid_FindRect */
+#ifdef XI_JUDGE32
+#include "KO_Rid_FindRect_101739d0.h"
+#define KO_Rid_FindRect(a0, a1, a2, a3) (KO_Rid_FindRect)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
+#else
+extern void KO_Rid_FindRect(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+#endif
+uint32_t forward_to_KO_Rid_FindRect_stub(struct o_10181570_0 *self, uint32_t param_2, uint32_t eax, uint32_t edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t new_self = 0u;
-new_self = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x34330u));
-    /* Tail call: jmp 0x101739d0. The callee is __thiscall with one stack arg (param_2), ret 4. */
-    *out_eax = (KO_Rid_FindRect(XI_CAST(unsigned char *, new_self), param_2, (*out_edx), (uint32_t *)(uintptr_t)(out_edx)), 0u);
-    /* After the tail call returns, eax and edx hold whatever the callee left in them. */
-    *out_edx = (*out_edx); /* preserve edx as set by callee (already in g) */
-    return (*out_eax);
+    uintptr_t new_self = 0u;
+    new_self = (uintptr_t)(&self->p_34330);
+    *out_eax = (KO_Rid_FindRect((uintptr_t)((struct x_YkAlbum *)new_self), param_2, (uint32_t)(*out_edx), out_edx), 0u);
+    *out_edx = (uint32_t)(*out_edx);
+    return (uint32_t)(*out_eax);
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define forward_to_KO_Rid_FindRect_stub(a0, a1, a2, a3, a4, a5) forward_to_KO_Rid_FindRect_stub((struct o_10181570_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "SqVec_bit_math_small_a_10274d20.h"
 
-void SqVec_bit_math_small_a(struct o_10274d20_0 *param_1, struct o_10274d20_0 **out_eax, uint32_t *out_ecx)
+void SqVec_bit_math_small_a(struct o_10026de0_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
-    *out_eax = param_1;
+    *out_eax = (uintptr_t)param_1;
     *out_ecx = 0u;
     param_1->f_0 = 0;
     param_1->f_4 = 0;
@@ -14,4 +14,4 @@ void SqVec_bit_math_small_a(struct o_10274d20_0 *param_1, struct o_10274d20_0 **
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqVec_bit_math_small_a(a0, a1, a2) SqVec_bit_math_small_a((struct o_10274d20_0 *)(uintptr_t)(a0), (struct o_10274d20_0 **)(uintptr_t)(a1), (a2))
+#define SqVec_bit_math_small_a(a0, a1, a2) SqVec_bit_math_small_a((struct o_10026de0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

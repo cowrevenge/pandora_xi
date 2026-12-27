@@ -1,11 +1,11 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10230b70.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10230b70 */
+#define XI_TYPED
 #include "quest_window_draw_text_inner_step_10230b70.h"
 
-uint32_t quest_window_draw_text_inner_step()
+uint32_t quest_window_draw_text_inner_step(void)
 {
-const uint32_t al = (XI_GLOBAL(uint8_t, 0x104807ECu)) & 1u;
-    const uint32_t ecx = (XI_GLOBAL(uint32_t, 0x104804D4u));
+    uint32_t al = g_104807ec.f_0_1 & 1u;
+    uint32_t ecx = g_104804d4.f_0_4;
     return al ? ecx : 0u;
     return 0u;
 }

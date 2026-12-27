@@ -1,19 +1,21 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100faca0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100faca0 */
+#define XI_TYPED
 #include "gcZone_global_state_small_100faca0.h"
 
-uint32_t gcZone_global_state_small(uint32_t arg1, uint32_t arg3, uint32_t *out_edx)
+uint32_t gcZone_global_state_small(struct o_100faca0_0 *arg1, struct o_100faca0_1 *arg3, uintptr_t *out_edx)
 {
-uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-
-    t1 = xi_ld32(XI_PTR(unsigned char *, arg3) + (4));
-    xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd94u))) + (281516), (uint32_t)(t1));
-    t2 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104dfd94u))) + (281516));
-    t3 = (XI_GLOBAL(uint32_t, 0x104dfd94u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (16764), (uint32_t)(t2));
-    *out_edx = arg1;
-    return (t3 & 0xffffff00u) | 1u;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    t1 = arg3->f_4;
+    ((struct o_100f9d70_v0 *)g_104dfd94)->f_44bac = t1;
+    t2 = ((struct o_100f9d70_v0 *)g_104dfd94)->f_44bac;
+    t3 = g_104dfd94;
+    arg1->f_417c = t2;
+    *out_edx = (uintptr_t)arg1;
+    return ((uint32_t)t3 & 0xffffff00u) | 1u;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define gcZone_global_state_small(a0, a1, a2) gcZone_global_state_small((struct o_100faca0_0 *)(uintptr_t)(a0), (struct o_100faca0_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

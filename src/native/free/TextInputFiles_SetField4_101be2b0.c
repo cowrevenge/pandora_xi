@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "TextInputFiles_SetField4_101be2b0.h"
 
-void TextInputFiles_SetField4(struct o_101be2b0_0 *param_1, uint32_t param_2)
+void TextInputFiles_SetField4(struct o_10019030_0 *param_1, uint32_t param_2)
 {
     param_1->f_4 = param_2;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define TextInputFiles_SetField4(a0, a1) TextInputFiles_SetField4((struct o_101be2b0_0 *)(uintptr_t)(a0), (a1))
+#define TextInputFiles_SetField4(a0, a1) TextInputFiles_SetField4((struct o_10019030_0 *)(uintptr_t)(a0), (a1))

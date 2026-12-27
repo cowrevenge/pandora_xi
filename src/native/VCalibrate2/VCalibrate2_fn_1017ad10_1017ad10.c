@@ -1,24 +1,26 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1017ad10.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1017ad10 */
+#define XI_TYPED
 #include "VCalibrate2_fn_1017ad10_1017ad10.h"
 #include "zone_map_find_object_by_id_101747f0.h"
 
-void VCalibrate2_fn_1017ad10(uint32_t arg1, uint32_t arg2)
+void VCalibrate2_fn_1017ad10(uintptr_t arg1, uint32_t arg2)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_esi = 0u;
-uint32_t eax;
-    uint32_t t1;
-
-    t1 = (zone_map_find_object_by_id(arg1, &pnx_callee_eax, &pnx_callee_esi), pnx_callee_eax);
-    if (t1 == 0u)
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t eax;
+    struct o_1017ad10_v3 *t1;
+    t1 = (zone_map_find_object_by_id(arg1, &pnx_callee_eax, &pnx_callee_esi), ((struct o_1017ad10_v3 *)pnx_callee_eax));
+    if (t1 == 0)
     {
-        eax = t1;
+        eax = (uintptr_t)t1;
     }
     else
     {
-        eax = t1;
-        xi_st32(XI_PTR(unsigned char *, eax) + (220), (uint32_t)(arg2));
+        eax = (uintptr_t)t1;
+        ((struct o_1017ad10_v3 *)eax)->f_dc = arg2;
     }
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define VCalibrate2_fn_1017ad10(a0, a1) VCalibrate2_fn_1017ad10((uintptr_t)(uintptr_t)(a0), (a1))

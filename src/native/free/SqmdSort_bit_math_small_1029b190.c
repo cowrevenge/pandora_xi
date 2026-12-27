@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "SqmdSort_bit_math_small_1029b190.h"
 
-void SqmdSort_bit_math_small(struct o_1029b190_0 *param_1, uint32_t *out_eax)
+void SqmdSort_bit_math_small(struct o_1029b190_0 *param_1, uintptr_t *out_eax)
 {
     if (((param_1->f_24 == 0) || (param_1->f_28 == 0)) || (param_1->f_2c == 0))
     {
@@ -14,4 +14,4 @@ void SqmdSort_bit_math_small(struct o_1029b190_0 *param_1, uint32_t *out_eax)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqmdSort_bit_math_small(a0, a1) SqmdSort_bit_math_small((struct o_1029b190_0 *)(uintptr_t)(a0), (a1))
+#define SqmdSort_bit_math_small(a0, a1) SqmdSort_bit_math_small((struct o_1029b190_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

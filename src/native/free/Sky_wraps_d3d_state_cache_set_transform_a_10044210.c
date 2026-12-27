@@ -1,18 +1,21 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10044210.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10044210 */
+#define XI_TYPED
 #include "Sky_wraps_d3d_state_cache_set_transform_a_10044210.h"
+
+/* not converted yet: KO_MapLocation_fn_1000bd50 */
+#ifdef XI_JUDGE32
 #include "KO_MapLocation_fn_1000bd50_1000bd50.h"
-
-void Sky_wraps_d3d_state_cache_set_transform_a(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+#define KO_MapLocation_fn_1000bd50(a0, a1, a2, a3, a4) (KO_MapLocation_fn_1000bd50)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4))
+#else
+extern void KO_MapLocation_fn_1000bd50(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+#endif
+void Sky_wraps_d3d_state_cache_set_transform_a(uint32_t param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-*out_eax = (XI_GLOBAL(uint32_t, 0x1047bfa8u));
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
+    uintptr_t pnx_callee_ecx = 0u;
+    *out_eax = g_1047bfa8;
     (KO_MapLocation_fn_1000bd50((*out_ecx), 2, param_1 + 0x10, &pnx_callee_ecx, out_edx), 0u);
-      return;
-/* COW_LIFTED END */
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define Sky_wraps_d3d_state_cache_set_transform_a(a0, a1, a2, a3) Sky_wraps_d3d_state_cache_set_transform_a((a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

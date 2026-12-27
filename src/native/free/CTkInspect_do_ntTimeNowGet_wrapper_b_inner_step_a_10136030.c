@@ -4,9 +4,9 @@
 
 uint32_t CTkInspect_do_ntTimeNowGet_wrapper_b_inner_step_a(uintptr_t p)
 {
-    ((struct o_10136030_0 *)p)->f_2 = (uint16_t)((uint16_t)0u);
-    ((struct o_10136030_0 *)p)->f_1 = (uint8_t)((uint8_t)0u);
-    ((struct o_10136030_0 *)p)->f_0 = (uint8_t)((uint8_t)0u);
+    ((struct o_10134ec0_0 *)p)->f_2 = (uint16_t)((uint16_t)0u);
+    ((struct o_10134ec0_0 *)p)->f_1 = (uint8_t)((uint8_t)0u);
+    ((struct o_10134ec0_0 *)p)->f_0 = (uint8_t)((uint8_t)0u);
     return ((uint32_t)p & 0xFFFFFF00u) | 1u;
     return 0u;
 }

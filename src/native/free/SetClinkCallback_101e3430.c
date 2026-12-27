@@ -1,30 +1,35 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101e3430.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101e3430 */
+#define XI_TYPED
 #include "SetClinkCallback_101e3430.h"
-#include "packet_handler_register_impl_100fc340.h"
 
-uint32_t SetClinkCallback(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: packet_handler_register_impl */
+#ifdef XI_JUDGE32
+#include "packet_handler_register_impl_100fc340.h"
+#define packet_handler_register_impl(a0, a1, a2) ((uintptr_t)(uint32_t)(packet_handler_register_impl)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2)))
+#else
+extern uintptr_t packet_handler_register_impl(uintptr_t, uintptr_t, uintptr_t);
+#endif
+uint32_t SetClinkCallback(void *self, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t t1;
+    uintptr_t t1;
     uint32_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     uint32_t t4;
     uint32_t t5;
-    *out_ecx = (uint32_t)(uintptr_t)(self);
+    *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-    packet_handler_register_impl(0x1eu, 0x101e3460u, 0u);
+    ((uint32_t)packet_handler_register_impl(0x1eu, (uintptr_t)c_101e3460, 0u));
     t1 = (*out_ecx);
-    t2 = (*out_edx);
+    t2 = (uint32_t)(*out_edx);
     *out_ecx = t1;
     *out_edx = t2;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    packet_handler_register_impl(0x1fu, 0x101e3460u, 0u);
+    ((uint32_t)packet_handler_register_impl(0x1fu, (uintptr_t)c_101e3460, 0u));
     t3 = (*out_ecx);
-    t4 = (*out_edx);
-    pnx_esp = pnx_sp0_src - 0x8u;
-    t5 = packet_handler_register_impl(0x20u, 0x101e3490u, 0u);
+    t4 = (uint32_t)(*out_edx);
+    t5 = ((uint32_t)packet_handler_register_impl(0x20u, (uintptr_t)c_101e3490, 0u));
     return t5;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define SetClinkCallback(a0, a1, a2, a3, a4) SetClinkCallback((void *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

@@ -9,13 +9,13 @@ uint32_t YkWndItemCtrlAuction_OnKey_shared_step(uintptr_t arg2)
     {
         goto L_100feba2;
     }
-    if (((struct o_100feb80_0 *)arg2)->f_0 != 1u)
+    if (((struct o_100feb30_0 *)arg2)->f_0 != 1u)
     {
         goto L_100feba2;
     }
-    if (((((struct o_100feb80_0 *)arg2)->f_2 >> 8u) & 0x20u) == 0u)
+    if (((((struct o_100feb30_0 *)arg2)->f_2 >> 8u) & 0x20u) == 0u)
     {
-        eax = ((uint32_t)arg2 & 0xffff0000u) | ((struct o_100feb80_0 *)arg2)->f_2;
+        eax = ((uint32_t)arg2 & 0xffff0000u) | ((struct o_100feb30_0 *)arg2)->f_2;
         goto L_100feb99;
     }
     return 0u;

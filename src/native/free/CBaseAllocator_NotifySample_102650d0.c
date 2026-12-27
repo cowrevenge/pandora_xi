@@ -1,20 +1,20 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102650d0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102650d0 */
+#define XI_TYPED
 #include "CBaseAllocator_NotifySample_102650d0.h"
 
-void CBaseAllocator_NotifySample(unsigned char *self, uint32_t pnx_sp0_src)
+void CBaseAllocator_NotifySample(struct o_102650d0_0 *self)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uint32_t eax;
     uint32_t t1;
-    if (xi_ld32(self + (52)) != 0u)
+    if (self->f_34 != 0u)
     {
-        eax = xi_ld32(self + (52));
-        t1 = xi_ld32(self + (48));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x103291d8u))), 0x10u, 0u, 0u, 0u, 4u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(t1), (uint32_t)(uintptr_t)(eax), 0u);
-        xi_st32(self + (52), (uint32_t)(0u));
+        eax = self->f_34;
+        t1 = self->f_30;
+        XI_CALL((uintptr_t)g_103291d8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 4u, (uintptr_t)self, (uintptr_t)t1, (uintptr_t)eax, (uintptr_t)0u);
+        self->f_34 = 0u;
     }
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CBaseAllocator_NotifySample(a0, a1) CBaseAllocator_NotifySample((struct o_102650d0_0 *)(uintptr_t)(a0))

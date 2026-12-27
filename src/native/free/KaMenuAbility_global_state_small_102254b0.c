@@ -1,17 +1,16 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102254b0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102254b0 */
+#define XI_TYPED
 #include "KaMenuAbility_global_state_small_102254b0.h"
 
-uint32_t KaMenuAbility_global_state_small(uint32_t param, uint32_t *out_edx)
+uintptr_t KaMenuAbility_global_state_small(struct o_102254b0_0 *param, uintptr_t *out_edx)
 {
-XI_GLOBAL(uint32_t, 0x10667168u) = (uint32_t)(xi_ld32(XI_PTR(unsigned char *, param) + (4)));
-;
-
-    const uint16_t w = (uint16_t)xi_ld16(XI_PTR(unsigned char *, param) + (8));
-    *out_edx = ((*out_edx) & 0xFFFF0000u) | (uint32_t)w;
-    XI_GLOBAL(uint16_t, 0x1066716cu) = (uint16_t)(w);
-;
-
-    return param;
+    g_10667168 = param->f_4;
+    uint16_t w = (uint16_t)param->f_8;
+    *out_edx = (((uint32_t)(*out_edx)) & 0xFFFF0000u) | ((uint32_t)w);
+    g_1066716c.f_0_2 = (uint16_t)w;
+    return (uintptr_t)param;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define KaMenuAbility_global_state_small(a0, a1) ((uint32_t)(uintptr_t)KaMenuAbility_global_state_small((struct o_102254b0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1)))

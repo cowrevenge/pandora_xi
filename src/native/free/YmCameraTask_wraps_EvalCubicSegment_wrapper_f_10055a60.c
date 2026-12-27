@@ -1,23 +1,23 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10055a60.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10055a60 */
+#define XI_TYPED
 #include "YmCameraTask_wraps_EvalCubicSegment_wrapper_f_10055a60.h"
 #include "CMoSpline_EvalCubicSegment_wrapper_f_10063a60.h"
 
-void YmCameraTask_wraps_EvalCubicSegment_wrapper_f(unsigned char *self, uint32_t arg4, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+void YmCameraTask_wraps_EvalCubicSegment_wrapper_f(struct o_10055a60_0 *self, struct o_10055a60_1 *arg4, uintptr_t arg1, struct o_10055a60_1 *arg2, struct o_10055a60_1 *arg3, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t t1;
+    uint32_t pnx_callee_top = 0u;
+    uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-    *out_eax = arg2;
+    *out_eax = (uintptr_t)arg2;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (uint32_t)(uintptr_t)(CMoSpline_EvalCubicSegment_wrapper_f((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 4u), arg1, arg2, (*out_edx), (pnx_esp - 0xcu), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_edx)));
-    t2 = (*out_edx);
-    t3 = (uint32_t)(uintptr_t)(CMoSpline_EvalCubicSegment_wrapper_f((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x2cu), arg1, arg3, (*out_edx), (pnx_esp - 0xcu), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_edx)));
-    CMoSpline_EvalCubicSegment_wrapper_f((unsigned char *)(uintptr_t)(uintptr_t)(self + 0x54u), arg1, arg4, (*out_edx), (pnx_esp - 0xcu), &pnx_callee_st, &pnx_callee_top, 0u, (uint32_t *)(uintptr_t)(out_edx));
+    t1 = CMoSpline_EvalCubicSegment_wrapper_f((struct o_10063a10_0 *)(&self->f_4), arg1, (struct o_10063a60_2 *)arg2, (*out_edx), &pnx_callee_st, &pnx_callee_top, 0u, out_edx);
+    t2 = (uint32_t)(*out_edx);
+    t3 = CMoSpline_EvalCubicSegment_wrapper_f((struct o_10063a10_0 *)(&self->f_2c), arg1, (struct o_10063a60_2 *)arg3, (*out_edx), &pnx_callee_st, &pnx_callee_top, 0u, out_edx);
+    CMoSpline_EvalCubicSegment_wrapper_f((struct o_10063a10_0 *)(&self->f_54), arg1, (struct o_10063a60_2 *)arg4, (*out_edx), &pnx_callee_st, &pnx_callee_top, 0u, out_edx);
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YmCameraTask_wraps_EvalCubicSegment_wrapper_f(a0, a1, a2, a3, a4, a5, a6, a7, a8) YmCameraTask_wraps_EvalCubicSegment_wrapper_f((struct o_10055a60_0 *)(uintptr_t)(a0), (struct o_10055a60_1 *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (struct o_10055a60_1 *)(uintptr_t)(a3), (struct o_10055a60_1 *)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))

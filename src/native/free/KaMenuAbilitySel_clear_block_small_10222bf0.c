@@ -1,27 +1,34 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10222bf0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10222bf0 */
+#define XI_TYPED
 #include "KaMenuAbilitySel_clear_block_small_10222bf0.h"
 
-void KaMenuAbilitySel_clear_block_small(uint32_t in_df, uint32_t *out_edx)
+void KaMenuAbilitySel_clear_block_small(uint32_t in_df, uintptr_t *out_edx)
 {
-uint32_t eax;
+    uint32_t eax;
     uint32_t ecx;
-    uint32_t edi;
+    uintptr_t edi;
     uint32_t t1;
-
-    edi = 0x10666ec0u;
+    edi = (uintptr_t)(&g_10666ec0);
     eax = 0u;
     ecx = 0x3eu;
-    while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)((uint32_t)eax)); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
-L_102250cf: ;
-    t1 = xi_ld32(XI_PTR(unsigned char *, 0x10666ec0u + eax * 8u)) | 0xff000000u;
-    xi_st32(XI_PTR(unsigned char *, 0x10666ec0u + eax * 8u), (uint32_t)(t1));
-    if ((int32_t)(eax + 1u) < 31)
+    while (ecx)
+    {
+        *((uint32_t *)edi) = eax;
+        edi = (uint32_t)edi + (in_df ? (-4) : 4u);
+        ecx--;
+    }
+L_102250cf:;
+    t1 = g_10666ec0.a_0[(int32_t)eax].f_0 | 0xff000000u;
+    g_10666ec0.a_0[(int32_t)eax].f_0 = t1;
+    if (((int32_t)(eax + 1u)) < 31)
     {
         eax = eax + 1u;
         goto L_102250cf;
     }
     eax = eax + 1u;
-    *out_edx = 0x10666ec0u;
+    *out_edx = (uintptr_t)(&g_10666ec0);
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define KaMenuAbilitySel_clear_block_small(a0, a1) KaMenuAbilitySel_clear_block_small((a0), (uintptr_t *)(uintptr_t)(a1))

@@ -1,46 +1,60 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10298c70.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10298c70 */
+#define XI_TYPED
 #include "Texture_BindFromObject_10298c70.h"
-#include "sqgxTextureClut_10281d80.h"
-#include "sqgxTextureSet_10281c40.h"
 
-void Texture_BindFromObject(unsigned char *self, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: sqgxTextureSet */
+#ifdef XI_JUDGE32
+#include "sqgxTextureSet_10281c40.h"
+#define sqgxTextureSet(a0) (sqgxTextureSet)((uint32_t)(uintptr_t)(a0))
+#else
+extern void sqgxTextureSet(uintptr_t);
+#endif
+/* not converted yet: sqgxTextureClut */
+#ifdef XI_JUDGE32
+#include "sqgxTextureClut_10281d80.h"
+#define sqgxTextureClut(a0, a1, a2, a3) (sqgxTextureClut)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
+#else
+extern void sqgxTextureClut(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+#endif
+void Texture_BindFromObject(uintptr_t self, uintptr_t in_eax, uintptr_t in_edx, uintptr_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t esi;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-    if (arg_0x4 == 0u) goto L_10298c92;
-    esi = arg_0x4;
-    t1 = xi_ld32(XI_PTR(unsigned char *, esi) + (20));
+    struct o_10298c70_4 *esi;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    uintptr_t t6;
+    uintptr_t t7;
+    if (((struct o_10298c70_4 *)arg_0x4) == 0)
+    {
+        goto L_10298c92;
+    }
+    esi = ((struct o_10298c70_4 *)arg_0x4);
+    t1 = esi->f_14;
     *out_eax = t1;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t2 = (sqgxTextureSet(t1), 0u);
     t3 = (*out_edx);
-    t4 = xi_ld32(XI_PTR(unsigned char *, esi) + (24));
-    arg_0x4 = (uint32_t)(t4);
-    pnx_esp = pnx_sp0_src - 0x4u;
+    t4 = esi->f_18;
+    arg_0x4 = t4;
     *out_edx = t3;
-    sqgxTextureClut(t4, t2, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)); return;
+    sqgxTextureClut(t4, t2, out_ecx, out_edx);
     return;
-L_10298c92: ;
+    return;
+L_10298c92:;
     *out_eax = in_eax;
-    *out_ecx = (uint32_t)(uintptr_t)(self);
+    *out_ecx = self;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     t5 = (sqgxTextureSet(0xffffffffu), 0u);
     t6 = (*out_ecx);
     t7 = (*out_edx);
-    arg_0x4 = (uint32_t)(0xffffffffu);
-    pnx_esp = pnx_sp0_src - 0x4u;
+    arg_0x4 = 0xffffffffu;
     *out_edx = t7;
-    sqgxTextureClut(t6, t5, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)); return;
+    sqgxTextureClut(t6, t5, out_ecx, out_edx);
+    return;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define Texture_BindFromObject(a0, a1, a2, a3, a4, a5, a6, a7) Texture_BindFromObject((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))

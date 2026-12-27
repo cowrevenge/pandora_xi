@@ -2,10 +2,10 @@
 #define XI_TYPED
 #include "png_get_pCAL_102c2dd5.h"
 
-uint32_t png_get_pCAL(uint32_t *arg4, uint32_t *arg5, uint32_t *arg6, uint32_t *arg7, uint32_t *arg8, uint32_t *arg9, uint32_t arg1, struct o_102c2dd5_7 *arg2, uint32_t *arg3, uint32_t *in_edx, uint32_t **out_edx)
+uint32_t png_get_pCAL(uint32_t *arg4, uint32_t *arg5, uint32_t *arg6, uint32_t *arg7, uint32_t *arg8, uint32_t *arg9, uint32_t arg1, struct o_102c2dd5_7 *arg2, uint32_t *arg3, uint32_t in_edx, uintptr_t *out_edx)
 {
     uint32_t eax;
-    uint32_t *edx;
+    uintptr_t edx;
     uint32_t t1;
     uint32_t t2;
     uint32_t t3;
@@ -60,7 +60,7 @@ uint32_t png_get_pCAL(uint32_t *arg4, uint32_t *arg5, uint32_t *arg6, uint32_t *
     }
     if (arg9 == 0)
     {
-        edx = arg9;
+        edx = (uintptr_t)arg9;
         goto L_102c2e68;
     }
     t1 = arg2->f_a0;
@@ -78,7 +78,7 @@ uint32_t png_get_pCAL(uint32_t *arg4, uint32_t *arg5, uint32_t *arg6, uint32_t *
     t7 = arg2->f_b0;
     *arg9 = t7;
     eax = 0x400u;
-    edx = arg9;
+    edx = (uintptr_t)arg9;
 L_102c2e6a:;
     *out_edx = edx;
     return eax;
@@ -89,4 +89,4 @@ L_102c2e68:;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define png_get_pCAL(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) png_get_pCAL((uint32_t *)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (a6), (struct o_102c2dd5_7 *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t **)(uintptr_t)(a10))
+#define png_get_pCAL(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) png_get_pCAL((uint32_t *)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (a6), (struct o_102c2dd5_7 *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (a9), (uintptr_t *)(uintptr_t)(a10))

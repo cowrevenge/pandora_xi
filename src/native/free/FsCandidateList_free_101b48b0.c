@@ -1,59 +1,64 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101b48b0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101b48b0 */
+#define XI_TYPED
 #include "FsCandidateList_free_101b48b0.h"
 #include "operator_delete_10311bf0.h"
 
-void FsCandidateList_free(unsigned char *self, uint32_t in_df, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+void FsCandidateList_free(struct o_101b48b0_0 *self, uintptr_t in_df, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edi;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    if (xi_ld8(self + (8672)) == 0u)
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edi;
+    uintptr_t edx;
+    uint32_t *t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    if (self->f_21e0 == 0u)
     {
         edx = in_edx;
     }
     else
     {
-        eax = (in_eax & 0xffffff00u) | xi_ld8(self + (8672));
-        if (xi_ld32(self + (8656)) == 0u)
+        eax = ((uint32_t)in_eax & 0xffffff00u) | self->f_21e0;
+        if (self->f_21d0 == 0)
         {
             edx = in_edx;
         }
         else
         {
-            ecx = xi_ld32(self + (8656));
-            *out_eax = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
+            ecx = (uintptr_t)self->f_21d0;
+            *out_eax = (uintptr_t)(*((uint32_t **)ecx));
             *out_edx = in_edx;
-            t1 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-            t2 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (0))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 3u);
+            t1 = *((uint32_t **)ecx);
+            t2 = XI_CALL((uintptr_t)(*t1), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((uint32_t **)ecx), (uintptr_t)3u);
             t3 = (*out_edx);
             eax = t2;
             edx = t3;
         }
-        t4 = xi_ld32(self + (8664));
-        pnx_esp = pnx_sp0_src - 0x8u;
-        operator_delete(t4, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx);
+        t4 = self->f_21d8;
+        operator_delete(t4, out_eax, &pnx_callee_ecx);
         t5 = (*out_edx);
         edx = t5;
     }
-    xi_st8(self + (8672), (uint8_t)(0u));
-    xi_st32(self + (8652), (uint32_t)(0u));
-    xi_st32(self + (4), (uint32_t)(0u));
-    edi = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x3c8u);
+    self->f_21e0 = (uint8_t)0u;
+    self->f_21cc = 0u;
+    self->f_4 = 0u;
+    edi = (uintptr_t)(&self->p_3c8);
     eax = 0u;
     ecx = 0x780u;
-    while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)((uint32_t)eax)); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
-    xi_st8(XI_PTR(unsigned char *, edi) + (0), (uint8_t)((uint8_t)(uint8_t)eax)); edi += (in_df ? (uint32_t)-1 : 1u);
+    while ((uint32_t)ecx)
+    {
+        ((struct o_101b48b0_v14 *)edi)->f_0_4 = (uint32_t)eax;
+        edi = (uint32_t)edi + (in_df ? (-4) : 4u);
+        ecx--;
+    }
+    ((struct o_101b48b0_v14 *)edi)->f_0_1 = (uint8_t)((uint8_t)((uint8_t)((uint32_t)eax)));
+    edi = (uint32_t)edi + (in_df ? (-1) : 1u);
     *out_edx = edx;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsCandidateList_free(a0, a1, a2, a3, a4, a5, a6) FsCandidateList_free((struct o_101b48b0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))

@@ -1,38 +1,56 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101c3f40.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101c3f40 */
+#define XI_TYPED
 #include "TextInputFiles_CopyPathByMode_101c3f40.h"
-#include "fn_10312031_10312031.h"
 
-void TextInputFiles_CopyPathByMode(uint32_t *param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t in_ebp, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: fn_10312031 */
+#ifdef XI_JUDGE32
+#include "fn_10312031_10312031.h"
+#define fn_10312031(a0, a1, a2, a3, a4, a5, a6, a7, a9, a10, a11, a12, a13, ...) ((uintptr_t)(uint32_t)(fn_10312031)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13)))
+#else
+extern uintptr_t fn_10312031(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
+#endif
+void TextInputFiles_CopyPathByMode(struct o_101c3f40_0 *param_1, uintptr_t param_2, uint32_t param_3, struct x_menu_conf1 *param_4, uintptr_t in_ebp, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ebp = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_esi = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
+    uintptr_t pnx_callee_ebp = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_esi = 0u;
     char cVar1;
     uint32_t uVar2;
-    uint32_t pcVar3;
-    if ((int32_t)(*(uint32_t *)((char *)(param_1) + 8u)) == 3) {
+    uintptr_t pcVar3;
+    if (((int32_t)param_1->f_8) == 3)
+    {
         uVar2 = 0xffffffff;
-        pcVar3 = param_4;
-        do {
-          if (uVar2 == 0) break;
-          uVar2 = uVar2 - 1;
-          cVar1 = xi_ld8(XI_PTR(unsigned char *, pcVar3) + (0));
-          pcVar3 = pcVar3 + 1;
-        } while (cVar1 != '\0');
-        if (param_3 <= (int)(~uVar2 - 1)) {
-          *out_eax = (uint32_t)(0xffffffff); return;
+        pcVar3 = (uintptr_t)param_4;
+        do
+        {
+            if (uVar2 == 0)
+            {
+                break;
+            }
+            uVar2 = uVar2 - 1;
+            cVar1 = *((uint8_t *)pcVar3);
+            pcVar3 = (uintptr_t)(((uint8_t *)pcVar3) + (1));
         }
-        *out_eax = fn_10312031(0u, XI_CAST(unsigned char *, param_2), 0x1034f7e0u, 0x1034f7e0u, in_ebp, (*out_edx), in_esi, in_esi, (pnx_esp - 0x10u), out_eax, &pnx_callee_ebp, &pnx_callee_ecx, out_edx, &pnx_callee_esi);
-      }
-      else if ((int32_t)(*(uint32_t *)((char *)(param_1) + 8u)) == 4) {
-        *out_eax = fn_10312031(0u, XI_CAST(unsigned char *, param_2), 0x1034f7e0u, 0x1034f7e0u, in_ebp, (*out_edx), in_esi, in_esi, (pnx_esp - 0x10u), out_eax, &pnx_callee_ebp, &pnx_callee_ecx, out_edx, &pnx_callee_esi);
-        *out_eax = (uint32_t)(1); return;
-      }
-      *out_eax = (uint32_t)(1); return;
-/* COW_LIFTED END */
+        while (cVar1 != '\0');
+        if (param_3 <= ((int)((~uVar2) - 1)))
+        {
+            *out_eax = 0xffffffff;
+            return;
+        }
+        *out_eax = ((uint32_t)fn_10312031(0x0u, param_2, (uintptr_t)(&g_1034f7e0), (uintptr_t)(&g_1034f7e0), in_ebp, (*out_edx), in_esi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&g_1034f7e0), (uintptr_t)(&g_1034f7e0)));
+    }
+    else
+    {
+        if (((int32_t)param_1->f_8) == 4)
+        {
+            *out_eax = ((uint32_t)fn_10312031(0x0u, param_2, (uintptr_t)(&g_1034f7e0), (uintptr_t)(&g_1034f7e0), in_ebp, (*out_edx), in_esi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&g_1034f7e0), (uintptr_t)(&g_1034f7e0)));
+            *out_eax = 1;
+            return;
+        }
+    }
+    *out_eax = 1;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define TextInputFiles_CopyPathByMode(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) TextInputFiles_CopyPathByMode((struct o_101c3f40_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (struct x_menu_conf1 *)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))

@@ -1,30 +1,30 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102de36e.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102de36e */
+#define XI_TYPED
 #include "CD3DXBlt_BltBox2D_X8R8G8B8_102de36e.h"
 
-void CD3DXBlt_BltBox2D_X8R8G8B8(unsigned char *self, uint32_t pnx_sp0_src, uint32_t *out_edx)
+void CD3DXBlt_BltBox2D_X8R8G8B8(struct o_102de080_0 *self, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t t1;
+    uint32_t t1;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
-    t1 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (4))) + (4176));
-    t2 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (0))) + (4176));
-    t3 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (0))) + (4188));
-    t4 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (0))) + (4184));
-    t5 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (0))) + (24));
-    t6 = xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (4))) + (24));
-    *out_edx = xi_ld32(self + (4));
-    t7 = xi_ld32(self + (4));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x103ccb4cu))), 0x10u, 0u, 0u, 0u, 7u, (uint32_t)(uintptr_t)(t5), (uint32_t)(uintptr_t)(t6), (uint32_t)(uintptr_t)(t5), (uint32_t)(uintptr_t)(t4), (uint32_t)(uintptr_t)(t3), (uint32_t)(uintptr_t)(t2), (uint32_t)(uintptr_t)(t1));
+    uintptr_t t7;
+    uintptr_t t8;
+    t1 = self->f_4->f_1050;
+    t2 = self->f_0->f_1050;
+    t3 = self->f_0->f_105c;
+    t4 = self->f_0->f_1058;
+    t5 = self->f_0->f_18;
+    t6 = self->f_4->f_18;
+    *out_edx = (uintptr_t)self->f_4;
+    t7 = (uintptr_t)self->f_4;
+    XI_CALL((uintptr_t)g_103ccb4c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 7u, (uintptr_t)t5, (uintptr_t)t6, (uintptr_t)t5, (uintptr_t)t4, (uintptr_t)t3, (uintptr_t)t2, (uintptr_t)t1);
     t8 = (*out_edx);
     *out_edx = t8;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CD3DXBlt_BltBox2D_X8R8G8B8(a0, a1, a2) CD3DXBlt_BltBox2D_X8R8G8B8((struct o_102de080_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2))

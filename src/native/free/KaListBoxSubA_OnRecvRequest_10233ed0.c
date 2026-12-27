@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "KaListBoxSubA_OnRecvRequest_10233ed0.h"
 
-void KaListBoxSubA_OnRecvRequest(struct o_10233ed0_0 *param_1, uint32_t param_2, uint32_t *out_eax)
+void KaListBoxSubA_OnRecvRequest(struct o_10233ed0_0 *param_1, uint32_t param_2, uintptr_t *out_eax)
 {
     *out_eax = param_2;
     if ((param_2 & 0x800) != 0)
@@ -13,4 +13,4 @@ void KaListBoxSubA_OnRecvRequest(struct o_10233ed0_0 *param_1, uint32_t param_2,
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define KaListBoxSubA_OnRecvRequest(a0, a1, a2) KaListBoxSubA_OnRecvRequest((struct o_10233ed0_0 *)(uintptr_t)(a0), (a1), (a2))
+#define KaListBoxSubA_OnRecvRequest(a0, a1, a2) KaListBoxSubA_OnRecvRequest((struct o_10233ed0_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2))

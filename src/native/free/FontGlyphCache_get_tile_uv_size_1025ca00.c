@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "FontGlyphCache_get_tile_uv_size_1025ca00.h"
 
-void FontGlyphCache_get_tile_uv_size(struct o_1025ca00_0 *self, struct o_1025ca00_1 *arg1, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
+void FontGlyphCache_get_tile_uv_size(struct o_1025ca00_0 *self, struct o_10026f50_0 *arg1, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
 {
     double d2;
     double d4;
@@ -19,4 +19,4 @@ void FontGlyphCache_get_tile_uv_size(struct o_1025ca00_0 *self, struct o_1025ca0
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FontGlyphCache_get_tile_uv_size(a0, a1, a2, a3, a4, a5) FontGlyphCache_get_tile_uv_size((struct o_1025ca00_0 *)(uintptr_t)(a0), (struct o_1025ca00_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (a5))
+#define FontGlyphCache_get_tile_uv_size(a0, a1, a2, a3, a4, a5) FontGlyphCache_get_tile_uv_size((struct o_1025ca00_0 *)(uintptr_t)(a0), (struct o_10026f50_0 *)(uintptr_t)(a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a5))

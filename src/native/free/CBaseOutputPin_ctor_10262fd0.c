@@ -1,22 +1,19 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10262fd0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10262fd0 */
+#define XI_TYPED
 #include "CBaseOutputPin_ctor_10262fd0.h"
 #include "CBasePin_ctor_10262470.h"
 
-void CBaseOutputPin_ctor(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5, uint32_t param_6, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void CBaseOutputPin_ctor(struct o_10262fd0_0 *param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uintptr_t param_5, struct o_10003710_v50 *param_6, struct o_10262fd0_6 *in_esi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-*out_eax = param_6;
-*out_edx = param_4;
-*out_esi = (*out_ecx);
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    CBasePin_ctor(XI_CAST(unsigned char *, in_esi), param_2, param_3, param_4, param_5, param_6, 1, (pnx_esp - 0x1cu));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (152), (uint32_t)(0));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (156), (uint32_t)(0));
-      *out_eax = (uint32_t)(param_1); return;
-/* COW_LIFTED END */
+    *out_eax = (uintptr_t)param_6;
+    *out_edx = param_4;
+    *out_esi = (uint32_t)(*out_ecx);
+    CBasePin_ctor((struct o_10262470_0 *)in_esi, param_2, param_3, param_4, param_5, (uintptr_t)param_6, 1);
+    param_1->f_98 = 0;
+    param_1->f_9c = 0;
+    *out_eax = (uintptr_t)param_1;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CBaseOutputPin_ctor(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) CBaseOutputPin_ctor((struct o_10262fd0_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t)(uintptr_t)(a4), (struct o_10003710_v50 *)(uintptr_t)(a5), (struct o_10262fd0_6 *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11))

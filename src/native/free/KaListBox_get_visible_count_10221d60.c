@@ -1,20 +1,21 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10221d60.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10221d60 */
+#define XI_TYPED
 #include "KaListBox_get_visible_count_10221d60.h"
 
-uint32_t KaListBox_get_visible_count(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t KaListBox_get_visible_count(struct o_10221d60_0 *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t edi;
+    uint32_t edi;
     uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
+    struct o_1013f0d0_v3 *t1;
+    uintptr_t t2;
     uint32_t t3;
-    if (xi_ld32(self + (56)) != 0u) goto L_10221d6f;
-    return xi_ld32(self + (48));
-L_10221d6f: ;
-    if ((int32_t)xi_ld32(self + (60)) <= 0)
+    if (self->f_38 != 0u)
+    {
+        goto L_10221d6f;
+    }
+    return self->f_30;
+L_10221d6f:;
+    if (((int32_t)self->f_3c) <= 0)
     {
         edx = in_edx;
         edi = 0u;
@@ -22,27 +23,29 @@ L_10221d6f: ;
     }
     edx = in_edx;
     edi = 0u;
-L_10221d79: ;
-    *out_eax = xi_ld32(self + (0));
+L_10221d79:;
+    *out_eax = (uintptr_t)self->f_0;
     *out_edx = edx;
-    t1 = xi_ld32(self + (0));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (uint32_t)(uintptr_t)(pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (68))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(edi)));
-    t3 = (*out_edx);
-    if ((int32_t)(edi + t2) >= (int32_t)xi_ld32(self + (56)))
+    t1 = self->f_0;
+    t2 = XI_CALL((uintptr_t)t1->f_44, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)edi);
+    t3 = (uint32_t)(*out_edx);
+    if (((int32_t)(edi + (uint32_t)t2)) >= ((int32_t)self->f_38))
     {
         edx = t3;
         goto L_10221d92;
     }
     edx = t3;
-    if ((int32_t)(edi + 1u) < (int32_t)xi_ld32(self + (60)))
+    if (((int32_t)(edi + 1u)) < ((int32_t)self->f_3c))
     {
         edi = edi + 1u;
         goto L_10221d79;
     }
     edi = edi + 1u;
-L_10221d92: ;
+L_10221d92:;
     *out_edx = edx;
-    return xi_ld32(self + (56)) - edi;
+    return self->f_38 - edi;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define KaListBox_get_visible_count(a0, a1, a2, a3, a4) KaListBox_get_visible_count((struct o_10221d60_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

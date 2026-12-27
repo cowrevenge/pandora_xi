@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void CBasePin_GetMediaTypeVersion(struct o_10262ef0_0 *param_1, uint32_t *out_eax);
+void CBasePin_GetMediaTypeVersion(struct o_10262ef0_0 *param_1, uintptr_t *out_eax);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define CBasePin_GetMediaTypeVersion(a0, a1) CBasePin_GetMediaTypeVersion((struct o_10262ef0_0 *)(uintptr_t)(a0), (a1))
+#define CBasePin_GetMediaTypeVersion(a0, a1) CBasePin_GetMediaTypeVersion((struct o_10262ef0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
 #endif

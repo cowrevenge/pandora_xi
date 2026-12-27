@@ -1,66 +1,65 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101ec360.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101ec360 */
+#define XI_TYPED
 #include "BlueMagicSetListMenu_virtual_call_routine_101ec360.h"
 
-void BlueMagicSetListMenu_virtual_call_routine(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+void BlueMagicSetListMenu_virtual_call_routine(struct o_101ec360_0 *self, uint32_t arg1, uint32_t arg2, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uintptr_t eax;
     uint32_t edx;
-    uint32_t t1;
+    uintptr_t t1;
     uint32_t t2;
     uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
+    struct o_10156480_0 *t4;
+    uintptr_t t5;
     uint32_t t6;
-    if ((uint32_t)(int16_t)xi_ld16(self + (28)) != arg1)
+    if (((uint32_t)((int16_t)self->f_1c)) != arg1)
     {
         edx = in_edx;
         goto L_101ec37b;
     }
-    if ((uint32_t)(int16_t)xi_ld16(self + (30)) == arg2)
+    if (((uint32_t)((int16_t)self->f_1e)) == arg2)
     {
         eax = arg1;
-        edx = (uint32_t)(int16_t)xi_ld16(self + (30));
+        edx = (uint32_t)((int16_t)self->f_1e);
         goto L_101ec3bb;
     }
-    edx = (uint32_t)(int16_t)xi_ld16(self + (30));
-L_101ec37b: ;
-    xi_st16(self + (28), (uint16_t)((uint16_t)arg1));
-    xi_st16(self + (30), (uint16_t)((uint16_t)arg2));
-    if ((uint16_t)arg1 != 0xffffu)
+    edx = (uint32_t)((int16_t)self->f_1e);
+L_101ec37b:;
+    self->f_1c = (uint16_t)((uint16_t)arg1);
+    self->f_1e = (uint16_t)((uint16_t)arg2);
+    if (((uint16_t)arg1) != 0xffffu)
     {
         *out_eax = arg1;
-        *out_edx = (uint32_t)(int16_t)arg1;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        t1 = pnx_gcall_at(pnx_esp, 0x10152ef0u, 0x0u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(int16_t)arg1), (uint32_t)(uintptr_t)((uint32_t)(int16_t)arg2));
-        t2 = (*out_edx);
-        xi_st32(self + (32), (uint32_t)(t1));
+        *out_edx = (uint32_t)((int16_t)arg1);
+        t1 = XI_CALL((uintptr_t)c_10152ef0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((uint32_t)((uint32_t)((uint32_t)((int16_t)arg1)))), (uintptr_t)((uint32_t)((uint32_t)((uint32_t)((int16_t)arg2)))));
+        t2 = (uint32_t)(*out_edx);
+        self->f_20 = t1;
         edx = t2;
     }
     else
     {
-        xi_st32(self + (32), (uint32_t)(0u));
+        self->f_20 = 0u;
     }
-    t3 = xi_ld32(self + (8));
-    xi_st16(self + (44), (uint16_t)(0u));
+    t3 = self->f_8;
+    self->f_2c = (uint16_t)0u;
     if (t3 == 0u)
     {
         eax = t3;
     }
     else
     {
-        *out_eax = xi_ld32(self + (0));
+        *out_eax = (uintptr_t)self->f_0;
         *out_edx = edx;
-        t4 = xi_ld32(self + (0));
-        pnx_esp = pnx_sp0_src - 0x4u;
-    t5 = (uint32_t)(uintptr_t)(pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t4) + (40))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u));
-        t6 = (*out_edx);
+        t4 = self->f_0;
+        t5 = XI_CALL((uintptr_t)t4->f_28, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)0u);
+        t6 = (uint32_t)(*out_edx);
         eax = t5;
         edx = t6;
     }
-L_101ec3bb: ;
+L_101ec3bb:;
     *out_edx = edx;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define BlueMagicSetListMenu_virtual_call_routine(a0, a1, a2, a3, a4, a5, a6) BlueMagicSetListMenu_virtual_call_routine((struct o_101ec360_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))

@@ -1,15 +1,9 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10002de0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10002de0 */
+#define XI_TYPED
 #include "FsSystemConfigCallback_set_global_helper_c_10002de0.h"
 
 void FsSystemConfigCallback_set_global_helper_c(uint32_t param_1)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    XI_GLOBAL(uint32_t, 0x10456ab8u) = (uint32_t)(param_1);
-;
-      return;
-/* COW_LIFTED END */
+    *(uint32_t *)&g_10456ab8 = param_1;
+    return;
 }

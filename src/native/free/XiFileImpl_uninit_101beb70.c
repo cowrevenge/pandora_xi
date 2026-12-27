@@ -1,20 +1,20 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101beb70.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101beb70 */
+#define XI_TYPED
 #include "XiFileImpl_uninit_101beb70.h"
 
-uint32_t XiFileImpl_uninit(unsigned char *self, uint32_t *out_eax)
+uint32_t XiFileImpl_uninit(struct o_101beb70_0 *self, uintptr_t *out_eax)
 {
-const uint32_t obj = xi_ld32(self + (496));
-
-    if (obj != 0u)
+    uint32_t **obj = self->f_1f0;
+    if (obj != 0)
     {
-        const uint32_t vtable = xi_ld32(XI_PTR(unsigned char *, obj) + (0));
-        const uint32_t target = xi_ld32(XI_PTR(unsigned char *, vtable) + (0));
-
-        *out_eax = vtable;
-        pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(obj), 1u);
+        uint32_t *vtable = *obj;
+        uint32_t target = *vtable;
+        *out_eax = (uintptr_t)vtable;
+        XI_CALL((uintptr_t)target, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)obj, (uintptr_t)1u);
     }
-
     return 1u;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiFileImpl_uninit(a0, a1) XiFileImpl_uninit((struct o_101beb70_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

@@ -1,13 +1,15 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10123670.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10123670 */
+#define XI_TYPED
 #include "FsShortcutConfigMenu_keyboardStoreToMenu_shared_step_10123670.h"
 
-uint32_t FsShortcutConfigMenu_keyboardStoreToMenu_shared_step(uint32_t arg)
+uintptr_t FsShortcutConfigMenu_keyboardStoreToMenu_shared_step(uint32_t arg)
 {
-uint32_t eax = (uint32_t)(int32_t)(int16_t)arg;   /* movsx eax, word ptr [esp + 4] */
-    eax = (uint32_t)(eax + eax * 2u);                 /* lea eax, [eax + eax*2] */
-
-    const uint32_t addr = (uint32_t)(eax * 2u + 0x1036d6b0u);
-    return (eax & 0xFFFFFF00u) | (uint32_t)xi_ld8(XI_PTR(unsigned char *, addr) + (0)); /* mov al, byte ptr [eax*2 + 0x1036d6b0] */
+    uint32_t eax = (uint32_t)((int32_t)((int16_t)arg));
+    eax = (uint32_t)(eax + (eax * 2u));
+    struct o_10123670_v5 *addr = &g_1036d6b0.a_0[(int32_t)eax];
+    return (eax & 0xFFFFFF00u) | ((uint32_t)addr->f_0);
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsShortcutConfigMenu_keyboardStoreToMenu_shared_step(a0) ((uint32_t)(uintptr_t)FsShortcutConfigMenu_keyboardStoreToMenu_shared_step((a0)))

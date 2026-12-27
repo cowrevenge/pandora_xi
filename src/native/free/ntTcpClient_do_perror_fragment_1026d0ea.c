@@ -1,43 +1,44 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1026d0ea.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1026d0ea */
+#define XI_TYPED
 #include "ntTcpClient_do_perror_fragment_1026d0ea.h"
 #include "perror_fragment_10316dab.h"
 
-void ntTcpClient_do_perror_fragment(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_ebp, uint32_t pnx_sp0_src, uint32_t *out_af, uint32_t *out_cf, uint32_t *out_of, uint32_t *out_pf, uint32_t *out_sf, uint32_t *out_zf)
+void ntTcpClient_do_perror_fragment(void *self, uintptr_t arg1, uintptr_t arg2, uint32_t in_ebp, uintptr_t *out_af, uintptr_t *out_cf, uintptr_t *out_of, uintptr_t *out_pf, uintptr_t *out_sf, uintptr_t *out_zf)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x14u;
-uint32_t eax;
+    uintptr_t l_14;
+    uintptr_t l_10;
+    uint32_t l_c;
+    uintptr_t l_8;
+    uint32_t l_4;
+    uint32_t eax;
     uint32_t ecx;
-    uint32_t loc_8;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-;
-    xi_st32(pnx_sp0 + (-4), (uint32_t)(in_ebp));
-    xi_st32(pnx_sp0 + (-8), (uint32_t)(uintptr_t)(self));
-    xi_st32(pnx_sp0 + (-8), (uint32_t)(0xccccccccu));
-    t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (16388));
-    xi_st32(pnx_sp0 + (-8), (uint32_t)(t1));
-    if (t1 != xi_ld32(XI_PTR(unsigned char *, arg1) + (16384)))
+    uintptr_t loc_8;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    l_4 = in_ebp;
+    l_8 = (uintptr_t)self;
+    l_8 = 0xccccccccu;
+    t1 = ((struct o_1026d0ea_1 *)arg1)->f_4004;
+    l_8 = t1;
+    if (t1 != ((struct o_1026d0ea_1 *)arg1)->f_4000)
     {
         loc_8 = t1;
-        xi_st32(pnx_sp0 + (-12), (uint32_t)(0x10u));
-        t2 = arg1 + loc_8 * 0x10u;
-        xi_st32(pnx_sp0 + (-16), (uint32_t)(t2));
-        xi_st32(pnx_sp0 + (-20), (uint32_t)(arg2));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x18u);
-        pnx_gcall_at(pnx_esp, 0x103169e0u, 0x0u, 0u, 0u, 0u, 5u, (uint32_t)(uintptr_t)(arg2), (uint32_t)(uintptr_t)(t2), 0x10u, (uint32_t)(uintptr_t)(loc_8), (uint32_t)(uintptr_t)(in_ebp));
-        t3 = xi_ld32(pnx_sp0 + (-8)) + 1u & 0x3ffu;
-        xi_st32(pnx_sp0 + (-8), (uint32_t)(t3));
-        xi_st32(XI_PTR(unsigned char *, arg1) + (16388), (uint32_t)(t3));
+        l_c = 0x10u;
+        t2 = (uintptr_t)(&((struct o_1026d0ea_1 *)arg1)->a_0[(int32_t)((uint32_t)loc_8)]);
+        l_10 = t2;
+        l_14 = arg2;
+        XI_CALL((uintptr_t)c_103169e0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 5u, (uintptr_t)arg2, (uintptr_t)t2, (uintptr_t)0x10u, (uintptr_t)loc_8, (uintptr_t)in_ebp);
+        t3 = ((uint32_t)l_8 + 1u) & 0x3ffu;
+        l_8 = t3;
+        ((struct o_1026d0ea_1 *)arg1)->f_4004 = t3;
         eax = 0u;
-        ecx = t3;
+        ecx = (uint32_t)t3;
     }
     else
     {
-        eax = t1;
-        ecx = t1;
+        eax = (uint32_t)t1;
+        ecx = (uint32_t)t1;
         eax = 0xffffffffu;
     }
     *out_cf = 0u;
@@ -46,7 +47,9 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x18u);
     *out_zf = 1u;
     *out_sf = 0u;
     *out_of = 0u;
-    pnx_esp = pnx_sp0_src - 0x0u;
     (perror_fragment(0u), 0u);
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define ntTcpClient_do_perror_fragment(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) ntTcpClient_do_perror_fragment((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10))

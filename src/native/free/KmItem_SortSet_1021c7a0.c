@@ -1,12 +1,14 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1021c7a0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1021c7a0 */
+#define XI_TYPED
 #include "KmItem_SortSet_1021c7a0.h"
 
-uint32_t KmItem_SortSet(unsigned char *self, uint32_t arg0, uint32_t arg1)
+uintptr_t KmItem_SortSet(struct o_10163090_0 *self, uint32_t arg0, uint32_t arg1)
 {
-xi_st32(self + (12), (uint32_t)(arg1));
-    xi_st32(self + (16), (uint32_t)(arg0));
-
+    self->f_c = arg1;
+    self->f_10 = arg0;
     return (arg1 & 0xFFFFFF00u) | 1u;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define KmItem_SortSet(a0, a1, a2) ((uint32_t)(uintptr_t)KmItem_SortSet((struct o_10163090_0 *)(uintptr_t)(a0), (a1), (a2)))

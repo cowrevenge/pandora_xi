@@ -1,30 +1,27 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10221a30.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10221a30 */
+#define XI_TYPED
 #include "KaListBox_free_buffers_10221a30.h"
 #include "KaMenuMagicSel_fn_10221900_10221900.h"
 #include "operator_delete_10311bf0.h"
 
-void KaListBox_free_buffers(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void KaListBox_free_buffers(struct o_10221a30_0 *self, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
+    uint32_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
     uint32_t t4;
     uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-    t1 = xi_ld32(self + (80));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    *out_eax = (uint32_t)(uintptr_t)(operator_delete(t1, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx)));
+    uintptr_t t6;
+    uintptr_t t7;
+    t1 = self->f_50;
+    *out_eax = operator_delete(t1, out_eax, out_ecx);
     t2 = (*out_ecx);
-    t3 = (*out_edx);
-    t4 = xi_ld32(self + (32));
-    xi_st32(self + (80), (uint32_t)(0u));
+    t3 = *out_edx;
+    t4 = self->f_20;
+    self->f_50 = 0u;
     if (t4 == 0u)
     {
         eax = t4;
@@ -36,18 +33,19 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         ecx = t2;
         edx = t3;
         *out_eax = eax - 4u;
-        pnx_esp = pnx_sp0_src - 0x4u;
-        t5 = operator_delete(eax - 4u, (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx));
-        t6 = (*out_edx);
-        xi_st32(self + (32), (uint32_t)(0u));
+        t5 = (uint32_t)operator_delete(eax - 4u, out_eax, out_ecx);
+        t6 = *out_edx;
+        self->f_20 = 0u;
         eax = t5;
         edx = t6;
     }
-    xi_st32(self + (68), (uint32_t)(0u));
+    self->f_44 = 0u;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    *out_eax = (uint32_t)(uintptr_t)((KaMenuMagicSel_fn_10221900((uint32_t)(uintptr_t)(self), 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x14u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), 0u));
-    t7 = (*out_edx);
+    *out_eax = (uint32_t)((uint32_t)(KaMenuMagicSel_fn_10221900((uintptr_t)self, 0u, 0u, 0, 0u, 0u, 0, out_eax, out_ecx, out_edx), 0u));
+    t7 = *out_edx;
     *out_edx = t7;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define KaListBox_free_buffers(a0, a1, a2, a3, a4, a5) KaListBox_free_buffers((struct o_10221a30_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

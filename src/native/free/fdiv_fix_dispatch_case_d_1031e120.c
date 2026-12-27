@@ -1,11 +1,12 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1031e120.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1031e120 */
+#define XI_TYPED
 #include "fdiv_fix_dispatch_case_d_1031e120.h"
 
-void fdiv_fix_dispatch_case_d(uint32_t in_eax, uint32_t in_top, uint32_t *out_top)
+void fdiv_fix_dispatch_case_d(uint32_t in_eax, uint32_t in_top, uintptr_t *out_top)
 {
-;
-
     *out_top = (in_top + 1u) & 7u;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define fdiv_fix_dispatch_case_d(a0, a1, a2) fdiv_fix_dispatch_case_d((a0), (a1), (uintptr_t *)(uintptr_t)(a2))

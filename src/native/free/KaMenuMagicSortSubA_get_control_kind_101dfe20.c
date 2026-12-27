@@ -1,13 +1,12 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101dfe20.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101dfe20 */
+#define XI_TYPED
 #include "KaMenuMagicSortSubA_get_control_kind_101dfe20.h"
 
-void KaMenuMagicSortSubA_get_control_kind(uint32_t *out_eax)
+void KaMenuMagicSortSubA_get_control_kind(uintptr_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *out_eax = (uint32_t)(((*out_eax) & 0xffff0000u) | ((uint32_t)(2) & 0xffffu)); return;
-/* COW_LIFTED END */
+    *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffff0000u) | (2 & 0xffffu));
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define KaMenuMagicSortSubA_get_control_kind(a0) KaMenuMagicSortSubA_get_control_kind((uintptr_t *)(uintptr_t)(a0))

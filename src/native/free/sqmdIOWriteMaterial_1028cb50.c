@@ -1,13 +1,17 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1028cb50.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1028cb50 */
+#define XI_TYPED
 #include "sqmdIOWriteMaterial_1028cb50.h"
-#include "fn_10314d95_10314d95.h"
 
-void sqmdIOWriteMaterial(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_edi, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: fn_10314d95 */
+#ifdef XI_JUDGE32
+#include "fn_10314d95_10314d95.h"
+#define fn_10314d95(a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, ...) ((uintptr_t)(uint32_t)(fn_10314d95)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10)))
+#else
+extern uintptr_t fn_10314d95(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
+#endif
+void sqmdIOWriteMaterial(void *self, uintptr_t arg1, struct o_1028cb50_2 *arg2, uintptr_t in_edi, uintptr_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-double d1;
+    double d1;
     double d11;
     double d15;
     double d19;
@@ -15,60 +19,60 @@ double d1;
     double d23;
     double d3;
     double d7;
-    uint32_t t10;
+    uintptr_t t10;
     uint32_t t12;
     uint32_t t13;
-    uint32_t t14;
+    uintptr_t t14;
     uint32_t t16;
     uint32_t t17;
-    uint32_t t18;
+    uintptr_t t18;
     uint32_t t20;
     uint32_t t21;
-    uint32_t t22;
-    uint32_t t24;
-    uint32_t t25;
+    uintptr_t t22;
+    uintptr_t t24;
+    uintptr_t t25;
     uint32_t t26;
     uint32_t t4;
     uint32_t t5;
-    uint32_t t6;
+    uintptr_t t6;
     uint32_t t8;
     uint32_t t9;
-    d1 = (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (28));
-    d2 = (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (24));
-    d3 = (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (20));
-    *out_ecx = (uint32_t)(uintptr_t)(self);
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t4 = fn_10314d95(XI_CAST(unsigned char *, (*out_ecx)), arg1, 0x103ba128u, 0u, in_edi, in_edx, 0u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
-    t5 = (*out_ecx);
+    d1 = (double)arg2->f_1c;
+    d2 = (double)arg2->f_18;
+    d3 = (double)arg2->f_14;
+    *out_ecx = (uintptr_t)self;
+    t4 = ((uint32_t)fn_10314d95((*out_ecx), arg1, (uintptr_t)(&g_103ba128), 0u, in_edi, in_edx, 0u, out_eax, out_ecx, out_edx, arg1, (uintptr_t)(&g_103ba128)));
+    t5 = (uint32_t)(*out_ecx);
     t6 = (*out_edx);
-    d7 = (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (32));
+    d7 = (double)arg2->f_20;
     *out_ecx = t5;
-    pnx_esp = pnx_sp0_src - 0x14u;
-    t8 = fn_10314d95(XI_CAST(unsigned char *, (*out_ecx)), arg1, 0x103ba110u, 0u, in_edi, t6, 0u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
-    t9 = (*out_ecx);
+    t8 = ((uint32_t)fn_10314d95((*out_ecx), arg1, (uintptr_t)(&g_103ba110), 0u, in_edi, t6, 0u, out_eax, out_ecx, out_edx, arg1, (uintptr_t)(&g_103ba110)));
+    t9 = (uint32_t)(*out_ecx);
     t10 = (*out_edx);
-    d11 = (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (36));
+    d11 = (double)arg2->f_24;
     *out_ecx = t9;
-    t12 = fn_10314d95(XI_CAST(unsigned char *, (*out_ecx)), arg1, 0x103ba0f8u, 0u, in_edi, t10, 0u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
-    t13 = (*out_ecx);
+    t12 = ((uint32_t)fn_10314d95((*out_ecx), arg1, (uintptr_t)(&g_103ba0f8), 0u, in_edi, t10, 0u, out_eax, out_ecx, out_edx, arg1, (uintptr_t)(&g_103ba0f8)));
+    t13 = (uint32_t)(*out_ecx);
     t14 = (*out_edx);
-    d15 = (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (40));
+    d15 = (double)arg2->f_28;
     *out_ecx = t13;
-    t16 = fn_10314d95(XI_CAST(unsigned char *, (*out_ecx)), arg1, 0x103ba0e0u, 0u, in_edi, t14, 0u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
-    t17 = (*out_ecx);
+    t16 = ((uint32_t)fn_10314d95((*out_ecx), arg1, (uintptr_t)(&g_103ba0e0), 0u, in_edi, t14, 0u, out_eax, out_ecx, out_edx, arg1, (uintptr_t)(&g_103ba0e0)));
+    t17 = (uint32_t)(*out_ecx);
     t18 = (*out_edx);
-    d19 = (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (44));
+    d19 = (double)arg2->f_2c;
     *out_ecx = t17;
-    t20 = fn_10314d95(XI_CAST(unsigned char *, (*out_ecx)), arg1, 0x103ba0c8u, 0u, in_edi, t18, 0u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
-    t21 = (*out_ecx);
+    t20 = ((uint32_t)fn_10314d95((*out_ecx), arg1, (uintptr_t)(&g_103ba0c8), 0u, in_edi, t18, 0u, out_eax, out_ecx, out_edx, arg1, (uintptr_t)(&g_103ba0c8)));
+    t21 = (uint32_t)(*out_ecx);
     t22 = (*out_edx);
-    d23 = (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (48));
+    d23 = (double)arg2->f_30;
     *out_ecx = t21;
-    *out_eax = fn_10314d95(XI_CAST(unsigned char *, (*out_ecx)), arg1, 0x103ba0b0u, 0u, in_edi, t22, 0u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    *out_eax = ((uint32_t)fn_10314d95((*out_ecx), arg1, (uintptr_t)(&g_103ba0b0), 0u, in_edi, t22, 0u, out_eax, out_ecx, out_edx, arg1, (uintptr_t)(&g_103ba0b0)));
     t24 = (*out_ecx);
     t25 = (*out_edx);
-    t26 = xi_ld8(XI_PTR(unsigned char *, arg2) + (52)) != 0u;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    *out_eax = fn_10314d95(XI_CAST(unsigned char *, (*out_ecx)), arg1, 0x103ba098u, 0u, in_edi, t25, 0u, (pnx_esp - 0x18u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+    t26 = arg2->f_34 != 0u;
+    *out_eax = ((uint32_t)fn_10314d95((*out_ecx), arg1, (uintptr_t)(&g_103ba098), 0u, in_edi, t25, 0u, out_eax, out_ecx, out_edx, arg1, (uintptr_t)(&g_103ba098)));
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define sqmdIOWriteMaterial(a0, a1, a2, a3, a4, a5, a6, a7, a8) sqmdIOWriteMaterial((void *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (struct o_1028cb50_2 *)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))

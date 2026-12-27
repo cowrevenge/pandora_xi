@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "recv_0x0AE_mounts_100e61f0.h"
 
-uint32_t recv_0x0AE_mounts(uintptr_t arg1, struct o_100e61f0_1 *arg3, uint32_t *out_edx)
+uint32_t recv_0x0AE_mounts(uintptr_t arg1, struct o_100252f0_v3 *arg3, uintptr_t *out_edx)
 {
     uint32_t t1;
     uint32_t t2;
@@ -17,4 +17,4 @@ uint32_t recv_0x0AE_mounts(uintptr_t arg1, struct o_100e61f0_1 *arg3, uint32_t *
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define recv_0x0AE_mounts(a0, a1, a2) recv_0x0AE_mounts((uintptr_t)(uintptr_t)(a0), (struct o_100e61f0_1 *)(uintptr_t)(a1), (a2))
+#define recv_0x0AE_mounts(a0, a1, a2) recv_0x0AE_mounts((uintptr_t)(uintptr_t)(a0), (struct o_100252f0_v3 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

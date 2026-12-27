@@ -2,12 +2,12 @@
 #define XI_TYPED
 #include "png_set_rows_native_102c8c9a.h"
 
-struct o_102c8c9a_0 *png_set_rows_native(struct o_102c8c9a_0 *arg1, uint32_t arg2, uint32_t arg3)
+uintptr_t png_set_rows_native(struct o_102c8c9a_0 *arg1, uint32_t arg2, uint32_t arg3)
 {
     arg1->f_21c = arg3;
     arg1->f_218 = arg2;
-    return arg1;
-    return 0;
+    return (uintptr_t)arg1;
+    return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

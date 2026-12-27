@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "XiAtelMess_XiAtelMess_set_color_if_nonzero_100c3110.h"
 
-void XiAtelMess_XiAtelMess_set_color_if_nonzero(struct x_XiAtelMess *self, uint32_t value)
+void XiAtelMess_XiAtelMess_set_color_if_nonzero(struct o_100c3110_0 *self, uint32_t value)
 {
     uint32_t v = value & 0xFFu;
     if (v != 0u)
@@ -12,4 +12,4 @@ void XiAtelMess_XiAtelMess_set_color_if_nonzero(struct x_XiAtelMess *self, uint3
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiAtelMess_XiAtelMess_set_color_if_nonzero(a0, a1) XiAtelMess_XiAtelMess_set_color_if_nonzero((struct x_XiAtelMess *)(uintptr_t)(a0), (a1))
+#define XiAtelMess_XiAtelMess_set_color_if_nonzero(a0, a1) XiAtelMess_XiAtelMess_set_color_if_nonzero((struct o_100c3110_0 *)(uintptr_t)(a0), (a1))

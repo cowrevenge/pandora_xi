@@ -1,50 +1,33 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101567a0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101567a0 */
+#define XI_TYPED
 #include "XiString_ctor_PCci_101567a0.h"
+
+/* not converted yet: fn_10312090 */
+#ifdef XI_JUDGE32
 #include "fn_10312090_10312090.h"
-
-uint32_t XiString_ctor_PCci(unsigned char *self, uint32_t count, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t esi, uint32_t saved_esi, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_esi)
+#define fn_10312090(a0, a1, a2, a3, a4, a5) ((uintptr_t)(uint32_t)(fn_10312090)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
+#else
+extern uintptr_t fn_10312090(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+#endif
+uintptr_t XiString_ctor_PCci(struct o_101567a0_0 *self, uintptr_t count, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t esi, uint32_t saved_esi, uint32_t arg_0x4, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_esi)
 {
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-const uint32_t limit = xi_ld32(self + (20));
-
-    /* cmp esi, eax / ja : unsigned comparison */
-    if (count <= limit)
+    uintptr_t pnx_callee_edx = 0u;
+    uint32_t limit = self->f_14;
+    if ((uint32_t)count <= limit)
     {
-        /* Original: xor eax,eax; pop esi; ret 8.
-           edx is untouched, esi is restored to its entry value. */
         return 0u;
     }
-
-    const uint32_t source = xi_ld32(self + (16));
-
-    /* Original reads dest only on this path: mov ecx, dword ptr [esp + 8] */
-    const uint32_t dest = arg_0x4;
-
-    /* Match register state at the call site. */
+    uintptr_t source = self->f_10;
+    uintptr_t dest = arg_0x4;
     *out_eax = source;
     *out_ecx = dest;
     *out_esi = count;
-
-    /* Original:
-         push esi   ; count
-         push eax   ; source
-         push ecx   ; dest
-         call _strncpy
-       cdecl: caller pops, arguments are (dest, source, count). */
-    fn_10312090(dest, source, count, 0u, 0u, &pnx_callee_edx);
-
-    /* Original after the call:
-         add esp, 0xc
-         mov eax, esi
-         pop esi
-         ret 8
-       eax becomes count; esi is restored to its entry value;
-       edx is whatever _strncpy left in it. */
+    ((uint32_t)fn_10312090(dest, source, count, 0u, 0u, &pnx_callee_edx));
     *out_esi = saved_esi;
     *out_eax = count;
-
     return count;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiString_ctor_PCci(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) ((uint32_t)(uintptr_t)XiString_ctor_PCci((struct o_101567a0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (a6), (a8), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11)))

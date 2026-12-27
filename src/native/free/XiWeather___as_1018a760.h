@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-uintptr_t XiWeather___as(uintptr_t self, uintptr_t src, uint32_t in_df);
+uintptr_t XiWeather___as(struct o_10003710_v50 *self, uintptr_t src, uint32_t in_df);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define XiWeather___as(a0, a1, a2) ((uint32_t)(uintptr_t)XiWeather___as((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2)))
+#define XiWeather___as(a0, a1, a2) ((uint32_t)(uintptr_t)XiWeather___as((struct o_10003710_v50 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2)))
 #endif

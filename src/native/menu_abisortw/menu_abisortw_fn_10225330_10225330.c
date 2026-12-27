@@ -1,10 +1,10 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10225330.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10225330 */
+#define XI_TYPED
 #include "menu_abisortw_fn_10225330_10225330.h"
 
-uint32_t menu_abisortw_fn_10225330()
+uint32_t menu_abisortw_fn_10225330(void)
 {
-const uint32_t index = (uint32_t)(XI_GLOBAL(uint8_t, 0x1066716Eu));
-return (uint32_t)(uintptr_t)((uint32_t)xi_ld8(XI_PTR(unsigned char *, 0x10666EACu + index * 2u)));
+    uint32_t index = (uint32_t)(*((uint8_t *)((unsigned char *)&g_1066716c.f_0_4 + 2)));
+    return (uint32_t)((uint32_t)((uint32_t)g_10666eac.a_0[(int32_t)index].f_0));
     return 0u;
 }

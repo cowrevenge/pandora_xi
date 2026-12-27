@@ -5,14 +5,14 @@
 
 uint32_t password_window_is_closed(struct o_10163310_0 *self)
 {
-    uint32_t pnx_callee_eax = 0u;
-    struct o_10163310_ecx *ecx = self->f_c;
+    uintptr_t pnx_callee_eax = 0u;
+    struct x_menu_actionm1 *ecx = self->f_c;
     if (ecx == 0)
     {
         return 1u;
     }
-    password_window_is_closed_get_member_helper(ecx, &pnx_callee_eax);
-    return pnx_callee_eax;
+    password_window_is_closed_get_member_helper((struct o_1019ed00_0 *)ecx, &pnx_callee_eax);
+    return (uint32_t)pnx_callee_eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */

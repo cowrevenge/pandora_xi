@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CTkPersonaJob_OnKeyDown_inner_step_10148190.h"
 
-void CTkPersonaJob_OnKeyDown_inner_step(struct o_10148190_0 *param_1, uint32_t param_2, uint32_t *out_eax)
+void CTkPersonaJob_OnKeyDown_inner_step(struct o_10148190_0 *param_1, uint32_t param_2, uintptr_t *out_eax)
 {
     uint32_t iVar1;
     uint32_t iVar2;
@@ -27,4 +27,4 @@ void CTkPersonaJob_OnKeyDown_inner_step(struct o_10148190_0 *param_1, uint32_t p
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkPersonaJob_OnKeyDown_inner_step(a0, a1, a2) CTkPersonaJob_OnKeyDown_inner_step((struct o_10148190_0 *)(uintptr_t)(a0), (a1), (a2))
+#define CTkPersonaJob_OnKeyDown_inner_step(a0, a1, a2) CTkPersonaJob_OnKeyDown_inner_step((struct o_10148190_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2))

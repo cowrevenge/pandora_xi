@@ -1,22 +1,19 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10311bfb.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10311bfb */
+#define XI_TYPED
 #include "Allocator_Generic_10311bfb.h"
 #include "free_nh_malloc_10312fe8_10312fe8.h"
 
-uint32_t Allocator_Generic(uint32_t size, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+uintptr_t Allocator_Generic(uintptr_t size, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t edx;
-
-    /* Original pushes 1, then size, then calls __nh_malloc(size, 1) as cdecl. */
-    *out_eax = free_nh_malloc_10312fe8(XI_CAST(unsigned char *, (*out_ecx)), size, 1u, eax, edx, (pnx_esp - 0xcu), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_edx));
-
-    /* The original leaves eax and edx exactly as the callee left them. */
-    eax = (*out_eax);
-    edx = (*out_edx);
-    *out_edx = edx;
-
+    uintptr_t eax;
+    uintptr_t edx;
+    *out_eax = free_nh_malloc_10312fe8((void *)(*out_ecx), size, 1u, eax, edx, out_eax, out_edx);
+    eax = (uint32_t)(*out_eax);
+    edx = (uint32_t)(*out_edx);
+    *out_edx = (uint32_t)edx;
     return eax;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define Allocator_Generic(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)Allocator_Generic((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

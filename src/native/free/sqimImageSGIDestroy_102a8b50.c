@@ -1,38 +1,42 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102a8b50.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102a8b50 */
+#define XI_TYPED
 #include "sqimImageSGIDestroy_102a8b50.h"
-#include "sqMemFree_10276110.h"
 
-void sqimImageSGIDestroy(unsigned char *self, uint32_t arg1, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: sqMemFree */
+#ifdef XI_JUDGE32
+#include "sqMemFree_10276110.h"
+#define sqMemFree(a0, a1, a2, a3, a5, a6, a7) ((uintptr_t)(uint32_t)(sqMemFree)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7)))
+#else
+extern uintptr_t sqMemFree(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+void sqimImageSGIDestroy(void *self, struct o_102a8b50_1 *arg1, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t ecx;
-    uint32_t t1;
+    uintptr_t pnx_callee_eax = 0u;
+    uint32_t ecx;
+    uintptr_t t1;
     uint32_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     uint32_t t4;
     uint32_t t5;
-    uint32_t t6;
-    t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (24));
-    *out_ecx = (uint32_t)(uintptr_t)(self);
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    sqMemFree(t1, 0x103be560u, 0xcfu, 0u, (pnx_esp - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
-    t2 = (*out_ecx);
-    if ((xi_ld16(XI_PTR(unsigned char *, arg1) + (2)) & 0xff00u) == 0x100u)
+    uintptr_t t6;
+    t1 = arg1->f_18;
+    *out_ecx = (uintptr_t)self;
+    ((uint32_t)sqMemFree(t1, (uintptr_t)(&g_103be560), 0xcfu, 0u, &pnx_callee_eax, out_ecx, out_edx));
+    t2 = (uint32_t)(*out_ecx);
+    if ((arg1->f_2 & 0xff00u) == 0x100u)
     {
-        ecx = xi_ld16(XI_PTR(unsigned char *, arg1) + (2)) & 0xff00u;
-        t3 = xi_ld32(XI_PTR(unsigned char *, arg1) + (32));
+        ecx = arg1->f_2 & 0xff00u;
+        t3 = arg1->f_20;
         *out_ecx = ecx;
         *out_edx = t3;
-        pnx_esp = pnx_sp0_src - 0x4u;
-        sqMemFree(t3, 0x103be560u, 0xd1u, 0u, (pnx_esp - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
-        t4 = (*out_ecx);
-        t5 = (*out_edx);
-        t6 = xi_ld32(XI_PTR(unsigned char *, arg1) + (36));
-        pnx_esp = pnx_sp0_src - 0x4u;
-        sqMemFree(t6, 0x103be560u, 0xd2u, 0u, (pnx_esp - 0x10u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        ((uint32_t)sqMemFree(t3, (uintptr_t)(&g_103be560), 0xd1u, 0u, &pnx_callee_eax, out_ecx, out_edx));
+        t4 = (uint32_t)(*out_ecx);
+        t5 = (uint32_t)(*out_edx);
+        t6 = arg1->f_24;
+        ((uint32_t)sqMemFree(t6, (uintptr_t)(&g_103be560), 0xd2u, 0u, &pnx_callee_eax, out_ecx, out_edx));
     }
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define sqimImageSGIDestroy(a0, a1, a2, a3, a4) sqimImageSGIDestroy((void *)(uintptr_t)(a0), (struct o_102a8b50_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

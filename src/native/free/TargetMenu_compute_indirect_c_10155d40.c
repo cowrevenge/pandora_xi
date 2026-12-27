@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "TargetMenu_compute_indirect_c_10155d40.h"
 
-void TargetMenu_compute_indirect_c(struct o_10155d40_0 *param_1, uint32_t *out_eax)
+void TargetMenu_compute_indirect_c(struct o_10009710_1 *param_1, uintptr_t *out_eax)
 {
     *out_eax = param_1->f_c;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define TargetMenu_compute_indirect_c(a0, a1) TargetMenu_compute_indirect_c((struct o_10155d40_0 *)(uintptr_t)(a0), (a1))
+#define TargetMenu_compute_indirect_c(a0, a1) TargetMenu_compute_indirect_c((struct o_10009710_1 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

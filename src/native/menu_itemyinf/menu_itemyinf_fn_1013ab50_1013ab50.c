@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "menu_itemyinf_fn_1013ab50_1013ab50.h"
 
-void menu_itemyinf_fn_1013ab50(struct o_1036fd98 **out_eax)
+void menu_itemyinf_fn_1013ab50(uintptr_t *out_eax)
 {
-    *out_eax = &g_1036fd98;
+    *out_eax = (uintptr_t)(&g_1036fd98);
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define menu_itemyinf_fn_1013ab50(a0) menu_itemyinf_fn_1013ab50((struct o_1036fd98 **)(uintptr_t)(a0))
+#define menu_itemyinf_fn_1013ab50(a0) menu_itemyinf_fn_1013ab50((uintptr_t *)(uintptr_t)(a0))

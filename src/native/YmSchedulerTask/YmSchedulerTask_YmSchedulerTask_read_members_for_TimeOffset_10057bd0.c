@@ -2,13 +2,13 @@
 #define XI_TYPED
 #include "YmSchedulerTask_YmSchedulerTask_read_members_for_TimeOffset_10057bd0.h"
 
-uint32_t YmSchedulerTask_YmSchedulerTask_read_members_for_TimeOffset(struct x_YmSchedulerTask *self)
+uint32_t YmSchedulerTask_YmSchedulerTask_read_members_for_TimeOffset(struct o_10057bd0_0 *self)
 {
-    uint32_t *ptr = 0;
-    ptr = self->f_0;
-    return *ptr;
+    uintptr_t ptr = 0u;
+    ptr = (uintptr_t)self->f_0;
+    return *((uint32_t *)ptr);
     return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmSchedulerTask_YmSchedulerTask_read_members_for_TimeOffset(a0) YmSchedulerTask_YmSchedulerTask_read_members_for_TimeOffset((struct x_YmSchedulerTask *)(uintptr_t)(a0))
+#define YmSchedulerTask_YmSchedulerTask_read_members_for_TimeOffset(a0) YmSchedulerTask_YmSchedulerTask_read_members_for_TimeOffset((struct o_10057bd0_0 *)(uintptr_t)(a0))

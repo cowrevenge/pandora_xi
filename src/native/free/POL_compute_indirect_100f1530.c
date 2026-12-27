@@ -6,8 +6,8 @@ uintptr_t POL_compute_indirect(uintptr_t param)
 {
     uintptr_t eax = param;
     eax = ((uint32_t)eax & 0xFFFFFF00u) | ((uint8_t)(*((uint8_t *)eax)));
-    eax = ((uint32_t)eax & 0xFFFFFF00u) | (((uint8_t)eax) & 1u);
-    return eax;
+    eax = (((uint32_t)eax) & 0xFFFFFF00u) | (((uint8_t)((uint32_t)eax)) & 1u);
+    return (uint32_t)eax;
     return eax;
 }
 

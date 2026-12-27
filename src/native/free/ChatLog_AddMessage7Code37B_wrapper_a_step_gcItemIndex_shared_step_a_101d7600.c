@@ -1,18 +1,24 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101d7600.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101d7600 */
+#define XI_TYPED
 #include "ChatLog_AddMessage7Code37B_wrapper_a_step_gcItemIndex_shared_step_a_101d7600.h"
-#include "ChatLog_AddMessage7Code37B_wrapper_a_step_gcItemIndex_shared_step_101d72c0.h"
 
-void ChatLog_AddMessage7Code37B_wrapper_a_step_gcItemIndex_shared_step_a(uint32_t param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: ChatLog_AddMessage7Code37B_wrapper_a_step_gcItemIndex_shared_step */
+#ifdef XI_JUDGE32
+#include "ChatLog_AddMessage7Code37B_wrapper_a_step_gcItemIndex_shared_step_101d72c0.h"
+#define ChatLog_AddMessage7Code37B_wrapper_a_step_gcItemIndex_shared_step(a0, a1) ((uintptr_t)(uint32_t)(ChatLog_AddMessage7Code37B_wrapper_a_step_gcItemIndex_shared_step)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1)))
+#else
+extern uintptr_t ChatLog_AddMessage7Code37B_wrapper_a_step_gcItemIndex_shared_step(uintptr_t, uintptr_t);
+#endif
+void ChatLog_AddMessage7Code37B_wrapper_a_step_gcItemIndex_shared_step_a(uintptr_t param_1, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    iVar1 = ChatLog_AddMessage7Code37B_wrapper_a_step_gcItemIndex_shared_step(XI_CAST(unsigned char *, (*out_ecx)), in_eax);
-      if (iVar1 != 0) {
-        xi_st32(XI_PTR(unsigned char *, iVar1) + (4), (uint32_t)(0xffffffff));
-      }
-      return;
-/* COW_LIFTED END */
+    struct o_10019030_0 *iVar1;
+    iVar1 = ((struct o_10019030_0 *)ChatLog_AddMessage7Code37B_wrapper_a_step_gcItemIndex_shared_step((uintptr_t)((struct o_10063b50_r *)(*out_ecx)), in_eax));
+    if (iVar1 != 0)
+    {
+        iVar1->f_4 = 0xffffffff;
+    }
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define ChatLog_AddMessage7Code37B_wrapper_a_step_gcItemIndex_shared_step_a(a0, a1, a2, a3) ChatLog_AddMessage7Code37B_wrapper_a_step_gcItemIndex_shared_step_a((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

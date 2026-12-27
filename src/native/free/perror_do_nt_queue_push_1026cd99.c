@@ -1,63 +1,62 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1026cd99.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1026cd99 */
+#define XI_TYPED
 #include "perror_do_nt_queue_push_1026cd99.h"
-#include "fn_103169e0_103169e0.h"
 #include "ntTcpClient_do_perror_fragment_1026d0ea.h"
 #include "nt_queue_push_1026d1d4.h"
 #include "perror_fragment_10316dab.h"
 
-uint32_t perror_do_nt_queue_push(uint32_t param_1, uint32_t ebp, uint32_t edx, uint32_t in_df, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx)
+/* not converted yet: fn_103169e0 */
+#ifdef XI_JUDGE32
+#include "fn_103169e0_103169e0.h"
+#define fn_103169e0(a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13, a14) ((uintptr_t)(uint32_t)(fn_103169e0)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14)))
+#else
+extern uintptr_t fn_103169e0(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+uint32_t perror_do_nt_queue_push(uintptr_t param_1, uint32_t ebp, uintptr_t edx, uintptr_t in_df, uintptr_t in_edi, uintptr_t in_esi, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
-    uint32_t pnx_callee_af = 0u;
-    uint32_t pnx_callee_cf = 0u;
-    uint32_t pnx_callee_df = 0u;
-    uint32_t pnx_callee_ebp = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    uint32_t pnx_callee_of = 0u;
-    uint32_t pnx_callee_pf = 0u;
-    uint32_t pnx_callee_sf = 0u;
-    uint32_t pnx_callee_zf = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-const uint32_t local_14 = (uint32_t)(pnx_sp0_src + (uint32_t)(-24)); /* [ebp - 0x14] */
-    const uint32_t local_10 = (uint32_t)(pnx_sp0_src + (uint32_t)(-20)); /* [ebp - 0x10] */
-    const uint32_t local_c  = (uint32_t)(pnx_sp0_src + (uint32_t)(-16)); /* [ebp - 0xc]  */
-    const uint32_t local_8  = (uint32_t)(pnx_sp0_src + (uint32_t)(-12));  /* [ebp - 8]    */
-    const uint32_t local_4  = (uint32_t)(pnx_sp0_src + (uint32_t)(-8));    /* [ebp - 4]    */
-
+    uintptr_t l_18;
+    struct o_1026cd99_v3 l_14;
+    uintptr_t pnx_callee_af = 0u;
+    uintptr_t pnx_callee_cf = 0u;
+    uintptr_t pnx_callee_df = 0u;
+    uintptr_t pnx_callee_ebp = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_edx = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t pnx_callee_of = 0u;
+    uintptr_t pnx_callee_pf = 0u;
+    uintptr_t pnx_callee_sf = 0u;
+    uintptr_t pnx_callee_zf = 0u;
+    uintptr_t *local_14 = &l_18;
+    struct o_1026cd99_v3 *local_10 = &l_14;
+    uintptr_t *local_c = (&l_14.f_4);
+    uint32_t *local_8 = ((uint32_t *)&l_14.p_8);
+    uint32_t *local_4 = ((uint32_t *)&l_14.p_c);
     (void)local_c;
     (void)local_4;
-;
-    xi_st32(XI_PTR(unsigned char *, local_14) + (0), (uint32_t)(0xccccccccu));
-    xi_st32(XI_PTR(unsigned char *, local_10) + (0), (uint32_t)(0xccccccccu));
-    xi_st32(XI_PTR(unsigned char *, local_c) + (0), (uint32_t)(0xccccccccu));
-    xi_st32(XI_PTR(unsigned char *, local_8) + (0), (uint32_t)(0xccccccccu));
-    xi_st32(XI_PTR(unsigned char *, local_4) + (0), (uint32_t)(0xccccccccu));
-
-    uint32_t r = (ntTcpClient_do_perror_fragment(XI_CAST(unsigned char *, (*out_ecx)), param_1 + 0x4034u, local_10, 0u, (pnx_esp - 0xcu), &pnx_callee_af, &pnx_callee_cf, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), 0u);
-
-    if ((int32_t)r < 0)
+    *local_14 = 0xccccccccu;
+    local_10->f_0 = 0xccccccccu;
+    *local_c = 0xccccccccu;
+    *local_8 = 0xccccccccu;
+    *local_4 = 0xccccccccu;
+    uint32_t r = (ntTcpClient_do_perror_fragment(((void *)(*out_ecx)), (uint32_t)param_1 + 0x4034u, (uintptr_t)local_10, 0u, &pnx_callee_af, &pnx_callee_cf, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), 0u);
+    if (((int32_t)r) < 0)
     {
         *out_eax = 0xffffffffu;
     }
     else
     {
-        uint32_t edx = xi_ld32(XI_PTR(unsigned char *, local_10) + (0));
-        xi_st32(XI_PTR(unsigned char *, local_14) + (0), (uint32_t)(edx));
-
-        *out_eax = fn_103169e0(0u, xi_ld32(XI_PTR(unsigned char *, local_14) + (0)), param_1, 0x10u, in_df, (*out_eax), (*out_ecx), in_edi, in_esi, (pnx_esp - 0x10u), &pnx_callee_df, &pnx_callee_ebp, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi);
-
-        xi_st32(XI_PTR(unsigned char *, local_8) + (0), (uint32_t)(1u));
-
-        *out_eax = (nt_queue_push(XI_CAST(unsigned char *, (*out_ecx)), param_1 + 0x2cu, local_10, 0u, in_esi, (pnx_esp - 0xcu), &pnx_callee_af, &pnx_callee_cf, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx, &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), 0u);
-
+        uintptr_t edx = local_10->f_0;
+        *local_14 = edx;
+        *out_eax = ((uint32_t)fn_103169e0(0x0u, *local_14, param_1, 0x10u, in_df, (*out_eax), (uintptr_t)((void *)(*out_ecx)), in_edi, in_esi, &pnx_callee_df, &pnx_callee_ebp, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi));
+        *local_8 = 1u;
+        *out_eax = (nt_queue_push(((void *)(*out_ecx)), (uint32_t)param_1 + 0x2cu, (struct o_1026d1d4_2 *)local_10, 0u, in_esi, &pnx_callee_af, &pnx_callee_cf, out_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edx, &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), 0u);
         *out_eax = 0u;
     }
-
     *out_eax = (perror_fragment(0u), 0u);
-
-    return (*out_eax);
+    return (uint32_t)(*out_eax);
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define perror_do_nt_queue_push(a0, a1, a2, a3, a4, a5, a6, a7, a8) perror_do_nt_queue_push((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))

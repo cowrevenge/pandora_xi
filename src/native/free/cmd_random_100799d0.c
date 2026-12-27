@@ -1,29 +1,35 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100799d0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100799d0 */
+#define XI_TYPED
 #include "cmd_random_100799d0.h"
-#include "TextCommand_ParseNumber_10079a00.h"
 #include "gcDiceSet_100f8ea0.h"
 
-void cmd_random(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: TextCommand_ParseNumber */
+#ifdef XI_JUDGE32
+#include "TextCommand_ParseNumber_10079a00.h"
+#define TextCommand_ParseNumber(a0, a1, a2, a3, a4) ((uintptr_t)(uint32_t)(TextCommand_ParseNumber)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4)))
+#else
+extern uintptr_t TextCommand_ParseNumber(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+#endif
+void cmd_random(uint32_t param_1, uint32_t param_2, uint32_t param_3, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-*out_ecx = (XI_GLOBAL(uint32_t, 0x103551e0u));
-*out_eax = 0u;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
+    uintptr_t pnx_callee_ecx = 0u;
+    *out_ecx = g_103551e0;
+    *out_eax = 0u;
     char cVar1;
     uint32_t uVar2;
     uVar2 = 0;
-      if (xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x103551e0u))) + (4)) != 0) {
-        uVar2 = TextCommand_ParseNumber(XI_CAST(unsigned char *, (*out_ecx)), (*out_ecx), 0u, (*out_edx), out_edx);
-      }
-      cVar1 = (gcDiceSet(uVar2, (pnx_esp - 0x8u), out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
-      if (cVar1 != '\x01') {
+    if (((struct o_100799d0_v0 *)g_103551e0)->a_0[1] != 0)
+    {
+        uVar2 = ((uint32_t)TextCommand_ParseNumber((*out_ecx), (*out_ecx), 0u, (*out_edx), out_edx));
+    }
+    cVar1 = (gcDiceSet(uVar2, out_eax, &pnx_callee_ecx, out_edx), (uint32_t)(*out_eax));
+    if (cVar1 != '\x01')
+    {
         param_3 = -param_3;
-      }
-      *out_eax = (uint32_t)(param_3); return;
-/* COW_LIFTED END */
+    }
+    *out_eax = param_3;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define cmd_random(a0, a1, a2, a3, a4, a5, a6) cmd_random((a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))

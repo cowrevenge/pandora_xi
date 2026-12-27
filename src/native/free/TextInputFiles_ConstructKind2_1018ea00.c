@@ -1,16 +1,15 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1018ea00.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1018ea00 */
+#define XI_TYPED
 #include "TextInputFiles_ConstructKind2_1018ea00.h"
 #include "TextInputFiles_InitFields_1018ea50.h"
 
-void TextInputFiles_ConstructKind2(uint32_t param_1, uint32_t *out_eax, uint32_t *out_edx)
+void TextInputFiles_ConstructKind2(struct o_1018e9b0_0 *param_1, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    (TextInputFiles_InitFields(XI_CAST(uint32_t *, param_1), 2), 0u);
-      xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x103368ccu));
-      *out_eax = (uint32_t)(param_1); return;
-/* COW_LIFTED END */
+    (TextInputFiles_InitFields((struct o_1018ea50_0 *)param_1, 2), 0u);
+    param_1->f_0 = (uintptr_t)c_103368cc;
+    *out_eax = (uintptr_t)param_1;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define TextInputFiles_ConstructKind2(a0, a1, a2) TextInputFiles_ConstructKind2((struct o_1018e9b0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "DmsgText_bit_math_small_10257ed0.h"
 
-void DmsgText_bit_math_small(uintptr_t param_1, uint32_t in_ecx, uint32_t *out_eax)
+void DmsgText_bit_math_small(uintptr_t param_1, uint32_t in_ecx, uintptr_t *out_eax)
 {
     *out_eax = in_ecx;
     uint8_t uStack_1;
@@ -19,4 +19,4 @@ void DmsgText_bit_math_small(uintptr_t param_1, uint32_t in_ecx, uint32_t *out_e
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define DmsgText_bit_math_small(a0, a1, a2) DmsgText_bit_math_small((uintptr_t)(uintptr_t)(a0), (a1), (a2))
+#define DmsgText_bit_math_small(a0, a1, a2) DmsgText_bit_math_small((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2))

@@ -1,28 +1,34 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1026a160.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1026a160 */
+#define XI_TYPED
 #include "CMediaType_ctor_from_major_type_1026a160.h"
-#include "CMediaType_InitMediaType_1026a510.h"
 
-uint32_t CMediaType_ctor_from_major_type(unsigned char *self, uint32_t arg1, uint32_t pnx_sp0_src, uint32_t *out_edx)
+/* not converted yet: CMediaType_InitMediaType */
+#ifdef XI_JUDGE32
+#include "CMediaType_InitMediaType_1026a510.h"
+#define CMediaType_InitMediaType(a0, a1, a2, a3) (CMediaType_InitMediaType)((unsigned char *)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
+#else
+extern void CMediaType_InitMediaType(uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+uintptr_t CMediaType_ctor_from_major_type(struct o_1026a160_0 *self, struct o_10026de0_0 *arg1, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t t1;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edx = 0u;
+    uint32_t t1;
     uint32_t t2;
     uint32_t t3;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (CMediaType_InitMediaType((unsigned char *)(uintptr_t)(uintptr_t)(self), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
-    xi_st32(self, xi_ld32(XI_PTR(unsigned char *, arg1) + (0)));
-    t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (4));
-    xi_st32(self + (4), (uint32_t)(t1));
-    t2 = xi_ld32(XI_PTR(unsigned char *, arg1) + (8));
-    xi_st32(self + (8), (uint32_t)(t2));
-    t3 = xi_ld32(XI_PTR(unsigned char *, arg1) + (12));
-    xi_st32(self + (12), (uint32_t)(t3));
+    (CMediaType_InitMediaType((uintptr_t)self, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    self->f_0 = arg1->f_0;
+    t1 = arg1->f_4;
+    self->f_4 = t1;
+    t2 = arg1->f_8;
+    self->f_8 = t2;
+    t3 = arg1->f_c;
+    self->f_c = t3;
     *out_edx = t2;
-    return (uint32_t)(uintptr_t)(self);
+    return (uintptr_t)self;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CMediaType_ctor_from_major_type(a0, a1, a2, a3) ((uint32_t)(uintptr_t)CMediaType_ctor_from_major_type((struct o_1026a160_0 *)(uintptr_t)(a0), (struct o_10026de0_0 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3)))

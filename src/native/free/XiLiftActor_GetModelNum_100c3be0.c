@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "XiLiftActor_GetModelNum_100c3be0.h"
 
-void XiLiftActor_GetModelNum(struct o_100c3be0_0 *param_1, uint32_t *out_eax)
+void XiLiftActor_GetModelNum(struct o_100c3be0_0 *param_1, uintptr_t *out_eax)
 {
     if (param_1->f_5c4 == 0)
     {
@@ -14,4 +14,4 @@ void XiLiftActor_GetModelNum(struct o_100c3be0_0 *param_1, uint32_t *out_eax)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiLiftActor_GetModelNum(a0, a1) XiLiftActor_GetModelNum((struct o_100c3be0_0 *)(uintptr_t)(a0), (a1))
+#define XiLiftActor_GetModelNum(a0, a1) XiLiftActor_GetModelNum((struct o_100c3be0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

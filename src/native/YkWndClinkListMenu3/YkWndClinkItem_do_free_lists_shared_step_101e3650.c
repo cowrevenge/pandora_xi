@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "YkWndClinkItem_do_free_lists_shared_step_101e3650.h"
 
-void YkWndClinkItem_do_free_lists_shared_step(uint32_t *param_1, uint32_t *out_eax)
+void YkWndClinkItem_do_free_lists_shared_step(uint32_t *param_1, uintptr_t *out_eax)
 {
     uint32_t uVar1;
     uVar1 = 1;
@@ -19,3 +19,6 @@ void YkWndClinkItem_do_free_lists_shared_step(uint32_t *param_1, uint32_t *out_e
     *out_eax = (uint32_t)(uVar1 & 0xffffff00);
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndClinkItem_do_free_lists_shared_step(a0, a1) YkWndClinkItem_do_free_lists_shared_step((a0), (uintptr_t *)(uintptr_t)(a1))

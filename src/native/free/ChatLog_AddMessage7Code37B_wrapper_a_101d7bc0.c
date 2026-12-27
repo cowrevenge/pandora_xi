@@ -1,42 +1,56 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101d7bc0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101d7bc0 */
+#define XI_TYPED
 #include "ChatLog_AddMessage7Code37B_wrapper_a_101d7bc0.h"
-#include "ChatLog_AddMessage7Code37B_10129e30.h"
-#include "ChatLog_AddMessage7Code37B_wrapper_a_step_gcItemIndex_101d73a0.h"
 
-void ChatLog_AddMessage7Code37B_wrapper_a(uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src)
+/* not converted yet: ChatLog_AddMessage7Code37B */
+#ifdef XI_JUDGE32
+#include "ChatLog_AddMessage7Code37B_10129e30.h"
+#define ChatLog_AddMessage7Code37B(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a14, a15, a16, a17, a18, ...) ((uintptr_t)(uint32_t)(ChatLog_AddMessage7Code37B)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)(a12), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t)(uintptr_t)(a14), (uint32_t)(uintptr_t)(a15), (uint32_t)(uintptr_t)(a16), (uint32_t *)(uintptr_t)(a17), (uint32_t *)(uintptr_t)(a18)))
+#else
+extern uintptr_t ChatLog_AddMessage7Code37B(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t, ...);
+#endif
+/* not converted yet: ChatLog_AddMessage7Code37B_wrapper_a_step_gcItemIndex */
+#ifdef XI_JUDGE32
+#include "ChatLog_AddMessage7Code37B_wrapper_a_step_gcItemIndex_101d73a0.h"
+#define ChatLog_AddMessage7Code37B_wrapper_a_step_gcItemIndex(a0, a1, a2, a3, a4, a5, a6, a8, a9) (ChatLog_AddMessage7Code37B_wrapper_a_step_gcItemIndex)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9))
+#else
+extern void ChatLog_AddMessage7Code37B_wrapper_a_step_gcItemIndex(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t);
+#endif
+void ChatLog_AddMessage7Code37B_wrapper_a(uintptr_t arg1, uint32_t in_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t ecx;
-    uint32_t edx;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edx = 0u;
+    struct o_10063b50_r *ecx;
+    uintptr_t edx;
     uint32_t t1;
     uint32_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     uint32_t t4;
-    if ((XI_GLOBAL(uint32_t, 0x10663444u)) == 0u) goto L_101d7c04;
-    ecx = (XI_GLOBAL(uint32_t, 0x10663444u));
-    if (xi_ld8(XI_PTR(unsigned char *, arg1) + (6)) != 1u)
+    if (g_10663444 == 0)
     {
-        edx = (in_edx & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg1) + (6));
+        goto L_101d7c04;
+    }
+    ecx = g_10663444;
+    if (((struct o_101d7bc0_0 *)arg1)->f_6 != 1u)
+    {
+        edx = (in_edx & 0xffffff00u) | ((struct o_101d7bc0_0 *)arg1)->f_6;
         goto L_101d7bf2;
     }
-    t1 = (xi_ld32(XI_PTR(unsigned char *, arg1) + (16)) & 0xffffff00u) | xi_ld32(XI_PTR(unsigned char *, arg1) + (16)) == 0u;
-    t2 = xi_ld32(XI_PTR(unsigned char *, arg1) + (8));
-    t3 = (t2 & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, arg1) + (14));
-    t4 = (arg1 & 0xffffff00u) | xi_ld8(XI_PTR(unsigned char *, arg1) + (12));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (ChatLog_AddMessage7Code37B_wrapper_a_step_gcItemIndex(XI_CAST(unsigned char *, ecx), t4, t3, t2, t1, 0u, edx, (pnx_esp - 0x14u), &pnx_callee_ecx, &pnx_callee_edx), 0u);
+    t1 = (((struct o_101d7bc0_0 *)arg1)->f_10 & 0xffffff00u) | (((struct o_101d7bc0_0 *)arg1)->f_10 == 0u);
+    t2 = ((struct o_101d7bc0_0 *)arg1)->f_8;
+    t3 = (t2 & 0xffff0000u) | ((struct o_101d7bc0_0 *)arg1)->f_e;
+    t4 = ((uint32_t)arg1 & 0xffffff00u) | ((struct o_101d7bc0_0 *)arg1)->f_c;
+    (ChatLog_AddMessage7Code37B_wrapper_a_step_gcItemIndex((uintptr_t)ecx, t4, t3, t2, t1, 0u, edx, &pnx_callee_ecx, (uintptr_t)&pnx_callee_edx), 0u);
     return;
-L_101d7bf2: ;
-    if ((uint8_t)edx == 0xf3u)
+L_101d7bf2:;
+    if (((uint8_t)edx) == 0xf3u)
     {
-    pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        ChatLog_AddMessage7Code37B(XI_CAST(unsigned char *, (XI_GLOBAL(uint32_t, 0x10578158u))), 0x6du, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), 0x6du, 0u, 0u, &pnx_callee_eax, &pnx_callee_edx);
+        ((uint32_t)ChatLog_AddMessage7Code37B(g_10578158, 0x6du, 0u, 0u, 0u, 0u, 0u, edx, 0u, 0u, 0u, 0u, 0u, 0x6du, 0u, 0u, &pnx_callee_eax, (uintptr_t)&pnx_callee_edx, 0u));
     }
-L_101d7c04: ;
+L_101d7c04:;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define ChatLog_AddMessage7Code37B_wrapper_a(a0, a1, a2) ChatLog_AddMessage7Code37B_wrapper_a((uintptr_t)(uintptr_t)(a0), (a1))

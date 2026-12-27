@@ -1,17 +1,22 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10029f00.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10029f00 */
+#define XI_TYPED
 #include "KzOSM_fn_10029f00_10029f00.h"
-#include "KzOSM_fn_10029eb0_10029eb0.h"
 
-void KzOSM_fn_10029f00(uint32_t param_1, uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: KzOSM_fn_10029eb0 */
+#ifdef XI_JUDGE32
+#include "KzOSM_fn_10029eb0_10029eb0.h"
+#define KzOSM_fn_10029eb0(a0, a1) (KzOSM_fn_10029eb0)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1))
+#else
+extern void KzOSM_fn_10029eb0(uintptr_t, uintptr_t *);
+#endif
+void KzOSM_fn_10029f00(uintptr_t param_1, uintptr_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t puVar1;
-    puVar1 = (uint32_t)(KzOSM_fn_10029eb0((*out_ecx), &pnx_callee_eax), pnx_callee_eax);
-      xi_st32(XI_PTR(unsigned char *, puVar1) + (0), (uint32_t)(param_1));
-      return;
-/* COW_LIFTED END */
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t *puVar1;
+    puVar1 = (KzOSM_fn_10029eb0((uintptr_t)((struct o_10029f00_2 *)(*out_ecx)), &pnx_callee_eax), ((uintptr_t *)pnx_callee_eax));
+    *puVar1 = param_1;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define KzOSM_fn_10029f00(a0, a1, a2, a3) KzOSM_fn_10029f00((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

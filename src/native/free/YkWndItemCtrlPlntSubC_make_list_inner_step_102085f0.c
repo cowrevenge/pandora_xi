@@ -1,37 +1,40 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102085f0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102085f0 */
+#define XI_TYPED
 #include "YkWndItemCtrlPlntSubC_make_list_inner_step_102085f0.h"
-#include "YkWndItemCtrlPlntSubC_make_list_inner_step_shared_step_100fcc50.h"
 
-uint32_t YkWndItemCtrlPlntSubC_make_list_inner_step(unsigned char *self, uint32_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edi, uint32_t *out_edx)
+/* not converted yet: YkWndItemCtrlPlntSubC_make_list_inner_step_shared_step */
+#ifdef XI_JUDGE32
+#include "YkWndItemCtrlPlntSubC_make_list_inner_step_shared_step_100fcc50.h"
+#define YkWndItemCtrlPlntSubC_make_list_inner_step_shared_step(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a13) ((uintptr_t)(uint32_t)(YkWndItemCtrlPlntSubC_make_list_inner_step_shared_step)((a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)(a9), (uint32_t)(uintptr_t)(a10), (uint32_t)(uintptr_t)(a11), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a13)))
+#else
+extern uintptr_t YkWndItemCtrlPlntSubC_make_list_inner_step_shared_step(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+#endif
+uint32_t YkWndItemCtrlPlntSubC_make_list_inner_step(uintptr_t self, uintptr_t in_eax, uint32_t in_edi, uint32_t in_edx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t eax;
     uint32_t ebx;
-    uint32_t ecx;
+    uintptr_t ecx;
     uint32_t edx;
-    uint32_t esi;
+    uintptr_t esi;
     uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
+    uintptr_t t2;
+    uintptr_t t3;
     uint32_t t4;
     eax = in_eax;
-    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
+    ecx = self;
     edx = in_edx;
     ebx = 0u;
     esi = 0u;
-L_102085f9: ;
-    t1 = (eax & 0xffffff00u) | xi_ld8(self + (34));
-    *out_edi = (uint32_t)(uintptr_t)(self);
+L_102085f9:;
+    t1 = ((uint32_t)eax & 0xffffff00u) | ((struct o_102085f0_0 *)self)->f_22;
+    *out_edi = self;
     *out_ecx = ecx;
     *out_edx = edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = YkWndItemCtrlPlntSubC_make_list_inner_step_shared_step(0u, t1, 0x1202u, esi, eax, ecx, esi, in_of, in_pf, in_sf, in_zf, eax, (pnx_esp - 0x10u), &pnx_callee_esi);
+    t2 = YkWndItemCtrlPlntSubC_make_list_inner_step_shared_step(0x0u, t1, 0x1202u, esi, eax, ecx, esi, in_of, in_pf, in_sf, in_zf, eax, &pnx_callee_esi);
     t3 = (*out_ecx);
-    t4 = (*out_edx);
-    if ((uint8_t)t2 == 0u)
+    t4 = (uint32_t)(*out_edx);
+    if (((uint8_t)t2) == 0u)
     {
         eax = t2;
         ecx = t3;
@@ -44,12 +47,15 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         edx = t4;
         ebx = ebx + 1u;
     }
-    if ((int32_t)(esi + 1u) < 256)
+    if (((int32_t)((uint32_t)esi + 1u)) < 256)
     {
-        esi = esi + 1u;
+        esi = (uint32_t)esi + 1u;
         goto L_102085f9;
     }
     *out_edi = in_edi;
     return ebx;
-    return eax;
+    return (uint32_t)eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndItemCtrlPlntSubC_make_list_inner_step(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11) YkWndItemCtrlPlntSubC_make_list_inner_step((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (a6), (a7), (uintptr_t *)(uintptr_t)(a9), (uintptr_t *)(uintptr_t)(a10), (uintptr_t *)(uintptr_t)(a11))

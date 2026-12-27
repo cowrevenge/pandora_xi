@@ -1,12 +1,14 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_103028e1.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_103028e1 */
+#define XI_TYPED
 #include "D3DX_jpeg_get_large_103028e1.h"
 #include "fn_10312fd6_10312fd6.h"
 
-void D3DX_jpeg_get_large(uint32_t param_1, uint32_t param_2, uint32_t pnx_sp0_src)
+void D3DX_jpeg_get_large(uintptr_t param_1, uintptr_t param_2)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-(void)param_1;
-    fn_10312fd6(param_2, (pnx_esp - 0x8u), &pnx_callee_ecx);
+    uintptr_t pnx_callee_ecx = 0u;
+    (void)param_1;
+    fn_10312fd6(param_2, &pnx_callee_ecx);
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define D3DX_jpeg_get_large(a0, a1, a2) D3DX_jpeg_get_large((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1))

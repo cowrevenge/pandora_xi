@@ -1,30 +1,37 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101071a0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101071a0 */
+#define XI_TYPED
 #include "FFWCaBuildQueryExInfo2_do__isctype_wrapper_101071a0.h"
+
+/* not converted yet: FFWCaBuildQueryExInfo2_do__isctype */
+#ifdef XI_JUDGE32
 #include "FFWCaBuildQueryExInfo2_do__isctype_10105520.h"
-
-void FFWCaBuildQueryExInfo2_do__isctype_wrapper(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+#define FFWCaBuildQueryExInfo2_do__isctype(a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11) ((uintptr_t)(uint32_t)(FFWCaBuildQueryExInfo2_do__isctype)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11)))
+#else
+extern uintptr_t FFWCaBuildQueryExInfo2_do__isctype(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t);
+#endif
+void FFWCaBuildQueryExInfo2_do__isctype_wrapper(uint8_t *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uint32_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
     uint32_t pnx_callee_ecx = 0u;
-*out_esi = 0x10331d78u;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t piVar1;
-    uint32_t puVar2;
-    int iVar3;
-    uint32_t puVar4;
-    puVar4 = 0x10331d78u;
-      if ((param_1 == (uint32_t)0x0) || (puVar2 = (XI_GLOBAL(uint32_t, 0x10331d7cu)), xi_ld8(XI_PTR(unsigned char *, param_1) + (0)) == '\0')) {
-        *out_eax = (uint32_t)(0xffffffff); return;
-      }
-      while ((puVar2 != (uint32_t)0x0 && (iVar3 = FFWCaBuildQueryExInfo2_do__isctype(XI_CAST(unsigned char *, 0), param_1, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, puVar4) + (4))), (*out_eax), 0u, 0u, 0u, (*out_edx), (*out_eax), (pnx_esp - 0x10u), &pnx_callee_ecx, out_edx), iVar3 == 0))) {
-        piVar1 = puVar4 + 4u * (uint32_t)(3);
-        puVar4 = puVar4 + 4u * (uint32_t)(2);
-        puVar2 = (uint32_t)xi_ld32(XI_PTR(unsigned char *, piVar1) + (0));
-      }
-      *out_eax = (uint32_t)(xi_ld32(XI_PTR(unsigned char *, puVar4) + (0))); return;
-/* COW_LIFTED END */
+    *out_esi = (uintptr_t)(&g_10331d78);
+    uintptr_t *piVar1;
+    uintptr_t puVar2;
+    uint32_t iVar3;
+    uintptr_t puVar4;
+    puVar4 = (uintptr_t)(&g_10331d78);
+    if ((param_1 == 0) || (puVar2 = *(&g_10331d78.a_0[0].f_4), (*param_1) == '\0'))
+    {
+        *out_eax = 0xffffffff;
+        return;
+    }
+    while ((puVar2 != 0) && (iVar3 = ((uint32_t)FFWCaBuildQueryExInfo2_do__isctype(0, (uintptr_t)param_1, ((struct o_101071a0_v4 *)puVar4)->f_4, (*out_eax), 0u, 0u, 0u, *out_edx, (*out_eax), (uintptr_t)&pnx_callee_ecx, (uintptr_t)out_edx)), iVar3 == 0))
+    {
+        piVar1 = &(((struct o_101071a0_v4 *)puVar4) + (1))->f_4;
+        puVar4 = (uintptr_t)((((struct o_101071a0_v4 *)puVar4) + (1)));
+        puVar2 = *piVar1;
+    }
+    *out_eax = ((struct o_101071a0_v4 *)puVar4)->f_0;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FFWCaBuildQueryExInfo2_do__isctype_wrapper(a0, a1, a2, a3, a4, a5) FFWCaBuildQueryExInfo2_do__isctype_wrapper((uint8_t *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (a4), (uintptr_t *)(uintptr_t)(a5))

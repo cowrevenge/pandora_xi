@@ -2,14 +2,14 @@
 #define XI_TYPED
 #include "Quat_SetIdentityB_10032a50.h"
 
-void Quat_SetIdentityB(uintptr_t param_1)
+void Quat_SetIdentityB(struct o_10026de0_0 *param_1)
 {
-    ((struct o_1045f030 *)param_1)->f_c = 0x3f800000;
-    ((struct o_1045f030 *)param_1)->f_8 = 0;
-    ((struct o_1045f030 *)param_1)->f_4 = 0;
-    ((struct o_1045f030 *)param_1)->f_0 = 0;
+    param_1->f_c = 0x3f800000;
+    param_1->f_8 = 0;
+    param_1->f_4 = 0;
+    param_1->f_0 = 0;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define Quat_SetIdentityB(a0) Quat_SetIdentityB((uintptr_t)(uintptr_t)(a0))
+#define Quat_SetIdentityB(a0) Quat_SetIdentityB((struct o_10026de0_0 *)(uintptr_t)(a0))

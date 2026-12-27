@@ -1,37 +1,56 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1022fb10.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1022fb10 */
+#define XI_TYPED
 #include "KaHelpMes_ResetLoadMes_wrapper_shared_step_1022fb10.h"
-#include "quest_do_free_buffers_1022f8a0.h"
-#include "quest_window_set_page2_1022fa10.h"
-#include "quest_window_set_page_1022f670.h"
 
-uint32_t KaHelpMes_ResetLoadMes_wrapper_shared_step(uint32_t *param_1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: quest_window_set_page */
+#ifdef XI_JUDGE32
+#include "quest_window_set_page_1022f670.h"
+#define quest_window_set_page(a0, a1, a2, a3, a4, a5, a7, a8, a9, a10, a11) (quest_window_set_page)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11))
+#else
+extern void quest_window_set_page(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t);
+#endif
+/* not converted yet: quest_do_free_buffers */
+#ifdef XI_JUDGE32
+#include "quest_do_free_buffers_1022f8a0.h"
+#define quest_do_free_buffers(a0, a1, a2, a3, a4, a5, a6, a7, a8, a10, a11, a12, a13, a14, a15) (quest_do_free_buffers)((a0), (unsigned char *)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13), (uint32_t *)(uintptr_t)(a14), (uint32_t *)(uintptr_t)(a15))
+#else
+extern void quest_do_free_buffers(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t, uintptr_t *);
+#endif
+/* not converted yet: quest_window_set_page2 */
+#ifdef XI_JUDGE32
+#include "quest_window_set_page2_1022fa10.h"
+#define quest_window_set_page2(a0, a1, a2, a3, a5, a6, a7, a8, a9) (quest_window_set_page2)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9))
+#else
+extern void quest_window_set_page2(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t, uintptr_t *);
+#endif
+uint32_t KaHelpMes_ResetLoadMes_wrapper_shared_step(struct o_102212e0_0 *param_1, uint32_t in_eax, uint32_t in_ebx, uint32_t in_edi, struct o_1022fb10_4 *in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    iVar1 = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_1) + 104u)));
-      if (iVar1 == 0) {
-        return (quest_window_set_page(XI_CAST(unsigned char *, (*out_ecx)), in_eax, in_ebx, in_edi, (*out_edx), in_esi, pnx_esp, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx), pnx_callee_eax);
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uint32_t iVar1;
+    iVar1 = param_1->f_68;
+    if (iVar1 == 0)
+    {
+        return (quest_window_set_page((uintptr_t)((struct x_menu_lnowin *)(*out_ecx)), in_eax, in_ebx, in_edi, *out_edx, (uintptr_t)in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uintptr_t)out_edx), (uint32_t)pnx_callee_eax);
         return 1;
-      }
-      if (iVar1 == 1) {
-        return (quest_do_free_buffers(0u, XI_CAST(unsigned char *, 0u), (*out_ecx), in_ebx, in_edi, (*out_edx), in_esi, in_edi, in_esi, pnx_esp, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
+    }
+    if (iVar1 == 1)
+    {
+        return (quest_do_free_buffers(0x0u, 0u, (uintptr_t)((struct x_menu_lnowin *)(*out_ecx)), in_ebx, in_edi, *out_edx, (uintptr_t)in_esi, in_edi, (uintptr_t)in_esi, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, (uintptr_t)out_edx, &pnx_callee_esi), (uint32_t)pnx_callee_eax);
         return 1;
-      }
-      if (iVar1 == 2) {
-        return (quest_window_set_page2(XI_CAST(unsigned char *, (*out_ecx)), 0u, (*out_edx), 0u, pnx_esp, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), pnx_callee_eax);
+    }
+    if (iVar1 == 2)
+    {
+        return (quest_window_set_page2((uintptr_t)((struct x_menu_lnowin *)(*out_ecx)), 0u, *out_edx, 0u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edi, (uintptr_t)out_edx, &pnx_callee_esi), (uint32_t)pnx_callee_eax);
         return 1;
-      }
-      return 0;
-    return 0;   /* fell through: no tail call taken, run the epilogue */
-/* COW_LIFTED END */
+    }
+    return 0;
+    return 0;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define KaHelpMes_ResetLoadMes_wrapper_shared_step(a0, a1, a2, a3, a4, a5, a6, a7) KaHelpMes_ResetLoadMes_wrapper_shared_step((struct o_102212e0_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (struct o_1022fb10_4 *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))

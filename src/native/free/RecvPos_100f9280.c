@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "RecvPos_100f9280.h"
 
-uint32_t RecvPos(struct o_100f9280_0 *arg1, struct o_100f9280_1 *arg2, struct o_100f9280_1 **out_edx)
+uint32_t RecvPos(struct o_10065dc0_0 *arg1, struct o_10065dc0_0 *arg2, uintptr_t *out_edx)
 {
     uint32_t cf;
     uint32_t eax;
@@ -16,7 +16,7 @@ L_100f9293:;
     {
         goto L_100f92a2;
     }
-    *out_edx = arg2;
+    *out_edx = (uintptr_t)arg2;
     return 1u;
 L_100f92a2:;
     if (arg2->f_0 != arg1->f_0)
@@ -31,13 +31,13 @@ L_100f92a2:;
         cf = arg2->f_4 < arg1->f_4;
         goto L_100f92b8;
     }
-    *out_edx = arg2;
+    *out_edx = (uintptr_t)arg2;
     return 0u;
 L_100f92b8:;
-    *out_edx = arg2;
+    *out_edx = (uintptr_t)arg2;
     return ((-cf) & 2u) - 1u;
     return eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define RecvPos(a0, a1, a2) RecvPos((struct o_100f9280_0 *)(uintptr_t)(a0), (struct o_100f9280_1 *)(uintptr_t)(a1), (struct o_100f9280_1 **)(uintptr_t)(a2))
+#define RecvPos(a0, a1, a2) RecvPos((struct o_10065dc0_0 *)(uintptr_t)(a0), (struct o_10065dc0_0 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

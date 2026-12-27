@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CMoProcessor_fn_1006d780_1006d780.h"
 
-void CMoProcessor_fn_1006d780(struct o_1006d780_0 *arg1, struct o_1006d780_1 *arg2, struct o_1006d780_2 *arg3, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+void CMoProcessor_fn_1006d780(struct o_1001e6d0_1 *arg1, struct o_100235c0_2 *arg2, struct o_1001e6d0_1 *arg3, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     double d1;
     double d2;
@@ -23,4 +23,4 @@ void CMoProcessor_fn_1006d780(struct o_1006d780_0 *arg1, struct o_1006d780_1 *ar
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CMoProcessor_fn_1006d780(a0, a1, a2, a3, a4, a5) CMoProcessor_fn_1006d780((struct o_1006d780_0 *)(uintptr_t)(a0), (struct o_1006d780_1 *)(uintptr_t)(a1), (struct o_1006d780_2 *)(uintptr_t)(a2), (a3), (a4), (a5))
+#define CMoProcessor_fn_1006d780(a0, a1, a2, a3, a4, a5) CMoProcessor_fn_1006d780((struct o_1001e6d0_1 *)(uintptr_t)(a0), (struct o_100235c0_2 *)(uintptr_t)(a1), (struct o_1001e6d0_1 *)(uintptr_t)(a2), (a3), (a4), (a5))

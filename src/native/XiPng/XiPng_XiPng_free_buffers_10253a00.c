@@ -1,21 +1,18 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10253a00.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10253a00 */
+#define XI_TYPED
 #include "XiPng_XiPng_free_buffers_10253a00.h"
 #include "YmFreeMem_prefixed_10028700.h"
 
-void XiPng_XiPng_free_buffers(struct XiPng *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+void XiPng_XiPng_free_buffers(struct o_10253a00_0 *self, uint32_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
+    uintptr_t eax;
+    struct o_10019520_0 **ecx;
     uint32_t edx;
-    uint32_t t1;
+    uintptr_t t1;
     uint32_t t2;
-    t1 = (self->field_0x204);
-    self->field_0x0 = (void *)(uintptr_t)(0x1033ce54u);
-;
-    if (t1 == 0u)
+    t1 = self->f_204;
+    self->f_0 = (void *)c_1033ce54;
+    if (t1 == 0)
     {
         edx = in_edx;
     }
@@ -23,18 +20,18 @@ uint32_t eax;
     {
         eax = t1;
         *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        (YmFreeMem_prefixed(XI_CAST(unsigned char *, (*out_ecx)), eax, (pnx_esp - 0x8u), eax), 0u);
-        t2 = (*out_edx);
+        (YmFreeMem_prefixed(((void *)(*out_ecx)), eax, eax), 0u);
+        t2 = (uint32_t)(*out_edx);
         edx = t2;
     }
-    if (((uint32_t)(uintptr_t)self->field_0x208) != 0u)
+    if (self->f_208 != 0)
     {
-        ecx = ((uint32_t)(uintptr_t)self->field_0x208);
-        pnx_esp = pnx_sp0_src - 0x4u;
-        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ecx) + (0))) + (24))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 1u);
-        self->field_0x208 = (void *)(uintptr_t)(0u);
-;
+        ecx = self->f_208;
+        XI_CALL((uintptr_t)(*ecx)->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
+        self->f_208 = 0;
     }
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiPng_XiPng_free_buffers(a0, a1, a2, a3, a4) XiPng_XiPng_free_buffers((struct o_10253a00_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

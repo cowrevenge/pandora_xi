@@ -1,17 +1,21 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101d5df0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101d5df0 */
+#define XI_TYPED
 #include "YkMyroom_YkMyroom_GetGridHeight_101d5df0.h"
+
+/* not converted yet: FurnitureLocatedInfo_GetGridHeight */
+#ifdef XI_JUDGE32
 #include "FurnitureLocatedInfo_GetGridHeight_101cec20.h"
-
-void YkMyroom_YkMyroom_GetGridHeight(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
+#define FurnitureLocatedInfo_GetGridHeight(a0, a1, a2, a3) (FurnitureLocatedInfo_GetGridHeight)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3))
+#else
+extern void FurnitureLocatedInfo_GetGridHeight(uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+#endif
+void YkMyroom_YkMyroom_GetGridHeight(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    (FurnitureLocatedInfo_GetGridHeight((*out_ecx), (*out_edx), in_eax, &pnx_callee_eax), pnx_callee_eax);
+    uintptr_t pnx_callee_eax = 0u;
+    (FurnitureLocatedInfo_GetGridHeight((uint32_t)(*out_ecx), (uint32_t)(*out_edx), in_eax, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
     return;
-      return;
-/* COW_LIFTED END */
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkMyroom_YkMyroom_GetGridHeight(a0, a1, a2) YkMyroom_YkMyroom_GetGridHeight((a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

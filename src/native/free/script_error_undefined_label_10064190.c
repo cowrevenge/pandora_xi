@@ -1,23 +1,18 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10064190.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10064190 */
+#define XI_TYPED
 #include "script_error_undefined_label_10064190.h"
 #include "script_error_undefined_label_shared_step_1006ba20.h"
 
-uint32_t script_error_undefined_label(unsigned char *self, uint32_t eax, uint32_t ecx, uint32_t esi, uint32_t saved_esi, uint32_t *out_esi)
+uintptr_t script_error_undefined_label(struct o_10064190_0 *self, uintptr_t eax, uintptr_t ecx, uint32_t esi, uint32_t saved_esi, uintptr_t *out_esi)
 {
-/* Original: push esi; mov esi, ecx; call 0x1006ba20 */
-    /* The callee receives this in ecx and has no stack arguments. */
-    (script_error_undefined_label_shared_step((uint32_t *)(uintptr_t)(uintptr_t)(self)), 0u);
-
-    /* Original: pop esi restores the caller's esi. */
+    (script_error_undefined_label_shared_step((struct o_1006ba20_0 *)self), 0u);
     *out_esi = saved_esi;
-
-    /* Original: xor eax, eax; then stores zero to +0x18 and +0x10. */
-    xi_st32(self + (12), (uint32_t)(0x10353994u));
-    xi_st32(self + (24), (uint32_t)(0u));
-    xi_st32(self + (16), (uint32_t)(0u));
-
-    /* Original: mov eax, esi */
-    return (uint32_t)(uintptr_t)(self);
+    self->f_c = (uintptr_t)(&g_10353994);
+    self->f_18 = 0u;
+    self->f_10 = 0u;
+    return (uintptr_t)self;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define script_error_undefined_label(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)script_error_undefined_label((struct o_10064190_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a5)))

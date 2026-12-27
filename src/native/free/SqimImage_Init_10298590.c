@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "SqimImage_Init_10298590.h"
 
-void SqimImage_Init(struct o_10298590_0 *param_1, struct o_10298590_0 **out_eax, uint32_t *out_ecx)
+void SqimImage_Init(struct o_10298590_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
-    *out_eax = param_1;
+    *out_eax = (uintptr_t)param_1;
     *out_ecx = 0u;
     param_1->f_14 = (uint8_t)0;
     param_1->f_18 = 0;
@@ -21,4 +21,4 @@ void SqimImage_Init(struct o_10298590_0 *param_1, struct o_10298590_0 **out_eax,
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqimImage_Init(a0, a1, a2) SqimImage_Init((struct o_10298590_0 *)(uintptr_t)(a0), (struct o_10298590_0 **)(uintptr_t)(a1), (a2))
+#define SqimImage_Init(a0, a1, a2) SqimImage_Init((struct o_10298590_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

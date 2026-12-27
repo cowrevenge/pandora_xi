@@ -1,19 +1,19 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101c4680.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101c4680 */
+#define XI_TYPED
 #include "XiFileManager_fileSystemUninit_101c4680.h"
 
-uint32_t XiFileManager_fileSystemUninit(unsigned char *self, uint32_t pnx_sp0_src)
+uint32_t XiFileManager_fileSystemUninit(struct o_101c4680_0 *self)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t ecx;
-    if (xi_ld32(self + (4)) != 0u)
+    struct o_101c4680_v0 *ecx;
+    if (self->f_4 != 0)
     {
-        ecx = xi_ld32(self + (4));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, ecx) + (0))) + (0))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), 1u);
-        xi_st32(self + (4), (uint32_t)(0u));
+        ecx = self->f_4;
+        XI_CALL((uintptr_t)(*ecx->f_0), 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)1u);
+        self->f_4 = 0;
     }
     return 1u;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define XiFileManager_fileSystemUninit(a0, a1) XiFileManager_fileSystemUninit((struct o_101c4680_0 *)(uintptr_t)(a0))

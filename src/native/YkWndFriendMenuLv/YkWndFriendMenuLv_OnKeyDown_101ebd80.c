@@ -1,38 +1,41 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101ebd80.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101ebd80 */
+#define XI_TYPED
 #include "YkWndFriendMenuLv_OnKeyDown_101ebd80.h"
-#include "YkWndFriendMenuLv_OnKeyDown_inner_step_100f7b30.h"
 
-void YkWndFriendMenuLv_OnKeyDown(uint32_t arg1, uint32_t arg2, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+/* not converted yet: YkWndFriendMenuLv_OnKeyDown_inner_step */
+#ifdef XI_JUDGE32
+#include "YkWndFriendMenuLv_OnKeyDown_inner_step_100f7b30.h"
+#define YkWndFriendMenuLv_OnKeyDown_inner_step(a0, a1, a2, a3) ((uintptr_t)(uint32_t)(YkWndFriendMenuLv_OnKeyDown_inner_step)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t *)(uintptr_t)(a2), (uint32_t *)(uintptr_t)(a3)))
+#else
+extern uintptr_t YkWndFriendMenuLv_OnKeyDown_inner_step(uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+#endif
+void YkWndFriendMenuLv_OnKeyDown(uint32_t arg1, uint32_t arg2, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t eax;
     uint32_t edx;
-    uint32_t t1;
+    uintptr_t t1;
     uint32_t t2;
     uint32_t t3;
-    if ((XI_GLOBAL(uint32_t, 0x10663684u)) == 0u)
+    if (g_10663684 == 0)
     {
-        eax = (XI_GLOBAL(uint32_t, 0x10663684u));
+        eax = g_10663684;
         edx = in_edx;
     }
     else
     {
-        eax = (XI_GLOBAL(uint32_t, 0x10663684u));
-        if ((uint16_t)arg1 != 5u)
+        eax = g_10663684;
+        if (((uint16_t)arg1) != 5u)
         {
             edx = in_edx;
         }
         else
         {
-            t1 = (uint32_t)(int16_t)arg2 - 1u;
+            t1 = ((uint32_t)((int16_t)arg2)) - 1u;
             *out_eax = t1;
             *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-            t2 = YkWndFriendMenuLv_OnKeyDown_inner_step(t1, eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
-            t3 = (*out_edx);
+            t2 = ((uint32_t)YkWndFriendMenuLv_OnKeyDown_inner_step(t1, eax, &pnx_callee_ecx, out_edx));
+            t3 = (uint32_t)(*out_edx);
             eax = t2;
             edx = t3;
         }
@@ -40,3 +43,6 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
     *out_edx = edx;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define YkWndFriendMenuLv_OnKeyDown(a0, a1, a2, a3, a4, a5) YkWndFriendMenuLv_OnKeyDown((a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

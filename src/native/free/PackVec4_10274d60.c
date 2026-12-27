@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "PackVec4_10274d60.h"
 
-void PackVec4(struct o_10274d60_0 *param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5, struct o_10274d60_0 **out_eax, uint32_t *out_ecx)
+void PackVec4(struct o_10026de0_0 *param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
-    *out_eax = param_1;
+    *out_eax = (uintptr_t)param_1;
     *out_ecx = param_3;
     param_1->f_4 = param_3;
     param_1->f_8 = param_4;
@@ -14,4 +14,4 @@ void PackVec4(struct o_10274d60_0 *param_1, uint32_t param_2, uint32_t param_3, 
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define PackVec4(a0, a1, a2, a3, a4, a5, a6) PackVec4((struct o_10274d60_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (struct o_10274d60_0 **)(uintptr_t)(a5), (a6))
+#define PackVec4(a0, a1, a2, a3, a4, a5, a6) PackVec4((struct o_10026de0_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6))

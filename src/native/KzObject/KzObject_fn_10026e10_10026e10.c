@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "KzObject_fn_10026e10_10026e10.h"
 
-void KzObject_fn_10026e10(struct o_10026e10_0 *param_1, struct o_10026e10_0 **out_eax, uint32_t *out_ecx)
+void KzObject_fn_10026e10(struct o_10026de0_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
-    *out_eax = param_1;
+    *out_eax = (uintptr_t)param_1;
     *out_ecx = 0u;
     param_1->f_8 = 0;
     param_1->f_4 = 0;
@@ -14,4 +14,4 @@ void KzObject_fn_10026e10(struct o_10026e10_0 *param_1, struct o_10026e10_0 **ou
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define KzObject_fn_10026e10(a0, a1, a2) KzObject_fn_10026e10((struct o_10026e10_0 *)(uintptr_t)(a0), (struct o_10026e10_0 **)(uintptr_t)(a1), (a2))
+#define KzObject_fn_10026e10(a0, a1, a2) KzObject_fn_10026e10((struct o_10026de0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

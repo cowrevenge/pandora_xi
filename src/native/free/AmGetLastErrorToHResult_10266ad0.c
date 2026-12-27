@@ -1,17 +1,15 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10266ad0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10266ad0 */
+#define XI_TYPED
 #include "AmGetLastErrorToHResult_10266ad0.h"
 
-uint32_t AmGetLastErrorToHResult()
+uint32_t AmGetLastErrorToHResult(void)
 {
-const uint32_t target = (XI_GLOBAL(uint32_t, 0x10329168u));
-    const uint32_t err = pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 0u);
-
-    if (err == 0u)
+    uint32_t target = g_10329168;
+    uintptr_t err = XI_CALL((uintptr_t)target, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
+    if (err == 0)
     {
         return 0x80004005u;
     }
-
-    return (err & 0xFFFFu) | 0x80070000u;
+    return ((uint32_t)err & 0xFFFFu) | 0x80070000u;
     return 0u;
 }

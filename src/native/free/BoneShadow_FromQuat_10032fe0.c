@@ -1,10 +1,10 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10032fe0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10032fe0 */
+#define XI_TYPED
 #include "BoneShadow_FromQuat_10032fe0.h"
 
-void BoneShadow_FromQuat(unsigned char *self, uint32_t arg1, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+void BoneShadow_FromQuat(struct o_10026ef0_0 *self, struct o_10032fe0_1 *arg1, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
-double d1;
+    double d1;
     double d10;
     double d11;
     double d12;
@@ -26,44 +26,46 @@ double d1;
     double d7;
     double d8;
     double d9;
-
-    d1 = (double)xi_ldf32(self + (4));
-    d2 = (double)xi_ldf32(self + (8));
-    d3 = (double)(float)xi_fr(pnx_fcw, (double)xi_ldf32(self + (8)) * (double)xi_ldf32(self + (4)));
-    d4 = (double)(float)xi_fr(pnx_fcw, (double)xi_ldf32(self + (8)) * (double)xi_ldf32(self + (0)));
-    d5 = (double)(float)xi_fr(pnx_fcw, (double)xi_ldf32(self + (4)) * (double)xi_ldf32(self + (12)));
-    d6 = xi_fr(pnx_fcw, (double)xi_ldf32(self + (12)) * (double)xi_ldf32(self + (0)));
-    d7 = xi_fr(pnx_fcw, (double)xi_ldf32(self + (8)) * (double)xi_ldf32(self + (12)));
-    d8 = xi_fr(pnx_fcw, (double)xi_ldf32(self + (4)) * (double)xi_ldf32(self + (0)));
-    d9 = xi_fr(pnx_fcw, (double)xi_ldf32(self + (0)) * (double)xi_ldf32(self + (0)));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (12), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (28), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (44), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (56), (uint32_t)(0u));
+    d1 = (double)self->f_4;
+    d2 = (double)self->f_8;
+    d3 = (double)((float)xi_fr(pnx_fcw, ((double)self->f_8) * ((double)self->f_4)));
+    d4 = (double)((float)xi_fr(pnx_fcw, ((double)self->f_8) * ((double)self->f_0)));
+    d5 = (double)((float)xi_fr(pnx_fcw, ((double)self->f_4) * ((double)self->f_c)));
+    d6 = xi_fr(pnx_fcw, ((double)self->f_c) * ((double)self->f_0));
+    d7 = xi_fr(pnx_fcw, ((double)self->f_8) * ((double)self->f_c));
+    d8 = xi_fr(pnx_fcw, ((double)self->f_4) * ((double)self->f_0));
+    d9 = xi_fr(pnx_fcw, ((double)self->f_0) * ((double)self->f_0));
+    arg1->f_c = 0u;
+    arg1->f_1c = 0u;
+    arg1->f_2c = 0u;
+    arg1->f_38 = 0u;
     d10 = xi_fr(pnx_fcw, d2 * d2);
-    xi_st32(XI_PTR(unsigned char *, arg1) + (52), (uint32_t)(0u));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (48), (uint32_t)(0u));
+    arg1->f_34 = 0u;
+    arg1->f_30 = 0u;
     d11 = xi_fr(pnx_fcw, d10 + xi_fr(pnx_fcw, d1 * d1));
-    d12 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) - xi_fr(pnx_fcw, d11 + d11));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (0), (float)((float)d12));
+    d12 = xi_fr(pnx_fcw, ((double)g_1032961c) - xi_fr(pnx_fcw, d11 + d11));
+    arg1->f_0 = (float)((float)d12);
     d13 = xi_fr(pnx_fcw, d7 + d8);
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (4), (float)((float)xi_fr(pnx_fcw, d13 + d13)));
+    arg1->f_4 = (float)((float)xi_fr(pnx_fcw, d13 + d13));
     d14 = xi_fr(pnx_fcw, d4 - d5);
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (8), (float)((float)xi_fr(pnx_fcw, d14 + d14)));
+    arg1->f_8 = (float)((float)xi_fr(pnx_fcw, d14 + d14));
     d15 = xi_fr(pnx_fcw, d8 - d7);
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (16), (float)((float)xi_fr(pnx_fcw, d15 + d15)));
+    arg1->f_10 = (float)((float)xi_fr(pnx_fcw, d15 + d15));
     d16 = xi_fr(pnx_fcw, d10 + d9);
-    d17 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) - xi_fr(pnx_fcw, d16 + d16));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (20), (float)((float)d17));
-    d18 = xi_fr(pnx_fcw, (double)(float)d6 + d3);
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (24), (float)((float)xi_fr(pnx_fcw, d18 + d18)));
+    d17 = xi_fr(pnx_fcw, ((double)g_1032961c) - xi_fr(pnx_fcw, d16 + d16));
+    arg1->f_14 = (float)((float)d17);
+    d18 = xi_fr(pnx_fcw, ((double)((float)d6)) + d3);
+    arg1->f_18 = (float)((float)xi_fr(pnx_fcw, d18 + d18));
     d19 = xi_fr(pnx_fcw, d5 + d4);
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (32), (float)((float)xi_fr(pnx_fcw, d19 + d19)));
-    d20 = xi_fr(pnx_fcw, d3 - (double)(float)d6);
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (36), (float)((float)xi_fr(pnx_fcw, d20 + d20)));
+    arg1->f_20 = (float)((float)xi_fr(pnx_fcw, d19 + d19));
+    d20 = xi_fr(pnx_fcw, d3 - ((double)((float)d6)));
+    arg1->f_24 = (float)((float)xi_fr(pnx_fcw, d20 + d20));
     d21 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, d1 * d1) + d9);
-    d22 = xi_fr(pnx_fcw, (double)(XI_GLOBAL(float, 0x1032961cu)) - xi_fr(pnx_fcw, d21 + d21));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (40), (float)((float)d22));
-    xi_st32(XI_PTR(unsigned char *, arg1) + (60), (uint32_t)(0x3f800000u));
+    d22 = xi_fr(pnx_fcw, ((double)g_1032961c) - xi_fr(pnx_fcw, d21 + d21));
+    arg1->f_28 = (float)((float)d22);
+    arg1->f_3c = 0x3f800000u;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define BoneShadow_FromQuat(a0, a1, a2, a3, a4) BoneShadow_FromQuat((struct o_10026ef0_0 *)(uintptr_t)(a0), (struct o_10032fe0_1 *)(uintptr_t)(a1), (a2), (a3), (a4))

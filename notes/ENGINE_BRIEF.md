@@ -32,6 +32,14 @@ warning an error. It is run where the drops are made; you do not run it.
 - `notes/typed64.json`: the units it wrote. A unit in it starts with `#define XI_TYPED`. Its gold from before does not
   count until the judge has judged the new text: the panel shows how many wait. The farm asks them by itself.
 - `notes/type64_left.tsv`: every other unit and why it is not converted yet.
+- A converted unit may call a unit that is not converted yet. Its text then has a block that starts with
+  `/* not converted yet: <name> */`: in the judge the call goes to the unit as it is, with a stack of its own; in the
+  64-bit build it is an `extern` that is still to be written. The caller is true 64-bit and counts. The callee does not.
+- Every struct has the same bytes in both builds except that a pointer is 8 bytes in the 64-bit one. Structs named
+  `o_<entry>_<n>` are how one function sees an object; two views of one object were checked to agree on where every
+  field lies in the 64-bit layout too.
+- A drop can put a unit back to its 32-bit text when the new types no longer prove it. It is then boxed again and not
+  counted. That is correct, do not undo it.
 - A 64-bit header ends with a macro of the function's own name. It lets callers that still hold 32-bit words, and the
   judge's wrapper, call it with the old argument list. It is not used by true 64-bit callers.
 - `tools/nativeize.py` never writes over such a unit.

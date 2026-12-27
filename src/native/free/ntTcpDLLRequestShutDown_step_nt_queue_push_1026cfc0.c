@@ -1,40 +1,37 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1026cfc0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1026cfc0 */
+#define XI_TYPED
 #include "ntTcpDLLRequestShutDown_step_nt_queue_push_1026cfc0.h"
 #include "ntTcpClient_do_perror_fragment_1026d0ea.h"
 #include "nt_queue_push_1026d1d4.h"
 #include "perror_fragment_10316dab.h"
 
-void ntTcpDLLRequestShutDown_step_nt_queue_push(unsigned char *self, uint32_t pnx_sp0_src, uint32_t *out_ecx)
+void ntTcpDLLRequestShutDown_step_nt_queue_push(struct o_1026cfc0_0 *self, uintptr_t *out_ecx)
 {
-    uint32_t pnx_callee_af = 0u;
-    uint32_t pnx_callee_cf = 0u;
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ebp = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    uint32_t pnx_callee_of = 0u;
-    uint32_t pnx_callee_pf = 0u;
-    uint32_t pnx_callee_sf = 0u;
-    uint32_t pnx_callee_zf = 0u;
+    struct o_1026cd99_v3 l_14;
+    uintptr_t pnx_callee_af = 0u;
+    uintptr_t pnx_callee_cf = 0u;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ebp = 0u;
+    uintptr_t pnx_callee_edx = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t pnx_callee_of = 0u;
+    uintptr_t pnx_callee_pf = 0u;
+    uintptr_t pnx_callee_sf = 0u;
+    uintptr_t pnx_callee_zf = 0u;
     uint32_t r = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src - 0x14u;
-const unsigned char *buf = pnx_sp0 - (20);
-    xi_st32(pnx_sp0 + (-20), (uint32_t)(0xCCCCCCCCu));
-    xi_st32(pnx_sp0 + (-16), (uint32_t)(0xCCCCCCCCu));
-    xi_st32(pnx_sp0 + (-12), (uint32_t)(0xCCCCCCCCu));
-    xi_st32(pnx_sp0 + (-8), (uint32_t)(0xCCCCCCCCu));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src + 0x14u);
-    r = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)((ntTcpClient_do_perror_fragment(XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self) + 0x4034u), (uint32_t)(uintptr_t)(buf), 0u, (pnx_esp - 0xcu), &pnx_callee_af, &pnx_callee_cf, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), 0u)));
-    if ((int32_t)r >= 0)
+    struct o_1026cd99_v3 *buf = &l_14;
+    l_14.f_0 = 0xCCCCCCCCu;
+    *(&l_14.f_4) = 0xCCCCCCCCu;
+    *((uint32_t *)&l_14.p_8) = 0xCCCCCCCCu;
+    *((uint32_t *)&l_14.p_c) = 0xCCCCCCCCu;
+    r = (uint32_t)((uint32_t)((uint32_t)((uint32_t)(ntTcpClient_do_perror_fragment(((void *)(*out_ecx)), (uintptr_t)(&self->p_4034), (uintptr_t)buf, 0u, &pnx_callee_af, &pnx_callee_cf, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), 0u))));
+    if (((int32_t)r) >= 0)
     {
-        xi_st32(pnx_sp0 + (-12), (uint32_t)(5u));
-
-        pnx_esp = pnx_sp0_src - 0x14u;
-        (nt_queue_push(XI_CAST(unsigned char *, (*out_ecx)), (uint32_t)(uintptr_t)(self + 0x2cu), (uint32_t)(uintptr_t)(buf), 0u, 0u, (pnx_esp - 0xcu), &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, &pnx_callee_ebp, (uint32_t *)(uintptr_t)(out_ecx), &pnx_callee_edx, &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), pnx_callee_eax);
+        *((uint32_t *)&l_14.p_8) = 5u;
+        (nt_queue_push(((void *)(*out_ecx)), (uintptr_t)(&self->p_2c), (struct o_1026d1d4_2 *)buf, 0u, 0u, &pnx_callee_af, &pnx_callee_cf, &pnx_callee_eax, &pnx_callee_ebp, out_ecx, &pnx_callee_edx, &pnx_callee_esi, &pnx_callee_of, &pnx_callee_pf, &pnx_callee_sf, &pnx_callee_zf), pnx_callee_eax);
     }
-
-    pnx_esp = pnx_sp0_src - 0x14u;
     (perror_fragment(0u), 0u);
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define ntTcpDLLRequestShutDown_step_nt_queue_push(a0, a1, a2) ntTcpDLLRequestShutDown_step_nt_queue_push((struct o_1026cfc0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2))

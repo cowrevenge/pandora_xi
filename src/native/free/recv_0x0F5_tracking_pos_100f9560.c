@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "recv_0x0F5_tracking_pos_100f9560.h"
 
-uintptr_t recv_0x0F5_tracking_pos(struct o_100f9560_0 *arg1, uintptr_t arg3, uint32_t in_edx, uint32_t *out_edx)
+uint32_t recv_0x0F5_tracking_pos(struct o_100f9560_0 *arg1, uintptr_t arg3, uint32_t in_edx, uintptr_t *out_edx)
 {
     uintptr_t eax;
     uint32_t edx;
@@ -51,8 +51,8 @@ L_100f95b2:;
 L_100f95cf:;
     *out_edx = edx;
     return ((uint32_t)eax & 0xffffff00u) | 1u;
-    return eax;
+    return (uint32_t)eax;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define recv_0x0F5_tracking_pos(a0, a1, a2, a3) ((uint32_t)(uintptr_t)recv_0x0F5_tracking_pos((struct o_100f9560_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (a3)))
+#define recv_0x0F5_tracking_pos(a0, a1, a2, a3) recv_0x0F5_tracking_pos((struct o_100f9560_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a3))

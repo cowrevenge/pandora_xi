@@ -1,17 +1,13 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101962d0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101962d0 */
+#define XI_TYPED
 #include "FsFriendSetting_ctor_101962d0.h"
 
-void FsFriendSetting_ctor(uint32_t *param_1)
+void FsFriendSetting_ctor(struct o_101962d0_0 *param_1)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *(uint32_t *)((char *)(param_1) + 0u) = (uint32_t)(0x10336a0cu);
-;
-      *(uint8_t *)((char *)(param_1) + 4u) = (uint8_t)(0);
-;
-      return;
-/* COW_LIFTED END */
+    param_1->f_0 = (uintptr_t)c_10336a0c;
+    param_1->f_4 = (uint8_t)0;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsFriendSetting_ctor(a0) FsFriendSetting_ctor((struct o_101962d0_0 *)(uintptr_t)(a0))

@@ -1,31 +1,40 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10016f40.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10016f40 */
+#define XI_TYPED
 #include "main_inner_step_a_10016f40.h"
 
-void main_inner_step_a(uint32_t pnx_entry, unsigned char *self, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t *out_ecx)
+void main_inner_step_a(uint32_t pnx_entry, void *self, uint32_t in_eax, uintptr_t *out_ecx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    ;
+    uint32_t eax;
     switch (pnx_entry)
     {
-    case 0x10016f49u: eax = in_eax; self = XI_CAST(unsigned char *, (*out_ecx)); goto E_10016f49;
-    case 0x10016f52u: eax = in_eax; self = XI_CAST(unsigned char *, (*out_ecx)); goto E_10016f52;
-    case 0x10016f57u: eax = in_eax; goto E_10016f57;
-    default: break;
+        case 1:
+            eax = in_eax;
+            self = ((void *)(*out_ecx));
+            goto E_10016f49;
+        case 2:
+            eax = in_eax;
+            self = ((void *)(*out_ecx));
+            goto E_10016f52;
+        case 3:
+            eax = in_eax;
+            goto E_10016f57;
+        default:
+            break;
     }
-E_10016f40:
-    if ((XI_GLOBAL(uint32_t, 0x10456a34u)) != 0u)
+E_10016f40:;
+    if (g_10456a34 != 0u)
     {
-E_10016f49:
-        if ((XI_GLOBAL(uint32_t, 0x10456a40u)) != 0u)
+    E_10016f49:;
+        if (g_10456a40 != 0u)
         {
-            eax = (XI_GLOBAL(uint32_t, 0x10456a40u));
-E_10016f52:
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-            pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(eax), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 1u);
+            eax = g_10456a40;
+        E_10016f52:;
+            XI_CALL((uintptr_t)eax, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)1u);
         }
     }
-E_10016f57:
+E_10016f57:;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define main_inner_step_a(a0, a1, a2, a3, a4) main_inner_step_a(((a0) == 0x10016f49u ? 1u : (a0) == 0x10016f52u ? 2u : (a0) == 0x10016f57u ? 3u : 0u), (void *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a4))

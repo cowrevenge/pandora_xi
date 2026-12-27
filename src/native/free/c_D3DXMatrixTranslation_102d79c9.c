@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "c_D3DXMatrixTranslation_102d79c9.h"
 
-void c_D3DXMatrixTranslation(struct o_102d79c9_0 *param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4)
+void c_D3DXMatrixTranslation(struct o_100279b0_0 *param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4)
 {
     param_1->f_2c = 0;
     param_1->f_30 = param_2;
@@ -24,4 +24,4 @@ void c_D3DXMatrixTranslation(struct o_102d79c9_0 *param_1, uint32_t param_2, uin
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define c_D3DXMatrixTranslation(a0, a1, a2, a3) c_D3DXMatrixTranslation((struct o_102d79c9_0 *)(uintptr_t)(a0), (a1), (a2), (a3))
+#define c_D3DXMatrixTranslation(a0, a1, a2, a3) c_D3DXMatrixTranslation((struct o_100279b0_0 *)(uintptr_t)(a0), (a1), (a2), (a3))

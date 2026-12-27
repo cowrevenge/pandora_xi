@@ -1,11 +1,14 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10087650.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10087650 */
+#define XI_TYPED
 #include "KaMenuEvitem_fn_10087650_10087650.h"
 
-uint32_t KaMenuEvitem_fn_10087650(uint32_t in_eax)
+uintptr_t KaMenuEvitem_fn_10087650(uintptr_t in_eax)
 {
-uint16_t val = (XI_GLOBAL(uint16_t, 0x104802BAu));
+    uint16_t val = g_104802ba;
     uint32_t setne_result = (val != 0) ? 1u : 0u;
-    return (in_eax & 0xFFFFFF00u) | setne_result;
+    return ((uint32_t)in_eax & 0xFFFFFF00u) | setne_result;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define KaMenuEvitem_fn_10087650(a0) ((uint32_t)(uintptr_t)KaMenuEvitem_fn_10087650((uintptr_t)(uintptr_t)(a0)))

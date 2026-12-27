@@ -1,50 +1,55 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100ad550.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100ad550 */
+#define XI_TYPED
 #include "ReqEventInfo_100ad550.h"
 #include "XiActor_IsLockedStatus_10083320.h"
-#include "gcGmPrintSend_100e84c0.h"
 
-void ReqEventInfo(uint32_t pnx_sp0_src, uint32_t *out_edx)
+/* not converted yet: gcGmPrintSend */
+#ifdef XI_JUDGE32
+#include "gcGmPrintSend_100e84c0.h"
+#define gcGmPrintSend(a0, a1, a2, a3, a4, a6, a7, a8, a9, ...) ((uintptr_t)(uint32_t)(gcGmPrintSend)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
+#else
+extern uintptr_t gcGmPrintSend(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
+#endif
+void ReqEventInfo(uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t t1;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t t1;
     uint32_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     uint32_t t4;
-    uint32_t t5;
+    uintptr_t t5;
     uint32_t t6;
     uint32_t t7;
-    uint32_t t8;
-    uint32_t t9;
-    if (xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + (uint32_t)(int16_t)(XI_GLOBAL(uint16_t, 0x10485f7au)) * 4u)) != 0u)
+    uintptr_t t8;
+    uintptr_t t9;
+    if (g_10480af0[(int32_t)((uint32_t)((int16_t)g_10485f7a.f_0_2))] != 0)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, 0x10480af0u + (uint32_t)(int16_t)(XI_GLOBAL(uint16_t, 0x10485f7au)) * 4u));
-        if (xi_ld32(XI_PTR(unsigned char *, eax) + (288)) >> 9u & 1u)
+        eax = g_10480af0[(int32_t)((uint32_t)((int16_t)g_10485f7a.f_0_2))];
+        if (((uint32_t)((struct o_1007a440_v17 *)eax)->f_120 >> 9u) & 1u)
         {
-            if (xi_ld32(XI_PTR(unsigned char *, eax) + (160)) != 0u)
+            if (((struct o_1007a440_v17 *)eax)->f_a0 != 0)
             {
-                ecx = xi_ld32(XI_PTR(unsigned char *, eax) + (160));
-                t1 = 0x1035cee0u + (XI_GLOBAL(uint32_t, 0x1048990cu)) * 0x10u;
+                ecx = ((struct o_1007a440_v17 *)eax)->f_a0;
+                t1 = (uintptr_t)(&g_1035cee0.a_0[(int32_t)g_1048990c]);
                 *out_edx = t1;
-                t2 = xi_ld32(XI_PTR(unsigned char *, eax) + (364));
-                t3 = xi_ld32(XI_PTR(unsigned char *, eax) + (368));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-                t4 = XiActor_IsLockedStatus(XI_CAST(unsigned char *, ecx), (*out_edx), (uint32_t *)(uintptr_t)(out_edx));
+                t2 = ((struct o_1007a440_v17 *)eax)->f_16c;
+                t3 = ((struct o_1007a440_v17 *)eax)->f_170;
+                t4 = XiActor_IsLockedStatus((struct o_10083320_0 *)ecx, (*out_edx), out_edx);
                 t5 = (*out_edx);
-                t6 = (uint32_t)(int8_t)(XI_GLOBAL(uint8_t, 0x10487e48u));
-                t7 = (uint32_t)(int8_t)(XI_GLOBAL(uint8_t, 0x10482f18u));
-                t8 = 0x1035af70u + t2 * 0x10u;
-                t9 = 0x1035af70u + t3 * 0x10u;
-                pnx_esp = pnx_sp0_src - 0xcu;
-                gcGmPrintSend(0x1035d018u, 0u, 0u, 0u, 0u, (pnx_esp - 0xcu), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi);
+                t6 = (uint32_t)((int8_t)g_10487e48);
+                t7 = (uint32_t)((int8_t)g_10482f18.f_0_1);
+                t8 = (uintptr_t)(&g_1035af70.a_0[(int32_t)t2]);
+                t9 = (uintptr_t)(&g_1035af70.a_0[(int32_t)((uint32_t)t3)]);
+                ((uint32_t)gcGmPrintSend((uintptr_t)(&g_1035d018), 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi, (uintptr_t)(&g_1035d018)));
             }
         }
     }
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define ReqEventInfo(a0, a1) ReqEventInfo((uintptr_t *)(uintptr_t)(a1))

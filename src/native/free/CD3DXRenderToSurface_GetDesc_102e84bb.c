@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CD3DXRenderToSurface_GetDesc_102e84bb.h"
 
-uint32_t CD3DXRenderToSurface_GetDesc(uint32_t arg1, uintptr_t arg2, uint32_t in_df)
+uint32_t CD3DXRenderToSurface_GetDesc(uint32_t arg1, struct o_10003710_v50 *arg2, uint32_t in_df)
 {
     uint32_t eax;
     uint32_t ecx;
@@ -11,13 +11,13 @@ uint32_t CD3DXRenderToSurface_GetDesc(uint32_t arg1, uintptr_t arg2, uint32_t in
     if (arg2 != 0)
     {
         esi = arg1 + 0xcu;
-        edi = arg2;
+        edi = (uintptr_t)arg2;
         ecx = 5u;
         while (ecx)
         {
             *((uint32_t *)edi) = *((uint32_t *)esi);
-            esi += in_df ? ((uint32_t)(-4)) : 4u;
-            edi += in_df ? ((uint32_t)(-4)) : 4u;
+            esi = (uint32_t)esi + (in_df ? (-4) : 4u);
+            edi = (uint32_t)edi + (in_df ? (-4) : 4u);
             ecx--;
         }
         eax = 0u;
@@ -31,4 +31,4 @@ uint32_t CD3DXRenderToSurface_GetDesc(uint32_t arg1, uintptr_t arg2, uint32_t in
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CD3DXRenderToSurface_GetDesc(a0, a1, a2) CD3DXRenderToSurface_GetDesc((a0), (uintptr_t)(uintptr_t)(a1), (a2))
+#define CD3DXRenderToSurface_GetDesc(a0, a1, a2) CD3DXRenderToSurface_GetDesc((a0), (struct o_10003710_v50 *)(uintptr_t)(a1), (a2))

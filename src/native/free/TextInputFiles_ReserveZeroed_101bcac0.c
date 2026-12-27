@@ -31,13 +31,13 @@ uint32_t TextInputFiles_ReserveZeroed(struct o_101bcac0_0 *self, uint32_t param)
     uintptr_t dest = edi + ret;
     for (uint32_t i = 0; i < dwordCount; ++i)
     {
-        ((struct o_101bcac0_dest *)dest)->f_0_4 = 0u;
-        dest += 4u;
+        *((uint32_t *)dest) = 0u;
+        dest = (uint32_t)dest + (4u);
     }
     for (uint32_t i = 0; i < tailCount; ++i)
     {
-        ((struct o_101bcac0_dest *)dest)->f_0_1 = (uint8_t)0u;
-        dest += 1u;
+        *((uint8_t *)dest) = (uint8_t)0u;
+        dest = (uint32_t)dest + (1u);
     }
     uint32_t cur_after = self->f_8;
     self->f_8 = (uint32_t)(cur_after + edx);

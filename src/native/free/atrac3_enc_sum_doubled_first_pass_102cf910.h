@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void atrac3_enc_sum_doubled_first_pass(struct o_102cf910_0 *param_1, uint32_t *out_eax);
+void atrac3_enc_sum_doubled_first_pass(struct o_100de010_1 *param_1, uintptr_t *out_eax);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define atrac3_enc_sum_doubled_first_pass(a0, a1) atrac3_enc_sum_doubled_first_pass((struct o_102cf910_0 *)(uintptr_t)(a0), (a1))
+#define atrac3_enc_sum_doubled_first_pass(a0, a1) atrac3_enc_sum_doubled_first_pass((struct o_100de010_1 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))
 #endif

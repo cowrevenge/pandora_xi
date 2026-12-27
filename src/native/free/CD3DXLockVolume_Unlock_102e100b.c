@@ -1,21 +1,21 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102e100b.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102e100b */
+#define XI_TYPED
 #include "CD3DXLockVolume_Unlock_102e100b.h"
 
-uint32_t CD3DXLockVolume_Unlock(unsigned char *self, uint32_t *out_ecx)
+uint32_t CD3DXLockVolume_Unlock(struct o_102e100b_v2 ***self, uintptr_t *out_ecx)
 {
-const uint32_t obj = xi_ld32(self + (0));
-
-    if (obj != 0u)
+    struct o_102e100b_v2 **obj = *self;
+    if (obj != 0)
     {
-        const uint32_t vtable = xi_ld32(XI_PTR(unsigned char *, obj) + (0));
-        const uint32_t target = xi_ld32(XI_PTR(unsigned char *, vtable) + (40));
-
-        *out_ecx = vtable;
-        pnx_gcall((uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)(obj));
+        struct o_102e100b_v2 *vtable = *obj;
+        uint32_t target = vtable->f_28;
+        *out_ecx = (uintptr_t)vtable;
+        XI_CALL((uintptr_t)target, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)obj);
     }
-
-    xi_st32(self + (0), (uint32_t)(0u));
+    *self = 0;
     return 0u;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CD3DXLockVolume_Unlock(a0, a1) CD3DXLockVolume_Unlock((struct o_102e100b_v2 ***)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

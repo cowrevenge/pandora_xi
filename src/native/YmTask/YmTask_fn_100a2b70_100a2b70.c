@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "YmTask_fn_100a2b70_100a2b70.h"
 
-void YmTask_fn_100a2b70(struct o_100a2b70_0 *param_1, struct o_100a2b70_1 *param_2, uint32_t param_3, uint32_t *out_eax)
+void YmTask_fn_100a2b70(struct o_100a2b70_0 *param_1, struct o_100a2b70_1 *param_2, uint32_t param_3, uintptr_t *out_eax)
 {
     uint32_t uVar1;
     if (0xec < param_3)
@@ -32,4 +32,4 @@ void YmTask_fn_100a2b70(struct o_100a2b70_0 *param_1, struct o_100a2b70_1 *param
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YmTask_fn_100a2b70(a0, a1, a2, a3) YmTask_fn_100a2b70((struct o_100a2b70_0 *)(uintptr_t)(a0), (struct o_100a2b70_1 *)(uintptr_t)(a1), (a2), (a3))
+#define YmTask_fn_100a2b70(a0, a1, a2, a3) YmTask_fn_100a2b70((struct o_100a2b70_0 *)(uintptr_t)(a0), (struct o_100a2b70_1 *)(uintptr_t)(a1), (a2), (uintptr_t *)(uintptr_t)(a3))

@@ -1,21 +1,15 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102916f0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102916f0 */
+#define XI_TYPED
 #include "sqskBuildBinary_shared_step_102916f0.h"
 
-void sqskBuildBinary_shared_step(uint32_t *param_1, uint32_t *param_2)
+void sqskBuildBinary_shared_step(struct o_102916f0_0 *param_1, struct o_101bcac0_0 *param_2)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    *(uint32_t *)((char *)(param_1) + 132u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_2) + 0u)));
-;
-      *(uint32_t *)((char *)(param_1) + 136u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_2) + 4u)));
-;
-      *(uint32_t *)((char *)(param_1) + 140u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_2) + 8u)));
-;
-      *(uint32_t *)((char *)(param_1) + 144u) = (uint32_t)(uintptr_t)((*(uint32_t *)((char *)(param_2) + 8u)) + (*(uint32_t *)((char *)(param_2) + 0u)) + (*(uint32_t *)((char *)(param_2) + 4u)));
-;
-      return;
-/* COW_LIFTED END */
+    param_1->f_84 = param_2->f_0;
+    param_1->f_88 = param_2->f_4;
+    param_1->f_8c = param_2->f_8;
+    param_1->f_90 = (uint32_t)((uint32_t)((param_2->f_8 + param_2->f_0) + param_2->f_4));
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define sqskBuildBinary_shared_step(a0, a1) sqskBuildBinary_shared_step((struct o_102916f0_0 *)(uintptr_t)(a0), (struct o_101bcac0_0 *)(uintptr_t)(a1))

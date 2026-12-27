@@ -1,24 +1,24 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10068590.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10068590 */
+#define XI_TYPED
 #include "ScriptMacro_AssignTyped_10068590.h"
 #include "operator_delete_10311bf0.h"
 
-void ScriptMacro_AssignTyped(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+void ScriptMacro_AssignTyped(struct o_10068590_0 *self, uint32_t *arg1, uint32_t arg2, uintptr_t in_eax, uint32_t in_edx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t t1;
-    if (xi_ld32(self + (4)) == 4u)
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t t1;
+    if (self->f_4 == 4u)
     {
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        operator_delete((uint32_t)(uintptr_t)(xi_ld32(self + (0))), (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx);
-        xi_st32(self + (4), (uint32_t)(0u));
+        operator_delete(self->f_0, &pnx_callee_eax, &pnx_callee_ecx);
+        self->f_4 = 0u;
     }
-    t1 = xi_ld32(XI_PTR(unsigned char *, arg1) + (0));
-    xi_st32(self + (4), (uint32_t)(arg2));
-    xi_st32(self + (0), (uint32_t)(t1));
+    t1 = *arg1;
+    self->f_4 = arg2;
+    self->f_0 = t1;
     *out_edx = t1;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define ScriptMacro_AssignTyped(a0, a1, a2, a3, a4, a5, a6) ScriptMacro_AssignTyped((struct o_10068590_0 *)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t *)(uintptr_t)(a6))

@@ -1,29 +1,35 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100980c0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100980c0 */
+#define XI_TYPED
 #include "ReqCliStatus_100980c0.h"
+
+/* not converted yet: gcZoneSendQueSearch */
+#ifdef XI_JUDGE32
 #include "gcZoneSendQueSearch_100fc3c0.h"
-
-void ReqCliStatus(uint32_t param_1, uint32_t eax, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+#define gcZoneSendQueSearch(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, ...) ((uintptr_t)(uint32_t)(gcZoneSendQueSearch)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)(a7), (uint32_t)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11)))
+#else
+extern uintptr_t gcZoneSendQueSearch(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, ...);
+#endif
+void ReqCliStatus(uintptr_t param_1, uint32_t eax, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-*out_eax = (XI_GLOBAL(uint32_t, 0x10487e9cu));
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    const uint32_t cow_eax_base = (uint32_t)(param_1);   /* what the guest left in the rest of eax when it wrote only the low part */
-    int iVar1;
-    if ((XI_GLOBAL(uint32_t, 0x10487e9cu)) == 0) {
-        iVar1 = gcZoneSendQueSearch(XI_CAST(unsigned char *, (*out_ecx)), 274u, 0u, 0u, (*out_ecx), 0u, (*out_edx), (*out_edx), 274u, out_eax, &pnx_callee_ecx, out_edx);
-        if (iVar1 != 0) {
-          xi_st8(XI_PTR(unsigned char *, iVar1) + (4), (uint8_t)(1));
-          *out_eax = pnx_gcall_at(pnx_esp, 0x100fc4d0u, 0x7u, (uint32_t)(uintptr_t)((XI_GLOBAL(uint32_t, 0x10487e9cu))), (uint32_t)(uintptr_t)((*out_ecx)), (uint32_t)(uintptr_t)((*out_edx)), 3u, (uint32_t)(uintptr_t)(iVar1), 6u, 0u);
-          XI_GLOBAL(uint32_t, 0x10487e9cu) = (uint32_t)(param_1);
-;
-          *out_eax = (uint32_t)((cow_eax_base & 0xffffff00u) | ((uint32_t)(1) & 0xffu)); return;
+    uintptr_t pnx_callee_ecx = 0u;
+    *out_eax = g_10487e9c;
+    uintptr_t cow_eax_base = param_1;
+    struct o_1005e2b0_0 *iVar1;
+    if (g_10487e9c == 0)
+    {
+        iVar1 = ((struct o_1005e2b0_0 *)gcZoneSendQueSearch((uintptr_t)((void *)(*out_ecx)), 274u, 0u, 0u, (uintptr_t)((void *)(*out_ecx)), 0u, (*out_edx), (*out_edx), 274u, out_eax, &pnx_callee_ecx, out_edx, 274u, 274u, 0u));
+        if (iVar1 != 0)
+        {
+            iVar1->f_4 = (uint8_t)1;
+            *out_eax = XI_CALL((uintptr_t)c_100fc4d0, 0x7u, (uintptr_t)g_10487e9c, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)(*out_edx), 3u, (uintptr_t)iVar1, (uintptr_t)6u, (uintptr_t)0u);
+            g_10487e9c = param_1;
+            *out_eax = (uint32_t)(((uint32_t)cow_eax_base & 0xffffff00u) | (1 & 0xffu));
+            return;
         }
-      }
-      *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(0) & 0xffu)); return;
-/* COW_LIFTED END */
+    }
+    *out_eax = (uint32_t)(((uint32_t)(*out_eax) & 0xffffff00u) | (0 & 0xffu));
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define ReqCliStatus(a0, a1, a2, a3, a4, a5) ReqCliStatus((uintptr_t)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

@@ -1,11 +1,10 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102d64f1.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102d64f1 */
+#define XI_TYPED
 #include "c_D3DXVec3Hermite_102d64f1.h"
 
-void c_D3DXVec3Hermite(uint32_t arg4, uint32_t arg5, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t pnx_sp0_src, float arg_0x18, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_edx)
+void c_D3DXVec3Hermite(struct o_1001e6d0_1 *arg4, struct o_1001e6d0_1 *arg5, struct o_1001e6d0_1 *arg1, struct o_1001e6d0_1 *arg2, struct o_1001e6d0_1 *arg3, float arg_0x18, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-double d1;
+    double d1;
     double d10;
     double d11;
     double d2;
@@ -17,20 +16,23 @@ double d1;
     double d8;
     double d9;
     d1 = (double)arg_0x18;
-    d2 = xi_fr(pnx_fcw, (double)arg_0x18 * xi_fr(pnx_fcw, d1 * d1));
+    d2 = xi_fr(pnx_fcw, ((double)arg_0x18) * xi_fr(pnx_fcw, d1 * d1));
     d3 = xi_fr(pnx_fcw, d1 * d1);
     d4 = xi_fr(pnx_fcw, d2 + d2);
-    d5 = (double)(float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, d4 - xi_fr(pnx_fcw, d3 * (double)(XI_GLOBAL(float, 0x10329d38u)))) + (double)(XI_GLOBAL(float, 0x1032961cu)));
-    d6 = (double)(float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, d2 - xi_fr(pnx_fcw, d3 + d3)) + (double)arg_0x18);
-    d7 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, d3 * (double)(XI_GLOBAL(float, 0x10329d38u))) - d4);
+    d5 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, d4 - xi_fr(pnx_fcw, d3 * ((double)g_10329d38))) + ((double)g_1032961c)));
+    d6 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, d2 - xi_fr(pnx_fcw, d3 + d3)) + ((double)arg_0x18)));
+    d7 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, d3 * ((double)g_10329d38)) - d4);
     arg_0x18 = (float)((float)d7);
     d8 = xi_fr(pnx_fcw, d2 - d3);
-    d9 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d5 * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (0))) + xi_fr(pnx_fcw, d6 * (double)xi_ldf32(XI_PTR(unsigned char *, arg3) + (0)))) + xi_fr(pnx_fcw, (double)arg_0x18 * (double)xi_ldf32(XI_PTR(unsigned char *, arg4) + (0)))) + xi_fr(pnx_fcw, d8 * (double)xi_ldf32(XI_PTR(unsigned char *, arg5) + (0))));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (0), (float)((float)d9));
-    d10 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d8 * (double)xi_ldf32(XI_PTR(unsigned char *, arg5) + (4))) + xi_fr(pnx_fcw, (double)arg_0x18 * (double)xi_ldf32(XI_PTR(unsigned char *, arg4) + (4)))) + xi_fr(pnx_fcw, d6 * (double)xi_ldf32(XI_PTR(unsigned char *, arg3) + (4)))) + xi_fr(pnx_fcw, d5 * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (4))));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (4), (float)((float)d10));
-    d11 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d8 * (double)xi_ldf32(XI_PTR(unsigned char *, arg5) + (8))) + xi_fr(pnx_fcw, (double)arg_0x18 * (double)xi_ldf32(XI_PTR(unsigned char *, arg4) + (8)))) + xi_fr(pnx_fcw, d6 * (double)xi_ldf32(XI_PTR(unsigned char *, arg3) + (8)))) + xi_fr(pnx_fcw, d5 * (double)xi_ldf32(XI_PTR(unsigned char *, arg2) + (8))));
-    xi_stf32(XI_PTR(unsigned char *, arg1) + (8), (float)((float)d11));
-    *out_edx = arg3;
+    d9 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d5 * ((double)arg2->f_0)) + xi_fr(pnx_fcw, d6 * ((double)arg3->f_0))) + xi_fr(pnx_fcw, ((double)arg_0x18) * ((double)arg4->f_0))) + xi_fr(pnx_fcw, d8 * ((double)arg5->f_0)));
+    arg1->f_0 = (float)((float)d9);
+    d10 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d8 * ((double)arg5->f_4)) + xi_fr(pnx_fcw, ((double)arg_0x18) * ((double)arg4->f_4))) + xi_fr(pnx_fcw, d6 * ((double)arg3->f_4))) + xi_fr(pnx_fcw, d5 * ((double)arg2->f_4)));
+    arg1->f_4 = (float)((float)d10);
+    d11 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d8 * ((double)arg5->f_8)) + xi_fr(pnx_fcw, ((double)arg_0x18) * ((double)arg4->f_8))) + xi_fr(pnx_fcw, d6 * ((double)arg3->f_8))) + xi_fr(pnx_fcw, d5 * ((double)arg2->f_8)));
+    arg1->f_8 = (float)((float)d11);
+    *out_edx = (uintptr_t)arg3;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define c_D3DXVec3Hermite(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) c_D3DXVec3Hermite((struct o_1001e6d0_1 *)(uintptr_t)(a0), (struct o_1001e6d0_1 *)(uintptr_t)(a1), (struct o_1001e6d0_1 *)(uintptr_t)(a2), (struct o_1001e6d0_1 *)(uintptr_t)(a3), (struct o_1001e6d0_1 *)(uintptr_t)(a4), (a6), (a7), (a8), (a9), (uintptr_t *)(uintptr_t)(a10))

@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "KaListBox_DisableDrawCursor_10221cd0.h"
 
-void KaListBox_DisableDrawCursor(struct o_10221c30_0 *param_1)
+void KaListBox_DisableDrawCursor(struct o_10221cd0_0 *param_1)
 {
     if (param_1->f_8 != 0)
     {
@@ -13,4 +13,4 @@ void KaListBox_DisableDrawCursor(struct o_10221c30_0 *param_1)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define KaListBox_DisableDrawCursor(a0) KaListBox_DisableDrawCursor((struct o_10221c30_0 *)(uintptr_t)(a0))
+#define KaListBox_DisableDrawCursor(a0) KaListBox_DisableDrawCursor((struct o_10221cd0_0 *)(uintptr_t)(a0))

@@ -4,7 +4,7 @@
 
 void CTkEquip_IsEquipment_wrapper_shared_step_wrapper_shared_step_wrapper_c_inner_step(uint32_t param_1, uintptr_t param_2, uintptr_t *out_eax)
 {
-    if ((param_2 == 0) || ((*((uint8_t *)param_2)) != '\x01'))
+    if ((((uint8_t *)param_2) == 0) || ((*((uint8_t *)param_2)) != '\x01'))
     {
         param_2 = 0x0;
     }

@@ -1,17 +1,16 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10266e70.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10266e70 */
+#define XI_TYPED
 #include "CMediaEvent_ctor_10266e70.h"
 #include "CUnknown_ctor_102659d0.h"
 
-void CMediaEvent_ctor(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void CMediaEvent_ctor(struct o_1005e140_0 *param_1, uint32_t param_2, uintptr_t param_3, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    (CUnknown_ctor((*out_ecx), param_2, param_3, param_3, 0u, (*out_edx), &pnx_callee_eax), 0u);
-      xi_st32(XI_PTR(unsigned char *, param_1) + (16), (uint32_t)(0));
-      *out_eax = (uint32_t)(param_1); return;
-/* COW_LIFTED END */
+    uintptr_t pnx_callee_eax = 0u;
+    (CUnknown_ctor((struct o_102659d0_0 *)((struct o_100a4640_3 *)(*out_ecx)), param_2, param_3, param_3, 0u, (*out_edx), &pnx_callee_eax), 0u);
+    param_1->f_10 = 0;
+    *out_eax = (uintptr_t)param_1;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CMediaEvent_ctor(a0, a1, a2, a3, a4, a5) CMediaEvent_ctor((struct o_1005e140_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a5))

@@ -1,19 +1,21 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10119e20.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10119e20 */
+#define XI_TYPED
 #include "CTkDrawCtrlCursol_SetResourceData_10119e20.h"
+
+/* not converted yet: CTkDrawCtrlCursol_ShapeInit */
+#ifdef XI_JUDGE32
 #include "CTkDrawCtrlCursol_ShapeInit_10119e70.h"
-
-void CTkDrawCtrlCursol_SetResourceData(uint32_t param_1, uint32_t param_2, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+#define CTkDrawCtrlCursol_ShapeInit(a0, a1) (CTkDrawCtrlCursol_ShapeInit)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00))
+#else
+extern void CTkDrawCtrlCursol_ShapeInit(uintptr_t, uintptr_t);
+#endif
+void CTkDrawCtrlCursol_SetResourceData(struct o_10119e20_0 *param_1, struct o_10119e20_1 *param_2, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-*out_eax = param_2;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    xi_st32(XI_PTR(unsigned char *, param_1) + (20), (uint32_t)(param_2));
-      (CTkDrawCtrlCursol_ShapeInit(XI_CAST(unsigned char *, param_1), 0u, (pnx_esp - 0x4u)), 0u);
-      return;
-/* COW_LIFTED END */
+    *out_eax = (uintptr_t)param_2;
+    param_1->f_14 = (struct o_n5356 *)param_2;
+    (CTkDrawCtrlCursol_ShapeInit((uintptr_t)param_1, 0u), 0u);
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkDrawCtrlCursol_SetResourceData(a0, a1, a2, a3, a4) CTkDrawCtrlCursol_SetResourceData((struct o_10119e20_0 *)(uintptr_t)(a0), (struct o_10119e20_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

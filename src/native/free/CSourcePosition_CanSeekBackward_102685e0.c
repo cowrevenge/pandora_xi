@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CSourcePosition_CanSeekBackward_102685e0.h"
 
-void CSourcePosition_CanSeekBackward(uint32_t param_1, uint32_t *param_2, uint32_t *out_eax)
+void CSourcePosition_CanSeekBackward(uint32_t param_1, uint32_t *param_2, uintptr_t *out_eax)
 {
     if (param_2 == 0)
     {
@@ -15,4 +15,4 @@ void CSourcePosition_CanSeekBackward(uint32_t param_1, uint32_t *param_2, uint32
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CSourcePosition_CanSeekBackward(a0, a1, a2) CSourcePosition_CanSeekBackward((a0), (uint32_t *)(uintptr_t)(a1), (a2))
+#define CSourcePosition_CanSeekBackward(a0, a1, a2) CSourcePosition_CanSeekBackward((a0), (uint32_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

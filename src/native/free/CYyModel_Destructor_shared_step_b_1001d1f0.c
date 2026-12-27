@@ -1,72 +1,69 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1001d1f0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1001d1f0 */
+#define XI_TYPED
 #include "CYyModel_Destructor_shared_step_b_1001d1f0.h"
 
-void CYyModel_Destructor_shared_step_b(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+void CYyModel_Destructor_shared_step_b(struct o_1001d1f0_0 *self, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
-    uint32_t t9;
-    t1 = xi_ld32(self + (8));
-    xi_st32(self + (0), (uint32_t)(0x1032a340u));
-    if (t1 == 0u)
+    struct o_100030c0_v5 **eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    struct o_100030c0_v5 **t1;
+    struct o_100030c0_v5 *t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    struct o_100030c0_v5 *t5;
+    uintptr_t t6;
+    uintptr_t t7;
+    struct o_100030c0_v5 *t8;
+    uintptr_t t9;
+    t1 = self->f_8;
+    self->f_0 = (uintptr_t)c_1032a340;
+    if (t1 == 0)
     {
-    ecx = (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self));
+        ecx = (uintptr_t)self;
         edx = in_edx;
     }
     else
     {
         eax = t1;
         *out_edx = in_edx;
-        t2 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t2) + (8))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t2), (uint32_t)(uintptr_t)(eax));
+        t2 = *eax;
+        XI_CALL((uintptr_t)t2->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t2, (uintptr_t)eax);
         t3 = (*out_ecx);
         t4 = (*out_edx);
-        xi_st32(self + (8), (uint32_t)(0u));
+        self->f_8 = 0;
         ecx = t3;
         edx = t4;
     }
-    if (xi_ld32(self + (12)) != 0u)
+    if (self->f_c != 0)
     {
-        eax = xi_ld32(self + (12));
-        *out_edx = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
-        t5 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
-        pnx_esp = pnx_sp0_src - 0x8u;
-        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t5) + (8))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(eax));
+        eax = self->f_c;
+        *out_edx = (uintptr_t)(*eax);
+        t5 = *eax;
+        XI_CALL((uintptr_t)t5->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)eax);
         t6 = (*out_ecx);
         t7 = (*out_edx);
-        xi_st32(self + (12), (uint32_t)(0u));
+        self->f_c = 0;
         ecx = t6;
         edx = t7;
     }
-    if (xi_ld32(self + (16)) != 0u)
+    if (self->f_10 != 0)
     {
-        eax = xi_ld32(self + (16));
-        t8 = xi_ld32(XI_PTR(unsigned char *, eax) + (0));
-        pnx_esp = pnx_sp0_src - 0x8u;
-        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t8) + (8))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(t8), (uint32_t)(uintptr_t)(eax));
+        eax = self->f_10;
+        t8 = *eax;
+        XI_CALL((uintptr_t)t8->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t8, (uintptr_t)eax);
         t9 = (*out_ecx);
-        xi_st32(self + (16), (uint32_t)(0u));
+        self->f_10 = 0;
         ecx = t9;
     }
-    if (xi_ld32(self + (20)) != 0u)
+    if (self->f_14 != 0)
     {
-        eax = xi_ld32(self + (20));
-        pnx_esp = pnx_sp0_src - 0x8u;
-        pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(XI_PTR(unsigned char *, eax) + (0))) + (8))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(eax));
-        xi_st32(self + (20), (uint32_t)(0u));
+        eax = self->f_14;
+        XI_CALL((uintptr_t)(*eax)->f_8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)ecx, (uintptr_t)eax);
+        self->f_14 = 0;
     }
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CYyModel_Destructor_shared_step_b(a0, a1, a2, a3, a4) CYyModel_Destructor_shared_step_b((struct o_1001d1f0_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

@@ -1,29 +1,15 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10010100.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10010100 */
+#define XI_TYPED
 #include "CAppClassFactory_global_state_small_10010100.h"
 
-uint32_t CAppClassFactory_global_state_small(unsigned char *self, uint32_t eax, uint32_t esi, uint32_t saved_esi, uint32_t pnx_sp0_src, uint32_t *out_esi)
+uintptr_t CAppClassFactory_global_state_small(struct o_10010100_0 *self, uint32_t eax, uint32_t esi, uint32_t saved_esi, uintptr_t *out_esi)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-xi_st32(self + (0), (uint32_t)(0u));
-
-    /*
-     * Original stack at the call:
-     *   push esi          -> esp = (uint32_t)(pnx_sp0_src + (uint32_t)(-4))
-     *   push eax          -> esp = (uint32_t)(pnx_sp0_src + (uint32_t)(-8))
-     *   call [import]     -> callee sees ret addr at (uint32_t)(pnx_sp0_src + (uint32_t)(-12)), arg at (uint32_t)(pnx_sp0_src + (uint32_t)(-8))
-     *
-     * The helper pushes the argument and return address from the current esp.
-     * Leave one slot below (uint32_t)(pnx_sp0_src + (uint32_t)(0)) so the argument lands at the same address as
-     * the original push eax.
-     */
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x4u);
-    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(XI_GLOBAL(uint32_t, 0x10329184u)), 0x10u, 0u, 0u, 0u, 1u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self + 4u)));
-
-    /* Restore the callee-saved register exactly as the original push/pop esi does. */
+    self->f_0 = 0u;
+    XI_CALL((uintptr_t)g_10329184, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)(&self->p_4));
     *out_esi = saved_esi;
-
-    return (uint32_t)(uintptr_t)(self);
+    return (uintptr_t)self;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CAppClassFactory_global_state_small(a0, a1, a2, a3, a4, a5) ((uint32_t)(uintptr_t)CAppClassFactory_global_state_small((struct o_10010100_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (uintptr_t *)(uintptr_t)(a5)))

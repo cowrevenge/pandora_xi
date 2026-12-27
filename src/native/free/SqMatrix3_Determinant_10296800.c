@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "SqMatrix3_Determinant_10296800.h"
 
-uint32_t SqMatrix3_Determinant(struct o_10296800_0 *arg1, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uint32_t SqMatrix3_Determinant(struct o_1027a9f0_0 *arg1, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     double d1;
     double d2;
@@ -14,4 +14,4 @@ uint32_t SqMatrix3_Determinant(struct o_10296800_0 *arg1, double *pnx_st, unsign
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqMatrix3_Determinant(a0, a1, a2, a3) SqMatrix3_Determinant((struct o_10296800_0 *)(uintptr_t)(a0), (a1), (a2), (a3))
+#define SqMatrix3_Determinant(a0, a1, a2, a3) SqMatrix3_Determinant((struct o_1027a9f0_0 *)(uintptr_t)(a0), (a1), (a2), (a3))

@@ -1,28 +1,32 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10158550.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10158550 */
+#define XI_TYPED
 #include "CTkInputCtrl_CheckValidTarget_10158550.h"
 #include "CKaTarget_GetTargetCharID_101597f0.h"
 #include "CKaTarget_fn_10159e10_10159e10.h"
 
-void CTkInputCtrl_CheckValidTarget(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void CTkInputCtrl_CheckValidTarget(struct o_10049560_v1 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-*out_esi = (*out_ecx);
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
+    *out_esi = (uint32_t)(*out_ecx);
     char cVar1;
-    uint32_t uVar2;
-    if (param_1 != 0) {
-        uVar2 = CKaTarget_GetTargetCharID(XI_CAST(unsigned char *, param_1), out_edx);
-        if (uVar2 != 0) {
-          if ((int8_t)xi_ld8(XI_PTR(unsigned char *, param_1) + (33)) == '\x01') {
-            *out_eax = (uint32_t)(uVar2); return;
-          }
-          cVar1 = CKaTarget_fn_10159e10(uVar2, (*out_eax));
-          *out_eax = (uint32_t)(-(uint32_t)(cVar1 != '\0') & uVar2); return;
+    uintptr_t uVar2;
+    if (param_1 != 0)
+    {
+        uVar2 = CKaTarget_GetTargetCharID((uintptr_t)param_1, out_edx);
+        if (uVar2 != 0)
+        {
+            if (((int8_t)param_1->f_21) == '\x01')
+            {
+                *out_eax = uVar2;
+                return;
+            }
+            cVar1 = CKaTarget_fn_10159e10((struct o_10159e10_0 *)uVar2, (uint32_t)(*out_eax));
+            *out_eax = (uint32_t)((-((uint32_t)(cVar1 != '\0'))) & (uint32_t)uVar2);
+            return;
         }
-      }
-      *out_eax = (uint32_t)(0); return;
-/* COW_LIFTED END */
+    }
+    *out_eax = 0;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkInputCtrl_CheckValidTarget(a0, a1, a2, a3, a4) CTkInputCtrl_CheckValidTarget((struct o_10049560_v1 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

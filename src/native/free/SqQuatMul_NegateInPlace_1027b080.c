@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "SqQuatMul_NegateInPlace_1027b080.h"
 
-void SqQuatMul_NegateInPlace(struct o_1027b080_0 *arg1)
+void SqQuatMul_NegateInPlace(struct o_1001e6d0_1 *arg1)
 {
     double d1;
     double d2;
@@ -17,4 +17,4 @@ void SqQuatMul_NegateInPlace(struct o_1027b080_0 *arg1)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqQuatMul_NegateInPlace(a0) SqQuatMul_NegateInPlace((struct o_1027b080_0 *)(uintptr_t)(a0))
+#define SqQuatMul_NegateInPlace(a0) SqQuatMul_NegateInPlace((struct o_1001e6d0_1 *)(uintptr_t)(a0))

@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "SqMatrixConnect_Set_1027eb70.h"
 
-void SqMatrixConnect_Set(struct o_1027eb70_0 *param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5, uint32_t param_6, uint32_t param_7, uint32_t param_8, uint32_t param_9, uint32_t param_10, uint32_t param_11, uint32_t param_12, uint32_t param_13, uint32_t param_14, uint32_t param_15, uint32_t param_16, uint32_t param_17, struct o_1027eb70_0 **out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void SqMatrixConnect_Set(struct o_100279b0_0 *param_1, uint32_t param_2, uint32_t param_3, uint32_t param_4, uint32_t param_5, uint32_t param_6, uint32_t param_7, uint32_t param_8, uint32_t param_9, uint32_t param_10, uint32_t param_11, uint32_t param_12, uint32_t param_13, uint32_t param_14, uint32_t param_15, uint32_t param_16, uint32_t param_17, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    *out_eax = param_1;
+    *out_eax = (uintptr_t)param_1;
     *out_ecx = param_3;
     *out_edx = param_4;
     param_1->f_4 = param_3;
@@ -27,4 +27,4 @@ void SqMatrixConnect_Set(struct o_1027eb70_0 *param_1, uint32_t param_2, uint32_
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SqMatrixConnect_Set(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19) SqMatrixConnect_Set((struct o_1027eb70_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (a5), (a6), (a7), (a8), (a9), (a10), (a11), (a12), (a13), (a14), (a15), (a16), (struct o_1027eb70_0 **)(uintptr_t)(a17), (a18), (a19))
+#define SqMatrixConnect_Set(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16, a17, a18, a19) SqMatrixConnect_Set((struct o_100279b0_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (a5), (a6), (a7), (a8), (a9), (a10), (a11), (a12), (a13), (a14), (a15), (a16), (uintptr_t *)(uintptr_t)(a17), (uintptr_t *)(uintptr_t)(a18), (uintptr_t *)(uintptr_t)(a19))

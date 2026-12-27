@@ -1,16 +1,23 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10226520.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10226520 */
+#define XI_TYPED
 #include "menu_abisortw_DrawStr_shared_step_wrapper_10226520.h"
-#include "menu_abisortw_DrawStr_shared_step_10226e50.h"
 
-void menu_abisortw_DrawStr_shared_step_wrapper(uint32_t param_1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+/* not converted yet: menu_abisortw_DrawStr_shared_step */
+#ifdef XI_JUDGE32
+#include "menu_abisortw_DrawStr_shared_step_10226e50.h"
+#define menu_abisortw_DrawStr_shared_step(a0, a1, a2, a3, a5, a6, a7, a8, a9, a10) ((uintptr_t)(uint32_t)(menu_abisortw_DrawStr_shared_step)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t)(uintptr_t)(a5), (a6), (a7), (a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10)))
+#else
+extern uintptr_t menu_abisortw_DrawStr_shared_step(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, double *, unsigned *, uint32_t, uintptr_t *, uintptr_t *);
+#endif
+void menu_abisortw_DrawStr_shared_step_wrapper(uintptr_t param_1, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
     double pnx_callee_st = 0.0;
-    unsigned pnx_callee_top = 0u;
-*out_eax = param_1;
-*out_eax = menu_abisortw_DrawStr_shared_step(XI_CAST(unsigned char *, 275148868u), (*out_eax), 0u, 0u, (pnx_esp - 0x10u), 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, out_edx);
-return;
-/* COW_LIFTED END */
+    uint32_t pnx_callee_top = 0u;
+    *out_eax = param_1;
+    *out_eax = ((uint32_t)menu_abisortw_DrawStr_shared_step((uintptr_t)(&g_10667044), (*out_eax), 0u, 0u, 0u, &pnx_callee_st, &pnx_callee_top, 0u, &pnx_callee_ecx, out_edx));
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define menu_abisortw_DrawStr_shared_step_wrapper(a0, a1, a2, a3) menu_abisortw_DrawStr_shared_step_wrapper((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

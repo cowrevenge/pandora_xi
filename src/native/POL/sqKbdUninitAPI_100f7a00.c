@@ -1,16 +1,20 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100f7a00.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100f7a00 */
+#define XI_TYPED
 #include "sqKbdUninitAPI_100f7a00.h"
+
+/* not converted yet: NetCellFont_InitEntry */
+#ifdef XI_JUDGE32
 #include "NetCellFont_InitEntry_100f1340.h"
-
-void sqKbdUninitAPI(uint32_t *out_ecx, uint32_t *out_edx)
+#define NetCellFont_InitEntry(a0, a1, a2, a3, a4) (NetCellFont_InitEntry)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4))
+#else
+extern void NetCellFont_InitEntry(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
+#endif
+void sqKbdUninitAPI(uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    (NetCellFont_InitEntry(xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104df90cu))) + (48)), (XI_GLOBAL(uint32_t, 0x104df90cu)), 0, 0x100f79c0u, &pnx_callee_eax), 0u);
-      return;
-/* COW_LIFTED END */
+    uintptr_t pnx_callee_eax = 0u;
+    (NetCellFont_InitEntry(((struct o_100f78c0_v7 *)g_104df90c)->f_30, g_104df90c, 0, (uintptr_t)c_100f79c0, &pnx_callee_eax), 0u);
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define sqKbdUninitAPI(a0, a1) sqKbdUninitAPI((uintptr_t *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

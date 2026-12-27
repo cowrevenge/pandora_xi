@@ -1,21 +1,21 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10216a30.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10216a30 */
+#define XI_TYPED
 #include "CTkTitle_ClearTitleString_wrapper_10216a30.h"
 #include "CTkTitle_ClearTitleString_10150d40.h"
 
-void CTkTitle_ClearTitleString_wrapper(unsigned char *self, uint32_t pnx_sp0_src, uint32_t *out_ecx)
+void CTkTitle_ClearTitleString_wrapper(struct o_10216a30_0 *self, uintptr_t *out_ecx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
-xi_st16(self + (48), (uint16_t)(0xFFFFu));
-
-    uint32_t ecx = (XI_GLOBAL(uint32_t, 0x1057847Cu));
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edx = 0u;
+    self->f_30 = (uint16_t)0xFFFFu;
+    uintptr_t ecx = g_1057847c;
     *out_ecx = ecx;
-
-    if (ecx != 0u)
+    if (ecx != 0)
     {
-        (CTkTitle_ClearTitleString(2u, 2u, (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
+        (CTkTitle_ClearTitleString(2u, 2u, &pnx_callee_eax, &pnx_callee_ecx, &pnx_callee_edx), pnx_callee_eax);
     }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CTkTitle_ClearTitleString_wrapper(a0, a1, a2) CTkTitle_ClearTitleString_wrapper((struct o_10216a30_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a2))

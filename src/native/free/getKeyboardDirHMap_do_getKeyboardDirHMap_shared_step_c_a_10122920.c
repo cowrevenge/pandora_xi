@@ -1,24 +1,45 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10122920.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10122920 */
+#define XI_TYPED
 #include "getKeyboardDirHMap_do_getKeyboardDirHMap_shared_step_c_a_10122920.h"
-#include "getKeyboardDirHMap_do_getKeyboardDirHMap_shared_step_c_a_shared_step_10121f90.h"
-#include "getKeyboardDirHMap_shared_step_b_10121530.h"
-#include "getKeyboardDirHMap_shared_step_c_10121200.h"
 
-void getKeyboardDirHMap_do_getKeyboardDirHMap_shared_step_c_a(uint32_t param_1, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: getKeyboardDirHMap_shared_step_c */
+#ifdef XI_JUDGE32
+#include "getKeyboardDirHMap_shared_step_c_10121200.h"
+#define getKeyboardDirHMap_shared_step_c(a0, a1) (getKeyboardDirHMap_shared_step_c)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1))
+#else
+extern void getKeyboardDirHMap_shared_step_c(uintptr_t, uintptr_t *);
+#endif
+/* not converted yet: getKeyboardDirHMap_shared_step_b */
+#ifdef XI_JUDGE32
+#include "getKeyboardDirHMap_shared_step_b_10121530.h"
+#define getKeyboardDirHMap_shared_step_b(a0, a1) (getKeyboardDirHMap_shared_step_b)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1))
+#else
+extern void getKeyboardDirHMap_shared_step_b(uintptr_t, uintptr_t *);
+#endif
+/* not converted yet: getKeyboardDirHMap_do_getKeyboardDirHMap_shared_step_c_a_shared_step */
+#ifdef XI_JUDGE32
+#include "getKeyboardDirHMap_do_getKeyboardDirHMap_shared_step_c_a_shared_step_10121f90.h"
+#define getKeyboardDirHMap_do_getKeyboardDirHMap_shared_step_c_a_shared_step(a0, a1) (getKeyboardDirHMap_do_getKeyboardDirHMap_shared_step_c_a_shared_step)((uint32_t)(uintptr_t)(a0), (uint32_t *)(uintptr_t)(a1))
+#else
+extern void getKeyboardDirHMap_do_getKeyboardDirHMap_shared_step_c_a_shared_step(uintptr_t, uintptr_t *);
+#endif
+void getKeyboardDirHMap_do_getKeyboardDirHMap_shared_step_c_a(uint32_t param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
     char cVar1;
-    cVar1 = (getKeyboardDirHMap_shared_step_c(4u, out_eax), (*out_eax));
-      if (cVar1 == '\0') {
-        cVar1 = (getKeyboardDirHMap_shared_step_b(4u, out_eax), (*out_eax));
-        if (cVar1 == '\0') {
-          *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(0) & 0xffu)); return;
+    cVar1 = (getKeyboardDirHMap_shared_step_c(4u, out_eax), (uint32_t)(*out_eax));
+    if (cVar1 == '\0')
+    {
+        cVar1 = (getKeyboardDirHMap_shared_step_b(4u, out_eax), (uint32_t)(*out_eax));
+        if (cVar1 == '\0')
+        {
+            *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (0 & 0xffu));
+            return;
         }
-      }
-      cVar1 = (getKeyboardDirHMap_do_getKeyboardDirHMap_shared_step_c_a_shared_step(param_1, out_eax), (*out_eax));
-      *out_eax = (uint32_t)(((*out_eax) & 0xffffff00u) | ((uint32_t)(cVar1 != '\0') & 0xffu)); return;
-/* COW_LIFTED END */
+    }
+    cVar1 = (getKeyboardDirHMap_do_getKeyboardDirHMap_shared_step_c_a_shared_step(param_1, out_eax), (uint32_t)(*out_eax));
+    *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (((uint32_t)(cVar1 != '\0')) & 0xffu));
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define getKeyboardDirHMap_do_getKeyboardDirHMap_shared_step_c_a(a0, a1, a2, a3) getKeyboardDirHMap_do_getKeyboardDirHMap_shared_step_c_a((a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

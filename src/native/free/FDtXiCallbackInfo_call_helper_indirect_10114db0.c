@@ -1,20 +1,27 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10114db0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10114db0 */
+#define XI_TYPED
 #include "FDtXiCallbackInfo_call_helper_indirect_10114db0.h"
+
+/* not converted yet: GNString__copyData */
+#ifdef XI_JUDGE32
 #include "GNString__copyData_101092c0.h"
-
-uint32_t FDtXiCallbackInfo_call_helper_indirect(uint32_t arg4, uint32_t in_eax, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_edx)
+#define GNString__copyData(a0, a1, a2, a3, a4, a5, a7, a8, a9) ((uintptr_t)(uint32_t)(GNString__copyData)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
+#else
+extern uintptr_t GNString__copyData(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+uintptr_t FDtXiCallbackInfo_call_helper_indirect(uintptr_t arg4, uintptr_t in_eax, uintptr_t in_edx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-uint32_t t1;
-    uint32_t t2;
-
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t t1;
+    uintptr_t t2;
     *out_edx = in_edx;
-    t1 = GNString__copyData(XI_CAST(unsigned char *, arg4), 0x10357d7cu, 0u, in_eax, 0u, (*out_edx), (pnx_esp - 0x8u), &pnx_callee_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx));
+    t1 = GNString__copyData(arg4, (uintptr_t)(&g_10357d7c), 0u, in_eax, 0u, (*out_edx), &pnx_callee_eax, &pnx_callee_ecx, out_edx);
     t2 = (*out_edx);
     *out_edx = t2;
     return t1;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FDtXiCallbackInfo_call_helper_indirect(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)FDtXiCallbackInfo_call_helper_indirect((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a4)))

@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "FurnitureLocatedInfo_get_item_id_101cebd0.h"
 
-void FurnitureLocatedInfo_get_item_id(struct o_101cebd0_0 *param_1, uint32_t *out_eax)
+void FurnitureLocatedInfo_get_item_id(struct o_101cebd0_0 *param_1, uintptr_t *out_eax)
 {
     *out_eax = (uint32_t)param_1->f_f0->f_6;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define FurnitureLocatedInfo_get_item_id(a0, a1) FurnitureLocatedInfo_get_item_id((struct o_101cebd0_0 *)(uintptr_t)(a0), (a1))
+#define FurnitureLocatedInfo_get_item_id(a0, a1) FurnitureLocatedInfo_get_item_id((struct o_101cebd0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

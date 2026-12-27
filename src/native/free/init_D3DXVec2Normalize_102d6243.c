@@ -1,35 +1,26 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102d6243.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102d6243 */
+#define XI_TYPED
 #include "init_D3DXVec2Normalize_102d6243.h"
+
+/* not converted yet: D3DXCpuOptimizations */
+#ifdef XI_JUDGE32
 #include "D3DXCpuOptimizations_102e7670.h"
-
-uint32_t init_D3DXVec2Normalize(uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t *out_eax)
+#define D3DXCpuOptimizations(a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, a11, a12, a13, ...) ((uintptr_t)(uint32_t)(D3DXCpuOptimizations)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13)))
+#else
+extern uintptr_t D3DXCpuOptimizations(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
+#endif
+uintptr_t init_D3DXVec2Normalize(uint32_t arg_0x4, uint32_t arg_0x8, uintptr_t *out_eax)
 {
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-*out_eax = D3DXCpuOptimizations(1u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), 1u, (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
-
-    const uint32_t target = (XI_GLOBAL(uint32_t, 0x103cc4c8u));
-
-    /*
-     * The original ends with:
-     *     jmp dword ptr [0x103cc4c8]
-     *
-     * This is a tail call.  At the point of the jmp the stack is exactly as it
-     * was when this function was entered: [(uint32_t)(pnx_sp0_src + (uint32_t)(0))] is the caller's return address,
-     * and any arguments that the caller supplied to this wrapper are still at
-     * [(uint32_t)(pnx_sp0_src + (uint32_t)(4))], [(uint32_t)(pnx_sp0_src + (uint32_t)(8))], ...  The judge's observed final esp differs from esp by
-     * 12 bytes, so the tail target executes ret 8 (two dword arguments).
-     *
-     * Windows API imports are stdcall; call it with the two stack arguments and
-     * let the target's ret 8 be represented by rt_return(..., 8).
-     */
-    *out_eax = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(arg_0x4), (uint32_t)(uintptr_t)(arg_0x8));
-
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edx = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    *out_eax = ((uint32_t)D3DXCpuOptimizations(1u, 0u, 0u, 0u, 0u, 0u, 0u, 1u, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi, 1u));
+    uint32_t target = g_103cc4c8;
+    *out_eax = XI_CALL((uintptr_t)target, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)arg_0x4, (uintptr_t)arg_0x8);
     return (*out_eax);
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define init_D3DXVec2Normalize(a0, a1, a2, a3) ((uint32_t)(uintptr_t)init_D3DXVec2Normalize((a1), (a2), (uintptr_t *)(uintptr_t)(a3)))

@@ -1,40 +1,53 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100d9380.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100d9380 */
+#define XI_TYPED
 #include "ntGameInit_start_winsock_100d9380.h"
 #include "NT_SYS_BASE_dtor_100d9430.h"
-#include "call_WSAStartup_100d93e0.h"
 #include "ntGameInit_start_winsock_inner_step_100d9410.h"
 #include "ntGameInit_start_winsock_return_false_helper_100d9460.h"
 
-void ntGameInit_start_winsock(uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: call_WSAStartup */
+#ifdef XI_JUDGE32
+#include "call_WSAStartup_100d93e0.h"
+#define call_WSAStartup(a0, a2) ((uintptr_t)(uint32_t)(call_WSAStartup)((a0), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a2)))
+#else
+extern uintptr_t call_WSAStartup(uint32_t, uintptr_t *);
+#endif
+void ntGameInit_start_winsock(uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-*out_eax = (XI_GLOBAL(uint32_t, 0x1048fdfcu));
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
-    if ((XI_GLOBAL(uint32_t, 0x1048fdfcu)) == 0) {
-        iVar1 = call_WSAStartup(0u, 0u, out_eax);
-        if (iVar1 != 0) {
-          *out_eax = (uint32_t)(0xffffffff); return;
+    uintptr_t pnx_callee_ecx = 0u;
+    *out_eax = g_1048fdfc;
+    uint32_t iVar1;
+    if (g_1048fdfc == 0)
+    {
+        iVar1 = ((uint32_t)call_WSAStartup(0x0u, out_eax));
+        if (iVar1 != 0)
+        {
+            *out_eax = 0xffffffff;
+            return;
         }
-        iVar1 = (ntGameInit_start_winsock_inner_step(out_eax), (*out_eax));
-        if (iVar1 != 0) {
-          *out_eax = (uint32_t)(0xffffffff); return;
+        iVar1 = (ntGameInit_start_winsock_inner_step(out_eax), (uint32_t)(*out_eax));
+        if (iVar1 != 0)
+        {
+            *out_eax = 0xffffffff;
+            return;
         }
-        iVar1 = (NT_SYS_BASE_dtor(out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
-        if (iVar1 != 0) {
-          *out_eax = (uint32_t)(0xffffffff); return;
+        iVar1 = (NT_SYS_BASE_dtor(out_eax, &pnx_callee_ecx, out_edx), (uint32_t)(*out_eax));
+        if (iVar1 != 0)
+        {
+            *out_eax = 0xffffffff;
+            return;
         }
-        iVar1 = (ntGameInit_start_winsock_return_false_helper(out_eax), (*out_eax));
-        if (iVar1 != 0) {
-          *out_eax = (uint32_t)(0xffffffff); return;
+        iVar1 = (ntGameInit_start_winsock_return_false_helper(out_eax), (uint32_t)(*out_eax));
+        if (iVar1 != 0)
+        {
+            *out_eax = 0xffffffff;
+            return;
         }
-        XI_GLOBAL(uint32_t, 0x1048fdfcu) = (uint32_t)(1);
-;
-      }
-      *out_eax = (uint32_t)(0); return;
-/* COW_LIFTED END */
+        g_1048fdfc = 1;
+    }
+    *out_eax = 0;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define ntGameInit_start_winsock(a0, a1, a2) ntGameInit_start_winsock((uintptr_t *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

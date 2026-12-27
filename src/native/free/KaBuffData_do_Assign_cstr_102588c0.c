@@ -1,28 +1,31 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102588c0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102588c0 */
+#define XI_TYPED
 #include "KaBuffData_do_Assign_cstr_102588c0.h"
 #include "XiString_Assign_cstr_1018d430.h"
-#include "text_is_vowel_102589b0.h"
 
-void KaBuffData_do_Assign_cstr(unsigned char *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: text_is_vowel */
+#ifdef XI_JUDGE32
+#include "text_is_vowel_102589b0.h"
+#define text_is_vowel(a0, a1, a2, a4, a5) ((uintptr_t)(uint32_t)(text_is_vowel)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5)))
+#else
+extern uintptr_t text_is_vowel(uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *);
+#endif
+void KaBuffData_do_Assign_cstr(struct o_102588c0_0 *self, uint32_t arg1, struct o_1002d980_2 *arg2, uint32_t arg3, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
-    uint32_t edx;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    xi_st32(self + (4), (uint32_t)(arg1));
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t eax;
+    uintptr_t ecx;
+    uintptr_t edx;
+    uintptr_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
+    uintptr_t t4;
+    self->f_4 = arg1;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    (XiString_Assign_cstr((uint32_t)(uintptr_t)(self + 8u), 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)), pnx_callee_eax);
-    t1 = (*out_ecx);
+    (XiString_Assign_cstr((uintptr_t)(&self->p_8), 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, out_ecx, out_edx), pnx_callee_eax);
+    t1 = (uintptr_t)((struct o_10154d30_v27 *)(*out_ecx));
     t2 = (*out_edx);
-    if ((int32_t)arg3 >= 0)
+    if (((int32_t)arg3) >= 0)
     {
         eax = arg3;
         edx = t2;
@@ -32,13 +35,15 @@ pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
         ecx = t1;
         edx = t2;
         *out_edx = edx;
-        pnx_esp = pnx_sp0_src - 0x8u;
-        t3 = text_is_vowel(XI_CAST(unsigned char *, (*out_ecx)), arg2, (*out_edx), (pnx_esp - 0x8u), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
+        t3 = text_is_vowel((uintptr_t)((struct o_10154d30_v27 *)(*out_ecx)), (uintptr_t)arg2, (*out_edx), out_ecx, out_edx);
         t4 = (*out_edx);
         eax = t3;
         edx = t4;
     }
-    xi_st32(self + (20), (uint32_t)(eax));
+    self->f_14 = eax;
     *out_edx = edx;
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define KaBuffData_do_Assign_cstr(a0, a1, a2, a3, a4, a5, a6, a7) KaBuffData_do_Assign_cstr((struct o_102588c0_0 *)(uintptr_t)(a0), (a1), (struct o_1002d980_2 *)(uintptr_t)(a2), (a3), (uintptr_t)(uintptr_t)(a4), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))

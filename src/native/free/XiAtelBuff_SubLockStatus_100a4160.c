@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "XiAtelBuff_SubLockStatus_100a4160.h"
 
-void XiAtelBuff_SubLockStatus(struct o_100a4160_0 *self, uint32_t in_eax)
+void XiAtelBuff_SubLockStatus(struct o_100a4140_0 *self, uintptr_t in_eax)
 {
     uint32_t eax;
     uint32_t t1;
@@ -11,15 +11,15 @@ void XiAtelBuff_SubLockStatus(struct o_100a4160_0 *self, uint32_t in_eax)
     self->f_11e = (uint16_t)0x708u;
     if (((int16_t)t1) >= 0)
     {
-        eax = (in_eax & 0xffff0000u) | t1;
+        eax = ((uint32_t)in_eax & 0xffff0000u) | t1;
     }
     else
     {
-        eax = (in_eax & 0xffff0000u) | t1;
+        eax = ((uint32_t)in_eax & 0xffff0000u) | t1;
         self->f_11c = (uint16_t)0u;
     }
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiAtelBuff_SubLockStatus(a0, a1) XiAtelBuff_SubLockStatus((struct o_100a4160_0 *)(uintptr_t)(a0), (a1))
+#define XiAtelBuff_SubLockStatus(a0, a1) XiAtelBuff_SubLockStatus((struct o_100a4140_0 *)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1))

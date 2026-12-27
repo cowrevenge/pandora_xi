@@ -2,9 +2,9 @@
 #define XI_TYPED
 #include "YkWndSearchMenuMain_OnKeyDown_shared_step_f_10107ed0.h"
 
-void YkWndSearchMenuMain_OnKeyDown_shared_step_f(struct o_10107ed0_0 *param_1, uint32_t param_2, uint32_t *out_eax, struct o_10107ed0_0 **out_ecx)
+void YkWndSearchMenuMain_OnKeyDown_shared_step_f(struct o_10107ed0_0 *param_1, uint32_t param_2, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
-    *out_ecx = param_1;
+    *out_ecx = (uintptr_t)param_1;
     if ((param_1->f_0 & 0x800) == 0)
     {
         param_1->f_0 = (uint32_t)(param_1->f_0 | 0x800);
@@ -17,4 +17,4 @@ void YkWndSearchMenuMain_OnKeyDown_shared_step_f(struct o_10107ed0_0 *param_1, u
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndSearchMenuMain_OnKeyDown_shared_step_f(a0, a1, a2, a3) YkWndSearchMenuMain_OnKeyDown_shared_step_f((struct o_10107ed0_0 *)(uintptr_t)(a0), (a1), (a2), (struct o_10107ed0_0 **)(uintptr_t)(a3))
+#define YkWndSearchMenuMain_OnKeyDown_shared_step_f(a0, a1, a2, a3) YkWndSearchMenuMain_OnKeyDown_shared_step_f((struct o_10107ed0_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

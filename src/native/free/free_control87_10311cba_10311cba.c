@@ -1,31 +1,30 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10311cba.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10311cba */
+#define XI_TYPED
 #include "free_control87_10311cba_10311cba.h"
 
-uint32_t free_control87_10311cba(unsigned char *self, uint32_t arg1, uint32_t in_edx, uint32_t in_esi, uint32_t in_fcw, uint32_t pnx_sp0_src, uint32_t arg_0x8, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_fcw)
+uint32_t free_control87_10311cba(uintptr_t self, uintptr_t arg1, uint32_t in_edx, uintptr_t in_esi, uint32_t in_fcw, uintptr_t arg_0x8, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_fcw)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
+    uint32_t t1;
+    uintptr_t t2;
+    uintptr_t t3;
     uint32_t t4;
     uint32_t t5;
     uint32_t t6;
-    uint32_t t7;
-    t1 = (uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffff0000u) | (uint16_t)in_fcw);
-    *out_ecx = (uint32_t)(uintptr_t)(self);
+    uintptr_t t7;
+    t1 = (uint32_t)((uint32_t)(((uint32_t)self & 0xffff0000u) | ((uint16_t)in_fcw)));
+    *out_ecx = self;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (uint32_t)(uintptr_t)(pnx_gcall_at(pnx_esp, 0x10311d30u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t1), (uint32_t)(uintptr_t)(in_esi), (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(((uint32_t)(uintptr_t)(self) & 0xffff0000u) | (uint16_t)in_fcw))));
+    t2 = XI_CALL((uintptr_t)c_10311d30, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)t1, (uintptr_t)in_esi, (uintptr_t)((uint32_t)((uint32_t)((uint32_t)((uint32_t)(((uint32_t)self & 0xffff0000u) | ((uint16_t)in_fcw)))))));
     t3 = (*out_ecx);
-    t4 = (*out_edx);
-    t5 = (t2 & ~arg_0x8) | (arg1 & arg_0x8);
-    t6 = arg_0x8;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    t7 = pnx_gcall_at(pnx_esp, 0x10311dc2u, 0x0u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(t5), (uint32_t)(uintptr_t)(t1), (uint32_t)(uintptr_t)(in_esi));
-    arg_0x8 = (uint32_t)(t7);
+    t4 = (uint32_t)(*out_edx);
+    t5 = ((uint32_t)t2 & (~((uint32_t)arg_0x8))) | ((uint32_t)arg1 & ((uint32_t)arg_0x8));
+    t6 = (uint32_t)arg_0x8;
+    t7 = XI_CALL((uintptr_t)c_10311dc2, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)t5, (uintptr_t)t1, (uintptr_t)in_esi);
+    arg_0x8 = t7;
     *out_fcw = arg_0x8;
     return t5;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define free_control87_10311cba(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) free_control87_10311cba((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (a2), (uintptr_t)(uintptr_t)(a3), (a4), (uintptr_t)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))

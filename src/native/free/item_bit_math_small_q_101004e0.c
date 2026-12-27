@@ -1,28 +1,33 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101004e0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101004e0 */
+#define XI_TYPED
 #include "item_bit_math_small_q_101004e0.h"
-#include "item_bit_math_routine_a_101003e0.h"
 
-uint32_t item_bit_math_small_q(unsigned char *self, uint32_t arg1, uint32_t arg3, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: item_bit_math_routine_a */
+#ifdef XI_JUDGE32
+#include "item_bit_math_routine_a_101003e0.h"
+#define item_bit_math_routine_a(a0, a1, a2) (item_bit_math_routine_a)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2))
+#else
+extern void item_bit_math_routine_a(uintptr_t, uintptr_t, uintptr_t);
+#endif
+uintptr_t item_bit_math_small_q(void *self, struct o_1006b270_1 *arg1, uint32_t arg3, uint32_t in_edi, uint32_t in_edx, uint32_t in_esi, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t t1;
-    uint32_t t2;
+    uint32_t t1;
+    uintptr_t t2;
     uint32_t t3;
-    uint32_t t4;
+    uintptr_t t4;
     uint32_t t5;
-    *out_ecx = (uint32_t)(uintptr_t)(self);
+    *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = (item_bit_math_routine_a(arg1, 0x8eu, (uint16_t)arg3), 0u);
+    t1 = (item_bit_math_routine_a((uintptr_t)arg1, 0x8eu, (uint16_t)arg3), 0u);
     t2 = (*out_ecx);
-    t3 = (*out_edx);
+    t3 = (uint32_t)(*out_edx);
     *out_edx = t3;
-    pnx_esp = pnx_sp0_src - 0x8u;
-    t4 = pnx_gcall_at(pnx_esp, 0x101003e0u, 0x0u, 0u, 0u, 0u, 8u, (uint32_t)(uintptr_t)(arg1), 0xc3u, (uint32_t)(uintptr_t)((uint16_t)arg3), (uint32_t)(uintptr_t)(arg1), 0x8eu, (uint32_t)(uintptr_t)((uint16_t)arg3), (uint32_t)(uintptr_t)(in_edi), (uint32_t)(uintptr_t)(in_esi));
-    t5 = (*out_edx);
+    t4 = XI_CALL((uintptr_t)c_101003e0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 8u, (uintptr_t)arg1, (uintptr_t)0xc3u, (uintptr_t)((uint32_t)((uintptr_t)((uint16_t)arg3))), (uintptr_t)arg1, (uintptr_t)0x8eu, (uintptr_t)((uint32_t)((uintptr_t)((uint16_t)arg3))), (uintptr_t)in_edi, (uintptr_t)in_esi);
+    t5 = (uint32_t)(*out_edx);
     *out_edx = t5;
     return t4;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define item_bit_math_small_q(a0, a1, a2, a3, a4, a5, a6, a7, a8) ((uint32_t)(uintptr_t)item_bit_math_small_q((void *)(uintptr_t)(a0), (struct o_1006b270_1 *)(uintptr_t)(a1), (a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8)))

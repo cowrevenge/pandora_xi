@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void recv_0x119_abil_recast_inner_step(uint32_t param_1, struct o_10226510_1 *in_eax, struct o_10226fd0_0 **out_ecx, void *out_edx);
+void recv_0x119_abil_recast_inner_step(uintptr_t param_1, struct o_100141c0_0 *in_eax, uintptr_t *out_ecx, uintptr_t *out_edx);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define recv_0x119_abil_recast_inner_step(a0, a1, a2, a3) recv_0x119_abil_recast_inner_step((a0), (struct o_10226510_1 *)(uintptr_t)(a1), (struct o_10226fd0_0 **)(uintptr_t)(a2), (void *)(uintptr_t)(a3))
+#define recv_0x119_abil_recast_inner_step(a0, a1, a2, a3) recv_0x119_abil_recast_inner_step((uintptr_t)(uintptr_t)(a0), (struct o_100141c0_0 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))
 #endif

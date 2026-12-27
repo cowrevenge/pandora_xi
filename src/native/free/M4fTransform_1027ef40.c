@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "M4fTransform_1027ef40.h"
 
-void M4fTransform(struct o_1027ef40_0 *arg1, struct o_1027ef40_1 *arg2, struct o_1027ef40_2 *arg3, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+void M4fTransform(struct o_1001e6d0_1 *arg1, struct o_1027ef40_1 *arg2, struct o_1001e6d0_1 *arg3, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     double d1;
     double d2;
@@ -17,4 +17,4 @@ void M4fTransform(struct o_1027ef40_0 *arg1, struct o_1027ef40_1 *arg2, struct o
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define M4fTransform(a0, a1, a2, a3, a4, a5) M4fTransform((struct o_1027ef40_0 *)(uintptr_t)(a0), (struct o_1027ef40_1 *)(uintptr_t)(a1), (struct o_1027ef40_2 *)(uintptr_t)(a2), (a3), (a4), (a5))
+#define M4fTransform(a0, a1, a2, a3, a4, a5) M4fTransform((struct o_1001e6d0_1 *)(uintptr_t)(a0), (struct o_1027ef40_1 *)(uintptr_t)(a1), (struct o_1001e6d0_1 *)(uintptr_t)(a2), (a3), (a4), (a5))

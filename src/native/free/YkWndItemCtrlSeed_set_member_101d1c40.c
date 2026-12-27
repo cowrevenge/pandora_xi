@@ -2,11 +2,11 @@
 #define XI_TYPED
 #include "YkWndItemCtrlSeed_set_member_101d1c40.h"
 
-void YkWndItemCtrlSeed_set_member(struct o_101d1c40_0 *param_1, uint32_t param_2)
+void YkWndItemCtrlSeed_set_member(struct o_10019030_0 *param_1, uint32_t param_2)
 {
     param_1->f_4 = param_2;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define YkWndItemCtrlSeed_set_member(a0, a1) YkWndItemCtrlSeed_set_member((struct o_101d1c40_0 *)(uintptr_t)(a0), (a1))
+#define YkWndItemCtrlSeed_set_member(a0, a1) YkWndItemCtrlSeed_set_member((struct o_10019030_0 *)(uintptr_t)(a0), (a1))

@@ -1,32 +1,30 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102633f0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102633f0 */
+#define XI_TYPED
 #include "CBaseInputPin_NonDelegatingQueryInterface_102633f0.h"
 #include "CBasePin_NonDelegatingQueryInterface_102625c0.h"
 #include "GetInterface_10265b00.h"
 
-void CBaseInputPin_NonDelegatingQueryInterface(uint32_t arg1, uint32_t arg3, uint32_t in_df, uint32_t in_eax, uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc, uint32_t *out_ecx, uint32_t *out_edx)
+void CBaseInputPin_NonDelegatingQueryInterface(uint32_t arg1, uintptr_t *arg3, uint32_t in_df, uint32_t in_eax, struct o_10019030_0 **arg_0x4, uintptr_t *arg_0x8, uintptr_t *arg_0xc, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-unsigned af;
-    unsigned cf;
-    uint32_t eax;
+    uintptr_t pnx_callee_eax = 0u;
+    uint32_t af;
+    uint32_t cf;
+    uintptr_t *eax;
     uint32_t ecx;
-    uint32_t edi;
-    uint32_t esi;
-    unsigned of;
-    unsigned pf;
-    unsigned sf;
-    uint32_t t1;
+    uintptr_t edi;
+    uintptr_t esi;
+    uint32_t of;
+    uint32_t pf;
+    uint32_t sf;
+    uintptr_t *t1;
     uint32_t t2;
     uint32_t t3;
     uint32_t t4;
     uint32_t t5;
-    unsigned zf;
+    uint32_t zf;
     t1 = arg_0x8;
-    esi = t1;
-    edi = 0x1033e898u;
+    esi = (uintptr_t)t1;
+    edi = (uintptr_t)(&g_1033e898);
     ecx = 4u;
     cf = 0u;
     pf = PARITY(0u);
@@ -34,27 +32,51 @@ unsigned af;
     zf = 1u;
     sf = 0u;
     of = 0u;
-    while (ecx) { { uint32_t a = xi_ld32(XI_PTR(unsigned char *, esi) + (0)), b = xi_ld32(XI_PTR(unsigned char *, edi) + (0)), r = (uint32_t)(a - b); cf = a < b; of = ((a ^ b) & (a ^ r)) >> 31 & 1u; af = ((a ^ b ^ r) >> 4) & 1u; zf = r == 0; sf = (r >> 31) & 1u; pf = PARITY(r); } esi += (in_df ? (uint32_t)-4 : 4u); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; if (!zf) break; }
+    while (ecx)
+    {
+        {
+            uintptr_t a = *((uintptr_t *)esi);
+            uint32_t b = *((uint32_t *)edi);
+            uint32_t r = (uint32_t)((uint32_t)a - b);
+            cf = (uint32_t)a < b;
+            of = ((((uint32_t)a ^ b) & ((uint32_t)a ^ r)) >> 31) & 1u;
+            af = ((((uint32_t)a ^ b) ^ r) >> 4) & 1u;
+            zf = r == 0;
+            sf = (r >> 31) & 1u;
+            pf = PARITY(r);
+        }
+        esi = (uint32_t)esi + (in_df ? (-4) : 4u);
+        edi = (uint32_t)edi + (in_df ? (-4) : 4u);
+        ecx--;
+        if (!zf)
+        {
+            break;
+        }
+    }
     if (!zf)
     {
         eax = t1;
         goto L_10263435;
     }
-    if (arg1 == 0u) goto L_10263425;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = GetInterface(arg1 + 0x98u, arg3, (pnx_esp - 0xcu));
-    t3 = (*out_edx);
+    if (arg1 == 0u)
+    {
+        goto L_10263425;
+    }
+    t2 = GetInterface(arg1 + 0x98u, arg3);
+    t3 = (uint32_t)(*out_edx);
     *out_edx = t3;
     return;
-L_10263425: ;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t4 = GetInterface(0u, arg3, (pnx_esp - 0xcu));
-    t5 = (*out_edx);
+L_10263425:;
+    t4 = GetInterface(0u, arg3);
+    t5 = (uint32_t)(*out_edx);
     *out_edx = t5;
     return;
-L_10263435: ;
-    arg_0x8 = (uint32_t)(eax);
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
+L_10263435:;
+    arg_0x8 = eax;
     *out_edx = 0u;
-    CBasePin_NonDelegatingQueryInterface(arg_0x4, arg_0xc, in_df, pnx_esp, arg_0x4, arg_0x8, arg_0xc, &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx)); return;
+    CBasePin_NonDelegatingQueryInterface((uintptr_t)arg_0x4, arg_0xc, in_df, arg_0x4, arg_0x8, arg_0xc, &pnx_callee_eax, out_ecx, out_edx);
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CBaseInputPin_NonDelegatingQueryInterface(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) CBaseInputPin_NonDelegatingQueryInterface((a0), (uintptr_t *)(uintptr_t)(a1), (a2), (a3), (struct o_10019030_0 **)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))

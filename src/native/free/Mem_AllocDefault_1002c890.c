@@ -1,20 +1,26 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1002c890.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1002c890 */
+#define XI_TYPED
 #include "Mem_AllocDefault_1002c890.h"
-#include "Mem_AllocFromArea_10028fd0.h"
 
-uint32_t Mem_AllocDefault(uint32_t arg1, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: Mem_AllocFromArea */
+#ifdef XI_JUDGE32
+#include "Mem_AllocFromArea_10028fd0.h"
+#define Mem_AllocFromArea(a0, a1, a2, a3, a4, a5, a7, a8, a9) ((uintptr_t)(uint32_t)(Mem_AllocFromArea)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
+#else
+extern uintptr_t Mem_AllocFromArea(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+uintptr_t Mem_AllocDefault(uintptr_t arg1, uintptr_t in_edx, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t t1;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t t1;
     uint32_t t2;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = Mem_AllocFromArea(XI_CAST(unsigned char *, (*out_ecx)), arg1, 4u, 0u, 0u, 0u, (pnx_esp - 0xcu), &pnx_callee_eax, (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
-    t2 = (*out_edx);
+    t1 = ((uint32_t)Mem_AllocFromArea((*out_ecx), arg1, 4u, 0u, 0u, 0u, &pnx_callee_eax, out_ecx, out_edx));
+    t2 = (uint32_t)(*out_edx);
     *out_edx = t2;
     return t1;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define Mem_AllocDefault(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)Mem_AllocDefault((uintptr_t)(uintptr_t)(a0), (uintptr_t)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))

@@ -10,52 +10,51 @@
 Writes OUT/src/native, OUT/types/objects64.h, OUT/types/globals64.c, OUT/notes/typed64.json, OUT/notes/type64_left.tsv.
 Needs pycparser and clang with 32 and 64-bit Windows headers. Not run on the farm machine; its output comes as a drop.
 """
-import sys,collections,re,time,os
+import sys,collections,re,time,os,json
 import conv as C; from conv import *; import gen as Gn
 _oi=C.Obj.__init__
-def oi(s): _oi(s); Gn.OBJS.append(s)
+def oi(s): _oi(s); C.ALLO.append(s)
+Gn.OBJS=C.ALLO
 C.Obj.__init__=oi
 ROOT=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); OUT=os.path.abspath(sys.argv[1])
-r=T.scan(); st=T.store(); S={'raw_offset','fixed_global','image_address','number_as_address','pointer_in_u32','address_as_number','guest_stack'}
+r=T.scan(); st=T.store(); S={'raw_offset','fixed_global','image_address','number_as_address','pointer_in_u32','address_as_number','guest_stack','guest_call'}
+C.ENTRY.update(int(e,16) for e in json.load(open(ROOT+'/notes/native_registry.json')))
+C.ENTRY.update(int(e,16) for e in r['units'])
 es=[e for e,w in r['units'].items() if set(w)<=S]
-C.SEEDS.extend(r['pointers']); bad=load(es,r['paths'],ROOT); live,no,n=analyse(es)
-print('live',len(live),'rounds',n); print(collections.Counter(re.sub(r'^call .*','call out of set',v) for v in no.values()).most_common(22))
+C.SEEDS.extend(r['pointers']); bad=load(es,r['paths'],ROOT)
+TB_=json.load(open(os.path.dirname(os.path.abspath(__file__))+'/tables.json')); C.ENTRY.update(int(a,16) for a in TB_.pop('code'))
+C.VT.update((int(a,16),t) for a,t in TB_.items())
+for e in es:                                                     # a method's object is at least what the method sees of it
+    if e in UN:
+        for pn,ty in UN[e].params:
+            m=re.match(r'^struct (\w+) ?\*$',ty)
+            if m and not pn.startswith(('pnx_','out_')): C.CLSP.append((m.group(1),e,pn))
 BAN={}
-def extents():
-    """image address -> bytes the variable there is known to cover"""
-    x={}
-    for a in list(C.IMGO):
-        o=fo(C.IMGO[a])
-        if len(o.imgs)>1: pass
-        m=max([off+w for off,w in o.cells]+[off+st for off,st in o.idx]+[0])
-        x[a]=m
-    return x
 def write_all():
-  global live,no,out,why
-  for turn in range(8):
-      Gn.HINT.clear(); Gn.LAY.clear(); Gn.ALI.clear(); Gn.hints(live); why={}; live=set(live)-set(BAN)
-      while 1:
-          out={}; Gn.STR.clear(); Gn.GL.clear(); drop={}
-          for e in sorted(live):
-              try:
-                  g=Gn.Gen(UN[e]); b=g.body(); sg=Gn.sig(UN[e])
-                  x=[c for c in g.calls if c not in live]
-                  if x: raise No('callee not converted: '+no.get(x[0],why.get(x[0],'?')))
-                  out[e]=(sg[0],b,Gn.door(UN[e]),sorted(g.calls))
-              except No as x: drop[e]=str(x)
-              except (KeyError,AttributeError,TypeError,IndexError) as x: drop[e]='bug %s %s'%(type(x).__name__,str(x)[:40])
-          why.update(drop); live-=set(drop)
-          if not drop: break
-      # one byte of the game's memory belongs to one variable: an address inside another variable becomes its field
-      ext=extents(); add={}; run=None
-      for a in sorted(a for a in ext if a in Gn.GL or a in C.IMGO):
-          if a in C.CANON: continue
-          if run is not None and run<a<run+ext[run]: add[a]=(run,a-run)
-          elif ext[a]: run=a
-      print('turn',turn,'written',len(out),'addresses inside another variable',len(add),flush=True)
-      if not add: break
-      C.CANON.update(add); C.reset(); live,no,n=analyse(es)
+    global live,no,out,why,GE
+    Gn.HINT.clear(); Gn.LAY.clear(); C.EXT.clear(); Gn.SIM.clear(); Gn.CYC.clear(); Gn.ALI.clear(); Gn.MARK.clear(); Gn.SAME.clear(); Gn.PT.clear(); Gn.CONF.clear(); Gn.hints(live); why={}; live=set(live)-set(BAN)
+    n=Gn.taint(); print('  %d views left out'%n,flush=True)
+    def one(e):
+        g=Gn.Gen(UN[e]); b=g.body(); sg=Gn.sig(UN[e]); return sg[0],b,Gn.door(UN[e]),sorted(g.calls),g
+    t=time.time(); out={}
+    for e in sorted(live):                                   # what one unit becomes does not depend on the others
+        try: out[e]=one(e)
+        except No as x: why[e]=str(x)
+        except (KeyError,AttributeError,TypeError,IndexError,ValueError,RecursionError) as x:
+            why[e]='bug %s %s'%(type(x).__name__,str(x)[:60])
+            if 'TB' in globals() and why[e] not in TB: import traceback; TB[why[e]]=e+' '+traceback.format_exc()[-900:]
+    print('  could be written: %d of %d (%.0f s)'%(len(out),len(live),time.time()-t),flush=True)
+    for _r in range(30):                                     # a call goes to the converted callee or to the unit as it is now
+        Gn.TYPED=set(out); n=len(out); Gn.STR.clear(); Gn.GL.clear(); Gn.CODE.clear(); Gn.OPQ.clear(); Gn.MARK.clear(); GE={}
+        for e in sorted(out):
+            try: r_=one(e); out[e]=r_[:4]; GE[e]=r_[4]
+            except No as x: why[e]=str(x); del out[e]
+        if len(out)==n: break
+    Gn.TYPED=None
+    live=set(out)
+    print('written',len(out),collections.Counter(re.sub(r'(?<=converted):.*','',v) for v in why.values()).most_common(30),flush=True)
 live,no,n=analyse([e for e in es if e in UN])
+print('read',len(live),'of',len(es),'passes',n,collections.Counter(re.sub(r'^call .*','call out of set',v) for v in no.values()).most_common(40),flush=True)
 gold=lambda e:(st.get(e)or{}).get('tier')=='gold'
 # ---------------------------------------------------------------- write the tree
 import os,shutil,subprocess,hashlib
@@ -72,28 +71,39 @@ def objects_h():
 #include <stdint.h>
 #if defined(_M_IX86) || defined(__i386__)
 #define XI_JUDGE32 1
-#define XI_PAD(at, n) char pad_##at[n];
+#endif
+#define XI_PAD(at, n) unsigned char pad_##at[n];
+/* Byte for byte in both builds, so that every struct that is another way of seeing the same object moves the same way
+   when its pointers grow. */
 #pragma pack(push, 1)
+typedef void xi_code(void);          /* a function whose address is kept */
+#ifdef XI_JUDGE32
+#define XI_ROOM(n) (n)
 #else
-#define XI_PAD(at, n)
+#define XI_ROOM(n) ((n) * 2u)         /* bytes for an object whose pointers grew from 4 to 8 */
 #endif
 '''+'\n'.join(st)+'''
-#ifdef XI_JUDGE32
 #pragma pack(pop)
-'''+'\n'.join(d)+'\n#else\n'+'\n'.join(v)+'\n#endif\n#endif\n'
+#ifdef XI_JUDGE32
+#define XI_CALL pnx_gcall              /* a call through a stored function address */
+'''+'\n'.join(d+['#define c_%x ((xi_code *)(uintptr_t)0x%xu)'%(c,c) for c in sorted(Gn.CODE)])+'\n#else\nuintptr_t xi_call64(uintptr_t fn, uint32_t mask, uintptr_t eax, uintptr_t ecx, uintptr_t edx, unsigned n, ...);\n#define XI_CALL xi_call64\n'+'\n'.join(v+['extern xi_code *const c_%x;'%c for c in sorted(Gn.CODE)])+'\n#endif\n#endif\n'
 def globals_c():
     v=['/* types/globals64.c - generated by tools/type64/run.py. The variables of the 64-bit build. They start at zero: the',
        '   start values that are in the image are not copied yet. In the 32-bit judge a variable is the original\'s memory. */',
        '#include "objects64.h"','#ifndef XI_JUDGE32']
     ks=sorted(Gn.GL)
-    for a,(kd,o) in sorted(Gn.GL.items()):
-        n='g_%x'%a
-        if kd=='struct': v.append('struct %s %s;'%(Gn.oname(o),n)); continue
-        ct=Gn.simple(o); sp='' if ct.endswith('*') else ' '
-        if kd=='array':
-            sz=min(st for _o,st in fo(o).idx); nx=min([k for k in ks if k>a]+[a+4096])
-            v.append('%s%s%s[%d];'%(ct,sp,n,max((nx-a)//sz,1)))
-        else: v.append('%s%s%s;'%(ct,sp,n))
+    for i,a in enumerate(ks):
+        n=min(ks[i+1]-a if i+1<len(ks) else 4096,1<<20); n=max(n,1)
+        v.append('_Alignas(16) unsigned char s_%x[%d];'%(a,2*n+16))
+    v.append('/* the functions whose address the game keeps */')
+    un=dict((int(e,16),re.sub(r'_[0-9a-f]{8}\.c$','',os.path.basename(p))) for e,p in r['paths'].items())
+    for c in sorted(Gn.CODE):
+        if c in C.VT:
+            for x in C.VT[c]:
+                if int(x,16) in un: v.append('extern void %s();'%un[int(x,16)])
+            v.append('static xi_code *const t_%x[] = {%s};\nxi_code *const c_%x = (xi_code *)t_%x;'%(c,', '.join('(xi_code *)'+un[int(x,16)] if int(x,16) in un else '0' for x in C.VT[c]),c,c)); continue
+        if c in un: v.append('extern void %s(); xi_code *const c_%x = (xi_code *)%s;'%(un[c],c,un[c]))
+        else: v.append('xi_code *const c_%x = 0;   /* no unit yet */'%c)
     return '\n'.join(v+['#endif',''])
 def keep_old(e):
     """a unit that had nothing 32-bit in it and whose prototype does not change stays as it is"""
@@ -108,7 +118,7 @@ def emit(root):
         if dr: h+='#ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge\'s shim */\n%s\n#endif\n'%dr
         inc=[os.path.basename(UN[c].path)[:-2]+'.h' for c in calls]
         c='/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_%s */\n#define XI_TYPED\n#include "%s.h"\n'%(e,stem)
-        c+=''.join('#include "%s"\n'%i for i in sorted(set(inc)-{stem+'.h'}))+'\n'+sg+'\n'+b+'\n'
+        c+=''.join('#include "%s"\n'%i for i in sorted(set(inc)-{stem+'.h'}))+'\n'+''.join(Gn.pending(UN[p]) for p in sorted(GE[e].pend))+sg+'\n'+b+'\n'
         if dr: c+='\n/* the judge\'s shim includes this file and calls it with 32-bit words */\n%s\n'%dr
         open(D+'/n/'+rel[:-2]+'.h','w').write(h); open(D+'/n/'+rel,'w').write(c)
 ND=[x[0] for x in os.walk(ROOT+'/src/native')]
@@ -116,40 +126,83 @@ def cc(src,incs,args):
     p=subprocess.run(['clang','-std=c11','-w','-fno-caret-diagnostics','-ferror-limit=3']+args+['-S','-o','-',src]+sum([['-I',i] for i in incs],[]),capture_output=True,text=True)
     if p.returncode: return None,p.stderr
     return p.stdout,''
-M32=['--target=i686-w64-mingw32','-isystem','/usr/i686-w64-mingw32/include','-O2','-Dvolatile=','-fno-strict-aliasing','-DXI_PROOF']
+M32=['--target=i686-w64-mingw32','-isystem','/usr/i686-w64-mingw32/include','-Dvolatile=','-fno-strict-aliasing','-DXI_PROOF']
 M64=['--target=x86_64-w64-mingw32','-isystem','/usr/x86_64-w64-mingw32/include','-O1','-Werror=pointer-to-int-cast','-Werror=int-to-pointer-cast','-Werror=int-conversion','-Werror=incompatible-pointer-types','-Werror=implicit-function-declaration']
-def norm(a): return '\n'.join(x for x in re.sub(r'#.*','',a).split('\n') if x.strip() and not re.match(r'\s*\.(file|ident|def|scl|type|endef|globl|section|addrsig|set|p2align|intel)',x))
+def norm(a):
+    r=[]; num={}
+    for x in re.sub(r'#.*','',a).split('\n'):
+        if x.strip() and not re.match(r'\s*\.(file|ident|def|scl|type|endef|globl|section|addrsig|set|p2align|intel)',x): r.append(x.rstrip())
+    return re.sub(r'\b(?:L?BB\d+_\d+|LJTI\d+_\d+|LCPI\d+_\d+)\b',lambda m:num.setdefault(m.group(0),'L%d'%len(num)),'\n'.join(r))
 TMP=OUT+'/proof'; 
 INC64=[ROOT+'/src/native/include',D+'/types',ROOT+'/types']
 def wrap(e,new):
-    u=UN[e]; ps=', '.join('%s%sa%d'%(ty,'' if ty.endswith('*') else ' ',i) for i,(pn,ty) in enumerate(u.params)); 
-    r=u.ret; al=', '.join('a%d'%i for i in range(len(u.params)))
-    return '%s pnx_wrap(%s) { %s%s(%s); }\n'%(r,ps or 'void','' if r=='void' else 'return ',u.name,al)
+    """the way in, the same for both. A unit with entry labels is taken once for each of them"""
+    u=UN[e]; r=u.ret; k=[i for i,(pn,ty) in enumerate(u.params) if pn=='pnx_entry'] if u.entries else []; o=''
+    ps=', '.join('%s%sa%d'%(ty,'' if ty.endswith('*') else ' ',i) for i,(pn,ty) in enumerate(u.params) if i not in k)
+    for z,c in enumerate([0]+u.entries if k else [0]):
+        o+='%s pnx_wrap_%d(%s) { %s%s(%s); }\n'%(r,z,ps or 'void','' if r=='void' else 'return ',u.name,', '.join('0x%xu'%c if i in k else 'a%d'%i for i in range(len(u.params))))
+    return o
+LEV=(['-O2'],['-O1'],['-Os'],['-O2','-fno-vectorize','-fno-slp-vectorize','-fno-unroll-loops'],['-O3'],['-O1','-fno-unroll-loops','-mllvm','-disable-lsr'],['-O2','-mllvm','-disable-lsr','-fno-unroll-loops','-fno-vectorize','-fno-slp-vectorize'])
 def prove(e):
     u=UN[e]; rel=os.path.relpath(u.path,ROOT+'/src/native'); stem=os.path.basename(rel)[:-2]
-    d=TMP+'/'+e; os.makedirs(d); shutil.copy(u.path,d+'/'+stem+'.c'); shutil.copy(u.path[:-2]+'.h',d+'/'+stem+'.h')
-    IN='static __attribute__((always_inline)) '
-    oh=re.search(r'(?m)^[^\n#/][^\n;{]*?\([^;{]*\)\s*;',open(u.path[:-2]+'.h').read()).group(0)
-    open(d+'/old_w.c','w').write('#include "xi_native.h"\n#include "classes.h"\n'+IN+oh+'\n#include "%s.c"\n'%stem+wrap(e,0))
+    d=TMP+'/'+e; os.makedirs(d); IN='static __attribute__((always_inline)) '
+    own='"%s.h"'%stem
+    open(d+'/old_w.c','w').write('#include "xi_native.h"\n#include "classes.h"\n#include "objects64.h"\n'+''.join('#include "%s"\n'%i for i in u.incs if i!=stem+'.h')
+        +''.join('#undef %s\n%s\n'%(UN[p].name,Gn.pending(UN[p],True)) for p in sorted(GE[e].pend))+'#undef %s\n#define __p(x) (x)\n#define __g(x) (x)\n#define pnx_gcall_at(esp, ...) pnx_gcall(__VA_ARGS__)\n'%u.name+OLD[e]+wrap(e,0))
     os.makedirs(d+'/n'); open(d+'/n/new_w.c','w').write('#include "xi_native.h"\n#include "objects64.h"\n'+IN+out[e][0]+';\n#include "%s"\n'%(D+'/n/'+rel)+wrap(e,1))
-    a,x=cc(d+'/old_w.c',[d]+NN+ND+INC64,M32)
-    if a is None: return e,'old: '+next((l for l in x.split('\n') if 'error:' in l),x[:150])[-200:]
-    b,x=cc(d+'/n/new_w.c',NN+INC64[:2],M32)
-    if b is None: return e,'new x86: '+next((l for l in x.split('\n') if 'error:' in l),x[:150])[-200:]
+    os.makedirs(d+'/p')
+    for p in GE[e].pend: q=os.path.abspath(UN[p].path)[:-2]+'.h'; os.symlink(q,d+'/p/'+os.path.basename(q))
+    ok=False
+    for lv in LEV:                                               # the same code at any one level is the same function
+        a,x=cc(d+'/old_w.c',[d]+NN+ND+INC64,M32+lv+['-Wno-int-conversion','-Wno-incompatible-pointer-types'])
+        if a is None: return e,'old: '+next((l for l in x.split('\n') if 'error:' in l),x[:150])[-200:]
+        b,x=cc(d+'/n/new_w.c',NN+[d+'/p']+INC64,M32+lv)
+        if b is None: return e,'new x86: '+next((l for l in x.split('\n') if 'error:' in l),x[:150])[-200:]
+        if norm(a)==norm(b): ok=True; break
     c,x=cc(D+'/n/'+rel,NN+INC64[:2],M64)
     if c is None: return e,'new x64: '+next((l for l in x.split('\n') if 'error:' in l),x[:150])[-200:]
-    shutil.rmtree(d) if norm(a)==norm(b) else None
-    return e,'same' if norm(a)==norm(b) else 'DIFFERENT CODE'
-for rnd in range(6):
-    write_all(); emit(ROOT); NN=[x[0] for x in os.walk(D+'/n')]
-    shutil.rmtree(TMP,ignore_errors=True); os.makedirs(TMP); t=time.time()
-    with ThreadPoolExecutor(max(2,os.cpu_count() or 2)) as ex: res=dict(ex.map(prove,sorted(out)))
-    bad_=dict((e,v) for e,v in res.items() if v!='same')
-    print('round %d: %d written, %d proved the same, %d left out (%.0f s)'%(rnd,len(out),len(out)-len(bad_),len(bad_),time.time()-t),flush=True)
-    for v,k in collections.Counter(re.sub(r'.*error: ','',v)[:90] for v in bad_.values()).most_common(6): print('    ',k,v)
-    if not bad_: break
-    BAN.update(bad_); C.reset(); live,no,n=analyse(es)
-else: raise SystemExit('not closed')
+    if ok: shutil.rmtree(d)
+    return e,'same' if ok else 'DIFFERENT CODE'
+
+def keys():
+    """{unit: hash of all its proof depends on}: its two texts, the headers of what it calls, the types and variables it uses"""
+    t=open(D+'/types/objects64.h').read(); de={}
+    for m in re.finditer(r'(?ms)^struct (\w+) \{.*?^\};',t): de[m.group(1)]=m.group(0)
+    for m in re.finditer(r'(?m)^#define ([gc]_\w+) .*$|^extern .*?\b(s_\w+)\[\];\n#define (g_\w+) .*$|^extern xi_code \*const (c_\w+);',t):
+        n=m.group(1) or m.group(3) or m.group(4); de[n]=de.get(n,'')+m.group(0)
+    use={}; base=re.sub(r'(?ms)^struct .*','',t)[:4000]
+    for n,x in de.items(): use[n]=[y for y in set(re.findall(r'\b(?:[ox]_\w+|[gc]_[0-9a-f]+)\b',x)) if y!=n and y in de]
+    r={}
+    for e in out:
+        rel=os.path.relpath(UN[e].path,ROOT+'/src/native'); p=D+'/n/'+rel[:-2]; tx=open(p+'.c').read()+open(p+'.h').read()
+        for c in out[e][3]: q=os.path.relpath(UN[c].path,ROOT+'/src/native'); tx+=open(D+'/n/'+q[:-2]+'.h').read()
+        seen=set(); st_=[y for y in set(re.findall(r'\b(?:[ox]_\w+|[gc]_[0-9a-f]+)\b',tx)) if y in de]
+        while st_:
+            y=st_.pop()
+            if y not in seen: seen.add(y); st_+=use[y]
+        r[e]=hashlib.sha1((base+tx+OLD[e]+repr(sorted(GE[e].pend))+''.join(de[y] for y in sorted(seen))).encode()).hexdigest()
+    return r
+def close():
+    """prove what is written; what fails is called as it was from now on; again until all that is left is proved"""
+    global OLD,NN
+    cf=os.environ.get('TYPE64_PROVED') or OUT+'/proved.txt'; pr=dict(l.split() for l in open(cf)) if os.path.exists(cf) else {}
+    for rnd in range(20):
+        write_all()
+        if len(sys.argv)>2 and __name__=='__main__': raise SystemExit
+        OLD={e:Gn.oldtext(UN[e],GE[e]) for e in out}; emit(ROOT); NN=[x[0] for x in os.walk(D+'/n')]
+        shutil.rmtree(TMP,ignore_errors=True); os.makedirs(TMP); t=time.time(); key=keys(); todo=[e for e in sorted(out) if key[e] not in pr]
+        bad_={e:'known' for e in out if pr.get(key[e])=='no'}; n=0
+        with ThreadPoolExecutor(max(2,os.cpu_count() or 2)) as ex, open(cf,'a') as fh:
+            for e,v in ex.map(prove,todo):
+                n+=1; pr[key[e]]='same' if v=='same' else 'no'; fh.write('%s %s\n'%(key[e],pr[key[e]])); fh.flush()
+                if v!='same': bad_[e]=v
+                if n%500==0: print('    %d of %d, %d not proved (%.0f s)'%(n,len(todo),len(bad_),time.time()-t),flush=True)
+        print('round %d: %d written, %d tried, %d left out (%.0f s)'%(rnd,len(out),len(todo),len(bad_),time.time()-t),flush=True)
+        for v,k in collections.Counter(re.sub(r"'[^']*'|\d+",'_',re.sub(r'.*error: ','',v))[:90] for v in bad_.values()).most_common(8): print('    ',k,v)
+        BAN.update(bad_)
+        if not bad_: return
+    raise SystemExit('not closed')
+if __name__=='__main__': close()
 # ---------------------------------------------------------------- the result
 keep=[e for e in out if keep_old(e)]; ship=[e for e in out if e not in set(keep)]
 shutil.rmtree(OUT+'/drop',ignore_errors=True); led={}

@@ -1,21 +1,20 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10240880.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10240880 */
+#define XI_TYPED
 #include "item_data_files_close_inner_step_10240880.h"
 #include "config_get_value_10193850.h"
 
-void item_data_files_close_inner_step(uint32_t in_eax, uint32_t *out_ecx, uint32_t *out_edx)
+void item_data_files_close_inner_step(uint32_t in_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    int iVar1;
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t iVar1;
     iVar1 = (config_get_value(172u, &pnx_callee_eax, &pnx_callee_ecx, out_edx), pnx_callee_eax);
-      if (iVar1 != 0) {
-        XI_GLOBAL(uint32_t, 0x10669054u) = (uint32_t)(1);
-;
-      }
-      return;
-/* COW_LIFTED END */
+    if (iVar1 != 0)
+    {
+        g_10669054 = 1;
+    }
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define item_data_files_close_inner_step(a0, a1, a2) item_data_files_close_inner_step((a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

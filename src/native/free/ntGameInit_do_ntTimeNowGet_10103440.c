@@ -1,58 +1,60 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10103440.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10103440 */
+#define XI_TYPED
 #include "ntGameInit_do_ntTimeNowGet_10103440.h"
 #include "NetCellFont_IsInitialized_100dc2c0.h"
-#include "ntGameInit_do_gcLoginCliinitProc_begin_zone_100f02b0.h"
 #include "nt_sys_is_initialized_100dbca0.h"
 
-uint32_t ntGameInit_do_ntTimeNowGet(unsigned char *self, uint32_t in_edx, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: ntGameInit_do_gcLoginCliinitProc_begin_zone */
+#ifdef XI_JUDGE32
+#include "ntGameInit_do_gcLoginCliinitProc_begin_zone_100f02b0.h"
+#define ntGameInit_do_gcLoginCliinitProc_begin_zone(a0, a1, a2, a3, a4, a5, a7, a8, a9) ((uintptr_t)(uint32_t)(ntGameInit_do_gcLoginCliinitProc_begin_zone)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9)))
+#else
+extern uintptr_t ntGameInit_do_gcLoginCliinitProc_begin_zone(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t);
+#endif
+uint32_t ntGameInit_do_ntTimeNowGet(void *self, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_ecx, uint32_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t eax;
-    uint32_t ecx;
+    uintptr_t eax;
+    uintptr_t ecx;
     uint32_t edx;
-    uint32_t esi;
-    uint32_t t1;
-    uint32_t t10;
-    uint32_t t11;
+    uintptr_t esi;
+    uintptr_t t1;
+    uintptr_t t10;
+    uintptr_t t11;
     uint32_t t12;
     uint32_t t13;
     uint32_t t14;
-    uint32_t t15;
-    uint32_t t2;
+    uintptr_t t15;
+    uintptr_t t2;
     uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
+    uintptr_t t4;
+    uintptr_t t5;
     uint32_t t6;
-    uint32_t t7;
-    uint32_t t8;
+    uintptr_t t7;
+    uintptr_t t8;
     uint32_t t9;
-    *out_ecx = (uint32_t)(uintptr_t)(self);
+    *out_ecx = (uintptr_t)self;
     *out_edx = in_edx;
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t1 = pnx_gcall_at(pnx_esp, 0x100dc120u, 0x0u, 0u, 0u, 0u, 0u);
+    t1 = XI_CALL((uintptr_t)c_100dc120, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
     t2 = (*out_ecx);
-    t3 = (*out_edx);
-    if ((XI_GLOBAL(uint32_t, 0x104e0af4u)) != 0u)
+    t3 = *out_edx;
+    if (g_104e0af4 != 0)
     {
-        eax = (XI_GLOBAL(uint32_t, 0x104e0af4u));
+        eax = g_104e0af4;
         ecx = t2;
         edx = t3;
         esi = t1;
         goto L_10103455;
     }
-    eax = (XI_GLOBAL(uint32_t, 0x104e0af4u));
-    return eax & 0xffffff00u;
-L_10103455: ;
+    eax = g_104e0af4;
+    return (uint32_t)eax & 0xffffff00u;
+L_10103455:;
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    t4 = pnx_gcall_at(pnx_esp, 0x100dbeb0u, 0x0u, 0u, 0u, 0u, 0u);
+    t4 = XI_CALL((uintptr_t)c_100dbeb0, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
     t5 = (*out_ecx);
-    t6 = (*out_edx);
-    if ((uint8_t)t4 != 1u)
+    t6 = *out_edx;
+    if (((uint8_t)t4) != 1u)
     {
         eax = t4;
         goto L_101034a2;
@@ -63,11 +65,10 @@ L_10103455: ;
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x4u;
     t7 = nt_sys_is_initialized();
     t8 = (*out_ecx);
-    t9 = (*out_edx);
-    if ((uint8_t)t7 != 1u)
+    t9 = *out_edx;
+    if (((uint8_t)t7) != 1u)
     {
         eax = t7;
         goto L_101034a2;
@@ -78,45 +79,49 @@ L_10103455: ;
     *out_eax = eax;
     *out_ecx = ecx;
     *out_edx = edx;
-    pnx_esp = pnx_sp0_src - 0x4u;
     t10 = NetCellFont_IsInitialized();
     t11 = (*out_ecx);
-    t12 = (*out_edx);
-    if ((uint8_t)t10 != 1u)
+    t12 = *out_edx;
+    if (((uint8_t)t10) != 1u)
     {
         eax = t10;
         goto L_101034a2;
     }
     ecx = t11;
     edx = t12;
-    if (xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104e0af0u))) + (344)) == 0u)
+    if (g_104e0af0->f_158 == 0u)
     {
-        eax = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104e0af0u))) + (344));
+        eax = g_104e0af0->f_158;
         goto L_101034a6;
     }
-    eax = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104e0af0u))) + (344));
-    if (eax <= esi)
+    eax = g_104e0af0->f_158;
+    if (((uint32_t)eax) <= (uint32_t)esi)
     {
-        eax = -(0x7fffffffu < esi - eax) + 1u;
+        eax = (-(0x7fffffffu < ((uint32_t)esi - ((uint32_t)eax)))) + 1u;
         edx = 0x7fffffffu;
     }
     else
     {
-        eax = 0x7fffffffu < eax - esi;
+        eax = 0x7fffffffu < (((uint32_t)eax) - (uint32_t)esi);
         ecx = 0x7fffffffu;
     }
-    if (eax == 0u) goto L_101034a6;
-L_101034a2: ;
-    return eax & 0xffffff00u;
-L_101034a6: ;
-    pnx_esp = pnx_sp0_src - 0x4u;
-    ntGameInit_do_gcLoginCliinitProc_begin_zone(0u, 0u, 0u, 0u, edx, esi, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), (uint32_t *)(uintptr_t)(out_ecx), (uint32_t *)(uintptr_t)(out_edx));
-    t13 = xi_ld32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x104e0af0u)) + (0)) + 1u;
-    xi_st32(XI_PTR(unsigned char *, XI_GLOBAL(uint32_t, 0x104e0af0u)) + (0), (uint32_t)(t13));
-    xi_st32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104e0af0u))) + (172), (uint32_t)(0u));
-    t14 = xi_ld32(XI_PTR(unsigned char *, (XI_GLOBAL(uint32_t, 0x104e0af4u))) + (1092)) + 1u;
-    t15 = (XI_GLOBAL(uint32_t, 0x104e0af4u));
-    xi_st32(XI_PTR(unsigned char *, t15) + (1092), (uint32_t)(t14));
-    return (t15 & 0xffffff00u) | 1u;
-    return eax;
+    if (eax == 0)
+    {
+        goto L_101034a6;
+    }
+L_101034a2:;
+    return (uint32_t)eax & 0xffffff00u;
+L_101034a6:;
+    ((uint32_t)ntGameInit_do_gcLoginCliinitProc_begin_zone(0u, 0u, 0u, 0u, edx, esi, out_eax, out_ecx, (uintptr_t)out_edx));
+    t13 = g_104e0af0->f_0 + 1u;
+    g_104e0af0->f_0 = t13;
+    g_104e0af0->f_ac = 0u;
+    t14 = ((struct o_10103440_v4 *)g_104e0af4)->f_444 + 1u;
+    t15 = g_104e0af4;
+    ((struct o_10103440_v4 *)t15)->f_444 = t14;
+    return ((uint32_t)t15 & 0xffffff00u) | 1u;
+    return (uint32_t)eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define ntGameInit_do_ntTimeNowGet(a0, a1, a2, a3, a4, a5) ntGameInit_do_ntTimeNowGet((void *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4), (a5))

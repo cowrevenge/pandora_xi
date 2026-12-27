@@ -1,54 +1,48 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1023da20.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1023da20 */
+#define XI_TYPED
 #include "IwSetErrorString2_1023da20.h"
+
+/* not converted yet: IwErrorList_add_line */
+#ifdef XI_JUDGE32
 #include "IwErrorList_add_line_1023d950.h"
-
-uint32_t IwSetErrorString2(unsigned char *self, uint32_t eax0, uint32_t ecx, uint32_t edx0, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx)
+#define IwErrorList_add_line(a0, a1, a2, a3, a5, a6, a7, a8, a9) (IwErrorList_add_line)((unsigned char *)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)((unsigned char[0x8000]){0} + 0x7c00), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6), (uint32_t *)(uintptr_t)(a7), (uint32_t *)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9))
+#else
+extern void IwErrorList_add_line(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t, uintptr_t *);
+#endif
+uint32_t IwSetErrorString2(struct o_1023da20_0 *self, uint32_t eax0, uint32_t ecx, uintptr_t edx0, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edi = 0u;
-    uint32_t pnx_callee_esi = 0u;
-uint32_t eax = eax0;
-    uint32_t edx = edx0;
-
-    /* 1023da20: mov al, byte ptr [ecx + 0x51] */
-    const uint8_t b51 = xi_ld8(self + (81));
-    eax = (eax & 0xFFFFFF00u) | (uint32_t)b51;
-
-    /* 1023da23: test al, al / 1023da25: je ret */
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edi = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    uint32_t eax = eax0;
+    uintptr_t edx = edx0;
+    uint8_t b51 = self->f_51;
+    eax = (eax & 0xFFFFFF00u) | ((uint32_t)b51);
     if (b51 == 0u)
     {
         *out_edx = edx;
         return eax;
     }
-
-    /* 1023da27: mov al, byte ptr [ecx + 0x50] */
-    const uint8_t b50 = xi_ld8(self + (80));
-    eax = (eax & 0xFFFFFF00u) | (uint32_t)b50;
-
-    /* 1023da2a: test al, al / 1023da2c: jl ret */
-    if ((int8_t)b50 < 0)
+    uint8_t b50 = self->f_50;
+    eax = (eax & 0xFFFFFF00u) | ((uint32_t)b50);
+    if (((int8_t)b50) < 0)
     {
         *out_edx = edx;
         return eax;
     }
-
-    /* 1023da2e: cmp al, 1 / 1023da30: jg ret */
-    if ((int8_t)b50 > 1)
+    if (((int8_t)b50) > 1)
     {
         *out_edx = edx;
         return eax;
     }
-
-    /* 1023da32: call 0x1023d950 */
     *out_eax = eax;
     *out_edx = edx;
-    *out_ecx = (uint32_t)(uintptr_t)(self);
-    *out_eax = (uint32_t)(uintptr_t)((IwErrorList_add_line((unsigned char *)(uintptr_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), 0u, edx, 0u, (pnx_esp - 0x4u), (uint32_t *)(uintptr_t)(out_eax), &pnx_callee_ecx, &pnx_callee_edi, (uint32_t *)(uintptr_t)(out_edx), &pnx_callee_esi), 0u));
-
-    /* 1023da37: ret 4 */
-    *out_edx = (*out_edx);
-    return (*out_eax);
+    *out_ecx = (uintptr_t)self;
+    *out_eax = (uint32_t)((uint32_t)(IwErrorList_add_line((uintptr_t)self, 0u, edx, 0u, out_eax, &pnx_callee_ecx, &pnx_callee_edi, (uintptr_t)out_edx, &pnx_callee_esi), 0u));
+    *out_edx = *out_edx;
+    return (uint32_t)(*out_eax);
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define IwSetErrorString2(a0, a1, a2, a3, a4, a5, a6, a7) IwSetErrorString2((struct o_1023da20_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7))

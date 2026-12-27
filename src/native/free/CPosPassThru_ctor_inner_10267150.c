@@ -1,28 +1,26 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10267150.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10267150 */
+#define XI_TYPED
 #include "CPosPassThru_ctor_inner_10267150.h"
 #include "CMediaPosition_ctor_inner_10266fd0.h"
 
-void CPosPassThru_ctor_inner(uint32_t param_1, uint32_t param_2, uint32_t param_3, uint32_t *param_4, uint32_t param_5, uint32_t in_edi, uint32_t *out_eax, uint32_t *out_ecx, uint32_t *out_edx, uint32_t *out_esi)
+void CPosPassThru_ctor_inner(struct o_10267150_0 *param_1, uint32_t param_2, uintptr_t param_3, uint32_t *param_4, uint32_t param_5, uint32_t in_edi, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
-    uint32_t pnx_callee_ecx = 0u;
-*out_eax = param_3;
-*out_esi = (*out_ecx);
-*out_ecx = in_edi;
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    (CMediaPosition_ctor_inner((uint32_t)((int)param_1 + 4), param_2, param_3, out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (0), (uint32_t)(0x103409c0u));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (24), (uint32_t)(param_5));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (4), (uint32_t)(0x10340978u));
-      xi_st32(XI_PTR(unsigned char *, param_1) + (8), (uint32_t)(0x10340964u));
-      if (param_5 == 0) {
-        *(uint32_t *)((char *)(param_4) + 0u) = (uint32_t)(0x80004003);
-;
-      }
-      *out_eax = (uint32_t)(param_1); return;
-/* COW_LIFTED END */
+    uintptr_t pnx_callee_ecx = 0u;
+    *out_eax = param_3;
+    *out_esi = (uint32_t)(*out_ecx);
+    *out_ecx = in_edi;
+    (CMediaPosition_ctor_inner((uintptr_t)(&param_1->f_4), param_2, param_3, out_eax, &pnx_callee_ecx, out_edx), (*out_eax));
+    param_1->f_0 = (uintptr_t)(&g_103409c0);
+    param_1->f_18 = param_5;
+    param_1->f_4 = (uintptr_t)c_10340978;
+    param_1->f_8 = (uintptr_t)c_10340964;
+    if (param_5 == 0)
+    {
+        *param_4 = 0x80004003;
+    }
+    *out_eax = (uintptr_t)param_1;
+    return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CPosPassThru_ctor_inner(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9) CPosPassThru_ctor_inner((struct o_10267150_0 *)(uintptr_t)(a0), (a1), (uintptr_t)(uintptr_t)(a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8), (uintptr_t *)(uintptr_t)(a9))

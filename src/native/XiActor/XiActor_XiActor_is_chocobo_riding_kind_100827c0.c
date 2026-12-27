@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "XiActor_XiActor_is_chocobo_riding_kind_100827c0.h"
 
-void XiActor_XiActor_is_chocobo_riding_kind(struct o_100827c0_0 *param_1, uint32_t *out_eax)
+void XiActor_XiActor_is_chocobo_riding_kind(struct o_100827a0_0 *param_1, uintptr_t *out_eax)
 {
     if ((param_1->f_a4 == 3) || (param_1->f_a4 == 4))
     {
@@ -14,4 +14,4 @@ void XiActor_XiActor_is_chocobo_riding_kind(struct o_100827c0_0 *param_1, uint32
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiActor_XiActor_is_chocobo_riding_kind(a0, a1) XiActor_XiActor_is_chocobo_riding_kind((struct o_100827c0_0 *)(uintptr_t)(a0), (a1))
+#define XiActor_XiActor_is_chocobo_riding_kind(a0, a1) XiActor_XiActor_is_chocobo_riding_kind((struct o_100827a0_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

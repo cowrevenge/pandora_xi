@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "CTkMouse_OnMButtonUp_10124b50.h"
 
-void CTkMouse_OnMButtonUp(struct o_10124b50_0 *param_1)
+void CTkMouse_OnMButtonUp(struct o_101249e0_0 *param_1)
 {
     if ((param_1->f_64 & 4) == 0)
     {
@@ -13,4 +13,4 @@ void CTkMouse_OnMButtonUp(struct o_10124b50_0 *param_1)
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CTkMouse_OnMButtonUp(a0) CTkMouse_OnMButtonUp((struct o_10124b50_0 *)(uintptr_t)(a0))
+#define CTkMouse_OnMButtonUp(a0) CTkMouse_OnMButtonUp((struct o_101249e0_0 *)(uintptr_t)(a0))

@@ -1,22 +1,21 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10124590.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10124590 */
+#define XI_TYPED
 #include "CTkMouse_dtor_10124590.h"
 
-void CTkMouse_dtor()
+void CTkMouse_dtor(void)
 {
-uint32_t eax;
-    uint32_t ecx;
-
-    if ((XI_GLOBAL(uint32_t, 0x1036e4ecu)) != 0u)
+    uintptr_t eax;
+    uintptr_t ecx;
+    if (g_1036e4ec.a_0[0].f_0 != 0)
     {
-        eax = 0x1036e4ecu;
-        ecx = 0x1036e4ecu;
-L_101245a0: ;
-        xi_st32(XI_PTR(unsigned char *, ecx) + (0), (uint32_t)(0u));
-        if (xi_ld32(XI_PTR(unsigned char *, eax) + (64)) != 0u)
+        eax = (uintptr_t)(&g_1036e4ec);
+        ecx = (uintptr_t)(&g_1036e4ec);
+    L_101245a0:;
+        ((struct o_10124590_v0 *)ecx)->a_0[0].f_0 = 0u;
+        if (((struct o_10124590_v1 *)eax)[1].f_0 != 0)
         {
-            ecx = eax + 0x40u;
-            eax = eax + 0x40u;
+            ecx = (uintptr_t)((((struct o_10124590_v1 *)eax) + (1)));
+            eax = (uintptr_t)((((struct o_10124590_v1 *)eax) + (1)));
             goto L_101245a0;
         }
     }

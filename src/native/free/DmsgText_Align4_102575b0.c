@@ -1,18 +1,12 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102575b0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102575b0 */
+#define XI_TYPED
 #include "DmsgText_Align4_102575b0.h"
 
-uint32_t DmsgText_Align4(uint32_t param, uint32_t *out_edx)
+uint32_t DmsgText_Align4(uint32_t param, uintptr_t *out_edx)
 {
-uint32_t eax = param + 3u;
-
-    /* cdq then and edx, 3: edx becomes 3 if eax is negative, otherwise 0. */
+    uint32_t eax = param + 3u;
     uint32_t edx = (eax & 0x80000000u) ? 3u : 0u;
-
-    /* add eax, edx */
     eax += edx;
-
-    /* sar eax, 2: arithmetic shift right by 2. */
     if (eax & 0x80000000u)
     {
         uint32_t mag = (uint32_t)(0u - eax);
@@ -23,11 +17,11 @@ uint32_t eax = param + 3u;
     {
         eax >>= 2;
     }
-
-    /* shl eax, 2 */
     eax <<= 2;
-
     *out_edx = edx;
     return eax;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define DmsgText_Align4(a0, a1) DmsgText_Align4((a0), (uintptr_t *)(uintptr_t)(a1))

@@ -1,25 +1,26 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_100999f0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_100999f0 */
+#define XI_TYPED
 #include "recv_0x05F_music_100999f0.h"
 
-uint32_t recv_0x05F_music(uint32_t arg3, uint32_t in_eax)
+uint32_t recv_0x05F_music(struct o_10010ce0_0 *arg3, uint32_t in_eax)
 {
-uint32_t eax;
+    uint32_t eax;
     uint32_t t1;
-
-    if (xi_ld16(XI_PTR(unsigned char *, arg3) + (4)) >= 8u)
+    if (arg3->f_4 >= 8u)
     {
-        eax = (in_eax & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, arg3) + (4));
+        eax = (in_eax & 0xffff0000u) | arg3->f_4;
     }
     else
     {
-        eax = (in_eax & 0xffff0000u) | xi_ld16(XI_PTR(unsigned char *, arg3) + (4));
-        t1 = xi_ld16(XI_PTR(unsigned char *, arg3) + (6));
-        XI_GLOBAL(uint16_t, 0x10482f1cu) = (uint16_t)(0xffffu);
-;
-        xi_st16(XI_PTR(unsigned char *, 0x10485fe4u + (uint16_t)eax * 2u), (uint16_t)((uint16_t)t1));
+        eax = (in_eax & 0xffff0000u) | arg3->f_4;
+        t1 = arg3->f_6;
+        g_10482f1c = (uint16_t)0xffffu;
+        g_10485fe4.a_0_2[(uint16_t)eax] = (uint16_t)((uint16_t)t1);
         eax = (uint16_t)eax;
     }
     return (eax & 0xffffff00u) | 1u;
     return eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define recv_0x05F_music(a0, a1) recv_0x05F_music((struct o_10010ce0_0 *)(uintptr_t)(a0), (a1))

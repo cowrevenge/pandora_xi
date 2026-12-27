@@ -5,13 +5,13 @@
 uintptr_t CKaTarget_GetTargetCharID(uintptr_t self, uintptr_t *out_edx)
 {
     uintptr_t t1;
-    if (((struct o_10158550_0 *)self)->f_20 != 0u)
+    if (((struct o_101597f0_0 *)self)->f_20 != 0u)
     {
         goto L_101597fa;
     }
     return 0u;
 L_101597fa:;
-    t1 = (uint32_t)((uint32_t)(((((struct o_10158550_0 *)self)->f_24 != ((uint16_t)(((uint16_t)(((struct o_10158550_0 *)self)->f_0 * 3u)) + ((uint16_t)(((uint16_t)((uint32_t)(((int32_t)self) >> 3u))) + ((uint16_t)(((struct o_10158550_0 *)self)->f_4 * 2u))))))) - 1u) & (uint32_t)self));
+    t1 = (uint32_t)((uint32_t)(((((struct o_101597f0_0 *)self)->f_24 != ((uint16_t)(((uint16_t)(((struct o_101597f0_0 *)self)->f_0 * 3u)) + ((uint16_t)(((uint16_t)((uint32_t)(((int32_t)self) >> 3u))) + ((uint16_t)(((struct o_101597f0_0 *)self)->f_4 * 2u))))))) - 1u) & (uint32_t)self));
     *out_edx = t1;
     return t1;
     return 0u;

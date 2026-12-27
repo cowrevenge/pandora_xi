@@ -1,19 +1,27 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10100b30.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10100b30 */
+#define XI_TYPED
 #include "item_bit_math_small_bc_10100b30.h"
+
+/* not converted yet: item_bit_math_routine_b */
+#ifdef XI_JUDGE32
 #include "item_bit_math_routine_b_10100850.h"
-
-uint32_t item_bit_math_small_bc(uint32_t arg1, uint32_t arg3, uint32_t in_edx, uint32_t *out_eax, uint32_t *out_edx)
+#define item_bit_math_routine_b(a0, a1, a2, a3, a4, a5, a6) (item_bit_math_routine_b)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t *)(uintptr_t)(a4), (uint32_t *)(uintptr_t)(a5), (uint32_t *)(uintptr_t)(a6))
+#else
+extern void item_bit_math_routine_b(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *);
+#endif
+uint32_t item_bit_math_small_bc(struct o_101008d0_0 *arg1, uint32_t arg3, uint32_t in_edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    uint32_t pnx_callee_ecx = 0u;
-uint32_t t1;
-    uint32_t t2;
-
+    uintptr_t pnx_callee_ecx = 0u;
+    uint32_t t1;
+    uintptr_t t2;
     *out_eax = (uint16_t)arg3;
     *out_edx = in_edx;
-    t1 = (item_bit_math_routine_b(arg1, 1u, 0xc3u, (uint16_t)arg3, out_eax, &pnx_callee_ecx, (uint32_t *)(uintptr_t)(out_edx)), (*out_eax));
+    t1 = (item_bit_math_routine_b((uintptr_t)arg1, 1u, 0xc3u, (uint16_t)arg3, out_eax, &pnx_callee_ecx, out_edx), (uint32_t)(*out_eax));
     t2 = (*out_edx);
     *out_edx = t2;
     return t1;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define item_bit_math_small_bc(a0, a1, a2, a3, a4) item_bit_math_small_bc((struct o_101008d0_0 *)(uintptr_t)(a0), (a1), (a2), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

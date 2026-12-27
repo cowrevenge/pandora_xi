@@ -1,33 +1,29 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_102d6746.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_102d6746 */
+#define XI_TYPED
 #include "init_D3DXVec3Transform_102d6746.h"
+
+/* not converted yet: D3DXCpuOptimizations */
+#ifdef XI_JUDGE32
 #include "D3DXCpuOptimizations_102e7670.h"
-
-uint32_t init_D3DXVec3Transform(uint32_t pnx_sp0_src, uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc)
+#define D3DXCpuOptimizations(a0, a1, a2, a3, a4, a5, a6, a8, a9, a10, a11, a12, a13, ...) ((uintptr_t)(uint32_t)(D3DXCpuOptimizations)((uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2), (uint32_t)(uintptr_t)(a3), (uint32_t)(uintptr_t)(a4), (uint32_t)(uintptr_t)(a5), (uint32_t)(uintptr_t)(a6), (uint32_t)(uintptr_t)((uint32_t[0x2000]){[0x1f01] = __VA_ARGS__} + 0x1f00), (uint32_t)(uintptr_t)(a8), (uint32_t *)(uintptr_t)(a9), (uint32_t *)(uintptr_t)(a10), (uint32_t *)(uintptr_t)(a11), (uint32_t *)(uintptr_t)(a12), (uint32_t *)(uintptr_t)(a13)))
+#else
+extern uintptr_t D3DXCpuOptimizations(uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, uintptr_t *, ...);
+#endif
+uintptr_t init_D3DXVec3Transform(uint32_t arg_0x4, uint32_t arg_0x8, uint32_t arg_0xc)
 {
-    uint32_t pnx_callee_eax = 0u;
-    uint32_t pnx_callee_ebx = 0u;
-    uint32_t pnx_callee_ecx = 0u;
-    uint32_t pnx_callee_edx = 0u;
-    uint32_t pnx_callee_esi = 0u;
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-/* 102d6746: push 1
-       102d6748: call 0x102e7670
-       The callee ends in `ret 4`, so it cleans its one stack argument. */
-    D3DXCpuOptimizations(1u, 0u, 0u, 0u, 0u, 0u, 0u, (pnx_esp - 0x8u), 1u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi);
-
-    /* 102d674d: jmp dword ptr [0x103cc414]
-       Tail call to an imported stdcall function.  The import target sees the
-       caller's stack arguments as its own.  The judge's observed final esp
-       (entry esp + 0x10) shows that the target uses `ret 12`, i.e. three
-       stack arguments cleaned by the callee. */
-    const uint32_t target = (XI_GLOBAL(uint32_t, 0x103cc414u));
-
-    const uint32_t a0 = arg_0x4;
-    const uint32_t a1 = arg_0x8;
-    const uint32_t a2 = arg_0xc;
-
-    return pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(target), 0x10u, 0u, 0u, 0u, 3u, (uint32_t)(uintptr_t)(a0), (uint32_t)(uintptr_t)(a1), (uint32_t)(uintptr_t)(a2));
+    uintptr_t pnx_callee_eax = 0u;
+    uintptr_t pnx_callee_ebx = 0u;
+    uintptr_t pnx_callee_ecx = 0u;
+    uintptr_t pnx_callee_edx = 0u;
+    uintptr_t pnx_callee_esi = 0u;
+    ((uint32_t)D3DXCpuOptimizations(1u, 0u, 0u, 0u, 0u, 0u, 0u, 1u, &pnx_callee_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edx, &pnx_callee_esi, 1u));
+    uintptr_t target = *(&g_103cc410.f_4);
+    uint32_t a0 = arg_0x4;
+    uint32_t a1 = arg_0x8;
+    uint32_t a2 = arg_0xc;
+    return XI_CALL((uintptr_t)target, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)a0, (uintptr_t)a1, (uintptr_t)a2);
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define init_D3DXVec3Transform(a0, a1, a2, a3) ((uint32_t)(uintptr_t)init_D3DXVec3Transform((a1), (a2), (a3)))

@@ -1,34 +1,41 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101747f0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101747f0 */
+#define XI_TYPED
 #include "zone_map_find_object_by_id_101747f0.h"
 
-void zone_map_find_object_by_id(uint32_t param_1, uint32_t *out_eax, uint32_t *out_esi)
+void zone_map_find_object_by_id(uintptr_t param_1, uintptr_t *out_eax, uintptr_t *out_esi)
 {
-*out_esi = (XI_GLOBAL(uint32_t, 0x10621a08u));
-
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-    uint32_t puVar1;
-    int iVar2;
-    int iVar3;
-    puVar1 = (XI_GLOBAL(uint32_t, 0x10621a08u));
-      do {
-        if (puVar1 == (uint32_t)0x0) {
-          *out_eax = (uint32_t)(0); return;
+    *out_esi = g_10621a08;
+    uintptr_t puVar1;
+    uintptr_t iVar2;
+    uint32_t iVar3;
+    puVar1 = g_10621a08;
+    do
+    {
+        if (((struct o_101747f0_v0 *)puVar1) == 0)
+        {
+            *out_eax = 0;
+            return;
         }
-        iVar2 = xi_ld32(XI_PTR(unsigned char *, puVar1) + (12));
+        iVar2 = (uintptr_t)((struct o_101747f0_v0 *)puVar1)->f_c;
         iVar3 = 0;
-        if (0 < (int)xi_ld32(XI_PTR(unsigned char *, puVar1) + (16))) {
-          do {
-            if (xi_ld32(XI_PTR(unsigned char *, iVar2) + (64)) == param_1) {
-              *out_eax = (uint32_t)(iVar2); return;
+        if (0 < ((int)((struct o_101747f0_v0 *)puVar1)->f_10))
+        {
+            do
+            {
+                if (((struct o_101747f0_v5 *)iVar2)->f_40 == param_1)
+                {
+                    *out_eax = (uintptr_t)((struct o_101747f0_v5 *)iVar2);
+                    return;
+                }
+                iVar3 = iVar3 + 1;
+                iVar2 = (uintptr_t)((((struct o_101747f0_v5 *)iVar2) + (1)));
             }
-            iVar3 = iVar3 + 1;
-            iVar2 = iVar2 + 0xf4;
-          } while (iVar3 < (int)xi_ld32(XI_PTR(unsigned char *, puVar1) + (16)));
+            while (iVar3 < ((int)((struct o_101747f0_v0 *)puVar1)->f_10));
         }
-        puVar1 = (uint32_t)xi_ld32(XI_PTR(unsigned char *, puVar1) + (0));
-      } while( 1 );
-/* COW_LIFTED END */
+        puVar1 = (uintptr_t)((struct o_101747f0_v0 *)puVar1)->f_0;
+    }
+    while (1);
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define zone_map_find_object_by_id(a0, a1, a2) zone_map_find_object_by_id((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

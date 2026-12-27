@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "GeneratorRelease_CopyFromPtr_10054430.h"
 
-uint32_t GeneratorRelease_CopyFromPtr(struct o_10054430_0 *dst, struct o_10054430_1 *src, uint32_t *out_edx)
+uint32_t GeneratorRelease_CopyFromPtr(struct o_1000d950_0 *dst, struct o_1000d950_0 *src, uintptr_t *out_edx)
 {
     uint32_t edx = 0u;
     uint32_t eax = 0u;
@@ -18,4 +18,4 @@ uint32_t GeneratorRelease_CopyFromPtr(struct o_10054430_0 *dst, struct o_1005443
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define GeneratorRelease_CopyFromPtr(a0, a1, a2) GeneratorRelease_CopyFromPtr((struct o_10054430_0 *)(uintptr_t)(a0), (struct o_10054430_1 *)(uintptr_t)(a1), (a2))
+#define GeneratorRelease_CopyFromPtr(a0, a1, a2) GeneratorRelease_CopyFromPtr((struct o_1000d950_0 *)(uintptr_t)(a0), (struct o_1000d950_0 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

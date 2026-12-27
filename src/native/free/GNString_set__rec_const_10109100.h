@@ -2,7 +2,7 @@
 #pragma once
 #include "xi_native.h"
 #include "objects64.h"
-void GNString_set__rec_const(struct o_10109100_0 *param_1);
+void GNString_set__rec_const(struct o_10019030_0 *param_1);
 #ifndef XI_TYPED          /* callers that still hold addresses in 32-bit words, and the judge's shim */
-#define GNString_set__rec_const(a0) GNString_set__rec_const((struct o_10109100_0 *)(uintptr_t)(a0))
+#define GNString_set__rec_const(a0) GNString_set__rec_const((struct o_10019030_0 *)(uintptr_t)(a0))
 #endif

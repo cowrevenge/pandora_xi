@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "SkyDome_logic_small_1003e210.h"
 
-uint32_t SkyDome_logic_small(struct o_1003e210_0 *self, uint32_t arg1, uint32_t in_cf, uint32_t in_eax, uint32_t in_edx, uint32_t in_of, uint32_t *out_edx)
+uint32_t SkyDome_logic_small(struct o_1003df90_0 *self, uint32_t arg1, uint32_t in_cf, uint32_t in_eax, uint32_t in_edx, uint32_t in_of, uintptr_t *out_edx)
 {
     uint32_t cf;
     uint32_t eax;
@@ -61,4 +61,4 @@ uint32_t SkyDome_logic_small(struct o_1003e210_0 *self, uint32_t arg1, uint32_t 
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define SkyDome_logic_small(a0, a1, a2, a3, a4, a5, a6) SkyDome_logic_small((struct o_1003e210_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (a5), (a6))
+#define SkyDome_logic_small(a0, a1, a2, a3, a4, a5, a6) SkyDome_logic_small((struct o_1003df90_0 *)(uintptr_t)(a0), (a1), (a2), (a3), (a4), (a5), (uintptr_t *)(uintptr_t)(a6))

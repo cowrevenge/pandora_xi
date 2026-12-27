@@ -1,14 +1,20 @@
 /* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1018c610 */
 #define XI_TYPED
 #include "CXiSchStatus_ctor_1018c610.h"
-#include "CXiSchStatus_Init_1018c690.h"
 
-void CXiSchStatus_ctor(struct o_1018c610_0 *param_1, struct o_1018c610_0 **out_eax, void *out_edx)
+/* not converted yet: CXiSchStatus_Init */
+#ifdef XI_JUDGE32
+#include "CXiSchStatus_Init_1018c690.h"
+#define CXiSchStatus_Init(a0) (CXiSchStatus_Init)((uint32_t *)(uintptr_t)(a0))
+#else
+extern void CXiSchStatus_Init(uintptr_t);
+#endif
+void CXiSchStatus_ctor(struct o_1018c610_0 *param_1, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    (CXiSchStatus_Init(param_1), 0u);
-    *out_eax = param_1;
+    (CXiSchStatus_Init((uintptr_t)param_1), 0u);
+    *out_eax = (uintptr_t)param_1;
     return;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CXiSchStatus_ctor(a0, a1, a2) CXiSchStatus_ctor((struct o_1018c610_0 *)(uintptr_t)(a0), (struct o_1018c610_0 **)(uintptr_t)(a1), (void *)(uintptr_t)(a2))
+#define CXiSchStatus_ctor(a0, a1, a2) CXiSchStatus_ctor((struct o_1018c610_0 *)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a2))

@@ -1,39 +1,45 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101efc00.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101efc00 */
+#define XI_TYPED
 #include "ConquestPointsMenuSubE_OnDrawPrimitive_shared_step_101efc00.h"
-#include "free_ftol_10311c6c_10311c6c.h"
 
-void ConquestPointsMenuSubE_OnDrawPrimitive_shared_step(unsigned char *self, uint32_t arg2, uint32_t pnx_sp0_src, uint32_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uint32_t *out_ecx, uint32_t *out_edx)
+/* not converted yet: free_ftol_10311c6c */
+#ifdef XI_JUDGE32
+#include "free_ftol_10311c6c_10311c6c.h"
+#define free_ftol_10311c6c(a0, a1, a2, a3) ((uintptr_t)(uint32_t)(free_ftol_10311c6c)((a0), (a1), (a2), (uint32_t *)(uintptr_t)(a3)))
+#else
+extern uintptr_t free_ftol_10311c6c(double *, unsigned *, uint32_t, uintptr_t *);
+#endif
+void ConquestPointsMenuSubE_OnDrawPrimitive_shared_step(struct o_101efc00_0 *self, uint16_t *arg2, uintptr_t arg_0x4, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-double d4;
+    double d4;
     double d9;
     uint32_t t1;
     uint32_t t10;
     uint32_t t2;
-    uint32_t t3;
+    uint16_t *t3;
     uint32_t t5;
     uint32_t t6;
     uint32_t t7;
     uint32_t t8;
-    t1 = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, arg_0x4) + (0)) - (uint32_t)(int16_t)xi_ld16(self + (108));
-    t2 = xi_ld16(self + (108));
-    t3 = arg_0x4;
-    arg_0x4 = (uint32_t)(t1);
+    t1 = ((uint32_t)((int16_t)(*((uint16_t *)arg_0x4)))) - ((uint32_t)((int16_t)self->f_6c));
+    t2 = self->f_6c;
+    t3 = ((uint16_t *)arg_0x4);
+    arg_0x4 = t1;
     *out_ecx = t1;
-    d4 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)arg_0x4 - (double)xi_ldf32(self + (36))) * (double)xi_ldf32(self + (88))) + (double)(XI_GLOBAL(float, 0x10329a08u)));
+    d4 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((int32_t)((uint32_t)arg_0x4))) - ((double)self->f_24)) * ((double)self->f_58)) + ((double)g_10329a08));
     xi_fpush(pnx_st, pnx_top, d4);
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t5 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
-    t6 = (*out_ecx);
-    xi_st16(XI_PTR(unsigned char *, t3) + (0), (uint16_t)((uint16_t)t5));
-    t7 = (uint32_t)(int16_t)xi_ld16(XI_PTR(unsigned char *, arg2) + (0)) - (uint32_t)(int16_t)xi_ld16(self + (110));
-    t8 = xi_ld16(self + (110));
-    arg_0x4 = (uint32_t)(t7);
-    d9 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, (double)(int32_t)arg_0x4 - (double)xi_ldf32(self + (40))) * (double)xi_ldf32(self + (88))) + (double)(XI_GLOBAL(float, 0x10329a08u)));
+    t5 = ((uint32_t)free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx));
+    t6 = (uint32_t)(*out_ecx);
+    *t3 = (uint16_t)((uint16_t)t5);
+    t7 = ((uint32_t)((int16_t)(*arg2))) - ((uint32_t)((int16_t)self->f_6e));
+    t8 = self->f_6e;
+    arg_0x4 = t7;
+    d9 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((int32_t)((uint32_t)arg_0x4))) - ((double)self->f_28)) * ((double)self->f_58)) + ((double)g_10329a08));
     xi_fpush(pnx_st, pnx_top, d9);
-    t10 = free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, (uint32_t *)(uintptr_t)(out_edx));
-    xi_st16(XI_PTR(unsigned char *, arg2) + (0), (uint16_t)((uint16_t)t10));
+    t10 = ((uint32_t)free_ftol_10311c6c(pnx_st, pnx_top, pnx_fcw, out_edx));
+    *arg2 = (uint16_t)((uint16_t)t10);
     return;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define ConquestPointsMenuSubE_OnDrawPrimitive_shared_step(a0, a1, a2, a3, a4, a5, a6, a7, a8) ConquestPointsMenuSubE_OnDrawPrimitive_shared_step((struct o_101efc00_0 *)(uintptr_t)(a0), (uint16_t *)(uintptr_t)(a1), (uintptr_t)(uintptr_t)(a3), (a4), (a5), (a6), (uintptr_t *)(uintptr_t)(a7), (uintptr_t *)(uintptr_t)(a8))

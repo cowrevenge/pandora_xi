@@ -1,160 +1,107 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101afd10.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101afd10 */
+#define XI_TYPED
 #include "FsKeyLayoutMenu_menu_key_topu_shared_step_inner_step_101afd10.h"
 
-uint32_t FsKeyLayoutMenu_menu_key_topu_shared_step_inner_step(uint32_t arg1, uint32_t in_df)
+uint32_t FsKeyLayoutMenu_menu_key_topu_shared_step_inner_step(uintptr_t arg1, uint32_t in_df)
 {
-uint32_t eax;
+    uintptr_t eax;
     uint32_t ecx;
-    uint32_t edi;
-
-    if ((XI_GLOBAL(uint32_t, 0x1037c3dcu)) == arg1)
+    uintptr_t edi;
+    if (g_1037c3dc == arg1)
     {
-        eax = (XI_GLOBAL(uint32_t, 0x1037c3dcu));
+        eax = g_1037c3dc;
         goto L_101afef5;
     }
-    edi = 0x10662c40u;
+    edi = (uintptr_t)(&g_10662c40);
     eax = 0u;
     ecx = 0x40u;
-    while (ecx) { xi_st32(XI_PTR(unsigned char *, edi) + (0), (uint32_t)((uint32_t)eax)); edi += (in_df ? (uint32_t)-4 : 4u); ecx--; }
-    XI_GLOBAL(uint8_t, 0x10662c4bu) = (uint8_t)(0x30u);
-;
-    XI_GLOBAL(uint8_t, 0x10662c42u) = (uint8_t)(0x31u);
-;
-    XI_GLOBAL(uint8_t, 0x10662c43u) = (uint8_t)(0x32u);
-;
-    XI_GLOBAL(uint8_t, 0x10662c44u) = (uint8_t)(0x33u);
-;
-    XI_GLOBAL(uint8_t, 0x10662c45u) = (uint8_t)(0x34u);
-;
-    XI_GLOBAL(uint8_t, 0x10662c46u) = (uint8_t)(0x35u);
-;
-    XI_GLOBAL(uint8_t, 0x10662c47u) = (uint8_t)(0x36u);
-;
-    XI_GLOBAL(uint8_t, 0x10662c48u) = (uint8_t)(0x37u);
-;
-    XI_GLOBAL(uint8_t, 0x10662c49u) = (uint8_t)(0x38u);
-;
-    XI_GLOBAL(uint8_t, 0x10662c4au) = (uint8_t)(0x39u);
-;
-    XI_GLOBAL(uint8_t, 0x10662c5eu) = (uint8_t)(0x41u);
-;
-    XI_GLOBAL(uint8_t, 0x10662c70u) = (uint8_t)(0x42u);
-;
-    XI_GLOBAL(uint8_t, 0x10662c6eu) = (uint8_t)(0x43u);
-;
-    XI_GLOBAL(uint8_t, 0x10662c60u) = (uint8_t)(0x44u);
-;
-    XI_GLOBAL(uint8_t, 0x10662c52u) = (uint8_t)(0x45u);
-;
-    XI_GLOBAL(uint8_t, 0x10662c61u) = (uint8_t)(0x46u);
-;
-    XI_GLOBAL(uint8_t, 0x10662c62u) = (uint8_t)(0x47u);
-;
-    XI_GLOBAL(uint8_t, 0x10662c63u) = (uint8_t)(0x48u);
-;
-    XI_GLOBAL(uint8_t, 0x10662c57u) = (uint8_t)(0x49u);
-;
-    XI_GLOBAL(uint8_t, 0x10662c64u) = (uint8_t)(0x4au);
-;
-    XI_GLOBAL(uint8_t, 0x10662c65u) = (uint8_t)(0x4bu);
-;
-    XI_GLOBAL(uint8_t, 0x10662c66u) = (uint8_t)(0x4cu);
-;
-    XI_GLOBAL(uint8_t, 0x10662c72u) = (uint8_t)(0x4du);
-;
-    XI_GLOBAL(uint8_t, 0x10662c71u) = (uint8_t)(0x4eu);
-;
-    XI_GLOBAL(uint8_t, 0x10662c58u) = (uint8_t)(0x4fu);
-;
-    XI_GLOBAL(uint8_t, 0x10662c59u) = (uint8_t)(0x50u);
-;
-    XI_GLOBAL(uint8_t, 0x10662c50u) = (uint8_t)(0x51u);
-;
-    XI_GLOBAL(uint8_t, 0x10662c53u) = (uint8_t)(0x52u);
-;
-    XI_GLOBAL(uint8_t, 0x10662c5fu) = (uint8_t)(0x53u);
-;
-    XI_GLOBAL(uint8_t, 0x10662c54u) = (uint8_t)(0x54u);
-;
-    XI_GLOBAL(uint8_t, 0x10662c56u) = (uint8_t)(0x55u);
-;
-    XI_GLOBAL(uint8_t, 0x10662c6fu) = (uint8_t)(0x56u);
-;
-    XI_GLOBAL(uint8_t, 0x10662c51u) = (uint8_t)(0x57u);
-;
-    XI_GLOBAL(uint8_t, 0x10662c6du) = (uint8_t)(0x58u);
-;
-    XI_GLOBAL(uint8_t, 0x10662c55u) = (uint8_t)(0x59u);
-;
-    XI_GLOBAL(uint8_t, 0x10662c6cu) = (uint8_t)(0x5au);
-;
-    XI_GLOBAL(uint8_t, 0x10662c4cu) = (uint8_t)(0x2du);
-;
-    XI_GLOBAL(uint8_t, 0x10662c73u) = (uint8_t)(0x2cu);
-;
-    XI_GLOBAL(uint8_t, 0x10662c74u) = (uint8_t)(0x2eu);
-;
-    XI_GLOBAL(uint8_t, 0x10662c5au) = (uint8_t)(0x5bu);
-;
-    XI_GLOBAL(uint8_t, 0x10662c5bu) = (uint8_t)(0x5du);
-;
-    XI_GLOBAL(uint8_t, 0x10662cd2u) = (uint8_t)(0x3au);
-;
-    XI_GLOBAL(uint8_t, 0x10662c67u) = (uint8_t)(0x3bu);
-;
-    XI_GLOBAL(uint8_t, 0x10662c6bu) = (uint8_t)(0x5cu);
-;
-    XI_GLOBAL(uint8_t, 0x10662cd0u) = (uint8_t)(0x5eu);
-;
-    XI_GLOBAL(uint8_t, 0x10662cd1u) = (uint8_t)(0x40u);
-;
-    XI_GLOBAL(uint8_t, 0x10662c4du) = (uint8_t)(0x3du);
-;
-    XI_GLOBAL(uint8_t, 0x10662c68u) = (uint8_t)(0x27u);
-;
-    XI_GLOBAL(uint8_t, 0x10662cbdu) = (uint8_t)(0xffu);
-;
-    if (arg1 == 2u) goto L_101afec5;
+    while (ecx)
+    {
+        *((uint32_t *)edi) = (uint32_t)eax;
+        edi = (uint32_t)edi + (in_df ? (-4) : 4u);
+        ecx--;
+    }
+    g_10662c4b = (uint8_t)0x30u;
+    *(&g_10662c40.a_0[2]) = (uint8_t)0x31u;
+    *(&g_10662c40.a_0[3]) = (uint8_t)0x32u;
+    g_10662c44 = (uint8_t)0x33u;
+    g_10662c45 = (uint8_t)0x34u;
+    g_10662c46 = (uint8_t)0x35u;
+    g_10662c47 = (uint8_t)0x36u;
+    g_10662c48 = (uint8_t)0x37u;
+    g_10662c49 = (uint8_t)0x38u;
+    g_10662c4a = (uint8_t)0x39u;
+    g_10662c5e = (uint8_t)0x41u;
+    g_10662c70 = (uint8_t)0x42u;
+    g_10662c6e = (uint8_t)0x43u;
+    g_10662c60 = (uint8_t)0x44u;
+    g_10662c52 = (uint8_t)0x45u;
+    g_10662c61 = (uint8_t)0x46u;
+    g_10662c62 = (uint8_t)0x47u;
+    g_10662c63 = (uint8_t)0x48u;
+    g_10662c57 = (uint8_t)0x49u;
+    g_10662c64 = (uint8_t)0x4au;
+    g_10662c65 = (uint8_t)0x4bu;
+    g_10662c66 = (uint8_t)0x4cu;
+    g_10662c72 = (uint8_t)0x4du;
+    g_10662c71 = (uint8_t)0x4eu;
+    g_10662c58 = (uint8_t)0x4fu;
+    g_10662c59 = (uint8_t)0x50u;
+    g_10662c50 = (uint8_t)0x51u;
+    g_10662c53 = (uint8_t)0x52u;
+    g_10662c5f = (uint8_t)0x53u;
+    g_10662c54 = (uint8_t)0x54u;
+    g_10662c56 = (uint8_t)0x55u;
+    g_10662c6f = (uint8_t)0x56u;
+    g_10662c51 = (uint8_t)0x57u;
+    g_10662c6d = (uint8_t)0x58u;
+    g_10662c55 = (uint8_t)0x59u;
+    g_10662c6c = (uint8_t)0x5au;
+    g_10662c4c = (uint8_t)0x2du;
+    g_10662c73 = (uint8_t)0x2cu;
+    g_10662c74 = (uint8_t)0x2eu;
+    g_10662c5a = (uint8_t)0x5bu;
+    g_10662c5b = (uint8_t)0x5du;
+    g_10662cd2 = (uint8_t)0x3au;
+    g_10662c67 = (uint8_t)0x3bu;
+    g_10662c6b = (uint8_t)0x5cu;
+    g_10662cd0 = (uint8_t)0x5eu;
+    g_10662cd1 = (uint8_t)0x40u;
+    g_10662c4d = (uint8_t)0x3du;
+    g_10662c68 = (uint8_t)0x27u;
+    g_10662cbd = (uint8_t)0xffu;
+    if (arg1 == 2u)
+    {
+        goto L_101afec5;
+    }
     ecx = (ecx & 0xffffff00u) | 0x32u;
     if (arg1 != 3u)
     {
-        eax = arg1 - 3u;
+        eax = (uint32_t)arg1 - 3u;
         goto L_101afeef;
     }
-    XI_GLOBAL(uint8_t, 0x10662d38u) = (uint8_t)(0xf8u);
-;
-    XI_GLOBAL(uint8_t, 0x10662d39u) = (uint8_t)(0x24u);
-;
-    XI_GLOBAL(uint8_t, 0x10662d3au) = (uint8_t)(0x2au);
-;
-    XI_GLOBAL(uint8_t, 0x10662d3bu) = (uint8_t)((uint8_t)ecx);
-;
-    XI_GLOBAL(uint8_t, 0x10662d3cu) = (uint8_t)(0x29u);
-;
-    XI_GLOBAL(uint8_t, 0x10662d3du) = (uint8_t)(0x21u);
-;
-    XI_GLOBAL(uint32_t, 0x1037c3dcu) = (uint32_t)(arg1);
-;
-    return (arg1 - 3u & 0xffffff00u) | 1u;
-L_101afec5: ;
-    XI_GLOBAL(uint8_t, 0x10662d30u) = (uint8_t)(0xf0u);
-;
-    XI_GLOBAL(uint8_t, 0x10662d32u) = (uint8_t)(0xf2u);
-;
-    XI_GLOBAL(uint8_t, 0x10662d31u) = (uint8_t)(0xf1u);
-;
-    XI_GLOBAL(uint8_t, 0x10662d33u) = (uint8_t)(0xf3u);
-;
-    XI_GLOBAL(uint8_t, 0x10662c5au) = (uint8_t)(0x2bu);
-;
-    XI_GLOBAL(uint8_t, 0x10662c5bu) = (uint8_t)(0x23u);
-;
-    eax = arg1 - 2u;
-L_101afeef: ;
-    XI_GLOBAL(uint32_t, 0x1037c3dcu) = (uint32_t)(arg1);
-;
-L_101afef5: ;
-    return (eax & 0xffffff00u) | 1u;
-    return eax;
+    g_10662d38 = (uint8_t)0xf8u;
+    g_10662d39 = (uint8_t)0x24u;
+    g_10662d3a = (uint8_t)0x2au;
+    g_10662d3b = (uint8_t)((uint8_t)ecx);
+    g_10662d3c = (uint8_t)0x29u;
+    g_10662d3d = (uint8_t)0x21u;
+    g_1037c3dc = arg1;
+    return (((uint32_t)arg1 - 3u) & 0xffffff00u) | 1u;
+L_101afec5:;
+    g_10662d30 = (uint8_t)0xf0u;
+    g_10662d32 = (uint8_t)0xf2u;
+    g_10662d31 = (uint8_t)0xf1u;
+    g_10662d33 = (uint8_t)0xf3u;
+    g_10662c5a = (uint8_t)0x2bu;
+    g_10662c5b = (uint8_t)0x23u;
+    eax = (uint32_t)arg1 - 2u;
+L_101afeef:;
+    g_1037c3dc = arg1;
+L_101afef5:;
+    return ((uint32_t)eax & 0xffffff00u) | 1u;
+    return (uint32_t)eax;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsKeyLayoutMenu_menu_key_topu_shared_step_inner_step(a0, a1) FsKeyLayoutMenu_menu_key_topu_shared_step_inner_step((uintptr_t)(uintptr_t)(a0), (a1))

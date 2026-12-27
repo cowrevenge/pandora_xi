@@ -2,7 +2,7 @@
 #define XI_TYPED
 #include "XiModelActor_fn_100c4bc0_100c4bc0.h"
 
-void XiModelActor_fn_100c4bc0(struct o_100c4bc0_0 *param_1, struct o_100c4bc0_1 *param_2, struct o_100c4bc0_2 *param_3, uint32_t *out_eax)
+void XiModelActor_fn_100c4bc0(struct o_100c4bc0_0 *param_1, struct o_1000d950_0 *param_2, struct o_1000d950_0 *param_3, uintptr_t *out_eax)
 {
     if (param_1->f_5c4 == 0)
     {
@@ -20,4 +20,4 @@ void XiModelActor_fn_100c4bc0(struct o_100c4bc0_0 *param_1, struct o_100c4bc0_1 
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define XiModelActor_fn_100c4bc0(a0, a1, a2, a3) XiModelActor_fn_100c4bc0((struct o_100c4bc0_0 *)(uintptr_t)(a0), (struct o_100c4bc0_1 *)(uintptr_t)(a1), (struct o_100c4bc0_2 *)(uintptr_t)(a2), (a3))
+#define XiModelActor_fn_100c4bc0(a0, a1, a2, a3) XiModelActor_fn_100c4bc0((struct o_100c4bc0_0 *)(uintptr_t)(a0), (struct o_1000d950_0 *)(uintptr_t)(a1), (struct o_1000d950_0 *)(uintptr_t)(a2), (uintptr_t *)(uintptr_t)(a3))

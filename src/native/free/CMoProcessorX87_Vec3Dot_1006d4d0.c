@@ -2,12 +2,12 @@
 #define XI_TYPED
 #include "CMoProcessorX87_Vec3Dot_1006d4d0.h"
 
-struct o_1006d4d0_0 *CMoProcessorX87_Vec3Dot(struct o_1006d4d0_0 *arg1, struct o_1006d4d0_1 *arg2, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
+uintptr_t CMoProcessorX87_Vec3Dot(struct o_1001e6d0_1 *arg1, struct o_1001e6d0_1 *arg2, double *pnx_st, unsigned *pnx_top, uint32_t pnx_fcw)
 {
     xi_fpush(pnx_st, pnx_top, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg1->f_8) * ((double)arg2->f_8)) + xi_fr(pnx_fcw, ((double)arg1->f_4) * ((double)arg2->f_4))) + xi_fr(pnx_fcw, ((double)arg1->f_0) * ((double)arg2->f_0))));
-    return arg1;
-    return 0;
+    return (uintptr_t)arg1;
+    return 0u;
 }
 
 /* the judge's shim includes this file and calls it with 32-bit words */
-#define CMoProcessorX87_Vec3Dot(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)CMoProcessorX87_Vec3Dot((struct o_1006d4d0_0 *)(uintptr_t)(a0), (struct o_1006d4d0_1 *)(uintptr_t)(a1), (a2), (a3), (a4)))
+#define CMoProcessorX87_Vec3Dot(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)CMoProcessorX87_Vec3Dot((struct o_1001e6d0_1 *)(uintptr_t)(a0), (struct o_1001e6d0_1 *)(uintptr_t)(a1), (a2), (a3), (a4)))

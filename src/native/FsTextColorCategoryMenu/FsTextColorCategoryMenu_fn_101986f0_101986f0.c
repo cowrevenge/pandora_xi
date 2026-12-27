@@ -1,24 +1,28 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_101986f0.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_101986f0 */
+#define XI_TYPED
 #include "FsTextColorCategoryMenu_fn_101986f0_101986f0.h"
 
-void FsTextColorCategoryMenu_fn_101986f0(uint32_t param_1, uint32_t *out_eax)
+void FsTextColorCategoryMenu_fn_101986f0(uintptr_t param_1, uintptr_t *out_eax)
 {
-/* COW_LIFTED BEGIN - machine translation of the decompiler's output, including its control
-   flow. Readability rules do not apply here by design; the file's own header says it is not a
-   reading, and cowdiff against the generated original is what decides whether it is real. */
-
-    switch(param_1) {
-      case 0:
-        *out_eax = (uint32_t)(0x10379b50u); return;
-      case 1:
-        *out_eax = (uint32_t)(0x10379c30u); return;
-      case 2:
-        *out_eax = (uint32_t)(0x10379d10u); return;
-      case 3:
-        *out_eax = (uint32_t)(0x10379df0u); return;
-      default:
-        *out_eax = (uint32_t)((uint32_t)0x0); return;
-      }
-/* COW_LIFTED END */
+    switch ((uint32_t)param_1)
+    {
+        case 0:
+            *out_eax = (uintptr_t)(&g_10379b50);
+            return;
+        case 1:
+            *out_eax = (uintptr_t)(&g_10379c30);
+            return;
+        case 2:
+            *out_eax = (uintptr_t)(&g_10379d10);
+            return;
+        case 3:
+            *out_eax = (uintptr_t)(&g_10379df0);
+            return;
+        default:
+            *out_eax = 0x0;
+            return;
+    }
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define FsTextColorCategoryMenu_fn_101986f0(a0, a1) FsTextColorCategoryMenu_fn_101986f0((uintptr_t)(uintptr_t)(a0), (uintptr_t *)(uintptr_t)(a1))

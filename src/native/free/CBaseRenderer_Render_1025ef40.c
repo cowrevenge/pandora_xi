@@ -1,34 +1,40 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_1025ef40.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_1025ef40 */
+#define XI_TYPED
 #include "CBaseRenderer_Render_1025ef40.h"
 
-uint32_t CBaseRenderer_Render(unsigned char *self, uint32_t arg1, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_edx)
+uint32_t CBaseRenderer_Render(struct o_1025ef40_0 *self, uint32_t arg1, uintptr_t *out_eax, uintptr_t *out_edx)
 {
-    unsigned char *const pnx_sp0 = XI_PTR(unsigned char *, pnx_sp0_src);
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
-    uint32_t t4;
-    uint32_t t5;
-    if (arg1 != 0u) goto L_1025ef56;
+    struct o_1025ef40_t3 *t1;
+    uintptr_t t2;
+    struct o_1025ef40_t3 *t3;
+    uintptr_t t4;
+    uintptr_t t5;
+    if (arg1 != 0u)
+    {
+        goto L_1025ef56;
+    }
     return 1u;
-L_1025ef56: ;
-    if (xi_ld32(self + (100)) != 0u) goto L_1025ef67;
+L_1025ef56:;
+    if (self->f_64 != 0u)
+    {
+        goto L_1025ef67;
+    }
     return 1u;
-L_1025ef67: ;
-    *out_eax = xi_ld32(self + (0));
-    t1 = xi_ld32(self + (0));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = (uint32_t)(uintptr_t)(pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (56))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(arg1)));
-    *out_edx = xi_ld32(self + (0));
-    t3 = xi_ld32(self + (0));
-    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t3) + (172))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(arg1));
+L_1025ef67:;
+    *out_eax = (uintptr_t)self->f_0;
+    t1 = self->f_0;
+    t2 = XI_CALL((uintptr_t)t1->f_38, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)arg1);
+    *out_edx = (uintptr_t)self->f_0;
+    t3 = self->f_0;
+    XI_CALL((uintptr_t)t3->f_ac, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)arg1);
     t4 = (*out_edx);
     *out_edx = t4;
-    pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, xi_ld32(self + (0))) + (60))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)((uint32_t)(uintptr_t)(self)), (uint32_t)(uintptr_t)(arg1));
+    XI_CALL((uintptr_t)self->f_0->f_3c, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)arg1);
     t5 = (*out_edx);
     *out_edx = t5;
     return 0u;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CBaseRenderer_Render(a0, a1, a2, a3, a4) CBaseRenderer_Render((struct o_1025ef40_0 *)(uintptr_t)(a0), (a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4))

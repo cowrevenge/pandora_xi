@@ -1,35 +1,40 @@
-/* native typed C, generated from vendor/cow_ffxi_disassembly/src/lifted/cow_10263260.c
-   by tools/nativeize.py. The marshalling lives in the judge shim, not here. */
+/* true 64-bit, written by tools/pnx_type64.py from the proven 32-bit unit cow_10263260 */
+#define XI_TYPED
 #include "CBaseOutputPin_Inactive_10263260.h"
 
-uint32_t CBaseOutputPin_Inactive(uint32_t pnx_entry, unsigned char *self, uint32_t pnx_sp0_src, uint32_t *out_eax, uint32_t *out_ecx)
+uintptr_t CBaseOutputPin_Inactive(uint32_t pnx_entry, struct o_10263260_1 *self, uintptr_t *out_eax, uintptr_t *out_ecx)
 {
-    uint32_t pnx_esp = pnx_sp0_src;
-uint32_t ecx;
-    uint32_t t1;
-    uint32_t t2;
-    ;
+    uintptr_t ecx;
+    struct o_10019520_0 *t1;
+    uintptr_t t2;
     switch (pnx_entry)
     {
-    case 0x1026326eu: ecx = (*out_ecx); goto E_1026326e;
-    case 0x10263274u: ecx = (*out_ecx); goto E_10263274;
-    default: break;
+        case 1:
+            ecx = (uintptr_t)((struct x_YmCameraTask *)(*out_ecx));
+            goto E_1026326e;
+        case 2:
+            ecx = (uintptr_t)((struct x_YmCameraTask *)(*out_ecx));
+            goto E_10263274;
+        default:
+            break;
     }
-E_10263260:
-    xi_st8(self + (36), (uint8_t)(0u));
-    if (xi_ld32(self + (152)) != 0u)
+E_10263260:;
+    self->f_24 = (uint8_t)0u;
+    if (self->f_98 != 0)
     {
-        ecx = xi_ld32(self + (152));
+        ecx = (uintptr_t)self->f_98;
         goto L_10263274;
     }
-E_1026326e:
+E_1026326e:;
     return 0x8004020au;
-L_10263274: ;
-E_10263274:
-    *out_eax = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
-    t1 = xi_ld32(XI_PTR(unsigned char *, ecx) + (0));
-pnx_esp = (uint32_t)(uintptr_t)(pnx_sp0_src - 0x0u);
-    t2 = pnx_gcall_at(pnx_esp, (uint32_t)(uintptr_t)(xi_ld32(XI_PTR(unsigned char *, t1) + (24))), 0x10u, 0u, 0u, 0u, 2u, (uint32_t)(uintptr_t)(ecx), (uint32_t)(uintptr_t)(ecx));
+L_10263274:;
+E_10263274:;
+    *out_eax = (uintptr_t)((struct x_YmCameraTask *)ecx)->f_0;
+    t1 = ((struct x_YmCameraTask *)ecx)->f_0;
+    t2 = XI_CALL((uintptr_t)t1->f_18, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)((struct x_YmCameraTask *)ecx), (uintptr_t)((struct x_YmCameraTask *)ecx));
     return t2;
     return 0u;
 }
+
+/* the judge's shim includes this file and calls it with 32-bit words */
+#define CBaseOutputPin_Inactive(a0, a1, a2, a3, a4) ((uint32_t)(uintptr_t)CBaseOutputPin_Inactive(((a0) == 0x1026326eu ? 1u : (a0) == 0x10263274u ? 2u : 0u), (struct o_10263260_1 *)(uintptr_t)(a1), (uintptr_t *)(uintptr_t)(a3), (uintptr_t *)(uintptr_t)(a4)))
