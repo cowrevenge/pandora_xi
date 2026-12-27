@@ -17,6 +17,7 @@ uint32_t TextInputFiles_HasPendingInput(struct o_101b7160_0 *self, uint32_t in_e
     }
     eax = (in_eax & 0xffffff00u) | self->f_f0ec;
     t1 = (FsTextInput_get_wordCompletionOn((struct o_101b6e90_0 *)self, &pnx_callee_eax), (uint32_t)pnx_callee_eax);
+    t1 = (t1 & 0xffu) | (eax & 0xffffff00u);
     t2 = ((struct o_101b7160_3 *)(*out_ecx));
     if (((uint8_t)t1) != 0u)
     {

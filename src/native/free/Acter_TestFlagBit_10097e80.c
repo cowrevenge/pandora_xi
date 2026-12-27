@@ -7,7 +7,7 @@ void Acter_TestFlagBit(uintptr_t param_1, uintptr_t *out_eax, uintptr_t *out_ecx
 {
     *out_eax = param_1;
     *out_ecx = (uint32_t)(*out_eax);
-    (Acter_TestFlagTable((uint32_t)param_1 >> 5, 1 << (((uint8_t)param_1) & 0x1f), param_1, out_eax), (uint32_t)(*out_eax));
+    (Acter_TestFlagTable((uint32_t)((int32_t)(uint32_t)param_1 >> 5), 1 << (((uint8_t)param_1) & 0x1f), param_1, out_eax), (uint32_t)(*out_eax));
     return;
 }
 

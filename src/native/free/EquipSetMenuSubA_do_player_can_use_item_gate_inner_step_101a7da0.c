@@ -4,25 +4,17 @@
 
 uint32_t EquipSetMenuSubA_do_player_can_use_item_gate_inner_step(uint32_t arg1)
 {
-    uint8_t l_c[1];
-    uint8_t l_b;
-    uint8_t l_a;
-    uint8_t l_9;
-    uint8_t l_8;
-    uint8_t l_7;
-    uint8_t l_6;
-    uint8_t l_5;
-    uint8_t l_4;
+    uint8_t l_c[9];
     uint32_t eax;
     l_c[0] = (uint8_t)0u;
-    l_b = (uint8_t)1u;
-    l_a = (uint8_t)4u;
-    l_9 = (uint8_t)5u;
-    l_8 = (uint8_t)6u;
-    l_7 = (uint8_t)7u;
-    l_6 = (uint8_t)8u;
-    l_5 = (uint8_t)2u;
-    l_4 = (uint8_t)3u;
+    l_c[1] = (uint8_t)1u;
+    l_c[2] = (uint8_t)4u;
+    l_c[3] = (uint8_t)5u;
+    l_c[4] = (uint8_t)6u;
+    l_c[5] = (uint8_t)7u;
+    l_c[6] = (uint8_t)8u;
+    l_c[7] = (uint8_t)2u;
+    l_c[8] = (uint8_t)3u;
     eax = 0u;
 L_101a7dd5:;
     if (((uint8_t)arg1) == l_c[(int32_t)eax])

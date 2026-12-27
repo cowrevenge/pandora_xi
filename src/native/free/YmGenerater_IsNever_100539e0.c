@@ -19,7 +19,7 @@ uintptr_t YmGenerater_IsNever(struct o_100539e0_0 *self, uintptr_t edx, uintptr_
         *out_edx = (*out_edx);
         return eax;
     }
-    callee_eax = ((uint32_t)YmGenerater_YmGenerater_GetLife((uintptr_t)self));
+    callee_eax = (uint32_t)(int32_t)(int16_t)(uint16_t)YmGenerater_YmGenerater_GetLife((uintptr_t)self);
     uint32_t result = (callee_eax & 0xFFFFFF00u) | ((callee_eax == 0u) ? 1u : 0u);
     *out_edx = (*out_edx);
     return result;

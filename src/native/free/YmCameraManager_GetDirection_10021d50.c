@@ -22,7 +22,7 @@ uintptr_t YmCameraManager_GetDirection(struct o_10021d50_0 *self, double *pnx_st
     t3 = self->f_5c;
     self->f_110 = t3;
     *out_edx = t2;
-    t4 = camera_manager_get_distance(pnx_st, pnx_top, 0u);
+    t4 = camera_manager_get_distance(pnx_st, pnx_top, pnx_fcw);
     t5 = (uint32_t)(*out_edx);
     d6 = xi_fpop(pnx_st, pnx_top);
     self->f_114 = (float)((float)d6);

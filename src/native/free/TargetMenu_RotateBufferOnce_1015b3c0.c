@@ -41,7 +41,7 @@ void TargetMenu_RotateBufferOnce(struct o_1015b3c0_0 *self, uint32_t in_edx, uin
         t3 = self->f_14b0;
         *out_ecx = t3;
         *out_edx = t2;
-        t4 = ((struct o_1005e140_0 *)TargetMenu_FindRange(t3, (uint32_t)edx, out_edx));
+        t4 = ((struct o_1005e140_0 *)TargetMenu_FindRange(t3, t2, out_edx));
         t5 = (*out_ecx);
         t6 = (*out_edx);
         if (t4 == 0)

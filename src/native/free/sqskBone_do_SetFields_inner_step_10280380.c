@@ -75,15 +75,36 @@ void sqskBone_do_SetFields_inner_step(struct o_10280380_0 *arg1, struct o_100281
     l_8 = (float)((float)d15);
     d16 = (double)((float)xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)arg2->f_3c) * ((double)arg1->f_3c)) + xi_fr(pnx_fcw, ((double)arg2->f_2c) * ((double)arg1->f_38))) + xi_fr(pnx_fcw, ((double)arg1->f_34) * ((double)arg2->f_1c))) + xi_fr(pnx_fcw, ((double)arg2->f_c) * ((double)arg1->f_30))));
     l_4 = (float)((float)d16);
-    esi = (uintptr_t)(&l_40);
-    edi = (uintptr_t)arg1;
-    ecx = 0x10u;
-    while (ecx)
     {
-        *((uint32_t *)edi) = *((uint32_t *)esi);
-        esi = (uint32_t)esi + (in_df ? (-4) : 4u);
-        edi = (uint32_t)edi + (in_df ? (-4) : 4u);
-        ecx--;
+        float vals[16];
+        uintptr_t src;
+        uintptr_t dst;
+        vals[0] = l_40;
+        vals[1] = l_3c;
+        vals[2] = l_38;
+        vals[3] = l_34;
+        vals[4] = l_30;
+        vals[5] = l_2c;
+        vals[6] = l_28;
+        vals[7] = l_24;
+        vals[8] = l_20;
+        vals[9] = l_1c;
+        vals[10] = l_18;
+        vals[11] = l_14;
+        vals[12] = l_10;
+        vals[13] = l_c;
+        vals[14] = l_8;
+        vals[15] = l_4;
+        src = (uintptr_t)vals;
+        dst = (uintptr_t)arg1;
+        ecx = 0x10u;
+        while (ecx)
+        {
+            *((uint32_t *)dst) = *((uint32_t *)src);
+            src += (in_df ? (uintptr_t)(-4) : 4u);
+            dst += (in_df ? (uintptr_t)(-4) : 4u);
+            ecx--;
+        }
     }
     return;
 }
