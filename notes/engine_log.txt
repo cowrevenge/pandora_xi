@@ -1,10 +1,4 @@
 == conductor (last 150 lines) ==
-12-26 22:06:43   git: committed "checkpoint 22:06: true 64-bit gold 1321, boxed 5028 (not counted), judged 21011"
-12-26 22:06:43   git: pushing 1 commit(s) to origin main
-12-26 22:06:46   git: committed, pushed
-12-26 22:16:18 finish asked of the farm and of the repair lane
-12-26 22:54:14 everything finished its job: last commit and push
-12-26 22:54:14 checkpoint: 8227 rows carry a FAIL line; committing and pushing
 12-26 22:54:14   git: recounting the README board (tools/status.py --no-build)
 12-26 22:55:49   git: adding changes
 12-26 22:55:51   git: committed "checkpoint 22:55: true 64-bit gold 1321, boxed 5028 (not counted), judged 21011"
@@ -149,19 +143,14 @@
 12-28 00:57:59   git: committed "checkpoint 00:57: true 64-bit gold 4295, boxed 1806 (not counted), judged 21011"
 12-28 00:57:59   git: pushing 1 commit(s) to origin main
 12-28 00:58:02   git: committed, pushed
+12-28 01:56:26 checkpoint: 12245 rows carry a FAIL line; committing and pushing
+12-28 01:56:26   git: recounting the README board (tools/status.py --no-build)
+12-28 01:57:51   git: adding changes
+12-28 01:57:53   git: committed "checkpoint 01:57: true 64-bit gold 4295, boxed 1806 (not counted), judged 21011"
+12-28 01:57:53   git: pushing 1 commit(s) to origin main
+12-28 01:57:55   git: committed, pushed
 
 == farm supervisor (last 120 lines) ==
-  relaunched worker 0 on 244 rows of the shared plan (pid 11620)
-  relaunched worker 7 on 122 rows of the shared plan (pid 23680)
-  relaunched worker 8 on 40 rows of the shared plan (pid 3692)
-  relaunched worker 9 on 35 rows of the shared plan (pid 14092)
-  relaunched worker 10 on 31 rows of the shared plan (pid 5792)
-  relaunched worker 11 on 15 rows of the shared plan (pid 26396)
-  relaunched worker 13 on 55 rows of the shared plan (pid 3784)
-  relaunched worker 14 on 27 rows of the shared plan (pid 23220)
-  relaunched worker 16 on 7 rows of the shared plan (pid 26360)
-  relaunched worker 17 on 27 rows of the shared plan (pid 21536)
-  relaunched worker 18 on 31 rows of the shared plan (pid 12456)
   merge +0 new / 967 updated / 41 machinery answers kept out | gold 6514 (trusted 6498) judged 21011 | last hour: 2799 rows booked, 195 of them gold | 222 rows left in the plan | 24 of 20 workers alive
   relaunched worker 1 on 28 rows (pid 15208)
   relaunched worker 0 on 47 rows of the shared plan (pid 26492)
@@ -271,6 +260,17 @@
   relaunched worker 0 on 10 rows of the shared plan (pid 8444)
   relaunched worker 3 on 6 rows of the shared plan (pid 5812)
   merge +0 new / 89 updated / 43 machinery answers kept out | gold 6520 (trusted 6504) judged 21011 | last hour: 249 rows booked, 0 of them gold | 0 rows left in the plan | 5 of 20 workers alive
+  calls: 11844 calling units hold a verdict older than their code; 1172 can pass now and go first, 10672 wait on a callee that is not gold yet
+  true 64-bit only: 3145 of 11844 rows may be judged, 8699 still hold 32-bit addresses (notes/true64.tsv)
+  pool calls: empty
+  stale: 385 rows had a callee proven to move, 1446 gold, 12040 other to re-ask (callee stamp on)
+  true 64-bit only: 3816 of 13871 rows may be judged, 10055 still hold 32-bit addresses (notes/true64.tsv)
+  pool stale: empty
+  true 64-bit only: 343 of 649 rows may be judged, 306 still hold 32-bit addresses (notes/true64.tsv)
+  pool judge/pool_boot_unjudged256.json: empty
+  7067 rows still carry an old stamp but nothing changed since they were asked: not asked again
+  plan finished, new plan: 0 rows
+  merge +0 new / 0 updated / 43 machinery answers kept out | gold 6520 (trusted 6504) judged 21011 | last hour: 10 rows booked, 0 of them gold | 0 rows left in the plan | 0 of 20 workers alive
 
 == repair lane (last 80 lines) ==
 16:05:23 repair lane: 1 server(s), 6 CPU trial judge(s), key set
