@@ -1,5 +1,5 @@
 {
- "at": "2026-12-28T05:57:00",
+ "at": "2026-12-28T06:57:14",
  "cache": "on",
  "canary": {
   "at": "2026-12-26T12:02:57",
@@ -13,24 +13,24 @@
  },
  "cores": 16,
  "farm": {
-  "eta_hours": 0.0,
-  "provers": 0,
+  "eta_hours": 1.9,
+  "provers": 13,
   "status": {
-   "alive": 0,
-   "at": "2026-12-28T05:54:16",
-   "gold": 6517,
-   "gold_hour": 0,
+   "alive": 23,
+   "at": "2026-12-28T06:54:33",
+   "gold": 6516,
+   "gold_hour": 663,
    "judged": 21011,
    "note": "",
    "paused": false,
    "pid": 15344,
-   "plan_left": 0,
-   "plan_started": 1798404569.0,
-   "plan_total": 0,
-   "rows_hour": 66,
+   "plan_left": 2529,
+   "plan_started": 1798406895.0,
+   "plan_total": 3827,
+   "rows_hour": 1298,
    "set_aside": 0,
-   "trusted": 6501,
-   "ts": 1798404856.3188944,
+   "trusted": 6500,
+   "ts": 1798408473.3878028,
    "workers": 20
   },
   "supervisor": "running"
@@ -39,13 +39,13 @@
  "git": {
   "ahead": 0,
   "branch": "main",
-  "changed": 2,
-  "head": "89180bbe5 2026-12-28T04:58:12+09:00 checkpoint 04:58: true 64-bit gold 4292, boxed 1806 (not counted), judged 21011",
+  "changed": 3,
+  "head": "f95e29027 2026-12-28T05:58:22+09:00 checkpoint 05:58: true 64-bit gold 4292, boxed 1806 (not counted), judged 21011",
   "last": {
-   "at": "2026-12-28T04:56:50",
+   "at": "2026-12-28T05:57:00",
    "committed": true,
-   "head": "89180bbe5",
-   "message": "checkpoint 04:58: true 64-bit gold 4292, boxed 1806 (not counted), judged 21011",
+   "head": "f95e29027",
+   "message": "checkpoint 05:58: true 64-bit gold 4292, boxed 1806 (not counted), judged 21011",
    "note": "",
    "pushed": true
   }
@@ -54,7 +54,7 @@
  "lane": {
   "running": true,
   "status": {
-   "at": "2026-12-28T05:56:59",
+   "at": "2026-12-28T06:57:12",
    "blocked": 0,
    "by_why": {
     "call args": {
@@ -148,10 +148,10 @@
      "url": "http://127.0.0.1:8091"
     }
    ],
-   "ts": 1798405019.098254,
+   "ts": 1798408632.1973634,
    "waiting": 0
   },
-  "trial_judges": 6
+  "trial_judges": 5
  },
  "next_push_in_min": 0,
  "note": "",
@@ -159,20 +159,20 @@
  "row_scale": 2.0,
  "threads": 32,
  "time": {
-  "calls": 65,
-  "cl": 22.8,
+  "calls": 903,
+  "cl": 785.7,
   "compiled": 0,
-  "control": 0.0,
-  "link": 45.7,
-  "lock": 0.0,
-  "rows": 121,
-  "run": 2212.2,
-  "self": 264.0,
-  "shared": 4945,
-  "split": 65,
-  "syntax": 23.3,
-  "total": 2590.9,
+  "control": 1869.7,
+  "link": 1034.7,
+  "lock": 6.6,
+  "rows": 1769,
+  "run": 14368.5,
+  "self": 3514.9,
+  "shared": 28379,
+  "split": 903,
+  "syntax": 652.0,
+  "total": 20791.7,
   "trial": 0.0
  },
- "ts": 1798405020.836795
+ "ts": 1798408634.1316113
 }
