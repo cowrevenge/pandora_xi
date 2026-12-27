@@ -1,10 +1,4 @@
 == conductor (last 150 lines) ==
-12-26 21:05:06 conductor up (pid 2436). farm {"workers": 20, "chunk": 4, "budget_secs": 1200, "prover_timeout_secs": 600, "cl_mp": 2, "pools": "calls,stale,judge/pool_boot_unjudged256.json"}, lane 6, push every 60 min
-12-26 21:05:08 starting the farm: 20 workers, chunk 4, pools calls,stale,judge/pool_boot_unjudged256.json, shared cache on
-12-26 21:05:13 started the repair lane (pid 14108)
-12-26 22:05:20 checkpoint: 8227 rows carry a FAIL line; committing and pushing
-12-26 22:05:20   git: recounting the README board (tools/status.py --no-build)
-12-26 22:06:41   git: adding changes
 12-26 22:06:43   git: committed "checkpoint 22:06: true 64-bit gold 1321, boxed 5028 (not counted), judged 21011"
 12-26 22:06:43   git: pushing 1 commit(s) to origin main
 12-26 22:06:46   git: committed, pushed
@@ -149,16 +143,14 @@
 12-28 00:01:29   git: committed "checkpoint 00:01: true 64-bit gold 4292, boxed 1806 (not counted), judged 21011"
 12-28 00:01:29   git: pushing 1 commit(s) to origin main
 12-28 00:01:32   git: committed, pushed
+12-28 00:56:14 checkpoint: 12245 rows carry a FAIL line; committing and pushing
+12-28 00:56:14   git: recounting the README board (tools/status.py --no-build)
+12-28 00:57:56   git: adding changes
+12-28 00:57:59   git: committed "checkpoint 00:57: true 64-bit gold 4295, boxed 1806 (not counted), judged 21011"
+12-28 00:57:59   git: pushing 1 commit(s) to origin main
+12-28 00:58:02   git: committed, pushed
 
 == farm supervisor (last 120 lines) ==
-  relaunched worker 4 on 109 rows of the shared plan (pid 28420)
-  relaunched worker 14 on 24 rows of the shared plan (pid 30160)
-  relaunched worker 15 on 51 rows of the shared plan (pid 14816)
-  relaunched worker 19 on 106 rows of the shared plan (pid 26500)
-  merge +0 new / 432 updated / 36 machinery answers kept out | gold 6512 (trusted 6496) judged 21011 | last hour: 2661 rows booked, 663 of them gold | 1167 rows left in the plan | 20 of 20 workers alive
-  relaunched worker 2 on 226 rows (pid 10284)
-  relaunched worker 3 on 198 rows (pid 18748)
-  relaunched worker 5 on 118 rows (pid 13108)
   relaunched worker 0 on 244 rows of the shared plan (pid 11620)
   relaunched worker 7 on 122 rows of the shared plan (pid 23680)
   relaunched worker 8 on 40 rows of the shared plan (pid 3692)
@@ -271,6 +263,14 @@
   merge +0 new / 623 updated / 44 machinery answers kept out | gold 6520 (trusted 6504) judged 21011 | last hour: 2783 rows booked, 198 of them gold | 265 rows left in the plan | 20 of 20 workers alive
   relaunched worker 1 on 17 rows (pid 30468)
   relaunched worker 2 on 70 rows (pid 28276)
+  relaunched worker 0 on 84 rows of the shared plan (pid 26380)
+  relaunched worker 3 on 83 rows of the shared plan (pid 29540)
+  relaunched worker 4 on 41 rows of the shared plan (pid 4560)
+  relaunched worker 5 on 36 rows of the shared plan (pid 9268)
+  merge +0 new / 266 updated / 43 machinery answers kept out | gold 6520 (trusted 6504) judged 21011 | last hour: 1350 rows booked, 1 of them gold | 11 rows left in the plan | 9 of 20 workers alive
+  relaunched worker 0 on 10 rows of the shared plan (pid 8444)
+  relaunched worker 3 on 6 rows of the shared plan (pid 5812)
+  merge +0 new / 89 updated / 43 machinery answers kept out | gold 6520 (trusted 6504) judged 21011 | last hour: 249 rows booked, 0 of them gold | 0 rows left in the plan | 5 of 20 workers alive
 
 == repair lane (last 80 lines) ==
 16:05:23 repair lane: 1 server(s), 6 CPU trial judge(s), key set
