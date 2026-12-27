@@ -20,9 +20,9 @@ uintptr_t c_D3DXMatrixfDeterminant(uintptr_t arg_0x4, double *pnx_st, unsigned *
     d5 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((struct o_10028170_0 *)arg_0x4)->f_38) * ((double)((struct o_10028170_0 *)arg_0x4)->f_24)) - xi_fr(pnx_fcw, ((double)((struct o_10028170_0 *)arg_0x4)->f_28) * ((double)((struct o_10028170_0 *)arg_0x4)->f_34)));
     d6 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((struct o_10028170_0 *)arg_0x4)->f_3c) * ((double)((struct o_10028170_0 *)arg_0x4)->f_24)) - xi_fr(pnx_fcw, ((double)((struct o_10028170_0 *)arg_0x4)->f_34) * ((double)((struct o_10028170_0 *)arg_0x4)->f_2c)));
     d7 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, ((double)((struct o_10028170_0 *)arg_0x4)->f_28) * ((double)((struct o_10028170_0 *)arg_0x4)->f_3c)) - xi_fr(pnx_fcw, ((double)((struct o_10028170_0 *)arg_0x4)->f_38) * ((double)((struct o_10028170_0 *)arg_0x4)->f_2c)));
-    arg_0x4 = (float)((float)d2);
+    float f2 = (float)d2;
     d8 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d7 * ((double)t1->f_14)) - xi_fr(pnx_fcw, d6 * ((double)t1->f_18))) + xi_fr(pnx_fcw, d5 * ((double)t1->f_1c))) * ((double)t1->f_0)) - xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d7 * ((double)t1->f_10)) - xi_fr(pnx_fcw, d4 * ((double)t1->f_18))) + xi_fr(pnx_fcw, d3 * ((double)t1->f_1c))) * ((double)t1->f_4)));
-    d9 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, d8 + xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d6 * ((double)t1->f_10)) - xi_fr(pnx_fcw, d4 * ((double)t1->f_14))) + xi_fr(pnx_fcw, ((double)((uint32_t)arg_0x4)) * ((double)t1->f_1c))) * ((double)t1->f_8))) - xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d5 * ((double)t1->f_10)) - xi_fr(pnx_fcw, d3 * ((double)t1->f_14))) + xi_fr(pnx_fcw, ((double)((uint32_t)arg_0x4)) * ((double)t1->f_18))) * ((double)t1->f_c)));
+    d9 = xi_fr(pnx_fcw, xi_fr(pnx_fcw, d8 + xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d6 * ((double)t1->f_10)) - xi_fr(pnx_fcw, d4 * ((double)t1->f_14))) + xi_fr(pnx_fcw, ((double)f2) * ((double)t1->f_1c))) * ((double)t1->f_8))) - xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, xi_fr(pnx_fcw, d5 * ((double)t1->f_10)) - xi_fr(pnx_fcw, d3 * ((double)t1->f_14))) + xi_fr(pnx_fcw, ((double)f2) * ((double)t1->f_18))) * ((double)t1->f_c)));
     xi_fpush(pnx_st, pnx_top, d9);
     return (uintptr_t)t1;
     return 0u;

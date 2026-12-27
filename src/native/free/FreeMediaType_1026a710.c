@@ -16,7 +16,7 @@ void FreeMediaType(void *self, struct o_1026a710_1 *arg1, uint32_t in_edx, uintp
     {
         t1 = (uint32_t)arg1->f_44;
         *out_edx = in_edx;
-        XI_CALL((uintptr_t)g_103294a8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)t1);
+        XI_CALL((uintptr_t)g_103294a8, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 1u, (uintptr_t)t1);
         t2 = (uint32_t)(*out_edx);
         arg1->f_40 = 0u;
         arg1->f_44 = 0u;

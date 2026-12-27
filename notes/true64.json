@@ -1,8 +1,8 @@
 {
- "at": "2026-12-27T18:52:10",
+ "at": "2026-12-27T19:46:20",
  "boxed": 12361,
  "gold_boxed": 1806,
- "gold_true64": 4151,
+ "gold_true64": 4286,
  "judged": 21011,
  "must_become_pointers": {
   "field": 276,
@@ -30,7 +30,7 @@
  },
  "total": 21505,
  "true64": 8925,
- "trusted_true64": 4145,
+ "trusted_true64": 4280,
  "units": 21286,
- "waiting_for_judge": 1750
+ "waiting_for_judge": 689
 }

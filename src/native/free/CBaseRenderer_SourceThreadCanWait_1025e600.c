@@ -14,14 +14,14 @@ uint32_t CBaseRenderer_SourceThreadCanWait(struct o_1025e600_0 *self, uint32_t a
     }
     t1 = self->f_58;
     *out_edx = in_edx;
-    XI_CALL((uintptr_t)g_103291fc, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)t1);
+    XI_CALL((uintptr_t)g_103291fc, 0x4u, (uintptr_t)0u, (uintptr_t)self, (uintptr_t)1u, 1u, (uintptr_t)t1);
     t2 = (uint32_t)(*out_edx);
     *out_edx = t2;
     return 0u;
 L_1025e616:;
     t3 = self->f_58;
     *out_edx = in_edx;
-    XI_CALL((uintptr_t)g_103291c4, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)t3, (uintptr_t)t3);
+    XI_CALL((uintptr_t)g_103291c4, 0x4u, (uintptr_t)0u, (uintptr_t)t3, (uintptr_t)1u, 1u, (uintptr_t)t3);
     t4 = (uint32_t)(*out_edx);
     *out_edx = t4;
     return 0u;

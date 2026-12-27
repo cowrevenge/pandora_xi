@@ -1,5 +1,5 @@
 {
- "at": "2026-12-27T18:44:03",
+ "at": "2026-12-27T19:44:11",
  "cache": "on",
  "canary": {
   "at": "2026-12-26T12:02:57",
@@ -13,24 +13,24 @@
  },
  "cores": 16,
  "farm": {
-  "eta_hours": 0.5,
-  "provers": 18,
+  "eta_hours": 0.0,
+  "provers": 2,
   "status": {
-   "alive": 20,
-   "at": "2026-12-27T18:41:56",
-   "gold": 6389,
-   "gold_hour": 1093,
+   "alive": 13,
+   "at": "2026-12-27T19:42:39",
+   "gold": 6511,
+   "gold_hour": 144,
    "judged": 21011,
    "note": "",
    "paused": false,
    "pid": 5312,
-   "plan_left": 1242,
+   "plan_left": 23,
    "plan_started": 1798357475.0,
    "plan_total": 7595,
-   "rows_hour": 2603,
+   "rows_hour": 1174,
    "set_aside": 0,
-   "trusted": 6373,
-   "ts": 1798364516.8302808,
+   "trusted": 6495,
+   "ts": 1798368159.6605551,
    "workers": 20
   },
   "supervisor": "running"
@@ -39,13 +39,13 @@
  "git": {
   "ahead": 0,
   "branch": "main",
-  "changed": 9,
-  "head": "8328a3025 2026-12-27T17:49:53+09:00 checkpoint 17:49: true 64-bit gold 3141, boxed 1806 (not counted), judged 21011",
+  "changed": 25,
+  "head": "126f97c82 2026-12-27T18:52:11+09:00 checkpoint 18:52: true 64-bit gold 4151, boxed 1806 (not counted), judged 21011",
   "last": {
-   "at": "2026-12-27T17:43:55",
+   "at": "2026-12-27T18:44:03",
    "committed": true,
-   "head": "8328a3025",
-   "message": "checkpoint 17:49: true 64-bit gold 3141, boxed 1806 (not counted), judged 21011",
+   "head": "126f97c82",
+   "message": "checkpoint 18:52: true 64-bit gold 4151, boxed 1806 (not counted), judged 21011",
    "note": "",
    "pushed": true
   }
@@ -54,63 +54,63 @@
  "lane": {
   "running": true,
   "status": {
-   "at": "2026-12-27T18:44:00",
-   "blocked": 1697,
+   "at": "2026-12-27T19:44:08",
+   "blocked": 2207,
    "by_why": {
     "call args": {
-     "gold": 5,
-     "tried": 195
+     "gold": 9,
+     "tried": 225
     },
     "call count": {
      "gold": 5,
-     "tried": 274
+     "tried": 278
     },
     "callee-saved register": {
      "gold": 1,
-     "tried": 334
+     "tried": 338
     },
     "eax": {
-     "gold": 112,
-     "tried": 1898
+     "gold": 120,
+     "tried": 1996
     },
     "edx": {
      "gold": 27,
-     "tried": 623
+     "tried": 665
     },
     "esp": {
      "gold": 0,
-     "tried": 23
+     "tried": 35
     },
     "fault": {
-     "gold": 23,
-     "tried": 1085
+     "gold": 27,
+     "tried": 1100
     },
     "fpu control word": {
      "gold": 4,
      "tried": 82
     },
     "memory": {
-     "gold": 57,
-     "tried": 1219
+     "gold": 59,
+     "tried": 1271
     },
     "out-of-region write": {
      "gold": 2,
-     "tried": 624
+     "tried": 639
     },
     "st0": {
-     "gold": 2,
-     "tried": 18
+     "gold": 3,
+     "tried": 21
     }
    },
    "count": {
-    "failed": 1494,
-    "gold": 238,
-    "machinery": 24,
+    "failed": 1611,
+    "gold": 257,
+    "machinery": 25,
     "moved": 1,
-    "nochange": 4510,
+    "nochange": 4643,
     "nosource": 33,
-    "rejected": 109,
-    "sent": 1758
+    "rejected": 114,
+    "sent": 1894
    },
    "finishing": false,
    "in_flight": 16,
@@ -118,25 +118,25 @@
    "judges": 6,
    "judges_alive": 6,
    "pid": 29328,
-   "ready": 309,
-   "repaired": 236,
+   "ready": 545,
+   "repaired": 255,
    "servers": [
     {
-     "active": 15,
-     "calls": 552,
+     "active": 16,
+     "calls": 849,
      "model": "flash",
      "name": "basalt1",
-     "secs": 52457.3,
+     "secs": 109178.1,
      "slots": 16,
-     "tok_s": 250,
-     "tokens": 1698011,
+     "tok_s": 256,
+     "tokens": 2565017,
      "tune": "holding 16 (tok/s 2: 203, 4: 240, 8: 245, 16: 250)",
      "up": true,
      "url": "http://127.0.0.1:8092"
     }
    ],
-   "ts": 1798364640.9020457,
-   "waiting": 1971
+   "ts": 1798368248.5004826,
+   "waiting": 2733
   },
   "trial_judges": 6
  },
@@ -146,20 +146,20 @@
  "row_scale": 2.0,
  "threads": 32,
  "time": {
-  "calls": 2574,
-  "cl": 2228.2,
-  "compiled": 409,
-  "control": 8020.7,
-  "link": 2149.9,
-  "lock": 8.8,
-  "rows": 3556,
-  "run": 42413.9,
-  "self": 9402.9,
-  "shared": 66998,
-  "split": 2574,
-  "syntax": 1855.5,
-  "total": 59072.2,
-  "trial": 2019.4
+  "calls": 1110,
+  "cl": 924.1,
+  "compiled": 251,
+  "control": 2047.7,
+  "link": 804.1,
+  "lock": 3.6,
+  "rows": 1858,
+  "run": 31236.7,
+  "self": 7387.1,
+  "shared": 42319,
+  "split": 1110,
+  "syntax": 774.3,
+  "total": 41642.5,
+  "trial": 2753.9
  },
- "ts": 1798364643.0399642
+ "ts": 1798368251.0037568
 }

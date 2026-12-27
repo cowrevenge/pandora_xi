@@ -4,8 +4,8 @@
 
 void TargetMenu_GetEntryWord3E(struct o_10153100_0 *param_1, uintptr_t param_2, uintptr_t *out_eax)
 {
-    *out_eax = param_2;
-    if (((uint32_t)param_2 < 0) || (((int32_t)((int32_t)param_1->f_24)) <= ((int32_t)param_2)))
+    *out_eax = (uint32_t)param_2;
+    if (((int32_t)param_2 < 0) || (((int32_t)((int32_t)param_1->f_24)) <= ((int32_t)param_2)))
     {
         *out_eax = -1;
         return;

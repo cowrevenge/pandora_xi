@@ -14,7 +14,7 @@ uint32_t FreeBSTR(void *self, uint32_t *arg1, uint32_t in_edx, uintptr_t *out_ed
     return 1u;
 L_10266852:;
     *out_edx = in_edx;
-    XI_CALL((uintptr_t)g_10329310, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 2u, (uintptr_t)self, (uintptr_t)eax);
+    XI_CALL((uintptr_t)g_10329310, 0x10u, (uintptr_t)self, (uintptr_t)in_edx, (uintptr_t)0u, 1u, (uintptr_t)eax);
     t1 = (uint32_t)(*out_edx);
     *out_edx = t1;
     return 0u;

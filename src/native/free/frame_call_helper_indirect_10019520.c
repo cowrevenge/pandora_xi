@@ -5,10 +5,11 @@
 uint32_t frame_call_helper_indirect(struct o_10019520_0 *self, uint32_t eax, uint32_t edx, uintptr_t *out_eax, uintptr_t *out_edx)
 {
     uint32_t target = g_10329400;
-    *out_eax = XI_CALL((uintptr_t)target, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
+    uint32_t result = (uint32_t)XI_CALL((uintptr_t)target, 0x10u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 0u);
+    *out_eax = result;
     *out_edx = edx;
-    self->f_18 = eax;
-    return eax;
+    self->f_18 = result;
+    return result;
     return 0u;
 }
 

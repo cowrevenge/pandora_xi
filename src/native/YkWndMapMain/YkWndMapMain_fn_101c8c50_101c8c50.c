@@ -7,15 +7,16 @@ void YkWndMapMain_fn_101c8c50(uintptr_t param_1, uintptr_t param_2, uintptr_t *o
     *out_ecx = param_1;
     uint32_t uVar1;
     uVar1 = 0xffffffff;
-    if (0 < (uint32_t)param_2)
+    int32_t count = (int32_t)(uint32_t)param_2;
+    if (0 < count)
     {
         do
         {
-            uVar1 = (uVar1 >> 8) ^ ((uint32_t *)&g_1037cdf4.a_0[0].p_9c)[(int32_t)((uVar1 & 0xff) ^ ((uint32_t)(*((uint8_t *)param_1))))];
-            param_1 = (uintptr_t)(((uint8_t *)param_1) + (1));
-            param_2 = (uint32_t)param_2 + (-1);
+            uVar1 = (uVar1 >> 8) ^ ((uint32_t *)&g_1037cdf4.a_0[0].p_9c)[(int32_t)((uVar1 & 0xff) ^ ((uint32_t)(*((uint8_t *)(uintptr_t)(uint32_t)param_1))))];
+            param_1 = (uintptr_t)((uint32_t)param_1 + 1u);
+            count = count + (-1);
         }
-        while (((uint32_t)param_2) != 0);
+        while (count != 0);
     }
     *out_eax = (uint32_t)(~uVar1);
     return;
