@@ -3147,7 +3147,7 @@ entry	state	tier	needs	file
 100f09d0	true64	fail	-	free/gcMyroomEnter_100f09d0.c
 100f0a10	true64	fail	-	free/gcMyroomExit_100f0a10.c
 100f0a40	true64	fail	-	free/send_0x0CB_myroom_is_100f0a40.c
-100f0a80	true64	fail	-	free/send_0x0CD_100f0a80.c
+100f0a80	true64	noisy	-	free/send_0x0CD_100f0a80.c
 100f0ad0	true64	noisy	-	free/send_0x0CE_100f0ad0.c
 100f0b20	true64	fail	-	free/send_0x0CF_100f0b20.c
 100f0b60	true64	fail	-	free/send_0x0D0_100f0b60.c
@@ -5369,7 +5369,7 @@ entry	state	tier	needs	file
 101aec00	true64	gold	-	free/FsSkb_bit_math_small_101aec00.c
 101aec20	true64	gold	-	free/FsSkb_isKatakana_101aec20.c
 101af0c0	true64	fail	-	free/FsSkb_logic_small_101af0c0.c
-101af6f0	true64	silver	-	FsSkb/FsSkb_FsSkb_paste_shape_item_101af6f0.c
+101af6f0	true64	gold	-	FsSkb/FsSkb_FsSkb_paste_shape_item_101af6f0.c
 101afbe0	true64	gold	-	free/FsSkb__onShift_101afbe0.c
 101afce0	true64	gold	-	free/FsKeyLayoutMenu_menu_key_topu_shared_step_101afce0.c
 101afd10	true64	gold	-	free/FsKeyLayoutMenu_menu_key_topu_shared_step_inner_step_101afd10.c
