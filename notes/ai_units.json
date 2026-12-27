@@ -71,6 +71,18 @@
   "ts": "2026-12-27T17:52:54",
   "was": "eax"
  },
+ "1000d600": {
+  "attempt": 2,
+  "file": "src/native/CEnv/CEnv_CEnv_UpdateStereoMode_wrapper_1000d600.c",
+  "hsha": "2f1ce964d7183d9f31de8e648c234fde7aa2496a",
+  "inc": {
+   "CEnv_UpdateStereoMode_1000d630.h": "a32fd8f4044dc9414e5232da703758cd5b11a1ed"
+  },
+  "model": "qwen4",
+  "sha": "e9a2abe756eb64209fd31e039161e1a39f2a210f",
+  "ts": "2026-12-27T20:04:03",
+  "was": "fault"
+ },
  "1000eec0": {
   "attempt": 1,
   "file": "src/native/free/call_CharNextA_1000eec0.c",
@@ -169,6 +181,18 @@
   "sha": "12d5e1e6655aead4f33a90ea57f489797a47cddb",
   "ts": "2026-12-26T14:30:57",
   "was": "eax"
+ },
+ "100340f0": {
+  "attempt": 2,
+  "file": "src/native/free/Quat_SetIdentityChained_wrapper_100340f0.c",
+  "hsha": "6897f88a30e7815abd43bd79d93ec2dd2f7e13cb",
+  "inc": {
+   "Quat_SetIdentityChained_10032a40.h": "4dbbaedcc9adf65b603affeefbe92d2007fed4fb"
+  },
+  "model": "qwen4",
+  "sha": "b8837e659ce6c3bd2148ca768de9dc6ca1e1bda5",
+  "ts": "2026-12-27T20:06:38",
+  "was": "fault"
  },
  "100369a0": {
   "attempt": 1,
@@ -1477,6 +1501,18 @@
   "sha": "262308f5c259f0a3e8fc2aee530a15f47fa51bc7",
   "ts": "2026-12-26T15:21:34",
   "was": "callee-saved register"
+ },
+ "1019e800": {
+  "attempt": 1,
+  "file": "src/native/free/XiEvent_open_password_window_inner_step_1019e800.c",
+  "hsha": "d7217b7a590e94db39c9431b119eb6a6aa01ce51",
+  "inc": {
+   "XiEvent_open_password_window_inner_step_inner_step_1019dfa0.h": "209968206b2463d6c88c50030d6811b2139f67b6"
+  },
+  "model": "flash",
+  "sha": "2ae8c6a9360c75479466ea129d0f6dd93887df4f",
+  "ts": "2026-12-27T20:17:38",
+  "was": "fault"
  },
  "1019ea00": {
   "attempt": 2,
