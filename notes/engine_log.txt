@@ -1,12 +1,4 @@
 == conductor (last 150 lines) ==
-12-26 12:01:54 conductor up (pid 33204). farm {"workers": 20, "chunk": 4, "budget_secs": 1200, "prover_timeout_secs": 600, "cl_mp": 2, "pools": "calls,stale,judge/pool_boot_unjudged256.json"}, lane 6, push every 60 min
-12-26 12:01:54 started the repair lane (pid 36396)
-12-26 12:02:25 ending the old supervisor [23232]; its 4 worker(s) finish what they hold
-12-26 12:02:25 canary: judging known-gold rows through the shared object cache before the farm uses it
-12-26 12:02:57 canary: 12 of 12 gold - the shared cache is good
-12-26 12:03:11 starting the farm: 20 workers, chunk 4, pools calls,stale,judge/pool_boot_unjudged256.json, shared cache on
-12-26 12:03:32 finish asked of the farm and of the repair lane
-12-26 12:06:50 started the repair lane (pid 35232)
 12-26 12:10:54 starting the farm: 20 workers, chunk 4, pools calls,stale,judge/pool_boot_unjudged256.json, shared cache on
 12-26 13:02:11 checkpoint: 1818 rows carry a FAIL line; committing and pushing
 12-26 13:02:11   git: recounting the README board (tools/status.py --no-build)
@@ -141,57 +133,24 @@
 12-27 08:01:09   git: committed "checkpoint 08:01: true 64-bit gold 3075, boxed 3406 (not counted), judged 21011"
 12-27 08:01:09   git: pushing 1 commit(s) to origin main
 12-27 08:01:12   git: committed, pushed
+12-27 08:59:31 checkpoint: 9981 rows carry a FAIL line; committing and pushing
+12-27 08:59:31   git: recounting the README board (tools/status.py --no-build)
+12-27 09:01:00   git: adding changes
+12-27 09:01:02   git: committed "checkpoint 09:01: true 64-bit gold 3075, boxed 3406 (not counted), judged 21011"
+12-27 09:01:02   git: pushing 1 commit(s) to origin main
+12-27 09:01:05   git: committed, pushed
+12-27 15:29:01 conductor up (pid 26296). farm {"workers": 20, "chunk": 4, "budget_secs": 1200, "prover_timeout_secs": 600, "cl_mp": 2, "pools": "calls,stale,judge/pool_boot_unjudged256.json"}, lane 6, push every 60 min
+12-27 15:29:03 starting the farm: 20 workers, chunk 4, pools calls,stale,judge/pool_boot_unjudged256.json, shared cache on
+12-27 15:42:03 conductor up (pid 31684). farm {"workers": 20, "chunk": 4, "budget_secs": 1200, "prover_timeout_secs": 600, "cl_mp": 2, "pools": "calls,stale,judge/pool_boot_unjudged256.json"}, lane 6, push every 60 min
+12-27 15:42:05 starting the farm: 20 workers, chunk 4, pools calls,stale,judge/pool_boot_unjudged256.json, shared cache on
+12-27 15:42:10 started the repair lane (pid 6028)
+12-27 16:05:16 conductor up (pid 24228). farm {"workers": 20, "chunk": 4, "budget_secs": 1200, "prover_timeout_secs": 600, "cl_mp": 2, "pools": "calls,stale,judge/pool_boot_unjudged256.json"}, lane 6, push every 60 min
+12-27 16:05:18 starting the farm: 20 workers, chunk 4, pools calls,stale,judge/pool_boot_unjudged256.json, shared cache on
+12-27 16:05:23 started the repair lane (pid 7332)
+12-27 16:05:39 finish asked of the farm and of the repair lane
+12-27 16:15:50 everything finished its job: last commit and push
 
 == farm supervisor (last 120 lines) ==
-  calls: 11833 calling units hold a verdict older than their code; 1150 can pass now and go first, 10683 wait on a callee that is not gold yet
-  true 64-bit only: 139 of 11833 rows may be judged, 11694 still hold 32-bit addresses (notes/true64.tsv)
-  pool calls worker 0: 20 rows
-  pool calls worker 1: 20 rows
-  pool calls worker 2: 20 rows
-  pool calls worker 3: 20 rows
-  pool calls worker 4: 20 rows
-  pool calls worker 5: 19 rows
-  pool calls worker 6: 19 rows
-  stale: 385 rows had a callee proven to move, 1297 gold, 12140 other to re-ask (callee stamp on)
-  true 64-bit only: 313 of 13822 rows may be judged, 13509 still hold 32-bit addresses (notes/true64.tsv)
-  pool stale worker 7: 25 rows
-  pool stale worker 8: 25 rows
-  pool stale worker 9: 25 rows
-  pool stale worker 10: 25 rows
-  pool stale worker 11: 25 rows
-  pool stale worker 12: 25 rows
-  pool stale worker 13: 24 rows
-  true 64-bit only: 190 of 649 rows may be judged, 459 still hold 32-bit addresses (notes/true64.tsv)
-  pool pool_boot_unjudged256 worker 14: 2 rows
-  pool pool_boot_unjudged256 worker 15: 2 rows
-  pool pool_boot_unjudged256 worker 16: 2 rows
-  pool pool_boot_unjudged256 worker 17: 2 rows
-  pool pool_boot_unjudged256 worker 18: 1 rows
-  pool pool_boot_unjudged256 worker 19: 1 rows
-  2 rows still carry an old stamp but nothing changed since they were asked: not asked again
-  plan finished, new plan: 322 rows
-  merge +0 new / 0 updated / 43 machinery answers kept out | gold 6483 (trusted 6460) judged 21011 | last hour: 55 rows booked, 34 of them gold | 268 rows left in the plan | 0 of 20 workers alive
-  merge +0 new / 320 updated / 43 machinery answers kept out | gold 6482 (trusted 6459) judged 21011 | last hour: 322 rows booked, 171 of them gold | 0 rows left in the plan | 14 of 20 workers alive
-  calls: 11834 calling units hold a verdict older than their code; 1151 can pass now and go first, 10683 wait on a callee that is not gold yet
-  true 64-bit only: 140 of 11834 rows may be judged, 11694 still hold 32-bit addresses (notes/true64.tsv)
-  pool calls worker 0: 1 rows
-  pool calls worker 1: 0 rows
-  pool calls worker 2: 0 rows
-  pool calls worker 3: 0 rows
-  pool calls worker 4: 0 rows
-  pool calls worker 5: 0 rows
-  pool calls worker 6: 0 rows
-  stale: 385 rows had a callee proven to move, 1296 gold, 12141 other to re-ask (callee stamp on)
-  true 64-bit only: 313 of 13822 rows may be judged, 13509 still hold 32-bit addresses (notes/true64.tsv)
-  pool stale: empty
-  true 64-bit only: 190 of 649 rows may be judged, 459 still hold 32-bit addresses (notes/true64.tsv)
-  pool judge/pool_boot_unjudged256.json: empty
-  480 rows still carry an old stamp but nothing changed since they were asked: not asked again
-  plan finished, new plan: 1 rows
-  merge +0 new / 0 updated / 43 machinery answers kept out | gold 6482 (trusted 6459) judged 21011 | last hour: 47 rows booked, 0 of them gold | 0 rows left in the plan | 0 of 20 workers alive
-  calls: 11834 calling units hold a verdict older than their code; 1151 can pass now and go first, 10683 wait on a callee that is not gold yet
-  true 64-bit only: 140 of 11834 rows may be judged, 11694 still hold 32-bit addresses (notes/true64.tsv)
-  pool calls worker 0: 20 rows
   pool calls worker 1: 20 rows
   pool calls worker 2: 20 rows
   pool calls worker 3: 20 rows
@@ -263,18 +222,57 @@
   2 rows still carry an old stamp but nothing changed since they were asked: not asked again
   plan finished, new plan: 322 rows
   merge +0 new / 0 updated / 43 machinery answers kept out | gold 6482 (trusted 6459) judged 21011 | last hour: 55 rows booked, 34 of them gold | 268 rows left in the plan | 0 of 20 workers alive
+  merge +0 new / 319 updated / 44 machinery answers kept out | gold 6482 (trusted 6459) judged 21011 | last hour: 322 rows booked, 171 of them gold | 0 rows left in the plan | 14 of 20 workers alive
+  calls: 11834 calling units hold a verdict older than their code; 1151 can pass now and go first, 10683 wait on a callee that is not gold yet
+  true 64-bit only: 140 of 11834 rows may be judged, 11694 still hold 32-bit addresses (notes/true64.tsv)
+  pool calls worker 0: 20 rows
+  pool calls worker 1: 20 rows
+  pool calls worker 2: 20 rows
+  pool calls worker 3: 20 rows
+  pool calls worker 4: 20 rows
+  pool calls worker 5: 20 rows
+  pool calls worker 6: 20 rows
+  stale: 385 rows had a callee proven to move, 1296 gold, 12141 other to re-ask (callee stamp on)
+  true 64-bit only: 313 of 13822 rows may be judged, 13509 still hold 32-bit addresses (notes/true64.tsv)
+  pool stale worker 7: 25 rows
+  pool stale worker 8: 25 rows
+  pool stale worker 9: 25 rows
+  pool stale worker 10: 25 rows
+  pool stale worker 11: 25 rows
+  pool stale worker 12: 24 rows
+  pool stale worker 13: 24 rows
+  true 64-bit only: 190 of 649 rows may be judged, 459 still hold 32-bit addresses (notes/true64.tsv)
+  pool pool_boot_unjudged256 worker 14: 2 rows
+  pool pool_boot_unjudged256 worker 15: 2 rows
+  pool pool_boot_unjudged256 worker 16: 2 rows
+  pool pool_boot_unjudged256 worker 17: 2 rows
+  pool pool_boot_unjudged256 worker 18: 1 rows
+  pool pool_boot_unjudged256 worker 19: 1 rows
+  reservoir holds 323 rows
+drain230: pool 323 rows across 20 workers
+   worker 0: 20 rows -> pool_w0.json
+   worker 1: 20 rows -> pool_w1.json
+   worker 2: 20 rows -> pool_w2.json
+   worker 3: 20 rows -> pool_w3.json
+   worker 4: 20 rows -> pool_w4.json
+   worker 5: 20 rows -> pool_w5.json
+   worker 6: 20 rows -> pool_w6.json
+   worker 7: 25 rows -> pool_w7.json
+   worker 8: 25 rows -> pool_w8.json
+   worker 9: 25 rows -> pool_w9.json
+   worker 10: 25 rows -> pool_w10.json
+   worker 11: 25 rows -> pool_w11.json
+   worker 12: 24 rows -> pool_w12.json
+   worker 13: 24 rows -> pool_w13.json
+   worker 14: 2 rows -> pool_w14.json
+   worker 15: 2 rows -> pool_w15.json
+   worker 16: 2 rows -> pool_w16.json
+   worker 17: 2 rows -> pool_w17.json
+   worker 18: 1 rows -> pool_w18.json
+   worker 19: 1 rows -> pool_w19.json
+drain230: finish asked - every worker booked its chunk and left; supervisor ends
 
 == repair lane (last 80 lines) ==
-18:03:07 finish asked: requests and trials in flight complete, nothing new starts
-18:03:16 GOLD 100f12c0 (eax -> gold, flash, attempt 1) installed
-18:03:19 repair lane: finished
-18:32:44 repair lane: 2 server(s), 6 CPU trial judge(s), key set
-18:32:44 basalt1 is up at http://127.0.0.1:8092, model flash
-18:32:44 basalt2 is up at http://127.0.0.1:8091, model qwen4
-18:34:14 GOLD 102bc4a0 (memory -> gold, flash, attempt 1) installed
-18:35:44 GOLD 102250f0 (memory -> gold, qwen4, attempt 1) installed
-18:35:47 GOLD 1027a8c0 (memory -> gold, flash, attempt 1) installed
-18:36:29 GOLD 1029a440 (fault -> gold, qwen4, attempt 1) installed
 18:36:51 GOLD 101a78a0 (memory -> gold, flash, attempt 1) installed
 18:37:03 GOLD 100fe150 (memory -> gold, qwen4, attempt 1) installed
 18:37:15 GOLD 102c26c3 (memory -> gold, qwen4, attempt 1) installed
@@ -345,3 +343,13 @@
 23:44:54 basalt1: runs 2 at once. tok/s measured: 2: 261, 4: 250, 8: 251, 16: 255
 23:47:45 GOLD 10135e50 (out-of-region write -> gold, flash, attempt 2) installed
 23:49:37 GOLD 1011b900 (eax -> gold, qwen4, attempt 1) installed
+15:42:10 repair lane: 2 server(s), 6 CPU trial judge(s), key set
+15:42:10 basalt1 starts with 2 request(s) at once, moves between 2 and 16 to what is fastest
+15:42:10 basalt2 starts with 2 request(s) at once, moves between 2 and 16 to what is fastest
+15:42:10 basalt1 is up at http://127.0.0.1:8092, model flash
+15:42:10 basalt2 is up at http://127.0.0.1:8091, model qwen4
+16:05:23 repair lane: 1 server(s), 6 CPU trial judge(s), key set
+16:05:23 basalt1 starts with 2 request(s) at once, moves between 2 and 16 to what is fastest
+16:05:23 basalt1 is up at http://127.0.0.1:8092, model flash
+16:05:41 finish asked: requests and trials in flight complete, nothing new starts
+16:06:39 repair lane: finished

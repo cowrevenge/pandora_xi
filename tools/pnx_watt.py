@@ -1,12 +1,17 @@
-"""GPU power watchdog - user's ask 2026-12-26, after the second PSU failure.
+"""GPU power watchdog - user's ask 2026-12-26 (after the second PSU failure); fixed 2026-12-27.
 
 Samples both GPUs once a second. If either card's power.draw is over the limit (default 300 W)
-in two consecutive samples (a single nvidia-smi glitch must not shut the machine down), the box
-is shut down: shutdown /s /t 10, reason logged first. The caps (-pl 250, -lgc 180,2350) mean a
-card over ~300 W has LOST its cap - the next thing that grows is the PSU's smoke.
+in two consecutive samples (a single nvidia-smi glitch must not act), the campaign's FFXI work
+is STOPPED: every pandora_xi engine/farm/lane/installer process is killed and
+build/engine/WANTED is removed so nothing revives. The machine is NEVER shut down - the old
+shutdown action killed the box on ordinary overdraw and stopped the user from even booting;
+it is gone for good.
+
+The watchdog keeps running after it acts: if work is restarted while a card is still over the
+limit, the new work is stopped too (STOP_COOLDOWN seconds between stop passes).
 
 Writes build/watt/status.json every sample for the panel; log: build/watt/watch.log.
-Run windowless. Args: [limit_watts]. Env PNX_WATT_DRY=1 logs what it would do and never shuts down.
+Run windowless. Args: [limit_watts]. Env PNX_WATT_DRY=1 logs what it would do and never acts.
 """
 import json
 import os
@@ -23,6 +28,18 @@ STATUS = os.path.join(OUT, 'status.json')
 LIMIT = float(sys.argv[1]) if len(sys.argv) > 1 else 300.0
 DRY = os.environ.get('PNX_WATT_DRY') == '1'
 NOWIN = 0x08000000 if os.name == 'nt' else 0
+STOP_COOLDOWN = 60.0
+
+# Command-line markers of the campaign's own work. Deliberately NOT here: pnx_panel (the
+# user's panel), the basalt model servers (serve.server / basalt.exe), and the drop
+# installers (install_true64.py / install_type64.py) - an installer is CPU-only until it
+# starts the engine at its end, and killing one halfway through its file writes is a
+# corruption risk. The engine and farm processes an installer spawns ARE matched here.
+WORK_MARKS = ('pnx_conductor', 'drain230', 'queue32', 'pnx_ai', 'pnx_tune', 'pnx_render',
+              'repair_gpu', 'pnx_true64')
+
+PS_LIST = ('Get-CimInstance Win32_Process -Filter "Name=\'python.exe\' or Name=\'pythonw.exe\'" '
+           '| ForEach-Object { if ($_.CommandLine) { [string]$_.ProcessId + [char]9 + $_.CommandLine } }')
 
 
 def say(msg):
@@ -49,19 +66,97 @@ def sample():
     return rows
 
 
+def find_work():
+    """(pid, command) for the campaign's python processes; never the panel, never a model server."""
+    me = os.getpid()
+    hits = []
+    try:
+        p = subprocess.run(['powershell', '-NoProfile', '-Command', PS_LIST],
+                           capture_output=True, text=True, timeout=60, creationflags=NOWIN)
+    except Exception as exc:                        # noqa: BLE001 - failing to list is not a reason to act blind
+        say('process list failed: %r' % (exc,))
+        return hits
+    for ln in (p.stdout or '').splitlines():
+        pid_txt, _, cmd = ln.partition('\t')
+        cmd = cmd.strip()
+        if not cmd or 'pnx_watt' in cmd or 'pnx_panel' in cmd:
+            continue
+        if not any(m in cmd for m in WORK_MARKS):
+            continue
+        try:
+            hits.append((int(pid_txt), cmd[:140]))
+        except ValueError:
+            pass
+    return hits
+
+
+def stop_work(tripped):
+    say('GPU %s %s at %.0f W (cap says %.0f W): stopping the FFXI work; the box stays up'
+        % (tripped['i'], tripped['name'], tripped['draw'], tripped['cap']))
+    wanted = os.path.join(ROOT, 'build', 'engine', 'WANTED')
+    try:
+        if os.path.exists(wanted):
+            os.remove(wanted)
+            say('removed build/engine/WANTED so nothing revives')
+    except OSError as exc:
+        say('WANTED removal failed: %r' % (exc,))
+    hits = find_work()
+    if not hits:
+        say('no campaign work processes were running')
+        return
+    for pid, cmd in sorted(hits):
+        if DRY:
+            say('dry run: would taskkill /T /F pid %d (%s)' % (pid, cmd))
+            continue
+        try:
+            r = subprocess.run(['taskkill', '/T', '/F', '/PID', str(pid)],
+                               capture_output=True, text=True, timeout=30, creationflags=NOWIN)
+            first = ((r.stdout or '') + (r.stderr or '')).strip().splitlines()
+            say('pid %d: %s' % (pid, first[0] if first else 'exit %d' % r.returncode))
+        except Exception as exc:                    # noqa: BLE001
+            say('pid %d: kill failed: %r' % (pid, exc))
+
+
+def other_instance():
+    """True if another pnx_watt python process is already running (a logon-task instance and a
+    manual start must not double up; the first one standing keeps the post)."""
+    me = os.getpid()
+    try:
+        p = subprocess.run(['powershell', '-NoProfile', '-Command', PS_LIST],
+                           capture_output=True, text=True, timeout=60, creationflags=NOWIN)
+    except Exception:                                 # noqa: BLE001 - can't tell: assume we are alone
+        return False
+    for ln in (p.stdout or '').splitlines():
+        pid_txt, _, cmd = ln.partition('\t')
+        if 'pnx_watt' not in cmd:
+            continue
+        try:
+            if int(pid_txt) != me:
+                return True
+        except ValueError:
+            pass
+    return False
+
+
 def main():
-    say('watchdog up: every GPU must stay under %.0f W (2 samples in a row), dry_run=%s' % (LIMIT, DRY))
+    if other_instance():
+        say('another watchdog instance is already running: this one stands down')
+        return
+    say('watchdog up: any GPU over %.0f W twice in a row -> the FFXI work is STOPPED, the box is never shut down (dry_run=%s)'
+        % (LIMIT, DRY))
     over = {}
-    while True:                                          # ends only by shutdown
+    last_stop = [0.0]
+    while True:
         try:
             rows = sample()
-        except Exception as exc:                         # noqa: BLE001 - a bad sample is not a trip
+        except Exception as exc:                        # noqa: BLE001 - a bad sample is not a trip
             say('sample failed: %r' % (exc,))
             rows = []
         st = {'at': time.strftime('%Y-%m-%dT%H:%M:%S'), 'limit_w': LIMIT, 'gpus': rows,
-              'dry_run': DRY, 'trips': over.copy()}
+              'dry_run': DRY, 'trips': over.copy(), 'action': 'stop_ffxi_work_only'}
         with open(STATUS, 'w', encoding='utf-8') as fh:
             json.dump(st, fh, indent=1)
+        tripped = None
         for r in rows:
             key = r['i']
             if r['draw'] > LIMIT:
@@ -69,18 +164,15 @@ def main():
                 if over[key] == 1 or over[key] % 5 == 0:
                     say('OVER: GPU %s %s drawing %.0f W (cap says %.0f W), %d sample(s) in a row'
                         % (key, r['name'], r['draw'], r['cap'], over[key]))
-                if over[key] >= 2:
-                    say('TRIP: GPU %s over %.0f W twice in a row -> shutting the box down in 10 s'
-                        % (key, LIMIT))
-                    if not DRY:
-                        subprocess.run(['shutdown', '/s', '/t', '10',
-                                        '/c', 'GPU power watchdog: GPU %s drew %.0f W over a %.0f W limit'
-                                        % (key, r['draw'], LIMIT)], creationflags=NOWIN)
-                    else:
-                        say('dry run: not shutting down')
-                    return
+                if over[key] >= 2 and tripped is None:
+                    tripped = r
             else:
                 over[key] = 0
+        if tripped is not None and time.time() - last_stop[0] >= STOP_COOLDOWN:
+            say('TRIP: GPU %s over %.0f W twice in a row' % (tripped['i'], LIMIT))
+            stop_work(tripped)
+            last_stop[0] = time.time()
+            over = dict.fromkeys(over, 0)             # fresh window: keep watching, don't spam
         time.sleep(1.0)
 
 

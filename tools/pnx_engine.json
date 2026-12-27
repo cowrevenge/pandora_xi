@@ -22,12 +22,6 @@
         "url": "http://127.0.0.1:8092",
         "model": "",
         "slots": 2
-      },
-      {
-        "name": "basalt2",
-        "url": "http://127.0.0.1:8091",
-        "model": "",
-        "slots": 2
       }
     ]
   },
