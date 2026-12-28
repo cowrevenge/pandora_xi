@@ -29,7 +29,20 @@ LIFTED = os.path.join(ROOT, 'vendor', 'cow_ffxi_disassembly', 'src', 'lifted')
 NATIVE = os.path.join(ROOT, 'src', 'native')
 
 SERVER = os.environ.get('PNX_GPU_SERVER', 'http://127.0.0.1:8080')
-API_KEY = os.environ.get('PNX_GPU_KEY', '345!2')
+def _api_key():
+    """The model key comes from the environment or the lane's key file - never a copy baked
+    into this public tool (TODO 11, 2026-12-28)."""
+    k = os.environ.get('PNX_GPU_KEY')
+    if k:
+        return k.strip()
+    try:
+        with open(os.path.join(ROOT, 'build', 'ai_lane', 'key.txt'), encoding='utf-8') as fh:
+            return fh.readline().strip()
+    except OSError:
+        return ''
+
+
+API_KEY = _api_key()
 MODEL = os.environ.get('PNX_GPU_MODEL', 'qwen3.8-flash-next-nvfp4-abliterated-qad')
 
 SYSTEM = (

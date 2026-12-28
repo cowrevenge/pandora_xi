@@ -240,7 +240,7 @@ def _paths_of_235(entry):
             if p:
                 out.append(p)
         rec = _registry235().get(entry) or {}
-        up = _unit_paths_235().get(entry)
+        up = _J235_unit_paths().get(entry)
         if up and rec.get('name'):
             hp = os.path.join(os.path.dirname(up), '%s_%s.h' % (rec.get('name'), entry))
             out.append(hp)
@@ -267,6 +267,17 @@ def _J235_native_files_for(entry):
         return _JN.native_files_for(entry)
     except Exception:                              # noqa: BLE001
         return []
+
+
+def _J235_unit_paths():
+    """entry -> installed unit path. The map lives in judge_native (cached walk); calling a
+    name that was never defined here silently cost this gate its unit/header paths."""
+    try:
+        sys.path.insert(0, os.path.join(ROOT, 'tools'))
+        import judge_native as _JN
+        return _JN._unit_paths_235()
+    except Exception:                              # noqa: BLE001
+        return {}
 
 
 _REG235 = None

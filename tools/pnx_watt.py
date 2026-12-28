@@ -154,8 +154,33 @@ def other_instance():
     return False
 
 
+def claim_post():
+    """True if this instance may run. A named mutex is the real guard (the process-list sniff
+    depends on powershell and can hiccup); the list check stays as the cross-session backstop.
+    Both guards fail-open ON PURPOSE: two watchdogs is a nuisance, none is the danger."""
+    global _MUTEX
+    try:
+        import ctypes
+        for name in ('Global\\pnx_watt_watchdog', 'Local\\pnx_watt_watchdog'):
+            h = ctypes.windll.kernel32.CreateMutexW(None, False, name)
+            if h:
+                err = ctypes.windll.kernel32.GetLastError()
+                _MUTEX = h                                     # keep the handle for our lifetime
+                if err == 183:                                 # ERROR_ALREADY_EXISTS
+                    return False
+                break                                          # created: session-level claim held
+            if ctypes.windll.kernel32.GetLastError() != 5:     # 5 = no privilege for Global: try Local
+                break
+    except Exception:                             # noqa: BLE001 - no mutex: fall back to the list check
+        pass
+    return not other_instance()
+
+
+_MUTEX = None
+
+
 def main():
-    if other_instance():
+    if not claim_post():
         say('another watchdog instance is already running: this one stands down')
         return
     lim = read_limits()
