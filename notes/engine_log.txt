@@ -1,10 +1,4 @@
 == conductor (last 150 lines) ==
-12-28 08:29:00   git: pushing 1 commit(s) to origin main
-12-28 08:29:02   git: committed, pushed
-12-28 08:29:02 conductor ends
-12-28 08:36:41 conductor up (pid 11596). farm {"workers": 20, "chunk": 4, "budget_secs": 1200, "prover_timeout_secs": 600, "cl_mp": 2, "pools": "calls,stale,judge/pool_boot_unjudged256.json"}, lane 6, push every 60 min
-12-28 08:36:42 starting the farm: 20 workers, chunk 4, pools calls,stale,judge/pool_boot_unjudged256.json, shared cache on
-12-28 08:36:47 started the repair lane (pid 2080)
 12-28 09:36:52 checkpoint: 12635 rows carry a FAIL line; committing and pushing
 12-28 09:36:52   git: recounting the README board (tools/status.py --no-build)
 12-28 09:43:57   git: adding changes
@@ -149,9 +143,14 @@ fatal: index file corrupt
 12-29 05:12:17   git: committed "checkpoint 05:12: true 64-bit gold 5271, boxed 1436 (not counted), judged 21011"
 12-29 05:12:17   git: pushing 1 commit(s) to origin main
 12-29 05:12:20   git: committed, pushed
+12-29 06:10:53 checkpoint: 13604 rows carry a FAIL line; committing and pushing
+12-29 06:10:53   git: recounting the README board (tools/status.py --no-build)
+12-29 06:12:17   git: adding changes
+12-29 06:12:19   git: committed "checkpoint 06:12: true 64-bit gold 5271, boxed 1436 (not counted), judged 21011"
+12-29 06:12:19   git: pushing 1 commit(s) to origin main
+12-29 06:12:22   git: committed, pushed
 
 == farm supervisor (last 120 lines) ==
-  relaunched worker 15 on 252 rows of the shared plan (pid 9284)
   merge +0 new / 319 updated / 94 machinery answers kept out | gold 6790 (trusted 6776) judged 21011 | last hour: 656 rows booked, 374 of them gold | 4576 rows left in the plan | 20 of 20 workers alive
   finishing: 19 worker(s) still on their current chunk
   finishing: 1 worker(s) still on their current chunk
@@ -271,6 +270,7 @@ drain230: pool 5229 rows across 20 workers
   relaunched worker 5 on 7 rows (pid 21376)
   merge +0 new / 82 updated / 1018 machinery answers kept out | gold 6794 (trusted 6780) judged 21011 | last hour: 436 rows booked, 0 of them gold | 0 rows left in the plan | 3 of 20 workers alive
   merge +0 new / 0 updated / 1018 machinery answers kept out | gold 6794 (trusted 6780) judged 21011 | last hour: 11 rows booked, 0 of them gold | 0 rows left in the plan | 1 of 20 workers alive
+  merge +0 new / 0 updated / 1018 machinery answers kept out | gold 6794 (trusted 6780) judged 21011 | last hour: 0 rows booked, 0 of them gold | 0 rows left in the plan | 1 of 20 workers alive
 
 == repair lane (last 80 lines) ==
 17:05:42 basalt1 starts with 16 request(s) at once, moves between 2 and 16 to what is fastest
