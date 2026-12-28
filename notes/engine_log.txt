@@ -1,12 +1,4 @@
 == conductor (last 150 lines) ==
-12-28 02:56:34 checkpoint: 12245 rows carry a FAIL line; committing and pushing
-12-28 02:56:34   git: recounting the README board (tools/status.py --no-build)
-12-28 02:57:53   git: adding changes
-12-28 02:57:55   git: committed "checkpoint 02:57: true 64-bit gold 4295, boxed 1806 (not counted), judged 21011"
-12-28 02:57:55   git: pushing 1 commit(s) to origin main
-12-28 02:57:57   git: committed, pushed
-12-28 03:56:42 checkpoint: 12245 rows carry a FAIL line; committing and pushing
-12-28 03:56:42   git: recounting the README board (tools/status.py --no-build)
 12-28 04:00:09   git: adding changes
 12-28 04:00:12   git: committed "checkpoint 04:00: true 64-bit gold 4292, boxed 1806 (not counted), judged 21011"
 12-28 04:00:12   git: pushing 1 commit(s) to origin main
@@ -149,9 +141,16 @@ fatal: index file corrupt
 12-29 01:01:06   git: committed "checkpoint 01:01: true 64-bit gold 5269, boxed 1435 (not counted), judged 21011"
 12-29 01:01:06   git: pushing 1 commit(s) to origin main
 12-29 01:01:09   git: committed, pushed
+12-29 01:57:37 checkpoint: 13604 rows carry a FAIL line; committing and pushing
+12-29 01:57:37   git: recounting the README board (tools/status.py --no-build)
+12-29 01:59:44   git: adding changes
+12-29 01:59:46   git: committed "checkpoint 01:59: true 64-bit gold 5269, boxed 1435 (not counted), judged 21011"
+12-29 01:59:46   git: pushing 1 commit(s) to origin main
+12-29 01:59:50   git: committed, pushed
+12-29 02:16:37 finish asked of the farm and of the repair lane
+12-29 02:34:18 everything finished its job: last commit and push
 
 == farm supervisor (last 120 lines) ==
-   worker 2: 615 rows -> pool_w2.json
    worker 3: 614 rows -> pool_w3.json
    worker 4: 614 rows -> pool_w4.json
    worker 5: 614 rows -> pool_w5.json
@@ -271,10 +270,9 @@ fatal: index file corrupt
   merge +0 new / 171 updated / 94 machinery answers kept out | gold 6791 (trusted 6777) judged 21011 | last hour: 1225 rows booked, 0 of them gold | 6 rows left in the plan | 12 of 20 workers alive
   relaunched worker 1 on 5 rows (pid 10636)
   relaunched worker 3 on 1 rows (pid 21416)
+  merge +0 new / 15 updated / 94 machinery answers kept out | gold 6791 (trusted 6777) judged 21011 | last hour: 294 rows booked, 0 of them gold | 0 rows left in the plan | 5 of 20 workers alive
 
 == repair lane (last 80 lines) ==
-11:56:29 GOLD 102609d0 (eax -> gold, flash, attempt 2) installed
-11:56:44 GOLD 10312b8d (fault -> gold, flash, attempt 2) installed
 12:02:16 GOLD 1010f640 (eax -> gold, qwen4, attempt 2) installed
 14:10:27 basalt2: slowed from 615 to 390 tok/s with 16 at once
 14:10:27 basalt2: trying 8 at once. tok/s so far: 16: 390
@@ -353,3 +351,5 @@ fatal: index file corrupt
 23:09:34 GOLD 10257d60 (edx -> gold, flash, attempt 2) installed
 23:12:38 basalt1: runs 16 at once. tok/s measured: 16: 231
 23:20:32 GOLD 101fbd00 (eax -> gold, flash, attempt 2) installed
+02:16:37 finish asked: requests and trials in flight complete, nothing new starts
+02:16:43 repair lane: finished
