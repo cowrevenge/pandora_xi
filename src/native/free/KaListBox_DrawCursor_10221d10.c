@@ -22,6 +22,7 @@ void KaListBox_DrawCursor(struct o_10221d10_0 *self, uintptr_t arg1, uintptr_t a
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
+    void *shape;
     uintptr_t eax;
     uintptr_t ecx;
     uintptr_t edx = in_edx;
@@ -29,14 +30,15 @@ void KaListBox_DrawCursor(struct o_10221d10_0 *self, uintptr_t arg1, uintptr_t a
     uintptr_t t2;
     uintptr_t t3;
     uintptr_t t4;
-    if (self->f_28 == 0u)
+    shape = (void *)(uintptr_t)self->f_28;
+    if (shape == NULL)
     {
         eax = in_eax;
         edx = in_edx;
     }
     else
     {
-        ecx = self->f_28;
+        ecx = (uintptr_t)shape;
         *out_eax = in_eax;
         *out_edx = in_edx;
         t1 = (YmMenuShape_Draw(-24, 0x0u, ecx, arg1, arg2, 0x80808080u, 0u, 0u, in_ebx, in_edi, edx, in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_esi, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));
@@ -44,9 +46,10 @@ void KaListBox_DrawCursor(struct o_10221d10_0 *self, uintptr_t arg1, uintptr_t a
         eax = t1;
         edx = t2;
     }
-    if (self->f_24 != 0u)
+    shape = (void *)(uintptr_t)self->f_24;
+    if (shape != NULL)
     {
-        ecx = self->f_24;
+        ecx = (uintptr_t)shape;
         *out_eax = eax;
         *out_edx = edx;
         t3 = (YmMenuShape_Draw(-36, 0x0u, ecx, arg1, arg2, 0x80808080u, 0u, 0u, in_ebx, in_edi, edx, in_esi, in_fswx, in_ebp, in_ebx, in_edi, in_esi, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (*out_eax));

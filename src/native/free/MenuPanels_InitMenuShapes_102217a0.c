@@ -45,8 +45,8 @@ void MenuPanels_InitMenuShapes(uint32_t in_cf, uintptr_t in_df, uintptr_t in_ebp
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     *out_eax = (ShapeMng_FillMenuShapes(-4, (*out_eax), &pnx_callee_ecx, &pnx_callee_edi, out_edx), 0u);
-    *out_eax = (SortConfirmMenu_ctor(-4, 0x0u, 0u, in_cf, in_df, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_esi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)(*out_eax));
-    (MenuPanels_create_shapes_object(0, (uintptr_t)((void *)(*out_ecx)), (uint32_t)(*out_edx), out_eax, out_edx), (uint32_t)(*out_eax));
+    *out_eax = (SortConfirmMenu_ctor(-4, 0x0u, 0u, in_cf, in_df, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_esi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uintptr_t)(*out_eax));
+    (MenuPanels_create_shapes_object(0, (uintptr_t)((void *)(*out_ecx)), (uintptr_t)(*out_edx), out_eax, out_edx), (uintptr_t)(*out_eax));
     return;
     return;
 }

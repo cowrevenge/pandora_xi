@@ -10,7 +10,7 @@ void menu_roomlist_fn_101d67b0(uintptr_t param_1, uintptr_t param_2, uintptr_t p
     *out_eax = param_5;
     *out_ecx = param_4;
     *out_edx = param_3;
-    *out_eax = (XI_AT(-24) YkWndFriendMenuMess_fn_101c9d50(0u, 0, (*out_ecx), (*out_edx), param_5, param_1, param_2, param_3, param_4, param_5, in_edi, in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, param_5, param_1, param_2, param_3, param_4, param_5, &pnx_callee_ecx, out_edx));
+    *out_eax = (uintptr_t)YkWndFriendMenuMess_fn_101c9d50(0u, 0, (*out_ecx), (*out_edx), param_5, param_1, param_2, param_3, param_4, param_5, in_edi, in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, param_5, param_1, param_2, param_3, param_4, param_5, &pnx_callee_ecx, out_edx);
     return;
 }
 

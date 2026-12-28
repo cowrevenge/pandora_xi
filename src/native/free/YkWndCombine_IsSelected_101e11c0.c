@@ -27,11 +27,11 @@ void YkWndCombine_IsSelected(void *self, uint32_t arg1, uint32_t arg2, uintptr_t
     uintptr_t edx = in_edx;
     uintptr_t t1;
     uintptr_t t2;
-    uint32_t t3;
+    uintptr_t t3;
     uintptr_t t4;
     uintptr_t t5;
     uintptr_t t6;
-    uint32_t t7;
+    uintptr_t t7;
     uintptr_t t8;
     if (((uint8_t)arg1) == 0u)
     {
@@ -42,7 +42,7 @@ void YkWndCombine_IsSelected(void *self, uint32_t arg1, uint32_t arg2, uintptr_t
     t1 = ((XI_AT(-4) YkWindows_LoadDatListSync((struct o_101e1b10_v1 **)g_106634b8, (uint32_t)eax, edx, out_eax, out_edx)), (*out_eax));
     t2 = (*out_edx);
     *out_edx = t2;
-    t3 = (uint32_t)((uint32_t)(menu_tskill2_fn_101e15f0((struct o_1005e4e0_0 *)self), 0u));
+    t3 = (uintptr_t)(menu_tskill2_fn_101e15f0((struct o_1005e4e0_0 *)self), 0u);
     t4 = (*out_edx);
     *out_edx = t4;
     return;
@@ -63,7 +63,7 @@ L_101e11e1:;
     }
     *out_eax = eax;
     *out_edx = edx;
-    t7 = (uint32_t)((uint32_t)(menu_tskill2_fn_101e15f0((struct o_1005e4e0_0 *)self), 0u));
+    t7 = (uintptr_t)(menu_tskill2_fn_101e15f0((struct o_1005e4e0_0 *)self), 0u);
     t8 = (*out_edx);
     *out_edx = t8;
     return;

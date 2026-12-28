@@ -18,11 +18,11 @@ uint32_t XiFileManager_XiFileManager_forward_l(struct o_101c49c0_0 *self, uint32
 {
     XI_ENTER
     uintptr_t pnx_callee_edx = 0u;
-    uintptr_t new_ecx = 0u;
+    struct o_101c49c0_v0 *pnx_file;
     (void)arg1;
     (void)arg2;
-    new_ecx = (uintptr_t)self->f_4;
-    return ((uint32_t)XiFileImpl_XiFileImpl_request_temp_file_delete(-12, (uintptr_t)((struct o_101c49c0_v0 *)new_ecx), arg1, arg2, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_edx));
+    pnx_file = (struct o_101c49c0_v0 *)(uintptr_t)self->f_4;
+    return ((uint32_t)XiFileImpl_XiFileImpl_request_temp_file_delete(-12, (uintptr_t)pnx_file, arg1, arg2, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_edx));
     return 0u;
 }
 

@@ -19718,7 +19718,6 @@ parameter,101f4bb0 YkWndListItem_DrawColor,in_sf,uint32_t,1,passed on or copied 
 parameter,101f4bb0 YkWndListItem_DrawColor,in_zf,uint32_t,1,passed on or copied as one
 parameter,101f4bb0 YkWndListItem_DrawColor,machine_ebp,uint32_t,1,passed on or copied as one
 parameter,101f66b0 menu_roomlist_fn_101f66b0,in_edx,uintptr_t,1,passed on or copied as one
-parameter,101f6720 YkWndList_YkWndList_PrintHelp,arg1,uint32_t,1,passed on or copied as one
 parameter,101f6720 YkWndList_YkWndList_PrintHelp,in_esi,uint32_t,1,passed on or copied as one
 parameter,101f6720 YkWndList_YkWndList_PrintHelp,pnx_sp0_src,uint32_t,1,used as an address
 parameter,101f68b0 YkWndList_OnInitialUpdatePrimitive,in_edx,uint32_t,1,passed on or copied as one
@@ -23807,7 +23806,6 @@ parameter,10266d50 CMediaControl_NonDelegatingQueryInterface,arg3,uint32_t,1,pas
 parameter,10266d50 CMediaControl_NonDelegatingQueryInterface,arg_0x4,uint32_t,1,passed on or copied as one
 parameter,10266d50 CMediaControl_NonDelegatingQueryInterface,arg_0xc,uint32_t,1,passed on or copied as one
 parameter,10266d50 CMediaControl_NonDelegatingQueryInterface,pnx_sp0_src,uint32_t,1,used as an address
-parameter,10266d90 CMediaControl_GetTypeInfoCount,arg2,uint32_t,1,passed on or copied as one
 parameter,10266df0 CMediaControl_Invoke,pnx_sp0_src,uint32_t,1,used as an address
 parameter,10266e70 CMediaEvent_ctor,param_3,uintptr_t,1,passed on or copied as one
 parameter,10266ea0 CMediaEvent_NonDelegatingQueryInterface,arg3,uint32_t,1,passed on or copied as one

@@ -38,7 +38,8 @@ uintptr_t YkPartyListBase_do_GetCursolShape(struct o_102022b0_0 *self, uintptr_t
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t eax = 0u;
     uintptr_t t1;
-    t1 = CTkMenuCtrlData_GetCursolShape(-4, (uintptr_t)self->f_8, (uintptr_t)self->f_8, (uintptr_t)self->f_8, in_esi, &pnx_callee_ecx, &pnx_callee_esi);
+    uintptr_t f8 = *(uintptr_t *)&self->f_8;
+    t1 = CTkMenuCtrlData_GetCursolShape(-4, f8, f8, f8, in_esi, &pnx_callee_ecx, &pnx_callee_esi);
     if (t1 != 0)
     {
         eax = t1;

@@ -1,5 +1,5 @@
 {
- "at": "2026-12-28T21:32:33",
+ "at": "2026-12-28T22:54:44",
  "cache": "on",
  "canary": {
   "at": "2026-12-26T12:02:57",
@@ -14,44 +14,45 @@
  "cores": 16,
  "farm": {
   "eta_hours": 0.2,
-  "provers": 9,
+  "provers": 0,
   "status": {
-   "alive": 22,
-   "at": "2026-12-28T21:19:07",
+   "alive": 1,
+   "at": "2026-12-28T22:53:21",
    "gold": 6788,
-   "gold_hour": 35,
+   "gold_hour": 0,
    "judged": 21011,
-   "note": "",
+   "note": "finishing",
    "paused": false,
    "pid": 7308,
-   "plan_left": 635,
+   "plan_left": 14,
    "plan_started": 1798454027.0,
    "plan_total": 5236,
-   "rows_hour": 2827,
+   "rows_hour": 74,
    "set_aside": 0,
    "trusted": 6774,
-   "ts": 1798460347.9384713,
+   "ts": 1798466001.2518203,
    "workers": 20
   },
-  "supervisor": "running"
+  "supervisor": "down"
  },
- "finishing": false,
+ "finishing": true,
  "git": {
-  "ahead": 0,
+  "ahead": 1,
   "branch": "main",
-  "changed": 136,
-  "head": "5234a6fe7 2026-12-28T19:10:25+09:00 checkpoint 19:10: true 64-bit gold 5236, boxed 1435 (not counted), judged 21011",
+  "changed": 74,
+  "head": "47bb8876e 2026-12-28T21:35:35+09:00 checkpoint 21:35: true 64-bit gold 5266, boxed 1435 (not counted), judged 21011",
   "last": {
-   "at": "2026-12-28T20:32:30",
-   "committed": false,
-   "head": "5234a6fe7",
-   "note": "git add -u failed: error: bad signature 0x00000000\nfatal: index file corrupt",
+   "at": "2026-12-28T21:30:31",
+   "committed": true,
+   "head": "47bb8876e",
+   "message": "checkpoint 21:35: true 64-bit gold 5266, boxed 1435 (not counted), judged 21011",
+   "note": "push refused: origin/main has commits this checkout does not have (nothing is pulled or forced here)",
    "pushed": false
   }
  },
  "git_pushing": false,
  "lane": {
-  "running": true,
+  "running": false,
   "status": {
    "at": "2026-12-28T19:52:26",
    "blocked": 693,
@@ -158,20 +159,20 @@
  "row_scale": 2.0,
  "threads": 32,
  "time": {
-  "calls": 1592,
-  "cl": 1498.9,
-  "compiled": 124,
-  "control": 12.0,
-  "link": 1538.3,
-  "lock": 12.7,
-  "rows": 3638,
-  "run": 32848.2,
-  "self": 7873.7,
-  "shared": 99807,
-  "split": 1592,
-  "syntax": 1204.2,
-  "total": 46032.3,
+  "calls": 58,
+  "cl": 33.5,
+  "compiled": 4,
+  "control": 0.0,
+  "link": 24.0,
+  "lock": 0.0,
+  "rows": 97,
+  "run": 10431.4,
+  "self": 81.0,
+  "shared": 4336,
+  "split": 58,
+  "syntax": 25.4,
+  "total": 10619.7,
   "trial": 0.0
  },
- "ts": 1798461153.4355743
+ "ts": 1798466084.272333
 }

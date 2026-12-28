@@ -37,6 +37,7 @@ void KaHelpMes_Draw_step_KaCompassInit_a(struct o_10220ef0_0 *self, uint32_t arg
     struct o_10220ef0_v1 *t2;
     uintptr_t t3;
     uintptr_t t4;
+    uint32_t t5;
     if (self->f_4 != 0)
     {
         t1 = self->f_12;
@@ -46,12 +47,13 @@ void KaHelpMes_Draw_step_KaCompassInit_a(struct o_10220ef0_0 *self, uint32_t arg
         {
             eax = t2;
             ecx = t3;
-            esi = arg1 + ((uint32_t)((int16_t)t1));
+            t5 = arg1 + ((uint32_t)((int16_t)t1));
             if (((uint8_t)arg3) != 0u)
             {
-                esi = ((uint32_t)esi - ((uint32_t)((int16_t)eax->f_20))) - ((uint32_t)((int16_t)self->f_10));
+                t5 = (t5 - ((uint32_t)((int16_t)eax->f_20))) - ((uint32_t)((int16_t)self->f_10));
             }
-            t4 = self->f_14;
+            esi = (uintptr_t)t5;
+            t4 = (uintptr_t)self->f_14;
             (YmMenuShape_Draw(-32, 0x0u, (uintptr_t)eax, esi, arg2, t4, 0u, 0u, in_ebx, in_edi, in_edx, esi, in_fswx, in_ebp, in_ebx, in_edi, esi, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), pnx_callee_eax);
         }
     }

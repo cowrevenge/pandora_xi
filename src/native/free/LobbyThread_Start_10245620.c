@@ -28,8 +28,8 @@ void LobbyThread_Start(uint32_t param_1, uintptr_t in_edi, uint32_t in_esi, uint
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uint32_t iVar1;
-    iVar1 = (uint32_t)(XI_AT(-8) Mem_AllocDefault(44u, (*out_edx), &pnx_callee_ecx, out_edx));
+    uintptr_t iVar1;
+    iVar1 = (uintptr_t)(XI_AT(-8) Mem_AllocDefault(44u, (*out_edx), &pnx_callee_ecx, out_edx));
     if (iVar1 == 0)
     {
         g_10669098 = 0;
@@ -38,7 +38,7 @@ void LobbyThread_Start(uint32_t param_1, uintptr_t in_edi, uint32_t in_esi, uint
     {
         g_10669098 = (CYyObject_Init((uintptr_t)((struct o_10245620_5 *)(*out_ecx)), out_eax, &pnx_callee_ecx, out_edx), ((struct o_10245620_5 *)(*out_eax)));
     }
-    (sa_task_init(-16, 0x0u, 0u, (uintptr_t)((struct o_10245620_5 *)(*out_ecx)), 270816880u, 0u, 0u, in_edi, (*out_edx), in_esi, in_edi, in_esi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)(*out_eax));
+    (sa_task_init(-16, 0x0u, 0u, (uintptr_t)((struct o_10245620_5 *)(*out_ecx)), 270816880u, 0u, 0u, in_edi, (*out_edx), in_esi, in_edi, in_esi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uintptr_t)(*out_eax));
     g_106690a4 = 0;
     g_106690a8 = param_1;
     *out_eax = 0;

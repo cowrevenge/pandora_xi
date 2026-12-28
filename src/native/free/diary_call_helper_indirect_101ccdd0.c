@@ -22,7 +22,7 @@ void diary_call_helper_indirect(struct o_101ccdd0_0 *param_1, uint32_t in_ebx, u
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     *out_eax = (uintptr_t)param_1;
-    *out_eax = ((uint32_t)diary_entry_read(-12, 0x0u, 0u, (*out_ecx), (uintptr_t)((struct o_101ccdd0_0 *)(*out_eax)), 0u, in_ebx, in_edi, in_esi, in_esi, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    *out_eax = (uintptr_t)diary_entry_read(-12, 0x0u, 0u, (*out_ecx), (uintptr_t)((struct o_101ccdd0_0 *)(*out_eax)), 0u, in_ebx, in_edi, in_esi, in_esi, out_eax, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     return;
 }
 

@@ -18,7 +18,8 @@ uint32_t XiFileManager_readSysFile(struct o_101c4710_0 *self, uint32_t in_eax, u
 {
     XI_ENTER
     uintptr_t pnx_callee_edx = 0u;
-    return ((uint32_t)XiFileImpl_readSysFile(0, (uintptr_t)self->f_4, arg_0x10, arg_0x4, arg_0x8, arg_0xc, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_edx));
+    void *f_4 = (void *)(uintptr_t)self->f_4;
+    return ((uint32_t)XiFileImpl_readSysFile(0, (uintptr_t)f_4, arg_0x10, arg_0x4, arg_0x8, arg_0xc, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, &pnx_callee_edx));
     return 0u;
 }
 

@@ -33,7 +33,7 @@ uintptr_t YkWndItemCtrlPlntSubC_make_list_inner_step_a(struct o_102085c0_0 *self
     ebx = 0u;
     esi = 0u;
 L_102085c9:;
-    t1 = ((uint32_t)eax & 0xffffff00u) | self->f_22;
+    t1 = (eax & (uintptr_t)0xffffff00u) | (uintptr_t)self->f_22;
     *out_edi = (uintptr_t)self;
     *out_ecx = ecx;
     *out_edx = edx;

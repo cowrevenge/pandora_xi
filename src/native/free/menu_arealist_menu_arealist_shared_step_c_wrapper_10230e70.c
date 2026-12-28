@@ -14,22 +14,23 @@
 extern uintptr_t menu_arealist_menu_arealist_shared_step_c(uint32_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t, uintptr_t *);
 #define menu_arealist_menu_arealist_shared_step_c(sp, ...) (menu_arealist_menu_arealist_shared_step_c)(__VA_ARGS__)
 #endif
+
 uint32_t menu_arealist_menu_arealist_shared_step_c_wrapper(uintptr_t arg1, uintptr_t in_eax, uintptr_t in_ecx, uintptr_t in_esi, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uint32_t in_zf)
 {
     XI_ENTER
-    uintptr_t pnx_callee_esi = 0u;
+    uintptr_t pnx_callee_esi = 0;
     uintptr_t t1;
     uint32_t t2;
-    if (arg1 != 0)
+
+    if (arg1 == 0)
     {
-        goto L_10230e7b;
+        /* the 32-bit unit returned (uint32_t)arg1 & 0xffffff00u on this path, i.e. zero */
+        return 0u;
     }
-    return (uint32_t)arg1 & 0xffffff00u;
-L_10230e7b:;
-    t1 = ((uint32_t)arg1 & 0xffff0000u) | (*((uint16_t *)arg1));
-    t2 = ((uint32_t)menu_arealist_menu_arealist_shared_step_c(-8, 0x0u, t1, in_eax, in_ecx, in_esi, in_of, in_pf, in_sf, in_zf, in_eax, &pnx_callee_esi));
+
+    t1 = (arg1 & (uintptr_t)0xffff0000u) | ((uintptr_t)*(uint16_t *)arg1);
+    t2 = (uint32_t)menu_arealist_menu_arealist_shared_step_c(-8, 0x0u, t1, in_eax, in_ecx, in_esi, in_of, in_pf, in_sf, in_zf, in_eax, &pnx_callee_esi);
     return (t2 & 0xffffff00u) | (((uint8_t)t2) != 0u);
-    return 0u;
 }
 
 #undef menu_arealist_menu_arealist_shared_step_c

@@ -1,12 +1,4 @@
 == conductor (last 150 lines) ==
-12-27 21:55:55 checkpoint: 12245 rows carry a FAIL line; committing and pushing
-12-27 21:55:55   git: recounting the README board (tools/status.py --no-build)
-12-27 21:57:27   git: adding changes
-12-27 21:57:30   git: committed "checkpoint 21:57: true 64-bit gold 4290, boxed 1806 (not counted), judged 21011"
-12-27 21:57:30   git: pushing 1 commit(s) to origin main
-12-27 21:57:33   git: committed, pushed
-12-27 22:56:04 checkpoint: 12245 rows carry a FAIL line; committing and pushing
-12-27 22:56:04   git: recounting the README board (tools/status.py --no-build)
 12-27 22:57:44   git: adding changes
 12-27 22:57:46   git: committed "checkpoint 22:57: true 64-bit gold 4290, boxed 1806 (not counted), judged 21011"
 12-27 22:57:46   git: pushing 1 commit(s) to origin main
@@ -149,28 +141,16 @@
 12-28 20:38:29   git: adding changes
 12-28 20:38:29   git: NOT pushed - git add -u failed: error: bad signature 0x00000000
 fatal: index file corrupt
+12-28 21:32:33 checkpoint: 13601 rows carry a FAIL line; committing and pushing
+12-28 21:32:33   git: recounting the README board (tools/status.py --no-build)
+12-28 21:35:27   git: adding changes
+12-28 21:35:33   git: committed "checkpoint 21:35: true 64-bit gold 5266, boxed 1435 (not counted), judged 21011"
+12-28 21:35:33   git: pushing 1 commit(s) to origin main
+12-28 21:35:38   git: committed, pushed
+12-28 22:27:46 finish asked of the farm and of the repair lane
+12-28 22:54:44 everything finished its job: last commit and push
 
 == farm supervisor (last 120 lines) ==
-  pool calls worker 4: 613 rows
-  pool calls worker 5: 613 rows
-  pool calls worker 6: 613 rows
-  stale: 385 rows had a callee proven to move, 1735 gold, 11795 other to re-ask (callee stamp on)
-  true 64-bit only: 5224 of 13915 rows may be judged, 8691 still hold 32-bit addresses (notes/true64.tsv)
-  pool stale worker 7: 133 rows
-  pool stale worker 8: 133 rows
-  pool stale worker 9: 133 rows
-  pool stale worker 10: 133 rows
-  pool stale worker 11: 133 rows
-  pool stale worker 12: 132 rows
-  pool stale worker 13: 132 rows
-  true 64-bit only: 420 of 649 rows may be judged, 229 still hold 32-bit addresses (notes/true64.tsv)
-  pool pool_boot_unjudged256 worker 14: 2 rows
-  pool pool_boot_unjudged256 worker 15: 2 rows
-  pool pool_boot_unjudged256 worker 16: 2 rows
-  pool pool_boot_unjudged256 worker 17: 2 rows
-  pool pool_boot_unjudged256 worker 18: 2 rows
-  pool pool_boot_unjudged256 worker 19: 2 rows
-  reservoir holds 5236 rows
 drain230: pool 5236 rows across 20 workers
    worker 0: 614 rows -> pool_w0.json
    worker 1: 614 rows -> pool_w1.json
@@ -271,6 +251,26 @@ drain230: pool 5236 rows across 20 workers
   relaunched worker 1 on 74 rows of the shared plan (pid 5756)
   relaunched worker 2 on 25 rows of the shared plan (pid 6348)
   relaunched worker 3 on 17 rows of the shared plan (pid 5684)
+  relaunched worker 19 on 21 rows of the shared plan (pid 576)
+  merge +0 new / 502 updated / 96 machinery answers kept out | gold 6788 (trusted 6774) judged 21011 | last hour: 2040 rows booked, 2 of them gold | 168 rows left in the plan | 20 of 20 workers alive
+  relaunched worker 0 on 55 rows of the shared plan (pid 12444)
+  relaunched worker 2 on 27 rows of the shared plan (pid 27372)
+  relaunched worker 3 on 27 rows of the shared plan (pid 21920)
+  relaunched worker 11 on 5 rows of the shared plan (pid 8480)
+  relaunched worker 16 on 6 rows of the shared plan (pid 5788)
+  merge +0 new / 162 updated / 95 machinery answers kept out | gold 6788 (trusted 6774) judged 21011 | last hour: 1079 rows booked, 0 of them gold | 36 rows left in the plan | 12 of 20 workers alive
+  relaunched worker 1 on 13 rows (pid 10692)
+  relaunched worker 4 on 4 rows (pid 7212)
+  relaunched worker 6 on 2 rows of the shared plan (pid 14588)
+  merge +0 new / 30 updated / 95 machinery answers kept out | gold 6788 (trusted 6774) judged 21011 | last hour: 299 rows booked, 0 of them gold | 14 rows left in the plan | 9 of 20 workers alive
+  finishing: 2 worker(s) still on their current chunk
+  finishing: 2 worker(s) still on their current chunk
+  finishing: 2 worker(s) still on their current chunk
+  finishing: 2 worker(s) still on their current chunk
+  finishing: 1 worker(s) still on their current chunk
+  finishing: 1 worker(s) still on their current chunk
+  finishing: 1 worker(s) still on their current chunk
+  finishing: 1 worker(s) still on their current chunk
 
 == repair lane (last 80 lines) ==
 10:29:18 GOLD 101a8410 (memory -> gold, qwen4, attempt 1) installed

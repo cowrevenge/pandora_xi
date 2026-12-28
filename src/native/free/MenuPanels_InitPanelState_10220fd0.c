@@ -24,7 +24,7 @@ uintptr_t MenuPanels_InitPanelState(struct o_10220fd0_0 *self, uintptr_t in_af, 
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_edx = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    uintptr_t eax;
+    struct o_10220fd0_v0 *pv;
     uint32_t edx;
     self->f_4 = 0u;
     self->f_0 = 0u;
@@ -39,21 +39,20 @@ uintptr_t MenuPanels_InitPanelState(struct o_10220fd0_0 *self, uintptr_t in_af, 
     self->f_64 = 0u;
     self->f_68 = 0u;
     self->f_6c = 0u;
-    eax = (uintptr_t)(&self->p_74);
+    pv = (struct o_10220fd0_v0 *)&self->p_74;
     edx = 4u;
 L_10221012:;
-    ((struct o_10220fd0_v0 *)eax)->f_0 = (uint8_t)0u;
+    pv->f_0 = (uint8_t)0u;
     if (edx != 1u)
     {
-        eax = (uintptr_t)((((struct o_10220fd0_v0 *)eax) + (1)));
+        pv = pv + 1;
         edx = edx - 1u;
         goto L_10221012;
     }
-    eax = (uintptr_t)((((struct o_10220fd0_v0 *)eax) + (1)));
+    pv = pv + 1;
     edx = edx - 1u;
     (KaHelpMes_SetDispBuffer(-4, 0x0u, (uintptr_t)self, in_af, in_cf, in_df, in_ebp, in_ebx, in_edi, in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_edi, in_esi, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, &pnx_callee_edx, &pnx_callee_esi), 0u);
     return (uintptr_t)self;
-    return eax;
 }
 
 #undef KaHelpMes_SetDispBuffer

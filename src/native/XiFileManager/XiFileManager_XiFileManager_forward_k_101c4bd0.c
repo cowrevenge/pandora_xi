@@ -17,10 +17,10 @@ extern uintptr_t XiFileImpl_XiFileImpl_request_user_file_delete(uintptr_t, uintp
 uint32_t XiFileManager_XiFileManager_forward_k(struct o_101c49c0_0 *self, uint32_t arg1, uint32_t arg2, uint32_t arg3, uint32_t eax, uint32_t edx, uint32_t in_eax, uintptr_t *out_edx)
 {
     XI_ENTER
-    uintptr_t new_self = 0u;
-    new_self = (uintptr_t)self->f_4;
+    struct o_101c49c0_v0 *new_self = (struct o_101c49c0_v0 *)0u;
+    new_self = (struct o_101c49c0_v0 *)self->f_4;
     uint32_t result = ((uint32_t)XiFileImpl_XiFileImpl_request_user_file_delete(-16, (uintptr_t)((struct o_101c49c0_v0 *)new_self), arg1, arg2, arg3, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, 0u, out_edx));
-    *out_edx = (uint32_t)(*out_edx);
+    *out_edx = (uintptr_t)(*out_edx);
     return result;
     return 0u;
 }

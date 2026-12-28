@@ -18,15 +18,15 @@ void sqshDraw_in_file_sqshDraw_a_step_sqgxContext_BatchIndices(uint32_t pnx_entr
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_10 (*(uint32_t *)(uintptr_t)(xi_my + (-16)))
-#define l_c (*(uint32_t *)(uintptr_t)(xi_my + (-12)))
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-32)))
+#define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-24)))
+#define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
+#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
 #else
-    uint32_t l_10;
-    uint32_t l_c;
-    uint32_t l_8;
-    uint32_t l_4;
+    uintptr_t l_10;
+    uintptr_t l_c;
+    uintptr_t l_8;
+    uintptr_t l_4;
 #endif
     uintptr_t pnx_callee_ebp = 0u;
     uintptr_t pnx_callee_ebx = 0u;
@@ -37,10 +37,7 @@ void sqshDraw_in_file_sqshDraw_a_step_sqgxContext_BatchIndices(uint32_t pnx_entr
     uintptr_t eax;
     uint32_t ebp = in_ebp;
     uintptr_t ebx = in_ebx;
-    uintptr_t esi = (uint32_t)in_esi;
-    uint32_t t1;
-    uint32_t t2;
-    uint32_t t3;
+    uintptr_t esi = in_esi;
     switch (pnx_entry)
     {
         case 1:
@@ -75,7 +72,7 @@ void sqshDraw_in_file_sqshDraw_a_step_sqgxContext_BatchIndices(uint32_t pnx_entr
             eax = (*out_eax);
             in_ebx = machine_ebx;
             in_ebp = machine_ebp;
-            in_edi = l_8;
+            in_edi = (uint32_t)l_8;
             in_esi = l_4;
             *out_edi = l_8;
             *out_esi = l_4;
@@ -85,9 +82,9 @@ void sqshDraw_in_file_sqshDraw_a_step_sqgxContext_BatchIndices(uint32_t pnx_entr
             ebx = machine_ebx;
             ebp = machine_ebp;
             esi = (uintptr_t)machine_esi;
-            in_ebp = l_10;
+            in_ebp = (uint32_t)l_10;
             in_ebx = l_c;
-            in_edi = l_8;
+            in_edi = (uint32_t)l_8;
             in_esi = l_4;
             *out_ebp = l_10;
             *out_ebx = l_c;
@@ -99,9 +96,9 @@ void sqshDraw_in_file_sqshDraw_a_step_sqgxContext_BatchIndices(uint32_t pnx_entr
             ebx = machine_ebx;
             ebp = machine_ebp;
             esi = (uintptr_t)machine_esi;
-            in_ebp = l_10;
+            in_ebp = (uint32_t)l_10;
             in_ebx = l_c;
-            in_edi = l_8;
+            in_edi = (uint32_t)l_8;
             in_esi = l_4;
             *out_ebp = l_10;
             *out_ebx = l_c;
@@ -113,7 +110,7 @@ void sqshDraw_in_file_sqshDraw_a_step_sqgxContext_BatchIndices(uint32_t pnx_entr
             in_ebx = machine_ebx;
             in_ebp = machine_ebp;
             esi = (uintptr_t)machine_esi;
-            in_edi = l_8;
+            in_edi = (uint32_t)l_8;
             in_esi = l_4;
             *out_edi = l_8;
             *out_esi = l_4;
@@ -150,13 +147,11 @@ E_102b68af:;
         *out_eax = arg3;
         *out_ecx = (uintptr_t)arg2;
         *out_edx = arg1;
-        t1 = (game_do_Sub(-40, 0x0u, (uintptr_t)((struct o_102b6890_v65 *)esi), arg1, (uintptr_t)arg2, arg3, arg4, ebp, ebx, in_edi, (uintptr_t)((struct o_102b6890_v65 *)esi), ebx, in_edi, (uintptr_t)((struct o_102b6890_v65 *)esi), &pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi), (uint32_t)(*out_eax));
-        t2 = (uint32_t)(*out_ecx);
-        t3 = (uint32_t)(*out_edx);
+        game_do_Sub(-40, 0x0u, (uintptr_t)((struct o_102b6890_v65 *)esi), arg1, (uintptr_t)arg2, arg3, arg4, ebp, ebx, in_edi, (uintptr_t)((struct o_102b6890_v65 *)esi), ebx, in_edi, (uintptr_t)((struct o_102b6890_v65 *)esi), &pnx_callee_st, &pnx_callee_top, 0u, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, out_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
         XI_CALL_AT(-36, (uintptr_t)c_1028a820, 0x0u, (uintptr_t)0u, (uintptr_t)0u, (uintptr_t)0u, 3u, (uintptr_t)5u, (uintptr_t)ebp, (uintptr_t)ebx);
         if ((uintptr_t)((((struct o_102b6890_v65 *)esi) + (1))) <= arg4)
         {
-            ebx = (uint32_t)ebx + 4u;
+            ebx = ebx + sizeof(uint32_t);
             ebp = ebp - 2u;
             esi = (uintptr_t)((((struct o_102b6890_v65 *)esi) + (1)));
             goto L_102b68e3;

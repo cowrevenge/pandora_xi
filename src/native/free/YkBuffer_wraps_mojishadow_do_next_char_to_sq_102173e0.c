@@ -24,7 +24,7 @@ void YkBuffer_wraps_mojishadow_do_next_char_to_sq(uint32_t param_1, uintptr_t pa
     uintptr_t pnx_callee_esi = 0u;
     *out_eax = (uintptr_t)param_3;
     *out_edx = param_2;
-    ((uint32_t)mojishadow_do_next_char_to_sq(-28, 0x0u, 0u, (*out_ecx), param_1, param_2, 0, 0, 0, (uintptr_t)param_3, in_ebx, in_edi, (*out_edx), in_esi, in_zf, in_ebp, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    (mojishadow_do_next_char_to_sq(-28, 0x0u, 0u, (*out_ecx), param_1, param_2, 0, 0, 0, (uintptr_t)param_3, in_ebx, in_edi, (*out_edx), in_esi, in_zf, in_ebp, in_ebx, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     return;
 }
 

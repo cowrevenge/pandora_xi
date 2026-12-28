@@ -9,17 +9,17 @@ void StAvatar_SelectIndex(uintptr_t param_1, uint32_t in_eax, uintptr_t *out_ecx
     XI_ENTER
     uintptr_t pnx_callee_eax = 0u;
     *out_ecx = param_1;
-    if (param_1 == -1)
+    if (param_1 == (uintptr_t)-1)
     {
-        param_1 = g_1099b0f8;
+        param_1 = (uintptr_t)g_1099b0f8;
     }
-    if ((*((uint32_t *)&g_1099b13c.p_34)) == 0)
+    if (g_1099b13c.p_34 == 0)
     {
-        g_1099b100 = (XI_AT(-12) SqsnScene_AddShadow((struct o_1028f150_0 *)(&g_1099b13c), g_1099bb74[(int32_t)((uint32_t)param_1)], in_eax, 0u, 0u, 0u, (uint32_t)(*out_edx), 0u, &pnx_callee_eax));
+        g_1099b100 = (XI_AT(-12) SqsnScene_AddShadow((struct o_1028f150_0 *)(&g_1099b13c), g_1099bb74[(int32_t)param_1], in_eax, 0u, 0u, 0u, *out_edx, 0u, &pnx_callee_eax));
     }
     else
     {
-        (*((struct o_n7922 **)&g_1099b13c.f_40))->a_0[(int32_t)g_1099b100].f_0 = g_1099bb74[(int32_t)((uint32_t)param_1)];
+        ((struct o_n7922 *)g_1099b13c.f_40)->a_0[(int32_t)g_1099b100].f_0 = g_1099bb74[(int32_t)param_1];
     }
     (SqsnScene_SetItemDword28((struct o_1028f240_0 *)(&g_1099b13c), g_1099b100, 4), 0u);
     return;

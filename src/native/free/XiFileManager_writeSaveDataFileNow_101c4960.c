@@ -20,6 +20,9 @@ void XiFileManager_writeSaveDataFileNow(uint32_t pnx_entry, struct o_101c4960_1 
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
+    /* f_4 is a pointer slot of the object: keep it in a real pointer-sized slot,
+       never in a uint32_t word, and hand it on as a pointer */
+    void *f_4 = (void *)(uintptr_t)self->f_4;
     uint32_t eax;
     uint32_t edx;
     uint32_t t1;
@@ -36,7 +39,7 @@ void XiFileManager_writeSaveDataFileNow(uint32_t pnx_entry, struct o_101c4960_1 
 E_101c4960:;
     *out_eax = arg1;
     *out_edx = arg2;
-    t1 = ((uint32_t)XiFileImpl_writeSaveDataFileNow(-28, 0x0u, (uintptr_t)self->f_4, arg1, arg2, arg3, arg4, arg5, 0u, in_df, in_ebp, in_edi, in_esi, in_edi, in_esi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t1 = ((uint32_t)XiFileImpl_writeSaveDataFileNow(-28, 0x0u, (uintptr_t)f_4, arg1, arg2, arg3, arg4, arg5, 0u, in_df, in_ebp, in_edi, in_esi, in_edi, in_esi, out_eax, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
     t2 = (uint32_t)(*out_edx);
     eax = t1;
     edx = t2;

@@ -22,10 +22,8 @@ uint32_t YNCallBack_do_ctor_wrapper(struct o_100255c0_10 *arg1, uintptr_t arg2, 
     *out_eax = (uintptr_t)arg4;
     *out_edx = arg2;
     *out_ecx = (uintptr_t)arg1;
-    *out_eax = (YNCallBack_do_ctor(-16, 0x0u, (uintptr_t)arg1, arg2, arg3, (uintptr_t)arg4, in_esi, in_esi, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), (uint32_t)(*out_eax));
-    *out_edx = (uint32_t)(*out_edx);
+    YNCallBack_do_ctor(-16, 0x0u, (uintptr_t)arg1, arg2, arg3, (uintptr_t)arg4, in_esi, in_esi, out_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi);
     return (uint32_t)(*out_eax);
-    return eax;
 }
 
 #undef YNCallBack_do_ctor

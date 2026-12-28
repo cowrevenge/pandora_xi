@@ -9,13 +9,16 @@ void CIwSelectMenu_OnInitialUpdatePrimitive(uintptr_t param_1, uintptr_t param_2
     uintptr_t pnx_callee_ecx = 0u;
     *out_ecx = (uintptr_t)param_4;
     uintptr_t iVar1;
-    if (((int32_t)param_4->f_64) == 0)
+    uintptr_t f64 = (uintptr_t)param_4->f_64;
+    uintptr_t f5c = (uintptr_t)param_4->f_5c;
+    if (f64 == 0)
     {
-        iVar1 = ((-((uint32_t)(((int32_t)param_4->f_5c) != 0))) & 0xfffefe80) + 0x80808080;
+        iVar1 = ((-((uintptr_t)(f5c != 0))) & (uintptr_t)0xfffefe80) + (uintptr_t)0x80808080;
+        iVar1 &= (uintptr_t)0xffffffffu;
     }
     else
     {
-        iVar1 = -0x7fafafb0;
+        iVar1 = (uintptr_t)0x80505050u;
     }
     (XI_AT(-24) YkWndFriendMenuMess_fn_101c9d50(0u, 0, (*out_ecx), (*out_edx), in_eax, param_1, param_2, param_3, (uintptr_t)(&param_4->p_10), iVar1, in_edi, in_esi, in_fswx, in_of, in_pf, in_sf, in_zf, in_eax, param_1, param_2, param_3, (uintptr_t)(&param_4->p_10), iVar1, &pnx_callee_ecx, out_edx));
     return;

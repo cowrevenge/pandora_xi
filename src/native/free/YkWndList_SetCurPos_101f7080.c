@@ -30,6 +30,10 @@ extern void YkWndList_YkWndList_PrintHelp(uint32_t, uintptr_t, uintptr_t, uintpt
 void YkWndList_SetCurPos(struct o_101f7080_0 *self, uintptr_t arg1, uintptr_t arg2, uintptr_t in_df, uintptr_t in_eax, uintptr_t in_ebp, uintptr_t in_ebx, uintptr_t in_edi, uintptr_t in_edx, uintptr_t in_esi, uint32_t in_fswx, uint32_t in_of, uint32_t in_pf, uint32_t in_sf, uintptr_t in_zf, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edi, uintptr_t *out_edx)
 {
     XI_ENTER
+    /* every slot that ever carries an address is a real pointer / uintptr_t, never a u32 */
+    struct o_101f7080_0 *self_p = self;
+    struct o_101f66b0_0 *list_p = (struct o_101f66b0_0 *)(uintptr_t)self;
+    struct o_101f7080_v46 *menu_p = NULL;
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     double pnx_callee_st = 0.0;
@@ -52,35 +56,36 @@ void YkWndList_SetCurPos(struct o_101f7080_0 *self, uintptr_t arg1, uintptr_t ar
     }
     else
     {
-        if (((int32_t)arg1) <= ((int16_t)self->f_22))
+        if (((int32_t)arg1) <= ((int16_t)self_p->f_22))
         {
-            eax = ((uint32_t)in_eax & 0xffff0000u) | self->f_22;
-            self->f_1e = (uint16_t)((uint16_t)arg1);
+            eax = ((uint32_t)in_eax & 0xffff0000u) | self_p->f_22;
+            self_p->f_1e = (uint16_t)((uint16_t)arg1);
         }
         else
         {
-            eax = ((uint32_t)in_eax & 0xffff0000u) | self->f_22;
-            self->f_1e = (uint16_t)((uint16_t)eax);
+            eax = ((uint32_t)in_eax & 0xffff0000u) | self_p->f_22;
+            self_p->f_1e = (uint16_t)((uint16_t)eax);
         }
-        *out_edi = (uintptr_t)self;
-        t1 = menu_roomlist_fn_101f66b0((struct o_101f66b0_0 *)self, eax, 0u, in_edx, out_edx);
+        *out_edi = (uintptr_t)self_p;
+        t1 = menu_roomlist_fn_101f66b0(list_p, eax, 0u, in_edx, out_edx);
         t2 = (*out_edx);
         eax = t1;
         edx = t2;
     }
-    if (self->f_8 != 0)
+    if (self_p->f_8 != 0)
     {
-        ecx = self->f_8;
+        ecx = (uintptr_t)self_p->f_8;
+        menu_p = (struct o_101f7080_v46 *)(uintptr_t)ecx;
         if (((int32_t)arg2) <= 0)
         {
             goto L_101f70c8;
         }
-        if (((int32_t)arg2) > ((int16_t)self->f_18))
+        if (((int32_t)arg2) > ((int16_t)self_p->f_18))
         {
-            edx = (uint32_t)((int16_t)self->f_18);
+            edx = (uint32_t)((int16_t)self_p->f_18);
             goto L_101f70c4;
         }
-        edx = (uint32_t)((int16_t)self->f_18);
+        edx = (uint32_t)((int16_t)self_p->f_18);
         eax = arg2;
         loc_10 = arg2;
     L_101f70dd:;
@@ -91,12 +96,12 @@ void YkWndList_SetCurPos(struct o_101f7080_0 *self, uintptr_t arg1, uintptr_t ar
         ecx = t4;
         edx = t5;
     L_101f70e2:;
-        t6 = self->f_8;
-        self->f_24 = (uint16_t)((struct o_101f7080_v46 *)t6)->f_4c;
+        t6 = (uintptr_t)menu_p;
+        self_p->f_24 = (uint16_t)menu_p->f_4c;
         eax = t6;
     }
     *out_eax = eax;
-    t7 = (YkWndList_YkWndList_PrintHelp(-16, 0x0u, (uintptr_t)self, 0u, edx, in_esi, in_esi, out_eax, out_edx, &pnx_callee_esi), (*out_eax));
+    t7 = (YkWndList_YkWndList_PrintHelp(-16, 0x0u, (uintptr_t)self_p, 0u, edx, in_esi, in_esi, out_eax, out_edx, &pnx_callee_esi), (*out_eax));
     *out_edi = in_edi;
     return;
 L_101f70c4:;
@@ -105,16 +110,16 @@ L_101f70c4:;
         goto L_101f70e2;
     }
 L_101f70c8:;
-    if (((int32_t)arg1) <= ((int16_t)self->f_22))
+    if (((int32_t)arg1) <= ((int16_t)self_p->f_22))
     {
-        eax = ((uint32_t)arg2 & 0xffff0000u) | self->f_22;
-        edx = (uint32_t)((int16_t)self->f_22);
+        eax = ((uint32_t)arg2 & 0xffff0000u) | self_p->f_22;
+        edx = (uint32_t)((int16_t)self_p->f_22);
         loc_10 = 1u;
     }
     else
     {
-        eax = ((uint32_t)arg2 & 0xffff0000u) | self->f_22;
-        edx = (uint32_t)((int16_t)self->f_22);
+        eax = ((uint32_t)arg2 & 0xffff0000u) | self_p->f_22;
+        edx = (uint32_t)((int16_t)self_p->f_22);
         t3 = ((uint32_t)arg1 - (uint32_t)eax) + 1u;
         loc_10 = t3;
     }

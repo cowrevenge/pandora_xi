@@ -5,7 +5,7 @@
 
 uint32_t CBasicAudio_GetTypeInfoCount(uint32_t arg0, uint32_t arg1)
 {
-const uint32_t adjusted0 = arg0 + 0x10u;
+    const uintptr_t adjusted0 = (uintptr_t)arg0 + (uintptr_t)0x10u;
     return CBaseDispatch_GetTypeInfoCount(adjusted0, arg1);
     return 0u;
 }

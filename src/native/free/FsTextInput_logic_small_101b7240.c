@@ -17,13 +17,10 @@ extern uintptr_t FsPhraseConstructor_FsPhraseConstructor_build_phrase_text(uintp
 uint32_t FsTextInput_logic_small(uint32_t arg0, struct x_menu_conf1 *arg1, uint32_t arg2, uint32_t arg3, uint32_t eax, uint32_t ecx, uint32_t edx, uint32_t arg_0xc, uint32_t arg_0x10, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx)
 {
     XI_ENTER
-    *out_eax = arg_0x10;
-    *out_edx = arg_0xc;
-    arg_0x10 = (uint32_t)(*out_eax);
-    arg_0xc = (uint32_t)(*out_edx);
-    uintptr_t self = ((uint32_t)(*out_ecx)) + 0x7e30u;
-    uint32_t result = ((uint32_t)FsPhraseConstructor_FsPhraseConstructor_build_phrase_text(-20, self, arg0, (uintptr_t)arg1, arg2, arg3, (uint32_t)(*out_eax), 0u, 0u, (uint32_t)(*out_edx), 0u, out_eax, out_ecx, out_edx));
-    *out_edx = (uint32_t)(*out_edx);
+    *out_eax = (uintptr_t)arg_0x10;
+    *out_edx = (uintptr_t)arg_0xc;
+    uintptr_t self = (uintptr_t)((struct FsTextInput *)(uintptr_t)(*out_ecx)) + 0x7e30u;
+    uint32_t result = (uint32_t)FsPhraseConstructor_FsPhraseConstructor_build_phrase_text(-20, self, arg0, (uintptr_t)arg1, arg2, arg3, *out_eax, 0u, 0u, *out_edx, 0u, out_eax, out_ecx, out_edx);
     return result;
     return 0u;
 }

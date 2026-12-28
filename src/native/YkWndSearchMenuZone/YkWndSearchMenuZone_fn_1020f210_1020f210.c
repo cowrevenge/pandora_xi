@@ -20,9 +20,10 @@ uintptr_t YkWndSearchMenuZone_fn_1020f210(struct o_1020f210_0 *param_1, uint32_t
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ecx = 0u;
     uintptr_t pnx_callee_esi = 0u;
-    param_1->f_6c = (uint8_t)3;
+    /* f_6c / f_70 are pointer slots: keep them in real pointer width, never in a 32-bit word */
+    param_1->f_6c = (uintptr_t)3;
     param_1->f_6d = (uint8_t)0;
-    param_1->f_70 = (uint8_t)0;
+    param_1->f_70 = (uintptr_t)0;
     return (YkWndSearchMenuZone_OpenZone(0, 0x0u, 0u, (*out_ecx), in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_esi, &pnx_callee_eax, &pnx_callee_ecx, out_edx, &pnx_callee_esi), pnx_callee_eax);
     return 0u;
 }

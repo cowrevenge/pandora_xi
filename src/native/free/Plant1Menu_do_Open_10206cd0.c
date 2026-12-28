@@ -48,12 +48,12 @@ void Plant1Menu_do_Open(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg2, uintp
     switch (pnx_entry)
     {
         case 1:
-            eax = (uint32_t)(*out_eax);
-            edx = (uint32_t)(*out_edx);
+            eax = (*out_eax);
+            edx = (*out_edx);
             goto E_10206cd8;
         case 2:
-            eax = (uint32_t)(*out_eax);
-            edx = (uint32_t)(*out_edx);
+            eax = (*out_eax);
+            edx = (*out_edx);
             goto E_10206d19;
         default:
             break;
@@ -61,7 +61,7 @@ void Plant1Menu_do_Open(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg2, uintp
 E_10206cd0:;
     if (((uint8_t)arg2) != 0u)
     {
-        eax = (in_eax & 0xffffff00u) | ((uint8_t)arg2);
+        eax = ((uintptr_t)in_eax & (uintptr_t)0xffffff00u) | ((uintptr_t)(uint8_t)arg2);
         edx = in_edx;
     }
     else
@@ -73,8 +73,8 @@ E_10206cd0:;
         *out_eax = (uintptr_t)g_10664424;
         t2 = (uintptr_t)g_10664424;
         t3 = (YkWndItem_Open(-8, 0x0u, g_10663740, t2, in_df, in_ebp, in_ebx, in_edi, in_esi, in_zf, in_esi, out_eax, out_ecx, out_edx, &pnx_callee_esi), (*out_eax));
-        t4 = (uint32_t)((int16_t)g_10664424->f_8);
-        t5 = g_10663740;
+        t4 = (uintptr_t)(int16_t)g_10664424->f_8;
+        t5 = (uintptr_t)g_10663740;
         t6 = ((XI_AT(-12) YkWndList_SetCurPos((struct o_101f7080_0 *)t5, t4, 0u, in_df, t3, in_ebp, in_ebx, in_edi, t4, in_esi, 0u, 0u, 0u, 0u, 0u, out_eax, out_ecx, &pnx_callee_edi, out_edx)), (*out_eax));
         t7 = (*out_ecx);
         t8 = (*out_edx);

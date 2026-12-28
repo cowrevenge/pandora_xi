@@ -25,10 +25,10 @@ void sqParserProcessFile_wrapper(struct o_102a1d80_0 *param_1, struct o_102a1d80
     uintptr_t pnx_callee_esi = 0u;
     *out_eax = (uintptr_t)param_1;
     *out_ecx = (uintptr_t)param_2;
-    uint8_t uVar1;
-    uVar1 = ((uint32_t)sqParserProcessFile(-16, 0x0u, 0u, (uintptr_t)((struct o_102a1d80_0 *)(*out_ecx)), (uintptr_t)param_2, (uintptr_t)(&g_103bc858), (uintptr_t)param_1, in_cf, in_df, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    uintptr_t pnx_ret;
+    pnx_ret = sqParserProcessFile(-16, 0x0u, 0u, (uintptr_t)((struct o_102a1d80_0 *)(*out_ecx)), (uintptr_t)param_2, (uintptr_t)(&g_103bc858), (uintptr_t)param_1, in_cf, in_df, in_ebp, in_ebx, in_edi, (*out_edx), in_esi, in_of, in_pf, in_sf, in_zf, in_ebp, in_edi, in_esi, out_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi);
     ((XI_AT(-4) game_in_file_sqmdScript_a((*out_edx), &pnx_callee_ecx, out_edx)), 0u);
-    *out_eax = (uint32_t)uVar1;
+    *out_eax = pnx_ret;
     return;
 }
 

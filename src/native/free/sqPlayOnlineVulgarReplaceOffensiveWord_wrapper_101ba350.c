@@ -7,11 +7,11 @@ uintptr_t sqPlayOnlineVulgarReplaceOffensiveWord_wrapper(uint32_t pnx_entry, str
 {
     XI_ENTER
 #ifdef XI_STACK
-#define l_8 (*(uint32_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
+#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
 #else
-    uint32_t l_8;
-    uint32_t l_4;
+    uintptr_t l_8;
+    uintptr_t l_4;
 #endif
     uintptr_t af;
     uintptr_t cf;
@@ -90,7 +90,7 @@ E_101ba350:;
     E_101ba357:;
         if (self->f_8 != 0u)
         {
-            edx = self->f_8;
+            edx = (uintptr_t)self->f_8;
         E_101ba35e:;
             edi = (uintptr_t)arg1;
             eax = 0u;
@@ -101,10 +101,10 @@ E_101ba350:;
             zf = 1u;
             sf = 0u;
             of = 0u;
-            while ((uint32_t)ecx)
+            while (ecx != 0u)
             {
                 {
-                    uint8_t a = (uint8_t)((uint32_t)eax);
+                    uint8_t a = (uint8_t)eax;
                     uint8_t b = *((uint8_t *)edi);
                     uint8_t r = (uint8_t)(a - b);
                     cf = a < b;
@@ -114,7 +114,7 @@ E_101ba350:;
                     sf = (r >> 7) & 1u;
                     pf = PARITY(r);
                 }
-                edi = (uint32_t)edi + (in_df ? (-1) : 1u);
+                edi = in_df ? (edi - 1u) : (edi + 1u);
                 ecx--;
                 if (zf)
                 {

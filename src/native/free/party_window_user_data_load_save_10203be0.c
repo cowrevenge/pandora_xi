@@ -40,19 +40,19 @@ void party_window_user_data_load_save(uint32_t arg1, uint32_t in_af, uint32_t in
 #ifdef XI_STACK
 #define l_13c (*(uint32_t *)(uintptr_t)(xi_my + (-316)))
 #define l_138 (*(uintptr_t *)(uintptr_t)(xi_my + (-312)))
-#define l_134 (*(uint32_t *)(uintptr_t)(xi_my + (-308)))
+#define l_134 (*(uintptr_t *)(uintptr_t)(xi_my + (-308)))
 #define l_130 (*(uint32_t *)(uintptr_t)(xi_my + (-304)))
 #define l_12c (*(uintptr_t *)(uintptr_t)(xi_my + (-300)))
-#define l_128 (*(uint32_t *)(uintptr_t)(xi_my + (-296)))
+#define l_128 (*(uintptr_t *)(uintptr_t)(xi_my + (-296)))
 #define l_124 (*(uint32_t *)(uintptr_t)(xi_my + (-292)))
 #define l_120 (*(struct o_n8855 *)(uintptr_t)(xi_my + (-288)))
 #else
     uint32_t l_13c;
     uintptr_t l_138;
-    uint32_t l_134;
+    uintptr_t l_134;
     uint32_t l_130;
     uintptr_t l_12c;
-    uint32_t l_128;
+    uintptr_t l_128;
     uint32_t l_124;
     struct o_n8855 l_120;
 #endif
@@ -73,20 +73,20 @@ void party_window_user_data_load_save(uint32_t arg1, uint32_t in_af, uint32_t in
     uint32_t t8;
     if (g_104dfd98 == 0)
     {
-        eax = g_104dfd98;
+        eax = (uintptr_t)g_104dfd98;
         goto L_10203c48;
     }
-    eax = g_104dfd98;
+    eax = (uintptr_t)g_104dfd98;
     l_124 = 0u;
-    l_128 = (uint32_t)((uint32_t)eax + 0x9534u);
+    l_128 = eax + 0x9534u;
     l_12c = (uintptr_t)c_10203c60;
     l_130 = 0x2bcu;
-    l_134 = (uint32_t)((uint32_t)eax + 0x9534u);
+    l_134 = eax + 0x9534u;
     l_138 = (uintptr_t)(&g_10385420);
     l_13c = 1u;
-    *out_eax = (uint32_t)eax + 0x9534u;
+    *out_eax = eax + 0x9534u;
     *out_edx = in_edx;
-    t1 = (TextInputFiles_DatEntryCtor((uintptr_t)(&l_120), 1u, (uintptr_t)(&g_10385420), (uint32_t)eax + 0x9534u, 0x2bcu, (uintptr_t)c_10203c60, (uint32_t)eax + 0x9534u, 0u, out_edx), 0u);
+    t1 = (TextInputFiles_DatEntryCtor((uintptr_t)(&l_120), 1u, (uintptr_t)(&g_10385420), eax + 0x9534u, 0x2bcu, (uintptr_t)c_10203c60, eax + 0x9534u, 0u, out_edx), 0u);
     t2 = (*out_edx);
     if (((uint8_t)arg1) == 0u)
     {

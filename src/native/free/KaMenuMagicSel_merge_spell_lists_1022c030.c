@@ -31,10 +31,10 @@ void KaMenuMagicSel_merge_spell_lists(struct o_1022c030_0 *param_1, uintptr_t in
     *out_esi = (*out_ecx);
     struct x_menu_conf1 *iVar1;
     uintptr_t uVar2;
-    iVar1 = ((struct x_menu_conf1 *)NetCellFont_GetBlock2CF54IfFlag());
+    iVar1 = ((struct x_menu_conf1 *)(uintptr_t)NetCellFont_GetBlock2CF54IfFlag());
     if (iVar1 != 0)
     {
-        uVar2 = KaComMakeIndex(-28, 0x0u, 0u, (uintptr_t)iVar1, (uintptr_t)param_1, (uintptr_t)(&param_1->p_80), param_1->f_880, 0x400, 0, in_ebp, (*out_ecx), in_edi, (uint32_t)in_esi + 128u, in_esi, in_of, in_pf, in_sf, in_zf, param_1->f_880, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
+        uVar2 = KaComMakeIndex(-28, 0x0u, 0u, (uintptr_t)iVar1, (uintptr_t)param_1, (uintptr_t)(&param_1->p_80), param_1->f_880, 0x400, 0, in_ebp, (*out_ecx), in_edi, (in_esi + 128u), in_esi, in_of, in_pf, in_sf, in_zf, param_1->f_880, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_edi, &pnx_callee_esi);
         param_1->f_880 = uVar2;
     }
     return;

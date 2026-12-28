@@ -1,5 +1,5 @@
 {
- "at": "2026-12-28T21:35:34",
+ "at": "2026-12-28T22:56:25",
  "boxed": 10087,
  "gold_boxed": 1435,
  "gold_true64": 5266,
@@ -7,7 +7,7 @@
  "must_become_pointers": {
   "field": 343,
   "global": 395,
-  "parameter": 27363
+  "parameter": 27361
  },
  "only_this_reason": {
   "address_as_number": 19,
@@ -15,8 +15,8 @@
   "guest_stack": 14,
   "image_address": 202,
   "number_as_address": 12,
-  "pointer_in_u32": 305,
-  "raw_offset": 180,
+  "pointer_in_u32": 304,
+  "raw_offset": 181,
   "unreadable": 1
  },
  "reasons": {
@@ -26,13 +26,13 @@
   "guest_stack": 7811,
   "image_address": 5922,
   "number_as_address": 8983,
-  "pointer_in_u32": 7218,
-  "raw_offset": 8421,
+  "pointer_in_u32": 7217,
+  "raw_offset": 8422,
   "unreadable": 1
  },
  "total": 21505,
  "true64": 11199,
  "trusted_true64": 5259,
  "units": 21286,
- "waiting_for_judge": 510
+ "waiting_for_judge": 347
 }

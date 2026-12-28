@@ -36,7 +36,7 @@ void YkWndMap3_OnDrawPrimitive(uintptr_t arg4, uintptr_t arg1, uintptr_t arg2, u
     struct o_n8326 **t1;
     uintptr_t t2;
     uint32_t t3;
-    uint32_t t4;
+    uintptr_t t4;
     uintptr_t t6;
     uintptr_t t7;
     uintptr_t t8;

@@ -48,12 +48,12 @@ void YkWndPlant3_OnKeyDown(uint32_t pnx_entry, uintptr_t arg1, uint32_t arg2, ui
     switch (pnx_entry)
     {
         case 1:
-            eax = (uint32_t)(*out_eax);
-            edx = (uint32_t)(*out_edx);
+            eax = *out_eax;
+            edx = *out_edx;
             goto E_10206ea8;
         case 2:
-            eax = (uint32_t)(*out_eax);
-            edx = (uint32_t)(*out_edx);
+            eax = *out_eax;
+            edx = *out_edx;
             goto E_10206ee9;
         default:
             break;
@@ -73,7 +73,7 @@ E_10206ea0:;
         *out_eax = (uintptr_t)g_10664428;
         t2 = (uintptr_t)g_10664428;
         t3 = (YkWndItem_Open(-8, 0x0u, g_10663740, t2, in_df, in_ebp, in_ebx, in_edi, in_esi, in_zf, in_esi, out_eax, out_ecx, out_edx, &pnx_callee_esi), (*out_eax));
-        t4 = (uint32_t)((int16_t)g_10664428->f_8);
+        t4 = (uintptr_t)g_10664428->f_8;
         t5 = g_10663740;
         t6 = ((XI_AT(-12) YkWndList_SetCurPos((struct o_101f7080_0 *)t5, t4, 0u, in_df, t3, in_ebp, in_ebx, in_edi, t4, in_esi, 0u, 0u, 0u, 0u, 0u, out_eax, out_ecx, &pnx_callee_edi, out_edx)), (*out_eax));
         t7 = (*out_ecx);

@@ -20,24 +20,24 @@ uintptr_t CBaseVideoRenderer_ctor(struct o_1025fd70_0 *self, uintptr_t arg4, uin
     XI_ENTER
 #ifdef XI_STACK
 #define l_24 (*(uintptr_t *)(uintptr_t)(xi_my + (-36)))
-#define l_20 (*(uint32_t *)(uintptr_t)(xi_my + (-32)))
+#define l_20 (*(uintptr_t *)(uintptr_t)(xi_my + (-32)))
 #define l_1c (*(uintptr_t *)(uintptr_t)(xi_my + (-28)))
 #define l_18 (*(uintptr_t *)(uintptr_t)(xi_my + (-24)))
-#define l_14 (*(uint32_t *)(uintptr_t)(xi_my + (-20)))
+#define l_14 (*(uintptr_t *)(uintptr_t)(xi_my + (-20)))
 #define l_10 (*(uintptr_t *)(uintptr_t)(xi_my + (-16)))
 #define l_c (*(uintptr_t *)(uintptr_t)(xi_my + (-12)))
 #define l_8 (*(uintptr_t *)(uintptr_t)(xi_my + (-8)))
-#define l_4 (*(uint32_t *)(uintptr_t)(xi_my + (-4)))
+#define l_4 (*(uintptr_t *)(uintptr_t)(xi_my + (-4)))
 #else
     uintptr_t l_24;
-    uint32_t l_20;
+    uintptr_t l_20;
     uintptr_t l_1c;
     uintptr_t l_18;
-    uint32_t l_14;
+    uintptr_t l_14;
     uintptr_t l_10;
     uintptr_t l_c;
     uintptr_t l_8;
-    uint32_t l_4;
+    uintptr_t l_4;
 #endif
     uintptr_t pnx_callee_eax = 0u;
     uintptr_t pnx_callee_ebp = 0u;
@@ -46,7 +46,7 @@ uintptr_t CBaseVideoRenderer_ctor(struct o_1025fd70_0 *self, uintptr_t arg4, uin
     uintptr_t pnx_callee_edi = 0u;
     uintptr_t pnx_callee_esi = 0u;
     uintptr_t t1;
-    uint32_t t2;
+    uintptr_t t2;
     uintptr_t t3;
     l_4 = 0xffffffffu;
     l_8 = (uintptr_t)c_10327858;
@@ -54,15 +54,15 @@ uintptr_t CBaseVideoRenderer_ctor(struct o_1025fd70_0 *self, uintptr_t arg4, uin
     t1 = *in_fs_base;
     *in_fs_base = (uintptr_t)(&l_c);
     l_10 = (uintptr_t)self;
-    l_14 = in_esi;
+    l_14 = (uintptr_t)in_esi;
     l_18 = arg4;
     l_1c = arg3;
-    l_20 = arg2;
+    l_20 = (uintptr_t)arg2;
     l_24 = arg1;
     l_10 = (uintptr_t)self;
-    *out_edx = arg2;
-    ((uint32_t)CBaseRenderer_ctor(20, (uintptr_t)self, arg1, arg2, arg3, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
-    t2 = (uint32_t)(*out_edx);
+    *out_edx = (uintptr_t)arg2;
+    ((uintptr_t)CBaseRenderer_ctor(20, (uintptr_t)self, arg1, arg2, arg3, 0u, 0u, 0u, 0u, 0u, &pnx_callee_eax, &pnx_callee_ebp, &pnx_callee_ebx, &pnx_callee_ecx, &pnx_callee_edi, out_edx, &pnx_callee_esi));
+    t2 = (uintptr_t)(*out_edx);
     self->f_e0 = (uintptr_t)c_1034073c;
     l_4 = 0u;
     self->f_ec = 0u;
@@ -76,7 +76,7 @@ uintptr_t CBaseVideoRenderer_ctor(struct o_1025fd70_0 *self, uintptr_t arg4, uin
     ((XI_AT(36) CBaseVideoRenderer_ResetStreamingTimes((struct o_1025fe60_0 *)self)), 0u);
     t3 = l_c;
     *in_fs_base = t3;
-    *out_esi = in_esi;
+    *out_esi = (uintptr_t)in_esi;
     return (uintptr_t)self;
     return 0u;
 }
