@@ -4,11 +4,11 @@
 
 void CTkMenuResource_request_file_inner_step(struct o_101c7dd0_0 *param_1)
 {
-    uint32_t iVar1;
-    uint32_t iVar2;
+    int32_t iVar1;
+    int32_t iVar2;
     uint32_t *piVar3;
-    uint32_t iVar4;
-    uint32_t iVar5;
+    int32_t iVar4;
+    int32_t iVar5;
     iVar1 = (int32_t)param_1->f_8;
     iVar4 = 0x3fffffff;
     if (0 < iVar1)

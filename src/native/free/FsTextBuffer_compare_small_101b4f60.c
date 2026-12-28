@@ -4,7 +4,7 @@
 
 void FsTextBuffer_compare_small(struct o_101b4f60_0 *param_1, uintptr_t *out_eax)
 {
-    uint32_t iVar1;
+    int32_t iVar1;
     iVar1 = param_1->f_1c4;
     if (param_1->a_0[(int32_t)iVar1] == '\0')
     {

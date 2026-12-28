@@ -4,7 +4,7 @@
 
 void YkSoldier_bit_math_small_a(struct o_101d6e20_0 *param_1, uint32_t param_2, uintptr_t *out_eax)
 {
-    uint32_t iVar1;
+    int32_t iVar1;
     uintptr_t piVar2;
     iVar1 = ((int32_t)param_1->f_4) + (-1);
     if ((-1) < iVar1)

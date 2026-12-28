@@ -13,8 +13,8 @@ extern void sqshQuadMeshCalcVertexIndices_logic_small_a(uintptr_t);
 void sqshQuadMeshCalcVertexIndices_logic_small_k(uintptr_t param, struct x_StDancer *in_esi, uintptr_t saved_esi, uintptr_t *out_esi)
 {
     *out_esi = param;
-    (sqshQuadMeshCalcVertexIndices_logic_small_a((uintptr_t)in_esi), 0u);
-    (sqshQuadMeshCalcVertexIndices_logic_small_e((struct o_1005e2b0_0 *)in_esi), 0u);
+    (sqshQuadMeshCalcVertexIndices_logic_small_a(param), 0u);
+    (sqshQuadMeshCalcVertexIndices_logic_small_e((struct o_1005e2b0_0 *)param), 0u);
     *out_esi = saved_esi;
 }
 

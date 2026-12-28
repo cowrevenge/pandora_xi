@@ -9,7 +9,7 @@ void YkBitmap_dtor(struct o_101c6c90_0 *param_1, uintptr_t param_2, uintptr_t *o
         *out_eax = 0;
         return;
     }
-    *out_eax = (uintptr_t)(&param_1->a_8[(int32_t)((uint32_t)param_2)]);
+    *out_eax = (uintptr_t)((uintptr_t)param_1 + 8 + (uint32_t)param_2 * 8);
     return;
 }
 

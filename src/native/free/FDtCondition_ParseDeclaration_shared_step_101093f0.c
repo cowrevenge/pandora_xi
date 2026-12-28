@@ -59,7 +59,7 @@ uintptr_t FDtCondition_ParseDeclaration_shared_step(struct o_101093f0_0 *self, u
     {
         goto L_10109425;
     }
-    return ((uint32_t)eax & 0xffffff00u) | ((struct o_10109000_v21 *)((struct o_101093f0_v1 *)edx)->f_4)->a_0[(int32_t)((uint32_t)arg1)];
+    return ((uint32_t)eax & 0xffffff00u) | ((struct o_10109000_v21 *)((struct o_101093f0_v1 *)edx)->f_4)->a_0[(uint32_t)((uint16_t)arg1)];
 L_10109425:;
     return (uint32_t)eax & 0xffffff00u;
     return eax;

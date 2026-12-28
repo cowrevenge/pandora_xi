@@ -26134,6 +26134,7 @@ parameter,102bbb30 sqshSuQuadMeshPrepareControlPoints_do__CIpow_c,arg1,uint32_t,
 parameter,102bbe60 sqshSuQuadMeshPrepareControlPoints_inner_step,pnx_sp0_src,uint32_t,1,used as an address
 parameter,102bbf50 sqshSuQuadMeshPrepareControlPoints_do__CIpow,arg1,uint32_t,1,passed on or copied as one
 parameter,102bc2d0 sqshQuadMeshCalcVertexIndices_float_math_routine,pnx_sp0_src,uint32_t,1,used as an address
+parameter,102bc5c0 sqshQuadMeshCalcVertexIndices_logic_small_k,param,uintptr_t,1,passed on or copied as one
 parameter,102bc6e0 sqshQuadMeshCalcVertexIndices_logic_small_s,param,uintptr_t,1,passed on or copied as one
 parameter,102bc720 sqshQuadMeshCalcVertexIndices_logic_small_u,param,uintptr_t,1,passed on or copied as one
 parameter,102bc760 sqshQuadMeshCalcVertexIndices_logic_small_w,in_esi,uint32_t,1,used as an address

@@ -9,7 +9,7 @@ uint32_t quest_do_ctor_wrapper(struct o_10233b00_0 *self, uintptr_t arg1, uintpt
     uintptr_t pnx_callee_ecx = 0u;
     *out_eax = arg3;
     *out_edx = arg1;
-    *out_eax = (uint32_t)((uint32_t)((XI_AT(-16) quest_do_ctor((struct o_10233b20_0 *)self, arg1, arg2, arg3, 0u, 0u, out_eax, &pnx_callee_ecx, out_edx)), 0u));
+    (void)(XI_AT(-16) quest_do_ctor((struct o_10233b20_0 *)self, arg1, arg2, arg3, 0u, 0u, out_eax, &pnx_callee_ecx, out_edx), 0u);
     *out_edx = (*out_edx);
     return (uint32_t)(*out_eax);
     return eax;

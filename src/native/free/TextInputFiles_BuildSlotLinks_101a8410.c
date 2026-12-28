@@ -21,7 +21,7 @@ void TextInputFiles_BuildSlotLinks(uintptr_t param_1, uint32_t param_2, uintptr_
             *((uint32_t *)puVar5) = 0;
             puVar5 = (uintptr_t)(((uint32_t *)puVar5) + (1));
         }
-        if (param_2 < 0)
+        if ((int32_t)param_2 < 0)
         {
             ((uint8_t *)pcVar4)[-1] = (uint8_t)(-1);
         }

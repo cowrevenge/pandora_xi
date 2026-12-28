@@ -22,6 +22,7 @@ uintptr_t YmGenerater_YmGenerater_has_command_type_thirty(struct o_100493c0_0 *s
     struct o_100277c0_0 *t7;
     uint32_t t8;
     *out_edx = in_edx;
+    edx = (uintptr_t)in_edx;
     t1 = CMoGeneratorClone_FindCmdByType((uintptr_t)self, 0x30u, edx, out_edx);
     t2 = (uint32_t)(*out_edx);
     if (t1 == 0)
