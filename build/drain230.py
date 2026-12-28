@@ -453,6 +453,25 @@ def alive(i):
     return _win_alive(d.get('pid'))
 
 
+def _alive_real(i):
+    """alive() asked the OS too. A Popen whose poll() never comes back (the child died and its handle was
+    never collected) holds a FINISH open forever: twice the supervisor sat on 'finishing: 1 worker' with
+    zero processes on the machine. Only used on the FINISH path, where nobody is relaunched anyway -
+    the relaunch loop keeps alive()'s conservative 'assume alive' so no row is ever asked twice."""
+    if not alive(i):
+        return False
+    p = POPENS.get(i)
+    pid = p.pid if p is not None else None
+    if pid is None:
+        try:
+            pid = json.load(open(os.path.join(WORKDIR, 'w%d.json' % i), encoding='utf-8')).get('pid')
+        except Exception:                                        # noqa: BLE001
+            pid = None
+    if pid is not None and not _win_alive(pid):
+        return False                                             # poll() says running, the OS says the pid is gone
+    return True
+
+
 def running_supervisor():
     """pid of ANOTHER live supervisor, else 0. A pid file alone is not proof (the number gets reused), so the
     supervisor also touches its status file every loop: alive means the pid exists AND the file is fresh.
@@ -551,7 +570,7 @@ def supervisor(n, budget, chunk, minutes):
             continue
         if os.path.isfile(FINISH):
             # asked to finish: nobody is relaunched, and when the last worker has booked its chunk this ends too
-            left = sum(1 for i in range(n) if alive(i))
+            left = sum(1 for i in range(n) if _alive_real(i))
             if not left:
                 merge()
                 write_status(n, 0, 0, note='finished')

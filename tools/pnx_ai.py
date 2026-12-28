@@ -537,6 +537,7 @@ class Lane:
         self.ready = self.blocked = 0             # of those: every callee gold / some callee not gold yet
         self._graph = {}                          # entry -> (unit mtime, [entries it calls by name])
         self.refilling = False
+        self.refilling_at = 0.0
         self.servers = []
         self.tuners = {}                          # server name -> pnx_tune.Tuner: how many requests at once
         self.tuned = load_json(TUNE, {})
@@ -692,8 +693,13 @@ class Lane:
             stale = time.time() - self.queue_at > 300
             empty = not self.queue
             mine = False
-            if (stale or (empty and time.time() - self.queue_at >= 30)) and not self.refilling:
-                self.refilling = mine = True        # one thread looks; the others carry on with what is queued
+            if (stale or (empty and time.time() - self.queue_at >= 30)) and \
+                    (not self.refilling or time.time() - self.refilling_at > 900):
+                # one thread looks; the others carry on with what is queued. If the looker is stuck inside a
+                # scan (a store or raw file held by a farm merge), after 15 minutes another thread takes over
+                # rather than every queue going quiet behind a flag nobody clears.
+                self.refilling = mine = True
+                self.refilling_at = time.time()
         if mine:
             try:
                 self.refill()
@@ -874,6 +880,39 @@ class Lane:
                 say('%s slot %d: %r on %s' % (server['name'], slot, exc, job['entry']))
                 self.done(job['entry'], 'lane_error', job['why'], attempt=False)
 
+    def _watchdog(self):
+        """The lane's own heartbeat. If status.json stops moving for 20 minutes the main loop is stuck on
+        something inside this process (observed 19:52->02:16 on the 28th: process alive, 32 requests in
+        flight, nothing at all logging, nothing answering). Dump every thread's stack to lane.log so the
+        freeze names itself next time, then end the process: the conductor starts a fresh lane in its place.
+        An alive lane that cannot report is worth less to the campaign than a dead one that can be replaced."""
+        import faulthandler
+        last, warned = 0.0, False
+        while True:
+            time.sleep(60)
+            try:
+                m = os.path.getmtime(STATUS)
+            except OSError:
+                continue
+            if m != last:
+                last, warned = m, False
+                continue
+            stuck = time.time() - m
+            if stuck > 1200:
+                say('WATCHDOG: no status for %d s - dumping every thread stack to lane.log and ending; '
+                    'the conductor starts a fresh lane' % int(stuck))
+                try:
+                    with open(os.path.join(LANE, 'lane.log'), 'a', encoding='utf-8') as fh:
+                        fh.write('==== watchdog: lane frozen %d s, thread stacks ==== (status.json mtime %s)\n'
+                                 % (int(stuck), time.strftime('%Y-%m-%dT%H:%M:%S', time.localtime(m))))
+                        faulthandler.dump_traceback(file=fh)
+                except Exception:                                  # noqa: BLE001
+                    pass
+                os._exit(4)
+            elif stuck > 600 and not warned:
+                warned = True
+                say('WATCHDOG: no status for %d s - one more minute and the lane ends itself' % int(stuck))
+
     # ---- results from the CPU judges
     def collect(self):
         rdir = os.path.join(LANE, 'results')
@@ -941,6 +980,7 @@ class Lane:
                 t = threading.Thread(target=self.proposer, args=(s, k), daemon=True)
                 t.start()
                 threads.append(t)
+        threading.Thread(target=self._watchdog, daemon=True).start()
         last_probe = last_save = 0.0
         while True:
             if os.path.isfile(STOP) and not self.stop:

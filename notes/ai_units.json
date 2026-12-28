@@ -1,4 +1,14 @@
 {
+ "10002be0": {
+  "attempt": 5,
+  "file": "src/native/free/Gfx_IsGammaSupported_10002be0.c",
+  "hsha": "21a4acf7d4cf9fc2108ba11a20a321e2a70f9743",
+  "inc": {},
+  "model": "operator",
+  "sha": "f0705a3540b77582d6bfa45f05e623cd98bff512",
+  "ts": "2026-12-29T02:46:23",
+  "was": "eax"
+ },
  "10008870": {
   "attempt": 1,
   "file": "src/native/free/Input_logic_small_10008870.c",
