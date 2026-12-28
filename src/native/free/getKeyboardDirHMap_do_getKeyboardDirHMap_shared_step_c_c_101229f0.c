@@ -32,7 +32,11 @@ void getKeyboardDirHMap_do_getKeyboardDirHMap_shared_step_c_c(uint32_t param_1, 
         cVar1 = (getKeyboardDirHMap_shared_step_b(4u, out_eax), (uint32_t)(*out_eax));
         if (cVar1 != '\0')
         {
-            cVar1 = ((uint32_t)getKeyboardDirHMap_do_getKeyboardDirHMap_shared_step_c_shared_step(param_1));
+            {
+                uint32_t ret_eax = (uint32_t)getKeyboardDirHMap_do_getKeyboardDirHMap_shared_step_c_shared_step(param_1);
+                *out_eax = ret_eax;
+                cVar1 = (char)ret_eax;
+            }
             if (cVar1 != '\0')
             {
                 *out_eax = (uint32_t)((((uint32_t)(*out_eax)) & 0xffffff00u) | (1 & 0xffu));

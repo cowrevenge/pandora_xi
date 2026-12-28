@@ -276,6 +276,16 @@
   "ts": "2026-12-26T16:12:54",
   "was": "call args"
  },
+ "10045d00": {
+  "attempt": 1,
+  "file": "src/native/free/CMoRingProgElem_FadeRemaining_10045d00.c",
+  "hsha": "0b350d70333fe2b868493e736bcae856ee3ab07b",
+  "inc": {},
+  "model": "flash",
+  "sha": "a5d644d548dd36536d7da24c421c412185612d66",
+  "ts": "2026-12-28T11:10:05",
+  "was": "eax"
+ },
  "100474d0": {
   "attempt": 1,
   "file": "src/native/free/YmSoundElem_DisableEffect_100474d0.c",
@@ -1372,6 +1382,20 @@
   "ts": "2026-12-26T16:05:49",
   "was": "eax"
  },
+ "101229f0": {
+  "attempt": 2,
+  "file": "src/native/free/getKeyboardDirHMap_do_getKeyboardDirHMap_shared_step_c_c_101229f0.c",
+  "hsha": "43d1ff09e6c1aca50d148a985d5bda106533fb51",
+  "inc": {
+   "getKeyboardDirHMap_do_getKeyboardDirHMap_shared_step_c_shared_step_101220a0.h": "4aa0267ab888ba6afe49d766d3d0488fb7d93905",
+   "getKeyboardDirHMap_shared_step_b_10121530.h": "57ec9ed3ff4bc011967724ddeb2a44632c9e0011",
+   "getKeyboardDirHMap_shared_step_c_10121200.h": "89e98f556abd767fbb21d5b2face656a2aaeb5f4"
+  },
+  "model": "flash",
+  "sha": "183e9b3fbe9ab4232d282175d85071eb3bb58043",
+  "ts": "2026-12-28T10:55:34",
+  "was": "eax"
+ },
  "101234c0": {
   "attempt": 1,
   "file": "src/native/free/getKeyboardDirHMap_shared_step_a_wrapper_101234c0.c",
@@ -2176,6 +2200,16 @@
   "ts": "2026-12-26T17:37:00",
   "was": "memory"
  },
+ "10218020": {
+  "attempt": 2,
+  "file": "src/native/FaqWndMainW/FaqWndMainW_FaqWndMainW_drawFinalPage_shared_step_10218020.c",
+  "hsha": "d4287648f06be18618a5fc6aa2af89a822ed2723",
+  "inc": {},
+  "model": "qwen4",
+  "sha": "fee0459595ab180ecdd5bdaef9bdb41bd6292007",
+  "ts": "2026-12-28T10:56:27",
+  "was": "memory"
+ },
  "1021bbf0": {
   "attempt": 1,
   "file": "src/native/free/FaqIsWindowOpened_1021bbf0.c",
@@ -2212,6 +2246,16 @@
   "sha": "c897576c2d5bfcbd43d8375fbaf615852f75a454",
   "ts": "2026-12-26T14:56:00",
   "was": "eax"
+ },
+ "10224120": {
+  "attempt": 1,
+  "file": "src/native/menu_abisortw/menu_abisortw_fn_10224120_10224120.c",
+  "hsha": "77e759f792fd08eb32fa24c644787db740961bcf",
+  "inc": {},
+  "model": "qwen4",
+  "sha": "a22c8dfb139fca1efcb7ffa945dd976217cd0648",
+  "ts": "2026-12-28T11:11:48",
+  "was": "fault"
  },
  "102250f0": {
   "attempt": 2,
@@ -2392,6 +2436,16 @@
   "sha": "be3116b0049b0b65bb6a24fb429fd9f07e29b076",
   "ts": "2026-12-26T12:31:57",
   "was": "edx"
+ },
+ "10258e70": {
+  "attempt": 2,
+  "file": "src/native/free/DmsgText_SelectNounForm_10258e70.c",
+  "hsha": "ae2bbeedd60e46c512824d9351fe4892f6ab60d0",
+  "inc": {},
+  "model": "flash",
+  "sha": "ca0aa950a872cce999558ac3ec25fef7aea06799",
+  "ts": "2026-12-28T10:57:54",
+  "was": "fault"
  },
  "1025e600": {
   "attempt": 2,

@@ -10,17 +10,17 @@ void FaqWndMainW_FaqWndMainW_drawFinalPage_shared_step(struct o_10218020_0 *para
     uint32_t uVar3;
     iVar1 = param_1->f_8->f_88;
     uVar3 = (uint32_t)param_1->f_5c;
-    if (((iVar1 != 0) && (uVar3 != 0)) && (0 < param_2))
+    if (((iVar1 != 0) && (uVar3 != 0)) && ((int32_t)param_2 > 0))
     {
         iVar2 = uVar3 - ((int)((int16_t)param_1->f_50));
-        if (param_2 <= iVar2)
+        if ((int32_t)param_2 <= (int32_t)iVar2)
         {
-            iVar1->f_c = (uint32_t)(((int)(uVar3 * 100)) / iVar2);
-            iVar1->f_14 = (uint32_t)((((int16_t)param_1->f_50) * (-100)) / ((int)(uVar3 - ((int)((int16_t)param_1->f_50)))));
+            iVar1->f_c = (uint32_t)(((int)(uVar3 * 100)) / (int)iVar2);
+            iVar1->f_14 = (uint32_t)((((int16_t)param_1->f_50) * (-100)) / (int)(iVar2));
             return;
         }
-        iVar1->f_c = (uint32_t)(((int)(uVar3 * 100)) / param_2);
-        iVar1->f_14 = (uint32_t)((((int16_t)param_1->f_50) * (-100)) / param_2);
+        iVar1->f_c = (uint32_t)(((int)(uVar3 * 100)) / (int)param_2);
+        iVar1->f_14 = (uint32_t)((((int16_t)param_1->f_50) * (-100)) / (int)param_2);
     }
     return;
 }

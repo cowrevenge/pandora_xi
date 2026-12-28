@@ -31,7 +31,7 @@ uintptr_t DmsgText_SelectNounForm(uint32_t arg4, uint32_t arg5, uint32_t arg1, u
     {
         goto L_10258eb1;
     }
-    return ((struct o_10258d20_v5 *)ecx)->a_0[(int32_t)((uint32_t)arg3)].f_c;
+    return *(uint32_t *)(uintptr_t)(((uint32_t)arg3 * 0x10u) + (uint32_t)ecx + 0xcu);
 L_10258eb1:;
     if (arg5 == 0u)
     {
@@ -48,12 +48,12 @@ L_10258eb1:;
     return (uintptr_t)(&g_103d3c84);
 L_10258ec6:;
     *out_edx = (uint32_t)arg3 << 4u;
-    return ((struct o_10258d20_v5 *)ecx)->a_0[(int32_t)((uint32_t)arg3)].f_8;
+    return *(uint32_t *)(uintptr_t)(((uint32_t)arg3 * 0x10u) + (uint32_t)ecx + 8u);
 L_10258ed2:;
-    return ((struct o_10258d20_v5 *)ecx)->a_0[(int32_t)((uint32_t)arg3)].f_4;
+    return *(uint32_t *)(uintptr_t)(((uint32_t)arg3 * 0x10u) + (uint32_t)ecx + 4u);
 L_10258ede:;
     *out_edx = (uint32_t)arg3 << 4u;
-    return ((struct o_10258d20_v5 *)ecx)->a_0[(int32_t)((uint32_t)arg3)].f_0;
+    return *(uint32_t *)(uintptr_t)(((uint32_t)arg3 * 0x10u) + (uint32_t)ecx);
     return 0u;
 }
 
