@@ -1,12 +1,4 @@
 == conductor (last 150 lines) ==
-12-28 09:36:52 checkpoint: 12635 rows carry a FAIL line; committing and pushing
-12-28 09:36:52   git: recounting the README board (tools/status.py --no-build)
-12-28 09:43:57   git: adding changes
-12-28 09:44:04   git: committed "checkpoint 09:44: true 64-bit gold 1645, boxed 1422 (not counted), judged 21011"
-12-28 09:44:04   git: pushing 1 commit(s) to origin main
-12-28 09:44:09   git: committed, pushed
-12-28 10:36:55 checkpoint: 12913 rows carry a FAIL line; committing and pushing
-12-28 10:36:55   git: recounting the README board (tools/status.py --no-build)
 12-28 10:42:43   git: adding changes
 12-28 10:42:48   git: committed "checkpoint 10:42: true 64-bit gold 2636, boxed 1422 (not counted), judged 21011"
 12-28 10:42:48   git: pushing 1 commit(s) to origin main
@@ -149,10 +141,16 @@ fatal: index file corrupt
 12-29 06:12:19   git: committed "checkpoint 06:12: true 64-bit gold 5271, boxed 1436 (not counted), judged 21011"
 12-29 06:12:19   git: pushing 1 commit(s) to origin main
 12-29 06:12:22   git: committed, pushed
+12-29 07:10:53 checkpoint: 13604 rows carry a FAIL line; committing and pushing
+12-29 07:10:53   git: recounting the README board (tools/status.py --no-build)
+12-29 07:12:20   git: adding changes
+12-29 07:12:21   git: committed "checkpoint 07:12: true 64-bit gold 5271, boxed 1436 (not counted), judged 21011"
+12-29 07:12:21   git: pushing 1 commit(s) to origin main
+12-29 07:12:24   git: committed, pushed
+12-29 08:05:32 finish asked of the farm and of the repair lane
+12-29 08:11:09 everything finished its job: last commit and push
 
 == farm supervisor (last 120 lines) ==
-  merge +0 new / 319 updated / 94 machinery answers kept out | gold 6790 (trusted 6776) judged 21011 | last hour: 656 rows booked, 374 of them gold | 4576 rows left in the plan | 20 of 20 workers alive
-  finishing: 19 worker(s) still on their current chunk
   finishing: 1 worker(s) still on their current chunk
   finishing: 1 worker(s) still on their current chunk
   calls: 11667 calling units hold a verdict older than their code; 1299 can pass now and go first, 10368 wait on a callee that is not gold yet
@@ -271,10 +269,10 @@ drain230: pool 5229 rows across 20 workers
   merge +0 new / 82 updated / 1018 machinery answers kept out | gold 6794 (trusted 6780) judged 21011 | last hour: 436 rows booked, 0 of them gold | 0 rows left in the plan | 3 of 20 workers alive
   merge +0 new / 0 updated / 1018 machinery answers kept out | gold 6794 (trusted 6780) judged 21011 | last hour: 11 rows booked, 0 of them gold | 0 rows left in the plan | 1 of 20 workers alive
   merge +0 new / 0 updated / 1018 machinery answers kept out | gold 6794 (trusted 6780) judged 21011 | last hour: 0 rows booked, 0 of them gold | 0 rows left in the plan | 1 of 20 workers alive
+  merge +0 new / 0 updated / 1018 machinery answers kept out | gold 6794 (trusted 6780) judged 21011 | last hour: 0 rows booked, 0 of them gold | 0 rows left in the plan | 1 of 20 workers alive
+  merge +0 new / 0 updated / 1018 machinery answers kept out | gold 6794 (trusted 6780) judged 21011 | last hour: 0 rows booked, 0 of them gold | 0 rows left in the plan | 1 of 20 workers alive
 
 == repair lane (last 80 lines) ==
-17:05:42 basalt1 starts with 16 request(s) at once, moves between 2 and 16 to what is fastest
-17:05:42 basalt2 starts with 16 request(s) at once, moves between 2 and 16 to what is fastest
 17:05:42 basalt1 is up at http://127.0.0.1:8092, model flash
 17:05:42 basalt2 is up at http://127.0.0.1:8091, model qwen4
 17:17:37 GOLD 10019520 (eax -> gold, flash, attempt 2) installed
@@ -353,3 +351,5 @@ drain230: pool 5229 rows across 20 workers
 03:10:54 basalt2 is up at http://127.0.0.1:8091, model qwen4
 03:18:54 GOLD 103277d0 (eax -> gold, operator, attempt 5) installed
 03:20:59 GOLD 100e7600 (eax -> gold, operator, attempt 5) installed
+08:05:32 finish asked: requests and trials in flight complete, nothing new starts
+08:05:41 repair lane: finished

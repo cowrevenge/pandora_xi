@@ -1,5 +1,5 @@
 {
- "at": "2026-12-29T07:10:53",
+ "at": "2026-12-29T08:11:09",
  "cache": "on",
  "canary": {
   "at": "2026-12-26T12:02:57",
@@ -17,7 +17,7 @@
   "provers": 0,
   "status": {
    "alive": 1,
-   "at": "2026-12-29T06:41:45",
+   "at": "2026-12-29T07:46:36",
    "gold": 6794,
    "gold_hour": 0,
    "judged": 21011,
@@ -30,31 +30,31 @@
    "rows_hour": 0,
    "set_aside": 0,
    "trusted": 6780,
-   "ts": 1798494105.70707,
+   "ts": 1798497996.8117805,
    "workers": 20
   },
-  "supervisor": "running"
+  "supervisor": "down"
  },
- "finishing": false,
+ "finishing": true,
  "git": {
   "ahead": 0,
   "branch": "main",
   "changed": 1,
-  "head": "974f7fe43 2026-12-29T06:12:19+09:00 checkpoint 06:12: true 64-bit gold 5271, boxed 1436 (not counted), judged 21011",
+  "head": "0a1d0ddff 2026-12-29T07:12:21+09:00 checkpoint 07:12: true 64-bit gold 5271, boxed 1436 (not counted), judged 21011",
   "last": {
-   "at": "2026-12-29T06:10:53",
+   "at": "2026-12-29T07:10:53",
    "committed": true,
-   "head": "974f7fe43",
-   "message": "checkpoint 06:12: true 64-bit gold 5271, boxed 1436 (not counted), judged 21011",
+   "head": "0a1d0ddff",
+   "message": "checkpoint 07:12: true 64-bit gold 5271, boxed 1436 (not counted), judged 21011",
    "note": "",
    "pushed": true
   }
  },
  "git_pushing": false,
  "lane": {
-  "running": true,
+  "running": false,
   "status": {
-   "at": "2026-12-29T07:10:51",
+   "at": "2026-12-29T08:05:41",
    "blocked": 0,
    "by_why": {
     "call args": {
@@ -71,7 +71,7 @@
     },
     "eax": {
      "gold": 170,
-     "tried": 3596
+     "tried": 3597
     },
     "edx": {
      "gold": 34,
@@ -103,7 +103,7 @@
     }
    },
    "count": {
-    "failed": 2484,
+    "failed": 2485,
     "gold": 350,
     "machinery": 48,
     "moved": 1,
@@ -112,11 +112,11 @@
     "rejected": 194,
     "sent": 2877
    },
-   "finishing": false,
+   "finishing": true,
    "in_flight": 0,
    "inbox": 0,
    "judges": 6,
-   "judges_alive": 6,
+   "judges_alive": 0,
    "pid": 27512,
    "ready": 0,
    "repaired": 327,
@@ -148,10 +148,10 @@
      "url": "http://127.0.0.1:8091"
     }
    ],
-   "ts": 1798495851.7434313,
+   "ts": 1798499141.6799169,
    "waiting": 0
   },
-  "trial_judges": 6
+  "trial_judges": 0
  },
  "next_push_in_min": 0,
  "note": "",
@@ -159,20 +159,20 @@
  "row_scale": 2.0,
  "threads": 32,
  "time": {
-  "calls": 0,
-  "cl": 0.0,
+  "calls": 1,
+  "cl": 0.3,
   "compiled": 0,
   "control": 0.0,
-  "link": 0.0,
+  "link": 0.4,
   "lock": 0.0,
   "rows": 0,
-  "run": 0.0,
-  "self": 0.0,
-  "shared": 0,
-  "split": 0,
-  "syntax": 0.0,
-  "total": 0.0,
-  "trial": 0.0
+  "run": 9.5,
+  "self": 1.5,
+  "shared": 5,
+  "split": 1,
+  "syntax": 0.4,
+  "total": 13.5,
+  "trial": 13.5
  },
- "ts": 1798495853.4379783
+ "ts": 1798499469.4434247
 }
