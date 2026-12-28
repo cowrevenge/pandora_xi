@@ -8,7 +8,7 @@ void YkWndShop_get_sell_slot_value(struct o_10065250_v108 *param_1, uint32_t par
     *out_eax = param_2;
     uint32_t iVar1;
     iVar1 = YkWndShop_get_sell_slot_value_inner_step((uint16_t *)param_1, (uint32_t)((uint16_t)((uint32_t)(*out_eax))), (uintptr_t)((struct o_1020fec0_3 *)(*out_ecx)), (*out_edx), out_edx);
-    if (iVar1 < 0)
+    if (iVar1 >= 0x80000000u)
     {
         *out_eax = 0xffffffff;
         return;

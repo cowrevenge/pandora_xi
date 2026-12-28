@@ -6,8 +6,9 @@
 void CTkDbAccount_ctor(struct o_1012d450_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
     *out_esi = (uint32_t)(*out_ecx);
-    *out_ecx = 1u;
+    *out_ecx = (uintptr_t)param_1 + 4u;
     (NetCellFont_ClearWords(((struct o_10024900_v209 *)(*out_ecx))), 0u);
+    *out_ecx = 1u;
     param_1->f_8 = 0;
     param_1->f_138 = 0;
     param_1->f_13c = 0;

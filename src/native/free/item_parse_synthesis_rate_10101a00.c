@@ -4,7 +4,7 @@
 
 void item_parse_synthesis_rate(struct o_10101a00_0 *param_1, uintptr_t *out_eax)
 {
-    uint32_t iVar1;
+    int32_t iVar1;
     uint32_t uVar2;
     switch (param_1->f_8 & 0xf)
     {

@@ -8,7 +8,7 @@ void enQueFreeNum(struct o_100dddf0_0 *param_1, uintptr_t *out_eax)
     uint32_t iVar2;
     iVar1 = param_1->f_8;
     iVar2 = param_1->f_c;
-    if (iVar1 < iVar2)
+    if ((int32_t)iVar1 < (int32_t)iVar2)
     {
         *out_eax = (uint32_t)(iVar2 - iVar1);
         return;

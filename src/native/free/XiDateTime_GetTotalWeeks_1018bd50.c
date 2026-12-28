@@ -20,9 +20,9 @@ uint32_t XiDateTime_GetTotalWeeks(uint32_t *self, uintptr_t *out_ecx, uintptr_t 
         int64_t mag = ((ns + (((int64_t)1) << 24)) - 1) >> 24;
         q = (int32_t)(-mag);
     }
-    uint32_t add = q >> 31;
+    uint32_t add = ((uint32_t)q) >> 31;
     *out_ecx = add;
-    return q + add;
+    return (uint32_t)q + add;
     return 0u;
 }
 

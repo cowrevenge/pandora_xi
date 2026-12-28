@@ -18,7 +18,8 @@ uint32_t CBaseAllocator_dtor_eh_unwind_1(uint32_t in_eax, struct o_10327cf8_v5 *
         in_ebp[-1] = (struct o_10327cf8_v5 *)t1;
         eax = t1;
     }
-    return (call_DeleteCriticalSection((void *)in_ebp[-1]), (uint32_t)(*out_eax));
+    call_DeleteCriticalSection((void *)in_ebp[-1]);
+    return 0u;
     return (uint32_t)eax;
 }
 

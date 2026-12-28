@@ -9,7 +9,7 @@ void NT_NT_SYS_modeGet(struct o_100db140_0 *param_1, uintptr_t *out_eax)
     if (param_1->f_90 != 100)
     {
         iVar1 = param_1->f_8c;
-        if ((-1) < (uint32_t)iVar1)
+        if ((int32_t)iVar1 > -1)
         {
             param_1->f_14 = iVar1;
             *out_eax = iVar1;

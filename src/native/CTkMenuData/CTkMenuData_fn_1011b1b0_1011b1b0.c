@@ -19,7 +19,7 @@ void CTkMenuData_fn_1011b1b0(uintptr_t param_1, struct o_10065bd0_v146 **param_2
         puVar2 = (uintptr_t)(((uint8_t *)puVar2) + (1));
         param_1 = (uintptr_t)(((uint8_t *)param_1) + (1));
     }
-    *param_2 = (struct o_10065bd0_v146 *)(&(*param_2)->a_0[(int32_t)param_3]);
+    *param_2 = (struct o_10065bd0_v146 *)((uintptr_t)(*param_2) + (uintptr_t)param_3);
     return;
 }
 

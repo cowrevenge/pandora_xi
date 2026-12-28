@@ -5,12 +5,12 @@
 
 void CTkPersonaMagic_ctor(struct o_10146150_0 *param_1, uintptr_t *out_eax, uintptr_t *out_ecx, uintptr_t *out_edx, uintptr_t *out_esi)
 {
+    uint32_t iVar1;
+    uintptr_t puVar2;
+    (NetCellFont_ClearWords(((struct o_10024900_v209 *)((uintptr_t)param_1 + 4u))), 0u);
     *out_esi = (uint32_t)(*out_ecx);
     *out_edx = 0u;
     *out_ecx = 32u;
-    uint32_t iVar1;
-    uintptr_t puVar2;
-    (NetCellFont_ClearWords(((struct o_10024900_v209 *)(*out_ecx))), 0u);
     param_1->f_e = (uint16_t)0xffff;
     param_1->f_8 = 0;
     param_1->f_c = (uint8_t)1;

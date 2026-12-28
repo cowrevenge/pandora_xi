@@ -207,6 +207,7 @@ E_10261d5e:;
 L_10261d6a:;
 E_10261d6a:;
     *out_eax = eax;
+    *out_edx = (uintptr_t)arg3;
     t1 = (XI_AT(-20) GetInterface((uintptr_t)arg1, arg3));
     t2 = (uint32_t)(*out_edx);
     *out_ebx = in_ebx;
