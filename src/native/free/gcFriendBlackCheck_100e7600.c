@@ -4,7 +4,8 @@
 
 void gcFriendBlackCheck(struct o_100e7600_0 *param_1, uintptr_t *out_eax)
 {
-    *out_eax = (uint32_t)((uint32_t)((uint32_t)param_1->f_f8));
+    *out_eax = ((uint32_t)(*out_eax) & 0xFFFFFF00u) |
+               ((uint32_t)*(const uint8_t *)((const char *)param_1 + 0xf8u));
     return;
 }
 

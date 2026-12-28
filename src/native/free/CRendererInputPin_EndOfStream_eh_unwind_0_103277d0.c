@@ -5,6 +5,8 @@
 
 uint32_t CRendererInputPin_EndOfStream_eh_unwind_0(uint32_t in_eax, uint32_t in_ebp, uint32_t in_edx, uint32_t *out_eax)
 {
-return (CCritSec_Unlock(XI_CAST(unsigned char *, in_ebp + 4u)), *out_eax);
+*out_eax = 0u;
+    CCritSec_Unlock(XI_CAST(unsigned char *, in_ebp + 4u));
+    return *out_eax;
     return 0u;
 }

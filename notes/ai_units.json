@@ -1023,6 +1023,16 @@
   "ts": "2026-12-26T16:32:51",
   "was": "memory"
  },
+ "100e7600": {
+  "attempt": 5,
+  "file": "src/native/free/gcFriendBlackCheck_100e7600.c",
+  "hsha": "e3939d0ac59ec0f5fab519f875196c6420378870",
+  "inc": {},
+  "model": "operator",
+  "sha": "394fbfa5760525bf717d4a3ef85059631417ec90",
+  "ts": "2026-12-29T03:20:57",
+  "was": "eax"
+ },
  "100e7740": {
   "attempt": 1,
   "file": "src/native/YkWndFriendMain/YkWndFriendMain_YkWndFriendMain_wraps__aullshr_100e7740.c",
@@ -3148,6 +3158,18 @@
   "model": "flash",
   "sha": "e9d6da4839d1bdff0f6fa51e6b51f981a6f96592",
   "ts": "2026-12-28T19:38:41",
+  "was": "eax"
+ },
+ "103277d0": {
+  "attempt": 5,
+  "file": "src/native/free/CRendererInputPin_EndOfStream_eh_unwind_0_103277d0.c",
+  "hsha": "864b9d98293acc4231c39f68bee5cf387229b3a8",
+  "inc": {
+   "CCritSec_Unlock_1025e8c0.h": "3c9f548000f464d41cdf78e8d935e37741841de8"
+  },
+  "model": "operator",
+  "sha": "088bb57956edb83c24da773b159f3ca21b3ea010",
+  "ts": "2026-12-29T03:18:51",
   "was": "eax"
  },
  "10327cf8": {
