@@ -4,32 +4,64 @@
 
 void isqrt(uint32_t param_1, uintptr_t *out_eax)
 {
-    uint32_t iVar1;
+    int32_t param = (int32_t)param_1;
+    int32_t iVar1;
+    uint32_t uVar1;
+    uint32_t uParam;
+    uint32_t uNum;
+    uint32_t uDen;
+    int32_t iNum;
+    int32_t iDen;
+
     iVar1 = 1;
-    if (0x40000000 < param_1)
+    uParam = (uint32_t)param;
+
+    if ((int32_t)0x40000000 < param)
     {
         *out_eax = 0x8000;
         return;
     }
-    if (1 < param_1)
+    if (1 < param)
     {
         do
         {
-            iVar1 = iVar1 * 2;
+            uVar1 = (uint32_t)iVar1;
+            uVar1 = uVar1 * 2u;
+            iVar1 = (int32_t)uVar1;
         }
-        while ((iVar1 * iVar1) < param_1);
+        while ((int32_t)((uint32_t)iVar1 * (uint32_t)iVar1) < param);
     }
-    if (param_1 == 0)
+    if (param == 0)
     {
         *out_eax = 0;
         return;
     }
-    iVar1 = ((iVar1 * iVar1) + param_1) / (iVar1 * 2);
-    if (((-1) < iVar1) && (iVar1 = ((iVar1 * iVar1) + param_1) / (iVar1 * 2), (-1) < iVar1))
+
+    uVar1 = (uint32_t)iVar1;
+    uNum = (uint32_t)((uVar1 * uVar1) + uParam);
+    uDen = (uint32_t)(uVar1 * 2u);
+    iNum = (int32_t)uNum;
+    iDen = (int32_t)uDen;
+    iVar1 = (int32_t)(uint32_t)(iNum / iDen);
+
+    if ((-1 < iVar1) &&
+        (uVar1 = (uint32_t)iVar1,
+         uNum = (uint32_t)((uVar1 * uVar1) + uParam),
+         uDen = (uint32_t)(uVar1 * 2u),
+         iNum = (int32_t)uNum,
+         iDen = (int32_t)uDen,
+         iVar1 = (int32_t)(uint32_t)(iNum / iDen),
+         -1 < iVar1))
     {
-        iVar1 = ((iVar1 * iVar1) + param_1) / (iVar1 * 2);
+        uVar1 = (uint32_t)iVar1;
+        uNum = (uint32_t)((uVar1 * uVar1) + uParam);
+        uDen = (uint32_t)(uVar1 * 2u);
+        iNum = (int32_t)uNum;
+        iDen = (int32_t)uDen;
+        iVar1 = (int32_t)(uint32_t)(iNum / iDen);
     }
-    *out_eax = iVar1;
+
+    *out_eax = (uintptr_t)(uint32_t)iVar1;
     return;
 }
 

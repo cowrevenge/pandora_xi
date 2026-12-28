@@ -1163,6 +1163,16 @@
   "ts": "2026-12-26T16:38:44",
   "was": "memory"
  },
+ "1010f640": {
+  "attempt": 2,
+  "file": "src/native/free/FDtHistAttrIter_bit_math_small_1010f640.c",
+  "hsha": "ed67a8708b272c1bbe51ba2689e7401f1e8ff6ad",
+  "inc": {},
+  "model": "qwen4",
+  "sha": "be79331bec87ef51aa10d9b04312a01a820c6317",
+  "ts": "2026-12-28T12:02:14",
+  "was": "eax"
+ },
  "10116fe0": {
   "attempt": 1,
   "file": "src/native/YmScheduler/CTkMenuMng_empty_d_wrapper_10116fe0.c",
@@ -1577,6 +1587,16 @@
   "model": "flash",
   "sha": "a0b60b8274bcce68b739884f9c66f94ce77bff96",
   "ts": "2026-12-26T14:12:22",
+  "was": "eax"
+ },
+ "10160f30": {
+  "attempt": 1,
+  "file": "src/native/free/CTkPersonaMainSubB_OnCalc_step_SetItem_step_TestFlagBit_inner_step_10160f30.c",
+  "hsha": "8a687d55e5516342c5e921fbfb8bc8b58786ea75",
+  "inc": {},
+  "model": "qwen4",
+  "sha": "addbed3513cdb6d2a7625ae5928443cbed6e3b79",
+  "ts": "2026-12-28T11:46:48",
   "was": "eax"
  },
  "10160f80": {
@@ -2466,6 +2486,16 @@
   "ts": "2026-12-26T17:47:31",
   "was": "memory"
  },
+ "102609d0": {
+  "attempt": 2,
+  "file": "src/native/free/isqrt_102609d0.c",
+  "hsha": "d22a39f135bbf2613519f7c2e49cbcb3eeec8b06",
+  "inc": {},
+  "model": "flash",
+  "sha": "f62ba1105269a1f4ad99eca8c50db90381ed43ba",
+  "ts": "2026-12-28T11:56:28",
+  "was": "eax"
+ },
  "10261110": {
   "attempt": 1,
   "file": "src/native/free/CBaseMediaFilter_StreamTime_10261110.c",
@@ -2681,6 +2711,16 @@
   "ts": "2026-12-26T16:56:02",
   "was": "eax"
  },
+ "102bc450": {
+  "attempt": 1,
+  "file": "src/native/free/sqshQuadMeshCalcVertexIndices_logic_small_102bc450.c",
+  "hsha": "cd1589f6b42f6649a970a731f80cf2706c17679b",
+  "inc": {},
+  "model": "flash",
+  "sha": "8c63837401eef392f300c727defe16e061d281ee",
+  "ts": "2026-12-28T11:55:29",
+  "was": "fault"
+ },
  "102bc4a0": {
   "attempt": 1,
   "file": "src/native/free/sqshQuadMeshCalcVertexIndices_logic_small_b_102bc4a0.c",
@@ -2790,6 +2830,16 @@
   "sha": "44934bdb1f7c69bfbedc31fac2ab114d86f4f8b6",
   "ts": "2026-12-27T19:20:02",
   "was": "eax"
+ },
+ "10312b8d": {
+  "attempt": 2,
+  "file": "src/native/free/free_isctype_mb_tail_10312b8d_10312b8d.c",
+  "hsha": "57d5f287c6e2772534fa7a3586ec6d1c2cb15367",
+  "inc": {},
+  "model": "flash",
+  "sha": "00fd015369f8bce387a38e5e41be0b285808dd54",
+  "ts": "2026-12-28T11:56:43",
+  "was": "fault"
  },
  "10316d15": {
   "attempt": 1,

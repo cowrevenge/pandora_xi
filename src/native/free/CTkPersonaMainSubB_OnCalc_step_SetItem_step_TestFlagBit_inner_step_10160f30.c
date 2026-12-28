@@ -6,7 +6,7 @@ void CTkPersonaMainSubB_OnCalc_step_SetItem_step_TestFlagBit_inner_step(uintptr_
 {
     uint32_t iVar1;
     uintptr_t pcVar2;
-    if (((-1) < (uint32_t)param_2) && ((uint32_t)param_2 < 0x60))
+        if (((-1) < (int32_t)param_2) && ((uint32_t)param_2 < 0x60))
     {
         iVar1 = 0;
         pcVar2 = (uint32_t)((uint32_t)param_1 + 0x1a0);
